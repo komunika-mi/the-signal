@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kawasan-industri-terintegrasi-dongkrak-ekspor-ri",
+  "category": "Industri",
+  "title": "Kawasan Industri [Terintegrasi] Dongkrak Ekspor RI",
+  "deck": "Kawasan industri terintegrasi seperti KEK JIIPE dan Jababeka menopang ekspor manufaktur Indonesia lewat efisiensi logistik dan konektivitas pelabuhan.",
+  "image": "assets/img/kawasan-industri-terintegrasi-dongkrak-ekspor-ri.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T02:15:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480923-mengapa-kawasan-industri-terintegrasi-jadi-kunci-ekspor-indonesia",
+  "tags": [
+   "kawasan industri",
+   "ekspor manufaktur",
+   "KEK JIIPE",
+   "hilirisasi"
+  ],
+  "body": [
+   "Kawasan industri yang menggabungkan pabrik, pelabuhan, dan fasilitas logistik dalam satu lokasi disebut menjadi penopang penting daya saing ekspor manufaktur Indonesia. Tanpa infrastruktur yang terhubung, produk dalam negeri berisiko kalah bersaing dengan barang impor karena ongkos pengiriman dan waktu tempuh yang lebih mahal. Isu ini penting bagi pembaca karena menyangkut industri manufaktur, lapangan kerja, dan posisi Indonesia di pasar ekspor global yang makin kompetitif.",
+   "Gambaran konkretnya terlihat di Kawasan Ekonomi Khusus (KEK) JIIPE, Gresik, Jawa Timur. Hingga November 2026, empat perusahaan yang beroperasi di kawasan itu membukukan nilai ekspor gabungan Rp16,48 triliun, dengan produk mulai dari katoda tembaga, perak batangan, lembaran tembaga, hingga kaca untuk panel surya. Variasi produk ini menunjukkan kawasan tersebut sudah menjangkau proses pengolahan bahan tambang menjadi barang setengah jadi maupun jadi, bukan sekadar mengirim bahan mentah.",
+   "Skala yang lebih besar terlihat dalam kegiatan Pelepasan Ekspor Serentak Produk Industri Manufaktur pada November 2026, yang dipusatkan di Cikarang Dry Port, Kawasan Industri Jababeka, Bekasi, dan terhubung secara daring dengan kawasan lain termasuk JIIPE. Acara ini melibatkan 119 perusahaan dengan estimasi nilai ekspor US$6,19 miliar, setara sekitar Rp112,28 triliun, yang dikirim ke 110 negara tujuan. Menteri Perindustrian Muhammad Sarmuji menyebut ekspor industri pengolahan nasional sepanjang Januari-September 2026 mencapai US$182,3 miliar, tumbuh 8,93 persen dibanding periode sama tahun sebelumnya, dan menyumbang 82,64 persen dari total ekspor nasional.",
+   "Angka-angka ini menegaskan bahwa kemampuan ekspor tidak hanya ditentukan oleh kapasitas produksi, tetapi juga oleh seberapa lancar barang bergerak dari pabrik ke kapal. Kawasan seperti JIIPE dan Jababeka memperlihatkan bagaimana konektivitas pelabuhan dan fasilitas yang terintegrasi dalam satu kawasan membantu memperpendek rantai pasok sebelum barang sampai ke pembeli di luar negeri."
+  ],
+  "fotoAdegan": "Dock cranes loading stacked metal cathode sheets onto a cargo ship at a busy industrial port, overcast morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/29/6b0b27acbd0d8-ilustrasi-mengapa-kawasan-industri-terintegrasi-jadi-kunci-ekspor-indonesia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah skala ekspor dari kawasan industri terintegrasi: JIIPE Gresik baru punya empat perusahaan dengan ekspor Rp16,48 triliun sampai November, sementara acara pelepasan ekspor serentak di Jababeka Bekasi melibatkan 119 perusahaan senilai US$6,19 miliar ke 110 negara. Secara nasional, ekspor industri pengolahan Januari-September 2026 tumbuh 8,93 persen dibanding tahun sebelumnya menjadi US$182,3 miliar, dan kontribusinya ke total ekspor negara sudah mencapai 82,64 persen, artinya hampir semua barang yang dijual Indonesia ke luar negeri sekarang berupa barang industri, bukan bahan mentah seperti batu bara atau sawit mentah. Yang kena dampak langsung adalah perusahaan pengolahan logam dan kaca di kawasan seperti JIIPE dan Jababeka beserta pekerjanya, karena kelancaran ekspor mereka bergantung pada akses pelabuhan dan fasilitas yang tersedia dalam satu kawasan. Pola ini mengarah ke ekspor Indonesia yang makin bertumpu pada kawasan industri terpadu yang menggabungkan pengolahan bahan baku dengan akses pelabuhan langsung, ketimbang pabrik yang berdiri sendiri jauh dari pelabuhan. Yang akan memastikan arah ini berlanjut adalah data ekspor industri pengolahan kuartal keempat 2026, yang akan menunjukkan apakah pertumbuhan 8,93 persen itu bertahan atau melambat setelah kontribusinya ke total ekspor sudah sangat tinggi.",
+  "imageV": "mx0uivp2"
+ },
+ {
   "slug": "airlangga-tarif-as-percepat-penyelesaian-ieu-cepa",
   "category": "Global",
   "title": "Airlangga: Tarif AS [Percepat] Penyelesaian IEU-CEPA",

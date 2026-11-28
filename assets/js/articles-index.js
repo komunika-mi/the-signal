@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kawasan-industri-terintegrasi-dongkrak-ekspor-ri",
+  "category": "Industri",
+  "title": "Kawasan Industri [Terintegrasi] Dongkrak Ekspor RI",
+  "deck": "Kawasan industri terintegrasi seperti KEK JIIPE dan Jababeka menopang ekspor manufaktur Indonesia lewat efisiensi logistik dan konektivitas pelabuhan.",
+  "date": "29 November 2026",
+  "image": "assets/img/kawasan-industri-terintegrasi-dongkrak-ekspor-ri.jpg",
+  "imageV": "mx0uivp2",
+  "tags": [
+   "kawasan industri",
+   "ekspor manufaktur",
+   "KEK JIIPE",
+   "hilirisasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480923-mengapa-kawasan-industri-terintegrasi-jadi-kunci-ekspor-indonesia"
+ },
+ {
   "slug": "airlangga-tarif-as-percepat-penyelesaian-ieu-cepa",
   "category": "Global",
   "title": "Airlangga: Tarif AS [Percepat] Penyelesaian IEU-CEPA",
@@ -6475,22 +6492,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/23a728f1fd_59ad095588.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-excl-rp1-triliun-pembelian-mulai-23-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "Buyback EXCL Rp1 Triliun: [Pembelian] Mulai 23 November 2026",
-  "deck": "XLSMART (EXCL) akan membeli kembali saham senilai maksimal Rp1 triliun mulai 23 November 2026 hingga 22 Februari 2027, tanpa perlu restu RUPS.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EXCL",
-   "buyback saham",
-   "XLSMART",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/92b9aff368_db3fede04d.pdf",
   "sourceLabel": "IDX"
  }
 ];

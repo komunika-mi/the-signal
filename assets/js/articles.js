@@ -245,6 +245,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "winr-pemenang-nusantara-internasional-jual-saham-suara-ke-37-83",
+  "category": "Aksi Korporasi",
+  "title": "WINR: Pemenang Nusantara Internasional [Jual] Saham, Suara ke 37,83%",
+  "deck": "Pemenang Nusantara Internasional melepas 66,4 juta saham WINR secara tidak langsung pada 25 November 2026 seharga Rp15 per saham, menurunkan hak suaranya dari 39,10% menjadi 37,83%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T23:04:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-2401-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINR",
+  "tags": [
+   "WINR",
+   "kepemilikan saham",
+   "free float",
+   "laporan kepemilikan"
+  ],
+  "body": [
+   "Pemenang Nusantara Internasional, pemegang saham PT Winner Nusantara Jaya Tbk (WINR) yang bukan anggota direksi atau komisaris perusahaan, melaporkan kepada Otoritas Jasa Keuangan bahwa kepemilikan sahamnya di WINR berkurang dari 2.047.006.900 lembar menjadi 1.980.558.500 lembar, atau turun 66.448.400 lembar. Dengan perubahan ini, hak suaranya di WINR turun dari 39,10% menjadi 37,83%.",
+   "Transaksi berupa penjualan tidak langsung ini terjadi pada 25 November 2026 dengan harga Rp15 per saham. Dalam dokumen yang disampaikan ke bursa, tujuan transaksi disebutkan secara eksplisit untuk menambah saham free float, yakni porsi saham yang beredar bebas di pasar dan bisa diperdagangkan investor publik. Jumlah saham yang dilepas setara dengan sekitar 3,25% dari total kepemilikan Pemenang Nusantara Internasional sebelum transaksi, sehingga pihak ini masih menguasai lebih dari 37% hak suara WINR setelah transaksi."
+  ],
+  "fotoAdegan": "Wide view of a modern office tower plaza with people walking briskly, overcast morning light, Jakarta financial district.",
+  "takeaway": "Laporan ini NETRAL bagi WINR, sebab meski hak suara pemegang saham besar ini turun dari 39,10% menjadi 37,83%, porsi yang dilepas hanya sekitar 3,25% dari kepemilikannya sendiri dan tujuannya disebutkan jelas untuk menambah saham free float, bukan tanda pengendali bersiap keluar. Pos yang tersentuh adalah struktur pemegang saham dan jumlah saham yang beredar bebas di pasar, yaitu bagian saham yang tidak dikuasai pemegang saham besar dan bisa diperjualbelikan investor publik; makin besar free float, biasanya makin mudah saham itu diperdagangkan secara likuid. Pemenang Nusantara Internasional tetap memegang lebih dari sepertiga hak suara WINR, jadi peta kendali perusahaan belum berubah akibat transaksi ini. Yang perlu dipantau berikutnya adalah apakah muncul laporan kepemilikan lanjutan dari pihak ini atau pihak terkait dalam waktu dekat, yang akan menunjukkan apakah pelepasan ini bagian dari pola berlanjut atau cuma penyesuaian satu kali.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
   "title": "Public Expose WSKT 2 Des: [Suspensi] Tunggu Syarat Administratif BEI",
@@ -624,6 +651,89 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
+  "slug": "cybr-jual-100-000-saham-direksi-doni-mora-hak-suara-0-03",
+  "category": "Aksi Korporasi",
+  "title": "CYBR: [Jual] 100.000 Saham Direksi Doni Mora, Hak Suara 0,03%",
+  "deck": "Direksi ITSEC Asia Doni Mora melepas 100.000 saham CYBR pada 26 November 2026 seharga Rp350 per saham, setara 2,38 persen dari kepemilikannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T17:37:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7235-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CYBR",
+  "tags": [
+   "CYBR",
+   "ITSEC Asia",
+   "Kepemilikan Saham",
+   "Direksi"
+  ],
+  "body": [
+   "Doni Mora, anggota Direksi PT ITSEC Asia Tbk (CYBR) yang berstatus warga negara asing, melaporkan penjualan 100.000 lembar saham CYBR ke Otoritas Jasa Keuangan. Transaksi tercatat pada 26 November 2026 dengan harga Rp350 per saham dan tujuan transaksi tertulis sebagai investasi lainnya. Dalam dokumen, bentuk transaksi ini disebut repurchase agreement dengan status kepemilikan penjualan tidak langsung, artinya saham dilepas lewat perjanjian jual kembali, bukan dijual langsung di pasar reguler.",
+   "Sebelum transaksi, Doni Mora menggenggam 4.197.800 lembar saham CYBR. Setelah penjualan, jumlahnya berkurang menjadi 4.097.800 lembar, atau turun 100.000 lembar yang setara 2,38 persen dari kepemilikannya sebelum transaksi. Hak suaranya di perusahaan ikut bergeser, dari 0,031 persen menjadi 0,03 persen.",
+   "Laporan ini disampaikan sesuai Pasal 3 Ayat 3 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka, yang mewajibkan setiap insiden perusahaan terbuka, termasuk anggota direksi dan komisaris, melaporkan setiap perubahan kepemilikan sahamnya ke OJK."
+  ],
+  "fotoAdegan": "Technicians working among server racks in a dim data center, cables neatly bundled, soft blue ambient light",
+  "takeaway": "Laporan ini netral bagi ITSEC Asia, karena penjualan 100.000 saham oleh Doni Mora hanya memangkas 2,38 persen dari kepemilikan pribadinya dan hampir tidak mengubah hak suaranya di perusahaan, dari 0,031 persen menjadi 0,03 persen. Yang tersentuh di sini cuma komposisi kepemilikan saham beredar milik satu direksi, bukan ekuitas, arus kas, atau laba per saham perusahaan, sehingga dampaknya ke kinerja CYBR secara keseluruhan praktis nol. Pelaku pasar biasanya tetap mencatat transaksi insider seperti ini untuk melihat apakah ada pola pelepasan saham yang berulang dari jajaran direksi, bukan karena satu transaksi kecil ini sendiri berarti banyak. Dokumen ini sendiri tidak memuat agenda atau tenggat lanjutan, karena transaksinya sudah selesai pada 26 November 2026, sehingga yang perlu dipantau adalah apakah laporan serupa dari direksi atau komisaris CYBR lainnya menyusul dalam waktu dekat.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "dewa-bca-sekuritas-tambah-473-88-juta-saham-hak-suara-ke-5-41",
+  "category": "Aksi Korporasi",
+  "title": "DEWA: BCA Sekuritas [Tambah] 473,88 Juta Saham, Hak Suara ke 5,41%",
+  "deck": "BCA Sekuritas menambah 473,88 juta saham DEWA lewat top up repo pada 24 November 2026, menaikkan hak suaranya dari 4,245 persen menjadi 5,41 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T17:23:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1955-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEWA",
+  "tags": [
+   "DEWA",
+   "Darma Henwa",
+   "kepemilikan saham",
+   "repo saham"
+  ],
+  "body": [
+   "BCA Sekuritas melaporkan ke Otoritas Jasa Keuangan bahwa pihaknya membeli 473.883.000 saham PT Darma Henwa Tbk (DEWA) pada 24 November 2026 dengan harga Rp248 per saham. Transaksi ini tercatat sebagai top up repurchase agreement atau repo, yakni penambahan jumlah saham yang dijadikan jaminan dalam perjanjian pembelian kembali. Setelah transaksi ini, kepemilikan BCA Sekuritas di DEWA naik dari 1.725.915.072 saham menjadi 2.199.798.072 saham, atau bertambah 27,46 persen dari jumlah yang sebelumnya dipegang.",
+   "Kenaikan jumlah saham ini turut mengubah hak suara BCA Sekuritas di DEWA, dari 4,245 persen menjadi 5,41 persen, melewati ambang 5 persen yang membuat pelapor masuk kategori pemegang saham dengan kewajiban pelaporan lebih ketat. Pelaporan ini diajukan dengan status jabatan Direksi dan kepemilikan saham tercatat tidak langsung, dipegang atas nama empat pihak: DUX Capital sebanyak 952.500.000 saham, Abdi Raharja 1.123.883.000 saham, Joyoinel 116.410.000 saham, dan Wira Chandra 7.005.000 saham."
+  ],
+  "fotoAdegan": "Mining haul trucks moving coal at a dusty open pit site in Kalimantan, heavy machinery under overcast sky",
+  "takeaway": "Laporan ini condong netral bagi fundamental Darma Henwa, karena penambahan saham ini lahir dari mekanisme pembiayaan gadai saham lewat repo, bukan dari pembelian tunai yang mencerminkan keyakinan baru terhadap bisnis perseroan, dan tidak mengubah ekuitas, laba, atau jumlah saham beredar DEWA. Yang berubah adalah struktur kepemilikan dan hak suara, dari 4,245 persen menjadi 5,41 persen, sehingga BCA Sekuritas kini wajib melaporkan setiap perubahan kepemilikannya ke OJK secara lebih ketat karena sudah melewati ambang 5 persen. Top up repo sendiri berarti menambah jumlah saham yang dijaminkan dalam perjanjian pembelian kembali, biasanya dilakukan agar nilai jaminan tetap sesuai dengan nilai pembiayaan yang disepakati, yang berarti sebagian besar saham ini kini terikat sebagai kolateral utang dan bukan dipegang bebas oleh pemiliknya. Yang perlu dipantau selanjutnya adalah apakah muncul laporan top up atau pelepasan saham lanjutan dari keempat pemilik langsung, DUX Capital, Abdi Raharja, Joyoinel, dan Wira Chandra, karena saham yang terikat repo berisiko dilepas ke pasar jika terjadi gagal bayar atau permintaan jaminan tambahan di kemudian hari.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "nayz-asia-intrainvesta-jual-4-2-juta-saham-hak-suara-ke-19-11",
+  "category": "Aksi Korporasi",
+  "title": "NAYZ: Asia Intrainvesta [Jual] 4,2 Juta Saham, Hak Suara ke 19,11%",
+  "deck": "Asia Intrainvesta menjual 4.195.900 saham NAYZ secara tidak langsung pada 25 November 2026, hak suaranya turun dari 19,27% jadi 19,11%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T17:16:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7378-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NAYZ",
+  "tags": [
+   "NAYZ",
+   "Hassana Boga Sejahtera",
+   "Laporan Kepemilikan Saham",
+   "Asia Intrainvesta"
+  ],
+  "body": [
+   "Asia Intrainvesta melaporkan penjualan tidak langsung 4.195.900 saham PT Hassana Boga Sejahtera Tbk (NAYZ) kepada Otoritas Jasa Keuangan pada 27 November 2026. Akibat transaksi yang terjadi pada 25 November 2026 ini, jumlah saham yang dipegang Asia Intrainvesta berkurang dari 491.501.000 lembar menjadi 487.305.100 lembar, sementara hak suaranya di NAYZ turun dari 19,27% menjadi 19,11%.",
+   "Penjualan ini tercatat dalam lima transaksi terpisah pada tanggal yang sama, semuanya dengan tujuan divestasi. Rinciannya adalah 1.917.200 saham di harga Rp91 per saham, 190.300 saham di harga Rp92, 10.000 saham di harga Rp98, 93.900 saham di harga Rp96, dan 1.984.500 saham di harga Rp95 per saham. Jika ditotal, nilai seluruh transaksi ini sekitar Rp390,49 juta.",
+   "Dalam laporan tersebut, Asia Intrainvesta menyatakan bukan anggota direksi atau dewan komisaris NAYZ, berstatus warga negara Indonesia, dan bukan pihak pengendali perusahaan. Laporan juga menyebutkan pihak ini tidak bermaksud mempertahankan pengendalian, sejalan dengan statusnya yang memang bukan pengendali sejak awal."
+  ],
+  "fotoAdegan": "Workers arranging food trays and ingredients on stainless counters in a busy commercial kitchen, morning prep rush",
+  "takeaway": "Laporan ini netral bagi NAYZ, karena saham yang dilepas Asia Intrainvesta hanya sekitar 0,85% dari total kepemilikannya sebelum transaksi, terlalu kecil untuk dibaca sebagai sinyal keluarnya pemegang saham besar. Yang tersentuh di sini adalah struktur pemegang saham dan hak suara, bukan ekuitas atau arus kas perusahaan, sebab transaksi semacam ini terjadi antar investor di pasar dan tidak menambah atau mengurangi kas maupun jumlah saham beredar NAYZ. Pelaku pasar tetap mencermati komposisi pemegang saham besar karena itu menentukan siapa yang punya suara signifikan dalam rapat pemegang saham. Yang perlu dipantau berikutnya adalah apakah Asia Intrainvesta melanjutkan pengurangan kepemilikannya lewat laporan serupa, karena penjualan bertahap seperti ini wajib dilaporkan ulang ke OJK setiap kali terjadi transaksi baru.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "buyback-cbdk-rp150-miliar-pembelian-mulai-30-november-2026",
   "category": "Aksi Korporasi",
   "title": "Buyback CBDK Rp150 Miliar: [Pembelian] Mulai 30 November 2026",
@@ -661,6 +771,44 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "nsss-samuel-sekuritas-tambah-315-9-juta-saham-hak-suara-46-21",
+  "category": "Aksi Korporasi",
+  "title": "NSSS: Samuel Sekuritas Tambah 555,0 Juta Saham Lewat Repo, 46,21%",
+  "deck": "Dokumen baru menunjukkan sehari sebelum hak suaranya mencapai 46,21%, Samuel Sekuritas Indonesia merotasi posisi repo NSSS: menjual 75,3 juta saham lalu membeli 314,4 juta saham pada 26 November.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T17:03:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8131-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NSSS",
+  "tags": [
+   "NSSS",
+   "Samuel Sekuritas Indonesia",
+   "repo saham",
+   "kepemilikan saham"
+  ],
+  "body": [
+   "Samuel Sekuritas Indonesia, pelapor yang tercatat sebagai Direksi PT Nusantara Sawit Sejahtera Tbk (NSSS), ternyata merotasi posisi repo-nya sehari sebelum laporan kepemilikan terakhir yang menaikkan hak suaranya ke 46,21%. Dokumen baru yang disampaikan NSSS ke Otoritas Jasa Keuangan menunjukkan bahwa pada 26 November 2026, pelapor menjual 75.347.500 saham NSSS pada harga Rp550 per saham, senilai sekitar Rp41,4 miliar, untuk mencairkan perjanjian repo lama. Pada hari yang sama, pelapor membeli 314.418.600 saham pada harga Rp645 per saham, senilai sekitar Rp202,8 miliar, untuk membuka perjanjian repo baru.",
+   "Transaksi jual beli sehari itu menghasilkan penambahan bersih 239.071.100 saham, menaikkan jumlah saham yang dipegang pelapor dari 10.443.618.800 menjadi 10.682.689.900 saham, dan hak suaranya dari 43,88% menjadi 44,88%.",
+   "Keesokan harinya, 27 November 2026, Samuel Sekuritas Indonesia kembali menambah 315.949.400 saham NSSS pada harga Rp655 per saham, senilai sekitar Rp206,9 miliar, juga untuk penempatan repo. Setelah transaksi ini, jumlah sahamnya naik menjadi 10.998.639.300 saham dan hak suaranya menjadi 46,21%, yang merupakan hak suara terakhir yang dilaporkan pelapor hingga saat ini.",
+   "Secara keseluruhan dalam dua hari perdagangan itu, kepemilikan Samuel Sekuritas Indonesia di NSSS bertambah bersih 555.020.500 saham, dari 43,88% menjadi 46,21% hak suara. Laporan ini disampaikan berdasarkan kewajiban lapor dalam Peraturan OJK Nomor 4/2024 tentang laporan kepemilikan atau perubahan kepemilikan saham perusahaan terbuka."
+  ],
+  "fotoAdegan": "Workers loading fresh palm oil fruit bunches onto a truck at a rural plantation collection point, early morning light",
+  "takeaway": "Rangkaian transaksi ini tetap condong positif bagi NSSS, karena meski melibatkan penjualan 75,3 juta saham, jumlah yang dibeli pelapor jauh lebih besar sehingga hak suaranya tetap naik dalam dua hari berturut-turut, dari 43,88% menjadi 46,21%. Yang tersentuh di sini adalah struktur kepemilikan dan hak suara, bukan ekuitas atau kas NSSS, sebab saham berpindah lewat mekanisme perjanjian jual beli kembali antar pemegang yang sudah ada: satu perjanjian lama dicairkan dengan menjual saham, lalu dibuka perjanjian baru dengan membeli saham lebih banyak, sehingga jumlah saham beredar NSSS di pasar maupun laba per saham perusahaan tidak berubah. Pelaku pasar mencermati pergeseran semacam ini karena menunjukkan pihak mana yang semakin mendekati posisi pengendali, yang baru tercapai di atas 50% kepemilikan. Yang perlu dipantau berikutnya adalah apakah Samuel Sekuritas Indonesia terus menambah kepemilikannya mendekati ambang 50% tersebut, serta bagaimana perjanjian repo baru yang dibuka pada 26 dan 27 November 2026 itu akhirnya diselesaikan, karena dokumen belum mencantumkan batas akhir periode pelaksanaannya.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-27T16:52:45",
+    "ringkas": "Sehari sebelum hak suaranya 46,21%, Samuel Sekuritas merotasi repo: jual 75,3 juta dan beli 314,4 juta saham NSSS, naik ke 44,88%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3544-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-11-27T16:52:45"
+ },
+ {
   "slug": "waran-zp-bbcazpcz6a-ch7a-tidak-disesuaikan-imbas-dividen-bbca",
   "category": "Aksi Korporasi",
   "title": "Waran ZP BBCAZPCZ6A-CH7A: [Tidak Disesuaikan] Imbas Dividen BBCA",
@@ -688,6 +836,99 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
+  "slug": "rlco-samuel-sekuritas-tambah-24-6-juta-saham-suara-13-50",
+  "category": "Aksi Korporasi",
+  "title": "RLCO: Samuel Sekuritas [Rotasi Repo], Hak Suara Tetap 13,50%",
+  "deck": "Direksi RLCO, Samuel Sekuritas Indonesia, mencairkan 24,85 juta saham repo pada 26 November, lalu membeli kembali 24,6 juta saham sehari berikutnya; hak suaranya berakhir tetap di 13,50%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:58:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8328-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RLCO",
+  "tags": [
+   "RLCO",
+   "laporan kepemilikan",
+   "repo",
+   "Samuel Sekuritas"
+  ],
+  "body": [
+   "Kenaikan kepemilikan direksi PT Abadi Lestari Indonesia Tbk (RLCO) yang sebelumnya dilaporkan ternyata bagian dari satu putaran transaksi repo. Samuel Sekuritas Indonesia, yang menjabat direksi RLCO, melaporkan ke Otoritas Jasa Keuangan bahwa pada 26 November 2026 ia terlebih dahulu menjual 24.854.900 saham RLCO seharga Rp2.350 per saham dalam skema pencairan repurchase agreement (repo), yang membuat hak suaranya turun dari 13,50% menjadi 12,71%. Sehari berikutnya, 27 November 2026, ia membeli kembali 24.605.700 saham lewat penempatan repo baru seharga Rp2.120 per saham, mengangkat hak suaranya kembali ke 13,50%.",
+   "Jika kedua transaksi itu digabungkan, jumlah saham RLCO yang dikuasai Samuel Sekuritas Indonesia turun tipis dari 421.979.300 lembar menjadi 421.730.100 lembar, selisih 249.200 lembar atau kurang dari 0,1% dari kepemilikannya semula. Hak suaranya pun kembali ke level yang sama seperti sebelum rangkaian transaksi ini dimulai, yakni 13,50%.",
+   "Kedua laporan disampaikan sesuai Peraturan OJK Nomor 4/2024 yang mewajibkan direksi, komisaris, dan pemegang saham utama perusahaan terbuka melaporkan setiap perubahan kepemilikan sahamnya. Rangkaian transaksi ini muncul tidak lama setelah RLCO menjelaskan kepada bursa bahwa labanya naik pada periode sembilan bulan 2026 meski penjualannya melemah, tanpa merinci penyebab kenaikan laba tersebut."
+  ],
+  "fotoAdegan": "Brokerage employees processing paperwork at a busy trading desk in a Jakarta financial office, soft afternoon light.",
+  "takeaway": "Laporan ini condong netral bagi RLCO, karena begitu digabung dengan transaksi sehari sebelumnya, kepemilikan direksi nyaris tidak berubah dan hak suaranya kembali ke level semula, 13,50%, bukan benar-benar bertambah seperti kesan dari laporan sebelumnya. Yang tersentuh tetap soal konsentrasi hak suara dan jumlah saham yang dikuasai direksi, bukan kas atau utang RLCO, dan pasar biasanya mencermati pergerakan seperti ini sebagai sinyal keyakinan orang dalam, tapi dua transaksi repo yang saling membalikkan dalam dua hari ini justru menunjukkan pengelolaan likuiditas lewat saham yang dicairkan lalu ditempatkan lagi, bukan penambahan kepemilikan yang sesungguhnya. Dokumen ini tidak mencantumkan tenggat baru karena kolom batas akhir periode pelaksanaan kosong dan tanggal transaksinya sendiri sudah lewat, sehingga yang perlu dipantau berikutnya adalah apakah Samuel Sekuritas Indonesia atau direksi RLCO lainnya kembali melaporkan rotasi repo serupa, yang akan menegaskan pola ini sebagai rutinitas pembiayaan, bukan akumulasi saham yang nyata.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-27T16:36:04",
+    "ringkas": "Samuel Sekuritas Indonesia sempat menjual 24,85 juta saham RLCO sehari sebelum membeli kembali, sehingga hak suaranya nyaris tak berubah di 13,50%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-2755-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-11-27T16:36:04"
+ },
+ {
+  "slug": "relf-komisaris-sadat-tambah-57-29-juta-saham-jadi-3-34",
+  "category": "Aksi Korporasi",
+  "title": "RELF: Komisaris Sadat [Tambah] 57,29 Juta Saham, Jadi 3,34%",
+  "deck": "Komisaris RELF Achmad Machlus Sadat membeli 57,29 juta saham secara tidak langsung pada 23-25 November 2026, hak suaranya naik dari 2,34% menjadi 3,34%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:51:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0304-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RELF",
+  "tags": [
+   "RELF",
+   "kepemilikan saham",
+   "komisaris",
+   "insider buying"
+  ],
+  "body": [
+   "Komisaris PT Graha Mitra Asia Tbk (RELF), Achmad Machlus Sadat, melaporkan penambahan kepemilikan saham perusahaan kepada Otoritas Jasa Keuangan pada 27 November 2026. Berdasarkan laporan tersebut, jumlah sahamnya bertambah dari 134.270.600 lembar menjadi 191.559.200 lembar, atau naik 57.288.600 lembar. Kenaikan ini membuat hak suaranya di RELF naik dari 2,34% menjadi 3,34%.",
+   "Penambahan saham ini terjadi lewat empat transaksi pembelian tidak langsung dengan tujuan investasi. Pada 23 November 2026, tercatat pembelian 34.347.800 saham di harga Rp36 per lembar dan 652.200 saham di harga Rp37 per lembar. Sehari berikutnya, 24 November, ada pembelian 20.288.600 saham di harga Rp36, dan pada 25 November ditambah 2.000.000 saham di harga Rp34 per lembar. Seluruh transaksi berstatus kepemilikan tidak langsung, artinya saham dikuasai lewat pihak lain atas nama Sadat, bukan dibeli langsung atas namanya sendiri.",
+   "Total nilai keempat transaksi tersebut sekitar Rp2,06 miliar, dengan kenaikan 57.288.600 lembar itu setara 42,67% dari jumlah saham yang sudah dipegang Sadat sebelum transaksi."
+  ],
+  "fotoAdegan": "A modern glass office tower reflecting the sky in a busy Jakarta business district, pedestrians walking below, late afternoon light.",
+  "takeaway": "Laporan ini condong positif bagi RELF karena komisaris Achmad Machlus Sadat menambah kepemilikannya sebesar 42,67% dari jumlah saham yang sudah dipegang, sinyal bahwa salah satu pengurus perusahaan menambah keyakinannya pada emiten meski pembelian dilakukan secara tidak langsung lewat pihak lain. Yang tersentuh di sini bukan kondisi keuangan perusahaan, melainkan struktur pemegang saham, karena ini jual beli saham yang sudah ada di pasar sekunder, bukan penerbitan saham baru, sehingga jumlah saham beredar RELF tidak bertambah dan tidak ada dana segar yang masuk ke kas perusahaan, yang berubah hanya kepemilikan yang berpindah tangan dan hak suara Sadat yang naik dari 2,34% menjadi 3,34%. Dokumen ini tidak menyebut tanggal RUPS atau jadwal lanjutan apa pun, sehingga yang perlu dipantau adalah apakah akumulasi ini berlanjut di laporan-laporan kepemilikan berikutnya, mengingat hak suaranya kini semakin mendekati ambang 5% yang biasanya membuat kewajiban pelaporan pemegang saham menjadi lebih ketat.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "idea-komisaris-yukki-tambah-6-18-juta-saham-suara-jadi-1-08",
+  "category": "Aksi Korporasi",
+  "title": "IDEA: Komisaris Yukki [Tambah] 6,18 Juta Saham, Suara jadi 1,08%",
+  "deck": "Komisaris IDEA, Yukki Nugrahawan Hanafi, membeli 6,18 juta saham tambahan pada 16-26 November 2026, menaikkan hak suaranya dari 0,50% menjadi 1,08%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:48:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1742-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IDEA",
+  "tags": [
+   "IDEA",
+   "laporan kepemilikan",
+   "komisaris",
+   "Yukki Nugrahawan Hanafi"
+  ],
+  "body": [
+   "Yukki Nugrahawan Hanafi, anggota Dewan Komisaris PT Idea Indonesia Akademi Tbk (IDEA), melaporkan ke Otoritas Jasa Keuangan bahwa ia membeli tambahan 6.176.900 lembar saham perusahaan secara tidak langsung sepanjang 16 hingga 26 November 2026. Dengan pembelian ini, jumlah sahamnya naik dari 5.311.700 lembar menjadi 11.488.600 lembar, lebih dari dua kali lipat kepemilikan sebelumnya. Hak suaranya di perusahaan ikut naik dari 0,50 persen menjadi 1,08 persen.",
+   "Berdasarkan rincian transaksi, pembelian dilakukan dalam puluhan transaksi dengan harga berkisar Rp266 hingga Rp456 per saham, semuanya dengan tujuan investasi. Totalnya per hari tercatat 745.000 saham pada 16 November, 1.229.400 saham pada 18 November, 565.000 saham pada 19 November, 1.550.000 saham pada 20 November, 647.500 saham pada 23 November, 1.090.000 saham pada 25 November, dan 350.000 saham pada 26 November.",
+   "Laporan ini disampaikan sesuai Peraturan OJK Nomor 4/2024 tentang laporan kepemilikan dan perubahan kepemilikan saham perusahaan terbuka, yang mewajibkan direksi, komisaris, dan pemegang saham utama melaporkan setiap perubahan kepemilikan saham mereka ke OJK."
+  ],
+  "fotoAdegan": "Professionals in business attire collaborating around a table inside a modern Jakarta training academy office, soft morning light",
+  "takeaway": "Laporan ini condong POSITIF bagi emiten karena pembelian dilakukan konsisten oleh seorang komisaris selama lebih dari sepuluh hari transaksi dan menggandakan kepemilikannya, bukan sekadar transaksi kecil yang bisa diabaikan. Pos yang tersentuh adalah hak suara pemegang saham ini, yang naik dari 0,50 persen menjadi 1,08 persen, ukuran seberapa besar bobot suaranya dalam keputusan di rapat pemegang saham, dan pelaku pasar biasanya membaca pembelian oleh orang dalam perusahaan seperti ini sebagai tanda bahwa manajemen sendiri yakin dengan kondisi perusahaannya. Yang perlu dipantau berikutnya adalah apakah pola pembelian oleh komisaris ini berlanjut pada laporan kepemilikan berikutnya, karena dokumen ini sendiri tidak menyebut rencana aksi korporasi lain atau tenggat waktu tertentu.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "waran-terstruktur-dr-tak-disesuaikan-usai-bbca-bagi-dividen-rp35",
   "category": "Aksi Korporasi",
   "title": "Waran Terstruktur DR [Tak Disesuaikan] usai BBCA Bagi Dividen Rp35",
@@ -712,6 +953,61 @@ var ARTICLES = [
   "takeaway": "Pengumuman ini netral bagi RHB Sekuritas Indonesia selaku penerbit waran berkode DR, karena keputusan tidak melakukan penyesuaian ini murni mengikuti aturan baku yang sudah tertulis di prospektus produk sejak awal, bukan cerminan kondisi keuangan atau kinerja perusahaan. Waran terstruktur adalah produk yang nilainya mengikuti pergerakan saham acuan, dalam hal ini BBCA, dan biasanya rasio atau harga pelaksanaannya disesuaikan saat saham acuan membagi dividen agar nilai waran tidak tergerus; kali ini syarat produk justru menyatakan dividen BBCA tidak memicu penyesuaian apa pun, sehingga pemegang BBCADRCH7A tetap memegang hak yang sama seperti sebelumnya. Dokumen ini tidak menyebut tanggal jatuh tempo atau tindakan lanjutan, sehingga yang perlu dipantau pemegang waran hanyalah apakah RHB menerbitkan pengumuman serupa untuk waran berbasis BBCA lain yang masih beredar.",
   "sentimen": "netral",
   "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "arko-direksi-aldo-henry-beli-740-700-saham-suara-ke-0-51",
+  "category": "Aksi Korporasi",
+  "title": "ARKO: Direksi Aldo Henry [Beli] 740.700 Saham, Suara ke 0,51%",
+  "deck": "Direksi Arkora Hydro Aldo Henry Artoko menambah 740.700 saham ARKO senilai sekitar Rp904,4 juta pada 26 November 2026, hak suaranya naik ke 0,51%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:37:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0515-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "PT Arkora Hydro Tbk (ARKO) melaporkan ke Otoritas Jasa Keuangan bahwa Aldo Henry Artoko, anggota direksi perusahaan, menambah kepemilikan sahamnya. Jumlah saham Aldo bertambah dari 14.174.600 lembar menjadi 14.915.300 lembar, atau naik 740.700 lembar. Penambahan ini membuat hak suaranya di perusahaan naik dari 0,48 persen menjadi 0,51 persen.",
+   "Berdasarkan dokumen laporan, transaksi dicatat sebagai pembelian tidak langsung dengan jenis repurchase agreement, yakni mekanisme jual beli saham yang disertai perjanjian pembelian kembali, biasa dipakai sebagai bentuk pendanaan dengan saham sebagai jaminan. Transaksi terjadi pada 26 November 2026 dengan harga Rp1.221 per saham, sehingga nilai totalnya sekitar Rp904,4 juta. Tujuan transaksi yang dicantumkan adalah investasi.",
+   "Dokumen tidak menyebut adanya kewajiban pelaporan atau agenda korporasi lanjutan yang terkait langsung dengan transaksi ini. Laporan semacam ini bersifat wajib setiap kali terjadi perubahan kepemilikan saham oleh direksi atau komisaris, sesuai Peraturan OJK Nomor 4/2024."
+  ],
+  "fotoAdegan": "Mist rising over a small hydroelectric powerhouse beside a fast flowing river in a forested Indonesian valley, soft morning light",
+  "takeaway": "Transaksi ini netral bagi Arkora Hydro, karena penambahan 740.700 saham hanya mengubah hak suara Aldo Henry Artoko dari 0,48 persen menjadi 0,51 persen, selisih yang terlalu kecil untuk dibaca sebagai sinyal kuat soal arah perusahaan. Yang tersentuh di sini cuma peta kepemilikan saham di level individu direksi, bukan kas atau ekuitas perusahaan, karena transaksinya terjadi di pasar sekunder lewat mekanisme repurchase agreement, bukan dana baru yang masuk ke kas Arkora Hydro maupun penambahan jumlah saham beredar. Pembelian oleh direksi kadang dibaca pasar sebagai tanda percaya diri pada kinerja perusahaan, tapi besarannya di sini terlalu tipis untuk disimpulkan sebagai sikap tegas. Dokumen ini tidak mencantumkan agenda atau tenggat lanjutan, sehingga yang perlu dipantau adalah apakah pola penambahan saham oleh direksi atau komisaris lain berlanjut di laporan kepemilikan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "film-samuel-sekuritas-jual-270-5-juta-saham-suara-ke-8-78",
+  "category": "Aksi Korporasi",
+  "title": "FILM: Samuel Sekuritas [Jual] 270,5 Juta Saham, Suara ke 8,78%",
+  "deck": "Direksi FILM yang tercatat atas nama Samuel Sekuritas Indonesia melepas 270,5 juta saham lewat pencairan repo, hak suara turun dari 11,27% jadi 8,78%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:29:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3463-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FILM",
+  "tags": [
+   "FILM",
+   "MD Entertainment",
+   "laporan kepemilikan saham",
+   "repo saham"
+  ],
+  "body": [
+   "Samuel Sekuritas Indonesia, yang dalam laporan ini tercatat sebagai anggota direksi PT MD Entertainment Tbk (FILM), melaporkan ke Otoritas Jasa Keuangan bahwa pihaknya menjual 270.526.300 lembar saham biasa FILM pada 26 November 2026 dengan harga Rp760 per saham. Laporan bertanggal 27 November 2026 itu mencatat jenis transaksinya sebagai Repurchase Agreement (repo) dengan status kepemilikan langsung, dan tujuan transaksi tertulis sebagai pencairan repo.",
+   "Sebelum transaksi, kepemilikan direksi tersebut di FILM tercatat 1.226.585.100 lembar saham, setara 11,27% hak suara perusahaan. Setelah penjualan, jumlahnya turun menjadi 956.058.800 lembar atau 8,78% hak suara, sehingga hak suaranya berkurang 2,49 poin persentase. Saham yang dilepas setara 22,06% dari total kepemilikannya sebelum transaksi, dengan nilai transaksi sekitar Rp205,6 miliar."
+  ],
+  "fotoAdegan": "Crew members adjusting lighting rigs and camera equipment on an indoor film production soundstage in Jakarta",
+  "takeaway": "Laporan ini condong negatif bagi emiten karena porsi yang dilepas cukup besar, 22% dari kepemilikan si direksi, dan memangkas hak suaranya dari 11,27% menjadi 8,78%, ukuran yang terlalu besar untuk dianggap remah meski pemicunya adalah pencairan perjanjian repo, bukan keputusan investasi biasa. Yang tersentuh di sini adalah struktur kepemilikan dan hak suara, bukan laporan keuangan langsung: repo sendiri adalah transaksi gadai saham dengan janji dibeli kembali, dan ketika perjanjian itu dicairkan lalu sahamnya dijual ke pasar, itu berarti jaminan saham tadi sudah dilepas dan tidak akan ditarik balik oleh pemiliknya. Pelaku pasar memperhatikan jenis perubahan ini karena berkurangnya hak suara pemegang saham yang juga menjabat direksi bisa mencerminkan berkurangnya keterikatan atau kebutuhan likuiditas pihak tersebut. Yang perlu dipantau selanjutnya adalah apakah ada laporan kepemilikan lanjutan dari pihak terkait Samuel Sekuritas Indonesia atau perubahan pada susunan pemegang saham pengendali FILM, karena dokumen ini tidak menyebut rencana transaksi lanjutan atau tanggal RUPS terkait.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "igar-dematerialisasi-saham-warkat-wajib-konversi-sebelum-2030",
@@ -788,6 +1084,34 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-453-900-saham-hak-suara-36-16",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 453.900 Saham, Hak Suara 36,16%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya menambah 453.900 saham lewat dua transaksi pembelian tidak langsung pada 25-26 November 2026, menaikkan hak suaranya ke 36,1558%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T16:12:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3553-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRTG",
+  "tags": [
+   "SRTG",
+   "Edwin Soeryadjaya",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "body": [
+   "Edwin Soeryadjaya, anggota Dewan Komisaris PT Saratoga Investama Sedaya Tbk (SRTG), melaporkan ke Otoritas Jasa Keuangan bahwa jumlah saham SRTG yang dimilikinya bertambah dari 4.904.023.190 lembar menjadi 4.904.477.090 lembar, atau naik 453.900 lembar. Akibatnya, hak suaranya di perusahaan naik tipis dari 36,1525% menjadi 36,1558%.",
+   "Penambahan ini berasal dari dua transaksi pembelian tidak langsung atas saham biasa SRTG. Transaksi pertama sebanyak 233.900 lembar dieksekusi pada 25 November 2026 di harga Rp1.634 per saham, dan transaksi kedua sebanyak 220.000 lembar pada 26 November 2026 di harga Rp1.670 per saham. Dalam laporan, tujuan kedua transaksi tersebut disebutkan sebagai investasi.",
+   "Laporan ini merupakan kewajiban rutin sesuai Peraturan OJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka, yang mewajibkan direksi, komisaris, dan pemegang saham utama mengumumkan setiap perubahan kepemilikan saham emiten tempat mereka menjabat."
+  ],
+  "fotoAdegan": "Glass skyscrapers in Jakarta's SCBD business district reflecting golden late afternoon light from a busy street below",
+  "takeaway": "Laporan ini netral bagi SRTG karena ukuran penambahannya hanya sekitar 0,0093% dari kepemilikan Edwin Soeryadjaya sebelumnya, terlalu kecil untuk dibaca sebagai sinyal percaya diri insider maupun sebaliknya. Yang tersentuh di sini bukan ekuitas atau kas perusahaan, melainkan hanya peta kepemilikan saham, sebab ini transaksi di pasar sekunder antarpemegang saham, bukan penerbitan saham baru, sehingga jumlah saham beredar SRTG tidak berubah dan hak suara komisaris ini pun hanya bergeser dari 36,1525% ke 36,1558%. Yang perlu dipantau selanjutnya adalah RUPSLB SRTG yang dijadwalkan 16 Desember 2026, yang akan memutuskan dividen tambahan final dan perubahan anggaran dasar perusahaan.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "dagang-ri-uea-tembus-us-5-1-miliar-naik-14-persen",
   "category": "Global",
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
@@ -815,6 +1139,33 @@ var ARTICLES = [
   "takeaway": "Yang berubah secara konkret adalah nilai dagang Indonesia-UEA yang naik 14 persen pada sembilan bulan pertama 2025 dibanding periode sama tahun sebelumnya, menjadi US$5,1 miliar, dengan target pemerintah menembus US$8 miliar pada 2030. Investasi UEA ke Indonesia justru masih kecil, hanya US$169,7 juta tahun ini, membuat UEA baru menjadi investor terbesar ke-22 di Indonesia dari seluruh negara yang menanamkan modal di sini. Pihak yang paling kena dampak dari kerja sama ini adalah pelaku usaha ekspor-impor dua negara serta pekerja di proyek konkret yang disebut pemerintah, seperti tiga pusat data yang sedang dibangun di Jakarta dan Cikarang. Pola ini menunjukkan hubungan ekonomi RI-UEA sekarang lebih digerakkan oleh perdagangan barang ketimbang investasi langsung, dan yang akan menentukan apakah investasi bisa mengejar adalah progres proyek pusat data tersebut serta apakah target dagang US$8 miliar pada 2030 itu benar tercapai atau malah melambat.",
   "fotoGagal": 5,
   "fotoDitolak": true
+ },
+ {
+  "slug": "gold-trimegah-sekuritas-jual-65-64-juta-saham-suara-jadi-0",
+  "category": "Aksi Korporasi",
+  "title": "GOLD: Trimegah Sekuritas [Jual] 65,64 Juta Saham, Suara Jadi 0%",
+  "deck": "Trimegah Sekuritas melepas seluruh 65,64 juta saham GOLD yang dimilikinya pada 24 November 2026, menghapus statusnya sebagai pemegang saham di atas 5 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T15:51:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3163-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GOLD",
+  "tags": [
+   "GOLD",
+   "Trimegah Sekuritas",
+   "kepemilikan saham",
+   "pasar modal"
+  ],
+  "body": [
+   "Trimegah Sekuritas Indonesia Tbk melaporkan kepada Otoritas Jasa Keuangan bahwa perusahaan telah menjual seluruh 65.643.520 saham PT Visi Telekomunikasi Infrastruktur Tbk (GOLD) yang dikuasainya secara tidak langsung. Transaksi tercatat pada 24 November 2026 dengan harga Rp100 per saham, dan dokumen menyebut tujuan transaksi sebagai penjualan saham dari portofolio.",
+   "Sebelum transaksi, Trimegah menguasai 65.643.520 saham GOLD yang setara 5,14 persen hak suara di perusahaan tersebut. Setelah seluruh saham itu dijual, kepemilikan dan hak suara Trimegah di GOLD menjadi nol, baik dari sisi jumlah saham maupun persentase. Dengan kata lain, seluruh posisi Trimegah di GOLD, bukan sebagian, dilepas dalam satu transaksi."
+  ],
+  "fotoAdegan": "Telecommunication towers rising above a hazy Indonesian cityscape at dusk, technicians on a maintenance platform checking antenna cables.",
+  "takeaway": "Laporan ini condong negatif bagi persepsi pasar terhadap GOLD, karena yang dilepas bukan remah kecil melainkan seluruh 5,14 persen kepemilikan Trimegah Sekuritas, sehingga perusahaan itu kehilangan status sebagai pemegang saham signifikan dalam satu transaksi. Pos yang tersentuh adalah sebaran hak suara emiten: ketika pemegang saham dengan porsi di atas 5 persen keluar sepenuhnya, komposisi kekuatan suara dalam rapat pemegang saham ikut berubah, dan pelaku pasar biasa mencermati siapa yang akan mengisi kekosongan itu karena pihak tersebut bisa punya pengaruh besar atas keputusan perusahaan ke depan. Yang perlu dipantau berikutnya adalah laporan kepemilikan susulan ke OJK dari pihak yang membeli blok 65,64 juta saham tersebut, yang akan menunjukkan apakah saham itu berpindah ke satu investor besar atau tersebar ke banyak pihak.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "pmjs-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
@@ -11745,8 +12096,8 @@ var ARTICLES = [
  {
   "slug": "totl-direksi-saleh-tambah-170-700-saham-hak-suara-0-191",
   "category": "Aksi Korporasi",
-  "title": "TOTL: Direksi Saleh [Tambah] 170.700 Saham, Hak Suara 0,191%",
-  "deck": "Direksi TOTL Saleh membeli 170.700 saham pada 20 November 2026 seharga Rp1.260 per saham, hak suaranya naik dari 0,186 persen menjadi 0,191 persen.",
+  "title": "TOTL: Direksi Saleh Tambah 200.000 Saham, Hak Suara Jadi 0,197%",
+  "deck": "Direksi TOTL Saleh membeli lagi 200.000 saham pada 26 November 2026 seharga Rp1.190 per saham, hak suaranya naik dari 0,191 persen menjadi 0,197 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T17:06:41",
@@ -11755,20 +12106,30 @@ var ARTICLES = [
   "emiten": "TOTL",
   "tags": [
    "TOTL",
+   "Total Bangun Persada",
    "laporan kepemilikan",
-   "Direksi",
-   "Total Bangun Persada"
+   "direksi"
   ],
   "body": [
-   "Direksi Total Bangun Persada Tbk (TOTL), Saleh, melaporkan kepada Otoritas Jasa Keuangan bahwa ia membeli 170.700 saham perseroan secara tidak langsung pada 20 November 2026. Pembelian dilakukan dengan harga Rp1.260 per saham dan tujuan transaksinya disebut sebagai kepentingan pribadi.",
-   "Dengan transaksi ini, kepemilikan saham Saleh di TOTL naik dari 6.338.800 lembar menjadi 6.509.500 lembar, bertambah 170.700 lembar atau sekitar 2,69 persen dari saham yang sudah dipegangnya sebelumnya. Hak suaranya di perseroan ikut naik, dari 0,186 persen menjadi 0,191 persen dari total saham beredar.",
-   "Laporan ini disampaikan sesuai POJK Nomor 4/2024 tentang kewajiban pelaporan kepemilikan dan perubahan kepemilikan saham perusahaan terbuka. Saleh sendiri baru ditetapkan sebagai Presiden Direktur baru TOTL dalam RUPSLB pada 16 November 2026, yang disetujui oleh 94,26 persen suara pemegang saham, sehingga pembelian saham ini berlangsung tak lama setelah pergantian jajaran direksi tersebut."
+   "Direksi Total Bangun Persada Tbk (TOTL), Saleh, kembali melaporkan pembelian saham perseroan kepada Otoritas Jasa Keuangan. Kali ini ia membeli 200.000 saham secara tidak langsung pada 26 November 2026 dengan harga Rp1.190 per saham, dengan tujuan transaksi disebut sebagai kepentingan pribadi.",
+   "Dengan transaksi ini, kepemilikan Saleh di TOTL naik dari 6.509.500 lembar menjadi 6.709.500 lembar, bertambah 200.000 lembar atau sekitar 3,07 persen dari saham yang sudah dipegangnya sebelumnya. Hak suaranya di perseroan ikut naik, dari 0,191 persen menjadi 0,197 persen dari total saham beredar.",
+   "Ini adalah pembelian kedua berturut-turut dari Saleh dalam waktu kurang dari dua pekan. Sebelumnya, pada 20 November 2026, ia membeli 170.700 saham seharga Rp1.260 per saham yang membawa hak suaranya naik dari 0,186 persen menjadi 0,191 persen. Kedua laporan disampaikan sesuai POJK Nomor 4/2024 tentang kewajiban pelaporan kepemilikan dan perubahan kepemilikan saham perusahaan terbuka.",
+   "Saleh baru ditetapkan sebagai Presiden Direktur baru TOTL dalam RUPSLB pada 16 November 2026, yang disetujui oleh 94,26 persen suara pemegang saham. Rangkaian pembelian saham ini berlangsung tak lama setelah pergantian jajaran direksi tersebut."
   ],
   "fotoAdegan": "Construction workers on a high-rise building site in Jakarta, cranes and scaffolding against a hazy skyline, daytime",
-  "takeaway": "Laporan ini netral bagi TOTL karena pembelian 170.700 saham oleh Direksi Saleh hanya menambah 2,69 persen dari kepemilikannya sendiri dan mengubah hak suaranya di perseroan dari 0,186 persen menjadi 0,191 persen, selisih yang terlalu kecil untuk dibaca sebagai sinyal keyakinan besar terhadap prospek perusahaan. Transaksi ini tidak menambah jumlah saham beredar TOTL karena sifatnya jual beli antar pemegang saham yang sudah ada, bukan penerbitan saham baru, sehingga laba per saham perseroan tidak terpengaruh; yang berubah hanya peta kepemilikan internal, yang tetap dipantau pasar karena mencerminkan bagaimana orang dalam menilai sahamnya sendiri. Yang perlu dicermati selanjutnya adalah apakah pola pembelian serupa berlanjut dari direksi atau komisaris lain, terutama karena transaksi ini terjadi tak lama setelah RUPSLB 16 November 2026 yang menetapkan Saleh sebagai Presiden Direktur baru TOTL.",
+  "takeaway": "Laporan ini tetap netral bagi TOTL. Meski ini pembelian kedua berturut-turut dari Saleh dalam kurang dari dua pekan, total tambahan 200.000 saham hanya mengubah hak suaranya dari 0,191 persen menjadi 0,197 persen, masih terlalu kecil untuk dibaca sebagai sinyal besar terhadap prospek perusahaan. Transaksi ini juga tidak menambah jumlah saham beredar TOTL karena sifatnya jual beli antar pemegang saham yang sudah ada, bukan penerbitan saham baru, sehingga laba per saham perseroan tidak terpengaruh; yang berubah hanya peta kepemilikan internal. Yang perlu dipantau selanjutnya adalah apakah pola pembelian berturut-turut ini terus berlanjut dengan jumlah lebih besar, atau mulai diikuti direksi maupun komisaris lain, karena akumulasi kecil yang konsisten dari orang dalam tetap jadi bahan pembacaan pasar meski masing-masing transaksi sendiri kecil.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
-  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-27T16:37:42",
+    "ringkas": "Direksi TOTL Saleh membeli lagi 200.000 saham pada 26 November 2026, hak suara naik jadi 0,197 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1905-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-11-27T16:37:42"
  },
  {
   "slug": "silo-david-utama-tambah-300-000-saham-hak-suara-jadi-0-015",

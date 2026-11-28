@@ -137,6 +137,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "winr-pemenang-nusantara-internasional-jual-saham-suara-ke-37-83",
+  "category": "Aksi Korporasi",
+  "title": "WINR: Pemenang Nusantara Internasional [Jual] Saham, Suara ke 37,83%",
+  "deck": "Pemenang Nusantara Internasional melepas 66,4 juta saham WINR secara tidak langsung pada 25 November 2026 seharga Rp15 per saham, menurunkan hak suaranya dari 39,10% menjadi 37,83%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINR",
+   "kepemilikan saham",
+   "free float",
+   "laporan kepemilikan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-2401-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
   "title": "Public Expose WSKT 2 Des: [Suspensi] Tunggu Syarat Administratif BEI",
@@ -350,6 +366,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "cybr-jual-100-000-saham-direksi-doni-mora-hak-suara-0-03",
+  "category": "Aksi Korporasi",
+  "title": "CYBR: [Jual] 100.000 Saham Direksi Doni Mora, Hak Suara 0,03%",
+  "deck": "Direksi ITSEC Asia Doni Mora melepas 100.000 saham CYBR pada 26 November 2026 seharga Rp350 per saham, setara 2,38 persen dari kepemilikannya.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CYBR",
+   "ITSEC Asia",
+   "Kepemilikan Saham",
+   "Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7235-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dewa-bca-sekuritas-tambah-473-88-juta-saham-hak-suara-ke-5-41",
+  "category": "Aksi Korporasi",
+  "title": "DEWA: BCA Sekuritas [Tambah] 473,88 Juta Saham, Hak Suara ke 5,41%",
+  "deck": "BCA Sekuritas menambah 473,88 juta saham DEWA lewat top up repo pada 24 November 2026, menaikkan hak suaranya dari 4,245 persen menjadi 5,41 persen.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEWA",
+   "Darma Henwa",
+   "kepemilikan saham",
+   "repo saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1955-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nayz-asia-intrainvesta-jual-4-2-juta-saham-hak-suara-ke-19-11",
+  "category": "Aksi Korporasi",
+  "title": "NAYZ: Asia Intrainvesta [Jual] 4,2 Juta Saham, Hak Suara ke 19,11%",
+  "deck": "Asia Intrainvesta menjual 4.195.900 saham NAYZ secara tidak langsung pada 25 November 2026, hak suaranya turun dari 19,27% jadi 19,11%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NAYZ",
+   "Hassana Boga Sejahtera",
+   "Laporan Kepemilikan Saham",
+   "Asia Intrainvesta"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7378-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "buyback-cbdk-rp150-miliar-pembelian-mulai-30-november-2026",
   "category": "Aksi Korporasi",
   "title": "Buyback CBDK Rp150 Miliar: [Pembelian] Mulai 30 November 2026",
@@ -363,6 +427,22 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_CBDK_E019_596a1a89-f04c-476c-9dce-1df8589f01c4-20261127170643.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nsss-samuel-sekuritas-tambah-315-9-juta-saham-hak-suara-46-21",
+  "category": "Aksi Korporasi",
+  "title": "NSSS: Samuel Sekuritas Tambah 555,0 Juta Saham Lewat Repo, 46,21%",
+  "deck": "Dokumen baru menunjukkan sehari sebelum hak suaranya mencapai 46,21%, Samuel Sekuritas Indonesia merotasi posisi repo NSSS: menjual 75,3 juta saham lalu membeli 314,4 juta saham pada 26 November.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NSSS",
+   "Samuel Sekuritas Indonesia",
+   "repo saham",
+   "kepemilikan saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8131-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -382,6 +462,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "rlco-samuel-sekuritas-tambah-24-6-juta-saham-suara-13-50",
+  "category": "Aksi Korporasi",
+  "title": "RLCO: Samuel Sekuritas [Rotasi Repo], Hak Suara Tetap 13,50%",
+  "deck": "Direksi RLCO, Samuel Sekuritas Indonesia, mencairkan 24,85 juta saham repo pada 26 November, lalu membeli kembali 24,6 juta saham sehari berikutnya; hak suaranya berakhir tetap di 13,50%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RLCO",
+   "laporan kepemilikan",
+   "repo",
+   "Samuel Sekuritas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8328-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "relf-komisaris-sadat-tambah-57-29-juta-saham-jadi-3-34",
+  "category": "Aksi Korporasi",
+  "title": "RELF: Komisaris Sadat [Tambah] 57,29 Juta Saham, Jadi 3,34%",
+  "deck": "Komisaris RELF Achmad Machlus Sadat membeli 57,29 juta saham secara tidak langsung pada 23-25 November 2026, hak suaranya naik dari 2,34% menjadi 3,34%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RELF",
+   "kepemilikan saham",
+   "komisaris",
+   "insider buying"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0304-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "idea-komisaris-yukki-tambah-6-18-juta-saham-suara-jadi-1-08",
+  "category": "Aksi Korporasi",
+  "title": "IDEA: Komisaris Yukki [Tambah] 6,18 Juta Saham, Suara jadi 1,08%",
+  "deck": "Komisaris IDEA, Yukki Nugrahawan Hanafi, membeli 6,18 juta saham tambahan pada 16-26 November 2026, menaikkan hak suaranya dari 0,50% menjadi 1,08%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IDEA",
+   "laporan kepemilikan",
+   "komisaris",
+   "Yukki Nugrahawan Hanafi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1742-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "waran-terstruktur-dr-tak-disesuaikan-usai-bbca-bagi-dividen-rp35",
   "category": "Aksi Korporasi",
   "title": "Waran Terstruktur DR [Tak Disesuaikan] usai BBCA Bagi Dividen Rp35",
@@ -395,6 +523,38 @@ var ARTICLES = [
    "dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_DR_E019_b54303de-4b9b-4148-89b2-3874ebeb46aa-20261127164439.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "arko-direksi-aldo-henry-beli-740-700-saham-suara-ke-0-51",
+  "category": "Aksi Korporasi",
+  "title": "ARKO: Direksi Aldo Henry [Beli] 740.700 Saham, Suara ke 0,51%",
+  "deck": "Direksi Arkora Hydro Aldo Henry Artoko menambah 740.700 saham ARKO senilai sekitar Rp904,4 juta pada 26 November 2026, hak suaranya naik ke 0,51%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0515-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "film-samuel-sekuritas-jual-270-5-juta-saham-suara-ke-8-78",
+  "category": "Aksi Korporasi",
+  "title": "FILM: Samuel Sekuritas [Jual] 270,5 Juta Saham, Suara ke 8,78%",
+  "deck": "Direksi FILM yang tercatat atas nama Samuel Sekuritas Indonesia melepas 270,5 juta saham lewat pencairan repo, hak suara turun dari 11,27% jadi 8,78%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FILM",
+   "MD Entertainment",
+   "laporan kepemilikan saham",
+   "repo saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3463-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -430,6 +590,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-453-900-saham-hak-suara-36-16",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 453.900 Saham, Hak Suara 36,16%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya menambah 453.900 saham lewat dua transaksi pembelian tidak langsung pada 25-26 November 2026, menaikkan hak suaranya ke 36,1558%.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRTG",
+   "Edwin Soeryadjaya",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3553-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dagang-ri-uea-tembus-us-5-1-miliar-naik-14-persen",
   "category": "Global",
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
@@ -444,6 +620,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7256/pemerintah-jaga-kemitraan-dinamis-dengan-uni-emirat-arab-untuk-tingkatkan-kemakmuran-masyarakat-kedua-negara",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "gold-trimegah-sekuritas-jual-65-64-juta-saham-suara-jadi-0",
+  "category": "Aksi Korporasi",
+  "title": "GOLD: Trimegah Sekuritas [Jual] 65,64 Juta Saham, Suara Jadi 0%",
+  "deck": "Trimegah Sekuritas melepas seluruh 65,64 juta saham GOLD yang dimilikinya pada 24 November 2026, menghapus statusnya sebagai pemegang saham di atas 5 persen.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOLD",
+   "Trimegah Sekuritas",
+   "kepemilikan saham",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3163-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pmjs-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
@@ -5806,15 +5998,15 @@ var ARTICLES = [
  {
   "slug": "totl-direksi-saleh-tambah-170-700-saham-hak-suara-0-191",
   "category": "Aksi Korporasi",
-  "title": "TOTL: Direksi Saleh [Tambah] 170.700 Saham, Hak Suara 0,191%",
-  "deck": "Direksi TOTL Saleh membeli 170.700 saham pada 20 November 2026 seharga Rp1.260 per saham, hak suaranya naik dari 0,186 persen menjadi 0,191 persen.",
+  "title": "TOTL: Direksi Saleh Tambah 200.000 Saham, Hak Suara Jadi 0,197%",
+  "deck": "Direksi TOTL Saleh membeli lagi 200.000 saham pada 26 November 2026 seharga Rp1.190 per saham, hak suaranya naik dari 0,191 persen menjadi 0,197 persen.",
   "date": "20 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TOTL",
+   "Total Bangun Persada",
    "laporan kepemilikan",
-   "Direksi",
-   "Total Bangun Persada"
+   "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-6065-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -6299,199 +6491,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/92b9aff368_db3fede04d.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tapg-terima-dividen-interim-rp599-99-miliar-dari-ventura-ustp",
-  "category": "Aksi Korporasi",
-  "title": "TAPG Terima [Dividen Interim] Rp599,99 Miliar dari Ventura USTP",
-  "deck": "TAPG melaporkan penerimaan dividen interim Rp599,99 miliar dari ventura bersamanya, USTP, yang 50 persen sahamnya dimiliki TAPG.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAPG",
-   "Transaksi Afiliasi",
-   "Dividen Interim",
-   "USTP"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e166906bef_d30b4b19aa.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vktr-bantah-ikut-konsorsium-bidik-saham-weda-bay-eramet",
-  "category": "Aksi Korporasi",
-  "title": "VKTR [Bantah] Ikut Konsorsium Bidik Saham Weda Bay Eramet",
-  "deck": "VKTR membantah keterlibatan dalam rencana konsorsium Bakrie dan Haji Isam membeli saham Weda Bay milik Eramet, menegaskan tak ada dampak material pada operasional maupun keuangan.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VKTR",
-   "Bursa Efek Indonesia",
-   "Klarifikasi Media",
-   "Weda Bay"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/5417e7e6f7_3712095adb.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dirut-pnm-raih-penghargaan-katalisator-umkm-ultra-mikro",
-  "category": "UMKM",
-  "title": "Dirut PNM Raih Penghargaan [Katalisator] UMKM Ultra Mikro",
-  "deck": "Kindaris, Dirut PT PNM, dinobatkan Tokoh Katalisator Kemandirian Pengusaha Ultra Mikro di detikcom Awards 2026 atas program pemberdayaan Mekaar.",
-  "date": "20 November 2026",
-  "image": "assets/img/dirut-pnm-raih-penghargaan-katalisator-umkm-ultra-mikro.jpg",
-  "imageV": "mwobc2i0",
-  "tags": [
-   "PNM",
-   "Mekaar",
-   "UMKM",
-   "Ultra Mikro"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479345-dirut-pnm-jadi-sosok-katalisator-kemandirian-pengusaha-ultra-mikro"
- },
- {
-  "slug": "akra-akuisisi-saham-apr-dari-bp-rp257-miliar-non-material",
-  "category": "Aksi Korporasi",
-  "title": "AKRA Akuisisi Saham APR dari BP Rp257 Miliar: [Non-Material]",
-  "deck": "AKR Corporindo menjelaskan ke bursa bahwa pembelian sisa 49,9% saham APR dari BP senilai Rp257,4 miliar, yang menaikkan kepemilikannya jadi 100%, tidak memenuhi kriteria transaksi material.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AKRA",
-   "akuisisi",
-   "APR",
-   "BP Global Investments"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2ca952935a_4ecd2c6114.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smkm-koreksi-lbrpe-bondra-uji-pratama-ternyata-pegang-4-99",
-  "category": "Aksi Korporasi",
-  "title": "SMKM [Koreksi] LBRPE: Bondra Uji Pratama Ternyata Pegang 4,99%",
-  "deck": "SMKM menjawab permintaan penjelasan BEI soal data pemegang saham, mengakui kekeliruan dan mengungkap pemegang 4,99% saham yang sebelumnya tidak tercatat.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMKM",
-   "LBRPE",
-   "pemegang saham",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b795dbe7e7_c9405a0da9.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkpu-adhi-17-november-digugat-dua-kreditur-ke-pn-jakpus",
-  "category": "Aksi Korporasi",
-  "title": "PKPU ADHI 17 November: [Digugat] Dua Kreditur ke PN Jakpus",
-  "deck": "PT Atap Perkasa dan PT Satek Aire Indonesia mengajukan permohonan PKPU terhadap ADHI ke Pengadilan Niaga PN Jakarta Pusat, perkara terdaftar 17 November 2026.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "PKPU",
-   "Adhi Karya",
-   "Pengadilan Niaga"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8141a1a2c1_4dff092c7c.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-viva-17-november-direksi-komisaris-diangkat-lagi-5-tahun",
-  "category": "Aksi Korporasi",
-  "title": "RUPST VIVA 17 November: [Direksi-Komisaris] Diangkat Lagi 5 Tahun",
-  "deck": "RUPST VIVA menyetujui laporan tahunan 2025 dan mengangkat kembali seluruh direksi serta komisaris untuk periode lima tahun berikutnya.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VIVA",
-   "RUPST",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6d92651a5f_417dcb8ba0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-inov-28-desember-divestasi-45-8-saham-urecel-ke-cip",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB INOV 28 Desember: [Opini Wajar] Divestasi Urecel Rp258 M",
-  "deck": "Penilai independen KJPP Yufrizal, Deny Kamal dan Rekan menyatakan rencana penjualan 45,8% saham Urecel ke CIP Capital senilai Rp258,16 miliar wajar. RUPSLB persetujuan tetap digelar 28 Desember 2026.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INOV",
-   "RUPSLB",
-   "Divestasi",
-   "Transaksi Material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c537c346c8_0ebdc3e2d9.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-flmc-investor-futura-living-serap-78-1-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD FLMC: Investor [Futura Living] Serap 78,1 Juta Saham",
-  "deck": "FLMC menerbitkan 78.125.000 saham baru tanpa hak memesan efek terlebih dahulu kepada PT Futura Living Investama di Rp100 per saham untuk menambal ekuitas negatif Rp2,59 miliar.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "PMTHMETD",
-   "RUPSLB",
-   "ekuitas negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f692e71c37_fbfcbce699.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-flmc-28-desember-jadwal-dps-3-desember-panggilan-4-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 28 Desember: [Jadwal] DPS 3 Desember, Panggilan 4 Desember",
-  "deck": "FLMC jadwalkan RUPSLB 28 Desember 2026 di Bandung; DPS 3 Desember, batas usul agenda pemegang saham 24 November.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "RUPSLB",
-   "PMTHMETD",
-   "jadwal RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f8fb48918f_decf44c43d.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bbca-rp35-per-saham-cair-16-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BBCA Rp35 per Saham, [Cair] 16 Desember 2026",
-  "deck": "BCA akan membagikan dividen interim kuartal IV 2026 sebesar Rp35 per saham, total Rp4,29 triliun, dibayar 16 Desember 2026.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBCA",
-   "dividen interim",
-   "Bank Central Asia",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/b5d4767f9c_391a07aa69.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-elsa-rp84-5-miliar-lanjutan-fase-ii-mulai-20-november",
-  "category": "Aksi Korporasi",
-  "title": "Buyback ELSA Rp84,5 Miliar: [Lanjutan] Fase II Mulai 20 November",
-  "deck": "Elnusa mengalokasikan hingga Rp84,5 miliar untuk pembelian kembali saham fase II pada 20 November 2026 hingga 19 Februari 2027, memakai sisa dana program sebelumnya.",
-  "date": "19 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ELSA",
-   "buyback",
-   "pembelian kembali saham",
-   "Elnusa"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/006ce46e72_cf90890ba9.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -1263,6 +1263,33 @@ var ARTICLES = [
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
+  "slug": "folk-sumber-garam-pratama-jual-82-5-juta-saham-suara-ke-11",
+  "category": "Aksi Korporasi",
+  "title": "FOLK: Sumber Garam Pratama [Jual] 82,5 Juta Saham, Suara ke 11%",
+  "deck": "Sumber Garam Pratama menjual 82,5 juta saham FOLK secara tidak langsung pada 24 November 2026 seharga Rp101 per saham, hak suaranya turun dari 13,02 persen menjadi 11,00 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 November 2026",
+  "isoDate": "2026-11-27T15:03:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-9886-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FOLK",
+  "tags": [
+   "FOLK",
+   "Multi Garam Utama",
+   "kepemilikan saham",
+   "divestasi"
+  ],
+  "body": [
+   "PT Sumber Garam Pratama melaporkan ke Otoritas Jasa Keuangan (OJK) bahwa pihaknya menjual 82.538.200 saham PT Multi Garam Utama Tbk (FOLK) secara tidak langsung pada 24 November 2026. Transaksi dilakukan pada harga Rp101 per saham dengan tujuan divestasi, sesuai laporan kepemilikan saham yang disampaikan melalui Kustodian Sentral Efek Indonesia pada 27 November 2026.",
+   "Dengan penjualan ini, jumlah saham FOLK yang dimiliki Sumber Garam Pratama berkurang dari 532.699.419 unit menjadi 450.161.219 unit, turun sekitar 15,5 persen dari kepemilikan sebelumnya. Akibatnya, hak suara Sumber Garam Pratama di FOLK ikut turun dari 13,02 persen menjadi 11,00 persen. Pelapor tercatat bukan anggota direksi maupun dewan komisaris FOLK, melainkan pemegang saham tersendiri."
+  ],
+  "fotoAdegan": "Workers shoveling piles of white salt crystals in an open-air evaporation pond under bright sunlight",
+  "takeaway": "Laporan ini condong negatif karena porsi yang dilepas cukup besar, sekitar 15,5 persen dari total saham Sumber Garam Pratama di FOLK, dan hak suaranya turun dari 13,02 persen menjadi 11,00 persen akibat transaksi ini. Transaksi semacam ini murni perpindahan saham antar pemegang di pasar sekunder, bukan penerbitan saham baru, sehingga tidak langsung mengubah ekuitas, laba per saham, atau jumlah saham beredar perusahaan, tetapi tetap relevan karena menunjukkan berkurangnya konsentrasi kepemilikan salah satu pemegang saham utama. Pelaku pasar biasanya mencermati pergeseran seperti ini karena perubahan hak suara pemegang saham besar bisa memengaruhi komposisi pengendalian dan porsi saham yang beredar bebas di pasar. Yang perlu dipantau selanjutnya adalah apakah Sumber Garam Pratama melanjutkan pengurangan kepemilikannya atau berhenti di level 11,00 persen, serta apakah menyusul laporan keterbukaan lanjutan yang menjelaskan alasan di balik divestasi ini.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "kkgi-kuartal-iii-2026-laba-bersih-naik-ke-us-11-6-juta-laba",
   "category": "Aksi Korporasi",
   "title": "KKGI Kuartal III 2026: Laba Bersih Naik ke US$11,6 Juta [Laba]",

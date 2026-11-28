@@ -687,6 +687,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "folk-sumber-garam-pratama-jual-82-5-juta-saham-suara-ke-11",
+  "category": "Aksi Korporasi",
+  "title": "FOLK: Sumber Garam Pratama [Jual] 82,5 Juta Saham, Suara ke 11%",
+  "deck": "Sumber Garam Pratama menjual 82,5 juta saham FOLK secara tidak langsung pada 24 November 2026 seharga Rp101 per saham, hak suaranya turun dari 13,02 persen menjadi 11,00 persen.",
+  "date": "27 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FOLK",
+   "Multi Garam Utama",
+   "kepemilikan saham",
+   "divestasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-9886-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kkgi-kuartal-iii-2026-laba-bersih-naik-ke-us-11-6-juta-laba",
   "category": "Aksi Korporasi",
   "title": "KKGI Kuartal III 2026: Laba Bersih Naik ke US$11,6 Juta [Laba]",
@@ -6476,22 +6492,6 @@ var ARTICLES = [
    "Laporan Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/173a40d8b4_9565aa78ff.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-bima-dijadwalkan-29-desember-agenda-diumumkan-7-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BIMA Dijadwalkan 29 Desember: [Agenda] Diumumkan 7 Desember",
-  "deck": "RUPSLB Primarindo (BIMA) digelar 29 Desember 2026, DPS dicatat 4 Desember, agenda resmi baru diumumkan 7 Desember 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIMA",
-   "RUPSLB",
-   "Primarindo Asia Infrastructure",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/23a728f1fd_59ad095588.pdf",
   "sourceLabel": "IDX"
  }
 ];

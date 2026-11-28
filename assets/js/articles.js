@@ -55,7 +55,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah soal tenggat: fasilitas keringanan bea masuk Uni Eropa untuk produk Indonesia, GSP, berakhir akhir tahun ini, sementara kesepakatan penggantinya, IEU-CEPA, baru ditargetkan berlaku 1 Januari 2027 dan masih menunggu proses hukum serta ratifikasi di parlemen kedua pihak. Yang terdampak langsung adalah eksportir Indonesia yang selama ini menikmati tarif rendah ke pasar Uni Eropa, serta industri sawit dan nikel yang pembahasan aturannya disebut berjalan terpisah dan belum tuntas. Arahnya terlihat seperti perlombaan melawan waktu, pemerintah mendorong penyelesaian secepat mungkin agar tidak ada celah tanpa fasilitas tarif preferensi, dan dorongan ini makin kuat karena berbarengan dengan negosiasi tarif dengan Amerika Serikat. Yang perlu dipantau adalah apakah proses ratifikasi di Parlemen Eropa dan DPR benar-benar tuntas sebelum akhir tahun ini, karena jika molor, eksportir bisa terkena tarif lebih tinggi untuk sementara sebelum IEU-CEPA resmi berlaku.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "harga-emas-antam-hari-ini-rp2-514-000-per-gram",

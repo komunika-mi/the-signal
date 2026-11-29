@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "IpWMGo4z3e8",
+  "title": "Presiden Prabowo Ungkap Dugaan Kebocoran Rp15.000 Triliun",
+  "category": "Makroekonomi",
+  "program": "Kabar Khusus",
+  "summary": "Presiden Prabowo Subianto mengkritik keras penyimpangan sistem ekonomi dan politik Indonesia, termasuk dugaan kebocoran anggaran negara yang disebut mencapai Rp15.000 triliun selama 34 tahun terakhir.",
+  "takeaway": "Klaim kebocoran anggaran dalam jumlah sebesar ini relevan bagi pembaca ekonomi karena menyangkut skala persoalan tata kelola fiskal negara, meski angka tersebut masih perlu ditelusuri sumber dan dasar hitungannya.",
+  "terbit": "2026-11-29T17:14:42+00:00"
+ },
+ {
   "id": "-zjywxvG_z4",
   "title": "PT Bhineka Usada Raya Perluas Distribusi Obat ke 38 Provinsi",
   "category": "Industri",

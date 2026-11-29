@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IpWMGo4z3e8",
+  "title": "Presiden Prabowo Ungkap Dugaan Kebocoran Rp15.000 Triliun",
+  "category": "Makroekonomi",
+  "program": "Kabar Khusus",
+  "summary": "Presiden Prabowo Subianto mengkritik keras penyimpangan sistem ekonomi dan politik Indonesia, termasuk dugaan kebocoran anggaran negara yang disebut mencapai Rp15.000 triliun selama 34 tahun terakhir.",
+  "takeaway": "Klaim kebocoran anggaran dalam jumlah sebesar ini relevan bagi pembaca ekonomi karena menyangkut skala persoalan tata kelola fiskal negara, meski angka tersebut masih perlu ditelusuri sumber dan dasar hitungannya."
+ },
+ {
   "id": "-zjywxvG_z4",
   "title": "PT Bhineka Usada Raya Perluas Distribusi Obat ke 38 Provinsi",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Presiden Prabowo Subianto menyaksikan penandatanganan 35 kesepakatan baru antara Indonesia dan China sebagai bagian dari upaya memperkuat hubungan bilateral kedua negara.",
   "takeaway": "Deretan kesepakatan bilateral ini berpotensi membuka peluang baru bagi kerja sama dagang dan investasi Indonesia dengan China."
- },
- {
-  "id": "TJE4kQXDs1M",
-  "title": "UMP DKI Jakarta Naik 7,1 Persen",
-  "category": "Ketenagakerjaan",
-  "program": "Apa Kabar Indonesia Pagi",
-  "summary": "Upah Minimum Provinsi DKI Jakarta resmi naik 7,1 persen. Kenaikan ini disambut pekerja, namun pengusaha menyoroti dampaknya terhadap biaya operasional usaha.",
-  "takeaway": "Kenaikan UMP berdampak langsung pada daya beli pekerja dan struktur biaya tenaga kerja perusahaan di Jakarta."
  }
 ];

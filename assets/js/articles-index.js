@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global",
+  "category": "Industri",
+  "title": "RI Didorong Jadi Bagian Rantai Pasok [Konstruksi] Global",
+  "deck": "LPJK Kementerian PU mendorong industri konstruksi nasional naik kelas dari sekadar pasar menjadi pemain rantai pasok global, saat membuka BDExpo 2026 di Jakarta.",
+  "date": "29 November 2026",
+  "image": "assets/img/ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global.jpg",
+  "imageV": "mx23jlhu",
+  "tags": [
+   "konstruksi",
+   "pameran dagang",
+   "rantai pasok",
+   "LPJK"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481037-lpjk-kementerian-pu-ajak-industri-konstruksi-nasional-masuk-rantai-pasok-global"
+ },
+ {
+  "slug": "1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal",
+  "category": "UMKM",
+  "title": "1.050 UMKM di 20 Provinsi Didampingi Raih [Sertifikasi] Halal",
+  "deck": "Maybank Syariah dan LPPOM meluncurkan program pendampingan sertifikasi halal bagi 1.050 UMKM di 20 provinsi, didanai zakat Maybank Islamic Berhad, sekaligus memberi literasi keuangan usaha.",
+  "date": "29 November 2026",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "imageV": "mx23jlz6",
+  "tags": [
+   "UMKM",
+   "sertifikasi halal",
+   "Maybank Syariah",
+   "LPPOM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481026-dorong-umkm-go-global-1050-pelaku-usaha-dapat-bantuan-sertifikasi-halal"
+ },
+ {
   "slug": "toba-teken-jv-energi-terbarukan-dengan-pln-nr-saham-65-35",
   "category": "Aksi Korporasi",
   "title": "TOBA Teken [JV] Energi Terbarukan dengan PLN NR, Saham 65:35",
@@ -6462,38 +6496,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2d7837a6dc_fe7d0f6b13.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "wifi-investasi-sukses-bersama-tambah-saham-suara-jadi-54-42",
-  "category": "Aksi Korporasi",
-  "title": "WIFI: Sinergi Graha Kapital Jual 1,42 Miliar Saham, Suara Jadi 0%",
-  "deck": "Sinergi Graha Kapital jual seluruh 1,42 miliar saham WIFI (26,667% suara) ke Investasi Sukses Bersama, 19 Nov 2026, memastikan sumber lonjakan suara Investasi Sukses Bersama ke 54,42%.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIFI",
-   "laporan kepemilikan",
-   "Investasi Sukses Bersama",
-   "Sinergi Graha Kapital"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-4437-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-turun-lagi-ke-rp2-500-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Turun] Lagi ke Rp2.500.000/Gram",
-  "deck": "Harga emas batangan Antam turun Rp11.000 menjadi Rp2.500.000 per gram pada 20 November 2026, sementara harga buyback ikut melemah ke Rp2.145.000 per gram.",
-  "date": "20 November 2026",
-  "image": "assets/img/harga-emas-antam-turun-lagi-ke-rp2-500-000-gram.jpg",
-  "imageV": "mwopgsbl",
-  "tags": [
-   "emas",
-   "antam",
-   "harga emas",
-   "logam mulia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479367-merosot-lagi-harga-emas-antam-hari-ini-20-november-2026-rp2500000-per-gram"
  }
 ];

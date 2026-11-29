@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global",
+  "category": "Industri",
+  "title": "RI Didorong Jadi Bagian Rantai Pasok [Konstruksi] Global",
+  "deck": "LPJK Kementerian PU mendorong industri konstruksi nasional naik kelas dari sekadar pasar menjadi pemain rantai pasok global, saat membuka BDExpo 2026 di Jakarta.",
+  "image": "assets/img/ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T23:05:54+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481037-lpjk-kementerian-pu-ajak-industri-konstruksi-nasional-masuk-rantai-pasok-global",
+  "tags": [
+   "konstruksi",
+   "pameran dagang",
+   "rantai pasok",
+   "LPJK"
+  ],
+  "body": [
+   "Pameran gabungan Homelife Indonesia Series 2026 berlangsung di JIExpo Kemayoran, Jakarta, pada 25 hingga 28 November 2026, dengan lebih dari 1.500 peserta dari berbagai negara. Dalam pembukaan salah satu pameran di dalamnya, BDExpo yang berfokus pada konstruksi, Ketua Lembaga Pengembangan Jasa Konstruksi (LPJK) Kementerian Pekerjaan Umum, Insannul Kamil, menyampaikan bahwa Indonesia perlu bergeser dari sekadar menjadi pasar bagi produk dan teknologi konstruksi asing. Ia menekankan pentingnya pelaku usaha dalam negeri ikut masuk ke pengembangan industri dan rantai pasok konstruksi dunia, bukan hanya jadi pembeli.",
+   "Ajang ini sebenarnya merupakan gabungan enam pameran yang digelar bersamaan, yaitu Indonesia Homelife Expo, BDExpo untuk sektor konstruksi, DeFu Expo untuk furnitur, AES Indonesia untuk elektronik, INTEX untuk tekstil, serta ABC & MOM Expo. Selain itu, penyelenggara juga menyertakan dua pameran pendamping, Jakarta Pet Expo dan Jakarta Audio Video & Music Expo, sehingga satu lokasi pameran mencakup banyak sektor sekaligus.",
+   "Direktur Utama PT Meorient Exhibition International, Larissa Zhou, menyebut rangkaian pameran ini ditujukan untuk mempererat hubungan bisnis antara Indonesia dan China. Untuk mendukung tujuan itu, penyelenggara menyediakan program pertemuan bisnis atau business matching yang mempertemukan peserta pameran dengan calon pembeli secara lebih terarah, bukan sekadar membuka stan dan menunggu pengunjung.",
+   "Penyelenggara berharap pameran ini bisa membuka jaringan distribusi baru dan kemitraan dagang, baik bagi pelaku usaha lokal maupun peserta dari luar negeri. Namun sejauh ini yang terkonfirmasi dari acara tersebut baru sebatas ajakan dan fasilitasi pertemuan dagang, belum ada kesepakatan bisnis atau nilai transaksi yang disebutkan secara spesifik."
+  ],
+  "fotoAdegan": "Large convention hall with construction equipment and building material displays, visitors walking between exhibitor booths, bright industrial lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/29/6b0c4c8cb4025-pt-meorient-exhibition-international-telah-menggelar-homelife-indonesia-series-2026-pada-2528-november-2026-di-jiexpo-kemayoran-jakarta_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari berita ini bukan kebijakan baru, melainkan ajakan. Ketua LPJK Kementerian PU meminta industri konstruksi dalam negeri naik level, dari sekadar pembeli produk dan teknologi asing menjadi pemasok yang ikut masuk ke rantai produksi global. Pihak yang berpotensi terdampak adalah perusahaan konstruksi dan produsen material lokal yang ikut BDExpo, serta mitra dagang dari luar negeri, termasuk China, yang disebut penyelenggara sebagai salah satu fokus kerja sama. Berita ini belum menyebut langkah konkret untuk mewujudkan ajakan tersebut, misalnya standar sertifikasi produk, target nilai ekspor, atau skema pembiayaan agar pelaku usaha lokal benar-benar bisa menembus rantai pasok dunia. Yang perlu dipantau adalah apakah LPJK Kementerian PU menerbitkan program atau aturan turunan setelah BDExpo 2026 ini, sebab tanpa itu pernyataan pembukaan pameran baru sebatas target, belum menjadi arah kebijakan yang bisa diukur.",
+  "imageV": "mx23jlhu"
+ },
+ {
+  "slug": "1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal",
+  "category": "UMKM",
+  "title": "1.050 UMKM di 20 Provinsi Didampingi Raih [Sertifikasi] Halal",
+  "deck": "Maybank Syariah dan LPPOM meluncurkan program pendampingan sertifikasi halal bagi 1.050 UMKM di 20 provinsi, didanai zakat Maybank Islamic Berhad, sekaligus memberi literasi keuangan usaha.",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T22:11:30+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481026-dorong-umkm-go-global-1050-pelaku-usaha-dapat-bantuan-sertifikasi-halal",
+  "tags": [
+   "UMKM",
+   "sertifikasi halal",
+   "Maybank Syariah",
+   "LPPOM"
+  ],
+  "body": [
+   "Maybank Syariah melalui program Lighting Up 1,000 Halal Opportunities bekerja sama dengan LPPOM untuk mendampingi 1.050 pelaku usaha mikro, kecil, dan menengah di 20 provinsi dalam mengurus sertifikasi halal. Program ini resmi diluncurkan di Bali pada 27 November 2026. Yang membedakannya, bantuan tidak berhenti di selembar sertifikat, tetapi juga mencakup bimbingan teknis dan literasi keuangan agar UMKM lebih siap menjalankan usahanya, termasuk membuka peluang ke pasar global.",
+   "Pembagian perannya jelas. LPPOM mendampingi proses sertifikasi serta penerapan Sistem Jaminan Produk Halal, yakni sistem internal yang membantu pelaku usaha menjaga kehalalan produksinya secara konsisten, bukan hanya saat diperiksa sekali waktu. Di sisi lain, Maybank Syariah menyediakan fasilitas pendanaan dan pelatihan pengelolaan usaha. Seluruh program ini dibiayai dari dana zakat Maybank Islamic Berhad, induk syariah Maybank yang menghimpun dana sosial keagamaan dari nasabahnya.",
+   "Direktur Utama LPPOM Muti Arintawati menegaskan bahwa sertifikasi halal bukan sekadar kewajiban administratif, melainkan fondasi untuk membangun kepercayaan konsumen. Karena itu, menurutnya, pelaku usaha perlu benar-benar didampingi, bukan hanya diingatkan soal kewajiban. Head Sharia Wealth & Halal Ecosystem Maybank Indonesia Azady Jamaluddin menambahkan, pendampingan ini penting untuk menyiapkan UMKM yang belum siap sebelum mereka didorong menyasar pasar yang lebih luas, termasuk pasar internasional.",
+   "Program ini hadir sebagai respons atas kesulitan yang kerap dihadapi UMKM, yakni minimnya pemahaman prosedur sertifikasi dan keterbatasan biaya untuk mengurusnya sendiri. Dengan pendekatan yang memadukan sertifikasi, pendanaan, dan pelatihan usaha, inisiatif ini diarahkan untuk memperluas jangkauan produk UMKM, baik di pasar domestik maupun ekspor."
+  ],
+  "fotoAdegan": "Small food stall vendor arranging packaged snacks on a shelf in a modest Indonesian kitchen workshop, morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/29/6b0c3fd0591ea-maybank-syariah-melalui-program-lighting-up-1000-halal-opportunities-berkolaborasi-dengan-lppom-untuk-memfasilitasi-sertifikasi-halal-bagi-1050-umkm-di-20-provinsi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini, 1.050 UMKM di 20 provinsi kini punya jalur bantuan sertifikasi halal yang lebih lengkap, bukan cuma sertifikat, tapi juga pendampingan teknis dan bimbingan mengelola keuangan usaha, dan semuanya dibiayai dari dana zakat Maybank Islamic Berhad, bukan dari anggaran negara. Pihak yang jelas terdampak adalah pelaku UMKM yang selama ini kesulitan menanggung biaya dan memahami prosedur sertifikasi halal sendirian, terutama yang berpotensi menyasar pasar luar negeri. Arahnya menunjukkan lembaga keuangan syariah mulai mengambil peran aktif mengisi celah pendampingan yang selama ini jadi beban UMKM sendiri, lewat dana sosial keagamaan ketimbang insentif pemerintah. Yang belum terjawab dari berita ini adalah target waktu penyelesaian sertifikasi untuk 1.050 UMKM tersebut, dan apakah model pembiayaan berbasis zakat semacam ini akan diikuti bank syariah lain, sehingga belum bisa dipastikan apakah ini langkah sekali jalan atau awal dari pola pembiayaan baru untuk UMKM halal.",
+  "imageV": "mx23jlz6"
+ },
+ {
   "slug": "toba-teken-jv-energi-terbarukan-dengan-pln-nr-saham-65-35",
   "category": "Aksi Korporasi",
   "title": "TOBA Teken [JV] Energi Terbarukan dengan PLN NR, Saham 65:35",

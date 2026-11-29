@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta",
+  "category": "Perbankan",
+  "title": "BNI Tawarkan Promo Nataru, Hemat hingga [Rp2,6 Juta]",
+  "deck": "BNI menghadirkan promo QRIS wondr dan Kartu BNI selama Natal 2026 dan Tahun Baru 2027, dengan potensi hemat hingga Rp2,6 juta per nasabah.",
+  "image": "assets/img/bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T08:16:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480945-bni-hadirkan-promo-qris-wondr-dan-kartu-bni-dengan-penghematan-hingga-rp26-juta",
+  "tags": [
+   "BNI",
+   "wondr by BNI",
+   "QRIS",
+   "promo Nataru"
+  ],
+  "body": [
+   "PT Bank Negara Indonesia (Persero) Tbk menggelar rangkaian promo transaksi menjelang Natal 2026 dan Tahun Baru 2027. Lewat pembayaran QRIS di aplikasi wondr by BNI dan Kartu BNI, nasabah bisa mendapat potongan harga atau cashback setiap hari sepanjang program, dengan total potensi penghematan sampai Rp2,6 juta. Corporate Secretary BNI Okki Rushartomo menyebut promo ini sebagai cara perseroan memudahkan transaksi nasabah sekaligus menekan pengeluaran selama musim liburan.",
+   "Program berlangsung sejak 25 November 2026 hingga 10 Januari 2027 dan mencakup kebutuhan kuliner, hampers, fesyen, kecantikan, hiburan, belanja harian, hingga perjalanan wisata. Untuk kuliner, diskon berlaku di Gyu-Kaku, Bandar Djakarta, Dapur Solo, Imperial Group, J.CO, MAXX Coffee, Raa Cha, Remboelan, TaWan, dan TWG Tea. Untuk belanja kebutuhan sehari-hari, potongan tersedia di ASTRO, Diamond, Farmers Market, GrandLucky, Hypermart, Lotte Mart, Ranch Market, Segari, Super Indo, dan The Foodhall.",
+   "BNI juga menyiapkan promo khusus untuk anak-anak lewat pembayaran QRIS wondr yang sumber dananya dari tabungan wondrZ, atau lewat Kartu Debit wondrZ. Nasabah bisa mendapat harga spesial Rp8.000 di Fore, CGV, dan Cinépolis, diskon Rp80.000 di BXSea, serta bonus 100.000 Tizo di Timezone. Orang tua yang membuka tabungan wondrZ untuk anaknya lewat aplikasi wondr berkesempatan mendapat cashback sampai Rp180.000.",
+   "Bagi masyarakat yang belum menjadi nasabah BNI, bank ini menawarkan cashback sampai Rp1,4 juta bagi yang membuka rekening lewat aplikasi wondr selama periode program berlangsung."
+  ],
+  "fotoAdegan": "Customers queuing at a busy café counter during a holiday evening, one tapping a smartphone near a payment terminal, warm string lights",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/29/6b0b7a5264251-bni-hadirkan-promo-qris-wondr-dan-kartu-bni_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah skema promo tahunan BNI untuk musim Nataru, dengan nilai potensi hemat sampai Rp2,6 juta per nasabah dan masa berlaku yang cukup panjang, dari 25 November 2026 sampai 10 Januari 2027. Yang terdampak langsung adalah pengguna aplikasi wondr dan pemegang Kartu BNI, termasuk anak-anak lewat tabungan wondrZ, serta calon nasabah baru yang didorong membuka rekening dengan cashback sampai Rp1,4 juta. Berita ini baru memuat daftar promo dan nilainya, belum ada angka soal target jumlah nasabah baru atau kenaikan transaksi yang diharapkan BNI dari program ini, jadi belum bisa disimpulkan apakah ini sekadar rutinitas tahunan atau bagian dari upaya memperbesar basis pengguna wondr di tengah makin ramainya persaingan aplikasi perbankan digital. Yang perlu dicermati adalah laporan kinerja digital banking BNI pada kuartal berikutnya, untuk melihat apakah jumlah pengguna wondr dan volume transaksi QRIS memang naik signifikan setelah program ini selesai.",
+  "imageV": "mx1al4r2"
+ },
+ {
   "slug": "kawasan-industri-terintegrasi-dongkrak-ekspor-ri",
   "category": "Industri",
   "title": "Kawasan Industri [Terintegrasi] Dongkrak Ekspor RI",

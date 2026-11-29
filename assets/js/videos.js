@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "-zjywxvG_z4",
+  "title": "PT Bhineka Usada Raya Perluas Distribusi Obat ke 38 Provinsi",
+  "category": "Industri",
+  "program": "Inspirasi Pagi",
+  "summary": "PT Bhineka Usada Raya mengembangkan produk farmasi, termasuk obat antimalaria, dan memperluas jaringan distribusinya ke hampir 38 provinsi di Indonesia setiap tahun.",
+  "takeaway": "Menggambarkan dinamika industri farmasi dalam negeri dan upaya perluasan rantai distribusi obat yang berdampak pada akses kesehatan masyarakat.",
+  "terbit": "2026-11-29T01:57:38+00:00"
+ },
+ {
   "id": "ezWMNA2SFaw",
   "title": "Elon Musk Bagi-Bagi Saham SpaceX ke Anak-Anak di AS",
   "category": "Pasar Modal",

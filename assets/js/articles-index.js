@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta",
+  "category": "Perbankan",
+  "title": "BNI Tawarkan Promo Nataru, Hemat hingga [Rp2,6 Juta]",
+  "deck": "BNI menghadirkan promo QRIS wondr dan Kartu BNI selama Natal 2026 dan Tahun Baru 2027, dengan potensi hemat hingga Rp2,6 juta per nasabah.",
+  "date": "29 November 2026",
+  "image": "assets/img/bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta.jpg",
+  "imageV": "mx1al4r2",
+  "tags": [
+   "BNI",
+   "wondr by BNI",
+   "QRIS",
+   "promo Nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480945-bni-hadirkan-promo-qris-wondr-dan-kartu-bni-dengan-penghematan-hingga-rp26-juta"
+ },
+ {
   "slug": "kawasan-industri-terintegrasi-dongkrak-ekspor-ri",
   "category": "Industri",
   "title": "Kawasan Industri [Terintegrasi] Dongkrak Ekspor RI",
@@ -6476,22 +6493,6 @@ var ARTICLES = [
    "Rapat Umum Pemegang Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/afea0a66f9_a112b372bc.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bfin-26-november-laba-bersih-9m26-naik-12-5",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BFIN 26 November: [Laba Bersih] 9M26 Naik 12,5%",
-  "deck": "BFI Finance memaparkan materi public expose tahunan: laba bersih 9M26 naik 12,5 persen jadi Rp1,313 triliun, NPF membaik ke 1,33 persen.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BFIN",
-   "Public Expose",
-   "BFI Finance",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/173a40d8b4_9565aa78ff.pdf",
   "sourceLabel": "IDX"
  }
 ];

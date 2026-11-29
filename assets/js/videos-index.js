@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "-zjywxvG_z4",
+  "title": "PT Bhineka Usada Raya Perluas Distribusi Obat ke 38 Provinsi",
+  "category": "Industri",
+  "program": "Inspirasi Pagi",
+  "summary": "PT Bhineka Usada Raya mengembangkan produk farmasi, termasuk obat antimalaria, dan memperluas jaringan distribusinya ke hampir 38 provinsi di Indonesia setiap tahun.",
+  "takeaway": "Menggambarkan dinamika industri farmasi dalam negeri dan upaya perluasan rantai distribusi obat yang berdampak pada akses kesehatan masyarakat."
+ },
+ {
   "id": "ezWMNA2SFaw",
   "title": "Elon Musk Bagi-Bagi Saham SpaceX ke Anak-Anak di AS",
   "category": "Pasar Modal",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Apa Kabar Indonesia Pagi",
   "summary": "Upah Minimum Provinsi DKI Jakarta resmi naik 7,1 persen. Kenaikan ini disambut pekerja, namun pengusaha menyoroti dampaknya terhadap biaya operasional usaha.",
   "takeaway": "Kenaikan UMP berdampak langsung pada daya beli pekerja dan struktur biaya tenaga kerja perusahaan di Jakarta."
- },
- {
-  "id": "_YRrGstgoH4",
-  "title": "KSPI: UMP 2027 Belum Cukupi Kebutuhan Hidup Layak di Jakarta",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Pagi",
-  "summary": "KSPI menilai Upah Minimum Provinsi 2027 Jakarta belum cukup menutupi kebutuhan hidup layak pekerja, mengingat tingginya biaya hidup di Ibu Kota.",
-  "takeaway": "Pandangan serikat pekerja ini memberi gambaran soal kesenjangan antara kebijakan pengupahan dan realitas biaya hidup pekerja."
  }
 ];

@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "toba-teken-jv-energi-terbarukan-dengan-pln-nr-saham-65-35",
+  "category": "Aksi Korporasi",
+  "title": "TOBA Teken [JV] Energi Terbarukan dengan PLN NR, Saham 65:35",
+  "deck": "TBS Energi Utama lewat anak usaha PT WWE mendirikan perusahaan patungan bersama PLN NR untuk bisnis energi terbarukan, dengan kepemilikan saham 65 persen dan 35 persen.",
+  "date": "29 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "energi terbarukan",
+   "joint venture",
+   "PLN"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261129_TOBA_E019_fc17cf79-f81e-4fd9-9bd3-fde3808277e2-20261129161205.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "baru-6-hari-dilantik-komisaris-independen-bayan-mundur",
   "category": "Energi",
   "title": "Baru 6 Hari Dilantik, Komisaris Independen Bayan [Mundur]",
@@ -6479,21 +6495,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/479367-merosot-lagi-harga-emas-antam-hari-ini-20-november-2026-rp2500000-per-gram"
- },
- {
-  "slug": "neraca-pembayaran-ri-surplus-tipis-di-triwulan-iii-2026",
-  "category": "Makroekonomi",
-  "title": "Neraca Pembayaran RI [Surplus] Tipis di Triwulan III 2026",
-  "deck": "Neraca pembayaran Indonesia berbalik surplus 0,1 miliar dolar AS pada triwulan III 2026, ditopang perbaikan neraca dagang; cadangan devisa naik ke 146,3 miliar dolar AS.",
-  "date": "20 November 2026",
-  "image": "assets/img/petani-sawah.jpg",
-  "tags": [
-   "Neraca Pembayaran",
-   "Bank Indonesia",
-   "Cadangan Devisa",
-   "Ekspor"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825526.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

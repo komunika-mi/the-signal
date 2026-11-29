@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "toba-teken-jv-energi-terbarukan-dengan-pln-nr-saham-65-35",
+  "category": "Aksi Korporasi",
+  "title": "TOBA Teken [JV] Energi Terbarukan dengan PLN NR, Saham 65:35",
+  "deck": "TBS Energi Utama lewat anak usaha PT WWE mendirikan perusahaan patungan bersama PLN NR untuk bisnis energi terbarukan, dengan kepemilikan saham 65 persen dan 35 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T16:12:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261129_TOBA_E019_fc17cf79-f81e-4fd9-9bd3-fde3808277e2-20261129161205.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "energi terbarukan",
+   "joint venture",
+   "PLN"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) melaporkan bahwa anak usahanya, PT WWE, bersama PT PLN NR mendirikan perusahaan patungan bernama PT Tirta Nusantara Sumedang Energi, atau nama lain yang nanti disetujui Kementerian Hukum, untuk mengembangkan bisnis energi terbarukan. Kedua pihak juga menandatangani perjanjian pemegang saham pada 27 November 2026 yang mengatur hak dan kewajiban masing-masing di perusahaan patungan tersebut, yang dalam dokumen disebut SPC.",
+   "Struktur modal SPC saat pendirian terbagi menjadi 71.500 saham milik PT WWE dengan nilai nominal Rp1 juta per saham, setara Rp71,5 miliar atau 65 persen kepemilikan, dan 38.500 saham milik PT PLN NR senilai Rp38,5 miliar atau 35 persen kepemilikan. Perjanjian itu juga mengatur mekanisme advance share subscription, yaitu uang muka setoran modal yang bisa dikonversi menjadi saham baru kalau SPC membutuhkan pendanaan tambahan di kemudian hari, dengan syarat penerbitan saham baru itu tidak boleh mengubah persentase kepemilikan masing-masing pihak. Perjanjian pemegang saham ini baru berlaku efektif setelah akta pendirian SPC disahkan oleh Menteri Hukum.",
+   "Perseroan menegaskan bahwa pendirian SPC dan penandatanganan perjanjian ini bukan transaksi material sesuai POJK No. 17/POJK.04/2020, dan juga bukan transaksi afiliasi atau transaksi dengan benturan kepentingan sesuai POJK No. 42/POJK.04/2020. Langkah ini sejalan dengan arah bisnis TOBA yang belakangan memperluas portofolio ke energi terbarukan dan pengelolaan sampah, di luar bisnis batu bara yang selama ini jadi andalan utama perusahaan."
+  ],
+  "fotoAdegan": "Engineers inspecting small renewable energy infrastructure beside a flowing river in a hilly West Java landscape, daylight",
+  "takeaway": "Laporan ini condong positif bagi TOBA karena menambah unit usaha energi terbarukan lewat kerja sama dengan anak usaha PLN, memperkuat langkah perusahaan menjauh dari batu bara, meski nilainya yang hanya sekitar Rp110 miliar tergolong kecil dibanding skala bisnis TOBA secara keseluruhan. Pos yang tersentuh adalah struktur ekuitas, karena PT WWE menanam modal Rp71,5 miliar untuk menguasai 65 persen perusahaan patungan baru ini, sementara mekanisme advance share subscription, yaitu uang muka modal yang nanti bisa diubah jadi saham, dirancang supaya tambahan dana di masa depan tidak mengecilkan porsi kepemilikan masing-masing pihak, sehingga risiko dilusi bagi TOBA dari sisi ini kecil. Yang perlu dipantau berikutnya adalah pengesahan akta pendirian perusahaan patungan ini oleh Menteri Hukum, karena perjanjian pemegang saham baru mengikat penuh setelah pengesahan itu terbit, dan dokumen ini belum menyebutkan tanggal pastinya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "baru-6-hari-dilantik-komisaris-independen-bayan-mundur",
   "category": "Energi",
   "title": "Baru 6 Hari Dilantik, Komisaris Independen Bayan [Mundur]",

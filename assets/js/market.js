@@ -1,6 +1,6 @@
 // Data pasar harian. Dibuat otomatis - jangan diedit manual.
 var MARKET = {
- "diperbarui": "2026-11-29T04:05:52.950Z",
+ "diperbarui": "2026-11-29T07:05:50.223Z",
  "ihsg": {
   "nilai": "5.338,46",
   "delta": "▲1,84%",
@@ -21,8 +21,8 @@ var MARKET = {
  "emasRaw": 2156310.3839246677,
  "btc": {
   "nilai": "Rp1,09 M",
-  "delta": "▼1,31%",
+  "delta": "▼0,33%",
   "naik": false
  },
- "tanggalWIB": "Minggu, 29 November 2026 &middot; 11.05 WIB"
+ "tanggalWIB": "Minggu, 29 November 2026 &middot; 14.05 WIB"
 };

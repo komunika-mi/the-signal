@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta",
+  "category": "Industri",
+  "title": "Menperin Usul Mobil [Hybrid] Bebas Ganjil-Genap Jakarta",
+  "deck": "Menteri Perindustrian Sarmuji mendorong mobil hybrid dibebaskan dari ganjil-genap di Jakarta, menyusul fasilitas serupa yang sudah berlaku untuk mobil listrik.",
+  "image": "assets/img/menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-29T23:09:52.446Z",
+  "sourceUrl": "https://www.gaikindo.or.id/menteri-perindustrian-dorong-mobil-hybrid-bebas-ganjil-genap-di-jakarta/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "tags": [
+   "mobil hybrid",
+   "ganjil-genap",
+   "Kementerian Perindustrian",
+   "kendaraan rendah emisi"
+  ],
+  "body": [
+   "Menteri Perindustrian Muhammad Sarmuji mendorong agar mobil hybrid turut dibebaskan dari aturan ganjil-genap di Jakarta, menyusul fasilitas serupa yang sudah lebih dulu diberikan kepada mobil listrik berbasis baterai. Usulan ini penting bagi pembaca karena menyangkut kemungkinan perluasan insentif nonfiskal bagi kendaraan rendah emisi, yang selama ini dinilai pelaku industri otomotif masih kurang dibanding insentif fiskal seperti potongan pajak.",
+   "Sarmuji beralasan mobil hybrid, yang menggabungkan mesin bensin dengan baterai, bisa menghemat konsumsi bahan bakar sekaligus menghasilkan emisi lebih rendah dibanding kendaraan konvensional. Ia menyebut variasi kendaraan rendah emisi di Indonesia kini makin beragam, mulai dari mobil listrik, mobil hybrid, hingga kendaraan berbahan bakar campuran berkadar bioetanol tinggi.",
+   "Menurut Sarmuji, pelaku industri otomotif berharap insentif nonfiskal seperti pembebasan ganjil-genap bisa melengkapi insentif fiskal yang sudah berjalan, dengan harapan mendorong minat masyarakat membeli kendaraan rendah emisi. Saat ini, aturan ganjil-genap di Jakarta hanya mengecualikan mobil listrik berbasis baterai, sementara mobil hybrid tetap terkena pembatasan seperti kendaraan berbahan bakar fosil pada umumnya.",
+   "Sarmuji menilai perluasan insentif ini bisa membuat pelaku industri lebih bersemangat mengembangkan produk rendah emisi apabila benar diterapkan. Namun usulan tersebut masih berupa dorongan dari Kementerian Perindustrian, bukan keputusan final, sehingga penerapannya bergantung pada respons otoritas yang mengatur aturan ganjil-genap di Jakarta."
+  ],
+  "fotoAdegan": "A hybrid sedan driving through a busy Jakarta avenue at midday, motorcycles and buses sharing the lane, hazy skyline behind",
+  "fotoSumber": "https://www.gaikindo.or.id/wp-content/uploads/2026/11/sar.avif",
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "takeaway": "Yang terjadi di sini bukan perubahan aturan, melainkan usulan dari Menteri Perindustrian agar pengecualian ganjil-genap diperluas dari mobil listrik murni ke mobil hybrid. Keputusan soal ganjil-genap ada di tangan Pemprov DKI Jakarta, bukan Kementerian Perindustrian, sehingga usulan ini masih berupa harapan pelaku industri yang disuarakan Sarmuji, belum kebijakan yang berlaku. Pihak yang berpotensi terdampak kalau usulan ini disetujui adalah produsen mobil hybrid dan pemiliknya di Jakarta, yang sampai sekarang tetap kena jadwal ganjil-genap sama seperti mobil berbahan bakar fosil biasa. Yang masih perlu dipantau adalah apakah Pemprov DKI Jakarta merespons usulan ini dengan merevisi aturan ganjil-genap, karena tanpa langkah itu dorongan dari Kementerian Perindustrian baru sebatas wacana dari sisi industri.",
+  "imageV": "mx2gd8xb"
+ },
+ {
   "slug": "ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global",
   "category": "Industri",
   "title": "RI Didorong Jadi Bagian Rantai Pasok [Konstruksi] Global",

@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta",
+  "category": "Industri",
+  "title": "Menperin Usul Mobil [Hybrid] Bebas Ganjil-Genap Jakarta",
+  "deck": "Menteri Perindustrian Sarmuji mendorong mobil hybrid dibebaskan dari ganjil-genap di Jakarta, menyusul fasilitas serupa yang sudah berlaku untuk mobil listrik.",
+  "date": "30 November 2026",
+  "image": "assets/img/menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta.jpg",
+  "imageV": "mx2gd8xb",
+  "tags": [
+   "mobil hybrid",
+   "ganjil-genap",
+   "Kementerian Perindustrian",
+   "kendaraan rendah emisi"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/menteri-perindustrian-dorong-mobil-hybrid-bebas-ganjil-genap-di-jakarta/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
   "slug": "ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global",
   "category": "Industri",
   "title": "RI Didorong Jadi Bagian Rantai Pasok [Konstruksi] Global",
@@ -6479,22 +6497,6 @@ var ARTICLES = [
    "Prospek 2027"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/31e020307a_0c5653aaf4.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bfin-rp35-per-saham-cair-17-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BFIN Rp35 per Saham, [Cair] 17 Desember 2026",
-  "deck": "BFI Finance membagikan dividen interim tahun buku 2026 sebesar Rp35 per saham, total Rp516,2 miliar, dibayar 17 Desember 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BFIN",
-   "dividen interim",
-   "BFI Finance",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2d7837a6dc_fe7d0f6b13.pdf",
   "sourceLabel": "IDX"
  }
 ];

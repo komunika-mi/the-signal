@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "baru-6-hari-dilantik-komisaris-independen-bayan-mundur",
+  "category": "Energi",
+  "title": "Baru 6 Hari Dilantik, Komisaris Independen Bayan [Mundur]",
+  "deck": "Nurfaizi Suwandi mengundurkan diri dari kursi komisaris independen PT Bayan Resources Tbk, hanya enam hari setelah dilantik lewat RUPSLB.",
+  "date": "29 November 2026",
+  "image": "assets/img/baru-6-hari-dilantik-komisaris-independen-bayan-mundur.jpg",
+  "imageV": "mx1lx7js",
+  "tags": [
+   "Bayan Resources",
+   "komisaris independen",
+   "Polri",
+   "RUPSLB"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480988-baru-dilantik-6-hari-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan"
+ },
+ {
   "slug": "bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta",
   "category": "Perbankan",
   "title": "BNI Tawarkan Promo Nataru, Hemat hingga [Rp2,6 Juta]",
@@ -6478,21 +6495,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825526.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "rupslb-mari-29-desember-dps-pemegang-saham-dicatat-4-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB MARI 29 Desember: [DPS] Pemegang Saham Dicatat 4 Desember",
-  "deck": "PT Mahaka Radio Integra Tbk (MARI) menjadwalkan RUPSLB elektronik pada 29 Desember 2026, dengan pemegang saham berhak hadir dicatat per 4 Desember 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MARI",
-   "RUPSLB",
-   "Mahaka Radio Integra",
-   "Rapat Umum Pemegang Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/afea0a66f9_a112b372bc.pdf",
-  "sourceLabel": "IDX"
  }
 ];

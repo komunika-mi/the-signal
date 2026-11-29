@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "baru-6-hari-dilantik-komisaris-independen-bayan-mundur",
+  "category": "Energi",
+  "title": "Baru 6 Hari Dilantik, Komisaris Independen Bayan [Mundur]",
+  "deck": "Nurfaizi Suwandi mengundurkan diri dari kursi komisaris independen PT Bayan Resources Tbk, hanya enam hari setelah dilantik lewat RUPSLB.",
+  "image": "assets/img/baru-6-hari-dilantik-komisaris-independen-bayan-mundur.jpg",
+  "date": "29 November 2026",
+  "isoDate": "2026-11-29T14:39:37+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/480988-baru-dilantik-6-hari-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan",
+  "tags": [
+   "Bayan Resources",
+   "komisaris independen",
+   "Polri",
+   "RUPSLB"
+  ],
+  "body": [
+   "Komisaris Jenderal Polisi (Purnawirawan) Nurfaizi Suwandi mengundurkan diri dari kursi komisaris independen PT Bayan Resources Tbk, hanya enam hari setelah resmi menjabat. Pengunduran diri ini menjadi sorotan karena berkaitan dengan hubungan keluarganya dengan Kepala Kepolisian RI yang masih aktif, sehingga menyentuh soal independensi pengawasan di perusahaan tambang batu bara besar yang sahamnya diperdagangkan di bursa.",
+   "Nurfaizi baru dilantik sebagai komisaris independen lewat Rapat Umum Pemegang Saham Luar Biasa pada 23 November 2026. Enam hari berselang, tepatnya Minggu, 29 November 2026, ia menyampaikan surat pengunduran diri tertulis yang diterima di Jakarta. Dalam keterangannya, ia menyebut keputusan itu diambil secara sukarela setelah mempertimbangkan perhatian publik yang muncul sejak pengangkatannya.",
+   "Ia menegaskan kepercayaan masyarakat terhadap Polri lebih berharga dibanding jabatan apa pun yang dipegangnya, dan tidak ingin hubungan kekeluargaannya dengan Kepala Kepolisian Negara Republik Indonesia menimbulkan keraguan atas independensi institusi kepolisian. Nurfaizi juga menegaskan keputusannya bergabung dengan Bayan Resources sejak awal tidak terkait dengan jabatan siapa pun di lingkungan kepolisian.",
+   "Surat pengunduran diri telah disampaikan kepada dewan komisaris dan direksi Bayan Resources, yang selanjutnya akan dibahas dan diputuskan melalui mekanisme Rapat Umum Pemegang Saham. Nurfaizi menyatakan akan tetap menjalankan kewajibannya di perusahaan hingga proses pengunduran dirinya tuntas sesuai ketentuan yang berlaku."
+  ],
+  "fotoAdegan": "Coal stockpiles and a loading conveyor at an open-pit mining site, heavy haul trucks in the background, overcast morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/29/6b0bd4514174a-mantan-kepala-badan-reserse-kriminal-mabes-polri-komjen-pol-purn-nurfaizi-suwandi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah kursi komisaris independen di Bayan Resources kembali kosong, padahal baru diisi lewat rapat pemegang saham pada 23 November dan belum sepekan berjalan sudah ditarik lewat pengunduran diri tertanggal 29 November. Komisaris independen sendiri adalah jabatan pengawas yang menurut aturan bursa harus bebas dari hubungan dengan pemegang saham atau pejabat negara, justru agar kepentingan pemegang saham kecil terjaga dan tidak tersangkut kepentingan pihak lain. Yang langsung terdampak adalah pemegang saham dan manajemen Bayan Resources, karena susunan dewan komisaris harus disusun ulang lewat RUPS berikutnya, sementara soal hubungan keluarga dengan pejabat kepolisian jadi sorotan publik lebih dulu ketimbang soal kinerja bisnis perusahaan. Yang belum bisa dipastikan dari berita ini adalah siapa pengganti yang akan diajukan dan apakah perusahaan lain yang punya komisaris berlatar pejabat negara atau punya hubungan keluarga dengan pejabat negara aktif akan menghadapi sorotan serupa. Itu baru akan terlihat dari hasil RUPS Bayan Resources yang menentukan nama pengganti.",
+  "imageV": "mx1lx7js"
+ },
+ {
   "slug": "bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta",
   "category": "Perbankan",
   "title": "BNI Tawarkan Promo Nataru, Hemat hingga [Rp2,6 Juta]",

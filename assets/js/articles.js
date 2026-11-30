@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
+  "category": "UMKM",
+  "title": "Kemendag Latih Ulang Pengelola [56] Pasar Pascabencana Sumatra",
+  "deck": "Kemendag melatih kembali pengelola 56 pasar rakyat yang rusak akibat bencana Sumatra 2025, menjelang pasar-pasar itu rampung direvitalisasi akhir 2026.",
+  "image": "assets/img/kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T04:07:44.388Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-latih-kembali-pengelola-56-pasar-terdampak-bencana-sumatra",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "pasar rakyat",
+   "bencana Sumatra",
+   "Kemendag",
+   "revitalisasi pasar"
+  ],
+  "body": [
+   "Kementerian Perdagangan kembali melatih pengelola 56 pasar rakyat di Aceh, Sumatra Utara, dan Sumatra Barat yang rusak akibat bencana alam 2025. Pelatihan bertajuk Pembinaan Tata Kelola Pasar Rakyat ini digelar Oktober hingga November 2026, sebelum bangunan pasar yang sedang diperbaiki benar-benar selesai. Langkah ini penting bagi pedagang dan warga di daerah terdampak, karena pasar adalah tempat mereka mencari nafkah dan berbelanja, sehingga pengelolaan yang sudah siap akan menentukan seberapa cepat pasar bisa normal kembali begitu fisiknya pulih.",
+   "Menurut Kemendag, 49 dari 56 pasar yang rusak akibat bencana itu sudah selesai dibangun ulang dan siap dipakai kembali, sementara sisanya yang mengalami kerusakan ringan ditargetkan tuntas pada Desember 2026. Pembinaan ini sudah digelar tujuh kali secara hybrid dan diikuti 468 pengelola dari 117 pasar di 30 kabupaten dan kota di tiga provinsi tersebut, jumlah yang lebih luas dari 56 pasar korban bencana karena turut menyasar pasar lain di wilayah yang sama. Program ini merupakan bagian dari rehabilitasi pascabencana di 15 kabupaten dan kota, yang mengacu pada Instruksi Presiden Nomor 8 Tahun 2025 tentang pengentasan kemiskinan ekstrem serta rencana induk rehabilitasi pascabencana Aceh, Sumatra Utara, dan Sumatra Barat.",
+   "Materi pelatihan mencakup kebijakan revitalisasi pasar rakyat, Standar Nasional Indonesia untuk pasar rakyat, cara menyusun prosedur operasional standar, hingga pengenalan sistem informasi digital sarana perdagangan yang disebut SISP. Narasumbernya berasal dari Direktorat Sarana Perdagangan dan Logistik serta Direktorat Standardisasi dan Pengendalian Mutu Kemendag.",
+   "Sepanjang 2026, Kemendag berkoordinasi rutin dengan Satuan Tugas Percepatan Rehabilitasi dan Rekonstruksi Pascabencana, Badan Perencanaan Pembangunan Nasional, Badan Nasional Penanggulangan Bencana, serta mendapat dukungan anggaran dari Kementerian Keuangan untuk menuntaskan pemulihan pasar-pasar ini."
+  ],
+  "fotoAdegan": "Vendors restocking stalls inside a rebuilt traditional market hall, bare concrete pillars and new roof trusses, soft morning light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/NgyzkjFURs0zGVfLPcNa0BvMJ9MqKdpOO5KyKTDT.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan tahap pemulihan pasar pasca bencana Sumatra 2025: dari 56 pasar yang rusak, 49 sudah selesai dibangun ulang dan tinggal 7 pasar dengan kerusakan ringan yang ditargetkan rampung bulan depan, Desember 2026. Yang terdampak langsung adalah 468 pengelola pasar di 117 pasar di 30 kabupaten dan kota di Aceh, Sumatra Utara, dan Sumatra Barat, serta pedagang dan pembeli yang sehari-hari bergantung pada pasar itu. Melatih pengelola sebelum bangunan pasar selesai menunjukkan arah kebijakannya: pasar diharapkan bisa langsung beroperasi begitu fisiknya pulih, bukan menunggu baru dibenahi manajemennya setelah dibuka. Arahnya mengarah ke penutupan tahap rehabilitasi fisik dalam waktu dekat, dan yang akan memastikannya adalah apakah Kemendag benar-benar mengumumkan seluruh 56 pasar rampung pada akhir Desember 2026 seperti target yang disebutkan sendiri.",
+  "imageV": "mx2r4z40"
+ },
+ {
   "slug": "plan-direksi-antonyo-jual-9-09-juta-saham-via-repo-suara-ke-1-19",
   "category": "Aksi Korporasi",
   "title": "PLAN: Direksi Antonyo [Jual] 9,09 Juta Saham via Repo, Suara ke 1,19%",
@@ -179,6 +207,32 @@ var ARTICLES = [
   "takeaway": "Laporan ini netral bagi BRRC, karena isinya menegaskan status quo: tidak ada informasi tersembunyi, tidak ada rencana aksi korporasi, dan pemegang saham utama memastikan tidak mengubah porsi sahamnya. Dokumen ini tidak menyentuh pos kinerja seperti ekuitas, arus kas, atau laba per saham, karena sifatnya administratif-konfirmatif, bukan transaksi keuangan. Nilainya justru untuk meredam spekulasi di pasar setelah Bursa mengirim surat permintaan penjelasan akibat lonjakan harga atau volume transaksi yang tidak biasa, semacam peringatan dini yang dikenal sebagai Unusual Market Activity. Yang perlu dipantau pemegang saham adalah apakah pola transaksi tidak biasa itu masih berlanjut meski sudah dibantah, karena jika terulang, Bursa bisa kembali meminta klarifikasi atau menaikkan status pengawasannya.",
   "sentimen": "netral",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tembus-rp2-519-000-per-gram",
+  "category": "Makroekonomi",
+  "title": "Harga Emas Antam Naik, Tembus [Rp2.519.000] per Gram",
+  "deck": "Harga emas batangan Antam naik Rp5.000 menjadi Rp2.519.000 per gram pada Senin, sementara harga buyback tercatat Rp2.188.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-tembus-rp2-519-000-per-gram.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T09:48:52+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481085-harga-emas-antam-senin-30-november-2026-tembus-rp2519-juta-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "Logam Mulia",
+   "pajak emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam kembali naik pada perdagangan Senin, kali ini sebesar Rp5.000 menjadi Rp2.519.000 per gram, berdasarkan data resmi di laman Logam Mulia. Pergerakan harga emas ini tetap jadi perhatian karena logam mulia masih menjadi pilihan masyarakat Indonesia untuk menyimpan nilai uang di tengah ketidakpastian ekonomi, selain untuk investasi maupun perhiasan.",
+   "Sehari sebelumnya, harga emas Antam berada di Rp2.514.000 per gram, sehingga kenaikan kali ini tergolong tipis, sekitar 0,2 persen saja. Sementara itu, harga buyback, yakni harga saat Antam membeli kembali emas dari konsumen, tercatat Rp2.188.000 per gram. Selisih sekitar Rp331.000 antara harga jual dan harga buyback ini adalah hal biasa dalam perdagangan emas batangan, dan perlu diperhitungkan konsumen yang berniat menjual emasnya dalam waktu dekat setelah membeli.",
+   "Ada pula faktor pajak yang memengaruhi biaya sebenarnya bagi pembeli dan penjual emas Antam. Saat membeli, konsumen dikenakan Pajak Penghasilan (PPh) Pasal 22 sebesar 0,25 persen dari harga dasar yang tercantum di laman resmi Logam Mulia. Sebaliknya, saat menjual kembali atau buyback dengan nilai transaksi di atas Rp10 juta, pajak yang dipotong langsung dari nilai transaksi jauh lebih besar, yaitu 1,5 persen."
+  ],
+  "fotoAdegan": "Close-up of gold bars being weighed and polished by hand inside a small traditional Indonesian gold shop, warm lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/01/16/67886b1e170a0-ilustrasi-harga-emas-antam-hari-ini_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Kenaikan Rp5.000 menjadi Rp2.519.000 per gram ini sebenarnya kecil, hanya sekitar 0,2 persen dari harga sehari sebelumnya, jadi belum bisa disebut lonjakan atau tren naik yang kuat. Yang langsung terdampak adalah pembeli emas Antam yang kena pajak 0,25 persen dari harga beli, dan penjual kembali dengan transaksi di atas Rp10 juta yang kena pajak lebih besar, 1,5 persen, dipotong langsung dari hasil penjualannya. Data satu hari seperti ini belum cukup untuk membaca apakah harga emas sedang bergerak naik berkelanjutan atau sekadar fluktuasi harian biasa. Yang perlu dipantau adalah pergerakan harga emas Antam dan harga emas dunia dalam beberapa hari mendatang, karena baru dari situ bisa terlihat apakah kenaikan kecil hari ini bagian dari tren yang lebih panjang atau cuma riak sesaat.",
+  "imageV": "mx2r4zjs"
  },
  {
   "slug": "wgsh-jamin-kredit-tumbara-target-rp100-m-di-2027",

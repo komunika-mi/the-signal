@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "kjEOdGtoVKs",
+  "title": "Batam: Pusat Investasi Indonesia, Simpul Ekonomi Sumatera",
+  "category": "Bisnis",
+  "program": "Inspirasi Pagi",
+  "summary": "Batam disebut berperan strategis sebagai gerbang investasi berorientasi global sekaligus simpul rantai pasok dan ekonomi utama di koridor barat Indonesia, yakni Sumatera.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena mengangkat posisi Batam sebagai simpul investasi dan rantai pasok di kawasan Sumatera.",
+  "terbit": "2026-11-30T03:40:39+00:00"
+ },
+ {
   "id": "IpWMGo4z3e8",
   "title": "Presiden Prabowo Ungkap Dugaan Kebocoran Rp15.000 Triliun",
   "category": "Makroekonomi",

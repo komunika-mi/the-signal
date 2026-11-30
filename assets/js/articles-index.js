@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
+  "category": "UMKM",
+  "title": "Kemendag Latih Ulang Pengelola [56] Pasar Pascabencana Sumatra",
+  "deck": "Kemendag melatih kembali pengelola 56 pasar rakyat yang rusak akibat bencana Sumatra 2025, menjelang pasar-pasar itu rampung direvitalisasi akhir 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra.jpg",
+  "imageV": "mx2r4z40",
+  "tags": [
+   "pasar rakyat",
+   "bencana Sumatra",
+   "Kemendag",
+   "revitalisasi pasar"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-latih-kembali-pengelola-56-pasar-terdampak-bencana-sumatra",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "plan-direksi-antonyo-jual-9-09-juta-saham-via-repo-suara-ke-1-19",
   "category": "Aksi Korporasi",
   "title": "PLAN: Direksi Antonyo [Jual] 9,09 Juta Saham via Repo, Suara ke 1,19%",
@@ -99,6 +117,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BRRC_E023A_dd06a7a3-935d-441d-903f-ac842968db40-20261130095153.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tembus-rp2-519-000-per-gram",
+  "category": "Makroekonomi",
+  "title": "Harga Emas Antam Naik, Tembus [Rp2.519.000] per Gram",
+  "deck": "Harga emas batangan Antam naik Rp5.000 menjadi Rp2.519.000 per gram pada Senin, sementara harga buyback tercatat Rp2.188.000 per gram.",
+  "date": "30 November 2026",
+  "image": "assets/img/harga-emas-antam-naik-tembus-rp2-519-000-per-gram.jpg",
+  "imageV": "mx2r4zjs",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "Logam Mulia",
+   "pajak emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481085-harga-emas-antam-senin-30-november-2026-tembus-rp2519-juta-per-gram"
  },
  {
   "slug": "wgsh-jamin-kredit-tumbara-target-rp100-m-di-2027",
@@ -6464,38 +6499,6 @@ var ARTICLES = [
    "kepemilikan saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-9416-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rgas-pinjamkan-rp45-m-ke-anak-usaha-transaksi-material-43-ekuitas",
-  "category": "Aksi Korporasi",
-  "title": "RGAS Pinjamkan Rp45 M ke Anak Usaha: [Transaksi Material] 43% Ekuitas",
-  "deck": "Perseroan memberikan pinjaman modal kerja ke anak usaha PT KIS; digabung dengan pinjaman ke PT KS sebelumnya, totalnya Rp45 miliar atau 43,31 persen ekuitas, melewati ambang transaksi material.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RGAS",
-   "transaksi material",
-   "pinjaman afiliasi",
-   "POJK 17/2020"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/56d24be5f5_c9e2a25db4.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "btpn-direksi-yuki-terayama-tambah-1-500-saham-hak-suara-0",
-  "category": "Aksi Korporasi",
-  "title": "BTPN: Direksi Yuki Terayama [Tambah] 1.500 Saham, Hak Suara 0%",
-  "deck": "Direksi BTPN, Yuki Terayama, membeli 1.500 saham lewat program insentif Material Risk Taker, hak suaranya tetap di bawah 0,01 persen.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "Bank SMBC Indonesia",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-3995-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

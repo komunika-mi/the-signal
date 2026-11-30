@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm",
+  "category": "Energi",
+  "title": "ESDM Kirim 108 Pengawas ke [1.400] SPBU Jaga Subsidi BBM",
+  "deck": "Kementerian ESDM menerjunkan 108 peserta Program Pengawal Energi 2026 untuk mengawasi penyaluran BBM bersubsidi di 1.400 SPBU di 31 provinsi mulai pekan ini.",
+  "date": "30 November 2026",
+  "image": "assets/img/esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm.jpg",
+  "imageV": "mx3atr6l",
+  "tags": [
+   "BBM subsidi",
+   "ESDM",
+   "SPBU",
+   "Pengawal Energi"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/kawal-1400-spbu-di-31-provinsi-wamen-yuliot-ingatkan-pengawal-energi-jaga-subsidi-tepat-sasaran",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "hpe-kakao-turun-5-4-persen-harga-acuan-cpo-juga-turun",
+  "category": "Industri",
+  "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
+  "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
+  "date": "30 November 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "CPO",
+   "Kakao",
+   "Bea Keluar",
+   "Kemendag"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bi-dan-kemendag-perpanjang-mou-umkm-insentif-bank-naik-jadi-3",
+  "category": "UMKM",
+  "title": "BI dan Kemendag Perpanjang MoU UMKM, Insentif Bank [Naik] jadi 3%",
+  "deck": "BI dan Kemendag memperbarui MoU dukungan UMKM untuk lima tahun, sementara insentif likuiditas bank penyalur kredit UMKM naik jadi 3 persen dari simpanan nasabah mulai 1 Desember 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "UMKM",
+   "Bank Indonesia",
+   "Kemendag",
+   "Kredit UMKM"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
   "category": "Aksi Korporasi",
   "title": "ASBI Jual Saham BGL Rp145,6 Miliar ke SIT, [Afiliasi]",
@@ -19,6 +69,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASBI_E019_bea88059-2315-4334-8903-b45f0d76b934-20261130192812.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nelayan-usul-ekspor-benih-lobster-lewat-danantara",
+  "category": "Bisnis",
+  "title": "Nelayan Usul Ekspor Benih Lobster Lewat [Danantara]",
+  "deck": "Asosiasi nelayan minta larangan ekspor benih lobster dicabut, dengan usul urusan bisnisnya dikelola BUMN di bawah Danantara.",
+  "date": "30 November 2026",
+  "image": "assets/img/nelayan-usul-ekspor-benih-lobster-lewat-danantara.jpg",
+  "imageV": "mx3ats0g",
+  "tags": [
+   "benih lobster",
+   "nelayan",
+   "Danantara",
+   "ekspor"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481167-asosiasi-nelayan-meminta-pemerintah-membuka-kembali-keran-ekspor-benih-lobster"
  },
  {
   "slug": "kino-suntik-modal-rp1-miliar-ke-anak-usaha-rli-afiliasi",
@@ -67,6 +134,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BBRI_B012_85ab94e6-d01b-46c0-8ebc-8d46a999d9ba-20261130190456.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kadin-bpkn-ri-ganjar-penghargaan-ke-omedi-di-icc-100",
+  "category": "Teknologi",
+  "title": "KADIN-BPKN RI [Ganjar] Penghargaan ke OMEDI di ICC 100",
+  "deck": "KADIN Indonesia dan BPKN-RI menobatkan penyedia sistem rumah sakit OMEDI sebagai pemenang kategori transparansi layanan dalam ajang ICC 100 Expo & Awards 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/kadin-bpkn-ri-ganjar-penghargaan-ke-omedi-di-icc-100.jpg",
+  "imageV": "mx3atslz",
+  "tags": [
+   "kadin",
+   "bpkn-ri",
+   "icc 100",
+   "simrs"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481159-kadin-dan-bpkn-ri-gelar-icc-100-expo-awards-2026"
+ },
+ {
+  "slug": "dirut-bri-raih-gelar-digital-banker-of-the-year-2026",
+  "category": "Perbankan",
+  "title": "Dirut BRI Raih Gelar [Digital Banker] of the Year 2026",
+  "deck": "Hery Gunardi dinobatkan sebagai Digital Banker of the Year 2026, BRI juga raih Best Digital Banking Award kategori bank bermodal inti terbesar.",
+  "date": "30 November 2026",
+  "image": "assets/img/dirut-bri-raih-gelar-digital-banker-of-the-year-2026.jpg",
+  "imageV": "mx3atsz6",
+  "tags": [
+   "BRI",
+   "Hery Gunardi",
+   "perbankan digital",
+   "Digital Banking Awards"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481157-sukses-dorong-digitalisasi-direktur-utama-bri-hery-gunardi-raih-penghargaan-dig"
  },
  {
   "slug": "rupslb-gjtl-26-nov-ubah-anggaran-dasar-disetujui-94-7",
@@ -2871,7 +2972,7 @@ var ARTICLES = [
   "title": "Indonesia dan OECD Rilis Laporan Industri [Semikonduktor]",
   "deck": "Kemenko Perekonomian dan OECD meluncurkan laporan asesmen ekosistem semikonduktor Indonesia, berisi rekomendasi kebijakan menjelang proses aksesi RI ke organisasi tersebut.",
   "date": "25 November 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "semikonduktor",
    "OECD",
@@ -5309,7 +5410,7 @@ var ARTICLES = [
   "title": "KPPU [Soroti] Usulan Moratorium PBM Baru di Tanjung Perak",
   "deck": "KPPU Surabaya mendalami usulan moratorium penerimaan perusahaan bongkar muat baru di Jawa Timur, sembari mengingatkan bahwa pembatasan pasar berisiko mengurangi persaingan usaha.",
   "date": "23 November 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KPPU",
    "APBMI",
@@ -6402,103 +6503,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_2d1acc13-f104-4183-8502-a9dca4b91aa0-20261121005207.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tunai-dmy-shm-rp7-saham-cair-11-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Jadwal Dividen Saham DMY-SHM [Mundur] ke 23 Desember 2026",
-  "deck": "Keterbukaan informasi baru menetapkan jadwal dividen saham DMY-SHM terpisah dari dividen tunai: dibagikan 23 Desember 2026, bukan 11 Desember seperti dilaporkan sebelumnya.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "dividen saham",
-   "RUPS Tahunan",
-   "jadwal dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_0eb19001-fb5f-424c-8c16-e205938c1471-20261121004749.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "reverse-stock-dmy-shm-5-1-saham-beredar-jadi-250-juta",
-  "category": "Aksi Korporasi",
-  "title": "[Reverse Stock] DMY-SHM 5:1: Pelaksanaan Diperkirakan 30 November",
-  "deck": "Dokumen resmi bursa mengungkap persetujuan prinsip BEI dan laporan penilai independen untuk reverse stock DMY-SHM, dengan pelaksanaan penggabungan saham diperkirakan 30 November 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "reverse stock",
-   "penggabungan saham",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_941cad22-b7ec-4a06-9949-3bc0dbfaf766-20261121002752.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "stock-split-dmy-shm-4-desember-rasio-1-2-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "Stock Split DMY-SHM 4 Desember: Rasio 1:2 [Disetujui]",
-  "deck": "Pemecahan saham DMY-SHM rasio 1:2 disetujui, jumlah saham naik jadi 2,5 miliar lembar dan mulai berlaku 4 Desember 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "stock split",
-   "aksi korporasi",
-   "likuiditas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261120_DMY-SHM_E0X3_e6655319-7a00-4b4f-9bc8-df204b6b0c65-20261121100342.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "right-issue-dmy-shm-10-1-hmetd-rp400-saham-dana-rp54-7-m",
-  "category": "Aksi Korporasi",
-  "title": "Right Issue DMY-SHM 10:1: [HMETD] Rp400/Saham, Dana Rp54,7 M",
-  "deck": "DMY-SHM menerbitkan hingga 140,25 juta saham baru lewat HMETD rasio 10:1 di harga Rp400 per saham, menghimpun dana bersih sekitar Rp54,7 miliar untuk ekspansi pabrik dan modal kerja.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "rights issue",
-   "HMETD",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261120_DMY-SHM_E0X3_2c177dd3-d6ff-40ff-a150-0739d44a0823-20261121100326.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ccepc-beri-beasiswa-dan-sarana-belajar-ke-sd-di-cikarang",
-  "category": "Industri",
-  "title": "CCEPC Beri [Beasiswa] dan Sarana Belajar ke SD di Cikarang",
-  "deck": "PT CCEPC Indonesia menyalurkan bantuan sarana belajar dan beasiswa bagi SDN Pasirtanjung 03 di Cikarang lewat program CSR CCEPC TechCare.",
-  "date": "20 November 2026",
-  "image": "assets/img/ccepc-beri-beasiswa-dan-sarana-belajar-ke-sd-di-cikarang.jpg",
-  "imageV": "mwpjs8os",
-  "tags": [
-   "bekasi",
-   "pendidikan",
-   "csr",
-   "industri"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479483-upaya-tingkatkan-kualitas-belajar-siswa-di-lingkar-kawasan-industri-bekasi"
- },
- {
-  "slug": "adopsi-ai-di-indonesia-melonjak-40-persen-dalam-setahun",
-  "category": "Teknologi",
-  "title": "Adopsi AI di Indonesia [Melonjak] 40 Persen dalam Setahun",
-  "deck": "Adopsi AI di Indonesia tumbuh 40 persen setahun, 75 persen perusahaan pengguna melaporkan produktivitas naik, namun pebisnis masih dilema pilih aplikasi instan atau bangun sendiri.",
-  "date": "20 November 2026",
-  "image": "assets/img/adopsi-ai-di-indonesia-melonjak-40-persen-dalam-setahun.jpg",
-  "imageV": "mwpcyfpe",
-  "tags": [
-   "AI",
-   "adopsi teknologi",
-   "Xtremax",
-   "produktivitas bisnis"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479478-tren-ai-di-indonesia-produktivitas-meningkat-pebisnis-masih-terbentur-dilema"
  }
 ];

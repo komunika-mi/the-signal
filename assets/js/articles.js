@@ -511,7 +511,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret bukan nota kesepahamannya, melainkan insentif likuiditas yang menyertainya: mulai 1 Desember 2026, bank bisa memakai sampai 3 persen dari total simpanan nasabahnya sebagai dasar untuk mendapat keringanan dari BI, asalkan dananya disalurkan jadi kredit ke UMKM dan sektor penyerap tenaga kerja. Yang kena dampak langsung adalah perbankan yang aktif menyalurkan kredit UMKM, karena insentif ini mengurangi beban mereka menahan likuiditas, sementara UMKM, terutama yang berorientasi ekspor, berpeluang mendapat akses pembiayaan lebih mudah. Pola ini sejalan dengan arah BI setahun terakhir, yaitu memakai kebijakan likuiditas perbankan untuk mendorong kredit ke sektor riil, bukan hanya mengandalkan suku bunga acuan, dan nota kesepahaman lima tahun dengan Kemendag menunjukkan pendekatan ini akan dipertahankan dalam jangka panjang. Yang akan memastikan apakah insentif ini benar menambah penyaluran kredit baru atau sekadar realokasi dari kredit yang sudah ada adalah data pertumbuhan kredit UMKM yang akan dirilis BI untuk periode Desember 2026 dan Januari 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",

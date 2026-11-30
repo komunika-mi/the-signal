@@ -41,6 +41,54 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "fmfn-wakil-dirut-kisup-wi-mundur-rups-tentukan-nasib",
+  "category": "Aksi Korporasi",
+  "title": "FMFN: Wakil Dirut Kisup Wi Mundur, [RUPS] Tentukan Nasib",
+  "deck": "Wakil Direktur Utama FMFN, Kisup Wi, mengajukan pengunduran diri pada 30 November 2026; keputusan final menunggu RUPS yang tanggalnya belum ditetapkan.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FMFN",
+   "pengunduran diri direksi",
+   "KB Finansia Multi Finance",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FMFN_E019_2d9ae2f6-1f86-452c-b81d-805bf3de7889-20261130230445.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wege-9m2026-rugi-bersih-rp108-5-miliar-pendapatan-turun-51",
+  "category": "Aksi Korporasi",
+  "title": "WEGE 9M2026: [Rugi] Bersih Rp108,5 Miliar, Pendapatan Turun 51%",
+  "deck": "Laporan keuangan interim WEGE per September 2026 menunjukkan pendapatan turun separuh dan rugi bersih melebar menjadi Rp108,5 miliar.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WEGE",
+   "laporan keuangan",
+   "rugi bersih",
+   "konstruksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-f68f5645-92e3-4466-8b72-7f40c344ec0b-1/FinancialStatement-2026-III-WEGE.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-pjaa-3-desember-laba-bersih-turun-51-96-yoy",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PJAA 3 Desember: Laba Bersih [Turun] 51,96% YoY",
+  "deck": "Materi public expose PJAA: laba bersih YTD Oktober 2026 turun 51,96% YoY jadi Rp35,5 miliar, reklamasi Ancol Barat 65 hektar mulai pemilihan mitra.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PJAA",
+   "Ancol",
+   "kinerja keuangan",
+   "reklamasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PJAA_E003_0bd121d0-f59d-4d2b-adab-af26ff012f6d-20261130221253.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",
   "category": "UMKM",
   "title": "HUT ke-62 Golkar, Bazar [UMKM] Gandeng 150 Tenant di Bogor",
@@ -399,6 +447,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "obligasi-sukuk-bwpt-tahap-ii-rp515-7-m-terbit-27-november",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi & Sukuk BWPT Tahap II Rp515,7 M: [Terbit] 27 November",
+  "deck": "BWPT merampungkan penerbitan obligasi Rp161,76 miliar dan sukuk mudharabah Rp353,98 miliar pada 27 November 2026, kupon 9,5-12 persen setahun.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BWPT",
+   "Eagle High Plantations",
+   "obligasi",
+   "sukuk mudharabah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BWPT_E019_6e80de55-1130-4ac6-886e-c6a79dc3f033-20261130170951.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
@@ -575,6 +639,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pgun-klarifikasi-uma-tak-ada-rencana-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "PGUN Klarifikasi [UMA]: Tak Ada Rencana Aksi Korporasi",
+  "deck": "PGUN menyatakan tidak ada fakta material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan, menanggapi permintaan penjelasan Bursa atas volatilitas sahamnya.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGUN",
+   "Pradiksi Gunatama",
+   "UMA",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PGUN_E023A_f23243a6-7968-4063-9352-53e634a2c439-20261130160130.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-foru-rp555-miliar-pinjaman-ke-borneo-prima",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi FORU Rp555 Miliar: [Pinjaman] ke Borneo Prima",
+  "deck": "FORU meminjamkan hingga Rp555 miliar dana hasil rights issue ke afiliasi Borneo Prima, setara 47,87% ekuitas, tanpa perlu persetujuan RUPS.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FORU",
+   "Transaksi Afiliasi",
+   "Transaksi Material",
+   "Rights Issue"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FORU_E019_6bd5d727-2d62-4b1e-9cb7-eda9cf51f791-20261130155434.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-sukuk-smii-rp4-61-triliun-dicatatkan-di-bei-21-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk SMII Rp4,61 Triliun: [Dicatatkan] di BEI 21 Desember",
+  "deck": "SMI menerbitkan obligasi tahap III Rp3,37 triliun dan sukuk mudharabah tahap II Rp1,24 triliun, kupon 7,40-8,25 persen per tahun, rating AAA dari Pefindo.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SMII_E021_cbc20e0b-4e45-4fe0-bbba-7650b26ccd1d-20261130154118.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
   "category": "Industri",
   "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
@@ -593,6 +705,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Kelautan dan Perikanan"
  },
  {
+  "slug": "mlia-tanggapi-bursa-soal-volatilitas-saham-nihil-info-material",
+  "category": "Aksi Korporasi",
+  "title": "MLIA Tanggapi Bursa soal Volatilitas Saham: [Nihil] Info Material",
+  "deck": "MLIA menjawab surat Bursa soal lonjakan volatilitas transaksi sahamnya: tidak ada informasi material, rencana aksi korporasi, maupun perubahan kepemilikan pemegang saham utama atau pengendali.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MLIA",
+   "Mulia Industrindo",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MLIA_E023A_b84dbf98-024b-4b94-b140-2f759981345e-20261130150311.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk",
   "category": "Industri",
   "title": "Petrokimia Gresik [Borong] 12 Penghargaan Inovasi Pupuk",
@@ -608,6 +736,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481133-petrokimia-gresik-borong-12-penghargaan-tkmpn-2026"
+ },
+ {
+  "slug": "paparan-publik-sgro-3-desember-laba-bersih-naik-9-ke-rp951-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik SGRO 3 Desember: [Laba Bersih] Naik 9% ke Rp951 Miliar",
+  "deck": "SGRO menjadwalkan paparan publik tahunan 3 Desember 2026, memuat laba bersih 9M26 naik 9% menjadi Rp951 miliar dan rasio utang yang turun tajam.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SGRO",
+   "Paparan Publik",
+   "Prime Agri Resources",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
@@ -6364,149 +6508,6 @@ var ARTICLES = [
    "PEFINDO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-OBL_E030_0156e3f5-0c55-4b08-a235-efb8238c74a6-20261121100147.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dmy-shm-realisasi-dana-ipo-baru-44-6-target-molor-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "DMY-SHM: [Realisasi] Dana IPO Baru 44,6%, Target Molor ke 2027",
-  "deck": "Dari Rp118,2 miliar dana bersih IPO, DMY-SHM baru memakai Rp52,7 miliar. Ekspansi pabrik meleset 38% dari target dan molor ke akhir 2027.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "realisasi dana IPO",
-   "ekspansi pabrik",
-   "PKPU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E022_e8f613c8-96c4-4674-bd92-b534dddbb66a-20261121091949.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penggabungan-usaha-dmy-shm-serap-dummy-distribusi-pangan",
-  "category": "Aksi Korporasi",
-  "title": "Penggabungan Usaha DMY-SHM: [Serap] Dummy Distribusi Pangan",
-  "deck": "DMY-SHM mengajukan tambahan informasi rencana penggabungan usaha dengan PT Dummy Distribusi Pangan Uji, perusahaan tertutup, tanpa mengubah nama hasil penggabungan.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "penggabungan usaha",
-   "korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E017A_8ea84cd4-6106-41df-9753-0760643af87d-20261121091729.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkpu-dmy-shm-tagihan-rp805-material-setara-100-total-aset",
-  "category": "Aksi Korporasi",
-  "title": "PKPU DMY-SHM: Tagihan Rp805, [Material] Setara 100% Total Aset",
-  "deck": "Gugatan PKPU dari PT Asuransi Kredit Indonesia terhadap DMY-SHM disebut perseroan setara 100 persen dari total aset, memicu usulan restrukturisasi senilai Rp119.436.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "PKPU",
-   "restrukturisasi utang",
-   "kepailitan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E018_93b239c4-f4fc-4729-9623-c26ac44d7bf0-20261121055617.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tender-wajib-dmy-shm-21-november-pengendali-baru-pegang-9-22",
-  "category": "Aksi Korporasi",
-  "title": "Tender Wajib DMY-SHM 21 November: [Pengendali Baru] Pegang 9,22%",
-  "deck": "Pengendali baru DMY-SHM merampungkan penawaran tender wajib pada 21 November 2026 dengan membeli 621.938.106 saham, namun persentase kepemilikannya justru turun dari 11,14% menjadi 9,22%.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "tender wajib",
-   "pengendali baru",
-   "perubahan kepemilikan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E010_1e4a899f-c20e-4423-a304-529514e12440-20261121055422.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dmy-shm-komisaris-kurangi-1-32-juta-saham-hak-suara-2-17",
-  "category": "Aksi Korporasi",
-  "title": "DMY-SHM: Komisaris [Kurangi] 1,32 Juta Saham, Hak Suara 2,17%",
-  "deck": "Komisaris DMY-SHM Siti Uji Coba mengurangi saham dari 4,98 juta jadi 3,66 juta lembar, sementara total saham tercatat perseroan melonjak hampir lima kali lipat.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "pemegang saham",
-   "LBRE",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E009_49835db2-6104-4b6a-acfe-dd7916799de6-20261121055352.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-dmy-dire-rp100-unit-cair-20-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen DMY-DIRE Rp100/Unit, [Cair] 20 November 2026",
-  "deck": "DMY-DIRE memutuskan membagikan dividen tunai final maksimum Rp100 per unit penyertaan, dengan total dana maksimum Rp1 juta, dibayarkan 20 November 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-DIRE",
-   "dividen",
-   "DIRE",
-   "distribusi keuntungan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-DIRE_E062_c4a0512c-ee1f-4adf-b694-ae62a531a54c-20261121054934.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemantauan-khusus-dmy-shm-21-november-masuk-imbas-anak-usaha-pkpu",
-  "category": "Aksi Korporasi",
-  "title": "[Pemantauan Khusus] DMY-SHM 21 November: Penuhi Semua 11 Kriteria",
-  "deck": "Dokumen resmi BEI menunjukkan DMY-SHM ternyata memenuhi seluruh 11 kriteria pemantauan khusus, bukan hanya kriteria anak usaha PKPU seperti pemberitaan sebelumnya.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "pemantauan khusus",
-   "PKPU",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_B031_737e4579-2350-45bf-b539-0c5d84ec744e-20261121023843.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jelang-teken-ieu-cepa-ri-ue-bahas-implementasi",
-  "category": "Global",
-  "title": "Jelang Teken IEU-CEPA, RI-UE Bahas [Implementasi]",
-  "deck": "Indonesia dan Uni Eropa memastikan kesiapan implementasi IEU-CEPA menjelang penandatanganan perjanjian di Brussels, 21 November 2026, termasuk target penerapan sementara awal 2027.",
-  "date": "21 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "Airlangga Hartarto",
-   "perdagangan"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7237/jelang-penandatanganan-ieu-cepa-menko-airlangga-bahas-percepatan-implementasi-dengan-uni-eropa",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "rups-dmy-shm-18-november-direksi-yoga-gantikan-teguh-yang-mundur",
-  "category": "Aksi Korporasi",
-  "title": "RUPS DMY-SHM 18 November: [Direksi] Yoga Gantikan Teguh yang Mundur",
-  "deck": "RUPS DMY-SHM 18 November 2026 menetapkan direksi dan komisaris baru, termasuk direktur baru pengganti Teguh Uji Dummy yang mengundurkan diri.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "Perubahan Pengurus",
-   "RUPS",
-   "Direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E036_6555dd7f-eb12-484a-8b3d-6ea2e48201de-20261121015941.pdf",
   "sourceLabel": "IDX"
  }
 ];

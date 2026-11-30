@@ -58,6 +58,96 @@ var ARTICLES = [
   "imageV": "mx3h3sep"
  },
  {
+  "slug": "fmfn-wakil-dirut-kisup-wi-mundur-rups-tentukan-nasib",
+  "category": "Aksi Korporasi",
+  "title": "FMFN: Wakil Dirut Kisup Wi Mundur, [RUPS] Tentukan Nasib",
+  "deck": "Wakil Direktur Utama FMFN, Kisup Wi, mengajukan pengunduran diri pada 30 November 2026; keputusan final menunggu RUPS yang tanggalnya belum ditetapkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T23:04:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FMFN_E019_2d9ae2f6-1f86-452c-b81d-805bf3de7889-20261130230445.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FMFN",
+  "tags": [
+   "FMFN",
+   "pengunduran diri direksi",
+   "KB Finansia Multi Finance",
+   "RUPS"
+  ],
+  "body": [
+   "PT KB Finansia Multi Finance (FMFN) mengumumkan pengunduran diri Kisup Wi dari jabatan Wakil Direktur Utama Perseroan. Pemberitahuan pengunduran diri tersebut diterima perusahaan pada 30 November 2026, dan disampaikan ke Otoritas Jasa Keuangan serta Bursa Efek Indonesia melalui keterbukaan informasi yang ditandatangani Corporate Secretary Cun Pin.",
+   "Sesuai Pasal 12 ayat (8) Anggaran Dasar Perseroan dan Pasal 8 ayat (3) Peraturan OJK Nomor 33/POJK.04/2014, permohonan pengunduran diri seorang direktur harus diputuskan dalam Rapat Umum Pemegang Saham (RUPS). Perseroan menyatakan waktu RUPS tersebut akan diinformasikan lebih lanjut, sehingga status Kisup Wi sebagai Wakil Direktur Utama masih berjalan sampai RUPS menyetujui pengunduran dirinya.",
+   "Perseroan menegaskan bahwa kejadian ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha. Dokumen keterbukaan informasi tidak menyebutkan alasan pengunduran diri Kisup Wi maupun nama calon pengganti untuk posisi tersebut."
+  ],
+  "fotoAdegan": "A loan officer explaining installment terms to a customer at a motorcycle dealership counter, blurred paperwork, warm indoor lighting",
+  "takeaway": "Laporan ini netral bagi FMFN karena murni pergantian personel direksi tanpa data finansial baru, dan perusahaan sendiri menegaskan tidak ada dampak material terhadap operasional atau keuangan. Yang tersentuh di sini bukan pos laporan keuangan seperti ekuitas atau laba per saham, melainkan struktur kepemimpinan di jajaran direksi, dan pelaku pasar tetap mencermatinya karena kekosongan posisi Wakil Direktur Utama bisa mengganggu kontinuitas strategi bisnis pembiayaan sampai pengganti resmi ditetapkan. Yang perlu dipantau berikutnya adalah RUPS yang akan memutuskan sah atau tidaknya pengunduran diri ini sesuai Anggaran Dasar Perseroan, serta pengumuman nama pengganti Kisup Wi, tetapi dokumen ini belum mencantumkan tanggal pasti untuk keduanya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+ },
+ {
+  "slug": "wege-9m2026-rugi-bersih-rp108-5-miliar-pendapatan-turun-51",
+  "category": "Aksi Korporasi",
+  "title": "WEGE 9M2026: [Rugi] Bersih Rp108,5 Miliar, Pendapatan Turun 51%",
+  "deck": "Laporan keuangan interim WEGE per September 2026 menunjukkan pendapatan turun separuh dan rugi bersih melebar menjadi Rp108,5 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T22:45:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-f68f5645-92e3-4466-8b72-7f40c344ec0b-1/FinancialStatement-2026-III-WEGE.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WEGE",
+  "tags": [
+   "WEGE",
+   "laporan keuangan",
+   "rugi bersih",
+   "konstruksi"
+  ],
+  "body": [
+   "PT Wijaya Karya Bangunan Gedung Tbk (WEGE) menyampaikan laporan keuangan konsolidasian interim untuk periode sembilan bulan yang berakhir 30 September 2026 kepada Otoritas Jasa Keuangan pada 30 November 2026. Pendapatan perusahaan turun tajam menjadi Rp575,61 miliar, dari Rp1,17 triliun pada periode yang sama tahun lalu, atau susut sekitar 51 persen. Akibatnya, laba bruto ikut anjlok dari Rp110,68 miliar menjadi Rp39,75 miliar.",
+   "Di sisi bawah laporan laba rugi, WEGE mencatat rugi bersih Rp108,54 miliar untuk sembilan bulan pertama 2026, lebih dari dua kali lipat dibanding rugi Rp50,37 miliar pada periode yang sama tahun 2025. Rugi per saham pun melebar dari Rp5,27 menjadi Rp11,32 per lembar. Kas dan setara kas perusahaan turun drastis dari Rp391,13 miliar pada akhir Desember 2025 menjadi Rp108,55 miliar pada akhir September 2026, sementara total aset menyusut dari Rp4,04 triliun menjadi Rp3,65 triliun. Total ekuitas juga berkurang dari Rp1,97 triliun menjadi Rp1,86 triliun, sejalan dengan rugi yang tercatat sepanjang periode.",
+   "Laporan ini ditandatangani oleh Rohandi, Direktur Keuangan, Human Capital, dan Manajemen Risiko WEGE. Laporan keuangan interim tersebut telah ditelaah secara terbatas oleh Kantor Akuntan Publik Slamet Riyanto, Aryanto & Rekan, dengan partner penandatangan Slamet Riyanto, yang menyimpulkan tidak ada hal yang membuat laporan keuangan tidak disajikan secara wajar. Pada tahun sebelumnya, laporan keuangan WEGE diaudit oleh Kantor Akuntan Publik Amir Abadi Jusuf, Aryanto, Mawar & Rekan dengan opini wajar tanpa pengecualian."
+  ],
+  "fotoAdegan": "Construction workers in hard hats inspecting rebar framework on an unfinished multi-story building site in Jakarta",
+  "takeaway": "Laporan ini condong negatif bagi fundamental WEGE, karena pendapatan triwulan ketiga susut separuh dan rugi bersihnya melebar lebih dari dua kali lipat dibanding periode yang sama tahun lalu. Yang paling mencolok adalah arus kas: kas dan setara kas, yakni uang tunai dan simpanan yang bisa langsung dipakai perusahaan, menyusut dari Rp391 miliar menjadi Rp108,5 miliar dalam sembilan bulan, sehingga bantalan keuangan WEGE untuk membayar utang jangka pendek dan membiayai proyek menipis. Ekuitas, yaitu kekayaan bersih yang jadi hak pemegang saham, juga turun karena langsung tergerus oleh rugi berjalan, dan rugi per saham melebar dari Rp5,27 menjadi Rp11,32, berarti setiap lembar saham menanggung kerugian yang lebih besar dari tahun sebelumnya. Dokumen ini sendiri hanya laporan keuangan triwulanan wajib dan tidak menyebut rencana aksi korporasi atau tenggat baru, sehingga yang perlu dipantau berikutnya adalah apakah tren penurunan pendapatan dan pelebaran rugi ini berlanjut atau berbalik pada laporan keuangan tahun penuh 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+ },
+ {
+  "slug": "public-expose-pjaa-3-desember-laba-bersih-turun-51-96-yoy",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PJAA 3 Desember: Laba Bersih [Turun] 51,96% YoY",
+  "deck": "Materi public expose PJAA: laba bersih YTD Oktober 2026 turun 51,96% YoY jadi Rp35,5 miliar, reklamasi Ancol Barat 65 hektar mulai pemilihan mitra.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T22:12:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PJAA_E003_0bd121d0-f59d-4d2b-adab-af26ff012f6d-20261130221253.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PJAA",
+  "tags": [
+   "PJAA",
+   "Ancol",
+   "kinerja keuangan",
+   "reklamasi"
+  ],
+  "body": [
+   "PT Pembangunan Jaya Ancol Tbk (PJAA) menyampaikan materi public expose tahunan ke Bursa Efek Indonesia, menjelang pelaksanaan acara tersebut pada 3 Desember 2026. Materi itu memuat kinerja keuangan konsolidasi per Oktober 2026 secara year to date. Pendapatan tercatat Rp881,4 miliar, turun 2,37 persen dibandingkan periode yang sama tahun lalu, atau setara 69 persen dari target dalam Rencana Kerja dan Anggaran Perusahaan (RKAP) 2026. Laba bersih jauh lebih tergerus, hanya Rp35,5 miliar, turun 51,96 persen secara tahunan dan baru mencapai 27 persen dari target RKAP. Total aset tercatat Rp3,50 triliun, turun 3,72 persen dibandingkan posisi akhir Desember 2025, atau 94 persen dari target RKAP.",
+   "Di sisi pengembangan usaha, Perseroan telah menunjuk PT DLS Consultancy Indonesia sebagai Procurement Agent untuk memilih mitra strategis pengembangan reklamasi kawasan Ancol Barat seluas 65 hektar. Perseroan juga sedang mengembangkan proyek properti baru bernama SOHO Tugu Permai, klaster hunian komersial dengan konsep rumah sekaligus kantor (small office home office) sebanyak 15 unit, berlokasi di kawasan Tugu Utara, Koja, Jakarta Utara, sebagai bagian dari diversifikasi bisnis properti.",
+   "Materi tersebut juga mencantumkan bahwa pada 7 April 2026, lembaga pemeringkat PEFINDO memutuskan peringkat idA+ (Single A Plus) atas Obligasi Berkelanjutan III Tahap I Tahun 2024 Seri A, B, dan C, sekaligus peringkat korporasi PJAA. Perseroan juga memaparkan sejumlah capaian operasional sepanjang 2026, termasuk lebih dari 141.279 pengunjung Masjid Apung An-Nur Jakarta di kawasan Ancol sejak diresmikan 16 Oktober 2026, serta penyelenggaraan Pekan Olahraga Nasional (PON) Pantai I pada 21 hingga 27 November 2026 yang melibatkan 1.171 atlet dari 33 kontingen."
+  ],
+  "fotoAdegan": "Construction barges and dredging equipment working along a reclaimed coastal shoreline under overcast tropical sky",
+  "takeaway": "Laporan ini condong negatif karena laba bersih anjlok 51,96 persen secara tahunan, jauh lebih dalam dibanding penurunan pendapatan yang hanya 2,37 persen, dan baru mencapai 27 persen dari target RKAP 2026 padahal tahun sudah berjalan sepuluh bulan. Pos yang tersentuh adalah laba bersih, yaitu sisa keuntungan perusahaan setelah semua biaya dan beban dibayar, sehingga penurunan yang jauh lebih tajam dari pendapatan menandakan beban operasional atau biaya lain naik lebih cepat ketimbang uang yang masuk. Total aset juga sedikit menyusut 3,72 persen dari akhir 2025, menunjukkan belum ada suntikan modal besar yang menambah kekayaan perusahaan. Yang perlu dipantau adalah hasil Public Expose pada 3 Desember 2026, terutama kelanjutan pemilihan mitra strategis untuk proyek reklamasi Ancol Barat seluas 65 hektar yang berpotensi menjadi sumber pendapatan baru, serta apakah laba bersih bisa mengejar target RKAP hingga akhir tahun.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Pelaksanaan Public Expose Tahunan PJAA"
+   }
+  ]
+ },
+ {
   "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",
   "category": "UMKM",
   "title": "HUT ke-62 Golkar, Bazar [UMKM] Gandeng 150 Tenant di Bogor",
@@ -784,6 +874,55 @@ var ARTICLES = [
   "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
  },
  {
+  "slug": "obligasi-sukuk-bwpt-tahap-ii-rp515-7-m-terbit-27-november",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi & Sukuk BWPT Tahap II Rp515,7 M: [Terbit] 27 November",
+  "deck": "BWPT merampungkan penerbitan obligasi Rp161,76 miliar dan sukuk mudharabah Rp353,98 miliar pada 27 November 2026, kupon 9,5-12 persen setahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:09:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BWPT_E019_6e80de55-1130-4ac6-886e-c6a79dc3f033-20261130170951.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BWPT",
+  "tags": [
+   "BWPT",
+   "Eagle High Plantations",
+   "obligasi",
+   "sukuk mudharabah"
+  ],
+  "body": [
+   "Eagle High Plantations Tbk (BWPT) menyampaikan perbaikan informasi tambahan ringkas yang memastikan hasil akhir Obligasi Berkelanjutan II Tahap II Tahun 2026 setelah masa penawaran umum selesai pada 27 November 2026. Jumlah pokok obligasi yang diterbitkan mencapai Rp161,76 miliar, terbagi dalam tiga seri: Seri A senilai Rp154,61 miliar berbunga tetap 9,50 persen per tahun dengan tenor 370 hari kalender, Seri B senilai Rp4,01 miliar berbunga 11 persen bertenor 3 tahun, dan Seri C senilai Rp3,15 miliar berbunga 12 persen bertenor 5 tahun. Seluruh seri dibayar sekaligus di akhir periode (bullet payment), dengan kupon dibayarkan setiap tiga bulan, kupon pertama pada 2 Maret 2027, dan jatuh tempo akhir masing-masing pada 12 Desember 2027 untuk Seri A, 2 Desember 2029 untuk Seri B, dan 2 Desember 2031 untuk Seri C.",
+   "Bersamaan dengan itu, perseroan juga merampungkan Sukuk Mudharabah Berkelanjutan II Tahap II senilai total Rp353,98 miliar. Seri A sebesar Rp327,5 miliar memberikan nisbah 6,726 persen dari pendapatan yang dibagihasilkan, dengan indikasi imbal hasil setara 9,50 persen per tahun untuk tenor 370 hari. Seri B sebesar Rp24,84 miliar memberi nisbah 7,788 persen setara 11 persen per tahun untuk tenor 3 tahun, dan Seri C sebesar Rp1,65 miliar memberi nisbah 8,496 persen setara 12 persen per tahun untuk tenor 5 tahun. Perseroan menyatakan tidak akan memotong zakat dari bagi hasil yang diterima pemegang sukuk, dan jadwal pembayaran bagi hasil serta jatuh temponya sama dengan jadwal obligasi di masing-masing seri.",
+   "Penjaminan emisi untuk kedua instrumen ini dibagi ke lima perusahaan sekuritas dengan porsi terbesar dipegang PT Maybank Sekuritas Indonesia, yakni Rp75 miliar (46,37 persen) untuk obligasi dan Rp175 miliar (49,43 persen) untuk sukuk. Empat penjamin lain adalah PT Aldiracita Sekuritas Indonesia, PT BNI Sekuritas, PT BRI Danareksa Sekuritas, dan PT KB Valbury Sekuritas, dengan porsi masing-masing tercantum lengkap dalam dokumen. Wali amanat untuk kedua instrumen adalah PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk. Total dana yang terkumpul dari obligasi dan sukuk mencapai Rp515,74 miliar, sedikit di bawah target awal penawaran umum berkelanjutan tahap ini yang sebelumnya diberitakan senilai sekitar Rp550 miliar."
+  ],
+  "fotoAdegan": "Palm oil plantation workers loading freshly harvested fruit bunches onto a truck in early morning light",
+  "takeaway": "Laporan ini netral bagi Eagle High Plantations, karena isinya hanya memastikan hasil akhir dari program obligasi dan sukuk yang sebelumnya sudah disetujui, dengan nilai terbit Rp515,74 miliar yang sedikit di bawah target awal sekitar Rp550 miliar. Dana yang masuk akan menambah kas perusahaan, tetapi di sisi lain menambah total utang karena pokoknya dibayar sekaligus di akhir periode (bullet payment) bukan dicicil, dan membawa beban bunga tetap 9,5 sampai 12 persen per tahun yang akan membebani laporan arus kas serta beban bunga tahunan ke depan. Yang perlu dipantau berikutnya adalah pembayaran kupon dan bagi hasil pertama pada 2 Maret 2027, serta jatuh tempo pelunasan pokok Seri A pada 12 Desember 2027, sebagai ujian pertama kemampuan perusahaan memenuhi kewajiban ini tepat waktu.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Penyelesaian proses penawaran umum obligasi dan sukuk (Tanggal Emisi)"
+   },
+   {
+    "tanggal": "2027-03-02",
+    "acara": "Pembayaran kupon obligasi dan bagi hasil sukuk pertama"
+   },
+   {
+    "tanggal": "2027-12-12",
+    "acara": "Jatuh tempo pelunasan Obligasi dan Sukuk Mudharabah Seri A"
+   },
+   {
+    "tanggal": "2029-12-02",
+    "acara": "Jatuh tempo pelunasan Obligasi dan Sukuk Mudharabah Seri B"
+   },
+   {
+    "tanggal": "2031-12-02",
+    "acara": "Jatuh tempo pelunasan Obligasi dan Sukuk Mudharabah Seri C"
+   }
+  ]
+ },
+ {
   "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
@@ -1176,6 +1315,115 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "pgun-klarifikasi-uma-tak-ada-rencana-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "PGUN Klarifikasi [UMA]: Tak Ada Rencana Aksi Korporasi",
+  "deck": "PGUN menyatakan tidak ada fakta material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan, menanggapi permintaan penjelasan Bursa atas volatilitas sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:01:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PGUN_E023A_f23243a6-7968-4063-9352-53e634a2c439-20261130160130.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGUN",
+  "tags": [
+   "PGUN",
+   "Pradiksi Gunatama",
+   "UMA",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Pradiksi Gunatama Tbk (PGUN) memberikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat BEI Nomor S-14636/BEI-PP1/11-2026 tanggal 26 November 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Jawaban itu disampaikan lewat surat Nomor 179/DIR/PGUN-BEI/EXT/XI/2026 tertanggal 30 November 2026, yang ditandatangani atas nama PT Pradiksi Gunatama Tbk oleh Tamlikho.",
+   "Dalam surat itu, perseroan menjawab tujuh pertanyaan baku yang biasa diajukan Bursa saat terjadi lonjakan harga atau volume saham di luar kebiasaan. PGUN menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan sesuai Peraturan OJK Nomor 31/POJK.04/2015, maupun sesuai Peraturan I-E BEI poin III.2.1 dan IV.2.1. Perseroan juga menegaskan tidak ada kejadian penting lain yang material dan belum disampaikan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham.",
+   "Terkait rencana ke depan, PGUN menyatakan tidak memiliki rencana aksi korporasi yang akan berdampak pada pencatatan sahamnya di Bursa, setidaknya dalam tiga bulan mendatang. Corporate secretary perseroan juga mengonfirmasi langsung ke Pemegang Saham Utama dan Pengendali Perseroan, dan keduanya menyatakan tidak memiliki rencana atau maksud apa pun terkait kepemilikan saham mereka di PGUN."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving coal along a dusty access road at an open pit mine in Kalimantan, overcast sky",
+  "takeaway": "Laporan ini netral bagi PGUN, karena isinya murni bantahan administratif atas permintaan Bursa, bukan pengumuman transaksi atau aksi korporasi nyata yang mengubah kondisi keuangan perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh di sini, karena itu memang pesan utamanya: perusahaan memastikan belum ada rencana right issue, akuisisi, atau private placement yang bisa menambah saham beredar dan menggerus laba per saham pemegang saham lama. Yang perlu dipantau investor adalah apakah harga atau volume transaksi PGUN tetap bergerak tidak wajar setelah surat ini, yang bisa memicu permintaan penjelasan susulan dari Bursa, serta apakah pernyataan 'tidak ada rencana aksi korporasi dalam tiga bulan ke depan' ini benar-benar bertahan atau berubah sebelum periode tersebut berakhir.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "transaksi-afiliasi-foru-rp555-miliar-pinjaman-ke-borneo-prima",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi FORU Rp555 Miliar: [Pinjaman] ke Borneo Prima",
+  "deck": "FORU meminjamkan hingga Rp555 miliar dana hasil rights issue ke afiliasi Borneo Prima, setara 47,87% ekuitas, tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T15:54:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FORU_E019_6bd5d727-2d62-4b1e-9cb7-eda9cf51f791-20261130155434.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FORU",
+  "tags": [
+   "FORU",
+   "Transaksi Afiliasi",
+   "Transaksi Material",
+   "Rights Issue"
+  ],
+  "body": [
+   "PT Fortune Indonesia Tbk (FORU) resmi meminjamkan dana kepada PT Borneo Prima (BP) lewat Perjanjian Pinjaman No. 230/BP/JKT/XI/2026 yang ditandatangani 26 November 2026. Jumlah pokok pinjaman maksimal Rp555 miliar. Dana ini berasal dari hasil penawaran umum dengan hak memesan efek terlebih dahulu (rights issue) I Perseroan, setelah dipotong biaya emisi tersisa Rp548.255.937.856, ditambah bunga dari penempatan dana tersebut selama belum dicairkan ke BP. BP akan memakai pinjaman ini untuk membiayai sebagian kebutuhan modal kerjanya.",
+   "Nilai pinjaman ini setara 47,87 persen dari ekuitas Perseroan yang tercatat Rp1,16 triliun per 30 September 2026, berdasarkan laporan keuangan yang sudah ditelaah terbatas oleh Kantor Akuntan Publik Mulyamin Sensi dan Suryanto. Karena menyentuh lebih dari 20 persen ekuitas, transaksi ini masuk kategori Transaksi Material yang wajib diumumkan ke publik. Namun karena nilainya belum melewati 50 persen ekuitas, Perseroan tidak perlu meminta persetujuan Rapat Umum Pemegang Saham untuk pinjaman ini. Transaksi ini juga tergolong Transaksi Afiliasi karena FORU memegang 10.780 saham Seri A BP yang setara 49 persen modal BP, dan kedua perusahaan punya anggota direksi serta komisaris yang sama orangnya. Perseroan menyatakan transaksi ini tidak mengandung benturan kepentingan, karena tidak ada perbedaan kepentingan ekonomis antara Perseroan dan pribadi direksi, komisaris, atau pemegang saham utamanya.",
+   "Pinjaman ini merupakan realisasi dari rencana penggunaan dana rights issue I yang sudah diungkap dalam prospektus 14 September 2026, setelah pernyataan pendaftarannya dinyatakan efektif oleh OJK lewat surat No. S-116/D.04/2026 tanggal 11 September 2026. Sesuai Peraturan OJK No. 17/2020, Perseroan wajib menunjuk penilai independen, dalam hal ini Kantor Jasa Penilai Publik Kusnanto dan Rekan, untuk menilai kewajaran transaksi ini. Perseroan juga wajib melaporkan realisasi pinjaman ini dalam laporan tahunan mendatang."
+  ],
+  "fotoAdegan": "Businesspeople in formal attire walking through a glass-walled corporate lobby in a Jakarta high-rise, afternoon light streaming in.",
+  "takeaway": "Laporan ini cenderung negatif bagi pemegang saham: hampir separuh dana segar hasil rights issue, yang baru saja dikumpulkan dari publik, kini mengalir sebagai pinjaman ke perusahaan afiliasi yang kepemilikan Perseroan di dalamnya cuma 49 persen, bukan disalurkan ke bisnis inti FORU sendiri. Yang tersentuh adalah posisi kas dan ekuitas Perseroan: uang tunai yang tadinya likuid berubah jadi piutang pinjaman ke Borneo Prima, sehingga pengembaliannya bergantung pada kemampuan bayar perusahaan afiliasi itu, bukan lagi kas bebas yang bisa langsung dipakai FORU untuk operasional atau ekspansinya sendiri. Nilainya pun berada tepat di bawah ambang 50 persen ekuitas yang mewajibkan persetujuan RUPS, sehingga keputusan ini cukup diambil direksi dan komisaris tanpa suara pemegang saham publik. Yang perlu dipantau berikutnya adalah hasil penilaian independen oleh KJPP Kusnanto dan Rekan atas kewajaran pinjaman ini, yang nilainya belum diumumkan di dokumen ini, serta realisasi dan pembayaran kembali pinjaman tersebut yang wajib dilaporkan Perseroan dalam laporan tahunan mendatang.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "obligasi-sukuk-smii-rp4-61-triliun-dicatatkan-di-bei-21-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk SMII Rp4,61 Triliun: [Dicatatkan] di BEI 21 Desember",
+  "deck": "SMI menerbitkan obligasi tahap III Rp3,37 triliun dan sukuk mudharabah tahap II Rp1,24 triliun, kupon 7,40-8,25 persen per tahun, rating AAA dari Pefindo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T15:41:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SMII_E021_cbc20e0b-4e45-4fe0-bbba-7650b26ccd1d-20261130154118.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMII",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Sarana Multi Infrastruktur (Persero) dengan kode saham SMII menyampaikan prospektus dan term sheet ringkas untuk Obligasi Berkelanjutan V Tahap III Tahun 2026 dan Sukuk Mudharabah Berkelanjutan IV Tahap II Tahun 2026 kepada Bursa Efek Indonesia pada 30 November 2026. Kedua instrumen ini sudah mendapat persetujuan efektif dari Otoritas Jasa Keuangan sejak 26 Juni 2026, dan merupakan bagian dari program penawaran umum berkelanjutan senilai total Rp20 triliun untuk obligasi dan Rp8 triliun untuk sukuk mudharabah.",
+   "Pada tahap ini, perseroan menerbitkan obligasi dengan jumlah pokok Rp3,37 triliun yang terbagi dalam empat seri. Seri A senilai Rp700,29 miliar berbunga 7,40 persen per tahun dengan tenor 370 hari kalender dan jatuh tempo 28 Desember 2027. Seri B senilai Rp930,06 miliar berbunga 7,90 persen bertenor tiga tahun, jatuh tempo 18 Desember 2029. Seri C senilai Rp1,08 triliun berbunga 8,15 persen bertenor lima tahun, jatuh tempo 18 Desember 2031. Seri D senilai Rp664,06 miliar berbunga 8,25 persen bertenor tujuh tahun, jatuh tempo 18 Desember 2033. Bunga dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 18 Maret 2027.",
+   "Selain obligasi, perseroan juga menawarkan sukuk mudharabah senilai Rp1,24 triliun dalam tiga seri. Seri A senilai Rp524,24 miliar memberi nisbah bagi hasil 3,99 persen dengan indikasi bagi hasil setara 7,40 persen per tahun, bertenor 370 hari kalender. Seri B senilai Rp296,18 miliar memberi nisbah 2,40 persen setara 7,90 persen per tahun, bertenor tiga tahun. Seri C senilai Rp415,57 miliar memberi nisbah 3,48 persen setara 8,15 persen per tahun, bertenor lima tahun. Kedua instrumen ini mendapat peringkat idAAA dari Pefindo untuk obligasi dan idAAA syariah untuk sukuk mudharabah, serta dijamin secara kesanggupan penuh oleh lima penjamin emisi yakni BNI Sekuritas, Indo Premier Sekuritas, Mandiri Sekuritas, Mega Capital Sekuritas, dan Trimegah Sekuritas Indonesia, dengan Bank Mandiri sebagai wali amanat.",
+   "Masa penawaran umum dijadwalkan pada 14-15 Desember 2026, diikuti penjatahan pada 16 Desember, pembayaran dari investor pada 17 Desember, distribusi elektronik pada 18 Desember, dan pencatatan di Bursa Efek Indonesia pada 21 Desember 2026."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting steel reinforcement bars at a toll road construction site, cranes in background, bright daylight",
+  "takeaway": "Penerbitan ini netral bagi fundamental perseroan karena merupakan pelaksanaan tahap rutin dari program obligasi dan sukuk yang sudah disetujui OJK sejak pertengahan tahun, sesuai mandat SMI sebagai lembaga pembiayaan infrastruktur yang memang mengandalkan penerbitan utang untuk disalurkan sebagai pembiayaan. Pos yang tersentuh adalah beban bunga, sebab kupon 7,40 sampai 8,25 persen per tahun pada obligasi dan indikasi bagi hasil setara pada sukuk akan menambah biaya keuangan perseroan selama bertahun-tahun ke depan, sementara arus kas masuk dari dana sekitar Rp4,61 triliun yang terkumpul dari tahap ini akan menambah likuiditas yang bisa disalurkan kembali sebagai pembiayaan infrastruktur. Rating idAAA dari Pefindo dan penjaminan dengan kesanggupan penuh dari lima sekuritas menunjukkan pasar masih percaya pada kemampuan bayar perseroan. Yang perlu dipantau selanjutnya adalah masa penawaran umum pada 14-15 Desember 2026, penjatahan pada 16 Desember, dan pencatatan di Bursa Efek Indonesia pada 21 Desember 2026, karena baru pada tahap itu dana benar-benar terkumpul dan kewajiban bunga perseroan efektif bertambah.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetIntam Ringkas PUB Obligasi Berkelanjutan V Sarana Multi Infrastruktur Tahap III Tahun 2026 dan Sukuk Mudharabah Berkelanjutan IV Sarana Multi Infrastruktur ",
+  "jadwal": [
+   {
+    "tanggal": "2026-06-26",
+    "acara": "Tanggal efektif OJK atas penawaran umum berkelanjutan"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Tanggal penjatahan efek"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal pembayaran dari investor"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Distribusi efek secara elektronik"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-18",
+    "acara": "Pembayaran bunga obligasi dan bagi hasil sukuk pertama"
+   }
+  ]
+ },
+ {
   "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
   "category": "Industri",
   "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
@@ -1204,6 +1452,33 @@ var ARTICLES = [
   "imageV": "mx2zrp2x"
  },
  {
+  "slug": "mlia-tanggapi-bursa-soal-volatilitas-saham-nihil-info-material",
+  "category": "Aksi Korporasi",
+  "title": "MLIA Tanggapi Bursa soal Volatilitas Saham: [Nihil] Info Material",
+  "deck": "MLIA menjawab surat Bursa soal lonjakan volatilitas transaksi sahamnya: tidak ada informasi material, rencana aksi korporasi, maupun perubahan kepemilikan pemegang saham utama atau pengendali.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T15:03:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MLIA_E023A_b84dbf98-024b-4b94-b140-2f759981345e-20261130150311.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MLIA",
+  "tags": [
+   "MLIA",
+   "Mulia Industrindo",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "Mulia Industrindo Tbk (MLIA) resmi menjawab surat Bursa Efek Indonesia No. S-14724/BEI.PP1/11-2026 tanggal 26 November 2026 yang meminta penjelasan atas volatilitas transaksi efek perusahaan. Dalam surat balasan bernomor 0082/MLIA/BOD-COS/XI/2026 tertanggal 30 November 2026, perusahaan menegaskan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/2015 tentang keterbukaan informasi maupun Peraturan Bursa Nomor I-E.",
+   "Perusahaan juga menjawab tujuh poin pertanyaan baku dari Bursa. Tidak ada kejadian penting lain yang material dan belum diungkapkan ke publik. Tidak ada aktivitas transaksi atau perubahan kepemilikan saham oleh pemegang saham tertentu sebagaimana dimaksud POJK Nomor 11/2017 tentang laporan kepemilikan saham. Perusahaan menyatakan belum memiliki rencana aksi korporasi dalam waktu dekat, setidaknya dalam tiga bulan mendatang, yang bisa berakibat pada pencatatan sahamnya di Bursa. Pemegang saham utama juga belum punya rencana apa pun terhadap kepemilikan sahamnya, dan pemegang saham pengendali menyatakan belum ada rencana terkait pengendaliannya di perusahaan.",
+   "Surat tersebut ditandatangani oleh Linda Halim selaku Direktur sekaligus Corporate Secretary Mulia Industrindo. Jawaban ini merupakan bentuk kepatuhan emiten terhadap permintaan konfirmasi rutin yang biasa dikirim Bursa ketika harga atau volume perdagangan suatu saham bergerak di luar kebiasaan."
+  ],
+  "fotoAdegan": "Workers in safety gear inspecting large glass sheets moving along a conveyor inside an industrial glass factory",
+  "takeaway": "Laporan ini netral karena isinya hanya konfirmasi rutin bahwa tidak ada aksi korporasi, perubahan kepemilikan, atau informasi tersembunyi yang memicu lonjakan harga saham MLIA, bukan kabar baru yang mengubah prospek perusahaan. Yang disentuh di sini adalah struktur kepemilikan saham, karena pasar ingin memastikan pemegang saham utama dan pengendali tidak diam-diam melepas atau menambah porsi sahamnya sebelum harga bergerak liar, sebab perubahan semacam itu bisa mengubah siapa yang memegang hak suara terbesar di perusahaan. Yang perlu dipantau selanjutnya adalah apakah pergerakan harga saham MLIA mereda dalam beberapa hari mendatang atau Bursa kembali mengirim permintaan konfirmasi, mengingat perusahaan sendiri menyebut belum ada rencana aksi korporasi setidaknya hingga tiga bulan ke depan sejak surat ini terbit pada 30 November 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk",
   "category": "Industri",
   "title": "Petrokimia Gresik [Borong] 12 Penghargaan Inovasi Pupuk",
@@ -1229,6 +1504,40 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan pabrik baru, melainkan pabrik lama yang dibuat lebih produktif: kapasitas pupuk SP-26 naik 39 persen dan produksi amoniak, bahan baku utama pupuk urea serta NPK, naik dari 35.280 ke 37.500 ton per bulan tanpa tambahan investasi besar, sementara konsumsi gas untuk energinya malah turun 18 persen. Yang langsung terdampak adalah Petrokimia Gresik sebagai produsen pupuk milik negara dan, pada akhirnya, petani yang bergantung pada pasokan pupuknya. Arah yang terbaca dari pola ini adalah strategi menambah pasokan lewat optimalisasi aset yang sudah berdiri ketimbang membangun fasilitas baru, cara yang biasanya lebih cepat dan lebih murah untuk menambah stok pupuk domestik. Yang akan menguji apakah efisiensi di atas kertas ini benar-benar menambah pasokan di lapangan adalah data realisasi distribusi pupuk bersubsidi pada musim tanam mendatang, atau alokasi pupuk bersubsidi pemerintah untuk tahun 2027.",
   "imageV": "mx2zrpi3"
+ },
+ {
+  "slug": "paparan-publik-sgro-3-desember-laba-bersih-naik-9-ke-rp951-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik SGRO 3 Desember: [Laba Bersih] Naik 9% ke Rp951 Miliar",
+  "deck": "SGRO menjadwalkan paparan publik tahunan 3 Desember 2026, memuat laba bersih 9M26 naik 9% menjadi Rp951 miliar dan rasio utang yang turun tajam.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:57:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SGRO",
+  "tags": [
+   "SGRO",
+   "Paparan Publik",
+   "Prime Agri Resources",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT Prime Agri Resources Tbk (SGRO), nama baru dari Sampoerna Agro setelah RUPS Luar Biasa 13 Januari 2026, menyampaikan materi Paparan Publik Tahunan 2026 ke Bursa Efek Indonesia. Acara akan berlangsung Kamis, 3 Desember 2026, pukul 10.00 WIB di Sudirman Hall, Sequis Tower Lantai 2, Jalan Jenderal Sudirman Kav. 71, Jakarta Selatan. Surat pemberitahuan ditandatangani Corporate Secretary M. Arif Widjaksono, merujuk pada rencana yang sudah disampaikan lewat surat tanggal 19 November 2026.",
+   "Materi yang dilampirkan memuat kinerja sembilan bulan pertama 2026. Laba bersih tercatat Rp951 miliar, naik 9 persen dibandingkan periode yang sama tahun lalu, didorong kenaikan harga jual rata-rata CPO dan inti sawit (PK) serta volume penjualan CPO. Pendapatan naik 8 persen menjadi Rp5,0 triliun, dengan pendapatan dari CPO dan dari PK masing-masing tumbuh 9 persen. Dari sisi neraca, total aset Rp9,06 triliun turun 15 persen dari periode sebanding tahun lalu, sementara kas melonjak 74 persen menjadi Rp1,54 triliun. Rasio utang berbunga terhadap ekuitas turun menjadi 18 persen pada September 2026, jauh dari 105 persen pada akhir 2019, hasil dari strategi penataan ulang jadwal utang yang dijalankan sejak 2020.",
+   "Dari sisi operasional, produksi tandan buah segar (TBS) relatif stabil. Produksi dari kebun plasma dan pihak ketiga naik 13 persen, sementara produksi dari kebun inti turun 7 persen akibat program peremajaan tanaman. Produksi CPO naik 1 persen dengan tingkat ekstraksi minyak (OER) membaik ke 21,0 persen dari 20,8 persen. Perseroan juga mencatat lebih dari 25.000 hektare lahan telah diremajakan dalam lima tahun terakhir. Materi ini juga menyinggung masuknya AGPA Pte Ltd, anak usaha POSCO International, yang membeli 65,721 persen saham perseroan dari Twinwood Family Holdings (Grup Sampoerna) pada 2025, yang kemudian diikuti perubahan nama perseroan pada awal 2026."
+  ],
+  "fotoAdegan": "Workers loading palm fruit bunches onto a truck at a Sumatran plantation under an overcast tropical sky",
+  "takeaway": "Materi ini condong positif bagi SGRO, karena laba bersih dan pendapatan sama-sama naik di atas 8 persen sementara rasio utang terhadap ekuitas turun tajam dari 105 persen pada 2019 menjadi 18 persen pada September 2026. Pos yang tersentuh adalah struktur modal dan arus kas: rasio utang yang rendah berarti perseroan tidak terlalu bergantung pada pinjaman sehingga lebih tahan kalau harga sawit turun atau bunga bank naik, sementara kas yang melonjak 74 persen memberi ruang lebih untuk membiayai operasional atau membayar utang jatuh tempo tanpa perlu pinjaman baru. Ekuitas sendiri yang justru turun 12 persen dibanding tahun lalu patut dicermati, meski masih jauh lebih besar dari total liabilitas. Yang perlu dipantau berikutnya adalah paparan publik itu sendiri pada 3 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci rencana ke depan pasca masuknya pemegang saham baru POSCO International.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Paparan publik tahunan SGRO di Sudirman Hall, Jakarta"
+   }
+  ]
  },
  {
   "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
@@ -14068,8 +14377,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pnbn-25-nov-laba-3q26-naik-3-jadi-rp2-26-t",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PNBN 25 Nov: [Laba] 3Q26 Naik 3% jadi Rp2,26 T",
-  "deck": "Bank Panin menggelar Public Expose tahunan 25 November 2026, memaparkan laba bersih sembilan bulan 2026 Rp2,26 triliun, naik 3 persen secara tahunan.",
+  "title": "Public Expose PNBN 25 Nov: Kredit 2027 [Ditarget] 6-7%",
+  "deck": "Panin Bank melaporkan hasil Public Expose 25 November 2026: manajemen menargetkan kredit tumbuh 6-7 persen tahun depan dan menjaga rasio modal di atas 30 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T17:28:30",
@@ -14080,16 +14389,16 @@ var ARTICLES = [
    "PNBN",
    "Bank Panin",
    "Public Expose",
-   "kinerja keuangan"
+   "kredit"
   ],
   "body": [
-   "PT Bank Pan Indonesia Tbk (PNBN) alias Panin Bank akan menggelar Public Expose Tahunan pada Rabu, 25 November 2026, pukul 10.30 WIB di Gedung PaninBank Lantai 4, Jalan Jenderal Sudirman, Senayan, Jakarta Pusat. Materi paparan telah disampaikan ke Bursa Efek Indonesia oleh Corporate Secretary Jasman Ginting Munthe, merujuk pada surat direksi perseroan tertanggal 11 November 2026.",
-   "Dalam materi tersebut, Panin Bank memaparkan kinerja sembilan bulan pertama 2026. Total aset perusahaan tercatat Rp232,66 triliun per September 2026, naik 2,65 persen dibandingkan periode yang sama tahun lalu sebesar Rp226,64 triliun. Total kredit nyaris stagnan di Rp142,36 triliun, sementara dana pihak ketiga turun tipis 0,14 persen menjadi Rp149,79 triliun. Laba bersih periode berjalan naik 3 persen menjadi Rp2,26 triliun dari Rp2,2 triliun setahun sebelumnya. Namun laba komprehensif, yang sudah memasukkan perubahan nilai surat berharga yang belum direalisasikan, merosot 87 persen menjadi Rp369 miliar dari Rp2,94 triliun, akibat beban komprehensif lain senilai Rp1,89 triliun dibandingkan keuntungan Rp744 miliar pada periode sebelumnya.",
-   "Dari sisi rasio, kecukupan modal (CAR) konsolidasi tercatat 36,65 persen per September 2026, turun dari 37,45 persen setahun sebelumnya namun masih jauh di atas batas minimum yang ditetapkan regulator. Rasio kredit bermasalah (NPL) gross turun menjadi 3,04 persen dari 3,16 persen, sementara NPL netto naik tipis menjadi 1,13 persen dari 1,11 persen. Komposisi kredit masih didominasi segmen ritel dan UKM sebesar 58 persen, dan rasio dana murah (CASA) naik dari 40 persen menjadi 41 persen dibandingkan Desember 2025.",
-   "Materi itu juga mencantumkan struktur pemegang saham per September 2026: PT Panin Financial Tbk menguasai 46,04 persen saham, ANZ melalui Votraint memegang 38,82 persen, publik 15,08 persen, dan sisanya 0,06 persen berupa saham treasuri. Per 19 November 2026, harga saham PNBN berada di Rp790 per lembar dengan total 24,09 miliar saham beredar, setara kapitalisasi pasar sekitar Rp19,03 triliun atau sekitar US$1,04 miliar."
+   "PT Bank Pan Indonesia Tbk (PNBN) alias Panin Bank melaporkan ke Bursa Efek Indonesia hasil Public Expose Tahunan yang digelar Rabu, 25 November 2026, dengan 16 peserta eksternal hadir. Dalam sesi tanya jawab, manajemen mengungkapkan Panin Bank menargetkan pertumbuhan kredit sekitar 6 sampai 7 persen untuk tahun 2027, sembari berkomitmen menjaga rasio kecukupan modal (CAR), yakni ukuran seberapa besar modal bank dibandingkan risiko kreditnya, tetap di atas 30 persen.",
+   "Manajemen menjelaskan bahwa kenaikan laba bersih sembilan bulan 2026 ditopang oleh turunnya beban bunga sebesar 5,8 persen menjadi Rp4,81 triliun, sejalan dengan membaiknya margin bunga bersih atau NIM, yaitu selisih antara bunga yang diterima bank dari kredit dan bunga yang dibayarkan ke nasabah penyimpan, dibandingkan dengan aset produktifnya. NIM Panin Bank naik dari 4,24 persen menjadi 4,39 persen. Dalam jawaban tersebut, manajemen menyebut laba bersih periode berjalan sembilan bulan 2026 sebesar Rp2,25 triliun, naik dari Rp2,19 triliun pada periode yang sama tahun sebelumnya.",
+   "Soal strategi ke depan, manajemen menyatakan tetap akan selektif menyalurkan kredit karena ketidakpastian ekonomi dan tren suku bunga naik yang bisa menekan daya beli, terutama di segmen ritel. Di sisi digital banking, Panin Bank akan terus menambah fitur aplikasi dan memperkuat keamanan transaksi nasabah.",
+   "Fakta dari paparan sebelumnya masih berlaku sebagai latar: total aset konsolidasi Rp232,66 triliun per September 2026, total kredit nyaris stagnan di Rp142,36 triliun, dana pihak ketiga turun tipis jadi Rp149,79 triliun, dan CAR konsolidasi 36,65 persen. Laba komprehensif, yang sudah memasukkan untung-rugi surat berharga yang belum dijual bank, masih tercatat longsor 87 persen jadi Rp369 miliar dari Rp2,94 triliun akibat beban komprehensif lain Rp1,89 triliun."
   ],
   "fotoAdegan": "Bank tellers assisting customers at service counters inside a busy Indonesian bank branch, soft natural daylight.",
-  "takeaway": "Materi ini netral bagi Panin Bank: kinerja inti masih tumbuh tipis, tapi ada satu sinyal yang perlu dicermati. Laba bersih sembilan bulan 2026 naik 3 persen jadi Rp2,26 triliun, namun laba komprehensif, yaitu laba bersih yang sudah ditambah atau dikurangi untung-rugi dari surat berharga yang belum dijual bank, justru longsor 87 persen jadi Rp369 miliar dari Rp2,94 triliun, karena beban komprehensif lain Rp1,89 triliun yang langsung mengurangi ekuitas perusahaan meski tidak tercatat sebagai rugi operasional. Permodalan bank tetap sangat tebal dengan rasio kecukupan modal 36,65 persen, jauh di atas batas minimum, sehingga kemampuan menyerap risiko belum terganggu. Yang perlu dipantau adalah paparan manajemen dalam Public Expose 25 November 2026, termasuk penjelasan soal penurunan laba komprehensif ini dan proyeksi kinerja sampai akhir tahun.",
+  "takeaway": "Laporan hasil Public Expose ini netral bagi Panin Bank: penjelasan manajemen soal turunnya beban bunga dan membaiknya margin bunga bersih memperkuat cerita laba yang sudah diketahui publik, sementara target pertumbuhan kredit 6-7 persen untuk 2027 tergolong konservatif, bukan sinyal ekspansi besar. Pos yang tersentuh adalah beban bunga dan margin bunga bersih atau NIM, yakni selisih pendapatan bunga dari kredit dikurangi biaya bunga ke nasabah penyimpan dibagi aset produktif bank; NIM naik dari 4,24 persen jadi 4,39 persen karena bank menekan biaya dananya, dan rasio ini dipantau pasar karena menunjukkan efisiensi bank mengelola biaya dana di tengah kredit yang nyaris stagnan. Yang perlu dipantau berikutnya adalah realisasi target pertumbuhan kredit 6-7 persen di 2027, dan apakah laba komprehensif yang sembilan bulan 2026 ini ambruk 87 persen jadi Rp369 miliar bisa membaik saat laporan keuangan tahunan 2026 terbit, karena dokumen Public Expose ini tidak membahas pemulihan pos tersebut.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -14098,7 +14407,16 @@ var ARTICLES = [
     "tanggal": "2026-11-25",
     "acara": "Public Expose Tahunan Bank Panin"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T15:24:28",
+    "ringkas": "Hasil Public Expose 25 November: Panin Bank targetkan kredit tumbuh 6-7 persen di 2027, CAR dijaga di atas 30 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PNBN_E003_3f4e4171-91c4-4ae9-9efa-cbd44cddcb17-20261130152430.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T15:24:28"
  },
  {
   "slug": "tgka-jual-60-saham-tira-cipta-logistik-ke-japfa-food-divestasi",
@@ -38534,8 +38852,8 @@ var ARTICLES = [
  {
   "slug": "unvr-panggil-rupslb-tarik-168-8-juta-saham-treasuri",
   "category": "Aksi Korporasi",
-  "title": "UNVR Panggil RUPSLB, Tarik [168,8 Juta] Saham Treasuri",
-  "deck": "Unilever Indonesia memanggil RUPSLB 26 November 2026 untuk meminta persetujuan menarik seluruh 168,8 juta saham treasuri hasil buyback 2025, setara 0,44% modal disetor.",
+  "title": "RUPSLB UNVR: Pengurangan Modal [Disetujui], 168,8 Juta Saham Ditarik",
+  "deck": "RUPSLB UNVR 26 November resmi menyetujui penarikan 168,8 juta saham treasuri hasil buyback 2025, didukung 99,99 persen suara yang hadir.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T23:15:12",
@@ -38545,17 +38863,27 @@ var ARTICLES = [
   "tags": [
    "UNVR",
    "RUPSLB",
-   "saham treasuri",
-   "pengurangan modal"
+   "buyback",
+   "saham treasuri"
   ],
   "body": [
-   "Unilever Indonesia Tbk (UNVR) mengundang pemegang saham menghadiri Rapat Umum Pemegang Saham Luar Biasa pada Kamis, 26 November 2026, pukul 10.30 WIB. Rapat digelar di Grha Unilever, Green Office Park Kav. 3, BSD City, Kabupaten Tangerang, dan berlangsung secara elektronik melalui fasilitas eASY.KSEI. Agenda tunggal rapat ini adalah persetujuan rencana pengurangan modal perseroan dengan cara menarik kembali seluruh saham treasuri sebanyak 168.766.700 lembar, atau 100 persen dari saham treasuri yang dimiliki perseroan, setara dengan 0,44 persen dari modal ditempatkan dan disetor perseroan. Saham treasuri ini berasal dari program pembelian kembali saham (buyback) yang dijalankan UNVR sepanjang 31 Juli sampai 30 Oktober 2025.",
-   "Dalam penjelasannya, perseroan menyebut keputusan menarik saham treasuri ini mempertimbangkan kondisi ekonomi dan pasar serta manfaat optimal bagi seluruh pemegang saham. Mengacu pada Pasal 21 huruf b POJK Nomor 29 Tahun 2023 tentang Pembelian Kembali Saham, saham hasil buyback dapat dialihkan dengan cara ditarik kembali melalui pengurangan modal ditempatkan dan disetor, dan tindakan ini wajib mendapat persetujuan pemegang saham lebih dulu. Jika disetujui, Direksi memperoleh kewenangan mengubah Pasal 4 ayat 2 Anggaran Dasar perseroan untuk mencerminkan angka modal ditempatkan dan disetor yang baru setelah pengurangan modal.",
-   "Pemegang saham yang berhak hadir atau memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham per Selasa, 3 November 2026 pukul 16.00 WIB. Deklarasi kehadiran elektronik dan pemberian suara melalui eASY.KSEI dibuka sejak tanggal pemanggilan ini hingga Rabu, 25 November 2026 pukul 12.00 WIB. Bagi yang memberi kuasa secara konvensional, surat kuasa harus disampaikan ke Biro Administrasi Efek, PT Sharestar Indonesia, paling lambat Senin, 23 November 2026 pukul 16.00 WIB. Pemanggilan ini ditandatangani Corporate Secretary UNVR, Mario Abdi Amrillah, pada 4 November 2026."
+   "Unilever Indonesia Tbk (UNVR) resmi mengamankan persetujuan pemegang saham untuk menarik kembali seluruh 168.766.700 saham treasuri hasil program buyback 2025, dalam Rapat Umum Pemegang Saham Luar Biasa yang digelar Kamis, 26 November 2026. Rapat yang dihadiri pemegang saham mewakili 34.875.622.044 saham atau 91,82 persen dari total saham dengan hak suara itu menyetujui agenda tunggal ini dengan 99,99 persen suara setuju, hanya 71.700 saham tidak setuju, dan 65.261.475 saham atau 0,18 persen abstain.",
+   "Agenda tunggal RUPSLB ini adalah persetujuan pengurangan modal perseroan dengan cara menarik kembali seluruh saham treasuri yang berasal dari program pembelian kembali saham (buyback) yang dijalankan UNVR sepanjang 31 Juli sampai 30 Oktober 2025, setara 0,44 persen dari modal ditempatkan dan disetor perseroan. Rapat digelar di Grha Unilever, Green Office Park Kav. 3, BSD City, Kabupaten Tangerang, berlangsung secara elektronik melalui fasilitas eASY.KSEI, sejalan dengan pemanggilan yang disampaikan perseroan pada 4 November 2026.",
+   "Dengan persetujuan ini, pemegang saham juga memberikan kewenangan kepada Direksi UNVR untuk mengubah Pasal 4 ayat 2 Anggaran Dasar perseroan agar mencerminkan angka modal ditempatkan dan disetor yang baru setelah pengurangan modal, serta memberikan kuasa kepada Direksi bersama Sdr. Enrico Sihotang untuk menyatakan keputusan rapat di hadapan notaris dan mendaftarkan perubahan modal tersebut ke Menteri Hukum Republik Indonesia. Dalam rapat yang berlangsung pukul 10.52 hingga 11.15 WIB itu, tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat atas agenda tersebut."
   ],
   "fotoAdegan": "Modern glass corporate office building exterior in a planned business park, BSD City Tangerang, daytime sky, wide street view",
-  "takeaway": "Laporan ini netral bagi kinerja Unilever Indonesia, karena isinya cuma menuntaskan secara administratif program buyback yang sudah berjalan sejak pertengahan 2025, dan porsi saham yang ditarik jauh di bawah 1 persen dari modal disetor sehingga dampaknya tidak material. Yang tersentuh adalah jumlah saham beredar dan modal disetor perseroan, karena begitu 168,8 juta saham treasuri ini resmi ditarik, jumlah saham yang beredar di pasar berkurang sedikit sehingga laba per saham, yaitu laba bersih dibagi jumlah saham, bisa naik tipis karena pembaginya mengecil. Modal ditempatkan dan disetor perseroan juga akan disesuaikan turun mengikuti pengurangan saham ini, sesuai perubahan Pasal 4 ayat 2 Anggaran Dasar yang akan dilakukan Direksi setelah rapat. Yang perlu dipantau adalah hasil RUPSLB pada 26 November 2026, karena persetujuan pemegang saham memang disyaratkan lebih dulu sebelum pengurangan modal ini bisa benar-benar dieksekusi, dengan tenggat deklarasi kehadiran elektronik pada 25 November 2026 pukul 12.00 WIB bagi pemegang saham yang ingin ikut memberi suara.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini netral bagi Unilever Indonesia, karena cuma mengukuhkan secara formal rencana penarikan saham treasuri yang sudah diumumkan sejak awal November, dan porsinya memang kecil, 168,8 juta saham cuma 0,44 persen dari modal disetor, sehingga dukungan 99,99 persen suara yang hadir tidak mengubah perhitungan dampaknya ke investor. Pos yang tersentuh adalah jumlah saham beredar dan modal disetor perseroan: begitu saham treasuri ini resmi ditarik, jumlah saham yang beredar di pasar berkurang tipis sehingga laba per saham, yaitu laba bersih dibagi jumlah saham, bisa naik sedikit karena pembaginya mengecil, sementara modal ditempatkan dan disetor di Anggaran Dasar akan disesuaikan turun mengikuti pengurangan ini. Yang perlu dipantau berikutnya adalah realisasi perubahan Pasal 4 ayat 2 Anggaran Dasar oleh Direksi serta pendaftarannya ke Menteri Hukum Republik Indonesia, karena dokumen RUPSLB ini memberi kuasa itu tanpa menyebut tenggat waktu pastinya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T22:08:47",
+    "ringkas": "RUPSLB UNVR 26 November menyetujui penarikan 168,8 juta saham treasuri dengan dukungan 99,99 persen suara yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_UNVR_E013_bae64840-66fe-4d2f-a501-d774863a2d5b-20261130220849.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T22:08:47",
+  "peristiwa": "rups"
  },
  {
   "slug": "giaa-rampungkan-alih-saham-gmfi-ke-danantara-jelang-rights-issue",
@@ -39053,8 +39381,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-hero-26-nov-calon-presdir-berafiliasi-pemegang-saham-utama",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB HERO 26 Nov, Calon Presdir [Berafiliasi] Pemegang Saham Utama",
-  "deck": "HERO memanggil RUPSLB pada 26 November 2026 untuk menyetujui perubahan susunan direksi, termasuk calon presiden direktur baru yang berafiliasi dengan pemegang saham utama.",
+  "title": "RUPSLB HERO 26 Nov: [Presdir Baru] Macisaac Disetujui 97,45%",
+  "deck": "RUPSLB HERO 26 November 2026 menyetujui 97,45% suara pengangkatan Fraser Joseph Macisaac sebagai presiden direktur baru, menggantikan Hadrianus Wahyu Trikusumo yang mengundurkan diri.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T18:14:22",
@@ -39065,16 +39393,27 @@ var ARTICLES = [
    "HERO",
    "RUPSLB",
    "Direksi",
-   "Tata Kelola"
+   "Komisaris"
   ],
   "body": [
-   "PT DFI Retail Nusantara Tbk (HERO) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Kamis, 26 November 2026, pukul 14.00 WIB di Indy Bintaro Office Park, Tangerang Selatan, dengan opsi hadir fisik maupun elektronik melalui sistem eASY.KSEI. Agenda tunggal rapat ini adalah persetujuan perubahan susunan pengurus perseroan. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham sampai Selasa, 3 November 2026 pukul 16.00 WIB, berhak hadir atau diwakili dalam rapat.",
-   "Dalam materi RUPSLB, perseroan membuka profil calon presiden direktur baru, Fraser Joseph Macisaac, warga negara Kanada berusia 38 tahun yang berdomisili di Jakarta. Ia meniti karier di PwC Calgary sejak 2011, naik dari associate hingga senior manager, sebelum pindah ke PwC Hong Kong pada 2019-2022. Di DFI Retail Group, ia menjabat Head of Finance untuk divisi Supply Chain, Technology, Facilities, dan Procurement sejak Maret 2022, lalu sejak Juli 2025 menjadi Director of Finance DFI IKEA yang mengurus operasional keuangan IKEA di Hong Kong, Taiwan, Macau, dan Indonesia. Dokumen menyebutkan ia tidak berafiliasi dengan anggota direksi atau komisaris Perseroan lainnya, tetapi memiliki hubungan afiliasi dengan salah satu pemegang saham utama Perseroan. Sejak November 2026 ia juga tercatat sebagai Presiden Direktur PT Rumah Mebel Nusantara dan PT Archipelago Property Development, serta Direktur PT Distribusi Mebel Nusantara.",
-   "Bagi pemegang saham yang tidak hadir langsung, perseroan mendorong pemberian kuasa elektronik (e-Proxy) melalui eASY.KSEI kepada PT Electronic Data Interchange Indonesia selaku pihak independen, dengan proses yang harus diselesaikan paling lambat Rabu, 25 November 2026 pukul 12.00 WIB. Alternatifnya, surat kuasa tertulis harus diserahkan ke kantor Biro Administrasi Efek, PT EDI Indonesia di Wisma SMR, Jakarta, dengan tenggat yang sama pada 25 November 2026."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT DFI Retail Nusantara Tbk (HERO) yang digelar Kamis, 26 November 2026 di Indy Bintaro Office Park, Tangerang Selatan, menyetujui pengangkatan Fraser Joseph Macisaac sebagai Presiden Direktur dan Bhavin Patel sebagai Direktur baru, efektif sejak penutupan rapat sampai penutupan RUPS Tahunan 2029. Keputusan ini diambil dengan 97,45 persen suara setuju, setara 3.783.124.227 saham, berbanding 2,37 persen atau 99.138.675 saham yang tidak setuju, tanpa suara abstain.",
+   "Dalam rapat yang sama, pemegang saham juga menyetujui pengunduran diri Hadrianus Wahyu Trikusumo dari jabatan Presiden Direktur dan Charles David Landale dari jabatan Direktur, efektif sejak penutupan rapat. Keduanya diberikan pelunasan dan pembebasan tanggung jawab penuh (acquit et de charge) atas tindakan pengurusan dan pengawasan selama menjabat, sepanjang tindakan itu tercermin dalam laporan tahunan dan laporan keuangan tahun buku 2026.",
+   "RUPSLB dihadiri pemegang saham yang mewakili 92,80 persen dari total 4.183.634.000 saham berhak suara, jauh di atas syarat kuorum setengah dari total saham. Seperti yang sudah diberitakan sebelumnya, Macisaac, warga negara Kanada yang sebelumnya menjabat Director of Finance DFI IKEA, tercatat berafiliasi dengan salah satu pemegang saham utama HERO meski tidak berafiliasi dengan anggota direksi atau komisaris lain.",
+   "Dengan keputusan ini, susunan direksi HERO kini terdiri dari Fraser Joseph Macisaac sebagai Presiden Direktur, Melia Asmita Natawidjaja dan Bhavin Patel sebagai Direktur. Susunan dewan komisaris adalah Ipung Kurnia sebagai Presiden Komisaris, Erry Riyana Hardjapamekas dan Lindawati Gani sebagai Komisaris Independen, serta Jin Pengcheng dan Hei Lam Wong sebagai Komisaris, dengan masa jabatan masing-masing sampai RUPS Tahunan 2029 kecuali Jin Pengcheng yang berakhir pada RUPS Tahunan 2028."
   ],
   "fotoAdegan": "Supermarket aisle with neatly stocked shelves and a staff member in uniform checking inventory under bright store lighting",
-  "takeaway": "Penilaian saya netral: pergantian direksi ini adalah proses tata kelola rutin, tapi profil calon presiden direktur yang berafiliasi dengan salah satu pemegang saham utama HERO patut dicermati karena berpotensi mengurangi independensi direksi terhadap pemegang saham tersebut. Pergantian pengurus semacam ini tidak langsung mengubah pos-pos di laporan keuangan seperti ekuitas atau laba per saham, tetapi arah kebijakan ke depan, termasuk soal arus kas (uang tunai yang keluar masuk perusahaan) yang sempat turun tajam di kuartal III, akan banyak dipengaruhi oleh siapa yang memegang kendali di kursi direksi. Yang perlu dipantau adalah hasil pemungutan suara di RUPSLB pada 26 November 2026, apakah pemegang saham benar-benar menyetujui susunan direksi baru ini, serta tenggat pemberian kuasa elektronik pada 25 November 2026 pukul 12.00 WIB bagi pemegang saham yang tidak hadir langsung.",
-  "sentimen": "netral"
+  "takeaway": "Penilaian saya netral: pergantian direksi ini disetujui dengan suara mayoritas yang kuat, 97,45 persen, jadi secara formal prosesnya berjalan mulus dan tidak ada tanda perlawanan berarti dari pemegang saham, meski 2,37 persen suara menyatakan tidak setuju. Pergantian pengurus semacam ini tidak langsung mengubah pos-pos seperti ekuitas (modal pemilik perusahaan) atau laba per saham, tetapi arah kebijakan keuangan ke depan, termasuk soal arus kas yang sempat turun tajam di kuartal III, akan banyak ditentukan oleh tim direksi baru ini. Afiliasi Presiden Direktur baru dengan salah satu pemegang saham utama tetap patut dicermati karena berpotensi mempengaruhi independensi pengambilan keputusan direksi terhadap pemegang saham tersebut. Yang perlu dipantau berikutnya adalah kinerja susunan direksi baru ini pada laporan keuangan mendatang, serta bagaimana kebijakan perusahaan berubah menjelang RUPS Tahunan 2029 saat masa jabatan direksi dan komisaris ini berakhir.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T22:50:02",
+    "ringkas": "RUPSLB HERO menyetujui 97,45% suara pengangkatan Fraser Joseph Macisaac sebagai presiden direktur baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HERO_E013_0e72cd39-8bc9-46ef-83fc-c5080f6866d0-20261130225004.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T22:50:02",
+  "peristiwa": "rups"
  },
  {
   "slug": "bei-resmi-delisting-etf-xnve-efektif-5-november-2026",

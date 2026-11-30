@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "uy5sMmaxx5A",
+  "title": "BP Batam Groundbreaking Proyek SWRO Kabil Rp600 Miliar",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "BP Batam bersama Citramas Group memulai pembangunan fasilitas Sea Water Reverse Osmosis di Kabil senilai Rp600 miliar untuk menopang pasokan air bagi kawasan industri dan data center di Batam.",
+  "takeaway": "Proyek ini relevan bagi pembaca karena menunjukkan arah investasi infrastruktur yang menopang pertumbuhan industri data center di Batam."
+ },
+ {
+  "id": "YBbQuAIs-WI",
+  "title": "YIA Gelar Pertemuan dengan 33 Maskapai Asing demi Konektivitas Global",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Bandara Internasional Yogyakarta menggelar pertemuan dengan 33 perwakilan maskapai asing pada 25-27 November 2026 untuk memperluas konektivitas penerbangan internasional.",
+  "takeaway": "Pertemuan ini penting bagi pembaca karena berpotensi membuka rute penerbangan baru yang mendorong sektor pariwisata dan bisnis penerbangan di Yogyakarta."
+ },
+ {
   "id": "gnQyxK2QB-o",
   "title": "Presiden Prabowo Minta Konglomerat Bawa Pulang Kekayaan ke RI",
   "category": "Bisnis",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "AKAP",
   "summary": "Presiden Prabowo Subianto kembali ke Indonesia setelah melakukan lawatan ke Filipina dan China untuk menghadiri KTT ASEAN dan APEC. Lawatan itu menghasilkan komitmen investasi senilai hampir Rp1.600 triliun.",
   "takeaway": "Komitmen investasi sebesar itu layak dipantau karena berpotensi mempengaruhi arus modal masuk dan sejumlah proyek strategis nasional ke depan."
- },
- {
-  "id": "uBsyd87ULJ0",
-  "title": "Koperasi Desa Perkuat Ekonomi Lewat Distribusi Pupuk di Kulon Progo",
-  "category": "UMKM",
-  "program": "tvOneNews",
-  "summary": "Koperasi Desa Merah Putih di Desa Kembang, Kulon Progo, berperan memperkuat ekonomi desa melalui penyediaan dan distribusi pupuk bagi petani setempat.",
-  "takeaway": "Peran koperasi desa dalam rantai distribusi pupuk relevan bagi pembaca yang mengamati penguatan ekonomi berbasis desa dan ketahanan pangan."
- },
- {
-  "id": "fCGCYL-lCog",
-  "title": "Fenomena Makan Tabungan Makin Marak, Ini Bahayanya",
-  "category": "Makroekonomi",
-  "program": "OneNews Update",
-  "summary": "Fenomena makan tabungan atau mantab mencerminkan tekanan finansial masyarakat ketika pendapatan tak lagi cukup menutup kebutuhan harian, sehingga warga terpaksa menggerus simpanan.",
-  "takeaway": "Tren pengurasan tabungan rumah tangga ini menjadi indikator penting untuk membaca daya beli dan kesehatan keuangan masyarakat saat ini."
  }
 ];

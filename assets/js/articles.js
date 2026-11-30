@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
+  "category": "Industri",
+  "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
+  "deck": "KKP dan Polri menandatangani komitmen aksi pengamanan laut dan perlindungan nelayan bernama Blue Policing, diresmikan di Kampung Nelayan Merah Putih Tanjung Banun, Batam.",
+  "image": "assets/img/kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T08:09:17.209Z",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-polri-perkuat-ekonomi-biru-lewat-program-blue-policing-27nJ.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan",
+  "tags": [
+   "KKP",
+   "Polri",
+   "Blue Policing",
+   "Nelayan"
+  ],
+  "body": [
+   "Kementerian Kelautan dan Perikanan (KKP) dan Kepolisian Negara Republik Indonesia (Polri) resmi menjalin kerja sama baru bernama Blue Policing untuk mengamankan laut dan melindungi nelayan. Program ini diluncurkan di Kampung Nelayan Merah Putih (KNMP) Tanjung Banun, Batam, Kepulauan Riau, pada Jumat (27/11), ditandai penandatanganan komitmen aksi antara Direktorat Jenderal Perikanan Tangkap, Direktorat Jenderal Pengawasan Sumber Daya Kelautan dan Perikanan (PSDKP), serta Korps Kepolisian Perairan dan Udara (Korpolairud) Baharkam Polri.",
+   "Kapolri Jenderal Polisi Suyudi Ario Seto menjelaskan Blue Policing berjalan lewat enam kebijakan, yaitu pencegahan gangguan keamanan, penyediaan informasi dan deteksi dini, perlindungan ekosistem perairan, kemitraan dengan masyarakat pesisir, penegakan hukum terintegrasi, dan pengukuran dampak program.",
+   "Komitmen aksi yang ditandatangani mencakup tiga fokus kerja sama. Pertama, pendampingan dan perlindungan nelayan lewat edukasi keselamatan berlayar, penguatan kesadaran hukum, serta dukungan pengamanan dan pencarian pertolongan (SAR). Kedua, pengawasan sumber daya laut melalui tukar-menukar data wilayah rawan, patroli bersama memakai kapal pengawas KKP dan kapal Polairud, serta penanganan illegal fishing dan destructive fishing. Ketiga, pengamanan Kampung Nelayan Merah Putih lewat penguatan kelompok pengawas masyarakat, penugasan personel Binmas Air, serta rencana pembangunan pos pengamanan terpadu di kawasan kampung nelayan.",
+   "Menteri Kelautan dan Perikanan Sakti Wahyu Trenggono menyebut sinergi ini sebagai langkah strategis untuk pengelolaan dan perlindungan sumber daya laut secara berkelanjutan, menurut keterangan KKP. Ia berharap KNMP Tanjung Banun menjadi model yang nantinya diterapkan di kampung nelayan lain."
+  ],
+  "fotoAdegan": "Police patrol boat cruising past wooden fishing boats near a coastal village, fishermen mending nets on shore, bright midday light",
+  "fotoSumber": "https://kkp.go.id/storage/Berita/kkp-polri-perkuat-ekonomi-biru-lewat-program-blue-policing-27nJ.jpg",
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "takeaway": "Yang berubah di sini adalah kerja sama resmi antar lembaga, KKP dan Polri menandatangani komitmen aksi untuk mengamankan laut lewat tiga hal, pendampingan nelayan, patroli bersama memakai kapal pengawas KKP dan kapal polisi perairan, serta penjagaan Kampung Nelayan Merah Putih termasuk rencana pos pengamanan terpadu. Yang langsung terdampak adalah nelayan di Tanjung Banun, Batam, yang mendapat program keselamatan berlayar dan bantuan SAR, serta pelaku illegal fishing dan destructive fishing yang jadi target penindakan bersama. Siaran pers ini belum menyebut anggaran, jumlah kapal atau personel yang dikerahkan, maupun jadwal perluasan program ke Kampung Nelayan Merah Putih lain, padahal Menteri Trenggono sendiri menyebut Tanjung Banun hanya sebagai contoh yang ingin direplikasi. Salah satu dari enam kebijakan yang disebut Kapolri adalah pengukuran dampak program, tapi belum ada indikator atau target yang dipaparkan. Yang perlu dipantau adalah apakah KKP dan Polri merilis lokasi dan tenggat perluasan Blue Policing ke kampung nelayan lain, karena itu yang akan menentukan apakah program ini berlanjut jadi kebijakan nasional atau berhenti sebagai proyek percontohan tunggal.",
+  "imageV": "mx2zrp2x"
+ },
+ {
+  "slug": "petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk",
+  "category": "Industri",
+  "title": "Petrokimia Gresik [Borong] 12 Penghargaan Inovasi Pupuk",
+  "deck": "Sembilan gugus inovasi Petrokimia Gresik raih Diamond di TKMPN 2026, naikkan produksi pupuk SP-26 dan asam fosfat, serta tekan konsumsi energi pabrik amoniak.",
+  "image": "assets/img/petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:59:54+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481133-petrokimia-gresik-borong-12-penghargaan-tkmpn-2026",
+  "tags": [
+   "petrokimia gresik",
+   "pupuk",
+   "tkmpn",
+   "inovasi industri"
+  ],
+  "body": [
+   "PT Petrokimia Gresik meraih 12 penghargaan dalam Temu Karya Mutu dan Produktivitas Nasional (TKMPN) XXX 2026 yang berlangsung di Padang, Sumatera Barat, pada 23-27 November. Seluruh sembilan tim inovasi yang dikirim perusahaan mendapat peringkat tertinggi, Diamond, dan tiga di antaranya sekaligus dinobatkan sebagai Best Performance. Pencapaian ini penting karena berkaitan langsung dengan kemampuan pasokan pupuk nasional, mengingat Petrokimia Gresik adalah salah satu produsen pupuk utama milik negara yang menopang kebutuhan petani di dalam negeri.",
+   "Tiga inovasi unggulan menyasar titik-titik produksi yang berbeda. Inovasi bernama Flex-Phase berhasil mendongkrak kapasitas produksi pupuk SP-26 di Unit Phonska V dari 565 ton menjadi 786 ton per hari, setara kenaikan 39 persen, sekaligus membuat satu fasilitas bisa memproduksi tiga jenis pupuk secara bergantian dan memangkas waktu pemenuhan target produksi dari 20 hari menjadi 15 hari. Inovasi kedua, Heptagon, menekan konsumsi gas bahan bakar di Pabrik Amoniak 1A sebesar 18 persen sembari menaikkan produksi amoniak, bahan baku utama pupuk urea dan NPK, dari 35.280 ton menjadi 37.500 ton per bulan. Perusahaan mencatat penghematan dari inovasi ini mencapai lebih dari Rp6,32 miliar per tahun.",
+   "Inovasi ketiga, On-Time, meningkatkan produksi asam fosfat, salah satu bahan baku pembuatan pupuk fosfat, sebesar 35,7 persen. Di luar perbaikan proses produksi, Petrokimia Gresik melalui tim inovasi di bidang pupuk anorganik juga mengembangkan Phonska Cair, produk pupuk cair pertama perusahaan dengan formula NPK yang ditambah unsur hara mikro dan zat pengatur tumbuh tanaman.",
+   "Direktur Utama Petrokimia Gresik, Daconi Khotob, menyampaikan bahwa inovasi semacam ini merupakan bagian dari tanggung jawab perusahaan dalam mendukung ketahanan pangan nasional. Menurutnya, semakin produktif dan efisien proses produksi yang dijalankan, semakin kuat pula kemampuan perusahaan memenuhi kebutuhan pupuk petani Indonesia."
+  ],
+  "fotoAdegan": "Workers in safety gear and helmets inspecting large industrial pipes and steel tanks at a fertilizer processing plant in daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/30/6b0d2b42d3679-petrokimia-gresik-borong-12-penghargaan-tkmpn-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan pabrik baru, melainkan pabrik lama yang dibuat lebih produktif: kapasitas pupuk SP-26 naik 39 persen dan produksi amoniak, bahan baku utama pupuk urea serta NPK, naik dari 35.280 ke 37.500 ton per bulan tanpa tambahan investasi besar, sementara konsumsi gas untuk energinya malah turun 18 persen. Yang langsung terdampak adalah Petrokimia Gresik sebagai produsen pupuk milik negara dan, pada akhirnya, petani yang bergantung pada pasokan pupuknya. Arah yang terbaca dari pola ini adalah strategi menambah pasokan lewat optimalisasi aset yang sudah berdiri ketimbang membangun fasilitas baru, cara yang biasanya lebih cepat dan lebih murah untuk menambah stok pupuk domestik. Yang akan menguji apakah efisiensi di atas kertas ini benar-benar menambah pasokan di lapangan adalah data realisasi distribusi pupuk bersubsidi pada musim tanam mendatang, atau alokasi pupuk bersubsidi pemerintah untuk tahun 2027.",
+  "imageV": "mx2zrpi3"
+ },
+ {
   "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
   "category": "Aksi Korporasi",
   "title": "POST Rombak Direksi-Komisaris, [Iskandar] Resmi Dirut Utama",

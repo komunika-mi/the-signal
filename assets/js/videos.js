@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "gnQyxK2QB-o",
+  "title": "Presiden Prabowo Minta Konglomerat Bawa Pulang Kekayaan ke RI",
+  "category": "Bisnis",
+  "program": "AKIS tvOne",
+  "summary": "Presiden Prabowo Subianto meminta para pemilik korporasi dan konglomerat membawa pulang kekayaan mereka dari luar negeri serta ikut membangun perekonomian dalam negeri.",
+  "takeaway": "Seruan repatriasi kekayaan dan investasi domestik ini penting bagi pembaca ekonomi karena menyangkut arah kebijakan terhadap pelaku usaha besar dan aliran modal nasional.",
+  "terbit": "2026-11-30T07:35:32+00:00"
+ },
+ {
   "id": "kjEOdGtoVKs",
   "title": "Batam: Pusat Investasi Indonesia, Simpul Ekonomi Sumatera",
   "category": "Bisnis",

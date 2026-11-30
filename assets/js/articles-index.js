@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
+  "category": "Industri",
+  "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
+  "deck": "KKP dan Polri menandatangani komitmen aksi pengamanan laut dan perlindungan nelayan bernama Blue Policing, diresmikan di Kampung Nelayan Merah Putih Tanjung Banun, Batam.",
+  "date": "30 November 2026",
+  "image": "assets/img/kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan.jpg",
+  "imageV": "mx2zrp2x",
+  "tags": [
+   "KKP",
+   "Polri",
+   "Blue Policing",
+   "Nelayan"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-polri-perkuat-ekonomi-biru-lewat-program-blue-policing-27nJ.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk",
+  "category": "Industri",
+  "title": "Petrokimia Gresik [Borong] 12 Penghargaan Inovasi Pupuk",
+  "deck": "Sembilan gugus inovasi Petrokimia Gresik raih Diamond di TKMPN 2026, naikkan produksi pupuk SP-26 dan asam fosfat, serta tekan konsumsi energi pabrik amoniak.",
+  "date": "30 November 2026",
+  "image": "assets/img/petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk.jpg",
+  "imageV": "mx2zrpi3",
+  "tags": [
+   "petrokimia gresik",
+   "pupuk",
+   "tkmpn",
+   "inovasi industri"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481133-petrokimia-gresik-borong-12-penghargaan-tkmpn-2026"
+ },
+ {
   "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
   "category": "Aksi Korporasi",
   "title": "POST Rombak Direksi-Komisaris, [Iskandar] Resmi Dirut Utama",
@@ -6467,38 +6502,6 @@ var ARTICLES = [
    "utang bank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261120172351-65755-0/FinancialStatement-2026-III-EMAS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "totl-direksi-saleh-tambah-170-700-saham-hak-suara-0-191",
-  "category": "Aksi Korporasi",
-  "title": "TOTL: Direksi Saleh Tambah 200.000 Saham, Hak Suara Jadi 0,197%",
-  "deck": "Direksi TOTL Saleh membeli lagi 200.000 saham pada 26 November 2026 seharga Rp1.190 per saham, hak suaranya naik dari 0,191 persen menjadi 0,197 persen.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOTL",
-   "Total Bangun Persada",
-   "laporan kepemilikan",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-6065-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "silo-david-utama-tambah-300-000-saham-hak-suara-jadi-0-015",
-  "category": "Aksi Korporasi",
-  "title": "SILO: David Utama [Tambah] 300.000 Saham, Hak Suara Jadi 0,015%",
-  "deck": "Direksi SILO David Utama menambah 300.000 saham lewat transaksi repurchase agreement pada 20 November 2026, hak suaranya naik jadi 0,015%.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SILO",
-   "laporan kepemilikan",
-   "direksi",
-   "saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-5674-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

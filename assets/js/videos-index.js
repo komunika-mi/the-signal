@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "gnQyxK2QB-o",
+  "title": "Presiden Prabowo Minta Konglomerat Bawa Pulang Kekayaan ke RI",
+  "category": "Bisnis",
+  "program": "AKIS tvOne",
+  "summary": "Presiden Prabowo Subianto meminta para pemilik korporasi dan konglomerat membawa pulang kekayaan mereka dari luar negeri serta ikut membangun perekonomian dalam negeri.",
+  "takeaway": "Seruan repatriasi kekayaan dan investasi domestik ini penting bagi pembaca ekonomi karena menyangkut arah kebijakan terhadap pelaku usaha besar dan aliran modal nasional."
+ },
+ {
   "id": "kjEOdGtoVKs",
   "title": "Batam: Pusat Investasi Indonesia, Simpul Ekonomi Sumatera",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Fenomena makan tabungan atau mantab mencerminkan tekanan finansial masyarakat ketika pendapatan tak lagi cukup menutup kebutuhan harian, sehingga warga terpaksa menggerus simpanan.",
   "takeaway": "Tren pengurasan tabungan rumah tangga ini menjadi indikator penting untuk membaca daya beli dan kesehatan keuangan masyarakat saat ini."
- },
- {
-  "id": "kTw1s8FNCD8",
-  "title": "Harga Bumbu Dapur di Pasar Tradisional Merangkak Naik",
-  "category": "Makroekonomi",
-  "program": "Kabar Siang",
-  "summary": "Harga sejumlah bumbu dapur di Pasar Gamping, Sleman, naik akibat berkurangnya pasokan. Kencur melonjak dari Rp45 ribu menjadi Rp65 ribu per kilogram, serai juga ikut naik.",
-  "takeaway": "Kenaikan harga bumbu dapur menunjukkan tekanan pasokan pangan yang berdampak langsung pada biaya hidup masyarakat."
  }
 ];

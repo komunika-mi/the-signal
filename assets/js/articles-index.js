@@ -5,6 +5,182 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
+  "deck": "DVLA akan membagikan dividen interim Rp80 per saham, total Rp89,6 miliar, dibayarkan 30 Desember 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DVLA",
+   "dividen interim",
+   "Darya-Varia",
+   "aksi korporasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_DVLA_E007_cb2a729d-23b5-4b26-996d-c67e118adbb2-20261130170155.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jast-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "JAST: [Dematerialisasi] Saham Warkat, Tenggat 6 Mei 2030",
+  "deck": "JAST mewajibkan pemegang saham berbentuk warkat mengonversi sertifikat fisiknya ke bentuk elektronik sebelum 6 Mei 2030, sesuai aturan OJK.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JAST",
+   "dematerialisasi saham",
+   "OJK",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JAST_E019_8e2859ed-345d-4448-a021-4ae9a4d04c51-20261130170029.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "true-revisi-laporan-realisasi-dana-ipo-2022",
+  "category": "Aksi Korporasi",
+  "title": "TRUE [Revisi] Laporan Realisasi Dana IPO 2022",
+  "deck": "TRUE mengoreksi laporan realisasi penggunaan dana IPO untuk periode Juni dan Desember 2022, mengganti laporan yang sebelumnya disampaikan ke OJK.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "penggunaan dana IPO",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_d2406d88-0cbd-4641-b04c-7f8331c0529f-20261130170009.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "true-revisi-laporan-dana-ipo-koreksi-periode-juni-des-2023",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Periode Juni-Des 2023",
+  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode 30 Juni dan 31 Desember 2023, dengan sisa dana tak terpakai hanya Rp43,09 juta.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "laporan realisasi dana IPO",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_35353445-33f2-4a23-890a-6f74be009f82-20261130165951.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "true-revisi-laporan-dana-ipo-koreksi-ketiga-dalam-sehari",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Ketiga dalam Sehari",
+  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode Juni dan Desember 2024, revisi ketiga dalam sehari setelah dua koreksi laporan dana IPO 2022 dan 2023.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "Realisasi Dana IPO",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1ea3daa1-ad07-44dc-a545-08e9a56789d5-20261130165919.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buyback-mtel-rp500-miliar-pembelian-mulai-30-november",
+  "category": "Aksi Korporasi",
+  "title": "Buyback MTEL Rp500 Miliar: [Pembelian] Mulai 30 November",
+  "deck": "Mitratel (MTEL) berencana membeli kembali saham senilai maksimal Rp500 miliar atau hingga 3,06 persen modal disetor, mulai 30 November 2026 hingga 26 Februari 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTEL",
+   "buyback",
+   "Mitratel",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb-20261130164954.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "delisting-edge-1-desember-go-private-disetujui-bei",
+  "category": "Aksi Korporasi",
+  "title": "Delisting EDGE 1 Desember: [Go Private] Disetujui BEI",
+  "deck": "BEI resmi menghapus pencatatan saham EDGE efektif 1 Desember 2026, menyusul proses voluntary delisting dan go private PT Indointernet Tbk.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EDGE",
+   "delisting",
+   "go private",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_EDGE_B006_429ea6c3-57c0-4bac-a616-b9845348de34-20261130164831.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-rlco-laba-9m-2026-naik-19-1-garap-fish-maw",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose RLCO: [Laba] 9M-2026 Naik 19,1%, Garap Fish Maw",
+  "deck": "RLCO paparkan laba 9M-2026 naik 19,1% jadi Rp24,09 miliar, rasio utang-ekuitas turun ke 1,50x, dan anak usaha baru Marinova mulai ekspor fish maw 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RLCO",
+   "public expose",
+   "sarang walet",
+   "fish maw"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RLCO_E003_caeec45c-7546-46aa-9f6e-4b7ed70f37c8-20261130162835.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-pnse-19-24-november-tanggapan-saham-turun-24-6-ke-rp282",
+  "category": "Aksi Korporasi",
+  "title": "UMA PNSE 19-24 November: [Tanggapan] Saham Turun 24,6% ke Rp282",
+  "deck": "BEI meminta penjelasan PNSE setelah harga sahamnya turun 24,60 persen ke Rp282 dan volume transaksi melonjak dalam sepekan terakhir.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNSE",
+   "UMA",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PNSE_E019_980116a8-08e7-49f7-ace9-b16ab28723c8-20261130162157.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-tcpi-6-januari-private-placement-maks-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TCPI 6 Januari: [Private Placement] Maks 10% Saham Baru",
+  "deck": "TCPI menggelar RUPSLB 6 Januari 2027 untuk meminta restu pemegang saham independen atas private placement hingga 10 persen saham baru, memperbarui rencana 2025 yang belum terealisasi.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TCPI",
+   "RUPSLB",
+   "Private Placement",
+   "PMTHMETD"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E001_4e084c6c-0975-4c09-9283-036f1489bb12-20261130161749.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penggabungan-ppln-pln-nd-resmi-gabung-ke-pln-es-efektif-1-november",
+  "category": "Aksi Korporasi",
+  "title": "[Penggabungan] PPLN: PLN ND Resmi Gabung ke PLN ES Efektif 1 November",
+  "deck": "PLN menggabungkan anak usahanya, PLN Nusa Daya, ke dalam PLN ES. Entitas hasil gabungan berganti nama jadi PLN Services, efektif 1 November 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPLN",
+   "penggabungan usaha",
+   "anak usaha",
+   "subholding O&M"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PPLN_E017B_fa93a7c5-acbb-4e00-9d68-3593765ed5b0-20261130161723.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
   "category": "Industri",
   "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
@@ -6324,184 +6500,6 @@ var ARTICLES = [
    "jatuh tempo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0301565c4c_482938f17b.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hmetd-mglv-r-berakhir-23-november-saham-dihapus-24-november",
-  "category": "Aksi Korporasi",
-  "title": "HMETD MGLV-R Berakhir 23 November, Saham [Dihapus] 24 November",
-  "deck": "Masa perdagangan hak right MGLV-R di BEI berakhir 23 November 2026. Mulai 24 November, hak itu dihapus dari daftar efek tercatat bursa.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MGLV",
-   "MGLV-R",
-   "HMETD",
-   "Right Issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan MGLV-R261123-No. Peng-00222BEI.POP11-2026.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-awasi-pangkalan-lpg-tegal-cek-penghapusan-syarat-nonsubsidi",
-  "category": "Energi",
-  "title": "KPPU Awasi Pangkalan LPG Tegal, Cek [Penghapusan] Syarat Nonsubsidi",
-  "deck": "KPPU memeriksa tujuh pangkalan LPG 3 kg di Kabupaten Tegal untuk memastikan PT Hibarnas Jaya benar-benar menghapus syarat wajib beli LPG nonsubsidi bagi pembeli LPG subsidi.",
-  "date": "20 November 2026",
-  "image": "assets/img/kppu-awasi-pangkalan-lpg-tegal-cek-penghapusan-syarat-nonsubsidi.jpg",
-  "imageV": "mwouqgnh",
-  "tags": [
-   "KPPU",
-   "LPG subsidi",
-   "Persaingan usaha",
-   "Tegal"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-periksa-tujuh-pangkalan-lpg-di-tegal-awasi-penghapusan-syarat-pembelian-lpg-nonsubsidi",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "ri-dan-uni-eropa-teken-perjanjian-dagang-cepa",
-  "category": "Global",
-  "title": "RI dan Uni Eropa [Teken] Perjanjian Dagang CEPA",
-  "deck": "Mendag Busan bertolak ke Brussels menandatangani I-EU CEPA dan perjanjian investasi, bagian dari upaya memperluas akses pasar Indonesia ke Uni Eropa.",
-  "date": "20 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Kementerian Perdagangan",
-   "ekspor impor"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/bersiap-tanda-tangani-i-eu-cepa-mendag-busan-bertolak-ke-brussels",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "tspc-suntik-modal-rp60-miliar-ke-tempo-land-porsi-tetap-50-50",
-  "category": "Aksi Korporasi",
-  "title": "TSPC Suntik Modal Rp60 Miliar ke Tempo Land, Porsi Tetap [50-50]",
-  "deck": "TSPC dan anak usahanya Barclay Products menambah modal PT Tempo Land senilai Rp60 miliar, dengan porsi kepemilikan tetap 50-50 di perusahaan itu.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TSPC",
-   "transaksi afiliasi",
-   "Tempo Land",
-   "Barclay Products"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2b4d7dd6b6_001cb5ddb8.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tspc-transaksi-afiliasi-tus-terbitkan-saham-rp50-miliar-ke-bcl",
-  "category": "Aksi Korporasi",
-  "title": "TSPC: [Transaksi Afiliasi] TUS Terbitkan Saham Rp50 Miliar ke BCL",
-  "deck": "TUS, anak usaha TSPC, menerbitkan 50.000 saham baru senilai Rp50 miliar yang seluruhnya diambil BCL, sesama anak usaha TSPC, sehingga BCL kini menguasai 99,99% saham TUS.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TSPC",
-   "transaksi afiliasi",
-   "Tempo Scan Pacific",
-   "restrukturisasi internal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/09e2e8b2b2_71ca1ed758.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tspc-suntik-modal-rp40-miliar-ke-pli-saham-jadi-94-44",
-  "category": "Aksi Korporasi",
-  "title": "TSPC [Suntik Modal] Rp40 Miliar ke PLI, Saham Jadi 94,44%",
-  "deck": "TSPC mengambil seluruh 40.000 saham baru anak usahanya, PT Polari Limunusainti, senilai Rp40 miliar, sementara dua anak usaha lain melepas haknya.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TSPC",
-   "transaksi afiliasi",
-   "anak usaha",
-   "Polari Limunusainti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6217f92695_5f781ae54e.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pnbn-25-nov-laba-3q26-naik-3-jadi-rp2-26-t",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PNBN 25 Nov: [Laba] 3Q26 Naik 3% jadi Rp2,26 T",
-  "deck": "Bank Panin menggelar Public Expose tahunan 25 November 2026, memaparkan laba bersih sembilan bulan 2026 Rp2,26 triliun, naik 3 persen secara tahunan.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNBN",
-   "Bank Panin",
-   "Public Expose",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c985365d6f_ca65f43309.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tgka-jual-60-saham-tira-cipta-logistik-ke-japfa-food-divestasi",
-  "category": "Aksi Korporasi",
-  "title": "TGKA Jual 60% Saham Tira Cipta Logistik ke Japfa Food [Divestasi]",
-  "deck": "TGKA menjual 60 persen saham PT Tira Cipta Logistik dan 1 persen PT Tira Cipta Transportasi ke PT Japfa Food Indonesia.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TGKA",
-   "divestasi",
-   "Japfa Food Indonesia",
-   "Tira Cipta Logistik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8f69207c83_927a5d79e9.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-medc-seri-b-jatuh-tempo-23-november-pelunasan-rp58-2-m",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi MEDC Seri B Jatuh Tempo 23 November: [Pelunasan] Rp58,2 M",
-  "deck": "Obligasi Berkelanjutan IV Medco Energi Tahap II Seri B senilai Rp58,195 miliar jatuh tempo 23 November 2026 dan langsung delisting dari BEI.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDC",
-   "obligasi",
-   "jatuh tempo",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8b3df6a7ca_1eb31316cb.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "btpn-rencanakan-go-private-dan-delisting-rupslb-30-november",
-  "category": "Aksi Korporasi",
-  "title": "BTPN Rencanakan [Go Private] dan Delisting, RUPSLB 30 November",
-  "deck": "Bank SMBC Indonesia (BTPN) mengajukan rencana mengubah status jadi perusahaan tertutup dan menghapus seluruh sahamnya dari BEI, penjelasan rinci menyusul 30 November 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "go private",
-   "delisting",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2835aebe3c_dab7a589e4.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "emas-q3-2026-pendapatan-us-70-4-juta-liabilitas-melonjak-139",
-  "category": "Aksi Korporasi",
-  "title": "EMAS Q3 2026: Pendapatan US$70,4 Juta, [Liabilitas] Melonjak 139%",
-  "deck": "Aset EMAS naik 64,6% jadi US$1,22 miliar dan pendapatan melonjak seiring tambang Pani mulai berproduksi, tapi utang bank melonjak 139% dan rugi masih berlanjut.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EMAS",
-   "laporan keuangan",
-   "tambang emas",
-   "utang bank"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261120172351-65755-0/FinancialStatement-2026-III-EMAS.pdf",
   "sourceLabel": "IDX"
  }
 ];

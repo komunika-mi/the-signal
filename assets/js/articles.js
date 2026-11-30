@@ -3,6 +3,398 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
+  "deck": "DVLA akan membagikan dividen interim Rp80 per saham, total Rp89,6 miliar, dibayarkan 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:01:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_DVLA_E007_cb2a729d-23b5-4b26-996d-c67e118adbb2-20261130170155.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DVLA",
+  "tags": [
+   "DVLA",
+   "dividen interim",
+   "Darya-Varia",
+   "aksi korporasi"
+  ],
+  "body": [
+   "Darya-Varia Laboratoria Tbk (DVLA) akan membagikan dividen interim tunai sebesar Rp80 per saham untuk tahun buku 2026, dengan total nilai Rp89,6 miliar. Keputusan ini disetujui Direksi dan Dewan Komisaris Perseroan melalui keputusan sirkuler yang diteken pada 30 November 2026, dengan mengacu pada laporan keuangan kuartal III yang berakhir 30 September 2026. Dividen akan dibayarkan kepada pemegang saham yang berhak pada 30 Desember 2026.",
+   "Pemegang saham yang berhak menerima dividen ini adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada 10 Desember 2026 pukul 16.00 WIB. Saham DVLA berstatus cum dividen di pasar reguler dan negosiasi sampai 8 Desember 2026, lalu berubah menjadi ex dividen mulai 9 Desember 2026. Di pasar tunai, status cum dividen berlaku sampai 10 Desember 2026 dan ex dividen mulai 11 Desember 2026.",
+   "Pembagian dividen ini didasarkan pada laporan keuangan per 30 September 2026, yang mencatat laba bersih yang diatribusikan kepada entitas induk sebesar Rp142,7 miliar untuk periode sembilan bulan tersebut. Saldo laba ditahan yang tidak dibatasi penggunaannya tercatat Rp1,22 triliun, sementara total ekuitas Perseroan mencapai Rp1,55 triliun."
+  ],
+  "fotoAdegan": "Workers in white coats inspecting rows of medicine bottles on a pharmaceutical production line, bright clean room lighting",
+  "takeaway": "Pembagian dividen interim ini condong positif bagi pemegang saham DVLA, karena Perseroan memilih membagikan sebagian labanya di tengah tahun buku, tanda arus kas dan posisi keuangannya masih sehat. Dividen Rp89,6 miliar ini setara sekitar 63 persen dari laba bersih sembilan bulan Perseroan, tapi hanya sekitar 5,8 persen dari total ekuitasnya, sehingga tidak menguras kas perusahaan secara berarti. Pos yang tersentuh adalah ekuitas dan laba ditahan, karena uang yang dibagikan sebagai dividen otomatis mengurangi saldo laba yang sebelumnya bisa dipakai perusahaan untuk ekspansi atau cadangan modal, dan pelaku pasar biasa memperhatikan rasio ini untuk menilai seberapa longgar kas perusahaan. Yang perlu dipantau berikutnya adalah tanggal pembayaran pada 30 Desember 2026, serta tanggal pencatatan pemegang saham (DPS) pada 10 Desember 2026 pukul 16.00 WIB yang menentukan siapa saja yang berhak menerima dividen ini.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Tanggal DPS yang berhak atas dividen, pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "jast-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "JAST: [Dematerialisasi] Saham Warkat, Tenggat 6 Mei 2030",
+  "deck": "JAST mewajibkan pemegang saham berbentuk warkat mengonversi sertifikat fisiknya ke bentuk elektronik sebelum 6 Mei 2030, sesuai aturan OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:00:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JAST_E019_8e2859ed-345d-4448-a021-4ae9a4d04c51-20261130170029.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JAST",
+  "tags": [
+   "JAST",
+   "dematerialisasi saham",
+   "OJK",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Jasnita Telekomindo Tbk. (JAST) mengumumkan pelaksanaan dematerialisasi saham, yaitu konversi saham yang masih berbentuk sertifikat fisik atau Surat Kolektif Saham (SKS) menjadi catatan elektronik di Kustodian Sentral Efek Indonesia (KSEI). Pengumuman ini mengacu pada Peraturan OJK No. 9 Tahun 2025 yang mulai berlaku 6 Mei 2025, dengan batas waktu pelaksanaan lima tahun sehingga berakhir pada 6 Mei 2030. Proses ini wajib dijalani oleh seluruh pemegang saham JAST yang sahamnya masih dalam bentuk warkat.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST KSEI dengan biaya sesuai jumlah saham yang dikonversi. Bagi yang belum memiliki rekening tersebut, saham akan dimasukkan ke Rekening Titipan atas nama pemegang saham sendiri, dengan syarat menyerahkan SKS asli, salinan KTP atau paspor, salinan NPWP, serta alamat email dan nomor telepon kepada Biro Administrasi Efek (BAE) perusahaan, yaitu PT Adimitra Jasa Korpora di Kelapa Gading, Jakarta Utara. BAE akan menerbitkan konfirmasi Single Investor Identification dan keterangan keabsahan kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima.",
+   "Jika pemegang saham tidak menyelesaikan dematerialisasi sampai tenggat 6 Mei 2030, sahamnya akan dipindahkan ke kategori aset tidak diklaim yang dikelola pihak yang ditunjuk OJK, dan SKS yang bersangkutan dinyatakan tidak berlaku. Selama belum didematerialisasi setelah tenggat itu, saham warkat juga tidak bisa diperjualbelikan baik di bursa maupun di luar bursa. Pemegang saham yang sahamnya sudah masuk kategori tidak diklaim masih berhak mengajukan klaim kepemilikan melalui BAE, dengan jendela waktu pengajuan mulai 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "An office worker filing stacks of paper documents into folders at a quiet securities registration counter, Jakarta",
+  "takeaway": "Laporan ini netral bagi JAST karena sifatnya kepatuhan regulasi yang wajib dijalankan semua perusahaan terbuka, bukan keputusan korporasi yang mengubah kondisi keuangan atau operasional perusahaan. Yang tersentuh bukan laba atau arus kas, melainkan status hukum dan likuiditas saham warkat, karena saham yang belum dikonversi ke bentuk elektronik nantinya tidak bisa diperdagangkan sampai prosesnya selesai, meski jumlah total saham beredar JAST tidak berubah. Yang perlu dipantau pemegang saham warkat JAST adalah tenggat 6 Mei 2030 untuk menyelesaikan dematerialisasi, karena setelah tanggal itu sahamnya berisiko masuk kategori aset tidak diklaim dan baru bisa diklaim kembali dalam jendela 6 Mei 2035 sampai 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Tenggat pelaksanaan dematerialisasi saham warkat JAST"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode klaim saham dari rekening titipan aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode klaim saham dari rekening titipan aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "true-revisi-laporan-realisasi-dana-ipo-2022",
+  "category": "Aksi Korporasi",
+  "title": "TRUE [Revisi] Laporan Realisasi Dana IPO 2022",
+  "deck": "TRUE mengoreksi laporan realisasi penggunaan dana IPO untuk periode Juni dan Desember 2022, mengganti laporan yang sebelumnya disampaikan ke OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:00:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_d2406d88-0cbd-4641-b04c-7f8331c0529f-20261130170009.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRUE",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "penggunaan dana IPO",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Triniti Dinamik Tbk (TRUE) menyampaikan keterbukaan informasi pada 30 November 2026 yang mengoreksi dua laporan realisasi penggunaan dana hasil penawaran umum perdana saham yang sebelumnya sudah disampaikan ke Otoritas Jasa Keuangan, yakni untuk periode yang berakhir 30 Juni 2022 dan 31 Desember 2022. Koreksi ini merujuk pada aturan POJK Nomor 30/POJK.04/2015 tentang Laporan Realisasi Penggunaan Dana Hasil Penawaran Umum, ditandatangani atas nama perseroan oleh Yohanes Eddy Christianto, dengan dua lampiran revisi berupa LRPD per 30 Juni 2022 dan LRPD per 31 Desember 2022.",
+   "Dalam laporan revisi tersebut, dari dana bersih hasil IPO sebesar Rp147,62 miliar, setelah dipotong biaya penawaran umum Rp3,78 miliar dari total dana terkumpul Rp151,4 miliar, perseroan merencanakan memakai Rp22,8 miliar untuk pembelian ruang kantor, Rp91 miliar untuk pembayaran sebagian tanah di Batam, dan Rp33,82 miliar untuk tambahan modal kerja. Realisasi pembelian ruang kantor dan pembayaran tanah di Batam tercatat sudah terpakai penuh sesuai rencana, sementara realisasi modal kerja tercatat Rp33,78 miliar, sehingga masih ada sisa dana hasil penawaran umum yang belum terpakai sebesar Rp43,09 juta.",
+   "Laporan ini juga mengoreksi realisasi dana hasil konversi Waran Seri I. Per 30 Juni 2022, dari total 1,51 miliar unit waran yang diterbitkan, baru 1.038.480 lembar yang dikonversi pemegangnya senilai Rp129,81 juta, dan seluruhnya langsung terpakai sesuai rencana penggunaan dana. Per 31 Desember 2022, jumlah waran yang dikonversi bertambah menjadi 1.041.720 lembar senilai Rp130,22 juta, namun realisasi penggunaannya hanya Rp128,53 juta, sehingga ada sisa hasil konversi waran sebesar Rp1,69 juta yang belum dipakai pada akhir periode tersebut."
+  ],
+  "fotoAdegan": "Exterior view of a mid-rise office and apartment development under construction in a Jakarta suburb, late afternoon light.",
+  "takeaway": "Koreksi ini condong negatif bagi citra tata kelola Triniti Dinamik, karena menambah daftar revisi laporan keuangan dalam waktu berdekatan, menyusul revisi laporan keuangan kuartal III 2026 yang justru memperbesar rugi perseroan. Yang tersentuh di sini bukan kinerja operasional terkini, melainkan transparansi penggunaan dana hasil penawaran umum, pos yang dipantau investor karena mengukur apakah dana publik yang terkumpul saat IPO benar dipakai sesuai rencana di prospektus, dan koreksi berulang membuat keandalan pelaporan perseroan patut dipertanyakan. Dokumen ini sendiri tidak menyebut tenggat atau agenda RUPS baru, sehingga yang perlu dipantau berikutnya adalah apakah OJK meminta klarifikasi lanjutan atas revisi LRPD ini dan apakah pola revisi berulang Triniti Dinamik berlanjut di laporan-laporan mendatang.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "true-revisi-laporan-dana-ipo-koreksi-periode-juni-des-2023",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Periode Juni-Des 2023",
+  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode 30 Juni dan 31 Desember 2023, dengan sisa dana tak terpakai hanya Rp43,09 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:59:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_35353445-33f2-4a23-890a-6f74be009f82-20261130165951.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRUE",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "laporan realisasi dana IPO",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Triniti Dinamik Tbk (TRUE) mengoreksi laporan realisasi penggunaan dana hasil penawaran umum untuk periode yang berakhir 30 Juni 2023 dan 31 Desember 2023, menurut keterbukaan informasi yang diteken Direktur Utama Yohanes Eddy Christianto pada 30 November 2026. Koreksi ini membetulkan laporan yang sudah disampaikan sebelumnya untuk dua periode tersebut, dan terbit sehari setelah perusahaan juga mengoreksi laporan dana IPO untuk periode 2022.",
+   "Berdasarkan laporan yang dikoreksi, penawaran umum perdana saham TRUE pada 31 Mei 2021 menghimpun dana kotor Rp151,4 miliar, dengan biaya penawaran Rp3,78 miliar, sehingga hasil bersih yang bisa dipakai perusahaan Rp147,62 miliar. Sesuai rencana dalam prospektus, dana itu dialokasikan untuk pembelian ruang kantor Rp22,8 miliar, pembayaran sebagian tanah di Batam Rp91 miliar, dan tambahan modal kerja Rp33,82 miliar. Realisasinya, menurut laporan yang dikoreksi ini, pembelian ruang kantor dan pembayaran tanah di Batam sudah terserap penuh sesuai rencana, sementara dana untuk modal kerja terealisasi Rp33,78 miliar, sehingga total dana yang terpakai Rp147,58 miliar dan menyisakan Rp43,09 juta, baik per 30 Juni 2023 maupun per 31 Desember 2023.",
+   "Perseroan juga mengoreksi laporan realisasi dana hasil konversi Waran Seri I yang diterbitkan 10 Juni 2021 senilai Rp1,51 miliar. Dana dari konversi waran itu dipakai untuk menambah modal kerja, dengan sisa dana yang belum terpakai sebesar Rp1.517.848, atau sekitar Rp1,52 juta, per 30 Juni 2023, dan Rp1.379.972, atau sekitar Rp1,38 juta, per 31 Desember 2023."
+  ],
+  "fotoAdegan": "Office tower exterior with scaffolding under construction in a developing Jakarta business district, overcast afternoon light",
+  "takeaway": "Koreksi ini condong negatif bagi citra tata kelola Triniti Dinamik, karena ini adalah revisi laporan dana IPO kedua yang terbit pada hari yang sama, menambah daftar pembetulan laporan keuangan dalam waktu berdekatan. Yang tersentuh adalah kas dan modal kerja perusahaan, sebab laporan ini menjelaskan ke mana dana himpunan dari penawaran umum 2021 benar-benar dipakai, bukan laba atau utang, dan pasar memperhatikan laporan semacam ini untuk memastikan dana publik tidak disalahgunakan. Dari sisi angka, realisasi penggunaan dana itu sendiri tetap sesuai rencana prospektus, dengan sisa dana hanya Rp43,09 juta dari total Rp147,62 miliar, jadi soalnya lebih ke akurasi pelaporan daripada penyelewengan dana. Yang perlu dipantau berikutnya adalah apakah Triniti Dinamik masih akan mengoreksi laporan keuangan lain dalam waktu dekat, mengingat perusahaan ini sudah dua kali merevisi laporan dana IPO dan sekali merevisi laporan kuartal III dalam rentang kurang dari sebulan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "true-revisi-laporan-dana-ipo-koreksi-ketiga-dalam-sehari",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Ketiga dalam Sehari",
+  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode Juni dan Desember 2024, revisi ketiga dalam sehari setelah dua koreksi laporan dana IPO 2022 dan 2023.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:59:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1ea3daa1-ad07-44dc-a545-08e9a56789d5-20261130165919.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRUE",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "Realisasi Dana IPO",
+   "Tata Kelola"
+  ],
+  "body": [
+   "PT Triniti Dinamik Tbk (TRUE) menyampaikan koreksi atas Laporan Realisasi Penggunaan Dana Hasil Penawaran Umum untuk periode yang berakhir 30 Juni 2024 dan 31 Desember 2024. Laporan ditandatangani Direktur Utama Yohanes Eddy Christianto dan disampaikan ke Bursa Efek Indonesia pada 30 November 2026. Ini merupakan revisi ketiga yang diterbitkan perusahaan properti ini dalam hari yang sama, setelah sebelumnya mengoreksi laporan dana IPO periode 2022 dan periode Juni-Desember 2023.",
+   "Dari dana IPO senilai Rp151,4 miliar yang diperoleh TRUE pada Mei 2021 (setelah dipotong biaya emisi Rp3,78 miliar sehingga bersih Rp147,62 miliar), perusahaan merencanakan memakai Rp22,8 miliar untuk pelunasan ruang kantor di APL Tower Jakarta Barat, Rp91 miliar untuk pembayaran sebagian tanah seluas 14,9 hektare di Batam, dan sisanya sekitar Rp33,82 miliar untuk tambahan modal kerja termasuk pembayaran kontraktor proyek The Smith di Alam Sutera. Dalam laporan revisi per 30 Juni 2024, realisasi modal kerja tercatat Rp33,81 miliar (Rp33.807.091.891), sehingga masih ada sisa dana belum terpakai sebesar Rp12,37 juta. Laporan revisi per 31 Desember 2024 menunjukkan sisa dana itu sudah habis terpakai, dengan realisasi modal kerja mencapai penuh Rp33,82 miliar sesuai rencana di prospektus.",
+   "Dokumen ini juga mengoreksi laporan penggunaan dana dari konversi Waran Seri I, yang periode perdagangannya berlangsung sejak 10 Desember 2021 sampai 7 Juni 2024. Total nilai konversi waran yang dialokasikan sebagai modal kerja adalah Rp157,23 juta. Pada laporan revisi per 30 Juni 2024, realisasinya baru Rp155,07 juta dengan sisa Rp2,16 juta, sementara laporan revisi per 31 Desember 2024 mencatat realisasi penuh Rp157,23 juta tanpa sisa dana."
+  ],
+  "fotoAdegan": "Cranes and scaffolding around a mid-rise apartment tower under construction in a Jakarta suburb, bright afternoon light",
+  "takeaway": "Penilaian saya condong negatif, bukan karena nilai koreksinya (hanya belasan juta rupiah dari total dana Rp147 miliar), tapi karena ini revisi ketiga laporan dana IPO yang terbit pada hari yang sama, menyusul koreksi periode 2022 dan 2023 serta revisi laporan keuangan kuartal III yang memperbesar rugi perusahaan pekan lalu. Pos yang tersentuh adalah laporan arus kas penggunaan dana publik, yakni catatan resmi bagaimana uang hasil jual saham baru dan hasil konversi waran dipakai sesuai rencana di prospektus; investor memantau laporan ini untuk memastikan dana IPO tidak dialihkan ke keperluan lain di luar yang dijanjikan. Nilai koreksinya sendiri kecil dan tidak mengubah jumlah saham beredar atau laba per saham. Yang perlu dipantau adalah apakah perusahaan akan menerbitkan koreksi tambahan untuk periode-periode lain, mengingat sudah tiga laporan dana IPO berbeda tahun dikoreksi dalam satu hari, serta bagaimana pola revisi berulang ini akan dijelaskan manajemen dalam laporan keuangan tahunan mendatang.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "buyback-mtel-rp500-miliar-pembelian-mulai-30-november",
+  "category": "Aksi Korporasi",
+  "title": "Buyback MTEL Rp500 Miliar: [Pembelian] Mulai 30 November",
+  "deck": "Mitratel (MTEL) berencana membeli kembali saham senilai maksimal Rp500 miliar atau hingga 3,06 persen modal disetor, mulai 30 November 2026 hingga 26 Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:49:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb-20261130164954.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTEL",
+  "tags": [
+   "MTEL",
+   "buyback",
+   "Mitratel",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Dayamitra Telekomunikasi Tbk (MTEL), emiten menara telekomunikasi yang dikenal sebagai Mitratel, berencana membeli kembali sahamnya sendiri (buyback) senilai maksimal Rp500 miliar. Jumlah saham yang dibeli kembali dibatasi maksimal 3,06 persen dari total modal yang ditempatkan dan disetor penuh perseroan. Pembelian akan dilakukan di Bursa Efek Indonesia melalui satu anggota bursa, yakni Mandiri Sekuritas, dengan periode pelaksanaan dari 30 November 2026 sampai 26 Februari 2027, atau paling lama tiga bulan sejak keterbukaan informasi ini diterbitkan.",
+   "Rencana ini merujuk pada kebijakan Otoritas Jasa Keuangan soal pembelian kembali saham oleh perusahaan terbuka dalam kondisi pasar yang berfluktuasi signifikan, sesuai Surat OJK Nomor S-137/D.04/2026 tanggal 25 Oktober 2026 yang memperpanjang kebijakan serupa dari September 2026. Manajemen MTEL menyebut dua alasan utama, yaitu menjaga stabilitas harga saham agar mencerminkan kinerja sebenarnya dan memanfaatkan kelebihan kas untuk meningkatkan imbal hasil bagi pemegang saham. Dana pembelian berasal dari kas internal perseroan, tanpa batas harga khusus selain mengacu pada aturan POJK 13/2023.",
+   "Berdasarkan proforma laporan keuangan per 30 September 2026, pembelian kembali saham senilai Rp500 miliar akan menurunkan total aset dari Rp58,77 triliun menjadi Rp58,27 triliun dan total ekuitas dari Rp32,26 triliun menjadi Rp31,76 triliun, sementara laba periode berjalan tidak berubah di Rp1,55 triliun. Dengan jumlah saham beredar yang mengecil, laba per saham diproyeksikan naik dari Rp19,35 menjadi Rp19,84. Manajemen menyatakan buyback ini tidak akan menurunkan pendapatan maupun berdampak signifikan terhadap biaya pembiayaan perseroan, dan saham hasil pembelian kembali berpotensi dijual kembali di masa depan jika perseroan membutuhkan tambahan modal."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians checking equipment on a tall steel tower against a clear sky",
+  "takeaway": "Laporan ini cenderung positif bagi pemegang saham MTEL karena buyback dibiayai penuh dari kas internal tanpa utang baru, dan menurut proforma manajemen justru mendongkrak laba per saham dari Rp19,35 menjadi Rp19,84 lantaran jumlah saham yang beredar di pasar berkurang. Pos yang tersentuh adalah ekuitas, yang turun sekitar 1,5 persen dari Rp32,26 triliun menjadi Rp31,76 triliun karena dana buyback mengurangi kas dan modal perseroan, sementara laba per saham, yaitu bagian laba yang secara teoritis menjadi hak setiap lembar saham, naik karena pembaginya mengecil, bukan karena laba usaha benar-benar bertambah. Pelaku pasar biasanya mencermati hal ini karena kenaikan EPS semacam ini bersifat akuntansi, bukan sinyal perbaikan kinerja bisnis. Yang perlu dipantau berikutnya adalah realisasi pembelian saham sepanjang periode 30 November 2026 sampai 26 Februari 2027, yakni berapa persen dari target 3,06 persen yang benar-benar terserap sebelum tenggat itu.",
+  "sentimen": "positif",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Mulai periode pembelian kembali saham"
+   },
+   {
+    "tanggal": "2027-02-26",
+    "acara": "Akhir periode pembelian kembali saham"
+   }
+  ]
+ },
+ {
+  "slug": "delisting-edge-1-desember-go-private-disetujui-bei",
+  "category": "Aksi Korporasi",
+  "title": "Delisting EDGE 1 Desember: [Go Private] Disetujui BEI",
+  "deck": "BEI resmi menghapus pencatatan saham EDGE efektif 1 Desember 2026, menyusul proses voluntary delisting dan go private PT Indointernet Tbk.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:48:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_EDGE_B006_429ea6c3-57c0-4bac-a616-b9845348de34-20261130164831.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EDGE",
+  "tags": [
+   "EDGE",
+   "delisting",
+   "go private",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) resmi menyetujui penghapusan pencatatan saham (delisting) PT Indointernet Tbk dengan kode EDGE, efektif pada 1 Desember 2026. Keputusan ini tertuang dalam pengumuman nomor Peng-DEL-00006/BEI.PP2/11-2026 yang diterbitkan 30 November 2026, dengan penyebab yang tertulis sebagai voluntary delisting dan go private. Saham EDGE sebelumnya tercatat di Papan Pengembangan BEI.",
+   "Proses ini merujuk pada tiga surat. Pertama, surat PT Indointernet Tbk tertanggal 9 Februari 2026 yang memohon suspensi perdagangan saham perseroan. Kedua, surat Otoritas Jasa Keuangan (OJK) Nomor S-115/PM.2/2026 tanggal 25 November 2026 yang mencabut efektifnya pernyataan pendaftaran dalam rangka penawaran umum efek bersifat ekuitas EDGE. Ketiga, surat OJK Nomor S-185/PM.21/2026 tanggal 25 November 2026 yang menyetujui pembatalan pencatatan efek EDGE. BEI menyatakan persyaratan dan prosedur delisting dalam Ketentuan III.3 Peraturan Pencatatan Nomor I-N telah terpenuhi sebelum persetujuan ini diberikan.",
+   "Setelah delisting berlaku, PT Indointernet Tbk tidak lagi memiliki kewajiban sebagai perusahaan tercatat, dan BEI akan menghapus namanya dari daftar perusahaan yang sahamnya tercatat di bursa. Pengumuman itu juga menyebut bahwa jika perseroan di kemudian hari ingin mencatatkan kembali sahamnya di BEI, proses itu dapat dilakukan dengan mengacu pada ketentuan yang berlaku saat itu. Dokumen ditandatangani oleh Nurmila Indah Kusumawati, Pejabat Kepala Divisi Penilaian Perusahaan 2, dan Pande Made Kusuma Ari A., Kepala Divisi Pengaturan dan Operasional Perdagangan BEI."
+  ],
+  "fotoAdegan": "Technician checking cables in a dim data center aisle lined with blinking server racks, late evening light",
+  "takeaway": "Keputusan ini condong negatif bagi pemegang saham publik EDGE, karena dokumen ini tidak menyebutkan rincian kompensasi atau tender offer bagi mereka yang masih memegang saham ketika status tercatat dicabut. Pos yang paling terasa dampaknya adalah likuiditas saham, yakni kemudahan menjual sewaktu-waktu di pasar terbuka: begitu delisting berlaku pada 1 Desember 2026, saham EDGE tidak lagi bisa diperjualbelikan di BEI, sehingga pemegang saham minoritas yang belum melepas posisinya harus mencari pembeli sendiri di luar mekanisme bursa yang transparan. Yang perlu dipantau selanjutnya adalah apakah PT Indointernet Tbk akan mengumumkan secara terpisah mekanisme pembelian kembali saham publik sebagai kompensasi atas pencabutan status tercatat ini, karena dokumen delisting ini sendiri tidak memuat rincian tersebut.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Delisting Saham",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Delisting EDGE efektif, saham dihapus dari pencatatan BEI"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-rlco-laba-9m-2026-naik-19-1-garap-fish-maw",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose RLCO: [Laba] 9M-2026 Naik 19,1%, Garap Fish Maw",
+  "deck": "RLCO paparkan laba 9M-2026 naik 19,1% jadi Rp24,09 miliar, rasio utang-ekuitas turun ke 1,50x, dan anak usaha baru Marinova mulai ekspor fish maw 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:28:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RLCO_E003_caeec45c-7546-46aa-9f6e-4b7ed70f37c8-20261130162835.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RLCO",
+  "tags": [
+   "RLCO",
+   "public expose",
+   "sarang walet",
+   "fish maw"
+  ],
+  "body": [
+   "PT Abadi Lestari Indonesia Tbk (RLCO) menjadwalkan paparan publik tahunan pada Kamis, 3 Desember 2026, pukul 13.00 WIB di Palmerah, Jakarta. Dalam materi yang disampaikan ke Bursa Efek Indonesia, perusahaan sarang burung walet asal Bojonegoro, Jawa Timur, ini melaporkan laba periode berjalan sembilan bulan pertama 2026 (9M-2026) naik 19,1 persen secara tahunan menjadi Rp24,09 miliar, dari Rp20,22 miliar pada periode yang sama 2025. Kenaikan laba ini terjadi meski penjualan justru turun menjadi Rp424,59 miliar dari Rp448,13 miliar, karena perusahaan menekan biaya produksi sekitar Rp28,5 miliar dan merampingkan beban usaha sebesar 8,0 persen. Laba kotor naik 7,8 persen menjadi Rp85,41 miliar, dengan margin kotor menguat dari 17,7 persen menjadi 20,1 persen.",
+   "Penjualan RLCO masih bertumpu pada sarang burung walet olahan (processed protein) yang menyumbang 89,3 persen dari total penjualan, senilai Rp379,19 miliar, seluruhnya dijual ke pembeli di Tiongkok, Hong Kong, dan Amerika Serikat. Porsi penjualan ke Tiongkok dan Hong Kong mencapai 82,7 persen, disusul Amerika Serikat 6,6 persen, dan pasar baru Vietnam di bawah 1 persen sejak Oktober 2025. Sisanya, 10,7 persen atau Rp45,40 miliar, berasal dari lini consumer wellness yang sedang diarahkan ke format baru bermerek Momiku dan Realfood Reserve. Per 30 September 2026, total aset RLCO tercatat Rp838,68 miliar, dengan ekuitas Rp329,43 miliar yang seluruhnya tumbuh dari laba ditahan tanpa setoran modal baru, sementara rasio pinjaman terhadap ekuitas membaik dari 1,60 kali pada akhir 2025 menjadi 1,50 kali. Perusahaan juga menambah persediaan bahan baku 22,6 persen menjadi Rp182,35 miliar untuk menyambut kuartal IV, yang pada 2025 menyumbang 29 persen penjualan dan 51 persen laba tahunan karena musim Natal dan menjelang Imlek.",
+   "Di luar bisnis inti, RLCO mendirikan anak usaha baru, PT Marinova Protein Internasional, pada 18 Februari 2026 melalui PT Realfood Winta Asia, untuk mengolah fish maw atau gelembung renang ikan dengan kapasitas awal 1 hingga 1,5 ton. Marinova sudah mengantongi sertifikat kelayakan pengolahan dari Kementerian Kelautan dan Perikanan pada November 2026, dan menargetkan ekspor perdana ke Hong Kong dan Tiongkok pada semester pertama 2027. Perusahaan juga mengembangkan format baru sarang walet terhidrolisis (RHBN) yang sudah distandardisasi dan dipublikasikan secara ilmiah, serta sedang menjalani uji farmakodinamik untuk potensi obat penurun gula darah dan lemak darah bersama Universitas Airlangga, dengan target rampung Maret 2027. Materi ini juga mencantumkan susunan Dewan Komisaris baru, dengan Achmad Baiquni sebagai Komisaris Utama, Jenifer Puspitasari Widjaja sebagai Komisaris, dan Syafriandi Armand Saleh sebagai Komisaris Independen, yang berlaku setelah Rapat Umum Pemegang Saham Luar Biasa pada 3 Desember 2026."
+  ],
+  "fotoAdegan": "Workers in white coats and hairnets carefully sorting cleaned swiftlet bird's nests on stainless steel trays inside a bright processing facility.",
+  "takeaway": "Laporan ini condong positif bagi RLCO, karena profitabilitas dan struktur permodalan membaik bersamaan meski penjualan sedikit menyusut. Yang perlu diperhatikan adalah dua pos: margin laba, yang naik karena perusahaan menekan biaya produksi dan beban operasional di tengah penjualan yang turun, dan rasio utang terhadap ekuitas, yang turun dari 1,60 kali menjadi 1,50 kali sehingga beban bunga ke depan berpotensi lebih ringan, sementara ekuitas tumbuh organik dari laba ditahan tanpa pengenceran saham baru. Diversifikasi ke bisnis fish maw lewat Marinova dan rencana obat berbasis RHBN menambah sumber pertumbuhan baru, meski keduanya baru ditargetkan mulai berkontribusi pada 2027 sehingga belum tercermin di laba saat ini. Yang perlu dipantau selanjutnya adalah hasil Rapat Umum Pemegang Saham Luar Biasa pada 3 Desember 2026 yang menetapkan susunan komisaris baru, serta realisasi ekspor perdana Marinova dan hasil uji farmakodinamik RHBN yang ditargetkan rampung Maret 2027.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Public expose tahunan dan RUPSLB RLCO"
+   }
+  ]
+ },
+ {
+  "slug": "uma-pnse-19-24-november-tanggapan-saham-turun-24-6-ke-rp282",
+  "category": "Aksi Korporasi",
+  "title": "UMA PNSE 19-24 November: [Tanggapan] Saham Turun 24,6% ke Rp282",
+  "deck": "BEI meminta penjelasan PNSE setelah harga sahamnya turun 24,60 persen ke Rp282 dan volume transaksi melonjak dalam sepekan terakhir.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:21:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PNSE_E019_980116a8-08e7-49f7-ace9-b16ab28723c8-20261130162157.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNSE",
+  "tags": [
+   "PNSE",
+   "UMA",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Bursa Efek Indonesia meminta penjelasan kepada Pudjiadi & Sons Tbk (PNSE) melalui surat Nomor S-14639/BEI.PP2/11-2026 terkait fluktuasi sahamnya. Dalam periode 19 hingga 24 November 2026, harga saham PNSE turun secara kumulatif Rp92 atau 24,60 persen, dari Rp374 pada penutupan 18 November menjadi Rp282. Rata-rata volume transaksi harian juga melonjak menjadi 1.387.400 saham dengan frekuensi 623 kali, jauh di atas 220.600 saham dengan frekuensi 232 kali pada 18 November.",
+   "Menjawab permintaan itu, Corporate Secretary PNSE Dadang Suwarsa menyatakan perseroan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan kepada publik dan dapat memengaruhi harga saham, sesuai aturan POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menyatakan tidak mengetahui aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017, dan tidak memiliki rencana tindakan korporasi yang berdampak pada pencatatan sahamnya di bursa setidaknya dalam tiga bulan mendatang.",
+   "Soal rencana pemegang saham utama atas kepemilikannya di PNSE, perseroan mengaku belum menerima informasi apa pun hingga surat tanggapan ini dikirim pada 30 November 2026. Dokumen ini merupakan lampiran kedua dari laporan keterbukaan informasi yang disampaikan PNSE pada tanggal yang sama, menyusul permintaan klarifikasi resmi dari Divisi Penilaian Perusahaan 2 BEI."
+  ],
+  "fotoAdegan": "Facade of a Jakarta hotel entrance near Hayam Wuruk with taxis idling outside in late afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi PNSE dalam jangka pendek, karena sahamnya benar-benar kehilangan seperempat nilainya dalam sepekan disertai lonjakan volume transaksi lebih dari enam kali lipat, tanpa penjelasan yang jelas selain bantahan standar dari perseroan. Yang tersentuh di sini bukan pos laporan keuangan seperti ekuitas atau laba per saham, melainkan perilaku pasar atas sahamnya sendiri, pergerakan harga dan volume yang tajam seperti ini biasanya dipantau bursa karena bisa menandakan ada pihak yang bertransaksi berdasarkan informasi yang belum terbuka ke publik, meski dalam kasus ini perseroan membantah mengetahuinya. Yang perlu dicermati pembaca adalah bahwa perseroan sendiri mengaku belum mendapat kejelasan dari pemegang saham utamanya soal rencana kepemilikan mereka, sehingga ketidakpastian itu belum benar-benar terjawab meski suratnya sudah dikirim ke bursa pada 30 November 2026.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "rupslb-tcpi-6-januari-private-placement-maks-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TCPI 6 Januari: [Private Placement] Maks 10% Saham Baru",
+  "deck": "TCPI menggelar RUPSLB 6 Januari 2027 untuk meminta restu pemegang saham independen atas private placement hingga 10 persen saham baru, memperbarui rencana 2025 yang belum terealisasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:17:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E001_4e084c6c-0975-4c09-9283-036f1489bb12-20261130161749.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TCPI",
+  "tags": [
+   "TCPI",
+   "RUPSLB",
+   "Private Placement",
+   "PMTHMETD"
+  ],
+  "body": [
+   "PT Transcoal Pacific Tbk (TCPI) akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 14.00 WIB di Caroline Astor Ballroom I, The St. Regis Jakarta. Agenda utamanya adalah meminta persetujuan pemegang saham independen untuk penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), yaitu penerbitan saham baru bernilai nominal Rp100 per saham dari portepel, maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh perseroan.",
+   "Karena PMTHMETD ini bukan untuk memperbaiki posisi keuangan, aturan OJK mewajibkan persetujuan khusus dari pemegang saham independen, yakni pemegang saham yang bukan direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan perseroan. Keputusan baru sah jika rapat dihadiri lebih dari separuh saham dengan hak suara milik kelompok independen tersebut, dan disetujui oleh lebih dari separuh suara yang hadir. Jika kuorum pertama tidak tercapai, rapat kedua dan ketiga bisa digelar dengan syarat kuorum yang lebih longgar sesuai aturan OJK.",
+   "Dokumen menyebut bahwa rencana PMTHMETD ini adalah perpanjangan dari rencana serupa yang sudah disetujui RUPSLB pada 6 Januari 2025, namun belum direalisasikan oleh perseroan. Lewat RUPSLB baru ini, manajemen TCPI bermaksud memperoleh kembali restu pemegang saham independen atas rencana yang sama. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham per Senin, 14 Desember 2026 pukul 16.00 WIB, dengan pemanggilan resmi RUPS dijadwalkan 15 Desember 2026. Usulan mata acara dari pemegang saham harus diterima direksi paling lambat 8 Desember 2026, sementara pemberian kuasa elektronik lewat eASY.KSEI dibuka sampai 4 Januari 2027."
+  ],
+  "fotoAdegan": "A tugboat towing a loaded coal barge along a calm tropical coastline under afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham minoritas TCPI, karena perseroan kembali meminta izin menerbitkan saham baru tanpa memberi hak memesan efek terlebih dahulu kepada pemegang saham lama, hingga 10 persen dari saham yang sudah ada, tanpa menyebut calon pembeli atau tujuan penggunaan dananya. Penerbitan saham baru menambah jumlah saham beredar, sehingga laba per saham dan persentase kepemilikan pemegang saham yang tidak ikut serta bisa terdilusi, sementara ekuitas perseroan baru akan bertambah kalau penambahan modal ini benar-benar terlaksana dan dananya cair. Yang perlu dicermati adalah hasil pemungutan suara pemegang saham independen pada RUPSLB 6 Januari 2027, sebab rencana serupa yang disetujui pada RUPSLB 6 Januari 2025 ternyata tidak pernah direalisasikan, sehingga belum jelas apakah rencana kali ini akan benar-benar dijalankan.",
+  "sentimen": "negatif",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Batas akhir usulan mata acara RUPS dari pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal daftar pemegang saham (DPS) berhak hadir RUPS"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Tanggal pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pelaksanaan RUPSLB TCPI"
+   }
+  ]
+ },
+ {
+  "slug": "penggabungan-ppln-pln-nd-resmi-gabung-ke-pln-es-efektif-1-november",
+  "category": "Aksi Korporasi",
+  "title": "[Penggabungan] PPLN: PLN ND Resmi Gabung ke PLN ES Efektif 1 November",
+  "deck": "PLN menggabungkan anak usahanya, PLN Nusa Daya, ke dalam PLN ES. Entitas hasil gabungan berganti nama jadi PLN Services, efektif 1 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:17:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PPLN_E017B_fa93a7c5-acbb-4e00-9d68-3593765ed5b0-20261130161723.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPLN",
+  "tags": [
+   "PPLN",
+   "penggabungan usaha",
+   "anak usaha",
+   "subholding O&M"
+  ],
+  "body": [
+   "PT Perusahaan Listrik Negara (Persero) menyelesaikan penggabungan dua anak usahanya di bidang jasa operasi dan pemeliharaan. PT Pelayanan Listrik Nasional Nusa Daya (PLN ND) digabungkan ke dalam PT Pijar Laju Nusantara Electricity Services (PLN ES), dengan PLN ES berperan sebagai pihak yang menerima penggabungan. Entitas hasil penggabungan ini berganti nama menjadi PT PLN Electricity Services, yang disebut PLN Services. Penggabungan berlaku efektif sejak 1 November 2026, berdasarkan Surat Keputusan Kementerian Hukum No. AHU-0035407.AH.01.10.TAHUN 2026 dan surat pemberitahuan No. AHU-AH.01.09-0426697.",
+   "Proses penggabungan dimulai pada 23 Oktober 2026, saat PLN bersama Yayasan Pendidikan dan Kesejahteraan PLN, selaku pemegang saham PLN ES dan PLN ND, menandatangani keputusan pemegang saham secara sirkuler sebagai pengganti RUPS untuk menyetujui transaksi ini. Keputusan itu dituangkan dalam Akta Notaris No. 18 dan No. 19 di hadapan Notaris Syahreza Annaz. Pada hari yang sama, Direktur Utama PLN ES dan Direktur Utama PLN ND menandatangani Akta Penggabungan yang dituangkan dalam Akta Notaris No. 20. Sebelum itu, PT Danantara Asset Management selaku pemegang saham Seri B PLN telah memberikan persetujuan atas transaksi ini pada 8 Oktober 2026 melalui surat No. SR.153/DI-DAM/MDONFS1/2026.",
+   "Penggabungan ini merupakan bagian dari pembentukan subholding PLN di bidang Operation and Maintenance Services, yang menyatukan PLN ES dan PLN ND, dua entitas PLN Group yang sama-sama bergerak di bidang itu, menjadi satu badan usaha. Sebagai konsekuensinya, kepemilikan saham PLN di PLN ND dikonversi menjadi kepemilikan saham di PLN ES. PLN menyatakan tetap berkedudukan sebagai pemegang saham mayoritas di PLN ES setelah penggabungan ini."
+  ],
+  "fotoAdegan": "Utility technicians in safety gear inspecting power distribution equipment at a substation yard, midday light",
+  "takeaway": "Penggabungan ini netral bagi fundamental PLN, karena sifatnya reorganisasi internal antara dua anak usaha di bidang jasa operasi dan pemeliharaan, tanpa ada nilai transaksi, dana masuk, atau perubahan utang yang disebutkan dalam laporan. Yang tersentuh hanya pos kepemilikan saham di tingkat anak usaha, yakni saham PLN di PLN ND yang dikonversi menjadi saham di PLN ES, bukan ekuitas konsolidasi PLN secara keseluruhan, karena aset dan kas tetap berada di dalam PLN Group dan PLN tetap pemegang saham mayoritas. Pelaku pasar biasanya memantau pos semacam ini karena perubahan struktur anak usaha bisa mempengaruhi efisiensi biaya operasi grup dalam jangka panjang, meski tidak langsung terlihat di laporan keuangan periode ini. Yang perlu dipantau berikutnya adalah bagaimana PLN Services, nama baru entitas hasil gabungan, menjalankan kontrak-kontrak operasi dan pemeliharaan yang sebelumnya dipegang PLN ND dan PLN ES, karena laporan ini tidak menyebut rencana konsolidasi lanjutan atau tenggat baru lain.",
+  "sentimen": "netral",
+  "judulIdx": "Pelaksanaan Penggabungan",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-01",
+    "acara": "Tanggal efektif penggabungan PLN ND ke PLN ES"
+   }
+  ]
+ },
+ {
   "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
   "category": "Industri",
   "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",

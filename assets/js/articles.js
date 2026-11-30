@@ -3,6 +3,95 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "medc-laba-bersih-9-bulan-2026-melonjak-ke-us-424-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "MEDC: Laba Bersih 9 Bulan 2026 [Melonjak] ke US$424,5 Juta",
+  "deck": "Laba bersih MEDC sembilan bulan 2026 naik hampir lima kali lipat menjadi US$424,5 juta, didorong kenaikan pendapatan dan efisiensi operasional.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T01:29:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-fc525f79-924f-4477-beb2-0b6fbea57335-1/FinancialStatement-2026-III-MEDC.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEDC",
+  "tags": [
+   "MEDC",
+   "laporan keuangan",
+   "laba bersih",
+   "migas"
+  ],
+  "body": [
+   "PT Medco Energi Internasional Tbk (MEDC) menyampaikan laporan keuangan konsolidasian interim untuk periode sembilan bulan yang berakhir 30 September 2026 kepada Bursa Efek Indonesia. Laporan ini telah ditelaah secara terbatas, bukan diaudit penuh, oleh Kantor Akuntan Publik Purwanto Susanti dan Surja, anggota jaringan Ernst & Young, dengan opini wajar tanpa modifikasian. Pendapatan perusahaan tercatat US$2,07 miliar, naik dari US$1,75 miliar pada periode yang sama tahun 2025, sementara laba bersih melonjak dari US$90,1 juta menjadi US$424,5 juta.",
+   "Kenaikan laba itu membuat laba per saham dasar naik dari 0,00333 dolar AS menjadi 0,01644 dolar AS per lembar. Laba usaha naik dari US$517,1 juta menjadi US$726,3 juta, dan EBITDA, yakni laba sebelum bunga, pajak, depresiasi, dan amortisasi, naik dari US$938,8 juta menjadi US$1,24 miliar. Porsi EBITDA terhadap pendapatan naik dari 52,78 persen menjadi 59,68 persen.",
+   "Dari sisi posisi keuangan per 30 September 2026, total aset MEDC tercatat US$8,66 miliar, naik dari US$8,36 miliar pada akhir 2025. Total liabilitas justru turun tipis menjadi US$5,90 miliar dari US$6,00 miliar, sementara ekuitas naik dari US$2,36 miliar menjadi US$2,76 miliar. Rasio lancar, yang mengukur kemampuan membayar utang jangka pendek dengan aset lancar, membaik dari 1,18 kali menjadi 1,66 kali, dan return on equity naik dari 4,81 persen menjadi 15,41 persen. Laporan ditandatangani oleh Direktur Utama Hilmi Panigoro dan Direktur Keuangan Benny Setiawan pada 30 November 2026."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting pipe valves at an onshore oil and gas processing facility under daylight",
+  "takeaway": "Laporan ini positif bagi fundamental MEDC: laba bersih sembilan bulan 2026 melonjak hampir lima kali lipat dibanding periode yang sama tahun lalu, sementara total utang perusahaan justru sedikit berkurang dan modal pemegang saham bertambah banyak. Kenaikan ini tercermin di laba per saham, yaitu bagian laba yang secara matematis menjadi hak setiap lembar saham, yang ikut naik tajam, serta di return on equity atau ROE, ukuran seberapa efisien perusahaan memutar modal pemegang saham menjadi laba, yang melompat dari 4,81 persen menjadi 15,41 persen. Margin EBITDA, yakni porsi pendapatan yang tersisa sebagai laba operasional sebelum bunga dan pajak, juga naik dari 52,78 persen menjadi 59,68 persen, tanda efisiensi operasi yang membaik. Yang perlu dipantau berikutnya adalah laporan keuangan tahunan auditan, karena laporan interim ini hanya ditelaah secara terbatas oleh akuntan publik, bukan diaudit penuh, sehingga belum melalui seluruh prosedur pemeriksaan yang lebih ketat.",
+  "sentimen": "positif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+ },
+ {
+  "slug": "true-jawab-permintaan-bursa-kas-tipis-rp7-64-miliar-site-visit",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Jawab Permintaan Bursa: Kas Tipis Rp7,64 Miliar [Site Visit]",
+  "deck": "TRUE akui pinjaman pemegang saham lampaui plafon tanpa surat komitmen dukungan dana, sementara kas per akhir Oktober 2026 cuma Rp7,64 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T23:39:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1d7e1296-f420-4bb2-beb3-5d203ae9d7f5-20261130233941.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRUE",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "District East",
+   "utang pemegang saham"
+  ],
+  "body": [
+   "PT Triniti Dinamik Tbk (TRUE) menyampaikan sebagian tanggapan atas permintaan penjelasan lanjutan dari Bursa Efek Indonesia (BEI) terkait kunjungan lapangan ke proyek District East, menyusul surat BEI bernomor S-14442/BEI.PP1/11-2026 yang diterima 23 November 2026. Dalam surat yang ditandatangani Direktur Utama Yohanes E. Christianto, Perseroan mengonfirmasi pinjaman dari pemegang saham, PT Agung Perkasa Investindo sebesar Rp72,55 miliar dan PT Panca Agung Gemilang sebesar Rp14,87 miliar, telah melampaui plafon masing-masing yang disepakati sebesar Rp60 miliar dan Rp4 miliar. Penarikan di atas plafon itu disebut berdasarkan addendum perjanjian pinjaman yang mengubah nilai plafon, namun sampai akhir September 2026 belum ada pembayaran bunga atas pinjaman tersebut dan tidak ada penarikan tambahan setelah tanggal itu. Perseroan juga menegaskan belum memiliki surat komitmen tertulis dari pemegang saham pengendali mengenai nilai dan jangka waktu dukungan dana, meski sebelumnya membuka kemungkinan itu. Posisi kas dan setara kas Perseroan per 31 Oktober 2026 tercatat Rp7,64 miliar, dengan simpanan rupiah terbesar di PT Bank Central Asia Tbk sebesar Rp6,17 miliar.",
+   "Perseroan juga merinci piutang lain-lain per 30 September 2026 sebesar Rp62,95 miliar, turun dari Rp76,65 miliar. Hampir seluruhnya, yakni Rp62,85 miliar, berasal dari PT Sarijaya Batamsantoso terkait pembatalan Perjanjian Pengikatan Jual Beli (PPJB) tanah di Batam. Penurunan sebesar Rp13,78 miliar itu berasal dari dua kali pengembalian dana oleh Sarijaya, yaitu Rp7,775 miliar pada 25 September 2026 dan Rp6 miliar pada 29 September 2026.",
+   "Terkait realisasi dana hasil penawaran umum senilai Rp15,1 miliar untuk proyek District East Karawang, Perseroan melampirkan daftar kontraktor penerima dana dengan total pembayaran tercatat Rp15,19 miliar. Penerima terbesar antara lain PT Bintang Jaya Pratama Indonesia untuk pekerjaan cut and fill atau perataan tanah dengan total pembayaran sekitar Rp3,23 miliar, CV. Adhi Bangun Barokah senilai Rp1,5 miliar untuk pasokan batu split, dan PT Kuat Andal Nan Gemilang senilai Rp872,12 juta untuk pembangunan unit contoh atau show unit. Sisa dana tersebar ke puluhan pemasok kecil untuk pekerjaan pengurugan tanah, taman, listrik, pajak bumi dan bangunan, hingga jasa konsultan perizinan dan Analisis Mengenai Dampak Lingkungan (AMDAL).",
+   "Soal lahan yang sempat dipertanyakan Bursa, Perseroan menyatakan tanah di Kelurahan Pakulonan seluas 6.865 meter persegi yang dipegang PT Triniti Pilar Gemilang, pihak berelasi Perseroan, masih dalam tahap perencanaan. Sementara tanah di Cibubur, Jakarta Timur, seluas 80.628 meter persegi yang tercatat atas nama PT PP Properti Tbk resmi dibatalkan, dan Perseroan berkomitmen mengembalikan uang muka penjualan proyek tersebut senilai Rp6,35 miliar. Perseroan juga mengakui ada kesalahan penyajian pada laporan keuangan kuartal II 2026, di mana sejumlah saldo tidak berubah sama sekali sepanjang periode itu, serta kesalahan pada angka komparatif beban bunga kuartal III 2025, dan berjanji melakukan koreksi pada laporan keuangan berikutnya."
+  ],
+  "fotoAdegan": "Excavators and dump trucks grading reddish raw soil at a suburban housing development site, overcast afternoon light",
+  "takeaway": "Penilaian saya condong negatif karena kas Perseroan hanya tersisa Rp7,64 miliar per akhir Oktober 2026, jauh lebih kecil dibanding pinjaman pemegang saham yang sudah melampaui plafon sebesar total Rp87,42 miliar, sementara Perseroan sendiri mengaku belum punya surat komitmen dukungan dana dari pemegang saham pengendali. Pos yang tersentuh adalah arus kas operasional, yakni uang kas yang dihasilkan dari kegiatan bisnis utama sebelum dikurangi pinjaman atau investasi, dan angkanya negatif Rp30,35 miliar selama sembilan bulan 2026, artinya bisnis inti belum menghasilkan uang tunai dan Perseroan bergantung pada pinjaman untuk menutup biaya operasional. Pelaku pasar biasanya mencermati pelampauan plafon pinjaman karena pemberi pinjaman berhak menagih sewaktu-waktu jika syarat pinjaman dilanggar, dan di sini pelampauan itu tidak dibarengi jaminan tertulis tambahan dari pemegang saham pengendali. Yang perlu dipantau berikutnya adalah tanggapan lanjutan Perseroan atas sisa permintaan penjelasan Bursa yang belum terjawab dalam surat ini, mengingat ini baru sebagian tanggapan, serta realisasi koreksi resmi atas laporan keuangan kuartal II 2026 yang sudah diakui salah saji oleh manajemen.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "runs-lelang-aset-kantor-pusat-tidak-laku-utang-rp11-1-m",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: Lelang Aset Kantor Pusat [Tidak Laku], Utang Rp11,1 M",
+  "deck": "BEI minta penjelasan RUNS soal lelang eksekusi kantor pusat yang gagal terjual, gagal bayar ke BCA, dan gugatan BPJS Ketenagakerjaan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T23:30:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RUNS_E023A_8d6c5f96-f5c0-4b15-9a37-26126e20146b-20261130233002.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RUNS",
+  "tags": [
+   "RUNS",
+   "gagal bayar",
+   "BCA",
+   "lelang eksekusi"
+  ],
+  "body": [
+   "PT Global Sukses Solusi Tbk (RUNS) menjelaskan kepada Bursa Efek Indonesia bahwa perseroan pertama kali gagal membayar pokok dan bunga kepada PT Bank Central Asia Tbk (BCA) setelah Maret 2026. Penyebabnya, PT Metra-Net selaku distributor produk RUNS belum menerima pembayaran dari Perum Perhutani sejak Juli 2025, sehingga Metra-Net belum bisa meneruskan dana ke RUNS. Per November 2026, tunggakan pokok dan bunga ke BCA untuk periode Januari sampai November 2026 mencapai Rp1,54 miliar, terdiri dari pokok Rp910,26 juta dan bunga Rp630,55 juta, ditambah denda Rp120,99 juta per 4 November 2026. Untuk menutup kewajiban ini, pemegang saham pengendali memberikan dana talangan yang dibukukan sebagai utang kepada pemegang saham.",
+   "BCA sempat melayangkan Surat Peringatan I pada 24 Februari 2026 dan Surat Peringatan II pada 26 Maret 2026, lalu memberitahukan eksekusi hak tanggungan pada 14 Oktober 2026 dan mengumumkan lelang pada 19 November 2026. Lelang dengan kode lot KE3PMY atas tanah dan bangunan kantor pusat RUNS, SHGB No. 02585 di Condongcatur, Sleman seluas 2.029 meter persegi, dinyatakan tidak ada penawaran sehingga tidak ada harga, pemenang, maupun pelepasan hak tanggungan. Per 4 November 2026, total kewajiban RUNS ke BCA mencapai Rp11,13 miliar, yakni pokok Rp10,23 miliar, bunga Rp778,35 juta, dan denda Rp120,99 juta. BCA berencana menggelar lelang ulang namun jadwalnya belum ditetapkan. Kantor tersebut masih dipakai untuk operasional dan belum ada kantor pengganti, sementara jaminan pribadi Direktur Utama Sony Rachmadi Purnomo atas fasilitas itu masih berlaku meski belum ditagih BCA.",
+   "Di luar urusan BCA, RUNS juga mengungkap kalah dalam gugatan BPJS Ketenagakerjaan Yogyakarta di PN Sleman yang diputus 17 September 2026, dengan hukuman membayar Rp452,64 juta, terdiri dari tunggakan iuran Rp368,02 juta periode Januari 2025 hingga Maret 2026 dan denda Rp84,62 juta, dalam dua bulan sejak putusan. Hingga surat tanggapan ini, pembayaran belum dilakukan, dan masih ada tunggakan BPJS Ketenagakerjaan lain senilai Rp207,34 juta untuk periode di luar putusan tersebut. RUNS juga mencatat gaji dan tunjangan karyawan yang telah jatuh tempo namun belum dibayar naik dari Rp4,97 miliar per 30 Juni 2026, berdampak ke 53 dari 111 karyawan, menjadi Rp6,71 miliar per 31 Oktober 2026 yang berdampak ke 46 dari 98 karyawan konsolidasian. Perseroan juga mengakui ada tunggakan pajak Rp2,56 miliar, terutama PPh Pasal 21 Rp2,48 miliar untuk tahun pajak 2024 sampai Oktober 2026, serta mengakui kesalahan penyajian arus kas operasi sebesar Rp1,62 miliar yang ternyata bukan penerimaan kas riil, dan akan mengoreksinya pada laporan keuangan berikutnya."
+  ],
+  "fotoAdegan": "A two-story office building behind a low fence on a quiet suburban street in Yogyakarta, overcast afternoon light",
+  "takeaway": "Laporan ini negatif bagi RUNS, karena gagal bayar ke BCA berlanjut tanpa penyelesaian, lelang aset kantor pusat malah tidak laku sehingga ketidakpastian soal nasib aset dan utang Rp11,1 miliar itu belum berakhir, ditambah gaji puluhan karyawan dan pajak yang menumpuk serta kekeliruan pencatatan yang diakui sendiri oleh perseroan. Yang tersentuh di sini adalah arus kas, yaitu uang yang benar-benar masuk dan keluar dari kas perusahaan, karena RUNS mengakui Rp1,62 miliar yang tadinya dicatat sebagai uang masuk ternyata bukan penerimaan kas sungguhan, dan beban bunga serta denda yang terus berjalan selama utang ke BCA belum selesai. Kondisi ini juga menandakan tekanan pada kas perusahaan untuk membayar gaji karyawan, karena hampir separuh dari total karyawan belum menerima haknya tepat waktu. Yang perlu dipantau berikutnya adalah kewajiban RUNS menyampaikan keterbukaan informasi soal hasil lelang ulang dan pelaksanaan putusan gugatan BPJS Ketenagakerjaan paling lambat 2 Desember 2026, serta jadwal lelang ulang BCA yang hingga kini belum ditetapkan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "RUNS wajib umumkan hasil lelang ulang dan pelaksanaan putusan gugatan BPJS"
+   }
+  ]
+ },
+ {
   "slug": "kur-perumahan-bunga-turun-jadi-6-persen",
   "category": "UMKM",
   "title": "KUR Perumahan Bunga [Turun] Jadi 6 Persen",
@@ -1565,6 +1654,119 @@ var ARTICLES = [
     "acara": "Paparan publik tahunan SGRO di Sudirman Hall, Jakarta"
    }
   ]
+ },
+ {
+  "slug": "mesop-arto-tahap-i-ii-89-9-juta-opsi-rp2-150-mulai-7-des",
+  "category": "Aksi Korporasi",
+  "title": "[MESOP] ARTO Tahap I-II: 89,9 Juta Opsi Rp2.150, Mulai 7 Des",
+  "deck": "Bank Jago membuka periode pelaksanaan opsi saham karyawan Tahap I dan II Periode II 2026 pada harga Rp2.150 per saham, berlangsung 7 Desember 2026 hingga 25 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:15:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ARTO_E019_be5e4d48-8c25-4b6e-a335-dc006347177e-20261130141555.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARTO",
+  "tags": [
+   "ARTO",
+   "Bank Jago",
+   "MESOP",
+   "Opsi Saham Karyawan"
+  ],
+  "body": [
+   "PT Bank Jago Tbk (ARTO) menyampaikan keterbukaan informasi mengenai jadwal pelaksanaan program kepemilikan saham karyawan atau Management and Employee Stock Option Program (MESOP) untuk Tahap I Periode II dan Tahap II Periode II tahun 2026. Dalam dokumen bertanggal 27 November 2026 yang diteken Tjit Siat Fun, Direktur dan Sekretaris Perusahaan, periode pelaksanaan opsi berlangsung selama 30 hari bursa, dimulai 7 Desember 2026 dan berakhir 25 Januari 2027.",
+   "Harga pelaksanaan ditetapkan sama untuk kedua tahap, yaitu Rp2.150 per saham. Jumlah opsi yang bisa dikonversi menjadi saham baru untuk Tahap I sebanyak-banyaknya 85.156.600 lembar saham, sementara Tahap II sebanyak-banyaknya 4.750.000 lembar saham. Jika seluruh opsi pada kedua tahap dieksekusi, total saham baru yang diterbitkan Bank Jago bisa mencapai 89.906.600 lembar.",
+   "Pelaksanaan ini merupakan bagian dari Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) yang ditujukan khusus untuk program kepemilikan saham karyawan dan manajemen, sesuai aturan Otoritas Jasa Keuangan Nomor 14/POJK.04/2019 dan surat edaran Bursa Efek Indonesia tentang tata cara pelaksanaan MESOP. Perseroan menyatakan tidak ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Employees walking through a modern glass-fronted bank office lobby in Jakarta, soft morning light",
+  "takeaway": "Laporan ini netral bagi fundamental Bank Jago, karena ini program kompensasi karyawan yang rutin dijalankan secara bertahap, bukan aksi korporasi besar yang mengubah arah bisnis. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham, karena setiap opsi yang dieksekusi menambah saham baru sementara laba perusahaan tidak otomatis naik sebanding, sehingga porsi laba per lembar saham bisa sedikit terdilusi. Di sisi lain, dana dari karyawan yang membayar harga pelaksanaan Rp2.150 per saham tetap menambah modal disetor perusahaan, meski dokumen ini tidak menyebut berapa dari total saham beredar Bank Jago yang akan terpengaruh. Yang perlu dipantau adalah realisasi sebenarnya selama periode pelaksanaan 7 Desember 2026 hingga 25 Januari 2027, karena jumlah opsi yang benar-benar dikonversi bisa jauh di bawah batas maksimum 89,9 juta lembar yang diumumkan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Mulai periode pelaksanaan opsi MESOP Tahap I dan II Periode II"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Berakhirnya periode pelaksanaan opsi MESOP Tahap I dan II Periode II"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-atic-6-januari-2027-pemanggilan-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ATIC 6 Januari 2027: [Pemanggilan] 15 Desember",
+  "deck": "ATIC akan menggelar RUPSLB pada 6 Januari 2027. Pemegang saham per 14 Desember 2026 berhak hadir, agenda resmi baru diumumkan 15 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:13:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ATIC_E001_20c03f37-8b24-48d8-9eb2-5220b0acce0d-20261130141351.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATIC",
+  "tags": [
+   "ATIC",
+   "RUPSLB",
+   "Anabatic Technologies",
+   "Pasar Modal"
+  ],
+  "body": [
+   "PT Anabatic Technologies Tbk (ATIC) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 10.00 WIB, di Ruang Auditorium, Graha Anabatic Lantai 12, Jalan Scientia Boulevard Kavling U2, Summarecon Serpong, Tangerang. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau di rekening efek KSEI per Senin, 14 Desember 2026 pukul 16.00 WIB. Agenda lengkap rapat belum diumumkan dalam surat ini, Perseroan baru akan menerbitkannya lewat pemanggilan resmi pada Selasa, 15 Desember 2026, melalui situs Bursa Efek Indonesia, situs KSEI, dan situs perusahaan.",
+   "Perseroan memberi kesempatan kepada pemegang saham untuk mengusulkan mata acara rapat. Usulan beserta alasannya harus disampaikan tertulis kepada Direksi paling lambat tujuh hari kalender sebelum pemanggilan, yaitu Selasa, 8 Desember 2026 pukul 16.00 WIB, sesuai Pasal 10 ayat (10) Anggaran Dasar Perseroan dan Pasal 16 POJK No. 15/2020. Untuk pemegang saham yang tidak bisa hadir secara fisik, Anabatic mengimbau penggunaan fasilitas kuasa elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Fasilitas ini bisa dipakai sejak tanggal pemanggilan 15 Desember 2026 sampai sehari sebelum rapat, yaitu 5 Januari 2027."
+  ],
+  "fotoAdegan": "Empty rows of chairs facing a stage inside a modern corporate auditorium, soft morning light, Indonesia.",
+  "takeaway": "Pengumuman ini netral bagi kinerja Anabatic karena baru memberitahu rencana RUPSLB tanpa membuka agenda atau angka keuangan apa pun, jadi belum ada dampak yang bisa dinilai. Begitu agenda resmi terbit lewat pemanggilan 15 Desember 2026, baru akan terlihat apakah rapat ini menyentuh pos seperti jumlah saham beredar atau struktur modal perusahaan, yang biasa diperhatikan investor karena bisa mengubah laba per saham atau hak suara pemegang saham lama. Yang perlu dipantau pemegang saham: tenggat mengusulkan mata acara rapat pada 8 Desember 2026 pukul 16.00 WIB, pencatatan pemegang saham yang berhak hadir per 14 Desember 2026, pemanggilan resmi berisi agenda lengkap pada 15 Desember 2026, dan RUPSLB itu sendiri pada 6 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Tenggat pengajuan usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal Daftar Pemegang Saham yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda lengkap"
+   },
+   {
+    "tanggal": "2027-01-05",
+    "acara": "Batas akhir pemberian kuasa elektronik e-Proxy KSEI"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pelaksanaan RUPSLB ATIC"
+   }
+  ]
+ },
+ {
+  "slug": "post-koreksi-susunan-pengurus-komisaris-baru-yoedhi-swastanto",
+  "category": "Aksi Korporasi",
+  "title": "POST Koreksi Susunan Pengurus: [Komisaris] Baru Yoedhi Swastanto",
+  "deck": "Pos Indonesia mengoreksi laporan pengurus dan menegaskan Yoedhi Swastanto jadi komisaris baru sejak 7 September 2026, setelah tiga kali ganti Direktur Utama dalam 14 bulan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:11:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E036_0be70200-0d96-45c9-9671-7ead8e136914-20261130141127.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "Direksi",
+   "Komisaris"
+  ],
+  "body": [
+   "PT Pos Indonesia (Persero) menerbitkan versi koreksi dari laporan perubahan pengurus yang merangkum seluruh susunan Direksi dan Dewan Komisaris saat ini. Dokumen ini mengonfirmasi M. Iskandar Kunaefi menjabat Direktur Utama sejak 15 Juli 2026, menggantikan Daud Joseph yang mengundurkan diri per 30 Juni 2026, hanya sekitar tiga setengah bulan setelah diangkat pada 11 Maret 2026. Bersama Iskandar, Rosmanidar Zulkifli diangkat sebagai Direktur Manajemen Risiko pada tanggal yang sama. Empat direktur lain, yaitu Donny Maya Wardhana, Fahdel Akbar, Fathul Anwar, dan Rosma Handayani, menjabat sejak 11 Maret 2026 hingga 2031.",
+   "Rangkaian pergantian ini bermula ketika Faizal Rochmad Djoemadi diberhentikan dengan hormat sebagai Direktur Utama karena diangkat sebagai Direktur IT Digital PT Telkom Indonesia (Persero) Tbk sejak 27 Mei 2025. Tiga direktur lain, Tonggo Marbun, Endy Pattia Rahmadi Abdurrahman, dan Hariadi, juga diberhentikan karena masa jabatannya berakhir pada 23 September 2025. Dokumen itu sekaligus mengubah nomenklatur sejumlah jabatan direksi, antara lain Direktur Bisnis Jasa Keuangan menjadi Direktur Komersial dan Direktur Bisnis Kurir dan Logistik menjadi Direktur Operasi, serta memberhentikan Haris dan Asih Kurniasari Komar dari jabatan direksi dalam rangka penataan organisasi.",
+   "Di Dewan Komisaris, Gunawan Hutagalung diberhentikan dan diganti Fifi Aleyda Yahya sejak 11 Maret 2026, sementara I Gde Made Kartikajaya diberhentikan dan diganti Idham Malik sejak 6 April 2026. Yang baru dalam koreksi ini adalah penambahan Yoedhi Swastanto sebagai komisaris sejak 7 September 2026, bukan menggantikan siapa pun, berdasarkan akta notaris yang telah dicatat Kementerian Hukum pada 16 September 2026. Dengan ini, susunan komisaris saat ini terdiri dari Muhammad Budi Djatmiko sebagai Komisaris Utama, Fifi Aleyda Yahya, Robben Rico, Idham Malik, Fauzi Baadila, Riden Hatam Aziz, dan Yoedhi Swastanto."
+  ],
+  "fotoAdegan": "Postal sorting hall workers moving parcel crates along a conveyor belt under warm overhead industrial lighting.",
+  "takeaway": "Laporan ini condong negatif karena mengonfirmasi bahwa Pos Indonesia sudah tiga kali berganti Direktur Utama dalam waktu sekitar 14 bulan, dari Faizal Rochmad Djoemadi ke Daud Joseph lalu ke M. Iskandar Kunaefi, pola pergantian cepat seperti ini biasanya dibaca pasar sebagai tanda ketidakstabilan tata kelola. Perubahan pengurus semacam ini tidak langsung mengubah angka di laporan keuangan seperti ekuitas atau laba per saham, tapi tetap dipantau pemegang saham dan pemegang obligasi karena arah strategi dan kebijakan perusahaan bisa bergeser setiap kali pucuk pimpinan berganti. Yang perlu dicermati selanjutnya adalah bagaimana jajaran direksi yang baru ini menjalankan kewajiban utang dan obligasi perusahaan, serta apakah masih akan ada perubahan susunan pengurus lagi sebelum RUPS Tahunan berikutnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Perubahan Pengurus (KOREKSI)"
  },
  {
   "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
@@ -10821,8 +11023,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-jspt-laba-bersih-9m-2026-naik-73-ke-rp399-m",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik JSPT: [Laba Bersih] 9M-2026 Naik 73% ke Rp399 M",
-  "deck": "Materi paparan publik tahunan JSPT yang digelar 26 November 2026 di Bali memuat kinerja keuangan Januari-September 2026 dan rencana ekspansi proyek baru.",
+  "title": "Paparan Publik JSPT 26 November: [Target] Pendapatan 2026 Rp2,7 T",
+  "deck": "Laporan hasil paparan publik 26 November mengungkap acara digelar virtual, bukan di Bali, dengan target pendapatan 2026 Rp2,7 triliun dan rencana investasi 2027 Rp1,2 triliun dari kas Rp1,8 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T16:21:32",
@@ -10832,17 +11034,17 @@ var ARTICLES = [
   "tags": [
    "JSPT",
    "paparan publik",
-   "kinerja keuangan",
-   "properti"
+   "Jakarta Setiabudi Internasional",
+   "kinerja keuangan"
   ],
   "body": [
-   "Jakarta Setiabudi Internasional Tbk (JSPT) menyampaikan materi paparan publik tahunan 2026 yang akan diselenggarakan di Andaz Bali, Sanur, pada 26 November 2026. Dalam materi tersebut, perseroan memaparkan kinerja keuangan periode Januari-September 2026 serta sejumlah rencana pengembangan proyek hotel, perkantoran, ritel, dan residensial.",
-   "Untuk periode sembilan bulan tahun ini, JSPT mencatat pendapatan Rp2.171,8 miliar, naik 21 persen atau bertambah Rp376,1 miliar dibanding periode yang sama tahun 2025 sebesar Rp1.795,7 miliar. Laba kotor naik 24 persen menjadi Rp1.538,5 miliar dengan marjin 71 persen dari pendapatan. EBITDA, yakni laba usaha sebelum dipotong bunga, pajak, dan penyusutan aset, melonjak 39 persen menjadi Rp912,7 miliar atau 42 persen dari pendapatan. Laba bersih naik paling tajam, 73 persen, dari Rp231,2 miliar menjadi Rp399,2 miliar, dengan marjin laba bersih naik dari 13 persen menjadi 18 persen dari pendapatan.",
-   "Di sisi pengembangan, JSPT menyebutkan sejumlah proyek yang sedang dan akan berjalan. Renovasi 269 kamar Hyatt Regency Yogyakarta memasuki tahap ketiga sebanyak 60 kamar, ditargetkan selesai semester pertama 2027, setelah 127 kamar pada tahap pertama dan kedua rampung. Perseroan juga menyiapkan revitalisasi Blok C Bali Collection seluas sekitar 5.000 meter persegi dengan target selesai pertengahan 2027, pengembangan ritel gaya hidup di kawasan Puri Botanical dengan landbank komersial sekitar 25 hektare, serta Sanur Branded Residences berupa 20 vila pada tahap pertama dan 64 kondominium pada tahap kedua, dengan pemasaran dimulai semester pertama 2027. Di luar negeri, JSPT tengah menjajaki investasi bersama mitra lokal untuk proyek hotel dan branded residences seluas 10 hektare di Layan Beach, Phuket, Thailand, terdiri dari 275 kamar hotel dan 107 unit branded residences.",
-   "Perseroan saat ini mengelola 11 hotel dengan total 2.686 kamar di Bali, Jakarta, Yogyakarta, dan Semarang, ditambah 55.081 meter persegi area perkantoran, 48.804 meter persegi area ritel, dan 788,4 hektare lahan residensial di Jakarta, Yogyakarta, dan Sumatera Utara."
+   "Jakarta Setiabudi Internasional Tbk (JSPT) melaporkan hasil pelaksanaan paparan publik tahunan 2026 yang ternyata digelar secara virtual lewat zoom pada Kamis, 26 November 2026, pukul 14.03 sampai 14.46 WIB, bukan di Andaz Bali, Sanur seperti disebut dalam materi sebelumnya. Acara dihadiri jajaran direksi, yakni Lie Erfurt Chandra Putra Asali, Anton Goenawan, Fred Perry Martono, dan Bram Van Hoof, bersama Corporate Secretary Asan Effendy, serta 13 peserta dari luar perseroan. Dalam sesi tanya jawab, manajemen menyebut target pendapatan sepanjang 2026 sekitar Rp2,7 triliun, naik dari realisasi sembilan bulan Rp2.171,8 miliar, dengan catatan bahwa sebagian kenaikan tahun ini didorong penjualan satu kali berupa lahan ke operator rumah sakit di proyek Puri Botanical yang tidak akan berulang pada 2027. Manajemen juga menjelaskan mengapa laba bersih melonjak 73 persen, jauh di atas kenaikan EBITDA (laba usaha sebelum bunga, pajak, dan penyusutan) yang hanya 39 persen, yaitu karena beban bunga turun signifikan setelah perseroan rutin membayar utangnya.",
+   "Soal rencana investasi, manajemen mengalokasikan dana Rp1,2 triliun untuk 2027 guna membiayai proyek baru, renovasi, dan akuisisi lahan, yang akan didanai dari kas perseroan sebesar Rp1,8 triliun, jumlah yang menurut manajemen cukup meski utang perseroan saat ini juga sekitar Rp1,8 triliun. Untuk proyek di Phuket, Thailand, manajemen mengungkap strukturnya berupa perusahaan patungan dengan kepemilikan 50 persen JSPT dan 50 persen mitra hospitality asal Thailand, dengan pengumuman detail proyek dijanjikan paling lambat kuartal kedua 2027. Ekspansi ini disebut sebagai langkah diversifikasi karena hampir separuh dari 2.700 kamar hotel yang dikelola perseroan saat ini berada di Bali.",
+   "Kinerja sembilan bulan 2026 yang sebelumnya dilaporkan tetap berlaku: pendapatan Rp2.171,8 miliar, naik 21 persen dibanding periode sama tahun 2025. Laba kotor naik 24 persen dengan marjin 71 persen dari pendapatan, EBITDA melonjak 39 persen menjadi Rp912,7 miliar atau 42 persen dari pendapatan, dan laba bersih naik 73 persen menjadi Rp399,2 miliar dengan marjin 18 persen dari pendapatan.",
+   "Untuk proyek residensial, manajemen menyebut penjualan tahap pertama Savanna Sumatera, sekitar 200 rumah, hampir seluruhnya terjual, dengan harapan penjualan meningkat lagi pada 2027. Izin pembangunan proyek Sanur Branded Residences ditargetkan lengkap pada akhir 2026, dengan pre-sales mulai tahun berikutnya, sementara izin pengembangan ritel di Puri Botanical ditargetkan selesai pada kuartal pertama 2027 bersamaan dengan rancangan desain dan master plan kawasan. Rencana renovasi Hyatt Regency Yogyakarta dan revitalisasi Blok C Bali Collection yang ditargetkan rampung sekitar semester pertama hingga pertengahan 2027 tidak berubah."
   ],
   "fotoAdegan": "A beachfront resort pool deck with loungers under palm trees in Bali, soft early morning light, no visible signage.",
-  "takeaway": "Laporan ini condong positif bagi JSPT karena seluruh pos utama kinerja sembilan bulan 2026 tumbuh dua digit, dengan laba bersih melonjak paling tinggi, tanpa disertai sinyal negatif seperti kenaikan utang atau penerbitan saham baru di dalam materi ini. Yang perlu dicermati adalah naiknya marjin EBITDA dari 37 persen ke 42 persen dan marjin laba bersih dari 13 persen ke 18 persen, karena ini menandakan perseroan menghasilkan laba yang lebih besar dari setiap rupiah pendapatan, bukan sekadar pendapatan yang membesar. Rangkaian proyek ekspansi, mulai dari revitalisasi Bali Collection, Sanur Branded Residences, hingga penjajakan investasi di Phuket, menunjukkan perseroan mengarahkan hasil kinerja yang membaik ini untuk pengembangan lanjutan. Yang perlu dipantau berikutnya adalah paparan publik itu sendiri pada 26 November 2026 di Andaz Bali, Sanur, tempat manajemen biasanya membuka sesi tanya jawab dengan investor dan analis soal detail rencana-rencana tersebut, serta tenggat penyelesaian renovasi Hyatt Regency Yogyakarta dan revitalisasi Bali Collection Blok C yang ditargetkan rampung sekitar semester pertama hingga pertengahan 2027.",
+  "takeaway": "Laporan hasil paparan publik ini condong positif bagi JSPT karena penjelasan manajemen memperkuat alasan di balik lonjakan laba tanpa memunculkan sinyal negatif baru seperti tambahan utang besar atau penerbitan saham baru. Pos yang tersentuh adalah beban bunga, yaitu bunga yang harus dibayar perseroan atas utangnya, yang disebut turun signifikan karena JSPT rutin mencicil utang, sehingga laba bersihnya naik 73 persen, jauh lebih tinggi dari kenaikan EBITDA atau laba operasional sebelum bunga, pajak, dan penyusutan yang hanya naik 39 persen, selain sumbangan penjualan sekali jalan berupa lahan ke operator rumah sakit yang tidak akan terulang tahun depan. Arus kas perseroan, yaitu uang tunai yang benar-benar tersedia untuk dipakai, juga disinggung: kas Rp1,8 triliun dinilai manajemen cukup untuk membiayai rencana investasi 2027 senilai Rp1,2 triliun tanpa menambah saham beredar, meski utangnya saat ini juga sekitar Rp1,8 triliun. Yang perlu dipantau berikutnya adalah pengumuman detail proyek patungan di Phuket yang dijanjikan paling lambat kuartal kedua 2027, kelengkapan izin proyek Sanur yang ditargetkan rampung akhir 2026, dan izin ritel Puri Botanical yang ditargetkan kuartal pertama 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10851,7 +11053,16 @@ var ARTICLES = [
     "tanggal": "2026-11-26",
     "acara": "Paparan publik tahunan JSPT di Andaz Bali, Sanur"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T14:44:56",
+    "ringkas": "Manajemen JSPT ungkap paparan publik digelar virtual, target pendapatan 2026 Rp2,7 triliun, dan investasi 2027 Rp1,2 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JSPT_E003_7983b02e-9529-4137-a7d0-b8811a4811b0-20261130144457.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T14:44:56"
  },
  {
   "slug": "public-expose-nobu-27-november-laba-bersih-naik-52-88-ke-rp550-m",
@@ -11142,8 +11353,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-mgro-26-november-laba-bersih-naik-184-42",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MGRO 26 November: [Laba Bersih] Naik 184,42%",
-  "deck": "MGRO menggelar Public Expose tahunan secara daring pada 26 November 2026, memaparkan laba bersih Rp45,66 miliar hingga September 2026, berbalik dari rugi Rp54,09 miliar setahun sebelumnya.",
+  "title": "Public Expose MGRO: [DSCR] Utang 1,84 Kali, Laba Rp45,66 M",
+  "deck": "Dalam laporan hasil Public Expose 26 November, manajemen MGRO mengungkap rasio kemampuan bayar utang (DSCR) 1,84 kali dan memastikan target laba Rp75 miliar tahun ini masih dikejar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T14:50:14",
@@ -11153,25 +11364,35 @@ var ARTICLES = [
   "tags": [
    "MGRO",
    "Public Expose",
-   "kelapa sawit",
-   "laporan keuangan"
+   "Mahkota Group",
+   "DSCR"
   ],
   "body": [
-   "PT Mahkota Group Tbk (MGRO) akan menggelar Public Expose tahunan 2026 pada Kamis, 26 November 2026, pukul 10.00 WIB, secara daring melalui aplikasi Zoom Meeting. Agenda utama acara ini adalah pemaparan kinerja operasional dan keuangan perseroan. Surat pengantar kepada Bursa Efek Indonesia ditandatangani oleh Direktur Utama Usli, merujuk pada rencana yang sebelumnya disampaikan lewat surat tertanggal 12 November 2026.",
-   "Materi presentasi yang dilampirkan menunjukkan pendapatan perseroan hingga 30 September 2026 mencapai Rp6,56 triliun, naik dari Rp4,93 triliun pada periode yang sama tahun 2025. Total aset tercatat Rp3,28 triliun dan total liabilitas Rp2,83 triliun, dibandingkan Rp2,73 triliun dan Rp2,32 triliun pada September 2025. Ekuitas perseroan naik dari Rp408,6 miliar menjadi Rp455,8 miliar. Perubahan paling mencolok ada di laba bersih, MGRO mencatat laba Rp45,66 miliar hingga September 2026, berbalik dari rugi Rp54,09 miliar pada periode sama tahun sebelumnya, yang menurut manajemen setara kenaikan 184,42 persen akibat efisiensi biaya operasional. Volume penjualan CPO dan turunannya naik dari 299.481 ton menjadi 338.848 ton, sementara penjualan palm kernel dan turunannya melonjak dari 31.823 ton menjadi 63.945 ton. Pasar domestik masih menyerap 94,54 persen dari total penjualan, sisanya ekspor.",
-   "Untuk seluruh tahun 2026, manajemen menargetkan pendapatan Rp9 triliun dan laba bersih Rp75 miliar, dengan strategi mencakup efisiensi operasional, peningkatan produksi, dan hilirisasi produk kelapa sawit. Hingga akhir September 2026, produksi CPO perseroan baru mencapai 143.031 ton dari target 206.191 ton sampai Desember 2026, sementara produksi palm kernel mencapai 43.275 ton dari target 62.298 ton."
+   "PT Mahkota Group Tbk (MGRO) melaporkan hasil Public Expose tahunan yang digelar daring pada Kamis, 26 November 2026, dengan 49 investor dan media hadir. Dalam sesi tanya jawab, manajemen mengungkap bahwa Debt Service Coverage Ratio (DSCR) perseroan berada di 1,84 kali, yang berarti arus kas yang dihasilkan masih cukup untuk menutup kewajiban cicilan dan bunga utang dengan ruang lebih dari aman, menurut manajemen di atas batas minimum yang disyaratkan.",
+   "Direktur Utama Usli dan Direktur Fuad Halimoen juga menegaskan target pendapatan Rp9 triliun dan laba bersih Rp75 miliar untuk sepanjang 2026 tetap dikejar, meski produksi CPO baru mencapai 143 ribu ton dari target 206 ribu ton hingga September. Manajemen menyebut strategi mengandalkan optimalisasi stok dan pengendalian biaya di kuartal IV, sembari memperhitungkan kenaikan tarif yang berlaku pada periode tersebut. Perseroan juga menjawab soal kesiapan menghadapi kebijakan campuran biodiesel B50, pengembangan biogas menjadi Bio-CNG dan Bio-LNG, serta memastikan seluruh tandan buah segar yang diolah, termasuk dari pemasok pihak ketiga, bebas dari kawasan hutan bermasalah.",
+   "Laporan ini melanjutkan kabar sebelumnya bahwa hingga September 2026 MGRO membukukan laba bersih Rp45,66 miliar, berbalik dari rugi Rp54,09 miliar pada periode sama tahun 2025, didorong pendapatan yang naik dari Rp4,93 triliun menjadi Rp6,56 triliun. Ekuitas perseroan naik dari Rp408,6 miliar menjadi Rp455,8 miliar, sementara total liabilitas naik dari Rp2,32 triliun menjadi Rp2,83 triliun.",
+   "Public Expose ini sendiri sebelumnya dijadwalkan lewat surat manajemen tertanggal 12 November 2026, dan baru sekarang dilaporkan hasil pelaksanaannya kepada Bursa Efek Indonesia sesuai kewajiban keterbukaan informasi."
   ],
   "fotoAdegan": "Workers checking palm oil fruit bunches on a conveyor belt inside a crude palm oil processing mill, humid morning light.",
-  "takeaway": "Laporan ini condong positif bagi MGRO karena perseroan berhasil membalik posisi dari rugi Rp54,09 miliar menjadi laba Rp45,66 miliar dalam setahun, didorong kenaikan pendapatan dan volume penjualan CPO maupun palm kernel. Yang perlu dicermati, laba yang membaik ini berbarengan dengan liabilitas yang tumbuh lebih cepat, naik sekitar 22 persen, dibanding ekuitas yang hanya naik 11,6 persen, sehingga porsi utang terhadap modal sendiri sedikit membesar meski belum di level mengkhawatirkan. Pos yang disorot pelaku pasar di sini adalah laba bersih dan ekuitas, sebab laba yang kembali positif menandakan pemulihan margin usaha, sementara utang yang naik lebih cepat dari modal berarti perseroan makin bergantung pada pinjaman untuk membiayai operasinya. Yang perlu dipantau berikutnya adalah paparan publik pada 26 November 2026, saat manajemen akan menjelaskan langsung kepada investor apakah target pendapatan Rp9 triliun dan laba bersih Rp75 miliar sampai akhir tahun masih realistis, mengingat realisasi produksi CPO per September baru sekitar 69 persen dari target tahunan.",
+  "takeaway": "Laporan ini condong positif bagi MGRO karena manajemen membuka rasio DSCR 1,84 kali, yang menandakan arus kas operasional masih cukup longgar untuk menutup kewajiban bunga dan cicilan utang, menguatkan sinyal pemulihan yang sudah terlihat dari laba bersih yang berbalik positif. Pos yang tersentuh di sini adalah arus kas dan beban utang, DSCR sederhananya mengukur berapa kali lipat uang kas yang dihasilkan perseroan dibandingkan kewajiban utang yang harus dibayar tahun ini, semakin tinggi rasionya, semakin aman perseroan dari risiko gagal bayar. Yang perlu dipantau berikutnya adalah realisasi produksi dan penjualan di kuartal IV 2026, karena manajemen sendiri mengakui produksi CPO baru sekitar 69 persen dari target tahunan hingga September, sehingga pencapaian target pendapatan Rp9 triliun dan laba Rp75 miliar sampai akhir Desember 2026 masih bergantung pada optimalisasi stok dan pengendalian biaya di sisa tahun ini.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-11-26",
-    "acara": "Public Expose tahunan MGRO secara daring via Zoom, pukul 10.00 WIB"
+    "acara": "Public Expose tahunan MGRO secara daring via Zoom"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T14:44:25",
+    "ringkas": "MGRO buka rasio DSCR utang 1,84 kali dalam laporan hasil Public Expose 26 November yang dihadiri 49 investor.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MGRO_E003_b2078d85-4cc8-4a87-8490-2e82194f6b64-20261130144427.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T14:44:25"
  },
  {
   "slug": "rupslb-east-15-desember-pemanggilan-resmi-dps-20-november",
@@ -38600,8 +38821,8 @@ var ARTICLES = [
  {
   "slug": "smcb-panggil-rupslb-bahas-aktivasi-bisnis-dagang-bahan-bangunan",
   "category": "Aksi Korporasi",
-  "title": "SMCB Panggil RUPSLB, Bahas [Aktivasi] Bisnis Dagang Bahan Bangunan",
-  "deck": "RUPSLB SMCB digelar 27 November 2026, membahas aktivasi lini usaha dagang bahan konstruksi dan pendelegasian persetujuan RKAP 2027 ke komisaris.",
+  "title": "RUPSLB SMCB 27 November: [Aktivasi Bisnis] Bahan Bangunan Disetujui",
+  "deck": "RUPSLB SMCB 27 November 2026 menyetujui aktivasi usaha dagang bahan konstruksi dan pendelegasian persetujuan RKAP 2027 ke Dewan Komisaris, dengan dukungan lebih dari 99,99 persen suara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T09:34:03",
@@ -38612,17 +38833,27 @@ var ARTICLES = [
    "SMCB",
    "RUPSLB",
    "Solusi Bangun Indonesia",
-   "RKAP"
+   "Aktivasi Usaha"
   ],
   "body": [
-   "PT Solusi Bangun Indonesia Tbk (SMCB) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 27 November 2026 pukul 14.00 WIB. Rapat digelar secara fisik di Space Ballroom, Aloft Hotel TB Simatupang, Jakarta Selatan, sekaligus secara elektronik lewat sistem eASY.KSEI. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per 4 November 2026 saat penutupan perdagangan.",
-   "Agenda pertama adalah pembahasan dan persetujuan studi kelayakan untuk mengaktifkan kembali kegiatan usaha dengan kode KBLI 46733, yaitu perdagangan besar bahan konstruksi dari tanah liat, kapur, semen, atau kaca. Kode usaha ini sebenarnya sudah tercantum dalam Anggaran Dasar Perseroan, sehingga persetujuan ini tidak akan mengubah Pasal 3 Anggaran Dasar tentang maksud dan tujuan perusahaan. Langkah ini diajukan sebagai pemenuhan POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha, yang mengharuskan persetujuan pemegang saham sebelum perusahaan terbuka mengaktifkan lini usaha baru.",
-   "Agenda kedua meminta persetujuan untuk mendelegasikan kewenangan pengesahan Rencana Kerja dan Anggaran Perusahaan (RKAP) tahun 2027, termasuk perubahannya, dari RUPS kepada Dewan Komisaris. Pendelegasian ini tetap mensyaratkan persetujuan Pemegang Saham Mayoritas terlebih dahulu, dan merujuk pada Pasal 64 UU Perseroan Terbatas serta Pasal 18 ayat (2) dan (3) Anggaran Dasar Perseroan. Kedua agenda memerlukan kuorum kehadiran lebih dari separuh total saham dengan hak suara yang sah agar rapat bisa mengambil keputusan.",
-   "Bagi pemegang saham yang memberi kuasa secara fisik, salinan surat kuasa harus diterima Perseroan paling lambat 24 November 2026 pukul 10.00 WIB melalui email, sementara aslinya wajib disampaikan ke Biro Administrasi Efek, PT Datindo Entrycom, paling lambat tiga hari kerja sebelum rapat atau pada tanggal yang sama. Untuk kuasa dan suara elektronik lewat eASY.KSEI, batas waktunya pukul 12.00 WIB satu hari kerja sebelum rapat."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Solusi Bangun Indonesia Tbk (SMCB) yang digelar Jumat, 27 November 2026 di Space Ballroom, Aloft Hotel TB Simatupang, Jakarta Selatan, menyetujui kedua agenda yang diajukan. Rapat dihadiri pemegang saham yang mewakili 8.902.300.773 saham atau 98,70 persen dari total 9.019.381.973 saham berhak suara. Pada kedua agenda, 99,9886018 persen suara yang hadir menyatakan setuju, 0,0023533 persen abstain, dan 0,0090449 persen tidak setuju. Karena abstain dihitung mengikuti suara mayoritas sesuai POJK 15/2020, total suara setuju menjadi 99,9909551 persen.",
+   "Agenda pertama yang disetujui adalah pengaktifan kembali kegiatan usaha dengan kode KBLI 46733, yaitu perdagangan besar bahan konstruksi dari tanah liat, kapur, semen, atau kaca. Persetujuan ini merujuk pada laporan studi kelayakan dari Kantor Jasa Penilai Publik Ferdinand, Danar, Ichsan dan Rekan tertanggal 14 Oktober 2026, beserta perubahannya tertanggal 10 November 2026. Kode usaha ini sudah tercantum dalam Anggaran Dasar Perseroan, sehingga persetujuan ini tidak mengubah Pasal 3 Anggaran Dasar tentang maksud dan tujuan perusahaan, dan menjadi pemenuhan kewajiban POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha.",
+   "Agenda kedua yang disetujui adalah pendelegasian kewenangan pengesahan Rencana Kerja dan Anggaran Perusahaan (RKAP) tahun 2027, termasuk perubahannya, dari RUPS kepada Dewan Komisaris. Pendelegasian ini tetap mensyaratkan persetujuan Pemegang Saham Mayoritas terlebih dahulu sebelum Dewan Komisaris dapat mengesahkan RKAP tersebut, sesuai Pasal 64 UU Perseroan Terbatas dan Pasal 18 ayat (2) dan (3) Anggaran Dasar Perseroan.",
+   "Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat pada kedua agenda. Pemungutan suara dilakukan secara lisan dan elektronik melalui sistem eASY.KSEI, dengan penghitungan suara dilakukan oleh pihak independen, yaitu Notaris Aulia Taufani, S.H. dan Biro Administrasi Efek PT Datindo Entrycom. Proses menuju rapat ini telah melalui pemberitahuan ke OJK pada 14 Oktober 2026, pengumuman keterbukaan informasi pada 21 Oktober 2026, pemanggilan pemegang saham pada 5 November 2026, dan perubahan keterbukaan informasi pada 25 November 2026."
   ],
   "fotoAdegan": "Forklift stacking cement sacks inside a large industrial warehouse, dusty light beams, workers in hard hats in the background",
-  "takeaway": "Laporan ini netral bagi SMCB karena belum ada angka transaksi, nilai investasi, atau target pendapatan yang diumumkan, sehingga pasar belum punya dasar untuk menilai untung atau rugi dari rencana ini. Yang tersentuh baru soal tata kelola: pengaktifan lini usaha dagang bahan konstruksi bisa membuka sumber pendapatan baru di luar bisnis semen jika benar direalisasikan, sementara pendelegasian persetujuan anggaran tahunan ke Dewan Komisaris adalah soal efisiensi birokrasi internal, bukan perubahan pada ekuitas, arus kas, atau laba per saham perusahaan saat ini. Keduanya baru berstatus usulan yang perlu disetujui pemegang saham, bukan keputusan final. Yang perlu dipantau adalah hasil pemungutan suara di RUPSLB pada 27 November 2026, termasuk apakah kuorum kehadiran lebih dari separuh saham berhak suara tercapai, serta langkah konkret SMCB setelahnya dalam menjalankan izin usaha dagang bahan konstruksi yang baru diaktifkan.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini netral bagi SMCB, karena persetujuan aktivasi usaha dagang bahan konstruksi dan pendelegasian RKAP 2027 belum disertai angka investasi, proyeksi pendapatan, atau target apa pun yang bisa dihitung dampaknya terhadap kinerja perusahaan. Yang tersentuh baru soal tata kelola: kewenangan mengesahkan anggaran tahunan kini bisa dilimpahkan dari rapat pemegang saham ke Dewan Komisaris untuk mempercepat proses internal, sementara izin aktivasi usaha dagang bahan konstruksi baru membuka jalan hukum untuk masuk ke lini bisnis baru, belum tentu berarti ada penjualan atau pendapatan tambahan dalam waktu dekat. Belum ada perubahan pada ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham perusahaan akibat keputusan ini. Yang perlu dipantau berikutnya adalah apakah SMCB benar merealisasikan kegiatan dagang bahan konstruksi tersebut dalam operasional sehari-hari, serta bagaimana Dewan Komisaris menggunakan kewenangan barunya saat kelak mengesahkan RKAP 2027.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T14:30:11",
+    "ringkas": "RUPSLB SMCB menyetujui aktivasi usaha dagang bahan konstruksi dan pendelegasian RKAP 2027 ke komisaris, dukungan suara lebih dari 99,99 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SMCB_E013_0e0e4d54-967b-466d-9476-1fb9b5962a24-20261130143013.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T14:30:11",
+  "peristiwa": "rups"
  },
  {
   "slug": "bbkp-tuntaskan-divestasi-85-saham-kb-bukopin-finance-rp340-miliar",

@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "medc-laba-bersih-9-bulan-2026-melonjak-ke-us-424-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "MEDC: Laba Bersih 9 Bulan 2026 [Melonjak] ke US$424,5 Juta",
+  "deck": "Laba bersih MEDC sembilan bulan 2026 naik hampir lima kali lipat menjadi US$424,5 juta, didorong kenaikan pendapatan dan efisiensi operasional.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDC",
+   "laporan keuangan",
+   "laba bersih",
+   "migas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-fc525f79-924f-4477-beb2-0b6fbea57335-1/FinancialStatement-2026-III-MEDC.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "true-jawab-permintaan-bursa-kas-tipis-rp7-64-miliar-site-visit",
+  "category": "Aksi Korporasi",
+  "title": "TRUE Jawab Permintaan Bursa: Kas Tipis Rp7,64 Miliar [Site Visit]",
+  "deck": "TRUE akui pinjaman pemegang saham lampaui plafon tanpa surat komitmen dukungan dana, sementara kas per akhir Oktober 2026 cuma Rp7,64 miliar.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRUE",
+   "Triniti Dinamik",
+   "District East",
+   "utang pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1d7e1296-f420-4bb2-beb3-5d203ae9d7f5-20261130233941.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "runs-lelang-aset-kantor-pusat-tidak-laku-utang-rp11-1-m",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: Lelang Aset Kantor Pusat [Tidak Laku], Utang Rp11,1 M",
+  "deck": "BEI minta penjelasan RUNS soal lelang eksekusi kantor pusat yang gagal terjual, gagal bayar ke BCA, dan gugatan BPJS Ketenagakerjaan.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RUNS",
+   "gagal bayar",
+   "BCA",
+   "lelang eksekusi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RUNS_E023A_8d6c5f96-f5c0-4b15-9a37-26126e20146b-20261130233002.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kur-perumahan-bunga-turun-jadi-6-persen",
   "category": "UMKM",
   "title": "KUR Perumahan Bunga [Turun] Jadi 6 Persen",
@@ -768,6 +816,54 @@ var ARTICLES = [
    "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mesop-arto-tahap-i-ii-89-9-juta-opsi-rp2-150-mulai-7-des",
+  "category": "Aksi Korporasi",
+  "title": "[MESOP] ARTO Tahap I-II: 89,9 Juta Opsi Rp2.150, Mulai 7 Des",
+  "deck": "Bank Jago membuka periode pelaksanaan opsi saham karyawan Tahap I dan II Periode II 2026 pada harga Rp2.150 per saham, berlangsung 7 Desember 2026 hingga 25 Januari 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARTO",
+   "Bank Jago",
+   "MESOP",
+   "Opsi Saham Karyawan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ARTO_E019_be5e4d48-8c25-4b6e-a335-dc006347177e-20261130141555.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-atic-6-januari-2027-pemanggilan-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ATIC 6 Januari 2027: [Pemanggilan] 15 Desember",
+  "deck": "ATIC akan menggelar RUPSLB pada 6 Januari 2027. Pemegang saham per 14 Desember 2026 berhak hadir, agenda resmi baru diumumkan 15 Desember 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATIC",
+   "RUPSLB",
+   "Anabatic Technologies",
+   "Pasar Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ATIC_E001_20c03f37-8b24-48d8-9eb2-5220b0acce0d-20261130141351.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "post-koreksi-susunan-pengurus-komisaris-baru-yoedhi-swastanto",
+  "category": "Aksi Korporasi",
+  "title": "POST Koreksi Susunan Pengurus: [Komisaris] Baru Yoedhi Swastanto",
+  "deck": "Pos Indonesia mengoreksi laporan pengurus dan menegaskan Yoedhi Swastanto jadi komisaris baru sejak 7 September 2026, setelah tiga kali ganti Direktur Utama dalam 14 bulan.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "Direksi",
+   "Komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E036_0be70200-0d96-45c9-9671-7ead8e136914-20261130141127.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5540,15 +5636,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-jspt-laba-bersih-9m-2026-naik-73-ke-rp399-m",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik JSPT: [Laba Bersih] 9M-2026 Naik 73% ke Rp399 M",
-  "deck": "Materi paparan publik tahunan JSPT yang digelar 26 November 2026 di Bali memuat kinerja keuangan Januari-September 2026 dan rencana ekspansi proyek baru.",
+  "title": "Paparan Publik JSPT 26 November: [Target] Pendapatan 2026 Rp2,7 T",
+  "deck": "Laporan hasil paparan publik 26 November mengungkap acara digelar virtual, bukan di Bali, dengan target pendapatan 2026 Rp2,7 triliun dan rencana investasi 2027 Rp1,2 triliun dari kas Rp1,8 triliun.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "JSPT",
    "paparan publik",
-   "kinerja keuangan",
-   "properti"
+   "Jakarta Setiabudi Internasional",
+   "kinerja keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_JSPT_E003_32f7073c-7bb4-4bdf-850e-d63d94178e05-20261123162133.pdf",
   "sourceLabel": "IDX"
@@ -5685,15 +5781,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-mgro-26-november-laba-bersih-naik-184-42",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MGRO 26 November: [Laba Bersih] Naik 184,42%",
-  "deck": "MGRO menggelar Public Expose tahunan secara daring pada 26 November 2026, memaparkan laba bersih Rp45,66 miliar hingga September 2026, berbalik dari rugi Rp54,09 miliar setahun sebelumnya.",
+  "title": "Public Expose MGRO: [DSCR] Utang 1,84 Kali, Laba Rp45,66 M",
+  "deck": "Dalam laporan hasil Public Expose 26 November, manajemen MGRO mengungkap rasio kemampuan bayar utang (DSCR) 1,84 kali dan memastikan target laba Rp75 miliar tahun ini masih dikejar.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MGRO",
    "Public Expose",
-   "kelapa sawit",
-   "laporan keuangan"
+   "Mahkota Group",
+   "DSCR"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_MGRO_E003_c7bf6b03-ee0a-4194-9b62-c011f15043b7-20261123145016.pdf",
   "sourceLabel": "IDX"
@@ -6407,108 +6503,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E006_903031af-2bc3-49b9-b5e0-45bddab5b324-20261121111136.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-dmy-shm-6-januari-dividen-disetujui-direksi-baru",
-  "category": "Aksi Korporasi",
-  "title": "RUPST DMY-SHM 6 Januari: [Dividen] Disetujui, Direksi Baru",
-  "deck": "RUPS Tahunan DMY-SHM yang digelar 6 Januari 2027 menyetujui pembagian dividen tunai dan menetapkan susunan direksi serta komisaris baru hingga 31 Juli 2027.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "RUPST",
-   "dividen tunai",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E013_91dcd57e-ea36-407d-a576-72dd239aeb2a-20261121111234.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perubahan-pengurus-dmy-shm-direktur-utama-baru-gantikan-arif",
-  "category": "Aksi Korporasi",
-  "title": "Perubahan Pengurus DMY-SHM: [Direktur Utama] Baru Gantikan Arif",
-  "deck": "RUPS 20 November 2026 mengesahkan pergantian jajaran direksi dan komisaris DMY-SHM, Budi jadi Direktur Utama baru, efektif 23 November 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "Perubahan Pengurus",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E036_ec6dce12-a6aa-4036-b721-6dcc6525938e-20261121110936.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-tiongkok-perkuat-kerja-sama-hilirisasi-mineral-dan-energi",
-  "category": "Energi",
-  "title": "RI-Tiongkok Perkuat Kerja Sama [Hilirisasi] Mineral dan Energi",
-  "deck": "Bahlil Lahadalia mendorong alih teknologi dan peningkatan keterampilan pekerja dalam kerja sama mineral dan energi RI-Tiongkok, menyusul pertemuan Presiden Prabowo Subianto dan Presiden Xi Jinping di Shenzhen.",
-  "date": "21 November 2026",
-  "image": "assets/img/ri-tiongkok-perkuat-kerja-sama-hilirisasi-mineral-dan-energi.jpg",
-  "imageV": "mwpv9fxr",
-  "tags": [
-   "Hilirisasi",
-   "ESDM",
-   "RI-Tiongkok",
-   "Energi"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/kemitraan-ri-tiongkok-makin-erat-menteri-bahlil-tekankan-hilirisasi-dan-alih-teknologi",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "presiden-prabowo-temui-presiden-xi-jinping-soroti-investasi",
-  "category": "Global",
-  "title": "Presiden Prabowo Temui Presiden Xi Jinping, Soroti [Investasi]",
-  "deck": "Presiden Prabowo dan Presiden Xi Jinping bertemu di Shenzhen membahas dagang dan investasi, di tengah neraca dagang RI yang masih defisit terhadap Tiongkok.",
-  "date": "21 November 2026",
-  "image": "assets/img/presiden-prabowo-temui-presiden-xi-jinping-soroti-investasi.jpg",
-  "imageV": "mwpv9mk3",
-  "tags": [
-   "Indonesia-Tiongkok",
-   "Kemendag",
-   "Investasi",
-   "Perdagangan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/dampingi-presiden-ri-bertemu-presiden-xi-jinping-mendag-busan-momentum-penguatan-hubungan-dagang-dan-investasi",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru",
-  "category": "UMKM",
-  "title": "100 UMKM Pangan Jabar Dilatih Ekspor, [Taiwan] Jadi Target Baru",
-  "deck": "Kemendag melatih 100 pelaku UMKM pangan olahan Jawa Barat agar siap ekspor, dengan Amerika Serikat, Filipina, Malaysia, dan kini Taiwan sebagai pasar yang disasar.",
-  "date": "21 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
-  "imageV": "mwpv9nyi",
-  "tags": [
-   "UMKM",
-   "Ekspor",
-   "Pangan Olahan",
-   "Taiwan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dorong-umkm-pangan-olahan-go-global-lewat-bimtek-citra-produk-ekspor",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "harga-emas-antam-turun-lagi-jadi-rp2-495-000-gram",
-  "category": "Bisnis",
-  "title": "Harga Emas Antam [Turun] Lagi Jadi Rp2.495.000/Gram",
-  "deck": "Harga emas batangan Antam turun Rp5.000 menjadi Rp2.495.000 per gram, sementara harga buyback ikut turun ke Rp2.095.000 per gram.",
-  "date": "21 November 2026",
-  "image": "assets/img/harga-emas-antam-turun-lagi-jadi-rp2-495-000-gram.jpg",
-  "imageV": "mwpv9o7g",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "investasi emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479535-harga-emas-antam-hari-ini-21-november-2026-rp2495000-per-gram-lagi-lagi-turun"
  }
 ];

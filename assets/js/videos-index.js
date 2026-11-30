@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "m3Pp0HJ9ii8",
+  "title": "Kaleidoskop 2026: Uang Rakyat dalam Sorotan Parlemen",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Sepanjang 2026, DPR RI memperkuat fungsi anggaran dan pengawasan terhadap pelaksanaan APBN 2026 sesuai UU Nomor 17 Tahun 2025.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti pengawasan pelaksanaan APBN, instrumen utama kebijakan fiskal pemerintah."
+ },
+ {
   "id": "nSh_ywO2hw0",
   "title": "Token Kripto Keluarga Presiden Trump Anjlok Tajam",
   "category": "Pasar Modal",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Indonesia dan Uni Eropa resmi menandatangani perjanjian kerja sama perdagangan dan investasi berkelanjutan, IEU CEPA dan IPA.",
   "takeaway": "Perjanjian ini berpotensi membuka akses pasar yang lebih luas bagi produk Indonesia di Eropa."
- },
- {
-  "id": "nPXN2qdC6PU",
-  "title": "IEU-CEPA Berlaku, 90,4% Pos Tarif Produk RI Bebas ke Eropa",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Perjanjian Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) resmi berlaku, membuat 90,4 persen pos tarif produk Indonesia kini bebas tarif masuk ke pasar Uni Eropa.",
-  "takeaway": "Pemberlakuan IEU-CEPA berpotensi membuka peluang ekspor baru bagi pelaku usaha Indonesia ke pasar Eropa, sehingga penting dipantau pembaca ekonomi dan bisnis."
  }
 ];

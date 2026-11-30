@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kur-perumahan-bunga-turun-jadi-6-persen",
+  "category": "UMKM",
+  "title": "KUR Perumahan Bunga [Turun] Jadi 6 Persen",
+  "deck": "Pemerintah memastikan bunga KUR Perumahan turun dari 12 persen menjadi 6 persen per tahun dan penyalurannya bebas pungutan liar.",
+  "image": "assets/img/kur-perumahan-bunga-turun-jadi-6-persen.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T23:25:59+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481209-bunga-kur-perumahan-6-persen-pemerintah-dorong-pertumbuhan-umkm",
+  "tags": [
+   "KUR Perumahan",
+   "UMKM",
+   "Suku Bunga",
+   "Perumahan Subsidi"
+  ],
+  "body": [
+   "Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait menegaskan penyaluran Kredit Usaha Rakyat (KUR) Perumahan dan pembiayaan rumah bersubsidi berjalan sesuai aturan dan bebas dari pungutan liar. Penegasan itu disampaikan dalam dialog bersama pelaku UMKM, nasabah perbankan, dan pengembang perumahan di Surabaya, Jawa Timur.",
+   "Dalam kesempatan itu, Maruarar juga meninjau langsung layanan Bank Rakyat Indonesia selaku salah satu bank penyalur KUR di wilayah Surabaya, Sidoarjo, dan Gresik. Sejumlah nasabah, mulai dari pemilik warung kopi hingga pedagang bahan bangunan, mengaku proses pencairan kredit berlangsung hanya dalam hitungan hari dengan bunga 6 persen per tahun, turun dari sebelumnya 12 persen, tanpa ada biaya tambahan di luar ketentuan.",
+   "Maruarar menyampaikan bahwa keberhasilan program pemerintah seharusnya tidak hanya diukur dari banyaknya penerima bantuan sosial, tetapi juga dari turunnya angka kemiskinan dan tumbuhnya kemampuan masyarakat mengembangkan usaha sendiri. Ia mendorong pelaku UMKM untuk naik kelas dengan memanfaatkan bunga rendah yang didukung program Presiden Prabowo Subianto, sembari memastikan petugas survei di lapangan menolak segala bentuk pemberian dari nasabah.",
+   "Pengembang perumahan bersubsidi asal Batam, Angga Wawan, membagikan pengalamannya memulai usaha dari penghasilan sebagai tukang ojek pangkalan sekitar Rp700 ribu per bulan. Dengan memanfaatkan pembiayaan perumahan subsidi, ia telah membangun 2.000 unit rumah dan menargetkan 4.000 unit pada tahun ini dengan dukungan sembilan bank nasional."
+  ],
+  "fotoAdegan": "Rows of newly built small subsidized houses with construction materials stacked outside, workers carrying bricks, overcast daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/30/6b0da23496125-menteri-perumahan-dan-kawasan-permukiman-pkp-maruarar-sirait_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah suku bunga KUR Perumahan yang turun dari 12 persen menjadi 6 persen per tahun, hampir separuh dari sebelumnya, sehingga cicilan pembiayaan rumah atau renovasi usaha jadi lebih ringan bagi peminjam. Yang kena dampaknya adalah pelaku usaha kecil seperti pemilik warung dan pedagang bahan bangunan yang mengakses kredit ini, juga pengembang perumahan subsidi yang bergantung pada pembiayaan bank untuk membangun unit baru. Contoh pengembang di Batam yang menargetkan pembangunan 4.000 unit tahun ini, naik dari 2.000 unit sebelumnya, dengan dukungan sembilan bank nasional, menunjukkan arah kebijakan ini mengarah ke perluasan jaringan bank penyalur agar produksi rumah subsidi bisa digenjot lebih cepat. Yang akan memastikan apakah arah ini berlanjut adalah laporan realisasi pembangunan rumah subsidi di akhir tahun, serta apakah bunga 6 persen ini benar-benar berlaku merata di luar wilayah Surabaya, Sidoarjo, dan Gresik yang ditinjau langsung.",
+  "imageV": "mx3m8com"
+ },
+ {
   "slug": "kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm",
   "category": "UMKM",
   "title": "Kemendag dan BI Perpanjang Kerja Sama [Ekspor] UMKM",
@@ -395,7 +422,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret bukan nota kesepahamannya, melainkan insentif likuiditas yang menyertainya: mulai 1 Desember 2026, bank bisa memakai sampai 3 persen dari total simpanan nasabahnya sebagai dasar untuk mendapat keringanan dari BI, asalkan dananya disalurkan jadi kredit ke UMKM dan sektor penyerap tenaga kerja. Yang kena dampak langsung adalah perbankan yang aktif menyalurkan kredit UMKM, karena insentif ini mengurangi beban mereka menahan likuiditas, sementara UMKM, terutama yang berorientasi ekspor, berpeluang mendapat akses pembiayaan lebih mudah. Pola ini sejalan dengan arah BI setahun terakhir, yaitu memakai kebijakan likuiditas perbankan untuk mendorong kredit ke sektor riil, bukan hanya mengandalkan suku bunga acuan, dan nota kesepahaman lima tahun dengan Kemendag menunjukkan pendekatan ini akan dipertahankan dalam jangka panjang. Yang akan memastikan apakah insentif ini benar menambah penyaluran kredit baru atau sekadar realokasi dari kredit yang sudah ada adalah data pertumbuhan kredit UMKM yang akan dirilis BI untuk periode Desember 2026 dan Januari 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",

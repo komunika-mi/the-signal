@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kur-perumahan-bunga-turun-jadi-6-persen",
+  "category": "UMKM",
+  "title": "KUR Perumahan Bunga [Turun] Jadi 6 Persen",
+  "deck": "Pemerintah memastikan bunga KUR Perumahan turun dari 12 persen menjadi 6 persen per tahun dan penyalurannya bebas pungutan liar.",
+  "date": "30 November 2026",
+  "image": "assets/img/kur-perumahan-bunga-turun-jadi-6-persen.jpg",
+  "imageV": "mx3m8com",
+  "tags": [
+   "KUR Perumahan",
+   "UMKM",
+   "Suku Bunga",
+   "Perumahan Subsidi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481209-bunga-kur-perumahan-6-persen-pemerintah-dorong-pertumbuhan-umkm"
+ },
+ {
   "slug": "kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm",
   "category": "UMKM",
   "title": "Kemendag dan BI Perpanjang Kerja Sama [Ekspor] UMKM",
@@ -6493,21 +6510,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/479535-harga-emas-antam-hari-ini-21-november-2026-rp2495000-per-gram-lagi-lagi-turun"
- },
- {
-  "slug": "rating-dmy-obl-pefindo-tahan-idaa-stable-untuk-3-seri-obligasi",
-  "category": "Aksi Korporasi",
-  "title": "Rating DMY-OBL: PEFINDO [Tahan] idAA/Stable untuk 3 Seri Obligasi",
-  "deck": "PEFINDO menegaskan peringkat idAA stabil untuk tiga seri obligasi senilai total Rp1,2 triliun milik emiten berkode DMY-OBL, satu seri dicatat berbeda dari periode sebelumnya.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-OBL",
-   "obligasi",
-   "pemeringkatan",
-   "PEFINDO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-OBL_E030_0156e3f5-0c55-4b08-a235-efb8238c74a6-20261121100147.pdf",
-  "sourceLabel": "IDX"
  }
 ];

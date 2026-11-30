@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "m3Pp0HJ9ii8",
+  "title": "Kaleidoskop 2026: Uang Rakyat dalam Sorotan Parlemen",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Sepanjang 2026, DPR RI memperkuat fungsi anggaran dan pengawasan terhadap pelaksanaan APBN 2026 sesuai UU Nomor 17 Tahun 2025.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti pengawasan pelaksanaan APBN, instrumen utama kebijakan fiskal pemerintah.",
+  "terbit": "2026-11-30T16:26:15+00:00"
+ },
+ {
   "id": "nSh_ywO2hw0",
   "title": "Token Kripto Keluarga Presiden Trump Anjlok Tajam",
   "category": "Pasar Modal",

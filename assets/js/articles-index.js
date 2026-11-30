@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Jual Saham BGL Rp145,6 Miliar ke SIT, [Afiliasi]",
+  "deck": "ASBI sepakat menjual 99,83% saham PT Bintang Graha Loka ke PT Samudera Indonesia Tangguh, pihak terafiliasi, senilai Rp145,57 miliar; Rp85 miliar sudah cair.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASBI",
+   "transaksi afiliasi",
+   "HMETD",
+   "divestasi aset"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASBI_E019_bea88059-2315-4334-8903-b45f0d76b934-20261130192812.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kino-suntik-modal-rp1-miliar-ke-anak-usaha-rli-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "KINO Suntik Modal Rp1 Miliar ke Anak Usaha RLI [Afiliasi]",
+  "deck": "Kino Indonesia menyuntik modal Rp1 miliar ke anak usahanya, PT Ristra Laboratoris Indonesia, lewat penerbitan 1.000 saham baru.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KINO",
+   "Kino Indonesia",
+   "transaksi afiliasi",
+   "Ristra Laboratoris Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_b3758eaa-bc1d-430b-a255-fa4000ee7dcd-20261130190903.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-kino-30-november-suntik-modal-rp12-miliar-ke-rki",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi KINO 30 November: [Suntik Modal] Rp12 Miliar ke RKI",
+  "deck": "KINO menyuntikkan modal Rp12 miliar ke anak usaha PT Ristra Klinik Indonesia lewat penerbitan 12.000 lembar saham baru, sebagai transaksi afiliasi internal grup.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KINO",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "RKI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_6d378437-d2c5-48e7-8da1-d6ce0d530090-20261130190720.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bbri-obligasi-rp2-35-triliun-jatuh-tempo-1-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BBRI: Obligasi Rp2,35 Triliun [Jatuh Tempo] 1 Desember 2026",
+  "deck": "Obligasi Berkelanjutan II Bank BRI Tahap I Seri E senilai Rp2,35 triliun jatuh tempo dan berhenti diperdagangkan di BEI mulai 1 Desember 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBRI",
+   "obligasi",
+   "jatuh tempo",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BBRI_B012_85ab94e6-d01b-46c0-8ebc-8d46a999d9ba-20261130190456.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-gjtl-26-nov-ubah-anggaran-dasar-disetujui-94-7",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GJTL 26 Nov: [Ubah Anggaran Dasar] Disetujui 94,7%",
+  "deck": "RUPSLB Gajah Tunggal menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan kegiatan usaha dengan KBLI 2025, dengan 94,668% suara setuju dan 5,193% menolak.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GJTL",
+   "RUPSLB",
+   "Anggaran Dasar",
+   "Gajah Tunggal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GJTL_E013_cabe7e34-57ce-4f8b-9c74-fc9e73036244-20261130174437.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-btpn-6-jan-2027-go-private-tender-rp4-500-saham",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BTPN 6 Jan 2027: [Go Private], Tender Rp4.500/Saham",
+  "deck": "Bank SMBC Indonesia (BTPN) menjadwalkan RUPSLB 6 Januari 2027 untuk menyetujui go private dan delisting saham dari BEI, dengan tender SMBC di Rp4.500 per saham.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BTPN",
+   "Go Private",
+   "Delisting",
+   "Tender Offer"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E019_75365e00-ca47-47ec-b847-006f3df90be2-20261130174322.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-btpn-6-januari-2027-kuorum-keputusan-di-tangan-independen",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BTPN 6 Januari 2027: [Kuorum] Keputusan di Tangan Independen",
+  "deck": "BTPN jadwalkan RUPSLB 6 Januari 2027. Keputusan sahnya ditentukan khusus suara pemegang saham independen, bukan pengendali SMBC.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BTPN",
+   "RUPSLB",
+   "go private",
+   "pemegang saham independen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E001_eda61a2a-4afa-4d34-923f-cb80589e777d-20261130174257.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-q3-sini-aset-melonjak-ke-rp5-9-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan Q3 SINI: Aset [Melonjak] ke Rp5,9 Triliun",
+  "deck": "Total aset SINI naik hampir empat kali lipat jadi Rp5,9 triliun per September 2026, kas melonjak dan utang bank jangka pendek lunas.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SINI",
+   "laporan keuangan",
+   "pertambangan batu bara",
+   "neraca perusahaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-21aacbbf-aee6-4511-9c1a-4e6c37ca88a2-1/FinancialStatement-2026-III-SINI.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
@@ -4969,15 +5097,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-yelo-26-november-pendapatan-9m26-turun-41-1",
   "category": "Aksi Korporasi",
-  "title": "Public Expose YELO 26 November: Pendapatan 9M26 [Turun] 41,1%",
-  "deck": "Materi Public Expose Tahunan YELO menunjukkan pendapatan Passpod cs turun 41,1% jadi Rp31,70 miliar dan rugi bersih melebar jadi Rp643,2 juta pada sembilan bulan 2026.",
+  "title": "Public Expose YELO 26 November: [Pengendali] Kurangi Saham ke 36,53%",
+  "deck": "Manajemen YELO memastikan belum ada dividen karena saldo laba masih negatif Rp11,37 miliar, sementara pengendali Artalindo Semesta Nusantara mengurangi kepemilikan dari 37,40% menjadi 36,53%.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "YELO",
    "Public Expose",
-   "Passpod",
-   "Kinerja Keuangan"
+   "Dividen",
+   "Pengendali"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_YELO_E003_13c3d167-4dcb-4df6-a3c9-4eadfab137d1-20261123163454.pdf",
   "sourceLabel": "IDX"
@@ -6372,134 +6500,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/479478-tren-ai-di-indonesia-produktivitas-meningkat-pebisnis-masih-terbentur-dilema"
- },
- {
-  "slug": "pege-optimus-vision-global-tambah-376-300-saham-suara-6-72",
-  "category": "Aksi Korporasi",
-  "title": "PEGE: Optimus Vision Global [Tambah] 376.300 Saham, Suara 6,72%",
-  "deck": "Optimus Vision Global Pte Ltd menambah 376.300 saham PEGE pada 20 November 2026, menaikkan hak suara dari 6,71% menjadi 6,72%.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PEGE",
-   "Panca Global Kapital",
-   "kepemilikan saham",
-   "pemegang saham asing"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-4861-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-solution-garap-konektivitas-digital-hotel",
-  "category": "Teknologi",
-  "title": "[Telkom] Solution Garap Konektivitas Digital Hotel",
-  "deck": "Telkom Solution memperluas layanan internet korporat Astinet dan Internet Bisnis ke sektor perhotelan, dicontohkan lewat kerja sama dengan hotel di Pasuruan, Jawa Timur.",
-  "date": "20 November 2026",
-  "image": "assets/img/telkom-solution-garap-konektivitas-digital-hotel.jpg",
-  "imageV": "mwp12xr4",
-  "tags": [
-   "Telkom",
-   "Telkom Solution",
-   "Konektivitas Digital",
-   "Perhotelan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479448-telkom-solution-perkuat-konektivitas-digital-industri-perhotelan"
- },
- {
-  "slug": "jmas-defisit-dana-tabarru-rp60-88-m-ekuitas-kurang-modal",
-  "category": "Aksi Korporasi",
-  "title": "JMAS: Defisit Dana Tabarru Rp60,88 M, [Ekuitas Kurang] Modal",
-  "deck": "JMAS mengakui ekuitasnya Rp123,42 miliar, masih kurang Rp76,58 miliar dari syarat modal minimum Rp200 miliar, dan menjadwalkan rights issue paling lambat akhir 2027.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JMAS",
-   "asuransi syariah",
-   "solvabilitas",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0a1d59cdb2_15c0ffbd31.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-true-18-november-direksi-berganti-dividen-nihil",
-  "category": "Aksi Korporasi",
-  "title": "RUPST TRUE 18 November: [Direksi] Berganti, Dividen Nihil",
-  "deck": "RUPST Triniti Dinamik menyetujui pergantian dua direktur dan satu komisaris, serta memutuskan tidak membagikan dividen untuk tahun buku 2025.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "RUPST",
-   "Triniti Dinamik",
-   "pergantian direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d256168b03_dd8c452610.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-sukuk-ppgd-rp4-triliun-delisting-23-november",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi-Sukuk PPGD Rp4 Triliun: [Delisting] 23 November",
-  "deck": "Dua efek utang PPGD senilai total Rp4 triliun resmi dihapus dari pencatatan BEI mulai 23 November 2026 karena jatuh tempo pada tanggal itu.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "obligasi",
-   "sukuk",
-   "jatuh tempo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/83babf95d4_3d70ff0c05.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-transaksi-bell-perseroan-bantah-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Transaksi BELL: Perseroan [Bantah] Ada Informasi Material",
-  "deck": "Trisula Textile Industries menjawab permintaan penjelasan BEI soal volatilitas saham BELL, menegaskan tak ada informasi material dan pemegang saham utama tak berencana mengubah kepemilikannya.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BELL",
-   "Trisula Textile Industries",
-   "volatilitas saham",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/7a293e76e8_a951af208c.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-sukuk-apai-22-nov-delisting-rp1-67-t",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi & Sukuk APAI 22 Nov: [Delisting] Rp1,67 T",
-  "deck": "Obligasi Seri C Rp1,489 triliun dan Sukuk Ijarah Seri C Rp177 miliar milik APAI jatuh tempo 22 November 2026 dan otomatis didelisting dari BEI mulai 23 November.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "APAI",
-   "Obligasi",
-   "Sukuk Ijarah",
-   "Jatuh Tempo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/01edc4ae35_f7fd59c57b.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-inkp-21-22-november-pelunasan-rp1-04-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi INKP 21-22 November: [Pelunasan] Rp1,04 Triliun",
-  "deck": "Obligasi, sukuk mudharabah, dan obligasi dolar INKP seri B senilai total Rp1,04 triliun plus US$900.000 jatuh tempo 21-22 November 2026 dan berhenti diperdagangkan di BEI mulai 23 November.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "obligasi",
-   "sukuk",
-   "jatuh tempo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0301565c4c_482938f17b.pdf",
-  "sourceLabel": "IDX"
  }
 ];

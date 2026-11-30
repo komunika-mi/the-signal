@@ -3,6 +3,286 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Jual Saham BGL Rp145,6 Miliar ke SIT, [Afiliasi]",
+  "deck": "ASBI sepakat menjual 99,83% saham PT Bintang Graha Loka ke PT Samudera Indonesia Tangguh, pihak terafiliasi, senilai Rp145,57 miliar; Rp85 miliar sudah cair.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T19:28:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASBI_E019_bea88059-2315-4334-8903-b45f0d76b934-20261130192812.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASBI",
+  "tags": [
+   "ASBI",
+   "transaksi afiliasi",
+   "HMETD",
+   "divestasi aset"
+  ],
+  "body": [
+   "PT Asuransi Bintang Tbk (ASBI) menandatangani Perjanjian Bersama pada 30 November 2026 dengan PT Samudera Indonesia Tangguh (SIT) untuk menjual 599 saham PT Bintang Graha Loka (BGL), setara 99,83 persen dari seluruh saham BGL yang beredar. BGL adalah pemilik tanah dan bangunan di Jalan RS Fatmawati No. 32, Jakarta Selatan, yang sebagian ditempati ASBI sebagai kantor. Harga jual beli disepakati Rp145.570.610.000, mengacu pada penilaian internal oleh Kantor Jasa Penilai Publik Sugianto Prasodjo dan Rekan atas nilai saham BGL per 31 Juli 2026. Apabila diminta SIT atau regulator, ASBI akan menunjuk penilai independen terdaftar Otoritas Jasa Keuangan untuk menilai ulang, dan harga akan disesuaikan lewat pembayaran akhir.",
+   "SIT tercatat sebagai pemegang 0,01 persen saham ASBI, dan keduanya terafiliasi lewat PT Ngrumat Bondo Utomo yang menjadi pemegang saham utama ASBI dengan 25,06 persen sekaligus pemegang saham utama SIT dengan 37,845 persen. Bani Maulana Mulia menjabat Direktur Utama SIT dan juga Direktur PT Ngrumat Bondo Utomo. Karena itu transaksi ini digolongkan sebagai transaksi afiliasi, sekaligus transaksi material karena nilainya mencapai 31,6 persen dari ekuitas ASBI menurut laporan keuangan konsolidasian audit per 31 Desember 2025. Pembayaran dilakukan dua tahap: Rp85.000.000.000 sudah diterima ASBI pada tanggal penandatanganan, sedangan sisanya Rp60.570.610.000 dibayar saat akta jual beli ditandatangani di hadapan notaris, paling lambat 30 Juni 2027.",
+   "Pemindahan hak atas saham baru berlaku setelah sejumlah syarat terpenuhi: persetujuan korporasi dan izin lain paling lambat 30 Mei 2027, pengumuman rencana pengambilalihan BGL, persetujuan RUPS BGL, uji tuntas SIT yang memuaskan dalam jangka waktu 90 hari sejak 30 November 2026 hingga 28 Februari 2027, serta tidak adanya keberatan regulator. SIT berhak membatalkan perjanjian sampai akta ditandatangani; jika dibatalkan, ASBI mengembalikan dana tahap pertama dalam 14 hari tanpa bunga, kecuali kedua pihak menyepakati jalur lain, yaitu menjadikan dana itu sebagai setoran SIT dalam penambahan modal lewat Hak Memesan Efek Terlebih Dahulu (HMETD) di ASBI, dengan jumlah saham dan harga pelaksanaan yang akan ditetapkan serta diumumkan belakangan.",
+   "Transaksi ini merupakan bagian dari langkah penguatan keuangan ASBI yang disetujui RUPSLB pada 30 September 2026 untuk pelepasan aset. Setelah transaksi selesai, kas ASBI bertambah Rp85 miliar, penyertaan di BGL diganti kas sebesar harga jual yang sekitar Rp4,73 miliar lebih tinggi dari nilai buku per 31 Desember 2025, dan laporan keuangan BGL tidak lagi dikonsolidasikan ke ASBI. ASBI tetap menempati kantornya di lokasi tersebut berdasarkan perjanjian sewa dengan BGL yang telah diperpanjang untuk lima tahun ke depan."
+  ],
+  "fotoAdegan": "A multi-story office building facade along a busy South Jakarta street, pedestrians and taxis passing under midday sunlight.",
+  "takeaway": "Transaksi ini kami nilai netral bagi fundamental ASBI: ada sisi baik berupa tambahan kas dan untung tipis dari penjualan aset properti, tapi hasil akhirnya masih bergantung pada uji tuntas dan bisa berujung pada penerbitan saham baru yang menambah jumlah saham beredar. Pos yang tersentuh adalah kas dan ekuitas: kas ASBI bertambah Rp85 miliar begitu perjanjian ditandatangani, dan bila jalur HMETD (penambahan modal dengan hak membeli saham baru lebih dulu untuk pemegang saham lama) yang dipakai, ekuitas akan bertambah karena ada suntikan modal, tapi jumlah saham beredar juga naik sehingga laba per saham ke depan bisa terbagi ke lebih banyak lembar saham, alias terdilusi. Karena SIT terafiliasi dengan pemegang saham utama ASBI lewat PT Ngrumat Bondo Utomo, harga jual saat ini berasal dari penilaian internal perusahaan, bukan otomatis dari penilai independen yang terdaftar di OJK, meski ada opsi penilaian ulang jika diminta. Yang perlu dipantau berikutnya adalah batas akhir uji tuntas SIT pada 28 Februari 2027, batas persetujuan korporasi pada 30 Mei 2027, dan penandatanganan akta jual beli paling lambat 30 Juni 2027, karena ketiga tanggal itu menentukan apakah transaksi ini benar-benar berjalan atau justru berujung pada rights issue.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Penandatanganan Perjanjian Bersama penjualan saham BGL ke SIT"
+   },
+   {
+    "tanggal": "2027-02-28",
+    "acara": "Berakhirnya periode uji tuntas SIT atas BGL"
+   },
+   {
+    "tanggal": "2027-05-30",
+    "acara": "Batas waktu persetujuan korporasi dan persetujuan lain"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Batas akhir akta jual beli saham dan pelunasan sisa pembayaran"
+   }
+  ]
+ },
+ {
+  "slug": "kino-suntik-modal-rp1-miliar-ke-anak-usaha-rli-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "KINO Suntik Modal Rp1 Miliar ke Anak Usaha RLI [Afiliasi]",
+  "deck": "Kino Indonesia menyuntik modal Rp1 miliar ke anak usahanya, PT Ristra Laboratoris Indonesia, lewat penerbitan 1.000 saham baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T19:09:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_b3758eaa-bc1d-430b-a255-fa4000ee7dcd-20261130190903.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KINO",
+  "tags": [
+   "KINO",
+   "Kino Indonesia",
+   "transaksi afiliasi",
+   "Ristra Laboratoris Indonesia"
+  ],
+  "body": [
+   "PT Kino Indonesia Tbk (KINO) melaporkan kepada Otoritas Jasa Keuangan bahwa pada 30 November 2026 perusahaan melakukan penyertaan modal senilai Rp1 miliar ke anak usahanya, PT Ristra Laboratoris Indonesia (RLI). Penyertaan ini berbentuk penerbitan 1.000 lembar saham baru RLI dengan nilai nominal Rp1 juta per lembar, yang dilakukan melalui peningkatan modal ditempatkan dan disetor RLI.",
+   "RLI adalah perusahaan terkendali yang 99,18 persen sahamnya dimiliki oleh Kino, sehingga transaksi ini tergolong transaksi afiliasi menurut Peraturan OJK Nomor 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Dalam laporannya, Kino menyebut tujuan penyertaan modal ini untuk memperkuat struktur permodalan RLI dan mendukung kegiatan operasionalnya. Perseroan menegaskan transaksi ini tidak mengandung benturan kepentingan dan bukan transaksi material, karena masuk kategori transaksi antara perusahaan terbuka dan perusahaan terkendali yang sahamnya dimiliki paling sedikit 99 persen, sehingga tidak memerlukan penilaian dari kantor jasa penilai independen.",
+   "Laporan yang ditandatangani Sekretaris Perusahaan Anggara Andrian Linanda itu menyatakan pendapat kewajaran atas transaksi ini adalah wajar. Dokumen yang disampaikan ke bursa tidak menyebutkan rencana lanjutan atau target penggunaan dana hasil penyertaan modal tersebut."
+  ],
+  "fotoAdegan": "Workers in white lab coats inspecting cosmetic cream jars on a clean factory production line, bright industrial lighting",
+  "takeaway": "Transaksi ini netral bagi pemegang saham Kino karena nilainya kecil, hanya Rp1 miliar, dan uangnya cuma berpindah dari induk ke anak usaha yang sudah dikuasai penuh, bukan dana yang keluar dari grup atau mengubah kendali siapa pun. Yang tersentuh adalah kas dan ekuitas RLI, kas Kino berkurang Rp1 miliar sementara modal disetor RLI bertambah sejumlah itu, tetapi karena laporan keuangan RLI dikonsolidasikan ke Kino, dampak bersihnya ke laporan keuangan grup nyaris tidak terasa. Perseroan menyebut transaksi ini wajar dan bebas benturan kepentingan karena kepemilikannya di RLI sudah di atas 99 persen, sehingga tidak perlu persetujuan pemegang saham independen maupun penilai eksternal. Yang perlu dipantau selanjutnya adalah apakah suntikan modal ini tercermin dalam perbaikan kinerja operasional RLI pada laporan keuangan konsolidasian Kino di periode mendatang, sebab dokumen ini tidak menyebut target atau proyeksi hasil dari penguatan modal tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-kino-30-november-suntik-modal-rp12-miliar-ke-rki",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi KINO 30 November: [Suntik Modal] Rp12 Miliar ke RKI",
+  "deck": "KINO menyuntikkan modal Rp12 miliar ke anak usaha PT Ristra Klinik Indonesia lewat penerbitan 12.000 lembar saham baru, sebagai transaksi afiliasi internal grup.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T19:07:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_6d378437-d2c5-48e7-8da1-d6ce0d530090-20261130190720.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KINO",
+  "tags": [
+   "KINO",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "RKI"
+  ],
+  "body": [
+   "PT Kino Indonesia Tbk (KINO) melaporkan kepada Otoritas Jasa Keuangan bahwa pada 30 November 2026 perusahaan melakukan penyertaan modal senilai Rp12 miliar ke anak usahanya, PT Ristra Klinik Indonesia (RKI). Penyertaan ini berbentuk penerbitan 12.000 lembar saham baru RKI dengan nilai nominal Rp1 juta per lembar, yang seluruhnya diambil oleh KINO selaku pemegang saham pengendali.",
+   "RKI adalah perusahaan terkendali yang 99,14 persen sahamnya dimiliki oleh KINO, sehingga transaksi ini tergolong transaksi afiliasi berdasarkan Peraturan OJK Nomor 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Dalam surat yang ditandatangani Sekretaris Perusahaan Anggara Andrian Linanda, KINO menyatakan dana tersebut ditujukan untuk memperkuat struktur permodalan dan mendukung kegiatan operasional RKI. Perseroan menegaskan transaksi ini tidak mengandung benturan kepentingan dan bukan transaksi material, karena dilakukan dengan perusahaan yang sahamnya dimiliki lebih dari 99 persen oleh KINO, sesuai pengecualian dalam Pasal 6 ayat 1 POJK tersebut.",
+   "Penilaian kewajaran transaksi dilakukan secara internal oleh Perseroan sendiri, tanpa melibatkan Kantor Jasa Penilai Publik atau penilai independen eksternal, dan menyimpulkan bahwa transaksi tersebut wajar."
+  ],
+  "fotoAdegan": "Skincare bottles and clinical equipment arranged on a counter inside a modern beauty clinic treatment room, soft lighting.",
+  "takeaway": "Transaksi ini netral bagi pemegang saham KINO karena nilainya relatif kecil, Rp12 miliar, dan uangnya hanya berpindah dari kas induk ke anak usaha yang sudah dikuasai hampir penuh, bukan dana segar dari pihak luar maupun utang baru. Yang tersentuh adalah pos penyertaan modal dan kas pada laporan keuangan induk usaha, sementara di laporan konsolidasian dampaknya nyaris nihil karena RKI sudah masuk dalam konsolidasi KINO, pasar biasanya memperhatikan arus kas semacam ini untuk melihat ke mana manajemen mengarahkan dana internal perusahaan. Penilaian kewajaran transaksi hanya dilakukan secara internal oleh Perseroan sendiri tanpa penilai independen eksternal, sehingga opini wajar yang disebut dalam dokumen berasal dari manajemen KINO, bukan pihak ketiga. Dokumen ini tidak mencantumkan agenda RUPS atau tenggat lanjutan karena transaksi sudah dieksekusi pada 30 November 2026, sehingga yang perlu dipantau pembaca adalah kontribusi RKI terhadap pendapatan dan laba KINO pada laporan keuangan kuartal berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "bbri-obligasi-rp2-35-triliun-jatuh-tempo-1-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BBRI: Obligasi Rp2,35 Triliun [Jatuh Tempo] 1 Desember 2026",
+  "deck": "Obligasi Berkelanjutan II Bank BRI Tahap I Seri E senilai Rp2,35 triliun jatuh tempo dan berhenti diperdagangkan di BEI mulai 1 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T19:04:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BBRI_B012_85ab94e6-d01b-46c0-8ebc-8d46a999d9ba-20261130190456.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBRI",
+  "tags": [
+   "BBRI",
+   "obligasi",
+   "jatuh tempo",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa mulai 1 Desember 2026, seri obligasi BBRI02ECN1 milik PT Bank Rakyat Indonesia (Persero) Tbk tidak lagi tercatat dan tidak dapat diperdagangkan lagi di bursa. Seri ini adalah Obligasi Berkelanjutan II Bank BRI Tahap I Tahun 2016 Seri E, dengan nilai pokok saat ini Rp2,35 triliun.",
+   "Obligasi ini merupakan bagian dari program Obligasi Berkelanjutan II Bank BRI dengan target dana Rp20 triliun, di mana Tahap I tahun 2016 menghimpun Rp4,6 triliun yang terbagi dalam lima seri, A sampai E. Seri E yang jatuh tempo kali ini diterbitkan pada 1 Desember 2016 dengan tingkat bunga tetap 8,90 persen per tahun, berjangka waktu 10 tahun, dan bunganya dibayarkan setiap triwulan. Sesuai ketentuan, pelunasan pokok dilakukan secara penuh atau bullet payment pada tanggal jatuh tempo, yaitu 1 Desember 2026.",
+   "Obligasi ini mendapat peringkat AAA dari PT Pemeringkat Efek Indonesia (Pefindo) dan diwalikan oleh PT Bank Negara Indonesia (Persero) Tbk sebagai wali amanat. Dengan jatuh temponya seri ini, BRI wajib melunasi pokok Rp2,35 triliun kepada para pemegang obligasi sesuai jadwal yang sudah ditetapkan sejak penerbitan sepuluh tahun lalu."
+  ],
+  "fotoAdegan": "Bank back-office staff reviewing stacks of paper documents and calculators at a desk, soft afternoon light",
+  "takeaway": "Laporan ini netral bagi BRI, sebab pelunasan obligasi Rp2,35 triliun ini sudah dijadwalkan sejak penerbitannya sepuluh tahun lalu sebagai bullet payment, bukan tanda darurat atau gagal bayar mendadak. Pelunasan pokok sebesar itu akan tercatat sebagai arus kas keluar yang cukup besar dari kas BRI, tapi di sisi lain menghentikan beban bunga tahunan 8,90 persen yang selama ini dibayarkan setiap triwulan, sehingga ke depan beban bunga BRI justru berkurang. Yang perlu dipantau adalah kepastian pembayaran pokok obligasi kepada pemegang obligasi pada 1 Desember 2026, tanggal ketika seri BBRI02ECN1 resmi berhenti tercatat dan diperdagangkan di Bursa Efek Indonesia.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Obligasi BBRI02ECN1 berhenti tercatat dan diperdagangkan di BEI"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-gjtl-26-nov-ubah-anggaran-dasar-disetujui-94-7",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GJTL 26 Nov: [Ubah Anggaran Dasar] Disetujui 94,7%",
+  "deck": "RUPSLB Gajah Tunggal menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan kegiatan usaha dengan KBLI 2025, dengan 94,668% suara setuju dan 5,193% menolak.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:44:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GJTL_E013_cabe7e34-57ce-4f8b-9c74-fc9e73036244-20261130174437.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GJTL",
+  "tags": [
+   "GJTL",
+   "RUPSLB",
+   "Anggaran Dasar",
+   "Gajah Tunggal"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Gajah Tunggal Tbk digelar Kamis, 26 November 2026, di Hotel Grand Mercure Jakarta Harmoni, dan dihadiri pemegang saham yang mewakili 2.463.261.188 saham atau 70,69 persen dari total saham berhak suara. Agenda tunggal rapat adalah mengubah Pasal 3 Anggaran Dasar Perseroan untuk menyesuaikan maksud, tujuan, dan kegiatan usaha dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) tahun 2025. Usulan ini disetujui 2.331.911.936 saham atau 94,668 persen suara yang hadir, sementara 127.918.452 saham (5,193 persen) menyatakan tidak setuju dan 3.430.800 saham (0,139 persen) abstain.",
+   "Dengan perubahan ini, kegiatan usaha utama Perseroan tetap di industri kain ban (kode KBLI 13994), industri karet buatan (20132), serta industri ban luar dan ban dalam (22111). Kegiatan usaha penunjang mencakup pergudangan dan penyimpanan lainnya (52109) serta aktivitas konsultasi manajemen dan bisnis lainnya (70209). Dengan kata lain, lini bisnis Gajah Tunggal tidak berubah, perusahaan hanya memperbarui kode klasifikasi usahanya mengikuti standar KBLI terbaru.",
+   "RUPSLB juga memberi kuasa kepada Direksi Perseroan, dengan hak substitusi, untuk menuangkan keputusan perubahan Anggaran Dasar ini ke dalam akta notaris tersendiri, serta mengajukan permohonan persetujuan dan/atau pendaftaran kepada Menteri Hukum Republik Indonesia. Rapat dihadiri jajaran direksi dan komisaris Perseroan, termasuk Presiden Direktur Suryo Pratomo dan Presiden Komisaris Sutanto. Notaris Hannywati Gunawan mencatat tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat selama rapat berlangsung."
+  ],
+  "fotoAdegan": "Workers in uniforms inspecting stacks of finished rubber tires on pallets inside an industrial tire factory warehouse",
+  "takeaway": "Perubahan ini condong netral bagi Gajah Tunggal, karena hanya menyesuaikan kode klasifikasi usaha mengikuti standar KBLI 2025 tanpa menambah, mengurangi, atau mengubah lini bisnis yang sudah berjalan. Keputusan semacam ini tidak menyentuh pos-pos keuangan seperti ekuitas, arus kas, atau laba per saham, karena sifatnya administratif dan legal, bukan transaksi bisnis baru. Yang justru menarik dicermati adalah angka ketidaksetujuan 127,9 juta saham atau 5,193 persen, porsi yang relatif kecil namun menunjukkan ada pemegang saham minoritas yang tidak sepakat dengan perubahan ini. Yang perlu dipantau selanjutnya adalah proses pendaftaran perubahan Anggaran Dasar ini ke Menteri Hukum Republik Indonesia melalui akta notaris, meski dokumen ini tidak mencantumkan tenggat waktu spesifik untuk proses tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Ringkasan Risalah RUPS"
+ },
+ {
+  "slug": "rupslb-btpn-6-jan-2027-go-private-tender-rp4-500-saham",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BTPN 6 Jan 2027: [Go Private], Tender Rp4.500/Saham",
+  "deck": "Bank SMBC Indonesia (BTPN) menjadwalkan RUPSLB 6 Januari 2027 untuk menyetujui go private dan delisting saham dari BEI, dengan tender SMBC di Rp4.500 per saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:43:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E019_75365e00-ca47-47ec-b847-006f3df90be2-20261130174322.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BTPN",
+  "tags": [
+   "BTPN",
+   "Go Private",
+   "Delisting",
+   "Tender Offer"
+  ],
+  "body": [
+   "PT Bank SMBC Indonesia Tbk (BTPN) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 6 Januari 2027 untuk meminta persetujuan pemegang saham atas rencana mengubah status dari perusahaan terbuka menjadi perusahaan tertutup (go private) dan menghapus pencatatan sahamnya dari Bursa Efek Indonesia. Agenda RUPSLB juga mencakup perubahan Anggaran Dasar terkait perubahan status tersebut, serta pemberian kuasa kepada Direksi untuk menjalankan seluruh proses itu. Pemegang saham yang berhak hadir dan memberi suara ditentukan berdasarkan Daftar Pemegang Saham per 14 Desember 2026.",
+   "Jika disetujui, Sumitomo Mitsui Banking Corporation (SMBC) selaku pemegang saham pengendali dari Jepang akan melakukan penawaran tender untuk membeli seluruh saham milik pemegang saham publik dengan harga Rp4.500 per saham. Harga itu sekitar 85 persen di atas Rp2.429 per saham, yaitu rata-rata harga tertinggi perdagangan saham BTPN di BEI selama 90 hari kalender sebelum pengumuman RUPSLB, yang menjadi batas minimum sesuai formula POJK No. 45/2024. Rencana ini harus disetujui oleh pemegang saham independen, yakni pemegang saham yang bukan direksi, komisaris, atau pihak terafiliasi dengan pengendali, dengan kuorum kehadiran lebih dari separuh saham independen dan persetujuan lebih dari separuh suara yang hadir. Perdagangan saham BTPN di BEI sendiri sudah disuspensi sejak 23 November 2026 atas permintaan Perseroan, menyusul pengajuan rencana ini ke OJK dan BEI.",
+   "Direksi dan Dewan Komisaris BTPN menyatakan rencana go private ini sebagai pilihan terbaik dan merekomendasikan pemegang saham menyetujuinya. Perseroan beralasan bahwa partisipasi investor publik dan likuiditas perdagangan sahamnya belum mencapai tingkat yang diharapkan, meski sudah ada upaya seperti penjualan saham treasuri dan rights issue sebelumnya. Jika setelah penawaran tender jumlah pemegang saham BTPN menjadi kurang dari 50 pihak, proses delisting dan perubahan status menjadi perusahaan tertutup akan dilanjutkan, dan pemegang saham publik yang tidak menjual sahamnya akan tetap menjadi pemegang saham tetapi tidak lagi bisa memperjualbelikan sahamnya di bursa."
+  ],
+  "fotoAdegan": "Exterior view of a glass-walled high-rise bank office tower in Jakarta's business district, daytime, low angle.",
+  "takeaway": "Laporan ini netral bagi fundamental BTPN: go private mengubah status kepemilikan dan akses investor publik ke sahamnya, bukan kinerja usaha, dan Perseroan sendiri menegaskan tidak ada dampak terhadap operasional atau kelangsungan bisnisnya. Yang tersentuh justru jumlah pemegang saham publik dan likuiditas sahamnya, karena begitu status berubah jadi tertutup, saham BTPN tak lagi bisa diperdagangkan di bursa, sehingga pemegang saham yang tidak ikut menjual kehilangan jalur keluar di pasar terbuka. Di sisi lain, harga tender Rp4.500 per saham yang ditawarkan SMBC cukup jauh di atas rata-rata harga pasar sebelumnya, Rp2.429 per saham, yang menguntungkan secara finansial bagi pemegang saham publik yang memilih menjual. Yang perlu dipantau selanjutnya adalah hasil RUPSLB pada 6 Januari 2027, khususnya apakah kuorum dan persetujuan pemegang saham independen tercapai, serta kelanjutan proses penawaran tender SMBC setelah RUPSLB tersebut disetujui.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "RUPSLB persetujuan go private dan delisting BTPN"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-btpn-6-januari-2027-kuorum-keputusan-di-tangan-independen",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BTPN 6 Januari 2027: [Kuorum] Keputusan di Tangan Independen",
+  "deck": "BTPN jadwalkan RUPSLB 6 Januari 2027. Keputusan sahnya ditentukan khusus suara pemegang saham independen, bukan pengendali SMBC.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:42:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E001_eda61a2a-4afa-4d34-923f-cb80589e777d-20261130174257.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BTPN",
+  "tags": [
+   "BTPN",
+   "RUPSLB",
+   "go private",
+   "pemegang saham independen"
+  ],
+  "body": [
+   "PT Bank SMBC Indonesia Tbk (BTPN) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 09.00 WIB, di Menara SMBC, CBD Mega Kuningan, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau rekening efek di KSEI per Senin, 14 Desember 2026, pukul 16.00 WIB. Surat pemanggilan resmi yang memuat mata acara rapat secara rinci baru akan diunggah ke situs KSEI, Bursa Efek Indonesia, dan situs Perseroan pada 15 Desember 2026.",
+   "Yang membedakan rapat ini dari RUPS biasa, keputusannya harus mendapat restu dari pemegang saham independen, sesuai Pasal 44 POJK 15/2020 dan Pasal 11 ayat 8 Anggaran Dasar Perseroan. Pemegang saham independen didefinisikan sebagai pemegang saham yang bukan direksi, komisaris, pemegang saham utama, pengendali, atau afiliasi dari pihak-pihak itu, dan tidak punya kepentingan ekonomis pribadi atas transaksi yang dibahas. Artinya suara pemegang saham pengendali tidak dihitung dalam mata acara ini. Rapat pertama sah jika dihadiri lebih dari separuh saham berhak suara milik pemegang saham independen, dan keputusannya sah jika disetujui lebih dari separuh saham independen yang hadir. Kalau kuorum rapat pertama tidak terpenuhi, rapat kedua akan digelar 10 sampai 21 hari sesudahnya.",
+   "Perseroan membuka tiga jalur partisipasi, hadir fisik, hadir elektronik lewat aplikasi eASY.KSEI, atau memberi kuasa. Pemberian kuasa elektronik (e-proxy) melalui eASY.KSEI paling lambat Senin, 4 Januari 2027 pukul 12.00 WIB, sehari sebelum rapat. Kuasa fisik harus dikirim ke biro administrasi efek PT Datindo Entrycom di Jakarta paling lambat 30 Desember 2026, tiga hari kerja sebelum rapat. Rapat yang sama ini sebelumnya sudah dikaitkan Perseroan dengan rencana go private lewat tender offer Rp4.500 per saham, meski pengumuman ini sendiri belum merinci mata acara karena agenda lengkap baru akan disampaikan dalam pemanggilan 15 Desember 2026."
+  ],
+  "fotoAdegan": "Wide view of a corporate high-rise tower in Jakarta's Mega Kuningan business district under a clear sky, morning light",
+  "takeaway": "Netral bagi fundamental BTPN, pengumuman ini sekadar jadwal teknis rapat yang agendanya, rencana go private lewat tender offer Rp4.500 per saham, sudah lebih dulu diumumkan Perseroan hari ini. Yang patut dicatat justru mekanismenya, karena menyangkut transaksi yang bisa mengubah status pengendalian, suara yang menentukan bukan dari pemegang saham mayoritas SMBC, melainkan dari pemegang saham independen, yaitu investor publik yang tidak berafiliasi dengan direksi, komisaris, atau pengendali. Mekanisme ini mencegah pengendali memutuskan sendiri nasib saham yang beredar di publik, sehingga hasil akhirnya benar-benar bergantung pada suara investor ritel dan institusi non-afiliasi. Yang perlu dipantau berikutnya adalah pemanggilan resmi dengan agenda lengkap pada 15 Desember 2026, batas pencatatan pemegang saham pada 14 Desember 2026, dan pelaksanaan RUPSLB itu sendiri pada 6 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Batas daftar pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Pemanggilan RUPS dengan agenda lengkap diunggah"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Batas pengiriman surat kuasa fisik ke Datindo Entrycom"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Batas pemberian e-proxy lewat eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "RUPSLB BTPN digelar"
+   }
+  ]
+ },
+ {
+  "slug": "laporan-keuangan-q3-sini-aset-melonjak-ke-rp5-9-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan Q3 SINI: Aset [Melonjak] ke Rp5,9 Triliun",
+  "deck": "Total aset SINI naik hampir empat kali lipat jadi Rp5,9 triliun per September 2026, kas melonjak dan utang bank jangka pendek lunas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T17:33:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-21aacbbf-aee6-4511-9c1a-4e6c37ca88a2-1/FinancialStatement-2026-III-SINI.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SINI",
+  "tags": [
+   "SINI",
+   "laporan keuangan",
+   "pertambangan batu bara",
+   "neraca perusahaan"
+  ],
+  "body": [
+   "PT Singaraja Putra Tbk (SINI) menyampaikan laporan keuangan konsolidasian interim yang telah diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, dengan opini wajar tanpa modifikasian dari KAP Johan Malonda Mustika & Rekan, ditandatangani partner I Wayan Wirawan. Total aset perseroan tercatat Rp5.907,36 miliar, naik tajam dari Rp1.569,2 miliar pada akhir 2025. Kenaikan ini terutama didorong oleh kas dan setara kas yang melonjak dari Rp33,57 miliar menjadi Rp858,78 miliar, sehingga aset lancar naik dari Rp687,76 miliar menjadi Rp1.900,39 miliar.",
+   "Di sisi aset tidak lancar, pos aset eksplorasi dan evaluasi naik dari Rp463,62 miliar menjadi Rp2.937,31 miliar, sementara biaya pengupasan tanah yang ditangguhkan naik dari Rp232,73 miliar menjadi Rp557 miliar. Kedua pos ini terkait aktivitas pertambangan batu bara anak usaha PT Kemilau Mulia Sakti, yang kini dimiliki penuh (100 persen) oleh SINI dan berstatus aktif beroperasi di Jakarta. Anak usaha lain, PT Dwi Daya Swakarya, dimiliki 75 persen namun tercatat tidak aktif meski memiliki aset senilai Rp1,46 triliun. Pendapatan perseroan sembilan bulan pertama 2026 tercatat Rp580,68 miliar, berasal dari penjualan kayu dan batu bara.",
+   "Pada liabilitas, utang bank jangka pendek yang per akhir 2025 tercatat Rp932,30 miliar kini menjadi nol, menandakan pelunasan penuh. Utang usaha kepada pihak ketiga juga turun dari Rp616,94 miliar menjadi Rp297,72 miliar. Namun utang lain kepada pihak berelasi melonjak dari Rp57,6 miliar menjadi Rp548,05 miliar. Auditor mencatat dua hal audit utama: penilaian potensi penurunan nilai aset tetap, aset pertambangan, dan aset pengupasan tanah, yang selama periode ini tidak menunjukkan penurunan nilai, serta risiko pengakuan pendapatan yang tidak akurat mengingat tingginya volume transaksi penjualan kayu dan batu bara."
+  ],
+  "fotoAdegan": "Heavy excavators loading coal onto haul trucks at an open pit mine in Indonesia under an overcast sky.",
+  "takeaway": "Laporan ini condong positif bagi SINI, karena kas melonjak tajam dan utang bank jangka pendek senilai Rp932 miliar yang tercatat akhir 2025 kini lunas sepenuhnya, meski lonjakan aset secara keseluruhan sebagian besar datang dari konsolidasi anak usaha tambang batu bara, bukan semata dari hasil operasi yang sudah terbukti. Yang tersentuh adalah neraca perusahaan, yaitu kas sebagai dana siap pakai dan utang berbunga yang membebani laba lewat biaya bunga, dua pos yang selalu diperhatikan pelaku pasar karena menentukan seberapa longgar ruang gerak keuangan perusahaan ke depan. Di sisi lain, utang kepada pihak berelasi yang melonjak hampir sepuluh kali lipat menjadi Rp548,05 miliar perlu dicermati karena ini dana yang harus dikembalikan ke pihak yang punya hubungan istimewa dengan manajemen atau pemegang saham, dan skema pelunasannya biasanya kurang transparan dibanding utang ke bank. Yang perlu dipantau berikutnya adalah laporan keuangan tahunan auditan 2026, untuk melihat apakah pembesaran aset tambang batu bara ini benar benar diikuti pendapatan dan arus kas operasional yang bertambah, atau sekadar pencatatan akuntansi dari konsolidasi anak usaha.",
+  "sentimen": "positif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
   "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
@@ -9641,8 +9921,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-yelo-26-november-pendapatan-9m26-turun-41-1",
   "category": "Aksi Korporasi",
-  "title": "Public Expose YELO 26 November: Pendapatan 9M26 [Turun] 41,1%",
-  "deck": "Materi Public Expose Tahunan YELO menunjukkan pendapatan Passpod cs turun 41,1% jadi Rp31,70 miliar dan rugi bersih melebar jadi Rp643,2 juta pada sembilan bulan 2026.",
+  "title": "Public Expose YELO 26 November: [Pengendali] Kurangi Saham ke 36,53%",
+  "deck": "Manajemen YELO memastikan belum ada dividen karena saldo laba masih negatif Rp11,37 miliar, sementara pengendali Artalindo Semesta Nusantara mengurangi kepemilikan dari 37,40% menjadi 36,53%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T16:34:53",
@@ -9652,16 +9932,18 @@ var ARTICLES = [
   "tags": [
    "YELO",
    "Public Expose",
-   "Passpod",
-   "Kinerja Keuangan"
+   "Dividen",
+   "Pengendali"
   ],
   "body": [
-   "PT Yelooo Integra Datanet Tbk (YELO), pemilik merek Passpod, menjadwalkan paparan publik tahunan pada Kamis, 26 November 2026, pukul 14.00 WIB melalui aplikasi Zoom. Dalam materi yang disampaikan ke Bursa Efek Indonesia, manajemen mengungkapkan pendapatan neto perseroan pada sembilan bulan pertama 2026 tercatat Rp31,70 miliar, turun 41,1% dibandingkan periode yang sama tahun sebelumnya yang sebesar Rp53,87 miliar. Penjualan voucher pulsa dan produk PPOB melalui anak usaha PT Abdi Harapan Unggul menyumbang 87% dari total pendapatan tersebut.",
-   "Perseroan juga mencatat rugi bersih Rp643,2 juta pada sembilan bulan 2026, melebar dibandingkan rugi Rp209,6 juta pada periode yang sama tahun lalu. Padahal pada sembilan bulan 2023 dan 2024 perseroan masih mencetak laba, masing-masing Rp6,30 miliar dan Rp2,18 miliar. Dari sisi aset, total aset YELO per 30 September 2026 tercatat Rp275,02 miliar, dengan total liabilitas hanya Rp7,39 miliar dan total ekuitas Rp267,63 miliar. Rasio lancar tercatat 20,50 kali dan rasio utang terhadap ekuitas hanya 0,028 kali, yang berarti struktur permodalan perseroan hampir tidak mengandalkan utang.",
-   "Selain Passpod yang menyewakan modem wifi dan kuota internet untuk perjalanan dengan kontribusi Rp2,27 miliar pada periode ini, grup usaha YELO juga membawahi PT Komunikasi Profesional Indonesia yang bergerak di jaringan internet rumah dan bisnis dengan pendapatan Rp1,35 miliar. Untuk 2026, manajemen menetapkan empat strategi: memperluas bisnis konektivitas lewat Komunikasi Profesional Indonesia, menambah titik layanan, merambah konektivitas untuk dunia bisnis, dan meningkatkan penjualan produk digital lewat Abdi Harapan Unggul. Paparan akan disampaikan langsung oleh Direktur Utama Wewy Suwanto bersama Direktur Ira Budiarti, didampingi Komisaris Utama Sunil Ramesh Tolani dan Komisaris Independen Richy Syahputra Fani."
+   "PT Yelooo Integra Datanet Tbk (YELO) menyampaikan hasil pelaksanaan Public Expose Tahunan 2025 kepada Bursa Efek Indonesia, Senin, 30 November 2026, sepekan setelah acara berlangsung pada Kamis, 26 November 2026 dan dihadiri 11 peserta dari luar manajemen. Dalam sesi tanya jawab, manajemen memastikan Perseroan belum dapat membagikan dividen karena saldo laba yang belum ditentukan penggunaannya masih negatif Rp11,37 miliar per 30 September 2026, sesuai Undang-Undang Perseroan Terbatas yang mensyaratkan saldo laba positif untuk pembagian dividen. Manajemen juga tidak dapat memastikan waktu pasti Perseroan kembali mencetak laba.",
+   "Sesi tanya jawab itu juga mengungkap bahwa kepemilikan pemegang saham pengendali, PT Artalindo Semesta Nusantara, berkurang dari 715.299.998 saham (37,396%) pada akhir 2025 menjadi 698.799.998 saham (36,533%) per 30 September 2026, atau turun 16.500.000 saham. Manajemen menegaskan ini transaksi pemegang saham, bukan aksi korporasi Perseroan, sehingga jumlah saham beredar tidak berubah. Pengendalian Perseroan juga tidak berubah, Artalindo Semesta Nusantara tetap menjadi entitas induk dengan pengendali akhir Bapak Roby Tan.",
+   "Hasil paparan ini melengkapi laporan sebelumnya bahwa pendapatan neto YELO pada sembilan bulan 2026 turun 41,1% menjadi Rp31,70 miliar, dari Rp53,87 miliar pada periode yang sama tahun sebelumnya, dengan penjualan voucher pulsa dan produk PPOB lewat anak usaha PT Abdi Harapan Unggul masih menyumbang 87% pendapatan. Rugi bersih melebar menjadi Rp643,2 juta dari Rp209,6 juta pada periode yang sama tahun lalu. Manajemen menjelaskan pelebaran rugi ini bukan karena beban membengkak, sebab beban usaha justru ditekan 46%, dari Rp5,65 miliar menjadi Rp3,03 miliar. Penyebabnya adalah laba bruto yang turun dari Rp3,31 miliar menjadi Rp2,25 miliar sejalan dengan merosotnya penjualan voucher pulsa, dan hilangnya penghasilan bunga pinjaman Rp2,38 miliar yang tercatat pada sembilan bulan 2025, sehingga pos pendapatan lain-lain bersih berbalik dari positif Rp2,02 miliar menjadi negatif Rp23,8 juta.",
+   "Dari sisi permodalan, ekuitas Perseroan turun Rp0,64 miliar menjadi Rp267,63 miliar pada sembilan bulan 2026 sejalan dengan rugi bersih periode ini, namun struktur modal tetap kuat dengan rasio utang terhadap ekuitas hanya 0,028 kali dan tanpa utang bank maupun utang berbunga. Rasio lancar tercatat tinggi, 20,50 kali, tetapi manajemen menjelaskan sebagian besar aset lancar berupa persediaan voucher pulsa, bukan kas. Kas Perseroan hanya Rp1,95 miliar, namun arus kas operasi sembilan bulan 2026 tercatat positif Rp3,84 miliar, naik dari Rp0,69 miliar pada akhir 2025.",
+   "Untuk memulihkan pertumbuhan, manajemen menyebut Perseroan sedang memperluas bisnis konektivitas lewat anak usaha PT Komunikasi Profesional Indonesia, menambah titik layanan, merambah konektivitas untuk dunia bisnis, dan meningkatkan penjualan produk digital lewat Abdi Harapan Unggul, termasuk produk PPOB yang tumbuh lebih dari tiga kali lipat pada sembilan bulan 2026. Perseroan telah menempatkan uang jaminan Rp18,07 miliar kepada pemasok jaringan fiber optik dan mulai berinvestasi pada aset dalam penyelesaian sebesar Rp2,58 miliar, dengan pelaksanaan bertahap mengikuti kesiapan lapangan dan kondisi keuangan."
   ],
   "fotoAdegan": "Close-up of a hand holding a compact pocket wifi modem beside a rolling suitcase at an airport terminal, warm daylight.",
-  "takeaway": "Laporan ini condong negatif bagi fundamental YELO, karena pendapatan sembilan bulan pertama 2026 anjlok 41,1% dan rugi bersih justru melebar dari Rp209,6 juta menjadi Rp643,2 juta, padahal dua tahun sebelumnya perseroan masih mencetak laba. Pos yang tersentuh adalah laba bersih dan ekuitas, laba bersih menunjukkan apakah bisnis inti perseroan masih menghasilkan uang, sementara ekuitas atau modal sendiri ikut turun dari Rp276,0 miliar menjadi Rp267,6 miliar akibat kerugian yang terus berlanjut. Meski demikian, struktur permodalan perseroan masih sangat sehat karena utang hanya 0,028 kali dari ekuitas, sehingga risiko gagal bayar nyaris tidak ada. Yang perlu dipantau berikutnya adalah paparan publik pada Kamis, 26 November 2026, saat manajemen dijadwalkan menjelaskan langsung rencana menahan penurunan bisnis voucher pulsa yang menyumbang mayoritas pendapatan perseroan.",
+  "takeaway": "Laporan hasil public expose ini tetap condong negatif bagi fundamental YELO, karena manajemen sendiri belum bisa memastikan kapan Perseroan kembali mencetak laba dan dividen dipastikan tertutup untuk saat ini akibat saldo laba yang masih negatif Rp11,37 miliar. Pengurangan kepemilikan pengendali dari 37,40% menjadi 36,53% hanya setara 0,86 poin persentase dan tidak mengubah status pengendali, sehingga transaksi ini terlalu kecil untuk dibaca sebagai sinyal pelepasan kendali. Pos yang tersentuh adalah ekuitas dan arus kas: ekuitas, yaitu modal sendiri pemegang saham, turun jadi Rp267,63 miliar karena rugi yang berlanjut, sementara arus kas operasi yang positif Rp3,84 miliar menunjukkan bisnis inti masih menghasilkan uang tunai meski laba akuntansi negatif, dan ketiadaan beban bunga karena Perseroan tidak punya utang berbunga menjaga risiko keuangan tetap rendah. Yang perlu dipantau berikutnya adalah apakah investasi uang jaminan Rp18,07 miliar ke pemasok jaringan fiber optik dan perluasan bisnis konektivitas mampu mengimbangi penurunan bisnis voucher pulsa pada laporan kinerja berikutnya, serta apakah saldo laba Perseroan bisa berbalik positif sebelum dividen dapat dipertimbangkan kembali.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -9670,7 +9952,16 @@ var ARTICLES = [
     "tanggal": "2026-11-26",
     "acara": "Paparan publik tahunan YELO via Zoom"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T19:05:38",
+    "ringkas": "Hasil Public Expose: pengendali YELO kurangi saham ke 36,53% dan manajemen pastikan belum ada dividen karena saldo laba masih negatif Rp11,37 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_YELO_E003_3fee507b-b144-439f-88b6-8365ed0fad6b-20261130190540.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T19:05:38"
  },
  {
   "slug": "paparan-publik-jspt-laba-bersih-9m-2026-naik-73-ke-rp399-m",
@@ -23028,8 +23319,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-womf-batal-digelar-agenda-perubahan-direksi-tertunda",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WOMF Baru Dijadwalkan 22 Desember, [Pemanggilan] 30 Nov",
-  "deck": "WOMF menjadwalkan RUPSLB baru pada 22 Desember 2026, setelah rapat sebelumnya batal total. Pemanggilan resmi 30 November, recording date pemegang saham 27 November.",
+  "title": "RUPSLB WOMF 22 Desember: [Agenda] Ganti Direksi, Ubah Anggaran Dasar",
+  "deck": "Pemanggilan resmi RUPSLB WOMF terbit 30 November, mengungkap agenda yang sebelumnya dirahasiakan: pergantian direksi-komisaris dan perubahan Anggaran Dasar soal klasifikasi usaha. Rapat tetap 22 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T14:53:46",
@@ -23040,15 +23331,16 @@ var ARTICLES = [
    "WOMF",
    "RUPSLB",
    "tata kelola",
-   "direksi"
+   "pergantian direksi"
   ],
   "body": [
-   "PT Wahana Ottomitra Multiartha Tbk (WOMF) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang baru pada Selasa, 22 Desember 2026, pukul 10.00 WIB, bertempat di Function Room, Sentral Senayan III, Jakarta. Pengumuman ini disampaikan lewat surat bernomor 1236/XI/DIR-WOM/2026 tertanggal 13 November 2026, merujuk pada surat sebelumnya nomor 1208/XI/DIR-WOM/2026.",
-   "Rencana rapat baru ini muncul setelah RUPSLB yang sama sempat ditunda dari rencana awal 19 Juni 2026, lalu akhirnya dibatalkan total lewat surat bernomor 681/X/ICS/2026 yang juga diteken pada 13 November 2026. Agenda satu-satunya dalam RUPSLB yang batal tersebut adalah perubahan susunan direksi dan komisaris perseroan. Dokumen pengumuman jadwal baru ini belum menyebutkan agenda resmi rapat, sehingga belum jelas apakah rencana perubahan direksi itu akan diajukan kembali.",
-   "Perseroan menetapkan 27 November 2026 sebagai tanggal pencatatan pemegang saham (recording date) yang berhak hadir dan memberi suara dalam RUPSLB. Pemanggilan resmi rapat, yang biasanya memuat agenda lengkap, akan dilakukan paling lambat 30 November 2026 lewat situs Bursa Efek Indonesia, KSEI, dan situs resmi perusahaan. Pemegang saham yang ingin mengusulkan agenda tambahan harus menyampaikannya ke direksi paling lambat tujuh hari sebelum tanggal pemanggilan tersebut, sementara pemberian kuasa elektronik lewat eASY.KSEI dibuka sejak tanggal pemanggilan hingga 21 Desember 2026."
+   "PT Wahana Ottomitra Multiartha Tbk (WOMF) resmi menerbitkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 30 November 2026, lewat surat bernomor 1329/XI/DIR-WOM/2026. Pemanggilan ini sekaligus mengungkap agenda resmi yang sebelumnya belum diketahui publik, yaitu perubahan susunan direksi dan komisaris perseroan, serta persetujuan perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha, untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
+   "Rencana RUPSLB ini sempat tertunda dari rencana awal 19 Juni 2026, lalu dibatalkan total lewat surat bernomor 681/X/ICS/2026. Perseroan kemudian menjadwalkan ulang RUPSLB pada 22 Desember 2026 lewat surat 13 November 2026, tetapi saat itu agenda resminya belum diumumkan, sehingga belum jelas apakah rencana pergantian direksi akan diajukan kembali. Pemanggilan terbaru ini menjawab ketidakjelasan tersebut.",
+   "RUPSLB akan digelar Selasa, 22 Desember 2026, pukul 10.00 WIB, di Function Room, Sentral Senayan III, Jakarta. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham pada 27 November 2026, pukul 16.00 WIB. Perseroan tidak mengirim undangan terpisah dan menganggap pemanggilan ini sebagai undangan resmi.",
+   "Perseroan merekomendasikan pemegang saham memberi kuasa elektronik lewat sistem eASY.KSEI, yang bisa dilakukan sejak tanggal pemanggilan ini hingga selambat-lambatnya satu hari kerja sebelum rapat, pukul 12.00 WIB. Riwayat hidup calon anggota direksi belum diumumkan dalam dokumen ini, perseroan hanya menyebut dokumen tersebut tersedia di situs resmi www.wom.co.id."
   ],
   "fotoAdegan": "Empty modern corporate boardroom with rows of vacant chairs around a long table, soft morning light through glass windows",
-  "takeaway": "Laporan ini netral karena sekadar mengumumkan jadwal rapat baru tanpa angka atau keputusan bisnis apa pun, tetapi patut dicatat sebagai sinyal bahwa proses tata kelola yang mandek sejak Juni sekarang berjalan lagi. Yang tersentuh bukan pos keuangan seperti ekuitas atau laba per saham, melainkan tata kelola perusahaan, sebab RUPSLB sebelumnya dibatalkan total tanpa kejelasan soal agenda perubahan direksi, dan investor memperhatikan siapa yang memimpin perusahaan karena itu mempengaruhi arah strategi ke depan. Dokumen kali ini belum menyebutkan agenda resmi rapat, jadi belum pasti apakah rencana perubahan direksi yang sempat batal akan kembali diajukan. Yang perlu dipantau adalah pemanggilan resmi pada 30 November 2026, yang akan memuat agenda lengkap, serta pelaksanaan RUPSLB pada 22 Desember 2026 yang menentukan apakah agenda pengurus perusahaan benar terealisasi.",
+  "takeaway": "Pengumuman ini netral karena baru mengungkap agenda rapat, bukan keputusan akhir, dan tidak memuat angka keuangan apa pun. Pos yang tersentuh adalah tata kelola perusahaan, bukan laporan keuangan seperti ekuitas atau laba per saham: pergantian direksi dan komisaris penting bagi investor karena merekalah yang menentukan arah strategi perusahaan ke depan, sementara perubahan Pasal 3 Anggaran Dasar soal klasifikasi usaha sifatnya administratif untuk menyesuaikan kode baku lapangan usaha terbaru, tanpa mengubah bisnis inti WOM Finance. Perseroan belum mengungkap siapa calon direksi atau komisaris baru, hanya menyebut riwayat hidupnya tersedia di situs resmi perusahaan. Yang perlu dipantau adalah hasil pemungutan suara pada pelaksanaan RUPSLB 22 Desember 2026, serta batas pemberian kuasa elektronik lewat eASY.KSEI yang berakhir satu hari kerja sebelum rapat tersebut.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pembatalan Rapat Umum Pemegang Saham Luar Biasa",
@@ -23058,9 +23350,15 @@ var ARTICLES = [
     "ringkas": "WOMF menjadwalkan RUPSLB baru pada 22 Desember 2026, setelah RUPSLB sebelumnya dibatalkan total pada November 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/436fe866a8_e6378f4b3c.pdf",
     "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-11-30T19:10:39",
+    "ringkas": "Pemanggilan resmi RUPSLB WOMF mengungkap agenda pergantian direksi-komisaris dan perubahan Anggaran Dasar soal klasifikasi usaha, untuk rapat 22 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WOMF_E002_17b4a4da-f36f-4905-858e-1e575bc8e11f-20261130191040.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-13T18:31:46",
+  "diperbarui": "2026-11-30T19:10:39",
   "jadwal": [
    {
     "tanggal": "2026-11-27",
@@ -23068,7 +23366,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-11-30",
-    "acara": "Pemanggilan resmi RUPSLB"
+    "acara": "Pemanggilan resmi RUPSLB diterbitkan"
    },
    {
     "tanggal": "2026-12-21",
@@ -39678,8 +39976,8 @@ var ARTICLES = [
  {
   "slug": "kmds-panggil-rupslb-26-november-ubah-anggaran-dasar",
   "category": "Aksi Korporasi",
-  "title": "KMDS Panggil RUPSLB 26 November, Ubah [Anggaran Dasar]",
-  "deck": "RUPSLB KMDS pada 26 November 2026 akan membahas penambahan klasifikasi KBLI ke anggaran dasar agar sesuai bidang usaha perseroan.",
+  "title": "RUPSLB KMDS 26 November: [Perubahan Anggaran Dasar] Disetujui",
+  "deck": "RUPSLB KMDS pada 26 November 2026 menyetujui penambahan Pasal 3 Anggaran Dasar soal KBLI, dihadiri 82,31 persen pemegang saham dengan 99,98 persen suara setuju.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T09:36:50",
@@ -39690,16 +39988,33 @@ var ARTICLES = [
    "KMDS",
    "RUPSLB",
    "Anggaran Dasar",
-   "Bursa Efek Indonesia"
+   "KBLI"
   ],
   "body": [
-   "PT Kurniamitra Duta Sentosa Tbk (KMDS) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 26 November 2026, pukul 10.00 WIB di Menara Top Food, Jalan Jalur Sutera Barat No. 3, Alam Sutera, Tangerang. Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham atau pemilik saham di sub rekening efek KSEI pada penutupan perdagangan Selasa, 3 November 2026 pukul 16.00 WIB.",
-   "Agenda tunggal rapat ini adalah persetujuan penambahan Pasal 3 Anggaran Dasar Perseroan tentang Klasifikasi Baku Lapangan Usaha (KBLI), yakni kode resmi yang menandai jenis usaha apa saja yang boleh dijalankan sebuah perusahaan. Perseroan ingin menambahkan kode KBLI pada kegiatan usaha utama maupun penunjang agar selaras dengan bidang usaha yang sebenarnya sudah dijalankan KMDS, tanpa mengubah modal, jumlah saham, maupun struktur kepemilikan.",
-   "Bahan rapat sudah tersedia di kantor Perseroan sejak tanggal pemanggilan ini sampai Jumat, 18 November 2026, dan bisa diminta tertulis atau diunduh di situs KMDS maupun situs Bursa Efek Indonesia. Perseroan mendorong pemegang saham memberi kuasa secara elektronik lewat eASY.KSEI kepada biro administrasi efek PT Adimitra Jasa Korpora atau pihak lain yang terdaftar di sistem itu. Bagi yang memilih memberi kuasa secara manual, surat kuasa harus sudah diterima kembali oleh PT Adimitra Jasa Korpora paling lambat Rabu, 25 November 2026 sebelum pukul 14.00 WIB. Surat pemanggilan ditandatangani Direktur Dion Amaury, sementara laporan ke otoritas disampaikan oleh Direktur Keuangan Dewi Irianty Wijaya."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Kurniamitra Duta Sentosa Tbk (KMDS) yang digelar Kamis, 26 November 2026, menyetujui penambahan Pasal 3 Anggaran Dasar Perseroan tentang Klasifikasi Baku Lapangan Usaha (KBLI). Rapat dihadiri pemegang saham yang mewakili 658.453.318 saham atau 82,31 persen dari seluruh saham dengan hak suara sah, melampaui syarat kuorum dua pertiga suara. Dari jumlah itu, 99,98 persen atau 658.353.318 suara menyatakan setuju, sementara 100.000 suara menolak dan 200 suara abstain.",
+   "Dengan persetujuan ini, kegiatan usaha utama KMDS kini mencakup antara lain perdagangan besar minyak dan lemak nabati maupun hewani, makanan dan minuman hasil pertanian, peternakan, dan perikanan, produk bakeri, minuman nonalkohol, suku cadang elektronik, serta mesin kantor dan industri. Kegiatan usaha penunjangnya mencakup industri susu, produk bakeri, gula, kakao dan cokelat, minuman ringan, aktivitas kantor pusat, hingga reparasi peralatan rumah tangga dan kebun.",
+   "RUPSLB ini sebelumnya dipanggil lewat pengumuman awal November 2026, dengan agenda tunggal menyesuaikan anggaran dasar agar sesuai bidang usaha yang sebenarnya sudah dijalankan Perseroan, tanpa mengubah modal, jumlah saham, maupun struktur kepemilikan.",
+   "Hasil rapat dituangkan dalam Akta Notaris Nomor 22 tanggal 26 November 2026 yang dibuat notaris Moeliana Santoso, SH., M.Kn. Direksi Perseroan diberi kuasa untuk menindaklanjuti keputusan ini, termasuk melaporkannya ke instansi yang berwenang."
   ],
   "fotoAdegan": "Rows of stacked pallets and metal racking inside a large logistics warehouse, forklift parked between aisles, soft morning light",
-  "takeaway": "Perubahan ini condong netral bagi KMDS karena sifatnya administratif, sekadar merapikan izin usaha agar sesuai bidang yang sudah dijalankan, bukan transaksi yang menggerakkan uang atau mengubah kepemilikan saham. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh langsung oleh perubahan anggaran dasar ini, meski payung hukum usaha yang lebih sesuai bisa jadi dasar perusahaan menjalankan lini bisnis tambahan di kemudian hari. Yang perlu dipantau adalah hasil RUPSLB pada 26 November 2026, sekaligus tenggat pengembalian surat kuasa manual pada 25 November 2026 pukul 14.00 WIB bagi pemegang saham yang tidak hadir langsung.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini netral bagi KMDS: amandemen anggaran dasar soal KBLI murni administratif untuk menyesuaikan izin usaha dengan bisnis yang sudah berjalan, dan disetujui hampir bulat dengan 99,98 persen suara tanpa menyentuh uang atau kepemilikan saham. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang berubah dari keputusan ini, karena yang diubah hanya daftar kode izin usaha, bukan modal atau operasional keuangan Perseroan. Yang perlu dipantau selanjutnya adalah proses pemberitahuan resmi perubahan anggaran dasar ini ke instansi berwenang sesuai Akta Notaris Nomor 22 tanggal 26 November 2026, serta apakah KBLI baru ini jadi dasar KMDS membuka lini usaha tambahan di kemudian hari.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T18:13:35",
+    "ringkas": "RUPSLB KMDS 26 November menyetujui penambahan Pasal 3 Anggaran Dasar soal KBLI dengan 99,98% suara setuju.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KMDS_E013_03cddd3c-53b1-400b-a836-0173a615b121-20261130181337.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T18:13:35",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-26",
+    "acara": "RUPSLB KMDS menyetujui penambahan Pasal 3 Anggaran Dasar soal KBLI"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "idea-teken-pjbs-nawasena-ambil-alih-66-58-saham",

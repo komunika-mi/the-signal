@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dgik-gdk-tambah-464-900-saham-hak-suara-tetap-75-70",
+  "category": "Aksi Korporasi",
+  "title": "DGIK: GDK [Tambah] 464.900 Saham, Hak Suara Tetap 75,70%",
+  "deck": "GDK membeli 464.900 saham DGIK secara tidak langsung pada 27 November 2026 seharga Rp166 per saham untuk investasi, hak suaranya tetap 75,70 persen.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DGIK",
+   "Laporan Kepemilikan Saham",
+   "GDK",
+   "Nusa Konstruksi Enjiniring"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-6039-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "brrc-jawab-permintaan-bursa-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Permintaan Bursa: [Tak Ada] Informasi Material Baru",
+  "deck": "Menjawab surat Bursa 27 November soal lonjakan transaksi sahamnya, BRRC menyatakan tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRRC",
+   "Unusual Market Activity",
+   "Permintaan Penjelasan Bursa",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BRRC_E023A_dd06a7a3-935d-441d-903f-ac842968db40-20261130095153.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wgsh-jamin-kredit-tumbara-target-rp100-m-di-2027",
+  "category": "Aksi Korporasi",
+  "title": "WGSH [Jamin] Kredit Tumbara, Target Rp100 M di 2027",
+  "deck": "Tumbara, portofolio 20% milik WGSH, meraih fasilitas kredit multifinance dengan penjaminan Perseroan; Tumbara bidik pendapatan di atas Rp100 miliar tahun 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WGSH",
+   "Tumbara",
+   "penjaminan kredit",
+   "investasi holding"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WGSH_E019_74c108d4-1747-4719-9f2b-8782da61883d-20261130093620.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-inru-berlanjut-30-november-denda-rp150-juta-belum-lunas",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi INRU Berlanjut 30 November: [Denda] Rp150 Juta Belum Lunas",
+  "deck": "BEI melanjutkan suspensi saham INRU sejak sesi I, 30 November 2026, karena Toba Pulp Lestari belum menyerahkan laporan keuangan interim Juni 2026 dan/atau belum membayar denda Rp150 juta.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "suspensi saham",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INRU_B007_4fbda390-2d5e-4896-959c-24019ef50551-20261130092126.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coco-bubarkan-3-anak-usaha-dorman-lewat-likuidasi-27-november",
+  "category": "Aksi Korporasi",
+  "title": "COCO Bubarkan 3 Anak Usaha Dorman lewat [Likuidasi] 27 November",
+  "deck": "PT Wahana Interfood Nusantara (COCO) membubarkan tiga anak usaha yang sejak awal tidak beroperasi, BKI, BKK, dan WNC, efektif 27 November 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "likuidasi",
+   "anak usaha",
+   "restrukturisasi korporasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_COCO_E019_1e25134c-5596-4cba-a184-76ed1f92dfa8-20261130085927.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "assa-teken-fasilitas-syariah-rp300-miliar-modal-kerja-beli-armada",
+  "category": "Aksi Korporasi",
+  "title": "ASSA Teken Fasilitas Syariah Rp300 Miliar: [Modal Kerja] Beli Armada",
+  "deck": "ASSA menandatangani perjanjian pembiayaan syariah Rp300 miliar dengan Bank Nano Syariah untuk modal kerja dan pembelian unit kendaraan sewa.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASSA",
+   "pembiayaan syariah",
+   "modal kerja",
+   "sewa kendaraan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASSA_E019_3387779a-9e3f-40e9-8a1d-309a2c30dd0e-20261130081816.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta",
   "category": "Industri",
   "title": "Menperin Usul Mobil [Hybrid] Bebas Ganjil-Genap Jakarta",
@@ -6400,103 +6496,5 @@ var ARTICLES = [
   "kreditFoto": "Direktorat Jenderal Pajak",
   "sourceUrl": "https://pajak.go.id/id/siaran-pers/enam-pekan-tersisa-untuk-hapus-sanksi-pajak-100-persen",
   "sourceLabel": "Direktorat Jenderal Pajak"
- },
- {
-  "slug": "tmpo-pt-pikatan-baru-masuk-jadi-pemegang-saham-baru-10-19",
-  "category": "Aksi Korporasi",
-  "title": "TMPO: PT Pikatan Baru [Masuk] Jadi Pemegang Saham Baru 10,19%",
-  "deck": "PT Pikatan Baru resmi tercatat sebagai pemegang saham baru TMPO dengan 107.827.142 saham atau 10,19 persen, dalam laporan struktur pemegang saham periode berakhir 19 November 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TMPO",
-   "Tempo Inti Media",
-   "struktur pemegang saham",
-   "PT Pikatan Baru"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d2c853851f_b186fb8e3b.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "btpn-direksi-jun-saito-tambah-1-500-saham-hak-suara-tetap-0",
-  "category": "Aksi Korporasi",
-  "title": "BTPN: Direksi Jun Saito [Tambah] 1.500 Saham, Hak Suara Tetap 0%",
-  "deck": "Direksi BTPN asal Jepang, Jun Saito, menerima 1.500 saham lewat program insentif wajib bagi pengambil risiko utama, melengkapi dua laporan serupa sehari sebelumnya.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "Bank SMBC Indonesia",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-9229-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "oso-dukung-ruu-obligasi-daerah-gagasan-golkar",
-  "category": "Makroekonomi",
-  "title": "OSO Dukung RUU [Obligasi] Daerah Gagasan Golkar",
-  "deck": "Mantan Ketua DPD OSO mendukung RUU Obligasi Daerah yang disiapkan Fraksi Golkar MPR sebagai alternatif pembiayaan pembangunan daerah.",
-  "date": "20 November 2026",
-  "image": "assets/img/oso-dukung-ruu-obligasi-daerah-gagasan-golkar.jpg",
-  "imageV": "mwopgrsy",
-  "tags": [
-   "obligasi daerah",
-   "otonomi daerah",
-   "golkar",
-   "oso"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479397-oso-dukung-ruu-obligasi-daerah-yang-disiapkan-golkar-di-mpr"
- },
- {
-  "slug": "buyback-smgr-rp250-miliar-pembelian-mulai-20-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "Buyback SMGR Rp250 Miliar: [Pembelian] Mulai 20 November 2026",
-  "deck": "SMGR akan membeli kembali saham senilai maksimal Rp250 miliar mulai 20 November 2026, berlaku sampai 3 bulan, menyusul relaksasi OJK di tengah pasar yang berfluktuasi.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMGR",
-   "buyback",
-   "Semen Indonesia",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4ab07071ce_f834e71ca6.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-raih-liputan6-good-impact-award-untuk-umkm",
-  "category": "UMKM",
-  "title": "Bank BJB Raih Liputan6 Good Impact Award untuk [UMKM]",
-  "deck": "Bank BJB menerima Liputan6 Good Impact Award 2026 untuk program pemberdayaan UMKM, diterima langsung oleh Budiatmo Sudrajat di tengah hadirnya dua menteri.",
-  "date": "20 November 2026",
-  "image": "assets/img/bank-bjb-raih-liputan6-good-impact-award-untuk-umkm.jpg",
-  "imageV": "mwopgs7k",
-  "tags": [
-   "Bank BJB",
-   "UMKM",
-   "Liputan6 Good Impact Award",
-   "PESAT"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479388-bank-bjb-raih-liputan6-good-impact-award-2026-bukti-nyata-dorong-ekonomi-umkm"
- },
- {
-  "slug": "public-expose-sema-7-desember-online-bahas-kinerja-2027",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose SEMA 7 Desember: [Online] Bahas Kinerja 2027",
-  "deck": "SEMA menggelar Public Expose Insidentil secara daring pada 7 Desember 2026, membahas pengembangan usaha dan prospek kinerja 2027.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SEMA",
-   "Public Expose",
-   "Keterbukaan Informasi",
-   "Prospek 2027"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/31e020307a_0c5653aaf4.pdf",
-  "sourceLabel": "IDX"
  }
 ];

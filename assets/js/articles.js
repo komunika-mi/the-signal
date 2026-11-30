@@ -3,6 +3,175 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dgik-gdk-tambah-464-900-saham-hak-suara-tetap-75-70",
+  "category": "Aksi Korporasi",
+  "title": "DGIK: GDK [Tambah] 464.900 Saham, Hak Suara Tetap 75,70%",
+  "deck": "GDK membeli 464.900 saham DGIK secara tidak langsung pada 27 November 2026 seharga Rp166 per saham untuk investasi, hak suaranya tetap 75,70 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T10:01:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-6039-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DGIK",
+  "tags": [
+   "DGIK",
+   "Laporan Kepemilikan Saham",
+   "GDK",
+   "Nusa Konstruksi Enjiniring"
+  ],
+  "body": [
+   "Global Dinamika Kencana (GDK), pemegang saham pengendali PT Nusa Konstruksi Enjiniring Tbk (DGIK), melaporkan pembelian 464.900 saham DGIK secara tidak langsung pada 27 November 2026 dengan harga Rp166 per saham. Transaksi ini bertujuan investasi, menurut laporan kepemilikan saham yang disampaikan ke Otoritas Jasa Keuangan.",
+   "Dengan pembelian ini, jumlah saham DGIK yang dikuasai GDK naik dari 4.195.692.700 lembar menjadi 4.196.157.600 lembar, bertambah 464.900 lembar atau hanya 0,0111 persen dari kepemilikannya sebelumnya. Hak suara GDK di DGIK tidak berubah, tetap di angka 75,70 persen.",
+   "Laporan ini muncul tak lama setelah rangkaian transaksi besar GDK di DGIK pekan ini, termasuk realisasi pengalihan 400,2 juta saham treasuri ke GDK dan pengalihan 25 persen saham DGIK ke Tokyu Construction. Dibandingkan dua transaksi itu, pembelian 464.900 saham kali ini jauh lebih kecil skalanya."
+  ],
+  "fotoAdegan": "Construction workers in hard hats inspecting steel reinforcement bars at a mid-rise building site, overcast daylight",
+  "takeaway": "Laporan ini netral bagi fundamental DGIK, karena pembelian 464.900 saham senilai sekitar Rp77,2 juta hanya setara 0,0111 persen dari kepemilikan GDK yang sudah mencapai 4,19 miliar saham, terlalu kecil untuk dibaca sebagai sinyal perubahan sikap pemegang saham pengendali. Yang tersentuh di sini hanya hak suara GDK, yakni proporsi kekuatan voting dalam rapat pemegang saham, dan itu pun tidak berubah dari 75,70 persen karena saham yang dibeli berasal dari pasar, bukan penerbitan baru, sehingga tidak menambah jumlah saham beredar maupun mendilusi pemegang saham lain. Yang perlu dipantau adalah apakah pembelian kecil semacam ini merupakan bagian dari pola akumulasi berkelanjutan oleh GDK, mengingat dalam sepekan terakhir GDK juga menerima ratusan juta saham lewat pengalihan treasuri dan pelepasan 25 persen saham ke Tokyu Construction, sehingga total pergerakan kepemilikannya perlu dilihat secara kumulatif, bukan per laporan.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "brrc-jawab-permintaan-bursa-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Permintaan Bursa: [Tak Ada] Informasi Material Baru",
+  "deck": "Menjawab surat Bursa 27 November soal lonjakan transaksi sahamnya, BRRC menyatakan tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T09:51:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BRRC_E023A_dd06a7a3-935d-441d-903f-ac842968db40-20261130095153.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRRC",
+  "tags": [
+   "BRRC",
+   "Unusual Market Activity",
+   "Permintaan Penjelasan Bursa",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "PT Raja Roti Cemerlang Tbk (BRRC) memberikan jawaban resmi atas surat Bursa Efek Indonesia Nomor S-14723/BEI.PP1/11-2026 tertanggal 27 November 2026, yang meminta penjelasan terkait volatilitas transaksi saham perseroan. Dalam surat balasan bertanggal 30 November 2026, manajemen menegaskan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga saham atau keputusan investor, baik sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E tentang Kewajiban Penyampaian Informasi.",
+   "Perseroan juga menyatakan tidak memiliki rencana aksi korporasi apa pun, termasuk yang berdampak pada status pencatatan sahamnya di Bursa, setidaknya dalam tiga bulan mendatang. Soal pergerakan kepemilikan saham, BRRC menyebut tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai POJK Nomor 11/POJK.04/2017, dan secara khusus telah mengonfirmasi langsung kepada pemegang saham utama. Hasilnya, pemegang saham utama tersebut menyatakan tidak ada rencana mengubah porsi kepemilikannya di BRRC. Surat ditandatangani oleh Corporate Secretary BRRC, Nurjihan Khairunisa."
+  ],
+  "fotoAdegan": "Workers arranging fresh bread loaves on cooling racks inside a bright industrial bakery production line.",
+  "takeaway": "Laporan ini netral bagi BRRC, karena isinya menegaskan status quo: tidak ada informasi tersembunyi, tidak ada rencana aksi korporasi, dan pemegang saham utama memastikan tidak mengubah porsi sahamnya. Dokumen ini tidak menyentuh pos kinerja seperti ekuitas, arus kas, atau laba per saham, karena sifatnya administratif-konfirmatif, bukan transaksi keuangan. Nilainya justru untuk meredam spekulasi di pasar setelah Bursa mengirim surat permintaan penjelasan akibat lonjakan harga atau volume transaksi yang tidak biasa, semacam peringatan dini yang dikenal sebagai Unusual Market Activity. Yang perlu dipantau pemegang saham adalah apakah pola transaksi tidak biasa itu masih berlanjut meski sudah dibantah, karena jika terulang, Bursa bisa kembali meminta klarifikasi atau menaikkan status pengawasannya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "wgsh-jamin-kredit-tumbara-target-rp100-m-di-2027",
+  "category": "Aksi Korporasi",
+  "title": "WGSH [Jamin] Kredit Tumbara, Target Rp100 M di 2027",
+  "deck": "Tumbara, portofolio 20% milik WGSH, meraih fasilitas kredit multifinance dengan penjaminan Perseroan; Tumbara bidik pendapatan di atas Rp100 miliar tahun 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T09:36:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WGSH_E019_74c108d4-1747-4719-9f2b-8782da61883d-20261130093620.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WGSH",
+  "tags": [
+   "WGSH",
+   "Tumbara",
+   "penjaminan kredit",
+   "investasi holding"
+  ],
+  "body": [
+   "PT Wira Global Solusi Tbk (WGSH) menyampaikan keterbukaan informasi bahwa salah satu portofolio investasinya, PT Tumbuh Nusantara Utama (Tumbara), memperoleh fasilitas kredit dari sebuah perusahaan multifinance pada 25 November 2026 untuk mendukung kebutuhan modal kerja. WGSH memiliki 20 persen saham Tumbara dan dalam transaksi ini bertindak sebagai penjamin atas fasilitas kredit tersebut. Perseroan menyatakan nilai transaksi ini tidak material bagi WGSH dan bukan merupakan transaksi dengan pihak afiliasi.",
+   "Tumbara, yang baru berdiri pada 2025 dan beroperasi melalui situs tumbara.id, membukukan pendapatan sekitar Rp38 miliar pada 2026. Dengan tambahan pendanaan modal kerja ini, Tumbara memproyeksikan pendapatannya bisa melampaui Rp100 miliar pada 2027, didorong terutama oleh layanan kepada pelanggan korporasi (B2B) dan jaringan supermarket. Sebagai bagian dari kerja sama ini, sejalan dengan rencana Tumbara menjadi perusahaan rintisan akuakultur berbasis teknologi, Tumbara akan menunjuk WGSH sebagai mitra digitalisasi bisnisnya.",
+   "WGSH menyebut berpotensi memperoleh dividen dari laba Tumbara di masa depan. Selain itu, Tumbara saat ini sedang menjalani proses penggalangan dana lewat penerbitan saham baru, termasuk dengan calon investor dari Timur Tengah, yang berpotensi mendongkrak valuasi kepemilikan 20 persen WGSH di perusahaan tersebut. Sebagai mitigasi risiko atas perannya sebagai penjamin, WGSH menyatakan akan mengawasi penggunaan dana oleh Tumbara agar sesuai dengan tujuan dan peruntukannya."
+  ],
+  "fotoAdegan": "Workers checking water quality sensors at an indoor fish farming facility, pipes and tanks under bright industrial lighting",
+  "takeaway": "Secara keseluruhan laporan ini netral bagi WGSH, karena perusahaan sendiri menegaskan nilai transaksi penjaminan ini tidak material, sementara manfaat yang disebut, yakni dividen dan kenaikan nilai investasi, masih berupa potensi yang belum terealisasi. Yang perlu digarisbawahi, WGSH kini berstatus penjamin utang Tumbara ke perusahaan multifinance, artinya jika kelak Tumbara tidak sanggup membayar, Perseroan yang harus menanggung kewajiban itu, sebuah liabilitas bersyarat yang baru muncul di luar catatan utang biasa perusahaan. Di sisi lain, jika proses penggalangan dana Tumbara dengan calon investor dari Timur Tengah berhasil pada valuasi yang lebih tinggi, nilai kepemilikan 20 persen WGSH di perusahaan itu bisa naik di atas kertas, yang disebut unrealized capital gain, yaitu keuntungan yang baru tercatat tapi belum berbentuk uang tunai. Yang perlu dipantau selanjutnya adalah apakah proses penggalangan dana Tumbara itu benar-benar rampung dan apakah target pendapatan di atas Rp100 miliar pada 2027 tercapai, karena dokumen ini tidak menyebutkan tanggal pasti penyelesaiannya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "suspensi-inru-berlanjut-30-november-denda-rp150-juta-belum-lunas",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi INRU Berlanjut 30 November: [Denda] Rp150 Juta Belum Lunas",
+  "deck": "BEI melanjutkan suspensi saham INRU sejak sesi I, 30 November 2026, karena Toba Pulp Lestari belum menyerahkan laporan keuangan interim Juni 2026 dan/atau belum membayar denda Rp150 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T09:21:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INRU_B007_4fbda390-2d5e-4896-959c-24019ef50551-20261130092126.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INRU",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "suspensi saham",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia memutuskan untuk tetap melanjutkan penghentian sementara perdagangan saham PT Toba Pulp Lestari Tbk (INRU) di seluruh pasar, efektif sejak sesi I perdagangan reguler dan tunai pada 30 November 2026. Suspensi ini merupakan kelanjutan dari sanksi sebelumnya, bukan suspensi baru, karena perusahaan belum menuntaskan kewajibannya kepada bursa.",
+   "Menurut pengumuman bursa bernomor Peng-S-00041/BEI.PLP/11-2026, Toba Pulp Lestari sebelumnya sudah dikenai Peringatan Tertulis III dan denda Rp150.000.000 karena terlambat menyerahkan Laporan Keuangan Interim per 30 Juni 2026 yang telah ditelaah terbatas oleh akuntan publik. Berdasarkan ketentuan II.6.4 Peraturan Bursa Nomor I-H tentang Sanksi, suspensi diberlakukan jika mulai hari kalender ke-91 sejak lewatnya batas waktu penyampaian laporan keuangan, perusahaan masih belum menyerahkan laporan tersebut dan/atau belum membayar denda yang sudah ditetapkan.",
+   "Berdasarkan pemantauan bursa hingga 29 November 2026, Toba Pulp Lestari tercatat sebagai satu-satunya perusahaan tercatat yang masih berstatus belum menyampaikan laporan keuangan dimaksud dan/atau belum membayar denda. Pengumuman ditandatangani oleh Bima Ruditya Surya selaku Pejabat Sementara Kepala Divisi Peraturan dan Layanan Perusahaan Tercatat, bersama Pande Made Kusuma Ari A. selaku Kepala Divisi Pengaturan dan Operasional Perdagangan."
+  ],
+  "fotoAdegan": "Industrial pulp mill facility with large storage tanks and steam rising, workers in hard hats in the foreground",
+  "takeaway": "Ini kabar negatif bagi Toba Pulp Lestari, karena suspensi yang terus diperpanjang menunjukkan masalah pelaporan keuangannya belum selesai dan pemegang sahamnya tidak bisa menjual atau membeli saham INRU di bursa sampai masalah itu tuntas. Yang tersentuh di sini bukan laporan laba atau arus kas perusahaan secara langsung, melainkan likuiditas saham itu sendiri, kemampuan investor untuk keluar atau masuk dari saham ini, yang sekarang terkunci sepenuhnya. Keterlambatan menyerahkan laporan keuangan yang diaudit terbatas juga menandakan ada kendala internal, entah soal data keuangan atau soal kas untuk membayar denda Rp150 juta yang terus menumpuk kalau dibiarkan. Yang perlu dipantau selanjutnya adalah kapan Toba Pulp Lestari akhirnya menyerahkan laporan keuangan Juni 2026 dan melunasi dendanya, karena dua hal itu adalah syarat yang disebut bursa untuk mempertimbangkan pencabutan suspensi, dan dokumen ini sendiri tidak memberi tenggat baru selain menegaskan status suspensi berlanjut sejak 30 November 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Suspensi saham INRU berlanjut di seluruh pasar sejak sesi I"
+   }
+  ]
+ },
+ {
+  "slug": "coco-bubarkan-3-anak-usaha-dorman-lewat-likuidasi-27-november",
+  "category": "Aksi Korporasi",
+  "title": "COCO Bubarkan 3 Anak Usaha Dorman lewat [Likuidasi] 27 November",
+  "deck": "PT Wahana Interfood Nusantara (COCO) membubarkan tiga anak usaha yang sejak awal tidak beroperasi, BKI, BKK, dan WNC, efektif 27 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T08:59:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_COCO_E019_1e25134c-5596-4cba-a184-76ed1f92dfa8-20261130085927.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "likuidasi",
+   "anak usaha",
+   "restrukturisasi korporasi"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk. (COCO) menyampaikan kepada Otoritas Jasa Keuangan bahwa tiga perusahaan terkendalinya, yaitu PT Biji Kopi Internusa (BKI), PT Bikoin Kopi Kreasi (BKK), dan PT Winco Niagatama Corpora (WNC), telah resmi berakhir status badan hukumnya pada 27 November 2026 akibat pembubaran yang diikuti likuidasi. Ketiganya sejak awal berstatus dormant, artinya belum atau tidak pernah menjalankan operasi bisnis sama sekali.",
+   "Berakhirnya status badan hukum ketiga entitas itu dikonfirmasi melalui tiga surat terpisah dari Direktorat Jenderal Administrasi Hukum Umum Kementerian Hukum Republik Indonesia, masing-masing bernomor AHU-AH.01.11-0327130 untuk BKK, AHU-AH.01.11-0327124 untuk BKI, dan AHU-AH.01.11-0327126 untuk WNC, yang semuanya tertanggal 27 November 2026. Dengan penghapusan dari Daftar Perseroan oleh Kementerian Hukum, BKI, BKK, dan WNC tidak lagi berstatus sebagai anak perusahaan COCO.",
+   "Manajemen menyebut langkah ini sebagai upaya penyederhanaan struktur kelompok usaha dan peningkatan efisiensi Perseroan, serta menegaskan tidak ada dampak negatif material terhadap operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha COCO. Penghapusan ketiga entitas itu nantinya juga akan diumumkan resmi oleh Kementerian Hukum dalam Berita Negara Republik Indonesia."
+  ],
+  "fotoAdegan": "Workers sorting dried cocoa beans inside a rural Indonesian processing warehouse, jute sacks stacked nearby, soft morning light",
+  "takeaway": "Laporan ini netral bagi pemegang saham karena yang dibubarkan adalah tiga anak usaha yang sejak awal dorman, alias tidak pernah beroperasi, sehingga tidak ada pendapatan, aset, atau karyawan aktif yang hilang dari grup. Pos yang tersentuh hanya cakupan konsolidasi laporan keuangan, yaitu daftar anak perusahaan yang digabungkan ke laporan COCO, tapi karena nilai aset dan kewajiban BKI, BKK, dan WNC minim akibat status dorman tersebut, ekuitas dan laba per saham Perseroan praktis tidak bergeser. Langkah ini lebih tepat dibaca sebagai rapi-rapi struktur grup usaha di sektor kakao dan cokelat, bukan sinyal soal kondisi bisnis utama COCO. Yang perlu dipantau selanjutnya adalah pengumuman resmi penghapusan ketiga entitas ini di Berita Negara Republik Indonesia oleh Kementerian Hukum, meski dokumen ini belum menyebut tanggal pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "assa-teken-fasilitas-syariah-rp300-miliar-modal-kerja-beli-armada",
+  "category": "Aksi Korporasi",
+  "title": "ASSA Teken Fasilitas Syariah Rp300 Miliar: [Modal Kerja] Beli Armada",
+  "deck": "ASSA menandatangani perjanjian pembiayaan syariah Rp300 miliar dengan Bank Nano Syariah untuk modal kerja dan pembelian unit kendaraan sewa.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T08:18:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASSA_E019_3387779a-9e3f-40e9-8a1d-309a2c30dd0e-20261130081816.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASSA",
+  "tags": [
+   "ASSA",
+   "pembiayaan syariah",
+   "modal kerja",
+   "sewa kendaraan"
+  ],
+  "body": [
+   "PT Adi Sarana Armada Tbk (ASSA) menandatangani perjanjian pembiayaan dengan PT Bank Nano Syariah pada 26 November 2026 untuk fasilitas senilai total Rp300 miliar. Perseroan menyampaikan hal ini dalam keterbukaan informasi kepada Bursa Efek Indonesia dan Otoritas Jasa Keuangan pada 30 November 2026.",
+   "Fasilitas tersebut terbagi dua. Pertama, skema Ijarah Muntahiyyah Bit Tamlik, semacam sewa beli ala syariah, senilai Rp200 miliar yang bersifat non revolving dan uncommitted, artinya dananya hanya dicairkan sekali dan bank tidak wajib menyalurkan seluruh plafon. Kedua, skema Musyarakah, pembiayaan bagi hasil syariah, senilai Rp100 miliar yang bersifat revolving dan juga uncommitted, sehingga dananya bisa dipakai, dilunasi, dan dipakai lagi sepanjang bank menyetujui setiap pencairan.",
+   "ASSA menyebut dana ini akan dipakai sebagai modal kerja tambahan, terutama untuk membeli unit kendaraan yang kemudian disewakan kepada pelanggan. Perseroan berharap penambahan armada ini mendorong pendapatan dari lini bisnis penyewaan kendaraan. Surat keterbukaan ini ditandatangani oleh Corporate Secretary ASSA, Jerry Fandy Tunjungan."
+  ],
+  "fotoAdegan": "Rows of rental sedans parked in neat lines at a vehicle depot, workers checking tires under overcast morning light",
+  "takeaway": "Laporan ini condong positif bagi ASSA karena fasilitas pembiayaan baru ini memberi ruang bagi perseroan menambah unit kendaraan sewa, sumber pendapatan utamanya, tanpa perlu menerbitkan saham baru yang bisa mengurangi porsi kepemilikan pemegang saham lama. Yang tersentuh adalah sisi utang dan arus kas perseroan, tambahan fasilitas Rp300 miliar berarti beban pembiayaan bertambah (dalam skema syariah berbentuk margin sewa dan bagi hasil, bukan bunga konvensional), sementara dana yang cair nanti tercatat sebagai utang yang harus dibayar kembali, bukan pendapatan. Karena sifatnya uncommitted, bank tidak wajib mencairkan seluruh plafon Rp300 miliar ini, sehingga yang perlu dipantau selanjutnya adalah realisasi pencairan dana serta laporan keuangan periode berikutnya untuk melihat apakah penambahan armada benar-benar terwujud dan mendorong pendapatan sewa seperti yang diharapkan perseroan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta",
   "category": "Industri",
   "title": "Menperin Usul Mobil [Hybrid] Bebas Ganjil-Genap Jakarta",

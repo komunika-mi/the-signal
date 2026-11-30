@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "plan-direksi-antonyo-jual-9-09-juta-saham-via-repo-suara-ke-1-19",
+  "category": "Aksi Korporasi",
+  "title": "PLAN: Direksi Antonyo [Jual] 9,09 Juta Saham via Repo, Suara ke 1,19%",
+  "deck": "Direksi PT Planet Properindo Jaya Tbk menjual 9,09 juta saham lewat repurchase agreement pada 23-27 November, hak suara turun dari 2,21% menjadi 1,19%.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PLAN",
+   "Antonyo Hartono Tanujaya",
+   "Laporan Kepemilikan Saham",
+   "Repurchase Agreement"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-2472-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hexa-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "HEXA: Dematerialisasi Saham Warkat, [Tenggat] 6 Mei 2030",
+  "deck": "Hexindo Adiperkasa (HEXA) mengumumkan proses dematerialisasi saham fisik milik pemegang saham, dengan tenggat konversi 6 Mei 2030 sebelum berstatus aset tak diklaim.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HEXA",
+   "dematerialisasi saham",
+   "OJK",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HEXA_E019_0280248c-39ef-4451-bdd7-64de8ff9bf2e-20261130103858.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ijee-27-november-direktur-utama-baru-shannedy-ong",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB IJEE 27 November: [Direktur Utama] Baru Shannedy Ong",
+  "deck": "RUPSLB sirkuler IJEE 27 November 2026 menyetujui Shannedy Ong sebagai Direktur Utama baru, menggantikan Hendrik Tee yang mundur sejak 20 November 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IJEE",
+   "Direksi",
+   "RUPSLB",
+   "Pergantian Direktur Utama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_IJEE_E019_8b395a60-e957-46d3-bc8e-20ea797dbcf0-20261130103526.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inci-terima-ruko-rp4-73-miliar-lunasi-piutang-wtupi",
+  "category": "Aksi Korporasi",
+  "title": "INCI Terima Ruko Rp4,73 Miliar [Lunasi] Piutang WTUPI",
+  "deck": "WTUPI melunasi sebagian utang dagangnya ke INCI senilai Rp4,735 miliar lewat satu unit ruko di Jakarta Pusat, bukan uang tunai.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INCI",
+   "transaksi afiliasi",
+   "piutang usaha",
+   "WTUPI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INCI_E025A_024d6114-820c-4c50-ba52-bbc5c6fc5e23-20261130102325.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dgik-gdk-tambah-464-900-saham-hak-suara-tetap-75-70",
   "category": "Aksi Korporasi",
   "title": "DGIK: GDK [Tambah] 464.900 Saham, Hak Suara Tetap 75,70%",
@@ -6433,68 +6497,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-3995-00.pdf-0.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "ctra-morgan-stanley-jual-1-1-miliar-saham-hak-suara-12-44",
-  "category": "Aksi Korporasi",
-  "title": "CTRA: Morgan Stanley [Jual] 1,1 Miliar Saham, Hak Suara 12,44%",
-  "deck": "Morgan Stanley and Co International Plc melepas 1,1 miliar saham CTRA pada 17 November lewat perjanjian repurchase, hak suaranya turun dari 18,37% jadi 12,44%.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CTRA",
-   "Ciputra Development",
-   "Morgan Stanley",
-   "kepemilikan saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-6416-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "btpn-direksi-michellina-tambah-1-500-saham-hak-suara-0",
-  "category": "Aksi Korporasi",
-  "title": "BTPN: Direksi Michellina [Tambah] 1.500 Saham, Hak Suara 0%",
-  "deck": "Direksi BTPN Michellina L Triwardhany menerima 1.500 saham lewat program insentif Material Risk Taker seharga Rp2.447 per saham, hak suara tetap 0 persen.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "kepemilikan saham",
-   "direksi",
-   "Material Risk Taker Program"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-1004-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "djp-ingatkan-wajib-pajak-cermati-data-bukti-potong-spt",
-  "category": "Makroekonomi",
-  "title": "DJP Ingatkan Wajib Pajak [Cermati] Data Bukti Potong SPT",
-  "deck": "Kanwil DJP Kalselteng meminta wajib pajak mengecek ulang data bukti potong PPh di Coretax, setelah sejumlah WP pribadi menghapus data yang sudah terisi otomatis saat lapor SPT Tahunan 2025.",
-  "date": "20 November 2026",
-  "image": "assets/img/djp-ingatkan-wajib-pajak-cermati-data-bukti-potong-spt.jpg",
-  "imageV": "mwopgpno",
-  "tags": [],
-  "kreditFoto": "Direktorat Jenderal Pajak",
-  "sourceUrl": "https://pajak.go.id/id/siaran-pers/kanwil-djp-kalselteng-imbau-wajib-pajak-cermati-data-bukti-potong-pada-spt-tahunan",
-  "sourceLabel": "Direktorat Jenderal Pajak"
- },
- {
-  "slug": "penghapusan-sanksi-pajak-100-berakhir-31-desember-2026",
-  "category": "Makroekonomi",
-  "title": "Penghapusan Sanksi Pajak [100%] Berakhir 31 Desember 2026",
-  "deck": "Ditjen Pajak membuka keringanan sanksi administrasi hingga 100 persen bagi wajib pajak yang membereskan SPT atau tunggakan sampai akhir tahun, sebelum besarannya turun bertahap mulai 2027.",
-  "date": "20 November 2026",
-  "image": "assets/img/penghapusan-sanksi-pajak-100-berakhir-31-desember-2026.jpg",
-  "imageV": "mwopgrbw",
-  "tags": [
-   "Pajak",
-   "PSA",
-   "Coretax",
-   "Jambi"
-  ],
-  "kreditFoto": "Direktorat Jenderal Pajak",
-  "sourceUrl": "https://pajak.go.id/id/siaran-pers/enam-pekan-tersisa-untuk-hapus-sanksi-pajak-100-persen",
-  "sourceLabel": "Direktorat Jenderal Pajak"
  }
 ];

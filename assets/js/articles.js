@@ -3,6 +3,130 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "plan-direksi-antonyo-jual-9-09-juta-saham-via-repo-suara-ke-1-19",
+  "category": "Aksi Korporasi",
+  "title": "PLAN: Direksi Antonyo [Jual] 9,09 Juta Saham via Repo, Suara ke 1,19%",
+  "deck": "Direksi PT Planet Properindo Jaya Tbk menjual 9,09 juta saham lewat repurchase agreement pada 23-27 November, hak suara turun dari 2,21% menjadi 1,19%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T10:39:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-2472-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PLAN",
+  "tags": [
+   "PLAN",
+   "Antonyo Hartono Tanujaya",
+   "Laporan Kepemilikan Saham",
+   "Repurchase Agreement"
+  ],
+  "body": [
+   "Antonyo Hartono Tanujaya, anggota direksi PT Planet Properindo Jaya Tbk (PLAN), melaporkan ke Otoritas Jasa Keuangan bahwa ia melepas 9.085.200 lembar saham PLAN yang dimilikinya secara tidak langsung, melalui mekanisme repurchase agreement, dalam sembilan transaksi pada 23 hingga 27 November 2026. Dengan transaksi ini, kepemilikannya turun dari 19.789.400 lembar menjadi 10.704.200 lembar, sementara hak suaranya di perusahaan berkurang dari 2,21% menjadi 1,19%. Tujuan transaksi yang tercatat dalam laporan adalah divestasi.",
+   "Rincian sembilan transaksi tersebut: 1.070.000 saham pada 23 November seharga Rp42 per saham, 601.800 saham pada 23 November seharga Rp43, 2.090.000 saham pada 24 November seharga Rp41, 463.400 saham pada 24 November seharga Rp42, 2.220.000 saham pada 25 November seharga Rp41, 610.000 saham pada 26 November seharga Rp41, 943.900 saham pada 27 November seharga Rp42, 814.800 saham pada 27 November seharga Rp43, dan 271.300 saham pada 27 November seharga Rp44. Jika dihitung dari volume dan harga yang tercantum, total nilai seluruh transaksi ini sekitar Rp378,6 juta.",
+   "Saham yang dilepas berstatus 'penjualan tidak langsung', artinya saham tersebut sebelumnya tercatat atas nama pihak lain yang terafiliasi dengan Antonyo, bukan dipegangnya sendiri secara langsung. Jenis transaksi yang tercantum dalam laporan adalah repurchase agreement, yaitu skema jual saham dengan perjanjian pembelian kembali, yang umumnya dipakai sebagai instrumen pendanaan dengan saham sebagai jaminan, bukan transaksi jual putus biasa di pasar reguler."
+  ],
+  "fotoAdegan": "Exterior of a mid-rise residential apartment building under construction in a Jakarta suburb, workers on scaffolding at dusk.",
+  "takeaway": "Laporan ini condong negatif bagi sentimen kepemilikan insider PLAN, karena yang dilepas bukan remah kecil dari kepemilikan Antonyo, melainkan sekitar 45,9% dari saham yang ia pegang sebelumnya, sehingga hak suaranya di perusahaan turun hampir separuh dari 2,21% menjadi 1,19%. Yang tersentuh di sini bukan pos kinerja perusahaan seperti ekuitas atau laba per saham, sebab jumlah total saham beredar PLAN tidak berubah, melainkan struktur kepemilikan dan hak suara salah satu direksinya, sinyal yang biasa dicermati pelaku pasar untuk membaca keyakinan insider terhadap sahamnya sendiri. Karena transaksi ini berbentuk repurchase agreement dan bukan jual putus, yang perlu dipantau berikutnya adalah apakah Antonyo nantinya melaporkan pembelian kembali saham sesuai perjanjian repo tersebut, atau kepemilikannya justru terus menyusut di laporan-laporan berikutnya, sebab dokumen ini sendiri tidak mencantumkan batas waktu pelaksanaan repo itu.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "hexa-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "HEXA: Dematerialisasi Saham Warkat, [Tenggat] 6 Mei 2030",
+  "deck": "Hexindo Adiperkasa (HEXA) mengumumkan proses dematerialisasi saham fisik milik pemegang saham, dengan tenggat konversi 6 Mei 2030 sebelum berstatus aset tak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T10:38:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HEXA_E019_0280248c-39ef-4451-bdd7-64de8ff9bf2e-20261130103858.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HEXA",
+  "tags": [
+   "HEXA",
+   "dematerialisasi saham",
+   "OJK",
+   "pemegang saham"
+  ],
+  "body": [
+   "Hexindo Adiperkasa Tbk (HEXA) mengumumkan kepada pemegang saham yang masih memegang saham dalam bentuk fisik, yaitu Surat Kolektif Saham (SKS) atau saham warkat, untuk mengurus konversinya menjadi saham tanpa warkat (scripless). Kewajiban ini mengacu pada Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas, yang berlaku sejak 6 Mei 2025 dan memberi tenggat lima tahun bagi perusahaan terbuka dan pemegang sahamnya untuk menuntaskan konversi, yakni paling lambat 6 Mei 2030.",
+   "Proses konversi diurus melalui Biro Administrasi Efek (BAE) perseroan, PT Raya Saham Registra, di Gedung Plaza Sentral Lantai 2, Jalan Jenderal Sudirman Kavling 47-48, Jakarta, setiap hari kerja pukul 09.00 hingga 15.00 WIB. Pemegang saham yang belum memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian harus menyerahkan SKS asli, salinan KTP dengan NIK terbaru atau paspor bagi WNA, salinan NPWP, alamat email dan nomor telepon aktif, serta membayar biaya dematerialisasi. BAE akan menerbitkan Single Investor Identification (SID) dan konfirmasi keabsahan kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima, dan sahamnya akan dicatat dalam Rekening Titipan.",
+   "Perseroan menegaskan bahwa pengumuman ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya, karena sifatnya murni kepatuhan administratif terhadap kewajiban regulator. Namun bagi pemegang saham perorangan, konsekuensinya nyata: begitu tenggat 6 Mei 2030 lewat tanpa konversi, saham warkat tidak bisa lagi diperdagangkan baik di bursa maupun di luar bursa, dan akan dialihkan menjadi aset tak diklaim yang dikelola pihak yang ditunjuk OJK. Pemegang saham yang terlambat masih bisa mengajukan klaim kepemilikan, tetapi penarikan saham dari rekening aset tak diklaim itu hanya bisa diajukan dalam periode 6 Mei 2035 sampai 5 Mei 2065. Surat ini ditandatangani oleh Listiana A. Kurniawati selaku Corporate Secretary HEXA."
+  ],
+  "fotoAdegan": "Clerk at a securities registrar counter sorting stacks of aged paper certificates into archive folders, muted indoor light",
+  "takeaway": "Laporan ini netral bagi fundamental Hexindo karena perseroan sendiri menyatakan tidak ada dampak terhadap operasional, hukum, maupun kondisi keuangannya, dan memang benar karena ini murni kepatuhan administratif terhadap aturan OJK, bukan aksi korporasi yang mengubah modal atau kinerja perusahaan. Tidak ada pos keuangan seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, yang berubah hanyalah bentuk pencatatan kepemilikan saham dari fisik (warkat) menjadi elektronik, namun pelaku pasar perlu tahu karena ini menyangkut hak pemegang saham perorangan untuk bisa memperjualbelikan sahamnya di bursa. Yang perlu dipantau pemegang saham bentuk warkat adalah tenggat konversi 6 Mei 2030, karena setelah itu sahamnya terkunci dari perdagangan sampai dikonversi, dan jika tidak diurus sama sekali sahamnya baru bisa ditarik kembali lewat jalur klaim antara 6 Mei 2035 dan 5 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Tenggat akhir dematerialisasi saham warkat HEXA"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai bisa ajukan penarikan saham dari rekening aset tak diklaim"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Batas akhir pengajuan penarikan saham dari rekening aset tak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-ijee-27-november-direktur-utama-baru-shannedy-ong",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB IJEE 27 November: [Direktur Utama] Baru Shannedy Ong",
+  "deck": "RUPSLB sirkuler IJEE 27 November 2026 menyetujui Shannedy Ong sebagai Direktur Utama baru, menggantikan Hendrik Tee yang mundur sejak 20 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T10:35:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_IJEE_E019_8b395a60-e957-46d3-bc8e-20ea797dbcf0-20261130103526.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IJEE",
+  "tags": [
+   "IJEE",
+   "Direksi",
+   "RUPSLB",
+   "Pergantian Direktur Utama"
+  ],
+  "body": [
+   "PT Integrasi Jaringan Ekosistem (IJEE) resmi mengangkat Shannedy Ong sebagai Direktur Utama baru, menggantikan Hendrik Tee yang mengajukan pengunduran diri lewat surat bertanggal 20 November 2026. Pergantian ini disetujui pemegang saham melalui Keputusan Sirkuler Pengganti Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) tertanggal 27 November 2026, tanpa perlu menggelar rapat fisik.",
+   "Shannedy Ong sebelumnya menjabat sebagai salah satu Direktur di jajaran yang sama. Lima direktur lain tetap pada posisinya, yaitu Rudy Chandra, Mohammad Mustaghfirin, Yasuyuki Nagae, Hironori Enda, Yuichi Kumaki, dan Andrew. Susunan Dewan Komisaris juga tidak berubah, dengan Yune Marketatmo sebagai Komisaris Utama, Reo Kusaka sebagai Komisaris, dan Krisnaraga Syarfuan sebagai Komisaris Independen.",
+   "Perseroan menyatakan pergantian ini tidak berdampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha. Fungsi pengurusan dan pengawasan tetap dijalankan oleh direksi dan komisaris yang menjabat, sesuai anggaran dasar dan peraturan yang berlaku. Perseroan juga menyampaikan terima kasih kepada Hendrik Tee atas kontribusinya selama menjabat."
+  ],
+  "fotoAdegan": "Empty modern corporate boardroom with leather chairs and glass walls in a Jakarta office tower, soft morning light",
+  "takeaway": "Laporan ini netral bagi IJEE karena yang terjadi adalah pergantian jabatan dari dalam jajaran direksi yang sama, tanpa indikasi konflik atau perubahan kepemilikan, dan hampir seluruh susunan direksi serta komisaris lainnya tetap sama. Perubahan direktur utama tidak langsung mengubah pos keuangan seperti ekuitas atau arus kas perseroan, tapi tetap dipantau pelaku pasar karena kepemimpinan puncak menentukan bagaimana strategi dan operasional perusahaan dijalankan ke depan. Yang perlu dicermati berikutnya adalah bagaimana Shannedy Ong, yang baru naik dari posisi direktur biasa, menjalankan kelanjutan strategi perseroan, sebab dokumen ini tidak menyebut rencana RUPS fisik susulan karena keputusan sudah difinalisasi melalui mekanisme sirkuler.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "inci-terima-ruko-rp4-73-miliar-lunasi-piutang-wtupi",
+  "category": "Aksi Korporasi",
+  "title": "INCI Terima Ruko Rp4,73 Miliar [Lunasi] Piutang WTUPI",
+  "deck": "WTUPI melunasi sebagian utang dagangnya ke INCI senilai Rp4,735 miliar lewat satu unit ruko di Jakarta Pusat, bukan uang tunai.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T10:23:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INCI_E025A_024d6114-820c-4c50-ba52-bbc5c6fc5e23-20261130102325.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INCI",
+  "tags": [
+   "INCI",
+   "transaksi afiliasi",
+   "piutang usaha",
+   "WTUPI"
+  ],
+  "body": [
+   "PT Intanwijaya Internasional Tbk (INCI) menyampaikan keterbukaan informasi transaksi afiliasi pada 30 November 2026 terkait pelunasan sebagian piutang usaha PT Wijaya Triutama Plywood Industri (WTUPI). Pada 26 November 2026, WTUPI melunasi sebagian utang dagangnya senilai Rp4.735.000.000 bukan dengan uang tunai, melainkan dengan menyerahkan satu unit ruko di Komplek Ruko Bumi Harmoni Majapahit, Petojo Selatan, Gambir, Jakarta Pusat, sesuai Sertifikat HGB No. 2748. Nilai aset ini ditetapkan oleh penilai independen Riki Aryadi Nugraha dari KJPP Firman Suryantoro Sugeng Suzy Hartomo & Rekan (FAST), sesuai laporan penilaian tertanggal 16 November 2026 dengan tanggal acuan 30 Juni 2026. Penilai independen lain, Hanandewa dari kantor yang sama, menyimpulkan transaksi ini wajar.",
+   "WTUPI selama ini membeli lem urea formaldehyde dan melamin dari INCI sebagai bahan pengeleman kayu lapis, sebuah transaksi dagang rutin. Namun dokumen menyebut sejak 2022 bisnis dan arus kas WTUPI menurun, sehingga pembayaran piutangnya melambat. Saldo piutang WTUPI ke INCI hanya berkurang 2,7 persen dari akhir 2024 ke akhir 2025, mendorong INCI mengusulkan pelunasan sebagian lewat aset tetap. WTUPI menyetujui usulan itu pada 10 April 2026. Per 30 Juni 2026, total piutang WTUPI ke INCI mencapai Rp24.912.224.922. Setelah dikurangi nilai ruko Rp4.735.000.000, sisa piutang sebesar Rp20.177.224.922 tetap diakui sebagai utang WTUPI dan dituangkan dalam Surat Pengakuan Hutang baru dengan ketentuan pembayaran yang disepakati, meski jadwal rincinya tidak disebutkan dalam dokumen.",
+   "Hubungan afiliasi antara kedua perusahaan terjadi karena Tamzil Tanmizi menjabat Komisaris Utama INCI sekaligus Direktur WTUPI, sementara Tazran Tanmizi menjabat Direktur Utama INCI sekaligus Komisaris Utama WTUPI, berdasarkan susunan pengurus per 30 Juni 2026. Dokumen juga mencatat bahwa susunan pengurus WTUPI berubah lewat akta notaris baru tertanggal 16 September 2026, dengan Indrijana sebagai Direktur Utama, Djoko Wahyudi sebagai Direktur, dan Tjahja Tjugiarto yang sebelumnya Direktur Utama WTUPI kini menjadi Komisaris. Perseroan menyatakan transaksi ini tergolong Transaksi Afiliasi sesuai POJK 42/2020, bukan Transaksi Benturan Kepentingan, dan nilainya di bawah ambang Transaksi Material menurut POJK 17/2020."
+  ],
+  "fotoAdegan": "Workers stacking fresh plywood sheets inside a timber processing warehouse, forklift nearby, afternoon light through open doors.",
+  "takeaway": "Laporan ini condong negatif bagi INCI: nilai aset yang dialihkan relatif kecil dibanding ekuitas Perseroan, tapi isi dokumennya mengungkap sinyal kurang baik, yaitu piutang usaha ke pihak terafiliasi yang mandek sejak 2022 dan hanya terbayar 2,7 persen dalam setahun. Pos yang tersentuh adalah piutang usaha dan komposisi aset Perseroan, karena klaim kas yang semula bisa dicairkan kini berubah jadi ruko yang lebih sulit dijual cepat, sementara sisa piutang Rp20,18 miliar masih berupa utang WTUPI dengan skema pembayaran baru yang belum dirinci jangka waktunya. Yang perlu dipantau berikutnya adalah apakah WTUPI, yang susunan pengurusnya baru berganti lewat akta notaris 16 September 2026, mampu memenuhi Surat Pengakuan Hutang itu, serta proses balik nama Sertifikat HGB No. 2748 atas ruko yang dijadikan alat pembayaran.",
+  "sentimen": "negatif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "dgik-gdk-tambah-464-900-saham-hak-suara-tetap-75-70",
   "category": "Aksi Korporasi",
   "title": "DGIK: GDK [Tambah] 464.900 Saham, Hak Suara Tetap 75,70%",

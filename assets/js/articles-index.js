@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "obligasi-berkelanjutan-vi-inkp-tahap-iv-penawaran-rp1-5-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Berkelanjutan VI INKP Tahap IV: [Penawaran] Rp1,5 Triliun",
+  "deck": "INKP menawarkan obligasi Rp1,5 triliun, sukuk mudharabah Rp500 miliar, dan obligasi dolar AS US$25 juta tahap baru; masa penawaran 11-14 Desember 2026.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "Obligasi",
+   "Sukuk Mudharabah",
+   "Obligasi USD"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INKP_E019_d83cb235-1ac5-4f25-9329-74d8fda5aca6-20261130213834.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nest-bentuk-jv-swiftlet-life-science-setor-rp1-8-miliar-49",
+  "category": "Aksi Korporasi",
+  "title": "NEST Bentuk [JV] Swiftlet Life Science, Setor Rp1,8 Miliar (49%)",
+  "deck": "PT Esta Indonesia Tbk menyetor Rp1,837 miliar untuk 49% saham di perusahaan patungan baru, PT Swiftlet Life Science Industry, bersama mitra dari luar negeri.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NEST",
+   "joint venture",
+   "walet",
+   "ekspansi bisnis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_NEST_E019_d8bc47f5-a91f-4bf7-bd8f-0866c970d283-20261130212733.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-gmfi-8-desember-right-issue-22-miliar-saham-diajukan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GMFI 8 Desember: [Right Issue] 22 Miliar Saham Diajukan",
+  "deck": "GMFI menjadwalkan RUPSLB pada 8 Desember 2026 untuk menyetujui penerbitan maksimal 22,03 miliar saham Seri B baru dengan nilai nominal Rp19 per saham guna mendanai ekspansi usaha.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GMFI",
+   "rights issue",
+   "RUPSLB",
+   "Danantara Asset Management"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GMFI_E019_12428104-7451-484f-ba8d-b5b0f08eb080-20261130203515.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm",
   "category": "Energi",
   "title": "ESDM Kirim 108 Pengawas ke [1.400] SPBU Jaga Subsidi BBM",
@@ -53,6 +101,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",
+  "category": "Aksi Korporasi",
+  "title": "OBMD: Laba Kuartal III 2026 Anjlok 92%, [Arus Kas Operasi Negatif]",
+  "deck": "Laba bersih OBM Drilchem turun dari Rp33,12 miliar jadi Rp2,45 miliar dalam sembilan bulan, penjualan merosot 45 persen dan arus kas operasi berbalik negatif.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OBMD",
+   "laporan keuangan",
+   "laba bersih",
+   "arus kas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-cb2180a4-8287-417d-a269-2319e3e8d905-1/FinancialStatement-2026-III-OBMD.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-adro-us-350-juta-cair-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ADRO US$350 Juta, [Cair] 17 Desember",
+  "deck": "Alamtri Resources Indonesia membagikan dividen tunai interim US$350 juta dari laba sembilan bulan 2026, dibayar 17 Desember.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADRO",
+   "Alamtri Resources",
+   "dividen interim",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ADRO_E007_27bd585d-c1dd-4ba0-bdab-785424ecbe25-20261130200316.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-tcpi-500-juta-saham-rupslb-6-januari-investor-belum-ada",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] TCPI 500 Juta Saham, RUPSLB 6 Januari: Investor Belum Ada",
+  "deck": "TCPI berencana menerbitkan maksimal 500 juta saham baru (10% modal) tanpa hak memesan efek lebih dulu; RUPSLB penentu 6 Januari 2027, calon investor belum ada.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TCPI",
+   "PMTHMETD",
+   "Private Placement",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E019_582f08d4-b5a1-493d-908c-624e2d646671-20261130193608.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
@@ -1053,15 +1149,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WSKT 2 Des: [Suspensi] Tunggu Syarat Administratif BEI",
-  "deck": "Materi public expose WSKT menunjukkan rugi bersih menyempit dan pendapatan naik 53,7 persen, sementara proses pembukaan suspensi saham masuk tahap syarat administratif ke BEI.",
+  "title": "Public Expose WSKT [Diundur] ke 15 Desember dari 2 Desember",
+  "deck": "Waskita mengundurkan jadwal Public Expose Tahunan 2026 dari 2 Desember menjadi 15 Desember 2026, sementara proses pembukaan suspensi saham masih menunggu syarat administratif ke BEI.",
   "date": "27 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WSKT",
-   "Waskita Karya",
+   "Public Expose",
    "Suspensi Saham",
-   "Public Expose"
+   "Waskita Karya"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_WSKT_E003_f65016ca-0aba-480b-9939-e0193b3e3a13-20261127230122.pdf",
   "sourceLabel": "IDX"
@@ -3194,15 +3290,15 @@ var ARTICLES = [
  {
   "slug": "transaksi-afiliasi-opms-beli-ruko-komisaris-rp3-7-miliar",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi OPMS: [Beli] Ruko Komisaris Rp3,7 Miliar",
-  "deck": "OPMS membeli ruko di Surabaya milik Komisaris Utama Sumardi Wijaya senilai Rp3,7 miliar, sesuai harga wajar penilaian independen.",
+  "title": "Transaksi Afiliasi OPMS Rp3,7 Miliar: [Rampung] 27 November",
+  "deck": "OPMS merealisasikan pembelian ruko milik Komisaris Utama Sumardi Wijaya senilai Rp3,7 miliar pada 27 November 2026, sehari dari jadwal semula, sesuai harga wajar dua penilai independen.",
   "date": "25 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "OPMS",
    "transaksi afiliasi",
    "Sumardi Wijaya",
-   "ruko Surabaya"
+   "ruko"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_OPMS_E025A_fab68654-e243-4fe0-a332-0d6c27e260a1-20261125132139.pdf",
   "sourceLabel": "IDX"
@@ -6406,102 +6502,6 @@ var ARTICLES = [
    "korporasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E017B_ab8d6fa4-4f60-4d93-81e3-8c057cd06f09-20261121014811.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pengambilalihan-dmy-shm-investor-baru-incar-600-juta-saham-akuisisi",
-  "category": "Aksi Korporasi",
-  "title": "Pengambilalihan DMY-SHM: Investor Baru Incar 600 Juta Saham [Akuisisi]",
-  "deck": "PT Dummy Investor Pangan Uji menegosiasikan pengambilalihan sekitar 600 juta saham DMY-SHM, termasuk rencana membeli 48% saham dari pemegang saham utama perseroan.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "pengambilalihan",
-   "akuisisi",
-   "pengendali baru"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E010_b49db87b-b000-49cb-a8e8-e6f982f51698-20261121014102.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "private-placement-dmy-shm-14-desember-terbit-62-5-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "Private Placement DMY-SHM 14 Desember: [Terbit] 62,5 Juta Saham",
-  "deck": "DMY-SHM akan menerbitkan 62,5 juta saham baru tanpa hak memesan efek terlebih dahulu pada 14 Desember 2026, seharga Rp400 per saham.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "Private Placement",
-   "Penambahan Modal",
-   "Pasar Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E008_ec4a39e1-51f5-4d10-9e8b-4199590b0c04-20261121014010.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-dmy-shm-21-november-komisaris-baru-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB DMY-SHM 18 November: [Stock Split] dan Right Issue Disetujui",
-  "deck": "Risalah resmi RUPS mengoreksi jenis aksi korporasi yang disetujui: stock split, bukan reverse stock seperti dilaporkan sebelumnya, dengan kuorum 82 persen.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "RUPSLB",
-   "stock split",
-   "right issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E013_90a39480-8e7c-4333-9179-1c2ca0eb6162-20261121010557.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-dmy-shm-21-november-stock-split-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB DMY-SHM 21 November: [Stock Split] Disetujui",
-  "deck": "RUPSLB DMY-SHM menyetujui pemecahan nilai nominal saham (stock split) untuk tahun buku 2026, dihadiri pemegang saham yang menguasai 87,85 persen hak suara.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "RUPSLB",
-   "stock split",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E013_68ece331-f7d8-49f1-b711-1addc920d710-20261121010210.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "efektif-hmetd-dmy-shm-20-november-right-issue-mulai-bergulir",
-  "category": "Aksi Korporasi",
-  "title": "Efektif HMETD DMY-SHM 20 November: [Right Issue] Mulai Bergulir",
-  "deck": "OJK menyatakan efektif pendaftaran penambahan modal dengan HMETD DMY-SHM pada 20 November 2026, membuka jalan bagi proses rights issue selanjutnya.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "HMETD",
-   "Rights Issue",
-   "Penambahan Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E074A_f98c2686-153a-476a-b751-ef87e37aea17-20261121005421.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rups-dmy-shm-18-november-right-issue-140-25-juta-saham-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPS DMY-SHM 18 November: [Right Issue] 140,25 Juta Saham Disetujui",
-  "deck": "RUPS DMY-SHM menyetujui rights issue hingga 140,25 juta saham rasio 10:1 harga Rp400, dana Rp54,7 miliar untuk ekspansi pabrik dan modal kerja.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "HMETD",
-   "Right Issue",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_2d1acc13-f104-4183-8502-a9dca4b91aa0-20261121005207.pdf",
   "sourceLabel": "IDX"
  }
 ];

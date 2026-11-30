@@ -3,6 +3,123 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "obligasi-berkelanjutan-vi-inkp-tahap-iv-penawaran-rp1-5-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Berkelanjutan VI INKP Tahap IV: [Penawaran] Rp1,5 Triliun",
+  "deck": "INKP menawarkan obligasi Rp1,5 triliun, sukuk mudharabah Rp500 miliar, dan obligasi dolar AS US$25 juta tahap baru; masa penawaran 11-14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T21:38:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INKP_E019_d83cb235-1ac5-4f25-9329-74d8fda5aca6-20261130213834.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "Obligasi",
+   "Sukuk Mudharabah",
+   "Obligasi USD"
+  ],
+  "body": [
+   "PT Indah Kiat Pulp & Paper Tbk (INKP) menawarkan tiga instrumen utang sekaligus sebagai tahap keempat dari program penawaran umum berkelanjutan yang sudah berjalan sejak 2026: Obligasi Berkelanjutan VI Tahap IV dengan pokok maksimal Rp1,5 triliun, Sukuk Mudharabah Berkelanjutan V Tahap IV dengan dana maksimal Rp500 miliar, dan Obligasi USD Berkelanjutan III Tahap III dengan pokok maksimal US$25 juta. Masa penawaran berlangsung 11 sampai 14 Desember 2026, penjatahan pada 15 Desember, dan pencatatan di Bursa Efek Indonesia dijadwalkan 18 Desember 2026.",
+   "Obligasi rupiah dibagi dua seri yang dijamin penuh (full commitment) senilai total Rp604,86 miliar: Seri A sebesar Rp540,21 miliar berbunga tetap 10,25 persen per tahun selama tiga tahun, dan Seri B sebesar Rp64,65 miliar berbunga 10,75 persen per tahun selama lima tahun, keduanya dibayar sekali penuh saat jatuh tempo. Sisa pokok sebesar Rp895,15 miliar hanya dijamin secara best effort, artinya penjamin emisi tidak wajib membeli porsi yang tidak terjual ke investor. Skema serupa berlaku untuk sukuk mudharabah, dengan porsi full commitment Rp151,53 miliar dan indikasi bagi hasil setara 10,25 persen (Seri A) dan 10,75 persen (Seri B) per tahun, serta obligasi dolar AS dengan porsi full commitment US$4,45 juta berbunga 7,00 persen (Seri A) dan 7,50 persen (Seri B) per tahun.",
+   "Pefindo memberi peringkat idA+ untuk obligasi dan obligasi dolar AS serta idA+(sy) untuk sukuk mudharabah, sementara PT Kredit Rating Indonesia memberi peringkat irAA dan irAA(sy). Pembayaran bunga dan bagi hasil pertama untuk seluruh seri dijadwalkan 17 Maret 2027, dengan jatuh tempo Seri A pada 17 Desember 2029 dan Seri B pada 17 Desember 2031. PT Bank KB Indonesia Tbk bertindak sebagai wali amanat, dengan delapan perusahaan sekuritas, termasuk PT Mandiri Sekuritas, PT BCA Sekuritas, dan PT BNI Sekuritas, bertindak sebagai penjamin pelaksana emisi."
+  ],
+  "fotoAdegan": "Workers inspecting large rolls of industrial paper on a factory floor at a pulp and paper mill, morning shift",
+  "takeaway": "Laporan ini netral bagi INKP karena hanya menjalankan tahap keempat dari program obligasi berkelanjutan yang sudah disetujui regulator jauh sebelumnya, bukan keputusan pendanaan baru yang mengubah arah bisnis. Pos yang tersentuh adalah beban bunga di laporan laba rugi dan jumlah utang di struktur modal, karena jika seluruh porsi terjual, INKP menanggung bunga tetap 10,25 sampai 10,75 persen per tahun untuk obligasi rupiah dan sukuk, plus 7,00 sampai 7,50 persen untuk obligasi dolar AS, selama tiga sampai lima tahun ke depan. Yang perlu dipantau adalah hasil masa penawaran 11-14 Desember 2026, terutama apakah porsi best effort senilai Rp895,15 miliar untuk obligasi dan Rp348,47 miliar untuk sukuk benar-benar terjual, sebab jika tidak, dana yang terkumpul bisa jauh di bawah target awal Rp1,5 triliun dan Rp500 miliar saat pencatatan di Bursa Efek Indonesia pada 18 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-03-13",
+    "acara": "Tanggal efektif program penawaran umum berkelanjutan"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Akhir masa penawaran umum"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Distribusi elektronik obligasi dan sukuk, pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-17",
+    "acara": "Pembayaran bunga dan bagi hasil pertama"
+   },
+   {
+    "tanggal": "2029-12-17",
+    "acara": "Jatuh tempo Seri A seluruh instrumen"
+   }
+  ]
+ },
+ {
+  "slug": "nest-bentuk-jv-swiftlet-life-science-setor-rp1-8-miliar-49",
+  "category": "Aksi Korporasi",
+  "title": "NEST Bentuk [JV] Swiftlet Life Science, Setor Rp1,8 Miliar (49%)",
+  "deck": "PT Esta Indonesia Tbk menyetor Rp1,837 miliar untuk 49% saham di perusahaan patungan baru, PT Swiftlet Life Science Industry, bersama mitra dari luar negeri.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T21:27:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_NEST_E019_d8bc47f5-a91f-4bf7-bd8f-0866c970d283-20261130212733.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NEST",
+  "tags": [
+   "NEST",
+   "joint venture",
+   "walet",
+   "ekspansi bisnis"
+  ],
+  "body": [
+   "PT Esta Indonesia Tbk (NEST) melaporkan pembentukan perusahaan patungan baru bernama PT Swiftlet Life Science Industry yang berkedudukan di Semarang, sesuai kejadian pada 26 November 2026. NEST menyetor modal Rp1.837.000.000 yang setara dengan 49 persen saham, sementara mitranya, Yan Palace Bio Health (International) Co., Limited, menyetor Rp1.913.000.000 atau 51 persen. Kedua pihak dinyatakan tidak memiliki hubungan afiliasi, dan dana yang disetor NEST berasal dari kas perseroan sendiri, bukan dari pinjaman atau penerbitan saham baru.",
+   "Menurut dokumen, tujuan pembentukan usaha patungan ini adalah untuk bekerja sama di bidang budidaya, perdagangan, dan penelitian burung walet, sejalan dengan bidang usaha inti NEST yaitu pembibitan dan perdagangan sarang burung walet. Perseroan menyebut langkah ini sebagai bentuk dukungan terhadap kegiatan bisnisnya. Laporan ditandatangani oleh Hoo, Anton Siswanto selaku Direktur Utama, dan disampaikan ke Otoritas Jasa Keuangan pada 30 November 2026. Dokumen tidak menyebut keterangan tambahan lain terkait rencana lanjutan dari usaha patungan ini."
+  ],
+  "fotoAdegan": "Workers inspecting rows of swiftlet nesting boxes inside a dim tropical breeding facility, close-up of nest trays",
+  "takeaway": "Laporan ini condong positif bagi NEST karena membuka lini bisnis baru yang masih sejalan dengan usaha intinya, yaitu budidaya dan perdagangan sarang burung walet, lewat kerja sama dengan mitra asing tanpa menambah utang. Pos yang tersentuh adalah kas perseroan, yang berkurang sekitar Rp1,8 miliar untuk disetor sebagai modal, dan nantinya akan tercatat sebagai investasi pada entitas asosiasi di laporan keuangan karena kepemilikan NEST hanya 49 persen, bukan pengendali. Jumlah saham beredar dan laba per saham NEST tidak terpengaruh karena transaksi ini dibiayai kas internal, bukan penerbitan saham baru. Yang perlu dipantau selanjutnya adalah apakah PT Swiftlet Life Science Industry benar-benar mulai beroperasi seperti yang dijanjikan, serta kapan kontribusinya mulai terlihat di laporan keuangan NEST berikutnya, karena dokumen ini sendiri tidak menyebut tenggat atau agenda lanjutan lain.",
+  "sentimen": "positif",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan"
+ },
+ {
+  "slug": "rupslb-gmfi-8-desember-right-issue-22-miliar-saham-diajukan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GMFI 8 Desember: [Right Issue] 22 Miliar Saham Diajukan",
+  "deck": "GMFI menjadwalkan RUPSLB pada 8 Desember 2026 untuk menyetujui penerbitan maksimal 22,03 miliar saham Seri B baru dengan nilai nominal Rp19 per saham guna mendanai ekspansi usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T20:35:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GMFI_E019_12428104-7451-484f-ba8d-b5b0f08eb080-20261130203515.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GMFI",
+  "tags": [
+   "GMFI",
+   "rights issue",
+   "RUPSLB",
+   "Danantara Asset Management"
+  ],
+  "body": [
+   "GMFI, emiten jasa perawatan pesawat PT Garuda Maintenance Facility Aero Asia Tbk, akan menggelar Rapat Umum Pemegang Saham Luar Biasa pada Selasa, 8 Desember 2026, untuk meminta persetujuan pemegang saham atas rencana penambahan modal dengan memberikan hak memesan efek terlebih dahulu ketiga, atau PMHMETD III. Dalam dokumen perubahan keterbukaan informasi yang terbit 30 November 2026, Perseroan menyebutkan akan menerbitkan saham baru Seri B sebanyak-banyaknya 22.029.751.488 lembar dengan nilai nominal Rp19 per saham. Dokumen ini merupakan perubahan atas keterbukaan informasi yang pertama kali terbit 13 Oktober 2026 dan sudah diperbarui dua kali sebelumnya, pada 13 dan 16 November 2026. Perseroan menyebut rencana penambahan modal ini untuk mendukung pengembangan atau ekspansi usaha, tanpa merinci proyek spesifiknya pada bagian yang dikutip.",
+   "Di luar rencana rights issue, dokumen ini juga mengungkap perpindahan kepemilikan mayoritas saham Seri B Perseroan. Pada 2 November 2026, sebanyak 82.100.173.900 saham Seri B, setara 65,77 persen dari modal Seri B yang sudah disetor, yang sebelumnya tercatat atas nama PT Angkasa Pura Indonesia (Persero), dialihkan kepada PT Aviasi Pariwisata Indonesia (Persero) atau InJourney, lalu diteruskan lagi kepada PT Danantara Asset Management pada hari yang sama melalui dua akta pemindahan hak terpisah. Meski nama pemegang sahamnya berganti di buku saham, kendali Perseroan tidak berpindah. Danantara Asset Management telah mengirim surat kepada PT Garuda Indonesia (Persero) Tbk yang menegaskan Garuda tetap memegang kewenangan penuh untuk menghadiri dan mengarahkan hak suara dalam RUPS, mengusulkan calon direksi dan komisaris, mengusulkan agenda rapat, serta menyetujui rencana kerja dan anggaran Perseroan. Karena itu, sesuai Peraturan OJK No. 9/2018, peralihan ini tidak dikategorikan sebagai pengambilalihan sehingga Danantara Asset Management tidak diwajibkan melakukan penawaran tender wajib.",
+   "Berdasarkan laporan keuangan konsolidasian interim per 30 Juni 2026 dan daftar pemegang saham terbaru, total modal ditempatkan dan disetor penuh Perseroan saat ini 124.835.258.434 saham, terdiri dari 28.233.511.500 saham Seri A dan 96.601.746.934 saham Seri B. Di luar itu, masih ada 190.464.207.066 saham Seri B dalam portepel, yaitu saham yang sudah diizinkan dalam modal dasar tetapi belum diterbitkan, setara 60,41 persen dari modal dasar Perseroan. Rencana rights issue sebanyak 22,03 miliar saham baru itu akan diambil dari jatah portepel tersebut."
+  ],
+  "fotoAdegan": "Aircraft maintenance technicians working beneath a wide-body jet inside a large hangar, tools and lighting rigs overhead",
+  "takeaway": "Laporan ini kami nilai netral bagi fundamental GMFI, karena rencana penerbitan saham baru belum disetujui pemegang saham dan dokumen ini belum menyebutkan harga pelaksanaan atau rincian penggunaan dananya, sementara perpindahan saham mayoritas dari Angkasa Pura Indonesia ke Danantara Asset Management murni restrukturisasi internal pemerintah tanpa mengubah pengendali Perseroan. Yang perlu dicermati pemegang saham adalah jumlah saham beredar: jika 22,03 miliar saham baru benar diterbitkan, itu menambah sekitar 17,6 persen dari saham yang sudah ada, sehingga laba per saham bisa terdilusi bagi pemegang saham lama yang tidak ikut menebus haknya, meski di sisi lain dana yang masuk dari pelaksanaan hak tersebut akan menambah ekuitas Perseroan untuk mendanai ekspansi usaha. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 8 Desember 2026, karena di situlah pemegang saham menentukan apakah rencana penambahan modal ini benar-benar berjalan, termasuk harga pelaksanaan dan jadwal penebusan hak yang biasanya baru diumumkan setelah rapat menyetujui.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "RUPSLB menyetujui rencana rights issue PMHMETD III"
+   }
+  ]
+ },
+ {
   "slug": "esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm",
   "category": "Energi",
   "title": "ESDM Kirim 108 Pengawas ke [1.400] SPBU Jaga Subsidi BBM",
@@ -83,6 +200,121 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret bukan nota kesepahamannya, melainkan insentif likuiditas yang menyertainya: mulai 1 Desember 2026, bank bisa memakai sampai 3 persen dari total simpanan nasabahnya sebagai dasar untuk mendapat keringanan dari BI, asalkan dananya disalurkan jadi kredit ke UMKM dan sektor penyerap tenaga kerja. Yang kena dampak langsung adalah perbankan yang aktif menyalurkan kredit UMKM, karena insentif ini mengurangi beban mereka menahan likuiditas, sementara UMKM, terutama yang berorientasi ekspor, berpeluang mendapat akses pembiayaan lebih mudah. Pola ini sejalan dengan arah BI setahun terakhir, yaitu memakai kebijakan likuiditas perbankan untuk mendorong kredit ke sektor riil, bukan hanya mengandalkan suku bunga acuan, dan nota kesepahaman lima tahun dengan Kemendag menunjukkan pendekatan ini akan dipertahankan dalam jangka panjang. Yang akan memastikan apakah insentif ini benar menambah penyaluran kredit baru atau sekadar realokasi dari kredit yang sudah ada adalah data pertumbuhan kredit UMKM yang akan dirilis BI untuk periode Desember 2026 dan Januari 2027.",
   "fotoGagal": 2
+ },
+ {
+  "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",
+  "category": "Aksi Korporasi",
+  "title": "OBMD: Laba Kuartal III 2026 Anjlok 92%, [Arus Kas Operasi Negatif]",
+  "deck": "Laba bersih OBM Drilchem turun dari Rp33,12 miliar jadi Rp2,45 miliar dalam sembilan bulan, penjualan merosot 45 persen dan arus kas operasi berbalik negatif.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T20:10:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-cb2180a4-8287-417d-a269-2319e3e8d905-1/FinancialStatement-2026-III-OBMD.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OBMD",
+  "tags": [
+   "OBMD",
+   "laporan keuangan",
+   "laba bersih",
+   "arus kas"
+  ],
+  "body": [
+   "PT OBM Drilchem Tbk (OBMD) melaporkan laba bersih sebesar Rp2,45 miliar untuk periode sembilan bulan yang berakhir 30 September 2026, turun 92,6 persen dari Rp33,12 miliar pada periode yang sama tahun 2025. Laporan keuangan interim ini telah ditelaah secara terbatas oleh Kantor Akuntan Publik Moch. Zainuddin, Sukmadi & Rekan dengan opini wajar tanpa modifikasian, dan ditandatangani oleh Direktur Utama Ryanto Husodo serta Direktur Keuangan Irvan Juliansah pada 30 November 2026.",
+   "Penurunan laba dipicu oleh penjualan bersih yang turun dari Rp136,88 miliar menjadi Rp75,60 miliar, anjlok 44,8 persen. Akibatnya, laba usaha yang semula untung Rp38,86 miliar pada sembilan bulan pertama 2025 berbalik menjadi rugi usaha Rp7,12 miliar pada periode yang sama tahun ini. Perusahaan masih bisa mencatat laba sebelum pajak Rp3,95 miliar, tertolong pendapatan lain-lain bersih Rp10,62 miliar yang menutup sebagian rugi usaha tersebut. Laba per saham turun dari Rp41,09 menjadi Rp3,04, dengan jumlah saham beredar tetap 805.992.931 lembar.",
+   "Arus kas dari aktivitas operasi berbalik menjadi negatif Rp38,69 miliar pada sembilan bulan 2026, dari posisi positif Rp31,2 miliar pada periode yang sama tahun lalu. Kas dan setara kas perusahaan ikut menyusut dari Rp121,04 miliar pada akhir Desember 2025 menjadi Rp85,38 miliar pada 30 September 2026. Di sisi lain, total liabilitas turun dari Rp20,19 miliar menjadi Rp11,19 miliar, sementara total ekuitas justru naik sedikit dari Rp208,54 miliar menjadi Rp210,99 miliar karena saldo laba ditahan yang terus terkumpul tanpa pembagian dividen pada periode ini."
+  ],
+  "fotoAdegan": "Workers in protective gear inspecting stacked industrial chemical drums inside a warehouse, forklift nearby, overcast daylight through skylights",
+  "takeaway": "Laporan ini negatif bagi OBMD, karena penurunan laba bersih 92,6 persen dibarengi laba usaha yang berbalik menjadi rugi dan arus kas operasi yang berbalik negatif, bukan sekadar perlambatan musiman biasa. Pos yang tersentuh ada dua yang penting dicermati pelaku pasar: arus kas operasi, yaitu uang tunai yang benar-benar masuk dari kegiatan usaha sehari-hari, bukan laba di atas kertas, dan laba per saham, yaitu bagian laba yang menjadi hak setiap lembar saham, yang di sini turun dari Rp41,09 menjadi Rp3,04. Arus kas operasi yang negatif berarti perusahaan membiayai kegiatan operasionalnya dari kas yang sudah tersedia, bukan dari uang yang dihasilkan sendiri, dan ini tercermin dari kas perusahaan yang menyusut dari Rp121,04 miliar menjadi Rp85,38 miliar hanya dalam sembilan bulan. Yang perlu dipantau berikutnya adalah apakah tren penurunan penjualan dan arus kas negatif ini berlanjut atau justru terkoreksi pada laporan keuangan tahunan 2026, mengingat bisnis bahan kimia khusus pengeboran semacam ini sangat bergantung pada siklus kontrak proyek yang bisa berubah tajam antar periode.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+ },
+ {
+  "slug": "dividen-interim-adro-us-350-juta-cair-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ADRO US$350 Juta, [Cair] 17 Desember",
+  "deck": "Alamtri Resources Indonesia membagikan dividen tunai interim US$350 juta dari laba sembilan bulan 2026, dibayar 17 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T20:03:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ADRO_E007_27bd585d-c1dd-4ba0-bdab-785424ecbe25-20261130200316.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADRO",
+  "tags": [
+   "ADRO",
+   "Alamtri Resources",
+   "dividen interim",
+   "dividen tunai"
+  ],
+  "body": [
+   "Alamtri Resources Indonesia Tbk (ADRO) menyetujui pembagian dividen tunai interim untuk tahun buku 2026 senilai US$350 juta. Keputusan ini diambil oleh Direksi dan disahkan Dewan Komisaris pada 30 November 2026, menggunakan laporan keuangan kuartal III yang berakhir 30 September 2026 sebagai dasar perhitungan. Perseroan belum menetapkan nilai dividen per saham karena jumlah saham pembagi belum final, sehingga nilai per lembar baru akan muncul mendekati tanggal pembayaran.",
+   "Jadwalnya dimulai dengan cum dividen di pasar reguler dan negosiasi pada 8 Desember 2026, lalu ex dividen sehari setelahnya. Untuk pasar tunai, cum dividen jatuh pada 10 Desember dan ex dividen pada 11 Desember 2026. Tanggal pencatatan pemegang saham yang berhak atas dividen (record date) ditetapkan 10 Desember 2026 pukul 16.00 WIB, dan dividen akan dibayarkan tunai dalam rupiah pada 17 Desember 2026 menggunakan kurs tengah Bank Indonesia pada tanggal record date, yang akan diumumkan perseroan pada hari yang sama.",
+   "Dasar keuangan pembagian dividen ini adalah laba bersih yang diatribusikan ke pemegang saham induk sebesar US$516,56 juta untuk periode sembilan bulan hingga September 2026, saldo laba ditahan yang tidak dibatasi penggunaannya US$3,54 miliar, dan total ekuitas perseroan US$5,61 miliar. Bagi pemegang saham asing, perseroan mengenakan pemotongan pajak penghasilan 20 persen dari dividen bruto kecuali mereka berasal dari negara yang punya perjanjian penghindaran pajak berganda dengan Indonesia dan menyerahkan dokumen pendukung (Formulir DGT atau Surat Keterangan Residensi, serta SKDWPLN) ke KSEI paling lambat 10 Desember 2026 pukul 16.00 WIB."
+  ],
+  "fotoAdegan": "Coal mining trucks hauling ore across an open-pit mine under a hazy tropical sky, workers in safety vests nearby",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham: ADRO membagikan US$350 juta dari laba sembilan bulan US$516,56 juta, porsi yang cukup besar, sementara saldo laba ditahan yang belum dibagikan masih tersisa US$3,54 miliar dan total ekuitas US$5,61 miliar, jadi pembagian ini tidak menggerus modal perusahaan secara berarti. Pos yang tersentuh adalah kas dan ekuitas: dividen keluar dari kas perusahaan dan mengurangi saldo laba ditahan, yakni akumulasi laba tahun-tahun sebelumnya yang belum dibagikan ke pemegang saham, sehingga pelaku pasar memantaunya untuk menilai apakah perusahaan masih punya ruang membagikan dividen tambahan di akhir tahun buku. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 10 Desember 2026 pukul 16.00 WIB yang menentukan siapa berhak menerima dividen, pengumuman kurs konversi rupiah pada tanggal yang sama, dan tanggal pembayaran pada 17 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Record date pemegang saham dan cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pengumuman kurs konversi dividen ke rupiah"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Pembayaran dividen tunai interim"
+   }
+  ]
+ },
+ {
+  "slug": "pmthmetd-tcpi-500-juta-saham-rupslb-6-januari-investor-belum-ada",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] TCPI 500 Juta Saham, RUPSLB 6 Januari: Investor Belum Ada",
+  "deck": "TCPI berencana menerbitkan maksimal 500 juta saham baru (10% modal) tanpa hak memesan efek lebih dulu; RUPSLB penentu 6 Januari 2027, calon investor belum ada.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T19:36:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E019_582f08d4-b5a1-493d-908c-624e2d646671-20261130193608.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TCPI",
+  "tags": [
+   "TCPI",
+   "PMTHMETD",
+   "Private Placement",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Transcoal Pacific Tbk (TCPI) berencana menambah modal dengan menerbitkan saham baru tanpa memberikan hak memesan efek terlebih dahulu (PMTHMETD) kepada pemegang saham lama. Berdasarkan keterbukaan informasi yang diterbitkan perseroan pada 30 November 2026, jumlah saham baru yang akan diterbitkan maksimal 500 juta lembar, atau 10 persen dari total 5 miliar saham yang sudah beredar saat ini. Rencana ini mengacu pada Peraturan OJK Nomor 14/POJK.04/2019 dan membutuhkan persetujuan pemegang saham independen melalui rapat umum pemegang saham luar biasa (RUPSLB) yang dijadwalkan pada Rabu, 6 Januari 2027.",
+   "Perseroan menyebut tujuan penambahan modal ini antara lain memperkuat struktur permodalan, mendapatkan dana segar untuk pengembangan usaha, menambah likuiditas perdagangan saham karena jumlah saham beredar bertambah, serta mendiversifikasi sumber pendanaan selain dari pinjaman bank. Hingga keterbukaan informasi ini diterbitkan, TCPI mengaku belum memiliki calon investor yang pasti untuk membeli saham baru tersebut, termasuk belum jelas apakah calon investor itu memiliki hubungan afiliasi dengan perseroan. Perseroan berjanji akan mengumumkan identitas calon investor begitu sudah ditentukan, dan akan menawarkan saham baru itu dengan harga serta syarat yang sesuai aturan pasar modal yang berlaku.",
+   "Dokumen ini juga mengungkapkan bahwa pemegang saham sebelumnya sudah pernah menyetujui penambahan modal serupa pada RUPS 6 Januari 2025, namun rencana itu tidak pernah terlaksana karena perseroan tidak menemukan investor yang bersedia masuk. Perseroan menyatakan hingga saat ini belum menerima keberatan dari pihak mana pun terkait rencana penambahan modal yang baru ini, dan tidak sedang menghadapi perkara hukum atau somasi yang bisa mengganggu kelangsungan usahanya."
+  ],
+  "fotoAdegan": "A general cargo ship docked at a busy Indonesian seaport, cranes loading containers, overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham minoritas TCPI, sebab ini permintaan kedua untuk menerbitkan saham baru tanpa memberi hak membeli lebih dulu kepada pemegang saham lama, setelah skema serupa yang disetujui RUPS 6 Januari 2025 tidak pernah terlaksana karena tidak ada investor yang mau masuk. Yang tersentuh adalah jumlah saham beredar dan laba per saham: kalau sampai 500 juta saham baru benar diterbitkan, porsi kepemilikan pemegang saham lama otomatis mengecil hingga 10 persen dan laba yang dibagi rata ke tiap saham ikut mengecil, kecuali laba perusahaan juga naik sebanding. Di sisi lain, kalau rencana ini akhirnya terealisasi, perseroan mendapat dana segar untuk memperkuat modal, sesuatu yang penting bagi perusahaan pelayaran yang butuh biaya besar untuk kapal dan operasional. Yang perlu dipantau adalah RUPSLB 6 Januari 2027, yang menentukan apakah pemegang saham independen menyetujui rencana ini, dan pengumuman identitas calon investor yang menurut dokumen ini belum ditentukan sama sekali.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-06",
+    "acara": "RUPSLB persetujuan pemegang saham independen untuk PMTHMETD"
+   }
+  ]
  },
  {
   "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
@@ -2016,8 +2248,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WSKT 2 Des: [Suspensi] Tunggu Syarat Administratif BEI",
-  "deck": "Materi public expose WSKT menunjukkan rugi bersih menyempit dan pendapatan naik 53,7 persen, sementara proses pembukaan suspensi saham masuk tahap syarat administratif ke BEI.",
+  "title": "Public Expose WSKT [Diundur] ke 15 Desember dari 2 Desember",
+  "deck": "Waskita mengundurkan jadwal Public Expose Tahunan 2026 dari 2 Desember menjadi 15 Desember 2026, sementara proses pembukaan suspensi saham masih menunggu syarat administratif ke BEI.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T23:01:20",
@@ -2026,27 +2258,36 @@ var ARTICLES = [
   "emiten": "WSKT",
   "tags": [
    "WSKT",
-   "Waskita Karya",
+   "Public Expose",
    "Suspensi Saham",
-   "Public Expose"
+   "Waskita Karya"
   ],
   "body": [
-   "PT Waskita Karya (Persero) Tbk (WSKT) akan menggelar Public Expose Tahunan 2026 pada Rabu, 2 Desember 2026, pukul 10.00 WIB, secara daring melalui Zoom Webinar. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan sembilan bulan pertama 2026 (9M26) sekaligus perkembangan terbaru proses pembukaan kembali suspensi perdagangan sahamnya.",
-   "Pendapatan usaha WSKT pada 9M26 tercatat Rp8,1 triliun, naik 53,7 persen atau setara tambahan Rp2,84 triliun dibanding periode yang sama tahun lalu, terutama dari kontrak baru yang diperoleh akhir 2025, dengan kontribusi terbesar dari proyek Kementerian Pekerjaan Umum, PT Waskita Sriwijaya Tol, dan PT Trans Jabar Tol. Di sisi lain, laba kotor turun 2,1 persen atau setara Rp20,53 miliar menjadi Rp1,0 triliun, karena kenaikan harga material mengerek beban pokok pendapatan. Rugi bersih menyempit 9,1 persen atau setara Rp325,68 miliar menjadi Rp3,3 triliun, dari Rp3,6 triliun pada periode yang sama tahun lalu, didorong kenaikan pendapatan dan penurunan beban keuangan 1,6 persen menjadi Rp2,8 triliun. Sementara itu, total ekuitas perusahaan terus menyusut dari Rp7,9 triliun di akhir 2024, menjadi Rp3,7 triliun di akhir 2025, dan tersisa Rp1,0 triliun per akhir September 2026, sedangkan total liabilitas mencapai Rp72,0 triliun berbanding total aset Rp73,1 triliun.",
-   "Waskita juga melaporkan progres penyehatan keuangan lewat restrukturisasi utang. Pokok utang Master Restructuring Agreement (MRA) perbankan turun dari Rp26,3 triliun pada Oktober 2024 menjadi Rp23,8 triliun pada Oktober 2026, dengan penurunan pokok Rp2,5 triliun dan pembayaran bunga Rp2,8 triliun, termasuk pelunasan dini sekitar Rp1,5 triliun dari hasil divestasi Tol Cimanggis-Cibitung. Utang Kredit Modal Kerja Perbankan (KMKP) turun dari Rp5,2 triliun menjadi Rp5,0 triliun pada periode yang sama, dengan tenor diperpanjang dua tahun hingga Oktober 2026. Perseroan juga telah merestrukturisasi obligasi non-penjaminan senilai Rp4,7 triliun dalam 4 seri dengan bunga 5 persen per tahun jatuh tempo 2034, serta obligasi dan sukuk penjaminan senilai Rp4,3 triliun dalam 5 seri dengan bunga 6-7 persen per tahun.",
-   "Terkait suspensi saham yang berlaku sejak 8 Mei 2023, Waskita menyatakan telah menyelesaikan seluruh rangkaian restrukturisasi dan klaim penjaminan pemerintah, dengan persetujuan restrukturisasi diperoleh pada 3 September 2026. Saat ini perseroan sedang memenuhi persyaratan administratif kepada Bursa Efek Indonesia sebagai tahap sebelum pembukaan kembali perdagangan sahamnya. Berdasarkan data per 31 Oktober 2026, jumlah saham beredar WSKT mencapai 28.806.807.016 lembar, dengan saham free float sebesar 7.101.173.654 lembar atau 24,65 persen dari saham beredar, dan kapitalisasi pasar Rp5,82 triliun berdasarkan harga saham terakhir Rp202 per lembar. Komposisi pemegang saham saat ini adalah PT Danantara Asset Management 74,60 persen, Badan Pengaturan BUMN 0,75 persen, dan publik 24,65 persen."
+   "PT Waskita Karya (Persero) Tbk (WSKT) mengundurkan jadwal Public Expose Tahunan 2026 yang semula direncanakan Rabu, 2 Desember 2026, menjadi Selasa, 15 Desember 2026, pukul 10.00 WIB. Perubahan ini disampaikan lewat surat Nomor 1284/WK/DIR/2026 tanggal 30 November 2026, merujuk pada surat sebelumnya Nomor 1216/WK/DIR/2026 tanggal 17 November 2026. Acara tetap digelar daring lewat Zoom Webinar dengan pembicara jajaran Direksi Waskita, dan peserta bisa mendaftar lewat tautan bit.ly/PubexWSKT_2026. Perseroan menyebut materi Public Expose sudah disampaikan sebelumnya, sehingga isinya masih sama dengan yang sudah dilaporkan ke Bursa Efek Indonesia.",
+   "Materi yang sudah beredar itu memuat kinerja sembilan bulan pertama 2026 (9M26): pendapatan usaha Rp8,1 triliun, naik 53,7 persen dibanding periode sama tahun lalu, terutama dari kontrak baru proyek Kementerian Pekerjaan Umum, PT Waskita Sriwijaya Tol, dan PT Trans Jabar Tol. Rugi bersih menyempit 9,1 persen menjadi Rp3,3 triliun, dari Rp3,6 triliun pada 9M25, didorong kenaikan pendapatan dan beban keuangan yang turun 1,6 persen menjadi Rp2,8 triliun. Namun total ekuitas perusahaan terus menyusut, dari Rp7,9 triliun di akhir 2024 menjadi Rp3,7 triliun di akhir 2025, dan tersisa Rp1,0 triliun per akhir September 2026, sementara total liabilitas mencapai Rp72,0 triliun berbanding total aset Rp73,1 triliun.",
+   "Soal suspensi saham yang berlaku sejak 8 Mei 2023, Waskita menyatakan seluruh rangkaian restrukturisasi dan klaim penjaminan pemerintah sudah selesai, dengan persetujuan restrukturisasi diperoleh 3 September 2026. Perseroan saat ini sedang memenuhi persyaratan administratif ke Bursa Efek Indonesia sebagai tahap sebelum saham bisa diperdagangkan kembali. Per 31 Oktober 2026, jumlah saham beredar WSKT mencapai 28.806.807.016 lembar, dengan saham free float 7.101.173.654 lembar atau 24,65 persen dari saham beredar, dan kapitalisasi pasar Rp5,82 triliun berdasarkan harga terakhir Rp202 per lembar. Komposisi pemegang saham adalah PT Danantara Asset Management 74,60 persen, Badan Pengaturan BUMN 0,75 persen, dan publik 24,65 persen.",
+   "Dari sisi restrukturisasi utang, pokok utang Master Restructuring Agreement (MRA) perbankan turun dari Rp26,3 triliun pada Oktober 2024 menjadi Rp23,8 triliun pada Oktober 2026, termasuk pelunasan dini sekitar Rp1,5 triliun dari hasil divestasi Tol Cimanggis-Cibitung. Utang Kredit Modal Kerja Perbankan (KMKP) turun dari Rp5,2 triliun menjadi Rp5,0 triliun dengan tenor diperpanjang dua tahun hingga Oktober 2026. Perseroan juga telah merestrukturisasi obligasi non-penjaminan senilai Rp4,7 triliun dalam 4 seri berbunga 5 persen per tahun jatuh tempo 2034, serta obligasi dan sukuk penjaminan senilai Rp4,3 triliun dalam 5 seri berbunga 6-7 persen per tahun."
   ],
   "fotoAdegan": "Workers inspecting rebar on an elevated highway construction site in Indonesia, cranes visible in the background at midday.",
-  "takeaway": "Laporan ini netral bagi Waskita: pendapatan usaha tumbuh 53,7 persen dan rugi bersih menyempit 9,1 persen, tapi ekuitas perusahaan tergerus tajam dari Rp7,9 triliun pada akhir 2024 menjadi hanya Rp1,0 triliun pada September 2026, sehingga sinyal positif dan negatif ini saling menyeimbangkan. Ekuitas adalah selisih antara aset dan utang perusahaan, semacam bantal pengaman bagi pemegang saham jika terjadi masalah keuangan, dan penyusutannya yang cepat berarti bantal itu kian menipis meski beban bunga, yakni biaya pinjaman, berhasil ditekan lewat restrukturisasi utang. Rugi bersih yang menyempit juga penting dipantau karena jadi penanda seberapa jauh Waskita dari titik impas setelah bertahun-tahun merugi. Yang perlu dipantau selanjutnya adalah Public Expose Tahunan pada 2 Desember 2026, saat manajemen akan menjelaskan langsung angka-angka ini ke investor, serta kelanjutan pemenuhan syarat administratif ke Bursa Efek Indonesia yang akan menentukan kapan saham WSKT, yang disuspensi sejak Mei 2023, bisa diperdagangkan kembali.",
+  "takeaway": "Laporan ini netral bagi Waskita karena isinya sekadar pengunduran jadwal acara publik, bukan perubahan materi keuangan atau status suspensi. Dokumen ini sendiri tidak menyentuh pos-pos kinerja seperti ekuitas, beban bunga, atau jumlah saham beredar, tapi angka-angka yang sudah terungkap sebelumnya, yakni ekuitas yang susut ke Rp1,0 triliun dan rugi bersih Rp3,3 triliun pada September 2026, tetap jadi latar penting di acara ini karena ekuitas adalah bantal pengaman bagi pemegang saham jika perusahaan bermasalah keuangan, dan bantal itu kini sangat menipis. Public Expose penting dipantau karena di sana manajemen biasanya menjelaskan langsung rencana pemulihan keuangan dan progres pembukaan suspensi kepada investor, bukan hanya lewat dokumen tertulis ke bursa. Yang perlu dipantau selanjutnya adalah Public Expose Tahunan pada 15 Desember 2026 pukul 10.00 WIB, serta kelanjutan pemenuhan syarat administratif ke Bursa Efek Indonesia yang akan menentukan kapan saham WSKT, yang disuspensi sejak Mei 2023, bisa diperdagangkan kembali.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-02",
+    "tanggal": "2026-12-15",
     "acara": "Public Expose Tahunan 2026 WSKT, daring via Zoom Webinar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T20:11:50",
+    "ringkas": "Public Expose Tahunan WSKT diundur dari 2 Desember menjadi 15 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WSKT_E003_d616dec0-0190-4a22-95a8-f1ffad09cea6-20261130201151.pdf",
+    "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T20:11:50"
  },
  {
   "slug": "cass-kuartal-iii-2026-laba-bersih-naik-7-5-jadi-rp680-miliar",
@@ -6139,8 +6380,8 @@ var ARTICLES = [
  {
   "slug": "transaksi-afiliasi-opms-beli-ruko-komisaris-rp3-7-miliar",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi OPMS: [Beli] Ruko Komisaris Rp3,7 Miliar",
-  "deck": "OPMS membeli ruko di Surabaya milik Komisaris Utama Sumardi Wijaya senilai Rp3,7 miliar, sesuai harga wajar penilaian independen.",
+  "title": "Transaksi Afiliasi OPMS Rp3,7 Miliar: [Rampung] 27 November",
+  "deck": "OPMS merealisasikan pembelian ruko milik Komisaris Utama Sumardi Wijaya senilai Rp3,7 miliar pada 27 November 2026, sehari dari jadwal semula, sesuai harga wajar dua penilai independen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T13:21:36",
@@ -6151,24 +6392,33 @@ var ARTICLES = [
    "OPMS",
    "transaksi afiliasi",
    "Sumardi Wijaya",
-   "ruko Surabaya"
+   "ruko"
   ],
   "body": [
-   "PT Optima Prima Metal Sinergi Tbk (OPMS) akan membeli sebuah ruko empat lantai seluas 227 meter persegi di atas tanah 66 meter persegi di Komplek Ruko RMI Blok A No. 28, Kelurahan Baratajaya, Kecamatan Gubeng, Surabaya. Transaksi dijadwalkan berlangsung pada 26 November 2026 dengan nilai Rp3,7 miliar. Penjualnya adalah Sumardi Wijaya, yang menjabat Komisaris Utama OPMS, sehingga transaksi ini tergolong transaksi afiliasi karena melibatkan anggota dewan komisaris perseroan sendiri.",
-   "Untuk memastikan harga wajar, OPMS menunjuk dua kantor jasa penilai publik independen. KJPP Ova Mustopa Soleh dan Rekan menilai aset tersebut dan menyimpulkan nilai pasarnya sebesar Rp3,755 miliar per 30 Juni 2026, sedikit di atas harga yang disepakati sebesar Rp3,7 miliar. Sementara itu, KJPP Guntur Eki Arief dan Rekan memberikan pendapat kewajaran dan menyatakan transaksi ini wajar, sehingga tidak dikategorikan sebagai transaksi dengan benturan kepentingan dan tidak memerlukan persetujuan Rapat Umum Pemegang Saham sesuai Peraturan OJK No. 42/POJK.04/2020.",
-   "OPMS saat ini dikendalikan oleh PT Asian Perkasa Indosteel yang memegang 59,79 persen saham, sementara Direktur Operasional Sukianto Widjaja memegang 0,21 persen dan sisanya 40 persen dimiliki publik. Sumardi Wijaya duduk di jajaran dewan komisaris sejak keputusan RUPS Tahunan 18 Juni 2026, bersama Komisaris Independen Adhiguna Abdhipradhana Herwindha, serta Direktur Utama Meilyna Widjaja dan Direktur Rubbyanto Ping Hauw Handaja Kusuma."
+   "PT Optima Prima Metal Sinergi Tbk (OPMS) telah merealisasikan transaksi pembelian ruko dari Komisaris Utama Sumardi Wijaya pada 27 November 2026, menurut keterbukaan informasi yang disampaikan perseroan ke Bursa Efek Indonesia. Tanggal realisasi ini mundur sehari dari jadwal semula, 26 November 2026. Nilai transaksi tetap sebesar Rp3,7 miliar, sesuai kesepakatan harga yang sudah diumumkan sebelumnya.",
+   "Objek transaksi adalah ruko empat lantai seluas 227 meter persegi di atas tanah 66 meter persegi di Komplek Ruko RMI Blok A No. 28, Kelurahan Baratajaya, Kecamatan Gubeng, Surabaya. OPMS menunjuk dua kantor jasa penilai publik independen untuk memastikan harga wajar. KJPP Ova Mustopa Soleh dan Rekan menilai aset tersebut senilai Rp3,755 miliar per 30 Juni 2026, sedikit di atas harga transaksi Rp3,7 miliar. KJPP Guntur Eki Arief dan Rekan memberikan pendapat kewajaran dan menyatakan transaksi ini wajar, sehingga tidak tergolong transaksi dengan benturan kepentingan dan tidak memerlukan persetujuan Rapat Umum Pemegang Saham sesuai Peraturan OJK No. 42/POJK.04/2020.",
+   "OPMS dikendalikan oleh PT Asian Perkasa Indosteel yang memegang 59,79 persen saham per 30 Juni 2026, sementara Direktur Operasional Sukianto Widjaja memegang 0,21 persen dan sisanya 40 persen dimiliki publik. Sumardi Wijaya menjabat Komisaris Utama OPMS sejak keputusan RUPS Tahunan 18 Juni 2026, bersama Komisaris Independen Adhiguna Abdhipradhana Herwindha, Direktur Utama Meilyna Widjaja, dan Direktur Rubbyanto Ping Hauw Handaja Kusuma."
   ],
   "fotoAdegan": "Rows of multi-story shophouses along a quiet commercial street in Surabaya, morning light, motorbikes parked along the curb",
-  "takeaway": "Transaksi ini netral bagi fundamental OPMS, karena harga yang disepakati sebesar Rp3,7 miliar justru berada di bawah nilai pasar hasil penilaian independen sebesar Rp3,755 miliar, dan kedua kantor penilai menyatakan transaksi ini wajar tanpa indikasi kerugian bagi perseroan. Yang tersentuh di sini adalah arus kas perseroan, karena OPMS mengeluarkan dana tunai untuk membeli aset properti, bukan ekuitas atau jumlah saham beredar, sehingga laba per saham tidak ikut terdilusi. Nilai transaksi juga relatif kecil, sekitar 3,7 persen dari modal disetor perseroan yang sebesar Rp100 miliar, sehingga dampaknya terhadap kondisi keuangan OPMS secara keseluruhan tidak besar. Yang perlu dipantau berikutnya adalah realisasi transaksi pada 26 November 2026 seperti tertulis dalam dokumen, serta penandatanganan perjanjian jual beli final menyusul draf perjanjian yang sudah disiapkan perseroan.",
+  "takeaway": "Realisasi transaksi ini netral bagi fundamental OPMS, karena yang terjadi hanyalah eksekusi dari rencana yang sudah disetujui dan dinilai wajar sebelumnya, tanpa ada perubahan harga atau syarat yang merugikan perseroan. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar dari kas perusahaan, karena OPMS membayar Rp3,7 miliar untuk membeli ruko secara tunai, bukan dengan menerbitkan saham baru, sehingga jumlah saham beredar dan laba per saham pemegang saham publik tidak ikut terdilusi alias tidak berkurang porsinya. Nilai transaksi juga tergolong kecil, sekitar 3,7 persen dari modal disetor perseroan yang Rp100 miliar, sehingga dampaknya terhadap kondisi keuangan OPMS secara keseluruhan tidak material. Yang perlu dipantau berikutnya adalah penandatanganan perjanjian jual beli final menyusul draf perjanjian yang sudah disiapkan, serta proses balik nama sertifikat tanah dari Sumardi Wijaya ke perseroan, karena dokumen ini belum menyebutkan tanggal pastinya.",
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
   "jadwal": [
    {
-    "tanggal": "2026-11-26",
+    "tanggal": "2026-11-27",
     "acara": "Realisasi transaksi pembelian ruko dari Komisaris Utama"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T19:58:03",
+    "ringkas": "Transaksi pembelian ruko dari Komisaris Utama Sumardi Wijaya rampung 27 November 2026, sehari dari jadwal semula, dengan nilai tetap Rp3,7 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_OPMS_E025A_2f658574-a90d-4a6a-b849-9f0bc700e018-20261130195805.pdf",
+    "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+   }
+  ],
+  "diperbarui": "2026-11-30T19:58:03"
  },
  {
   "slug": "dividen-interim-vast-rp1-64-per-saham-cair-21-desember",
@@ -39319,8 +39569,8 @@ var ARTICLES = [
  {
   "slug": "meta-panggil-rupslb-26-november-bahas-susunan-direksi",
   "category": "Aksi Korporasi",
-  "title": "META Panggil RUPSLB 26 November, Bahas Susunan [Direksi]",
-  "deck": "Nusantara Infrastructure menggelar RUPSLB pada 26 November 2026 dengan agenda tunggal persetujuan perubahan susunan direksi perseroan.",
+  "title": "RUPSLB META 26 November: [Direksi] Aberilla Gantikan Denn Charly",
+  "deck": "RUPSLB Nusantara Infrastructure merampungkan agenda pergantian direksi: Denn Charly Gonzales Espanola diberhentikan, Francis Gerard Elizaga Aberilla jadi direktur baru hingga RUPST 2028.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T15:33:10",
@@ -39334,13 +39584,46 @@ var ARTICLES = [
    "Nusantara Infrastructure"
   ],
   "body": [
-   "PT Nusantara Infrastructure Tbk (META) resmi memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan berlangsung Kamis, 26 November 2026 pukul 10.00 WIB di Equity Tower Lantai 38, SCBD Lot 9, Jakarta Selatan. Pemanggilan ini merupakan kelanjutan dari surat pemberitahuan rencana RUPS sebelumnya bernomor 033/NI-CORSEC/X/26 tertanggal 20 Oktober 2026. Agenda rapat hanya satu, yaitu persetujuan atas perubahan susunan anggota direksi perseroan, yang menurut penjelasan resmi perusahaan didasarkan pada Pasal 15 ayat 11, 13, dan 17c Anggaran Dasar Perseroan serta Pasal 94 Undang-Undang Perseroan Terbatas, yang mengatur bahwa perubahan susunan direksi harus ditetapkan lewat RUPS. Dokumen pemanggilan belum menyebutkan nama direktur yang akan diganti atau diangkat.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 3 November 2026 pukul 16.00 WIB, atau pemilik saham yang tersimpan di sub rekening efek KSEI pada tanggal yang sama. Kehadiran bisa dilakukan secara fisik atau elektronik lewat fasilitas eASY.KSEI, termasuk memberi suara dari jarak jauh. Bagi yang tidak bisa hadir langsung, perseroan menunjuk PT Adimitra Jasa Korpora sebagai biro administrasi efek yang bertindak sebagai pihak independen penerima kuasa elektronik (e-proxy), dengan batas waktu pengubahan kuasa paling lambat Rabu, 25 November 2026 pukul 16.00 WIB. Kuasa tertulis asli juga harus diterima paling lambat pada tanggal dan jam yang sama. Kapasitas ruang rapat fisik dibatasi maksimal 15 orang dengan mekanisme first come first served, sehingga pemegang saham yang tidak tertampung tetap bisa menitipkan haknya lewat kuasa kepada pihak independen tersebut.",
-   "Surat pemanggilan ditandatangani oleh Dahlia Evawani selaku Corporate Secretary Nusantara Infrastructure, yang juga menjadi penerima tembusan bersama notaris Humberg Lie dan jajaran direksi perseroan."
+   "PT Nusantara Infrastructure Tbk (META) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 26 November 2026, dengan menyetujui pemberhentian Denn Charly Gonzales Espanola dari jabatan Direktur dan mengangkat Francis Gerard Elizaga Aberilla sebagai direktur baru. Keputusan ini diambil secara bulat, seluruh 17.204.296.648 saham yang hadir dalam rapat menyatakan setuju, tanpa suara menolak atau abstain. Francis Gerard Elizaga Aberilla menjabat melanjutkan sisa periode Denn Charly Gonzales Espanola, efektif sejak rapat ditutup hingga RUPS Tahunan untuk tahun buku 2028.",
+   "Rapat yang digelar di Equity Tower Lantai 38, SCBD, Jakarta Selatan, berlangsung singkat, dari pukul 10.34 hingga 10.44 WIB, secara hybrid lewat fasilitas elektronik eASY.KSEI. Kuorum kehadiran tercatat 17.204.296.648 saham atau 99,3 persen dari 17.325.253.194 saham dengan hak suara sah, yakni total saham beredar Perseroan setelah dikurangi saham treasuri sebanyak 385.455.000 lembar. Tidak ada pemegang saham yang mengajukan pertanyaan sebelum keputusan diambil. Rapat juga menyetujui pembebasan tanggung jawab Denn Charly Gonzales Espanola atas tindakannya selama menjabat, sepanjang tidak terbukti ada pelanggaran pidana dan tercermin dalam laporan tahunan serta laporan keuangan Perseroan.",
+   "Dengan perubahan ini, susunan Direksi META kini terdiri dari delapan orang: Muhammad Ramdani Basri sebagai Direktur Utama, serta Omar Danni Hasan, Benny Setiawan Santoso, Ridwan Abdul Chalif Irawan, Francis Emmanuel Dalupan Rojas, Satria Surjati, Marisa Valencia Conde, dan Francis Gerard Elizaga Aberilla sebagai Direktur. Dewan Komisaris tidak berubah, tetap diisi Manuel Velez Pangilinan sebagai Komisaris Utama, Jose Ma Kamantigue Lim sebagai Komisaris, serta Johny Josephus Lumintang dan Farid Harianto sebagai Komisaris Independen.",
+   "RUPSLB ini merupakan kelanjutan dari proses yang sudah diumumkan sejak Oktober 2026. Perseroan menyampaikan pemberitahuan rencana rapat kepada Otoritas Jasa Keuangan pada 13 Oktober 2026, mengunggah pengumuman rapat pada 20 Oktober 2026, dan melakukan pemanggilan resmi pemegang saham pada 4 November 2026. Saat pemanggilan diterbitkan, nama direktur yang akan diganti maupun yang akan diangkat belum diumumkan, dan baru terjawab lewat hasil RUPSLB ini."
   ],
   "fotoAdegan": "Elevated toll road interchange with light traffic flowing under an overcast sky in a Jakarta business district, wide angle",
-  "takeaway": "Laporan ini netral bagi META karena isinya sebatas undangan prosedural RUPSLB, belum ada nama direktur yang akan masuk atau keluar sehingga dampaknya terhadap arah perusahaan belum bisa dinilai. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba per saham, melainkan susunan kepemimpinan, karena direksi adalah pihak yang menjalankan keputusan operasional dan strategi bisnis sehari-hari, sehingga pasar biasanya mencermati siapa yang masuk atau keluar. Yang perlu dipantau adalah hasil RUPSLB pada 26 November 2026, saat nama-nama direksi baru atau yang dipertahankan baru akan diumumkan secara resmi, serta tenggat pemberian kuasa elektronik pada 25 November 2026 pukul 16.00 WIB bagi pemegang saham yang tidak hadir langsung.",
-  "sentimen": "netral"
+  "takeaway": "Perkembangan ini netral bagi META karena intinya pergantian satu kursi direktur dari delapan direktur yang ada, bukan rombakan besar dan bukan masuknya pemegang saham baru yang mengubah arah bisnis, sementara Direktur Utama dan seluruh jajaran komisaris tidak berubah. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba per saham, melainkan struktur manajemen, sebab direksi adalah pihak yang menjalankan operasional sehari-hari sehingga pelaku pasar tetap mencermati latar belakang orang yang mengisi kursi tersebut, dalam hal ini Francis Gerard Elizaga Aberilla yang menggantikan Denn Charly Gonzales Espanola. Pemegang saham dalam rapat ini juga membebaskan Denn Charly Gonzales Espanola dari tanggung jawab atas tindakannya selama menjabat, asalkan tidak terbukti ada tindak pidana dan sudah tercermin di laporan tahunan, mekanisme baku yang di dunia korporasi disebut acquit et de charge. Yang perlu dipantau selanjutnya adalah proses administratif Perseroan melaporkan perubahan susunan direksi ini ke Kementerian Hukum, serta kinerja Francis Gerard Elizaga Aberilla yang akan menjabat hingga RUPS Tahunan untuk tahun buku 2028.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T20:15:01",
+    "ringkas": "RUPSLB menyetujui pemberhentian Denn Charly Gonzales Espanola dan pengangkatan Francis Gerard Elizaga Aberilla sebagai direktur baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_META_E013_c8313e3b-3739-43f0-8d7d-e11160a6bb75-20261130201503.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T20:15:01",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-13",
+    "acara": "Pemberitahuan rencana RUPSLB ke OJK"
+   },
+   {
+    "tanggal": "2026-10-20",
+    "acara": "Pengumuman RUPSLB kepada pemegang saham"
+   },
+   {
+    "tanggal": "2026-11-03",
+    "acara": "Cut-off Daftar Pemegang Saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-11-04",
+    "acara": "Pemanggilan resmi RUPSLB diunggah"
+   },
+   {
+    "tanggal": "2026-11-26",
+    "acara": "RUPSLB digelar, keputusan pergantian direksi disetujui"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "kgi-hd-sesuaikan-itmghdcz6a-usai-dividen-tunai-itmg",
@@ -39774,8 +40057,8 @@ var ARTICLES = [
  {
   "slug": "sdra-panggil-rupslb-agendakan-pergantian-direksi-komisaris",
   "category": "Aksi Korporasi",
-  "title": "SDRA Panggil RUPSLB, Agendakan [Pergantian] Direksi-Komisaris",
-  "deck": "Bank Woori Saudara (SDRA) memanggil RUPSLB pada 26 November 2026 di Jakarta untuk membahas perubahan susunan direksi dan komisaris perseroan.",
+  "title": "RUPSLB SDRA 26 November: [Komisaris] Tippy Joesoef Presiden Baru",
+  "deck": "RUPSLB SDRA 26 November 2026 menyetujui Tippy Joesoef sebagai Presiden Komisaris dan Ricky Antariksa sebagai Komisaris Independen baru, efektif menunggu persetujuan OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T12:20:50",
@@ -39786,16 +40069,27 @@ var ARTICLES = [
    "SDRA",
    "RUPSLB",
    "Bank Woori Saudara",
-   "pergantian direksi"
+   "Pergantian Komisaris"
   ],
   "body": [
-   "PT Bank Woori Saudara Indonesia 1906 Tbk (SDRA) resmi memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Kamis, 26 November 2026 pukul 10.00 WIB di Gedung Treasury Tower Lantai 38, kawasan SCBD, Jakarta Selatan. Satu-satunya agenda rapat ini adalah perubahan pengurus perseroan, yakni susunan direksi dan dewan komisaris. Perseroan menjelaskan bahwa dasar hukumnya adalah Pasal 15 ayat 9 dan Pasal 18 ayat 11 Anggaran Dasar, yang menyatakan bahwa anggota direksi dan komisaris diangkat maupun diberhentikan melalui RUPS. Dokumen pemanggilan ini merupakan kelanjutan dari surat pemberitahuan rencana RUPS yang sudah disampaikan perseroan pada 20 Oktober 2026.",
-   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham atau pemilik saldo rekening efek di KSEI pada penutupan perdagangan 3 November 2026 pukul 16.00 WIB. Perseroan tidak mengirimkan undangan terpisah karena pemanggilan ini dianggap sebagai undangan resmi. Kehadiran bisa dilakukan secara fisik, elektronik melalui aplikasi eASY.KSEI, atau diwakilkan lewat kuasa yang disampaikan secara elektronik maupun tertulis.",
-   "Bagi pemegang saham yang memberi kuasa secara tertulis, surat kuasa asli disertai fotokopi identitas harus diterima oleh biro administrasi efek, PT Sinartama Gunita, paling lambat Rabu, 25 November 2026 pukul 12.00 WIB. Jalur kuasa elektronik lewat eASY.KSEI juga ditutup pada tanggal yang sama. Surat pemanggilan ini turut disampaikan kepada Otoritas Jasa Keuangan sesuai ketentuan Pasal 17 POJK No. 15/POJK.04/2020 tentang penyelenggaraan RUPS perusahaan terbuka."
+   "PT Bank Woori Saudara Indonesia 1906 Tbk (SDRA) menuntaskan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 26 November 2026, dengan keputusan mengganti sebagian jajaran komisaris. Rapat menyetujui pengunduran diri Ahmad Fajarprana dari jabatan Komisaris Independen dan memberhentikan dengan hormat Arief Budiman dari jabatan Presiden Komisaris. Sebagai pengganti, Tippy Joesoef yang sebelumnya sudah menjabat Komisaris Independen diangkat menjadi Presiden Komisaris (Independen), sementara Ricky Antariksa diangkat sebagai Komisaris Independen baru. Kedua pengangkatan ini baru berlaku efektif setelah mendapat persetujuan Otoritas Jasa Keuangan (OJK) lewat uji kemampuan dan kepatutan, yang dikenal dengan istilah fit and proper test, dan hasilnya akan dituangkan dalam Surat Keputusan Direksi perseroan. Sebelum efektif, Tippy Joesoef ditunjuk sebagai Pelaksana Tugas Presiden Komisaris.",
+   "Keputusan ini diambil dengan dukungan penuh pemegang saham. Rapat dihadiri pemegang saham yang mewakili 13.334.272.811 saham atau 90,76 persen dari seluruh saham dengan hak suara sah perseroan, dan seluruh suara yang hadir, 100 persen, menyetujui agenda perubahan pengurus tanpa ada suara menolak maupun abstain. Masa jabatan Tippy Joesoef sebagai Presiden Komisaris dan Ricky Antariksa sebagai Komisaris Independen akan berakhir pada penutupan RUPS Tahunan untuk tahun buku 2028, yang rencananya digelar pada 2029.",
+   "RUPSLB ini merupakan kelanjutan dari pemanggilan rapat yang diumumkan perseroan pada 4 November 2026, dengan satu-satunya agenda perubahan susunan direksi dan dewan komisaris. Pemanggilan itu sendiri menyusul surat pemberitahuan rencana RUPS yang sudah disampaikan sejak 20 Oktober 2026. Saat pemanggilan diumumkan, perseroan belum membuka nama direksi atau komisaris yang akan diganti, dan baru terjawab lewat ringkasan risalah rapat yang disampaikan pada 30 November 2026.",
+   "Dengan hasil RUPSLB ini, susunan Direksi SDRA tidak berubah, terdiri dari Han Chang Sik sebagai Presiden Direktur, serta Moon Sungwoon, Dandy Indrawardhana Pandi, Ricko Irwanto, Adityo Kristianto, Felix Aristo Ardian, dan Kim Jun Beom sebagai Direktur. Sementara susunan Dewan Komisaris menjadi Tippy Joesoef sebagai Presiden Komisaris (Independen), Kim Ki Joo sebagai Komisaris, Yudi Permana sebagai Komisaris Independen, dan Ricky Antariksa sebagai Komisaris Independen, dengan catatan jabatan Tippy Joesoef dan Ricky Antariksa baru efektif setelah disetujui OJK."
   ],
   "fotoAdegan": "Empty modern boardroom with rows of leather chairs around a long table, floor-to-ceiling windows overlooking Jakarta skyline, soft morning light",
-  "takeaway": "Laporan ini netral bagi SDRA karena isinya baru sebatas pemanggilan rapat dan dasar hukum penggantian pengurus, belum ada nama direksi atau komisaris yang akan masuk maupun keluar sehingga dampaknya ke bisnis bank belum bisa dinilai. Pergantian direksi dan komisaris memang tidak langsung mengubah pos keuangan seperti ekuitas atau laba per saham, tapi pelaku pasar tetap mengamatinya karena susunan pengurus menentukan arah kebijakan kredit, manajemen risiko, dan strategi bisnis bank ke depan. Yang perlu dipantau adalah hasil RUPSLB pada 26 November 2026, terutama siapa saja yang diangkat atau diberhentikan dan apakah ada perubahan arah strategi yang menyertainya. Tenggat pemberian kuasa bagi pemegang saham yang tidak hadir langsung juga jatuh pada 25 November 2026 pukul 12.00 WIB.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi SDRA: ini murni pergantian pengurus hasil RUPSLB, bukan peristiwa yang langsung mengubah pos keuangan bank, dan efektivitas dua jabatan kunci masih menunggu lampu hijau regulator. Pergantian direksi dan komisaris tidak mengubah ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, tapi pelaku pasar tetap memperhatikan siapa yang memegang kendali pengawasan karena susunan komisaris menentukan arah kebijakan kredit dan manajemen risiko bank ke depan. Yang menarik dicatat, penggantian ini bersifat internal karena Tippy Joesoef yang sebelumnya sudah menjabat komisaris independen dipromosikan menjadi Presiden Komisaris, bukan diambil dari luar, sehingga unsur kesinambungan pengawasan relatif terjaga. Yang perlu dipantau berikutnya adalah persetujuan Otoritas Jasa Keuangan atas uji kemampuan dan kepatutan untuk Tippy Joesoef sebagai Presiden Komisaris dan Ricky Antariksa sebagai Komisaris Independen, karena kedua jabatan itu baru efektif setelah OJK menyetujui dan dituangkan dalam Surat Keputusan Direksi.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T17:22:07",
+    "ringkas": "RUPSLB SDRA menyetujui Tippy Joesoef jadi Presiden Komisaris dan Ricky Antariksa jadi Komisaris Independen baru, efektif setelah OJK menyetujui.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SDRA_E013_b170deb5-b1ba-4001-b9bc-55987b14f5e8-20261130172209.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-11-30T17:22:07",
+  "peristiwa": "rups"
  },
  {
   "slug": "pelindo-luncurkan-dashboard-acs-untuk-transparansi-bayar",

@@ -3,6 +3,321 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
+  "category": "Aksi Korporasi",
+  "title": "POST Rombak Direksi-Komisaris, [Iskandar] Resmi Dirut Utama",
+  "deck": "Pos Indonesia melaporkan susunan direksi dan komisaris baru berdasarkan akta notaris 7 September 2026: Muhammad Iskandar jadi Direktur Utama, didampingi lima direktur dan tujuh komisaris baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T14:00:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E019_3efddc90-be12-4e1c-9d36-531f162351a5-20261130140034.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Direksi",
+   "Dewan Komisaris",
+   "Pos Indonesia"
+  ],
+  "body": [
+   "PT Pos Indonesia (Persero) melaporkan ke Bursa Efek Indonesia bahwa susunan direksi dan dewan komisarisnya berubah, berdasarkan Akta Notaris Nomor 3 tanggal 7 September 2026 yang dibuat notaris Aryanti Artisari di Jakarta Selatan. Perubahan itu sudah tercatat di Sistem Administrasi Badan Hukum Kementerian Hukum dengan nomor AHU-AH.01.09-0403859 pada 16 September 2026, dan perseroan mencatat tanggal kejadian keterbukaan informasi ini pada 26 November 2026.",
+   "Susunan direksi terbaru terdiri dari enam orang: Muhammad Iskandar sebagai Direktur Utama, Donny Maya Wardhana sebagai Direktur Operasi, Fathul Anwar sebagai Direktur Keuangan, Rosmanidar Zulkifli sebagai Direktur Manajemen Risiko, Rosma Handayani sebagai Direktur Human Capital Management, dan Fahdel Akbar sebagai Direktur Komersial. Posisi Direktur Utama ini melanjutkan pergantian dari Daud Joseph yang sudah dilaporkan sebelumnya.",
+   "Dewan komisaris juga diperbarui menjadi tujuh orang, yaitu Muhammad Budi Djatmiko sebagai Komisaris Utama sekaligus Komisaris Independen, Robben Rico, Idham Malik, Fifi Aleyda Yahya, dan Yoedhi Swastanto sebagai Komisaris, serta Fauzi Baadilla dan Riden Hatam Aziz sebagai Komisaris Independen. Dengan susunan ini, dua dari tujuh komisaris berstatus independen, sementara dokumen tidak mencantumkan rincian dampak perubahan ini terhadap operasional atau keuangan perseroan."
+  ],
+  "fotoAdegan": "Postal workers sorting parcels on a long conveyor belt inside a busy distribution warehouse, morning light",
+  "takeaway": "Laporan ini condong negatif karena pergantian menyeluruh direksi dan komisaris ini terjadi bersamaan dengan periode Pos Indonesia gagal membayar bunga obligasi dan cicilan imbalan sukuknya, sehingga menambah kesan ketidakstabilan kepemimpinan di saat perusahaan paling membutuhkan kepercayaan kreditur. Sorotan pasar akan tertuju pada Direktur Keuangan baru, Fathul Anwar, karena posisi itu yang memimpin negosiasi restrukturisasi utang dan menentukan arus kas perusahaan ke depan, termasuk beban bunga yang masih menunggak. Dokumen ini sendiri tidak memuat tanggal rapat atau tenggat baru, tetapi perubahan direksi ini berjalan paralel dengan rapat umum pemegang obligasi dan sukuk yang dijadwalkan 7 Desember 2026, saat kreditur akan membahas status gagal bayar tiga instrumen utang Pos Indonesia sekaligus.",
+  "sentimen": "negatif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "impc-tunggal-jaya-investama-tambah-4-01-juta-saham-suara-38-93",
+  "category": "Aksi Korporasi",
+  "title": "IMPC: Tunggal Jaya Investama [Tambah] 4,01 Juta Saham, Suara 38,93%",
+  "deck": "Tunggal Jaya Investama menambah 4,01 juta saham IMPC lewat tiga transaksi tidak langsung pada 25-27 November, hak suara naik tipis ke 38,93%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T13:48:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-1890-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IMPC",
+  "tags": [
+   "IMPC",
+   "laporan kepemilikan saham",
+   "Tunggal Jaya Investama",
+   "pasar modal"
+  ],
+  "body": [
+   "Tunggal Jaya Investama, pemegang saham PT Impack Pratama Industri Tbk (IMPC) yang bukan anggota direksi maupun komisaris, melaporkan ke Otoritas Jasa Keuangan bahwa kepemilikan sahamnya bertambah dari 21.369.409.194 lembar menjadi 21.373.421.394 lembar, atau naik 4.012.200 lembar. Akibatnya, hak suaranya di IMPC naik dari 38,92% menjadi 38,93%.",
+   "Penambahan itu berasal dari tiga transaksi pembelian tidak langsung dengan tujuan investasi. Pada 25 November 2026 dibeli 1.981.000 saham biasa seharga Rp699 per saham, pada 26 November 2026 dibeli 2.000.000 saham biasa seharga Rp707 per saham, dan pada 27 November 2026 dibeli 31.200 saham biasa seharga Rp695 per saham.",
+   "Dengan kepemilikan hampir 39%, Tunggal Jaya Investama tetap menjadi salah satu pemegang saham terbesar IMPC. Laporan ini merupakan pemberitahuan wajib atas setiap perubahan kepemilikan saham oleh pemegang saham di atas ambang tertentu, sesuai Peraturan OJK Nomor 4/2024."
+  ],
+  "fotoAdegan": "Workers inspecting rolls of corrugated PVC roofing sheets on a production line inside an industrial warehouse, overhead lighting",
+  "takeaway": "Laporan ini netral bagi IMPC, karena tambahan 4,01 juta saham hanya sekitar 0,02% dari kepemilikan Tunggal Jaya Investama yang sudah hampir 39%, dan hak suaranya nyaris tidak bergerak dari 38,92% menjadi 38,93%. Yang tersentuh di sini adalah struktur kepemilikan dan hak suara, bukan kinerja keuangan perusahaan, karena ini jual beli saham di pasar sekunder antar investor, bukan setoran modal baru ke kas IMPC. Pelaku pasar biasanya tetap memantau pola pembelian oleh pemegang saham mayoritas karena bisa menandakan keyakinan terhadap perusahaan, tapi transaksi sekecil ini terlalu tipis untuk dibaca sebagai sinyal arah. Yang perlu dicermati selanjutnya adalah apakah pembelian beruntun selama tiga hari ini berlanjut di laporan-laporan berikutnya, yang akan menunjukkan apakah ini sekadar transaksi rutin atau bagian dari akumulasi bertahap.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "tirt-sewa-kantor-dari-hjr-rp25-juta-bulan-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "TIRT Sewa Kantor dari HJR Rp25 Juta/Bulan, [Transaksi Afiliasi]",
+  "deck": "Tirta Mahakam Resources (TIRT) menyewa ruang kantor dari pemegang saham pengendalinya, PT Harita Jayaraya, senilai Rp25 juta per bulan selama setahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T13:42:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TIRT_E019_567b1370-a589-4312-9c19-757c10a3b62c-20261130134243.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TIRT",
+  "tags": [
+   "TIRT",
+   "transaksi afiliasi",
+   "sewa kantor",
+   "Harita Jayaraya"
+  ],
+  "body": [
+   "PT Tirta Mahakam Resources Tbk (TIRT) menandatangani perjanjian sewa menyewa unit kantor dengan PT Harita Jayaraya (HJR) pada 27 November 2026. Dalam perjanjian ini, HJR berperan sebagai pemberi sewa sekaligus pemegang saham pengendali TIRT, sementara TIRT berperan sebagai penyewa. Objek sewa adalah sebagian ruang kantor seluas 100 meter persegi di Unit A Lantai 29 Equity Tower, SCBD Lot 9, Jalan Jenderal Sudirman, Jakarta Selatan, alamat yang juga menjadi kantor pusat TIRT saat ini.",
+   "Masa sewa berlaku selama satu tahun, mulai 1 Desember 2026 hingga 30 November 2027. Nilai sewa ditetapkan Rp250.000 per meter persegi per bulan, atau setara Rp25 juta per bulan, sehingga totalnya sekitar Rp300 juta untuk satu tahun. Karena nilai transaksi ini tidak melebihi 0,5 persen dari modal disetor perseroan atau tidak melebihi Rp5 miliar, TIRT menyatakan transaksi afiliasi ini memenuhi kriteria pengecualian dalam Pasal 6 ayat (1) huruf c POJK 42/2020, sehingga perseroan tidak wajib menjalankan prosedur penilaian independen dan keterbukaan tambahan sebagaimana diatur dalam Pasal 3 dan Pasal 4 ayat (1) aturan tersebut.",
+   "Perseroan menyatakan transaksi ini tidak mengandung benturan kepentingan dan seluruh informasi material telah diungkapkan, serta tidak berdampak negatif terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha TIRT."
+  ],
+  "fotoAdegan": "Wide-angle street view of modern glass office towers in Jakarta's SCBD financial district, late afternoon light, pedestrians below.",
+  "takeaway": "Transaksi ini netral bagi fundamental TIRT, karena nilainya hanya sekitar Rp300 juta per tahun, jauh di bawah ambang 0,5 persen modal disetor atau Rp5 miliar yang membuatnya langsung dikecualikan dari kewajiban penilaian independen. Pos yang tersentuh cuma beban sewa kantor di laporan laba rugi, bukan ekuitas atau arus kas, jadi efeknya ke laba per saham praktis tidak terasa. Yang lebih relevan dicermati justru soal transaksi afiliasi, yakni transaksi dengan pihak yang punya hubungan kepemilikan atau pengendalian saham yang sama, karena jenis transaksi ini rawan harga tidak wajar kalau tidak diawasi, meski dalam laporan ini perseroan menegaskan tidak ada benturan kepentingan. Yang perlu dipantau berikutnya adalah berakhirnya masa sewa pada 30 November 2027, termasuk apakah kontrak ini nanti diperpanjang dengan harga yang sama atau berubah.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Mulai periode sewa kantor dari HJR"
+   },
+   {
+    "tanggal": "2027-11-30",
+    "acara": "Berakhirnya masa sewa kantor dari HJR"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-humi-laba-9m26-us-3-55-juta-target-2027-us-8-39-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose HUMI: Laba 9M26 US$3,55 Juta, [Target] 2027 US$8,39 Juta",
+  "deck": "Dalam Public Expose Tahunan 25 November 2026, HUMI melaporkan laba bersih US$3,55 juta dan pendapatan US$102,54 juta hingga September 2026, serta menargetkan laba US$8,39 juta pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T13:16:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HUMI_E003_b9eb1bda-cbf6-4b0e-95ca-bc7367a97baa-20261130131642.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HUMI",
+  "tags": [
+   "HUMI",
+   "public expose",
+   "laporan keuangan",
+   "kinerja kapal"
+  ],
+  "body": [
+   "PT Humpuss Maritim Internasional Tbk (HUMI) menggelar Paparan Publik Tahunan pada Rabu, 25 November 2026, pukul 14.06 hingga 15.00 WIB di Mangkuluhur City Tower One, Jakarta, melalui Zoom Meeting atas permintaan Bursa Efek Indonesia. Acara dipimpin Direktur Utama Rudi Satwiko dan Direktur S. Adi Prasetyo, dengan 46 peserta eksternal yang hadir di luar jajaran direksi dan karyawan perseroan.",
+   "Untuk tahun buku 2025, HUMI membukukan pendapatan usaha US$128,15 juta, tumbuh 0,37 persen dari tahun sebelumnya. Jumlah kapal yang dimiliki dan dioperasikan bertambah menjadi 53 unit, naik 10,4 persen dibandingkan 2024. Perseroan mencatat laba bersih US$3,21 juta dengan total aset US$346,16 juta.",
+   "Hingga September 2026, pendapatan usaha HUMI mencapai US$102,54 juta, naik 6,3 persen dari US$96,48 juta pada periode yang sama tahun sebelumnya, didorong segmen jasa kepelabuhanan dan sewa kapal. EBITDA tercatat US$29,52 juta, sementara laba bersih US$3,55 juta. Manajemen menyebut penurunan laba bersih terutama dipengaruhi kenaikan beban amortisasi terkait docking kapal LNG serta biaya bunker.",
+   "Untuk 2027, HUMI mengalokasikan CAPEX US$170 juta, diarahkan untuk penambahan 8 kapal baru serta pengembangan infrastruktur LNG, termasuk Mini LNG Plant yang sudah memiliki beberapa calon offtaker di tahap Heads of Agreement dan ditargetkan beroperasi kuartal IV 2027, serta konversi aset LNG carrier menjadi FSU/FSRU di Bali dengan masa konstruksi 9-12 bulan. Perseroan menargetkan pendapatan US$174 juta dan laba bersih US$8,39 juta pada 2027, dengan proyeksi aset tetap bersih naik sekitar 40 persen dibanding prognosa 2026."
+  ],
+  "fotoAdegan": "LNG carrier ships docked at a busy industrial port terminal, cranes and pipelines visible, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental HUMI: pendapatan dan jumlah kapal tumbuh dua digit, tetapi laba bersih tertekan kenaikan beban amortisasi kapal LNG dan biaya bahan bakar kapal, sehingga belum ada sinyal jelas apakah pertumbuhan bisnis ini akan diikuti perbaikan laba. Yang disorot pelaku pasar adalah selisih antara EBITDA, yaitu laba operasional sebelum dipotong bunga, pajak, dan penyusutan aset, sebesar US$29,52 juta dengan laba bersih yang hanya US$3,55 juta, karena jarak besar antara keduanya menunjukkan berapa banyak pendapatan yang habis untuk menanggung beban terkait kapal dan pembiayaan. Arus kas dan beban bunga jadi pos yang perlu dicermati lanjutan karena perseroan berencana menambah utang atau belanja modal besar untuk ekspansi armada. Yang perlu dipantau berikutnya adalah realisasi CAPEX US$170 juta untuk delapan kapal baru dan proyek Mini LNG Plant yang ditargetkan mulai beroperasi kuartal IV 2027, serta apakah target laba bersih RKAP 2027 sebesar US$8,39 juta bisa tercapai di tengah beban biaya yang masih naik.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
+  "slug": "avia-transaksi-afiliasi-beli-tanah-rp46-75-miliar-di-palembang",
+  "category": "Aksi Korporasi",
+  "title": "AVIA [Transaksi Afiliasi] Beli Tanah Rp46,75 Miliar di Palembang",
+  "deck": "AVIA menandatangani perjanjian jual beli tanah 36.000 meter persegi di Palembang senilai Rp46,75 miliar dengan PT Tunas Triasa Tangguh, perusahaan terafiliasi, untuk membangun pabrik mortar baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T12:57:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E025A_99c9ffeb-3957-431a-a3be-966535b796e5-20261130125732.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AVIA",
+  "tags": [
+   "AVIA",
+   "transaksi afiliasi",
+   "Avia Avian",
+   "ekspansi pabrik"
+  ],
+  "body": [
+   "PT Avia Avian Tbk (AVIA) menandatangani Perjanjian Pengikatan Jual Beli Nomor 001/PPJB/LEG/TTT/TIPP/X/2026 pada 27 November 2026 untuk membeli sebidang tanah seluas 36.000 meter persegi di Kawasan Industri Tanrise Industrial Park Palembang, Jalan Lintas Sumatera, Desa Sungai Rambutan, Kecamatan Indralaya Utara, Kabupaten Ogan Ilir, Sumatera Selatan. Nilai transaksi tercatat Rp46,75 miliar, belum termasuk pajak dan biaya lain. Penjualnya adalah PT Tunas Triasa Tangguh. Perseroan menyebut tanah itu akan dipakai untuk membangun pabrik semen instan atau mortar guna meningkatkan efisiensi produksi dan mempercepat distribusi produk ke pelanggan.",
+   "Transaksi ini digolongkan transaksi afiliasi karena AVIA dan Tunas sama-sama dikendalikan oleh pihak yang sama, yaitu PT Tancorp Global Sentosa (TGS). TGS tercatat memiliki 25,39 persen saham AVIA secara tidak langsung bersama PT Wira Laju Rejeki sebagai pengendali bersama, sementara di Tunas, TGS memegang 89,90 persen saham secara langsung dan tidak langsung. Selain itu, Hermanto Tanoko yang menjabat Komisaris Utama AVIA juga menjabat Komisaris di Tunas. Meski begitu, Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan sebagaimana diatur POJK No. 42/POJK.04/2020.",
+   "Berdasarkan laporan keuangan AVIA per 30 Juni 2026, ekuitas perusahaan tercatat Rp9,61 triliun, sehingga nilai transaksi Rp46,75 miliar hanya setara 0,49 persen dari ekuitas dan tidak masuk kategori transaksi material menurut POJK No. 17/POJK.04/2020 yang mengambang di ambang 20 persen. KJPP Desmar, Susanto, Salman dan Rekan menilai harga pasar tanah tersebut sebesar Rp46,764 miliar, hampir sama dengan harga transaksi. Penilai independen dari kantor yang sama juga mengeluarkan pendapat kewajaran dengan kesimpulan bahwa transaksi ini wajar."
+  ],
+  "fotoAdegan": "Cleared red-earth industrial land plot in a tropical estate, excavator parked nearby, overcast sky, no buildings yet",
+  "takeaway": "Transaksi ini netral bagi fundamental AVIA, karena nilainya hanya 0,49 persen dari total ekuitas perusahaan sehingga dampaknya ke keuangan tidak signifikan, dan harga pembelian pun hampir sama dengan hasil penilaian independen sehingga tidak ada indikasi harga yang merugikan perusahaan dari transaksi afiliasi ini. Yang tersentuh dari sisi keuangan adalah arus kas investasi, yaitu uang yang dipakai perusahaan untuk belanja aset jangka panjang seperti tanah dan pabrik, bukan laba berjalan atau utang perusahaan. Pembelian tanah ini memang bagian dari rencana AVIA membangun pabrik mortar atau semen instan baru, yang secara jangka panjang bisa menambah kapasitas produksi kalau benar direalisasikan. Yang perlu dipantau selanjutnya adalah proses penerbitan sertifikat tanah atas nama AVIA, karena luas pasti baru dipastikan setelah sertifikat itu terbit, serta progres pembangunan pabrik di lokasi tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "avia-dematerialisasi-saham-warkat-wajib-tuntas-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "AVIA: [Dematerialisasi] Saham Warkat Wajib Tuntas 6 Mei 2030",
+  "deck": "AVIA mengumumkan pelaksanaan dematerialisasi saham. Pemegang saham fisik (warkat/SKS) wajib menukarnya ke format elektronik paling lambat 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T12:56:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_e03b442e-6959-4dca-8ef8-6e3b5e5d1cac-20261130125658.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AVIA",
+  "tags": [
+   "AVIA",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "OJK"
+  ],
+  "body": [
+   "PT Avia Avian Tbk (AVIA) mengumumkan pelaksanaan dematerialisasi saham sesuai Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal. Pemegang saham yang masih memegang saham dalam bentuk fisik, yaitu Surat Kolektif Saham atau SKS, diminta mengurus pembaruan data dan mengembalikan SKS tersebut kepada Biro Administrasi Efek (BAE) perseroan, PT Raya Saham Registra, untuk dikonversi menjadi saham elektronik yang tercatat di Rekening Titipan atau Rekening Penitipan Kolektif KSEI. Proses ini wajib selesai dalam waktu lima tahun sejak aturan berlaku pada 6 Mei 2025, sehingga tenggatnya jatuh pada 6 Mei 2030.",
+   "Bagi pemegang saham yang sudah punya sub rekening efek di perusahaan efek atau bank kustodian, konversi dilakukan lewat sistem C-BEST milik KSEI dengan biaya mengikuti jumlah saham yang dikonversi. Bagi yang belum punya sub rekening, dokumen yang harus disiapkan meliputi SKS asli, salinan KTP dengan NIK yang sudah diperbarui atau paspor untuk pemegang saham asing, salinan NPWP, serta kontak email dan telepon. BAE akan menerbitkan nomor identitas investor tunggal (SID) dan konfirmasi kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima. Surat keterbukaan ini ditandatangani oleh Kurnia Hadi Sinanto selaku Corporate Secretary AVIA.",
+   "Jika pemegang saham warkat tidak menuntaskan dematerialisasi sebelum 6 Mei 2030, sahamnya tidak bisa lagi diperjualbelikan baik di bursa maupun di luar bursa, dan akan dipindahkan ke Rekening Titipan yang dikelola pihak yang ditunjuk OJK sebagai aset tidak diklaim. Pemilik saham tersebut tetap punya hak mengajukan klaim kepemilikan, tetapi hanya pada jendela waktu 6 Mei 2035 sampai 5 Mei 2065, dengan menyerahkan SKS asli dan dokumen identitas yang sama kepada BAE."
+  ],
+  "fotoAdegan": "Clerks sorting old paper stock certificates into folders at a registrar office, soft afternoon light through windows",
+  "takeaway": "Laporan ini netral bagi AVIA karena ini kewajiban administratif yang berlaku sama untuk seluruh emiten di bursa, bukan cerminan kondisi keuangan atau kinerja khusus perseroan. Yang tersentuh bukan laba, ekuitas, atau arus kas, melainkan status pencatatan kepemilikan bagi pemegang saham yang masih menyimpan sertifikat fisik, sebab kalau mereka tidak menukarnya ke format elektronik, saham itu akan terkunci dan tidak bisa diperjualbelikan meski hak kepemilikannya tetap diakui dan dipindahkan ke rekening titipan. Yang perlu dipantau pemegang saham warkat AVIA adalah tenggat dematerialisasi pada 6 Mei 2030, serta jendela klaim bagi yang terlambat mengurus, yaitu mulai 6 Mei 2035 hingga 5 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Tenggat akhir dematerialisasi saham warkat AVIA"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai jendela klaim saham warkat yang tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Akhir jendela klaim saham warkat yang tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-avia-2-desember-pengurangan-modal-lewat-saham-treasuri",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB AVIA 2 Desember: [Pengurangan] Modal Lewat Saham Treasuri",
+  "deck": "RUPSLB AVIA pada 2 Desember 2026 akan membahas pengalihan seluruh saham treasuri lewat pengurangan modal, yang akan mengubah Anggaran Dasar perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T12:56:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_aa6cbe6b-c0e8-4613-bc26-1ee902be49b1-20261130125639.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AVIA",
+  "tags": [
+   "AVIA",
+   "RUPSLB",
+   "saham treasuri",
+   "pengurangan modal"
+  ],
+  "body": [
+   "PT Avia Avian Tbk, produsen cat dengan kode saham AVIA, mengirim ulang bukti pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ke OJK dan Bursa Efek Indonesia. RUPSLB akan digelar Rabu, 2 Desember 2026 pukul 09.30 WIB di Gedung Avian Brands, Jalan Ahmad Yani No. 317, Surabaya, baik secara fisik maupun elektronik lewat sistem eASY.KSEI. Pemegang saham yang tercatat pada 9 November 2026 sebagai batas waktu pendaftaran (recording date) berhak hadir dan memberikan suara.",
+   "Agenda tunggal RUPSLB ini adalah persetujuan atas pengalihan seluruh saham hasil pembelian kembali, atau saham treasuri, melalui pengurangan modal ditempatkan dan disetor perseroan. Langkah ini akan berujung pada perubahan Anggaran Dasar perusahaan, karena jumlah modal dan saham yang tercatat resmi berkurang begitu saham treasuri tersebut dihapus permanen alih-alih disimpan untuk kemungkinan dijual kembali di kemudian hari.",
+   "Pemanggilan ini sebenarnya sudah diumumkan sejak Selasa, 10 November 2026, dan pertama kali dilaporkan ke sistem SPE IDXnet pada 11 November 2026 dengan nomor surat 122/AA/CORSEC/XI/2026. Laporan yang sekarang beredar, bernomor 122A/AA/CORSEC/XI/2026 dan ditandatangani atas nama perseroan oleh Kurnia Hadi Sinanto, adalah pengiriman ulang dokumen yang sama karena ada reset alur pelaporan saat IDXnet bermigrasi ke sistem baru. Isi dan jadwal RUPSLB tidak berubah dari pengumuman sebelumnya."
+  ],
+  "fotoAdegan": "Workers in a paint factory stacking sealed paint cans on pallets, forklift nearby, industrial warehouse lighting",
+  "takeaway": "Penilaian redaksi: langkah ini cenderung positif bagi AVIA, karena menghapus permanen saham treasuri lewat pengurangan modal berarti saham itu tidak akan dilepas lagi ke pasar di kemudian hari, sehingga menutup potensi dilusi bagi pemegang saham yang ada. Yang tersentuh adalah jumlah saham beredar dan laba per saham, karena begitu saham treasuri dihapus, jumlah saham yang membagi laba perusahaan berkurang, dan secara matematis laba per saham bisa naik meski labanya sendiri tidak berubah. Dokumen ini tidak menyebutkan berapa lembar saham treasuri yang akan dihapus, sehingga besar dampaknya belum bisa diukur. Yang perlu dipantau adalah hasil voting di RUPSLB pada 2 Desember 2026, termasuk rincian jumlah saham yang disetujui untuk dihapus dan perubahan Anggaran Dasar yang menyertainya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-09",
+    "acara": "Recording date, batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-11-10",
+    "acara": "Pengumuman pemanggilan RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "RUPSLB memutuskan pengalihan saham treasuri lewat pengurangan modal"
+   }
+  ]
+ },
+ {
+  "slug": "soci-dematerialisasi-saham-fisik-wajib-dikonversi-sebelum-2030",
+  "category": "Aksi Korporasi",
+  "title": "SOCI: [Dematerialisasi] Saham Fisik Wajib Dikonversi Sebelum 2030",
+  "deck": "SOCI mengumumkan pelaksanaan dematerialisasi saham: pemegang saham dengan sertifikat fisik (SKS) wajib mengonversi sahamnya sebelum 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T12:04:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SOCI_E019_6c05d9ca-9074-480b-a590-5f0abefc4cea-20261130120434.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOCI",
+  "tags": [
+   "SOCI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "PT Soechi Lines Tbk (SOCI) mengumumkan pelaksanaan dematerialisasi saham mengikuti Peraturan OJK Nomor 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal, yang berlaku sejak 6 Mei 2025. Aturan itu mewajibkan perusahaan terbuka dan pemegang saham yang masih memegang Surat Kolektif Saham (SKS) berbentuk fisik untuk mengonversinya menjadi saham elektronik tanpa warkat. Pengumuman disampaikan melalui situs web Bursa Efek Indonesia dan situs resmi SOCI pada 30 November 2026, ditandatangani oleh Paula Marlina selaku Direktur dan Sekretaris Perusahaan.",
+   "Pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian bisa langsung mengonversi SKS lewat sistem C-BEST milik PT Kustodian Sentral Efek Indonesia (KSEI), dengan biaya sesuai jumlah saham yang dikonversi. Bagi yang belum memiliki rekening tersebut, saham akan ditempatkan di Rekening Titipan atas nama pemegang saham melalui Biro Administrasi Efek PT Raya Saham Registra, dengan menyerahkan SKS asli, KTP atau paspor, NPWP, serta alamat email dan nomor telepon aktif. Setelah dokumen lengkap diterima, Raya Saham Registra akan menerbitkan Single Investor Identification (SID) dan konfirmasi keabsahan kepemilikan dalam dua hari kerja.",
+   "Dokumen menegaskan batas waktu dematerialisasi adalah lima tahun sejak 6 Mei 2025, yaitu berakhir pada 6 Mei 2030. Saham warkat yang belum dikonversi setelah tanggal itu tidak bisa lagi diperjualbelikan di bursa maupun di luar bursa, dan akan dipindahkan ke kategori aset tidak diklaim (unclaimed assets) yang dikelola pihak yang ditunjuk OJK. Pemilik saham tetap punya hak mengklaim kepemilikannya, tetapi penarikan dari rekening aset tidak diklaim itu hanya bisa diajukan dalam jendela waktu 6 Mei 2035 sampai 5 Mei 2065, termasuk oleh ahli waris yang bisa membuktikan haknya. Perseroan menyatakan pengumuman ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Clerks arranging paper files into metal cabinet drawers inside a busy securities registrar office in Jakarta, fluorescent light",
+  "takeaway": "Laporan ini netral bagi SOCI karena isinya murni kewajiban administratif mengikuti aturan baru OJK, bukan keputusan bisnis yang mengubah performa perusahaan. Dematerialisasi hanya mengganti format bukti kepemilikan dari sertifikat kertas menjadi catatan elektronik di sistem KSEI, sehingga tidak menyentuh ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, jadi pelaku pasar tidak perlu membacanya sebagai sinyal soal kesehatan keuangan emiten. Yang perlu dipantau adalah pemegang saham yang masih memegang sertifikat fisik: mereka punya waktu sampai 6 Mei 2030 untuk mengonversi sahamnya, karena setelah tanggal itu saham yang belum dikonversi masuk kategori aset tidak diklaim dan baru bisa ditarik kembali lewat jendela klaim 6 Mei 2035 sampai 5 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat (SKS)"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai bisa mengajukan penarikan saham dari rekening aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Batas akhir pengajuan klaim saham dari rekening aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-ucid-22-desember-agenda-perubahan-susunan-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB UCID 22 Desember: [Agenda] Perubahan Susunan Komisaris",
+  "deck": "Uni-Charm Indonesia memanggil RUPSLB 22 Desember 2026 untuk membahas satu agenda, yakni persetujuan perubahan susunan Dewan Komisaris.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T11:36:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_UCID_E002_2fd8cf19-e188-4475-bebb-e96f29d69e94-20261130113636.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UCID",
+  "tags": [
+   "UCID",
+   "RUPSLB",
+   "Dewan Komisaris",
+   "Uni-Charm Indonesia"
+  ],
+  "body": [
+   "PT Uni-Charm Indonesia Tbk. (UCID) resmi memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 22 Desember 2026 pukul 10.00 WIB. Rapat digelar secara elektronik melalui fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia (KSEI), dengan lokasi penyelenggaraan tercatat di Jakarta. Agenda rapat hanya satu, yaitu persetujuan atas perubahan susunan anggota Dewan Komisaris perseroan. Dokumen tidak menyebutkan nama komisaris yang akan diganti atau diangkat, sehingga rincian perubahan baru akan terlihat pada saat rapat berlangsung.",
+   "Perseroan menjelaskan bahwa agenda ini diajukan untuk memenuhi Pasal 111 Undang-Undang Perseroan Terbatas Nomor 40 Tahun 2007, Pasal 23 Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik, serta Pasal 20 Anggaran Dasar perseroan. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Jumat, 27 November 2026 pukul 16.00 WIB, baik yang sahamnya di luar penitipan kolektif maupun yang tercatat di rekening efek atau bank kustodian KSEI pada tanggal dan waktu yang sama.",
+   "Bagi pemegang saham yang ingin hadir, memberi kuasa, atau memberikan suara secara elektronik, konfirmasi melalui sistem eASY.KSEI harus disampaikan paling lambat Senin, 21 Desember 2026 pukul 12.00 WIB. Perseroan menganjurkan pemberian kuasa dilakukan kepada Biro Administrasi Efek (BAE), yaitu PT Sinartama Gunita, dengan tipe kuasa independent representative. Jalannya rapat juga bisa disaksikan lewat webinar Zoom melalui menu 'Tayangan Rapat' di AKSes.KSEI, yang dibatasi untuk maksimal 500 peserta terdaftar dengan prinsip siapa cepat dia dapat. Notaris yang ditunjuk untuk rapat ini adalah Gatot Widodo, S.E., S.H., M.Kn."
+  ],
+  "fotoAdegan": "Empty modern boardroom with rows of chairs facing a podium, soft morning light through glass office windows in Jakarta",
+  "takeaway": "Laporan ini bersifat netral karena baru berupa pemanggilan rapat, belum memuat nama komisaris yang akan diganti atau diangkat, sehingga dampaknya terhadap tata kelola perusahaan belum bisa dinilai arahnya. Yang tersentuh di sini adalah struktur pengawasan perusahaan lewat Dewan Komisaris, bukan pos keuangan seperti ekuitas atau laba, tapi tetap penting karena komisaris bertugas mengawasi kinerja direksi atas nama pemegang saham. Pelaku pasar perlu memperhatikan siapa yang masuk atau keluar dari jajaran ini, karena pergantian pengawas bisa mengubah arah kebijakan pengawasan perusahaan ke depan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 22 Desember 2026, termasuk nama-nama komisaris baru yang disetujui, serta keterbukaan informasi lanjutan yang wajib disampaikan UCID setelah rapat tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Batas akhir konfirmasi kehadiran, e-proxy, dan voting via eASY.KSEI"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Pelaksanaan RUPSLB UCID"
+   }
+  ]
+ },
+ {
   "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
   "category": "UMKM",
   "title": "Kemendag Latih Ulang Pengelola [56] Pasar Pascabencana Sumatra",
@@ -22656,8 +22971,8 @@ var ARTICLES = [
  {
   "slug": "rupst-jmas-22-desember-pencatatan-pemegang-saham-27-november",
   "category": "Aksi Korporasi",
-  "title": "RUPST JMAS 22 Desember: [Pencatatan] Pemegang Saham 27 November",
-  "deck": "JMAS akan menggelar RUPST untuk tahun buku 2025 pada 22 Desember 2026; pemegang saham yang tercatat per 27 November 2026 berhak hadir.",
+  "title": "RUPST JMAS 22 Desember: [Pemanggilan] Agenda Dividen Terbit",
+  "deck": "JMAS resmi menerbitkan pemanggilan RUPST 22 Desember 2026 berisi enam agenda, termasuk persetujuan dividen tunai 2025 dan kemungkinan perombakan direksi-komisaris; bahan rapat bisa diunduh sejak 30 November 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T11:05:45",
@@ -22667,16 +22982,17 @@ var ARTICLES = [
   "tags": [
    "JMAS",
    "RUPST",
-   "Asuransi Jiwa Syariah",
-   "Jasa Mitra Abadi"
+   "Dividen",
+   "Pemanggilan RUPS"
   ],
   "body": [
-   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Tahunan (RUPST) untuk tahun buku yang berakhir 31 Desember 2025. Rapat dijadwalkan pada Selasa, 22 Desember 2026, pukul 09.30 WIB, di Graha Kospin Jasa Lantai 9, Jalan Jenderal Gatot Subroto Kavling 1, Jakarta Selatan. Rapat akan digelar secara fisik dengan fasilitas partisipasi elektronik melalui sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia.",
-   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan, atau pemilik saldo rekening efek pada penutupan perdagangan saham JMAS di Bursa Efek Indonesia pada Jumat, 27 November 2026, pukul 16.00 WIB. Perseroan menyebutkan akan menerbitkan pemanggilan resmi rapat, yang memuat agenda lengkap, pada Senin, 30 November 2026.",
-   "Pemegang saham yang ingin mengusulkan mata acara rapat harus mewakili sedikitnya 1/20 bagian dari total saham dengan hak suara sah, dan usulan itu wajib disampaikan tertulis kepada direksi paling lambat tujuh hari sebelum tanggal pemanggilan rapat. Perseroan juga menegaskan bahan rapat akan tersedia melalui situs web perseroan dan sistem e-RUPS sejak tanggal pemanggilan hingga hari rapat, sementara tata cara kehadiran fisik, partisipasi elektronik, dan pemberian kuasa akan dijelaskan lebih rinci dalam surat pemanggilan."
+   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) resmi menerbitkan surat pemanggilan Rapat Umum Pemegang Saham Tahunan (RUPST) pada 30 November 2026, merujuk surat pemberitahuan sebelumnya tertanggal 13 November 2026. Pemanggilan ini memuat enam agenda resmi: persetujuan Laporan Tahunan dan Laporan Keuangan 2025 beserta pembebasan tanggung jawab direksi, komisaris, dan Dewan Pengawas Syariah; persetujuan penggunaan laba bersih berupa dividen tunai untuk tahun buku 2025; penunjukan Akuntan Publik atau Kantor Akuntan Publik untuk audit tahun buku 2026; persetujuan pengangkatan kembali atau perubahan susunan Direksi; persetujuan pengangkatan kembali atau perubahan susunan Dewan Komisaris; serta penetapan remunerasi Direksi, Dewan Komisaris, dan Dewan Pengawas Syariah untuk tahun buku 2026.",
+   "RUPST tetap dijadwalkan pada Selasa, 22 Desember 2026, pukul 09.30 WIB, di Graha Kospin Jasa Lantai 9, Jalan Jenderal Gatot Subroto Kavling 1, Jakarta Selatan. Rapat digelar secara hybrid, yaitu kehadiran fisik sekaligus elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, termasuk fasilitas pemberian kuasa elektronik (e-proxy) dan pemungutan suara elektronik (e-voting). Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per Jumat, 27 November 2026, pukul 16.00 WIB.",
+   "Dokumen pemanggilan juga mengungkap profesi penunjang yang membantu pelaksanaan rapat, yaitu notaris Rosida Rajagukguk Siregar S.H., M.Kn, dan Biro Administrasi Efek PT Sharestar Indonesia. Perseroan menyatakan bahan rapat, termasuk Laporan Tahunan dan dokumen pendukung agenda, bisa diunduh melalui situs web perseroan sejak 30 November 2026 hingga hari pelaksanaan rapat.",
+   "Perseroan mengimbau pemegang saham memanfaatkan kehadiran elektronik karena kapasitas ruang rapat fisik terbatas. Bagi yang hadir secara fisik, registrasi wajib dilakukan paling lambat 30 menit sebelum rapat dimulai, dengan menyerahkan fotokopi KTP atau tanda pengenal lain, sementara badan hukum wajib menyerahkan salinan anggaran dasar dan dokumen pendukung kepengurusan."
   ],
   "fotoAdegan": "Exterior of a modern mid-rise office tower in a Jakarta business district under bright afternoon light",
-  "takeaway": "Pengumuman ini netral bagi JMAS karena baru memberitahukan jadwal RUPST, tanpa memuat agenda atau keputusan apa pun yang mengubah posisi keuangan perseroan. Belum ada pos kinerja seperti ekuitas, laba per saham, atau arus kas yang tersentuh langsung, sebab mata acara rapat belum diumumkan; baru dari pemanggilan resmi nanti pasar bisa menilai apakah ada rencana dividen, perubahan direksi, atau aksi korporasi lain yang memengaruhi angka-angka tersebut. Yang perlu dipantau adalah penerbitan pemanggilan resmi berisi agenda lengkap pada 30 November 2026, serta pelaksanaan RUPST itu sendiri pada 22 Desember 2026, dengan batas pencatatan pemegang saham yang berhak hadir jatuh pada 27 November 2026.",
+  "takeaway": "Pemanggilan ini tergolong netral bagi JMAS karena baru menegaskan agenda rutin RUPST, tanpa kepastian berapa dividen yang akan dibagikan atau siapa calon direksi dan komisaris baru. Pos yang tersentuh adalah ekuitas, yaitu modal milik pemegang saham yang bisa berkurang kalau agenda persetujuan dividen tunai nanti disetujui dan dananya benar dibagikan, serta tata kelola perusahaan lewat kemungkinan perombakan direksi dan dewan komisaris. Pasar memperhatikan pos ini karena dividen memengaruhi kas yang tersisa untuk operasional dan ekspansi perusahaan, sementara pergantian direksi dan komisaris bisa mengubah arah strategi ke depan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPST pada 22 Desember 2026, saat besaran dividen, susunan direksi dan komisaris baru, serta remunerasi 2026 akhirnya diputuskan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan",
@@ -22687,13 +23003,22 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-11-30",
-    "acara": "Penerbitan pemanggilan resmi RUPST berisi agenda lengkap"
+    "acara": "Pemanggilan resmi RUPST terbit, bahan rapat tersedia diunduh"
    },
    {
     "tanggal": "2026-12-22",
     "acara": "Pelaksanaan RUPST Tahunan JMAS"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-11-30T11:09:53",
+    "ringkas": "JMAS resmi menerbitkan pemanggilan RUPST 22 Desember 2026 dengan agenda lengkap, termasuk dividen tunai 2025 dan kemungkinan perombakan direksi-komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JMAS_E002_c3a76190-eeeb-4057-90c9-481c3b03346e-20261130110955.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan"
+   }
+  ],
+  "diperbarui": "2026-11-30T11:09:53"
  },
  {
   "slug": "suspensi-testdwhsh3-13-november-going-concern-perdagangan-disetop",

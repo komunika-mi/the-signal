@@ -5,6 +5,150 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
+  "category": "Aksi Korporasi",
+  "title": "POST Rombak Direksi-Komisaris, [Iskandar] Resmi Dirut Utama",
+  "deck": "Pos Indonesia melaporkan susunan direksi dan komisaris baru berdasarkan akta notaris 7 September 2026: Muhammad Iskandar jadi Direktur Utama, didampingi lima direktur dan tujuh komisaris baru.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Direksi",
+   "Dewan Komisaris",
+   "Pos Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E019_3efddc90-be12-4e1c-9d36-531f162351a5-20261130140034.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "impc-tunggal-jaya-investama-tambah-4-01-juta-saham-suara-38-93",
+  "category": "Aksi Korporasi",
+  "title": "IMPC: Tunggal Jaya Investama [Tambah] 4,01 Juta Saham, Suara 38,93%",
+  "deck": "Tunggal Jaya Investama menambah 4,01 juta saham IMPC lewat tiga transaksi tidak langsung pada 25-27 November, hak suara naik tipis ke 38,93%.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IMPC",
+   "laporan kepemilikan saham",
+   "Tunggal Jaya Investama",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-1890-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tirt-sewa-kantor-dari-hjr-rp25-juta-bulan-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "TIRT Sewa Kantor dari HJR Rp25 Juta/Bulan, [Transaksi Afiliasi]",
+  "deck": "Tirta Mahakam Resources (TIRT) menyewa ruang kantor dari pemegang saham pengendalinya, PT Harita Jayaraya, senilai Rp25 juta per bulan selama setahun.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TIRT",
+   "transaksi afiliasi",
+   "sewa kantor",
+   "Harita Jayaraya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TIRT_E019_567b1370-a589-4312-9c19-757c10a3b62c-20261130134243.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-humi-laba-9m26-us-3-55-juta-target-2027-us-8-39-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose HUMI: Laba 9M26 US$3,55 Juta, [Target] 2027 US$8,39 Juta",
+  "deck": "Dalam Public Expose Tahunan 25 November 2026, HUMI melaporkan laba bersih US$3,55 juta dan pendapatan US$102,54 juta hingga September 2026, serta menargetkan laba US$8,39 juta pada 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HUMI",
+   "public expose",
+   "laporan keuangan",
+   "kinerja kapal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HUMI_E003_b9eb1bda-cbf6-4b0e-95ca-bc7367a97baa-20261130131642.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "avia-transaksi-afiliasi-beli-tanah-rp46-75-miliar-di-palembang",
+  "category": "Aksi Korporasi",
+  "title": "AVIA [Transaksi Afiliasi] Beli Tanah Rp46,75 Miliar di Palembang",
+  "deck": "AVIA menandatangani perjanjian jual beli tanah 36.000 meter persegi di Palembang senilai Rp46,75 miliar dengan PT Tunas Triasa Tangguh, perusahaan terafiliasi, untuk membangun pabrik mortar baru.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AVIA",
+   "transaksi afiliasi",
+   "Avia Avian",
+   "ekspansi pabrik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E025A_99c9ffeb-3957-431a-a3be-966535b796e5-20261130125732.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "avia-dematerialisasi-saham-warkat-wajib-tuntas-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "AVIA: [Dematerialisasi] Saham Warkat Wajib Tuntas 6 Mei 2030",
+  "deck": "AVIA mengumumkan pelaksanaan dematerialisasi saham. Pemegang saham fisik (warkat/SKS) wajib menukarnya ke format elektronik paling lambat 6 Mei 2030.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AVIA",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_e03b442e-6959-4dca-8ef8-6e3b5e5d1cac-20261130125658.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-avia-2-desember-pengurangan-modal-lewat-saham-treasuri",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB AVIA 2 Desember: [Pengurangan] Modal Lewat Saham Treasuri",
+  "deck": "RUPSLB AVIA pada 2 Desember 2026 akan membahas pengalihan seluruh saham treasuri lewat pengurangan modal, yang akan mengubah Anggaran Dasar perseroan.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AVIA",
+   "RUPSLB",
+   "saham treasuri",
+   "pengurangan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_aa6cbe6b-c0e8-4613-bc26-1ee902be49b1-20261130125639.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "soci-dematerialisasi-saham-fisik-wajib-dikonversi-sebelum-2030",
+  "category": "Aksi Korporasi",
+  "title": "SOCI: [Dematerialisasi] Saham Fisik Wajib Dikonversi Sebelum 2030",
+  "deck": "SOCI mengumumkan pelaksanaan dematerialisasi saham: pemegang saham dengan sertifikat fisik (SKS) wajib mengonversi sahamnya sebelum 6 Mei 2030.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOCI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SOCI_E019_6c05d9ca-9074-480b-a590-5f0abefc4cea-20261130120434.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ucid-22-desember-agenda-perubahan-susunan-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB UCID 22 Desember: [Agenda] Perubahan Susunan Komisaris",
+  "deck": "Uni-Charm Indonesia memanggil RUPSLB 22 Desember 2026 untuk membahas satu agenda, yakni persetujuan perubahan susunan Dewan Komisaris.",
+  "date": "30 November 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UCID",
+   "RUPSLB",
+   "Dewan Komisaris",
+   "Uni-Charm Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_UCID_E002_2fd8cf19-e188-4475-bebb-e96f29d69e94-20261130113636.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
   "category": "UMKM",
   "title": "Kemendag Latih Ulang Pengelola [56] Pasar Pascabencana Sumatra",
@@ -6355,150 +6499,6 @@ var ARTICLES = [
    "saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-5674-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mbma-laba-9m-2026-us-313-7-juta-pendapatan-naik-ke-us-1-78-miliar",
-  "category": "Aksi Korporasi",
-  "title": "MBMA: Laba 9M-2026 US$313,7 Juta, [Pendapatan] Naik ke US$1,78 Miliar",
-  "deck": "Laporan keuangan interim auditan MBMA mencatat pendapatan sembilan bulan 2026 naik ke US$1,78 miliar dan laba bersih melonjak ke US$313,68 juta, hampir lima kali periode sama tahun lalu.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MBMA",
-   "Merdeka Battery Materials",
-   "laporan keuangan",
-   "laba bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261120170555-65807-0/FinancialStatement-2026-III-MBMA.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-material-mari-rp406-miliar-right-issue-cast-tunggu-rups",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material MARI Rp406 Miliar: [Right Issue] CAST Tunggu RUPS",
-  "deck": "MARI ajukan transaksi material Rp406,35 miliar untuk konversi utang dan penyertaan modal baru di anak usahanya, CAST, menanti persetujuan RUPS.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MARI",
-   "Transaksi Material",
-   "CAST",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/35edba8c8b_b2e2918e1a.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-disesuaikan-usai-bbca-bagi-dividen-rp35",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR [Disesuaikan] usai BBCA Bagi Dividen Rp35",
-  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur BBCA (DR) menyusul dividen tunai Rp35 per saham dari BBCA, efektif 19 November 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "BBCA",
-   "Waran Terstruktur",
-   "Dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/e8a629d1e5_6a6f42271b.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-disesuaikan-usai-bfin-bagi-dividen-rp35-rasio",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR Disesuaikan usai BFIN Bagi Dividen Rp35 [Rasio]",
-  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan waran terstruktur BFIN setelah BFI Finance mengumumkan dividen tunai Rp35 per saham, total Rp516,2 miliar.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "BFIN",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/85dd77a5ff_09d5d2abf3.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akuisisi-jpfa-jfi-ambil-alih-tcl-dan-tct-dari-tigaraksa-satria",
-  "category": "Aksi Korporasi",
-  "title": "[Akuisisi] JPFA: JFI Ambil Alih TCL dan TCT dari Tigaraksa Satria",
-  "deck": "Japfa Food Indonesia, anak usaha JAPFA, menandatangani perjanjian membeli 168.000 saham (60%) TCL dan 100 saham (1%) TCT dari Tigaraksa Satria, memperkuat kendali atas logistik rantai dingin.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JPFA",
-   "akuisisi",
-   "Tigaraksa Satria",
-   "logistik rantai dingin"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20d27f55ab_c2c3fe8b6b.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penyesuaian-harga-waran-zp-imbas-dividen-bbca-efektif-30-november",
-  "category": "Aksi Korporasi",
-  "title": "Penyesuaian Harga Waran ZP Imbas Dividen BBCA, [Efektif] 30 November",
-  "deck": "Harga pelaksanaan dan rasio konversi waran terstruktur ZP atas saham BBCA disesuaikan menyusul dividen interim Rp35 per saham, efektif mulai 30 November 2026.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "BBCA",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/881e1bbadb_bcff4ee376.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "arko-direksi-aldo-henry-artoko-tambah-3-15-juta-saham-suara-0-43",
-  "category": "Aksi Korporasi",
-  "title": "ARKO: Direksi Aldo Henry Artoko [Tambah] 3,15 Juta Saham, Suara 0,43%",
-  "deck": "Direksi ARKO Aldo Henry Artoko menambah 3,16 juta lembar saham lewat dua transaksi pembelian pada 18-19 November 2026, hak suaranya naik dari 0,32 jadi 0,43 persen.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "Arkora Hydro",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-1095-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-flmc-18-november-domisili-pindah-ke-kota-cimahi-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 18 November: [Domisili] Pindah ke Kota Cimahi Disetujui",
-  "deck": "RUPSLB FLMC menyetujui perubahan domisili ke Kota Cimahi, penyesuaian KBLI 2025, dan penambahan KBLI perusahaan induk untuk rencana anak usaha.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "RUPSLB",
-   "Perubahan Domisili",
-   "KBLI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/25aa080cf7_ce39892847.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "auto-astra-international-tambah-238-4-juta-saham-suara-84-95",
-  "category": "Aksi Korporasi",
-  "title": "AUTO: Astra International [Tambah] 238,4 Juta Saham, Suara 84,95%",
-  "deck": "Astra International menambah 238,4 juta saham AUTO lewat tender offer sukarela seharga Rp3.600 per saham, hak suara naik dari 80% menjadi 84,95%.",
-  "date": "20 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AUTO",
-   "Astra International",
-   "tender offer",
-   "kepemilikan saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-9416-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

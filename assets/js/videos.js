@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "nSh_ywO2hw0",
+  "title": "Token Kripto Keluarga Presiden Trump Anjlok Tajam",
+  "category": "Pasar Modal",
+  "program": "OneNews Update",
+  "summary": "Token kripto milik keluarga Presiden Amerika Serikat Donald Trump anjlok lebih dari 50 persen dalam waktu singkat, memicu kekhawatiran investor atas potensi kerugian besar.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan volatilitas tinggi di pasar aset kripto yang terhubung dengan tokoh politik berpengaruh.",
+  "terbit": "2026-11-30T16:06:18+00:00"
+ },
+ {
+  "id": "_M7bF59QeDQ",
+  "title": "Kaleidoskop 2026: Pengawasan DPR atas Uang Rakyat dan APBN",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Sepanjang 2026, fungsi anggaran dan pengawasan DPR RI berfokus pada pengawalan pelaksanaan APBN 2026 serta penggunaan uang negara.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut pengawasan anggaran negara yang berdampak pada kebijakan fiskal dan belanja publik.",
+  "terbit": "2026-11-30T14:49:28+00:00"
+ },
+ {
   "id": "uy5sMmaxx5A",
   "title": "BP Batam Groundbreaking Proyek SWRO Kabil Rp600 Miliar",
   "category": "Industri",

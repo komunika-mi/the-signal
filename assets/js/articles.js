@@ -3,6 +3,86 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm",
+  "category": "UMKM",
+  "title": "Kemendag dan BI Perpanjang Kerja Sama [Ekspor] UMKM",
+  "deck": "Kemendag dan Bank Indonesia memperpanjang MoU sinergi pengembangan UMKM, menyasar perluasan pasar ekspor hingga pemerataan harga pangan antarwilayah.",
+  "image": "assets/img/kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:08:36.129Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-bank-indonesia-terus-memperkuat-sinergi-mengembangkan-umkm",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "UMKM",
+   "Kemendag",
+   "Bank Indonesia",
+   "Ekspor"
+  ],
+  "body": [
+   "Menteri Perdagangan Budi Santoso dan Gubernur Bank Indonesia Destry Damayanti menandatangani perpanjangan nota kesepahaman kerja sama antara kedua lembaga pada Senin, 30 November 2026. Kesepakatan ini melanjutkan kolaborasi yang sudah berjalan untuk mendukung pengembangan usaha mikro, kecil, dan menengah, dengan menyelaraskan program Kemendag dan Bank Indonesia yang selama ini berjalan terpisah meski punya sasaran serupa.",
+   "Kemendag menyebut tiga program prioritas yang jadi fokus kerja sama ini: pengamanan pasar dalam dalam negeri lewat instrumen anti-dumping dan safeguard, perluasan pasar ekspor, serta program Dari Lokal untuk Global. Menurut Kemendag, saat ini terdapat 25 perjanjian dagang yang sudah berjalan, 3 dalam proses ratifikasi, dan 15 lainnya masih dinegosiasikan. Salah satunya adalah Perjanjian Kemitraan Ekonomi Komprehensif Indonesia-Uni Eropa (I-EU CEPA) yang ditargetkan mulai berlaku 1 Januari 2027.",
+   "Bentuk konkret sinergi dengan Bank Indonesia terlihat pada Trade Expo Indonesia (TEI) 2026, tempat UMKM binaan bank sentral turut berpameran. Kemendag mengklaim pada hari pertama TEI tercatat 168 nota kesepahaman dengan nilai transaksi sekitar US$13,2 miliar, sementara total potensi transaksi selama lima hari pameran mencapai US$22,94 miliar, termasuk US$510,79 juta dari pelaku UMKM. Program UMKM Berani Inovasi Siap Adaptasi (BISA) Ekspor, yang didukung 46 perwakilan dagang di 33 negara, menurut Kemendag membukukan transaksi US$361,61 juta sepanjang Januari-September 2026.",
+   "Di luar urusan ekspor, Kemendag menyinggung program Campuspreneur yang bekerja sama dengan 27 perguruan tinggi dan mencatat potensi transaksi US$24,57 juta di TEI 2026, serta kemitraan dengan ritel modern lewat kurasi Product Placement Pilihan Busan. Kemendag juga menjalankan Perdagangan Antar Wilayah untuk menekan kesenjangan harga pangan, dengan contoh pengiriman cabai dari Probolinggo ke Halmahera Utara dan rencana pengiriman jagung dari NTB ke Jawa Tengah. Setelah penandatanganan MoU, digelar pula seminar bertema UMKM Go Global dengan narasumber dari Kemendag, Bank Indonesia, dan BRI."
+  ],
+  "fotoAdegan": "Workers loading crates of red chilies onto a truck at a bustling wholesale produce market, early morning light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/HD1EP12EWEvxiLF0ezPWhAVfVlnYleW4mujVLiIq.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "MoU ini sendiri tidak memuat target atau angka baru, isinya hanya memperpanjang kerja sama kelembagaan yang sudah berjalan antara Kemendag dan Bank Indonesia. Yang konkret justru ada di program-program di baliknya: 25 perjanjian dagang sudah berjalan, 3 sedang diratifikasi, 15 lagi masih dirundingkan, termasuk perjanjian dengan Uni Eropa yang ditarget mulai berlaku 1 Januari 2027. Pelaku usaha kecil yang bergantung pada pasar ekspor, terutama yang ikut program BISA Ekspor dan Campuspreneur, serta petani di daerah seperti Probolinggo dan NTB yang produknya dikirim lewat program distribusi antarwilayah, adalah pihak yang paling langsung kena dampak sinergi ini. Arahnya terlihat menuju penguatan dukungan ekspor UMKM menjelang berlakunya perjanjian dagang dengan Uni Eropa itu, dan penanda paling nyata untuk memastikannya adalah apakah tiga perjanjian dagang yang masih diratifikasi benar-benar tuntas sebelum tenggat Januari 2027.",
+  "imageV": "mx3h3p6d"
+ },
+ {
+  "slug": "ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027",
+  "category": "Global",
+  "title": "RI-UE Incar Dagang [US$50] Miliar Saat CEPA Berlaku 2027",
+  "deck": "Kemendag menargetkan nilai dagang Indonesia-Uni Eropa naik dari sekitar US$30 miliar menjadi US$50 miliar dalam lima tahun usai I-EU CEPA berlaku awal 2027.",
+  "image": "assets/img/ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T16:08:20.665Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "Kemendag",
+   "perdagangan internasional"
+  ],
+  "body": [
+   "Menteri Perdagangan Budi Santoso menerima delegasi EU-ASEAN Business Council dan EuroCham Indonesia di Jakarta, Senin (30/11), untuk membahas kesiapan implementasi Persetujuan Kemitraan Ekonomi Komprehensif Indonesia-Uni Eropa (I-EU CEPA). Dalam pertemuan itu, Budi menyebut nilai perdagangan Indonesia dengan Uni Eropa yang saat ini sekitar US$30 miliar ditargetkan naik menjadi setidaknya US$50 miliar dalam lima tahun setelah perjanjian tersebut berjalan. Target ini penting bagi pelaku usaha karena menyangkut besarnya pasar yang bisa digarap begitu hambatan tarif antara kedua kawasan berkurang.",
+   "Pemerintah saat ini masih menyelesaikan proses ratifikasi dan harmonisasi aturan pendukung I-EU CEPA, yang menurut Budi ditargetkan tuntas akhir Desember 2026. Kemendag berharap seluruh persiapan itu selesai tepat waktu sehingga perjanjian bisa mulai diterapkan pada 1 Januari 2027, bersamaan dengan berakhirnya fasilitas Generalised Scheme of Preferences (GSP), yaitu keringanan tarif sepihak yang selama ini diberikan Uni Eropa untuk sejumlah produk Indonesia. Kemendag menyatakan tetap membuka dialog dengan pelaku usaha untuk mengidentifikasi kendala dalam memanfaatkan perjanjian ini.",
+   "Chairman EU-ABC Jens Ruebbert menyebut pelaku usaha Eropa menyambut baik proses ini, mengutip survei sentimen bisnis EU-ABC yang menempatkan Indonesia di posisi kedua di antara negara ASEAN sebagai tujuan ekspansi. Berdasarkan survei itu, 57 persen responden berencana memperluas usahanya di Indonesia dalam lima tahun ke depan, sementara 32 persen perusahaan yang belum beroperasi di Indonesia mempertimbangkan masuk ke pasar ini. Perwakilan EuroCham Indonesia, Steve Andoko, menyebut target US$50 miliar itu sebagai tantangan yang akan diupayakan bersama melalui kerja sama dan dialog berkelanjutan dengan sektor swasta."
+  ],
+  "fotoAdegan": "Shipping containers stacked at a busy Indonesian port, a crane lowering one onto a cargo vessel, midday light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/F6yjZgiIFZfjpCIWVvgpmoZWXqZa6K9kyaZYfw3M.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang membuat target ini punya tekanan waktu, bukan sekadar angka cita-cita, adalah soal fasilitas Generalised Scheme of Preferences atau GSP, keringanan tarif yang selama ini diberikan Uni Eropa secara sepihak untuk sejumlah barang Indonesia. Fasilitas itu akan berakhir, dan pemerintah mengincar I-EU CEPA mulai berlaku 1 Januari 2027 agar eksportir Indonesia tidak sampai kehilangan keringanan tarif tanpa ada penggantinya. Yang paling terdampak adalah pelaku usaha ekspor Indonesia yang produknya selama ini menikmati tarif rendah ke pasar Eropa, serta perusahaan Eropa yang menurut survei EU-ABC sudah berniat memperluas bisnis di Indonesia. Arah yang terlihat adalah pengalihan dari skema tarif sepihak ke perjanjian dagang resmi yang mengikat kedua pihak, dan yang akan membuktikan apakah jadwal ini realistis adalah apakah ratifikasi serta harmonisasi regulasi benar-benar tuntas akhir Desember 2026 seperti dijanjikan Kemendag, karena molornya tahap itu berarti ada jeda tanpa keringanan tarif sama sekali.",
+  "imageV": "mx3h3sep"
+ },
+ {
+  "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",
+  "category": "UMKM",
+  "title": "HUT ke-62 Golkar, Bazar [UMKM] Gandeng 150 Tenant di Bogor",
+  "deck": "Partai Golkar menggelar bazar UMKM dengan 150 tenant dan 30.000 porsi makanan di puncak HUT ke-62 di Bogor, didukung Kementerian UMKM.",
+  "image": "assets/img/hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T21:47:25+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481187-dukung-umkm-partai-golkar-sediakan-30-ribu-porsi-makanan-di-puncak-hut-ke-62",
+  "tags": [
+   "UMKM",
+   "Golkar",
+   "Bogor"
+  ],
+  "body": [
+   "Partai Golkar menggelar Peduli Bazar UMKM sebagai bagian dari puncak peringatan HUT ke-62 di Sentul International Convention Center, Bogor, Senin (30/11/2026). Acara ini melibatkan 150 tenant pelaku usaha mikro, kecil, dan menengah yang menyediakan total 30.000 porsi makanan bagi pengunjung.",
+   "Ketua penyelenggara bazar, Andhika Satya Wasistho, yang juga anggota Komisi VII DPR dari Fraksi Golkar, menyebut kegiatan ini sebagai bentuk dukungan nyata partai terhadap ekonomi kerakyatan. Ia menjelaskan bazar ini didukung langsung oleh Kementerian UMKM dan bertujuan membuka ruang bagi pelaku UMKM untuk memperkenalkan serta mempromosikan produk mereka ke publik yang lebih luas.",
+   "Menurut Andhika, bazar semacam ini diharapkan membantu pelaku usaha memperluas jangkauan pasar, menaikkan transaksi penjualan, dan membuka peluang usaha baru. Ia juga menyampaikan terima kasih kepada Kementerian UMKM atas dukungannya dalam kegiatan tersebut."
+  ],
+  "fotoAdegan": "Food vendors arranging trays of dishes at crowded outdoor bazaar stalls under white tents, convention center backdrop, midday light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/30/6b0d8bd60e748-partai-golkar-turut-menggelar-kegiatan-peduli-bazar-umkm-dalam-rangkaian-puncak-peringatan-hut-ke-62-di-sentul-international-convention-center-sicc-bogor-jawa-barat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini cuma satu kegiatan bazar sehari, bukan kebijakan atau anggaran baru: 150 pelaku UMKM mendapat tempat berjualan dan total 30.000 porsi makanan terjual dalam acara ulang tahun partai. Yang terdampak langsung adalah pelaku UMKM peserta bazar dan pengunjung di SICC Bogor, bukan UMKM secara nasional. Berita ini tidak menyebut bentuk konkret dukungan Kementerian UMKM, apakah berupa anggaran, pelatihan, atau sekadar fasilitasi tempat, dan tidak ada indikasi apakah bazar seperti ini akan rutin digelar atau cuma seremoni ulang tahun. Supaya bisa dibaca sebagai langkah pemberdayaan UMKM yang nyata dan bukan sekadar acara partai, perlu dilihat apakah ada program lanjutan atau alokasi dukungan dari Kementerian UMKM setelah acara ini selesai.",
+  "imageV": "mx3h3sx9"
+ },
+ {
   "slug": "obligasi-berkelanjutan-vi-inkp-tahap-iv-penawaran-rp1-5-triliun",
   "category": "Aksi Korporasi",
   "title": "Obligasi Berkelanjutan VI INKP Tahap IV: [Penawaran] Rp1,5 Triliun",
@@ -85,6 +165,32 @@ var ARTICLES = [
   "sentimen": "positif",
   "peristiwa": "akuisisi",
   "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan"
+ },
+ {
+  "slug": "proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027",
+  "category": "Energi",
+  "title": "Proyek Gas Mako Bidik Produksi [Perdana] Kuartal IV 2027",
+  "deck": "SKK Migas dan mitra memulai konversi rig menjadi fasilitas produksi gas untuk Lapangan Mako, menyasar produksi perdana kuartal IV 2027 guna memasok listrik Batam.",
+  "image": "assets/img/proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027.jpg",
+  "date": "30 November 2026",
+  "isoDate": "2026-11-30T21:16:41+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481184-siapkan-pasokan-gas-batam-proyek-lapangan-mako-mulai-konversi-mopu",
+  "tags": [
+   "gas",
+   "Batam",
+   "SKK Migas",
+   "energi"
+  ],
+  "body": [
+   "Proyek pengembangan gas Lapangan Mako di lepas pantai Natuna Barat memasuki tahap baru. Di galangan kapal PaxOcean, Batam, digelar seremoni pemotongan baja perdana sebagai tanda mulainya konversi sebuah rig pengeboran menjadi fasilitas produksi gas terapung. Proyek ini digarap sebagai bagian dari upaya SKK Migas menambah produksi gas nasional, dengan gas yang dihasilkan nantinya diarahkan untuk memasok bahan bakar pembangkit listrik di Batam yang kebutuhan energinya terus naik.",
+   "Rig jack-up bernama Valaris 104 saat ini sedang dikonversi menjadi Mobile Offshore Production Unit, semacam pabrik pengolahan gas terapung yang nantinya ditempatkan langsung di Lapangan Mako. Proyek ini dipimpin oleh West Natuna Exploration Limited selaku operator Kontrak Bagi Hasil Duyung, bersama mitranya PT Nations Natuna Barat, dengan kontraktor konversi PT Duta Marine dan PT Pakarti Tirtoagung. SKK Migas menargetkan gas dari lapangan ini mulai mengalir pada kuartal IV 2027.",
+   "Kepala SKK Migas Djoko Siswanto menyebut pemotongan baja perdana ini sebagai tonggak penting menuju target produksi 2027, sembari menekankan agar proyek berjalan tepat waktu, tepat biaya, dan tepat lingkup, tanpa mengabaikan tata kelola serta standar keselamatan dan lingkungan. Direktur Utama PT Nations Petroleum, Hashim Djojohadikusumo, menyampaikan bahwa setiap tahap yang rampung membawa proyek ini semakin dekat ke tujuan akhirnya, yaitu menambah pasokan gas domestik sekaligus mendukung pembangkitan listrik di Batam."
+  ],
+  "fotoAdegan": "Shipyard workers cutting large steel plates on an offshore rig platform, sparks flying, cranes and the sea visible beyond the dock.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/30/6b0d84b411b7e-persiapan-penyaluran-gas-dari-lapangan-mako-menuju-batam-kini-memasuki-babak-baru_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini baru tahap konstruksi, yaitu dimulainya pemotongan baja untuk mengubah rig pengeboran Valaris 104 menjadi fasilitas produksi gas terapung yang nanti dipasang di Lapangan Mako, dengan target produksi perdana kuartal IV 2027. Pihak yang jelas berkepentingan adalah pembangkit listrik di Batam yang akan memakai gas ini sebagai bahan bakar, serta operator proyek West Natuna Exploration Limited dan mitranya PT Nations Natuna Barat yang menanam investasi hulu migas. Berita ini belum menyebut angka yang dibutuhkan untuk mengukur besarnya dampak, misalnya berapa volume gas yang akan dipasok atau berapa pembangkit yang akan bergantung padanya. Yang perlu dipantau adalah kabar rampungnya konversi rig dan pemasangannya di lepas pantai Natuna Barat, sebab proyek migas lepas pantai dengan jarak waktu sekitar satu tahun ke target produksi biasanya masih rawan molor.",
+  "imageV": "mx3h3tdd"
  },
  {
   "slug": "rupslb-gmfi-8-desember-right-issue-22-miliar-saham-diajukan",
@@ -199,7 +305,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret bukan nota kesepahamannya, melainkan insentif likuiditas yang menyertainya: mulai 1 Desember 2026, bank bisa memakai sampai 3 persen dari total simpanan nasabahnya sebagai dasar untuk mendapat keringanan dari BI, asalkan dananya disalurkan jadi kredit ke UMKM dan sektor penyerap tenaga kerja. Yang kena dampak langsung adalah perbankan yang aktif menyalurkan kredit UMKM, karena insentif ini mengurangi beban mereka menahan likuiditas, sementara UMKM, terutama yang berorientasi ekspor, berpeluang mendapat akses pembiayaan lebih mudah. Pola ini sejalan dengan arah BI setahun terakhir, yaitu memakai kebijakan likuiditas perbankan untuk mendorong kredit ke sektor riil, bukan hanya mengandalkan suku bunga acuan, dan nota kesepahaman lima tahun dengan Kemendag menunjukkan pendekatan ini akan dipertahankan dalam jangka panjang. Yang akan memastikan apakah insentif ini benar menambah penyaluran kredit baru atau sekadar realokasi dari kredit yang sudah ada adalah data pertumbuhan kredit UMKM yang akan dirilis BI untuk periode Desember 2026 dan Januari 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",

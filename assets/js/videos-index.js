@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "nSh_ywO2hw0",
+  "title": "Token Kripto Keluarga Presiden Trump Anjlok Tajam",
+  "category": "Pasar Modal",
+  "program": "OneNews Update",
+  "summary": "Token kripto milik keluarga Presiden Amerika Serikat Donald Trump anjlok lebih dari 50 persen dalam waktu singkat, memicu kekhawatiran investor atas potensi kerugian besar.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan volatilitas tinggi di pasar aset kripto yang terhubung dengan tokoh politik berpengaruh."
+ },
+ {
+  "id": "_M7bF59QeDQ",
+  "title": "Kaleidoskop 2026: Pengawasan DPR atas Uang Rakyat dan APBN",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Sepanjang 2026, fungsi anggaran dan pengawasan DPR RI berfokus pada pengawalan pelaksanaan APBN 2026 serta penggunaan uang negara.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut pengawasan anggaran negara yang berdampak pada kebijakan fiskal dan belanja publik."
+ },
+ {
   "id": "uy5sMmaxx5A",
   "title": "BP Batam Groundbreaking Proyek SWRO Kabil Rp600 Miliar",
   "category": "Industri",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Perjanjian Indonesia-European Union Comprehensive Economic Partnership Agreement (IEU-CEPA) resmi berlaku, membuat 90,4 persen pos tarif produk Indonesia kini bebas tarif masuk ke pasar Uni Eropa.",
   "takeaway": "Pemberlakuan IEU-CEPA berpotensi membuka peluang ekspor baru bagi pelaku usaha Indonesia ke pasar Eropa, sehingga penting dipantau pembaca ekonomi dan bisnis."
- },
- {
-  "id": "X3NW_ouQ01Y",
-  "title": "Lima Negara Berminat Transaksi Karbon RI di COP31 Turki",
-  "category": "Global",
-  "program": "Kabar Utama",
-  "summary": "Calon pembeli dari lima negara menyatakan minat bertransaksi karbon dengan Indonesia dalam ajang COP31 di Antalya, Turki, dengan potensi penurunan emisi hingga 159.000 ton setara karbon dioksida.",
-  "takeaway": "Minat transaksi karbon dari lima negara menunjukkan posisi Indonesia yang makin diperhitungkan di pasar karbon global, sekaligus membuka peluang pendapatan baru dari komoditas emisi."
- },
- {
-  "id": "neAkiw1ZklA",
-  "title": "Presiden Prabowo Tiba di Tanah Air Usai Hadiri KTT ASEAN dan APEC",
-  "category": "Global",
-  "program": "AKAP",
-  "summary": "Presiden Prabowo Subianto kembali ke Indonesia setelah melakukan lawatan ke Filipina dan China untuk menghadiri KTT ASEAN dan APEC. Lawatan itu menghasilkan komitmen investasi senilai hampir Rp1.600 triliun.",
-  "takeaway": "Komitmen investasi sebesar itu layak dipantau karena berpotensi mempengaruhi arus modal masuk dan sejumlah proyek strategis nasional ke depan."
  }
 ];

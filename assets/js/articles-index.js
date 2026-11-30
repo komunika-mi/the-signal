@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm",
+  "category": "UMKM",
+  "title": "Kemendag dan BI Perpanjang Kerja Sama [Ekspor] UMKM",
+  "deck": "Kemendag dan Bank Indonesia memperpanjang MoU sinergi pengembangan UMKM, menyasar perluasan pasar ekspor hingga pemerataan harga pangan antarwilayah.",
+  "date": "30 November 2026",
+  "image": "assets/img/kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm.jpg",
+  "imageV": "mx3h3p6d",
+  "tags": [
+   "UMKM",
+   "Kemendag",
+   "Bank Indonesia",
+   "Ekspor"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-bank-indonesia-terus-memperkuat-sinergi-mengembangkan-umkm",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027",
+  "category": "Global",
+  "title": "RI-UE Incar Dagang [US$50] Miliar Saat CEPA Berlaku 2027",
+  "deck": "Kemendag menargetkan nilai dagang Indonesia-Uni Eropa naik dari sekitar US$30 miliar menjadi US$50 miliar dalam lima tahun usai I-EU CEPA berlaku awal 2027.",
+  "date": "30 November 2026",
+  "image": "assets/img/ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027.jpg",
+  "imageV": "mx3h3sep",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "Kemendag",
+   "perdagangan internasional"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",
+  "category": "UMKM",
+  "title": "HUT ke-62 Golkar, Bazar [UMKM] Gandeng 150 Tenant di Bogor",
+  "deck": "Partai Golkar menggelar bazar UMKM dengan 150 tenant dan 30.000 porsi makanan di puncak HUT ke-62 di Bogor, didukung Kementerian UMKM.",
+  "date": "30 November 2026",
+  "image": "assets/img/hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor.jpg",
+  "imageV": "mx3h3sx9",
+  "tags": [
+   "UMKM",
+   "Golkar",
+   "Bogor"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481187-dukung-umkm-partai-golkar-sediakan-30-ribu-porsi-makanan-di-puncak-hut-ke-62"
+ },
+ {
   "slug": "obligasi-berkelanjutan-vi-inkp-tahap-iv-penawaran-rp1-5-triliun",
   "category": "Aksi Korporasi",
   "title": "Obligasi Berkelanjutan VI INKP Tahap IV: [Penawaran] Rp1,5 Triliun",
@@ -35,6 +87,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_NEST_E019_d8bc47f5-a91f-4bf7-bd8f-0866c970d283-20261130212733.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027",
+  "category": "Energi",
+  "title": "Proyek Gas Mako Bidik Produksi [Perdana] Kuartal IV 2027",
+  "deck": "SKK Migas dan mitra memulai konversi rig menjadi fasilitas produksi gas untuk Lapangan Mako, menyasar produksi perdana kuartal IV 2027 guna memasok listrik Batam.",
+  "date": "30 November 2026",
+  "image": "assets/img/proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027.jpg",
+  "imageV": "mx3h3tdd",
+  "tags": [
+   "gas",
+   "Batam",
+   "SKK Migas",
+   "energi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481184-siapkan-pasokan-gas-batam-proyek-lapangan-mako-mulai-konversi-mopu"
  },
  {
   "slug": "rupslb-gmfi-8-desember-right-issue-22-miliar-saham-diajukan",
@@ -6438,70 +6507,6 @@ var ARTICLES = [
    "Direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E036_6555dd7f-eb12-484a-8b3d-6ea2e48201de-20261121015941.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-material-dmy-shm-rp35-miliar-mesin-mi-instan-tanpa-rups",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material DMY-SHM Rp35 Miliar: [Mesin Mi Instan] Tanpa RUPS",
-  "deck": "DMY-SHM membeli mesin lini produksi mi instan 120 ton per hari senilai Rp35 miliar dari PT Mesin Pangan Dummy, setara 37,47 persen ekuitas, tanpa perlu restu RUPS.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "transaksi material",
-   "ekspansi pabrik",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E025B_830aa84c-422c-4ec9-a7b5-666118855018-20261121015239.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-dmy-shm-beli-kemasan-rp18-m-dari-anak-usaha",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi DMY-SHM: [Beli Kemasan] Rp18 M dari Anak Usaha",
-  "deck": "DMY-SHM membeli bahan kemasan plastik fleksibel senilai Rp18 miliar dari anak usahanya, PT Dummy Uji Kemasan, untuk produksi 2027.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "transaksi afiliasi",
-   "anak usaha",
-   "kemasan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E025A_cbff6896-97eb-4236-976a-d45bf5a6d23b-20261121015131.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkpu-dmy-shm-gugatan-pemasok-rp1-25-miliar-tak-material",
-  "category": "Aksi Korporasi",
-  "title": "PKPU DMY-SHM: [Gugatan] Pemasok Rp1,25 Miliar, Tak Material",
-  "deck": "Pemasok kemasan mengajukan PKPU senilai Rp1,25 miliar ke DMY-SHM; manajemen sebut nilainya 0,55% aset dan berencana berdamai.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "PKPU",
-   "litigasi",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E018_1c9a6a17-a968-4ae5-9fba-61538cdee157-20261121014916.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penggabungan-usaha-dmy-shm-efektif-1-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Penggabungan Usaha DMY-SHM [Efektif] 1 Desember 2026",
-  "deck": "PT Dummy Distribusi Pangan Uji melebur ke DMY-SHM, penggabungan usaha efektif berlaku 1 Desember 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "penggabungan usaha",
-   "merger",
-   "korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E017B_ab8d6fa4-4f60-4d93-81e3-8c057cd06f09-20261121014811.pdf",
   "sourceLabel": "IDX"
  }
 ];

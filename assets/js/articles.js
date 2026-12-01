@@ -3,6 +3,68 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk POST Tahap II Seri A-C6: [Gagal Bayar] Kupon Rp11,66 Miliar",
+  "deck": "Pos Indonesia menunda pembayaran kupon ke-6 Sukuk Ijarah Tahap II senilai Rp11,66 miliar yang jatuh tempo 27 November 2026 karena kondisi kas belum memungkinkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T13:43:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_65414118-77fb-497b-a877-b5adbc4ad9bf-20261201134305.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Pos Indonesia (Persero) mengumumkan penundaan pembayaran bunga atau kupon ke-6 Sukuk Ijarah Berkelanjutan I Pos Indonesia Tahap II Tahun 2025 Seri A-C yang seharusnya dibayarkan pada 27 November 2026. Nilai kupon yang tertunda itu sebesar Rp11.656.250.000, atau sekitar Rp11,66 miliar. Perseroan menyatakan kondisi kas dan likuiditas saat ini belum memungkinkan untuk melunasi kewajiban tersebut, dan menyampaikan permohonan maaf atas keterlambatan ini.",
+   "Penundaan ini disampaikan sebagai jawaban atas surat PT Kustodian Sentral Efek Indonesia (KSEI) Nomor KSEI-27866/JKU/1126 tanggal 16 November 2026 yang meminta Pos Indonesia menyediakan dana pembayaran kupon tersebut. Melalui surat Nomor 116017/KU.00/XI/2026 tertanggal 30 November 2026, Direktur Keuangan Pos Indonesia, Fathul Anwar, menyampaikan permohonan maaf kepada KSEI dan menyatakan perseroan berkomitmen menyelesaikan kewajiban itu sesuai ketentuan yang berlaku, sambil terus menjalankan optimalisasi arus kas serta program transformasi dan perbaikan kinerja untuk memperkuat fundamental usaha.",
+   "Dokumen keterbukaan ini tidak mencantumkan tanggal pembayaran pengganti untuk kupon yang tertunda tersebut."
+  ],
+  "fotoAdegan": "Postal delivery trucks parked in a depot yard under overcast sky, workers loading parcel crates by hand",
+  "takeaway": "Laporan ini condong negatif karena Pos Indonesia secara resmi mengakui gagal membayar kupon sukuk tepat waktu, menandakan tekanan kas yang nyata, bukan sekadar masalah administratif. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar tersedia untuk membayar kewajiban, serta beban bunga alias biaya utang yang harus ditanggung perusahaan; investor memperhatikan ini karena keterlambatan bayar bisa menurunkan kepercayaan pemegang sukuk dan membuat pembiayaan baru lebih mahal ke depan. Kejadian ini juga sejalan dengan rangkaian masalah yang sudah diberitakan sebelumnya, yaitu pergantian Direktur Utama Pos Indonesia berkali-kali dalam waktu kurang dari setahun bersamaan dengan masalah pembayaran obligasi dan cicilan imbalan. Yang perlu dipantau berikutnya adalah apakah Pos Indonesia mengumumkan jadwal pembayaran pengganti untuk kupon ke-6 ini, serta bagaimana nasib pembayaran kupon-kupon berikutnya dari seri sukuk yang sama, karena dokumen ini tidak menyebut tanggal penyelesaian baru.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Jatuh tempo kupon ke-6 Sukuk Ijarah Tahap II yang tertunda"
+   }
+  ]
+ },
+ {
+  "slug": "laporan-keuangan-post-2025-ekuitas-anjlok-95-jadi-rp85-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan POST 2025: [Ekuitas Anjlok] 95% jadi Rp85,6 Miliar",
+  "deck": "Laporan keuangan audit 2025 Pos Indonesia mencatat ekuitas tersisa Rp85,64 miliar, susut dari Rp1,89 triliun, seiring rugi bersih melebar jadi Rp1,53 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T13:42:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_2b2947a2-f1e4-48b8-a701-610438ea327b-20261201134237.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "laporan keuangan",
+   "ekuitas"
+  ],
+  "body": [
+   "PT Pos Indonesia (Persero) menyampaikan laporan keuangan konsolidasian tahun buku 2025 yang telah diaudit dengan opini wajar tanpa pengecualian. Pendapatan perusahaan turun dari Rp5,01 triliun pada 2024 menjadi Rp3,56 triliun pada 2025, selisih minus Rp1,45 triliun. Beban pokok pendapatan yang mencapai Rp3,77 triliun bahkan melebihi pendapatan itu sendiri, sehingga perusahaan mencatat rugi bruto Rp213,31 miliar, berbalik dari laba bruto Rp1,08 triliun setahun sebelumnya.",
+   "Rugi usaha melebar menjadi Rp886,71 miliar dari Rp354,06 miliar. Beban keuangan, yaitu bunga dari pinjaman bank dan surat utang, naik dari Rp439,23 miliar menjadi Rp566,45 miliar. Akibatnya rugi tahun berjalan membesar menjadi Rp1,53 triliun dari Rp869,57 miliar, dan rugi per saham dasar melebar dari Rp1.911.480 menjadi Rp3.310.253 per lembar.",
+   "Yang paling mencolok ada di sisi ekuitas: total ekuitas anjlok dari Rp1,89 triliun pada akhir 2024 menjadi hanya Rp85,64 miliar pada akhir 2025, akibat akumulasi defisit saldo laba yang membengkak menjadi Rp7,45 triliun. Sementara itu total liabilitas naik dari Rp10,74 triliun menjadi Rp12,34 triliun, termasuk utang usaha yang membesar ke Rp2,13 triliun dan liabilitas sukuk ijarah jatuh tempo dalam setahun sebesar Rp1,49 triliun, instrumen yang kuponnya baru dilaporkan gagal dibayar perusahaan.",
+   "Di sisi arus kas, aktivitas operasi berbalik positif Rp190,61 miliar dari sebelumnya negatif Rp1,67 triliun, tetapi arus kas dari aktivitas pendanaan turun tajam menjadi Rp288,49 miliar dari Rp1,35 triliun, mencerminkan ruang pembiayaan baru yang menyempit. Kas dan setara kas akhir tahun tercatat Rp1,88 triliun, naik dari Rp1,69 triliun."
+  ],
+  "fotoAdegan": "Workers sorting parcels and mail bags inside a busy postal distribution warehouse, forklift moving pallets, fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif bagi Pos Indonesia karena mengonfirmasi dengan angka resmi bahwa ekuitas perusahaan nyaris terkikis habis, susut 95 persen dalam setahun, sementara rugi bersih justru melebar dan pendapatan pokok tidak lagi menutup biaya langsungnya. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang yang mencerminkan kekayaan bersih perusahaan, serta rugi per saham yang melebar dari sekitar Rp1,9 juta menjadi Rp3,3 juta per lembar. Pelaku pasar memperhatikan ekuitas karena posisi yang nyaris nol berarti bantalan keuangan perusahaan terhadap utang sudah sangat tipis, sementara beban bunga yang naik ke Rp566,45 miliar menunjukkan biaya menanggung utang makin berat. Yang perlu dipantau berikutnya adalah kemampuan Pos Indonesia melunasi pinjaman bank jangka pendek Rp3,93 triliun dan sukuk ijarah Rp1,49 triliun yang sama-sama jatuh tempo dalam setahun ke depan, terutama setelah perusahaan baru saja dilaporkan gagal membayar kupon sukuknya.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan"
+ },
+ {
   "slug": "bps-catat-deflasi-0-04-di-november-2026",
   "category": "Makroekonomi",
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
@@ -11698,8 +11760,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-spma-26-november-laba-9-bulan-turun-7-4",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik SPMA 26 November: Laba 9 Bulan [Turun] 7,4%",
-  "deck": "Suparma (SPMA) gelar paparan publik 26 November 2026. Laba 9 bulan 2026 turun 7,4% jadi Rp63,4 miliar akibat rugi kurs, saham beredar melonjak 30%.",
+  "title": "Paparan Publik SPMA: Kas [Pulih] ke Rp203,1 Miliar per Oktober",
+  "deck": "Suparma (SPMA) ungkap dalam sesi tanya jawab paparan publik bahwa kas sempat turun 45,5% lalu pulih ke Rp203,1 miliar per Oktober 2026, melampaui posisi akhir 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T15:53:12",
@@ -11708,19 +11770,20 @@ var ARTICLES = [
   "emiten": "SPMA",
   "tags": [
    "SPMA",
-   "Suparma Tbk",
    "Paparan Publik",
-   "Laporan Keuangan"
+   "Kas dan Likuiditas",
+   "Rugi Kurs"
   ],
   "body": [
-   "PT Suparma Tbk (SPMA) akan menggelar Paparan Publik Tahunan pada Kamis, 26 November 2026. Materinya disampaikan ke Bursa Efek Indonesia melalui surat bernomor 089/SPM-CS/XI/2026 tertanggal 23 November 2026 yang ditandatangani Direktur Hendro Luhur, merujuk pada pemberitahuan rencana acara yang sudah dikirim sebelumnya pada 12 November 2026. Materi itu memuat kinerja keuangan perseroan per 30 September 2026.",
-   "Penjualan bersih sembilan bulan 2026 naik 10,5% menjadi Rp2,2 triliun dari Rp1,99 triliun pada periode yang sama tahun lalu. Kenaikan ini terjadi meski volume penjualan kertas turun 2,1% menjadi 165.359 ton, karena harga jual rata-rata naik 12,9%. Namun laba periode berjalan justru turun 7,4% menjadi Rp63,4 miliar dari Rp68,4 miliar, akibat rugi selisih kurs yang melonjak 1,8 kali lipat menjadi Rp54,7 miliar, dipicu pelemahan rupiah 7,2% dari Rp16.782 menjadi Rp17.998 per dolar AS. Laba per saham dasar pun turun dari Rp13 menjadi Rp12.",
-   "Dari sisi aset, jumlah aset perseroan naik 12,3% menjadi Rp4,11 triliun, terutama karena pembangunan mesin kertas baru Paper Machine XI senilai Rp231,2 miliar dan pembelian tanah Rp110,5 miliar. Mesin yang menghasilkan tisu ini sudah berproduksi komersial sejak 15 Oktober 2026 dengan kapasitas tambahan sekitar 27.000 ton per tahun, sehingga kapasitas terpasang total naik jadi 332.900 ton. Liabilitas naik lebih tajam, 33% menjadi Rp1,56 triliun, didorong kenaikan utang bank BRI dari Rp173,8 miliar menjadi Rp364,5 miliar, pinjaman baru dari pihak berelasi Rp73,6 miliar, serta perjanjian sale and leaseback dengan PT Mitsubishi HC Capital pada 20 Februari 2026 senilai sekitar US$3,5 juta. Jumlah saham beredar melonjak dari 4,1 miliar menjadi 5,33 miliar lembar setelah penambahan modal, yang mengerek modal ditempatkan dan disetor dari Rp1,64 triliun menjadi Rp2,13 triliun.",
-   "Komposisi pemegang saham turut berubah. PT Pacific Star Synergy tetap sebagai pengendali dengan 49,98% (2.664.279.930 lembar), PT Graha Inti Harapan tetap 10,68% (569.080.592 lembar), dan Cathay Utima Investment Pte Ltd tetap 0,12% (6.320.879 lembar). Sementara itu, porsi PT Gloriajaya Gempita turun dari 31,48% pada akhir 2025 menjadi 24,65% per 30 September 2026 dan 23,96% per 31 Oktober 2026, setara penurunan sekitar 37 juta lembar dalam sebulan. Sebaliknya, porsi saham milik masyarakat naik dari 7,74% menjadi 14,57% lalu 15,26% dalam periode yang sama."
+   "PT Suparma Tbk (SPMA) melaporkan hasil Paparan Publik Tahunan 2026 yang digelar Kamis, 26 November 2026, kepada Bursa Efek Indonesia melalui surat bernomor 090/SPM-CS/XII/2026 tertanggal 1 Desember 2026. Acara yang berlangsung secara daring lewat Zoom itu dihadiri 48 peserta eksternal, terdiri dari investor dan jurnalis, di luar jajaran manajemen perseroan.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan penyebab anjloknya saldo kas dan bank perseroan sebesar 45,5% dari Rp198 miliar pada akhir 2025 menjadi Rp108,3 miliar per 30 September 2026. Penurunan itu dipicu penggunaan dana operasional untuk membeli tanah senilai Rp36,9 miliar dan kenaikan persediaan bahan baku kertas bekas sebesar Rp34,6 miliar yang harus dibayar tunai. Manajemen menegaskan dana yang terpakai untuk pembelian tanah sudah diganti lewat pinjaman jangka panjang pada Oktober 2026, sehingga posisi kas per akhir Oktober 2026 naik menjadi Rp203,1 miliar, sedikit di atas posisi akhir 2025. Manajemen memperkirakan posisi kas bisa dijaga di atas level akhir 2025 itu sampai tutup tahun.",
+   "Soal rugi selisih kurs yang melonjak 2,8 kali lipat menjadi Rp54,7 miliar akibat pelemahan rupiah 7,2% sepanjang sembilan bulan 2026, manajemen menjelaskan bahwa hanya 17,48% atau Rp9,6 miliar dari jumlah itu yang benar-benar keluar sebagai kas. Sisanya, 82,52% atau Rp45,1 miliar, adalah kerugian di atas kertas akibat pencatatan ulang nilai utang dalam rupiah dan belum menyedot kas perseroan. Perseroan mengaku belum memakai instrumen derivatif untuk lindung nilai karena menilai kerugian kurs masih bisa ditutup laba, dan memilih strategi menyelaraskan penerimaan dolar dari ekspor dengan kebutuhan dolar untuk bahan baku impor. Sebagai langkah tambahan, pembelian bahan baku pulp impor per akhir Oktober 2026 turun 10,7% dari sisi volume dan 18,7% dari sisi nilai dibanding periode yang sama tahun lalu, sementara seluruh kebutuhan kertas bekas kini sudah dipenuhi dari pemasok lokal.",
+   "Untuk tahun 2027, perseroan menganggarkan belanja modal sekitar US$6,5 juta, dengan 43% dialokasikan untuk menambah kapasitas mesin converting dan printing yang mengolah hasil produksi mesin kertas baru Paper Machine XI, dan 33% untuk meningkatkan efisiensi mesin produksi yang sudah ada.",
+   "Paparan ini melanjutkan materi kinerja yang sudah disampaikan sebelumnya: penjualan bersih sembilan bulan 2026 naik 10,5% menjadi Rp2,2 triliun, namun laba periode berjalan turun 7,4% menjadi Rp63,4 miliar akibat beban kurs tadi, dengan laba per saham turun dari Rp13 menjadi Rp12 setelah jumlah saham beredar melonjak ke 5,33 miliar lembar pasca penambahan modal. Komposisi pemegang saham utama belum berubah, dengan PT Pacific Star Synergy tetap sebagai pengendali dengan 49,98% saham."
   ],
   "fotoAdegan": "Workers monitoring large rolls of tissue paper moving through an industrial paper mill production line, morning light through factory windows",
-  "takeaway": "Laporan ini condong netral bagi Suparma: penjualan dan kapasitas produksi tumbuh lewat mesin baru, tetapi laba bersih tergerus rugi kurs, utang bertambah, dan pemegang saham lama otomatis terdilusi oleh penambahan modal. Yang perlu dicermati adalah rasio utang terhadap ekuitas yang naik dari 0,28 kali menjadi 0,41 kali, artinya setiap satu rupiah modal sendiri kini dibarengi utang yang lebih besar, sehingga ruang untuk menambah pinjaman lagi menyempit. Jumlah saham beredar yang melonjak dari 4,1 miliar menjadi 5,33 miliar lembar akibat penambahan modal juga menurunkan laba per saham dari Rp13 menjadi Rp12, karena laba yang hampir sama besarnya kini dibagi ke lebih banyak lembar saham. Kas perusahaan pun menyusut 21% dalam setahun menjadi Rp108,3 miliar, bantalan likuiditas yang lebih tipis untuk kebutuhan jangka pendek. Yang perlu dipantau berikutnya adalah paparan publik pada Kamis, 26 November 2026, saat manajemen kemungkinan menjelaskan langsung dampak penambahan modal dan kenaikan utang ini, serta realisasi penjualan kuartal akhir tahun untuk mengejar target 2026 yang baru tercapai 73,3%.",
-  "sentimen": "netral",
+  "takeaway": "Laporan ini condong positif bagi Suparma karena mengonfirmasi bahwa penurunan kas yang sempat mengkhawatirkan investor sudah terkoreksi penuh dan bahkan melampaui posisi akhir tahun lalu, sementara sebagian besar beban rugi kurs ternyata belum berupa uang yang benar-benar keluar. Tiga pos yang tersentuh adalah kas dan setara kas yang jadi bantalan likuiditas jangka pendek perusahaan, beban selisih kurs yang menggerus laba di atas kertas meski kasnya belum keluar, dan biaya bahan baku impor yang menentukan seberapa besar perusahaan terekspos ke pelemahan rupiah. Pelaku pasar memperhatikan pos-pos ini karena kas yang menipis bisa mengganggu operasional harian, sementara ketergantungan pada bahan baku impor membuat laba makin rentan setiap kali rupiah melemah. Yang perlu dipantau berikutnya adalah apakah posisi kas benar-benar bertahan di atas Rp198 miliar sampai tutup tahun 2026 seperti diklaim manajemen, serta realisasi anggaran belanja modal US$6,5 juta untuk tahun 2027 yang baru mulai disusun.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -11728,7 +11791,16 @@ var ARTICLES = [
     "tanggal": "2026-11-26",
     "acara": "Paparan publik tahunan Suparma Tbk"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T13:38:52",
+    "ringkas": "Manajemen SPMA jelaskan kas pulih ke Rp203,1 miliar per Oktober 2026, rugi kurs mayoritas belum terealisasi, dan CAPEX 2027 US$6,5 juta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_SPMA_E003_53ddd457-4a71-427e-9976-20ebda3068e7-20261201133854.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-01T13:38:52"
  },
  {
   "slug": "rupslb-prda-23-november-stock-split-1-5-disetujui",
@@ -60320,8 +60392,8 @@ var ARTICLES = [
  {
   "slug": "unsp-batalkan-rupslb-yang-dijadwalkan-20-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB UNSP 23 Desember: [Agendakan] Penambahan Usaha Sawit-Gas",
-  "deck": "Setelah RUPSLB 20 November dibatalkan tanpa penjelasan, UNSP menjadwalkan ulang rapat pada 23 Desember 2026 dengan agenda meminta restu pemegang saham untuk menambah dua lini usaha baru.",
+  "title": "RUPSLB UNSP 23 Desember: [Pemanggilan] Resmi, Agenda Final 3 Poin",
+  "deck": "Pemanggilan resmi RUPSLB UNSP terbit 1 Desember, dengan tiga agenda: peningkatan modal dasar, studi kelayakan usaha baru CPKO-gas, dan perubahan anggaran dasar perseroan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "26 Oktober 2026",
   "isoDate": "2026-10-26T07:19:07",
@@ -60332,16 +60404,16 @@ var ARTICLES = [
    "UNSP",
    "RUPSLB",
    "Bakrie Sumatera Plantations",
-   "Penambahan Usaha"
+   "modal dasar"
   ],
   "body": [
-   "Bakrie Sumatera Plantations Tbk (UNSP) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 23 Desember 2026 pukul 14.00 WIB, di lokasi yang sama dengan rapat yang sebelumnya dibatalkan yaitu The Bridge Function Rooms, Horison Suites and Residences Rasuna, Jakarta Selatan. Surat pemberitahuan bernomor 021/CS-BSP/RPL/XI/2026 tertanggal 16 November 2026 ini, berbeda dari pembatalan sebelumnya, sudah mengungkap agenda utamanya: meminta persetujuan pemegang saham untuk menambah dua kegiatan usaha baru, yaitu industri minyak mentah inti kelapa sawit atau crude palm kernel oil (CPKO) dan produksi gas alam dan buatan.",
-   "Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam Daftar Pemegang Saham (DPS) per 30 November 2026. Perseroan akan mengirim pemanggilan resmi berikut agenda lengkap paling lambat 1 Desember 2026, sementara usulan tambahan agenda dari pemegang saham harus sudah diterima direksi paling lambat 24 November 2026. Dalam dokumen yang sama, Bakrie Sumatera Plantations menyertakan hasil studi kelayakan independen dari Kantor Jasa Penilai Publik Syarif, Endang dan Rekan atas rencana pembangunan unit pengolahan inti sawit berkapasitas 250 ton per hari. Penilai menyimpulkan proyek ini layak secara finansial, dengan proyeksi nilai sekarang bersih (NPV) sebesar Rp231,007 miliar dan tingkat pengembalian internal (IRR) 27,04 persen, jauh di atas biaya modal yang diasumsikan sebesar 8,91 persen, serta masa pengembalian investasi sekitar 6 tahun 2 bulan.",
-   "RUPSLB ini adalah pengganti rapat yang semula dijadwalkan 20 November 2026 namun dibatalkan sepihak lewat surat 26 Oktober 2026 tanpa penjelasan alasan maupun agenda. Ketidakpastian soal kapan dan untuk apa rapat pengganti itu digelar kini terjawab lewat dokumen ini.",
-   "Dokumen juga memperlihatkan peta kepemilikan saham UNSP terkini per DPS 12 November 2026: Poseidon Corporate Services Ltd. menguasai 55,64 persen saham, PT Bakrie Capital Indonesia 5,21 persen, dan sisanya 39,15 persen dipegang publik dengan kepemilikan di bawah 5 persen masing-masing. Komposisi ini terbentuk setelah perubahan anggaran dasar pada 3 Juli 2026 terkait penambahan modal tanpa hak memesan efek terlebih dahulu dari konversi utang menjadi saham, yang sebelumnya disorot sebagai dilusi besar bagi pemegang saham lama."
+   "Bakrie Sumatera Plantations Tbk (UNSP) resmi menerbitkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 1 Desember 2026, sesuai tenggat yang sebelumnya dijadwalkan. Rapat akan digelar Rabu, 23 Desember 2026 pukul 14.00 WIB di The Bridge Function Rooms, Horison Suites & Residences Rasuna, Jakarta Selatan, dengan opsi hadir secara elektronik lewat eASY.KSEI. Pemanggilan ini memastikan agenda final RUPSLB terdiri dari tiga mata acara: persetujuan peningkatan modal dasar perseroan, persetujuan pembahasan studi kelayakan perubahan kegiatan usaha sehubungan dengan penambahan klasifikasi baku lapangan usaha (KBLI) baru, dan persetujuan perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha perseroan untuk menyesuaikan dengan KBLI 2025.",
+   "Agenda ini lebih luas dari yang sebelumnya diketahui publik. Pemberitahuan rencana rapat pada November hanya menyebut rencana menambah dua lini usaha baru, yaitu industri minyak inti sawit (CPKO) dan produksi gas alam dan buatan. Pemanggilan resmi ini menambahkan satu agenda yang sebelumnya tidak disebut secara eksplisit, yaitu persetujuan peningkatan modal dasar perseroan, batas maksimum jumlah saham yang boleh diterbitkan perseroan sesuai anggaran dasar. Dokumen ini tidak menyebutkan berapa besar kenaikan modal dasar yang diusulkan.",
+   "Studi kelayakan independen yang disertakan dalam pemberitahuan sebelumnya masih menjadi dasar rencana penambahan usaha CPKO. Kantor Jasa Penilai Publik Syarif, Endang dan Rekan menilai proyek pembangunan unit pengolahan inti sawit berkapasitas 250 ton per hari ini layak secara finansial, dengan proyeksi nilai sekarang bersih (NPV) Rp231,007 miliar dan tingkat pengembalian internal (IRR) 27,04 persen, jauh di atas asumsi biaya modal 8,91 persen, serta masa pengembalian investasi sekitar 6 tahun 2 bulan.",
+   "Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB ini adalah yang tercatat dalam Daftar Pemegang Saham per 30 November 2026. Rapat ini merupakan pengganti RUPSLB yang semula dijadwalkan 20 November 2026 namun dibatalkan sepihak tanpa penjelasan lewat surat 26 Oktober 2026. Berdasarkan DPS per 12 November 2026, komposisi pemegang saham UNSP adalah Poseidon Corporate Services Ltd. 55,64 persen, PT Bakrie Capital Indonesia 5,21 persen, dan publik 39,15 persen dengan kepemilikan masing-masing di bawah 5 persen."
   ],
   "fotoAdegan": "Rows of oil palm trees on a plantation with workers loading harvested fruit bunches onto a truck, overcast morning",
-  "takeaway": "Pengumuman ini netral bagi UNSP: ketidakpastian soal jadwal RUPSLB pengganti yang muncul sejak pembatalan 20 November kini terjawab, tapi rencana penambahan usahanya sendiri baru sebatas usulan yang masih menunggu restu pemegang saham, belum mengubah neraca atau jumlah saham beredar perseroan. Yang relevan buat pemodal adalah arus kas ke depan, karena membangun unit pengolahan inti sawit perlu belanja modal baru, meski studi kelayakan independen yang disertakan dalam dokumen ini mengklaim proyeknya menguntungkan dengan nilai sekarang bersih (NPV) positif dan tingkat pengembalian (IRR) di atas biaya modal yang diasumsikan perseroan, klaim yang baru akan teruji setelah proyek benar berjalan. Yang perlu dipantau berikutnya adalah pemanggilan resmi RUPSLB yang wajib terbit paling lambat 1 Desember 2026 berisi agenda rinci, batas usulan agenda pemegang saham pada 24 November 2026, dan pelaksanaan rapat itu sendiri pada 23 Desember 2026 yang akan menentukan apakah penambahan usaha ini disetujui.",
+  "takeaway": "Pemanggilan ini tetap netral bagi UNSP: belum ada keputusan final yang mengubah neraca perseroan, tapi munculnya agenda baru soal peningkatan modal dasar, yang tidak disebut dalam pemberitahuan sebelumnya, membuat rapat ini perlu dicermati lebih dekat karena berpotensi membuka jalan bagi penerbitan saham baru di masa depan. Yang tersentuh bila agenda ini disetujui adalah jumlah saham beredar dan arus kas: modal dasar adalah batas maksimum saham yang boleh diterbitkan perseroan, jadi menaikkannya tidak langsung menambah saham beredar, tapi membuka ruang penerbitan saham baru nanti yang bisa mendilusi laba per saham pemegang saham lama, sementara proyek CPKO sendiri butuh belanja modal baru yang membebani arus kas. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 23 Desember 2026 yang akan menentukan apakah ketiga agenda ini disetujui, termasuk berapa besar kenaikan modal dasar yang akhirnya diusulkan karena dokumen ini belum menyebutkan angkanya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -60349,21 +60421,23 @@ var ARTICLES = [
     "ringkas": "UNSP menjadwalkan ulang RUPSLB pada 23 Desember 2026 dengan agenda penambahan usaha CPKO dan produksi gas.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/fdbffeb916_5882549711.pdf",
     "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-01T13:55:03",
+    "ringkas": "Pemanggilan resmi RUPSLB UNSP terbit 1 Desember, menambahkan agenda persetujuan peningkatan modal dasar selain penambahan usaha CPKO dan gas.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_UNSP_E002_ef0de68a-099c-44ee-a955-f3b413706a02-20261201135504.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-16T15:06:19",
+  "diperbarui": "2026-12-01T13:55:03",
   "jadwal": [
-   {
-    "tanggal": "2026-11-24",
-    "acara": "Batas usulan agenda pemegang saham diterima direksi"
-   },
    {
     "tanggal": "2026-11-30",
     "acara": "Tanggal DPS pemegang saham berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-01",
-    "acara": "Batas akhir pemanggilan resmi RUPSLB diumumkan"
+    "acara": "Pemanggilan resmi RUPSLB diterbitkan"
    },
    {
     "tanggal": "2026-12-23",

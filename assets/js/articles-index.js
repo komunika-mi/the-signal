@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk POST Tahap II Seri A-C6: [Gagal Bayar] Kupon Rp11,66 Miliar",
+  "deck": "Pos Indonesia menunda pembayaran kupon ke-6 Sukuk Ijarah Tahap II senilai Rp11,66 miliar yang jatuh tempo 27 November 2026 karena kondisi kas belum memungkinkan.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_65414118-77fb-497b-a877-b5adbc4ad9bf-20261201134305.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-post-2025-ekuitas-anjlok-95-jadi-rp85-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan POST 2025: [Ekuitas Anjlok] 95% jadi Rp85,6 Miliar",
+  "deck": "Laporan keuangan audit 2025 Pos Indonesia mencatat ekuitas tersisa Rp85,64 miliar, susut dari Rp1,89 triliun, seiring rugi bersih melebar jadi Rp1,53 triliun.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Pos Indonesia",
+   "laporan keuangan",
+   "ekuitas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_2b2947a2-f1e4-48b8-a701-610438ea327b-20261201134237.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bps-catat-deflasi-0-04-di-november-2026",
   "category": "Makroekonomi",
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
@@ -5989,15 +6021,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-spma-26-november-laba-9-bulan-turun-7-4",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik SPMA 26 November: Laba 9 Bulan [Turun] 7,4%",
-  "deck": "Suparma (SPMA) gelar paparan publik 26 November 2026. Laba 9 bulan 2026 turun 7,4% jadi Rp63,4 miliar akibat rugi kurs, saham beredar melonjak 30%.",
+  "title": "Paparan Publik SPMA: Kas [Pulih] ke Rp203,1 Miliar per Oktober",
+  "deck": "Suparma (SPMA) ungkap dalam sesi tanya jawab paparan publik bahwa kas sempat turun 45,5% lalu pulih ke Rp203,1 miliar per Oktober 2026, melampaui posisi akhir 2025.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SPMA",
-   "Suparma Tbk",
    "Paparan Publik",
-   "Laporan Keuangan"
+   "Kas dan Likuiditas",
+   "Rugi Kurs"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_SPMA_E003_25b19e11-1d6d-4897-9bbe-22e014c3e418-20261123155314.pdf",
   "sourceLabel": "IDX"
@@ -6460,38 +6492,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/479766-ekonom-dasco-punya-modal-strategis-jadi-wapres-jaga-stabilitas-makroekonomi"
- },
- {
-  "slug": "indonesia-ue-teken-ieu-cepa-tarif-ekspor-turun-ke-nol-persen",
-  "category": "Global",
-  "title": "Indonesia-UE Teken IEU-CEPA, Tarif Ekspor Turun ke [Nol] Persen",
-  "deck": "Indonesia dan Uni Eropa menandatangani perjanjian dagang IEU-CEPA yang menghapus tarif atas lebih dari 90 persen produk, berlaku efektif 1 Januari 2027 jika ratifikasi rampung tepat waktu.",
-  "date": "22 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "tarif perdagangan",
-   "ratifikasi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7239/ieu-cepa-bebaskan-tarif-lebih-dari-90-komoditas-dagang-produk-padat-karya-nikmati-bea-masuk-0-ke-uni-eropa",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "lada-motasa-tertahan-di-taiwan-bukan-lewat-ekspor-resmi",
-  "category": "Industri",
-  "title": "Lada Motasa [Tertahan] di Taiwan, Bukan Lewat Ekspor Resmi",
-  "deck": "PT Motasa Indonesia menjelaskan 24 kilogram produk Ladaku Merica Bubuk yang tertahan di Taiwan dikirim lewat trader, bukan jalur ekspor resmi perusahaan, sehingga tidak dilengkapi dokumen ekspor.",
-  "date": "22 November 2026",
-  "image": "assets/img/lada-motasa-tertahan-di-taiwan-bukan-lewat-ekspor-resmi.jpg",
-  "imageV": "mwrbntqh",
-  "tags": [
-   "ekspor lada",
-   "Taiwan",
-   "Motasa",
-   "keamanan pangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479704-produk-olahan-lada-tertahan-di-taiwan-motasa-jelaskan-persoalan-residu"
  }
 ];

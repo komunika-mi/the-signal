@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "HCBbrLGhV8s",
+  "title": "Pemprov Jakarta Dorong Sinergi Perusahaan dan RS Tekan Kecelakaan Kerja",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Pagi",
+  "summary": "Pemprov DKI Jakarta mendorong sinergi antara BUMN, BUMD, dan perusahaan swasta dengan rumah sakit serta puskesmas untuk menekan angka kecelakaan kerja di wilayah Jakarta.",
+  "takeaway": "Relevan bagi pelaku usaha karena menyangkut biaya kesehatan pekerja dan upaya menjaga produktivitas tenaga kerja."
+ },
+ {
   "id": "m3Pp0HJ9ii8",
   "title": "Kaleidoskop 2026: Uang Rakyat dalam Sorotan Parlemen",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Budidaya kelengkeng di Klaten, Jawa Tengah, membuka peluang usaha baru lewat konsep wisata petik buah langsung dari pohonnya.",
   "takeaway": "Kisah ini menunjukkan bagaimana diversifikasi usaha pertanian bisa menjadi sumber pendapatan tambahan bagi petani di desa."
- },
- {
-  "id": "nu6-E8p-O5w",
-  "title": "Indonesia dan Uni Eropa Teken Kerja Sama IEU CEPA dan IPA",
-  "category": "Global",
-  "program": "Kabar Siang",
-  "summary": "Indonesia dan Uni Eropa resmi menandatangani perjanjian kerja sama perdagangan dan investasi berkelanjutan, IEU CEPA dan IPA.",
-  "takeaway": "Perjanjian ini berpotensi membuka akses pasar yang lebih luas bagi produk Indonesia di Eropa."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "HCBbrLGhV8s",
+  "title": "Pemprov Jakarta Dorong Sinergi Perusahaan dan RS Tekan Kecelakaan Kerja",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Pagi",
+  "summary": "Pemprov DKI Jakarta mendorong sinergi antara BUMN, BUMD, dan perusahaan swasta dengan rumah sakit serta puskesmas untuk menekan angka kecelakaan kerja di wilayah Jakarta.",
+  "takeaway": "Relevan bagi pelaku usaha karena menyangkut biaya kesehatan pekerja dan upaya menjaga produktivitas tenaga kerja.",
+  "terbit": "2026-12-01T01:45:23+00:00"
+ },
+ {
   "id": "m3Pp0HJ9ii8",
   "title": "Kaleidoskop 2026: Uang Rakyat dalam Sorotan Parlemen",
   "category": "Makroekonomi",

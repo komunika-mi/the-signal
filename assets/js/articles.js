@@ -3,6 +3,180 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dematerialisasi-lpli-batas-konversi-sks-warkat-hingga-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "Dematerialisasi LPLI: [Batas] Konversi SKS Warkat hingga 6 Mei 2030",
+  "deck": "Star Pacific Tbk mewajibkan pemegang saham berbentuk warkat mengembalikan Surat Kolektif Saham ke PT Sharestar Indonesia untuk dikonversi jadi saham tanpa warkat, batas waktu 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T16:43:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_LPLI_E019_a0e5099c-f163-4ed0-a7d5-98f9b3619f79-20261201164320.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LPLI",
+  "tags": [
+   "LPLI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "Star Pacific Tbk (LPLI) mengumumkan pelaksanaan dematerialisasi saham sesuai Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas, yang berlaku sejak 6 Mei 2025. Perseroan dan pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS) wajib mengonversinya menjadi saham tanpa warkat dalam waktu lima tahun, yaitu paling lambat 6 Mei 2030. Pengumuman ini diterbitkan melalui surat bernomor S049/CS-SP/XII/2026 tertanggal 1 Desember 2026.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST milik KSEI dengan biaya konversi yang besarnya tergantung jumlah saham yang dikonversi. Bagi yang belum memiliki Sub Rekening Efek, saham akan ditempatkan di Rekening Titipan atas nama pemegang saham. Syaratnya menyerahkan SKS asli, salinan KTP dengan NIK yang sudah diperbarui atau paspor bagi warga negara asing, salinan NPWP, alamat email dan nomor telepon, serta membayar biaya dematerialisasi. Biro Administrasi Efek Perseroan, PT Sharestar Indonesia di Mega Kuningan, Jakarta Selatan, akan menerbitkan Single Investor Identification dan konfirmasi kepemilikan saham dalam dua hari kerja setelah dokumen lengkap diterima, setiap Senin sampai Jumat pukul 09.00 hingga 15.00 WIB.",
+   "Dokumen juga menjabarkan konsekuensi bila pemegang saham tidak mengurus konversi sampai batas waktu. Saham yang belum didematerialisasi akan dikategorikan sebagai aset tidak diklaim dan dipindahkan ke Rekening Titipan yang dikelola pihak yang ditunjuk OJK, dengan seluruh SKS lama dinyatakan tidak berlaku. Pemegang saham masih bisa mengajukan klaim kepemilikan lewat PT Sharestar Indonesia, tetapi penarikan saham dari rekening aset tidak diklaim itu hanya bisa diajukan pada periode 6 Mei 2035 sampai 6 Mei 2065. Selain itu, sesuai Pasal 13 POJK No. 9 Tahun 2025, saham warkat yang belum dikonversi setelah masa dematerialisasi berakhir tidak bisa diperjualbelikan baik di bursa maupun di luar bursa sampai proses konversinya selesai."
+  ],
+  "fotoAdegan": "A clerk sorting stacks of worn paper certificate binders on wooden shelves in a dim archival filing room",
+  "takeaway": "Laporan ini netral bagi fundamental Perseroan karena sifatnya memenuhi kewajiban regulasi POJK No. 9 Tahun 2025, bukan keputusan bisnis atau transaksi yang mengubah kondisi keuangan. Tidak ada pos kinerja seperti ekuitas, laba per saham, atau arus kas yang tersentuh, yang berubah justru status administrasi kepemilikan dan kemampuan dagang saham milik pemegang saham perorangan yang masih menyimpan warkat fisik, karena saham yang tidak dikonversi berisiko kehilangan likuiditas perdagangannya. Pemegang saham dengan SKS perlu memantau batas akhir dematerialisasi pada 6 Mei 2030, sebab setelah tanggal itu sahamnya bisa masuk kategori aset tidak diklaim dan baru bisa ditarik kembali pada periode 6 Mei 2035 sampai 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode penarikan saham dari rekening tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode penarikan saham dari rekening tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-interim-adro-efektif-9-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen Interim ADRO, Efektif 9 Des",
+  "deck": "Harga pelaksanaan dan rasio konversi waran ADROZPCG7A dan ADROZPCM7A disesuaikan menyusul dividen interim ADRO senilai US$350 juta, efektif 9 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T16:32:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ZP_E019_a142c226-421a-42c7-9cf5-6d58ba0b5bf7-20261201163203.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "ADRO",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP) mengumumkan penyesuaian syarat dan ketentuan dua waran terstruktur yang diterbitkannya, ADROZPCG7A dan ADROZPCM7A. Penyesuaian ini dilakukan menyusul pengumuman PT Alamtri Resources Indonesia Tbk (ADRO) pada 30 November 2026 mengenai pembagian dividen interim tahun buku 2026 senilai US$350 juta.",
+   "Sesuai Bagian 3.8 Prospektus waran tertanggal 11 April 2025 dan Term Sheet ADROZPCG7A serta ADROZPCM7A, harga pelaksanaan dan rasio konversi baru dihitung memakai rumus yang melibatkan harga perdagangan terakhir saham ADRO pada cum-date, nilai dividen tunai per saham, serta harga pelaksanaan dan rasio konversi lama sebelum pembagian dividen. Penyesuaian ini berlaku efektif pada tanggal ex-dividen, yaitu 9 Desember 2026 untuk transaksi di pasar reguler dan negosiasi, serta 11 Desember 2026 untuk pasar tunai.",
+   "Maybank Sekuritas selaku penerbit waran juga mencantumkan klausul bahwa penyesuaian dapat saja tidak dilakukan apabila, berdasarkan kebijakan penerbit sendiri dan tanpa kewajiban apa pun kepada pemegang waran, penerbit menilai penyesuaian tidak diperlukan."
+  ],
+  "fotoAdegan": "Coal conveyor belt loading onto a bulk carrier at a mining port terminal, overcast sky, workers in hi-vis vests",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas karena penyesuaian harga dan rasio waran murni mengikuti rumus baku yang sudah dipatok dalam prospektus sejak April 2025, bukan keputusan bisnis yang mencerminkan pandangan perusahaan terhadap kinerjanya sendiri. Yang tersentuh di sini adalah harga pelaksanaan waran, yakni harga yang harus dibayar pemegang waran untuk menukarnya jadi saham ADRO, dan rasio konversi, yakni jumlah saham ADRO yang bisa ditebus per satu waran. Keduanya perlu disesuaikan karena pembagian dividen tunai membuat harga saham ADRO secara teoritis turun sebesar nilai dividen per saham begitu ex-dividen, sehingga tanpa penyesuaian nilai waran bisa tergerus meski bukan karena kinerja ADRO. Yang perlu dipantau adalah tanggal efektif penyesuaian pada 9 Desember 2026 di pasar reguler dan negosiasi serta 11 Desember 2026 di pasar tunai, dan kemungkinan Maybank Sekuritas justru memutuskan tidak melakukan penyesuaian sama sekali, seperti pernah terjadi pada kasus dividen BBCA sebelumnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Penyesuaian waran efektif di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Penyesuaian waran efektif di pasar tunai"
+   }
+  ]
+ },
+ {
+  "slug": "penjelasan-volatilitas-cbpe-tak-ada-aksi-korporasi-baru",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Volatilitas CBPE: [Tak Ada] Aksi Korporasi Baru",
+  "deck": "Merespons surat Bursa soal lonjakan harga dan transaksi saham 18-26 November, CBPE sebut tidak ada informasi material baru dan pemegang saham utama belum berencana melepas sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T16:11:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CBPE_E023A_0924f534-67b6-4e76-8140-54c1781cd9b7-20261201161133.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBPE",
+  "tags": [
+   "CBPE",
+   "Citra Buana Prasida",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Citra Buana Prasida Tbk (CBPE) menjawab surat permintaan penjelasan dari Bursa Efek Indonesia bernomor S-14751/BEI.PP2/11-2026 terkait fluktuasi harga dan peningkatan aktivitas transaksi saham perseroan pada periode 18 sampai 26 November 2026. Dalam surat balasan bernomor 034/XII/CBP/CORSEC/2026 yang disampaikan 1 Desember 2026, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi harga saham maupun keputusan investasi pemodal, sesuai ketentuan POJK Nomor 31/POJK.04/2015 dan Peraturan Bursa Nomor I-E.",
+   "Perseroan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham, serta tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang yang dapat berdampak pada pencatatan sahamnya di Bursa. Poin yang paling konkret ada pada klarifikasi soal pemegang saham utama. Corporate secretary CBPE mengaku telah mengonfirmasi langsung ke pemegang saham utama, dan pemegang saham utama menyatakan akan tetap mempertahankan kepemilikannya serta belum memiliki rencana mengalihkan atau menjual sahamnya. Perseroan berjanji akan mengumumkan ke publik lewat jalur keterbukaan informasi OJK dan Bursa apabila rencana itu berubah di kemudian hari.",
+   "Surat penjelasan ini ditandatangani oleh Didi Omara atas nama manajemen PT Citra Buana Prasida Tbk yang berkantor di Komplek Paskal Hyper Square, Bandung. Surat disampaikan sebagai lampiran tunggal bersama dokumen pindaian permintaan Bursa, dan tidak memuat dokumen pendukung lain seperti rincian nama pemegang saham utama atau jumlah persentase kepemilikannya."
+  ],
+  "fotoAdegan": "Modern office tower facade in Bandung reflecting afternoon sunlight, quiet city traffic passing below",
+  "takeaway": "Penjelasan ini condong netral bagi CBPE karena tidak ada informasi baru yang terungkap, perseroan hanya menegaskan ulang bahwa tidak ada aksi korporasi atau transaksi tersembunyi di balik lonjakan harga dan volume sahamnya pekan lalu. Yang disentuh di sini adalah kepercayaan pasar terhadap struktur kepemilikan, bukan pos keuangan seperti ekuitas atau laba, karena pelaku pasar biasanya mencermati apakah pemegang saham utama berniat keluar setelah harga saham bergerak liar, dan jawaban CBPE menyatakan pemegang saham utama justru bertahan. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga dan volume transaksi saham CBPE benar-benar mereda setelah penjelasan ini disampaikan ke Bursa, dan apakah pemegang saham utama konsisten dengan pernyataannya jika suatu saat berubah pikiran, karena perseroan sendiri tidak memberi tenggat waktu pasti untuk itu.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-fast-pendapatan-naik-16-ekuitas-susut-40",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose FAST: Pendapatan Naik 16%, [Ekuitas] Susut 40%",
+  "deck": "Materi public expose PT Fast Food Indonesia Tbk (FAST) mencatat pendapatan 9M 2026 naik 16% menjadi Rp4,13 triliun, sementara ekuitas tergerus 39,9% menjadi Rp262 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T16:01:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FAST_E003_d033a277-2c84-4f21-8e72-97438d5d1b48-20261201160111.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FAST",
+  "tags": [
+   "FAST",
+   "Fast Food Indonesia",
+   "public expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Fast Food Indonesia Tbk (FAST), pemegang waralaba KFC dan Taco Bell di Indonesia, menyampaikan materi public expose tahunan yang akan digelar di Jakarta pada 4 Desember 2026. Dalam materi tersebut, perseroan membuka kinerja sembilan bulan pertama 2026 (9M 2026): pendapatan naik 16,0% menjadi Rp4,13 triliun dari Rp3,56 triliun pada periode sama tahun lalu. Laba bruto naik 9,0% menjadi Rp2,32 triliun, namun margin laba bruto turun dari 59,8% menjadi 56,2% karena beban pokok penjualan melonjak 26,4% menjadi Rp1,81 triliun, lebih cepat dari kenaikan pendapatan. Perseroan menyebut kenaikan harga bahan pangan dan pakan, pelemahan rupiah yang menambah biaya bahan baku impor serta kemasan, dan konsumen yang makin sensitif harga sebagai pemicunya.",
+   "Rugi usaha 9M 2026 tercatat Rp176 miliar, membaik 28% dari rugi Rp245 miliar pada 9M 2025, sementara beban operasional neto hanya naik 5,2% menjadi Rp2,499 triliun, lebih rendah dari laju pertumbuhan pendapatan. Rugi periode berjalan ikut membaik 10,9% menjadi Rp217 miliar. Untuk seluruh tahun 2026, manajemen memperkirakan pendapatan Rp5,61 triliun (naik 15% dari Rp4,88 triliun di 2025), dengan rugi usaha diperkirakan menyusut menjadi Rp284 miliar dan rugi bersih tahunan Rp362 miliar. Perseroan juga mencatat bahwa laba komprehensif 2025 yang tercatat positif Rp174 miliar sebenarnya mengandung surplus revaluasi tanah Rp535,6 miliar, sehingga tanpa surplus itu perseroan sejatinya membukukan rugi komprehensif Rp362 miliar pada 2025.",
+   "Dari sisi posisi keuangan per 30 September 2026, total aset naik 4,6% menjadi Rp5,178 triliun, terutama terkait proyek peternakan ayam terpadu JAI yang digadang memperkuat ketahanan pasokan dan stabilitas biaya. Liabilitas naik lebih tinggi, 8,9% menjadi Rp4,916 triliun, sementara ekuitas justru turun tajam 39,9% menjadi Rp262 miliar akibat rugi komprehensif periode berjalan. Dari sisi jaringan, jumlah gerai turun dari 690 menjadi 683 unit, terdiri dari 676 gerai KFC dan 7 gerai Taco Bell, dengan Jawa sebagai basis utama (390 gerai). Per 30 Oktober 2026, struktur pemegang saham FAST adalah PT Gelael Pratama 41,18%, PT Indoritel Makmur Internasional Tbk 37,51%, masyarakat 21,24%, dan saham treasuri 0,07%. Perseroan juga memaparkan rencana transformasi dari model quick service restaurant menjadi quick experience restaurant lewat empat pilar: pembaruan pengalaman digital, desain gerai baru, inovasi menu, serta identitas komunikasi baru."
+  ],
+  "fotoAdegan": "Employees preparing fried chicken orders behind a quick-service restaurant counter in a busy Indonesian shopping mall.",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham FAST, karena di balik perbaikan rugi usaha 28% dan pertumbuhan pendapatan 16%, ekuitas perseroan justru tergerus 39,9% menjadi hanya Rp262 miliar dalam sembilan bulan. Ekuitas adalah selisih antara aset dan utang perusahaan, berfungsi sebagai bantalan penyerap kerugian; ketika bantalan ini menyusut drastis sementara liabilitas membengkak menjadi Rp4,92 triliun, kemampuan perseroan menanggung kerugian lanjutan menjadi semakin terbatas. Sorotan lain adalah margin laba bruto yang masih tertekan akibat kenaikan harga bahan baku dan pelemahan rupiah, meski beban operasional berhasil ditekan tumbuh lebih lambat dari pendapatan. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada public expose 4 Desember 2026, serta laporan keuangan audit tahun penuh 2026 yang akan menunjukkan apakah target manajemen, rugi usaha Rp284 miliar dan rugi bersih Rp362 miliar, benar tercapai atau justru melebar.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 FAST di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-fire-7-desember-laba-balik-positif-rp2-56-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose FIRE 7 Desember: [Laba] Balik Positif Rp2,56 Miliar",
+  "deck": "FIRE membalik rugi Rp7,92 miliar jadi laba Rp2,56 miliar di sembilan bulan 2026, meski pendapatan turun dan kas menyusut tajam, materi dipaparkan dalam public expose 7 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T15:48:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FIRE_E003_8f16d1c4-9e79-42c9-8142-bfeacd065055-20261201154858.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FIRE",
+  "tags": [
+   "FIRE",
+   "batu bara",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Alfa Energi Investama Tbk (FIRE), perusahaan dagang batu bara yang tercatat di Bursa Efek Indonesia sejak 9 Juni 2017, akan menggelar Public Expose Tahunan 2026 pada Senin, 7 Desember 2026. Materi yang disiapkan perusahaan menunjukkan kinerja keuangan sembilan bulan yang berakhir 30 September 2026 berbalik dari rugi menjadi laba. Perseroan membukukan laba komprehensif Rp2,56 miliar, naik Rp10,48 miliar dibanding periode yang sama tahun 2025 yang masih merugi Rp7,92 miliar. Kenaikan laba ini terjadi di tengah pendapatan yang justru turun Rp12,19 miliar menjadi Rp218,20 miliar, dari sebelumnya Rp230,39 miliar. Susunan manajemen 2026 tercatat dengan Lyna sebagai Presiden Direktur, didampingi Teguh Budi Santosa dan Denny Fitria Ayu K sebagai Direktur, serta Aris Munandar sebagai Presiden Komisaris bersama Budi Kartika dan Herbert Darwin M Sitorus yang menjabat Komisaris Independen.",
+   "Penurunan pendapatan tersebut dipicu oleh pemotongan kuota produksi oleh pemerintah. Anak usaha Perseroan, PT Alfara Delta Persada yang menambang batu bara di Kecamatan Anggana, Kutai Kartanegara, Kalimantan Timur dengan luas area 2.089 hektare, awalnya mengajukan rencana produksi 690 ribu ton untuk 2026. Pemerintah hanya menyetujui 231 ribu ton di awal tahun, lalu menambah 50 ribu ton pada September 2026, sehingga total kuota produksi tahun ini menjadi 281 ribu ton. Akibatnya, volume penjualan batu bara Perseroan turun 97,72 ribu metrik ton menjadi 213,64 ribu metrik ton, dari 311,36 ribu metrik ton pada periode yang sama tahun sebelumnya. Perseroan juga menyebut biaya produksi naik karena skala produksi yang mengecil, harga solar yang melonjak dua kali lipat akibat kondisi geopolitik global, serta kontrak pasokan ke PLN dengan harga patokan US$70 per ton untuk kalori GAR 6322 yang kini berhadapan dengan biaya produksi yang lebih tinggi. Di sisi perdagangan batu bara, lambatnya proses restitusi pajak disebut turut menekan volume trading dan menggerus posisi kas lancar perusahaan.",
+   "Dari sisi posisi keuangan per 30 September 2026, jumlah aset Perseroan naik menjadi Rp374,77 miliar dari Rp334,66 miliar pada akhir 2025. Namun kas dan setara kas justru turun tajam menjadi Rp3,37 miliar, dari sebelumnya Rp11,09 miliar. Di sisi lain, utang bank jangka pendek melonjak menjadi Rp38,25 miliar dari hanya Rp3,19 miliar, sehingga total liabilitas naik menjadi Rp132,40 miliar dari Rp94,85 miliar. Jumlah ekuitas Perseroan tercatat relatif stabil, naik sedikit menjadi Rp242,37 miliar dari Rp239,81 miliar pada periode yang sama tahun sebelumnya.",
+   "Untuk tahun 2027, PT Alfara Delta Persada mengajukan permohonan kuota produksi yang lebih tinggi dari rencana revisi yang disetujui untuk 2026. Perseroan juga mengembangkan anak usaha PT Berkat Bara Jaya, yang sebelumnya mengurus izin pengangkutan dan penjualan golongan batuan, menjadi perusahaan trading batu agregat dan produk turunan lainnya. Unit ini disebut telah mulai menjalankan usaha trading batu agregat pada triwulan IV 2026. Di luar itu, Perseroan menyatakan mulai menjajaki diversifikasi usaha ke bidang alat berat maupun proyek-proyek non batu bara lainnya."
+  ],
+  "fotoAdegan": "Haul trucks loading coal at an open-pit mine in East Kalimantan, workers in hard hats, dusty haul road, overcast sky.",
+  "takeaway": "Laporan ini netral bagi FIRE: laba memang berbalik positif, tapi perbaikan itu diimbangi kenaikan utang jangka pendek yang tajam dan kas yang menipis, sehingga belum bisa dibaca sebagai perbaikan fundamental yang solid. Pos yang tersentuh di sini adalah arus kas dan beban bunga, dua hal yang dicermati pelaku pasar karena menunjukkan kemampuan perusahaan membayar kewajiban jangka pendeknya: kas perusahaan turun dari Rp11,09 miliar menjadi Rp3,37 miliar, sementara utang bank jangka pendek melonjak dari Rp3,19 miliar menjadi Rp38,25 miliar, yang berarti beban bunga ke depan juga ikut bertambah. Yang perlu dipantau berikutnya adalah materi lengkap yang dipaparkan dalam public expose tahunan pada Senin, 7 Desember 2026, termasuk kejelasan soal proses restitusi pajak yang menurut Perseroan masih lambat dan ikut menggerus kas, serta hasil pengajuan kuota produksi 2027 milik anak usaha ADP yang diharapkan lebih tinggi dari realisasi 2026.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 FIRE"
+   }
+  ]
+ },
+ {
   "slug": "surplus-dagang-ri-oktober-susut-jadi-us-1-65-miliar",
   "category": "Perdagangan",
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
@@ -55,6 +229,147 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Kenaikan nilai impor berarti belanja barang dari luar negeri bertambah besar dibanding bulan maupun tahun sebelumnya.",
   "bpsIndikator": "impor"
+ },
+ {
+  "slug": "akpi-public-expose-4-desember-laba-bersih-naik-ke-rp110-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "AKPI [Public Expose] 4 Desember: Laba Bersih Naik ke Rp110,7 Miliar",
+  "deck": "Materi paparan publik AKPI menunjukkan laba bersih sembilan bulan 2026 melonjak ke Rp110,7 miliar dari Rp3,2 miliar setahun sebelumnya, menjelang paparan publik 4 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T15:25:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AKPI_E003_5f9609eb-4592-4591-a5f4-5b8fd3afedb0-20261201152548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AKPI",
+  "tags": [
+   "AKPI",
+   "Argha Karya Prima",
+   "public expose",
+   "kemasan fleksibel"
+  ],
+  "body": [
+   "PT Argha Karya Prima Industry Tbk (AKPI) akan menggelar paparan publik tahunan pada Jumat, 4 Desember 2026, pukul 16.00 WIB, di Ruang Serbaguna kantor perusahaan di Citeureup, Bogor. Materi yang diserahkan ke Bursa Efek Indonesia menunjukkan penjualan bersih perusahaan produsen kemasan fleksibel ini sampai dengan September 2026 mencapai Rp2.770,9 miliar, naik 24,3 persen dari Rp2.230,0 miliar pada periode sama tahun lalu. Laba bersih melonjak ke Rp110,7 miliar dari hanya Rp3,2 miliar, sementara laba sebelum pajak naik dari Rp11,5 miliar menjadi Rp146,4 miliar. Marjin laba bruto turut membaik dari 10,4 persen menjadi 13,4 persen.",
+   "Dari sisi neraca, total aset AKPI per September 2026 tercatat Rp4.069,4 miliar, naik dari Rp3.637,1 miliar pada akhir 2025, sementara ekuitas bertambah menjadi Rp1.985,8 miliar dari Rp1.776,9 miliar. Rasio lancar perusahaan menguat ke 1,37 kali dari 1,15 kali, sedangkan rasio liabilitas terhadap ekuitas relatif stabil di 1,05 kali. Perusahaan yang memproduksi film kemasan BOPP, BOPET, dan CPP dengan kapasitas total 154.200 ton per tahun ini menjual produknya ke 63 negara di lima kawasan, dengan porsi penjualan domestik dan ekspor yang hampir seimbang. AKPI juga telah membagikan dividen tunai tahun buku 2025 sebesar Rp8,27 per saham pada Juli 2026.",
+   "Untuk tahun 2027, AKPI berencana mengalokasikan belanja modal rutin sebesar US$4 juta hingga US$5 juta untuk pemeliharaan mesin dan peralatan. Perusahaan juga melanjutkan persiapan ekspansi lini produksi BOPET berkapasitas 62.000 ton per tahun dengan estimasi investasi sekitar US$100 juta, termasuk penyiapan sumber pendanaannya. Selain itu, AKPI berencana memperluas pemasaran produk premium serta mencari sumber bahan baku dari luar negeri untuk mendapatkan harga yang lebih kompetitif dan pasokan yang lebih terjamin."
+  ],
+  "fotoAdegan": "Factory workers inspecting large rolls of clear plastic packaging film on an industrial production line, bright factory lighting.",
+  "takeaway": "Kinerja operasional AKPI jelas positif tahun ini, dengan laba bersih sembilan bulan 2026 melonjak jauh dari periode yang sama tahun lalu dan marjin laba bruto ikut membaik, meski labanya masih berangkat dari basis yang sangat kecil setelah perusahaan ini sempat merugi pada 2023. Yang perlu diperhatikan investor adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi bantalan kalau bisnis memburuk, yang naik dari Rp1.776,9 miliar menjadi Rp1.985,8 miliar berkat tambahan laba ditahan. Rasio utang terhadap ekuitas sendiri masih di level 1,05 kali, sehingga perusahaan tetap cukup bergantung pada utang untuk membiayai asetnya, apalagi rencana ekspansi lini BOPET senilai sekitar US$100 juta masih menunggu penyiapan pendanaan. Yang perlu dipantau berikutnya adalah hasil paparan publik pada 4 Desember 2026, terutama kejelasan sumber dana ekspansi BOPET tersebut dan apakah tren kenaikan laba ini bisa berlanjut sampai laporan keuangan penuh tahun 2026 terbit.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 AKPI"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-bnga-rp53-59-per-saham-cair-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BNGA Rp53,59 per Saham, [Cair] 16 Desember",
+  "deck": "CIMB Niaga membagikan dividen interim Rp53,59 per saham senilai sekitar Rp1,35 triliun, dibayarkan 16 Desember 2026 kepada pemegang saham per 11 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T15:13:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BNGA_E007_35776ce5-710d-4a5c-a78b-1f2b5658f552-20261201151351.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNGA",
+  "tags": [
+   "BNGA",
+   "dividen interim",
+   "CIMB Niaga",
+   "dividen tunai"
+  ],
+  "body": [
+   "PT Bank CIMB Niaga Tbk (BNGA) menjadwalkan pembagian dividen interim tahun buku 2026 sebesar Rp53,59 per saham. Keputusan ini disetujui Direksi dan disahkan Dewan Komisaris pada 27 November 2026, dengan menggunakan laporan keuangan kuartal III yang berakhir 30 September 2026 sebagai dasar perhitungan. Dividen ini berlaku untuk seluruh 25,14 miliar saham perseroan, baik kelas A maupun kelas B, dengan total dana yang dibagikan berkisar Rp1.347,37 miliar hingga Rp1.347,49 miliar, atau sekitar Rp1,35 triliun. Pembayaran dijadwalkan pada 16 Desember 2026 kepada pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 11 Desember 2026 pukul 16.00 WIB.",
+   "Perseroan menegaskan bahwa dividen interim ini nantinya akan diperhitungkan dan dikurangkan dari dividen final tahunan yang baru akan ditetapkan dalam Rapat Umum Pemegang Saham Tahunan (RUPST) setelah tahun buku 2026 berakhir. Dasar pembagiannya adalah laba bersih yang diatribusikan ke pemegang saham induk sebesar Rp4,49 triliun untuk periode sembilan bulan pertama 2026, dengan saldo laba ditahan yang tidak dibatasi penggunaannya sebesar Rp3,14 triliun dan total ekuitas perseroan Rp57,37 triliun.",
+   "Untuk mekanisme pasar, saham BNGA akan cum dividen di pasar reguler dan negosiasi pada 9 Desember 2026 lalu ex dividen sehari setelahnya, sementara di pasar tunai cum dividen berlaku hingga 11 Desember dan ex dividen mulai 14 Desember 2026. Pemegang saham tanpa warkat (scripless) akan menerima dividen otomatis melalui rekening efek di KSEI, sedangkan pemegang saham berbentuk warkat harus mengajukan klaim langsung ke Biro Administrasi Efek PT Bima Registra. Dividen ini dikenakan pajak sesuai aturan yang berlaku, dan bagi pemegang saham asing yang negaranya punya perjanjian penghindaran pajak berganda dengan Indonesia, pemotongan pajak bisa disesuaikan dengan tarif perjanjian itu asalkan dokumen domisili pajak diserahkan sebelum tenggat yang ditentukan KSEI. Jika dokumen itu belum diterima, pajak dipotong penuh sebesar 20 persen."
+  ],
+  "fotoAdegan": "Customers queuing at a bank teller counter inside a modern Indonesian branch, soft afternoon light, blurred signage in background",
+  "takeaway": "Pembagian dividen interim ini condong positif bagi pemegang saham karena nilainya, sekitar Rp1,35 triliun, berasal dari laba yang sudah benar-benar terbukti dihasilkan dalam sembilan bulan pertama 2026, bukan dari utang atau kas darurat. Yang tersentuh di sini adalah saldo laba ditahan dan ekuitas, yaitu dana milik pemegang saham yang selama ini disimpan di dalam perusahaan sebagai modal kerja bank. Dividen ini mengambil sekitar 30 persen dari laba bersih sembilan bulan sebesar Rp4,49 triliun, namun jumlahnya hanya sebagian kecil dari total ekuitas BNGA yang mencapai Rp57,37 triliun, sehingga pembagian ini tidak mengganggu kecukupan modal bank. Perlu diingat juga bahwa dividen interim ini bukan tambahan di luar jatah tahunan, karena nilainya nanti akan dipotong dari dividen final yang ditetapkan RUPST. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 11 Desember 2026, realisasi pembayaran pada 16 Desember 2026, serta keputusan RUPST di akhir tahun buku yang akan menentukan berapa total dividen tahunan setelah bagian interim ini diperhitungkan.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum dividen di pasar tunai dan recording date pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "inru-opini-tidak-wajar-rugi-semester-i-us-125-6-juta",
+  "category": "Aksi Korporasi",
+  "title": "INRU: Opini [Tidak Wajar], Rugi Semester I US$125,6 Juta",
+  "deck": "Auditor menyatakan opini tidak wajar atas laporan keuangan interim Toba Pulp Lestari karena ekuitasnya berubah jadi defisiensi modal US$105,7 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T15:01:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f203f829-b1fd-480f-a27c-115083a0696e-1/FinancialStatement-2026-II-INRU.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INRU",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "opini tidak wajar",
+   "going concern"
+  ],
+  "body": [
+   "Toba Pulp Lestari Tbk (INRU) melaporkan rugi bersih US$125,6 juta untuk semester pertama 2026, jauh lebih besar dibanding rugi US$8,3 juta pada periode yang sama tahun lalu. Auditor independen, KAP Antadaya, Helmiansyah dan Yassirli melalui partner audit Yassirli, CPA, menyatakan kesimpulan tidak wajar atas laporan keuangan interim ini per 30 Juni 2026, dalam laporan review yang terbit 30 November 2026.",
+   "Opini tidak wajar itu didasarkan pada dua masalah utama. Pertama, pencabutan Perizinan Berusaha Pemanfaatan Hutan (PBPH) milik perusahaan oleh pemerintah pada 26 Januari 2026 membuat Toba Pulp Lestari tidak lagi bisa memperoleh pasokan kayu eukaliptus, bahan baku utama produksinya, dari areal hutannya sendiri. Per 30 Juni 2026, liabilitas jangka pendek perusahaan melampaui aset lancarnya sebesar US$28,2 juta, akumulasi kerugian mencapai US$798,1 juta, dan ekuitas perusahaan berubah menjadi defisiensi modal sebesar US$105,7 juta. Auditor mencatat direksi tidak memiliki rencana usaha untuk mengatasi masalah ini. Kedua, perusahaan menerima dana darurat sebesar US$15,5 juta dari Allied Hill Limited, pemegang saham pengendalinya, tetapi tidak memenuhi kewajiban pelaporan transaksi afiliasi sesuai POJK No. 42/POJK.04/2020 dan transaksi material sesuai POJK No. 17/POJK.04/2020.",
+   "Dalam surat terpisah ke Bursa Efek Indonesia, manajemen menjelaskan penyebab penurunan total aset yang melebihi 20 persen tersebut. Total aset perusahaan turun 29,7 persen menjadi US$288,3 juta per 30 Juni 2026 dari US$410,1 juta pada akhir 2025. Aset lancar turun 47,72 persen menjadi US$23,6 juta, terutama karena pembentukan penyisihan kerugian piutang usaha senilai US$10,3 juta akibat piutang yang telah lewat jatuh tempo dan belum tertagih, serta persediaan barang jadi yang turun menjadi nol dari sebelumnya US$10,3 juta setelah perusahaan menghentikan aktivitas produksi. Aset tidak lancar turun 27,49 persen menjadi US$264,7 juta, didorong oleh pencatatan rugi penurunan nilai aset biologis atau tanaman hutan senilai US$123,7 juta sebagai dampak langsung dari pencabutan izin PBPH.",
+   "Rugi bersih per saham dasar tercatat US$0,089262 untuk semester ini, naik tajam dari US$0,005962 pada semester I 2025, dari total 1.388.883.283 saham yang telah diterbitkan dan disetor penuh dengan nilai nominal Rp1.000 per saham."
+  ],
+  "fotoAdegan": "A deserted pulp mill timber yard with stacked eucalyptus logs and idle machinery under an overcast Sumatran sky.",
+  "takeaway": "Laporan ini jelas negatif bagi Toba Pulp Lestari, karena auditor sampai pada kesimpulan tidak wajar, bentuk opini paling buruk yang jarang dikeluarkan, disertai peringatan tegas soal kelangsungan usaha. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih perusahaan setelah dikurangi utang: modal itu sudah berubah jadi defisiensi sebesar US$105,7 juta, artinya kerugian yang menumpuk selama ini sudah melebihi seluruh modal yang disetor pemegang saham, sehingga kekayaan bersih perusahaan di atas kertas menjadi negatif. Rugi bersih per saham juga melonjak dari US$0,006 menjadi US$0,09 dalam setahun, bukan karena jumlah saham bertambah, melainkan karena kerugian bersihnya yang jauh lebih besar. Yang perlu dipantau pemegang saham selanjutnya adalah apakah manajemen akhirnya menyusun rencana usaha untuk mengatasi hilangnya pasokan kayu eukaliptus akibat pencabutan izin hutan, sebab dokumen ini secara eksplisit menyebut direksi belum memiliki rencana tersebut, serta bagaimana penyelesaian transaksi dana darurat dari pemegang saham pengendali Allied Hill Limited yang menurut auditor belum memenuhi aturan OJK soal transaksi afiliasi.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+ },
+ {
+  "slug": "public-expose-mdln-rugi-bersih-rp908-69-miliar-di-9m26",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MDLN: [Rugi] Bersih Rp908,69 Miliar di 9M26",
+  "deck": "Materi Public Expose Tahunan 2026 MDLN menunjukkan ekuitas turun dari Rp3,74 triliun ke Rp2,95 triliun dan rugi bersih Rp908,69 miliar pada sembilan bulan 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T14:56:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_MDLN_E003_f14b725d-924b-4b7f-b841-bc5d2e5431ed-20261201145633.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDLN",
+  "tags": [
+   "MDLN",
+   "Modernland Realty",
+   "Public Expose",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Modernland Realty Tbk. (MDLN) menyampaikan materi Pemaparan Publik atau Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 1 Desember 2026, merujuk pada rencana yang sudah diberitahukan lewat surat bernomor 051/MDLN-CORSEC/XI/26 tertanggal 20 November 2026. Materi itu memuat kinerja keuangan sembilan bulan 2026 yang memburuk dibanding periode yang sama tahun lalu. Pendapatan perusahaan turun dari Rp703,43 miliar menjadi Rp554,10 miliar, dan laba kotor ikut turun dari Rp348,65 miliar menjadi Rp286,97 miliar. Secara keseluruhan, perusahaan mencatat rugi bersih Rp908,69 miliar pada sembilan bulan 2026, berbalik dari laba bersih Rp444,60 miliar pada periode yang sama tahun 2025.",
+   "Posisi keuangan perusahaan juga melemah. Total ekuitas, yaitu kekayaan bersih yang menjadi hak pemegang saham setelah dikurangi utang, turun dari Rp3,74 triliun pada akhir 2025 menjadi Rp2,95 triliun pada September 2026. Sebaliknya, total liabilitas atau utang perusahaan naik dari Rp9,71 triliun menjadi Rp10,33 triliun, sementara total aset turun tipis dari Rp13,45 triliun menjadi Rp13,28 triliun. Dokumen itu juga menyebut pendapatan operasi lainnya yang anjlok dari Rp1,19 triliun pada sembilan bulan 2025 menjadi hanya Rp85,90 miliar pada sembilan bulan 2026, yang membuat perusahaan berbalik dari untung usaha Rp731,61 miliar menjadi rugi usaha Rp519,46 miliar. Beban keuangan, yaitu biaya bunga dan sejenisnya, juga naik dari Rp280,52 miliar menjadi Rp393,90 miliar.",
+   "Di luar angka keuangan, materi itu juga memaparkan kinerja pemasaran properti Modernland. Perseroan meluncurkan proyek hunian Neo Pasadena di kawasan Kota Modern, Tangerang, yang sudah terjual 90 persen sampai kuartal ketiga 2026, serta Teratai Indah Residence di Cikande berupa rumah subsidi dua lantai yang ditujukan bagi pekerja di sekitar kawasan industri. Materi tersebut juga mencantumkan susunan Dewan Komisaris yang dipimpin Dharma Mitra sebagai Komisaris Utama, serta Dewan Direksi yang dipimpin William Honoris sebagai Direktur Utama."
+  ],
+  "fotoAdegan": "Workers constructing a row of two-storey subsidized houses on a cleared plot near an industrial estate, midday light.",
+  "takeaway": "Laporan ini condong negatif bagi Modernland Realty, karena perusahaan berbalik dari untung jadi buntung dan modal pemegang sahamnya menyusut dalam sembilan bulan terakhir. Pos yang paling kentara tersentuh adalah ekuitas, yaitu selisih antara total harta dan utang perusahaan, yang turun dari Rp3,74 triliun jadi Rp2,95 triliun, serta laba bersih yang berbalik dari untung Rp444,60 miliar jadi rugi Rp908,69 miliar, tanda bahwa sebagian modal pemegang saham sudah terpakai menutup kerugian. Beban bunga pinjaman juga naik dari Rp280,52 miliar jadi Rp393,90 miliar, menambah tekanan di sisi pengeluaran. Perlu dicatat, pembengkakan rugi ini sebagian dipicu hilangnya pendapatan operasi lainnya yang tahun lalu sempat melonjak sampai Rp1,19 triliun, kemungkinan dari transaksi satu kali yang tidak berulang tahun ini, sehingga perbandingannya tidak sepenuhnya mencerminkan bisnis inti yang memburuk sedalam itu. Yang perlu dipantau selanjutnya adalah forum Public Expose Tahunan 2026 itu sendiri, tempat manajemen biasanya diminta menjelaskan langsung pembalikan dari laba ke rugi ini kepada investor dan analis.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
  },
  {
   "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
@@ -1240,8 +1555,8 @@ var ARTICLES = [
  {
   "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
   "category": "Aksi Korporasi",
-  "title": "ASBI Jual Saham BGL Rp145,6 Miliar ke SIT, [Afiliasi]",
-  "deck": "ASBI sepakat menjual 99,83% saham PT Bintang Graha Loka ke PT Samudera Indonesia Tangguh, pihak terafiliasi, senilai Rp145,57 miliar; Rp85 miliar sudah cair.",
+  "title": "ASBI Perkuat Modal: [Pinjaman Subordinasi] Rp23 Miliar Tunggu OJK",
+  "deck": "ASBI konfirmasi terima Rp85 miliar dari penjualan 99,83% saham BGL ke SIT senilai Rp145,33 miliar, serta ungkap pinjaman subordinasi Rp23 miliar dari pengendali Srihana Utama yang menunggu OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T19:28:10",
@@ -1250,25 +1565,25 @@ var ARTICLES = [
   "emiten": "ASBI",
   "tags": [
    "ASBI",
-   "transaksi afiliasi",
-   "HMETD",
-   "divestasi aset"
+   "BGL",
+   "SIT",
+   "pinjaman subordinasi"
   ],
   "body": [
-   "PT Asuransi Bintang Tbk (ASBI) menandatangani Perjanjian Bersama pada 30 November 2026 dengan PT Samudera Indonesia Tangguh (SIT) untuk menjual 599 saham PT Bintang Graha Loka (BGL), setara 99,83 persen dari seluruh saham BGL yang beredar. BGL adalah pemilik tanah dan bangunan di Jalan RS Fatmawati No. 32, Jakarta Selatan, yang sebagian ditempati ASBI sebagai kantor. Harga jual beli disepakati Rp145.570.610.000, mengacu pada penilaian internal oleh Kantor Jasa Penilai Publik Sugianto Prasodjo dan Rekan atas nilai saham BGL per 31 Juli 2026. Apabila diminta SIT atau regulator, ASBI akan menunjuk penilai independen terdaftar Otoritas Jasa Keuangan untuk menilai ulang, dan harga akan disesuaikan lewat pembayaran akhir.",
-   "SIT tercatat sebagai pemegang 0,01 persen saham ASBI, dan keduanya terafiliasi lewat PT Ngrumat Bondo Utomo yang menjadi pemegang saham utama ASBI dengan 25,06 persen sekaligus pemegang saham utama SIT dengan 37,845 persen. Bani Maulana Mulia menjabat Direktur Utama SIT dan juga Direktur PT Ngrumat Bondo Utomo. Karena itu transaksi ini digolongkan sebagai transaksi afiliasi, sekaligus transaksi material karena nilainya mencapai 31,6 persen dari ekuitas ASBI menurut laporan keuangan konsolidasian audit per 31 Desember 2025. Pembayaran dilakukan dua tahap: Rp85.000.000.000 sudah diterima ASBI pada tanggal penandatanganan, sedangan sisanya Rp60.570.610.000 dibayar saat akta jual beli ditandatangani di hadapan notaris, paling lambat 30 Juni 2027.",
-   "Pemindahan hak atas saham baru berlaku setelah sejumlah syarat terpenuhi: persetujuan korporasi dan izin lain paling lambat 30 Mei 2027, pengumuman rencana pengambilalihan BGL, persetujuan RUPS BGL, uji tuntas SIT yang memuaskan dalam jangka waktu 90 hari sejak 30 November 2026 hingga 28 Februari 2027, serta tidak adanya keberatan regulator. SIT berhak membatalkan perjanjian sampai akta ditandatangani; jika dibatalkan, ASBI mengembalikan dana tahap pertama dalam 14 hari tanpa bunga, kecuali kedua pihak menyepakati jalur lain, yaitu menjadikan dana itu sebagai setoran SIT dalam penambahan modal lewat Hak Memesan Efek Terlebih Dahulu (HMETD) di ASBI, dengan jumlah saham dan harga pelaksanaan yang akan ditetapkan serta diumumkan belakangan.",
-   "Transaksi ini merupakan bagian dari langkah penguatan keuangan ASBI yang disetujui RUPSLB pada 30 September 2026 untuk pelepasan aset. Setelah transaksi selesai, kas ASBI bertambah Rp85 miliar, penyertaan di BGL diganti kas sebesar harga jual yang sekitar Rp4,73 miliar lebih tinggi dari nilai buku per 31 Desember 2025, dan laporan keuangan BGL tidak lagi dikonsolidasikan ke ASBI. ASBI tetap menempati kantornya di lokasi tersebut berdasarkan perjanjian sewa dengan BGL yang telah diperpanjang untuk lima tahun ke depan."
+   "PT Asuransi Bintang Tbk (ASBI) mengonfirmasi melalui siaran pers 1 Desember 2026 bahwa penjualan 99,83 persen saham anak usahanya, PT Bintang Graha Loka (BGL), kepada PT Samudera Indonesia Tangguh (SIT) merupakan bagian dari rangkaian penguatan keuangan yang telah berjalan sejak perusahaan mengumumkan dugaan penyalahgunaan dana investasi pada Agustus 2026. ASBI telah menerima Rp85 miliar sebagai pembayaran tahap pertama dari total harga jual Rp145,33 miliar untuk BGL, pemilik gedung kantor ASBI di Jalan RS Fatmawati, Jakarta Selatan.",
+   "Dalam dokumen yang sama, ASBI juga mengungkap dua langkah penopang modal lain yang belum pernah diumumkan secara eksplisit sebelumnya: pengalihan aset properti di Surabaya kepada salah satu anak usaha dalam kelompok SIT, dan pinjaman subordinasi, yaitu utang yang hak pembayarannya diletakkan di belakang utang biasa sehingga oleh regulator asuransi lazim dihitung sebagai modal pelengkap, senilai Rp23 miliar dari PT Srihana Utama, pemegang saham pengendali ASBI. Pinjaman itu saat ini masih menunggu persetujuan Otoritas Jasa Keuangan (OJK).",
+   "Sisa pembayaran penjualan BGL sebesar Rp60,33 miliar akan dibayar saat akta jual beli saham ditandatangani di hadapan notaris, setelah SIT menyelesaikan uji tuntas dan seluruh persetujuan yang diwajibkan diperoleh. Dana Rp85 miliar yang sudah diterima ASBI punya dua kemungkinan: menjadi bagian dari harga jual BGL, atau dialihkan menjadi setoran SIT dalam penambahan modal ASBI lewat Hak Memesan Efek Terlebih Dahulu (HMETD), yakni penerbitan saham baru dengan hak membeli lebih dulu bagi seluruh pemegang saham lama. Jika opsi HMETD dipilih, pelaksanaannya baru berjalan setelah mendapat persetujuan RUPS dan pernyataan pendaftaran efektif dari OJK.",
+   "Transaksi BGL ini merupakan kelanjutan dari program pelepasan aset yang disetujui RUPSLB ASBI pada 30 September 2026, dan sebelumnya juga membuat ASBI mengubah aset properti menjadi kas agar struktur asetnya lebih likuid dan sesuai kebutuhan usaha asuransi. Kegiatan usaha ASBI tetap berjalan seperti biasa, dan perusahaan tetap berkantor di lokasi yang sama berdasarkan perjanjian sewa dengan BGL yang telah diperpanjang lima tahun."
   ],
   "fotoAdegan": "A multi-story office building facade along a busy South Jakarta street, pedestrians and taxis passing under midday sunlight.",
-  "takeaway": "Transaksi ini kami nilai netral bagi fundamental ASBI: ada sisi baik berupa tambahan kas dan untung tipis dari penjualan aset properti, tapi hasil akhirnya masih bergantung pada uji tuntas dan bisa berujung pada penerbitan saham baru yang menambah jumlah saham beredar. Pos yang tersentuh adalah kas dan ekuitas: kas ASBI bertambah Rp85 miliar begitu perjanjian ditandatangani, dan bila jalur HMETD (penambahan modal dengan hak membeli saham baru lebih dulu untuk pemegang saham lama) yang dipakai, ekuitas akan bertambah karena ada suntikan modal, tapi jumlah saham beredar juga naik sehingga laba per saham ke depan bisa terbagi ke lebih banyak lembar saham, alias terdilusi. Karena SIT terafiliasi dengan pemegang saham utama ASBI lewat PT Ngrumat Bondo Utomo, harga jual saat ini berasal dari penilaian internal perusahaan, bukan otomatis dari penilai independen yang terdaftar di OJK, meski ada opsi penilaian ulang jika diminta. Yang perlu dipantau berikutnya adalah batas akhir uji tuntas SIT pada 28 Februari 2027, batas persetujuan korporasi pada 30 Mei 2027, dan penandatanganan akta jual beli paling lambat 30 Juni 2027, karena ketiga tanggal itu menentukan apakah transaksi ini benar-benar berjalan atau justru berujung pada rights issue.",
+  "takeaway": "Kami nilai perkembangan ini netral, karena arus kas yang masuk dan dukungan pemegang saham yang terus berlanjut belum bisa dibaca sebagai kepastian pemulihan, mengingat rangkaian penopang modal ini justru lahir dari dugaan penyalahgunaan dana investasi pada Agustus 2026 yang baru terungkap lewat dokumen ini. Pos yang tersentuh ada tiga: kas ASBI bertambah Rp85 miliar dari pembayaran tahap pertama, ekuitas berpotensi naik lewat pinjaman subordinasi Rp23 miliar dari PT Srihana Utama begitu OJK merestui, dan jumlah saham beredar yang bisa bertambah kalau opsi HMETD benar dipilih untuk dana Rp85 miliar itu, yang pada akhirnya membagi laba per saham ke lebih banyak lembar saham. Yang perlu dipantau berikutnya adalah persetujuan OJK atas pinjaman subordinasi Rp23 miliar tersebut, selain tiga tenggat yang sudah berjalan: akhir uji tuntas SIT pada 28 Februari 2027, batas persetujuan korporasi pada 30 Mei 2027, dan penandatanganan akta jual beli paling lambat 30 Juni 2027.",
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material",
   "jadwal": [
    {
     "tanggal": "2026-11-30",
-    "acara": "Penandatanganan Perjanjian Bersama penjualan saham BGL ke SIT"
+    "acara": "Penandatanganan Kesepakatan Bersama penjualan saham BGL ke SIT"
    },
    {
     "tanggal": "2027-02-28",
@@ -1282,7 +1597,16 @@ var ARTICLES = [
     "tanggal": "2027-06-30",
     "acara": "Batas akhir akta jual beli saham dan pelunasan sisa pembayaran"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T15:04:31",
+    "ringkas": "ASBI ungkap pinjaman subordinasi Rp23 miliar dari pengendali Srihana Utama dan riwayat pengalihan aset Surabaya ke SIT, menunggu restu OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ASBI_E019_eaa2692a-895d-4d6c-9fc8-d3b8d01cfaee-20261201150433.pdf",
+    "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material"
+   }
+  ],
+  "diperbarui": "2026-12-01T15:04:31"
  },
  {
   "slug": "nelayan-usul-ekspor-benih-lobster-lewat-danantara",
@@ -10577,8 +10901,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wows-2026-target-pendapatan-rp228-74-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WOWS 2026: [Target] Pendapatan Rp228,74 Miliar",
-  "deck": "Materi Public Expose Tahunan PT Ginting Jaya Energi Tbk menargetkan pendapatan Rp228,74 miliar dan laba usaha Rp13,5 miliar pada 2026, naik dari realisasi 2025.",
+  "title": "Public Expose WOWS 26 November: [Laba Usaha Q3] Jadi Rugi Rp6,87 M",
+  "deck": "Hasil Public Expose WOWS 26 November 2026: laba usaha sembilan bulan 2026 berbalik rugi Rp6,87 miliar dari untung Rp4,72 miliar tahun sebelumnya, dipicu kewajiban pajak.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T17:59:06",
@@ -10589,19 +10913,28 @@ var ARTICLES = [
    "WOWS",
    "Public Expose",
    "Ginting Jaya Energi",
-   "Jasa Migas"
+   "Laba Usaha"
   ],
   "body": [
-   "PT Ginting Jaya Energi Tbk (WOWS), perusahaan jasa perawatan sumur minyak dan gas yang beroperasi di Sumatera Selatan dan Jambi, menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 23 November 2026. Materi tersebut memuat kinerja keuangan, tantangan usaha, strategi, serta target 2026, menyusul surat rencana penyelenggaraan paparan publik yang telah dikirim lebih dulu pada 12 November 2026.",
-   "Berdasarkan materi itu, pendapatan usaha Perseroan pada 2025 tercatat Rp227,38 miliar, naik dari Rp181,66 miliar pada 2024. Hingga September 2026, pendapatan usaha sudah mencapai Rp193,80 miliar, juga naik dari Rp166,93 miliar pada periode yang sama tahun 2025. Laba usaha melonjak dari Rp3,02 miliar pada 2024 menjadi Rp13,34 miliar pada 2025, membuat margin laba usaha naik dari 1,66 persen menjadi 5,87 persen. Namun EBITDA pada kuartal III 2026 tercatat Rp28,53 miliar, lebih rendah dibandingkan Rp31,81 miliar pada kuartal III 2025.",
-   "Untuk tahun 2026, Perseroan menargetkan pendapatan usaha Rp228,74 miliar dan laba usaha Rp13,5 miliar, dengan margin laba usaha 5,90 persen. Target itu disertai rencana menurunkan rata rata unit rig yang dioperasikan dari 9 unit menjadi 8 unit. Manajemen menyebut tiga tantangan utama sepanjang 2025, yaitu biaya operasional dan perawatan rig yang meningkat, tuntutan standar keselamatan kerja yang makin tinggi, serta kendala akses jalan di area kerja. Sebagai strategi, Perseroan berfokus menaikkan tingkat utilisasi unit rig, mengevaluasi tarif kontrak secara bertahap, serta mengutamakan kontrak jangka panjang dengan rata rata durasi 2 tahun 6 bulan agar pendapatan lebih stabil.",
-   "Materi tersebut juga memuat profil Perseroan yang berdiri pada 11 Maret 2011 dan tercatat di Bursa Efek Indonesia sejak 9 November 2019, kini mengoperasikan 10 unit rig di wilayah kerja Pendopo, Adera, Prabumulih, dan Ramba di Sumatera Selatan, serta Jambi. Jajaran direksi yang disebutkan mencakup Jimmy Hidayat, Tommy Hidayat, Welly Sugharto, dan Linford Putra Cendana, didampingi dewan komisaris yang terdiri dari Satoto Agustono, Eddy Hidayat Lim, dan Tantowi Hidayat."
+   "PT Ginting Jaya Energi Tbk (WOWS) melaporkan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 1 Desember 2026, menyusul penyelenggaraan acara pada Kamis, 26 November 2026 secara daring dan luring yang diikuti sembilan peserta dari kalangan publik, tidak termasuk jajaran manajemen dan karyawan Perseroan. Dalam sesi tanya jawab, manajemen mengonfirmasi bahwa laba usaha Perseroan untuk periode sembilan bulan hingga September 2026 berbalik menjadi rugi Rp6,87 miliar, dari sebelumnya untung Rp4,72 miliar pada periode yang sama tahun 2025, meski pendapatan usaha di periode itu justru naik sekitar 16 persen dari Rp166,93 miliar menjadi Rp193,80 miliar.",
+   "Direktur Utama Jimmy Hidayat menjelaskan bahwa kerugian usaha itu dipicu oleh kewajiban setoran pajak yang harus dibayarkan Perseroan, bukan karena kinerja operasional yang memburuk. Manajemen juga menyebut jumlah rig yang beroperasi justru bertambah dari 9 unit pada 2025 menjadi 10 unit pada 2026, seiring naiknya utilisasi rig dan nilai kontrak. Soal perbedaan angka laba yang dipertanyakan peserta, manajemen mengklarifikasi bahwa angka laba komprehensif, yang sudah memasukkan pos di luar kegiatan inti usaha, berbeda dari laba usaha yang murni mencerminkan hasil dari kegiatan operasional rig.",
+   "Secara tahunan, pendapatan usaha Perseroan pada 2025 tercatat Rp227,38 miliar, naik dari Rp181,66 miliar pada 2024, dengan laba usaha melonjak dari Rp3,02 miliar menjadi Rp13,34 miliar sehingga margin laba usaha naik dari 1,66 persen menjadi 5,87 persen. Untuk tahun 2026, Perseroan masih menargetkan pendapatan usaha Rp228,74 miliar dan laba usaha Rp13,5 miliar dengan margin 5,90 persen, target yang kini lebih menantang untuk dicapai setelah laba usaha sembilan bulan pertama justru negatif.",
+   "PT Ginting Jaya Energi Tbk adalah perusahaan jasa perawatan sumur minyak dan gas yang berdiri pada 11 Maret 2011 dan tercatat di Bursa Efek Indonesia sejak 9 November 2019, beroperasi di wilayah kerja Pendopo, Adera, Prabumulih, dan Ramba di Sumatera Selatan serta di Jambi. Dalam acara Public Expose, Perseroan diwakili antara lain oleh Komisaris Utama Eddy Hidayat Lim, Direktur Utama Jimmy Hidayat, Komisaris Tantowi Hidayat, Komisaris Independen Linford Putra Cendana, Komite Audit Richard Leonardus, dan Corporate Secretary Junes."
   ],
   "fotoAdegan": "Workover rig towers standing at a jungle-edge oil field in South Sumatra, technicians in safety gear near steel pipes, overcast afternoon light.",
-  "takeaway": "Materi ini condong positif karena menunjukkan tren perbaikan kinerja yang cukup konsisten, pendapatan usaha naik lebih dari 25 persen dari 2024 ke 2025 dan margin laba usaha ikut membesar dari 1,66 persen menjadi 5,87 persen, sementara target 2026 mematok pendapatan dan laba usaha yang lebih tinggi lagi. Pos yang tersentuh adalah laba usaha dan margin laba usaha, yakni perbandingan antara laba dari kegiatan inti bisnis dengan total pendapatan, yang mencerminkan seberapa efisien Perseroan mengelola biaya operasional rig dibanding pendapatan yang masuk. Catatan kehati-hatiannya, EBITDA atau laba sebelum bunga, pajak, dan penyusutan pada kuartal III 2026 justru turun menjadi Rp28,53 miliar dari Rp31,81 miliar setahun sebelumnya meski pendapatan periode itu naik, tanda biaya operasional ikut terkerek seperti yang disebut Perseroan sendiri sebagai tantangan. Yang perlu dipantau berikutnya adalah realisasi kinerja sepanjang 2026 dibandingkan target resminya, yakni pendapatan Rp228,74 miliar dan laba usaha Rp13,5 miliar, serta rencana penurunan jumlah rig yang dioperasikan dari 9 menjadi 8 unit yang bisa menjadi sinyal konsolidasi kapasitas.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil public expose ini condong negatif bagi WOWS karena untuk kali pertama terkonfirmasi bahwa laba usaha sembilan bulan 2026 berbalik menjadi rugi Rp6,87 miliar, padahal pendapatan usaha di periode yang sama naik sekitar 16 persen, tanda biaya dan beban membengkak lebih cepat dari pertumbuhan pendapatan. Pos yang tersentuh adalah laba usaha, yaitu selisih antara pendapatan dan beban dari kegiatan inti perusahaan yang jadi ukuran utama efisiensi operasional rig, dan manajemen membedakannya dari laba komprehensif yang sudah memasukkan pos-pos lain sehingga angkanya bisa tampak berbeda di slide yang berlainan. Yang perlu dipantau berikutnya adalah apakah Perseroan bisa membalikkan kerugian usaha itu di kuartal IV 2026 sehingga target laba usaha setahun Rp13,5 miliar masih bisa tercapai, serta kejelasan soal jumlah rig yang benar-benar dioperasikan karena manajemen menyebut sudah 10 unit pada 2026, bukan turun ke 8 unit seperti rencana awal yang pernah diumumkan.",
+  "sentimen": "negatif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T15:59:06",
+    "ringkas": "Public expose WOWS 26 November 2026: laba usaha sembilan bulan berbalik rugi Rp6,87 miliar dari untung Rp4,72 miliar setahun sebelumnya.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_WOWS_E003_080460a4-c06b-4ee9-af1e-c4845848dd8b-20261201155908.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-01T15:59:06"
  },
  {
   "slug": "okas-soal-volatilitas-saham-tak-ada-informasi-material",

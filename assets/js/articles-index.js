@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dematerialisasi-lpli-batas-konversi-sks-warkat-hingga-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "Dematerialisasi LPLI: [Batas] Konversi SKS Warkat hingga 6 Mei 2030",
+  "deck": "Star Pacific Tbk mewajibkan pemegang saham berbentuk warkat mengembalikan Surat Kolektif Saham ke PT Sharestar Indonesia untuk dikonversi jadi saham tanpa warkat, batas waktu 6 Mei 2030.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LPLI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_LPLI_E019_a0e5099c-f163-4ed0-a7d5-98f9b3619f79-20261201164320.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-interim-adro-efektif-9-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen Interim ADRO, Efektif 9 Des",
+  "deck": "Harga pelaksanaan dan rasio konversi waran ADROZPCG7A dan ADROZPCM7A disesuaikan menyusul dividen interim ADRO senilai US$350 juta, efektif 9 Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "ADRO",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ZP_E019_a142c226-421a-42c7-9cf5-6d58ba0b5bf7-20261201163203.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penjelasan-volatilitas-cbpe-tak-ada-aksi-korporasi-baru",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Volatilitas CBPE: [Tak Ada] Aksi Korporasi Baru",
+  "deck": "Merespons surat Bursa soal lonjakan harga dan transaksi saham 18-26 November, CBPE sebut tidak ada informasi material baru dan pemegang saham utama belum berencana melepas sahamnya.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBPE",
+   "Citra Buana Prasida",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CBPE_E023A_0924f534-67b6-4e76-8140-54c1781cd9b7-20261201161133.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-fast-pendapatan-naik-16-ekuitas-susut-40",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose FAST: Pendapatan Naik 16%, [Ekuitas] Susut 40%",
+  "deck": "Materi public expose PT Fast Food Indonesia Tbk (FAST) mencatat pendapatan 9M 2026 naik 16% menjadi Rp4,13 triliun, sementara ekuitas tergerus 39,9% menjadi Rp262 miliar.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FAST",
+   "Fast Food Indonesia",
+   "public expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FAST_E003_d033a277-2c84-4f21-8e72-97438d5d1b48-20261201160111.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-fire-7-desember-laba-balik-positif-rp2-56-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose FIRE 7 Desember: [Laba] Balik Positif Rp2,56 Miliar",
+  "deck": "FIRE membalik rugi Rp7,92 miliar jadi laba Rp2,56 miliar di sembilan bulan 2026, meski pendapatan turun dan kas menyusut tajam, materi dipaparkan dalam public expose 7 Desember.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FIRE",
+   "batu bara",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FIRE_E003_8f16d1c4-9e79-42c9-8142-bfeacd065055-20261201154858.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "surplus-dagang-ri-oktober-susut-jadi-us-1-65-miliar",
   "category": "Perdagangan",
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
@@ -35,6 +115,70 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bps.go.id/id/statistics-table",
   "sourceLabel": "Badan Pusat Statistik"
+ },
+ {
+  "slug": "akpi-public-expose-4-desember-laba-bersih-naik-ke-rp110-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "AKPI [Public Expose] 4 Desember: Laba Bersih Naik ke Rp110,7 Miliar",
+  "deck": "Materi paparan publik AKPI menunjukkan laba bersih sembilan bulan 2026 melonjak ke Rp110,7 miliar dari Rp3,2 miliar setahun sebelumnya, menjelang paparan publik 4 Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AKPI",
+   "Argha Karya Prima",
+   "public expose",
+   "kemasan fleksibel"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AKPI_E003_5f9609eb-4592-4591-a5f4-5b8fd3afedb0-20261201152548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-bnga-rp53-59-per-saham-cair-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BNGA Rp53,59 per Saham, [Cair] 16 Desember",
+  "deck": "CIMB Niaga membagikan dividen interim Rp53,59 per saham senilai sekitar Rp1,35 triliun, dibayarkan 16 Desember 2026 kepada pemegang saham per 11 Desember.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNGA",
+   "dividen interim",
+   "CIMB Niaga",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BNGA_E007_35776ce5-710d-4a5c-a78b-1f2b5658f552-20261201151351.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inru-opini-tidak-wajar-rugi-semester-i-us-125-6-juta",
+  "category": "Aksi Korporasi",
+  "title": "INRU: Opini [Tidak Wajar], Rugi Semester I US$125,6 Juta",
+  "deck": "Auditor menyatakan opini tidak wajar atas laporan keuangan interim Toba Pulp Lestari karena ekuitasnya berubah jadi defisiensi modal US$105,7 juta.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "opini tidak wajar",
+   "going concern"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f203f829-b1fd-480f-a27c-115083a0696e-1/FinancialStatement-2026-II-INRU.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-mdln-rugi-bersih-rp908-69-miliar-di-9m26",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MDLN: [Rugi] Bersih Rp908,69 Miliar di 9M26",
+  "deck": "Materi Public Expose Tahunan 2026 MDLN menunjukkan ekuitas turun dari Rp3,74 triliun ke Rp2,95 triliun dan rugi bersih Rp908,69 miliar pada sembilan bulan 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDLN",
+   "Modernland Realty",
+   "Public Expose",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_MDLN_E003_f14b725d-924b-4b7f-b841-bc5d2e5431ed-20261201145633.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
@@ -687,15 +831,15 @@ var ARTICLES = [
  {
   "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
   "category": "Aksi Korporasi",
-  "title": "ASBI Jual Saham BGL Rp145,6 Miliar ke SIT, [Afiliasi]",
-  "deck": "ASBI sepakat menjual 99,83% saham PT Bintang Graha Loka ke PT Samudera Indonesia Tangguh, pihak terafiliasi, senilai Rp145,57 miliar; Rp85 miliar sudah cair.",
+  "title": "ASBI Perkuat Modal: [Pinjaman Subordinasi] Rp23 Miliar Tunggu OJK",
+  "deck": "ASBI konfirmasi terima Rp85 miliar dari penjualan 99,83% saham BGL ke SIT senilai Rp145,33 miliar, serta ungkap pinjaman subordinasi Rp23 miliar dari pengendali Srihana Utama yang menunggu OJK.",
   "date": "30 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ASBI",
-   "transaksi afiliasi",
-   "HMETD",
-   "divestasi aset"
+   "BGL",
+   "SIT",
+   "pinjaman subordinasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASBI_E019_bea88059-2315-4334-8903-b45f0d76b934-20261130192812.pdf",
   "sourceLabel": "IDX"
@@ -5489,15 +5633,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-wows-2026-target-pendapatan-rp228-74-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WOWS 2026: [Target] Pendapatan Rp228,74 Miliar",
-  "deck": "Materi Public Expose Tahunan PT Ginting Jaya Energi Tbk menargetkan pendapatan Rp228,74 miliar dan laba usaha Rp13,5 miliar pada 2026, naik dari realisasi 2025.",
+  "title": "Public Expose WOWS 26 November: [Laba Usaha Q3] Jadi Rugi Rp6,87 M",
+  "deck": "Hasil Public Expose WOWS 26 November 2026: laba usaha sembilan bulan 2026 berbalik rugi Rp6,87 miliar dari untung Rp4,72 miliar tahun sebelumnya, dipicu kewajiban pajak.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WOWS",
    "Public Expose",
    "Ginting Jaya Energi",
-   "Jasa Migas"
+   "Laba Usaha"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WOWS_E003_21fe562a-500b-4f46-839d-9883ec11bff9-20261123175908.pdf",
   "sourceLabel": "IDX"
@@ -6341,154 +6485,6 @@ var ARTICLES = [
    "Investasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ENRG_E019_34ea6a11-85b1-4943-97e8-31b6d35b0811-20261123110341.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "enrg-rampungkan-investasi-us-200-juta-di-highpeak-energy-as",
-  "category": "Aksi Korporasi",
-  "title": "ENRG [Rampungkan] Investasi US$200 Juta di HighPeak Energy AS",
-  "deck": "EMP melalui anak usahanya merampungkan investasi US$200 juta di HighPeak Energy AS, menambah eksposur cadangan migas sekitar 47 juta barel setara minyak.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ENRG",
-   "HighPeak Energy",
-   "investasi migas",
-   "ekspansi luar negeri"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ENRG_E019_84f2fcb0-71b8-4e31-9f96-9ad1e60fc596-20261123110123.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nick-indovest-central-jual-103-6-juta-saham-hak-suara-jadi-38",
-  "category": "Aksi Korporasi",
-  "title": "NICK: Indovest Central [Jual] 103,6 Juta Saham, Hak Suara Jadi 38%",
-  "deck": "Indovest Central menjual 103,6 juta saham NICK pada 19-20 November 2026, memangkas hak suaranya dari 53,92% menjadi 38%, melepas status mayoritas.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NICK",
-   "Charnic Capital",
-   "kepemilikan saham",
-   "Indovest Central"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23112026-8762-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jast-uob-kay-hian-jual-38-juta-saham-hak-suara-jadi-3-85",
-  "category": "Aksi Korporasi",
-  "title": "JAST: UOB Kay Hian Jual 38 Juta Saham, [Hak Suara] Jadi 3,85%",
-  "deck": "UOB Kay Hian Pte Ltd melepas 38 juta saham JAST, kepemilikan turun dari 4,08% menjadi 3,85% hak suara.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JAST",
-   "Jasnita Telekomindo",
-   "kepemilikan saham",
-   "UOB Kay Hian"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23112026-3416-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "emtk-komisaris-independen-marianna-sutadi-meninggal-dunia",
-  "category": "Aksi Korporasi",
-  "title": "EMTK: Komisaris Independen Marianna Sutadi [Meninggal Dunia]",
-  "deck": "Marianna Sutadi, Komisaris Independen Elang Mahkota Teknologi (EMTK), wafat 20 November 2026. Perseroan sebut susunan direksi-komisaris masih sesuai aturan OJK.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EMTK",
-   "Komisaris Independen",
-   "Tata Kelola Perusahaan",
-   "Elang Mahkota Teknologi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_EMTK_E019_ffce93cb-51cd-4709-bbcd-086e5b2ec21d-20261123103317.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-btpn-23-november-delisting-perdagangan-dihentikan",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi BTPN 23 November: [Delisting] Perdagangan Dihentikan",
-  "deck": "BEI menghentikan sementara perdagangan saham BTPN di seluruh pasar sejak sesi pra-pembukaan Senin, 23 November 2026, menyusul rencana go private dan delisting sukarela bank itu.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "suspensi",
-   "go private",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_BTPN_B007_1e94fc58-e061-4c2e-9827-c81eb80e948e-20261123091645.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inco-direksi-abu-ashar-tambah-300-000-saham-hak-suara-0-00",
-  "category": "Aksi Korporasi",
-  "title": "INCO: Direksi Abu Ashar [Tambah] 300.000 Saham, Hak Suara 0,00%",
-  "deck": "Direksi INCO Abu Ashar membeli 300.000 saham tidak langsung pada 19 November 2026, kepemilikannya naik jadi 322.000 lembar, hak suara tetap 0,00%.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INCO",
-   "Vale Indonesia",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23112026-1310-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penjualan-mobil-nasional-naik-19-7-persen-hingga-oktober",
-  "category": "Industri",
-  "title": "Penjualan Mobil Nasional [Naik] 19,7 Persen hingga Oktober",
-  "deck": "Penjualan mobil dari pabrik ke diler tembus 760.476 unit sepanjang Januari-Oktober 2026, naik 19,7 persen dari tahun sebelumnya, menurut data GAIKINDO.",
-  "date": "23 November 2026",
-  "image": "assets/img/penjualan-mobil-nasional-naik-19-7-persen-hingga-oktober.jpg",
-  "imageV": "mwslqbru",
-  "tags": [
-   "GAIKINDO",
-   "Penjualan Mobil",
-   "Industri Otomotif",
-   "GAW 2026"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/ketua-gaikindo-penjualan-mobil-nasional-tembus-760-ribu-unit-hingga-oktober-2026/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "indonesia-uni-eropa-teken-perjanjian-dagang-dan-investasi",
-  "category": "Global",
-  "title": "Indonesia-Uni Eropa [Teken] Perjanjian Dagang dan Investasi",
-  "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan IEU-IPA, perjanjian dagang dan investasi yang ditargetkan berlaku efektif 1 Januari 2027.",
-  "date": "23 November 2026",
-  "image": "assets/img/indonesia-uni-eropa-teken-perjanjian-dagang-dan-investasi.jpg",
-  "imageV": "mwslqdd9",
-  "tags": [
-   "IEU-CEPA",
-   "IEU-IPA",
-   "investasi Uni Eropa",
-   "BKPM"
-  ],
-  "kreditFoto": "Kementerian Investasi dan Hilirisasi/BKPM",
-  "sourceUrl": "https://bkpm.go.id/id/info/siaran-pers/indonesia-uni-eropa-tandatangani-ieu-cepa-dan-ieu-ipa-perkuat-perlindungan-investasi-dan-perluas-akses-pasar",
-  "sourceLabel": "Kementerian Investasi dan Hilirisasi/BKPM"
- },
- {
-  "slug": "buyback-cdia-rp1-triliun-pembelian-maksimal-4-miliar-saham",
-  "category": "Aksi Korporasi",
-  "title": "Buyback CDIA Rp1 Triliun: [Pembelian] Maksimal 4 Miliar Saham",
-  "deck": "CDIA berencana membeli kembali maksimal 4 miliar saham (3,2% dari total saham) senilai hingga Rp1 triliun dengan harga tertinggi Rp800 per saham, periode 23 November 2026 hingga 22 Februari 2027.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CDIA",
-   "buyback",
-   "Chandra Daya Investasi",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_CDIA_E019_2efa8ca5-4d55-4676-be95-c597c84f80f9-20261123080259.pdf",
   "sourceLabel": "IDX"
  }
 ];

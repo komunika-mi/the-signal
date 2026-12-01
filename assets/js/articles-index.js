@@ -5,6 +5,74 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku",
+  "category": "Global",
+  "title": "Perjanjian Dagang RI-Kanada I-CA CEPA Resmi [Berlaku]",
+  "deck": "Perjanjian kemitraan ekonomi Indonesia-Kanada mulai berlaku 1 Desember 2026. Kemendag membuka dialog dengan pelaku usaha Kanada untuk memuluskan penerapannya.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku.jpg",
+  "imageV": "mx4wfqcz",
+  "tags": [
+   "I-CA CEPA",
+   "Indonesia-Kanada",
+   "Perdagangan Bilateral",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/dialog-dengan-pelaku-usaha-kanada-muluskan-implementasi-i-ca-cepa",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kemendag-kirim-cabai-dan-minyak-antardaerah-redam-harga",
+  "category": "Makroekonomi",
+  "title": "Kemendag Kirim [Cabai] dan Minyak Antardaerah Redam Harga",
+  "deck": "Kemendag memfasilitasi pengiriman cabai, jagung, dan Minyakita antardaerah untuk meratakan harga, sementara harga sejumlah bapok turun menjelang Nataru 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/kemendag-kirim-cabai-dan-minyak-antardaerah-redam-harga.jpg",
+  "imageV": "mx4wfxv7",
+  "tags": [
+   "Kemendag",
+   "Harga Pangan",
+   "Nataru 2026",
+   "Distribusi Antardaerah"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/daerah-surplus-produksi-persempit-kesenjangan-harga-bapok",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "surplus-dagang-oktober-menyusut-jadi-us-1-65-miliar",
+  "category": "Makroekonomi",
+  "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
+  "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Neraca Dagang",
+   "Ekspor Impor",
+   "Migas",
+   "Bank Indonesia"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "inflasi-tahunan-november-melandai-ke-3-01-persen",
+  "category": "Makroekonomi",
+  "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
+  "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "tags": [
+   "Inflasi",
+   "Bank Indonesia",
+   "IHK",
+   "Harga Pangan"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
   "category": "Aksi Korporasi",
   "title": "REAL Masuk Bisnis AI: [Soft Launching] Repowerhub.AI Lewat RGST",
@@ -19,6 +87,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_REAL_E019_67bdf4aa-48d5-42be-a5d5-5dc9d631de96-20261201220041.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "beasiswa-s2-karyawan-jasa-marga-diganjar-penghargaan-ui",
+  "category": "BUMN",
+  "title": "Beasiswa S2 Karyawan, Jasa Marga Diganjar [Penghargaan] UI",
+  "deck": "Jasa Marga diapresiasi Universitas Indonesia atas program beasiswa magister bagi karyawan; 48 pegawai telah mengikuti program itu hingga November 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/beasiswa-s2-karyawan-jasa-marga-diganjar-penghargaan-ui.jpg",
+  "imageV": "mx4wfz0b",
+  "tags": [
+   "Jasa Marga",
+   "Universitas Indonesia",
+   "Beasiswa",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481394-jasa-marga-investasikan-pendidikan-s2-demi-transformasi-sdm-perusahaan"
  },
  {
   "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
@@ -270,7 +355,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -607,7 +692,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -879,7 +964,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -895,7 +980,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/jalan-tol-konstruksi.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -3422,7 +3507,7 @@ var ARTICLES = [
   "title": "Indonesia Incar Keanggotaan OECD [Pertama] dari ASEAN 2028",
   "deck": "Indonesia menargetkan keanggotaan penuh OECD pada 2028, setelah penilaian teknis rampung sekitar 80 persen pada 24 dari 25 komite organisasi tersebut.",
   "date": "26 November 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -3836,7 +3921,7 @@ var ARTICLES = [
   "title": "Pemerintah Rilis Stimulus Akhir Tahun, Kejar Pertumbuhan [8%] 2029",
   "deck": "Pemerintah menyiapkan stimulus daya beli akhir tahun dan mendorong investasi AI serta semikonduktor demi pertumbuhan 8 persen pada 2029, usai ekonomi tumbuh 5,47 persen di triwulan III 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "stimulus akhir tahun",
@@ -4030,7 +4115,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh 5,47%, Pemerintah Incar [6%] di 2027",
   "deck": "Kemenko Perekonomian melaporkan pertumbuhan ekonomi triwulan III 2026 capai 5,47 persen, sembari memasang target 6 persen pada 2027 lewat empat strategi.",
   "date": "25 November 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "Kemenko Perekonomian",
@@ -4552,7 +4637,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
   "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "IEU-CEPA",
    "diplomasi ekonomi",
@@ -6404,86 +6489,6 @@ var ARTICLES = [
    "dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_HD_E019_c91aa92f-3a35-467a-be4c-22a1ad4d937e-20261123164736.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbtn-kuartal-iii-2026-laba-bersih-naik-22-6-jadi-rp2-82-t",
-  "category": "Aksi Korporasi",
-  "title": "BBTN Kuartal III 2026: Laba Bersih [Naik] 22,6% jadi Rp2,82 T",
-  "deck": "Laba bersih BTN naik 22,6 persen jadi Rp2,82 triliun pada sembilan bulan pertama 2026, meski ROA, ROE, dan laba komprehensif justru menurun.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBTN",
-   "Bank BTN",
-   "laba kuartal III",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-74ee5b0f-efbb-4c3c-b615-d147aa28025d-1/FinancialStatement-2026-III-BBTN.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pefindo-pangkas-peringkat-bold-ke-idb-restrukturisasi-9-des",
-  "category": "Aksi Korporasi",
-  "title": "PEFINDO Pangkas Peringkat BOLD ke idB, [Restrukturisasi] 9 Des",
-  "deck": "PEFINDO menurunkan peringkat BOLD dari idBBB ke idB akibat tekanan likuiditas; rapat pemegang obligasi dan sukuk digelar 9-10 Desember 2026 untuk minta persetujuan restrukturisasi utang.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "PEFINDO",
-   "peringkat kredit",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_BOLD_E019_4610af82-ede0-4574-be18-e8748d34fb45-20261123164608.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-rupsi-post-7-desember-gagal-bayar-bunga-obligasi-dan-sukuk",
-  "category": "Aksi Korporasi",
-  "title": "RUPO/RUPSI POST 7 Desember: [Gagal Bayar] Bunga Obligasi dan Sukuk",
-  "deck": "Pos Indonesia memanggil pemegang obligasi dan sukuknya untuk RUPO/RUPSI 7 Desember 2026, membahas gagal bayar bunga serta rencana pinjaman pemegang saham.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "RUPO",
-   "RUPSI",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_POST_E019_b2db618b-ff77-4f40-bd52-ba6067789d8c-20261123164316.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-rupsi-post-7-desember-default-3-instrumen-utang-dibahas",
-  "category": "Aksi Korporasi",
-  "title": "RUPO/RUPSI POST 7 Desember: [Default] 3 Instrumen Utang Dibahas",
-  "deck": "Pos Indonesia memanggil pemegang obligasi 2022 dan dua tahap sukuk ijarah untuk rapat 7 Desember 2026 soal gagal bayar bunga dan permohonan pinjaman pemegang saham.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "RUPO",
-   "RUPSI",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_POST_E019_2893c538-9b0d-4b11-bb1d-73728b3b2418-20261123164304.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-rupsi-post-7-desember-standstill-dan-shl-dimintakan",
-  "category": "Aksi Korporasi",
-  "title": "RUPO/RUPSI POST 7 Desember: [Standstill] dan SHL Dimintakan",
-  "deck": "Pos Indonesia memanggil pemegang obligasi dan sukuk ke RUPO/RUPSI 7 Desember 2026, minta persetujuan standstill dan pinjaman pemegang saham setelah gagal bayar kupon tiga instrumen utang.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "RUPO",
-   "RUPSI",
-   "gagal bayar obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_POST_E019_8e934e43-d12b-49f8-860a-644166bf55ad-20261123164246.pdf",
   "sourceLabel": "IDX"
  }
 ];

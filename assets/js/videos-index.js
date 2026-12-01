@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "vrc8hYQybhM",
+  "title": "Prancis Resmi Masuk Resesi, Ekonomi Terkontraksi Dua Kuartal",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Prancis resmi memasuki resesi teknikal setelah ekonominya menyusut dua kuartal berturut-turut, di tengah tekanan utang dan defisit anggaran yang makin membengkak.",
+  "takeaway": "Perlambatan ekonomi Prancis penting dipantau karena mencerminkan risiko perlambatan yang lebih luas di kawasan Eropa, mitra dagang penting Indonesia."
+ },
+ {
   "id": "px9JAeE9L_8",
   "title": "Pandu Sjahrir Mundur dari Danantara, Airlangga Beri Penjelasan",
   "category": "BUMN",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Ikatan Sarjana Teknik Industri dan Manajemen Industri Indonesia mendorong transformasi produktivitas industri nasional lewat kolaborasi dengan pemerintah dan pelaku usaha.",
   "takeaway": "Upaya mendorong produktivitas industri relevan bagi pembaca yang mengikuti isu daya saing manufaktur nasional."
- },
- {
-  "id": "_vfrkwgVZ5s",
-  "title": "Indonesia dan Uni Eropa Perkuat Kerja Sama Perdagangan",
-  "category": "Global",
-  "program": "Kabar Petang",
-  "summary": "Indonesia dan Uni Eropa menandatangani dua perjanjian ekonomi, IEU-CEPA dan IPA, yang diharapkan memperluas ekspor Indonesia ke pasar Eropa.",
-  "takeaway": "Kesepakatan ini relevan bagi pembaca ekonomi karena membuka peluang akses pasar baru bagi eksportir dan investor Indonesia di Uni Eropa."
  }
 ];

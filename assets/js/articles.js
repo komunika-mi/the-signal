@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
+  "category": "Aksi Korporasi",
+  "title": "REAL Masuk Bisnis AI: [Soft Launching] Repowerhub.AI Lewat RGST",
+  "deck": "Lewat anak usaha RGST, REAL memperkenalkan platform Repowerhub.AI di Jakarta sebagai langkah awal masuk ke industri kecerdasan buatan dan data center.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T22:00:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_REAL_E019_67bdf4aa-48d5-42be-a5d5-5dc9d631de96-20261201220041.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "REAL",
+  "tags": [
+   "REAL",
+   "Repowerhub.AI",
+   "kecerdasan buatan",
+   "data center"
+  ],
+  "body": [
+   "PT Repower Asia Indonesia Tbk (REAL) mengumumkan langkah masuk ke industri kecerdasan buatan melalui anak usahanya, PT Repower Global Sinergitama (RGST). Pada 1 Desember 2026, RGST menggelar soft launching platform bernama Repowerhub.AI di Graha Repower Asia, Jakarta, dengan tema \"Repowering AI-Native Future: Towards Indonesia's AI Sovereignty\". Dalam laporan keterbukaan informasi ke Otoritas Jasa Keuangan, perusahaan menyebut Repowerhub.AI sebagai platform yang diinisiasi untuk mendukung pengembangan ekosistem AI di Indonesia.",
+   "Dalam uraiannya, REAL menjelaskan alasan masuk ke sektor ini: permintaan terhadap data center, yaitu fasilitas penyimpanan dan pengolahan data berskala besar, terus meningkat seiring adopsi teknologi AI secara global. Perusahaan menilai Indonesia punya pasar domestik besar dan kebutuhan transformasi digital yang terus naik, sehingga berpotensi menjadi salah satu pusat pengembangan ekosistem AI di Asia Tenggara. REAL menyebut langkah ini sejalan dengan upaya mendukung apa yang mereka sebut kedaulatan AI, yakni kemampuan negara mengembangkan dan mengelola teknologi AI sendiri, bukan sekadar memakainya.",
+   "REAL menyatakan soft launching ini merupakan langkah strategis dalam transformasi bisnis perusahaan untuk membuka sumber pertumbuhan baru di luar bisnis real estat intinya, sekaligus mendukung rencana pengembangan properti digital berupa data center ke depan. Dokumen yang ditandatangani Direktur Utama REAL, Aulia Firdaus, ini tidak menyebutkan nilai investasi, target pendapatan, mitra bisnis, atau skema pendanaan untuk inisiatif tersebut."
+  ],
+  "fotoAdegan": "Technicians walking between rows of server racks in a dimly lit data center, blinking status lights, cables overhead",
+  "takeaway": "Laporan ini netral bagi fundamental REAL karena isinya baru sebatas pengumuman niat dan soft launching platform, tanpa nilai investasi, target pendapatan, atau komitmen keuangan apa pun yang bisa diukur dampaknya. Kalau nanti rencana data center ini benar dijalankan, pos yang relevan diperhatikan adalah belanja modal, karena membangun data center butuh dana besar, serta potensi pendapatan baru di luar segmen properti yang selama ini jadi andalan REAL. Investor perlu menimbang juga risiko diversifikasi ke bisnis yang jauh dari keahlian inti perusahaan sebagai pengembang real estat. Yang perlu dipantau selanjutnya adalah apakah REAL dan RGST akan merilis keterbukaan informasi lanjutan yang memuat angka konkret, seperti nilai investasi, mitra teknologi, atau target komersial Repowerhub.AI, karena dokumen kali ini sama sekali tidak memuatnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
   "category": "Perbankan",
   "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
@@ -58,6 +85,71 @@ var ARTICLES = [
   "imageV": "mx4r0vvz"
  },
  {
+  "slug": "laporan-keuangan-pray-semester-i-2026-laba-bersih-turun-32",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan PRAY Semester I 2026: [Laba Bersih] Turun 32%",
+  "deck": "Laba bersih PRAY turun 32 persen menjadi Rp55,92 miliar pada semester I 2026 meski pendapatan naik 30 persen, akibat lonjakan beban pajak.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T20:29:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-d49cadf3-6946-4a84-bd30-a23a334bc0aa-1/FinancialStatement-2026-II-PRAY.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PRAY",
+  "tags": [
+   "PRAY",
+   "laporan keuangan",
+   "rumah sakit",
+   "laba bersih"
+  ],
+  "body": [
+   "PT Famon Awal Bros Sedaya Tbk (PRAY), operator rumah sakit Awal Bros, melaporkan laba bersih semester I 2026 sebesar Rp55,92 miliar, turun 32,4 persen dibandingkan periode yang sama tahun sebelumnya yang mencapai Rp82,75 miliar. Penurunan ini terjadi meski pendapatan perusahaan naik 30,2 persen, dari Rp1,10 triliun menjadi Rp1,43 triliun, berdasarkan laporan keuangan interim yang tidak diaudit yang disampaikan ke Bursa Efek Indonesia pada 1 Desember 2026. Laba per saham dasar ikut turun dari Rp6,10 menjadi Rp4,20.",
+   "Penyebab utama penurunan laba bukan dari kinerja operasional. Laba usaha perusahaan justru naik dari Rp108,83 miliar menjadi Rp118,93 miliar, dan laba kotor naik dari Rp297,41 miliar menjadi Rp354,12 miliar. Namun laba sebelum pajak tetap turun sedikit menjadi Rp105,30 miliar dari Rp109,35 miliar karena beban lain-lain membengkak dari Rp51,15 miliar menjadi Rp73,02 miliar. Pukulan terbesar datang dari beban pajak penghasilan yang melonjak 85,7 persen, dari Rp26,60 miliar menjadi Rp49,38 miliar, sehingga porsi laba yang terpotong pajak jauh lebih besar dibanding tahun lalu.",
+   "Arus kas dari aktivitas operasi juga berbalik menjadi negatif Rp5,55 miliar pada semester I 2026, dari sebelumnya positif Rp89,97 miliar setahun lalu. Perubahan ini terutama karena pembayaran pajak penghasilan yang naik dari Rp35,18 miliar menjadi Rp113,31 miliar, serta pembayaran pensiun Rp7,62 miliar yang tidak ada pada periode sebelumnya. Kas dan setara kas perusahaan turun dari Rp680,87 miliar pada akhir 2025 menjadi Rp522,53 miliar pada akhir Juni 2026. Di sisi lain, total ekuitas naik dari Rp3.465,92 miliar menjadi Rp3.522,67 miliar, total aset bertambah dari Rp6.150,09 miliar menjadi Rp6.313,59 miliar, dan pinjaman bank jangka panjang naik dari Rp1.133,01 miliar menjadi Rp1.211,05 miliar."
+  ],
+  "fotoAdegan": "Nurses pushing a hospital bed down a brightly lit corridor in an Indonesian private hospital, soft morning light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham PRAY, karena laba bersih anjlok 32 persen dan arus kas dari kegiatan operasional justru berbalik menjadi negatif, padahal pendapatan dan laba usaha sebenarnya tumbuh. Yang tersentuh adalah laba per saham, yang turun dari Rp6,10 menjadi Rp4,20, serta arus kas operasi, ukuran yang menunjukkan apakah laba yang dicatat di atas kertas benar-benar berubah jadi uang tunai. Arus kas operasi yang negatif berarti selama semester ini perusahaan mengeluarkan lebih banyak kas untuk operasional dan pajak dibanding yang diterima dari pasien, sehingga kualitas laba periode ini perlu dicermati meski bisnis intinya tetap tumbuh. Yang perlu dipantau berikutnya adalah apakah lonjakan beban dan pembayaran pajak pada semester ini bersifat sementara, misalnya terkait tunggakan tahun sebelumnya, atau berlanjut di laporan kuartal III dan laporan keuangan audit tahun penuh 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+ },
+ {
+  "slug": "rupo-ptpp-29-desember-pemegang-3-obligasi-sukuk-diundang",
+  "category": "Aksi Korporasi",
+  "title": "RUPO PTPP 29 Desember: Pemegang 3 Obligasi-Sukuk [Diundang]",
+  "deck": "PTPP menjadwalkan rapat pemegang obligasi dan sukuk untuk tiga seri surat utang pada 29 Desember 2026, agenda baru diumumkan lewat pemanggilan 15 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T20:15:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_71ea88ff-3723-4cfc-bd76-6acdbe4be27b-20261201201553.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "RUPO",
+   "obligasi",
+   "sukuk"
+  ],
+  "body": [
+   "PT PP (Persero) Tbk (PTPP) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSu) untuk tiga seri surat utangnya, yang akan digelar pada Selasa, 29 Desember 2026, di Park Hotel Jakarta, Jalan DI Panjaitan No. 5, Cawang, Jakarta Timur. Tiga seri yang dibahas adalah Obligasi Berkelanjutan III PTPP Tahap I Tahun 2021 Seri B, Sukuk Mudharabah Berkelanjutan I PTPP Tahap I Tahun 2021 Seri B, dan Obligasi Berkelanjutan III PTPP Tahap II Tahun 2022 Seri B. Wali amanat untuk ketiga seri tersebut adalah PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb).",
+   "Dasar hukum penyelenggaraan rapat merujuk pada tiga perjanjian perwaliamanatan terpisah: Akta No. 29 tanggal 17 Maret 2021 untuk Obligasi Tahap I Seri B, Akta No. 32 tanggal 17 Maret 2021 untuk Sukuk Mudharabah Tahap I Seri B, dan Akta No. 3 tanggal 1 April 2022 untuk Obligasi Tahap II Seri B. Dalam dokumen ini, PTPP dan bank bjb baru memberitahukan jadwal dan tempat rapat. Agenda resmi rapat, menurut keterbukaan informasi ini, baru akan dilampirkan pada saat pemanggilan RUPO dan RUPSu yang dijadwalkan terbit di satu surat kabar harian pada Selasa, 15 Desember 2026.",
+   "Pengumuman ini terbit tidak lama setelah PTPP melaporkan dalam paparan publik akhir November bahwa nilai kontrak baru kuartal III 2026 turun 11,8 persen menjadi Rp13,11 triliun. Dokumen RUPO dan RUPSu ini sendiri belum menyebutkan kaitan apa pun dengan kinerja tersebut, karena isi usulan yang akan dimintakan persetujuan pemegang obligasi dan sukuk belum diungkapkan."
+  ],
+  "fotoAdegan": "Construction workers on scaffolding at a high-rise building site in Jakarta, cranes visible, late afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental PTPP untuk saat ini, karena dokumen baru mengumumkan jadwal dan tempat rapat tanpa menyebutkan usulan atau agenda yang sebenarnya akan dimintakan persetujuan ke pemegang obligasi dan sukuk. Yang berpotensi tersentuh adalah struktur utang dan beban bunga perusahaan, sebab RUPO dan RUPSu adalah forum tempat penerbit bisa mengajukan perubahan syarat surat utang, misalnya perpanjangan jangka waktu pembayaran atau perubahan kupon, kepada para pemegangnya, dan perubahan semacam itu langsung memengaruhi arus kas dan beban bunga yang harus ditanggung PTPP ke depan. Investor juga perlu mencermati bahwa pengumuman ini muncul tidak lama setelah PTPP melaporkan penurunan nilai kontrak baru, meski dokumen ini sendiri tidak menyatakan ada hubungan antara keduanya. Yang perlu dipantau selanjutnya adalah pemanggilan resmi yang memuat agenda lengkap, dijadwalkan terbit di surat kabar pada 15 Desember 2026, dan hasil rapat itu sendiri pada 29 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Pemanggilan RUPO dan RUPSu dengan agenda lengkap terbit di surat kabar"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPO dan RUPSu PTPP digelar di Park Hotel Jakarta"
+   }
+  ]
+ },
+ {
   "slug": "menteri-pu-target-jalan-flores-fungsional-sebelum-2028",
   "category": "Industri",
   "title": "Menteri PU Target Jalan Flores [Fungsional] Sebelum 2028",
@@ -82,6 +174,148 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan rencana besarnya, melainkan cara mengejar sisa pekerjaan yang paling berat. Dari 472,48 kilometer jalur Labuan Bajo-Maumere, 385,07 kilometer sudah beraspal, tapi 22 kilometer sisanya bahkan belum punya badan jalan, artinya belum ada tanah yang dibuka untuk dilewati. Kementerian PU memilih menggandeng TNI untuk mengerjakan bagian itu, dan targetnya pun disebut 'fungsional sebelum 2028', bukan lagi seluruhnya rampung dan beraspal mulus. Warga dan pelaku usaha di NTT yang mengandalkan jalur ini untuk distribusi barang, serta wisatawan yang melintasi Flores dari Labuan Bajo, adalah pihak yang langsung merasakan dampaknya. Pergeseran target dari 'rampung' ke 'fungsional' ini mengarah pada pola umum proyek infrastruktur yang berkejaran dengan tenggat, yakni bagian tersulit dibuat bisa dilewati dulu sementara pengaspalan penuh menyusul belakangan, dan yang akan memastikan arah ini adalah laporan progres pembukaan 22 kilometer tersebut sepanjang 2027.",
   "imageV": "mx4r0wd9"
+ },
+ {
+  "slug": "doid-bold-restrukturisasi-obligasi-rp2-8-t-rupo-rupsu-9-10-des",
+  "category": "Aksi Korporasi",
+  "title": "DOID: BOLD [Restrukturisasi] Obligasi Rp2,8 T, RUPO-RUPSU 9-10 Des",
+  "deck": "DOID menjawab permintaan BEI soal penurunan rating anak usaha BOLD, sekaligus mengungkap rencana reprofiling obligasi-sukuk Rp2,8 triliun lewat RUPO-RUPSU 9-10 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T20:01:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_16e284a8-1ed3-4ffa-9418-b71764159cb5-20261201200129.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BOLD",
+   "restrukturisasi utang",
+   "rating kredit"
+  ],
+  "body": [
+   "PT BUMA Internasional Grup Tbk (DOID) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan BEI tertanggal 25 November 2026 terkait pemberitaan media soal penurunan peringkat kredit anak usahanya, PT Bukit Makmur Mandiri Utama (BOLD). Dalam surat bernomor 340/BIG/CORSEC/XII/2026 yang ditandatangani Direktur Silfanny Fadillah Bahar, DOID mengonfirmasi bahwa Pefindo benar menurunkan peringkat BOLD dari idBBB menjadi idB dengan status creditwatch berimplikasi negatif, sekaligus menurunkan peringkat Obligasi I, II, III, dan Sukuk Ijarah I BOLD. Perseroan menyatakan baru mengetahui penurunan ini pada 18 November 2026, bersamaan dengan tanggal publikasi resmi Pefindo, dan beralasan tidak perlu menyampaikan keterbukaan informasi terpisah karena kewajiban itu melekat pada BOLD sebagai entitas yang menerbitkan surat utang, bukan pada DOID sebagai induk.",
+   "DOID memiliki 99,99 persen saham BOLD secara langsung. Berdasarkan laporan keuangan interim per 30 September 2026, BOLD menyumbang 99,98 persen dari total pendapatan konsolidasian DOID (US$928,6 juta dari US$928,8 juta) dan 99,69 persen dari total liabilitas konsolidasian (US$1.315,1 juta dari US$1.319,2 juta), serta sekitar 94,17 persen dari total aset konsolidasian. Dengan kata lain, hampir seluruh bisnis dan utang DOID sebenarnya berasal dari BOLD.",
+   "Soal tekanan likuiditas, DOID merinci bahwa liabilitas keuangan grup yang jatuh tempo dalam 12 bulan sejak 30 September 2026 mencapai US$182,3 juta, terutama dari pinjaman sindikasi BNI milik BOLD senilai US$129,47 juta, pinjaman sindikasi Muamalat US$14,92 juta, utang pembiayaan berbagai lembaga US$30,48 juta, aset hak-guna US$7,2 juta, dan sisanya dari fasilitas First National Bank. Per 30 September 2026, kas dan setara kas DOID tercatat US$90,1 juta, sementara BOLD memegang US$49,9 juta. BOLD disebut sedang mengupayakan likuiditas tambahan dan menjajaki opsi pendanaan lain untuk menutup kebutuhan modal kerja.",
+   "Untuk mengatasi jatuh tempo utang, BOLD akan menggelar Rapat Umum Pemegang Obligasi (RUPO) pada 9 Desember 2026 dan Rapat Umum Pemegang Sukuk (RUPSU) pada 10 Desember 2026, meminta persetujuan reprofiling atas total pokok terutang sekitar Rp2,8 triliun yang terdiri dari Obligasi I Seri B Rp200,57 miliar dan Seri C Rp13,14 miliar, Obligasi II Seri B Rp332,71 miliar dan Seri C Rp416,255 miliar, Obligasi III Seri B Rp325,75 miliar dan Seri C Rp55,14 miliar, serta Sukuk Ijarah I Seri B Rp364,95 miliar dan Seri C Rp1,0922 triliun. Rencana reprofiling mencakup penundaan pembayaran pokok, penyesuaian pembayaran bunga, dan permohonan pengesampingan sejumlah rasio keuangan, dengan pokok utang tetap dibayar penuh ke pemegang obligasi dan sukuk. DOID menegaskan rencana ini hanya berlaku di tingkat BOLD, meski perseroan juga sedang membahas penyesuaian jadwal dengan penyedia fasilitas perbankan dan leasing miliknya sendiri."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving coal at a vast open-pit mine under hazy afternoon light, distant excavators and dust",
+  "takeaway": "Laporan ini condong negatif: penurunan rating BOLD ke idB dengan status creditwatch negatif, disertai kebutuhan merestrukturisasi utang senilai Rp2,8 triliun, mencerminkan tekanan likuiditas yang nyata di anak usaha yang menyumbang hampir seluruh pendapatan dan aset konsolidasian DOID. Pos yang tersentuh adalah arus kas dan beban bunga grup, karena BOLD menyumbang 99,98 persen pendapatan dan 99,69 persen liabilitas DOID, sehingga masalah likuiditas BOLD praktis adalah masalah likuiditas DOID sendiri. Reprofiling sendiri berarti menunda dan menjadwal ulang pembayaran utang supaya perusahaan punya waktu lebih longgar, bukan menghapus kewajibannya. Yang perlu dipantau berikutnya adalah hasil RUPO dan RUPSU BOLD pada 9 dan 10 Desember 2026, karena persetujuan pemegang obligasi dan sukuk atas rencana reprofiling ini akan menentukan apakah tekanan jatuh tempo utang BOLD bisa mereda.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "RUPSU BOLD untuk persetujuan reprofiling Sukuk Ijarah I"
+   }
+  ]
+ },
+ {
+  "slug": "doid-direktur-dian-paramita-mundur-per-30-november-2026",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Direktur Dian Paramita [Mundur] per 30 November 2026",
+  "deck": "Direktur PT BUMA Internasional Grup Tbk (DOID), Dian Paramita, mengajukan pengunduran diri pada 30 November 2026; perseroan sebut tidak ada dampak material.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T20:00:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_b8cedcc1-7e6a-4d79-a867-5da9ce143522-20261201200039.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "Direksi",
+   "Pengunduran Diri"
+  ],
+  "body": [
+   "PT BUMA Internasional Grup Tbk (DOID) melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa pada 30 November 2026 perseroan menerima surat pengunduran diri dari Dian Paramita dari jabatannya sebagai Direktur Perseroan. Perseroan menyatakan akan memproses permohonan tersebut sesuai ketentuan dalam Anggaran Dasar Perseroan serta peraturan perundang-undangan yang berlaku.",
+   "Laporan ini disampaikan sebagai pemenuhan POJK No. 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material juncto POJK No. 45 Tahun 2024, POJK No. 33/POJK.03/2014 tentang Direksi dan Dewan Komisaris, serta Keputusan Direksi BEI No. Kep-00087/BEI/12-2025. Surat keterbukaan ditandatangani oleh Direktur Silfanny Fadillah Bahar atas nama perseroan. Dokumen tidak menyebutkan alasan pengunduran diri maupun nama calon pengganti.",
+   "Perseroan menegaskan bahwa permohonan pengunduran diri ini tidak menimbulkan dampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, atau kelangsungan usaha. Belum ada informasi mengenai jadwal rapat pemegang saham untuk mengesahkan pengunduran diri tersebut atau mengangkat direktur pengganti."
+  ],
+  "fotoAdegan": "Wide view of a coal mining pit with terraced haul roads and heavy dump trucks moving, dusty early morning light",
+  "takeaway": "Laporan ini netral bagi DOID karena hanya melibatkan satu direktur dan dokumennya sendiri menyatakan tidak ada dampak ke operasional atau keuangan perseroan, tanpa alasan pengunduran diri yang disebutkan. Pos yang tersentuh di sini adalah struktur direksi, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga belum ada alasan untuk membaca ini sebagai sinyal terhadap kinerja keuangan perseroan. Perubahan direksi tetap perlu dipantau karena bisa mempengaruhi arah kebijakan strategis ke depan, apalagi di tengah tekanan restrukturisasi utang Rp2,8 triliun yang sedang dihadapi entitas terkait, BOLD, meski dokumen ini sendiri tidak mengaitkan keduanya. Yang perlu diperhatikan selanjutnya adalah agenda rapat umum pemegang saham untuk mengesahkan pengunduran diri ini dan mengumumkan siapa yang akan menggantikan posisi Dian Paramita, karena dokumen ini belum mencantumkan tanggalnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "gzco-hgu-pt-skm-terancam-dicabut-area-terbakar-40",
+  "category": "Aksi Korporasi",
+  "title": "GZCO: [HGU] PT SKM Terancam Dicabut, Area Terbakar 40%",
+  "deck": "Gozco klaim kebakaran di lahan PT SKM hanya bakar kurang dari 40% HGU, sementara Kabareskrim Polri rekomendasikan pencabutan izin lahan tersebut ke ATR/BPN.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T19:58:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_GZCO_E023A_c40538cb-6e22-4c21-a3dc-acefea7d41b5-20261201195802.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GZCO",
+  "tags": [
+   "GZCO",
+   "Gozco Plantations",
+   "kebakaran lahan",
+   "HGU"
+  ],
+  "body": [
+   "Gozco Plantations Tbk (GZCO) menjawab permintaan penjelasan Bursa Efek Indonesia terkait pemberitaan media soal kebakaran lahan di anak usahanya, PT SKM. Dalam surat bernomor 033/EXT/GZC-JKT/COR/XII/2026 tertanggal 1 Desember 2026, perusahaan menyatakan kebakaran yang terjadi tidak seluas yang diberitakan. Menurut perusahaan, titik api berasal dari lahan masyarakat di luar area Hak Guna Usaha (HGU) PT SKM, yakni izin pemakaian lahan perkebunan dari negara, yang kemudian merambat masuk ke wilayah konsesi mereka. Gozco menegaskan tidak ada penyegelan izin usaha oleh otoritas lingkungan hidup (KLH) terhadap Perseroan maupun entitas anaknya.",
+   "Perusahaan mengakui kebakaran itu berdampak nyata ke bisnisnya. Produksi turun karena sebagian areal yang sudah menghasilkan ikut terbakar, biaya operasional naik karena kegiatan pemadaman harus dilakukan hampir setiap hari, dan sejumlah kendaraan serta alat berat milik perusahaan ikut hangus saat dipakai memadamkan api, sehingga mengurangi nilai aset. Gozco memperkirakan target produksi tahun ini tidak akan tercapai akibat insiden tersebut. Sebagai mitigasi, perusahaan menyebut telah menjalankan kebijakan larangan membuka lahan dengan cara membakar, membangun tanggul kanal dan embung untuk mengatur air lahan gambut, memasang menara pengawas api dan tim tanggap cepat, serta melatih kelompok masyarakat sekitar lewat program MPA-KTPA untuk ikut mencegah kebakaran.",
+   "Poin paling sensitif ada pada ancaman pencabutan HGU. Perusahaan menyebut telah menerima kabar bahwa Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional mendapat rekomendasi dari Kepala Badan Reserse Kriminal Polri untuk mencabut HGU milik PT SKM. Dasar aturannya adalah Peraturan Menteri ATR/BPN Nomor 15 Tahun 2016, yang membolehkan pencabutan HGU jika area yang terbakar melebihi 50 persen dari total luas konsesi dan terbukti disengaja. Gozco berargumen area yang terbakar tidak lebih dari 40 persen dari total HGU dan api berasal dari luar konsesi, sehingga menilai syarat pencabutan itu belum terpenuhi. Surat jawaban ini ditandatangani Direktur Gozco, Marvin Herbert Wibisono."
+  ],
+  "fotoAdegan": "Smoke rising from a palm oil plantation edge in Sumatra, workers with water hoses battling flames near heavy machinery, hazy orange sky",
+  "takeaway": "Laporan ini condong negatif bagi Gozco karena risikonya menyentuh aset inti perusahaan, bukan sekadar isu reputasi: anak usahanya PT SKM berisiko kehilangan Hak Guna Usaha, yaitu izin memakai lahan perkebunan dari negara, kalau pemerintah menilai area yang terbakar melebihi separuh total konsesi dan disengaja, sementara perusahaan sendiri sudah mengakui produksi turun, biaya pemadaman naik, dan sejumlah kendaraan serta alat berat ikut terbakar. Tiga pos yang langsung tersentuh adalah pendapatan dari produksi yang berkurang karena area tanaman menghasilkan ikut hangus, beban operasional yang naik akibat pemadaman hampir setiap hari, dan nilai aset tetap yang turun karena kendaraan serta alat berat terbakar, kombinasi yang biasanya menekan laba periode ini. Yang perlu dipantau berikutnya adalah keputusan resmi Kementerian ATR/BPN soal pencabutan HGU PT SKM, sebab surat ini belum menyebut tanggal keputusannya, dan kalau pencabutan benar terjadi, dampaknya jauh lebih berat daripada kerugian kebakaran itu sendiri karena berarti kehilangan basis lahan operasional kebun.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "ifsh-tambah-modal-pjm-rp27-2-miliar-saham-tetap-90",
+  "category": "Aksi Korporasi",
+  "title": "IFSH Tambah Modal PJM Rp27,2 Miliar: [Saham] Tetap 90%",
+  "deck": "Ifishdeco menambah penyertaan modal Rp27,24 miliar di anak usahanya PT Patrindo Jaya Makmur lewat penerbitan saham baru, mempertahankan kepemilikan 90 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T19:57:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_IFSH_E019_f2eda706-a72a-4d34-a82f-286c75cb2cb0-20261201195711.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IFSH",
+  "tags": [
+   "IFSH",
+   "Patrindo Jaya Makmur",
+   "penyertaan modal",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Ifishdeco Tbk (IFSH) menambah penyertaan modal di anak usahanya, PT Patrindo Jaya Makmur (PJM), senilai Rp27.238.500.000 pada 1 Desember 2026. Dana itu dipakai untuk mengambil bagian atas 54.477 dari total 60.530 saham baru yang diterbitkan PJM, dengan nilai keseluruhan penerbitan saham baru tersebut Rp30.265.000.000.",
+   "Sebelum transaksi, Ifishdeco memegang 129.800 saham PJM atau 90 persen, sementara pemegang saham lain, Lina Suti, memegang 14.422 saham atau 10 persen, dari total 144.222 saham PJM. Setelah transaksi, jumlah saham Ifishdeco di PJM naik menjadi 184.277 dan saham Lina Suti naik menjadi 20.475, sehingga total saham PJM menjadi 204.752. Proporsi kepemilikan tidak berubah, tetap 90 persen banding 10 persen, karena Lina Suti ikut menambah modal secara proporsional. Penambahan modal ini disetujui lewat Akta Pernyataan Keputusan Sirkuler Para Pemegang Saham PJM Nomor 01 tanggal 1 Desember 2026, yang menggantikan mekanisme rapat umum pemegang saham luar biasa.",
+   "Dalam laporannya ke OJK dan Bursa Efek Indonesia, Ifishdeco menyebut transaksi ini dikecualikan dari aturan transaksi afiliasi dalam POJK 42/2020 karena tujuannya mempertahankan persentase kepemilikan dan tidak mengandung benturan kepentingan. Transaksi ini juga disebut tidak masuk kategori transaksi material menurut POJK 17/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Perseroan menyatakan tidak ada dampak merugikan yang material terhadap operasional, kondisi keuangan, atau kelangsungan usahanya akibat transaksi ini. Laporan ditandatangani oleh Presiden Direktur Muhammad Ishaq dan Direktur Iwan Luison."
+  ],
+  "fotoAdegan": "Excavators loading reddish nickel ore onto haul trucks at an open pit mine, misty tropical hills behind",
+  "takeaway": "Transaksi ini netral bagi Ifishdeco, karena nilainya relatif kecil dan proporsi kepemilikannya di PJM tidak berubah dari 90 persen, jadi tidak ada sinyal pelemahan atau penguatan kendali di anak usaha ini. Yang tersentuh adalah pos ekuitas penyertaan dan arus kas investasi Ifishdeco, sebab perusahaan mengeluarkan dana sekitar Rp27,2 miliar untuk membeli saham baru PJM, uang yang sebelumnya bisa dipakai untuk keperluan lain kini terkunci sebagai modal di anak usaha. Dokumen ini tidak menyebut tenggat atau agenda rapat lanjutan karena persetujuan penambahan modal sudah tuntas lewat keputusan sirkuler pemegang saham PJM pada 1 Desember 2026, sehingga yang perlu dipantau berikutnya adalah apakah tambahan modal ini benar benar menambah kapasitas operasi PJM dan tercermin dalam laporan keuangan Ifishdeco pada kuartal mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "uma-arci-obligasi-sukuk-target-desember-2026-lonjakan-harga-pasar",
+  "category": "Aksi Korporasi",
+  "title": "UMA ARCI: [Obligasi-Sukuk] Target Desember 2026, Lonjakan Harga Pasar",
+  "deck": "ARCI menjelaskan ke BEI bahwa lonjakan transaksi sahamnya pada 27 Oktober-3 November murni mekanisme pasar, sembari mengungkap progres rencana penerbitan obligasi dan sukuk Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T19:37:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ARCI_E023A_b9798ba1-8a73-4f98-a3ca-11a743f2e336-20261201193721.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARCI",
+  "tags": [
+   "ARCI",
+   "Archi Indonesia",
+   "Obligasi Sukuk",
+   "UMA Saham"
+  ],
+  "body": [
+   "PT Archi Indonesia Tbk (ARCI) menjelaskan kepada Bursa Efek Indonesia (BEI) bahwa lonjakan volume dan harga transaksi sahamnya pada periode 27 Oktober hingga 3 November 2026 murni akibat mekanisme pasar, bukan dipicu informasi material yang belum diungkapkan ke publik. Penjelasan ini disampaikan menanggapi surat permintaan penjelasan BEI atas volatilitas transaksi efek bernomor S-13827/BEI.PP1/11-2026 yang tertanggal 24 November 2026.",
+   "Dalam jawabannya, ARCI membenarkan satu rencana besar yang memang sedang berjalan: penerbitan efek bersifat utang berupa obligasi dan sukuk, yang ditargetkan terlaksana pada Desember 2026. Perseroan merinci sejumlah tahapan resminya, yakni pendaftaran pertama ke BEI pada 7 September 2026, izin prinsip dari BEI bernomor S-13459/BEI.PP1/10-2026 yang terbit 28 Oktober 2026, serta persetujuan Otoritas Jasa Keuangan untuk pengumuman prospektus ringkas dan pelaksanaan penawaran awal bernomor S-178/PM.21/2026 yang terbit 16 November 2026. Rencana ini sudah lebih dulu diumumkan ke publik lewat surat kabar Kontan pada 17 November 2026.",
+   "Selain rencana penerbitan obligasi dan sukuk itu, Perseroan menyatakan tidak mengetahui rencana tindakan korporasi lain dalam tiga bulan mendatang. Sekretaris Perusahaan ARCI, Hidayat Dwiputro Sulaksono, juga menegaskan sudah menanyakan langsung kepada pemegang saham mayoritas, dan pemegang saham mayoritas mengonfirmasi tidak ada rencana transaksi kepemilikan saham dalam waktu dekat. Perseroan menutup jawabannya dengan menyimpulkan bahwa kenaikan aktivitas transaksi dan harga saham pada periode tersebut sepenuhnya di luar kendali manajemen."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving extracted ore at an open-pit gold mine in North Sulawesi, dust haze under morning light.",
+  "takeaway": "Laporan ini condong netral bagi ARCI, karena intinya hanya mengonfirmasi bahwa lonjakan harga sahamnya murni permainan pasar, sementara rencana penerbitan obligasi dan sukuk yang diungkap sebenarnya sudah lebih dulu diumumkan lewat Kontan pada 17 November 2026. Yang perlu dicermati dari sisi kinerja adalah beban bunga, pos di laporan keuangan yang mencatat biaya bunga pinjaman: begitu obligasi dan sukuk ini resmi terbit, utang berbunga ARCI akan bertambah dan ikut menambah beban bunga ke depan, meski besarannya belum disebut di dokumen ini. Yang perlu dipantau selanjutnya adalah realisasi penerbitan pada Desember 2026, termasuk berapa nilai dan kupon yang ditawarkan begitu prospektus lengkapnya terbit, karena dokumen ini belum menyebutkan nominal pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
@@ -39640,8 +39874,8 @@ var ARTICLES = [
  {
   "slug": "toba-gelar-rupslb-27-november-putuskan-transaksi-sbth",
   "category": "Aksi Korporasi",
-  "title": "TOBA Gelar RUPSLB 27 November, Putuskan Transaksi [SBTH]",
-  "deck": "RUPSLB TOBA digelar 27 November 2026 untuk menyetujui rencana investasi ke SBTH Asia Holdings, transaksi yang nilainya di atas separuh ekuitas perusahaan.",
+  "title": "RUPSLB TOBA 27 November: [Transaksi SBTH] Disetujui 99,94%",
+  "deck": "RUPSLB TOBA pada 27 November 2026 menyetujui rencana investasi hingga SGD555 juta ke SBTH Asia Holdings, dengan 99,94 persen suara setuju dari pemegang saham yang hadir.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T17:18:28",
@@ -39651,17 +39885,28 @@ var ARTICLES = [
   "tags": [
    "TOBA",
    "RUPSLB",
-   "Transaksi Material",
-   "SBTH"
+   "SBTH Asia Holdings",
+   "Transaksi Material"
   ],
   "body": [
-   "PT TBS Energi Utama Tbk (TOBA) resmi memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 27 November 2026 pukul 09.00 WIB di Financial Hall, Graha CIMB Niaga Lantai 2, Jalan Jenderal Sudirman Kaveling 58, Jakarta. Rapat ini hanya membawa satu agenda, yaitu persetujuan transaksi material SBTH Asia Holdings Pte. Ltd., anak usaha terkendali TOBA, sehubungan dengan rencana investasi yang akan diterima SBTH. Perseroan menegaskan transaksi ini masuk kategori Transaksi Material menurut POJK Nomor 17/2020 karena nilainya melebihi 50 persen dari nilai ekuitas TOBA, sehingga wajib mendapat restu pemegang saham lebih dulu.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 4 November 2026 pukul 16.00 WIB. Kehadiran bisa dilakukan secara fisik, elektronik lewat aplikasi eASY.KSEI, atau lewat kuasa, baik kuasa elektronik maupun kuasa konvensional. Bagi yang memilih memberi kuasa, tenggatnya satu hari kerja sebelum rapat, yaitu 26 November 2026 pukul 12.00 WIB, dengan salinan surat kuasa dikirim ke kantor TOBA di Treasury Tower SCBD atau ke biro administrasi efek PT Datindo Entrycom di Jalan Hayam Wuruk Jakarta.",
-   "Soal kuorum, rapat pertama sah jika dihadiri lebih dari separuh total saham dengan hak suara, dan keputusan sah bila disetujui lebih dari separuh suara yang hadir. Jika kuorum itu tidak tercapai, rapat kedua bisa digelar dengan syarat kehadiran minimal sepertiga saham berhak suara. Pemanggilan ini merupakan kelanjutan dari pengumuman rencana RUPS yang sudah diterbitkan TOBA pada 21 Oktober 2026, yang sebelumnya juga terkait dengan rencana pendanaan hingga US$429 juta ke SBTH yang sudah dijelaskan perseroan ke bursa pada awal November."
+   "Pemegang saham PT TBS Energi Utama Tbk (TOBA) menyetujui rencana investasi ke SBTH Asia Holdings Pte. Ltd. dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Jumat, 27 November 2026, di Financial Hall, Graha CIMB Niaga, Jakarta. Rapat dihadiri pemegang saham yang mewakili 71,79 persen dari seluruh saham dengan hak suara TOBA, dan keputusan disetujui oleh 99,94 persen suara yang hadir.",
+   "Satu-satunya agenda rapat adalah persetujuan Transaksi Material sesuai Peraturan OJK Nomor 17/POJK.04/2020, yaitu rencana investasi yang akan diterima SBTH dari sejumlah investor. Investasi ini masuk lewat penerbitan saham preferen yang bisa ditukar (RPS) dan waran sintetis, instrumen yang memberi investor hak mendapatkan saham di kemudian hari tanpa langsung memegang saham fisik sekarang. Nilai komitmen investasi yang disetujui mencapai sebanyak-banyaknya SGD555 juta, dicairkan dalam beberapa tahap pendanaan. Direksi TOBA mendapat kewenangan untuk menandatangani seluruh dokumen transaksi dan menjalankan keputusan ini.",
+   "Dari total suara yang sah, 5.962.222.191 saham atau 99,94 persen menyatakan setuju, 3.510.100 saham (0,06 persen) menyatakan tidak setuju, dan 700 saham menyatakan abstain. Sesuai anggaran dasar TOBA, suara abstain dihitung mengikuti suara mayoritas, sehingga total suara setuju menjadi 5.962.222.891 saham atau 99,94 persen dari total suara yang hadir.",
+   "Keputusan ini adalah kelanjutan dari proses yang sudah berjalan sejak Oktober 2026. TOBA pertama kali mengumumkan rencana RUPS pada 21 Oktober 2026, memanggil rapat pada 5 November 2026, dan menerbitkan perubahan serta tambahan keterbukaan informasi pada 25 November 2026 sebelum rapat digelar. Hasil keputusan RUPSLB ini tertuang dalam Akta Berita Acara Rapat Nomor 40 tanggal 27 November 2026 yang dibuat Notaris Aulia Taufani, S.H., yang salinannya masih dalam proses penyelesaian."
   ],
   "fotoAdegan": "Modern corporate conference hall with rows of empty chairs facing a stage, large windows, soft daylight, Jakarta business tower visible outside",
-  "takeaway": "Pemanggilan ini netral bagi TOBA, karena isinya hanya menjalankan prosedur formal untuk meminta restu pemegang saham atas transaksi yang sudah diumumkan sebelumnya, bukan informasi keuangan baru yang mengubah gambaran kinerja perusahaan. Pos yang tersentuh adalah ekuitas, karena nilai transaksi SBTH yang akan dimintakan persetujuan melebihi separuh total ekuitas TOBA, sehingga aturan OJK mewajibkan suara pemegang saham sebelum transaksi itu bisa berjalan. Yang perlu dipantau berikutnya adalah hasil keputusan RUPSLB pada 27 November 2026, serta tenggat pemberian kuasa elektronik maupun konvensional pada 26 November 2026 pukul 12.00 WIB bagi pemegang saham yang tidak hadir langsung.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini netral bagi TOBA, karena rapat hanya mengonfirmasi restu pemegang saham atas rencana investasi yang nilai dan skemanya sudah diketahui pasar sejak pengumuman awal November, bukan kabar keuangan baru yang mengubah gambaran kinerja perusahaan. Pos yang tersentuh adalah ekuitas, sebab dana investasi senilai hingga SGD555 juta itu masuk lewat penerbitan saham preferen dan waran yang bisa ditukar menjadi saham di anak usaha SBTH, sehingga berpotensi mengubah struktur permodalan kelompok usaha begitu investor mengeksekusi haknya. Pelaku pasar mencermati pos ini karena instrumen semacam ini bisa menambah jumlah saham beredar di masa depan dan membuat laba per saham terdilusi jika eksekusinya terjadi. Yang perlu dipantau berikutnya adalah proses pencairan dana bertahap oleh SBTH serta penyelesaian Akta Berita Acara Rapat Nomor 40 yang hingga pengumuman ini masih difinalisasi oleh notaris.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T21:21:51",
+    "ringkas": "RUPSLB TOBA menyetujui transaksi investasi SBTH senilai hingga SGD555 juta dengan 99,94 persen suara setuju pada 27 November 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_TOBA_E013_10c0e230-2a28-425d-a31c-b73940d11990-20261201212153.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-01T21:21:51",
+  "peristiwa": "rups"
  },
  {
   "slug": "pssi-koreksi-pengumuman-bagikan-saham-treasuri-ke-pemegang-saham",

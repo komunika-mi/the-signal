@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
+  "category": "Aksi Korporasi",
+  "title": "REAL Masuk Bisnis AI: [Soft Launching] Repowerhub.AI Lewat RGST",
+  "deck": "Lewat anak usaha RGST, REAL memperkenalkan platform Repowerhub.AI di Jakarta sebagai langkah awal masuk ke industri kecerdasan buatan dan data center.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "REAL",
+   "Repowerhub.AI",
+   "kecerdasan buatan",
+   "data center"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_REAL_E019_67bdf4aa-48d5-42be-a5d5-5dc9d631de96-20261201220041.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
   "category": "Perbankan",
   "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
@@ -39,6 +55,38 @@ var ARTICLES = [
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  },
  {
+  "slug": "laporan-keuangan-pray-semester-i-2026-laba-bersih-turun-32",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan PRAY Semester I 2026: [Laba Bersih] Turun 32%",
+  "deck": "Laba bersih PRAY turun 32 persen menjadi Rp55,92 miliar pada semester I 2026 meski pendapatan naik 30 persen, akibat lonjakan beban pajak.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PRAY",
+   "laporan keuangan",
+   "rumah sakit",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-d49cadf3-6946-4a84-bd30-a23a334bc0aa-1/FinancialStatement-2026-II-PRAY.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-ptpp-29-desember-pemegang-3-obligasi-sukuk-diundang",
+  "category": "Aksi Korporasi",
+  "title": "RUPO PTPP 29 Desember: Pemegang 3 Obligasi-Sukuk [Diundang]",
+  "deck": "PTPP menjadwalkan rapat pemegang obligasi dan sukuk untuk tiga seri surat utang pada 29 Desember 2026, agenda baru diumumkan lewat pemanggilan 15 Desember.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "RUPO",
+   "obligasi",
+   "sukuk"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_71ea88ff-3723-4cfc-bd76-6acdbe4be27b-20261201201553.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "menteri-pu-target-jalan-flores-fungsional-sebelum-2028",
   "category": "Industri",
   "title": "Menteri PU Target Jalan Flores [Fungsional] Sebelum 2028",
@@ -54,6 +102,86 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481385-menteri-pu-tinjau-progres-jalan-lintas-utara-flores-target-rampung-2028"
+ },
+ {
+  "slug": "doid-bold-restrukturisasi-obligasi-rp2-8-t-rupo-rupsu-9-10-des",
+  "category": "Aksi Korporasi",
+  "title": "DOID: BOLD [Restrukturisasi] Obligasi Rp2,8 T, RUPO-RUPSU 9-10 Des",
+  "deck": "DOID menjawab permintaan BEI soal penurunan rating anak usaha BOLD, sekaligus mengungkap rencana reprofiling obligasi-sukuk Rp2,8 triliun lewat RUPO-RUPSU 9-10 Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BOLD",
+   "restrukturisasi utang",
+   "rating kredit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_16e284a8-1ed3-4ffa-9418-b71764159cb5-20261201200129.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doid-direktur-dian-paramita-mundur-per-30-november-2026",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Direktur Dian Paramita [Mundur] per 30 November 2026",
+  "deck": "Direktur PT BUMA Internasional Grup Tbk (DOID), Dian Paramita, mengajukan pengunduran diri pada 30 November 2026; perseroan sebut tidak ada dampak material.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "Direksi",
+   "Pengunduran Diri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_b8cedcc1-7e6a-4d79-a867-5da9ce143522-20261201200039.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gzco-hgu-pt-skm-terancam-dicabut-area-terbakar-40",
+  "category": "Aksi Korporasi",
+  "title": "GZCO: [HGU] PT SKM Terancam Dicabut, Area Terbakar 40%",
+  "deck": "Gozco klaim kebakaran di lahan PT SKM hanya bakar kurang dari 40% HGU, sementara Kabareskrim Polri rekomendasikan pencabutan izin lahan tersebut ke ATR/BPN.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GZCO",
+   "Gozco Plantations",
+   "kebakaran lahan",
+   "HGU"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_GZCO_E023A_c40538cb-6e22-4c21-a3dc-acefea7d41b5-20261201195802.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ifsh-tambah-modal-pjm-rp27-2-miliar-saham-tetap-90",
+  "category": "Aksi Korporasi",
+  "title": "IFSH Tambah Modal PJM Rp27,2 Miliar: [Saham] Tetap 90%",
+  "deck": "Ifishdeco menambah penyertaan modal Rp27,24 miliar di anak usahanya PT Patrindo Jaya Makmur lewat penerbitan saham baru, mempertahankan kepemilikan 90 persen.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IFSH",
+   "Patrindo Jaya Makmur",
+   "penyertaan modal",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_IFSH_E019_f2eda706-a72a-4d34-a82f-286c75cb2cb0-20261201195711.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-arci-obligasi-sukuk-target-desember-2026-lonjakan-harga-pasar",
+  "category": "Aksi Korporasi",
+  "title": "UMA ARCI: [Obligasi-Sukuk] Target Desember 2026, Lonjakan Harga Pasar",
+  "deck": "ARCI menjelaskan ke BEI bahwa lonjakan transaksi sahamnya pada 27 Oktober-3 November murni mekanisme pasar, sembari mengungkap progres rencana penerbitan obligasi dan sukuk Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARCI",
+   "Archi Indonesia",
+   "Obligasi Sukuk",
+   "UMA Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ARCI_E023A_b9798ba1-8a73-4f98-a3ca-11a743f2e336-20261201193721.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
@@ -6356,135 +6484,6 @@ var ARTICLES = [
    "gagal bayar obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_POST_E019_8e934e43-d12b-49f8-860a-644166bf55ad-20261123164246.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-bfin-rp35-efektif-1-desember",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen BFIN Rp35, Efektif 1 Desember",
-  "deck": "Maybank Sekuritas menyesuaikan harga pelaksanaan dan rasio konversi waran BFINZPCM7A dan BFINZPCQ7A menyusul dividen interim BFI Finance Rp35 per saham, efektif 1 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "BFIN",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ZP_E019_1fe69d44-0b1d-436b-a798-ce63647f27a8-20261123163549.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-yelo-26-november-pendapatan-9m26-turun-41-1",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose YELO 26 November: [Pengendali] Kurangi Saham ke 36,53%",
-  "deck": "Manajemen YELO memastikan belum ada dividen karena saldo laba masih negatif Rp11,37 miliar, sementara pengendali Artalindo Semesta Nusantara mengurangi kepemilikan dari 37,40% menjadi 36,53%.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "YELO",
-   "Public Expose",
-   "Dividen",
-   "Pengendali"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_YELO_E003_13c3d167-4dcb-4df6-a3c9-4eadfab137d1-20261123163454.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "paparan-publik-jspt-laba-bersih-9m-2026-naik-73-ke-rp399-m",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik JSPT 26 November: [Target] Pendapatan 2026 Rp2,7 T",
-  "deck": "Laporan hasil paparan publik 26 November mengungkap acara digelar virtual, bukan di Bali, dengan target pendapatan 2026 Rp2,7 triliun dan rencana investasi 2027 Rp1,2 triliun dari kas Rp1,8 triliun.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JSPT",
-   "paparan publik",
-   "Jakarta Setiabudi Internasional",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_JSPT_E003_32f7073c-7bb4-4bdf-850e-d63d94178e05-20261123162133.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-nobu-27-november-laba-bersih-naik-52-88-ke-rp550-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose NOBU: [Merger] MNC Bank Batal, Prioritas Modal ke KBMI 2",
-  "deck": "Laporan hasil Public Expose Tahunan NOBU 27 November 2026 mengungkap rencana merger dengan MNC Bank resmi dibatalkan, bank tetap fokus memperkuat modal menuju KBMI 2.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NOBU",
-   "Public Expose",
-   "Bank Nationalnobu",
-   "MNC Bank"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_NOBU_E003_fe37a78d-370c-4a52-b44d-f71a4e448376-20261123160449.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendes-dorong-pemuda-desa-garap-melon-hidroponik",
-  "category": "UMKM",
-  "title": "Kemendes Dorong Pemuda Desa Garap [Melon Hidroponik]",
-  "deck": "Staf ahli Kementerian Desa mendorong pemuda Probolinggo yang putus kuliah beralih ke budi daya melon hidroponik sebagai jalan ekonomi baru bagi desa.",
-  "date": "23 November 2026",
-  "image": "assets/img/kemendes-dorong-pemuda-desa-garap-melon-hidroponik.jpg",
-  "imageV": "mwt42hbl",
-  "tags": [
-   "melon hidroponik",
-   "Kementerian Desa",
-   "ekonomi desa",
-   "pertanian modern"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479897-bantu-pemuda-desa-staf-ahli-kemendes-dukung-pertanian-modern-melon-hidroponik"
- },
- {
-  "slug": "dividen-final-xcis-rp0-005-per-unit-cair-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Final XCIS Rp0,005/Unit: [Koreksi] Cum Tunai 4 Desember",
-  "deck": "Surat koreksi XCIS menambahkan tanggal cum dividen di pasar tunai, 4 Desember 2026. Jumlah dividen dan tanggal pembayaran 18 Desember tidak berubah.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XCIS",
-   "dividen",
-   "DIRE",
-   "koreksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XCIS_E062_e1588538-d30c-43c1-9771-641d81b70b1f-20261123155346.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "paparan-publik-spma-26-november-laba-9-bulan-turun-7-4",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik SPMA: Kas [Pulih] ke Rp203,1 Miliar per Oktober",
-  "deck": "Suparma (SPMA) ungkap dalam sesi tanya jawab paparan publik bahwa kas sempat turun 45,5% lalu pulih ke Rp203,1 miliar per Oktober 2026, melampaui posisi akhir 2025.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SPMA",
-   "Paparan Publik",
-   "Kas dan Likuiditas",
-   "Rugi Kurs"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_SPMA_E003_25b19e11-1d6d-4897-9bbe-22e014c3e418-20261123155314.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-prda-23-november-stock-split-1-5-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PRDA 23 November: [Stock Split] 1:5 Disetujui",
-  "deck": "RUPSLB Prodia menyetujui stock split 1:5, menambah saham beredar dari 937,5 juta jadi 4,69 miliar lembar, efektif 18 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRDA",
-   "Stock Split",
-   "RUPSLB",
-   "Prodia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_PRDA_E019_4082e5d8-f271-475a-ab39-947744d8b4f1-20261123152842.pdf",
   "sourceLabel": "IDX"
  }
 ];

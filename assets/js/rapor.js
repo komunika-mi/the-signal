@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-11-28T05:54:45.251+07:00",
+ "diperbarui": "2026-12-01T11:56:20.868+07:00",
  "entri": [
+  {
+   "id": "2026-12-01-2",
+   "edisi": "2026-12-01",
+   "benang": "Laba Medco Melonjak, Neraca Dagang Terus Surplus",
+   "klaim": "Performa emiten energi dan komoditas bergerak selaras dengan tren ekspor nasional yang terus menguat.",
+   "penanda": "Data ekspor Oktober dari BPS menunjukkan surplus beruntun masih berlanjut",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "data ekspor Oktober dari BPS, yang terbit awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-01-1",
+   "edisi": "2026-12-01",
+   "benang": "Lima Emiten Rilis Keterbukaan Tata Kelola Serentak",
+   "klaim": "Keterbukaan informasi administratif lima emiten ini melanjutkan arah pengetatan keterbukaan bursa yang sudah terlihat pada edisi lalu, bersifat rutin administratif dan bukan sinyal perubahan fundamental.",
+   "penanda": "Bursa kembali meminta konfirmasi serupa ke emiten lain menjelang rebalancing bobot MSCI Desember",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "menjelang rebalancing bobot MSCI Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-11-27-3",
    "edisi": "2026-11-27",
@@ -701,8 +723,13 @@ var RAPOR = {
    "penanda": "Penetapan harga referensi CPO untuk Desember oleh Kementerian Perdagangan",
    "tenggat": "2026-11-05",
    "tenggatLabel": "awal bulan depan",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "hpe-kakao-turun-5-4-persen-harga-acuan-cpo-juga-turun",
+    "judul": "HPE Kakao Turun 5,4 Persen, Harga Acuan CPO Juga Turun",
+    "tanggal": "30 November 2026",
+    "alasan": "Artikel ini melaporkan Kemendag menurunkan harga acuan CPO (turun 2,83%) bersamaan penetapan HPE akhir November, menunjukkan sokongan harga CPO yang menopang laba sawit mulai mengecil begitu kuartal keempat dimulai, sesuai arah klaim."
+   }
   },
   {
    "id": "2026-10-30-1",
@@ -1351,7 +1378,7 @@ var RAPOR = {
    "penanda": "Apakah BEI mengeluarkan aturan tertulis baru soal format pelaporan dana publik, atau pola koreksi ini berhenti dengan sendirinya",
    "tenggat": "2026-10-15",
    "tenggatLabel": "pekan depan",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1558,7 +1585,7 @@ var RAPOR = {
    "penanda": "Agenda resmi RUPSLB BRIS serta GIAA yang terbit pertengahan Oktober, yang akan memastikan besaran akhir penerbitan saham baru",
    "tenggat": "2026-10-15",
    "tenggatLabel": "agenda resmi RUPSLB BRIS serta GIAA yang terbit pertengahan Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1656,7 +1683,7 @@ var RAPOR = {
    "penanda": "RUPSLB HRTA dan IBOS saat pemegang saham independen menentukan menyetujui atau menolak rencana yang diajukan",
    "tenggat": "2026-10-16",
    "tenggatLabel": "RUPSLB HRTA dan IBOS yang sama-sama dijadwalkan 16 Oktober 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

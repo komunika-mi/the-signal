@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah kerja sama pendidikan teknologi, bukan aturan atau anggaran baru: KEK Singhasari resmi menggandeng kampus bisnis India IIM Bangalore untuk mencetak insinyur AI, menyusul kerja sama sebelumnya dengan perusahaan chip ARM yang menargetkan 15.000 insinyur semikonduktor dalam tiga tahun. Kelas pertamanya sudah digelar hanya lima bulan setelah nota kesepahaman diteken Juli 2026, jadi yang terdampak langsung adalah mahasiswa dan insinyur muda yang jadi sasaran pelatihan, serta pelaku UMKM yang disebut ikut diuntungkan lewat perluasan QRIS ke luar negeri. Pola yang terlihat adalah Indonesia menumpuk kerja sama teknologi dan dagang dengan banyak pihak sekaligus, dari ARM dan IIM Bangalore sampai QRIS lintas negara dan perjanjian dagang dengan Uni Eropa, Amerika Serikat, CPTPP, serta OECD, sehingga arahnya lebih mengarah ke penyebaran mitra ketimbang menggantungkan diri pada satu negara atau sektor. Yang akan menentukan apakah kerja sama dengan India ini berlanjut jadi sesuatu yang lebih mengikat adalah penyelesaian perjanjian dagang bebas RI-India yang disebut masih berjalan, karena rilis ini belum menyebut tenggat waktunya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
@@ -138,7 +138,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah bukan daya saing ekspor nonmigas, karena surplusnya justru naik dari US$5,67 miliar jadi US$5,81 miliar. Penyusutan surplus total dari US$3,36 miliar di September jadi US$1,65 miliar di Oktober didorong oleh defisit minyak dan gas yang melebar jadi US$4,15 miliar, akibat harga minyak dunia yang naik membuat tagihan impor migas membengkak. Artinya tekanan datang dari sisi energi, dan dampaknya akan paling terasa bagi importir bahan bakar serta anggaran subsidi energi, bukan bagi eksportir nonmigas yang kinerjanya masih kuat. Yang perlu dipantau adalah data neraca dagang November 2026, karena jika harga minyak dunia terus naik, surplus total bisa makin menyusut meski ekspor nonmigas tetap solid.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "inflasi-tahunan-november-melandai-ke-3-01-persen",
@@ -166,7 +166,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah arah inflasi sudah dua bulan berturut-turut melandai, dari 3,23 persen jadi 3,01 persen, dan ini terjadi karena harga pangan seperti ayam, telur, dan cabai rawit turun berkat pasokan yang lebih banyak dari daerah penghasil. Yang terdampak langsung adalah konsumen rumah tangga yang membeli bahan pangan sehari-hari, serta peternak dan petani di sentra produksi yang kini menghadapi harga jual lebih rendah. Tapi ada sinyal berlawanan dari tarif angkutan udara yang justru naik karena biaya tambahan bahan bakar dan permintaan tiket yang meningkat, sehingga penumpang pesawat kemungkinan merasakan harga tiket lebih mahal menjelang libur akhir tahun. Arahnya masih condong ke pelandaian inflasi secara keseluruhan, tapi kenaikan tarif transportasi ini bisa membesar kalau musim libur Natal dan Tahun Baru mendorong permintaan tiket lebih tinggi lagi. Yang akan memastikan arah ini adalah data inflasi Desember 2026, yang biasanya dirilis awal Januari dan akan menunjukkan apakah efek musim liburan menambah tekanan harga transportasi atau justru mereda.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
@@ -672,7 +672,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah mulai berlakunya perjanjian dagang dengan Kanada per 1 Desember 2026, dan rencana perjanjian serupa dengan Uni Eropa pada awal 2027, yang intinya memberi keringanan tarif dan kemudahan arus barang serta investasi antarnegara. Yang kena dampak langsung adalah pelaku usaha ekspor dan investor yang mengincar pasar di luar Jawa, karena pemerintah menyebut lebih dari separuh investasi triwulan ketiga 2026 justru mengalir ke kawasan ekonomi khusus di luar Jawa. Pola yang terlihat adalah pemerintah mengandalkan beberapa perjanjian dagang sekaligus, bukan satu kebijakan besar, untuk menutup celah antara pertumbuhan saat ini di 5,47 persen dengan target 6 persen tahun depan. Yang akan menentukan apakah strategi ini berjalan sesuai rencana adalah angka pertumbuhan ekonomi triwulan IV dan data pertumbuhan penuh tahun 2026 yang baru rilis awal 2027, serta apakah perjanjian dengan Uni Eropa benar berlaku tepat 1 Januari 2027 seperti ditargetkan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pemerintah-dan-bi-siapkan-lima-jurus-perkuat-industri-padat-karya",
@@ -700,7 +701,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari rakor ini bukan aturan yang langsung berlaku, melainkan daftar target dan jadwal. Insentif pajak untuk tekstil dan alas kaki masih dalam tahap dipercepat penerbitannya, kredit padat karya senilai Rp600 miliar baru ditargetkan tersalur pada 2027, dan pelatihan vokasi serta perluasan QRIS baru akan mulai diuji coba Desember 2026 sampai kuartal pertama 2027. Pihak yang kena dampak langsung adalah pelaku usaha tekstil dan alas kaki di Jawa Barat, Jawa Tengah, Banten, dan Jawa Timur, pekerja di sentra elektronik Kepulauan Riau, sektor perikanan dan rumput laut di Sulawesi Selatan, Kalimantan Utara, dan NTT, serta pedagang kecil di Sidoarjo, Jakarta Utara, dan Medan yang jadi target QRIS. Arahnya menunjukkan pemerintah dan Bank Indonesia mulai menyasar kebijakan per sektor dan per daerah secara spesifik, bukan stimulus ekonomi yang berlaku umum untuk semua industri. Yang akan menentukan apakah pendekatan ini benar berjalan atau sekadar rencana di atas kertas adalah apakah aturan pajak untuk tekstil itu benar terbit sesuai target, dan apakah pilot vokasi serta penyaluran kredit padat karya benar dimulai sesuai jadwal Desember 2026.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "adhi-hadapi-pkpu-baru-dari-cv-cahaya-sampurna-di-pn-surabaya",

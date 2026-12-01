@@ -5,6 +5,99 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "byan-komisaris-independen-nurfaizi-suwandi-mundur-29-november",
+  "category": "Aksi Korporasi",
+  "title": "BYAN: Komisaris Independen Nurfaizi Suwandi [Mundur] 29 November",
+  "deck": "Nurfaizi Suwandi mengajukan surat pengunduran diri dari jabatan Komisaris Independen Bayan Resources tertanggal 29 November 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "Komisaris Independen",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BYAN_E019_cd3f0347-cecd-44fc-963d-5957b40691ea-20261201095822.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smra-kurangi-modal-3-anak-usaha-transaksi-afiliasi-rp31-m",
+  "category": "Aksi Korporasi",
+  "title": "SMRA Kurangi Modal 3 Anak Usaha [Transaksi Afiliasi] Rp31 M",
+  "deck": "Tiga anak usaha SMRA, dua di antaranya patungan dengan Sumitomo Forestry, memangkas modal disetor senilai total Rp31 miliar yang disetujui akhir November 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMRA",
+   "transaksi afiliasi",
+   "pengurangan modal",
+   "Summarecon"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_SMRA_E019_895329d0-6a82-4674-a341-1161bbca1f93-20261201095740.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inds-transaksi-afiliasi-sewa-7-forklift-listrik-rp1-2-m-tahun",
+  "category": "Aksi Korporasi",
+  "title": "INDS: [Transaksi Afiliasi] Sewa 7 Forklift Listrik Rp1,2 M/Tahun",
+  "deck": "Anak usaha INDS, PT Sinar Indra Nusajaya, menyewa 7 unit forklift listrik dari PT Bagaskoro Mega Langgeng senilai Rp1,2 miliar per tahun, mulai 1 Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INDS",
+   "transaksi afiliasi",
+   "Indospring",
+   "sewa forklift"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_INDS_E025A_6c2ce110-158a-4a74-bb69-e329c0018cad-20261201095643.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dart-ke-bursa-tak-ada-informasi-material-di-balik-lonjakan-saham",
+  "category": "Aksi Korporasi",
+  "title": "DART ke Bursa: [Tak Ada] Informasi Material di Balik Lonjakan Saham",
+  "deck": "DART menjawab permintaan penjelasan Bursa atas volatilitas sahamnya: tidak ada informasi material, aktivitas pemegang saham tertentu, atau aksi korporasi yang mendasarinya.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DART"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DART_E023A_e490a4dd-024e-4e70-9b46-8937ab1d021e-20261201095030.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "baja-dematerialisasi-saham-warkat-wajib-dikonversi-ke-bae",
+  "category": "Aksi Korporasi",
+  "title": "BAJA: [Dematerialisasi] Saham, Warkat Wajib Dikonversi ke BAE",
+  "deck": "Saranacentral Bajatama (BAJA) meminta pemegang saham berbentuk warkat atau SKS mengonversi ke saham tanpa warkat lewat BAE, sesuai aturan OJK No. 9/2025.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAJA",
+   "Saranacentral Bajatama",
+   "dematerialisasi saham",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BAJA_E019_fd654fb7-85fd-42d5-8e12-94609f78999a-20261201091307.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemeliharaan-terjadwal-tpia-april-2027-tam-60-90-hari-3-fasilitas",
+  "category": "Aksi Korporasi",
+  "title": "Pemeliharaan Terjadwal TPIA April 2027: [TAM] 60-90 Hari, 3 Fasilitas",
+  "deck": "Chandra Asri Pacific (TPIA) akan menghentikan sementara fasilitas Ethylene, Butadiene, dan sebagian Utility di Cilegon selama 60-90 hari mulai April 2027 untuk pemeliharaan terjadwal rutin.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPIA",
+   "Chandra Asri Pacific",
+   "petrokimia",
+   "pemeliharaan terjadwal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_TPIA_E019_1e663121-5b77-4281-8002-0d54dcaf5e18-20261201084829.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "medc-laba-bersih-9-bulan-2026-melonjak-ke-us-424-5-juta",
   "category": "Aksi Korporasi",
   "title": "MEDC: Laba Bersih 9 Bulan 2026 [Melonjak] ke US$424,5 Juta",
@@ -6406,102 +6499,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_ba68b244-e226-4ac4-8568-6600c0957b55-20261121121705.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tunai-dmy-shm-rp199-per-saham-cair-30-november",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Tunai DMY-SHM Rp199 per Saham, [Cair] 30 November",
-  "deck": "DMY-SHM akan membagikan dividen tunai Rp199 per saham, total Rp19,99 juta, untuk tahun buku 2025, dibayarkan 30 November 2026 setelah persetujuan RUPS Tahunan.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "dividen tunai",
-   "RUPS Tahunan",
-   "PKPU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_84a59e34-de31-4fbd-95f3-08ffeb7c0b55-20261121121032.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rups-dmy-shm-30-desember-transaksi-material-ditolak",
-  "category": "Aksi Korporasi",
-  "title": "RUPST DMY-SHM 18 Desember: Dividen Disetujui, DPS [Direvisi] 10 Des",
-  "deck": "DPS RUPST DMY-SHM direvisi jadi 10 Desember 2026, pemanggilan resmi dimajukan ke 25 November 2026; hasil rapat 18 Desember yang menyetujui dividen tetap berlaku.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "RUPST",
-   "Dividen",
-   "PMTHMETD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E013_6fdaaab2-576e-4e04-98ca-48ceec7cba30-20261121120630.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "private-placement-dmy-shm-30-des-90-000-saham-baru-dilusi-90",
-  "category": "Aksi Korporasi",
-  "title": "[Private Placement] DMY-SHM 30 Des: 90.000 Saham Baru, Dilusi 90%",
-  "deck": "DMY-SHM berencana menerbitkan 90.000 saham baru lewat private placement tanpa hak memesan efek terlebih dahulu, menaikkan saham beredar 90 persen. RUPS digelar 30 Desember 2026.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "private placement",
-   "dilusi saham",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X2_66b2bb73-6dd5-47e4-abbb-cb1b66477cf4-20261121115908.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tunai-dmy-shm-rp960-per-saham-cair-21-november",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Tunai DMY-SHM Rp960 per Saham, [Cair] 21 November",
-  "deck": "RUPST DMY-SHM menyetujui dividen tunai tahun buku 2026 Rp960 per saham, total Rp701, nyaris menyamai seluruh ekuitas perusahaan.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "dividen tunai",
-   "RUPST",
-   "ekuitas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_5e02f4c2-a928-4a74-9ac9-c5ebc7c0dcbd-20261121112045.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tunai-dmy-shm-rp1-per-saham-cair-5-februari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Tunai DMY-SHM Rp1 per Saham, [Cair] 5 Februari 2027",
-  "deck": "RUPS Tahunan DMY-SHM 6 Januari 2027 menyetujui dividen tunai tahun buku 2026 Rp1 per saham, total Rp1 juta, dibayar 5 Februari 2027.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "dividen tunai",
-   "RUPST",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E0X3_ddcdce6d-f15f-4ce7-9fa0-c1e61094dd68-20261121111535.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-dmy-shm-21-november-harga-limit-rp2-876-biaya-rp3-514",
-  "category": "Aksi Korporasi",
-  "title": "Buyback DMY-SHM 21 November: [Harga Limit] Rp2.876, Biaya Rp3.514",
-  "deck": "DMY-SHM berencana membeli kembali sahamnya pada 21 November 2026 lewat mekanisme Bursa Efek Indonesia, dengan batas harga Rp2.876 per saham dan perkiraan biaya Rp3.514.",
-  "date": "21 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMY-SHM",
-   "buyback",
-   "pembelian kembali saham",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261121_DMY-SHM_E006_903031af-2bc3-49b9-b5e0-45bddab5b324-20261121111136.pdf",
   "sourceLabel": "IDX"
  }
 ];

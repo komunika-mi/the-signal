@@ -3,6 +3,176 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "byan-komisaris-independen-nurfaizi-suwandi-mundur-29-november",
+  "category": "Aksi Korporasi",
+  "title": "BYAN: Komisaris Independen Nurfaizi Suwandi [Mundur] 29 November",
+  "deck": "Nurfaizi Suwandi mengajukan surat pengunduran diri dari jabatan Komisaris Independen Bayan Resources tertanggal 29 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T09:58:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BYAN_E019_cd3f0347-cecd-44fc-963d-5957b40691ea-20261201095822.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BYAN",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "Komisaris Independen",
+   "Tata Kelola"
+  ],
+  "body": [
+   "Bayan Resources Tbk (BYAN) melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa Nurfaizi Suwandi mengundurkan diri dari jabatan Komisaris Independen perusahaan. Surat pengunduran diri tertanggal 29 November 2026 itu diterima secara resmi oleh manajemen BYAN sehari kemudian, pada 30 November 2026.",
+   "Dalam laporan yang ditandatangani Corporate Secretary BYAN, Farih Romdoni Putra, perusahaan menyatakan pengunduran diri ini tidak menimbulkan dampak material negatif terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha BYAN. Dokumen tidak menyebutkan alasan pengunduran diri Nurfaizi maupun nama calon pengganti yang akan mengisi posisi tersebut.",
+   "Laporan ini terbit tak lama setelah BYAN menggelar RUPSLB pada 23 November 2026 yang mengganti total jajaran direksi dan komisaris perusahaan menyusul masuknya PT Jhonlin Baratama sebagai pemegang saham baru. Dokumen yang diterbitkan kali ini tidak menjelaskan apakah posisi Nurfaizi terkait dengan proses pergantian pengurus tersebut."
+  ],
+  "fotoAdegan": "Modern glass office tower exterior in a Jakarta business district, overcast sky, pedestrians crossing in foreground",
+  "takeaway": "Kami menilai laporan ini netral bagi fundamental Bayan Resources, karena mundurnya satu komisaris independen tanpa alasan yang diungkap dan tanpa dampak keuangan langsung belum cukup untuk disebut sinyal positif atau negatif. Yang tersentuh di sini adalah tata kelola perusahaan, bukan ekuitas atau kas, karena komisaris independen bertugas mengawasi keputusan direksi agar tidak merugikan pemegang saham minoritas, dan kekosongan posisi ini untuk sementara mengurangi lapis pengawasan itu. Perlu dicatat laporan ini datang hanya sepekan setelah RUPSLB 23 November yang mengganti total direksi dan komisaris BYAN pasca masuknya Jhonlin Baratama, sehingga pergantian pengurus di perusahaan ini masih berlangsung. Yang perlu dipantau selanjutnya adalah kapan BYAN mengumumkan pengganti Nurfaizi dan RUPS yang akan mengesahkannya, karena dokumen ini belum menyebutkan jadwal atau nama kandidatnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "smra-kurangi-modal-3-anak-usaha-transaksi-afiliasi-rp31-m",
+  "category": "Aksi Korporasi",
+  "title": "SMRA Kurangi Modal 3 Anak Usaha [Transaksi Afiliasi] Rp31 M",
+  "deck": "Tiga anak usaha SMRA, dua di antaranya patungan dengan Sumitomo Forestry, memangkas modal disetor senilai total Rp31 miliar yang disetujui akhir November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T09:57:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_SMRA_E019_895329d0-6a82-4674-a341-1161bbca1f93-20261201095740.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMRA",
+  "tags": [
+   "SMRA",
+   "transaksi afiliasi",
+   "pengurangan modal",
+   "Summarecon"
+  ],
+  "body": [
+   "PT Summarecon Agung Tbk (SMRA) melaporkan transaksi afiliasi berupa pengurangan modal disetor di tiga perusahaan yang dikendalikannya, sesuai Peraturan OJK Nomor 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Dalam laporan yang diteken Corporate Secretary Lydia Tjio dan disampaikan ke OJK serta Bursa Efek Indonesia pada 1 Desember 2026, pengurangan modal pertama terjadi di PT Summarecon Bali Indah senilai Rp11 miliar, dengan pemegang saham yang mengurangi penyertaannya adalah PT Summarecon Investment Property. Perubahan anggaran dasar untuk pengurangan modal ini disetujui pada 28 November 2026.",
+   "Pengurangan modal kedua terjadi di PT Summa Sinar Fajar, yang disetor oleh dua pemegang saham berbeda. PT Summarecon Property Development mengurangi penyertaannya senilai Rp10,2 miliar, sementara mitra patungannya, Sumitomo Forestry (Singapore) Ltd, mengurangi penyertaannya senilai Rp9,8 miliar. Perubahan anggaran dasar untuk kedua pengurangan modal ini disetujui pada 30 November 2026, sehingga total pengurangan modal dari ketiga transaksi tersebut mencapai sekitar Rp31 miliar.",
+   "Dalam laporannya, Summarecon menyatakan bahwa transaksi ini tidak berdampak pada kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Construction workers framing timber-based houses on a suburban housing development site, scaffolding and cranes in soft morning light",
+  "takeaway": "Laporan ini kami nilai netral karena nilainya relatif kecil dibanding skala aset Summarecon, dan perseroan sendiri menyatakan tidak ada dampak terhadap operasional atau keuangan. Yang tersentuh adalah modal disetor, yaitu dana yang ditanam pemegang saham di anak usaha, bukan arus kas operasional Summarecon secara langsung, sehingga penurunannya di tiga anak usaha ini kemungkinan berarti sebagian dana tersebut dikembalikan ke masing-masing pemegang saham, termasuk Summarecon dan mitra patungannya Sumitomo Forestry. Pelaku pasar biasanya memperhatikan perubahan modal semacam ini karena bisa mengubah proporsi kepemilikan atau menandakan penyesuaian skala bisnis anak usaha, meski di sini besarannya tergolong kecil untuk ukuran grup Summarecon. Dokumen ini tidak menyebut agenda lanjutan karena persetujuan perubahan anggaran dasarnya sudah dilakukan pada 28 dan 30 November 2026, sehingga yang perlu dipantau berikutnya adalah apakah efek pengurangan modal ini tercermin di laporan keuangan Summarecon pada kuartal mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "inds-transaksi-afiliasi-sewa-7-forklift-listrik-rp1-2-m-tahun",
+  "category": "Aksi Korporasi",
+  "title": "INDS: [Transaksi Afiliasi] Sewa 7 Forklift Listrik Rp1,2 M/Tahun",
+  "deck": "Anak usaha INDS, PT Sinar Indra Nusajaya, menyewa 7 unit forklift listrik dari PT Bagaskoro Mega Langgeng senilai Rp1,2 miliar per tahun, mulai 1 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T09:56:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_INDS_E025A_6c2ce110-158a-4a74-bb69-e329c0018cad-20261201095643.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INDS",
+  "tags": [
+   "INDS",
+   "transaksi afiliasi",
+   "Indospring",
+   "sewa forklift"
+  ],
+  "body": [
+   "Indospring Tbk (INDS) melaporkan transaksi afiliasi berupa perjanjian sewa forklift antara anak usahanya, PT Sinar Indra Nusajaya (SIJ), dengan PT Bagaskoro Mega Langgeng (BML). Berdasarkan laporan keterbukaan informasi yang ditandatangani Direktur INDS Bob Budiono, transaksi ini berupa penyewaan 7 unit forklift listrik dengan nilai sewa Rp1.197.600.000 per tahun, belum termasuk pajak. Masa sewa berlaku sejak 1 Desember 2026 hingga 30 November 2027.",
+   "SIJ merupakan entitas anak yang 99 persen sahamnya dimiliki Indospring, sementara BML adalah perusahaan yang sepengendali dan memiliki manajemen yang sama dengan Indospring. Karena hubungan afiliasi ini, transaksi tersebut wajib dilaporkan ke Otoritas Jasa Keuangan sesuai Pasal 6 ayat 1 huruf c POJK No. 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan.",
+   "Perseroan menyatakan nilai transaksi ini kurang dari 0,5 persen dari modal disetor perusahaan, sehingga tidak memerlukan penilaian independen dari Kantor Jasa Penilai Publik. Manajemen menilai transaksi ini wajar. Laporan yang beredar hari ini merupakan versi koreksi atas laporan sebelumnya, meski dokumen yang diterima tidak merinci bagian mana yang diperbaiki."
+  ],
+  "fotoAdegan": "Electric forklifts moving pallets inside an industrial vehicle-parts warehouse, workers in uniform, overhead lighting",
+  "takeaway": "Transaksi ini kami nilai netral bagi Indospring, karena nilainya kecil dan merupakan urusan rutin antar entitas dalam satu grup usaha, bukan sinyal perubahan arah bisnis. Pos yang tersentuh hanya beban sewa operasional anak usaha, bukan ekuitas atau arus kas utama perseroan, dan yang biasanya diwaspadai pasar dari transaksi afiliasi semacam ini adalah potensi harga sewa yang tidak mencerminkan harga pasar karena kedua pihak berada dalam grup yang sama, meski di sini manajemen sudah menyatakan wajar. Yang perlu dipantau berikutnya adalah apakah masa sewa yang berjalan hingga 30 November 2027 ini berjalan sesuai rencana, serta apakah ada laporan transaksi afiliasi lain dari entitas sepengendali Indospring yang bisa menambah total eksposur transaksi semacam ini dalam grup.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Mulai masa sewa 7 unit forklift listrik"
+   },
+   {
+    "tanggal": "2027-11-30",
+    "acara": "Berakhirnya masa sewa forklift listrik"
+   }
+  ]
+ },
+ {
+  "slug": "dart-ke-bursa-tak-ada-informasi-material-di-balik-lonjakan-saham",
+  "category": "Aksi Korporasi",
+  "title": "DART ke Bursa: [Tak Ada] Informasi Material di Balik Lonjakan Saham",
+  "deck": "DART menjawab permintaan penjelasan Bursa atas volatilitas sahamnya: tidak ada informasi material, aktivitas pemegang saham tertentu, atau aksi korporasi yang mendasarinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T09:50:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DART_E023A_e490a4dd-024e-4e70-9b46-8937ab1d021e-20261201095030.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DART",
+  "tags": [
+   "DART"
+  ],
+  "body": [
+   "Duta Anggada Realty Tbk (DART) mengirim surat penjelasan bernomor 0226/DAR/XII/26 kepada Bursa Efek Indonesia pada 1 Desember 2026, menjawab permintaan penjelasan bursa terkait volatilitas transaksi efek perseroan. Dalam surat itu, DART menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi nilai efek atau keputusan investasi pemodal, baik sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E.",
+   "Perseroan juga menegaskan tidak ada informasi, fakta, atau kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham. DART menambahkan bahwa perseroan belum memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang berdampak pada status pencatatan sahamnya di bursa, setidaknya untuk tiga bulan ke depan.",
+   "Terkait permintaan bursa agar Corporate Secretary menanyakan rencana pemegang saham utama atas kepemilikan sahamnya, DART menjawab bahwa belum ada rencana dari pemegang saham utama terkait hal tersebut dalam waktu dekat. Surat dibuat secara elektronik dan ditandatangani atas nama Duta Anggada Realty Tbk oleh Aka Permata."
+  ],
+  "fotoAdegan": "",
+  "takeaway": "Laporan ini netral bagi DART, karena isinya murni bantahan rutin terhadap permintaan penjelasan bursa, bukan informasi baru yang mengubah prospek perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau laba per saham yang tersentuh di sini, sebab surat ini hanya mengonfirmasi ketiadaan aksi korporasi atau informasi material, bukan melaporkan transaksi keuangan. Permintaan penjelasan semacam ini biasanya muncul ketika bursa mencatat pergerakan harga atau volume saham yang tidak biasa, sehingga jawaban DART mengindikasikan pergerakan sahamnya belakangan ini tidak didasari kabar fundamental yang diketahui perseroan. Yang perlu dipantau selanjutnya adalah apakah bursa akan mengambil langkah lanjutan seperti pemantauan khusus jika volatilitas berlanjut, serta apakah muncul keterbukaan informasi baru dalam tiga bulan ke depan sesuai batas waktu yang disebut perseroan sendiri dalam surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "baja-dematerialisasi-saham-warkat-wajib-dikonversi-ke-bae",
+  "category": "Aksi Korporasi",
+  "title": "BAJA: [Dematerialisasi] Saham, Warkat Wajib Dikonversi ke BAE",
+  "deck": "Saranacentral Bajatama (BAJA) meminta pemegang saham berbentuk warkat atau SKS mengonversi ke saham tanpa warkat lewat BAE, sesuai aturan OJK No. 9/2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T09:13:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BAJA_E019_fd654fb7-85fd-42d5-8e12-94609f78999a-20261201091307.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BAJA",
+  "tags": [
+   "BAJA",
+   "Saranacentral Bajatama",
+   "dematerialisasi saham",
+   "OJK"
+  ],
+  "body": [
+   "Saranacentral Bajatama Tbk (BAJA) mengumumkan pelaksanaan dematerialisasi saham, yakni proses mengubah saham yang masih berbentuk fisik atau Surat Kolektif Saham (SKS) menjadi saham elektronik tanpa warkat. Perseroan meminta seluruh pemegang saham yang masih memegang warkat atau SKS untuk memperbarui data dan mengembalikan SKS-nya kepada Biro Administrasi Efek (BAE) yang mengelola administrasi saham BAJA, agar sahamnya dikonversi dan dimasukkan ke rekening titipan.",
+   "Langkah ini merupakan pelaksanaan Peraturan OJK No. 9 Tahun 2025 yang berlaku sejak 6 Mei 2025. Pasal 3 aturan itu mewajibkan perusahaan terbuka menerbitkan bukti kepemilikan saham dalam bentuk tanpa warkat, sementara Pasal 4 mewajibkan perusahaan dan pemegang saham yang masih memegang warkat atau SKS untuk melakukan dematerialisasi atas saham yang dimilikinya.",
+   "Perseroan menegaskan, jika setelah masa pelaksanaan dematerialisasi berakhir masih ada saham warkat yang belum diperbarui datanya ke BAE, saham tersebut akan dimasukkan ke kelompok Saham Yang Tidak Diklaim. Pemegang saham tetap memiliki hak mengajukan klaim kepemilikan lewat BAE, namun dibatasi paling lama lima tahun setelah masa pelaksanaan dematerialisasi berakhir. Surat ini ditandatangani Handaja Susanto atas nama Saranacentral Bajatama Tbk, tertanggal 1 Desember 2026."
+  ],
+  "fotoAdegan": "Clerk organizing rows of aged paper certificates into archive boxes inside a quiet records storage room, documents angled away from camera.",
+  "takeaway": "Laporan ini netral bagi fundamental BAJA, sebab isinya kepatuhan terhadap kewajiban regulasi OJK, bukan keputusan bisnis yang mengubah kondisi keuangan perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh langsung di sini, karena jumlah saham beredar tidak berubah, hanya bentuk pencatatannya dari fisik (warkat atau Surat Kolektif Saham) menjadi elektronik di rekening efek. Yang perlu dicermati pemegang saham BAJA yang masih punya warkat adalah risiko sahamnya masuk kelompok Saham Tidak Diklaim bila tidak segera mengurus konversi ke Biro Administrasi Efek, meski hak klaim masih terbuka hingga lima tahun setelah periode dematerialisasi berakhir. Dokumen ini tidak menyebutkan tanggal pasti kapan periode pelaksanaan dematerialisasi itu berakhir, jadi pemegang saham warkat sebaiknya langsung menghubungi BAE perusahaan untuk memastikan datanya sudah diperbarui.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "pemeliharaan-terjadwal-tpia-april-2027-tam-60-90-hari-3-fasilitas",
+  "category": "Aksi Korporasi",
+  "title": "Pemeliharaan Terjadwal TPIA April 2027: [TAM] 60-90 Hari, 3 Fasilitas",
+  "deck": "Chandra Asri Pacific (TPIA) akan menghentikan sementara fasilitas Ethylene, Butadiene, dan sebagian Utility di Cilegon selama 60-90 hari mulai April 2027 untuk pemeliharaan terjadwal rutin.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T08:48:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_TPIA_E019_1e663121-5b77-4281-8002-0d54dcaf5e18-20261201084829.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPIA",
+  "tags": [
+   "TPIA",
+   "Chandra Asri Pacific",
+   "petrokimia",
+   "pemeliharaan terjadwal"
+  ],
+  "body": [
+   "PT Chandra Asri Pacific Tbk (TPIA) akan melaksanakan pemeliharaan terjadwal atau turnaround maintenance (TAM) di pabrik petrokimia Cilegon, Banten, mulai April 2027. Perusahaan menyebut kegiatan ini bagian dari siklus pemeliharaan berkala yang biasa dilakukan setiap 3 sampai 5 tahun. TAM kali ini mencakup fasilitas Ethylene, sebagian fasilitas Utility, dan fasilitas Butadiene, dengan estimasi lama pengerjaan 60 sampai 90 hari. Fasilitas Polymer tidak termasuk dalam cakupan pemeliharaan dan akan tetap beroperasi seperti biasa.",
+   "Untuk menjaga pasokan ke pelanggan selama periode penghentian produksi itu, perusahaan menyiapkan pengaturan operasional serta stok penyangga (buffer stock) untuk produk Polypropylene (PP), Polyethylene (PE), dan Styrene Monomer (SM) bagi pelanggan langsung yang menjadi mitra strategisnya. Perusahaan juga menyatakan akan terus berkoordinasi dengan pelanggan untuk mengatur ulang rencana kebutuhan dan pengiriman produk sepanjang masa pemeliharaan.",
+   "Direktur Sumber Daya Manusia dan Urusan Korporat Chandra Asri Group, Suryandi, mengatakan pemeliharaan terjadwal ini bertujuan menjaga keandalan dan keselamatan fasilitas produksi sekaligus memastikan kesiapan operasional jangka panjang. Dalam laporan keterbukaan informasi ini, kolom dampak kejadian terhadap kondisi keuangan dan kelangsungan usaha tidak diisi dengan angka atau proyeksi kuantitatif oleh perusahaan."
+  ],
+  "fotoAdegan": "Workers in safety gear inspecting pipes and valves at a large petrochemical plant, overcast sky, industrial scaffolding.",
+  "takeaway": "Laporan ini netral bagi TPIA: produksi Ethylene dan Butadiene memang berhenti selama 60 sampai 90 hari, tapi ini kegiatan rutin terjadwal, bukan gangguan mendadak, dan perusahaan sudah menyiapkan stok penyangga serta membiarkan fasilitas Polymer tetap jalan. Yang tersentuh adalah volume produksi dan arus kas operasional, karena pabrik yang berhenti produksi selama dua sampai tiga bulan otomatis mengurangi barang yang bisa dijual pada periode itu, meski dokumen ini tidak memberi angka perkiraan kerugian atau penurunan pendapatan. Yang perlu dipantau selanjutnya adalah realisasi mulainya TAM pada April 2027 dan apakah penyelesaiannya sesuai jendela 60 sampai 90 hari yang disebutkan, karena keterlambatan penyelesaian akan memperpanjang periode produksi yang hilang dan menguji seberapa cukup stok penyangga yang sudah disiapkan perusahaan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "medc-laba-bersih-9-bulan-2026-melonjak-ke-us-424-5-juta",
   "category": "Aksi Korporasi",
   "title": "MEDC: Laba Bersih 9 Bulan 2026 [Melonjak] ke US$424,5 Juta",

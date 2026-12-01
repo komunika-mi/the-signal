@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
+  "category": "Perbankan",
+  "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
+  "deck": "KPPU mengingatkan rencana penerapan bank berlisensi ganda (universal banking) berisiko memicu konsentrasi pasar, penguasaan data berlebih, dan hambatan bagi pesaing baru.",
+  "image": "assets/img/teller-bank.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T13:40:41.120Z",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-soroti-risiko-konsentrasi-pasar-dalam-implementasi-universal-banking",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "KPPU",
+   "universal banking",
+   "persaingan usaha",
+   "LPS"
+  ],
+  "body": [
+   "Komisi Pengawas Persaingan Usaha (KPPU) mengingatkan bahwa rencana penerapan universal banking, yaitu model bank dengan lisensi ganda yang bisa menjalankan berbagai layanan keuangan sekaligus, berpotensi menimbulkan konsentrasi pasar, penguasaan data berlebih oleh segelintir pemain, serta hambatan bagi pelaku usaha lain untuk bersaing. Peringatan itu disampaikan anggota KPPU, Eugenia Mardanugraha, dalam forum diskusi yang digelar Lembaga Penjamin Simpanan (LPS) di Jakarta, Selasa (1/12), yang membahas peran penjamin simpanan jika model ini diterapkan. Topik ini penting karena menyangkut struktur kompetisi di industri keuangan nasional, bukan sekadar urusan teknis perbankan.",
+   "Eugenia menjelaskan bahwa penggabungan layanan perbankan, pembayaran, investasi, dan asuransi dalam satu kelompok usaha punya alasan ekonomi yang masuk akal, karena teknologi, data, jaringan kantor, dan basis nasabah bisa dipakai bersama sehingga operasional jadi lebih efisien dan produk baru lebih mudah dikembangkan. Namun ia menegaskan manfaat itu tidak otomatis bertambah seiring skala usaha yang makin besar. Semakin luas layanan yang digabungkan, semakin besar pula kompleksitas yang harus dikelola, termasuk risiko satu kelompok usaha menguasai pasar secara berlebihan.",
+   "Secara spesifik, Eugenia menyebut sejumlah praktik yang perlu diawasi dalam penerapan universal banking, yaitu bundling dan tying atau pengaitan penjualan satu produk dengan produk lain, transaksi antarunit dalam satu grup usaha, penguasaan data nasabah, keterhubungan antarlayanan keuangan, dan potensi konflik kepentingan antara unit-unit dalam grup yang sama. Menurutnya, persaingan di industri keuangan kini bergeser dari sekadar persaingan antarbank dalam simpanan dan kredit, menjadi persaingan antarekosistem layanan keuangan yang mengintegrasikan pembayaran, investasi, dan asuransi dalam satu paket.",
+   "Dalam kondisi itu, penguasaan data, teknologi, jaringan, dan akses pendanaan bisa menjadi senjata kompetitif bagi kelompok usaha besar, sehingga KPPU menilai perlu ada keterbukaan pasar dan kesempatan yang setara bagi pelaku usaha lain. Lewat forum tersebut, KPPU mendorong agar perspektif persaingan usaha turut dipertimbangkan dalam penyusunan kebijakan sektor keuangan terkait rencana penerapan bank berlisensi ganda."
+  ],
+  "fotoAdegan": "Bank teller counter inside a modern Indonesian bank branch, customers queuing quietly, soft daylight through windows",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Yang berubah dari siaran ini bukan aturan baru, melainkan masuknya pandangan KPPU soal risiko persaingan ke dalam pembahasan rencana penerapan bank berlisensi ganda atau universal banking, lewat forum diskusi yang digelar LPS. Pihak yang berpotensi terdampak adalah bank-bank besar yang berencana menggabungkan layanan perbankan, pembayaran, investasi, dan asuransi dalam satu grup usaha, pelaku usaha jasa keuangan lain yang harus bersaing dengan ekosistem besar semacam itu, serta nasabah yang pilihannya bisa menyempit jika satu grup menguasai terlalu banyak layanan. Arah kebijakan ini belum bisa disimpulkan dari siaran ini, karena KPPU baru menyampaikan daftar risiko secara konseptual tanpa rancangan aturan, tenggat, atau mekanisme pengawasan yang mengikat. Yang perlu dipantau adalah apakah masukan soal bundling produk, transaksi antarunit grup, dan penguasaan data ini akan masuk ke draf aturan resmi regulator perbankan tentang bank multi-lisensi, atau hanya berhenti sebagai catatan akademis dari satu forum diskusi."
+ },
+ {
+  "slug": "kppu-dalami-beauty-contest-di-kasus-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "KPPU Dalami [Beauty Contest] di Kasus Pasar Ciparay",
+  "deck": "KPPU memeriksa ahli dari LKPP soal mekanisme beauty contest dalam perkara dugaan pelanggaran persaingan usaha pada proyek revitalisasi Pasar Ciparay, Kabupaten Bandung.",
+  "image": "assets/img/kppu-dalami-beauty-contest-di-kasus-pasar-ciparay.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T13:40:39.357Z",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-mekanisme-beauty-contest-dalam-perkara-revitalisasi-pasar-ciparay-hadirkan-ahli-lkpp",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "Persaingan Usaha",
+   "LKPP"
+  ],
+  "body": [
+   "Komisi Pengawas Persaingan Usaha (KPPU) kembali menggelar sidang pemeriksaan lanjutan untuk perkara dugaan pelanggaran persaingan usaha dalam proyek revitalisasi Pasar Ciparay, Kabupaten Bandung. Pada sidang Selasa, 1 Desember 2026, Majelis Komisi mendalami mekanisme beauty contest, yaitu cara memilih mitra kerja sama lewat kompetisi beberapa peserta, yang dipakai dalam proyek tersebut.",
+   "Untuk mendalami hal itu, Investigator KPPU menghadirkan ahli dari Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP), yaitu Direktur Penanganan Permasalahan Hukum LKPP Raden Ari Widianto. Ia menjelaskan bahwa beauty contest pada dasarnya mirip tender atau lelang karena sama-sama melibatkan beberapa peserta yang berkompetisi untuk dipilih. Namun menurut pengalamannya, belum ada aturan teknis yang secara khusus dan rinci mengatur mekanisme ini ketika dipakai untuk pemanfaatan aset milik desa, seperti kasus Pasar Ciparay.",
+   "Keterangan itu menjadi salah satu fokus Majelis Komisi, yang beranggotakan Ketua KPPU Gopprera Panggabean dan Anggota KPPU Aru Armando, dengan Anggota KPPU Budi Joyo Santoso sebagai Ketua Majelis. Majelis mencermati bagaimana proses pemilihan mitra dijalankan dan apakah sudah sesuai dengan ketentuan pemanfaatan aset desa yang berlaku. Agenda sidang semula juga mencakup pemeriksaan saksi yang diajukan Terlapor II, tetapi batal dilaksanakan karena Terlapor II menarik pengajuan saksi tersebut.",
+   "Pemeriksaan ahli ini merupakan bagian dari proses pembuktian sebelum Majelis Komisi mengambil putusan atas dugaan pelanggaran dalam proyek revitalisasi pasar tersebut. KPPU menyatakan proses pemeriksaan akan berlanjut untuk melengkapi keterangan dan alat bukti lain terkait perkara ini."
+  ],
+  "fotoAdegan": "Workers renovating wooden market stalls at a traditional Indonesian market, scaffolding and building materials around, daytime",
+  "fotoSumber": "https://kppu.go.id/uploads/news/1796131145_6b0ec9496b62c_991229df-0339-4d63-95fa-2a6aff0341dd.jpeg",
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "takeaway": "Yang berubah dari sidang ini adalah pengakuan ahli LKPP, lembaga yang memang mengurus aturan pengadaan pemerintah, bahwa belum ada aturan teknis khusus yang mengatur mekanisme beauty contest ketika dipakai untuk kerja sama pemanfaatan aset desa seperti pasar tradisional. Celah aturan ini relevan tidak hanya untuk Terlapor II dalam kasus Pasar Ciparay, tapi juga berpotensi relevan bagi pemerintah desa atau daerah lain yang memakai cara serupa untuk mencari mitra revitalisasi aset desa. Terlapor II juga membatalkan rencana menghadirkan saksinya sendiri, langkah yang bisa punya beberapa alasan dan belum cukup untuk disimpulkan artinya. Yang akan menentukan ke mana arah perkara ini adalah putusan Majelis Komisi setelah seluruh proses pembuktian rampung, sebab sidang 1 Desember ini masih tahap pemeriksaan, bukan keputusan akhir.",
+  "imageV": "mx4r0vvz"
+ },
+ {
+  "slug": "menteri-pu-target-jalan-flores-fungsional-sebelum-2028",
+  "category": "Industri",
+  "title": "Menteri PU Target Jalan Flores [Fungsional] Sebelum 2028",
+  "deck": "Menteri PU Dody Hanggodo meninjau proyek Jalan Lintas Utara Flores dan menggandeng TNI mengejar sisa 22 km yang belum terbuka, menargetkan rute 472 km ini bisa dilalui sebelum 2028.",
+  "image": "assets/img/menteri-pu-target-jalan-flores-fungsional-sebelum-2028.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T20:13:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481385-menteri-pu-tinjau-progres-jalan-lintas-utara-flores-target-rampung-2028",
+  "tags": [
+   "flores",
+   "dody hanggodo",
+   "ntt",
+   "labuan bajo"
+  ],
+  "body": [
+   "Menteri Pekerjaan Umum Dody Hanggodo turun langsung memeriksa progres pembangunan Jalan Lintas Utara Flores, jalur yang menghubungkan Labuan Bajo hingga Maumere di Nusa Tenggara Timur, pada Minggu (29/11/2026). Kunjungan ini jadi penting karena jalur sepanjang 472,48 kilometer ini bukan sekadar jalan biasa, melainkan tulang punggung yang menghubungkan gerbang wisata Labuan Bajo dengan wilayah lain di Pulau Flores, dan pemerintah mengejar agar seluruhnya bisa dipakai sebelum 2028.",
+   "Dari total panjang jalur tersebut, data BPJN NTT mencatat 385,07 kilometer sudah beraspal. Sisanya masih dalam pengerjaan, dan sekitar 22 kilometer di antaranya bahkan belum punya badan jalan sama sekali sehingga perlu dibuka dari awal. Untuk mempercepat bagian tersulit ini, Kementerian PU akan menggandeng TNI, dengan target segmen itu setidaknya bisa dilalui atau fungsional sebelum tenggat 2028 tiba.",
+   "Selain membuka akses baru, Kementerian PU juga meningkatkan lebar jalan ke standar nasional 7 meter di sepanjang jalur ini. Perbaikan ini ditujukan untuk memperlancar distribusi logistik antarwilayah di Flores sekaligus membuat perjalanan wisatawan yang melintasi pulau ini lebih nyaman. Proyek ini diharapkan turut mendorong pertumbuhan ekonomi dan memperkuat keterhubungan antarkabupaten di NTT."
+  ],
+  "fotoAdegan": "Heavy machinery and workers grading a winding dirt road through green hilly terrain on a tropical island, overcast morning",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/01/6b0ec7421eb84-menteri-pu-dody-hanggodo-tinjau-jalan-lintas-utara-flores-targetkan-akses-fungsional-sebelum-2028_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan rencana besarnya, melainkan cara mengejar sisa pekerjaan yang paling berat. Dari 472,48 kilometer jalur Labuan Bajo-Maumere, 385,07 kilometer sudah beraspal, tapi 22 kilometer sisanya bahkan belum punya badan jalan, artinya belum ada tanah yang dibuka untuk dilewati. Kementerian PU memilih menggandeng TNI untuk mengerjakan bagian itu, dan targetnya pun disebut 'fungsional sebelum 2028', bukan lagi seluruhnya rampung dan beraspal mulus. Warga dan pelaku usaha di NTT yang mengandalkan jalur ini untuk distribusi barang, serta wisatawan yang melintasi Flores dari Labuan Bajo, adalah pihak yang langsung merasakan dampaknya. Pergeseran target dari 'rampung' ke 'fungsional' ini mengarah pada pola umum proyek infrastruktur yang berkejaran dengan tenggat, yakni bagian tersulit dibuat bisa dilewati dulu sementara pengaspalan penuh menyusul belakangan, dan yang akan memastikan arah ini adalah laporan progres pembukaan 22 kilometer tersebut sepanjang 2027.",
+  "imageV": "mx4r0wd9"
+ },
+ {
   "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
   "category": "Aksi Korporasi",
   "title": "Divestasi PTPP Rp63,5 Miliar: [Lepas] Saham Air Batam ke MOYA",
@@ -28,6 +109,33 @@ var ARTICLES = [
   "takeaway": "Divestasi ini tergolong netral bagi fundamental PTPP, karena nilainya Rp63,5 miliar relatif kecil dibanding skala bisnis Perseroan, dan dokumen ini tidak menyebut apakah penjualan ini untung atau rugi bagi PTPP maupun untuk apa dana itu akan dipakai. Yang tersentuh adalah arus kas, yaitu uang tunai yang masuk ke kas Perseroan dari penjualan ini, serta pos ekuitas konsolidasi karena PTPP kehilangan kontribusi laba dari ABHU dan ABHI yang sebelumnya ikut tercatat lewat kepemilikan 40% itu. Pelaku pasar memperhatikan arus kas karena itu penentu kemampuan perusahaan membayar utang atau membiayai proyek baru, sementara perubahan di ekuitas konsolidasi memengaruhi berapa besar aset dan laba grup yang bisa diklaim pemegang saham PTPP. Yang perlu dipantau berikutnya adalah laporan keuangan PTPP periode mendatang, untuk melihat bagaimana dana Rp63,5 miliar ini sebenarnya digunakan dan apakah langkah pelepasan aset non inti semacam ini berlanjut, karena dokumen ini sendiri tidak mencantumkan tenggat atau agenda lanjutan.",
   "sentimen": "netral",
   "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina",
+  "category": "BUMN",
+  "title": "PTK Raih [Terbanyak] Penghargaan di Forum Inovasi Pertamina",
+  "deck": "PTK Group meraih gelar Best of The Best di Forum CIP 2026 Pertamina, dengan 157 dari 223 inovasi yang masuk lolos sebagai finalis.",
+  "image": "assets/img/ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T18:39:39+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481363-ptk-dominasi-forum-inovasi-cip-2026-dengan-157-karya-finalis",
+  "tags": [
+   "Pertamina",
+   "PTK Group",
+   "BUMN",
+   "Inovasi"
+  ],
+  "body": [
+   "PT Pertamina Trans Kontinental (PTK) meraih predikat tertinggi, Best of The Best, pada Forum Continuous Improvement Program (CIP) 2026 yang digelar Subholding Integrated Marine Logistics (SH IML) Pertamina pada 23 hingga 25 November 2026 di Jakarta. Dari 223 inovasi yang masuk ke forum tersebut, 157 di antaranya berasal dari PTK Group dan lolos sebagai finalis. Dominasi jumlah inovasi ini menunjukkan seberapa besar kontribusi perusahaan logistik maritim pelat merah itu dibanding unit lain di dalam subholding yang sama.",
+   "Secara keseluruhan PTK Group mengumpulkan 61 predikat Gold, 88 Silver, dan 8 Bronze dalam kompetisi tersebut. Perusahaan juga menyabet delapan dari sembilan kategori Best Performance untuk individu dan tim, sekaligus gelar Most Productive CIPers untuk pekerja paling produktif menghasilkan inovasi. Salah satu inovasi yang disorot adalah PC Prove Legacy, perbaikan dalam strategi menghadapi sengketa hukum dan penataan dokumen legal perusahaan, yang diklaim berpotensi melindungi nilai aset hingga Rp310 miliar dari gangguan pihak ketiga.",
+   "Ada juga PC Prove i-Connect V2.0, sistem yang merapikan pengelolaan kontrak dan pengarsipan dokumen secara terintegrasi agar administrasi perusahaan lebih tertata. Seluruh inovasi yang masuk forum dinilai berdasarkan lima aspek yang disingkat QCDSM, yaitu kualitas, biaya, ketepatan waktu, keselamatan kerja, dan semangat tim kerja. Direktur Utama PTK, Harris Abdi Sembiring Meliala, menyebut forum ini membuktikan bahwa inovasi yang lahir dari pekerja bisa mendorong produktivitas, efisiensi operasional, dan sinergi antarunit di dalam perusahaan.",
+   "PTK menyebut kompetisi ini sebagai cara memacu kreativitas pekerjanya secara berkelanjutan, dengan harapan layanan maritim yang ditawarkan ke lingkungan Pertamina bisa lebih aman, andal, dan efisien."
+  ],
+  "fotoAdegan": "Crew members checking mooring lines on a tugboat alongside a large tanker in an Indonesian harbor at dawn.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/01/6b0eb11f7e7f7-hasil-forum-cip-2026-pertamina-trans-kontinental-kumpulkan-ratusan-penghargaan-lewat-inovasi-operasional-dan-hukum_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah hasil kompetisi inovasi internal di unit logistik maritim Pertamina, bukan kebijakan yang menyentuh pasar atau konsumen. Satu klaim konkret yang disebut adalah potensi nilai Rp310 miliar dari inovasi penataan dokumen hukum, tapi ini masih proyeksi dari perusahaan sendiri, belum angka yang sudah muncul di laporan keuangan PTK atau Pertamina. Yang terdampak langsung adalah pekerja dan manajemen PTK, karena ajang ini soal pengakuan dan motivasi internal, bukan perubahan aturan yang menyentuh pihak di luar perusahaan. Yang belum bisa dipastikan dari berita ini adalah apakah inovasi-inovasi pemenang, termasuk PC Prove Legacy dan i-Connect V2.0, benar diterapkan secara penuh di operasional PTK dan kapan potensi penghematan Rp310 miliar itu terlihat nyata, yang baru akan terjawab lewat laporan kinerja PTK atau SH IML Pertamina berikutnya.",
+  "imageV": "mx4r0wsd"
  },
  {
   "slug": "transaksi-material-ketr-rp248-miliar-kredit-dari-bank-ccb",
@@ -137,7 +245,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah mulai berlakunya perjanjian dagang dengan Kanada per 1 Desember 2026, dan rencana perjanjian serupa dengan Uni Eropa pada awal 2027, yang intinya memberi keringanan tarif dan kemudahan arus barang serta investasi antarnegara. Yang kena dampak langsung adalah pelaku usaha ekspor dan investor yang mengincar pasar di luar Jawa, karena pemerintah menyebut lebih dari separuh investasi triwulan ketiga 2026 justru mengalir ke kawasan ekonomi khusus di luar Jawa. Pola yang terlihat adalah pemerintah mengandalkan beberapa perjanjian dagang sekaligus, bukan satu kebijakan besar, untuk menutup celah antara pertumbuhan saat ini di 5,47 persen dengan target 6 persen tahun depan. Yang akan menentukan apakah strategi ini berjalan sesuai rencana adalah angka pertumbuhan ekonomi triwulan IV dan data pertumbuhan penuh tahun 2026 yang baru rilis awal 2027, serta apakah perjanjian dengan Uni Eropa benar berlaku tepat 1 Januari 2027 seperti ditargetkan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pemerintah-dan-bi-siapkan-lima-jurus-perkuat-industri-padat-karya",
@@ -165,7 +273,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari rakor ini bukan aturan yang langsung berlaku, melainkan daftar target dan jadwal. Insentif pajak untuk tekstil dan alas kaki masih dalam tahap dipercepat penerbitannya, kredit padat karya senilai Rp600 miliar baru ditargetkan tersalur pada 2027, dan pelatihan vokasi serta perluasan QRIS baru akan mulai diuji coba Desember 2026 sampai kuartal pertama 2027. Pihak yang kena dampak langsung adalah pelaku usaha tekstil dan alas kaki di Jawa Barat, Jawa Tengah, Banten, dan Jawa Timur, pekerja di sentra elektronik Kepulauan Riau, sektor perikanan dan rumput laut di Sulawesi Selatan, Kalimantan Utara, dan NTT, serta pedagang kecil di Sidoarjo, Jakarta Utara, dan Medan yang jadi target QRIS. Arahnya menunjukkan pemerintah dan Bank Indonesia mulai menyasar kebijakan per sektor dan per daerah secara spesifik, bukan stimulus ekonomi yang berlaku umum untuk semua industri. Yang akan menentukan apakah pendekatan ini benar berjalan atau sekadar rencana di atas kertas adalah apakah aturan pajak untuk tekstil itu benar terbit sesuai target, dan apakah pilot vokasi serta penyaluran kredit padat karya benar dimulai sesuai jadwal Desember 2026.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "adhi-hadapi-pkpu-baru-dari-cv-cahaya-sampurna-di-pn-surabaya",
@@ -891,7 +999,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Penandatanganan ini memindahkan proses dari sepuluh tahun negosiasi ke tahap pelaksanaan, dengan pemerintah menargetkan perjanjian mulai berlaku Januari 2027. Begitu berlaku, lebih dari 90 persen kategori barang asal Indonesia bebas tarif masuk ke Uni Eropa sejak hari pertama, naik menjadi hampir 98,4 persen secara bertahap. Yang paling terdampak adalah eksportir sawit, kopi, kakao, ikan, tekstil, sepatu, dan furnitur, serta petani kecil sawit yang kini wajib mengikuti sistem pelacakan asal barang dan pemantauan satelit agar produknya tetap bisa masuk ke pasar itu. Investor di sektor mineral kritis, hilirisasi industri, energi, infrastruktur digital, dan kecerdasan buatan juga mendapat jaminan baru berupa perlindungan dari pengambilalihan aset oleh negara. Arah yang terlihat adalah pembukaan pasar yang makin konkret, tapi target Januari 2027 itu sendiri masih bergantung pada proses ratifikasi di kedua pihak, sehingga yang perlu dicermati adalah apakah proses itu selesai tepat waktu.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pnm-turunkan-bunga-kredit-perempuan-ke-8-per-tahun",
@@ -65320,7 +65429,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "BI: Penyaluran Kredit Baru Diprediksi [Meningkat] Akhir 2026",
   "deck": "Survei Bank Indonesia menunjukkan bank-bank memperkirakan penyaluran kredit baru meningkat pada kuartal IV 2026, seiring syarat pinjaman yang makin longgar.",
-  "image": "assets/img/teller-bank.jpg",
+  "image": "assets/img/brankas-bank.jpg",
   "date": "22 Oktober 2026",
   "isoDate": "2026-10-22T04:38:16.725Z",
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2823426.aspx",
@@ -71673,7 +71782,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "ISEF 2026 Ditutup, Komitmen Syariah Capai [Rp3,16] Triliun",
   "deck": "Bank Indonesia menutup ISEF 2026 dengan mencatat komitmen pembiayaan dan perdagangan syariah senilai Rp3,16 triliun serta transaksi produk halal Rp13,85 miliar selama lima hari acara.",
-  "image": "assets/img/brankas-bank.jpg",
+  "image": "assets/img/konter-bank-pagi.jpg",
   "date": "18 Oktober 2026",
   "isoDate": "2026-10-18T15:06:11.706Z",
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2822926.aspx",
@@ -132043,7 +132152,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "Pemerintah Siapkan [Rekening] Warga Lewat BRI dan BSI",
   "deck": "Pemerintah menyiapkan rekening bank bagi warga lewat BRI dan BSI, dipadukan data Dukcapil dan QRIS, untuk memperluas akses layanan keuangan formal.",
-  "image": "assets/img/konter-bank-pagi.jpg",
+  "image": "assets/img/perahu-nelayan.jpg",
   "date": "8 September 2026",
   "isoDate": "2026-09-08T04:27:14.201Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7083/tingkatkan-literasi-dan-inklusi-keuangan-pemerintah-siapkan-layanan-rekening-dan-integrasi-qris-bagi-masyarakat",

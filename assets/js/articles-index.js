@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
+  "category": "Perbankan",
+  "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
+  "deck": "KPPU mengingatkan rencana penerapan bank berlisensi ganda (universal banking) berisiko memicu konsentrasi pasar, penguasaan data berlebih, dan hambatan bagi pesaing baru.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/teller-bank.jpg",
+  "tags": [
+   "KPPU",
+   "universal banking",
+   "persaingan usaha",
+   "LPS"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-soroti-risiko-konsentrasi-pasar-dalam-implementasi-universal-banking",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kppu-dalami-beauty-contest-di-kasus-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "KPPU Dalami [Beauty Contest] di Kasus Pasar Ciparay",
+  "deck": "KPPU memeriksa ahli dari LKPP soal mekanisme beauty contest dalam perkara dugaan pelanggaran persaingan usaha pada proyek revitalisasi Pasar Ciparay, Kabupaten Bandung.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/kppu-dalami-beauty-contest-di-kasus-pasar-ciparay.jpg",
+  "imageV": "mx4r0vvz",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "Persaingan Usaha",
+   "LKPP"
+  ],
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-mekanisme-beauty-contest-dalam-perkara-revitalisasi-pasar-ciparay-hadirkan-ahli-lkpp",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "menteri-pu-target-jalan-flores-fungsional-sebelum-2028",
+  "category": "Industri",
+  "title": "Menteri PU Target Jalan Flores [Fungsional] Sebelum 2028",
+  "deck": "Menteri PU Dody Hanggodo meninjau proyek Jalan Lintas Utara Flores dan menggandeng TNI mengejar sisa 22 km yang belum terbuka, menargetkan rute 472 km ini bisa dilalui sebelum 2028.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/menteri-pu-target-jalan-flores-fungsional-sebelum-2028.jpg",
+  "imageV": "mx4r0wd9",
+  "tags": [
+   "flores",
+   "dody hanggodo",
+   "ntt",
+   "labuan bajo"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481385-menteri-pu-tinjau-progres-jalan-lintas-utara-flores-target-rampung-2028"
+ },
+ {
   "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
   "category": "Aksi Korporasi",
   "title": "Divestasi PTPP Rp63,5 Miliar: [Lepas] Saham Air Batam ke MOYA",
@@ -19,6 +70,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_d2ca8f2e-4289-4220-9c15-bc3121828ddf-20261201190633.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina",
+  "category": "BUMN",
+  "title": "PTK Raih [Terbanyak] Penghargaan di Forum Inovasi Pertamina",
+  "deck": "PTK Group meraih gelar Best of The Best di Forum CIP 2026 Pertamina, dengan 157 dari 223 inovasi yang masuk lolos sebagai finalis.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina.jpg",
+  "imageV": "mx4r0wsd",
+  "tags": [
+   "Pertamina",
+   "PTK Group",
+   "BUMN",
+   "Inovasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481363-ptk-dominasi-forum-inovasi-cip-2026-dengan-157-karya-finalis"
  },
  {
   "slug": "transaksi-material-ketr-rp248-miliar-kredit-dari-bank-ccb",
@@ -6417,70 +6485,6 @@ var ARTICLES = [
    "Prodia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_PRDA_E019_4082e5d8-f271-475a-ab39-947744d8b4f1-20261123152842.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "golf-tanggapi-permintaan-bei-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "GOLF Tanggapi Permintaan BEI: [Tak Ada] Informasi Material",
-  "deck": "BEI meminta penjelasan GOLF atas volatilitas transaksi sahamnya; perseroan menyatakan tidak ada informasi material tersembunyi dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GOLF",
-   "Volatilitas Saham",
-   "BEI",
-   "Intra GolfLink Resorts"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_GOLF_E023A_18ce1e4d-574a-4559-8969-4dfa2f01bb97-20261123151035.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bvic-chemical-asia-jual-283-18-juta-saham-suara-jadi-7-26",
-  "category": "Aksi Korporasi",
-  "title": "BVIC: Chemical Asia [Jual] 283,18 Juta Saham, Suara Jadi 7,26%",
-  "deck": "Chemical Asia Corporation, direktur asing Bank Victoria International, melepas 283,18 juta saham pada 20 November 2026, hak suaranya turun dari 8,80% menjadi 7,26%.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BVIC",
-   "Bank Victoria",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23112026-8851-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pola-kmi-cioud-indonesia-tambah-124-55-juta-saham-suara-5-66",
-  "category": "Aksi Korporasi",
-  "title": "POLA: KMI Cioud Indonesia [Tambah] 124,55 Juta Saham, Suara 5,66%",
-  "deck": "KMI Cioud Indonesia menambah kepemilikan di POLA lewat transaksi repurchase agreement, dari 1,94% jadi 5,66% hak suara, usai membeli 125 juta saham seharga Rp80 per saham pada 21 Oktober 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLA",
-   "laporan kepemilikan",
-   "hak suara",
-   "repurchase agreement"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23112026-9041-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-mgro-26-november-laba-bersih-naik-184-42",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MGRO: [DSCR] Utang 1,84 Kali, Laba Rp45,66 M",
-  "deck": "Dalam laporan hasil Public Expose 26 November, manajemen MGRO mengungkap rasio kemampuan bayar utang (DSCR) 1,84 kali dan memastikan target laba Rp75 miliar tahun ini masih dikejar.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MGRO",
-   "Public Expose",
-   "Mahkota Group",
-   "DSCR"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_MGRO_E003_c7bf6b03-ee0a-4194-9b62-c011f15043b7-20261123145016.pdf",
   "sourceLabel": "IDX"
  }
 ];

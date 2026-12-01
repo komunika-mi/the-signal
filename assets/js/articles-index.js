@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
+  "category": "Aksi Korporasi",
+  "title": "DIGI Akui Salah Saji LK, [Koreksi] Wajib Rampung 5 Hari Bursa",
+  "deck": "DIGI mengoreksi kesalahan pembulatan penyusutan dan mengakui keterlambatan menanggapi BEI, dengan tenggat revisi laporan keuangan kuartal III 2026 dalam lima hari bursa.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DIGI",
+   "Arkadia Digital Media",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DIGI_E019_0a00959b-22fd-4223-9538-928d9e732b16-20261201234813.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku",
   "category": "Global",
   "title": "Perjanjian Dagang RI-Kanada I-CA CEPA Resmi [Berlaku]",
@@ -6473,22 +6489,6 @@ var ARTICLES = [
    "Victoria Care Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_VICI_E007_67390ca1-e9fd-409b-96f2-ebce5948036f-20261123165103.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-bbca-milik-hd-disesuaikan-penyesuaian-efektif-30-november",
-  "category": "Aksi Korporasi",
-  "title": "Waran BBCA Milik HD Disesuaikan: [Penyesuaian] Efektif 30 November",
-  "deck": "Tiga waran terstruktur BBCA yang diterbitkan KGI Sekuritas (HD) disesuaikan harga dan rasio pelaksanaannya akibat dividen tunai BBCA, efektif 30 November 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "BBCA",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_HD_E019_c91aa92f-3a35-467a-be4c-22a1ad4d937e-20261123164736.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
+  "category": "Aksi Korporasi",
+  "title": "DIGI Akui Salah Saji LK, [Koreksi] Wajib Rampung 5 Hari Bursa",
+  "deck": "DIGI mengoreksi kesalahan pembulatan penyusutan dan mengakui keterlambatan menanggapi BEI, dengan tenggat revisi laporan keuangan kuartal III 2026 dalam lima hari bursa.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T23:48:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DIGI_E019_0a00959b-22fd-4223-9538-928d9e732b16-20261201234813.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DIGI",
+  "tags": [
+   "DIGI",
+   "Arkadia Digital Media",
+   "BEI",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Arkadia Digital Media Tbk (DIGI) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas Surat BEI No. S-14112/BEI.PP3/11-2026 yang diterima perseroan pada 13 November 2026, yang kemudian disusul dua surat lanjutan, S-14580/BEI.PLP/11-2026 dan S-14893/BEI.PLP/12-2026 yang terbit pada hari yang sama dengan tanggapan ini. Dalam suratnya, DIGI mengakui bahwa tanggapan sebelumnya yang dikirim ke BEI pada 4 November 2026 tidak pernah disampaikan ke publik, karena tim perseroan salah mengira formulir E074 di sistem SPE-IDXnet adalah formulir yang tepat untuk itu. Perseroan juga mengakui menyampaikan tanggapan permintaan penjelasan itu melewati batas waktu yang diatur Peraturan Bursa Nomor I-E, dengan alasan keterbatasan internal tim pelaporan dan kesulitan teknis verifikasi data, serta berjanji menata ulang kerja pelaporan secara lebih disiplin.",
+   "Inti masalah akuntansi yang diungkap adalah selisih pembulatan angka desimal pada pencatatan beban penyusutan bulanan aset hak guna bangunan, yang terakumulasi dari waktu ke waktu sehingga nilai akumulasi penyusutan tercatat melebihi harga perolehan awal asetnya, padahal seharusnya nilai buku aset itu sudah nol karena sudah habis disusutkan. Perseroan melakukan jurnal koreksi dengan mendebit akun akumulasi penyusutan dan mengkredit beban penyusutan sebesar Rp19. Setelah penyesuaian, akumulasi penyusutan aset hak guna itu tercatat Rp5.555.555.556. Dampaknya, rugi bersih perseroan untuk periode sembilan bulan hingga 30 September 2026 mengecil Rp19 menjadi Rp729.927.558, sementara total aset dalam laporan posisi keuangan menjadi Rp16.807.350.654.",
+   "DIGI juga mengakui belum memperbarui keterangan periode untuk modal dasar Rp70 miliar dan modal ditempatkan serta disetor penuh sebanyak 1.625.000.000 saham dalam laporan keuangan per 30 September 2026, akan memutakhirkan data Sekretaris Perusahaan, serta memperbarui catatan pajak dibayar dimuka per 31 Desember 2025. Atas temuan ini, BEI memerintahkan DIGI menyampaikan koreksi laporan keuangan periode 30 September 2026, termasuk lewat sistem XBRL, lengkap dengan ringkasan nilai sebelum dan sesudah perubahan serta selisihnya, paling lambat lima hari bursa sejak surat BEI diterima, dengan ancaman sanksi jika terlambat. Surat tanggapan ditandatangani Suwarjono selaku Direktur Utama DIGI."
+  ],
+  "fotoAdegan": "Employees reviewing printed financial documents at a glass meeting table in a modern Jakarta office, soft daylight through windows",
+  "takeaway": "Laporan ini condong negatif bagi DIGI, karena yang terungkap bukan sekadar koreksi akuntansi kecil, melainkan pengakuan berulang soal lemahnya kepatuhan pelaporan, mulai dari tanggapan ke BEI yang tidak diteruskan ke publik, keterlambatan menjawab permintaan penjelasan, hingga catatan laporan keuangan yang belum diperbarui. Pos yang tersentuh langsung adalah laba rugi dan aset dalam laporan posisi keuangan, yaitu rugi bersih sembilan bulan yang mengecil tipis jadi Rp729,9 juta dan total aset Rp16,8 miliar, tetapi nilai koreksinya sendiri hanya Rp19 sehingga secara nominal tidak material. Yang lebih layak dicermati investor adalah kualitas tata kelola pelaporan keuangan perseroan, karena berulangnya keterlambatan dan kesalahan teknis semacam ini bisa memicu sanksi bursa dan menurunkan keyakinan pasar pada akurasi laporan berikutnya. Yang perlu dipantau selanjutnya adalah apakah DIGI benar menyampaikan koreksi laporan keuangan periode 30 September 2026 beserta ringkasan perubahannya dalam lima hari bursa seperti yang diminta BEI, serta apakah tanggapan tertunda tertanggal 4 November 2026 akhirnya diumumkan ke publik seperti yang dijanjikan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku",
   "category": "Global",
   "title": "Perjanjian Dagang RI-Kanada I-CA CEPA Resmi [Berlaku]",
@@ -39870,8 +39897,8 @@ var ARTICLES = [
  {
   "slug": "kota-panggil-ulang-rupslb-bahas-rights-issue-dan-akuisisi",
   "category": "Aksi Korporasi",
-  "title": "KOTA Panggil Ulang RUPSLB, Bahas [Rights Issue] dan Akuisisi",
-  "deck": "PT DMS Propertindo Tbk (KOTA) menjadwal ulang RUPSLB ke 27 November 2026, membahas rights issue, saham seri baru, dan akuisisi dua perusahaan.",
+  "title": "RUPSLB KOTA 27 November: [Right Issue] dan Akuisisi ADI-MGP Disetujui",
+  "deck": "RUPSLB KOTA 27 November 2026 menyetujui rights issue hingga 100 miliar saham Seri B, akuisisi 99,99% ADI dan MGP, serta realokasi dana IPO untuk beli lahan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T18:10:00",
@@ -39881,17 +39908,28 @@ var ARTICLES = [
   "tags": [
    "KOTA",
    "RUPSLB",
-   "rights issue",
-   "akuisisi"
+   "Right Issue",
+   "Akuisisi"
   ],
   "body": [
-   "PT DMS Propertindo Tbk (KOTA) mengumumkan pemanggilan ulang Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) menyusul perubahan jadwal pelaksanaan. Rapat yang semula direncanakan pada 6 Oktober 2026 pukul 10.00 WIB kini dijadwalkan pada Jumat, 27 November 2026 pukul 13.30 WIB di Azana Suite Hotel Antasari, dan juga bisa diikuti secara elektronik melalui eASY.KSEI. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham per Rabu, 4 November 2026 pukul 16.15 WIB.",
-   "Agenda utama rapat adalah persetujuan Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I), yakni penawaran saham baru kepada pemegang saham lama. Untuk itu, Perseroan juga meminta persetujuan mengubah anggaran dasar guna menaikkan modal dasar, modal ditempatkan, dan modal disetor, sekaligus membentuk klasifikasi saham baru bernama saham Seri B yang akan diterbitkan dalam rangka PMHMETD I ini.",
-   "Dana yang terkumpul dari PMHMETD I rencananya dipakai untuk mengambil alih PT Art Design Indonesia dan PT Mandirinusa Grahaperkasa, yang oleh Perseroan dikategorikan sebagai transaksi material sesuai Peraturan OJK No. 17/2020 sehingga perlu mendapat restu pemegang saham. Dalam rapat yang sama, Perseroan juga meminta persetujuan mengubah penggunaan dana hasil penawaran umum perdana saham (IPO), dengan menambah porsi untuk pembelian lahan potensial dan mengurangi porsi yang tadinya dialokasikan untuk modal kerja. Agenda kelima lainnya adalah penyesuaian Pasal 3 anggaran dasar mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) tahun 2025."
+   "PT DMS Propertindo Tbk (KOTA) memastikan seluruh agenda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Jumat, 27 November 2026, disetujui pemegang saham. Rapat yang berlangsung di Azana Suite Hotel Antasari, Jakarta Selatan, dan secara elektronik lewat eASY.KSEI itu dihadiri pemegang 7,92 miliar saham atau 75,13 persen dari total 10,54 miliar saham berhak suara Perseroan, sehingga kuorum untuk seluruh agenda terpenuhi.",
+   "Agenda utama yang disetujui adalah rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I), yakni penerbitan saham baru kepada pemegang saham lama, sebanyak-banyaknya 100 miliar saham Seri B baru dengan nilai nominal Rp25 per saham. Untuk menampung penerbitan ini, pemegang saham juga menyetujui kenaikan modal dasar Perseroan dari Rp3,28 triliun menjadi Rp13,14 triliun. Harga pelaksanaan, rasio pembagian hak, dan jadwal PMHMETD I belum ditetapkan dalam rapat ini, karena pemegang saham memberi kuasa kepada Direksi dan Dewan Komisaris untuk menentukannya kemudian.",
+   "Pemegang saham juga menyetujui rencana strategis Perseroan mengambil alih 99,99 persen saham PT Art Design Indonesia (ADI) dan 99,99 persen saham PT Mandirinusa Grahaperkasa (MGP), yang dikategorikan sebagai transaksi material sesuai Peraturan OJK No. 17/2020. Nilai transaksi akuisisi ini tidak diungkapkan dalam ringkasan risalah rapat. Agenda lain yang disetujui adalah perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, serta perubahan pengalokasian dana hasil penawaran umum perdana saham (IPO), dengan menambah porsi untuk pembelian lahan potensial dan mengurangi porsi modal kerja.",
+   "RUPSLB ini sebelumnya sempat diundur dari rencana awal 6 Oktober 2026 ke 27 November 2026, lewat pemanggilan ulang yang diumumkan Perseroan pada awal November. Seluruh lima agenda akhirnya disetujui dengan suara setuju di atas 99,7 persen, tanpa ada pertanyaan atau keberatan dari pemegang saham yang hadir."
   ],
   "fotoAdegan": "Surveyors marking boundaries on an empty plot of land at the edge of a Jakarta suburb, morning light, construction stakes visible",
-  "takeaway": "Rapat ini sendiri netral bagi pemegang saham karena baru meminta izin melakukan rights issue dan akuisisi, sementara harga saham baru, rasio penawaran, dan nilai akuisisi dua perusahaan itu belum diungkap di dokumen ini. Yang perlu diperhatikan adalah jumlah saham beredar dan laba per saham, karena penerbitan saham Seri B baru lewat PMHMETD I otomatis menambah jumlah saham yang ada, dan kalau pemegang saham lama tidak ikut menyerap haknya, porsi kepemilikan serta laba yang didapat per lembar sahamnya bisa mengecil. Di sisi lain, pengalihan dana IPO dari modal kerja ke pembelian lahan menunjukkan Perseroan mengarahkan uang tunainya ke aset jangka panjang, yang memengaruhi arus kas dan kebutuhan modal kerja operasional ke depan. Yang perlu dipantau selanjutnya adalah jalannya RUPSLB pada 27 November 2026 pukul 13.30 WIB, serta tenggat pemberian kuasa elektronik lewat eASY.KSEI pada 26 November 2026 pukul 12.00 WIB, karena hasil rapat inilah yang akan menentukan jadi tidaknya rights issue, akuisisi, dan perubahan penggunaan dana IPO tersebut.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini condong netral bagi pemegang saham karena baru memberi lampu hijau hukum atas rights issue dan akuisisi yang sudah direncanakan, sementara harga saham baru, rasio hak, dan nilai akuisisi dua perusahaan itu masih belum diumumkan sehingga dampak sebenarnya belum bisa dihitung. Yang perlu dicermati adalah jumlah saham beredar dan laba per saham, sebab PMHMETD I bisa menambah sebanyak-banyaknya 100 miliar saham Seri B baru, hampir sepuluh kali lipat dari 10,54 miliar saham yang sudah beredar saat ini, dan modal dasar Perseroan pun dinaikkan hampir empat kali lipat menjadi Rp13,14 triliun untuk menampung penerbitan tersebut. Kalau pemegang saham lama tidak menyerap haknya saat rights issue berlangsung, porsi kepemilikan dan laba per lembar sahamnya bisa mengecil signifikan, tergantung besaran yang akhirnya diambil Direksi. Yang perlu dipantau selanjutnya adalah pengumuman harga pelaksanaan, rasio HMETD, dan jadwal PMHMETD I yang akan ditetapkan Direksi bersama Dewan Komisaris, serta pengumuman nilai transaksi pengambilalihan saham ADI dan MGP yang belum terungkap di dokumen ini.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T22:05:54",
+    "ringkas": "RUPSLB KOTA pada 27 November 2026 menyetujui seluruh agenda: rights issue hingga 100 miliar saham Seri B dan akuisisi 99,99% saham ADI serta MGP.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_KOTA_E013_01082887-401c-4ed0-9e31-104702522342-20261201220556.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-01T22:05:54",
+  "peristiwa": "rups"
  },
  {
   "slug": "tarif-listrik-tidak-naik-lonjakan-tagihan-karena-cuaca-panas",

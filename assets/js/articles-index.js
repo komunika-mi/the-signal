@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi PTPP Rp63,5 Miliar: [Lepas] Saham Air Batam ke MOYA",
+  "deck": "PTPP melepas seluruh 40% saham anak usahanya di dua perusahaan air Batam senilai Rp63,5 miliar kepada PT MOYA Indonesia, bagian dari strategi back to core business.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "divestasi",
+   "Air Batam",
+   "MOYA Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_d2ca8f2e-4289-4220-9c15-bc3121828ddf-20261201190633.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-ketr-rp248-miliar-kredit-dari-bank-ccb",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material KETR Rp248 Miliar: [Kredit] dari Bank CCB",
+  "deck": "KETR mengambil fasilitas kredit investasi dan installment loan senilai Rp248 miliar dari Bank CCB Indonesia pada 27 November 2026, setara 21,24 persen ekuitas perusahaan.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KETR",
+   "transaksi material",
+   "fasilitas kredit",
+   "Bank CCB Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_KETR_E025B_29c32d07-8f9c-4305-af29-cc8e1e05b900-20261201181927.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "okupansi-hotel-bintang-naik-jadi-53-84-di-oktober",
   "category": "Bisnis",
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
@@ -67,6 +99,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "adhi-hadapi-pkpu-baru-dari-cv-cahaya-sampurna-di-pn-surabaya",
+  "category": "Aksi Korporasi",
+  "title": "ADHI Hadapi [PKPU Baru] dari CV Cahaya Sampurna di PN Surabaya",
+  "deck": "CV Cahaya Sampurna mendaftarkan permohonan PKPU terhadap ADHI di Pengadilan Niaga PN Surabaya pada 26 November 2026. Perseroan belum menerima pemberitahuan resmi dari pengadilan.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "PKPU",
+   "Adhi Karya",
+   "Pengadilan Niaga"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ADHI_E019_f2cf0297-4283-41c0-85e8-940a0c9efcbc-20261201180230.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-ptpw-2026-akuisisi-anak-usaha-rp7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PTPW 2026: [Akuisisi] Anak Usaha Rp7 Miliar",
+  "deck": "PTPW menyerahkan materi Public Expose 2026 ke BEI, memuat aset Rp785,5 miliar per September 2026 dan akuisisi entitas anak baru senilai Rp7,02 miliar.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPW",
+   "public expose",
+   "laporan keuangan",
+   "akuisisi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPW_E003_4d9b8787-0ae2-4093-bfda-54ba43ea80eb-20261201172907.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-terstruktur-dr-disesuaikan-usai-adro-bagi-dividen-us-350-juta",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR [Disesuaikan] usai ADRO Bagi Dividen US$350 Juta",
+  "deck": "RHB Sekuritas Indonesia menyesuaikan rasio dan harga pelaksanaan waran terstruktur DR beracuan ADRO, menyusul dividen tunai ADRO senilai US$350 juta yang dibayar 17 Desember 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "ADRO",
+   "waran terstruktur",
+   "dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DR_E019_428d3aeb-a13e-49e7-9e8f-8de406b58b1d-20261201171126.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "jasa-marga-raih-rating-platinum-di-asrrat-2026",
@@ -259,6 +339,38 @@ var ARTICLES = [
    "Laporan Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_MDLN_E003_f14b725d-924b-4b7f-b841-bc5d2e5431ed-20261201145633.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "saham-psdn-melonjak-34-ke-rp141-perseroan-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "Saham PSDN [Melonjak] 34% ke Rp141, Perseroan: Tak Ada Info Material",
+  "deck": "Saham PSDN naik 34,29 persen ke Rp141 pada 27 November 2026 dengan volume transaksi melonjak hampir 13 kali lipat; manajemen sebut tak ada info material.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSDN",
+   "volatilitas saham",
+   "UMA",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PSDN_E023A_305167ee-7a0a-4398-8def-8ff83435016d-20261201142904.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-bapi-kuartal-iii-rugi-melonjak-ke-rp11-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan BAPI Kuartal III: [Rugi] Melonjak ke Rp11,7 Miliar",
+  "deck": "Rugi bersih BAPI melonjak jadi Rp11,7 miliar dalam sembilan bulan 2026, terutama karena beban bunga baru setelah utang bank Rp40 miliar dialihkan ke utang pihak berelasi.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAPI",
+   "laporan keuangan",
+   "properti",
+   "utang pihak berelasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-147aeec7-3477-4bfc-aa87-0047ff1da25b-1/FinancialStatement-2026-III-BAPI.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5569,15 +5681,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-toba-27-november-ebitda-naik-39-rugi-menyusut",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TOBA 27 November: [EBITDA] Naik 39%, Rugi Menyusut",
-  "deck": "TBS Energi Utama memaparkan kinerja: pendapatan turun 10,7% menjadi US$257,3 juta, namun EBITDA disesuaikan naik 39,3% dan rugi bersih menyusut 72,3% di tengah divestasi bisnis batu bara.",
+  "title": "Public Expose TOBA 27 November: [Arus Kas] Operasi Kembali Positif",
+  "deck": "Laporan hasil Public Expose TOBA: arus kas operasi kembali positif US$20,3 juta, rasio utang terhadap EBITDA turun ke 5,0 kali, dan pemegang obligasi setujui covenant baru.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TOBA",
-   "TBS Energi Utama",
    "Public Expose",
-   "Kinerja Keuangan"
+   "Arus Kas",
+   "Obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E003_2c2eb5de-4220-4e3b-a7aa-386358f8513f-20261123191124.pdf",
   "sourceLabel": "IDX"
@@ -5666,15 +5778,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-meta-26-november-kepemilikan-mptis-capai-97-14",
   "category": "Aksi Korporasi",
-  "title": "Public Expose META 26 November: [Kepemilikan] MPTIS Capai 97,14%",
-  "deck": "Materi Public Expose Tahunan 2026 META mengungkap kepemilikan MPTIS naik ke 97,14% (99,32% termasuk treasury), sementara pemegang saham minoritas tersisa 5.685 pihak per September 2025.",
+  "title": "Public Expose META 26 November: [PTS Keempat] Dikaji MPTIS",
+  "deck": "Hasil Public Expose Tahunan META 26 November dihadiri 95 peserta; manajemen buka kemungkinan PTS keempat, sementara laba triwulan III 2026 masih banyak ditopang entitas asosiasi.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "META",
-   "Nusantara Infrastructure",
    "Public Expose",
-   "Kepemilikan Saham"
+   "Tender Sukarela",
+   "JORR Elevated"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_META_E003_280b1409-6732-412c-93bd-fc27372a95ff-20261123183019.pdf",
   "sourceLabel": "IDX"
@@ -6370,121 +6482,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_MGRO_E003_c7bf6b03-ee0a-4194-9b62-c011f15043b7-20261123145016.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-east-15-desember-pemanggilan-resmi-dps-20-november",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB EAST 15 Desember: [Dividen Interim] Jadi Mata Acara",
-  "deck": "Pemanggilan resmi RUPSLB Eastparc Hotel mengungkap agendanya: persetujuan pembagian dividen interim tahun buku 2026, rapat digelar 15 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EAST",
-   "RUPSLB",
-   "Dividen Interim",
-   "Eastparc Hotel"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_EAST_E001_7143e533-c8ff-4d6b-8eb6-7a4e20e4ece0-20261123144237.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dprd-sulsel-minta-maxim-hentikan-program-fokus-berbayar",
-  "category": "Ketenagakerjaan",
-  "title": "DPRD Sulsel Minta Maxim Hentikan Program [Fokus] Berbayar",
-  "deck": "Komisi D DPRD Sulsel keluarkan lima rekomendasi untuk Maxim, termasuk setop program Fokus berbayar dan serahkan dokumen kemitraan ke KPPU, usai RDP soal BPJS pengemudi.",
-  "date": "23 November 2026",
-  "image": "assets/img/bursa-kerja.jpg",
-  "tags": [
-   "KPPU",
-   "Maxim",
-   "mitra pengemudi",
-   "BPJS Ketenagakerjaan"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-makassar-dalami-isu-kemitraan-maxim-dan-pengemudi-online",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-soroti-usulan-moratorium-pbm-baru-di-tanjung-perak",
-  "category": "Industri",
-  "title": "KPPU [Soroti] Usulan Moratorium PBM Baru di Tanjung Perak",
-  "deck": "KPPU Surabaya mendalami usulan moratorium penerimaan perusahaan bongkar muat baru di Jawa Timur, sembari mengingatkan bahwa pembatasan pasar berisiko mengurangi persaingan usaha.",
-  "date": "23 November 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
-  "tags": [
-   "KPPU",
-   "APBMI",
-   "Tanjung Perak",
-   "bongkar muat"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-surabaya-cermati-usulan-moratorium-pbm-baru-di-jawa-timur",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "ri-uni-eropa-tandatangani-cepa-setelah-10-tahun-berunding",
-  "category": "Global",
-  "title": "RI-Uni Eropa [Tandatangani] CEPA Setelah 10 Tahun Berunding",
-  "deck": "Indonesia dan Uni Eropa resmi menandatangani perjanjian dagang I-EU CEPA di Brussels, membuka tarif nol persen untuk 90,4 persen pos tarif ekspor Indonesia ke Eropa.",
-  "date": "23 November 2026",
-  "image": "assets/img/ri-uni-eropa-tandatangani-cepa-setelah-10-tahun-berunding.jpg",
-  "imageV": "mwsyps43",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Kementerian Perdagangan",
-   "ekspor"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-ditandatangani-mendag-busan-optimistis-pasar-uni-eropa-makin-terbuka",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "ppre-kontrak-baru-rp1-7-triliun-hingga-triwulan-iii-2026",
-  "category": "Aksi Korporasi",
-  "title": "PPRE Kontrak Baru [Rp1,7 Triliun] hingga Triwulan III 2026",
-  "deck": "Kontrak baru konsolidasian PPRE mencapai Rp1,7 triliun hingga triwulan III 2026, sementara pendapatan naik 20,1 persen menjadi Rp3,33 triliun.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRE",
-   "kontrak baru",
-   "pendapatan",
-   "konstruksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_PPRE_E019_dafc5a63-e571-4aec-bb0a-ec699f6482b7-20261123141618.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-asjt-16-desember-2026-e-proxy-via-easy-ksei",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ASJT 16 Desember: [Agenda] Ubah AD dan Pengurus",
-  "deck": "Pemanggilan resmi RUPSLB ASJT 16 Desember 2026 membuka agendanya: perubahan anggaran dasar menyesuaikan klasifikasi usaha dan pergantian susunan direksi-komisaris.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASJT",
-   "RUPSLB",
-   "Perubahan Anggaran Dasar",
-   "Pergantian Pengurus"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ASJT_E001_529aa6f8-68a2-4b3a-a0da-29d82a517d0c-20261123132807.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kkp-targetkan-40-000-kolam-budi-daya-ikan-hingga-2029",
-  "category": "Industri",
-  "title": "KKP Targetkan [40.000] Kolam Budi Daya Ikan hingga 2029",
-  "deck": "KKP membangun 1.500 kolam budi daya ikan tematik tahun ini menuju target 40.000 lokasi pada 2029, dengan progres di Pekalongan baru 36,99 persen.",
-  "date": "23 November 2026",
-  "image": "assets/img/kkp-targetkan-40-000-kolam-budi-daya-ikan-hingga-2029.jpg",
-  "imageV": "mwss64nl",
-  "tags": [
-   "KKP",
-   "budi daya ikan",
-   "ketahanan pangan",
-   "lapangan kerja"
-  ],
-  "kreditFoto": "Kementerian Kelautan dan Perikanan",
-  "sourceUrl": "https://kkp.go.id/news/news-detail/program-budi-daya-tematik-hadirkan-lapangan-kerja-hingga-jaga-ketahanan-pangan-7plw.html",
-  "sourceLabel": "Kementerian Kelautan dan Perikanan"
  }
 ];

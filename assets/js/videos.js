@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "px9JAeE9L_8",
+  "title": "Pandu Sjahrir Mundur dari Danantara, Airlangga Beri Penjelasan",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Pandu Sjahrir resmi mengundurkan diri sebagai Chief Investment Officer BPI Danantara efektif 30 November 2026 dengan alasan ingin fokus pada keluarga. Menteri Airlangga Hartarto memberikan tanggapan atas keputusan tersebut.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara.",
+  "terbit": "2026-12-01T08:26:00+00:00"
+ },
+ {
+  "id": "52vwMhUQMo4",
+  "title": "Pandu Sjahrir Mundur dari Danantara",
+  "category": "BUMN",
+  "program": "Breaking News",
+  "summary": "Pandu Sjahrir mengundurkan diri dari jabatan Chief Investment Officer dan CEO PT Danantara Investment Management efektif 30 November 2026 untuk fokus pada keluarga.",
+  "takeaway": "Perubahan kepemimpinan di lembaga investasi negara ini berpotensi memengaruhi kelangsungan strategi investasi BPI Danantara ke depan.",
+  "terbit": "2026-12-01T08:10:52+00:00"
+ },
+ {
   "id": "IZrkgQxZy_g",
   "title": "Kemandirian Alat Kesehatan Nasional Lewat Kolaborasi Strategis",
   "category": "Industri",

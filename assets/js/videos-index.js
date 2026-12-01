@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "px9JAeE9L_8",
+  "title": "Pandu Sjahrir Mundur dari Danantara, Airlangga Beri Penjelasan",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Pandu Sjahrir resmi mengundurkan diri sebagai Chief Investment Officer BPI Danantara efektif 30 November 2026 dengan alasan ingin fokus pada keluarga. Menteri Airlangga Hartarto memberikan tanggapan atas keputusan tersebut.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara."
+ },
+ {
+  "id": "52vwMhUQMo4",
+  "title": "Pandu Sjahrir Mundur dari Danantara",
+  "category": "BUMN",
+  "program": "Breaking News",
+  "summary": "Pandu Sjahrir mengundurkan diri dari jabatan Chief Investment Officer dan CEO PT Danantara Investment Management efektif 30 November 2026 untuk fokus pada keluarga.",
+  "takeaway": "Perubahan kepemimpinan di lembaga investasi negara ini berpotensi memengaruhi kelangsungan strategi investasi BPI Danantara ke depan."
+ },
+ {
   "id": "IZrkgQxZy_g",
   "title": "Kemandirian Alat Kesehatan Nasional Lewat Kolaborasi Strategis",
   "category": "Industri",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Indonesia dan Uni Eropa menandatangani dua perjanjian ekonomi, IEU-CEPA dan IPA, yang diharapkan memperluas ekspor Indonesia ke pasar Eropa.",
   "takeaway": "Kesepakatan ini relevan bagi pembaca ekonomi karena membuka peluang akses pasar baru bagi eksportir dan investor Indonesia di Uni Eropa."
- },
- {
-  "id": "eiPZzaWLy_U",
-  "title": "Lawatan Presiden Prabowo ke China Hasilkan Kerja Sama Rp1.600 Triliun",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Kunjungan kenegaraan Presiden Prabowo Subianto ke China pada November ini menghasilkan sejumlah kesepakatan kerja sama ekonomi senilai total Rp1.600 triliun.",
-  "takeaway": "Nilai kerja sama yang besar ini berpotensi memengaruhi arah investasi dan perdagangan Indonesia dengan China ke depan."
- },
- {
-  "id": "di8eCmT1cF8",
-  "title": "Harga Tepung Melonjak Hampir 30 Persen di Surabaya",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Harga tepung terigu kemasan di Surabaya naik hampir 30 persen, memaksa perajin mie dan kulit pangsit menaikkan harga jual produk mereka.",
-  "takeaway": "Lonjakan harga bahan baku ini menggambarkan tekanan biaya produksi yang dihadapi pelaku usaha kecil menengah."
  }
 ];

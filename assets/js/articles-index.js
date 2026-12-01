@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "surplus-dagang-ri-oktober-susut-jadi-us-1-65-miliar",
+  "category": "Perdagangan",
+  "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
+  "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/pasar-modal.jpg",
+  "tags": [
+   "bps",
+   "neraca-dagang",
+   "ekspor-impor",
+   "ekonomi"
+  ],
+  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
+  "sourceLabel": "Badan Pusat Statistik"
+ },
+ {
+  "slug": "impor-ri-oktober-tembus-us-26-2-miliar",
+  "category": "Perdagangan",
+  "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
+  "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/moneter-bi.jpg",
+  "tags": [
+   "impor",
+   "bps",
+   "perdagangan",
+   "ekonomi"
+  ],
+  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
+  "sourceLabel": "Badan Pusat Statistik"
+ },
+ {
   "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
   "category": "Aksi Korporasi",
   "title": "Sukuk POST Tahap II Seri A-C6: [Gagal Bayar] Kupon Rp11,66 Miliar",
@@ -74,7 +106,7 @@ var ARTICLES = [
   "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
   "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/industri-tekstil.jpg",
   "tags": [
    "ekspor",
    "bps",
@@ -2251,7 +2283,7 @@ var ARTICLES = [
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
   "deck": "Di usia 50 tahun hubungan diplomatik, nilai dagang Indonesia-UEA naik ditopang perjanjian dagang CEPA, sementara investasi UEA ke Indonesia masih tergolong kecil.",
   "date": "27 November 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "Indonesia-UEA",
    "CEPA",
@@ -3019,7 +3051,7 @@ var ARTICLES = [
   "title": "MUFG [Dipanggil] KPPU soal Telat Lapor Akuisisi Mandala Multifinance",
   "deck": "KPPU memanggil Presiden Direktur MUFG Bank sebagai terlapor dalam perkara dugaan keterlambatan notifikasi akuisisi PT Mandala Multifinance Tbk; sidang berikutnya dijadwalkan 3 Desember 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -3417,7 +3449,7 @@ var ARTICLES = [
   "title": "Delegasi Animasi Indonesia ke [SIGGRAPH] Asia 2026 Malaysia",
   "deck": "Kemendag memfasilitasi enam pelaku industri animasi tampil di SIGGRAPH Asia 2026 di Kuala Lumpur, 1-5 Desember, sembari menyorot ekspor jasa gim dan animasi RI yang terus tumbuh sejak 2019.",
   "date": "25 November 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "SIGGRAPH Asia 2026",
    "ekspor animasi",
@@ -3698,7 +3730,7 @@ var ARTICLES = [
   "title": "KPPU [Pantau] Harga Pangan Makassar Jelang Nataru 2027",
   "deck": "KPPU Makassar memantau harga cabai, bawang, beras, minyak goreng, gula, hingga daging di dua pasar tradisional menjelang Natal 2026 dan Tahun Baru 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "Harga Pangan",
@@ -3714,7 +3746,7 @@ var ARTICLES = [
   "title": "Indonesia dan OECD Rilis Laporan Industri [Semikonduktor]",
   "deck": "Kemenko Perekonomian dan OECD meluncurkan laporan asesmen ekosistem semikonduktor Indonesia, berisi rekomendasi kebijakan menjelang proses aksesi RI ke organisasi tersebut.",
   "date": "25 November 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "semikonduktor",
    "OECD",
@@ -4575,7 +4607,7 @@ var ARTICLES = [
   "title": "KPPU [Tolak] Saksi Terlapor I dalam Sidang Pasar Ciparay",
   "deck": "KPPU menolak saksi yang diajukan Terlapor I dalam sidang dugaan persekongkolan pemilihan mitra revitalisasi Pasar Desa Ciparay, karena dianggap tidak independen.",
   "date": "24 November 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/negosiasi-dagang-meja.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -4847,7 +4879,7 @@ var ARTICLES = [
   "title": "Fatwa Baru Akui Jual Beli Emas Digital [Sah] Secara Syariah",
   "deck": "DSN-MUI menerbitkan fatwa yang mengatur syarat jual beli emas fisik secara digital, melengkapi aturan teknis Bappebti yang sudah berlaku sejak 2025.",
   "date": "24 November 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "emas digital",
    "Bappebti",
@@ -4978,7 +5010,7 @@ var ARTICLES = [
   "title": "KPPU Sulsel Awasi Tarif Transportasi Jelang [Nataru]",
   "deck": "KPPU Makassar berkoordinasi dengan Dishub Sulsel dan sejumlah instansi transportasi untuk mencegah pengaturan tarif saat lonjakan permintaan Natal dan Tahun Baru.",
   "date": "24 November 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "KPPU",
    "Transportasi",
@@ -5235,7 +5267,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken [IEU-CEPA], Berlaku Sementara 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan perjanjian investasi di Brussels, membuka tarif nol persen untuk 90,4 persen produk Indonesia ke pasar 450 juta penduduk Eropa.",
   "date": "23 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6152,7 +6184,7 @@ var ARTICLES = [
   "title": "KPPU [Soroti] Usulan Moratorium PBM Baru di Tanjung Perak",
   "deck": "KPPU Surabaya mendalami usulan moratorium penerimaan perusahaan bongkar muat baru di Jawa Timur, sembari mengingatkan bahwa pembatasan pasar berisiko mengurangi persaingan usaha.",
   "date": "23 November 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "KPPU",
    "APBMI",
@@ -6458,39 +6490,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_CDIA_E019_2efa8ca5-4d55-4676-be95-c597c84f80f9-20261123080259.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "bunga-kpps-turun-ke-8-angsuran-mekaar-makin-ringan",
-  "category": "UMKM",
-  "title": "Bunga KPPS Turun ke 8%, Angsuran Mekaar Makin [Ringan]",
-  "deck": "Penurunan bunga pembiayaan KPPS ke 8 persen per tahun meringankan angsuran nasabah PNM Mekaar, termasuk perempuan pengusaha ultra mikro yang menabung untuk pendidikan anak.",
-  "date": "23 November 2026",
-  "image": "assets/img/bunga-kpps-turun-ke-8-angsuran-mekaar-makin-ringan.jpg",
-  "imageV": "mws7p9dk",
-  "tags": [
-   "PNM Mekaar",
-   "KPPS",
-   "UMKM",
-   "kredit perempuan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479808-angsuran-lebih-ringan-nasabah-pnm-mekaar-sisihkan-penghasilan-untuk-pendidikan"
- },
- {
-  "slug": "ekonom-nilai-dasco-punya-modal-jadi-wapres",
-  "category": "Makroekonomi",
-  "title": "Ekonom Nilai Dasco Punya [Modal] Jadi Wapres",
-  "deck": "Ekonom INDEF menilai Wakil Ketua DPR Sufmi Dasco Ahmad punya modal strategis sebagai Wakil Presiden mendampingi Presiden Prabowo Subianto, berdasar rekam jejaknya di sejumlah isu ekonomi.",
-  "date": "22 November 2026",
-  "image": "assets/img/ekonom-nilai-dasco-punya-modal-jadi-wapres.jpg",
-  "imageV": "mwrx0fsq",
-  "tags": [
-   "Dasco",
-   "Wapres",
-   "DPR",
-   "INDEF"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479766-ekonom-dasco-punya-modal-strategis-jadi-wapres-jaga-stabilitas-makroekonomi"
  }
 ];

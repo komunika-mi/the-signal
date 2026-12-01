@@ -86,6 +86,22 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481277-lewat-kpps-8-presiden-prabowo-dorong-kemajuan-ekonomi-rakyat"
  },
  {
+  "slug": "avia-beli-tanah-gresik-rp26-75-miliar-dari-afiliasi-pabrik-mortar",
+  "category": "Aksi Korporasi",
+  "title": "AVIA Beli Tanah Gresik Rp26,75 Miliar dari Afiliasi [Pabrik Mortar]",
+  "deck": "AVIA membeli tanah 16.776,95 m2 di Gresik dari PT Wotanindo Industrial Nusantara, perusahaan terafiliasi, seharga Rp26,75 miliar untuk pabrik mortar baru.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AVIA",
+   "transaksi afiliasi",
+   "akuisisi tanah",
+   "Gresik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AVIA_E025A_752d0c70-f819-489c-9bb7-ae6db9b28430-20261201121336.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bni-dan-pertamina-sepakat-kemitraan-esg-di-cop31",
   "category": "BUMN",
   "title": "BNI dan Pertamina [Sepakat] Kemitraan ESG di COP31",
@@ -101,6 +117,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481270-bni-gandeng-pertamina-di-cop31-dorong-transisi-ekonomi-rendah-karbon"
+ },
+ {
+  "slug": "pico-tegaskan-tak-ada-info-material-di-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "PICO: [Tegaskan] Tak Ada Info Material di Volatilitas Saham",
+  "deck": "PICO menjawab surat permintaan penjelasan Bursa Efek Indonesia soal volatilitas transaksi sahamnya, menegaskan tidak ada informasi material maupun rencana aksi korporasi dalam waktu dekat.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PICO",
+   "Pelangi Indah Canindo",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PICO_E023A_25e52c09-57aa-43e0-bd01-e00304158e67-20261201111013.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cuan-jawab-bursa-volatilitas-saham-tanpa-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "CUAN Jawab Bursa: [Volatilitas] Saham Tanpa Informasi Material Baru",
+  "deck": "CUAN menegaskan tak ada fakta material baru yang menjelaskan gejolak harga sahamnya, menjawab surat permintaan penjelasan BEI tertanggal 24 November 2026.",
+  "date": "1 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CUAN",
+   "Petrindo Jaya Kreasi",
+   "Volatilitas Saham",
+   "Permintaan Penjelasan Bursa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E023A_4c9b6862-1902-4ce1-972a-483471f26a79-20261201104034.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "byan-komisaris-independen-nurfaizi-suwandi-mundur-29-november",
@@ -5892,15 +5940,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-nobu-27-november-laba-bersih-naik-52-88-ke-rp550-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose NOBU 27 November: [Laba Bersih] Naik 52,88% ke Rp550 M",
-  "deck": "Materi Public Expose Tahunan NOBU untuk acara 27 November 2026 memuat laba bersih sembilan bulan 2026 Rp550,18 miliar, naik 52,88 persen, dan aset tumbuh ke Rp44,97 triliun.",
+  "title": "Public Expose NOBU: [Merger] MNC Bank Batal, Prioritas Modal ke KBMI 2",
+  "deck": "Laporan hasil Public Expose Tahunan NOBU 27 November 2026 mengungkap rencana merger dengan MNC Bank resmi dibatalkan, bank tetap fokus memperkuat modal menuju KBMI 2.",
   "date": "23 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "NOBU",
-   "Bank Nationalnobu",
    "Public Expose",
-   "kinerja keuangan"
+   "Bank Nationalnobu",
+   "MNC Bank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_NOBU_E003_fe37a78d-370c-4a52-b44d-f71a4e448376-20261123160449.pdf",
   "sourceLabel": "IDX"
@@ -6445,56 +6493,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/479704-produk-olahan-lada-tertahan-di-taiwan-motasa-jelaskan-persoalan-residu"
- },
- {
-  "slug": "ri-ue-kejar-target-penerapan-sementara-ieu-cepa-2027",
-  "category": "Global",
-  "title": "RI-UE Kejar Target [Penerapan Sementara] IEU-CEPA 2027",
-  "deck": "Menko Airlangga Hartarto bertemu Komisioner Dagang UE Maroš Šefčovič di Brussels untuk mengawal implementasi IEU-CEPA, termasuk target penerapan sementara awal 2027.",
-  "date": "22 November 2026",
-  "image": "assets/img/ri-ue-kejar-target-penerapan-sementara-ieu-cepa-2027.jpg",
-  "imageV": "mwrbnu45",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "Airlangga Hartarto",
-   "perdagangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479689-menko-airlangga-dan-komisioner-uni-eropa-bahas-pengawalan-implementasi-ieu-cepa"
- },
- {
-  "slug": "ri-ue-teken-ieu-cepa-bea-masuk-ekspor-turun",
-  "category": "Global",
-  "title": "RI-UE Teken IEU-CEPA, Bea Masuk Ekspor [Turun]",
-  "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan IPA di Brussels, membuka bea masuk nol persen untuk 90,4 persen pos tarif ekspor RI ke pasar Eropa.",
-  "date": "22 November 2026",
-  "image": "assets/img/ri-ue-teken-ieu-cepa-bea-masuk-ekspor-turun.jpg",
-  "imageV": "mwrbnuis",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "ekspor",
-   "investasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479686-indonesia-dan-uni-eropa-resmi-teken-ieu-cepa-dan-ipa-ekspor-ri-makin-terbuka"
- },
- {
-  "slug": "pnm-kokohkan-bunga-mekaar-8-persen-di-yogyakarta",
-  "category": "UMKM",
-  "title": "PNM Kokohkan Bunga Mekaar [8 Persen] di Yogyakarta",
-  "deck": "PNM merealisasikan pembiayaan Mekaar berbunga 8 persen bagi perempuan prasejahtera di Yogyakarta, dipamerkan lewat Pesta Nasabah Mekaar 2026 yang melibatkan puluhan pelaku UMKM binaan.",
-  "date": "21 November 2026",
-  "image": "assets/img/pnm-kokohkan-bunga-mekaar-8-persen-di-yogyakarta.jpg",
-  "imageV": "mwqr7dv0",
-  "tags": [
-   "PNM",
-   "Mekaar",
-   "UMKM",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479652-pnm-kokohkan-pembiayaan-mekaar-8-persen-untuk-kemandirian-perempuan-yogyakarta"
  }
 ];

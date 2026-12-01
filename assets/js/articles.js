@@ -138,6 +138,34 @@ var ARTICLES = [
   "imageV": "mx49yjr8"
  },
  {
+  "slug": "avia-beli-tanah-gresik-rp26-75-miliar-dari-afiliasi-pabrik-mortar",
+  "category": "Aksi Korporasi",
+  "title": "AVIA Beli Tanah Gresik Rp26,75 Miliar dari Afiliasi [Pabrik Mortar]",
+  "deck": "AVIA membeli tanah 16.776,95 m2 di Gresik dari PT Wotanindo Industrial Nusantara, perusahaan terafiliasi, seharga Rp26,75 miliar untuk pabrik mortar baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T12:13:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AVIA_E025A_752d0c70-f819-489c-9bb7-ae6db9b28430-20261201121336.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AVIA",
+  "tags": [
+   "AVIA",
+   "transaksi afiliasi",
+   "akuisisi tanah",
+   "Gresik"
+  ],
+  "body": [
+   "PT Avia Avian Tbk (AVIA) menandatangani perjanjian jual beli tanah seluas 16.776,95 meter persegi di Jalan Raya Daendles KM 34, Desa Wotan, Kecamatan Panceng, Kabupaten Gresik, Jawa Timur, pada 30 November 2026. Penjualnya adalah PT Wotanindo Industrial Nusantara (Wotan), perusahaan yang terafiliasi dengan AVIA. Nilai transaksi yang tertulis dalam perjanjian adalah Rp26,75 miliar, belum termasuk pajak dan biaya lain yang ditanggung masing-masing pihak. Perseroan menyatakan lahan ini akan digunakan untuk membangun pabrik semen instan atau mortar baru guna meningkatkan efisiensi produksi dan mempercepat distribusi produk ke pelanggan.",
+   "Hubungan afiliasi antara AVIA dan Wotan terbentuk karena kedua perusahaan dikendalikan oleh pihak yang sama, yaitu PT Tancorp Global Sentosa dan PT Wira Laju Rejeki, yang masing-masing memegang 40 persen saham Wotan secara langsung dan secara tidak langsung menguasai 25,39 persen serta 24,54 persen saham AVIA. Sejumlah pejabat juga merangkap jabatan di kedua perusahaan: Komisaris Utama AVIA Hermanto Tanoko adalah Direktur Utama Wotan, Direktur Utama AVIA Wijono Tanoko adalah Komisaris Utama Wotan, Wakil Direktur Utama AVIA Ruslan Tanoko menjabat Direktur Wotan, dan Direktur AVIA Robert Christian Tanoko menjabat Komisaris Wotan. Penilai independen KJPP Desmar, Susanto, Salman & Rekan menaksir nilai pasar tanah tersebut sebesar Rp26,793 miliar, hampir sama dengan harga transaksi, dan memberikan pendapat bahwa transaksi ini wajar bagi AVIA.",
+   "Berdasarkan laporan keuangan AVIA per 30 Juni 2026, nilai transaksi ini hanya setara 0,28 persen dari total ekuitas perusahaan yang tercatat Rp9,61 triliun, sehingga tidak tergolong transaksi material menurut aturan Otoritas Jasa Keuangan. Perseroan juga menegaskan transaksi ini bukan transaksi yang mengandung benturan kepentingan. Pembelian tanah di Gresik ini menyusul transaksi afiliasi serupa sehari sebelumnya, ketika AVIA membeli lahan senilai Rp46,75 miliar di Palembang untuk keperluan yang sebanding."
+  ],
+  "fotoAdegan": "Cleared vacant industrial plot with surveying stakes near a rural road, overcast sky, East Java countryside in the background.",
+  "takeaway": "Secara keseluruhan transaksi ini netral bagi fundamental AVIA, karena meski dibeli dari pihak yang berelasi, harganya sudah dicek penilai independen dan dinyatakan wajar, serta nilainya sangat kecil dibanding kekayaan perusahaan. Pos yang tersentuh adalah kas perusahaan yang berkurang untuk belanja modal sebesar Rp26,75 miliar dan aset tanah yang bertambah, sementara dibandingkan dengan modal sendiri (ekuitas) AVIA yang sebesar Rp9,61 triliun, porsinya hanya 0,28 persen sehingga tidak mengubah gambaran keuangan perusahaan secara material. Yang perlu dipantau selanjutnya adalah bagaimana progres pembangunan pabrik mortar di lahan ini direalisasikan, serta apakah akan muncul transaksi pembelian tanah afiliasi lain, mengingat ini sudah yang kedua dalam waktu berdekatan setelah pembelian lahan di Palembang sehari sebelumnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "bni-dan-pertamina-sepakat-kemitraan-esg-di-cop31",
   "category": "BUMN",
   "title": "BNI dan Pertamina [Sepakat] Kemitraan ESG di COP31",
@@ -163,6 +191,60 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang benar-benar berubah di sini adalah payung kerja sama, bukan proyek atau duit konkret: BNI dan Pertamina sepakat soal pendampingan ESG dan penyusunan peta jalan keberlanjutan, tanpa menyebut nilai pembiayaan atau target emisi tertentu. Pihak yang langsung kena dampaknya adalah kedua BUMN itu sendiri, dan berikutnya perusahaan-perusahaan di ekosistem Danantara yang bisa memakai layanan ESG Advisory ini untuk menata ulang strategi bisnis mereka. Kerja sama semacam ini biasanya baru terasa nyata setelah masuk tahap pelaksanaan, misalnya lewat pembiayaan proyek energi bersih atau penerbitan produk keuangan berlabel hijau. Yang masih kurang untuk membaca ke mana arah kemitraan ini adalah proyek konkret apa yang akan digarap lebih dulu dan berapa besar dana yang akan dialirkan, dua hal yang belum disebutkan dalam nota kesepahaman ini.",
   "imageV": "mx49ykz6"
+ },
+ {
+  "slug": "pico-tegaskan-tak-ada-info-material-di-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "PICO: [Tegaskan] Tak Ada Info Material di Volatilitas Saham",
+  "deck": "PICO menjawab surat permintaan penjelasan Bursa Efek Indonesia soal volatilitas transaksi sahamnya, menegaskan tidak ada informasi material maupun rencana aksi korporasi dalam waktu dekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T11:10:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PICO_E023A_25e52c09-57aa-43e0-bd01-e00304158e67-20261201111013.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PICO",
+  "tags": [
+   "PICO",
+   "Pelangi Indah Canindo",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "body": [
+   "Pelangi Indah Canindo Tbk (PICO) menyampaikan jawaban resmi atas surat Bursa Efek Indonesia No. S-14775/BEI.PP3/11-2026 tanggal 30 November 2026, yang meminta penjelasan terkait volatilitas transaksi efek perseroan. Jawaban tertulis itu disampaikan PICO pada 1 Desember 2026 pukul 11.10 melalui surat bernomor 045/PIC/CS/XII-2026, ditandatangani oleh Anton atas nama perseroan.",
+   "Dalam surat tersebut, PICO menjawab enam poin pertanyaan bursa. Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi harga saham atau keputusan investor, baik menurut POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E butir III.2.1 dan IV.2.1. Perseroan juga menegaskan tidak ada fakta penting lain yang belum diungkap ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham.",
+   "Untuk dua poin terakhir, PICO menyatakan belum memiliki rencana aksi korporasi dalam tiga bulan mendatang yang dapat berdampak pada pencatatan sahamnya di bursa. Perseroan juga menyebut belum ada rencana dari pengendali atau pemegang saham utama terkait kepemilikan sahamnya di PICO."
+  ],
+  "fotoAdegan": "Workers stacking blue painted steel drums in an industrial warehouse, forklift moving pallets, overhead factory lighting",
+  "takeaway": "Laporan ini netral bagi PICO, karena isinya hanya konfirmasi rutin bahwa tidak ada informasi baru atau rencana aksi korporasi, bukan sinyal perubahan arah bisnis. Surat semacam ini dipicu mekanisme pemantauan bursa atas pergerakan transaksi saham yang tidak biasa, bukan oleh perubahan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga tidak ada angka kinerja yang berubah dari dokumen ini. Yang perlu dicermati investor selanjutnya adalah apakah pergerakan harga atau volume transaksi saham PICO kembali tidak wajar, karena bursa bisa mengirim permintaan penjelasan serupa lagi jika pola itu berulang, meski dokumen ini sendiri tidak mencantumkan tanggal pemantauan lanjutan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "cuan-jawab-bursa-volatilitas-saham-tanpa-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "CUAN Jawab Bursa: [Volatilitas] Saham Tanpa Informasi Material Baru",
+  "deck": "CUAN menegaskan tak ada fakta material baru yang menjelaskan gejolak harga sahamnya, menjawab surat permintaan penjelasan BEI tertanggal 24 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "1 Desember 2026",
+  "isoDate": "2026-12-01T10:40:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E023A_4c9b6862-1902-4ce1-972a-483471f26a79-20261201104034.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CUAN",
+  "tags": [
+   "CUAN",
+   "Petrindo Jaya Kreasi",
+   "Volatilitas Saham",
+   "Permintaan Penjelasan Bursa"
+  ],
+  "body": [
+   "PT Petrindo Jaya Kreasi Tbk (CUAN) menjawab surat Bursa Efek Indonesia No. S-14532/BEI.PP1/11-2026 tertanggal 24 November 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat balasan bernomor 087/CS-L/PJK/XII/2026 tertanggal 1 Desember 2026 yang ditandatangani Michael selaku Direktur Utama, perseroan menyatakan seluruh informasi atau fakta material sesuai POJK 31/2015 sudah disampaikan lewat situs BEI dan situs perseroan, dan sampai tanggal surat tidak ada fakta tambahan yang perlu diumumkan. Perseroan juga menegaskan tidak ada informasi material lain menurut Peraturan Bursa I-E poin III.2.1 dan IV.2.1 yang bisa menjelaskan pergerakan harga sahamnya.",
+   "Menjawab poin soal kepemilikan saham, CUAN menyatakan tidak ada aktivitas jual beli oleh direksi, komisaris, maupun pihak yang memiliki 5 persen saham atau lebih yang wajib dilaporkan ke OJK sesuai POJK 11/2017. Perseroan juga mengaku belum punya rencana aksi korporasi apa pun dalam tiga bulan ke depan yang akan berdampak pada status pencatatan sahamnya di bursa.",
+   "Terkait rencana pemegang saham utama, Corporate Secretary CUAN menyampaikan telah menanyakan langsung kepada pemegang saham utama (PSU) dan pengendali perseroan. Berdasarkan informasi verbal yang diperoleh, PSU maupun pengendali perseroan sampai saat ini belum memiliki rencana apa pun untuk menambah, mengurangi, atau mengubah kepemilikan sahamnya di CUAN."
+  ],
+  "fotoAdegan": "Wide view of an under-construction coal-fired power plant site with cranes and steel structures, workers in hard hats, overcast tropical sky",
+  "takeaway": "Jawaban ini netral bagi fundamental CUAN: isinya hanya penegasan bahwa tidak ada informasi tersembunyi di balik pergerakan harga sahamnya, bukan kabar baik atau buruk baru soal kinerja usahanya. Surat ini tidak mengubah satu pun pos keuangan seperti modal, arus kas, atau jumlah saham beredar; nilainya ada di sisi transparansi, karena bursa memang mewajibkan emiten menjelaskan diri saat harga sahamnya bergerak di luar kebiasaan, supaya investor tahu apakah ada alasan material yang belum terbuka. Yang perlu dipantau selanjutnya adalah konsistensi pernyataan ini: perseroan menyebut belum ada rencana aksi korporasi dalam tiga bulan ke depan dan pemegang saham utama belum berniat mengubah kepemilikannya, sehingga jika salah satu dari itu berubah dalam waktu dekat, perseroan wajib menerbitkan keterbukaan informasi baru.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "byan-komisaris-independen-nurfaizi-suwandi-mundur-29-november",
@@ -11478,8 +11560,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-nobu-27-november-laba-bersih-naik-52-88-ke-rp550-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose NOBU 27 November: [Laba Bersih] Naik 52,88% ke Rp550 M",
-  "deck": "Materi Public Expose Tahunan NOBU untuk acara 27 November 2026 memuat laba bersih sembilan bulan 2026 Rp550,18 miliar, naik 52,88 persen, dan aset tumbuh ke Rp44,97 triliun.",
+  "title": "Public Expose NOBU: [Merger] MNC Bank Batal, Prioritas Modal ke KBMI 2",
+  "deck": "Laporan hasil Public Expose Tahunan NOBU 27 November 2026 mengungkap rencana merger dengan MNC Bank resmi dibatalkan, bank tetap fokus memperkuat modal menuju KBMI 2.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T16:04:47",
@@ -11488,18 +11570,19 @@ var ARTICLES = [
   "emiten": "NOBU",
   "tags": [
    "NOBU",
-   "Bank Nationalnobu",
    "Public Expose",
-   "kinerja keuangan"
+   "Bank Nationalnobu",
+   "MNC Bank"
   ],
   "body": [
-   "PT Bank Nationalnobu Tbk (NOBU) menyampaikan materi Paparan Publik Tahunan 2026 kepada Bursa Efek Indonesia melalui surat yang ditandatangani Corporate Secretary Mario Satrio, menindaklanjuti rencana yang sudah diumumkan lewat surat tertanggal 12 November 2026. Acara paparan publik itu sendiri dijadwalkan berlangsung Jumat, 27 November 2026. Materi yang diserahkan memuat kinerja keuangan perusahaan selama sembilan bulan 2026 (per 30 September, belum diaudit): laba bersih Rp550,18 miliar, naik 52,88 persen dibanding Rp359,88 miliar pada periode yang sama tahun lalu, didorong pendapatan bunga bersih yang naik 12,21 persen dan pendapatan berbasis komisi (fee based income) yang melonjak 83,61 persen menjadi Rp641,3 miliar.",
-   "Total aset NOBU tercatat Rp44,97 triliun, tumbuh 19,28 persen dibanding September 2025 dan 9,11 persen dari posisi akhir 2025. Dana pihak ketiga yang dihimpun mencapai Rp30,92 triliun, naik 13,40 persen secara tahunan, sementara penyaluran kredit mencapai Rp24,78 triliun, naik 14,71 persen, dengan kredit pemilikan rumah (KPR) sebagai penopang utama karena tumbuh 25,44 persen dan menyumbang 61,88 persen dari seluruh portofolio kredit. Ekuitas perusahaan naik menjadi Rp4,69 triliun, atau 12,44 persen lebih tinggi dari akhir 2025. Rasio kecukupan modal (CAR) tercatat 24,73 persen, return on asset (ROA) 2,19 persen, return on equity (ROE) 17,81 persen, dan rasio kredit bermasalah (NPL gross) turun ke 0,56 persen dari 0,60 persen setahun sebelumnya.",
-   "Per 30 September 2026, struktur pemegang saham NOBU terdiri dari Hanwha Life Insurance Co., Ltd. sebesar 40 persen, PT Prima Cakrawala Sentosa 20,87 persen, PT Matahari Department Store Tbk 9,73 persen, PT Star Pacific Tbk 8,31 persen, OCBC Securities Pte Ltd - Client A/C 6,91 persen, PT Putera Mulia Indonesia 4,50 persen, dan publik dengan kepemilikan masing-masing di bawah 5 persen sebesar 9,68 persen. Jajaran direksi dipimpin Direktur Utama Suhaimin Djohan bersama Januar Angkawidjaja, Hendra Kurniawan, Lee Joo Hwwan, dan Steve Marciano Joe, sementara Dewan Komisaris dipimpin Dongwook Kim sebagai Presiden Komisaris. Jaringan kantor perusahaan tercatat 119 kantor di 59 kota/kabupaten di 31 provinsi per akhir September 2026."
+   "PT Bank Nationalnobu Tbk (NOBU) melaporkan hasil penyelenggaraan Public Expose Tahunan 2026 kepada Bursa Efek Indonesia lewat surat yang diteken Corporate Secretary Mario Satrio. Dalam sesi tanya jawab, manajemen mengonfirmasi bahwa penjajakan merger dengan MNC Bank yang sempat berjalan akhirnya dibatalkan setelah proses kajian panjang. Manajemen menambahkan bahwa opsi lain seperti merger dengan pihak lain, penambahan modal dari pemegang saham, atau penerbitan saham baru (rights issue) tetap terbuka ke depan, tergantung kebutuhan bisnis.",
+   "Acara Public Expose berlangsung Jumat, 27 November 2026, pukul 10.00 hingga 10.59 WIB secara daring lewat Zoom Webinar, dihadiri lima peserta dari luar manajemen dan karyawan perusahaan. Perseroan diwakili Direktur Hendra Kurniawan dan Chief Digital & Product Officer Andrian Meirawan Saputra.",
+   "Dalam sesi itu, manajemen juga menjelaskan sejumlah hal lain. Soal ketentuan pemenuhan saham beredar di publik (free float) minimal 15 persen yang didorong Bursa Efek Indonesia, manajemen mengatakan masih mempelajarinya karena keputusan itu ranah pemegang saham, bukan manajemen. Terkait kebijakan dividen, manajemen menyebut saat ini masih memprioritaskan penguatan modal agar bank naik kelas ke KBMI 2, kategori bank berdasarkan besaran modal inti yang menentukan batas maksimal kegiatan usahanya, sehingga pembagian dividen belum menjadi fokus utama. Manajemen juga memastikan tidak ada perubahan strategi bisnis sejak Hanwha Life Insurance Co., Ltd. menjadi pemegang saham pengendali, dan menegaskan tidak berencana menjadikan NOBU perusahaan tertutup (go private). Soal pencadangan kerugian kredit (CKPN), yaitu dana yang disisihkan bank untuk menutup potensi kredit macet, manajemen menyebut penambahannya mengikuti rumus akuntansi standar dan disesuaikan dengan kondisi sejumlah debitur yang perlu diwaspadai, termasuk kehati-hatian dalam penyaluran KPR lewat kerja sama dengan pengembang yang dinilai punya rekam jejak baik.",
+   "Hasil ini melengkapi materi Public Expose yang sebelumnya disampaikan NOBU pada 23 November 2026, memuat kinerja sembilan bulan 2026: laba bersih Rp550,18 miliar, naik 52,88 persen dibanding periode yang sama tahun lalu, didorong pendapatan berbasis komisi yang melonjak 83,61 persen menjadi Rp641,3 miliar. Total aset tercatat Rp44,97 triliun, dana pihak ketiga Rp30,92 triliun, dan penyaluran kredit Rp24,78 triliun dengan KPR sebagai penopang utama. Ekuitas perusahaan tercatat Rp4,69 triliun, rasio kecukupan modal (CAR) 24,73 persen, dan rasio kredit bermasalah (NPL gross) 0,56 persen."
   ],
   "fotoAdegan": "A street food vendor accepting a QR code payment from a customer's smartphone at a busy market stall, daylight, screen blurred in motion",
-  "takeaway": "Laporan ini condong positif bagi NOBU, karena laba bersih sembilan bulan 2026 melonjak 52,88 persen dibanding periode yang sama tahun lalu, ditopang lonjakan pendapatan fee dan kualitas kredit yang makin terjaga. Yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan yang naik jadi Rp4,69 triliun, sekaligus margin bunga bersih, selisih antara bunga yang diterima dari kredit dan bunga yang dibayar ke nasabah dibandingkan dengan aset yang menghasilkan bunga, yang justru menyempit dari 3,71 persen ke 3,57 persen karena beban bunga ke nasabah naik lebih cepat daripada pendapatan bunga dari kredit. Rasio kredit bermasalah (NPL) ikut turun ke 0,56 persen, menandakan kualitas pinjaman yang disalurkan bank masih terjaga meski portofolio kreditnya bertambah. Yang perlu dipantau berikutnya adalah paparan manajemen pada acara Public Expose Tahunan 27 November 2026, karena di sana biasanya muncul penjelasan tambahan dan proyeksi yang tidak tercantum di materi tertulis ini.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil Public Expose ini condong netral bagi NOBU, karena fakta barunya adalah klarifikasi sikap manajemen lewat tanya jawab, bukan keputusan korporasi baru yang mengubah struktur modal atau kas perusahaan. Yang tersentuh adalah rencana permodalan bank, karena manajemen menegaskan prioritasnya memperkuat modal menuju KBMI 2, kategori bank berdasarkan besaran modal inti yang membatasi cakupan kegiatan usahanya, ketimbang membagikan dividen kepada pemegang saham, serta pencadangan kerugian kredit (CKPN), dana yang disisihkan bank untuk menutup potensi kredit macet, yang menurut manajemen tetap mengikuti rumus akuntansi standar sesuai kondisi debitur yang dipantau. Yang perlu dipantau berikutnya adalah keputusan konkret soal pemenuhan syarat free float minimal 15 persen yang didorong Bursa Efek Indonesia, serta progres perizinan produk Rekening Dana Nasabah (RDN) yang disebut manajemen sedang berjalan, karena keduanya berpotensi memengaruhi struktur pemegang saham dan lini bisnis baru NOBU ke depan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -11507,7 +11590,16 @@ var ARTICLES = [
     "tanggal": "2026-11-27",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 Bank Nationalnobu"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T11:11:39",
+    "ringkas": "Public Expose NOBU 27 November mengungkap rencana merger dengan MNC Bank batal dan bank tetap fokus memperkuat modal menuju KBMI 2 ketimbang bagi dividen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_NOBU_E003_1a34cca5-5c99-414d-b91a-7c739b2ab709-20261201111141.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-01T11:11:39"
  },
  {
   "slug": "kemendes-dorong-pemuda-desa-garap-melon-hidroponik",
@@ -16114,8 +16206,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bfin-26-november-laba-bersih-9m26-naik-12-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BFIN 26 November: [Laba Bersih] 9M26 Naik 12,5%",
-  "deck": "BFI Finance memaparkan materi public expose tahunan: laba bersih 9M26 naik 12,5 persen jadi Rp1,313 triliun, NPF membaik ke 1,33 persen.",
+  "title": "Public Expose BFIN 26 November: [Obligasi] 2-3 Kali Belum Terbit",
+  "deck": "BFI Finance melaporkan hasil public expose 26 November: 40 peserta hadir, rencana obligasi 2-3 kali tahun ini batal terbit karena kupon mahal, arus kas dan risiko bunga tetap terkelola.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T10:01:35",
@@ -16125,17 +16217,18 @@ var ARTICLES = [
   "tags": [
    "BFIN",
    "Public Expose",
-   "BFI Finance",
-   "Laporan Keuangan"
+   "Obligasi",
+   "BFI Finance"
   ],
   "body": [
-   "BFI Finance Indonesia Tbk (BFIN) menyampaikan materi public expose tahunan kepada Bursa Efek Indonesia pada 20 November 2026, menyusul surat pemberitahuan sebelumnya tanggal 12 November 2026. Acara public expose tahunan itu sendiri dijadwalkan berlangsung di Tangerang Selatan pada 26 November 2026. Surat disampaikan oleh Corporate Secretary Budi Darwan Munthe, sementara surat pengantar ke bursa ditandatangani oleh Direktur yang namanya tertulis Sudjono dalam dokumen (hasil pindaian, perlu dibaca dengan hati-hati).",
-   "Materi yang dilampirkan memuat kinerja keuangan perusahaan sembilan bulan pertama 2026 (9M26). Piutang pembiayaan yang dikelola tumbuh 3,0 persen secara tahunan menjadi Rp26.781 miliar, sementara pembiayaan baru relatif stabil di Rp16.336 miliar meski naik 9,1 persen dibanding kuartal sebelumnya menjadi Rp5.638 miliar di kuartal III. Total aset tercatat Rp24.883 miliar, turun 2,1 persen dibanding setahun lalu, sedangkan total ekuitas justru naik 4,8 persen menjadi Rp11.414 miliar. Laba bersih setelah pajak tumbuh 12,5 persen secara tahunan menjadi Rp1.313 miliar, dengan rasio kredit bermasalah (NPF) bruto turun 22 basis poin menjadi 1,33 persen dan cadangan kerugian (NPF coverage) naik dari 2,5 kali menjadi 3,0 kali lipat nilai kredit bermasalah tersebut.",
-   "Dari sisi pendanaan, perusahaan menyebut 58 persen dana operasionalnya berasal dari pinjaman eksternal dan 42 persen dari ekuitas sendiri, dengan rasio pinjaman terhadap ekuitas (gearing ratio) di level 1,1 kali dan biaya dana yang turun menjadi 6,9 persen. Untuk target akhir 2026, manajemen memasang target pertumbuhan total aset sekitar 5 persen, penyaluran pembiayaan sekitar 5 persen, dan ekuitas sekitar 7 persen secara tahunan, dengan NPF bruto dijaga di bawah 1,5 persen, NPF coverage sekitar 3 kali, gearing ratio tetap 1,1 kali, dan rasio pembayaran dividen (dividend payout ratio) sampai dengan 70 persen dari laba."
+   "BFI Finance Indonesia Tbk (BFIN) menyampaikan laporan hasil public expose tahunan kepada Bursa Efek Indonesia pada 1 Desember 2026. Acara yang digelar lewat Zoom pada 26 November 2026 pukul 14.00 hingga 15.02 WIB itu diikuti 40 peserta di luar jajaran direksi dan karyawan perusahaan. Salah satu poin yang terungkap dalam sesi tanya jawab adalah rencana penerbitan obligasi sebanyak 2 sampai 3 kali sepanjang 2026 yang belum terealisasi, karena tingkat bunga kupon obligasi di pasar sedang naik cukup tinggi.",
+   "Manajemen menjelaskan bahwa pendanaan BFI Finance saat ini masih didominasi pinjaman dari bank dalam negeri, termasuk dari beberapa bank yang masuk kelompok 10 bank terbesar di Indonesia, dengan obligasi sebagai alternatif pendanaan tambahan, bukan sumber utama. Soal risiko, perusahaan menyatakan penerimaan angsuran dari konsumen secara rutin jauh lebih besar dibanding kewajiban yang jatuh tempo pada periode yang sama, sehingga arus kas operasional disebut dalam kondisi baik. Risiko suku bunga mengambang dari pinjaman bank dan risiko kurs dari pinjaman valuta asing juga diklaim sudah dilindung lewat transaksi swap, sehingga kenaikan suku bunga acuan Bank Indonesia tidak langsung mengerek biaya bunga yang ditanggung perusahaan.",
+   "Dalam kesempatan itu manajemen juga memaparkan rentang imbal hasil (yield) antar segmen pembiayaan: produk leasing dan pembiayaan mobil bekas lewat dealer berada di bawah 15 persen, refinancing berkisar 15 sampai 20 persen, sementara pembiayaan ritel seperti sepeda motor sekitar 30 persen, dengan selisih yield itu mengikuti besarnya biaya operasional dan biaya kredit macet di masing-masing segmen. Untuk 2027, manajemen belum menetapkan target biaya kredit macet (cost of credit) secara spesifik, tetapi berharap angkanya tidak lebih buruk dibanding 2026.",
+   "Laporan hasil ini melengkapi materi public expose yang sebelumnya disampaikan BFI Finance pada 20 November 2026, yang menunjukkan laba bersih sembilan bulan pertama 2026 tumbuh 12,5 persen secara tahunan menjadi Rp1.313 miliar, dengan rasio kredit bermasalah (NPF) membaik ke 1,33 persen dan total ekuitas naik 4,8 persen menjadi Rp11.414 miliar. Direksi yang hadir dalam sesi tanya jawab 26 November adalah Presiden Direktur Sutadi, Direktur Keuangan Sudjono, Direktur Transformasi Goklas, Direktur Marketing Tan Rudy Eddywidjaja, dan Direktur Manajemen Aset Iwan."
   ],
   "fotoAdegan": "Workers inspecting rows of excavators and heavy construction equipment at an equipment yard, overcast daylight",
-  "takeaway": "Laporan ini condong positif bagi BFIN karena laba bersihnya tumbuh dua digit justru ketika kualitas kreditnya ikut membaik, bukan memburuk saat mengejar pertumbuhan. Pos yang tersentuh adalah laba bersih dan ekuitas, yaitu modal yang menjadi hak pemegang saham, yang naik 4,8 persen secara tahunan, serta rasio kredit bermasalah (NPF) yang turun ke 1,33 persen; makin rendah NPF, makin kecil potensi kerugian dari pembiayaan yang gagal bayar, dan ekuitas yang lebih besar memberi penyangga modal yang lebih tebal saat kondisi ekonomi memburuk. Yang perlu dipantau berikutnya adalah acara public expose itu sendiri pada 26 November 2026, saat manajemen biasanya membuka sesi tanya jawab soal target akhir tahun seperti rasio pembayaran dividen yang dipatok sampai 70 persen, dan realisasinya baru akan terkonfirmasi lewat laporan keuangan tahun penuh nanti.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil public expose ini condong netral bagi BFIN karena isinya konfirmasi kualitatif atas strategi perusahaan, bukan data keuangan baru yang mengubah untung rugi, meski ada catatan bahwa rencana penerbitan obligasi 2 sampai 3 kali sepanjang 2026 batal terealisasi akibat kupon yang mahal. Pos yang tersentuh adalah arus kas dan beban bunga: manajemen menegaskan penerimaan angsuran dari konsumen jauh lebih besar dari kewajiban yang jatuh tempo pada periode yang sama, dan risiko suku bunga mengambang dari pinjaman bank maupun pinjaman valas sudah dilindung lewat transaksi swap, sehingga kenaikan suku bunga acuan Bank Indonesia tidak otomatis menaikkan biaya dana perusahaan. Yang perlu dipantau berikutnya adalah apakah BFI Finance akhirnya menerbitkan obligasi pada sisa tahun 2026 bila kupon mereda, serta realisasi target biaya kredit macet (cost of credit) 2027 yang menurut manajemen diharapkan tidak lebih buruk dari 2026, yang baru bisa dikonfirmasi lewat laporan keuangan kuartalan mendatang.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -16143,7 +16236,16 @@ var ARTICLES = [
     "tanggal": "2026-11-26",
     "acara": "Public expose tahunan BFI Finance Indonesia (BFIN)"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T11:55:17",
+    "ringkas": "Hasil public expose BFIN: rencana obligasi 2-3 kali tahun ini belum terealisasi karena kupon tinggi, arus kas dan risiko suku bunga tetap terkelola.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BFIN_E003_66575c24-8d73-42a3-a846-ba79cfac2820-20261201115521.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-01T11:55:17"
  },
  {
   "slug": "rupslb-bima-dijadwalkan-29-desember-agenda-diumumkan-7-desember",
@@ -40325,8 +40427,8 @@ var ARTICLES = [
  {
   "slug": "wico-review-keuangan-kuartal-iii-untuk-rencana-jual-aset",
   "category": "Aksi Korporasi",
-  "title": "Laporan Interim WICO: [Defisiensi Modal] Melebar ke Rp229,6 Miliar",
-  "deck": "Laporan interim WICO yang ditelaah KAP Hendrawinata Hanny Erwin & Sumargo menyebut keraguan kelangsungan usaha, meski DKSH Holding selaku pemegang saham mayoritas berkomitmen beri dukungan dana.",
+  "title": "WICO: Laporan Interim [Koreksi] Ungkap Aset Naik 39% karena Stok",
+  "deck": "Koreksi laporan interim WICO: kenaikan aset 39% karena lonjakan stok bisnis healthcare, sementara defisiensi modal tetap Rp229,56 miliar dan status pemantauan khusus berlanjut.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T16:39:41",
@@ -40335,17 +40437,18 @@ var ARTICLES = [
   "emiten": "WICO",
   "tags": [
    "WICO",
-   "Laporan Keuangan",
-   "Going Concern",
-   "Defisiensi Modal"
+   "laporan keuangan interim",
+   "defisiensi modal",
+   "DKSH Holding"
   ],
   "body": [
-   "PT Wicaksana Overseas International Tbk (WICO) menyampaikan laporan keuangan konsolidasian interim untuk periode sembilan bulan yang berakhir 30 September 2026, yang telah ditelaah secara terbatas oleh Kantor Akuntan Publik Hendrawinata Hanny Erwin & Sumargo dengan partner penandatangan Martinus Aryo Prabowo. Dalam laporan bertanggal 25 November 2026, auditor mencantumkan paragraf penekanan suatu hal yang menyatakan ada ketidakpastian material yang bisa menimbulkan keraguan signifikan atas kemampuan WICO melanjutkan usahanya. Per akhir September 2026, WICO mencatat akumulasi defisit Rp1,04 triliun, rugi bersih Rp9,62 miliar untuk sembilan bulan, dan defisiensi modal, yakni kondisi ketika total utang sudah melebihi total aset, sebesar Rp229,56 miliar, melebar dari Rp219,94 miliar pada akhir 2025. Total liabilitas jangka pendek WICO juga sudah Rp32,96 miliar lebih besar dibanding aset lancarnya.",
-   "Auditor mencatat bahwa DKSH Holding, pemegang saham mayoritas WICO, telah berkomitmen memberikan dukungan keuangan yang diperlukan agar perseroan bisa terus beroperasi. Laporan ini adalah hasil dari rencana penelaahan terbatas yang pertama kali diberitahukan WICO kepada Bursa Efek Indonesia pada 4 November 2026, saat itu nama kantor akuntan publik yang akan menangani penelaahan belum ditentukan. Perseroan sebelumnya menjelaskan bahwa laporan keuangan yang ditelaah ini dibutuhkan untuk mendukung rencana penjualan salah satu asetnya, dan dokumen terbaru menyebut laporan ini juga akan dipakai untuk kepentingan penilaian kelompok usaha WICO oleh penilai independen.",
-   "Dibandingkan periode sembilan bulan tahun 2025, yang disajikan sebagai angka pembanding namun tidak diaudit maupun direviu, rugi bersih WICO pada 2026 jauh lebih kecil dari Rp100,78 miliar, dan laba usaha berbalik positif menjadi Rp1,86 miliar dari sebelumnya rugi usaha Rp87,24 miliar. Namun penjualan bersih perseroan turun tajam dari Rp532,57 miliar menjadi Rp126,58 miliar, mencerminkan skala usaha yang jauh menyusut. WICO saat ini juga masih tercatat di papan pemantauan khusus Bursa Efek Indonesia, status yang biasanya dikenakan kepada emiten dengan kondisi keuangan atau kelangsungan usaha yang perlu pengawasan lebih."
+   "Dalam dokumen koreksi penyampaian laporan keuangan interim yang diunggah ke Bursa Efek Indonesia pada 1 Desember 2026, PT Wicaksana Overseas International Tbk (WICO) menyertakan penjelasan atas kenaikan total aset lebih dari 20 persen dibandingkan akhir 2025. Total aset naik 39 persen, dari Rp127,02 miliar pada akhir Desember 2025 menjadi Rp176,83 miliar pada akhir September 2026, atau bertambah Rp49,80 miliar. Perseroan menyebut penyebab utamanya adalah kenaikan persediaan sebesar 806 persen, dari Rp5,85 miliar menjadi Rp53,08 miliar, karena perubahan operasional produksi dari pemasok untuk bisnis healthcare yang dijalankan perseroan pada 2026. Kenaikan stok ini juga mendorong utang usaha kepada pihak ketiga melonjak dari Rp28,21 miliar menjadi Rp90,24 miliar.",
+   "Di luar penjelasan tambahan itu, inti laporan keuangan interim yang sama masih berlaku. Auditor dari KAP Hendrawinata Hanny Erwin & Sumargo, dengan partner penandatangan Martinus Aryo Prabowo, kembali mencantumkan paragraf penekanan suatu hal yang menyebut ketidakpastian material atas kelangsungan usaha WICO. Per 30 September 2026, perseroan mencatat akumulasi defisit Rp1,04 triliun, rugi bersih Rp9,62 miliar untuk sembilan bulan, dan defisiensi modal, yakni kondisi ketika total utang sudah melebihi total aset, sebesar Rp229,56 miliar, melebar dari Rp219,94 miliar pada akhir 2025. Liabilitas jangka pendek WICO juga Rp32,96 miliar lebih besar dibanding aset lancarnya.",
+   "Seiring kenaikan utang usaha, total liabilitas WICO ikut membesar menjadi Rp406,39 miliar dari Rp346,97 miliar pada akhir 2025, sementara pinjaman dari pemegang saham sedikit menyusut menjadi Rp251,01 miliar dari Rp258,75 miliar. DKSH Holding selaku pemegang saham mayoritas tetap disebut auditor telah berkomitmen memberikan dukungan keuangan yang diperlukan agar WICO bisa terus beroperasi. Laporan ini juga dinyatakan akan dipakai untuk kepentingan penilaian kelompok usaha WICO oleh penilai independen, sejalan dengan rencana penjualan salah satu aset perseroan yang sebelumnya menjadi alasan penelaahan ini.",
+   "WICO masih tercatat di papan pemantauan khusus Bursa Efek Indonesia, status yang biasanya dikenakan kepada emiten dengan kondisi keuangan atau kelangsungan usaha yang perlu pengawasan lebih. Dibandingkan periode sembilan bulan 2025, yang disajikan sebagai angka pembanding namun tidak diaudit maupun direviu, rugi bersih WICO pada 2026 jauh lebih kecil dari Rp100,78 miliar, dan laba usaha berbalik positif menjadi Rp1,86 miliar dari sebelumnya rugi usaha Rp87,24 miliar, meski penjualan bersih turun tajam dari Rp532,57 miliar menjadi Rp126,58 miliar."
   ],
   "fotoAdegan": "Workers loading boxes onto a delivery truck at a logistics warehouse loading dock, daylight",
-  "takeaway": "Laporan ini condong negatif bagi WICO karena auditor independen secara terang-terangan menyoroti ketidakpastian material atas kelangsungan usaha perseroan, bukan sekadar catatan rutin penelaahan keuangan. Yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan, yang di WICO sudah negatif sebesar Rp229,56 miliar alias defisiensi modal, artinya utang perseroan sudah melampaui seluruh asetnya, dan ini melebar dari Rp219,94 miliar di akhir 2025. Arus kas jangka pendek juga tersentuh karena liabilitas yang harus dibayar dalam waktu dekat sudah Rp32,96 miliar lebih besar dibanding uang dan aset cair yang dimiliki perseroan. Faktor penyeimbangnya adalah komitmen DKSH Holding selaku pemegang saham mayoritas untuk menyuntikkan dukungan dana, tapi angka dan jadwal penyalurannya belum diumumkan. Yang perlu dipantau berikutnya adalah kelanjutan rencana penjualan aset yang disebut sebagai alasan penelaahan ini, karena dokumen belum merinci aset mana, nilainya, dan kapan transaksi itu akan diumumkan ke publik.",
+  "takeaway": "Dokumen koreksi ini sendiri condong netral ke negatif bagi WICO karena penjelasan kenaikan aset ternyata berasal dari lonjakan persediaan yang dibiayai lewat tambahan utang usaha, bukan dana segar, sementara defisiensi modal dan keraguan kelangsungan usaha yang disorot auditor tetap tidak berubah dari laporan sebelumnya. Yang tersentuh adalah beban yang harus dibayar dan arus kas jangka pendek: persediaan WICO melonjak 806 persen untuk bisnis healthcare, tapi dibayar lewat utang usaha pihak ketiga yang naik dari Rp28,21 miliar menjadi Rp90,24 miliar, sehingga total liabilitas ikut membesar menjadi Rp406,39 miliar. Ekuitas, yaitu selisih aset dan utang perusahaan, tetap negatif Rp229,56 miliar alias defisiensi modal, artinya seluruh aset WICO masih belum cukup menutup utangnya. Yang perlu dipantau berikutnya adalah realisasi rencana penjualan aset dan hasil penilaian independen yang disebut dalam laporan ini sebagai salah satu tujuan penelaahan, serta kapan dan berapa besar dukungan dana dari DKSH Holding benar-benar disalurkan, karena dokumen ini belum mencantumkan jadwal atau nilai pastinya.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -40353,9 +40456,15 @@ var ARTICLES = [
     "ringkas": "WICO merilis laporan interim Kuartal III 2026: auditor menyoroti keraguan kelangsungan usaha dan defisiensi modal Rp229,56 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-b284e625-5cb0-4f56-a8ea-3b627f3759bf-1/FinancialStatement-2026-III-WICO.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+   },
+   {
+    "tanggal": "2026-12-01T10:59:33",
+    "ringkas": "Dokumen koreksi menjelaskan kenaikan total aset WICO 39% akibat lonjakan persediaan bisnis healthcare, sementara defisiensi modal tetap Rp229,56 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-42516f18-bcd9-43ee-9ebb-006a220dd9cb-1/FinancialStatement-2026-III-WICO.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-11-27T14:40:34",
+  "diperbarui": "2026-12-01T10:59:33",
   "peristiwa": "lapkeu"
  },
  {
@@ -73453,8 +73562,8 @@ var ARTICLES = [
  {
   "slug": "giaa-gelar-rupslb-6-november-bahas-penambahan-modal-gmf-aeroasia",
   "category": "Aksi Korporasi",
-  "title": "GIAA Gelar RUPSLB 6 November, Bahas [Penambahan] Modal GMF AeroAsia",
-  "deck": "RUPSLB digelar 6 November 2026 secara elektronik, mengagendakan penambahan modal lewat suntikan saham GMF AeroAsia oleh Danantara, perubahan anggaran dasar, dan pergantian pengurus.",
+  "title": "RUPSLB GIAA 6 November: [PMHMETD] GMF AeroAsia Disetujui",
+  "deck": "RUPSLB Garuda Indonesia pada 6 November 2026 menyetujui penambahan modal lewat suntikan saham GMF AeroAsia, pembentukan saham Seri E, dan pemberhentian Direktur Keuangan Balagopal Kunduvara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T20:56:23",
@@ -73464,17 +73573,28 @@ var ARTICLES = [
   "tags": [
    "GIAA",
    "RUPSLB",
-   "Danantara",
-   "GMF AeroAsia"
+   "PMHMETD",
+   "Pergantian Direksi"
   ],
   "body": [
-   "Garuda Indonesia (Persero) Tbk memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Jumat, 6 November 2026 pukul 14.00 WIB, secara elektronik lewat sistem eASY.KSEI di platform AKSes KSEI. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 14 Oktober 2026 pukul 16.00 WIB. Batas waktu menyampaikan kehadiran, kuasa elektronik, atau suara lewat sistem itu paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat, yakni 5 November 2026.",
-   "Ada tiga agenda utama. Pertama, persetujuan rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD) terkait rencana inbreng, yaitu penyertaan saham PT Garuda Maintenance Facility Aero Asia Tbk (GMF AeroAsia) oleh PT Danantara Asset Management ke dalam Garuda. Agenda ini merupakan lanjutan dari keputusan RUPSLB 30 Juni 2025 tentang Rancangan Restrukturisasi dalam rangka Penyehatan Perseroan, dan akan diikuti penerbitan seri saham baru, Seri E, lewat konversi seluruh saham Seri D yang belum diterbitkan (nilai nominal Rp75 per saham) menjadi Seri E bernilai nominal Rp25 per saham.",
-   "Kedua, perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, yang menurut dokumen tidak mengubah kegiatan usaha utama perseroan, hanya mengikuti ketentuan Peraturan Pemerintah Nomor 28 Tahun 2025 soal izin usaha berbasis risiko. Ketiga, perubahan pengurus perseroan, yang diajukan menyusul surat Kepala Badan Pengaturan Badan Usaha Milik Negara Nomor SR-513/BP/09/2026 tanggal 24 September 2026 perihal penambahan agenda RUPSLB ini. Panggilan ditandatangani oleh Andreas Tumpal H. Hutapea selaku Corporate Secretary Group Head Garuda Indonesia."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Garuda Indonesia (Persero) Tbk yang digelar 6 November 2026 menyetujui tiga agenda utama, menurut ringkasan risalah rapat yang disampaikan perseroan ke Bursa Efek Indonesia pada 1 Desember 2026. Rapat dihadiri pemegang saham yang mewakili 374.992.708.164 saham, atau 92,12 persen dari seluruh saham dengan hak suara sah. Pemegang saham menyetujui rencana penambahan modal lewat penyertaan saham PT Garuda Maintenance Facility Aero Asia Tbk (GMF AeroAsia) oleh PT Danantara Asset Management ke dalam Garuda, dengan 99,9921 persen suara setuju. Agenda kedua, perubahan anggaran dasar untuk menerbitkan saham jenis baru, Seri E, yang berasal dari reklasifikasi saham Seri D dalam portepel, juga disetujui dengan proporsi suara yang hampir sama. Agenda ketiga mengukuhkan pemberhentian dengan hormat Balagopal Kunduvara dari jabatan Direktur Keuangan dan Manajemen Risiko, efektif sejak penutupan rapat.",
+   "Bersamaan dengan RUPSLB ini, Garuda mengumumkan susunan direksi dan komisaris terbaru. Direksi terdiri atas Thomas Oentoro sebagai Direktur Utama (menjabat sejak 15 Oktober 2025), Hadiyan Sumintaatmadja sebagai Wakil Direktur Utama (6 November 2026), serta Direktur Sophia Wattimena (6 November 2026), Eric Ferdinand Sofyal (8 Oktober 2026), Mukhtaris (30 Juni 2025), Alan Mclntyre (8 Oktober 2026), Dina Sandri Fani (8 Oktober 2026), dan Neil Raymond Mills (15 Oktober 2025). Dewan Komisaris terdiri atas Glenny Kairupan sebagai Komisaris Utama (8 Oktober 2026), serta Komisaris Mawardi Yahya yang independen (22 Mei 2024), Chairal Tanjung (15 Oktober 2025), Sugito Anjasmoro (13 Mei 2026), Jaan Albrecht yang independen (8 Oktober 2026), dan Antonio Jose Vasconselos Franco Gomes de Menezes yang independen (6 November 2026).",
+   "Persetujuan penambahan modal ini merupakan kelanjutan dari Rancangan Restrukturisasi dalam rangka Penyehatan Perseroan yang disetujui RUPSLB 30 Juni 2025. Lewat skema hak memesan efek terlebih dahulu (PMHMETD) ketiga, modal baru masuk dalam bentuk aset, yaitu saham GMF AeroAsia, bukan uang tunai dari investor publik, sehingga pemegang saham lama tetap mendapat kesempatan membeli porsi saham baru lebih dulu. Perubahan pengurus pada agenda ketiga diajukan menyusul surat Kepala Badan Pengaturan Badan Usaha Milik Negara Nomor SR-513/BP/09/2026 tanggal 24 September 2026. Dalam RUPSLB yang sama, perseroan juga mengubah Pasal 3 Anggaran Dasar untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
+   "Garuda menyampaikan laporan ini sebagai pengiriman ulang dari laporan serupa yang sebelumnya disampaikan 9 November 2026 lewat sistem lama, setelah Bursa Efek Indonesia mereset alur pelaporan RUPS akibat migrasi sistem SPE IDXnet."
   ],
   "fotoAdegan": "Technicians inspecting a wide-body aircraft engine inside a large maintenance hangar, bright overhead lights",
-  "takeaway": "Laporan ini relatif netral untuk saat ini, karena RUPSLB baru mengagendakan rencana penambahan modal lewat suntikan saham GMF AeroAsia oleh Danantara, belum keputusan final yang menyebut jumlah saham baru atau nilai transaksinya. Yang tersentuh adalah ekuitas dan jumlah saham beredar, sebab modal baru ini masuk dalam bentuk aset, bukan uang tunai dari investor publik, lewat skema hak memesan efek terlebih dahulu yang memberi pemegang saham lama kesempatan membeli saham baru lebih dulu; kalau pemegang saham publik tidak ikut mengambil porsi barunya, jumlah saham beredar bertambah dan laba per saham berpotensi terdilusi karena dibagi ke lebih banyak lembar saham. Perseroan juga akan mengubah seluruh saham Seri D yang belum diterbitkan, bernilai nominal Rp75 per saham, menjadi Seri E bernilai nominal Rp25 per saham, sebagai penyesuaian struktur modal untuk menampung penerbitan baru itu. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 6 November 2026, termasuk rincian jumlah dan harga saham baru yang biasanya baru diumumkan setelah rapat menyetujui rencana ini, serta batas akhir pemegang saham menyampaikan kehadiran atau kuasa elektronik pada 5 November 2026 pukul 12.00 WIB.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini condong netral bagi Garuda, karena pemegang saham hanya menyetujui rencana yang sudah diumumkan sejak panggilan rapat Oktober lalu, tanpa rincian baru soal jumlah dan harga saham yang bisa mengubah hitungan dilusi bagi investor publik. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar, karena penerbitan saham Seri E menambah lembar saham baru untuk menampung modal dari GMF AeroAsia; begitu saham baru ini resmi diterbitkan, laba per saham, yaitu keuntungan perusahaan dibagi jumlah lembar saham yang beredar, berpotensi mengecil kalau pemegang saham publik tidak ikut mengambil porsi barunya. Pergantian direksi dan komisaris, termasuk pemberhentian Direktur Keuangan Balagopal Kunduvara dan masuknya sejumlah direktur serta komisaris baru, juga patut dicermati karena menyangkut siapa yang mengendalikan kebijakan keuangan perseroan ke depan. Yang perlu dipantau berikutnya adalah pengumuman rinci pelaksanaan PMHMETD III, yakni berapa lembar saham Seri E yang akhirnya diterbitkan dan berapa harganya, karena dokumen ini baru memuat persetujuan prinsip, belum angka pastinya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-01T11:18:27",
+    "ringkas": "RUPSLB GIAA 6 November menyetujui penambahan modal lewat saham GMF AeroAsia dan Seri E, serta memberhentikan Direktur Keuangan Balagopal Kunduvara.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_GIAA_E013_1aa2fc11-f029-4fae-8b83-874594da0e9d-20261201111830.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-01T11:18:27",
+  "peristiwa": "rups"
  },
  {
   "slug": "unsp-pastikan-karhutla-tak-ganggu-produksi-dan-pendapatan-2026",

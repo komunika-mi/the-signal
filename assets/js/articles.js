@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",
+  "category": "Teknologi",
+  "title": "KEK Singhasari Gandeng Kampus India [Latih] Insinyur AI",
+  "deck": "KEK Singhasari dan IIM Bangalore India menjalin kerja sama melatih insinyur AI, menyusul target ARM mencetak 15.000 insinyur semikonduktor dalam tiga tahun.",
+  "image": "assets/img/server-data.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-01T19:08:58.890Z",
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7269/kolaborasi-dengan-iim-bangalore-indonesia-perkuat-kapasitas-sdm-dan-ekosistem-ai",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian",
+  "tags": [
+   "AI",
+   "IIM Bangalore",
+   "KEK Singhasari",
+   "QRIS"
+  ],
+  "body": [
+   "Kawasan Ekonomi Khusus (KEK) Singhasari menjalin kerja sama dengan Indian Institute of Management (IIM) Bangalore untuk memperkuat kapasitas sumber daya manusia di bidang kecerdasan buatan atau AI. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyebut langkah ini sebagai lanjutan dari upaya membangun ekosistem semikonduktor dan AI nasional, yang dinilai pemerintah sebagai salah satu sumber pertumbuhan ekonomi baru menjelang target Indonesia Emas 2045.",
+   "Kerja sama ini berawal dari nota kesepahaman antara IIM Bangalore dan KEK Singhasari yang diteken Juli 2026, disaksikan Presiden Prabowo Subianto dan Perdana Menteri India Narendra Modi. Hanya lima bulan setelah penandatanganan, kelas pelatihan atau masterclass perdana sudah digelar. Airlangga membandingkannya dengan kerja sama sebelumnya bersama perusahaan ARM, yang menargetkan pencetakan 15.000 insinyur semikonduktor dalam tiga tahun.",
+   "Di luar isu AI, pemerintah juga mendorong perluasan sistem pembayaran digital QRIS yang kini digunakan sekitar 70 juta pengguna dan 40 juta pedagang atau merchant. QRIS sudah terhubung dengan sejumlah negara ASEAN, Korea Selatan, dan Jepang, dan pemerintah berharap kerja sama dengan India turut membuka konektivitas pembayaran lintas negara. Perluasan ini juga disebut selaras dengan kesepakatan ekonomi digital ASEAN atau ASEAN DEFA.",
+   "Airlangga juga menyinggung sejumlah agenda perdagangan internasional yang berjalan paralel, termasuk perjanjian kemitraan ekonomi komprehensif dengan Uni Eropa (IEU-CEPA), penyelesaian kesepakatan dagang resiprokal dengan Amerika Serikat, diterimanya proses aksesi Indonesia ke Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), serta proses aksesi ke OECD. Perundingan perjanjian dagang bebas antara Indonesia dan India disebut masih berjalan sebagai bagian dari penguatan hubungan dua negara."
+  ],
+  "fotoAdegan": "Young engineers examining circuit boards together in a modern electronics lab, bright overhead lighting, Indonesia",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Yang berubah di sini adalah kerja sama pendidikan teknologi, bukan aturan atau anggaran baru: KEK Singhasari resmi menggandeng kampus bisnis India IIM Bangalore untuk mencetak insinyur AI, menyusul kerja sama sebelumnya dengan perusahaan chip ARM yang menargetkan 15.000 insinyur semikonduktor dalam tiga tahun. Kelas pertamanya sudah digelar hanya lima bulan setelah nota kesepahaman diteken Juli 2026, jadi yang terdampak langsung adalah mahasiswa dan insinyur muda yang jadi sasaran pelatihan, serta pelaku UMKM yang disebut ikut diuntungkan lewat perluasan QRIS ke luar negeri. Pola yang terlihat adalah Indonesia menumpuk kerja sama teknologi dan dagang dengan banyak pihak sekaligus, dari ARM dan IIM Bangalore sampai QRIS lintas negara dan perjanjian dagang dengan Uni Eropa, Amerika Serikat, CPTPP, serta OECD, sehingga arahnya lebih mengarah ke penyebaran mitra ketimbang menggantungkan diri pada satu negara atau sektor. Yang akan menentukan apakah kerja sama dengan India ini berlanjut jadi sesuatu yang lebih mengikat adalah penyelesaian perjanjian dagang bebas RI-India yang disebut masih berjalan, karena rilis ini belum menyebut tenggat waktunya.",
+  "fotoGagal": 1
+ },
+ {
   "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
   "category": "Aksi Korporasi",
   "title": "DIGI Akui Salah Saji LK, [Koreksi] Wajib Rampung 5 Hari Bursa",
@@ -110,7 +138,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah bukan daya saing ekspor nonmigas, karena surplusnya justru naik dari US$5,67 miliar jadi US$5,81 miliar. Penyusutan surplus total dari US$3,36 miliar di September jadi US$1,65 miliar di Oktober didorong oleh defisit minyak dan gas yang melebar jadi US$4,15 miliar, akibat harga minyak dunia yang naik membuat tagihan impor migas membengkak. Artinya tekanan datang dari sisi energi, dan dampaknya akan paling terasa bagi importir bahan bakar serta anggaran subsidi energi, bukan bagi eksportir nonmigas yang kinerjanya masih kuat. Yang perlu dipantau adalah data neraca dagang November 2026, karena jika harga minyak dunia terus naik, surplus total bisa makin menyusut meski ekspor nonmigas tetap solid.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "inflasi-tahunan-november-melandai-ke-3-01-persen",
@@ -138,7 +166,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah arah inflasi sudah dua bulan berturut-turut melandai, dari 3,23 persen jadi 3,01 persen, dan ini terjadi karena harga pangan seperti ayam, telur, dan cabai rawit turun berkat pasokan yang lebih banyak dari daerah penghasil. Yang terdampak langsung adalah konsumen rumah tangga yang membeli bahan pangan sehari-hari, serta peternak dan petani di sentra produksi yang kini menghadapi harga jual lebih rendah. Tapi ada sinyal berlawanan dari tarif angkutan udara yang justru naik karena biaya tambahan bahan bakar dan permintaan tiket yang meningkat, sehingga penumpang pesawat kemungkinan merasakan harga tiket lebih mahal menjelang libur akhir tahun. Arahnya masih condong ke pelandaian inflasi secara keseluruhan, tapi kenaikan tarif transportasi ini bisa membesar kalau musim libur Natal dan Tahun Baru mendorong permintaan tiket lebih tinggi lagi. Yang akan memastikan arah ini adalah data inflasi Desember 2026, yang biasanya dirilis awal Januari dan akan menunjukkan apakah efek musim liburan menambah tekanan harga transportasi atau justru mereda.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
@@ -644,7 +672,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah adalah mulai berlakunya perjanjian dagang dengan Kanada per 1 Desember 2026, dan rencana perjanjian serupa dengan Uni Eropa pada awal 2027, yang intinya memberi keringanan tarif dan kemudahan arus barang serta investasi antarnegara. Yang kena dampak langsung adalah pelaku usaha ekspor dan investor yang mengincar pasar di luar Jawa, karena pemerintah menyebut lebih dari separuh investasi triwulan ketiga 2026 justru mengalir ke kawasan ekonomi khusus di luar Jawa. Pola yang terlihat adalah pemerintah mengandalkan beberapa perjanjian dagang sekaligus, bukan satu kebijakan besar, untuk menutup celah antara pertumbuhan saat ini di 5,47 persen dengan target 6 persen tahun depan. Yang akan menentukan apakah strategi ini berjalan sesuai rencana adalah angka pertumbuhan ekonomi triwulan IV dan data pertumbuhan penuh tahun 2026 yang baru rilis awal 2027, serta apakah perjanjian dengan Uni Eropa benar berlaku tepat 1 Januari 2027 seperti ditargetkan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "pemerintah-dan-bi-siapkan-lima-jurus-perkuat-industri-padat-karya",
@@ -672,7 +700,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari rakor ini bukan aturan yang langsung berlaku, melainkan daftar target dan jadwal. Insentif pajak untuk tekstil dan alas kaki masih dalam tahap dipercepat penerbitannya, kredit padat karya senilai Rp600 miliar baru ditargetkan tersalur pada 2027, dan pelatihan vokasi serta perluasan QRIS baru akan mulai diuji coba Desember 2026 sampai kuartal pertama 2027. Pihak yang kena dampak langsung adalah pelaku usaha tekstil dan alas kaki di Jawa Barat, Jawa Tengah, Banten, dan Jawa Timur, pekerja di sentra elektronik Kepulauan Riau, sektor perikanan dan rumput laut di Sulawesi Selatan, Kalimantan Utara, dan NTT, serta pedagang kecil di Sidoarjo, Jakarta Utara, dan Medan yang jadi target QRIS. Arahnya menunjukkan pemerintah dan Bank Indonesia mulai menyasar kebijakan per sektor dan per daerah secara spesifik, bukan stimulus ekonomi yang berlaku umum untuk semua industri. Yang akan menentukan apakah pendekatan ini benar berjalan atau sekadar rencana di atas kertas adalah apakah aturan pajak untuk tekstil itu benar terbit sesuai target, dan apakah pilot vokasi serta penyaluran kredit padat karya benar dimulai sesuai jadwal Desember 2026.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "adhi-hadapi-pkpu-baru-dari-cv-cahaya-sampurna-di-pn-surabaya",
@@ -30019,7 +30047,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Pemerintah Tetapkan Empat Agenda [Digitalisasi] Ekonomi dan Keuangan",
   "deck": "Pemerintah menetapkan empat agenda digitalisasi ekonomi, dari efisiensi belanja negara lewat e-katalog hingga adopsi AI di sektor keuangan, saat ekonomi digital mendekati US$100 miliar.",
-  "image": "assets/img/server-data.jpg",
+  "image": "assets/img/kantor-startup.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T06:09:56.040Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7210/wamenko-dradjad-transformasi-digital-harus-lebih-tepat-sasaran-efisien-dan-memiliki-akses-luas",
@@ -62713,7 +62741,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Ekonomi Digital RI Tembus [US$100] Miliar, Terbesar di Asia Tenggara",
   "deck": "Ekonomi digital Indonesia disebut mendekati US$100 miliar dan tumbuh 14 persen, seiring pemerintah menyiapkan infrastruktur pusat data dan energi hingga 2030.",
-  "image": "assets/img/kantor-startup.jpg",
+  "image": "assets/img/menara-bts.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T11:09:03.868Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7180/perkuat-pertumbuhan-ekonomi-digital-pemerintah-dorong-media-lokal-jadi-penggerak-ekonomi-daerah",
@@ -66700,7 +66728,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Pemerintah Patok Target [AI] lewat Listrik dan SDM Digital",
   "deck": "Pemerintah merinci empat prioritas kedaulatan AI, dari penambahan listrik 70 gigawatt hingga target 9 juta talenta digital pada 2030.",
-  "image": "assets/img/menara-bts.jpg",
+  "image": "assets/img/rapat-tim-teknologi.jpg",
   "date": "21 Oktober 2026",
   "isoDate": "2026-10-21T11:36:55.162Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7169/tegaskan-empat-prioritas-strategis-pemerintah-bersiap-wujudkan-kedaulatan-ai-dan-transformasi-digital",
@@ -74621,7 +74649,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "RI Bahas Ancaman Komputasi [Kuantum] ke Keamanan Data Digital",
   "deck": "Pemerintah dan BSSN membahas kesiapan Indonesia menghadapi risiko komputasi kuantum terhadap keamanan data digital, di tengah pertumbuhan ekonomi digital yang pesat.",
-  "image": "assets/img/rapat-tim-teknologi.jpg",
+  "image": "assets/img/kabel-jaringan.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T15:09:16.694Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7160/perkuat-keamanan-ekonomi-digital-pemerintah-dorong-kesiapan-indonesia-hadapi-era-komputasi-kuantum",
@@ -106519,7 +106547,7 @@ var ARTICLES = [
   "category": "Teknologi",
   "title": "Transaksi Nontunai Pemda Rp165 Triliun, KKI Meluas ke [E-Katalog]",
   "deck": "Kartu Kredit Indonesia bisa dipakai di e-katalog nasional mulai Oktober 2026, seiring transaksi nontunai pemerintah daerah tembus Rp165 triliun pada semester I 2026.",
-  "image": "assets/img/kabel-jaringan.jpg",
+  "image": "assets/img/lorong-server.jpg",
   "date": "24 September 2026",
   "isoDate": "2026-09-24T13:37:49.764Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7113/perkuat-sinergi-dan-inovasi-pemerintah-dorong-akselerasi-ekonomi-keuangan-digital-untuk-dukung-pertumbuhan-ekonomi-nasional",

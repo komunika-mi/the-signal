@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",
+  "category": "Teknologi",
+  "title": "KEK Singhasari Gandeng Kampus India [Latih] Insinyur AI",
+  "deck": "KEK Singhasari dan IIM Bangalore India menjalin kerja sama melatih insinyur AI, menyusul target ARM mencetak 15.000 insinyur semikonduktor dalam tiga tahun.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/server-data.jpg",
+  "tags": [
+   "AI",
+   "IIM Bangalore",
+   "KEK Singhasari",
+   "QRIS"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7269/kolaborasi-dengan-iim-bangalore-indonesia-perkuat-kapasitas-sdm-dan-ekosistem-ai",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
   "category": "Aksi Korporasi",
   "title": "DIGI Akui Salah Saji LK, [Koreksi] Wajib Rampung 5 Hari Bursa",
@@ -6473,22 +6489,6 @@ var ARTICLES = [
    "CAR"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-8cf3dc75-a89b-4d4f-9549-4284c3f65c40-1/FinancialStatement-2026-III-BRIS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-vici-rp7-7-per-saham-cair-16-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim VICI Rp7,7 per Saham, [Cair] 16 Desember 2026",
-  "deck": "VICI membagikan dividen interim Rp51,65 miliar atau Rp7,7 per saham, dibayar 16 Desember 2026, dengan batas pencatatan pemegang saham 3 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VICI",
-   "dividen interim",
-   "aksi korporasi",
-   "Victoria Care Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_VICI_E007_67390ca1-e9fd-409b-96f2-ebce5948036f-20261123165103.pdf",
   "sourceLabel": "IDX"
  }
 ];

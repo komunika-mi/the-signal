@@ -7,6 +7,14 @@
   <language>id-ID</language>
   <atom:link href="https://the-signal.id/berita-feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>BPS Catat Deflasi -0,04% di November 2026</title>
+    <link>https://the-signal.id/berita/bps-catat-deflasi-0-04-di-november-2026.html</link>
+    <guid isPermaLink="true">https://the-signal.id/berita/bps-catat-deflasi-0-04-di-november-2026.html</guid>
+    <pubDate>Tue, 01 Dec 2026 06:01:46 GMT</pubDate>
+    <category>Makroekonomi</category>
+    <description><![CDATA[Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.]]></description>
+  </item>
+  <item>
     <title>Penumpang Kereta Api Oktober Naik Jadi 51,24 Juta</title>
     <link>https://the-signal.id/berita/penumpang-kereta-api-oktober-naik-jadi-51-24-juta.html</link>
     <guid isPermaLink="true">https://the-signal.id/berita/penumpang-kereta-api-oktober-naik-jadi-51-24-juta.html</guid>
@@ -397,14 +405,6 @@
     <pubDate>Mon, 30 Nov 2026 10:00:07 GMT</pubDate>
     <category>Aksi Korporasi</category>
     <description><![CDATA[TRUE mengoreksi laporan realisasi penggunaan dana IPO untuk periode Juni dan Desember 2022, mengganti laporan yang sebelumnya disampaikan ke OJK.]]></description>
-  </item>
-  <item>
-    <title>TRUE Revisi Laporan Dana IPO: Koreksi Periode Juni-Des 2023</title>
-    <link>https://the-signal.id/berita/true-revisi-laporan-dana-ipo-koreksi-periode-juni-des-2023.html</link>
-    <guid isPermaLink="true">https://the-signal.id/berita/true-revisi-laporan-dana-ipo-koreksi-periode-juni-des-2023.html</guid>
-    <pubDate>Mon, 30 Nov 2026 09:59:50 GMT</pubDate>
-    <category>Aksi Korporasi</category>
-    <description><![CDATA[Triniti Dinamik mengoreksi laporan realisasi dana IPO periode 30 Juni dan 31 Desember 2023, dengan sisa dana tak terpakai hanya Rp43,09 juta.]]></description>
   </item>
 </channel>
 </rss>

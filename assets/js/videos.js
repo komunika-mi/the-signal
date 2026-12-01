@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "IZrkgQxZy_g",
+  "title": "Kemandirian Alat Kesehatan Nasional Lewat Kolaborasi Strategis",
+  "category": "Industri",
+  "program": "Inspirasi Sehat",
+  "summary": "PT Endo Medical menjalin kolaborasi strategis untuk mendorong kemandirian industri alat kesehatan nasional, demi mendukung peningkatan kualitas layanan kesehatan di Indonesia.",
+  "takeaway": "Topik ini relevan bagi pembaca ekonomi karena menyangkut penguatan industri alat kesehatan dalam negeri dan upaya mengurangi ketergantungan pada produk impor.",
+  "terbit": "2026-12-01T04:33:17+00:00"
+ },
+ {
   "id": "HCBbrLGhV8s",
   "title": "Pemprov Jakarta Dorong Sinergi Perusahaan dan RS Tekan Kecelakaan Kerja",
   "category": "Ketenagakerjaan",

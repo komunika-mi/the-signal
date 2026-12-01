@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IZrkgQxZy_g",
+  "title": "Kemandirian Alat Kesehatan Nasional Lewat Kolaborasi Strategis",
+  "category": "Industri",
+  "program": "Inspirasi Sehat",
+  "summary": "PT Endo Medical menjalin kolaborasi strategis untuk mendorong kemandirian industri alat kesehatan nasional, demi mendukung peningkatan kualitas layanan kesehatan di Indonesia.",
+  "takeaway": "Topik ini relevan bagi pembaca ekonomi karena menyangkut penguatan industri alat kesehatan dalam negeri dan upaya mengurangi ketergantungan pada produk impor."
+ },
+ {
   "id": "HCBbrLGhV8s",
   "title": "Pemprov Jakarta Dorong Sinergi Perusahaan dan RS Tekan Kecelakaan Kerja",
   "category": "Ketenagakerjaan",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Harga tepung terigu kemasan di Surabaya naik hampir 30 persen, memaksa perajin mie dan kulit pangsit menaikkan harga jual produk mereka.",
   "takeaway": "Lonjakan harga bahan baku ini menggambarkan tekanan biaya produksi yang dihadapi pelaku usaha kecil menengah."
- },
- {
-  "id": "6jeBFFvVeWk",
-  "title": "Cuan dari Budidaya Kelengkeng ala Petani di Klaten",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Budidaya kelengkeng di Klaten, Jawa Tengah, membuka peluang usaha baru lewat konsep wisata petik buah langsung dari pohonnya.",
-  "takeaway": "Kisah ini menunjukkan bagaimana diversifikasi usaha pertanian bisa menjadi sumber pendapatan tambahan bagi petani di desa."
  }
 ];

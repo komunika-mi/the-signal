@@ -5,6 +5,128 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo",
+  "category": "BUMN",
+  "title": "Pupuk Indonesia Buka [Demplot] Pertanian Modern di Kulon Progo",
+  "deck": "PT Pupuk Indonesia membangun lahan percontohan pertanian modern 5 hektare di Kulon Progo, sembari penyaluran pupuk bersubsidi di DIY mencapai 78 persen dari alokasi tahun ini.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo.jpg",
+  "imageV": "mx5z1moy",
+  "tags": [
+   "Pupuk Indonesia",
+   "Pupuk Bersubsidi",
+   "Yogyakarta",
+   "Pertanian Modern"
+  ],
+  "kreditFoto": "PT Pupuk Indonesia (Persero)",
+  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/925/pupuk-indonesia-dorong-modernisasi-pertanian-di-yogyakarta-melalui-demplot-pm-aas",
+  "sourceLabel": "PT Pupuk Indonesia (Persero)"
+ },
+ {
+  "slug": "pupuk-indonesia-garap-rencana-pabrik-amonia-us-500-juta-di-batam",
+  "category": "BUMN",
+  "title": "Pupuk Indonesia Garap Rencana Pabrik Amonia [US$500 Juta] di Batam",
+  "deck": "Pupuk Indonesia menjajaki pabrik amonia senilai US$500 juta di Batam untuk mengincar bisnis bahan bakar kapal berbasis amonia yang mulai digarap Singapura.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/pupuk-indonesia-garap-rencana-pabrik-amonia-us-500-juta-di-batam.jpg",
+  "imageV": "mx5z1npi",
+  "tags": [
+   "Pupuk Indonesia",
+   "Ammonia Hub",
+   "Batam",
+   "BP Batam"
+  ],
+  "kreditFoto": "PT Pupuk Indonesia (Persero)",
+  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/926/bermodal-us500-juta-pupuk-indonesia-incar-pasar-ammonia-bunkering-singapura",
+  "sourceLabel": "PT Pupuk Indonesia (Persero)"
+ },
+ {
+  "slug": "esdm-baru-0-4-persen-potensi-energi-bersih-ri-tergarap",
+  "category": "Energi",
+  "title": "ESDM: Baru [0,4 Persen] Potensi Energi Bersih RI Tergarap",
+  "deck": "Potensi energi baru terbarukan RI tercatat 3.687 gigawatt, tapi yang terbangun baru 0,4 persennya. RUPTL PLN 2025-2034 targetkan 76 persen tambahan listrik dari EBT.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/esdm-baru-0-4-persen-potensi-energi-bersih-ri-tergarap.jpg",
+  "imageV": "mx5z1p9e",
+  "tags": [
+   "Energi Terbarukan",
+   "ESDM",
+   "RUPTL",
+   "PLN"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/energi-jadi-benteng-pertahanan-negara-bahlil-dorong-optimalisasi-potensi-ebt-3687-gw",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "permendag-baru-wajibkan-keterbukaan-ai-dalam-e-commerce",
+  "category": "Teknologi",
+  "title": "Permendag Baru Wajibkan Keterbukaan [AI] dalam E-Commerce",
+  "deck": "Aturan baru Kemendag mewajibkan platform e-commerce mengungkap penggunaan AI dalam rekomendasi produk, dibahas RI di forum OECD Paris.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/permendag-baru-wajibkan-keterbukaan-ai-dalam-e-commerce.jpg",
+  "imageV": "mx5z1xak",
+  "tags": [
+   "AI",
+   "Kementerian Perdagangan",
+   "OECD",
+   "Perlindungan Konsumen"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-dorong-tata-kelola-ai-yang-berorientasi-perlindungan-konsumen",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kadi-selidiki-ulang-antidumping-serat-polyester-3-negara",
+  "category": "Industri",
+  "title": "KADI [Selidiki] Ulang Antidumping Serat Polyester 3 Negara",
+  "deck": "KADI memulai peninjauan ulang bea masuk antidumping serat polyester (PSF) dari India, Tiongkok, dan Taiwan yang berlaku sejak 2022, di tengah lonjakan impor dari ketiga negara itu.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "antidumping",
+   "polyester staple fiber",
+   "KADI",
+   "impor tekstil"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kadi-inisiasi-penyelidikan-sunset-review-antidumping-impor-polyester-staple-fiber-asal-india-tiongkok-dan-taiwan",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "jasa-marga-raih-6-penghargaan-inovasi-nasional",
+  "category": "BUMN",
+  "title": "Jasa Marga Raih 6 Penghargaan [Inovasi] Nasional",
+  "deck": "Jasa Marga mengantongi dua Diamond, satu Platinum, dan tiga Gold di ajang inovasi nasional TKMPN XXX 2026, lewat inovasi berbasis AI hingga pengolahan air hujan.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/jasa-marga-raih-6-penghargaan-inovasi-nasional.jpg",
+  "imageV": "mx5z1xqe",
+  "tags": [
+   "jasa marga",
+   "jalan tol",
+   "inovasi",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481541-jasa-marga-borong-6-penghargaan-lewat-inovasi-canggih-di-jalan-tol"
+ },
+ {
+  "slug": "pesta-nasabah-mekaar-catat-transaksi-ratusan-juta",
+  "category": "UMKM",
+  "title": "Pesta Nasabah Mekaar Catat Transaksi [Ratusan Juta]",
+  "deck": "Pesta Nasabah Mekaar 2026 di Yogyakarta membukukan transaksi ratusan juta rupiah dari puluhan usaha mikro binaan PNM, menandai perluasan program dari sekadar pembiayaan ke pendampingan pasar.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/pesta-nasabah-mekaar-catat-transaksi-ratusan-juta.jpg",
+  "imageV": "mx5z1y62",
+  "tags": [
+   "PNM Mekaar",
+   "UMKM",
+   "pemberdayaan perempuan",
+   "Yogyakarta"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481539-usaha-perempuan-mekaar-catat-transaksi-ratusan-juta-begini-strategi-pnm"
+ },
+ {
   "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
   "category": "Aksi Korporasi",
   "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
@@ -814,7 +936,7 @@ var ARTICLES = [
   "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
   "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/mesin-tekstil.jpg",
   "tags": [
    "padat karya",
    "Bank Indonesia",
@@ -6384,119 +6506,6 @@ var ARTICLES = [
    "TBS Energi Utama"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E019_22868d16-744c-4c91-94ac-91d65f07c03b-20261123191506.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-toba-19-november-perubahan-penggunaan-dana-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPO TOBA 19 November: [Perubahan] Penggunaan Dana Disetujui",
-  "deck": "RUPO TOBA menyetujui perubahan penggunaan dana obligasi Rp125 miliar: Rp89 miliar untuk modal kerja dan Rp24,07 miliar untuk pelunasan sebagian obligasi 2023 Seri A yang jatuh tempo 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "obligasi",
-   "RUPO",
-   "TBS Energi Utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E019_b71eeae2-ced5-43fa-ac50-b571c46ada80-20261123191233.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-toba-27-november-ebitda-naik-39-rugi-menyusut",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose TOBA 27 November: [Arus Kas] Operasi Kembali Positif",
-  "deck": "Laporan hasil Public Expose TOBA: arus kas operasi kembali positif US$20,3 juta, rasio utang terhadap EBITDA turun ke 5,0 kali, dan pemegang obligasi setujui covenant baru.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "Public Expose",
-   "Arus Kas",
-   "Obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E003_2c2eb5de-4220-4e3b-a7aa-386358f8513f-20261123191124.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tbig-akuisisi-edotco-indonesia-pjb-100-saham-diteken",
-  "category": "Aksi Korporasi",
-  "title": "TBIG Akuisisi EDOTCO Indonesia: [PJB] 100% Saham Diteken",
-  "deck": "TBIG menandatangani Perjanjian Jual Beli dengan Axiata Group Berhad dan EDOTCO Group untuk mengambil alih 100% saham PT EDOTCO Infrastruktur Indonesia, 23 November 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TBIG",
-   "akuisisi",
-   "EDOTCO",
-   "menara telekomunikasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TBIG_E019_5e608351-6ef0-4339-89e6-67e220382136-20261123190524.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-toba-tahap-iii-19-nov-kovenan-rasio-keuangan-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPO TOBA Tahap III 19 Nov: [Kovenan Rasio Keuangan] Disetujui",
-  "deck": "Pemegang obligasi TOBA Tahap III senilai Rp175 miliar menyetujui 100 persen perubahan syarat rasio keuangan dalam RUPO 19 November 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "obligasi",
-   "RUPO",
-   "kovenan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E019_ee4e0034-371b-485b-8f5b-9269efd9a0c5-20261123190325.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-i-toba-19-nov-kovenan-rasio-keuangan-disetujui-100",
-  "category": "Aksi Korporasi",
-  "title": "RUPO I TOBA 19 Nov: [Kovenan Rasio Keuangan] Disetujui 100%",
-  "deck": "Pemegang Obligasi I TBS Energi Utama Tahun 2023 menyetujui bulat perubahan syarat rasio keuangan dalam RUPO 19 November, tanpa satu pun suara menolak.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "RUPO",
-   "obligasi",
-   "kovenan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E019_438fc7a4-e1e0-49d6-a497-4fb461814d9d-20261123185944.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-sudah-salurkan-843-ambulans-sejak-2022",
-  "category": "BUMN",
-  "title": "BRI Sudah Salurkan [843] Ambulans Sejak 2022",
-  "deck": "BRI Peduli menyalurkan 843 ambulans ke berbagai daerah sejak 2022 dan menggelar cek kesehatan gratis untuk lebih dari 20 ribu orang, bertepatan dengan Hari Kesehatan Nasional ke-62.",
-  "date": "23 November 2026",
-  "image": "assets/img/bri-sudah-salurkan-843-ambulans-sejak-2022.jpg",
-  "imageV": "mwt998y0",
-  "tags": [
-   "BRI",
-   "TJSL",
-   "ambulans",
-   "kesehatan masyarakat"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479919-bri-peduli-salurkan-843-ambulans-dan-hadirkan-pemeriksaan-kesehatan-gratis"
- },
- {
-  "slug": "netv-direktur-utama-surya-hadiwinata-mundur-rups-dalam-90-hari",
-  "category": "Aksi Korporasi",
-  "title": "NETV: Direktur Utama Surya Hadiwinata [Mundur], RUPS dalam 90 Hari",
-  "deck": "Direktur Utama NETV Surya Hadiwinata mengundurkan diri sejak 19 November 2026; RUPS penentu pengganti digelar paling lambat 90 hari sesuai POJK 33/2014.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NETV",
-   "pengunduran diri direksi",
-   "direktur utama",
-   "tata kelola perusahaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_NETV_E019_d5cd3c8c-0bdb-46fe-8d95-ca7793ffd95d-20261123185912.pdf",
   "sourceLabel": "IDX"
  }
 ];

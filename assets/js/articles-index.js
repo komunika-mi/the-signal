@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
+  "category": "Aksi Korporasi",
+  "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
+  "deck": "TRUK menjelaskan ke BEI bahwa kendali akan beralih ke PT Pukul Rata Kanan dengan 30% saham jika tender offer sukarela tuntas, serta merinci biaya sengketa akses jalan di Balaraja.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRUK",
+   "tender offer",
+   "perubahan pengendali",
+   "Guna Timur Raya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TRUK_E023A_01d4d27a-5aca-4d84-a3d9-89aaaf40ebb0-20261202152539.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-part-pemegang-saham-utama-tak-berencana-lepas-saham",
+  "category": "Aksi Korporasi",
+  "title": "UMA PART: [Pemegang Saham Utama] Tak Berencana Lepas Saham",
+  "deck": "Menjawab permintaan Bursa soal volatilitas saham PART 19-27 November 2026, manajemen sebut tak ada info material baru dan pemegang saham utama belum berencana ubah kepemilikan saham.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PART",
+   "volatilitas saham",
+   "rights issue",
+   "pemegang saham utama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PART_E023A_29464a99-60f9-4139-a137-6f1bdd9d9016-20261202150242.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-pnse-manajemen-tak-tahu-pemicu-saham-ambrol-24-6-ke-rp282",
+  "category": "Aksi Korporasi",
+  "title": "UMA PNSE: Manajemen [Tak Tahu] Pemicu Saham Ambrol 24,6% ke Rp282",
+  "deck": "PNSE menyatakan tidak ada informasi material atau rencana aksi korporasi di balik anjloknya saham 24,6% ke Rp282 pada 19-24 November 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNSE",
+   "UMA",
+   "volatilitas saham",
+   "Pudjiadi & Sons"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PNSE_E023A_c505a816-9b28-46a9-8743-8b38e4314663-20261202145353.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "netv-jawab-permintaan-bursa-rups-digelar-usai-dirut-mundur",
+  "category": "Aksi Korporasi",
+  "title": "NETV Jawab Permintaan Bursa: [RUPS] Digelar Usai Dirut Mundur",
+  "deck": "Bursa meminta penjelasan atas volatilitas transaksi saham NETV; perseroan menyatakan tak ada informasi material dan akan menggelar RUPS menyusul mundurnya Direktur Utama.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NETV",
+   "RUPS",
+   "volatilitas saham",
+   "pergantian direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NETV_E023A_2c5fed1d-7f7c-4784-8ef4-9e3bc0ac7044-20261202145016.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pico-umumkan-dematerialisasi-saham-warkat-sesuai-pojk-9-2025",
+  "category": "Aksi Korporasi",
+  "title": "PICO Umumkan [Dematerialisasi] Saham Warkat Sesuai POJK 9/2025",
+  "deck": "Pemegang saham PICO yang masih memegang saham fisik (warkat) diminta menyerahkan Surat Kolektif Saham ke BAE untuk dikonversi ke bentuk elektronik.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PICO",
+   "Dematerialisasi Saham",
+   "POJK 9/2025",
+   "Pelangi Indah Canindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PICO_E019_5355ba70-a7dd-4057-bb2c-f854aaa6142d-20261202143943.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-adrohdch7a-hd-disesuaikan-efektif-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Waran ADROHDCH7A HD [Disesuaikan]: Efektif 9 Desember",
+  "deck": "Harga dan rasio pelaksanaan waran ADROHDCH7A disesuaikan karena ADRO bagi dividen, angka final diumumkan usai cum date 8 Desember, efektif 9 Desember.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HD",
+   "ADRO",
+   "waran terstruktur",
+   "ADROHDCH7A"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_HD_E019_392b269c-6084-485c-ba52-e397c6457524-20261202143930.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
   "category": "Energi",
   "title": "Harga Batu Bara Acuan [Naik] ke US$136 per Ton Desember",
@@ -39,6 +135,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ica-cepa-berlaku-pintu-ekspor-indonesia-ke-kanada-terbuka-lebar",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "idx-minta-inov-koreksi-lk-q3-piutang-dan-aset-rp83-37-m-keliru",
+  "category": "Aksi Korporasi",
+  "title": "IDX Minta INOV Koreksi LK Q3: [Piutang] dan Aset Rp83,37 M Keliru",
+  "deck": "INOV akui kesalahan rumus Excel bikin piutang keliru tercatat dan reklasifikasi aset sewa Rp83,37 miliar salah dicatat. Bursa minta koreksi laporan keuangan dalam lima hari bursa.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INOV",
+   "laporan keuangan",
+   "Bursa Efek Indonesia",
+   "restatement"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_23d4da0c-88b2-45f8-8c1a-ee918c633b1e-20261202141110.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
@@ -4592,15 +4704,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-agrs-30-november-laba-bersih-naik-21-25",
   "category": "Aksi Korporasi",
-  "title": "Public Expose AGRS 30 November: [Laba Bersih] Naik 21,25%",
-  "deck": "Bank IBK Indonesia (AGRS) memaparkan laba bersih sembilan bulan 2026 naik 21,25 persen menjadi Rp194 miliar dalam materi Public Expose 30 November 2026.",
+  "title": "Public Expose AGRS 30 November: Free Float Masih 7,5%, Tenggat 2029",
+  "deck": "Laporan hasil Public Expose AGRS 30 November mengungkap free float bank baru 7,5 persen, jauh dari syarat minimum 15 persen, dengan tenggat dimundurkan hingga 2029.",
   "date": "25 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "AGRS",
    "Public Expose",
-   "Bank IBK Indonesia",
-   "Laporan Keuangan Q3 2026"
+   "Free Float",
+   "Bank IBK Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_AGRS_E003_879ebfa0-7460-48e5-b983-e834ea575e50-20261125174516.pdf",
   "sourceLabel": "IDX"
@@ -6385,118 +6497,6 @@ var ARTICLES = [
    "tata kelola perusahaan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_NETV_E019_d5cd3c8c-0bdb-46fe-8d95-ca7793ffd95d-20261123185912.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-meta-26-november-kepemilikan-mptis-capai-97-14",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose META 26 November: [PTS Keempat] Dikaji MPTIS",
-  "deck": "Hasil Public Expose Tahunan META 26 November dihadiri 95 peserta; manajemen buka kemungkinan PTS keempat, sementara laba triwulan III 2026 masih banyak ditopang entitas asosiasi.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "META",
-   "Public Expose",
-   "Tender Sukarela",
-   "JORR Elevated"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_META_E003_280b1409-6732-412c-93bd-fc27372a95ff-20261123183019.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-cbdk-agustus-november-beli-36-3-juta-saham-lagi",
-  "category": "Aksi Korporasi",
-  "title": "Buyback CBDK Agustus-November: [Beli] 36,3 Juta Saham Lagi",
-  "deck": "Realisasi buyback CBDK periode 20 Agustus-19 November 2026 capai 36,3 juta saham senilai Rp117,03 miliar, naikkan capaian ke 53,48% dari rencana total.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBDK",
-   "buyback saham",
-   "PIK2",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_CBDK_E019_8669992b-d0ae-42fb-aad8-f3eba209a7c0-20261123182950.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akuisisi-atap-dbs-teken-ppjb-ambil-51-saham-dari-tp",
-  "category": "Aksi Korporasi",
-  "title": "Akuisisi ATAP: DBS Teken [PPJB] Ambil 51% Saham dari TP",
-  "deck": "DBS dan PT Trimitra Prawara menandatangani Perjanjian Pengikatan Jual Beli atas 637,5 juta saham ATAP, setara 51% modal disetor, pada 20 November 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATAP",
-   "akuisisi",
-   "Dana Berguna Sejahtera",
-   "Trimitra Prawara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ATAP_E019_14304a2f-a5a1-4d59-a2ab-c5f56ea1eea1-20261123180738.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-wows-2026-target-pendapatan-rp228-74-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose WOWS 26 November: [Laba Usaha Q3] Jadi Rugi Rp6,87 M",
-  "deck": "Hasil Public Expose WOWS 26 November 2026: laba usaha sembilan bulan 2026 berbalik rugi Rp6,87 miliar dari untung Rp4,72 miliar tahun sebelumnya, dipicu kewajiban pajak.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WOWS",
-   "Public Expose",
-   "Ginting Jaya Energi",
-   "Laba Usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WOWS_E003_21fe562a-500b-4f46-839d-9883ec11bff9-20261123175908.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "okas-soal-volatilitas-saham-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "OKAS Soal Volatilitas Saham: [Tak Ada] Informasi Material",
-  "deck": "Bursa Efek Indonesia meminta penjelasan OKAS soal volatilitas transaksi sahamnya. Perseroan menyatakan tidak mengetahui informasi material maupun rencana pemegang saham utama.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_OKAS_E023A_5e8e1c24-19c1-46d4-9b5b-8f31f0876ac4-20261123175630.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "okas-9m26-laba-bersih-pulih-jadi-us-2-5-juta-ebitda-20",
-  "category": "Aksi Korporasi",
-  "title": "OKAS 9M26: Laba Bersih [Pulih] jadi US$2,5 Juta, EBITDA -20%",
-  "deck": "OKAS catat laba bersih US$2,5 juta pada 9M26, berbalik dari rugi, meski EBITDA turun 20 persen akibat margin tergerus.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "kinerja keuangan",
-   "blasting services"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_OKAS_E019_12d67962-5647-4598-bc66-72e3c535d4d2-20261123175520.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xmgb-unit-penyertaan-berkurang-5-juta-jadi-49-juta",
-  "category": "Aksi Korporasi",
-  "title": "XMGB: Unit Penyertaan [Berkurang] 5 Juta Jadi 49 Juta",
-  "deck": "Unit penyertaan Reksa Dana Majoris Government Bonds ETF Indonesia (XMGB) turun dari 54 juta menjadi 49 juta unit pada 23 November 2026 setelah penarikan 5 juta unit.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMGB",
-   "ETF",
-   "reksa dana",
-   "obligasi pemerintah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XMGB_E019_e2cd0d89-ada6-42e8-8181-9e1b493a4e6d-20261123174758.pdf",
   "sourceLabel": "IDX"
  }
 ];

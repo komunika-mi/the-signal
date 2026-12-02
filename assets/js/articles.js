@@ -3,6 +3,206 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
+  "category": "Aksi Korporasi",
+  "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
+  "deck": "TRUK menjelaskan ke BEI bahwa kendali akan beralih ke PT Pukul Rata Kanan dengan 30% saham jika tender offer sukarela tuntas, serta merinci biaya sengketa akses jalan di Balaraja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T15:25:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TRUK_E023A_01d4d27a-5aca-4d84-a3d9-89aaaf40ebb0-20261202152539.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRUK",
+  "tags": [
+   "TRUK",
+   "tender offer",
+   "perubahan pengendali",
+   "Guna Timur Raya"
+  ],
+  "body": [
+   "PT Guna Timur Raya Tbk (TRUK) menyampaikan jawaban resmi atas permintaan penjelasan Bursa Efek Indonesia melalui surat No. S-14835/BEI.PP1/11-2026 tanggal 30 November 2026. Salah satu poin utama jawaban itu adalah konfirmasi bahwa jika Penawaran Tender Sukarela yang sebelumnya diumumkan perseroan tuntas dilaksanakan, pengendalian TRUK akan beralih dari PT Guna Makmur Raya (GMR), Budi Gunawan, dan Carolina Kusuma kepada PT Pukul Rata Kanan (PRK). Setelah transaksi itu, PRK akan memegang langsung 130.500.000 saham atau 30 persen dari total saham beredar, menjadikannya pemegang saham tunggal terbesar dan pengendali baru perseroan. Sampai saat jawaban ini disampaikan, Budi Gunawan dan GMR belum punya rencana atau keputusan untuk melepas seluruh saham yang mereka pegang.",
+   "TRUK juga menjelaskan asal mula biaya konsultan hukum yang sebelumnya dipertanyakan bursa. Biaya itu berkaitan dengan sengketa akses jalan keluar masuk pool armada truk di Balaraja, bukan sengketa kepemilikan tanah. Pihak penggugat mengklaim jalur akses tersebut sebagai bagian dari tanahnya, sementara perseroan menilai jalur itu jalan umum sehingga menyewa konsultan hukum untuk mempertahankan hak akses. Perseroan menyebut biaya ini bersifat tidak berulang dan tidak berdampak pada operasional maupun kelangsungan usaha. Secara terpisah, perseroan merinci biaya listing, regulasi, dan OJK sebesar Rp198,85 juta, yang terdiri dari biaya pencatatan tahunan BEI Rp129,31 juta, pungutan tahunan OJK Rp11,25 juta, biaya kustodian dan administrasi efek KSEI serta Biro Administrasi Efek Rp52,8 juta, dan biaya penyelenggaraan RUPS serta publikasi keterbukaan informasi Rp5,49 juta.",
+   "Dari sisi operasional, perseroan menegaskan seluruh kontrak jasa angkutan dengan pelanggan utama yang disebutkan di laporan keuangannya, yaitu PT Trinseo Materials Indonesia, PT Standard Toyo Polymer, PT Asahimas Chemical, dan PT Petrokimia Gresik, masih berjalan dan telah diperpanjang. Kontrak dengan Trinseo berlaku hingga 1 Agustus 2027, dengan Standard Toyo Polymer hingga 31 Desember 2026, dua kontrak dengan Asahimas Chemical hingga 31 Januari 2027, dan dengan Petrokimia Gresik hingga 31 Juli 2028. Perseroan juga memastikan saldo uang muka dan biaya dibayar di muka di laporan keuangannya berasal dari aktivitas rutin, yakni pembayaran di muka untuk suku cadang armada seperti ban dan komponen mesin, uang muka perbaikan berat ke bengkel dan karoseri rekanan, serta premi asuransi armada yang diamortisasi selama 12 bulan."
+  ],
+  "fotoAdegan": "Rows of parked logistics trucks at a fleet yard, workers checking tires and engine parts in early morning light",
+  "takeaway": "Secara keseluruhan jawaban ini netral bagi fundamental TRUK, karena sebagian besar hanya mengonfirmasi bahwa biaya-biaya yang dipertanyakan bursa, baik soal sengketa akses jalan maupun biaya listing dan OJK, bersifat kecil dan tidak berulang sehingga tidak mengubah gambaran kinerja perseroan. Yang lebih relevan bagi pemegang saham adalah konfirmasi bahwa Penawaran Tender Sukarela, bila tuntas, akan mengganti pengendali TRUK dari keluarga Budi Gunawan ke PT Pukul Rata Kanan yang hanya akan menguasai 30 persen saham, bukan mayoritas, sehingga hak suara ke depan tetap terbagi di antara beberapa pemegang saham besar. Beban non-recurring dari sengketa akses jalan menyentuh pos biaya operasional periode ini, tapi perseroan menyebutnya tidak material terhadap laba maupun arus kas. Yang perlu dipantau selanjutnya adalah proses penyelesaian Penawaran Tender Sukarela itu sendiri, termasuk apakah GMR dan Budi Gunawan akhirnya melepas sebagian sahamnya, serta kontrak dengan Standard Toyo Polymer yang berakhir 31 Desember 2026 dan dua kontrak Asahimas Chemical yang berakhir 31 Januari 2027, karena keduanya menentukan kontinuitas pendapatan jasa angkutan TRUK ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Berakhirnya kontrak jasa angkutan dengan PT Standard Toyo Polymer"
+   },
+   {
+    "tanggal": "2027-01-31",
+    "acara": "Berakhirnya dua kontrak jasa angkutan dengan PT Asahimas Chemical"
+   },
+   {
+    "tanggal": "2027-08-01",
+    "acara": "Berakhirnya kontrak jasa angkutan dengan PT Trinseo Materials Indonesia"
+   },
+   {
+    "tanggal": "2028-07-31",
+    "acara": "Berakhirnya kontrak jasa angkutan dengan PT Petrokimia Gresik"
+   }
+  ]
+ },
+ {
+  "slug": "uma-part-pemegang-saham-utama-tak-berencana-lepas-saham",
+  "category": "Aksi Korporasi",
+  "title": "UMA PART: [Pemegang Saham Utama] Tak Berencana Lepas Saham",
+  "deck": "Menjawab permintaan Bursa soal volatilitas saham PART 19-27 November 2026, manajemen sebut tak ada info material baru dan pemegang saham utama belum berencana ubah kepemilikan saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T15:02:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PART_E023A_29464a99-60f9-4139-a137-6f1bdd9d9016-20261202150242.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PART",
+  "tags": [
+   "PART",
+   "volatilitas saham",
+   "rights issue",
+   "pemegang saham utama"
+  ],
+  "body": [
+   "PT Cipta Perdana Lancar Tbk (PART) menjawab surat Bursa Efek Indonesia yang menanyakan sebab volatilitas transaksi saham perseroan pada periode 19 sampai 27 November 2026. Dalam surat bernomor S-188/PART-DIR/12-2026 tertanggal 2 Desember 2026, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E, dan tidak ada kejadian penting lain yang bisa mempengaruhi harga saham atau kelangsungan usaha perseroan.",
+   "Soal kemungkinan ada pemegang saham tertentu yang sedang bergerak di balik layar, perseroan juga menyatakan tidak mengetahui aktivitas semacam itu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham. Yang disinggung sebagai rencana korporasi dalam waktu dekat adalah rencana penambahan modal dengan memberikan hak memesan efek terlebih dahulu (HMETD) kepada pemegang saham, yang keterbukaan informasinya sudah disampaikan perseroan pada 2 November 2026, sebelum periode volatilitas yang dipertanyakan Bursa.",
+   "Poin yang paling konkret dalam surat ini adalah konfirmasi soal pemegang saham utama. Corporate secretary PART mengaku sudah menghubungi langsung PT Cipta Investama Lancar, pemegang 52,48 persen saham perseroan, dan mendapat jawaban bahwa pemegang saham utama itu saat ini tidak memiliki rencana apa pun terkait kepemilikan sahamnya di PART. Surat ditandatangani oleh Tjoeng Rino Saputra atas nama manajemen PT Cipta Perdana Lancar Tbk."
+  ],
+  "fotoAdegan": "Traders in formal attire conferring quietly in small groups on a stock exchange trading floor, soft overhead light",
+  "takeaway": "Netral bagi fundamental PART, karena surat ini sekadar konfirmasi tidak ada kabar baru yang menjelaskan gejolak harga sahamnya, bukan aksi korporasi baru. Pos yang tersentuh adalah jumlah saham beredar dan hak suara, sebab perseroan sedang menyiapkan penambahan modal lewat HMETD, semacam jatah membeli saham baru yang ditawarkan ke pemegang saham lama, yang sudah diumumkan sejak awal November, sementara pemegang saham utama PT Cipta Investama Lancar yang menggenggam 52,48 persen saham memastikan tidak berencana menambah atau mengurangi porsinya. Pelaku pasar memperhatikan pos ini karena penerbitan saham baru lewat rights issue bisa menambah jumlah saham beredar dan mengecilkan laba per saham lama jika kenaikan laba perusahaan tidak mengimbanginya. Yang perlu dipantau selanjutnya adalah rincian dan jadwal pelaksanaan rights issue tersebut, sebab surat ini belum menyebutkan tanggal pasti kapan penambahan modal itu akan direalisasikan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "uma-pnse-manajemen-tak-tahu-pemicu-saham-ambrol-24-6-ke-rp282",
+  "category": "Aksi Korporasi",
+  "title": "UMA PNSE: Manajemen [Tak Tahu] Pemicu Saham Ambrol 24,6% ke Rp282",
+  "deck": "PNSE menyatakan tidak ada informasi material atau rencana aksi korporasi di balik anjloknya saham 24,6% ke Rp282 pada 19-24 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:53:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PNSE_E023A_c505a816-9b28-46a9-8743-8b38e4314663-20261202145353.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNSE",
+  "tags": [
+   "PNSE",
+   "UMA",
+   "volatilitas saham",
+   "Pudjiadi & Sons"
+  ],
+  "body": [
+   "PT Pudjiadi & Sons Tbk (PNSE) menyampaikan tanggapan resmi atas permintaan penjelasan Bursa Efek Indonesia terkait lonjakan volatilitas perdagangan sahamnya. Dalam surat bernomor 105/Corsec-PS/XI/2026 yang ditandatangani Corporate Secretary Dadang Suwarsa, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material apa pun, sebagaimana diatur dalam Peraturan OJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi, yang bisa menjelaskan pergerakan harga sahamnya.",
+   "Bursa mempertanyakan hal ini setelah harga saham PNSE anjlok Rp92 atau 24,60 persen secara kumulatif, dari Rp374 pada penutupan 18 November 2026 menjadi Rp282 pada 24 November 2026. Rata-rata volume perdagangan ikut melonjak menjadi 1.387.400 saham dengan frekuensi 623 kali transaksi per hari, jauh di atas rata-rata pada 18 November yang hanya 220.600 saham dengan frekuensi 232 kali.",
+   "Perseroan juga menjawab sejumlah pertanyaan spesifik dari bursa. Tidak ada rencana aksi korporasi dalam tiga bulan ke depan yang berdampak pada pencatatan sahamnya, dan perseroan tidak mengetahui aktivitas pemegang saham tertentu sebagaimana diatur dalam Peraturan OJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Poin yang mencolok, perseroan mengaku belum menerima informasi apa pun dari pemegang saham utamanya terkait rencana kepemilikan sahamnya sendiri. Perseroan menegaskan tidak ada fakta material lain yang belum diungkapkan ke publik selain yang sudah disampaikan lewat keterbukaan informasi tanggal 24 November 2026."
+  ],
+  "fotoAdegan": "Exterior facade of a mid-rise Jakarta hotel building along a busy street, palm trees, late afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental PNSE: tidak ada angka ekuitas, laba, atau arus kas yang berubah, dan perseroan hanya menegaskan secara resmi bahwa ia tidak tahu alasan sahamnya ambrol 24,6 persen dengan volume transaksi yang melonjak hampir enam kali lipat. Lonjakan harga dan volume tanpa kabar fundamental seperti inilah yang membuat bursa mengirim permintaan penjelasan atas apa yang disebut Unusual Market Activity, semacam alarm otomatis saat saham bergerak jauh di luar kebiasaan tanpa sebab yang jelas, entah karena spekulasi, aksi sekelompok investor, atau hal lain yang belum terungkap. Yang perlu dicermati adalah poin keenam di surat ini, PNSE mengaku belum tahu rencana pemegang saham utamanya sendiri terkait kepemilikan sahamnya, yang berarti masih ada celah informasi soal siapa sebenarnya yang menggerakkan transaksi saham ini. Karena dokumen ini tidak menyebut agenda RUPS, tenggat, atau aksi korporasi baru, pemantauan selanjutnya bertumpu pada apakah akan muncul laporan kepemilikan saham baru dari pemegang saham utama atau pihak terkait dalam waktu dekat.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "netv-jawab-permintaan-bursa-rups-digelar-usai-dirut-mundur",
+  "category": "Aksi Korporasi",
+  "title": "NETV Jawab Permintaan Bursa: [RUPS] Digelar Usai Dirut Mundur",
+  "deck": "Bursa meminta penjelasan atas volatilitas transaksi saham NETV; perseroan menyatakan tak ada informasi material dan akan menggelar RUPS menyusul mundurnya Direktur Utama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:50:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NETV_E023A_2c5fed1d-7f7c-4784-8ef4-9e3bc0ac7044-20261202145016.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NETV",
+  "tags": [
+   "NETV",
+   "RUPS",
+   "volatilitas saham",
+   "pergantian direksi"
+  ],
+  "body": [
+   "PT MDTV Media Technologies Tbk (NETV) menjawab surat Bursa Efek Indonesia Nomor S-14774/BEI.PP1/11-2026 tanggal 30 November 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Dalam surat balasan Nomor 069/MDTV-BEI/Srt.Klr/CORSEC/XII/26 tanggal 2 Desember 2026 yang ditandatangani Corporate Secretary Rachmat Nurhadi, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga saham atau keputusan investasi pemodal, baik menurut Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E tentang kewajiban penyampaian informasi.",
+   "Perseroan juga mengonfirmasi bahwa Direktur Utama NETV telah mengundurkan diri, sebagaimana sudah diumumkan melalui keterbukaan informasi di situs BEI pada 23 November 2026. Sebagai kelanjutannya, perseroan akan menyelenggarakan Rapat Umum Pemegang Saham (RUPS) sesuai aturan OJK, meski dokumen ini belum menyebut tanggal pastinya. Di luar proses tersebut, perseroan menegaskan belum memiliki rencana aksi korporasi definitif lain dalam tiga bulan mendatang yang berdampak pada pencatatan sahamnya di bursa.",
+   "Terkait permintaan Bursa agar Corporate Secretary mengonfirmasi rencana pemegang saham utama, perseroan menyampaikan bahwa setelah ditanyakan langsung, pemegang saham utama belum memiliki rencana apa pun terkait kepemilikan sahamnya di NETV. Perseroan juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan menurut Peraturan OJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham."
+  ],
+  "fotoAdegan": "Television camera operators adjusting equipment on a broadcast studio set under soft stage lighting, evening recording session",
+  "takeaway": "Jawaban ini condong netral bagi NETV, karena isinya memang format baku penolakan adanya informasi tersembunyi, bukan pengumuman aksi bisnis baru yang mengubah fundamental perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh langsung di sini, yang bergerak justru pos tata kelola, karena kursi Direktur Utama kosong sejak akhir November dan baru akan diisi lewat RUPS. Yang perlu dipantau pembaca adalah pengumuman resmi tanggal RUPS beserta agenda pemilihan Direktur Utama baru, sebab dokumen ini sendiri belum mencantumkan tanggal pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pico-umumkan-dematerialisasi-saham-warkat-sesuai-pojk-9-2025",
+  "category": "Aksi Korporasi",
+  "title": "PICO Umumkan [Dematerialisasi] Saham Warkat Sesuai POJK 9/2025",
+  "deck": "Pemegang saham PICO yang masih memegang saham fisik (warkat) diminta menyerahkan Surat Kolektif Saham ke BAE untuk dikonversi ke bentuk elektronik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:39:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PICO_E019_5355ba70-a7dd-4057-bb2c-f854aaa6142d-20261202143943.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PICO",
+  "tags": [
+   "PICO",
+   "Dematerialisasi Saham",
+   "POJK 9/2025",
+   "Pelangi Indah Canindo"
+  ],
+  "body": [
+   "Pelangi Indah Canindo Tbk (PICO) mengumumkan kepada pemegang sahamnya bahwa seluruh saham dalam bentuk warkat, yaitu Surat Kolektif Saham (SKS), wajib didematerialisasi mengacu pada Peraturan OJK Nomor 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal. Pemegang saham warkat diminta mengurus konversi ini lewat Biro Administrasi Efek (BAE) perseroan, yaitu PT Ficomindo Buana Registrar, di Gedung Wisma Bumiputera Lantai 6, Jalan Jenderal Sudirman Kavling 75, Kuningan, Jakarta Selatan, setiap hari kerja pukul 09.00 sampai 15.00 WIB.",
+   "Prosedurnya, pemegang saham menyerahkan SKS asli, salinan NPWP atas nama pemegang saham, alamat email dan nomor telepon yang bisa dihubungi, serta membayar biaya pelaksanaan dematerialisasi kepada BAE. Dalam dua hari kerja setelah dokumen lengkap diterima, BAE akan menerbitkan Single Investor Identification (SID) yang terdaftar di sistem KSEI, sekaligus keterangan keabsahan kepemilikan saham sesuai Daftar Pemegang Saham Perseroan, yang kemudian dicatat dalam rekening titipan. Saham itu baru bisa diperdagangkan di Bursa Efek Indonesia setelah dipindahkan ke rekening titipan kolektif KSEI melalui sistem C-BEST yang dibuka pemegang saham di perusahaan efek atau bank kustodian.",
+   "Perseroan menegaskan, saham warkat yang tidak melalui proses dematerialisasi akan tetap dikonversi menjadi saham tanpa warkat dan dimasukkan ke rekening titipan yang dikelola pihak yang ditunjuk OJK, dengan status sebagai aset tidak diklaim (unclaimed asset). Pemegang saham dengan status demikian hanya bisa mengajukan penarikan dari rekening titipan tersebut dalam jangka waktu 6 Mei 2035 sampai 6 Mei 2065, dengan menyerahkan SKS asli, salinan NPWP, mengisi formulir permohonan penarikan, dan membayar biaya validasi. PT Ficomindo Buana Registrar akan menyimpan dokumen terkait selama maksimal lima tahun setelah periode pelaksanaan dematerialisasi berakhir. Pengumuman ini diterbitkan di Jakarta pada 2 Desember 2026."
+  ],
+  "fotoAdegan": "Archive clerk sliding bound paper folders onto tall shelves in a narrow records room, warm afternoon light, folders shown from the side.",
+  "takeaway": "Laporan ini netral bagi fundamental PICO karena isinya kepatuhan terhadap aturan baru OJK, bukan aksi korporasi yang mengubah kinerja atau struktur modal perusahaan. Dematerialisasi hanya mengubah format pencatatan saham dari bentuk fisik (warkat) menjadi elektronik di KSEI, sehingga jumlah saham beredar dan laba per saham tidak berubah, meski pemegang saham warkat yang tidak segera mengurus konversi berisiko sahamnya tercatat sebagai aset tidak diklaim dan baru bisa ditarik lagi lewat jendela waktu puluhan tahun ke depan. Yang perlu dipantau berikutnya adalah apakah Perseroan nantinya mengumumkan tenggat konkret bagi pemegang saham warkat untuk menyerahkan SKS mereka, karena dokumen ini sendiri belum mencantumkan batas waktu itu selain jendela penarikan aset tidak diklaim yang baru dibuka pada 6 Mei 2035 sampai 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode penarikan saham tidak diklaim dari rekening titipan"
+   }
+  ]
+ },
+ {
+  "slug": "waran-adrohdch7a-hd-disesuaikan-efektif-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Waran ADROHDCH7A HD [Disesuaikan]: Efektif 9 Desember",
+  "deck": "Harga dan rasio pelaksanaan waran ADROHDCH7A disesuaikan karena ADRO bagi dividen, angka final diumumkan usai cum date 8 Desember, efektif 9 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:39:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_HD_E019_392b269c-6084-485c-ba52-e397c6457524-20261202143930.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HD",
+  "tags": [
+   "HD",
+   "ADRO",
+   "waran terstruktur",
+   "ADROHDCH7A"
+  ],
+  "body": [
+   "KGI Sekuritas Indonesia (HD), penerbit waran terstruktur ADROHDCH7A yang mengacu pada saham ADRO, mengumumkan bahwa harga pelaksanaan dan rasio pelaksanaan waran tersebut akan disesuaikan. Pemicunya adalah aksi korporasi ADRO berupa pembagian dividen tunai. Rumus penyesuaian sudah diumumkan pada 1 Desember 2026, tetapi angka hasil akhirnya baru akan diumumkan setelah penutupan pasar pada cum date 8 Desember 2026, dengan tanggal efektif penyesuaian pada 9 Desember 2026.",
+   "Sebelum disesuaikan, harga pelaksanaan ADROHDCH7A tercatat Rp2.851 dengan rasio pelaksanaan 10 Call Waran Terstruktur setara 1 saham ADRO. Artinya, pemegang 10 unit waran berhak menukarnya menjadi 1 saham ADRO dengan membayar Rp2.851 per saham. Harga dan rasio pelaksanaan yang baru belum bisa ditentukan sekarang karena keduanya baru dihitung dari harga penutupan saham ADRO pada cum date 8 Desember 2026, dimasukkan ke rumus penyesuaian yang sudah ditetapkan dalam term sheet waran tersebut.",
+   "Dokumen ini ditandatangani oleh Wahyu Budi Arianto atas nama KGI Sekuritas Indonesia dan dilampiri formula penyesuaian resmi untuk ADROHDCH7A."
+  ],
+  "fotoAdegan": "Analysts working at desks on a busy stock brokerage trading floor in Jakarta, distant screens blurred, soft office lighting",
+  "takeaway": "Laporan ini netral bagi KGI Sekuritas karena penyesuaian seperti ini bersifat mekanis dan wajib dilakukan setiap kali saham acuan sebuah waran terstruktur, dalam hal ini ADRO, membagikan dividen tunai, bukan keputusan bisnis KGI sendiri. Yang tersentuh bukan pos keuangan KGI seperti ekuitas atau arus kas, melainkan rasio dan harga pelaksanaan waran ADROHDCH7A, dua angka yang menentukan berapa saham ADRO bisa ditukar pemegang waran dan dengan harga berapa, sehingga nilai produk derivatif ini otomatis menyesuaikan begitu harga ADRO terkoreksi akibat dividen. Dokumen ini baru memuat angka lama, Rp2.851 untuk 10 waran menjadi 1 saham ADRO, sementara angka barunya baru dihitung dari harga penutupan ADRO pada cum date. Yang perlu dipantau adalah pengumuman hasil penyesuaian final setelah penutupan pasar pada 8 Desember 2026, dengan tanggal efektif berlaku 9 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Pengumuman rumus penyesuaian waran ADROHDCH7A"
+   },
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Cum date, hasil penyesuaian diumumkan usai penutupan pasar"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Tanggal efektif penyesuaian harga dan rasio pelaksanaan"
+   }
+  ]
+ },
+ {
   "slug": "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
   "category": "Energi",
   "title": "Harga Batu Bara Acuan [Naik] ke US$136 per Ton Desember",
@@ -57,6 +257,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah secara konkret adalah akses tarif: Kanada berkomitmen menghapus atau menurunkan bea masuk untuk 90,55 persen dari seluruh jenis barang yang mereka atur, sehingga produk seperti tekstil, alas kaki, dan elektronik dari Indonesia bisa masuk dengan harga lebih murah dibanding sebelumnya. Yang langsung terdampak adalah eksportir di sektor-sektor itu, ditambah penyedia jasa seperti konstruksi, pariwisata, dan tenaga profesional seperti perawat dan insinyur yang kini punya celah lebih luas ke pasar Kanada. Tapi data yang ada justru menunjukkan sinyal belum kuat, karena ekspor Indonesia ke Kanada sepanjang Januari-Oktober 2026 hanya naik 1,94 persen, jauh di bawah rata-rata pertumbuhan tahunan 11,17 persen pada periode 2021-2025. Karena itu dampak nyata perjanjian ini terhadap volume ekspor masih berupa harapan, bukan tren yang sudah terjadi, dan yang akan membuktikannya adalah data ekspor pada kuartal pertama 2027 setelah fasilitas tarif baru ini mulai dipakai pelaku usaha secara luas.",
   "imageV": "mx5tjzee"
+ },
+ {
+  "slug": "idx-minta-inov-koreksi-lk-q3-piutang-dan-aset-rp83-37-m-keliru",
+  "category": "Aksi Korporasi",
+  "title": "IDX Minta INOV Koreksi LK Q3: [Piutang] dan Aset Rp83,37 M Keliru",
+  "deck": "INOV akui kesalahan rumus Excel bikin piutang keliru tercatat dan reklasifikasi aset sewa Rp83,37 miliar salah dicatat. Bursa minta koreksi laporan keuangan dalam lima hari bursa.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:11:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_23d4da0c-88b2-45f8-8c1a-ee918c633b1e-20261202141110.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INOV",
+  "tags": [
+   "INOV",
+   "laporan keuangan",
+   "Bursa Efek Indonesia",
+   "restatement"
+  ],
+  "body": [
+   "PT Inocycle Technology Group Tbk (INOV) menyampaikan penjelasan resmi kepada Bursa Efek Indonesia atas surat permintaan klarifikasi Bursa Nomor S-14872/BEI.PP3/11-2026 tertanggal 30 November 2026. Dalam surat balasan tertanggal 2 Desember 2026 itu, perseroan mengonfirmasi serangkaian kesalahan pencatatan dalam laporan keuangan periode 30 September 2026 dan menyatakan akan menyampaikan laporan keuangan koreksi, termasuk pelaporan dalam format XBRL.",
+   "Salah satu kesalahan yang diakui adalah klasifikasi umur piutang usaha yang sempat tercatat didominasi piutang berumur lebih dari 120 hari, padahal menurut perseroan itu keliru akibat kesalahan rumus di Microsoft Excel yang sudah diperbaiki. Perseroan juga mengakui kesalahan pemetaan klasifikasi persediaan bahan baku dan suku cadang antara Catatan 27 dan Catatan 5 atas Laporan Keuangan, serta reklasifikasi aset sewa pembiayaan berupa mesin senilai Rp83,37 miliar dari pencairan fasilitas sewa PT Koexim Mandiri Finance, yang seharusnya masuk kelompok 'Reklasifikasi dan Koreksi' tapi malah tercatat sebagai 'Pengurangan'. Selain itu, pengeluaran kas Rp980 juta untuk pembelian aset tak berwujud ternyata tidak dipisahkan dari aset berwujud dalam laporan arus kas investasi.",
+   "Perseroan juga mengakui belum mengungkapkan pelunasan fasilitas pinjaman dari PT Bank Woori Saudara 1906 Tbk pada 4 September 2026, serta addendum fasilitas dengan PT Bank Shinhan Indonesia pada 30 September 2026 yang memperpanjang jatuh tempo pinjaman dari semula 1 Oktober 2026, meski laporan keuangan baru diotorisasi terbit Direksi pada 29 Oktober 2026. Kesalahan lain yang diakui adalah pencatatan pergerakan liabilitas sewa secara neto, padahal penambahan liabilitas sewa sebesar Rp37 juta seharusnya masuk pos 'Penambahan' secara terpisah, bukan digabung ke pos pergerakan valuta asing yang semestinya hanya Rp97.245. Perseroan juga belum mengungkapkan rincian perjanjian, nilai, jangka waktu, dan tingkat bunga pinjaman dari PT Koexim Mandiri Finance pada Catatan 18. Bursa meminta perseroan menyampaikan laporan keuangan koreksi beserta ringkasan pos yang berubah paling lambat lima hari bursa setelah surat Bursa diterima."
+  ],
+  "fotoAdegan": "Factory workers inspecting bundles of recycled polyester fiber on a production line inside an industrial warehouse.",
+  "takeaway": "Laporan ini condong negatif bagi Inocycle karena mengonfirmasi rentetan kesalahan pencatatan di hampir sepuluh pos sekaligus dalam laporan keuangan kuartal ketiga, yang mengindikasikan kelemahan pengendalian internal dalam penyusunan laporan keuangan meski perusahaan menyebutnya sebagai kesalahan rumus dan pemetaan yang tidak disengaja. Yang tersentuh mencakup umur piutang usaha, yang menentukan seberapa cepat perusahaan bisa menagih uang dari pelanggan, lalu klasifikasi aset tetap dan aset sewa senilai Rp83,37 miliar yang mempengaruhi gambaran arus kas investasi, serta liabilitas sewa di arus kas pendanaan yang menunjukkan berapa banyak utang baru yang sebenarnya ditambah perusahaan. Pelaku pasar memperhatikan pos-pos ini karena salah klasifikasi bisa membuat rasio keuangan yang dipakai investor untuk menilai kesehatan perusahaan jadi tidak akurat. Yang perlu dipantau berikutnya adalah penyampaian laporan keuangan koreksi lengkap dengan pelaporan XBRL dan ringkasan pos yang berubah, yang menurut permintaan Bursa harus disampaikan paling lambat lima hari bursa setelah surat Bursa tertanggal 30 November 2026 diterima Perseroan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
@@ -8811,8 +9038,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-agrs-30-november-laba-bersih-naik-21-25",
   "category": "Aksi Korporasi",
-  "title": "Public Expose AGRS 30 November: [Laba Bersih] Naik 21,25%",
-  "deck": "Bank IBK Indonesia (AGRS) memaparkan laba bersih sembilan bulan 2026 naik 21,25 persen menjadi Rp194 miliar dalam materi Public Expose 30 November 2026.",
+  "title": "Public Expose AGRS 30 November: Free Float Masih 7,5%, Tenggat 2029",
+  "deck": "Laporan hasil Public Expose AGRS 30 November mengungkap free float bank baru 7,5 persen, jauh dari syarat minimum 15 persen, dengan tenggat dimundurkan hingga 2029.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T17:45:14",
@@ -8822,17 +9049,18 @@ var ARTICLES = [
   "tags": [
    "AGRS",
    "Public Expose",
-   "Bank IBK Indonesia",
-   "Laporan Keuangan Q3 2026"
+   "Free Float",
+   "Bank IBK Indonesia"
   ],
   "body": [
-   "PT Bank IBK Indonesia Tbk (AGRS) menyampaikan materi Public Expose dan Investor Relations Tahunan 2026 kepada Bursa Efek Indonesia melalui surat nomor 055/DIR/XI/26 tertanggal 25 November 2026, ditandatangani Direktur Lee Seongyoon dan Direktur Kepatuhan Alexander Frans Rori. Perusahaan menyebut acara tersebut akan berlangsung pada Senin, 30 November 2026, merujuk pada rencana yang sebelumnya diumumkan lewat surat 16 November 2026 dan surat koreksi waktu pelaksanaan pada 25 November 2026.",
-   "Materi presentasi memuat kinerja keuangan kuartal ketiga 2026. Total aset bank tercatat Rp24,86 triliun, naik Rp2,35 triliun dari Rp22,51 triliun pada periode yang sama tahun lalu. Laba bersih sembilan bulan pertama 2026 mencapai Rp194 miliar, naik 21,25 persen dari Rp160 miliar pada periode yang sama 2025, dengan ROE naik dari 3,84 persen menjadi 4,49 persen dan ROA naik dari 1,26 persen menjadi 1,35 persen. Penyaluran pinjaman tumbuh 11,6 persen secara tahunan menjadi Rp15,16 triliun, sementara simpanan nasabah naik ke Rp12,44 triliun. Di sisi lain, rasio kredit macet bruto naik dari 2,20 persen pada kuartal ketiga 2025 menjadi 2,78 persen, dan rasio kecukupan modal (CAR) turun dari 34,86 persen di akhir 2025 menjadi 33,36 persen, meski masih jauh di atas batas minimum regulator.",
-   "Dalam materi yang sama, manajemen memaparkan rencana bisnis jangka panjang hingga 2030: total aset ditargetkan tumbuh dengan laju tahunan 12 persen menjadi Rp40 triliun, pinjaman tumbuh 18 persen per tahun menjadi Rp30 triliun, dan simpanan tumbuh 20 persen per tahun menjadi Rp25 triliun, dengan porsi dana murah (CASA, rekening giro dan tabungan berbunga rendah) ditargetkan naik dari 20 persen menjadi lebih dari 30 persen dari total simpanan. Laba bersih ditargetkan tumbuh dengan laju tahunan 26 persen menjadi Rp600 miliar pada 2030. Manajemen juga menyebut modal inti bank yang kini Rp5,8 triliun tinggal terpaut sekitar Rp100 miliar dari ambang Rp6 triliun untuk naik kelas dari kategori bank modal inti kecil (KBMI 1) ke kategori menengah (KBMI 2), yang akan membuka kapasitas penyaluran pinjaman yang lebih besar."
+   "PT Bank IBK Indonesia Tbk (AGRS) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat nomor 005/DIR/XII/26 tertanggal 2 Desember 2026. Acara yang berlangsung Senin, 30 November 2026 di Jakarta itu dihadiri 31 peserta eksternal, di luar jajaran direksi dan karyawan. Dalam sesi tanya jawab yang disertakan dalam laporan, Direktur Alexander Frans Rori menyampaikan bahwa modal bank sudah hampir mencapai Rp6 triliun, dan jika kebutuhan modal lebih lanjut muncul dalam satu atau dua tahun ke depan, penambahannya akan dipenuhi lebih dulu dari pertumbuhan bisnis sendiri, bukan suntikan dana baru dari pemegang saham pengendali IBK Korea dalam waktu dekat, meski IBK Korea disebut tetap siap menambah modal jika dibutuhkan.",
+   "Pada sesi yang sama, manajemen juga mengungkap bahwa porsi saham AGRS yang beredar bebas di publik (free float) saat ini baru 7,5 persen, jauh di bawah ketentuan bursa yang mewajibkan minimal 15 persen. Direktur Lee Seongyoon menyebut bank menargetkan pemenuhan ketentuan itu paling lambat tahun 2029, lewat pertemuan dengan calon investor eksternal dan koordinasi dengan IBK Korea selaku pemegang saham pengendali. Manajemen juga memastikan tidak ada rencana menjadikan perusahaan tertutup kembali (go private) maupun delisting dari bursa.",
+   "Laporan ini menindaklanjuti surat rencana Public Expose yang sebelumnya disampaikan pada 16 November 2026 dan surat koreksi waktu pelaksanaan pada 25 November 2026, serta materi presentasi yang disampaikan pada 25 November 2026. Materi yang dipaparkan dalam acara tersebut masih memuat kinerja sembilan bulan pertama 2026: laba bersih naik 21,25 persen menjadi Rp194 miliar, total aset naik menjadi Rp24,86 triliun, dan penyaluran pinjaman tumbuh 11,6 persen menjadi Rp15,16 triliun, meski rasio kredit macet bruto naik dari 2,20 persen menjadi 2,78 persen dan margin bunga bersih menyusut dibandingkan periode yang sama tahun lalu.",
+   "Manajemen juga masih memegang target jangka panjang hingga 2030: total aset tumbuh rata-rata 12 persen per tahun menjadi Rp40 triliun, pinjaman tumbuh 18 persen per tahun menjadi Rp30 triliun, simpanan tumbuh 20 persen per tahun menjadi Rp25 triliun, dan laba bersih tumbuh 26 persen per tahun menjadi Rp600 miliar pada 2030."
   ],
   "fotoAdegan": "Bank employees assisting customers at a busy modern branch counter in a Jakarta office tower, soft morning light.",
-  "takeaway": "Laporan ini condong positif karena laba bersih sembilan bulan 2026 naik 21,25 persen menjadi Rp194 miliar, didukung pertumbuhan pinjaman dan simpanan sekitar 11-12 persen serta modal yang kian mendekati ambang kelas bank yang lebih tinggi. Yang perlu diperhatikan adalah rasio kredit macet bruto naik dari 1,92 persen di akhir 2025 menjadi 2,78 persen pada kuartal ketiga 2026, sementara margin bunga bersih, selisih antara bunga yang diterima dari kredit dan bunga yang dibayarkan ke nasabah penyimpan dibagi aset produktif, justru menyusut dari 2,95 persen menjadi 2,54 persen secara tahunan, dua sinyal bahwa kualitas aset dan profitabilitas inti sedang tertekan di tengah pertumbuhan bisnis. Modal inti bank tercatat Rp5,8 triliun, hanya terpaut sekitar Rp100 miliar dari ambang Rp6 triliun yang akan membawanya naik kelas ke kategori bank modal inti menengah (KBMI 2) dan membuka kapasitas pinjaman yang lebih besar. Yang perlu dipantau berikutnya adalah realisasi proyeksi manajemen bahwa rasio kredit macet akan turun pada akhir 2026 lewat penjualan aset bermasalah, serta kecepatan modal inti menembus Rp6 triliun agar resmi pindah kelas ke KBMI 2.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini condong netral karena sifatnya administratif, hanya melaporkan hasil sesi public expose yang sudah berlalu, bukan aksi korporasi baru. Namun dua jawaban manajemen dalam sesi tanya jawab patut digarisbawahi: free float AGRS, yakni porsi saham yang beredar bebas di tangan publik dan bisa diperdagangkan di luar pemegang saham pengendali, ternyata baru 7,5 persen, kurang dari separuh syarat minimum bursa sebesar 15 persen, yang berkaitan langsung dengan likuiditas saham dan kewajiban tetap tercatat di bursa. Soal permodalan, modal inti yang sudah mendekati Rp6 triliun untuk sementara akan dipenuhi dari laba usaha sendiri, bukan dari penambahan saham baru, sehingga tidak ada ancaman dilusi laba per saham dalam waktu dekat. Yang perlu dipantau berikutnya adalah apakah bank benar memenuhi syarat free float 15 persen sebelum tenggat 2029, serta apakah modal inti benar menembus Rp6 triliun dalam satu hingga dua tahun ke depan sehingga resmi naik kelas ke KBMI 2.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -8840,7 +9068,16 @@ var ARTICLES = [
     "tanggal": "2026-11-30",
     "acara": "Public Expose dan Investor Relations Tahunan 2026"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T15:31:25",
+    "ringkas": "Laporan hasil Public Expose mengungkap free float AGRS baru 7,5 persen, di bawah syarat 15 persen, dengan tenggat kepatuhan dimundurkan ke 2029.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AGRS_E003_afa40316-2cba-479f-b06e-449bd3511126-20261202153127.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-02T15:31:25"
  },
  {
   "slug": "rups-smcb-27-november-aktivasi-bisnis-dagang-bahan-konstruksi",
@@ -17989,8 +18226,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-sema-7-desember-online-bahas-kinerja-2027",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SEMA 7 Desember: [Online] Bahas Kinerja 2027",
-  "deck": "SEMA menggelar Public Expose Insidentil secara daring pada 7 Desember 2026, membahas pengembangan usaha dan prospek kinerja 2027.",
+  "title": "Public Expose SEMA: [Target] Penjualan 2027 Rp1,5 Triliun",
+  "deck": "Materi Public Expose SEMA memuat target penjualan 2027 Rp1,5 triliun dengan margin bersih 8-10 persen, sementara laba bersih semester I 2026 tercatat turun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T13:01:09",
@@ -18000,16 +18237,18 @@ var ARTICLES = [
   "tags": [
    "SEMA",
    "Public Expose",
-   "Keterbukaan Informasi",
-   "Prospek 2027"
+   "Target 2027",
+   "Laba Bersih"
   ],
   "body": [
-   "PT Semacom Integrated Tbk (SEMA) akan menyelenggarakan Public Expose Insidentil secara online pada Senin, 7 Desember 2026, pukul 10.00 hingga 12.00 WIB. Acara ini bersifat sukarela, bukan atas permintaan Bursa Efek Indonesia atau Otoritas Jasa Keuangan, dengan agenda utama membahas pengembangan usaha dan prospek kinerja perseroan untuk tahun 2027.",
-   "Manajemen yang dijadwalkan hadir adalah Direktur Utama Rudi Hartono Intan, Direktur Riany Sandra Widjaja, dan Sekretaris Perusahaan Dian Tresnawati. Pemegang saham dan investor dapat mengikuti acara melalui tautan yang sudah dibagikan perseroan, yaitu bit.ly/SEMAPUBEX2026. Perseroan menyebut materi presentasi Public Expose akan disampaikan selambat-lambatnya tiga hari bursa sebelum tanggal penyelenggaraan.",
-   "Surat pemberitahuan ini dikirim dari kantor perseroan di Jalan Intan I, Kampung Poncol, Kelurahan Curug, Kecamatan Gunung Sindur, Kabupaten Bogor, dan ditandatangani secara elektronik oleh Direktur Riany Sandra Widjaja."
+   "PT Semacom Integrated Tbk (SEMA) merilis materi Public Expose Insidentil pada 2 Desember 2026, lima hari sebelum acara berlangsung pada 7 Desember 2026. Materi itu memuat target manajemen untuk tahun 2027: penjualan Rp1,5 triliun dengan target margin laba bersih 8-10 persen, yang menurut perhitungan manajemen setara laba bersih indikatif Rp120 miliar hingga Rp150 miliar. Manajemen menegaskan angka-angka ini adalah target dan estimasi yang bisa berubah, bukan kepastian, karena bergantung pada perkembangan proyek, pendanaan, biaya, dan waktu pengakuan pendapatan.",
+   "Di sisi pendanaan, perseroan sudah menerima uang muka untuk sebagian proyek 2027, sementara pendanaan dari perbankan Indonesia dan sumber luar negeri masih diupayakan dan ditargetkan rampung pada kuartal I 2027. Manajemen juga memperkirakan penandatanganan nota kesepahaman (MOU) dengan pihak pendana pada pertengahan Desember 2026. Kapasitas produksi perseroan di fasilitas Gunung Sindur, Bogor, saat ini mencapai 300 panel listrik per bulan, setara sekitar 75 persen dari estimasi kapasitas nilai penjualan perseroan terhadap target 2027.",
+   "Materi ini juga membuka data kinerja historis: penjualan tahun buku 2025 tercatat Rp168,3 miliar, tumbuh sekitar 55 persen dibanding tahun sebelumnya, dan penjualan semester I 2026 Rp86,5 miliar, tumbuh sekitar 32 persen. Namun laba bersih semester I 2026 hanya Rp1,9 miliar, menurun dibanding semester I 2025. Manajemen menyebut prioritas ke depan adalah menjaga kualitas laba dan arus kas, bukan sekadar mengejar pertumbuhan penjualan. Proyek-proyek yang mendasari target 2027 disebut dengan nama samaran 'Proyek Data Center Swasta' karena identitas pelanggan dan rincian kontrak dilindungi perjanjian kerahasiaan (NDA).",
+   "Soal pembatasan ekspor chip NVIDIA yang belakangan ramai dibahas terkait pembangunan data center secara global, manajemen SEMA menilai kebijakan itu tidak mengubah potensi kinerja perseroan pada 2027, dengan alasan keterlibatan produsen teknologi besar sebagai pemilik proyek dinilai memperkuat keyakinan atas kesinambungan proyek dalam jangka panjang.",
+   "Public Expose Insidentil ini sendiri akan berlangsung secara daring pada Senin, 7 Desember 2026, pukul 10.00 hingga 12.00 WIB, seperti sudah diumumkan perseroan pada 20 November 2026. Manajemen yang dijadwalkan hadir adalah Direktur Utama Rudi Hartono Intan, Direktur Riany Sandra Widjaja, dan Sekretaris Perusahaan Dian Tresnawati."
   ],
   "fotoAdegan": "A person taking notes while joining a video conference call on a laptop at a home desk, soft morning light",
-  "takeaway": "Laporan ini netral bagi SEMA: sifatnya administratif, sekadar pemberitahuan jadwal forum dengan investor, bukan reaksi atas masalah keuangan atau hasil kinerja yang sudah final. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang berubah dari dokumen ini, karena dokumen hanya mengatur logistik acara; forum ini sendiri baru akan jadi ajang di mana manajemen memaparkan proyeksi yang biasanya memengaruhi ekspektasi pasar terhadap kinerja ke depan. Yang perlu dipantau adalah pelaksanaan Public Expose pada 7 Desember 2026 itu sendiri, karena di sanalah proyeksi kualitatif soal lonjakan penjualan dan laba 2027 yang sebelumnya disampaikan manajemen berpotensi diperjelas dengan angka atau target yang lebih konkret.",
+  "takeaway": "Paparan ini netral bagi SEMA: target penjualan Rp1,5 triliun untuk 2027, hampir sembilan kali lipat penjualan 2025 yang Rp168,3 miliar, memang ambisius, tetapi manajemen sendiri menyebutnya target dan estimasi yang bisa berubah, dan laba bersih semester I 2026 justru menurun meski penjualan naik 32 persen, jadi belum ada bukti kuat bahwa pertumbuhan penjualan ini akan terjemahkan ke laba. Pos kinerja yang tersentuh di sini adalah margin, yaitu seberapa besar laba yang tersisa dari setiap rupiah penjualan setelah dikurangi biaya, karena target margin 8-10 persen itulah yang menentukan apakah laba bersih indikatif Rp120-150 miliar bisa tercapai; arus kas juga relevan karena uang muka proyek yang sudah masuk membantu modal kerja, tapi pendanaan utama dari bank dan sumber luar negeri masih belum pasti. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose itu sendiri pada 7 Desember 2026, saat investor bisa bertanya langsung soal asumsi di balik target ini, serta rencana penandatanganan MOU pendanaan yang diperkirakan manajemen pada pertengahan Desember 2026 dan kepastian pendanaan proyek yang ditargetkan rampung kuartal I 2027.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Insidentil",
@@ -18018,7 +18257,16 @@ var ARTICLES = [
     "tanggal": "2026-12-07",
     "acara": "Public Expose online bahas pengembangan usaha dan prospek kinerja 2027"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T15:27:18",
+    "ringkas": "SEMA merilis materi Public Expose: target penjualan 2027 Rp1,5 triliun, margin 8-10 persen, namun laba bersih semester I 2026 turun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SEMA_E003_65db0b4c-fa64-45b1-8c49-607315976b45-20261202152720.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Insidentil"
+   }
+  ],
+  "diperbarui": "2026-12-02T15:27:18"
  },
  {
   "slug": "dividen-interim-bfin-rp35-per-saham-cair-17-desember-2026",
@@ -35924,8 +36172,8 @@ var ARTICLES = [
  {
   "slug": "nsss-panggil-rupslb-bahas-pergantian-komisaris-1-desember",
   "category": "Aksi Korporasi",
-  "title": "NSSS Panggil RUPSLB, Bahas [Pergantian] Komisaris 1 Desember",
-  "deck": "PT Nusantara Sawit Sejahtera Tbk memanggil RUPSLB 1 Desember 2026 untuk menyetujui perubahan susunan Dewan Komisaris dan penyesuaian kode KBLI dalam anggaran dasar.",
+  "title": "RUPSLB NSSS 1 Desember: [Komisaris] Ninik Rahayu Gantikan Dudung",
+  "deck": "RUPSLB NSSS pada 1 Desember 2026 menyetujui pengunduran diri Komisaris Independen Dudung Abdurachman dan mengangkat Ninik Rahayu sebagai penggantinya, serta mengesahkan penyesuaian kode KBLI dalam anggaran dasar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T13:52:56",
@@ -35935,17 +36183,28 @@ var ARTICLES = [
   "tags": [
    "NSSS",
    "RUPSLB",
-   "Dewan Komisaris",
-   "Nusantara Sawit Sejahtera"
+   "Komisaris Independen",
+   "KBLI"
   ],
   "body": [
-   "PT Nusantara Sawit Sejahtera Tbk (NSSS) mengumumkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 1 Desember 2026, pukul 10.00 WIB. Rapat berlokasi di Jakarta Selatan dan dapat diikuti secara elektronik melalui sistem eASY.KSEI pada tautan akses.ksei.co.id. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 6 November 2026.",
-   "Rapat ini membawa dua agenda. Pertama, persetujuan dan pengesahan perubahan susunan Dewan Komisaris Perseroan, yang menurut perseroan wajib melalui persetujuan RUPS sesuai Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas dan Peraturan OJK Nomor 33/POJK.04/2014. Kedua, persetujuan perubahan Pasal 3 Anggaran Dasar Perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) tahun 2025, menyusul terbitnya Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025 yang mewajibkan penyesuaian kode usaha perusahaan.",
-   "Perseroan membuka registrasi elektronik sejak tanggal pemanggilan ini hingga ditutup paling lambat 30 menit sebelum rapat, yakni pukul 09.30 WIB. Bagi pemegang saham yang ingin memberi kuasa kepada perwakilan independen yang disediakan perseroan, batas waktu pendaftaran kuasa dan suara melalui aplikasi eASY.KSEI adalah 30 November 2026 pukul 12.00 WIB, atau satu hari kerja sebelum rapat. Materi rapat sudah dapat diunduh di situs resmi perseroan sejak tanggal pemanggilan, dan karena rapat digelar secara elektronik, perseroan tidak menyediakan makanan, suvenir, atau materi fisik di lokasi."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Nusantara Sawit Sejahtera Tbk (NSSS) yang digelar Selasa, 1 Desember 2026, menyetujui perubahan susunan Dewan Komisaris dengan menerima pengunduran diri Dudung Abdurachman dari jabatan Komisaris Independen dan mengangkat Hj. Ninik Rahayu, S.H., M.S. sebagai penggantinya. Keputusan ini disetujui bulat oleh seluruh pemegang saham yang hadir, tanpa suara menolak atau abstain.",
+   "Agenda kedua rapat, yakni penyesuaian Pasal 3 Anggaran Dasar Perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) tahun 2025, juga disetujui dengan dukungan 99,919 persen suara atau 21.898.574.650 saham. Hanya 17.769.900 saham atau 0,081 persen yang menolak, dan tidak ada suara abstain. Dengan perubahan ini, kegiatan usaha NSSS dalam anggaran dasar kini tercatat sebagai aktivitas perusahaan induk (KBLI 64210) dan aktivitas konsultansi manajemen dan bisnis perdagangan (KBLI 70203).",
+   "Rapat yang berlangsung di Jakarta Selatan dan secara elektronik melalui sistem eASY.KSEI ini dihadiri pemegang saham yang mewakili 21.916.344.550 saham, atau 92,079 persen dari total 23.801.568.645 saham NSSS yang beredar, sehingga sah mengambil keputusan. Dengan hasil ini, susunan Dewan Komisaris NSSS kini terdiri dari Ester Hartati Satyono sebagai Komisaris Utama, Tungkot Sipayung dan Ninik Rahayu sebagai Komisaris Independen, serta Djasa Pinara Gusti dan Robiyanto sebagai Komisaris. Susunan Direksi tidak berubah, tetap dipimpin Teguh Patriawan sebagai Direktur Utama bersama Kurniadi Patriawan dan Miniwati Kasmita sebagai Direktur.",
+   "NSSS sebelumnya memanggil RUPSLB ini melalui pengumuman 9 November 2026, dengan dua agenda yang sama: pergantian susunan komisaris dan penyesuaian kode KBLI mengikuti Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025. Pemanggilan itu disampaikan tak lama setelah laporan seorang komisaris NSSS yang melepas seluruh kepemilikan sahamnya, sehingga agenda pergantian komisaris sempat menjadi perhatian pasar sebelum hasil rapat ini keluar."
   ],
   "fotoAdegan": "Rows of oil palm trees along a plantation road with a worker inspecting fresh fruit bunches, early morning light",
-  "takeaway": "Pemanggilan rapat ini saya nilai netral bagi fundamental NSSS, karena dua agenda yang diajukan, pergantian susunan komisaris dan penyesuaian kode usaha, bersifat administratif dan belum mengubah kondisi keuangan perusahaan, meski agenda pergantian komisaris ini patut dicermati karena muncul tak lama setelah laporan seorang komisaris NSSS yang melepas seluruh kepemilikan sahamnya pekan lalu. Agenda ini tidak langsung menyentuh pos seperti ekuitas, arus kas, atau laba per saham, tetapi pergantian komisaris memengaruhi kualitas pengawasan terhadap manajemen perusahaan, sementara penyesuaian kode KBLI murni mengikuti aturan klasifikasi usaha baru dari BPS tanpa dampak operasional. Yang perlu dipantau adalah hasil pemungutan suara pada RUPSLB 1 Desember 2026, termasuk siapa yang diajukan mengisi kursi komisaris, serta batas akhir pendaftaran kuasa elektronik pada 30 November 2026 pukul 12.00 WIB bagi pemegang saham yang tidak hadir langsung.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini saya nilai netral bagi fundamental NSSS, karena pergantian komisaris independen dan penyesuaian kode usaha adalah keputusan tata kelola rutin yang disetujui hampir bulat oleh pemegang saham, tanpa menyentuh angka keuangan perusahaan. Perubahan ini tidak memengaruhi pos laporan keuangan seperti ekuitas (modal pemilik di perusahaan), arus kas, beban bunga, atau laba per saham (keuntungan yang dibagi rata ke setiap lembar saham), tetapi komposisi komisaris independen tetap penting karena merekalah yang mengawasi manajemen agar keputusan bisnis tidak hanya menguntungkan pemegang saham pengendali. Penyesuaian KBLI juga murni administratif, mengikuti aturan klasifikasi usaha baru dari BPS, tanpa mengubah kegiatan operasional NSSS yang sebenarnya. Yang perlu dipantau selanjutnya adalah proses pengesahan perubahan anggaran dasar ini oleh notaris dan pelaporannya ke instansi berwenang, meski dokumen ini tidak mencantumkan tanggal pastinya, serta bagaimana Komisaris Independen baru menjalankan fungsi pengawasannya terhadap manajemen NSSS ke depan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T14:51:18",
+    "ringkas": "RUPSLB NSSS menyetujui Ninik Rahayu sebagai Komisaris Independen baru menggantikan Dudung Abdurachman dan mengesahkan perubahan KBLI anggaran dasar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NSSS_E013_552da78f-e38b-46c9-ab9a-b2666a5e13c4-20261202145120.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-02T14:51:18",
+  "peristiwa": "rups"
  },
  {
   "slug": "indx-kas-tanah-laut-tinggal-rp22-juta-ekuitas-susut-20",

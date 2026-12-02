@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR, RUPSLB 9 Desember: [Buyback] Rp1.050/Saham",
+  "deck": "IGAR berencana go private dan delisting dari BEI, membeli kembali 155,6 juta saham publik (16,78%) senilai maksimal Rp163,44 miliar pada harga Rp1.050 per saham.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IGAR",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_IGAR_E019_88c029db-78f0-4558-b7c0-b81db5069197-20261202124257.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lppi-pastikan-obligasi-seri-c-dibayar-dana-cadangan",
+  "category": "Aksi Korporasi",
+  "title": "LPPI Pastikan [Obligasi] Seri C Dibayar Dana Cadangan",
+  "deck": "LPPI menegaskan tak berencana melunasi obligasinya dengan utang bank baru, dan akan mengandalkan dana cadangan untuk membayar Obligasi Seri C saat jatuh tempo.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LPPI",
+   "obligasi",
+   "Pefindo",
+   "pulp dan kertas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LPPI_E019_540f05c1-9033-4c32-8136-b0d8adb2aa80-20261202113109.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "menko-airlangga-bahas-dagang-ri-as-impor-capai-us-9-92-miliar",
   "category": "Global",
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
@@ -53,6 +85,38 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-dengan-perbaruan-kebijakan-perlindungan-konsumen",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "rupslb-bpfi-8-januari-2027-jadwal-dps-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BPFI 8 Januari 2027: [Jadwal] DPS 16 Desember",
+  "deck": "BPFI menjadwalkan RUPSLB pada 8 Januari 2027, dengan tanggal pencatatan pemegang saham 16 Desember 2026 dan pemanggilan resmi 17 Desember 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BPFI",
+   "RUPSLB",
+   "Woori Finance Indonesia",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BPFI_E001_8132ca2d-ce96-4dc7-bd0d-fb22fc9be563-20261202111108.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-terstruktur-dr-seri-38-berakhir-21-des-delisting-22-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR Seri 38 Berakhir 21 Des, [Delisting] 22 Des",
+  "deck": "Sepuluh seri waran terstruktur terbitan RHB Sekuritas (DR) berhenti diperdagangkan 16 Desember dan dilaksanakan otomatis 21 Desember 2026, lalu didelisting sehari setelahnya.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "waran terstruktur",
+   "RHB Sekuritas",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_DR_E019_ccc9682a-56f7-40e4-a717-579a115bb063-20261202103923.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
@@ -4671,15 +4735,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-bsim-1-desember-laba-9m26-turun-14-9",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BSIM 1 Desember: [Laba] 9M26 Turun 14,9%",
-  "deck": "Materi Public Expose Tahunan Bank Sinarmas memuat kinerja 9 bulan 2026: laba sebelum pajak turun 14,92% jadi Rp320 miliar akibat tekanan margin bunga, meski kualitas kredit membaik.",
+  "title": "Public Expose BSIM 1 Desember: [Right Issue] Belum Direncanakan",
+  "deck": "Bank Sinarmas menggelar Public Expose Tahunan 2026 pada 1 Desember, dihadiri 82 investor. Manajemen tegaskan belum ada rencana right issue atau akuisisi bank lain, fokus tetap pertumbuhan organik.",
   "date": "25 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BSIM",
    "Bank Sinarmas",
    "Public Expose",
-   "Laba Bank"
+   "Right Issue"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BSIM_E003_0283858d-19f4-4b51-b1c4-84658eeb2c57-20261125154144.pdf",
   "sourceLabel": "IDX"
@@ -6428,70 +6492,6 @@ var ARTICLES = [
    "gagal bayar"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_59c4055c-0619-416a-86f8-e9c3800c3a6a-20261123173601.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-wika-obligasi-ii-tahap-i-ralat-mundur-ke-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPO WIKA Obligasi II Tahap I [Ralat]: Mundur ke 16 Desember",
-  "deck": "WIKA mengubah jadwal RUPO pemegang Obligasi Berkelanjutan II Tahap I 2021 dari 7 menjadi 16 Desember 2026, membahas kelalaian bayar bunga dan pokok Seri B dan C.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "obligasi",
-   "gagal bayar",
-   "RUPO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_60169934-ece7-4783-b7a2-de878bbcb1e0-20261123173446.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-i-wika-15-desember-ralat-mundur-dari-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk I WIKA 15 Desember: [Ralat] Mundur dari 9 Desember",
-  "deck": "RUPSU pemegang Sukuk Mudharabah WIKA Tahap I 2020 diundur dari 9 ke 15 Desember 2026, membahas kelalaian pembayaran bagi hasil seri B dan C.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk",
-   "gagal bayar",
-   "RUPSU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_e1c4fbfa-b977-4829-b81c-2beea955f56b-20261123173422.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-iii-wika-15-desember-ralat-mundur-dari-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk III WIKA 15 Desember: [Ralat] Mundur dari 9 Desember",
-  "deck": "RUPSU pemegang Sukuk Mudharabah III WIKA Tahap I 2022 diundur dari 9 ke 15 Desember 2026, membahas gagal bayar bagi hasil dua periode berturut-turut di tiga seri sukuk.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk mudharabah",
-   "gagal bayar",
-   "RUPSU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_5bfd8880-6e42-4e63-ae49-1b932f1b24c5-20261123173350.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-ii-wika-14-desember-mundur-dari-8-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk II WIKA 14 Desember: [Mundur] dari 8 Desember",
-  "deck": "RUPSU pemegang Sukuk Mudharabah Berkelanjutan II WIKA Tahap II Tahun 2022 diundur dari 8 ke 14 Desember 2026 untuk membahas gagal bayar bagi hasil di tiga seri sukuk.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk mudharabah",
-   "gagal bayar",
-   "RUPSU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_fd8fbb29-ec66-4b7d-86ea-d47004b05095-20261123173247.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR, RUPSLB 9 Desember: [Buyback] Rp1.050/Saham",
+  "deck": "IGAR berencana go private dan delisting dari BEI, membeli kembali 155,6 juta saham publik (16,78%) senilai maksimal Rp163,44 miliar pada harga Rp1.050 per saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T12:42:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_IGAR_E019_88c029db-78f0-4558-b7c0-b81db5069197-20261202124257.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IGAR",
+  "tags": [
+   "IGAR",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "body": [
+   "PT Champion Pacific Indonesia Tbk (IGAR) melanjutkan rencana mengubah status dari perusahaan terbuka menjadi perusahaan tertutup, termasuk menghapus pencatatan sahamnya dari Bursa Efek Indonesia (BEI). Rencana ini merupakan kelanjutan dari surat permohonan delisting dan suspensi efek yang diajukan perseroan kepada BEI dan OJK pada 15 Oktober 2026. BEI telah menghentikan sementara perdagangan saham IGAR di seluruh pasar sejak sesi pra-pembukaan 16 Oktober 2026, dan suspensi itu masih berlaku hingga ada pengumuman lebih lanjut dari BEI.",
+   "Perseroan akan meminta persetujuan rencana ini dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan Rabu, 9 Desember 2026 pukul 10.00 WIB di Mitsui House Jakarta, Jl. Diponegoro No. 42, Menteng, Jakarta Pusat, yang juga akan digelar secara elektronik melalui sistem eASY.KSEI. Pemanggilan resmi kepada pemegang saham diumumkan 17 November 2026, berdasarkan daftar pemegang saham per 16 November 2026.",
+   "Sebagai bagian dari rencana ini, IGAR akan membeli kembali seluruh saham milik pemegang saham publik, yaitu 155.658.180 saham atau sekitar 16,78 persen dari total saham yang telah ditempatkan dan disetor penuh, dengan harga Rp1.050 per saham. Kebutuhan dana maksimum untuk pembelian kembali ini sebesar Rp163,44 miliar, yang menurut perseroan seluruhnya berasal dari kas internal, bukan dari dana hasil penawaran umum maupun dari pinjaman. Kas perseroan per 31 Oktober 2026 tercatat Rp186,58 miliar. Pembelian kembali dijalankan dalam empat periode selama maksimal 12 bulan sejak 2 November 2026, dengan tanggal pembayaran masing-masing 15 Februari 2027, 14 Mei 2027, 16 Agustus 2027, dan 2 November 2027. PT Equity Sekuritas Indonesia ditunjuk sebagai pelaksana transaksi dan PT Adimitra Jasa Korpora sebagai biro administrasi efek, dengan batas akhir pengajuan dokumen oleh pemohon paling lambat 21 Oktober 2027 pukul 16.00 WIB.",
+   "Surat yang diterima redaksi pada 2 Desember 2026 ini merupakan koreksi atas surat perseroan tertanggal 24 November 2026 dengan perihal yang sama. Perseroan menyatakan pelaporan ulang ini hanya untuk memenuhi kebutuhan administrasi pada sistem pelaporan elektronik baru milik BEI, bukan perubahan isi rencana go private dan delisting itu sendiri."
+  ],
+  "fotoAdegan": "Workers inspecting stacks of plastic packaging containers on a factory production line, industrial lighting",
+  "takeaway": "Rencana ini condong negatif bagi pemegang saham publik, karena sebagian besar kas internal perseroan terpakai habis hanya untuk menarik saham dari bursa, bukan untuk ekspansi usaha, sementara pemegang saham yang tidak ikut serta akan kehilangan akses pasar yang likuid begitu saham resmi didelisting. Pos yang tersentuh adalah uang tunai dan kekayaan bersih (ekuitas) perusahaan: dari total kas sekitar Rp186,58 miliar per akhir Oktober 2026, hingga Rp163,44 miliar atau sekitar 88 persen akan habis terpakai membeli saham publik, sehingga dana tunai yang tersisa untuk kegiatan usaha menyusut tajam. Laba per saham, yaitu laba bersih dibagi jumlah saham yang beredar, tercatat Rp64,03 sebelum aksi ini, dan pelaku pasar biasanya memperhatikan angka itu karena berkurangnya jumlah saham publik bisa mengubahnya, meski relevansinya berkurang begitu saham tidak lagi diperdagangkan di bursa. Yang perlu dipantau adalah RUPSLB pada 9 Desember 2026, tempat pemegang saham independen akan menentukan apakah rencana go private dan pembelian kembali saham ini disetujui atau tidak, serta pembayaran tahap pertama kepada pemegang saham yang ikut serta yang dijadwalkan 15 Februari 2027 jika rencana ini disetujui.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPSLB persetujuan rencana go private dan delisting IGAR"
+   },
+   {
+    "tanggal": "2027-02-15",
+    "acara": "Pembayaran buyback saham Periode I"
+   },
+   {
+    "tanggal": "2027-05-14",
+    "acara": "Pembayaran buyback saham Periode II"
+   },
+   {
+    "tanggal": "2027-08-16",
+    "acara": "Pembayaran buyback saham Periode III"
+   },
+   {
+    "tanggal": "2027-10-21",
+    "acara": "Batas akhir pengajuan dokumen pemohon buyback"
+   },
+   {
+    "tanggal": "2027-11-02",
+    "acara": "Pembayaran buyback saham Periode IV, akhir jangka waktu buyback"
+   }
+  ]
+ },
+ {
+  "slug": "lppi-pastikan-obligasi-seri-c-dibayar-dana-cadangan",
+  "category": "Aksi Korporasi",
+  "title": "LPPI Pastikan [Obligasi] Seri C Dibayar Dana Cadangan",
+  "deck": "LPPI menegaskan tak berencana melunasi obligasinya dengan utang bank baru, dan akan mengandalkan dana cadangan untuk membayar Obligasi Seri C saat jatuh tempo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T11:31:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LPPI_E019_540f05c1-9033-4c32-8136-b0d8adb2aa80-20261202113109.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LPPI",
+  "tags": [
+   "LPPI",
+   "obligasi",
+   "Pefindo",
+   "pulp dan kertas"
+  ],
+  "body": [
+   "PT Lontar Papyrus Pulp & Paper Industry (LPPI) memastikan tidak memiliki rencana melunasi Obligasi Berkelanjutan I Tahap I Tahun 2021 Seri C menggunakan utang baru dari bank atau lembaga keuangan lain. Dalam surat keterbukaan tertanggal 2 Desember 2026, perusahaan menyatakan akan mencadangkan dana untuk melunasi obligasi tersebut saat jatuh tempo dan akan mendahulukan pembayaran obligasi itu dibanding kebutuhan pendanaan lain.",
+   "Pernyataan ini merupakan tanggapan atas surat Pefindo No. S-1784/PEF-DIR/IX/2026 tertanggal 29 September 2026, yang meminta penjelasan soal rencana pelunasan obligasi tersebut. LPPI menambahkan bahwa jika ada investor yang berminat melakukan refinancing, yaitu mengganti obligasi lama dengan instrumen utang baru yang diterbitkan perusahaan, maka perusahaan tidak menutup kemungkinan mengajukan pemeringkatan atas instrumen utang baru itu. Namun sampai surat ini dibuat, opsi tersebut belum menjadi rencana resmi perusahaan.",
+   "Surat keterbukaan ini ditandatangani oleh Kosim Sutiono atas nama perusahaan dan ditembuskan kepada Otoritas Jasa Keuangan, PT Bursa Efek Indonesia, serta dua wali amanat obligasi, yaitu PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk dan PT Bank KB Indonesia Tbk."
+  ],
+  "fotoAdegan": "Industrial paper mill workers inspecting large rolls of finished paper on a production line, steam and machinery in the background",
+  "takeaway": "Laporan ini netral bagi LPPI karena sifatnya klarifikasi rencana pembayaran utang, bukan kabar baru soal perbaikan atau perburukan keuangan, sebab tidak ada angka dana cadangan atau nilai obligasi yang dibuka ke publik. Yang tersentuh adalah arus kas perusahaan, yaitu uang tunai yang tersedia untuk kebutuhan operasional, karena dana yang semestinya bisa dipakai untuk hal lain kini harus disisihkan dulu untuk membayar obligasi saat jatuh tempo. Perusahaan juga menyinggung kemungkinan menerbitkan instrumen utang baru lewat refinancing, yakni mengganti utang lama dengan utang baru dari investor lain, yang kalau benar terjadi akan memengaruhi beban bunga ke depan. Yang perlu dipantau adalah apakah benar akan muncul investor yang berminat membiayai ulang obligasi ini, dan apakah perusahaan akhirnya membayar tunai dari dana cadangan seperti yang dijanjikan saat obligasi itu jatuh tempo.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "menko-airlangga-bahas-dagang-ri-as-impor-capai-us-9-92-miliar",
   "category": "Global",
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
@@ -85,6 +166,93 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah bukan cuma status keanggotaan, tapi arah aturan dalam negeri: revisi UU Perlindungan Konsumen 1999 disiapkan khusus untuk menjangkau transaksi digital, dan pemerintah sudah menyebut akan ada aturan setingkat menteri untuk praktik seperti live shopping dan telemarketing begitu revisi ini selesai. Pelaku usaha yang berjualan lewat platform digital serta konsumen yang bertransaksi di sana yang paling akan terdampak, karena merekalah yang selama ini belum diatur spesifik oleh undang-undang lama. Pola ini, dipadukan dengan syarat aksesi OECD yang menuntut standar perlindungan konsumen lebih ketat, mengarah ke pengawasan yang lebih rapat terhadap perdagangan digital ketimbang sekadar formalitas administratif semata. Yang akan menunjukkan apakah arah ini berjalan sesuai rencana adalah hasil misi pencarian fakta Komite Kebijakan Konsumen pada 8-10 Desember 2026, serta apakah revisi undang-undang benar rampung sesuai target 2027.",
   "imageV": "mx5my17r"
+ },
+ {
+  "slug": "rupslb-bpfi-8-januari-2027-jadwal-dps-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BPFI 8 Januari 2027: [Jadwal] DPS 16 Desember",
+  "deck": "BPFI menjadwalkan RUPSLB pada 8 Januari 2027, dengan tanggal pencatatan pemegang saham 16 Desember 2026 dan pemanggilan resmi 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T11:11:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BPFI_E001_8132ca2d-ce96-4dc7-bd0d-fb22fc9be563-20261202111108.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BPFI",
+  "tags": [
+   "BPFI",
+   "RUPSLB",
+   "Woori Finance Indonesia",
+   "RUPS"
+  ],
+  "body": [
+   "PT Woori Finance Indonesia Tbk (BPFI) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 8 Januari 2027, pukul 14.00 WIB, di Chase Plaza lantai 16, Jalan Jenderal Sudirman Kavling 21, Jakarta. Perseroan belum mengungkap agenda rapat dalam pengumuman ini, sesuai mekanisme dua tahap yang diatur Peraturan OJK Nomor 15/POJK.04/2020, yakni pengumuman rencana rapat lebih dulu, baru kemudian pemanggilan resmi yang memuat mata acara.",
+   "Pemegang saham yang berhak hadir atau diwakili dalam RUPSLB ini adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan per Rabu, 16 Desember 2026, pukul 16.00 WIB. Pemanggilan resmi yang memuat agenda rapat akan diumumkan melalui situs web Bursa Efek Indonesia, situs Kustodian Sentral Efek Indonesia lewat aplikasi eASY.KSEI, dan situs web Woori Finance Indonesia pada Kamis, 17 Desember 2026. Rapat akan diselenggarakan melalui sarana elektronik Easy KSEI dengan mekanisme e-proxy dan e-voting, yang memungkinkan pemegang saham memberi kuasa dan memberikan suara secara daring tanpa harus hadir fisik di lokasi.",
+   "Perseroan juga membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat usulan tersebut memenuhi ketentuan Pasal 21 ayat 8 Anggaran Dasar Perseroan juncto POJK 15/2020, dan sudah diterima Direksi paling lambat tujuh hari sebelum tanggal pemanggilan resmi dikeluarkan."
+  ],
+  "fotoAdegan": "Exterior of a modern high-rise office tower in Jakarta's central business district under morning light, light traffic below.",
+  "takeaway": "Pengumuman ini netral bagi penilaian fundamental BPFI karena baru memuat jadwal dan mekanisme RUPSLB, bukan agenda atau keputusan yang akan diambil, sehingga belum ada dasar untuk membaca arah positif atau negatif. RUPSLB sendiri lazim dipakai emiten untuk keputusan besar di luar agenda tahunan, misalnya perubahan modal atau susunan pengurus, yang bila terjadi bisa menyentuh pos seperti ekuitas atau jumlah saham beredar perseroan. Investor perlu mencermati bahwa hak hadir dan hak suara dalam rapat ini hanya berlaku bagi pemegang saham yang tercatat per 16 Desember 2026, sehingga kepemilikan yang dibeli setelah tanggal itu tidak ikut menentukan keputusan rapat. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 17 Desember 2026, karena dokumen itu baru akan mengungkap agenda sesungguhnya sebelum RUPSLB berlangsung pada 8 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "RUPSLB BPFI digelar di Chase Plaza, Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "waran-terstruktur-dr-seri-38-berakhir-21-des-delisting-22-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR Seri 38 Berakhir 21 Des, [Delisting] 22 Des",
+  "deck": "Sepuluh seri waran terstruktur terbitan RHB Sekuritas (DR) berhenti diperdagangkan 16 Desember dan dilaksanakan otomatis 21 Desember 2026, lalu didelisting sehari setelahnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T10:39:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_DR_E019_ccc9682a-56f7-40e4-a717-579a115bb063-20261202103923.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "waran terstruktur",
+   "RHB Sekuritas",
+   "delisting"
+  ],
+  "body": [
+   "RHB Sekuritas Indonesia (DR) mengumumkan jadwal berakhirnya waran terstruktur penerbitan ke-38 yang pertama kali tercatat di bursa pada 18 Juni 2026. Ada sepuluh seri waran, semuanya tipe call, yang mengacu pada saham TPIA, CBDK, DEWA, GGRM, HRTA, SIDO, ESSA, ELSA, MEDC, dan BUMI. Rincian harga pelaksanaan dan rasio pelaksanaan masing-masing: TPIADRCZ6A harga 3.320 rasio 20, CBDKDRCZ6A harga 4.340 rasio 8, DEWADRCZ6A harga 376 rasio 4, GGRMDRCZ6A harga 16.411 rasio 23,75, HRTADRCZ6A harga 2.230 rasio 12, SIDODRCZ6A harga 417 rasio 0,9695, ESSADRCZ6A harga 692 rasio 2,2903, ELSADRCZ6A harga 630 rasio 3, MEDCDRCZ6A harga 1.300 rasio 5, dan BUMIDRCZ6A harga 190 rasio 2.",
+   "Jadwalnya berurutan begini: hari dan waktu terakhir perdagangan jatuh pada Rabu, 16 Desember 2026 pukul 16.00 WIB. Sehari setelahnya, Kamis 17 Desember 2026, perdagangan seluruh seri waran ini dihentikan sampai tanggal pelaksanaan. Tanggal pelaksanaan otomatis ditetapkan Senin, 21 Desember 2026 pukul 09.00 WIB, dan sehari setelah itu, Selasa 22 Desember 2026 pukul 09.00 WIB, seluruh seri waran ini resmi dicoret dari daftar efek bursa.",
+   "Penyelesaian seluruhnya dilakukan secara tunai, bukan dengan penyerahan saham. Untuk warran call seperti ini, jumlah yang dibayar dihitung dari jumlah waran yang dipegang dikali selisih antara harga penyelesaian dan harga pelaksanaan, lalu dibagi rasio pelaksanaan. Kalau selisih itu nol atau negatif pada tanggal pelaksanaan, waran otomatis berakhir tanpa nilai dan pemegang tidak perlu membayar apa pun tambahan. Jika ada dana yang harus dibayarkan, RHB Sekuritas akan menyalurkannya melalui KPEI ke KSEI, yang kemudian meneruskannya ke rekening partisipan pemegang waran paling lambat tiga hari bursa setelah 21 Desember 2026."
+  ],
+  "fotoAdegan": "Exterior view of modern glass skyscrapers in Jakarta's SCBD financial district, busy street traffic below, late afternoon light",
+  "takeaway": "Pengumuman ini netral bagi RHB Sekuritas Indonesia selaku penerbit, karena jatuh temponya mengikuti jadwal baku yang sudah ditetapkan sejak waran ini diterbitkan pada Juni 2026, bukan keputusan bisnis baru dari perusahaan. Yang perlu diperhatikan adalah sisi arus kas RHB sebagai penerbit: kalau pada tanggal pelaksanaan harga saham acuan berada di atas harga pelaksanaan untuk salah satu dari sepuluh seri ini, RHB wajib membayar selisihnya secara tunai ke seluruh pemegang waran seri tersebut, sehingga ada potensi kas keluar yang besarnya baru pasti pada hari H. Bagi pemegang waran, yang menentukan adalah harga penyelesaian pada 21 Desember 2026 itu sendiri, karena dari situ baru bisa dihitung apakah mereka menerima pembayaran atau waran tersebut berakhir tanpa nilai. Yang perlu dipantau selanjutnya adalah penghentian perdagangan yang efektif mulai 17 Desember 2026, dan realisasi pembayaran dana penyelesaian ke rekening pemegang dalam tiga hari bursa setelah tanggal pelaksanaan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Hari dan waktu terakhir perdagangan waran terstruktur seri 38"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Mulai penghentian perdagangan waran terstruktur seri 38"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal pelaksanaan otomatis waran terstruktur seri 38"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Delisting waran terstruktur seri 38 dari bursa"
+   }
+  ]
  },
  {
   "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
@@ -8968,8 +9136,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bsim-1-desember-laba-9m26-turun-14-9",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BSIM 1 Desember: [Laba] 9M26 Turun 14,9%",
-  "deck": "Materi Public Expose Tahunan Bank Sinarmas memuat kinerja 9 bulan 2026: laba sebelum pajak turun 14,92% jadi Rp320 miliar akibat tekanan margin bunga, meski kualitas kredit membaik.",
+  "title": "Public Expose BSIM 1 Desember: [Right Issue] Belum Direncanakan",
+  "deck": "Bank Sinarmas menggelar Public Expose Tahunan 2026 pada 1 Desember, dihadiri 82 investor. Manajemen tegaskan belum ada rencana right issue atau akuisisi bank lain, fokus tetap pertumbuhan organik.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T15:41:43",
@@ -8980,24 +9148,34 @@ var ARTICLES = [
    "BSIM",
    "Bank Sinarmas",
    "Public Expose",
-   "Laba Bank"
+   "Right Issue"
   ],
   "body": [
-   "PT Bank Sinarmas Tbk (BSIM) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, dengan presentasi yang dijadwalkan dipaparkan di Jakarta pada 1 Desember 2026. Materi tersebut memuat kinerja konsolidasi per September 2026 (9M26), di mana laba sebelum pajak tercatat Rp320 miliar, turun 14,92 persen secara tahunan, yang menurut materi itu dipengaruhi kompresi margin bunga bersih dan penurunan pendapatan non-bunga.",
-   "Total aset konsolidasi BSIM tercatat Rp59,48 triliun, naik 6,70 persen dari setahun sebelumnya dan 2,12 persen dari akhir 2025, didorong ekspansi kredit serta penempatan pada surat berharga dan repo. Baki debet kredit naik menjadi Rp13,51 triliun. Sebaliknya, dana pihak ketiga turun ke Rp44,48 triliun, turun 5,41 persen dari akhir 2025, karena bank menyesuaikan portofolio deposito berjangka untuk menekan biaya dana. Pendapatan bunga bersih turun 12,88 persen jadi Rp1.332 miliar, sebab pendapatan bunga turun 1,13 persen sementara beban bunga justru naik 22,14 persen. Pendapatan non-bunga ikut terkoreksi 4,59 persen menjadi Rp1.220 miliar, terutama karena berkurangnya penerimaan dari kredit yang sudah dihapusbukukan. Di sisi beban, biaya operasional berhasil ditekan 5,09 persen menjadi Rp2.413 miliar, ditopang penurunan beban premi asuransi kredit.",
-   "Dari sisi rasio keuangan, margin bunga bersih (NIM) turun dari 4,33 persen pada akhir 2025 menjadi 3,46 persen pada September 2026. Rasio kecukupan modal (CAR) turun dari 33,55 persen menjadi 29,74 persen namun masih jauh di atas batas minimum regulator. Kredit bermasalah (NPL) gross justru membaik ke 1,41 persen dari 1,47 persen, dan rasio kredit terhadap dana pihak ketiga (LDR) naik ke 30,27 persen. Total ekuitas tercatat Rp8,476 triliun dengan kapitalisasi pasar Rp18,152 triliun. Materi itu juga memuat jaringan 316 kantor, 777 unit ATM, 6.461 karyawan, serta lebih dari 1,6 juta nasabah. Komposisi pemegang saham tetap didominasi PT Sinar Mas Multiartha Tbk dengan 59,99 persen, sisanya 40,01 persen milik publik. Anak usaha, PT Bank Nano Syariah, mencatat total aset Rp9,785 triliun dan laba sebelum pajak Rp92 miliar."
+   "Bank Sinarmas Tbk (BSIM) melaporkan kepada Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah terlaksana pada Selasa, 1 Desember 2026, pukul 13.35 hingga 14.14 WIB di The Grand Mansion Menteng, Jakarta Pusat, dengan 82 investor hadir secara langsung. Perseroan diwakili Direktur Lending & Wholesale Banking Ekajaya Ongny Putra dan Direktur Consumer Business Enny Kamal, yang memaparkan kinerja hingga September 2026 serta menjawab pertanyaan investor.",
+   "Dalam sesi tanya jawab, investor menanyakan apakah Bank Sinarmas berencana menaikkan kategori kelompok bank lewat aksi korporasi seperti right issue atau penerbitan saham baru, penambahan modal, maupun akuisisi bank lain. Manajemen menjawab belum ada rencana ke arah itu dan memilih fokus pada pertumbuhan organik melalui akumulasi laba, dengan bersandar pada rasio kecukupan modal (CAR), yaitu ukuran ketahanan modal bank terhadap risiko kerugian, yang tercatat 29,74 persen per September 2026, jauh di atas batas minimum yang diwajibkan otoritas.",
+   "Soal pemberdayaan usaha kecil, manajemen mengungkap pembiayaan untuk sektor UMKM atau usaha mikro, kecil, dan menengah menyumbang 18,78 persen dari total portofolio kredit Bank Sinarmas, setara Rp2,5 triliun, disalurkan lewat produk Simas KUR dan Simas KUK di berbagai kantor cabang dan kantor layanan mikro.",
+   "Laporan pelaksanaan ini menyusul materi yang sebelumnya disampaikan Bank Sinarmas pada 23 November 2026, berisi kinerja 9 bulan 2026. Laba sebelum pajak tercatat Rp320 miliar, turun 14,92 persen secara tahunan akibat tekanan margin bunga bersih yang menipis dari 4,33 persen menjadi 3,46 persen, meski kualitas kredit justru membaik dengan rasio kredit bermasalah turun ke 1,41 persen dari 1,47 persen. Total aset konsolidasi tercatat Rp59,48 triliun."
   ],
   "fotoAdegan": "Interior of a modern Indonesian bank branch with tellers assisting customers at counters, soft morning light through windows",
-  "takeaway": "Laporan ini condong negatif bagi BSIM karena laba sebelum pajak turun 14,92 persen secara tahunan menjadi Rp320 miliar, dan penurunan itu berasal dari pos inti perbankan, bukan sekadar beban satu kali. Yang tersentuh adalah margin bunga bersih, yaitu selisih antara bunga yang diterima bank dari kredit dan bunga yang dibayarkan ke nasabah penyimpan dana, yang menipis dari 4,33 persen jadi 3,46 persen dalam sembilan bulan, sinyal bahwa biaya dana naik lebih cepat dari pendapatan bunga. Di sisi lain kualitas kredit justru membaik, tercermin dari rasio kredit bermasalah yang turun ke 1,41 persen, dan modal bank masih jauh di atas batas minimum otoritas meski ikut turun dari 33,55 persen ke 29,74 persen. Pelaku pasar perlu menimbang dua arah ini bersamaan, penurunan laba yang nyata namun bukan karena kualitas aset memburuk. Yang perlu dipantau berikutnya adalah sesi pemaparan publik yang dijadwalkan 1 Desember 2026 beserta laporan kinerja kuartal keempat, untuk melihat apakah tekanan margin bunga ini berlanjut atau mulai mereda.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan pelaksanaan Public Expose ini condong netral bagi BSIM, karena isinya sebatas konfirmasi bahwa paparan kinerja sudah berlangsung sesuai rencana dan pernyataan manajemen bahwa belum ada rencana aksi korporasi, bukan angka keuangan baru yang mengubah gambaran kinerja. Yang tersentuh adalah potensi jumlah saham beredar, karena kepastian tidak adanya right issue atau penambahan modal dalam waktu dekat berarti belum ada ancaman pengenceran laba per saham bagi pemegang saham yang sudah ada, sementara rasio kecukupan modal 29,74 persen menunjukkan bank masih punya ruang modal tanpa perlu menambah saham baru. Pelaku pasar tetap perlu mencermati bahwa tekanan pada margin bunga bersih yang membuat laba 9M26 turun 14,92 persen, seperti dilaporkan sebelumnya, belum tersentuh oleh dokumen ini. Yang dipantau berikutnya adalah laporan kinerja kuartal keempat 2026, serta apakah evaluasi berkala manajemen terhadap kebutuhan permodalan yang disebut dalam sesi tanya jawab ini akan berubah jadi rencana konkret.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-01",
-    "acara": "Paparan Public Expose Tahunan 2026 Bank Sinarmas"
+    "acara": "Public Expose Tahunan 2026 Bank Sinarmas terlaksana"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T11:07:11",
+    "ringkas": "Public Expose BSIM terlaksana 1 Desember dengan 82 investor hadir, manajemen tegaskan belum ada rencana right issue atau akuisisi bank lain.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BSIM_E003_15911eea-aaeb-413e-b87a-48fee7973f8c-20261202110713.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-02T11:07:11"
  },
  {
   "slug": "public-expose-bbkp-30-november-rugi-rp197-miliar-di-9m26",

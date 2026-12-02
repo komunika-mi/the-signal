@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "BMRI Siapkan Rp1 Triliun untuk [Pelunasan] Obligasi 29 Desember",
+  "deck": "Bank Mandiri menyatakan telah menyiapkan dana Rp1 triliun untuk melunasi pokok Obligasi Keberlanjutan Berkelanjutan I Tahap I 2025 Seri A yang jatuh tempo 29 Desember 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMRI",
+   "Bank Mandiri",
+   "obligasi",
+   "pembayaran utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BMRI_E019_f282f8f3-28ed-4697-bdaa-dd53a8c10364-20261202175122.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo",
   "category": "BUMN",
   "title": "Pupuk Indonesia Buka [Demplot] Pertanian Modern di Kulon Progo",
@@ -91,6 +107,86 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kadi-inisiasi-penyelidikan-sunset-review-antidumping-impor-polyester-staple-fiber-asal-india-tiongkok-dan-taiwan",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "direktur-operasional-futr-mundur-rupslb-digelar-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direktur Operasional FUTR Mundur, [RUPSLB] Digelar 14 Desember",
+  "deck": "Dana Wijaya mengajukan pengunduran diri dari jabatan Direktur Operasional FUTR, keputusan akhir ditentukan RUPSLB 14 Desember 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FUTR",
+   "pergantian direksi",
+   "RUPSLB",
+   "Direktur Operasional"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_FUTR_E019_cec53ac4-42cc-4585-bfc4-297f7123787b-20261202170757.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tama-akui-pinjaman-pengendali-rp142-23-m-belum-diungkap",
+  "category": "Aksi Korporasi",
+  "title": "TAMA Akui Pinjaman Pengendali Rp142,23 M Belum [Diungkap]",
+  "deck": "TAMA akui pinjaman Rp142,23 miliar dari pengendali LTA belum diungkap sesuai aturan, sementara dana divestasi aset Rp84,22 miliar ke PNM kini diarahkan untuk melunasi utang tersebut.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAMA",
+   "Lancartama Sejati",
+   "transaksi afiliasi",
+   "divestasi aset"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TAMA_E023A_841d8605-755b-4be9-aad0-b2fdda3fedc9-20261202170255.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mtmh-dematerialisasi-saham-warkat-wajib-dikonversi-tenggat-2030",
+  "category": "Aksi Korporasi",
+  "title": "MTMH: [Dematerialisasi] Saham Warkat Wajib Dikonversi, Tenggat 2030",
+  "deck": "PT Murni Sadar Tbk mewajibkan pemegang saham berbentuk warkat mengonversi sahamnya ke bentuk elektronik sebelum 6 Mei 2030, sesuai POJK No. 9/2025.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTMH",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MTMH_E019_713de3ea-6bad-4b56-9583-da66c89a71ab-20261202165905.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mina-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "MINA: Tak Ada Info Material Soal [Volatilitas] Saham ke Bursa",
+  "deck": "Sanurhasta Mitra menjawab permintaan penjelasan BEI atas volatilitas sahamnya, menyatakan tidak ada fakta material maupun rencana korporasi yang belum diungkap.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MINA",
+   "Sanurhasta Mitra",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MINA_E023A_b5a0238b-25f4-4aba-b2fd-315002151fa5-20261202163954.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-swat-8-januari-2027-cut-off-pemegang-saham-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SWAT 8 Januari 2027: [Cut-off] Pemegang Saham 16 Desember",
+  "deck": "PT Sriwahana Adityakarta Tbk (SWAT) menjadwalkan RUPSLB pada 8 Januari 2027 di Hotel Aston Surakarta, dengan batas pencatatan pemegang saham pada 16 Desember 2026 untuk menentukan hak suara.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SWAT",
+   "RUPSLB",
+   "RUPS",
+   "Sriwahana Adityakarta"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SWAT_E001_3659932f-e16c-466b-b86e-edd6fdb3fe91-20261202163050.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "jasa-marga-raih-6-penghargaan-inovasi-nasional",
@@ -6410,102 +6506,6 @@ var ARTICLES = [
    "Bank Mandiri"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_DGWG_E025B_a343e29e-34c0-4d04-a874-e5cd617e10df-20261123195725.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jaminan-perusahaan-dgwg-rp60-m-ke-bank-danamon-untuk-anak-usaha-fit",
-  "category": "Aksi Korporasi",
-  "title": "Jaminan Perusahaan DGWG Rp60 M ke [Bank Danamon] untuk Anak Usaha FIT",
-  "deck": "DGWG memberi jaminan perusahaan hingga Rp60 miliar ke Bank Danamon untuk mendukung fasilitas modal kerja anak usahanya, PT Fertilizer Inti Technology.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGWG",
-   "jaminan perusahaan",
-   "transaksi afiliasi",
-   "Bank Danamon"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_DGWG_E025B_0f397381-f7fd-4aa4-a3e2-e192ecfd14d9-20261123195612.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nano-public-expose-26-november-pendapatan-430-laba-rp3-25-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose NANO 26 November: Direksi Akui [Margin] Laba Tipis",
-  "deck": "Laporan hasil Public Expose 26 November: direksi NANO akui margin laba bersih masih jadi PR, sementara angka laba neto dalam sesi tanya jawab berbeda dari materi resmi sebelumnya.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NANO",
-   "Public Expose",
-   "Laba Bersih",
-   "Margin"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_NANO_E003_5387254d-825c-4dd9-bfb2-940d69d6278f-20261123195014.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-uni-eropa-teken-ieu-cepa-berlaku-sementara-2027",
-  "category": "Global",
-  "title": "RI-Uni Eropa Teken [IEU-CEPA], Berlaku Sementara 2027",
-  "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan perjanjian investasi di Brussels, membuka tarif nol persen untuk 90,4 persen produk Indonesia ke pasar 450 juta penduduk Eropa.",
-  "date": "23 November 2026",
-  "image": "assets/img/20-produk-umkm-kurasi-kemendag-masuk-jaringan-indogrosir.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "perdagangan",
-   "investasi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7242/menko-airlangga-bertemu-komisioner-perdagangan-komisi-eropa-matangkan-penandatanganan-dan-implementasi-ieu-cepa",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "obligasi-mbma-tahap-vi-rampung-terbit-rp600-9-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi MBMA Tahap VI Rampung: [Terbit] Rp600,9 Miliar",
-  "deck": "Penawaran Obligasi Berkelanjutan I Tahap VI MBMA resmi ditutup dengan total Rp600,905 miliar diterbitkan dalam tiga seri berbunga 9-10,75 persen.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MBMA",
-   "Obligasi",
-   "Merdeka Battery Materials",
-   "Pasar Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_MBMA_E019_f28b96f8-25fe-409b-b3c1-a856e91be251-20261123193543.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgik-realisasi-400-2-juta-saham-treasuri-dialihkan-ke-gdk",
-  "category": "Aksi Korporasi",
-  "title": "DGIK: [Realisasi] 400,2 Juta Saham Treasuri Dialihkan ke GDK",
-  "deck": "DGIK merampungkan penjualan 400.214.500 saham treasuri kepada pengendali GDK pada 19 November 2026, menuntaskan rencana yang diumumkan 4 November.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGIK",
-   "saham treasuri",
-   "Global Dinamika Kencana",
-   "struktur permodalan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_DGIK_E019_d40ae391-454e-4ee5-82f4-f2c0bbb27767-20261123193206.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-toba-19-november-perubahan-kovenan-rasio-keuangan-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPO TOBA 19 November: [Perubahan] Kovenan Rasio Keuangan Disetujui",
-  "deck": "RUPO pemegang obligasi TOBA menyetujui perubahan kovenan rasio keuangan dan penggunaan dana, didukung 99,79 persen suara pada 19 November 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "RUPO",
-   "obligasi",
-   "TBS Energi Utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_TOBA_E019_22868d16-744c-4c91-94ac-91d65f07c03b-20261123191506.pdf",
   "sourceLabel": "IDX"
  }
 ];

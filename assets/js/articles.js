@@ -3,6 +3,38 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "BMRI Siapkan Rp1 Triliun untuk [Pelunasan] Obligasi 29 Desember",
+  "deck": "Bank Mandiri menyatakan telah menyiapkan dana Rp1 triliun untuk melunasi pokok Obligasi Keberlanjutan Berkelanjutan I Tahap I 2025 Seri A yang jatuh tempo 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T17:51:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BMRI_E019_f282f8f3-28ed-4697-bdaa-dd53a8c10364-20261202175122.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMRI",
+  "tags": [
+   "BMRI",
+   "Bank Mandiri",
+   "obligasi",
+   "pembayaran utang"
+  ],
+  "body": [
+   "PT Bank Mandiri (Persero) Tbk menyampaikan keterbukaan informasi kepada Bursa Efek Indonesia pada 2 Desember 2026 bahwa Obligasi Keberlanjutan Berkelanjutan I Bank Mandiri Tahap I Tahun 2025 Seri A, dengan nilai pokok Rp1 triliun, akan jatuh tempo pada 29 Desember 2026. Perseroan menyatakan telah menyiapkan dana untuk membayar seluruh pokok obligasi tersebut senilai Rp1 triliun pada tanggal jatuh tempo itu.",
+   "Dalam laporan yang ditandatangani Adhika Vista, Senior Vice President Corporate Secretary Group Bank Mandiri, perseroan tidak mencantumkan rincian dampak kejadian ini terhadap operasional, hukum, kondisi keuangan, atau kelangsungan usaha perusahaan, kolom tersebut dikosongkan dalam dokumen resmi. Surat yang menjadi lampiran laporan ini sebelumnya juga telah dikirimkan kepada manajemen Bursa Efek Indonesia oleh Corporate Secretary Group Bank Mandiri sebagai bentuk kepatuhan atas keterbukaan informasi obligasi yang akan lunas."
+  ],
+  "fotoAdegan": "Exterior view of a tall modern bank office tower in Jakarta's business district at dusk, with city traffic in foreground.",
+  "takeaway": "Laporan ini cenderung netral bagi pemegang saham karena isinya sekadar konfirmasi rutin bahwa Bank Mandiri sudah menyiapkan dana untuk membayar utang yang memang sudah terjadwal, bukan kejutan atau tambahan risiko baru. Yang tersentuh di sini adalah arus kas dan beban liabilitas bank, yakni dana tunai sebesar Rp1 triliun yang akan keluar untuk melunasi obligasi, sehingga total utang obligasi perseroan berkurang sebesar itu begitu pembayaran dilakukan. Pelaku pasar biasanya memperhatikan pos ini karena kemampuan bank membayar kewajiban jatuh tempo tepat waktu adalah indikator kesehatan likuiditasnya. Yang perlu dipantau selanjutnya adalah apakah pembayaran pokok Rp1 triliun ini benar-benar terealisasi pada tanggal jatuh tempo, yaitu 29 Desember 2026, karena keterlambatan pembayaran obligasi oleh bank sebesar Bank Mandiri akan menjadi sinyal yang jauh lebih serius dibanding laporan kesiapan dana ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Jatuh tempo pembayaran pokok Obligasi Berkelanjutan I Tahap I 2025 Seri A"
+   }
+  ]
+ },
+ {
   "slug": "pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo",
   "category": "BUMN",
   "title": "Pupuk Indonesia Buka [Demplot] Pertanian Modern di Kulon Progo",
@@ -139,6 +171,187 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah KADI resmi membuka penyelidikan ulang untuk menentukan apakah bea masuk tambahan atas serat polyester dari India, Tiongkok, dan Taiwan, yang sudah berlaku sejak 2022, masih perlu dipertahankan. Yang terdampak adalah produsen serat sintetis dalam negeri seperti Indorama dan Tifico yang mengajukan permohonan ini, berhadapan dengan importir dan pabrik tekstil yang memakai PSF impor sebagai bahan baku kain. Data yang disodorkan KADI sendiri menunjukkan impor PSF dari ketiga negara itu justru melonjak 71,28 persen dalam setahun terakhir, lebih cepat dari kenaikan total impor PSF yang 48,16 persen, padahal bea masuk tambahan sudah berjalan empat tahun. Pola ini mengarah ke kemungkinan bea masuk dipertahankan atau diperberat, karena data menunjukkan bea yang berlaku sekarang belum cukup membendung impor dari tiga negara itu. Yang akan memastikan arah ini adalah hasil penyelidikan yang menurut PP Nomor 39 Tahun 2026 memakan waktu 12 bulan, sehingga keputusan baru diperkirakan keluar sekitar akhir 2027."
+ },
+ {
+  "slug": "direktur-operasional-futr-mundur-rupslb-digelar-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direktur Operasional FUTR Mundur, [RUPSLB] Digelar 14 Desember",
+  "deck": "Dana Wijaya mengajukan pengunduran diri dari jabatan Direktur Operasional FUTR, keputusan akhir ditentukan RUPSLB 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T17:07:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_FUTR_E019_cec53ac4-42cc-4585-bfc4-297f7123787b-20261202170757.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FUTR",
+  "tags": [
+   "FUTR",
+   "pergantian direksi",
+   "RUPSLB",
+   "Direktur Operasional"
+  ],
+  "body": [
+   "PT Futura Energi Global Tbk (FUTR) mengumumkan bahwa pada 30 November 2026 perseroan menerima surat pengunduran diri dari Dana Wijaya selaku Direktur Operasional. Dalam suratnya, Dana Wijaya menyebut keputusannya diambil setelah mempertimbangkan arah pengembangan usaha perseroan ke depan, termasuk penyesuaian susunan direksi agar selaras dengan kebutuhan organisasi, serta untuk mencurahkan waktu pada komitmen profesional lain yang menjadi tanggung jawabnya.",
+   "Pengunduran diri ini belum langsung berlaku. Sesuai suratnya, Dana Wijaya menyatakan keputusannya baru efektif sejak ditutupnya Rapat Umum Pemegang Saham yang menyetujui permohonan tersebut. Mengacu pada Pasal 8 POJK No. 33/POJK.04/2014, permohonan ini akan dimintakan keputusan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan 14 Desember 2026. Sampai tanggal itu, Dana Wijaya tetap menjalankan tugas dan tanggung jawabnya sebagai Direktur Operasional.",
+   "Perseroan menyatakan pengunduran diri ini tidak menimbulkan dampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha FUTR. Dokumen tidak menyebut nama calon pengganti Dana Wijaya di posisi Direktur Operasional."
+  ],
+  "fotoAdegan": "Empty boardroom with rows of chairs around a long table in a modern Jakarta office, soft morning light through glass windows",
+  "takeaway": "Laporan ini netral bagi FUTR: ini pergantian satu posisi direksi dengan alasan yang bersifat umum, yakni penyesuaian susunan direksi dan prioritas profesional lain, tanpa indikasi konflik internal atau masalah keuangan yang dipicu oleh kepergiannya. Yang tersentuh di sini bukan angka keuangan seperti laba atau arus kas, melainkan susunan manajemen, yang penting diperhatikan investor karena Direktur Operasional biasanya memegang kendali atas jalannya kegiatan usaha sehari-hari, dan kekosongan posisi ini bisa menunda eksekusi rencana bisnis sampai ada pengganti yang jelas. Perseroan sendiri menegaskan tidak ada dampak material terhadap operasional, hukum, keuangan, maupun kelangsungan usaha, meski klaim semacam ini wajar muncul di setiap laporan serupa dan bukan jaminan. Yang perlu dipantau adalah RUPSLB pada 14 Desember 2026, yaitu forum pemegang saham yang akan memutuskan apakah pengunduran diri Dana Wijaya disetujui, serta apakah perseroan sudah menyiapkan nama pengganti untuk posisi Direktur Operasional pada saat itu.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Tanggal surat pengunduran diri Direktur Operasional diterima"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "RUPSLB memutuskan permohonan pengunduran diri"
+   }
+  ]
+ },
+ {
+  "slug": "tama-akui-pinjaman-pengendali-rp142-23-m-belum-diungkap",
+  "category": "Aksi Korporasi",
+  "title": "TAMA Akui Pinjaman Pengendali Rp142,23 M Belum [Diungkap]",
+  "deck": "TAMA akui pinjaman Rp142,23 miliar dari pengendali LTA belum diungkap sesuai aturan, sementara dana divestasi aset Rp84,22 miliar ke PNM kini diarahkan untuk melunasi utang tersebut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T17:02:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TAMA_E023A_841d8605-755b-4be9-aad0-b2fdda3fedc9-20261202170255.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAMA",
+  "tags": [
+   "TAMA",
+   "Lancartama Sejati",
+   "transaksi afiliasi",
+   "divestasi aset"
+  ],
+  "body": [
+   "PT Lancartama Sejati Tbk (TAMA) menyampaikan surat tanggapan tertanggal 1 Desember 2026 kepada Bursa Efek Indonesia atas permintaan penjelasan BEI No. S-14707/BEI.PP2/11-2026. Perseroan menegaskan rencana pengambilalihan sahamnya oleh PT Dana Berguna Sejahtera (DBS) masih dalam tahap pembahasan. Komitmen eksklusivitas dalam Kesepakatan Awal tanggal 6 Mei 2026 antara pemegang saham pengendali PT Lancartama Tirta Anggara (LTA) dan DBS berlaku sampai penandatanganan perjanjian jual beli saham atau periode lain yang disepakati kedua pihak. Perseroan juga mengungkapkan bahwa keputusan menjadikan divestasi aset ke PT Permana Namma Mulia (PNM) bukan sebagai syarat bagi rencana DBS itu ternyata tidak pernah disepakati secara tertulis, dan tidak ada syarat lain yang mengikat rencana pengambilalihan tersebut.",
+   "Soal divestasi aset properti ke PNM senilai Rp84.216.982.000, Perseroan menjelaskan harga itu mengacu pada nilai Pendekatan Pendapatan dari penilai independen KJPP Kusno Raharjo & Rekan sebesar Rp84.215.000.000, bukan nilai rekonsiliasi Rp75.723.800.000, karena objek berupa ruko kantor dinilai cukup memakai satu pendekatan. Opini kewajaran dari KJPP Syarif, Endang & Rekan tetap menyatakan transaksi wajar karena selisihnya hanya 0,0024 persen dari nilai pasar, jauh di bawah ambang toleransi 7,5 persen yang diatur OJK. Dengan nilai tercatat aset Rp77,56 miliar per 30 Juni 2026, Perseroan memperkirakan untung pelepasan aset sekitar Rp6,66 miliar sebelum pajak dan biaya transaksi. Namun proyeksi pendapatan yang jadi dasar opini kewajaran itu meminta pendapatan kuartal IV 2026 sekitar Rp11,2 miliar, sementara realisasi pendapatan Perseroan sampai akhir November 2026 baru mencapai Rp6,2 miliar.",
+   "Perseroan juga mengubah rencana penggunaan dana hasil divestasi. Semula, sesuai keterbukaan informasi 7 Mei 2026, dana itu untuk melunasi utang bank, tetapi utang bank sudah dilunasi sejak Juni 2026 memakai pinjaman dari pihak berelasi. Kini seluruh dana Rp84,22 miliar direncanakan untuk membayar sebagian pinjaman kepada LTA, yang saldonya tercatat Rp142,23 miliar per 30 September 2026, sehingga akan tersisa sekitar Rp58,01 miliar. Perseroan mengakui pinjaman dari LTA berdasarkan Surat Perjanjian Utang-Piutang No. 002/LTA/V/2026 bernilai pokok Rp140.003.722.934, berbunga 0,5 persen per tahun, tanpa jaminan, dan berjangka waktu sampai 26 Mei 2027. Mengingat LTA menguasai 50,33 persen saham TAMA dan nilai pinjaman mencapai sekitar 169 persen dari total aset Perseroan per 30 Juni 2026, Perseroan mengakui pengungkapan transaksi ini di laporan keuangan belum memadai dan sedang mengevaluasi apakah dibutuhkan persetujuan RUPSLB.",
+   "Di luar urusan divestasi, Perseroan juga menjawab rencana penambahan dua lini usaha baru, yaitu usaha holding (Rp151,75 miliar ditambah modal kerja Rp3,5 miliar) dan usaha penyedia jasa internet berbasis fiber optic untuk 100.000 homepass di Jabodetabek dan Batam (Rp67,45 miliar ditambah modal kerja Rp0,5 miliar). Investasi itu direncanakan dibiayai 30 persen dari kredit investasi perbankan dan 70 persen dari pinjaman pemegang saham tambahan, padahal total aset Perseroan saat ini hanya Rp81,38 miliar."
+  ],
+  "fotoAdegan": "Workers installing fiber optic cables along an urban street at dusk, cherry picker truck, bundled cable spools",
+  "takeaway": "Laporan ini condong negatif bagi TAMA karena Perseroan sendiri mengakui pinjaman dari pemegang saham pengendalinya, LTA, senilai Rp142,23 miliar atau sekitar 169 persen dari total asetnya, belum diungkapkan secara memadai sesuai aturan OJK dan berpotensi butuh persetujuan RUPS yang belum pernah diminta. Yang tersentuh adalah struktur utang dan arus kas Perseroan: dana Rp84,22 miliar dari penjualan aset ke PNM tidak menambah kas bersih karena langsung dipakai membayar utang ke pengendali, sementara realisasi pendapatan sampai akhir November 2026 baru Rp6,2 miliar, jauh dari sekitar Rp11,2 miliar yang dibutuhkan di kuartal IV untuk menopang asumsi di balik opini kewajaran transaksi ini. Yang perlu dipantau adalah jatuh tempo pinjaman dari LTA pada 26 Mei 2027, serta apakah Perseroan benar memperbaiki pengungkapan transaksi berelasi ini dan meminta persetujuan RUPSLB sebelum rencana pengambilalihan saham oleh DBS dan ekspansi dua lini usaha baru senilai total lebih dari Rp200 miliar itu berlanjut.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-05-26",
+    "acara": "Jatuh tempo pinjaman dari pemegang saham pengendali LTA"
+   }
+  ]
+ },
+ {
+  "slug": "mtmh-dematerialisasi-saham-warkat-wajib-dikonversi-tenggat-2030",
+  "category": "Aksi Korporasi",
+  "title": "MTMH: [Dematerialisasi] Saham Warkat Wajib Dikonversi, Tenggat 2030",
+  "deck": "PT Murni Sadar Tbk mewajibkan pemegang saham berbentuk warkat mengonversi sahamnya ke bentuk elektronik sebelum 6 Mei 2030, sesuai POJK No. 9/2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T16:59:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MTMH_E019_713de3ea-6bad-4b56-9583-da66c89a71ab-20261202165905.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTMH",
+  "tags": [
+   "MTMH",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "OJK"
+  ],
+  "body": [
+   "PT Murni Sadar Tbk (MTMH), emiten pengelola Rumah Sakit Murni Teguh di Medan, mengumumkan kepada pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS) untuk segera mengurus dematerialisasi, yakni konversi dari bukti kepemilikan fisik menjadi catatan elektronik. Pengumuman per 2 Desember 2026 ini mengacu pada Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset Yang Tidak Diklaim di Pasar Modal, yang mewajibkan seluruh perusahaan terbuka menerbitkan saham tanpa warkat. Batas waktunya lima tahun sejak regulasi itu berlaku pada 6 Mei 2025, atau tepatnya sampai 6 Mei 2030.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST milik KSEI dengan biaya sesuai jumlah saham yang dikonversi. Bagi yang belum memiliki sub rekening tersebut, pengurusan dilakukan langsung ke Biro Administrasi Efek (BAE) perseroan, PT Adimitra Jasa Korpora di Kirana Boutique Office, Kelapa Gading, Jakarta Utara, dengan menyerahkan SKS asli, salinan KTP ber-NIK terbaru atau paspor, salinan NPWP, alamat email dan nomor telepon, serta membayar biaya dematerialisasi. BAE akan menerbitkan Single Investor Identification (SID) dan keterangan keabsahan kepemilikan saham dalam dua hari kerja setelah dokumen diterima lengkap.",
+   "Dokumen ini juga menegaskan konsekuensi jika pemegang saham tidak bertindak. Setelah tenggat 6 Mei 2030, saham warkat yang belum dikonversi tidak bisa lagi diperjualbelikan baik di bursa maupun di luar bursa, dan akan dimasukkan ke kategori aset tidak diklaim yang dikelola pihak yang ditunjuk OJK, membuat SKS lama dinyatakan tidak berlaku. Pemegang saham atau ahli warisnya tetap punya hak mengajukan klaim kepemilikan, tetapi jendela waktunya baru dibuka pada 6 Mei 2035 dan berakhir 6 Mei 2065, dengan syarat menyerahkan SKS asli, identitas, NPWP, formulir penarikan, dan membayar biaya verifikasi."
+  ],
+  "fotoAdegan": "An office clerk sorting stacks of old paper share certificates into labeled folders, documents angled away, soft daylight",
+  "takeaway": "Laporan ini netral bagi penilaian fundamental MTMH karena isinya murni kepatuhan administratif terhadap aturan OJK yang berlaku untuk semua perusahaan terbuka, bukan cerminan kinerja atau keputusan bisnis perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, yang dipertaruhkan justru status hukum kepemilikan saham masing-masing pemegang saham warkat: kalau tidak dikonversi, sahamnya bisa terkunci dari perdagangan dan berisiko berpindah status menjadi aset tidak diklaim yang hanya bisa diklaim kembali lewat proses panjang. Pemegang saham MTMH yang masih memegang SKS fisik perlu memperhatikan tenggat dematerialisasi 6 Mei 2030, karena setelah itu sahamnya tidak bisa ditransaksikan sampai proses konversi selesai.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Tenggat akhir dematerialisasi saham warkat MTMH"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode klaim saham berstatus aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode klaim saham berstatus aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "mina-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "MINA: Tak Ada Info Material Soal [Volatilitas] Saham ke Bursa",
+  "deck": "Sanurhasta Mitra menjawab permintaan penjelasan BEI atas volatilitas sahamnya, menyatakan tidak ada fakta material maupun rencana korporasi yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T16:39:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MINA_E023A_b5a0238b-25f4-4aba-b2fd-315002151fa5-20261202163954.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MINA",
+  "tags": [
+   "MINA",
+   "Sanurhasta Mitra",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Sanurhasta Mitra Tbk. (MINA) menyampaikan jawaban resmi atas permintaan penjelasan Bursa Efek Indonesia (BEI) terkait volatilitas transaksi sahamnya. Surat BEI bernomor S-14159/BEI.PP2/11-2026 tertanggal 1 Desember 2026 itu dijawab Perseroan melalui surat Corporate Secretary bernomor 073/CS-MINA/XII/2026 tertanggal 2 Desember 2026, ditandatangani oleh Duddy Abdullah selaku Direktur.",
+   "Dalam jawabannya, Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi harga saham maupun keputusan investasi pemodal, baik berdasarkan aturan keterbukaan informasi OJK Nomor 31/POJK.04/2015 maupun ketentuan Peraturan Bursa Nomor I-E. Perseroan juga menyebut tidak mengetahui adanya aktivitas pemegang saham tertentu terkait kepemilikan saham sesuai aturan OJK soal laporan kepemilikan saham, dan menegaskan bahwa seluruh anggota Direksi dan Dewan Komisaris Perseroan sama sekali tidak memiliki saham di perusahaan, baik secara langsung maupun tidak langsung.",
+   "Terkait rencana ke depan, Perseroan menyatakan belum memiliki rencana tindakan korporasi dalam tiga bulan mendatang yang dapat berdampak pada status pencatatan sahamnya di Bursa. Perseroan juga mengonfirmasi kepada pemegang saham utamanya, dan hasilnya tidak ada rencana perubahan kepemilikan saham dalam waktu dekat. Jika ada perkembangan di kemudian hari, Perseroan berjanji akan menyampaikan keterbukaan informasi sesuai aturan yang berlaku."
+  ],
+  "fotoAdegan": "A tranquil Balinese hotel pool deck with palm trees and thatched umbrellas, soft morning light, no people in frame.",
+  "takeaway": "Catatan ini bersifat netral, karena surat ini sepenuhnya berisi penyangkalan bahwa ada hal fundamental baru di balik pergerakan harga saham MINA, tanpa ada data tambahan yang mengubah penilaian atas perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, jumlah saham beredar, atau laba per saham yang tersentuh dalam surat ini, isinya murni soal kepatuhan keterbukaan informasi setelah Bursa mencurigai pergerakan harga yang tidak biasa. Yang justru menarik perhatian pelaku pasar adalah pengakuan bahwa seluruh jajaran Direksi dan Komisaris tidak memegang satu pun saham Perseroan, sehingga insentif mereka tidak terkait langsung dengan naik turunnya harga saham di pasar. Yang perlu dipantau selanjutnya adalah apakah Bursa melanjutkan pengawasan atas pergerakan harga saham MINA atau mengambil langkah lanjutan, mengingat Perseroan sendiri belum mengungkap agenda atau tanggal aksi korporasi apa pun dalam waktu dekat.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-swat-8-januari-2027-cut-off-pemegang-saham-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SWAT 8 Januari 2027: [Cut-off] Pemegang Saham 16 Desember",
+  "deck": "PT Sriwahana Adityakarta Tbk (SWAT) menjadwalkan RUPSLB pada 8 Januari 2027 di Hotel Aston Surakarta, dengan batas pencatatan pemegang saham pada 16 Desember 2026 untuk menentukan hak suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T16:30:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SWAT_E001_3659932f-e16c-466b-b86e-edd6fdb3fe91-20261202163050.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SWAT",
+  "tags": [
+   "SWAT",
+   "RUPSLB",
+   "RUPS",
+   "Sriwahana Adityakarta"
+  ],
+  "body": [
+   "PT Sriwahana Adityakarta Tbk (SWAT) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 8 Januari 2027, pukul 10.00 hingga 11.30 WIB. Rapat akan digelar di Hotel Aston, Jalan Slamet Riyadi, Laweyan, Surakarta, Jawa Tengah. Pengumuman ini merujuk pada surat sebelumnya bernomor 0006/FIN/SWAT/XI/2026 dan dipublikasikan melalui situs e-RUPS eASY.KSEI, situs Bursa Efek Indonesia, serta situs resmi perusahaan pada 2 Desember 2026.",
+   "Perseroan menetapkan 16 Desember 2026 sebagai tanggal Daftar Pemegang Saham (DPS), yaitu batas pencatatan bagi pemegang saham yang berhak datang dan memberi suara dalam RUPSLB tersebut. Surat pemanggilan resmi, yang biasanya memuat agenda rinci rapat, dijadwalkan terbit sehari setelahnya, pada 17 Desember 2026. Rapat ini akan diselenggarakan dengan mekanisme e-Proxy dan e-Voting melalui platform eASY.KSEI, sehingga pemegang saham bisa memberi kuasa atau memberi suara secara elektronik tanpa harus hadir fisik di lokasi.",
+   "Dokumen pengumuman ini belum mencantumkan agenda atau mata acara yang akan dibahas dalam RUPSLB. Perincian agenda baru lazim dipublikasikan dalam surat pemanggilan resmi yang dijadwalkan terbit pada 17 Desember 2026, sehingga pemegang saham perlu menunggu dokumen tersebut untuk mengetahui keputusan apa yang akan diajukan ke rapat."
+  ],
+  "fotoAdegan": "Stacks of brown kraft paper rolls in a large industrial warehouse, forklift moving between aisles, dim factory lighting",
+  "takeaway": "Laporan ini netral bagi pemegang saham karena isinya baru sebatas jadwal RUPSLB, tanpa menyebutkan agenda atau keputusan apa pun yang akan diajukan dalam rapat. Yang perlu dipantau adalah apakah agenda RUPSLB nantinya menyentuh pos ekuitas, mengingat laporan kuartal III 2026 SWAT menunjukkan defisit ekuitas yang melebar menjadi Rp9,25 miliar. Ekuitas negatif berarti total kewajiban perusahaan sudah lebih besar daripada total asetnya, kondisi yang membuat pemegang saham perlu waspada terhadap kemungkinan penambahan modal baru atau restrukturisasi utang yang bisa menambah jumlah saham beredar dan mengecilkan laba per saham ke depan. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 17 Desember 2026 yang biasanya memuat agenda rinci, batas pencatatan pemegang saham pada 16 Desember 2026 bagi yang ingin memiliki hak suara, dan hasil keputusan RUPSLB itu sendiri pada 8 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Batas pencatatan pemegang saham (DPS) berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "RUPSLB digelar di Hotel Aston, Surakarta"
+   }
+  ]
  },
  {
   "slug": "jasa-marga-raih-6-penghargaan-inovasi-nasional",
@@ -22964,8 +23177,8 @@ var ARTICLES = [
  {
   "slug": "rupst-rupslb-tgra-28-desember-2026-jadwal-dps-1-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPST & RUPSLB TGRA 28 Desember 2026: [Jadwal] DPS 1 Desember",
-  "deck": "TGRA menjadwalkan RUPST tahun buku 2025 dan RUPSLB pada Senin, 28 Desember 2026, dengan pemegang saham per 1 Desember 2026 yang berhak hadir dan memberi suara.",
+  "title": "RUPSLB TGRA 28 Desember: [Private Placement] Rp210 Miliar Masuk Agenda",
+  "deck": "TGRA resmi mengumumkan agenda RUPSLB 28 Desember 2026: rencana private placement hingga Rp210 miliar dan penambahan modal dasar lewat 165 miliar saham seri B baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T14:29:21",
@@ -22974,34 +23187,44 @@ var ARTICLES = [
   "emiten": "TGRA",
   "tags": [
    "TGRA",
-   "RUPST",
    "RUPSLB",
-   "Terregra Asia Energy"
+   "Private Placement",
+   "RUPST"
   ],
   "body": [
-   "PT Terregra Asia Energy Tbk (TGRA) mengumumkan akan menggelar Rapat Umum Pemegang Saham Tahunan untuk tahun buku 2025 sekaligus Rapat Umum Pemegang Saham Luar Biasa pada Senin, 28 Desember 2026, pukul 10.00 WIB hingga selesai. Rapat akan berlangsung di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No. 1, Kecamatan Cilandak, Jakarta Selatan. Pengumuman ditandatangani oleh Chief Financial Officer TGRA, Daniel Tagu Dedo.",
-   "Perseroan menetapkan bahwa pihak yang berhak hadir atau diwakili dalam rapat adalah pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada Selasa, 1 Desember 2026 pukul 16.00 WIB, atau pemilik rekening efek di penitipan kolektif PT Kustodian Sentral Efek Indonesia pada penutupan perdagangan di tanggal yang sama. Sesuai Peraturan OJK Nomor 15/POJK.04/2020, surat panggilan resmi yang memuat mata acara rapat baru akan diterbitkan pada Rabu, 2 Desember 2026, melalui situs e-RUPS, situs Bursa Efek Indonesia, dan situs perseroan.",
-   "Dokumen ini belum memuat agenda atau keputusan apa pun untuk RUPSLB, karena masih berstatus pemberitahuan rencana rapat, bukan panggilan resmi. Perseroan menyebutkan bahwa pemegang saham yang ingin mengusulkan mata acara rapat dapat melakukannya sepanjang memenuhi syarat Pasal 16 Peraturan OJK tersebut, dan usulan itu harus disampaikan paling lambat tujuh hari sebelum panggilan resmi diterbitkan."
+   "PT Terregra Asia Energy Tbk (TGRA) menerbitkan surat panggilan resmi untuk Rapat Umum Pemegang Saham Tahunan (RUPST) dan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 28 Desember 2026. Berbeda dari pengumuman sebelumnya yang baru sebatas jadwal rapat, panggilan ini sudah memuat agenda lengkap, termasuk rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), yang di pasar modal lebih dikenal dengan sebutan private placement.",
+   "Dalam agenda RUPSLB, TGRA mengusulkan penerbitan saham baru seri B sebanyak-banyaknya 21 miliar lembar dengan nilai nominal Rp5 per saham dan harga pelaksanaan Rp10 per saham. Jika seluruhnya terserap, dana yang masuk ke kas perusahaan bisa mencapai Rp210 miliar. Perseroan menyebut dana ini akan dipakai untuk memperbaiki posisi keuangan. Agar siap menampung saham baru itu, RUPSLB juga diminta menyetujui kenaikan modal dasar perusahaan lewat penerbitan saham seri B baru sebanyak-banyaknya 165 miliar lembar.",
+   "Selain soal permodalan, agenda RUPSLB juga mencakup persetujuan perubahan susunan direksi dan komisaris, perubahan kedudukan dan alamat lengkap perusahaan, serta penyesuaian kode klasifikasi baku lapangan usaha (KBLI) 2025 perusahaan menjadi KBLI 35120 untuk pembangkitan listrik dari sumber energi terbarukan.",
+   "Pada RUPST yang digelar lebih dulu pukul 10.00 hingga 11.30 WIB, pemegang saham diminta menyetujui laporan tahunan dan laporan keuangan 2025, penetapan penggunaan laba bersih tahun buku 2025 termasuk kemungkinan dividen tunai, besaran remunerasi direksi dan komisaris, serta penunjukan akuntan publik untuk mengaudit laporan keuangan tahun buku 2026. RUPSLB menyusul pada hari yang sama pukul 13.30 WIB. Kedua rapat digelar di Ballroom Fairview Hotel by ARTOTEL, Jalan Radio Dalam Raya No. 1, Cilandak, Jakarta Selatan, dan hanya pemegang saham yang tercatat dalam Daftar Pemegang Saham per Selasa, 1 Desember 2026 pukul 16.00 WIB yang berhak hadir atau memberi suara."
   ],
   "fotoAdegan": "Technicians inspecting rows of solar panels at a utility-scale solar farm under bright Indonesian daylight",
-  "takeaway": "Laporan ini netral bagi TGRA karena isinya baru sebatas jadwal rapat, belum ada keputusan atau agenda konkret yang diumumkan pada tahap ini. RUPSLB yang digabung dengan RUPST biasanya dipakai emiten untuk mengambil keputusan soal permodalan atau perubahan pengurus, yang bisa berpengaruh ke jumlah saham beredar atau struktur ekuitas perusahaan, karena itu pelaku pasar biasanya menunggu agenda resminya sebelum menilai dampaknya. Yang perlu dipantau berikutnya adalah surat panggilan resmi yang memuat mata acara rapat, dijadwalkan terbit 2 Desember 2026, serta pelaksanaan RUPS itu sendiri pada 28 Desember 2026, sementara pemegang saham harus sudah tercatat di Daftar Pemegang Saham per 1 Desember 2026 untuk bisa hadir dan memberi suara.",
-  "sentimen": "netral",
+  "takeaway": "Rangkaian pengumuman RUPST dan RUPSLB TGRA ini condong negatif bagi pemegang saham lama begitu agenda resminya terbuka, karena inti rapatnya adalah rencana menyuntik dana lewat private placement dengan harga pelaksanaan hanya Rp10 per saham, sementara alasan yang disebutkan perusahaan sendiri adalah memperbaiki posisi keuangan, bukan untuk ekspansi atau proyek baru. Yang tersentuh langsung adalah jumlah saham beredar dan laba per saham, karena menerbitkan sampai 21 miliar saham baru plus menaikkan modal dasar hingga 165 miliar lembar berarti basis saham perusahaan bisa membesar drastis, sehingga porsi laba untuk setiap saham makin kecil kalau rencana ini dieksekusi penuh. Di sisi lain, dana segar hingga Rp210 miliar yang masuk ke kas tetap bisa membantu kondisi keuangan perusahaan, jadi dampaknya tidak bisa dibilang seluruhnya buruk, hanya saja besarnya potensi dilusi membuat laporan ini perlu dibaca hati-hati. Yang perlu dipantau berikutnya adalah hasil RUPST dan RUPSLB pada 28 Desember 2026, terutama apakah pemegang saham menyetujui private placement serta perubahan susunan direksi dan komisaris yang diajukan dalam agenda yang sama.",
+  "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan dan Luar Biasa",
   "jadwal": [
    {
     "tanggal": "2026-12-01",
-    "acara": "Batas Daftar Pemegang Saham yang berhak hadir di RUPS"
-   },
-   {
-    "tanggal": "2026-12-02",
-    "acara": "Penerbitan surat panggilan resmi RUPST dan RUPSLB"
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPST/RUPSLB"
    },
    {
     "tanggal": "2026-12-28",
-    "acara": "Pelaksanaan RUPST dan RUPSLB TGRA"
+    "acara": "RUPST TGRA, pukul 10.00-11.30 WIB"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "RUPSLB TGRA, pukul 13.30 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T17:51:52",
+    "ringkas": "Panggilan resmi RUPST-RUPSLB TGRA terbit, agenda memuat private placement hingga Rp210 miliar dan modal dasar naik 165 miliar saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TGRA_E002_d9c23d6a-dcd4-470e-82f7-88e1fe15749b-20261202175154.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan dan Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-02T17:51:52"
  },
  {
   "slug": "shid-semester-i-2026-rugi-menyempit-ke-rp15-07-miliar",
@@ -33851,8 +34074,8 @@ var ARTICLES = [
  {
   "slug": "boss-panggil-rups-kedua-16-november-agenda-3-tahun-buku",
   "category": "Aksi Korporasi",
-  "title": "BOSS Panggil RUPS [Kedua] 16 November, Agenda 3 Tahun Buku",
-  "deck": "Setelah rapat pertama gagal kuorum, BOSS memanggil RUPST dan RUPSLB kedua pada 16 November 2026 untuk meratifikasi laporan tiga tahun buku sekaligus dan menyesuaikan anggaran dasar.",
+  "title": "RUPST BOSS 16 November: [Sah] Laporan 3 Tahun, RUPSLB Gagal",
+  "deck": "RUPST Kedua BOSS akhirnya memenuhi kuorum dan mengesahkan laporan tiga tahun buku 2023-2025 sekaligus, tapi RUPSLB kedua untuk mengubah anggaran dasar kembali gagal kuorum pada hari yang sama.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T05:05:16",
@@ -33861,18 +34084,29 @@ var ARTICLES = [
   "emiten": "BOSS",
   "tags": [
    "BOSS",
-   "RUPS",
-   "Tata Kelola",
-   "Batu Bara"
+   "RUPST",
+   "RUPSLB",
+   "Anggaran Dasar"
   ],
   "body": [
-   "PT Borneo Olah Sarana Sukses Tbk (BOSS) resmi memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan (RUPST) untuk tahun buku 2023, 2024, dan 2025 sekaligus Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) kedua, setelah rapat pertama pada 4 November 2026 gagal mencapai kuorum. Rapat kedua ini akan digelar pada Senin, 16 November 2026, pukul 10.00 WIB di Wisma 77 Tower 1, Jalan Letjen S. Parman, Slipi, Jakarta Barat. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 6 November 2026 pukul 16.00 WIB.",
-   "Dalam RUPST, Direksi BOSS mengajukan lima agenda sekaligus: ratifikasi keterlambatan pelaksanaan RUPS Tahunan untuk tahun buku 2023, 2024, dan 2025, pengesahan laporan tahunan dan laporan keuangan untuk ketiga tahun buku tersebut disertai pembebasan tanggung jawab bagi Dewan Komisaris dan Direksi, penetapan penggunaan laba perusahaan untuk ketiga tahun buku itu, penunjukan akuntan publik dan kantor akuntan publik untuk mengaudit tahun buku 2026, serta penetapan honorarium dan tunjangan bagi Dewan Komisaris dan Direksi. Sementara dalam RUPSLB, agenda tunggal yang diajukan adalah persetujuan penyesuaian anggaran dasar perusahaan mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
-   "Perseroan menyebutkan bahwa pemegang saham yang ingin mengusulkan mata acara tambahan harus mewakili minimal sepertiga saham berhak suara untuk RUPST dan tiga per lima untuk RUPSLB, dan pengajuan tersebut semestinya disampaikan secara tertulis kepada Direksi paling lambat 6 November 2026, tujuh hari sebelum tanggal panggilan rapat. Panggilan kedua ini menyusul kegagalan rapat pertama, yang menurut laporan sebelumnya hanya dihadiri 33,33 persen pemegang saham untuk RUPST dan 35,95 persen untuk RUPSLB, jauh dari ambang kuorum yang disyaratkan."
+   "Rapat Umum Pemegang Saham Tahunan (RUPST) Kedua PT Borneo Olah Sarana Sukses Tbk (BOSS) akhirnya sah setelah dihadiri pemegang saham yang mewakili 508.918.586 saham, atau 36,35 persen dari total 1,4 miliar saham perseroan, melampaui syarat minimal sepertiga yang ditentukan aturan Otoritas Jasa Keuangan. Dengan kuorum terpenuhi, RUPST yang digelar di Jakarta Barat pada 16 November 2026 itu menyetujui lima hal sekaligus: dispensasi atas keterlambatan penyelenggaraan RUPS Tahunan untuk tahun buku 2023, 2024, dan 2025; pengesahan laporan tahunan dan laporan keuangan untuk ketiga tahun buku itu disertai pembebasan tanggung jawab penuh bagi Direksi dan Dewan Komisaris; keputusan untuk tidak membagikan laba perusahaan untuk ketiga tahun buku tersebut; penunjukan Kantor Akuntan Publik Ryanto Piter & Rekan sebagai auditor laporan keuangan tahun buku 2026; dan pemberian wewenang kepada Dewan Komisaris untuk menetapkan honorarium serta tunjangan bagi Direksi dan Komisaris.",
+   "Pada hari yang sama, Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua yang mengagendakan penyesuaian Pasal 3 Anggaran Dasar perseroan mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 kembali gagal mencapai kuorum. Rapat ini hanya dihadiri pemegang saham yang mewakili 507.678.586 saham, atau 36,26 persen dari total saham perseroan, jauh di bawah syarat kehadiran minimal tiga per lima atau 60 persen yang disyaratkan untuk RUPSLB. Karena itu, RUPSLB Kedua dinyatakan tidak sah dan tidak bisa mengambil keputusan yang mengikat perseroan.",
+   "Panggilan rapat kedua ini sebelumnya diumumkan setelah rapat pertama pada 4 November 2026 juga gagal kuorum, saat itu RUPST hanya dihadiri 33,33 persen dan RUPSLB 35,95 persen pemegang saham. Dengan kegagalan RUPSLB untuk kedua kalinya ini, agenda penyesuaian anggaran dasar BOSS tetap menggantung tanpa keputusan baru.",
+   "Seperti pernah diberitakan sebelumnya, laporan keuangan tiga tahun yang baru disahkan dalam RUPST ini sempat tertahan di tengah kondisi ekuitas perseroan yang berada dalam defisit modal, yakni total utang yang melampaui nilai aset. Keputusan RUPST untuk tidak membagikan laba selama tiga tahun buku berturut-turut sejalan dengan kondisi tersebut."
   ],
   "fotoAdegan": "An idle open-pit coal mining site with parked heavy equipment under an overcast sky in Kalimantan",
-  "takeaway": "Laporan ini condong negatif bagi BOSS, karena perusahaan harus meratifikasi keterlambatan RUPS Tahunan untuk tiga tahun buku sekaligus, yakni 2023, 2024, dan 2025, pertanda tata kelola dan pelaporan keuangan perusahaan tersendat cukup lama. Pos yang tersentuh adalah ekuitas pemegang saham, karena laporan keuangan tiga tahun yang baru akan disahkan sekaligus itu, berdasarkan pemberitaan kami sebelumnya, memperlihatkan defisit modal yang terus melebar, artinya utang perusahaan sudah melampaui nilai asetnya. Pengesahan laporan itu juga disertai pembebasan tanggung jawab bagi Direksi dan Komisaris atas kinerja selama periode tersebut, sehingga pemegang saham perlu mencermati apakah persetujuan itu diberikan tanpa keberatan. Yang perlu dipantau berikutnya adalah apakah rapat kedua pada 16 November 2026 ini akhirnya mencapai kuorum, mengingat rapat pertama pada 4 November hanya dihadiri sekitar sepertiga pemegang saham, jauh dari syarat yang ditentukan.",
-  "sentimen": "negatif"
+  "takeaway": "Laporan ini kami nilai netral untuk BOSS: sisi positifnya, perseroan akhirnya menuntaskan kewajiban pelaporan tiga tahun yang menumpuk setelah RUPST Kedua mencapai kuorum, tapi sisi negatifnya, RUPSLB untuk mengubah anggaran dasar gagal kuorum untuk kedua kalinya, menandakan basis pemegang saham yang aktif berpartisipasi masih tipis. Pos yang tersentuh adalah ekuitas pemegang saham dan tata kelola perusahaan: pengesahan laporan keuangan 2023-2025 sekaligus memberi pembebasan tanggung jawab (acquit et de charge) kepada Direksi dan Komisaris atas periode yang menurut pemberitaan kami sebelumnya mencatat defisit modal, sementara keputusan tidak membagikan laba untuk ketiga tahun buku itu berarti tidak ada aliran kas keluar ke pemegang saham lewat dividen. Yang perlu dipantau berikutnya adalah apakah perseroan akan memanggil RUPSLB ketiga untuk menuntaskan penyesuaian anggaran dasar ini, karena dokumen RUPSLB Kedua pada 16 November 2026 ini belum mencantumkan tanggal rapat lanjutan setelah kuorum 36,26 persen gagal memenuhi syarat 60 persen.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T17:17:37",
+    "ringkas": "RUPST Kedua BOSS sah dan mengesahkan laporan 3 tahun buku, tapi RUPSLB kedua untuk revisi anggaran dasar gagal kuorum lagi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BOSS_E013_f18029f7-65d7-4e9f-8fc2-6edb6c5f59db-20261202171740.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-02T17:17:37",
+  "peristiwa": "rups"
  },
  {
   "slug": "bei-resmi-delisting-saham-sril-mulai-10-november-2026",
@@ -39326,8 +39560,8 @@ var ARTICLES = [
  {
   "slug": "ayls-panggil-rupslb-ganti-direktur-utama-30-november",
   "category": "Aksi Korporasi",
-  "title": "AYLS panggil RUPSLB, ganti [Direktur Utama] 30 November",
-  "deck": "AYLS mengundang pemegang saham ke RUPSLB 30 November 2026 untuk membahas pergantian Direktur Utama, penyesuaian KBLI, dan perubahan Anggaran Dasar.",
+  "title": "RUPSLB AYLS 30 November: Tony Pahlevi Resmi Jadi [Dirut]",
+  "deck": "RUPSLB AYLS 30 November 2026 menyetujui bulat tiga agenda: KBLI baru, Tony Muhammad Pahlevi sebagai Direktur Utama, dan perubahan tujuh pasal Anggaran Dasar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T14:52:53",
@@ -39337,18 +39571,34 @@ var ARTICLES = [
   "tags": [
    "AYLS",
    "RUPSLB",
-   "Direksi",
+   "Direktur Utama",
    "Anggaran Dasar"
   ],
   "body": [
-   "PT Arkayana Lestari Grup Tbk (AYLS) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 30 November 2026, pukul 10.00 WIB di Menara Global Lantai 15 Suite CD, Jalan Jenderal Gatot Subroto Kavling 27, Kuningan Timur, Setiabudi, Jakarta Selatan. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 5 November 2026 pukul 16.00 WIB.",
-   "Rapat akan membahas tiga agenda. Pertama, penyesuaian klasifikasi kegiatan usaha perseroan dari KBLI 2017 ke KBLI 2025 sesuai Peraturan BPS Nomor 7 Tahun 2025, yang mengubah tiga kode usaha AYLS: kode 46639 untuk perdagangan besar bahan konstruksi lainnya menjadi 46739, kode 46699 untuk perdagangan besar produk lainnya menjadi 46799, sementara kode 46319 untuk perdagangan besar bahan makanan dan minuman hasil pertanian tetap sama. Kedua, perseroan mengusulkan pergantian Direktur Utama. Yang Chuan mengundurkan diri dari jabatan itu lewat surat tertanggal 12 Oktober 2026, dan perseroan mengajukan Tony Muhammad Pahlevi, yang saat ini menjabat Direktur, untuk menggantikannya hingga sisa masa jabatan berakhir.",
-   "Agenda ketiga adalah perubahan Anggaran Dasar pada tujuh pasal. Perubahan itu antara lain menghapus syarat pengumuman RUPS lewat surat kabar cetak sehingga pemanggilan cukup lewat situs Bursa Efek dan situs perseroan, melonggarkan aturan rangkap jabatan direksi menjadi boleh merangkap sebagai direktur di maksimal satu emiten lain, komisaris di maksimal tiga emiten lain, dan anggota komite di maksimal lima komite, mengizinkan rapat direksi dan komisaris digelar lewat telekonferensi, serta memperpendek tenggat pemanggilan rapat komisaris dari 14 hari menjadi 7 hari dan dari 3 hari menjadi 1 hari untuk rapat yang mendesak.",
-   "Perseroan tidak mengirim undangan terpisah kepada pemegang saham sehingga pemanggilan ini berlaku sebagai undangan resmi. Pemegang saham yang tidak dapat hadir bisa diwakilkan lewat eProxy KSEI atau surat kuasa konvensional yang diserahkan ke biro administrasi efek, PT Adimitra Jasa Korpora, paling lambat satu jam sebelum rapat dimulai. Pemungutan suara dilakukan secara elektronik dan dapat diberikan sejak 6 November 2026 hingga pembukaan masing-masing agenda yang memerlukan voting."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Arkayana Lestari Grup Tbk (AYLS) yang digelar Senin, 30 November 2026, menyetujui bulat seluruh tiga agenda yang diajukan. Dihadiri pemegang saham yang mewakili 594.743.400 saham atau 69,69 persen dari 853.423.236 total saham perseroan, rapat ini meluluskan penyesuaian klasifikasi usaha ke KBLI 2025, pengangkatan Tony Muhammad Pahlevi sebagai Direktur Utama, dan perubahan tujuh pasal Anggaran Dasar, tanpa satu pun suara menolak atau abstain.",
+   "Dengan hasil ini, Tony Muhammad Pahlevi resmi menjabat Direktur Utama efektif 30 November 2026 hingga akhir periode jabatan pada 8 April 2031, menggantikan Yang Chuan yang mengundurkan diri lewat surat tertanggal 12 Oktober 2026. Susunan direksi AYLS kini terdiri dari Tony Muhammad Pahlevi sebagai Direktur Utama dan Victor Tanamal Siwu sebagai Direktur, sementara Dewan Komisaris diisi Li Jun sebagai Komisaris Utama, Chen Fan sebagai Komisaris, dan Daruma Daishi sebagai Komisaris Independen.",
+   "Perubahan Anggaran Dasar yang disetujui mencakup Pasal 12 ayat 5, Pasal 15 ayat 20, Pasal 16 ayat 11.b, Pasal 17 ayat 3 dan 5, serta Pasal 20 ayat 3 dan 5. Pasal-pasal ini sebelumnya diumumkan antara lain menghapus syarat pengumuman RUPS lewat surat kabar cetak, melonggarkan aturan rangkap jabatan direksi dan komisaris, mengizinkan rapat lewat telekonferensi, serta memperpendek tenggat pemanggilan rapat komisaris.",
+   "RUPSLB ini merupakan kelanjutan dari pemanggilan rapat yang diumumkan AYLS pada 6 November 2026. Rapat berlangsung singkat, dari pukul 10.09 hingga 10.38 WIB di Menara Global Lantai 15 Suite CD, Jakarta Selatan, dipimpin oleh Tony Muhammad Pahlevi selaku kuasa Dewan Komisaris, dan tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat sebelum pemungutan suara."
   ],
   "fotoAdegan": "Empty modern boardroom with rows of chairs around a long table, large windows and soft daylight in a Jakarta office tower",
-  "takeaway": "Laporan ini netral bagi AYLS, pergantian Direktur Utama di sini adalah suksesi internal dari direktur yang sudah menjabat, bukan pergantian mendadak, dan perubahan Anggaran Dasar sebagian besar berupa penyesuaian tata kelola mengikuti aturan terbaru, jadi belum ada sinyal yang mengubah prospek bisnis perseroan. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan struktur pengambilan keputusan direksi dan komisaris, karena direksi baru diizinkan merangkap jabatan di perusahaan lain dan rapat bisa digelar lewat video, hal yang perlu dicermati karena rangkap jabatan berpotensi memunculkan benturan kepentingan meski batasnya sudah diatur jelas. Yang perlu dipantau adalah hasil RUPSLB pada 30 November 2026, terutama apakah pemegang saham menyetujui pengangkatan Tony Muhammad Pahlevi sebagai Direktur Utama definitif dan bagaimana tanggapan mereka terhadap pelonggaran aturan rangkap jabatan tersebut.",
-  "sentimen": "netral"
+  "takeaway": "Hasil RUPSLB ini netral bagi AYLS, karena seluruh keputusan hanya mengesahkan rencana yang sudah diumumkan sejak awal November dan disetujui bulat tanpa ada pemegang saham yang menolak atau abstain, jadi tidak ada sinyal baru yang mengubah prospek bisnis perseroan. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan struktur pengambilan keputusan perseroan, karena susunan direksi kini resmi berisi Tony Muhammad Pahlevi sebagai Direktur Utama dan tujuh pasal Anggaran Dasar yang mengatur rangkap jabatan serta mekanisme rapat sudah berlaku efektif. Kuorum kehadiran 69,69 persen dari seluruh saham beredar sudah memenuhi syarat Anggaran Dasar, sehingga keputusan ini sah dan mengikat bagi seluruh pemegang saham, termasuk yang tidak hadir. Yang perlu dipantau selanjutnya adalah bagaimana kepemimpinan baru Tony Muhammad Pahlevi menjalankan perseroan hingga akhir periode jabatan pada 8 April 2031, karena dokumen ini tidak memuat agenda korporasi lanjutan dengan tanggal pasti lainnya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T16:19:33",
+    "ringkas": "RUPSLB AYLS menyetujui bulat pergantian Direktur Utama ke Tony Muhammad Pahlevi, penyesuaian KBLI, dan perubahan Anggaran Dasar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AYLS_E013_fd715bb3-157c-47ec-93d5-85ef980ff5a7-20261202161934.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-02T16:19:33",
+  "jadwal": [
+   {
+    "tanggal": "2031-04-08",
+    "acara": "Akhir periode jabatan Direksi dan Dewan Komisaris saat ini"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "enrg-kepemilikan-cgs-international-susut-lewat-reverse-repo",
@@ -39974,8 +40224,8 @@ var ARTICLES = [
  {
   "slug": "agrs-gelar-rupslb-ganti-direktur-utama-dan-status-pma",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB AGRS 30 November: [Waktu Diralat] ke 09.00 WIB",
-  "deck": "Bank IBK Indonesia (AGRS) mengoreksi jam mulai RUPSLB 30 November 2026 dari 13.30 WIB menjadi 09.00 WIB, agenda ganti direksi dan status PMA tidak berubah.",
+  "title": "RUPSLB AGRS 30 November: [Direksi Baru] Disetujui, Tunggu OJK",
+  "deck": "RUPSLB AGRS menyetujui Jang Ji Kyu sebagai Direktur Utama baru menggantikan Oh In Taek, efektif setelah lolos uji OJK. Perubahan anggaran dasar dan status PMA juga disahkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T09:57:25",
@@ -39985,16 +40235,17 @@ var ARTICLES = [
   "tags": [
    "AGRS",
    "RUPSLB",
-   "Bank IBK Indonesia",
-   "Direksi"
+   "pergantian direksi",
+   "fit and proper test OJK"
   ],
   "body": [
-   "PT Bank IBK Indonesia Tbk (AGRS) mengoreksi waktu pelaksanaan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang semula dijadwalkan pukul 13.30 WIB menjadi pukul 09.00 WIB. RUPSLB tetap digelar pada tanggal yang sama, Senin, 30 November 2026, di Tiara 1-2 Ballroom, Mangkuluhur Artotel Suites, Jakarta.",
-   "Perseroan menegaskan seluruh mata acara dan ketentuan rapat tidak berubah dari pemanggilan sebelumnya pada 6 November 2026. Agenda pertama tetap persetujuan pergantian susunan direksi, dengan Jang Ji Kyu sebagai calon Direktur Utama menggantikan Oh In Taek yang mengundurkan diri sejak 31 Agustus 2026, dan R Martin Tandya Nugraha Setjadiningrat sebagai calon direktur. Agenda kedua tetap perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan klasifikasi usaha dengan KBLI 2025, dan agenda ketiga tetap penegasan status penanaman modal perseroan dari PMDN menjadi PMA.",
-   "Pemegang saham yang berhak hadir adalah yang tercatat dalam daftar pemegang saham per 5 November 2026 pukul 16.00 WIB. Batas pemberian kuasa konvensional maupun kuasa elektronik (e-proxy) tetap pada 27 November 2026 pukul 16.00 WIB, dan rapat tetap digelar secara elektronik lewat aplikasi eASY.KSEI. Sesuai dokumen, pemegang saham mayoritas AGRS saat ini adalah Industrial Bank of Korea dengan 91,49 persen, sementara publik memegang 8,51 persen."
+   "PT Bank IBK Indonesia Tbk (AGRS) menuntaskan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 30 November 2026, pukul 09.21 hingga 09.48 WIB, dan menyetujui seluruh agenda yang diajukan. Pemegang saham menyetujui pengunduran diri Oh In Taek sebagai Direktur Utama serta mengangkat Jang Ji Kyu sebagai Direktur Utama baru dan R Martin Tandya Nugraha Setjadiningrat sebagai direktur baru. Keduanya baru resmi menjabat setelah lolos uji kemampuan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan (OJK), sebuah pemeriksaan wajib OJK atas latar belakang dan kompetensi calon direksi bank sebelum boleh menjabat. Jika salah satu gagal lolos uji itu, pengangkatannya otomatis batal tanpa perlu RUPS baru.",
+   "Rapat dihadiri pemegang saham yang mewakili 43.812.323.076 saham, atau 91,53 persen dari total 47.864.384.874 saham berhak suara. Untuk agenda pergantian direksi dan penegasan status penanaman modal, suara setuju mencapai 43.792.759.755 saham (99,96 persen) dengan 19.563.321 saham menolak (0,04 persen) dan tanpa abstain. Agenda perubahan anggaran dasar memakai ambang lebih tinggi, yakni minimal dua pertiga suara, dan tetap tercapai dengan hasil suara yang sama.",
+   "RUPSLB ini adalah kelanjutan dari rencana yang sudah diumumkan sejak pemanggilan 6 November 2026, yang kemudian waktunya diralat dari pukul 13.30 WIB menjadi 09.00 WIB. Jam pelaksanaan sebenarnya, 09.21 WIB, sesuai dengan jadwal yang sudah diralat tersebut. Selain soal direksi, rapat juga menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan klasifikasi usaha perseroan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, serta menegaskan status penanaman modal perseroan sebagai Penanaman Modal Asing (PMA).",
+   "Dengan hasil ini, susunan Direksi AGRS menjadi: Jang Ji Kyu sebagai Direktur Utama dan R Martin Tandya Nugraha Setjadiningrat sebagai direktur, keduanya menunggu efektif pasca persetujuan OJK, didampingi direktur yang sudah menjabat yaitu Lee Seongyoon, Andreas Mikhael Sumual, dan Alexander Frans Rori selaku Direktur Kepatuhan. Dewan Komisaris tetap diisi Taufik Hakim sebagai Komisaris Utama Independen, bersama Damal Bayu Utama, Joni Swastanto, dan Ko Dae Jin. Pemegang saham mayoritas AGRS tetap Industrial Bank of Korea dengan kepemilikan 91,49 persen, konsisten dengan tingkat kuorum rapat yang di atas 91 persen."
   ],
   "fotoAdegan": "Exterior of a modern office tower along a busy Jakarta business district avenue, taxis passing, late afternoon light",
-  "takeaway": "Ralat ini netral bagi performa AGRS karena isinya cuma koreksi jam rapat dari pukul 13.30 WIB menjadi 09.00 WIB, sementara seluruh agenda, yaitu pergantian direksi, penyesuaian anggaran dasar, dan penegasan status PMA, tidak berubah. Perubahan jadwal semacam ini tidak menyentuh ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham perseroan, karena sifatnya administratif soal pelaksanaan rapat, bukan keputusan bisnis. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 30 November 2026 pukul 09.00 WIB, terutama apakah kuorum agenda perubahan anggaran dasar yang mensyaratkan kehadiran minimal dua pertiga saham berhak suara tercapai, dan siapa yang akhirnya disahkan sebagai direktur utama definitif menggantikan Oh In Taek.",
+  "takeaway": "Hasil RUPSLB ini netral bagi AGRS karena sifatnya menuntaskan rencana suksesi direksi dan penyesuaian administratif yang sudah diumumkan sejak awal November, bukan kejutan baru bagi pasar. Keputusan ini menyentuh pos tata kelola, yakni susunan direksi dan klasifikasi usaha di anggaran dasar, bukan pos keuangan seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, sehingga dampak langsungnya ke kinerja keuangan minim, meski pergantian pucuk pimpinan tetap relevan dipantau karena bisa mempengaruhi arah strategi bank ke depan. Yang perlu dipantau berikutnya adalah proses uji kemampuan dan kepatutan dari OJK terhadap Jang Ji Kyu dan R Martin Tandya Nugraha Setjadiningrat, karena jabatan direktur utama definitif baru berlaku efektif setelah OJK memberi persetujuan itu, dan dokumen ini tidak menyebut tanggal kepastiannya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -40002,9 +40253,15 @@ var ARTICLES = [
     "ringkas": "Waktu mulai RUPSLB AGRS 30 November diralat dari 13.30 WIB jadi 09.00 WIB; agenda tidak berubah.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_AGRS_E002_64e38aff-e73d-4509-82fb-ab57cca9d72f-20261127105811.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-02T16:14:52",
+    "ringkas": "RUPSLB AGRS menyetujui Jang Ji Kyu jadi Direktur Utama baru, efektif setelah lolos fit and proper test OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AGRS_E013_dd2f354d-82ce-42ba-80de-171001f2d962-20261202161454.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-27T10:58:09",
+  "diperbarui": "2026-12-02T16:14:52",
   "jadwal": [
    {
     "tanggal": "2026-11-05",

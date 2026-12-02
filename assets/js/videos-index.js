@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "27VoHd2HTc8",
+  "title": "Anggota DEN RI Soroti Beban Subsidi BBM Lebih dari Rp500 Triliun",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Anggota Dewan Ekonomi Nasional menyoroti beban subsidi BBM yang berpotensi melebihi Rp500 triliun. OECD mengusulkan pengurangan subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan langsung.",
+  "takeaway": "Beban subsidi energi langsung memengaruhi postur APBN dan arah kebijakan fiskal, sehingga relevan bagi pembaca yang mengikuti isu ekonomi makro."
+ },
+ {
   "id": "qcWgi0ZaUYI",
   "title": "Ekonomi Iran Anjlok, Riyal Tembus 3 Juta per Dolar AS",
   "category": "Global",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Kementerian Koordinator Bidang Hilirisasi dan Energi menargetkan peningkatan cadangan BBM nasional untuk memperkuat ketahanan energi.",
   "takeaway": "Penguatan cadangan BBM berkaitan langsung dengan stabilitas harga energi dan ketahanan pasokan nasional."
- },
- {
-  "id": "UYiMx2rsPKI",
-  "title": "Menkeu Bicara Peluang dan Tantangan Ekonomi RI 2027",
-  "category": "Makroekonomi",
-  "program": "Breaking News",
-  "summary": "Menteri Keuangan Suahasil Nazara menargetkan pertumbuhan ekonomi Indonesia naik ke 6 persen pada 2027, dari proyeksi 5,5-5,6 persen pada 2026, dengan investasi sebagai pendorong utama.",
-  "takeaway": "Target dan asumsi pertumbuhan dari Menteri Keuangan jadi acuan penting bagi pelaku usaha dan investor dalam menyusun rencana tahun depan."
  }
 ];

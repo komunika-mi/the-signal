@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar",
+  "category": "Industri",
+  "title": "IYMA Berdiri, [Benahi] Izin dan Marina Kapal Pesiar",
+  "deck": "Asosiasi baru pelaku usaha yacht nasional, IYMA, resmi berdiri untuk menyatukan suara industri yang selama ini terpecah dalam urusan izin dan infrastruktur marina.",
+  "image": "assets/img/iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T22:05:00+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481618-asosiasi-kapal-pesiar-maritim-indonesia-resmi-berdiri",
+  "tags": [
+   "kapal pesiar",
+   "IYMA",
+   "wisata bahari",
+   "marina"
+  ],
+  "body": [
+   "Para pelaku usaha kapal pesiar atau yacht di Indonesia kini punya satu wadah resmi. Indonesia Yacht Maritime Association (IYMA) diluncurkan pada 30 November 2026 dengan misi menyatukan industri yang selama ini berjalan sendiri-sendiri saat menghadapi persoalan izin dan infrastruktur. Bagi pembaca awam, ini penting karena menyangkut salah satu sektor wisata bernilai tinggi yang selama ini dinilai kalah saing dari negara tetangga meski modal alamnya tidak kalah.",
+   "Ketua Umum IYMA, Laksda TNI (Purn) Eko Djalmo Asmadi, menyebut akar masalahnya bukan kekurangan keindahan laut atau minat investor, melainkan fragmentasi antarpelaku usaha. Salah satu keluhan konkret yang diangkat adalah izin kapal dan visa wisatawan yang masa berlakunya tidak selaras, sehingga sering mengacaukan rencana pelayaran turis asing. IYMA menyatakan diri sebagai penghubung antara kebutuhan pelaku usaha dan kebijakan pemerintah, dengan tujuan membuat aturan lebih pasti tanpa mengurangi sisi keamanan.",
+   "Selain soal izin, IYMA mendorong pembangunan marina terpadu dengan layanan satu pintu yang mencakup imigrasi, bea cukai, dan kebutuhan teknis kapal. Rencana ini diarahkan lebih dulu ke tiga destinasi, yakni Labuan Bajo, Lombok, dan Banyuwangi, dengan catatan tetap mengikuti aturan tata ruang laut dan menjaga kelestarian lingkungan. Organisasi ini juga menekankan pelibatan masyarakat pesisir di sekitar lokasi tersebut agar manfaat ekonominya tidak hanya dinikmati pelaku usaha besar.",
+   "Wakil Ketua Bidang Kemitraan Luar Negeri IYMA, Fitri, menegaskan bahwa organisasi ini memposisikan diri sebagai mitra, bukan pesaing, bagi pihak lain di industri maritim. Ke depan, IYMA berencana membangun jejaring internasional di kawasan Asia Pasifik untuk mempromosikan wisata bahari Indonesia ke pasar luar negeri."
+  ],
+  "fotoAdegan": "Yachts moored along a wooden marina dock with limestone hills in the background, deckhands coiling ropes at dawn",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/02/6b1032ee2fa64-asosiasi-kapal-pesiar-maritim-indonesia-resmi-berdiri-fokus-benahi-perizinan-dan-marina-standar-dunia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah terbentuknya satu wadah resmi bagi pelaku usaha kapal pesiar, dari sebelumnya bergerak sendiri-sendiri menjadi punya satu pintu untuk berunding dengan pemerintah soal izin dan marina. Yang terdampak langsung adalah pelaku usaha yacht sendiri, instansi perizinan seperti imigrasi dan bea cukai yang diajak membangun layanan satu pintu, serta masyarakat pesisir di Labuan Bajo, Lombok, dan Banyuwangi yang disebut akan dilibatkan dalam rantai ekonominya. Berita ini belum menyebut target waktu, nilai investasi, atau aturan resmi mana yang akan diubah, jadi belum bisa dipastikan apakah penyelarasan izin kapal dan visa wisatawan ini akan benar terwujud atau berhenti di tahap aspirasi organisasi yang baru berdiri. Yang perlu dipantau adalah apakah IYMA benar bertemu dengan instansi imigrasi dan bea cukai untuk membahas penyelarasan itu, karena itu akan jadi bukti pertama apakah asosiasi ini punya daya tawar nyata di luar seremoni pendiriannya.",
+  "imageV": "mx69lbwd"
+ },
+ {
+  "slug": "kementerian-transmigrasi-raih-opini-wtp-dari-bpk",
+  "category": "Makroekonomi",
+  "title": "Kementerian Transmigrasi Raih Opini [WTP] dari BPK",
+  "deck": "Kementerian Transmigrasi menuntaskan 26 rekomendasi BPK dan menyetor Rp2,69 miliar ke kas negara, meraih opini WTP serta apresiasi Komisi V DPR.",
+  "image": "assets/img/kementerian-transmigrasi-raih-opini-wtp-dari-bpk.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T20:53:31+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481599-kementerian-transmigrasi-tuntaskan-seluruh-rekomendasi-bpk-tahun-2025",
+  "tags": [
+   "Kementerian Transmigrasi",
+   "BPK",
+   "DPR",
+   "WTP"
+  ],
+  "body": [
+   "Kementerian Transmigrasi meraih opini Wajar Tanpa Pengecualian (WTP) dari Badan Pemeriksa Keuangan (BPK) untuk laporan keuangan tahun anggaran 2025, setelah menuntaskan seluruh temuan dan rekomendasi hasil pemeriksaan. Capaian ini cukup berarti karena kementerian ini baru berdiri sendiri lagi setelah sebelumnya bergabung dengan kementerian desa, sehingga opini WTP menjadi penanda awal soal kesiapan tata kelola keuangannya sebagai lembaga mandiri. Menteri Transmigrasi M. Iftitah Sulaiman Suryanagara menyampaikan hal ini dalam rapat kerja bersama Komisi V DPR RI di Jakarta, Rabu (2/12/2026).",
+   "Dari hasil pemeriksaan BPK, ditemukan sembilan pokok temuan dengan 26 rekomendasi perbaikan, mencakup pengelolaan belanja barang dan modal, pengaturan kas, pencatatan aset tetap, hingga administrasi Hak Pengelolaan Lahan (HPL) di kawasan transmigrasi. HPL pada dasarnya adalah hak pengelolaan tanah yang dipegang pemerintah untuk program transmigrasi, sehingga temuan di bagian ini menyangkut langsung status lahan yang dipakai warga transmigran. Seluruh 26 rekomendasi itu telah ditindaklanjuti, termasuk penyetoran dana sebesar Rp2,69 miliar ke kas negara sebagai bagian dari koreksi administratif.",
+   "Komisi V DPR RI, melalui anggotanya Johan Rosihan dan Haryanto, memberikan apresiasi atas penyelesaian 100 persen rekomendasi tersebut. Kementerian Transmigrasi juga memperoleh Anugerah Reksa Bandha dari Kementerian Keuangan, penghargaan yang terkait kualitas pengelolaan barang milik negara. Selain menuntaskan temuan tahun 2025, kementerian ini juga terus mengejar penyelesaian rekomendasi BPK dari tahun-tahun sebelumnya, dengan tingkat penyelesaian yang naik dari 62,84 persen pada awal 2024 menjadi 90,28 persen pada akhir 2025."
+  ],
+  "fotoAdegan": "Rural transmigration settlement with modest wooden houses, cultivated rice fields, and dirt roads under soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/02/6b1022024da3e-kementerian-transmigrasi-tuntaskan-seluruh-rekomendasi-bpk-tahun-2025_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah status laporan keuangan kementerian ini naik ke opini tertinggi dari BPK, lembaga yang mengawasi penggunaan uang negara, setelah 26 catatan perbaikan ditindaklanjuti dan Rp2,69 miliar dikembalikan ke kas negara. Yang langsung terdampak adalah kementerian ini sendiri, yang baru berdiri sebagai lembaga mandiri setelah sebelumnya menyatu dengan kementerian desa, serta pengelola lahan di kawasan transmigrasi karena salah satu temuan BPK menyangkut hak pengelolaan tanah di sana. Melihat tren penyelesaian rekomendasi lama yang naik dari 62,84 persen di awal 2024 menjadi 90,28 persen di akhir 2025, arah yang terlihat adalah perbaikan tata kelola keuangan yang berjalan bertahap sejak kementerian ini dipisah kembali, bukan hasil mendadak menjelang rapat dengan DPR. Yang akan menentukan apakah tren ini bertahan adalah hasil audit BPK atas laporan keuangan tahun 2026, khususnya apakah temuan soal pencatatan aset tetap dan lahan transmigrasi masih berulang atau sudah benar-benar tuntas.",
+  "imageV": "mx69lcbu"
+ },
+ {
   "slug": "wika-gagal-bayar-kupon-obligasi-dan-sukuk-rupo-30-desember",
   "category": "Aksi Korporasi",
   "title": "WIKA Gagal Bayar Kupon Obligasi dan Sukuk, [RUPO] 30 Desember",
@@ -105,7 +158,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: pemerintah menaikkan target pertumbuhan ekonomi ke 6 persen untuk 2027, padahal proyeksi independen dari OECD hanya 5,3 persen, dan target itu ditopang pembebasan pajak penghasilan bagi 7,5 juta pekerja bergaji sampai Rp10 juta per bulan mulai tahun depan. Yang kena dampak langsung adalah pekerja kelas menengah-bawah di bawah ambang gaji itu, pelaku usaha yang mengurus izin karena ada aturan baru yang membuat izin otomatis disetujui jika molor, serta eksportir yang bisa memanfaatkan perjanjian dagang baru dengan Kanada dan Uni Eropa. Arahnya terlihat jelas, pemerintah memilih mengejar target yang lebih tinggi dari proyeksi lembaga internasional dengan kombinasi stimulus pajak, deregulasi izin usaha, dan pembukaan pasar ekspor, bukan menurunkan target agar sesuai perkiraan luar. Yang akan menunjukkan apakah strategi ini berjalan sesuai arah itu adalah data pertumbuhan kuartal pertama 2027 dan aturan turunan soal pembebasan pajak penghasilan tersebut, karena di situlah baru terlihat apakah insentifnya benar menambah daya beli atau sekadar angka di atas kertas.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga",
@@ -1099,7 +1152,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Dari semua yang disampaikan, tiga hal paling konkret adalah penandatanganan IEU-CEPA yang membebaskan hampir semua bea masuk produk Indonesia ke Uni Eropa, kenaikan target KUR 2026 menjadi Rp325 triliun, dan kewajiban pelaporan keberlanjutan baru lewat PSPK yang berlaku mulai 1 Januari 2027. Pihak yang terdampak berbeda-beda, eksportir harus memenuhi syarat asal barang dan rantai pasok untuk memanfaatkan pasar Uni Eropa, perusahaan besar akan menanggung beban pelaporan keberlanjutan baru, sementara pelaku UMKM mendapat akses kredit lebih besar asal pembukuannya tertib. Pola yang terlihat adalah pembukaan pasar yang dibarengi pengetatan syarat tata kelola, bukan sekadar pelonggaran akses, sejalan dengan target aksesi OECD pada 2028 yang juga menuntut reformasi serupa. Yang akan mengonfirmasi arah ini adalah bagaimana perusahaan benar-benar menerapkan PSPK pada awal 2027 dan sejauh mana progres resmi pendaftaran Indonesia ke OECD berjalan pada tahun berikutnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027",

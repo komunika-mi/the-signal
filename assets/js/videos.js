@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "27VoHd2HTc8",
+  "title": "Anggota DEN RI Soroti Beban Subsidi BBM Lebih dari Rp500 Triliun",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Anggota Dewan Ekonomi Nasional menyoroti beban subsidi BBM yang berpotensi melebihi Rp500 triliun. OECD mengusulkan pengurangan subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan langsung.",
+  "takeaway": "Beban subsidi energi langsung memengaruhi postur APBN dan arah kebijakan fiskal, sehingga relevan bagi pembaca yang mengikuti isu ekonomi makro.",
+  "terbit": "2026-12-02T15:01:14+00:00"
+ },
+ {
   "id": "qcWgi0ZaUYI",
   "title": "Ekonomi Iran Anjlok, Riyal Tembus 3 Juta per Dolar AS",
   "category": "Global",

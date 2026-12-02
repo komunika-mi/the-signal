@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar",
+  "category": "Industri",
+  "title": "IYMA Berdiri, [Benahi] Izin dan Marina Kapal Pesiar",
+  "deck": "Asosiasi baru pelaku usaha yacht nasional, IYMA, resmi berdiri untuk menyatukan suara industri yang selama ini terpecah dalam urusan izin dan infrastruktur marina.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar.jpg",
+  "imageV": "mx69lbwd",
+  "tags": [
+   "kapal pesiar",
+   "IYMA",
+   "wisata bahari",
+   "marina"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481618-asosiasi-kapal-pesiar-maritim-indonesia-resmi-berdiri"
+ },
+ {
+  "slug": "kementerian-transmigrasi-raih-opini-wtp-dari-bpk",
+  "category": "Makroekonomi",
+  "title": "Kementerian Transmigrasi Raih Opini [WTP] dari BPK",
+  "deck": "Kementerian Transmigrasi menuntaskan 26 rekomendasi BPK dan menyetor Rp2,69 miliar ke kas negara, meraih opini WTP serta apresiasi Komisi V DPR.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/kementerian-transmigrasi-raih-opini-wtp-dari-bpk.jpg",
+  "imageV": "mx69lcbu",
+  "tags": [
+   "Kementerian Transmigrasi",
+   "BPK",
+   "DPR",
+   "WTP"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481599-kementerian-transmigrasi-tuntaskan-seluruh-rekomendasi-bpk-tahun-2025"
+ },
+ {
   "slug": "wika-gagal-bayar-kupon-obligasi-dan-sukuk-rupo-30-desember",
   "category": "Aksi Korporasi",
   "title": "WIKA Gagal Bayar Kupon Obligasi dan Sukuk, [RUPO] 30 Desember",
@@ -6477,39 +6511,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_PPGL_E019_8825634d-9280-4af1-9a7f-8b03280208a2-20261124084853.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jensen-huang-kembali-pimpin-nvidia-beri-apresiasi-ke-jajaran",
-  "category": "Teknologi",
-  "title": "Jensen Huang [Kembali] Pimpin Nvidia, Beri Apresiasi ke Jajaran",
-  "deck": "Jensen Huang resmi kembali menjabat CEO dan Presiden Nvidia, lalu berterima kasih kepada dewan direksi, Harvey Jones, Colette Kress, karyawan, dan keluarganya.",
-  "date": "24 November 2026",
-  "image": "assets/img/jensen-huang-kembali-pimpin-nvidia-beri-apresiasi-ke-jajaran.jpg",
-  "imageV": "mwtwy3r9",
-  "tags": [
-   "Nvidia",
-   "Jensen Huang",
-   "CEO Nvidia",
-   "Pergantian Pemimpin"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/479966-kembali-menjadi-ceo-nvidia-jensen-huang-berterima-kasih-kepada-orang-ini"
- },
- {
-  "slug": "xmes-2-etf-danareksa-terancam-bubar-nab-di-bawah-rp10-m",
-  "category": "Aksi Korporasi",
-  "title": "XMES: 2 ETF Danareksa Terancam [Bubar], NAB di Bawah Rp10 M",
-  "deck": "Dua ETF kelolaan Danareksa Investment Management, Mandiri ETF LQ45 dan BRI MI Gold ETF Syariah, memiliki NAB di bawah Rp10 miliar per 30 Oktober 2026, ambang wajib bubar OJK.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMES",
-   "Danareksa Investment Management",
-   "Reksa Dana ETF",
-   "NAB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_XMES_E023A_2f55597b-701f-43ef-ab99-23374618e35e-20261124045019.pdf",
   "sourceLabel": "IDX"
  }
 ];

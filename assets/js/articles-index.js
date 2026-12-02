@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "menko-airlangga-bahas-dagang-ri-as-impor-capai-us-9-92-miliar",
+  "category": "Global",
+  "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
+  "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "Indonesia-AS",
+   "Perdagangan",
+   "Kedelai",
+   "Sawit"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7270/bertemu-ambassador-julie-callahan-ustr-menko-airlangga-dorong-penguatan-rantai-pasok-dan-perdagangan-indonesia-as",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pemerintah-naikkan-target-kur-2026-ke-rp325-triliun",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Naikkan Target [KUR] 2026 ke Rp325 Triliun",
+  "deck": "Menko Airlangga memaparkan sejumlah agenda ekonomi berjalan, dari kenaikan target KUR 2026 jadi Rp325 triliun hingga penandatanganan IEU-CEPA dan target aksesi OECD 2028.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "tags": [
+   "IEU-CEPA",
+   "KUR",
+   "OECD",
+   "PSPK"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7271/perkuat-tata-kelola-dan-daya-saing-ekonomi-pemerintah-dorong-kontribusi-strategis-profesi-akuntan",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027",
+  "category": "Global",
+  "title": "Indonesia Kejar Aksesi OECD, UU Konsumen [Direvisi] untuk 2027",
+  "deck": "Kemendag membahas kemajuan aksesi Indonesia ke OECD di Paris, seiring revisi UU Perlindungan Konsumen 1999 yang ditargetkan selesai pada 2027.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027.jpg",
+  "imageV": "mx5my17r",
+  "tags": [
+   "OECD",
+   "Kementerian Perdagangan",
+   "Perlindungan Konsumen",
+   "Ekspor"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-dengan-perbaruan-kebijakan-perlindungan-konsumen",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim BLES Rp10,1 per Saham, [Cair] 23 Desember 2026",
@@ -53,6 +103,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "bri-dukung-new-asia-forum-2026-di-bali",
+  "category": "BUMN",
+  "title": "BRI [Dukung] New Asia Forum 2026 di Bali",
+  "deck": "BRI menyatakan dukungan terhadap New Asia Forum 2026 yang digagas Danantara Indonesia, forum investasi di Bali untuk memperkuat posisi Indonesia menarik modal global.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/bri-dukung-new-asia-forum-2026-di-bali.jpg",
+  "imageV": "mx5my1pc",
+  "tags": [
+   "BRI",
+   "Danantara Indonesia",
+   "New Asia Forum",
+   "investasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481464-bri-dukung-new-asia-forum-2026-perkuat-investasi-global-di-indonesia"
+ },
+ {
   "slug": "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
   "category": "Perbankan",
   "title": "PPATK: Dana Korban Scam yang [Dikembalikan] Baru 22 Persen",
@@ -76,7 +143,7 @@ var ARTICLES = [
   "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
   "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
   "date": "2 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "OECD",
    "Perlindungan Konsumen",
@@ -887,7 +954,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -1127,7 +1194,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -2464,7 +2531,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
   "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
   "date": "28 November 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -2513,7 +2580,7 @@ var ARTICLES = [
   "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
   "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
   "date": "28 November 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "IEU-CEPA",
    "Tarif AS",
@@ -3048,7 +3115,7 @@ var ARTICLES = [
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
   "deck": "Di usia 50 tahun hubungan diplomatik, nilai dagang Indonesia-UEA naik ditopang perjanjian dagang CEPA, sementara investasi UEA ke Indonesia masih tergolong kecil.",
   "date": "27 November 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "Indonesia-UEA",
    "CEPA",
@@ -3654,7 +3721,7 @@ var ARTICLES = [
   "title": "Indonesia Incar Keanggotaan OECD [Pertama] dari ASEAN 2028",
   "deck": "Indonesia menargetkan keanggotaan penuh OECD pada 2028, setelah penilaian teknis rampung sekitar 80 persen pada 24 dari 25 komite organisasi tersebut.",
   "date": "26 November 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -4068,7 +4135,7 @@ var ARTICLES = [
   "title": "Pemerintah Rilis Stimulus Akhir Tahun, Kejar Pertumbuhan [8%] 2029",
   "deck": "Pemerintah menyiapkan stimulus daya beli akhir tahun dan mendorong investasi AI serta semikonduktor demi pertumbuhan 8 persen pada 2029, usai ekonomi tumbuh 5,47 persen di triwulan III 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "stimulus akhir tahun",
@@ -4262,7 +4329,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh 5,47%, Pemerintah Incar [6%] di 2027",
   "deck": "Kemenko Perekonomian melaporkan pertumbuhan ekonomi triwulan III 2026 capai 5,47 persen, sembari memasang target 6 persen pada 2027 lewat empat strategi.",
   "date": "25 November 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "Kemenko Perekonomian",
@@ -4784,7 +4851,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
   "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
+  "image": "assets/img/bongkar-muat-truk.jpg",
   "tags": [
    "IEU-CEPA",
    "diplomasi ekonomi",
@@ -5178,7 +5245,7 @@ var ARTICLES = [
   "title": "RI Kejar Keanggotaan [OECD], Sekjen Cormann ke Jakarta",
   "deck": "Sekretaris Jenderal OECD Mathias Cormann berkunjung ke Jakarta 25-26 November untuk mengecek proses aksesi Indonesia yang kini memasuki pembahasan teknis di 25 bidang.",
   "date": "24 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "OECD",
    "Aksesi OECD",
@@ -5372,7 +5439,7 @@ var ARTICLES = [
   "title": "KPPU [Tolak] Saksi Terlapor I dalam Sidang Pasar Ciparay",
   "deck": "KPPU menolak saksi yang diajukan Terlapor I dalam sidang dugaan persekongkolan pemilihan mitra revitalisasi Pasar Desa Ciparay, karena dianggap tidak independen.",
   "date": "24 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -5612,7 +5679,7 @@ var ARTICLES = [
   "title": "Indonesia-Inggris Jajaki [Perjanjian] Dagang Komprehensif",
   "deck": "Indonesia mendorong perjanjian dagang komprehensif dengan Inggris menjelang berakhirnya fasilitas tarif preferensi UK-DCTS pada 2027.",
   "date": "24 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "Indonesia-Inggris",
    "Perdagangan",
@@ -5644,7 +5711,7 @@ var ARTICLES = [
   "title": "Fatwa Baru Akui Jual Beli Emas Digital [Sah] Secara Syariah",
   "deck": "DSN-MUI menerbitkan fatwa yang mengatur syarat jual beli emas fisik secara digital, melengkapi aturan teknis Bappebti yang sudah berlaku sejak 2025.",
   "date": "24 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
+  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
   "tags": [
    "emas digital",
    "Bappebti",
@@ -5775,7 +5842,7 @@ var ARTICLES = [
   "title": "KPPU Sulsel Awasi Tarif Transportasi Jelang [Nataru]",
   "deck": "KPPU Makassar berkoordinasi dengan Dishub Sulsel dan sejumlah instansi transportasi untuk mencegah pengaturan tarif saat lonjakan permintaan Natal dan Tahun Baru.",
   "date": "24 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
+  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
   "tags": [
    "KPPU",
    "Transportasi",
@@ -6032,7 +6099,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken [IEU-CEPA], Berlaku Sementara 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan perjanjian investasi di Brussels, membuka tarif nol persen untuk 90,4 persen produk Indonesia ke pasar 450 juta penduduk Eropa.",
   "date": "23 November 2026",
-  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
+  "image": "assets/img/20-produk-umkm-kurasi-kemendag-masuk-jaringan-indogrosir.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6425,70 +6492,6 @@ var ARTICLES = [
    "RUPSU"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_fd8fbb29-ec66-4b7d-86ea-d47004b05095-20261123173247.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ijee-direktur-utama-hendrik-tee-mundur-rups-90-hari",
-  "category": "Aksi Korporasi",
-  "title": "IJEE: Direktur Utama Hendrik Tee [Mundur], RUPS 90 Hari",
-  "deck": "Direktur Utama IJEE Hendrik Tee mengajukan pengunduran diri lewat surat 20 November 2026. Perseroan wajib memutuskannya lewat RUPS atau keputusan sirkuler dalam 90 hari.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IJEE",
-   "pengunduran diri direksi",
-   "RUPS",
-   "tata kelola perusahaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_IJEE_E019_7514f554-64ad-4b3f-812b-0f700aaeb132-20261123172506.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akuisisi-atap-dana-berguna-sejahtera-umumkan-progres-negosiasi",
-  "category": "Aksi Korporasi",
-  "title": "[Akuisisi] ATAP: Dana Berguna Sejahtera Umumkan Progres Negosiasi",
-  "deck": "PT Dana Berguna Sejahtera mengumumkan perkembangan negosiasi rencana pengambilalihan PT Trimitra Prawara Goldland Tbk (ATAP), namun rincian harga dan persentase saham belum diungkap.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATAP",
-   "akuisisi",
-   "Trimitra Prawara Goldland",
-   "pengambilalihan saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ATAP_E019_6a44af48-abac-406a-b4b7-84db1d856428-20261123171636.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ades-16-desember-2026-agenda-menyusul-24-november",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ADES 16 Desember: [Stock Split] 1:10 dan Pergantian Komisaris",
-  "deck": "Surat pemanggilan resmi RUPSLB ADES 24 November 2026 mengungkap agenda: pergantian susunan Dewan Komisaris dan stock split saham rasio 1:10, menjelang rapat 16 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADES",
-   "RUPSLB",
-   "Stock Split",
-   "Dewan Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ADES_E001_dcc2d903-f145-4b2a-83e3-c0671cda2f10-20261123171510.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bunga-obligasi-adhi-24-november-berpotensi-tertunda",
-  "category": "Aksi Korporasi",
-  "title": "Bunga Obligasi ADHI 24 November: [Berpotensi Tertunda]",
-  "deck": "ADHI menyatakan berpotensi menunda bunga ke-18 obligasi Rp60,82 miliar jatuh tempo 24 November 2026, setelah dua RUPO sebelumnya menolak usulan penjadwalan ulang.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "obligasi korporasi",
-   "restrukturisasi utang",
-   "BUMN karya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ADHI_E019_16e78524-42bc-4004-9eef-f9379d935df3-20261123171442.pdf",
   "sourceLabel": "IDX"
  }
 ];

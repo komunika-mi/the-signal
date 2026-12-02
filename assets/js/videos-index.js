@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "1eekMMSvVrQ",
+  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menghadiri panen raya 1.935 ton bawang putih di Desa Sembalun Bumbung, Lombok Timur, sebagai bagian dari program swasembada pangan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut target swasembada bawang putih yang berpotensi menekan impor dan menstabilkan harga komoditas pangan."
+ },
+ {
+  "id": "o_um0e3KjyQ",
+  "title": "Polri Jadi Penggerak Swasembada Bawang Putih, Target 4.093 Ton",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Kapolri Jenderal Pol. Suyudi Ario Seto memaparkan capaian budi daya bawang putih dengan target produksi 4.093 ton di hadapan Presiden Prabowo Subianto saat panen raya di Sembalun, Lombok Timur.",
+  "takeaway": "Keterlibatan institusi negara dalam program swasembada bawang putih menunjukkan upaya pemerintah menekan ketergantungan impor komoditas pangan."
+ },
+ {
+  "id": "9hldR-yhAno",
+  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto mengunjungi Desa Sembalun Bumbung, Lombok Timur, untuk menghadiri panen raya bawang putih bersama petani sebagai bagian dari program swasembada pangan.",
+  "takeaway": "Panen raya ini menjadi indikator kemajuan target swasembada pangan yang berpotensi mengurangi beban impor nasional."
+ },
+ {
   "id": "bIYDuXMGKwE",
   "title": "Pandu Sjahrir Mundur dari Jabatan CIO Danantara",
   "category": "BUMN",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Presiden Iran Masoud Pezeshkian mengakui tekanan ekonomi Amerika Serikat terhadap Iran dirasa lebih berat dibandingkan ancaman serangan militer.",
   "takeaway": "Dinamika sanksi dan tekanan ekonomi ini relevan bagi pembaca yang memantau risiko geopolitik terhadap pasar energi dan perdagangan internasional."
- },
- {
-  "id": "xPXGjwQ8MpE",
-  "title": "Menaker: Nyawa Pekerja Tak Bisa Dinilai dengan Apapun",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Merah Putih",
-  "summary": "Kementerian Ketenagakerjaan membentuk tim investigasi untuk menelusuri penerapan sistem Keselamatan dan Kesehatan Kerja (K3) di perusahaan yang pabriknya terbakar di Cikande, Banten.",
-  "takeaway": "Investigasi K3 ini penting bagi pembaca karena menyangkut standar keselamatan kerja yang berdampak pada operasional dan reputasi industri manufaktur."
- },
- {
-  "id": "OjQD90an3MU",
-  "title": "Perusahaan Permen Terbakar, Said Iqbal: Diduga Tak Penuhi K3",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Merah Putih",
-  "summary": "Said Iqbal, Penasihat Khusus Presiden Bidang Ketenagakerjaan, mendesak aparat mengusut dugaan pelanggaran K3 di pabrik permen yang terbakar di Cikande, Banten.",
-  "takeaway": "Dugaan pelanggaran K3 ini relevan bagi pembaca ekonomi karena menyoroti risiko kepatuhan regulasi yang bisa mempengaruhi keberlangsungan bisnis industri manufaktur."
- },
- {
-  "id": "b2FoINu63ow",
-  "title": "Harga Pakan Ayam Naik, Peternak Tertekan Biaya Produksi",
-  "category": "Industri",
-  "program": "Kabar Pagi",
-  "summary": "Harga pakan ayam naik dari Rp8.300-Rp8.600 menjadi Rp9.500-Rp10.000 per kilogram pada Agustus-November 2026, menekan biaya produksi peternak di berbagai daerah.",
-  "takeaway": "Kenaikan harga pakan menjadi indikator tekanan biaya di sektor peternakan yang bisa merembet ke harga pangan di tingkat konsumen."
  }
 ];

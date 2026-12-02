@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "1eekMMSvVrQ",
+  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menghadiri panen raya 1.935 ton bawang putih di Desa Sembalun Bumbung, Lombok Timur, sebagai bagian dari program swasembada pangan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut target swasembada bawang putih yang berpotensi menekan impor dan menstabilkan harga komoditas pangan.",
+  "terbit": "2026-12-02T04:35:20+00:00"
+ },
+ {
+  "id": "o_um0e3KjyQ",
+  "title": "Polri Jadi Penggerak Swasembada Bawang Putih, Target 4.093 Ton",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Kapolri Jenderal Pol. Suyudi Ario Seto memaparkan capaian budi daya bawang putih dengan target produksi 4.093 ton di hadapan Presiden Prabowo Subianto saat panen raya di Sembalun, Lombok Timur.",
+  "takeaway": "Keterlibatan institusi negara dalam program swasembada bawang putih menunjukkan upaya pemerintah menekan ketergantungan impor komoditas pangan.",
+  "terbit": "2026-12-02T04:09:38+00:00"
+ },
+ {
+  "id": "9hldR-yhAno",
+  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto mengunjungi Desa Sembalun Bumbung, Lombok Timur, untuk menghadiri panen raya bawang putih bersama petani sebagai bagian dari program swasembada pangan.",
+  "takeaway": "Panen raya ini menjadi indikator kemajuan target swasembada pangan yang berpotensi mengurangi beban impor nasional.",
+  "terbit": "2026-12-02T03:38:14+00:00"
+ },
+ {
   "id": "bIYDuXMGKwE",
   "title": "Pandu Sjahrir Mundur dari Jabatan CIO Danantara",
   "category": "BUMN",

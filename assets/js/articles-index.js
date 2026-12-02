@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
+  "category": "Perbankan",
+  "title": "PPATK: Dana Korban Scam yang [Dikembalikan] Baru 22 Persen",
+  "deck": "Dari dana hasil penipuan online yang rekeningnya berhasil diblokir otoritas, baru sekitar 22 persen yang kembali ke korban hingga akhir Oktober 2026, menurut data PPATK dan OJK.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen.jpg",
+  "imageV": "mx5iwqon",
+  "tags": [
+   "PPATK",
+   "pencucian uang",
+   "scam online",
+   "OJK"
+  ],
+  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1713/melalui-brew-2026-ppatk-dan-aatki-perkuat-peran-strategis-analis-dalam-memerangi-kejahatan-keuangan.html",
+  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
+ },
+ {
+  "slug": "ri-revisi-uu-konsumen-kejar-aksesi-oecd",
+  "category": "Global",
+  "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
+  "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "OECD",
+   "Perlindungan Konsumen",
+   "Kemendag",
+   "Perdagangan Digital"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-perbaruan-kebijakan-perlindungan-konsumen",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "harga-emas-antam-turun-lagi-ke-rp2-495-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Lagi ke Rp2.495.000/Gram",
+  "deck": "Harga emas Antam turun Rp2.000 menjadi Rp2.495.000 per gram pada 2 Desember 2026, sementara harga buyback tercatat Rp2.146.000 per gram.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-lagi-ke-rp2-495-000-gram.jpg",
+  "imageV": "mx5iwr53",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481462-harga-emas-antam-hari-ini-2-desember-2026-turun-lagi-jadi-rp2495000-per-gram"
+ },
+ {
   "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",
   "category": "Teknologi",
   "title": "KEK Singhasari Gandeng Kampus India [Latih] Insinyur AI",
@@ -772,7 +823,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -2349,7 +2400,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
   "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
   "date": "28 November 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -2398,7 +2449,7 @@ var ARTICLES = [
   "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
   "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
   "date": "28 November 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "IEU-CEPA",
    "Tarif AS",
@@ -2933,7 +2984,7 @@ var ARTICLES = [
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
   "deck": "Di usia 50 tahun hubungan diplomatik, nilai dagang Indonesia-UEA naik ditopang perjanjian dagang CEPA, sementara investasi UEA ke Indonesia masih tergolong kecil.",
   "date": "27 November 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "Indonesia-UEA",
    "CEPA",
@@ -5063,7 +5114,7 @@ var ARTICLES = [
   "title": "RI Kejar Keanggotaan [OECD], Sekjen Cormann ke Jakarta",
   "deck": "Sekretaris Jenderal OECD Mathias Cormann berkunjung ke Jakarta 25-26 November untuk mengecek proses aksesi Indonesia yang kini memasuki pembahasan teknis di 25 bidang.",
   "date": "24 November 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "OECD",
    "Aksesi OECD",
@@ -5257,7 +5308,7 @@ var ARTICLES = [
   "title": "KPPU [Tolak] Saksi Terlapor I dalam Sidang Pasar Ciparay",
   "deck": "KPPU menolak saksi yang diajukan Terlapor I dalam sidang dugaan persekongkolan pemilihan mitra revitalisasi Pasar Desa Ciparay, karena dianggap tidak independen.",
   "date": "24 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -5497,7 +5548,7 @@ var ARTICLES = [
   "title": "Indonesia-Inggris Jajaki [Perjanjian] Dagang Komprehensif",
   "deck": "Indonesia mendorong perjanjian dagang komprehensif dengan Inggris menjelang berakhirnya fasilitas tarif preferensi UK-DCTS pada 2027.",
   "date": "24 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "Indonesia-Inggris",
    "Perdagangan",
@@ -5529,7 +5580,7 @@ var ARTICLES = [
   "title": "Fatwa Baru Akui Jual Beli Emas Digital [Sah] Secara Syariah",
   "deck": "DSN-MUI menerbitkan fatwa yang mengatur syarat jual beli emas fisik secara digital, melengkapi aturan teknis Bappebti yang sudah berlaku sejak 2025.",
   "date": "24 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "emas digital",
    "Bappebti",
@@ -5660,7 +5711,7 @@ var ARTICLES = [
   "title": "KPPU Sulsel Awasi Tarif Transportasi Jelang [Nataru]",
   "deck": "KPPU Makassar berkoordinasi dengan Dishub Sulsel dan sejumlah instansi transportasi untuk mencegah pengaturan tarif saat lonjakan permintaan Natal dan Tahun Baru.",
   "date": "24 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
+  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
   "tags": [
    "KPPU",
    "Transportasi",
@@ -5917,7 +5968,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken [IEU-CEPA], Berlaku Sementara 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani IEU-CEPA dan perjanjian investasi di Brussels, membuka tarif nol persen untuk 90,4 persen produk Indonesia ke pasar 450 juta penduduk Eropa.",
   "date": "23 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
+  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6438,57 +6489,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Investasi dan Hilirisasi/BKPM",
   "sourceUrl": "https://bkpm.go.id/id/info/siaran-pers/35-kesepakatan-bisnis-indonesia-tiongkok-diteken-di-shenzhen-rencana-investasi-tembus-rp274-triliun",
   "sourceLabel": "Kementerian Investasi dan Hilirisasi/BKPM"
- },
- {
-  "slug": "esdm-pastikan-tidak-ada-izin-tambang-di-ujung-kulon",
-  "category": "Energi",
-  "title": "ESDM Pastikan [Tidak] Ada Izin Tambang di Ujung Kulon",
-  "deck": "Menteri ESDM Bahlil Lahadalia menegaskan tidak akan ada izin pertambangan di Taman Nasional Ujung Kulon, menanggapi isu yang beredar di masyarakat.",
-  "date": "23 November 2026",
-  "image": "assets/img/esdm-pastikan-tidak-ada-izin-tambang-di-ujung-kulon.jpg",
-  "imageV": "mwt42f74",
-  "tags": [
-   "Ujung Kulon",
-   "ESDM",
-   "Pertambangan",
-   "Konservasi"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/rumah-badak-jawa-tetap-terlindungi-bahlil-pastikan-tak-ada-izin-tambang-di-ujung-kulon",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "pemerintah-rumuskan-skema-70-persen-tambang-untuk-negara",
-  "category": "Energi",
-  "title": "Pemerintah Rumuskan Skema [70 Persen] Tambang untuk Negara",
-  "deck": "Pemerintah merumuskan skema agar 70 persen manfaat sektor tambang menjadi bagian negara, mengacu pada Pasal 33 UUD 1945 dan arahan Presiden Prabowo Subianto.",
-  "date": "23 November 2026",
-  "image": "assets/img/pemerintah-rumuskan-skema-70-persen-tambang-untuk-negara.jpg",
-  "imageV": "mwt42gxo",
-  "tags": [
-   "tambang",
-   "ESDM",
-   "Pasal 33 UUD 1945",
-   "Bahlil Lahadalia"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hasil-tambang-untuk-sekolah-hingga-air-bersih-pemerintah-rumuskan-skema-70-persen-bagi-negara",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "bris-laba-bersih-9m2026-naik-10-jadi-rp6-13-triliun-car-turun",
-  "category": "Aksi Korporasi",
-  "title": "BRIS: Laba Bersih 9M2026 [Naik] 10% jadi Rp6,13 Triliun, CAR Turun",
-  "deck": "Laporan keuangan interim auditan Kuartal III 2026 BRIS mencatat laba bersih Rp6,13 triliun, naik dari Rp5,57 triliun, sementara rasio kecukupan modal turun ke 20,84 persen.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRIS",
-   "Bank Syariah Indonesia",
-   "laporan keuangan",
-   "CAR"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-8cf3dc75-a89b-4d4f-9549-4284c3f65c40-1/FinancialStatement-2026-III-BRIS.pdf",
-  "sourceLabel": "IDX"
  }
 ];

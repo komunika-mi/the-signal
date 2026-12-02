@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "bIYDuXMGKwE",
+  "title": "Pandu Sjahrir Mundur dari Jabatan CIO Danantara",
+  "category": "BUMN",
+  "program": "Kabar Pagi",
+  "summary": "Pandu Sjahrir resmi mengundurkan diri dari jabatan Chief Investment Officer Danantara Indonesia efektif 30 November 2026 setelah hampir dua tahun menjabat.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara ke depan.",
+  "terbit": "2026-12-02T01:14:35+00:00"
+ },
+ {
   "id": "vrc8hYQybhM",
   "title": "Prancis Resmi Masuk Resesi, Ekonomi Terkontraksi Dua Kuartal",
   "category": "Global",

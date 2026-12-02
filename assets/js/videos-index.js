@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "bIYDuXMGKwE",
+  "title": "Pandu Sjahrir Mundur dari Jabatan CIO Danantara",
+  "category": "BUMN",
+  "program": "Kabar Pagi",
+  "summary": "Pandu Sjahrir resmi mengundurkan diri dari jabatan Chief Investment Officer Danantara Indonesia efektif 30 November 2026 setelah hampir dua tahun menjabat.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara ke depan."
+ },
+ {
   "id": "vrc8hYQybhM",
   "title": "Prancis Resmi Masuk Resesi, Ekonomi Terkontraksi Dua Kuartal",
   "category": "Global",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Harga pakan ayam naik dari Rp8.300-Rp8.600 menjadi Rp9.500-Rp10.000 per kilogram pada Agustus-November 2026, menekan biaya produksi peternak di berbagai daerah.",
   "takeaway": "Kenaikan harga pakan menjadi indikator tekanan biaya di sektor peternakan yang bisa merembet ke harga pangan di tingkat konsumen."
- },
- {
-  "id": "haTiY8D7Fnw",
-  "title": "ISTMI Dorong Transformasi Produktivitas Industri",
-  "category": "Industri",
-  "program": "Kabar Pagi",
-  "summary": "Ikatan Sarjana Teknik Industri dan Manajemen Industri Indonesia mendorong transformasi produktivitas industri nasional lewat kolaborasi dengan pemerintah dan pelaku usaha.",
-  "takeaway": "Upaya mendorong produktivitas industri relevan bagi pembaca yang mengikuti isu daya saing manufaktur nasional."
  }
 ];

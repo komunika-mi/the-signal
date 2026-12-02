@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "tlkm-ke-bei-bukan-tersangka-korupsi-kpk-2017-2018-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "TLKM ke BEI: Bukan Tersangka Korupsi KPK 2017-2018 [Klarifikasi]",
+  "deck": "TLKM menjawab permintaan BEI terkait pemberitaan dugaan korupsi pengadaan fiktif 2017-2018 di KPK, menegaskan tidak jadi tersangka dan belum ada dampak material.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "KPK",
+   "korupsi",
+   "Telkom Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TLKM_E023A_aa6fd3e8-4590-4ced-ab49-d1147f995ea2-20261202222847.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sqmi-dirut-oktavia-mundur-plt-andrianto-gantikan-30-nov",
+  "category": "Aksi Korporasi",
+  "title": "SQMI: Dirut Oktavia Mundur, [Plt] Andrianto Gantikan 30 Nov",
+  "deck": "RUPST Wilton Makmur Indonesia menyetujui pengunduran diri Direktur Utama efektif 30 November 2026; Andrianto D. Lawrence jadi Plt Dirut.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SQMI",
+   "Wilton Makmur Indonesia",
+   "pergantian direksi",
+   "RUPST"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SQMI_E036_84ae7dbc-3ddf-4897-8a90-405c572841cc-20261202220545.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar",
   "category": "Industri",
   "title": "IYMA Berdiri, [Benahi] Izin dan Marina Kapal Pesiar",
@@ -20,6 +52,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481618-asosiasi-kapal-pesiar-maritim-indonesia-resmi-berdiri"
+ },
+ {
+  "slug": "mknt-revisi-laporan-keuangan-interim-usai-permintaan-bei",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Revisi Laporan Keuangan [Interim] Usai Permintaan BEI",
+  "deck": "MKNT menjawab permintaan penjelasan lanjutan BEI soal pemilik anak usaha energi HBEH, sekaligus menyatakan laporan keuangan kuartal III 2026 akan direvisi.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "Bursa Efek Indonesia",
+   "struktur kepemilikan",
+   "revisi laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MKNT_E023A_2133518d-acfd-4fb0-9c50-fdc8fb2cd414-20261202213253.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "kementerian-transmigrasi-raih-opini-wtp-dari-bpk",
@@ -533,6 +581,54 @@ var ARTICLES = [
    "laporan keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_39d728a7-43b4-4092-a55a-090329d94f2c-20261202140755.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kupon-obligasi-excl-rp15-4-m-step-up-0-34-usai-downgrade-fitch",
+  "category": "Aksi Korporasi",
+  "title": "Kupon Obligasi EXCL Rp15,4 M: [Step-Up] 0,34% Usai Downgrade Fitch",
+  "deck": "EXCL membayar kupon ke-17 tiga seri obligasi senilai total Rp15,39 miliar pada 1 Desember 2026, termasuk tambahan bunga 0,34% akibat penurunan rating Fitch.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EXCL",
+   "obligasi",
+   "kupon",
+   "Fitch Ratings"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_EXCL_E019_53d8e7e0-344d-49a4-b1b1-07501542d41a-20261202140527.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dematerialisasi-saham-widi-tenggat-warkat-dikonversi-2030",
+  "category": "Aksi Korporasi",
+  "title": "Dematerialisasi Saham WIDI: [Tenggat] Warkat Dikonversi 2030",
+  "deck": "WIDI mengumumkan pemegang saham berbentuk warkat atau SKS wajib dikonversi lewat PT Bima Registra sebelum 6 Mei 2030, atau berisiko masuk status saham tidak diklaim.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIDI_E019_6a36b63d-0988-4265-840b-a67ecf9a8fc0-20261202133616.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-sttp-8-desember-laba-bersih-stagnan-0-43",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose STTP 8 Desember: [Laba Bersih] Stagnan 0,43%",
+  "deck": "Siantar Top menggelar Public Expose Tahunan pada 8 Desember di Surabaya, memaparkan penjualan sembilan bulan 2026 naik 11,24% tapi laba bersih cuma tumbuh 0,43%.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "STTP",
+   "Siantar Top",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_STTP_E003_3af6a0a5-e87c-4177-a3ae-c66a9d99a7e6-20261202132521.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6413,104 +6509,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480016-naik-tipis-harga-emas-antam-hari-ini-24-november-2026-jadi-rp2507000-per-gram"
- },
- {
-  "slug": "obligasi-apic-tahap-i-rp1-triliun-ditawarkan-mulai-30-nov",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi APIC Tahap I: [Rp1 Triliun] Ditawarkan Mulai 30 Nov",
-  "deck": "Pacific Strategic Financial (APIC) membuka masa penawaran awal Obligasi Berkelanjutan I Tahap I senilai maksimal Rp1 triliun pada 30 November, bagian dari program senilai Rp2 triliun.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "APIC",
-   "obligasi",
-   "Pacific Strategic Financial",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_APIC_E019_5b2797c4-8019-42d5-a7e9-6aed9de099ed-20261124110201.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penjualan-mobil-diproyeksi-lampaui-target-850-ribu-unit",
-  "category": "Industri",
-  "title": "Penjualan Mobil Diproyeksi [Lampaui] Target 850 Ribu Unit",
-  "deck": "GAIKINDO memproyeksikan penjualan mobil nasional 2026 melampaui target 850 ribu unit, didorong pertumbuhan penjualan domestik dua digit sepanjang Januari-Oktober.",
-  "date": "24 November 2026",
-  "image": "assets/img/penjualan-mobil-diproyeksi-lampaui-target-850-ribu-unit.jpg",
-  "imageV": "mwu5jhat",
-  "tags": [
-   "otomotif",
-   "GAIKINDO",
-   "penjualan mobil",
-   "ekspor otomotif"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/permata-bank-gaikindo-auto-week-2026-kebut-penjualan-mobil-di-akhir-tahun/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "kppu-sulsel-awasi-tarif-transportasi-jelang-nataru",
-  "category": "Bisnis",
-  "title": "KPPU Sulsel Awasi Tarif Transportasi Jelang [Nataru]",
-  "deck": "KPPU Makassar berkoordinasi dengan Dishub Sulsel dan sejumlah instansi transportasi untuk mencegah pengaturan tarif saat lonjakan permintaan Natal dan Tahun Baru.",
-  "date": "24 November 2026",
-  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
-  "tags": [
-   "KPPU",
-   "Transportasi",
-   "Nataru",
-   "Sulawesi Selatan"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-makassar-kawal-persaingan-sehat-di-sektor-transportasi-jelang-nataru",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "bank-bjb-juara-umum-fkijk-jabar-2026",
-  "category": "Perbankan",
-  "title": "bank bjb [Juara Umum] FKIJK Jabar 2026",
-  "deck": "bank bjb memborong tujuh penghargaan dan menyabet gelar juara umum FOBS FKIJK Jawa Barat 2026, hasil kontingen 90 pegawai di cabang olahraga, seni, dan budaya.",
-  "date": "24 November 2026",
-  "image": "assets/img/bank-bjb-juara-umum-fkijk-jabar-2026.jpg",
-  "imageV": "mwu5jhpp",
-  "tags": [
-   "bank bjb",
-   "FKIJK Jabar 2026",
-   "OJK Jawa Barat",
-   "perbankan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480002-borong-7-penghargaan-bank-bjb-raih-juara-umum-fkijk-jabar-2026"
- },
- {
-  "slug": "suspensi-inps-dicabut-24-november-perdagangan-dibuka-lagi",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi INPS Dicabut 24 November, [Perdagangan] Dibuka Lagi",
-  "deck": "Bursa mencabut suspensi saham INPS mulai sesi I Call Auction, Selasa 24 November 2026, setelah syarat Papan Pemantauan Khusus dipenuhi.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INPS",
-   "suspensi saham",
-   "BEI",
-   "private placement"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_INPS_B007_c039d07c-68c4-4038-a0cd-3fd2b5276b6e-20261124085932.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppgl-negosiasi-ekspansi-usaha-dengan-dua-mitra-gagal",
-  "category": "Aksi Korporasi",
-  "title": "PPGL: Negosiasi Ekspansi Usaha dengan Dua Mitra [Gagal]",
-  "deck": "Negosiasi pengembangan usaha PPGL dengan PT Natadana Solusi Pratama dan PT Wani Piro Rek gagal disepakati 23 November 2026, perseroan fokus kembali ke freight forwarding.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGL",
-   "freight forwarding",
-   "negosiasi bisnis",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_PPGL_E019_8825634d-9280-4af1-9a7f-8b03280208a2-20261124084853.pdf",
-  "sourceLabel": "IDX"
  }
 ];

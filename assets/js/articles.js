@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "tlkm-ke-bei-bukan-tersangka-korupsi-kpk-2017-2018-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "TLKM ke BEI: Bukan Tersangka Korupsi KPK 2017-2018 [Klarifikasi]",
+  "deck": "TLKM menjawab permintaan BEI terkait pemberitaan dugaan korupsi pengadaan fiktif 2017-2018 di KPK, menegaskan tidak jadi tersangka dan belum ada dampak material.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T22:28:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TLKM_E023A_aa6fd3e8-4590-4ced-ab49-d1147f995ea2-20261202222847.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "KPK",
+   "korupsi",
+   "Telkom Indonesia"
+  ],
+  "body": [
+   "PT Telkom Indonesia (Persero) Tbk mengirim surat tertanggal 2 Desember 2026 kepada Bursa Efek Indonesia sebagai jawaban atas permintaan penjelasan BEI Nomor S-14887/BEI.PP2/12-2026 tertanggal 1 Desember 2026. Permintaan itu muncul setelah pemberitaan media massa soal penyidikan Komisi Pemberantasan Korupsi (KPK) terhadap dugaan korupsi pengadaan barang dan jasa fiktif di lingkungan Telkom Group pada periode 2017-2018. Surat jawaban ditandatangani Edie Kurniawan, SVP Corporate Secretary Telkom.",
+   "Dalam surat itu, Telkom menjelaskan perkara berkaitan dengan kerja sama penyediaan layanan perangkat elektronik dan perangkat keras komputer pada 2017-2018 kepada pihak swasta yang merupakan pelanggan Telkom Group, dengan Telkom Group berposisi sebagai penyedia jasa. Perkara ini masih dalam tahap penyidikan, yakni tahap pengumpulan bukti oleh KPK sebelum ada penetapan bersalah, dan Telkom menyatakan bersikap kooperatif dengan menyerahkan dokumen dan keterangan yang diminta penyidik. Perseroan menegaskan tidak ditetapkan sebagai tersangka maupun menjadi target perkara, dan sampai saat ini tidak ada anggota direksi, komisaris, atau pegawai aktif Telkom Group dan anak usahanya yang jadi tersangka. KPK hanya menetapkan satu tersangka perseorangan, yaitu mantan karyawan yang sudah tidak bekerja di Telkom Group.",
+   "Telkom menyebut perkara ini tidak berdampak material terhadap operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan sampai tanggal surat, meski tidak bisa memastikan dampak di masa depan. Perusahaan menyatakan skala bisnis dan arus kas operasional Telkom Group jauh lebih besar dibanding eksposur finansial dari kasus lama tersebut, yang sudah teridentifikasi lewat audit internal. Sebagai langkah mitigasi, manajemen menjalankan Fraud Risk Assessment, audit internal, sistem pelaporan pelanggaran (whistleblowing system), investigasi internal, serta pelaporan rutin ke Komite Audit, didukung kebijakan etika bisnis, pakta integritas, dan sertifikasi etika tahunan bagi seluruh karyawan."
+  ],
+  "fotoAdegan": "Technician inspecting fiber optic cables and server racks inside a telecommunications data center, cool blue indicator lights",
+  "takeaway": "Penjelasan ini saya nilai netral bagi TLKM: nama Telkom Group memang tersangkut penyidikan KPK, tetapi kasusnya berasal dari peristiwa 2017-2018 dan sampai saat ini tidak ada direksi, komisaris, atau pegawai aktif yang ditetapkan tersangka, hanya mantan karyawan yang sudah tidak bekerja di perusahaan. Pos yang tersentuh bukan laba atau kas saat ini, melainkan potensi beban hukum dan reputasi di masa depan, karena perseroan sendiri mengaku tidak bisa memastikan apakah kasus ini akan berdampak ke depan meski menilai skala bisnisnya jauh lebih besar dari eksposur kasus lama itu. Yang perlu dipantau selanjutnya adalah perkembangan penyidikan KPK, termasuk apakah status Telkom Group berubah dari sekadar diminta keterangan dan dokumen menjadi pihak yang diperiksa lebih jauh.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "sqmi-dirut-oktavia-mundur-plt-andrianto-gantikan-30-nov",
+  "category": "Aksi Korporasi",
+  "title": "SQMI: Dirut Oktavia Mundur, [Plt] Andrianto Gantikan 30 Nov",
+  "deck": "RUPST Wilton Makmur Indonesia menyetujui pengunduran diri Direktur Utama efektif 30 November 2026; Andrianto D. Lawrence jadi Plt Dirut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T22:05:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SQMI_E036_84ae7dbc-3ddf-4897-8a90-405c572841cc-20261202220545.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SQMI",
+  "tags": [
+   "SQMI",
+   "Wilton Makmur Indonesia",
+   "pergantian direksi",
+   "RUPST"
+  ],
+  "body": [
+   "Wilton Makmur Indonesia Tbk (SQMI) mengumumkan pergantian direksi menyusul keputusan Rapat Umum Pemegang Saham Tahunan (RUPST) pada 4 September 2026. Pada mata acara keempat rapat itu, pemegang saham menyetujui pengunduran diri Oktavia Budi Raharjo, MBA, dari jabatan Direktur Utama, berlaku efektif 30 November 2026. RUPST juga memberikan pembebasan dan pelunasan tanggung jawab penuh (acquit et de charge) kepada Oktavia atas tindakan pengurusannya, dengan syarat tindakan tersebut tercermin dalam laporan tahunan dan laporan keuangan perseroan serta bukan merupakan tindak pidana.",
+   "Sejak 30 November 2026 sampai penutupan RUPST tahun buku 2028 yang akan digelar pada 2029, susunan direksi perseroan terdiri dari dua orang, yaitu Andrianto D. Lawrence dan Chia Wei Yang (Ethan), tanpa jabatan Direktur Utama definitif. Untuk mengisi kekosongan itu, Andrianto D. Lawrence ditugaskan sebagai Pelaksana Tugas (Plt) Direktur Utama sampai ada RUPS yang menunjuk Direktur Utama baru. Di jajaran komisaris, Wijaya Lawrence tetap menjabat Komisaris Utama dan Mohammad Raylan tetap sebagai Komisaris Independen. Dokumen juga mencatat bahwa Mohammad Raylan merangkap jabatan komisaris di PT Merry Riana Edukasi Tbk.",
+   "RUPST memberikan kuasa kepada direksi, baik sendiri-sendiri maupun bersama-sama, untuk menuangkan seluruh keputusan tersebut dalam akta notaris dan menindaklanjutinya ke pihak-pihak terkait sesuai aturan yang berlaku. Keterbukaan informasi ini ditandatangani oleh Mohammad Noor Syahriel selaku Sekretaris Perusahaan dan disampaikan kepada OJK dan BEI pada 2 Desember 2026."
+  ],
+  "fotoAdegan": "Empty modern office corridor with glass meeting rooms in a Jakarta business tower, soft morning light, no people.",
+  "takeaway": "Perubahan ini saya nilai netral: pengunduran diri Direktur Utama berjalan lewat mekanisme RUPST yang resmi, dengan pembebasan tanggung jawab standar yang disyaratkan tidak menyangkut tindak pidana, jadi tidak ada indikasi masalah serius di baliknya. Yang perlu dicatat, posisi Direktur Utama kini tidak diisi definitif, melainkan hanya oleh Pelaksana Tugas (Plt) alias pejabat sementara, sehingga untuk saat ini perseroan berjalan tanpa kepastian kepemimpinan puncak jangka panjang, hal yang biasa diperhatikan pelaku pasar karena bisa memengaruhi kecepatan pengambilan keputusan strategis dan investasi, meski laporan ini sendiri tidak menyinggung angka ekuitas, arus kas, atau laba per saham. Yang perlu dipantau selanjutnya adalah kapan RUPS berikutnya digelar untuk menunjuk Direktur Utama definitif pengganti Oktavia Budi Raharjo, karena dokumen ini tidak menyebutkan tanggal pastinya, hanya menyebut bahwa susunan pengurus saat ini berlaku sampai penutupan RUPST tahun buku 2028 yang dijadwalkan pada 2029.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
   "slug": "iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar",
   "category": "Industri",
   "title": "IYMA Berdiri, [Benahi] Izin dan Marina Kapal Pesiar",
@@ -28,6 +82,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah secara konkret adalah terbentuknya satu wadah resmi bagi pelaku usaha kapal pesiar, dari sebelumnya bergerak sendiri-sendiri menjadi punya satu pintu untuk berunding dengan pemerintah soal izin dan marina. Yang terdampak langsung adalah pelaku usaha yacht sendiri, instansi perizinan seperti imigrasi dan bea cukai yang diajak membangun layanan satu pintu, serta masyarakat pesisir di Labuan Bajo, Lombok, dan Banyuwangi yang disebut akan dilibatkan dalam rantai ekonominya. Berita ini belum menyebut target waktu, nilai investasi, atau aturan resmi mana yang akan diubah, jadi belum bisa dipastikan apakah penyelarasan izin kapal dan visa wisatawan ini akan benar terwujud atau berhenti di tahap aspirasi organisasi yang baru berdiri. Yang perlu dipantau adalah apakah IYMA benar bertemu dengan instansi imigrasi dan bea cukai untuk membahas penyelarasan itu, karena itu akan jadi bukti pertama apakah asosiasi ini punya daya tawar nyata di luar seremoni pendiriannya.",
   "imageV": "mx69lbwd"
+ },
+ {
+  "slug": "mknt-revisi-laporan-keuangan-interim-usai-permintaan-bei",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Revisi Laporan Keuangan [Interim] Usai Permintaan BEI",
+  "deck": "MKNT menjawab permintaan penjelasan lanjutan BEI soal pemilik anak usaha energi HBEH, sekaligus menyatakan laporan keuangan kuartal III 2026 akan direvisi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T21:32:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MKNT_E023A_2133518d-acfd-4fb0-9c50-fdc8fb2cd414-20261202213253.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "Bursa Efek Indonesia",
+   "struktur kepemilikan",
+   "revisi laporan keuangan"
+  ],
+  "body": [
+   "PT Remitra Global International Tbk (MKNT), perusahaan yang sebelumnya bernama PT Mitra Komunikasi Nusantara Tbk, menyampaikan jawaban atas surat permintaan penjelasan lanjutan dari Bursa Efek Indonesia tertanggal 23 November 2026 yang menyusul kunjungan lapangan ke perusahaan. Dalam surat balasan tertanggal 2 Desember 2026 yang diteken Direktur Utama Santoso Widjojo, MKNT menjawab 16 pertanyaan Bursa, antara lain soal struktur kepemilikan anak usaha di sektor energi dan rencana revisi laporan keuangan. Perseroan menyatakan revisi Laporan Keuangan Konsolidasian Interim untuk periode yang berakhir 30 September 2026, dalam format PDF maupun XBRL beserta surat pernyataan Direksi dan penjelasan setiap perubahan, akan disampaikan melalui sistem IDXnet secepatnya setelah surat ini.",
+   "Soal struktur kepemilikan, MKNT menjelaskan bahwa PT Headwell Bintang Energi Hijau (HBEH), anak usaha di sektor energi, kini 98,88% sahamnya dikuasai Headwell Investment Limited (HIL), naik dari sebelumnya 85% pada 1 September 2026. Pada 17 September 2026, Siti Sarah Syawaliyah keluar sebagai pemegang saham HBEH dan posisinya diambil PT Ekosistem Sinergi Globalindo dengan porsi 0,37%. Kepemilikan HIL sendiri berubah total sejak akhir 2025, dari sebelumnya dipegang langsung oleh Handoyo Setiawan (60,15%), Kong Cho Wo (32,61%), dan Wang Yun Mei (7,24%), menjadi dipegang oleh Kong International Ltd (42,50%), Kong Cho Wo (22,50%), Yin Sing Industrial Co Ltd (25%), dan Perpetual Asset Appreciation Lte (10%). Perseroan menegaskan Handoyo Setiawan tetap menjadi pengendali HIL karena seluruh saham Kong International dimiliki olehnya, tetapi mengakui tidak memiliki akses informasi untuk mengetahui siapa pemilik manfaat sebenarnya dari Yin Sing Industrial Co Ltd dan Perpetual Asset Appreciation Lte, dua entitas yang bersama menguasai 35% saham HIL.",
+   "Perseroan juga menjelaskan sebab revisi Laporan Studi Kelayakan No. FS.07.26.002 belum bisa diterbitkan, yaitu karena rekan di Kantor Jasa Penilai Publik (KJPP) Sih Wiryadi dan Rekan yang menangani penilaian tersebut telah meninggal dunia, sementara tidak ada penilai publik lain di kantor itu yang menangani studi kelayakan bisnis. Laporan Penilaian Ekuitas No. 00028/2.0013-06/BS/05/0038/0/VII/2026 dari KJPP yang sama dinyatakan tidak memerlukan revisi. Karena kedua laporan itu disusun berdasarkan laporan keuangan CBS dan RUM per 31 Maret 2025 yang sudah melewati enam bulan, Perseroan menilai studi kelayakan dan penilaian perlu diulang dari awal menggunakan laporan keuangan auditan per 31 Desember 2026, dengan penunjukan KJPP pengganti baru dilakukan setelah laporan keuangan itu rampung diaudit."
+  ],
+  "fotoAdegan": "Technicians inspecting rows of solar panels on a rural hillside under an overcast Indonesian sky, no signage visible",
+  "takeaway": "Laporan ini condong negatif bagi emiten karena mengungkap dua celah transparansi sekaligus: Perseroan mengaku tidak bisa mengetahui siapa pemilik sebenarnya di balik dua entitas asing yang ikut mengendalikan anak usaha energinya, dan laporan keuangan kuartal III 2026 harus direvisi setelah permintaan Bursa. Yang tersentuh adalah pos ekuitas dan nilai aset Perseroan, karena laporan keuangan yang direvisi berarti angka kekayaan bersih yang sebelumnya dipublikasikan bisa berubah, sementara laporan kelayakan bisnis anak usahanya juga belum diperbarui sejak penilai yang menanganinya meninggal dunia, sehingga investor belum punya gambaran nilai terkini dari investasi tersebut. Yang perlu dipantau berikutnya adalah kapan revisi laporan keuangan interim itu benar-benar disampaikan ke sistem IDXnet, dan kapan Perseroan menunjuk kantor penilai pengganti untuk menyelesaikan studi kelayakan serta penilaian ekuitas anak usahanya, yang baru akan dilakukan setelah laporan keuangan auditan tahun buku 2026 selesai.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "kementerian-transmigrasi-raih-opini-wtp-dari-bpk",
@@ -987,6 +1068,126 @@ var ARTICLES = [
    {
     "tanggal": "2027-12-31",
     "acara": "Batas akhir penyelesaian transaksi divestasi Urecel Indonesia"
+   }
+  ]
+ },
+ {
+  "slug": "kupon-obligasi-excl-rp15-4-m-step-up-0-34-usai-downgrade-fitch",
+  "category": "Aksi Korporasi",
+  "title": "Kupon Obligasi EXCL Rp15,4 M: [Step-Up] 0,34% Usai Downgrade Fitch",
+  "deck": "EXCL membayar kupon ke-17 tiga seri obligasi senilai total Rp15,39 miliar pada 1 Desember 2026, termasuk tambahan bunga 0,34% akibat penurunan rating Fitch.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:05:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_EXCL_E019_53d8e7e0-344d-49a4-b1b1-07501542d41a-20261202140527.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EXCL",
+  "tags": [
+   "EXCL",
+   "obligasi",
+   "kupon",
+   "Fitch Ratings"
+  ],
+  "body": [
+   "PT XLSMART Telecom Sejahtera Tbk (EXCL) membayarkan kupon ke-17 untuk tiga seri Obligasi Berkelanjutan II XL Axiata Tahap I Tahun 2022 pada 1 Desember 2026. Seri B dengan tingkat bunga 7,74 persen per tahun membayar kupon senilai Rp7.969.394.250, Seri C dengan bunga 8,24 persen membayar Rp3.665.049.000, dan Seri D dengan bunga 8,59 persen membayar Rp3.758.232.375. Total ketiga seri yang dibayarkan mencapai sekitar Rp15,39 miliar.",
+   "Dalam laporan yang sama, perusahaan mengungkapkan bahwa tingkat bunga yang dibayarkan sudah termasuk tambahan cicilan bunga sebesar 0,34 persen per tahun yang dihitung secara pro rata. Tambahan ini dikenakan karena ada penurunan hasil pemeringkatan oleh Fitch Rating Indonesia, dan besarannya ditetapkan sesuai keputusan Rapat Umum Pemegang Obligasi pada 14 April 2025. Perusahaan menyebut rincian perhitungan tambahan bunga ini ada di file terlampir yang tidak disertakan dalam kutipan ini.",
+   "Laporan ditandatangani secara elektronik atas nama PT XLSMART Telecom Sejahtera Tbk oleh Cut Fika Lutfi, tanpa disebutkan dampak kejadian ini terhadap operasional, hukum, kondisi keuangan, atau kelangsungan usaha perusahaan di kolom yang disediakan."
+  ],
+  "fotoAdegan": "Telecom technician inspecting equipment cabinets and cables at a tower base, overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi EXCL karena tambahan bunga 0,34 persen setahun yang ikut dibayarkan kali ini muncul akibat penurunan peringkat kredit oleh Fitch Rating Indonesia, tanda bahwa lembaga pemeringkat menilai risiko membayar utang perusahaan sedikit naik. Pos yang tersentuh adalah beban bunga, yaitu biaya yang harus ditanggung perusahaan atas utang obligasinya. Kalau beban bunga naik, laba bersih yang tersisa untuk pemegang saham ikut tergerus karena sebagian pendapatan habis untuk membayar bunga yang lebih besar. Tambahan bunga ini berlaku pro rata dari nilai obligasi yang belum dilunasi, jadi bebannya akan terus muncul di setiap pembayaran kupon berikutnya selama rating belum diperbaiki. Yang perlu dipantau selanjutnya adalah hasil evaluasi rating Fitch berikutnya terhadap EXCL, karena penurunan lebih lanjut akan menambah lagi beban bunga serupa, sementara perbaikan rating bisa menghapusnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2025-04-14",
+    "acara": "RUPO putuskan step-up kupon 0,34% akibat downgrade Fitch"
+   },
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Pembayaran kupon ke-17 tiga seri obligasi EXCL"
+   }
+  ]
+ },
+ {
+  "slug": "dematerialisasi-saham-widi-tenggat-warkat-dikonversi-2030",
+  "category": "Aksi Korporasi",
+  "title": "Dematerialisasi Saham WIDI: [Tenggat] Warkat Dikonversi 2030",
+  "deck": "WIDI mengumumkan pemegang saham berbentuk warkat atau SKS wajib dikonversi lewat PT Bima Registra sebelum 6 Mei 2030, atau berisiko masuk status saham tidak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T13:36:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIDI_E019_6a36b63d-0988-4265-840b-a67ecf9a8fc0-20261202133616.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "PT Widiant Jaya Krenindo Tbk (WIDI), perusahaan penyewaan alat konstruksi dengan operator, mengumumkan pelaksanaan dematerialisasi saham pada 2 Desember 2026. Lewat pengumuman ini, Perseroan meminta pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS), yaitu sertifikat saham fisik lama, untuk mengurus pembaruan data dan mengembalikan SKS tersebut kepada Biro Administrasi Efek (BAE) PT Bima Registra di Satrio Tower Lantai 9, Jalan Prof. Dr. Satrio, Kuningan, Jakarta Selatan. Tujuannya adalah mengonversi saham fisik itu menjadi saham tanpa warkat yang tercatat dalam Rekening Titipan, sesuai Peraturan OJK Nomor 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas yang berlaku sejak 6 Mei 2025.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST milik KSEI dengan membayar biaya konversi sesuai jumlah saham. Bagi yang belum memiliki rekening tersebut, saham akan dititipkan atas nama pemegang saham sendiri, dengan syarat menyerahkan SKS asli, salinan KTP ber-NIK terbaru untuk WNI atau paspor untuk WNA, salinan NPWP, alamat email dan nomor telepon aktif, serta membayar biaya dematerialisasi. BAE menjanjikan penerbitan konfirmasi, termasuk Single Investor Identification (SID), dalam dua hari kerja sejak dokumen lengkap diterima.",
+   "Dokumen menyebutkan jangka waktu pelaksanaan dematerialisasi berlaku lima tahun sejak 6 Mei 2025 dan berakhir pada 6 Mei 2030. Setelah tenggat itu, saham warkat yang belum dikonversi tidak bisa lagi diperdagangkan baik di bursa maupun di luar bursa, dan akan dialihkan ke status aset tidak diklaim yang dikelola pihak yang ditunjuk OJK. Pemegang saham yang sahamnya sudah masuk kategori ini masih bisa mengajukan klaim penarikan, namun jendela waktunya baru dibuka pada 6 Mei 2035 dan ditutup pada 6 Mei 2065."
+  ],
+  "fotoAdegan": "Bank officers assisting a customer at a document counter with shelves of binders in the background, afternoon light.",
+  "takeaway": "Pengumuman ini netral bagi fundamental WIDI, karena sifatnya kepatuhan administratif terhadap aturan OJK soal penertiban status saham, bukan aksi korporasi yang mengubah nilai atau arah bisnis perusahaan. Yang tersentuh bukan laporan keuangan, melainkan status hukum kepemilikan: saham dalam bentuk warkat atau SKS, yaitu sertifikat kertas lama, harus dikonversi jadi catatan elektronik di Rekening Titipan supaya tetap bisa diperdagangkan. Pemegang saham WIDI yang masih memegang sertifikat fisik perlu bergerak sebelum 6 Mei 2030, sebab setelah tenggat itu sahamnya tidak bisa ditransaksikan dan berisiko dialihkan ke status aset tidak diklaim, yang baru bisa diklaim kembali lewat jendela 6 Mei 2035 sampai 6 Mei 2065. Yang perlu dipantau berikutnya adalah seberapa banyak pemegang saham WIDI yang masih berstatus warkat merespons sebelum tenggat 2030 tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2025-05-06",
+    "acara": "POJK 9/2025 tentang dematerialisasi saham mulai berlaku"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Pengumuman dematerialisasi saham WIDI diterbitkan"
+   },
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai dibuka pengajuan penarikan saham dari rekening aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Batas akhir pengajuan penarikan saham tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-sttp-8-desember-laba-bersih-stagnan-0-43",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose STTP 8 Desember: [Laba Bersih] Stagnan 0,43%",
+  "deck": "Siantar Top menggelar Public Expose Tahunan pada 8 Desember di Surabaya, memaparkan penjualan sembilan bulan 2026 naik 11,24% tapi laba bersih cuma tumbuh 0,43%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T13:25:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_STTP_E003_3af6a0a5-e87c-4177-a3ae-c66a9d99a7e6-20261202132521.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "STTP",
+  "tags": [
+   "STTP",
+   "Siantar Top",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Siantar Top Tbk (STTP) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara pemaparan kinerja yang dijadwalkan Selasa, 8 Desember 2026 pukul 10.00 WIB di Vasa Hotel Surabaya. Agenda utamanya adalah presentasi kinerja perseroan untuk periode sembilan bulan yang berakhir 30 September 2026. Dari materi yang sama terungkap bahwa penjualan bersih perseroan naik 11,24 persen menjadi Rp4,29 triliun dibandingkan Rp3,86 triliun pada periode yang sama tahun lalu, namun laba bersih hanya tumbuh 0,43 persen menjadi Rp888 miliar dari Rp885 miliar.",
+   "Laba kotor perseroan pun hanya naik 1,96 persen menjadi Rp1,23 triliun, jauh di bawah laju pertumbuhan penjualan, yang berarti biaya produksi naik lebih cepat daripada pendapatan. Dari sisi neraca per akhir September 2026, total aset STTP tercatat Rp8,99 triliun, naik dari Rp8,01 triliun pada akhir Desember 2025. Ekuitas perseroan ikut naik dari Rp7,31 triliun menjadi Rp8,21 triliun, sementara jumlah kewajiban hanya Rp780 miliar, naik tipis dari Rp687 miliar, yang menunjukkan perseroan tetap mengandalkan modal sendiri ketimbang utang untuk membiayai operasinya.",
+   "Materi paparan juga menyebutkan komposisi penjualan berdasarkan lokasi pabrik, yaitu 67 persen dari pabrik Sidoarjo, 23 persen dari Bekasi, dan 10 persen dari Medan. Susunan direksi dan komisaris yang disebutkan dalam materi adalah Armin Suwanto sebagai Direktur Utama, Shindo Sumidomo dan Osbert Kosasih sebagai Direktur, Juwita Wijaya sebagai Komisaris Independen, serta satu posisi Komisaris Utama."
+  ],
+  "fotoAdegan": "Workers in blue uniforms monitoring a conveyor line of fried snack crackers in an Indonesian food factory",
+  "takeaway": "Laporan ini cenderung netral dengan sedikit catatan waspada: penjualan sembilan bulan 2026 tumbuh dua digit, tapi laba bersih nyaris tidak bergerak karena laba kotor tumbuh jauh lebih lambat dari penjualan, tanda biaya produksi menggerus margin. Yang perlu diperhatikan investor adalah margin laba, yaitu berapa persen dari setiap rupiah penjualan yang akhirnya menjadi keuntungan bersih, karena di sinilah tekanan biaya terlihat meski omzet naik. Di sisi lain, ekuitas perseroan yang naik dari Rp7,31 triliun menjadi Rp8,21 triliun dengan utang yang relatif kecil menunjukkan fondasi keuangan STTP masih kuat. Yang perlu dipantau berikutnya adalah pemaparan lengkap di acara Public Expose Tahunan pada 8 Desember 2026, termasuk penjelasan manajemen soal penyebab tekanan margin tersebut dan rencana mengatasinya ke depan.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Pelaksanaan Public Expose Tahunan STTP di Surabaya"
    }
   ]
  },
@@ -39490,8 +39691,8 @@ var ARTICLES = [
  {
   "slug": "laba-panggil-rupslb-agendakan-perombakan-direksi-dan-komisaris",
   "category": "Aksi Korporasi",
-  "title": "LABA panggil RUPSLB, agendakan [perombakan] direksi dan komisaris",
-  "deck": "RUPSLB akan digelar 30 November 2026 untuk membahas pergantian susunan direksi dan dewan komisaris Green Power Group, dengan pemegang saham per 5 November 2026 berhak hadir.",
+  "title": "RUPSLB Kedua LABA 11 Desember: RUPS Pertama [Gagal Kuorum]",
+  "deck": "Risalah resmi menunjukkan RUPSLB pertama LABA pada 30 November hanya dihadiri 38,16% pemegang saham, jauh dari syarat lebih dari separuh, sehingga agenda pergantian direksi dan komisaris ditunda ke RUPSLB kedua 11 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T16:36:02",
@@ -39501,17 +39702,44 @@ var ARTICLES = [
   "tags": [
    "LABA",
    "RUPSLB",
-   "Direksi",
-   "Dewan Komisaris"
+   "Direksi dan Komisaris",
+   "Green Power Group"
   ],
   "body": [
-   "PT Green Power Group Tbk (LABA) mengumumkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) lewat surat Nomor 065/GPG-OJK/XI/2026, merujuk pemberitahuan rencana rapat yang sebelumnya disampaikan pada 22 Oktober 2026. Rapat dijadwalkan pada Senin, 30 November 2026 pukul 10.00 WIB, bertempat di Axa Tower, Jalan Prof. Dr. Satrio, Jakarta Selatan, serta dapat diikuti secara daring lewat platform Easy KSEI. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham per penutupan perdagangan Bursa Efek Indonesia pada 5 November 2026 yang berhak hadir atau mengirim wakil ke rapat ini.",
-   "Mata acara rapat hanya satu, yaitu persetujuan pengangkatan kembali atau perubahan susunan Direksi dan/atau Dewan Komisaris perseroan, dengan rujukan pada Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik. Dokumen pemanggilan ini tidak mencantumkan nama kandidat yang diusulkan untuk duduk di direksi atau komisaris baru. Bahan terkait agenda tersebut baru dapat diakses pemegang saham di kantor perseroan sejak tanggal pemanggilan, 6 November 2026, sampai hari rapat pada 30 November 2026.",
-   "Bagi pemegang saham yang ingin memberikan suara lewat Easy KSEI, deklarasi kehadiran, kuasa, dan pilihan suara harus disampaikan paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat. Pemegang saham atau kuasanya yang tidak menyampaikan pilihan suara sampai sesi pemungutan suara per mata acara ditutup akan otomatis dihitung sebagai abstain. Surat pemanggilan ini diteken oleh Direktur Utama Chen Xiaoxiao."
+   "Ringkasan risalah resmi yang diterbitkan Green Power Group pada 2 Desember 2026 mengonfirmasi bahwa RUPSLB pertama pada 30 November 2026 hanya dihadiri pemegang saham yang mewakili 421.016.600 saham, atau 38,16% dari 1.103.402.553 saham dengan hak suara yang beredar. Jumlah itu jauh di bawah syarat kuorum, yaitu kehadiran lebih dari separuh pemegang saham, sehingga rapat yang hanya berlangsung 13 menit (pukul 10.05 sampai 10.18 WIB) itu dinyatakan tidak sah dan agenda tunggalnya, perubahan susunan direksi dan dewan komisaris, batal diputuskan. Rapat yang digelar di Axa Tower, Jakarta Selatan, itu dipimpin oleh Komisaris Independen Erik Djaja.",
+   "Karena kuorum tidak tercapai, perseroan sudah memanggil RUPSLB kedua pada Jumat, 11 Desember 2026 pukul 10.00 WIB, di lokasi yang sama, dan bisa diikuti secara daring lewat platform Easy KSEI. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per penutupan perdagangan Bursa Efek Indonesia pada 1 Desember 2026. Agendanya tetap sama seperti rapat pertama, yaitu satu mata acara tunggal berupa persetujuan pengangkatan kembali atau perubahan susunan direksi dan/atau dewan komisaris, dan sampai pemanggilan ini terbit, perseroan belum mengungkap nama kandidat yang diusulkan mengisi kursi tersebut.",
+   "Bagi pemegang saham yang memilih lewat Easy KSEI, deklarasi kehadiran, kuasa, dan pilihan suara harus disampaikan paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat. Pemegang saham atau kuasanya yang tidak menyampaikan pilihan suara sampai sesi pemungutan per mata acara ditutup otomatis dihitung sebagai abstain.",
+   "Risalah ini juga mencatat susunan direksi dan komisaris yang masih menjabat sambil menunggu keputusan RUPSLB kedua: Direksi terdiri dari Chen Xiaoxiao sebagai Direktur Utama, serta Kurnia Ngatimin dan Wahyu Eka Saputra sebagai Direktur. Dewan Komisaris terdiri dari Sutanty Jakidjan sebagai Komisaris Utama, serta Hanry Darsono dan Erik Djaja sebagai Komisaris."
   ],
   "fotoAdegan": "Empty corporate boardroom with a long table, leather chairs, and city skyline visible through floor to ceiling windows, soft morning light",
-  "takeaway": "Pemanggilan ini tergolong netral karena isinya baru sebatas undangan rapat, belum memastikan siapa yang akan masuk atau keluar dari direksi dan komisaris Green Power Group. Yang tersentuh di sini bukan pos keuangan seperti modal atau laba per saham, melainkan susunan kepemimpinan perusahaan, yang tetap penting dipantau karena pergantian direksi atau komisaris bisa mengubah arah strategi dan kebijakan operasional perseroan ke depan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 30 November 2026, termasuk nama-nama yang diusulkan menggantikan atau mempertahankan posisi di direksi dan dewan komisaris, karena dokumen pemanggilan ini sendiri belum mengungkap kandidatnya.",
-  "sentimen": "netral"
+  "takeaway": "Risalah ini tetap netral bagi fundamental Green Power Group, sebab yang gagal diputuskan hanya susunan direksi dan komisaris, bukan permodalan, arus kas, atau beban bunga perusahaan. Yang tersentuh di sini adalah tata kelola kepemimpinan: kuorum kehadiran cuma 38,16%, jauh di bawah syarat lebih dari separuh pemegang saham, yang menandakan belum ada kekuatan pemegang saham yang cukup solid untuk memutuskan arah kepemimpinan perseroan saat ini. Pos keuangan seperti ekuitas, laba per saham, atau arus kas belum tersentuh sama sekali oleh agenda ini, karena mata acaranya memang bukan soal modal atau utang. Yang perlu dipantau berikutnya adalah hasil RUPSLB kedua pada 11 Desember 2026: apakah kuorum kali ini tercapai, dan nama-nama kandidat direksi serta komisaris yang akhirnya diusulkan, sebab belum ada dokumen yang mengungkap kandidatnya sampai sekarang.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T23:01:19",
+    "ringkas": "RUPSLB pertama LABA gagal kuorum pada 30 November, RUPSLB kedua dipanggil untuk 11 Desember 2026 dengan agenda sama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LABA_E002_4f79dbf6-0dde-4b89-b006-380347b39990-20261202230121.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-02T22:55:43",
+    "ringkas": "Risalah resmi: RUPSLB pertama LABA hanya dihadiri 38,16% pemegang saham, jauh dari syarat kuorum, agenda direksi-komisaris tertunda.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LABA_E013_549bda43-4051-4d48-8621-f3076bc40ca0-20261202225545.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-02T22:55:43",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB kedua"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB kedua LABA digelar"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "masb-direksi-fely-retnowati-tambah-saham-jadi-294-400-lembar",
@@ -84012,8 +84240,8 @@ var ARTICLES = [
  {
   "slug": "epac-panggil-rupslb-bahas-rights-issue-buyback-setop-segmen",
   "category": "Aksi Korporasi",
-  "title": "EPAC Panggil RUPSLB, Bahas [Rights Issue], Buyback, Setop Segmen",
-  "deck": "RUPSLB EPAC pada 3 November 2026 akan memutuskan rights issue, penghentian segmen kemasan fleksibel konvensional, dan buyback saham.",
+  "title": "RUPSLB EPAC 3 Nov: [Right Issue] hingga 2,9 Miliar Saham Disetujui",
+  "deck": "RUPSLB EPAC pada 3 November 2026 menyetujui rights issue hingga 2,9 miliar saham baru, kenaikan modal dasar, penghentian segmen kemasan konvensional, dan pergantian komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Oktober 2026",
   "isoDate": "2026-10-12T14:32:21",
@@ -84023,17 +84251,34 @@ var ARTICLES = [
   "tags": [
    "EPAC",
    "RUPSLB",
-   "rights issue",
-   "buyback saham"
+   "Right Issue",
+   "Komisaris"
   ],
   "body": [
-   "PT Megalestari Epack Sentosaraya Tbk (EPAC) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 3 November 2026 pukul 10.00 WIB di IBIS Style Hotel Jakarta Tanah Abang. Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham per penutupan perdagangan Bursa Efek Indonesia pada Jumat, 9 Oktober 2026. Rapat ini membawa lima agenda, mencakup perubahan susunan Dewan Komisaris, perubahan modal dasar, rencana penambahan modal, penghentian satu segmen usaha, dan pembelian kembali saham.",
-   "Tiga agenda pertama berkaitan dengan struktur permodalan. Agenda pertama meminta persetujuan perubahan anggota Komisaris sesuai Pasal 18(4) Anggaran Dasar Perseroan dan Peraturan OJK No. 33/POJK.04/2014. Agenda kedua meminta persetujuan peningkatan modal dasar beserta perubahan Anggaran Dasar sesuai UU No. 40 Tahun 2007 tentang Perseroan Terbatas. Agenda ketiga adalah persetujuan Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD), yaitu rights issue yang sebelumnya sudah dipastikan perseroan senilai 2 miliar saham baru dengan potensi dilusi 37,71 persen, mengikuti POJK No. 32/POJK.04/2015 sebagaimana diubah POJK No. 14/POJK.04/2019.",
-   "Agenda keempat meminta kuasa bagi Direksi untuk menghentikan operasional segmen usaha kemasan fleksibel konvensional milik perseroan, sejalan dengan rencana memfokuskan bisnis pada produksi kemasan fleksibel melalui platform digital yang sudah diungkapkan perseroan lewat surat keterbukaan informasi tanggal 27 Agustus 2026. Agenda kelima adalah persetujuan rencana pembelian kembali saham (buyback) sesuai POJK No. 29 Tahun 2023. Bahan rapat tersedia di kantor perseroan sejak 12 Oktober 2026, dan pemegang saham yang ingin memberi suara lewat aplikasi eASY.KSEI wajib menyampaikan deklarasi kehadiran atau kuasa paling lambat pukul 12.00 WIB pada 2 November 2026, satu hari kerja sebelum rapat."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Megalestari Epack Sentosaraya Tbk (EPAC) yang digelar 3 November 2026 resmi menyetujui seluruh empat agenda yang diajukan, dengan dukungan suara di atas 99,9 persen pada tiap agenda. Rapat dihadiri pemegang saham yang mewakili 2.328.730.000 saham, atau 70,5 persen dari seluruh saham dengan hak suara, menurut ringkasan risalah rapat yang disampaikan perseroan ke Bursa Efek Indonesia pada 2 Desember 2026.",
+   "Agenda paling menentukan bagi struktur permodalan adalah persetujuan rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD), yaitu rights issue. Menurut salinan keterangan notaris, perseroan disetujui menerbitkan saham baru sebanyak-banyaknya 2,9 miliar lembar dengan nilai nominal Rp50 per saham, dalam jangka waktu 12 bulan sejak tanggal keputusan rapat. Perlu dicatat, salinan dokumen yang kami terima memuat angka dalam kurung yang berbeda, yakni 'dua miliar', sehingga ada kemungkinan ketidakcocokan angka pada salinan tersebut. Sebelumnya, pada pengumuman RUPSLB Oktober lalu, perseroan menyebut rencana ini bernilai 2 miliar saham baru dengan potensi dilusi 37,71 persen bagi pemegang saham lama.",
+   "Pemegang saham juga menyetujui kenaikan modal dasar perseroan, yakni batas maksimum modal yang boleh diterbitkan sesuai anggaran dasar, menjadi Rp660,68 miliar yang terbagi menjadi 13.213.600.000 lembar saham bernilai nominal Rp50 per saham. Agenda lain yang disetujui adalah pemberian kuasa kepada Direksi untuk menghentikan operasional segmen usaha kemasan fleksibel konvensional, sejalan dengan rencana perseroan memfokuskan bisnis pada kemasan fleksibel berbasis platform digital yang sudah diungkapkan sejak 27 Agustus 2026.",
+   "Di sisi kepengurusan, rapat menyetujui pemberhentian Bong Kioen Thian dari jabatan Komisaris Independen, pemindahan Alex Budiarjo dari Komisaris Utama menjadi Komisaris, pengangkatan Noprian Fadli sebagai Komisaris Utama baru, dan pengangkatan Mas Achmad Daniri sebagai Komisaris Independen baru. Susunan Direksi, yaitu Bahar sebagai Direktur Utama dan Nicky Gunhadi sebagai Direktur, tidak berubah. Dokumen ringkasan risalah ini tidak menyebut hasil agenda pembelian kembali saham (buyback) yang sebelumnya juga masuk dalam pemanggilan RUPSLB Oktober lalu, sehingga kelanjutan rencana buyback itu belum bisa dipastikan dari dokumen ini."
   ],
   "fotoAdegan": "Workers checking rolls of flexible plastic packaging material on an industrial production line inside a factory warehouse in Indonesia",
-  "takeaway": "Laporan ini netral bagi fundamental EPAC karena isinya baru memformalkan rencana yang sebagian sudah diketahui pasar, yaitu rights issue dengan dilusi 37,71 persen yang sudah dipastikan pekan lalu, dan rencana setop segmen kemasan konvensional yang sudah diungkapkan sejak Agustus. Dua pos yang tersentuh adalah jumlah saham beredar dan laba per saham, yaitu keuntungan perusahaan dibagi jumlah saham yang ada: rights issue menambah saham beredar sehingga laba per saham bisa terdilusi, sementara buyback bekerja sebaliknya dengan mengurangi saham di pasar, jadi efek bersihnya baru bisa dihitung setelah rasio dan ukuran pastinya diumumkan. Penghentian segmen kemasan konvensional juga berarti ada bagian pendapatan yang akan hilang selama masa transisi ke platform digital. Yang perlu dipantau adalah hasil RUPSLB pada 3 November 2026, karena di situlah besaran rights issue, ukuran buyback, dan kepastian penghentian segmen konvensional baru akan disahkan pemegang saham.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi fundamental EPAC karena isinya memformalkan rencana yang sebagian sudah diketahui pasar sejak Oktober, tanpa mengubah besaran dilusi secara signifikan dari yang sudah diperkirakan. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham, karena rights issue menambah lembar saham di pasar sehingga keuntungan perusahaan terbagi ke lebih banyak saham, serta ekuitas yang bertambah dari dana hasil penerbitan saham baru. Penghentian segmen kemasan konvensional juga berarti ada bagian pendapatan yang hilang selama masa transisi ke platform digital, meski ini sejalan dengan strategi yang sudah diumumkan. Yang perlu dipantau berikutnya adalah pelaksanaan rights issue dalam 12 bulan sejak 3 November 2026, termasuk harga dan jumlah pasti saham baru yang akan diterbitkan, serta kejelasan nasib agenda buyback saham yang sempat masuk pemanggilan RUPSLB namun tidak disebut hasilnya dalam ringkasan risalah ini.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T20:55:50",
+    "ringkas": "RUPSLB EPAC 3 November resmi menyetujui rights issue hingga 2,9 miliar saham, kenaikan modal dasar, stop segmen konvensional, dan pergantian komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_EPAC_E013_f65ca0f6-be11-40db-8792-cd98894f493c-20261202205552.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-02T20:55:50",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-03",
+    "acara": "RUPSLB terlaksana, rights issue dan stop segmen disetujui"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "inps-gelar-rupslb-usai-catat-ekuitas-negatif-rp42-8-miliar",

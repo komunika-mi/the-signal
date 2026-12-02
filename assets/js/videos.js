@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "qcWgi0ZaUYI",
+  "title": "Ekonomi Iran Anjlok, Riyal Tembus 3 Juta per Dolar AS",
+  "category": "Global",
+  "program": "Onenews Update",
+  "summary": "Nilai tukar riyal Iran terus merosot hingga menembus level 3 juta riyal per dolar AS, mencerminkan tekanan ekonomi yang makin berat bagi negara tersebut.",
+  "takeaway": "Pelemahan ekstrem mata uang Iran jadi indikator risiko ekonomi yang relevan bagi pembaca yang mengamati dinamika pasar global.",
+  "terbit": "2026-12-02T12:00:36+00:00"
+ },
+ {
+  "id": "kFHq_-MeorM",
+  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "OECD mengusulkan agar Indonesia mengurangi subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan tunai yang lebih tepat sasaran.",
+  "takeaway": "Arah kebijakan subsidi BBM penting diikuti karena berdampak langsung pada anggaran negara dan daya beli masyarakat.",
+  "terbit": "2026-12-02T11:50:05+00:00"
+ },
+ {
   "id": "-XekwMmQ9v8",
   "title": "Pandu Sjahrir Mundur dari Danantara Indonesia",
   "category": "BUMN",

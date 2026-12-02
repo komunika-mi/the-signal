@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "qcWgi0ZaUYI",
+  "title": "Ekonomi Iran Anjlok, Riyal Tembus 3 Juta per Dolar AS",
+  "category": "Global",
+  "program": "Onenews Update",
+  "summary": "Nilai tukar riyal Iran terus merosot hingga menembus level 3 juta riyal per dolar AS, mencerminkan tekanan ekonomi yang makin berat bagi negara tersebut.",
+  "takeaway": "Pelemahan ekstrem mata uang Iran jadi indikator risiko ekonomi yang relevan bagi pembaca yang mengamati dinamika pasar global."
+ },
+ {
+  "id": "kFHq_-MeorM",
+  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "OECD mengusulkan agar Indonesia mengurangi subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan tunai yang lebih tepat sasaran.",
+  "takeaway": "Arah kebijakan subsidi BBM penting diikuti karena berdampak langsung pada anggaran negara dan daya beli masyarakat."
+ },
+ {
   "id": "-XekwMmQ9v8",
   "title": "Pandu Sjahrir Mundur dari Danantara Indonesia",
   "category": "BUMN",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Menteri Keuangan Suahasil Nazara menargetkan pertumbuhan ekonomi Indonesia naik ke 6 persen pada 2027, dari proyeksi 5,5-5,6 persen pada 2026, dengan investasi sebagai pendorong utama.",
   "takeaway": "Target dan asumsi pertumbuhan dari Menteri Keuangan jadi acuan penting bagi pelaku usaha dan investor dalam menyusun rencana tahun depan."
- },
- {
-  "id": "Jp9tnTeRkUA",
-  "title": "Peluang dan Tantangan Ekonomi RI 2027",
-  "category": "Makroekonomi",
-  "program": "tvOneNews",
-  "summary": "Pertumbuhan ekonomi Indonesia 2027 diproyeksikan 5,1 persen hingga di atas 6 persen, meski tertekan nilai tukar rupiah, suku bunga global, dan kebutuhan perbaikan iklim investasi.",
-  "takeaway": "Proyeksi ini relevan bagi pembaca karena menggambarkan arah kebijakan fiskal dan moneter pemerintah dalam menghadapi tekanan eksternal tahun depan."
- },
- {
-  "id": "MuAOIrcTjSY",
-  "title": "Petani Tebu Gelar Aksi Unjuk Rasa di Kantor Kejati Lampung",
-  "category": "Industri",
-  "program": "Kabar Pagi",
-  "summary": "Ribuan petani tebu yang bermitra dengan PT Pemuka Sakti Manis Indah (PSMI) berunjuk rasa di depan Kantor Kejaksaan Tinggi Lampung, mendesak penegak hukum menindaklanjuti sengketa dengan perusahaan tersebut.",
-  "takeaway": "Aksi ini mencerminkan ketegangan antara petani tebu dan mitra industrinya, yang berpotensi mempengaruhi pasokan bahan baku gula di daerah tersebut."
  }
 ];

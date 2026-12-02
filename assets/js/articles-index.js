@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "airlangga-target-ekonomi-ri-tumbuh-6-tahun-2027",
+  "category": "Makroekonomi",
+  "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
+  "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "pertumbuhan ekonomi",
+   "pajak penghasilan",
+   "New Asia Forum",
+   "izin usaha"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7275/menko-airlangga-paparkan-empat-mesin-pertumbuhan-ekonomi-6-di-new-asia-forum-bali",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga",
+  "category": "UMKM",
+  "title": "Koperasi Desa Dikelola [Agrinas] Dua Tahun sebelum ke Warga",
+  "deck": "Mendag Budi Santoso meninjau Koperasi Desa Merah Putih di Badung, Bali, bagian kunjungan serempak ke 141 titik koperasi se-Indonesia yang diatur Perpres 82/2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga.jpg",
+  "imageV": "mx64tu25",
+  "tags": [
+   "KDKMP",
+   "Koperasi Desa Merah Putih",
+   "Kementerian Perdagangan",
+   "Bali"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-dorong-kdkmp-segera-berfungsi-penuh",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "pertamina-trans-kontinental-raih-bisra-lewat-desa-energi-berdikari",
+  "category": "BUMN",
+  "title": "Pertamina Trans Kontinental Raih BISRA Lewat [Desa Energi Berdikari]",
+  "deck": "Pertamina Trans Kontinental menang penghargaan BISRA 2026 atas program Desa Energi Berdikari di Kariangau, Balikpapan, yang memadukan budidaya pangan dan energi surya untuk warga sekitar.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/pertamina-trans-kontinental-raih-bisra-lewat-desa-energi-berdikari.jpg",
+  "imageV": "mx64tuym",
+  "tags": [
+   "Pertamina",
+   "BUMN",
+   "CSR",
+   "Desa Energi Berdikari"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481589-strategi-ptk-dorong-ekonomi-sirkular-dan-energi-bersih-bagi-masyarakat-kariangau"
+ },
+ {
   "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
   "category": "Aksi Korporasi",
   "title": "BMRI Siapkan Rp1 Triliun untuk [Pelunasan] Obligasi 29 Desember",
@@ -707,7 +758,7 @@ var ARTICLES = [
   "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
   "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
   "date": "1 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "Neraca Dagang",
    "Ekspor Impor",
@@ -723,7 +774,7 @@ var ARTICLES = [
   "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
   "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "Inflasi",
    "Bank Indonesia",
@@ -1016,7 +1067,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -1353,7 +1404,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -1625,7 +1676,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -1641,7 +1692,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -4168,7 +4219,7 @@ var ARTICLES = [
   "title": "Indonesia Incar Keanggotaan OECD [Pertama] dari ASEAN 2028",
   "deck": "Indonesia menargetkan keanggotaan penuh OECD pada 2028, setelah penilaian teknis rampung sekitar 80 persen pada 24 dari 25 komite organisasi tersebut.",
   "date": "26 November 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -4582,7 +4633,7 @@ var ARTICLES = [
   "title": "Pemerintah Rilis Stimulus Akhir Tahun, Kejar Pertumbuhan [8%] 2029",
   "deck": "Pemerintah menyiapkan stimulus daya beli akhir tahun dan mendorong investasi AI serta semikonduktor demi pertumbuhan 8 persen pada 2029, usai ekonomi tumbuh 5,47 persen di triwulan III 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "stimulus akhir tahun",
@@ -4776,7 +4827,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh 5,47%, Pemerintah Incar [6%] di 2027",
   "deck": "Kemenko Perekonomian melaporkan pertumbuhan ekonomi triwulan III 2026 capai 5,47 persen, sembari memasang target 6 persen pada 2027 lewat empat strategi.",
   "date": "25 November 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
+  "image": "assets/img/bongkar-muat-truk.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "Kemenko Perekonomian",
@@ -5298,7 +5349,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
   "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/bongkar-muat-truk.jpg",
+  "image": "assets/img/terminal-bus.jpg",
   "tags": [
    "IEU-CEPA",
    "diplomasi ekonomi",
@@ -6459,53 +6510,6 @@ var ARTICLES = [
    "NAB Reksa Dana"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XDES_E023A_566ec473-2d47-4f83-bf0f-88f0741ed305-20261123223437.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-asha-19-nov-direksi-komisaris-diangkat-kembali-5-tahun",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ASHA 19 Nov: Direksi-Komisaris [Diangkat Kembali] 5 Tahun",
-  "deck": "RUPSLB ASHA menyetujui dispensasi keterlambatan dan pengangkatan kembali direksi-komisaris lama untuk 5 tahun, serta penyesuaian anggaran dasar soal klasifikasi usaha.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASHA",
-   "RUPSLB",
-   "pengangkatan kembali direksi",
-   "anggaran dasar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ASHA_E019_a20957d2-0eb6-47dd-a7cd-746ef52329c3-20261123213038.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-pgjo-digelar-30-desember-pemanggilan-8-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PGJO Digelar 30 Desember, [Pemanggilan] 8 Desember",
-  "deck": "PGJO menjadwalkan RUPSLB pada 30 Desember 2026, dengan pemanggilan resmi 8 Desember dan batas usul agenda pemegang saham 1 Desember 2026.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PGJO",
-   "RUPSLB",
-   "Bahtera Bumi Raya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_PGJO_E001_7bc944b5-7208-4aa9-ba11-8e70540e790d-20261123201820.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgwg-jaminan-perusahaan-rp279-m-ke-bank-mandiri-untuk-anak-usaha",
-  "category": "Aksi Korporasi",
-  "title": "DGWG: [Jaminan Perusahaan] Rp279 M ke Bank Mandiri untuk Anak Usaha",
-  "deck": "DGWG memberi jaminan perusahaan maksimum Rp279,315 miliar ke Bank Mandiri untuk fasilitas modal kerja dua anak usahanya, DGW dan FIT, setara 25,6% dari ekuitas Perseroan.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGWG",
-   "transaksi material",
-   "corporate guarantee",
-   "Bank Mandiri"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_DGWG_E025B_a343e29e-34c0-4d04-a874-e5cd617e10df-20261123195725.pdf",
   "sourceLabel": "IDX"
  }
 ];

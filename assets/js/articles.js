@@ -3,6 +3,83 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wika-gagal-bayar-kupon-obligasi-dan-sukuk-rupo-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "WIKA Gagal Bayar Kupon Obligasi dan Sukuk, [RUPO] 30 Desember",
+  "deck": "WIKA dinyatakan lalai membayar bunga obligasi dan bagi hasil sukuk yang jatuh tempo 3 November 2026; RUPO/RUPSU empat seri surat utang digelar 30 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T20:04:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_17562005-a97d-4dc2-851d-88469463526a-20261202200411.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Bank Mega Tbk selaku wali amanat mengumumkan bahwa PT Wijaya Karya (Persero) Tbk dinyatakan lalai membayar kewajiban kepada pemegang obligasi dan sukuk. Kelalaian itu meliputi Bunga ke-16 Obligasi Berkelanjutan III Wijaya Karya Tahap I Tahun 2022 Seri A, B, dan C, serta Pendapatan Bagi Hasil ke-15 Sukuk Mudharabah Berkelanjutan III Tahap I Tahun 2022 Seri A dan Bagi Hasil ke-16 Seri B dan C. Seluruh kewajiban itu jatuh tempo pada 3 November 2026, dan hingga batas waktu yang ditetapkan dalam perjanjian perwaliamanatan, WIKA tidak memperbaiki kelalaian tersebut. Bank Mega menyatakan akan mengambil tindakan sesuai ketentuan dalam perjanjian perwaliamanatan.",
+   "Bersamaan dengan itu, WIKA dan Bank Mega mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Mudharabah (RUPSU) di Jakarta pada Rabu, 30 Desember 2026. Rapat ini mencakup empat seri surat utang: Obligasi Berkelanjutan III Tahap I 2022, Obligasi Berkelanjutan I Tahap II 2021, Sukuk Mudharabah Berkelanjutan I Tahap II 2021, dan Obligasi Berkelanjutan I Tahap I 2020. Sesuai POJK No. 20/POJK.04/2020, panggilan resmi untuk RUPO dan RUPSU tersebut baru akan dimuat di satu surat kabar harian nasional pada Rabu, 16 Desember 2026.",
+   "Laporan keterbukaan informasi yang disampaikan WIKA ke OJK dan BEI pada 2 Desember 2026 ini adalah bukti bahwa pengumuman RUPO dan RUPSU sudah dipublikasikan di harian Terbit dan situs resmi perusahaan pada hari yang sama. Surat ditandatangani oleh Corporate Secretary WIKA, Ngatemin."
+  ],
+  "fotoAdegan": "Highway flyover construction site with cranes and workers in safety vests under an overcast sky",
+  "takeaway": "Ini sinyal negatif bagi WIKA karena perusahaan dinyatakan lalai membayar kupon obligasi dan bagi hasil sukuk yang sudah jatuh tempo sejak awal November, dan tenggat perbaikannya sudah lewat tanpa penyelesaian. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang tersedia untuk membayar kewajiban sehari-hari: ketidakmampuan membayar bunga utang yang sudah dijadwalkan biasanya menandakan kas perusahaan sedang ketat. Pelaku pasar mencermati ini karena gagal bayar bisa memicu pemegang obligasi menuntut pelunasan lebih cepat atau restrukturisasi, yang kalau terjadi akan menambah beban keuangan WIKA ke depan. Yang perlu dipantau adalah RUPO dan RUPSU pada 30 Desember 2026, saat pemegang obligasi dan sukuk akan membahas langkah lanjutan atas kelalaian ini, serta panggilan resmi rapat yang baru dimuat di koran pada 16 Desember 2026.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-03",
+    "acara": "Jatuh tempo bunga obligasi dan bagi hasil sukuk yang gagal dibayar"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Panggilan resmi RUPO dan RUPSU dimuat di koran nasional"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO dan RUPSU empat seri obligasi dan sukuk WIKA digelar"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-wika-30-desember-panggilan-dimuat-media-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Panggilan] Dimuat Media 16 Desember",
+  "deck": "Wali amanat Bank Mega mengumumkan panggilan RUPO obligasi WIKA tahap I 2020 akan dimuat di koran nasional 16 Desember, rapat digelar 30 Desember di Jakarta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T20:04:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_06a3218d-a113-425a-9470-7328a2943f0a-20261202200402.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "RUPO",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Bank Mega Tbk selaku wali amanat Obligasi Berkelanjutan I Wijaya Karya Tahap I Tahun 2020 mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Obligasi (RUPO) di Jakarta pada Rabu, 30 Desember 2026. Sesuai Perjanjian Perwaliamanatan Akta No. 33 tanggal 22 September 2020 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito, serta Peraturan OJK No. 20/POJK.04/2020 tentang Kontrak Perwaliamanatan Efek Bersifat Utang dan Sukuk, panggilan resmi untuk RUPO tersebut baru akan dimuat di satu media cetak harian berperedaran nasional pada Rabu, 16 Desember 2026.",
+   "Pengumuman ini merupakan tahap awal menjelang panggilan resmi RUPO, dan belum merinci agenda rapat. Agenda lengkap biasanya baru diungkap dalam panggilan resmi yang dimuat di koran pada 16 Desember. RUPO untuk seri obligasi ini muncul tidak lama setelah WIKA diberitakan dinyatakan lalai membayar kupon obligasi dan bagi hasil sukuk yang sudah jatuh tempo sejak awal November 2026, sehingga rapat ini kemungkinan menjadi forum bagi pemegang obligasi untuk membicarakan langkah lanjutan terkait kewajiban yang belum dibayar tersebut."
+  ],
+  "fotoAdegan": "Workers and heavy machinery at a large highway construction site in Jakarta under an overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi WIKA karena RUPO yang diumumkan adalah kelanjutan langsung dari gagal bayar kupon obligasi dan bagi hasil sukuk yang sudah diberitakan sebelumnya, bukan peristiwa korporasi yang berdiri sendiri. Yang tersentuh di sini adalah arus kas perusahaan, yaitu uang tunai yang masuk dan keluar dari kas WIKA, karena ketidakmampuan membayar kupon tepat waktu biasanya menandakan uang tunai yang tersedia tidak cukup menutup kewajiban utang jangka pendek. Pelaku pasar memperhatikan RUPO semacam ini karena di situlah pemegang obligasi bisa menuntut skema pembayaran baru atau bahkan mempercepat jatuh tempo seluruh utang jika tidak puas. Yang perlu dipantau berikutnya adalah pemuatan panggilan resmi RUPO di koran nasional pada 16 Desember 2026, yang akan memuat agenda rinci, serta pelaksanaan RUPO itu sendiri di Jakarta pada 30 Desember 2026.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Panggilan resmi RUPO dimuat di media cetak nasional"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO Obligasi Berkelanjutan I WIKA Tahap I 2020 digelar di Jakarta"
+   }
+  ]
+ },
+ {
   "slug": "airlangga-target-ekonomi-ri-tumbuh-6-tahun-2027",
   "category": "Makroekonomi",
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
@@ -84,6 +161,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah pengakuan eksternal lewat sebuah ajang penghargaan atas program CSR PTK, bukan perubahan aturan atau kebijakan. Pihak yang jelas terdampak adalah warga di sekitar Kariangau, Balikpapan, yang ikut kegiatan hidroponik, bioflok, dan budidaya maggot, serta memanfaatkan panel surya yang dipasang perusahaan. Berita ini belum menyebut berapa banyak keluarga yang terlibat, berapa dana CSR yang dialokasikan, atau apakah pendapatan warga benar naik sejak program berjalan, sehingga besaran dampak ekonominya belum bisa diukur dari sini. Yang perlu dicermati adalah laporan TJSL atau keberlanjutan PTK berikutnya, yang idealnya memuat angka partisipasi dan hasil ekonomi nyata dari program ini.",
   "imageV": "mx64tuym"
+ },
+ {
+  "slug": "skrn-jawab-permintaan-bursa-tidak-ada-aksi-korporasi-3-bulan",
+  "category": "Aksi Korporasi",
+  "title": "SKRN Jawab Permintaan Bursa: [Tidak Ada] Aksi Korporasi 3 Bulan",
+  "deck": "SKRN menegaskan ke Bursa Efek Indonesia tidak ada fakta material tersembunyi, dan pemegang saham pengendali belum berencana mengubah kepemilikannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T18:30:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SKRN_E023A_7f828179-bd68-4422-8431-9133ef67f656-20261202183003.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SKRN",
+  "tags": [
+   "SKRN",
+   "Superkrane Mitra Utama",
+   "Bursa Efek Indonesia",
+   "pemegang saham pengendali"
+  ],
+  "body": [
+   "PT Superkrane Mitra Utama Tbk (SKRN) menjawab permintaan penjelasan dari Bursa Efek Indonesia melalui surat resmi bernomor 141/SMU-DIR/XII/2026 tertanggal 2 Desember 2026. Manajemen menegaskan tidak ada informasi atau fakta material yang belum diungkapkan ke publik di luar kegiatan usaha normal perseroan, dan tidak ada rencana aksi korporasi yang berdampak pada pencatatan sahamnya di bursa setidaknya dalam tiga bulan mendatang.",
+   "Soal pemegang saham, manajemen menyatakan sudah mengonfirmasi langsung kepada pemegang saham utama yang juga berperan sebagai pengendali perseroan. Keduanya menjawab belum ada rencana mengubah kepemilikan maupun pengendaliannya di SKRN hingga surat ini diterbitkan. Perseroan juga menyebut laporan kepemilikan saham bulanan tetap disampaikan sesuai jadwal, yakni sebelum tanggal 10 setiap bulan.",
+   "Satu poin yang disebutkan adalah adanya sejumlah intermediary atau perantara yang dari waktu ke waktu menjajaki kemungkinan berinvestasi di SKRN. Perseroan menegaskan pendekatan tersebut belum berujung pada rencana konkret apa pun dalam waktu dekat. Surat dikirim atas nama manajemen SKRN dan ditandatangani oleh Eddy Gunawin."
+  ],
+  "fotoAdegan": "Mobile cranes and heavy lifting equipment parked in an industrial yard in North Jakarta, workers in hard hats inspecting machinery nearby.",
+  "takeaway": "Penjelasan ini condong netral bagi SKRN, karena isinya semata konfirmasi status quo: tidak ada aksi korporasi baru, tidak ada perubahan pengendalian, dan tidak ada fakta material tersembunyi yang terungkap. Yang sebenarnya dipantau pelaku pasar dari balasan semacam ini adalah hak suara pemegang saham pengendali, yaitu porsi suara yang menentukan siapa memegang kendali arah bisnis perseroan, karena perubahan di sana biasanya memicu gejolak harga saham. Dalam kasus ini pengendali menegaskan tidak berencana melepas atau menambah kepemilikannya, sehingga struktur kendali SKRN tetap sama seperti sebelumnya. Yang perlu dicermati selanjutnya adalah apakah pendekatan dari intermediary yang disebut dalam surat ini berkembang menjadi kesepakatan investasi konkret, serta apakah SKRN akan kembali menerima permintaan penjelasan serupa dari Bursa jika pergerakan harga sahamnya kembali tidak biasa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
@@ -491,6 +595,33 @@ var ARTICLES = [
   "imageV": "mx5z1y62"
  },
  {
+  "slug": "runs-kalah-gugatan-bpjs-tk-bayar-rp452-64-juta-lewat-tenggat",
+  "category": "Aksi Korporasi",
+  "title": "RUNS Kalah Gugatan BPJS TK, [Bayar] Rp452,64 Juta Lewat Tenggat",
+  "deck": "PN Sleman memutus RUNS wajib bayar Rp452,64 juta tunggakan dan denda BPJS Ketenagakerjaan, tenggat dua bulan sejak putusan sudah lewat tanpa pembayaran.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T15:44:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_RUNS_E019_4504996b-f5c3-4650-8722-202d7beac59d-20261202154430.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RUNS",
+  "tags": [
+   "RUNS",
+   "BPJS Ketenagakerjaan",
+   "gugatan",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Pengadilan Negeri Sleman memutuskan PT Global Sukses Solusi Tbk (RUNS) harus membayar Rp452,64 juta kepada BPJS Ketenagakerjaan Yogyakarta, terdiri dari tunggakan iuran Rp368,02 juta dan denda Rp84,62 juta. Putusan dijatuhkan pada 17 September 2026 dengan perintah pembayaran paling lama dua bulan sejak tanggal putusan itu, yang berarti tenggatnya sudah lewat sekitar dua minggu ketika keterbukaan informasi ini disampaikan pada 2 Desember 2026.",
+   "Perkara bernomor 17/Pdt.G.S/2026/PN Smn ini didaftarkan BPJS Ketenagakerjaan pada 30 Juli 2026 dan berkaitan dengan tunggakan iuran RUNS untuk periode Januari 2025 hingga Maret 2026. Dalam dokumen keterbukaannya, RUNS menyatakan sampai saat ini pembayaran belum dilaksanakan dan perusahaan sedang berkoordinasi dengan BPJS Ketenagakerjaan untuk penyelesaiannya, tanpa menyebut tenggat baru.",
+   "RUNS menyebut tunggakan iuran tersebut sebenarnya sudah tercatat sebagai kewajiban dalam laporan keuangan per 30 Juni 2026, sehingga putusan ini hanya menambah beban baru berupa denda Rp84,62 juta. Nilai total putusan itu disebut setara sekitar 0,8 persen dari ekuitas perusahaan pada tanggal yang sama, dan perusahaan menyatakan putusan ini tidak mengganggu kegiatan operasionalnya."
+  ],
+  "fotoAdegan": "Rows of empty desks and computer monitors in a quiet software office in Yogyakarta, soft early morning light through windows.",
+  "takeaway": "Laporan ini condong negatif, bukan karena nilainya besar, tapi karena RUNS sudah melewati tenggat pembayaran yang ditetapkan pengadilan tanpa penjelasan kapan akan dilunasi, dan ini muncul tak lama setelah lelang aset kantor pusat RUNS untuk membayar utang ke BCA dilaporkan tidak laku. Pos yang tersentuh adalah ekuitas, yaitu total kekayaan bersih milik pemegang saham setelah dikurangi utang, dan pelaku pasar memperhatikannya karena kewajiban yang terus menumpuk tanpa penyelesaian bisa menggerus kekayaan itu meski besarannya di laporan ini kecil, sekitar 0,8 persen. Nilai putusan sendiri memang kecil, tapi pola keterlambatan membayar kewajiban yang berulang lebih penting dibaca ketimbang angkanya. Yang perlu dipantau selanjutnya adalah apakah RUNS benar-benar melunasi kewajiban Rp452,64 juta ini, dan apakah keterbukaan informasi lanjutan yang dijanjikan perusahaan soal perkembangan putusan ini benar-benar muncul.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
   "category": "Aksi Korporasi",
   "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
@@ -772,6 +903,39 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi Inocycle karena mengonfirmasi rentetan kesalahan pencatatan di hampir sepuluh pos sekaligus dalam laporan keuangan kuartal ketiga, yang mengindikasikan kelemahan pengendalian internal dalam penyusunan laporan keuangan meski perusahaan menyebutnya sebagai kesalahan rumus dan pemetaan yang tidak disengaja. Yang tersentuh mencakup umur piutang usaha, yang menentukan seberapa cepat perusahaan bisa menagih uang dari pelanggan, lalu klasifikasi aset tetap dan aset sewa senilai Rp83,37 miliar yang mempengaruhi gambaran arus kas investasi, serta liabilitas sewa di arus kas pendanaan yang menunjukkan berapa banyak utang baru yang sebenarnya ditambah perusahaan. Pelaku pasar memperhatikan pos-pos ini karena salah klasifikasi bisa membuat rasio keuangan yang dipakai investor untuk menilai kesehatan perusahaan jadi tidak akurat. Yang perlu dipantau berikutnya adalah penyampaian laporan keuangan koreksi lengkap dengan pelaporan XBRL dan ringkasan pos yang berubah, yang menurut permintaan Bursa harus disampaikan paling lambat lima hari bursa setelah surat Bursa tertanggal 30 November 2026 diterima Perseroan.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "inov-jawab-bursa-divestasi-urecel-ke-cip-capital-tuntas-2027",
+  "category": "Aksi Korporasi",
+  "title": "INOV Jawab Bursa: [Divestasi] Urecel ke CIP Capital, Tuntas 2027",
+  "deck": "Inocycle menjelaskan ke Bursa rencana melepas 45,8% saham Urecel Indonesia ke CIP Capital Pte Ltd, sekaligus mengoreksi data piutang kuartal III-2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T14:07:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_39d728a7-43b4-4092-a55a-090329d94f2c-20261202140755.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INOV",
+  "tags": [
+   "INOV",
+   "divestasi",
+   "Urecel Indonesia",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Inocycle Technology Group Tbk (INOV) menjawab surat permintaan penjelasan Bursa Efek Indonesia nomor S-14573/BEI.PP3/11-2026 tanggal 24 November 2026. Dalam surat balasannya, perseroan menjelaskan rencana melepas 45,8% kepemilikannya di PT Urecel Indonesia, setara 11.450 lembar saham dengan nilai nominal Rp10.035.925.000, kepada CIP Capital Pte Ltd, kendaraan investasi asal Singapura yang pemilik manfaat akhirnya bernama Chew Hew Kim. Transaksi ini merujuk pada Perjanjian Jual Beli Saham Bersyarat yang sudah ditandatangani sejak 4 Agustus 2026, dengan syarat yang harus dipenuhi sebelum tuntas antara lain persetujuan RUPSLB, persetujuan direksi dan komisaris, penyerahan sertifikat saham asli, pendapat kewajaran dari penilai independen, dan keterbukaan informasi ke publik. Batas akhir penyelesaian transaksi adalah 31 Desember 2027. Perseroan mengakui Urecel Indonesia masih mencetak laba usaha, namun beralasan divestasi diperlukan untuk memusatkan sumber daya ke bisnis utama, merampingkan struktur grup, dan memperkuat keuangan termasuk membayar utang ke pihak eksternal. INOV juga mengakui belum pernah mengumumkan keterbukaan informasi atas perjanjian ini sejak Agustus karena syarat-syaratnya belum final.",
+   "Dari sisi pembeli, CIP Capital Pte Ltd baru didirikan 25 November 2025 sebagai perusahaan kendaraan khusus untuk memegang saham Urecel Indonesia, belum punya produk atau pendapatan sendiri, dan dananya berasal dari investor di bawah pengawasan Monetary Authority of Singapore. Setelah transaksi, struktur pemegang saham Urecel Indonesia tidak berubah porsinya, hanya berpindah nama dari INOV ke CIP Capital, sementara Urecel Holding Pte Ltd tetap memegang 54,2%. Urecel Indonesia sendiri adalah produsen busa poliuretan dan busa teknis bahan baku furnitur yang berdiri sejak 2002, tempat INOV pertama kali menanam investasi sejak Juli tahun itu, dan sepanjang periode itu perseroan mengaku belum pernah menerima dividen dari anak usaha tersebut.",
+   "Di bagian lain suratnya, INOV juga menjawab pertanyaan Bursa soal laporan keuangan kuartal III 2026. Perseroan mengakui ada kesalahan penyajian pada tabel umur piutang usaha dan mengoreksinya menjadi total piutang bruto Rp199.832.814, dengan Rp77.028.298 di antaranya sudah menunggak lebih dari 120 hari. Arus kas operasi bersih tercatat negatif Rp24.232.510 untuk periode sembilan bulan 2026, meski penjualan neto naik 3,37% menjadi Rp542.663.846, karena penerimaan kas dari pelanggan justru turun 10,51% menjadi Rp488.399.101. Kenaikan piutang usaha terbesar datang dari pihak berelasi PT Hilon Indonesia, yang naik Rp55.210.697 menjadi Rp81.722.281, sementara piutang dari PT Samudera Industri senilai Rp56.593.010 yang sudah menumpuk sejak 2021 hingga 2024 hanya dibayar cicilan Rp236.462 selama sembilan bulan, dan perusahaan itu kini disebut mempertimbangkan menjual aset tetapnya untuk melunasi utang tersebut."
+  ],
+  "fotoAdegan": "Workers moving large blocks of polyurethane foam across a factory floor, forklift nearby, industrial warehouse lighting",
+  "takeaway": "Laporan ini condong negatif bagi Inocycle karena dua hal bertabrakan sekaligus: perseroan melepas anak usaha yang masih untung sementara laporan keuangan kuartalannya sendiri terbukti salah catat dan arus kas operasinya minus. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar masuk ke kas perusahaan, dan di sini arus kas dari kegiatan usaha malah negatif meski penjualan di atas kertas naik, karena makin banyak penjualan yang belum dibayar tunai oleh pelanggan, terutama oleh pihak berelasi yang transaksinya lebih rawan dicurigai tidak wajar dibanding transaksi ke pihak ketiga biasa. Investasi pada entitas asosiasi, yaitu nilai saham Inocycle di Urecel yang selama ini ikut menyumbang laba konsolidasi, juga akan hilang dari buku begitu divestasi ini kelar. Yang perlu dipantau selanjutnya adalah persetujuan RUPSLB atas divestasi ini yang belum disebut tanggalnya, pendapat kewajaran dari penilai independen yang jadi syarat wajib sebelum transaksi bisa jalan, dan batas akhir penyelesaian transaksi pada 31 Desember 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Batas akhir penyelesaian transaksi divestasi Urecel Indonesia"
+   }
+  ]
  },
  {
   "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
@@ -5985,8 +6149,8 @@ var ARTICLES = [
  {
   "slug": "dgik-gdk-alihkan-25-saham-ke-tokyu-construction-akuisisi",
   "category": "Aksi Korporasi",
-  "title": "DGIK: GDK Alihkan 25% Saham ke Tokyu Construction [Akuisisi]",
-  "deck": "GDK resmi mengalihkan 25 persen saham DGIK ke Tokyu Construction Co., Ltd. melalui CSPA yang efektif 27 November 2026, mengubah susunan pemegang saham utama perseroan.",
+  "title": "DGIK: Tokyu 25% Tak Wajibkan [Tender Offer], GDK Tetap Pengendali",
+  "deck": "Public Expose Tahunan DGIK 2 Desember memastikan Tokyu Construction 25% tak picu tender offer karena GDK tetap pengendali, dan menargetkan kontrak baru Rp2,1-2,3 triliun pada 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T23:36:20",
@@ -5996,16 +6160,17 @@ var ARTICLES = [
   "tags": [
    "DGIK",
    "Tokyu Construction",
-   "CSPA",
+   "Tender Offer",
    "Public Expose"
   ],
   "body": [
-   "PT Nusa Konstruksi Enjiniring Tbk (DGIK) menyampaikan bahwa pemegang saham pengendalinya, PT Global Dinamika Kencana (GDK), telah efektif menandatangani Conditional Share Purchase Agreement (CSPA) dengan Tokyu Construction Co., Ltd. pada 27 November 2026. Lewat perjanjian ini, GDK mengalihkan 25 persen saham DGIK yang selama ini dipegangnya, setara sekitar 1,39 miliar lembar dari total 5,54 miliar saham DGIK yang beredar, kepada perusahaan konstruksi asal Jepang tersebut.",
-   "Informasi ini disampaikan dalam materi Public Expose Tahunan 2026 milik DGIK. Perseroan menyebut susunan pemegang saham resminya akan diperbarui pada 1 Desember 2026, bertepatan dengan acara Public Expose tersebut. Per 30 Oktober 2026, sebelum peralihan ini tercatat, GDK masih menguasai 52,30 persen saham DGIK atau 2.897.768.500 lembar, disusul Hudson River Group Pte. Ltd. dengan 9,68 persen (536.408.200 lembar), saham treasuri 7,22 persen (400.214.500 lembar), dan publik 30,8 persen (1.706.773.800 lembar). Dengan pengalihan 25 persen dari GDK ke Tokyu, porsi kepemilikan GDK diperkirakan turun menjadi sekitar 27,30 persen, sementara Tokyu langsung masuk sebagai pemegang saham signifikan dengan 25 persen.",
-   "Materi Public Expose itu juga memuat capaian operasional DGIK sepanjang 2026. Perseroan mencatat nilai kontrak baru Rp797 miliar sepanjang tahun ini, dengan komposisi 63 persen proyek non-joint operation dan 37 persen joint operation, 78 persen dari sektor swasta dan 22 persen pemerintah, serta 92 persen proyek gedung dan 8 persen infrastruktur. Per 30 November 2026, DGIK masih memproses kontrak senilai Rp1,4 triliun. Dari sisi kinerja keuangan sembilan bulan 2026, pendapatan usaha tercatat Rp712 miliar, laba usaha Rp60 miliar, laba kotor Rp114 miliar, dan laba bersih Rp36 miliar, dibandingkan capaian sepanjang tahun 2025 yang masing-masing Rp861 miliar, Rp47 miliar, Rp132 miliar, dan Rp54 miliar."
+   "Pada Public Expose Tahunan 2026 yang digelar Rabu, 2 Desember 2026, manajemen PT Nusa Konstruksi Enjiniring Tbk (DGIK) menegaskan bahwa masuknya Tokyu Construction Co., Ltd. sebagai pemegang 25 persen saham DGIK tidak mengubah status PT Global Dinamika Kencana (GDK) sebagai pemegang saham pengendali perseroan. Karena itu, transaksi tersebut tidak menimbulkan kewajiban penawaran tender wajib (mandatory tender offer) kepada pemegang saham publik lainnya. Penjelasan ini disampaikan manajemen menjawab pertanyaan peserta dalam sesi tanya jawab yang diikuti 71 orang secara daring melalui Zoom.",
+   "Dalam paparan yang sama, Direktur Utama DGIK Djoko Prabowo dan jajaran direksi menyampaikan target tahun 2027: perolehan kontrak baru Rp2,1-2,3 triliun dan pendapatan usaha Rp1,6-1,8 triliun. Manajemen menyebut target ini didukung proyek carry over dari tahun sebelumnya, sejumlah proyek yang masih menunggu tanda tangan kontrak, serta peluang perluasan pasar domestik dan internasional seiring masuknya Tokyu sebagai pemegang saham. Manajemen juga menyebut kehadiran Tokyu membuka peluang kolaborasi proyek, transfer teknologi konstruksi, dan peningkatan standar operasional perseroan, meski belum merinci proyek bersama yang konkret.",
+   "Keikutsertaan Tokyu ini berasal dari Conditional Share Purchase Agreement (CSPA) yang efektif ditandatangani GDK dengan Tokyu Construction pada 27 November 2026, mengalihkan 25 persen saham DGIK atau sekitar 1,39 miliar lembar dari total 5,54 miliar saham beredar. Sebelum peralihan ini, per 30 Oktober 2026, GDK menguasai 52,30 persen saham DGIK (2.897.768.500 lembar), diikuti Hudson River Group Pte. Ltd. 9,68 persen, saham treasuri 7,22 persen, dan publik 30,8 persen. Dengan pengalihan itu, porsi GDK diperkirakan turun menjadi sekitar 27,30 persen, sementara Tokyu langsung menjadi pemegang saham signifikan dengan 25 persen. Laporan Public Expose kali ini belum merinci angka resmi terbaru struktur pemegang saham pasca transaksi, meski topik itu termasuk dalam materi yang dipaparkan.",
+   "Dari sisi kinerja 2026, DGIK membukukan nilai kontrak baru Rp797 miliar sepanjang tahun ini, dengan 63 persen proyek non-joint operation dan 37 persen joint operation, serta 92 persen proyek gedung dan 8 persen infrastruktur. Per 30 November 2026, perseroan masih memproses kontrak senilai Rp1,4 triliun. Pendapatan usaha sembilan bulan 2026 tercatat Rp712 miliar dengan laba bersih Rp36 miliar, dibandingkan capaian sepanjang 2025 yang masing-masing Rp861 miliar dan Rp54 miliar."
   ],
   "fotoAdegan": "Construction workers in hard hats checking rebar on a high-rise building site in Jakarta, cranes against an overcast sky",
-  "takeaway": "Laporan ini netral bagi fundamental DGIK untuk saat ini, karena yang berubah hanyalah pemilik saham, bukan jumlah saham yang beredar atau kas yang masuk ke kas perseroan. Transaksi ini tidak langsung menyentuh ekuitas, arus kas, atau laba per saham DGIK, sebab GDK cuma memindahkan sebagian sahamnya ke Tokyu Construction, bukan perseroan menerbitkan saham baru atau menerima dana segar. Yang patut dicermati adalah dampak jangka menengah terhadap tata kelola, karena porsi GDK yang turun dari 52,30 persen menjadi sekitar 27,30 persen membuat jarak kepemilikannya dengan Tokyu yang langsung memegang 25 persen menjadi tipis, sehingga arah kendali perseroan berpotensi lebih mudah bergeser di kemudian hari. Yang perlu dipantau berikutnya adalah susunan pemegang saham resmi yang dijanjikan perseroan pada acara Public Expose Tahunan 1 Desember 2026, serta apakah peralihan ini memicu kewajiban tender offer atau pengumuman perubahan pengendali ke bursa.",
+  "takeaway": "Laporan ini netral bagi fundamental DGIK untuk saat ini, sebab konfirmasi bahwa Tokyu tidak memicu tender offer wajib dan target kontrak-pendapatan 2027 masih berupa rencana, belum ada perubahan nyata pada ekuitas, arus kas, atau laba per saham perseroan, meski kejelasan soal status pengendali ini melegakan karena menghapus ketidakpastian tata kelola yang sempat kami soroti sebelumnya. Yang tersentuh di sini adalah potensi arus kas: seandainya transaksi Tokyu dianggap mengubah pengendali, DGIK atau Tokyu bisa wajib menawar beli saham milik publik lewat mekanisme tender offer wajib, yang berarti ada dana besar yang harus disiapkan; karena status pengendali GDK tidak berubah, kewajiban itu batal, sehingga kas perseroan maupun pemegang saham tidak terbebani proses tersebut. Jumlah saham beredar dan laba per saham juga tidak berubah dari sisi ini, karena bukan perseroan yang menerbitkan saham baru, melainkan GDK yang memindahkan sebagian sahamnya sendiri ke Tokyu. Yang perlu dipantau berikutnya adalah realisasi target kontrak baru Rp2,1-2,3 triliun dan pendapatan Rp1,6-1,8 triliun yang dipatok manajemen untuk 2027, serta publikasi struktur pemegang saham resmi pasca transaksi Tokyu yang belum dirinci angkanya dalam laporan ini.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -6015,10 +6180,19 @@ var ARTICLES = [
     "acara": "Penandatanganan CSPA GDK dan Tokyu Construction efektif"
    },
    {
-    "tanggal": "2026-12-01",
-    "acara": "Public Expose Tahunan 2026, update komposisi pemegang saham"
+    "tanggal": "2026-12-02",
+    "acara": "Public Expose Tahunan DGIK, konfirmasi Tokyu 25% tak picu tender offer wajib"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T18:08:52",
+    "ringkas": "DGIK pastikan Tokyu 25% tak picu tender offer wajib karena GDK tetap pengendali, dan tetapkan target kontrak 2027 Rp2,1-2,3 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_DGIK_E003_98a1301e-e969-4226-b38d-5a9d712722f5-20261202180854.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-02T18:08:52"
  },
  {
   "slug": "winr-pemenang-nusantara-internasional-jual-saham-suara-ke-37-83",
@@ -11885,8 +12059,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-fasw-27-nov-laba-9m-2026-rp230-miliar-balik-untung",
   "category": "Aksi Korporasi",
-  "title": "Public Expose FASW 27 Nov: [Laba] 9M-2026 Rp230 Miliar, Balik Untung",
-  "deck": "FASW menyampaikan materi Public Expose Tahunan untuk acara 27 November 2026, memuat laporan keuangan 9M-2026 yang berbalik untung dari rugi tahun lalu.",
+  "title": "Public Expose FASW: [Suspensi] Berlanjut, Free Float di Bawah 1%",
+  "deck": "Hasil Public Expose FASW 27 November mengungkap saham masih disuspensi karena free float di bawah 1%, sementara CAPEX 2027 diproyeksikan hampir Rp1 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T13:08:18",
@@ -11895,30 +12069,36 @@ var ARTICLES = [
   "emiten": "FASW",
   "tags": [
    "FASW",
-   "Fajar Surya Wisesa",
    "Public Expose",
-   "kinerja keuangan"
+   "Suspensi Saham",
+   "Free Float"
   ],
   "body": [
-   "Fajar Surya Wisesa Tbk (FASW) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat bernomor 104/FSW/CS/XI/2026 yang ditandatangani Corporate Secretary Marco Hardy. Acara paparan publik akan digelar 27 November 2026 dan dihadiri oleh Direktur Perseroan. Pendaftaran peserta dibuka melalui tautan yang dicantumkan dalam surat, dengan batas waktu Kamis, 26 November 2026 pukul 15.00 WIB.",
-   "Materi yang disertakan memuat ikhtisar keuangan tidak diaudit per September 2026. Penjualan bersih sembilan bulan pertama 2026 tercatat Rp6.852 miliar, naik 15,6 persen dibanding Rp5.925 miliar pada periode sama 2025, dengan penjualan domestik naik 14,6 persen menjadi Rp5.847 miliar dan penjualan ekspor naik 21,8 persen menjadi Rp1.005 miliar. Perusahaan membukukan laba kotor Rp826 miliar, berbalik dari rugi kotor Rp34 miliar pada 9M-2025, sementara laba bersih tercatat Rp230 miliar, dibandingkan rugi bersih Rp732 miliar pada periode yang sama tahun lalu. Beban bunga pada periode ini turun menjadi Rp219 miliar dari Rp338 miliar.",
-   "Dari sisi neraca per akhir September 2026, jumlah aset FASW tercatat Rp12.458 miliar dan jumlah liabilitas Rp6.489 miliar, sehingga ekuitas perusahaan berada di Rp5.969 miliar. Utang bank jangka pendek naik menjadi Rp1.818 miliar dari Rp1.347 miliar pada 9M-2025, sedangkan utang bank jangka panjang turun menjadi Rp2.186 miliar dari Rp2.499 miliar. Posisi kas perusahaan berkurang menjadi Rp72 miliar dari Rp197 miliar pada periode yang sama tahun lalu."
+   "Dalam laporan hasil Public Expose yang disampaikan ke Bursa Efek Indonesia pada 2 Desember 2026, FASW mengonfirmasi bahwa paparan publik tahunan telah terlaksana secara daring melalui Zoom pada Jumat, 27 November 2026 pukul 10.00 WIB, dihadiri 22 investor di luar manajemen dan karyawan perseroan. Sesi tanya jawab mengungkap bahwa saham FASW masih dalam status suspensi oleh Bursa karena belum memenuhi syarat free float atau porsi saham yang dipegang publik. Seorang investor menyebut porsi saham publik FASW saat ini kurang dari 1 persen dan menanyakan kemungkinan delisting, sementara investor lain menyinggung ketentuan free float minimal 12,5 persen yang harus dipenuhi pada 2027. Manajemen menjawab masih berkomunikasi intensif dengan BEI dan OJK serta membuka berbagai opsi untuk memenuhi ketentuan tersebut, namun belum ada keputusan final soal langkah yang akan diambil, termasuk soal rencana buyback saham.",
+   "Fakta keuangan yang disampaikan sebelumnya tetap berlaku: pada sembilan bulan pertama 2026, penjualan bersih FASW tercatat Rp6.852 miliar, naik 15,6 persen dibanding Rp5.925 miliar pada periode sama 2025. Perseroan membukukan laba kotor Rp826 miliar, berbalik dari rugi kotor Rp34 miliar pada 9M-2025, dan laba bersih Rp230 miliar, dibandingkan rugi bersih Rp732 miliar pada periode yang sama tahun lalu. Beban bunga turun menjadi Rp219 miliar dari Rp338 miliar, sementara posisi kas berkurang menjadi Rp72 miliar dari Rp197 miliar dan utang bank jangka pendek naik menjadi Rp1.818 miliar dari Rp1.347 miliar.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan bahwa perbaikan laba kotor terutama didorong oleh kenaikan harga jual, bukan volume penjualan yang relatif stabil dibanding tahun lalu. Penurunan beban bunga dikaitkan dengan utang bank yang mengecil dan suku bunga awal tahun yang lebih rendah, meski manajemen mengingatkan kenaikan suku bunga Bank Indonesia sebesar 1,25 persen pada Mei dan November baru akan terasa dampaknya pada kuartal keempat 2026 dan tahun berikutnya. Piutang usaha naik 25,8 persen, lebih tinggi dari pertumbuhan penjualan 15,6 persen, yang menurut manajemen disebabkan kenaikan harga jual rata-rata dan perubahan skema pembayaran pelanggan dibanding tahun-tahun sebelumnya.",
+   "Soal rencana 2027, manajemen tidak memberikan target laba maupun pendapatan, namun menyatakan optimistis kinerja bisa dipertahankan atau meningkat seiring proyeksi pertumbuhan ekonomi Indonesia sebesar 6 persen. Belanja modal atau CAPEX yang telah terealisasi Rp260 miliar pada sembilan bulan pertama 2026 diperkirakan mencapai hampir Rp1 triliun hingga tahun depan, digunakan untuk proyek Waste Heat Boiler, Effluent Treatment, dan Power Reduction pada mesin kertas, yang menurut manajemen ditujukan untuk menekan biaya energi dan konsumsi, bukan menambah kapasitas produksi."
   ],
   "fotoAdegan": "Workers in uniform monitoring large rolls of recycled kraft paper moving through an industrial paper mill conveyor line",
-  "takeaway": "Laporan ini condong positif bagi FASW, karena materi paparan publiknya menunjukkan perusahaan berhasil keluar dari posisi rugi dan membukukan laba bersih Rp230 miliar pada sembilan bulan pertama 2026, berbalik dari rugi Rp732 miliar pada periode sama tahun lalu. Perbaikan ini terlihat dari laba kotor yang berbalik dari minus menjadi positif seiring penjualan tumbuh dua digit, serta beban bunga utang yang turun dari Rp338 miliar menjadi Rp219 miliar, artinya beban cicilan bunga pinjaman FASW mengecil dan menyisakan lebih banyak hasil usaha untuk ditahan sebagai laba. Meski begitu, kas perusahaan justru menyusut dari Rp197 miliar menjadi Rp72 miliar sementara utang bank jangka pendek naik dari Rp1,35 triliun menjadi Rp1,82 triliun, jadi perbaikan laba di atas kertas belum sepenuhnya tercermin pada likuiditas kas perusahaan. Yang perlu dipantau selanjutnya adalah pelaksanaan Public Expose pada 27 November 2026, dengan pendaftaran peserta ditutup 26 November 2026 pukul 15.00 WIB, karena di forum itu manajemen biasanya memberi penjelasan lebih rinci soal strategi dan proyeksi kinerja ke depan.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil Public Expose ini condong negatif bagi pemegang saham FASW, sebab forum tersebut menegaskan saham perseroan tetap disuspensi hampir dua tahun tanpa rencana konkret untuk memenuhi syarat free float, sementara manajemen sendiri tidak menutup kemungkinan opsi lain termasuk delisting. Yang tersentuh di sini adalah free float, yaitu porsi saham yang dipegang publik dan bebas diperdagangkan di luar pemegang saham pengendali; Bursa mewajibkan porsi minimum tertentu agar saham tetap likuid, dan menurut pertanyaan investor dalam forum ini porsi saham publik FASW kini di bawah 1 persen, jauh dari ambang 12,5 persen yang disebut harus dipenuhi pada 2027. Penjelasan manajemen soal beban bunga yang turun juga perlu dicermati bersama peringatan mereka sendiri bahwa kenaikan suku bunga Bank Indonesia pada Mei dan November baru akan membebani kuartal keempat 2026 dan tahun depan. Piutang usaha yang naik 25,8 persen, lebih cepat dari pertumbuhan penjualan 15,6 persen, juga layak dipantau karena uang hasil penjualan membutuhkan waktu lebih lama untuk benar-benar menjadi kas. Yang perlu dipantau selanjutnya adalah langkah konkret apa yang akan diambil Perseroan untuk memenuhi syarat free float menjelang 2027, serta dampak kenaikan suku bunga Bank Indonesia terhadap kinerja kuartal keempat 2026.",
+  "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-11-26",
-    "acara": "Batas akhir pendaftaran Public Expose pukul 15.00 WIB"
-   },
-   {
     "tanggal": "2026-11-27",
     "acara": "Pelaksanaan Public Expose Tahunan FASW"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T15:42:44",
+    "ringkas": "Hasil Public Expose FASW ungkap saham masih disuspensi akibat free float di bawah 1% dan CAPEX 2027 diproyeksikan capai hampir Rp1 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_FASW_E003_15c1cae4-3849-4080-910e-238132823ab4-20261202154246.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-02T15:42:44"
  },
  {
   "slug": "indonesia-inggris-jajaki-perjanjian-dagang-komprehensif",
@@ -35058,8 +35238,8 @@ var ARTICLES = [
  {
   "slug": "bwpt-tawarkan-obligasi-dan-sukuk-baru-rp550-miliar",
   "category": "Aksi Korporasi",
-  "title": "BWPT Tawarkan [Obligasi] dan Sukuk Baru Rp550 Miliar",
-  "deck": "Eagle High Plantations menerbitkan obligasi hingga Rp175 miliar dan sukuk mudharabah hingga Rp375 miliar tahap II, bunga 9,5-12 persen per tahun.",
+  "title": "Obligasi-Sukuk BWPT Rp515,7 Miliar: [Tercatat] di BEI 3 Desember",
+  "deck": "Eagle High Plantations resmi mencatatkan obligasi dan sukuk mudharabah tahap II di BEI pada 3 Desember 2026, dengan total dana terserap Rp515,735 miliar, sekitar 94 persen dari target Rp550 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T19:37:33",
@@ -35068,18 +35248,64 @@ var ARTICLES = [
   "emiten": "BWPT",
   "tags": [
    "BWPT",
+   "Eagle High Plantations",
    "obligasi",
-   "sukuk",
-   "surat utang"
+   "sukuk mudharabah"
   ],
   "body": [
-   "Eagle High Plantations Tbk (BWPT) menyampaikan dokumen informasi tambahan ringkas untuk tahap kedua dari program penawaran umum berkelanjutan obligasi dan sukuk mudharabah yang sudah efektif sejak 29 Juni 2026. Program ini terdiri dari dua skema: Obligasi Berkelanjutan II dengan target total dana Rp1 triliun, dan Sukuk Mudharabah Berkelanjutan II dengan target total dana Rp1,5 triliun. Pada tahap pertama tahun ini, perusahaan telah menerbitkan obligasi senilai Rp100,845 miliar dan sukuk mudharabah senilai Rp42,1 miliar. Untuk tahap II kali ini, BWPT akan menawarkan obligasi sebanyak-banyaknya Rp175 miliar dan sukuk mudharabah sebanyak-banyaknya Rp375 miliar, sehingga total dana yang berpotensi masuk dari tahap ini mencapai Rp550 miliar.",
-   "Obligasi tahap II dibagi tiga seri. Seri A senilai Rp148,85 miliar berbunga tetap 9,5 persen per tahun dengan tenor 370 hari kalender. Seri B senilai Rp2,295 miliar berbunga 11 persen per tahun bertenor tiga tahun. Seri C senilai Rp2,145 miliar berbunga 12 persen per tahun bertenor lima tahun. Sisa sebesar Rp21,71 miliar dijamin secara best effort, artinya jika tidak terjual seluruhnya BWPT tidak wajib menerbitkannya. Pola serupa berlaku untuk sukuk mudharabah: seri A senilai Rp327,225 miliar dengan indikasi imbal hasil ekuivalen 9,5 persen per tahun, seri B senilai Rp21,725 miliar ekuivalen 11 persen, dan seri C senilai Rp1,355 miliar ekuivalen 12 persen, dengan sisa Rp24,695 miliar dijamin best effort. Bunga maupun bagi hasil dibayar setiap tiga bulan, dimulai 27 Februari 2027, hingga jatuh tempo masing-masing seri pada 7 Desember 2027 untuk seri A, 27 November 2029 untuk seri B, dan 27 November 2031 untuk seri C.",
-   "Lembaga pemeringkat PEFINDO memberi peringkat idA- untuk obligasi dan idA-(sy) untuk sukuk, sementara PT Kredit Rating Indonesia memberi peringkat irA dan irA(sy). Penjamin pelaksana emisi adalah PT Aldiracita Sekuritas Indonesia, PT BNI Sekuritas, PT BRI Danareksa Sekuritas, PT KB Valbury Sekuritas, dan PT Maybank Sekuritas Indonesia, dengan PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk sebagai wali amanat. Masa penawaran umum berlangsung 23-24 November 2026, penjatahan pada 25 November, distribusi elektronik dan pengembalian uang pemesanan pada 27 November, serta pencatatan di Bursa Efek Indonesia pada 30 November 2026. Dokumen ini juga menyebut risiko utama perusahaan adalah fluktuasi harga minyak sawit mentah yang dipengaruhi permintaan dan pasokan minyak nabati global, dan mencatat bahwa obligasi dan sukuk ini tidak dijamin aset khusus, hanya mengandalkan seluruh kekayaan perusahaan secara umum dan setara dengan kreditor lain."
+   "Bursa Efek Indonesia resmi mencatatkan dua instrumen utang Eagle High Plantations Tbk (BWPT), yaitu Obligasi Berkelanjutan II Tahap II dan Sukuk Mudharabah Berkelanjutan II Tahap II, mulai 3 Desember 2026. Total dana yang terserap dari penawaran ini mencapai Rp515,735 miliar, terdiri dari Rp161,755 miliar dari obligasi dan Rp353,980 miliar dari sukuk mudharabah, sedikit di bawah target maksimal tahap ini sebesar Rp550 miliar.",
+   "Rincian final obligasi: seri A Rp154,605 miliar berbunga 9,5 persen per tahun dan jatuh tempo 12 Desember 2027, seri B Rp4,005 miliar berbunga 11 persen jatuh tempo 2 Desember 2029, dan seri C Rp3,145 miliar berbunga 12 persen jatuh tempo 2 Desember 2031. Sukuk mudharabah final: seri A Rp327,495 miliar dengan indikasi imbal hasil ekuivalen 9,5 persen, seri B Rp24,840 miliar ekuivalen 11 persen, dan seri C Rp1,645 miliar ekuivalen 12 persen, dengan tanggal jatuh tempo yang sama dengan seri obligasi sejenisnya.",
+   "Penerbitan ini merupakan tahap kedua dari program penawaran umum berkelanjutan BWPT yang terdiri dari Obligasi Berkelanjutan II bertarget total Rp1 triliun dan Sukuk Mudharabah Berkelanjutan II bertarget total Rp1,5 triliun, efektif sejak 29 Juni 2026. Pada tahap pertama tahun ini, perusahaan telah menerbitkan obligasi Rp100,845 miliar dan sukuk mudharabah Rp42,1 miliar.",
+   "Obligasi dan sukuk ini tidak dijamin aset khusus, hanya mengandalkan seluruh kekayaan perusahaan secara umum setara dengan kreditor lain. PEFINDO memberi peringkat idA- untuk obligasi dan idA-(sy) untuk sukuk, sementara PT Kredit Rating Indonesia memberi peringkat irA dan irA(sy). Penjamin pelaksana emisi adalah PT Aldiracita Sekuritas Indonesia, PT BNI Sekuritas, PT BRI Danareksa Sekuritas, PT KB Valbury Sekuritas, dan PT Maybank Sekuritas Indonesia, dengan PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk sebagai wali amanat.",
+   "Pembayaran bunga obligasi dan bagi hasil sukuk pertama dijadwalkan pada 2 Maret 2027, berlanjut setiap tiga bulan hingga jatuh tempo masing-masing seri. Risiko utama yang dihadapi BWPT tetap fluktuasi harga minyak sawit mentah (CPO), yang dipengaruhi permintaan dan pasokan minyak nabati global."
   ],
   "fotoAdegan": "Workers harvesting fresh fruit bunches from oil palm trees and loading them onto a truck in a plantation, tropical daylight",
-  "takeaway": "Laporan ini netral bagi BWPT: perusahaan memang mendapat dana segar dari utang baru, tapi di sisi lain menambah beban bunga yang harus dibayar tiap tiga bulan selama tiga sampai lima tahun ke depan. Yang tersentuh adalah beban bunga dan arus kas perusahaan, karena kupon obligasi dipatok 9,5 sampai 12 persen setahun, angka yang cukup tinggi dan sejalan dengan peringkat utang BWPT di kelas A minus, bukan kelas utang paling aman. Pelaku pasar akan mengamati apakah arus kas dari perkebunan kelapa sawit BWPT cukup untuk menanggung kewajiban ini, apalagi pendapatan perusahaan sendiri bergantung pada harga CPO yang naik turun mengikuti pasar global. Yang perlu dipantau berikutnya adalah masa penawaran umum pada 23-24 November 2026, penjatahan pada 25 November, dan pencatatan resmi di Bursa Efek Indonesia pada 30 November 2026, karena di situ baru akan terlihat berapa dari target Rp550 miliar yang benar-benar terserap pasar.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi BWPT: dana sebesar Rp515,735 miliar berhasil masuk ke kas perusahaan, tapi jumlah itu sekitar 94 persen dari target penuh Rp550 miliar, jadi bukan bukti permintaan pasar yang sangat kuat, sementara kewajiban bunganya tetap penuh. Yang tersentuh adalah arus kas dan beban bunga perusahaan, karena BWPT sekarang wajib membayar bunga obligasi dan bagi hasil sukuk setiap tiga bulan dengan tingkat 9,5 sampai 12 persen setahun, angka yang cukup tinggi dan sejalan dengan peringkat utang BWPT di kelas A minus, bukan kelas utang paling aman. Yang perlu dipantau berikutnya adalah pembayaran bunga dan bagi hasil pertama pada 2 Maret 2027, karena di situ akan mulai terlihat apakah arus kas dari bisnis kelapa sawit BWPT cukup untuk menanggung kewajiban utang baru ini secara tepat waktu.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T19:01:06",
+    "ringkas": "BWPT resmi mencatatkan obligasi dan sukuk tahap II senilai total Rp515,735 miliar di BEI pada 3 Desember 2026, sekitar 94 persen dari target Rp550 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BWPT_B011_korporasi_027b000f-f50f-4dae-9eb9-384b0420753e-20261202190109.pdf",
+    "judulIdx": "Pencatatan Awal Obligasi/Sukuk Korporasi"
+   }
+  ],
+  "diperbarui": "2026-12-02T19:01:06",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Masa penawaran umum obligasi dan sukuk"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Tanggal emisi dan distribusi elektronik"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Pencatatan obligasi dan sukuk di BEI"
+   },
+   {
+    "tanggal": "2027-03-02",
+    "acara": "Pembayaran bunga dan bagi hasil pertama"
+   },
+   {
+    "tanggal": "2027-12-12",
+    "acara": "Jatuh tempo seri A (obligasi dan sukuk)"
+   },
+   {
+    "tanggal": "2029-12-02",
+    "acara": "Jatuh tempo seri B (obligasi dan sukuk)"
+   },
+   {
+    "tanggal": "2031-12-02",
+    "acara": "Jatuh tempo seri C (obligasi dan sukuk)"
+   }
+  ],
+  "peristiwa": "obligasi"
  },
  {
   "slug": "bwpt-rinci-bunga-obligasi-sukuk-12-senilai-rp550-m",
@@ -96867,8 +97093,8 @@ var ARTICLES = [
  {
   "slug": "aali-siapkan-buyback-rp400-miliar-di-pasar-bergejolak",
   "category": "Aksi Korporasi",
-  "title": "AALI Siapkan Buyback [Rp400 Miliar] di Pasar Bergejolak",
-  "deck": "AALI berencana membeli kembali saham senilai maksimal Rp400 miliar hingga 28 Desember 2026, memakai dana internal di bawah payung aturan OJK untuk pasar bergejolak.",
+  "title": "Buyback AALI Rp400 Miliar [Putaran Baru]: Mulai 3 Desember",
+  "deck": "AALI membuka babak baru pembelian kembali saham senilai maksimal Rp400 miliar, berlaku 3 Desember 2026 hingga 28 Februari 2027, setelah babak pertama berakhir 30 November 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Oktober 2026",
   "isoDate": "2026-10-01T22:52:01",
@@ -96877,18 +97103,43 @@ var ARTICLES = [
   "emiten": "AALI",
   "tags": [
    "AALI",
-   "buyback saham",
-   "Astra Agro Lestari",
+   "buyback",
+   "pasar modal",
    "OJK"
   ],
   "body": [
-   "Astra Agro Lestari Tbk (AALI) mengumumkan rencana pembelian kembali saham dengan nilai maksimal Rp400 miliar, merujuk pada Peraturan OJK No. 13/2023, Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026, dan Peraturan OJK No. 29/2023 yang memberi ruang bagi emiten untuk melakukan buyback saat pasar modal berfluktuasi signifikan. Perseroan memastikan dana yang dipakai berasal dari kas internal, bukan pinjaman atau dana hasil penawaran umum. Jumlah saham yang dibeli dibatasi maksimal 20 persen dari modal ditempatkan dan disetor, dengan syarat saham free float tidak boleh turun di bawah 15 persen dari modal tersebut. Periode pembelian berlangsung dari 2 Oktober hingga 28 Desember 2026.",
-   "Dalam proforma laporan keuangan per 30 Juni 2026, jika seluruh anggaran Rp400 miliar terpakai, total aset Perseroan turun dari Rp28,9 triliun menjadi Rp28,5 triliun dan total ekuitas turun dari Rp24,6 triliun menjadi Rp24,2 triliun. Laba bersih periode berjalan tetap di angka Rp1,1 triliun, sementara laba bersih per saham naik dari Rp571 menjadi Rp575 karena jumlah saham beredar berkurang. Perseroan menyatakan buyback ini tidak akan berdampak negatif material terhadap kinerja keuangan maupun kegiatan usahanya.",
-   "Pembelian akan dilaksanakan melalui Bursa Efek Indonesia dengan menunjuk satu perusahaan efek, dan dapat dihentikan sewaktu-waktu jika periode berakhir, dana sudah terpakai penuh, atau atas keputusan Perseroan sendiri, dengan kewajiban mengumumkan alasan penghentian ke publik paling lambat dua hari kerja sesudahnya sesuai Pasal 9 POJK No. 29/2023. Selama periode buyback, komisaris, direktur, pegawai, pemegang saham utama, dan pihak yang berpotensi memiliki informasi orang dalam dilarang bertransaksi atas saham Perseroan. Saham hasil pembelian kembali akan disimpan sebagai saham treasuri dan berpotensi dijual kembali di masa depan jika Perseroan membutuhkan tambahan modal."
+   "Astra Agro Lestari Tbk (AALI) mengumumkan rencana pembelian kembali saham babak baru dengan nilai maksimal Rp400 miliar, berlaku sejak 3 Desember 2026 hingga 28 Februari 2027. Perseroan menunjuk BCA Sekuritas sebagai perantara pedagang efek untuk melaksanakan pembelian di Bursa Efek Indonesia, dengan dana yang tetap berasal dari kas internal, bukan pinjaman atau hasil penawaran umum.",
+   "Babak baru ini menyusul berakhirnya periode buyback pertama yang berjalan dari 2 Oktober hingga 30 November 2026, lebih cepat dari batas akhir yang semula diumumkan pada 28 Desember 2026. Aturan OJK memang mengizinkan Perseroan membuka putaran pembelian baru jika dana pagu sebelumnya belum terpakai habis selama periode berjalan. Dokumen ini tidak merinci berapa persisnya dana yang sudah terpakai pada babak pertama.",
+   "Sama seperti sebelumnya, pembelian kembali ini berpayung pada Peraturan OJK No. 13/2023 dan No. 29/2023 serta Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026 yang memberi ruang bagi emiten melakukan buyback saat pasar modal berfluktuasi signifikan. Jumlah saham yang dibeli tetap dibatasi maksimal 20 persen dari modal ditempatkan dan disetor, dengan syarat saham beredar bebas (free float) tidak boleh turun di bawah 15 persen dari modal tersebut.",
+   "Dalam proforma laporan keuangan per 30 September 2026, jika seluruh anggaran Rp400 miliar babak baru ini terpakai, total aset turun dari Rp30,2 triliun menjadi Rp29,8 triliun dan total ekuitas turun dari Rp25,0 triliun menjadi Rp24,6 triliun. Laba bersih periode berjalan tetap Rp1,9 triliun, sementara laba bersih per saham naik dari Rp990 menjadi Rp992 karena jumlah saham beredar berkurang. Perseroan menegaskan proforma ini belum memasukkan dampak buyback babak pertama yang sudah berjalan Oktober-November 2026. Selama periode ini, komisaris, direktur, pegawai, pemegang saham utama, dan pihak yang berpotensi memiliki informasi orang dalam tetap dilarang bertransaksi atas saham Perseroan."
   ],
   "fotoAdegan": "Workers loading freshly harvested oil palm fruit bunches onto a truck at a plantation collection point, midday light",
-  "takeaway": "Laporan ini condong netral bagi AALI, sebab dampaknya terhadap keuangan perusahaan memang kecil dan buyback semacam ini terbuka untuk semua emiten lewat kebijakan OJK saat pasar bergejolak, bukan sinyal spesifik yang mencerminkan keyakinan khusus manajemen atas sahamnya sendiri. Dana yang disiapkan paling banyak Rp400 miliar hanya memangkas sekitar 1,6 persen dari total ekuitas Rp24,6 triliun, modal bersih perusahaan setelah dikurangi utang, dan laba bersih per saham, yakni bagian keuntungan yang jadi hak tiap lembar saham, malah naik tipis dari Rp571 menjadi Rp575 karena jumlah saham beredar berkurang sementara laba tidak berubah. Yang perlu dicermati adalah apakah Perseroan benar-benar merealisasikan pembelian sampai batas waktu 28 Desember 2026 atau menghentikannya lebih awal, karena jika dihentikan sebelum dana terpakai penuh, Perseroan wajib mengumumkan alasannya ke publik paling lambat dua hari kerja setelahnya.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini tetap condong netral bagi AALI, karena babak baru buyback ini hanyalah perpanjangan kebijakan stabilisasi pasar yang terbuka untuk semua emiten saat kondisi volatil, bukan sinyal keyakinan khusus manajemen atas sahamnya sendiri. Pos yang tersentuh adalah ekuitas, yakni modal bersih perusahaan setelah dikurangi utang, yang berpotensi turun maksimal Rp400 miliar lagi dari basis Rp25,0 triliun, sementara laba bersih per saham, bagian keuntungan yang jadi hak tiap lembar saham, malah naik tipis dari Rp990 ke Rp992 karena jumlah saham beredar berkurang. Yang perlu dicermati adalah apakah Perseroan benar-benar merealisasikan pembelian sampai batas waktu 28 Februari 2027 atau menghentikannya lebih awal seperti babak pertama, karena jika dihentikan atas keputusan sendiri sebelum dana terpakai penuh, Perseroan wajib mengumumkan alasannya ke publik paling lambat dua hari kerja sesudahnya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T19:56:50",
+    "ringkas": "AALI mengumumkan babak baru buyback Rp400 miliar, berlaku 3 Desember 2026-28 Februari 2027, setelah babak pertama berakhir 30 November 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AALI_E006_9d6e872c-37a5-4471-a08f-b174d495ab0a-20261202195652.pdf",
+    "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan"
+   }
+  ],
+  "diperbarui": "2026-12-02T19:56:50",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Pengumuman keterbukaan informasi buyback babak baru ke OJK dan BEI"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Mulai periode pembelian kembali saham babak baru"
+   },
+   {
+    "tanggal": "2027-02-28",
+    "acara": "Akhir periode pembelian kembali saham babak baru"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "wifi-komisaris-utama-dan-direktur-mundur-rupslb-21-oktober",

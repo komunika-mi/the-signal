@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wika-gagal-bayar-kupon-obligasi-dan-sukuk-rupo-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "WIKA Gagal Bayar Kupon Obligasi dan Sukuk, [RUPO] 30 Desember",
+  "deck": "WIKA dinyatakan lalai membayar bunga obligasi dan bagi hasil sukuk yang jatuh tempo 3 November 2026; RUPO/RUPSU empat seri surat utang digelar 30 Desember.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_17562005-a97d-4dc2-851d-88469463526a-20261202200411.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-wika-30-desember-panggilan-dimuat-media-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPO WIKA 30 Desember: [Panggilan] Dimuat Media 16 Desember",
+  "deck": "Wali amanat Bank Mega mengumumkan panggilan RUPO obligasi WIKA tahap I 2020 akan dimuat di koran nasional 16 Desember, rapat digelar 30 Desember di Jakarta.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "obligasi",
+   "RUPO",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_06a3218d-a113-425a-9470-7328a2943f0a-20261202200402.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "airlangga-target-ekonomi-ri-tumbuh-6-tahun-2027",
   "category": "Makroekonomi",
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
@@ -54,6 +86,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481589-strategi-ptk-dorong-ekonomi-sirkular-dan-energi-bersih-bagi-masyarakat-kariangau"
+ },
+ {
+  "slug": "skrn-jawab-permintaan-bursa-tidak-ada-aksi-korporasi-3-bulan",
+  "category": "Aksi Korporasi",
+  "title": "SKRN Jawab Permintaan Bursa: [Tidak Ada] Aksi Korporasi 3 Bulan",
+  "deck": "SKRN menegaskan ke Bursa Efek Indonesia tidak ada fakta material tersembunyi, dan pemegang saham pengendali belum berencana mengubah kepemilikannya.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SKRN",
+   "Superkrane Mitra Utama",
+   "Bursa Efek Indonesia",
+   "pemegang saham pengendali"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SKRN_E023A_7f828179-bd68-4422-8431-9133ef67f656-20261202183003.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
@@ -274,6 +322,22 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481539-usaha-perempuan-mekaar-catat-transaksi-ratusan-juta-begini-strategi-pnm"
  },
  {
+  "slug": "runs-kalah-gugatan-bpjs-tk-bayar-rp452-64-juta-lewat-tenggat",
+  "category": "Aksi Korporasi",
+  "title": "RUNS Kalah Gugatan BPJS TK, [Bayar] Rp452,64 Juta Lewat Tenggat",
+  "deck": "PN Sleman memutus RUNS wajib bayar Rp452,64 juta tunggakan dan denda BPJS Ketenagakerjaan, tenggat dua bulan sejak putusan sudah lewat tanpa pembayaran.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RUNS",
+   "BPJS Ketenagakerjaan",
+   "gugatan",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_RUNS_E019_4504996b-f5c3-4650-8722-202d7beac59d-20261202154430.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
   "category": "Aksi Korporasi",
   "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
@@ -419,6 +483,22 @@ var ARTICLES = [
    "restatement"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_23d4da0c-88b2-45f8-8c1a-ee918c633b1e-20261202141110.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inov-jawab-bursa-divestasi-urecel-ke-cip-capital-tuntas-2027",
+  "category": "Aksi Korporasi",
+  "title": "INOV Jawab Bursa: [Divestasi] Urecel ke CIP Capital, Tuntas 2027",
+  "deck": "Inocycle menjelaskan ke Bursa rencana melepas 45,8% saham Urecel Indonesia ke CIP Capital Pte Ltd, sekaligus mengoreksi data piutang kuartal III-2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INOV",
+   "divestasi",
+   "Urecel Indonesia",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_39d728a7-43b4-4092-a55a-090329d94f2c-20261202140755.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -3125,14 +3205,14 @@ var ARTICLES = [
  {
   "slug": "dgik-gdk-alihkan-25-saham-ke-tokyu-construction-akuisisi",
   "category": "Aksi Korporasi",
-  "title": "DGIK: GDK Alihkan 25% Saham ke Tokyu Construction [Akuisisi]",
-  "deck": "GDK resmi mengalihkan 25 persen saham DGIK ke Tokyu Construction Co., Ltd. melalui CSPA yang efektif 27 November 2026, mengubah susunan pemegang saham utama perseroan.",
+  "title": "DGIK: Tokyu 25% Tak Wajibkan [Tender Offer], GDK Tetap Pengendali",
+  "deck": "Public Expose Tahunan DGIK 2 Desember memastikan Tokyu Construction 25% tak picu tender offer karena GDK tetap pengendali, dan menargetkan kontrak baru Rp2,1-2,3 triliun pada 2027.",
   "date": "27 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DGIK",
    "Tokyu Construction",
-   "CSPA",
+   "Tender Offer",
    "Public Expose"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_DGIK_E003_d89a5fb0-0431-44aa-b048-a27e3b072f97-20261127233622.pdf",
@@ -6158,15 +6238,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-fasw-27-nov-laba-9m-2026-rp230-miliar-balik-untung",
   "category": "Aksi Korporasi",
-  "title": "Public Expose FASW 27 Nov: [Laba] 9M-2026 Rp230 Miliar, Balik Untung",
-  "deck": "FASW menyampaikan materi Public Expose Tahunan untuk acara 27 November 2026, memuat laporan keuangan 9M-2026 yang berbalik untung dari rugi tahun lalu.",
+  "title": "Public Expose FASW: [Suspensi] Berlanjut, Free Float di Bawah 1%",
+  "deck": "Hasil Public Expose FASW 27 November mengungkap saham masih disuspensi karena free float di bawah 1%, sementara CAPEX 2027 diproyeksikan hampir Rp1 triliun.",
   "date": "24 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "FASW",
-   "Fajar Surya Wisesa",
    "Public Expose",
-   "kinerja keuangan"
+   "Suspensi Saham",
+   "Free Float"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_FASW_E003_1a77e247-2334-4fa9-ab85-b5fdef2705c6-20261124130821.pdf",
   "sourceLabel": "IDX"
@@ -6430,86 +6510,6 @@ var ARTICLES = [
    "NAB"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_XMES_E023A_2f55597b-701f-43ef-ab99-23374618e35e-20261124045019.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xmlf-nab-di-bawah-rp10-m-bubar-mengancam-jika-120-hari-bursa",
-  "category": "Aksi Korporasi",
-  "title": "XMLF: NAB di Bawah Rp10 M, [Bubar] Mengancam jika 120 Hari Bursa",
-  "deck": "Danareksa Investment Management menjawab permintaan penjelasan Bursa: NAB ETF LQ45 dan Gold ETF Syariah di bawah Rp10 miliar per 30 Oktober 2026, berisiko wajib bubar.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMLF",
-   "Danareksa Investment Management",
-   "ETF",
-   "NAB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XMLF_E023A_31ffd676-1726-4fc4-8b31-d93b99964e47-20261123231709.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xmsk-2-etf-grup-danareksa-im-nav-di-bawah-rp10-m-risiko-bubar",
-  "category": "Aksi Korporasi",
-  "title": "XMSK: 2 ETF Grup Danareksa IM NAV di Bawah Rp10 M [Risiko Bubar]",
-  "deck": "Danareksa Investment Management melaporkan dua ETF di grupnya, LQ45 dan Gold ETF Syariah BRI MI, NAB-nya di bawah Rp10 miliar per akhir Oktober, berisiko dibubarkan jika berlanjut 120 hari bursa.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMSK",
-   "Danareksa Investment Management",
-   "ETF",
-   "merger manajer investasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XMSK_E023A_0246b571-a294-4762-9ebf-64f2d8950ade-20261123230554.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xmlf-danareksa-pastikan-5-etf-lanjut-pasca-merger-direksi-berubah",
-  "category": "Aksi Korporasi",
-  "title": "XMLF: Danareksa Pastikan 5 ETF Lanjut Pasca Merger, [Direksi] Berubah",
-  "deck": "Danareksa Investment Management menjelaskan ke Bursa bahwa penggabungan manajer investasi tidak mengganggu lima produk ETF, meski NAB dua produk masih di bawah Rp10 miliar dan susunan direksi berubah.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMLF",
-   "ETF",
-   "Danareksa Investment Management",
-   "merger manajer investasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XMLF_E023A_911a8e47-f768-4876-bc7a-10999e737f74-20261123230231.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xdif-danareksa-im-jelaskan-merger-nab-2-etf-berisiko-bubar",
-  "category": "Aksi Korporasi",
-  "title": "XDIF: Danareksa IM Jelaskan Merger, [NAB] 2 ETF Berisiko Bubar",
-  "deck": "Danareksa IM menjelaskan ke Bursa bahwa merger manajer investasi tak mengganggu 5 ETF yang dikelola, tapi NAB ETF LQ45 Mandiri dan Gold Syariah BRI MI sudah di bawah Rp10 miliar.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XDIF",
-   "Danareksa Investment Management",
-   "ETF",
-   "merger manajer investasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XDIF_E023A_2c43571d-61db-4251-83dd-8e864a58a87f-20261123224513.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xdes-nab-di-bawah-rp10-m-per-30-okt-risiko-bubar-jika-berlanjut",
-  "category": "Aksi Korporasi",
-  "title": "XDES: NAB di Bawah Rp10 M per 30 Okt, [Risiko] Bubar jika Berlanjut",
-  "deck": "Manajer investasi menyatakan NAB reksa dana ETF emas syariah XDES sudah di bawah Rp10 miliar per 30 Oktober 2026, memicu risiko pembubaran wajib jika berlanjut 120 hari bursa.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XDES",
-   "ETF Emas Syariah",
-   "Danareksa Investment Management",
-   "NAB Reksa Dana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XDES_E023A_566ec473-2d47-4f83-bf0f-88f0741ed305-20261123223437.pdf",
   "sourceLabel": "IDX"
  }
 ];

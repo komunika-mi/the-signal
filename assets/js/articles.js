@@ -299,7 +299,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: pemerintah menaikkan target pertumbuhan ekonomi ke 6 persen untuk 2027, padahal proyeksi independen dari OECD hanya 5,3 persen, dan target itu ditopang pembebasan pajak penghasilan bagi 7,5 juta pekerja bergaji sampai Rp10 juta per bulan mulai tahun depan. Yang kena dampak langsung adalah pekerja kelas menengah-bawah di bawah ambang gaji itu, pelaku usaha yang mengurus izin karena ada aturan baru yang membuat izin otomatis disetujui jika molor, serta eksportir yang bisa memanfaatkan perjanjian dagang baru dengan Kanada dan Uni Eropa. Arahnya terlihat jelas, pemerintah memilih mengejar target yang lebih tinggi dari proyeksi lembaga internasional dengan kombinasi stimulus pajak, deregulasi izin usaha, dan pembukaan pasar ekspor, bukan menurunkan target agar sesuai perkiraan luar. Yang akan menunjukkan apakah strategi ini berjalan sesuai arah itu adalah data pertumbuhan kuartal pertama 2027 dan aturan turunan soal pembebasan pajak penghasilan tersebut, karena di situlah baru terlihat apakah insentifnya benar menambah daya beli atau sekadar angka di atas kertas.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga",

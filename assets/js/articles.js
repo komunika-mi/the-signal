@@ -3,6 +3,89 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
+  "category": "Energi",
+  "title": "Harga Batu Bara Acuan [Naik] ke US$136 per Ton Desember",
+  "deck": "Kementerian ESDM menetapkan Harga Batu Bara Acuan periode I Desember 2026 sebesar US$136,01 per ton, naik 3,98 persen dari periode sebelumnya dan jadi dasar hitung royalti tambang.",
+  "image": "assets/img/harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T07:37:49.259Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "Batu Bara",
+   "ESDM",
+   "Royalti",
+   "Harga Komoditas"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral menetapkan Harga Batu Bara Acuan (HBA) periode pertama Desember 2026 sebesar US$136,01 per ton, naik 3,98 persen atau US$5,20 dibandingkan periode kedua November 2026 yang tercatat US$130,81 per ton. Angka ini penting karena HBA menjadi patokan utama penghitungan royalti, yaitu setoran wajib yang harus dibayar perusahaan tambang batu bara ke negara setiap kali mereka menjual hasil tambangnya.",
+   "Secara tahunan, kenaikannya jauh lebih besar. Dibandingkan HBA Desember 2025 yang berada di US$98,26 per ton, harga acuan kali ini naik sekitar 38,4 persen atau US$37,75 per ton. Pemerintah menyebut kenaikan ini didorong oleh naiknya harga jual aktual batu bara dari transaksi dengan tanggal pengapalan 8 Oktober hingga 7 November 2026, yang tercatat dalam sistem elektronik pembayaran royalti milik Kementerian ESDM.",
+   "Penguatan harga tidak hanya terjadi pada batu bara kalori tinggi, tetapi merata di semua kelompok kualitas. Rinciannya, HBA acuan dengan kalori 6.322 kcal/kg GAR naik 3,98 persen menjadi US$136,01 per ton, HBA I dengan kalori 5.300 kcal/kg GAR naik 3,29 persen menjadi US$103,40 per ton, HBA II dengan kalori 4.100 kcal/kg GAR naik 3,95 persen menjadi US$75,52 per ton, dan HBA III dengan kalori 3.400 kcal/kg GAR naik 3,04 persen menjadi US$51,57 per ton. Harga-harga ini berlaku untuk periode 1 sampai 14 Desember 2026.",
+   "Penetapan HBA mengacu pada Keputusan Menteri ESDM Nomor 268 Tahun 2025, dengan metode rata-rata tertimbang volume dari harga jual aktual batu bara pada titik serah penjualan secara FOB Vessel, yaitu harga di atas kapal sebelum ongkos kirim ditambahkan. Periode transaksi yang dihitung dimulai dari minggu kedua dua bulan sebelumnya hingga minggu pertama bulan sebelumnya. HBA selanjutnya menjadi dasar penghitungan Harga Patokan Batu Bara yang disesuaikan lagi dengan kualitas tiap jenis batu bara, mencakup kadar air, kandungan belerang, dan kandungan abu."
+  ],
+  "fotoAdegan": "A heavily loaded coal barge being towed along a wide brown river under overcast sky, distant workers visible on deck",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton-jcnmk7b.jpg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Kenaikan HBA ini berarti kewajiban royalti yang disetor perusahaan tambang batu bara ke negara ikut naik, karena royalti dihitung dari harga acuan ini, bukan dari harga jual yang mereka tentukan sendiri. Yang terdampak langsung adalah penerimaan negara dari sektor pertambangan dan pendapatan produsen batu bara yang kontraknya mengikuti HBA. Kenaikan periode ini melanjutkan tren penguatan dari periode sebelumnya, dan secara tahunan sudah naik 38,4 persen, jadi pola yang terlihat adalah harga batu bara dunia sedang menguat secara bertahap, bukan lonjakan sesaat. Yang akan memastikan apakah tren ini benar-benar berlanjut adalah penetapan HBA periode kedua Desember 2026, yang biasanya diumumkan sekitar pertengahan bulan ini.",
+  "imageV": "mx5tjwqc"
+ },
+ {
+  "slug": "ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun",
+  "category": "Global",
+  "title": "RI-Kanada [ICA-CEPA] Mulai Berlaku, Tarif Ekspor Turun",
+  "deck": "Perjanjian dagang Indonesia-Kanada resmi berlaku 1 Desember 2026, membuka tarif preferensial untuk tekstil, alas kaki, elektronik, hingga jasa profesional ke pasar Kanada.",
+  "image": "assets/img/ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T07:37:37.140Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ica-cepa-berlaku-pintu-ekspor-indonesia-ke-kanada-terbuka-lebar",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "ICA-CEPA",
+   "ekspor",
+   "Kanada",
+   "perdagangan"
+  ],
+  "body": [
+   "Indonesia-Canada Comprehensive Economic Partnership Agreement (ICA-CEPA) resmi berlaku mulai 1 Desember 2026. Perjanjian ini menjadi perjanjian dagang bilateral pertama Indonesia dengan negara di Amerika Utara, dan sekaligus perjanjian dagang pertama Kanada dengan negara anggota ASEAN. Implementasinya ditandai lewat acara di Vancouver yang digelar Indonesian Trade Promotion Center (ITPC) bersama Konsulat Jenderal RI setempat.",
+   "Perjanjian ini membuka akses tarif untuk sejumlah produk ekspor Indonesia, antara lain tekstil, alas kaki, makanan olahan, produk kayu, elektronik, otomotif, dan sarang burung walet. Di luar barang, ICA-CEPA juga mencakup sektor jasa seperti konstruksi, pariwisata, dan transportasi, termasuk jasa profesional seperti perawat, insinyur, dan akuntan.",
+   "Secara historis, total perdagangan Indonesia-Kanada tumbuh rata-rata 5,07 persen per tahun selama 2021-2025, dengan ekspor tumbuh 11,17 persen per tahun dan impor 1,84 persen per tahun. Pada Januari-Oktober 2026, nilai ekspor Indonesia ke Kanada tercatat US$1,4 miliar, naik 1,94 persen dibanding periode sama tahun sebelumnya. Kanada sendiri berkomitmen menghapus atau menurunkan bea masuk untuk 90,55 persen dari seluruh pos tarifnya.",
+   "Proses perundingan ICA-CEPA berlangsung sejak Juni 2021 dan selesai setelah 10 putaran pada November 2024. Perjanjian ditandatangani pada 24 September 2025 sebelum resmi berlaku pekan ini, dan mencakup 26 bab yang mengatur perdagangan barang, jasa, hingga investasi antara kedua negara."
+  ],
+  "fotoAdegan": "Workers loading export crates of textiles and footwear onto a cargo ship at a busy Indonesian port, cranes in the background, daylight",
+  "fotoSumber": "https://www.kemendag.go.id/albums/PJ4lMb75xQKRnyknFRxF32npfwDNROM9voEWNIab.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah secara konkret adalah akses tarif: Kanada berkomitmen menghapus atau menurunkan bea masuk untuk 90,55 persen dari seluruh jenis barang yang mereka atur, sehingga produk seperti tekstil, alas kaki, dan elektronik dari Indonesia bisa masuk dengan harga lebih murah dibanding sebelumnya. Yang langsung terdampak adalah eksportir di sektor-sektor itu, ditambah penyedia jasa seperti konstruksi, pariwisata, dan tenaga profesional seperti perawat dan insinyur yang kini punya celah lebih luas ke pasar Kanada. Tapi data yang ada justru menunjukkan sinyal belum kuat, karena ekspor Indonesia ke Kanada sepanjang Januari-Oktober 2026 hanya naik 1,94 persen, jauh di bawah rata-rata pertumbuhan tahunan 11,17 persen pada periode 2021-2025. Karena itu dampak nyata perjanjian ini terhadap volume ekspor masih berupa harapan, bukan tren yang sudah terjadi, dan yang akan membuktikannya adalah data ekspor pada kuartal pertama 2027 setelah fasilitas tarif baru ini mulai dipakai pelaku usaha secara luas.",
+  "imageV": "mx5tjzee"
+ },
+ {
+  "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
+  "category": "BUMN",
+  "title": "Telkom Lanjutkan [Perampingan] 50 Anak Usaha",
+  "deck": "Telkom merampingkan 50 dari 68 anak usaha, 28 selesai dan 22 sisanya ditargetkan tuntas akhir 2026, sejalan dengan peralihan perannya jadi pengelola strategi dan modal grup.",
+  "image": "assets/img/telkom-lanjutkan-perampingan-50-anak-usaha.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T13:21:33+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481502-fokus-bangun-bisnis-yang-lebih-kompetitif-telkom-lanjutkan-streamlining",
+  "tags": [
+   "Telkom",
+   "BUMN",
+   "restrukturisasi",
+   "TelkomGroup"
+  ],
+  "body": [
+   "Telkom Indonesia melanjutkan proses perampingan anak usaha sebagai bagian dari transformasi bertajuk TLKM 30, upaya membangun model bisnis yang lebih lincah dan kompetitif di tengah tekanan industri telekomunikasi digital. Industri ini menghadapi persaingan harga yang semakin ketat, gerusan dari layanan aplikasi berbasis internet seperti pesan instan dan video streaming yang biasa disebut layanan over-the-top, serta kebutuhan investasi infrastruktur dan teknologi yang makin besar. Langkah ini penting diikuti karena menyangkut struktur bisnis salah satu BUMN terbesar yang menaungi puluhan perusahaan di berbagai sektor digital.",
+   "Dari 68 anak usaha di bawah TelkomGroup, 50 di antaranya masuk program penataan ulang. Sampai November 2026, Telkom sudah menyelesaikan penataan 28 entitas dan masih memproses 22 entitas lainnya, dengan target seluruh proses tuntas pada akhir tahun 2026. Bersamaan dengan itu, peran Telkom sebagai induk usaha juga berubah, dari sebelumnya ikut mengatur operasional setiap anak usaha menjadi lebih fokus menentukan arah bisnis dan membagi modal ke seluruh portofolio, sementara anak usaha menjalankan kegiatan operasional sehari-hari secara mandiri sesuai bidangnya.",
+   "Direktur Utama Telkom Nanang Hendarno mengatakan perubahan lanskap industri menjadi momentum bagi TelkomGroup untuk memperkuat fondasi bisnis dan memastikan setiap unit usaha punya arah pertumbuhan yang jelas. \"Kami ingin membangun organisasi yang lebih adaptif, produktif, dan memiliki fokus bisnis yang semakin tajam agar mampu merespons perubahan industri sekaligus menangkap peluang pertumbuhan baru,\" ujar Nanang. Ia menambahkan setiap entitas di TelkomGroup harus memiliki peran strategis yang jelas dan memberikan kontribusi optimal bagi grup secara keseluruhan.",
+   "Melalui penataan ini, TelkomGroup mengarahkan portofolio bisnisnya ke empat segmen utama, yaitu layanan untuk pelanggan perorangan atau B2C, infrastruktur untuk korporasi atau B2B Infrastructure, layanan teknologi informasi dan komunikasi untuk korporasi atau B2B ICT, serta bisnis internasional. Telkom berperan sebagai pengelola strategi dan portofolio di level grup, sementara tiap anak usaha menjalankan operasional sesuai kompetensi dan fokus bisnis masing-masing."
+  ],
+  "fotoAdegan": "Technicians inspecting rows of telecom server racks inside a corporate data center, fluorescent lighting, Jakarta office building",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/02/6b0fb8158f279-direktur-utama-telkom-nanang-hendarno_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah jumlah anak usaha Telkom yang ditata ulang, dari 50 entitas yang jadi target, 28 sudah selesai sampai November 2026 dan 22 sisanya ditargetkan kelar akhir tahun ini, yang berarti cuma dalam hitungan minggu dari sekarang. Posisi Telkom sebagai induk usaha juga berganti peran, dari yang tadinya ikut mengatur operasional tiap anak usaha menjadi hanya menentukan arah dan membagi modal, sementara urusan operasional diserahkan penuh ke masing-masing anak usaha. Pihak yang langsung terdampak adalah manajemen dan karyawan di puluhan anak usaha yang statusnya ditata ulang, entah digabung, ditutup, atau diubah fokus bisnisnya, karena data ini tidak merinci bentuk penataan di tiap entitas. Arahnya jelas menuju struktur TelkomGroup yang lebih kecil dan terfokus pada empat segmen inti, dan yang akan memastikan apakah target ini realistis adalah pengumuman penyelesaian 22 entitas sisanya pada akhir Desember 2026, tinggal beberapa pekan dari sekarang.",
+  "imageV": "mx5tjzw3"
+ },
+ {
   "slug": "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
   "category": "Aksi Korporasi",
   "title": "Go Private IGAR, RUPSLB 9 Desember: [Buyback] Rp1.050/Saham",
@@ -137,7 +220,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Dari semua yang disampaikan, tiga hal paling konkret adalah penandatanganan IEU-CEPA yang membebaskan hampir semua bea masuk produk Indonesia ke Uni Eropa, kenaikan target KUR 2026 menjadi Rp325 triliun, dan kewajiban pelaporan keberlanjutan baru lewat PSPK yang berlaku mulai 1 Januari 2027. Pihak yang terdampak berbeda-beda, eksportir harus memenuhi syarat asal barang dan rantai pasok untuk memanfaatkan pasar Uni Eropa, perusahaan besar akan menanggung beban pelaporan keberlanjutan baru, sementara pelaku UMKM mendapat akses kredit lebih besar asal pembukuannya tertib. Pola yang terlihat adalah pembukaan pasar yang dibarengi pengetatan syarat tata kelola, bukan sekadar pelonggaran akses, sejalan dengan target aksesi OECD pada 2028 yang juga menuntut reformasi serupa. Yang akan mengonfirmasi arah ini adalah bagaimana perusahaan benar-benar menerapkan PSPK pada awal 2027 dan sejauh mana progres resmi pendaftaran Indonesia ke OECD berjalan pada tahun berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027",

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "-XekwMmQ9v8",
+  "title": "Pandu Sjahrir Mundur dari Danantara Indonesia",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "Danantara Indonesia mengumumkan pengunduran diri Pandu Sjahrir dari jabatan Chief Investment Officer BPI Danantara, efektif per 30 November 2026, dengan alasan ingin fokus kepada keluarga.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan kekayaan investasi negara ke depan."
+ },
+ {
   "id": "1eekMMSvVrQ",
   "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Ribuan petani tebu yang bermitra dengan PT Pemuka Sakti Manis Indah (PSMI) berunjuk rasa di depan Kantor Kejaksaan Tinggi Lampung, mendesak penegak hukum menindaklanjuti sengketa dengan perusahaan tersebut.",
   "takeaway": "Aksi ini mencerminkan ketegangan antara petani tebu dan mitra industrinya, yang berpotensi mempengaruhi pasokan bahan baku gula di daerah tersebut."
- },
- {
-  "id": "c9TOyeM9G30",
-  "title": "Tekanan Ekonomi AS Dinilai Lebih Berat bagi Iran Dibanding Serangan Rudal",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Presiden Iran Masoud Pezeshkian mengakui tekanan ekonomi Amerika Serikat terhadap Iran dirasa lebih berat dibandingkan ancaman serangan militer.",
-  "takeaway": "Dinamika sanksi dan tekanan ekonomi ini relevan bagi pembaca yang memantau risiko geopolitik terhadap pasar energi dan perdagangan internasional."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "-XekwMmQ9v8",
+  "title": "Pandu Sjahrir Mundur dari Danantara Indonesia",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "Danantara Indonesia mengumumkan pengunduran diri Pandu Sjahrir dari jabatan Chief Investment Officer BPI Danantara, efektif per 30 November 2026, dengan alasan ingin fokus kepada keluarga.",
+  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan kekayaan investasi negara ke depan.",
+  "terbit": "2026-12-02T06:28:05+00:00"
+ },
+ {
   "id": "1eekMMSvVrQ",
   "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
   "category": "Industri",

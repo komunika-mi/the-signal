@@ -5,6 +5,59 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
+  "category": "Energi",
+  "title": "Harga Batu Bara Acuan [Naik] ke US$136 per Ton Desember",
+  "deck": "Kementerian ESDM menetapkan Harga Batu Bara Acuan periode I Desember 2026 sebesar US$136,01 per ton, naik 3,98 persen dari periode sebelumnya dan jadi dasar hitung royalti tambang.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember.jpg",
+  "imageV": "mx5tjwqc",
+  "tags": [
+   "Batu Bara",
+   "ESDM",
+   "Royalti",
+   "Harga Komoditas"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun",
+  "category": "Global",
+  "title": "RI-Kanada [ICA-CEPA] Mulai Berlaku, Tarif Ekspor Turun",
+  "deck": "Perjanjian dagang Indonesia-Kanada resmi berlaku 1 Desember 2026, membuka tarif preferensial untuk tekstil, alas kaki, elektronik, hingga jasa profesional ke pasar Kanada.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun.jpg",
+  "imageV": "mx5tjzee",
+  "tags": [
+   "ICA-CEPA",
+   "ekspor",
+   "Kanada",
+   "perdagangan"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ica-cepa-berlaku-pintu-ekspor-indonesia-ke-kanada-terbuka-lebar",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
+  "category": "BUMN",
+  "title": "Telkom Lanjutkan [Perampingan] 50 Anak Usaha",
+  "deck": "Telkom merampingkan 50 dari 68 anak usaha, 28 selesai dan 22 sisanya ditargetkan tuntas akhir 2026, sejalan dengan peralihan perannya jadi pengelola strategi dan modal grup.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/telkom-lanjutkan-perampingan-50-anak-usaha.jpg",
+  "imageV": "mx5tjzw3",
+  "tags": [
+   "Telkom",
+   "BUMN",
+   "restrukturisasi",
+   "TelkomGroup"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481502-fokus-bangun-bisnis-yang-lebih-kompetitif-telkom-lanjutkan-streamlining"
+ },
+ {
   "slug": "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
   "category": "Aksi Korporasi",
   "title": "Go Private IGAR, RUPSLB 9 Desember: [Buyback] Rp1.050/Saham",
@@ -6444,54 +6497,6 @@ var ARTICLES = [
    "obligasi pemerintah"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_XMGB_E019_e2cd0d89-ada6-42e8-8181-9e1b493a4e6d-20261123174758.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ccsi-dirikan-anak-usaha-telekomunikasi-modal-disetor-rp9-miliar",
-  "category": "Aksi Korporasi",
-  "title": "CCSI Dirikan [Anak Usaha] Telekomunikasi, Modal Disetor Rp9 Miliar",
-  "deck": "CCSI membentuk anak usaha PT Varuna Konektivitas Digital di bidang infrastruktur telekomunikasi, modal disetor Rp9 miliar, 99,99 persen dimiliki CCSI.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CCSI",
-   "anak usaha",
-   "telekomunikasi",
-   "korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_CCSI_E019_b1379a91-7f29-48c8-8c53-25acfeca7e07-20261123174620.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-lion-26-nov-revisi-penjualan-2026-turun-44-5",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose LION 26 Nov: [Revisi] Penjualan 2026 Turun 44,5%",
-  "deck": "Lion Metal Works (LION) memangkas target penjualan 2026 dari Rp468 miliar jadi Rp259,6 miliar dan kini memproyeksikan rugi tahun berjalan, bukan laba seperti target awal.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LION",
-   "Lion Metal Works",
-   "Public Expose",
-   "Revisi Target Usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_LION_E003_5d8e38e4-4790-41a8-b976-d29be27d71d1-20261123173924.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-rupsu-wika-mundur-ke-14-16-desember-bahas-gagal-bayar",
-  "category": "Aksi Korporasi",
-  "title": "RUPO-RUPSU WIKA Mundur ke 14-16 Desember, Bahas [Gagal Bayar]",
-  "deck": "WIKA menjadwalkan ulang rapat pemegang obligasi dan sukuk ke 14-16 Desember 2026 untuk membahas gagal bayar bunga dan bagi hasil di beberapa seri surat utang.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "obligasi",
-   "sukuk mudharabah",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_WIKA_E019_59c4055c-0619-416a-86f8-e9c3800c3a6a-20261123173601.pdf",
   "sourceLabel": "IDX"
  }
 ];

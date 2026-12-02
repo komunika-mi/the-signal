@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-01T11:56:20.868+07:00",
+ "diperbarui": "2026-12-02T19:40:18.959+07:00",
  "entri": [
+  {
+   "id": "2026-12-02-3",
+   "edisi": "2026-12-02",
+   "benang": "Transisi Energi Masih Wacana, Royalti Fosil Naik",
+   "klaim": "Proyek energi bersih dan rendah karbon masih di tahap rencana dan bergantung pada prasyarat yang belum terpenuhi, sementara penerimaan negara dari energi fosil justru bergerak naik lebih dulu.",
+   "penanda": "Kepastian lahan dan jaminan pasokan gas dari BP Batam untuk proyek amonia Pupuk Indonesia",
+   "tenggat": null,
+   "tenggatLabel": "Kepastian pasokan gas dari BP Batam untuk proyek amonia itu akan jadi penanda apakah rencana ini bergerak ke tahap konstruksi",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-02-2",
+   "edisi": "2026-12-02",
+   "benang": "Pola Tata Kelola Lemah Berulang di Emiten Kecil",
+   "klaim": "Pola keterbukaan tata kelola yang lemah di TAMA, INOV, dan PAMG akan berlanjut ke tindakan korektif, bukan berhenti sekadar di pengungkapan.",
+   "penanda": "Koreksi laporan keuangan kuartal ketiga INOV dan persetujuan RUPS TAMA atas pinjaman dari pengendalinya",
+   "tenggat": "2026-12-09",
+   "tenggatLabel": "Tenggat lima hari bursa untuk koreksi laporan INOV dan langkah TAMA meminta persetujuan RUPS atas pinjaman itu",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-02-1",
+   "edisi": "2026-12-02",
+   "benang": "Liberalisasi Dagang Jalan, Proteksi Tak Ditinggalkan",
+   "klaim": "Indonesia memperluas akses pasar dagang ke luar negeri sembari tetap menjaga pos proteksi tertentu di dalam negeri.",
+   "penanda": "Hasil peninjauan ulang KADI atas penyelidikan antidumping serat polyester dari India, Tiongkok, dan Taiwan",
+   "tenggat": null,
+   "tenggatLabel": "Hasil peninjauan ulang KADI nanti akan jadi penentu apakah pos proteksi itu dipertahankan atau dilonggarkan",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-01-2",
    "edisi": "2026-12-01",
@@ -1204,7 +1237,7 @@ var RAPOR = {
    "penanda": "Data serapan sertifikat halal gratis UMKM yang dirilis Kementerian Koordinator Perekonomian atau BPJPH",
    "tenggat": "2026-10-17",
    "tenggatLabel": "mendekati tanggal berlakunya aturan, 17 Oktober 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1313,7 +1346,7 @@ var RAPOR = {
    "penanda": "Apakah pelepasan di emiten yang sama diikuti pihak lain, bukan cuma satu pemegang saham, dan apakah harga sahamnya terus melemah setelah transaksi.",
    "tenggat": "2026-10-17",
    "tenggatLabel": "laporan kepemilikan saham BEI pekan 13 sampai 17 Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

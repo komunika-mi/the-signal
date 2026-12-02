@@ -2,6 +2,69 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-02",
+  "tanggalLabel": "Rabu, 2 Desember 2026",
+  "judul": "RI Genjot Liberalisasi Dagang, Proteksi Selektif Tetap Berjalan",
+  "ringkas": "Pada hari yang sama Indonesia memperluas akses dagang lewat CEPA Kanada dan jalur menuju OECD, sementara pola tata kelola lemah di emiten kecil dan jarak antara ambisi energi bersih dan realisasinya kembali mengemuka.",
+  "benang": [
+   {
+    "judul": "Liberalisasi Dagang Jalan, Proteksi Tak Ditinggalkan",
+    "isi": "Perjanjian dagang Indonesia-Kanada resmi berlaku 1 Desember, menghapus atau menurunkan bea masuk untuk 90,55 persen jenis barang, termasuk tekstil dan alas kaki, ke pasar Kanada. Langkah ini berjalan beriringan dengan penandatanganan IEU-CEPA, target aksesi OECD pada 2028, serta revisi UU Perlindungan Konsumen 1999 yang dikejar rampung 2027 untuk menjangkau transaksi digital seperti live shopping. Pembahasan dagang dengan AS soal kedelai, yang memasok 86,5 persen kebutuhan impor kedelai Indonesia, juga berlanjut di tengah nilai impor dari AS yang disebut mencapai US$9,92 miliar. Namun di dalam negeri, KADI justru membuka kembali penyelidikan antidumping serat polyester dari India, Tiongkok, dan Taiwan yang berlaku sejak 2022, menyusul lonjakan impor dari tiga negara itu. Arahnya cukup jelas: Indonesia memperluas akses pasar ke luar sembari tetap menjaga pos proteksi tertentu di dalam negeri. Hasil peninjauan ulang KADI nanti akan jadi penentu apakah pos proteksi itu dipertahankan atau dilonggarkan."
+   },
+   {
+    "judul": "Pola Tata Kelola Lemah Berulang di Emiten Kecil",
+    "isi": "Tiga emiten menunjukkan pola yang serupa pekan ini. TAMA mengakui pinjaman dari pengendalinya, LTA, senilai Rp142,23 miliar atau sekitar 169 persen dari total asetnya, belum diungkapkan sesuai aturan OJK. INOV diminta Bursa mengoreksi laporan keuangan kuartal ketiga setelah kesalahan rumus menyebabkan hampir sepuluh pos keliru tercatat, termasuk reklasifikasi aset sewa Rp83,37 miliar. PAMG melaporkan utang ke Direktur Utamanya naik 64,80 persen menjadi Rp43,52 miliar, di tengah rugi Rp2,56 miliar pada sembilan bulan 2026. Ini melanjutkan pola keterbukaan tata kelola yang ramai pada edisi kemarin, tapi kali ini substansinya bukan sekadar administratif. Tenggat lima hari bursa untuk koreksi laporan INOV dan langkah TAMA meminta persetujuan RUPS atas pinjaman itu akan jadi penanda apakah pola ini berhenti di pengungkapan atau berlanjut ke tindakan korektif."
+   },
+   {
+    "judul": "Transisi Energi Masih Wacana, Royalti Fosil Naik",
+    "isi": "ESDM mencatat potensi energi bersih Indonesia 3.687 gigawatt, tapi yang terbangun baru 0,4 persen atau 15,63 gigawatt, meski RUPTL PLN 2025-2034 menargetkan 76 persen tambahan listrik dari EBT. Rencana Pupuk Indonesia membangun pabrik amonia senilai US$500 juta di Batam untuk bahan bakar kapal juga masih bergantung pada dua syarat yang belum pasti, yakni kepastian lahan dan jaminan pasokan gas dari BP Batam. Sementara itu, Harga Batu Bara Acuan Desember naik 3,98 persen ke US$136,01 per ton, yang berarti kewajiban royalti dari tambang batu bara ke negara ikut naik. Arah yang terlihat adalah proyek energi bersih dan rendah karbon masih di tahap rencana dan bergantung pada prasyarat yang belum terpenuhi, sementara penerimaan negara dari energi fosil justru bergerak naik lebih dulu. Kepastian pasokan gas dari BP Batam untuk proyek amonia itu akan jadi penanda apakah rencana ini bergerak ke tahap konstruksi."
+   }
+  ],
+  "penutup": "Hasil peninjauan ulang KADI soal antidumping polyester dan kepastian pasokan gas untuk proyek amonia Batam akan jadi penentu apakah arah hari ini berlanjut atau berbalik.",
+  "jumlahBahan": 38,
+  "bahanSlug": [
+   "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
+   "pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo",
+   "pupuk-indonesia-garap-rencana-pabrik-amonia-us-500-juta-di-batam",
+   "esdm-baru-0-4-persen-potensi-energi-bersih-ri-tergarap",
+   "permendag-baru-wajibkan-keterbukaan-ai-dalam-e-commerce",
+   "kadi-selidiki-ulang-antidumping-serat-polyester-3-negara",
+   "direktur-operasional-futr-mundur-rupslb-digelar-14-desember",
+   "tama-akui-pinjaman-pengendali-rp142-23-m-belum-diungkap",
+   "mtmh-dematerialisasi-saham-warkat-wajib-dikonversi-tenggat-2030",
+   "mina-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
+   "rupslb-swat-8-januari-2027-cut-off-pemegang-saham-16-desember",
+   "jasa-marga-raih-6-penghargaan-inovasi-nasional",
+   "pesta-nasabah-mekaar-catat-transaksi-ratusan-juta",
+   "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
+   "uma-part-pemegang-saham-utama-tak-berencana-lepas-saham",
+   "uma-pnse-manajemen-tak-tahu-pemicu-saham-ambrol-24-6-ke-rp282",
+   "netv-jawab-permintaan-bursa-rups-digelar-usai-dirut-mundur",
+   "pico-umumkan-dematerialisasi-saham-warkat-sesuai-pojk-9-2025",
+   "waran-adrohdch7a-hd-disesuaikan-efektif-9-desember",
+   "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
+   "ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun",
+   "idx-minta-inov-koreksi-lk-q3-piutang-dan-aset-rp83-37-m-keliru",
+   "telkom-lanjutkan-perampingan-50-anak-usaha",
+   "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
+   "lppi-pastikan-obligasi-seri-c-dibayar-dana-cadangan",
+   "menko-airlangga-bahas-dagang-ri-as-impor-capai-us-9-92-miliar",
+   "pemerintah-naikkan-target-kur-2026-ke-rp325-triliun",
+   "indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027",
+   "rupslb-bpfi-8-januari-2027-jadwal-dps-16-desember",
+   "waran-terstruktur-dr-seri-38-berakhir-21-des-delisting-22-des",
+   "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
+   "pamg-jawab-bursa-utang-ke-pemegang-saham-tembus-rp43-52-miliar",
+   "bq-waran-aadibqcz6a-disesuaikan-ikuti-dividen-aadi-us-500-juta",
+   "bri-dukung-new-asia-forum-2026-di-bali",
+   "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
+   "ri-revisi-uu-konsumen-kejar-aksesi-oecd",
+   "harga-emas-antam-turun-lagi-ke-rp2-495-000-gram",
+   "nisp-ptos-batalkan-akuisisi-99-99-saham-esi"
+  ],
+  "dibuat": "2026-12-02T12:36:06.699Z"
+ },
+ {
   "tanggal": "2026-12-01",
   "tanggalLabel": "Selasa, 1 Desember 2026",
   "judul": "Keterbukaan Rutin Mendominasi, Energi Topang Ekspor",
@@ -2579,80 +2642,5 @@ var HARIAN_ARSIP = [
    "brpt-siapkan-rp1-triliun-untuk-buyback-saham"
   ],
   "dibuat": "2026-10-19T20:03:44.536Z"
- },
- {
-  "tanggal": "2026-10-16",
-  "tanggalLabel": "Jumat, 16 Oktober 2026",
-  "judul": "Ekspor Banyak Niat, Pasar Modal Tegang di Tengah Reformasi",
-  "ringkas": "Trade Expo Indonesia mencatat sejumlah kesepakatan dagang baru yang sebagian besar masih berupa surat niat, sementara DPR dan OJK mempercepat reformasi transparansi pasar modal tepat ketika IHSG anjlok tajam dan gelombang go private berlanjut.",
-  "benang": [
-   {
-    "judul": "Ekspor Baru Masih Didominasi Surat Niat",
-    "isi": "Di Trade Expo Indonesia ke-41, 25 UKM binaan kampus mencatat potensi transaksi US$22,56 juta, tapi US$21,46 juta dari jumlah itu masih berbentuk surat niat beli, belum kontrak pasti. Pola serupa terjadi pada 14 produsen pangan yang meneken MoU dan LoI senilai US$25,2 juta dengan importir dari lima negara. Secara keseluruhan, 25 perjanjian dagang yang sudah berjalan kini menutup 72,34 persen nilai ekspor Indonesia 2025, sementara dua perjanjian lain menunggu pengesahan dan 13 masih dirundingkan. Pola ini berbeda dengan data ekspor nasional yang justru sudah naik enam periode beruntun ke US$26,6 miliar pada Agustus 2026, dengan neraca dagang naik ke US$3,55 miliar, menunjukkan momentum ekspor saat ini masih ditopang aktivitas yang sudah berjalan, bukan kesepakatan baru dari pameran. Yang akan menentukan apakah capaian TEI kali ini menambah volume ekspor adalah laporan realisasi LoI menjadi kontrak jual beli yang biasanya dirilis Kemendag beberapa bulan setelah pameran selesai."
-   },
-   {
-    "judul": "Reformasi Transparansi Berbarengan Gelombang Go Private",
-    "isi": "DPR, OJK, dan Danantara menggelar rapat memastikan reformasi pasar modal konsisten menyusul konsultasi klasifikasi pasar oleh MSCI, dengan ambang wajib lapor kepemilikan saham dipangkas dari 5 persen jadi 1 persen. Rapat ini berlangsung di hari yang sama ketika IHSG anjlok 11,57 persen dan rupiah melemah 0,67 persen ke 17.943 per dolar AS, serta ketika bursa mencatat rangkaian penyusutan saham publik: Wibowo Group Capital menguasai 90,09 persen saham MBSS usai tender wajib, IGAR disuspensi menyusul permohonan go private, dan IPAC merinci tender sukarela menjelang delisting meski labanya naik jadi Rp1,48 miliar dari Rp461,9 juta. Dua arah terbuka dari sini, reformasi transparansi menahan laju delisting karena investor merasa lebih terlindungi, atau gelombang go private tetap berlanjut karena pendorongnya murni keputusan strategi masing-masing pengendali seperti yang diakui IPAC sendiri. Bukti yang ada sekarang condong ke arah kedua, sebab baik IGAR maupun IPAC menegaskan langkah mereka tidak terkait kinerja atau tekanan pasar. Ini akan mulai terlihat dari jumlah permohonan go private baru yang tercatat BEI pada kuartal IV 2026 serta hasil resmi konsultasi klasifikasi MSCI."
-   },
-   {
-    "judul": "Gelombang Obligasi Jatuh Tempo Berjalan Terkendali",
-    "isi": "Empat emiten mengumumkan pelunasan obligasi yang jatuh tempo serentak 18-19 Oktober, Trimegah Sekuritas Rp100 miliar, Bank bjb Rp75,62 miliar, Summarecon Agung Rp468 miliar, dan SMART Rp958 miliar, semuanya menyatakan dana pelunasan sudah tersedia penuh tanpa perlu pinjaman baru. Ini melanjutkan tema tekanan utang emiten yang disorot kemarin, tapi arahnya kali ini menunjukkan gelombang jatuh tempo pekan ini terkendali, bukan menambah risiko gagal bayar. Arah ini akan terkonfirmasi lewat kabar resmi pelunasan dari BEI pada 18-19 Oktober nanti, saat efek-efek tersebut berhenti diperdagangkan."
-   }
-  ],
-  "penutup": "Yang paling menentukan besok adalah apakah obligasi-obligasi ini benar dilunasi sesuai tanggal jatuh tempo, dan apakah rapat reformasi pasar modal hari ini diikuti data resmi BEI soal jumlah permohonan delisting serta go private pada kuartal ini.",
-  "jumlahBahan": 50,
-  "bahanSlug": [
-   "kemendag-targetkan-4-juta-umkm-siap-ekspor-dalam-5-tahun",
-   "bni-raih-peringkat-4-layanan-terbaik-bumn-2026",
-   "kewajiban-sertifikat-halal-makanan-diundur-ke-2028",
-   "transaksi-dagang-pakai-mata-uang-lokal-tembus-us-49-42-miliar",
-   "ri-dan-kepulauan-solomon-dorong-kerja-sama-dagang",
-   "ukm-kampus-debut-di-tei-catat-potensi-us-22-56-juta",
-   "kesepakatan-pembiayaan-syariah-isef-tembus-rp27-43-triliun",
-   "pnm-gandeng-ppi-buka-ekspansi-pasar-produk-mekaar",
-   "trim-siapkan-dana-lunasi-obligasi-rp100-miliar-yang-jatuh-tempo",
-   "bjbr-siapkan-dana-lunasi-obligasi-rp74-miliar-18-oktober",
-   "smra-lunasi-obligasi-rp468-miliar-jatuh-tempo-19-oktober",
-   "smar-siapkan-dana-rp958-miliar-lunasi-obligasi-jatuh-tempo",
-   "bbkp-resmi-catatkan-obligasi-subordinasi-rp500-miliar-di-bei",
-   "anjt-jawab-bursa-soal-karhutla-sebut-tak-ada-dampak-signifikan",
-   "dpr-ojk-pastikan-reformasi-pasar-modal-konsisten-usai-msci",
-   "dooh-koreksi-panggilan-rupslb-agenda-pinjaman-rp5-triliun",
-   "gtbo-mulai-tambang-batu-bara-16-oktober-rupst-molor-ke-november",
-   "dooh-panggil-rupslb-9-november-agenda-utang-rp5-triliun",
-   "mbss-wibowo-group-capital-kuasai-90-09-saham-usai-tender-wajib",
-   "stok-bbm-aman-tapi-distribusi-ke-bali-masih-tersendat",
-   "dim-ruu-migas-capai-80-90-persen-aturan-buk-lewat-pp",
-   "pariwisata-ramah-muslim-ri-naik-ke-peringkat-dua-dunia",
-   "dpr-kawal-reformasi-pasar-modal-ojk-perketat-transparansi",
-   "taspen-raih-predikat-sangat-puas-dari-kemenkeu-lagi",
-   "rbms-jawab-bei-akui-banyak-kekeliruan-laporan-keuangan",
-   "mknt-jawab-18-pertanyaan-bursa-soal-kelangsungan-usaha",
-   "prda-buyback-saham-tembus-2-49-harga-naik-ke-rp3-097",
-   "lckm-masuk-daftar-pemantauan-khusus-bei-mulai-19-oktober",
-   "sgro-jelaskan-dampak-karhutla-ke-bursa-klaim-tak-material",
-   "ri-kini-punya-25-perjanjian-dagang-cakup-72-ekspor-2025",
-   "bmri-jelaskan-kredit-ke-jhonlin-berjaminan-saham-jarr-pgun",
-   "ipac-ungkap-rincian-tender-sukarela-jelang-go-private",
-   "rccc-pemegang-saham-utama-pastikan-tak-ubah-kepemilikan",
-   "14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta",
-   "indonesia-jajaki-pasar-dagang-baru-ke-yunani-rusia-myanmar",
-   "sico-bantah-ada-informasi-material-di-balik-volatilitas-sahamnya",
-   "rupslb-itic-bahas-rencana-jaminkan-aset-ke-bank",
-   "pegadaian-raih-dua-penghargaan-in-house-counsel-2026",
-   "dagang-ri-mozambik-naik-57-5-persen-tembus-us-162-8-juta",
-   "skincare-hutan-aceh-yagi-forest-bidik-pasar-ekspor",
-   "mdka-rilis-obligasi-tahap-iv-rp4-12-triliun-lunasi-utang-dolar",
-   "igar-disuspensi-bei-champion-pacific-ajukan-go-private",
-   "untr-panggil-rupslb-tarik-saham-treasuri-dan-ganti-komisaris",
-   "harga-emas-antam-naik-ke-rp2-565-000-per-gram",
-   "beli-rumah-hingga-warisan-ini-pajak-properti-di-jakarta",
-   "untd-gelar-rupslb-9-november-agendakan-pergantian-direksi",
-   "eraa-rampungkan-opsi-mesop-tahap-2-total-51-54-juta-lembar",
-   "tbig-obligasi-rp2-37-triliun-tercatat-di-bei-16-oktober",
-   "simp-tanggapi-bursa-soal-dampak-karhutla-ke-operasional",
-   "kadin-gandeng-bri-insurance-perluas-asuransi-usaha"
-  ],
-  "dibuat": "2026-10-16T18:17:03.645Z"
  }
 ];

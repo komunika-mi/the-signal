@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wskt-wki-transaksi-afiliasi-bunga-pinjaman-turun-ke-4-2",
+  "category": "Aksi Korporasi",
+  "title": "WSKT-WKI [Transaksi Afiliasi]: Bunga Pinjaman Turun ke 4,2%",
+  "deck": "WSKT dan anak usahanya WKI memangkas bunga pinjaman pemegang saham dari 10 persen jadi 4,2 persen lewat tiga amendemen bertanggal 30 November 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSKT",
+   "Waskita Karya",
+   "transaksi afiliasi",
+   "WKI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WSKT_E025A_d65f3e3b-51a2-42b7-9fa3-c59b2f5c2276-20261202235110.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "tlkm-ke-bei-bukan-tersangka-korupsi-kpk-2017-2018-klarifikasi",
   "category": "Aksi Korporasi",
   "title": "TLKM ke BEI: Bukan Tersangka Korupsi KPK 2017-2018 [Klarifikasi]",
@@ -4375,15 +4391,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptpp-kontrak-baru-turun-11-8-ke-rp13-11-t",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTPP: [Kontrak Baru] Turun 11,8% ke Rp13,11 T",
-  "deck": "Materi public expose PTPP menunjukkan kontrak baru, pendapatan, dan laba operasional kuartal III 2026 turun dibanding tahun lalu, acara digelar 1 Desember 2026.",
+  "title": "Public Expose PTPP: [MRA] Rp19 T Efektif, RUPO Lanjutan Desember",
+  "deck": "Laporan hasil public expose PTPP mengungkap MRA restrukturisasi utang Rp19 triliun resmi efektif 21 Oktober, RUPO-RUPSU lanjutan digelar akhir Desember untuk upaya cabut suspensi saham.",
   "date": "26 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PTPP",
    "Public Expose",
-   "Kontrak Baru",
-   "Divestasi"
+   "MRA",
+   "Suspensi Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_PTPP_E003_92487199-36d1-4a46-b7ac-0e96cf764924-20261126204145.pdf",
   "sourceLabel": "IDX"
@@ -6492,22 +6508,6 @@ var ARTICLES = [
    "Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_MPMF_E019_4e06fd96-f107-454c-878d-0725ec568bb6-20261124113804.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "yoii-komisaris-independen-banua-p-sianturi-meninggal-dunia",
-  "category": "Aksi Korporasi",
-  "title": "YOII: Komisaris Independen Banua P Sianturi [Meninggal Dunia]",
-  "deck": "Komisaris Independen YOII, Banua P Sianturi, meninggal dunia pada 24 November 2026; perseroan menyatakan tidak ada dampak operasional maupun keuangan.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "YOII",
-   "Komisaris Independen",
-   "Tata Kelola Perusahaan",
-   "Asuransi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_YOII_E019_e7d67dca-1b16-439e-922c-88f57c6c2ff9-20261124113207.pdf",
   "sourceLabel": "IDX"
  }
 ];

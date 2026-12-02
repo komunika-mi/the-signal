@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wskt-wki-transaksi-afiliasi-bunga-pinjaman-turun-ke-4-2",
+  "category": "Aksi Korporasi",
+  "title": "WSKT-WKI [Transaksi Afiliasi]: Bunga Pinjaman Turun ke 4,2%",
+  "deck": "WSKT dan anak usahanya WKI memangkas bunga pinjaman pemegang saham dari 10 persen jadi 4,2 persen lewat tiga amendemen bertanggal 30 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T23:51:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WSKT_E025A_d65f3e3b-51a2-42b7-9fa3-c59b2f5c2276-20261202235110.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSKT",
+  "tags": [
+   "WSKT",
+   "Waskita Karya",
+   "transaksi afiliasi",
+   "WKI"
+  ],
+  "body": [
+   "PT Waskita Karya (Persero) Tbk (WSKT) dan anak usahanya PT Waskita Karya Infrastruktur (WKI) menandatangani tiga amendemen perjanjian fasilitas pinjaman pemegang saham pada 30 November 2026. Amendemen ini memangkas suku bunga pinjaman dari 10 persen menjadi 4,2 persen, mengikuti biaya utang Waskita sendiri pada tanggal penandatanganan, berlaku untuk periode 1 Januari hingga 31 Desember 2026. Total pinjaman yang masih outstanding dari ketiga fasilitas itu tercatat Rp48,96 miliar, terdiri dari Fasilitas I Rp5,9 miliar, Fasilitas II Rp12 miliar, dan Fasilitas III Rp31,06 miliar.",
+   "Selain soal bunga, amendemen menambahkan klausul perpanjangan otomatis selama satu tahun begitu masa perjanjian berakhir pada 31 Desember 2026, kewajiban WKI memotong pajak penghasilan Pasal 23 atas bunga pinjaman, serta kewajiban WKI menyisihkan dana untuk membayar bunga dan pokok utang sesuai kondisi keuangannya. Dokumen itu juga mencantumkan denda keterlambatan pembayaran untuk tiap fasilitas: Rp718,32 juta untuk Fasilitas I, Rp1,46 miliar untuk Fasilitas II, dan Rp3,78 miliar untuk Fasilitas III.",
+   "Waskita menguasai 99,99 persen saham WKI, sehingga transaksi ini tergolong transaksi afiliasi antara dua perusahaan yang sama-sama dikendalikan oleh Negara Republik Indonesia. Karena kepemilikan Waskita di WKI di atas 99 persen, transaksi ini dikecualikan dari kewajiban memakai penilai independen berdasarkan POJK No. 42/POJK.04/2020, dan manajemen menyatakan sendiri transaksi ini wajar. Perseroan menyebut amendemen ini sebagai bentuk dukungan kepada WKI agar kinerja usahanya bisa lebih maksimal. Surat keterbukaan informasi ini diteken oleh Sekretaris Perusahaan Waskita, Steven Subiantoro."
+  ],
+  "fotoAdegan": "Construction workers walking past steel rebar and scaffolding at a large infrastructure site, overcast afternoon",
+  "takeaway": "Laporan ini condong netral karena nilainya relatif kecil dibanding skala Waskita, dan isinya cuma mengatur ulang bunga serta syarat pinjaman ke anak usaha sendiri, bukan transaksi dengan pihak luar yang mengalirkan uang baru atau mengurangi utang perseroan. Yang tersentuh adalah pos beban dan pendapatan bunga: dengan bunga dipangkas dari 10 persen jadi 4,2 persen, uang bunga yang masuk ke kas Waskita dari WKI berkurang, sementara perpanjangan otomatis setahun membuat pokok pinjaman itu lebih lama lagi balik jadi uang tunai bagi induk usaha, sehingga ikut memengaruhi arus kas kelompok usaha. Yang perlu dicermati adalah tiga denda keterlambatan pembayaran yang disebut di dokumen ini, totalnya sekitar Rp5,96 miliar, karena itu menunjukkan WKI sempat kesulitan membayar tepat waktu sebelum amendemen ini diteken. Pemantauan berikutnya adalah tanggal 31 Desember 2026, saat masa perjanjian berakhir dan perpanjangan otomatis selama satu tahun mulai berlaku, serta apakah WKI mampu menjaga pembayaran bunga dan pokok sesuai jadwal baru ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Jatuh tempo fasilitas pinjaman, perpanjangan otomatis mulai berlaku"
+   }
+  ]
+ },
+ {
   "slug": "tlkm-ke-bei-bukan-tersangka-korupsi-kpk-2017-2018-klarifikasi",
   "category": "Aksi Korporasi",
   "title": "TLKM ke BEI: Bukan Tersangka Korupsi KPK 2017-2018 [Klarifikasi]",
@@ -8366,8 +8400,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptpp-kontrak-baru-turun-11-8-ke-rp13-11-t",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTPP: [Kontrak Baru] Turun 11,8% ke Rp13,11 T",
-  "deck": "Materi public expose PTPP menunjukkan kontrak baru, pendapatan, dan laba operasional kuartal III 2026 turun dibanding tahun lalu, acara digelar 1 Desember 2026.",
+  "title": "Public Expose PTPP: [MRA] Rp19 T Efektif, RUPO Lanjutan Desember",
+  "deck": "Laporan hasil public expose PTPP mengungkap MRA restrukturisasi utang Rp19 triliun resmi efektif 21 Oktober, RUPO-RUPSU lanjutan digelar akhir Desember untuk upaya cabut suspensi saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "26 November 2026",
   "isoDate": "2026-11-26T20:41:43",
@@ -8377,26 +8411,39 @@ var ARTICLES = [
   "tags": [
    "PTPP",
    "Public Expose",
-   "Kontrak Baru",
-   "Divestasi"
+   "MRA",
+   "Suspensi Saham"
   ],
   "body": [
-   "PP (Persero) Tbk (PTPP) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang dijadwalkan Selasa, 1 Desember 2026, pukul 14.00 sampai 14.45 WIB secara daring lewat Zoom. Materi tersebut mengungkap nilai kontrak baru perseroan hingga Oktober 2026 sebesar Rp13,11 triliun, turun 11,8 persen dibandingkan periode yang sama tahun lalu yang mencapai Rp22,01 triliun. Manajemen menargetkan kontrak baru bisa naik lagi menjadi Rp18,19 triliun hingga akhir 2026.",
-   "Pendapatan konsolidasi kuartal III 2026 tercatat Rp9,47 triliun, turun dari Rp10,74 triliun pada periode yang sama tahun sebelumnya. Laba operasional ikut turun dari Rp1,41 triliun menjadi Rp1,06 triliun, sementara margin kotor menyusut dari 15,05 persen menjadi 12,48 persen dan margin operasional dari 9,50 persen menjadi 6,60 persen. Di sisi lain, rasio kemampuan membayar bunga membaik dari 0,23 kali menjadi 1,05 kali, dan rasio kemampuan membayar cicilan utang naik dari 0,18 kali menjadi 0,73 kali dibandingkan posisi akhir 2025.",
-   "Materi itu juga memuat sejumlah proyek kontrak baru terbesar, antara lain pembangunan jalan kawasan khusus ekonomi Wanam-Muting senilai Rp1,77 triliun, gedung PIDUM dan Datum Rp820,72 miliar, lanjutan Terminal 1 Bandara Soekarno-Hatta Rp756,48 miliar, proyek BRT Metropolitan Mebidang Medan-Deli Serdang Rp538,50 miliar, serta tambang bauksit Mempawah yang dikerjakan anak usaha PP Presisi senilai Rp478,68 miliar.",
-   "Dalam materi yang sama, PTPP memaparkan strategi divestasi 2026 dengan target total Rp5,1 triliun, terbagi atas 77 persen dari aset induk dan 23 persen dari anak usaha. Realisasi yang sudah dikantongi perseroan sejauh ini senilai Rp1,5 triliun dari penjualan BSI Tower."
+   "Dalam laporan hasil public expose tahunan yang disampaikan ke Bursa Efek Indonesia, PP (Persero) Tbk (PTPP) mengungkapkan bahwa perjanjian restrukturisasi utang besar bernama Master Restructuring Agreement (MRA) resmi berlaku sejak 21 Oktober 2026, mencakup total utang berbunga sekitar Rp19 triliun baik dari perbankan maupun obligasi dan sukuk. Perseroan juga berencana kembali menggelar Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSU) pada minggu keempat Desember 2026, setelah dua pertemuan serupa digelar pada September dan November, sebagai upaya lanjutan mencabut status suspensi atau penghentian sementara perdagangan saham PTPP yang dipicu gagal bayar kupon obligasi dan sukuk.",
+   "Dari sisi pelepasan aset, manajemen melaporkan Perseroan baru menandatangani Sale and Purchase Agreement, perjanjian jual beli final, untuk dua anak usaha pengelola air minum di Batam, ABHU dan ABHI, dengan nilai transaksi sekitar Rp63,5 miliar. Realisasi divestasi secara keseluruhan sampai November 2026 masih Rp1,5 triliun, jauh dari target tahun ini sebesar Rp5,1 triliun, meski sejumlah aset lain disebut sudah mencapai tahap perjanjian bersyarat atau CSPA dan ditargetkan rampung menjadi perjanjian final pada akhir tahun.",
+   "Sebagaimana dilaporkan sebelumnya, nilai kontrak baru PTPP hingga Oktober 2026 tercatat Rp13,11 triliun, turun 11,8 persen dibandingkan periode yang sama tahun lalu, sementara pendapatan turun dari Rp10,74 triliun menjadi Rp9,47 triliun dan laba operasional turun dari Rp1,41 triliun menjadi Rp1,06 triliun. Dalam sesi tanya jawab, Direktur Keuangan Faizal Rahmad mengakui rasio kemampuan membayar bunga dan cicilan utang masih tipis, masing-masing 1,05 kali dan 0,73 kali, sementara Direktur Utama Novel Arsyad menyebut perolehan kontrak baru sudah mencapai hampir 99 persen dari target tahun ini dan menargetkan laba bersih tahun ini tetap Rp191 miliar sesuai rencana awal.",
+   "Soal masa depan grup usaha, manajemen memastikan anak usaha PT PP Presisi Tbk (PPRE) akan tetap dipertahankan karena bisnisnya di pembangunan infrastruktur tambang nikel dan bauksit dianggap selaras dengan bisnis inti konstruksi, sementara anak usaha lain seperti PP Properti (PPRO) berpotensi dilepas atau digabung ke BUMN lain. Rencana merger antara PTPP dan ADHI disebut masih dalam tahap kajian bersama di berbagai aspek, dari keuangan hingga sumber daya manusia, dengan target penyelesaian secepatnya menuju pelaksanaan merger yang disinggung untuk tahun 2027. Untuk tahun 2027, Perseroan menargetkan nilai kontrak baru sekitar Rp22,4 triliun, relatif sama dengan target tahun ini."
   ],
   "fotoAdegan": "Construction workers on a high-rise building frame in Jakarta, tower cranes against an overcast sky, concrete columns visible",
-  "takeaway": "Materi ini condong negatif bagi fundamental PTPP, karena pendapatan, laba operasional, dan nilai kontrak baru kuartal III 2026 sama-sama turun dibandingkan tahun lalu, meski kemampuan perseroan membayar bunga dan cicilan utang jangka pendek membaik dari posisi akhir 2025. Pos yang tersentuh adalah margin kotor dan margin operasional, yang menggambarkan seberapa efisien PTPP mengerjakan proyek, serta rasio kemampuan bayar bunga dan rasio kemampuan bayar utang, dua ukuran yang jadi perhatian pelaku pasar karena PTPP termasuk BUMN karya dengan beban utang besar. Yang perlu dipantau berikutnya adalah paparan publik pada 1 Desember 2026 dan progres realisasi divestasi menuju target Rp5,1 triliun tahun ini, mengingat baru Rp1,5 triliun yang terealisasi dari penjualan BSI Tower.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini netral bagi fundamental PTPP: progres penyelesaian utang mulai terlihat konkret lewat efektifnya MRA dan rencana pertemuan kreditur lanjutan, tetapi suspensi saham belum tercabut dan pendapatan serta laba operasional tahun ini tetap tercatat turun dibanding tahun lalu. Pos yang tersentuh adalah utang berbunga, karena skema MRA menata ulang jadwal pembayaran sekitar Rp19 triliun utang bank, obligasi, dan sukuk, serta arus kas, karena sebagian dana hasil divestasi seperti penjualan ABHU dan ABHI senilai Rp63,5 miliar akan dipakai membayar kewajiban dan menambah modal kerja. Rasio kemampuan membayar bunga (ICR) dan cicilan utang (DSCR) yang disebut manajemen masih tipis, yakni 1,05 kali dan 0,73 kali, juga jadi perhatian karena keduanya mengukur apakah laba operasional dan kas Perseroan cukup menutup beban utang, salah satu syarat sebelum bursa mau mencabut suspensi saham. Yang perlu dipantau berikutnya adalah Rapat Umum Pemegang Obligasi dan Sukuk lanjutan yang direncanakan minggu keempat Desember 2026, progres realisasi pendapatan dan target laba bersih Rp191 miliar hingga akhir tahun, serta kelanjutan kajian merger dengan ADHI yang diarahkan menuju pelaksanaan pada 2027.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
+    "tanggal": "2026-10-21",
+    "acara": "MRA restrukturisasi utang Rp19 triliun PTPP resmi efektif"
+   },
+   {
     "tanggal": "2026-12-01",
-    "acara": "Public expose tahunan PTPP secara daring"
+    "acara": "Public expose tahunan PTPP dilaksanakan secara daring"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-02T23:45:10",
+    "ringkas": "MRA restrukturisasi utang Rp19 triliun PTPP resmi efektif 21 Oktober, RUPO-RUPSU lanjutan dijadwalkan akhir Desember untuk upaya cabut suspensi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PTPP_E003_fae44b8f-5b2d-442e-a51a-e176a07908e8-20261202234512.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-02T23:45:10"
  },
  {
   "slug": "lrna-jawab-bei-kas-tipis-rp384-juta-revaluasi-topang-92-ekuitas",

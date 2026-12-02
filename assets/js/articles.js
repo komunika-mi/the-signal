@@ -3,6 +3,155 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BLES Rp10,1 per Saham, [Cair] 23 Desember 2026",
+  "deck": "PT Superior Prima Sukses Tbk (BLES) membagikan dividen interim Rp10,1 per saham, total Rp89,79 miliar, dibayarkan 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T10:01:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BLES_E007_df4e61f3-63ec-43ee-b7a5-3cf2de64cc9a-20261202100120.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BLES",
+  "tags": [
+   "BLES",
+   "dividen interim",
+   "Superior Prima Sukses",
+   "KSEI"
+  ],
+  "body": [
+   "PT Superior Prima Sukses Tbk (BLES) akan membagikan dividen interim tahun buku 2026 sebesar Rp10,1 per saham, dengan total nilai Rp89,79 miliar. Keputusan ini diambil Direksi pada 2 Desember 2026 setelah mendapat persetujuan Dewan Komisaris pada 30 November 2026, dengan mengacu pada laporan keuangan kuartal III yang berakhir 30 September 2026.",
+   "Jadwal pembagian dividen sudah ditetapkan. Cum dividen di pasar reguler dan negosiasi jatuh pada 10 Desember 2026, dengan ex dividen sehari setelahnya pada 11 Desember 2026. Untuk pasar tunai, cum dividen berlaku 14 Desember 2026 dan ex dividen 15 Desember 2026. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham hingga 14 Desember 2026 pukul 16.00 WIB berhak menerima dividen, yang akan dibayarkan pada 23 Desember 2026 melalui KSEI ke rekening dana nasabah masing-masing pemegang saham.",
+   "Dividen ini diambil dari saldo laba ditahan yang tidak dibatasi penggunaannya, yang tercatat Rp576,78 miliar per akhir September 2026. Dengan laba bersih periode sembilan bulan itu sebesar Rp284,32 miliar dan total ekuitas Rp1,39 triliun, nilai dividen yang dibagikan setara sekitar 31,6 persen dari laba bersih tersebut. Perusahaan juga mengingatkan pemegang saham badan hukum dalam negeri yang belum menyerahkan NPWP untuk menyampaikannya ke KSEI paling lambat 11 Desember 2026 pukul 16.00 WIB, agar pemotongan pajak dividen sesuai ketentuan yang berlaku."
+  ],
+  "fotoAdegan": "Exterior view of modern glass office towers in a Surabaya business district, morning light, busy street below",
+  "takeaway": "Pembagian dividen interim ini bisa dibaca positif karena BLES hanya membagikan sekitar 31,6 persen dari laba bersih sembilan bulannya, sementara sisanya tetap mengendap sebagai laba ditahan, tanda kas dan profitabilitas perusahaan masih terjaga. Yang tersentuh di sini adalah saldo laba ditahan dan ekuitas, laba ditahan adalah akumulasi keuntungan yang belum dibagikan dan biasanya jadi sumber modal kerja, sehingga pelaku pasar memperhatikan apakah penyusutannya karena dividen ini masih wajar dibanding ekuitas total Rp1,39 triliun. Yang perlu dipantau berikutnya adalah tenggat penyerahan NPWP ke KSEI pada 11 Desember 2026 pukul 16.00 WIB bagi pemegang saham badan hukum, serta tanggal pembayaran dividen pada 23 Desember 2026 sebagai penanda apakah proses ini berjalan sesuai jadwal yang diumumkan.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Batas akhir penyerahan NPWP ke KSEI bagi WPDN badan hukum"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Recording date, batas pencatatan pemegang saham berhak dividen"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "pamg-jawab-bursa-utang-ke-pemegang-saham-tembus-rp43-52-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: [Utang] ke Pemegang Saham Tembus Rp43,52 Miliar",
+  "deck": "PAMG menjelaskan ke BEI bahwa utang kepada Direktur Utama Christopher Sumasto Tjia naik 64,80% menjadi Rp43,52 miliar, sementara perusahaan membukukan rugi Rp2,56 miliar pada sembilan bulan 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T09:57:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PAMG_E023A_499e35f1-508c-4feb-bc5e-f704ca53b256-20261202095742.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PAMG",
+  "tags": [
+   "PAMG",
+   "Bima Sakti Pertiwi",
+   "Mal Pekanbaru",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Bima Sakti Pertiwi Tbk (PAMG), pengelola Mal Pekanbaru dan Grand Jatra Hotel, menyampaikan jawaban resmi atas permintaan penjelasan Bursa Efek Indonesia terkait laporan keuangan per 30 September 2026. Dalam dokumen itu, perusahaan mengonfirmasi bahwa utang non-usaha kepada Christopher Sumasto Tjia, yang merupakan Direktur Utama sekaligus pemegang saham pengendali dengan kepemilikan 68,24%, naik Rp17,11 miliar atau 64,80% dibandingkan akhir 2025, menjadi Rp43,52 miliar. Pada periode yang sama, perusahaan membukukan rugi Rp2,56 miliar, berbalik dari target laba bersih Rp1,47 miliar yang dicanangkan untuk tahun ini.",
+   "Dana pinjaman Rp17,11 miliar yang ditarik PAMG dari Christopher Sumasto Tjia selama sembilan bulan 2026 dipakai Rp12,33 miliar untuk membayar kewajiban ke PT Bank Victoria International Tbk, dan Rp4,79 miliar untuk belanja modal serta biaya operasional. Fasilitas pinjaman ini berasal dari perjanjian bertanggal 25 Juli 2025 dengan plafon maksimal Rp80 miliar, bunga tetap 5,5% per tahun, dan tenor 10 tahun, yang sisa plafonnya kini Rp36,47 miliar. Sebagian dana dari perjanjian ini, Rp20,60 miliar, sebelumnya juga dipakai untuk melunasi utang lama kepada Christopher yang semula tidak berbunga. Karena Christopher adalah pihak terafiliasi, transaksi ini dinilai oleh KJPP Kusnanto & Rekan yang menyatakan bunga 5,5% tersebut wajar dibandingkan pinjaman dari perbankan atau pihak ketiga.",
+   "Di sisi aset, properti investasi PAMG tercatat Rp576,58 miliar atau 96,52% dari total aset, namun rencana perluasan Mal Pekanbaru yang sudah dijanjikan sejak penawaran umum perdana 2019, dengan kebutuhan dana sekitar Rp500 miliar dan target rampung 2025, baru terealisasi Rp4,05 miliar dan targetnya mundur ke 2027. Saat ditanya Bursa soal kelanjutan proyek ini, termasuk izin, anggaran, sumber pendanaan dan persetujuan Bank Victoria, PAMG hanya menjawab status proyek masih dalam evaluasi tanpa kepastian. Di sisi utang bank, pinjaman ke Bank Victoria sebesar Rp84 miliar beserta bunga ditangguhkan Rp26,20 miliar telah direstrukturisasi dengan jatuh tempo akhir 15 Maret 2033.",
+   "Dari sisi operasional, tingkat hunian Mal Pekanbaru justru menurun, dengan area yang disewa turun dari 18.305 meter persegi menjadi 15.307 meter persegi dan area kosong naik menjadi 10.851 meter persegi, antara lain karena bekas ruang Gramedia dan Miniso belum terisi penuh serta proses renovasi yang membatasi area pameran. Piutang usaha dari PT Boga Kreasi Indah ikut menunggak lebih dari 90 hari sehingga PAMG menyegel toko penyewa tersebut. Pendapatan turun 10,78% menjadi Rp33,69 miliar dan arus kas operasi negatif Rp5,14 miliar, yang seluruhnya ditutup dengan pinjaman pemegang saham. Perusahaan juga masih belum memenuhi cadangan wajib minimal 20% dari modal disetor sesuai Undang-Undang Perseroan Terbatas, karena cadangan yang sudah dibentuk baru 1,68%."
+  ],
+  "fotoAdegan": "Quiet corridor inside an aging Indonesian shopping mall, shuttered storefronts and dim ambient lighting, a few scattered visitors walking past.",
+  "takeaway": "Laporan ini condong negatif bagi PAMG, karena memperlihatkan perusahaan yang labanya tergerus, kasnya tipis, dan makin bergantung pada utang berbunga dari pemilik mayoritas yang juga menjabat Direktur Utama untuk menutup kewajiban ke bank. Pos yang tersentuh adalah arus kas operasi, yaitu uang tunai yang benar-benar masuk dan keluar dari kegiatan bisnis sehari-hari, yang sampai September 2026 malah negatif Rp5,14 miliar, sebuah sinyal yang lebih penting bagi pelaku pasar daripada laba di atas kertas karena menunjukkan apakah perusahaan bisa membiayai dirinya sendiri atau hanya bertahan dari suntikan utang pemegang saham. Laba per saham, yaitu bagian laba yang jadi hak setiap lembar saham, juga ikut negatif karena perusahaan rugi Rp2,56 miliar pada periode ini. Yang perlu dipantau berikutnya adalah kelanjutan proyek perluasan Mal Pekanbaru yang dijanjikan sejak 2019 namun masih tanpa kepastian pendanaan, rencana penilaian ulang nilai wajar properti investasi pada 31 Desember 2027, serta kemampuan perusahaan memenuhi jatuh tempo akhir pinjaman Bank Victoria pada 15 Maret 2033.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Rencana penilaian ulang nilai wajar properti investasi"
+   },
+   {
+    "tanggal": "2033-03-15",
+    "acara": "Jatuh tempo akhir pinjaman Bank Victoria"
+   }
+  ]
+ },
+ {
+  "slug": "bq-waran-aadibqcz6a-disesuaikan-ikuti-dividen-aadi-us-500-juta",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran AADIBQCZ6A [Disesuaikan] Ikuti Dividen AADI US$500 Juta",
+  "deck": "Harga dan rasio pelaksanaan waran AADIBQCZ6A disesuaikan setelah AADI membagikan dividen interim US$500 juta, dibayarkan 11 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T09:53:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BQ_E019_cbb5968d-a79b-4e42-9654-c00a9955c061-20261202095303.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BQ",
+  "tags": [
+   "BQ",
+   "AADI",
+   "waran terstruktur",
+   "dividen"
+  ],
+  "body": [
+   "PT Korea Investment and Sekuritas Indonesia (BQ), penerbit waran terstruktur AADIBQCZ6A, mengumumkan pada 2 Desember 2026 bahwa harga pelaksanaan dan rasio pelaksanaan waran tersebut akan disesuaikan. Penyesuaian ini merujuk pada keterbukaan informasi PT Adaro Andalan Indonesia Tbk (AADI), perusahaan yang sahamnya menjadi acuan atau underlying waran ini, pada 25 November 2026 tentang pembagian dividen interim tunai senilai total US$500 juta, sesuai keputusan direksi AADI yang telah disetujui dewan komisaris pada tanggal yang sama. Pengumuman ditandatangani oleh Eric Gunawan atas nama penerbit.",
+   "Jadwal pembagian dividen AADI yang memicu penyesuaian ini adalah: cum dividen di pasar reguler dan negosiasi pada 3 Desember 2026, ex dividen di kedua pasar itu pada 4 Desember 2026, cum dividen di pasar tunai pada 7 Desember 2026, ex dividen di pasar tunai pada 8 Desember 2026, tanggal daftar pemegang saham yang berhak atas dividen pada 7 Desember 2026, dan pembayaran dividen pada 11 Desember 2026.",
+   "Sesuai term sheet dan Bagian 3.9 Prospektus Waran Terstruktur, rasio dan harga pelaksanaan AADIBQCZ6A dihitung ulang dengan rumus yang memperhitungkan harga penutupan saham AADI pada hari bursa terakhir sebelum ex date serta nilai dividen per saham yang dibagikan. Penerbit juga menegaskan bahwa penyesuaian ini bisa saja tidak dilakukan apabila berdasarkan kebijakan penerbit dianggap tidak perlu, tanpa batasan dan tanpa kewajiban apa pun kepada pemegang waran."
+  ],
+  "fotoAdegan": "Wide-angle view of a coal mining haul road with a loaded dump truck kicking up dust under overcast sky, Kalimantan landscape.",
+  "takeaway": "Laporan ini netral bagi BQ karena sifatnya murni teknis, mengikuti ketentuan baku dalam prospektus waran, dan tidak mencerminkan perubahan apa pun pada kondisi keuangan PT Korea Investment and Sekuritas Indonesia sendiri selaku penerbit. Yang disesuaikan adalah harga pelaksanaan dan rasio pelaksanaan waran AADIBQCZ6A, yaitu patokan harga dan jumlah saham AADI yang bisa diperoleh pemegang waran saat mengeksekusi haknya; koreksi ini penting karena tanpa itu, harga saham AADI yang otomatis turun akibat pembagian dividen akan membuat nilai waran ikut tergerus padahal bukan karena kinerja perusahaan. Yang perlu dipantau adalah tanggal ex dividen di pasar reguler pada 4 Desember 2026, saat harga saham AADI mulai mencerminkan dividen yang sudah dibagikan, serta apakah penerbit benar merealisasikan penyesuaian ini atau memakai hak diskresinya untuk tidak menyesuaikan sama sekali seperti disebutkan dalam syarat dan ketentuan waran.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Cum dividen AADI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Ex dividen AADI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Cum dividen AADI di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Tanggal daftar pemegang saham berhak dividen AADI"
+   },
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Ex dividen AADI di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Pembayaran dividen AADI"
+   }
+  ]
+ },
+ {
   "slug": "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
   "category": "Perbankan",
   "title": "PPATK: Dana Korban Scam yang [Dikembalikan] Baru 22 Persen",
@@ -82,6 +231,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Perubahan konkretnya adalah harga jual Antam turun Rp2.000 menjadi Rp2.495.000 per gram, sementara harga beli kembali, yaitu uang yang didapat kalau emas itu dijual balik ke Antam, ada di Rp2.146.000 per gram. Selisih keduanya sekitar Rp349.000 per gram, margin baku yang tetap ditanggung siapa pun yang membeli lalu langsung menjual kembali dalam waktu singkat. Yang paling terdampak adalah pembeli emas batangan untuk kebutuhan jangka pendek, karena merekalah yang paling merasakan selisih harga jual dan beli kembali ini. Data hari ini belum menyertakan informasi harga emas dunia atau kurs rupiah yang biasanya mendorong naik turunnya harga Antam, sehingga belum bisa disimpulkan apakah penurunan Rp2.000 ini bagian dari tren pelemahan yang lebih panjang atau sekadar koreksi harian. Yang perlu dipantau adalah pergerakan harga emas Antam dalam beberapa hari mendatang, untuk melihat apakah tren turunnya berlanjut atau berbalik arah.",
   "imageV": "mx5iwr53"
+ },
+ {
+  "slug": "nisp-ptos-batalkan-akuisisi-99-99-saham-esi",
+  "category": "Aksi Korporasi",
+  "title": "NISP: PTOS Batalkan [Akuisisi] 99,99% Saham ESI",
+  "deck": "Anak usaha Bank OCBC NISP, PTOS, membatalkan rencana pengambilalihan 99,99% saham PT Ekuator Swarna Investama yang baru disepakati dua pekan sebelumnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T08:56:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NISP_E019_d8e6648f-4940-47e4-bd1a-7c1a9ec1e8c6-20261202085605.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NISP",
+  "tags": [
+   "NISP",
+   "OCBC NISP",
+   "akuisisi",
+   "PTOS"
+  ],
+  "body": [
+   "PT Bank OCBC NISP Tbk (NISP) mengumumkan bahwa anak usahanya, PT OCBC Sekuritas Indonesia (PTOS), mengakhiri Perjanjian Jual Beli Bersyarat atau Conditional Share and Purchase Agreement yang sebelumnya diteken pada 18 November 2026. Perjanjian itu mengatur rencana pengalihan 99,99% saham PT Ekuator Swarna Investama (ESI) dari PT Ekuator Kapital Asia selaku penjual kepada PTOS, dengan seorang pihak bernama Toni berperan sebagai sponsor dalam transaksi tersebut.",
+   "Menurut keterbukaan informasi yang disampaikan NISP ke Otoritas Jasa Keuangan, PTOS mengirim surat pemberitahuan pengakhiran perjanjian itu kepada NISP pada 1 Desember 2026, hanya sekitar dua pekan setelah perjanjian awal ditandatangani. Dokumen yang diteken oleh Hartati selaku Direktur NISP tidak menjelaskan alasan pengakhiran, nilai transaksi yang batal, maupun langkah lanjutan PTOS terhadap rencana akuisisi di sektor yang sama.",
+   "NISP menegaskan bahwa pembatalan ini tidak memiliki dampak material terhadap kegiatan operasional maupun kelangsungan usaha Perseroan. Tidak ada keterangan lain yang disertakan dalam laporan selain konfirmasi bahwa perjanjian antara PTOS, PT Ekuator Kapital Asia, dan Toni resmi berakhir."
+  ],
+  "fotoAdegan": "Exterior of a modern glass bank office tower in a Jakarta business district, viewed from street level at dusk.",
+  "takeaway": "Laporan ini condong netral bagi NISP, karena perusahaan sendiri menyatakan tidak ada dampak material dan tidak ada nilai transaksi atau angka keuangan yang disebutkan sehingga besarnya potensi kerugian atau keuntungan dari gagalnya akuisisi ini tidak bisa diukur. Yang tersentuh di sini sebenarnya bukan pos keuangan utama bank seperti ekuitas atau laba per saham, melainkan rencana ekspansi bisnis anak usaha sekuritas PTOS ke perusahaan baru bernama ESI, yang batal sebelum sempat terealisasi. Hal yang mencolok adalah waktunya: perjanjian baru diteken 18 November 2026 dan sudah dibatalkan pada 1 Desember 2026, jeda kurang dari dua minggu, namun dokumen ini tidak menjelaskan apa yang berubah di antara kedua tanggal itu. Yang perlu dipantau selanjutnya adalah apakah NISP atau PTOS merilis keterangan lanjutan soal alasan pembatalan, karena laporan hari ini hanya mengonfirmasi fakta pengakhiran tanpa latar belakangnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
   "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",

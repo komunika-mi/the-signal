@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BLES Rp10,1 per Saham, [Cair] 23 Desember 2026",
+  "deck": "PT Superior Prima Sukses Tbk (BLES) membagikan dividen interim Rp10,1 per saham, total Rp89,79 miliar, dibayarkan 23 Desember 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BLES",
+   "dividen interim",
+   "Superior Prima Sukses",
+   "KSEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BLES_E007_df4e61f3-63ec-43ee-b7a5-3cf2de64cc9a-20261202100120.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pamg-jawab-bursa-utang-ke-pemegang-saham-tembus-rp43-52-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: [Utang] ke Pemegang Saham Tembus Rp43,52 Miliar",
+  "deck": "PAMG menjelaskan ke BEI bahwa utang kepada Direktur Utama Christopher Sumasto Tjia naik 64,80% menjadi Rp43,52 miliar, sementara perusahaan membukukan rugi Rp2,56 miliar pada sembilan bulan 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PAMG",
+   "Bima Sakti Pertiwi",
+   "Mal Pekanbaru",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PAMG_E023A_499e35f1-508c-4feb-bc5e-f704ca53b256-20261202095742.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bq-waran-aadibqcz6a-disesuaikan-ikuti-dividen-aadi-us-500-juta",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran AADIBQCZ6A [Disesuaikan] Ikuti Dividen AADI US$500 Juta",
+  "deck": "Harga dan rasio pelaksanaan waran AADIBQCZ6A disesuaikan setelah AADI membagikan dividen interim US$500 juta, dibayarkan 11 Desember 2026.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BQ",
+   "AADI",
+   "waran terstruktur",
+   "dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BQ_E019_cbb5968d-a79b-4e42-9654-c00a9955c061-20261202095303.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
   "category": "Perbankan",
   "title": "PPATK: Dana Korban Scam yang [Dikembalikan] Baru 22 Persen",
@@ -54,6 +102,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481462-harga-emas-antam-hari-ini-2-desember-2026-turun-lagi-jadi-rp2495000-per-gram"
+ },
+ {
+  "slug": "nisp-ptos-batalkan-akuisisi-99-99-saham-esi",
+  "category": "Aksi Korporasi",
+  "title": "NISP: PTOS Batalkan [Akuisisi] 99,99% Saham ESI",
+  "deck": "Anak usaha Bank OCBC NISP, PTOS, membatalkan rencana pengambilalihan 99,99% saham PT Ekuator Swarna Investama yang baru disepakati dua pekan sebelumnya.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NISP",
+   "OCBC NISP",
+   "akuisisi",
+   "PTOS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NISP_E019_d8e6648f-4940-47e4-bd1a-7c1a9ec1e8c6-20261202085605.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",
@@ -6426,68 +6490,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ADHI_E019_16e78524-42bc-4004-9eef-f9379d935df3-20261123171442.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "ppro-marketing-sales-rp383-miliar-lampaui-realisasi-2025",
-  "category": "Aksi Korporasi",
-  "title": "PPRO: Marketing Sales Rp383 Miliar [Lampaui] Realisasi 2025",
-  "deck": "PPRO membukukan marketing sales Rp383 miliar hingga September 2026, melampaui realisasi sepanjang 2025, didukung divestasi lahan di Wiyung, Surabaya.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRO",
-   "PP Properti",
-   "marketing sales",
-   "divestasi aset"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_PPRO_E019_6c3b1425-52cc-4d5d-80aa-547c161b53e5-20261123170944.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-dalami-dugaan-persekongkolan-tender-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "KPPU Dalami Dugaan [Persekongkolan] Tender Pasar Ciparay",
-  "deck": "KPPU memeriksa saksi dari pemerintah Kabupaten Bandung terkait dugaan persekongkolan dalam pemilihan mitra revitalisasi Pasar Ciparay, menyoroti dokumen perencanaan yang tak lengkap.",
-  "date": "23 November 2026",
-  "image": "assets/img/kppu-dalami-dugaan-persekongkolan-tender-pasar-ciparay.jpg",
-  "imageV": "mwt42caz",
-  "tags": [],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-transparansi-pemilihan-mitra-revitalisasi-pasar-ciparay-soroti-dokumen-perencanaan-dan-skema-bgs",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "dematerialisasi-saham-smsm-tenggat-serahkan-sks-sebelum-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "Dematerialisasi Saham SMSM: [Tenggat] Serahkan SKS Sebelum 6 Mei 2030",
-  "deck": "Selamat Sempurna meminta pemegang saham warkat menyerahkan SKS ke BAE paling lambat 6 Mei 2030 sesuai POJK 9/2025, atau sahamnya terancam jadi aset tidak diklaim.",
-  "date": "23 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMSM",
-   "Selamat Sempurna",
-   "Dematerialisasi Saham",
-   "POJK 9/2025"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_SMSM_E019_91ccf1fb-568e-4d4f-a98b-f8902220dc2e-20261123170831.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "35-kesepakatan-ri-tiongkok-diteken-di-shenzhen-rp274-triliun",
-  "category": "Bisnis",
-  "title": "35 Kesepakatan RI-Tiongkok Diteken di Shenzhen, [Rp274 Triliun]",
-  "deck": "Presiden Prabowo Subianto menyaksikan penandatanganan 35 kesepakatan bisnis Indonesia-Tiongkok di Shenzhen dengan rencana investasi US$15,76 miliar dan proyeksi 30.461 tenaga kerja.",
-  "date": "23 November 2026",
-  "image": "assets/img/35-kesepakatan-ri-tiongkok-diteken-di-shenzhen-rp274-triliun.jpg",
-  "imageV": "mwt42dm8",
-  "tags": [
-   "Investasi",
-   "Tiongkok",
-   "BKPM",
-   "Shenzhen"
-  ],
-  "kreditFoto": "Kementerian Investasi dan Hilirisasi/BKPM",
-  "sourceUrl": "https://bkpm.go.id/id/info/siaran-pers/35-kesepakatan-bisnis-indonesia-tiongkok-diteken-di-shenzhen-rencana-investasi-tembus-rp274-triliun",
-  "sourceLabel": "Kementerian Investasi dan Hilirisasi/BKPM"
  }
 ];

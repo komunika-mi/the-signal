@@ -30,6 +30,32 @@ var ARTICLES = [
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
+  "slug": "pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan",
+  "category": "UMKM",
+  "title": "PNM Genjot Penyaluran Kredit Bunga [8 Persen] untuk Perempuan",
+  "deck": "PNM memperkuat pendampingan petugas lapangan untuk memperluas penyaluran kredit berbunga 8 persen bagi target 1,7 juta perempuan prasejahtera lewat program KPPS.",
+  "image": "assets/img/pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T22:09:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481620-pnm-perkuat-pelayanan-untuk-perluas-penyaluran-kpps-8-persen",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "kredit perempuan",
+   "UMKM"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) terus menggenjot penyaluran Kredit Perempuan Prasejahtera Sejahtera (KPPS) berbunga 8 persen, dengan target menjangkau 1,7 juta nasabah perempuan prasejahtera. Program ini penting karena menawarkan pembiayaan usaha dengan bunga jauh lebih murah dibanding kredit mikro konvensional, sehingga diharapkan membantu perempuan yang menjalankan usaha kecil untuk menopang ekonomi keluarganya.",
+   "Untuk memastikan penyaluran berjalan lancar, Direktur Operasional dan Hubungan Kelembagaan PNM, Lalu Dodot Patria Ary, turun langsung memeriksa kesiapan Account Officer, yaitu petugas lapangan yang bertugas melayani pengajuan kredit, di Medan, Sumatera Utara. Menurutnya, peran petugas ini krusial karena mereka tidak hanya memproses pengajuan, tetapi juga membantu nasabah memahami persyaratan dan mencari solusi bila ada kendala administrasi.",
+   "Petugas lapangan juga diminta aktif mengarahkan nasabah ke instansi terkait apabila dokumen belum lengkap, meski penyaluran kredit tetap harus mengikuti kriteria penerima yang ditetapkan pemerintah. Salah satu nasabah penerima manfaat, Ibu Rensansoli, yang juga menjabat ketua kelompok nasabah, mengatakan dukungan PNM membantu perekonomian keluarganya sejak ia menjalani kehidupan sebagai orang tua tunggal."
+  ],
+  "fotoAdegan": "A community loan officer talking with women market vendors arranging small goods at an outdoor stall, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/02/6b1032d13d631-pnm-jaga-kualitas-pelayanan-dan-penyaluran-kpps_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan suku bunga atau syarat kreditnya, melainkan PNM mempertebal pendampingan petugas lapangannya untuk mengejar target memperluas kredit bunga 8 persen itu ke 1,7 juta perempuan prasejahtera. Yang kena dampak langsung adalah calon nasabah perempuan pemilik usaha kecil yang sering terganjal urusan administrasi, serta Account Officer PNM yang kini diminta lebih proaktif menjemput bola sampai ke kelengkapan dokumen. Berita ini belum menyebutkan sudah berapa dari target 1,7 juta itu yang benar-benar tersalurkan sampai sekarang, dan juga tidak ada tenggat kapan upaya penguatan pelayanan ini dianggap berhasil. Supaya arah program ini bisa dibaca lebih jelas, yang perlu ditunggu adalah data resmi realisasi penyaluran KPPS dari PNM atau Kementerian BUMN, bukan sekadar klaim soal penguatan layanan.",
+  "imageV": "mx6exozj"
+ },
+ {
   "slug": "sqmi-dirut-oktavia-mundur-plt-andrianto-gantikan-30-nov",
   "category": "Aksi Korporasi",
   "title": "SQMI: Dirut Oktavia Mundur, [Plt] Andrianto Gantikan 30 Nov",
@@ -239,7 +265,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: pemerintah menaikkan target pertumbuhan ekonomi ke 6 persen untuk 2027, padahal proyeksi independen dari OECD hanya 5,3 persen, dan target itu ditopang pembebasan pajak penghasilan bagi 7,5 juta pekerja bergaji sampai Rp10 juta per bulan mulai tahun depan. Yang kena dampak langsung adalah pekerja kelas menengah-bawah di bawah ambang gaji itu, pelaku usaha yang mengurus izin karena ada aturan baru yang membuat izin otomatis disetujui jika molor, serta eksportir yang bisa memanfaatkan perjanjian dagang baru dengan Kanada dan Uni Eropa. Arahnya terlihat jelas, pemerintah memilih mengejar target yang lebih tinggi dari proyeksi lembaga internasional dengan kombinasi stimulus pajak, deregulasi izin usaha, dan pembukaan pasar ekspor, bukan menurunkan target agar sesuai perkiraan luar. Yang akan menunjukkan apakah strategi ini berjalan sesuai arah itu adalah data pertumbuhan kuartal pertama 2027 dan aturan turunan soal pembebasan pajak penghasilan tersebut, karena di situlah baru terlihat apakah insentifnya benar menambah daya beli atau sekadar angka di atas kertas.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga",

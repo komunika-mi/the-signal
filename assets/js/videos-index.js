@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "q_E9ZfDrV_A",
+  "title": "INDEF: Pencabutan Subsidi BBM Bisa Tingkatkan Kemiskinan",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Kepala Pusat Energi dan Pangan INDEF menilai usulan OECD mencabut subsidi BBM sejak 2027 berisiko menambah kemiskinan jika bantuan tunai pengganti tidak tepat sasaran.",
+  "takeaway": "Relevan karena menyoroti dampak sosial dari rencana reformasi subsidi energi yang diusulkan OECD."
+ },
+ {
+  "id": "49jXDoAu4TQ",
+  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Diskusi Indonesia Business Forum membahas usulan OECD agar subsidi BBM dikurangi bertahap mulai 2027 dan dialihkan ke bantuan tunai yang lebih tepat sasaran.",
+  "takeaway": "Memberi gambaran arah kebijakan subsidi energi yang berdampak langsung pada APBN dan daya beli masyarakat."
+ },
+ {
+  "id": "jODZfxbS9cU",
+  "title": "INDEF: Jangan Bermain-main dengan Harga BBM Subsidi",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Kepala Pusat Energi dan Pangan INDEF mengingatkan pemerintah agar tidak gegabah mengubah harga BBM subsidi, menyusul usulan OECD memangkas subsidi secara bertahap sejak 2027.",
+  "takeaway": "Menyajikan pandangan ekonom soal risiko kebijakan harga energi bersubsidi bagi stabilitas ekonomi."
+ },
+ {
+  "id": "T_E2ZumUeaQ",
+  "title": "Pengamat: Subsidi Energi Jangan Jadi Beban, Tapi Penghormatan",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Pengamat ketahanan energi menilai subsidi BBM semestinya dipandang sebagai bentuk penghormatan negara kepada rakyat, bukan sekadar beban anggaran, di tengah usulan pengurangan subsidi oleh OECD.",
+  "takeaway": "Menambah perspektif soal filosofi kebijakan subsidi energi di tengah tekanan efisiensi anggaran."
+ },
+ {
+  "id": "qvbKRJXKPFo",
+  "title": "Jika Beban Subsidi BBM Tembus Rp500 Triliun, APBN Kuat?",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Indonesia Business Forum mengulas kemampuan APBN menanggung beban subsidi BBM jika angkanya menembus Rp500 triliun, menyusul usulan OECD memangkas subsidi bertahap mulai 2027.",
+  "takeaway": "Menyoroti tekanan fiskal dari subsidi energi yang berpotensi membengkak dan memengaruhi kesehatan APBN."
+ },
+ {
   "id": "27VoHd2HTc8",
   "title": "Anggota DEN RI Soroti Beban Subsidi BBM Lebih dari Rp500 Triliun",
   "category": "Makroekonomi",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Penasihat Khusus Presiden Bidang Ketenagakerjaan dan Kesejahteraan Buruh, Said Iqbal, melakukan inspeksi mendadak ke industri semen untuk mengecek keberlanjutan operasionalnya.",
   "takeaway": "Kunjungan ini relevan bagi pembaca ekonomi karena menyangkut kelangsungan industri semen dan nasib tenaga kerjanya."
- },
- {
-  "id": "Vi9vGI-2osc",
-  "title": "Menperin Resmikan Pabrik Sepatu di Pemalang",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Menteri Perindustrian meresmikan pabrik sepatu PT Golden Victory Manufacturies di Pemalang, Jawa Tengah, yang telah menyerap 2.674 tenaga kerja dan berpotensi menambah hingga 12.000 pekerja.",
-  "takeaway": "Pembukaan pabrik baru ini menunjukkan arah investasi manufaktur dan penyerapan tenaga kerja di Jawa Tengah."
- },
- {
-  "id": "IQGCBiJBNoU",
-  "title": "Anindya Bakrie Hadiri Pelantikan Pengurus IWAPI",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Ketua Umum Kadin Indonesia, Anindya Novyan Bakrie, menghadiri pelantikan pengurus baru Ikatan Wanita Pengusaha Indonesia (IWAPI).",
-  "takeaway": "Kehadiran pucuk pimpinan Kadin menegaskan perhatian dunia usaha terhadap penguatan peran pengusaha perempuan dalam ekonomi nasional."
- },
- {
-  "id": "xKBwC5PzOAw",
-  "title": "Strategi Pemerintah Kejar Target Ekonomi 6 Persen di 2027",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027 melalui penguatan investasi, stabilitas ekonomi, serta dorongan konsumsi dan ekspor.",
-  "takeaway": "Target pertumbuhan ini menjadi indikator penting arah kebijakan fiskal dan investasi pemerintah ke depan."
- },
- {
-  "id": "P-G3Lq9K39E",
-  "title": "Wamenkop Resmikan Showroom Kendaraan Listrik di Tangerang",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Wakil Menteri Koperasi meresmikan showroom kendaraan listrik roda tiga di Tangerang sebagai bagian dari pengembangan ekosistem otomotif hijau.",
-  "takeaway": "Peresmian ini mencerminkan perluasan ekosistem kendaraan listrik yang bersinggungan dengan sektor industri dan UMKM otomotif."
- },
- {
-  "id": "BxX-KXt9BbU",
-  "title": "Pemerintah Targetkan Cadangan BBM Nasional Naik Jadi 60 Hari",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "Kementerian Koordinator Bidang Hilirisasi dan Energi menargetkan peningkatan cadangan BBM nasional untuk memperkuat ketahanan energi.",
-  "takeaway": "Penguatan cadangan BBM berkaitan langsung dengan stabilitas harga energi dan ketahanan pasokan nasional."
  }
 ];

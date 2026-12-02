@@ -21,6 +21,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan",
+  "category": "UMKM",
+  "title": "PNM Genjot Penyaluran Kredit Bunga [8 Persen] untuk Perempuan",
+  "deck": "PNM memperkuat pendampingan petugas lapangan untuk memperluas penyaluran kredit berbunga 8 persen bagi target 1,7 juta perempuan prasejahtera lewat program KPPS.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan.jpg",
+  "imageV": "mx6exozj",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "kredit perempuan",
+   "UMKM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481620-pnm-perkuat-pelayanan-untuk-perluas-penyaluran-kpps-8-persen"
+ },
+ {
   "slug": "sqmi-dirut-oktavia-mundur-plt-andrianto-gantikan-30-nov",
   "category": "Aksi Korporasi",
   "title": "SQMI: Dirut Oktavia Mundur, [Plt] Andrianto Gantikan 30 Nov",
@@ -6492,22 +6509,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_YOII_E019_e7d67dca-1b16-439e-922c-88f57c6c2ff9-20261124113207.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-naik-tipis-ke-rp2-507-000-per-gram-hari-ini",
-  "category": "Bisnis",
-  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.507.000 per Gram Hari Ini",
-  "deck": "Harga emas Antam naik tipis Rp2.000 menjadi Rp2.507.000 per gram pada 24 November 2026, sementara harga buyback naik ke Rp2.150.000 per gram.",
-  "date": "24 November 2026",
-  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-507-000-per-gram-hari-ini.jpg",
-  "imageV": "mwuav80n",
-  "tags": [
-   "emas",
-   "harga emas antam",
-   "antam",
-   "logam mulia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480016-naik-tipis-harga-emas-antam-hari-ini-24-november-2026-jadi-rp2507000-per-gram"
  }
 ];

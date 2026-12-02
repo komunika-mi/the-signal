@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "q_E9ZfDrV_A",
+  "title": "INDEF: Pencabutan Subsidi BBM Bisa Tingkatkan Kemiskinan",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Kepala Pusat Energi dan Pangan INDEF menilai usulan OECD mencabut subsidi BBM sejak 2027 berisiko menambah kemiskinan jika bantuan tunai pengganti tidak tepat sasaran.",
+  "takeaway": "Relevan karena menyoroti dampak sosial dari rencana reformasi subsidi energi yang diusulkan OECD.",
+  "terbit": "2026-12-02T16:26:54+00:00"
+ },
+ {
+  "id": "49jXDoAu4TQ",
+  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Diskusi Indonesia Business Forum membahas usulan OECD agar subsidi BBM dikurangi bertahap mulai 2027 dan dialihkan ke bantuan tunai yang lebih tepat sasaran.",
+  "takeaway": "Memberi gambaran arah kebijakan subsidi energi yang berdampak langsung pada APBN dan daya beli masyarakat.",
+  "terbit": "2026-12-02T15:52:02+00:00"
+ },
+ {
+  "id": "jODZfxbS9cU",
+  "title": "INDEF: Jangan Bermain-main dengan Harga BBM Subsidi",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Kepala Pusat Energi dan Pangan INDEF mengingatkan pemerintah agar tidak gegabah mengubah harga BBM subsidi, menyusul usulan OECD memangkas subsidi secara bertahap sejak 2027.",
+  "takeaway": "Menyajikan pandangan ekonom soal risiko kebijakan harga energi bersubsidi bagi stabilitas ekonomi.",
+  "terbit": "2026-12-02T15:35:40+00:00"
+ },
+ {
+  "id": "T_E2ZumUeaQ",
+  "title": "Pengamat: Subsidi Energi Jangan Jadi Beban, Tapi Penghormatan",
+  "category": "Energi",
+  "program": "Indonesia Business Forum",
+  "summary": "Pengamat ketahanan energi menilai subsidi BBM semestinya dipandang sebagai bentuk penghormatan negara kepada rakyat, bukan sekadar beban anggaran, di tengah usulan pengurangan subsidi oleh OECD.",
+  "takeaway": "Menambah perspektif soal filosofi kebijakan subsidi energi di tengah tekanan efisiensi anggaran.",
+  "terbit": "2026-12-02T15:25:10+00:00"
+ },
+ {
+  "id": "qvbKRJXKPFo",
+  "title": "Jika Beban Subsidi BBM Tembus Rp500 Triliun, APBN Kuat?",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Indonesia Business Forum mengulas kemampuan APBN menanggung beban subsidi BBM jika angkanya menembus Rp500 triliun, menyusul usulan OECD memangkas subsidi bertahap mulai 2027.",
+  "takeaway": "Menyoroti tekanan fiskal dari subsidi energi yang berpotensi membengkak dan memengaruhi kesehatan APBN.",
+  "terbit": "2026-12-02T15:12:49+00:00"
+ },
+ {
   "id": "27VoHd2HTc8",
   "title": "Anggota DEN RI Soroti Beban Subsidi BBM Lebih dari Rp500 Triliun",
   "category": "Makroekonomi",

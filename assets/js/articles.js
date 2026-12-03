@@ -3,6 +3,79 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
+  "category": "Aksi Korporasi",
+  "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
+  "deck": "Direktur Utama Irsyad Hanif dan Komisaris Budi Aditya Erna Mulyanto mengajukan pengunduran diri awal Desember 2026, efektif setelah RUPSLB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T12:31:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRI_E019_7a5422e4-ddfe-43a5-9749-9f3edcb4d215-20261203123153.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRI",
+  "tags": [
+   "PPRI",
+   "Paperocks Indonesia",
+   "pengunduran diri direksi",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Paperocks Indonesia Tbk (PPRI) melaporkan bahwa Direktur Utama Irsyad Hanif mengajukan permohonan pengunduran diri pada 1 Desember 2026. Sehari berikutnya, 2 Desember 2026, Komisaris Budi Aditya Erna Mulyanto turut mengajukan pengunduran diri dari jabatannya. Keterbukaan informasi ini disampaikan perusahaan lewat surat bernomor Dir.049/PI/XII/2026 yang ditandatangani Dillon Sutandar selaku Direktur, tertanggal 3 Desember 2026.",
+   "Dalam dokumen yang sama, manajemen menyatakan tidak ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan akibat pengunduran diri ini. Perusahaan juga menegaskan bahwa pengunduran diri kedua pejabat tersebut baru berlaku efektif setelah diputuskan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB), yaitu rapat pemegang saham yang digelar di luar jadwal tahunan untuk mengesahkan keputusan penting seperti pergantian direksi dan komisaris. Dokumen tidak menyebutkan alasan pengunduran diri, tanggal RUPSLB, maupun nama calon pengganti.",
+   "PT Paperocks Indonesia Tbk bergerak di bidang perdagangan besar kemasan kertas khusus makanan dan minuman, seperti cup kertas, boks, dan kemasan pembungkus, dengan kantor pusat di Bekasi. Laporan ini merujuk pada ketentuan POJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten, POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi, serta POJK Nomor 45 Tahun 2024."
+  ],
+  "fotoAdegan": "Workers inspecting stacks of paper cups and food boxes moving along a factory conveyor belt, industrial lighting",
+  "takeaway": "Laporan ini netral bagi fundamental Paperocks karena perusahaan sendiri menegaskan tidak ada dampak operasional atau keuangan, meski mundurnya dua posisi pimpinan, direktur utama dan komisaris, dalam waktu berdekatan tetap pantas dicermati pemegang saham. Yang tersentuh di sini bukan angka seperti ekuitas atau laba per saham, melainkan kesinambungan kepemimpinan: kekosongan dua kursi penting bisa memperlambat pengambilan keputusan strategis perusahaan sampai pengganti resmi ditetapkan. Yang perlu dipantau berikutnya adalah RUPSLB yang akan digelar Paperocks untuk mengesahkan pengunduran diri ini sekaligus menetapkan pengganti kedua posisi tersebut, karena dokumen ini belum menyebutkan tanggal rapat maupun alasan di balik pengunduran diri tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+ },
+ {
+  "slug": "issp-saham-warkat-wajib-didematerialisasi-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ISSP: Saham Warkat Wajib Didematerialisasi, [Tenggat] 6 Mei 2030",
+  "deck": "ISSP meminta pemegang saham yang masih memegang sertifikat fisik (SKS) mengurus dematerialisasi sebelum 6 Mei 2030, kalau tidak sahamnya masuk kategori aset tidak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T12:25:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ISSP_E019_b802b678-eebb-49d1-a571-45ad6b020e85-20261203122549.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ISSP",
+  "tags": [
+   "ISSP",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "administrasi efek"
+  ],
+  "body": [
+   "PT Steel Pipe Industry of Indonesia Tbk (ISSP) mengumumkan kepada pemegang saham yang masih memegang saham dalam bentuk warkat, yaitu sertifikat fisik atau Surat Kolektif Saham (SKS), bahwa mereka wajib melakukan dematerialisasi atau konversi menjadi saham tanpa warkat. Kewajiban ini mengacu pada Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas, yang berlaku sejak 6 Mei 2025. Pengumuman disampaikan ke pemegang saham lewat website perseroan dan website Bursa Efek Indonesia pada Rabu, 2 Desember 2026, dan dilaporkan ke OJK serta BEI pada tanggal yang sama.",
+   "Pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian bisa langsung mengonversi sahamnya lewat sistem C-BEST milik KSEI, dengan biaya konversi tergantung jumlah saham. Pemegang saham yang belum punya Sub Rekening Efek harus menyerahkan SKS asli, salinan KTP dengan NIK terbaru atau paspor untuk WNA, salinan NPWP, serta alamat email dan nomor telepon yang bisa dihubungi, ke Biro Administrasi Efek (BAE) perseroan, yaitu PT Adimitra Jasa Korpora di Kelapa Gading, Jakarta Utara, disertai pembayaran biaya dematerialisasi. BAE akan menerbitkan nomor identitas investor tunggal (SID) dan konfirmasi keabsahan kepemilikan saham dalam waktu dua hari kerja setelah dokumen lengkap diterima.",
+   "Proses dematerialisasi ini wajib selesai dalam lima tahun sejak 6 Mei 2025, yaitu paling lambat 6 Mei 2030. Kalau sampai tenggat itu pemegang saham belum mengurus pembaruan data, saham warkatnya tidak bisa lagi diperdagangkan baik di bursa maupun di luar bursa, dan akan dimasukkan ke kategori Aset Tidak Diklaim yang dikelola pihak yang ditunjuk OJK. Dokumen perseroan menyebutkan pemegang saham masih punya hak mengajukan klaim kepemilikan atas saham yang sudah masuk kategori ini melalui BAE, dengan periode pengajuan klaim yang disebutkan berlangsung dari 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "Office clerk sorting stacks of old paper share certificates into folders at an administrative counter, fluorescent light",
+  "takeaway": "Laporan ini netral bagi fundamental ISSP, karena isinya kepatuhan administratif terhadap aturan OJK soal konversi saham fisik menjadi elektronik, bukan aksi korporasi yang mengubah nilai perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang berubah dari proses ini, karena dematerialisasi hanya mengubah bentuk pencatatan kepemilikan saham yang sudah ada, bukan menambah atau mengurangi jumlahnya. Yang perlu dipantau adalah pemegang saham dengan sertifikat fisik yang belum mengurus pembaruan data sampai tenggat 6 Mei 2030, sebab setelah itu saham mereka berisiko dikategorikan sebagai aset tidak diklaim dan tidak bisa diperdagangkan sampai proses dematerialisasi diselesaikan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Pengumuman dematerialisasi disampaikan ke pemegang saham"
+   },
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode klaim penarikan saham kategori tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode klaim penarikan saham kategori tidak diklaim"
+   }
+  ]
+ },
+ {
   "slug": "kppu-periksa-dugaan-diskriminasi-distributor-benang-bedah-covidien",
   "category": "Industri",
   "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
@@ -54,6 +127,41 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah secara formal adalah selesainya satu siklus pemeriksaan kinerja BPK atas Telkom dan Telkomsel untuk semester II 2025, ditandai penyerahan LHP di kantor BPK. Yang terdampak langsung adalah manajemen kedua perusahaan, yang menurut keterangan mereka sendiri harus menindaklanjuti rekomendasi BPK, sementara negara sebagai pemegang saham mayoritas Telkom berkepentingan memastikan BUMN telekomunikasi ini dikelola secara akuntabel. Yang belum bisa dibaca arahnya dari rilis ini adalah isi rekomendasi BPK sendiri, karena temuan detail dan area yang diminta diperbaiki tidak diungkap, sehingga belum jelas apakah ini sekadar catatan administratif rutin atau ada hal yang perlu perbaikan serius. Yang perlu dipantau adalah apakah Telkom dan Telkomsel nanti mempublikasikan rencana tindak lanjut atas rekomendasi tersebut, karena itu yang akan menunjukkan substansi sebenarnya dari pemeriksaan ini.",
   "imageV": "mx73h8te"
+ },
+ {
+  "slug": "public-expose-ppre-kontrak-baru-turun-49-margin-tergerus",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PPRE: Kontrak Baru [Turun] 49%, Margin Tergerus",
+  "deck": "Materi Public Expose Tahunan PPRE menunjukkan kontrak baru kuartal III 2026 turun 49% dan margin kotor tergerus ke 11,63%, di tengah rencana reset keuangan lima tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T11:15:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRE_E003_c1b188f3-e336-4fd0-bee9-0948f0bc070a-20261203111534.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRE",
+  "tags": [
+   "PPRE",
+   "Public Expose",
+   "PP Presisi",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT PP Presisi Tbk (PPRE) menyampaikan materi presentasi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, yang akan dipaparkan dalam webinar pada 8 Desember 2026. Materi tersebut memuat kinerja kuartal III 2026 dibandingkan periode yang sama tahun sebelumnya, sejumlah rasio keuangan, serta peta jalan strategis lima tahun bertajuk 'Grand Design 2027-2031'.",
+   "Margin kotor perusahaan, yaitu porsi pendapatan yang tersisa setelah dikurangi biaya langsung proyek, turun dari 20,85 persen pada kuartal III 2025 menjadi 11,63 persen pada kuartal III 2026. Margin operasi ikut turun dari 18,32 persen menjadi 9,45 persen. Rasio utang terhadap modal (debt to equity ratio) naik dari 1,16 kali menjadi 2,02 kali, dan rasio utang berbunga terhadap modal naik dari 0,48 kali menjadi 0,78 kali, meski keduanya masih di bawah batas maksimal 3 kali yang disyaratkan dalam perjanjian utang. Rasio lancar, yang mengukur kemampuan membayar utang jangka pendek dengan aset lancar, turun dari 1,74 menjadi 1,37 kali, namun masih di atas syarat minimal 1,1 kali.",
+   "Perolehan kontrak baru sepanjang kuartal III 2026 tercatat Rp1.789 miliar, turun 49 persen dibanding Rp3.513 miliar pada periode yang sama tahun 2025, dan jauh di bawah total perolehan kontrak sepanjang tahun 2025 yang mencapai Rp4.400 miliar. Belanja modal terealisasi Rp244 miliar hingga kuartal III 2026, sedikit lebih rendah dari Rp259 miliar pada periode sama tahun sebelumnya, dengan target belanja modal sepanjang 2026 sebesar Rp322 miliar, turun dari realisasi tahun 2025 yang sebesar Rp466 miliar.",
+   "Dalam materi itu, manajemen PPRE memaparkan peta jalan 'Grand Design 2027-2031' yang terbagi dalam empat fase: 2026 sebagai tahun 'Reset' untuk pembenahan keuangan dan bisnis, 2027 'Recover' untuk memulihkan arus kas operasional, 2028-2029 'Stabilize' untuk memulihkan profitabilitas dan stabilitas keuangan, serta 2030-2031 'Strengthen' untuk memperkuat bisnis dan keberlanjutan keuangan jangka panjang. Materi juga menyebut perusahaan mengoperasikan 3.127 unit alat berat per September 2026, dengan proyek aktif antara lain hauling di Ithaca, Kalimantan Timur senilai Rp6,1 triliun dan proyek nikel Wedabay senilai Rp6,5 triliun."
+  ],
+  "fotoAdegan": "Yellow mining dump trucks and excavators lined up on a dusty haul road at an Indonesian nickel mine, overcast sky.",
+  "takeaway": "Laporan ini condong negatif bagi fundamental PPRE, sebab materi yang disampaikan bukan sekadar presentasi rutin melainkan memuat margin yang mengecil dan utang terhadap modal yang justru naik dibanding tahun lalu. Yang tersentuh adalah margin kotor dan operasi, yakni porsi pendapatan yang tersisa setelah dikurangi biaya proyek dan beban operasional, serta rasio utang terhadap modal yang dipantau pasar karena menunjukkan seberapa besar perusahaan bersandar pada utang dibanding modal sendiri, membuatnya lebih rentan terhadap kenaikan beban bunga meski rasio itu masih di bawah batas yang disyaratkan kreditur. Yang perlu dipantau berikutnya adalah pemaparan lebih rinci dalam webinar Public Expose pada 8 Desember 2026, serta apakah tahap pertama peta jalan lima tahun perusahaan, yang menyebut 2026 sebagai tahun reset keuangan, benar-benar membawa perbaikan arus kas operasional seperti ditargetkan mulai 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Webinar pemaparan materi Public Expose Tahunan PPRE"
+   }
+  ]
  },
  {
   "slug": "perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan",
@@ -136,6 +244,112 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah dari acara ini sebenarnya belum konkret. Pemerintah baru menegaskan komitmen memacu daya saing lada lewat hilirisasi dan pemenuhan standar global, tanpa menyebut target produksi, anggaran, atau aturan baru. Yang jelas terdampak adalah petani lada skala kecil di Bangka Belitung dan Lampung serta eksportir dan UMKM pengolah rempah yang ikut pameran di Bali, karena merekalah yang akan merasakan hasilnya kalau program pendampingan sertifikasi dan penjajakan bisnis benar dilanjutkan. Proyeksi pertumbuhan pasar lada dunia 2,33 persen per tahun hingga 2034 juga baru klaim yang disampaikan dalam forum komunitas lada internasional, bukan angka ekspor Indonesia yang sudah terverifikasi, sehingga belum bisa dipakai menilai apakah petani dan eksportir akan benar-benar ketiban untung lebih besar. Yang masih kurang untuk membaca arah sebenarnya adalah data realisasi ekspor lada Indonesia tahun ini dan rincian program hilirisasi, termasuk berapa banyak produk olahan lada yang sudah lolos sertifikasi seperti HACCP, mengingat baru dua dari lima produk yang dipamerkan mendapat pendampingan itu.",
   "imageV": "mx70h2nz"
+ },
+ {
+  "slug": "bolt-jelaskan-ke-bursa-lonjakan-harga-2-72-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "BOLT Jelaskan ke Bursa: [Lonjakan] Harga 2,72% Tak Ada Info Material",
+  "deck": "BOLT merespons permintaan Bursa terkait lonjakan volume dan harga saham pada 30 November 2026, menyatakan tidak ada informasi material yang diketahui.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T10:28:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BOLT_E023A_b50e1312-1947-40e1-a613-299efa905943-20261203102900.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLT",
+  "tags": [
+   "BOLT",
+   "Garuda Metalindo",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Garuda Metalindo Tbk (BOLT) menjawab surat permintaan penjelasan dari Bursa Efek Indonesia Nomor S-14910/BEI.PP3/12-2026 tanggal 1 Desember 2026 terkait volatilitas transaksi sahamnya. Bursa mencatat pada 30 November 2026 volume transaksi BOLT melonjak menjadi 219.600 saham dengan frekuensi 457 kali, jauh di atas hari bursa sebelumnya yang hanya 3.200 saham dengan frekuensi 3 kali. Harga penutupan juga naik Rp20 atau 2,72 persen, dari Rp735 menjadi Rp755.",
+   "Dalam jawaban yang disampaikan Corporate Secretary Erwin Wijaya pada 3 Desember 2026, Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai maupun harga efeknya, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak mengetahui adanya aktivitas khusus dari pemegang saham tertentu sesuai POJK Nomor 4 Tahun 2024 tentang laporan kepemilikan dan penjaminan saham.",
+   "Terkait rencana ke depan, Perseroan menyatakan tidak memiliki rencana aksi korporasi apa pun dalam tiga bulan mendatang yang dapat berdampak pada status pencatatan sahamnya di Bursa. Soal rencana pemegang saham utama atas kepemilikannya, Perseroan juga menjawab belum ada rencana apa pun yang disampaikan hingga saat ini."
+  ],
+  "fotoAdegan": "Rows of small metal bolts and fasteners moving along a factory conveyor belt under bright industrial lighting, no workers visible",
+  "takeaway": "Catatan ini saya nilai netral: kenaikan harga dan volume transaksi BOLT pada 30 November tidak disertai keterangan fundamental apa pun dari perusahaan, sehingga besar kemungkinan ini murni gerakan spekulatif pelaku pasar, bukan sinyal perubahan kondisi usaha. Dokumen ini tidak menyentuh pos kinerja seperti ekuitas, arus kas, atau laba per saham, karena isinya memang hanya konfirmasi bahwa manajemen tidak mengetahui ada pemicu material, bukan laporan keuangan atau aksi korporasi. Permintaan penjelasan semacam ini keluar otomatis dari sistem pemantauan Bursa begitu volume atau harga saham melonjak jauh dari kebiasaan, sebagai cara bursa mengecek ada tidaknya informasi orang dalam yang belum diumumkan ke publik. Yang perlu dipantau berikutnya adalah apakah pergerakan harga dan volume BOLT kembali ke pola normal dalam beberapa hari ke depan, mengingat Perseroan sendiri menegaskan tidak ada rencana aksi korporasi dalam tiga bulan ke depan, sehingga lonjakan susulan tanpa kabar baru akan makin mengarah pada pola jual beli spekulatif jangka pendek.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-ltls-18-januari-2027-dps-pemegang-saham-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB LTLS 18 Januari 2027: [DPS] Pemegang Saham 17 Desember",
+  "deck": "Lautan Luas (LTLS) menjadwalkan RUPSLB pada 18 Januari 2027, dengan pencatatan pemegang saham berhak hadir per 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T10:25:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_LTLS_E001_1ec85706-9b0a-4a64-a7f8-ce59cc17d693-20261203102540.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LTLS",
+  "tags": [
+   "LTLS",
+   "RUPSLB",
+   "Lautan Luas",
+   "RUPS"
+  ],
+  "body": [
+   "PT Lautan Luas Tbk (LTLS) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 18 Januari 2027 pukul 14.00 WIB di Ruang Jakarta, Graha Indramas Lantai 10, Jalan AIP II KS Tubun Raya No. 77, Jakarta. Rapat akan berlangsung secara fisik dan sekaligus dapat diikuti secara elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, termasuk fasilitas pemberian kuasa dan pemungutan suara secara elektronik (e-proxy dan e-voting).",
+   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan per 17 Desember 2026 pukul 16.00 WIB, berdasarkan data yang dikelola PT Datindo Entrycom selaku biro administrasi efek Perseroan di Jalan Hayam Wuruk No. 28, Jakarta. Pemanggilan resmi RUPSLB, yang biasanya baru memuat mata acara atau agenda rapat, dijadwalkan diumumkan pada 18 Desember 2026 melalui situs KSEI, situs Bursa Efek Indonesia, dan situs resmi Lautan Luas. Dokumen pengumuman ini sendiri belum mencantumkan agenda rapat.",
+   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara tambahan. Syaratnya, pemegang saham atau kelompok pemegang saham yang menguasai minimal 1/20 dari total saham berhak suara mengajukan usulan tertulis kepada direksi, diterima paling lambat tujuh hari sebelum pemanggilan resmi dikeluarkan, disertai alasan dan bahan pendukung, sesuai aturan POJK 15/2020 tentang penyelenggaraan RUPS perusahaan terbuka."
+  ],
+  "fotoAdegan": "Empty conference room set with rows of chairs facing a podium, soft morning light through tall office windows",
+  "takeaway": "Pengumuman ini netral bagi pemegang saham karena baru memuat jadwal dan tata cara RUPSLB, belum ada agenda atau keputusan konkret yang bisa dinilai menguntungkan atau merugikan Perseroan. RUPSLB semacam ini lazim jadi wadah keputusan yang menyentuh ekuitas, jumlah saham beredar, atau susunan pengurus perusahaan, sehingga dampaknya ke laba per saham maupun struktur kepemilikan baru bisa dinilai setelah agendanya terbuka. Yang perlu dipantau pemegang saham adalah pemanggilan resmi pada 18 Desember 2026, yang biasanya baru memuat mata acara rapat, serta pelaksanaan RUPSLB itu sendiri pada 18 Januari 2027, dengan batas pencatatan kepemilikan saham pada 17 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Batas pencatatan DPS pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pemanggilan resmi RUPSLB diumumkan"
+   },
+   {
+    "tanggal": "2027-01-18",
+    "acara": "RUPSLB LTLS digelar di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-iikp-realisasi-pemulihan-masih-0-tenggat-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi IIKP: Realisasi Pemulihan [Masih 0%], Tenggat Jan 2027",
+  "deck": "Laporan progres pemulihan suspensi IIKP mencatat keempat rencana masih 0%, dengan tenggat berturut pada akhir Desember 2026 dan akhir Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T10:12:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_IIKP_E019_07b332d2-12ef-4e82-94c2-45a7441547e9-20261203101231.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IIKP",
+  "tags": [
+   "IIKP",
+   "Inti Agri Resources",
+   "suspensi saham",
+   "arwana super red"
+  ],
+  "body": [
+   "Inti Agri Resources Tbk (IIKP) menyampaikan laporan perkembangan realisasi rencana pemulihan penyebab suspensi sahamnya untuk periode Desember 2026 ke Bursa Efek Indonesia. Ada empat rencana yang dipantau dan keempatnya masih tercatat 0 persen progres. Pertama, permohonan Surat Keterangan dari Kejaksaan Tinggi Kalimantan Barat terkait dugaan penyalahgunaan izin dan pemanfaatan lokasi budi daya ikan arwana super red oleh PT Inti Kapuas International, dengan target selesai 31 Desember 2026. Tiga rencana lainnya adalah permohonan Surat Izin Pemanfaatan Jenis Ikan (SIPJI) ke Kementerian Kelautan dan Perikanan, masing masing untuk kegiatan pengembangbiakan, perdagangan dalam negeri, dan perdagangan luar negeri. Ketiganya sudah diajukan sejak 20 Februari 2026 dengan target rampung 31 Januari 2027, namun progresnya juga masih nol.",
+   "Dokumen itu juga mengungkap status aset utama tempat usaha berjalan. Tanah dan bangunan yang dipakai PT Inti Kapuas International telah diblokir oleh Kejaksaan Agung RI sejak 15 Januari 2020 melalui Surat Permintaan Blokir No. R-71/F.2/FD.3/01/2020, dan kemudian diputus dirampas untuk negara lewat Putusan Mahkamah Agung No. 2931 K/Pid.Sus/2021, yang dikukuhkan Pengadilan Tinggi DKI Jakarta No. 4/Pid.Sus-TPK/2021/PT.DKI dan Pengadilan Tindak Pidana Korupsi Jakarta Pusat No. 30/Pid.Sus-TPK/2020/PN Jkt.Pst.",
+   "Meski status hukum lahan itu sudah dirampas untuk negara, PT Inti Kapuas International disebut tetap menjalankan operasional di lokasi tersebut. Alasannya, Kejaksaan Agung RI kini menjadi salah satu pemegang saham Inti Agri Resources Tbk dan telah memberi surat izin operasional sementara demi menjaga kelangsungan usaha. Perusahaan menyatakan akan sepenuhnya mengikuti keputusan Kejaksaan Agung RI jika aset tersebut nantinya diambil alih atau dilelang. Laporan ditandatangani Direktur Yenny Wijaya."
+  ],
+  "fotoAdegan": "Rows of outdoor concrete fish breeding ponds with green shade netting overhead, tropical humid overcast daylight, no people",
+  "takeaway": "Laporan ini condong negatif bagi IIKP, karena keempat langkah pemulihan suspensi masih nol persen progres padahal sebagian tenggatnya tinggal kurang dari sebulan, sementara lahan usaha utamanya sudah diputus pengadilan dirampas untuk negara. Yang tersentuh di sini bukan angka laba atau ekuitas, melainkan kelangsungan usaha itu sendiri, karena selama suspensi belum dipulihkan, saham IIKP tetap tidak bisa diperdagangkan di bursa dan pemegang sahamnya tidak bisa menjual atau membeli sahamnya secara normal. Status tanah yang sudah dirampas negara juga berarti aset produksi utama perusahaan, kolam budi daya arwana super red, bisa saja diambil alih sewaktu waktu meski untuk saat ini masih dipakai lewat izin sementara. Yang perlu dipantau berikutnya adalah dua tenggat yang disebut dalam laporan ini, yaitu penerbitan Surat Keterangan dari Kejaksaan Tinggi Kalimantan Barat pada 31 Desember 2026 dan penerbitan tiga izin SIPJI dari Kementerian Kelautan dan Perikanan pada 31 Januari 2027, serta langkah Kejaksaan Agung RI terhadap aset yang telah dirampas tersebut.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Tenggat penerbitan Surat Keterangan dari Kejaksaan Tinggi Kalbar"
+   },
+   {
+    "tanggal": "2027-01-31",
+    "acara": "Tenggat tiga izin SIPJI dari KKP untuk IIKP"
+   }
+  ]
  },
  {
   "slug": "bbtn-rampungkan-transfer-aset-kredit-smbci-final-rp7-47-triliun",

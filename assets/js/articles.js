@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "indonesia-temukan-cadangan-tanah-jarang-us-200-miliar",
+  "category": "Energi",
+  "title": "Indonesia Temukan Cadangan Tanah Jarang [US$200 Miliar]",
+  "deck": "Presiden Prabowo Subianto umumkan cadangan logam tanah jarang US$200 miliar dan tembaga-emas US$300 miliar, pemerintah genjot hilirisasi mineral.",
+  "image": "assets/img/indonesia-temukan-cadangan-tanah-jarang-us-200-miliar.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T15:06:47.986Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/temukan-cadangan-logam-tanah-jarang-lebih-dari-usd200-miliar-indonesia-bidik-kekuatan-industri-global",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "hilirisasi",
+   "logam tanah jarang",
+   "nikel",
+   "ESDM"
+  ],
+  "body": [
+   "Pemerintah mengumumkan bahwa dalam sebulan terakhir ditemukan cadangan logam tanah jarang dengan nilai lebih dari US$200 miliar, serta cadangan tembaga dan emas senilai US$300 miliar dalam satu wilayah konsesi yang sama. Presiden Prabowo Subianto menyampaikan temuan ini dalam pidatonya di New Asia Forum 2026 di Nusa Dua, Bali, pada Kamis (3/12), seraya menyebut Indonesia terus menemukan cadangan mineral strategis lain seperti emas, tembaga, antimon, dan gas alam. Bagi pemerintah, temuan ini jadi modal untuk mendorong agenda hilirisasi, yakni mengolah bahan mentah di dalam negeri alih-alih mengekspornya langsung, agar kekayaan alam itu berubah menjadi kekuatan industri, bukan sekadar bahan baku yang dijual murah ke luar negeri.",
+   "Menteri Koordinator Bidang Hilirisasi dan Energi yang juga Menteri ESDM, Bahlil Lahadalia, menegaskan hal itu dalam paparan di Lemhannas RI, Jakarta, sehari sebelumnya, Rabu (2/12). Menurut Bahlil, kunci mengoptimalkan kekayaan alam itu ada pada investasi, teknologi, dan kemauan politik pemerintah untuk menjalankannya. Ia mencontohkan Inggris yang melarang ekspor wol mentah pada abad ke-16 hingga industri tekstilnya berkembang, Amerika Serikat yang memasang bea masuk impor 40 persen pada abad ke-19 untuk melindungi industri dalam negeri, serta Jepang yang mewajibkan alih teknologi dari perusahaan asing hingga menguasai lebih dari separuh pasar semikonduktor dunia pada 1990-an.",
+   "Bahlil juga menyinggung China, yang sejak 1990-an menerapkan kuota dan pajak ekspor untuk logam tanah jarang mentah. Hasilnya, kini sekitar 90 persen pengolahan logam tanah jarang dunia dilakukan di China, dan komoditas itu menjadi alat tawar China dalam hubungan dengan negara lain. Pola itulah yang menurut Bahlil ingin ditiru Indonesia, dengan nikel sebagai contoh yang sudah berjalan, pengolahan dalam negeri sudah mencapai tahap nikel dan kobalt sulfat, menempatkan Indonesia di peringkat kedua dunia untuk integrasi industri nikel dan baterai, setelah China.",
+   "Saat ini ada tiga pabrik baterai yang sudah beroperasi di Indonesia dengan kapasitas total 53 gigawatt hour, dan satu pabrik lagi di Karawang disebut Bahlil akan segera diresmikan. Permintaan baterai domestik diproyeksikan mencapai 392 gigawatt hour pada 2034, sementara kebutuhan baterai kendaraan listrik dunia diperkirakan mencapai 3.500 gigawatt hour per tahun pada 2030 dengan potensi pasar global senilai US$500 miliar. Bahlil menyebut nikel limonit berkadar rendah, yang sebelumnya kurang dilirik, kini jadi bahan baku utama baterai dan berpotensi menjadi alat tawar baru bagi Indonesia.",
+   "Hilirisasi juga berjalan pada tembaga dan emas lewat smelter PT Freeport Indonesia di Gresik, Jawa Timur, yang dibangun dengan investasi US$3 miliar dan sudah beroperasi sejak September 2024, dengan kapasitas 600 ribu ton katoda tembaga, 50 ton emas, dan 210 ton perak. Industrialisasi semacam ini perlu ditopang suplai energi, dan sejalan dengan target pembangkit listrik tenaga surya 100 gigawatt-peak yang disampaikan Presiden di NAF 2026, Bahlil menyebut perlu pembangunan jaringan transmisi dan pembangkit secara bersamaan. Program PLTS itu membutuhkan investasi sekitar Rp1.140 triliun, berpotensi menyerap 5,5 juta tenaga kerja di sektor konstruksi dan manufaktur, menghemat Rp73,9 triliun per tahun dibanding pembangkit gas dan diesel, serta menurunkan emisi karbon hingga 140,16 juta ton."
+  ],
+  "fotoAdegan": "Workers in protective gear monitoring molten metal flow at a nickel smelter furnace, industrial plant interior, orange glow",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-temukan-cadangan-logam-tanah-jarang-lebih-dari-usd200-miliar-indonesia-bidik-kekuatan-industri-global-5egsje0.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang sebenarnya berubah bukan cadangan tambang itu sendiri, melainkan sinyal bahwa pemerintah secara eksplisit ingin mengulang resep hilirisasi nikel, yakni mewajibkan bahan mentah diolah di dalam negeri sebelum diekspor, untuk komoditas baru seperti logam tanah jarang, tembaga, dan emas. Bahlil Lahadalia sendiri mencontohkan bagaimana China membatasi ekspor logam tanah jarang mentah sejak 1990-an dan kini menguasai 90 persen pengolahan dunia, sehingga komoditas itu jadi alat tawar dalam hubungan antarnegara. Yang langsung terdampak adalah perusahaan pemegang izin tambang di wilayah konsesi baru tersebut, karena kalau pola nikel diulang, mereka bisa diwajibkan membangun fasilitas pengolahan sendiri alih-alih menjual bahan mentah ke luar negeri, sementara industri yang sudah berjalan, seperti tiga pabrik baterai dan smelter tembaga Freeport di Gresik, dijadikan bukti bahwa strategi ini bisa berhasil. Arah ini akan lebih jelas lewat satu hal konkret yang disebut Bahlil sendiri, yaitu peresmian pabrik baterai keempat di Karawang yang menurutnya akan berlangsung dalam waktu dekat.",
+  "imageV": "mx7p2xpj"
+ },
+ {
   "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
   "category": "Aksi Korporasi",
   "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
@@ -540,7 +569,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini baru sebatas pembahasan draf, bukan aturan final. Pemerintah menyusun pedoman rinci pembangunan Karimun yang nantinya jadi syarat utama saat investor mengurus izin usaha lewat sistem perizinan online dan sistem tata ruang digital, dengan target kawasan ini menjadi acuan investasi mulai 2027. Pihak yang langsung terdampak adalah calon investor di sektor pelayaran, kilang minyak, pelabuhan, kawasan industri, dan pariwisata di Karimun, serta pemerintah daerah setempat yang harus menyesuaikan rencana tata ruangnya. Arah kebijakan ini masih sulit dipastikan karena draf baru dibahas lintas kementerian dan belum disahkan, jadi yang akan menentukan apakah target 2027 tercapai adalah terbitnya Peraturan Kepala Badan Pengusahaan KPBPB Karimun setelah disetujui Menteri Koordinator Bidang Perekonomian, beserta rincian sektor dan nilai investasi yang akhirnya dicantumkan dalam dokumen final.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
@@ -568,7 +597,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target waktu dan ukuran kesenjangannya makin jelas: Indonesia menargetkan jadi anggota penuh OECD, klub negara maju yang menetapkan standar tata kelola pemerintahan, pada pertengahan 2028, dan dari 25 bidang yang dinilai, 24 sudah lolos tahap awal, hanya urusan anggaran negara yang belum tuntas. Soal lobi, pemerintah sendiri mengakui baru memenuhi 40 persen syarat aturan dan 11 persen syarat penerapannya, jauh di bawah rata-rata negara OECD yang 61 sampai 67 persennya sudah punya definisi resmi soal lobi dan daftar terbuka pelobi. Pihak yang kena dampak langsung adalah pejabat dan instansi pemerintah pusat maupun daerah yang nantinya akan diatur lebih ketat soal pertemuan dengan pihak luar, serta pelaku usaha yang biasa berhubungan dengan pejabat untuk kepentingan regulasi. Arahnya terlihat menuju pembuatan aturan resmi soal definisi dan pendaftaran pelobi, bukan sekadar wacana, karena sudah ada tenggat dan tolok ukur yang dibandingkan dengan negara lain. Yang akan menentukan apakah ini benar terwujud adalah hasil koordinasi kebijakan anggaran dengan Kementerian Keuangan, satu-satunya bidang yang belum selesai, serta kelanjutan revisi tiga undang-undang terkait suap yang disebut masih berjalan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
@@ -622,7 +651,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah porsi limbah uang rusak yang kini diolah jadi energi atau barang bernilai, naik hingga 44 persen dari total limbah racik uang, dengan BI menyebut ini mengurangi kebutuhan lahan pembuangan akhir sekitar 1.996 meter persegi dan menurunkan emisi karbon setara 3.548 ton. Pihak yang langsung terdampak adalah lima pembangkit listrik milik PLN di Jawa Tengah, Solo, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat, karena limbah uang itu dicampur ke bahan bakar batu bara mereka, dengan listrik yang dihasilkan disebut cukup memasok sekitar 30.624 rumah tangga. BI dan PLN menyebut akan memperluas pemanfaatan ini, bukan berhenti di lima pembangkit yang sudah berjalan, sehingga arahnya tampak menuju perluasan cofiring ke lebih banyak pembangkit ketimbang proyek percontohan yang sudah tuntas. Yang akan memastikan arah ini adalah apakah angka 44 persen itu naik dan apakah daftar pembangkit yang ikut program ini bertambah pada laporan BI berikutnya.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",

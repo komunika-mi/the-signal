@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "indonesia-temukan-cadangan-tanah-jarang-us-200-miliar",
+  "category": "Energi",
+  "title": "Indonesia Temukan Cadangan Tanah Jarang [US$200 Miliar]",
+  "deck": "Presiden Prabowo Subianto umumkan cadangan logam tanah jarang US$200 miliar dan tembaga-emas US$300 miliar, pemerintah genjot hilirisasi mineral.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/indonesia-temukan-cadangan-tanah-jarang-us-200-miliar.jpg",
+  "imageV": "mx7p2xpj",
+  "tags": [
+   "hilirisasi",
+   "logam tanah jarang",
+   "nikel",
+   "ESDM"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/temukan-cadangan-logam-tanah-jarang-lebih-dari-usd200-miliar-indonesia-bidik-kekuatan-industri-global",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
   "category": "Aksi Korporasi",
   "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
@@ -6498,22 +6516,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480158-hipmi-perkuat-regenerasi-pengusaha-muda-satrio-rama-pimpin-bidang-okk"
- },
- {
-  "slug": "pertamina-dampingi-umk-dari-ambon-hingga-ntt",
-  "category": "UMKM",
-  "title": "Pertamina Dampingi UMK dari [Ambon] hingga NTT",
-  "deck": "Pertamina membina pelaku usaha kecil di Ambon dan NTT lewat pelatihan pengelolaan bisnis serta membukakan akses pasar melalui pameran SMEXPO.",
-  "date": "24 November 2026",
-  "image": "assets/img/pertamina-dampingi-umk-dari-ambon-hingga-ntt.jpg",
-  "imageV": "mwuwbnsx",
-  "tags": [
-   "pertamina",
-   "umkm",
-   "ambon",
-   "ntt"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480151-memberdayakan-umk-pertamina-perkuat-bisnis-lokal-dari-ambon-hingga-ntt"
  }
 ];

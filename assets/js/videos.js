@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "STPbvers8-Q",
+  "title": "Perang AS-Iran Guncang Ekonomi Global, Dua Negara Jatuh ke Resesi",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Konflik militer Amerika Serikat dan Iran disebut memicu guncangan ekonomi global, dengan setidaknya dua negara yang kini jatuh ke jurang resesi menjelang akhir 2026.",
+  "takeaway": "Penting dipantau karena menggambarkan bagaimana rambatan konflik geopolitik bisa menyeret stabilitas ekonomi dunia menjelang 2027.",
+  "terbit": "2026-12-03T15:00:40+00:00"
+ },
+ {
+  "id": "z8iz0hX4CMI",
+  "title": "Danantara Targetkan Investasi US$194 Miliar lewat New Asia Forum",
+  "category": "BUMN",
+  "program": "Kabar Utama",
+  "summary": "Danantara Indonesia menyatakan ajang New Asia Forum membahas rencana investasi dengan nilai total mencapai US$194 miliar.",
+  "takeaway": "Angka investasi sebesar ini layak dicermati karena berpotensi memengaruhi arus modal asing dan arah pembangunan ekonomi nasional.",
+  "terbit": "2026-12-03T14:20:51+00:00"
+ },
+ {
+  "id": "SMl4pjgyETI",
+  "title": "Presiden Prabowo Bangun Giant Sea Wall Senilai Rp1.843 Triliun",
+  "category": "Industri",
+  "program": "OneNews Update",
+  "summary": "Presiden Prabowo Subianto mengungkapkan pemerintah sedang mematangkan rencana proyek tanggul laut raksasa atau giant sea wall di pantai utara dengan nilai investasi mencapai Rp1.843 triliun.",
+  "takeaway": "Proyek infrastruktur senilai triliunan rupiah ini penting diikuti karena berpotensi mendorong investasi dan pertumbuhan ekonomi kawasan pesisir.",
+  "terbit": "2026-12-03T14:15:09+00:00"
+ },
+ {
   "id": "Ez3u4d7FcgI",
   "title": "Harga Pangan Iran Melonjak Lebih dari 100 Persen",
   "category": "Global",

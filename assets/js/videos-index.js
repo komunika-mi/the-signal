@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "STPbvers8-Q",
+  "title": "Perang AS-Iran Guncang Ekonomi Global, Dua Negara Jatuh ke Resesi",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Konflik militer Amerika Serikat dan Iran disebut memicu guncangan ekonomi global, dengan setidaknya dua negara yang kini jatuh ke jurang resesi menjelang akhir 2026.",
+  "takeaway": "Penting dipantau karena menggambarkan bagaimana rambatan konflik geopolitik bisa menyeret stabilitas ekonomi dunia menjelang 2027."
+ },
+ {
+  "id": "z8iz0hX4CMI",
+  "title": "Danantara Targetkan Investasi US$194 Miliar lewat New Asia Forum",
+  "category": "BUMN",
+  "program": "Kabar Utama",
+  "summary": "Danantara Indonesia menyatakan ajang New Asia Forum membahas rencana investasi dengan nilai total mencapai US$194 miliar.",
+  "takeaway": "Angka investasi sebesar ini layak dicermati karena berpotensi memengaruhi arus modal asing dan arah pembangunan ekonomi nasional."
+ },
+ {
+  "id": "SMl4pjgyETI",
+  "title": "Presiden Prabowo Bangun Giant Sea Wall Senilai Rp1.843 Triliun",
+  "category": "Industri",
+  "program": "OneNews Update",
+  "summary": "Presiden Prabowo Subianto mengungkapkan pemerintah sedang mematangkan rencana proyek tanggul laut raksasa atau giant sea wall di pantai utara dengan nilai investasi mencapai Rp1.843 triliun.",
+  "takeaway": "Proyek infrastruktur senilai triliunan rupiah ini penting diikuti karena berpotensi mendorong investasi dan pertumbuhan ekonomi kawasan pesisir."
+ },
+ {
   "id": "Ez3u4d7FcgI",
   "title": "Harga Pangan Iran Melonjak Lebih dari 100 Persen",
   "category": "Global",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Komisi VI DPR RI menggelar rapat bersama Danantara membahas RKAP 2027 dan evaluasi kinerja BUMN. Danantara memproyeksikan laba Rp332,4 triliun pada akhir 2026.",
   "takeaway": "Relevan bagi pembaca karena menyangkut kinerja holding investasi BUMN yang mengelola aset negara dalam jumlah besar."
- },
- {
-  "id": "WEgpTFHAv7E",
-  "title": "DPRD Medan Bahas Pemberdayaan UMKM",
-  "category": "UMKM",
-  "program": "Kabar Sumatera",
-  "summary": "Wakil Ketua DPRD Kota Medan membahas langkah pemberdayaan UMKM lewat penguatan regulasi, pendampingan usaha, dan kemudahan akses pemasaran, seiring revisi perda terkait.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan daerah dalam mendukung pelaku usaha kecil dan menengah."
- },
- {
-  "id": "xv-fX1jEfe4",
-  "title": "Ribuan Buruh Protes Penetapan UMP dan UMSP di Jatim",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Pagi",
-  "summary": "Ribuan buruh dari berbagai daerah di Jawa Timur berdemonstrasi di depan Kantor Gubernur, menolak penetapan UMP dan UMSP yang mereka nilai belum memenuhi kebutuhan hidup layak.",
-  "takeaway": "Penetapan upah minimum ini berpengaruh langsung pada biaya tenaga kerja industri dan daya beli pekerja, sehingga relevan dipantau oleh pelaku usaha dan investor."
- },
- {
-  "id": "AWHVSTqANV0",
-  "title": "Film Nasional Bangkit, Konser Mancanegara Hit",
-  "category": "Industri",
-  "program": "Indonesia Business Forum",
-  "summary": "Forum membahas kebangkitan industri film nasional dengan lonjakan penonton yang mengungguli film Hollywood, serta tren konser musik internasional di Indonesia.",
-  "takeaway": "Menyoroti pertumbuhan industri kreatif sebagai sektor ekonomi baru yang berkembang pesat."
  }
 ];

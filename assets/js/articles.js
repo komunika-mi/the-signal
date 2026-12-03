@@ -789,7 +789,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini baru sebatas pembahasan draf, bukan aturan final. Pemerintah menyusun pedoman rinci pembangunan Karimun yang nantinya jadi syarat utama saat investor mengurus izin usaha lewat sistem perizinan online dan sistem tata ruang digital, dengan target kawasan ini menjadi acuan investasi mulai 2027. Pihak yang langsung terdampak adalah calon investor di sektor pelayaran, kilang minyak, pelabuhan, kawasan industri, dan pariwisata di Karimun, serta pemerintah daerah setempat yang harus menyesuaikan rencana tata ruangnya. Arah kebijakan ini masih sulit dipastikan karena draf baru dibahas lintas kementerian dan belum disahkan, jadi yang akan menentukan apakah target 2027 tercapai adalah terbitnya Peraturan Kepala Badan Pengusahaan KPBPB Karimun setelah disetujui Menteri Koordinator Bidang Perekonomian, beserta rincian sektor dan nilai investasi yang akhirnya dicantumkan dalam dokumen final.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
@@ -817,7 +817,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target waktu dan ukuran kesenjangannya makin jelas: Indonesia menargetkan jadi anggota penuh OECD, klub negara maju yang menetapkan standar tata kelola pemerintahan, pada pertengahan 2028, dan dari 25 bidang yang dinilai, 24 sudah lolos tahap awal, hanya urusan anggaran negara yang belum tuntas. Soal lobi, pemerintah sendiri mengakui baru memenuhi 40 persen syarat aturan dan 11 persen syarat penerapannya, jauh di bawah rata-rata negara OECD yang 61 sampai 67 persennya sudah punya definisi resmi soal lobi dan daftar terbuka pelobi. Pihak yang kena dampak langsung adalah pejabat dan instansi pemerintah pusat maupun daerah yang nantinya akan diatur lebih ketat soal pertemuan dengan pihak luar, serta pelaku usaha yang biasa berhubungan dengan pejabat untuk kepentingan regulasi. Arahnya terlihat menuju pembuatan aturan resmi soal definisi dan pendaftaran pelobi, bukan sekadar wacana, karena sudah ada tenggat dan tolok ukur yang dibandingkan dengan negara lain. Yang akan menentukan apakah ini benar terwujud adalah hasil koordinasi kebijakan anggaran dengan Kementerian Keuangan, satu-satunya bidang yang belum selesai, serta kelanjutan revisi tiga undang-undang terkait suap yang disebut masih berjalan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
@@ -871,7 +871,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah porsi limbah uang rusak yang kini diolah jadi energi atau barang bernilai, naik hingga 44 persen dari total limbah racik uang, dengan BI menyebut ini mengurangi kebutuhan lahan pembuangan akhir sekitar 1.996 meter persegi dan menurunkan emisi karbon setara 3.548 ton. Pihak yang langsung terdampak adalah lima pembangkit listrik milik PLN di Jawa Tengah, Solo, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat, karena limbah uang itu dicampur ke bahan bakar batu bara mereka, dengan listrik yang dihasilkan disebut cukup memasok sekitar 30.624 rumah tangga. BI dan PLN menyebut akan memperluas pemanfaatan ini, bukan berhenti di lima pembangkit yang sudah berjalan, sehingga arahnya tampak menuju perluasan cofiring ke lebih banyak pembangkit ketimbang proyek percontohan yang sudah tuntas. Yang akan memastikan arah ini adalah apakah angka 44 persen itu naik dan apakah daftar pembangkit yang ikut program ini bertambah pada laporan BI berikutnya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",

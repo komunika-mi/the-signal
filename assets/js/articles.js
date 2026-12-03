@@ -32,6 +32,39 @@ var ARTICLES = [
   "imageV": "mx7p2xpj"
  },
  {
+  "slug": "rupslb-tama-7-desember-divestasi-aset-dibatalkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TAMA 7 Desember: [Divestasi] Aset Dibatalkan",
+  "deck": "TAMA membatalkan rencana divestasi dua properti investasi yang sempat jadi agenda RUPSLB, setelah ekuitas dan modal kerja bersihnya tercatat negatif per 30 Juni 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T21:21:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_9998121e-0d5e-494d-8247-8d495116277f-20261203212110.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAMA",
+  "tags": [
+   "TAMA",
+   "RUPSLB",
+   "Divestasi Aset",
+   "Ekuitas Negatif"
+  ],
+  "body": [
+   "PT Lancartama Sejati Tbk (TAMA) mengumumkan pembatalan rencana divestasi dua properti investasi yang sebelumnya diungkapkan lewat Keterbukaan Informasi tanggal 29 Oktober 2026. Rencana ini sempat dijadwalkan untuk dimintakan persetujuan pemegang saham melalui Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang pemanggilannya diumumkan 13 November 2026. Mata acara persetujuan divestasi tersebut kini ditarik dari agenda, meski RUPSLB tetap akan digelar sesuai rencana awal pada Senin, 7 Desember 2026, dengan waktu, tempat, dan tata cara yang sama seperti tercantum dalam pemanggilan.",
+   "Alasan yang disampaikan Perseroan adalah hasil penelaahan ulang atas ketentuan yang berlaku untuk rencana transaksi itu. Berdasarkan laporan keuangan per 30 Juni 2026, modal kerja bersih dan ekuitas Perseroan sama-sama bernilai negatif. Kondisi ini membuat rencana divestasi memenuhi kriteria pengecualian dalam Pasal 11 huruf g Peraturan OJK Nomor 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha, yang membebaskan transaksi tersebut dari kewajiban memperoleh persetujuan RUPS sebagaimana diatur dalam Pasal 6 ayat (1) huruf d aturan yang sama.",
+   "Dalam laporan keterbukaan yang ditandatangani Sekretaris Perusahaan Destry Sianturi dan disampaikan kepada Otoritas Jasa Keuangan serta PT Bursa Efek Indonesia, Perseroan menyatakan pembatalan ini tidak memiliki dampak negatif material terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Aerial view of mid-rise office towers and rental apartment buildings in central Jakarta under soft afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi TAMA, karena pembatalan rencana divestasi bukan muncul dari keberhasilan menjual aset, melainkan karena Perseroan sendiri mengakui ekuitas dan modal kerja bersihnya negatif, kondisi yang justru membuat transaksi ini dikecualikan dari persetujuan pemegang saham. Ekuitas negatif berarti total utang Perseroan sudah melampaui total asetnya, sementara modal kerja bersih negatif berarti kewajiban jangka pendeknya lebih besar daripada aset lancar yang bisa dicairkan cepat, dua sinyal yang biasa dibaca pasar sebagai tanda tekanan keuangan serius. Temuan ini menguatkan laporan sebelumnya soal pinjaman Rp142,23 miliar dari pemegang saham pengendali yang baru diakui Perseroan, dan batalnya rencana penjualan aset berarti Perseroan juga kehilangan satu sumber dana segar yang sebelumnya direncanakan. Yang perlu dipantau berikutnya adalah RUPSLB yang tetap digelar Senin, 7 Desember 2026, serta laporan keuangan berikutnya untuk melihat apakah posisi ekuitas negatif ini masih berlanjut atau mulai membaik.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "RUPSLB TAMA tetap digelar tanpa agenda persetujuan divestasi"
+   }
+  ]
+ },
+ {
   "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
   "category": "Aksi Korporasi",
   "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
@@ -292,6 +325,193 @@ var ARTICLES = [
   "fotoAdegan": "Workers on a lift replacing signage panels on an office building facade, viewed from a distance, afternoon light.",
   "takeaway": "Saya menilai kabar ini netral bagi pemegang saham, karena perusahaan sendiri menyatakan pergantian nama dan logo ini tidak mengubah apa pun secara operasional maupun keuangan, dan tidak ada angka kinerja yang bergeser. Tidak ada pos seperti ekuitas, arus kas, atau laba per saham yang tersentuh oleh aksi ini, sebab yang berubah murni identitas legal perseroan, sementara kontrak lama dengan nama DOOH tetap sah sampai masa berlakunya habis sehingga tidak ada risiko hukum mendadak. Yang perlu dipantau selanjutnya adalah apakah bidang usaha resmi perusahaan nantinya benar berubah dari periklanan ke sektor energi menyusul nama barunya, serta kapan proses penggantian logo dan atribut yang disebut 'bertahap' itu benar-benar tuntas, karena dokumen ini tidak menyebut tenggat pastinya.",
   "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "ctra-volatilitas-transaksi-30-november-nihil-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "CTRA Volatilitas Transaksi 30 November: [Nihil] Info Material Baru",
+  "deck": "BEI minta penjelasan atas lonjakan volume transaksi saham CTRA pada 30 November 2026; Ciputra menyatakan tidak ada informasi material baru yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:36:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CTRA_E023A_e0e639df-149d-45b9-a33d-79fbd3f64b68-20261203183636.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CTRA",
+  "tags": [
+   "CTRA",
+   "Ciputra Development",
+   "BEI",
+   "volatilitas transaksi"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengirim surat permintaan penjelasan tertanggal 1 Desember 2026 setelah memantau lonjakan aktivitas transaksi saham Ciputra Development Tbk (CTRA). Pada 30 November 2026, volume transaksi saham CTRA melonjak menjadi 333.239.300 saham dengan frekuensi 4.816 kali, dibandingkan hari bursa sebelumnya yang hanya 17.937.200 saham dengan frekuensi 1.618 kali. Harga saham di hari yang sama ditutup turun Rp16 atau 3,36 persen, dari Rp476 menjadi Rp460.",
+   "Dalam surat balasan bertanggal 3 Desember 2026 yang ditandatangani Sekretaris Perusahaan Aditya Ciputra Sastrawinata, Ciputra menyatakan tidak mengetahui adanya informasi atau fakta material baru yang dapat mempengaruhi nilai efek maupun keputusan investasi pemodal, sesuai POJK Nomor 31/2015 dan Peraturan I-E BEI. Perusahaan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/2017 tentang laporan kepemilikan saham.",
+   "Terkait rencana ke depan, Ciputra menyatakan belum memiliki rencana aksi korporasi dalam tiga bulan mendatang yang dapat berdampak pada pencatatan sahamnya di bursa. BEI secara khusus juga meminta Corporate Secretary mengonfirmasi kepada pemegang saham utama mengenai kemungkinan rencana transaksi atas kepemilikan sahamnya, dan Ciputra menjawab bahwa pemegang saham utama belum memiliki rencana perubahan kepemilikan saham di perusahaan."
+  ],
+  "fotoAdegan": "Office towers and residential apartment blocks in a Jakarta business district skyline at dusk, wide urban view.",
+  "takeaway": "Laporan ini netral bagi fundamental Ciputra, karena isinya murni bantahan resmi tanpa ada informasi baru yang mengubah kondisi keuangan atau rencana bisnis perusahaan. Permintaan penjelasan semacam ini muncul karena bursa secara otomatis memantau lonjakan transaksi yang tidak wajar, dan dalam kasus ini volume saham CTRA melonjak hampir 19 kali lipat dalam sehari sementara harganya turun 3,36 persen, pola yang biasanya dicurigai sebagai tanda ada pihak yang bertransaksi berdasarkan informasi yang belum terbuka ke publik. Karena Ciputra menyatakan tidak ada informasi semacam itu, pos kinerja seperti ekuitas, arus kas, atau laba per saham tidak tersentuh sama sekali oleh laporan ini. Yang perlu dipantau selanjutnya adalah apakah pemegang saham utama benar-benar tidak melakukan transaksi apa pun di balik lonjakan volume tersebut, karena bursa secara khusus meminta Ciputra mengonfirmasi hal itu kepada pemegang saham mayoritas, dan kejelasannya baru akan terlihat lewat laporan kepemilikan saham berikutnya jika memang terjadi perubahan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-depo-8-desember-laba-bersih-naik-16-4",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DEPO 8 Desember: [Laba Bersih] Naik 16,4%",
+  "deck": "Penjualan YTD September 2026 naik tipis 0,1% menjadi Rp2,11 triliun, sementara laba bersih melonjak 16,4% menjadi Rp58,70 miliar seiring penambahan dua toko baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:19:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DEPO_E003_f15f8c13-f1be-4aea-85cf-8462e80b96ed-20261203181945.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEPO",
+  "tags": [
+   "DEPO",
+   "Public Expose",
+   "kinerja keuangan",
+   "ritel bahan bangunan"
+  ],
+  "body": [
+   "PT Caturkarda Depo Bangunan Tbk (DEPO) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang akan digelar pada Selasa, 8 Desember 2026 pukul 14.00 hingga 15.00 WIB melalui Zoom. Dalam materi tersebut, perusahaan ritel bahan bangunan ini melaporkan penjualan bersih sebesar Rp2,11 triliun untuk periode Januari hingga September 2026, naik tipis 0,1% dibandingkan periode yang sama tahun lalu. Meski penjualan nyaris stagnan, laba bersih perusahaan justru melonjak 16,4% menjadi Rp58,70 miliar, setara 2,8% dari penjualan, naik dari 2,4% pada periode yang sama tahun sebelumnya. Laba kotor tercatat Rp427,19 miliar dengan margin 20,3%, naik dari 19,8%.",
+   "Jumlah transaksi sepanjang sembilan bulan pertama 2026 justru turun 5,5% menjadi 1,54 juta transaksi dari 1,63 juta transaksi pada periode yang sama tahun lalu. Namun nilai belanja rata-rata per transaksi naik 5,9% menjadi Rp1,38 juta, yang menjelaskan mengapa penjualan tetap tumbuh meski jumlah pelanggan yang bertransaksi berkurang. Penjualan daring tumbuh 9,3% menjadi Rp317,13 miliar, atau 15% dari total penjualan. Perseroan juga mencatat penambahan jumlah toko dari 16 menjadi 18 gerai, setelah membuka toko baru di Pekanbaru pada kuartal keempat 2025 dan di Palembang pada kuartal ketiga 2026. Jumlah member tercatat melonjak 32,2% menjadi 1.272.200 orang dari 962.113 orang pada September 2025.",
+   "Dari sisi neraca, total aset perusahaan naik menjadi Rp2,404 triliun dari Rp2,267 triliun, didorong kenaikan persediaan sebesar 11% menjadi Rp734 miliar seiring penambahan gerai baru. Ekuitas tumbuh 5,6% menjadi Rp1,41 triliun dari Rp1,33 triliun pada September 2025, sementara utang usaha melonjak 23% menjadi Rp530 miliar, yang menurut perusahaan terjadi karena bertambahnya gerai baru yang membutuhkan pasokan barang lebih banyak secara kredit. Untuk tahun 2027, manajemen berencana membuka dua toko baru dan menargetkan penyelesaian penuh sistem ERP dan POS baru yang mulai digunakan sejak 5 Januari 2026."
+  ],
+  "fotoAdegan": "Wide aisles of a home improvement warehouse stacked with ceramic tiles, paint buckets and lumber, customers browsing under bright lighting",
+  "takeaway": "Laporan ini condong positif bagi DEPO, karena perbaikan margin dan laba bersih yang signifikan menunjukkan efisiensi operasional membaik, meski penjualan inti nyaris tidak tumbuh dan jumlah transaksi justru menyusut. Yang tersentuh di sini adalah ekuitas, yaitu selisih antara total harta perusahaan dan utangnya yang menjadi modal bersih pemegang saham, yang naik 5,6%, serta margin laba bersih yang naik dari 2,4% menjadi 2,8% dari penjualan, tanda setiap rupiah penjualan menyisakan lebih banyak keuntungan dibanding tahun lalu. Pelaku pasar juga memperhatikan kenaikan utang usaha sebesar 23%, karena ini menunjukkan ekspansi toko baru dibiayai sebagian lewat kredit dari pemasok, bukan kas sendiri. Yang perlu dipantau berikutnya adalah paparan publik DEPO pada 8 Desember 2026 pukul 14.00 WIB, di mana manajemen kemungkinan akan menjelaskan lebih rinci rencana pembukaan dua toko baru pada 2027 dan target penyelesaian penuh sistem ERP serta POS baru yang dipatok awal tahun 2027.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Public Expose Tahunan DEPO via Zoom pukul 14.00-15.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-ptpw-11-januari-2027-dps-dicatat-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PTPW 11 Januari 2027: DPS [Dicatat] 17 Desember",
+  "deck": "RUPSLB PTPW digelar 11 Januari 2027 di Tangerang. DPS dicatat 17 Desember 2026, pemanggilan resmi 18 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:17:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PTPW_E001_7b3a7832-b4b2-4478-b5ff-8d979692e727-20261203181735.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPW",
+  "tags": [
+   "PTPW",
+   "RUPSLB",
+   "RUPS",
+   "Pratama Widya"
+  ],
+  "body": [
+   "PT Pratama Widya Tbk (PTPW) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 11 Januari 2027, pukul 14.00 WIB, di Widya Griya, Jalan Kelapa Buaran PLN No. 92 A-D, Cikokol, Tangerang. Pemegang saham yang berhak hadir atau memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Kamis, 17 Desember 2026, sehari sebelum surat pemanggilan resmi diterbitkan pada Jumat, 18 Desember 2026.",
+   "Rapat akan digelar melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI), sehingga pemegang saham dapat memberikan kuasa dan memilih opsi suara secara elektronik. Pemberian atau perubahan kuasa e-proxy itu harus dilakukan paling lambat satu hari kerja sebelum rapat, yakni Jumat, 8 Januari 2027. Perseroan juga membuka ruang bagi pemegang saham yang mewakili sedikitnya 1/20 atau lebih dari total saham berhak suara untuk mengusulkan mata acara rapat, dengan syarat diajukan paling lambat tujuh hari sebelum tanggal pemanggilan dan disertai alasan serta bahan usulan.",
+   "Dokumen pengumuman ini belum memuat agenda utama RUPSLB karena mata acara lengkap baru akan diumumkan bersamaan dengan surat pemanggilan resmi pada 18 Desember 2026. Surat pengumuman ditandatangani oleh Fredy Arya Bimantara mewakili Direksi Perseroan, merujuk pada POJK Nomor 15/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka serta POJK Nomor 14 Tahun 2025 tentang Pelaksanaan RUPS secara Elektronik."
+  ],
+  "fotoAdegan": "Empty formal meeting hall with rows of chairs facing a podium, large windows, soft morning light, modern office interior.",
+  "takeaway": "Laporan ini netral bagi PTPW karena sifatnya murni prosedural, yakni pemberitahuan awal sebelum agenda resmi RUPSLB dibuka ke publik. Belum ada pos kinerja keuangan yang tersentuh, baik ekuitas, arus kas, maupun jumlah saham beredar, sebab dokumen ini hanya mengatur jadwal dan mekanisme rapat, bukan isi keputusan yang akan diambil. Yang perlu dipantau adalah surat pemanggilan resmi pada 18 Desember 2026, yang akan membuka mata acara RUPSLB secara lengkap, menyusul rapat itu sendiri pada 11 Januari 2027 dan batas akhir pemberian e-proxy pada 8 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir di RUPS"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pemanggilan resmi RUPSLB, agenda lengkap diumumkan"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Batas akhir pemberian/perubahan kuasa e-proxy dan e-voting"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "RUPSLB PTPW digelar di Widya Griya, Tangerang"
+   }
+  ]
+ },
+ {
+  "slug": "pelunasan-obligasi-biif-rp101-39-miliar-lunas-3-desember",
+  "category": "Aksi Korporasi",
+  "title": "Pelunasan Obligasi BIIF Rp101,39 Miliar: [Lunas] 3 Desember",
+  "deck": "BIIF melunasi pokok Rp100 miliar dan bunga Rp1,39 miliar Obligasi Berkelanjutan IV Tahap II Seri A Ke-4 melalui KSEI pada 3 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:13:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BIIF_E019_5513f8c7-1bd4-4154-9509-9e13e024cadd-20261203181339.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIIF",
+  "tags": [
+   "BIIF",
+   "obligasi",
+   "pelunasan utang",
+   "Maybank Finance"
+  ],
+  "body": [
+   "PT Maybank Indonesia Finance (BIIF) mengumumkan telah melunasi pokok dan bunga Obligasi Berkelanjutan IV Maybank Finance Tahap II Tahun 2025 Seri A Ke-4 pada 3 Desember 2026. Total dana yang dibayarkan sebesar Rp101.388.889.000, terdiri dari pokok obligasi Rp100 miliar dan bunga gross Rp1.388.889.000. Pembayaran dilakukan melalui PT Kustodian Sentral Efek Indonesia (KSEI), sesuai permintaan KSEI dalam surat Nomor KSEI-28457/JKU/1126 tertanggal 23 November 2026.",
+   "Perseroan menyatakan pelunasan ini tidak membawa dampak negatif terhadap operasional, aspek hukum, maupun kemampuan keuangan perusahaan. Laporan keterbukaan ini disampaikan kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia berdasarkan POJK 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material, serta Surat Keputusan Direksi Bursa Efek Indonesia Nomor Kep-00087/BEI/12-2025. Surat ditandatangani oleh Sufiana selaku Direktur PT Maybank Indonesia Finance."
+  ],
+  "fotoAdegan": "Modern glass office tower in a Jakarta business district, late afternoon light, subtle skyline reflections.",
+  "takeaway": "Ini sinyal positif tipis buat BIIF karena perusahaan terbukti mampu menyediakan dana Rp101,39 miliar tepat waktu untuk melunasi pokok dan bunga obligasi, tanpa gangguan pada operasional atau keuangan. Yang tersentuh adalah pos utang obligasi di laporan keuangan, yang kini berkurang Rp100 miliar karena seri ke-4 dari Obligasi Berkelanjutan IV sudah lunas, sehingga beban bunga yang harus dibayar BIIF ke depan akan sedikit lebih ringan. Obligasi berkelanjutan sendiri adalah skema penerbitan surat utang bertahap oleh satu perusahaan, dan KSEI adalah lembaga yang menyimpan efek serta menyalurkan pembayaran pokok dan bunga ke investor pemegang obligasi. Yang perlu dipantau berikutnya adalah apakah masih ada seri atau tahap lain dari Obligasi Berkelanjutan IV Maybank Finance yang belum jatuh tempo, karena dokumen ini hanya menyelesaikan satu dari kemungkinan beberapa seri yang pernah diterbitkan perusahaan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "mglv-jawab-bei-soal-volatilitas-saham-psp-tambah-kepemilikan",
+  "category": "Aksi Korporasi",
+  "title": "MGLV Jawab BEI soal Volatilitas Saham: PSP [Tambah] Kepemilikan",
+  "deck": "NexAI Digital Infrastruktur menegaskan tak ada info material baru di balik volatilitas sahamnya, dan mengungkap pengendali menyerap kelebihan saham rights issue.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:11:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MGLV_E023A_b9ae7891-0137-46fb-a66b-5f6f248b4af7-20261203181157.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MGLV",
+  "tags": [
+   "MGLV",
+   "rights issue",
+   "volatilitas saham",
+   "pemegang saham pengendali"
+  ],
+  "body": [
+   "PT NexAI Digital Infrastruktur Tbk (MGLV) menjawab surat Bursa Efek Indonesia (BEI) No. S-14911/BEI.PP3/12-2026 tertanggal 1 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efeknya. Dalam surat balasan bernomor 036/NexAI/Corsec/XII/2026 yang diteken Direktur dan Sekretaris Perusahaan Putra Harianto Bate'e pada 3 Desember 2026, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diumumkan ke publik sesuai Peraturan OJK No. 31/POJK.04/2015 dan Peraturan Bursa No. I-E, selain hal yang sudah dipublikasikan, termasuk pelaksanaan penambahan modal dengan hak memesan efek terlebih dahulu (rights issue) dengan periode perdagangan dan pelaksanaan pada 10 hingga 23 November 2026.",
+   "Dalam jawabannya, perseroan juga mengungkap bahwa pemegang saham pengendali telah melaksanakan seluruh haknya dalam rights issue tersebut dan memperoleh tambahan saham melalui mekanisme pemesanan saham tambahan, yakni menyerap saham yang tidak diambil oleh pemegang saham lain. Sekretaris Perusahaan menyatakan telah mengonfirmasi langsung kepada pemegang saham utama sekaligus pengendali perseroan terkait rencana kepemilikannya. Hasilnya, pengendali belum memiliki rencana definitif untuk mengubah atau mengalihkan kepemilikan sahamnya dan tetap berkomitmen mempertahankan statusnya sebagai pemegang saham pengendali.",
+   "Perseroan juga menyampaikan bahwa pihaknya baru saja menyelesaikan rights issue tersebut dan belum memiliki rencana aksi korporasi lain, termasuk yang berdampak pada pencatatan sahamnya di bursa, setidaknya dalam tiga bulan mendatang. Perseroan menegaskan akan segera melaporkan ke OJK, BEI, dan publik apabila di kemudian hari terdapat informasi material baru atau perubahan rencana kepemilikan oleh pengendali."
+  ],
+  "fotoAdegan": "Rows of server racks with blinking status lights in a dim data center aisle, a technician walking past with a tablet",
+  "takeaway": "Penjelasan ini condong netral bagi MGLV: tidak ada kabar buruk baru, dan nada yang muncul justru menenangkan karena pemegang saham pengendali menegaskan tak berniat melepas kepemilikannya. Pos yang tersentuh di sini adalah jumlah saham beredar, sebab rights issue menambah pasokan saham baru di pasar, dan fakta bahwa pengendali menyerap saham yang tidak diambil pemegang saham lain berarti partisipasi investor publik dalam rights issue itu kemungkinan tidak penuh, sehingga porsi kepemilikan pengendali bisa jadi makin besar dibanding sebelum rights issue. Surat ini tidak mencantumkan angka pasti berapa saham tambahan yang diserap pengendali atau berapa persen kepemilikannya sekarang, jadi besar efeknya terhadap struktur pemegang saham belum bisa dipastikan dari dokumen ini saja. Yang perlu dipantau berikutnya adalah apakah dalam tiga bulan ke depan sejak surat ini terbit muncul rencana aksi korporasi baru atau perubahan sikap pengendali soal kepemilikannya, karena perseroan sendiri menyebut belum ada rencana sampai jangka waktu tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupst-cbmf-4-desember-ditunda-jadwal-baru-belum-ditetapkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPST CBMF 4 Desember [Ditunda]: Jadwal Baru Belum Ditetapkan",
+  "deck": "RUPST CBMF untuk tahun buku 2023, 2024, dan 2025 yang dijadwalkan 4 Desember 2026 ditunda tanpa jadwal pengganti yang pasti.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:06:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CBMF_E019_31251048-48f1-468e-83c7-163460ecadda-20261203180700.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBMF",
+  "tags": [
+   "CBMF",
+   "RUPST",
+   "Tata Kelola Perusahaan",
+   "Cahaya Bintang Medan"
+  ],
+  "body": [
+   "PT Cahaya Bintang Medan Tbk (CBMF) menunda penyelenggaraan Rapat Umum Pemegang Saham Tahunan (RUPST) untuk tiga tahun buku sekaligus, yaitu tahun buku 2023, 2024, dan 2025. Ketiga rapat itu semula dijadwalkan digelar berurutan pada Jumat, 4 Desember 2026, di Antasari Place, Jl. Pangeran Antasari No. 45, Cilandak Barat, Jakarta Selatan, dengan rincian RUPST tahun buku 2023 pukul 09.00-10.00 WIB, tahun buku 2024 pukul 10.00-11.00 WIB, dan tahun buku 2025 pukul 11.00-12.00 WIB.",
+   "Dalam keterbukaan informasi yang ditandatangani Andre William atas nama perusahaan, CBMF menyebut penundaan dilakukan karena masih ada kebutuhan menyelesaikan persiapan dokumen administrasi RUPS. Perusahaan belum menetapkan tanggal dan waktu RUPST pengganti, dan menyatakan akan menyampaikannya kepada Otoritas Jasa Keuangan (OJK) serta mengumumkannya kepada pemegang saham dan masyarakat sesuai aturan yang berlaku.",
+   "Sebagai konsekuensi penundaan ini, Perseroan akan menerbitkan ralat pemanggilan dan memanggil ulang RUPST sesuai Pasal 19 ayat (1) dan (2) juncto Pasal 17 POJK Nomor 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka. Perusahaan juga akan berkoordinasi dengan PT Kustodian Sentral Efek Indonesia (KSEI) selaku penyedia layanan e-RUPS, dan mengumumkan jadwal baru melalui situs web perusahaan, situs Bursa Efek Indonesia, serta situs KSEI."
+  ],
+  "fotoAdegan": "Workers sanding wooden furniture frames inside a furniture workshop, sawdust floating in daylight through tall windows",
+  "takeaway": "Laporan ini condong negatif bagi emiten, sebab penundaan diumumkan sehari sebelum RUPST untuk tiga tahun buku sekaligus seharusnya digelar, dan perusahaan belum punya jadwal pengganti yang pasti. Yang tersentuh bukan angka laporan keuangan secara langsung, melainkan kepastian tata kelola: RUPST adalah forum tempat pemegang saham mengesahkan laporan keuangan tahunan, memutuskan pembagian dividen jika ada, dan mengangkat jajaran direksi serta komisaris, sehingga tertundanya tiga RUPST sekaligus berarti laporan keuangan tahun 2023 hingga 2025 juga belum mendapat persetujuan resmi dari pemegang saham. Yang perlu dipantau berikutnya adalah tanggal RUPST pengganti yang dijanjikan perusahaan akan diumumkan ke OJK, Bursa Efek Indonesia, dan KSEI, karena dokumen ini sendiri belum mencantumkan tanggal barunya.",
+  "sentimen": "negatif",
   "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
@@ -778,6 +998,39 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong positif bagi Sentul City karena pendapatan dan laba bersihnya tumbuh dua digit tinggi dengan basis penjualan properti yang konkret, bukan sekadar rencana atau proyeksi. Pos kinerja yang tersentuh adalah laba bersih, yaitu sisa keuntungan setelah semua beban dan pajak dibayar, yang naik 67,5 persen menjadi Rp124,2 miliar, jauh lebih cepat dari kenaikan laba bruto sebesar 31 persen, tanda perusahaan juga berhasil menekan beban operasional atau bunga. Pelaku pasar perlu mencermati apakah pertumbuhan penjualan lahan dan rumah ini bisa dipertahankan, mengingat segmen itu masih jauh lebih besar dari pendapatan berulang dari hotel dan pengelolaan kota yang sifatnya lebih stabil. Yang akan menentukan arah selanjutnya adalah realisasi peluncuran cluster Uptown Park yang ditargetkan kuartal I 2027 serta kelanjutan pengajuan status Proyek Strategis Nasional untuk kawasan Bio Town, karena status itu bisa membuka akses pembiayaan dan insentif tambahan bagi proyek kesehatan tersebut.",
   "sentimen": "positif",
   "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "private-placement-gtra-189-4-juta-saham-rups-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Private Placement GTRA 189,4 Juta Saham: [RUPS] 7 Desember",
+  "deck": "GTRA menjadwalkan RUPS pemegang saham independen pada 7 Desember 2026 untuk menyetujui penerbitan hingga 189,4 juta saham baru guna melunasi utang.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T16:27:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_GTRA_E019_ca6abbd1-8160-47ca-8b2b-f71854d28471-20261203162716.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTRA",
+  "tags": [
+   "GTRA",
+   "Private Placement",
+   "PMTHMETD",
+   "RUPS Independen"
+  ],
+  "body": [
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) menyampaikan perubahan dan tambahan informasi atas rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) yang sebelumnya sudah diumumkan pada 29 Oktober 2026. Perusahaan berencana menerbitkan saham baru sebanyak-banyaknya 189.437.500 lembar dengan nilai nominal Rp100 per saham, atau setara sebanyak-banyaknya 10 persen dari total saham yang sudah beredar saat ini sebanyak 1.894.375.000 lembar. Pembayaran atas saham baru itu dilakukan secara tunai, dan dananya akan dipakai untuk mengurangi utang perusahaan melalui pelunasan liabilitas. Rencana ini baru bisa berjalan setelah mendapat persetujuan dalam RUPS yang dihadiri pemegang saham independen, yang dijadwalkan pada 7 Desember 2026.",
+   "Berdasarkan daftar pemegang saham per 30 September 2026, GTRA dikuasai oleh Ronny Senjaya yang menjabat Direktur Utama, dengan total kepemilikan 40 persen, terdiri dari 5,05 persen langsung dan 34,95 persen tidak langsung lewat PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, dua perusahaan yang masing-masing tercatat memegang 34,95 persen saham GTRA. Komisaris Utama Ardi Supriyadi memegang 5,05 persen saham, sementara sisanya, 20 persen, dipegang publik dengan porsi masing-masing di bawah 5 persen. Jika seluruh saham baru PMTHMETD terserap, porsi saham publik yang beredar bebas akan turun dari 20 persen menjadi 18,18 persen, namun jumlah lembar sahamnya tetap 378.875.000 karena yang berubah hanya porsinya terhadap total saham yang membesar. GTRA menyatakan belum pernah melakukan PMTHMETD sebelumnya, baik untuk perbaikan posisi keuangan maupun tujuan lain seperti program kepemilikan saham karyawan.",
+   "Rencana penambahan modal ini muncul di tengah utang GTRA yang tumbuh jauh lebih cepat dibanding modalnya. Jumlah liabilitas perusahaan naik dari Rp669,48 miliar pada akhir 2024 menjadi Rp856,25 miliar pada akhir 2025, lalu melonjak menjadi Rp1,3 triliun per Juni 2026. Sementara itu, ekuitas hanya naik dari Rp320,41 miliar menjadi Rp386,55 miliar lalu Rp441,25 miliar pada periode yang sama. Total aset GTRA pada paruh pertama 2026 tercatat Rp1,74 triliun, naik dari Rp1,24 triliun pada akhir 2025."
+  ],
+  "fotoAdegan": "Rows of cargo trucks parked in an industrial logistics yard at dawn, workers checking cargo straps before departure",
+  "takeaway": "Laporan ini netral bagi GTRA: niatnya mengurangi utang lewat tambahan modal memang masuk akal, tapi dampak akhirnya ke pemegang saham lama belum bisa dipastikan karena harga saham baru dan pihak yang akan mengambilnya tidak diungkap di dokumen ini. Dana yang masuk akan menambah ekuitas perusahaan dan memperbaiki rasio utang terhadap modal, yang memang perlu dibenahi karena utang GTRA tumbuh jauh lebih cepat daripada modalnya sejak 2024. Di sisi lain, penerbitan saham baru sampai 10 persen tanpa hak memesan efek terlebih dahulu berarti pemegang saham lama tidak diberi kesempatan pertama membeli, dan laba perusahaan nantinya dibagi ke jumlah saham yang lebih banyak sehingga laba per saham bisa terdilusi. Yang perlu dipantau adalah hasil RUPS pemegang saham independen pada 7 Desember 2026, serta harga dan pihak penerima saham baru yang biasanya baru diumumkan setelah RUPS itu.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "RUPS pemegang saham independen menyetujui rencana PMTHMETD"
+   }
+  ]
  },
  {
   "slug": "mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027",
@@ -35585,8 +35838,8 @@ var ARTICLES = [
  {
   "slug": "pdpp-panggil-rupslb-ubah-susunan-dewan-komisaris",
   "category": "Aksi Korporasi",
-  "title": "PDPP Panggil RUPSLB Ubah Susunan [Dewan Komisaris]",
-  "deck": "RUPSLB PT Primadaya Plastisindo digelar 2 Desember 2026 untuk mengganti susunan Dewan Komisaris, pemegang saham per 9 November berhak hadir.",
+  "title": "RUPSLB PDPP 2 Desember: Komisaris Lim Kim Guan [Mundur]",
+  "deck": "RUPSLB PT Primadaya Plastisindo Tbk (PDPP) pada 2 Desember 2026 menyetujui pengunduran diri Komisaris Lim Kim Guan, menyisakan Tirto Angesty dan Musa Chandra di Dewan Komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T12:27:37",
@@ -35600,13 +35853,24 @@ var ARTICLES = [
    "Primadaya Plastisindo"
   ],
   "body": [
-   "PT Primadaya Plastisindo Tbk (PDPP) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 2 Desember 2026, pukul 10.00 WIB di Ruang Rapat Gedung B, Jl. Raya Pasar Kemis No. 84, Sindang Jaya, Tangerang. Agenda rapat hanya satu, yaitu perubahan susunan anggota Dewan Komisaris Perseroan. Perseroan merujuk agenda ini pada Pasal 17 ayat 6 juncto Pasal 20 ayat 8 Anggaran Dasar, yang menyatakan bahwa anggota direksi dan dewan komisaris diangkat serta diberhentikan melalui RUPS. Dokumen pemanggilan ini belum menyebut nama calon yang akan masuk atau komisaris mana yang akan diganti.",
-   "Pemegang saham yang berhak hadir atau diwakili adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Senin, 9 November 2026 pukul 16.00 WIB untuk saham di luar penitipan kolektif, atau yang tercatat di pemegang rekening maupun bank kustodian KSEI pada tanggal dan jam yang sama untuk saham dalam penitipan kolektif. Rapat digelar secara hybrid: kehadiran fisik dibatasi maksimal lima pemegang saham atau kuasanya berdasarkan prinsip siapa cepat dia dapat, sedangkan kehadiran elektronik dilayani lewat fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia.",
-   "Ada sejumlah tenggat yang perlu diperhatikan pemegang saham. Pemberitahuan kehadiran fisik harus dikirim lewat email paling lambat Senin, 23 November 2026 pukul 17.00 WIB. Surat kuasa tertulis di luar sistem eASY.KSEI, lengkap dengan dokumen pendukung, harus disampaikan ke email Perseroan dan dokumen aslinya tiba di kantor Perseroan di alamat yang sama, ditujukan kepada Corporate Secretary, paling lambat Jumat, 27 November 2026. Sementara deklarasi kehadiran atau pemberian suara lewat eASY.KSEI ditutup Senin, 30 November 2026 pukul 12.00 WIB. Perseroan juga menganjurkan pemegang saham memberi kuasa kepada Biro Administrasi Efek, PT Sinartama Gunita, dengan memilih tipe kuasa independent representative dan menentukan sendiri pilihan suara untuk agenda rapat."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Primadaya Plastisindo Tbk (PDPP) yang digelar Rabu, 2 Desember 2026, menyetujui pengunduran diri Lim Kim Guan dari jabatan Komisaris Perseroan, berlaku efektif sejak rapat ditutup. Keputusan ini disetujui bulat oleh pemegang saham yang hadir, yang mewakili 2.102.513.004 saham atau 68,68 persen dari 3.061.341.438 total saham berhak suara Perseroan. Tidak ada suara menolak maupun abstain.",
+   "Dengan keputusan itu, susunan pengurus Perseroan yang berlaku sejak penutupan rapat sampai Rapat Umum Pemegang Saham Tahunan 2027 adalah: Direksi tetap diisi Kennie Angesty sebagai Direktur Utama dan Yu Lin Chan sebagai Direktur, sementara Dewan Komisaris kini hanya berisi dua orang, yaitu Tirto Angesty sebagai Komisaris Utama dan Musa Chandra sebagai Komisaris Independen. Kursi yang ditinggalkan Lim Kim Guan tidak diisi pengganti dalam rapat ini.",
+   "Rapat ini merupakan kelanjutan dari pemanggilan RUPSLB yang disampaikan Perseroan sebelumnya, dengan agenda tunggal perubahan susunan anggota Dewan Komisaris berdasarkan Pasal 17 ayat 6 juncto Pasal 20 ayat 8 Anggaran Dasar Perseroan. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per 9 November 2026.",
+   "Menurut risalah rapat, pertemuan berlangsung singkat di Ruang Rapat Gedung B, Jalan Raya Pasar Kemis Nomor 84, Sindang Jaya, Tangerang, dipimpin oleh Kennie Angesty selaku Direktur Utama. Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat, dan keputusan diambil secara musyawarah untuk mufakat."
   ],
   "fotoAdegan": "Empty modern corporate meeting room with a long table and rows of chairs arranged for a formal shareholder gathering, soft daylight",
-  "takeaway": "Laporan ini netral bagi emiten karena isinya sebatas prosedur formal pemanggilan rapat, belum ada nama calon komisaris atau alasan penggantian yang bisa dinilai baik atau buruk bagi Perseroan. Pergantian anggota Dewan Komisaris tidak langsung mengubah angka di laporan keuangan seperti ekuitas atau laba per saham, tapi tetap dipantau pasar karena komisaris bertugas mengawasi kinerja direksi dan ikut menyetujui keputusan penting seperti pembagian dividen atau rencana ekspansi, jadi siapa yang mengisi kursi itu memengaruhi arah pengawasan perusahaan ke depan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 2 Desember 2026, termasuk nama dan susunan lengkap Dewan Komisaris yang baru setelah rapat selesai, serta kemungkinan keterbukaan informasi lanjutan dari Perseroan begitu keputusan diambil.",
-  "sentimen": "netral"
+  "takeaway": "Keputusan ini netral bagi Perseroan karena RUPSLB hanya menyetujui pengunduran diri satu komisaris tanpa menyebut alasan atau membawa informasi finansial baru, jadi belum ada sinyal yang bisa dibaca positif maupun negatif bagi kinerja usaha. Pergantian ini tidak mengubah angka di laporan keuangan seperti ekuitas, arus kas, atau laba per saham, tapi tetap relevan karena Dewan Komisaris bertugas mengawasi direksi, dan sekarang kursi itu hanya diisi dua orang, Tirto Angesty dan Musa Chandra, setelah posisi Lim Kim Guan tidak diisi penggantinya. Yang perlu dipantau berikutnya adalah apakah Perseroan akan menambah anggota Dewan Komisaris sebelum Rapat Umum Pemegang Saham Tahunan 2027, karena susunan hasil RUPSLB ini berlaku sampai RUPST tahun itu digelar.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T16:07:33",
+    "ringkas": "RUPSLB PDPP 2 Desember menyetujui pengunduran diri Komisaris Lim Kim Guan, menyisakan Tirto Angesty dan Musa Chandra di Dewan Komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PDPP_E013_bf1c6068-8f50-4559-885e-14e707551bab-20261203160735.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-03T16:07:33",
+  "peristiwa": "rups"
  },
  {
   "slug": "atla-komisaris-rudi-sutantra-lepas-10-juta-saham-lewat-repo",

@@ -23,6 +23,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
  },
  {
+  "slug": "rupslb-tama-7-desember-divestasi-aset-dibatalkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TAMA 7 Desember: [Divestasi] Aset Dibatalkan",
+  "deck": "TAMA membatalkan rencana divestasi dua properti investasi yang sempat jadi agenda RUPSLB, setelah ekuitas dan modal kerja bersihnya tercatat negatif per 30 Juni 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAMA",
+   "RUPSLB",
+   "Divestasi Aset",
+   "Ekuitas Negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_9998121e-0d5e-494d-8247-8d495116277f-20261203212110.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
   "category": "Aksi Korporasi",
   "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
@@ -166,6 +182,102 @@ var ARTICLES = [
    "rebranding"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_64f208d9-813c-4851-ad68-2cea9d74941d-20261203184427.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ctra-volatilitas-transaksi-30-november-nihil-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "CTRA Volatilitas Transaksi 30 November: [Nihil] Info Material Baru",
+  "deck": "BEI minta penjelasan atas lonjakan volume transaksi saham CTRA pada 30 November 2026; Ciputra menyatakan tidak ada informasi material baru yang belum diungkap.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CTRA",
+   "Ciputra Development",
+   "BEI",
+   "volatilitas transaksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CTRA_E023A_e0e639df-149d-45b9-a33d-79fbd3f64b68-20261203183636.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-depo-8-desember-laba-bersih-naik-16-4",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DEPO 8 Desember: [Laba Bersih] Naik 16,4%",
+  "deck": "Penjualan YTD September 2026 naik tipis 0,1% menjadi Rp2,11 triliun, sementara laba bersih melonjak 16,4% menjadi Rp58,70 miliar seiring penambahan dua toko baru.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEPO",
+   "Public Expose",
+   "kinerja keuangan",
+   "ritel bahan bangunan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DEPO_E003_f15f8c13-f1be-4aea-85cf-8462e80b96ed-20261203181945.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ptpw-11-januari-2027-dps-dicatat-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PTPW 11 Januari 2027: DPS [Dicatat] 17 Desember",
+  "deck": "RUPSLB PTPW digelar 11 Januari 2027 di Tangerang. DPS dicatat 17 Desember 2026, pemanggilan resmi 18 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPW",
+   "RUPSLB",
+   "RUPS",
+   "Pratama Widya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PTPW_E001_7b3a7832-b4b2-4478-b5ff-8d979692e727-20261203181735.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pelunasan-obligasi-biif-rp101-39-miliar-lunas-3-desember",
+  "category": "Aksi Korporasi",
+  "title": "Pelunasan Obligasi BIIF Rp101,39 Miliar: [Lunas] 3 Desember",
+  "deck": "BIIF melunasi pokok Rp100 miliar dan bunga Rp1,39 miliar Obligasi Berkelanjutan IV Tahap II Seri A Ke-4 melalui KSEI pada 3 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIIF",
+   "obligasi",
+   "pelunasan utang",
+   "Maybank Finance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BIIF_E019_5513f8c7-1bd4-4154-9509-9e13e024cadd-20261203181339.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mglv-jawab-bei-soal-volatilitas-saham-psp-tambah-kepemilikan",
+  "category": "Aksi Korporasi",
+  "title": "MGLV Jawab BEI soal Volatilitas Saham: PSP [Tambah] Kepemilikan",
+  "deck": "NexAI Digital Infrastruktur menegaskan tak ada info material baru di balik volatilitas sahamnya, dan mengungkap pengendali menyerap kelebihan saham rights issue.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MGLV",
+   "rights issue",
+   "volatilitas saham",
+   "pemegang saham pengendali"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MGLV_E023A_b9ae7891-0137-46fb-a66b-5f6f248b4af7-20261203181157.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupst-cbmf-4-desember-ditunda-jadwal-baru-belum-ditetapkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPST CBMF 4 Desember [Ditunda]: Jadwal Baru Belum Ditetapkan",
+  "deck": "RUPST CBMF untuk tahun buku 2023, 2024, dan 2025 yang dijadwalkan 4 Desember 2026 ditunda tanpa jadwal pengganti yang pasti.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBMF",
+   "RUPST",
+   "Tata Kelola Perusahaan",
+   "Cahaya Bintang Medan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CBMF_E019_31251048-48f1-468e-83c7-163460ecadda-20261203180700.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -408,6 +520,22 @@ var ARTICLES = [
    "Properti"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BKSL_E019_a34d8509-9830-4d87-bbbd-88d0c24b545a-20261203164348.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "private-placement-gtra-189-4-juta-saham-rups-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Private Placement GTRA 189,4 Juta Saham: [RUPS] 7 Desember",
+  "deck": "GTRA menjadwalkan RUPS pemegang saham independen pada 7 Desember 2026 untuk menyetujui penerbitan hingga 189,4 juta saham baru guna melunasi utang.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTRA",
+   "Private Placement",
+   "PMTHMETD",
+   "RUPS Independen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_GTRA_E019_ca6abbd1-8160-47ca-8b2b-f71854d28471-20261203162716.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6381,140 +6509,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_WIFI_E023A_c3c227cc-0e48-4765-988e-129173ed7803-20261125110656.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "esti-jelaskan-volatilitas-saham-ke-bei-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "ESTI Jelaskan Volatilitas Saham ke BEI: [Tak Ada] Informasi Material",
-  "deck": "BEI minta klarifikasi atas pergerakan harga saham ESTI; perseroan menyatakan tak ada informasi material, rencana aksi korporasi, maupun perubahan pemegang saham utama.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ESTI",
-   "Ever Shine Textile",
-   "UMA",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_ESTI_E023A_c268f6a0-6035-4bb4-bd4d-e807082aa664-20261125110148.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "agii-pelunasan-dana-rp63-3-miliar-untuk-obligasi-sukuk-22-des",
-  "category": "Aksi Korporasi",
-  "title": "AGII: [Pelunasan] Dana Rp63,3 Miliar untuk Obligasi-Sukuk 22 Des",
-  "deck": "PT Samator Indo Gas Tbk (AGII) menyatakan dana sudah siap untuk melunasi obligasi dan sukuk ijarah senilai total Rp63,3 miliar yang jatuh tempo 22 Desember 2026.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGII",
-   "obligasi",
-   "sukuk ijarah",
-   "pelunasan utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_AGII_E019_826e8413-3c82-4f15-b89e-0d86a89b2fee-20261125103605.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-syaratkan-akuisisi-schroder-oleh-manulife",
-  "category": "Pasar Modal",
-  "title": "KPPU [Syaratkan] Akuisisi Schroder oleh Manulife",
-  "deck": "KPPU menggelar sidang penilaian menyeluruh atas pengambilalihan 99 persen saham Schroder Investment Management Indonesia oleh Manulife, setelah ditemukan potensi kenaikan biaya di pasar KPD dan Tapera.",
-  "date": "25 November 2026",
-  "image": "assets/img/bursa-layar.jpg",
-  "tags": [
-   "KPPU",
-   "Manulife",
-   "Schroder",
-   "akuisisi"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-gelar-sidang-perdana-penilaian-menyeluruh-akuisisi-manulife-atas-schroder",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "ri-uni-eropa-teken-cepa-tarif-ekspor-turun-nol-persen",
-  "category": "Global",
-  "title": "RI-Uni Eropa Teken CEPA, Tarif Ekspor Turun [Nol Persen]",
-  "deck": "Indonesia dan Uni Eropa resmi menandatangani I-EU CEPA pada 21 November 2026, membuka akses pasar 449 juta penduduk di 27 negara dengan sebagian besar pos tarif turun jadi nol persen mulai 2027.",
-  "date": "25 November 2026",
-  "image": "assets/img/ri-uni-eropa-teken-cepa-tarif-ekspor-turun-nol-persen.jpg",
-  "imageV": "mwviur5q",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Ekspor",
-   "Tarif Preferensi"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-buka-pasar-449-juta-jiwa-di-uni-eropa",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bni-pertahankan-peringkat-ketiga-di-ara-2025",
-  "category": "Perbankan",
-  "title": "BNI [Pertahankan] Peringkat Ketiga di ARA 2025",
-  "deck": "BNI mempertahankan peringkat ketiga Annual Report Award 2025 kategori BUMN sektor keuangan berpendapatan di atas Rp18 triliun.",
-  "date": "25 November 2026",
-  "image": "assets/img/bni-pertahankan-peringkat-ketiga-di-ara-2025.jpg",
-  "imageV": "mwviurnn",
-  "tags": [
-   "BNI",
-   "ARA 2025",
-   "tata kelola",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480232-bni-pertahankan-prestasi-raih-penghargaan-annual-report-award-2025"
- },
- {
-  "slug": "plts-pertamina-di-kariangau-hemat-rp400-ribu-bulan",
-  "category": "Energi",
-  "title": "PLTS Pertamina di Kariangau [Hemat] Rp400 Ribu/Bulan",
-  "deck": "Program solar panel Desa Energi Berdikari Pertamina di Kariangau memasuki tahun kedua, memangkas biaya listrik warga dan menambah penghasilan dari budidaya ikan serta hidroponik.",
-  "date": "25 November 2026",
-  "image": "assets/img/plts-pertamina-di-kariangau-hemat-rp400-ribu-bulan.jpg",
-  "imageV": "mwv1l2yo",
-  "tags": [
-   "pertamina",
-   "energi surya",
-   "desa energi berdikari",
-   "kariangau"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480183-lewat-energi-surya-pertamina-bantu-warga-kariangau-hemat-biaya-dan-tambah-cuan"
- },
- {
-  "slug": "esdm-cek-langsung-ujung-kulon-tak-ada-tambang",
-  "category": "Energi",
-  "title": "ESDM Cek Langsung Ujung Kulon, [Tak] Ada Tambang",
-  "deck": "Tim ESDM menyusuri Taman Nasional Ujung Kulon dengan kapal dan drone untuk mengecek kabar tambang di kawasan habitat badak jawa, dan tidak menemukan aktivitas pertambangan.",
-  "date": "24 November 2026",
-  "image": "assets/img/esdm-cek-langsung-ujung-kulon-tak-ada-tambang.jpg",
-  "imageV": "mwuwbmwp",
-  "tags": [
-   "ESDM",
-   "Ujung Kulon",
-   "Tambang",
-   "Konservasi"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/susuri-ujung-kulon-dengan-kapal-dan-drone-kementerian-esdm-pastikan-tak-ada-tambang-di-taman-nasional",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "hipmi-perkuat-kaderisasi-pengusaha-muda-lewat-bidang-okk",
-  "category": "Bisnis",
-  "title": "HIPMI Perkuat [Kaderisasi] Pengusaha Muda Lewat Bidang OKK",
-  "deck": "Satrio Rama Widyowicaksono memimpin bidang Organisasi, Kaderisasi, dan Keanggotaan di kepengurusan HIPMI 2026-2029 untuk menata ulang regenerasi pengusaha muda.",
-  "date": "24 November 2026",
-  "image": "assets/img/hipmi-perkuat-kaderisasi-pengusaha-muda-lewat-bidang-okk.jpg",
-  "imageV": "mwuwbnct",
-  "tags": [
-   "HIPMI",
-   "kaderisasi",
-   "pengusaha muda",
-   "organisasi bisnis"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480158-hipmi-perkuat-regenerasi-pengusaha-muda-satrio-rama-pimpin-bidang-okk"
  }
 ];

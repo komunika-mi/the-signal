@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "_swa6yjYIe4",
+  "title": "Presiden Prabowo Hadiri New Asia Forum 2026 di Bali",
+  "category": "Global",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto menghadiri dan meresmikan New Asia Forum 2026 di Nusa Dua, Bali, forum investasi global yang mempertemukan pemimpin negara dan investor.",
+  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena dapat memengaruhi arah investasi asing dan kerja sama ekonomi Indonesia dengan mitra global.",
+  "terbit": "2026-11-27T10:10:46+00:00"
+ },
+ {
   "id": "Q9lN_1OIaWI",
   "title": "BPJS Kesehatan Defisit Rp2 Triliun, PDIP Soroti Program JKN",
   "category": "Makroekonomi",

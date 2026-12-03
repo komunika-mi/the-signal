@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan",
+  "category": "Industri",
+  "title": "Perpres Baru Atur Gerakan [Makan Ikan] Dua Kali Sepekan",
+  "deck": "KKP menindaklanjuti Perpres Nomor 74 Tahun 2026 tentang Gemarikan dengan mengajak masyarakat makan ikan minimal dua kali sepekan, didukung enam program penguatan pasokan ikan nasional.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan.jpg",
+  "imageV": "mx70gz0t",
+  "tags": [
+   "Gemarikan",
+   "KKP",
+   "Perpres 74/2026",
+   "konsumsi ikan"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu-00l7.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "sulsel-deflasi-0-13-kppu-awasi-tarif-bus-jelang-nataru",
+  "category": "Makroekonomi",
+  "title": "Sulsel Deflasi 0,13%, KPPU [Awasi] Tarif Bus Jelang Nataru",
+  "deck": "BPS mencatat Sulawesi Selatan deflasi 0,13 persen pada November 2026, sementara KPPU Makassar mulai mencermati potensi kenaikan tarif bus menjelang Natal dan Tahun Baru.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/terminal-bus.jpg",
+  "tags": [
+   "KPPU",
+   "tarif bus",
+   "deflasi Sulsel",
+   "Nataru"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-makassar-cermati-potensi-kenaikan-tarif-bus-jelang-nataru",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "pasar-lada-global-diprediksi-tumbuh-2-33-per-tahun-hingga-2034",
+  "category": "Industri",
+  "title": "Pasar Lada Global Diprediksi Tumbuh [2,33]% per Tahun hingga 2034",
+  "deck": "Indonesia memperkuat daya saing lada nasional saat Pertemuan Tahunan IPC Ke-54 digelar di Bali, di tengah proyeksi pasar lada dunia tumbuh 2,33 persen per tahun hingga 2034.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/pasar-lada-global-diprediksi-tumbuh-2-33-per-tahun-hingga-2034.jpg",
+  "imageV": "mx70h2nz",
+  "tags": [
+   "lada",
+   "IPC",
+   "Kemendag",
+   "ekspor rempah"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/peningkatan-daya-saing-kunci-manfaatkan-pertumbuhan-pasar-lada-global-233-persen",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "bbtn-rampungkan-transfer-aset-kredit-smbci-final-rp7-47-triliun",
   "category": "Aksi Korporasi",
   "title": "BBTN Rampungkan Transfer Aset Kredit SMBCI, [Final] Rp7,47 Triliun",
@@ -19,6 +71,18 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBTN_E019_f1d2d892-9575-4542-828e-e41d140898a8-20261203093231.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tipis-ke-rp2-505-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.505.000/Gram",
+  "deck": "Harga emas batangan Antam naik Rp10.000 menjadi Rp2.505.000 per gram pada 3 Desember 2026, sementara harga buyback tercatat Rp2.171.000 per gram.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-505-000-gram.jpg",
+  "imageV": "mx70h2z1",
+  "tags": [],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481676-harga-emas-antam-hari-ini-3-desember-2026-naik-tipis-jadi-rp2505000-per-gram"
  },
  {
   "slug": "tifa-dapat-pinjaman-us-10-juta-dari-kdb-transaksi-afiliasi",
@@ -5676,7 +5740,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
   "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/terminal-bus.jpg",
+  "image": "assets/img/jembatan-desa.jpg",
   "tags": [
    "IEU-CEPA",
    "diplomasi ekonomi",
@@ -6449,69 +6513,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BPFI_E019_fb04623c-0123-4afa-a7a8-f6ec4fdce2bf-20261124145941.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-gpra-rp40-miliar-beli-maksimal-333-3-juta-saham",
-  "category": "Aksi Korporasi",
-  "title": "Buyback GPRA Rp40 Miliar: [Beli] Maksimal 333,3 Juta Saham",
-  "deck": "GPRA berencana membeli kembali maksimal 333,33 juta saham atau 7,79% saham beredar senilai hingga Rp40 miliar, periode 23 November 2026 sampai 23 Februari 2027.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GPRA",
-   "buyback saham",
-   "Perdana Gapura Prima",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_GPRA_E006_bdc70493-5f8f-4a90-ad78-7fc078a35300-20261124142543.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ades-presiden-komisaris-mundur-efektif-usai-rupslb-16-des",
-  "category": "Aksi Korporasi",
-  "title": "ADES: Presiden Komisaris Mundur, [Efektif] Usai RUPSLB 16 Des",
-  "deck": "Hanjaya Limanto mundur dari jabatan Presiden Komisaris ADES per 20 November 2026, efektif setelah disetujui RUPSLB 16 Desember 2026.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADES",
-   "pengunduran diri komisaris",
-   "RUPSLB",
-   "tata kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ADES_E019_fd3f6952-6af3-4509-adff-7200c6754714-20261124141948.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-fasw-27-nov-laba-9m-2026-rp230-miliar-balik-untung",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose FASW: [Suspensi] Berlanjut, Free Float di Bawah 1%",
-  "deck": "Hasil Public Expose FASW 27 November mengungkap saham masih disuspensi karena free float di bawah 1%, sementara CAPEX 2027 diproyeksikan hampir Rp1 triliun.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FASW",
-   "Public Expose",
-   "Suspensi Saham",
-   "Free Float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_FASW_E003_1a77e247-2334-4fa9-ab85-b5fdef2705c6-20261124130821.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "indonesia-inggris-jajaki-perjanjian-dagang-komprehensif",
-  "category": "Global",
-  "title": "Indonesia-Inggris Jajaki [Perjanjian] Dagang Komprehensif",
-  "deck": "Indonesia mendorong perjanjian dagang komprehensif dengan Inggris menjelang berakhirnya fasilitas tarif preferensi UK-DCTS pada 2027.",
-  "date": "24 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "Indonesia-Inggris",
-   "Perdagangan",
-   "Airlangga Hartarto",
-   "UK-DCTS"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7245/menko-airlangga-tegaskan-komitmen-indonesia-untuk-memperkuat-kemitraan-ekonomi-dengan-inggris",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

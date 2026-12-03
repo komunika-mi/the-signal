@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "_swa6yjYIe4",
+  "title": "Presiden Prabowo Hadiri New Asia Forum 2026 di Bali",
+  "category": "Global",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto menghadiri dan meresmikan New Asia Forum 2026 di Nusa Dua, Bali, forum investasi global yang mempertemukan pemimpin negara dan investor.",
+  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena dapat memengaruhi arah investasi asing dan kerja sama ekonomi Indonesia dengan mitra global."
+ },
+ {
   "id": "Q9lN_1OIaWI",
   "title": "BPJS Kesehatan Defisit Rp2 Triliun, PDIP Soroti Program JKN",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "Industri film Indonesia disebut tumbuh pesat, dengan jumlah penonton yang bersaing bahkan mengungguli film Hollywood serta produksi tahunan mencapai ratusan judul.",
   "takeaway": "Pertumbuhan industri film menunjukkan perkembangan ekonomi kreatif yang relevan untuk dipantau pembaca ekonomi."
- },
- {
-  "id": "G6P2DFZv3rc",
-  "title": "Danantara Catat Laba Bersih Rp259,6 Triliun pada 2025",
-  "category": "BUMN",
-  "program": "tvOneNews",
-  "summary": "Badan Pengelola Investasi Daya Anagata Nusantara (Danantara) membukukan laba bersih Rp259,6 triliun sepanjang 2025, seperti dipaparkan CEO Danantara Rosan Roeslani dalam laporan kinerja tahunan.",
-  "takeaway": "Kinerja keuangan Danantara penting dipantau karena lembaga ini mengelola investasi strategis milik negara."
  }
 ];

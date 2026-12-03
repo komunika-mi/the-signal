@@ -3,6 +3,66 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-tama-7-desember-penambahan-usaha-transaksi-101-77-aset",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TAMA 7 Desember: [Penambahan Usaha] Transaksi 101,77% Aset",
+  "deck": "TAMA menanggapi surat OJK soal rencana menambah usaha holding dan ISP, mengakui ekuitasnya negatif dan nilai transaksi capai 101,77% dari total aset.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T23:34:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_470a8b41-da81-4643-b94e-4e2024370efa-20261203233442.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAMA",
+  "tags": [
+   "TAMA",
+   "RUPSLB",
+   "ekuitas negatif",
+   "ISP"
+  ],
+  "body": [
+   "PT Lancartama Sejati Tbk (TAMA) menyampaikan tanggapan resmi kepada Otoritas Jasa Keuangan (OJK) terkait revisi Keterbukaan Informasi atas rencana penambahan dua kegiatan usaha baru, yaitu aktivitas perusahaan induk atau holding company (KBLI 64210) dan penyedia jasa akses internet atau ISP (KBLI 61104). Rencana ini akan dimintakan persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada 7 Desember 2026. Dalam suratnya, Perseroan mengonfirmasi bahwa berdasarkan laporan keuangan per 30 Juni 2026, modal kerja bersih dan ekuitasnya negatif, sehingga secara aturan sebenarnya tidak lagi diwajibkan meminta persetujuan RUPS untuk transaksi semacam ini. Namun Perseroan tetap memilih meminta persetujuan pemegang saham karena nilai transaksi penambahan usaha ini tergolong signifikan, yakni 101,77 persen dari total aset Perseroan.",
+   "Perseroan menyebut pengendali dan pemilik manfaat akhirnya adalah Alex Widjaja, yang juga menjabat Direktur Utama. Susunan pemegang saham per laporan Biro Administrasi Efek per 30 September 2026 menunjukkan PT Lancartama Tirta Anggara menguasai 50,33 persen saham, Kathrin Widjaja 12,27 persen, Verah Wahyudi S. Wong 10,06 persen, Alex Widjaja sendiri hanya memegang 100 lembar saham atau nol persen, dan sisanya 27,34 persen dimiliki publik. Total modal disetor Perseroan tercatat 1.200.000.696 lembar saham dengan nilai nominal Rp25 per saham, atau setara sekitar Rp30 miliar. Studi kelayakan atas dua rencana usaha baru itu disusun terpisah oleh Kantor Jasa Penilai Publik Syarif, Endang dan Rekan, ditandatangani penilai Endang Sunardi, dengan tanggal penilaian 30 Juni 2026 dan laporan diterbitkan 27 November 2026. Untuk usaha holding, Perseroan baru membutuhkan Nomor Induk Berusaha dan belum menetapkan target investasi atau mitra tertentu, sementara untuk usaha ISP masih diperlukan izin penyelenggaraan jasa telekomunikasi serta Surat Keterangan Laik Operasi.",
+   "OJK juga meminta Perseroan mengumumkan ulang revisi Keterbukaan Informasi ini melalui media resmi paling lambat dua hari kerja sebelum RUPS dilaksanakan, serta menyerahkan bukti pengumuman tersebut kepada OJK. OJK menegaskan bahwa sebelum kewajiban itu dipenuhi, Perseroan belum dapat menyelenggarakan RUPS dengan agenda penambahan kegiatan usaha tersebut. Perseroan menyatakan tidak ada negative covenant yang membatasi pembagian dividen maupun keberatan dari pihak lain terkait rencana ini hingga saat surat diterbitkan."
+  ],
+  "fotoAdegan": "Technicians installing fiber optic cables into a server rack, dim blue indicator lights, close-up on cabling work",
+  "takeaway": "Laporan ini condong negatif, karena Perseroan sendiri mengonfirmasi modal kerja bersih dan ekuitasnya negatif per 30 Juni 2026, sekaligus mengakui nilai transaksi penambahan usaha ini mencapai 101,77 persen dari total asetnya, porsi yang sangat besar untuk perusahaan dengan kondisi keuangan yang sudah rapuh. Ekuitas negatif berarti total utang Perseroan sudah melebihi seluruh asetnya, sehingga kalau dibubarkan hari ini pemegang saham tidak akan mendapat sisa apa pun; kondisi inilah yang justru membebaskan Perseroan dari wajib meminta persetujuan RUPS untuk transaksi sebesar ini, tapi manajemen memilih tetap meminta persetujuan pemegang saham. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 7 Desember 2026, serta apakah Perseroan berhasil memenuhi syarat OJK untuk mengumumkan ulang revisi keterbukaan informasi ini setidaknya dua hari kerja sebelumnya, sebab tanpa itu OJK menegaskan rapat dengan agenda penambahan usaha ini belum bisa digelar.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "RUPSLB membahas persetujuan penambahan kegiatan usaha holding dan ISP"
+   }
+  ]
+ },
+ {
+  "slug": "mdia-jawab-bursa-tak-ada-fakta-material-di-balik-volatilitas",
+  "category": "Aksi Korporasi",
+  "title": "MDIA Jawab Bursa: Tak Ada Fakta Material di Balik [Volatilitas]",
+  "deck": "Intermedia Capital (MDIA) menegaskan tidak ada informasi material, rencana aksi korporasi, maupun rencana pemegang saham utama dan pengendali di balik volatilitas transaksi sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T23:23:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MDIA_E023A_7d12fbd0-f9ef-4959-8edf-efb3b5a862e9-20261203232358.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDIA",
+  "tags": [
+   "MDIA",
+   "Intermedia Capital",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Intermedia Capital Tbk. (MDIA) menyampaikan jawaban resmi atas surat permintaan penjelasan dari Bursa Efek Indonesia terkait volatilitas transaksi efek perusahaan, melalui surat bernomor 0063/CORSEC/MDIA/XII/2026 yang ditandatangani Andrew Santoni Hutasoit. Dalam surat itu, Bursa mengajukan tujuh pertanyaan standar, dan perusahaan menjawab bahwa sepanjang pengetahuannya tidak ada informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik menurut Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E.",
+   "Perusahaan juga menyatakan tidak mengetahui adanya aktivitas pelaporan kepemilikan saham tertentu sesuai POJK Nomor 4 Tahun 2024 tentang laporan kepemilikan saham perusahaan terbuka. Untuk rencana ke depan, MDIA memastikan tidak ada tindakan korporasi yang akan berdampak pada status pencatatan sahamnya di Bursa dalam tiga bulan mendatang. Jika nantinya ada aksi korporasi yang diputuskan atau diwajibkan, perusahaan berjanji akan menginformasikannya sesuai aturan yang berlaku.",
+   "Soal rencana pemegang saham, Corporate Secretary MDIA menyampaikan bahwa setelah menanyakan langsung, baik pemegang saham utama maupun pemegang saham pengendali perusahaan menyatakan belum memiliki rencana mengambil keputusan atau tindakan terkait kepemilikan saham mereka di MDIA sampai saat ini."
+  ],
+  "fotoAdegan": "Jakarta financial district skyscrapers under daylight, pedestrians crossing a busy street near a stock exchange building",
+  "takeaway": "Laporan ini netral bagi emiten, sebab isinya hanya membantah ada informasi atau rencana korporasi tersembunyi, bukan mengabarkan perubahan apa pun pada bisnis perusahaan. Yang disentuh bukan pos keuangan seperti ekuitas atau laba per saham, melainkan transparansi kepemilikan: pemegang saham utama dan pemegang saham pengendali (pihak yang punya kendali atas arah keputusan perusahaan) memastikan belum berniat menambah atau mengurangi saham mereka, sehingga hak suara di MDIA diperkirakan tetap sama untuk saat ini. Pelaku pasar memperhatikan pos ini karena perubahan kepemilikan pengendali biasanya jadi sinyal awal soal arah bisnis ke depan. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga saham MDIA mereda setelah penjelasan ini terbit, atau justru Bursa kembali meminta klarifikasi lanjutan jika pergerakan harga masih tidak wajar, mengingat dokumen ini tidak menyebut agenda atau tanggal aksi korporasi konkret ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "indonesia-temukan-cadangan-tanah-jarang-us-200-miliar",
   "category": "Energi",
   "title": "Indonesia Temukan Cadangan Tanah Jarang [US$200 Miliar]",
@@ -30,6 +90,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang sebenarnya berubah bukan cadangan tambang itu sendiri, melainkan sinyal bahwa pemerintah secara eksplisit ingin mengulang resep hilirisasi nikel, yakni mewajibkan bahan mentah diolah di dalam negeri sebelum diekspor, untuk komoditas baru seperti logam tanah jarang, tembaga, dan emas. Bahlil Lahadalia sendiri mencontohkan bagaimana China membatasi ekspor logam tanah jarang mentah sejak 1990-an dan kini menguasai 90 persen pengolahan dunia, sehingga komoditas itu jadi alat tawar dalam hubungan antarnegara. Yang langsung terdampak adalah perusahaan pemegang izin tambang di wilayah konsesi baru tersebut, karena kalau pola nikel diulang, mereka bisa diwajibkan membangun fasilitas pengolahan sendiri alih-alih menjual bahan mentah ke luar negeri, sementara industri yang sudah berjalan, seperti tiga pabrik baterai dan smelter tembaga Freeport di Gresik, dijadikan bukti bahwa strategi ini bisa berhasil. Arah ini akan lebih jelas lewat satu hal konkret yang disebut Bahlil sendiri, yaitu peresmian pabrik baterai keempat di Karawang yang menurutnya akan berlangsung dalam waktu dekat.",
   "imageV": "mx7p2xpj"
+ },
+ {
+  "slug": "uma-smkl-saham-turun-6-53-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA SMKL: Saham Turun 6,53%, [Tak Ada] Fakta Material",
+  "deck": "SMKL menjawab permintaan penjelasan Bursa atas lonjakan transaksi dan penurunan harga sahamnya pada 30 November 2026, menyatakan tidak ada informasi material yang belum diungkapkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T21:34:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMKL_E023A_60b4bc8f-af45-4078-a27a-d1abfb0077e8-20261203213408.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMKL",
+  "tags": [
+   "SMKL",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Satyamitra Kemas Lestari Tbk (SMKL) menjawab surat Bursa Efek Indonesia Nomor S-14909/BEI.PPI/12-2026 tertanggal 1 Desember 2026 yang meminta penjelasan atas lonjakan aktivitas dan penurunan harga sahamnya. Menurut penelaahan Bursa, pada 30 November 2026 volume transaksi saham SMKL melonjak menjadi 1.368.900 saham dengan 225 kali transaksi, dibandingkan hari bursa sebelumnya yang hanya 75.900 saham dengan 24 kali transaksi. Harga saham ditutup di Rp143, turun Rp10 atau 6,53 persen dari penutupan sebelumnya di Rp153.",
+   "Dalam jawaban yang ditandatangani Corporate Secretary Thie David pada 3 Desember 2026, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga sahamnya sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menyebut tidak memiliki informasi penting lain yang belum diungkapkan ke publik, dan tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017.",
+   "Soal rencana ke depan, perseroan memastikan tidak ada rencana tindakan korporasi yang berdampak pada pencatatan sahamnya di Bursa setidaknya untuk tiga bulan mendatang. Corporate Secretary juga mengaku telah mengonfirmasi langsung kepada pemegang saham utama dan pengendali, yang menyatakan tidak memiliki rencana apa pun terhadap kepemilikan sahamnya di SMKL dalam rentang waktu yang sama."
+  ],
+  "fotoAdegan": "Traders moving briskly past a row of blurred stock ticker screens on a busy brokerage floor, distant angle",
+  "takeaway": "Laporan ini netral bagi SMKL: perseroan membantah mengetahui penyebab fundamental di balik anjloknya harga saham, sehingga tidak ada kabar baik atau buruk baru yang terkonfirmasi, hanya kepastian bahwa tidak ada aksi korporasi dalam waktu dekat. Surat semacam ini lahir dari status pemantauan khusus Bursa yang disebut Unusual Market Activity, dipicu saat volume transaksi dan perubahan harga suatu saham melonjak jauh di luar kebiasaan dalam sehari, di sini volume naik lebih dari 18 kali lipat dan harga ambles 6,53 persen hanya dalam satu hari perdagangan. Yang perlu dipantau berikutnya adalah apakah volatilitas serupa berulang dalam beberapa hari ke depan, yang bisa memaksa Bursa meminta penjelasan susulan atau bahkan mempertimbangkan suspensi perdagangan, serta apakah pemegang saham utama dan pengendali benar-benar tidak bergerak selama tiga bulan ke depan seperti yang dijanjikan dalam surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "rupslb-tama-7-desember-divestasi-aset-dibatalkan",
@@ -1058,6 +1145,79 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret adalah jadwal: segmen Bundaran HI-Monas, termasuk dua stasiun baru Thamrin dan Monas, ditarget mulai dipakai publik akhir kuartal III atau IV 2027, setelah pengujian sarana dan prasarana digelar pertengahan tahun itu. Progres fisik proyek ke arah Jakarta Utara ini sudah 70 persen, tapi lanjutannya ke Stasiun Kota baru dikejar selesai 2029, jadi warga di koridor HI-Thamrin-Monas-Kota akan menikmati layanan secara bertahap, bukan sekaligus. Sementara itu rencana jalur baru Timur-Barat yang menghubungkan Bekasi dengan Jakarta Barat masih di tahap pengadaan kontraktor dan lahan, jauh dari tahap konstruksi fisik. Pola ini menunjukkan MRT Jakarta memakai logika satu segmen matang dulu sebelum segmen berikutnya dimulai, dan yang akan memastikan jadwal akhir 2027 ini tidak molor adalah hasil pengujian sarana dan prasarana pada pertengahan 2027 tersebut.",
   "imageV": "mx7egena"
+ },
+ {
+  "slug": "bbkp-hentikan-pub-obligasi-plafon-sisa-rp962-49-miliar-dibatalkan",
+  "category": "Aksi Korporasi",
+  "title": "BBKP Hentikan PUB Obligasi: [Plafon] Sisa Rp962,49 Miliar Dibatalkan",
+  "deck": "Direksi BBKP memutuskan berhenti menghimpun sisa dana Rp962,49 miliar dari dua program obligasi berkelanjutan per 3 Desember 2026, untuk membuka program baru yang lebih fleksibel.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T15:25:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBKP_E019_e95b87f7-02cb-4f72-b9ae-70985641d9e5-20261203152540.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBKP",
+  "tags": [
+   "BBKP",
+   "obligasi korporasi",
+   "KB Bank",
+   "pendanaan"
+  ],
+  "body": [
+   "Direksi PT Bank KB Indonesia Tbk (BBKP) pada 3 Desember 2026 memutuskan untuk tidak melanjutkan penghimpunan dana dari sisa plafon dua program Penawaran Umum Berkelanjutan (PUB), yaitu Obligasi Berkelanjutan II KB Bank Tahun 2025 dan Obligasi Subordinasi Berkelanjutan IV KB Bank Tahun 2025. Pernyataan pendaftaran kedua program ini efektif sejak 30 Juni 2025 dan semestinya masih berlaku hingga 30 Juni 2027.",
+   "Target awal penghimpunan dana dari Obligasi Berkelanjutan II adalah Rp3 triliun, sementara Obligasi Subordinasi Berkelanjutan IV ditargetkan Rp1 triliun. Hingga keputusan ini diambil, BBKP baru menghimpun Rp2,2895 triliun dari Obligasi Berkelanjutan II Tahap I dan Tahap II tahun 2025, serta Rp748 miliar dari Obligasi Subordinasi Berkelanjutan IV Tahap I 2025 dan Tahap II 2026. Artinya, sisa plafon yang batal dihimpun masing-masing sebesar Rp710,49 miliar untuk obligasi biasa dan Rp252 miliar untuk obligasi subordinasi, atau total Rp962,49 miliar.",
+   "Perseroan menyebut keputusan ini diambil dengan pertimbangan strategis untuk membuka program Penawaran Umum Berkelanjutan yang baru, dengan tujuan memaksimalkan fleksibilitas serta potensi perolehan pendanaan sesuai kebutuhan perusahaan ke depan. Manajemen menegaskan penghentian ini tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, maupun kelangsungan usaha bank."
+  ],
+  "fotoAdegan": "Wide shot of a modern bank office building facade in Jakarta's financial district, pedestrians passing by at midday.",
+  "takeaway": "Laporan ini netral bagi BBKP. Bank membatalkan penarikan sisa jatah utang obligasi yang belum terpakai, tapi itu bukan tanda tekanan keuangan, karena manajemen menyebut keputusan ini tidak mengganggu operasional maupun kondisi keuangan bank, dan utang yang sudah ditarik sebelumnya tidak berubah. Yang tersentuh adalah rencana utang bank ke depan: obligasi dan obligasi subordinasi ini adalah surat utang yang dananya dipakai membiayai kegiatan bank, jadi pembatalan sisa jatahnya memengaruhi berapa dana segar yang bisa dihimpun lewat utang dan berapa bunga yang nantinya dibayar bank, bukan jumlah saham atau laba per saham pemegang saham. Yang perlu dipantau berikutnya adalah kapan dan dengan syarat apa BBKP membuka program utang baru untuk menggantikan sisa jatah Rp962,49 miliar yang dibatalkan ini, apalagi setelah laporan public expose 25 November lalu menyebut rasio kecukupan modal inti bank turun ke 8,47 persen, sehingga kemudahan bank mencari pendanaan baru jadi hal yang pantas diperhatikan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "waran-terstruktur-dr-seri-42-berakhir-21-des-delisting-22-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR Seri 42 [Berakhir] 21 Des, Delisting 22 Des",
+  "deck": "RHB Sekuritas (DR) umumkan waran terstruktur seri ke-42 berakhir 21 Desember 2026 dan delisting 22 Desember, mencakup 14 saham acuan dari AADI hingga PTRO.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T15:16:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DR_E019_a58386c7-8c68-4d11-8c0f-0cfcc3c0e9e4-20261203151654.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "Waran Terstruktur",
+   "RHB Sekuritas",
+   "Delisting"
+  ],
+  "body": [
+   "PT RHB Sekuritas Indonesia, emiten berkode DR, mengumumkan jadwal berakhirnya waran terstruktur penerbitan ke-42 yang pertama kali tercatat di bursa pada 11 September 2026. Hari dan jam terakhir waran ini diperdagangkan adalah Rabu, 16 Desember 2026 pukul 16.00 WIB. Perdagangannya kemudian dihentikan sejak Kamis, 17 Desember 2026 sampai tanggal jatuh tempo, yaitu Senin, 21 Desember 2026 pukul 09.00 WIB. Sehari setelah jatuh tempo, pada Selasa, 22 Desember 2026 pukul 09.00 WIB, waran ini resmi dihapus dari daftar efek bursa.",
+   "Waran terstruktur ini berjenis Call Warrant yang hanya diselesaikan secara tunai, bukan dengan penyerahan saham. Pada tanggal pelaksanaan, penyelesaiannya otomatis: jika harga penyelesaian saham acuan lebih tinggi dari harga pelaksanaan yang sudah ditetapkan, pemegang waran menerima selisihnya secara tunai, dibagi rasio pelaksanaan, dan dibayarkan RHB selaku penerbit paling lambat tiga hari bursa setelah 21 Desember 2026. Sebaliknya, jika harga penyelesaian sama dengan atau lebih rendah dari harga pelaksanaan, waran langsung berakhir tanpa nilai dan pemegang tidak perlu membayar apa pun.",
+   "Ada 14 saham acuan dalam seri ke-42 ini, masing-masing dengan harga pelaksanaan dan rasio pelaksanaannya sendiri: AADI (kode waran AADIDRCZ6A) harga 14.600 rasio 45, ADMR (ADMRDRCZ6A) harga 2.200 rasio 10, ADRO (ADRODRCZ6A) harga 3.350 rasio 23, AKRA (AKRADRCZ6A) harga 1.830 rasio 15, AMRT (AMRTDRCZ6A) harga 1.775 rasio 10, ANTM (ANTMDRCZ6A) harga 4.570 rasio 16, BFIN (BFINDRCZ6A) harga 1.129 rasio 9,5679, BRPT (BRPTDRCZ6A) harga 2.300 rasio 15, BUKA (BUKADRCZ6A) harga 144 rasio 2, CPIN (CPINDRCZ6A) harga 4.250 rasio 20, CTRA (CTRADRCZ6A) harga 890 rasio 6, LSIP (LSIPDRCZ6A) harga 2.210 rasio 10, MBMA (MBMADRCZ6A) harga 700 rasio 6, dan PTRO (PTRODRCZ6A) harga 7.050 rasio 30.",
+   "Setelah tanggal pelaksanaan, dan selama tidak ada gangguan penyelesaian, KSEI akan mendistribusikan dana yang diterima dari KPEI ke rekening partisipan pemegang waran sesuai ketentuan yang berlaku di KSEI. Pengumuman ini ditandatangani secara elektronik oleh Triana Anggraeni atas nama RHB Sekuritas Indonesia."
+  ],
+  "fotoAdegan": "Modern glass office towers in Jakarta's SCBD business district reflecting sunset light, viewed from street level",
+  "takeaway": "Pengumuman ini netral bagi RHB Sekuritas Indonesia selaku penerbit waran, karena jatuh tempo dan jadwalnya memang sudah ditetapkan sejak penerbitan pada 11 September 2026, bukan keputusan bisnis baru yang diambil sekarang. Yang tersentuh adalah arus kas RHB sebagai penerbit, yaitu uang yang harus keluar atau masuk dari kegiatan usahanya: jika pada 21 Desember 2026 harga 14 saham acuan, dari AADI sampai PTRO, berada di atas harga pelaksanaan yang sudah dipatok, RHB wajib membayar selisihnya secara tunai ke pemegang waran, tapi jika sebaliknya waran itu berakhir tanpa nilai dan RHB tidak menanggung kewajiban apa pun. Yang perlu dipantau adalah harga penyelesaian 14 saham acuan itu pada tanggal pelaksanaan 21 Desember 2026 pukul 09.00 WIB, karena itulah yang menentukan apakah RHB harus mencairkan dana penyelesaian dalam tiga hari bursa berikutnya, sebelum waran ini resmi didelisting pada 22 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Hari dan jam terakhir perdagangan waran terstruktur seri 42"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Penghentian perdagangan waran terstruktur seri 42"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal pelaksanaan (jatuh tempo) waran terstruktur seri 42"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Delisting waran terstruktur seri 42 dari bursa"
+   }
+  ]
  },
  {
   "slug": "kppu-dalami-dugaan-telat-notifikasi-akuisisi-mandala-multifinance",

@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-tama-7-desember-penambahan-usaha-transaksi-101-77-aset",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TAMA 7 Desember: [Penambahan Usaha] Transaksi 101,77% Aset",
+  "deck": "TAMA menanggapi surat OJK soal rencana menambah usaha holding dan ISP, mengakui ekuitasnya negatif dan nilai transaksi capai 101,77% dari total aset.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAMA",
+   "RUPSLB",
+   "ekuitas negatif",
+   "ISP"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_470a8b41-da81-4643-b94e-4e2024370efa-20261203233442.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mdia-jawab-bursa-tak-ada-fakta-material-di-balik-volatilitas",
+  "category": "Aksi Korporasi",
+  "title": "MDIA Jawab Bursa: Tak Ada Fakta Material di Balik [Volatilitas]",
+  "deck": "Intermedia Capital (MDIA) menegaskan tidak ada informasi material, rencana aksi korporasi, maupun rencana pemegang saham utama dan pengendali di balik volatilitas transaksi sahamnya.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDIA",
+   "Intermedia Capital",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MDIA_E023A_7d12fbd0-f9ef-4959-8edf-efb3b5a862e9-20261203232358.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "indonesia-temukan-cadangan-tanah-jarang-us-200-miliar",
   "category": "Energi",
   "title": "Indonesia Temukan Cadangan Tanah Jarang [US$200 Miliar]",
@@ -21,6 +53,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/temukan-cadangan-logam-tanah-jarang-lebih-dari-usd200-miliar-indonesia-bidik-kekuatan-industri-global",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "uma-smkl-saham-turun-6-53-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA SMKL: Saham Turun 6,53%, [Tak Ada] Fakta Material",
+  "deck": "SMKL menjawab permintaan penjelasan Bursa atas lonjakan transaksi dan penurunan harga sahamnya pada 30 November 2026, menyatakan tidak ada informasi material yang belum diungkapkan.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMKL",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMKL_E023A_60b4bc8f-af45-4078-a27a-d1abfb0077e8-20261203213408.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "rupslb-tama-7-desember-divestasi-aset-dibatalkan",
@@ -554,6 +602,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481755-mrt-jakarta-targetkan-rute-bundaran-himonas-dapat-dinikmati-publik-pada-2027"
+ },
+ {
+  "slug": "bbkp-hentikan-pub-obligasi-plafon-sisa-rp962-49-miliar-dibatalkan",
+  "category": "Aksi Korporasi",
+  "title": "BBKP Hentikan PUB Obligasi: [Plafon] Sisa Rp962,49 Miliar Dibatalkan",
+  "deck": "Direksi BBKP memutuskan berhenti menghimpun sisa dana Rp962,49 miliar dari dua program obligasi berkelanjutan per 3 Desember 2026, untuk membuka program baru yang lebih fleksibel.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBKP",
+   "obligasi korporasi",
+   "KB Bank",
+   "pendanaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBKP_E019_e95b87f7-02cb-4f72-b9ae-70985641d9e5-20261203152540.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-terstruktur-dr-seri-42-berakhir-21-des-delisting-22-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR Seri 42 [Berakhir] 21 Des, Delisting 22 Des",
+  "deck": "RHB Sekuritas (DR) umumkan waran terstruktur seri ke-42 berakhir 21 Desember 2026 dan delisting 22 Desember, mencakup 14 saham acuan dari AADI hingga PTRO.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "Waran Terstruktur",
+   "RHB Sekuritas",
+   "Delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DR_E019_a58386c7-8c68-4d11-8c0f-0cfcc3c0e9e4-20261203151654.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "kppu-dalami-dugaan-telat-notifikasi-akuisisi-mandala-multifinance",
@@ -6428,86 +6508,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_TALF_E023A_513b6109-296c-4565-971f-2a206759b70c-20261125143026.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-opms-beli-ruko-komisaris-rp3-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi OPMS Rp3,7 Miliar: [Rampung] 27 November",
-  "deck": "OPMS merealisasikan pembelian ruko milik Komisaris Utama Sumardi Wijaya senilai Rp3,7 miliar pada 27 November 2026, sehari dari jadwal semula, sesuai harga wajar dua penilai independen.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OPMS",
-   "transaksi afiliasi",
-   "Sumardi Wijaya",
-   "ruko"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_OPMS_E025A_fab68654-e243-4fe0-a332-0d6c27e260a1-20261125132139.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-vast-rp1-64-per-saham-cair-21-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim VAST Rp1,64 per Saham, [Cair] 21 Desember",
-  "deck": "VAST akan membagikan dividen interim Rp1,64 per saham atau total Rp5 miliar dari laba kuartal III 2026, dibayar 21 Desember 2026.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VAST",
-   "dividen interim",
-   "Vastland Indonesia",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_VAST_E007_9dc99495-03e6-4fa0-ab40-b39f6c3ca86d-20261125132054.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smsm-terima-dividen-rp34-125-miliar-dari-anak-usaha-pjm",
-  "category": "Aksi Korporasi",
-  "title": "SMSM Terima [Dividen] Rp34,125 Miliar dari Anak Usaha PJM",
-  "deck": "Selamat Sempurna mencatat pendapatan dividen interim ketiga tahun buku 2026 senilai Rp34,125 miliar dari anak usahanya, PT Panata Jaya Mandiri.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMSM",
-   "dividen",
-   "Panata Jaya Mandiri",
-   "entitas anak"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_SMSM_E019_a1a3c5d8-1ced-4320-adf4-90128515e2c7-20261125131841.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-uni-eropa-teken-ieu-cepa-berlaku-2027",
-  "category": "Makroekonomi",
-  "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
-  "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
-  "date": "25 November 2026",
-  "image": "assets/img/jalan-raya-padat.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "diplomasi ekonomi",
-   "investasi",
-   "pertumbuhan ekonomi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7247/wamenko-dradjad-dorong-penguatan-diplomasi-ekonomi-untuk-memperluas-peluang-kerja-sama-indonesia",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "wifi-jawab-bursa-isb-sgk-terafiliasi-transaksi-bukan-repo",
-  "category": "Aksi Korporasi",
-  "title": "WIFI Jawab Bursa: ISB-SGK Terafiliasi, Transaksi Bukan [Repo]",
-  "deck": "Solusi Sinergi Digital menjelaskan ke BEI bahwa jual beli 1,42 miliar saham WIFI oleh ISB dan SGK pada harga sama bukan skema repo atau perjanjian beli kembali.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIFI",
-   "Solusi Sinergi Digital",
-   "BEI",
-   "pemegang saham terafiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_WIFI_E023A_c3c227cc-0e48-4765-988e-129173ed7803-20261125110656.pdf",
   "sourceLabel": "IDX"
  }
 ];

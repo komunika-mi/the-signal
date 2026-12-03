@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "1LlOyuhNbyo",
+  "title": "Platform Ojek Online Lokal Tanpa Potongan Komisi Per-Perjalanan",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Sebuah platform ojek online lokal disebut tidak mengenakan potongan komisi per perjalanan kepada pengemudi, berbeda dari model bisnis platform ride-hailing pada umumnya.",
+  "takeaway": "Isu potongan komisi menjadi perhatian dalam ekonomi digital karena menyangkut langsung pendapatan dan kesejahteraan pengemudi ojek online."
+ },
+ {
+  "id": "OR_KpgXomlk",
+  "title": "Sandiaga Uno Jadi Pembicara di Event 1T Summit",
+  "category": "Global",
+  "program": "Kabar Merah Putih",
+  "summary": "Sandiaga Uno menjadi pembicara di 1T Summit 2026 bertema The New Race for Global Capital in Southeast Asia di Ho Chi Minh City, Vietnam, pada 3 Desember 2026.",
+  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena membahas persaingan menarik aliran modal global ke kawasan Asia Tenggara."
+ },
+ {
   "id": "oYpknhCj2TQ",
   "title": "Presiden Prabowo Bidik Investasi US$30 Miliar di New Asia Forum",
   "category": "Makroekonomi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "Bappenas menyebut industri film sebagai penggerak utama pertumbuhan ekonomi kreatif, didukung lonjakan penonton dan produksi film nasional.",
   "takeaway": "Perspektif pemerintah soal kontribusi sektor film terhadap ekonomi kreatif penting bagi pembaca yang mengikuti kebijakan industri."
- },
- {
-  "id": "NWyGs2YEkCo",
-  "title": "Kemenpar Rilis Data Dampak Ekonomi Konser Musik",
-  "category": "Industri",
-  "program": "Indonesia Business Forum",
-  "summary": "Kementerian Pariwisata memaparkan data dampak ekonomi konser musik internasional, memicu diskusi soal akurasinya dibanding kondisi di lapangan.",
-  "takeaway": "Data dampak ekonomi acara pariwisata relevan untuk menilai kontribusi sektor hiburan terhadap ekonomi daerah."
- },
- {
-  "id": "_fcLyJ_3_iY",
-  "title": "Peneliti LPEM UI Soroti Pemerataan Dampak Ekonomi Konser",
-  "category": "Industri",
-  "program": "Indonesia Business Forum",
-  "summary": "Peneliti LPEM UI menilai antusiasme konser musik tinggi, namun pemerataan manfaat ekonominya ke berbagai daerah masih menjadi masalah.",
-  "takeaway": "Analisis lembaga riset ekonomi UI memberi konteks akademis soal pemerataan manfaat ekonomi industri konser."
  }
 ];

@@ -5,6 +5,87 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemenko-rancang-aturan-investasi-kpbpb-karimun-target-2027",
+  "category": "Industri",
+  "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
+  "deck": "Pemerintah membahas rancangan aturan rinci pembangunan KPBPB Karimun yang ditargetkan jadi acuan izin investasi pada 2027, terintegrasi dengan sistem perizinan online dan tata ruang digital.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KPBPB Karimun",
+   "investasi",
+   "Kepulauan Riau",
+   "Kemenko Perekonomian"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7276/perkuat-pengembangan-kawasan-kemenko-perekonomian-bahas-rencana-pembangunan-kpbpb-karimun",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
+  "category": "Makroekonomi",
+  "title": "RI Baru Penuhi [40%] Syarat Aturan Lobi Jelang Aksesi OECD 2028",
+  "deck": "Indonesia menargetkan jadi anggota penuh OECD pada 2028, tapi baru memenuhi 40 persen syarat aturan lobi dan 11 persen penerapannya menurut Kemenko Perekonomian.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/bongkar-muat-truk.jpg",
+  "tags": [
+   "OECD",
+   "regulasi lobi",
+   "reformasi struktural",
+   "antikorupsi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7277/bangun-ekosistem-integritas-menuju-aksesi-oecd-sesmenko-susiwijono-tekankan-pengaturan-lobi-yang-transparan",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
+  "category": "Global",
+  "title": "RI Pacu [Aksesi] OECD, Komite Konsumen Berkunjung Desember",
+  "deck": "Wamendag bertemu pejabat OECD di Paris membahas proses aksesi Indonesia; tim Komite Kebijakan Konsumen OECD dijadwalkan ke Indonesia pada 8-10 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "OECD",
+   "aksesi OECD",
+   "Kementerian Perdagangan",
+   "perlindungan konsumen"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-daya-saing-indonesia-akselerasi-proses-aksesi-oecd",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bi-ubah-limbah-uang-rusak-jadi-listrik-untuk-30-624-rumah",
+  "category": "Moneter",
+  "title": "BI Ubah Limbah Uang Rusak Jadi Listrik untuk [30.624] Rumah",
+  "deck": "Bank Indonesia mengolah limbah uang rusak menjadi listrik bersama PLN, dengan hasil yang disebut cukup memasok sekitar 30.624 rumah tangga di lima pembangkit.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/konpers-bank.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "Limbah Uang",
+   "PLN",
+   "Energi Terbarukan"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826326.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027",
+  "category": "BUMN",
+  "title": "MRT Jakarta Target Bundaran HI-Monas [Beroperasi] 2027",
+  "deck": "PT MRT Jakarta menargetkan rute Bundaran HI-Monas, lengkap dengan Stasiun Thamrin dan Monas, bisa dipakai publik akhir 2027 setelah pengujian pertengahan tahun itu.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027.jpg",
+  "imageV": "mx7egena",
+  "tags": [
+   "mrt jakarta",
+   "bundaran hi",
+   "monas",
+   "infrastruktur transportasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481755-mrt-jakarta-targetkan-rute-bundaran-himonas-dapat-dinikmati-publik-pada-2027"
+ },
+ {
   "slug": "kppu-dalami-dugaan-telat-notifikasi-akuisisi-mandala-multifinance",
   "category": "Bisnis",
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
@@ -106,7 +187,7 @@ var ARTICLES = [
   "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
   "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
   "date": "3 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "KPPU",
    "Covidien",
@@ -1060,7 +1141,7 @@ var ARTICLES = [
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
   "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
   "date": "2 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "Indonesia-AS",
    "Perdagangan",
@@ -1225,7 +1306,7 @@ var ARTICLES = [
   "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
   "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
   "date": "2 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "OECD",
    "Perlindungan Konsumen",
@@ -2036,7 +2117,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -2524,7 +2605,7 @@ var ARTICLES = [
   "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
   "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
   "date": "30 November 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "CPO",
    "Kakao",
@@ -5363,7 +5444,7 @@ var ARTICLES = [
   "title": "Delegasi Animasi Indonesia ke [SIGGRAPH] Asia 2026 Malaysia",
   "deck": "Kemendag memfasilitasi enam pelaku industri animasi tampil di SIGGRAPH Asia 2026 di Kuala Lumpur, 1-5 Desember, sembari menyorot ekspor jasa gim dan animasi RI yang terus tumbuh sejak 2019.",
   "date": "25 November 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "SIGGRAPH Asia 2026",
    "ekspor animasi",
@@ -5411,7 +5492,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh 5,47%, Pemerintah Incar [6%] di 2027",
   "deck": "Kemenko Perekonomian melaporkan pertumbuhan ekonomi triwulan III 2026 capai 5,47 persen, sembari memasang target 6 persen pada 2027 lewat empat strategi.",
   "date": "25 November 2026",
-  "image": "assets/img/bongkar-muat-truk.jpg",
+  "image": "assets/img/jembatan-desa.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "Kemenko Perekonomian",
@@ -5660,7 +5741,7 @@ var ARTICLES = [
   "title": "Indonesia dan OECD Rilis Laporan Industri [Semikonduktor]",
   "deck": "Kemenko Perekonomian dan OECD meluncurkan laporan asesmen ekosistem semikonduktor Indonesia, berisi rekomendasi kebijakan menjelang proses aksesi RI ke organisasi tersebut.",
   "date": "25 November 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "semikonduktor",
    "OECD",
@@ -5933,7 +6014,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Teken IEU-CEPA, Berlaku [2027]",
   "deck": "Wamenko Dradjad membekali calon duta besar dengan data ekonomi terbaru dan progres IEU-CEPA yang diteken di Brussels, menjelang berlaku Januari 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/jembatan-desa.jpg",
+  "image": "assets/img/jalan-raya-padat.jpg",
   "tags": [
    "IEU-CEPA",
    "diplomasi ekonomi",
@@ -6327,7 +6408,7 @@ var ARTICLES = [
   "title": "RI Kejar Keanggotaan [OECD], Sekjen Cormann ke Jakarta",
   "deck": "Sekretaris Jenderal OECD Mathias Cormann berkunjung ke Jakarta 25-26 November untuk mengecek proses aksesi Indonesia yang kini memasuki pembahasan teknis di 25 bidang.",
   "date": "24 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
+  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
   "tags": [
    "OECD",
    "Aksesi OECD",
@@ -6434,85 +6515,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480085-kemenko-polkam-dan-telkom-perkuat-kesiapan-keamanan-digital-hadapi-era-kuantum"
- },
- {
-  "slug": "post-direktur-utama-kini-m-iskandar-kunaefi-gantikan-daud-joseph",
-  "category": "Aksi Korporasi",
-  "title": "POST: [Direktur Utama] Kini M. Iskandar Kunaefi Gantikan Daud Joseph",
-  "deck": "Pos Indonesia merombak direksi dan komisaris sepanjang 2026: Daud Joseph mundur dari Direktur Utama pada Juni, digantikan M. Iskandar Kunaefi sejak 15 Juli 2026.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "Pos Indonesia",
-   "Direksi",
-   "Dewan Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_POST_E036_811703be-ce9b-4aaa-9e29-08b2956b536c-20261124165253.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tama-ekuitas-negatif-rupslb-7-desember-agenda-divestasi-ke-pnm",
-  "category": "Aksi Korporasi",
-  "title": "TAMA: Ekuitas Negatif, RUPSLB 7 Desember [Agenda] Divestasi ke PNM",
-  "deck": "TAMA menjelaskan ke BEI: ekuitas negatif Rp62,54 miliar, utang pemegang saham naik ke Rp142,23 miliar, RUPSLB 7 Desember putuskan divestasi Rp84,22 miliar ke PNM.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAMA",
-   "RUPSLB",
-   "divestasi aset",
-   "utang pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_TAMA_E023A_fb372ce7-d49b-45a5-a028-5e612bbeac96-20261124165048.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jast-klarifikasi-tak-ada-info-material-di-balik-volatilitas",
-  "category": "Aksi Korporasi",
-  "title": "JAST [Klarifikasi]: Tak Ada Info Material di Balik Volatilitas",
-  "deck": "JAST menjawab permintaan penjelasan Bursa soal lonjakan transaksi sahamnya, menyatakan tak ada info material dan pemegang saham utama belum berencana mengubah kepemilikan.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JAST",
-   "Jasnita Telekomindo",
-   "UMA Bursa",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_JAST_E023A_a60f0aea-c256-46c1-b666-2949eb6aba94-20261124164913.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ades-16-desember-stock-split-rasio-1-10-diusulkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ADES 16 Desember: [Stock Split] Rasio 1:10 Diusulkan",
-  "deck": "Direksi ADES memanggil RUPSLB 16 Desember 2026 dengan agenda stock split 1:10 dan perubahan komisaris; saham beredar bakal naik dari 589,9 juta jadi 5,9 miliar lembar.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADES",
-   "RUPSLB",
-   "stock split",
-   "Akasha Wira International"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ADES_E019_69d3abf9-2745-407e-9564-bf2816952ac4-20261124164358.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-dlta-19-nov-laba-naik-5-9-ekuitas-4-7",
-  "category": "Aksi Korporasi",
-  "title": "[Public Expose] DLTA 19 Nov: Laba Naik 5,9%, Ekuitas -4,7%",
-  "deck": "Public Expose DLTA 19 November mengungkap penjualan naik 16,6% jadi Rp564,6 miliar, laba bersih naik 5,9%, tapi ekuitas turun 4,7%.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DLTA",
-   "Delta Djakarta",
-   "Public Expose",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_DLTA_E003_215c890c-ddfb-45e2-a0f8-d59128795996-20261124163952.pdf",
-  "sourceLabel": "IDX"
  }
 ];

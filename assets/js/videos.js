@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "1LlOyuhNbyo",
+  "title": "Platform Ojek Online Lokal Tanpa Potongan Komisi Per-Perjalanan",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Sebuah platform ojek online lokal disebut tidak mengenakan potongan komisi per perjalanan kepada pengemudi, berbeda dari model bisnis platform ride-hailing pada umumnya.",
+  "takeaway": "Isu potongan komisi menjadi perhatian dalam ekonomi digital karena menyangkut langsung pendapatan dan kesejahteraan pengemudi ojek online.",
+  "terbit": "2026-12-03T09:11:30+00:00"
+ },
+ {
+  "id": "OR_KpgXomlk",
+  "title": "Sandiaga Uno Jadi Pembicara di Event 1T Summit",
+  "category": "Global",
+  "program": "Kabar Merah Putih",
+  "summary": "Sandiaga Uno menjadi pembicara di 1T Summit 2026 bertema The New Race for Global Capital in Southeast Asia di Ho Chi Minh City, Vietnam, pada 3 Desember 2026.",
+  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena membahas persaingan menarik aliran modal global ke kawasan Asia Tenggara.",
+  "terbit": "2026-12-03T09:09:46+00:00"
+ },
+ {
   "id": "oYpknhCj2TQ",
   "title": "Presiden Prabowo Bidik Investasi US$30 Miliar di New Asia Forum",
   "category": "Makroekonomi",

@@ -2,6 +2,42 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "oYpknhCj2TQ",
+  "title": "Presiden Prabowo Bidik Investasi US$30 Miliar di New Asia Forum",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menegaskan tekad Indonesia menjadi negara mandiri dengan membidik komitmen investasi hingga US$30 miliar dalam ajang New Asia Forum 2026 di Bali.",
+  "takeaway": "Target investasi sebesar ini layak disimak karena menyangkut arah kebijakan dan daya tarik investasi asing ke Indonesia.",
+  "terbit": "2026-12-03T04:52:07+00:00"
+ },
+ {
+  "id": "hpjKXJt0who",
+  "title": "Presiden Prabowo Paparkan Progres Koperasi Merah Putih",
+  "category": "UMKM",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto memaparkan perkembangan program Koperasi Desa Merah Putih di New Asia Forum 2026, dengan target 25 ribu koperasi beroperasi pada akhir tahun ini.",
+  "takeaway": "Target jumlah koperasi desa ini menjadi indikator perkembangan ekonomi berbasis UMKM di tingkat desa.",
+  "terbit": "2026-12-03T04:36:25+00:00"
+ },
+ {
+  "id": "pbs4WJrtwps",
+  "title": "Presiden Prabowo: Danantara Catat Profit dalam Satu Tahun",
+  "category": "BUMN",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyebut sejumlah BUMN di bawah Danantara mengalami kenaikan laba hingga ratusan persen, termasuk perusahaan tambang timah.",
+  "takeaway": "Kinerja Danantara penting diikuti karena menyangkut pengelolaan aset negara dan profitabilitas BUMN.",
+  "terbit": "2026-12-03T04:30:30+00:00"
+ },
+ {
+  "id": "J6iM0Xtm4Ho",
+  "title": "Presiden Prabowo Bahas MBG dan Penghapusan Regulasi Petani",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto memaparkan perjalanan program makan bergizi gratis serta rencana menghapus regulasi yang menghambat petani di hadapan investor dalam New Asia Forum 2026.",
+  "takeaway": "Rencana deregulasi bagi petani berpotensi berdampak langsung pada rantai pasok dan biaya produksi pangan.",
+  "terbit": "2026-12-03T03:54:15+00:00"
+ },
+ {
   "id": "_swa6yjYIe4",
   "title": "Presiden Prabowo Hadiri New Asia Forum 2026 di Bali",
   "category": "Global",

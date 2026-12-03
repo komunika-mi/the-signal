@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-periksa-dugaan-diskriminasi-distributor-benang-bedah-covidien",
+  "category": "Industri",
+  "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
+  "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KPPU",
+   "Covidien",
+   "Persaingan Usaha",
+   "Distribusi Alat Kesehatan"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-sidangkan-dugaan-perjanjian-tertutup-dan-diskriminasi-benang-bedah-covidien",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "telkom-dan-telkomsel-terima-lhp-pemeriksaan-bpk",
+  "category": "BUMN",
+  "title": "Telkom dan Telkomsel Terima [LHP] Pemeriksaan BPK",
+  "deck": "Telkom dan Telkomsel menerima Laporan Hasil Pemeriksaan kinerja dari BPK RI untuk semester II 2025, bagian dari pengawasan negara atas tata kelola BUMN telekomunikasi.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/telkom-dan-telkomsel-terima-lhp-pemeriksaan-bpk.jpg",
+  "imageV": "mx73h8te",
+  "tags": [
+   "Telkom",
+   "Telkomsel",
+   "BPK RI",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481699-terima-lhp-bpk-telkomgroup-perkuat-komitmen-tata-kelola-dan-kinerja-perusahaan"
+ },
+ {
   "slug": "perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan",
   "category": "Industri",
   "title": "Perpres Baru Atur Gerakan [Makan Ikan] Dua Kali Sepekan",
@@ -2331,7 +2364,7 @@ var ARTICLES = [
   "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
   "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
   "date": "30 November 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "CPO",
    "Kakao",
@@ -5170,7 +5203,7 @@ var ARTICLES = [
   "title": "Delegasi Animasi Indonesia ke [SIGGRAPH] Asia 2026 Malaysia",
   "deck": "Kemendag memfasilitasi enam pelaku industri animasi tampil di SIGGRAPH Asia 2026 di Kuala Lumpur, 1-5 Desember, sembari menyorot ekspor jasa gim dan animasi RI yang terus tumbuh sejak 2019.",
   "date": "25 November 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "SIGGRAPH Asia 2026",
    "ekspor animasi",
@@ -5467,7 +5500,7 @@ var ARTICLES = [
   "title": "Indonesia dan OECD Rilis Laporan Industri [Semikonduktor]",
   "deck": "Kemenko Perekonomian dan OECD meluncurkan laporan asesmen ekosistem semikonduktor Indonesia, berisi rekomendasi kebijakan menjelang proses aksesi RI ke organisasi tersebut.",
   "date": "25 November 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "semikonduktor",
    "OECD",
@@ -6480,38 +6513,6 @@ var ARTICLES = [
    "KBLI 2025"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BESS_E002_8f17d499-040e-4fa4-bd9f-5150369e7053-20261124151222.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tcid-liandhajani-jadi-komisaris-independen-baru-19-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "TCID: Liandhajani Jadi [Komisaris Independen] Baru, 19 November 2026",
-  "deck": "RUPS Mandom Indonesia menyetujui Liandhajani sebagai komisaris independen baru, efektif 19 November 2026, menambah jumlah komisaris independen jadi tiga dari dua sebelumnya.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TCID",
-   "Mandom Indonesia",
-   "komisaris independen",
-   "perubahan pengurus"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_TCID_E036_77a88aae-d248-4cbe-b07f-b46d3ba181bf-20261124150553.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bpfi-direktur-jasin-hermawan-mundur-tunggu-rupslb",
-  "category": "Aksi Korporasi",
-  "title": "BPFI: Direktur Jasin Hermawan [Mundur], Tunggu RUPSLB",
-  "deck": "Direktur PT Woori Finance Indonesia Tbk (BPFI), Jasin Hermawan, mengajukan pengunduran diri pada 24 November 2026, efektif setelah disahkan RUPSLB.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BPFI",
-   "Woori Finance Indonesia",
-   "pergantian direksi",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BPFI_E019_fb04623c-0123-4afa-a7a8-f6ec4fdce2bf-20261124145941.pdf",
   "sourceLabel": "IDX"
  }
 ];

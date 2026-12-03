@@ -4,6 +4,38 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "oYpknhCj2TQ",
+  "title": "Presiden Prabowo Bidik Investasi US$30 Miliar di New Asia Forum",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menegaskan tekad Indonesia menjadi negara mandiri dengan membidik komitmen investasi hingga US$30 miliar dalam ajang New Asia Forum 2026 di Bali.",
+  "takeaway": "Target investasi sebesar ini layak disimak karena menyangkut arah kebijakan dan daya tarik investasi asing ke Indonesia."
+ },
+ {
+  "id": "hpjKXJt0who",
+  "title": "Presiden Prabowo Paparkan Progres Koperasi Merah Putih",
+  "category": "UMKM",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto memaparkan perkembangan program Koperasi Desa Merah Putih di New Asia Forum 2026, dengan target 25 ribu koperasi beroperasi pada akhir tahun ini.",
+  "takeaway": "Target jumlah koperasi desa ini menjadi indikator perkembangan ekonomi berbasis UMKM di tingkat desa."
+ },
+ {
+  "id": "pbs4WJrtwps",
+  "title": "Presiden Prabowo: Danantara Catat Profit dalam Satu Tahun",
+  "category": "BUMN",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyebut sejumlah BUMN di bawah Danantara mengalami kenaikan laba hingga ratusan persen, termasuk perusahaan tambang timah.",
+  "takeaway": "Kinerja Danantara penting diikuti karena menyangkut pengelolaan aset negara dan profitabilitas BUMN."
+ },
+ {
+  "id": "J6iM0Xtm4Ho",
+  "title": "Presiden Prabowo Bahas MBG dan Penghapusan Regulasi Petani",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto memaparkan perjalanan program makan bergizi gratis serta rencana menghapus regulasi yang menghambat petani di hadapan investor dalam New Asia Forum 2026.",
+  "takeaway": "Rencana deregulasi bagi petani berpotensi berdampak langsung pada rantai pasok dan biaya produksi pangan."
+ },
+ {
   "id": "_swa6yjYIe4",
   "title": "Presiden Prabowo Hadiri New Asia Forum 2026 di Bali",
   "category": "Global",
@@ -450,37 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "Peneliti LPEM UI menilai antusiasme konser musik tinggi, namun pemerataan manfaat ekonominya ke berbagai daerah masih menjadi masalah.",
   "takeaway": "Analisis lembaga riset ekonomi UI memberi konteks akademis soal pemerataan manfaat ekonomi industri konser."
- },
- {
-  "id": "I21x6-11Ozc",
-  "title": "Promotor Musik dan Kemenpar Beda Pandangan Soal Dukungan Konser",
-  "category": "Bisnis",
-  "program": "Indonesia Business Forum",
-  "summary": "Promotor musik dan juru bicara Kementerian Pariwisata berbeda pandangan soal bentuk dukungan pemerintah bagi penyelenggaraan konser musik internasional.",
-  "takeaway": "Perdebatan ini menggambarkan dinamika kebijakan pemerintah dalam mendukung industri ekonomi kreatif berbasis konser."
- },
- {
-  "id": "LsYjBhmERpY",
-  "title": "Promotor Musik Kritik Kesiapan Kemenpar Kelola Industri Konser",
-  "category": "Bisnis",
-  "program": "Indonesia Business Forum",
-  "summary": "Promotor musik menilai Kementerian Pariwisata belum optimal mengurus sektor perhotelan, apalagi mengelola industri konser musik internasional.",
-  "takeaway": "Kritik pelaku usaha terhadap tata kelola sektor pariwisata penting bagi pembaca yang mengamati iklim bisnis industri kreatif."
- },
- {
-  "id": "qWUFuVqn0XM",
-  "title": "Kemandirian Energi Prioritas Pemerintahan Presiden Prabowo",
-  "category": "Energi",
-  "program": "Kabar Utama",
-  "summary": "Kepala Badan Komunikasi Pemerintah, Syahganda Nainggolan, menegaskan kemandirian energi menjadi salah satu prioritas utama pemerintahan Presiden Prabowo dalam Forum Energi Nasional 2026 di Jakarta.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan energi nasional yang berdampak pada investasi dan ketahanan pasokan dalam negeri."
- },
- {
-  "id": "MS1d21A-1nA",
-  "title": "Industri Film Nasional Bangkit, Saingi Dominasi Hollywood",
-  "category": "Industri",
-  "program": "Indonesia Business Forum",
-  "summary": "Industri film Indonesia disebut tumbuh pesat, dengan jumlah penonton yang bersaing bahkan mengungguli film Hollywood serta produksi tahunan mencapai ratusan judul.",
-  "takeaway": "Pertumbuhan industri film menunjukkan perkembangan ekonomi kreatif yang relevan untuk dipantau pembaca ekonomi."
  }
 ];

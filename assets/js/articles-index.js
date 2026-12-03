@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
+  "deck": "WEGE menggelar Public Expose Tahunan 8 Desember 2026, memaparkan rencana divestasi tiga aset dan kontrak baru yang naik 29,5% jadi Rp790,17 miliar.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WEGE",
+   "Public Expose",
+   "divestasi aset",
+   "WIKA Gedung"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_WEGE_E003_c22a1c09-fa25-4b6b-920f-d8652522a26e-20261203173014.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smmt-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "SMMT Umumkan Dematerialisasi Saham Warkat, [Tenggat] 5 Mei 2030",
+  "deck": "Golden Eagle Energy (SMMT) meminta pemegang saham bersertifikat fisik mengonversi sahamnya menjadi elektronik lewat PT Adimitra Jasa Korpora, paling lambat 5 Mei 2030.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMMT",
+   "dematerialisasi saham",
+   "OJK",
+   "Golden Eagle Energy"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMMT_E019_6ea67e1d-2e71-4506-82b5-760b644860b8-20261203172031.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-unvr-rp60-per-saham-cair-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim UNVR Rp60 per Saham, [Cair] 29 Desember",
+  "deck": "Direksi dan Komisaris Unilever Indonesia menyetujui dividen interim Rp2,28 triliun atau Rp60 per saham, cum dividen mulai 11 Desember, dibayar 29 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNVR",
+   "dividen interim",
+   "Unilever Indonesia",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNVR_E007_03684fd8-2b39-4956-8726-0d3a2c2884f0-20261203171541.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-yupi-8-desember-laba-rp449-16-miliar-per-september-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose YUPI 8 Desember: [Laba] Rp449,16 Miliar per September 2026",
+  "deck": "YUPI menjadwalkan Public Expose Tahunan 2026 pada 8 Desember, memaparkan laba periode berjalan Rp449,16 miliar dan lima entitas anak baru di luar negeri.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "YUPI",
+   "Public Expose",
+   "Yupi Indo Jelly Gum",
+   "ekspansi internasional"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_YUPI_E003_86bd92b6-20df-40ca-b4ba-fee686589db2-20261203170951.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "digi-q3-2026-rugi-susut-ke-rp730-juta-ekuitas-tetap-negatif",
+  "category": "Aksi Korporasi",
+  "title": "DIGI Q3 2026: [Rugi] Susut ke Rp730 Juta, Ekuitas Tetap Negatif",
+  "deck": "Rugi bersih DIGI menyusut 73,9 persen menjadi Rp730 juta pada kuartal III 2026, tetapi ekuitas perseroan makin negatif dan kas anjlok 86 persen.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DIGI",
+   "laporan keuangan",
+   "ekuitas negatif",
+   "kelangsungan usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-131924c4-573e-46c5-a4ed-dd4dd4124381-1/FinancialStatement-2026-III-DIGI.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemenko-rancang-aturan-investasi-kpbpb-karimun-target-2027",
   "category": "Industri",
   "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
@@ -67,6 +147,70 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826326.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",
+  "category": "Aksi Korporasi",
+  "title": "BRNA Jawab [UMA] Bursa: Lonjakan 22,77% Tanpa Info Material",
+  "deck": "Harga BRNA melompat Rp115 ke Rp620 pada 1 Desember dengan volume melonjak. Perseroan menyatakan tak ada informasi material yang memicunya.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRNA",
+   "Berlina Tbk",
+   "UMA",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BRNA_E023A_07990106-4d5e-4ff7-abec-a7eca474604d-20261203170011.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sofn-direksi-christopher-presiden-direktur-nobuta-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SOFN [Direksi]: Christopher Presiden Direktur, Nobuta Komisaris",
+  "deck": "SOFN resmi mengangkat Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris, efektif 3 Desember 2026 setelah lolos uji kepatutan OJK.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOFN",
+   "Summit Oto Finance",
+   "Direksi",
+   "Komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SOFN_E019_0b3170a5-8d5c-4b62-8a34-02c7edb51138-20261203165309.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "staa-pemegang-saham-warkat-wajib-dematerialisasi-hingga-2030",
+  "category": "Aksi Korporasi",
+  "title": "STAA: Pemegang Saham Warkat Wajib [Dematerialisasi] hingga 2030",
+  "deck": "STAA mengumumkan pelaksanaan dematerialisasi saham warkat sesuai POJK No. 9/2025, pemegang saham diberi waktu hingga 6 Mei 2030 untuk mengonversi sahamnya.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "STAA",
+   "dematerialisasi saham",
+   "OJK",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_STAA_E019_ad761bc2-ab34-4d5e-825d-69afdcda7da1-20261203164614.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bksl-pendapatan-q3-naik-47-3-rp1-2-t",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BKSL: Pendapatan Q3 Naik 47,3% [Rp1,2 T]",
+  "deck": "Sentul City (BKSL) melaporkan pendapatan Rp1,2 triliun dan laba bersih Rp124,2 miliar hingga kuartal III 2026, masing-masing naik 47,3% dan 67,5% secara tahunan.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BKSL",
+   "Sentul City",
+   "Paparan Publik",
+   "Properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BKSL_E019_a34d8509-9830-4d87-bbbd-88d0c24b545a-20261203164348.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027",
@@ -5059,15 +5203,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-nsss-laba-bersih-9m26-turun-9-5-jadi-rp501-3-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose NSSS: [Laba Bersih] 9M26 Turun 9,5% jadi Rp501,3 M",
-  "deck": "Pendapatan NSSS naik 16,8% pada 9M26 jadi Rp1.742,6 miliar, tapi laba bersih turun 9,5% akibat kenaikan biaya pupuk dan pajak efektif yang lebih tinggi.",
+  "title": "Public Expose NSSS: [Capex] 2027 Rp400 M, Laba 9M26 Turun 9,5%",
+  "deck": "NSSS melaporkan hasil public expose 1 Desember: belanja modal 2027 ditaksir Rp400 miliar, dibiayai kas internal dan pinjaman bank, sementara laba bersih 9M26 tetap turun 9,5%.",
   "date": "26 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "NSSS",
-   "CPO",
-   "kinerja keuangan",
-   "public expose"
+   "Public Expose",
+   "Capex 2027",
+   "CPO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_NSSS_E003_c1676b59-2102-4543-b521-9a610a81717e-20261126161933.pdf",
   "sourceLabel": "IDX"
@@ -5770,15 +5914,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-cmnp-30-nov-ekspansi-tol-rp74-65-triliun",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CMNP 30 Nov: [Ekspansi] Tol Rp74,65 Triliun",
-  "deck": "Materi Public Expose Tahunan CMNP memuat rencana investasi lima proyek tol baru senilai Rp74,65 triliun hingga 2035, didanai Rp28,74 triliun ekuitas dan Rp45,92 triliun utang.",
+  "title": "Public Expose CMNP: Right Issue PUTHMETD III [Ditunda] ke 2027",
+  "deck": "Hasil Public Expose CMNP 30 November mengungkap PUTHMETD III senilai sekitar 2,2 miliar saham ditunda ke 2027, sementara pendanaan proyek tol didukung komitmen bank hingga Rp6 triliun.",
   "date": "25 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CMNP",
    "Public Expose",
-   "Jalan Tol",
-   "Capex"
+   "Right Issue",
+   "Tol"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_CMNP_E003_937635a0-b2fa-4f6f-9fe7-3f04e3b816c1-20261125163422.pdf",
   "sourceLabel": "IDX"
@@ -6369,151 +6513,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BHIT_E019_70ed2b54-b303-456b-94d6-1e9ebbad5ed0-20261124180547.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "nest-klarifikasi-uma-tak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "NEST Klarifikasi [UMA]: Tak Ada Informasi Material Baru",
-  "deck": "PT Esta Indonesia Tbk (NEST) menyatakan tidak ada fakta material baru yang memicu volatilitas sahamnya, menyusul surat permintaan penjelasan BEI tanggal 20 November 2026.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NEST",
-   "UMA",
-   "BEI",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_NEST_E023A_383f3b6f-9ca1-4ccb-8443-a6dcbe157330-20261124180055.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ades-16-desember-komisaris-utama-baru-diusulkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ADES 16 Desember: [Komisaris Utama] Baru Diusulkan",
-  "deck": "ADES mengajukan dua calon Komisaris baru untuk RUPSLB 16 Desember 2026, Julianto diusulkan naik jadi Presiden Komisaris merangkap Komisaris Independen.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADES",
-   "RUPSLB",
-   "Dewan Komisaris",
-   "Akasha Wira International"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ADES_E019_1afc65b0-911f-442b-a739-4a6c97101324-20261124175907.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-kejar-keanggotaan-oecd-sekjen-cormann-ke-jakarta",
-  "category": "Global",
-  "title": "RI Kejar Keanggotaan [OECD], Sekjen Cormann ke Jakarta",
-  "deck": "Sekretaris Jenderal OECD Mathias Cormann berkunjung ke Jakarta 25-26 November untuk mengecek proses aksesi Indonesia yang kini memasuki pembahasan teknis di 25 bidang.",
-  "date": "24 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
-  "tags": [
-   "OECD",
-   "Aksesi OECD",
-   "Kemenko Perekonomian",
-   "Mathias Cormann"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7246/percepat-keanggotaan-penuh-oecd-sekjen-oecd-kunjungi-indonesia",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "itic-refinancing-rp146-24-miliar-ke-bca-lunasi-woori-saudara",
-  "category": "Aksi Korporasi",
-  "title": "ITIC Refinancing Rp146,24 Miliar ke BCA, [Lunasi] Woori Saudara",
-  "deck": "ITIC teken perjanjian kredit baru Rp146,24 miliar dengan BCA, sebagian besar untuk melunasi utang ke Bank Woori Saudara dan sisanya modal kerja.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ITIC",
-   "refinancing",
-   "kredit bank",
-   "transaksi material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ITIC_E019_a08beba9-9e10-493b-ae9e-2f1700cd413a-20261124173952.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "xmgb-unit-penyertaan-berkurang-4-juta-jadi-45-juta-redemption",
-  "category": "Aksi Korporasi",
-  "title": "XMGB: Unit Penyertaan Berkurang 4 Juta Jadi 45 Juta [Redemption]",
-  "deck": "Reksa Dana Majoris Government Bonds ETF Indonesia melaporkan unit beredarnya turun dari 49 juta jadi 45 juta per 24 November 2026, hari kedua berturut-turut unitnya menyusut.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMGB",
-   "ETF",
-   "Reksa Dana Majoris Government Bonds",
-   "unit penyertaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_XMGB_E019_1976d1cd-9d6b-46f8-bf61-a8077954a673-20261124173520.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-rupslb-elty-gagal-kuorum-kehadiran-cuma-4-9",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB Ketiga ELTY 26 Oktober: [Perubahan Anggaran Dasar] Disetujui",
-  "deck": "Setelah dua kali gagal kuorum, RUPSLB ketiga ELTY pada 26 Oktober 2026 memenuhi kuorum yang ditetapkan OJK dan menyetujui perubahan Pasal 3 anggaran dasar soal klasifikasi usaha.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ELTY",
-   "RUPSLB",
-   "Anggaran Dasar",
-   "Bakrieland"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ELTY_E013_704a75ec-f267-435c-a48f-1ca2a99594cf-20261124172446.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ihsg-ditutup-menguat-0-49-persen-ke-5-241-59",
-  "category": "Pasar Modal",
-  "title": "IHSG Ditutup [Menguat] 0,49 Persen ke 5.241,59",
-  "deck": "IHSG naik 0,49 persen ke 5.241,59 ditopang sentimen sektor AI global, sementara MSCI menegaskan proses downgrade status pasar saham Indonesia belum berubah.",
-  "date": "24 November 2026",
-  "image": "assets/img/ihsg-ditutup-menguat-0-49-persen-ke-5-241-59.jpg",
-  "imageV": "mwul721t",
-  "tags": [
-   "IHSG",
-   "MSCI",
-   "saham AI",
-   "bursa Asia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480087-ihsg-sore-ini-ditutup-menguat-049-persen-ke-level-524159-terdorong-sektor-ai"
- },
- {
-  "slug": "dividen-interim-baik-rp1-1-per-saham-cair-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BAIK Rp1,1 per Saham, [Cair] 22 Desember",
-  "deck": "BAIK membagikan dividen interim Rp1,24 miliar atau Rp1,1 per saham dari laba sembilan bulan 2026, dibayar 22 Desember.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAIK",
-   "dividen interim",
-   "aksi korporasi",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BAIK_E007_ab90bfb5-db27-4a97-aaf8-1fcd1351ffec-20261124172327.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemenko-polkam-dan-telkom-garap-keamanan-kuantum",
-  "category": "Teknologi",
-  "title": "Kemenko Polkam dan Telkom Garap Keamanan [Kuantum]",
-  "deck": "Kemenko Polkam, BSSN, Komdigi, OJK, dan lembaga lain menandatangani komitmen bersama Telkom untuk menyiapkan kriptografi tahan kuantum guna melindungi data pemerintah dan keuangan.",
-  "date": "24 November 2026",
-  "image": "assets/img/kemenko-polkam-dan-telkom-garap-keamanan-kuantum.jpg",
-  "imageV": "mwul72fz",
-  "tags": [
-   "keamanan digital",
-   "komputasi kuantum",
-   "Telkom Indonesia",
-   "BSSN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480085-kemenko-polkam-dan-telkom-perkuat-kesiapan-keamanan-digital-hadapi-era-kuantum"
  }
 ];

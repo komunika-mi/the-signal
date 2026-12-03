@@ -3,6 +3,202 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
+  "deck": "WEGE menggelar Public Expose Tahunan 8 Desember 2026, memaparkan rencana divestasi tiga aset dan kontrak baru yang naik 29,5% jadi Rp790,17 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:30:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_WEGE_E003_c22a1c09-fa25-4b6b-920f-d8652522a26e-20261203173014.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WEGE",
+  "tags": [
+   "WEGE",
+   "Public Expose",
+   "divestasi aset",
+   "WIKA Gedung"
+  ],
+  "body": [
+   "PT Wijaya Karya Bangunan Gedung Tbk (WEGE) akan menggelar Public Expose Tahunan 2026 secara daring pada Selasa, 8 Desember 2026, pukul 10.00 hingga 10.45 WIB. Materi yang disampaikan perseroan mencakup profil dan susunan pemegang saham, strategi lini bisnis, rencana divestasi aset, peta jalan ESG, serta produk konstruksi modular. Acara diisi paparan manajemen selama 25 menit, dilanjutkan sesi tanya jawab dengan investor.",
+   "Materi tersebut memuat kembali kinerja keuangan sembilan bulan 2026, dengan pendapatan Rp575,61 miliar, turun 51,0% dibanding periode yang sama tahun lalu, dan rugi neto melebar menjadi Rp108,54 miliar dari Rp50,37 miliar pada 9M2025. Arus kas operasi masih negatif Rp203,23 miliar, meski arus kas keluar neto dari operasi 67,3% lebih kecil dibanding tahun sebelumnya. Di sisi lain, kontrak baru kumulatif perseroan naik 29,5% menjadi Rp790,17 miliar per September 2026, dari Rp610,17 miliar pada Juni 2026, bertambah Rp180 miliar dalam tiga bulan.",
+   "Untuk memperkuat kas, WEGE berencana memonetisasi tiga aset, yaitu Fave Hotel, de Braga Hotel, dan unit kantor di lantai 10 dan 15 Menara MTH. Perseroan menyebut realisasi dan waktu penerimaan kas dari rencana ini masih bergantung pada kajian valuasi, minat pembeli, hak mitra, dan persetujuan terkait. Pada aspek keberlanjutan, WEGE mencatat skor Corporate Sustainability Assessment S&P Global sebesar 70 dari 100 yang diumumkan 9 November 2026, dengan proyek bersertifikasi hijau menyumbang sekitar 49% pendapatan usaha 2025. Per 30 September 2026, Wijaya Karya tetap menjadi pemegang saham utama dengan 69,3% dari total 9.572.000.000 saham beredar, disusul Kokar WIKA 0,7% dan publik 30,0%."
+  ],
+  "fotoAdegan": "Modular housing units being assembled on an open construction yard, workers in safety vests near steel frames, overcast daylight.",
+  "takeaway": "Laporan ini kami nilai netral bagi fundamental WEGE, karena pelemahan kinerja sembilan bulan 2026 sudah lebih dulu diberitakan, sementara isi baru di materi ini, rencana divestasi aset dan kenaikan kontrak baru, masih berupa rencana dan belum terealisasi menjadi kas. Yang perlu dicermati adalah arus kas operasi, yaitu uang tunai yang benar-benar masuk dan keluar dari kegiatan usaha sehari-hari, karena meski membaik dari tahun lalu angkanya masih negatif Rp203,23 miliar, tanda perusahaan belum menghasilkan kas dari operasionalnya sendiri. Rencana penjualan tiga aset properti juga penting dipantau karena akan menambah kas segar jika terealisasi, sementara kenaikan kontrak baru 29,5% jadi sinyal potensi perbaikan pendapatan ke depan meski belum tercermin di laporan laba rugi. Dua hal yang akan menentukan arah selanjutnya adalah hasil sesi tanya jawab pada Public Expose 8 Desember 2026, dan kejelasan skema serta waktu realisasi penjualan Fave Hotel, de Braga Hotel, serta unit kantor Menara MTH yang masih menunggu kajian dan persetujuan.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Public Expose Tahunan 2026 secara daring"
+   }
+  ]
+ },
+ {
+  "slug": "smmt-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "SMMT Umumkan Dematerialisasi Saham Warkat, [Tenggat] 5 Mei 2030",
+  "deck": "Golden Eagle Energy (SMMT) meminta pemegang saham bersertifikat fisik mengonversi sahamnya menjadi elektronik lewat PT Adimitra Jasa Korpora, paling lambat 5 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:20:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMMT_E019_6ea67e1d-2e71-4506-82b5-760b644860b8-20261203172031.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMMT",
+  "tags": [
+   "SMMT",
+   "dematerialisasi saham",
+   "OJK",
+   "Golden Eagle Energy"
+  ],
+  "body": [
+   "PT Golden Eagle Energy Tbk (SMMT) mengumumkan pelaksanaan dematerialisasi saham, yaitu proses mengubah bukti kepemilikan saham dari bentuk sertifikat fisik atau Surat Kolektif Saham (SKS) menjadi catatan elektronik di sistem KSEI. Kewajiban ini mengikuti Peraturan OJK No. 9 Tahun 2025 yang berlaku sejak 6 Mei 2025 dan mewajibkan seluruh perusahaan terbuka beserta pemegang saham warkatnya menyelesaikan konversi ini paling lambat 5 Mei 2030.",
+   "Pemegang saham SMMT yang masih memegang sertifikat fisik diminta mengurus konversi melalui biro administrasi efek perseroan, PT Adimitra Jasa Korpora, di Kirana Boutique Office, Kelapa Gading, Jakarta Utara, setiap hari kerja pukul 09.00 sampai 15.00 WIB. Syaratnya antara lain menyerahkan SKS asli, salinan KTP dengan NIK terbaru atau paspor bagi warga negara asing, salinan NPWP, alamat email dan nomor telepon aktif, serta membayar biaya konversi. Setelah dokumen lengkap diterima, Adimitra akan menerbitkan Single Investor Identification (SID) dan surat keterangan kepemilikan saham dalam waktu dua hari kerja.",
+   "Dokumen ini juga menjelaskan konsekuensi bagi yang tidak mengurus konversi tepat waktu. Setelah lewat tenggat 5 Mei 2030, saham warkat tidak dapat lagi diperjualbelikan baik di bursa maupun di luar bursa sampai pemiliknya menyelesaikan dematerialisasi. Jika sampai tenggat itu saham tetap belum dikonversi, saham akan dipindahkan ke kategori aset tidak diklaim yang dikelola pihak yang ditunjuk OJK, dan pemiliknya masih diberi kesempatan mengajukan klaim lewat Adimitra mulai 6 Mei 2035 hingga 6 Mei 2065 sebelum haknya berakhir. Perseroan menyatakan langkah ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Clerk filing stacks of old paper stock certificates into cabinets at a quiet corporate registrar office, soft afternoon light.",
+  "takeaway": "Pengumuman ini netral bagi fundamental SMMT karena sifatnya murni administratif, berlaku seragam untuk seluruh emiten sesuai kewajiban OJK, dan perseroan sendiri menegaskan tidak ada dampak terhadap kondisi keuangan atau operasionalnya. Tidak ada pos kinerja seperti ekuitas, laba per saham, atau arus kas yang berubah dari aksi ini, sebab jumlah saham beredar tetap sama, yang berpindah hanya bentuk pencatatannya dari sertifikat kertas ke catatan elektronik di KSEI. Yang sebenarnya dipertaruhkan adalah hak pemegang saham perorangan yang masih menyimpan sertifikat fisik, karena jika tidak dikonversi tepat waktu sahamnya bisa terkunci dalam status aset tidak diklaim dan sulit dicairkan kembali. Yang perlu dipantau adalah tenggat dematerialisasi pada 5 Mei 2030, serta bagi yang terlambat masih tersedia jendela klaim dari 6 Mei 2035 sampai 6 Mei 2065 melalui PT Adimitra Jasa Korpora sebelum hak tersebut benar-benar hangus.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2025-05-06",
+    "acara": "Mulai berlaku POJK 9/2025 tentang dematerialisasi efek"
+   },
+   {
+    "tanggal": "2030-05-05",
+    "acara": "Tenggat akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode klaim saham kategori aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Berakhirnya periode klaim saham aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-unvr-rp60-per-saham-cair-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim UNVR Rp60 per Saham, [Cair] 29 Desember",
+  "deck": "Direksi dan Komisaris Unilever Indonesia menyetujui dividen interim Rp2,28 triliun atau Rp60 per saham, cum dividen mulai 11 Desember, dibayar 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:15:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNVR_E007_03684fd8-2b39-4956-8726-0d3a2c2884f0-20261203171541.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNVR",
+  "tags": [
+   "UNVR",
+   "dividen interim",
+   "Unilever Indonesia",
+   "dividen tunai"
+  ],
+  "body": [
+   "Direksi PT Unilever Indonesia Tbk (UNVR) dalam rapat bersama Dewan Komisaris pada 3 Desember 2026 memutuskan membagikan dividen interim tahun buku yang berakhir 31 Desember 2026 sebesar Rp60 per saham. Total dividen yang akan dibagikan mencapai Rp2.278.873.998.000, diambil dari sebagian laba bersih perusahaan untuk periode yang berakhir 30 September 2026, dan akan dibayarkan kepada pemegang 37.981.233.300 lembar saham yang berhak.",
+   "Jadwalnya: cum dividen di pasar reguler dan negosiasi berlangsung sampai 11 Desember 2026, lalu masuk periode ex dividen mulai 14 Desember 2026. Di pasar tunai, cum dividen berlaku sampai 15 Desember 2026 dan ex dividen mulai 16 Desember 2026. Pemegang saham yang namanya tercatat dalam daftar pemegang saham pada 15 Desember 2026 pukul 16.00 WIB berhak menerima dividen ini, yang baru benar-benar dibayarkan pada 29 Desember 2026.",
+   "Dasar pembagian dividen ini adalah laporan keuangan interim per 30 September 2026, dengan laba bersih yang diatribusikan ke entitas induk tercatat Rp4,20 triliun, saldo laba ditahan yang tidak dibatasi penggunaannya Rp4,30 triliun, dan total ekuitas perusahaan Rp4,20 triliun. Surat keterbukaan ini ditandatangani oleh Mario Abdi Amrillah selaku Sekretaris Perusahaan."
+  ],
+  "fotoAdegan": "Workers stacking boxes of packaged consumer goods onto pallets in a bright warehouse, forklift nearby, morning light",
+  "takeaway": "Pembagian dividen interim ini kami nilai netral bagi Unilever Indonesia, karena nilainya setara sekitar 54 persen dari laba bersih sembilan bulan perusahaan, porsi yang lazim untuk dividen interim dan tidak menunjukkan perusahaan menguras kas di luar kemampuannya. Yang patut dicermati adalah ekuitas, yaitu modal bersih yang jadi penyangga keuangan perusahaan dari utang, yang tercatat hanya Rp4,2 triliun, sehingga lebih dari separuhnya akan terpakai untuk membayar dividen ini dan membuat bantalan modal Unilever makin tipis setelah penarikan saham treasuri yang disetujui RUPSLB awal November lalu. Dua tanggal yang menentukan kelanjutan aksi ini adalah batas pencatatan pemegang saham pada 15 Desember 2026 pukul 16.00 WIB, yang menentukan siapa berhak menerima dividen, dan tanggal pembayaran pada 29 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum dividen di pasar reguler dan pasar negosiasi"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Ex dividen di pasar reguler dan pasar negosiasi"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Batas daftar pemegang saham berhak dividen pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-yupi-8-desember-laba-rp449-16-miliar-per-september-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose YUPI 8 Desember: [Laba] Rp449,16 Miliar per September 2026",
+  "deck": "YUPI menjadwalkan Public Expose Tahunan 2026 pada 8 Desember, memaparkan laba periode berjalan Rp449,16 miliar dan lima entitas anak baru di luar negeri.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:09:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_YUPI_E003_86bd92b6-20df-40ca-b4ba-fee686589db2-20261203170951.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "YUPI",
+  "tags": [
+   "YUPI",
+   "Public Expose",
+   "Yupi Indo Jelly Gum",
+   "ekspansi internasional"
+  ],
+  "body": [
+   "PT Yupi Indo Jelly Gum Tbk (YUPI) menyampaikan materi Public Expose Tahunan 2026 ke Bursa Efek Indonesia menjelang acara yang akan digelar Selasa, 8 Desember 2026, melalui Google Meet. Acara terbagi dua sesi, pemaparan materi dan tanya jawab, disampaikan dalam Bahasa Indonesia. Peserta wajib bergabung dengan nama yang sesuai formulir pendaftaran, dan pertanyaan tertulis dari formulir pendaftaran akan dijawab lebih dulu sebelum pertanyaan dari kolom chat.",
+   "Dalam materi tersebut, YUPI memaparkan kinerja per 30 September 2026 yang belum diaudit. Total aset perusahaan tercatat Rp3,11 triliun, dengan total liabilitas Rp1,39 triliun dan total ekuitas Rp1,72 triliun. Pendapatan dari kontrak dengan pelanggan mencapai Rp2,24 triliun, laba usaha Rp599,56 miliar, dan laba periode berjalan sembilan bulan sebesar Rp449,16 miliar. Manajemen menyebut realisasi target kinerja tahun ini relatif terjaga di tengah tantangan dinamika perdagangan internasional, ketidakpastian geopolitik, fluktuasi harga komoditas, serta tekanan daya beli pada produk nonprimer.",
+   "Materi itu juga mengungkap ekspansi YUPI ke pasar internasional lewat pendirian lima entitas anak baru dalam setahun terakhir: Y Confectionery Pte. Ltd. di Singapura (8 Desember 2025), Y Confectionery (Thailand) Co., Ltd. (12 Januari 2026), Y Confectionery Malaysia Sdn. Bhd. (17 Maret 2026), Y Confectionery (Shanghai) Co., Ltd. di Tiongkok (2 Juni 2026), dan Y Confectionery Philippines Trading Inc. (25 September 2026), dengan kepemilikan saham mayoritas hingga penuh oleh perusahaan induk. Perseroan menyebut strategi peningkatan kinerja ke depan mencakup penguatan proses produksi, optimalisasi jaringan distribusi, dan pengembangan produk yang mengikuti preferensi konsumen."
+  ],
+  "fotoAdegan": "Workers in hairnets inspecting colorful gummy candies moving along a conveyor belt inside a bright confectionery factory",
+  "takeaway": "Laporan ini condong positif bagi YUPI, karena perusahaan masih mencetak laba signifikan di tengah tekanan daya beli, dan sedang memperluas jejak bisnis ke lima negara dalam setahun terakhir. Pos yang tersentuh di sini adalah ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi utang, yang tercatat Rp1,72 triliun, serta laba usaha dan laba bersih yang jadi tolok ukur efisiensi perusahaan menghasilkan untung dari penjualan. Pelaku pasar biasanya memperhatikan dua pos ini karena ekuitas menunjukkan daya tahan keuangan, sementara laba menunjukkan apakah ekspansi ke luar negeri sudah mulai terbayar atau justru masih membebani biaya. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada acara Public Expose tanggal 8 Desember 2026, karena di situ manajemen biasanya menjelaskan lebih rinci soal biaya dan target dari lima entitas anak baru tersebut.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Public Expose Tahunan 2026 YUPI secara daring via Google Meet"
+   }
+  ]
+ },
+ {
+  "slug": "digi-q3-2026-rugi-susut-ke-rp730-juta-ekuitas-tetap-negatif",
+  "category": "Aksi Korporasi",
+  "title": "DIGI Q3 2026: [Rugi] Susut ke Rp730 Juta, Ekuitas Tetap Negatif",
+  "deck": "Rugi bersih DIGI menyusut 73,9 persen menjadi Rp730 juta pada kuartal III 2026, tetapi ekuitas perseroan makin negatif dan kas anjlok 86 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:09:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-131924c4-573e-46c5-a4ed-dd4dd4124381-1/FinancialStatement-2026-III-DIGI.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DIGI",
+  "tags": [
+   "DIGI",
+   "laporan keuangan",
+   "ekuitas negatif",
+   "kelangsungan usaha"
+  ],
+  "body": [
+   "PT Arkadia Digital Media Tbk (DIGI) merilis laporan keuangan interim per 30 September 2026 yang belum diaudit. Perseroan membukukan rugi bersih Rp729,93 juta untuk sembilan bulan pertama tahun ini, menyusut 73,9 persen dari rugi Rp2,79 miliar pada periode yang sama 2025. Pendapatan turun 5,3 persen menjadi Rp26,48 miliar dari Rp27,95 miliar, namun laba kotor justru naik menjadi Rp15,09 miliar dari Rp12,51 miliar karena beban pokok pendapatan ditekan. Rugi usaha juga menyempit signifikan dari Rp2,63 miliar menjadi Rp690,33 juta, sehingga rugi per saham mengecil dari Rp1,72 menjadi Rp0,45.",
+   "Meski rugi mengecil, posisi keuangan DIGI justru melemah. Total aset perseroan turun menjadi Rp16,81 miliar dari Rp17,67 miliar pada akhir 2025, sementara total liabilitas tercatat Rp21,41 miliar. Akibatnya, ekuitas perseroan tetap negatif dan bahkan makin dalam, dari negatif Rp4,09 miliar menjadi negatif Rp4,60 miliar, yang berarti seluruh utang DIGI masih lebih besar daripada seluruh asetnya. Kas dan setara kas juga anjlok 86 persen menjadi Rp490,36 juta dari Rp3,47 miliar di awal tahun, akibat arus kas operasi yang masih negatif Rp847,74 juta dan belanja aset tetap sebesar Rp1,37 miliar.",
+   "Konsolidasi DIGI mencakup tiga anak usaha: PT Arkadia Media Nusantara yang mengelola portal web dan konten media dengan kepemilikan 100 persen, PT Mata Media Nusantara yang bergerak di jasa multimedia dengan kepemilikan 100 persen, dan PT Integra Archipelago Media di jasa multimedia dengan kepemilikan 99,9 persen. Dalam lampiran checklist pengungkapan, perseroan juga mencantumkan bahwa opini auditor independen atas laporan keuangan tahunan yang diaudit, dari Kantor Akuntan Publik Doli, Bambang, Sulistiyanto, Dadang & Ali dengan partner Doli Diapary Siregar, berstatus wajar tanpa modifikasian namun disertai paragraf penekanan mengenai kelangsungan usaha perseroan.",
+   "DIGI turut melampirkan ralat kecil atas sejumlah pos di laporan 30 September 2026, antara lain total aset tetap bersih, total aset, saldo defisit, ekuitas, beban operasional, dan laba rugi tahun berjalan, yang masing-masing bergeser Rp19 akibat reklasifikasi nilai buku aset hak guna bangunan. Ralat ini menyusul pengakuan salah saji laporan keuangan yang sebelumnya diumumkan perseroan pada awal Desember 2026."
+  ],
+  "fotoAdegan": "Editors working quietly at desks in a dim digital newsroom, laptop screens glowing softly, viewed from behind at a distance",
+  "takeaway": "Laporan ini condong negatif bagi DIGI. Meski rugi bersih menyusut tajam, inti masalahnya ada di pos ekuitas, yaitu selisih antara total aset dan total utang perseroan, yang tetap negatif dan malah makin dalam menjadi Rp4,60 miliar, tanda bahwa utang DIGI sudah lebih besar daripada seluruh harta yang dimilikinya. Pos arus kas juga ikut melemah karena kas perseroan susut 86 persen dalam sembilan bulan, sementara rasio lancarnya turun di bawah 100 persen, yang berarti aset yang bisa dicairkan dalam waktu dekat lebih kecil daripada utang yang harus dibayar dalam waktu dekat. Pelaku pasar biasanya mencermati kombinasi ekuitas negatif dan opini auditor yang menyinggung kelangsungan usaha sebagai sinyal bahwa perseroan masih bergantung pada suntikan dana atau restrukturisasi utang untuk bertahan. Yang perlu dipantau berikutnya adalah apakah ralat kecil senilai Rp19 di laporan ini benar-benar menutup kasus salah saji yang diumumkan DIGI awal Desember, atau apakah bursa masih meminta penjelasan tambahan dari perseroan.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+ },
+ {
   "slug": "kemenko-rancang-aturan-investasi-kpbpb-karimun-target-2027",
   "category": "Industri",
   "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
@@ -111,6 +307,132 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah porsi limbah uang rusak yang kini diolah jadi energi atau barang bernilai, naik hingga 44 persen dari total limbah racik uang, dengan BI menyebut ini mengurangi kebutuhan lahan pembuangan akhir sekitar 1.996 meter persegi dan menurunkan emisi karbon setara 3.548 ton. Pihak yang langsung terdampak adalah lima pembangkit listrik milik PLN di Jawa Tengah, Solo, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat, karena limbah uang itu dicampur ke bahan bakar batu bara mereka, dengan listrik yang dihasilkan disebut cukup memasok sekitar 30.624 rumah tangga. BI dan PLN menyebut akan memperluas pemanfaatan ini, bukan berhenti di lima pembangkit yang sudah berjalan, sehingga arahnya tampak menuju perluasan cofiring ke lebih banyak pembangkit ketimbang proyek percontohan yang sudah tuntas. Yang akan memastikan arah ini adalah apakah angka 44 persen itu naik dan apakah daftar pembangkit yang ikut program ini bertambah pada laporan BI berikutnya.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",
+  "category": "Aksi Korporasi",
+  "title": "BRNA Jawab [UMA] Bursa: Lonjakan 22,77% Tanpa Info Material",
+  "deck": "Harga BRNA melompat Rp115 ke Rp620 pada 1 Desember dengan volume melonjak. Perseroan menyatakan tak ada informasi material yang memicunya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:00:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BRNA_E023A_07990106-4d5e-4ff7-abec-a7eca474604d-20261203170011.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRNA",
+  "tags": [
+   "BRNA",
+   "Berlina Tbk",
+   "UMA",
+   "volatilitas saham"
+  ],
+  "body": [
+   "Bursa Efek Indonesia meminta penjelasan kepada Berlina Tbk (BRNA) melalui surat S-14941/BEI.PP2/12-2026 setelah saham produsen kemasan plastik ini bergerak tidak biasa pada 1 Desember 2026. Harga saham ditutup naik Rp115 atau 22,77 persen, dari Rp505 menjadi Rp620. Volume transaksi melonjak ke 1.310.400 lembar saham dengan 950 kali transaksi, jauh di atas hari bursa sebelumnya yang hanya 10.400 lembar saham dengan 14 kali transaksi.",
+   "Dalam surat tanggapan bernomor 398/XII/26/BRNA yang ditandatangani Direktur Benedikta Maritza, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material sesuai POJK Nomor 31/POJK.04/2015 maupun Peraturan I-E BEI yang bisa menjelaskan kenaikan harga dan volume tersebut. Perseroan juga menegaskan tidak ada kejadian penting lain yang material dan belum diungkapkan ke publik.",
+   "Soal kemungkinan ada pihak yang bertransaksi dengan informasi lebih dulu, perseroan menjelaskan bahwa direksi dan dewan komisaris tidak memiliki saham BRNA, serta tidak ada informasi soal transaksi oleh pemegang saham di atas 5 persen atau pihak pengendali sesuai POJK Nomor 11/POJK.04/2017. Perseroan juga memastikan tidak ada rencana aksi korporasi dalam tiga bulan ke depan yang bisa memengaruhi status pencatatan sahamnya di bursa, dan setelah dikonfirmasi, pemegang saham utama BRNA menyatakan tidak berencana mengubah kepemilikannya."
+  ],
+  "fotoAdegan": "Stockbrokers in a busy exchange office gesturing near distant blurred monitors, muted morning light",
+  "takeaway": "Laporan ini netral bagi fundamental BRNA, karena isinya cuma konfirmasi bahwa tidak ada informasi baru di balik lonjakan harga, bukan pengumuman kinerja atau aksi korporasi. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh dalam dokumen ini, jadi kenaikan harga 22,77 persen itu perlu dibaca sebagai gejolak transaksi di pasar, bukan sinyal perubahan nilai perusahaan. Yang perlu dicermati adalah apakah Bursa Efek Indonesia menindaklanjuti dengan status pemantauan khusus atau meminta klarifikasi lanjutan jika volume dan harga saham BRNA tetap tidak wajar pada hari-hari perdagangan berikutnya, karena perseroan sendiri belum memberi penjelasan konkret soal pemicunya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "sofn-direksi-christopher-presiden-direktur-nobuta-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SOFN [Direksi]: Christopher Presiden Direktur, Nobuta Komisaris",
+  "deck": "SOFN resmi mengangkat Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris, efektif 3 Desember 2026 setelah lolos uji kepatutan OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T16:53:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SOFN_E019_0b3170a5-8d5c-4b62-8a34-02c7edb51138-20261203165309.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOFN",
+  "tags": [
+   "SOFN",
+   "Summit Oto Finance",
+   "Direksi",
+   "Komisaris"
+  ],
+  "body": [
+   "PT Summit Oto Finance (SOFN) mengumumkan efektifnya pengangkatan Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris Perseroan, berlaku per 3 Desember 2026. Dasar pengangkatan ini adalah Akta Pernyataan Keputusan Pemegang Saham tertanggal sama, hasil uji kelayakan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan, serta surat keputusan internal perusahaan. Keputusan OJK untuk Christopher tercatat dengan nomor KEP-66/D.06/2026, sementara untuk Yuki Nobuta bernomor KEP-65/D.06/2026, keduanya tertanggal 26 November 2026.",
+   "Dalam susunan pengurus terbaru yang dilampirkan, sejumlah anggota direksi dan komisaris lain masih berstatus menunggu persetujuan OJK, yaitu calon Komisaris Michellina Laksmi Triwardhany dan calon Direktur Gede Bayu Kurniawan. Perseroan menegaskan bahwa perubahan susunan pengurus ini tidak berdampak pada kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha SOFN, yang bergerak di bidang pembiayaan kendaraan."
+  ],
+  "fotoAdegan": "Motorcycles and cars lined up on a vehicle dealership showroom floor, staff chatting with customers, soft afternoon light",
+  "takeaway": "Perubahan direksi dan komisaris ini netral bagi fundamental SOFN karena merupakan proses tata kelola rutin pasca persetujuan regulator, bukan sinyal soal kondisi keuangan perusahaan, dan perseroan sendiri menegaskan tidak ada dampak terhadap operasionalnya. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan arah kebijakan di level manajemen, karena sebagai Presiden Direktur, Christopher kini menjadi pengambil keputusan utama untuk strategi penyaluran pembiayaan kendaraan yang menjadi bisnis inti SOFN. Yang perlu dipantau berikutnya adalah kelanjutan proses persetujuan OJK bagi anggota pengurus lain yang masih tercatat menunggu izin dalam susunan terbaru, yakni calon Komisaris Michellina Laksmi Triwardhany dan calon Direktur Gede Bayu Kurniawan, sebab mereka baru bisa resmi menjabat setelah mendapat restu regulator.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "staa-pemegang-saham-warkat-wajib-dematerialisasi-hingga-2030",
+  "category": "Aksi Korporasi",
+  "title": "STAA: Pemegang Saham Warkat Wajib [Dematerialisasi] hingga 2030",
+  "deck": "STAA mengumumkan pelaksanaan dematerialisasi saham warkat sesuai POJK No. 9/2025, pemegang saham diberi waktu hingga 6 Mei 2030 untuk mengonversi sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T16:46:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_STAA_E019_ad761bc2-ab34-4d5e-825d-69afdcda7da1-20261203164614.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "STAA",
+  "tags": [
+   "STAA",
+   "dematerialisasi saham",
+   "OJK",
+   "pemegang saham"
+  ],
+  "body": [
+   "PT Sumber Tani Agung Resources Tbk (STAA) mengumumkan pelaksanaan dematerialisasi saham bagi pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS), mengikuti Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas yang berlaku sejak 6 Mei 2025. Perseroan menegaskan bahwa langkah ini tidak berdampak terhadap operasional, hukum, maupun kondisi keuangan perusahaan. Pengurusan konversi dilayani oleh Biro Administrasi Efek (BAE) PT Adimitra Jasa Korpora di Kirana Boutique Office, Kelapa Gading, Jakarta Utara, setiap hari kerja pukul 09.00 sampai 15.00 WIB.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi saham warkat ke bentuk elektronik bisa dilakukan lewat sistem C-BEST milik KSEI dengan biaya mengikuti jumlah saham yang dikonversi. Bagi yang belum memiliki Sub Rekening Efek, saham akan dititipkan atas nama pemegang saham sendiri dengan menyerahkan SKS asli, salinan KTP ber-NIK terbaru atau paspor bagi warga negara asing, salinan NPWP, alamat email dan nomor telepon, serta membayar biaya pelaksanaan dematerialisasi. BAE akan menerbitkan Single Investor Identification dan konfirmasi keabsahan kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima.",
+   "Dokumen juga menjelaskan konsekuensi bila pemegang saham tidak mengurus konversi sebelum periode dematerialisasi berakhir pada 6 Mei 2030. Saham warkat yang belum dikonversi tidak dapat diperdagangkan baik di bursa maupun di luar bursa, dan akan dimasukkan ke kelompok Saham Yang Tidak Diklaim, dipindahkan ke rekening titipan atas nama pihak yang ditunjuk OJK. Pemegang saham atau ahli warisnya masih punya hak mengajukan klaim kepemilikan melalui BAE dalam jendela waktu 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "Clerks sorting stacks of aged paper certificates into folders inside a quiet records office, soft morning light.",
+  "takeaway": "Pengumuman ini netral bagi STAA karena perusahaan sendiri menyatakan tidak ada dampak terhadap operasional atau keuangan, ini murni kewajiban administratif mengikuti aturan OJK, bukan cermin kinerja usahanya. Yang tersentuh hanya pencatatan kepemilikan, saham fisik berbentuk kertas diubah jadi catatan elektronik di rekening KSEI, sehingga jumlah saham beredar dan hak suara pemegang saham tidak berubah, hanya bentuk pembuktiannya saja. Yang perlu dipantau pemegang saham yang masih memegang saham fisik adalah tenggat 6 Mei 2030, batas akhir mengurus konversi lewat BAE PT Adimitra Jasa Korpora, karena setelah itu saham warkat tidak bisa diperdagangkan dan berisiko masuk kategori aset tidak diklaim yang hanya bisa diklaim kembali paling lambat 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2025-05-06",
+    "acara": "POJK No. 9/2025 tentang dematerialisasi efek mulai berlaku"
+   },
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai jendela klaim saham kategori aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir jendela klaim saham kategori aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-bksl-pendapatan-q3-naik-47-3-rp1-2-t",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BKSL: Pendapatan Q3 Naik 47,3% [Rp1,2 T]",
+  "deck": "Sentul City (BKSL) melaporkan pendapatan Rp1,2 triliun dan laba bersih Rp124,2 miliar hingga kuartal III 2026, masing-masing naik 47,3% dan 67,5% secara tahunan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T16:43:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BKSL_E019_a34d8509-9830-4d87-bbbd-88d0c24b545a-20261203164348.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BKSL",
+  "tags": [
+   "BKSL",
+   "Sentul City",
+   "Paparan Publik",
+   "Properti"
+  ],
+  "body": [
+   "PT Sentul City Tbk (BKSL) memaparkan kinerja keuangannya hingga kuartal III 2026 dalam paparan publik tahunan yang digelar di The Alana Hotel & Conference Center Sentul City, Kamis, 3 Desember 2026. Pendapatan perusahaan tercatat Rp1,2 triliun, naik 47,3 persen dibanding periode yang sama tahun lalu. Kontribusi terbesar berasal dari penjualan lahan siap bangun, rumah hunian, ruko, dan apartemen sebesar Rp1,03 triliun, disusul pendapatan berulang dari segmen hotel, restoran, dan taman sebesar Rp132,2 miliar, serta segmen pengelolaan kota sebesar Rp66,6 miliar. Laba bruto naik 31 persen menjadi Rp607,7 miliar, sementara laba bersih melonjak 67,5 persen menjadi Rp124,2 miliar.",
+   "Di sisi pengembangan properti, perusahaan memperkenalkan cluster hunian tapak baru bernama Uptown Park pada Oktober 2026, yang rencananya diluncurkan pada kuartal I 2027 dan saat ini memasuki tahap pembangunan infrastruktur serta rumah contoh. Cluster ini berlokasi di jantung kawasan pusat bisnis Sentul City, dekat dengan AEON Mall, IKEA, Pasar Bersih, dan gerbang tol. Perusahaan juga menyiapkan kawasan berbasis Transit Oriented Development untuk menyambut perpanjangan jalur LRT ke Bogor, setelah Sentul City ditetapkan sebagai lokasi berorientasi transit berdasarkan rekomendasi Badan Pengelola Transportasi Jabodetabek dan Surat Keputusan Bupati Bogor tahun 2024. Kawasan komersial Ahpoong akan direvitalisasi menjadi destinasi wisata keluarga dengan tambahan hotel, Pet Mall, dan Mini Zoo. Pada November 2026, perusahaan menandatangani nota kesepahaman dengan Yayasan Al Azhar Syifa Budi untuk menghadirkan fasilitas pendidikan di kawasan tersebut.",
+   "Untuk rencana jangka panjang, perusahaan menyiapkan Bio Town, yang disebut sebagai kota kesehatan terpadu pertama di Indonesia dengan lima pilar yaitu Medical Services, Medical Care, Medical Pharmaceuticals, Medical Science, dan Medical Devices. Perusahaan telah menandatangani MoU dengan IPB University untuk membangun pusat riset farmasi, biomedis, dan bioteknologi, serta telah menyerahkan seluruh dokumen untuk pengajuan status Proyek Strategis Nasional bagi kawasan ini. Dalam roadmap pembangunan lima tahun ke depan, perusahaan berencana meluncurkan cluster lanjutan seperti Spring Garden 2 dan 3, serta dua hotel baru yang terintegrasi dengan gedung AEON Mall Sentul City, yaitu Hotel Huxley berbintang lima dan Hotel Four Corners berbintang tiga. Wakil Presiden Direktur Sentul City, Andrian Budi Utama, menyatakan bahwa pertumbuhan kinerja hingga kuartal III ini mencerminkan kepercayaan pasar terhadap fundamental dan arah pengembangan perusahaan."
+  ],
+  "fotoAdegan": "Construction workers finishing model show houses in a landscaped green suburban housing cluster under midday sun",
+  "takeaway": "Laporan ini condong positif bagi Sentul City karena pendapatan dan laba bersihnya tumbuh dua digit tinggi dengan basis penjualan properti yang konkret, bukan sekadar rencana atau proyeksi. Pos kinerja yang tersentuh adalah laba bersih, yaitu sisa keuntungan setelah semua beban dan pajak dibayar, yang naik 67,5 persen menjadi Rp124,2 miliar, jauh lebih cepat dari kenaikan laba bruto sebesar 31 persen, tanda perusahaan juga berhasil menekan beban operasional atau bunga. Pelaku pasar perlu mencermati apakah pertumbuhan penjualan lahan dan rumah ini bisa dipertahankan, mengingat segmen itu masih jauh lebih besar dari pendapatan berulang dari hotel dan pengelolaan kota yang sifatnya lebih stabil. Yang akan menentukan arah selanjutnya adalah realisasi peluncuran cluster Uptown Park yang ditargetkan kuartal I 2027 serta kelanjutan pengajuan status Proyek Strategis Nasional untuk kawasan Bio Town, karena status itu bisa membuka akses pembiayaan dan insentif tambahan bagi proyek kesehatan tersebut.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
   "slug": "mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027",
@@ -9655,8 +9977,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-nsss-laba-bersih-9m26-turun-9-5-jadi-rp501-3-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose NSSS: [Laba Bersih] 9M26 Turun 9,5% jadi Rp501,3 M",
-  "deck": "Pendapatan NSSS naik 16,8% pada 9M26 jadi Rp1.742,6 miliar, tapi laba bersih turun 9,5% akibat kenaikan biaya pupuk dan pajak efektif yang lebih tinggi.",
+  "title": "Public Expose NSSS: [Capex] 2027 Rp400 M, Laba 9M26 Turun 9,5%",
+  "deck": "NSSS melaporkan hasil public expose 1 Desember: belanja modal 2027 ditaksir Rp400 miliar, dibiayai kas internal dan pinjaman bank, sementara laba bersih 9M26 tetap turun 9,5%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "26 November 2026",
   "isoDate": "2026-11-26T16:19:31",
@@ -9665,17 +9987,18 @@ var ARTICLES = [
   "emiten": "NSSS",
   "tags": [
    "NSSS",
-   "CPO",
-   "kinerja keuangan",
-   "public expose"
+   "Public Expose",
+   "Capex 2027",
+   "CPO"
   ],
   "body": [
-   "PT Nusantara Sawit Sejahtera Tbk (NSSS) membagikan materi paparan publik tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara paparan publik yang dijadwalkan pada 1 Desember 2026. Dalam materi itu, perusahaan melaporkan pendapatan sembilan bulan pertama 2026 (9M26) naik 16,8 persen dibanding periode yang sama tahun lalu, dari Rp1.491,5 miliar menjadi Rp1.742,6 miliar, didorong kenaikan volume penjualan CPO (crude palm oil atau minyak sawit mentah) sebesar 9,6 persen dan kenaikan harga jual rata-rata CPO sebesar 5,5 persen menjadi Rp14.688 per kilogram. Namun laba bersih periode itu justru turun 9,5 persen menjadi Rp501,3 miliar, dari Rp554,1 miliar pada periode yang sama tahun lalu.",
-   "Penurunan laba bersih terjadi karena beban pokok penjualan melonjak 47,0 persen menjadi Rp1.001,6 miliar, akibat kenaikan biaya pupuk yang mengikuti harga minyak dunia dan makin besarnya porsi tandan buah segar (TBS) yang dibeli dari luar kebun milik sendiri, yaitu 10,5 persen dari total pasokan pabrik pada kuartal ketiga 2026, naik dari 3,7 persen pada periode yang sama tahun lalu. Akibatnya, margin laba kotor menyusut dari 54,3 persen menjadi 42,5 persen, dan margin laba bersih turun dari 37,2 persen menjadi 28,8 persen. Tarif pajak efektif perusahaan juga naik dari 17,6 persen menjadi 22,4 persen, yang ikut menekan laba bersih. Dari sisi operasional, produksi TBS inti naik 2,0 persen menjadi 401.054 ton dengan yield 15,2 ton per hektare, sementara produksi CPO naik lebih tinggi, 10,5 persen menjadi 99.866 ton, dibantu kenaikan rendemen minyak atau OER (rasio CPO yang dihasilkan dari setiap ton TBS yang diolah) dari 22,2 persen menjadi 22,4 persen.",
-   "Dari sisi permodalan, rasio utang bersih terhadap ekuitas turun menjadi 49,1 persen pada 9M26 dari 57,9 persen setahun sebelumnya, seiring perusahaan melunasi sebagian utang dan mengumpulkan kas lebih banyak. Struktur pemegang saham per 9M26 menunjukkan PT Samuel Sekuritas Indonesia memegang 35,48 persen dari total 23,8 miliar saham NSSS, disusul PT Samuel International 15,15 persen, Direktur Utama Teguh Patriawan 11,70 persen, PT Nusantara Makmur Lestari 9,46 persen, jajaran direksi dan komisaris lainnya 2,19 persen, dan sisanya 21,32 persen dimiliki publik (free float). Dalam materi yang sama, manajemen memaparkan rencana penanaman baru di tiga lokasi lahan cadangan, yaitu PMM, BSSU, dan HMA, seluas 350 hektare pada 2026 yang akan diperluas menjadi 1.500 hektare pada 2027, serta pembangunan pabrik CPO ketiga di PMM paling lambat kuartal ketiga 2029 dengan tambahan kapasitas 60 ton per jam."
+   "PT Nusantara Sawit Sejahtera Tbk (NSSS) melaporkan kepada Bursa Efek Indonesia bahwa paparan publik tahunan 2026 telah terlaksana pada Selasa, 1 Desember 2026, secara daring melalui Zoom Webinar pukul 11.00 hingga 12.00 WIB, dihadiri sembilan peserta dari luar manajemen dan karyawan perusahaan, terdiri dari tujuh investor publik, satu media, dan satu institusi. Dalam sesi tanya jawab, Direktur Keuangan Miniwati Kasmita menyampaikan perkiraan belanja modal (capex) tahun 2027 sekitar Rp400 miliar, dialokasikan untuk pembangunan perumahan di area operasional sekitar Rp131 miliar, penanaman kebun baru, serta sarana dan prasarana pendukung lainnya, dengan sumber pembiayaan kombinasi dana internal perusahaan dan pinjaman perbankan.",
+   "Terkait rencana pembangunan pabrik CPO ketiga di lahan PMM yang ditargetkan rampung paling lambat kuartal ketiga 2029 dengan tambahan kapasitas 60 ton per jam, manajemen menyebut pendanaannya akan memakai fasilitas perbankan. Berbeda dari pabrik sebelumnya yang dilengkapi pelabuhan khusus, pabrik ketiga ini tidak akan dibangun pelabuhan karena lokasinya tidak memiliki akses langsung ke sungai besar menuju laut. Soal dampak pelemahan rupiah terhadap biaya operasional, Direktur Kurniadi Patriawan menyebut pos yang paling terdampak adalah harga pupuk dan bahan bakar minyak.",
+   "Dalam materi yang sama, NSSS kembali menegaskan kinerja sembilan bulan pertama 2026: pendapatan naik 16,8 persen menjadi Rp1.742,6 miliar didorong kenaikan volume penjualan CPO 9,6 persen dan harga jual rata-rata CPO 5,5 persen menjadi Rp14.688 per kilogram, sementara laba bersih justru turun 9,5 persen menjadi Rp501,3 miliar akibat beban pokok penjualan yang melonjak 47,0 persen karena kenaikan biaya pupuk dan makin besarnya porsi tandan buah segar yang dibeli dari luar kebun sendiri. Tarif pajak efektif juga naik dari 17,6 persen menjadi 22,4 persen, menekan laba lebih lanjut. Dari sisi permodalan, rasio utang bersih terhadap ekuitas turun ke 49,1 persen dari 57,9 persen setahun sebelumnya, seiring pelunasan utang dan akumulasi kas.",
+   "Manajemen juga memaparkan prospek industri sawit 2027, antara lain dampak fenomena El Nino yang berpotensi menekan produksi tandan buah segar dengan jeda sembilan hingga 12 bulan, proyeksi GAPKI bahwa produksi CPO nasional turun ke 51,7 juta ton pada 2027 dari 53,7 juta ton pada 2026, serta aturan deforestasi Uni Eropa (EUDR) yang mulai berlaku 30 Desember 2026 dan berpotensi mempersempit akses ekspor sawit ke Eropa. Struktur pemegang saham per 30 September 2026 tidak berubah dari laporan sebelumnya: PT Samuel Sekuritas Indonesia memegang 35,48 persen, PT Samuel International 15,15 persen, Direktur Utama Teguh Patriawan 11,70 persen, PT Nusantara Makmur Lestari 9,46 persen, jajaran direksi dan komisaris 2,19 persen, dan publik (free float) 21,32 persen."
   ],
   "fotoAdegan": "Palm oil mill workers transferring fresh fruit bunches onto a loading ramp, tropical plantation visible in hazy morning light",
-  "takeaway": "Laporan ini netral bagi fundamental NSSS: pendapatan tumbuh dua digit, tapi laba bersih justru turun karena biaya produksi naik lebih cepat dari penjualan. Yang tersentuh adalah margin laba kotor dan laba bersih, serta imbal hasil terhadap aset dan ekuitas atau ROA dan ROE, yaitu rasio yang menunjukkan berapa laba yang dihasilkan dari setiap rupiah aset atau modal pemegang saham, dan keduanya turun karena laba mengecil sementara aset dan ekuitas perusahaan justru membesar. Di sisi lain, rasio utang bersih terhadap ekuitas turun ke 49,1 persen dari 57,9 persen, tanda perusahaan melunasi utang dan mengumpulkan kas lebih banyak, jadi bukan semuanya memburuk. Yang perlu dipantau berikutnya adalah paparan publik tahunan NSSS pada 1 Desember 2026, saat manajemen biasanya menjelaskan lebih lanjut proyeksi kinerja kuartal keempat yang disebut berpotensi melemah akibat musim kemarau, serta mulai berlakunya aturan deforestasi Uni Eropa pada 30 Desember 2026 yang berpotensi mempersempit akses ekspor produk sawit NSSS ke Eropa.",
+  "takeaway": "Laporan hasil public expose ini netral bagi fundamental NSSS: isinya terutama konfirmasi pelaksanaan acara dan detail teknis yang sebagian besar sudah terungkap dalam materi sebelumnya, ditambah panduan belanja modal 2027 yang besarannya wajar dan dibiayai kombinasi kas internal serta pinjaman bank, bukan murni utang baru yang membebani neraca. Pos yang tersentuh adalah arus kas dan rencana pendanaan, karena belanja modal sekitar Rp400 miliar untuk perumahan karyawan, penanaman baru, dan infrastruktur pabrik ketiga akan memengaruhi kas perusahaan pada tahun mendatang, sementara skema pendanaan berbasis pinjaman bank berarti beban bunga berpotensi naik meski rasio utang bersih terhadap ekuitas, yaitu perbandingan utang dikurangi kas terhadap modal pemegang saham, saat ini masih relatif rendah di 49,1 persen. Yang perlu dipantau berikutnya adalah realisasi belanja modal dan pencairan fasilitas pinjaman bank itu sepanjang 2027, serta mulai berlakunya aturan deforestasi Uni Eropa (EUDR) pada 30 Desember 2026 yang bisa mempersempit akses ekspor produk sawit NSSS ke pasar Eropa.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -9684,7 +10007,16 @@ var ARTICLES = [
     "tanggal": "2026-12-01",
     "acara": "Paparan publik tahunan NSSS"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T17:38:14",
+    "ringkas": "NSSS melaporkan pelaksanaan public expose 1 Desember 2026 dan memproyeksikan belanja modal 2027 sekitar Rp400 miliar, dibiayai kas internal dan pinjaman bank.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_NSSS_E003_7d3bfd6e-7dec-4d25-80c8-d1f60e8e4ea7-20261203173816.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-03T17:38:14"
  },
  {
   "slug": "diva-klarifikasi-volatilitas-saham-tak-ada-informasi-material",
@@ -11086,8 +11418,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-cmnp-30-nov-ekspansi-tol-rp74-65-triliun",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CMNP 30 Nov: [Ekspansi] Tol Rp74,65 Triliun",
-  "deck": "Materi Public Expose Tahunan CMNP memuat rencana investasi lima proyek tol baru senilai Rp74,65 triliun hingga 2035, didanai Rp28,74 triliun ekuitas dan Rp45,92 triliun utang.",
+  "title": "Public Expose CMNP: Right Issue PUTHMETD III [Ditunda] ke 2027",
+  "deck": "Hasil Public Expose CMNP 30 November mengungkap PUTHMETD III senilai sekitar 2,2 miliar saham ditunda ke 2027, sementara pendanaan proyek tol didukung komitmen bank hingga Rp6 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T16:34:20",
@@ -11097,18 +11429,18 @@ var ARTICLES = [
   "tags": [
    "CMNP",
    "Public Expose",
-   "Jalan Tol",
-   "Capex"
+   "Right Issue",
+   "Tol"
   ],
   "body": [
-   "PT Citra Marga Nusaphala Persada Tbk (CMNP) akan menggelar Public Expose Tahunan 2026 pada 30 November 2026. Materi presentasi yang dikirim ke Bursa Efek Indonesia pada 25 November 2026 memuat rencana investasi lima proyek jalan tol baru dengan total nilai Rp74,656 triliun, yang akan dibiayai dari Rp28,737 triliun modal sendiri (ekuitas) dan Rp45,919 triliun pinjaman.",
-   "Proyek terbesar adalah HBR II, ruas layang Ancol Timur-Pluit sepanjang 9,69 kilometer yang menjadi bagian jaringan Jakarta Intra Urban Toll Road (JIUT), senilai Rp15,851 triliun. Konstruksinya berjalan sejak April 2021 dan ditargetkan selesai Februari 2028, dengan operasi komersial pada September 2028. Dua ruas Desari juga disiapkan, yaitu Seksi 3 sepanjang 9,50 km senilai Rp1,015 triliun (konstruksi Januari 2027-April 2028, operasi Mei 2028) dan Seksi 4 sepanjang 6,40 km senilai Rp1,601 triliun (konstruksi Juli 2027-Mei 2029, operasi Juni 2029). Dua proyek jangka lebih panjang, Pluit-Bandara senilai Rp15,663 triliun (konstruksi 2029-2031, operasi Januari 2032) dan Tomang-Pluit-Karawaci senilai Rp40,526 triliun yang masih berstatus proses inisiasi (konstruksi 2032-2034, operasi Januari 2035), melengkapi daftar ekspansi.",
-   "Dari sisi keuangan, materi tersebut memproyeksikan total aset CMNP naik dari Rp26,692 triliun pada 2025 menjadi Rp29,822 triliun pada 2026 dan Rp39,579 triliun pada 2027, seiring ekuitas yang diperkirakan naik dari Rp10,158 triliun menjadi Rp16,953 triliun pada periode yang sama. Namun rasio utang terhadap ekuitas (debt to equity ratio/DER) ikut naik dari 0,42 kali pada 2025 menjadi 0,48 kali pada 2026 dan 0,66 kali pada 2027. Laba bersih tercatat Rp1,056 triliun pada 2023, turun menjadi Rp972 miliar pada 2024 dan Rp934 miliar pada 2025, sebelum diproyeksikan naik lagi menjadi Rp994 miliar pada 2026 dan Rp1,133 triliun pada 2027. Margin EBITDA jalan tol relatif stabil di kisaran 76-81 persen sepanjang 2021-2027.",
-   "Saat ini CMNP mengelola enam konsesi jalan tol dengan total panjang 234,01 kilometer di Jabodetabek, Bandung, dan Surabaya, termasuk JIUT, Bogor Ring Road, Antasari-Salabenda, Soroja, Cileunyi-Sumedang-Dawuan, dan Waru-Juanda. Berdasarkan data per 20 November 2026, saham CMNP dikuasai BP2S SG/BNP Paribas sebesar 53,53 persen dan sisanya 46,47 persen oleh publik. Perseroan juga memiliki saham mayoritas di sejumlah anak usaha ruas tol, antara lain Waru Juanda Toll 96,83 persen, Desari Toll 79,79 persen, Soroja Toll 82,39 persen, dan Cisumdawu Toll 68,15 persen."
+   "PT Citra Marga Nusaphala Persada Tbk (CMNP) melaporkan ke Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah terlaksana pada Senin, 30 November 2026, di Gedung Citra Marga, dihadiri 22 peserta dari media dan sekuritas. Dalam sesi tanya jawab, manajemen mengungkap bahwa rencana Penawaran Umum Terbatas dengan Hak Memesan Efek Terlebih Dahulu (PUTHMETD III), yakni skema right issue di mana pemegang saham lama diberi hak membeli saham baru lebih dulu, yang sedianya sudah disetujui pemegang saham tahun ini, ditunda pelaksanaannya ke 2027 karena kondisi perekonomian yang masih belum pasti. PUTHMETD III ini direncanakan menerbitkan sekitar 2,2 miliar lembar saham baru, dengan harga pelaksanaan yang baru akan ditentukan saat Perseroan mengajukan proposal ke Otoritas Jasa Keuangan.",
+   "Manajemen menjelaskan bahwa kebutuhan belanja modal (capex) untuk proyek-proyek tol baru akan dibiayai dari tiga sumber: kas internal grup, dukungan pemegang saham lewat skema right issue, dan pinjaman perbankan. Sebagai gambaran, pada 2020 Perseroan sudah menjalankan PUTHMETD II senilai Rp1,3 triliun yang diikuti penerbitan waran Rp1,2 triliun, sehingga total dana dari pemegang saham saat itu mencapai sekitar Rp2,6 triliun. Untuk pendanaan bank, Perseroan telah mengamankan komitmen dari PT Sarana Multi Infrastruktur (SMI) hingga Rp6 triliun untuk proyek HBR II, dari Bank BRI untuk ruas Desari, serta dari SMI dan Bank Syariah Indonesia (BSI) untuk proyek Cisumdawu yang sedang berjalan. Manajemen menyebut bunga pinjaman dari perbankan saat ini masih kompetitif di kisaran satu digit, dan akan memprioritaskan pendanaan lewat ekuitas apabila bunga bank dinilai terlalu tinggi.",
+   "Soal rencana proyek Tol Pluit-Bandara, manajemen menegaskan proyek ini masih dikembangkan sendiri oleh CMNP, bukan lewat kerja sama (joint venture) dengan PT Jasa Marga (Persero) Tbk yang saat ini memegang konsesi Tol Sedyatmo di koridor yang sama. Perseroan baru mengantongi izin prinsip untuk inisiasi proyek dan masih menunggu izin sebagai pemrakarsa dari regulator sebelum melanjutkan proses lewat skema kerja sama pemerintah dan badan usaha (PPP).",
+   "Rencana besar yang sudah diumumkan sebelumnya tetap berlaku: lima proyek tol baru senilai total Rp74,65 triliun hingga 2035, dibiayai Rp28,74 triliun dari modal sendiri dan Rp45,92 triliun dari pinjaman. Proyeksi keuangan Perseroan sendiri menunjukkan rasio utang terhadap ekuitas (DER) naik dari 0,42 kali pada 2025 menjadi 0,66 kali pada 2027, sementara laba bersih yang turun dari Rp1,056 triliun pada 2023 menjadi sekitar Rp934 miliar pada 2025 diproyeksikan naik lagi menjadi Rp1,133 triliun pada 2027 seiring proyek-proyek baru mulai beroperasi."
   ],
   "fotoAdegan": "Construction workers and cranes building an elevated highway viaduct over a busy urban road in Jakarta, overcast afternoon light",
-  "takeaway": "Materi ini tergolong netral bagi pemegang saham CMNP: rencana ekspansi tol senilai Rp74,65 triliun berpotensi mendongkrak pendapatan jangka panjang, tapi dibiayai dengan porsi utang yang lebih besar dibanding modal sendiri sehingga menambah beban finansial dalam beberapa tahun ke depan. Yang tersentuh adalah rasio utang terhadap ekuitas atau DER, yakni perbandingan antara utang perusahaan dan modal yang disetor pemegang saham; menurut proyeksi CMNP sendiri, rasio ini naik dari 0,42 kali pada 2025 menjadi 0,66 kali pada 2027, artinya perusahaan makin bergantung pada pinjaman untuk membangun proyek-proyek barunya. Laba bersih CMNP pun belum sepenuhnya pulih, dari Rp1,056 triliun pada 2023 turun jadi sekitar Rp934 miliar pada 2025, sebelum diproyeksikan naik lagi menjadi Rp1,133 triliun pada 2027 seiring proyek-proyek baru mulai beroperasi. Yang perlu dipantau pemegang saham adalah paparan langsung manajemen dalam Public Expose Tahunan pada 30 November 2026, termasuk penjelasan lebih rinci soal skema pendanaan Rp45,919 triliun utang dan progres konstruksi ruas HBR II yang ditargetkan rampung awal 2028.",
-  "sentimen": "netral",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi CMNP: manajemen mengamankan komitmen pendanaan bank hingga Rp6 triliun dari SMI untuk HBR II serta dukungan BRI dan BSI untuk proyek lain dengan bunga yang masih satu digit, sambil menunda PUTHMETD III sehingga pemegang saham lama tidak langsung terdilusi tahun ini. Pos yang tersentuh adalah beban bunga dan jumlah saham beredar, karena pinjaman baru menambah utang berbunga yang membebani laba, sementara PUTHMETD III yang berencana menerbitkan sekitar 2,2 miliar saham baru nantinya bisa menekan laba per saham begitu benar dilaksanakan. Yang perlu dipantau pemegang saham adalah apakah PUTHMETD III benar berjalan pada 2027 dan berapa harga pelaksanaannya, progres konstruksi HBR II yang ditargetkan rampung Februari 2028, serta status pengajuan CMNP sebagai pemrakarsa proyek Pluit-Bandara ke regulator.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -11116,7 +11448,16 @@ var ARTICLES = [
     "tanggal": "2026-11-30",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 CMNP"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T16:44:42",
+    "ringkas": "Hasil Public Expose CMNP mengungkap PUTHMETD III (right issue) ditunda ke 2027 dan komitmen pendanaan bank Rp6 triliun untuk proyek HBR II.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CMNP_E003_fe796520-d3a2-4c0d-952c-8f30708249ee-20261203164444.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-03T16:44:42"
  },
  {
   "slug": "dividen-interim-aadi-us-500-juta-cair-11-desember-2026",
@@ -28694,8 +29035,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-brms-30-november-paparkan-kinerja-2025",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BRMS 20 November: [Laba Bersih] 9M2026 Turun 35%",
-  "deck": "BRMS merilis materi Public Expose, lebih cepat dari tenggat: laba bersih 9 bulan 2026 turun 35% jadi US$24,3 juta, namun kuartal III sudah pulih.",
+  "title": "Public Expose BRMS 30 November: [Produksi] Emas 2027 Target 90 Koz",
+  "deck": "Laporan hasil Public Expose 30 November: manajemen BRMS targetkan produksi emas tembus di atas 90.000 ons pada 2027, ditopang pabrik baru dan tambang bawah tanah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T16:42:20",
@@ -28705,17 +29046,17 @@ var ARTICLES = [
   "tags": [
    "BRMS",
    "Public Expose",
-   "Kinerja Keuangan",
-   "Pertambangan Emas"
+   "Bumi Resources Minerals",
+   "produksi emas"
   ],
   "body": [
-   "Bumi Resources Minerals Tbk (BRMS) menyerahkan materi Public Expose Tahunan ke Bursa Efek Indonesia pada Jumat, 20 November 2026, lebih cepat lima hari dari tenggat 25 November 2026. Materi itu memuat kinerja sembilan bulan 2026: pendapatan konsolidasi US$167,58 juta, turun 8,7 persen dari US$183,58 juta pada periode yang sama tahun lalu. Laba usaha turun lebih dalam, 25,4 persen menjadi US$52,01 juta, dan laba bersih turun 35,4 persen menjadi US$24,29 juta.",
-   "Penurunan ini sebagian besar berasal dari kuartal II 2026, saat anak usaha Citra Palu Minerals menghentikan sementara penambangan terbuka di tambang River Reef Poboya untuk pekerjaan pushback, yaitu mengupas lapisan batuan penutup sebelum bisa menambang bijih di bawahnya, dan hanya 70 persen produksi emas yang terjual akibat kelebihan pasokan emas di pasar domestik. Pada kuartal itu perusahaan bahkan mencatat rugi bersih US$4,78 juta. BRMS menyebut kedua masalah itu sudah teratasi: pushback selesai Juli 2026 dan penambangan terbuka kembali berjalan di semester kedua 2026, sementara Citra Palu Minerals telah mengikat kontrak jual emas ke pembeli domestik dengan harga kompetitif sejak Juni 2026.",
-   "Data kuartal III 2026 yang baru diungkap menunjukkan pemulihan itu: pendapatan naik menjadi US$71,79 juta, mendekati level kuartal I (US$69,47 juta) dan jauh di atas kuartal II (US$26,32 juta), dengan laba bersih kembali positif US$11,01 juta. Secara volume, penjualan emas sembilan bulan 2026 tercatat 37.839 ons, turun dari 56.552 ons pada periode yang sama 2025, namun harga jual rata-rata emas justru naik dari US$3.156 menjadi US$4.280 per ons, yang menahan sebagian dampak penurunan volume terhadap pendapatan.",
-   "Acara Public Expose Tahunan BRMS sendiri tetap berlangsung sesuai jadwal semula, Senin, 30 November 2026 pukul 14.00 WIB di Denpasar Room, Hotel The Westin Jakarta, Kuningan, Jakarta Selatan. Dalam acara itu, jajaran direksi akan memaparkan ulang profil perusahaan dan anak usaha, profil manajemen, serta kinerja produksi dan keuangan tahun buku 2025 secara langsung kepada publik dan investor."
+   "Bumi Resources Minerals Tbk (BRMS) menyerahkan Laporan Pelaksanaan Public Expose Tahunan ke Bursa Efek Indonesia pada Rabu, 3 Desember 2026, berisi ringkasan tanya jawab dari acara yang digelar 30 November 2026 di Hotel The Westin Jakarta dan dihadiri 127 peserta di luar jajaran manajemen dan karyawan perusahaan. Direktur Utama Agoes Projosasmito dan enam direktur lain hadir, dengan pemaparan materi disampaikan oleh Direktur sekaligus Chief Investor Relations Officer, Herwin Wahyu Hidayat.",
+   "Dalam sesi tanya jawab, manajemen menyebut produksi emas tahun buku 2026 diproyeksikan berada di kisaran 65.000 sampai 70.000 ons, lebih rendah dari 72.000 ons pada 2025 akibat gangguan produksi di kuartal II. Untuk 2027, manajemen menargetkan produksi tembus di atas 90.000 ons, didorong oleh peningkatan kapasitas pabrik pengolahan emas pertama dari 500 ton menjadi 2.000 ton bijih per hari serta mulai beroperasinya tambang bawah tanah pada semester kedua 2027 dengan kadar emas rata-rata di atas 3,5 gram per ton, jauh lebih tinggi dari tambang terbuka yang sekitar 1,5 gram per ton. Manajemen juga menyebut margin laba bersih perusahaan konsisten di kisaran 20 sampai 25 persen dalam tiga tahun terakhir.",
+   "Soal proyek lain, anak usaha Linge Mineral Resources (LMR) baru mengantongi Izin Usaha Pertambangan Operasi Produksi pada Juli 2026 untuk 20 tahun ke depan, namun masih memproses izin pinjam pakai kawasan hutan sebelum bisa memulai konstruksi dan produksi. Sementara itu, Gorontalo Minerals (GM), proyek tembaga dan emas perusahaan, masih dalam tahap eksplorasi di area Cabang Kiri, dengan estimasi sumber daya dari hasil pengeboran dijadwalkan diumumkan tahun depan, sedangkan tahap studi kelayakan pabrik pengolahan baru akan dibahas sekitar lima tahun mendatang. Manajemen juga merespons pertanyaan analis soal rencana aturan baru yang mewajibkan minimum 70 persen manfaat bagi negara dari setiap izin usaha pertambangan, dengan menyatakan masih menunggu kejelasan apakah basis hitungannya dari porsi saham, pendapatan, atau laba bersih, sembari mengingatkan perusahaan sudah menanggung royalti 16 persen dan bea keluar ekspor 10 persen.",
+   "Laporan ini melengkapi materi yang sebelumnya diserahkan BRMS pada 20 November 2026, yang menunjukkan laba bersih sembilan bulan 2026 turun 35,4 persen menjadi US$24,29 juta akibat penghentian sementara penambangan terbuka di Citra Palu Minerals untuk pekerjaan pushback dan kelebihan pasokan emas di pasar domestik pada kuartal II. Perusahaan menyebut kedua masalah itu sudah teratasi, dan data kuartal III 2026 menunjukkan pemulihan dengan laba bersih kembali positif US$11,01 juta, sejalan dengan acara Public Expose yang akhirnya berlangsung sesuai jadwal pada 30 November 2026."
   ],
   "fotoAdegan": "Miners in helmets inspecting stacked ore samples at an open-pit mineral mining site under bright daylight.",
-  "takeaway": "Laporan ini condong netral: performa sembilan bulan 2026 BRMS memang melemah secara tahunan, tapi penyebabnya satu kuartal bermasalah yang perusahaan sendiri akui sudah selesai, dan data kuartal III justru menunjukkan pemulihan nyata, bukan sekadar klaim. Yang tersentuh adalah laba usaha dan laba bersih, dua pos yang mencerminkan seberapa efisien perusahaan mengubah pendapatan jadi keuntungan setelah dipotong biaya operasional dan beban lain, sehingga pelaku pasar memakainya untuk menilai kesehatan bisnis dari waktu ke waktu. Harga jual rata-rata emas dan perak yang naik turut menahan dampak turunnya volume penjualan, menunjukkan margin per unit sebenarnya membaik meski jumlah yang terjual berkurang. Yang perlu dipantau berikutnya adalah Public Expose Tahunan BRMS pada Senin, 30 November 2026 pukul 14.00 WIB di Hotel The Westin Jakarta, saat manajemen akan menjawab langsung pertanyaan investor soal proyeksi semester kedua 2026 setelah pemulihan di kuartal III.",
+  "takeaway": "Laporan ini condong netral karena isinya rangkuman tanya jawab dan target produksi ke depan, bukan keputusan korporasi baru yang mengubah neraca saat ini. Pos yang tersentuh adalah volume produksi emas, yang menentukan pendapatan masa depan lewat rumus volume dikali harga jual, dan margin laba bersih yang menurut manajemen konsisten di kisaran 20-25 persen dalam tiga tahun terakhir, sehingga pelaku pasar memakainya untuk menilai seberapa berkelanjutan profitabilitas BRMS. Yang perlu dipantau berikutnya adalah pengumuman resmi estimasi sumber daya tembaga dari hasil pengeboran Gorontalo Minerals yang dijadwalkan tahun depan, proses perizinan pinjam pakai kawasan hutan untuk proyek Linge Mineral Resources sebelum konstruksi dimulai, dan kejelasan dari pemerintah soal mekanisme aturan minimum manfaat 70 persen bagi negara yang bisa menambah beban perusahaan di luar royalti 16 persen dan bea keluar ekspor 10 persen yang sudah berjalan.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
@@ -28731,9 +29072,15 @@ var ARTICLES = [
     "ringkas": "Materi Public Expose BRMS: laba bersih 9M2026 turun 35% jadi US$24,3 juta, tapi kuartal III sudah pulih.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c408bac045_efd95e355b.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-03T17:04:44",
+    "ringkas": "Laporan hasil Public Expose 30 November: manajemen BRMS targetkan produksi emas tembus 90.000 ons pada 2027 ditopang pabrik baru dan tambang bawah tanah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BRMS_E003_6923f67d-ee8b-47e8-8bc4-ebc119e98703-20261203170446.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-11-20T15:36:32"
+  "diperbarui": "2026-12-03T17:04:44"
  },
  {
   "slug": "testdwhshm-manajer-investasi-baru-jadi-indo-premier-13-nov",

@@ -3,6 +3,66 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bbtn-rampungkan-transfer-aset-kredit-smbci-final-rp7-47-triliun",
+  "category": "Aksi Korporasi",
+  "title": "BBTN Rampungkan Transfer Aset Kredit SMBCI, [Final] Rp7,47 Triliun",
+  "deck": "BBTN dan SMBC Indonesia menandatangani laporan penyelesaian final pengalihan aset pinjaman pensiunan, nilai akhir Rp7,47 triliun, naik dari estimasi awal Rp7,34 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T09:32:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBTN_E019_f1d2d892-9575-4542-828e-e41d140898a8-20261203093231.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBTN",
+  "tags": [
+   "BBTN",
+   "SMBC Indonesia",
+   "pengalihan aset pinjaman",
+   "perbankan"
+  ],
+  "body": [
+   "PT Bank Tabungan Negara (Persero) Tbk (BBTN) dan PT Bank SMBC Indonesia Tbk (SMBCI) menandatangani laporan penyelesaian final atas transaksi pengalihan aset pinjaman bersyarat pada 2 Desember 2026. Berdasarkan hasil rekonsiliasi atas portofolio yang dialihkan, nilai final transaksi tercatat Rp7.466.929.115.372 atau sekitar Rp7,47 triliun, naik sekitar Rp123,68 miliar, atau 1,7 persen, dari nilai estimasi awal Rp7.343.253.303.183 yang tercantum dalam perjanjian dan akta pengalihan (cessie).",
+   "Transaksi ini merupakan kelanjutan dari Perjanjian Pengalihan Aset Pinjaman Bersyarat (Conditional Loan Asset Transfer Agreement atau CLATA) yang ditandatangani BBTN dan SMBCI pada 22 Mei 2026. Dalam perjanjian itu, SMBCI selaku penjual sepakat mengalihkan aset pinjaman kepada BBTN selaku pembeli, mencakup kredit pensiunan dan pra-pensiunan yang manfaat pensiunnya dikelola ASABRI dan dana pensiun lain, serta pinjaman karyawan aktif. Proses pengalihan secara hukum, berupa akta cessie di hadapan notaris, sudah dilakukan pada 14 Agustus 2026, dan BBTN saat itu telah membayar harga pembelian berdasarkan nilai estimasi, sebelum nilai finalnya dikonfirmasi lewat laporan penyelesaian pada awal Desember ini.",
+   "BBTN menyatakan dampak dari transaksi ini adalah bertambahnya total aset perseroan, khususnya portofolio kredit, yang diproyeksikan berpengaruh baik bagi kelangsungan dan pertumbuhan bisnis ke depan. Perseroan juga menegaskan transaksi ini bukan transaksi afiliasi maupun transaksi dengan benturan kepentingan, dan tidak tergolong transaksi material karena nilainya tidak mencapai 20 persen dari ekuitas perseroan berdasarkan laporan keuangan konsolidasian interim per 30 September 2026. Keterbukaan informasi ini ditandatangani oleh Ramon Armando selaku Corporate Secretary BBTN."
+  ],
+  "fotoAdegan": "Elderly customers consulting with a bank officer at a teller counter inside a modern branch, soft morning light",
+  "takeaway": "Laporan ini netral bagi BBTN karena besaran transaksinya sudah diketahui publik sejak Mei 2026, dan yang baru hari ini cuma konfirmasi nilai final yang naik tipis 1,7 persen dari estimasi awal, selisih yang terlalu kecil untuk dibaca sebagai sinyal kuat ke arah mana pun. Pos yang tersentuh adalah total aset dan portofolio kredit, sebab BBTN kini resmi mencatat tambahan piutang pinjaman senilai Rp7,47 triliun di bukunya, yang berarti potensi pendapatan bunga baru tapi juga tambahan beban mengelola risiko kredit dari pinjaman pensiunan yang diambil alih. Ekuitas perseroan juga relevan di sini karena nilai transaksi dijaga di bawah 20 persen dari ekuitas sehingga tidak memerlukan persetujuan RUPS sebagai transaksi material. Karena dokumen ini sudah menandai penyelesaian final tanpa agenda lanjutan, hal yang perlu dipantau pembaca adalah bagaimana tambahan portofolio kredit pensiunan ini tercermin pada kualitas aset dan rasio kredit bermasalah BBTN di laporan keuangan kuartal berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "tifa-dapat-pinjaman-us-10-juta-dari-kdb-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "TIFA Dapat Pinjaman US$10 Juta dari KDB: [Transaksi Afiliasi]",
+  "deck": "KDB Tifa Finance menerima fasilitas kredit US$10 juta, sekitar Rp183,92 miliar, dari pemegang saham pengendalinya, Korea Development Bank, bertenor dua tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T08:52:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TIFA_E019_75fd5d4a-acce-4804-8042-bc2201fab66d-20261203085221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TIFA",
+  "tags": [
+   "TIFA",
+   "KDB Tifa Finance",
+   "transaksi afiliasi",
+   "fasilitas kredit"
+  ],
+  "body": [
+   "KDB Tifa Finance Tbk (TIFA) mengumumkan telah menerima fasilitas kredit baru dari Korea Development Bank (KDB), pemegang saham pengendali perusahaan, pada 2 Desember 2026. Nilai fasilitas ini sebesar US$10 juta, atau setara Rp183,92 miliar berdasarkan kurs tengah Bank Indonesia pada tanggal yang sama, yaitu Rp18.392 per dolar AS. Perseroan menyebut transaksi ini sebagai transaksi afiliasi yang tidak mengandung benturan kepentingan, dan nilainya setara 15,10 persen dari ekuitas perusahaan berdasarkan laporan keuangan audit per 31 Desember 2025, sehingga belum masuk kategori transaksi material menurut aturan Otoritas Jasa Keuangan.",
+   "Dari salinan perjanjian kredit yang dilampirkan, dana ditarik pada 2 Desember 2026 dan jatuh tempo pada 2 Desember 2028, dengan tenor dua tahun. Bunga yang dikenakan mengacu pada suku bunga acuan dolar AS 3 bulan (Term SOFR) ditambah 0,64 persen per tahun, dievaluasi setiap tiga bulan. Perjanjian juga menyebutkan TIFA tidak bisa melunasi pinjaman ini lebih cepat dari jadwal, kecuali mendapat izin khusus dari kantor pusat KDB di Seoul, misalnya untuk keperluan kepatuhan terhadap regulasi. Dokumen ditandatangani oleh Cho Jae Seong selaku Presiden Direktur TIFA, dengan pihak KDB diwakili Kim Eun Young selaku General Manager Global Business Department di kantor pusat KDB.",
+   "Dalam keterbukaan informasi ke bursa, manajemen menyatakan transaksi ini tidak berdampak pada kegiatan operasional maupun kelangsungan usaha perseroan. Dampak hukumnya adalah munculnya kewajiban TIFA untuk memenuhi seluruh ketentuan dalam perjanjian kredit tersebut, sementara dampak keuangannya adalah bertambahnya liabilitas atau utang perusahaan. Laporan ini ditandatangani oleh Presiden Direktur Cho Jae Seong dan Direktur Eun Seonghyuk."
+  ],
+  "fotoAdegan": "Loan officers reviewing paperwork at a finance company office desk, blurred documents, soft daylight through glass windows, Jakarta.",
+  "takeaway": "Laporan ini netral bagi TIFA: pinjaman dari pemegang saham pengendali menambah utang perusahaan, tapi memberi dana segar dengan bunga yang relatif kompetitif karena berasal dari induk usaha, dan nilainya masih di bawah ambang batas transaksi material. Pos yang tersentuh adalah liabilitas, yaitu total utang perusahaan, yang bertambah sekitar Rp183,92 miliar, karena pelaku pasar memakai perbandingan utang terhadap ekuitas untuk menilai seberapa besar beban yang harus ditanggung perusahaan pembiayaan ini dibanding modalnya sendiri. Yang perlu dipantau berikutnya adalah jatuh tempo pelunasan pinjaman pada 2 Desember 2028, serta laporan keuangan periode mendatang untuk melihat apakah dana ini benar disalurkan menjadi pembiayaan baru atau justru memberatkan rasio utang perusahaan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Penarikan fasilitas kredit US$10 juta dari KDB"
+   }
+  ]
+ },
+ {
   "slug": "ombudsman-94-daerah-timur-belum-dapat-konversi-lpg",
   "category": "Energi",
   "title": "Ombudsman: 94 Daerah Timur Belum Dapat [Konversi] LPG",
@@ -469,6 +529,44 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-29",
     "acara": "Jatuh tempo pembayaran pokok Obligasi Berkelanjutan I Tahap I 2025 Seri A"
+   }
+  ]
+ },
+ {
+  "slug": "perdagangan-hmetd-bmas-r-berakhir-3-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Perdagangan HMETD BMAS-R [Berakhir] 3 Desember 2026",
+  "deck": "Masa perdagangan hak beli saham baru BMAS-R tutup 3 Desember 2026, kodenya dicabut dari bursa mulai hari berikutnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "2 Desember 2026",
+  "isoDate": "2026-12-02T17:40:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan BMAS-R261203-No. Peng-00235BEI.POP12-2026.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMAS-R",
+  "tags": [
+   "BMAS-R",
+   "BMAS",
+   "HMETD",
+   "Bank Kasikorn Indonesia"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengingatkan bahwa masa perdagangan Hak Memesan Efek Terlebih Dahulu (HMETD) milik PT Bank Kasikorn Indonesia Tbk, dengan kode BMAS-R, berakhir pada 3 Desember 2026. HMETD adalah hak yang diberikan kepada pemegang saham lama agar bisa membeli saham baru lebih dulu ketika perusahaan menerbitkan saham tambahan lewat rights issue. Hak ini sendiri bisa diperjualbelikan sementara waktu sebelum digunakan atau kedaluwarsa, dan menurut pengumuman BEI No. Peng-00235/BEI.POP/12-2026 tertanggal 2 Desember 2026, periode jual beli itu berlangsung sejak 27 November 2026.",
+   "Terhitung mulai 4 Desember 2026, kode BMAS-R tidak lagi bisa diperdagangkan di bursa dan dikeluarkan dari daftar efek tercatat BEI. Artinya, pemegang HMETD yang belum menjual atau menggunakan haknya untuk membeli saham baru BMAS harus menyelesaikannya sebelum tanggal tersebut, karena setelah itu kode rights ini tidak lagi bisa ditransaksikan di pasar. Pengumuman ini merujuk pada ketetapan BEI sebelumnya, No. Peng-P-01256/BEI.PP1/11-2026 tanggal 26 November 2026, tentang pencatatan efek bersifat ekuitas dan pra pencatatan saham baru hasil rights issue BMAS.",
+   "Dokumen ini ditandatangani secara elektronik oleh Kepala Divisi Pengaturan dan Operasional Perdagangan BEI, Pande Made Kusuma Ari A., dan Kepala Divisi Penilaian Perusahaan 1, Teuku Fahmi Ariandar."
+  ],
+  "fotoAdegan": "Modern glass-fronted bank branch exterior in a busy Jakarta business district, pedestrians passing by in midday light",
+  "takeaway": "Laporan ini netral bagi penilaian fundamental BMAS karena isinya murni jadwal teknis bursa, bukan informasi baru soal kondisi keuangan perusahaan. Yang tersentuh adalah jumlah saham beredar: HMETD ini muncul karena BMAS menerbitkan saham baru lewat rights issue, dan begitu saham baru itu resmi tercatat, jumlah saham beredar bertambah sehingga laba per saham berpotensi terdilusi, meski laporan ini tidak menyebut berapa lembar saham baru yang diterbitkan. Yang perlu dipantau selanjutnya adalah pengumuman hasil rights issue, termasuk berapa HMETD yang akhirnya dieksekusi menjadi saham dan tanggal pencatatan resmi saham baru BMAS di BEI, karena informasi itu baru akan menentukan dampak nyatanya bagi pemegang saham.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Batas Akhir Perdagangan HMETD Bank Kasikorn Indonesia Tbk. (BMAS-R)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Batas akhir perdagangan HMETD BMAS-R"
+   },
+   {
+    "tanggal": "2026-12-04",
+    "acara": "BMAS-R dikeluarkan dari daftar efek tercatat BEI"
    }
   ]
  },
@@ -49676,8 +49774,8 @@ var ARTICLES = [
  {
   "slug": "ssms-bagikan-dividen-interim-rp52-49-per-saham",
   "category": "Aksi Korporasi",
-  "title": "SSMS Bagikan [Dividen] Interim Rp52,49 per Saham",
-  "deck": "SSMS akan membagikan dividen interim Rp500 miliar atau Rp52,49 per saham, dengan recording date 12 November dan pembayaran 2 Desember 2026.",
+  "title": "Dividen Interim SSMS Rp52,49 per Saham [Dibayarkan] 2 Desember 2026",
+  "deck": "SSMS melaporkan ke OJK bahwa dividen interim Rp52,49 per saham senilai Rp500 miliar sudah dibayarkan pada 2 Desember 2026, sesuai jadwal yang diumumkan bulan lalu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 November 2026",
   "isoDate": "2026-11-02T16:11:59",
@@ -49686,18 +49784,50 @@ var ARTICLES = [
   "emiten": "SSMS",
   "tags": [
    "SSMS",
-   "dividen",
-   "pasar modal",
-   "emiten sawit"
+   "dividen interim",
+   "pembayaran dividen",
+   "sawit"
   ],
   "body": [
-   "PT Sawit Sumbermas Sarana Tbk (SSMS) akan membagikan dividen interim untuk tahun buku 2026 sebesar Rp52,49 per saham, dengan total nilai dividen Rp500 miliar. Nilai minimum dan maksimum dividen yang ditetapkan sama, yakni Rp500 miliar, sehingga jumlahnya sudah final dan tidak akan berubah. Keputusan ini diambil Direksi dan disetujui Dewan Komisaris pada 29 Oktober 2026, mengacu pada Laporan Keuangan Konsolidasian Interim per 30 September 2026.",
-   "Jadwal pembagian dividen sebagai berikut: cum dividen di pasar reguler dan negosiasi berakhir 10 November 2026, disusul ex dividen pada 11 November 2026. Di pasar tunai, cum dividen jatuh pada 12 November 2026 dan ex dividen pada 13 November 2026. Tanggal pencatatan pemegang saham yang berhak atas dividen (recording date) ditetapkan 12 November 2026 pukul 16.00 WIB, dan pembayaran dijadwalkan paling lambat 2 Desember 2026.",
-   "Berdasarkan data keuangan per 30 September 2026, laba bersih yang diatribusikan ke entitas induk tercatat Rp1,586 triliun, saldo laba ditahan yang tidak dibatasi penggunaannya Rp3,046 triliun, dan total ekuitas perusahaan Rp3,611 triliun. Bagi pemegang saham dengan saham fisik (warkat), pembayaran dilakukan lewat transfer bank setelah menyampaikan data rekening ke biro administrasi efek PT Datindo Entrycom paling lambat 12 November 2026 pukul 16.00 WIB, sementara pemegang saham di penitipan kolektif KSEI menerima dividen lewat perantara rekening masing-masing. Pemegang saham wajib pajak dalam negeri juga perlu menyerahkan NPWP sebelum tenggat yang sama agar tidak dikenakan pajak dengan tarif lebih tinggi yang berlaku untuk wajib pajak tanpa NPWP."
+   "PT Sawit Sumbermas Sarana Tbk (SSMS) memastikan dividen interim untuk tahun buku 2026 senilai Rp500 miliar, atau Rp52,49 per saham, telah dibayarkan pada 2 Desember 2026. Konfirmasi ini disampaikan perusahaan melalui laporan informasi atau fakta material kepada Otoritas Jasa Keuangan, menandai bahwa rencana dividen yang diumumkan akhir Oktober lalu benar terealisasi sesuai jadwal.",
+   "Keputusan pembagian dividen ini sebelumnya diambil Direksi dan disetujui Dewan Komisaris pada 29 Oktober 2026, dengan nilai yang sudah final sejak awal karena batas minimum dan maksimumnya sama-sama Rp500 miliar. Tanggal pencatatan pemegang saham yang berhak atas dividen (recording date) ditetapkan 12 November 2026 pukul 16.00 WIB, setelah melewati masa cum dividen di pasar reguler dan negosiasi pada 10 November serta di pasar tunai pada 12 November 2026.",
+   "Dasar pembagian dividen ini adalah Laporan Keuangan Konsolidasian Interim per 30 September 2026, yang mencatat laba bersih yang diatribusikan ke entitas induk sebesar Rp1,586 triliun, saldo laba ditahan yang tidak dibatasi penggunaannya Rp3,046 triliun, dan total ekuitas Rp3,611 triliun. Dengan pembayaran tunai ini, SSMS menegaskan tidak ada dampak material terhadap kegiatan operasional, aspek hukum, maupun kelangsungan usahanya."
   ],
   "fotoAdegan": "Workers loading freshly harvested oil palm fruit bunches onto a truck at a rural plantation collection point, tropical daylight",
-  "takeaway": "Laporan ini condong positif bagi SSMS, karena pembagian dividen interim menunjukkan perusahaan percaya kasnya cukup kuat untuk mengembalikan sebagian laba ke pemegang saham di tengah tahun buku, bukan menunggu RUPS tahunan. Yang tersentuh adalah ekuitas dan arus kas, total ekuitas Rp3,61 triliun akan berkurang sekitar Rp500 miliar begitu dividen dibayarkan, dan uang tunai sebesar itu akan keluar dari kas perusahaan pada awal Desember, pengeluaran yang pantas dicermati karena laporan keuangan SSMS pekan lalu juga menunjukkan utang bank jangka pendek melonjak tajam. Porsinya sendiri terhitung moderat, sekitar sepertiga dari laba bersih sembilan bulan Rp1,58 triliun, sehingga mayoritas laba masih ditahan perusahaan untuk kebutuhan lain. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 12 November 2026 pukul 16.00 WIB yang menentukan siapa berhak atas dividen, serta realisasi pembayaran pada 2 Desember 2026 sebagai konfirmasi akhir bahwa jadwal ini benar dijalankan.",
-  "sentimen": "positif"
+  "takeaway": "Laporan ini condong positif bagi SSMS, karena perusahaan membuktikan mampu membayar tunai Rp500 miliar tepat sesuai jadwal yang dijanjikan, sinyal bahwa kasnya cukup kuat meski laporan keuangan sebelumnya menunjukkan utang bank jangka pendek yang melonjak. Yang tersentuh adalah arus kas dan ekuitas, uang tunai sebesar Rp500 miliar kini sudah benar keluar dari kas perusahaan pada 2 Desember, dan ekuitas yang per akhir September tercatat Rp3,611 triliun akan menyusut sebesar itu begitu dicatat dalam laporan keuangan berikutnya. Karena ini dividen tunai, bukan dividen saham, jumlah saham beredar dan laba per saham ke depan tidak terpengaruh oleh aksi ini. Dokumen ini sendiri tidak memuat tanggal atau agenda baru ke depan, sehingga titik pemantauan selanjutnya adalah laporan keuangan tahunan 2026 SSMS untuk melihat apakah penyusutan ekuitas dan kondisi utang jangka pendek tersebut benar tercermin sesuai perkiraan.",
+  "sentimen": "positif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T08:34:12",
+    "ringkas": "SSMS mengonfirmasi dividen interim Rp52,49 per saham senilai Rp500 miliar telah dibayarkan pada 2 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SSMS_E007_b5d394de-e2c3-46e3-b390-4f37ee9b52c7-20261203083414.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim"
+   }
+  ],
+  "diperbarui": "2026-12-03T08:34:12",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-10",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-11-11",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-11-12",
+    "acara": "Cum dividen di pasar tunai, recording date pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2026-11-13",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Pembayaran dividen interim terealisasi"
+   }
+  ],
+  "peristiwa": "dividen"
  },
  {
   "slug": "nice-perpanjang-fasilitas-kredit-citibank-rp100-miliar",

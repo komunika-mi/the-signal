@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bbtn-rampungkan-transfer-aset-kredit-smbci-final-rp7-47-triliun",
+  "category": "Aksi Korporasi",
+  "title": "BBTN Rampungkan Transfer Aset Kredit SMBCI, [Final] Rp7,47 Triliun",
+  "deck": "BBTN dan SMBC Indonesia menandatangani laporan penyelesaian final pengalihan aset pinjaman pensiunan, nilai akhir Rp7,47 triliun, naik dari estimasi awal Rp7,34 triliun.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBTN",
+   "SMBC Indonesia",
+   "pengalihan aset pinjaman",
+   "perbankan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBTN_E019_f1d2d892-9575-4542-828e-e41d140898a8-20261203093231.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tifa-dapat-pinjaman-us-10-juta-dari-kdb-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "TIFA Dapat Pinjaman US$10 Juta dari KDB: [Transaksi Afiliasi]",
+  "deck": "KDB Tifa Finance menerima fasilitas kredit US$10 juta, sekitar Rp183,92 miliar, dari pemegang saham pengendalinya, Korea Development Bank, bertenor dua tahun.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TIFA",
+   "KDB Tifa Finance",
+   "transaksi afiliasi",
+   "fasilitas kredit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TIFA_E019_75fd5d4a-acce-4804-8042-bc2201fab66d-20261203085221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ombudsman-94-daerah-timur-belum-dapat-konversi-lpg",
   "category": "Energi",
   "title": "Ombudsman: 94 Daerah Timur Belum Dapat [Konversi] LPG",
@@ -268,6 +300,22 @@ var ARTICLES = [
    "pembayaran utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BMRI_E019_f282f8f3-28ed-4697-bdaa-dd53a8c10364-20261202175122.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perdagangan-hmetd-bmas-r-berakhir-3-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Perdagangan HMETD BMAS-R [Berakhir] 3 Desember 2026",
+  "deck": "Masa perdagangan hak beli saham baru BMAS-R tutup 3 Desember 2026, kodenya dicabut dari bursa mulai hari berikutnya.",
+  "date": "2 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMAS-R",
+   "BMAS",
+   "HMETD",
+   "Bank Kasikorn Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan BMAS-R261203-No. Peng-00235BEI.POP12-2026.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6465,53 +6513,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7245/menko-airlangga-tegaskan-komitmen-indonesia-untuk-memperkuat-kemitraan-ekonomi-dengan-inggris",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "bursa-berjangka-komoditi-tumbuh-54-pajak-final-disiapkan",
-  "category": "Pasar Modal",
-  "title": "Bursa Berjangka Komoditi Tumbuh 54%, Pajak [Final] Disiapkan",
-  "deck": "Transaksi bursa berjangka komoditi melonjak 54,28 persen dalam 10 bulan 2026, sementara pemerintah menyiapkan skema pajak final baru bagi industri ini.",
-  "date": "24 November 2026",
-  "image": "assets/img/lantai-bursa-sepi.jpg",
-  "tags": [
-   "Bappebti",
-   "PPh Final",
-   "Perdagangan Berjangka Komoditi",
-   "Aspebtindo"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/bappebti-perkuat-perlindungan-masyarakat-dan-dorong-penerapan-pph-final",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "fatwa-baru-akui-jual-beli-emas-digital-sah-secara-syariah",
-  "category": "Bisnis",
-  "title": "Fatwa Baru Akui Jual Beli Emas Digital [Sah] Secara Syariah",
-  "deck": "DSN-MUI menerbitkan fatwa yang mengatur syarat jual beli emas fisik secara digital, melengkapi aturan teknis Bappebti yang sudah berlaku sejak 2025.",
-  "date": "24 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
-  "tags": [
-   "emas digital",
-   "Bappebti",
-   "fatwa DSN-MUI",
-   "syariah"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perdagangan-emas-fisik-secara-digital-diperbolehkan-sepanjang-penuhi-ketentuan-dan-batasan",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "komisaris-independen-brrc-mundur-per-23-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "Komisaris Independen BRRC [Mundur] per 23 November 2026",
-  "deck": "Leo Herlambang mengundurkan diri sebagai Komisaris Independen PT Raja Roti Cemerlang Tbk per 23 November 2026, perusahaan sebut tidak ada dampak material.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRRC",
-   "Komisaris Independen",
-   "Tata Kelola Perusahaan",
-   "Pengunduran Diri"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BRRC_E019_906b5078-7413-4758-a238-ccaa6197e1b7-20261124123951.pdf",
-  "sourceLabel": "IDX"
  }
 ];

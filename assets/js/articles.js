@@ -3,6 +3,39 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "smcb-ajukan-delisting-dan-go-private-rupslb-8-desember",
+  "category": "Aksi Korporasi",
+  "title": "SMCB Ajukan [Delisting] dan Go Private, RUPSLB 8 Desember",
+  "deck": "SMCB mengajukan rencana penghapusan pencatatan saham dan perubahan jadi perusahaan tertutup, setelah dua tahun sahamnya disuspensi. Rinciannya menyusul bersama pengumuman RUPSLB 8 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T06:28:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_E019_9ab51da8-52dd-4445-8315-e9f4355ae432-20261204062806.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "delisting",
+   "go private",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Solusi Bangun Indonesia Tbk (SMCB) menyampaikan kepada Bursa Efek Indonesia, dengan tembusan ke OJK, bahwa pada 2 Desember 2026 perusahaan telah mengirim surat Nomor 00043/PD/SBI/XII/2026 berisi rencana penghapusan pencatatan saham (delisting) dan perubahan status dari perusahaan terbuka menjadi perusahaan tertutup (go private). Surat itu merujuk Ketentuan III.3.2.1 Peraturan Bursa I-N tentang delisting dan relisting, dan ditandatangani oleh Presiden Direktur Rizki Kresno Edhie Hambali.",
+   "Perusahaan menjelaskan tiga alasan rencana ini. Pertama, perdagangan saham SMCB di BEI sudah dihentikan sementara sejak 31 Januari 2025 berdasarkan pengumuman BEI Nomor Peng-S-00003/BEI.PLP/01-2025, sehingga sejak itu pemegang saham publik tidak bisa menjual sahamnya lewat pasar bursa. Kedua, SMCB mengaku tidak sanggup memenuhi aturan jumlah saham beredar publik minimum, yakni 12,5 persen paling lambat 31 Maret 2027 dan 15 persen paling lambat 31 Maret 2028, sementara perusahaan tidak berencana mencari dana baru lewat pasar modal dalam waktu dekat sehingga status perusahaan tertutup dinilai lebih sesuai dengan kebutuhan pendanaannya. Ketiga, perusahaan ingin memberi jalan keluar bagi pemegang saham publik dengan membeli kembali saham mereka sesuai aturan yang berlaku.",
+   "SMCB belum mengungkap skema harga, jadwal, atau mekanisme pembelian saham publik dalam laporan ini. Perusahaan menyatakan rincian lebih lanjut soal rencana go private dan delisting ini akan disampaikan bersamaan dengan pengumuman Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 8 Desember 2026."
+  ],
+  "fotoAdegan": "Cement silos and conveyor belts at an industrial plant under an overcast sky, workers in hard hats nearby",
+  "takeaway": "Rencana ini condong negatif bagi pemegang saham publik, karena perdagangan sahamnya sudah beku sejak Januari 2025 dan delisting ini mengunci mereka pada opsi menjual balik ke perusahaan, bukan lewat pasar terbuka yang harganya terbentuk dari permintaan banyak pembeli. Yang tersentuh adalah jumlah saham beredar dan ekuitas perusahaan, sebab dana untuk membeli balik saham publik akan keluar dari kas SMCB dan pada akhirnya mengonsentrasikan kepemilikan ke pemegang saham pengendali begitu transaksi ini benar-benar berjalan. Yang perlu dipantau adalah pengumuman RUPSLB pada 8 Desember 2026, karena di sanalah skema harga dan mekanisme pembelian saham publik baru akan dijelaskan secara rinci.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Pengumuman RUPSLB dan rincian rencana go private serta delisting"
+   }
+  ]
+ },
+ {
   "slug": "presiden-prabowo-sebut-ekonomi-ri-pragmatisme-rambah-otomotif",
   "category": "Industri",
   "title": "Presiden Prabowo Sebut Ekonomi RI [Pragmatisme], Rambah Otomotif",

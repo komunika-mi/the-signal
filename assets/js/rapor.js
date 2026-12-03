@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-02T19:40:18.959+07:00",
+ "diperbarui": "2026-12-03T23:49:40.580+07:00",
  "entri": [
+  {
+   "id": "2026-12-03-3",
+   "edisi": "2026-12-03",
+   "benang": "Distribusi Subsidi Energi dan Pupuk Belum Merata",
+   "klaim": "Kesenjangan pasokan pupuk bersubsidi di Riau dan konversi LPG di Indonesia Timur lebih mungkin belum terkejar sampai tutup tahun anggaran, sebab waktu yang tersisa di Desember jauh lebih singkat dibanding kekurangan yang terkumpul sepanjang tahun.",
+   "penanda": "Laporan realisasi pupuk bersubsidi saat tutup tahun anggaran akhir Desember dan respons resmi ESDM atas rekomendasi Ombudsman",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "tutup tahun anggaran akhir Desember dan respons resmi ESDM atas rekomendasi Ombudsman yang jatuh sekitar awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-03-2",
+   "edisi": "2026-12-03",
+   "benang": "Aturan Investasi Baru Menyasar Komoditas dan Standar",
+   "klaim": "Pemerintah tetap konsisten membuka pintu investasi di sektor komoditas sambil menambah lapisan aturan dan standar baru di baliknya, sejalan dengan arah yang sama pada edisi kemarin.",
+   "penanda": "Hasil kunjungan Komite Kebijakan Konsumen OECD ke Indonesia",
+   "tenggat": "2026-12-10",
+   "tenggatLabel": "kunjungan Komite Kebijakan Konsumen OECD ke Indonesia pada 8 sampai 10 Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-03-1",
+   "edisi": "2026-12-03",
+   "benang": "Defisit Ekuitas dan Likuiditas Menumpuk di Emiten Kecil",
+   "klaim": "Tekanan modal yang merambat dari defisit ekuitas di atas kertas ke likuiditas kas pada TGRA, DIGI, BABP, TAMA, dan IIKP menandakan tekanan yang lebih luas di emiten kecil, bukan sekadar kasus per kasus yang berdiri sendiri.",
+   "penanda": "Respons Bursa dan OJK terhadap defisit arus kas BABP",
+   "tenggat": null,
+   "tenggatLabel": "dalam waktu dekat",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-02-3",
    "edisi": "2026-12-02",
@@ -1264,7 +1297,7 @@ var RAPOR = {
    "penanda": "Total akhir nilai kesepakatan (MoU) Trade Expo Indonesia ke-41 saat pameran ditutup",
    "tenggat": "2026-10-18",
    "tenggatLabel": "ketika pameran ditutup 18 Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1286,7 +1319,7 @@ var RAPOR = {
    "penanda": "Nilai transaksi riil yang diumumkan begitu Trade Expo Indonesia 2026 selesai pekan ini",
    "tenggat": "2026-10-18",
    "tenggatLabel": "begitu Trade Expo Indonesia 2026 selesai pekan ini",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

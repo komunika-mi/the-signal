@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-dalami-dugaan-telat-notifikasi-akuisisi-mandala-multifinance",
+  "category": "Bisnis",
+  "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
+  "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "MUFG Bank",
+   "Mandala Multifinance",
+   "akuisisi"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-periksa-bukti-dugaan-keterlambatan-notifikasi-akuisisi-mandala-multifinance-oleh-mufg-bank",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kppu-dalami-dugaan-persekongkolan-revitalisasi-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "KPPU Dalami Dugaan [Persekongkolan] Revitalisasi Pasar Ciparay",
+  "deck": "KPPU memeriksa kepala desa dan seorang pedagang Pasar Ciparay untuk menelusuri proses pemilihan mitra revitalisasi, menjelang pemeriksaan Terlapor pada 8 Desember 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "persekongkolan usaha",
+   "revitalisasi pasar"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-proses-pemilihan-mitra-dan-kondisi-pedagang-dalam-perkara-revitalisasi-pasar-ciparay",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
   "category": "Aksi Korporasi",
   "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
@@ -1555,7 +1587,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -1571,7 +1603,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -1940,7 +1972,7 @@ var ARTICLES = [
   "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
   "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "bps",
    "kereta api",
@@ -4521,7 +4553,7 @@ var ARTICLES = [
   "title": "Kemendag [Integrasikan] Sistem Izin Ekspor-Impor Lewat Inatrade",
   "deck": "Kemendag menyambungkan sistem izin ekspor-impor Inatrade dengan layanan sejumlah instansi lewat SINSW untuk memangkas duplikasi dokumen pelaku usaha.",
   "date": "27 November 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "logistik",
    "ekspor",
@@ -4901,7 +4933,7 @@ var ARTICLES = [
   "title": "MUFG [Dipanggil] KPPU soal Telat Lapor Akuisisi Mandala Multifinance",
   "deck": "KPPU memanggil Presiden Direktur MUFG Bank sebagai terlapor dalam perkara dugaan keterlambatan notifikasi akuisisi PT Mandala Multifinance Tbk; sidang berikutnya dijadwalkan 3 Desember 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -5580,7 +5612,7 @@ var ARTICLES = [
   "title": "KPPU [Pantau] Harga Pangan Makassar Jelang Nataru 2027",
   "deck": "KPPU Makassar memantau harga cabai, bawang, beras, minyak goreng, gula, hingga daging di dua pasar tradisional menjelang Natal 2026 dan Tahun Baru 2027.",
   "date": "25 November 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "KPPU",
    "Harga Pangan",
@@ -6263,7 +6295,7 @@ var ARTICLES = [
   "title": "RI Kejar Keanggotaan [OECD], Sekjen Cormann ke Jakarta",
   "deck": "Sekretaris Jenderal OECD Mathias Cormann berkunjung ke Jakarta 25-26 November untuk mengecek proses aksesi Indonesia yang kini memasuki pembahasan teknis di 25 bidang.",
   "date": "24 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "OECD",
    "Aksesi OECD",
@@ -6457,7 +6489,7 @@ var ARTICLES = [
   "title": "KPPU [Tolak] Saksi Terlapor I dalam Sidang Pasar Ciparay",
   "deck": "KPPU menolak saksi yang diajukan Terlapor I dalam sidang dugaan persekongkolan pemilihan mitra revitalisasi Pasar Desa Ciparay, karena dianggap tidak independen.",
   "date": "24 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
+  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -6481,38 +6513,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_TNCA_E023A_2233699f-34c1-4bf8-ade6-9f2f683186a9-20261124163657.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bfin-djemi-suhenda-resmi-jadi-komisaris-independen-baru",
-  "category": "Aksi Korporasi",
-  "title": "BFIN: Djemi Suhenda Resmi Jadi [Komisaris Independen] Baru",
-  "deck": "OJK menyetujui Djemi Suhenda sebagai Komisaris Independen BFIN, efektif menggantikan Johanes Sutrisno sesuai keputusan RUPSLB 20 Mei 2026.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BFIN",
-   "komisaris independen",
-   "tata kelola",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BFIN_E019_a4f44510-b321-4add-b203-74def29f632e-20261124163257.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-kota-27-nov-right-issue-100-miliar-saham-akuisisi-rp4-4-t",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB KOTA 27 Nov: [Right Issue] 100 Miliar Saham, Akuisisi Rp4,4 T",
-  "deck": "KOTA berencana menerbitkan maksimal 100 miliar saham baru lewat HMETD untuk membiayai akuisisi dua perusahaan senilai Rp4,4 triliun.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KOTA",
-   "rights issue",
-   "HMETD",
-   "akuisisi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_KOTA_E0X1_e6d55a15-a708-4b4c-9d6b-4c7fe171a51e-20261124160957.pdf",
   "sourceLabel": "IDX"
  }
 ];

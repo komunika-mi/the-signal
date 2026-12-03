@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
+  "category": "Aksi Korporasi",
+  "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
+  "deck": "VERN menjelaskan ke Bursa tiga gugatan: klaim Rp10,6 miliar dari mantan karyawan ditolak di banding, dua gugatan baru pemeran sinetron senilai Rp5,07 miliar masih dalam mediasi.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VERN",
+   "gugatan hukum",
+   "Bursa Efek Indonesia",
+   "Verona Indah Pictures"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_VERN_E023A_61881ea9-b38e-48ea-bc3b-303c69c6527b-20261203202022.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "untr-transaksi-afiliasi-epn-tambah-modal-rhe-rp83-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "UNTR: [Transaksi Afiliasi] EPN Tambah Modal RHE Rp83,7 Miliar",
+  "deck": "Anak usaha UNTR, EPN, menambah kepemilikan saham di RHE senilai Rp83,7 miliar untuk modal kerja, sehingga total kepemilikannya naik jadi Rp94,197 miliar.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "Redelong Hydro Energy",
+   "energi terbarukan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNTR_E025A_e4515b44-b918-43bb-9ffa-f10d271f8ba9-20261203201512.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen",
   "category": "BUMN",
   "title": "Stok Pupuk Bersubsidi Riau [5.924] Ton, Realisasi 77 Persen",
@@ -21,6 +53,102 @@ var ARTICLES = [
   "kreditFoto": "PT Pupuk Indonesia (Persero)",
   "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/927/tinjau-gudang-pekanbaru-pupuk-indonesia-siapkan-5924-ton-pupuk-bersubsidi-di-riau",
   "sourceLabel": "PT Pupuk Indonesia (Persero)"
+ },
+ {
+  "slug": "pmthmetd-tgra-rp10-saham-ekuitas-dinilai-rp0-ams-jadi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD TGRA Rp10/Saham: [Ekuitas] Dinilai Rp0, AMS Jadi Pengendali",
+  "deck": "Penjelasan Bursa TGRA mengungkap nilai ekuitas Perseroan ditaksir Rp0, harga pelaksanaan saham baru Rp10, dan PT AMS bakal jadi pengendali baru pasca PMTHMETD.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TGRA",
+   "PMTHMETD",
+   "private placement",
+   "pengendali baru"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TGRA_E023A_efcbd0f4-507f-40df-907f-4184e3ec57b2-20261203193915.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ketr-pergantian-direksi-komisaris-anak-usaha-tmi-jmp",
+  "category": "Aksi Korporasi",
+  "title": "KETR: [Pergantian] Direksi-Komisaris Anak Usaha TMI, JMP",
+  "deck": "KETR mengganti direksi dan komisaris dua anak usaha, TMI dan Jejaring Mitra Persada, efektif 3 Desember 2026 untuk memperkuat tata kelola.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KETR",
+   "Direksi",
+   "Komisaris",
+   "Anak Usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_KETR_E019_847e9b9a-0a1c-42eb-ab8d-874daaaa8b63-20261203192118.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nayz-jawab-bursa-saiko-kuasai-37-02-siapkan-rights-issue",
+  "category": "Aksi Korporasi",
+  "title": "NAYZ Jawab Bursa: Saiko Kuasai 37,02%, Siapkan [Rights Issue]",
+  "deck": "NAYZ menjawab permintaan penjelasan Bursa: Saiko dan SCG kini kuasai 37,02% saham tanpa wajib refloat, serta berencana rights issue dengan suntikan aset non-tunai pada 2027.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NAYZ",
+   "rights issue",
+   "tender offer",
+   "PMHMETD"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_NAYZ_E023A_e13b27b4-15d3-406d-8a63-cb4c712865aa-20261203190243.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-dooh-10-november-komisaris-utama-diganti-ke-hendrik-tee",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB DOOH 10 November: [Komisaris Utama] Diganti ke Hendrik Tee",
+  "deck": "RUPSLB DOOH pada 10 November 2026 mengganti Komisaris Utama dari Muhammad Fakhri Azhari ke Hendrik Tee, susunan Direksi tak berubah.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "RUPSLB",
+   "Dewan Komisaris",
+   "Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_f7847cf1-5f09-446b-b3ab-0cc5ea8cbad6-20261203185320.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "babp-jawab-bursa-penarikan-atm-dibatasi-rp2-juta-lcr-81-09",
+  "category": "Aksi Korporasi",
+  "title": "BABP Jawab Bursa: Penarikan ATM [Dibatasi] Rp2 Juta, LCR 81,09%",
+  "deck": "BABP membatasi penarikan tunai dan transfer antarbank maksimal Rp2 juta per hari, sementara rasio likuiditas LCR tercatat 81,09 persen per September 2026.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BABP",
+   "likuiditas perbankan",
+   "LCR",
+   "Bank MNC Internasional"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BABP_E023A_fd9b8736-ba13-40bb-be66-6a21a8f20c70-20261203185143.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dooh-ganti-nama-jadi-nexora-energy-infrastructure-per-1-desember",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Ganti Nama Jadi [Nexora Energy Infrastructure] per 1 Desember",
+  "deck": "PT Era Media Sejahtera Tbk resmi berganti nama dan logo menjadi PT Nexora Energy Infrastructure Tbk setelah Kementerian Hukum menyetujui perubahan anggaran dasarnya.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "ganti nama perusahaan",
+   "Nexora Energy Infrastructure",
+   "rebranding"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_64f208d9-813c-4851-ad68-2cea9d74941d-20261203184427.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
@@ -2246,15 +2374,15 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-post-2025-ekuitas-anjlok-95-jadi-rp85-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan POST 2025: [Ekuitas Anjlok] 95% jadi Rp85,6 Miliar",
-  "deck": "Laporan keuangan audit 2025 Pos Indonesia mencatat ekuitas tersisa Rp85,64 miliar, susut dari Rp1,89 triliun, seiring rugi bersih melebar jadi Rp1,53 triliun.",
+  "title": "LK 2023 POST Diterbitkan Ulang: [Modal Kerja] Defisit Rp2,57 Triliun",
+  "deck": "Pos Indonesia menerbitkan ulang laporan keuangan 2023, kali ini diaudit kantor akuntan berbeda. Auditor temukan modal kerja negatif Rp2,57 triliun dan arus kas operasi minus Rp1,33 triliun di tahun itu.",
   "date": "1 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "POST",
-   "Pos Indonesia",
+   "restatement",
    "laporan keuangan",
-   "ekuitas"
+   "Pos Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_2b2947a2-f1e4-48b8-a701-610438ea327b-20261201134237.pdf",
   "sourceLabel": "IDX"
@@ -6387,134 +6515,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480151-memberdayakan-umk-pertamina-perkuat-bisnis-lokal-dari-ambon-hingga-ntt"
- },
- {
-  "slug": "pnm-kantongi-rating-aaa-tertinggi-dari-fitch-ratings",
-  "category": "BUMN",
-  "title": "PNM Kantongi Rating [AAA] Tertinggi dari Fitch Ratings",
-  "deck": "Fitch Ratings Indonesia memberi PNM peringkat nasional AAA(idn) dengan outlook stabil, melengkapi rating setara yang sebelumnya diberikan PEFINDO.",
-  "date": "24 November 2026",
-  "image": "assets/img/pnm-kantongi-rating-aaa-tertinggi-dari-fitch-ratings.jpg",
-  "imageV": "mwuwbo84",
-  "tags": [
-   "PNM",
-   "Fitch Ratings",
-   "BUMN",
-   "PNM Mekaar"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480142-raih-peringkat-tertinggi-fitch-rating-pnm-perkuat-pemberdayaan-nasabah"
- },
- {
-  "slug": "sekjen-oecd-kunjungi-indonesia-genjot-proses-aksesi",
-  "category": "Global",
-  "title": "Sekjen OECD Kunjungi Indonesia, Genjot Proses [Aksesi]",
-  "deck": "Sekjen OECD Mathias Cormann ke Jakarta 25-26 November, saat tinjauan teknis aksesi Indonesia sudah mencakup 25 bidang kebijakan.",
-  "date": "24 November 2026",
-  "image": "assets/img/sekjen-oecd-kunjungi-indonesia-genjot-proses-aksesi.jpg",
-  "imageV": "mwuwbomx",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480139-percepat-aksesi-oecd-sekjen-mathias-cormann-kunjungi-indonesia"
- },
- {
-  "slug": "indonesia-uni-eropa-teken-cepa-ekspor-diproyeksi-naik-30-7",
-  "category": "Global",
-  "title": "Indonesia-Uni Eropa Teken [CEPA], Ekspor Diproyeksi Naik 30,7%",
-  "deck": "Kemendag memproyeksikan ekspor ke Uni Eropa naik hingga US$5,78 miliar per tahun setelah I-EU CEPA diteken, dengan implementasi ditargetkan mulai 1 Januari 2027.",
-  "date": "24 November 2026",
-  "image": "assets/img/indonesia-uni-eropa-teken-cepa-ekspor-diproyeksi-naik-30-7.jpg",
-  "imageV": "mwuqxsvy",
-  "tags": [
-   "I-EU CEPA",
-   "Ekspor",
-   "Uni Eropa",
-   "Kementerian Perdagangan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-ke-uni-eropa-diproyeksi-bertambah-usd-3-5-miliar-setahun",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pialang-berjangka-valbury-luncurkan-asisten-ai-gpt",
-  "category": "Pasar Modal",
-  "title": "Pialang Berjangka Valbury Luncurkan Asisten [AI] GPT",
-  "deck": "Valbury tutup roadshow nasional dengan nasabah naik 70 persen jadi 180.000 lebih dan asisten AI berbasis GPT pertama di industri berjangka Indonesia.",
-  "date": "24 November 2026",
-  "image": "assets/img/pialang-berjangka-valbury-luncurkan-asisten-ai-gpt.jpg",
-  "imageV": "mwuwbp14",
-  "tags": [
-   "perdagangan berjangka",
-   "Valbury",
-   "Bappebti",
-   "AI trading"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480136-perkuat-ekosistem-industri-perdagangan-berjangka-siap-hadapi-tantangan-2027"
- },
- {
-  "slug": "public-expose-kota-2026-balik-laba-ke-rp51-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KOTA 2026: [Balik Laba] ke Rp51,7 Miliar",
-  "deck": "Materi public expose KOTA ungkap laba bersih Rp51,7 miliar per September 2026, membalik rugi tahun sebelumnya, sambil memaparkan investasi Rp218 miliar untuk proyek golf di Kemayoran.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KOTA",
-   "Public Expose",
-   "Properti",
-   "Hotel"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_KOTA_E003_0fb6446a-1fb1-4655-a9d4-b68f7b5f8524-20261124200352.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bni-raih-penghargaan-transformasi-perbankan-di-usia-80-tahun",
-  "category": "Perbankan",
-  "title": "BNI Raih Penghargaan [Transformasi] Perbankan di Usia 80 Tahun",
-  "deck": "BNI menerima penghargaan Transformasi Perbankan dari detikcom Awards 2026, bertepatan dengan usianya yang menginjak 80 tahun.",
-  "date": "24 November 2026",
-  "image": "assets/img/bni-raih-penghargaan-transformasi-perbankan-di-usia-80-tahun.jpg",
-  "imageV": "mwuqxtaf",
-  "tags": [
-   "BNI",
-   "transformasi digital",
-   "wondr by BNI",
-   "BNIdirect"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480120-80-tahun-mengabdi-bni-raih-penghargaan-transformasi-perbankan"
- },
- {
-  "slug": "mdka-siapkan-dana-pelunasan-obligasi-jatuh-tempo-15-des-2026",
-  "category": "Aksi Korporasi",
-  "title": "MDKA Siapkan Dana [Pelunasan] Obligasi, Jatuh Tempo 15 Des 2026",
-  "deck": "MDKA memastikan dana pelunasan pokok dan bunga kedua belas Obligasi IV Tahap IV 2023 Seri B sudah siap sebelum jatuh tempo 15 Desember 2026, bunga tetap 9,50% per tahun.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDKA",
-   "obligasi",
-   "Merdeka Copper Gold",
-   "pelunasan obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_MDKA_E019_f9240f2c-782f-4bbf-83ed-8f986e2d3d25-20261124194339.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnse-terima-dividen-interim-rp49-5-miliar-dari-anak-usaha",
-  "category": "Aksi Korporasi",
-  "title": "PNSE Terima [Dividen Interim] Rp49,5 Miliar dari Anak Usaha",
-  "deck": "Anak usaha PNSE, PT Bali Realtindo Benoa, membagikan dividen interim Rp50 miliar untuk tahun buku 2026; bagian PNSE sebesar Rp49,5 miliar dibayar paling lambat 23 November 2026.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNSE",
-   "dividen interim",
-   "Bali Realtindo Benoa",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_PNSE_E019_b8e682c1-1f39-442c-874b-9a7707f3a321-20261124194316.pdf",
-  "sourceLabel": "IDX"
  }
 ];

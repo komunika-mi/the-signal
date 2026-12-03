@@ -3,6 +3,67 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
+  "category": "Aksi Korporasi",
+  "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
+  "deck": "VERN menjelaskan ke Bursa tiga gugatan: klaim Rp10,6 miliar dari mantan karyawan ditolak di banding, dua gugatan baru pemeran sinetron senilai Rp5,07 miliar masih dalam mediasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T20:20:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_VERN_E023A_61881ea9-b38e-48ea-bc3b-303c69c6527b-20261203202022.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VERN",
+  "tags": [
+   "VERN",
+   "gugatan hukum",
+   "Bursa Efek Indonesia",
+   "Verona Indah Pictures"
+  ],
+  "body": [
+   "PT Verona Indah Pictures Tbk (VERN) menjawab surat permintaan penjelasan Bursa Efek Indonesia No. S-14891/BEI.PP2/12-2026 tertanggal 1 Desember 2026 soal tiga perkara perdata yang sedang dihadapi perseroan. Perkara terbesar, nomor 711/Pdt.G/2025/PN Jkt.Brt, diajukan Dwi Ilalang, mantan karyawan yang mendalilkan ada kesepakatan kerja sama lisan tahun 2017-2023 dengan sisa imbal jasa yang belum dibayar. Perseroan membantah dan menyebut Dwi Ilalang adalah karyawan tetap sejak April 2018 hingga mengundurkan diri pada 2023 dengan seluruh hak sudah dipenuhi, sekaligus mengajukan gugatan balik atas penguasaan satu mobil Jeep (B-294-VRN) dan satu motor Harley Davidson (B-4456-KLV) milik perseroan yang masih dipegang Dwi Ilalang. Total tuntutan penggugat mencapai Rp10,642 miliar (materiil Rp9,642 miliar, imateriil Rp1 miliar), ditambah bunga 6 persen per tahun dan uang paksa Rp1 juta per hari keterlambatan. Penggugat juga memohon sita jaminan atas tanah dan bangunan kantor perseroan di Graha Arteri Mas (tanah 160 meter persegi, bangunan 1.060 meter persegi), namun permohonan itu ditolak bersamaan dengan ditolaknya gugatan.",
+   "Pengadilan Negeri Jakarta Barat menolak gugatan Dwi Ilalang maupun gugatan balik perseroan pada putusan tingkat pertama 4 Maret 2026. Di tingkat banding, Pengadilan Tinggi DKI melalui Putusan Nomor 325/Pdt/2026/PT DKI pada 29 April 2026 tetap menolak gugatan Dwi Ilalang, tetapi mengabulkan sebagian gugatan balik perseroan dengan memerintahkan Dwi Ilalang mengembalikan mobil Jeep senilai Rp700 juta dan motor Harley Davidson senilai Rp400 juta kepada perseroan. Dwi Ilalang mengajukan kasasi pada 20 Mei 2026 dan perseroan membalas dengan kontra memori kasasi pada 24 Juni 2026, namun hingga kini Mahkamah Agung belum memutus perkara tersebut.",
+   "Dua perkara lain baru didaftarkan di PN Jakarta Barat pada 12 November 2026, keduanya oleh pemeran sinetron dengan kuasa hukum yang sama, Ari Setiawan Niti Sumita. Rifky Balweel menggugat wanprestasi atas kontrak jasa pemeran sebanyak 340 episode sejak 2023, di mana perseroan mengaku sudah membayar sekitar 80 persen atau 270 episode dan sisa 70 episode mengalami penyesuaian jadwal pembayaran. Tuntutannya mencapai Rp3,83 miliar (materiil Rp1,33 miliar, imateriil Rp2,5 miliar) plus uang paksa Rp5 juta per hari. Sidang perdana digelar 24 November 2026 dan kini masuk tahap mediasi. Muhammad Miftahur Rizki menggugat wanprestasi atas kontrak 61 episode pada 2022, dengan tuntutan Rp1,244 miliar (materiil Rp244 juta, imateriil Rp1 miliar) plus uang paksa serupa. Sidang pertamanya 23 November 2026, dengan mediasi dijadwalkan 7 Desember 2026. Perseroan menyatakan ketiga perkara tidak mengganggu operasional produksi maupun kondisi keuangan, dan tidak ada permohonan sita jaminan yang merinci aset spesifik pada dua kasus terakhir ini."
+  ],
+  "fotoAdegan": "Empty wooden gallery benches inside an Indonesian district courtroom, soft morning light through tall windows",
+  "takeaway": "Secara keseluruhan laporan ini netral bagi VERN: kasus terbesar senilai Rp10,6 miliar sudah dimenangkan perseroan di dua tingkat pengadilan dan sita jaminan atas kantornya ditolak, tapi dua gugatan baru dari aktor sinetron dengan total tuntutan sekitar Rp5,07 miliar baru bergulir dan belum ada kepastian hasilnya. Yang perlu diperhatikan pemegang saham adalah pos kewajiban kontinjensi, yaitu potensi beban yang baru benar-benar tercatat di laporan keuangan kalau perseroan kalah dan putusannya sudah berkekuatan hukum tetap, bukan beban yang sudah pasti ada sekarang. Arus kas perseroan belum tergerus karena baru sebagian honor ke dua aktor yang disengketakan, dan perseroan sendiri mengklaim likuiditasnya masih terkendali. Yang menentukan kelanjutannya adalah putusan kasasi Mahkamah Agung untuk kasus Dwi Ilalang yang sudah berjalan sejak Mei 2026, serta hasil mediasi kasus Muhammad Miftahur Rizki yang dijadwalkan 7 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Mediasi gugatan Muhammad Miftahur Rizki (perkara 1051)"
+   }
+  ]
+ },
+ {
+  "slug": "untr-transaksi-afiliasi-epn-tambah-modal-rhe-rp83-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "UNTR: [Transaksi Afiliasi] EPN Tambah Modal RHE Rp83,7 Miliar",
+  "deck": "Anak usaha UNTR, EPN, menambah kepemilikan saham di RHE senilai Rp83,7 miliar untuk modal kerja, sehingga total kepemilikannya naik jadi Rp94,197 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T20:15:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNTR_E025A_e4515b44-b918-43bb-9ffa-f10d271f8ba9-20261203201512.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "Redelong Hydro Energy",
+   "energi terbarukan"
+  ],
+  "body": [
+   "PT United Tractors Tbk (UNTR) melaporkan transaksi afiliasi berupa penambahan kepemilikan saham anak usahanya, PT Energia Prima Nusantara (EPN), di PT Redelong Hydro Energy (RHE). Pada 1 Desember 2026, EPN menambah 83.700 lembar saham RHE dengan nilai nominal Rp83,7 miliar. Setelah transaksi ini, EPN memegang total 94.197 lembar saham RHE senilai Rp94,197 miliar.",
+   "EPN adalah anak usaha yang seluruh sahamnya dimiliki UNTR, baik langsung maupun tidak langsung. Penambahan modal ini disertai persetujuan perubahan anggaran dasar RHE oleh Kementerian Hukum pada tanggal yang sama, dan berlaku efektif sejak 1 Desember 2026. UNTR menyebut tujuan transaksi adalah memenuhi kebutuhan modal kerja RHE. Transaksi ini digolongkan afiliasi karena kesamaan manajemen: Presiden Direktur UNTR, Iwan Hadiantoro, menjabat Presiden Komisaris EPN, sementara dua direktur UNTR lain, Hendra Hutahean dan Vilihati Surya, duduk sebagai komisaris di EPN.",
+   "UNTR menyatakan transaksi ini bukan transaksi benturan kepentingan sehingga tidak memerlukan persetujuan pemegang saham independen, dan nilainya di bawah ambang batas transaksi material menurut aturan OJK tentang transaksi material. Karena itu, transaksi ini hanya memerlukan pengumuman keterbukaan informasi ke publik dan pelaporan ke OJK, tanpa perlu opini kewajaran dari penilai independen karena termasuk kategori yang dikecualikan."
+  ],
+  "fotoAdegan": "A hydroelectric dam spillway releasing water into a forested river gorge under overcast daylight",
+  "takeaway": "Transaksi ini netral bagi UNTR karena nilainya, Rp83,7 miliar, tergolong kecil dibandingkan skala bisnis UNTR yang beromzet puluhan triliun rupiah per tahun, dan sifatnya cuma pemindahan dana antar anak usaha sendiri, bukan dana segar dari pihak luar. Yang tersentuh adalah pos modal kerja RHE, yaitu dana operasional harian yang dipakai perusahaan pembangkit listrik tenaga air itu untuk membiayai kegiatan sehari-harinya, sehingga suntikan ini menjaga arus kas RHE tetap berjalan tanpa menambah utang baru. Status afiliasi transaksi ini muncul karena jajaran direksi UNTR, yakni Iwan Hadiantoro, Hendra Hutahean, dan Vilihati Surya, juga menjabat komisaris di EPN, bukan karena ada benturan kepentingan yang berarti. Dokumen ini tidak menyebut jadwal atau agenda lanjutan, sehingga yang perlu dipantau investor adalah apakah RHE akan membutuhkan suntikan modal kerja tambahan ke depan dan bagaimana perkembangan proyek pembangkit listrik tenaga airnya, karena rincian kapasitas atau lokasi proyek tidak diungkapkan di sini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen",
   "category": "BUMN",
   "title": "Stok Pupuk Bersubsidi Riau [5.924] Ton, Realisasi 77 Persen",
@@ -29,6 +90,180 @@ var ARTICLES = [
   "kreditFoto": "PT Pupuk Indonesia (Persero)",
   "takeaway": "Data yang disertakan Pupuk Indonesia menunjukkan realisasi penyaluran pupuk bersubsidi di Riau baru mencapai 12.601 ton, atau 77 persen dari alokasi 16.368 ton untuk tahun 2026, padahal laporan ini keluar menjelang penutupan tahun anggaran. Artinya masih ada sekitar 3.767 ton kuota yang belum tersalurkan dalam waktu kurang dari sebulan. Yang terdampak adalah petani Riau yang sudah terdaftar di e-RDKK, data kelompok tani yang menjadi syarat utama mendapat pupuk subsidi, khususnya yang menanam salah satu dari 10 komoditas yang diizinkan seperti padi dan jagung. Kunjungan direksi ke gudang menjelang akhir tahun biasanya menandakan upaya mengejar penyerapan sisa kuota, sehingga yang perlu dicermati adalah apakah realisasi akhir Desember bisa mendekati penuh, atau sisa alokasi ini justru hangus dan ikut memengaruhi penetapan jatah Riau untuk tahun berikutnya.",
   "imageV": "mx7jp2mn"
+ },
+ {
+  "slug": "pmthmetd-tgra-rp10-saham-ekuitas-dinilai-rp0-ams-jadi-pengendali",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD TGRA Rp10/Saham: [Ekuitas] Dinilai Rp0, AMS Jadi Pengendali",
+  "deck": "Penjelasan Bursa TGRA mengungkap nilai ekuitas Perseroan ditaksir Rp0, harga pelaksanaan saham baru Rp10, dan PT AMS bakal jadi pengendali baru pasca PMTHMETD.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T19:39:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TGRA_E023A_efcbd0f4-507f-40df-907f-4184e3ec57b2-20261203193915.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TGRA",
+  "tags": [
+   "TGRA",
+   "PMTHMETD",
+   "private placement",
+   "pengendali baru"
+  ],
+  "body": [
+   "PT Terregra Asia Energy (TGRA) menjawab permintaan penjelasan Bursa Efek Indonesia terkait rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), yang merupakan istilah resmi untuk private placement atau penerbitan saham baru tanpa ditawarkan dulu ke pemegang saham lama. Penilai independen KJPP FSR menaksir nilai pasar 100 persen ekuitas Terregra per 30 September 2026 sebesar Rp0. Perseroan menjelaskan faktor utamanya adalah proyek pembangkit listrik tenaga mini hidro (PLTMH) dan tenaga air (PLTA) milik perusahaan belum beroperasi sehingga belum ada pendapatan, ditambah penurunan nilai aset tetap. Manajemen menyatakan hanya bersikap independen terhadap hasil penilaian tersebut tanpa ikut mempengaruhinya.",
+   "Harga pelaksanaan saham baru ditetapkan Rp10 per lembar, yang menurut Perseroan sesuai aturan Bursa soal penambahan modal untuk memperbaiki posisi keuangan perusahaan. Aksi ini akan mengubah pengendalian Terregra: PT Adidaya Mandiri Sejahtera (PT AMS), yang bergerak di bisnis real estat, akomodasi dan makan minum, serta konstruksi, akan menjadi pemegang saham pengendali baru. Untuk memenuhi syarat minimum saham beredar di publik (free float) 15 persen sesuai Peraturan Bursa Nomor I-A, PT AMS dan/atau PT Hilal Arkan Energi (PT HAE) berkomitmen melepas sekitar 3,54 sampai 5,049 persen kepemilikan sahamnya ke publik dalam jangka waktu yang ditentukan aturan itu.",
+   "Dana hasil PMTHMETD akan dipakai melunasi utang Perseroan ke Bank BCA Cabang Kuta-Bali sebesar Rp8,42 miliar dan utang ke pemegang saham pendiri sebesar Rp20,80 miliar, sehingga sisa kas diperkirakan bertambah sekitar Rp180,78 miliar. Total aset diproyeksikan naik dari Rp188,57 miliar menjadi Rp369,35 miliar. Sisa dana akan membiayai pembangunan PLTMH Sisira berkapasitas 9,8 megawatt yang ditargetkan mulai dibangun kuartal pertama 2027, disusul PLTMH Batang Toru-3 dan Batang Toru-4 berkapasitas masing-masing 10 megawatt pada kuartal kedua 2028, serta mempersiapkan proyek PLTA Teunom-2 dan Teunom-3. Perseroan juga mencatat goodwill Rp15,85 miliar dari akuisisi PT Energi Alam Sentosa, pemilik PLTMH Sisira yang sudah memiliki sertifikat hak guna bangunan dan bank garansi senilai Rp7,99 miliar, dan nilai goodwill itu tidak diuji penurunan karena manajemen menilai proyeknya sudah siap dibangun."
+  ],
+  "fotoAdegan": "Workers inspecting small hydroelectric turbine equipment beside a fast-flowing river in a forested Indonesian valley, overcast morning light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama, karena penilai independen menaksir nilai ekuitas Terregra sebesar nol rupiah, tanda modal pemegang saham sudah habis sebelum suntikan dana baru masuk. Yang tersentuh adalah ekuitas, karena valuasi nol berarti aset perusahaan secara akuntansi sudah tidak menyisakan nilai bagi pemegang saham lama, dan jumlah saham beredar, karena penerbitan saham baru di harga Rp10 akan menambahnya secara besar sehingga laba per saham ke depan makin terbagi ke lebih banyak lembar. Di sisi lain dana segar ini dipakai melunasi utang bank dan utang ke pemegang saham pendiri serta membiayai proyek listrik tenaga air yang sudah punya izin lahan, jadi bukan sekadar menambal kerugian. Yang perlu dipantau selanjutnya adalah apakah PT Adidaya Mandiri Sejahtera dan PT Hilal Arkan Energi benar melepas saham ke publik sesuai batas waktu Peraturan Bursa I-A agar saham TGRA bisa lepas dari suspensi, serta realisasi pembangunan PLTMH Sisira yang ditargetkan mulai kuartal pertama 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "ketr-pergantian-direksi-komisaris-anak-usaha-tmi-jmp",
+  "category": "Aksi Korporasi",
+  "title": "KETR: [Pergantian] Direksi-Komisaris Anak Usaha TMI, JMP",
+  "deck": "KETR mengganti direksi dan komisaris dua anak usaha, TMI dan Jejaring Mitra Persada, efektif 3 Desember 2026 untuk memperkuat tata kelola.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T19:21:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_KETR_E019_847e9b9a-0a1c-42eb-ab8d-874daaaa8b63-20261203192118.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KETR",
+  "tags": [
+   "KETR",
+   "Direksi",
+   "Komisaris",
+   "Anak Usaha"
+  ],
+  "body": [
+   "PT Ketrosden Triasmitra Tbk (KETR) mengubah susunan direksi dan komisaris di dua entitas anaknya, PT Triasmitra Multiniaga Internasional (TMI) dan PT Jejaring Mitra Persada, berdasarkan akta notaris yang dibuat di hadapan notaris Hayyik Lana Lie Ulin Nuha, S.H., M.Kn. di Kepulauan Seribu, DKI Jakarta, pada 3 Desember 2026. Perseroan menyatakan perubahan ini dilakukan dalam rangka penguatan tata kelola di masing-masing anak usaha, dengan masa jabatan pengurus baru berlaku sejak 3 Desember 2026 hingga 30 Juni 2031.",
+   "Di TMI, posisi komisaris berpindah dari P. Sartono ke Vidcy Octory, sementara jabatan direktur yang sebelumnya dipegang Vidcy Octory kini diisi oleh Johannes. Vidcy Octory sendiri saat ini menjabat Direktur Utama KETR sejak 2026, setelah sebelumnya menjadi Direktur Keuangan KETR pada 2017-2026. Johannes sebelumnya menduduki posisi senior di industri telekomunikasi dan menara, antara lain sebagai Chief Finance, Operation and Commercial Officer di PT Link Net Tbk pada 2018-2024 dan Chief Enterprise and Partnership Officer di PT Tower Bersama Infrastructure Tbk pada 2025.",
+   "Di Jejaring Mitra Persada, komisaris Titus Dondi Patria A. diganti oleh Mona Angelique Susanto, sementara susunan direksi yang sebelumnya terdiri dari Dani Samsul Ependi sebagai direktur utama dan Vidcy Octory sebagai direktur disederhanakan menjadi satu direktur, yakni Dani Samsul Ependi, yang sebelumnya menjabat Direktur Operasional KETR pada 2017-2026. Mona Angelique Susanto saat ini juga menjabat Director of Strategic Performance di PT Dian Swastatika Sentosa Tbk (DSSA) serta komisaris dan direktur di beberapa entitas anak DSSA.",
+   "Perseroan menegaskan perubahan pengurus anak usaha ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha KETR."
+  ],
+  "fotoAdegan": "Technicians splicing fiber optic cables inside a telecommunications equipment room, cables bundled neatly, fluorescent lighting",
+  "takeaway": "Laporan ini netral bagi KETR: pergantian direksi dan komisaris hanya terjadi di tingkat anak usaha, bukan di induk perseroan, dan perusahaan sendiri menyatakan tidak ada dampak material terhadap operasional maupun keuangan. Yang tersentuh bukan pos keuangan seperti ekuitas atau laba per saham, melainkan struktur kepengurusan yang menentukan siapa mengambil keputusan bisnis harian di TMI dan Jejaring Mitra Persada, dua anak usaha yang menopang bisnis inti KETR di jaringan serat optik. Yang perlu dipantau adalah konsistensi susunan ini dengan jajaran direksi KETR sendiri, karena riwayat jabatan yang dilampirkan menunjukkan Vidcy Octory, Johannes, Dani Samsul Ependi, dan Mona Angelique Susanto kini tercatat sebagai direksi di KETR, serta berakhirnya masa jabatan baru di kedua anak usaha pada 30 Juni 2031.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Mulai berlakunya susunan direksi dan komisaris baru TMI dan JMP"
+   },
+   {
+    "tanggal": "2031-06-30",
+    "acara": "Berakhirnya masa jabatan direksi dan komisaris baru TMI dan JMP"
+   }
+  ]
+ },
+ {
+  "slug": "nayz-jawab-bursa-saiko-kuasai-37-02-siapkan-rights-issue",
+  "category": "Aksi Korporasi",
+  "title": "NAYZ Jawab Bursa: Saiko Kuasai 37,02%, Siapkan [Rights Issue]",
+  "deck": "NAYZ menjawab permintaan penjelasan Bursa: Saiko dan SCG kini kuasai 37,02% saham tanpa wajib refloat, serta berencana rights issue dengan suntikan aset non-tunai pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T19:02:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_NAYZ_E023A_e13b27b4-15d3-406d-8a63-cb4c712865aa-20261203190243.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NAYZ",
+  "tags": [
+   "NAYZ",
+   "rights issue",
+   "tender offer",
+   "PMHMETD"
+  ],
+  "body": [
+   "PT Hassana Boga Sejahtera Tbk (NAYZ) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-14583/BEI.PP3/11-2026 tanggal 24 November 2026, yang diterima perseroan pada 3 Desember 2026. Surat tersebut berisi empat pertanyaan Bursa: kewajiban refloat pasca penawaran tender wajib, potensi konsentrasi kepemilikan saham yang tinggi, rencana aksi korporasi 12 bulan ke depan, dan informasi material lain yang bisa mempengaruhi harga saham.",
+   "Terkait kepemilikan, perseroan mengonfirmasi bahwa Saiko dan PT Saiko Consultancy Grand (SCG) menguasai 943.933.300 saham atau 37,02 persen setelah penawaran tender wajib yang periodenya berakhir 3 November 2026. Karena kepemilikan itu tidak melampaui batas 80 persen dari modal disetor, perseroan menyatakan Saiko selaku pengendali baru tidak wajib melakukan refloat atau melepas kembali saham ke publik, sesuai Pasal 21 POJK Nomor 9/POJK.04/2018. Perseroan juga menegaskan belum termasuk dalam kategori High Shareholding Concentration (HSC) yang diumumkan Bursa lewat Press Release Nomor 109/BEI.SPR/11-2026 tanggal 11 November 2026, yaitu kategori saham yang 92,5 persen atau lebih kepemilikannya terkonsentrasi pada 10 pemegang saham atau kurang.",
+   "Untuk rencana aksi korporasi setahun ke depan, perseroan menyebut akan melaksanakan Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD atau rights issue), yang mencakup mekanisme inbreng, yaitu penyetoran modal dalam bentuk perusahaan dan/atau aset milik pengendali baru atau pihak yang ditunjuknya, bukan dalam bentuk uang tunai. Perseroan menargetkan penyampaian Pernyataan Pendaftaran PMHMETD ke OJK pada Semester I 2027, namun rincian jumlah saham yang akan diterbitkan, nilai transaksi, struktur transaksi, dan objek aset inbreng masih dalam tahap persiapan dan kajian. Perseroan menyatakan tidak ada informasi atau kejadian material lain yang berpotensi mempengaruhi kelangsungan usaha maupun harga sahamnya hingga tanggal surat ini."
+  ],
+  "fotoAdegan": "Workers moving stacked food product boxes inside a large warehouse in an industrial park, forklift nearby, daylight through open doors",
+  "takeaway": "Secara keseluruhan laporan ini netral bagi NAYZ, karena konfirmasi kepemilikan Saiko dan SCG di 37,02 persen serta status bebas dari kategori konsentrasi tinggi (HSC) sifatnya administratif, sementara rencana rights issue masih tahap awal tanpa angka jumlah saham atau nilai transaksi. Yang perlu dicermati adalah dua pos: jumlah saham beredar, karena rights issue nantinya menambah saham baru sehingga laba per saham pemegang saham lama bisa terdilusi, dan ekuitas, karena suntikan modal lewat inbreng, yaitu penyetoran aset bukan uang tunai, bisa menambah aset perusahaan kalau transaksinya benar terlaksana. Hak suara pemegang saham lama juga berpotensi berubah proporsinya begitu saham baru diterbitkan. Yang dipantau berikutnya adalah penyampaian Pernyataan Pendaftaran PMHMETD ke OJK yang ditargetkan perseroan pada Semester I 2027, saat rincian jumlah saham, nilai transaksi, dan aset yang disetorkan baru akan diumumkan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-dooh-10-november-komisaris-utama-diganti-ke-hendrik-tee",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB DOOH 10 November: [Komisaris Utama] Diganti ke Hendrik Tee",
+  "deck": "RUPSLB DOOH pada 10 November 2026 mengganti Komisaris Utama dari Muhammad Fakhri Azhari ke Hendrik Tee, susunan Direksi tak berubah.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:53:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_f7847cf1-5f09-446b-b3ab-0cc5ea8cbad6-20261203185320.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "RUPSLB",
+   "Dewan Komisaris",
+   "Direksi"
+  ],
+  "body": [
+   "PT Era Media Sejahtera Tbk (DOOH) mengumumkan perubahan susunan Dewan Komisaris berdasarkan keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar pada 10 November 2026. Pemegang saham menyetujui pemberhentian dengan hormat Muhammad Fakhri Azhari dari jabatan Komisaris Utama, efektif sejak RUPSLB ditutup, dan mengangkat Hendrik Tee sebagai Komisaris Utama baru untuk meneruskan sisa masa jabatan yang ditinggalkan.",
+   "Dengan perubahan ini, susunan Direksi dan Dewan Komisaris Perseroan yang baru adalah Vicktor Aritonang sebagai Direktur Utama dan Devi Nisa Suhartono sebagai Direktur, keduanya tidak berubah dari susunan sebelumnya. Di jajaran komisaris, Hendrik Tee kini menjabat Komisaris Utama menggantikan Muhammad Fakhri Azhari, sementara Mohamad Ihsan tetap menjabat Komisaris Independen tanpa perubahan.",
+   "Perseroan menyatakan pergantian ini sebagai bagian dari upaya memperkuat kepemimpinan dan tata kelola perusahaan. Laporan ini disampaikan untuk memenuhi POJK No. 33/2014 tentang Direksi dan Dewan Komisaris, POJK No. 15/2020 tentang RUPS Perusahaan Terbuka, serta POJK No. 31/2015 tentang Keterbukaan Informasi sebagaimana disesuaikan dengan POJK No. 45/2024, dan Peraturan Bursa Efek Indonesia Nomor I-E."
+  ],
+  "fotoAdegan": "Blurred digital advertising screens mounted high on an urban building facade at dusk, traffic light trails below",
+  "takeaway": "Pergantian ini condong netral bagi pemegang saham, karena yang berganti adalah posisi pengawas tertinggi di Dewan Komisaris, bukan direksi yang menjalankan operasional harian, dan dokumen ini tidak menyebut dampak terhadap keuangan atau operasional secara konkret. Komisaris Utama bertugas mengawasi kinerja Direksi dan memastikan tata kelola berjalan baik, jadi pergantian ini soal siapa yang mengawasi, bukan soal arus kas, ekuitas, atau laba per saham Perseroan. Direksi yang menjalankan bisnis sehari-hari, yaitu Direktur Utama Vicktor Aritonang dan Direktur Devi Nisa Suhartono, tetap sama, begitu pula Komisaris Independen Mohamad Ihsan. Yang perlu dipantau selanjutnya adalah bagaimana arah pengawasan Komisaris Utama baru ini tercermin dalam keputusan strategis Perseroan ke depan, karena dokumen ini tidak memuat agenda RUPS atau tenggat korporasi lain yang akan datang.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "babp-jawab-bursa-penarikan-atm-dibatasi-rp2-juta-lcr-81-09",
+  "category": "Aksi Korporasi",
+  "title": "BABP Jawab Bursa: Penarikan ATM [Dibatasi] Rp2 Juta, LCR 81,09%",
+  "deck": "BABP membatasi penarikan tunai dan transfer antarbank maksimal Rp2 juta per hari, sementara rasio likuiditas LCR tercatat 81,09 persen per September 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:51:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BABP_E023A_fd9b8736-ba13-40bb-be66-6a21a8f20c70-20261203185143.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BABP",
+  "tags": [
+   "BABP",
+   "likuiditas perbankan",
+   "LCR",
+   "Bank MNC Internasional"
+  ],
+  "body": [
+   "PT Bank MNC Internasional Tbk (BABP) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-14613/BEI.PP2/11-2026 tanggal 24 November 2026 dengan merinci status layanan dan kondisi likuiditasnya. Perseroan mengonfirmasi bahwa kanal MotionBank aktif tapi dibatasi: transfer antarbank lewat BI-FAST maksimal Rp2 juta per nasabah per hari, layanan ORIS maksimal Rp2 juta per hari, sementara fitur top up dan pembayaran belum tersedia kecuali untuk pembayaran tagihan kartu kredit MNC Bank. Layanan MNC eBiz Banking untuk transfer antarbank lewat BI-FAST, SKN, dan RTGS dinonaktifkan sementara karena bank sedang bermigrasi ke platform eBiz baru, dan nasabah institusi diarahkan bertransaksi lewat kantor cabang terdekat. Penarikan tunai lewat ATM MNC Bank maupun jaringan ATM Bersama juga dibatasi maksimal Rp2 juta per hari per nasabah, sedangkan transfer sesama rekening MNC Bank dan layanan teller di seluruh kantor cabang tetap berjalan normal untuk transfer RTGS, SKNBI, serta penarikan dan penyetoran tunai.",
+   "Soal pembatasan penarikan tunai itu, Perseroan menyatakan sudah memberi tahu nasabah lewat aplikasi Motion Bank, namun belum menetapkan tanggal pencabutan atau kenaikan batasnya. Penyesuaian baru akan dilakukan setelah bank menyelesaikan evaluasi kesiapan operasional, aspek keamanan, dan hasil penilaian risiko secara internal.",
+   "Dari sisi profil jatuh tempo keuangan per 30 September 2026, aset keuangan bank (kas, efek, dan kredit neto) tercatat lebih kecil dari liabilitas keuangan (simpanan nasabah dan bunga terutang) untuk periode kurang dari satu bulan, dengan selisih atau defisit Rp4,78 triliun, sedikit lebih kecil dari defisit Rp4,89 triliun pada periode yang sama tahun 2025. Untuk menutup kesenjangan ini, Perseroan menyebut langkah seperti mengoptimalkan aset likuid, mempercepat penagihan kredit, memperpanjang simpanan nasabah yang jatuh tempo, serta memanfaatkan pinjaman antarbank atau transaksi repo bila diperlukan. Rasio Liquidity Coverage Ratio (LCR) per September 2026 tercatat 81,09 persen dan Net Stable Funding Ratio (NSFR) 91,76 persen. Transaksi repo ke Bank Indonesia senilai Rp1,52 triliun yang jatuh tempo Oktober-Desember 2026 sebagian besar sudah diperpanjang dengan tenor tiga bulan dan sisanya telah dilunasi. Sejak 1 Oktober 2026, nilai kredit yang diberikan turun dari Rp12.019.583 juta menjadi Rp11.501.275 juta atau berkurang Rp518.308 juta, dan nilai surat berharga turun dari Rp3.371.336 juta menjadi Rp2.195.782 juta atau berkurang Rp1.175.554 juta, sementara nilai aset yang diambil alih (AYDA) tetap di Rp732.943 juta. Perseroan menyatakan tidak ada informasi atau fakta material lain yang belum diungkapkan kepada Bursa maupun OJK."
+  ],
+  "fotoAdegan": "Customers queueing outside a bank branch entrance in Jakarta at dusk, ATM machines blurred in the background, a security guard nearby.",
+  "takeaway": "Laporan ini condong negatif bagi BABP karena mengonfirmasi bank benar-benar membatasi penarikan tunai dan transfer antarbank hingga Rp2 juta per hari, di tengah defisit arus kas jatuh tempo kurang dari satu bulan sebesar Rp4,78 triliun. Pos yang tersentuh adalah likuiditas dan arus kas: LCR, yaitu rasio aset yang bisa dicairkan cepat dibanding potensi penarikan dana nasabah dalam 30 hari, tercatat 81,09 persen, dan NSFR, rasio pendanaan stabil terhadap kebutuhan pendanaan jangka setahun, tercatat 91,76 persen, keduanya di bawah ambang 100 persen yang umum dijadikan batas aman oleh pengawas perbankan. Kesenjangan pendanaan jangka pendek inilah yang membuat bank mengandalkan perpanjangan simpanan nasabah dan repo ke Bank Indonesia senilai Rp1,52 triliun untuk menutup kebutuhan dana. Yang perlu dipantau berikutnya adalah kapan Perseroan mencabut pembatasan penarikan tunai, sebab dalam suratnya sendiri BABP mengaku belum menetapkan tanggalnya dan masih menunggu hasil evaluasi operasional serta persetujuan internal, juga bagaimana sisa transaksi repo ke BI yang jatuh tempo Oktober-Desember 2026 akhirnya diselesaikan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "dooh-ganti-nama-jadi-nexora-energy-infrastructure-per-1-desember",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Ganti Nama Jadi [Nexora Energy Infrastructure] per 1 Desember",
+  "deck": "PT Era Media Sejahtera Tbk resmi berganti nama dan logo menjadi PT Nexora Energy Infrastructure Tbk setelah Kementerian Hukum menyetujui perubahan anggaran dasarnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T18:44:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_64f208d9-813c-4851-ad68-2cea9d74941d-20261203184427.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "ganti nama perusahaan",
+   "Nexora Energy Infrastructure",
+   "rebranding"
+  ],
+  "body": [
+   "PT Era Media Sejahtera Tbk, emiten dengan kode saham DOOH, resmi berganti nama menjadi PT Nexora Energy Infrastructure Tbk. Perubahan ini tertuang dalam Surat Keputusan Menteri Hukum Republik Indonesia Nomor AHU-0141930.AH.01.02.TAHUN 2026 tertanggal 1 Desember 2026, yang mengesahkan perubahan anggaran dasar perusahaan berdasarkan Akta Nomor 17 tertanggal 11 November 2026. Persetujuan dari pemerintah ini menyusul restu pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 10 November 2026.",
+   "Perusahaan menegaskan bahwa seluruh dokumen perjanjian yang masih memakai nama lama, PT Era Media Sejahtera Tbk, tetap berlaku sah sampai perjanjian tersebut berakhir, sehingga tidak ada kontrak yang otomatis batal akibat pergantian nama ini. Penggantian atribut fisik dan digital, seperti logo di kantor dan materi perusahaan, akan dilakukan secara bertahap tanpa disebutkan tenggat waktu pastinya.",
+   "Dalam laporan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, manajemen menyatakan perubahan nama dan logo ini tidak memiliki dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Menariknya, meski nama baru mengusung kata 'Energy Infrastructure', bidang usaha resmi yang tercantum dalam laporan ini masih tertulis aktivitas periklanan dan konsultasi manajemen, sama seperti sebelumnya."
+  ],
+  "fotoAdegan": "Workers on a lift replacing signage panels on an office building facade, viewed from a distance, afternoon light.",
+  "takeaway": "Saya menilai kabar ini netral bagi pemegang saham, karena perusahaan sendiri menyatakan pergantian nama dan logo ini tidak mengubah apa pun secara operasional maupun keuangan, dan tidak ada angka kinerja yang bergeser. Tidak ada pos seperti ekuitas, arus kas, atau laba per saham yang tersentuh oleh aksi ini, sebab yang berubah murni identitas legal perseroan, sementara kontrak lama dengan nama DOOH tetap sah sampai masa berlakunya habis sehingga tidak ada risiko hukum mendadak. Yang perlu dipantau selanjutnya adalah apakah bidang usaha resmi perusahaan nantinya benar berubah dari periklanan ke sektor energi menyusul nama barunya, serta kapan proses penggantian logo dan atribut yang disebut 'bertahap' itu benar-benar tuntas, karena dokumen ini tidak menyebut tenggat pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
@@ -4302,8 +4537,8 @@ var ARTICLES = [
  {
   "slug": "laporan-keuangan-post-2025-ekuitas-anjlok-95-jadi-rp85-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan POST 2025: [Ekuitas Anjlok] 95% jadi Rp85,6 Miliar",
-  "deck": "Laporan keuangan audit 2025 Pos Indonesia mencatat ekuitas tersisa Rp85,64 miliar, susut dari Rp1,89 triliun, seiring rugi bersih melebar jadi Rp1,53 triliun.",
+  "title": "LK 2023 POST Diterbitkan Ulang: [Modal Kerja] Defisit Rp2,57 Triliun",
+  "deck": "Pos Indonesia menerbitkan ulang laporan keuangan 2023, kali ini diaudit kantor akuntan berbeda. Auditor temukan modal kerja negatif Rp2,57 triliun dan arus kas operasi minus Rp1,33 triliun di tahun itu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T13:42:34",
@@ -4312,21 +4547,43 @@ var ARTICLES = [
   "emiten": "POST",
   "tags": [
    "POST",
-   "Pos Indonesia",
+   "restatement",
    "laporan keuangan",
-   "ekuitas"
+   "Pos Indonesia"
   ],
   "body": [
-   "PT Pos Indonesia (Persero) menyampaikan laporan keuangan konsolidasian tahun buku 2025 yang telah diaudit dengan opini wajar tanpa pengecualian. Pendapatan perusahaan turun dari Rp5,01 triliun pada 2024 menjadi Rp3,56 triliun pada 2025, selisih minus Rp1,45 triliun. Beban pokok pendapatan yang mencapai Rp3,77 triliun bahkan melebihi pendapatan itu sendiri, sehingga perusahaan mencatat rugi bruto Rp213,31 miliar, berbalik dari laba bruto Rp1,08 triliun setahun sebelumnya.",
-   "Rugi usaha melebar menjadi Rp886,71 miliar dari Rp354,06 miliar. Beban keuangan, yaitu bunga dari pinjaman bank dan surat utang, naik dari Rp439,23 miliar menjadi Rp566,45 miliar. Akibatnya rugi tahun berjalan membesar menjadi Rp1,53 triliun dari Rp869,57 miliar, dan rugi per saham dasar melebar dari Rp1.911.480 menjadi Rp3.310.253 per lembar.",
-   "Yang paling mencolok ada di sisi ekuitas: total ekuitas anjlok dari Rp1,89 triliun pada akhir 2024 menjadi hanya Rp85,64 miliar pada akhir 2025, akibat akumulasi defisit saldo laba yang membengkak menjadi Rp7,45 triliun. Sementara itu total liabilitas naik dari Rp10,74 triliun menjadi Rp12,34 triliun, termasuk utang usaha yang membesar ke Rp2,13 triliun dan liabilitas sukuk ijarah jatuh tempo dalam setahun sebesar Rp1,49 triliun, instrumen yang kuponnya baru dilaporkan gagal dibayar perusahaan.",
-   "Di sisi arus kas, aktivitas operasi berbalik positif Rp190,61 miliar dari sebelumnya negatif Rp1,67 triliun, tetapi arus kas dari aktivitas pendanaan turun tajam menjadi Rp288,49 miliar dari Rp1,35 triliun, mencerminkan ruang pembiayaan baru yang menyempit. Kas dan setara kas akhir tahun tercatat Rp1,88 triliun, naik dari Rp1,69 triliun."
+   "PT Pos Indonesia (Persero) menerbitkan ulang laporan keuangan konsolidasian tahun buku 2023 yang telah diaudit, dua hari setelah penerbitan ulang laporan keuangan 2024. Laporan auditor independen bertanggal 28 Oktober 2026 dari KAP Hendrawinata, Hanny, Erwin & Sumargo, kantor akuntan publik yang berbeda dari yang mengaudit ulang LK 2024, tetap memberi opini wajar tanpa pengecualian, namun menyertakan paragraf penekanan khusus soal penyajian kembali laporan 2023 yang sebelumnya terbit 26 Maret 2024.",
+   "Laporan ini mengungkap bahwa pada akhir 2023, liabilitas lancar Pos Indonesia sudah melebihi aset lancarnya sebesar Rp2,57 triliun, dan arus kas dari aktivitas operasi tahun itu tercatat minus Rp1,33 triliun. Sebagian liabilitas lancar itu berasal dari reklasifikasi obligasi senilai Rp495,1 miliar menjadi utang jangka pendek karena perusahaan tidak memenuhi persyaratan tertentu dalam perjanjian pinjamannya.",
+   "Penyesuaian atas laporan 2023 ini sejalan dengan lima pos yang sama yang disebut dalam penerbitan ulang LK 2024: liabilitas imbalan kerja karyawan, piutang layanan jasa keuangan, kelengkapan utang usaha, saldo kas hasil rekonsiliasi, dan dampak pajak tangguhan. Setelah penyesuaian, liabilitas imbalan kerja per akhir 2023 naik Rp2,45 triliun menjadi Rp3,56 triliun, sementara utang usaha bertambah Rp2,07 triliun menjadi Rp2,54 triliun. Koreksi ini bahkan menjalar ke saldo awal 1 Januari 2022, menunjukkan masalah pencatatan sudah berlangsung lebih lama dari yang semula diketahui.",
+   "Angka ekuitas dan pendapatan 2023 sendiri tidak berubah dari yang sudah dipakai sebagai pembanding di laporan-laporan sebelumnya, yaitu ekuitas Rp2,65 triliun dan pendapatan Rp5,48 triliun, naik dari Rp4,59 triliun pada 2022. Adapun penerbitan ulang LK 2024 yang baru terbit dua hari sebelumnya mencatat ekuitas turun menjadi Rp1,89 triliun, rugi tahun berjalan membengkak menjadi Rp869,57 miliar, dan arus kas operasi minus Rp2,06 triliun.",
+   "Rangkaian penyajian ulang ini berawal dari proses audit laporan keuangan 2025, yang juga mencantumkan paragraf ketidakpastian material atas kelangsungan usaha Pos Indonesia, peringatan yang tidak muncul dalam penekanan auditor untuk LK 2023 ini karena pembahasannya difokuskan pada koreksi penyajian kembali."
   ],
   "fotoAdegan": "Workers sorting parcels and mail bags inside a busy postal distribution warehouse, forklift moving pallets, fluorescent lighting",
-  "takeaway": "Laporan ini condong negatif bagi Pos Indonesia karena mengonfirmasi dengan angka resmi bahwa ekuitas perusahaan nyaris terkikis habis, susut 95 persen dalam setahun, sementara rugi bersih justru melebar dan pendapatan pokok tidak lagi menutup biaya langsungnya. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang yang mencerminkan kekayaan bersih perusahaan, serta rugi per saham yang melebar dari sekitar Rp1,9 juta menjadi Rp3,3 juta per lembar. Pelaku pasar memperhatikan ekuitas karena posisi yang nyaris nol berarti bantalan keuangan perusahaan terhadap utang sudah sangat tipis, sementara beban bunga yang naik ke Rp566,45 miliar menunjukkan biaya menanggung utang makin berat. Yang perlu dipantau berikutnya adalah kemampuan Pos Indonesia melunasi pinjaman bank jangka pendek Rp3,93 triliun dan sukuk ijarah Rp1,49 triliun yang sama-sama jatuh tempo dalam setahun ke depan, terutama setelah perusahaan baru saja dilaporkan gagal membayar kupon sukuknya.",
+  "takeaway": "Penerbitan ulang laporan keuangan 2023 ini condong negatif bagi Pos Indonesia, karena menunjukkan masalah pencatatan dan tekanan keuangan perusahaan sudah ada sejak 2023, bukan baru muncul di 2024 seperti yang semula terlihat. Pos yang tersentuh ada tiga: liabilitas imbalan kerja, yaitu kewajiban perusahaan membayar pesangon dan manfaat pensiun karyawan, yang naik Rp2,45 triliun menjadi Rp3,56 triliun; utang usaha yang bertambah Rp2,07 triliun menjadi Rp2,54 triliun; dan arus kas operasi, uang tunai yang benar-benar mengalir dari kegiatan usaha sehari-hari, yang ternyata sudah minus Rp1,33 triliun di tahun 2023. Auditor juga mencatat kewajiban jangka pendek perusahaan sudah melebihi aset jangka pendeknya sebesar Rp2,57 triliun pada akhir 2023, tanda modal kerja menipis jauh sebelum sorotan kelangsungan usaha muncul di laporan 2025, dan kali ini diaudit oleh kantor akuntan publik berbeda dari yang mengaudit ulang LK 2024, menambah pertanyaan soal konsistensi pencatatan perusahaan selama ini. Yang perlu dipantau berikutnya adalah penjelasan resmi Pos Indonesia ke Bursa Efek Indonesia atas temuan ini serta kemampuan perusahaan memenuhi kewajiban obligasi yang sempat direklasifikasi menjadi utang jangka pendek akibat tidak terpenuhinya persyaratan pinjaman tertentu.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
-  "judulIdx": "Penyampaian Laporan Keuangan"
+  "judulIdx": "Penyampaian Laporan Keuangan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T20:15:03",
+    "ringkas": "Koreksi laporan keuangan POST 2025: auditor cantumkan paragraf ketidakpastian material soal kelangsungan usaha, angka keuangan lain tak berubah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_POST_E019_06e91a33-4d4e-4c0e-b130-59c27b9a5ca2-20261203201505.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-03T20:14:45",
+    "ringkas": "LK 2024 POST diterbitkan ulang: ekuitas Rp1,89 triliun, arus kas operasi ternyata minus Rp2,06 triliun, lebih dalam dari yang dilaporkan sebelumnya.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_POST_E019_e3726289-3958-4e86-998b-42a6c4b92312-20261203201447.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   },
+   {
+    "tanggal": "2026-12-03T20:14:23",
+    "ringkas": "LK 2023 POST diterbitkan ulang oleh auditor baru, ungkap modal kerja negatif Rp2,57 triliun dan arus kas operasi minus Rp1,33 triliun sejak 2023.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_POST_E019_f08cbed8-e01a-427f-9ff3-91cd4ce310a5-20261203201426.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan"
+   }
+  ],
+  "diperbarui": "2026-12-03T20:14:23"
  },
  {
   "slug": "bps-catat-deflasi-0-04-di-november-2026",

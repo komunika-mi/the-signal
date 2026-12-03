@@ -37,6 +37,38 @@ var ARTICLES = [
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  },
  {
+  "slug": "mrei-direktur-keuangan-dan-sekper-mundur-rups-diagendakan",
+  "category": "Aksi Korporasi",
+  "title": "MREI: Direktur Keuangan dan Sekper [Mundur], RUPS Diagendakan",
+  "deck": "Lukcimo Jahja mengajukan pengunduran diri dari jabatan Direktur Keuangan dan Sekretaris Perusahaan MREI pada 2 Desember 2026 karena alasan pribadi, menunggu keputusan RUPS.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MREI",
+   "pengunduran diri direksi",
+   "sekretaris perusahaan",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MREI_E019_37fad73e-96dc-4223-a963-41f44f16ae55-20261203140605.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ANDI 11 Januari 2027: [Agenda] Ganti Direksi, Ubah Alamat",
+  "deck": "PT Andira Agro Tbk menjadwalkan RUPSLB 11 Januari 2027 untuk mengganti Direksi dan Komisaris, mengubah klasifikasi usaha, serta memindahkan alamat kantor.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ANDI",
+   "RUPSLB",
+   "Andira Agro",
+   "Perubahan Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ANDI_E001_f9737e3e-5ddd-4921-903c-5b7e5bb42acd-20261203132256.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
   "category": "Aksi Korporasi",
   "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
@@ -5737,15 +5769,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-bbkp-30-november-rugi-rp197-miliar-di-9m26",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BBKP 30 November: [Rugi] Rp197 Miliar di 9M26",
-  "deck": "Materi public expose BBKP untuk periode Januari-September 2026 menunjukkan rugi bersih Rp197 miliar, berbalik dari laba periode sama tahun lalu, meski pendapatan bunga bersih tumbuh 28,9 persen.",
+  "title": "Public Expose BBKP: CET1 8,47%, [Divestasi] Bukopin Finance 85%",
+  "deck": "Hasil tanya jawab public expose BBKP, 30 November, mengungkap CET1 turun ke 8,47% dan rencana divestasi 85% saham KB Bukopin Finance ke JB Woori Capital, di tengah rugi Rp197 miliar pada 9M26.",
   "date": "25 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BBKP",
-   "KB Bank",
    "Public Expose",
-   "Kinerja Keuangan"
+   "CET1",
+   "KB Bukopin Finance"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BBKP_E003_c94a1536-cd1f-4132-8716-9b2889cf5088-20261125152749.pdf",
   "sourceLabel": "IDX"
@@ -6481,38 +6513,6 @@ var ARTICLES = [
    "Laporan Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_DLTA_E003_215c890c-ddfb-45e2-a0f8-d59128795996-20261124163952.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-tolak-saksi-terlapor-i-dalam-sidang-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "KPPU [Tolak] Saksi Terlapor I dalam Sidang Pasar Ciparay",
-  "deck": "KPPU menolak saksi yang diajukan Terlapor I dalam sidang dugaan persekongkolan pemilihan mitra revitalisasi Pasar Desa Ciparay, karena dianggap tidak independen.",
-  "date": "24 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "Persaingan Usaha",
-   "Bandung"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/majelis-kppu-tolak-saksi-terlapor-i-dalam-sidang-perkara-beauty-contest-pasar-ciparay",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "tnca-jawab-permintaan-bursa-pengendali-tambah-investasi-saham",
-  "category": "Aksi Korporasi",
-  "title": "TNCA Jawab Permintaan Bursa: Pengendali [Tambah] Investasi Saham",
-  "deck": "TNCA menegaskan tak ada informasi material yang disembunyikan terkait volatilitas transaksi sahamnya, tapi menyebut pemegang saham pengendali berencana menambah investasi saham di perseroan.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TNCA",
-   "UMA",
-   "pemegang saham pengendali",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_TNCA_E023A_2233699f-34c1-4bf8-ade6-9f2f683186a9-20261124163657.pdf",
   "sourceLabel": "IDX"
  }
 ];

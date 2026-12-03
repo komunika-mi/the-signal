@@ -56,6 +56,79 @@ var ARTICLES = [
   "takeaway": "Yang berubah dalam sidang ini adalah titik fokus pemeriksaan, dari saksi pendukung seperti kepala desa dan pedagang, menuju pemeriksaan langsung terhadap pihak yang dilaporkan pada 8 Desember 2026. Pihak yang paling terdampak adalah pedagang Pasar Ciparay, karena keterangan mereka soal mekanisme sewa lapak dan kondisi selama pembangunan menjadi salah satu bahan penilaian apakah proses pemilihan mitra proyek berjalan wajar atau sudah diatur sejak awal. Bergesernya agenda dari pemeriksaan saksi ke pemeriksaan Terlapor, ditambah batalnya ahli hukum dari pihak Terlapor I, menunjukkan proses pembuktian mulai mendekati tahap akhir sebelum Majelis Komisi mengambil keputusan. Yang akan menentukan ke arah mana perkara ini bergerak adalah hasil sidang 8 Desember 2026, yaitu apakah keterangan Terlapor memperkuat atau membantah dugaan persekongkolan dalam pemilihan mitra revitalisasi tersebut."
  },
  {
+  "slug": "mrei-direktur-keuangan-dan-sekper-mundur-rups-diagendakan",
+  "category": "Aksi Korporasi",
+  "title": "MREI: Direktur Keuangan dan Sekper [Mundur], RUPS Diagendakan",
+  "deck": "Lukcimo Jahja mengajukan pengunduran diri dari jabatan Direktur Keuangan dan Sekretaris Perusahaan MREI pada 2 Desember 2026 karena alasan pribadi, menunggu keputusan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T14:06:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MREI_E019_37fad73e-96dc-4223-a963-41f44f16ae55-20261203140605.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MREI",
+  "tags": [
+   "MREI",
+   "pengunduran diri direksi",
+   "sekretaris perusahaan",
+   "RUPS"
+  ],
+  "body": [
+   "PT Maskapai Reasuransi Indonesia Tbk (MREI) melaporkan bahwa pada 2 Desember 2026 jajaran pengurus perseroan menerima surat pengunduran diri dari Lukcimo Jahja dari jabatannya sebagai Direktur Keuangan sekaligus Sekretaris Perusahaan. Dalam surat keterbukaan informasi bernomor 189/SEKPER/122026 yang disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, perseroan menyebut alasan pengunduran diri tersebut bersifat pribadi.",
+   "Permohonan pengunduran diri itu belum final. Perseroan menyatakan akan menyelenggarakan Rapat Umum Pemegang Saham (RUPS) untuk memutuskan permohonan tersebut, namun dokumen tidak mencantumkan tanggal pelaksanaannya. Sampai RUPS itu digelar, posisi Direktur Keuangan dan Sekretaris Perusahaan MREI berstatus dalam proses peralihan.",
+   "Manajemen menilai penerimaan permohonan pengunduran diri ini tidak menimbulkan dampak material terhadap operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Perseroan menyatakan akan mengambil langkah yang diperlukan agar fungsi pengurusan dan pengambilan keputusan tetap berjalan sesuai Anggaran Dasar dan aturan yang berlaku."
+  ],
+  "fotoAdegan": "Glass-fronted office tower lobby in Jakarta's business district, employees walking past in business attire, morning light",
+  "takeaway": "Laporan ini netral bagi fundamental MREI: pengunduran diri satu direksi karena alasan pribadi tidak mengubah angka keuangan perseroan, dan perseroan sendiri menegaskan tidak ada dampak material terhadap operasional maupun kondisi keuangan. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba, melainkan tata kelola, yakni kekosongan sementara di kursi Direktur Keuangan yang juga merangkap Sekretaris Perusahaan, jabatan yang jadi jembatan komunikasi resmi perseroan dengan bursa dan pemegang saham sehingga pelaku pasar biasa mencermati siapa pun yang mengisi fungsi ini. Yang perlu dipantau berikutnya adalah RUPS yang akan memutuskan permohonan pengunduran diri tersebut serta sosok pengganti yang ditunjuk, tetapi karena dokumen ini belum menyebut tanggal RUPS, belum ada tenggat pasti yang bisa dipegang investor.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ANDI 11 Januari 2027: [Agenda] Ganti Direksi, Ubah Alamat",
+  "deck": "PT Andira Agro Tbk menjadwalkan RUPSLB 11 Januari 2027 untuk mengganti Direksi dan Komisaris, mengubah klasifikasi usaha, serta memindahkan alamat kantor.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T13:22:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ANDI_E001_f9737e3e-5ddd-4921-903c-5b7e5bb42acd-20261203132256.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ANDI",
+  "tags": [
+   "ANDI",
+   "RUPSLB",
+   "Andira Agro",
+   "Perubahan Direksi"
+  ],
+  "body": [
+   "PT Andira Agro Tbk (ANDI) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 11 Januari 2027, pukul 10.00 sampai 12.00 WIB, di Gedung Graha Mandiri Lantai 16 Litehub, Jalan Imam Bonjol Nomor 61, Menteng, Jakarta Pusat. Rapat ini membawa tiga agenda: perubahan susunan anggota Dewan Komisaris dan Direksi, perubahan Pasal 3 Anggaran Dasar menyangkut klasifikasi bidang usaha, serta perubahan alamat dan tempat kedudukan perseroan.",
+   "Agenda pertama adalah perubahan anggota Dewan Komisaris dan Direksi. Perseroan belum merinci nama yang akan masuk atau keluar dalam pengumuman ini, hanya mencantumkan dasar hukumnya, yaitu Pasal 11 ayat 6 dan Pasal 14 ayat 5 Anggaran Dasar Perseroan, Pasal 94 ayat 3 dan Pasal 111 ayat 3 Undang-Undang Perseroan Terbatas, serta Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten. Agenda kedua mengubah Pasal 3 Anggaran Dasar agar sesuai dengan Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025 tentang Klasifikasi Baku Lapangan Usaha Indonesia. Agenda ketiga adalah perubahan alamat dan tempat kedudukan perseroan, meski dokumen ini belum menyebutkan alamat baru yang dituju.",
+   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan 17 Desember 2026. Panggilan resmi rapat akan terbit 18 Desember 2026. Pemegang saham dapat memberi kuasa secara elektronik lewat sistem eASY.KSEI, atau mengirim surat kuasa fisik ke PT Datindo Entrycom selaku biro administrasi efek, paling lambat 6 Januari 2027. Rapat akan memakai mekanisme e-proxy dan e-voting, dengan notaris dibantu Datindo menghitung suara untuk setiap agenda."
+  ],
+  "fotoAdegan": "Rows of empty conference chairs around a long polished table in a high-rise meeting room, Jakarta skyline through windows",
+  "takeaway": "Pengumuman ini netral bagi fundamental ANDI, karena ketiga agenda bersifat administratif dan perseroan belum mengungkap nama direksi atau komisaris yang akan diganti, arah bisnis baru, maupun alasan pindah alamat, sehingga belum ada dampak keuangan yang bisa ditimbang dari dokumen ini. Yang pantas diperhatikan bukan laporan keuangan, melainkan tata kelola: pergantian direksi dan komisaris menentukan siapa yang mengambil keputusan strategis perseroan ke depan, sementara perubahan Pasal 3 Anggaran Dasar kadang menjadi langkah awal sebelum perseroan merapikan atau memperluas lini usahanya. Investor perlu memantau rincian calon direksi dan komisaris yang biasanya diedarkan menjelang tanggal pemanggilan rapat pada 18 Desember 2026, serta hasil keputusan RUPSLB itu sendiri pada 11 Januari 2027, karena baru di situ nama dan alasan sebenarnya akan terungkap.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Tanggal pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Batas akhir pengiriman surat kuasa asli ke Datindo Entrycom"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "RUPSLB ANDI membahas pergantian direksi/komisaris dan perubahan alamat"
+   }
+  ]
+ },
+ {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
   "category": "Aksi Korporasi",
   "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
@@ -11068,8 +11141,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bbkp-30-november-rugi-rp197-miliar-di-9m26",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BBKP 30 November: [Rugi] Rp197 Miliar di 9M26",
-  "deck": "Materi public expose BBKP untuk periode Januari-September 2026 menunjukkan rugi bersih Rp197 miliar, berbalik dari laba periode sama tahun lalu, meski pendapatan bunga bersih tumbuh 28,9 persen.",
+  "title": "Public Expose BBKP: CET1 8,47%, [Divestasi] Bukopin Finance 85%",
+  "deck": "Hasil tanya jawab public expose BBKP, 30 November, mengungkap CET1 turun ke 8,47% dan rencana divestasi 85% saham KB Bukopin Finance ke JB Woori Capital, di tengah rugi Rp197 miliar pada 9M26.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T15:27:47",
@@ -11078,17 +11151,18 @@ var ARTICLES = [
   "emiten": "BBKP",
   "tags": [
    "BBKP",
-   "KB Bank",
    "Public Expose",
-   "Kinerja Keuangan"
+   "CET1",
+   "KB Bukopin Finance"
   ],
   "body": [
-   "PT Bank KB Indonesia Tbk (BBKP) menyampaikan materi public expose tahunan 2026 yang akan digelar Senin, 30 November 2026, membahas kinerja bank only untuk periode Januari sampai September 2026. Materi itu mengungkap bank mencatat rugi bersih Rp197 miliar pada sembilan bulan 2026, berbalik dari posisi laba sekitar Rp300 miliar pada periode yang sama tahun 2025. Manajemen menyebut rugi ini sebagian disebabkan oleh perbedaan waktu pencatatan pendapatan operasional lain yang baru akan masuk pada kuartal keempat, dan tetap menyatakan optimistis bisa mencetak laba penuh untuk keseluruhan tahun 2026.",
-   "Di sisi penyaluran kredit, total pinjaman BBKP mencapai Rp45,7 triliun per September 2026, naik 3,1 persen dibanding setahun sebelumnya, didorong pertumbuhan segmen wholesale atau korporasi besar sebesar 11 persen. Sekitar 80 persen dari portofolio kredit tergolong lancar tanpa tanda-tanda gagal bayar. Rasio kredit berisiko atau loan at risk tercatat 21,7 persen, masih di bawah ambang batas internal 22 persen yang ditetapkan perseroan.",
-   "Dari sisi pendanaan, pendapatan bunga bersih (net interest income) tumbuh 28,9 persen menjadi Rp926 miliar, setara 93 persen dari total pendapatan bunga bersih sepanjang tahun 2025, dengan margin bunga bersih naik ke 1,7 persen. Rasio dana murah atau CASA tercatat 29,2 persen, turun dibanding periode sama tahun lalu meski masih lebih tinggi dibanding level saat masa transformasi 2021-2023. Biaya dana (cost of fund) turun ke 4,6 persen dan rasio kredit terhadap dana pihak ketiga (LDR) berada di 99,3 persen, tetap di bawah 100 persen. Beban umum dan administrasi tercatat Rp1,2 triliun, yang menurut manajemen menunjukkan disiplin biaya tetap terjaga."
+   "PT Bank KB Indonesia Tbk (BBKP) melaporkan hasil public expose tahunan 2026 yang digelar secara daring pada Senin, 30 November 2026, dengan sesi tanya jawab yang mengungkap sejumlah fakta baru. Direksi menjelaskan bahwa rasio modal inti utama bank, Common Equity Tier 1 (CET1) konsolidasian, turun dari 10,32 persen pada September 2025 menjadi 8,47 persen pada September 2026. Rasio kewajiban penyediaan modal minimum (CAR), yaitu ukuran total modal yang wajib disediakan bank sebagai penyangga risiko, juga turun dari 17,92 persen menjadi 16,04 persen pada periode yang sama.",
+   "Manajemen juga mengungkap rencana divestasi 85 persen saham anak usahanya, KB Bukopin Finance, kepada JB Woori Capital, sebagai bagian dari upaya mengoptimalkan penggunaan modal dan memfokuskan sumber daya pada bisnis inti perbankan. Manajemen belum membuka nilai transaksi maupun proyeksi waktu realisasi manfaatnya, dan menegaskan belum ada rencana penambahan modal lewat rights issue atau setoran modal pemegang saham dalam dua sampai tiga tahun ke depan. Soal dividen, manajemen belum bisa memberi komitmen kapan pembagian dividen akan dimulai kembali karena fokus saat ini masih memperkuat profitabilitas dan fundamental perusahaan.",
+   "Untuk memperkuat dana murah atau CASA, yaitu dana dari tabungan dan giro nasabah yang bunganya lebih rendah dibanding deposito, manajemen menargetkan rasio CASA naik dari sekitar 29 persen pada 2026 menjadi 32-33 persen pada 2027 lewat tiga inisiatif: memperluas kerja sama dengan ekosistem bisnis nasabah korporasi, memperkuat layanan transaksi perbankan korporasi, serta memperluas segmen payroll dan nasabah ritel termasuk kalangan pensiunan. Biaya dana (cost of fund) tercatat turun dari 5,2 persen pada September 2025 menjadi 4,6 persen pada September 2026, menunjukkan bank berhasil menekan bunga yang dibayarkan ke nasabah meski ikut bersaing memperebutkan likuiditas dengan bank lain.",
+   "Public expose ini melengkapi materi yang sudah disampaikan BBKP sebelumnya, yang menunjukkan bank mencatat rugi bersih Rp197 miliar pada Januari-September 2026, berbalik dari laba sekitar Rp300 miliar pada periode sama tahun 2025. Total kredit yang disalurkan mencapai Rp45,7 triliun, naik 3,1 persen dari setahun sebelumnya, dengan rasio kredit berisiko (loan at risk) di 21,7 persen, mendekati batas internal 22 persen yang ditetapkan perseroan. Acara yang berlangsung pukul 10.05-11.35 WIB itu dihadiri 23 partisipan dari kalangan media, analis, investor, dan masyarakat umum."
   ],
   "fotoAdegan": "Exterior of a modern bank branch building in a Jakarta business district, glass facade, midday light, pedestrians passing by",
-  "takeaway": "Laporan ini condong negatif karena ukuran yang paling diperhatikan pemegang saham, yaitu laba atau rugi bersih, berbalik dari untung sekitar Rp300 miliar pada 9M2025 menjadi rugi Rp197 miliar pada 9M2026, walau ada sisi baik dari pendapatan bunga yang tumbuh pesat. Yang tersentuh di sini adalah margin bunga bersih (NIM), yaitu selisih antara bunga yang diterima bank dari kredit dan bunga yang dibayarkan ke nasabah, yang naik ke 1,7 persen, serta biaya dana yang justru menurun ke 4,6 persen, dua sinyal bahwa mesin bisnis inti bank sebenarnya membaik meski laba akhir masih negatif. Perlu dicermati juga rasio dana murah (CASA) yang turun dari level tahun lalu, karena dana murah dari tabungan dan giro biasanya lebih stabil dan lebih hemat biaya dibanding deposito berbunga tinggi. Yang perlu dipantau berikutnya adalah paparan langsung manajemen pada public expose tahunan Senin, 30 November 2026, yang akan menjelaskan apakah rugi ini benar-benar hanya soal waktu pencatatan pendapatan di kuartal keempat seperti yang diklaim, atau mencerminkan tantangan yang lebih dalam menuju target laba penuh tahun 2026.",
+  "takeaway": "Laporan hasil public expose ini condong negatif, karena fakta baru yang terungkap di sesi tanya jawab adalah penurunan rasio kecukupan modal, bukan perbaikan yang bisa mengimbangi rugi Rp197 miliar yang sudah dilaporkan sebelumnya. Pos yang tersentuh adalah CET1 dan CAR, yakni ukuran seberapa besar modal sendiri yang dimiliki bank sebagai penyangga kalau kredit bermasalah membesar, yang masing-masing turun dari 10,32 persen dan 17,92 persen setahun lalu menjadi 8,47 persen dan 16,04 persen pada September 2026; penurunan ini perlu dicermati karena rasio kredit berisiko BBKP sudah di 21,7 persen, hampir menyentuh batas internal 22 persen. Rencana divestasi 85 persen saham KB Bukopin Finance ke JB Woori Capital berpotensi menambah modal kalau terealisasi, tapi manajemen belum membuka nilai transaksinya sehingga pasar belum bisa menghitung dampaknya ke neraca. Yang perlu dipantau berikutnya adalah realisasi transaksi divestasi tersebut dan laporan rasio permodalan pada kuartal IV 2026, termasuk apakah rugi sembilan bulan ini benar berbalik jadi laba penuh tahun 2026 seperti yang diklaim manajemen.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11097,7 +11171,16 @@ var ARTICLES = [
     "tanggal": "2026-11-30",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 BBKP"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T14:07:19",
+    "ringkas": "Sesi tanya jawab public expose mengungkap CET1 BBKP turun ke 8,47% dan rencana divestasi 85% KB Bukopin Finance ke JB Woori Capital.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBKP_E003_ba4d3eba-62a2-47db-a153-3c50f6d76fdb-20261203140721.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-03T14:07:19"
  },
  {
   "slug": "dmmx-direktur-niko-navea-aquino-mundur-keputusan-di-rups",
@@ -34951,8 +35034,8 @@ var ARTICLES = [
  {
   "slug": "avia-panggil-rupslb-bahas-penghapusan-saham-treasuri",
   "category": "Aksi Korporasi",
-  "title": "AVIA Panggil RUPSLB, Bahas Penghapusan Saham [Treasuri]",
-  "deck": "AVIA memanggil RUPSLB 2 Desember 2026 untuk menyetujui penghapusan seluruh saham treasuri lewat pengurangan modal disetor.",
+  "title": "RUPSLB AVIA: [Penghapusan] 2,85 Miliar Saham Treasuri Disetujui",
+  "deck": "RUPSLB AVIA pada 2 Desember 2026 menyetujui penghapusan permanen 2,85 miliar saham treasuri lewat pengurangan modal disetor, dari 61,95 miliar menjadi 59,10 miliar saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T10:16:15",
@@ -34962,17 +35045,33 @@ var ARTICLES = [
   "tags": [
    "AVIA",
    "RUPSLB",
-   "saham treasuri",
-   "pengurangan modal"
+   "Saham Treasuri",
+   "Pengurangan Modal"
   ],
   "body": [
-   "PT Avia Avian Tbk (AVIA) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan berlangsung pada Rabu, 2 Desember 2026, pukul 09.30 WIB, di Gedung Avian Brands, Jalan Ahmad Yani No. 317, Surabaya. Rapat ini digelar secara fisik dan elektronik melalui sistem eASY.KSEI, dengan agenda tunggal: persetujuan atas pengalihan atau penarikan kembali seluruh saham hasil pembelian kembali (saham treasuri) melalui pengurangan modal ditempatkan dan disetor Perseroan, yang akan mengubah Anggaran Dasar perusahaan.",
-   "Rencana ini mengacu pada Peraturan OJK No. 29/2023 tentang pembelian kembali saham perusahaan terbuka, Undang-Undang No. 40/2007 tentang Perseroan Terbatas, Anggaran Dasar Perseroan, serta dua keputusan RUPSLB sebelumnya tanggal 7 Desember 2023 dan 10 April 2025 yang menjadi dasar program pembelian kembali saham AVIA selama ini. Dengan rencana ini, saham yang sebelumnya dibeli kembali oleh perusahaan dan disimpan sebagai saham treasuri akan dihapus secara permanen dari jumlah saham beredar, bukan sekadar disimpan untuk dijual kembali di kemudian hari.",
-   "Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham per Senin, 9 November 2026 pukul 16.00 WIB. Bagi yang ingin hadir fisik, pendaftaran lewat Sekretaris Perusahaan wajib dilakukan paling lambat Jumat, 27 November 2026 pukul 16.00 WIB. Pemegang saham yang memberi kuasa tertulis kepada Penerima Kuasa Independen, PT Raya Saham Registra, harus menyerahkan dokumennya paling lambat Senin, 30 November 2026 pukul 16.00 WIB, sementara kuasa elektronik melalui eASY.KSEI dibuka sampai Selasa, 1 Desember 2026 pukul 12.00 WIB."
+   "PT Avia Avian Tbk (AVIA) resmi mendapat persetujuan pemegang saham untuk menghapus permanen seluruh 2,85 miliar saham treasurinya. Dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang berlangsung di Surabaya pada Rabu, 2 Desember 2026, pemegang saham menyetujui pengurangan modal ditempatkan dan disetor Perseroan dari 61.953.555.600 saham senilai Rp619,54 miliar menjadi 59.103.555.600 saham senilai Rp591,04 miliar, sebagai konsekuensi penarikan kembali saham treasuri tersebut.",
+   "Rapat dihadiri pemegang saham yang mewakili 54.605.617.728 saham, atau 92,39 persen dari total saham dengan hak suara sah yang berjumlah 59.103.555.600 saham, jumlah yang memang sudah tidak menghitung saham treasuri karena saham itu tidak memiliki hak suara. Dari total suara yang hadir, 54.593.469.757 saham atau 99,9778 persen menyatakan setuju, tidak ada yang menyatakan tidak setuju, dan 12.147.971 saham atau 0,0222 persen abstain. Keputusan ini meneruskan rencana yang sebelumnya diumumkan AVIA lewat panggilan RUPSLB pada 10 November 2026, dan berlandaskan pada dua keputusan RUPSLB sebelumnya tanggal 7 Desember 2023 dan 10 April 2025 yang menjadi dasar program pembelian kembali saham AVIA selama ini.",
+   "Selain menyetujui penghapusan saham treasuri, RUPSLB juga menyetujui perubahan Pasal 4 ayat (2) Anggaran Dasar Perseroan sebagai konsekuensi pengurangan modal tersebut, serta memberi kuasa kepada Direksi untuk mengurus seluruh proses administratif lanjutan, termasuk mengumumkan pengurangan modal kepada para kreditur dan mengajukan persetujuan perubahan Anggaran Dasar ke Kementerian Hukum. Susunan Direksi dan Dewan Komisaris Perseroan, yang dipimpin Wijono Tanoko sebagai Direktur Utama dan Hermanto Tanoko sebagai Komisaris Utama, tidak berubah dari hasil RUPS sebelumnya pada April 2026."
   ],
   "fotoAdegan": "Warehouse workers stacking rows of paint cans on wooden pallets, forklift idling nearby, soft morning light through high windows",
-  "takeaway": "Rencana ini condong positif bagi pemegang saham AVIA, karena saham yang sudah dibeli kembali perusahaan akan dihapus permanen lewat pengurangan modal, bukan disimpan sebagai treasuri yang suatu saat bisa dilepas lagi ke pasar dan menambah jumlah saham beredar. Yang tersentuh adalah jumlah saham beredar dan modal disetor Perseroan: begitu saham treasuri dihapus, jumlah saham yang membagi laba bersih perusahaan ikut berkurang, sehingga laba per saham, yaitu porsi keuntungan yang jadi milik setiap lembar saham, berpotensi naik untuk pemegang saham yang tersisa. Pelaku pasar memperhatikan laba per saham karena itu salah satu ukuran paling umum untuk menilai mahal atau murahnya harga saham dibandingkan keuntungan perusahaan. Yang perlu dipantau berikutnya adalah hasil pemungutan suara di RUPSLB pada 2 Desember 2026, serta pengumuman resmi berapa lembar saham yang akhirnya dihapus dan berapa besar pengurangan modal disetor yang disetujui.",
-  "sentimen": "positif"
+  "takeaway": "Hasil RUPSLB ini positif bagi pemegang saham AVIA, karena dukungan suara yang hampir bulat, 99,98 persen setuju tanpa satu pun suara menolak, mengonfirmasi rencana menghapus permanen 2,85 miliar saham treasuri lewat pengurangan modal, bukan menyimpannya untuk suatu saat dilepas kembali ke pasar. Yang tersentuh adalah jumlah saham beredar dan modal disetor Perseroan, yang turun dari 61,95 miliar menjadi 59,10 miliar saham; karena saham yang membagi laba bersih berkurang, laba per saham, yaitu porsi keuntungan yang jadi milik setiap lembar saham, berpotensi naik bagi pemegang saham yang tersisa, dan itu sebabnya pelaku pasar memakai rasio ini untuk menilai murah atau mahalnya harga saham dibandingkan laba perusahaan. Yang perlu dipantau berikutnya adalah proses administratif yang sudah dikuasakan RUPSLB kepada Direksi, yaitu pengumuman pengurangan modal kepada kreditur dan pengesahan perubahan Anggaran Dasar oleh Kementerian Hukum, karena pengurangan modal ini baru resmi berlaku setelah proses tersebut selesai dan dokumen ini belum menyebut tanggal efektifnya.",
+  "sentimen": "positif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T15:07:28",
+    "ringkas": "RUPSLB AVIA 2 Desember 2026 menyetujui penghapusan 2,85 miliar saham treasuri, memangkas modal disetor dari 61,95 miliar menjadi 59,10 miliar saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_AVIA_E013_75dee97c-d3f8-481c-b6c9-16ce4c0bf92b-20261203150731.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-03T15:07:28",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "RUPSLB menyetujui penghapusan saham treasuri dan pengurangan modal disetor"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "harga-emas-antam-naik-jadi-rp2-560-000-per-gram",
@@ -43514,8 +43613,8 @@ var ARTICLES = [
  {
   "slug": "pyfa-terbitkan-obligasi-rp650-miliar-di-tengah-rugi-besar",
   "category": "Aksi Korporasi",
-  "title": "PYFA Terbitkan [Obligasi] Rp650 Miliar di Tengah Rugi Besar",
-  "deck": "PYFA melanjutkan program obligasi Rp1,5 triliun lewat tahap II senilai hingga Rp650 miliar berbunga 10-10,5 persen per tahun, menambah utang saat perusahaan baru melaporkan rugi besar.",
+  "title": "Obligasi PYFA Rp650 Miliar, [Penawaran] Resmi Dibuka 3 Desember",
+  "deck": "PYFA menerbitkan prospektus obligasi Tahap II Rp650 miliar, menjadwalkan ulang penawaran mulai 3 Desember 2026, dan mengungkap sebagian dana dipakai melunasi utang anak usaha ke HSBC.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T23:47:00",
@@ -43524,18 +43623,59 @@ var ARTICLES = [
   "emiten": "PYFA",
   "tags": [
    "PYFA",
-   "obligasi korporasi",
-   "pasar modal",
-   "utang korporasi"
+   "obligasi",
+   "Pyridam Farma",
+   "utang"
   ],
   "body": [
-   "PT Pyridam Farma Tbk (PYFA) menyampaikan Informasi Tambahan Ringkas atas Obligasi Berkelanjutan II Pyridam Farma Tahap II Tahun 2026. Penerbitan ini merupakan lanjutan dari program obligasi berkelanjutan senilai total Rp1,5 triliun, setelah Tahap I sebesar Rp420 miliar diterbitkan pada 2025. Pada tahap kedua ini, PYFA akan menawarkan obligasi dengan jumlah pokok sebanyak-banyaknya Rp650 miliar.",
-   "Dari jumlah tersebut, Rp518 miliar dijamin dengan skema kesanggupan penuh, terbagi dalam dua seri. Seri A senilai Rp418 miliar berbunga tetap 10,00 persen per tahun dengan tenor tiga tahun, jatuh tempo 1 Desember 2029. Seri B senilai Rp100 miliar berbunga tetap 10,50 persen per tahun dengan tenor lima tahun, jatuh tempo 1 Desember 2031. Sisa Rp132 miliar dijamin dengan skema kesanggupan terbaik, artinya jika porsi ini tidak terjual seluruhnya, PYFA tidak wajib menerbitkannya. Bunga dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 1 Maret 2027, dan pelunasan pokok dilakukan sekaligus di akhir tenor masing-masing seri (bullet payment).",
-   "Obligasi ini tidak dijamin dengan aset tertentu, melainkan dengan seluruh harta kekayaan perusahaan sesuai ketentuan umum hukum perdata, dengan kedudukan setara kreditur lain tanpa hak didahulukan. PT Kredit Rating Indonesia memberi peringkat irA- (Single A Minus) untuk obligasi ini. Penjamin pelaksana emisi adalah PT Aldiracita Sekuritas Indonesia dan PT Sinarmas Sekuritas, dengan PT Bank KB Indonesia Tbk sebagai wali amanat. Masa penawaran umum dijadwalkan 23 hingga 26 November 2026, tanggal penjatahan 27 November 2026, tanggal emisi dan distribusi elektronik 1 Desember 2026, serta pencatatan di Bursa Efek Indonesia pada 2 Desember 2026."
+   "PT Pyridam Farma Tbk (PYFA) menyampaikan prospektus sekaligus tambahan informasi dan perbaikan atas Informasi Tambahan Ringkas untuk Obligasi Berkelanjutan II Tahap II Tahun 2026, setelah mendapat persetujuan Otoritas Jasa Keuangan. Dokumen ini mengubah jadwal penawaran yang sebelumnya diumumkan 4 November 2026: masa penawaran umum kini dimulai 3 Desember 2026, penjatahan pada 4 Desember, distribusi obligasi secara elektronik sekaligus pengembalian uang pemesanan pada 7 Desember, dan pencatatan di Bursa Efek Indonesia pada 8 Desember 2026, mundur sekitar sepekan dari rencana awal.",
+   "Dokumen ini juga mengungkap untuk pertama kalinya rincian penggunaan dana. Dari porsi Rp518 miliar yang dijamin penuh, sekitar Rp98,8 miliar (setara AU$7,75 juta) akan dipakai membayar sebagian utang anak usaha PYFA di Australia, Pyfa Australia Pty Ltd (PAPL), kepada The Hongkong and Shanghai Banking Corporation Limited cabang Singapura (HSBC). Dana itu disalurkan berjenjang: PYFA memberi pinjaman pemegang saham yang bisa dikonversi jadi saham kepada Pyfa Health Singapore Pte Ltd (PHSG, dimiliki 99,99 persen oleh PYFA), lalu PHSG meneruskannya dengan skema serupa kepada PAPL. Kedua pinjaman berjenjang ini berbunga 10 persen per tahun dan wajib dilunasi paling lambat tiga tahun sejak pencairan.",
+   "Penawaran Tahap II ini tetap menawarkan obligasi dengan pokok sebanyak-banyaknya Rp650 miliar, bagian dari program Obligasi Berkelanjutan II senilai total Rp1,5 triliun setelah Tahap I sebesar Rp420 miliar diterbitkan pada 2025. Rp518 miliar di antaranya dijamin dengan skema kesanggupan penuh, terbagi Seri A Rp418 miliar berbunga tetap 10 persen per tahun bertenor tiga tahun yang kini jatuh tempo 7 Desember 2029, dan Seri B Rp100 miliar berbunga tetap 10,5 persen per tahun bertenor lima tahun jatuh tempo 7 Desember 2031. Sisa Rp132 miliar hanya dijamin dengan skema kesanggupan terbaik, sehingga tidak wajib diterbitkan seluruhnya jika tidak terjual penuh. Obligasi ini mendapat peringkat irA- (Single A Minus) dari PT Kredit Rating Indonesia, yang ditegaskan kembali pada 23 September 2026, dengan penjamin pelaksana emisi PT Aldiracita Sekuritas Indonesia dan PT Sinarmas Sekuritas, serta PT Bank KB Indonesia Tbk sebagai wali amanat.",
+   "Penerbitan obligasi ini berlangsung tak lama setelah PYFA melaporkan rugi Rp338,7 miliar, dengan kenaikan kas perusahaan saat itu berasal dari utang baru, bukan dari kinerja operasional. Tambahan utang berbunga tetap hingga Rp650 miliar ini, yang sebagian ternyata diteruskan lagi untuk menutup utang anak usaha di luar negeri, menambah beban bunga yang harus dibayar PYFA setiap tiga bulan selama bertahun-tahun ke depan."
   ],
   "fotoAdegan": "Pharmaceutical factory workers in blue uniforms inspecting rows of medicine vials on a production line, bright industrial lighting",
-  "takeaway": "Laporan ini condong negatif bagi PYFA karena diterbitkan tak lama setelah perusahaan melaporkan rugi Rp338,7 miliar dengan kenaikan kas yang ternyata berasal dari utang baru, bukan dari operasional, sehingga obligasi hingga Rp650 miliar ini menambah beban utang di saat kinerja operasional belum pulih. Pos yang tersentuh adalah beban bunga dan total utang perusahaan, sebab bunga tetap 10 persen untuk seri bertenor tiga tahun dan 10,5 persen untuk seri bertenor lima tahun berarti PYFA wajib membayar bunga setiap tiga bulan selama bertahun tahun, menjadi beban tetap yang harus ditanggung dari pendapatan perusahaan apa pun kondisi labanya. Yang perlu dipantau berikutnya adalah masa penawaran pada 23 sampai 26 November 2026, tanggal penjatahan pada 27 November 2026, dan tanggal pencatatan di bursa pada 2 Desember 2026, termasuk apakah porsi Rp132 miliar yang hanya dijamin dengan skema upaya terbaik benar benar terjual penuh atau justru membuat dana yang terhimpun lebih kecil dari target.",
-  "sentimen": "negatif"
+  "takeaway": "Laporan ini tetap condong negatif bagi PYFA, sebab penjelasan penggunaan dana justru memperlihatkan bahwa sebagian hasil obligasi, sekitar Rp98,8 miliar, bukan untuk memperkuat bisnis utama di Indonesia melainkan untuk membantu anak usaha di Australia melunasi sebagian utangnya ke HSBC lewat rantai pinjaman internal berbunga 10 persen per tahun. Pos yang tersentuh adalah beban bunga dan utang perusahaan, karena dana yang terkumpul lewat obligasi publik dipakai lagi untuk menutup utang bank di entitas lain, sehingga PYFA menanggung bunga dari dua arah sekaligus, yaitu kepada pemegang obligasi dan dari pinjaman berjenjang ke anak usahanya sendiri. Pinjaman berjenjang ini juga berbentuk convertible loan, pinjaman yang bisa diubah jadi saham, artinya PYFA sewaktu-waktu bisa memilih menerima pembayaran tunai atau mengambil saham anak usahanya sebagai ganti, sehingga struktur kepemilikannya di luar negeri bisa berubah di kemudian hari. Yang perlu dipantau berikutnya adalah tahapan yang sudah mundur dari jadwal semula, yaitu masa penawaran yang kini dimulai 3 Desember 2026, penjatahan 4 Desember, tanggal emisi dan pencatatan di bursa pada 7 dan 8 Desember 2026, serta apakah porsi Rp132 miliar yang hanya dijamin skema upaya terbaik benar-benar terjual penuh.",
+  "sentimen": "negatif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-03T14:58:53",
+    "ringkas": "Prospektus PYFA ungkap jadwal baru penawaran 3-8 Desember dan dana obligasi dipakai melunasi utang anak usaha ke HSBC.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PYFA_E021_ec78b157-1653-455b-a692-9d9ad662f4f8-20261203145854.pdf",
+    "judulIdx": "Penyampaian Prospektus dan / atau Term SheetPenawaran Umum Berkelanjutan Obligasi Berkelanjutan II Pyridam Farma Tahap II Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-03T14:58:53",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Masa penawaran umum obligasi dimulai"
+   },
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Tanggal penjatahan obligasi"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Tanggal emisi dan pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Pencatatan obligasi di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-07",
+    "acara": "Pembayaran bunga obligasi pertama"
+   },
+   {
+    "tanggal": "2029-12-07",
+    "acara": "Jatuh tempo obligasi Seri A"
+   },
+   {
+    "tanggal": "2031-12-07",
+    "acara": "Jatuh tempo obligasi Seri B"
+   }
+  ],
+  "peristiwa": "obligasi"
  },
  {
   "slug": "pakar-ri-perlu-perkuat-cadangan-energi-ala-jepang",
@@ -46948,8 +47088,8 @@ var ARTICLES = [
  {
   "slug": "wika-disuspensi-bursa-usai-gagal-bayar-kupon-obligasi",
   "category": "Aksi Korporasi",
-  "title": "WIKA Gagal Bayar Obligasi Lagi, [Suspensi] Berlanjut 18 November",
-  "deck": "BEI melanjutkan suspensi saham WIKA sejak 18 November 2026 setelah perseroan kembali gagal bayar bunga obligasi dan bagi hasil sukuk seri lain, dua pekan setelah default pertama awal November.",
+  "title": "Suspensi WIKA 3 Desember: [Gagal Bayar] Obligasi Ketiga Kalinya",
+  "deck": "BEI melanjutkan suspensi saham WIKA sejak 3 Desember 2026 setelah perseroan gagal bayar bunga obligasi dan sukuk seri I Tahap II 2021, default ketiga dalam sebulan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T15:02:46",
@@ -46958,18 +47098,17 @@ var ARTICLES = [
   "emiten": "WIKA",
   "tags": [
    "WIKA",
-   "suspensi saham",
-   "obligasi",
-   "gagal bayar"
+   "Suspensi Saham",
+   "Gagal Bayar Obligasi",
+   "Sukuk"
   ],
   "body": [
-   "Bursa Efek Indonesia (BEI) kembali melanjutkan suspensi perdagangan saham PT Wijaya Karya (Persero) Tbk (WIKA) di seluruh pasar mulai sesi pertama, 18 November 2026, setelah perseroan untuk kedua kalinya gagal membayar kewajiban bunga obligasi dan bagi hasil sukuknya yang jatuh tempo pada tanggal yang sama.",
-   "Kali ini yang tertunda adalah enam pembayaran dari rangkaian surat utang yang berbeda dari yang dilaporkan awal November. Rinciannya adalah bunga ke-19 Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022 Seri A (WIKA02ACN2), Seri B (WIKA02BCN2), dan Seri C (WIKA02CCN2), serta bagi hasil Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap II Tahun 2022, yaitu bagi hasil ke-15 Seri A (SMWIKA02ACN2) dan bagi hasil ke-19 Seri B (SMWIKA02BCN2) serta Seri C (SMWIKA02CCN2).",
-   "BEI merujuk pada surat WIKA tertanggal 30 Oktober 2026 dan surat PT Kustodian Sentral Efek Indonesia (KSEI) nomor KSEI-8453/DIR/1126 tertanggal 17 November 2026 yang menyatakan penundaan pembayaran ini. Bursa kembali menegaskan bahwa penundaan pembayaran semacam ini mengindikasikan adanya permasalahan pada kelangsungan usaha WIKA, dan saham perseroan tetap tercatat di papan pemantauan khusus.",
-   "Masalah ini berawal dari gagal bayar pertama pada 3 November 2026, yaitu bunga ke-16 tiga seri Obligasi Berkelanjutan III Wijaya Karya Tahap I Tahun 2022 dan bagi hasil tiga seri Sukuk Mudharabah Berkelanjutan III Tahap I Tahun 2022, yang saat itu juga membuat BEI menghentikan perdagangan saham WIKA. Sebelumnya, akhir Oktober 2026, pemegang obligasi dan sukuk sudah menolak permintaan WIKA untuk merestrukturisasi syarat pembayaran, termasuk penolakan restrukturisasi sukuk tahap II senilai Rp500 miliar. Suspensi akan berlaku hingga ada pengumuman lanjutan dari bursa, dan pengumuman terbaru ini ditandatangani Kepala Divisi Penilaian Perusahaan 2 Adi Pratomo Aryanto dan Kepala Divisi Pengaturan dan Operasional Perdagangan Pande Made Kusuma Ari A."
+   "Bursa Efek Indonesia (BEI) kembali melanjutkan suspensi perdagangan saham PT Wijaya Karya (Persero) Tbk (WIKA) di seluruh pasar mulai sesi pertama, 3 Desember 2026, setelah perseroan untuk ketiga kalinya gagal membayar kewajiban bunga obligasi dan bagi hasil sukuknya yang jatuh tempo pada tanggal yang sama.",
+   "Kali ini yang tertunda adalah pembayaran ke-23 dari enam instrumen sekaligus: bunga Obligasi Berkelanjutan I Wijaya Karya Tahap II Tahun 2021 Seri A (WIKA01ACN2), Seri B (WIKA01BCN2), dan Seri C (WIKA01CCN2), serta bagi hasil Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap II Tahun 2021 Seri A (SMWIKA01ACN2), Seri B (SMWIKA01BCN2), dan Seri C (SMWIKA01CCN2). Seri ini berbeda lagi dari yang gagal bayar pada 3 November maupun 18 November 2026. BEI merujuk pada surat WIKA tertanggal 30 Oktober 2026 dan surat PT Kustodian Sentral Efek Indonesia (KSEI) nomor KSEI-8850/DIR/1226 tertanggal 2 Desember 2026. Bursa kembali menegaskan penundaan ini mengindikasikan adanya permasalahan pada kelangsungan usaha WIKA, dan saham perseroan tetap tercatat di papan pemantauan khusus.",
+   "Rangkaian gagal bayar ini berawal dari penolakan pemegang obligasi dan sukuk atas permintaan restrukturisasi WIKA akhir Oktober 2026, termasuk penolakan restrukturisasi sukuk tahap II senilai Rp500 miliar. Default pertama terjadi 3 November 2026 atas tiga seri Obligasi Berkelanjutan III Tahap I 2022 dan sukuknya, memicu suspensi pertama. Default kedua menyusul 18 November 2026 atas enam seri Obligasi dan Sukuk Berkelanjutan II Tahap II 2022, memperpanjang suspensi. Kini, dengan default ketiga pada 3 Desember 2026 atas seri Berkelanjutan I Tahap II 2021, suspensi saham WIKA berlanjut lagi hingga ada pengumuman lanjutan dari bursa."
   ],
   "fotoAdegan": "Idle construction site at dusk with stationary tower cranes and stacked rebar, quiet unfinished concrete building in Jakarta",
-  "takeaway": "Ini sinyal negatif yang menguat, bukan sekadar perpanjangan administratif, karena WIKA kini gagal membayar bunga dan bagi hasil untuk seri obligasi dan sukuk yang berbeda dari yang dilaporkan awal November, menunjukkan masalah bayar utangnya menyebar, bukan cuma di satu seri surat utang. Yang tersentuh adalah arus kas, yaitu kemampuan perusahaan menyediakan uang tunai untuk membayar kewajiban yang jatuh tempo tepat waktu, dan gagal bayar berulang seperti ini biasanya memicu klausul yang membuat utang lain ikut bisa ditagih lebih cepat sehingga beban keuangan membesar. Rangkaian ini berawal dari penolakan restrukturisasi akhir Oktober, suspensi pertama 3 November, dan kini diperpanjang lagi karena default kedua pada 18 November. Yang perlu dipantau berikutnya adalah apakah WIKA bisa melunasi enam pembayaran yang tertunda ini dalam masa tenggat yang diatur perjanjian wali amanat, serta kapan BEI mengumumkan pencabutan suspensi, karena sampai dokumen ini terbit belum ada tanggal pastinya.",
+  "takeaway": "Ini sinyal negatif yang makin menguat, bukan cuma administratif, karena WIKA kini sudah tiga kali gagal bayar dalam sebulan dan setiap kalinya menyentuh seri obligasi serta sukuk yang berbeda, pertanda masalah bayar utangnya menyebar ke hampir seluruh lini surat utangnya, bukan cuma satu seri bermasalah. Pos yang tersentuh adalah arus kas, yaitu kemampuan perusahaan menyediakan uang tunai untuk membayar kewajiban yang jatuh tempo tepat waktu, dan gagal bayar berulang seperti ini biasanya memicu klausul yang membuat utang lain ikut bisa ditagih lebih cepat sehingga beban keuangan perusahaan makin membesar. Rangkaian ini bermula dari penolakan restrukturisasi akhir Oktober, berlanjut ke default pertama 3 November, default kedua 18 November, dan kini default ketiga 3 Desember. Yang perlu dipantau berikutnya adalah apakah WIKA bisa melunasi enam pembayaran yang tertunda ini dalam masa tenggat perjanjian wali amanat, serta kapan BEI mengumumkan pencabutan suspensi, karena sampai dokumen ini terbit belum ada tanggal pastinya.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -46977,9 +47116,15 @@ var ARTICLES = [
     "ringkas": "WIKA kembali gagal bayar bunga obligasi dan bagi hasil sukuk seri II Tahap II 2022 yang jatuh tempo 18 November, BEI lanjutkan suspensi saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/d9ea90251e_e01909b00d.pdf",
     "judulIdx": "Penghentian Sementara Perdagangan Efek PT Wijaya Karya (Persero) Tbk"
+   },
+   {
+    "tanggal": "2026-12-03T14:19:00",
+    "ringkas": "WIKA gagal bayar ketiga kalinya pada 3 Desember 2026 atas obligasi dan sukuk seri I Tahap II 2021, suspensi saham berlanjut.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_WIKA_B007_d8b04419-5d7f-46fe-b328-5067383d276c-20261203141902.pdf",
+    "judulIdx": "Penghentian Sementara Perdagangan Efek"
    }
   ],
-  "diperbarui": "2026-11-18T16:22:50",
+  "diperbarui": "2026-12-03T14:19:00",
   "jadwal": [
    {
     "tanggal": "2026-10-30",
@@ -46991,7 +47136,15 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-11-18",
-    "acara": "BEI melanjutkan suspensi saham WIKA setelah default kedua"
+    "acara": "BEI lanjutkan suspensi saham WIKA setelah default kedua"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Surat KSEI soal penundaan pembayaran obligasi dan sukuk seri I Tahap II 2021"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "BEI lanjutkan suspensi saham WIKA setelah default ketiga"
    }
   ],
   "peristiwa": "suspensi"

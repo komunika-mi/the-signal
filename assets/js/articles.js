@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "presiden-prabowo-sebut-ekonomi-ri-pragmatisme-rambah-otomotif",
+  "category": "Industri",
+  "title": "Presiden Prabowo Sebut Ekonomi RI [Pragmatisme], Rambah Otomotif",
+  "deck": "Presiden Prabowo menyebut Indonesia memadukan sisi terbaik kapitalisme dan sosialisme lewat filosofi pragmatisme, sekaligus menargetkan produksi sedan dan baterai EV nasional pada 2038.",
+  "image": "assets/img/presiden-prabowo-sebut-ekonomi-ri-pragmatisme-rambah-otomotif.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T02:00:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481833-presiden-prabowo-indonesia-padukan-sisi-terbaik-kapitalisme-dan-sosialisme",
+  "tags": [
+   "Presiden Prabowo",
+   "New Asia Forum 2026",
+   "Industri Otomotif",
+   "Baterai EV"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto membuka forum ekonomi regional New Asia Forum (NAF) 2026 di Bali pada Kamis, 3 Desember 2026, dengan menegaskan bahwa arah ekonomi Indonesia bukan sosialisme murni maupun kapitalisme murni, melainkan pragmatisme yang mengutamakan hasil nyata bagi pembangunan dan kesejahteraan rakyat. Pernyataan ini penting karena forum tersebut dihadiri pelaku ekonomi dan mitra dari kawasan Asia, sehingga menjadi semacam sinyal resmi soal bagaimana Indonesia memposisikan diri dalam menarik investasi sekaligus menjaga kendali atas kebijakannya sendiri.",
+   "Menurut Presiden Prabowo, Indonesia mengambil sisi terbaik dari kapitalisme dan sosialisme, dengan mengutamakan akal sehat demi memastikan kesejahteraan masyarakat tetap menjadi tujuan akhir dari setiap kebijakan ekonomi. Ia mengakui Indonesia tetap membutuhkan investasi dari mitra luar negeri untuk mempercepat pembangunan, namun menekankan bahwa bangsa ini tidak bisa sepenuhnya bersandar pada pihak asing dan harus membangun kemampuan sendiri.",
+   "Salah satu wujud konkret dari kemandirian itu adalah dorongan membangun industri otomotif nasional. Presiden Prabowo menyebut Indonesia menargetkan bisa memproduksi sendiri mobil sedan sekaligus baterai untuk kendaraan listrik pada akhir 2038, dengan memanfaatkan cadangan nikel dalam negeri sebagai bahan baku utama baterai. Ia menyebut infrastruktur pendukungnya sudah tersedia dan pabrik produksinya sedang dibangun, sambil tetap menjalin kerja sama dengan sejumlah negara lain.",
+   "Cikal bakal rencana ini disebutnya sudah terlihat lewat kendaraan SUV Maung, yang awalnya dirancang untuk kebutuhan militer saat Presiden Prabowo masih menjabat Menteri Pertahanan, dan kini juga dipakai oleh sejumlah pejabat pemerintah. Baginya, langkah ini menjadi bagian dari upaya menjadikan Indonesia negara modern yang produktif dan mampu mencukupi kebutuhan kendaraan roda dua maupun roda empat dari dalam negeri sendiri."
+  ],
+  "fotoAdegan": "Workers assembling a rugged utility vehicle frame on an Indonesian factory assembly line, sparks, industrial lighting, no readable text.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/03/6b119ebaa62d5-presiden-prabowo-subianto-menyampaikan-sambutan-saat-new-asia-forum-naf-2026-di-nusa-dua-badung-bali-kamis-3122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret di sini adalah target waktu: Presiden Prabowo menyebut Indonesia menargetkan bisa memproduksi sendiri sedan dan baterai mobil listrik pada akhir 2038, dengan modal nikel dalam negeri dan pabrik yang disebut sudah mulai dibangun. Yang kena dampak langsung adalah industri otomotif nasional dan pekerja di sektor itu, karena rencana ini berarti negara mendorong kendaraan bikinan sendiri ketimbang terus mengandalkan produk impor atau rakitan asing. Pernyataan ini melanjutkan arah kebijakan hilirisasi nikel yang sudah berjalan beberapa tahun terakhir, hanya sekarang targetnya diperjelas sampai ke produk jadi seperti sedan dan baterainya, bukan cuma bahan mentah. Yang akan membuktikan apakah target 2038 ini realistis atau sekadar wacana adalah progres pembangunan pabrik yang disebut sudah berjalan, serta peta jalan resmi dari Kementerian Perindustrian yang rinciannya belum diumumkan.",
+  "imageV": "mx7zpj5t"
+ },
+ {
   "slug": "rupslb-tama-7-desember-penambahan-usaha-transaksi-101-77-aset",
   "category": "Aksi Korporasi",
   "title": "RUPSLB TAMA 7 Desember: [Penambahan Usaha] Transaksi 101,77% Aset",
@@ -876,7 +903,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini baru sebatas pembahasan draf, bukan aturan final. Pemerintah menyusun pedoman rinci pembangunan Karimun yang nantinya jadi syarat utama saat investor mengurus izin usaha lewat sistem perizinan online dan sistem tata ruang digital, dengan target kawasan ini menjadi acuan investasi mulai 2027. Pihak yang langsung terdampak adalah calon investor di sektor pelayaran, kilang minyak, pelabuhan, kawasan industri, dan pariwisata di Karimun, serta pemerintah daerah setempat yang harus menyesuaikan rencana tata ruangnya. Arah kebijakan ini masih sulit dipastikan karena draf baru dibahas lintas kementerian dan belum disahkan, jadi yang akan menentukan apakah target 2027 tercapai adalah terbitnya Peraturan Kepala Badan Pengusahaan KPBPB Karimun setelah disetujui Menteri Koordinator Bidang Perekonomian, beserta rincian sektor dan nilai investasi yang akhirnya dicantumkan dalam dokumen final.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
@@ -904,7 +932,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target waktu dan ukuran kesenjangannya makin jelas: Indonesia menargetkan jadi anggota penuh OECD, klub negara maju yang menetapkan standar tata kelola pemerintahan, pada pertengahan 2028, dan dari 25 bidang yang dinilai, 24 sudah lolos tahap awal, hanya urusan anggaran negara yang belum tuntas. Soal lobi, pemerintah sendiri mengakui baru memenuhi 40 persen syarat aturan dan 11 persen syarat penerapannya, jauh di bawah rata-rata negara OECD yang 61 sampai 67 persennya sudah punya definisi resmi soal lobi dan daftar terbuka pelobi. Pihak yang kena dampak langsung adalah pejabat dan instansi pemerintah pusat maupun daerah yang nantinya akan diatur lebih ketat soal pertemuan dengan pihak luar, serta pelaku usaha yang biasa berhubungan dengan pejabat untuk kepentingan regulasi. Arahnya terlihat menuju pembuatan aturan resmi soal definisi dan pendaftaran pelobi, bukan sekadar wacana, karena sudah ada tenggat dan tolok ukur yang dibandingkan dengan negara lain. Yang akan menentukan apakah ini benar terwujud adalah hasil koordinasi kebijakan anggaran dengan Kementerian Keuangan, satu-satunya bidang yang belum selesai, serta kelanjutan revisi tiga undang-undang terkait suap yang disebut masih berjalan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
@@ -958,7 +987,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah porsi limbah uang rusak yang kini diolah jadi energi atau barang bernilai, naik hingga 44 persen dari total limbah racik uang, dengan BI menyebut ini mengurangi kebutuhan lahan pembuangan akhir sekitar 1.996 meter persegi dan menurunkan emisi karbon setara 3.548 ton. Pihak yang langsung terdampak adalah lima pembangkit listrik milik PLN di Jawa Tengah, Solo, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat, karena limbah uang itu dicampur ke bahan bakar batu bara mereka, dengan listrik yang dihasilkan disebut cukup memasok sekitar 30.624 rumah tangga. BI dan PLN menyebut akan memperluas pemanfaatan ini, bukan berhenti di lima pembangkit yang sudah berjalan, sehingga arahnya tampak menuju perluasan cofiring ke lebih banyak pembangkit ketimbang proyek percontohan yang sudah tuntas. Yang akan memastikan arah ini adalah apakah angka 44 persen itu naik dan apakah daftar pembangkit yang ikut program ini bertambah pada laporan BI berikutnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",

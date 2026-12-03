@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Q9lN_1OIaWI",
+  "title": "BPJS Kesehatan Defisit Rp2 Triliun, PDIP Soroti Program JKN",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "PDIP menyoroti defisit Rp2 triliun yang dialami BPJS Kesehatan dan mendesak perbaikan sistem pendataan desil kesejahteraan agar hak warga atas layanan kesehatan tidak hilang.",
+  "takeaway": "Defisit BPJS Kesehatan menyangkut keberlanjutan pembiayaan program jaminan kesehatan nasional yang berdampak pada anggaran negara."
+ },
+ {
   "id": "q_E9ZfDrV_A",
   "title": "INDEF: Pencabutan Subsidi BBM Bisa Tingkatkan Kemiskinan",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "tvOneNews",
   "summary": "Badan Pengelola Investasi Daya Anagata Nusantara (Danantara) membukukan laba bersih Rp259,6 triliun sepanjang 2025, seperti dipaparkan CEO Danantara Rosan Roeslani dalam laporan kinerja tahunan.",
   "takeaway": "Kinerja keuangan Danantara penting dipantau karena lembaga ini mengelola investasi strategis milik negara."
- },
- {
-  "id": "DSl2HwPjMU4",
-  "title": "Said Iqbal Tinjau Keberlanjutan Industri Semen",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Penasihat Khusus Presiden Bidang Ketenagakerjaan dan Kesejahteraan Buruh, Said Iqbal, melakukan inspeksi mendadak ke industri semen untuk mengecek keberlanjutan operasionalnya.",
-  "takeaway": "Kunjungan ini relevan bagi pembaca ekonomi karena menyangkut kelangsungan industri semen dan nasib tenaga kerjanya."
  }
 ];

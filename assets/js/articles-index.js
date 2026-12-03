@@ -5,6 +5,42 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ombudsman-94-daerah-timur-belum-dapat-konversi-lpg",
+  "category": "Energi",
+  "title": "Ombudsman: 94 Daerah Timur Belum Dapat [Konversi] LPG",
+  "deck": "Ombudsman menemukan 94 kabupaten/kota di Indonesia Timur belum tersentuh konversi LPG, dengan harga di sejumlah daerah jauh melampaui HET. ESDM punya waktu 30 hari untuk menanggapi rekomendasi.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/ombudsman-94-daerah-timur-belum-dapat-konversi-lpg.jpg",
+  "imageV": "mx6v3tp5",
+  "tags": [
+   "LPG",
+   "Ombudsman",
+   "ESDM",
+   "Indonesia Timur"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bermitra-dengan-ombudsman-kementerian-esdm-perkuat-tata-kelola-distribusi-lpg-dan-siapkan-peta-jalan-konversi",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa",
+  "category": "Global",
+  "title": "RI-AS Bahas Dagang, Permendag Baru Larang Produk [Kerja Paksa]",
+  "deck": "Kemendag menerima delegasi AS untuk membahas keseimbangan dagang kedua negara, sekaligus menegaskan aturan baru yang melarang impor barang hasil kerja paksa.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa.jpg",
+  "imageV": "mx6v3whs",
+  "tags": [
+   "Perdagangan",
+   "Indonesia-AS",
+   "Kerja Paksa",
+   "Ekspor Impor"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-intensifkan-dialog-dengan-as-pastikan-perdagangan-saling-menguntungkan",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "wskt-wki-transaksi-afiliasi-bunga-pinjaman-turun-ke-4-2",
   "category": "Aksi Korporasi",
   "title": "WSKT-WKI [Transaksi Afiliasi]: Bunga Pinjaman Turun ke 4,2%",
@@ -6476,38 +6512,6 @@ var ARTICLES = [
    "Pengunduran Diri"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BRRC_E019_906b5078-7413-4758-a238-ccaa6197e1b7-20261124123951.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-adhi-lanjut-24-november-gagal-bayar-kupon-obligasi",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi ADHI Lanjut 24 November: [Gagal Bayar] Kupon Obligasi",
-  "deck": "ADHI menunda pembayaran bunga ke-18 obligasi Seri B dan C yang jatuh tempo 24 November 2026, BEI lanjutkan suspensi saham di seluruh pasar.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "suspensi saham",
-   "obligasi",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ADHI_B007_82ce797e-9e1b-4013-a309-6a9259ba5e8a-20261124121827.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mpmf-angkat-direktur-baru-sewaka-ramadhani-c-efektif-23-nov",
-  "category": "Aksi Korporasi",
-  "title": "MPMF Angkat [Direktur Baru] Sewaka Ramadhani C., Efektif 23 Nov",
-  "deck": "MPMF mengangkat Sewaka Ramadhani C. sebagai direktur baru untuk masa jabatan tiga tahun, efektif 23 November 2026, menambah susunan direksi menjadi empat orang.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPMF",
-   "Direksi",
-   "Multifinance",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_MPMF_E019_4e06fd96-f107-454c-878d-0725ec568bb6-20261124113804.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Q9lN_1OIaWI",
+  "title": "BPJS Kesehatan Defisit Rp2 Triliun, PDIP Soroti Program JKN",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "PDIP menyoroti defisit Rp2 triliun yang dialami BPJS Kesehatan dan mendesak perbaikan sistem pendataan desil kesejahteraan agar hak warga atas layanan kesehatan tidak hilang.",
+  "takeaway": "Defisit BPJS Kesehatan menyangkut keberlanjutan pembiayaan program jaminan kesehatan nasional yang berdampak pada anggaran negara.",
+  "terbit": "2026-12-03T00:52:07+00:00"
+ },
+ {
   "id": "q_E9ZfDrV_A",
   "title": "INDEF: Pencabutan Subsidi BBM Bisa Tingkatkan Kemiskinan",
   "category": "Energi",

@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ombudsman-94-daerah-timur-belum-dapat-konversi-lpg",
+  "category": "Energi",
+  "title": "Ombudsman: 94 Daerah Timur Belum Dapat [Konversi] LPG",
+  "deck": "Ombudsman menemukan 94 kabupaten/kota di Indonesia Timur belum tersentuh konversi LPG, dengan harga di sejumlah daerah jauh melampaui HET. ESDM punya waktu 30 hari untuk menanggapi rekomendasi.",
+  "image": "assets/img/ombudsman-94-daerah-timur-belum-dapat-konversi-lpg.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T01:08:09.511Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bermitra-dengan-ombudsman-kementerian-esdm-perkuat-tata-kelola-distribusi-lpg-dan-siapkan-peta-jalan-konversi",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "LPG",
+   "Ombudsman",
+   "ESDM",
+   "Indonesia Timur"
+  ],
+  "body": [
+   "Ombudsman Republik Indonesia menyerahkan hasil investigasi atas prakarsa sendiri soal program konversi minyak tanah ke elpiji di Indonesia Timur kepada Kementerian Energi dan Sumber Daya Mineral (ESDM), Rabu (2/12). Temuan selama sekitar tiga bulan itu menunjukkan 94 kabupaten/kota di 11 provinsi Indonesia Timur belum tersentuh program konversi, sehingga warganya belum bisa membeli elpiji bersubsidi 3 kilogram lewat jalur distribusi resmi.",
+   "Dampaknya langsung terasa di harga. Ombudsman mencatat elpiji 3 kilogram di Nusa Tenggara Barat dijual sampai Rp80.000 per tabung, jauh di atas harga eceran tertinggi yang ditetapkan pemerintah sebesar Rp19.500. Di Papua Barat Daya, elpiji nonsubsidi ukuran 12 kilogram ditemukan dijual hingga Rp900.000 per tabung. Artinya warga di wilayah yang belum terjangkau konversi harus menanggung biaya memasak jauh lebih mahal dibanding daerah yang sudah masuk program subsidi.",
+   "Wakil Menteri ESDM Yuliot menyatakan kementeriannya akan menindaklanjuti rekomendasi Ombudsman, dengan tenggat 30 hari untuk rekomendasi substantif dan satu minggu untuk rekomendasi administratif. Salah satu langkah yang disiapkan adalah peta jalan konversi minyak tanah ke elpiji, yang akan disusun berdasarkan pemetaan kebutuhan dan alokasi energi di tiap daerah. Yuliot juga menyebut perlunya sinergi ESDM, BPH Migas, dan Pertamina untuk mengawasi distribusi serta mencegah disparitas harga antardaerah dan peredaran elpiji di luar jalur resmi.",
+   "Anggota Ombudsman Abdul Ghofar mendorong agar peta jalan itu memberi kepastian arah kebijakan bagi 94 kabupaten/kota yang belum tersentuh, baik lewat perluasan program konversi maupun kebijakan energi alternatif yang sesuai karakteristik masing-masing daerah. Pemerintah juga berencana membangun sistem pemantauan distribusi energi secara real time agar persoalan di lapangan bisa terdeteksi lebih cepat."
+  ],
+  "fotoAdegan": "Small LPG gas cylinders stacked at a modest village store, tropical wooden storefront, overcast daylight",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-bermitra-dengan-ombudsman-kementerian-esdm-perkuat-tata-kelola-distribusi-lpg-dan-siapkan-peta-jalan-konversi-4fykb9w.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan tenggat: ESDM kini terikat waktu 30 hari untuk menanggapi rekomendasi Ombudsman, dengan peta jalan konversi sebagai outputnya. Yang terdampak jelas warga di 94 kabupaten/kota Indonesia Timur yang selama ini membeli elpiji jauh di atas harga eceran tertinggi, termasuk di Nusa Tenggara Barat dan Papua Barat Daya. Buktinya masih tipis untuk menyimpulkan apakah ini akan jadi perluasan subsidi atau sekadar pengawasan harga yang diperketat, sebab ESDM belum merinci berapa daerah yang akan ditambah ke program konversi atau kapan peta jalan itu rampung. Yang akan menjawabnya adalah isi respons resmi ESDM dalam 30 hari ke depan, apakah berupa jadwal konversi baru atau hanya penguatan pengawasan distribusi di jalur yang sudah ada.",
+  "imageV": "mx6v3tp5"
+ },
+ {
+  "slug": "ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa",
+  "category": "Global",
+  "title": "RI-AS Bahas Dagang, Permendag Baru Larang Produk [Kerja Paksa]",
+  "deck": "Kemendag menerima delegasi AS untuk membahas keseimbangan dagang kedua negara, sekaligus menegaskan aturan baru yang melarang impor barang hasil kerja paksa.",
+  "image": "assets/img/ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T01:08:00.624Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-intensifkan-dialog-dengan-as-pastikan-perdagangan-saling-menguntungkan",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Perdagangan",
+   "Indonesia-AS",
+   "Kerja Paksa",
+   "Ekspor Impor"
+  ],
+  "body": [
+   "Menteri Perdagangan (Mendag) Budi Santoso menerima delegasi Pemerintah Amerika Serikat di kantor Kemendag, Jakarta, pada 1 Desember 2026, untuk membahas implementasi kebijakan perdagangan antara kedua negara. Pertemuan ini relevan bagi pembaca karena AS adalah salah satu mitra dagang utama Indonesia, sehingga arah pembahasannya berpotensi mempengaruhi akses produk Indonesia ke pasar AS dan sebaliknya.",
+   "Delegasi AS terdiri dari Duta Besar Julie Callahan, yang menjabat Chief Agricultural Negotiator di kantor Perwakilan Dagang AS (USTR), dan Riley Barnes, Asisten Menteri untuk Demokrasi, Hak Asasi Manusia, dan Ketenagakerjaan dari Kementerian Luar Negeri AS. Kehadiran pejabat yang mengurus isu hak asasi dan ketenagakerjaan menunjukkan standar pekerja juga menjadi bagian pembahasan, bukan sekadar soal akses pasar.",
+   "Dalam pertemuan itu, Mendag menyampaikan bahwa pemerintah telah menerbitkan Peraturan Menteri Perdagangan Nomor 9 Tahun 2026 tentang Impor Barang yang Dihasilkan dari Kegiatan Usaha dengan Kerja Paksa. Aturan ini berarti barang impor yang terbukti diproduksi memakai praktik kerja paksa di negara asalnya tidak lagi bisa masuk ke Indonesia.",
+   "Secara nilai, perdagangan nonmigas Indonesia dengan AS pada Januari-Oktober 2026 tercatat US$37,47 miliar, terdiri dari ekspor Indonesia ke AS senilai US$28,45 miliar dan impor dari AS senilai US$9,02 miliar. Sepanjang 2025, total perdagangan nonmigas kedua negara mencapai US$40,86 miliar, dengan ekspor Indonesia ke AS US$30,95 miliar dan impor dari AS US$9,92 miliar, sehingga Indonesia mencatat surplus nonmigas US$21,03 miliar terhadap AS."
+  ],
+  "fotoAdegan": "Dock workers guiding shipping containers onto a cargo ship at a busy Indonesian port, cranes overhead, daylight",
+  "fotoSumber": "https://www.kemendag.go.id/albums/MFGXbFC8DKOUxg4LETIIREcHDPxmHyo1iZoL9485.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang konkret berubah dari pertemuan ini adalah aturan baru, Permendag Nomor 9 Tahun 2026, yang melarang masuknya barang impor yang dibuat memakai kerja paksa. Aturan ini langsung menyasar importir dan pelaku usaha yang rantai pasoknya belum bisa membuktikan bebas dari praktik tersebut, terutama yang produknya mengincar pasar AS yang punya aturan serupa. Dari angka yang disebutkan Kemendag sendiri, surplus dagang, yaitu nilai ekspor Indonesia ke AS yang lebih besar dibanding impor dari sana, tercatat US$19,43 miliar sepanjang Januari-Oktober 2026. Kalau dihitung rata-rata per bulan, angka ini sedikit lebih tinggi dibanding rata-rata bulanan sepanjang 2025, yang berarti posisi dagang Indonesia terhadap AS belum melemah meski ada dialog soal keseimbangan. Yang akan memastikan apakah tren ini bertahan adalah data perdagangan penutup tahun 2026 dan ada tidaknya kebijakan tarif baru dari AS setelah pertemuan ini.",
+  "imageV": "mx6v3whs"
+ },
+ {
   "slug": "wskt-wki-transaksi-afiliasi-bunga-pinjaman-turun-ke-4-2",
   "category": "Aksi Korporasi",
   "title": "WSKT-WKI [Transaksi Afiliasi]: Bunga Pinjaman Turun ke 4,2%",

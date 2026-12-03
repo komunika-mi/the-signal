@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Ez3u4d7FcgI",
+  "title": "Harga Pangan Iran Melonjak Lebih dari 100 Persen",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Harga pangan di Iran naik lebih dari 100 persen dan membebani kehidupan masyarakat hingga memicu ancaman kekurangan gizi, seiring melemahnya nilai tukar rial dan inflasi yang terus meningkat.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan bagaimana depresiasi mata uang dan inflasi tinggi bisa berdampak langsung pada ketahanan pangan sebuah negara.",
+  "terbit": "2026-12-03T12:00:04+00:00"
+ },
+ {
   "id": "1LlOyuhNbyo",
   "title": "Platform Ojek Online Lokal Tanpa Potongan Komisi Per-Perjalanan",
   "category": "Bisnis",

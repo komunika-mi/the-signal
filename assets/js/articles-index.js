@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen",
+  "category": "BUMN",
+  "title": "Stok Pupuk Bersubsidi Riau [5.924] Ton, Realisasi 77 Persen",
+  "deck": "Pupuk Indonesia mencatat stok pupuk bersubsidi di Riau 5.924 ton per akhir November 2026, sementara realisasi penyaluran tahun ini baru 77 persen dari alokasi 16.368 ton.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen.jpg",
+  "imageV": "mx7jp2mn",
+  "tags": [
+   "Pupuk Bersubsidi",
+   "Riau",
+   "Pupuk Indonesia",
+   "Musim Tanam"
+  ],
+  "kreditFoto": "PT Pupuk Indonesia (Persero)",
+  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/927/tinjau-gudang-pekanbaru-pupuk-indonesia-siapkan-5924-ton-pupuk-bersubsidi-di-riau",
+  "sourceLabel": "PT Pupuk Indonesia (Persero)"
+ },
+ {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
   "category": "Aksi Korporasi",
   "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
@@ -21,6 +39,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "bni-teken-mou-transisi-energi-di-new-asia-forum",
+  "category": "Perbankan",
+  "title": "BNI Teken MoU [Transisi] Energi di New Asia Forum",
+  "deck": "BNI menandatangani MoU dengan PLN dan Danantara Investment Management di New Asia Forum 2026 untuk memperluas pembiayaan transisi energi dan proyek investasi nasional.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/bni-teken-mou-transisi-energi-di-new-asia-forum.jpg",
+  "imageV": "mx7jp3me",
+  "tags": [
+   "BNI",
+   "New Asia Forum",
+   "Danantara",
+   "PLN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481768-bni-perluas-kerja-sama-investasi-dan-pembiayaan-di-new-asia-forum-2026"
+ },
+ {
   "slug": "smmt-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
   "category": "Aksi Korporasi",
   "title": "SMMT Umumkan Dematerialisasi Saham Warkat, [Tenggat] 5 Mei 2030",
@@ -35,6 +70,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMMT_E019_6ea67e1d-2e71-4506-82b5-760b644860b8-20261203172031.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih",
+  "category": "Energi",
+  "title": "Pertamina Salurkan [431 Ribu] Tabung LPG ke Koperasi Merah Putih",
+  "deck": "Pertamina Patra Niaga menyalurkan sekitar 431.375 tabung LPG 3 Kg ke 5.611 Koperasi Desa/Kelurahan Merah Putih hingga 1 Desember 2026, lewat 1.461 agen penyalur.",
+  "date": "3 Desember 2026",
+  "image": "assets/img/pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih.jpg",
+  "imageV": "mx7jp42j",
+  "tags": [
+   "Pertamina",
+   "LPG 3 Kg",
+   "Koperasi Merah Putih",
+   "KDKMP"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481767-pertamina-salurkan-431-ribu-tabung-lpg-3-kg-ke-5611-koperasi-merah-putih"
  },
  {
   "slug": "dividen-interim-unvr-rp60-per-saham-cair-29-desember",
@@ -6463,55 +6515,6 @@ var ARTICLES = [
    "transaksi afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_PNSE_E019_b8e682c1-1f39-442c-874b-9a7707f3a321-20261124194316.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buva-lunasi-kredit-mandiri-rp420-4-miliar-dipercepat",
-  "category": "Aksi Korporasi",
-  "title": "BUVA Lunasi Kredit Mandiri Rp420,4 Miliar: [Dipercepat]",
-  "deck": "BUVA melunasi dipercepat seluruh kredit investasi Rp420,4 miliar ke Bank Mandiri pada 20 November 2026, dibiayai dari dana rights issue II.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "Bank Mandiri",
-   "rights issue",
-   "pelunasan kredit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BUVA_E019_9a42b7b4-d1e4-46d2-bb61-999a35b3b97d-20261124193733.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-raih-platinum-award-lacp-2025-untuk-laporan-tahunan",
-  "category": "BUMN",
-  "title": "Telkom Raih [Platinum Award] LACP 2025 untuk Laporan Tahunan",
-  "deck": "Annual Report Telkom 2025 meraih Platinum Award kategori telekomunikasi dan masuk Top 100 Reports Worldwide di ajang LACP 2025 Vision Awards.",
-  "date": "24 November 2026",
-  "image": "assets/img/telkom-raih-platinum-award-lacp-2025-untuk-laporan-tahunan.jpg",
-  "imageV": "mwuqxtpy",
-  "tags": [
-   "telkom",
-   "telkom indonesia",
-   "LACP 2025",
-   "laporan tahunan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480116-telkom-kembali-raih-platinum-award-lacp-2025-untuk-annual-report"
- },
- {
-  "slug": "sengketa-cmnp-bhit-kasasi-bunga-6-dan-rp50-m-ganti-rugi-ditolak",
-  "category": "Aksi Korporasi",
-  "title": "Sengketa CMNP-BHIT [Kasasi]: Bunga 6% dan Rp50 M Ganti Rugi Ditolak",
-  "deck": "BHIT ajukan kasasi atas putusan banding yang menolak kewajiban bunga 6 persen sejak 2002 dan ganti rugi Rp50 miliar dalam perkara melawan CMNP.",
-  "date": "24 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BHIT",
-   "CMNP",
-   "Hukum",
-   "Kasasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_BHIT_E019_70ed2b54-b303-456b-94d6-1e9ebbad5ed0-20261124180547.pdf",
   "sourceLabel": "IDX"
  }
 ];

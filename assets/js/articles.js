@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen",
+  "category": "BUMN",
+  "title": "Stok Pupuk Bersubsidi Riau [5.924] Ton, Realisasi 77 Persen",
+  "deck": "Pupuk Indonesia mencatat stok pupuk bersubsidi di Riau 5.924 ton per akhir November 2026, sementara realisasi penyaluran tahun ini baru 77 persen dari alokasi 16.368 ton.",
+  "image": "assets/img/stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T12:41:21.083Z",
+  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/927/tinjau-gudang-pekanbaru-pupuk-indonesia-siapkan-5924-ton-pupuk-bersubsidi-di-riau",
+  "sourceLabel": "PT Pupuk Indonesia (Persero)",
+  "tags": [
+   "Pupuk Bersubsidi",
+   "Riau",
+   "Pupuk Indonesia",
+   "Musim Tanam"
+  ],
+  "body": [
+   "Pupuk Indonesia menyatakan stok pupuk bersubsidi di Riau dalam kondisi aman menjelang musim tanam, berdasarkan kunjungan Direktur Manajemen Risiko Ninis K. Adriani ke Gudang Lini III Panam, Pekanbaru, pada 2 Desember 2026. Hal ini penting bagi petani Riau karena ketersediaan dan kecepatan distribusi pupuk menentukan apakah musim tanam bisa berjalan tepat waktu.",
+   "Per 30 November 2026, total stok pupuk bersubsidi di Riau tercatat 5.924,22 ton, terdiri dari 2.353 ton urea, 2.824,9 ton NPK, dan 746,32 ton pupuk organik. Khusus di Gudang Lini III Panam, stok tercatat 504,65 ton urea dan 244,50 ton NPK. Stok itu tersebar di tujuh titik pergudangan, yaitu Dumai PIM, Dumai PKG, Pekanbaru Panam, Pekanbaru Palas, Pekanbaru PSP, Kampar, dan Indragiri Hulu, yang menjadi basis penyaluran ke seluruh wilayah Riau.",
+   "Dari sisi alokasi, Riau mendapat jatah pupuk bersubsidi 16.368 ton untuk tahun 2026. Hingga November, realisasi penyaluran mencapai 12.601 ton, atau 77 persen dari alokasi tersebut, sehingga masih tersisa sekitar 3.767 ton yang belum disalurkan menjelang akhir tahun.",
+   "Penyaluran pupuk bersubsidi ini hanya berlaku bagi petani yang tergabung dalam kelompok tani dan terdaftar dalam e-RDKK, yaitu data elektronik rencana kebutuhan kelompok tani yang menjadi syarat utama penerima subsidi, serta menanam salah satu dari 10 komoditas yang ditetapkan pemerintah: padi, jagung, kedelai, ubi kayu, cabai, bawang merah, bawang putih, tebu rakyat, kakao, dan kopi. Penerima juga dibatasi maksimal dua hektare lahan per musim tanam. Kunjungan direksi ke gudang ini merupakan bagian dari kebijakan wilayah binaan, tempat setiap direksi Pupuk Indonesia memantau langsung kesiapan distribusi dari gudang hingga tingkat petani."
+  ],
+  "fotoAdegan": "Workers stacking sacks of fertilizer onto pallets inside a large warehouse, forklift nearby, warm afternoon light through open doors",
+  "fotoSumber": "https://www.pupuk-indonesia.com/storage/2444/conversions/WhatsApp-Image-2026-12-03-at-11.11.26-thumb.jpg",
+  "kreditFoto": "PT Pupuk Indonesia (Persero)",
+  "takeaway": "Data yang disertakan Pupuk Indonesia menunjukkan realisasi penyaluran pupuk bersubsidi di Riau baru mencapai 12.601 ton, atau 77 persen dari alokasi 16.368 ton untuk tahun 2026, padahal laporan ini keluar menjelang penutupan tahun anggaran. Artinya masih ada sekitar 3.767 ton kuota yang belum tersalurkan dalam waktu kurang dari sebulan. Yang terdampak adalah petani Riau yang sudah terdaftar di e-RDKK, data kelompok tani yang menjadi syarat utama mendapat pupuk subsidi, khususnya yang menanam salah satu dari 10 komoditas yang diizinkan seperti padi dan jagung. Kunjungan direksi ke gudang menjelang akhir tahun biasanya menandakan upaya mengejar penyerapan sisa kuota, sehingga yang perlu dicermati adalah apakah realisasi akhir Desember bisa mendekati penuh, atau sisa alokasi ini justru hangus dan ikut memengaruhi penetapan jatah Riau untuk tahun berikutnya.",
+  "imageV": "mx7jp2mn"
+ },
+ {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
   "category": "Aksi Korporasi",
   "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
@@ -35,6 +63,32 @@ var ARTICLES = [
     "acara": "Public Expose Tahunan 2026 secara daring"
    }
   ]
+ },
+ {
+  "slug": "bni-teken-mou-transisi-energi-di-new-asia-forum",
+  "category": "Perbankan",
+  "title": "BNI Teken MoU [Transisi] Energi di New Asia Forum",
+  "deck": "BNI menandatangani MoU dengan PLN dan Danantara Investment Management di New Asia Forum 2026 untuk memperluas pembiayaan transisi energi dan proyek investasi nasional.",
+  "image": "assets/img/bni-teken-mou-transisi-energi-di-new-asia-forum.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:23:04+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481768-bni-perluas-kerja-sama-investasi-dan-pembiayaan-di-new-asia-forum-2026",
+  "tags": [
+   "BNI",
+   "New Asia Forum",
+   "Danantara",
+   "PLN"
+  ],
+  "body": [
+   "PT Bank Negara Indonesia (Persero) Tbk menambah portofolio kerja sama pembiayaan sektor strategis lewat keikutsertaannya di New Asia Forum 2026, yang berlangsung 3 sampai 4 Desember di The Mulia, Nusa Dua, Bali. Dalam forum ini, BNI menandatangani nota kesepahaman dengan PT PLN (Persero) untuk mendukung transisi energi, serta dengan Danantara Investment Management untuk menjajaki kemitraan investasi. Langkah ini penting karena menunjukkan bank milik negara ini berusaha memperluas peran pembiayaannya di luar kredit perbankan biasa, masuk ke proyek infrastruktur dan energi berkelanjutan yang butuh dana besar.",
+   "New Asia Forum sendiri merupakan forum investasi global yang digelar di bawah naungan pemerintah Presiden Prabowo Subianto, mempertemukan lebih dari 1.000 pemimpin dan pengambil keputusan serta lebih dari 100 pembicara dari pemerintah, lembaga investasi negara, dan perusahaan multinasional. Sejumlah pengelola dana besar dunia turut hadir, antara lain BlackRock, KKR, Brookfield, Oaktree, dan Franklin Templeton. Kehadiran nama-nama ini menunjukkan forum tersebut memang diarahkan untuk menjaring minat investor asing ke proyek-proyek di Indonesia.",
+   "Direktur Utama BNI Putrama Wahju Setyawan bersama jajaran direksi mengikuti sejumlah agenda, termasuk diskusi panel bertema pembiayaan bernama \"Who Funds the Gap?\". Corporate Secretary BNI Okki Rushartomo menyebut partisipasi perseroan sebagai dukungan terhadap upaya pemerintah menarik investasi, sekaligus memanfaatkan kapasitas pembiayaan dan jaringan perbankan BNI untuk infrastruktur dan energi berkelanjutan."
+  ],
+  "fotoAdegan": "Workers inspecting rows of ground-mounted solar panels in an open field under bright daylight in rural Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/03/6b114214df130-bni-memperkuat-kolaborasi-investasi-dan-pembiayaan-sektor-strategis-melalui-new-asia-forum-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang benar-benar berubah dari berita ini adalah dua nota kesepahaman baru, satu dengan PLN soal transisi energi, satu dengan Danantara Investment Management soal kerja sama investasi. Pihak yang langsung tersenggol adalah sektor energi dan infrastruktur yang butuh pendanaan, Danantara sebagai pengelola dana investasi negara, dan BNI sendiri yang memperluas lini pembiayaannya di luar kredit biasa. Yang belum ada di berita ini adalah angka, tidak disebut berapa nilai komitmen pembiayaan, proyek mana yang akan didanai lebih dulu, atau target waktu realisasinya, jadi nota kesepahaman ini masih sebatas niat kerja sama. Yang perlu dipantau adalah apakah MoU ini diikuti pengumuman nilai dan proyek konkret dalam waktu dekat, atau justru berhenti di level kesepakatan seremonial seperti yang sering terjadi pada forum investasi semacam ini.",
+  "imageV": "mx7jp3me"
  },
  {
   "slug": "smmt-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
@@ -80,6 +134,33 @@ var ARTICLES = [
     "acara": "Berakhirnya periode klaim saham aset tidak diklaim"
    }
   ]
+ },
+ {
+  "slug": "pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih",
+  "category": "Energi",
+  "title": "Pertamina Salurkan [431 Ribu] Tabung LPG ke Koperasi Merah Putih",
+  "deck": "Pertamina Patra Niaga menyalurkan sekitar 431.375 tabung LPG 3 Kg ke 5.611 Koperasi Desa/Kelurahan Merah Putih hingga 1 Desember 2026, lewat 1.461 agen penyalur.",
+  "image": "assets/img/pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih.jpg",
+  "date": "3 Desember 2026",
+  "isoDate": "2026-12-03T17:19:42+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481767-pertamina-salurkan-431-ribu-tabung-lpg-3-kg-ke-5611-koperasi-merah-putih",
+  "tags": [
+   "Pertamina",
+   "LPG 3 Kg",
+   "Koperasi Merah Putih",
+   "KDKMP"
+  ],
+  "body": [
+   "Koperasi desa mulai mengambil peran dalam rantai distribusi energi bersubsidi di Indonesia. Hingga awal Desember 2026, sebanyak 5.611 Koperasi Desa/Kelurahan Merah Putih (KDKMP) telah menerima penyaluran LPG 3 Kg, dengan total realisasi sekitar 431.375 tabung.",
+   "Berdasarkan data PT Pertamina Patra Niaga per 1 Desember 2026, penyaluran ke ribuan koperasi tersebut berjalan lewat dukungan 1.461 agen penyalur di berbagai wilayah. Program ini merupakan hasil kerja sama Pertamina Patra Niaga dengan pemerintah untuk memperluas jaringan distribusi gas melon bersubsidi sampai ke tingkat desa dan kelurahan.",
+   "Selain memperluas akses masyarakat terhadap kebutuhan energi rumah tangga, keterlibatan koperasi dalam jalur distribusi ini juga berpotensi membuka peluang usaha baru di tingkat lokal. VP Corporate Communication Pertamina Patra Niaga, Kitty Andhora, menyebut dukungan terhadap KDKMP merupakan bagian dari komitmen perusahaan membantu pemerintah memperkuat ekonomi masyarakat melalui akses energi.",
+   "\"Pertamina Patra Niaga mendukung KDKMP sebagai bagian dari ekosistem distribusi energi. Melalui kolaborasi ini, kami berharap koperasi dapat turut memperluas akses LPG 3 Kg bagi masyarakat sekaligus membuka peluang usaha dan menggerakkan perekonomian di wilayahnya,\" ujar Kitty. Pertamina Patra Niaga menyatakan masih terus mengevaluasi layanan distribusi ini bersama pemerintah dan agen penyalur, termasuk kemungkinan menambah titik distribusi bagi koperasi yang telah memenuhi kesiapan operasional."
+  ],
+  "fotoAdegan": "Workers stacking small green LPG gas cylinders onto a delivery truck at a rural distribution yard, bright morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/03/6b11414842ff3-pertamina-salurkan-431-ribu-tabung-lpg-3-kg-ke-5611-koperasi-merah-putih_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah jalur penyalurannya: LPG 3 kilogram bersubsidi, yang biasanya mengalir lewat agen dan pangkalan biasa, kini juga disalurkan lewat koperasi desa, dengan realisasi 431.375 tabung ke 5.611 koperasi lewat 1.461 agen penyalur sampai awal Desember 2026. Yang kena dampak langsung adalah koperasi desa itu sendiri, yang mendapat peran baru sebagai titik penyalur energi sekaligus kemungkinan sumber pendapatan usaha, dan warga desa yang jadi lebih mudah menjangkau gas subsidi lewat koperasi setempat. Pertamina Patra Niaga menyebut masih mengevaluasi layanan ini, termasuk kemungkinan menambah titik distribusi di koperasi yang dinilai sudah siap secara operasional, yang berarti arahnya adalah perluasan peran koperasi desa dalam rantai distribusi energi bersubsidi, bukan sekadar proyek percontohan sekali jalan. Yang akan memastikan arah ini adalah hasil evaluasi lanjutan tersebut, yakni apakah jumlah koperasi dan titik distribusi benar bertambah pada periode pelaporan berikutnya.",
+  "imageV": "mx7jp42j"
  },
  {
   "slug": "dividen-interim-unvr-rp60-per-saham-cair-29-desember",
@@ -224,7 +305,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini baru sebatas pembahasan draf, bukan aturan final. Pemerintah menyusun pedoman rinci pembangunan Karimun yang nantinya jadi syarat utama saat investor mengurus izin usaha lewat sistem perizinan online dan sistem tata ruang digital, dengan target kawasan ini menjadi acuan investasi mulai 2027. Pihak yang langsung terdampak adalah calon investor di sektor pelayaran, kilang minyak, pelabuhan, kawasan industri, dan pariwisata di Karimun, serta pemerintah daerah setempat yang harus menyesuaikan rencana tata ruangnya. Arah kebijakan ini masih sulit dipastikan karena draf baru dibahas lintas kementerian dan belum disahkan, jadi yang akan menentukan apakah target 2027 tercapai adalah terbitnya Peraturan Kepala Badan Pengusahaan KPBPB Karimun setelah disetujui Menteri Koordinator Bidang Perekonomian, beserta rincian sektor dan nilai investasi yang akhirnya dicantumkan dalam dokumen final.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
@@ -252,7 +333,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah target waktu dan ukuran kesenjangannya makin jelas: Indonesia menargetkan jadi anggota penuh OECD, klub negara maju yang menetapkan standar tata kelola pemerintahan, pada pertengahan 2028, dan dari 25 bidang yang dinilai, 24 sudah lolos tahap awal, hanya urusan anggaran negara yang belum tuntas. Soal lobi, pemerintah sendiri mengakui baru memenuhi 40 persen syarat aturan dan 11 persen syarat penerapannya, jauh di bawah rata-rata negara OECD yang 61 sampai 67 persennya sudah punya definisi resmi soal lobi dan daftar terbuka pelobi. Pihak yang kena dampak langsung adalah pejabat dan instansi pemerintah pusat maupun daerah yang nantinya akan diatur lebih ketat soal pertemuan dengan pihak luar, serta pelaku usaha yang biasa berhubungan dengan pejabat untuk kepentingan regulasi. Arahnya terlihat menuju pembuatan aturan resmi soal definisi dan pendaftaran pelobi, bukan sekadar wacana, karena sudah ada tenggat dan tolok ukur yang dibandingkan dengan negara lain. Yang akan menentukan apakah ini benar terwujud adalah hasil koordinasi kebijakan anggaran dengan Kementerian Keuangan, satu-satunya bidang yang belum selesai, serta kelanjutan revisi tiga undang-undang terkait suap yang disebut masih berjalan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
@@ -306,7 +387,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret adalah porsi limbah uang rusak yang kini diolah jadi energi atau barang bernilai, naik hingga 44 persen dari total limbah racik uang, dengan BI menyebut ini mengurangi kebutuhan lahan pembuangan akhir sekitar 1.996 meter persegi dan menurunkan emisi karbon setara 3.548 ton. Pihak yang langsung terdampak adalah lima pembangkit listrik milik PLN di Jawa Tengah, Solo, Kalimantan Barat, Kalimantan Selatan, dan Nusa Tenggara Barat, karena limbah uang itu dicampur ke bahan bakar batu bara mereka, dengan listrik yang dihasilkan disebut cukup memasok sekitar 30.624 rumah tangga. BI dan PLN menyebut akan memperluas pemanfaatan ini, bukan berhenti di lima pembangkit yang sudah berjalan, sehingga arahnya tampak menuju perluasan cofiring ke lebih banyak pembangkit ketimbang proyek percontohan yang sudah tuntas. Yang akan memastikan arah ini adalah apakah angka 44 persen itu naik dan apakah daftar pembangkit yang ikut program ini bertambah pada laporan BI berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",

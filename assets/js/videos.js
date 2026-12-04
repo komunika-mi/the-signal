@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ukXtak4g2u8",
+  "title": "Tarif Transjakarta Naik Mulai Januari 2027",
+  "category": "Bisnis",
+  "program": "AKIS tvOne",
+  "summary": "Pemprov DKI Jakarta akan menaikkan tarif Transjakarta mulai 1 Januari 2027. Gubernur Pramono Anung memastikan 21 golongan penumpang, termasuk pencari kerja, tetap mendapat layanan gratis.",
+  "takeaway": "Kenaikan tarif transportasi publik ini relevan bagi pembaca karena langsung memengaruhi biaya hidup warga dan arah kebijakan subsidi anggaran daerah.",
+  "terbit": "2026-12-04T07:21:44+00:00"
+ },
+ {
   "id": "ccoIiCx1CXc",
   "title": "Sektor Industri Menyumbang 35-40 Persen PDB Nasional",
   "category": "Industri",

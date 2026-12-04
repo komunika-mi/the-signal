@@ -146,7 +146,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan kelembagaan baru: dibentuknya komite bersama yang akan jadi wadah resmi mempertemukan pengusaha dan pemerintah dua negara, dengan pertemuan tingkat menteri pertamanya baru dijadwalkan awal 2027. Angka yang ada menunjukkan kesenjangan menarik, nilai dagang Indonesia-Arab Saudi sudah mencapai US$6,5 miliar tahun ini, tapi mayoritas itu dari minyak dan gas, sementara dana investasi Arab Saudi yang benar-benar masuk ke Indonesia cuma US$103,6 juta, jauh lebih kecil. Yang akan terdampak kalau komite ini bergerak adalah sektor di luar migas, seperti penyedia jasa haji dan umrah yang melayani 2 sampai 3 juta jemaah Indonesia per tahun, pelaku industri halal, dan kawasan ekonomi khusus yang disebut sebagai calon lokasi kerja sama. Arahnya tampak menuju upaya mendiversifikasi hubungan dagang yang sekarang masih bertumpu pada minyak dan gas, tapi ini baru tahap pembentukan forum, jadi yang akan membuktikan ada kerja sama nyata atau tidak adalah hasil pertemuan tingkat menteri pertama yang dijanjikan awal 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ica-cepa-berlaku-ekspor-ri-ke-kanada-bisa-naik-ke-us-11-8-m",
@@ -174,7 +174,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah tarif: sejak 1 Desember 2026, Kanada menghapus atau menurunkan bea masuk untuk lebih dari 90 persen jenis barang asal Indonesia, sementara Indonesia melakukan hal serupa untuk hampir 86 persen jenis barang asal Kanada. Pihak yang langsung kena dampak adalah eksportir Indonesia di sektor mineral kritis seperti nikel dan kobalt, pelaku usaha energi dan pangan yang mengandalkan pasokan gas alam cair, potas, dan gandum dari Kanada, serta kalangan usaha yang tergabung dalam KADIN. Pertemuan dengan CABC ini menunjukkan arah kerja sama bergerak dari sekadar perjanjian di atas kertas ke upaya memetakan hambatan dagang dan investasi secara langsung antar pelaku usaha, sebelum benar-benar menjadi transaksi. Yang akan membuktikan apakah proyeksi ekspor US$11,8 miliar pada 2030 itu realistis adalah data realisasi ekspor-impor Indonesia-Kanada pada bulan-bulan setelah perjanjian ini berlaku, bukan target yang baru diucapkan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",

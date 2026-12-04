@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ukXtak4g2u8",
+  "title": "Tarif Transjakarta Naik Mulai Januari 2027",
+  "category": "Bisnis",
+  "program": "AKIS tvOne",
+  "summary": "Pemprov DKI Jakarta akan menaikkan tarif Transjakarta mulai 1 Januari 2027. Gubernur Pramono Anung memastikan 21 golongan penumpang, termasuk pencari kerja, tetap mendapat layanan gratis.",
+  "takeaway": "Kenaikan tarif transportasi publik ini relevan bagi pembaca karena langsung memengaruhi biaya hidup warga dan arah kebijakan subsidi anggaran daerah."
+ },
+ {
   "id": "ccoIiCx1CXc",
   "title": "Sektor Industri Menyumbang 35-40 Persen PDB Nasional",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Anindya Bakrie, CEO PT Bakrie & Brothers sekaligus Ketua Umum Kadin Indonesia, menerima penghargaan Asia's Best Entrepreneur Philanthropist 2026 di Malaysia.",
   "takeaway": "Relevan bagi pembaca bisnis karena menyoroti peran pimpinan Kadin Indonesia dalam kewirausahaan dan filantropi di tingkat regional."
- },
- {
-  "id": "mzaN3oLlDdA",
-  "title": "AS Naikkan Tarif Dagang Indonesia Jadi 18 Persen, 13 Negara Lain Kena",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Pemerintah Amerika Serikat mengumumkan kenaikan tarif impor baru sebesar 18 persen untuk produk asal Indonesia. Kebijakan serupa juga diberlakukan terhadap 13 negara dan kawasan mitra dagang AS lainnya.",
-  "takeaway": "Kenaikan tarif AS ini relevan bagi pembaca ekonomi karena berpotensi menekan daya saing ekspor Indonesia ke salah satu pasar tujuan dagang utamanya."
  }
 ];

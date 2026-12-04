@@ -3,6 +3,124 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "MPRO Jawab Bursa soal Volatilitas Saham: [Tak Ada] Fakta Material",
+  "deck": "Bursa minta penjelasan soal volatilitas transaksi saham MPRO; perusahaan menyatakan belum ada fakta material maupun rencana aksi korporasi baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:45:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MPRO_E023A_9a4a3dda-e7dd-470f-862c-6f6c3b6a37f4-20261204134548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPRO",
+  "tags": [
+   "MPRO",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Maha Properti Indonesia Tbk (MPRO) menjawab surat Bursa Efek Indonesia Nomor S-14940/BEI.PP2/12-2026 tanggal 2 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Melalui surat Nomor 062/MPRO/IDX/XII/2026 tertanggal 4 Desember 2026 yang diteken Iwan Kurniawan, MPRO menegaskan belum ada informasi atau fakta material yang dapat mempengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E poin III.2.1 dan IV.2.1.",
+   "Perseroan juga menyatakan tidak mengetahui adanya kejadian penting lain yang material dan belum diungkapkan ke publik, serta berjanji akan menyampaikannya ke publik jika di kemudian hari muncul informasi semacam itu. Terkait kemungkinan ada pihak tertentu yang sedang mengubah kepemilikan sahamnya secara signifikan sebagaimana diatur POJK Nomor 11/2017 tentang Laporan Kepemilikan Saham, MPRO menjawab belum ada informasi soal itu.",
+   "Untuk tiga bulan ke depan, MPRO menyatakan belum memiliki rencana aksi korporasi yang akan berdampak pada pencatatan sahamnya di bursa. Perseroan juga mengaku belum menerima konfirmasi dari pemegang saham utama mengenai rencana apa pun terhadap kepemilikan sahamnya di perusahaan, meski Bursa secara khusus memintanya untuk menanyakan hal itu langsung kepada pemegang saham utama tersebut."
+  ],
+  "fotoAdegan": "Financial workers at desks in a Jakarta brokerage office, distant trading screens blurred out of focus, soft afternoon light.",
+  "takeaway": "Penilaian saya netral, karena ini adalah surat bantahan standar yang isinya menyatakan tidak ada apa-apa, bukan pengumuman aksi korporasi atau perubahan kinerja apa pun. Dokumen ini tidak menyentuh pos keuangan seperti ekuitas atau laba, tapi tetap relevan karena menyangkut keterbukaan informasi yang dipicu oleh pergerakan transaksi saham MPRO yang tidak biasa sehingga menarik perhatian Bursa. Yang perlu dicatat, jawaban soal pemegang saham utama justru menyisakan pertanyaan terbuka, karena perseroan mengaku belum mendapat konfirmasi apa pun meski Bursa secara khusus meminta hal itu ditanyakan langsung. Yang perlu dipantau selanjutnya adalah apakah Bursa menganggap jawaban ini cukup atau akan meminta klarifikasi lanjutan, serta apakah benar tidak ada aksi korporasi dalam tiga bulan ke depan seperti yang dinyatakan perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "tpia-anggarkan-capex-us-600-juta-2027-ca-edc-dapat-us-200-juta",
+  "category": "Aksi Korporasi",
+  "title": "TPIA Anggarkan CAPEX US$600 Juta 2027: [CA-EDC] Dapat US$200 Juta",
+  "deck": "TPIA alokasikan CAPEX hingga US$600 juta untuk 2027, termasuk US$200 juta proyek CA-EDC senilai total US$800 juta bersama Danantara dan INA.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:44:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TPIA_E019_4dae2dfa-e707-4222-9a2a-53d0bf03bc04-20261204134405.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPIA",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "CAPEX",
+   "petrokimia"
+  ],
+  "body": [
+   "PT Chandra Asri Pacific Tbk (TPIA) mengumumkan rencana belanja modal atau capital expenditure (CAPEX) hingga US$600 juta untuk investasi di Indonesia pada 2027. Pengumuman ini disampaikan di Bali, 4 Desember 2026, dalam The New Asia Forum yang digelar Danantara. Chief Financial Officer TPIA, Andre Khor, menjadi pembicara dalam forum tersebut, sementara CEO dan Presiden Direktur TPIA, Erwin Ciputra, menyatakan investasi ini diarahkan untuk memperkuat operasional inti petrokimia, menyelesaikan pengembangan bisnis kimia hilir, serta memperluas bisnis energi dan infrastruktur perusahaan.",
+   "Dari total US$600 juta itu, US$100 juta dialokasikan untuk meningkatkan keandalan dan daya saing fasilitas petrokimia terintegrasi TPIA di Cilegon, Banten. Sekitar US$200 juta dialokasikan untuk mendukung penyelesaian fasilitas Chlor-Alkali dan Ethylene Dichloride (CA-EDC), yang merupakan bagian dari proyek senilai total sekitar US$800 juta yang dikembangkan bersama Danantara dan Indonesia Investment Authority (INA). Sisanya, US$300 juta, dialokasikan untuk bisnis energi dan infrastruktur, meliputi proyek pengolahan sampah menjadi energi, pembangkit listrik tenaga surya, kapal pengangkut bahan kimia, serta fasilitas penyimpanan.",
+   "Dalam laporan keterbukaan informasi ke Bursa Efek Indonesia, perusahaan tidak mencantumkan rincian dampak kejadian ini terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya, kolom tersebut diisi tanda strip."
+  ],
+  "fotoAdegan": "Wide shot of a sprawling petrochemical plant with pipelines and storage tanks, steam rising under an overcast sky",
+  "takeaway": "Laporan ini condong positif bagi TPIA karena menunjukkan rencana ekspansi yang terdiversifikasi ke tiga lini bisnis sekaligus, dan sebagian beban investasi di proyek CA-EDC senilai US$800 juta ditanggung bersama mitra, Danantara dan INA, sehingga tidak seluruhnya membebani kas TPIA sendiri. Pos yang perlu dicermati adalah arus kas, yaitu uang tunai yang masuk dan keluar dari kegiatan perusahaan, karena belanja modal sebesar ini akan menyedot kas untuk investasi jangka panjang sebelum fasilitas baru menghasilkan pendapatan. Investor juga perlu memperhatikan dari mana sumber pendanaan US$600 juta ini berasal, apakah dari kas internal atau pinjaman, karena pinjaman baru akan menambah beban bunga yang harus dibayar perusahaan setiap tahun. Dokumen ini belum mencantumkan tanggal pasti realisasi proyek selain target tahun 2027, sehingga yang perlu dipantau selanjutnya adalah laporan keuangan dan keterbukaan informasi lanjutan soal progres fasilitas CA-EDC serta sumber pendanaannya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "kri-pertahankan-peringkat-inkp-di-raa-stable-outlook-2026-2027",
+  "category": "Aksi Korporasi",
+  "title": "KRI Pertahankan Peringkat INKP di rAA, [Stable Outlook] 2026-2027",
+  "deck": "KRI menegaskan kembali peringkat kredit INKP di rAA, outlook stabil, untuk periode 2 Desember 2026 hingga 1 Desember 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:23:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INKP_E019_1d17054f-d81b-4a8f-b983-aee5b825b320-20261204132334.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "peringkat kredit",
+   "obligasi",
+   "KRI"
+  ],
+  "body": [
+   "PT Kredit Rating Indonesia (KRI) menetapkan kembali peringkat kredit PT Indah Kiat Pulp & Paper Tbk (INKP) di level rAA dengan outlook stabil, setelah menyelesaikan proses pemantauan tahunan yang dibahas Komite Pemeringkat KRI pada Rabu, 2 Desember 2026. Peringkat ini berlaku untuk satu tahun, dari 2 Desember 2026 sampai 1 Desember 2027, dan menjadi dasar penilaian kelayakan utang perusahaan di mata investor obligasi selama periode tersebut.",
+   "Selain peringkat perusahaan, KRI juga menetapkan kembali peringkat empat instrumen utang INKP. Obligasi USD Berkelanjutan I Tahun 2023 dengan nilai maksimal US$300 juta mendapat rating AA, Obligasi Berkelanjutan VI Tahun 2026 senilai maksimal Rp10 triliun mendapat rating AA, Sukuk Mudharabah Berkelanjutan V Tahun 2026 senilai maksimal Rp10 triliun mendapat rating AArsh (format untuk instrumen syariah), dan Obligasi USD Berkelanjutan III Tahun 2026 senilai maksimal US$100 juta mendapat rating AA. Tidak satu pun dari peringkat ini mengalami kenaikan atau penurunan dibandingkan sebelumnya.",
+   "KRI menyebutkan bahwa penilaian ini menggunakan laporan keuangan konsolidasian tidak diaudit per 30 September 2026, serta laporan keuangan audit untuk periode 2023 sampai 2025. Hasil pemantauan disampaikan ke perusahaan lewat surat tertanggal 2 Desember 2026, dan oleh Direktur INKP Heri Santoso diteruskan ke Otoritas Jasa Keuangan serta Bursa Efek Indonesia pada 4 Desember 2026, dengan tembusan juga ke PT Bank KB Indonesia Tbk selaku wali amanat."
+  ],
+  "fotoAdegan": "Workers walking past tall stacks of paper rolls inside a large pulp and paper mill warehouse, forklift nearby",
+  "takeaway": "Laporan ini netral bagi INKP: KRI hanya mempertahankan peringkat yang sudah ada di rAA dengan outlook stabil, bukan menaikkannya atau menurunkannya, sehingga belum ada perubahan berarti pada persepsi risiko kredit perusahaan. Yang tersentuh di sini adalah beban bunga dan arus kas ke depan, karena peringkat kredit menjadi salah satu acuan investor obligasi menentukan berapa bunga yang mereka minta: semakin stabil peringkatnya, semakin kecil kemungkinan biaya utang INKP melonjak saat menerbitkan surat utang baru. Yang perlu dipantau berikutnya adalah pemantauan tahunan KRI selanjutnya sebelum masa berlaku peringkat ini berakhir pada 1 Desember 2027, ditambah laporan keuangan audit tahun 2026 yang akan menjadi salah satu bahan evaluasi KRI berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Pemantauan tahunan KRI selesai, peringkat rAA mulai berlaku"
+   },
+   {
+    "tanggal": "2027-12-01",
+    "acara": "Masa berlaku peringkat rAA INKP periode ini berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "psat-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "PSAT Jawab Bursa soal [Volatilitas] Saham: Tak Ada Info Material",
+  "deck": "BEI meminta penjelasan PSAT soal volatilitas transaksi sahamnya; perseroan menyatakan tidak ada informasi material maupun rencana aksi korporasi yang belum diungkapkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:16:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PSAT_E023A_ca20d5f8-66f0-4517-b531-ccdb5504b847-20261204131637.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PSAT",
+  "tags": [
+   "PSAT",
+   "volatilitas saham",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Pancaran Samudera Transport Tbk (PSAT) menyampaikan tanggapan atas permintaan penjelasan dari Bursa Efek Indonesia (BEI) terkait volatilitas transaksi sahamnya. Surat permintaan BEI bernomor S-14937/BEI.PP1/12-2026 tertanggal 2 Desember 2026, dan PSAT merespons lewat surat bernomor 045/CORSEC-PAN/PST/XII/2026 tertanggal 3 Desember 2026 yang dipublikasikan sehari setelahnya, 4 Desember 2026.",
+   "Dalam surat tanggapan yang ditandatangani Sekretaris Perusahaan Fadzil Fahreza, PSAT menjawab tujuh pertanyaan standar dari bursa. Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material apa pun, baik yang diatur dalam POJK No. 31/POJK.04/2015 tentang keterbukaan informasi maupun Peraturan Bursa Nomor I-E, yang dapat memengaruhi harga saham atau keputusan investasi pemodal. PSAT juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK No. 11/POJK.04/2017 tentang laporan kepemilikan saham, dan tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang yang bisa berdampak pada status pencatatan sahamnya di bursa.",
+   "Perseroan juga mengonfirmasi kepada pemegang saham utama dan pihak pengendali, dan keduanya menyatakan tidak ada rencana atau informasi resmi mengenai perubahan kepemilikan maupun pengendalian atas PSAT saat ini. PSAT berkomitmen akan menyampaikan keterbukaan informasi sesuai aturan yang berlaku apabila di kemudian hari terdapat perkembangan dari pemegang saham utama maupun pengendali."
+  ],
+  "fotoAdegan": "Cargo ship navigating a busy harbor channel with tugboats nearby, hazy tropical skyline, early morning light",
+  "takeaway": "Laporan ini bersifat netral bagi PSAT, karena isinya murni bantahan rutin bahwa tidak ada informasi tersembunyi di balik gejolak harga sahamnya, tanpa ada angka atau rencana korporasi baru yang terungkap. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba per saham, melainkan soal transparansi pasar: bursa biasa meminta penjelasan semacam ini saat harga atau volume perdagangan suatu saham bergerak tidak wajar, dan jawaban tidak ada informasi material berarti pergerakan harga itu belum tentu didukung perubahan fundamental apa pun. Yang perlu dipantau selanjutnya adalah apakah volatilitas saham PSAT berlanjut setelah surat ini terbit pada 4 Desember 2026, sebab jika pola serupa berulang, bursa bisa menindaklanjutinya dengan permintaan penjelasan lagi atau bahkan penghentian sementara perdagangan sahamnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "ri-arab-saudi-bentuk-komite-investasi-dan-dagang-baru",
   "category": "Global",
   "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
@@ -22468,8 +22586,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-inov-28-desember-dps-pemegang-saham-dicatat-3-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB INOV 28 Desember: [Divestasi] Urecel Dinilai Rp258,16 Miliar",
-  "deck": "Penilai independen menaksir pelepasan 45,8 persen saham anak usaha Urecel ke CIP Capital senilai Rp258,16 miliar dan menyatakan transaksi itu wajar, menjelang RUPSLB 28 Desember 2026.",
+  "title": "RUPSLB INOV 28 Desember: [Pemanggilan] Agendakan Divestasi Urecel",
+  "deck": "Pemanggilan resmi RUPSLB INOV terbit, menegaskan agenda persetujuan divestasi 45,8 persen saham Urecel ke CIP Capital pada 28 Desember 2026, lengkap notaris dan BAE penyelenggara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T18:09:34",
@@ -22479,34 +22597,21 @@ var ARTICLES = [
   "tags": [
    "INOV",
    "RUPSLB",
-   "Divestasi Urecel",
-   "Transaksi Material"
+   "divestasi Urecel",
+   "CIP Capital"
   ],
   "body": [
-   "Kantor Jasa Penilai Publik Yufrizal, Deny Kamal dan Rekan (KJPP YDR) merilis hasil penilaian independen atas rencana PT Inocycle Technology Group Tbk (INOV) melepas 45,8 persen sahamnya di anak usaha PT Urecel Indonesia (Urecel) kepada CIP Capital Pte Ltd, perusahaan asal Singapura. Nilai pasar saham yang dilepas itu ditetapkan Rp258,16 miliar per 30 Juni 2026, dan KJPP YDR menyatakan transaksi ini wajar bagi INOV maupun pemegang sahamnya.",
-   "Penilaian dilakukan dengan dua cara yang hasilnya digabungkan: pendekatan pendapatan, yang menghitung nilai dari proyeksi arus kas Urecel ke depan, diberi bobot 75 persen, dan pendekatan pasar, yang membandingkan dengan perusahaan sejenis yang sahamnya diperdagangkan di bursa, diberi bobot 25 persen. INOV beralasan pelepasan saham Urecel, produsen polyurethane, ini untuk memusatkan sumber daya ke bisnis inti daur ulang plastik dan serat sintetis, sekaligus mendapat dana tunai untuk modal kerja, membayar kewajiban keuangan, dan memperkuat posisi keuangan Perseroan.",
-   "Transaksi ini masih menunggu persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan Senin, 28 Desember 2026 pukul 14.00 WIB di kantor Perseroan di Tangerang, dengan agenda tunggal persetujuan transaksi material ini. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 3 Desember 2026, dan pemanggilan resmi rapat akan diumumkan Jumat, 4 Desember 2026.",
-   "Satu hal yang layak dicermati pemegang saham adalah profil CIP Capital sebagai pembeli. Perusahaan ini baru didirikan di Singapura pada 20 November 2025 dengan modal disetor hanya 1 saham senilai 1 dolar Singapura, sesuai data resmi otoritas bisnis Singapura (ACRA). Dokumen keterbukaan INOV tidak menjelaskan dari mana CIP akan mendanai pembelian senilai Rp258,16 miliar tersebut.",
-   "Sebagai pengingat, PT Samudera Industri menguasai 66,38 persen saham INOV, Sandiana Soemarko 10,04 persen, dan sisanya 23,58 persen dimiliki publik dengan kepemilikan masing-masing di bawah 5 persen. Pemegang saham yang ingin mengusulkan agenda tambahan dalam RUPSLB harus mengirim surat tercatat paling lambat Jumat, 27 November 2026 pukul 16.00 WIB, dan pemberian kuasa elektronik lewat eASY.KSEI dibuka sampai Kamis, 24 Desember 2026."
+   "PT Inocycle Technology Group Tbk (INOV) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 4 Desember 2026. Pemanggilan ini memastikan RUPSLB digelar Senin, 28 Desember 2026 pukul 14.00 WIB di kantor Perseroan, Kawasan Industri Pasar Kemis, Tangerang, dengan agenda tunggal persetujuan transaksi material, yaitu pelepasan 45,8 persen saham anak usaha PT Urecel Indonesia (Urecel) kepada CIP Capital Pte Ltd dari Singapura. Rapat akan diselenggarakan secara elektronik lewat aplikasi eASY.KSEI, dengan Melisa Salim sebagai notaris dan PT Adimitra Jasa Korpora sebagai Biro Administrasi Efek yang membantu penyelenggaraan.",
+   "Dalam dokumen pemanggilan, INOV menegaskan transaksi penjualan saham Urecel ini dilakukan dengan pihak ketiga yang tidak terafiliasi dengan Perseroan dan tidak mengandung benturan kepentingan. Karena nilai transaksi diperkirakan melebihi 50 persen ekuitas Perseroan, aturan Otoritas Jasa Keuangan mewajibkan persetujuan pemegang saham lewat RUPSLB sebelum transaksi bisa dijalankan.",
+   "Sebelumnya, penilai independen KJPP Yufrizal, Deny Kamal dan Rekan telah menetapkan nilai pasar saham Urecel yang dilepas sebesar Rp258,16 miliar per 30 Juni 2026 dan menyatakan harga itu wajar bagi INOV maupun pemegang sahamnya. INOV beralasan pelepasan ini untuk memusatkan sumber daya ke bisnis inti daur ulang plastik dan serat sintetis, sekaligus mendapat dana tunai untuk modal kerja, membayar kewajiban keuangan, dan memperkuat posisi keuangan Perseroan. Penegasan soal non-afiliasi dalam pemanggilan ini belum menjawab kekhawatiran yang sempat dicatat sebelumnya, bahwa CIP Capital baru berdiri di Singapura pada 20 November 2025 dengan modal disetor hanya 1 dolar Singapura, dan dokumen keterbukaan INOV belum pernah menjelaskan dari mana dana pembelian senilai Rp258,16 miliar itu akan berasal.",
+   "Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 3 Desember 2026. Pemberian kuasa elektronik lewat eASY.KSEI dibuka sampai paling lambat 1 hari kerja sebelum rapat, dan menurut jadwal yang sudah diumumkan sebelumnya, batas akhirnya Kamis, 24 Desember 2026. Struktur kepemilikan INOV tidak berubah: PT Samudera Industri menguasai 66,38 persen saham, Sandiana Soemarko 10,04 persen, dan sisanya 23,58 persen dimiliki publik dengan kepemilikan masing-masing di bawah 5 persen."
   ],
   "fotoAdegan": "Workers sorting bales of crushed plastic bottles on a conveyor belt inside a recycling factory, industrial lighting.",
-  "takeaway": "Laporan ini condong netral bagi pemegang saham INOV, karena isinya baru memastikan harga pelepasan saham Urecel sudah dinilai wajar oleh penilai independen, bukan keputusan final yang sudah berjalan. Pos yang tersentuh adalah arus kas dan ekuitas Perseroan: arus kas berpotensi bertambah dari dana masuk Rp258,16 miliar begitu transaksi tuntas, sementara ekuitas berubah karena Urecel, yang nilainya mewakili lebih dari separuh ekuitas INOV, akan lepas dari konsolidasi keuangan Perseroan. Catatan kewaspadaan, CIP Capital selaku pembeli adalah perusahaan yang baru berdiri setahun dengan modal disetor hanya 1 dolar Singapura, dan dokumen ini tidak menjelaskan sumber dana pembeliannya. Yang akan menentukan kelanjutannya adalah keputusan pemegang saham dalam RUPSLB pada Senin, 28 Desember 2026, mengingat pemegang saham pengendali PT Samudera Industri sendiri menguasai 66,38 persen suara sehingga persetujuan relatif mudah dicapai.",
+  "takeaway": "Pemanggilan resmi ini condong netral bagi pemegang saham INOV, sebab isinya menegaskan ulang rencana yang sudah diketahui dan menyatakan transaksi dilakukan dengan pihak tak terafiliasi tanpa benturan kepentingan, tapi tidak menjawab kekhawatiran soal kemampuan keuangan pembeli yang sudah dicatat sebelumnya. Pos yang tersentuh tetap arus kas dan ekuitas Perseroan: dana Rp258,16 miliar yang masuk kalau transaksi tuntas bisa menambah kas untuk modal kerja dan membayar utang, sementara ekuitas berubah karena Urecel, yang nilainya menyumbang lebih dari separuh ekuitas INOV, akan lepas dari laporan keuangan gabungan Perseroan. Yang perlu dipantau berikutnya adalah keputusan pemegang saham dalam RUPSLB pada Senin, 28 Desember 2026, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada Kamis, 24 Desember 2026, mengingat pemegang saham pengendali PT Samudera Industri menguasai 66,38 persen suara sehingga persetujuan relatif mudah dicapai.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
-   {
-    "tanggal": "2026-11-27",
-    "acara": "Batas usul mata acara tambahan RUPSLB oleh pemegang saham"
-   },
-   {
-    "tanggal": "2026-12-03",
-    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
-   },
-   {
-    "tanggal": "2026-12-04",
-    "acara": "Pemanggilan resmi RUPSLB diumumkan"
-   },
    {
     "tanggal": "2026-12-24",
     "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
@@ -22522,9 +22627,15 @@ var ARTICLES = [
     "ringkas": "Penilai independen menetapkan nilai pelepasan 45,8 persen saham Urecel ke CIP Capital Rp258,16 miliar dan menyatakan transaksi itu wajar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_INOV_E001_0c60e32f-092e-4dfb-8512-31c9453c1bb9-20261124173855.pdf",
     "judulIdx": "Pengumuman RUPS"
+   },
+   {
+    "tanggal": "2026-12-04T09:56:15",
+    "ringkas": "Pemanggilan resmi RUPSLB INOV terbit 4 Desember 2026, menegaskan agenda divestasi Urecel serta notaris dan BAE penyelenggara.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INOV_E002_6a6ee8ef-b033-408d-8242-b908e1af0312-20261204095616.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-24T17:38:54"
+  "diperbarui": "2026-12-04T09:56:15"
  },
  {
   "slug": "public-expose-blue-24-november-laba-turun-5-pendapatan-naik-5-6",

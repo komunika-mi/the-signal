@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "MPRO Jawab Bursa soal Volatilitas Saham: [Tak Ada] Fakta Material",
+  "deck": "Bursa minta penjelasan soal volatilitas transaksi saham MPRO; perusahaan menyatakan belum ada fakta material maupun rencana aksi korporasi baru.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPRO",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MPRO_E023A_9a4a3dda-e7dd-470f-862c-6f6c3b6a37f4-20261204134548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tpia-anggarkan-capex-us-600-juta-2027-ca-edc-dapat-us-200-juta",
+  "category": "Aksi Korporasi",
+  "title": "TPIA Anggarkan CAPEX US$600 Juta 2027: [CA-EDC] Dapat US$200 Juta",
+  "deck": "TPIA alokasikan CAPEX hingga US$600 juta untuk 2027, termasuk US$200 juta proyek CA-EDC senilai total US$800 juta bersama Danantara dan INA.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "CAPEX",
+   "petrokimia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TPIA_E019_4dae2dfa-e707-4222-9a2a-53d0bf03bc04-20261204134405.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kri-pertahankan-peringkat-inkp-di-raa-stable-outlook-2026-2027",
+  "category": "Aksi Korporasi",
+  "title": "KRI Pertahankan Peringkat INKP di rAA, [Stable Outlook] 2026-2027",
+  "deck": "KRI menegaskan kembali peringkat kredit INKP di rAA, outlook stabil, untuk periode 2 Desember 2026 hingga 1 Desember 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "peringkat kredit",
+   "obligasi",
+   "KRI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INKP_E019_1d17054f-d81b-4a8f-b983-aee5b825b320-20261204132334.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "psat-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "PSAT Jawab Bursa soal [Volatilitas] Saham: Tak Ada Info Material",
+  "deck": "BEI meminta penjelasan PSAT soal volatilitas transaksi sahamnya; perseroan menyatakan tidak ada informasi material maupun rencana aksi korporasi yang belum diungkapkan.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSAT",
+   "volatilitas saham",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PSAT_E023A_ca20d5f8-66f0-4517-b531-ccdb5504b847-20261204131637.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ri-arab-saudi-bentuk-komite-investasi-dan-dagang-baru",
   "category": "Global",
   "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
@@ -6443,74 +6507,6 @@ var ARTICLES = [
    "Bank IBK Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_AGRS_E003_879ebfa0-7460-48e5-b983-e834ea575e50-20261125174516.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rups-smcb-27-november-aktivasi-bisnis-dagang-bahan-konstruksi",
-  "category": "Aksi Korporasi",
-  "title": "RUPS SMCB 27 November: [Aktivasi] Bisnis Dagang Bahan Konstruksi",
-  "deck": "SMCB minta persetujuan RUPS 27 November 2026 untuk mengaktifkan izin dagang bahan konstruksi (KBLI 46733), menyusul anak usahanya SBB dimerger ke VUB milik Semen Indonesia.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "RUPS",
-   "KBLI 46733",
-   "Semen Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_SMCB_E019_cff9ca87-0beb-4690-827d-961cc33894fc-20261125173346.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pupuk-indonesia-mulai-desain-pabrik-amurea-fakfak",
-  "category": "BUMN",
-  "title": "Pupuk Indonesia Mulai Desain Pabrik Amurea [Fakfak]",
-  "deck": "Pupuk Indonesia menggandeng Topsoe dan Toyo Engineering merancang pabrik amonia-urea di Fakfak, Papua Barat, dengan target kapasitas 825 ribu ton amonia dan 1,15 juta ton urea per tahun.",
-  "date": "25 November 2026",
-  "image": "assets/img/pupuk-indonesia-mulai-desain-pabrik-amurea-fakfak.jpg",
-  "imageV": "mwvyyh4o",
-  "tags": [
-   "Pupuk Indonesia",
-   "Pupuk Kaltim",
-   "Fakfak",
-   "Amurea"
-  ],
-  "kreditFoto": "PT Pupuk Indonesia (Persero)",
-  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/923/babak-baru-industrialisasi-indonesia-timur-pupuk-indonesia-gandeng-mitra-global-kembangkan-pabrik-amurea-fakfak",
-  "sourceLabel": "PT Pupuk Indonesia (Persero)"
- },
- {
-  "slug": "pupuk-indonesia-klaim-inovasi-internal-untung-rp625-miliar",
-  "category": "BUMN",
-  "title": "Pupuk Indonesia Klaim Inovasi Internal Untung [Rp625] Miliar",
-  "deck": "Pupuk Indonesia Grup mengklaim program inovasi karyawan hasilkan nilai tambah Rp625 miliar pada 2026, dengan 33 inovasi akan direplikasi ke anak usaha lain pada 2027.",
-  "date": "25 November 2026",
-  "image": "assets/img/pupuk-indonesia-klaim-inovasi-internal-untung-rp625-miliar.jpg",
-  "imageV": "mwvyyiid",
-  "tags": [
-   "Pupuk Indonesia",
-   "BUMN",
-   "Inovasi",
-   "PIQI"
-  ],
-  "kreditFoto": "PT Pupuk Indonesia (Persero)",
-  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/924/inovasi-pupuk-indonesia-grup-hasilkan-nilai-tambah-rp625-miliar-pada-tahun-2026",
-  "sourceLabel": "PT Pupuk Indonesia (Persero)"
- },
- {
-  "slug": "waran-terstruktur-dr-disesuaikan-usai-aadi-bagi-dividen-us-500-juta",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR [Disesuaikan] usai AADI Bagi Dividen US$500 Juta",
-  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan waran terstruktur DR setelah AADI mengumumkan dividen tunai US$500 juta, efektif 25 November 2026.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "AADI",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_DR_E019_8b3230da-f006-4ea3-92a8-812131261745-20261125171105.pdf",
   "sourceLabel": "IDX"
  }
 ];

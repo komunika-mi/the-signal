@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ARKO: [Laba Bersih] 9M26 Naik 18,7% ke Rp56,6 Miliar",
+  "deck": "Materi public expose tahunan Arkora Hydro memuat laba bersih 9M26 naik 18,7% menjadi Rp56,6 miliar meski pendapatan turun tipis akibat El Nino, serta progres proyek Tomoni dan Pongbembe.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T18:55:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ARKO_E003_08f5537d-743b-4a4e-82ba-0db294dbc3f7-20261204185524.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "public expose",
+   "energi terbarukan"
+  ],
+  "body": [
+   "PT Arkora Hydro Tbk (ARKO) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia pada 4 Desember 2026, berisi paparan kinerja operasional dan keuangan sembilan bulan pertama tahun ini (9M26). Perusahaan mencatat laba bersih Rp56,6 miliar sepanjang periode itu, naik 18,7 persen dibandingkan Rp47,7 miliar pada periode yang sama tahun lalu, meski pendapatan justru turun tipis 1 persen menjadi Rp244,9 miliar dari Rp247,4 miliar. Margin laba bersih, yakni porsi pendapatan yang berubah jadi laba setelah dipotong semua beban, naik dari 19,3 persen menjadi 23,1 persen. Perusahaan menyebut kenaikan ini ditopang oleh diversifikasi ke pembangkit listrik tenaga surya di tengah dampak El Nino yang biasa menekan produksi pembangkit tenaga air.",
+   "Dari sisi operasional, Arkora saat ini mengoperasikan empat pembangkit listrik tenaga air (PLTA) dengan total kapasitas 32,8 MW dan dua pembangkit listrik tenaga surya (PLTS) berkapasitas 21,3 MWp. Dua proyek PLTA baru sedang dibangun: Tomoni di Luwu Timur, Sulawesi Selatan, berkapasitas 10 MW dengan progres konstruksi 88,5 persen per Oktober 2026 dan target mulai beroperasi komersial pada kuartal pertama 2027, serta Pongbembe di Tana Toraja berkapasitas 20 MW yang baru 6,5 persen rampung dengan target operasi komersial kuartal keempat 2030. Perusahaan juga menyiapkan tiga proyek PLTS baru di Batam dan Bintan dengan kapasitas gabungan 34 MWp, dilengkapi sistem penyimpanan baterai (BESS) berkapasitas total 28,3 MWh. Dengan tambahan proyek ini, perusahaan memproyeksikan produksi listrik naik dari 176,4 GWh pada 2026 menjadi 250,1 GWh pada 2027, atau tumbuh 41,7 persen.",
+   "Dari sisi keuangan, per akhir September 2026 total aset Arkora tercatat Rp2.071 miliar, dengan total liabilitas Rp1.509 miliar dan total ekuitas, yaitu modal milik pemegang saham, sebesar Rp562 miliar. Perusahaan juga melaporkan pengurangan emisi gas rumah kaca kumulatif 2020-2026 sekitar 270.638 ton CO2 ekuivalen, dengan potensi pengurangan tahunan mencapai sekitar 181.503 ton CO2 ekuivalen setelah keenam proyek PLTA, termasuk Tomoni dan Pongbembe, beroperasi penuh."
+  ],
+  "fotoAdegan": "Construction workers reinforcing a concrete intake tunnel at a run-of-river hydropower project site in a forested mountain valley, daytime light.",
+  "takeaway": "Materi public expose ini condong positif bagi Arkora Hydro, karena laba bersih 9M26 tetap tumbuh dua digit dan marginnya membaik meski pendapatan sedikit tertekan oleh El Nino. Yang tersentuh di sini adalah laba per rupiah pendapatan (margin laba bersih yang naik ke 23,1 persen) dan ekuitas, yaitu modal milik pemegang saham yang tercatat Rp562 miliar, dua ukuran yang jadi acuan investor untuk melihat apakah pertumbuhan perusahaan dibiayai secara sehat. Pelaku pasar juga akan memperhatikan arus kas dari proyek-proyek yang masih dibangun, karena konstruksi butuh dana besar sebelum pembangkitnya menghasilkan pendapatan. Yang perlu dipantau berikutnya adalah penyelesaian Proyek Tomoni yang ditargetkan mulai beroperasi komersial pada kuartal pertama 2027, serta progres Pongbembe yang baru 6,5 persen rampung per Oktober 2026 dengan target operasi komersial di kuartal keempat 2030, karena molornya salah satu proyek ini bisa menunda proyeksi lonjakan produksi listrik ke 250,1 GWh pada 2027.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Koreksi Kedua MKNT: [Ekuitas] Jadi Positif Rp11,99 Miliar",
+  "deck": "MKNT merevisi laporan keuangan kuartal III 2026 untuk kedua kalinya: ekuitas berbalik positif Rp11,99 miliar dan pendapatan melonjak ke Rp312,7 miliar setelah konsolidasi entitas anak baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T18:21:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MKNT_E019_21021b60-49a9-46f2-b911-4620f47d0792-20261204182159.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "laporan keuangan",
+   "koreksi laporan keuangan",
+   "Remitra Global International"
+  ],
+  "body": [
+   "PT Remitra Global International Tbk (MKNT), nama baru dari PT Mitra Komunikasi Nusantara Tbk, menyampaikan koreksi kedua atas laporan keuangan interim kuartal III 2026 yang tidak diaudit, lewat surat bernomor 060/MKNT/EXT/BEI/XII/2026 tertanggal 4 Desember 2026. Surat itu ditandatangani oleh Deasy Triastuty Alamsyah atas nama perusahaan, mengacu pada POJK Nomor 14/POJK.04/2022 dan Keputusan Direksi BEI No. Kep-00087/BEI/12-2025 tentang kewajiban penyampaian informasi.",
+   "Angka yang direvisi cukup besar. Ekuitas perusahaan, yaitu selisih antara total aset dan total utang, berbalik dari defisit Rp7,35 miliar pada akhir 2025 menjadi positif Rp11,99 miliar per 30 September 2026. Pendapatan bersih sembilan bulan melonjak dari Rp3,69 miliar pada periode yang sama tahun lalu menjadi Rp312,7 miliar, selisih Rp309 miliar, sementara laba tahun berjalan naik dari Rp2,68 miliar menjadi Rp21,5 miliar dan laba per saham naik dari Rp0,49 menjadi Rp3,91. Total aset naik dari Rp826,09 miliar menjadi Rp1,47 triliun dan total liabilitas naik dari Rp833,44 miliar menjadi Rp1,46 triliun, kenaikan yang sama-sama di atas 20 persen sehingga perusahaan wajib menyampaikan penjelasan tambahan ke bursa sesuai Peraturan BEI No. I-E butir III.1.1.4.",
+   "Laporan perubahan ekuitas dan arus kas menunjukkan lonjakan itu terkait dengan penambahan entitas anak melalui kepemilikan langsung, dengan saldo kas awal entitas anak sebelum akuisisi tercatat Rp67,22 miliar. Artinya, sebagian besar kenaikan aset dan pendapatan berasal dari masuknya laporan keuangan perusahaan yang baru diakuisisi ke dalam konsolidasi, bukan semata dari pertumbuhan bisnis yang sudah berjalan sebelumnya."
+  ],
+  "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
+  "takeaway": "Laporan ini kami nilai negatif, bukan karena angkanya buruk, tapi karena ini sudah koreksi kedua atas laporan kuartal yang sama dalam hitungan hari, menyusul koreksi pertama yang mengungkap perusahaan tidak bisa memastikan siapa pemilik sebenarnya di balik dua entitas terkait transaksinya. Ekuitas, yaitu kekayaan bersih perusahaan setelah utang dikurangkan, memang berbalik dari minus jadi plus, dan itu penting karena ekuitas negatif biasanya jadi tanda bahaya solvabilitas bagi investor. Namun lonjakan ekuitas, pendapatan, dan laba per saham di laporan ini sebagian besar datang dari masuknya entitas anak baru ke dalam konsolidasi, bukan dari bisnis lama yang membesar, sehingga perbaikan di atas kertas ini perlu dibaca dengan hati-hati. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia menerima penjelasan resmi soal kenaikan aset dan liabilitas yang melebihi 20 persen itu, serta apakah laporan keuangan auditan untuk tahun buku 2026 nanti mengonfirmasi angka interim ini atau justru memicu koreksi ketiga.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan"
+ },
+ {
   "slug": "kppu-periksa-lokasi-proyek-pasar-ciparay-di-bandung",
   "category": "Bisnis",
   "title": "KPPU [Periksa] Lokasi Proyek Pasar Ciparay di Bandung",
@@ -59,6 +115,82 @@ var ARTICLES = [
   "fotoGagal": 1
  },
  {
+  "slug": "area-rugi-rp3-5-m-di-9m26-meski-pendapatan-naik-25",
+  "category": "Aksi Korporasi",
+  "title": "AREA: [Rugi] Rp3,5 M di 9M26 meski Pendapatan Naik 25%",
+  "deck": "Materi Public Expose AREA 9 Desember 2026: laba bruto turun 34%, perusahaan berbalik rugi Rp3,5 miliar di 9M26 meski pendapatan naik 25,3% dan utang berbunga turun 36%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T17:52:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_AREA_E003_04313af6-77e7-4999-a685-2516209b7351-20261204175309.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AREA",
+  "tags": [
+   "AREA",
+   "data center",
+   "public expose",
+   "laba rugi"
+  ],
+  "body": [
+   "PT Dunia Virtual Online Tbk (AREA), operator data center AREA31, menyampaikan materi public expose tahunan untuk paparan publik pada 9 Desember 2026. Dalam materi itu perusahaan melaporkan pendapatan sembilan bulan 2026 (9M26) sebesar Rp58,1 miliar, naik 25,3% dari periode yang sama tahun sebelumnya. Namun laba bruto justru turun 34,1% menjadi Rp15,7 miliar sehingga margin laba bruto anjlok dari 51% menjadi 27%, dan perseroan mencatat rugi tahun berjalan Rp3,5 miliar pada 9M26, berbalik dari laba Rp6,3 miliar pada 9M25. Manajemen menjelaskan penurunan laba bruto terjadi karena pendapatan colocation dari pihak berelasi menurun serta biaya pemeliharaan dan penyusutan meningkat menjelang penambahan kapasitas.",
+   "Di tengah tekanan margin, ada sisi positif yang juga diungkap. Dua kontrak colocation jangka panjang baru diteken dengan pelanggan internasional, FMC Solutions (minimal 3 tahun) dan DACS Network Solutions (minimal 5 tahun). Segmen teleport melonjak menjadi penyumbang pendapatan terbesar kedua dengan Rp19,6 miliar atau 34% dari total pendapatan, naik tajam dari Rp1,8 miliar pada 9M25. Dari sisi pendanaan, pinjaman pemegang saham Rp10 miliar telah dilunasi dan utang berbunga turun 36% dari Rp28,0 miliar pada akhir 2025 menjadi Rp18,0 miliar per akhir September 2026. Kas dan setara kas naik 50% dari posisi akhir Desember 2025 menjadi Rp70,5 miliar, sementara arus kas operasi mencapai Rp57,7 miliar, jauh di atas Rp15,9 miliar pada 9M25.",
+   "Materi itu juga memuat realisasi penggunaan dana hasil penawaran umum perdana saham (IPO) tahun 2024. Dari dana neto hasil IPO Rp61,8 miliar, perseroan telah merealisasikan Rp45,3 miliar hingga 30 September 2026, dengan rincian: Rp19,1 miliar dari alokasi Rp20,0 miliar untuk fit out data hall, Rp9,2 miliar dari Rp9,8 miliar untuk kelistrikan data hall, Rp6,6 miliar dari Rp9,8 miliar untuk pendinginan data hall, Rp7,4 miliar dari Rp11,1 miliar untuk pemeliharaan MEP, dan Rp3,0 miliar dari Rp11,1 miliar untuk pemeliharaan gedung. Sisa dana yang belum direalisasikan mencapai Rp16,5 miliar. Dari sisi struktur pemegang saham, PT Dwi Tunggal Putra tetap menjadi pemegang saham terbesar dengan 38,06%, diikuti Sugeng Alifen 30,74%, Michael Kurnia Wirawan Alifen selaku Direktur Utama 11,06%, Vonny Stephanie Budisatyo 0,06%, dan masyarakat 20,08%, dari total 2.539.601.000 saham beredar."
+  ],
+  "fotoAdegan": "A technician in a maintenance uniform checking cable connections between server racks in a cool, dim data center hall.",
+  "takeaway": "Laporan ini condong negatif bagi fundamental AREA, sebab di balik pendapatan yang tumbuh 25,3%, perusahaan justru berbalik rugi Rp3,5 miliar pada sembilan bulan 2026 setelah margin laba bruto anjlok dari 51% menjadi 27%, dan ini langsung menggerus laba per saham, yakni bagian laba perusahaan yang jadi milik setiap lembar saham dan dipakai investor menilai mahal murahnya harga saham. Ekuitas, yaitu kekayaan bersih pemegang saham, relatif stagnan di Rp238,8 miliar meski aset tumbuh, sementara kenaikan arus kas operasi ke Rp57,7 miliar sebagian besar berasal dari uang muka pelanggan yang belum diakui sebagai pendapatan, bukan dari laba usaha yang sesungguhnya. Di sisi lain, pelunasan pinjaman pemegang saham Rp10 miliar dan penurunan utang berbunga 36% menjadi Rp18,0 miliar memperbaiki beban bunga ke depan dan menahan laju negatif tersebut. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose Tahunan pada 9 Desember 2026, saat manajemen biasanya memberi penjelasan langsung soal penyebab tekanan margin dan proyeksi perbaikan laba hingga akhir tahun.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Pelaksanaan Public Expose Tahunan AREA"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-mcas-12-januari-2027-jadwal-dps-18-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MCAS 12 Januari 2027: [Jadwal] DPS 18 Desember 2026",
+  "deck": "MCAS menjadwalkan RUPSLB pada 12 Januari 2027, dengan pendaftaran pemegang saham ditutup 18 Desember 2026. Agenda rapat belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T17:31:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MCAS_E001_38e926a6-c8cd-4d13-860b-8f9ff69f6f1a-20261204173105.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MCAS",
+  "tags": [
+   "MCAS",
+   "RUPSLB",
+   "RUPS",
+   "M Cash Integrasi"
+  ],
+  "body": [
+   "PT M Cash Integrasi Tbk (MCAS) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027, pukul 10.30 WIB, di Mangkuluhur City Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan. Perusahaan belum mengungkapkan agenda atau mata acara rapat dalam dokumen ini. Agenda resminya baru akan dimuat bersama surat pemanggilan yang dijadwalkan terbit pada 21 Desember 2026, melalui situs BEI, KSEI, dan situs perusahaan.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) perusahaan pada Jumat, 18 Desember 2026, sampai pukul 16.00 WIB, atau yang memiliki saham di sub rekening KSEI saat penutupan perdagangan di BEI pada tanggal yang sama. Rapat akan digelar secara elektronik melalui aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan fasilitas e-proxy dan e-voting bagi pemegang saham yang tidak hadir fisik.",
+   "Dokumen juga menyebutkan hak pemegang saham untuk mengusulkan mata acara rapat. Usulan harus diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu pemegang saham atau lebih yang bersama-sama mewakili minimal 1/20 bagian dari seluruh saham dengan hak suara, disertai alasan dan materi usulan. Surat pemberitahuan kepada OJK ditandatangani oleh Direktur dan Corporate Secretary perusahaan."
+  ],
+  "fotoAdegan": "Modern glass office tower exterior in a Jakarta business district, soft morning sunlight, no readable signage",
+  "takeaway": "Pengumuman ini netral bagi fundamental MCAS karena baru berisi jadwal administratif RUPSLB, belum ada keputusan atau agenda korporasi yang bisa dinilai dampaknya. RUPSLB sendiri adalah forum di mana pemegang saham memutuskan hal-hal penting seperti perubahan modal, jumlah saham beredar, atau susunan direksi, sehingga kejelasan agenda baru akan terlihat setelah pemanggilan resmi terbit. Yang perlu dipantau pemegang saham MCAS adalah batas pendaftaran sebagai pemegang saham yang berhak hadir pada 18 Desember 2026, surat pemanggilan berisi agenda lengkap pada 21 Desember 2026, dan pelaksanaan RUPSLB itu sendiri pada 12 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas akhir pendaftaran pemegang saham berhak hadir RUPSLB (DPS)"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal pemanggilan resmi RUPSLB beserta agenda"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pelaksanaan RUPSLB MCAS"
+   }
+  ]
+ },
+ {
   "slug": "telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera",
   "category": "UMKM",
   "title": "Telkom Latih 180 Fasilitator [AI] untuk UMKM Sumatera",
@@ -84,6 +216,181 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret di sini: Telkom mencetak 30 mentor bersertifikat sejak Juli 2026, lalu melatih 180 mahasiswa di Aceh, Medan, dan Padang sepanjang Agustus 2026 agar bisa mendampingi total 60 UMKM memakai teknologi AI. Yang langsung terdampak adalah 60 UMKM terkurasi itu dan 180 mahasiswa yang mendapat peran baru sebagai pendamping digital, bukan UMKM Sumatera secara umum yang jumlahnya jauh lebih besar. Berita ini belum menyebut bagaimana hasil pendampingan itu diukur, misalnya apakah omzet atau efisiensi usaha yang didampingi benar-benar naik, dan apakah program ini akan diperluas ke provinsi lain di luar tiga kota tersebut atau berhenti sebagai proyek tahun ini saja. Tanpa data lanjutan soal dampak nyata ke 60 UMKM itu dan rencana perluasannya, masih terlalu awal untuk menilai apakah pendekatan ini akan dipakai berulang atau sekadar program tanggung jawab sosial satu putaran.",
   "imageV": "mx8vzfed"
+ },
+ {
+  "slug": "obligasi-palm-jatuh-tempo-26-des-dana-pelunasan-disiapkan",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi PALM Jatuh Tempo 26 Des: [Dana Pelunasan] Disiapkan",
+  "deck": "PALM menyatakan dana untuk melunasi pokok dan membayar bunga keempat Obligasi Berkelanjutan III Seri A, 5,75% per tahun, sudah siap sebelum jatuh tempo 26 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T17:09:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PALM_E019_23c758a6-80fc-4a56-96e5-c1c48dfd5e34-20261204171000.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PALM",
+  "tags": [
+   "PALM",
+   "obligasi",
+   "Provident Investasi Bersama",
+   "KSEI"
+  ],
+  "body": [
+   "PT Provident Investasi Bersama Tbk (PALM) menyampaikan telah menyediakan dana untuk pelunasan pokok dan pembayaran bunga keempat Obligasi Berkelanjutan III Provident Investasi Bersama Tahap I Tahun 2025 Seri A. Obligasi ini jatuh tempo pada 26 Desember 2026 dengan bunga tetap sebesar 5,75 persen per tahun. Dana tersebut akan disetorkan ke PT Kustodian Sentral Efek Indonesia (KSEI), lembaga yang mencatat kepemilikan efek dan menyalurkan pembayaran kepada pemegang obligasi, sebelum tanggal jatuh tempo itu.",
+   "Keterbukaan ini disampaikan kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 4 Desember 2026, ditandatangani oleh Corporate Secretary Lim Na Lie. Perseroan menegaskan bahwa kesiapan dana ini tidak membawa dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Modern glass office towers in Jakarta's Rasuna Epicentrum business district under a clear blue sky, street level view.",
+  "takeaway": "Laporan ini condong positif karena menunjukkan PALM memiliki likuiditas yang cukup untuk melunasi obligasi yang jatuh tempo, sehingga risiko gagal bayar yang biasanya jadi kekhawatiran utama pemegang obligasi bisa dikesampingkan. Yang tersentuh di sini adalah arus kas perusahaan, yaitu aliran uang masuk dan keluar dari kas perseroan: pelunasan pokok berarti utang obligasi ini akan lunas dan hilang dari pembukuan, sementara pembayaran bunga 5,75 persen per tahun adalah beban yang sudah diperhitungkan sejak obligasi ini diterbitkan. Yang perlu dipantau selanjutnya adalah apakah dana itu benar-benar cair ke KSEI sebelum 26 Desember 2026, tanggal jatuh tempo obligasi tersebut, karena keterlambatan pada tanggal itu yang baru akan jadi sinyal negatif bagi kreditor dan pemegang obligasi lain.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-26",
+    "acara": "Jatuh tempo pelunasan pokok dan bunga keempat Obligasi PALM Seri A"
+   }
+  ]
+ },
+ {
+  "slug": "asjt-jawab-bursa-soal-volatilitas-saham-tak-ada-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "ASJT Jawab Bursa soal Volatilitas Saham: [Tak Ada] Aksi Korporasi",
+  "deck": "ASJT menyatakan tidak ada informasi material baru di balik volatilitas sahamnya, namun pemegang saham utama sedang mengkaji dampak aturan permodalan baru OJK bagi perusahaan asuransi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T17:06:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASJT_E023A_0e705e84-5dd2-4325-85f1-12dd13b2dd10-20261204170626.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASJT",
+  "tags": [
+   "ASJT",
+   "Asuransi Jasa Tania",
+   "UMA",
+   "OJK"
+  ],
+  "body": [
+   "Asuransi Jasa Tania Tbk (ASJT) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas permintaan penjelasan terkait volatilitas transaksi saham perseroan, melalui surat bernomor 210/DU/XII/2026 tertanggal 4 Desember 2026. Manajemen menyatakan tidak mengetahui adanya informasi atau fakta material apa pun, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang keterbukaan informasi maupun Peraturan Bursa Nomor I-E, yang dapat mempengaruhi harga saham atau keputusan investasi pemodal.",
+   "Perseroan juga memastikan tidak mengetahui adanya aktivitas pemegang saham tertentu terkait perubahan kepemilikan saham, selain laporan rutin dari Biro Administrasi Efek. ASJT dan pemegang sahamnya menegaskan tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang yang dapat berdampak pada status pencatatan saham di bursa.",
+   "Namun pada poin keenam, manajemen mengungkapkan bahwa pemegang saham utama, sesuai Rencana Kerja dan Anggaran perusahaan, saat ini sedang melakukan kajian internal terhadap implikasi perubahan regulasi permodalan perusahaan asuransi yang ditetapkan Otoritas Jasa Keuangan. Belum ada keputusan perubahan kepemilikan saham, tetapi kajian ini menunjukkan pemegang saham utama sedang mencermati kebutuhan modal perseroan ke depan. Surat tersebut ditandatangani oleh Dani Rediansyah atas nama manajemen ASJT."
+  ],
+  "fotoAdegan": "Exterior view of a modern glass office tower in Jakarta's business district, soft morning light, light traffic below.",
+  "takeaway": "Laporan ini netral bagi ASJT, karena isinya pada dasarnya klarifikasi wajib ke bursa dan tidak membawa kabar baru soal kinerja maupun rencana aksi korporasi dalam waktu dekat. Yang patut dicermati justru satu baris soal pemegang saham utama yang sedang mengkaji dampak aturan permodalan baru OJK bagi perusahaan asuransi, karena ini menyentuh kecukupan modal atau ekuitas ASJT, yakni jumlah modal minimum yang harus dijaga perusahaan asuransi agar tetap dianggap sehat oleh regulator. Kalau kajian itu nantinya berujung pada kebutuhan tambahan modal, opsi yang lazim dipakai adalah rights issue atau suntikan dana dari pemegang saham, yang berarti jumlah saham beredar bisa bertambah dan laba per saham, yakni bagian laba yang jatuh ke setiap lembar saham, bisa terdilusi. Untuk sekarang perseroan memastikan tidak ada rencana aksi korporasi dalam tiga bulan ke depan dan dokumen ini tidak menyebut tenggat waktu pasti, sehingga yang perlu dipantau adalah apakah kajian internal pemegang saham ini berlanjut menjadi keputusan konkret pada laporan keterbukaan berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupo-obligasi-bold-9-des-perpanjangan-pokok-ke-2027-diusulkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPO Obligasi BOLD 9 Des: [Perpanjangan] Pokok ke 2027 Diusulkan",
+  "deck": "BUMA (BOLD) mengusulkan perpanjangan jatuh tempo pokok Obligasi I Seri B Rp200,57 miliar dari akhir 2026 ke akhir 2027, lewat RUPO 9 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T16:56:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BOLD_E019_400029dc-9c55-42ff-bdd7-c0fa74243ac0-20261204165628.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "obligasi",
+   "RUPO",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Bukit Makmur Mandiri Utama (BOLD) menyampaikan keterbukaan informasi bertajuk \"Informasi atau Fakta Material Lainnya\" pada 4 Desember 2026. Judulnya terdengar rutin, tapi isi suratnya membahas rencana perpanjangan jatuh tempo pokok Obligasi I BUMA Tahun 2023 Seri B. Perusahaan akan menggelar Rapat Umum Pemegang Obligasi (RUPO) pada 9 Desember 2026 untuk meminta persetujuan atas tiga hal: perpanjangan jadwal pelunasan pokok obligasi, perubahan suku bunga obligasi, serta pengesampingan syarat rasio keuangan (financial covenant) untuk tahun buku yang berakhir 31 Desember 2026 dan 31 Desember 2027.",
+   "Pokok Obligasi Seri B yang dimaksud bernilai Rp200,57 miliar dan seharusnya jatuh tempo pada 28 Desember 2026. BUMA mengusulkan menunda pelunasan pokok itu setahun, menjadi 28 Desember 2027. Adapun pembayaran bunga obligasi Seri B yang ke-12 tetap dijanjikan dibayar sesuai jadwal pada 28 Desember 2026, tidak termasuk dalam usulan penundaan. Jika kuorum RUPO pertama tidak tercapai, perusahaan akan menggelar RUPO kedua sesuai perjanjian perwaliamanatan. Jika pemegang obligasi menolak usulan perpanjangan, BUMA berjanji menyampaikan rencana pelunasan pokok kepada bursa sebelum tanggal jatuh temponya.",
+   "Surat ini ditandatangani Direktur BUMA, dan perusahaan menyatakan akan menyampaikan hasil RUPO kepada bursa dan masyarakat sesuai ketentuan yang berlaku. Perusahaan juga menegaskan bahwa sampai saat surat ini terbit, tidak ada keputusan atau hal penting lain dari manajemen terkait tiga agenda RUPO tersebut."
+  ],
+  "fotoAdegan": "Rows of large yellow mining haul trucks parked on a dusty open-pit coal mine road at dawn",
+  "takeaway": "Laporan ini condong negatif bagi BOLD, karena perusahaan sampai perlu meminta pemegang obligasi menyetujui penundaan pelunasan pokok Rp200,57 miliar setahun sekaligus mengesampingkan syarat rasio keuangan untuk dua tahun buku berturut-turut. Syarat rasio keuangan atau covenant adalah batas kesehatan utang yang disepakati saat obligasi diterbitkan, dan permintaan pengesampingannya biasanya menandakan arus kas perusahaan belum cukup longgar untuk memenuhi batas itu, sehingga pos yang perlu dicermati investor adalah arus kas dan beban bunga ke depan, bukan laba per saham karena ini bukan aksi di sisi ekuitas. Sisi yang masih menahan kekhawatiran: bunga obligasi ke-12 tetap dijanjikan dibayar sesuai jadwal pada 28 Desember 2026, terlepas dari nasib usulan perpanjangan pokoknya. Yang perlu dipantau berikutnya adalah hasil RUPO pada 9 Desember 2026, karena di situ ditentukan apakah perpanjangan jadwal pokok, perubahan bunga, dan pengesampingan covenant benar-benar disetujui pemegang obligasi atau tidak.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPO Obligasi I BUMA Seri B: perpanjangan pokok, bunga, waiver covenant"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Jatuh tempo pokok dan bunga ke-12 Obligasi I BUMA Seri B"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-nfcx-12-januari-2027-dps-pencatatan-saham-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB NFCX 12 Januari 2027: [DPS] Pencatatan Saham 18 Desember",
+  "deck": "NFCX menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta. Pemegang saham yang tercatat hingga 18 Desember 2026 berhak hadir dan memberi suara lewat eASY.KSEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T16:35:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NFCX_E001_212a56e4-939e-4849-9720-f64eb580c1e4-20261204163550.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NFCX",
+  "tags": [
+   "NFCX",
+   "RUPSLB",
+   "NFC Indonesia",
+   "RUPS"
+  ],
+  "body": [
+   "PT NFC Indonesia Tbk (NFCX) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 13.30 WIB di Mangkuluhur City Office Tower One Lantai 18, Jalan Jenderal Gatot Subroto Kavling 1-3, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan pada Jumat, 18 Desember 2026 sampai pukul 16.00 WIB, atau yang memegang saham di sub rekening KSEI pada penutupan perdagangan di hari yang sama.",
+   "Surat pemanggilan resmi yang memuat agenda lengkap rapat akan diterbitkan pada 21 Desember 2026 melalui situs Bursa Efek Indonesia, aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dan situs resmi perusahaan. Dalam dokumen ini, agenda RUPSLB belum diumumkan. Rapat akan digelar secara elektronik lewat eASY.KSEI dengan mekanisme e-proxy dan e-voting, yang bisa diakses sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, pukul 12.00 WIB.",
+   "Perseroan juga membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu atau lebih pemegang saham yang bersama-sama mewakili minimal 1/20 dari total saham dengan hak suara. Usulan harus disertai alasan dan bahan pendukung, dibuat dengan itikad baik, serta mempertimbangkan kepentingan perusahaan. Surat pemberitahuan kepada OJK ditandatangani oleh Abraham Theofilus selaku Direktur Utama pada 4 Desember 2026."
+  ],
+  "fotoAdegan": "A small street kiosk vendor handing a prepaid mobile credit voucher to a customer in Jakarta, daylight",
+  "takeaway": "Pengumuman ini netral bagi NFCX, karena isinya murni soal jadwal dan tata cara rapat, belum memuat agenda atau keputusan apa pun yang berdampak langsung ke keuangan perusahaan. Yang tersentuh sejauh ini hanya soal hak suara pemegang saham, yaitu siapa yang tercatat dalam Daftar Pemegang Saham (DPS), daftar resmi siapa saja yang memiliki saham perusahaan pada tanggal tertentu, pada 18 Desember 2026 pukul 16.00 WIB, karena merekalah yang nanti berhak menentukan hasil RUPSLB, termasuk jika agendanya nanti menyangkut struktur modal atau jumlah saham beredar. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 21 Desember 2026, sebab di situlah agenda lengkap RUPSLB baru akan diumumkan, sebelum rapatnya sendiri digelar pada 12 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas pencatatan DPS pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda lengkap"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pelaksanaan RUPSLB NFCX"
+   }
+  ]
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-unvr-rp60-efektif-14-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen UNVR Rp60, Efektif 14 Des",
+  "deck": "Harga pelaksanaan dan rasio konversi waran UNVRZPCJ7A dan UNVRZPCM7A disesuaikan menyusul dividen interim UNVR Rp60 per saham, berlaku mulai 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T16:35:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ZP_E019_2a2fca2c-30d0-4e2c-9e1f-4d583bde0b9a-20261204163527.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "UNVR",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP) mengumumkan penyesuaian syarat dan ketentuan dua waran terstruktur yang diterbitkannya, UNVRZPCJ7A dan UNVRZPCM7A, menyusul pengumuman PT Unilever Indonesia Tbk (UNVR) pada 3 Desember 2026 mengenai pembagian dividen interim tahun buku 2026 sebesar Rp60 per saham. Sesuai Bagian 3.8 Prospektus waran tertanggal 11 April 2025 dan Term Sheet kedua seri waran tersebut, harga pelaksanaan dan rasio konversi akan dihitung ulang memakai rumus baku yang membandingkan harga perdagangan terakhir UNVR pada cum-date dengan harga tersebut setelah dikurangi nilai dividen Rp60 per saham.",
+   "Penyesuaian ini berlaku efektif pada tanggal ex dividen, yaitu 14 Desember 2026 untuk transaksi di pasar reguler dan negosiasi, serta 16 Desember 2026 untuk pasar tunai. Maybank Sekuritas selaku penerbit waran juga mencantumkan ketentuan bahwa penyesuaian bisa saja tidak dilakukan apabila, berdasarkan kebijakan penerbit sendiri, hal itu dianggap tidak tepat, tanpa ada kewajiban apa pun kepada pemegang waran terstruktur.",
+   "Laporan ini melanjutkan rangkaian penyesuaian serupa yang rutin dilaporkan ZP setiap kali saham acuan waran-warannya membagikan dividen, setelah sebelumnya waran acuan ADRO disesuaikan efektif 9 Desember 2026 dan waran acuan BBCA justru tidak disesuaikan karena hasil rumus menunjukkan hal itu tidak diperlukan."
+  ],
+  "fotoAdegan": "Office workers in business attire walking through Jakarta's financial district at dusk, glass towers glowing with light",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas karena penyesuaian harga pelaksanaan dan rasio konversi waran murni hasil rumus baku yang sudah dipatok sejak prospektus diterbitkan April 2025, bukan keputusan bisnis perusahaan untuk mengubah nilai produknya. Yang tersentuh di sini adalah harga pelaksanaan, yakni harga yang dipakai pemegang waran untuk menebus saham acuan, dan rasio konversi, yakni jumlah waran yang dibutuhkan untuk menebus satu saham acuan. Penyesuaian semacam ini lazim dilakukan agar pembagian dividen oleh UNVR tidak mengurangi nilai ekonomis waran secara tidak wajar bagi pemegangnya. Yang perlu dipantau adalah dua tanggal efektif, 14 Desember 2026 untuk pasar reguler dan negosiasi serta 16 Desember 2026 untuk pasar tunai, karena setelah tanggal itu harga pelaksanaan dan rasio baru mulai berlaku, dengan catatan Maybank tetap punya opsi membatalkan penyesuaian atas kebijakannya sendiri.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Penyesuaian waran efektif, ex dividen pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Penyesuaian waran efektif, ex dividen pasar tunai"
+   }
+  ]
  },
  {
   "slug": "waran-terstruktur-dr-disesuaikan-usai-unvr-bagi-dividen-rp60-saham",
@@ -34764,8 +35071,8 @@ var ARTICLES = [
  {
   "slug": "intp-panggil-rupslb-direktur-utama-dan-komisaris-mundur",
   "category": "Aksi Korporasi",
-  "title": "INTP Panggil RUPSLB, [Direktur Utama] dan Komisaris Mundur",
-  "deck": "INTP memanggil RUPSLB pada 3 Desember 2026 untuk menetapkan pengganti Direktur Utama dan Komisaris yang telah mengundurkan diri.",
+  "title": "RUPSLB INTP: [Direktur Utama] Baru Jose Maria Magrina Vadillo",
+  "deck": "RUPSLB INTP menyetujui Jose Maria Magrina Vadillo sebagai Direktur Utama baru dan Christian Kartawijaya sebagai Komisaris Utama, keduanya efektif 1 Januari 2027, dengan dukungan 97,2 persen suara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T15:25:18",
@@ -34779,13 +35086,29 @@ var ARTICLES = [
    "Komisaris"
   ],
   "body": [
-   "Indocement Tunggal Prakarsa (INTP) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Kamis, 3 Desember 2026 pukul 09.30 WIB di Ruang Melati, Wisma Indocement, Jalan Jenderal Sudirman Kavling 70-71 Jakarta. Rapat ini hanya membawa satu agenda, yaitu perubahan susunan pengurus perseroan, mencakup jajaran Direksi dan Dewan Komisaris. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per Selasa, 10 November 2026 pukul 16.00 WIB, dan bisa hadir secara fisik atau elektronik lewat sistem eASY.KSEI milik Kustodian Sentral Efek Indonesia.",
-   "Dasar pemanggilan rapat ini adalah pengunduran diri Christian Kartawijaya dari jabatan Direktur Utama dan Juan Francisco Defalgue dari jabatan Komisaris, yang sudah diumumkan perseroan lewat keterbukaan informasi pada 19 Oktober 2026. Usulan penggantian susunan Direksi dan Dewan Komisaris ini diajukan oleh pemegang saham perseroan, bukan oleh manajemen. Riwayat hidup calon pengurus baru dapat dilihat pemegang saham di laman resmi indocement.co.id sebelum rapat berlangsung.",
-   "Bagi pemegang saham yang tidak bisa hadir langsung, perseroan menyiapkan dua jalur kuasa. Surat kuasa konvensional harus sudah diterima Corporate Secretary INTP, Dani Handajani, paling lambat Kamis, 26 November 2026, sementara e-Proxy lewat platform eASY.KSEI bisa disampaikan hingga Rabu, 2 Desember 2026 pukul 12.00 WIB. Pencabutan atau perubahan kuasa konvensional dibatasi hingga Senin, 30 November 2026, sedangkan registrasi peserta pada hari rapat dibuka pukul 08.00 WIB dan ditutup pukul 09.00 WIB."
+   "Indocement Tunggal Prakarsa (INTP) telah mendapat persetujuan pemegang saham untuk merombak susunan Direksi dan Dewan Komisaris dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Kamis, 3 Desember 2026. Jose Maria Magrina Vadillo, yang sebelumnya menjabat Wakil Direktur Utama, resmi naik menjadi Direktur Utama menggantikan Christian Kartawijaya, berlaku sejak 1 Januari 2027. Christian Kartawijaya sendiri tidak meninggalkan jajaran pengurus, melainkan berpindah menjadi Komisaris Utama menggantikan Roberto Callieri. Roberto Callieri kemudian bergeser menjadi Komisaris biasa, mengisi posisi yang ditinggalkan Juan Francisco Defalgue yang mengundurkan diri dari Dewan Komisaris. Seluruh keputusan ini disetujui 97,199 persen suara yang hadir, sementara 2,694 persen menolak dan 0,107 persen abstain, dengan kuorum kehadiran 83,74 persen dari total saham berhak suara.",
+   "RUPSLB ini merupakan kelanjutan dari pengunduran diri Christian Kartawijaya dari jabatan Direktur Utama dan Juan Francisco Defalgue dari jabatan Komisaris yang sudah diumumkan perseroan sejak 19 Oktober 2026. Perseroan memanggil rapat ini pada 11 November 2026 dengan agenda tunggal perubahan susunan pengurus, dan rapat akhirnya berlangsung di Ruang Melati, Wisma Indocement, Jakarta, selama sekitar 23 menit pada pagi hari Kamis itu.",
+   "Dengan keputusan ini, susunan Direksi INTP sejak 1 Januari 2027 menjadi: Jose Maria Magrina Vadillo (Direktur Utama), Troy Dartojo Soputro, Oey Marcos, Holger Morch, Sunnira Ly, dan Benny Setiawan Santoso sebagai Direktur. Sementara susunan Dewan Komisaris menjadi: Christian Kartawijaya (Komisaris Utama), Tedy Djuhar dan Simon Subrata (Wakil Komisaris Utama/Komisaris Independen), Franciscus Welirang (Komisaris Independen), serta Rene Samir Aldach, H Suharso Monoarfa, dan Roberto Callieri sebagai Komisaris."
   ],
   "fotoAdegan": "Rows of empty chairs facing a podium in a large corporate meeting hall, Jakarta office towers visible through tall windows, soft morning light",
-  "takeaway": "Laporan ini condong netral karena RUPSLB cuma memformalkan pergantian pengurus yang sudah diumumkan sejak 19 Oktober 2026, bukan kabar baru soal kondisi keuangan perusahaan. Pergantian Direktur Utama dan seorang Komisaris tidak langsung mengubah pos seperti modal pemegang saham atau arus kas perusahaan, tapi pelaku pasar tetap mencermatinya karena arah strategi dan keputusan bisnis perusahaan ke depan biasanya mengikuti siapa yang memimpinnya. Yang perlu dipantau adalah hasil RUPSLB pada 3 Desember 2026, yaitu siapa yang ditetapkan menggantikan Christian Kartawijaya sebagai Direktur Utama dan Juan Francisco Defalgue sebagai Komisaris, serta tenggat pemberian kuasa elektronik bagi pemegang saham yang berakhir 2 Desember 2026.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini condong netral karena perombakan ini pada dasarnya rotasi internal, bukan masuknya pihak luar atau sinyal krisis. Jose Maria Magrina Vadillo yang naik jadi Direktur Utama sebelumnya sudah menjabat Wakil Direktur Utama, dan Christian Kartawijaya tetap berada di jajaran pengurus sebagai Komisaris Utama, sehingga ada kesinambungan kepemimpinan. Pergantian pengurus semacam ini tidak langsung mengubah pos keuangan seperti modal pemegang saham, arus kas, beban bunga, jumlah saham beredar, atau laba per saham perusahaan, tapi pelaku pasar tetap mencermatinya karena arah strategi dan keputusan bisnis ke depan biasanya mengikuti siapa yang memimpin. Yang perlu dipantau berikutnya adalah mulai berlakunya susunan pengurus baru ini pada 1 Januari 2027, serta bagaimana tim kepemimpinan baru menjalankan transisi tersebut.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T18:23:36",
+    "ringkas": "RUPSLB INTP menyetujui Jose Maria Magrina Vadillo jadi Direktur Utama baru dan rotasi Komisaris, efektif 1 Januari 2027, disetujui 97,2 persen suara.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INTP_E013_00eaba30-817a-4774-8786-5c9f230cc79e-20261204182339.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-04T18:23:36",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Susunan Direksi dan Dewan Komisaris baru INTP mulai berlaku"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "trgu-komisaris-independen-mundur-efektif-usai-rupslb",

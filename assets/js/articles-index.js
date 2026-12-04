@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dkft-q3-2026-laba-bersih-tumbuh-14-5-jadi-rp506-88-miliar",
+  "category": "Aksi Korporasi",
+  "title": "DKFT Q3-2026: [Laba Bersih] Tumbuh 14,5% Jadi Rp506,88 Miliar",
+  "deck": "Laba bersih Central Omega Resources naik 14,50% menjadi Rp506,88 miliar pada sembilan bulan 2026, ditopang penjualan yang tumbuh 17,27%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DKFT",
+   "Central Omega Resources",
+   "laba bersih",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DKFT_E019_5cc8185a-bdc2-4f7b-b9a8-4a74d20a75d0-20261204111947.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-kedelai-naik-25-kppu-pantau-pasokan-tahu-tempe-bandung",
   "category": "UMKM",
   "title": "Harga Kedelai [Naik] 25%, KPPU Pantau Pasokan Tahu-Tempe Bandung",
@@ -19,6 +35,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-kenaikan-harga-kedelai-dan-pasokan-tahu-tempe",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "rupo-medp-2-desember-alihkan-rp493-m-dana-ke-geothermal-pltgu-batam",
+  "category": "Aksi Korporasi",
+  "title": "RUPO MEDP 2 Desember: [Alihkan] Rp493 M Dana ke Geothermal-PLTGU Batam",
+  "deck": "RUPO Obligasi Berkelanjutan I MEDP menyetujui pengalihan total Rp493,41 miliar dana obligasi untuk proyek eksplorasi panas bumi Bonjol dan ekspansi PLTGU Batam, disetujui 2 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDP",
+   "obligasi",
+   "RUPO",
+   "Medco Power"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MEDP_E019_2dbe9ada-e567-45b8-b495-7a953c076ef8-20261204103153.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-tifa-12-januari-2027-recording-date-18-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TIFA 12 Januari 2027: [Recording Date] 18 Desember 2026",
+  "deck": "KDB Tifa Finance menjadwalkan RUPSLB pada 12 Januari 2027, pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TIFA",
+   "RUPSLB",
+   "KDB Tifa Finance",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TIFA_E001_17aff815-1523-43c6-aad9-c7cf5128eb87-20261204103053.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ggrp-jadwal-rapat-12-januari-2027-pendaftaran-18-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GGRP: [Jadwal] Rapat 12 Januari 2027, Pendaftaran 18 Des",
+  "deck": "GGRP menjadwalkan RUPSLB pada 12 Januari 2027. Pendaftaran pemegang saham ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GGRP",
+   "RUPSLB",
+   "Gunung Raja Paksi",
+   "KSEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GGRP_E001_d0a6dbd9-0cca-4e30-b8c7-209b18bb14b7-20261204102114.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama",
@@ -36,6 +100,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481856-jaff-market-2026-powered-by-amar-bank-dibuka-penghubung-industri-film-indonesia"
+ },
+ {
+  "slug": "emmi-raih-tender-alkes-isdb-rp810-1-miliar-lima-paket-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "EMMI Raih Tender Alkes ISDB Rp810,1 Miliar: [Lima] Paket Disetujui",
+  "deck": "EMMI ditunjuk sebagai penyedia alat kesehatan untuk lima paket proyek rumah sakit rujukan onkologi senilai Rp810,1 miliar, setara 1,8 kali pendapatan 2025.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EMMI",
+   "tender alat kesehatan",
+   "IsDB",
+   "Kementerian Kesehatan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_EMMI_E019_c96411cc-8ec8-439b-8000-400d5708c863-20261204095618.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak",
@@ -784,15 +864,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ANDI 11 Januari 2027: [Agenda] Ganti Direksi, Ubah Alamat",
-  "deck": "PT Andira Agro Tbk menjadwalkan RUPSLB 11 Januari 2027 untuk mengganti Direksi dan Komisaris, mengubah klasifikasi usaha, serta memindahkan alamat kantor.",
+  "title": "RUPSLB ANDI 11 Januari 2027: Agenda Ganti Direksi, [Rombak AD]",
+  "deck": "PT Andira Agro Tbk memperluas agenda RUPSLB 11 Januari 2027: perubahan Anggaran Dasar kini juga menyesuaikan seluruh AD dengan aturan OJK terbaru, bukan cuma klasifikasi usaha. Jadwal rapat tidak berubah.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ANDI",
    "RUPSLB",
-   "Andira Agro",
-   "Perubahan Direksi"
+   "Anggaran Dasar",
+   "Tata Kelola"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ANDI_E001_f9737e3e-5ddd-4921-903c-5b7e5bb42acd-20261203132256.pdf",
   "sourceLabel": "IDX"
@@ -6429,86 +6509,6 @@ var ARTICLES = [
    "Tol"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_CMNP_E003_937635a0-b2fa-4f6f-9fe7-3f04e3b816c1-20261125163422.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-aadi-us-500-juta-cair-11-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim AADI US$500 Juta: [Cair] 11 Desember 2026",
-  "deck": "AADI akan membagikan dividen tunai interim senilai US$500 juta dari laba sembilan bulan 2026, dibayar 11 Desember 2026 setelah tanggal pencatatan 7 Desember.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AADI",
-   "dividen interim",
-   "Adaro Andalan Indonesia",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_AADI_E007_1f170c87-6c6f-4843-8b2f-8745130f9c4a-20261125162326.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "andi-ubo-berganti-dari-anne-patricia-sutanto-ke-erik-setiawan",
-  "category": "Aksi Korporasi",
-  "title": "ANDI: [UBO] Berganti dari Anne Patricia Sutanto ke Erik Setiawan",
-  "deck": "Pencatatan pemilik manfaat akhir (UBO) Andira Agro beralih dari Anne Patricia Sutanto ke Ir. Erik Setiawan per 23 November 2026, tanpa dampak operasional menurut perusahaan.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ANDI",
-   "UBO",
-   "Pemegang Saham",
-   "Andira Agro"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_ANDI_E019_e747722c-90fa-491f-8c13-9ca4b5167132-20261125161619.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-mdki-30-november-pangsa-pasar-tergerus-impor",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MDKI 30 November: [Pangsa Pasar] Tergerus Impor",
-  "deck": "MDKI menjadwalkan Public Expose Tahunan 2026 pada 30 November di Gresik, memaparkan pendapatan yang terus menyusut sejak 2023 dan pangsa pasar domestik yang tergerus impor ke 30 persen.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDKI",
-   "Public Expose",
-   "Karbit",
-   "Emdeki Utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_MDKI_E003_729e0ddc-8846-4438-91bd-ea8f254c30a4-20261125154222.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bsim-1-desember-laba-9m26-turun-14-9",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BSIM 1 Desember: [Right Issue] Belum Direncanakan",
-  "deck": "Bank Sinarmas menggelar Public Expose Tahunan 2026 pada 1 Desember, dihadiri 82 investor. Manajemen tegaskan belum ada rencana right issue atau akuisisi bank lain, fokus tetap pertumbuhan organik.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSIM",
-   "Bank Sinarmas",
-   "Public Expose",
-   "Right Issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BSIM_E003_0283858d-19f4-4b51-b1c4-84658eeb2c57-20261125154144.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bbkp-30-november-rugi-rp197-miliar-di-9m26",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BBKP: CET1 8,47%, [Divestasi] Bukopin Finance 85%",
-  "deck": "Hasil tanya jawab public expose BBKP, 30 November, mengungkap CET1 turun ke 8,47% dan rencana divestasi 85% saham KB Bukopin Finance ke JB Woori Capital, di tengah rugi Rp197 miliar pada 9M26.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBKP",
-   "Public Expose",
-   "CET1",
-   "KB Bukopin Finance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BBKP_E003_c94a1536-cd1f-4132-8716-9b2889cf5088-20261125152749.pdf",
   "sourceLabel": "IDX"
  }
 ];

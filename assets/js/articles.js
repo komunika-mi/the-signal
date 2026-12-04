@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dkft-q3-2026-laba-bersih-tumbuh-14-5-jadi-rp506-88-miliar",
+  "category": "Aksi Korporasi",
+  "title": "DKFT Q3-2026: [Laba Bersih] Tumbuh 14,5% Jadi Rp506,88 Miliar",
+  "deck": "Laba bersih Central Omega Resources naik 14,50% menjadi Rp506,88 miliar pada sembilan bulan 2026, ditopang penjualan yang tumbuh 17,27%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T11:19:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DKFT_E019_5cc8185a-bdc2-4f7b-b9a8-4a74d20a75d0-20261204111947.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DKFT",
+  "tags": [
+   "DKFT",
+   "Central Omega Resources",
+   "laba bersih",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Central Omega Resources Tbk (DKFT) melaporkan kepada Bursa Efek Indonesia bahwa laba bersih perusahaan untuk periode sembilan bulan yang berakhir 30 September 2026 tercatat Rp506,88 miliar, naik 14,50 persen atau Rp64,20 miliar dibandingkan periode yang sama tahun 2025. Pertumbuhan laba ini ditopang oleh penjualan yang naik 17,27 persen secara tahunan menjadi Rp1,46 triliun, bertambah Rp215 miliar dari periode yang sama tahun sebelumnya, di tengah fluktuasi harga komoditas global.",
+   "Kenaikan penjualan itu turut mendorong laba kotor melonjak 35,85 persen secara tahunan menjadi Rp849,97 miliar, naik Rp225 miliar dibandingkan periode yang sama tahun lalu. EBITDA, yaitu laba usaha sebelum dikurangi beban bunga, pajak, dan penyusutan, tercatat Rp753 miliar, tumbuh 18 persen atau naik Rp115 miliar. Perusahaan menyebut pencapaian ini sebagai hasil dari strategi optimalisasi produksi dan disiplin pengelolaan biaya yang dijalankan sepanjang tahun 2026.",
+   "Direktur Perseroan, Feni Silviani Budiman, menyampaikan bahwa pencapaian positif ini merupakan hasil dari strategi optimalisasi produksi dan disiplin pengelolaan biaya yang dijalankan secara konsisten sepanjang tahun 2026. Siaran pers ini disampaikan Perseroan kepada Bursa Efek Indonesia pada 4 Desember 2026 sebagai keterbukaan informasi atau fakta material lainnya."
+  ],
+  "fotoAdegan": "Heavy haul trucks transporting raw nickel ore across an open pit mine, dusty road, tropical hills in the background",
+  "takeaway": "Laporan ini positif bagi DKFT karena kenaikan laba bersih 14,50 persen ditopang oleh pertumbuhan penjualan dan pelebaran margin, bukan oleh faktor sekali waktu seperti penjualan aset. Kenaikan laba seperti ini, kalau jumlah saham yang beredar tidak bertambah, biasanya langsung tercermin pada laba per saham, yaitu bagian laba yang secara teoritis menjadi hak tiap lembar saham dan dipakai investor untuk menilai mahal atau murahnya harga saham dibanding laba yang dihasilkan perusahaan. Dokumen ini hanya memuat kinerja sembilan bulan tanpa menyebut tanggal RUPS atau jadwal lain, sehingga yang perlu dipantau berikutnya adalah apakah tren efisiensi biaya dan margin yang melebar ini masih berlanjut ketika laporan keuangan audit tahun penuh 2026 terbit, mengingat pos pendapatan dan beban lain-lain perusahaan sempat berbalik dari untung menjadi beban pada periode ini.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "harga-kedelai-naik-25-kppu-pantau-pasokan-tahu-tempe-bandung",
   "category": "UMKM",
   "title": "Harga Kedelai [Naik] 25%, KPPU Pantau Pasokan Tahu-Tempe Bandung",
@@ -30,6 +57,125 @@ var ARTICLES = [
   "takeaway": "Yang berubah di sini adalah harga kedelai impor di tingkat perajin naik ke Rp12.000 per kilogram, naik sekitar seperempat dalam empat bulan terakhir, terutama karena rupiah yang melemah terhadap dolar dan biaya kemasan yang ikut naik. Yang kena dampak langsung adalah perajin tahu dan tempe skala kecil di Jawa Barat, karena kenaikan bahan baku ini langsung menekan ongkos produksi mereka dan bisa merembet ke harga tahu-tempe yang dibeli konsumen. KPPU sejauh ini memilih jalur pengawasan pasar, yakni memeriksa apakah importir kedelai menahan pasokan secara sengaja untuk mengerek harga, bukan mengusulkan subsidi atau intervensi harga langsung. Arah ini baru akan terlihat jelas dari hasil pemantauan lanjutan KPPU terhadap struktur pasar importir, yakni apakah ditemukan indikasi penahanan pasokan atau tidak."
  },
  {
+  "slug": "rupo-medp-2-desember-alihkan-rp493-m-dana-ke-geothermal-pltgu-batam",
+  "category": "Aksi Korporasi",
+  "title": "RUPO MEDP 2 Desember: [Alihkan] Rp493 M Dana ke Geothermal-PLTGU Batam",
+  "deck": "RUPO Obligasi Berkelanjutan I MEDP menyetujui pengalihan total Rp493,41 miliar dana obligasi untuk proyek eksplorasi panas bumi Bonjol dan ekspansi PLTGU Batam, disetujui 2 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T10:31:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MEDP_E019_2dbe9ada-e567-45b8-b495-7a953c076ef8-20261204103153.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEDP",
+  "tags": [
+   "MEDP",
+   "obligasi",
+   "RUPO",
+   "Medco Power"
+  ],
+  "body": [
+   "PT Medco Power Indonesia (MEDP) menggelar Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan I Tahap I Tahun 2025 pada Rabu, 2 Desember 2026, di Jakarta. Rapat ini dihadiri pemegang obligasi yang mewakili Rp430 miliar dari total obligasi beredar Rp500 miliar, atau 86 persen. Dari jumlah suara yang hadir, Rp425 miliar (98,84 persen) menyatakan setuju dan Rp5 miliar (1,16 persen) abstain. Berdasarkan aturan OJK, suara abstain dihitung mengikuti suara mayoritas yang tidak abstain, sehingga total persetujuan akhir menjadi 100 persen atau setara Rp430 miliar.",
+   "Keputusan utama RUPO adalah mengubah rencana penggunaan dana hasil penerbitan obligasi senilai total Rp500 miliar, yang terdiri dari Seri A Rp300 miliar berbunga 8,75 persen per tahun selama tiga tahun, dan Seri B Rp200 miliar berbunga 9,25 persen per tahun selama tujuh tahun. Dengan perubahan ini, Rp66,20 miliar dialokasikan untuk anak usaha PT Medco Geothermal Sumatera guna membiayai survei geologi, geokimia, geofisika, dan pengeboran eksplorasi panas bumi di Bonjol, Kabupaten Pasaman, Sumatera Barat, dalam bentuk pinjaman. Dana untuk proyek ini disebutkan sudah direalisasikan sejak pertengahan 2026. Sisanya, Rp427,21 miliar, dialokasikan untuk anak usaha PT Dalle Energy Batam dalam bentuk pinjaman dan/atau penambahan modal, untuk membiayai proyek ekspansi dua unit pembangkit listrik tenaga gas uap berkapasitas 2x150 megawatt di Batam. Proyek ini sudah mengantongi surat penunjukan dari PT PLN Batam sejak Juni 2026, dan perjanjian jual beli listriknya sudah ditandatangani pada 9 September 2026.",
+   "RUPO juga memberi kuasa kepada PT Bank Mega Tbk selaku wali amanat untuk menandatangani seluruh dokumen dan addendum yang diperlukan guna merealisasikan perubahan tersebut, termasuk menghadap notaris. Pemegang obligasi dan emiten sepakat membebaskan wali amanat dari segala klaim atau tuntutan terkait pelaksanaan keputusan ini. Rapat yang berlangsung sekitar 23 menit itu dihadiri Direktur MEDP Myrta Sri Utami, didampingi Corporate Secretary Fajrah Lestari Akili, SVP Project & Engineering Excellence Herry Wijanto, dan Senior Manager Finance Aditya Simapranata."
+  ],
+  "fotoAdegan": "Industrial gas-fired power plant turbines and pipework along a coastal plant yard in Batam, overcast afternoon light.",
+  "takeaway": "Laporan ini condong positif bagi MEDP karena dana obligasi yang tadinya hanya rencana umum kini diarahkan ke dua proyek konkret, salah satunya sudah punya kontrak jual beli listrik dengan PLN Batam sejak September 2026, sehingga arah penggunaan dana dan sumber pendapatan masa depan jadi lebih jelas. Yang perlu dicermati adalah arus kas perusahaan, sebab dana itu disalurkan sebagai pinjaman antar-perusahaan ke anak usaha, bukan dipakai langsung oleh induk, sementara MEDP tetap wajib membayar bunga obligasi 8,75 persen dan 9,25 persen per tahun sampai jatuh tempo. Beban bunga ini tercatat sebagai beban tetap yang mengurangi laba bersih, terlepas dari kapan proyek-proyek anak usaha mulai menghasilkan pendapatan sendiri. Yang dipantau berikutnya adalah penandatanganan addendum perjanjian perwaliamanatan oleh PT Bank Mega Tbk untuk merealisasikan perubahan ini secara hukum, serta perkembangan konstruksi PLTGU Batam-3 dan Batam-4 menyusul perjanjian jual beli listrik yang sudah diteken pada 9 September 2026.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "rupslb-tifa-12-januari-2027-recording-date-18-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TIFA 12 Januari 2027: [Recording Date] 18 Desember 2026",
+  "deck": "KDB Tifa Finance menjadwalkan RUPSLB pada 12 Januari 2027, pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T10:30:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TIFA_E001_17aff815-1523-43c6-aad9-c7cf5128eb87-20261204103053.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TIFA",
+  "tags": [
+   "TIFA",
+   "RUPSLB",
+   "KDB Tifa Finance",
+   "RUPS"
+  ],
+  "body": [
+   "KDB Tifa Finance Tbk (TIFA) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 12 Januari 2027, pukul 10.00 WIB di Pacific Century Place, Function Room B, Level B1, Jalan Jenderal Sudirman Kavling 52-53, Jakarta Selatan. Perseroan menetapkan 18 Desember 2026 pukul 16.00 WIB sebagai recording date, yaitu batas pencatatan pemegang saham yang berhak hadir atau diwakili dalam rapat. Panggilan resmi yang memuat agenda lengkap rapat baru akan diumumkan melalui situs web perusahaan, situs Bursa Efek Indonesia, dan situs KSEI pada Senin, 21 Desember 2026.",
+   "Pemegang saham yang ingin mengusulkan mata acara rapat harus memenuhi syarat: diajukan tertulis kepada direksi oleh satu atau lebih pemegang saham yang bersama-sama mewakili minimal 1/20 dari total saham perseroan dengan hak suara sah, diterima direksi paling lambat Senin, 14 Desember 2026, dan disertai alasan serta bahan pendukung agenda yang diusulkan. Perseroan juga menyediakan fasilitas e-Proxy melalui sistem eASY-KSEI bagi pemegang saham yang berhak hadir, yang bisa digunakan sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, yaitu Senin, 11 Januari 2027.",
+   "Dokumen ditandatangani oleh Corporate Secretary TIFA, Dwi Indriyanie, dan disampaikan kepada Otoritas Jasa Keuangan dengan tembusan ke Bursa Efek Indonesia, KSEI, biro administrasi efek PT Ficomindo Buana Registrar, serta notaris perseroan. Pengumuman ini belum menyebutkan agenda resmi rapat, yang baru akan terbuka saat panggilan rapat terbit."
+  ],
+  "fotoAdegan": "Empty modern conference room with rows of chairs facing a podium, floor-to-ceiling windows, soft morning light",
+  "takeaway": "Pengumuman ini netral bagi TIFA, sebab baru memuat jadwal dan mekanisme teknis RUPSLB tanpa satu pun agenda atau keputusan yang menyentuh kondisi keuangan perusahaan. Yang langsung tersentuh adalah hak suara pemegang saham, yakni kewenangan ikut menentukan keputusan perusahaan sesuai proporsi saham yang dimiliki, karena recording date 18 Desember 2026 menentukan siapa yang tercatat berhak hadir dan memberi suara. Dampak ke pos lain seperti beban bunga atau ekuitas baru bisa dinilai setelah agenda rapat diketahui, apalagi TIFA pekan ini juga melaporkan pinjaman US$10 juta dari pemegang saham pengendali KDB yang bisa jadi salah satu hal yang dibahas, meski dokumen ini sendiri belum mengonfirmasinya. Yang perlu dipantau adalah pemanggilan resmi RUPSLB pada 21 Desember 2026 saat agenda lengkap diumumkan, serta batas usulan agenda dari pemegang saham pada 14 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Batas akhir usulan agenda pemegang saham ke direksi"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Recording date, batas pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB dan agenda diumumkan"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Batas akhir penggunaan fasilitas e-Proxy KSEI"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "RUPSLB diselenggarakan di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-ggrp-jadwal-rapat-12-januari-2027-pendaftaran-18-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB GGRP: [Jadwal] Rapat 12 Januari 2027, Pendaftaran 18 Des",
+  "deck": "GGRP menjadwalkan RUPSLB pada 12 Januari 2027. Pendaftaran pemegang saham ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T10:21:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GGRP_E001_d0a6dbd9-0cca-4e30-b8c7-209b18bb14b7-20261204102114.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GGRP",
+  "tags": [
+   "GGRP",
+   "RUPSLB",
+   "Gunung Raja Paksi",
+   "KSEI"
+  ],
+  "body": [
+   "PT Gunung Raja Paksi Tbk (GGRP) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 10.00 WIB, bertempat di kantor pusat perusahaan di Jalan Perjuangan, Cikarang Barat, Kabupaten Bekasi, Jawa Barat. Dalam dokumen ini, perusahaan belum mengungkapkan agenda atau mata acara rapat. Pengumuman baru memuat jadwal dan mekanisme teknis penyelenggaraan.",
+   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Jumat, 18 Desember 2026, yaitu satu hari kerja sebelum surat pemanggilan resmi diterbitkan pada Senin, 21 Desember 2026. Pemegang saham yang ingin mengusulkan tambahan agenda rapat harus mewakili sedikitnya 1/20 dari total saham dengan hak suara, dan mengajukannya paling lambat tujuh hari sebelum tanggal pemanggilan tersebut.",
+   "Perusahaan mendorong pemegang saham untuk menghadiri rapat secara elektronik dan memberikan kuasa lewat sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia. Pemberian atau perubahan kuasa, termasuk pilihan suara elektronik, dapat dilakukan sampai satu hari kerja sebelum rapat, yaitu hingga Senin, 11 Januari 2027. Surat ini ditandatangani secara elektronik oleh Siti Humayah atas nama Direksi Perseroan."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting rolled steel coils inside a large industrial steel manufacturing plant",
+  "takeaway": "Laporan ini netral bagi pemegang saham karena isinya baru sebatas jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang berdampak langsung ke kinerja atau struktur permodalan perusahaan. RUPSLB biasanya dipakai untuk membahas hal di luar agenda rutin tahunan, seperti perubahan modal, aksi korporasi, atau perombakan pengurus, yang bisa memengaruhi jumlah saham beredar atau arus kas perusahaan jika nanti disetujui, sehingga pelaku pasar perlu menunggu rincian agendanya. Yang perlu dipantau adalah surat pemanggilan resmi yang akan terbit 21 Desember 2026, karena dokumen itu biasanya memuat mata acara rapat secara lengkap, serta hasil RUPSLB itu sendiri pada 12 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas pencatatan pemegang saham berhak hadir (DPS)"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB diterbitkan"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pelaksanaan RUPSLB GGRP"
+   }
+  ]
+ },
+ {
   "slug": "jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama",
   "category": "Bisnis",
   "title": "JAFF Market 2026 Dibuka, [Amar Bank] Jadi Sponsor Utama",
@@ -55,6 +201,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah secara konkret di sini adalah penyelenggaraan edisi ketiga JAFF Market pada 28-30 November 2026 di Jogja Expo Center, dengan Amar Bank sebagai sponsor utama, sehingga namanya resmi memakai label 'Powered by Amar Bank'. Acara ini mempertemukan pemilik hak cerita, produser, studio, distributor, dan lembaga perfilman dari dalam serta luar negeri untuk membahas hak adaptasi, pendanaan produksi, dan kerja sama produksi bersama antarnegara. Yang terdampak langsung adalah pelaku industri film Indonesia, terutama yang berskala kecil dan menengah serta sedang mencari modal atau mitra produksi, dan mitra asing yang ingin masuk ke pasar film Indonesia. Berita ini belum menyebut berapa banyak pertemuan bisnis yang benar-benar terjadi, proyek mana yang mendapat komitmen pendanaan, atau nilai kerja sama yang dihasilkan, sehingga belum bisa disimpulkan apakah ajang ini benar-benar mendatangkan uang baru ke industri film atau sekadar jadi forum pertemuan. Itu baru akan terlihat dari laporan hasil setelah acara ditutup pada 30 November, atau dari proyek film yang kemudian mengumumkan pendanaan baru yang disebut berasal dari pertemuan di JAFF Market ini.",
   "imageV": "mx8fvjqc"
+ },
+ {
+  "slug": "emmi-raih-tender-alkes-isdb-rp810-1-miliar-lima-paket-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "EMMI Raih Tender Alkes ISDB Rp810,1 Miliar: [Lima] Paket Disetujui",
+  "deck": "EMMI ditunjuk sebagai penyedia alat kesehatan untuk lima paket proyek rumah sakit rujukan onkologi senilai Rp810,1 miliar, setara 1,8 kali pendapatan 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T09:56:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_EMMI_E019_c96411cc-8ec8-439b-8000-400d5708c863-20261204095618.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EMMI",
+  "tags": [
+   "EMMI",
+   "tender alat kesehatan",
+   "IsDB",
+   "Kementerian Kesehatan"
+  ],
+  "body": [
+   "PT Esa Medika Mandiri Tbk (EMMI) mengumumkan telah ditunjuk sebagai penyedia barang/jasa untuk lima paket pengadaan alat kesehatan dalam program Strengthening of National Referral Hospital on Oncology Center Project (IDN 1054) milik Kementerian Kesehatan, yang dibiayai oleh Islamic Development Bank (IsDB). Penunjukan dituangkan dalam Surat Penunjukan Penyedia Barang/Jasa (SPPBJ) yang diterbitkan pada 20 dan 28 November 2026 oleh pejabat pembuat komitmen di tiga rumah sakit rujukan nasional, yaitu RSUP Dr. Soeradji Tirtonegoro di Klaten, RSUP H. Adam Malik di Medan, dan RSUP Prof. Dr. R. D. Kandou di Manado. Penunjukan ini keluar setelah IsDB menerbitkan No Objection Letter atas hasil evaluasi penawaran EMMI.",
+   "Total nilai penawaran yang disetujui dalam kelima SPPBJ tersebut mencapai Rp810.131.000.000, atau sekitar Rp810,1 miliar, setara kira-kira 1,8 kali pendapatan EMMI sepanjang tahun 2025. Perusahaan menegaskan bahwa angka ini masih berupa nilai penawaran, bukan nilai kontrak final, karena nilai pasti untuk masing-masing paket baru akan ditetapkan dalam Surat Perjanjian terpisah. Pendapatan dari proyek ini akan diakui secara bertahap, mengikuti jadwal pengiriman, instalasi, dan serah terima (BAST) peralatan di setiap paket, bukan langsung dibukukan penuh begitu kontrak diteken.",
+   "Direktur Utama EMMI, Florian Chris Widjaja, menyebut keberhasilan mendapatkan lima paket sekaligus dalam satu program pengadaan sebagai pencapaian dengan nilai agregat terbesar sepanjang sejarah perusahaan, melanjutkan rekam jejak EMMI dalam dua proyek rumah sakit yang juga dibiayai IsDB pada tahun-tahun sebelumnya. Perusahaan menyatakan akan terus mengikuti tender pengadaan pemerintah dan program yang dibiayai lembaga keuangan pembangunan internasional untuk menjaga keberlanjutan order book-nya."
+  ],
+  "fotoAdegan": "Technicians wheeling crates of medical equipment through a hospital corridor, overcast daylight through windows",
+  "takeaway": "Laporan ini condong positif bagi EMMI karena nilai penawaran Rp810,1 miliar setara 1,8 kali pendapatan perusahaan sepanjang 2025, sebuah tambahan order book yang besar tanpa disertai sinyal negatif seperti pelepasan saham atau penambahan utang. Yang tersentuh di sini adalah pendapatan dan arus kas EMMI ke depan, karena uang dari proyek ini baru masuk secara bertahap seiring pengiriman dan instalasi alat, bukan sekaligus saat SPPBJ diterbitkan, sehingga dampaknya ke laba per saham juga akan terasa belakangan, bukan di kuartal terdekat. Penting dicatat bahwa Rp810,1 miliar ini masih nilai penawaran, bukan nilai kontrak final, sebab nilai pasti tiap paket baru ditetapkan dalam Surat Perjanjian masing-masing. Yang perlu dipantau berikutnya adalah penandatanganan Surat Perjanjian untuk kelima paket serta realisasi pengiriman dan serah terima (BAST) di tiga rumah sakit tersebut, karena dari situlah kepastian nilai kontrak dan kecepatan pengakuan pendapatan akan terlihat.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
   "slug": "harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak",
@@ -1478,8 +1651,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ANDI 11 Januari 2027: [Agenda] Ganti Direksi, Ubah Alamat",
-  "deck": "PT Andira Agro Tbk menjadwalkan RUPSLB 11 Januari 2027 untuk mengganti Direksi dan Komisaris, mengubah klasifikasi usaha, serta memindahkan alamat kantor.",
+  "title": "RUPSLB ANDI 11 Januari 2027: Agenda Ganti Direksi, [Rombak AD]",
+  "deck": "PT Andira Agro Tbk memperluas agenda RUPSLB 11 Januari 2027: perubahan Anggaran Dasar kini juga menyesuaikan seluruh AD dengan aturan OJK terbaru, bukan cuma klasifikasi usaha. Jadwal rapat tidak berubah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T13:22:55",
@@ -1489,16 +1662,17 @@ var ARTICLES = [
   "tags": [
    "ANDI",
    "RUPSLB",
-   "Andira Agro",
-   "Perubahan Direksi"
+   "Anggaran Dasar",
+   "Tata Kelola"
   ],
   "body": [
-   "PT Andira Agro Tbk (ANDI) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 11 Januari 2027, pukul 10.00 sampai 12.00 WIB, di Gedung Graha Mandiri Lantai 16 Litehub, Jalan Imam Bonjol Nomor 61, Menteng, Jakarta Pusat. Rapat ini membawa tiga agenda: perubahan susunan anggota Dewan Komisaris dan Direksi, perubahan Pasal 3 Anggaran Dasar menyangkut klasifikasi bidang usaha, serta perubahan alamat dan tempat kedudukan perseroan.",
-   "Agenda pertama adalah perubahan anggota Dewan Komisaris dan Direksi. Perseroan belum merinci nama yang akan masuk atau keluar dalam pengumuman ini, hanya mencantumkan dasar hukumnya, yaitu Pasal 11 ayat 6 dan Pasal 14 ayat 5 Anggaran Dasar Perseroan, Pasal 94 ayat 3 dan Pasal 111 ayat 3 Undang-Undang Perseroan Terbatas, serta Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten. Agenda kedua mengubah Pasal 3 Anggaran Dasar agar sesuai dengan Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025 tentang Klasifikasi Baku Lapangan Usaha Indonesia. Agenda ketiga adalah perubahan alamat dan tempat kedudukan perseroan, meski dokumen ini belum menyebutkan alamat baru yang dituju.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan 17 Desember 2026. Panggilan resmi rapat akan terbit 18 Desember 2026. Pemegang saham dapat memberi kuasa secara elektronik lewat sistem eASY.KSEI, atau mengirim surat kuasa fisik ke PT Datindo Entrycom selaku biro administrasi efek, paling lambat 6 Januari 2027. Rapat akan memakai mekanisme e-proxy dan e-voting, dengan notaris dibantu Datindo menghitung suara untuk setiap agenda."
+   "PT Andira Agro Tbk (ANDI) merevisi pengumuman Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang tetap akan digelar Senin, 11 Januari 2027. Revisi ini memperluas agenda kedua: selain mengubah Pasal 3 Anggaran Dasar soal klasifikasi bidang usaha agar sesuai Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025, agenda itu kini juga mencakup penyesuaian seluruh Anggaran Dasar Perseroan agar memenuhi Peraturan Otoritas Jasa Keuangan Nomor 14 Tahun 2025. Artinya perubahan anggaran dasar yang dibahas bukan hanya soal kategori usaha, tapi berpotensi menyentuh ketentuan lain di anggaran dasar perseroan.",
+   "Dua agenda lain tetap sama seperti pengumuman sebelumnya. Pertama, perubahan susunan Dewan Komisaris dan Direksi, dengan dasar hukum Pasal 11 ayat 6 dan Pasal 14 ayat 5 Anggaran Dasar Perseroan, Pasal 94 ayat 3 dan Pasal 111 ayat 3 Undang-Undang Perseroan Terbatas, serta Peraturan OJK Nomor 33/POJK.04/2014. Perseroan masih belum menyebutkan nama direksi atau komisaris yang akan diganti. Kedua, perubahan alamat dan tempat kedudukan perseroan, dan dokumen ini pun belum menyebutkan alamat baru yang dituju.",
+   "Jadwal penyelenggaraan juga tidak berubah. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan 17 Desember 2026. Panggilan resmi rapat akan terbit 18 Desember 2026. Pemegang saham dapat memberi kuasa secara elektronik lewat sistem eASY.KSEI, atau mengirim surat kuasa fisik asli ke PT Datindo Entrycom selaku biro administrasi efek, paling lambat 6 Januari 2027.",
+   "Rapat akan berlangsung di Gedung Graha Mandiri Lantai 16 Litehub, Jalan Imam Bonjol Nomor 61, Menteng, Jakarta Pusat, pukul 10.00 sampai 12.00 WIB, dengan mekanisme e-proxy dan e-voting. Notaris dibantu Datindo akan menghitung suara untuk setiap agenda, termasuk suara yang masuk lewat eASY.KSEI maupun yang disampaikan langsung di lokasi oleh pemegang saham yang tidak memberi kuasa elektronik."
   ],
   "fotoAdegan": "Rows of empty conference chairs around a long polished table in a high-rise meeting room, Jakarta skyline through windows",
-  "takeaway": "Pengumuman ini netral bagi fundamental ANDI, karena ketiga agenda bersifat administratif dan perseroan belum mengungkap nama direksi atau komisaris yang akan diganti, arah bisnis baru, maupun alasan pindah alamat, sehingga belum ada dampak keuangan yang bisa ditimbang dari dokumen ini. Yang pantas diperhatikan bukan laporan keuangan, melainkan tata kelola: pergantian direksi dan komisaris menentukan siapa yang mengambil keputusan strategis perseroan ke depan, sementara perubahan Pasal 3 Anggaran Dasar kadang menjadi langkah awal sebelum perseroan merapikan atau memperluas lini usahanya. Investor perlu memantau rincian calon direksi dan komisaris yang biasanya diedarkan menjelang tanggal pemanggilan rapat pada 18 Desember 2026, serta hasil keputusan RUPSLB itu sendiri pada 11 Januari 2027, karena baru di situ nama dan alasan sebenarnya akan terungkap.",
+  "takeaway": "Revisi ini tetap netral bagi ANDI, karena perluasan lingkup perubahan Anggaran Dasar maupun ketiga agenda lainnya masih bersifat administratif dan belum membawa angka keuangan yang bisa ditimbang. Tidak ada pos ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang tersentuh langsung oleh dokumen ini, sebab yang diubah hanya kerangka Anggaran Dasar dan susunan pengurus, bukan modal atau kegiatan operasional perseroan, meski pelaku pasar tetap mencermati siapa yang akan memimpin perseroan ke depan dan apakah penyesuaian Anggaran Dasar yang lebih luas ini kelak membuka ruang perubahan pada kewenangan direksi atau struktur permodalan. Yang perlu dipantau berikutnya adalah nama calon direksi dan komisaris yang biasanya baru diedarkan menjelang panggilan resmi pada 18 Desember 2026, serta hasil keputusan RUPSLB itu sendiri pada 11 Januari 2027.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -1517,9 +1691,18 @@ var ARTICLES = [
    },
    {
     "tanggal": "2027-01-11",
-    "acara": "RUPSLB ANDI membahas pergantian direksi/komisaris dan perubahan alamat"
+    "acara": "RUPSLB ANDI membahas pergantian direksi/komisaris dan perubahan Anggaran Dasar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T10:49:05",
+    "ringkas": "Agenda perubahan Anggaran Dasar RUPSLB ANDI diperluas, kini juga menyesuaikan seluruh AD dengan POJK Nomor 14/2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ANDI_E001_0ce08189-1810-426c-8f88-9470c9a9d254-20261204104906.pdf",
+    "judulIdx": "Perubahan dan Pengumuman RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-04T10:49:05"
  },
  {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
@@ -14407,8 +14590,8 @@ var ARTICLES = [
  {
   "slug": "buyback-gpra-rp40-miliar-beli-maksimal-333-3-juta-saham",
   "category": "Aksi Korporasi",
-  "title": "Buyback GPRA Rp40 Miliar: [Beli] Maksimal 333,3 Juta Saham",
-  "deck": "GPRA berencana membeli kembali maksimal 333,33 juta saham atau 7,79% saham beredar senilai hingga Rp40 miliar, periode 23 November 2026 sampai 23 Februari 2027.",
+  "title": "Buyback GPRA Rp40 Miliar: [Koreksi] Free Float Awal 26%, Bukan 28,23%",
+  "deck": "GPRA mengoreksi keterbukaan informasi buyback-nya: porsi saham publik (free float) sebelum pembelian kembali direvisi jadi 26%, dari sebelumnya tercatat 28,23%. Nilai dan jadwal buyback Rp40 miliar tidak berubah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T14:25:41",
@@ -14418,17 +14601,18 @@ var ARTICLES = [
   "tags": [
    "GPRA",
    "buyback saham",
-   "Perdana Gapura Prima",
-   "pasar modal"
+   "free float",
+   "keterbukaan informasi"
   ],
   "body": [
-   "PT Perdana Gapuraprima Tbk (GPRA) berencana membeli kembali (buyback) sahamnya sendiri sebanyak-banyaknya 333.333.333 lembar, atau 7,79 persen dari total 4.276.655.336 saham yang beredar. Dana yang dianggarkan maksimal Rp40 miliar dengan batas harga beli tertinggi Rp120 per saham. Pembelian dilakukan melalui Bursa Efek Indonesia dengan perantara Henan Putihrai Sekuritas, dalam periode 23 November 2026 sampai 23 Februari 2027.",
-   "Rencana ini merujuk pada POJK 13/2023 dan POJK 29/2023 tentang kebijakan menjaga stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan. OJK memperpanjang masa berlaku kebijakan ini melalui surat tertanggal 25 Oktober 2026, dari semula berakhir 31 Desember 2026 menjadi 30 Juni 2027. Dengan payung kebijakan itu, GPRA bisa melakukan buyback tanpa persetujuan RUPS, cukup dengan menyampaikan keterbukaan informasi ke OJK dan BEI. Manajemen menyatakan alasan buyback adalah penilaian bahwa harga saham GPRA di bursa belum mencerminkan nilai fundamental perusahaan, dan buyback ini dimaksudkan untuk menjaga stabilitas harga sahamnya.",
-   "Seluruh dana buyback berasal dari kas internal perusahaan, bukan dari pinjaman maupun sisa dana hasil penawaran umum, sehingga tidak menambah beban bunga. Berdasarkan proforma laporan keuangan interim sembilan bulan 2026, laba bersih yang dapat diatribusikan ke pemilik entitas induk tercatat Rp47,43 miliar dan tidak berubah akibat buyback ini. Nilai nominal maksimal saham yang dibeli kembali adalah Rp33,33 miliar, masih di bawah batas 20 persen modal disetor. Saham free float perusahaan per 31 Oktober 2026 sebesar 28,23 persen dari total saham tercatat, dan diperkirakan turun menjadi sekitar 20,44 persen jika seluruh saham yang dibeli berasal dari porsi free float, angka yang masih di atas batas minimum 15 persen sesuai aturan BEI."
+   "PT Perdana Gapuraprima Tbk (GPRA) mengoreksi keterbukaan informasi rencana buyback sahamnya yang terbit 23 November 2026. Koreksi ini mengubah satu data, yaitu porsi saham publik yang beredar bebas atau free float per 31 Oktober 2026, dari sebelumnya dilaporkan 28,23 persen menjadi 26 persen dari total saham tercatat. Perkiraan free float setelah buyback selesai tetap diproyeksikan sekitar 20,44 persen, masih di atas batas minimum 15 persen yang disyaratkan Bursa Efek Indonesia.",
+   "Seluruh rencana inti buyback tidak berubah. GPRA tetap berencana membeli kembali sebanyak-banyaknya 333.333.333 saham, atau 7,79 persen dari total 4.276.655.336 saham yang beredar, dengan dana maksimal Rp40 miliar dan batas harga beli Rp120 per saham. Pembelian dilakukan lewat Bursa Efek Indonesia dengan perantara Henan Putihrai Sekuritas, dalam periode 23 November 2026 sampai 23 Februari 2027.",
+   "Dasar hukum rencana ini juga tetap sama, yakni POJK 13/2023 dan POJK 29/2023 tentang kebijakan menjaga stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan. OJK memperpanjang masa berlaku kebijakan ini melalui surat tertanggal 25 Oktober 2026, dari semula berakhir 31 Desember 2026 menjadi 30 Juni 2027, sehingga GPRA bisa melakukan buyback tanpa persetujuan RUPS, cukup dengan menyampaikan keterbukaan informasi ke OJK dan BEI.",
+   "Dana buyback tetap berasal seluruhnya dari kas internal perusahaan, bukan dari pinjaman maupun sisa dana hasil penawaran umum, sehingga tidak menambah beban bunga. Berdasarkan laporan keuangan interim sembilan bulan 2026, laba bersih yang dapat diatribusikan ke pemilik entitas induk tercatat Rp47,43 miliar dan tidak berubah akibat buyback ini. Nilai nominal maksimal saham yang dibeli kembali adalah Rp33,33 miliar, masih di bawah batas 20 persen modal disetor."
   ],
   "fotoAdegan": "Construction workers on scaffolding at a mid-rise residential building site in Jakarta, midday sunlight, no signage visible.",
-  "takeaway": "Rencana buyback ini condong positif bagi GPRA karena perusahaan memakai kas sendiri, tanpa utang, untuk membeli kembali saham dalam porsi yang cukup besar, hampir 8 persen dari total saham beredar, di tengah penilaian manajemen bahwa harga sahamnya di bursa belum mencerminkan nilai sebenarnya. Aksi ini menyentuh jumlah saham beredar, yang bisa berkurang hingga 333 juta lembar sehingga laba perusahaan nantinya dibagi ke saham yang lebih sedikit dan berpotensi mendongkrak laba per saham bagi investor yang bertahan, sekaligus menyentuh kas perusahaan yang berkurang sampai Rp40 miliar untuk mendanai pembelian ini. Karena sumber dananya kas internal, bukan pinjaman, beban bunga perusahaan tidak ikut bertambah. Yang perlu dipantau berikutnya adalah berakhirnya periode pembelian pada 23 Februari 2027, saat GPRA mesti melaporkan realisasi buyback, yakni berapa saham yang benar-benar terbeli dan berapa dana yang terpakai, karena angka dan harga di atas baru batas maksimal, bukan kepastian.",
-  "sentimen": "positif",
+  "takeaway": "Koreksi ini sendiri netral bagi GPRA, karena hanya memperbaiki satu angka dasar, yaitu porsi saham publik sebelum buyback, tanpa mengubah nilai dana, harga, atau jadwal pembelian yang sudah diumumkan sebelumnya. Yang tersentuh adalah data free float, yakni porsi saham perusahaan yang beredar bebas di tangan publik dan tidak dikuasai pemegang saham pengendali, karena angka ini menentukan apakah saham GPRA masih cukup likuid diperdagangkan setelah buyback sesuai aturan BEI. Menariknya, meski titik awalnya direvisi dari 28,23 persen menjadi 26 persen, proyeksi free float akhir setelah buyback tetap sama di sekitar 20,44 persen, jadi kesimpulan soal kepatuhan terhadap batas minimum 15 persen tidak berubah. Secara keseluruhan rangkaian rencana buyback ini tetap condong positif, karena dibiayai kas internal tanpa utang untuk membeli kembali hampir 8 persen saham beredar di tengah penilaian manajemen bahwa harganya di bursa belum mencerminkan nilai fundamental. Yang perlu dipantau berikutnya adalah berakhirnya periode pembelian pada 23 Februari 2027, saat GPRA wajib melaporkan realisasi buyback, yakni berapa saham yang benar-benar terbeli dan berapa dana yang terpakai.",
+  "sentimen": "netral",
   "peristiwa": "buyback",
   "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
   "jadwal": [
@@ -14444,7 +14628,16 @@ var ARTICLES = [
     "tanggal": "2027-02-23",
     "acara": "Akhir periode pelaksanaan buyback saham"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T11:23:56",
+    "ringkas": "GPRA mengoreksi data free float awal sebelum buyback jadi 26%, dari sebelumnya dilaporkan 28,23%; proyeksi akhir tetap sekitar 20,44%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b-20261204112359.pdf",
+    "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-04T11:23:56"
  },
  {
   "slug": "ades-presiden-komisaris-mundur-efektif-usai-rupslb-16-des",
@@ -45065,8 +45258,8 @@ var ARTICLES = [
  {
   "slug": "pyfa-terbitkan-obligasi-rp650-miliar-di-tengah-rugi-besar",
   "category": "Aksi Korporasi",
-  "title": "Obligasi PYFA Rp650 Miliar, [Penawaran] Resmi Dibuka 3 Desember",
-  "deck": "PYFA menerbitkan prospektus obligasi Tahap II Rp650 miliar, menjadwalkan ulang penawaran mulai 3 Desember 2026, dan mengungkap sebagian dana dipakai melunasi utang anak usaha ke HSBC.",
+  "title": "Obligasi PYFA Rp615 Miliar Terbit, [Seri B] Naik Jadi Rp197 Miliar",
+  "deck": "Penawaran Obligasi Berkelanjutan II Tahap II PYFA resmi ditutup senilai Rp615 miliar, mendekati batas maksimal Rp650 miliar, dengan porsi Seri B naik dari Rp100 miliar menjadi Rp197 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T23:47:00",
@@ -45075,18 +45268,18 @@ var ARTICLES = [
   "emiten": "PYFA",
   "tags": [
    "PYFA",
-   "obligasi",
+   "obligasi korporasi",
    "Pyridam Farma",
-   "utang"
+   "pasar obligasi"
   ],
   "body": [
-   "PT Pyridam Farma Tbk (PYFA) menyampaikan prospektus sekaligus tambahan informasi dan perbaikan atas Informasi Tambahan Ringkas untuk Obligasi Berkelanjutan II Tahap II Tahun 2026, setelah mendapat persetujuan Otoritas Jasa Keuangan. Dokumen ini mengubah jadwal penawaran yang sebelumnya diumumkan 4 November 2026: masa penawaran umum kini dimulai 3 Desember 2026, penjatahan pada 4 Desember, distribusi obligasi secara elektronik sekaligus pengembalian uang pemesanan pada 7 Desember, dan pencatatan di Bursa Efek Indonesia pada 8 Desember 2026, mundur sekitar sepekan dari rencana awal.",
-   "Dokumen ini juga mengungkap untuk pertama kalinya rincian penggunaan dana. Dari porsi Rp518 miliar yang dijamin penuh, sekitar Rp98,8 miliar (setara AU$7,75 juta) akan dipakai membayar sebagian utang anak usaha PYFA di Australia, Pyfa Australia Pty Ltd (PAPL), kepada The Hongkong and Shanghai Banking Corporation Limited cabang Singapura (HSBC). Dana itu disalurkan berjenjang: PYFA memberi pinjaman pemegang saham yang bisa dikonversi jadi saham kepada Pyfa Health Singapore Pte Ltd (PHSG, dimiliki 99,99 persen oleh PYFA), lalu PHSG meneruskannya dengan skema serupa kepada PAPL. Kedua pinjaman berjenjang ini berbunga 10 persen per tahun dan wajib dilunasi paling lambat tiga tahun sejak pencairan.",
-   "Penawaran Tahap II ini tetap menawarkan obligasi dengan pokok sebanyak-banyaknya Rp650 miliar, bagian dari program Obligasi Berkelanjutan II senilai total Rp1,5 triliun setelah Tahap I sebesar Rp420 miliar diterbitkan pada 2025. Rp518 miliar di antaranya dijamin dengan skema kesanggupan penuh, terbagi Seri A Rp418 miliar berbunga tetap 10 persen per tahun bertenor tiga tahun yang kini jatuh tempo 7 Desember 2029, dan Seri B Rp100 miliar berbunga tetap 10,5 persen per tahun bertenor lima tahun jatuh tempo 7 Desember 2031. Sisa Rp132 miliar hanya dijamin dengan skema kesanggupan terbaik, sehingga tidak wajib diterbitkan seluruhnya jika tidak terjual penuh. Obligasi ini mendapat peringkat irA- (Single A Minus) dari PT Kredit Rating Indonesia, yang ditegaskan kembali pada 23 September 2026, dengan penjamin pelaksana emisi PT Aldiracita Sekuritas Indonesia dan PT Sinarmas Sekuritas, serta PT Bank KB Indonesia Tbk sebagai wali amanat.",
-   "Penerbitan obligasi ini berlangsung tak lama setelah PYFA melaporkan rugi Rp338,7 miliar, dengan kenaikan kas perusahaan saat itu berasal dari utang baru, bukan dari kinerja operasional. Tambahan utang berbunga tetap hingga Rp650 miliar ini, yang sebagian ternyata diteruskan lagi untuk menutup utang anak usaha di luar negeri, menambah beban bunga yang harus dibayar PYFA setiap tiga bulan selama bertahun-tahun ke depan."
+   "PT Pyridam Farma Tbk (PYFA) menyampaikan bahwa penawaran umum Obligasi Berkelanjutan II Tahap II Tahun 2026 resmi ditutup dengan total pokok obligasi yang diterbitkan sebesar Rp615 miliar, sedikit di bawah batas maksimal Rp650 miliar yang direncanakan semula. Seri A tetap sebesar Rp418 miliar dengan bunga tetap 10 persen per tahun bertenor tiga tahun, sementara Seri B naik dari jumlah minimum yang dijamin penuh sebesar Rp100 miliar menjadi Rp197 miliar dengan bunga tetap 10,5 persen per tahun bertenor lima tahun, menyerap sebagian dari porsi Rp132 miliar yang sebelumnya hanya dijamin dengan skema kesanggupan terbaik.",
+   "Dokumen tertanggal 4 Desember 2026 ini juga merinci porsi penjaminan emisi: PT Sinarmas Sekuritas menanggung Rp558 miliar atau 90,73 persen dari total obligasi, terdiri dari Rp361 miliar di Seri A dan seluruh Rp197 miliar di Seri B, sementara PT Aldiracita Sekuritas Indonesia menanggung sisanya sebesar Rp57 miliar atau 9,27 persen, seluruhnya di Seri A. Pembayaran bunga pertama dijadwalkan 7 Maret 2027, dengan jatuh tempo akhir Seri A pada 7 Desember 2029 dan Seri B pada 7 Desember 2031, tidak berubah dari rencana sebelumnya.",
+   "Seperti sudah diungkap dalam prospektus sebelumnya, sekitar Rp98,8 miliar dari dana yang terkumpul akan dipakai membayar sebagian utang anak usaha PYFA di Australia, Pyfa Health Singapore Pte Ltd (PHSG) dan Pyfa Australia Pty Ltd (PAPL), kepada The Hongkong and Shanghai Banking Corporation Limited cabang Singapura (HSBC), melalui rantai pinjaman berjenjang berbunga 10 persen per tahun yang bisa dikonversi menjadi saham anak usaha tersebut. Penerbitan obligasi ini berlangsung tak lama setelah PYFA melaporkan rugi Rp338,7 miliar, sehingga tambahan utang berbunga tetap ini menambah beban yang harus dibayar perusahaan setiap tiga bulan selama bertahun-tahun ke depan.",
+   "Obligasi ini dicatatkan di Bursa Efek Indonesia pada 8 Desember 2026, dengan PT Bank KB Indonesia Tbk sebagai wali amanat dan peringkat irA- (Single A Minus) dari PT Kredit Rating Indonesia yang ditegaskan kembali pada 23 September 2026."
   ],
   "fotoAdegan": "Pharmaceutical factory workers in blue uniforms inspecting rows of medicine vials on a production line, bright industrial lighting",
-  "takeaway": "Laporan ini tetap condong negatif bagi PYFA, sebab penjelasan penggunaan dana justru memperlihatkan bahwa sebagian hasil obligasi, sekitar Rp98,8 miliar, bukan untuk memperkuat bisnis utama di Indonesia melainkan untuk membantu anak usaha di Australia melunasi sebagian utangnya ke HSBC lewat rantai pinjaman internal berbunga 10 persen per tahun. Pos yang tersentuh adalah beban bunga dan utang perusahaan, karena dana yang terkumpul lewat obligasi publik dipakai lagi untuk menutup utang bank di entitas lain, sehingga PYFA menanggung bunga dari dua arah sekaligus, yaitu kepada pemegang obligasi dan dari pinjaman berjenjang ke anak usahanya sendiri. Pinjaman berjenjang ini juga berbentuk convertible loan, pinjaman yang bisa diubah jadi saham, artinya PYFA sewaktu-waktu bisa memilih menerima pembayaran tunai atau mengambil saham anak usahanya sebagai ganti, sehingga struktur kepemilikannya di luar negeri bisa berubah di kemudian hari. Yang perlu dipantau berikutnya adalah tahapan yang sudah mundur dari jadwal semula, yaitu masa penawaran yang kini dimulai 3 Desember 2026, penjatahan 4 Desember, tanggal emisi dan pencatatan di bursa pada 7 dan 8 Desember 2026, serta apakah porsi Rp132 miliar yang hanya dijamin skema upaya terbaik benar-benar terjual penuh.",
+  "takeaway": "Laporan ini tetap condong negatif bagi PYFA, karena hasil akhir penawaran menambah utang berbunga tetap Rp615 miliar ke buku perusahaan yang masih merugi, meski kenaikan Seri B dari jumlah minimum terjamin Rp100 miliar menjadi Rp197 miliar menunjukkan permintaan pasar yang tidak terlalu lemah. Pos yang tersentuh adalah beban bunga, karena bunga tetap 10 persen untuk Seri A dan 10,5 persen untuk Seri B ini wajib dibayar setiap tiga bulan selama tiga dan lima tahun, sekaligus utang jangka panjang perusahaan yang kini resmi bertambah Rp615 miliar sejak tanggal emisi. Yang perlu dipantau berikutnya adalah pembayaran bunga obligasi pertama pada 7 Maret 2027, serta realisasi penyaluran sebagian dana ke anak usaha PAPL di Australia untuk melunasi utang ke HSBC sebagaimana sudah diungkap sebelumnya.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -45094,9 +45287,15 @@ var ARTICLES = [
     "ringkas": "Prospektus PYFA ungkap jadwal baru penawaran 3-8 Desember dan dana obligasi dipakai melunasi utang anak usaha ke HSBC.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PYFA_E021_ec78b157-1653-455b-a692-9d9ad662f4f8-20261203145854.pdf",
     "judulIdx": "Penyampaian Prospektus dan / atau Term SheetPenawaran Umum Berkelanjutan Obligasi Berkelanjutan II Pyridam Farma Tahap II Tahun 2026"
+   },
+   {
+    "tanggal": "2026-12-04T11:39:37",
+    "ringkas": "Penawaran obligasi PYFA Tahap II rampung di Rp615 miliar, Seri B naik dari Rp100 miliar menjadi Rp197 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PYFA_E021_c0a20b0b-9f05-4c2c-a66e-8c8170eda4e3-20261204113939.pdf",
+    "judulIdx": "Penyampaian Prospektus dan / atau Term SheetPenawaran Umum Berkelanjutan Obligasi Berkelanjutan II Pyridam Farma Tahap II Tahun 2026"
    }
   ],
-  "diperbarui": "2026-12-03T14:58:53",
+  "diperbarui": "2026-12-04T11:39:37",
   "jadwal": [
    {
     "tanggal": "2026-12-03",

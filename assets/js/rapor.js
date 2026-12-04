@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-03T23:49:40.580+07:00",
+ "diperbarui": "2026-12-05T05:11:13.461+07:00",
  "entri": [
+  {
+   "id": "2026-12-04-3",
+   "edisi": "2026-12-04",
+   "benang": "Tekanan Rupiah Terasa di Bawah, Belum di Data Inflasi",
+   "klaim": "Tekanan rupiah yang untuk sekarang masih bersifat sektoral akan mulai menyebar lebih luas ke angka inflasi agregat nasional.",
+   "penanda": "Data inflasi Desember yang dirilis BPS",
+   "tenggat": "2027-01-15",
+   "tenggatLabel": "data inflasi Desember yang dirilis BPS awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-04-2",
+   "edisi": "2026-12-04",
+   "benang": "RI Buka Banyak Jalur Pasar Ekspor Sekaligus",
+   "klaim": "Momentum diversifikasi pasar ekspor Indonesia lewat banyak jalur sekaligus akan berlanjut, sejalan dengan tren surplus dagang yang naik enam periode berturut-turut.",
+   "penanda": "Rilis neraca dagang November dari BPS",
+   "tenggat": "2027-01-15",
+   "tenggatLabel": "rilis neraca dagang November dari BPS awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-04-1",
+   "edisi": "2026-12-04",
+   "benang": "Emiten Kecil Kian Pilih Keluar dari Bursa",
+   "klaim": "Gelombang delisting dan go private pada emiten kecil akan terus berlanjut ke emiten-emiten kecil lain.",
+   "penanda": "Hasil RUPSLB SMCB 8 Desember serta RUPSLB IGAR 9 Desember",
+   "tenggat": "2026-12-09",
+   "tenggatLabel": "hasil RUPSLB SMCB 8 Desember serta IGAR 9 Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-03-3",
    "edisi": "2026-12-03",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "pmyvPAlO_9g",
+  "title": "Kadin DKI Jakarta Beri Penghargaan ke 30 Perusahaan",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Kadin DKI Jakarta memberikan penghargaan kepada sekitar 30 perusahaan yang lolos seleksi Kadin DKI Jakarta Award 2026 atas kinerja yang produktif dan berdampak.",
+  "takeaway": "Ajang ini memberi gambaran pelaku usaha di Jakarta yang dinilai berkinerja baik, relevan bagi pembaca yang mengikuti dinamika dunia bisnis ibu kota.",
+  "terbit": "2026-12-04T01:32:10+00:00"
+ },
+ {
   "id": "STPbvers8-Q",
   "title": "Perang AS-Iran Guncang Ekonomi Global, Dua Negara Jatuh ke Resesi",
   "category": "Global",

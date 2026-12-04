@@ -5,6 +5,55 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-kedelai-naik-25-kppu-pantau-pasokan-tahu-tempe-bandung",
+  "category": "UMKM",
+  "title": "Harga Kedelai [Naik] 25%, KPPU Pantau Pasokan Tahu-Tempe Bandung",
+  "deck": "KPPU turun ke sentra produksi tahu di Sukahaji, Bandung, setelah harga kedelai impor naik 25 persen dalam empat bulan menjadi Rp12.000 per kilogram.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "kedelai",
+   "tahu tempe",
+   "KPPU",
+   "Jawa Barat"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-kenaikan-harga-kedelai-dan-pasokan-tahu-tempe",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama",
+  "category": "Bisnis",
+  "title": "JAFF Market 2026 Dibuka, [Amar Bank] Jadi Sponsor Utama",
+  "deck": "Pasar industri JAFF Market edisi ketiga dibuka di Jogja Expo Center, 28-30 November 2026, mempertemukan pembuat film, pemilik IP, dan mitra bisnis dari dalam dan luar negeri, disponsori Amar Bank.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama.jpg",
+  "imageV": "mx8fvjqc",
+  "tags": [
+   "JAFF Market",
+   "industri film",
+   "Amar Bank",
+   "Yogyakarta"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481856-jaff-market-2026-powered-by-amar-bank-dibuka-penghubung-industri-film-indonesia"
+ },
+ {
+  "slug": "harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] ke Rp2.525.000, Buyback Melonjak",
+  "deck": "Harga emas Antam naik Rp20.000 menjadi Rp2.525.000 per gram, sementara harga buyback melonjak Rp53.000 ke Rp2.224.000 per gram.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak.jpg",
+  "imageV": "mx8fvjur",
+  "tags": [
+   "emas antam",
+   "harga emas antam",
+   "buyback"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481871-harga-emas-antam-hari-ini-4-desember-2026-rp2525000-per-gram-buyback-melonjak"
+ },
+ {
   "slug": "suspensi-smcb-4-desember-delisting-saham-dihentikan-seluruh-pasar",
   "category": "Aksi Korporasi",
   "title": "Suspensi SMCB 4 Desember: [Delisting] Saham Dihentikan Seluruh Pasar",
@@ -3220,7 +3269,7 @@ var ARTICLES = [
   "title": "BI dan Kemendag Perpanjang MoU UMKM, Insentif Bank [Naik] jadi 3%",
   "deck": "BI dan Kemendag memperbarui MoU dukungan UMKM untuk lima tahun, sementara insentif likuiditas bank penyalur kredit UMKM naik jadi 3 persen dari simpanan nasabah mulai 1 Desember 2026.",
   "date": "30 November 2026",
-  "image": "assets/img/batik-umkm.jpg",
+  "image": "assets/img/kopi-roasting.jpg",
   "tags": [
    "UMKM",
    "Bank Indonesia",
@@ -6460,54 +6509,6 @@ var ARTICLES = [
    "KB Bukopin Finance"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BBKP_E003_c94a1536-cd1f-4132-8716-9b2889cf5088-20261125152749.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dmmx-direktur-niko-navea-aquino-mundur-keputusan-di-rups",
-  "category": "Aksi Korporasi",
-  "title": "DMMX: Direktur Niko Navea Aquino [Mundur], Keputusan di RUPS",
-  "deck": "Direktur PT Digital Mediatama Maxima Tbk, Niko Navea Aquino, mengajukan pengunduran diri efektif 20 November 2026. Keputusan final menunggu RUPS terdekat.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMMX",
-   "pengunduran diri direksi",
-   "Digital Mediatama Maxima",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_DMMX_E019_ff0a84d3-5516-4dc1-abb4-6d76ad5795b9-20261125152615.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-smma-laba-9-bulan-rp2-33-triliun-roe-10-81",
-  "category": "Aksi Korporasi",
-  "title": "[Public Expose] SMMA: Laba 9 Bulan Rp2,33 Triliun, ROE 10,81%",
-  "deck": "Materi Public Expose Tahunan 2026 SMMA menunjukkan laba sembilan bulan ke SMMA naik jadi Rp2,33 triliun, dengan ROE melonjak dari 2,44 persen ke 10,81 persen.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMMA",
-   "Public Expose",
-   "Sinar Mas Multiartha",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_SMMA_E003_cb31c214-7bd4-402c-8411-337de804ba11-20261125152515.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inet-akun-jual-29-87-saham-ke-cni-pengendali-tak-berubah",
-  "category": "Aksi Korporasi",
-  "title": "INET: AKUN Jual 29,87% Saham ke CNI, [Pengendali] Tak Berubah",
-  "deck": "AKUN melepas 29,87 persen saham INET ke CNI senilai Rp2,01 triliun, namun status pengendali tak berubah karena selisih kepemilikan hanya 0,02 persen.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INET",
-   "AKUN",
-   "CNI",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_INET_E023A_573c6595-d382-40b1-8dde-94cf1599352c-20261125150546.pdf",
   "sourceLabel": "IDX"
  }
 ];

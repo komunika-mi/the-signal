@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "pmyvPAlO_9g",
+  "title": "Kadin DKI Jakarta Beri Penghargaan ke 30 Perusahaan",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Kadin DKI Jakarta memberikan penghargaan kepada sekitar 30 perusahaan yang lolos seleksi Kadin DKI Jakarta Award 2026 atas kinerja yang produktif dan berdampak.",
+  "takeaway": "Ajang ini memberi gambaran pelaku usaha di Jakarta yang dinilai berkinerja baik, relevan bagi pembaca yang mengikuti dinamika dunia bisnis ibu kota."
+ },
+ {
   "id": "STPbvers8-Q",
   "title": "Perang AS-Iran Guncang Ekonomi Global, Dua Negara Jatuh ke Resesi",
   "category": "Global",
@@ -469,14 +477,6 @@ var VIDEOS = [
  },
  {
   "id": "bNB5BRKYmZM",
-  "title": "Komisi VI DPR Gelar RDP Bersama Danantara",
-  "category": "BUMN",
-  "program": "Kabar Merah Putih",
-  "summary": "Komisi VI DPR RI menggelar rapat bersama Danantara membahas RKAP 2027 dan evaluasi kinerja BUMN. Danantara memproyeksikan laba Rp332,4 triliun pada akhir 2026.",
-  "takeaway": "Relevan bagi pembaca karena menyangkut kinerja holding investasi BUMN yang mengelola aset negara dalam jumlah besar."
- },
- {
-  "id": "oqAcPemHSmc",
   "title": "Komisi VI DPR Gelar RDP Bersama Danantara",
   "category": "BUMN",
   "program": "Kabar Merah Putih",

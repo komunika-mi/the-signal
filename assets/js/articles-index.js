@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-cfin-rp38-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim CFIN Rp38 per Saham, [Cair] 22 Desember",
+  "deck": "CFIN akan membagikan dividen interim Rp151,4 miliar atau Rp38 per saham, dibayarkan 22 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CFIN",
+   "dividen interim",
+   "Clipan Finance",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CFIN_E007_62764691-6939-4ef2-8b40-752e33dcdca4-20261204232027.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harbolnas-2026-targetkan-transaksi-rp40-triliun",
   "category": "Bisnis",
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
@@ -55,6 +71,54 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kaqi-jawab-permintaan-bursa-laba-naik-84-pendapatan-turun-9-7",
+  "category": "Aksi Korporasi",
+  "title": "KAQI Jawab Permintaan Bursa: [Laba] Naik 84% Pendapatan Turun 9,7%",
+  "deck": "Jawaban KAQI atas permintaan penjelasan BEI mengungkap laba bersih naik 84,05% ke Rp11,75 miliar meski pendapatan turun 9,74%, didorong pergeseran ke sistem konsinyasi suku cadang.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KAQI",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan",
+   "Ekspansi Cabang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_KAQI_E023A_9c9feb90-097e-4acf-9ebc-70404acf3ec1-20261204223449.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tebe-bayar-rp89-95-miliar-pkkprl-untuk-ekspansi-pelabuhan",
+  "category": "Aksi Korporasi",
+  "title": "TEBE Bayar Rp89,95 Miliar PKKPRL untuk [Ekspansi] Pelabuhan",
+  "deck": "Anak usaha TEBE, PT Pelabuhan Talenta Bumi, membayar tagihan PKKPRL Rp89,95 miliar untuk konsesi pelabuhan baru di Muara Jawa, Kalimantan Timur.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TEBE",
+   "PT Pelabuhan Talenta Bumi",
+   "PKKPRL",
+   "konsesi pelabuhan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TEBE_E019_ef502306-32f5-4eb5-a516-e6b8790de5b3-20261204220757.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-ii-mbma-rencana-tambah-saham-baru-maksimal-10",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD II MBMA: [Rencana] Tambah Saham Baru Maksimal 10%",
+  "deck": "MBMA merilis tambahan kedua keterbukaan informasi soal rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD II) hingga 10,79 miliar saham, maksimal 10% dari modal disetor.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MBMA",
+   "PMTHMETD II",
+   "Private Placement",
+   "Merdeka Battery Materials"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MBMA_E019_3f1b0691-f80f-47a0-8115-fd1caa87bedd-20261204220209.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
@@ -428,6 +492,22 @@ var ARTICLES = [
    "OJK"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASJT_E023A_0e705e84-5dd2-4325-85f1-12dd13b2dd10-20261204170626.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "volatilitas-saham-cent-4-desember-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham CENT 4 Desember: [Tak Ada] Informasi Material Baru",
+  "deck": "CENT menjawab permintaan penjelasan BEI atas volatilitas harga sahamnya, menegaskan tak ada informasi material baru dan pemegang saham utama tak berencana mengubah kepemilikan.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CENT",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CENT_E023A_10d78e4c-68b1-425e-bc29-132005bb55da-20261204170538.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6433,87 +6513,6 @@ var ARTICLES = [
    "dana IPO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_SOLA_E023A_6f90aad9-ac72-40dd-932d-084617e319d7-20261126180352.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rgas-peroleh-sp3mk-pertamina-rp72-68-miliar-kontrak-2-zona-lpg",
-  "category": "Aksi Korporasi",
-  "title": "RGAS Peroleh SP3MK Pertamina Rp72,68 Miliar: [Kontrak] 2 Zona LPG",
-  "deck": "RGAS kantongi dua SP3MK dari Pertamina Patra Niaga senilai total Rp72,68 miliar, setara 69,95 persen ekuitas, untuk distribusi LPG ke petani di dua zona.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RGAS",
-   "SP3MK",
-   "Pertamina Patra Niaga",
-   "LPG"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_RGAS_E019_1b290731-65cf-4caa-95f7-e45de3af76ad-20261126175245.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pbrx-tanggapi-bei-owk-rp97-saham-26-24-miliar-saham-baru",
-  "category": "Aksi Korporasi",
-  "title": "PBRX Tanggapi BEI: [OWK] Rp97/Saham, 26,24 Miliar Saham Baru",
-  "deck": "Pan Brothers menjelaskan ke BEI bahwa utang yang dikonversi jadi obligasi wajib konversi turun tipis ke US$156,27 juta, menghasilkan maksimal 26,24 miliar saham baru di harga Rp97 per saham.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PBRX",
-   "Pan Brothers",
-   "obligasi wajib konversi",
-   "PKPU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_PBRX_E019_3177d3c1-74da-4dec-a4d0-80d71f9ea666-20261126174055.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "menuju-oecd-airlangga-libatkan-dunia-usaha-dan-pekerja",
-  "category": "Global",
-  "title": "Menuju [OECD], Airlangga Libatkan Dunia Usaha dan Pekerja",
-  "deck": "Proses aksesi Indonesia ke OECD masuk tahap penilaian teknis, dan pemerintah memperluas pelibatan dunia usaha, akademisi, serikat pekerja, serta masyarakat sipil untuk mengamankannya.",
-  "date": "26 November 2026",
-  "image": "assets/img/menuju-oecd-airlangga-libatkan-dunia-usaha-dan-pekerja.jpg",
-  "imageV": "mwxip0y6",
-  "tags": [
-   "OECD",
-   "Airlangga Hartarto",
-   "Kemenko Perekonomian",
-   "aksesi OECD"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480499-airlangga-perkuat-kolaborasi-lintas-sektor-untuk-dukung-aksesi-indonesia-ke-oecd"
- },
- {
-  "slug": "dividen-interim-amp-rp1-34-triliun-tapg-terima-94-93",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim AMP Rp1,34 Triliun: TAPG [Terima] 94,93%",
-  "deck": "AMP, anak usaha yang 94,93% sahamnya dimiliki TAPG, membagikan dividen interim Rp1,34 triliun pada 25 November 2026; bagian TAPG diperkirakan sekitar Rp1,27 triliun.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAPG",
-   "dividen interim",
-   "transaksi afiliasi",
-   "AMP"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_TAPG_E019_b7f040ac-d933-426d-b880-4e80478452ba-20261126172128.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bei-minta-penjelasan-volatilitas-saham-humi-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "BEI Minta Penjelasan Volatilitas Saham HUMI: [Tak Ada] Info Material",
-  "deck": "HUMI menjawab surat BEI 20 November 2026 soal volatilitas transaksi sahamnya: perseroan tidak mengetahui informasi material dan tak ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HUMI",
-   "BEI",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_HUMI_E019_17a92c4f-fed2-4387-9e6d-2d2f6cfa1afc-20261126165816.pdf",
   "sourceLabel": "IDX"
  }
 ];

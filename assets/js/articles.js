@@ -3,6 +3,56 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-cfin-rp38-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim CFIN Rp38 per Saham, [Cair] 22 Desember",
+  "deck": "CFIN akan membagikan dividen interim Rp151,4 miliar atau Rp38 per saham, dibayarkan 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T23:20:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CFIN_E007_62764691-6939-4ef2-8b40-752e33dcdca4-20261204232027.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CFIN",
+  "tags": [
+   "CFIN",
+   "dividen interim",
+   "Clipan Finance",
+   "pasar modal"
+  ],
+  "body": [
+   "Clipan Finance Indonesia Tbk (CFIN) akan membagikan dividen tunai interim sebesar Rp151.411.777.366, atau Rp38 per saham, kepada pemegang saham. Keputusan ini diambil dalam rapat Direksi pada 4 Desember 2026 yang telah disetujui Dewan Komisaris, dengan mengacu pada laporan keuangan kuartal ketiga yang berakhir 30 September 2026. Dividen dijadwalkan cair pada 22 Desember 2026.",
+   "Bagi investor yang ingin mendapatkan dividen ini, saham CFIN harus sudah dimiliki paling lambat pada tanggal cum dividen, yaitu 14 Desember 2026 di pasar reguler dan negosiasi, atau 16 Desember 2026 di pasar tunai. Setelah tanggal tersebut, yakni mulai 15 Desember di pasar reguler dan negosiasi serta 17 Desember di pasar tunai, saham yang diperjualbelikan sudah tidak lagi membawa hak dividen. Daftar pemegang saham yang berhak menerima dividen ditutup pada 16 Desember 2026 pukul 16.00 WIB. Pemegang saham yang sahamnya berada dalam penitipan kolektif KSEI akan menerima dividen otomatis lewat rekening dana nasabah di perusahaan efek atau bank kustodian, sementara pemegang saham di luar penitipan kolektif yang ingin dividennya ditransfer ke rekening bank harus mendaftarkan nama bank dan nomor rekeningnya ke biro administrasi efek, PT Raya Saham Registra, paling lambat 16 Desember 2026.",
+   "Dasar pembagian dividen ini adalah laba bersih yang diatribusikan ke pemilik perusahaan sebesar Rp153.648.223.034 untuk periode sembilan bulan hingga September 2026. Perseroan juga mencatat saldo laba ditahan yang tidak dibatasi penggunaannya sebesar Rp4,33 triliun dan total ekuitas Rp5,74 triliun. Dividen tunai ini akan dikenakan pajak sesuai aturan yang berlaku, dengan pengecualian bagi pemegang saham badan dalam negeri serta pemegang saham individu dalam negeri yang menginvestasikan kembali dividennya di dalam negeri."
+  ],
+  "fotoAdegan": "Rows of used cars parked at a vehicle dealership lot, a salesperson walking between them under bright midday sun.",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham karena Perseroan membagikan dividen tunai yang nilainya mendekati seluruh laba bersih sembilan bulan, pertanda arus kas dari bisnis pembiayaan CFIN cukup sehat untuk langsung dibagikan ke investor. Dividen sebesar Rp151,4 miliar ini memang akan mengurangi ekuitas, yaitu dana milik pemegang saham yang tertanam di perusahaan, tetapi porsinya hanya sekitar 2,6 persen dari total ekuitas Rp5,74 triliun sehingga dampaknya kecil terhadap permodalan. Yang perlu dicermati, karena dividen yang dibagikan hampir menyamai seluruh laba sembilan bulan, hanya sedikit laba periode ini yang tersisa untuk ditahan sebagai modal kerja atau ekspansi pembiayaan baru. Investor yang ingin memastikan haknya atas dividen perlu mengecek kepemilikan sahamnya sebelum tanggal cum dividen 14 Desember 2026 di pasar reguler, dan memantau pencairan dana pada tanggal pembayaran 22 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Cum dividen di pasar tunai dan tanggal DPS"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Tanggal pembayaran dividen tunai"
+   }
+  ]
+ },
+ {
   "slug": "harbolnas-2026-targetkan-transaksi-rp40-triliun",
   "category": "Bisnis",
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
@@ -85,6 +135,87 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah konkret ada dua: Kemendag menaikkan target transaksi Harbolnas jadi Rp40 triliun, naik 5 sampai 10 persen dari tahun lalu, dan untuk pertama kali memperluas ajang ini dari sekadar diskon barang ke jasa seperti tiket perjalanan, transportasi, dan hiburan digital. Pihak yang langsung kena dampak adalah UMKM dan lebih dari 1.200 pelaku usaha yang sudah mendaftar, juga platform digital yang kini diwajibkan Permendag Nomor 19 Tahun 2026 menyediakan laman khusus produk dalam negeri. Ada dua kemungkinan arah dari sini. Kalau tren yang disebut Menko Airlangga, yaitu total transaksi ekonomi digital yang diperkirakan tumbuh 16 persen dan penjualan produk kebutuhan sehari-hari secara online yang naik dari Rp48 triliun jadi Rp129 triliun dalam tiga tahun, terus berlanjut, target Rp40 triliun itu masuk akal tercapai. Tapi kewajiban laman produk lokal itu sejauh ini baru berjalan di satu platform lewat Program Pilihan Busan, jadi belum jelas apakah aturan ini bakal merata di semua platform begitu Harbolnas mulai 10 Desember, atau masih sebatas proyek percontohan. Kejelasannya baru akan terlihat dari hasil realisasi transaksi yang biasanya diumumkan setelah Harbolnas usai pada 16 Desember, dan dari apakah platform lain menyusul menyediakan laman serupa.",
   "imageV": "mx96dyii"
+ },
+ {
+  "slug": "kaqi-jawab-permintaan-bursa-laba-naik-84-pendapatan-turun-9-7",
+  "category": "Aksi Korporasi",
+  "title": "KAQI Jawab Permintaan Bursa: [Laba] Naik 84% Pendapatan Turun 9,7%",
+  "deck": "Jawaban KAQI atas permintaan penjelasan BEI mengungkap laba bersih naik 84,05% ke Rp11,75 miliar meski pendapatan turun 9,74%, didorong pergeseran ke sistem konsinyasi suku cadang.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T22:34:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_KAQI_E023A_9c9feb90-097e-4acf-9ebc-70404acf3ec1-20261204223449.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KAQI",
+  "tags": [
+   "KAQI",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan",
+   "Ekspansi Cabang"
+  ],
+  "body": [
+   "PT Jantra Grupo Indonesia Tbk (KAQI) menyampaikan jawaban atas surat permintaan penjelasan Bursa Efek Indonesia tertanggal 2 Desember 2026 yang mempertanyakan sejumlah pos dalam laporan keuangan per 30 September 2026. Perseroan menjelaskan bahwa pendapatan turun 9,74% dari Rp53,23 miliar menjadi Rp48,05 miliar, namun laba tahun berjalan justru melonjak 84,05% dari Rp6,38 miliar menjadi Rp11,75 miliar, dengan margin laba bersih naik dari 11,99% menjadi 24,46%. Manajemen menyebut sejak Februari 2026 Perseroan menerapkan sistem konsinyasi untuk penjualan suku cadang, sehingga fokus bergeser ke jasa reparasi dan perawatan kendaraan sementara penjualan suku cadang hanya untuk menghabiskan sisa stok. Beban pokok penjualan ikut turun 19,76%, lebih besar dari penurunan pendapatan, sehingga margin membesar.",
+   "Ekspansi menjadi pendorong utama kenaikan aset dan utang. Aset tetap neto naik 33,97% dari Rp103,40 miliar menjadi Rp138,53 miliar seiring pembukaan enam cabang baru di Gianyar, Bogor, Bandung 2, Madiun, Surabaya 2, dan Kudus, dengan perolehan aset tetap Rp17,29 miliar dan aset hak guna Rp21,57 miliar. Liabilitas sewa jangka panjang melonjak 313,18% dari Rp5,29 miliar menjadi Rp21,87 miliar, sementara liabilitas sewa jangka pendek menjadi nihil dari sebelumnya Rp960 juta. Total utang bank naik dari Rp7,31 miliar menjadi Rp10,22 miliar, dengan porsi jangka pendek naik 186,09% menjadi Rp5,73 miliar yang akan dilunasi dari dana internal. Utang lainnya melonjak hampir 20 kali lipat menjadi Rp4,35 miliar, terdiri dari utang pembelian aset tetap Rp1,88 miliar jatuh tempo sampai Februari 2027 dan utang kontraktor Rp2,40 miliar kepada PT Trives Mulyacipta Energi jatuh tempo sampai Desember 2026.",
+   "Pendapatan lain-lain neto melompat ke Rp5,29 miliar dari sebelumnya hanya Rp6,10 juta dan menyumbang 38,04% laba sebelum pajak, berasal dari pendapatan konsinyasi Rp5,83 miliar hasil perjanjian bagi hasil dengan pihak berelasi PT JTR Auto Parts Indonesia, yang menurut Perseroan bersifat berulang. Arus kas dari aktivitas operasi naik tajam menjadi Rp17,93 miliar dari Rp3,21 miliar, terutama karena pembayaran kepada pemasok turun dari Rp30,64 miliar menjadi Rp5,04 miliar akibat skema konsinyasi, meski pembayaran untuk operasional justru naik dari Rp17,35 miliar menjadi Rp30,74 miliar. Di sisi ekuitas, saldo laba yang ditentukan penggunaannya sebagai cadangan umum naik menjadi Rp9,85 miliar, masih di bawah batas minimum wajib 20% dari modal ditempatkan dan disetor sebesar Rp51,895 miliar, yakni Rp10,38 miliar. Perseroan menegaskan tidak ada informasi material lain yang belum diungkapkan ke publik."
+  ],
+  "fotoAdegan": "Mechanics in blue coveralls repairing a car engine inside a busy vehicle service garage, tools and lifts around them",
+  "takeaway": "Laporan ini condong positif karena laba bersih dan arus kas operasi KAQI melonjak signifikan meski pendapatan turun, dan penjelasan manajemen soal pergeseran ke sistem konsinyasi suku cadang cukup masuk akal secara bisnis. Yang tersentuh adalah margin laba bersih, yang naik dari 11,99% menjadi 24,46% karena beban pokok penjualan ikut turun lebih dalam dari pendapatan, serta arus kas operasional yang membesar dari Rp3,21 miliar menjadi Rp17,93 miliar, dua ukuran yang biasa dipakai pasar untuk menilai kesehatan bisnis sehari-hari sebuah perusahaan. Yang perlu ditimbang adalah sisi utangnya, karena ekspansi enam cabang baru dibiayai lewat kenaikan utang bank menjadi Rp10,22 miliar dan liabilitas sewa menjadi Rp21,87 miliar, sehingga beban bunga dan pembayaran sewa ke depan akan lebih besar. Yang perlu dipantau berikutnya adalah keputusan RUPS Tahunan mendatang soal pemenuhan cadangan umum wajib yang saat ini masih kurang sekitar Rp530 juta dari batas minimum, serta apakah pelunasan utang bank jangka pendek Rp5,73 miliar dan utang kontraktor Rp2,40 miliar yang jatuh tempo sampai Desember 2026 benar terealisasi dari dana internal tanpa mengganggu kas Perseroan.",
+  "sentimen": "positif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "tebe-bayar-rp89-95-miliar-pkkprl-untuk-ekspansi-pelabuhan",
+  "category": "Aksi Korporasi",
+  "title": "TEBE Bayar Rp89,95 Miliar PKKPRL untuk [Ekspansi] Pelabuhan",
+  "deck": "Anak usaha TEBE, PT Pelabuhan Talenta Bumi, membayar tagihan PKKPRL Rp89,95 miliar untuk konsesi pelabuhan baru di Muara Jawa, Kalimantan Timur.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T22:07:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TEBE_E019_ef502306-32f5-4eb5-a516-e6b8790de5b3-20261204220757.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TEBE",
+  "tags": [
+   "TEBE",
+   "PT Pelabuhan Talenta Bumi",
+   "PKKPRL",
+   "konsesi pelabuhan"
+  ],
+  "body": [
+   "PT Dana Brata Luhur Tbk (TEBE) melaporkan bahwa anak usahanya, PT Pelabuhan Talenta Bumi (PTB), telah membayar tagihan Penerimaan Negara Bukan Pajak (PNBP) sebesar Rp89.950.924.800 pada 3 Desember 2026. Tagihan ini terkait Persetujuan Kesesuaian Kegiatan Pemanfaatan Ruang Laut (PKKPRL) yang diterbitkan Direktorat Jenderal Penataan Ruang Laut, Kementerian Kelautan dan Perikanan, untuk area labuh jangkar dan kegiatan alih muat antarkapal (ship to ship transfer).",
+   "Pembayaran ini merupakan kelanjutan dari penetapan Menteri Perhubungan pada 7 Oktober 2026 yang menjadikan PTB sebagai pemrakarsa Konsesi Pengusahaan Pelabuhan di wilayah tertentu Perairan Muara Jawa, Provinsi Kalimantan Timur, melalui surat Nomor AL.301/1/5/MHB/2026. Perseroan menegaskan wilayah konsesi baru ini berbeda dari area operasional PTB yang sudah berjalan saat ini.",
+   "Dalam keterbukaan informasi ini, manajemen menyebut transaksi tersebut tidak tergolong transaksi material karena nilainya di bawah 20 persen dari total ekuitas perseroan, dan tidak akan memengaruhi kegiatan operasional maupun kondisi keuangan karena kas dan setara kas perseroan dinilai cukup kuat. Penambahan area konsesi ini disebut sebagai langkah awal agar PTB tidak hanya bergantung pada satu wilayah pelabuhan, sekaligus persiapan ekspansi usaha ke wilayah lain di Indonesia."
+  ],
+  "fotoAdegan": "Tugboats maneuvering a cargo barge near a calm coastal anchorage area, overcast tropical sky, distant shoreline",
+  "takeaway": "Laporan ini condong netral bagi TEBE: nilainya relatif kecil dibanding ekuitas perusahaan, perseroan sendiri menegaskan tidak ada dampak signifikan terhadap operasional maupun keuangan, dan ini masih berupa langkah perizinan awal, belum pendapatan nyata. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar keluar dari kas perusahaan, karena PTB harus membayar Rp89,95 miliar untuk tagihan PNBP ini, meski jumlahnya tetap di bawah ambang 20 persen ekuitas sehingga tidak masuk kategori transaksi material menurut aturan OJK. Dengan konsesi pelabuhan baru di Muara Jawa, PTB berpotensi menambah sumber pendapatan di luar area operasinya sekarang, tapi dokumen ini belum menyebut kapan pelabuhan itu mulai beroperasi atau menghasilkan pendapatan. Yang perlu dipantau selanjutnya adalah tahap pembangunan atau pengoperasian pelabuhan di Muara Jawa, sebab dokumen ini sendiri tidak mencantumkan tanggal target operasional atau tenggat berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "pmthmetd-ii-mbma-rencana-tambah-saham-baru-maksimal-10",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD II MBMA: [Rencana] Tambah Saham Baru Maksimal 10%",
+  "deck": "MBMA merilis tambahan kedua keterbukaan informasi soal rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD II) hingga 10,79 miliar saham, maksimal 10% dari modal disetor.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T22:02:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MBMA_E019_3f1b0691-f80f-47a0-8115-fd1caa87bedd-20261204220209.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MBMA",
+  "tags": [
+   "MBMA",
+   "PMTHMETD II",
+   "Private Placement",
+   "Merdeka Battery Materials"
+  ],
+  "body": [
+   "PT Merdeka Battery Materials Tbk (MBMA) menerbitkan Perubahan dan/atau Tambahan Kedua atas Keterbukaan Informasi terkait rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu II (PMTHMETD II), sebagai pemenuhan ketentuan POJK 14/2019 dan menyusul respons dari Otoritas Jasa Keuangan (OJK). Dalam rencana ini, perseroan akan menerbitkan saham baru sebanyak-banyaknya 10.799.541.990 saham, atau maksimal 10 persen dari total saham yang telah ditempatkan dan disetor penuh perseroan pada saat pengumuman RUPS, yakni 107.995.419.900 saham dengan nilai nominal Rp100 per saham.",
+   "Jumlah saham dasar yang menjadi acuan perhitungan itu tercatat dalam Akta Pernyataan Keputusan Pemegang Saham Perubahan Anggaran Dasar Perseroan No. 14 tanggal 7 Juni 2023, yang dibuat di hadapan notaris Jose Dima Satria, S.H., M.Kn., dan telah diberitahukan kepada Menteri Hukum dan Hak Asasi Manusia melalui Penerimaan Pemberitahuan No. AHU-AH.01.03-0075675 tanggal 12 Juni 2023. Dokumen yang terbit 4 Desember 2026 ini merupakan pembaruan kedua yang dirilis perseroan, namun rincian spesifik mengenai apa yang berubah dari pengumuman sebelumnya, termasuk calon investor, harga pelaksanaan, atau rencana penggunaan dana, tidak tercakup dalam bagian dokumen yang tersedia bagi publik saat ini.",
+   "Perseroan menyebut informasi lebih rinci dan dampaknya terhadap kondisi keuangan serta operasional dapat dilihat pada dokumen lampiran lengkap berjudul Penyesuaian Keterbukaan Informasi PMTHMETD II MBMA 2026 atas Email Respon OJK. Surat pemberitahuan ini ditandatangani oleh Teddy Nuryanto Oetomo dan dipublikasikan di situs web Bursa Efek Indonesia serta situs resmi perseroan."
+  ],
+  "fotoAdegan": "Heavy excavators loading nickel ore onto trucks at an open-pit mine, dust haze, tropical highlands in the background.",
+  "takeaway": "Laporan ini kami nilai netral bagi pemegang saham MBMA, karena yang terbit hari ini hanya pembaruan prosedural menyusul respons OJK, belum memuat investor, harga pelaksanaan, atau rencana penggunaan dana dari penambahan modal ini. Yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu PMTHMETD II terlaksana, saham baru hingga 10 persen dari jumlah saham yang ada sekarang bisa membuat laba bersih perseroan terbagi ke lebih banyak lembar saham sehingga laba per saham berpotensi terdilusi, dan porsi hak suara pemegang saham lama otomatis mengecil kalau mereka tidak ikut membeli saham baru itu. Besaran hingga 10 persen ini bukan jumlah kecil, jadi potensi dilusinya patut diperhatikan, meski dampak akhirnya baru jelas setelah harga dan jumlah pasti saham yang benar-benar diterbitkan diumumkan. Yang perlu dipantau selanjutnya adalah pengumuman RUPS yang akan meminta persetujuan pemegang saham untuk PMTHMETD II ini, serta rincian investor dan harga pelaksanaan begitu disetujui, karena dokumen yang beredar saat ini belum mencantumkan tanggal RUPS tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
  },
  {
   "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
@@ -856,6 +987,33 @@ var ARTICLES = [
   ],
   "fotoAdegan": "Exterior view of a modern glass office tower in Jakarta's business district, soft morning light, light traffic below.",
   "takeaway": "Laporan ini netral bagi ASJT, karena isinya pada dasarnya klarifikasi wajib ke bursa dan tidak membawa kabar baru soal kinerja maupun rencana aksi korporasi dalam waktu dekat. Yang patut dicermati justru satu baris soal pemegang saham utama yang sedang mengkaji dampak aturan permodalan baru OJK bagi perusahaan asuransi, karena ini menyentuh kecukupan modal atau ekuitas ASJT, yakni jumlah modal minimum yang harus dijaga perusahaan asuransi agar tetap dianggap sehat oleh regulator. Kalau kajian itu nantinya berujung pada kebutuhan tambahan modal, opsi yang lazim dipakai adalah rights issue atau suntikan dana dari pemegang saham, yang berarti jumlah saham beredar bisa bertambah dan laba per saham, yakni bagian laba yang jatuh ke setiap lembar saham, bisa terdilusi. Untuk sekarang perseroan memastikan tidak ada rencana aksi korporasi dalam tiga bulan ke depan dan dokumen ini tidak menyebut tenggat waktu pasti, sehingga yang perlu dipantau adalah apakah kajian internal pemegang saham ini berlanjut menjadi keputusan konkret pada laporan keterbukaan berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "volatilitas-saham-cent-4-desember-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham CENT 4 Desember: [Tak Ada] Informasi Material Baru",
+  "deck": "CENT menjawab permintaan penjelasan BEI atas volatilitas harga sahamnya, menegaskan tak ada informasi material baru dan pemegang saham utama tak berencana mengubah kepemilikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T17:05:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CENT_E023A_10d78e4c-68b1-425e-bc29-132005bb55da-20261204170538.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CENT",
+  "tags": [
+   "CENT",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Centratama Telekomunikasi Indonesia Tbk (CENT) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat bursa Nomor S-14942/BEI.PP2/12-2026 tertanggal 2 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Tanggapan itu dikirim lewat surat Nomor 081/DIR/CTI-IDX/XII/2026 tertanggal 4 Desember 2026, ditandatangani oleh Sekretaris Perusahaan Daniel Pradipta.",
+   "Dalam jawabannya, CENT menyatakan tidak memiliki informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik sebagaimana diatur dalam POJK 31/2015 tentang keterbukaan informasi maupun ketentuan III.2.1 dan IV.2.1 Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada kejadian penting lain yang belum diungkapkan ke publik, dan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK 11/2017 tentang laporan kepemilikan saham.",
+   "Terkait rencana ke depan, CENT menyatakan belum memiliki rencana tindakan korporasi dalam tiga bulan mendatang, termasuk yang berdampak pada status pencatatan sahamnya di bursa. Sekretaris Perusahaan juga mengaku sudah mengonfirmasi langsung kepada pemegang saham utama, yang hasilnya menyebut pemegang saham utama tidak memiliki rencana apa pun terkait kepemilikan sahamnya di perseroan saat ini."
+  ],
+  "fotoAdegan": "Telecommunication towers rising above rows of modern office buildings in a Jakarta business district, overcast afternoon light.",
+  "takeaway": "Laporan ini netral bagi fundamental CENT: perseroan menegaskan tidak ada informasi atau rencana korporasi apa pun yang melandasi pergerakan harga sahamnya, jadi tidak ada fakta baru yang mengubah penilaian kinerja perusahaan. Tidak ada pos kinerja keuangan seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, karena surat ini murni jawaban kepatuhan atas pertanyaan bursa soal pergerakan harga, bukan laporan transaksi atau aksi korporasi. Pelaku pasar tetap perlu mencermati hal ini karena lonjakan atau penurunan harga saham yang tidak dibarengi informasi fundamental biasanya menjadi sinyal bursa untuk memantau lebih ketat, termasuk kemungkinan status Unusual Market Activity jika volatilitas berlanjut meski perseroan sudah menyatakan tidak ada apa-apa di baliknya.",
   "sentimen": "netral",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },

@@ -4,6 +4,38 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "APcQIBz2d0E",
+  "title": "Indonesia Susul China Kelola Sampah Jadi Energi",
+  "category": "Energi",
+  "program": "Kabar Petang",
+  "summary": "Pemerintah melalui Kementerian Koordinator Bidang Pangan mengembangkan teknologi pengolahan sampah menjadi energi untuk mengurangi penumpukan di tempat pembuangan akhir, mengikuti langkah yang telah diterapkan China.",
+  "takeaway": "Teknologi pengolahan sampah jadi energi berpotensi membuka sumber energi baru sekaligus menekan biaya pengelolaan limbah perkotaan."
+ },
+ {
+  "id": "Qlk-HSmX4D0",
+  "title": "Potensi Panas Bumi RI Capai 23,2 Gigawatt, Dongkrak Ekonomi Rakyat",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Indonesia memiliki potensi panas bumi sekitar 23.202,77 megawatt, namun kapasitas pembangkit listrik tenaga panas bumi yang terpasang baru sekitar 2.770 megawatt.",
+  "takeaway": "Pemanfaatan panas bumi yang masih jauh dari potensinya menyimpan peluang investasi energi dan dampak ekonomi bagi masyarakat sekitar."
+ },
+ {
+  "id": "IPNcxtJfmAw",
+  "title": "Bos Nvidia Yakini Cip AI Diselundupkan ke China",
+  "category": "Teknologi",
+  "program": "OneNews Update",
+  "summary": "CEO Nvidia Jensen Huang menyebut kemungkinan cip kecerdasan buatan buatan perusahaannya diselundupkan ke China, meski menegaskan Nvidia tidak terlibat langsung dalam praktik tersebut.",
+  "takeaway": "Isu ini menyangkut rantai pasok industri semikonduktor global dan ketegangan dagang teknologi antara Amerika Serikat dan China."
+ },
+ {
+  "id": "VpmbbYiYQvA",
+  "title": "Mentan Amran Uji Metode PM-AAS untuk Genjot Produksi Padi",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Menteri Pertanian Andi Amran Sulaiman mendorong penerapan metode Pertanian Modern Advanced Agriculture System untuk melipatgandakan produktivitas padi hingga 10-13 ton per hektare.",
+  "takeaway": "Peningkatan produktivitas padi berpotensi memperkuat ketahanan pangan dan menekan ketergantungan pada impor beras."
+ },
+ {
   "id": "ukXtak4g2u8",
   "title": "Tarif Transjakarta Naik Mulai Januari 2027",
   "category": "Bisnis",
@@ -450,37 +482,5 @@ var VIDEOS = [
   "program": "Apa Kabar Indonesia Siang",
   "summary": "Nvidia dilaporkan membekukan pengiriman server AI ke Indonesia, Malaysia, Singapura, dan Thailand menyusul pengetatan aturan ekspor Amerika Serikat, berpotensi menghambat pengembangan infrastruktur AI di kawasan.",
   "takeaway": "Kebijakan ekspor chip AS berdampak langsung pada rantai pasok teknologi dan rencana investasi digital di Indonesia, sehingga relevan bagi pembaca ekonomi."
- },
- {
-  "id": "gMzDgINTGSk",
-  "title": "Polda Metro Jaya dan PNM Perluas Akses Usaha Bagi Perempuan",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Polda Metro Jaya menggandeng PT PNM untuk memperluas akses pembiayaan dan pendampingan usaha bagi perempuan melalui program Polisi Peduli Pengangguran (Poliran).",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya memperluas inklusi pembiayaan UMKM yang digerakkan oleh perempuan."
- },
- {
-  "id": "zb0Ux0k3W5M",
-  "title": "Membangun Kemandirian Alat Kesehatan Nasional",
-  "category": "Industri",
-  "program": "Inspirasi Sehat",
-  "summary": "Diskusi mengenai pentingnya kolaborasi strategis antara industri, tenaga medis, dan pemerintah untuk membangun kemandirian alat kesehatan nasional.",
-  "takeaway": "Penting bagi pembaca ekonomi karena menyoroti upaya penguatan industri alat kesehatan dalam negeri sebagai bagian dari daya saing industri nasional."
- },
- {
-  "id": "uEIobRYTGGo",
-  "title": "Mustika Ratu Raih Penghargaan Pelopor Herbal dan Wellness Lokal",
-  "category": "Industri",
-  "program": "tvOneNews",
-  "summary": "Mustika Ratu dinobatkan sebagai Pelopor Inovasi Produk Herbal dan Wellness Berbasis Kearifan Lokal Indonesia dalam ajang Anugerah Hidup Sehat.",
-  "takeaway": "Penghargaan ini menandai posisi Mustika Ratu di industri kosmetik dan wellness berbasis bahan lokal yang terus berkembang di pasar domestik."
- },
- {
-  "id": "sXXV0XbnOu0",
-  "title": "Ketua Kadin Raih Penghargaan Entrepreneur Philanthropist Asia",
-  "category": "Bisnis",
-  "program": "Kabar Pagi",
-  "summary": "Anindya Bakrie, CEO PT Bakrie & Brothers sekaligus Ketua Umum Kadin Indonesia, menerima penghargaan Asia's Best Entrepreneur Philanthropist 2026 di Malaysia.",
-  "takeaway": "Relevan bagi pembaca bisnis karena menyoroti peran pimpinan Kadin Indonesia dalam kewirausahaan dan filantropi di tingkat regional."
  }
 ];

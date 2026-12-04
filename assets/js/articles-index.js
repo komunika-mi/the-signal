@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-periksa-lokasi-proyek-pasar-ciparay-di-bandung",
+  "category": "Bisnis",
+  "title": "KPPU [Periksa] Lokasi Proyek Pasar Ciparay di Bandung",
+  "deck": "KPPU meninjau langsung lokasi proyek revitalisasi Pasar Ciparay sebagai bagian penyelidikan dugaan persekongkolan dalam proses tendernya.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/kppu-periksa-lokasi-proyek-pasar-ciparay-di-bandung.jpg",
+  "imageV": "mx8vze9v",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "Persaingan Usaha",
+   "Bandung"
+  ],
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-fakta-lapangan-perkara-revitalisasi-pasar-ciparay-melalui-pemeriksaan-setempat",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "cpopc-terima-nigeria-ri-serahkan-keketuaan-ke-malaysia",
+  "category": "Industri",
+  "title": "CPOPC Terima [Nigeria], RI Serahkan Keketuaan ke Malaysia",
+  "deck": "Pertemuan tingkat menteri CPOPC di Jakarta menerima Nigeria sebagai anggota keenam dan membentuk task force EUDR, sebelum Indonesia menyerahkan keketuaan ke Malaysia untuk 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "CPOPC",
+   "sawit",
+   "EUDR",
+   "biodiesel"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7284/tutup-keketuaan-indonesia-di-cpopc-menko-airlangga-tegaskan-komitmen-negara-produsen-jadi-penentu-standar-sawit-global",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera",
+  "category": "UMKM",
+  "title": "Telkom Latih 180 Fasilitator [AI] untuk UMKM Sumatera",
+  "deck": "Program Rural Youth AI Facilitator melatih 180 mahasiswa dan 30 mentor bersertifikat untuk mendampingi 60 UMKM di Aceh, Medan, dan Padang memanfaatkan teknologi AI.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera.jpg",
+  "imageV": "mx8vzfed",
+  "tags": [
+   "Telkom Indonesia",
+   "UMKM",
+   "AI",
+   "Sumatera"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481930-telkom-dorong-umkm-sumatera-manfaatkan-ai-lewat-rural-youth-ai-facilitator"
+ },
+ {
   "slug": "waran-terstruktur-dr-disesuaikan-usai-unvr-bagi-dividen-rp60-saham",
   "category": "Aksi Korporasi",
   "title": "Waran Terstruktur DR [Disesuaikan] usai UNVR Bagi Dividen Rp60/Saham",
@@ -916,7 +967,7 @@ var ARTICLES = [
   "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
   "deck": "Pemerintah membahas rancangan aturan rinci pembangunan KPBPB Karimun yang ditargetkan jadi acuan izin investasi pada 2027, terintegrasi dengan sistem perizinan online dan tata ruang digital.",
   "date": "3 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "KPBPB Karimun",
    "investasi",
@@ -1205,7 +1256,7 @@ var ARTICLES = [
   "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
   "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
   "date": "3 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/industri-tekstil.jpg",
   "tags": [
    "KPPU",
    "Covidien",
@@ -1752,7 +1803,7 @@ var ARTICLES = [
   "title": "KADI [Selidiki] Ulang Antidumping Serat Polyester 3 Negara",
   "deck": "KADI memulai peninjauan ulang bea masuk antidumping serat polyester (PSF) dari India, Tiongkok, dan Taiwan yang berlaku sejak 2022, di tengah lonjakan impor dari ketiga negara itu.",
   "date": "2 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/mesin-tekstil.jpg",
   "tags": [
    "antidumping",
    "polyester staple fiber",
@@ -2766,7 +2817,7 @@ var ARTICLES = [
   "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
   "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/mesin-tekstil.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "padat karya",
    "Bank Indonesia",
@@ -3623,7 +3674,7 @@ var ARTICLES = [
   "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
   "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
   "date": "30 November 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "CPO",
    "Kakao",
@@ -6454,54 +6505,6 @@ var ARTICLES = [
    "SBTH"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_TOBA_E019_1a444f1b-5879-4b7f-881a-93d340d1cb11-20261125224429.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "delegasi-animasi-indonesia-ke-siggraph-asia-2026-malaysia",
-  "category": "Industri",
-  "title": "Delegasi Animasi Indonesia ke [SIGGRAPH] Asia 2026 Malaysia",
-  "deck": "Kemendag memfasilitasi enam pelaku industri animasi tampil di SIGGRAPH Asia 2026 di Kuala Lumpur, 1-5 Desember, sembari menyorot ekspor jasa gim dan animasi RI yang terus tumbuh sejak 2019.",
-  "date": "25 November 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
-  "tags": [
-   "SIGGRAPH Asia 2026",
-   "ekspor animasi",
-   "industri kreatif",
-   "AINAKI"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/industri-kreatif-indonesia-unjuk-karya-di-negeri-jiran-melalui-siggraph-asia-2026",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "asdm-laba-naik-13-1-meski-underwriting-negatif-rp0-8-m",
-  "category": "Aksi Korporasi",
-  "title": "ASDM: Laba Naik 13,1% meski [Underwriting] Negatif Rp0,8 M",
-  "deck": "Laba Asuransi Dayin Mitra naik 13,1% jadi Rp15,59 miliar, tapi bisnis inti asuransinya negatif Rp0,80 miliar dan laba ditopang penuh hasil investasi.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASDM",
-   "Asuransi Dayin Mitra",
-   "reasuransi",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_ASDM_E023A_c3f3b8b8-3f90-4ad2-b3e5-2028f5589353-20261125220537.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "true-revisi-lk-kuartal-iii-rugi-bertambah-jadi-rp33-54-miliar",
-  "category": "Aksi Korporasi",
-  "title": "TRUE [Revisi] LK Kuartal III: Rugi Bertambah Jadi Rp33,54 Miliar",
-  "deck": "Triniti Dinamik merevisi laporan keuangan interim, rugi neto sembilan bulan 2026 naik jadi Rp33,54 miliar, sementara dua pinjaman pemegang saham melampaui plafon.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "Triniti Dinamik",
-   "laporan keuangan",
-   "going concern"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_TRUE_E023A_128de09c-d8b3-4edb-b02f-f4c22c66d827-20261125202004.pdf",
   "sourceLabel": "IDX"
  }
 ];

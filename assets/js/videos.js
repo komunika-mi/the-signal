@@ -2,6 +2,42 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "APcQIBz2d0E",
+  "title": "Indonesia Susul China Kelola Sampah Jadi Energi",
+  "category": "Energi",
+  "program": "Kabar Petang",
+  "summary": "Pemerintah melalui Kementerian Koordinator Bidang Pangan mengembangkan teknologi pengolahan sampah menjadi energi untuk mengurangi penumpukan di tempat pembuangan akhir, mengikuti langkah yang telah diterapkan China.",
+  "takeaway": "Teknologi pengolahan sampah jadi energi berpotensi membuka sumber energi baru sekaligus menekan biaya pengelolaan limbah perkotaan.",
+  "terbit": "2026-12-04T11:01:21+00:00"
+ },
+ {
+  "id": "Qlk-HSmX4D0",
+  "title": "Potensi Panas Bumi RI Capai 23,2 Gigawatt, Dongkrak Ekonomi Rakyat",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Indonesia memiliki potensi panas bumi sekitar 23.202,77 megawatt, namun kapasitas pembangkit listrik tenaga panas bumi yang terpasang baru sekitar 2.770 megawatt.",
+  "takeaway": "Pemanfaatan panas bumi yang masih jauh dari potensinya menyimpan peluang investasi energi dan dampak ekonomi bagi masyarakat sekitar.",
+  "terbit": "2026-12-04T10:59:05+00:00"
+ },
+ {
+  "id": "IPNcxtJfmAw",
+  "title": "Bos Nvidia Yakini Cip AI Diselundupkan ke China",
+  "category": "Teknologi",
+  "program": "OneNews Update",
+  "summary": "CEO Nvidia Jensen Huang menyebut kemungkinan cip kecerdasan buatan buatan perusahaannya diselundupkan ke China, meski menegaskan Nvidia tidak terlibat langsung dalam praktik tersebut.",
+  "takeaway": "Isu ini menyangkut rantai pasok industri semikonduktor global dan ketegangan dagang teknologi antara Amerika Serikat dan China.",
+  "terbit": "2026-12-04T09:30:18+00:00"
+ },
+ {
+  "id": "VpmbbYiYQvA",
+  "title": "Mentan Amran Uji Metode PM-AAS untuk Genjot Produksi Padi",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Menteri Pertanian Andi Amran Sulaiman mendorong penerapan metode Pertanian Modern Advanced Agriculture System untuk melipatgandakan produktivitas padi hingga 10-13 ton per hektare.",
+  "takeaway": "Peningkatan produktivitas padi berpotensi memperkuat ketahanan pangan dan menekan ketergantungan pada impor beras.",
+  "terbit": "2026-12-04T09:19:29+00:00"
+ },
+ {
   "id": "ukXtak4g2u8",
   "title": "Tarif Transjakarta Naik Mulai Januari 2027",
   "category": "Bisnis",

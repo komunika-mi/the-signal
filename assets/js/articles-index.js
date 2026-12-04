@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
+  "category": "Aksi Korporasi",
+  "title": "ASLI [Restatement] Laporan Keuangan Q3 Usai Dapat Surat Bursa",
+  "deck": "ASLI akan menyampaikan ulang laporan keuangan Kuartal III 2026 untuk memperbaiki penyajian akun sesuai PSAK 115, setelah Bursa menyoroti konsentrasi pendapatan dari Kemhan dan likuiditas yang menipis.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASLI",
+   "Kemhan",
+   "likuiditas",
+   "PSAK 115"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASLI_E019_3f034d73-db20-485d-a161-6a3055d2de08-20261204211015.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tender-offer-wajib-idea-14-des-harga-rp66-per-saham",
+  "category": "Aksi Korporasi",
+  "title": "Tender Offer Wajib IDEA 14 Des: Harga [Rp66] per Saham",
+  "deck": "Tender offer wajib IDEA ditetapkan Rp66 per saham, jauh di bawah harga pasar Rp494, sementara rights issue besar untuk pivot ke bisnis tambang berpotensi mendilusi pemegang saham lama.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IDEA",
+   "tender offer",
+   "rights issue",
+   "pengambilalihan perusahaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IDEA_E023A_6746dfc2-2b5f-475a-8e0c-aed6b7f80373-20261204210343.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-wskt-12-januari-2027-jadwal-ditetapkan-dps-18-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WSKT 12 Januari 2027: [Jadwal] Ditetapkan, DPS 18 Des",
+  "deck": "Waskita Karya menjadwalkan RUPS Luar Biasa pada 12 Januari 2027 secara elektronik lewat eASY.KSEI, dengan pemegang saham per 18 Desember 2026 yang berhak hadir.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSKT",
+   "RUPSLB",
+   "Waskita Karya",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_WSKT_E001_f3328574-1df0-4de6-a297-2ab3bad5f3b2-20261204205708.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-unvr-29-januari-2027-jadwal-rapat-dan-tenggat-usul-agenda",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB UNVR 29 Januari 2027: [Jadwal] Rapat dan Tenggat Usul Agenda",
+  "deck": "Unilever Indonesia menjadwalkan RUPSLB 29 Januari 2027, dengan pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNVR",
+   "RUPSLB",
+   "Unilever Indonesia",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UNVR_E001_5cfe7208-695b-4a61-b9ec-0507075a426e-20261204205329.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
   "category": "Industri",
   "title": "Satgas [Gagalkan] Penyelundupan 619 Ribu Benih Lobster",
@@ -54,6 +118,38 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "sdra-tippy-joesoef-efektif-jadi-presiden-komisaris-3-des",
+  "category": "Aksi Korporasi",
+  "title": "SDRA: Tippy Joesoef Efektif Jadi [Presiden Komisaris] 3 Des",
+  "deck": "OJK menyetujui dan Direksi menetapkan Tippy Joesoef efektif menjabat Presiden Komisaris Independen SDRA sejak 3 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SDRA",
+   "Bank Woori Saudara",
+   "Komisaris",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDRA_E019_88a61501-4873-4bdf-b27d-012f8265dab1-20261204203742.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doid-jawab-bursa-soal-gugatan-biru-rp21-8-miliar-belum-dilaporkan",
+  "category": "Aksi Korporasi",
+  "title": "DOID Jawab Bursa Soal Gugatan BIRU Rp21,8 Miliar [Belum Dilaporkan]",
+  "deck": "DOID jelaskan ke Bursa dua gugatan Rp21,8 miliar terhadap anak usaha BIRU, belum dilaporkan ke OJK karena dinilai tidak material. Sidang lanjutan 8-9 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "perkara hukum",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DOID_E023A_f785f4c3-1f3e-46d4-9a29-d42d3df334bc-20261204202722.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko",
   "category": "Ketenagakerjaan",
   "title": "TUKU Pekerjakan 12 [Teman Tuli] Jadi Barista di 6 Toko",
@@ -69,6 +165,54 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481954-melalui-tuku-maka-grup-terus-belajar-membangun-lingkungan-kerja-yang-inklusif"
+ },
+ {
+  "slug": "go-private-igar-buyback-naik-ke-rp1-200-rupslb-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR: [Buyback] Naik ke Rp1.200, RUPSLB 9 Desember",
+  "deck": "IGAR merevisi harga pembelian kembali saham publik jadi Rp1.200 per saham dari sebelumnya Rp1.050, berlaku untuk 155,66 juta saham menjelang RUPSLB 9 Desember.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IGAR",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IGAR_E019_b92c90d9-048c-4b6e-ab53-ca9c7d3cca55-20261204200142.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "futr-jawab-bei-soal-lonjakan-harga-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "FUTR Jawab BEI soal Lonjakan Harga: [Tak Ada] Fakta Material Baru",
+  "deck": "FUTR menyatakan tak ada fakta material baru selain pengunduran diri direksi yang sudah diumumkan, menanggapi permintaan penjelasan BEI atas lonjakan harga dan transaksi sahamnya pada 1 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FUTR",
+   "volatilitas saham",
+   "RUPSLB",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_FUTR_E023A_d2e9f5b9-ece6-4706-b358-667087dd0eb0-20261204200045.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-smii-rp2-5-triliun-delisting-bei-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi SMII Rp2,5 Triliun: [Delisting] BEI 7 Desember",
+  "deck": "Dua seri surat utang SMII senilai total Rp2,5 triliun berhenti diperdagangkan di BEI mulai 7 Desember 2026 karena jatuh tempo.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk",
+   "jatuh tempo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMII_B012_7bd6216e-d5cd-4095-8ca3-e80c56b8342a-20261204193924.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "hipmi-dorong-maskapai-sajikan-menu-umkm-lokal",
@@ -440,6 +584,22 @@ var ARTICLES = [
    "pinjaman bank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-dmmx-12-januari-2027-pendaftaran-tutup-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB DMMX 12 Januari 2027: [Pendaftaran] Tutup 18 Desember",
+  "deck": "Digital Mediatama Maxima (DMMX) menjadwalkan RUPSLB pada 12 Januari 2027; pendaftaran pemegang saham yang berhak hadir ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DMMX",
+   "RUPSLB",
+   "Digital Mediatama Maxima",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DMMX_E001_d5f6275f-51cb-4947-b91d-9083d881ba47-20261204142944.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6351,161 +6511,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-panggil-pimpinan-mufg-dalam-perkara-keterlambatan-notifikasi-akuisisi-mandala-multifinance",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "public-expose-nsss-laba-bersih-9m26-turun-9-5-jadi-rp501-3-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose NSSS: [Capex] 2027 Rp400 M, Laba 9M26 Turun 9,5%",
-  "deck": "NSSS melaporkan hasil public expose 1 Desember: belanja modal 2027 ditaksir Rp400 miliar, dibiayai kas internal dan pinjaman bank, sementara laba bersih 9M26 tetap turun 9,5%.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NSSS",
-   "Public Expose",
-   "Capex 2027",
-   "CPO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_NSSS_E003_c1676b59-2102-4543-b521-9a610a81717e-20261126161933.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "diva-klarifikasi-volatilitas-saham-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "DIVA Klarifikasi Volatilitas Saham: [Tak Ada] Informasi Material",
-  "deck": "Merespons surat Bursa soal volatilitas transaksi efeknya, DIVA menyatakan tak ada informasi material maupun rencana pemegang saham utama mengubah kepemilikan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DIVA",
-   "UMA",
-   "Bursa Efek Indonesia",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_DIVA_E023A_fa1551a5-77a9-4663-8a6d-19380d168bb5-20261126160834.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-zp-ke-22-penawaran-30-nov-2-des-2026",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur ZP Ke-22: [Penawaran] 30 Nov-2 Des 2026",
-  "deck": "Maybank Sekuritas (ZP) menawarkan 14 seri waran terstruktur baru pada 30 November-2 Desember 2026, dengan saham acuan mulai dari AALI hingga WIFI dan harga pelaksanaan Rp57-Rp27.975.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "waran terstruktur",
-   "Maybank Sekuritas",
-   "penawaran umum"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_ZP_E019_b74331c9-d0bf-480d-b527-1ef083fa871c-20261126160739.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-aadi-efektif-4-desember",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen AADI, Efektif 4 Desember",
-  "deck": "Harga pelaksanaan dan rasio konversi waran ZP atas AADI disesuaikan menyusul dividen interim AADI senilai US$500 juta, berlaku 4 Desember 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "AADI",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_ZP_E019_6c61c640-f8bf-4132-9845-3b4049629002-20261126160716.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-flmc-28-desember-pmthmetd-atasi-ekuitas-negatif-rp2-6-m",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] Atasi Ekuitas Negatif Rp2,6 M",
-  "deck": "RUPSLB 28 Desember akan menentukan rencana FLMC terbitkan 78,1 juta saham baru Rp100/saham untuk investor baru, setelah ekuitas Perseroan negatif Rp2,59 miliar per Juni 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "PMTHMETD",
-   "RUPSLB",
-   "ekuitas negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_FLMC_E019_44c28028-d726-4c84-a3e2-b64d201665c1-20261126160306.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ratu-komisaris-merly-ajukan-mundur-rups-putuskan-90-hari",
-  "category": "Aksi Korporasi",
-  "title": "RATU: Komisaris Merly Ajukan [Mundur], RUPS Putuskan 90 Hari",
-  "deck": "Komisaris RATU, Merly, mengajukan pengunduran diri pada 24 November 2026. RUPS akan memutuskan permohonan itu paling lambat 90 hari ke depan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RATU",
-   "Komisaris",
-   "Pengunduran Diri",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_RATU_E019_28abfa30-62a0-471f-b1ca-484ee3a687f4-20261126153943.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ltls-likuidasi-anak-usaha-lautan-jasaindo-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "LTLS: [Likuidasi] Anak Usaha Lautan Jasaindo Disetujui",
-  "deck": "Lautan Luas membubarkan anak usahanya, PT Lautan Jasaindo, yang 99,06 persen sahamnya dimiliki Perseroan; proses likuidasi masih berjalan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LTLS",
-   "Lautan Luas",
-   "likuidasi",
-   "anak usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_LTLS_E019_104caa90-9a45-4aa8-825c-9e7527a5082e-20261126153623.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dematerialisasi-tkim-warkat-wajib-konversi-sebelum-5-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "Dematerialisasi TKIM: [Warkat] Wajib Konversi Sebelum 5 Mei 2030",
-  "deck": "TKIM mengumumkan pemegang saham berbentuk warkat (SKS) wajib mengonversi ke saham tanpa warkat sebelum masa dematerialisasi berakhir 5 Mei 2030, sesuai POJK No. 9/2025.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TKIM",
-   "Dematerialisasi Saham",
-   "POJK 9/2025",
-   "Pemegang Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_TKIM_E019_cd377274-09ad-4f66-af1f-1c1f6f66563f-20261126145847.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bni-jadi-bank-mitra-resmi-imbex-2026-gelar-promo",
-  "category": "Perbankan",
-  "title": "BNI Jadi Bank Mitra Resmi [IMBEX] 2026, Gelar Promo",
-  "deck": "BNI kembali menjadi bank mitra resmi IMBEX 2026 dan menghadirkan beragam promo transaksi lewat wondr by BNI, kartu kredit, serta kartu debit bagi pengunjung pameran.",
-  "date": "26 November 2026",
-  "image": "assets/img/bni-jadi-bank-mitra-resmi-imbex-2026-gelar-promo.jpg",
-  "imageV": "mwxd4y9y",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480472-jadi-official-bank-partner-imbex-2026-bni-hadirkan-banyak-promo"
- },
- {
-  "slug": "home-aset-hotel-goodway-batam-kembali-usai-disita-kejaksaan",
-  "category": "Aksi Korporasi",
-  "title": "HOME: Aset Hotel Goodway Batam [Kembali] Usai Disita Kejaksaan",
-  "deck": "Kejaksaan Negeri Jakarta Timur mengembalikan tiga bidang tanah dan bangunan Hotel Goodway di Batam yang disita sejak 2021, kini kembali dikuasai penuh oleh HOME.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HOME",
-   "Hotel Goodway",
-   "aset sitaan",
-   "Kejaksaan Agung"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_HOME_E019_88c8d00d-ffa9-4c6f-aa0f-7630b8fe45de-20261126143909.pdf",
-  "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,174 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
+  "category": "Aksi Korporasi",
+  "title": "ASLI [Restatement] Laporan Keuangan Q3 Usai Dapat Surat Bursa",
+  "deck": "ASLI akan menyampaikan ulang laporan keuangan Kuartal III 2026 untuk memperbaiki penyajian akun sesuai PSAK 115, setelah Bursa menyoroti konsentrasi pendapatan dari Kemhan dan likuiditas yang menipis.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T21:10:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASLI_E019_3f034d73-db20-485d-a161-6a3055d2de08-20261204211015.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASLI",
+  "tags": [
+   "ASLI",
+   "Kemhan",
+   "likuiditas",
+   "PSAK 115"
+  ],
+  "body": [
+   "PT Asri Karya Lestari Tbk. (ASLI) menyampaikan tanggapan lanjutan kepada Bursa Efek Indonesia atas surat permintaan penjelasan Nomor S.14142/BE1.PP1/11-2026 terkait laporan keuangan triwulan III 2026. Bursa mencatat pendapatan perusahaan naik 73,42 persen dari Rp136,49 miliar menjadi Rp236,69 miliar, tapi 83,11 persen atau Rp196,71 miliar dari kenaikan itu berasal dari Kementerian Pertahanan (Kemhan) dan seluruhnya masih tercatat sebagai tagihan bruto yang belum dibayar pemberi kerja. Liabilitas kontrak atas uang muka Kemhan tercatat Rp64,10 miliar, sementara pendapatan dari pelanggan selain Kemhan justru turun 70,70 persen menjadi hanya Rp39,99 miliar. Perseroan menyebut total nilai kontrak yang sudah diperoleh sampai 30 September 2026 mencapai Rp707,8 miliar, namun rincian kontrak per proyek disampaikan terpisah ke Bursa lewat formulir lain, bukan dalam dokumen keterbukaan ini.",
+   "Perseroan juga mengakui adanya kesalahan penyajian akuntansi. Berdasarkan PSAK 115, aset kontrak dan liabilitas kontrak dari kontrak yang sama seharusnya disajikan secara neto, bukan dipisah seperti yang selama ini dilakukan. ASLI menyatakan akan menyampaikan ulang (restatement) laporan keuangan periode 30 September 2026 agar sesuai aturan tersebut. Di sisi beban, utang bruto kepada subkontraktor melonjak dari nihil menjadi Rp151,61 miliar atau 61,12 persen dari total liabilitas, sementara beban material naik 243,99 persen menjadi Rp179,91 miliar dan beban sewa alat turun 98,83 persen. Perseroan tidak mengungkap rincian nama subkontraktor, nilai kontrak per pihak, atau status afiliasinya dalam dokumen ini, dan hanya menyatakan sudah mematuhi aturan OJK soal transaksi afiliasi serta mengirim rinciannya lewat formulir terpisah ke Bursa.",
+   "Soal kas, arus kas operasi memang berbalik positif Rp44,30 miliar dari sebelumnya negatif Rp40,68 miliar pada periode yang sama tahun lalu. Namun dari total penerimaan kas pelanggan Rp97,44 miliar, Rp64,10 miliar adalah uang muka Kemhan, sehingga penerimaan riil dari pekerjaan yang sudah berjalan hanya sekitar Rp33,34 miliar atau 14,09 persen dari pendapatan. Rasio lancar turun dari 247,04 persen menjadi 139,57 persen dengan rasio kas 15,87 persen, sementara liabilitas jangka pendek tercatat Rp244,94 miliar. Untuk menjaga likuiditas, perseroan menyebut akan mempercepat penagihan termin ke Kemhan dan mengandalkan dukungan modal kerja dari pemegang saham pengendali, PT Wahana Konstruksi Mandiri (WKM), yang sudah memberikan pinjaman Rp8,66 miliar. Perseroan juga memiliki piutang usaha Rp3,50 miliar dan tagihan bruto Rp5,12 miliar dari WKM."
+  ],
+  "fotoAdegan": "Construction workers pouring concrete foundations at a large building site, cranes overhead, overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi ASLI, karena pertumbuhan pendapatan yang terlihat tinggi sebagian besar cuma di atas kertas, yakni tagihan yang belum dibayar oleh satu pelanggan, sementara perusahaan sampai perlu pinjaman dari pemegang saham pengendalinya sendiri untuk menjaga kas. Yang tersentuh adalah arus kas dan rasio likuiditas, pos yang menunjukkan apakah perusahaan punya uang tunai cukup untuk membayar utang jangka pendeknya. Arus kas operasi memang positif, tetapi itu karena uang muka Kemhan ikut dihitung, sedangkan kas yang benar benar masuk dari pekerjaan yang sudah selesai hanya 14 persen dari pendapatan, dan rasio lancar turun tajam dari 247 persen menjadi 139,6 persen. Pelaku pasar juga perlu mencermati bahwa ASLI mengaku salah menyajikan akun sesuai standar akuntansi PSAK 115 dan berjanji membetulkannya lewat laporan keuangan yang disampaikan ulang. Yang perlu dipantau berikutnya adalah kapan laporan keuangan hasil perbaikan itu terbit dan apakah pencairan termin dari Kemhan yang masih tertunda benar benar cair sesuai proyeksi arus kas 3 sampai 6 bulan yang disebut perseroan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "tender-offer-wajib-idea-14-des-harga-rp66-per-saham",
+  "category": "Aksi Korporasi",
+  "title": "Tender Offer Wajib IDEA 14 Des: Harga [Rp66] per Saham",
+  "deck": "Tender offer wajib IDEA ditetapkan Rp66 per saham, jauh di bawah harga pasar Rp494, sementara rights issue besar untuk pivot ke bisnis tambang berpotensi mendilusi pemegang saham lama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T21:03:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IDEA_E023A_6746dfc2-2b5f-475a-8e0c-aed6b7f80373-20261204210343.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IDEA",
+  "tags": [
+   "IDEA",
+   "tender offer",
+   "rights issue",
+   "pengambilalihan perusahaan"
+  ],
+  "body": [
+   "PT Idea Indonesia Akademi Tbk (IDEA) menjelaskan kepada Bursa Efek Indonesia bahwa Penawaran Tender Wajib atas sahamnya, yaitu penawaran pembelian saham dari pemegang saham publik yang wajib dilakukan pengendali baru setelah mengambil alih perusahaan, ditetapkan seharga Rp66 per saham. Harga itu berasal dari rata-rata harga tertinggi perdagangan saham IDEA selama 90 hari sebelum pengumuman negosiasi pengambilalihan, sebesar Rp65,02 per saham yang dibulatkan ke atas menjadi Rp66, dan angka ini lebih tinggi dibanding harga pengambilalihan sebesar Rp53,73 per saham sehingga dipakai sebagai acuan. Harga tender itu jauh di bawah harga penutupan saham IDEA di pasar reguler pada 30 November 2026 yang sebesar Rp494 per saham, sehingga Perseroan sendiri memperkirakan partisipasi pemegang saham publik dalam tender offer ini akan minim. Pengendali baru, PT Nawasena Nugra Investama, menargetkan persetujuan Otoritas Jasa Keuangan (OJK) atas rencana ini pada 9 Desember 2026, dengan jadwal indikatif pelaksanaan tender offer pada 14 Desember 2026 hingga 12 Januari 2027, meski jadwal tersebut masih bisa berubah mengikuti tanggal persetujuan OJK.",
+   "Di luar urusan tender offer, Perseroan memaparkan rencana transformasi bisnis ke sektor energi dan pertambangan, mencakup perdagangan bahan bakar jenis Bio Solar untuk kebutuhan operasional tambang serta kegiatan pertambangan batu bara beserta ekosistem logistiknya. Rencana ini akan dijalankan lewat rights issue, yaitu penjualan saham baru yang pemegang saham lama punya hak lebih dulu untuk membeli, dengan pernyataan pendaftaran yang ditargetkan disampaikan ke OJK pada semester I 2027. Dana dari rights issue itu rencananya tidak disetor dengan uang tunai, melainkan dengan mekanisme inbreng, yaitu pengendali baru dan pemilik manfaat akhir Perseroan menyetorkan saham perusahaan tambang dan trading bahan bakar milik mereka sebagai ganti uang kas. Nilai dana yang akan dihimpun maupun kebutuhan investasi untuk transformasi ini belum ditentukan, dan rencana itu masih memerlukan persetujuan pemegang saham dalam RUPSLB (rapat pemegang saham luar biasa) serta persetujuan OJK.",
+   "Sejalan dengan pivot usaha itu, Perseroan berencana melepas dua entitas anak yang dimilikinya saat ini, yaitu PT Aidia Indonesia Propertindo dan PT Idea Skill Academy, setelah aset energi dan pertambangan rampung dimasukkan lewat inbreng. Perseroan juga mengoreksi jawaban sebelumnya kepada Bursa dengan menyatakan akan memindahkan alamat kantornya dalam satu tahun ke depan, setelah sebelumnya mengaku tidak ada rencana perubahan padahal alamat kantor saat ini sama dengan PT Idea Asia Investama. Terkait pertanyaan Bursa soal anak usaha bernama PT Idea Skill Academy yang tidak tercatat di laporan keuangan per 30 Juni 2026, Perseroan menjelaskan bahwa entitas itu bukan perusahaan baru, melainkan PT Idea Hospitality Management yang berganti nama pada Maret 2026 setelah berdiri sejak 2020."
+  ],
+  "fotoAdegan": "Coal loader stacking black coal at a riverside stockpile yard, workers in high-visibility vests, hazy overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik, karena rencana rights issue untuk memasukkan aset energi dan pertambangan milik pengendali baru lewat inbreng berpotensi mendilusi kepemilikan investor lama tanpa kejelasan valuasi atau jumlah saham baru yang akan terbit, sementara bisnis pendidikan yang jadi inti Perseroan justru akan dilepas lewat divestasi dua anak usaha. Yang perlu dicermati adalah jumlah saham beredar dan laba per saham: rights issue menambah saham baru di pasar, dan kalau aset yang disetor pengendali baru dinilai kemahalan, porsi kepemilikan pemegang saham lama ikut tergerus sementara laba yang dibagi per saham bisa menyusut. Ekuitas Perseroan juga akan berubah signifikan begitu aset tambang dan trading bahan bakar itu resmi tercatat sebagai modal disetor bukan tunai. Yang perlu dipantau selanjutnya adalah apakah OJK merestui tender offer sesuai target 9 Desember 2026 dengan periode pelaksanaan 14 Desember 2026 sampai 12 Januari 2027, serta pernyataan pendaftaran rights issue yang ditargetkan masuk ke OJK pada semester I 2027, karena di situ besaran dilusi dan valuasi aset inbreng akan terungkap.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Target persetujuan OJK atas rencana tender offer wajib"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Mulai periode indikatif pelaksanaan tender offer wajib"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Akhir periode indikatif pelaksanaan tender offer wajib"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-wskt-12-januari-2027-jadwal-ditetapkan-dps-18-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WSKT 12 Januari 2027: [Jadwal] Ditetapkan, DPS 18 Des",
+  "deck": "Waskita Karya menjadwalkan RUPS Luar Biasa pada 12 Januari 2027 secara elektronik lewat eASY.KSEI, dengan pemegang saham per 18 Desember 2026 yang berhak hadir.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:57:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_WSKT_E001_f3328574-1df0-4de6-a297-2ab3bad5f3b2-20261204205708.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSKT",
+  "tags": [
+   "WSKT",
+   "RUPSLB",
+   "Waskita Karya",
+   "RUPS"
+  ],
+  "body": [
+   "PT Waskita Karya (Persero) Tbk mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 12 Januari 2027, pukul 14.00 WIB. Rapat akan berlangsung sepenuhnya secara elektronik melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI) di tautan akses.ksei.co.id, tanpa pertemuan fisik. Dokumen ini ditandatangani oleh Direksi Waskita Karya dan ditujukan kepada BEI serta OJK sesuai kewajiban POJK Nomor 15/2020.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau tercatat di penitipan kolektif KSEI per 18 Desember 2026, sampai penutupan perdagangan di Bursa Efek Indonesia pada tanggal itu. Pemanggilan resmi yang memuat agenda rapat akan diumumkan pada 21 Desember 2026 melalui situs KSEI, situs BEI, dan situs Waskita Karya. Pemegang saham yang ingin mengusulkan mata acara rapat harus menyampaikannya paling lambat 14 Desember 2026, sesuai syarat dalam Anggaran Dasar Perseroan dan POJK Nomor 15/2020.",
+   "Bagi pemegang saham yang ingin hadir secara elektronik, pemberian kuasa dan suara lewat e-Proxy melalui eASY.KSEI dapat dilakukan sejak tanggal pemanggilan rapat hingga satu hari kerja sebelum rapat, yaitu paling lambat 11 Januari 2027. Dokumen pengumuman ini belum memuat agenda atau mata acara RUPSLB itu sendiri, karena agenda baru akan disertakan dalam pemanggilan resmi pada 21 Desember 2026."
+  ],
+  "fotoAdegan": "Workers at a toll road construction site in Indonesia, cranes and rebar frames under morning light",
+  "takeaway": "Laporan ini netral bagi Waskita Karya karena isinya baru sebatas jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan korporasi apa pun yang bisa dinilai menambah atau mengurangi nilai perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh di sini, pelaku pasar baru perlu memperhatikan dokumen ini karena menentukan siapa yang berhak memberi suara nanti, yaitu pemegang saham yang tercatat per 18 Desember 2026. Yang harus dipantau selanjutnya adalah pemanggilan resmi RUPSLB pada 21 Desember 2026, sebab di situlah agenda sebenarnya, misalnya perubahan direksi, aksi korporasi, atau persetujuan lain, baru akan diungkap sebelum rapat digelar pada 12 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Batas usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Tanggal pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB diumumkan, memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Batas akhir pemberian kuasa elektronik (e-Proxy)"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pelaksanaan RUPSLB WSKT"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-unvr-29-januari-2027-jadwal-rapat-dan-tenggat-usul-agenda",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB UNVR 29 Januari 2027: [Jadwal] Rapat dan Tenggat Usul Agenda",
+  "deck": "Unilever Indonesia menjadwalkan RUPSLB 29 Januari 2027, dengan pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:53:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UNVR_E001_5cfe7208-695b-4a61-b9ec-0507075a426e-20261204205329.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNVR",
+  "tags": [
+   "UNVR",
+   "RUPSLB",
+   "Unilever Indonesia",
+   "pasar modal"
+  ],
+  "body": [
+   "Unilever Indonesia Tbk (UNVR) mengumumkan rencana menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 29 Januari 2027 pukul 10.00 WIB. Rapat akan berlangsung secara fisik di Grha Unilever, BSD Green Office Park, Tangerang, sekaligus secara elektronik melalui platform eASY.KSEI milik PT Kustodian Sentral Efek Indonesia (KSEI). Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat di Daftar Pemegang Saham perusahaan atau di sub rekening efek KSEI pada penutupan perdagangan Bursa Efek Indonesia tanggal 18 Desember 2026 pukul 16.00 WIB. Agenda resmi rapat belum diumumkan dalam dokumen ini dan baru akan dimuat dalam Pemanggilan Rapat pada 21 Desember 2026, yang akan dipublikasikan di situs BEI, situs Unilever, dan situs KSEI.",
+   "Perusahaan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Syaratnya, pengusul harus mewakili minimal 1/20 dari total saham Unilever dengan hak suara yang sah, mengajukan usulan secara tertulis dengan alasan dan bahan pendukung, serta memastikan usulan itu tidak bertentangan dengan Anggaran Dasar perusahaan maupun aturan OJK. Usulan itu harus sudah diterima Direksi Unilever paling lambat Senin, 14 Desember 2026, pada jam kantor perusahaan, yakni tujuh hari sebelum Pemanggilan Rapat.",
+   "Bagi pemegang saham yang tidak bisa hadir langsung, Unilever menyediakan fasilitas kuasa elektronik (e-Proxy) melalui eASY.KSEI atau kuasa konvensional kepada perwakilan independen yang ditunjuk perusahaan, dengan formulir yang bisa diunduh di www.unilever.co.id. Fasilitas e-Proxy ini bisa digunakan sejak tanggal Pemanggilan Rapat hingga paling lambat Kamis, 28 Januari 2027 pukul 12.00 WIB, atau satu hari kerja sebelum rapat berlangsung."
+  ],
+  "fotoAdegan": "Workers in a consumer goods factory packaging boxes on a busy conveyor belt, bright warehouse lighting",
+  "takeaway": "Pengumuman ini netral bagi Unilever Indonesia, sebab isinya baru soal jadwal dan mekanisme RUPSLB, bukan keputusan atau agenda substantif yang sudah bisa dinilai dampaknya. Agenda resmi rapat, yang biasanya memuat hal-hal yang langsung mengubah pos kinerja seperti permodalan, pembagian dividen, atau jumlah saham beredar, baru akan terungkap setelah Pemanggilan Rapat terbit, jadi pelaku pasar belum punya dasar untuk menilai apakah rapat ini akan menguntungkan atau merugikan pemegang saham. Yang perlu dipantau berikutnya adalah Pemanggilan Rapat resmi pada 21 Desember 2026 yang akan mengumumkan agenda sebenarnya, serta tenggat pengajuan usulan mata acara oleh pemegang saham pada 14 Desember 2026 kalau ada pihak yang ingin menambahkan topik ke dalam rapat.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Batas akhir pengajuan usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Tanggal pencatatan pemegang saham yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-28",
+    "acara": "Batas akhir penggunaan fasilitas e-Proxy sebelum RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Pelaksanaan RUPSLB Unilever Indonesia"
+   }
+  ]
+ },
+ {
   "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
   "category": "Industri",
   "title": "Satgas [Gagalkan] Penyelundupan 619 Ribu Benih Lobster",
@@ -82,6 +250,84 @@ var ARTICLES = [
   "imageV": "mx91fpig"
  },
  {
+  "slug": "sdra-tippy-joesoef-efektif-jadi-presiden-komisaris-3-des",
+  "category": "Aksi Korporasi",
+  "title": "SDRA: Tippy Joesoef Efektif Jadi [Presiden Komisaris] 3 Des",
+  "deck": "OJK menyetujui dan Direksi menetapkan Tippy Joesoef efektif menjabat Presiden Komisaris Independen SDRA sejak 3 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:37:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDRA_E019_88a61501-4873-4bdf-b27d-012f8265dab1-20261204203742.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SDRA",
+  "tags": [
+   "SDRA",
+   "Bank Woori Saudara",
+   "Komisaris",
+   "Tata Kelola"
+  ],
+  "body": [
+   "Bank Woori Saudara Indonesia 1906 Tbk (SDRA) mengumumkan Tippy Joesoef resmi efektif menjabat sebagai Presiden Komisaris Independen sejak 3 Desember 2026. Pengangkatan ini merupakan kelanjutan dari keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 26 November 2026, yang saat itu sudah menyetujui penunjukan Tippy namun baru berlaku efektif setelah ia lolos uji kemampuan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan.",
+   "OJK memberikan persetujuan itu lewat Keputusan Anggota Dewan Komisioner Nomor KEPR-210/D.03/2026 tanggal 30 November 2026, yang disampaikan ke bank melalui surat Nomor SR-670/PB.13/2026 tanggal 1 Desember 2026. Berbekal persetujuan tersebut, Direksi SDRA menerbitkan Surat Keputusan Nomor 126/KEP.DIR/HC.II/XII/2026 tanggal 3 Desember 2026 yang menetapkan Tippy efektif menjabat Presiden Komisaris Independen sejak tanggal itu, sekaligus mencabut surat keputusan sebelumnya Nomor 070/KEP.DIR/HC.II/VII/2026 tanggal 25 Juni 2026 yang mengangkatnya sebagai Komisaris Independen biasa.",
+   "Dalam surat persetujuannya, OJK juga mewajibkan SDRA melaporkan pengangkatan efektif ini disertai akta RUPS kepada Departemen Pengawasan Bank Swasta 1 selambat-lambatnya 10 hari kerja setelah tanggal efektif. Perseroan menyebutkan bahwa susunan pengurus terbaru akan dituangkan dalam akta notaris tersendiri."
+  ],
+  "fotoAdegan": "Exterior of modern glass bank office towers in Jakarta's SCBD business district under a cloudy afternoon sky.",
+  "takeaway": "Laporan ini netral bagi SDRA karena murni menegaskan tanggal efektif posisi yang sudah disetujui RUPSLB sejak akhir November, tanpa ada perubahan pada angka keuangan bank. Pos yang tersentuh adalah tata kelola perusahaan, bukan laporan keuangan seperti ekuitas atau laba per saham, sebab Presiden Komisaris Independen bertugas mengawasi direksi dan menjaga agar keputusan bisnis bank tidak hanya menguntungkan pemegang saham pengendali, sehingga pasar tetap memperhatikan siapa yang mengisi posisi ini. Yang perlu dipantau berikutnya adalah pelaporan resmi SDRA ke OJK disertai akta RUPS atas pengangkatan ini, yang menurut surat OJK harus disampaikan paling lambat 10 hari kerja sejak 3 Desember 2026, serta penerbitan akta notaris yang memuat susunan pengurus terbaru perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-26",
+    "acara": "RUPSLB menyetujui pengangkatan Tippy Joesoef sebagai Presiden Komisaris"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "OJK menyetujui fit and proper test Tippy Joesoef"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Tippy Joesoef efektif menjabat Presiden Komisaris Independen"
+   }
+  ]
+ },
+ {
+  "slug": "doid-jawab-bursa-soal-gugatan-biru-rp21-8-miliar-belum-dilaporkan",
+  "category": "Aksi Korporasi",
+  "title": "DOID Jawab Bursa Soal Gugatan BIRU Rp21,8 Miliar [Belum Dilaporkan]",
+  "deck": "DOID jelaskan ke Bursa dua gugatan Rp21,8 miliar terhadap anak usaha BIRU, belum dilaporkan ke OJK karena dinilai tidak material. Sidang lanjutan 8-9 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:27:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DOID_E023A_f785f4c3-1f3e-46d4-9a29-d42d3df334bc-20261204202722.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "perkara hukum",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT BUMA Internasional Grup Tbk (DOID) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas surat permintaan penjelasan BEI tanggal 27 November 2026 terkait dua perkara hukum yang menyeret anak usahanya, PT Bisa Ruang Nuswantara (BIRU), yang dimiliki 99,99 persen oleh DOID. Kedua perkara, bernomor 1377/Pdt.G/2025/PN.Jkt.Sel dan 1388/Pdt.G/2025/PN.Jkt.Sel di Pengadilan Negeri Jakarta Selatan, diajukan oleh PT Elite Tutors Indonesia (ETI) dengan tuduhan perbuatan melawan hukum. BIRU berstatus tergugat, sementara DOID menjadi salah satu turut tergugat bersama Kanya Stira Sjahrir dan Building Maintenance Training Center General Incorporated Foundation; perkara kedua juga menyeret Indonesian Manpower Solution Co. Ltd. sebagai turut tergugat tambahan. Nilai tuntutan perkara pertama Rp1,78 miliar dan perkara kedua Rp20,03 miliar, sehingga totalnya Rp21,81 miliar. BIRU menerima somasi pertama dari ETI pada 20 dan 24 Oktober 2025, dan kedua perkara kini berstatus pemanggilan kedua dengan sidang lanjutan dijadwalkan 8 dan 9 Desember 2026.",
+   "Perseroan menjelaskan mengapa kedua perkara tidak diungkapkan dalam laporan keuangan konsolidasian per 31 Desember 2025, 30 Juni 2026, dan 30 September 2026. Berdasarkan kajian hukum independen, DOID menilai kemungkinan arus keluar dana dari kedua perkara tergolong remote alias sangat kecil, karena persidangan masih di tahap pemanggilan para pihak dan belum masuk pemeriksaan pokok perkara. Dengan penilaian itu, Perseroan tidak membentuk provisi atau cadangan dana atas kedua gugatan tersebut sesuai PSAK 237. Perseroan juga menegaskan kedua perkara telah diinformasikan kepada auditor, KAP Aria Kanaka & Rekan, saat proses audit laporan keuangan 2025 dan reviu laporan interim per 30 Maret 2026.",
+   "Soal kewajiban lapor ke Otoritas Jasa Keuangan dan pengumuman ke publik, Perseroan mengakui belum melakukannya. Alasannya, total nilai tuntutan Rp21,81 miliar atau setara US$1,3 juta pada saat gugatan terdaftar di SIPP pada 8 dan 9 Desember 2025 hanya setara 2,66 persen dari ekuitas Perseroan per 31 Desember 2025 yang saat itu tercatat US$48,87 juta, jauh di bawah ambang batas materialitas 20 persen menurut POJK 17/2020. Penilaian itu dibuat secara internal pada 8 dan 9 Desember 2025 dan menurut Perseroan belum pernah diperbarui, meskipun ekuitas DOID kemudian anjlok menjadi hanya US$2,50 juta per 30 Juni 2026, sebelum naik kembali ke US$10,49 juta per 30 September 2026. Surat tanggapan ini ditandatangani oleh Direktur DOID, Silfanny Fadillah Bahar."
+  ],
+  "fotoAdegan": "Exterior steps of a government district court building in Jakarta, pedestrians walking past pillars under overcast sky",
+  "takeaway": "Laporan ini condong negatif karena yang terungkap bukan sekadar dua gugatan terhadap anak usaha BIRU, melainkan juga modal bersih DOID yang sempat menyusut drastis dari US$48,87 juta per akhir 2025 menjadi hanya US$2,50 juta per Juni 2026, sebelum naik kembali ke US$10,49 juta per September 2026. Modal bersih atau ekuitas ini penting karena menjadi bantalan perusahaan menanggung kerugian dan utang, jadi penyusutan tajam seperti ini biasanya menandakan beban kerugian atau utang yang berat, sejalan dengan rencana restrukturisasi obligasi BOLD senilai Rp2,8 triliun yang baru diberitakan pekan ini. Perseroan sendiri mengakui belum memperbarui penilaian materialitas gugatan setelah ekuitasnya anjlok, padahal nilai tuntutan Rp21,81 miliar yang dulu cuma setara 2,66 persen dari ekuitas lama bisa jadi porsi jauh lebih besar dibanding ekuitas yang sekarang jauh lebih kecil. Yang perlu dipantau selanjutnya adalah sidang lanjutan di Pengadilan Negeri Jakarta Selatan pada 8 dan 9 Desember 2026, serta apakah Bursa akan tetap meminta Perseroan melapor ke OJK dan mengumumkan perkara ini ke publik meski Perseroan menilainya belum material.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Sidang lanjutan dua gugatan BIRU di PN Jakarta Selatan"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Sidang lanjutan hari kedua di PN Jakarta Selatan"
+   }
+  ]
+ },
+ {
   "slug": "tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko",
   "category": "Ketenagakerjaan",
   "title": "TUKU Pekerjakan 12 [Teman Tuli] Jadi Barista di 6 Toko",
@@ -107,6 +353,126 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan pengakuan resmi dari Pemprov DKI Jakarta atas praktik yang sudah berjalan: TUKU mempekerjakan 12 Teman Tuli sebagai barista di enam tokonya di Jabodetabek dan Bandung, dan MAKA sebagai induk usaha menyesuaikan pelatihan serta pendampingan untuk mereka. Yang terdampak langsung adalah Teman Tuli yang bekerja di toko-toko itu, dan juga tim TUKU lainnya yang mulai belajar BISINDO agar bisa bekerja sama sehari-hari. Dari berita ini belum cukup bukti untuk menyimpulkan apakah Pemprov DKI Jakarta sedang mengarah ke dorongan yang lebih luas, misalnya menuntut makin banyak perusahaan membuka lowongan serupa, atau ini murni apresiasi untuk satu kasus yang menonjol. Yang masih kurang adalah informasi berapa banyak perusahaan lain yang juga diapresiasi dalam Jakarta Setara Talenta Expo 2026 ini, serta ada atau tidaknya target dan insentif konkret dari Pemprov DKI Jakarta untuk mendorong lebih banyak lapangan kerja bagi penyandang disabilitas di luar kasus TUKU.",
   "imageV": "mx91fpv0"
+ },
+ {
+  "slug": "go-private-igar-buyback-naik-ke-rp1-200-rupslb-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR: [Buyback] Naik ke Rp1.200, RUPSLB 9 Desember",
+  "deck": "IGAR merevisi harga pembelian kembali saham publik jadi Rp1.200 per saham dari sebelumnya Rp1.050, berlaku untuk 155,66 juta saham menjelang RUPSLB 9 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:01:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IGAR_E019_b92c90d9-048c-4b6e-ab53-ca9c7d3cca55-20261204200142.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IGAR",
+  "tags": [
+   "IGAR",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "body": [
+   "Champion Pacific Indonesia Tbk (IGAR) menerbitkan perbaikan dan tambahan atas Keterbukaan Informasi terkait rencana perubahan status dari perusahaan terbuka menjadi perusahaan tertutup (go private) dan penghapusan pencatatan saham (delisting) dari Bursa Efek Indonesia. Dalam dokumen bertanggal 4 Desember 2026, Direksi menetapkan harga pembelian kembali (buyback) saham milik pemegang saham publik sebesar Rp1.200 per saham, naik dari Rp1.050 per saham yang diumumkan sebelumnya. Harga baru ini berlaku untuk seluruh 155.658.180 saham publik, setara 16,78 persen dari total saham IGAR yang telah ditempatkan dan disetor penuh.",
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) untuk menyetujui rencana ini akan digelar Rabu, 9 Desember 2026 pukul 10.00 WIB di Mitsui House Jakarta, sekaligus secara elektronik lewat sistem eASY.KSEI. Agenda rapat mencakup persetujuan buyback, perubahan status Perseroan, dan perubahan anggaran dasar. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam daftar pemegang saham per 16 November 2026. Perdagangan saham IGAR sendiri sudah disuspensi BEI sejak 16 Oktober 2026 menyusul permohonan delisting yang diajukan Perseroan pada 15 Oktober 2026.",
+   "Jika disetujui RUPSLB, pembayaran buyback kepada pemegang saham publik yang mengajukan permohonan akan dilakukan dalam empat periode, yaitu 15 Februari 2027, 14 Mei 2027, 16 Agustus 2027, dan 2 November 2027. Permohonan untuk ikut menjual saham wajib diajukan paling lambat 21 Oktober 2027 pukul 16.00 WIB melalui perusahaan efek yang ditunjuk dan KSEI. Keseluruhan jangka waktu pelaksanaan buyback dibatasi maksimal 12 bulan sejak pengumuman awal pada 2 November 2026, yakni sampai 2 November 2027."
+  ],
+  "fotoAdegan": "Jakarta stock exchange building exterior with glass facade reflecting a cloudy sky, traffic passing on the street below",
+  "takeaway": "Revisi ini tetap condong negatif bagi fundamental IGAR, karena kenaikan harga buyback dari Rp1.050 ke Rp1.200 per saham menambah kas yang harus dikeluarkan Perseroan sekitar Rp23,35 miliar dibanding rencana sebelumnya, dari total sekitar Rp186,79 miliar untuk menebus seluruh 155,66 juta saham publik. Pos yang tersentuh adalah kas dan ekuitas Perseroan, karena dana sebesar itu keluar dari kas internal untuk menarik saham dari publik, bukan untuk membiayai ekspansi usaha, sementara jumlah saham yang beredar di tangan publik akan menyusut habis begitu buyback tuntas. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 9 Desember 2026 yang menentukan apakah seluruh rencana buyback dan go private ini resmi disetujui, serta pembayaran tahap pertama pada 15 Februari 2027 bagi pemegang saham yang ikut menjual sahamnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPSLB persetujuan go private, delisting, dan buyback IGAR"
+   },
+   {
+    "tanggal": "2027-02-15",
+    "acara": "Pembayaran buyback saham publik IGAR Periode I"
+   },
+   {
+    "tanggal": "2027-05-14",
+    "acara": "Pembayaran buyback saham publik IGAR Periode II"
+   },
+   {
+    "tanggal": "2027-08-16",
+    "acara": "Pembayaran buyback saham publik IGAR Periode III"
+   },
+   {
+    "tanggal": "2027-10-21",
+    "acara": "Batas akhir pengajuan permohonan ikut buyback IGAR"
+   },
+   {
+    "tanggal": "2027-11-02",
+    "acara": "Pembayaran buyback Periode IV, akhir jangka waktu buyback"
+   }
+  ]
+ },
+ {
+  "slug": "futr-jawab-bei-soal-lonjakan-harga-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "FUTR Jawab BEI soal Lonjakan Harga: [Tak Ada] Fakta Material Baru",
+  "deck": "FUTR menyatakan tak ada fakta material baru selain pengunduran diri direksi yang sudah diumumkan, menanggapi permintaan penjelasan BEI atas lonjakan harga dan transaksi sahamnya pada 1 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:00:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_FUTR_E023A_d2e9f5b9-ece6-4706-b358-667087dd0eb0-20261204200045.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FUTR",
+  "tags": [
+   "FUTR",
+   "volatilitas saham",
+   "RUPSLB",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Futura Energi Global Tbk (FUTR) menjawab surat Bursa Efek Indonesia Nomor S-14936/BEI.PP1/12-2026 tanggal 2 Desember 2026 yang meminta penjelasan atas lonjakan harga dan aktivitas transaksi saham FUTR pada 1 Desember 2026. Dalam surat balasan bernomor 108/FUTR-BEI/SRT-01/XII/2026 yang diteken Direktur Utama Anggara Suryawan, perseroan menyatakan tidak ada informasi atau fakta material yang belum diungkap ke publik, selain keterbukaan informasi tanggal 2 Desember 2026 tentang pengunduran diri seorang anggota direksi. Perseroan juga menegaskan, berdasarkan data Daftar Pemegang Saham dari Biro Administrasi Efek, tidak ada aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017.",
+   "Soal rencana ke depan, FUTR memastikan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 14 Desember 2026 dengan dua agenda: persetujuan penambahan kegiatan usaha perseroan, termasuk perubahan Pasal 3 Anggaran Dasar agar sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, serta perubahan susunan direksi. Selain itu, perseroan menyebut masih menindaklanjuti rencana transaksi yang sudah diumumkan dalam keterbukaan informasi tanggal 1 Oktober 2026, dengan pelaksanaannya menunggu terpenuhinya ketentuan peraturan pasar modal yang berlaku. Di luar dua hal tersebut, FUTR menyatakan belum ada rencana aksi korporasi lain yang berdampak material terhadap pencatatan sahamnya dalam tiga bulan ke depan.",
+   "Terkait permintaan BEI agar Corporate Secretary mengonfirmasi rencana pemegang saham utama, perseroan menyampaikan bahwa setelah dikonfirmasi, pemegang saham utama menyatakan sampai saat ini belum memiliki rencana apa pun terhadap kepemilikan sahamnya di FUTR."
+  ],
+  "fotoAdegan": "Jakarta financial district skyscrapers reflecting afternoon light, light traffic moving along a wide avenue below",
+  "takeaway": "Surat ini netral bagi fundamental FUTR karena isinya konfirmasi, bukan perubahan baru: perusahaan memastikan tidak ada fakta material tersembunyi dan pemegang saham utama belum berniat mengubah kepemilikannya, jadi lonjakan harga pada 1 Desember tidak didukung katalis fundamental baru yang diumumkan hari ini. Dua hal yang disebut berpotensi menyentuh struktur permodalan nanti, yakni penambahan kegiatan usaha yang akan dimintakan persetujuan di RUPSLB dan transaksi yang sudah diumumkan sejak 1 Oktober 2026, tapi keduanya belum punya angka atau detail yang bisa dinilai dampaknya terhadap modal atau jumlah saham beredar. Yang perlu dipantau pemegang saham adalah hasil RUPSLB pada 14 Desember 2026, terutama agenda perubahan susunan direksi dan perluasan bidang usaha, serta perkembangan lebih lanjut dari rencana transaksi yang diumumkan 1 Oktober 2026 begitu syarat regulasinya terpenuhi.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "RUPSLB membahas penambahan kegiatan usaha dan perubahan susunan direksi"
+   }
+  ]
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-smii-rp2-5-triliun-delisting-bei-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi SMII Rp2,5 Triliun: [Delisting] BEI 7 Desember",
+  "deck": "Dua seri surat utang SMII senilai total Rp2,5 triliun berhenti diperdagangkan di BEI mulai 7 Desember 2026 karena jatuh tempo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T19:39:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMII_B012_7bd6216e-d5cd-4095-8ca3-e80c56b8342a-20261204193924.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMII",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk",
+   "jatuh tempo"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa dua seri surat utang milik emiten berkode SMII tidak lagi tercatat dan tidak bisa diperdagangkan di bursa mulai 7 Desember 2026 karena telah jatuh tempo. Pengumuman bernomor Peng-JTO-00069/BEI.PP3/12-2026 ini diteken oleh Divisi Penilaian Perusahaan 3 dan Divisi Pengaturan dan Operasional Perdagangan BEI.",
+   "Seri pertama adalah Obligasi Berkelanjutan IV Sarana Multi Infrastruktur Tahap IV Tahun 2025 Seri A dengan kode SMII04ACN4, bernilai Rp800 miliar, diterbitkan 27 November 2025. Seri kedua adalah Sukuk Mudharabah Berkelanjutan III Sarana Multi Infrastruktur Tahap II Tahun 2025 Seri A dengan kode SMSMII03ACN2, bernilai Rp1,7 triliun, juga diterbitkan 27 November 2025. Kedua instrumen ini sama-sama jatuh tempo pada 7 Desember 2026, sehingga total nilai yang jatuh tempo mencapai Rp2,5 triliun.",
+   "Delisting akibat jatuh tempo ini bersamaan waktu dengan rencana SMII mencatatkan obligasi dan sukuk baru senilai Rp4,61 triliun di BEI pada 21 Desember 2026, seperti diberitakan sebelumnya. Dengan kata lain, perseroan tampak mengganti sebagian utang yang lunas dengan penerbitan surat utang baru dalam program berkelanjutan yang sudah disetujui regulator."
+  ],
+  "fotoAdegan": "Aerial view of a toll road interchange with highway lights trailing at dusk, moderate traffic, Indonesia infrastructure",
+  "takeaway": "Laporan ini netral bagi fundamental SMII karena jatuh tempo obligasi adalah kejadian yang sudah dijadwalkan sejak tanggal penerbitan, bukan kabar baru soal kesehatan keuangan perusahaan. Yang tersentuh adalah pos arus kas pendanaan, karena perseroan harus menyiapkan dana sekitar Rp2,5 triliun untuk melunasi pokok utang kepada pemegang obligasi dan sukuk begitu jatuh tempo. Yang perlu dipantau adalah apakah pelunasan ini berjalan lancar tanpa gagal bayar, dan apakah rencana pencatatan obligasi serta sukuk baru senilai Rp4,61 triliun pada 21 Desember 2026 benar terwujud sebagai pengganti pendanaan yang jatuh tempo.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Obligasi dan sukuk SMII berhenti diperdagangkan di BEI karena jatuh tempo"
+   }
+  ]
  },
  {
   "slug": "hipmi-dorong-maskapai-sajikan-menu-umkm-lokal",
@@ -885,6 +1251,48 @@ var ARTICLES = [
    {
     "tanggal": "2027-10-01",
     "acara": "Jatuh tempo fasilitas pinjaman baru Bank Shinhan Indonesia"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-dmmx-12-januari-2027-pendaftaran-tutup-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB DMMX 12 Januari 2027: [Pendaftaran] Tutup 18 Desember",
+  "deck": "Digital Mediatama Maxima (DMMX) menjadwalkan RUPSLB pada 12 Januari 2027; pendaftaran pemegang saham yang berhak hadir ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T14:29:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DMMX_E001_d5f6275f-51cb-4947-b91d-9083d881ba47-20261204142944.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DMMX",
+  "tags": [
+   "DMMX",
+   "RUPSLB",
+   "Digital Mediatama Maxima",
+   "RUPS"
+  ],
+  "body": [
+   "PT Digital Mediatama Maxima Tbk (DMMX) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 15.00 WIB, di Mangkuluhur City Tower One Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Jumat, 18 Desember 2026 pukul 16.00 WIB, atau pemilik saham di sub rekening KSEI pada penutupan perdagangan di Bursa Efek Indonesia pada tanggal yang sama. Pemanggilan resmi yang memuat agenda rapat akan diterbitkan melalui situs BEI, situs KSEI, dan situs perusahaan pada 21 Desember 2026.",
+   "Rapat ini akan digelar secara elektronik melalui aplikasi eASY.KSEI, dengan fasilitas e-proxy dan e-voting yang memungkinkan pemegang saham memberikan kuasa dan memberikan suara tanpa hadir fisik. Aplikasi tersebut akan dibuka sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, tepatnya hingga pukul 12.00 WIB pada 11 Januari 2027.",
+   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Usulan harus diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu pemegang saham atau lebih yang bersama-sama mewakili sedikitnya 1/20 dari total saham dengan hak suara, disertai alasan dan bahan usulan, serta tidak bertentangan dengan peraturan yang berlaku. Surat pengumuman ini ditandatangani oleh Direktur Utama Budiasto Kusuma dan merujuk pada surat sebelumnya bernomor 094/CORP-DMMX/XI/2026."
+  ],
+  "fotoAdegan": "Modern glass office tower in Jakarta's business district photographed from street level under a clear afternoon sky.",
+  "takeaway": "Pengumuman ini sendiri netral bagi DMMX, sebab isinya baru soal jadwal dan tata cara, belum memuat agenda atau keputusan apa pun yang akan diambil. Yang perlu diperhatikan pemegang saham adalah bahwa agenda rapat baru akan terungkap lewat surat pemanggilan resmi, dan agenda itulah yang nanti menentukan apakah RUPSLB ini menyentuh hal-hal mendasar seperti perubahan struktur modal, jumlah saham beredar, atau susunan direksi dan komisaris, karena RUPSLB biasanya memang dipakai untuk keputusan di luar agenda rutin tahunan. Bagi yang ingin memberikan suara, batas waktunya ketat: harus sudah tercatat sebagai pemegang saham per 18 Desember 2026, sementara usulan mata acara dari pemegang saham harus masuk paling lambat tujuh hari sebelum pemanggilan pada 21 Desember 2026. Yang paling layak dipantau selanjutnya adalah isi surat pemanggilan resmi pada 21 Desember 2026, karena di situlah agenda sebenarnya baru akan terlihat.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "RUPSLB digelar di Jakarta"
    }
   ]
  },
@@ -24418,8 +24826,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-trio-28-desember-dps-pemegang-saham-per-3-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TRIO 28 Desember: [DPS] Pemegang Saham per 3 Desember",
-  "deck": "Trikomsel Oke (TRIO) menjadwalkan RUPSLB pada Senin, 28 Desember 2026. Pemegang saham yang berhak hadir ditentukan dari daftar per 3 Desember 2026.",
+  "title": "RUPSLB TRIO 28 Desember: [Agenda] Ganti Direktur & Ubah AD",
+  "deck": "Trikomsel Oke (TRIO) merilis pemanggilan resmi RUPSLB 28 Desember 2026: agenda ubah anggaran dasar soal jumlah direksi, dan persetujuan mundurnya Direktur Matthew Paul Richards.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T10:50:26",
@@ -24429,16 +24837,17 @@ var ARTICLES = [
   "tags": [
    "TRIO",
    "RUPSLB",
-   "Trikomsel Oke",
-   "Pemegang Saham"
+   "Direksi",
+   "Anggaran Dasar"
   ],
   "body": [
-   "PT Trikomsel Oke Tbk (TRIO) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) di Jakarta pada Senin, 28 Desember 2026 pukul 09.30 WIB, dengan lokasi di Jl. Kebon Sirih Raya No. 63, Jakarta Pusat. Pemanggilan resmi yang memuat mata acara rapat baru akan diumumkan melalui situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs resmi perseroan pada Jumat, 4 Desember 2026, sehingga agenda rapat belum terungkap dalam pengumuman ini.",
-   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan di Bursa Efek Indonesia hari Kamis, 3 Desember 2026 pukul 16.00 WIB. Jika ada pemegang saham yang ingin mengusulkan mata acara tambahan, usulan tersebut harus diterima Direksi paling lambat tujuh hari kalender sebelum tanggal pemanggilan rapat, sesuai Pasal 12 ayat 6 Anggaran Dasar Perseroan dan Pasal 16 POJK No. 15/2020.",
-   "Perseroan juga mengimbau pemegang saham untuk memberikan kuasa melalui fasilitas elektronik eASY.KSEI (e-Proxy) yang disediakan KSEI. Fasilitas ini tersedia sejak tanggal pemanggilan rapat hingga satu hari kerja sebelum RUPSLB digelar, sebagai alternatif bagi pemegang saham yang tidak hadir secara fisik."
+   "PT Trikomsel Oke Tbk (TRIO) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 4 Desember 2026, yang akhirnya membuka agenda yang sebelumnya belum diumumkan. Ada dua mata acara: pertama, mengubah Pasal 15 Anggaran Dasar perseroan yang mengatur jumlah anggota Direksi; kedua, menyetujui pengunduran diri Matthew Paul Richards dari jabatan Direktur. Richards sudah mengajukan surat pengunduran diri sejak 22 Oktober 2026 dan perseroan mengumumkannya ke publik pada 26 Oktober 2026, sehingga RUPSLB ini pada dasarnya mengesahkan keputusan yang sudah berjalan.",
+   "Rapat tetap dijadwalkan Senin, 28 Desember 2026 pukul 09.30 WIB, namun kini dipastikan digelar sepenuhnya secara elektronik melalui eASY.KSEI, sistem rapat elektronik milik PT Kustodian Sentral Efek Indonesia (KSEI). Ini mengoreksi informasi sebelumnya yang menyebut lokasi rapat di kantor perseroan, Jl. Kebon Sirih Raya, Jakarta Pusat. Kehadiran fisik di lokasi hanya dilakukan oleh pihak independen yang ditunjuk perseroan, yaitu PT Raya Saham Registra, selaku Biro Administrasi Efek (BAE) yang bertugas menerima kuasa dari pemegang saham.",
+   "Syarat keikutsertaan tidak berubah: pemegang saham yang berhak hadir atau memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per 3 Desember 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sebelumnya.",
+   "Bagi pemegang saham yang tidak hadir langsung, perseroan menyediakan dua cara memberi kuasa. Surat kuasa konvensional, dengan dokumen asli yang wajib diterima PT Raya Saham Registra paling lambat Senin, 21 Desember 2026 pukul 16.00 WIB. Atau e-Proxy melalui situs eASY.KSEI, paling lambat Rabu, 23 Desember 2026 pukul 12.00 WIB, satu hari kerja sebelum rapat."
   ],
   "fotoAdegan": "Customers browsing smartphones and accessories at a mobile phone retail counter inside an Indonesian shopping mall, bright display lighting",
-  "takeaway": "Laporan ini NETRAL karena isinya hanya pemberitahuan jadwal RUPSLB, bukan agenda atau keputusan yang bisa dinilai dampaknya pada kinerja TRIO. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh di dokumen ini, karena agenda rapat baru terungkap saat pemanggilan resmi, bukan di pemberitahuan rencana ini. Satu-satunya hal konkret adalah batas pencatatan pemegang saham (DPS) pada 3 Desember 2026, yaitu tanggal yang menentukan siapa saja yang berhak datang dan memberi suara di rapat. Yang perlu dipantau berikutnya adalah pemanggilan resmi berisi agenda rapat pada 4 Desember 2026, serta pelaksanaan RUPSLB itu sendiri pada 28 Desember 2026, karena di situlah keputusan yang berpengaruh ke investor baru akan terlihat.",
+  "takeaway": "Pemanggilan ini netral bagi TRIO, karena isinya murni formalitas tata kelola, mengesahkan pengunduran diri direktur yang sudah diumumkan sejak akhir Oktober dan menyesuaikan jumlah kursi Direksi di Anggaran Dasar, bukan transaksi yang mengubah modal atau arus kas perseroan. Dokumen ini tidak menyentuh pos yang biasa dipantau investor seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, karena agendanya murni soal susunan dan jumlah anggota Direksi, bukan aksi korporasi yang melibatkan uang atau saham baru. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 28 Desember 2026 untuk melihat siapa yang mengisi kursi Direksi menggantikan Matthew Paul Richards, serta dua tenggat pemberian kuasa bagi pemegang saham yang tidak hadir langsung, yaitu 21 Desember 2026 untuk surat kuasa konvensional dan 23 Desember 2026 untuk e-Proxy.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
@@ -24452,10 +24861,27 @@ var ARTICLES = [
     "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat diumumkan"
    },
    {
+    "tanggal": "2026-12-21",
+    "acara": "Tenggat surat kuasa konvensional asli diterima BAE"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Tenggat pemberian e-Proxy melalui eASY.KSEI"
+   },
+   {
     "tanggal": "2026-12-28",
     "acara": "Pelaksanaan RUPSLB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T14:21:05",
+    "ringkas": "Pemanggilan resmi RUPSLB TRIO 28 Desember terbit, agendanya ubah anggaran dasar dan persetujuan mundurnya Direktur Matthew Paul Richards.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TRIO_E002_91f83755-1da7-4db2-aada-995fa0b8d3b1-20261204142107.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-04T14:21:05"
  },
  {
   "slug": "dividen-interim-psgo-rp6-per-saham-cair-18-desember-2026",
@@ -44636,8 +45062,8 @@ var ARTICLES = [
  {
   "slug": "bexi-siapkan-dana-rp22-5-miliar-untuk-pelunasan-obligasi",
   "category": "Aksi Korporasi",
-  "title": "BEXI Siapkan Dana Rp22,5 Miliar untuk [Pelunasan] Obligasi",
-  "deck": "Indonesia Eximbank menyatakan telah menyiapkan dana Rp22,5 miliar untuk membayar pokok Obligasi Berkelanjutan IV Tahap VIII Seri C yang jatuh tempo 6 Desember 2026.",
+  "title": "Obligasi BEXI Jatuh Tempo 6 Desember: [Delisting] Mulai 7 Desember",
+  "deck": "BEI mengumumkan obligasi BEXI04CCN8 senilai Rp22,5 miliar berhenti diperdagangkan mulai 7 Desember 2026, sehari setelah jatuh tempo 6 Desember 2026. LPEI sebelumnya sudah menyiapkan dana pelunasannya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T07:43:15",
@@ -44651,12 +45077,33 @@ var ARTICLES = [
    "jatuh tempo"
   ],
   "body": [
-   "Lembaga Pembiayaan Ekspor Indonesia atau Indonesia Eximbank (kode emiten obligasi BEXI) menyampaikan laporan kesiapan kepada Bursa Efek Indonesia pada 5 November 2026 terkait pembayaran pokok Obligasi Berkelanjutan Indonesia Eximbank IV Tahap VIII Tahun 2019 Seri C (BEXI04CCN8) yang jatuh tempo pada 6 Desember 2026 senilai Rp22,5 miliar. Perseroan menyatakan telah menyediakan dana sejumlah itu, dan dana tersebut ditempatkan pada berbagai instrumen keuangan yang likuid, di antaranya penempatan pada bank, sehingga siap dicairkan saat tanggal pelunasan tiba.",
-   "Laporan resmi ke bursa ditandatangani Dyza Rovina selaku Corporate Secretary Indonesia Eximbank. Surat pemberitahuan yang menyertainya ditandatangani Lianawaty Mihardja, Kepala Divisi Pendanaan dan Tresuri (nama dan jabatan ini berasal dari hasil pindaian dokumen sehingga perlu dibaca dengan hati-hati), dan ditembuskan kepada Otoritas Jasa Keuangan serta PT Bank Mandiri (Persero) Tbk selaku wali amanat obligasi ini. Manajemen menegaskan pemenuhan kewajiban keuangan secara tepat waktu dan tepat jumlah adalah komitmen perusahaan, dan menyatakan tidak ada dampak dari peristiwa ini terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+   "Bursa Efek Indonesia mengumumkan pada 4 Desember 2026 bahwa Obligasi Berkelanjutan Indonesia Eximbank IV Tahap VIII Tahun 2019 Seri C dengan kode BEXI04CCN8 akan berhenti tercatat dan tidak lagi dapat diperdagangkan di bursa mulai 7 Desember 2026. Pengumuman bernomor Peng-JTO-00068/BEI.PP3/12-2026 ini menandai berakhirnya masa perdagangan obligasi tersebut setelah jatuh tempo pada 6 Desember 2026, dengan nilai seri saat ini sebesar Rp22,5 miliar.",
+   "Kepastian dana untuk pembayaran sudah disampaikan Indonesia Eximbank (LPEI) lebih dulu. Dalam laporan ke bursa tertanggal 5 November 2026 yang ditandatangani Dyza Rovina selaku Corporate Secretary, perseroan menyatakan telah menyediakan dana Rp22,5 miliar untuk pelunasan pokok obligasi ini, dan dana itu ditempatkan pada instrumen keuangan yang likuid, di antaranya penempatan pada bank, sehingga siap dicairkan saat jatuh tempo. Surat pemberitahuan terkait ditandatangani Lianawaty Mihardja, Kepala Divisi Pendanaan dan Tresuri, dan ditembuskan kepada Otoritas Jasa Keuangan serta PT Bank Mandiri (Persero) Tbk selaku wali amanat.",
+   "Obligasi seri ini merupakan bagian dari Obligasi Berkelanjutan Indonesia Eximbank IV Tahap VIII Tahun 2019, dengan prospektus yang diterbitkan pada 2 Desember 2019 dan obligasi yang diterbitkan pada 6 Desember 2019 untuk jangka waktu tujuh tahun."
   ],
   "fotoAdegan": "Wide exterior view of modern office towers along Jakarta's Sudirman business district, morning light, pedestrians below",
-  "takeaway": "Laporan ini condong positif bagi LPEI karena menegaskan bahwa dana pembayaran utang sudah tersedia penuh, bukan sekadar rencana, sehingga risiko gagal bayar untuk obligasi seri ini mereda. Pos yang tersentuh adalah arus kas, yaitu uang tunai dan setara tunai yang benar-benar bisa dipakai perusahaan kapan saja, dan di sini LPEI menyebut dana itu sudah ditaruh di instrumen likuid seperti penempatan bank sehingga tinggal dicairkan saat jatuh tempo. Pelaku pasar memperhatikan arus kas semacam ini karena perusahaan bisa saja mencatat laba di atas kertas tapi tetap kesulitan membayar utang kalau uangnya tidak cair, sehingga konfirmasi kesiapan dana ini mengurangi ketidakpastian bagi pemegang obligasi. Yang perlu dipantau berikutnya adalah tanggal 6 Desember 2026, saat pokok Rp22,5 miliar itu harus benar-benar dibayarkan kepada pemegang obligasi melalui wali amanat, PT Bank Mandiri (Persero) Tbk.",
-  "sentimen": "positif"
+  "takeaway": "Pengumuman BEI ini sifatnya netral bagi LPEI karena hanya penegasan administratif bahwa obligasi BEXI04CCN8 berhenti diperdagangkan begitu jatuh tempo, bukan sinyal baru soal kesehatan keuangan perusahaan. Pos yang tersentuh tetap arus kas, yaitu uang tunai yang bisa langsung dipakai perusahaan untuk membayar utang: LPEI sebelumnya sudah memastikan dana Rp22,5 miliar untuk pelunasan pokok ini disimpan di instrumen likuid seperti penempatan bank, sehingga penghentian pencatatan obligasi ini pada 7 Desember 2026 adalah konsekuensi wajar dari pelunasan yang sudah disiapkan, bukan tanda gagal bayar. Yang perlu dipantau berikutnya adalah konfirmasi bahwa pembayaran pokok Rp22,5 miliar benar-benar diterima pemegang obligasi melalui wali amanat, PT Bank Mandiri (Persero) Tbk, pada tanggal jatuh tempo 6 Desember 2026, sebelum obligasi ini resmi tidak lagi tercatat di bursa mulai 7 Desember 2026.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T19:38:47",
+    "ringkas": "BEI menetapkan obligasi BEXI04CCN8 berhenti diperdagangkan mulai 7 Desember 2026, sehari setelah jatuh tempo pada 6 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BEXI_B012_32938b6d-e592-4a40-9cd7-b02fd3b0ca71-20261204193849.pdf",
+    "judulIdx": "Pengumuman Jatuh Tempo Obligasi"
+   }
+  ],
+  "diperbarui": "2026-12-04T19:38:47",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-06",
+    "acara": "Jatuh tempo dan pembayaran pokok obligasi BEXI04CCN8"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Obligasi BEXI04CCN8 berhenti tercatat dan diperdagangkan di BEI"
+   }
+  ],
+  "peristiwa": "obligasi"
  },
  {
   "slug": "dana-perkebunan-sawit-meluas-ke-petani-kakao-dan-kelapa",

@@ -3,6 +3,139 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
+  "category": "Industri",
+  "title": "Satgas [Gagalkan] Penyelundupan 619 Ribu Benih Lobster",
+  "deck": "Satgas P2BBL mengklaim menggagalkan penyelundupan sekitar 619 ribu ekor benih bening lobster senilai Rp92,65 miliar lewat 10 operasi sejak September hingga awal Desember 2026.",
+  "image": "assets/img/satgas-gagalkan-penyelundupan-619-ribu-benih-lobster.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:41:00.773Z",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/satgas-p2bbl-berhasil-gagalkan-upaya-penyelundupan-619-ribu-ekor-bbl-senilai-rp9265-m-krJY.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan",
+  "tags": [],
+  "body": [
+   "Satuan Tugas Pemberantasan Pengeluaran Benih Bening Lobster (Satgas P2BBL) mengklaim telah menggagalkan upaya penyelundupan sekitar 619 ribu ekor benih bening lobster (BBL) dengan taksiran nilai Rp92,65 miliar. Menurut Kementerian Kelautan dan Perikanan (KKP), jumlah itu adalah akumulasi dari 10 operasi penindakan sejak satgas ini mulai bekerja pada September 2026 hingga 1 Desember 2026. Benih bening lobster adalah bibit lobster yang masih sangat kecil dan baru ditangkap dari laut, barang yang jadi incaran penyelundup karena permintaan tinggi dari luar negeri, terutama Vietnam, untuk dibesarkan di sana.",
+   "Penindakan dilakukan tim gabungan TNI Angkatan Laut, Polri, Direktorat Jenderal Pengawasan Sumber Daya Kelautan dan Perikanan (PSDKP), petugas keamanan penerbangan, dan Badan Karantina Indonesia. Lokasi penangkapan tersebar luas, dari Bandara Juanda Surabaya, ruas Tol Cipali kilometer 125, Bandara Internasional Yogyakarta, kawasan Pangandaran sampai Tangerang, perairan Binuangeun di Lebak, Paripis Sukabumi, Pesisir Barat Lampung, Bandara Soekarno-Hatta, Bandar Lampung, hingga Lebak, Banten. KKP menyebut modus penyelundupan beragam, mulai dari membawa benih lobster dalam koper lewat pesawat, memakai kapal cepat atau kapal tanpa identitas di wilayah perbatasan, sampai mengumpulkan benih di tempat penampungan sebelum dikirim ke luar negeri.",
+   "Menteri Kelautan dan Perikanan Sakti Wahyu Trenggono, yang juga Ketua Satgas P2BBL, menyatakan penindakan ini akan dilanjutkan dengan proses hukum terhadap tersangka serta penelusuran jaringan penyelundupan, termasuk pihak yang disebut sebagai aktor intelektual maupun penerima manfaat, baik perorangan maupun korporasi. Direktur Jenderal PSDKP Pung Nugroho Saksono menambahkan, benih lobster hasil sitaan yang masih hidup akan dibesarkan di Balai Budidaya Perikanan Laut KKP di Batam dan Lampung, bukan dilepasliarkan kembali ke laut, agar tetap memberi nilai ekonomi.",
+   "KKP menyebut keberadaan satgas ini diharapkan menekan pasokan benih lobster ilegal ke luar negeri, khususnya ke Vietnam, dan menyatakan akan terus memperkuat koordinasi pengawasan di wilayah-wilayah yang berpotensi menjadi jalur penyelundupan baru."
+  ],
+  "fotoAdegan": "",
+  "fotoSumber": "https://kkp.go.id/storage/Berita/satgas-p2bbl-berhasil-gagalkan-upaya-penyelundupan-619-ribu-ekor-bbl-senilai-rp9265-m-krJY.jpg",
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "takeaway": "Benih bening lobster adalah bibit lobster yang masih sangat kecil dan baru ditangkap dari laut, bernilai tinggi karena Vietnam biasa membelinya untuk dibesarkan lalu dijual sebagai lobster dewasa. Pemerintah membatasi ekspor bibit ini agar proses pembesaran dan nilai tambahnya terjadi di dalam negeri, sehingga setiap benih yang diselundupkan berarti potensi pendapatan domestik yang hilang. Yang terdampak adalah pembudidaya lobster dalam negeri yang bersaing dengan pasokan ilegal, serta jaringan penyelundup yang kini jadi target proses hukum lanjutan. Sepuluh operasi dalam waktu kurang dari tiga bulan sejak satgas dibentuk, tersebar dari Surabaya, Yogyakarta, Jawa Barat, hingga Lampung dan Banten, menunjukkan jalur penyelundupan masih meluas, bukan mengecil, sehingga arah ke depan lebih mungkin berupa perluasan pengawasan ketimbang penurunan kasus. Yang akan memastikan apakah penindakan ini berdampak nyata adalah hasil proses hukum terhadap aktor intelektual dan jaringan sindikat yang menurut KKP sedang didalami, bukan sekadar jumlah barang bukti yang disita.",
+  "imageV": "mx91fk8u"
+ },
+ {
+  "slug": "indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp",
+  "category": "Global",
+  "title": "Indonesia-Inggris Rintis [CEPA] di Tengah Proses Aksesi CPTPP",
+  "deck": "Indonesia dan Inggris menyepakati pembahasan paralel perjanjian dagang bilateral I-UK CEPA dan aksesi Indonesia ke CPTPP, menjelang berakhirnya skema preferensi tarif DCTS pada 2027.",
+  "image": "assets/img/indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:38:49.501Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/bertemu-mendag-inggris-wamendag-roro-dorong-kemitraan-dan-aksesi-cptpp",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "CPTPP",
+   "Inggris",
+   "I-UK CEPA",
+   "DCTS"
+  ],
+  "body": [
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri menemui Menteri Perdagangan Inggris Lord Anas Sarwar di London, Kamis (3/12), untuk membahas rencana perjanjian dagang bilateral baru sekaligus dukungan Inggris atas langkah Indonesia bergabung ke CPTPP. Kedua pihak sepakat mulai merintis Indonesia-United Kingdom Comprehensive Economic Partnership Agreement (I-UK CEPA), dibahas bersamaan dengan proses aksesi CPTPP, bukan menunggu salah satu selesai dulu. Bagi pelaku usaha, ini berarti ada dua jalur sekaligus yang berpotensi membuka akses pasar baru ke Inggris, negara yang sampai sekarang belum punya perjanjian dagang bilateral dengan Indonesia.",
+   "CPTPP adalah blok dagang bebas beranggotakan 12 negara, termasuk Jepang, Inggris, Australia, Kanada, dan Meksiko, yang menurut data Kementerian Perdagangan menampung sekitar 590 juta penduduk dan menyumbang 15 persen produk domestik bruto dunia. Jika aksesi Indonesia berhasil, ini akan jadi perjanjian dagang pertama dengan Inggris dan Meksiko, sekaligus melengkapi akses ke Chile dan Kanada serta memperkuat kesepakatan dengan Peru yang masih dalam proses ratifikasi.",
+   "Sepanjang 2025, nilai perdagangan barang Indonesia-Inggris tercatat US$2,66 miliar, dengan Indonesia mencatat surplus sekitar US$551 juta. Produk yang dijual Indonesia ke Inggris antara lain perangkat telepon, alas kaki, produk kayu olahan, dan kopi, sementara Indonesia membeli obat-obatan, turbin gas, kendaraan, dan mesin pengolah data dari Inggris.",
+   "Duta Besar RI untuk Inggris Desra Percaya mengingatkan pentingnya transisi yang mulus bagi pelaku usaha menjelang keluarnya Indonesia dari skema Developing Countries Trading Scheme (DCTS) pada 1 Januari 2027, skema yang selama ini memberi keringanan tarif bagi barang Indonesia masuk ke pasar Inggris. Kedua negara sepakat menjajaki kemungkinan memperpanjang sementara atau tetap memberlakukan skema itu sampai perundingan dagang baru selesai. Selain itu, kedua pihak membahas peluang kerja sama yang tidak perlu menunggu perjanjian dagang rampung, seperti pemetaan proyek di sektor penerbangan, infrastruktur, dan perkeretaapian, serta keterlibatan Kamar Dagang dan Industri Indonesia dalam mencari peluang kemitraan konkret."
+  ],
+  "fotoAdegan": "Workers sorting export coffee beans into sacks at a warehouse near a busy Indonesian port, morning light.",
+  "fotoSumber": "https://www.kemendag.go.id/albums/4SiJx4V85mUJLtvLTKtzwJVdGzco9BXXMs5HQjZ3.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah secara konkret adalah keputusan menjalankan dua proses sekaligus, pembahasan perjanjian dagang langsung dengan Inggris (I-UK CEPA) dan proses masuk ke CPTPP, bukan menunggu salah satu selesai dulu. Ini menyangkut langsung eksportir Indonesia yang selama ini menjual perangkat telepon, alas kaki, produk kayu, dan kopi ke Inggris, pasar yang sampai sekarang belum punya perjanjian dagang dengan Indonesia sama sekali. Yang membuat ini terasa mendesak adalah tenggat 1 Januari 2027, saat Indonesia keluar dari skema keringanan tarif Inggris untuk negara berkembang yang disebut DCTS, sehingga barang Indonesia bisa kena tarif lebih tinggi masuk ke Inggris kalau belum ada pengganti yang mengikat. Dua kemungkinan terbuka, Inggris memperpanjang sementara keringanan tarif itu sambil perundingan berjalan, atau perundingan CEPA dan aksesi CPTPP selesai lebih dulu sebelum tenggat tiba, sementara kedua pihak sendiri mengaku baru akan memulai kajian bersama. Yang perlu dipantau adalah hasil kajian tim teknis yang dijanjikan rampung dalam waktu tidak terlalu lama serta keputusan resmi soal perpanjangan DCTS, karena itu yang menentukan apakah eksportir Indonesia kena jeda tarif atau tidak.",
+  "imageV": "mx91fner"
+ },
+ {
+  "slug": "wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester",
+  "category": "Global",
+  "title": "Wamendag Paparkan [Strategi] Dagang RI di Universitas Manchester",
+  "deck": "Wamendag Dyah Roro Esti memaparkan strategi dagang Indonesia dalam kuliah tamu di Manchester, sambil menyinggung surplus dagang Oktober 2026 senilai US$1,65 miliar.",
+  "image": "assets/img/wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:38:42.757Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/strategi-indonesia-perkuat-daya-saing-perdagangan-global",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "perdagangan internasional",
+   "Kementerian Perdagangan",
+   "ekspor",
+   "UMKM"
+  ],
+  "body": [
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri memberikan kuliah tamu bertema strategi dagang Indonesia di tengah dinamika global di almamaternya, University of Manchester, Inggris, Rabu (2/12). Di hadapan mahasiswa, ia menjelaskan bagaimana Indonesia berupaya menjaga ketahanan ekonomi lewat diplomasi dagang yang tidak condong ke satu blok, sekaligus memperkuat kapasitas pelaku usaha dalam negeri.",
+   "Dalam paparannya, Roro menyebut Indonesia mencatat surplus dagang US$1,65 miliar pada Oktober 2026, dengan total surplus Januari-Oktober mencapai US$12,26 miliar. Surplus ini berasal dari sektor nonmigas senilai US$40,02 miliar yang menutupi defisit migas sebesar US$27,76 miliar. Nilai impor Oktober tercatat US$26,18 miliar, dengan impor bahan baku dan bahan penolong industri naik 12,09 persen, sementara impor barang modal turun 2,22 persen dan barang konsumsi turun 1,17 persen.",
+   "Roro juga menyampaikan bahwa Indonesia telah mengimplementasikan 25 perjanjian dagang internasional, dengan perluasan kemitraan ke Peru, Kanada, Uni Ekonomi Eurasia, dan Uni Eropa. Kementerian Perdagangan menjalankan tiga prioritas, yaitu menjaga pasar dalam negeri, memperluas pasar ekspor, dan mendorong UMKM agar mampu menembus pasar internasional lewat pendekatan yang disebut Local to Global, dengan dukungan platform InaExport dan jejaring perwakilan dagang di luar negeri.",
+   "Menyoroti hubungan dagang dengan Inggris, Roro menyebut produk alas kaki dan olahan kayu Indonesia berpotensi memperbesar pangsa di pasar Inggris, sementara kerja sama di bidang jasa keuangan, pendidikan, logistik, dan dagang digital dinilai masih bisa dikembangkan lebih jauh. Dalam sesi diskusi, mahasiswa menyoroti perlunya penguatan riset, infrastruktur, dan tenaga kerja terampil agar Indonesia tidak sekadar menjadi konsumen teknologi, tetapi juga produsen yang kompetitif dalam rantai nilai global."
+  ],
+  "fotoAdegan": "Workers packing newly finished leather shoes into wooden crates inside a busy footwear factory in Indonesia",
+  "fotoSumber": "https://www.kemendag.go.id/albums/HAHL9pUthktciiAqbmO9Xt44mmjXXEFeFV6E8hFH.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Data impor Oktober yang disinggung dalam kuliah ini menunjukkan pergeseran yang layak dicermati: impor bahan baku dan bahan penolong industri naik 12,09 persen, sementara impor barang modal, yaitu mesin dan alat produksi, justru turun 2,22 persen, dan impor barang konsumsi turun 1,17 persen. Artinya pabrik di dalam negeri masih aktif membeli bahan untuk berproduksi, tapi belum banyak menambah mesin baru untuk memperbesar kapasitas, sinyal bahwa investasi ekspansi industri masih tertahan. Yang terdampak adalah pelaku industri manufaktur yang bergantung pada bahan baku impor, serta pelaku UMKM yang mencoba memanfaatkan 25 perjanjian dagang Indonesia, termasuk dengan Uni Eropa, Peru, Kanada, dan Uni Ekonomi Eurasia, untuk menembus pasar baru. Kalau pola bahan baku naik sementara barang modal turun ini masih terlihat di data impor November yang akan dirilis Badan Pusat Statistik pertengahan Desember, itu akan memperkuat bacaan bahwa produksi domestik berjalan tanpa diikuti ekspansi investasi baru.",
+  "imageV": "mx91fpig"
+ },
+ {
+  "slug": "tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko",
+  "category": "Ketenagakerjaan",
+  "title": "TUKU Pekerjakan 12 [Teman Tuli] Jadi Barista di 6 Toko",
+  "deck": "Toko Kopi TUKU menerima apresiasi dari Pemprov DKI Jakarta karena mempekerjakan 12 Teman Tuli sebagai barista di enam tokonya di Jabodetabek dan Bandung.",
+  "image": "assets/img/tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T20:13:50+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481954-melalui-tuku-maka-grup-terus-belajar-membangun-lingkungan-kerja-yang-inklusif",
+  "tags": [
+   "teman tuli",
+   "disabilitas",
+   "toko kopi tuku",
+   "ketenagakerjaan"
+  ],
+  "body": [
+   "Toko Kopi TUKU, bagian dari ekosistem usaha PT Makna Angan Karya Andanu (MAKA), menerima apresiasi dari Pemerintah Provinsi DKI Jakarta sebagai perusahaan yang mempekerjakan penyandang disabilitas. Penghargaan ini diserahkan dalam acara Jakarta Setara Talenta Expo 2026 di Gedung Sasono Utomo, Taman Mini Indonesia Indah, pada Selasa, 1 Desember 2026. Pengakuan ini menonjol karena datang dari sektor kedai kopi, bisnis yang tumbuh pesat namun belum banyak dikenal sebagai lapangan kerja bagi penyandang disabilitas.",
+   "Hingga saat ini, dua belas Teman Tuli telah bergabung sebagai barista di enam toko TUKU yang tersebar di Jabodetabek dan Bandung. Kehadiran mereka membuat anggota tim lain ikut belajar Bahasa Isyarat Indonesia (BISINDO) serta menyesuaikan cara berkomunikasi sehari-hari di tempat kerja. Direktur TUKU, Adisti Ikayanti, mengatakan keinginan membuka kesempatan kerja bagi Teman Tuli sudah ada sejak sebelum pandemi, namun baru bisa direalisasikan setelah perusahaan merasa cukup siap.",
+   "Di tingkat grup, MAKA berperan mengelola rekrutmen dan pengembangan sumber daya manusia dengan menyesuaikan sistem kerja, pelatihan, dan pendampingan sesuai kebutuhan masing-masing unit usaha. Dalam kegiatan internal seperti town hall dan MAKAFest, perusahaan juga menyediakan juru bahasa isyarat agar informasi dan kebersamaan bisa diakses oleh seluruh anggota tim, termasuk di jajaran pimpinan yang ikut belajar BISINDO.",
+   "MAKA dan TUKU menyampaikan terima kasih kepada Pemerintah Provinsi DKI Jakarta atas apresiasi yang diberikan, serta kepada seluruh anggota tim yang telah mengambil bagian dalam proses ini."
+  ],
+  "fotoAdegan": "A barista signing with a coworker while brewing coffee behind a small cafe counter, warm morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/04/6b12bbceb2fa8-teman-tuli-yang-bekerja-di-toko-kopi-tuku_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan pengakuan resmi dari Pemprov DKI Jakarta atas praktik yang sudah berjalan: TUKU mempekerjakan 12 Teman Tuli sebagai barista di enam tokonya di Jabodetabek dan Bandung, dan MAKA sebagai induk usaha menyesuaikan pelatihan serta pendampingan untuk mereka. Yang terdampak langsung adalah Teman Tuli yang bekerja di toko-toko itu, dan juga tim TUKU lainnya yang mulai belajar BISINDO agar bisa bekerja sama sehari-hari. Dari berita ini belum cukup bukti untuk menyimpulkan apakah Pemprov DKI Jakarta sedang mengarah ke dorongan yang lebih luas, misalnya menuntut makin banyak perusahaan membuka lowongan serupa, atau ini murni apresiasi untuk satu kasus yang menonjol. Yang masih kurang adalah informasi berapa banyak perusahaan lain yang juga diapresiasi dalam Jakarta Setara Talenta Expo 2026 ini, serta ada atau tidaknya target dan insentif konkret dari Pemprov DKI Jakarta untuk mendorong lebih banyak lapangan kerja bagi penyandang disabilitas di luar kasus TUKU.",
+  "imageV": "mx91fpv0"
+ },
+ {
+  "slug": "hipmi-dorong-maskapai-sajikan-menu-umkm-lokal",
+  "category": "UMKM",
+  "title": "HIPMI Dorong Maskapai Sajikan Menu [UMKM] Lokal",
+  "deck": "BPP HIPMI mengajak maskapai domestik menyajikan makanan olahan UMKM daerah di pesawat agar jadi pasar tetap dan etalase kuliner Nusantara.",
+  "image": "assets/img/hipmi-dorong-maskapai-sajikan-menu-umkm-lokal.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T19:12:11+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481946-hipmi-dorong-maskapai-dalam-negeri-sajikan-makanan-umkm-lokal",
+  "tags": [
+   "HIPMI",
+   "UMKM",
+   "maskapai",
+   "kuliner daerah"
+  ],
+  "body": [
+   "Badan Pengurus Pusat Himpunan Pengusaha Muda Indonesia mengajak maskapai penerbangan dalam negeri untuk mulai menyajikan makanan olahan UMKM lokal sebagai menu di dalam pesawat. Usulan ini penting bagi pembaca karena menyasar dua sisi sekaligus, membuka pasar baru yang stabil bagi pelaku usaha kuliner daerah, sekaligus menjadikan penerbangan domestik sebagai sarana memperkenalkan ragam rasa daerah kepada penumpang yang berpindah kota setiap hari.",
+   "Ketua Umum BPP HIPMI Ade Jona Prasetyo menyampaikan ajakan ini di Jakarta pada Jumat, 4 Desember 2026, dengan menyebut tiga manfaat utama. Pertama, pesanan rutin dari maskapai memberi UMKM kepastian produksi dan aliran kas. Kedua, penumpang bisa mengenal kuliner khas kota asal maupun kota tujuan. Ketiga, perputaran uang dari belanja makanan pesawat ikut menggerakkan ekonomi daerah, mulai dari dapur produsen hingga petani dan pemasok bahan baku lokal.",
+   "Praktik semacam ini sudah berjalan lebih dulu. Pertamina bersama anak usahanya, Pelita Air, memasarkan produk UMKM binaan Pertamina di seluruh penerbangan domestik Pelita Air ke 15 kota tujuan, seperti diberitakan Jawa Pos pada 27 Juli 2026. HIPMI berharap pola ini diperluas ke lebih banyak maskapai dan lebih banyak UMKM dari berbagai provinsi.",
+   "Untuk bisa masuk ke jalur pasokan penerbangan, Ade Jona menyebut UMKM perlu memenuhi standar keamanan pangan dan sertifikasi halal, menjaga pasokan dalam jumlah besar dengan mutu konsisten, serta menyesuaikan kemasan dengan kebutuhan layanan di pesawat. HIPMI menawarkan diri sebagai mitra lewat pendampingan mutu dan sertifikasi halal, mempertemukan UMKM anggotanya di daerah dengan kebutuhan maskapai, serta mendorong kerja sama pasokan jangka panjang. Jaringan Badan Pengurus Daerah HIPMI di setiap provinsi disiapkan sebagai pintu masuk bagi UMKM lokal."
+  ],
+  "fotoAdegan": "Airline catering staff arranging trays of traditional Indonesian side dishes inside a stainless steel kitchen before flight loading",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/04/6b12ad82a1981-ketua-umum-bpp-hipmi-ade-jona-prasetyo_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru berupa ajakan resmi dari HIPMI, bukan aturan atau kesepakatan mengikat, dengan syarat konkret yang disebut: produk UMKM harus lolos standar keamanan pangan, bersertifikat halal, pasokannya stabil dalam jumlah besar, dan kemasannya sesuai kebutuhan pesawat. Yang kena dampak langsung adalah UMKM kuliner daerah yang berpotensi dapat pasar tetap, maskapai domestik yang diminta mengubah menu kateringnya, serta petani dan pemasok bahan baku lokal yang ikut kebagian order kalau rantai pasok ini terbentuk. Contoh yang sudah berjalan, yaitu Pertamina dan Pelita Air yang memasarkan produk UMKM di 15 kota tujuan, menunjukkan model ini bisa dijalankan, tapi itu baru satu maskapai dan belum tentu mewakili sikap maskapai besar lain. Arah yang paling mungkin adalah HIPMI mencoba memperluas model Pelita Air ke maskapai lain lewat jaringan pengurus daerahnya, namun ini masih sebatas dorongan asosiasi pengusaha, bukan komitmen tertulis dari maskapai manapun. Yang akan memastikan apakah ajakan ini berlanjut atau berhenti di wacana adalah ada atau tidaknya respons konkret dari maskapai besar seperti Garuda Indonesia, Citilink, atau Lion Air, atau munculnya kerja sama atau nota kesepahaman baru dalam waktu dekat.",
+  "imageV": "mx91fq7e"
+ },
+ {
   "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
   "category": "Aksi Korporasi",
   "title": "Public Expose ARKO: [Laba Bersih] 9M26 Naik 18,7% ke Rp56,6 Miliar",
@@ -112,7 +245,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret dari pertemuan ini adalah keanggotaan CPOPC bertambah satu, dari lima menjadi enam negara dengan masuknya Nigeria, dan dibentuknya gugus tugas khusus untuk menghadapi aturan deforestasi Uni Eropa atau EUDR, yakni aturan yang melarang impor sawit dari lahan yang baru dibuka dengan menebang hutan. Gugus tugas ini akan mendorong Eropa mengakui sertifikat keberlanjutan sawit versi Indonesia (ISPO) dan Malaysia (MSPO), yang selama ini dianggap belum setara dengan standar yang diakui Eropa, sekaligus memastikan ada masa tenggang enam bulan bagi pekebun kecil sebelum aturan itu berlaku penuh. Pihak yang paling terdampak adalah pekebun sawit skala kecil di Indonesia dan Malaysia, karena merekalah yang paling kesulitan memenuhi syarat sertifikasi internasional dan berisiko produknya ditolak pasar Eropa. Arahnya terlihat menuju konsolidasi blok negara produsen sawit yang makin luas, lintas Asia, Afrika, dan Amerika Latin, untuk bernegosiasi bersama ketimbang sendiri-sendiri menghadapi aturan Eropa. Yang akan menentukan apakah strategi ini berhasil adalah apakah Uni Eropa benar-benar bersedia mengakui ISPO dan MSPO setara dengan standar sertifikasinya sendiri, sebuah keputusan yang belum ada dalam pertemuan ini dan baru akan terlihat dari hasil kerja gugus tugas EUDR tersebut.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "area-rugi-rp3-5-m-di-9m26-meski-pendapatan-naik-25",
@@ -899,7 +1032,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan kelembagaan baru: dibentuknya komite bersama yang akan jadi wadah resmi mempertemukan pengusaha dan pemerintah dua negara, dengan pertemuan tingkat menteri pertamanya baru dijadwalkan awal 2027. Angka yang ada menunjukkan kesenjangan menarik, nilai dagang Indonesia-Arab Saudi sudah mencapai US$6,5 miliar tahun ini, tapi mayoritas itu dari minyak dan gas, sementara dana investasi Arab Saudi yang benar-benar masuk ke Indonesia cuma US$103,6 juta, jauh lebih kecil. Yang akan terdampak kalau komite ini bergerak adalah sektor di luar migas, seperti penyedia jasa haji dan umrah yang melayani 2 sampai 3 juta jemaah Indonesia per tahun, pelaku industri halal, dan kawasan ekonomi khusus yang disebut sebagai calon lokasi kerja sama. Arahnya tampak menuju upaya mendiversifikasi hubungan dagang yang sekarang masih bertumpu pada minyak dan gas, tapi ini baru tahap pembentukan forum, jadi yang akan membuktikan ada kerja sama nyata atau tidak adalah hasil pertemuan tingkat menteri pertama yang dijanjikan awal 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "ica-cepa-berlaku-ekspor-ri-ke-kanada-bisa-naik-ke-us-11-8-m",
@@ -927,7 +1060,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah tarif: sejak 1 Desember 2026, Kanada menghapus atau menurunkan bea masuk untuk lebih dari 90 persen jenis barang asal Indonesia, sementara Indonesia melakukan hal serupa untuk hampir 86 persen jenis barang asal Kanada. Pihak yang langsung kena dampak adalah eksportir Indonesia di sektor mineral kritis seperti nikel dan kobalt, pelaku usaha energi dan pangan yang mengandalkan pasokan gas alam cair, potas, dan gandum dari Kanada, serta kalangan usaha yang tergabung dalam KADIN. Pertemuan dengan CABC ini menunjukkan arah kerja sama bergerak dari sekadar perjanjian di atas kertas ke upaya memetakan hambatan dagang dan investasi secara langsung antar pelaku usaha, sebelum benar-benar menjadi transaksi. Yang akan membuktikan apakah proyeksi ekspor US$11,8 miliar pada 2030 itu realistis adalah data realisasi ekspor-impor Indonesia-Kanada pada bulan-bulan setelah perjanjian ini berlaku, bukan target yang baru diucapkan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",

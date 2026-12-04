@@ -5,6 +5,89 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
+  "category": "Industri",
+  "title": "Satgas [Gagalkan] Penyelundupan 619 Ribu Benih Lobster",
+  "deck": "Satgas P2BBL mengklaim menggagalkan penyelundupan sekitar 619 ribu ekor benih bening lobster senilai Rp92,65 miliar lewat 10 operasi sejak September hingga awal Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/satgas-gagalkan-penyelundupan-619-ribu-benih-lobster.jpg",
+  "imageV": "mx91fk8u",
+  "tags": [],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/satgas-p2bbl-berhasil-gagalkan-upaya-penyelundupan-619-ribu-ekor-bbl-senilai-rp9265-m-krJY.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp",
+  "category": "Global",
+  "title": "Indonesia-Inggris Rintis [CEPA] di Tengah Proses Aksesi CPTPP",
+  "deck": "Indonesia dan Inggris menyepakati pembahasan paralel perjanjian dagang bilateral I-UK CEPA dan aksesi Indonesia ke CPTPP, menjelang berakhirnya skema preferensi tarif DCTS pada 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp.jpg",
+  "imageV": "mx91fner",
+  "tags": [
+   "CPTPP",
+   "Inggris",
+   "I-UK CEPA",
+   "DCTS"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/bertemu-mendag-inggris-wamendag-roro-dorong-kemitraan-dan-aksesi-cptpp",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester",
+  "category": "Global",
+  "title": "Wamendag Paparkan [Strategi] Dagang RI di Universitas Manchester",
+  "deck": "Wamendag Dyah Roro Esti memaparkan strategi dagang Indonesia dalam kuliah tamu di Manchester, sambil menyinggung surplus dagang Oktober 2026 senilai US$1,65 miliar.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester.jpg",
+  "imageV": "mx91fpig",
+  "tags": [
+   "perdagangan internasional",
+   "Kementerian Perdagangan",
+   "ekspor",
+   "UMKM"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/strategi-indonesia-perkuat-daya-saing-perdagangan-global",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko",
+  "category": "Ketenagakerjaan",
+  "title": "TUKU Pekerjakan 12 [Teman Tuli] Jadi Barista di 6 Toko",
+  "deck": "Toko Kopi TUKU menerima apresiasi dari Pemprov DKI Jakarta karena mempekerjakan 12 Teman Tuli sebagai barista di enam tokonya di Jabodetabek dan Bandung.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko.jpg",
+  "imageV": "mx91fpv0",
+  "tags": [
+   "teman tuli",
+   "disabilitas",
+   "toko kopi tuku",
+   "ketenagakerjaan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481954-melalui-tuku-maka-grup-terus-belajar-membangun-lingkungan-kerja-yang-inklusif"
+ },
+ {
+  "slug": "hipmi-dorong-maskapai-sajikan-menu-umkm-lokal",
+  "category": "UMKM",
+  "title": "HIPMI Dorong Maskapai Sajikan Menu [UMKM] Lokal",
+  "deck": "BPP HIPMI mengajak maskapai domestik menyajikan makanan olahan UMKM daerah di pesawat agar jadi pasar tetap dan etalase kuliner Nusantara.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/hipmi-dorong-maskapai-sajikan-menu-umkm-lokal.jpg",
+  "imageV": "mx91fq7e",
+  "tags": [
+   "HIPMI",
+   "UMKM",
+   "maskapai",
+   "kuliner daerah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481946-hipmi-dorong-maskapai-dalam-negeri-sajikan-makanan-umkm-lokal"
+ },
+ {
   "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
   "category": "Aksi Korporasi",
   "title": "Public Expose ARKO: [Laba Bersih] 9M26 Naik 18,7% ke Rp56,6 Miliar",
@@ -6423,86 +6506,6 @@ var ARTICLES = [
    "Kejaksaan Agung"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_HOME_E019_88c8d00d-ffa9-4c6f-aa0f-7630b8fe45de-20261126143909.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-aadi-hd-disesuaikan-efektif-4-desember",
-  "category": "Aksi Korporasi",
-  "title": "Waran AADI HD Disesuaikan: [Efektif] 4 Desember",
-  "deck": "KGI Sekuritas (HD) menyesuaikan harga dan rasio pelaksanaan waran terstruktur AADIHDCH7A akibat dividen tunai AADI, efektif 4 Desember 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "AADI",
-   "waran terstruktur",
-   "KGI Sekuritas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_HD_E019_6dc28365-5052-4c8a-ac31-48724e8a8ed2-20261126142659.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mppa-dematerialisasi-saham-warkat-wajib-dikonversi-sebelum-2030",
-  "category": "Aksi Korporasi",
-  "title": "MPPA: [Dematerialisasi] Saham Warkat Wajib Dikonversi Sebelum 2030",
-  "deck": "MPPA mewajibkan pemegang saham berbentuk warkat (SKS) mengonversi ke saham elektronik lewat PT Sharestar Indonesia, paling lambat 6 Mei 2030.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPPA",
-   "dematerialisasi saham",
-   "OJK",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_MPPA_E019_547042df-8f0f-4464-af98-afc7b9baaa18-20261126135715.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-bold-10-desember-restrukturisasi-tiga-agenda-obligasi-iii",
-  "category": "Aksi Korporasi",
-  "title": "RUPO BOLD 10 Desember: [Restrukturisasi] Tiga Agenda Obligasi III",
-  "deck": "BUMA (BOLD) memanggil pemegang Obligasi III Tahun 2025 untuk RUPO 10 Desember 2026, membahas perpanjangan jatuh tempo pokok, perubahan bunga, dan pengesampingan rasio keuangan dua tahun buku.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "RUPO",
-   "Obligasi",
-   "Restrukturisasi Utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_BOLD_E019_1e84bb39-d218-4a96-91e0-346fc4880864-20261126120452.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsi-bold-10-desember-restrukturisasi-tiga-agenda-sukuk-ijarah",
-  "category": "Aksi Korporasi",
-  "title": "RUPSI BOLD 10 Desember: [Restrukturisasi] Tiga Agenda Sukuk Ijarah",
-  "deck": "BUMA memanggil pemegang Sukuk Ijarah I untuk menyetujui perpanjangan jatuh tempo pokok, perubahan imbalan, dan pengesampingan rasio keuangan 2026-2027.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "sukuk ijarah",
-   "RUPSI",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_BOLD_E019_a7be659d-262c-43bb-8bc5-7e5b9406822d-20261126120121.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-tunai-asgr-rp297-saham-cair-11-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Tunai ASGR Rp297/Saham, [Cair] 11 Desember 2026",
-  "deck": "ASGR memperbaiki jadwal dividen tunai Rp297 per saham: cum dividen 30 November, dibayar 11 Desember 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASGR",
-   "dividen",
-   "RUPSLB",
-   "Astra Graphia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_ASGR_E019_48febe68-cfb2-4e2d-8d5a-8041318cdec5-20261126115854.pdf",
   "sourceLabel": "IDX"
  }
 ];

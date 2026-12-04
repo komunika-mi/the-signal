@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "suspensi-smcb-4-desember-delisting-saham-dihentikan-seluruh-pasar",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SMCB 4 Desember: [Delisting] Saham Dihentikan Seluruh Pasar",
+  "deck": "Bursa menghentikan sementara perdagangan saham SMCB di seluruh pasar sejak sesi pra-pembukaan Jumat, 4 Desember 2026, menyusul proses delisting dan go private.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T09:28:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_B007_1f243f60-81ad-4c40-adff-cce4b7b351b4-20261204092829.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "suspensi",
+   "delisting",
+   "go private"
+  ],
+  "body": [
+   "PT Bursa Efek Indonesia menghentikan sementara perdagangan saham PT Solusi Bangun Indonesia Tbk (SMCB) di seluruh pasar, berlaku sejak sesi pra pembukaan perdagangan pada Jumat, 4 Desember 2026, hingga ada pengumuman lebih lanjut dari bursa. Penghentian ini merupakan bagian dari proses rencana penghapusan pencatatan saham (delisting) dan go private yang diajukan sendiri oleh perseroan.",
+   "Berdasarkan pengumuman bernomor Peng-SPT-00022/BEI.PP3/12-2026 yang ditandatangani Kepala Divisi Penilaian Perusahaan 3 Lidia M. Panjaitan dan Kepala Divisi Pengaturan dan Operasional Perdagangan Pande Made Kusuma Ari A., suspensi berlaku untuk seluruh jenis pasar dengan skema perdagangan continuous auction. Saham SMCB tercatat di Papan Pengembangan Bursa Efek Indonesia. Bursa meminta seluruh pihak yang berkepentingan terus memperhatikan keterbukaan informasi lanjutan yang akan disampaikan perseroan.",
+   "Langkah ini menyusul rencana delisting dan go private yang sebelumnya diajukan SMCB, dengan agenda tersebut akan dibahas dalam RUPSLB pada 8 Desember 2026. Dengan suspensi ini, pemegang saham publik untuk sementara sama sekali tidak dapat memperjualbelikan saham SMCB di bursa sampai ada keputusan dan pengumuman lanjutan."
+  ],
+  "fotoAdegan": "Industrial cement plant with tall storage silos and conveyor belts under an overcast sky, no visible text",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik SMCB, karena suspensi menutup total akses jual beli saham di bursa tepat saat proses delisting sedang berjalan, sehingga satu-satunya jalan keluar yang tersisa nantinya adalah menjual balik saham ke perseroan sesuai skema yang diputuskan lewat RUPSLB. Suspensi semacam ini tidak langsung mengubah pos keuangan seperti ekuitas atau laba per saham, tapi menghilangkan likuiditas saham, yaitu kemampuan pemegang saham mencairkan sahamnya jadi uang kapan saja lewat pasar terbuka. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 8 Desember 2026, termasuk skema dan harga yang akan ditawarkan perseroan kepada pemegang saham publik untuk keluar dari status tercatat di bursa.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Suspensi perdagangan saham SMCB mulai sesi pra-pembukaan"
+   }
+  ]
+ },
+ {
   "slug": "smcb-ajukan-delisting-dan-go-private-rupslb-8-desember",
   "category": "Aksi Korporasi",
   "title": "SMCB Ajukan [Delisting] dan Go Private, RUPSLB 8 Desember",

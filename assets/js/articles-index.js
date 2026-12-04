@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "suspensi-smcb-4-desember-delisting-saham-dihentikan-seluruh-pasar",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SMCB 4 Desember: [Delisting] Saham Dihentikan Seluruh Pasar",
+  "deck": "Bursa menghentikan sementara perdagangan saham SMCB di seluruh pasar sejak sesi pra-pembukaan Jumat, 4 Desember 2026, menyusul proses delisting dan go private.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMCB",
+   "suspensi",
+   "delisting",
+   "go private"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_B007_1f243f60-81ad-4c40-adff-cce4b7b351b4-20261204092829.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "smcb-ajukan-delisting-dan-go-private-rupslb-8-desember",
   "category": "Aksi Korporasi",
   "title": "SMCB Ajukan [Delisting] dan Go Private, RUPSLB 8 Desember",
@@ -6493,22 +6509,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_INET_E023A_573c6595-d382-40b1-8dde-94cf1599352c-20261125150546.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-brin-garap-riset-ai-satelit-dan-komputasi-kuantum",
-  "category": "Teknologi",
-  "title": "Telkom-BRIN Garap Riset [AI], Satelit, dan Komputasi Kuantum",
-  "deck": "Telkom dan BRIN menandatangani intensi kolaborasi riset satelit, AI, dan komputasi kuantum untuk mendorong kedaulatan digital Indonesia.",
-  "date": "25 November 2026",
-  "image": "assets/img/telkom-brin-garap-riset-ai-satelit-dan-komputasi-kuantum.jpg",
-  "imageV": "mwvyyjru",
-  "tags": [
-   "Telkom",
-   "BRIN",
-   "Kecerdasan Artifisial",
-   "Satelit"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480295-telkom-brin-kolaborasi-kembangkan-ai-dan-satelit-untuk-kedaulatan-digital"
  }
 ];

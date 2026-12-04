@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ccoIiCx1CXc",
+  "title": "Sektor Industri Menyumbang 35-40 Persen PDB Nasional",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Sektor industri tercatat menyumbang 35 sampai 40 persen dari produk domestik bruto nasional, dengan industri obat dan makanan diperkirakan berkontribusi sekitar Rp10 ribu triliun per tahun terhadap perekonomian.",
+  "takeaway": "Data kontribusi sektor industri terhadap PDB ini penting bagi pembaca untuk memahami peran manufaktur sebagai penopang utama pertumbuhan ekonomi nasional."
+ },
+ {
+  "id": "bv8iW-mT0lM",
+  "title": "PSEL Bantargebang Olah Sampah Jadi Listrik 40 Megawatt",
+  "category": "Energi",
+  "program": "Garis Batas",
+  "summary": "Proyek pengolahan sampah menjadi energi listrik di Bantargebang, Bekasi, ditargetkan mengolah 2.000 ton sampah per hari dan menghasilkan listrik hingga 40 megawatt dengan nilai investasi sekitar Rp3 triliun.",
+  "takeaway": "Proyek ini layak diikuti sebagai contoh investasi energi berskala besar yang sekaligus menjawab masalah pengelolaan sampah di kawasan perkotaan."
+ },
+ {
+  "id": "Uq0HGL3LRKE",
+  "title": "Harga Kedelai Melonjak, Perajin Tahu Kulon Progo Tertekan",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Kenaikan tajam harga kedelai sebagai bahan baku utama membuat usaha tahu skala kecil di Kulon Progo mengalami tekanan biaya produksi yang cukup berat.",
+  "takeaway": "Lonjakan harga komoditas kedelai penting diikuti karena berdampak langsung pada kelangsungan usaha mikro dan kecil berbasis pangan."
+ },
+ {
   "id": "pmyvPAlO_9g",
   "title": "Kadin DKI Jakarta Beri Penghargaan ke 30 Perusahaan",
   "category": "Bisnis",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Pemerintah Amerika Serikat mengumumkan kenaikan tarif impor baru sebesar 18 persen untuk produk asal Indonesia. Kebijakan serupa juga diberlakukan terhadap 13 negara dan kawasan mitra dagang AS lainnya.",
   "takeaway": "Kenaikan tarif AS ini relevan bagi pembaca ekonomi karena berpotensi menekan daya saing ekspor Indonesia ke salah satu pasar tujuan dagang utamanya."
- },
- {
-  "id": "2jMIFbAFk4w",
-  "title": "Dari DBHCHT untuk Situbondo",
-  "category": "Industri",
-  "program": "tvOneNews",
-  "summary": "Dana Bagi Hasil Cukai Hasil Tembakau (DBHCHT) disalurkan untuk mendukung petani dan sektor pertanian tembakau di Situbondo, komoditas yang menjadi bagian penting perekonomian daerah.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan bagaimana dana cukai tembakau dialokasikan untuk menggerakkan perekonomian daerah berbasis pertanian."
- },
- {
-  "id": "i689iWEUiIU",
-  "title": "Ombudsman Temukan Dugaan Maladministrasi Program Kopdes",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Ombudsman RI menyerahkan hasil investigasi dugaan maladministrasi dalam pelaksanaan Program Koperasi Desa/Kelurahan Merah Putih kepada Kementerian Koperasi.",
-  "takeaway": "Penting bagi pembaca karena menyangkut akuntabilitas program ekonomi kerakyatan yang memakai dana publik dalam skala besar."
- },
- {
-  "id": "bNB5BRKYmZM",
-  "title": "Komisi VI DPR Gelar RDP Bersama Danantara",
-  "category": "BUMN",
-  "program": "Kabar Merah Putih",
-  "summary": "Komisi VI DPR RI menggelar rapat bersama Danantara membahas RKAP 2027 dan evaluasi kinerja BUMN. Danantara memproyeksikan laba Rp332,4 triliun pada akhir 2026.",
-  "takeaway": "Relevan bagi pembaca karena menyangkut kinerja holding investasi BUMN yang mengelola aset negara dalam jumlah besar."
  }
 ];

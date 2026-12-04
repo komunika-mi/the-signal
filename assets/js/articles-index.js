@@ -5,6 +5,72 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-arab-saudi-bentuk-komite-investasi-dan-dagang-baru",
+  "category": "Global",
+  "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
+  "deck": "Menko Airlangga dan Menteri Investasi Arab Saudi membentuk komite bersama untuk mendorong kerja sama dagang dan investasi, dengan pertemuan tingkat menteri pertama dijadwalkan awal 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "Arab Saudi",
+   "Investasi",
+   "Airlangga Hartarto",
+   "Kerja Sama Ekonomi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7280/menko-airlangga-dan-menteri-investasi-kerajaan-arab-saudi-sepakat-perkuat-kerja-sama-ekonomi-perdagangan-dan-investasi-indonesia-dan-arab-saudi",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "ica-cepa-berlaku-ekspor-ri-ke-kanada-bisa-naik-ke-us-11-8-m",
+  "category": "Global",
+  "title": "ICA-CEPA Berlaku, Ekspor RI ke Kanada Bisa [Naik] ke US$11,8 M",
+  "deck": "ICA-CEPA yang berlaku sejak 1 Desember 2026 diproyeksikan mendongkrak ekspor Indonesia ke Kanada hingga US$11,8 miliar pada 2030, menurut Kemenko Perekonomian.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/kapal-batubara.jpg",
+  "tags": [
+   "ICA-CEPA",
+   "Indonesia-Kanada",
+   "Airlangga Hartarto",
+   "perdagangan"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7281/menko-airlangga-dorong-optimalisasi-ica-cepa-perkuat-peluang-perdagangan-dan-investasi-indonesia-kanada",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",
+  "category": "Teknologi",
+  "title": "TelkomGroup Jamin Tak Ada [Pemadaman] Internet di Papua",
+  "deck": "TelkomGroup menyebut gangguan jaringan di sejumlah wilayah Papua akibat masalah infrastruktur dan listrik, bukan kebijakan pemadaman internet.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua.jpg",
+  "imageV": "mx8l0ix0",
+  "tags": [
+   "telkomgroup",
+   "infranexia",
+   "telkomsel",
+   "papua"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481881-telkomgroup-perkuat-upaya-jaga-konektivitas-di-wilayah-papua"
+ },
+ {
+  "slug": "jaff-market-2026-catat-dampak-ekonomi-rp119-84-miliar",
+  "category": "Industri",
+  "title": "JAFF Market 2026 Catat Dampak Ekonomi [Rp119,84] Miliar",
+  "deck": "Pasar film terbesar di Indonesia ini ditutup di Yogyakarta dengan dampak ekonomi Rp119,84 miliar dan nilai kesepakatan bisnis Rp43,5 miliar.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/jaff-market-2026-catat-dampak-ekonomi-rp119-84-miliar.jpg",
+  "imageV": "mx8l0jce",
+  "tags": [
+   "JAFF Market 2026",
+   "Amar Bank",
+   "Industri Film",
+   "Yogyakarta"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/481857-jaff-market-2026-powered-by-amar-bank-ditutup-perputaran-ekonomi-capai-rp11984"
+ },
+ {
   "slug": "dkft-q3-2026-laba-bersih-tumbuh-14-5-jadi-rp506-88-miliar",
   "category": "Aksi Korporasi",
   "title": "DKFT Q3-2026: [Laba Bersih] Tumbuh 14,5% Jadi Rp506,88 Miliar",
@@ -658,7 +724,7 @@ var ARTICLES = [
   "title": "RI Pacu [Aksesi] OECD, Komite Konsumen Berkunjung Desember",
   "deck": "Wamendag bertemu pejabat OECD di Paris membahas proses aksesi Indonesia; tim Komite Kebijakan Konsumen OECD dijadwalkan ke Indonesia pada 8-10 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -1869,7 +1935,7 @@ var ARTICLES = [
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
   "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
   "date": "2 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "Indonesia-AS",
    "Perdagangan",
@@ -2034,7 +2100,7 @@ var ARTICLES = [
   "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
   "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
   "date": "2 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "OECD",
    "Perlindungan Konsumen",
@@ -2637,7 +2703,7 @@ var ARTICLES = [
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
   "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "bps",
    "neraca-dagang",
@@ -2653,7 +2719,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
   "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
   "date": "1 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "impor",
    "bps",
@@ -2829,7 +2895,7 @@ var ARTICLES = [
   "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
   "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
   "date": "1 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "ekspor",
    "bps",
@@ -2845,7 +2911,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -4422,7 +4488,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
   "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
   "date": "28 November 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -4471,7 +4537,7 @@ var ARTICLES = [
   "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
   "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
   "date": "28 November 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "IEU-CEPA",
    "Tarif AS",
@@ -5006,7 +5072,7 @@ var ARTICLES = [
   "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
   "deck": "Di usia 50 tahun hubungan diplomatik, nilai dagang Indonesia-UEA naik ditopang perjanjian dagang CEPA, sementara investasi UEA ke Indonesia masih tergolong kecil.",
   "date": "27 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "Indonesia-UEA",
    "CEPA",
@@ -5774,7 +5840,7 @@ var ARTICLES = [
   "title": "MUFG [Dipanggil] KPPU soal Telat Lapor Akuisisi Mandala Multifinance",
   "deck": "KPPU memanggil Presiden Direktur MUFG Bank sebagai terlapor dalam perkara dugaan keterlambatan notifikasi akuisisi PT Mandala Multifinance Tbk; sidang berikutnya dijadwalkan 3 Desember 2026.",
   "date": "26 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -6445,70 +6511,6 @@ var ARTICLES = [
    "dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_DR_E019_8b3230da-f006-4ea3-92a8-812131261745-20261125171105.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-pantau-harga-pangan-makassar-jelang-nataru-2027",
-  "category": "Bisnis",
-  "title": "KPPU [Pantau] Harga Pangan Makassar Jelang Nataru 2027",
-  "deck": "KPPU Makassar memantau harga cabai, bawang, beras, minyak goreng, gula, hingga daging di dua pasar tradisional menjelang Natal 2026 dan Tahun Baru 2027.",
-  "date": "25 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
-  "tags": [
-   "KPPU",
-   "Harga Pangan",
-   "Nataru",
-   "Makassar"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-makassar-pantau-harga-pangan-jelang-nataru-2027",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "indonesia-dan-oecd-rilis-laporan-industri-semikonduktor",
-  "category": "Industri",
-  "title": "Indonesia dan OECD Rilis Laporan Industri [Semikonduktor]",
-  "deck": "Kemenko Perekonomian dan OECD meluncurkan laporan asesmen ekosistem semikonduktor Indonesia, berisi rekomendasi kebijakan menjelang proses aksesi RI ke organisasi tersebut.",
-  "date": "25 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "semikonduktor",
-   "OECD",
-   "industri",
-   "aksesi OECD"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7249/indonesia-dan-oecd-luncurkan-laporan-penguatan-ekosistem-semikonduktor-nasional",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "xmgb-unit-beredar-susut-jadi-41-juta-redemption-hari-ketiga",
-  "category": "Aksi Korporasi",
-  "title": "XMGB: Unit Beredar Susut Jadi 41 Juta, [Redemption] Hari Ketiga",
-  "deck": "Unit penyertaan ETF XMGB turun 4 juta jadi 41 juta pada 25 November, penyusutan harian ketiga beruntun sejak 23 November.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "XMGB",
-   "ETF",
-   "reksa dana",
-   "obligasi pemerintah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_XMGB_E019_325b401e-f490-4f25-9607-bce563486ff4-20261125164725.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-cmnp-30-nov-ekspansi-tol-rp74-65-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose CMNP: Right Issue PUTHMETD III [Ditunda] ke 2027",
-  "deck": "Hasil Public Expose CMNP 30 November mengungkap PUTHMETD III senilai sekitar 2,2 miliar saham ditunda ke 2027, sementara pendanaan proyek tol didukung komitmen bank hingga Rp6 triliun.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CMNP",
-   "Public Expose",
-   "Right Issue",
-   "Tol"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_CMNP_E003_937635a0-b2fa-4f6f-9fe7-3f04e3b816c1-20261125163422.pdf",
   "sourceLabel": "IDX"
  }
 ];

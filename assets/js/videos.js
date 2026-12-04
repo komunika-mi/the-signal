@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ccoIiCx1CXc",
+  "title": "Sektor Industri Menyumbang 35-40 Persen PDB Nasional",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Sektor industri tercatat menyumbang 35 sampai 40 persen dari produk domestik bruto nasional, dengan industri obat dan makanan diperkirakan berkontribusi sekitar Rp10 ribu triliun per tahun terhadap perekonomian.",
+  "takeaway": "Data kontribusi sektor industri terhadap PDB ini penting bagi pembaca untuk memahami peran manufaktur sebagai penopang utama pertumbuhan ekonomi nasional.",
+  "terbit": "2026-12-04T05:59:33+00:00"
+ },
+ {
+  "id": "bv8iW-mT0lM",
+  "title": "PSEL Bantargebang Olah Sampah Jadi Listrik 40 Megawatt",
+  "category": "Energi",
+  "program": "Garis Batas",
+  "summary": "Proyek pengolahan sampah menjadi energi listrik di Bantargebang, Bekasi, ditargetkan mengolah 2.000 ton sampah per hari dan menghasilkan listrik hingga 40 megawatt dengan nilai investasi sekitar Rp3 triliun.",
+  "takeaway": "Proyek ini layak diikuti sebagai contoh investasi energi berskala besar yang sekaligus menjawab masalah pengelolaan sampah di kawasan perkotaan.",
+  "terbit": "2026-12-04T05:53:34+00:00"
+ },
+ {
+  "id": "Uq0HGL3LRKE",
+  "title": "Harga Kedelai Melonjak, Perajin Tahu Kulon Progo Tertekan",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Kenaikan tajam harga kedelai sebagai bahan baku utama membuat usaha tahu skala kecil di Kulon Progo mengalami tekanan biaya produksi yang cukup berat.",
+  "takeaway": "Lonjakan harga komoditas kedelai penting diikuti karena berdampak langsung pada kelangsungan usaha mikro dan kecil berbasis pangan.",
+  "terbit": "2026-12-04T05:52:06+00:00"
+ },
+ {
   "id": "pmyvPAlO_9g",
   "title": "Kadin DKI Jakarta Beri Penghargaan ke 30 Perusahaan",
   "category": "Bisnis",

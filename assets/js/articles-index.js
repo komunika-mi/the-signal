@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harbolnas-2026-targetkan-transaksi-rp40-triliun",
+  "category": "Bisnis",
+  "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
+  "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "Harbolnas",
+   "UMKM",
+   "e-commerce",
+   "daya beli"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang",
+  "category": "Global",
+  "title": "RI Jajaki [CEPA] dengan Inggris, Minta Tarif DCTS Diperpanjang",
+  "deck": "Wamendag RI dan anggota parlemen Inggris membahas penjajakan I-UK CEPA secara paralel dengan aksesi CPTPP, serta perpanjangan tarif DCTS bagi ekspor Indonesia.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang.jpg",
+  "imageV": "mx96dv3y",
+  "tags": [
+   "Indonesia-Inggris",
+   "CEPA",
+   "CPTPP",
+   "DCTS"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-gandeng-parlemen-inggris-perluas-akses-perdagangan-bilateral",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "harbolnas-2026-bidik-transaksi-rp40-triliun",
+  "category": "Bisnis",
+  "title": "Harbolnas 2026 Bidik Transaksi [Rp40 Triliun]",
+  "deck": "Kemendag menargetkan transaksi Harbolnas 2026 tembus Rp40 triliun dan untuk pertama kali memperluas promosi ke sektor jasa, dibarengi aturan baru soal laman produk lokal di platform digital.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/harbolnas-2026-bidik-transaksi-rp40-triliun.jpg",
+  "imageV": "mx96dyii",
+  "tags": [
+   "Harbolnas",
+   "e-commerce",
+   "UMKM",
+   "Permendag PMSE"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
   "category": "Aksi Korporasi",
   "title": "ASLI [Restatement] Laporan Keuangan Q3 Usai Dapat Surat Bursa",
@@ -1547,7 +1599,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -3156,7 +3208,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -3172,7 +3224,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -3541,7 +3593,7 @@ var ARTICLES = [
   "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
   "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
   "date": "1 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "bps",
    "kereta api",
@@ -6122,7 +6174,7 @@ var ARTICLES = [
   "title": "Kemendag [Integrasikan] Sistem Izin Ekspor-Impor Lewat Inatrade",
   "deck": "Kemendag menyambungkan sistem izin ekspor-impor Inatrade dengan layanan sejumlah instansi lewat SINSW untuk memangkas duplikasi dokumen pelaku usaha.",
   "date": "27 November 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "logistik",
    "ekspor",
@@ -6463,53 +6515,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_HUMI_E019_17a92c4f-fed2-4387-9e6d-2d2f6cfa1afc-20261126165816.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "roti-ubah-fasilitas-kredit-bca-pbmm-naik-jadi-rp550-miliar",
-  "category": "Aksi Korporasi",
-  "title": "ROTI Ubah Fasilitas Kredit BCA: [PBMM] Naik Jadi Rp550 Miliar",
-  "deck": "ROTI mengonversi fasilitas Time Loan BCA Rp500 miliar jadi Rp300 miliar plus Installment Loan Rp200 miliar, dan menambah PBMM Rp50 miliar jadi Rp550 miliar untuk modal kerja.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ROTI",
-   "kredit",
-   "BCA",
-   "modal kerja"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_ROTI_E019_33c88a0a-aeb1-4e40-b846-821ba91e6c6f-20261126165508.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ntbk-tanggapi-permintaan-bursa-tak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "NTBK Tanggapi Permintaan Bursa: [Tak Ada] Informasi Material Baru",
-  "deck": "NTBK menegaskan tidak ada informasi material yang disembunyikan terkait volatilitas transaksi sahamnya, dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NTBK",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_NTBK_E023A_4b68ceff-d14b-4dff-a713-925b771fe623-20261126164004.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mufg-dipanggil-kppu-soal-telat-lapor-akuisisi-mandala-multifinance",
-  "category": "Bisnis",
-  "title": "MUFG [Dipanggil] KPPU soal Telat Lapor Akuisisi Mandala Multifinance",
-  "deck": "KPPU memanggil Presiden Direktur MUFG Bank sebagai terlapor dalam perkara dugaan keterlambatan notifikasi akuisisi PT Mandala Multifinance Tbk; sidang berikutnya dijadwalkan 3 Desember 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "KPPU",
-   "MUFG",
-   "Mandala Multifinance",
-   "akuisisi"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-panggil-pimpinan-mufg-dalam-perkara-keterlambatan-notifikasi-akuisisi-mandala-multifinance",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  }
 ];

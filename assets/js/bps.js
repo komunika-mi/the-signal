@@ -1,7 +1,7 @@
 // Angka indikator ekonomi dari WebAPI BPS (webapi.bps.go.id).
 // Ditarik otomatis oleh scripts/bps-artikel.mjs - jangan diedit manual.
 var BPS = {
- "diperbarui": "2026-12-04T13:49:22.846Z",
+ "diperbarui": "2026-12-04T16:08:14.317Z",
  "indikator": {
   "inflasi": {
    "nama": "Inflasi bulanan",

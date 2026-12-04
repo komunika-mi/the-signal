@@ -3,6 +3,369 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "waran-terstruktur-dr-disesuaikan-usai-unvr-bagi-dividen-rp60-saham",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR [Disesuaikan] usai UNVR Bagi Dividen Rp60/Saham",
+  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur DR berbasis UNVR, menyusul dividen tunai UNVR Rp60 per saham senilai Rp2,28 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T16:31:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DR_E019_4912911b-6f7b-428a-a256-a187c7e582ce-20261204163130.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "UNVR",
+   "Waran Terstruktur",
+   "Dividen"
+  ],
+  "body": [
+   "PT RHB Sekuritas Indonesia, selaku penerbit Waran Terstruktur berkode DR dengan saham dasar PT Unilever Indonesia Tbk (UNVR), mengumumkan penyesuaian syarat dan ketentuan waran tersebut. Penyesuaian ini mengikuti keputusan direksi UNVR yang disetujui dewan komisaris pada 3 Desember 2026 untuk membagikan dividen tunai tahun buku 2025 senilai total Rp2.278.873.998.000, atau Rp60 per saham. Tanggal efektif keputusan dividen ini adalah 3 Desember 2026.",
+   "Jadwal pembagian dividen UNVR yang menjadi acuan penyesuaian adalah sebagai berikut: cum dividen di pasar reguler dan negosiasi pada 11 Desember 2026, lalu ex dividen pada 14 Desember 2026. Di pasar tunai, cum dividen jatuh pada 15 Desember 2026 dan ex dividen pada 16 Desember 2026. Daftar pemegang saham yang berhak atas dividen ditetapkan pada 15 Desember 2026 pukul 16.00 WIB, dengan dividen dibayarkan paling lambat pada 29 Desember 2026.",
+   "Sesuai term sheet dan prospektus Waran Terstruktur UNVR, rasio pelaksanaan dan harga pelaksanaan waran akan disesuaikan dengan formula baku: rasio baru sama dengan rasio lama dikali (harga penutupan UNVR dikurangi dividen per saham) dibagi harga penutupan UNVR, dan harga pelaksanaan baru dihitung dengan formula serupa. Harga penutupan yang dipakai adalah harga UNVR pada hari bursa terakhir saat saham masih diperdagangkan dengan hak dividen menempel (cum-entitlement). RHB Sekuritas juga mencantumkan syarat bahwa penyesuaian ini bisa saja tidak dilakukan jika menurut kebijaksanaan penerbit, tanpa kewajiban apa pun kepada pemegang waran, tidak adanya penyesuaian dianggap lebih tepat."
+  ],
+  "fotoAdegan": "Wide trading floor hallway in a Jakarta financial tower, people walking briskly past glass office partitions at dusk",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia selaku penerbit waran, karena penyesuaian rasio dan harga pelaksanaan semata mengikuti formula baku di prospektus akibat aksi korporasi UNVR, bukan keputusan bisnis baru dari RHB sendiri. Yang berubah adalah rasio pelaksanaan dan harga pelaksanaan Waran Terstruktur DR, yaitu syarat tukar dari waran menjadi saham UNVR, bukan pos keuangan RHB seperti ekuitas, arus kas, atau laba per saham, sehingga dampaknya dirasakan pemegang waran, bukan laporan keuangan penerbitnya. Yang perlu dipantau berikutnya adalah ex dividen UNVR pada 14 Desember 2026, saat formula penyesuaian ini mulai berlaku, serta apakah RHB akhirnya benar menerbitkan angka rasio dan harga baru atau memutuskan tidak melakukan penyesuaian seperti pernah terjadi pada kasus BBCA sebelumnya, dan tanggal pembayaran dividen UNVR pada 29 Desember 2026 sebagai penanda selesainya proses ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Tanggal efektif keputusan dividen UNVR"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum dividen UNVR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Ex dividen UNVR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Cum dividen pasar tunai, batas daftar pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Ex dividen UNVR di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pembayaran dividen tunai UNVR"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-cmpp-9-desember-ebitda-minus-rp530-miliar-di-q3",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CMPP 9 Desember: EBITDA [Minus] Rp530 Miliar di Q3",
+  "deck": "Materi Public Expose tahunan CMPP: EBITDA kuartal III 2026 berbalik rugi Rp530 miliar dari untung Rp172 miliar, pesawat menyusut dari 29 ke 23 unit.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:59:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CMPP_E003_8a1e3881-c866-4bb8-9b2f-bf8e87ee8a02-20261204155930.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CMPP",
+  "tags": [
+   "CMPP",
+   "AirAsia Indonesia",
+   "Public Expose",
+   "EBITDA"
+  ],
+  "body": [
+   "PT AirAsia Indonesia Tbk (CMPP) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 4 Desember 2026, menyusul surat pemberitahuan rencana pelaksanaan paparan publik yang sebelumnya dikirim pada 25 November 2026. Paparan publik sendiri akan berlangsung pada 9 Desember 2026, memenuhi kewajiban keterbukaan informasi sesuai Surat Keputusan Direksi BEI No. Kep-00087/BEI/12-2025. Dokumen ditandatangani oleh Liza Nur Azizah selaku Head of Legal & Corporate Secretary AirAsia Indonesia.",
+   "Materi presentasi memuat kinerja keuangan kuartal III 2026 yang memburuk dibandingkan periode sama tahun sebelumnya. Pendapatan usaha turun 4 persen menjadi Rp5.783 miliar dari Rp6.029 miliar, sementara total beban usaha justru naik 6 persen menjadi Rp6.889 miliar, terutama didorong kenaikan beban bahan bakar 19 persen menjadi Rp2.827 miliar. Akibatnya, EBIT merugi Rp1.106 miliar, melebar dari rugi Rp466 miliar setahun sebelumnya, dan EBITDA berbalik dari untung Rp172 miliar menjadi rugi Rp530 miliar. Jika selisih kurs dikeluarkan dari hitungan, EBITDA tetap rugi Rp67 miliar, turun dari untung Rp355 miliar setahun sebelumnya. Jumlah pesawat yang dioperasikan berkurang dari 29 menjadi 23 unit, menekan kapasitas kursi yang tersedia turun 24 persen menjadi 6.193 juta, meski rata-rata harga tiket naik 12 persen menjadi Rp1.233.000 per tiket dan tingkat keterisian penumpang relatif stabil di 82 persen, turun sedikit dari 83 persen. Secara kumulatif hingga kuartal III 2026, AirAsia Indonesia mengangkut 3,9 juta penumpang.",
+   "Perseroan menyebut sejumlah tantangan sepanjang 2026 sebagai pemicu tekanan biaya, antara lain kenaikan harga avtur dunia rata-rata 70 hingga 80 persen yang mencapai puncaknya pada Mei 2026, serta pelemahan rupiah ke kisaran Rp17.877 per dolar AS pada September 2026 yang turut menaikkan beban sewa pesawat dan suku cadang. Jumlah wisatawan Indonesia yang bepergian ke luar negeri juga tercatat turun 4,6 persen pada Januari-September 2026, sementara penumpang domestik masih 25,6 persen di bawah level sebelum pandemi pada periode yang sama. Untuk 2027, AirAsia Indonesia menargetkan rata-rata ketersediaan 15 pesawat sepanjang tahun, dengan strategi menempatkan armada pada rute-rute yang memberi kontribusi dan yield terbaik, mengevaluasi atau menghentikan rute yang tidak memenuhi ambang profitabilitas, sambil tetap mempertahankan pangsa pasar penerbangan internasional terbesar di Indonesia."
+  ],
+  "fotoAdegan": "Ground crew refueling a commercial jet on a sunlit airport apron, tail fin visible in soft morning light",
+  "takeaway": "Laporan ini condong negatif bagi AirAsia Indonesia, karena EBITDA kuartal III 2026 berbalik dari untung Rp172 miliar menjadi rugi Rp530 miliar, sementara jumlah pesawat yang dioperasikan menyusut 21 persen dari 29 ke 23 unit, tanda tekanan biaya bahan bakar dan rupiah benar-benar menggerus profitabilitas meski harga tiket naik. EBITDA adalah laba dari operasi inti sebelum dipotong bunga, pajak, dan penyusutan, jadi begitu angka ini negatif, artinya pendapatan penerbangan belum cukup menutup biaya operasional pokok seperti bahan bakar dan perawatan pesawat, bukan cuma soal beban finansial di atasnya. Berkurangnya jumlah pesawat juga berarti kapasitas produksi ikut menyusut, lebih sedikit pesawat berarti lebih sedikit penerbangan yang bisa dijual ke depan. Yang perlu dipantau selanjutnya adalah hasil paparan publik pada 9 Desember 2026 serta apakah strategi rasionalisasi rute dan target mengoperasikan rata-rata 15 pesawat sepanjang 2027 berhasil membawa EBITDA kembali ke zona positif.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 AirAsia Indonesia"
+   }
+  ]
+ },
+ {
+  "slug": "sdpc-wajibkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "SDPC Wajibkan Dematerialisasi Saham [Warkat], Tenggat 6 Mei 2030",
+  "deck": "Millennium Pharmacon International (SDPC) mengumumkan dematerialisasi saham warkat sesuai POJK 9/2025, dengan tenggat konversi 6 Mei 2030 sebelum saham dianggap tidak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:53:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDPC_E019_a5f4cd0c-9f77-4809-ae2a-924fdb2d292c-20261204155308.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SDPC",
+  "tags": [
+   "SDPC",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "Millennium Pharmacon International Tbk (SDPC) mengumumkan pelaksanaan dematerialisasi saham dalam bentuk warkat atau Surat Kolektif Saham (SKS) kepada pemegang sahamnya pada 3 Desember 2026. Langkah ini mengacu pada Peraturan OJK Nomor 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas, yang mewajibkan setiap pemegang saham dengan sertifikat fisik mengonversinya menjadi catatan elektronik dalam jangka waktu lima tahun sejak peraturan itu berlaku pada 6 Mei 2025, atau paling lambat 6 Mei 2030.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan langsung melalui sistem C-BEST milik KSEI dengan biaya sesuai jumlah saham yang dikonversi. Bagi yang belum memiliki sub rekening tersebut, saham akan dimasukkan ke rekening titipan atas nama pemegang saham, dengan syarat menyerahkan SKS asli ke Biro Administrasi Efek PT Raya Saham Registra, melampirkan KTP atau paspor yang sudah diperbarui, NPWP, alamat email, nomor telepon, serta membayar biaya dematerialisasi. BAE akan menerbitkan konfirmasi dalam dua hari kerja berupa nomor identitas investor tunggal (SID) dan keterangan keabsahan kepemilikan saham.",
+   "Perseroan menegaskan bahwa peristiwa ini tidak berdampak material terhadap operasional, hukum, kondisi keuangan, atau kelangsungan usaha. Namun bagi pemegang saham dengan sertifikat fisik, konsekuensinya cukup konkret: begitu masa dematerialisasi berakhir pada 6 Mei 2030, saham warkat yang belum dikonversi tidak bisa lagi diperdagangkan baik di bursa maupun di luar bursa, dan akan dipindahkan ke rekening titipan sebagai aset tidak diklaim. Pemiliknya baru bisa mengajukan penarikan kembali melalui PT Raya Saham Registra pada periode 6 Mei 2035 sampai 5 Mei 2065."
+  ],
+  "fotoAdegan": "Clerks sorting thick stacks of paper stock certificate folders on shelves in a busy back office, fluorescent light",
+  "takeaway": "Laporan ini netral bagi fundamental SDPC, karena perusahaan sendiri menyatakan tidak ada dampak material terhadap operasional, hukum, atau keuangan, dan isinya memang murni kepatuhan atas kewajiban regulasi, bukan aksi korporasi yang mengubah struktur permodalan. Proses ini tidak mengubah jumlah saham beredar, ekuitas, atau laba per saham SDPC, sebab yang berganti hanya bentuk pencatatan kepemilikan dari sertifikat fisik menjadi elektronik di sistem penitipan KSEI, bukan jumlah atau nilai sahamnya. Yang perlu diperhatikan pemegang saham bersertifikat fisik adalah tenggat 6 Mei 2030, karena sesudah tanggal itu saham warkat yang belum dikonversi tidak bisa lagi diperjualbelikan sampai pemiliknya menuntaskan dematerialisasi. Jika sampai tenggat itu tidak diurus, sahamnya berpindah ke rekening titipan sebagai aset tidak diklaim dan baru bisa diklaim kembali lewat PT Raya Saham Registra pada periode 6 Mei 2035 sampai 5 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai bisa ajukan penarikan saham dari rekening titipan tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Batas akhir pengajuan penarikan saham dari rekening titipan tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-bbsi-12-januari-2027-dps-pemegang-saham-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BBSI 12 Januari 2027: [DPS] Pemegang Saham 18 Desember",
+  "deck": "Krom Bank Indonesia (BBSI) menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta Design Center. Pemegang saham yang tercatat per 18 Desember 2026 berhak hadir, pemanggilan resmi terbit 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:52:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BBSI_E001_32455b66-033c-4ed2-b69f-db6b631a9b61-20261204155203.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBSI",
+  "tags": [
+   "BBSI",
+   "RUPSLB",
+   "Krom Bank Indonesia",
+   "RUPS"
+  ],
+  "body": [
+   "PT Krom Bank Indonesia Tbk (BBSI) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 10.00 WIB di Jakarta Design Center, Jalan Gatot Subroto No. 53, Tanah Abang, Jakarta Pusat. Pengumuman ini baru memuat rencana dan jadwal rapat sesuai Pasal 14 POJK 15/2020, sementara mata acara atau agenda yang akan dibahas belum diungkapkan dan rencananya baru akan dimuat dalam surat pemanggilan resmi.",
+   "Perseroan menetapkan Jumat, 18 Desember 2026 pukul 16.00 WIB sebagai batas Daftar Pemegang Saham (DPS) yang berhak hadir atau mewakilkan suaranya dalam rapat. Aturan ini berlaku baik untuk pemegang saham yang belum masuk penitipan kolektif, maupun pemegang rekening efek di Bank Kustodian atau Perusahaan Efek yang tercatat dalam DPS Perseroan di KSEI pada tanggal yang sama. Pemanggilan resmi RUPSLB akan diumumkan melalui situs Bursa Efek Indonesia, situs KSEI, dan situs Krom Bank pada Senin, 21 Desember 2026.",
+   "Pemegang saham yang ingin mengusulkan mata acara rapat harus menyampaikannya secara tertulis kepada Direksi disertai alasan dan bahan usulan, paling lambat tujuh hari kalender sebelum tanggal pemanggilan, yaitu sekitar 14 Desember 2026. Krom Bank juga mengimbau pemegang saham memberikan kuasa secara elektronik lewat fasilitas eASY.KSEI (e-Proxy) yang tersedia sejak tanggal pemanggilan hingga sehari sebelum rapat. Surat pengumuman ini ditandatangani Presiden Direktur Anton Hermawan dan disampaikan ke Bursa Efek Indonesia serta OJK, dengan tembusan ke KSEI dan PT Sinartama Gunita selaku biro administrasi efek."
+  ],
+  "fotoAdegan": "Jakarta business district skyline with glass office towers, afternoon light reflecting off facades, busy street below",
+  "takeaway": "Pengumuman ini netral bagi pemegang saham karena isinya baru sebatas jadwal dan mekanisme rapat, belum ada agenda atau keputusan korporasi yang bisa dinilai arah dampaknya. Pos kinerja seperti ekuitas, jumlah saham beredar, atau laba per saham belum tersentuh sama sekali di tahap ini, sebab itu baru relevan kalau agenda RUPSLB nanti menyangkut aksi korporasi seperti penambahan modal atau perubahan susunan pengurus. Yang perlu dipastikan pemegang saham adalah status pencatatan namanya di Daftar Pemegang Saham paling lambat 18 Desember 2026 agar berhak hadir atau memberi kuasa. Yang paling layak dipantau berikutnya adalah surat pemanggilan resmi pada 21 Desember 2026, karena dokumen itu yang akan mengungkap mata acara sesungguhnya dan menentukan apakah RUPSLB ini membawa dampak bagi pemegang saham atau sekadar rapat rutin.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "RUPSLB BBSI digelar di Jakarta Design Center"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-nest-sewa-kantor-dari-swiftlet-rp18-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi NEST: [Sewa] Kantor dari Swiftlet Rp18 Juta",
+  "deck": "NEST menyewa ruang kantor dari PT Swiftlet Life Science Industry, pemegang saham utamanya, senilai Rp18 juta, dinyatakan wajar tanpa penilai independen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:31:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NEST_E025A_8aa03f64-4dc8-494b-95e4-0543d4c1c430-20261204153149.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NEST",
+  "tags": [
+   "NEST",
+   "transaksi afiliasi",
+   "Swiftlet Life Science Industry",
+   "sewa kantor"
+  ],
+  "body": [
+   "PT Esta Indonesia Tbk (NEST) melaporkan transaksi afiliasi berupa penyewaan ruang kantor dari PT Swiftlet Life Science Industry, pihak yang berelasi dengan NEST melalui hubungan pemegang saham utama. Transaksi terjadi pada 3 Desember 2026 dengan nilai Rp18.000.000. Dalam dokumen yang ditandatangani Direktur Utama NEST, Hoo, Anton Siswanto, dan diserahkan ke Otoritas Jasa Keuangan pada 4 Desember 2026, disebutkan bahwa transaksi ini dinilai wajar tanpa melibatkan Kantor Jasa Penilai Publik atau penilai independen.",
+   "NEST menjelaskan bahwa laporan ini disampaikan berdasarkan pengecualian dalam Pasal 6 ayat (1) huruf c dan ayat (2) POJK 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Aturan itu membebaskan transaksi bernilai kecil dari kewajiban meminta persetujuan pemegang saham independen atau penilaian oleh pihak ketiga, sehingga cukup dilaporkan sebagai keterbukaan informasi biasa.",
+   "Transaksi ini muncul tidak lama setelah NEST mengumumkan pembentukan usaha patungan dengan PT Swiftlet Life Science Industry pada 30 November 2026, saat NEST menyetor Rp1,8 miliar untuk 49 persen saham perusahaan tersebut. Dengan laporan sewa kantor ini, tercatat ada transaksi tambahan antara NEST dan afiliasi yang sama dalam rentang waktu kurang dari seminggu."
+  ],
+  "fotoAdegan": "Modest two-story office building inside a quiet industrial park compound, motorbikes parked outside, hazy morning light in Central Java.",
+  "takeaway": "Laporan ini netral bagi NEST karena nilai transaksinya sangat kecil, Rp18 juta, jauh di bawah ambang yang biasa mengubah arah fundamental perusahaan, sehingga tidak ada alasan membacanya sebagai sinyal positif atau negatif. Pos yang tersentuh hanya beban sewa dalam arus kas operasional, yaitu uang yang keluar dari kas perusahaan untuk membayar sewa ruangan, dan jumlahnya nyaris tidak berpengaruh pada laporan keuangan NEST secara keseluruhan. Yang lebih penting dicermati adalah polanya: ini transaksi kedua dengan PT Swiftlet Life Science Industry dalam waktu singkat setelah pembentukan usaha patungan senilai Rp1,8 miliar pada 30 November, jadi pasar akan memperhatikan apakah hubungan afiliasi ini berlanjut dengan transaksi bernilai lebih besar yang nantinya memerlukan persetujuan pemegang saham independen.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "public-expose-tugu-9-desember-laba-9m26-naik-17-4-jadi-rp495-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TUGU 9 Desember: [Laba] 9M26 Naik 17,4% Jadi Rp495 M",
+  "deck": "Public Expose virtual TUGU digelar Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, bersamaan materi yang menunjukkan laba bersih 9M26 naik 17,4% jadi Rp495 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:24:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TUGU_E003_5104a77d-b587-4af2-9bd3-983622927d2f-20261204152444.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TUGU",
+  "tags": [
+   "TUGU",
+   "Public Expose",
+   "asuransi",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Zoom Webinar pada Rabu, 9 Desember 2026, pukul 14.00 sampai 15.00 WIB. Pendaftaran peserta sudah dibuka sejak 24 November 2026 melalui tautan yang disediakan perseroan. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan sembilan bulan 2026 (9M26): pendapatan jasa asuransi, yang sebelumnya disebut premi bruto, naik 4,5 persen menjadi Rp6.727 miliar dari Rp6.436 miliar pada periode sama tahun lalu. Hasil jasa asuransi, dulu disebut hasil underwriting, tumbuh lebih kencang yaitu 17,2 persen menjadi Rp602 miliar. Laba yang menjadi hak pemegang saham induk naik 17,4 persen menjadi Rp495 miliar, meski hasil investasi justru turun 31,2 persen menjadi Rp342 miliar dari Rp497 miliar, seiring kinerja IHSG yang tercatat sebagai salah satu indeks terlemah di dunia sepanjang 2026.",
+   "Dari sisi permodalan, rasio solvabilitas (RBC) entitas induk naik dari 360,9 persen menjadi 363,4 persen per September 2026, rasio kecukupan investasi naik dari 644,1 persen menjadi 672,2 persen, sementara rasio likuiditas sedikit melandai dari 219,1 persen menjadi 214,6 persen. Beban klaim, usaha, dan komisi terhadap premi neto naik dari 33,3 persen menjadi 37,8 persen. Materi juga menegaskan ekuitas TUGU masih di atas ambang modal minimum POJK 23/2023, yang akan naik bertahap hingga Rp500 miliar atau Rp1 triliun pada 2028 bagi perusahaan asuransi umum. Lembaga pemeringkat AM Best menegaskan kembali peringkat TUGU pada 5 Januari 2026, yaitu kekuatan keuangan A- dan peringkat skala nasional aaa.ID, yang disebut sudah dipegang TUGU sejak 2016, yang pertama dan terlama di Indonesia. Pemegang saham utama tetap PT Pertamina (Persero) dengan 58,5 persen, diikuti UOB Kay Hian Pte Ltd 15,8 persen, Samsung Fire & Marine Insurance Co Ltd 5,3 persen, dan publik 20,4 persen. Dalam jajaran komisaris, Bambang Wijanarko dan Clifford Patrick Wuisan masih berstatus menunggu hasil fit and proper test OJK.",
+   "Materi juga memuat riwayat dividen tunai TUGU: Rp126,6 miliar untuk tahun buku 2021, Rp138,9 miliar untuk 2022, Rp529 miliar untuk 2023 (termasuk dividen interim Rp90,7 miliar dan final Rp438,2 miliar), Rp280,3 miliar untuk 2024, dan Rp355,5 miliar untuk 2025, dengan rasio pembayaran konsisten di kisaran 40 persen sejak 2022. Soal valuasi, saham TUGU ditutup di Rp1.475 per 30 September 2026, dengan kisaran 52 minggu antara Rp995 dan Rp1.645, membentuk kapitalisasi pasar sekitar Rp5,2 triliun. Rasio harga terhadap nilai buku (PBV) TUGU tercatat 0,5 kali, lebih rendah dari rata-rata emiten asuransi umum sejenis di BEI yang 0,8 kali dan sektor keuangan BEI yang 1,3 kali, sementara kapitalisasi pasarnya jauh di bawah kas dan aset likuid perseroan yang mencapai Rp11,7 triliun."
+  ],
+  "fotoAdegan": "Offshore oil platform workers in hard hats inspecting equipment near the rig edge, supply boat and open sea behind them",
+  "takeaway": "Laporan ini condong positif bagi TUGU: laba bersih yang jadi hak pemegang saham naik 17,4 persen pada sembilan bulan 2026 menjadi Rp495 miliar, ditopang pertumbuhan pendapatan premi dan hasil underwriting, meski hasil investasi turun 31,2 persen seiring pelemahan bursa saham domestik. Pos yang tersentuh adalah laba per hasil investasi dan rasio kecukupan modal, rasio solvabilitas (RBC) 363,4 persen berarti modal TUGU jauh melebihi syarat minimum OJK, jadi perseroan tidak perlu buru-buru mencari modal tambahan meski aturan baru bertahap memperberat syarat ekuitas sampai 2028. Pelaku pasar juga akan mencermati rasio beban terhadap premi neto yang naik dari 33,3 menjadi 37,8 persen, karena kenaikan ini menggerus margin ke depan kalau berlanjut. Yang perlu dipantau berikutnya adalah paparan langsung manajemen dalam Public Expose virtual Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, serta hasil fit and proper test OJK atas dua calon komisaris yang statusnya masih sementara.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Public Expose Tahunan 2026 TUGU secara virtual, pukul 14.00-15.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-bnii-pinjam-pakai-kantor-aeii-rp60-juta-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BNII: [Pinjam Pakai] Kantor AEII Rp60 Juta/Tahun",
+  "deck": "BNII menandatangani perjanjian pinjam pakai dua ruang kantor cabang dengan anak usahanya, AEII, senilai Rp60 juta per tahun untuk periode lima tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:06:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BNII_E025A_0e07566c-b331-4604-a68f-f62677883f5d-20261204150638.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNII",
+  "tags": [
+   "BNII",
+   "transaksi afiliasi",
+   "Maybank Indonesia",
+   "AEII"
+  ],
+  "body": [
+   "PT Bank Maybank Indonesia Tbk (BNII) menandatangani Perjanjian Pinjam Pakai 2 Ruangan Kantor dengan PT Asuransi Etiqa Internasional Indonesia (AEII) pada 27 November 2026. AEII adalah anak usaha BNII sendiri, karena bank ini memegang 51 persen saham perusahaan asuransi tersebut, sehingga transaksi ini tercatat sebagai transaksi afiliasi yang wajib diumumkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia.",
+   "Dua ruang kantor yang dipinjamkan adalah kantor cabang Palembang di lantai 5 Jalan Kapten Rivai No. 1293 dengan luas 24,4 meter persegi, dan kantor cabang Batam di lantai 1 Jalan Raja Ali Haji No. 38 dengan luas 23,8 meter persegi. Kedua ruangan itu sebelumnya sudah tidak dipakai BNII. AEII tidak dikenakan sewa, tetapi menanggung biaya operasional masing-masing ruangan sebesar Rp30 juta per tahun, sehingga totalnya Rp60 juta per tahun, dibayar sesuai tagihan selama periode penggunaan lima tahun.",
+   "BNII menyebut alasan transaksi ini adalah mewujudkan sinergi di dalam Maybank Group dan memberi manfaat efisiensi bagi perseroan. Direksi dan dewan komisaris menyatakan tidak ada benturan kepentingan dalam transaksi ini dan menilainya wajar, meski dokumen tidak mencantumkan nama kantor jasa penilai publik independen yang melakukan penilaian kewajaran tersebut. Keterbukaan informasi ini sendiri molor dari target penyampaian 1 Desember 2026 karena kendala teknis di sistem pelaporan elektronik SPE OJK-IDXNet, dan baru berhasil disampaikan pada 4 Desember 2026 setelah dibantu petugas BEI."
+  ],
+  "fotoAdegan": "Quiet bank branch office interior with empty desks near glass partitions and large windows, soft morning light",
+  "takeaway": "Transaksi ini netral bagi BNII karena nilainya, Rp60 juta per tahun, terlalu kecil untuk memengaruhi kondisi keuangan bank sebesar ini, dan sifatnya cuma penggantian biaya operasional ruangan yang memang sudah tidak terpakai. Pos yang tersentuh hanya arus kas lewat penghematan biaya ruang kantor kosong, bukan ekuitas, utang, atau laba per saham, jadi dampaknya ke pemegang saham praktis tidak ada. Yang lebih patut dicatat investor adalah soal kepatuhan pelaporan: dokumen ini sendiri terlambat disampaikan dari target 1 Desember 2026 menjadi 4 Desember 2026 akibat gangguan sistem IDXNet, menunjukkan bank perlu jalur cadangan untuk kewajiban keterbukaan tepat waktu. Yang perlu dipantau berikutnya adalah apakah Maybank Group mengulang pola transaksi afiliasi serupa dengan AEII atau entitas terafiliasi lain dalam nilai yang lebih besar, karena itu baru akan relevan bagi penilaian independensi transaksi antar grup.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "ufoe-sewa-gedung-gresik-dari-segatama-rp7-63-m-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "UFOE Sewa Gedung Gresik dari Segatama Rp7,63 M [Transaksi Afiliasi]",
+  "deck": "UFOE menyewa bangunan bekas pabrik di Gresik milik PT Segatama Lestari, perusahaan terafiliasi dengan komisaris utamanya, senilai Rp7,63 miliar untuk dua tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:05:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UFOE_E025A_09fb49fe-bae3-4cd8-b54b-7fa53612e1ca-20261204150530.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UFOE",
+  "tags": [
+   "UFOE",
+   "transaksi afiliasi",
+   "sewa properti",
+   "Gresik"
+  ],
+  "body": [
+   "PT Damai Sejahtera Abadi Tbk (UFOE) menyewa bangunan bekas pabrik yang sudah tidak beroperasional di atas tanah seluas 19.800 meter persegi dengan luas bangunan sekitar 14.680 meter persegi di Desa Gending, Kecamatan Kebomas, Kabupaten Gresik, Jawa Timur. Berdasarkan Akta Perjanjian Sewa-Menyewa Nomor 27, nilai total sewa disepakati Rp7.634.000.000 untuk jangka waktu dua tahun, atau setara Rp3.817.000.000 per tahun. UFOE sebagai penyewa diwakili Poedji Harixon selaku Direktur Utama, sementara pemilik gedung, PT Segatama Lestari, diwakili Ir. Pudji Harianto selaku Direktur Utama perusahaan tersebut, yang juga menjabat Komisaris Utama di UFOE.",
+   "Transaksi ini masuk kategori afiliasi karena kepemilikan saham dan rangkap jabatan antara kedua perusahaan. Di PT Segatama Lestari, Ir. Pudji Harianto memegang 88,99 persen saham, Dra. Soeliana Tanumihardjo 7,42 persen, dan Steven Harianto Poedji 3,69 persen. Di UFOE sendiri, Ir. Pudji Harianto tercatat memiliki 7,21 persen saham sekaligus Komisaris Utama, Poedji Harixon memiliki 5,26 persen saham sekaligus Direktur Utama, dan Dra. Soeliana Tanumihardjo memiliki 0,04 persen saham sekaligus Direktur Keuangan UFOE yang juga menjabat Komisaris di Segatama Lestari.",
+   "Kantor Jasa Penilai Publik (KJPP) Suhartanto Budhihardjo dan Rekan menghitung indikasi nilai sewa properti ini dengan dua metode: pendekatan pasar menghasilkan Rp3.963.000.000 per tahun dan pendekatan pendapatan Rp3.713.000.000 per tahun, dengan kesimpulan akhir Rp3.817.000.000 per tahun atau Rp7.634.000.000 untuk dua tahun, persis sama dengan nilai transaksi yang disepakati. Penilai yang sama juga memberikan pendapat bahwa transaksi ini wajar. Direksi dan Dewan Komisaris UFOE menyatakan transaksi ini bukan transaksi benturan kepentingan dan bukan transaksi material, sehingga tidak memerlukan persetujuan RUPS. Perseroan beralasan lokasi gedung strategis dan sesuai kebutuhan operasionalnya."
+  ],
+  "fotoAdegan": "A disused factory warehouse with a weathered metal roof standing beside a quiet village road in an industrial area, overcast afternoon light",
+  "takeaway": "Transaksi ini condong netral bagi UFOE karena nilai sewa yang dibayarkan sama persis dengan kesimpulan penilai independen dan perusahaan menegaskan transaksi ini tidak material, meski tetap melekat risiko konflik kepentingan bawaan sebab pemilik gedung adalah Komisaris Utama Perseroan sendiri. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar dan masuk perusahaan: pembayaran sewa Rp7,63 miliar untuk dua tahun akan tercatat sebagai beban sewa yang mengurangi kas operasional UFOE, meski secara skala dinilai tidak material. Yang perlu dipantau selanjutnya adalah apakah hubungan sewa dengan pihak afiliasi ini diperpanjang setelah masa dua tahun berakhir, dan apakah muncul transaksi afiliasi serupa dengan Segatama Lestari atau pihak terkait lain di laporan-laporan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "pembiayaan-pool-rp30-miliar-gadai-32-7-saham-pola-ke-everrise",
+  "category": "Aksi Korporasi",
+  "title": "Pembiayaan POOL Rp30 Miliar: [Gadai] 32,7% Saham POLA ke Everrise",
+  "deck": "POOL memperoleh pembiayaan Rp30 miliar dari Everrise Asset Management dengan menjaminkan 32,7% saham anak usahanya, POLA, berbunga 12 persen per tahun hingga Mei 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T15:02:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_POOL_E019_b9070a15-3b0e-49fc-b808-2bc57d707fe5-20261204150243.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POOL",
+  "tags": [
+   "POOL",
+   "POLA",
+   "Pembiayaan Saham",
+   "Everrise"
+  ],
+  "body": [
+   "Pool Advista Indonesia Tbk (POOL) menandatangani Perjanjian Pembiayaan dengan Skema Penjualan dan Pembelian Kembali Saham bernomor 008/PBY/LGL-EAM/PAI/XI/2026 pada 2 Desember 2026 dengan Everrise Asset Management (HK) Limited, badan hukum Hong Kong yang menurut perseroan tidak memiliki hubungan afiliasi dengan POOL. Lewat perjanjian ini, POOL memperoleh dana Rp30 miliar dengan menyerahkan 1.095.744.681 saham PT Pool Advista Finance Tbk (POLA), setara 32,70 persen dari modal ditempatkan dan disetor POLA, kepada Everrise selama masa pembiayaan. Saham itu wajib dibeli kembali seluruhnya oleh POOL pada tanggal jatuh tempo, 26 Mei 2027, enam bulan sejak transaksi berlangsung pada 3 Desember 2026 melalui Mandiri Sekuritas. Perseroan juga wajib membayar imbal hasil 12 persen per tahun yang dibayarkan pada saat jatuh tempo.",
+   "Transaksi ini sudah mendapat persetujuan tertulis Dewan Komisaris POOL pada 1 Desember 2026. Dana yang diperoleh, setelah dipotong biaya transaksi, akan dipakai untuk tiga keperluan: membiayai kegiatan operasional, melunasi sebagian utang POOL kepada entitas anaknya, dan membiayai investasi baru baik lewat instrumen investasi maupun penyertaan langsung ke perusahaan yang dinilai punya potensi pertumbuhan. Dalam pembukuan, kewajiban membeli kembali saham sebesar Rp30 miliar beserta imbal hasilnya dicatat sebagai utang POOL, sementara POLA tetap dikonsolidasikan karena menurut perseroan pengendalian tidak berpindah.",
+   "Selama masa perjanjian berjalan, kepemilikan POOL di POLA yang tercatat turun dari 2.223.103.553 saham (66,34 persen) menjadi 1.127.358.872 saham (33,64 persen), dan akan kembali ke posisi semula setelah pembelian kembali dilakukan. Hak atas dividen, hak memesan efek terlebih dahulu, dan hak suara dalam RUPS POLA atas saham yang digadaikan itu tetap berada di tangan POOL selama perjanjian berlaku. Jika POOL gagal memenuhi kewajibannya dalam tenggat pemberitahuan lima hari kerja, Everrise berhak memiliki saham tersebut berdasarkan nilai wajar dari penilai independen atau menjualnya lewat Bursa Efek Indonesia, dengan kelebihan hasil penjualan dikembalikan ke POOL. Selama perjanjian berlaku, POOL juga tidak boleh menjual atau membebani saham POLA lainnya tanpa persetujuan tertulis Everrise."
+  ],
+  "fotoAdegan": "Glass-walled high-rise office towers in Jakarta's financial district, viewed from the street at dusk, traffic glowing below",
+  "takeaway": "Transaksi ini condong negatif bagi POOL karena pendanaan ini tergolong mahal, bunga 12 persen per tahun jauh di atas bunga kredit bank umum, dan membuat perseroan menanggung kewajiban baru Rp30 miliar yang harus dilunasi penuh dalam enam bulan. Pos yang tersentuh adalah beban bunga dan jumlah utang di laporan keuangan, karena kewajiban pembelian kembali saham ini dibukukan sebagai liabilitas, sementara sebagian dananya justru dipakai untuk melunasi utang POOL ke anak usahanya sendiri, pola yang menunjukkan kebutuhan kas jangka pendek. Di sisi lain, kepemilikan POOL di POLA yang tercatat sempat turun dari 66,34 persen menjadi 33,64 persen, meski hak suara dan hak dividen tetap dipegang POOL sehingga pengendalian tidak berpindah selama perjanjian berjalan. Yang perlu dipantau adalah tanggal jatuh tempo pembelian kembali pada 26 Mei 2027, karena jika POOL gagal membayar dalam tenggat lima hari kerja setelah pemberitahuan, Everrise berhak mengambil alih saham POLA tersebut atau menjualnya lewat bursa.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Persetujuan tertulis Dewan Komisaris atas transaksi pembiayaan"
+   },
+   {
+    "tanggal": "2026-12-02",
+    "acara": "Penandatanganan Perjanjian Pembiayaan dengan Everrise"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Tanggal transaksi/penyelesaian gadai saham POLA"
+   },
+   {
+    "tanggal": "2027-05-26",
+    "acara": "Jatuh tempo pembelian kembali saham POLA"
+   }
+  ]
+ },
+ {
+  "slug": "lk-q3-inov-direvisi-laba-naik-ke-rp91-m-piutang-direklasifikasi",
+  "category": "Aksi Korporasi",
+  "title": "LK Q3 INOV [Direvisi]: Laba Naik ke Rp91 M, Piutang Direklasifikasi",
+  "deck": "Inocycle merilis revisi laporan keuangan kuartal III 2026: laba bersih sembilan bulan naik ke Rp91,07 miliar, piutang direklasifikasi, dan fasilitas pinjaman bank diperpanjang ke 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T14:49:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INOV",
+  "tags": [
+   "INOV",
+   "laporan keuangan",
+   "koreksi laporan",
+   "pinjaman bank"
+  ],
+  "body": [
+   "PT Inocycle Technology Group Tbk (INOV) menyampaikan laporan keuangan interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026. Total aset perusahaan naik dari Rp979,58 miliar pada akhir 2025 menjadi Rp1,05 triliun. Penjualan neto sembilan bulan tercatat Rp542,66 miliar, naik dari Rp524,99 miliar pada periode yang sama tahun sebelumnya, sementara laba bersih melonjak dari Rp17,75 miliar menjadi Rp91,07 miliar. Laba per saham dasar ikut naik dari Rp9,82 menjadi Rp50,36 per lembar.",
+   "Dalam lampiran perubahan laporan keuangan, perusahaan mengoreksi rincian umur piutang usaha per 30 September 2026. Piutang yang sebelumnya tercatat menunggak lebih dari 121 hari sebesar Rp195,62 miliar dikoreksi menjadi Rp77,03 miliar, dengan selisih Rp118,59 miliar dipindahkan ke kategori umur yang lebih baru (belum jatuh tempo hingga 120 hari), sementara total piutang usaha tetap Rp199,83 miliar. Perusahaan juga mengoreksi rincian persediaan, dengan nilai bahan baku naik Rp1,15 miliar dan suku cadang turun dengan jumlah yang sama, serta memperbaiki pencatatan reklasifikasi aset tetap antara aset dalam penyelesaian, aset mesin, dan aset hak guna tanpa mengubah total nilai tercatat aset tetap sebesar Rp380,20 miliar. Pada laporan arus kas, perusahaan mengoreksi penempatan Rp4,87 miliar antara penerimaan utang bank jangka pendek dan penerimaan liabilitas sewa, serta memisahkan perolehan aset tak berwujud senilai Rp980 juta yang sebelumnya digabung dengan perolehan aset berwujud.",
+   "Lampiran juga memperbarui informasi fasilitas pinjaman bank. Fasilitas pinjaman korporasi modal kerja dari PT Bank Shinhan Indonesia dengan plafon Rp117,019 miliar dan US$5 juta, yang sebelumnya jatuh tempo 1 Oktober 2026, telah diperbarui melalui persetujuan fasilitas baru bertanggal 30 September 2026 dengan jatuh tempo baru pada 1 Oktober 2027. Selain itu, perusahaan menambahkan pengungkapan fasilitas pembiayaan baru dari PT Koexim Mandiri Finance senilai US$271.152 untuk pembelian aset secara angsuran, dengan tenor 48 bulan dan bunga mengacu SOFR tiga bulan ditambah 2,55 persen per tahun, yang sebelumnya belum diungkapkan dalam laporan."
+  ],
+  "fotoAdegan": "Factory workers inspecting large rolls of nonwoven textile fabric on an industrial production line, dim overhead lighting",
+  "takeaway": "Laporan ini condong netral bagi Inocycle: laba bersih sembilan bulan yang melonjak ke Rp91,07 miliar dan perpanjangan tenor pinjaman bank jadi sinyal baik, tapi laporan ini sendiri adalah revisi menyusul permintaan koreksi dari Bursa Efek Indonesia dua hari sebelumnya, sehingga keandalan pencatatannya masih jadi catatan tersendiri. Yang tersentuh ada dua pos utama: laba per saham dasar, yaitu bagian untung yang didapat tiap lembar saham, naik dari Rp9,82 menjadi Rp50,36, dan umur piutang usaha, yaitu catatan uang yang belum dibayar pelanggan berdasarkan lama menunggaknya, di mana Rp118,59 miliar yang tadinya tercatat menunggak lebih dari 121 hari kini dipindah ke kategori yang lebih baru tanpa ada pelunasan uang yang sebenarnya. Pelaku pasar perlu membedakan perbaikan kinerja yang nyata dari sekadar perbaikan cara pencatatan, karena reklasifikasi piutang dan aset tetap di atas tidak mengubah jumlah uang yang benar-benar sudah masuk kas perusahaan. Yang perlu dipantau berikutnya adalah jatuh tempo fasilitas pinjaman baru Bank Shinhan pada 1 Oktober 2027 serta kelanjutan RUPSLB INOV yang mengagendakan divestasi Urecel.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit",
+  "jadwal": [
+   {
+    "tanggal": "2027-10-01",
+    "acara": "Jatuh tempo fasilitas pinjaman baru Bank Shinhan Indonesia"
+   }
+  ]
+ },
+ {
   "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
   "category": "Aksi Korporasi",
   "title": "MPRO Jawab Bursa soal Volatilitas Saham: [Tak Ada] Fakta Material",
@@ -21369,8 +21732,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-flmc-18-november-domisili-pindah-ke-kota-cimahi-disetujui",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 18 November: [Domisili] Pindah ke Kota Cimahi Disetujui",
-  "deck": "RUPSLB FLMC menyetujui perubahan domisili ke Kota Cimahi, penyesuaian KBLI 2025, dan penambahan KBLI perusahaan induk untuk rencana anak usaha.",
+  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] 78,1 Juta Saham ke Futura Living",
+  "deck": "RUPSLB FLMC pada 28 Desember 2026 akan mengagendakan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) 78,125 juta saham ke PT Futura Living Investama senilai Rp7,81 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T16:01:07",
@@ -21380,19 +21743,43 @@ var ARTICLES = [
   "tags": [
    "FLMC",
    "RUPSLB",
-   "Perubahan Domisili",
-   "KBLI"
+   "PMTHMETD",
+   "Penambahan Modal"
   ],
   "body": [
-   "PT Falmaco Nonwoven Industri Tbk (FLMC) menggelar Rapat Umum Pemegang Saham Luar Biasa pada 18 November 2026 di Bandung, dihadiri pemegang saham yang mewakili 604.484.600 saham atau 77,37 persen dari total 781.250.000 saham dengan hak suara yang sah. Jumlah itu memenuhi syarat kuorum dua pertiga yang diatur anggaran dasar perseroan. Rapat dipimpin oleh Donny Hartanto selaku Komisaris Independen, sementara pembahasan agenda disampaikan oleh Direktur Andre Rajasa.",
-   "Tiga agenda disetujui dengan hasil suara yang sama persis di setiap agenda: 604.484.500 suara setuju atau 99,99 persen, 100 suara tidak setuju, dan nol abstain. Agenda pertama menyesuaikan kode klasifikasi usaha (KBLI) perseroan ke KBLI tahun 2025 yang dikeluarkan Badan Pusat Statistik. Agenda kedua menambahkan KBLI 64210 soal aktivitas perusahaan induk, sebagai dasar hukum bila FLMC nanti mendirikan anak usaha. Dalam pembahasan agenda ini, resume studi kelayakan dibacakan oleh penilai independen Ir. Siti Zainab, MAPPI (Cert.). Agenda ketiga memindahkan domisili resmi perseroan dari Kabupaten Bandung Barat menjadi Kota Cimahi.",
-   "Sebagai konsekuensi keputusan itu, Pasal 1 anggaran dasar soal nama dan domisili serta Pasal 3 soal maksud dan bidang usaha akan disusun ulang. Daftar kegiatan usaha yang baru mencakup pembuatan kain nonwoven (KBLI 13993), industri kertas tisu (17091), industri bahan dan produk pembersih (20231), industri peralatan kedokteran dan kedokteran gigi (32509), industri produk lain (32909), perdagangan besar atas dasar fee atau kontrak (46100), dan aktivitas perusahaan induk (64210). Hasil rapat ini dituangkan dalam akta notaris tertanggal 18 November 2026, dan salinannya masih dalam proses penyelesaian di kantor notaris Mayasari Soegiharto."
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) resmi memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 28 Desember 2026 pukul 10.00 WIB di Artotel Suites Aquilla Bandung. Pemanggilan yang diterbitkan 4 Desember 2026 ini mengungkap rincian agenda utama, yaitu penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak 78.125.000 saham baru dengan nilai nominal Rp80 per saham, diterbitkan dengan harga Rp100 per saham, seluruhnya kepada PT Futura Living Investama. Dengan harga penerbitan itu, dana yang akan masuk ke kas perseroan senilai Rp7,81 miliar.",
+   "Saham baru itu setara 10 persen dari 781.250.000 saham FLMC yang beredar saat ini, sehingga total saham beredar berpotensi naik menjadi 859.375.000 lembar jika rencana ini disetujui pemegang saham. Dua agenda lain dalam RUPSLB nanti adalah persetujuan perubahan Pasal 4 ayat 2 anggaran dasar soal modal ditempatkan dan disetor, serta pemberian kuasa kepada direksi untuk melaksanakan PMTHMETD.",
+   "RUPSLB ini adalah kelanjutan dari RUPSLB sebelumnya pada 18 November 2026, yang menyetujui tiga agenda organisasional, yakni penyesuaian kode klasifikasi usaha (KBLI) ke KBLI 2025, penambahan KBLI 64210 soal perusahaan induk untuk membuka jalan rencana anak usaha, dan pemindahan domisili resmi perseroan dari Kabupaten Bandung Barat ke Kota Cimahi. Ketiga agenda itu disetujui dengan suara yang hampir bulat, 604.484.500 suara setuju atau 99,99 persen berbanding 100 suara tidak setuju.",
+   "Pemegang saham yang berhak hadir dalam RUPSLB 28 Desember adalah yang namanya tercatat dalam daftar pemegang saham per 3 Desember 2026. Bagi yang berhalangan hadir, surat kuasa atau pemberian suara elektronik lewat aplikasi eASY.KSEI harus diserahkan paling lambat 23 Desember 2026 pukul 16.00 WIB."
   ],
   "fotoAdegan": "Rolls of white nonwoven fabric moving along an industrial production line, workers in uniforms checking machinery, factory lighting",
-  "takeaway": "Laporan ini netral bagi FLMC, karena ketiga agenda bersifat organisasional, yakni kode usaha dan lokasi domisili, bukan transaksi yang menggerakkan uang masuk atau keluar dari kas perseroan. Tidak ada pos ekuitas, arus kas, utang, atau jumlah saham beredar yang berubah lewat keputusan ini, sehingga belum berpengaruh ke laporan keuangan. Yang patut dicatat, penambahan izin sebagai perusahaan induk membuka jalan hukum bagi FLMC untuk mendirikan anak usaha di kemudian hari, tapi dokumen ini belum menyebut kapan atau dengan modal berapa rencana itu dijalankan. Yang lebih menentukan arah keuangan perseroan justru RUPSLB berikutnya pada 28 Desember 2026 yang akan membahas penambahan modal tanpa hak memesan efek terlebih dahulu untuk menambal defisiensi modal, dengan tanggal pencatatan pemegang saham 3 Desember dan pemanggilan rapat pada 4 Desember.",
-  "sentimen": "netral",
+  "takeaway": "Perkembangan ini condong positif bagi FLMC, karena agenda PMTHMETD ini direncanakan mendatangkan dana segar Rp7,81 miliar ke kas perseroan, meski ada ongkos dilusi bagi pemegang saham lama. Dana itu rencananya dipakai menambal defisiensi modal, yaitu kondisi saat modal sendiri perseroan sudah tergerus kerugian hingga di bawah modal yang disetor pemegang saham, sehingga suntikan modal baru ini menjadi penopang ekuitas perseroan. Konsekuensinya, jumlah saham beredar akan naik sekitar 10 persen dari 781,25 juta menjadi 859,375 juta lembar, yang berarti laba bersih ke depan terbagi ke saham yang lebih banyak dan laba per saham bisa tertekan. Karena skemanya tanpa hak memesan efek terlebih dahulu, pemegang saham lama tak diberi kesempatan menjaga porsi kepemilikannya secara proporsional, dan seluruh saham baru ini jatuh ke satu investor, PT Futura Living Investama, sehingga sebaran kepemilikan FLMC makin terkonsentrasi. Yang perlu dipantau selanjutnya adalah hasil pemungutan suara pada RUPSLB 28 Desember 2026, serta batas akhir penyerahan kuasa pada 23 Desember 2026 bagi pemegang saham yang berhalangan hadir.",
+  "sentimen": "positif",
   "peristiwa": "rups",
-  "judulIdx": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa"
+  "judulIdx": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T15:59:09",
+    "ringkas": "Pemanggilan RUPSLB 28 Desember mengungkap rincian PMTHMETD: 78,125 juta saham ke PT Futura Living Investama senilai Rp7,81 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_FLMC_E002_d7052a2a-81df-4895-bea0-3d2ea7b44d3c-20261204155911.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-04T15:59:09",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Batas daftar pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas akhir penyerahan kuasa atau e-proxy eASY.KSEI"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "RUPSLB agendakan PMTHMETD ke PT Futura Living Investama"
+   }
+  ]
  },
  {
   "slug": "auto-astra-international-tambah-238-4-juta-saham-suara-84-95",
@@ -23456,8 +23843,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-pola-28-desember-diminta-pemegang-saham-pengendali-72-61",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB POLA 28 Desember: Diminta Pemegang Saham Pengendali [72,61%]",
-  "deck": "Pool Advista Finance (POLA) akan menggelar RUPSLB pada 28 Desember 2026 atas permintaan pemegang saham pengendali yang menguasai 72,61% hak suara.",
+  "title": "RUPSLB POLA 28 Desember: Agenda [Ganti Nama] Perseroan Diumumkan",
+  "deck": "Pemanggilan resmi RUPSLB POLA 28 Desember mengungkap empat agenda: ganti nama perseroan, ubah susunan pengurus, kuasa remunerasi ke pengendali, dan revisi anggaran dasar direksi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T10:59:10",
@@ -23468,36 +23855,42 @@ var ARTICLES = [
    "POLA",
    "RUPSLB",
    "Pool Advista Finance",
-   "pemegang saham pengendali"
+   "tata kelola perusahaan"
   ],
   "body": [
-   "PT Pool Advista Finance Tbk (POLA) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 28 Desember 2026 pukul 10.00 WIB, di Aula Pertemuan PT Pool Advista Finance Tbk Lantai 2, Jl. Letjen Soepeno Blok CC6, Jakarta Selatan. Rapat ini digelar atas permintaan pemegang saham pengendali, PT Pool Advista Indonesia Tbk, melalui surat permintaan Nomor 082/POOL/XI/2026 tertanggal 2 November 2026. PT Pool Advista Indonesia Tbk tercatat menguasai 72,61% dari seluruh saham Perseroan dengan hak suara.",
-   "Soal jadwal prosesnya, pemanggilan resmi rapat akan dilakukan pada Jumat, 4 Desember 2026, melalui situs web Bursa Efek Indonesia, situs Perseroan, dan situs PT Kustodian Sentral Efek Indonesia (KSEI). Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau pemilik saham di sub rekening efek KSEI, terhitung sejak Kamis, 3 Desember 2026, sampai penutupan perdagangan saham POLA di bursa pada hari itu. Pemegang saham yang ingin mengusulkan mata acara rapat, dengan syarat mewakili paling sedikit 1/20 dari total saham berhak suara, wajib menyampaikan usulan tertulis kepada Direksi paling lambat Senin, 27 November 2026.",
-   "Pengumuman ini belum memuat agenda atau mata acara RUPSLB. Rincian agenda baru akan disampaikan bersamaan dengan pemanggilan rapat pada 4 Desember 2026. Bagi pemegang saham yang tidak bisa hadir langsung, hak suara tetap bisa disalurkan lewat surat kuasa elektronik melalui sistem eASY.KSEI yang disediakan KSEI."
+   "PT Pool Advista Finance Tbk (POLA) pada Jumat, 4 Desember 2026, resmi mengirimkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 28 Desember 2026. Pemanggilan ini sekaligus mengumumkan empat agenda rapat untuk pertama kalinya: persetujuan perubahan susunan pengurus perseroan, pemberian kuasa kepada pemegang saham pengendali untuk menetapkan remunerasi direksi serta honorarium komisaris dan dewan pengawas syariah, persetujuan perubahan anggaran dasar terkait tugas, tanggung jawab, dan wewenang direksi, dan persetujuan perubahan nama perseroan.",
+   "RUPSLB ini digelar atas permintaan pemegang saham pengendali, PT Pool Advista Indonesia Tbk, yang menguasai 72,61% dari seluruh saham POLA dengan hak suara, melalui surat permintaan tertanggal 2 November 2026. Rapat akan berlangsung pukul 10.00 WIB di Aula Pertemuan PT Pool Advista Finance Tbk Lantai 2, Jl. Letjen Soepeno Blok CC6, Jakarta Selatan.",
+   "Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 3 Desember 2026. Perseroan menggelar rapat ini lewat sarana eASY.KSEI, sehingga pemegang saham bisa menyampaikan kehadiran, kuasa, atau pilihan suara secara elektronik selambatnya pukul 12.00 WIB satu hari kerja sebelum tanggal rapat. Bagi yang hadir langsung, wajib menunjukkan identitas asli sebelum mengisi daftar hadir.",
+   "Dokumen ini belum menyebutkan nama baru yang diusulkan untuk perseroan maupun susunan pengurus pengganti. Rincian itu kemungkinan baru terungkap setelah RUPSLB berlangsung dan hasilnya diumumkan ke Bursa Efek Indonesia."
   ],
   "fotoAdegan": "Rows of empty chairs arranged in a corporate meeting hall before a shareholders gathering, soft morning light through windows",
-  "takeaway": "Pengumuman ini netral bagi POLA karena baru memberitahukan jadwal RUPSLB, bukan keputusan atau agenda yang bisa langsung dinilai dampaknya ke kinerja perusahaan. Yang perlu digarisbawahi, rapat ini diminta oleh pemegang saham pengendali yang menguasai 72,61% hak suara, sehingga RUPSLB ini berpotensi membahas aksi korporasi yang bisa menyentuh struktur permodalan atau jumlah saham beredar Perseroan, meski dokumen ini sendiri belum mengungkap agenda spesifiknya. Pelaku pasar biasanya mencermati siapa yang meminta rapat dan besar kepemilikannya, karena pemegang saham dengan porsi hak suara sebesar itu praktis bisa meloloskan keputusan apa pun tanpa perlu dukungan pemegang saham lain. Yang dipantau berikutnya adalah pemanggilan resmi RUPSLB pada 4 Desember 2026 saat agenda rapat akan diumumkan, tenggat pengajuan usul mata acara oleh pemegang saham lain pada 27 November 2026, dan pelaksanaan RUPSLB itu sendiri pada 28 Desember 2026.",
+  "takeaway": "Pemanggilan ini netral bagi POLA karena keempat agenda RUPSLB, mulai dari pergantian nama perseroan hingga perubahan susunan pengurus, belum menyentuh permodalan atau arus kas secara langsung, meski satu agenda layak dicermati: pemberian kuasa kepada pemegang saham pengendali untuk menetapkan sendiri remunerasi direksi dan honorarium komisaris serta dewan pengawas syariah, yang berarti keputusan soal gaji dan honor pengurus tidak lagi dibahas bersama pemegang saham lain tapi diserahkan ke satu pihak yang sudah menguasai 72,61% hak suara. Pos yang tersentuh di sini bukan ekuitas atau laba per saham, melainkan tata kelola perusahaan, yakni cara wewenang dan pengawasan dibagi di dalam organisasi, karena perubahan anggaran dasar soal tugas dan wewenang direksi serta rencana ganti nama bisa mengubah cara perusahaan dikelola dan dikenali publik ke depan. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pada RUPSLB 28 Desember 2026, termasuk apakah nama baru perseroan disetujui dan disahkan, karena dokumen ini belum mengungkap nama pengganti yang diusulkan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
-   {
-    "tanggal": "2026-11-27",
-    "acara": "Batas akhir usul mata acara RUPSLB oleh pemegang saham minoritas"
-   },
    {
     "tanggal": "2026-12-03",
     "acara": "Recording date pemegang saham berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-04",
-    "acara": "Pemanggilan resmi RUPSLB beserta agenda"
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda lengkap"
    },
    {
     "tanggal": "2026-12-28",
-    "acara": "Pelaksanaan RUPSLB POLA"
+    "acara": "Pelaksanaan RUPSLB POLA dengan empat agenda"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-04T14:35:51",
+    "ringkas": "Pemanggilan RUPSLB POLA mengungkap empat agenda: ganti nama perseroan, ubah susunan pengurus, dan kuasa remunerasi direksi-komisaris ke pengendali.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_POLA_E002_f86164a8-0075-4728-8692-46035c3933eb-20261204143554.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-04T14:35:51"
  },
  {
   "slug": "rupslb-trio-28-desember-dps-pemegang-saham-per-3-desember",

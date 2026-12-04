@@ -5,6 +5,166 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "waran-terstruktur-dr-disesuaikan-usai-unvr-bagi-dividen-rp60-saham",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur DR [Disesuaikan] usai UNVR Bagi Dividen Rp60/Saham",
+  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur DR berbasis UNVR, menyusul dividen tunai UNVR Rp60 per saham senilai Rp2,28 triliun.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "UNVR",
+   "Waran Terstruktur",
+   "Dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DR_E019_4912911b-6f7b-428a-a256-a187c7e582ce-20261204163130.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-cmpp-9-desember-ebitda-minus-rp530-miliar-di-q3",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CMPP 9 Desember: EBITDA [Minus] Rp530 Miliar di Q3",
+  "deck": "Materi Public Expose tahunan CMPP: EBITDA kuartal III 2026 berbalik rugi Rp530 miliar dari untung Rp172 miliar, pesawat menyusut dari 29 ke 23 unit.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CMPP",
+   "AirAsia Indonesia",
+   "Public Expose",
+   "EBITDA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CMPP_E003_8a1e3881-c866-4bb8-9b2f-bf8e87ee8a02-20261204155930.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sdpc-wajibkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "SDPC Wajibkan Dematerialisasi Saham [Warkat], Tenggat 6 Mei 2030",
+  "deck": "Millennium Pharmacon International (SDPC) mengumumkan dematerialisasi saham warkat sesuai POJK 9/2025, dengan tenggat konversi 6 Mei 2030 sebelum saham dianggap tidak diklaim.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SDPC",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDPC_E019_a5f4cd0c-9f77-4809-ae2a-924fdb2d292c-20261204155308.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bbsi-12-januari-2027-dps-pemegang-saham-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BBSI 12 Januari 2027: [DPS] Pemegang Saham 18 Desember",
+  "deck": "Krom Bank Indonesia (BBSI) menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta Design Center. Pemegang saham yang tercatat per 18 Desember 2026 berhak hadir, pemanggilan resmi terbit 21 Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBSI",
+   "RUPSLB",
+   "Krom Bank Indonesia",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BBSI_E001_32455b66-033c-4ed2-b69f-db6b631a9b61-20261204155203.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-nest-sewa-kantor-dari-swiftlet-rp18-juta",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi NEST: [Sewa] Kantor dari Swiftlet Rp18 Juta",
+  "deck": "NEST menyewa ruang kantor dari PT Swiftlet Life Science Industry, pemegang saham utamanya, senilai Rp18 juta, dinyatakan wajar tanpa penilai independen.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NEST",
+   "transaksi afiliasi",
+   "Swiftlet Life Science Industry",
+   "sewa kantor"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NEST_E025A_8aa03f64-4dc8-494b-95e4-0543d4c1c430-20261204153149.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-tugu-9-desember-laba-9m26-naik-17-4-jadi-rp495-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TUGU 9 Desember: [Laba] 9M26 Naik 17,4% Jadi Rp495 M",
+  "deck": "Public Expose virtual TUGU digelar Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, bersamaan materi yang menunjukkan laba bersih 9M26 naik 17,4% jadi Rp495 miliar.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TUGU",
+   "Public Expose",
+   "asuransi",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TUGU_E003_5104a77d-b587-4af2-9bd3-983622927d2f-20261204152444.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-bnii-pinjam-pakai-kantor-aeii-rp60-juta-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BNII: [Pinjam Pakai] Kantor AEII Rp60 Juta/Tahun",
+  "deck": "BNII menandatangani perjanjian pinjam pakai dua ruang kantor cabang dengan anak usahanya, AEII, senilai Rp60 juta per tahun untuk periode lima tahun.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNII",
+   "transaksi afiliasi",
+   "Maybank Indonesia",
+   "AEII"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BNII_E025A_0e07566c-b331-4604-a68f-f62677883f5d-20261204150638.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ufoe-sewa-gedung-gresik-dari-segatama-rp7-63-m-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "UFOE Sewa Gedung Gresik dari Segatama Rp7,63 M [Transaksi Afiliasi]",
+  "deck": "UFOE menyewa bangunan bekas pabrik di Gresik milik PT Segatama Lestari, perusahaan terafiliasi dengan komisaris utamanya, senilai Rp7,63 miliar untuk dua tahun.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UFOE",
+   "transaksi afiliasi",
+   "sewa properti",
+   "Gresik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UFOE_E025A_09fb49fe-bae3-4cd8-b54b-7fa53612e1ca-20261204150530.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pembiayaan-pool-rp30-miliar-gadai-32-7-saham-pola-ke-everrise",
+  "category": "Aksi Korporasi",
+  "title": "Pembiayaan POOL Rp30 Miliar: [Gadai] 32,7% Saham POLA ke Everrise",
+  "deck": "POOL memperoleh pembiayaan Rp30 miliar dari Everrise Asset Management dengan menjaminkan 32,7% saham anak usahanya, POLA, berbunga 12 persen per tahun hingga Mei 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POOL",
+   "POLA",
+   "Pembiayaan Saham",
+   "Everrise"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_POOL_E019_b9070a15-3b0e-49fc-b808-2bc57d707fe5-20261204150243.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lk-q3-inov-direvisi-laba-naik-ke-rp91-m-piutang-direklasifikasi",
+  "category": "Aksi Korporasi",
+  "title": "LK Q3 INOV [Direvisi]: Laba Naik ke Rp91 M, Piutang Direklasifikasi",
+  "deck": "Inocycle merilis revisi laporan keuangan kuartal III 2026: laba bersih sembilan bulan naik ke Rp91,07 miliar, piutang direklasifikasi, dan fasilitas pinjaman bank diperpanjang ke 2027.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INOV",
+   "laporan keuangan",
+   "koreksi laporan",
+   "pinjaman bank"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
   "category": "Aksi Korporasi",
   "title": "MPRO Jawab Bursa soal Volatilitas Saham: [Tak Ada] Fakta Material",
@@ -6342,171 +6502,6 @@ var ARTICLES = [
    "going concern"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_TRUE_E023A_128de09c-d8b3-4edb-b02f-f4c22c66d827-20261125202004.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ekonomi-ri-tumbuh-5-47-pemerintah-incar-6-di-2027",
-  "category": "Makroekonomi",
-  "title": "Ekonomi RI Tumbuh 5,47%, Pemerintah Incar [6%] di 2027",
-  "deck": "Kemenko Perekonomian melaporkan pertumbuhan ekonomi triwulan III 2026 capai 5,47 persen, sembari memasang target 6 persen pada 2027 lewat empat strategi.",
-  "date": "25 November 2026",
-  "image": "assets/img/jembatan-desa.jpg",
-  "tags": [
-   "pertumbuhan ekonomi",
-   "Kemenko Perekonomian",
-   "Kawasan Ekonomi Khusus",
-   "target 2027"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7250/pemerintah-perkuat-komunikasi-berbasis-data-dan-optimisme-pasar-menuju-pertumbuhan-60-di-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "indonesia-korea-bangun-sistem-uji-charger-ev-senilai-us-8-juta",
-  "category": "Industri",
-  "title": "Indonesia-Korea Bangun Sistem Uji Charger EV Senilai [US$8 Juta]",
-  "deck": "Kemendag dan Korea Selatan memperkuat sistem pengujian dan sertifikasi alat pengisi daya kendaraan listrik lewat hibah US$8 juta dari KOICA untuk periode 2025-2029.",
-  "date": "25 November 2026",
-  "image": "assets/img/indonesia-korea-bangun-sistem-uji-charger-ev-senilai-us-8-juta.jpg",
-  "imageV": "mww48pqv",
-  "tags": [
-   "Kendaraan Listrik",
-   "Metrologi Legal",
-   "Kemendag",
-   "KOICA"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-korea-selatan-perkuat-kerja-sama-sistem-metrologi-legal-evse-1795601582",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "ri-korea-siapkan-aturan-tera-alat-pengisi-daya-mobil-listrik",
-  "category": "Energi",
-  "title": "RI-Korea Siapkan Aturan [Tera] Alat Pengisi Daya Mobil Listrik",
-  "deck": "Kemendag dan Korea Selatan membangun sistem pengujian dan tera alat pengisi daya kendaraan listrik, didukung hibah US$8 juta dari KOICA untuk periode 2025-2029.",
-  "date": "25 November 2026",
-  "image": "assets/img/ri-korea-siapkan-aturan-tera-alat-pengisi-daya-mobil-listrik.jpg",
-  "imageV": "mww48zqs",
-  "tags": [
-   "metrologi legal",
-   "EVSE",
-   "kendaraan listrik",
-   "KOICA"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-korea-selatan-perkuat-kerja-sama-sistem-metrologi-legal-evse",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pnm-raih-annual-report-award-2025-dari-knkg",
-  "category": "BUMN",
-  "title": "PNM Raih [Annual Report Award] 2025 dari KNKG",
-  "deck": "PNM meraih Annual Report Award 2025 dari KNKG untuk kategori BUMN non-listed sektor keuangan, sebagai pengakuan atas transparansi laporan dan tata kelola perusahaan.",
-  "date": "25 November 2026",
-  "image": "assets/img/pnm-raih-annual-report-award-2025-dari-knkg.jpg",
-  "imageV": "mww4905n",
-  "tags": [
-   "PNM",
-   "BUMN",
-   "KNKG",
-   "Tata Kelola Perusahaan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480330-raih-annual-report-award-2025-pnm-konsisten-jaga-transparansi-dan-akuntabilitas"
- },
- {
-  "slug": "rupslb-byan-23-november-direksi-diganti-usai-akuisisi-jhonlin",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BYAN 23 November: [Direksi] Diganti Usai Akuisisi Jhonlin",
-  "deck": "Bayan Resources mengganti hampir seluruh direksi dan komisaris lewat RUPSLB 23 November 2026 setelah PT Jhonlin Baratama membeli saham perseroan, tapi pengendali tetap Dato' Low Tuck Kwong.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "Bayan Resources",
-   "pergantian direksi",
-   "Jhonlin Baratama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BYAN_E023A_5fcba8c1-8061-4197-8316-70502c1676bc-20261125182729.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-byan-23-nov-direksi-komisaris-diganti-total",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BYAN 23 Nov: [Direksi] & Komisaris Diganti Total",
-  "deck": "RUPSLB Bayan Resources 23 November mengganti seluruh direksi dan empat dari lima komisaris. Ary Bastari jadi Direktur Utama baru, Budi Waseso pimpin Dewan Komisaris.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "RUPSLB",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BYAN_E019_0732c568-be53-486a-827a-adebc03801b5-20261125182625.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-vtny-23-nov-direktur-utama-baru-tri-ismardiko-widyawan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB VTNY 23 Nov: [Direktur Utama] Baru Tri Ismardiko Widyawan",
-  "deck": "RUPSLB VTNY 23 November mengangkat Tri Ismardiko Widyawan sebagai Direktur Utama baru menggantikan Junichiro Waide, sementara Hosea Sanjaya jadi Komisaris Utama baru.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VTNY",
-   "Venteny Fortuna International",
-   "perubahan pengurus",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_VTNY_E036_2fbe5c56-d836-4408-aaf0-79b6aa310ba2-20261125181850.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perubahan-anggaran-dasar-vici-wakil-direksi-jadi-2-orang",
-  "category": "Aksi Korporasi",
-  "title": "Perubahan Anggaran Dasar VICI: [Wakil Direksi] Jadi 2 Orang",
-  "deck": "VICI mengubah anggaran dasar lewat akta 29 Oktober 2026: direksi dapat wewenang baru melepas merek atau paten, dan jumlah direksi yang mewakili perusahaan naik dari satu jadi dua orang.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VICI",
-   "anggaran dasar",
-   "corporate governance",
-   "Victoria Care Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_VICI_E019_ac36a885-dce7-4f76-883b-8480591017a4-20261125180726.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dmmx-direktur-supardi-tan-mundur-keputusan-di-rups-terdekat",
-  "category": "Aksi Korporasi",
-  "title": "DMMX: Direktur Supardi Tan Mundur, [Keputusan] di RUPS Terdekat",
-  "deck": "Direktur Supardi Tan mengundurkan diri pada 25 November 2026, keputusan final menunggu RUPS terdekat DMMX.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMMX",
-   "pengunduran diri direksi",
-   "tata kelola perusahaan",
-   "Digital Mediatama Maxima"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_DMMX_E019_71cc6568-a501-427c-9b7d-7d924354836d-20261125175600.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-agrs-30-november-laba-bersih-naik-21-25",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose AGRS 30 November: Free Float Masih 7,5%, Tenggat 2029",
-  "deck": "Laporan hasil Public Expose AGRS 30 November mengungkap free float bank baru 7,5 persen, jauh dari syarat minimum 15 persen, dengan tenggat dimundurkan hingga 2029.",
-  "date": "25 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGRS",
-   "Public Expose",
-   "Free Float",
-   "Bank IBK Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_AGRS_E003_879ebfa0-7460-48e5-b983-e834ea575e50-20261125174516.pdf",
   "sourceLabel": "IDX"
  }
 ];

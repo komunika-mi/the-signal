@@ -78,7 +78,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target transaksi Harbolnas dipatok naik dari realisasi Rp36,4 triliun tahun lalu menjadi Rp40 triliun tahun ini, dengan ajakan ke 1.000 sampai 2.000 UMKM untuk ikut berjualan daring. Yang terdampak langsung adalah pelaku UMKM yang diharap mendapat pasar lebih luas, serta konsumen yang disasar lewat diskon belanja akhir tahun. Patut dicermati bahwa promosi belanja online ini dijalankan bersamaan dengan bantuan pangan beras untuk 33,2 juta penerima dan subsidi upah, kombinasi yang menunjukkan pemerintah tidak hanya mengandalkan euforia diskon tapi juga menyokong daya beli lewat bantuan langsung. Yang akan memastikan apakah dorongan ini berhasil adalah realisasi transaksi aktual setelah periode 10-16 Desember selesai, yakni apakah mendekati target Rp40 triliun atau justru tertinggal dari pertumbuhan tahun sebelumnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang",
@@ -826,7 +826,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret dari pertemuan ini adalah keanggotaan CPOPC bertambah satu, dari lima menjadi enam negara dengan masuknya Nigeria, dan dibentuknya gugus tugas khusus untuk menghadapi aturan deforestasi Uni Eropa atau EUDR, yakni aturan yang melarang impor sawit dari lahan yang baru dibuka dengan menebang hutan. Gugus tugas ini akan mendorong Eropa mengakui sertifikat keberlanjutan sawit versi Indonesia (ISPO) dan Malaysia (MSPO), yang selama ini dianggap belum setara dengan standar yang diakui Eropa, sekaligus memastikan ada masa tenggang enam bulan bagi pekebun kecil sebelum aturan itu berlaku penuh. Pihak yang paling terdampak adalah pekebun sawit skala kecil di Indonesia dan Malaysia, karena merekalah yang paling kesulitan memenuhi syarat sertifikasi internasional dan berisiko produknya ditolak pasar Eropa. Arahnya terlihat menuju konsolidasi blok negara produsen sawit yang makin luas, lintas Asia, Afrika, dan Amerika Latin, untuk bernegosiasi bersama ketimbang sendiri-sendiri menghadapi aturan Eropa. Yang akan menentukan apakah strategi ini berhasil adalah apakah Uni Eropa benar-benar bersedia mengakui ISPO dan MSPO setara dengan standar sertifikasinya sendiri, sebuah keputusan yang belum ada dalam pertemuan ini dan baru akan terlihat dari hasil kerja gugus tugas EUDR tersebut.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "area-rugi-rp3-5-m-di-9m26-meski-pendapatan-naik-25",

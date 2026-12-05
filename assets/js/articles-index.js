@@ -1030,6 +1030,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "uvcr-trimegah-sumber-mas-tambah-43-3-juta-saham-hak-suara-23-05",
+  "category": "Aksi Korporasi",
+  "title": "UVCR: Trimegah Sumber Mas [Tambah] 43,3 Juta Saham, Hak Suara 23,05%",
+  "deck": "Trimegah Sumber Mas membeli 43,3 juta saham UVCR secara tidak langsung lewat repurchase agreement pada 2 Desember 2026, menaikkan hak suaranya ke 23,05 persen.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UVCR",
+   "Trimegah Karya Pratama",
+   "kepemilikan saham",
+   "Trimegah Sumber Mas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3648-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kri-pertahankan-peringkat-inkp-di-raa-stable-outlook-2026-2027",
   "category": "Aksi Korporasi",
   "title": "KRI Pertahankan Peringkat INKP di rAA, [Stable Outlook] 2026-2027",
@@ -1094,6 +1110,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  },
  {
+  "slug": "atla-komisaris-rudi-sutantra-jual-15-juta-saham-suara-38-43",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 15 Juta Saham, Suara 38,43%",
+  "deck": "Komisaris ATLA Rudi R. Sutantra melepas 15 juta saham lewat perjanjian repo pada 3 Desember 2026, hak suaranya turun dari 38,67% menjadi 38,43%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATLA",
+   "laporan kepemilikan",
+   "Dewan Komisaris",
+   "repurchase agreement"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-7438-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",
   "category": "Teknologi",
   "title": "TelkomGroup Jamin Tak Ada [Pemadaman] Internet di Papua",
@@ -1141,6 +1173,22 @@ var ARTICLES = [
    "kinerja keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DKFT_E019_5cc8185a-bdc2-4f7b-b9a8-4a74d20a75d0-20261204111947.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hgii-direksi-robin-sunyoto-tambah-300-000-saham-hak-suara-0-27",
+  "category": "Aksi Korporasi",
+  "title": "HGII: Direksi Robin Sunyoto [Tambah] 300.000 Saham, Hak Suara 0,27%",
+  "deck": "Direksi HGII Robin Sunyoto membeli tambahan 300.000 saham lewat perjanjian pembelian kembali pada 1-2 Desember 2026, hak suaranya tetap 0,27%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HGII",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Hero Global Investment"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3486-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -1270,6 +1318,22 @@ var ARTICLES = [
    "go private"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_B007_1f243f60-81ad-4c40-adff-cce4b7b351b4-20261204092829.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dgns-arwin-rasyid-tambah-55-01-juta-saham-hak-suara-jadi-5",
+  "category": "Aksi Korporasi",
+  "title": "DGNS: Arwin Rasyid [Tambah] 55,01 Juta Saham, Hak Suara Jadi 5%",
+  "deck": "Arwin Rasyid menambah kepemilikan di DGNS lewat pembelian tidak langsung sejak September, hak suaranya naik dari 1 persen menjadi 5 persen pada awal Desember 2026.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DGNS",
+   "Diagnos Laboratorium Utama",
+   "kepemilikan saham",
+   "Arwin Rasyid"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1685-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6444,71 +6508,6 @@ var ARTICLES = [
    "Sukuk Mudharabah"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BWPT_E019_bf0f3629-d4ba-4551-81f5-847b8ed7409e-20261127100211.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-hari-ini-stabil-di-rp2-501-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam Hari Ini [Stabil] di Rp2.501.000/Gram",
-  "deck": "Harga emas Antam 27 November 2026 bertahan di Rp2.501.000 per gram, sementara harga buyback naik tipis Rp3.000 per gram.",
-  "date": "27 November 2026",
-  "image": "assets/img/harga-emas-antam-hari-ini-stabil-di-rp2-501-000-gram.jpg",
-  "imageV": "mwyfvdf5",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "buyback emas",
-   "pajak emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480597-harga-emas-antam-hari-ini-27-november-2026-stabil-di-angka-rp2501000-per-gram"
- },
- {
-  "slug": "akku-baja-fire-king-kpig-disuspensi-27-november-free-float",
-  "category": "Aksi Korporasi",
-  "title": "AKKU, BAJA, FIRE, KING, KPIG Disuspensi 27 November: [Free Float]",
-  "deck": "BEI menghentikan sementara perdagangan lima saham mulai sesi 27 November 2026 karena laporan kepemilikan saham soal free float dinilai tidak sesuai aturan.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "suspensi saham",
-   "AKKU, BAJA, FIRE, KING, KPIG",
-   "free float",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_B007_7cff2303-8e28-4c31-8a10-567d887a604c-20261127090220.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-saham-lion-tak-ada-rencana-aksi-korporasi",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Saham LION: [Tak Ada] Rencana Aksi Korporasi",
-  "deck": "Merespons surat Bursa soal volatilitas sahamnya, Lion Metal Works (LION) menyatakan tidak ada fakta material baru dan belum berencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LION",
-   "Lion Metal Works",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_LION_E023A_b550fb46-6d18-4a9f-b649-995ddf304d98-20261127082632.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "foru-right-issue-pmhmetd-i-perbesar-saham-ke-168-3-miliar",
-  "category": "Aksi Korporasi",
-  "title": "FORU: [Right Issue] PMHMETD I Perbesar Saham ke 168,3 Miliar",
-  "deck": "Saham beredar FORU melonjak ke 168,3 miliar lembar lewat rights issue PMHMETD I, sementara pendapatan kuartal III 2026 tumbuh hampir dua kali lipat.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FORU",
-   "rights issue",
-   "laporan keuangan interim",
-   "Fortune Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-d72b3010-3481-492e-b8ba-f42a0ca17323-1/FinancialStatement-2026-III-FORU.pdf",
   "sourceLabel": "IDX"
  }
 ];

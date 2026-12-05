@@ -2072,6 +2072,33 @@ var ARTICLES = [
   "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
+  "slug": "uvcr-trimegah-sumber-mas-tambah-43-3-juta-saham-hak-suara-23-05",
+  "category": "Aksi Korporasi",
+  "title": "UVCR: Trimegah Sumber Mas [Tambah] 43,3 Juta Saham, Hak Suara 23,05%",
+  "deck": "Trimegah Sumber Mas membeli 43,3 juta saham UVCR secara tidak langsung lewat repurchase agreement pada 2 Desember 2026, menaikkan hak suaranya ke 23,05 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T13:31:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3648-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UVCR",
+  "tags": [
+   "UVCR",
+   "Trimegah Karya Pratama",
+   "kepemilikan saham",
+   "Trimegah Sumber Mas"
+  ],
+  "body": [
+   "PT Trimegah Karya Pratama Tbk (UVCR) menyampaikan laporan keterbukaan informasi bahwa pemegang sahamnya, Trimegah Sumber Mas, menambah kepemilikan saham perseroan sebanyak 43.300.000 lembar pada 2 Desember 2026. Transaksi dilakukan secara tidak langsung melalui mekanisme repurchase agreement, yakni pembelian saham yang disertai perjanjian pembelian kembali, dengan harga Rp200 per saham. Dalam dokumen yang dikirim ke Otoritas Jasa Keuangan, tujuan transaksi disebutkan untuk keperluan investasi dan internal perusahaan.",
+   "Sebelum transaksi ini, Trimegah Sumber Mas mengantongi 417.704.667 saham UVCR, setara hak suara 20,88 persen. Setelah pembelian tambahan tersebut, kepemilikannya naik menjadi 461.004.667 saham dengan hak suara bertambah menjadi 23,05 persen. Penambahan 43,3 juta saham ini setara 10,37 persen dari jumlah saham yang sebelumnya sudah dimiliki Trimegah Sumber Mas, yang dalam laporan ini tercatat bukan anggota direksi maupun dewan komisaris UVCR, melainkan pemegang saham yang wajib lapor sesuai POJK Nomor 4/2024 tentang laporan kepemilikan saham perusahaan terbuka."
+  ],
+  "fotoAdegan": "Exterior of a modern high-rise office tower with glass facade in Jakarta's business district, street traffic below, late afternoon light",
+  "takeaway": "Laporan ini condong positif bagi UVCR, karena pemegang saham yang terafiliasi dengan Trimegah Sumber Mas justru menambah kepemilikannya secara signifikan, bukan melepasnya, dengan nilai transaksi sekitar Rp8,66 miliar yang menaikkan hak suaranya dari 20,88 persen menjadi 23,05 persen. Yang tersentuh di sini adalah struktur pemegang saham dan hak suara, bukan laporan keuangan perusahaan. Pelaku pasar memperhatikan hal ini karena makin besar porsi saham yang dikuasai satu pihak, makin besar pula pengaruhnya dalam keputusan rapat pemegang saham, dan makin sedikit saham UVCR yang beredar bebas untuk diperdagangkan publik. Yang perlu dipantau selanjutnya adalah kelanjutan perjanjian repurchase agreement ini, sebab skema itu pada dasarnya adalah pembelian saham dengan jaminan yang nantinya harus dibeli kembali, sementara dokumen laporan ini tidak menyebutkan tanggal jatuh temponya. Investor sebaiknya menunggu apakah ada laporan kepemilikan susulan dari Trimegah Sumber Mas yang mengonfirmasi penyelesaian perjanjian tersebut.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "kri-pertahankan-peringkat-inkp-di-raa-stable-outlook-2026-2027",
   "category": "Aksi Korporasi",
   "title": "KRI Pertahankan Peringkat INKP di rAA, [Stable Outlook] 2026-2027",
@@ -2194,6 +2221,40 @@ var ARTICLES = [
   "fotoDitolak": true
  },
  {
+  "slug": "atla-komisaris-rudi-sutantra-jual-15-juta-saham-suara-38-43",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 15 Juta Saham, Suara 38,43%",
+  "deck": "Komisaris ATLA Rudi R. Sutantra melepas 15 juta saham lewat perjanjian repo pada 3 Desember 2026, hak suaranya turun dari 38,67% menjadi 38,43%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T12:39:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-7438-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATLA",
+  "tags": [
+   "ATLA",
+   "laporan kepemilikan",
+   "Dewan Komisaris",
+   "repurchase agreement"
+  ],
+  "body": [
+   "Anggota Dewan Komisaris PT Atlantis Subsea Indonesia Tbk (ATLA), Rudi R Sutantra, melaporkan pengurangan kepemilikan sahamnya kepada Otoritas Jasa Keuangan pada 4 Desember 2026. Jumlah saham yang dipegangnya turun dari 2.397.463.200 lembar menjadi 2.382.463.200 lembar, atau berkurang 15 juta lembar. Akibatnya, hak suaranya di ATLA turun dari 38,67 persen menjadi 38,43 persen.",
+   "Transaksi tercatat berjenis repurchase agreement atau perjanjian pembelian kembali, dengan status kepemilikan tercatat sebagai penjualan tidak langsung. Saham yang dilepas berupa 15 juta saham biasa dengan harga Rp19 per saham, sehingga nilai transaksinya sekitar Rp285 juta. Transaksi berlangsung pada 3 Desember 2026, dengan batas akhir periode pelaksanaan pada 4 Desember 2026. Dokumen tidak menyebutkan tujuan dari transaksi ini.",
+   "Saham yang dilepas Sutantra setara 0,63 persen dari total kepemilikannya sebelum transaksi, sehingga porsi yang berpindah relatif kecil dibandingkan posisinya secara keseluruhan di perusahaan."
+  ],
+  "fotoAdegan": "Offshore support vessel deck with subsea cable spools and crane, workers in hard hats, open sea horizon",
+  "takeaway": "Laporan ini tergolong netral bagi ATLA karena yang dilepas Rudi Sutantra hanya 0,63 persen dari kepemilikannya, dan hak suaranya di perusahaan masih di atas 38 persen sehingga posisinya sebagai pemegang saham mayoritas tidak tergoyang. Jumlah saham ATLA yang beredar tidak berubah akibat transaksi ini, karena yang bergerak hanya kepemilikan antar pihak, bukan penerbitan saham baru, tapi pelaku pasar tetap mencatat transaksi orang dalam seperti ini karena bisa memberi gambaran bagaimana pengurus memandang harga sahamnya sendiri. Jenis transaksinya disebut perjanjian pembelian kembali atau repurchase agreement, semacam skema jual saham dengan opsi membeli kembali di kemudian hari, yang berbeda dari penjualan putus biasa. Yang perlu dipantau selanjutnya adalah batas akhir periode pelaksanaan transaksi ini pada 4 Desember 2026, sehari setelah tanggal transaksi, serta apakah skema repo ini akan diikuti transaksi balik dari Sutantra di laporan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Batas akhir periode pelaksanaan transaksi"
+   }
+  ]
+ },
+ {
   "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",
   "category": "Teknologi",
   "title": "TelkomGroup Jamin Tak Ada [Pemadaman] Internet di Papua",
@@ -2273,6 +2334,33 @@ var ARTICLES = [
   "takeaway": "Laporan ini positif bagi DKFT karena kenaikan laba bersih 14,50 persen ditopang oleh pertumbuhan penjualan dan pelebaran margin, bukan oleh faktor sekali waktu seperti penjualan aset. Kenaikan laba seperti ini, kalau jumlah saham yang beredar tidak bertambah, biasanya langsung tercermin pada laba per saham, yaitu bagian laba yang secara teoritis menjadi hak tiap lembar saham dan dipakai investor untuk menilai mahal atau murahnya harga saham dibanding laba yang dihasilkan perusahaan. Dokumen ini hanya memuat kinerja sembilan bulan tanpa menyebut tanggal RUPS atau jadwal lain, sehingga yang perlu dipantau berikutnya adalah apakah tren efisiensi biaya dan margin yang melebar ini masih berlanjut ketika laporan keuangan audit tahun penuh 2026 terbit, mengingat pos pendapatan dan beban lain-lain perusahaan sempat berbalik dari untung menjadi beban pada periode ini.",
   "sentimen": "positif",
   "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "hgii-direksi-robin-sunyoto-tambah-300-000-saham-hak-suara-0-27",
+  "category": "Aksi Korporasi",
+  "title": "HGII: Direksi Robin Sunyoto [Tambah] 300.000 Saham, Hak Suara 0,27%",
+  "deck": "Direksi HGII Robin Sunyoto membeli tambahan 300.000 saham lewat perjanjian pembelian kembali pada 1-2 Desember 2026, hak suaranya tetap 0,27%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T11:17:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3486-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HGII",
+  "tags": [
+   "HGII",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Hero Global Investment"
+  ],
+  "body": [
+   "Robin Sunyoto, anggota Direksi PT Hero Global Investment Tbk (HGII), melaporkan penambahan kepemilikan saham perusahaan dari 17.700.000 lembar menjadi 18.000.000 lembar, atau bertambah 300.000 lembar. Penambahan ini dilakukan melalui dua transaksi pembelian tidak langsung dengan skema repurchase agreement (perjanjian pembelian kembali), yakni 291.400 saham pada 1 Desember 2026 di harga Rp125 per saham dan 8.600 saham pada 2 Desember 2026 di harga Rp127 per saham. Kedua transaksi tercatat dengan tujuan investasi.",
+   "Meski jumlah saham yang dipegang bertambah, porsi hak suara Robin di HGII tidak berubah, tetap di angka 0,27% baik sebelum maupun sesudah transaksi. Laporan disampaikan ke Otoritas Jasa Keuangan sesuai ketentuan POJK Nomor 4/2024 tentang pelaporan kepemilikan dan perubahan kepemilikan saham perusahaan terbuka."
+  ],
+  "fotoAdegan": "Stock exchange trading floor with brokers walking briskly, blurred ticker displays glowing softly in the background",
+  "takeaway": "Laporan ini netral bagi emiten, karena penambahan 300.000 saham hanya setara 1,69% dari kepemilikan Robin sebelumnya dan tidak mengubah hak suaranya sama sekali, sehingga tidak bisa dibaca sebagai sinyal keyakinan besar dari jajaran direksi. Yang tersentuh di sini hanyalah struktur kepemilikan internal, bukan jumlah saham beredar perusahaan secara keseluruhan, sehingga tidak berdampak pada laba per saham maupun arus kas HGII. Pelaku pasar biasanya memperhatikan transaksi semacam ini untuk membaca arah sikap insider, tapi nilai yang kecil ini lebih tepat disebut transaksi rutin ketimbang pernyataan sikap. Dokumen ini tidak memuat agenda korporasi lanjutan seperti RUPS atau tenggat baru, sehingga yang perlu dipantau selanjutnya hanya apakah pola pembelian kecil semacam ini berlanjut di laporan kepemilikan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "harga-kedelai-naik-25-kppu-pantau-pasokan-tahu-tempe-bandung",
@@ -2532,6 +2620,34 @@ var ARTICLES = [
     "acara": "Suspensi perdagangan saham SMCB mulai sesi pra-pembukaan"
    }
   ]
+ },
+ {
+  "slug": "dgns-arwin-rasyid-tambah-55-01-juta-saham-hak-suara-jadi-5",
+  "category": "Aksi Korporasi",
+  "title": "DGNS: Arwin Rasyid [Tambah] 55,01 Juta Saham, Hak Suara Jadi 5%",
+  "deck": "Arwin Rasyid menambah kepemilikan di DGNS lewat pembelian tidak langsung sejak September, hak suaranya naik dari 1 persen menjadi 5 persen pada awal Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "4 Desember 2026",
+  "isoDate": "2026-12-04T09:17:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1685-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DGNS",
+  "tags": [
+   "DGNS",
+   "Diagnos Laboratorium Utama",
+   "kepemilikan saham",
+   "Arwin Rasyid"
+  ],
+  "body": [
+   "Arwin Rasyid melaporkan kepada Otoritas Jasa Keuangan (OJK) pada 4 Desember 2026 bahwa kepemilikannya di PT Diagnos Laboratorium Utama Tbk (DGNS) bertambah dari 13.740.000 saham menjadi 68.750.000 saham, naik 55.010.000 saham. Dengan penambahan ini, hak suaranya di DGNS naik dari 1 persen menjadi 5 persen. Arwin bukan anggota direksi maupun dewan komisaris DGNS, dan dalam laporannya ia menyatakan tidak berstatus sebagai pengendali perusahaan maupun berniat menjadi pengendali.",
+   "Berdasarkan rincian transaksi dalam laporan, seluruh pembelian dilakukan secara tidak langsung atas saham biasa. Tiga transaksi pertama terjadi pada awal September 2026: 3.390.000 saham pada 2 September seharga Rp232 per saham, 6.000.000 saham pada 3 September seharga Rp238 per saham, dan 4.350.000 saham pada 4 September seharga Rp260 per saham, totalnya 13.740.000 saham atau setara posisi sebelum periode pelaporan ini. Kenaikan hak suara dari 1 persen menjadi 5 persen terjadi lewat empat pembelian lanjutan pada November 2026, yaitu 12.752.500 saham pada 12 November, 12.252.500 saham pada 16 November, 15.252.500 saham pada 23 November, dan 14.752.500 saham pada 30 November, semuanya dengan harga Rp230 per saham.",
+   "Total keempat transaksi November itu mencapai 55.010.000 saham, sama persis dengan selisih kepemilikan Arwin sebelum dan sesudah periode pelaporan ini. Dengan hak suara mencapai 5 persen, Arwin kini masuk kategori pemegang saham yang wajib melaporkan setiap perubahan kepemilikannya ke OJK sesuai POJK Nomor 4/2024."
+  ],
+  "fotoAdegan": "Laboratory technicians processing blood sample tubes on an automated analyzer inside a modern diagnostic clinic",
+  "takeaway": "Laporan ini condong positif bagi DGNS karena mencerminkan akumulasi pembelian dalam jumlah besar oleh investor dari luar jajaran direksi dan komisaris, dari 1 persen menjadi 5 persen hak suara, tanpa ada indikasi pelepasan saham oleh pihak dalam perusahaan. Yang tersentuh di sini adalah struktur pemegang saham, bukan kas atau utang perusahaan, sebab transaksi ini terjadi di pasar sekunder antar investor dan tidak menambah dana yang masuk ke DGNS maupun mengubah jumlah total saham beredar; hak suara sendiri mengukur porsi kendali seorang pemegang saham dalam rapat umum pemegang saham, dan begitu menembus 5 persen, kepemilikan Arwin otomatis masuk kategori signifikan yang pergerakannya dipantau pasar. Yang perlu dipantau selanjutnya adalah apakah Arwin melanjutkan pembelian, karena begitu melewati ambang 5 persen, setiap perubahan kepemilikan sebesar 0,5 persen atau lebih wajib dilaporkan kembali ke OJK sehingga pola akumulasinya akan terus terlihat dari laporan-laporan berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "smcb-ajukan-delisting-dan-go-private-rupslb-8-desember",

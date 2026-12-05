@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "jI-ktEU4ydw",
+  "title": "Negara Produsen Sawit Gelar Pertemuan Menteri ke-14 di Jakarta",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Council of Palm Oil Producing Countries menggelar pertemuan tingkat menteri ke-14 di Jakarta, membahas kerja sama negara produsen sawit termasuk Indonesia.",
+  "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia sebagai salah satu produsen sawit terbesar dunia di pasar global."
+ },
+ {
+  "id": "cWkK1rKEHUo",
+  "title": "Kadin Indonesia Tandatangani Dua MoU Kemitraan Global",
+  "category": "Bisnis",
+  "program": "Kabar Siang",
+  "summary": "Kadin Indonesia menandatangani dua MoU kemitraan internasional dalam rangkaian New Asia Forum 2026 di Bali untuk memperkuat hubungan ekonomi dan bisnis.",
+  "takeaway": "Kerja sama ini mencerminkan upaya pelaku usaha Indonesia memperluas akses pasar dan investasi di tingkat global."
+ },
+ {
+  "id": "NK0wR9rts_k",
+  "title": "Presiden Prabowo Subianto Perintahkan Percepatan Proyek PSEL",
+  "category": "Energi",
+  "program": "Kabar Siang",
+  "summary": "Presiden Prabowo Subianto meminta percepatan pembangunan proyek pengolahan sampah menjadi energi listrik untuk mengatasi penumpukan sampah di sejumlah daerah.",
+  "takeaway": "Proyek PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis sampah di Indonesia."
+ },
+ {
   "id": "Jl5qd03ramU",
   "title": "Pemerintah Percepat Pengelolaan Sampah Jadi Listrik",
   "category": "Energi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Pemerintah China menilai rencana Amerika Serikat mengenakan tarif tambahan terhadap sejumlah mitra dagang tidak akan menguntungkan pihak mana pun.",
   "takeaway": "Eskalasi tarif AS-China berpotensi mengganggu arus perdagangan global yang juga berdampak pada ekspor Indonesia."
- },
- {
-  "id": "lycd2fYOBJA",
-  "title": "Di Pertemuan Tahunan BI, Presiden Prabowo Akui Kinerja Belum Optimal",
-  "category": "Moneter",
-  "program": "Kabar Utama",
-  "summary": "Presiden Prabowo Subianto mengakui pemerintahannya belum bekerja secara maksimal saat menghadiri Pertemuan Tahunan Bank Indonesia 2026 di kompleks kantor pusat BI, Jakarta.",
-  "takeaway": "Pengakuan kepala negara di forum tahunan bank sentral ini relevan bagi pembaca ekonomi sebagai sinyal evaluasi arah kebijakan makroekonomi dan koordinasi fiskal moneter menjelang tahun depan."
- },
- {
-  "id": "7bdY8ZSnKEY",
-  "title": "Krisis Iklim dan Ketahanan Energi Ancam Asia Tenggara",
-  "category": "Energi",
-  "program": "Kabar Utama",
-  "summary": "Negara-negara Asia Tenggara menghadapi tekanan ganda dari krisis iklim dan kerentanan ketahanan energi akibat ketergantungan pada impor bahan bakar fosil. Transisi energi disebut sebagai solusi untuk mengurangi risiko tersebut.",
-  "takeaway": "Ketergantungan impor bahan bakar fosil berdampak langsung pada biaya energi dan ketahanan ekonomi kawasan, sehingga relevan bagi pembaca yang mengikuti isu energi dan perdagangan."
- },
- {
-  "id": "UPN3sLpAXmA",
-  "title": "Beijing Kecam Rencana Trump Naikkan Tarif Impor bagi China",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Pemerintah China menilai rencana Amerika Serikat menaikkan tarif impor tambahan bagi mitra dagangnya tidak akan menguntungkan pihak mana pun dan mendorong penyelesaian lewat dialog.",
-  "takeaway": "Eskalasi tarif dagang antara Amerika Serikat dan China berpotensi memengaruhi arus perdagangan global, termasuk kinerja ekspor Indonesia."
  }
 ];

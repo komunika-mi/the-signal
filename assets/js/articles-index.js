@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
+  "category": "Teknologi",
+  "title": "Telkom [Dukung] Infrastruktur Digital di New Asia Forum 2026",
+  "deck": "Telkom jadi mitra konektivitas di New Asia Forum 2026, forum investasi Danantara di Bali yang menargetkan mobilisasi dana US$30 miliar dengan infrastruktur digital jadi sektor andalan.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026.jpg",
+  "imageV": "mx9zldko",
+  "tags": [
+   "Telkom",
+   "New Asia Forum",
+   "Danantara",
+   "Infrastruktur Digital"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482046-telkom-dukung-new-asia-forum-2026-siapkan-fondasi-digital-indonesia"
+ },
+ {
+  "slug": "harga-emas-antam-naik-jadi-rp2-540-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Jadi Rp2.540.000 per Gram",
+  "deck": "Harga jual emas Antam naik Rp15.000 ke Rp2.540.000 per gram, sementara harga buyback naik lebih tinggi ke Rp2.259.000 per gram.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-jadi-rp2-540-000-per-gram.jpg",
+  "imageV": "mx9zlduh",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482044-akhir-pekan-harga-emas-antam-hari-ini-5-desember-2026-naik-jadi-rp2540000-per-gram"
+ },
+ {
   "slug": "rupslb-pack-ditunda-ke-11-desember-ojk-minta-klarifikasi-tambahan",
   "category": "Aksi Korporasi",
   "title": "RUPSLB PACK Ditunda ke 11 Desember, [OJK] Minta Klarifikasi Tambahan",
@@ -6481,38 +6515,5 @@ var ARTICLES = [
   "kreditFoto": "Komisi Pengawas Persaingan Usaha",
   "sourceUrl": "https://kppu.go.id/berita/kppu-penguasaan-akses-audiens-dan-data-jadi-tantangan-persaingan-industri-periklanan-digital",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "indonesia-incar-keanggotaan-oecd-pertama-dari-asean-2028",
-  "category": "Makroekonomi",
-  "title": "Indonesia Incar Keanggotaan OECD [Pertama] dari ASEAN 2028",
-  "deck": "Indonesia menargetkan keanggotaan penuh OECD pada 2028, setelah penilaian teknis rampung sekitar 80 persen pada 24 dari 25 komite organisasi tersebut.",
-  "date": "26 November 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
-  "tags": [
-   "OECD",
-   "aksesi OECD",
-   "Airlangga Hartarto",
-   "ASEAN"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7254/terima-kunjungan-sekjen-oecd-di-jakarta-presiden-prabowo-subianto-dorong-indonesia-jadi-anggota-pertama-dari-asean-pada-2028",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "jasa-marga-sederhanakan-struktur-anak-usaha-tol",
-  "category": "BUMN",
-  "title": "Jasa Marga [Sederhanakan] Struktur Anak Usaha Tol",
-  "deck": "Jasa Marga melebur dua anak usaha, LMJ dan TOL, ke dalam Jasamarga Transjawa Tol yang kini memegang saham langsung di lima ruas tol Trans Jawa.",
-  "date": "26 November 2026",
-  "image": "assets/img/jasa-marga-sederhanakan-struktur-anak-usaha-tol.jpg",
-  "imageV": "mwxo142d",
-  "tags": [
-   "Jasa Marga",
-   "Tol Trans Jawa",
-   "Restrukturisasi BUMN",
-   "Investasi Infrastruktur"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480519-jasa-marga-rampingkan-struktur-bisnis-lewat-penggabungan-anak-perusahaan"
  }
 ];

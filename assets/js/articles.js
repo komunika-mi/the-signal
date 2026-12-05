@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
+  "category": "Teknologi",
+  "title": "Telkom [Dukung] Infrastruktur Digital di New Asia Forum 2026",
+  "deck": "Telkom jadi mitra konektivitas di New Asia Forum 2026, forum investasi Danantara di Bali yang menargetkan mobilisasi dana US$30 miliar dengan infrastruktur digital jadi sektor andalan.",
+  "image": "assets/img/telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T10:23:42+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482046-telkom-dukung-new-asia-forum-2026-siapkan-fondasi-digital-indonesia",
+  "tags": [
+   "Telkom",
+   "New Asia Forum",
+   "Danantara",
+   "Infrastruktur Digital"
+  ],
+  "body": [
+   "PT Telkom Indonesia (Persero) Tbk ikut mendukung penyelenggaraan New Asia Forum (NAF) 2026 yang digelar Danantara Indonesia pada 3-4 Desember 2026 di Nusa Dua, Bali. Dukungan itu diberikan dengan menjadi Digital Connectivity Partner, menyediakan jaringan dan konektivitas selama acara berlangsung, sekaligus menegaskan posisinya dalam agenda penguatan infrastruktur digital nasional.",
+   "Forum ini mengusung tema 'Gateway to the New Asia: Where the Vision Is Invested' dan menargetkan mobilisasi investasi senilai US$30 miliar. Acara dihadiri lebih dari 1.000 pemimpin global, menampilkan 100 pembicara internasional, dan menggelar 40 sesi diskusi membahas peluang investasi serta arah pertumbuhan ekonomi di kawasan Asia.",
+   "Dari delapan sektor investasi strategis yang ditawarkan dalam forum ini, Infrastruktur Digital dan AI menjadi salah satu fokus utama. Sektor ini mencakup enam area, yaitu kapasitas komputasi (compute), pusat data (data center), komputasi awan (cloud), konektivitas, kabel bawah laut, dan sovereign AI, yakni kecerdasan buatan yang dikembangkan dan dikendalikan dari dalam negeri.",
+   "Presiden Prabowo Subianto dalam pidato pembukaan forum menekankan pentingnya Indonesia mengandalkan kemampuan dan kekuatan bangsa sendiri untuk mencapai kemajuan. Sementara itu, CEO Danantara Indonesia Rosan Roeslani menyoroti potensi Asia sebagai penggerak ekonomi dunia, mulai dari teknologi, kapasitas industri dan manufaktur, pusat keuangan, sumber daya alam, pasar yang luas, hingga populasi muda yang besar."
+  ],
+  "fotoAdegan": "Technicians checking fiber optic network cabinets inside a modern data center hall, soft blue indicator lights",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/05/6b13827c26dbd-telkom-dukung-new-asia-forum-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang sebenarnya berubah di sini bukan aturan atau anggaran, melainkan posisi: Danantara menjadikan infrastruktur digital, dari pusat data sampai kabel bawah laut, satu dari delapan sektor resmi yang ditawarkan ke investor global lewat forum ini, dengan target total dana yang ingin digerakkan sebesar US$30 miliar. Peran Telkom pada forum ini masih sebatas penyedia jaringan untuk acara, bukan penerima dana baru, jadi yang kena dampak langsung adalah investor global yang diundang menanam modal di enam area digital itu, dan secara tidak langsung industri data center serta cloud dalam negeri yang bisa menjadi tujuan dana tersebut. Forum baru menyampaikan target dan kerangka sektor, belum ada rincian berapa dari US$30 miliar itu yang benar-benar mengarah ke digital, atau siapa investor yang sudah menandatangani kesepakatan. Yang perlu dipantau berikutnya adalah pengumuman resmi Danantara soal nilai komitmen investasi atau nota kesepahaman yang keluar setelah forum ini selesai.",
+  "imageV": "mx9zldko"
+ },
+ {
+  "slug": "harga-emas-antam-naik-jadi-rp2-540-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Jadi Rp2.540.000 per Gram",
+  "deck": "Harga jual emas Antam naik Rp15.000 ke Rp2.540.000 per gram, sementara harga buyback naik lebih tinggi ke Rp2.259.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-jadi-rp2-540-000-per-gram.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T10:21:10+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482044-akhir-pekan-harga-emas-antam-hari-ini-5-desember-2026-naik-jadi-rp2540000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "body": [
+   "Harga emas batangan Antam tercatat naik pada akhir pekan ini, Sabtu 5 Desember 2026, berdasarkan data dari laman resmi Logam Mulia. Pergerakan ini relevan bagi masyarakat yang menyimpan emas sebagai aset, karena menentukan harga wajar saat hendak membeli atau menjual kembali emas batangan.",
+   "Harga jual emas Antam naik Rp15.000 per gram, dari Rp2.525.000 menjadi Rp2.540.000 per gram untuk ukuran satu gram. Sementara itu, harga buyback, yakni harga yang dibayarkan Antam saat membeli kembali emas dari masyarakat, naik lebih tinggi, yaitu Rp35.000 per gram, dari Rp2.224.000 menjadi Rp2.259.000 per gram.",
+   "Dengan kenaikan buyback yang lebih besar itu, selisih antara harga jual dan harga beli kembali menyempit dari Rp301.000 menjadi Rp281.000 per gram. Artinya, bagi yang berencana menjual emas batangannya saat ini, porsi yang diterima relatif terhadap harga jual sedikit membesar dibanding sehari sebelumnya.",
+   "Pihak Logam Mulia mengingatkan bahwa harga emas batangan Antam dapat berubah sewaktu-waktu mengikuti pergerakan pasar, sehingga angka yang tercatat hari ini hanya berlaku untuk transaksi pada tanggal tersebut."
+  ],
+  "fotoAdegan": "Close-up of small gold bars and coins arranged on a velvet tray at a jewelry counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini ada dua angka: harga jual emas Antam naik Rp15.000 jadi Rp2.540.000 per gram, sementara harga beli kembali atau buyback, yaitu harga yang didapat kalau emas itu dijual balik ke Antam, naik lebih besar, Rp35.000, jadi Rp2.259.000 per gram. Karena kenaikan buyback lebih besar, selisih antara harga jual dan harga beli kembali menyempit dari Rp301.000 menjadi Rp281.000 per gram, yang berarti orang yang menjual emas batangannya sekarang mendapat porsi yang relatif lebih dekat ke harga jual dibanding sebelumnya. Yang kena dampak langsung adalah pemilik emas batangan yang berencana menjual kembali serta calon pembeli yang menyimpan emas sebagai aset jangka panjang, bukan pelaku pasar saham atau obligasi. Data ini tidak menyebutkan apa yang mendorong kenaikan akhir pekan ini, misalnya pergerakan harga emas dunia, sehingga belum bisa disimpulkan apakah ini awal tren naik atau sekadar fluktuasi harian. Yang perlu dipantau adalah harga Logam Mulia pada hari-hari kerja berikutnya untuk melihat apakah kenaikan ini berlanjut atau berbalik arah.",
+  "imageV": "mx9zlduh"
+ },
+ {
   "slug": "rupslb-pack-ditunda-ke-11-desember-ojk-minta-klarifikasi-tambahan",
   "category": "Aksi Korporasi",
   "title": "RUPSLB PACK Ditunda ke 11 Desember, [OJK] Minta Klarifikasi Tambahan",

@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "jI-ktEU4ydw",
+  "title": "Negara Produsen Sawit Gelar Pertemuan Menteri ke-14 di Jakarta",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Council of Palm Oil Producing Countries menggelar pertemuan tingkat menteri ke-14 di Jakarta, membahas kerja sama negara produsen sawit termasuk Indonesia.",
+  "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia sebagai salah satu produsen sawit terbesar dunia di pasar global.",
+  "terbit": "2026-12-05T05:13:00+00:00"
+ },
+ {
+  "id": "cWkK1rKEHUo",
+  "title": "Kadin Indonesia Tandatangani Dua MoU Kemitraan Global",
+  "category": "Bisnis",
+  "program": "Kabar Siang",
+  "summary": "Kadin Indonesia menandatangani dua MoU kemitraan internasional dalam rangkaian New Asia Forum 2026 di Bali untuk memperkuat hubungan ekonomi dan bisnis.",
+  "takeaway": "Kerja sama ini mencerminkan upaya pelaku usaha Indonesia memperluas akses pasar dan investasi di tingkat global.",
+  "terbit": "2026-12-05T05:12:09+00:00"
+ },
+ {
+  "id": "NK0wR9rts_k",
+  "title": "Presiden Prabowo Subianto Perintahkan Percepatan Proyek PSEL",
+  "category": "Energi",
+  "program": "Kabar Siang",
+  "summary": "Presiden Prabowo Subianto meminta percepatan pembangunan proyek pengolahan sampah menjadi energi listrik untuk mengatasi penumpukan sampah di sejumlah daerah.",
+  "takeaway": "Proyek PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis sampah di Indonesia.",
+  "terbit": "2026-12-05T05:07:23+00:00"
+ },
+ {
   "id": "Jl5qd03ramU",
   "title": "Pemerintah Percepat Pengelolaan Sampah Jadi Listrik",
   "category": "Energi",

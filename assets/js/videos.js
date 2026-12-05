@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Jl5qd03ramU",
+  "title": "Pemerintah Percepat Pengelolaan Sampah Jadi Listrik",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "Pemerintah mempercepat program pengolahan sampah menjadi energi listrik di sejumlah wilayah, sementara pakar menjelaskan alur teknologi di balik proses tersebut.",
+  "takeaway": "Proyek sampah jadi listrik menyangkut investasi infrastruktur energi dan kebijakan pengelolaan limbah yang berdampak pada anggaran daerah.",
+  "terbit": "2026-12-05T02:08:48+00:00"
+ },
+ {
+  "id": "4jXMyxn9bHk",
+  "title": "Kadin Indonesia Perluas Kemitraan Internasional",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Kadin Indonesia menandatangani dua nota kesepahaman dengan mitra internasional dalam rangkaian New Asia Forum 2026 di Nusa Dua, Bali.",
+  "takeaway": "Perluasan kemitraan Kadin menunjukkan upaya memperkuat posisi dunia usaha Indonesia di pasar global.",
+  "terbit": "2026-12-05T01:51:50+00:00"
+ },
+ {
+  "id": "nphWOA0-yvo",
+  "title": "Presiden Prabowo Instruksikan Percepatan Proyek PSEL",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto memimpin rapat terbatas di sela New Era Forum Bali untuk membahas percepatan proyek pembangkit sampah jadi listrik di berbagai wilayah.",
+  "takeaway": "Akselerasi proyek PSEL berpotensi membuka peluang investasi infrastruktur energi berbasis limbah.",
+  "terbit": "2026-12-05T01:34:53+00:00"
+ },
+ {
   "id": "APcQIBz2d0E",
   "title": "Indonesia Susul China Kelola Sampah Jadi Energi",
   "category": "Energi",

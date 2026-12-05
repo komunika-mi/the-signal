@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Jl5qd03ramU",
+  "title": "Pemerintah Percepat Pengelolaan Sampah Jadi Listrik",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "Pemerintah mempercepat program pengolahan sampah menjadi energi listrik di sejumlah wilayah, sementara pakar menjelaskan alur teknologi di balik proses tersebut.",
+  "takeaway": "Proyek sampah jadi listrik menyangkut investasi infrastruktur energi dan kebijakan pengelolaan limbah yang berdampak pada anggaran daerah."
+ },
+ {
+  "id": "4jXMyxn9bHk",
+  "title": "Kadin Indonesia Perluas Kemitraan Internasional",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Kadin Indonesia menandatangani dua nota kesepahaman dengan mitra internasional dalam rangkaian New Asia Forum 2026 di Nusa Dua, Bali.",
+  "takeaway": "Perluasan kemitraan Kadin menunjukkan upaya memperkuat posisi dunia usaha Indonesia di pasar global."
+ },
+ {
+  "id": "nphWOA0-yvo",
+  "title": "Presiden Prabowo Instruksikan Percepatan Proyek PSEL",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto memimpin rapat terbatas di sela New Era Forum Bali untuk membahas percepatan proyek pembangkit sampah jadi listrik di berbagai wilayah.",
+  "takeaway": "Akselerasi proyek PSEL berpotensi membuka peluang investasi infrastruktur energi berbasis limbah."
+ },
+ {
   "id": "APcQIBz2d0E",
   "title": "Indonesia Susul China Kelola Sampah Jadi Energi",
   "category": "Energi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Pemerintah China menilai rencana Amerika Serikat menaikkan tarif impor tambahan bagi mitra dagangnya tidak akan menguntungkan pihak mana pun dan mendorong penyelesaian lewat dialog.",
   "takeaway": "Eskalasi tarif dagang antara Amerika Serikat dan China berpotensi memengaruhi arus perdagangan global, termasuk kinerja ekspor Indonesia."
- },
- {
-  "id": "rOgn62K156A",
-  "title": "Presiden Prabowo Berpidato di Pertemuan Tahunan Bank Indonesia 2026",
-  "category": "Moneter",
-  "program": "tvOneNews",
-  "summary": "Presiden Prabowo Subianto menyampaikan pidato dalam Pertemuan Tahunan Bank Indonesia 2026 di Jakarta, forum tahunan yang memaparkan arah kebijakan moneter dan proyeksi ekonomi nasional.",
-  "takeaway": "Pidato ini relevan sebagai acuan arah kebijakan moneter dan ekonomi pemerintah serta Bank Indonesia pada tahun mendatang."
- },
- {
-  "id": "3Ga-LNpwG1g",
-  "title": "Presiden Prabowo: Fundamental Ekonomi RI Kuat dan Sudah Matang",
-  "category": "Makroekonomi",
-  "program": "tvOneNews",
-  "summary": "Dalam Pertemuan Tahunan Bank Indonesia 2026, Presiden Prabowo Subianto menyatakan fundamental ekonomi Indonesia kuat dan bangsa ini dinilai sudah matang menghadapi tantangan global.",
-  "takeaway": "Pernyataan ini menggambarkan sikap pemerintah terhadap daya tahan ekonomi nasional di tengah ketidakpastian global."
- },
- {
-  "id": "UMysmo1XGlI",
-  "title": "Nvidia Bekukan Pengiriman Chip AI ke Indonesia dan Asia Tenggara",
-  "category": "Teknologi",
-  "program": "Apa Kabar Indonesia Siang",
-  "summary": "Nvidia dilaporkan membekukan pengiriman server AI ke Indonesia, Malaysia, Singapura, dan Thailand menyusul pengetatan aturan ekspor Amerika Serikat, berpotensi menghambat pengembangan infrastruktur AI di kawasan.",
-  "takeaway": "Kebijakan ekspor chip AS berdampak langsung pada rantai pasok teknologi dan rencana investasi digital di Indonesia, sehingga relevan bagi pembaca ekonomi."
  }
 ];

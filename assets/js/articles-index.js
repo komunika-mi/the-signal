@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BSBK Rp2 per Saham, [Cair] 23 Desember",
+  "deck": "BSBK membagikan dividen interim Rp2 per saham, total Rp50,18 miliar, dengan pencairan dijadwalkan 23 Desember 2026.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSBK",
+   "dividen interim",
+   "properti",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_BSBK_E019_575aa660-5055-4ef4-983a-56b5eb0312d9-20261205234924.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pertamina-perketat-pengawasan-kilang-balikpapan",
   "category": "Energi",
   "title": "Pertamina [Perketat] Pengawasan Kilang Balikpapan",
@@ -72,6 +88,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "winr-pemenang-nusantara-jual-30-juta-saham-suara-35-66",
+  "category": "Aksi Korporasi",
+  "title": "WINR: Pemenang Nusantara [Jual] 30 Juta Saham, Suara 35,66%",
+  "deck": "Pemenang Nusantara Internasional melepas 30 juta saham WINR seharga Rp15 per saham, hak suara turun dari 36,23% jadi 35,66%.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINR",
+   "laporan kepemilikan saham",
+   "free float",
+   "Winner Nusantara Jaya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-05122026-5014-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
@@ -353,6 +385,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "eral-direksi-djohan-sutanto-tambah-170-000-saham-suara-0-03",
+  "category": "Aksi Korporasi",
+  "title": "ERAL: Direksi Djohan Sutanto [Tambah] 170.000 Saham, Suara 0,03%",
+  "deck": "Direksi ERAL Djohan Sutanto menambah 170.000 saham secara tidak langsung pada 3 November 2026, hak suara tetap 0,03 persen.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAL",
+   "Djohan Sutanto",
+   "kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1315-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "sdra-tippy-joesoef-efektif-jadi-presiden-komisaris-3-des",
   "category": "Aksi Korporasi",
   "title": "SDRA: Tippy Joesoef Efektif Jadi [Presiden Komisaris] 3 Des",
@@ -496,6 +544,22 @@ var ARTICLES = [
    "Remitra Global International"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MKNT_E019_21021b60-49a9-46f2-b911-4620f47d0792-20261204182159.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mdiy-direksi-michael-tambah-200-saham-hak-suara-0",
+  "category": "Aksi Korporasi",
+  "title": "MDIY: [Direksi] Michael Tambah 200 Saham, Hak Suara 0%",
+  "deck": "Direksi MDIY, Michael, menambah 200 saham secara tidak langsung pada 3 Desember 2026 seharga Rp750 per saham; hak suara tetap 0 persen.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDIY",
+   "Daya Intiguna Yasa",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-5296-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -694,6 +758,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "okas-direksi-ratno-paskalis-tambah-1-juta-saham-suara-0-042",
+  "category": "Aksi Korporasi",
+  "title": "OKAS: Direksi Ratno Paskalis [Tambah] 1 Juta Saham, Suara 0,042%",
+  "deck": "Direksi OKAS Ratno Paskalis Hendrawan membeli 1 juta saham pada 2-3 Desember 2026, hak suaranya naik dari 0% menjadi 0,042%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-5153-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-cmpp-9-desember-ebitda-minus-rp530-miliar-di-q3",
   "category": "Aksi Korporasi",
   "title": "Public Expose CMPP 9 Desember: EBITDA [Minus] Rp530 Miliar di Q3",
@@ -739,6 +819,22 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BBSI_E001_32455b66-033c-4ed2-b69f-db6b631a9b61-20261204155203.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bksl-samuel-sekuritas-indonesia-jual-224-1-juta-saham-suara-5-18",
+  "category": "Aksi Korporasi",
+  "title": "BKSL: Samuel Sekuritas Indonesia [Jual] 224,1 Juta Saham, Suara 5,18%",
+  "deck": "Samuel Sekuritas Indonesia, pelapor berstatus Direksi BKSL, melepas 224,1 juta saham lewat pencairan repo pada 4 Desember 2026, hak suara turun ke 5,18%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BKSL",
+   "Sentul City",
+   "kepemilikan saham",
+   "repo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3695-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -822,6 +918,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "idea-direksi-riandri-prasetya-beli-87-700-saham-suara-0-01",
+  "category": "Aksi Korporasi",
+  "title": "IDEA: Direksi Riandri Prasetya [Beli] 87.700 Saham, Suara 0,01%",
+  "deck": "Direksi IDEA Mochamad Riandri Prasetya membeli 87.700 saham pada 23 November 2026 di harga Rp380-Rp390, hak suaranya naik dari 0 menjadi 0,01 persen.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IDEA",
+   "laporan kepemilikan",
+   "direksi",
+   "insider buying"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-8776-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "lk-q3-inov-direvisi-laba-naik-ke-rp91-m-piutang-direklasifikasi",
   "category": "Aksi Korporasi",
   "title": "LK Q3 INOV [Direvisi]: Laba Naik ke Rp91 M, Piutang Direklasifikasi",
@@ -835,6 +947,22 @@ var ARTICLES = [
    "pinjaman bank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wmpp-red-dragon-capital-jual-148-juta-saham-hak-suara-jadi-5-81",
+  "category": "Aksi Korporasi",
+  "title": "WMPP: Red Dragon Capital [Jual] 148 Juta Saham, Hak Suara Jadi 5,81%",
+  "deck": "Direksi WMPP, Red Dragon Capital Ltd, melepas 148 juta saham pada 2 Desember 2026 seharga Rp22 per saham, hak suara turun dari 6,32% menjadi 5,81%.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WMPP",
+   "Widodo Makmur Perkasa",
+   "kepemilikan saham",
+   "Red Dragon Capital"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3125-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -883,6 +1011,22 @@ var ARTICLES = [
    "petrokimia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TPIA_E019_4dae2dfa-e707-4222-9a2a-53d0bf03bc04-20261204134405.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "atic-direksi-adriansyah-tambah-37-600-saham-hak-suara-0-046",
+  "category": "Aksi Korporasi",
+  "title": "ATIC: Direksi Adriansyah [Tambah] 37.600 Saham, Hak Suara 0,046%",
+  "deck": "Direksi ATIC Adriansyah Adnan membeli 37.600 saham pada 2 Desember 2026, menambah kepemilikannya menjadi 1.323.100 lembar.",
+  "date": "4 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATIC",
+   "Anabatic Technologies",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-0748-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5806,15 +5950,15 @@ var ARTICLES = [
  {
   "slug": "nsss-samuel-sekuritas-tambah-315-9-juta-saham-hak-suara-46-21",
   "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas Tambah 555,0 Juta Saham Lewat Repo, 46,21%",
-  "deck": "Dokumen baru menunjukkan sehari sebelum hak suaranya mencapai 46,21%, Samuel Sekuritas Indonesia merotasi posisi repo NSSS: menjual 75,3 juta saham lalu membeli 314,4 juta saham pada 26 November.",
+  "title": "NSSS: Samuel Sekuritas Jual 121,65 Juta Saham, Hak Suara Jadi 45,07%",
+  "deck": "Dokumen susulan menunjukkan Samuel Sekuritas Indonesia menjual bersih 121,65 juta saham NSSS pada 3 Desember 2026, memangkas hak suaranya ke 45,07% sebelum naik lagi jadi 45,34% sehari berikutnya.",
   "date": "27 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "NSSS",
    "Samuel Sekuritas Indonesia",
-   "repo saham",
-   "kepemilikan saham"
+   "laporan kepemilikan",
+   "repo saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8131-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -5838,15 +5982,15 @@ var ARTICLES = [
  {
   "slug": "rlco-samuel-sekuritas-tambah-24-6-juta-saham-suara-13-50",
   "category": "Aksi Korporasi",
-  "title": "RLCO: Samuel Sekuritas [Rotasi Repo], Hak Suara Tetap 13,50%",
-  "deck": "Direksi RLCO, Samuel Sekuritas Indonesia, mencairkan 24,85 juta saham repo pada 26 November, lalu membeli kembali 24,6 juta saham sehari berikutnya; hak suaranya berakhir tetap di 13,50%.",
+  "title": "RLCO: Samuel Sekuritas Jual 29 Juta Saham, Suara Akhir 14,49%",
+  "deck": "Samuel Sekuritas mencairkan 29,04 juta saham repo RLCO pada 3 Desember senilai Rp2.680 per saham, hak suara turun ke 14,17% sebelum naik lagi ke 14,49% pada 4 Desember.",
   "date": "27 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "RLCO",
    "laporan kepemilikan",
-   "repo",
-   "Samuel Sekuritas"
+   "repo saham",
+   "Samuel Sekuritas Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8328-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -5918,15 +6062,15 @@ var ARTICLES = [
  {
   "slug": "film-samuel-sekuritas-jual-270-5-juta-saham-suara-ke-8-78",
   "category": "Aksi Korporasi",
-  "title": "FILM: Samuel Sekuritas [Jual] 270,5 Juta Saham, Suara ke 8,78%",
-  "deck": "Direksi FILM yang tercatat atas nama Samuel Sekuritas Indonesia melepas 270,5 juta saham lewat pencairan repo, hak suara turun dari 11,27% jadi 8,78%.",
+  "title": "FILM: Samuel Sekuritas Jual 57,8 Juta Saham, Suara jadi 11,60%",
+  "deck": "Direksi FILM atas nama Samuel Sekuritas Indonesia menjual 57,8 juta saham lagi lewat pencairan repo pada 4 Desember 2026, hak suara turun dari 12,13% menjadi 11,60%.",
   "date": "27 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "FILM",
-   "MD Entertainment",
-   "laporan kepemilikan saham",
-   "repo saham"
+   "Samuel Sekuritas Indonesia",
+   "Laporan Kepemilikan",
+   "Repo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3463-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -6366,155 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-d72b3010-3481-492e-b8ba-f42a0ca17323-1/FinancialStatement-2026-III-FORU.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-integrasikan-sistem-izin-ekspor-impor-lewat-inatrade",
-  "category": "Bisnis",
-  "title": "Kemendag [Integrasikan] Sistem Izin Ekspor-Impor Lewat Inatrade",
-  "deck": "Kemendag menyambungkan sistem izin ekspor-impor Inatrade dengan layanan sejumlah instansi lewat SINSW untuk memangkas duplikasi dokumen pelaku usaha.",
-  "date": "27 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "logistik",
-   "ekspor",
-   "Kemendag",
-   "Inatrade"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/logistik-efisien-perkuat-daya-saing-ekspor-2027",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pln-usulkan-gasifikasi-dan-fsru-untuk-industri-hijau-kalbar",
-  "category": "Energi",
-  "title": "PLN Usulkan Gasifikasi dan [FSRU] untuk Industri Hijau Kalbar",
-  "deck": "Komisaris Utama PLN Energi Gas mengusulkan gasifikasi dan FSRU pengganti diesel mahal di Kalimantan Barat, demi listrik stabil bagi industri hilirisasi mineral.",
-  "date": "26 November 2026",
-  "image": "assets/img/pln-usulkan-gasifikasi-dan-fsru-untuk-industri-hijau-kalbar.jpg",
-  "imageV": "mwxuatoe",
-  "tags": [
-   "PLN",
-   "FSRU",
-   "Kalimantan Barat",
-   "gasifikasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480557-pln-energi-gas-dorong-gasifikasi-fsru-untuk-hilirisasi-industri-di-kalbar"
- },
- {
-  "slug": "rlco-jelaskan-ke-bursa-laba-naik-meski-penjualan-turun-q3-2026",
-  "category": "Aksi Korporasi",
-  "title": "RLCO Jelaskan ke Bursa: [Laba Naik] Meski Penjualan Turun Q3 2026",
-  "deck": "RLCO menjawab permintaan penjelasan BEI soal laba sembilan bulan yang naik meski penjualan turun, terutama di kuartal III 2026.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RLCO",
-   "sarang burung walet",
-   "laporan keuangan",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_RLCO_E023A_d06a001b-d4dd-43ae-a0ba-4912e6e11979-20261126223507.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penarikan-surat-byan-26-november-komite-audit-dibatalkan",
-  "category": "Aksi Korporasi",
-  "title": "Penarikan Surat BYAN 26 November: [Komite Audit] Dibatalkan",
-  "deck": "Bayan Resources menarik suratnya sendiri soal perubahan Komite Audit hanya beberapa jam setelah surat itu terbit, tanpa menjelaskan alasan atau susunan terbaru komite tersebut.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "Bayan Resources",
-   "Komite Audit",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_BYAN_E019_af8b61bb-5022-43b0-920e-bb92df6e6ba2-20261126221546.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-kras-1h2026-laba-us-6-3-juta-balik-dari-rugi",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan KRAS 9M2026: Laba Bersih US$83,1 Juta, Naik 246%",
-  "deck": "Krakatau Steel membukukan laba bersih US$83,1 juta hingga September 2026, melonjak 246 persen, didorong pendapatan naik 30 persen, meski bisnis inti baja masih merugi secara operasional.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KRAS",
-   "Krakatau Steel",
-   "laporan keuangan",
-   "laba bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-e20508cb-7200-4d8a-b878-1606dd7b2dcb-1/FinancialStatement-2026-II-KRAS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telur-dan-bawang-di-yogyakarta-lebih-murah-dari-harga-acuan",
-  "category": "Makroekonomi",
-  "title": "Telur dan Bawang di Yogyakarta [Lebih Murah] dari Harga Acuan",
-  "deck": "Pemantauan Kemendag di Pasar Beringharjo Yogyakarta menemukan bawang merah, bawang putih, dan telur ayam ras dijual di bawah harga acuan jelang Nataru, meski daging sapi masih di atasnya.",
-  "date": "26 November 2026",
-  "image": "assets/img/telur-dan-bawang-di-yogyakarta-lebih-murah-dari-harga-acuan.jpg",
-  "imageV": "mwxo0xb6",
-  "tags": [
-   "harga pangan",
-   "Nataru",
-   "Kemendag",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/nataru-sejumlah-bapok-di-yogyakarta-terpantau-di-bawah-harga-acuan",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "resi-gudang-bantul-diklaim-lipatgandakan-produksi-kedelai",
-  "category": "UMKM",
-  "title": "Resi Gudang Bantul Diklaim [Lipatgandakan] Produksi Kedelai",
-  "deck": "Petani pengguna sistem resi gudang di Bantul mengklaim produksi kedelai naik hingga dua kali lipat dalam lima tahun, dan pemerintah kini mendorong perluasan skema ini.",
-  "date": "26 November 2026",
-  "image": "assets/img/resi-gudang-bantul-diklaim-lipatgandakan-produksi-kedelai.jpg",
-  "imageV": "mwxo131b",
-  "tags": [
-   "resi gudang",
-   "petani kedelai",
-   "Kementerian Perdagangan",
-   "Bantul"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/sistem-resi-gudang-bantul-berhasil-lipat-gandakan-produktivitas-petani",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "rupslb-pack-ditunda-ke-8-desember-ojk-minta-tambahan-informasi",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PACK Ditunda ke 8 Desember: [OJK] Minta Tambahan Informasi",
-  "deck": "RUPSLB PACK yang semula digelar 30 November diundur ke 8 Desember 2026 setelah OJK meminta tambahan informasi soal rencana perubahan usaha, penambahan modal, dan transaksi dengan pihak terafiliasi.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PACK",
-   "RUPSLB",
-   "OJK",
-   "rights issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_PACK_E019_75985530-789c-426c-90b2-8af40e1a1bce-20261126212931.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mekaar-pnm-capai-1-2-juta-nasabah-bunga-turun-8",
-  "category": "UMKM",
-  "title": "Mekaar PNM Capai 1,2 Juta Nasabah, Bunga Turun [8%]",
-  "deck": "PNM memperluas program Mekaar dengan bunga baru 8 persen, kini menjangkau 1,2 juta nasabah perempuan prasejahtera dari Aceh hingga Denpasar.",
-  "date": "26 November 2026",
-  "image": "assets/img/mekaar-pnm-capai-1-2-juta-nasabah-bunga-turun-8.jpg",
-  "imageV": "mwxo13lb",
-  "tags": [
-   "PNM",
-   "Mekaar",
-   "UMKM",
-   "KPPS"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480541-pnm-perluas-penyaluran-mekaar-hingga-denpasar-12-juta-nasabah-nikmati-bunga-8"
  }
 ];

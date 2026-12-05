@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "KkrA9ubdSEU",
+  "title": "Pemprov Jateng Beri Modal dan Akses Pemasaran untuk UMKM",
+  "category": "UMKM",
+  "program": "AKAP",
+  "summary": "Pemerintah Provinsi Jawa Tengah menyalurkan modal dan membuka akses pemasaran bagi kelompok usaha bersama melalui kolaborasi dengan dunia usaha.",
+  "takeaway": "Relevan karena menunjukkan upaya pemerintah daerah mendorong pertumbuhan usaha mikro dan kecil lewat dukungan permodalan."
+ },
+ {
+  "id": "W5UBzR2YwjY",
+  "title": "Kadin Soroti Pentingnya Ekosistem Kendaraan Listrik",
+  "category": "Industri",
+  "program": "AKAP",
+  "summary": "Ketua Umum Kadin Indonesia Anindya Novian Bakrie menekankan pentingnya kolaborasi investasi asing dan industri lokal untuk membangun ekosistem kendaraan listrik di Indonesia.",
+  "takeaway": "Penting karena menyangkut arah kebijakan investasi dan daya saing industri otomotif listrik nasional."
+ },
+ {
+  "id": "zAFyYtXLQBc",
+  "title": "Mobil Terbang China Berpeluang Diproduksi di Indonesia",
+  "category": "Industri",
+  "program": "OneNews Update",
+  "summary": "Teknologi mobil terbang asal China yang didemonstrasikan dalam ajang New Asia Forum 2026 di Bali disebut berpeluang diproduksi di Indonesia ke depan.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut peluang investasi dan pengembangan industri manufaktur kendaraan masa depan di dalam negeri."
+ },
+ {
   "id": "jI-ktEU4ydw",
   "title": "Negara Produsen Sawit Gelar Pertemuan Menteri ke-14 di Jakarta",
   "category": "Industri",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Pengiriman server bertenaga chip Nvidia ke Indonesia dilaporkan tertahan setelah Nvidia meminta mitra manufakturnya menghentikan sementara distribusi ke sejumlah negara Asia.",
   "takeaway": "Hambatan distribusi chip Nvidia berpotensi memengaruhi rencana investasi teknologi dan pembangunan infrastruktur digital di Indonesia."
- },
- {
-  "id": "MOnlTCXe47c",
-  "title": "Presiden Prabowo Subianto Hadiri Pertemuan Tahunan BI",
-  "category": "Moneter",
-  "program": "Kabar Pagi",
-  "summary": "Presiden Prabowo Subianto menghadiri Pertemuan Tahunan Bank Indonesia di kompleks Kantor Pusat BI, forum yang biasa menjadi acuan arah kebijakan moneter dan proyeksi ekonomi ke depan.",
-  "takeaway": "Kehadiran Presiden Prabowo Subianto di PTBI relevan bagi pembaca yang ingin membaca sinyal kebijakan moneter dan ekonomi makro tahun mendatang."
- },
- {
-  "id": "c5CGQcf6PxY",
-  "title": "Kadin Perkuat Digitalisasi UMKM di Jakarta Timur",
-  "category": "UMKM",
-  "program": "Kabar Pagi",
-  "summary": "Kadin Indonesia Jakarta Timur memperkuat digitalisasi UMKM agar pelaku usaha lebih mudah memperkenalkan produknya kepada masyarakat.",
-  "takeaway": "Upaya digitalisasi UMKM ini penting diikuti karena berkaitan langsung dengan daya saing usaha kecil di era ekonomi digital."
- },
- {
-  "id": "XhxUgzEwn3c",
-  "title": "AS-China Tegang soal Rencana Tarif Impor Baru Trump",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Pemerintah China menilai rencana Amerika Serikat mengenakan tarif tambahan terhadap sejumlah mitra dagang tidak akan menguntungkan pihak mana pun.",
-  "takeaway": "Eskalasi tarif AS-China berpotensi mengganggu arus perdagangan global yang juga berdampak pada ekspor Indonesia."
  }
 ];

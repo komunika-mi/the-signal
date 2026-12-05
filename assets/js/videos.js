@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "KkrA9ubdSEU",
+  "title": "Pemprov Jateng Beri Modal dan Akses Pemasaran untuk UMKM",
+  "category": "UMKM",
+  "program": "AKAP",
+  "summary": "Pemerintah Provinsi Jawa Tengah menyalurkan modal dan membuka akses pemasaran bagi kelompok usaha bersama melalui kolaborasi dengan dunia usaha.",
+  "takeaway": "Relevan karena menunjukkan upaya pemerintah daerah mendorong pertumbuhan usaha mikro dan kecil lewat dukungan permodalan.",
+  "terbit": "2026-12-05T08:59:34+00:00"
+ },
+ {
+  "id": "W5UBzR2YwjY",
+  "title": "Kadin Soroti Pentingnya Ekosistem Kendaraan Listrik",
+  "category": "Industri",
+  "program": "AKAP",
+  "summary": "Ketua Umum Kadin Indonesia Anindya Novian Bakrie menekankan pentingnya kolaborasi investasi asing dan industri lokal untuk membangun ekosistem kendaraan listrik di Indonesia.",
+  "takeaway": "Penting karena menyangkut arah kebijakan investasi dan daya saing industri otomotif listrik nasional.",
+  "terbit": "2026-12-05T08:49:40+00:00"
+ },
+ {
+  "id": "zAFyYtXLQBc",
+  "title": "Mobil Terbang China Berpeluang Diproduksi di Indonesia",
+  "category": "Industri",
+  "program": "OneNews Update",
+  "summary": "Teknologi mobil terbang asal China yang didemonstrasikan dalam ajang New Asia Forum 2026 di Bali disebut berpeluang diproduksi di Indonesia ke depan.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut peluang investasi dan pengembangan industri manufaktur kendaraan masa depan di dalam negeri.",
+  "terbit": "2026-12-05T08:30:17+00:00"
+ },
+ {
   "id": "jI-ktEU4ydw",
   "title": "Negara Produsen Sawit Gelar Pertemuan Menteri ke-14 di Jakarta",
   "category": "Industri",

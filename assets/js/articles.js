@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa",
+  "category": "Bisnis",
+  "title": "RI Incar Ekspor Kopi dan Furnitur [Berkelanjutan] ke Eropa",
+  "deck": "Wamendag Dyah Roro Esti mendorong pelaku usaha menjadikan standar ramah lingkungan sebagai peluang memperkuat ekspor kopi, furnitur, dan tekstil ke Uni Eropa, Inggris, dan Selandia Baru.",
+  "image": "assets/img/ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T11:37:28.600Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "ekspor",
+   "keberlanjutan",
+   "UMKM",
+   "kopi"
+  ],
+  "body": [
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri mengajak pelaku usaha Indonesia memanfaatkan tren global produk ramah lingkungan sebagai jalan mendongkrak daya saing ekspor. Pesan itu disampaikannya dalam kuliah tamu di Imperial College London, Inggris, Jumat (4/12), seiring makin banyak pasar besar seperti Uni Eropa, Inggris, dan Selandia Baru yang mensyaratkan standar lingkungan untuk produk impor. Bagi eksportir Indonesia, terutama usaha kecil dan menengah, ini berarti peluang pasar baru sekaligus tuntutan menyesuaikan proses produksi.",
+   "Roro menyebut kopi, furnitur, tekstil, serta produk berbahan alami dan daur ulang sebagai kategori yang paling berpotensi digarap. Sebagai gambaran besarnya pasar, ekspor kopi hijau Indonesia pada 2025 tercatat sekitar US$2,50 miliar dengan volume 508.615 ton, dengan pembeli terbesar Belgia senilai US$302,3 juta, disusul Jerman US$242,9 juta dan Inggris US$67 juta. Perjanjian dagang Indonesia dengan Uni Eropa, EFTA, dan Kanada disebut turut membuka akses pasar sekaligus mendorong rantai pasok yang memenuhi standar lingkungan dan ketenagakerjaan.",
+   "Sebagai contoh, Rekadesign, produsen furnitur rotan dari Sukoharjo, Jawa Tengah, telah memasarkan produknya ke Inggris, Amerika Serikat, Prancis, Belanda, dan Turki, sekaligus membuka lapangan kerja bagi masyarakat sekitar termasuk perempuan. Contoh lain datang dari sebuah perusahaan di Sidoarjo, Jawa Timur, yang mengolah limbah plastik seperti tutup botol menjadi kursi, bangku, dan meja, lalu memasarkannya ke Singapura, Malaysia, Australia, Eropa, dan Amerika Serikat.",
+   "Kementerian Perdagangan menyebut terus memfasilitasi UMKM lewat pendekatan 'Dari Lokal untuk Global', mencakup perbaikan kualitas dan desain produk, bantuan pemenuhan standar dan sertifikasi, informasi pasar lewat platform InaExport, serta business matching dengan calon pembeli luar negeri. Secara total, pemerintah menargetkan pertumbuhan ekspor sebesar 5,5 hingga 6,5 persen dengan nilai sekitar US$315 miliar, dan Roro menyebut terbuka terhadap usulan agar ada target khusus untuk ekspor produk berkelanjutan."
+  ],
+  "fotoAdegan": "Workers weaving rattan furniture frames in a sunlit Indonesian workshop, finished chairs stacked for export nearby",
+  "fotoSumber": "https://www.kemendag.go.id/albums/Ed0ARHCYgTxQYDdNOJXoiTUnTV3nwHx8kVodLFwp.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Belum ada aturan baru dari kuliah tamu ini, tapi ada sinyal yang patut dicatat: Kemendag membuka kemungkinan menyusun target khusus untuk ekspor produk ramah lingkungan, terpisah dari target total ekspor 5,5 sampai 6,5 persen senilai sekitar US$315 miliar yang sudah ada. Yang paling terdampak adalah UMKM eksportir furnitur rotan, produk daur ulang, dan kopi yang menyasar pasar Uni Eropa, Inggris, dan Selandia Baru, karena pasar-pasar itu makin sering mensyaratkan bukti produk ramah lingkungan sebelum membeli. Ada dua kemungkinan arah dari sini, standar keberlanjutan ini menjadi bagian resmi strategi ekspor dengan target dan dukungan khusus, atau sekadar jadi materi promosi tanpa kelanjutan kebijakan yang konkret. Sejauh ini pemerintah baru sebatas menyatakan terbuka terhadap usulan tanpa menetapkan angka, sehingga yang perlu dicermati adalah apakah Kemendag merilis target atau skema dukungan khusus untuk ekspor produk berkelanjutan dalam laporan kinerja atau peta jalan ekspor berikutnya.",
+  "imageV": "mxacfvqv"
+ },
+ {
   "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
   "category": "Teknologi",
   "title": "Telkom [Dukung] Infrastruktur Digital di New Asia Forum 2026",

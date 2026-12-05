@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa",
+  "category": "Bisnis",
+  "title": "RI Incar Ekspor Kopi dan Furnitur [Berkelanjutan] ke Eropa",
+  "deck": "Wamendag Dyah Roro Esti mendorong pelaku usaha menjadikan standar ramah lingkungan sebagai peluang memperkuat ekspor kopi, furnitur, dan tekstil ke Uni Eropa, Inggris, dan Selandia Baru.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa.jpg",
+  "imageV": "mxacfvqv",
+  "tags": [
+   "ekspor",
+   "keberlanjutan",
+   "UMKM",
+   "kopi"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
   "category": "Teknologi",
   "title": "Telkom [Dukung] Infrastruktur Digital di New Asia Forum 2026",
@@ -6496,24 +6514,6 @@ var ARTICLES = [
   ],
   "kreditFoto": "Komisi Pengawas Persaingan Usaha",
   "sourceUrl": "https://kppu.go.id/berita/kppu-serap-masukan-praktisi-hukum-untuk-penyempurnaan-kebijakan-merger-dan-akuisisi",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-sebut-penguasaan-data-ancam-persaingan-iklan-digital",
-  "category": "Industri",
-  "title": "KPPU Sebut Penguasaan [Data] Ancam Persaingan Iklan Digital",
-  "deck": "KPPU menyoroti penguasaan akses audiens dan data pengguna oleh platform digital sebagai tantangan baru dalam pengawasan persaingan usaha di industri periklanan.",
-  "date": "26 November 2026",
-  "image": "assets/img/kppu-sebut-penguasaan-data-ancam-persaingan-iklan-digital.jpg",
-  "imageV": "mwxiozla",
-  "tags": [
-   "KPPU",
-   "periklanan digital",
-   "persaingan usaha",
-   "data pengguna"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-penguasaan-akses-audiens-dan-data-jadi-tantangan-persaingan-industri-periklanan-digital",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  }
 ];

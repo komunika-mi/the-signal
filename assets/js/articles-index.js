@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban",
+  "category": "Energi",
+  "title": "Pertamina: Insiden Tangki Kilang Balikpapan Tak Ada [Korban]",
+  "deck": "Pertamina Patra Niaga memastikan insiden di Tank Farm R3 Kilang Balikpapan tidak menimbulkan korban jiwa dan warga sekitar tidak perlu dievakuasi.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban.jpg",
+  "imageV": "mxaiu6kl",
+  "tags": [
+   "pertamina",
+   "kilang balikpapan",
+   "energi",
+   "keselamatan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482123-insiden-tangki-r3-kilang-balikpapan-pertamina-pastikan-tidak-ada-korban-jiwa"
+ },
+ {
+  "slug": "binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja",
+  "category": "Ketenagakerjaan",
+  "title": "Binawan Rayakan Usia [Emas] ke-50, Klaim 131.000 Pekerja",
+  "deck": "Binawan Group merayakan 50 tahun berdiri lewat Town Hall 2026 di Jakarta, mengklaim telah menempatkan lebih dari 131.000 tenaga kerja Indonesia ke pasar internasional.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja.jpg",
+  "imageV": "mxaiu6yz",
+  "tags": [
+   "Binawan Group",
+   "tenaga kerja migran",
+   "pendidikan vokasi",
+   "SDM Indonesia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482109-menjaga-warisan-nilai-dan-inovasi-untuk-masa-depan-sdm-tanah-air"
+ },
+ {
   "slug": "ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa",
   "category": "Bisnis",
   "title": "RI Incar Ekspor Kopi dan Furnitur [Berkelanjutan] ke Eropa",
@@ -6481,39 +6515,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_PTPP_E003_92487199-36d1-4a46-b7ac-0e96cf764924-20261126204145.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "lrna-jawab-bei-kas-tipis-rp384-juta-revaluasi-topang-92-ekuitas",
-  "category": "Aksi Korporasi",
-  "title": "LRNA Jawab BEI: Kas Tipis Rp384 Juta, [Revaluasi] Topang 92% Ekuitas",
-  "deck": "Dalam tanggapan ke BEI atas laporan keuangan kuartal III 2026, LRNA mengungkap kas hanya Rp384 juta sementara surplus revaluasi aset menyumbang 92% dari ekuitasnya.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LRNA",
-   "laporan keuangan",
-   "BEI",
-   "likuiditas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_LRNA_E019_93e66ad7-ac43-4d18-9508-316f7abe1fd0-20261126191847.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-kaji-pergeseran-notifikasi-merger-ke-pratransaksi",
-  "category": "Bisnis",
-  "title": "KPPU Kaji Pergeseran Notifikasi Merger ke [Pratransaksi]",
-  "deck": "KPPU dan Asosiasi Konsultan Hukum Indonesia membahas rencana pengalihan pelaporan merger dari setelah transaksi menjadi sebelum transaksi, sekaligus mengevaluasi aturan notifikasi yang berlaku.",
-  "date": "26 November 2026",
-  "image": "assets/img/kppu-kaji-pergeseran-notifikasi-merger-ke-pratransaksi.jpg",
-  "imageV": "mwxiozbh",
-  "tags": [
-   "KPPU",
-   "merger dan akuisisi",
-   "AKHI",
-   "persaingan usaha"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-serap-masukan-praktisi-hukum-untuk-penyempurnaan-kebijakan-merger-dan-akuisisi",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  }
 ];

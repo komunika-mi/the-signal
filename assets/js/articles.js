@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban",
+  "category": "Energi",
+  "title": "Pertamina: Insiden Tangki Kilang Balikpapan Tak Ada [Korban]",
+  "deck": "Pertamina Patra Niaga memastikan insiden di Tank Farm R3 Kilang Balikpapan tidak menimbulkan korban jiwa dan warga sekitar tidak perlu dievakuasi.",
+  "image": "assets/img/pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T20:23:04+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482123-insiden-tangki-r3-kilang-balikpapan-pertamina-pastikan-tidak-ada-korban-jiwa",
+  "tags": [
+   "pertamina",
+   "kilang balikpapan",
+   "energi",
+   "keselamatan"
+  ],
+  "body": [
+   "PT Pertamina Patra Niaga memastikan insiden di area Tank Farm R3 Kilang Balikpapan tidak menyebabkan korban jiwa. Kepastian ini penting karena kilang tersebut merupakan salah satu pemasok utama bahan bakar minyak untuk wilayah Kalimantan, sehingga gangguan di fasilitas penyimpanannya langsung menarik perhatian publik.",
+   "Perusahaan menyebut lokasi kejadian berjarak jauh dari permukiman warga, sehingga tidak ada evakuasi yang dilakukan. Kondisi lingkungan di sekitar kilang tetap dipantau secara ketat sebagai langkah kehati-hatian pascainsiden.",
+   "Sebagai antisipasi, Pertamina berkoordinasi dengan pihak kelurahan, pengurus RT dan RW, serta Kelompok Binaan Kampung Siaga Bencana di sekitar kilang. Perusahaan juga mengaktifkan saluran telepon dan WhatsApp agar warga bisa memperoleh informasi secara cepat sekaligus menyampaikan keluhan terkait dampak insiden, yang akan didata dan ditindaklanjuti.",
+   "Corporate Secretary PT Pertamina Patra Niaga, Roberth MV Dumatubun, menegaskan keselamatan warga menjadi prioritas utama dalam penanganan insiden ini. \"Keselamatan masyarakat menjadi prioritas kami. Kami memastikan tidak terdapat korban jiwa dan tidak diperlukan evakuasi warga. Pertamina terus berkoordinasi dengan Lurah, RT/RW serta Kelompok Binaan Kampung Siaga Bencana untuk memastikan masyarakat mendapatkan informasi yang diperlukan dan setiap keluhan dapat terdata serta ditindaklanjuti,\" ujar Roberth, Sabtu (5/12). Pertamina menyatakan akan terus menjaga komunikasi terbuka dengan warga dan pemangku kepentingan setempat sampai kondisi pascainsiden dipastikan benar-benar aman."
+  ],
+  "fotoAdegan": "Industrial oil storage tanks and pipelines at a coastal refinery complex, security personnel patrolling the perimeter in late afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/05/6b140f5670760-pt-pertamina-patra-niaga-memastikan-insiden-di-area-tank-farm-r3-kilang-balikpapan-tidak-menimbulkan-korban-jiwa_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang baru dipastikan hari ini sebatas tidak ada korban jiwa dan tidak perlu evakuasi warga, bukan penjelasan soal apa pemicu insiden di Tank Farm R3 atau seberapa besar kerusakannya. Pihak yang jelas terdampak adalah warga di sekitar Kilang Balikpapan, meski Pertamina menyebut lokasi kejadian cukup jauh dari permukiman sehingga risikonya dinilai terbatas. Untuk membaca ke mana arah penanganan kasus ini, masih ada informasi penting yang belum terungkap: penyebab insiden di tangki tersebut, apakah ada gangguan pasokan BBM dari kilang ini ke Kalimantan, serta hasil investigasi lebih lanjut dari Pertamina maupun otoritas terkait. Sampai keterangan itu muncul, pernyataan resmi hari ini baru menjawab aspek keselamatan warga, belum menjelaskan skala sesungguhnya dari insiden tersebut.",
+  "imageV": "mxaiu6kl"
+ },
+ {
+  "slug": "binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja",
+  "category": "Ketenagakerjaan",
+  "title": "Binawan Rayakan Usia [Emas] ke-50, Klaim 131.000 Pekerja",
+  "deck": "Binawan Group merayakan 50 tahun berdiri lewat Town Hall 2026 di Jakarta, mengklaim telah menempatkan lebih dari 131.000 tenaga kerja Indonesia ke pasar internasional.",
+  "image": "assets/img/binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T18:54:23+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482109-menjaga-warisan-nilai-dan-inovasi-untuk-masa-depan-sdm-tanah-air",
+  "tags": [
+   "Binawan Group",
+   "tenaga kerja migran",
+   "pendidikan vokasi",
+   "SDM Indonesia"
+  ],
+  "body": [
+   "Binawan Group, perusahaan yang berawal dari lembaga pelatihan tenaga kerja, merayakan ulang tahun ke-50 melalui acara Town Hall 2026 di Universitas Binawan, Jakarta, Rabu (25/11). Perayaan ini penting disimak karena menyoroti rekam jejak perusahaan dalam menyiapkan dan menyalurkan tenaga kerja Indonesia ke pasar kerja internasional, sebuah peran yang terkait langsung dengan upaya memperkuat daya saing sumber daya manusia nasional.",
+   "Acara bertema 'Binawan at 50: A Legacy of Values, A World of Collaboration, and A Future of Innovation' ini merefleksikan perjalanan perusahaan sejak didirikan oleh Ir. Saleh Alwaini pada 1976. Dari sekadar lembaga pelatihan, Binawan kini berkembang menjadi ekosistem bisnis yang merentang dari pendidikan hingga layanan kesehatan, dengan klaim telah menempatkan lebih dari 131.000 tenaga kerja Indonesia di pasar internasional selama lima dekade tersebut.",
+   "Wakil Rektor Universitas Binawan yang juga Ketua Pelaksana acara, Farouk Abdullah Alwyni, menyebut capaian ini sebagai hasil kerja keras dan kolaborasi banyak pihak selama lima puluh tahun perjalanan perusahaan. Chairman Binawan Group, Said Saleh Alwaini, menyatakan akan terus menjadikan visi pendiri sebagai fondasi, sembari berencana memperkuat kemitraan bersama pemerintah dan sektor industri global untuk menyiapkan tenaga kerja yang lebih kompeten ke depan.",
+   "Acara ini turut dihadiri anggota Dewan Pertimbangan Presiden, Salim Segaf Al-Jufri, yang memberikan apresiasi atas kontribusi Binawan selama ini. Memasuki usia ke-50, Binawan menyatakan siap menghadapi tantangan ke depan dengan tetap mengedepankan inovasi dan nilai-nilai fundamental perusahaan."
+  ],
+  "fotoAdegan": "Indonesian vocational students in matching uniforms practicing clinical care skills in a bright training classroom",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/05/6b13fa35d413c-binawan-group-resmi-menandai-usia-emasnya-dalam-gelaran-town-hall-2026-di-universitas-binawan-jakarta-rabu-2511_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang baru di sini bukan aturan atau angka rilis resmi, melainkan klaim capaian lima dekade: Binawan menyebut sudah menempatkan lebih dari 131.000 tenaga kerja Indonesia di pasar internasional sejak berdiri tahun 1976. Yang berkepentingan langsung adalah calon tenaga kerja migran dan mahasiswa vokasi yang dilatih lembaga ini, karena rencana perusahaan untuk lebih agresif menjalin kemitraan dengan pemerintah dan industri global akan menentukan seberapa besar peluang kerja ke luar negeri yang terbuka berikutnya. Berita ini belum menyebut target jumlah penempatan baru, sektor industri mana yang akan digandeng, atau bentuk konkret kemitraan dengan pemerintah, sehingga arah sebenarnya dari rencana ekspansi itu belum bisa dibaca. Yang perlu ditunggu adalah pengumuman kerja sama atau program baru setelah perayaan ulang tahun ini, yang akan menunjukkan apakah rencana tersebut berbentuk langkah konkret atau sekadar pernyataan seremonial.",
+  "imageV": "mxaiu6yz"
+ },
+ {
   "slug": "ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa",
   "category": "Bisnis",
   "title": "RI Incar Ekspor Kopi dan Furnitur [Berkelanjutan] ke Eropa",

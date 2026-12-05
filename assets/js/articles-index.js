@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-pack-ditunda-ke-11-desember-ojk-minta-klarifikasi-tambahan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PACK Ditunda ke 11 Desember, [OJK] Minta Klarifikasi Tambahan",
+  "deck": "RUPSLB PACK yang semula dijadwalkan 8 Desember ditunda lagi ke 11 Desember 2026 setelah OJK minta tambahan informasi soal rencana right issue dan transaksi afiliasi.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PACK",
+   "RUPSLB",
+   "right issue",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_PACK_E019_f41d573c-84f6-41ac-a857-2de5cd90d8e0-20261205094536.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dividen-interim-cfin-rp38-per-saham-cair-22-desember",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim CFIN Rp38 per Saham, [Cair] 22 Desember",
@@ -6498,21 +6514,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480519-jasa-marga-rampingkan-struktur-bisnis-lewat-penggabungan-anak-perusahaan"
- },
- {
-  "slug": "sola-jelaskan-dana-ipo-pabrik-xbi-tuban-molor-ke-kuartal-ii-2027",
-  "category": "Aksi Korporasi",
-  "title": "SOLA Jelaskan Dana IPO: Pabrik XBI Tuban [Molor] ke Kuartal II 2027",
-  "deck": "SOLA menjelaskan ke Bursa bahwa pembangunan pabrik anak usahanya, XBI, di Tuban tertunda hingga akhir kuartal II 2027 akibat kendala izin, dengan kelebihan biaya ditanggung kas internal perusahaan.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOLA",
-   "Xolare RCR Energy",
-   "Xolabit Bitumen Industri",
-   "dana IPO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_SOLA_E023A_6f90aad9-ac72-40dd-932d-084617e319d7-20261126180352.pdf",
-  "sourceLabel": "IDX"
  }
 ];

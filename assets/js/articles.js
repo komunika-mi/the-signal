@@ -3,6 +3,43 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-pack-ditunda-ke-11-desember-ojk-minta-klarifikasi-tambahan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PACK Ditunda ke 11 Desember, [OJK] Minta Klarifikasi Tambahan",
+  "deck": "RUPSLB PACK yang semula dijadwalkan 8 Desember ditunda lagi ke 11 Desember 2026 setelah OJK minta tambahan informasi soal rencana right issue dan transaksi afiliasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T09:45:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_PACK_E019_f41d573c-84f6-41ac-a857-2de5cd90d8e0-20261205094536.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PACK",
+  "tags": [
+   "PACK",
+   "RUPSLB",
+   "right issue",
+   "OJK"
+  ],
+  "body": [
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) kembali menunda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang sebelumnya dijadwalkan Selasa, 8 Desember 2026. Ini adalah penundaan kedua, setelah rapat yang semula diumumkan lewat pemanggilan 6 November 2026 sudah sempat diundur melalui pengumuman tertanggal 26 November 2026. RUPSLB kini dijadwalkan ulang pada Jumat, 11 Desember 2026 pukul 10.00 WIB, bertempat di Ruang Kulintang, Ascott Sudirman Jakarta, Ciputra World 2.",
+   "Perseroan menyatakan penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) meminta tambahan informasi dan klarifikasi atas empat rencana besar yang akan dimintakan persetujuan dalam RUPSLB tersebut: rencana perubahan kegiatan usaha, transaksi material, rencana penambahan modal dengan memberikan hak memesan efek terlebih dahulu atau right issue, serta transaksi material dengan pihak afiliasi. Perseroan akan menerbitkan keterbukaan informasi tambahan untuk menjawab permintaan OJK tersebut sebelum rapat digelar. Mata acara rapat sendiri tidak berubah dari yang sudah diumumkan dalam iklan panggilan 6 November 2026.",
+   "Pemegang saham yang berhak hadir dan memberikan suara tetap mengacu pada Daftar Pemegang Saham tertanggal 5 November 2026, sesuai pemanggilan rapat 6 November 2026. Surat kuasa, surat pernyataan independensi, dan suara yang sudah disampaikan lewat sistem eASY.KSEI untuk rapat sebelumnya tetap berlaku dan tidak perlu diulang. Perseroan juga menegaskan tidak akan melakukan pemanggilan ulang, sesuai Pasal 19 ayat (3) POJK Nomor 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan Rapat Umum Pemegang Saham Perusahaan Terbuka."
+  ],
+  "fotoAdegan": "Empty rows of chairs facing an empty podium in a hotel conference ballroom, soft morning light through curtains",
+  "takeaway": "Laporan ini netral bagi fundamental PACK sendiri karena isinya cuma mengubah tanggal rapat, belum ada angka keuangan atau kepemilikan yang berubah, tapi penundaan kedua ini layak dicermati karena menyangkut empat rencana besar sekaligus: perubahan kegiatan usaha, transaksi material, right issue, dan transaksi dengan pihak afiliasi. Pos yang bersentuhan di sini adalah jumlah saham beredar perusahaan ke depan, sebab right issue berarti penerbitan saham baru yang ditawarkan dulu ke pemegang saham lama, dan itu bisa menambah jumlah saham beredar sehingga laba per saham berpotensi terdilusi kalau rencananya berjalan. Permintaan klarifikasi OJK soal transaksi dengan pihak afiliasi juga biasa diperhatikan pasar karena transaksi semacam itu rawan menguntungkan pihak terkait secara tidak wajar bagi pemegang saham minoritas kalau syaratnya tidak transparan. Yang perlu dipantau berikutnya adalah keterbukaan informasi tambahan yang akan diterbitkan perusahaan untuk menjawab OJK, dan apakah RUPSLB yang kini dijadwalkan ulang pada 11 Desember 2026 benar-benar terlaksana atau tertunda lagi.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-05",
+    "acara": "Daftar pemegang saham yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB PACK dijadwalkan ulang, pukul 10.00 WIB"
+   }
+  ]
+ },
+ {
   "slug": "dividen-interim-cfin-rp38-per-saham-cair-22-desember",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim CFIN Rp38 per Saham, [Cair] 22 Desember",

@@ -78,7 +78,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target transaksi Harbolnas dipatok naik dari realisasi Rp36,4 triliun tahun lalu menjadi Rp40 triliun tahun ini, dengan ajakan ke 1.000 sampai 2.000 UMKM untuk ikut berjualan daring. Yang terdampak langsung adalah pelaku UMKM yang diharap mendapat pasar lebih luas, serta konsumen yang disasar lewat diskon belanja akhir tahun. Patut dicermati bahwa promosi belanja online ini dijalankan bersamaan dengan bantuan pangan beras untuk 33,2 juta penerima dan subsidi upah, kombinasi yang menunjukkan pemerintah tidak hanya mengandalkan euforia diskon tapi juga menyokong daya beli lewat bantuan langsung. Yang akan memastikan apakah dorongan ini berhasil adalah realisasi transaksi aktual setelah periode 10-16 Desember selesai, yakni apakah mendekati target Rp40 triliun atau justru tertinggal dari pertumbuhan tahun sebelumnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang",

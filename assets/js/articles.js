@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-perketat-pengawasan-kilang-balikpapan",
+  "category": "Energi",
+  "title": "Pertamina [Perketat] Pengawasan Kilang Balikpapan",
+  "deck": "Pertamina Patra Niaga memperketat pemantauan fasilitas di Kilang Balikpapan setelah situasi darurat di Tank Farm R3, sembari memastikan penyaluran BBM dan stok tetap normal.",
+  "image": "assets/img/pertamina-perketat-pengawasan-kilang-balikpapan.jpg",
+  "date": "5 Desember 2026",
+  "isoDate": "2026-12-05T23:12:08+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482158-pasca-insiden-tank-farm-pertamina-tingkatkan-pemantauan-fasilitas-kilang",
+  "tags": [
+   "pertamina",
+   "kilang balikpapan",
+   "bbm",
+   "keselamatan kerja"
+  ],
+  "body": [
+   "Setelah terjadi situasi darurat di area Tank Farm R3, salah satu fasilitas penyimpanan di Kilang Balikpapan, PT Pertamina Patra Niaga mengumumkan langkah perketatan pengawasan menyeluruh terhadap seluruh area kilang. Langkah ini penting karena Kilang Balikpapan merupakan salah satu fasilitas vital yang menopang pasokan bahan bakar minyak untuk masyarakat di Kalimantan dan sekitarnya.",
+   "Corporate Secretary Pertamina Patra Niaga, Roberth MV Dumatubun, mengatakan perusahaan kini berfokus memastikan seluruh proses operasional mengikuti prosedur keselamatan dan menjaga keandalan fasilitas. Ia menegaskan penyaluran BBM ke masyarakat tetap berjalan dan stok dalam kondisi normal, sembari perusahaan terus berkoordinasi dengan berbagai pihak terkait untuk menjamin keamanan kawasan kilang, menurut keterangannya pada Sabtu (5/12).",
+   "Setelah situasi darurat di Tank Farm R3 berhasil ditangani, Pertamina tetap melakukan pemeriksaan menyeluruh terhadap kondisi fisik fasilitas, termasuk instrumen pengolahan minyak dan sistem distribusi, untuk memastikan semuanya tetap aman digunakan. Perusahaan menyebut keselamatan kerja dan perlindungan fasilitas vital akan menjadi prioritas berkelanjutan ke depan, seiring komitmennya menjaga keandalan distribusi energi."
+  ],
+  "fotoAdegan": "Rows of large cylindrical oil storage tanks at a coastal refinery, technicians in hard hats inspecting pipelines, overcast tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/05/6b143734b7fa7-pasca-terjadinya-situasi-darurat-di-area-tank-farm-r3-kilang-balikpapan-pt-pertamina-patra-niaga-kini-memfokuskan-upaya-pada-penguatan-standar-keselamatan-dan-pemantauan-fasilitas-secara-ketat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Berita ini tidak menjelaskan apa sebenarnya situasi darurat di Tank Farm R3, apakah itu kebakaran, kebocoran, atau gangguan teknis lain, dan hanya menyebut bahwa kondisinya kini sudah ditangani. Yang berubah adalah Pertamina Patra Niaga kini memperketat pemantauan fisik ke seluruh fasilitas kilang, termasuk alat pengolahan minyak dan jalur distribusi. Yang terdampak langsung adalah masyarakat pengguna BBM di Kalimantan yang pasokannya bergantung pada kilang ini, serta pekerja yang beraktivitas di area kilang. Untuk membaca apakah langkah ini sekadar respons rutin pasca insiden kecil atau bagian dari perbaikan standar keselamatan yang lebih besar, publik masih perlu menunggu penjelasan resmi soal penyebab insiden dan hasil investigasi atau audit keselamatan yang biasanya menyertai kejadian semacam ini.",
+  "imageV": "mxao7af8"
+ },
+ {
   "slug": "pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban",
   "category": "Energi",
   "title": "Pertamina: Insiden Tangki Kilang Balikpapan Tak Ada [Korban]",

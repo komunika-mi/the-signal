@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-perketat-pengawasan-kilang-balikpapan",
+  "category": "Energi",
+  "title": "Pertamina [Perketat] Pengawasan Kilang Balikpapan",
+  "deck": "Pertamina Patra Niaga memperketat pemantauan fasilitas di Kilang Balikpapan setelah situasi darurat di Tank Farm R3, sembari memastikan penyaluran BBM dan stok tetap normal.",
+  "date": "5 Desember 2026",
+  "image": "assets/img/pertamina-perketat-pengawasan-kilang-balikpapan.jpg",
+  "imageV": "mxao7af8",
+  "tags": [
+   "pertamina",
+   "kilang balikpapan",
+   "bbm",
+   "keselamatan kerja"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482158-pasca-insiden-tank-farm-pertamina-tingkatkan-pemantauan-fasilitas-kilang"
+ },
+ {
   "slug": "pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban",
   "category": "Energi",
   "title": "Pertamina: Insiden Tangki Kilang Balikpapan Tak Ada [Korban]",
@@ -6499,21 +6516,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480541-pnm-perluas-penyaluran-mekaar-hingga-denpasar-12-juta-nasabah-nikmati-bunga-8"
- },
- {
-  "slug": "public-expose-ptpp-kontrak-baru-turun-11-8-ke-rp13-11-t",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PTPP: [MRA] Rp19 T Efektif, RUPO Lanjutan Desember",
-  "deck": "Laporan hasil public expose PTPP mengungkap MRA restrukturisasi utang Rp19 triliun resmi efektif 21 Oktober, RUPO-RUPSU lanjutan digelar akhir Desember untuk upaya cabut suspensi saham.",
-  "date": "26 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPP",
-   "Public Expose",
-   "MRA",
-   "Suspensi Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_PTPP_E003_92487199-36d1-4a46-b7ac-0e96cf764924-20261126204145.pdf",
-  "sourceLabel": "IDX"
  }
 ];

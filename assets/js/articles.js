@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
+  "category": "Industri",
+  "title": "OECD Soroti Kesiapan [Infrastruktur] Chip Indonesia",
+  "deck": "OECD menilai ekosistem semikonduktor Indonesia masih tahap awal, dengan kontribusi ke PDB di bawah 0,1 persen, dan mendorong perbaikan infrastruktur serta talenta.",
+  "image": "assets/img/oecd-soroti-kesiapan-infrastruktur-chip-indonesia.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T13:48:41+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482238-oecd-soroti-kesiapan-infrastruktur-dan-talenta-pemerintah-perkuat-ekosistem-semikonduktor-nasional",
+  "tags": [
+   "semikonduktor",
+   "OECD",
+   "Airlangga Hartarto",
+   "RPJMN"
+  ],
+  "body": [
+   "Organisation for Economic Co-operation and Development (OECD) meluncurkan laporan evaluasi berjudul Promoting the Development of the Semiconductor Ecosystem in Indonesia di Jakarta, Rabu (25/11). Laporan ini diluncurkan bersama oleh Sekretaris Jenderal OECD Mathias Cormann dan Menteri Koordinator Bidang Perekonomian Airlangga Hartarto, dan menjadi penilaian resmi OECD terhadap kesiapan Indonesia bersaing di industri chip global. Momennya penting karena Indonesia tengah berusaha masuk ke rantai pasok semikonduktor dunia, sementara pasar global sektor ini diproyeksikan menembus US$1 triliun pada 2030.",
+   "Airlangga menyebut ekonomi digital nasional diproyeksikan melonjak dari sekitar US$180 miliar saat ini menjadi US$400 miliar pada 2030, sehingga semikonduktor dinilai sebagai fondasi penting untuk mengejar target itu. Namun laporan OECD menunjukkan jarak yang masih jauh, karena kontribusi nilai tambah industri semikonduktor terhadap Produk Domestik Bruto Indonesia saat ini kurang dari 0,1 persen. OECD mencatat modal yang sudah dimiliki Indonesia antara lain lokasinya yang berdekatan dengan pusat semikonduktor Asia Tenggara, investasi asing yang sudah lama berjalan di Batam dan Jawa Barat, serta status semikonduktor sebagai salah satu prioritas nasional dalam Rencana Pembangunan Jangka Menengah Nasional (RPJMN) 2025-2029.",
+   "Berdasarkan kekuatan itu, OECD merekomendasikan Indonesia memaksimalkan dulu industri assembly, testing, and packaging, yaitu kegiatan merakit dan menguji chip yang sudah berjalan di Batam dan Jawa Barat, sebagai pintu masuk sebelum mengejar hilirisasi yang lebih dalam. Cormann menekankan bahwa kepastian regulasi, kelancaran proses impor, dan jaminan pasokan energi adalah faktor penentu bagi investor chip untuk masuk, dan ia mendorong Indonesia menerbitkan strategi serta komitmen kebijakan yang lebih spesifik agar investasi mengalir. Di sisi lain, OECD juga mengingatkan bahwa kesiapan tenaga kerja terampil serta infrastruktur dasar, terutama pasokan listrik dan air bersih, masih perlu dibenahi seiring rencana peningkatan aktivitas manufaktur.",
+   "Merespons laporan tersebut, pemerintah menyatakan akan mengintegrasikan seluruh rekomendasi OECD ke dalam agenda reformasi ekonomi nasional, menjelang pembahasan lebih lanjut di tingkat komite OECD."
+  ],
+  "fotoAdegan": "Technicians in clean room suits inspecting small electronic chips on an assembly line inside an Indonesian packaging factory, soft industrial lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b1502c05b44c-menko-bidang-perekonomian-airlangga-hartarto-bersama-sekretaris-jenderal-oecd-mathias-cormann_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan evaluasi resmi dari OECD yang memberi angka pembanding: kontribusi industri semikonduktor terhadap total nilai ekonomi nasional masih di bawah 0,1 persen, jauh dari status pemain utama meski sudah masuk rencana pembangunan lima tahun pemerintah periode 2025-2029. Yang terdampak langsung adalah pelaku usaha di Batam dan Jawa Barat yang sudah menjalankan proses merakit dan menguji chip, sebab OECD menyarankan area itu dijadikan pintu masuk lebih dulu ketimbang langsung mengejar pembuatan chip dari nol yang jauh lebih mahal dan rumit. Arahnya tampak menuju pengembangan bertahap, memperkuat yang sudah ada sambil menambal kekurangan listrik, air bersih, dan tenaga kerja terlatih, bukan loncatan langsung ke industri chip kelas atas. Yang akan membuktikan arah ini serius atau sekadar wacana adalah apakah pemerintah benar-benar menerbitkan strategi dan aturan kebijakan yang spesifik seperti diminta OECD, menjelang pembahasan laporan ini di tingkat komite OECD.",
+  "imageV": "mxblyyf6"
+ },
+ {
   "slug": "produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi",
   "category": "Industri",
   "title": "Produk [Hilirisasi] Sawit Jatim Tembus Pasar Arab Saudi",
@@ -83,7 +110,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah ada dua lapis. Pertama, Peraturan Presiden Nomor 42 Tahun 2026 mengubah Dewan Nasional Keuangan Inklusif menjadi Dewan Nasional Keuangan dan Kesejahteraan, artinya tugasnya tidak lagi cuma menghitung berapa orang punya akses ke bank, tapi dikaitkan langsung dengan target menekan kemiskinan dan mendorong pertumbuhan ekonomi. Kedua, pemerintah menyiapkan Rp1,28 triliun, termasuk saldo awal Rp50.000 per rekening, untuk mendorong 25,16 juta warga dari kelompok 40 persen berpendapatan terbawah yang belum punya rekening agar membuka rekening baru, sementara pelajar dan santri didorong lewat jalur program yang berbeda. Arah yang terlihat adalah strategi buka rekening dulu, pakai belakangan, dan gap antara inklusi keuangan umum yang sudah di atas 93 persen pada perempuan dan pemuda dengan inklusi keuangan syariah yang baru 13 persen menunjukkan rekening baru tidak otomatis berarti dipakai aktif. Yang akan menentukan apakah stimulus ini berhasil adalah aturan turunan dari Perpres 42/2026 serta data realisasi berapa banyak dari 25 juta rekening baru itu benar-benar dipakai untuk menabung atau bertransaksi, bukan sekadar menampung saldo awal yang diberikan negara.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",

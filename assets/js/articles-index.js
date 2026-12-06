@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
+  "category": "Industri",
+  "title": "OECD Soroti Kesiapan [Infrastruktur] Chip Indonesia",
+  "deck": "OECD menilai ekosistem semikonduktor Indonesia masih tahap awal, dengan kontribusi ke PDB di bawah 0,1 persen, dan mendorong perbaikan infrastruktur serta talenta.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/oecd-soroti-kesiapan-infrastruktur-chip-indonesia.jpg",
+  "imageV": "mxblyyf6",
+  "tags": [
+   "semikonduktor",
+   "OECD",
+   "Airlangga Hartarto",
+   "RPJMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482238-oecd-soroti-kesiapan-infrastruktur-dan-talenta-pemerintah-perkuat-ekosistem-semikonduktor-nasional"
+ },
+ {
   "slug": "produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi",
   "category": "Industri",
   "title": "Produk [Hilirisasi] Sawit Jatim Tembus Pasar Arab Saudi",
@@ -6494,22 +6511,6 @@ var ARTICLES = [
    "boiler"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-81891415-9b64-4f16-81ad-fa471fa106a9-1/FinancialStatement-2026-III-AMIN.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bnli-pemegang-saham-warkat-wajib-dematerialisasi-sebelum-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "BNLI: Pemegang Saham Warkat Wajib [Dematerialisasi] Sebelum Mei 2030",
-  "deck": "Bank Permata (BNLI) meminta pemegang saham bersertifikat fisik menukar surat kolektif saham ke bentuk elektronik sebelum 6 Mei 2030, sesuai POJK 9/2025.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BNLI",
-   "Bank Permata",
-   "dematerialisasi saham",
-   "POJK 9/2025"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BNLI_E019_671c47b1-60ee-461d-ba11-3535af098948-20261127110753.pdf",
   "sourceLabel": "IDX"
  }
 ];

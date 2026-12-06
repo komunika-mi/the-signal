@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "OttXfr8F7ZU",
+  "title": "Blokade AS Bikin Iran Terancam Kehilangan Pendapatan Minyak",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Iran diperkirakan kehilangan seluruh pendapatan dari ekspor minyak pada akhir Desember 2026 akibat blokade laut yang diberlakukan Amerika Serikat.",
+  "takeaway": "Hilangnya pendapatan minyak Iran berpotensi mengubah pasokan energi global dan ikut memengaruhi pergerakan harga minyak dunia.",
+  "terbit": "2026-12-06T13:20:25+00:00"
+ },
+ {
   "id": "KkrA9ubdSEU",
   "title": "Pemprov Jateng Beri Modal dan Akses Pemasaran untuk UMKM",
   "category": "UMKM",

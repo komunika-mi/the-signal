@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "OttXfr8F7ZU",
+  "title": "Blokade AS Bikin Iran Terancam Kehilangan Pendapatan Minyak",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Iran diperkirakan kehilangan seluruh pendapatan dari ekspor minyak pada akhir Desember 2026 akibat blokade laut yang diberlakukan Amerika Serikat.",
+  "takeaway": "Hilangnya pendapatan minyak Iran berpotensi mengubah pasokan energi global dan ikut memengaruhi pergerakan harga minyak dunia."
+ },
+ {
   "id": "KkrA9ubdSEU",
   "title": "Pemprov Jateng Beri Modal dan Akses Pemasaran untuk UMKM",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Menteri Pertanian Andi Amran Sulaiman meninjau langsung panen komoditas beras basmati di Kabupaten Bekasi, Jawa Barat, sebagai bagian dari pemantauan produksi pangan dalam negeri.",
   "takeaway": "Panen komoditas pangan seperti beras berkaitan erat dengan ketahanan pangan dan stabilitas harga yang relevan bagi pembaca ekonomi."
- },
- {
-  "id": "niyloO50EX8",
-  "title": "Pengiriman Server Nvidia ke Indonesia Tertahan",
-  "category": "Teknologi",
-  "program": "OneNews Update",
-  "summary": "Pengiriman server bertenaga chip Nvidia ke Indonesia dilaporkan tertahan setelah Nvidia meminta mitra manufakturnya menghentikan sementara distribusi ke sejumlah negara Asia.",
-  "takeaway": "Hambatan distribusi chip Nvidia berpotensi memengaruhi rencana investasi teknologi dan pembangunan infrastruktur digital di Indonesia."
  }
 ];

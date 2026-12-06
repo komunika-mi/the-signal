@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan",
+  "category": "Energi",
+  "title": "Pertamina Kirim [32.500] Liter Air Bersih ke Balikpapan",
+  "deck": "Pertamina Patra Niaga mengirim 32.500 liter air bersih dan 200 dus air mineral untuk empat kelurahan sekitar Kilang Balikpapan yang kesulitan air bersih.",
+  "image": "assets/img/pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T23:57:32+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482306-pertamina-patra-niaga-salurkan-bantuan-air-bersih-bagi-warga-balikpapan",
+  "tags": [
+   "Pertamina",
+   "Kilang Balikpapan",
+   "air bersih",
+   "CSR"
+  ],
+  "body": [
+   "Pertamina Patra Niaga menyalurkan bantuan air bersih dan air mineral kepada warga di empat kelurahan yang berada di sekitar area operasional Kilang Balikpapan. Langkah ini diambil karena warga setempat belakangan kesulitan mendapatkan pasokan air bersih dan selama ini harus mengandalkan air hujan untuk kebutuhan sehari-hari. Penyaluran bantuan rampung dilakukan pada 6 Desember 2026.",
+   "Total bantuan mencapai 32.500 liter air bersih yang dibagi sesuai kebutuhan masing-masing wilayah: 12.500 liter untuk Kelurahan Baru Ilir, 7.500 liter untuk Kelurahan Margasari, 7.500 liter untuk Kelurahan Baru Tengah, dan 5.000 liter untuk Kelurahan Karang Jati. Selain air bersih, perusahaan juga membagikan 200 dus air mineral yang dibagi rata, masing-masing 50 dus untuk setiap kelurahan.",
+   "Vice President Corporate Communication Pertamina Patra Niaga, Kitty Andhora, mengatakan perusahaan ingin hadir membantu warga yang kesulitan air bersih, mengingat kebutuhan itu bersifat mendasar bagi kehidupan sehari-hari warga. Ketua RT 15 Kelurahan Karang Jati, Bariman, menyampaikan terima kasih atas bantuan tersebut, yang menurutnya datang setelah terjadinya insiden kebakaran tangki R3 di kilang. Proses penyaluran bantuan dilakukan melalui koordinasi dengan pemerintah kelurahan, ketua RT, dan Lembaga Pemberdayaan Masyarakat setempat agar tepat sasaran.",
+   "Pertamina Patra Niaga menyatakan akan terus memantau kondisi di sekitar area operasional kilang sebagai bagian dari upaya menjaga hubungan baik dengan warga."
+  ],
+  "fotoAdegan": "Water tanker truck parked on a narrow residential street near an oil refinery, workers connecting hoses to fill plastic water containers for residents, overcast sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b1593427e2b9-pertamina-patra-niaga-salurkan-bantuan-air-bersih-bagi-warga-balikpapan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah adalah soal angka dan sasaran: Pertamina Patra Niaga mengirim 32.500 liter air bersih dan 200 dus air mineral, dengan jatah terbesar untuk Kelurahan Baru Ilir karena warganya paling bergantung pada air hujan selama ini. Yang terdampak adalah warga empat kelurahan di lingkar Kilang Balikpapan, termasuk Karang Jati yang menurut ketua RT setempat baru mengalami insiden kebakaran tangki R3. Yang belum jelas adalah apakah kekurangan air bersih ini memang akibat insiden tangki tersebut atau sekadar masalah musim kering yang sudah berlangsung lebih lama, dan perbedaan itu menentukan apakah bantuan kali ini bersifat sekali jalan atau bagian dari tanggung jawab jangka panjang Pertamina ke warga sekitar kilang. Yang perlu dipantau selanjutnya adalah apakah Pertamina mengumumkan solusi air permanen atau penjelasan lanjutan soal kaitan insiden tangki dengan krisis air warga.",
+  "imageV": "mxc3o3h9"
+ },
+ {
+  "slug": "kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism",
+  "category": "Industri",
+  "title": "KEK Industropolis Batang Dorong Ekonomi Lewat [Sport Tourism]",
+  "deck": "Industropolis Run 2026 di KEK Batang diikuti 2.026 pelari, menandai strategi kawasan industri memadukan sport tourism dengan promosi investasi dan UMKM lokal.",
+  "image": "assets/img/kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T23:07:57+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482299-industropolis-run-2026-wadah-sport-tourism-dan-promosi-investasi",
+  "tags": [
+   "KEK Industropolis Batang",
+   "sport tourism",
+   "kawasan industri",
+   "UMKM"
+  ],
+  "body": [
+   "Kawasan Ekonomi Khusus (KEK) Industropolis Batang menggelar Industropolis Run 2026, Minggu (6/12), yang diikuti 2.026 pelari dari berbagai daerah. Ini adalah penyelenggaraan ketiga sejak acara ini dimulai, dan pengelola KEK menyebutnya bukan sekadar ajang olahraga tahunan, melainkan bagian dari strategi memadukan sektor industri dengan wisata olahraga secara berkelanjutan. Buat kawasan yang biasanya identik dengan pabrik dan logistik, acara semacam ini menjadi cara baru menarik perhatian publik sekaligus calon investor.",
+   "Direktur Utama KEK Industropolis Batang, Marfan Trihartiko, mengatakan acara ini merupakan wujud komitmen perusahaan mengoptimalkan potensi sport tourism, yakni memadukan kegiatan olahraga dengan daya tarik wisata di dalam kawasan. Tingginya minat masyarakat terlihat dari kuota tiket yang habis hanya dalam empat jam. Tahun ini panitia menerapkan rute baru yang membawa pelari melewati area industri, perkebunan karet, Bukit Srawung, hingga pemandangan pesisir Laut Jawa.",
+   "Kepala Perwakilan Bank Indonesia Tegal, Bimala, mengapresiasi kenyamanan dan keamanan lintasan yang disediakan panitia. Menurutnya, acara ini punya nilai strategis karena bisa menggerakkan ekonomi lokal lewat pelaku usaha kecil dan menengah di sekitar lokasi. Acara ini juga dinilai berfungsi sebagai sarana promosi investasi di Jawa Tengah melalui program Keris Jateng, singkatan dari Koridor Perdagangan, Investasi, dan Pariwisata Jawa Tengah."
+  ],
+  "fotoAdegan": "Group of runners jogging along a rural road past rubber plantation trees with factory rooftops and hills visible in the background, morning light.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b15878818b68-kawasan-ekonomi-khusus-kek-industropolis-batang-menggelar-industropolis-run-2026-untuk-tahun-ketiga-yang-diikuti-oleh-2026-pelari-dari-berbagai-daerah-minggu-612_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan, melainkan strategi: KEK Industropolis Batang memakai acara lari tahunan sebagai alat memperkenalkan kawasan industrinya ke publik, sekaligus menggerakkan pedagang kecil di sekitarnya. Pihak yang langsung terdampak adalah pelaku usaha kecil di sekitar lintasan, 2.026 peserta lari dari berbagai daerah, dan calon investor yang disasar lewat program promosi investasi Jawa Tengah bernama Keris Jateng. Tiket yang habis dalam empat jam dan fakta acara ini sudah masuk tahun ketiga menunjukkan kawasan ini makin serius menjadikan sport tourism, yaitu olahraga yang digabung dengan daya tarik wisata, sebagai bagian permanen dari citranya, bukan sekadar acara sekali jalan. Yang akan menentukan apakah strategi ini benar-benar menarik investasi baru atau cuma menarik pelari adalah apakah KEK Industropolis Batang nantinya mengumumkan investor atau tenant baru yang menyebut acara ini sebagai salah satu pintu masuknya.",
+  "imageV": "mxc3o3ul"
+ },
+ {
   "slug": "rupslb-rlco-3-desember-2026-direktur-baru-diangkat",
   "category": "Aksi Korporasi",
   "title": "RUPSLB RLCO 3 Desember 2026: [Direktur] Baru Diangkat",
@@ -28,6 +81,32 @@ var ARTICLES = [
   "takeaway": "Laporan ini netral bagi RLCO, karena intinya hanya penambahan satu direktur baru untuk memperkuat jajaran manajemen, tanpa ada direksi atau komisaris yang keluar dan tanpa perubahan pada struktur modal perusahaan. Perubahan semacam ini tidak menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, karena RUPSLB ini mengatur susunan pengurus, bukan jumlah saham beredar atau utang perseroan, meski pelaku pasar tetap mencatatnya karena pergantian atau penambahan direksi bisa memengaruhi arah operasional ke depan. Yang perlu dipantau selanjutnya adalah bagaimana Chanatta Triumnack, yang berlatar belakang farmasi dan manajemen produk kesehatan, berkontribusi pada lini usaha produk kesehatan RLCO, serta publikasi ringkasan risalah RUPSLB yang menurut dokumen ini akan diumumkan terpisah sesuai POJK Nomor 15/POJK.04/2020.",
   "sentimen": "netral",
   "judulIdx": "Perubahan Pengurus"
+ },
+ {
+  "slug": "dirut-bank-bjb-raih-penghargaan-transformasi-digital",
+  "category": "Perbankan",
+  "title": "Dirut bank bjb Raih [Penghargaan] Transformasi Digital",
+  "deck": "Direktur Utama bank bjb Ayi Subarna menerima People of The Year 2026 dari Metro TV atas inovasi digitalisasi akses pembiayaan masyarakat.",
+  "image": "assets/img/dirut-bank-bjb-raih-penghargaan-transformasi-digital.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T21:29:58+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482281-dirut-bank-bjb-raih-people-of-the-year-2026-perkuat-perbankan-digital-inklusif",
+  "tags": [
+   "bank bjb",
+   "Ayi Subarna",
+   "Perbankan Digital",
+   "People of The Year 2026"
+  ],
+  "body": [
+   "Direktur Utama bank bjb, Ayi Subarna, menerima penghargaan People of The Year 2026 dari Metro TV pada 6 Desember 2026, untuk kategori Transformasi Digital, subkategori Digitalisasi Akses Pembiayaan Masyarakat. Penghargaan ini penting dicatat karena menyasar bank pembangunan daerah, segmen perbankan yang selama ini identik dengan layanan konvensional, bukan bank swasta besar yang biasanya lebih dulu dikenal sebagai pelopor digital.",
+   "Ajang yang digelar bertepatan dengan ulang tahun ke-26 Metro TV ini mengklaim penilaiannya tidak sekadar melihat popularitas atau rencana yang belum berjalan, melainkan hasil dan dampak yang sudah terwujud. bank bjb dinilai berdasarkan langkah konkret yang sudah dijalankan dalam memperluas akses keuangan lewat teknologi, bukan sekadar wacana transformasi digital.",
+   "Secara spesifik, penghargaan itu mengapresiasi tiga hal yang sudah dikerjakan bank bjb, yakni pengembangan layanan perbankan melalui aplikasi, proses pengajuan kredit yang bisa dilakukan nasabah secara mandiri, dan perluasan transaksi nontunai. Tujuannya menyederhanakan layanan keuangan, memangkas tahapan birokrasi, serta memperluas akses perbankan hingga ke daerah."
+  ],
+  "fotoAdegan": "A small market vendor completing a mobile banking transaction on a smartphone held at an angle, West Java town, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b156fc72fc15-dirut-bank-bjb-ayi-subarna-raih-people-of-the-year-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturan atau kebijakan, melainkan pengakuan eksternal atas tiga layanan digital yang sudah dijalankan bank bjb, yaitu aplikasi perbankan, pengajuan kredit mandiri lewat ponsel, dan perluasan transaksi tanpa uang tunai. Pihak yang paling terkait adalah nasabah bank bjb di daerah, termasuk pelaku usaha kecil yang selama ini bergantung pada bank pembangunan daerah untuk akses kredit, karena fitur-fitur itu ditujukan memangkas birokrasi dan memperluas jangkauan ke luar kota besar. Arahnya sejalan dengan pola umum bank pembangunan daerah yang berlomba memperkuat layanan digital agar tidak kalah saing dari bank digital dan fintech, tetapi berita ini belum menyebut angka konkret seperti jumlah pengguna aplikasi atau nilai kredit yang sudah disalurkan lewat kanal digital tersebut. Yang masih kurang untuk memastikan seberapa besar dampaknya adalah data kinerja digital banking bank bjb, yang biasanya baru terlihat di laporan keuangan kuartalan atau laporan tahunan 2026 perusahaan.",
+  "imageV": "mxc3o4et"
  },
  {
   "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",

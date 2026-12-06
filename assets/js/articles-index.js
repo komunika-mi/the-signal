@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan",
+  "category": "Energi",
+  "title": "Pertamina Kirim [32.500] Liter Air Bersih ke Balikpapan",
+  "deck": "Pertamina Patra Niaga mengirim 32.500 liter air bersih dan 200 dus air mineral untuk empat kelurahan sekitar Kilang Balikpapan yang kesulitan air bersih.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan.jpg",
+  "imageV": "mxc3o3h9",
+  "tags": [
+   "Pertamina",
+   "Kilang Balikpapan",
+   "air bersih",
+   "CSR"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482306-pertamina-patra-niaga-salurkan-bantuan-air-bersih-bagi-warga-balikpapan"
+ },
+ {
+  "slug": "kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism",
+  "category": "Industri",
+  "title": "KEK Industropolis Batang Dorong Ekonomi Lewat [Sport Tourism]",
+  "deck": "Industropolis Run 2026 di KEK Batang diikuti 2.026 pelari, menandai strategi kawasan industri memadukan sport tourism dengan promosi investasi dan UMKM lokal.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism.jpg",
+  "imageV": "mxc3o3ul",
+  "tags": [
+   "KEK Industropolis Batang",
+   "sport tourism",
+   "kawasan industri",
+   "UMKM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482299-industropolis-run-2026-wadah-sport-tourism-dan-promosi-investasi"
+ },
+ {
   "slug": "rupslb-rlco-3-desember-2026-direktur-baru-diangkat",
   "category": "Aksi Korporasi",
   "title": "RUPSLB RLCO 3 Desember 2026: [Direktur] Baru Diangkat",
@@ -19,6 +53,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261206_RLCO_E036_f71626f9-2024-49f8-b6f9-b1e6caa64d96-20261206225212.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dirut-bank-bjb-raih-penghargaan-transformasi-digital",
+  "category": "Perbankan",
+  "title": "Dirut bank bjb Raih [Penghargaan] Transformasi Digital",
+  "deck": "Direktur Utama bank bjb Ayi Subarna menerima People of The Year 2026 dari Metro TV atas inovasi digitalisasi akses pembiayaan masyarakat.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/dirut-bank-bjb-raih-penghargaan-transformasi-digital.jpg",
+  "imageV": "mxc3o4et",
+  "tags": [
+   "bank bjb",
+   "Ayi Subarna",
+   "Perbankan Digital",
+   "People of The Year 2026"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482281-dirut-bank-bjb-raih-people-of-the-year-2026-perkuat-perbankan-digital-inklusif"
  },
  {
   "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
@@ -6463,54 +6514,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_MANG_E023A_d49b5c58-c280-47ae-99dc-75ae41b8bc6d-20261127135417.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "mesop-mtel-tahap-iii-berakhir-26-67-juta-opsi-kadaluwarsa",
-  "category": "Aksi Korporasi",
-  "title": "MESOP MTEL Tahap III Berakhir, [26,67 Juta] Opsi Kadaluwarsa",
-  "deck": "Opsi saham karyawan dan manajemen Tahap III MTEL berakhir 22 November 2026 tanpa ada opsi yang dieksekusi; 26,67 juta opsi hangus.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTEL",
-   "MESOP",
-   "Mitratel",
-   "opsi saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_MTEL_E019_0bd7575e-4672-4d8f-8c12-076722d2b56d-20261127134006.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-zyrx-penjelasan-tak-ada-info-material-sejak-24-november",
-  "category": "Aksi Korporasi",
-  "title": "UMA ZYRX: [Penjelasan] Tak Ada Info Material Sejak 24 November",
-  "deck": "ZYRX menegaskan ke Bursa tidak ada fakta material baru di balik volatilitas transaksi sahamnya sejak 24 November 2026.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZYRX",
-   "Zyrexindo",
-   "UMA",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_ZYRX_E023A_3b6bdd35-d68d-42bc-ae20-940c1cd6612a-20261127133416.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "karyawan-telkom-tanam-1-000-mangrove-di-pesisir-gresik",
-  "category": "BUMN",
-  "title": "Karyawan Telkom [Tanam] 1.000 Mangrove di Pesisir Gresik",
-  "deck": "Karyawan TelkomGroup lewat program TESA menanam 1.000 bibit mangrove bersama warga Desa Banyuurip, Gresik, sebagai bagian pemulihan ekosistem pesisir Jawa Timur.",
-  "date": "27 November 2026",
-  "image": "assets/img/karyawan-telkom-tanam-1-000-mangrove-di-pesisir-gresik.jpg",
-  "imageV": "mwyl2zs5",
-  "tags": [
-   "Telkom",
-   "Mangrove",
-   "Gresik",
-   "Lingkungan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480619-karyawan-telkom-tanam-1000-mangrove-di-pesisir-gresik-bentuk-jaga-lingkungan"
  }
 ];

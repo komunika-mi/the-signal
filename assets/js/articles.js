@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pnm-perkuat-pendanaan-jaga-bunga-mekaar-8",
+  "category": "UMKM",
+  "title": "PNM Perkuat Pendanaan Jaga Bunga Mekaar [8%]",
+  "deck": "PNM menata ulang sumber pendanaan dari bank, pasar modal, dan pemerintah agar bunga Mekaar yang turun ke 8 persen tetap bisa dipertahankan tanpa mengganggu layanan ke nasabah.",
+  "image": "assets/img/pnm-perkuat-pendanaan-jaga-bunga-mekaar-8.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T08:38:35+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482196-jaga-keberlanjutan-kpps-8-pnm-perkuat-strategi-pendanaan-untuk-dukung-ekonomi",
+  "tags": [
+   "PNM Mekaar",
+   "KPPS",
+   "UMKM",
+   "pembiayaan mikro"
+  ],
+  "body": [
+   "PNM memperkuat strategi pendanaan agar penurunan bunga pembiayaan Mekaar dari 24 persen menjadi 8 persen lewat program Kredit Perempuan Prasejahtera (KPPS) bisa terus berjalan tanpa mengganggu layanan ke nasabah. Langkah ini penting karena menyangkut akses modal bagi jutaan perempuan prasejahtera yang mengandalkan pembiayaan Mekaar untuk menjalankan usaha kecil mereka. Bunga yang jauh lebih ringan membuka peluang lebih besar bagi nasabah untuk mengembangkan usaha sekaligus memperbaiki kondisi ekonomi keluarga.",
+   "Manfaat program ini tidak berhenti pada urusan usaha. Pembiayaan yang lebih murah juga diharapkan membantu nasabah memenuhi kebutuhan rumah tangga, menopang kesejahteraan keluarga, dan menjaga kelangsungan pendidikan anak-anak mereka.",
+   "Di sisi lain, PNM harus memastikan dana tetap tersedia agar penyaluran pembiayaan dan pendampingan usaha tidak terganggu akibat penyesuaian bunga tersebut. Perusahaan mengandalkan tiga sumber utama pendanaan, yakni pinjaman perbankan sekitar 41 persen, instrumen pasar modal seperti obligasi, sukuk, dan Medium Term Notes sekitar 38 persen, serta pinjaman pemerintah melalui Pusat Investasi Pemerintah (PIP) sekitar 21 persen. Besarnya porsi dari perbankan dan pasar modal membuat kondisi pasar keuangan, termasuk pergerakan suku bunga, likuiditas, serta kepercayaan kreditur dan investor, ikut memengaruhi ketersediaan dan biaya dana PNM.",
+   "Direktur Keuangan PNM Sahat Pangabahan Pangaribuan mengatakan, penyesuaian bunga Mekaar menjadi 8 persen merupakan upaya memberi akses pembiayaan yang lebih terjangkau bagi perempuan prasejahtera. Namun begitu, kata dia, PNM juga harus memastikan ketersediaan dan kesinambungan sumber pendanaan agar pelayanan kepada nasabah tetap terjaga."
+  ],
+  "fotoAdegan": "Indonesian woman tending a small home-based food stall with cooking equipment, modest neighborhood street, daytime light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b14b99e33120-jaga-keberlanjutan-kpps-8-pnm-perkuat-strategi-pendanaan-untuk-dukung-ekonomi-keluarga_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah besaran bunga pembiayaan Mekaar, dari 24 persen turun menjadi 8 persen lewat program KPPS, dan ini membuat selisih yang bisa dipakai PNM untuk menutup biaya operasional serta biaya dana jauh lebih sempit dari sebelumnya. Pihak yang kena dampak langsung adalah nasabah perempuan prasejahtera peminjam Mekaar yang kini membayar bunga jauh lebih murah, sekaligus PNM sendiri yang harus memastikan uang untuk disalurkan tetap tersedia. Uang itu didapat PNM dari tiga keran, yaitu pinjaman bank sekitar 41 persen, surat utang yang dijual ke investor seperti obligasi dan sukuk sekitar 38 persen, dan pinjaman pemerintah lewat Pusat Investasi Pemerintah sekitar 21 persen. Karena hampir 80 persen dananya berasal dari bank dan pasar surat utang yang biaya bunganya bisa naik turun mengikuti kondisi pasar, sementara porsi dana pemerintah yang biasanya lebih murah dan stabil hanya seperlima, belum ada di sini angka yang menunjukkan apakah porsi dana pemerintah itu akan ditambah. Yang perlu dipantau adalah laporan keuangan PNM atau keputusan pemerintah berikutnya soal suntikan dana lewat Pusat Investasi Pemerintah, karena itu akan menentukan apakah bunga 8 persen ini bisa bertahan lama atau justru menekan kemampuan PNM menyalurkan pembiayaan baru.",
+  "imageV": "mxbap0e3"
+ },
+ {
   "slug": "pemerintah-siapkan-rp1-28-triliun-untuk-25-juta-warga-tanpa-rekening",
   "category": "Perbankan",
   "title": "Pemerintah Siapkan [Rp1,28 Triliun] untuk 25 Juta Warga Tanpa Rekening",
@@ -29,7 +56,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah ada dua lapis. Pertama, Peraturan Presiden Nomor 42 Tahun 2026 mengubah Dewan Nasional Keuangan Inklusif menjadi Dewan Nasional Keuangan dan Kesejahteraan, artinya tugasnya tidak lagi cuma menghitung berapa orang punya akses ke bank, tapi dikaitkan langsung dengan target menekan kemiskinan dan mendorong pertumbuhan ekonomi. Kedua, pemerintah menyiapkan Rp1,28 triliun, termasuk saldo awal Rp50.000 per rekening, untuk mendorong 25,16 juta warga dari kelompok 40 persen berpendapatan terbawah yang belum punya rekening agar membuka rekening baru, sementara pelajar dan santri didorong lewat jalur program yang berbeda. Arah yang terlihat adalah strategi buka rekening dulu, pakai belakangan, dan gap antara inklusi keuangan umum yang sudah di atas 93 persen pada perempuan dan pemuda dengan inklusi keuangan syariah yang baru 13 persen menunjukkan rekening baru tidak otomatis berarti dipakai aktif. Yang akan menentukan apakah stimulus ini berhasil adalah aturan turunan dari Perpres 42/2026 serta data realisasi berapa banyak dari 25 juta rekening baru itu benar-benar dipakai untuk menabung atau bertransaksi, bukan sekadar menampung saldo awal yang diberikan negara.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",

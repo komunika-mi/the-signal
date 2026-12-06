@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pnm-perkuat-pendanaan-jaga-bunga-mekaar-8",
+  "category": "UMKM",
+  "title": "PNM Perkuat Pendanaan Jaga Bunga Mekaar [8%]",
+  "deck": "PNM menata ulang sumber pendanaan dari bank, pasar modal, dan pemerintah agar bunga Mekaar yang turun ke 8 persen tetap bisa dipertahankan tanpa mengganggu layanan ke nasabah.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/pnm-perkuat-pendanaan-jaga-bunga-mekaar-8.jpg",
+  "imageV": "mxbap0e3",
+  "tags": [
+   "PNM Mekaar",
+   "KPPS",
+   "UMKM",
+   "pembiayaan mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482196-jaga-keberlanjutan-kpps-8-pnm-perkuat-strategi-pendanaan-untuk-dukung-ekonomi"
+ },
+ {
   "slug": "pemerintah-siapkan-rp1-28-triliun-untuk-25-juta-warga-tanpa-rekening",
   "category": "Perbankan",
   "title": "Pemerintah Siapkan [Rp1,28 Triliun] untuk 25 Juta Warga Tanpa Rekening",
@@ -6493,21 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-duga-geo-energy-investama-terlambat-41-hari-kerja-laporkan-akuisisi-golden-eagle-energy",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "public-expose-tcpi-11-desember-registrasi-ditutup-10-desember",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose TCPI 11 Desember: [Registrasi] Ditutup 10 Desember",
-  "deck": "TCPI menjadwalkan Public Expose Tahunan secara daring pada 11 Desember 2026 pukul 14.00 WIB, pendaftaran ditutup 10 Desember 2026 pukul 17.00 WIB.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TCPI",
-   "Public Expose",
-   "Transcoal Pacific",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_TCPI_E003_eb06c225-066a-4e18-bf9b-3d9585043e2f-20261127101631.pdf",
-  "sourceLabel": "IDX"
  }
 ];

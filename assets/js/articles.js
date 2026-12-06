@@ -110,7 +110,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah ada dua lapis. Pertama, Peraturan Presiden Nomor 42 Tahun 2026 mengubah Dewan Nasional Keuangan Inklusif menjadi Dewan Nasional Keuangan dan Kesejahteraan, artinya tugasnya tidak lagi cuma menghitung berapa orang punya akses ke bank, tapi dikaitkan langsung dengan target menekan kemiskinan dan mendorong pertumbuhan ekonomi. Kedua, pemerintah menyiapkan Rp1,28 triliun, termasuk saldo awal Rp50.000 per rekening, untuk mendorong 25,16 juta warga dari kelompok 40 persen berpendapatan terbawah yang belum punya rekening agar membuka rekening baru, sementara pelajar dan santri didorong lewat jalur program yang berbeda. Arah yang terlihat adalah strategi buka rekening dulu, pakai belakangan, dan gap antara inklusi keuangan umum yang sudah di atas 93 persen pada perempuan dan pemuda dengan inklusi keuangan syariah yang baru 13 persen menunjukkan rekening baru tidak otomatis berarti dipakai aktif. Yang akan menentukan apakah stimulus ini berhasil adalah aturan turunan dari Perpres 42/2026 serta data realisasi berapa banyak dari 25 juta rekening baru itu benar-benar dipakai untuk menabung atau bertransaksi, bukan sekadar menampung saldo awal yang diberikan negara.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",

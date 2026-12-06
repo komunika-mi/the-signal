@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi",
+  "category": "Industri",
+  "title": "Produk [Hilirisasi] Sawit Jatim Tembus Pasar Arab Saudi",
+  "deck": "Produk olahan sawit asal Jawa Timur dikirim ke Jeddah, Arab Saudi, awal Desember 2026, sebagai langkah memperluas pasar ekspor ke Timur Tengah.",
+  "image": "assets/img/produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T10:41:11+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482209-hilirisasi-sawit-jatim-produk-olahan-dikirim-ke-jeddah",
+  "tags": [
+   "sawit",
+   "ekspor",
+   "hilirisasi",
+   "arab saudi"
+  ],
+  "body": [
+   "Produk olahan kelapa sawit asal Jawa Timur dikirim ke Jeddah, Arab Saudi, pada 2 Desember 2026. Pengiriman ini dilakukan oleh PT Aku Bisa Indonesia Maju (ABIM) dan menjadi bagian dari upaya memperluas pasar produk turunan sawit Indonesia ke kawasan Timur Tengah. Langkah ini penting karena menunjukkan sawit yang dijual bukan lagi bahan mentah, melainkan produk yang sudah diolah lebih dulu di dalam negeri sebelum diekspor.",
+   "Pengiriman ini berlangsung di tengah upaya mendorong hilirisasi komoditas perkebunan, yakni mengolah bahan mentah menjadi produk bernilai lebih tinggi sebelum dijual ke luar negeri. Produk yang dikirim disebut telah memenuhi persyaratan pasar tujuan, termasuk sertifikasi halal yang menjadi syarat penting untuk masuk ke Arab Saudi. Pengiriman dilakukan lewat jalur laut menuju Pelabuhan Jeddah.",
+   "Marlon Limbong dari bagian Legal Corporate PT ABIM menyebut pengapalan ini sebagai langkah strategis perusahaan untuk memperluas pasar di Timur Tengah, sambil menjaga standar mutu dan kebersihan di setiap tahap produksi hingga distribusi. Perusahaan berharap keberhasilan masuk ke Arab Saudi bisa membuka jalan untuk berdagang dengan negara lain di kawasan tersebut.",
+   "Ekspor produk turunan sawit seperti ini menjadi salah satu upaya memperluas pasar komoditas perkebunan Indonesia sekaligus mendorong nilai tambah dari pengolahan di dalam negeri."
+  ],
+  "fotoAdegan": "Workers stacking palm oil product drums onto wooden pallets inside a warehouse near a busy seaport, daytime light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/06/6b14d72e9eacf-aktivitas-di-pelabuhan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru satu pengiriman konkret: PT ABIM dari Jawa Timur mengekspor produk olahan sawitnya ke Jeddah pada 2 Desember 2026, bukan kebijakan ekspor baru dari pemerintah. Yang terdampak langsung adalah pelaku usaha hilirisasi sawit di Jawa Timur yang mengincar pasar Timur Tengah, serta mitra di Arab Saudi yang mensyaratkan sertifikasi halal. Beritanya tidak menyebut berapa volume atau nilai produk yang dikirim, dan tidak jelas apakah ini pengiriman pertama atau bagian dari rutinitas ekspor yang sudah berjalan. Supaya bisa dibaca apakah ini sinyal tren ekspor sawit olahan Jatim ke Timur Tengah yang membesar atau sekadar transaksi satu kali, perlu dicek data volume ekspor produk sawit Jawa Timur dari Kementerian Perdagangan atau Badan Pusat Statistik pada periode berikutnya.",
+  "imageV": "mxbh3rva"
+ },
+ {
   "slug": "pnm-perkuat-pendanaan-jaga-bunga-mekaar-8",
   "category": "UMKM",
   "title": "PNM Perkuat Pendanaan Jaga Bunga Mekaar [8%]",
@@ -56,7 +83,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah ada dua lapis. Pertama, Peraturan Presiden Nomor 42 Tahun 2026 mengubah Dewan Nasional Keuangan Inklusif menjadi Dewan Nasional Keuangan dan Kesejahteraan, artinya tugasnya tidak lagi cuma menghitung berapa orang punya akses ke bank, tapi dikaitkan langsung dengan target menekan kemiskinan dan mendorong pertumbuhan ekonomi. Kedua, pemerintah menyiapkan Rp1,28 triliun, termasuk saldo awal Rp50.000 per rekening, untuk mendorong 25,16 juta warga dari kelompok 40 persen berpendapatan terbawah yang belum punya rekening agar membuka rekening baru, sementara pelajar dan santri didorong lewat jalur program yang berbeda. Arah yang terlihat adalah strategi buka rekening dulu, pakai belakangan, dan gap antara inklusi keuangan umum yang sudah di atas 93 persen pada perempuan dan pemuda dengan inklusi keuangan syariah yang baru 13 persen menunjukkan rekening baru tidak otomatis berarti dipakai aktif. Yang akan menentukan apakah stimulus ini berhasil adalah aturan turunan dari Perpres 42/2026 serta data realisasi berapa banyak dari 25 juta rekening baru itu benar-benar dipakai untuk menabung atau bertransaksi, bukan sekadar menampung saldo awal yang diberikan negara.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",

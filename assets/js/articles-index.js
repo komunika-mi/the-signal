@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi",
+  "category": "Industri",
+  "title": "Produk [Hilirisasi] Sawit Jatim Tembus Pasar Arab Saudi",
+  "deck": "Produk olahan sawit asal Jawa Timur dikirim ke Jeddah, Arab Saudi, awal Desember 2026, sebagai langkah memperluas pasar ekspor ke Timur Tengah.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi.jpg",
+  "imageV": "mxbh3rva",
+  "tags": [
+   "sawit",
+   "ekspor",
+   "hilirisasi",
+   "arab saudi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482209-hilirisasi-sawit-jatim-produk-olahan-dikirim-ke-jeddah"
+ },
+ {
   "slug": "pnm-perkuat-pendanaan-jaga-bunga-mekaar-8",
   "category": "UMKM",
   "title": "PNM Perkuat Pendanaan Jaga Bunga Mekaar [8%]",
@@ -6494,21 +6511,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BNLI_E019_671c47b1-60ee-461d-ba11-3535af098948-20261127110753.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-duga-geo-energy-terlambat-lapor-akuisisi-golden-eagle",
-  "category": "Energi",
-  "title": "KPPU Duga Geo Energy [Terlambat] Lapor Akuisisi Golden Eagle",
-  "deck": "KPPU menduga PT Geo Energy Investama terlambat 41 hari kerja melaporkan pengambilalihan 58,65 persen saham PT Golden Eagle Energy Tbk; sidang lanjutan dijadwalkan 15 Desember 2026.",
-  "date": "27 November 2026",
-  "image": "assets/img/spbu-bbm.jpg",
-  "tags": [
-   "KPPU",
-   "akuisisi",
-   "Geo Energy Investama",
-   "Golden Eagle Energy"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-duga-geo-energy-investama-terlambat-41-hari-kerja-laporkan-akuisisi-golden-eagle-energy",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  }
 ];

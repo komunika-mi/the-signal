@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-rlco-3-desember-2026-direktur-baru-diangkat",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB RLCO 3 Desember 2026: [Direktur] Baru Diangkat",
+  "deck": "RUPSLB RLCO pada 3 Desember 2026 menyetujui pengangkatan Chanatta Triumnack sebagai direktur baru, tanpa ada direksi atau komisaris yang mundur.",
+  "date": "6 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RLCO",
+   "Perubahan Direksi",
+   "RUPSLB",
+   "Abadi Lestari Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261206_RLCO_E036_f71626f9-2024-49f8-b6f9-b1e6caa64d96-20261206225212.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
   "category": "Industri",
   "title": "OECD Soroti Kesiapan [Infrastruktur] Chip Indonesia",
@@ -6496,21 +6512,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480619-karyawan-telkom-tanam-1000-mangrove-di-pesisir-gresik-bentuk-jaga-lingkungan"
- },
- {
-  "slug": "amin-kuartal-iii-2026-laba-naik-36-7-jadi-rp28-2-miliar",
-  "category": "Aksi Korporasi",
-  "title": "AMIN Kuartal III 2026: [Laba] Naik 36,7% Jadi Rp28,2 Miliar",
-  "deck": "Laba bersih AMIN naik 36,7 persen jadi Rp28,23 miliar meski pendapatan turun, sementara aset dan utang melonjak lebih dari 20 persen.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AMIN",
-   "ATMINDO",
-   "laporan keuangan",
-   "boiler"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-81891415-9b64-4f16-81ad-fa471fa106a9-1/FinancialStatement-2026-III-AMIN.pdf",
-  "sourceLabel": "IDX"
  }
 ];

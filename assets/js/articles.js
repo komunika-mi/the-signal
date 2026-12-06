@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-rlco-3-desember-2026-direktur-baru-diangkat",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB RLCO 3 Desember 2026: [Direktur] Baru Diangkat",
+  "deck": "RUPSLB RLCO pada 3 Desember 2026 menyetujui pengangkatan Chanatta Triumnack sebagai direktur baru, tanpa ada direksi atau komisaris yang mundur.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "6 Desember 2026",
+  "isoDate": "2026-12-06T22:52:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261206_RLCO_E036_f71626f9-2024-49f8-b6f9-b1e6caa64d96-20261206225212.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RLCO",
+  "tags": [
+   "RLCO",
+   "Perubahan Direksi",
+   "RUPSLB",
+   "Abadi Lestari Indonesia"
+  ],
+  "body": [
+   "PT Abadi Lestari Indonesia Tbk (RLCO) mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar secara elektronik melalui eASY.KSEI pada Kamis, 3 Desember 2026. Pada mata acara kedua, RUPSLB menyetujui pengangkatan Chanatta Triumnack sebagai Direktur perseroan untuk masa jabatan lima tahun, terhitung sejak penutupan RUPSLB hingga 3 Desember 2031, sesuai rekomendasi Komite Nominasi dan Remunerasi. Perseroan menegaskan tidak ada anggota direksi maupun dewan komisaris yang mengundurkan diri atau diberhentikan dalam RUPSLB tersebut.",
+   "Dengan penambahan ini, susunan direksi RLCO menjadi: Edwin Pranata sebagai Direktur Utama, Dwiadi Prastian Hadi, Witny Widjaja, dan Ayu Amanda sebagai Direktur, ditambah Chanatta Triumnack sebagai direktur baru. Di jajaran dewan komisaris, Achmad Baiquni tetap menjabat Komisaris Utama, Jenifer Puspitasari Widjaja sebagai Komisaris, dan Syafriandi Armand Saleh sebagai Komisaris Independen. Seluruh anggota komisaris tidak berubah dari susunan sebelumnya.",
+   "Dokumen tersebut juga memuat profil singkat Chanatta Triumnack, warga negara Thailand yang meraih gelar Sarjana Farmasi dari Silpakorn University pada 2011 dan MBA dari Assumption University Bangkok pada 2016. Pengalaman kerjanya meliputi apoteker di Watsons Thailand (2012-2016), Senior Product Manager lalu Country General Manager di Royal Ventures (2016-2019), Senior Group Brand Manager di Siam Health untuk merek SmoothE dan Dentiste (2019-2022), serta General Manager di TS Group (2022-2026). Perseroan menyatakan Chanatta tidak merangkap jabatan lain, tidak memiliki hubungan afiliasi dengan direksi, komisaris, atau pemegang saham utama, dan tidak memiliki saham RLCO. Perseroan akan melaporkan perubahan ini ke Menteri Hukum RI sesuai Pasal 94 ayat 7 UU Nomor 40 Tahun 2007, sementara ringkasan risalah RUPSLB akan diumumkan terpisah sesuai POJK Nomor 15/POJK.04/2020."
+  ],
+  "fotoAdegan": "Workers in white coats sorting dried edible bird's nests on stainless steel trays inside a clean processing facility",
+  "takeaway": "Laporan ini netral bagi RLCO, karena intinya hanya penambahan satu direktur baru untuk memperkuat jajaran manajemen, tanpa ada direksi atau komisaris yang keluar dan tanpa perubahan pada struktur modal perusahaan. Perubahan semacam ini tidak menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, karena RUPSLB ini mengatur susunan pengurus, bukan jumlah saham beredar atau utang perseroan, meski pelaku pasar tetap mencatatnya karena pergantian atau penambahan direksi bisa memengaruhi arah operasional ke depan. Yang perlu dipantau selanjutnya adalah bagaimana Chanatta Triumnack, yang berlatar belakang farmasi dan manajemen produk kesehatan, berkontribusi pada lini usaha produk kesehatan RLCO, serta publikasi ringkasan risalah RUPSLB yang menurut dokumen ini akan diumumkan terpisah sesuai POJK Nomor 15/POJK.04/2020.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
   "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
   "category": "Industri",
   "title": "OECD Soroti Kesiapan [Infrastruktur] Chip Indonesia",

@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah makin banyak transaksi dagang dan investasi Indonesia dengan tujuh negara mitra, termasuk Tiongkok dan Korea Selatan, yang kini bisa langsung dibayar dengan rupiah dan mata uang setempat tanpa singgah ke dolar AS, dan nilainya sudah lebih dari dua kali lipat dalam setahun. Pembayaran lewat kode QR juga makin lazim dipakai turis asing di Indonesia maupun warga Indonesia yang belanja di luar negeri, karena biayanya lebih murah dibanding transfer bank biasa. Yang kena dampak paling langsung adalah eksportir, importir, dan pelaku usaha yang berdagang dengan ketujuh negara mitra itu, serta wisatawan yang sering bepergian ke Thailand, Malaysia, Singapura, Jepang, Korea Selatan, dan Tiongkok. Arahnya terlihat jelas, Bank Indonesia makin serius mengurangi ketergantungan pada dolar AS dalam transaksi dengan mitra dagang utama dan memperbanyak jaring pengaman di luar cadangan devisa, sebagai respons atas gejolak geopolitik yang makin tak menentu. Yang akan menentukan apakah arah ini berlanjut adalah apakah BI menambah lagi negara mitra transaksi mata uang lokal atau memperluas QRIS antarnegara ke pasar baru pada laporan tahun berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
@@ -335,7 +335,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Rapat ini pada dasarnya mengulang skema tahunan menjelang Natal dan Tahun Baru, yaitu operasi pasar dan pengaturan distribusi, yang kali ini digabung dengan agenda digitalisasi pembayaran daerah yang mengangkat Kota Medan sebagai peringkat satu se-Sumatera. Yang terdampak langsung adalah pedagang pasar, petani hortikultura seperti cabai, tomat, dan bawang yang pasokannya rawan rusak karena gudang penyimpanan masih minim, serta pemerintah kabupaten dan kota yang didorong memperluas transaksi elektronik untuk pajak dan retribusi. Pola ini menunjukkan pemerintah masih mengandalkan mitigasi musiman seperti pasar murah dan sidak, sementara perbaikan gudang pangan yang menurut siaran ini sendiri menjadi akar masalah inflasi hortikultura baru berstatus komitmen, belum terealisasi. Yang akan memastikan apakah langkah ini cukup adalah data inflasi Sumatera Utara pada laporan Desember 2026 dan Januari 2027, saat tekanan permintaan Natal dan Tahun Baru benar-benar terjadi.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "uang-primer-adjusted-ri-melambat-ke-4-3-pada-november",
@@ -362,7 +362,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka ini menunjukkan uang primer adjusted, yakni uang tunai yang beredar ditambah simpanan bank di BI yang sudah dikoreksi dari efek insentif likuiditas, tumbuh 4,3 persen dibandingkan setahun lalu, melambat dari 7,0 persen bulan sebelumnya, dengan kenaikan uang kartal 10,8 persen sebagai penopang utama. Pihak yang paling terkait adalah kalangan perbankan, karena uang primer menjadi salah satu indikator dana yang bisa diputar jadi kredit, bukan sesuatu yang langsung dirasakan konsumen. Namun data dua bulan belum cukup untuk memastikan apakah ini awal tren perlambatan likuiditas atau sekadar fluktuasi musiman akhir tahun. Yang masih kurang adalah angka Desember 2026, yang biasanya dirilis BI awal bulan berikutnya, serta data pertumbuhan kredit perbankan periode yang sama untuk melihat apakah perlambatan ini berimbas pada penyaluran pinjaman.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar",
@@ -851,7 +851,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan cadangan devisa ke US$147,9 miliar ini bukan semata hasil surplus dagang, melainkan banyak disumbang oleh penerbitan sukuk dan obligasi global pemerintah, yaitu utang baru dalam dolar yang ditarik dari investor asing. Di saat yang sama, Bank Indonesia juga mengeluarkan valuta asing untuk menahan pelemahan rupiah akibat gejolak pasar global, yang berarti sebagian cadangan ikut terpakai sebagai peredam kejut bulan ini. Pihak yang langsung terdampak adalah pemerintah sendiri, yang kelak harus membayar bunga dan pokok utang baru itu, serta importir dan pelaku usaha yang bergantung pada stabilitas rupiah untuk harga barang impor. Berdasarkan data bulan ini, arus masuk dari penerbitan utang global masih lebih besar daripada arus keluar untuk intervensi rupiah, sehingga skenario cadangan tetap menebal lebih mungkin terjadi dalam jangka pendek, namun itu bisa berbalik cepat jika tekanan global terhadap rupiah menguat. Arah mana yang berlaku akan mulai terlihat dari rilis data cadangan devisa Desember 2026, yang biasanya diumumkan BI pada awal Januari 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "mrat-direksi-jodi-andrea-tambah-17-400-saham-hak-suara-0-44",

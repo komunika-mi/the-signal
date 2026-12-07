@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "mrat-direksi-jodi-andrea-tambah-17-400-saham-hak-suara-0-44",
+  "category": "Aksi Korporasi",
+  "title": "MRAT: Direksi Jodi Andrea [Tambah] 17.400 Saham, Hak Suara 0,44%",
+  "deck": "Direksi Mustika Ratu menambah kepemilikan tidak langsung sebanyak 17.400 saham dalam tiga transaksi awal Desember, hak suaranya naik dari 0,04% menjadi 0,44%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T10:27:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-7732-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MRAT",
+  "tags": [
+   "MRAT",
+   "Mustika Ratu",
+   "kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "Jodi Andrea Suryo Kusumo, anggota Direksi PT Mustika Ratu Tbk (MRAT), melaporkan penambahan kepemilikan saham perusahaan ke Otoritas Jasa Keuangan pada 7 Desember 2026. Penambahan dilakukan secara tidak langsung melalui tiga kali pembelian: 5.900 saham pada 2 Desember dengan harga Rp382 per saham, lalu 4.800 saham dan 6.700 saham pada 4 Desember dengan harga masing-masing Rp380 dan Rp374 per saham. Seluruh transaksi disebutkan bertujuan investasi.",
+   "Total saham yang dibeli dalam tiga transaksi itu 17.400 lembar, membuat kepemilikan Jodi naik dari 169.300 saham menjadi 186.700 saham, atau bertambah 10,28 persen dari kepemilikannya sebelumnya. Akibatnya, hak suaranya di MRAT naik dari 0,04 persen menjadi 0,44 persen dari total saham beredar perusahaan."
+  ],
+  "fotoAdegan": "Workers arranging bottles of traditional herbal beauty products on a packaging line inside a cosmetics factory, soft morning light",
+  "takeaway": "Penilaian kami netral, karena meski direksi menambah saham, porsi yang dibeli masih remah dibanding total saham beredar MRAT, hak suaranya pun tetap di bawah setengah persen setelah transaksi. Pos yang tersentuh di sini adalah hak suara, yaitu persentase kendali seseorang dalam pengambilan keputusan di rapat pemegang saham, dan pelaku pasar memantaunya karena kenaikan hak suara insider dalam jumlah besar bisa menandakan perubahan kendali, meski dalam kasus ini kenaikannya masih sangat kecil secara absolut. Yang perlu dicermati selanjutnya adalah apakah pembelian oleh direksi ini berlanjut pada periode berikutnya, sebab laporan ini hanya mencatat transaksi sampai 4 Desember 2026 tanpa menyebut rencana pembelian lanjutan.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "go-private-igar-buyback-rp1-200-jadwal-bayar-4-tahap-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR: [Buyback] Rp1.200, Jadwal Bayar 4 Tahap ke 2027",
+  "deck": "RUPSLB go private dan delisting IGAR digelar 9 Desember, buyback 155,66 juta saham publik seharga Rp1.200 per saham dibayar empat tahap hingga 2 November 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T10:13:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IGAR",
+  "tags": [
+   "IGAR",
+   "go private",
+   "buyback saham",
+   "delisting"
+  ],
+  "body": [
+   "Champion Pacific Indonesia Tbk (IGAR) menerbitkan tambahan keterbukaan informasi terkait rencana perubahan status dari perusahaan terbuka menjadi perusahaan tertutup dan penghapusan pencatatan saham dari Bursa Efek Indonesia. RUPSLB untuk menyetujui rencana ini dijadwalkan Rabu, 9 Desember 2026 pukul 10.00 WIB di Mitsui House Jakarta, dan juga dapat diikuti secara elektronik melalui sistem eASY.KSEI. Rencana ini menyusul suspensi perdagangan saham IGAR di seluruh pasar BEI yang berlaku sejak 16 Oktober 2026, setelah perseroan mengajukan permohonan delisting dan suspensi ke BEI dan OJK pada 15 Oktober 2026.",
+   "Setelah RUPSLB menyetujui, perseroan akan membeli kembali seluruh saham milik pemegang saham publik, yaitu 155.658.180 saham atau sekitar 16,78 persen dari total saham yang telah ditempatkan dan disetor penuh, dengan harga Rp1.200 per saham. Total nilai pembelian kembali ini sekitar Rp186,8 miliar. PT Equity Sekuritas Indonesia ditunjuk sebagai perusahaan efek yang menjalankan transaksi dan menyalurkan pembayaran kepada pemegang saham publik melalui KSEI. Perseroan menyatakan memiliki dana internal yang cukup untuk membiayai pembelian kembali ini, dengan tambahan dari anak usahanya, PT Avesta Continental Pack, bila diperlukan.",
+   "Pembayaran kepada pemegang saham publik yang mengajukan partisipasi akan dilakukan dalam empat periode dengan tanggal pembayaran masing masing 15 Februari 2027, 14 Mei 2027, 16 Agustus 2027, dan 2 November 2027. Batas akhir pengajuan permohonan oleh pemegang saham publik yang ingin ikut serta adalah 21 Oktober 2027 pukul 16.00 WIB, dan keseluruhan jangka waktu pelaksanaan pembelian kembali saham paling lama 12 bulan sejak keterbukaan informasi pertama diumumkan pada 2 November 2026, yaitu sampai 2 November 2027. Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB ditentukan berdasarkan daftar pemegang saham per 16 November 2026, sehari sebelum pemanggilan resmi RUPSLB pada 17 November 2026."
+  ],
+  "fotoAdegan": "Exterior facade of the Indonesia Stock Exchange tower in Jakarta, pedestrians crossing a wide plaza, overcast daylight.",
+  "takeaway": "Rangkaian pelaporan ini tetap condong negatif bagi pemegang saham publik IGAR, karena mengonfirmasi perseroan akan mengeluarkan sekitar Rp186,8 miliar kas internal untuk menarik 16,78 persen sahamnya dari bursa, bukan untuk membiayai ekspansi usaha. Yang tersentuh adalah posisi kas dan ekuitas perseroan, sebab dana yang biasanya bisa dipakai untuk operasional atau investasi kini dialokasikan membeli saham sendiri, sementara jumlah saham yang beredar di publik akan menyusut habis sehingga likuiditas perdagangan bagi pemegang saham yang belum menjual turut hilang begitu status perseroan berubah jadi tertutup. Yang perlu dipantau adalah hasil persetujuan pemegang saham independen dalam RUPSLB pada 9 Desember 2026, karena rencana go private dan delisting ini bisa batal jika RUPSLB atau OJK tidak memberi persetujuan, dan setelah itu pembayaran tahap pertama kepada pemegang saham publik yang berpartisipasi pada 15 Februari 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "buyback",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan dan atau Informasi Tambahan Keterbukaan Informasi kepada Pemegang Saham dalam Rangka Perubahan StatusPerusahaan Terbuka menjadi Perusahaan Tertutup dan ",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPSLB persetujuan go private dan delisting IGAR"
+   },
+   {
+    "tanggal": "2027-02-15",
+    "acara": "Pembayaran buyback saham publik Periode I"
+   },
+   {
+    "tanggal": "2027-05-14",
+    "acara": "Pembayaran buyback saham publik Periode II"
+   },
+   {
+    "tanggal": "2027-08-16",
+    "acara": "Pembayaran buyback saham publik Periode III"
+   },
+   {
+    "tanggal": "2027-10-21",
+    "acara": "Batas akhir pengajuan permohonan partisipasi buyback"
+   },
+   {
+    "tanggal": "2027-11-02",
+    "acara": "Pembayaran buyback Periode IV, akhir jangka waktu buyback"
+   }
+  ]
+ },
+ {
   "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
   "category": "Aksi Korporasi",
   "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
@@ -7748,8 +7829,8 @@ var ARTICLES = [
  {
   "slug": "akpi-public-expose-4-desember-laba-bersih-naik-ke-rp110-7-miliar",
   "category": "Aksi Korporasi",
-  "title": "AKPI [Public Expose] 4 Desember: Laba Bersih Naik ke Rp110,7 Miliar",
-  "deck": "Materi paparan publik AKPI menunjukkan laba bersih sembilan bulan 2026 melonjak ke Rp110,7 miliar dari Rp3,2 miliar setahun sebelumnya, menjelang paparan publik 4 Desember 2026.",
+  "title": "Public Expose AKPI 4 Desember: [Right Issue] Belum Direncanakan",
+  "deck": "Laporan hasil public expose AKPI 4 Desember 2026 mengungkap manajemen belum berencana right issue, menerapkan hedging alami kurs, dan menghadapi persaingan produk impor murah di film PET.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T15:25:46",
@@ -7758,18 +7839,19 @@ var ARTICLES = [
   "emiten": "AKPI",
   "tags": [
    "AKPI",
-   "Argha Karya Prima",
    "public expose",
-   "kemasan fleksibel"
+   "right issue",
+   "kinerja keuangan"
   ],
   "body": [
-   "PT Argha Karya Prima Industry Tbk (AKPI) akan menggelar paparan publik tahunan pada Jumat, 4 Desember 2026, pukul 16.00 WIB, di Ruang Serbaguna kantor perusahaan di Citeureup, Bogor. Materi yang diserahkan ke Bursa Efek Indonesia menunjukkan penjualan bersih perusahaan produsen kemasan fleksibel ini sampai dengan September 2026 mencapai Rp2.770,9 miliar, naik 24,3 persen dari Rp2.230,0 miliar pada periode sama tahun lalu. Laba bersih melonjak ke Rp110,7 miliar dari hanya Rp3,2 miliar, sementara laba sebelum pajak naik dari Rp11,5 miliar menjadi Rp146,4 miliar. Marjin laba bruto turut membaik dari 10,4 persen menjadi 13,4 persen.",
-   "Dari sisi neraca, total aset AKPI per September 2026 tercatat Rp4.069,4 miliar, naik dari Rp3.637,1 miliar pada akhir 2025, sementara ekuitas bertambah menjadi Rp1.985,8 miliar dari Rp1.776,9 miliar. Rasio lancar perusahaan menguat ke 1,37 kali dari 1,15 kali, sedangkan rasio liabilitas terhadap ekuitas relatif stabil di 1,05 kali. Perusahaan yang memproduksi film kemasan BOPP, BOPET, dan CPP dengan kapasitas total 154.200 ton per tahun ini menjual produknya ke 63 negara di lima kawasan, dengan porsi penjualan domestik dan ekspor yang hampir seimbang. AKPI juga telah membagikan dividen tunai tahun buku 2025 sebesar Rp8,27 per saham pada Juli 2026.",
-   "Untuk tahun 2027, AKPI berencana mengalokasikan belanja modal rutin sebesar US$4 juta hingga US$5 juta untuk pemeliharaan mesin dan peralatan. Perusahaan juga melanjutkan persiapan ekspansi lini produksi BOPET berkapasitas 62.000 ton per tahun dengan estimasi investasi sekitar US$100 juta, termasuk penyiapan sumber pendanaannya. Selain itu, AKPI berencana memperluas pemasaran produk premium serta mencari sumber bahan baku dari luar negeri untuk mendapatkan harga yang lebih kompetitif dan pasokan yang lebih terjamin."
+   "PT Argha Karya Prima Industry Tbk (AKPI) melaporkan ke Bursa Efek Indonesia hasil pelaksanaan public expose tahunan yang digelar Jumat, 4 Desember 2026, di kantor perusahaan, Citeureup, Bogor, dengan empat peserta di luar manajemen dan karyawan perusahaan. Dalam sesi tanya jawab, manajemen menegaskan saat ini tidak ada rencana melakukan right issue, yaitu penerbitan saham baru yang ditawarkan ke pemegang saham lama, karena menurut manajemen minat investor publik saat ini lebih tertuju ke sektor emas, perbankan, dan pertambangan yang membagikan dividen lebih besar.",
+   "Manajemen juga menjelaskan perusahaan menerapkan natural hedging, yaitu menyeimbangkan pinjaman dalam dolar Amerika Serikat dan rupiah sesuai porsi penjualan ekspor dan domestik yang masing-masing sekitar 50 persen, sehingga fluktuasi kurs tidak banyak mengganggu biaya produksi maupun harga jual yang disesuaikan setiap minggu. Soal risiko, manajemen mengakui pasar domestik berpotensi stagnan tahun depan dan produk film PET impor dari Tiongkok dan Thailand masuk dengan harga dumping, namun penjualan ekspor yang mencapai sekitar separuh total penjualan dinilai bisa menjadi penyeimbang. Pasokan bahan baku juga dinilai aman karena bisa dialihkan ke pemasok lain di Tiongkok, Korea, dan Thailand jika terjadi gangguan geopolitik seperti konflik di Timur Tengah.",
+   "Kinerja keuangan yang dipaparkan dalam materi public expose sebelumnya masih berlaku. Penjualan bersih AKPI sampai September 2026 mencapai Rp2.770,9 miliar, naik 24,3 persen dari Rp2.230,0 miliar pada periode sama tahun lalu, sementara laba bersih melonjak ke Rp110,7 miliar dari hanya Rp3,2 miliar. Ekuitas perusahaan bertambah menjadi Rp1.985,8 miliar dari Rp1.776,9 miliar pada akhir 2025, dengan rasio liabilitas terhadap ekuitas relatif stabil di 1,05 kali. AKPI juga telah membagikan dividen tunai tahun buku 2025 sebesar Rp8,27 per saham pada Juli 2026.",
+   "Untuk tahun 2027, AKPI tetap berencana mengalokasikan belanja modal rutin sebesar US$4 juta hingga US$5 juta untuk pemeliharaan mesin, serta melanjutkan persiapan ekspansi lini produksi BOPET berkapasitas 62.000 ton per tahun dengan estimasi investasi sekitar US$100 juta. Dengan konfirmasi dari sesi tanya jawab bahwa right issue tidak termasuk opsi yang dipertimbangkan, sumber pendanaan ekspansi besar ini masih menjadi pertanyaan terbuka."
   ],
   "fotoAdegan": "Factory workers inspecting large rolls of clear plastic packaging film on an industrial production line, bright factory lighting.",
-  "takeaway": "Kinerja operasional AKPI jelas positif tahun ini, dengan laba bersih sembilan bulan 2026 melonjak jauh dari periode yang sama tahun lalu dan marjin laba bruto ikut membaik, meski labanya masih berangkat dari basis yang sangat kecil setelah perusahaan ini sempat merugi pada 2023. Yang perlu diperhatikan investor adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi bantalan kalau bisnis memburuk, yang naik dari Rp1.776,9 miliar menjadi Rp1.985,8 miliar berkat tambahan laba ditahan. Rasio utang terhadap ekuitas sendiri masih di level 1,05 kali, sehingga perusahaan tetap cukup bergantung pada utang untuk membiayai asetnya, apalagi rencana ekspansi lini BOPET senilai sekitar US$100 juta masih menunggu penyiapan pendanaan. Yang perlu dipantau berikutnya adalah hasil paparan publik pada 4 Desember 2026, terutama kejelasan sumber dana ekspansi BOPET tersebut dan apakah tren kenaikan laba ini bisa berlanjut sampai laporan keuangan penuh tahun 2026 terbit.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil public expose ini netral bagi AKPI: tidak ada angka keuangan baru, tetapi kepastian manajemen bahwa right issue belum direncanakan berarti tidak ada ancaman dilusi jumlah saham beredar dalam waktu dekat, sementara penerapan natural hedging, yaitu menyeimbangkan pinjaman dalam dolar dan rupiah sesuai porsi ekspor dan domestik yang masing-masing sekitar separuh, membuat beban bunga dan biaya produksi perusahaan relatif tidak terganggu oleh gejolak kurs. Pos yang tersentuh adalah jumlah saham beredar dan beban bunga, dua hal yang diawasi investor karena masing-masing menentukan potensi dilusi laba per saham dan besar beban keuangan perusahaan ke depan. Manajemen juga mengakui pasar domestik berpotensi stagnan tahun depan dan produk film PET impor dari Tiongkok dan Thailand masuk dengan harga dumping, meski penjualan ekspor yang mencapai sekitar separuh total penjualan dinilai bisa menjadi penyeimbang. Yang perlu dipantau berikutnya adalah laporan keuangan audit penuh tahun 2026 serta kejelasan sumber pendanaan untuk ekspansi lini BOPET senilai sekitar US$100 juta, yang menurut sesi tanya jawab ini tidak akan ditutup lewat right issue.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -7777,7 +7859,16 @@ var ARTICLES = [
     "tanggal": "2026-12-04",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 AKPI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T10:29:15",
+    "ringkas": "Hasil public expose AKPI: manajemen tegaskan tidak ada rencana right issue, jelaskan hedging alami dan strategi hadapi produk impor murah film PET.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AKPI_E003_ac016840-cd96-4473-8a74-42553cb37799-20261207102916.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-07T10:29:15"
  },
  {
   "slug": "dividen-interim-bnga-rp53-59-per-saham-cair-16-desember",
@@ -10150,8 +10241,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-sgro-3-desember-laba-bersih-naik-9-ke-rp951-miliar",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik SGRO 3 Desember: [Laba Bersih] Naik 9% ke Rp951 Miliar",
-  "deck": "SGRO menjadwalkan paparan publik tahunan 3 Desember 2026, memuat laba bersih 9M26 naik 9% menjadi Rp951 miliar dan rasio utang yang turun tajam.",
+  "title": "Paparan Publik SGRO 3 Desember: [Capex] 2026 Capai Rp600 Miliar",
+  "deck": "Paparan publik SGRO 3 Desember dihadiri 70 investor dan media. Manajemen pastikan capex 2026 naik ke sekitar Rp600 miliar dari Rp380 miliar, sejalan sinergi dengan POSCO International.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T14:57:00",
@@ -10161,17 +10252,18 @@ var ARTICLES = [
   "tags": [
    "SGRO",
    "Paparan Publik",
-   "Prime Agri Resources",
-   "Kinerja Keuangan"
+   "Capex",
+   "CPO"
   ],
   "body": [
-   "PT Prime Agri Resources Tbk (SGRO), nama baru dari Sampoerna Agro setelah RUPS Luar Biasa 13 Januari 2026, menyampaikan materi Paparan Publik Tahunan 2026 ke Bursa Efek Indonesia. Acara akan berlangsung Kamis, 3 Desember 2026, pukul 10.00 WIB di Sudirman Hall, Sequis Tower Lantai 2, Jalan Jenderal Sudirman Kav. 71, Jakarta Selatan. Surat pemberitahuan ditandatangani Corporate Secretary M. Arif Widjaksono, merujuk pada rencana yang sudah disampaikan lewat surat tanggal 19 November 2026.",
-   "Materi yang dilampirkan memuat kinerja sembilan bulan pertama 2026. Laba bersih tercatat Rp951 miliar, naik 9 persen dibandingkan periode yang sama tahun lalu, didorong kenaikan harga jual rata-rata CPO dan inti sawit (PK) serta volume penjualan CPO. Pendapatan naik 8 persen menjadi Rp5,0 triliun, dengan pendapatan dari CPO dan dari PK masing-masing tumbuh 9 persen. Dari sisi neraca, total aset Rp9,06 triliun turun 15 persen dari periode sebanding tahun lalu, sementara kas melonjak 74 persen menjadi Rp1,54 triliun. Rasio utang berbunga terhadap ekuitas turun menjadi 18 persen pada September 2026, jauh dari 105 persen pada akhir 2019, hasil dari strategi penataan ulang jadwal utang yang dijalankan sejak 2020.",
-   "Dari sisi operasional, produksi tandan buah segar (TBS) relatif stabil. Produksi dari kebun plasma dan pihak ketiga naik 13 persen, sementara produksi dari kebun inti turun 7 persen akibat program peremajaan tanaman. Produksi CPO naik 1 persen dengan tingkat ekstraksi minyak (OER) membaik ke 21,0 persen dari 20,8 persen. Perseroan juga mencatat lebih dari 25.000 hektare lahan telah diremajakan dalam lima tahun terakhir. Materi ini juga menyinggung masuknya AGPA Pte Ltd, anak usaha POSCO International, yang membeli 65,721 persen saham perseroan dari Twinwood Family Holdings (Grup Sampoerna) pada 2025, yang kemudian diikuti perubahan nama perseroan pada awal 2026."
+   "PT Prime Agri Resources Tbk (SGRO) melaporkan ke Bursa Efek Indonesia bahwa Paparan Publik Tahunan 2026 telah berlangsung sesuai jadwal pada Kamis, 3 Desember 2026, di Sudirman Hall, Sequis Tower, Jakarta Selatan, dan dihadiri 70 investor serta media. Direktur Utama Heri Harjanto dan Direktur Keuangan Kim Bang Hyun memaparkan materi yang sama dengan yang sudah disampaikan ke bursa pada 30 November 2026, dilanjutkan sesi tanya jawab.",
+   "Dalam sesi tanya jawab, manajemen mengungkapkan belanja modal (capex) 2026 dianggarkan Rp600 miliar hingga Rp800 miliar, dengan realisasi hingga September 2026 sudah melampaui Rp400 miliar dan diperkirakan mencapai sekitar Rp600 miliar sampai akhir tahun. Angka ini naik signifikan dari realisasi 2025 yang sebesar Rp380 miliar, didorong sinergi dengan POSCO International yang masuk sebagai pemegang saham mayoritas sejak 2025. Dari komposisi, 56 persen capex dialokasikan untuk infrastruktur dan aset tetap, sisanya 44 persen untuk aset perkebunan.",
+   "Soal dividen dari laba 2026, Direktur Keuangan Kim Bang Hyun menyatakan besarannya akan disesuaikan dengan kebutuhan belanja modal dan pembayaran utang di 2027, serta kondisi harga CPO global, tanpa memastikan rasio pembayaran akan sama dengan tahun-tahun sebelumnya. Manajemen menyebut harga CPO sampai September 2026 masih baik, dengan pasokan yang berpotensi tertekan akibat fenomena Super El Nino, sementara permintaan musiman menjelang Ramadan dan Tahun Baru Imlek 2027 diperkirakan menopang harga. Perseroan juga menyebut regulasi deforestasi Uni Eropa (EUDR) dan rencana tata kelola ekspor lewat Danantara Sumberdaya Indonesia (DSI) tidak berdampak material karena seluruh penjualan CPO SGRO ditujukan untuk pasar domestik.",
+   "Materi yang dipaparkan tetap mengacu pada kinerja sembilan bulan pertama 2026 yang sebelumnya disampaikan ke bursa: laba bersih Rp951 miliar, naik 9 persen dibandingkan periode sama tahun lalu, dengan pendapatan naik 8 persen menjadi Rp5,0 triliun. Rasio utang berbunga terhadap ekuitas tercatat 18 persen pada September 2026, jauh dari 105 persen pada akhir 2019, sementara kas melonjak 74 persen menjadi Rp1,54 triliun."
   ],
   "fotoAdegan": "Workers loading palm fruit bunches onto a truck at a Sumatran plantation under an overcast tropical sky",
-  "takeaway": "Materi ini condong positif bagi SGRO, karena laba bersih dan pendapatan sama-sama naik di atas 8 persen sementara rasio utang terhadap ekuitas turun tajam dari 105 persen pada 2019 menjadi 18 persen pada September 2026. Pos yang tersentuh adalah struktur modal dan arus kas: rasio utang yang rendah berarti perseroan tidak terlalu bergantung pada pinjaman sehingga lebih tahan kalau harga sawit turun atau bunga bank naik, sementara kas yang melonjak 74 persen memberi ruang lebih untuk membiayai operasional atau membayar utang jatuh tempo tanpa perlu pinjaman baru. Ekuitas sendiri yang justru turun 12 persen dibanding tahun lalu patut dicermati, meski masih jauh lebih besar dari total liabilitas. Yang perlu dipantau berikutnya adalah paparan publik itu sendiri pada 3 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci rencana ke depan pasca masuknya pemegang saham baru POSCO International.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini condong netral bagi SGRO: tidak ada keputusan finansial baru, hanya konfirmasi bahwa paparan publik berjalan sesuai rencana ditambah penjelasan manajemen yang menambah kejelasan sekaligus ketidakpastian. Pos yang tersentuh adalah belanja modal dan arus kas: capex 2026 yang naik ke sekitar Rp600 miliar dari Rp380 miliar tahun lalu berarti perseroan menggelontorkan lebih banyak dana untuk peremajaan lahan dan infrastruktur, yang bisa menekan kas jangka pendek tapi berpotensi menaikkan produksi dan laba di masa depan. Sebaliknya, jawaban manajemen bahwa dividen dari laba 2026 akan disesuaikan dengan kebutuhan belanja modal dan utang di 2027 berarti investor belum bisa memastikan apakah rasio pembagian dividen akan setinggi tahun-tahun sebelumnya. Yang perlu dipantau berikutnya adalah pengumuman anggaran dan target produksi 2027 yang menurut manajemen baru akan disampaikan setelah ditetapkan, serta keputusan dividen dari laba 2026 yang biasanya baru diumumkan lewat RUPS tahunan tahun depan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -10179,7 +10271,16 @@ var ARTICLES = [
     "tanggal": "2026-12-03",
     "acara": "Paparan publik tahunan SGRO di Sudirman Hall, Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T10:36:32",
+    "ringkas": "Pubex SGRO 3 Desember dihadiri 70 investor; capex 2026 naik ke sekitar Rp600 miliar dari Rp380 miliar, dividen 2026 tunggu kebutuhan 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_SGRO_E003_63ad105a-6b9d-4ac9-8537-0c2253939c66-20261207103634.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-07T10:36:32"
  },
  {
   "slug": "mesop-arto-tahap-i-ii-89-9-juta-opsi-rp2-150-mulai-7-des",

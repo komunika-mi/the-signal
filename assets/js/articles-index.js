@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "mrat-direksi-jodi-andrea-tambah-17-400-saham-hak-suara-0-44",
+  "category": "Aksi Korporasi",
+  "title": "MRAT: Direksi Jodi Andrea [Tambah] 17.400 Saham, Hak Suara 0,44%",
+  "deck": "Direksi Mustika Ratu menambah kepemilikan tidak langsung sebanyak 17.400 saham dalam tiga transaksi awal Desember, hak suaranya naik dari 0,04% menjadi 0,44%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MRAT",
+   "Mustika Ratu",
+   "kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-7732-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "go-private-igar-buyback-rp1-200-jadwal-bayar-4-tahap-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Go Private IGAR: [Buyback] Rp1.200, Jadwal Bayar 4 Tahap ke 2027",
+  "deck": "RUPSLB go private dan delisting IGAR digelar 9 Desember, buyback 155,66 juta saham publik seharga Rp1.200 per saham dibayar empat tahap hingga 2 November 2027.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IGAR",
+   "go private",
+   "buyback saham",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
   "category": "Aksi Korporasi",
   "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
@@ -4019,15 +4051,15 @@ var ARTICLES = [
  {
   "slug": "akpi-public-expose-4-desember-laba-bersih-naik-ke-rp110-7-miliar",
   "category": "Aksi Korporasi",
-  "title": "AKPI [Public Expose] 4 Desember: Laba Bersih Naik ke Rp110,7 Miliar",
-  "deck": "Materi paparan publik AKPI menunjukkan laba bersih sembilan bulan 2026 melonjak ke Rp110,7 miliar dari Rp3,2 miliar setahun sebelumnya, menjelang paparan publik 4 Desember 2026.",
+  "title": "Public Expose AKPI 4 Desember: [Right Issue] Belum Direncanakan",
+  "deck": "Laporan hasil public expose AKPI 4 Desember 2026 mengungkap manajemen belum berencana right issue, menerapkan hedging alami kurs, dan menghadapi persaingan produk impor murah di film PET.",
   "date": "1 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "AKPI",
-   "Argha Karya Prima",
    "public expose",
-   "kemasan fleksibel"
+   "right issue",
+   "kinerja keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AKPI_E003_5f9609eb-4592-4591-a5f4-5b8fd3afedb0-20261201152548.pdf",
   "sourceLabel": "IDX"
@@ -5233,15 +5265,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-sgro-3-desember-laba-bersih-naik-9-ke-rp951-miliar",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik SGRO 3 Desember: [Laba Bersih] Naik 9% ke Rp951 Miliar",
-  "deck": "SGRO menjadwalkan paparan publik tahunan 3 Desember 2026, memuat laba bersih 9M26 naik 9% menjadi Rp951 miliar dan rasio utang yang turun tajam.",
+  "title": "Paparan Publik SGRO 3 Desember: [Capex] 2026 Capai Rp600 Miliar",
+  "deck": "Paparan publik SGRO 3 Desember dihadiri 70 investor dan media. Manajemen pastikan capex 2026 naik ke sekitar Rp600 miliar dari Rp380 miliar, sejalan sinergi dengan POSCO International.",
   "date": "30 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SGRO",
    "Paparan Publik",
-   "Prime Agri Resources",
-   "Kinerja Keuangan"
+   "Capex",
+   "CPO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
   "sourceLabel": "IDX"
@@ -6480,38 +6512,6 @@ var ARTICLES = [
    "Bursa Efek Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_MDLN_E023A_ae244d48-414e-4731-8ea1-1cbaa67f1fe0-20261127144357.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penggabungan-brins-jasindo-jrp-bbri-25-nov-disepakati-wajar",
-  "category": "Aksi Korporasi",
-  "title": "Penggabungan BRINS-Jasindo-JRP BBRI 25 Nov: [Disepakati] Wajar",
-  "deck": "BRINS, anak usaha 90% milik BBRI, akan bergabung ke Jasindo bersama JRP sebagai bagian program konsolidasi asuransi BUMN oleh Danantara.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBRI",
-   "BRINS",
-   "Jasindo",
-   "Danantara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BBRI_E025A_706eb596-fd35-4898-8269-b6076b773345-20261127143320.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-trin-8-desember-batal-agenda-baru-menyusul",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TRIN 8 Desember: [Batal], Agenda Baru Menyusul",
-  "deck": "TRIN membatalkan panggilan RUPSLB yang sedianya digelar 8 Desember 2026 untuk menambah agenda rapat, jadwal baru belum ditentukan.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRIN",
-   "RUPSLB",
-   "Triniti Properti",
-   "jadwal rapat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_TRIN_E019_0e0027cd-64bb-4afb-b319-f53dc7301612-20261127142313.pdf",
   "sourceLabel": "IDX"
  }
 ];

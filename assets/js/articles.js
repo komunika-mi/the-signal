@@ -3,6 +3,174 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi Foods UNVR ke McCormick Rp20,5 Triliun: [Premium] 4,75%",
+  "deck": "Unilever Indonesia merinci ke Bursa bahwa harga jual bisnis Foods ke McCormick senilai Rp20,5 triliun adalah premi 4,75% di atas nilai wajar, dengan RUPS pada 29 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T19:43:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_UNVR_E023A_e381c800-504c-45e3-90e8-6d80f7495ee4-20261207194331.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNVR",
+  "tags": [
+   "UNVR",
+   "Unilever Indonesia",
+   "McCormick",
+   "transaksi material"
+  ],
+  "body": [
+   "Unilever Indonesia menjelaskan kepada Bursa Efek Indonesia bahwa harga penjualan bisnis Makanan ke PT McCormick Foods Indonesia sebesar Rp20,5 triliun, belum termasuk PPN, ditetapkan dengan premi sekitar 4,75 persen di atas nilai pasar hasil penilaian independen. Nilai pasar itu dihitung oleh KJPP Suwendho Rinaldy dan Rekan sebesar Rp19,570 triliun per 30 September 2026, dengan menggabungkan tiga metode penilaian: arus kas yang didiskontokan berbobot 60 persen, kapitalisasi laba lebih berbobot 30 persen, dan pembanding perusahaan tercatat berbobot 10 persen. Sebelum dipotong diskon ketidaklikuidan sebesar 20 persen, nilai indikatifnya mencapai Rp24,463 triliun.",
+   "Perusahaan juga membuka angka pro forma keuangannya per 30 September 2026. Penjualan neto akan turun dari Rp25,75 triliun menjadi Rp19,51 triliun setelah bisnis Makanan dilepas, dan laba bruto turun dari Rp11,62 triliun menjadi Rp8,74 triliun. Namun secara akuntansi, laba usaha justru melonjak dari Rp4,09 triliun menjadi Rp20,87 triliun karena masuknya estimasi keuntungan pelepasan aset sebesar kurang lebih Rp18,22 triliun sebelum pajak, dengan beban pajak atas keuntungan itu diperkirakan Rp3,71 triliun. Aset yang dialihkan ke McCormick mencakup aset tetap Rp1,461 triliun, persediaan Rp670 miliar, goodwill Rp61,9 miliar, dan aset tak berwujud Rp50 miliar, termasuk tanah pabrik Cikarang seluas 67.130 meter persegi (HGB No. 76 dan No. 80) yang hak guna bangunannya akan beralih ke McCormick begitu transaksi selesai.",
+   "Bisnis Buavita dan Lipton Ready-to-Drink dipastikan tetap berada di Unilever Indonesia dan tidak termasuk dalam penjualan ini, dengan kinerja penjualan kategori minuman tersebut tumbuh 15,9 persen secara tahunan hingga September 2026. Perusahaan menegaskan transaksi ini bukan transaksi afiliasi maupun benturan kepentingan, karena McCormick Foods Indonesia dimiliki penuh oleh McCormick & Company melalui dua entitas Belanda dan tidak ada rangkap jabatan direksi atau komisaris antara kedua pihak. RUPS untuk meminta persetujuan pemegang saham dijadwalkan 29 Januari 2027, dan transaksi diperkirakan selesai pada pertengahan 2027. Perusahaan belum mengambil keputusan soal penggunaan dana hasil transaksi, termasuk kemungkinan pembelian kembali saham atau saham treasuri, dan akan mengumumkannya terpisah setelah ada keputusan final."
+  ],
+  "fotoAdegan": "Workers inspecting packaged food products on a factory conveyor belt inside an industrial food plant in Indonesia",
+  "takeaway": "Laporan ini condong positif bagi Unilever Indonesia, karena harga jual Rp20,5 triliun berada di atas nilai wajar independen dengan premi 4,75 persen, dan perusahaan menyatakan prosesnya bebas benturan kepentingan maupun tekanan likuiditas, sehingga terlihat sebagai langkah portofolio yang terukur, bukan pelepasan aset karena kesulitan keuangan. Yang tersentuh adalah laba perusahaan, karena keuntungan pelepasan sekitar Rp18,2 triliun sebelum pajak akan tercatat sebagai laba satu kali yang membuat laba usaha pro forma melonjak tajam, bukan cerminan kinerja operasional yang berulang, sementara pendapatan rutin justru mengecil karena bisnis Makanan dilepas. Investor perlu memisahkan lonjakan laba akuntansi akibat penjualan aset ini dari kemampuan perusahaan menghasilkan laba dari operasi sehari-hari. Yang perlu dipantau berikutnya adalah hasil RUPS pada 29 Januari 2027 yang menentukan apakah pemegang saham menyetujui transaksi ini, serta keputusan lanjutan soal penggunaan dana hasil penjualan yang belum diumumkan perusahaan.",
+  "sentimen": "positif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-29",
+    "acara": "RUPS persetujuan penjualan bisnis Makanan ke McCormick"
+   }
+  ]
+ },
+ {
+  "slug": "inkp-obligasi-dan-sukuk-rp585-miliar-delisting-8-desember",
+  "category": "Aksi Korporasi",
+  "title": "INKP: Obligasi dan Sukuk Rp585 Miliar [Delisting] 8 Desember",
+  "deck": "Obligasi Seri C senilai Rp338,34 miliar dan sukuk mudharabah Seri C senilai Rp247,09 miliar milik INKP dihapus dari perdagangan BEI mulai 8 Desember 2026 karena jatuh tempo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T19:25:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INKP_B012_95476c2b-fc25-42ed-9588-6d74510c9f3f-20261207192510.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk mudharabah",
+   "jatuh tempo"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa dua instrumen utang milik Indah Kiat Pulp & Paper (INKP) resmi dihapus dari pencatatan dan tidak dapat diperdagangkan lagi mulai 8 Desember 2026 karena telah jatuh tempo. Dua instrumen itu adalah Obligasi Berkelanjutan II Indah Kiat Pulp & Paper Tahap II Tahun 2021 Seri C berkode INKP02CCN2 senilai Rp338,34 miliar dengan bunga tetap 9,25 persen per tahun, dan Sukuk Mudharabah Berkelanjutan I Indah Kiat Pulp & Paper Tahap II Tahun 2021 Seri C berkode SMINKP01CCN2 senilai Rp247,09 miliar dengan indikasi bagi hasil setara 9,25 persen per tahun. Totalnya sekitar Rp585,43 miliar yang harus dilunasi perusahaan kepada pemegang obligasi dan sukuk.",
+   "Kedua seri ini diterbitkan pada 8 Desember 2021 sebagai bagian dari penawaran umum berkelanjutan dengan jangka waktu lima tahun, sehingga jatuh tempo persis pada 8 Desember 2026. Pembayaran pokok dilakukan sekaligus (bullet payment) sebesar 100 persen dari nilai pokok pada tanggal jatuh tempo, bukan dicicil. Obligasi dan sukuk ini tidak dijamin dengan aset khusus milik perseroan, melainkan dijamin secara pari passu oleh seluruh kekayaan perseroan bersama kreditor lain yang tidak dijamin khusus, dengan PT Bank KB Bukopin Tbk sebagai wali amanat. Sebelumnya Pefindo memberi peringkat idA+ untuk obligasi dan idA+(sy) untuk sukuk ini.",
+   "Seri C merupakan bagian dari Obligasi Berkelanjutan II dan Sukuk Mudharabah Berkelanjutan I INKP yang masing-masing menargetkan dana hingga Rp7 triliun dan Rp3 triliun secara keseluruhan tahap. Pada tahap II tahun 2021 yang menerbitkan Seri C ini, perseroan juga menerbitkan Seri A dan Seri B dengan jatuh tempo lebih awal, masing-masing pada 18 Desember 2022 dan 8 Desember 2024, yang berarti keduanya sudah lunas lebih dulu."
+  ],
+  "fotoAdegan": "Stacks of paper rolls being loaded onto a truck at a pulp and paper mill loading dock, overcast daylight",
+  "takeaway": "Laporan ini netral bagi INKP karena jatuh tempo bond sudah terjadwal sejak penerbitan tahun 2021, bukan keputusan pendanaan baru atau tanda tekanan keuangan mendadak, dan nilainya tergolong kecil, sekitar Rp585 miliar, dibanding skala bisnis INKP serta program obligasi berkelanjutan lain yang nilainya mencapai triliunan rupiah. Pos yang tersentuh adalah utang dan beban bunga: begitu pokok Rp585,43 miliar ini dilunasi sekaligus, total utang INKP berkurang dan beban bunga kupon 9,25 persen per tahun dari seri ini hilang dari laporan laba rugi ke depan, meski arus kas perusahaan akan tertekan sesaat karena harus mengeluarkan dana dalam jumlah besar dalam satu waktu. Yang perlu dipantau adalah konfirmasi pelunasan penuh pada 8 Desember 2026 dan bagaimana arus kas INKP menyerapnya, terutama karena perusahaan baru saja menawarkan obligasi berkelanjutan VI tahap IV senilai Rp1,5 triliun pada akhir November 2026, yang menunjukkan perusahaan rutin menerbitkan utang baru untuk menggantikan utang yang jatuh tempo.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Obligasi dan sukuk Seri C INKP jatuh tempo, dihapus dari pencatatan BEI"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-elsa-13-januari-2027-pemanggilan-resmi-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ELSA 13 Januari 2027: [Pemanggilan] Resmi 22 Desember",
+  "deck": "ELSA menjadwalkan RUPSLB elektronik 13 Januari 2027; pemanggilan resmi beserta agenda rapat baru diumumkan 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T18:32:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ELSA_E001_37c310a8-d2b7-4b5b-84b5-48fd5256213b-20261207183226.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ELSA",
+  "tags": [
+   "ELSA",
+   "RUPSLB",
+   "Elnusa Tbk",
+   "pemegang saham"
+  ],
+  "body": [
+   "Elnusa Tbk (ELSA) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 13 Januari 2027 pukul 14.00 WIB. Rapat akan digelar sepenuhnya secara elektronik melalui sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia. Tanggal Daftar Pemegang Saham (DPS) yang berhak hadir ditetapkan pada Senin, 21 Desember 2026 pukul 16.00 WIB, sementara pemanggilan resmi yang memuat mata acara rapat baru akan diumumkan pada Selasa, 22 Desember 2026.",
+   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Sesuai Pasal 16 POJK 15/2020, satu atau lebih pemegang saham yang bersama-sama mewakili minimal 1/20 atau lima persen dari total saham dengan hak suara sah dapat mengajukan usulan agenda secara tertulis kepada direksi. Usulan itu harus diterima paling lambat tujuh hari sebelum tanggal pemanggilan, yaitu Selasa, 15 Desember 2026 pukul 16.00 WIB, dan akan dimasukkan ke mata acara rapat jika sesuai anggaran dasar perseroan.",
+   "Bagi pemegang saham yang tidak bisa hadir langsung, Elnusa menyediakan fasilitas pemberian kuasa lewat e-Proxy di aplikasi eASY.KSEI maupun surat kuasa konvensional yang formulirnya dapat diunduh dari situs perseroan. Fasilitas ini tersedia sejak tanggal pemanggilan rapat sampai satu hari kerja sebelum RUPSLB digelar. Surat pengumuman ini ditandatangani oleh Direktur Utama Perseroan dan ditembuskan ke Bursa Efek Indonesia, KSEI, serta Dewan Komisaris Elnusa."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in a Jakarta business district at dusk, city lights reflecting softly",
+  "takeaway": "Pengumuman ini netral bagi investor karena isinya sebatas jadwal dan prosedur RUPSLB, belum memuat agenda atau keputusan korporasi yang bisa dinilai dampaknya terhadap kinerja Elnusa. Yang tersentuh di sini adalah hak suara pemegang saham, sebab RUPSLB adalah forum tempat pemegang saham memutuskan hal-hal penting seperti perubahan direksi atau aksi korporasi, dan ambang 1/20 saham untuk mengusulkan agenda menentukan siapa yang bisa ikut menentukan isi rapat. Dampak nyata terhadap ekuitas, arus kas, atau jumlah saham beredar baru bisa dinilai setelah mata acara rapat benar-benar diumumkan. Yang perlu dipantau berikutnya adalah pemanggilan resmi RUPSLB pada 22 Desember 2026 karena saat itu agenda lengkap rapat baru terbuka, batas akhir usulan agenda pemegang saham pada 15 Desember 2026 pukul 16.00 WIB, serta pelaksanaan rapat sendiri pada 13 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Batas akhir usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Pemanggilan resmi RUPSLB beserta mata acara rapat"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pelaksanaan RUPSLB secara elektronik"
+   }
+  ]
+ },
+ {
+  "slug": "perubahan-dana-ipo-mdla-alihkan-rp23-98-miliar-ke-aam",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Dana IPO MDLA: [Alihkan] Rp23,98 Miliar ke AAM",
+  "deck": "Direksi Medela Potentia mengalihkan Rp23,98 miliar dana IPO dari setoran modal GoApotik menjadi tambahan modal kerja untuk anak usaha distributor farmasi, Anugrah Argon Medica.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:44:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MDLA_E019_e9f783e4-dc25-42a2-8732-3f79a5d841fb-20261207174424.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDLA",
+  "tags": [
+   "MDLA",
+   "Medela Potentia",
+   "penggunaan dana IPO",
+   "GoApotik"
+  ],
+  "body": [
+   "PT Medela Potentia Tbk (MDLA) mengubah rencana penggunaan dana hasil penawaran umum perdana saham melalui Keputusan Direksi tertanggal 4 Desember 2026. Dari total dana bersih IPO sebesar Rp635.837.082.321 yang jumlahnya tidak berubah, Perseroan mengalihkan Rp23,98 miliar yang semula dialokasikan sebagai setoran modal ke anak usaha pengelola platform GoApotik, PT Karsa Inti Tuju Askara (KITA), menjadi tambahan pinjaman modal kerja untuk anak usaha distributor farmasi, PT Anugrah Argon Medica (AAM). Alokasi setoran modal KITA turun dari Rp25 miliar menjadi Rp1,02 miliar, sementara plafon pinjaman modal kerja AAM naik dari Rp365 miliar menjadi Rp388,98 miliar.",
+   "Alasan di balik perubahan ini, menurut dokumen, adalah aturan baru yang membatasi penjualan obat resep secara daring sehingga rencana ekspansi platform GoApotik kini dijalankan lebih terbatas dan kebutuhan dananya berkurang. Sebaliknya, AAM memerlukan tambahan modal kerja untuk membiayai persediaan barang dan piutang usaha seiring pertumbuhan penjualannya. Per realisasi 30 Juni 2026, pinjaman modal kerja AAM sudah terserap Rp364,84 miliar sementara setoran modal KITA belum terealisasi sama sekali. Pos penggunaan dana lain tidak berubah: pembayaran pinjaman fasilitas kredit AAM Rp100 miliar dan pembelian tanah serta bangunan AAM Rp78 miliar sudah terealisasi penuh, sedangkan pembayaran pinjaman investasi PT Deca Metric Medica Rp22,6 miliar baru terealisasi Rp20,2 miliar dan setoran modalnya Rp45,4 miliar baru terealisasi Rp14,79 miliar. Setelah perubahan ini, sisa dana IPO yang belum terserap tercatat Rp58 miliar atau sekitar 9,12 persen dari dana bersih.",
+   "Karena nilai perubahan hanya sekitar 3,77 persen dari total dana bersih IPO dan masih di bawah ambang 20 persen, Perseroan tidak memerlukan persetujuan RUPS Luar Biasa dan cukup mengandalkan Keputusan Direksi Nomor 007/XII/DIR/2026-I. Perseroan menyebut sudah menandatangani addendum perjanjian pinjaman dengan AAM, serta mencatat bahwa baik AAM maupun KITA merupakan pihak terafiliasi. Dana tambahan untuk AAM direncanakan terpakai sampai kuartal I 2027, sementara dana untuk KITA direncanakan terpakai sampai kuartal IV 2027."
+  ],
+  "fotoAdegan": "Warehouse staff stacking boxed medicine cartons on pallets inside a large pharmaceutical distribution center, forklift nearby",
+  "takeaway": "Laporan ini condong netral bagi fundamental Medela Potentia, karena total dana IPO tidak berubah dan pengalihan dana ini hanya pemindahan antar anak usaha yang dieliminasi di laporan keuangan konsolidasi, sehingga tidak mengubah total aset, utang, maupun modal perusahaan secara keseluruhan. Yang membuatnya tetap layak dicermati adalah apa yang melatarinya: aturan baru yang membatasi penjualan obat resep secara daring memangkas rencana ekspansi bisnis digital kesehatan GoApotik, sementara bisnis inti distribusi farmasi lewat Anugrah Argon Medica justru butuh modal kerja lebih besar untuk membiayai stok barang dan piutang karena penjualannya tumbuh, jadi perubahan ini pada dasarnya memindahkan dana dari segmen yang melambat ke segmen yang sedang bertumbuh. Yang perlu dipantau berikutnya adalah realisasi pemakaian dana tersebut, karena tambahan modal kerja untuk Anugrah Argon Medica direncanakan terpakai sampai kuartal pertama 2027, sedangkan dana untuk GoApotik dijadwalkan sampai kuartal keempat 2027, dan publik dapat memeriksa kemajuannya lewat laporan realisasi penggunaan dana berkala yang wajib disetor Perseroan ke OJK dan Bursa Efek Indonesia.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Mengenai Rencana Perubahan Penggunaan Dana Hasil Penawaran Umum PT Medela Potentia Tbk"
+ },
+ {
+  "slug": "rups-bfin-27-november-susunan-direksi-komisaris-baru-ditetapkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPS BFIN 27 November: [Susunan] Direksi-Komisaris Baru Ditetapkan",
+  "deck": "BFI Finance Indonesia menetapkan susunan baru Direksi, Komisaris, dan Dewan Pengawas Syariah menyusul RUPS 27 November 2026, dengan Sutadi sebagai Presiden Direktur dan Francis Lay Sioe Ho sebagai Presiden Komisaris.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:29:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BFIN_E019_4062e58a-924c-4726-9be6-a792a06c709c-20261207172949.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BFIN",
+  "tags": [
+   "BFIN",
+   "BFI Finance",
+   "Direksi",
+   "Komisaris"
+  ],
+  "body": [
+   "BFI Finance Indonesia Tbk (BFIN) resmi memperbarui susunan pengurusnya menindaklanjuti Akta Pernyataan Keputusan Rapat Umum Pemegang Saham No. 8 tanggal 27 November 2026 yang dibuat di hadapan Notaris Shanti Indah Lestari. Dewan Komisaris kini terdiri dari Francis Lay Sioe Ho sebagai Presiden Komisaris, Kusmayanto Kadiman dan Saurabh N. Agarwal sebagai Komisaris, serta Djemi Suhenda dan Abdul Haris Muhammad Rum sebagai Komisaris Independen. Jajaran Direksi dipimpin Sutadi sebagai Presiden Direktur, didampingi empat Direktur yaitu Sudjono, Goklas, Tan Rudy Eddywidjaja, Iwan, dan Amitoaj Singh. Dewan Pengawas Syariah diisi Asrori S. Karni sebagai Ketua dan Helda Rahmi Sina sebagai anggota.",
+   "Perubahan ini telah dicatat dalam Sistem Administrasi Badan Hukum Kementerian Hukum Republik Indonesia melalui Surat No. AHU-AH.01.09-0445331 tanggal 2 Desember 2026, dan baru diterima oleh perusahaan pada 7 Desember 2026, sehingga perseroan langsung menyampaikannya sebagai keterbukaan informasi ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada hari yang sama.",
+   "Dalam dokumen yang sama, BFI Finance menyatakan tidak ada dampak khusus dari perubahan susunan pengurus ini terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Rows of motorcycles and cars parked at a vehicle financing company courtyard, overcast afternoon light, Indonesia",
+  "takeaway": "Laporan ini netral bagi BFIN karena isinya hanya menegaskan ulang susunan direksi dan komisaris yang sudah diputuskan dalam RUPS 27 November 2026, tanpa ada data keuangan baru yang berubah. Tidak satu pun pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham tersentuh oleh perubahan ini, karena yang berubah murni soal siapa yang memimpin dan mengawasi perusahaan, bukan angka di laporan keuangan. Perusahaan sendiri menyatakan tidak ada dampak operasional, hukum, atau keuangan dari perubahan ini. Karena dokumen tidak mencantumkan agenda atau tenggat berikutnya, yang perlu dipantau pembaca adalah pengumuman lanjutan BFIN mengenai pembagian tugas direksi baru atau kemungkinan perubahan arah kebijakan menyusul formasi pengurus ini.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
   "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
   "category": "Moneter",
   "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
@@ -16256,8 +16424,8 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-aadi-us-500-juta-cair-11-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim AADI US$500 Juta: [Cair] 11 Desember 2026",
-  "deck": "AADI akan membagikan dividen tunai interim senilai US$500 juta dari laba sembilan bulan 2026, dibayar 11 Desember 2026 setelah tanggal pencatatan 7 Desember.",
+  "title": "Dividen Interim AADI Rp1.182,74 per Saham, [Cair] 11 Desember",
+  "deck": "Kurs konversi dividen interim AADI ditetapkan Rp18.417 per dolar AS, sehingga pemegang saham menerima Rp1.182,74 per saham, dibayar 11 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "25 November 2026",
   "isoDate": "2026-11-25T16:23:24",
@@ -16267,16 +16435,17 @@ var ARTICLES = [
   "tags": [
    "AADI",
    "dividen interim",
-   "Adaro Andalan Indonesia",
-   "dividen tunai"
+   "kurs konversi",
+   "pasar modal"
   ],
   "body": [
-   "PT Adaro Andalan Indonesia Tbk (AADI) akan membagikan dividen tunai interim senilai US$500 juta untuk tahun buku 2026. Keputusan ini diambil Direksi dan disetujui Dewan Komisaris pada 25 November 2026, dengan dasar laporan keuangan triwulan ketiga yang berakhir 30 September 2026. Besaran dividen per saham belum ditetapkan karena pembayarannya akan dikonversi ke rupiah menggunakan kurs tengah Bank Indonesia yang baru diumumkan pada 7 Desember 2026.",
-   "Jadwal pembagian dimulai dengan cum dividen di pasar reguler dan negosiasi pada 3 Desember 2026, disusul ex dividen pada 4 Desember 2026. Di pasar tunai, cum dividen jatuh pada 7 Desember 2026, bersamaan dengan tanggal pencatatan pemegang saham (DPS) yang berhak menerima dividen, dan ex dividen berlaku sehari setelahnya pada 8 Desember 2026. Dividen interim ini akan dibayarkan pada 11 Desember 2026, disalurkan melalui rekening pemegang saham di Kustodian Sentral Efek Indonesia (KSEI) bagi saham dalam penitipan kolektif, atau melalui transfer langsung oleh Biro Administrasi Efek Perseroan, PT Datindo Entrycom, bagi saham di luar penitipan kolektif.",
-   "Pembagian dividen ini bersumber dari laba bersih yang diatribusikan kepada entitas induk sebesar US$683,34 juta untuk periode sembilan bulan yang berakhir September 2026, dari total saldo laba ditahan yang tidak dibatasi penggunaannya sebesar US$1,23 miliar. Total ekuitas Perseroan per akhir September 2026 tercatat US$4,17 miliar. Perseroan juga mengatur pemotongan pajak penghasilan bagi pemegang saham asing, yakni tarif 20 persen dari dividen bruto bagi negara tanpa perjanjian penghindaran pajak berganda dengan Indonesia, kecuali dokumen keringanan pajak seperti Formulir DGT atau Surat Keterangan Domisili diserahkan paling lambat 7 Desember 2026 pukul 16.00 WIB."
+   "PT Adaro Andalan Indonesia Tbk (AADI) menetapkan kurs konversi untuk dividen tunai interim tahun buku 2026 sebesar Rp18.417 per dolar Amerika Serikat, mengacu pada kurs tengah Bank Indonesia pada 7 Desember 2026. Dengan kurs itu, total dividen interim senilai US$500 juta setara Rp9,21 triliun, atau Rp1.182,74 untuk setiap satu dari 7.785.736.160 saham yang beredar.",
+   "Keputusan membagikan dividen ini diambil Direksi dan disetujui Dewan Komisaris pada 25 November 2026, berdasarkan laporan keuangan triwulan ketiga yang berakhir 30 September 2026. Dividen akan dibayarkan pada 11 Desember 2026, disalurkan melalui rekening pemegang saham di Kustodian Sentral Efek Indonesia (KSEI) bagi saham dalam penitipan kolektif, atau lewat transfer langsung oleh Biro Administrasi Efek Perseroan, PT Datindo Entrycom, bagi saham di luar penitipan kolektif.",
+   "Pembagian dividen ini bersumber dari laba bersih yang diatribusikan kepada entitas induk sebesar US$683,34 juta untuk periode sembilan bulan yang berakhir September 2026, dari total saldo laba ditahan yang tidak dibatasi penggunaannya sebesar US$1,23 miliar. Total ekuitas Perseroan per akhir September 2026 tercatat US$4,17 miliar. Perseroan juga mengatur pemotongan pajak penghasilan bagi pemegang saham asing, yakni tarif 20 persen dari dividen bruto bagi negara tanpa perjanjian penghindaran pajak berganda dengan Indonesia, kecuali dokumen keringanan pajak seperti Formulir DGT atau Surat Keterangan Domisili sudah diserahkan.",
+   "Jadwal pembagian dividen sudah melewati tahap cum dividen di pasar reguler dan negosiasi pada 3 Desember 2026, ex dividen pada 4 Desember 2026, serta cum dividen di pasar tunai yang bersamaan dengan tanggal pencatatan pemegang saham (DPS) pada 7 Desember 2026. Ex dividen di pasar tunai berlaku sehari setelahnya pada 8 Desember 2026, sebelum dividen interim ini resmi dibayarkan pada 11 Desember 2026."
   ],
   "fotoAdegan": "A heavily loaded coal barge being pushed by a tugboat along a wide brown river under an overcast grey sky.",
-  "takeaway": "Dividen interim senilai US$500 juta ini tergolong sinyal positif karena setara sekitar 73 persen dari laba sembilan bulan yang hanya sebesar US$683,3 juta, menunjukkan manajemen cukup percaya diri dengan arus kas perusahaan untuk membagikan hampir seluruh keuntungan tahun ini ke pemegang saham. Dampaknya terasa di dua pos utama: saldo laba ditahan yang tersisa dari US$1,23 miliar akan berkurang signifikan begitu dana ini keluar sebagai kas, dan total ekuitas sebesar US$4,17 miliar ikut menyusut, sebab dividen pada dasarnya memindahkan dana milik perusahaan ke kantong pemegang saham. Besaran rupiah per saham belum bisa dipastikan karena perhitungannya menunggu kurs tengah Bank Indonesia yang baru diumumkan 7 Desember 2026, hari yang sama dengan tanggal pencatatan pemegang saham yang berhak menerima dividen. Yang perlu dipantau selanjutnya adalah pengumuman kurs konversi itu dan realisasi pembayaran pada 11 Desember 2026, karena di situlah baru terlihat berapa rupiah yang akhirnya diterima per lembar saham.",
+  "takeaway": "Perkembangan ini tetap condong positif bagi AADI karena mengonfirmasi angka final dividen interim di Rp1.182,74 per saham, konsisten dengan rencana awal membagikan sekitar 73 persen dari laba sembilan bulan perusahaan yang sebesar US$683,34 juta, menandakan manajemen cukup percaya diri dengan arus kas yang dihasilkan. Pos yang tersentuh tetap saldo laba ditahan dan total ekuitas Perseroan, karena begitu Rp9,21 triliun ini keluar sebagai kas pada tanggal pembayaran, saldo laba ditahan yang tersisa dari US$1,23 miliar dan ekuitas sebesar US$4,17 miliar akan ikut menyusut, sebab dividen pada dasarnya memindahkan dana milik perusahaan ke kantong pemegang saham. Jumlah saham beredar sendiri tidak berubah oleh aksi ini, sehingga tidak ada dilusi laba per saham dari peristiwa ini. Yang perlu dipantau selanjutnya adalah realisasi pembayaran pada 11 Desember 2026, saat dana benar-benar masuk ke rekening pemegang saham lewat KSEI atau transfer langsung oleh Datindo Entrycom.",
   "sentimen": "positif",
   "peristiwa": "dividen",
   "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
@@ -16295,7 +16464,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-07",
-    "acara": "Pengumuman kurs konversi dividen di situs BEI dan Perseroan"
+    "acara": "Penetapan kurs konversi dividen Rp18.417 per dolar AS"
    },
    {
     "tanggal": "2026-12-08",
@@ -16305,7 +16474,16 @@ var ARTICLES = [
     "tanggal": "2026-12-11",
     "acara": "Pembayaran dividen interim"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T18:57:29",
+    "ringkas": "Kurs konversi dividen interim AADI ditetapkan Rp18.417/US$, dividen final Rp1.182,74 per saham, dibayar 11 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AADI_E019_503a6a98-2dda-43c4-b32e-f0958164047f-20261207185731.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Kurs konversi dividen tunai interim tahun buku 2026"
+   }
+  ],
+  "diperbarui": "2026-12-07T18:57:29"
  },
  {
   "slug": "andi-ubo-berganti-dari-anne-patricia-sutanto-ke-erik-setiawan",
@@ -25740,8 +25918,8 @@ var ARTICLES = [
  {
   "slug": "rupst-viva-17-november-direksi-komisaris-diangkat-lagi-5-tahun",
   "category": "Aksi Korporasi",
-  "title": "RUPST VIVA 17 November: [Direksi-Komisaris] Diangkat Lagi 5 Tahun",
-  "deck": "RUPST VIVA menyetujui laporan tahunan 2025 dan mengangkat kembali seluruh direksi serta komisaris untuk periode lima tahun berikutnya.",
+  "title": "RUPSLB VIVA 9 Desember: [PMTHMETD] Konversi Utang Rp1,72 Triliun",
+  "deck": "RUPSLB VIVA dijadwalkan ulang ke 9 Desember 2026, membahas PMTHMETD untuk mengonversi utang Rp1,72 triliun menjadi saham Seri C baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T19:40:13",
@@ -25750,19 +25928,49 @@ var ARTICLES = [
   "emiten": "VIVA",
   "tags": [
    "VIVA",
-   "RUPST",
-   "Direksi",
-   "Komisaris"
+   "RUPSLB",
+   "PMTHMETD",
+   "restrukturisasi utang"
   ],
   "body": [
-   "PT Visi Media Asia Tbk (VIVA) menggelar Rapat Umum Pemegang Saham Tahunan (RUPST) pada Selasa, 17 November 2026, di The Convergence Indonesia, Jakarta Selatan, yang dihadiri pemegang saham dan kuasa mereka sebanyak 10.692.059.563 saham, setara 69,94 persen dari total 16.464.270.400 saham dengan hak suara sah. Seluruh anggota Dewan Komisaris berhalangan hadir, sehingga rapat dipimpin oleh Direktur Neil R. Tobing yang ditunjuk oleh Direksi. Ketiga agenda rapat, yakni pengesahan laporan tahunan dan laporan keuangan 2025, pemberian kewenangan kepada Dewan Komisaris untuk menunjuk Kantor Akuntan Publik tahun buku 2026, serta pengangkatan kembali Direksi dan Komisaris, disetujui lewat voting dengan hasil hampir seragam: 10.692.059.263 suara setuju (99,999997 persen) berbanding 300 suara menolak untuk setiap agenda. Tidak ada pemegang saham yang mengajukan pertanyaan selama rapat berlangsung.",
-   "Melalui voting itu, RUPST mengangkat kembali Ilham Akbar Habibie sebagai Wakil Presiden Komisaris sekaligus Komisaris Independen, Arief Yahya sebagai Presiden Direktur, dan Jastiro Abi sebagai Wakil Presiden Direktur, masing-masing untuk masa jabatan lima tahun berikutnya hingga penutupan RUPST kelima sejak tanggal rapat ini. Susunan Direksi dan Dewan Komisaris Perseroan yang berlaku efektif sejak penutupan rapat tidak berubah dari sebelumnya: Dewan Komisaris diisi Anindya Novyan Bakrie sebagai Presiden Komisaris, Ilham Akbar Habibie sebagai Wakil Presiden Komisaris merangkap Komisaris Independen, dan Omar Luthfi Anwar sebagai Komisaris; sementara Direksi diisi Arief Yahya sebagai Presiden Direktur, Jastiro Abi sebagai Wakil Presiden Direktur, serta M. Sahid Mahudie dan Neil R. Tobing sebagai Direktur. Direksi juga diberi kuasa untuk mengurus seluruh dokumen notaril dan pemberitahuan ke instansi berwenang terkait susunan pengurus tersebut, meski faktanya tidak ada pergantian nama dalam susunan ini."
+   "PT Visi Media Asia Tbk (VIVA) menjadwalkan ulang Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang semula akan digelar 17 November 2026, menjadi Rabu, 9 Desember 2026, pukul 13.00 WIB, di The Convergence Indonesia, Jakarta Selatan. Lewat pemanggilan ulang yang disampaikan 7 Desember 2026, agenda utama rapat adalah persetujuan pemegang saham atas Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD), yaitu penerbitan saham baru tanpa memberi kesempatan pemegang saham lama membeli lebih dulu, untuk mengonversi utang senilai Rp1,72 triliun menjadi saham milik kreditur (debt-to-equity swap).",
+   "Konversi utang ini merupakan pelaksanaan kewajiban VIVA berdasarkan Perjanjian Perdamaian yang telah disahkan pengadilan (homologasi) dalam proses Penundaan Kewajiban Pembayaran Utang (PKPU) di Pengadilan Niaga Jakarta Pusat, Nomor 13/Pdt.Sus-PKPU/2024/PN.Niaga.Jkt.Pst. Lewat PMTHMETD ini, VIVA akan menerbitkan jenis saham baru bernama Saham Seri C, yang berasal dari pengubahan sebagian saham Seri A dan seluruh saham Seri B yang selama ini masih tersimpan di perusahaan dan belum diterbitkan (portepel). Rapat juga akan meminta persetujuan perubahan Pasal 4 Anggaran Dasar Perseroan untuk mengakomodasi penambahan modal ini.",
+   "Pemegang saham yang berhak hadir dalam RUPSLB ini adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham per 12 November 2026 pukul 16.00 WIB. Rapat digelar lewat sarana eASY.KSEI untuk e-Proxy dan e-Voting, dengan batas konfirmasi kehadiran atau pemberian kuasa secara elektronik paling lambat 8 Desember 2026 pukul 12.00 WIB.",
+   "Jadwal baru RUPSLB ini muncul setelah Rapat Umum Pemegang Saham Tahunan (RUPST) VIVA yang digelar 17 November 2026, hari yang sama dengan rencana awal RUPSLB, menyetujui pengangkatan kembali seluruh jajaran direksi dan komisaris Perseroan untuk periode lima tahun berikutnya. Susunan itu meliputi Anindya Novyan Bakrie sebagai Presiden Komisaris, Ilham Akbar Habibie sebagai Wakil Presiden Komisaris merangkap Komisaris Independen, Omar Luthfi Anwar sebagai Komisaris, serta Arief Yahya sebagai Presiden Direktur, Jastiro Abi sebagai Wakil Presiden Direktur, dan M. Sahid Mahudie serta Neil R. Tobing sebagai Direktur.",
+   "Perseroan menyebutkan, pemanggilan ulang ini juga sekaligus memenuhi kebutuhan administrasi pelaporan di sistem SPE IDXnet yang baru, setelah laporan sejenis sebelumnya sempat disampaikan lewat sistem lama pada 13 November 2026."
   ],
   "fotoAdegan": "Busy television broadcast control room, technicians watching multiple video feed monitors, dim blue ambient lighting, evening shift.",
-  "takeaway": "Laporan ini netral bagi pemegang saham VIVA, karena hasil RUPST sepenuhnya mempertahankan status quo: direksi dan komisaris yang sama diangkat kembali untuk lima tahun ke depan, tanpa ada nama baru atau perubahan kekuasaan. Pos yang tersentuh sebenarnya bukan angka keuangan seperti ekuitas atau laba per saham, melainkan tata kelola, yaitu kewenangan Dewan Komisaris memilih kantor akuntan publik untuk mengaudit laporan keuangan 2026, yang penting karena kualitas audit itu menentukan seberapa bisa dipercaya angka-angka keuangan VIVA ke depan oleh investor. Perlu dicatat juga seluruh anggota Dewan Komisaris absen dari rapat ini, sehingga pengesahan dipimpin oleh salah satu direktur, sebuah detail tata kelola yang sebaiknya terus diperhatikan meski tidak sampai mengubah penilaian kami menjadi negatif. Yang perlu dipantau selanjutnya adalah Rapat Umum Pemegang Saham Luar Biasa VIVA yang dijadwalkan 9 Desember 2026, karena agenda konversi utang menjadi saham di rapat itu akan diputuskan oleh susunan direksi dan komisaris yang baru saja dikonfirmasi lewat RUPST ini.",
-  "sentimen": "netral",
+  "takeaway": "Laporan ini condong positif bagi fundamental VIVA, karena memastikan penyelesaian utang Rp1,72 triliun lewat konversi menjadi saham, sesuai kewajiban dalam perjanjian perdamaian yang sudah disahkan pengadilan, sehingga mengurangi beban utang dan bunga yang selama ini membebani kas perusahaan. Yang tersentuh adalah ekuitas, karena utang berpindah menjadi modal lewat penerbitan Saham Seri C baru, serta jumlah saham beredar yang akan bertambah signifikan, yang berisiko menurunkan laba per saham, yaitu porsi keuntungan yang didapat setiap pemegang saham, sebab laba yang sama kini harus dibagi ke jumlah saham yang lebih banyak. PMTHMETD juga berarti pemegang saham lama tidak diberi kesempatan membeli saham baru ini lebih dulu, sehingga persentase kepemilikan mereka otomatis mengecil begitu saham Seri C terbit. Yang perlu dipantau berikutnya adalah hasil voting RUPSLB pada 9 Desember 2026 atas persetujuan PMTHMETD dan perubahan Anggaran Dasar Pasal 4, serta realisasi penerbitan Saham Seri C setelah rapat tersebut.",
+  "sentimen": "positif",
   "peristiwa": "rups",
-  "judulIdx": "Pengumuman Ringkasan Risalah Rapat Umum Pemegang Saham PT Visi Media Asia Tbk"
+  "judulIdx": "Pengumuman Ringkasan Risalah Rapat Umum Pemegang Saham PT Visi Media Asia Tbk",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T18:49:20",
+    "ringkas": "RUPSLB VIVA yang sempat tertunda dijadwalkan ulang ke 9 Desember 2026, dengan agenda konversi utang Rp1,72 triliun menjadi saham Seri C baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VIVA_E002_6c418827-4a3b-46fa-91bd-7ede99c36e74-20261207184922.pdf",
+    "judulIdx": "Pemberitahuan Perubahan Jadwal, Mata Acara, dan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-07T18:49:20",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-12",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Batas pengambilan formulir surat kuasa RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Batas akhir konfirmasi e-Proxy sebelum RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPSLB membahas PMTHMETD dan perubahan Anggaran Dasar"
+   }
+  ]
  },
  {
   "slug": "rupslb-inov-28-desember-divestasi-45-8-saham-urecel-ke-cip",
@@ -37334,8 +37542,8 @@ var ARTICLES = [
  {
   "slug": "rlco-panggil-rupslb-agendakan-pergantian-direksi",
   "category": "Aksi Korporasi",
-  "title": "RLCO Panggil RUPSLB, Agendakan [Pergantian] Direksi",
-  "deck": "RLCO mengundang pemegang saham ke RUPSLB 3 Desember 2026 untuk membahas perubahan Anggaran Dasar dan pergantian susunan Direksi.",
+  "title": "[RUPSLB] RLCO 3 Desember: Chanatta Triumnack Jadi Direktur Baru",
+  "deck": "RUPSLB RLCO menyetujui pengangkatan Chanatta Triumnack sebagai direktur baru dan perubahan Anggaran Dasar untuk KBLI 2025, dihadiri 97,95 persen pemegang saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T17:29:15",
@@ -37346,17 +37554,33 @@ var ARTICLES = [
    "RLCO",
    "RUPSLB",
    "Direksi",
-   "Anggaran Dasar"
+   "KBLI"
   ],
   "body": [
-   "PT Abadi Lestari Indonesia Tbk (RLCO) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 3 Desember 2026, pukul 10.00 WIB, di Palmerah, Jakarta Barat. Rapat digelar secara elektronik melalui sistem eASY.KSEI, dengan pimpinan rapat, direksi dan/atau komisaris, serta notaris hadir fisik di lokasi. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham per penutupan perdagangan Selasa, 10 November 2026.",
-   "Agenda pertama adalah persetujuan perubahan Pasal 3 Anggaran Dasar mengenai maksud, tujuan, dan kegiatan usaha perseroan, untuk menyesuaikan kode Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) dari versi 2020 ke versi 2025. Perubahan ini mengacu pada Undang-Undang Perseroan Terbatas dan Anggaran Dasar perseroan, serta tetap memerlukan persetujuan Menteri Hukum dan Hak Asasi Manusia. Sesuai Peraturan OJK Nomor 15/POJK.04/2020, agenda ini sah jika dihadiri minimal dua pertiga pemegang saham dengan hak suara, dan disetujui oleh lebih dari dua pertiga suara yang hadir.",
-   "Agenda kedua adalah perubahan susunan anggota Direksi perseroan, yang diajukan sesuai Undang-Undang Perseroan Terbatas dan Peraturan OJK Nomor 33/POJK.04/2014, dengan mempertimbangkan rekomendasi Komite Nominasi dan Remunerasi. Daftar riwayat hidup calon anggota Direksi disediakan di situs resmi perseroan sejak tanggal pemanggilan ini hingga hari rapat, namun nama dan posisi yang berubah belum disebutkan dalam dokumen pemanggilan. Agenda ini sah jika dihadiri lebih dari separuh pemegang saham dengan hak suara, dan disetujui oleh lebih dari separuh suara yang hadir dalam rapat.",
-   "Bagi pemegang saham yang tidak dapat hadir langsung, pemberian kuasa dapat dilakukan secara elektronik melalui eASY.KSEI atau surat kuasa fisik yang disediakan di situs perseroan, dengan batas waktu deklarasi kehadiran, kuasa elektronik, dan pemungutan suara paling lambat pukul 12.00 WIB pada Rabu, 2 Desember 2026. Bahan rapat, termasuk rancangan perubahan Anggaran Dasar dan riwayat hidup calon Direksi, dapat diakses melalui situs https://realco-ali.com/investor/ dan eASY.KSEI, dengan salinan fisik tersedia cuma-cuma atas permintaan tertulis."
+   "RUPSLB PT Abadi Lestari Indonesia Tbk (RLCO) yang digelar Kamis, 3 Desember 2026, menyetujui dua agenda sekaligus: perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan klasifikasi usaha ke KBLI 2025, dan pengangkatan Chanatta Triumnack sebagai direktur baru. Rapat dihadiri pemegang saham yang mewakili 3.060.796.800 saham, atau 97,95 persen dari total 3.125.000.000 saham perseroan.",
+   "Pada agenda kedua, pemegang saham menyetujui pengangkatan Chanatta Triumnack sebagai Direktur Perseroan untuk masa jabatan lima tahun, terhitung sejak penutupan rapat hingga 3 Desember 2031, sesuai rekomendasi Komite Nominasi dan Remunerasi. Susunan direksi lain tidak berubah, yakni Edwin Pranata sebagai Direktur Utama, serta Dwi Adi Prastian Hadi, Witny Widjaja, dan Ayu Amanda sebagai Direktur. Susunan Dewan Komisaris juga tetap, dipimpin Achmad Baiquni sebagai Komisaris Utama, dengan Jenifer Puspitasari Widjaja dan Syafriandi Armand Saleh sebagai komisaris, yang terakhir menjabat sebagai komisaris independen.",
+   "Pada agenda pertama, pemegang saham menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan 13 kode Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) dari versi 2020 ke versi 2025, yaitu kode 01497, 01464, 64210, 10120, 10218, 46321, 46322, 46323, 46324, 46325, 46326, 46327, dan 46329. Perubahan ini masih memerlukan persetujuan Menteri Hukum Republik Indonesia sebelum berlaku efektif.",
+   "Kedua agenda disetujui hampir bulat. Dari 3.060.796.800 saham yang hadir, sebanyak 3.060.796.700 saham menyatakan setuju pada masing-masing agenda, hanya 100 saham yang menyatakan tidak setuju, dan tidak ada yang abstain. RUPSLB ini merupakan kelanjutan dari pemanggilan rapat yang diumumkan RLCO pada 11 November 2026, saat nama calon direktur belum diungkapkan kepada publik."
   ],
   "fotoAdegan": "Rows of empty chairs facing a podium in a modern corporate meeting hall, soft morning light through large windows",
-  "takeaway": "Kami nilai laporan ini netral bagi RLCO. Perubahan Pasal 3 Anggaran Dasar hanya menyesuaikan kode klasifikasi usaha dari KBLI 2020 ke KBLI 2025, kewajiban administratif akibat perubahan aturan pemerintah, bukan perubahan lini bisnis perseroan. Rencana pergantian susunan Direksi pun belum menyebut nama atau posisi yang berubah dalam pemanggilan ini, sehingga dampaknya terhadap arah perusahaan belum bisa dinilai sampai nama kandidat diumumkan di situs resmi. Yang tersentuh di sini adalah tata kelola perusahaan, khususnya syarat kuorum, yakni jumlah minimal pemegang saham yang harus hadir agar keputusan rapat sah: agenda Anggaran Dasar butuh kehadiran dua pertiga pemegang saham, sementara agenda Direksi hanya butuh lebih dari separuh. Pembaca perlu memantau pengumuman nama calon anggota Direksi di situs perusahaan sebelum RUPSLB berlangsung pada 3 Desember 2026, serta tenggat pemberian kuasa elektronik pada 2 Desember 2026 pukul 12.00 WIB.",
-  "sentimen": "netral"
+  "takeaway": "Kami nilai hasil RUPSLB ini netral bagi RLCO. Penambahan satu direktur baru dan penyesuaian kode klasifikasi usaha ke KBLI 2025 adalah langkah administratif dan tata kelola rutin, bukan perubahan arah bisnis atau pengendalian perusahaan, apalagi seluruh direksi dan komisaris lama tetap menjabat tanpa pergantian. Yang tersentuh di sini adalah struktur direksi, karena jumlah direktur bertambah dari empat menjadi lima orang, hal yang biasa dicermati pelaku pasar untuk melihat apakah ada penguatan kapasitas manajemen atau sekadar formalitas tata kelola. Rapat disetujui hampir bulat, hanya 100 dari sekitar 3,06 miliar saham yang hadir menyatakan tidak setuju pada tiap agenda, sehingga tidak ada tanda perpecahan di antara pemegang saham. Yang perlu dipantau selanjutnya adalah proses pendaftaran perubahan Anggaran Dasar dan susunan Direksi ke Kementerian Hukum, serta masa jabatan Chanatta Triumnack yang berlaku hingga 3 Desember 2031.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T19:43:16",
+    "ringkas": "RUPSLB RLCO menyetujui pengangkatan Chanatta Triumnack sebagai direktur baru dan perubahan Anggaran Dasar untuk KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_RLCO_E013_a3d48470-cb28-4f6e-857e-d6298550916a-20261207194318.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-07T19:43:16",
+  "jadwal": [
+   {
+    "tanggal": "2031-12-03",
+    "acara": "Akhir masa jabatan Direktur Chanatta Triumnack"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "public-expose-city-laba-naik-49-6-okupansi-disorot-media",
@@ -91986,8 +92210,8 @@ var ARTICLES = [
  {
   "slug": "viva-konversi-utang-rp1-72-triliun-jadi-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "VIVA Revisi Konversi Utang: Saham Baru [Naik] ke 86,17 Miliar",
-  "deck": "VIVA merevisi rencana konversi utang Rp1,72 triliun: jumlah saham baru naik jadi maksimal 86,17 miliar lembar, nilai nominal turun ke Rp20 dari Rp40.",
+  "title": "[Konversi Utang] VIVA 3 Desember: 86,17 Miliar Saham ke HAJ dan JSM",
+  "deck": "RUPSLB 17 November setujui konversi utang Rp1,72 triliun VIVA jadi saham; 86,17 miliar saham baru terbit 3 Desember ke PT Harta Abadi Jaya dan PT Jayakarta Sugih Makmur.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Oktober 2026",
   "isoDate": "2026-10-09T21:10:18",
@@ -91996,18 +92220,19 @@ var ARTICLES = [
   "emiten": "VIVA",
   "tags": [
    "VIVA",
-   "konversi utang",
-   "PMTHMETD",
-   "dilusi saham"
+   "RUPSLB",
+   "Konversi Utang",
+   "PMTHMETD"
   ],
   "body": [
-   "PT Visi Media Asia Tbk (VIVA) merevisi rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) untuk melunasi utang PKPU Rp1,72 triliun lewat konversi menjadi saham. Dalam dokumen tambahan informasi tertanggal 11 November 2026, Perseroan menaikkan jumlah maksimal saham baru seri C yang akan diterbitkan dari semula 43.087.334.600 lembar menjadi 86.174.669.300 lembar, sembari menurunkan nilai nominal saham seri C itu dari Rp40 menjadi Rp20 per saham. Nilai total utang yang dilunasi tetap sama, yaitu Rp1.723.493.387.881 kepada dua kreditur, PT Mandara Sentra Perdana (MSP) dan PT Bina Aksara Muliatama (BAM).",
-   "Utang tersebut berasal dari Senior Facility yang diterima entitas anak VIVA, PT Cakrawala Andalas Televisi (CAT) dan PT Lativi Mediakarya (LM), dengan VIVA sebagai penjamin sejak 2017. Setelah proses penundaan kewajiban pembayaran utang (PKPU) yang dihomologasi Pengadilan Niaga Jakarta Pusat pada 8 November 2024, sisa utang Senior Facility sebesar US$125,43 juta dikonversi ke rupiah menjadi Rp2,07 triliun. Dari jumlah itu, Rp1,94 triliun dialihkan menjadi utang langsung Perseroan kepada MSP dan BAM lewat perjanjian novasi tertanggal 2 Desember 2025 dan 15 Juni 2026, dan Rp1,72 triliun di antaranya yang akan dilunasi lewat konversi menjadi saham baru ini.",
-   "Saham baru tersebut akan diambil dari portepel, yaitu simpanan saham yang belum pernah diterbitkan, lewat konversi sebagian saham seri A dan seluruh saham seri B yang masih tersisa di portepel. Total saham VIVA yang beredar per 30 Juni 2026 baru 16,46 miliar lembar, sehingga penerbitan maksimal 86,17 miliar saham baru versi revisi ini setara lebih dari 5,2 kali jumlah saham beredar saat ini, naik dari 2,6 kali pada rencana awal. Jika seluruh saham maksimal ini benar diterbitkan, porsi kepemilikan pemegang saham lama atas Perseroan bisa tergerus dari sekitar 27,6 persen pada rencana awal menjadi sekitar 16 persen saja. Pemegang saham pengendali, PT Bakrie Global Ventura, yang kini menggenggam 5,42 miliar saham atau 32,94 persen dari total saham beredar, berpotensi ikut tergerus menjadi sekitar 5,3 persen dalam skenario itu, karena saham baru ini mengalir ke MSP dan BAM, bukan ke BGV.",
-   "Dari sisi kinerja, ekuitas Perseroan per 30 Juni 2026 tercatat Rp496,1 miliar, naik dari Rp361,6 miliar pada akhir 2025, sementara total liabilitas mencapai Rp5,84 triliun. Laba bersih semester I 2026 turun tajam menjadi Rp65,58 miliar dari Rp1,19 triliun pada periode sama tahun lalu, sehingga laba bersih per saham dilusian ikut anjlok dari Rp72,46 menjadi Rp3,98. Arus kas dari aktivitas operasi masih positif Rp46,53 miliar, naik dari Rp33,16 miliar pada semester I 2025."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Visi Media Asia Tbk (VIVA) yang digelar 17 November 2026 telah menyetujui revisi rencana pelunasan utang penundaan kewajiban pembayaran utang (PKPU) senilai Rp1,72 triliun melalui konversi menjadi saham. Dokumen tambahan keterbukaan informasi yang disampaikan ke Bursa Efek Indonesia pada 7 Desember 2026 menyebutkan penerbitan hingga 86,17 miliar saham seri C baru itu diperkirakan efektif pada 3 Desember 2026. Saham baru itu mengalir ke dua pihak, yaitu PT Harta Abadi Jaya sebanyak 50,55 miliar lembar dan PT Jayakarta Sugih Makmur sebanyak 35,63 miliar lembar, bukan langsung ke dua kreditur yang sebelumnya disebut sebagai pemegang utang, PT Mandara Sentra Perdana (MSP) dan PT Bina Aksara Muliatama (BAM). Dokumen itu juga mencantumkan dilusi kepemilikan sebesar 72,35 persen akibat penerbitan ini, dan menyatakan tidak ada perubahan pengendalian meski porsi kepemilikan pemegang saham pengendali, PT Bakrie Global Ventura (BGV), ikut tergerus.",
+   "Revisi ini pertama kali diumumkan lewat dokumen tambahan informasi tertanggal 11 November 2026, yang menaikkan jumlah maksimal saham baru dari semula 43,09 miliar lembar menjadi 86,17 miliar lembar, sembari memangkas nilai nominal saham seri C itu dari Rp40 menjadi Rp20 per saham. Nilai total utang yang dilunasi tetap sama, Rp1.723.493.387.881, meski kini terbukti mengalir ke penerima akhir yang berbeda dari kreditur awalnya.",
+   "Utang ini berasal dari Senior Facility yang diterima entitas anak VIVA, PT Cakrawala Andalas Televisi (CAT) dan PT Lativi Mediakarya (LM), dengan VIVA sebagai penjamin sejak 2017. Setelah proses PKPU dihomologasi Pengadilan Niaga Jakarta Pusat pada 8 November 2024, sisa utang Senior Facility sebesar US$125,43 juta dikonversi ke rupiah menjadi Rp2,07 triliun. Dari jumlah itu, Rp1,94 triliun dialihkan menjadi utang langsung Perseroan kepada MSP dan BAM lewat perjanjian novasi tertanggal 2 Desember 2025 dan 15 Juni 2026, dan Rp1,72 triliun di antaranya yang kini dilunasi lewat konversi saham ini.",
+   "Dari sisi kinerja, ekuitas Perseroan per 30 Juni 2026 tercatat Rp496,1 miliar, naik dari Rp361,6 miliar pada akhir 2025, sementara total liabilitas mencapai Rp5,84 triliun. Laba bersih semester I 2026 turun tajam menjadi Rp65,58 miliar dari Rp1,19 triliun pada periode sama tahun lalu, sehingga laba bersih per saham dilusian ikut anjlok dari Rp72,46 menjadi Rp3,98. Arus kas dari aktivitas operasi masih positif Rp46,53 miliar, naik dari Rp33,16 miliar pada semester I 2025.",
+   "Dokumen yang terbit 7 Desember 2026 ini pada dasarnya adalah pelaporan ulang atas dokumen 11 November 2026 yang sama, yang menurut Perseroan dilakukan untuk memenuhi alur pelaporan RUPS pada sistem SPE IDXnet yang baru setelah proses migrasi sistem, bukan perubahan rencana baru."
   ],
   "fotoAdegan": "Satellite dishes and broadcast antenna towers on a television station rooftop against an overcast Jakarta skyline, late afternoon light.",
-  "takeaway": "Revisi ini condong negatif bagi pemegang saham publik VIVA, karena jumlah saham baru yang akan diterbitkan untuk melunasi utang kini digandakan menjadi maksimal 86,17 miliar lembar dari sebelumnya 43,09 miliar lembar, sementara nilai nominalnya dipotong separuh menjadi Rp20 per saham sehingga total nilai utang yang dilunasi tetap sama. Yang tersentuh adalah jumlah saham beredar dan laba per saham: dengan jumlah saham baru yang lebih banyak, porsi kepemilikan tiap pemegang saham lama menyusut lebih tajam dibanding rencana awal, dari sekitar 27,6 persen menjadi sekitar 16 persen saja jika seluruh saham maksimal diterbitkan, dan laba yang sama besar terbagi ke jauh lebih banyak lembar saham. Perubahan ini juga membuat porsi kepemilikan pemegang saham pengendali, PT Bakrie Global Ventura, yang kini 32,94 persen, berpotensi tergerus tajam menjadi sekitar 5,3 persen, karena saham baru ini mengalir ke dua kreditur, MSP dan BAM, bukan ke BGV. Yang perlu dipantau berikutnya adalah RUPSLB yang masih akan diselenggarakan untuk meminta restu pemegang saham atas revisi rencana ini, serta jumlah final saham yang benar-benar diterbitkan, karena itu akan menentukan seberapa besar dilusi yang sesungguhnya terjadi dan apakah peta pengendali Perseroan ikut bergeser.",
+  "takeaway": "Perkembangan ini tetap condong negatif bagi pemegang saham publik VIVA, karena dokumen terbaru memastikan dilusi kepemilikan mencapai 72,35 persen begitu seluruh 86,17 miliar saham baru diterbitkan, dan saham sebanyak itu mengalir ke dua pihak baru, PT Harta Abadi Jaya dan PT Jayakarta Sugih Makmur, bukan ke pemegang saham lama. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham: total saham VIVA bisa membesar lebih dari enam kali lipat dari 16,46 miliar menjadi sekitar 102,6 miliar lembar, sehingga laba yang besarnya sama akan terbagi ke jauh lebih banyak lembar, pos yang sudah anjlok dari Rp72,46 menjadi Rp3,98 per saham pada semester I 2026. Di sisi baiknya, konversi ini melunasi utang Rp1,72 triliun sehingga mengurangi beban liabilitas Perseroan yang per Juni 2026 masih Rp5,84 triliun, dan menambah ekuitas tanpa VIVA perlu mengeluarkan kas tunai. Yang perlu dipantau berikutnya adalah konfirmasi resmi pencatatan saham seri C baru di Bursa Efek Indonesia menyusul perkiraan tanggal pelaksanaan konversi pada 3 Desember 2026, serta laporan kepemilikan pertama dari PT Harta Abadi Jaya dan PT Jayakarta Sugih Makmur begitu saham itu benar beralih ke tangan mereka.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -92015,10 +92240,30 @@ var ARTICLES = [
     "ringkas": "VIVA menggandakan jumlah saham baru untuk pelunasan utang jadi 86,17 miliar lembar dan memangkas nilai nominalnya jadi Rp20 per saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/822d87ab2c_90b0ce698a.pdf",
     "judulIdx": "Penambahan modal tanpa HMETD - Pelunasan Utang dan / atau Konversi Utang Menjadi Saham"
+   },
+   {
+    "tanggal": "2026-12-07T18:36:54",
+    "ringkas": "RUPSLB 17 November setujui konversi utang VIVA; 86,17 miliar saham baru terbit 3 Desember ke PT Harta Abadi Jaya dan PT Jayakarta Sugih Makmur.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VIVA_E0X2_5e226a17-72a6-4eee-8add-300370b94b8c-20261207183656.pdf",
+    "judulIdx": "Aksi Korporasi - Penambahan modal tanpa HMETD - Pelunasan Utang dan / atau Konversi Utang Menjadi Saham"
    }
   ],
-  "diperbarui": "2026-11-11T20:39:08",
-  "peristiwa": "right-issue"
+  "diperbarui": "2026-12-07T18:36:54",
+  "peristiwa": "right-issue",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-09",
+    "acara": "Pengumuman rencana RUPSLB dan keterbukaan informasi PMTHMETD"
+   },
+   {
+    "tanggal": "2026-11-17",
+    "acara": "RUPSLB menyetujui revisi konversi utang menjadi saham"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Perkiraan pelaksanaan konversi utang dan penerbitan saham baru"
+   }
+  ]
  },
  {
   "slug": "mgia01-bni-am-bri-mi-pnm-gabung-ke-danareksa-im",
@@ -148794,8 +149039,8 @@ var ARTICLES = [
  {
   "slug": "eraa-rencanakan-buyback-rp500-miliar-berlaku-hingga-desember",
   "category": "Aksi Korporasi",
-  "title": "ERAA Rencanakan [Buyback] Rp500 Miliar, Berlaku hingga Desember",
-  "deck": "Erajaya Swasembada mengumumkan rencana pembelian kembali saham hingga Rp500 miliar selama tiga bulan mulai 4 September 2026, memakai skema OJK untuk kondisi pasar berfluktuasi signifikan.",
+  "title": "Buyback ERAA 4 Desember: [Realisasi] Rp366 Miliar dari Rp500 Miliar",
+  "deck": "Erajaya merampungkan buyback Rp366,1 miliar (674,38 juta lembar, rata-rata Rp542,22) per 4 Desember 2026, dari anggaran maksimal Rp500 miliar sejak 4 September 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 September 2026",
   "isoDate": "2026-09-03T10:29:35",
@@ -148806,16 +149051,32 @@ var ARTICLES = [
    "ERAA",
    "buyback saham",
    "Erajaya Swasembada",
-   "pasar modal"
+   "saham treasuri"
   ],
   "body": [
-   "Erajaya Swasembada Tbk (ERAA) mengumumkan rencana pembelian kembali saham dengan dana maksimal Rp500 miliar, merujuk pada POJK Nomor 13 Tahun 2023 dan Surat Edaran OJK No. S-10/D.04/2026 tentang kebijakan buyback saat pasar berfluktuasi signifikan, yang berlaku sampai enam bulan sejak tanggal 13 Maret 2026. Jumlah saham yang akan dibeli maksimal 797.500.000 lembar atau setara 5 persen dari saham beredar, dilaksanakan bertahap melalui Bursa Efek Indonesia selama periode 4 September sampai 4 Desember 2026. Perseroan menunjuk PT Ciptadana Sekuritas Asia sebagai pelaksana transaksi, dengan dana bersumber dari kas internal perusahaan.",
-   "Dalam proforma laporan keuangan per 31 Desember 2025 yang disertakan, total aset perusahaan akan turun dari Rp28,86 triliun menjadi Rp28,36 triliun dan ekuitas turun dari Rp10,18 triliun menjadi Rp9,68 triliun jika seluruh anggaran Rp500 miliar terpakai. Laba bersih tetap di angka Rp1,2 triliun dan laba per saham tidak berubah di Rp75,68, karena perhitungan ini masih berbasis pada laporan keuangan 2025 sebelum saham hasil buyback benar-benar ditarik dari peredaran. Perusahaan menyatakan buyback ini tidak akan berdampak material terhadap kegiatan usaha karena modal dan arus kas dinilai memadai.",
-   "Selama periode buyback, komisaris, direktur, pegawai, pemegang saham utama, serta pihak yang punya akses informasi orang dalam dilarang bertransaksi atas saham ERAA. Rencana ini menyusul delapan periode pembelian kembali saham yang sudah dilaporkan Erajaya sejak Maret 2020, termasuk buyback senilai Rp99,86 miliar yang baru rampung dilaporkan pada 2 September 2026 dengan akumulasi saham treasuri mencapai 601.587.822 lembar."
+   "Erajaya Swasembada Tbk (ERAA) menuntaskan program pembelian kembali (buyback) sahamnya per 4 Desember 2026, dengan realisasi 674.381.100 lembar saham atau senilai Rp366,1 miliar, sekitar 73 persen dari pagu maksimal Rp500 miliar yang diumumkan sejak awal September. Harga rata-rata pembelian sepanjang program adalah Rp542,22 per lembar, dan sisa dana yang tidak terpakai sebesar Rp133,9 miliar. Dengan transaksi ini, jumlah saham treasuri Perseroan menjadi 1.250.180.400 lembar.",
+   "Program ini merupakan kelanjutan dari pengumuman 3 September 2026, saat Erajaya merujuk pada POJK Nomor 13 Tahun 2023 dan kebijakan Otoritas Jasa Keuangan soal buyback di kondisi pasar yang berfluktuasi signifikan. Perseroan saat itu mengalokasikan dana maksimal Rp500 miliar untuk membeli hingga 797.500.000 lembar saham atau setara 5 persen dari total saham beredar, dilaksanakan bertahap di Bursa Efek Indonesia selama periode 4 September sampai 4 Desember 2026 dengan PT Ciptadana Sekuritas Asia sebagai pelaksana transaksi, dan dana bersumber dari kas internal. Proforma yang diumumkan saat itu memperkirakan ekuitas turun dari Rp10,18 triliun menjadi Rp9,68 triliun jika seluruh anggaran terpakai, namun karena realisasi akhir hanya Rp366,1 miliar atau 73 persen dari pagu, penyusutan ekuitas yang sebenarnya kemungkinan lebih kecil dari skenario itu.",
+   "Buyback ini adalah bagian dari rangkaian pembelian kembali saham yang sudah dilakukan Erajaya sejak Maret 2020. Sebelum program ini, Perseroan baru menyelesaikan dan melaporkan buyback senilai Rp99,86 miliar pada 2 September 2026. Selama periode pelaksanaan, komisaris, direktur, pegawai, pemegang saham utama, dan pihak yang memiliki akses informasi orang dalam dilarang bertransaksi atas saham ERAA."
   ],
   "fotoAdegan": "Rows of smartphones and accessories on display shelves inside a busy mobile phone retail store, staff assisting customers, evening light",
-  "takeaway": "Laporan ini condong positif bagi Erajaya karena perusahaan memakai kas internal untuk mendukung harga saham di tengah gejolak pasar tanpa mengganggu proyeksi laba maupun laba per saham, sesuai proforma yang mereka sertakan sendiri. Pos yang tersentuh adalah ekuitas, yaitu total kekayaan bersih milik pemegang saham, yang menurut hitungan proforma bisa turun dari Rp10,18 triliun menjadi Rp9,68 triliun kalau seluruh anggaran Rp500 miliar terpakai habis, sementara laba bersih dan laba per saham diperkirakan tetap. Pelaku pasar memperhatikan ekuitas karena penyusutannya berarti bantalan modal perusahaan mengecil, meski dalam kasus ini porsinya tergolong kecil dibanding total ekuitas yang ada. Yang perlu dipantau berikutnya adalah realisasi pembelian sepanjang periode 4 September sampai 4 Desember 2026, mengikuti pola delapan periode buyback sebelumnya sejak 2020 yang seluruhnya terealisasi, termasuk yang baru rampung dilaporkan 2 September 2026 dengan akumulasi 601,6 juta saham treasuri.",
-  "sentimen": "positif"
+  "takeaway": "Laporan realisasi ini kami nilai netral bagi Erajaya: perusahaan menuntaskan rencana buyback yang sudah diumumkan sejak awal September tanpa menambah utang, tetapi dana yang terpakai, Rp366,1 miliar dari pagu Rp500 miliar, berada di bawah batas maksimal sehingga tidak bisa dibaca sebagai sinyal dukungan harga yang sangat agresif. Pos yang tersentuh adalah ekuitas, yaitu total kekayaan bersih milik pemegang saham, yang akan menyusut sesuai porsi dana yang benar-benar terpakai, bukan sebesar skenario proforma penuh Rp500 miliar yang dulu diumumkan; selain itu jumlah saham yang beredar di pasar berkurang karena 674,38 juta lembar kini masuk saham treasuri, membuat total saham treasuri Perseroan menjadi 1,25 miliar lembar. Pelaku pasar mencermati pos ini karena saham yang masuk treasuri tidak lagi dihitung dalam laba per saham, sehingga secara teknis bisa membantu metrik itu, meski besarnya pengaruh baru bisa dipastikan di laporan keuangan berikutnya. Yang perlu dipantau selanjutnya adalah laporan keuangan Erajaya pascaperiode buyback ini, untuk melihat dampak definitif terhadap ekuitas dan laba per saham, karena perhitungan proforma yang diumumkan sebelumnya masih mengasumsikan penyerapan seluruh anggaran Rp500 miliar.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T18:07:48",
+    "ringkas": "Erajaya merampungkan buyback senilai Rp366,1 miliar (674,38 juta lembar saham) per 4 Desember 2026, saham treasuri kini 1,25 miliar lembar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ERAA_E019_92c120e1-c704-4789-9504-02b5ccfc60bc-20261207180750.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Laporan Keterbukaan Informasi Hasil Pembelian Kembali Saham PT Erajaya Swasembada Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-07T18:07:48",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Buyback ERAA rampung, periode pembelian kembali saham berakhir"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "mdla-bukukan-laba-rp226-miliar-naik-12-6-semester-i-2026",

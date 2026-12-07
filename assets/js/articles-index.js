@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi Foods UNVR ke McCormick Rp20,5 Triliun: [Premium] 4,75%",
+  "deck": "Unilever Indonesia merinci ke Bursa bahwa harga jual bisnis Foods ke McCormick senilai Rp20,5 triliun adalah premi 4,75% di atas nilai wajar, dengan RUPS pada 29 Januari 2027.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNVR",
+   "Unilever Indonesia",
+   "McCormick",
+   "transaksi material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_UNVR_E023A_e381c800-504c-45e3-90e8-6d80f7495ee4-20261207194331.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inkp-obligasi-dan-sukuk-rp585-miliar-delisting-8-desember",
+  "category": "Aksi Korporasi",
+  "title": "INKP: Obligasi dan Sukuk Rp585 Miliar [Delisting] 8 Desember",
+  "deck": "Obligasi Seri C senilai Rp338,34 miliar dan sukuk mudharabah Seri C senilai Rp247,09 miliar milik INKP dihapus dari perdagangan BEI mulai 8 Desember 2026 karena jatuh tempo.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk mudharabah",
+   "jatuh tempo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INKP_B012_95476c2b-fc25-42ed-9588-6d74510c9f3f-20261207192510.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-elsa-13-januari-2027-pemanggilan-resmi-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ELSA 13 Januari 2027: [Pemanggilan] Resmi 22 Desember",
+  "deck": "ELSA menjadwalkan RUPSLB elektronik 13 Januari 2027; pemanggilan resmi beserta agenda rapat baru diumumkan 22 Desember 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ELSA",
+   "RUPSLB",
+   "Elnusa Tbk",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ELSA_E001_37c310a8-d2b7-4b5b-84b5-48fd5256213b-20261207183226.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perubahan-dana-ipo-mdla-alihkan-rp23-98-miliar-ke-aam",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Dana IPO MDLA: [Alihkan] Rp23,98 Miliar ke AAM",
+  "deck": "Direksi Medela Potentia mengalihkan Rp23,98 miliar dana IPO dari setoran modal GoApotik menjadi tambahan modal kerja untuk anak usaha distributor farmasi, Anugrah Argon Medica.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDLA",
+   "Medela Potentia",
+   "penggunaan dana IPO",
+   "GoApotik"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MDLA_E019_e9f783e4-dc25-42a2-8732-3f79a5d841fb-20261207174424.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rups-bfin-27-november-susunan-direksi-komisaris-baru-ditetapkan",
+  "category": "Aksi Korporasi",
+  "title": "RUPS BFIN 27 November: [Susunan] Direksi-Komisaris Baru Ditetapkan",
+  "deck": "BFI Finance Indonesia menetapkan susunan baru Direksi, Komisaris, dan Dewan Pengawas Syariah menyusul RUPS 27 November 2026, dengan Sutadi sebagai Presiden Direktur dan Francis Lay Sioe Ho sebagai Presiden Komisaris.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BFIN",
+   "BFI Finance",
+   "Direksi",
+   "Komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BFIN_E019_4062e58a-924c-4726-9be6-a792a06c709c-20261207172949.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
   "category": "Moneter",
   "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
@@ -6434,86 +6514,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bi-proyeksi-ekonomi-ri-tumbuh-5-7-persen-pada-2026",
-  "category": "Makroekonomi",
-  "title": "BI Proyeksi Ekonomi RI Tumbuh [5,7] Persen pada 2026",
-  "deck": "Bank Indonesia memproyeksikan ekonomi tumbuh 4,9-5,7 persen pada 2026 dan 5,2-6,0 persen pada 2027, dengan target pertumbuhan kredit perbankan 9-13 persen.",
-  "date": "27 November 2026",
-  "image": "assets/img/pasar-ikan.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "Pertumbuhan Ekonomi",
-   "Kredit Perbankan",
-   "Proyeksi 2027"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825726.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "smgr-direktur-keuangan-mundur-plt-diisi-wakil-dirut",
-  "category": "Aksi Korporasi",
-  "title": "SMGR: Direktur Keuangan Mundur, [Plt] Diisi Wakil Dirut",
-  "deck": "Sigit Prastowo mundur dari Direktur Keuangan dan Risk Management SMGR untuk pindah ke Jasa Marga; Wakil Dirut Andriano Hosny Panangian ditunjuk sebagai pelaksana tugas.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMGR",
-   "Semen Indonesia",
-   "Direksi",
-   "Jasa Marga"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_SMGR_E019_23519406-e2f6-4200-912f-2639226c4d24-20261127213623.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "prtl-siapkan-rp755-3-miliar-bayar-pokok-bunga-obligasi-ke-20",
-  "category": "Aksi Korporasi",
-  "title": "PRTL Siapkan Rp755,3 Miliar: [Bayar] Pokok-Bunga Obligasi Ke-20",
-  "deck": "PRTL menyatakan siap membayar pokok dan bunga ke-20 Obligasi Berkelanjutan II Tahap II 2021 Seri C senilai Rp755,3 miliar.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRTL",
-   "obligasi",
-   "Protelindo",
-   "pembayaran kupon"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_PRTL_E019_5d806d68-aaee-4068-9f13-d2ed92c00537-20261127205506.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bunga-kpps-mekaar-turun-jadi-8-1-3-juta-perempuan-dapat-kredit",
-  "category": "UMKM",
-  "title": "Bunga KPPS Mekaar [Turun] Jadi 8%, 1,3 Juta Perempuan Dapat Kredit",
-  "deck": "PNM menurunkan bunga pembiayaan KPPS Mekaar dari 17,3-25% menjadi 8% per tahun bagi lebih dari 1,3 juta perempuan prasejahtera pelaku usaha ultra mikro.",
-  "date": "27 November 2026",
-  "image": "assets/img/bunga-kpps-mekaar-turun-jadi-8-1-3-juta-perempuan-dapat-kredit.jpg",
-  "imageV": "mwz3dk49",
-  "tags": [
-   "KPPS Mekaar",
-   "PNM",
-   "UMKM perempuan",
-   "subsidi bunga"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480716-bunga-kpps-mekaar-turun-jadi-8-13-juta-perempuan-prasejahtera"
- },
- {
-  "slug": "bnba-wapres-komisaris-dan-direktur-kepatuhan-mundur",
-  "category": "Aksi Korporasi",
-  "title": "BNBA: Wapres Komisaris dan Direktur Kepatuhan [Mundur]",
-  "deck": "Wapres Komisaris dan Direktur Kepatuhan BNBA mengajukan mundur 26 November 2026, RUPS wajib memutuskan paling lambat 90 hari kemudian.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BNBA",
-   "Bank Bumi Arta",
-   "Komisaris",
-   "Direktur Kepatuhan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BNBA_E019_47c2f250-5d4f-40b1-a0e2-8d3f10a3412b-20261127202558.pdf",
-  "sourceLabel": "IDX"
  }
 ];

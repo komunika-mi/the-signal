@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "b8fN8KCDPS0",
+  "title": "Presiden Prabowo Resmikan Proyek Sampah Jadi Listrik di Palembang",
+  "category": "Energi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto meresmikan proyek pengolahan sampah menjadi energi listrik (PSEL) berkapasitas 21 megawatt di Palembang.",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai investasi infrastruktur energi baru berbasis pengolahan limbah perkotaan."
+ },
+ {
+  "id": "o97Wb_W58wc",
+  "title": "Presiden Prabowo: Sampah Jadi Masalah Nasional",
+  "category": "Energi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyebut pengelolaan sampah sebagai masalah nasional saat meresmikan proyek sampah menjadi energi listrik berkapasitas 21 megawatt di Palembang.",
+  "takeaway": "Pernyataan ini menunjukkan arah kebijakan pemerintah mendorong investasi energi alternatif sebagai solusi masalah limbah perkotaan."
+ },
+ {
   "id": "E8EwHEWotUk",
   "title": "Presiden Prabowo Resmikan Pabrik Sampah Jadi Energi Listrik",
   "category": "Energi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Khusus",
   "summary": "Presiden Prabowo Subianto mengkritik keras penyimpangan sistem ekonomi dan politik Indonesia, termasuk dugaan kebocoran anggaran negara yang disebut mencapai Rp15.000 triliun selama 34 tahun terakhir.",
   "takeaway": "Klaim kebocoran anggaran dalam jumlah sebesar ini relevan bagi pembaca ekonomi karena menyangkut skala persoalan tata kelola fiskal negara, meski angka tersebut masih perlu ditelusuri sumber dan dasar hitungannya."
- },
- {
-  "id": "-zjywxvG_z4",
-  "title": "PT Bhineka Usada Raya Perluas Distribusi Obat ke 38 Provinsi",
-  "category": "Industri",
-  "program": "Inspirasi Pagi",
-  "summary": "PT Bhineka Usada Raya mengembangkan produk farmasi, termasuk obat antimalaria, dan memperluas jaringan distribusinya ke hampir 38 provinsi di Indonesia setiap tahun.",
-  "takeaway": "Menggambarkan dinamika industri farmasi dalam negeri dan upaya perluasan rantai distribusi obat yang berdampak pada akses kesehatan masyarakat."
- },
- {
-  "id": "ezWMNA2SFaw",
-  "title": "Elon Musk Bagi-Bagi Saham SpaceX ke Anak-Anak di AS",
-  "category": "Pasar Modal",
-  "program": "OneNews Update",
-  "summary": "Elon Musk menjanjikan setiap anak di Amerika Serikat akan menerima dua lembar saham SpaceX. Pengumuman itu disampaikan lewat platform X pada Rabu, seperti dilaporkan Reuters.",
-  "takeaway": "Rencana pembagian saham oleh pendiri perusahaan swasta sebesar SpaceX relevan bagi pembaca ekonomi karena menyangkut struktur kepemilikan dan valuasi perusahaan tersebut."
  }
 ];

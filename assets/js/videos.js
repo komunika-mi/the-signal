@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "b8fN8KCDPS0",
+  "title": "Presiden Prabowo Resmikan Proyek Sampah Jadi Listrik di Palembang",
+  "category": "Energi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto meresmikan proyek pengolahan sampah menjadi energi listrik (PSEL) berkapasitas 21 megawatt di Palembang.",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai investasi infrastruktur energi baru berbasis pengolahan limbah perkotaan.",
+  "terbit": "2026-12-07T09:10:15+00:00"
+ },
+ {
+  "id": "o97Wb_W58wc",
+  "title": "Presiden Prabowo: Sampah Jadi Masalah Nasional",
+  "category": "Energi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyebut pengelolaan sampah sebagai masalah nasional saat meresmikan proyek sampah menjadi energi listrik berkapasitas 21 megawatt di Palembang.",
+  "takeaway": "Pernyataan ini menunjukkan arah kebijakan pemerintah mendorong investasi energi alternatif sebagai solusi masalah limbah perkotaan.",
+  "terbit": "2026-12-07T08:59:18+00:00"
+ },
+ {
   "id": "E8EwHEWotUk",
   "title": "Presiden Prabowo Resmikan Pabrik Sampah Jadi Energi Listrik",
   "category": "Energi",

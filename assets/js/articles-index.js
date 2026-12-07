@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
+  "category": "Moneter",
+  "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
+  "deck": "Bank Indonesia melaporkan transaksi mata uang lokal dengan tujuh negara mitra dagang naik lebih dari dua kali lipat hingga Oktober 2026, seiring perluasan QRIS lintas negara.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/konpers-bank.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "Kerja Sama Internasional",
+   "QRIS Antarnegara",
+   "Transaksi Mata Uang Lokal"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826626.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
   "category": "Bisnis",
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
@@ -2368,7 +2384,7 @@ var ARTICLES = [
   "title": "BI Ubah Limbah Uang Rusak Jadi Listrik untuk [30.624] Rumah",
   "deck": "Bank Indonesia mengolah limbah uang rusak menjadi listrik bersama PLN, dengan hasil yang disebut cukup memasok sekitar 30.624 rumah tangga di lima pembangkit.",
   "date": "3 Desember 2026",
-  "image": "assets/img/konpers-bank.jpg",
+  "image": "assets/img/brankas-uang-sentral.jpg",
   "tags": [
    "Bank Indonesia",
    "Limbah Uang",
@@ -6500,22 +6516,6 @@ var ARTICLES = [
    "Asia Intrainvesta"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7378-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-cbdk-rp150-miliar-pembelian-mulai-30-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "Buyback CBDK Rp150 Miliar: [Pembelian] Mulai 30 November 2026",
-  "deck": "CBDK akan membeli kembali saham senilai maksimal Rp150 miliar mulai 30 November 2026 hingga 28 Februari 2027, merespons penurunan harga sahamnya yang mencapai 73,79 persen tahun ini.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBDK",
-   "buyback",
-   "pembelian kembali saham",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_CBDK_E019_596a1a89-f04c-476c-9dce-1df8589f01c4-20261127170643.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-satukan-12-layanan-persaingan-usaha-di-portal-setara",
+  "category": "Bisnis",
+  "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
+  "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "SETARA",
+   "persaingan usaha",
+   "UMKM"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-luncurkan-setara-12-layanan-publik-kini-terintegrasi-dalam-satu-portal",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kppu-denda-pinjaman-online-rp755-miliar-terbesar-di-2026",
+  "category": "Bisnis",
+  "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
+  "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/warung-makan.jpg",
+  "tags": [
+   "KPPU",
+   "Persaingan Usaha",
+   "Pinjaman Online",
+   "Tarif Ojol"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-jatuhkan-denda-rp7272-miliar-dorong-perubahan-tarif-ojol-dan-kebijakan-daerah",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kemendag-buka-idex-2026-hubungkan-desainer-muda-ke-industri",
+  "category": "Industri",
+  "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
+  "deck": "Kemendag menggelar Indonesia Design Exchange 2026 selama empat hari untuk menjodohkan desainer muda dengan pelaku industri, di tengah ekspor produk kreatif yang disebut mencapai US$5,96 miliar hingga Agustus 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "ekonomi kreatif",
+   "ekspor",
+   "desain",
+   "Kemendag"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-jembatani-talenta-muda-desain-dengan-dunia-industri",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
   "category": "Aksi Korporasi",
   "title": "Divestasi Foods UNVR ke McCormick Rp20,5 Triliun: [Premium] 4,75%",
@@ -234,7 +282,7 @@ var ARTICLES = [
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
   "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
   "date": "7 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "MBG",
    "KPPU",
@@ -908,7 +956,7 @@ var ARTICLES = [
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
   "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
   "date": "4 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "Harbolnas",
    "UMKM",
@@ -2737,7 +2785,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -2833,7 +2881,7 @@ var ARTICLES = [
   "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
   "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
   "date": "3 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KPPU",
    "Covidien",
@@ -4346,7 +4394,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -4362,7 +4410,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -4394,7 +4442,7 @@ var ARTICLES = [
   "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
   "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "padat karya",
    "Bank Indonesia",
@@ -4555,7 +4603,7 @@ var ARTICLES = [
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
   "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
   "date": "1 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "bps",
    "neraca-dagang",
@@ -4571,7 +4619,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
   "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
   "date": "1 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "impor",
    "bps",
@@ -4731,7 +4779,7 @@ var ARTICLES = [
   "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
   "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "bps",
    "kereta api",
@@ -4747,7 +4795,7 @@ var ARTICLES = [
   "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
   "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "ekspor",
    "bps",
@@ -4763,7 +4811,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -5251,7 +5299,7 @@ var ARTICLES = [
   "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
   "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
   "date": "30 November 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "CPO",
    "Kakao",
@@ -6340,7 +6388,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
   "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
   "date": "28 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6389,7 +6437,7 @@ var ARTICLES = [
   "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
   "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
   "date": "28 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
+  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
   "tags": [
    "IEU-CEPA",
    "Tarif AS",
@@ -6464,55 +6512,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-2401-00.pdf-0.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose WSKT [Diundur] ke 15 Desember dari 2 Desember",
-  "deck": "Waskita mengundurkan jadwal Public Expose Tahunan 2026 dari 2 Desember menjadi 15 Desember 2026, sementara proses pembukaan suspensi saham masih menunggu syarat administratif ke BEI.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSKT",
-   "Public Expose",
-   "Suspensi Saham",
-   "Waskita Karya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_WSKT_E003_f65016ca-0aba-480b-9939-e0193b3e3a13-20261127230122.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cass-kuartal-iii-2026-laba-bersih-naik-7-5-jadi-rp680-miliar",
-  "category": "Aksi Korporasi",
-  "title": "CASS Kuartal III 2026: [Laba] Bersih Naik 7,5% Jadi Rp680 Miliar",
-  "deck": "Laba bersih CASS naik 7,5 persen jadi Rp680,1 miliar pada sembilan bulan 2026, tapi laba untuk pemegang saham induk nyaris stagnan di Rp173 per saham.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CASS",
-   "laporan keuangan",
-   "kuartal III 2026",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-ee042733-8b83-46e5-8d1c-684ae1eb18b4-1/FinancialStatement-2026-III-CASS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ekspor-ri-ke-uni-eropa-masih-terpusat-di-tiga-negara",
-  "category": "Global",
-  "title": "Ekspor RI ke Uni Eropa Masih [Terpusat] di Tiga Negara",
-  "deck": "Mendag sebut 57 persen ekspor RI ke Uni Eropa masih terpusat di Belanda, Italia, dan Jerman; I-EU CEPA disiapkan buka akses ke 24 negara lain sebelum fasilitas GSP berakhir 2027.",
-  "date": "27 November 2026",
-  "image": "assets/img/ekspor-ri-ke-uni-eropa-masih-terpusat-di-tiga-negara.jpg",
-  "imageV": "mwz3dj7p",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "ekspor",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ekspor-indonesia-ke-uni-eropa-masih-terkonsentrasi-ke-tiga-negara",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

@@ -298,8 +298,8 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual 1 Juta Saham, Suara Turun ke 23,88%",
-  "deck": "Intan Perdana Sukses juga melepas 500.000 saham KDTN pada 30 November, mendahului penjualan 3 Desember; hak suara total turun dari 23,96% ke 23,88%.",
+  "title": "KDTN: Intan Perdana Sukses Jual 1,5 Juta Saham, Suara ke 23,88%",
+  "deck": "Laporan baru OJK ungkap transaksi 27 November yang mendahului dua penjualan lain; total tiga transaksi Intan Perdana Sukses capai 1,5 juta saham, hak suara KDTN turun dari 24,00% ke 23,88%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T21:43:20",
@@ -308,17 +308,17 @@ var ARTICLES = [
   "emiten": "KDTN",
   "tags": [
    "KDTN",
-   "Puri Sentul Permai",
    "Laporan Kepemilikan Saham",
-   "Intan Perdana Sukses"
+   "Intan Perdana Sukses",
+   "Puri Sentul Permai"
   ],
   "body": [
-   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses juga menjual 500.000 saham KDTN pada 30 November 2026 dengan harga Rp230 per saham. Transaksi ini mendahului penjualan 500.000 saham lain yang sudah dilaporkan sebelumnya pada 3 Desember 2026, sehingga total saham yang dilepas Intan Perdana Sukses dalam waktu kurang dari sepekan mencapai 1.000.000 lembar.",
-   "Akibat dua transaksi tersebut, kepemilikan Intan Perdana Sukses di KDTN berkurang dari 299.500.000 lembar menjadi 298.500.000 lembar. Hak suaranya di KDTN turun dari 23,96% menjadi 23,92% setelah transaksi pertama, lalu turun lagi menjadi 23,88% setelah transaksi kedua.",
-   "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Kedua transaksi tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan ke OJK sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. Kedua laporan itu sama-sama disampaikan pada 7 Desember 2026, meski tanggal transaksinya berbeda."
+   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses menjual 500.000 saham KDTN pada 27 November 2026 dengan harga Rp240 per saham. Transaksi ini ternyata mendahului dua transaksi lain yang sudah dilaporkan sebelumnya, yaitu penjualan 500.000 saham pada 30 November 2026 dan 500.000 saham pada 3 Desember 2026. Dengan laporan terbaru ini, total saham yang dilepas Intan Perdana Sukses dalam rangkaian tiga transaksi tersebut mencapai 1.500.000 lembar.",
+   "Sebelum transaksi 27 November, Intan Perdana Sukses memegang 300.000.000 lembar saham KDTN dengan hak suara 24,00%. Tiga transaksi penjualan berturut-turut mengurangi kepemilikannya secara bertahap: menjadi 299.500.000 lembar (23,96%) setelah transaksi 27 November, 299.000.000 lembar (23,92%) setelah transaksi 30 November, dan akhirnya 298.500.000 lembar (23,88%) setelah transaksi 3 Desember 2026.",
+   "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Ketiga transaksi tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan ke OJK sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. Meski tanggal transaksinya berbeda-beda, yaitu 27 November, 30 November, dan 3 Desember 2026, ketiga laporan itu sama-sama disampaikan ke OJK pada 7 Desember 2026."
   ],
   "fotoAdegan": "Aerial view of hillside villa rooftops and a landscaped golf course in a resort town, soft morning haze, Indonesia",
-  "takeaway": "Penilaian ini tetap netral, karena total 1.000.000 saham yang dilepas Intan Perdana Sukses lewat dua transaksi beruntun hanya setara sekitar 0,33 persen dari kepemilikannya sebelumnya, masih terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN. Yang tersentuh adalah hak suara pelapor, yakni persentase kekuatan suaranya dalam rapat pemegang saham, yang turun dari 23,96 persen menjadi 23,88 persen akibat transaksi pada 30 November dan 3 Desember 2026, tanpa mengubah posisinya sebagai pemegang saham besar non-pengendali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan dalam waktu dekat, karena dua transaksi beruntun dalam kurang dari sepekan ini belum cukup disebut tren tapi juga belum bisa diabaikan; dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
+  "takeaway": "Penilaian ini tetap netral, karena total 1.500.000 saham yang dilepas Intan Perdana Sukses lewat tiga transaksi beruntun hanya setara sekitar 0,5 persen dari kepemilikannya semula sebanyak 300 juta lembar, masih terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN. Yang tersentuh adalah hak suara pelapor, yakni persentase kekuatan suaranya dalam rapat pemegang saham, yang turun dari 24,00 persen menjadi 23,88 persen akibat tiga transaksi pada 27 November, 30 November, dan 3 Desember 2026, tanpa mengubah posisinya sebagai pemegang saham besar non-pengendali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan, karena pola tiga transaksi beruntun dalam waktu kurang dari dua pekan ini mulai menunjukkan kecenderungan bertahap meski besarannya masih kecil. Dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
   "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
@@ -328,9 +328,15 @@ var ARTICLES = [
     "ringkas": "Intan Perdana Sukses juga menjual 500.000 saham KDTN pada 30 November 2026, mendahului penjualan serupa 3 Desember, hak suara turun ke 23,88%.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-0724-00.pdf-0.pdf",
     "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   },
+   {
+    "tanggal": "2026-12-07T21:28:43",
+    "ringkas": "Dokumen baru ungkap transaksi 27 November: Intan Perdana Sukses jual 500.000 saham lagi, total tiga transaksi jadi 1,5 juta saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3474-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
    }
   ],
-  "diperbarui": "2026-12-07T21:36:26"
+  "diperbarui": "2026-12-07T21:28:43"
  },
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
@@ -802,6 +808,33 @@ var ARTICLES = [
   "fotoGagal": 4
  },
  {
+  "slug": "ppri-direksi-irsyad-hanif-jual-5-juta-saham-hak-suara-3-72",
+  "category": "Aksi Korporasi",
+  "title": "PPRI: Direksi Irsyad Hanif [Jual] 5 Juta Saham, Hak Suara 3,72%",
+  "deck": "Direktur Paperocks Indonesia, Irsyad Hanif, melepas 5 juta saham PPRI pada 1 Desember 2026 seharga Rp63 per saham, hak suaranya turun dari 4,19 persen menjadi 3,72 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:52:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3166-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRI",
+  "tags": [
+   "PPRI",
+   "laporan kepemilikan saham",
+   "direksi",
+   "divestasi saham"
+  ],
+  "body": [
+   "Irsyad Hanif, anggota Direksi PT Paperocks Indonesia Tbk (PPRI), melaporkan kepada Otoritas Jasa Keuangan bahwa ia menjual 5.000.000 lembar saham perusahaan tersebut. Laporan yang disampaikan pada 7 Desember 2026 itu menyebutkan transaksi dilakukan secara tidak langsung pada 1 Desember 2026, dengan harga Rp63 per saham dan klasifikasi saham biasa. Tujuan transaksi yang dicantumkan dalam dokumen adalah divestasi.",
+   "Dengan penjualan ini, kepemilikan saham Irsyad di PPRI berkurang dari 45.000.000 lembar menjadi 40.000.000 lembar, turun sekitar 11,1 persen dari jumlah yang sebelumnya ia pegang. Porsi hak suaranya di perusahaan ikut turun dari 4,19 persen menjadi 3,72 persen. Berdasarkan harga transaksi yang tercantum, nilai saham yang dilepas sekitar Rp315 juta."
+  ],
+  "fotoAdegan": "Stacks of brown kraft paper sheets on pallets inside a paper mill warehouse, forklift passing by, industrial lighting",
+  "takeaway": "Laporan ini condong negatif bagi sentimen terhadap PPRI, karena seorang direksi melepas lebih dari 11 persen dari saham pribadinya dalam satu transaksi, sebuah porsi yang cukup besar untuk dibaca pasar sebagai berkurangnya keyakinan insider, meski dampaknya ke hak suara total perusahaan masih tipis. Yang tersentuh di sini bukan kas atau ekuitas perusahaan, sebab ini transaksi jual beli di pasar sekunder antar pemegang saham, bukan uang yang masuk atau keluar dari kas PPRI. Yang berubah hanyalah struktur kepemilikan dan hak suara, yaitu persentase kendali seorang pemegang saham atas keputusan di rapat pemegang saham, yang bagi Irsyad Hanif turun dari 4,19 persen menjadi 3,72 persen. Yang perlu dipantau berikutnya adalah apakah direksi atau komisaris lain PPRI menyusul dengan laporan kepemilikan serupa dalam waktu dekat, terutama karena ini terjadi di tengah proses pergantian direktur utama dan komisaris perusahaan yang baru dilaporkan mundur pekan ini.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
   "category": "Aksi Korporasi",
   "title": "FPNI Tanggapi UMA Bursa: Harga Saham [Melonjak] 24,6% ke Rp486",
@@ -827,6 +860,34 @@ var ARTICLES = [
   "takeaway": "Laporan ini netral bagi fundamental FPNI karena baik manajemen maupun pengendalinya, LCTISB, menegaskan tidak ada rencana korporasi atau kepemilikan baru yang mendasari lonjakan harga saham tersebut. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang disinggung dalam penjelasan ini, sehingga volume transaksi yang melonjak sekitar 33 kali lipat dan harga yang melompat 24,62 persen dalam sehari lebih pantas dibaca sebagai pergerakan spekulatif di pasar sekunder, bukan sinyal perubahan kinerja perusahaan. Yang perlu dipantau berikutnya adalah apakah Bursa Efek Indonesia akan kembali mengirim permintaan penjelasan serupa atau bahkan status pemantauan khusus jika volatilitas transaksi FPNI berlanjut, mengingat Perseroan sendiri menyatakan tidak ada agenda aksi korporasi dalam tiga bulan ke depan.",
   "sentimen": "netral",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "cybr-inv-management-tambah-4-15-juta-saham-hak-suara-36-81",
+  "category": "Aksi Korporasi",
+  "title": "CYBR: INV Management [Tambah] 4,15 Juta Saham, Hak Suara 36,81%",
+  "deck": "INV Management Pte Ltd menambah 4,15 juta saham ITSEC Asia (CYBR) lewat 16 kali pembelian pada 19 November hingga 4 Desember 2026, hak suaranya naik menjadi 36,807 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:45:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4688-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CYBR",
+  "tags": [
+   "CYBR",
+   "ITSEC Asia",
+   "kepemilikan saham",
+   "INV Management"
+  ],
+  "body": [
+   "INV Management Pte Ltd, pemegang saham asing PT ITSEC Asia Tbk (CYBR) yang bukan anggota direksi maupun dewan komisaris perseroan, melaporkan kepada OJK bahwa kepemilikan sahamnya bertambah dari 4.960.494.394 saham menjadi 4.964.644.494 saham, atau naik 4.150.100 saham. Dengan penambahan itu, hak suaranya di CYBR naik dari 36,776 persen menjadi 36,807 persen. Seluruh pembelian dilakukan secara tidak langsung dengan tujuan investasi.",
+   "Rincian laporan menunjukkan pembelian terbesar terjadi pada 19 November 2026 sebanyak 3.328.000 saham melalui lima transaksi dengan harga berkisar Rp326 hingga Rp334 per saham. Pada 23 November 2026, INV Management kembali membeli 462.000 saham lewat enam transaksi di kisaran harga Rp324 hingga Rp334 per saham. Pembelian terakhir tercatat pada 4 Desember 2026 sebanyak 360.100 saham melalui lima transaksi dengan harga Rp360 hingga Rp368 per saham.",
+   "Dengan total kepemilikan hampir 4,96 miliar saham, INV Management tetap berada di atas sepertiga saham beredar CYBR, menjadikannya salah satu pemegang saham utama perseroan di sektor keamanan siber tersebut."
+  ],
+  "fotoAdegan": "Technicians monitoring rows of server racks in a dim data center, blue indicator lights glowing, cables neatly bundled",
+  "takeaway": "Laporan ini netral bagi ITSEC Asia karena tambahan kepemilikan yang dilaporkan hanya sekitar 0,08 persen dari saham yang sudah dipegang INV Management, terlalu kecil untuk dibaca sebagai sinyal kuat meski arahnya menambah, bukan melepas, saham. Hak suara menunjukkan porsi kendali seorang pemegang saham dalam rapat umum pemegang saham, dan kenaikan tipis dari 36,776 persen ke 36,807 persen praktis tidak mengubah posisi INV Management sebagai pemegang saham besar, serta tidak menambah jumlah saham beredar perseroan sehingga laba per saham investor lain tidak terpengaruh. Yang perlu dipantau adalah apakah laporan kepemilikan berikutnya dari INV Management menunjukkan pola akumulasi yang berlanjut atau berhenti di level saat ini, karena dokumen ini sendiri tidak mencantumkan agenda atau tenggat lanjutan selain tanggal-tanggal transaksi yang sudah terjadi.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "public-expose-irsx-10-desember-rights-issue-12-39-miliar-saham",
@@ -1054,6 +1115,34 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan dengan Pengunduran Diri Direktur Perseroan"
  },
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-688-500-saham-hak-suara-36-18",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 688.500 Saham, Hak Suara 36,18%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 688.500 saham lewat perjanjian repo pada 3-4 Desember 2026, hak suaranya naik tipis jadi 36,1771%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:02:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3624-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRTG",
+  "tags": [
+   "SRTG",
+   "Edwin Soeryadjaya",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "body": [
+   "Edwin Soeryadjaya, Dewan Komisaris PT Saratoga Investama Sedaya Tbk (SRTG), melaporkan pembelian tidak langsung atas 688.500 saham SRTG kepada Otoritas Jasa Keuangan pada 7 Desember 2026. Dengan tambahan ini, kepemilikannya naik dari 4.906.672.690 lembar menjadi 4.907.361.190 lembar, sementara hak suaranya bergeser tipis dari 36,172 persen menjadi 36,1771 persen.",
+   "Pembelian dilakukan dalam dua transaksi terpisah yang tercatat sebagai perjanjian repo, yakni transaksi jual beli saham disertai kesepakatan untuk dibeli atau dijual kembali di kemudian hari, instrumen yang lazim dipakai sebagai cara mendapatkan dana tunai dengan saham sebagai jaminan. Transaksi pertama sebanyak 313.500 saham biasa dieksekusi pada 3 Desember 2026 dengan harga Rp1.732 per saham, disusul 375.000 saham pada 4 Desember 2026 dengan harga Rp1.707 per saham. Total nilai kedua transaksi tersebut sekitar Rp1,18 miliar, dengan tujuan transaksi yang tercatat sebagai investasi.",
+   "Sebelum transaksi ini, Edwin sudah menguasai lebih dari sepertiga saham SRTG yang beredar. Tambahan 688.500 saham tersebut hanya setara 0,014 persen dari kepemilikannya yang sudah ada, sehingga porsinya di perusahaan nyaris tidak bergeser dari posisi sebelumnya."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, pedestrians crossing a busy street, morning light",
+  "takeaway": "Laporan ini netral bagi SRTG karena ukurannya terlalu kecil untuk dibaca sebagai sinyal keyakinan atau kekhawatiran apa pun, nilainya hanya sekitar Rp1,18 miliar dan menambah kepemilikan Edwin cuma 0,014 persen dari saham yang sudah dipegangnya. Yang tersentuh di sini adalah komposisi pemegang saham pengendali dan hak suara, yakni persentase suara yang dipegang seseorang saat perusahaan mengambil keputusan lewat RUPS, dan di sini pergeserannya nyaris tidak terasa, dari 36,172 persen menjadi 36,1771 persen. Dokumen ini tidak mencantumkan agenda RUPS atau tenggat lanjutan, sehingga yang perlu dipantau justru apakah transaksi repo serupa dari Edwin atau pihak terafiliasi lain muncul lagi di laporan-laporan berikutnya, yang baru akan berarti jika akumulasinya membesar.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "dematerialisasi-gmtd-pemegang-saham-fisik-wajib-lapor-sebelum-2030",
   "category": "Aksi Korporasi",
   "title": "[Dematerialisasi] GMTD: Pemegang Saham Fisik Wajib Lapor Sebelum 2030",
@@ -1155,6 +1244,34 @@ var ARTICLES = [
     "acara": "Pelaksanaan Public Expose Tahunan BULL"
    }
   ]
+ },
+ {
+  "slug": "pura-cgs-international-jual-2-3-juta-saham-hak-suara-ke-5-96",
+  "category": "Aksi Korporasi",
+  "title": "PURA: CGS International [Jual] 2,3 Juta Saham, Hak Suara ke 5,96%",
+  "deck": "CGS International Securities Singapore melepas 2,3 juta saham PURA pada 1 Desember 2026 seharga Rp26 per saham, hak suaranya turun dari 6,00% jadi 5,96%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T15:50:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6302-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PURA",
+  "tags": [
+   "PURA",
+   "kepemilikan saham",
+   "CGS International",
+   "pasar modal"
+  ],
+  "body": [
+   "CGS International Securities Singapore Pte Ltd, pemegang saham asing PT Putra Rajawali Kencana Tbk (PURA), melaporkan penjualan 2.300.000 lembar saham PURA pada 1 Desember 2026 dengan harga Rp26 per saham. Transaksi ini tercatat berjenis repurchase agreement, semacam transaksi jual beli saham dengan perjanjian membeli kembali di kemudian hari, dengan tujuan yang disebut dalam dokumen sebagai penjualan dalam rangka penukaran (sale trade in exchange). Kepemilikan saham ini berstatus tidak langsung.",
+   "Sebelum transaksi, CGS International memegang 377.971.000 lembar saham PURA, setara 6,00 persen hak suara perusahaan. Setelah penjualan tersebut, kepemilikannya turun menjadi 375.671.000 lembar saham, atau 5,96 persen hak suara. Dengan kata lain, dari seluruh saham yang dipegangnya, CGS International hanya melepas sekitar 0,6 persen, jumlah yang relatif kecil dibandingkan total kepemilikannya.",
+   "Laporan ini disampaikan kepada Otoritas Jasa Keuangan pada 7 Desember 2026, sesuai Pasal 2 Ayat 1 Peraturan OJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. CGS International bukan anggota direksi maupun dewan komisaris PURA, melainkan pemegang saham institusi asing."
+  ],
+  "fotoAdegan": "Exterior of modern glass office towers in a financial district at dusk, city lights beginning to glow, wide street view",
+  "takeaway": "Transaksi ini netral bagi PURA, sebab saham yang dilepas CGS International hanya sekitar 0,6 persen dari kepemilikannya sendiri dan hak suaranya nyaris tidak bergeser, dari 6,00 persen menjadi 5,96 persen, jadi belum bisa dibaca sebagai sinyal sikap terhadap saham ini. Pos yang tersentuh di sini adalah struktur pemegang saham, bukan kinerja keuangan perusahaan, karena besar hak suara yang dipegang satu pihak menentukan seberapa besar pengaruhnya saat rapat pemegang saham mengambil keputusan, dan pergeseran sekecil ini biasanya tidak mengubah jalannya perusahaan. Yang perlu dipantau berikutnya adalah apakah CGS International melanjutkan pelepasan saham PURA dalam laporan-laporan susulan, karena pola penjualan berulang oleh pemegang saham asing bisa, seiring waktu, mengubah komposisi kepemilikan secara lebih berarti.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "klarifikasi-bursa-gzco-3-desember-tak-ada-fakta-material",

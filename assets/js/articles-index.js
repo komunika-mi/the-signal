@@ -171,15 +171,15 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual 1 Juta Saham, Suara Turun ke 23,88%",
-  "deck": "Intan Perdana Sukses juga melepas 500.000 saham KDTN pada 30 November, mendahului penjualan 3 Desember; hak suara total turun dari 23,96% ke 23,88%.",
+  "title": "KDTN: Intan Perdana Sukses Jual 1,5 Juta Saham, Suara ke 23,88%",
+  "deck": "Laporan baru OJK ungkap transaksi 27 November yang mendahului dua penjualan lain; total tiga transaksi Intan Perdana Sukses capai 1,5 juta saham, hak suara KDTN turun dari 24,00% ke 23,88%.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KDTN",
-   "Puri Sentul Permai",
    "Laporan Kepemilikan Saham",
-   "Intan Perdana Sukses"
+   "Intan Perdana Sukses",
+   "Puri Sentul Permai"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -425,6 +425,22 @@ var ARTICLES = [
   "sourceLabel": "Bank Indonesia"
  },
  {
+  "slug": "ppri-direksi-irsyad-hanif-jual-5-juta-saham-hak-suara-3-72",
+  "category": "Aksi Korporasi",
+  "title": "PPRI: Direksi Irsyad Hanif [Jual] 5 Juta Saham, Hak Suara 3,72%",
+  "deck": "Direktur Paperocks Indonesia, Irsyad Hanif, melepas 5 juta saham PPRI pada 1 Desember 2026 seharga Rp63 per saham, hak suaranya turun dari 4,19 persen menjadi 3,72 persen.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPRI",
+   "laporan kepemilikan saham",
+   "direksi",
+   "divestasi saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3166-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
   "category": "Aksi Korporasi",
   "title": "FPNI Tanggapi UMA Bursa: Harga Saham [Melonjak] 24,6% ke Rp486",
@@ -438,6 +454,22 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_FPNI_E023A_01d66b66-087b-49b9-a06e-2f543e282910-20261207164648.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cybr-inv-management-tambah-4-15-juta-saham-hak-suara-36-81",
+  "category": "Aksi Korporasi",
+  "title": "CYBR: INV Management [Tambah] 4,15 Juta Saham, Hak Suara 36,81%",
+  "deck": "INV Management Pte Ltd menambah 4,15 juta saham ITSEC Asia (CYBR) lewat 16 kali pembelian pada 19 November hingga 4 Desember 2026, hak suaranya naik menjadi 36,807 persen.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CYBR",
+   "ITSEC Asia",
+   "kepemilikan saham",
+   "INV Management"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4688-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -553,6 +585,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-688-500-saham-hak-suara-36-18",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 688.500 Saham, Hak Suara 36,18%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 688.500 saham lewat perjanjian repo pada 3-4 Desember 2026, hak suaranya naik tipis jadi 36,1771%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRTG",
+   "Edwin Soeryadjaya",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3624-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "dematerialisasi-gmtd-pemegang-saham-fisik-wajib-lapor-sebelum-2030",
   "category": "Aksi Korporasi",
   "title": "[Dematerialisasi] GMTD: Pemegang Saham Fisik Wajib Lapor Sebelum 2030",
@@ -598,6 +646,22 @@ var ARTICLES = [
    "FPSO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BULL_E003_bdbbec18-3f70-4815-8c16-fd063442f0b1-20261207155417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pura-cgs-international-jual-2-3-juta-saham-hak-suara-ke-5-96",
+  "category": "Aksi Korporasi",
+  "title": "PURA: CGS International [Jual] 2,3 Juta Saham, Hak Suara ke 5,96%",
+  "deck": "CGS International Securities Singapore melepas 2,3 juta saham PURA pada 1 Desember 2026 seharga Rp26 per saham, hak suaranya turun dari 6,00% jadi 5,96%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PURA",
+   "kepemilikan saham",
+   "CGS International",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6302-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6440,69 +6504,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-latih-kembali-pengelola-56-pasar-terdampak-bencana-sumatra",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "plan-direksi-antonyo-jual-9-09-juta-saham-via-repo-suara-ke-1-19",
-  "category": "Aksi Korporasi",
-  "title": "PLAN: Direksi Antonyo [Jual] 9,09 Juta Saham via Repo, Suara ke 1,19%",
-  "deck": "Direksi PT Planet Properindo Jaya Tbk menjual 9,09 juta saham lewat repurchase agreement pada 23-27 November, hak suara turun dari 2,21% menjadi 1,19%.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PLAN",
-   "Antonyo Hartono Tanujaya",
-   "Laporan Kepemilikan Saham",
-   "Repurchase Agreement"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-2472-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hexa-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "HEXA: Dematerialisasi Saham Warkat, [Tenggat] 6 Mei 2030",
-  "deck": "Hexindo Adiperkasa (HEXA) mengumumkan proses dematerialisasi saham fisik milik pemegang saham, dengan tenggat konversi 6 Mei 2030 sebelum berstatus aset tak diklaim.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HEXA",
-   "dematerialisasi saham",
-   "OJK",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HEXA_E019_0280248c-39ef-4451-bdd7-64de8ff9bf2e-20261130103858.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ijee-27-november-direktur-utama-baru-shannedy-ong",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB IJEE 27 November: [Direktur Utama] Baru Shannedy Ong",
-  "deck": "RUPSLB sirkuler IJEE 27 November 2026 menyetujui Shannedy Ong sebagai Direktur Utama baru, menggantikan Hendrik Tee yang mundur sejak 20 November 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IJEE",
-   "Direksi",
-   "RUPSLB",
-   "Pergantian Direktur Utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_IJEE_E019_8b395a60-e957-46d3-bc8e-20ea797dbcf0-20261130103526.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inci-terima-ruko-rp4-73-miliar-lunasi-piutang-wtupi",
-  "category": "Aksi Korporasi",
-  "title": "INCI Terima Ruko Rp4,73 Miliar [Lunasi] Piutang WTUPI",
-  "deck": "WTUPI melunasi sebagian utang dagangnya ke INCI senilai Rp4,735 miliar lewat satu unit ruko di Jakarta Pusat, bukan uang tunai.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INCI",
-   "transaksi afiliasi",
-   "piutang usaha",
-   "WTUPI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INCI_E025A_024d6114-820c-4c50-ba52-bbc5c6fc5e23-20261130102325.pdf",
-  "sourceLabel": "IDX"
  }
 ];

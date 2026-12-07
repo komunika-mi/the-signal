@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "TY2DA7V1b-A",
+  "title": "TicketHub Nusantara, Platform Wisata AI Karya Anak Bangsa, Diluncurkan",
+  "category": "Teknologi",
+  "program": "tvOneNews",
+  "summary": "TicketHub Nusantara resmi melakukan soft launching di Grand City Surabaya pada 4 Desember 2026, memperkenalkan platform perjalanan digital berbasis kecerdasan buatan karya anak bangsa.",
+  "takeaway": "Peluncuran ini relevan bagi pembaca yang mengikuti perkembangan industri teknologi dan bisnis pariwisata digital dalam negeri.",
+  "terbit": "2026-12-07T18:23:46+00:00"
+ },
+ {
   "id": "b8fN8KCDPS0",
   "title": "Presiden Prabowo Resmikan Proyek Sampah Jadi Listrik di Palembang",
   "category": "Energi",

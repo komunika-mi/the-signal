@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "TY2DA7V1b-A",
+  "title": "TicketHub Nusantara, Platform Wisata AI Karya Anak Bangsa, Diluncurkan",
+  "category": "Teknologi",
+  "program": "tvOneNews",
+  "summary": "TicketHub Nusantara resmi melakukan soft launching di Grand City Surabaya pada 4 Desember 2026, memperkenalkan platform perjalanan digital berbasis kecerdasan buatan karya anak bangsa.",
+  "takeaway": "Peluncuran ini relevan bagi pembaca yang mengikuti perkembangan industri teknologi dan bisnis pariwisata digital dalam negeri."
+ },
+ {
   "id": "b8fN8KCDPS0",
   "title": "Presiden Prabowo Resmikan Proyek Sampah Jadi Listrik di Palembang",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Inspirasi Pagi",
   "summary": "Batam disebut berperan strategis sebagai gerbang investasi berorientasi global sekaligus simpul rantai pasok dan ekonomi utama di koridor barat Indonesia, yakni Sumatera.",
   "takeaway": "Relevan bagi pembaca ekonomi karena mengangkat posisi Batam sebagai simpul investasi dan rantai pasok di kawasan Sumatera."
- },
- {
-  "id": "IpWMGo4z3e8",
-  "title": "Presiden Prabowo Ungkap Dugaan Kebocoran Rp15.000 Triliun",
-  "category": "Makroekonomi",
-  "program": "Kabar Khusus",
-  "summary": "Presiden Prabowo Subianto mengkritik keras penyimpangan sistem ekonomi dan politik Indonesia, termasuk dugaan kebocoran anggaran negara yang disebut mencapai Rp15.000 triliun selama 34 tahun terakhir.",
-  "takeaway": "Klaim kebocoran anggaran dalam jumlah sebesar ini relevan bagi pembaca ekonomi karena menyangkut skala persoalan tata kelola fiskal negara, meski angka tersebut masih perlu ditelusuri sumber dan dasar hitungannya."
  }
 ];

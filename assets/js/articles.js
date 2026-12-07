@@ -805,7 +805,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah makin banyak transaksi dagang dan investasi Indonesia dengan tujuh negara mitra, termasuk Tiongkok dan Korea Selatan, yang kini bisa langsung dibayar dengan rupiah dan mata uang setempat tanpa singgah ke dolar AS, dan nilainya sudah lebih dari dua kali lipat dalam setahun. Pembayaran lewat kode QR juga makin lazim dipakai turis asing di Indonesia maupun warga Indonesia yang belanja di luar negeri, karena biayanya lebih murah dibanding transfer bank biasa. Yang kena dampak paling langsung adalah eksportir, importir, dan pelaku usaha yang berdagang dengan ketujuh negara mitra itu, serta wisatawan yang sering bepergian ke Thailand, Malaysia, Singapura, Jepang, Korea Selatan, dan Tiongkok. Arahnya terlihat jelas, Bank Indonesia makin serius mengurangi ketergantungan pada dolar AS dalam transaksi dengan mitra dagang utama dan memperbanyak jaring pengaman di luar cadangan devisa, sebagai respons atas gejolak geopolitik yang makin tak menentu. Yang akan menentukan apakah arah ini berlanjut adalah apakah BI menambah lagi negara mitra transaksi mata uang lokal atau memperluas QRIS antarnegara ke pasar baru pada laporan tahun berikutnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ppri-direksi-irsyad-hanif-jual-5-juta-saham-hak-suara-3-72",

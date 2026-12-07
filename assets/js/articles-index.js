@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cadangan-devisa-ri-naik-ke-us-147-9-miliar-november",
+  "category": "Moneter",
+  "title": "Cadangan Devisa RI [Naik] ke US$147,9 Miliar November",
+  "deck": "Cadangan devisa Indonesia naik menjadi US$147,9 miliar pada akhir November 2026, didukung penerbitan sukuk dan obligasi global pemerintah di tengah pembayaran utang luar negeri yang jatuh tempo.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/rupiah-kurs.jpg",
+  "tags": [
+   "cadangan devisa",
+   "Bank Indonesia",
+   "rupiah",
+   "utang luar negeri"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "mrat-direksi-jodi-andrea-tambah-17-400-saham-hak-suara-0-44",
   "category": "Aksi Korporasi",
   "title": "MRAT: Direksi Jodi Andrea [Tambah] 17.400 Saham, Hak Suara 0,44%",
@@ -35,6 +51,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "telkom-bidik-investasi-pusat-data-ai-di-forum-naf-2026",
+  "category": "Teknologi",
+  "title": "Telkom Bidik Investasi [Pusat Data] AI di Forum NAF 2026",
+  "deck": "TelkomGroup menjajaki peluang investasi pusat data AI di New Asia Forum 2026 Bali, seiring arahan Danantara menjadikan bisnis ini prioritas dengan peta jalan yang terukur.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/telkom-bidik-investasi-pusat-data-ai-di-forum-naf-2026.jpg",
+  "imageV": "mxcraxka",
+  "tags": [
+   "Telkom",
+   "Data Center",
+   "AI",
+   "Danantara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482343-naf-2026-telkomgroup-bidik-peluang-investasi-data-center-siapkan-infrastruktur"
  },
  {
   "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
@@ -6479,39 +6512,6 @@ var ARTICLES = [
    "laba bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-42b6bfd6-a3b1-45a1-8e48-9c493f20f891-1/FinancialStatement-2026-III-KKGI.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bp-batam-perkuat-regulasi-jadi-gerbang-investasi-global",
-  "category": "Industri",
-  "title": "BP Batam Perkuat Regulasi Jadi [Gerbang] Investasi Global",
-  "deck": "BP Batam memperkuat regulasi, perizinan, dan layanan agar jadi gerbang investasi, manufaktur, data center, dan logistik regional, didukung empat aturan baru 2025.",
-  "date": "27 November 2026",
-  "image": "assets/img/bp-batam-perkuat-regulasi-jadi-gerbang-investasi-global.jpg",
-  "imageV": "mwyrlev2",
-  "tags": [
-   "BP Batam",
-   "investasi",
-   "KPBPB",
-   "Batam"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480636-bidik-jadi-gerbang-investasi-global-bp-batam-perkuat-regulasi-hingga-layanan"
- },
- {
-  "slug": "penjelasan-bursa-mdln-27-november-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "Penjelasan Bursa MDLN 27 November: [Tak Ada] Informasi Material",
-  "deck": "MDLN menjawab permintaan penjelasan Bursa soal volatilitas sahamnya: tak ada info material baru, dan pemegang saham utama tak berencana ubah kepemilikan.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDLN",
-   "Modernland Realty",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_MDLN_E023A_ae244d48-414e-4731-8ea1-1cbaa67f1fe0-20261127144357.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -21,6 +21,134 @@ var ARTICLES = [
   "sourceLabel": "Bank Indonesia"
  },
  {
+  "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
+  "category": "Aksi Korporasi",
+  "title": "FPNI Tanggapi UMA Bursa: Harga Saham [Melonjak] 24,6% ke Rp486",
+  "deck": "Lotte Chemical Titan (FPNI) menegaskan tidak ada informasi material di balik lonjakan harga sahamnya 24,62 persen ke Rp486 pada 2 Desember 2026, menyusul permintaan penjelasan Bursa Efek Indonesia.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FPNI",
+   "UMA",
+   "Lotte Chemical Titan",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_FPNI_E023A_01d66b66-087b-49b9-a06e-2f543e282910-20261207164648.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-irsx-10-desember-rights-issue-12-39-miliar-saham",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IRSX 10 Desember: [Rights Issue] 12,39 Miliar Saham",
+  "deck": "Materi Public Expose IRSX memuat laba bersih 9M 2026 Rp33,85 miliar dan rencana rights issue hingga 12,39 miliar saham yang masih menunggu izin OJK.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IRSX",
+   "Public Expose",
+   "Rights Issue",
+   "Folago Global Nusantara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IRSX_E003_ac398512-cfd9-493e-b7b5-9a48ee68e58a-20261207163821.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-yupi-dijadwalkan-13-januari-2027-dps-21-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB YUPI Dijadwalkan 13 Januari 2027, [DPS] 21 Desember 2026",
+  "deck": "YUPI menjadwalkan RUPSLB pada 13 Januari 2027. Pemegang saham berhak hadir adalah yang tercatat di daftar pemegang saham per 21 Desember 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "YUPI",
+   "RUPSLB",
+   "Yupi Indo Jelly Gum",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_YUPI_E001_d43021ec-9b2e-419a-a81d-5ddb2bcc4644-20261207163548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buyback-nobu-rp50-miliar-pembelian-mulai-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Buyback NOBU Rp50 Miliar: [Pembelian] Mulai 7 Desember",
+  "deck": "NOBU akan membeli kembali sahamnya senilai maksimal Rp50 miliar pada 7 Desember 2026 sampai 6 Maret 2027 memakai dana internal.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NOBU",
+   "buyback saham",
+   "Bank Nationalnobu",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720-20261207162513.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jecx-same-dan-msl-berencana-tambah-kepemilikan-saham",
+  "category": "Aksi Korporasi",
+  "title": "JECX: SAME dan MSL Berencana [Tambah] Kepemilikan Saham",
+  "deck": "Dua pemegang saham JECX, SAME (35,75%) dan MSL (9,21%), menyatakan berencana menambah kepemilikan saham, menjawab permintaan penjelasan Bursa atas volatilitas transaksi saham JECX.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JECX",
+   "pemegang saham",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_JECX_E023A_9a49a9fc-248e-444a-9cad-cf9e6f691bb7-20261207161238.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bebs-direktur-madya-yuni-santosa-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "BEBS: Direktur Madya Yuni Santosa Mundur, [RUPS] Jadi Penentu",
+  "deck": "Direktur BEBS Madya Yuni Santosa mengajukan pengunduran diri efektif menunggu persetujuan RUPS, jadwal rapat belum diumumkan.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEBS",
+   "pergantian direksi",
+   "RUPS",
+   "Berkah Beton Sadaya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_f8be1ed7-aa3e-457a-8776-73299493429e-20261207160705.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "komisaris-independen-bebs-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "Komisaris Independen BEBS Mundur, [RUPS] Jadi Penentu",
+  "deck": "Komisaris Independen BEBS, Gilman Pradana Nugraha, mundur sejak 4 April 2025; persetujuan menunggu RUPS yang belum dijadwalkan, baru diumumkan 19 bulan kemudian.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEBS",
+   "Komisaris Independen",
+   "RUPS",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_5932b118-8a38-4d7a-8154-05cf9bf697c7-20261207160638.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "direktur-bebs-ronny-soleh-pahlevi-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "Direktur BEBS Ronny Soleh Pahlevi [Mundur], RUPS Jadi Penentu",
+  "deck": "Surat pengunduran diri Direktur BEBS bertanggal April 2025 baru diproses perseroan 18 bulan kemudian, Oktober 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEBS",
+   "pengunduran diri direktur",
+   "tata kelola perusahaan",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_574db22a-8074-4882-a432-9c89cd15225b-20261207160544.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
   "category": "Bisnis",
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
@@ -6386,136 +6514,6 @@ var ARTICLES = [
    "Direktur Kepatuhan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BNBA_E019_47c2f250-5d4f-40b1-a0e2-8d3f10a3412b-20261127202558.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bafi-lunasi-obligasi-rp100-m-delisting-efektif-30-november",
-  "category": "Aksi Korporasi",
-  "title": "BAFI [Lunasi] Obligasi Rp100 M, Delisting Efektif 30 November",
-  "deck": "BAFI melunasi pokok Rp100 miliar dan bunga terakhir obligasi BAFI03ACN4 pada 27 November, dua hari lebih cepat dari jatuh tempo. Obligasi ini berhenti diperdagangkan di BEI mulai 30 November.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAFI",
-   "obligasi",
-   "pelunasan utang",
-   "KSEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BAFI_E019_9ae2b636-6369-445a-9050-4d934f82f69b-20261127194119.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dpr-sisir-tiga-uu-agar-ri-mulus-masuk-oecd",
-  "category": "Makroekonomi",
-  "title": "DPR Sisir [Tiga] UU Agar RI Mulus Masuk OECD",
-  "deck": "DPR mengidentifikasi tiga undang-undang yang perlu disinkronkan dengan standar OECD, salah satunya aturan merger dan akuisisi perusahaan.",
-  "date": "27 November 2026",
-  "image": "assets/img/dpr-sisir-tiga-uu-agar-ri-mulus-masuk-oecd.jpg",
-  "imageV": "mwyxzn3y",
-  "tags": [
-   "OECD",
-   "DPR RI",
-   "Persaingan Usaha",
-   "UU Statistik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480692-dpr-identifikasi-3-uu-yang-perlu-disinkronkan-untuk-aksesi-indonesia-ke-oecd"
- },
- {
-  "slug": "ihsg-menguat-1-84-persen-ke-5-338-46-di-tengah-sanksi-bei",
-  "category": "Pasar Modal",
-  "title": "IHSG [Menguat] 1,84 Persen ke 5.338,46 di Tengah Sanksi BEI",
-  "deck": "IHSG ditutup naik 1,84 persen ke 5.338,46, didorong optimisme investor atas sanksi BEI ke lima emiten yang belum membenahi data saham free float.",
-  "date": "27 November 2026",
-  "image": "assets/img/ihsg-menguat-1-84-persen-ke-5-338-46-di-tengah-sanksi-bei.jpg",
-  "imageV": "mwyxznks",
-  "tags": [
-   "IHSG",
-   "BEI",
-   "MSCI",
-   "Free Float"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480683-ihsg-hari-ini-ditutup-menguat-184-persen-ke-posisi-533846"
- },
- {
-  "slug": "transaksi-afiliasi-bmas-27-november-pinjaman-us-5-juta-dari-kbank",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BMAS 27 November: [Pinjaman] US$5 Juta dari KBank",
-  "deck": "BMAS menerima fasilitas pinjaman bilateral senilai US$5 juta dari pemegang saham pengendalinya, KASIKORNBANK, untuk menopang likuiditas jangka pendek.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMAS",
-   "transaksi afiliasi",
-   "pinjaman bilateral",
-   "KASIKORNBANK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_BMAS_E025A_c1873df7-fe52-48e0-8138-7bc758b611ad-20261127180717.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cdia-tanggapi-bei-klarifikasi-tak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "CDIA Tanggapi BEI: [Klarifikasi] Tak Ada Info Material Baru",
-  "deck": "Merespons permintaan BEI atas volatilitas sahamnya, CDIA menyatakan seluruh informasi material sudah diungkap dan pemegang saham utama tetap mempertahankan kepemilikannya.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CDIA",
-   "volatilitas saham",
-   "BEI",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_CDIA_E019_c5a56eb9-aa1c-4ccf-bce7-3bda9243b9a3-20261127175041.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cybr-jual-100-000-saham-direksi-doni-mora-hak-suara-0-03",
-  "category": "Aksi Korporasi",
-  "title": "CYBR: [Jual] 100.000 Saham Direksi Doni Mora, Hak Suara 0,03%",
-  "deck": "Direksi ITSEC Asia Doni Mora melepas 100.000 saham CYBR pada 26 November 2026 seharga Rp350 per saham, setara 2,38 persen dari kepemilikannya.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CYBR",
-   "ITSEC Asia",
-   "Kepemilikan Saham",
-   "Direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7235-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dewa-bca-sekuritas-tambah-473-88-juta-saham-hak-suara-ke-5-41",
-  "category": "Aksi Korporasi",
-  "title": "DEWA: BCA Sekuritas [Tambah] 473,88 Juta Saham, Hak Suara ke 5,41%",
-  "deck": "BCA Sekuritas menambah 473,88 juta saham DEWA lewat top up repo pada 24 November 2026, menaikkan hak suaranya dari 4,245 persen menjadi 5,41 persen.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DEWA",
-   "Darma Henwa",
-   "kepemilikan saham",
-   "repo saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1955-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nayz-asia-intrainvesta-jual-4-2-juta-saham-hak-suara-ke-19-11",
-  "category": "Aksi Korporasi",
-  "title": "NAYZ: Asia Intrainvesta [Jual] 4,2 Juta Saham, Hak Suara ke 19,11%",
-  "deck": "Asia Intrainvesta menjual 4.195.900 saham NAYZ secara tidak langsung pada 25 November 2026, hak suaranya turun dari 19,27% jadi 19,11%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NAYZ",
-   "Hassana Boga Sejahtera",
-   "Laporan Kepemilikan Saham",
-   "Asia Intrainvesta"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-7378-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -31,6 +31,258 @@ var ARTICLES = [
   "fotoGagal": 1
  },
  {
+  "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
+  "category": "Aksi Korporasi",
+  "title": "FPNI Tanggapi UMA Bursa: Harga Saham [Melonjak] 24,6% ke Rp486",
+  "deck": "Lotte Chemical Titan (FPNI) menegaskan tidak ada informasi material di balik lonjakan harga sahamnya 24,62 persen ke Rp486 pada 2 Desember 2026, menyusul permintaan penjelasan Bursa Efek Indonesia.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:46:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_FPNI_E023A_01d66b66-087b-49b9-a06e-2f543e282910-20261207164648.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FPNI",
+  "tags": [
+   "FPNI",
+   "UMA",
+   "Lotte Chemical Titan",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Lotte Chemical Titan Tbk (FPNI) menyampaikan penjelasan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan Nomor S-14987/BEI.PP1/12-2026 yang diinformasikan lewat IDXnet pada 3 Desember 2026. Bursa mencatat bahwa pada 2 Desember 2026 volume transaksi saham FPNI melonjak menjadi 25.656.100 saham dengan frekuensi 7.449 kali, jauh di atas hari bursa sebelumnya yang hanya 762.300 saham dengan frekuensi 221 kali. Harga penutupan pada hari itu juga naik Rp96 atau 24,62 persen, dari Rp390 menjadi Rp486.",
+   "Dalam surat balasan bertanggal 7 Desember 2026 yang ditandatangani Sekretaris Perusahaan Evan Kusuma Brata, manajemen FPNI menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi harga saham maupun keputusan investasi pemodal, baik berdasarkan POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak mengetahui aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 4 Tahun 2024, serta tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang.",
+   "Perseroan turut mengonfirmasi kepada pemegang saham utama dan pengendalinya, Lotte Chemical Titan International Sdn. Bhd. (LCTISB), yang menyatakan tidak memiliki rencana apa pun terkait kepemilikan maupun pengendaliannya di FPNI. Dengan demikian, lonjakan harga dan volume transaksi pada 2 Desember 2026 tidak disertai perubahan rencana korporasi, kepemilikan, maupun pengendalian yang diungkapkan Perseroan kepada publik."
+  ],
+  "fotoAdegan": "Workers inspecting polyethylene pellets on a conveyor belt inside a petrochemical plant, industrial pipes in background, daytime light.",
+  "takeaway": "Laporan ini netral bagi fundamental FPNI karena baik manajemen maupun pengendalinya, LCTISB, menegaskan tidak ada rencana korporasi atau kepemilikan baru yang mendasari lonjakan harga saham tersebut. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang disinggung dalam penjelasan ini, sehingga volume transaksi yang melonjak sekitar 33 kali lipat dan harga yang melompat 24,62 persen dalam sehari lebih pantas dibaca sebagai pergerakan spekulatif di pasar sekunder, bukan sinyal perubahan kinerja perusahaan. Yang perlu dipantau berikutnya adalah apakah Bursa Efek Indonesia akan kembali mengirim permintaan penjelasan serupa atau bahkan status pemantauan khusus jika volatilitas transaksi FPNI berlanjut, mengingat Perseroan sendiri menyatakan tidak ada agenda aksi korporasi dalam tiga bulan ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-irsx-10-desember-rights-issue-12-39-miliar-saham",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IRSX 10 Desember: [Rights Issue] 12,39 Miliar Saham",
+  "deck": "Materi Public Expose IRSX memuat laba bersih 9M 2026 Rp33,85 miliar dan rencana rights issue hingga 12,39 miliar saham yang masih menunggu izin OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:38:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IRSX_E003_ac398512-cfd9-493e-b7b5-9a48ee68e58a-20261207163821.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IRSX",
+  "tags": [
+   "IRSX",
+   "Public Expose",
+   "Rights Issue",
+   "Folago Global Nusantara"
+  ],
+  "body": [
+   "PT Folago Global Nusantara Tbk (IRSX) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang digelar Kamis, 10 Desember 2026 pukul 14.00 WIB secara daring melalui Zoom. Dalam materi tersebut, perseroan melaporkan pendapatan sembilan bulan 2026 sebesar Rp346,43 miliar, naik 67 persen dari Rp207,30 miliar pada periode sama 2025. Laba kotor tercatat Rp70,96 miliar dengan margin 20,5 persen, sementara laba bersih Rp33,85 miliar, naik 10 persen dibanding tahun sebelumnya, dengan margin laba bersih 9,8 persen. Sumber pendapatan makin beragam: produk digital menyumbang Rp118,0 miliar atau 34 persen namun turun 11,6 persen, pemasaran dan iklan digital Rp110,1 miliar atau 32 persen justru melesat 90 persen, distribusi konten dan lisensi Rp82,9 miliar atau 24 persen (terdiri dari live streaming event Rp48,6 miliar dan penjualan voucher OTT Rp31,7 miliar), komisi Rp22,2 miliar naik 685 persen, dan segmen baru tiket konser Rp12,0 miliar.",
+   "Dari sisi neraca, total aset perseroan per 30 September 2026 mencapai Rp494,05 miliar, naik 37,1 persen dibanding akhir 2025, dengan kas dan deposito Rp279,11 miliar. Total liabilitas Rp151,14 miliar, sebagian besar berupa uang muka pelanggan sebesar Rp117,64 miliar yang merupakan pembayaran di muka atas layanan, bukan utang berbunga. Ekuitas tercatat Rp342,91 miliar, naik dari Rp315,36 miliar di akhir 2025. Rasio lancar turun dari 7,11 kali menjadi 2,82 kali, sementara rasio utang terhadap ekuitas naik dari 0,14 kali menjadi 0,44 kali.",
+   "Materi tersebut juga memaparkan rangkaian aksi korporasi sepanjang 2026. Pada Februari sampai Maret 2026, pengendali perseroan, PT Matra Tri Abadi, membeli 561,5 juta saham senilai lebih dari Rp129 miliar, sehingga kepemilikannya naik menjadi 63,95 persen per 30 Juni 2026. RUPS Tahunan 18 Mei 2026 menyetujui penambahan kegiatan usaha content commerce dan talent management atau MCN. RUPS Luar Biasa 30 Juli 2026 menyetujui ekspansi ke jasa desain melalui anak usaha PT Folago Karya Indonesia. Terakhir, RUPS Luar Biasa 24 September 2026 menyetujui rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I) sebanyak maksimal 12,39 miliar saham baru disertai Waran Seri II dengan nilai nominal Rp15 per saham, serta perubahan susunan pengurus. Rencana ini masih menunggu pernyataan efektif dari Otoritas Jasa Keuangan, dengan dana hasilnya rencananya dipakai untuk ekspansi bisnis di lini AI, konten, OTT, dan hiburan, serta modal kerja."
+  ],
+  "fotoAdegan": "Young creators filming a live-stream shopping session in a small studio, ring lights glowing, product shelves nearby, Jakarta evening",
+  "takeaway": "Laporan ini condong positif bagi IRSX, karena pendapatan dan laba bersih sama-sama tumbuh pada sembilan bulan 2026, dan kenaikan liabilitas berasal dari uang muka pelanggan, bukan dari pinjaman berbunga, yang justru mengindikasikan permintaan jasa sedang naik. Yang perlu dicermati investor adalah rencana rights issue sampai 12,39 miliar saham baru, karena penambahan saham sebanyak itu akan memperbesar jumlah saham beredar perseroan, sehingga laba bersih yang sama harus dibagi ke lebih banyak lembar dan laba per saham bisa terdilusi, meski di sisi lain modal yang masuk bisa memperkuat ekuitas tanpa menambah utang. Yang perlu dipantau berikutnya adalah pernyataan efektif dari OJK atas rencana rights issue itu, serta paparan langsung manajemen dalam Public Expose yang dijadwalkan Kamis, 10 Desember 2026 pukul 14.00 WIB, karena di acara itu biasanya rincian harga dan jadwal pelaksanaan HMETD baru diumumkan.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Public Expose Tahunan IRSX dipaparkan ke publik"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-yupi-dijadwalkan-13-januari-2027-dps-21-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB YUPI Dijadwalkan 13 Januari 2027, [DPS] 21 Desember 2026",
+  "deck": "YUPI menjadwalkan RUPSLB pada 13 Januari 2027. Pemegang saham berhak hadir adalah yang tercatat di daftar pemegang saham per 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:35:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_YUPI_E001_d43021ec-9b2e-419a-a81d-5ddb2bcc4644-20261207163548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "YUPI",
+  "tags": [
+   "YUPI",
+   "RUPSLB",
+   "Yupi Indo Jelly Gum",
+   "RUPS"
+  ],
+  "body": [
+   "PT Yupi Indo Jelly Gum Tbk (YUPI) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 13 Januari 2027, pukul 10.00 WIB di kantor perseroan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam daftar pemegang saham perseroan hingga pukul 16.00 WIB pada Senin, 21 Desember 2026, termasuk pemilik saham di sub rekening efek KSEI saat penutupan perdagangan pada tanggal yang sama.",
+   "Pemanggilan resmi yang memuat agenda rapat akan diumumkan melalui situs web PT Kustodian Sentral Efek Indonesia lewat aplikasi eASY.KSEI, situs Bursa Efek Indonesia, dan situs perseroan, paling lambat Selasa, 22 Desember 2026. Rapat akan digelar juga secara elektronik, dan perseroan mengimbau pemegang saham memberikan suara lewat aplikasi eASY.KSEI yang tersedia sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, pukul 12.00 WIB.",
+   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Usul itu harus diajukan tertulis oleh satu pemegang saham atau lebih yang bersama-sama mewakili sedikitnya 1/20 bagian dari seluruh saham berhak suara, diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan, serta disertai alasan dan bahan pendukung. Dokumen ini belum mengungkap agenda RUPSLB, sehingga substansi keputusan yang akan diambil baru akan terlihat saat pemanggilan resmi terbit."
+  ],
+  "fotoAdegan": "Workers in a candy factory inspecting trays of colorful gummy candies on a production line, bright indoor lighting",
+  "takeaway": "Laporan ini netral bagi YUPI karena isinya murni jadwal dan prosedur rapat, belum memuat agenda atau keputusan apa pun yang mengubah kondisi keuangan perusahaan. Yang tersentuh bukan pos kinerja seperti laba atau arus kas, melainkan hak suara pemegang saham: siapa yang tercatat dalam daftar pemegang saham pada 21 Desember 2026 itulah yang berhak hadir dan ikut memutuskan di RUPSLB, sehingga tanggal itu penting bagi investor yang ingin terlibat dalam keputusan perusahaan. Yang perlu dipantau berikutnya adalah pemanggilan resmi paling lambat 22 Desember 2026 yang akan mengungkap agenda sesungguhnya, serta jalannya RUPSLB pada 13 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Batas daftar pemegang saham yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Batas akhir pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "RUPSLB YUPI digelar"
+   }
+  ]
+ },
+ {
+  "slug": "buyback-nobu-rp50-miliar-pembelian-mulai-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Buyback NOBU Rp50 Miliar: [Pembelian] Mulai 7 Desember",
+  "deck": "NOBU akan membeli kembali sahamnya senilai maksimal Rp50 miliar pada 7 Desember 2026 sampai 6 Maret 2027 memakai dana internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:25:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720-20261207162513.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NOBU",
+  "tags": [
+   "NOBU",
+   "buyback saham",
+   "Bank Nationalnobu",
+   "OJK"
+  ],
+  "body": [
+   "PT Bank Nationalnobu Tbk (NOBU) menyampaikan keterbukaan informasi rencana pembelian kembali saham atau buyback dengan nilai maksimal Rp50 miliar. Buyback akan dilaksanakan melalui mekanisme pasar reguler di Bursa Efek Indonesia selama periode 7 Desember 2026 sampai 6 Maret 2027, dengan broker tunggal PT Ciptadana Sekuritas Asia. Dana yang dipakai bersumber dari kas internal perseroan, bukan dari pinjaman.",
+   "Rencana ini merujuk pada kebijakan relaksasi dari Otoritas Jasa Keuangan yang memperbolehkan emiten melakukan buyback tanpa persetujuan rapat umum pemegang saham ketika pasar dinyatakan berfluktuasi secara signifikan, sesuai Surat OJK Nomor S-137/D.04/2026 tanggal 25 Oktober 2026. Sesuai aturan itu, jumlah saham yang dibeli kembali tidak akan melebihi 20 persen dari modal disetor perseroan. Surat pemberitahuan ke OJK ditandatangani Mario Satrio selaku Sekretaris Perusahaan NOBU.",
+   "Dalam dokumen itu, NOBU menyertakan simulasi dampak buyback berdasarkan posisi keuangan per 30 September 2026 yang belum diaudit. Jika buyback senilai Rp50 miliar itu dieksekusi penuh, total aset turun dari Rp44,97 triliun menjadi Rp44,92 triliun dan total ekuitas turun dari Rp4,69 triliun menjadi Rp4,64 triliun. Rasio kecukupan modal atau CAR turun tipis dari 24,73 persen menjadi 24,46 persen, sementara laba per saham justru naik dari Rp73,73 menjadi Rp73,88 karena jumlah saham yang dihitung beredar berkurang sedangkan laba bersih tetap di angka Rp550,18 miliar."
+  ],
+  "fotoAdegan": "Exterior view of a modern glass office tower in Jakarta's financial district, reflecting the skyline at dusk",
+  "takeaway": "Laporan ini condong netral bagi NOBU, karena nilai buyback Rp50 miliar hanya sekitar 1 persen dari total ekuitas dan kurang dari 0,2 persen dari total aset bank, sehingga terlalu kecil untuk dibaca sebagai sinyal kuat ke arah mana pun meski tujuannya menopang harga saham di tengah volatilitas pasar. Transaksi ini menyentuh pos ekuitas, karena saham yang dibeli balik dicatat sebagai saham treasuri yang mengurangi modal sendiri perseroan, dan juga menyentuh rasio kecukupan modal atau CAR, yakni ukuran seberapa tebal bantalan modal bank untuk menyerap kerugian dibanding aset berisikonya, yang di sini cuma turun 0,27 poin persentase dan masih jauh di atas batas minimum yang diwajibkan regulator. Laba per saham malah sedikit naik karena jumlah saham yang dihitung beredar berkurang sementara laba bersihnya tidak berubah, sebuah efek akuntansi biasa pada buyback, bukan perbaikan kinerja operasional. Yang perlu dipantau selanjutnya adalah realisasi pembelian saham secara riil sepanjang periode 7 Desember 2026 sampai 6 Maret 2027, serta laporan akhir yang wajib disampaikan NOBU ke OJK dan BEI begitu periode itu berakhir.",
+  "sentimen": "netral",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Mulai periode pembelian kembali saham (buyback)"
+   },
+   {
+    "tanggal": "2027-03-06",
+    "acara": "Akhir periode pembelian kembali saham (buyback)"
+   }
+  ]
+ },
+ {
+  "slug": "jecx-same-dan-msl-berencana-tambah-kepemilikan-saham",
+  "category": "Aksi Korporasi",
+  "title": "JECX: SAME dan MSL Berencana [Tambah] Kepemilikan Saham",
+  "deck": "Dua pemegang saham JECX, SAME (35,75%) dan MSL (9,21%), menyatakan berencana menambah kepemilikan saham, menjawab permintaan penjelasan Bursa atas volatilitas transaksi saham JECX.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:12:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_JECX_E023A_9a49a9fc-248e-444a-9cad-cf9e6f691bb7-20261207161238.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JECX",
+  "tags": [
+   "JECX",
+   "pemegang saham",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Nitrasanata Dharma Tbk (JECX) menjawab surat Bursa Efek Indonesia Nomor S-14988/BEI.PP1/12-2026 tanggal 4 Desember 2026 perihal permintaan penjelasan atas volatilitas transaksi efek JECX. Dalam surat balasan bernomor 6/JECX/XII/2026 tertanggal 7 Desember 2026, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi harga saham atau keputusan investasi pemodal, sesuai POJK Nomor 31/POJK.04/2015 dan Peraturan I-E Bursa. Perseroan juga menegaskan belum memiliki rencana aksi korporasi yang berdampak pada status pencatatan sahamnya di bursa dalam tiga bulan mendatang.",
+   "Bagian yang memuat informasi baru ada pada jawaban soal rencana pemegang saham utama. PT Sarana Meditama Metropolitan Tbk (SAME), pemegang saham utama JECX dengan kepemilikan 35,75%, menyampaikan rencana menambah kepemilikan sahamnya, meski belum bisa memastikan waktu pembelian karena masih mempertimbangkan berbagai aspek internal. SAME berkomitmen melaporkan setiap perubahan kepemilikan sesuai POJK Nomor 4 Tahun 2024. Sementara itu, PT Magna Selaras Lestari (MSL), pemegang saham pengendali dengan kepemilikan 9,21%, menyatakan berencana menambah kepemilikan secara bertahap hingga mencapai 10 persen dari total saham JECX.",
+   "Adapun penerima manfaat (pihak yang pada akhirnya menikmati keuntungan dari saham tersebut), Dr. Darwan Madja Purba Sp.M(K), menyatakan tidak berencana menambah maupun menjual saham JECX yang dimilikinya setidaknya dalam tiga bulan ke depan. Surat penjelasan ini ditandatangani oleh Muharyanto, S.H., M.H., CLA, selaku Corporate Secretary JECX."
+  ],
+  "fotoAdegan": "Modern private hospital entrance with glass doors and a quiet garden path, two staff in scrubs walking by midday light.",
+  "takeaway": "Laporan ini condong positif bagi JECX, karena baik pemegang saham utama (SAME, 35,75%) maupun pemegang saham pengendali (MSL, 9,21%) menyatakan berencana menambah kepemilikan saham, bukan melepasnya, meski SAME belum punya jadwal pasti dan MSL baru menyasar kenaikan hingga 10 persen. Yang tersentuh di sini adalah struktur kepemilikan dan hak suara perseroan, bukan laba atau arus kas, karena penambahan saham oleh pemegang saham lama tidak otomatis berarti ada dana segar masuk ke kas perusahaan. Yang perlu dipantau selanjutnya adalah realisasi pembelian tersebut, sebab begitu SAME atau MSL benar-benar menambah saham, keduanya wajib menyampaikan laporan perubahan kepemilikan baru sesuai POJK Nomor 4 Tahun 2024, dan dari laporan itulah publik akan tahu kapan dan berapa banyak saham yang akhirnya dibeli.",
+  "sentimen": "positif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "bebs-direktur-madya-yuni-santosa-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "BEBS: Direktur Madya Yuni Santosa Mundur, [RUPS] Jadi Penentu",
+  "deck": "Direktur BEBS Madya Yuni Santosa mengajukan pengunduran diri efektif menunggu persetujuan RUPS, jadwal rapat belum diumumkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:07:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_f8be1ed7-aa3e-457a-8776-73299493429e-20261207160705.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEBS",
+  "tags": [
+   "BEBS",
+   "pergantian direksi",
+   "RUPS",
+   "Berkah Beton Sadaya"
+  ],
+  "body": [
+   "PT Berkah Beton Sadaya Tbk (BEBS) menerima surat pengunduran diri dari Madya Yuni Santosa selaku Direktur Perseroan pada 7 Desember 2026. Persetujuan atas pengunduran diri tersebut akan diajukan dalam Rapat Umum Pemegang Saham (RUPS), dengan jadwal pelaksanaan yang masih akan diumumkan kemudian.",
+   "Perseroan menyatakan, berdasarkan penelaahan internal sampai dengan tanggal keterbukaan informasi ini, pengunduran diri tersebut tidak menimbulkan dampak material terhadap kegiatan operasional maupun kelangsungan usaha. Perusahaan yang bergerak di bidang industri, konstruksi, perdagangan besar, dan penggalian itu juga menegaskan akan tetap memenuhi ketentuan mengenai komposisi dan persyaratan jumlah direksi sesuai peraturan perundang-undangan dan anggaran dasar perusahaan.",
+   "Keterbukaan informasi ini ditandatangani oleh Direktur Utama BEBS, Firdaus, dan disampaikan kepada Otoritas Jasa Keuangan sesuai POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material serta POJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik."
+  ],
+  "fotoAdegan": "Workers pouring fresh concrete at a precast factory yard, stacked molds and machinery in soft morning light",
+  "takeaway": "Laporan ini netral bagi BEBS, karena pengunduran diri direktur ini bersifat prosedural dan perusahaan sendiri menyatakan tidak ada dampak material terhadap operasional atau keuangan, sementara alasan mundurnya maupun sosok pengganti belum diungkapkan dalam dokumen. Perubahan ini menyentuh struktur tata kelola atau susunan direksi perusahaan, bukan langsung ke arus kas, ekuitas, atau laba per saham, tapi pelaku pasar tetap memperhatikannya karena direksi yang mengundurkan diri ikut menentukan strategi dan pengawasan proyek konstruksi serta penggalian yang digarap perusahaan. Yang perlu dipantau berikutnya adalah RUPS yang akan mengesahkan pengunduran diri ini sekaligus kemungkinan menunjuk direktur pengganti, namun BEBS belum mengumumkan tanggal pelaksanaan rapat tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan dengan Pengunduran Diri Direktur Perseroan"
+ },
+ {
+  "slug": "komisaris-independen-bebs-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "Komisaris Independen BEBS Mundur, [RUPS] Jadi Penentu",
+  "deck": "Komisaris Independen BEBS, Gilman Pradana Nugraha, mundur sejak 4 April 2025; persetujuan menunggu RUPS yang belum dijadwalkan, baru diumumkan 19 bulan kemudian.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:06:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_5932b118-8a38-4d7a-8154-05cf9bf697c7-20261207160638.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEBS",
+  "tags": [
+   "BEBS",
+   "Komisaris Independen",
+   "RUPS",
+   "Tata Kelola"
+  ],
+  "body": [
+   "Komisaris Independen PT Berkah Beton Sadaya Tbk (BEBS), Gilman Pradana Nugraha, mengajukan surat pengunduran diri yang diterima perusahaan pada 4 April 2025. Persetujuan atas pengunduran diri itu akan dibawa ke Rapat Umum Pemegang Saham (RUPS), namun BEBS belum mengumumkan tanggal pelaksanaan RUPS tersebut.",
+   "Keterbukaan informasi ini baru disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 7 Desember 2026, lebih dari 19 bulan setelah surat pengunduran diri diterima. Dalam suratnya, Direktur Utama BEBS, Firdaus, menjelaskan bahwa keterbukaan ini disampaikan setelah perusahaan memperoleh dan memverifikasi dokumen pengunduran diri tersebut, kemudian melakukan penelaahan internal sebelum melaporkannya.",
+   "Perusahaan menegaskan bahwa pengunduran diri ini tidak berdampak material terhadap kegiatan operasional maupun kelangsungan usahanya. BEBS juga menyatakan akan tetap memenuhi ketentuan mengenai komposisi dan persyaratan Dewan Komisaris serta Komisaris Independen sesuai peraturan OJK dan anggaran dasar perusahaan."
+  ],
+  "fotoAdegan": "Ready-mix concrete trucks lined up at a batching plant yard in the afternoon, workers inspecting equipment nearby.",
+  "takeaway": "Laporan ini condong negatif bagi tata kelola BEBS, bukan karena pengunduran dirinya sendiri, melainkan karena perusahaan baru mengungkapkannya ke publik lebih dari 19 bulan setelah surat pengunduran diri diterima pada 4 April 2025, jauh melewati asas keterbukaan tepat waktu yang diatur OJK. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba, melainkan fungsi pengawasan independen: Komisaris Independen bertugas mewakili kepentingan pemegang saham minoritas dan mengawasi manajemen, sehingga keterlambatan pengisian atau pelaporan posisi ini mengurangi lapisan pengawasan tersebut untuk sementara waktu. Ditambah dengan pengunduran diri Direktur Madya Yuni Santosa yang juga diumumkan BEBS pada hari yang sama, dua perubahan di jajaran pimpinan dalam waktu berdekatan ini pantas dibaca sebagai sinyal pergolakan di internal manajemen, bukan sekadar rotasi biasa. Yang perlu dipantau selanjutnya adalah tanggal RUPS yang akan mengesahkan pengunduran diri ini, karena sampai laporan ini terbit BEBS belum mengumumkan jadwalnya.",
+  "sentimen": "negatif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan dengan Pengunduran Diri Komisaris Independen Perseroan"
+ },
+ {
+  "slug": "direktur-bebs-ronny-soleh-pahlevi-mundur-rups-jadi-penentu",
+  "category": "Aksi Korporasi",
+  "title": "Direktur BEBS Ronny Soleh Pahlevi [Mundur], RUPS Jadi Penentu",
+  "deck": "Surat pengunduran diri Direktur BEBS bertanggal April 2025 baru diproses perseroan 18 bulan kemudian, Oktober 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:05:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_574db22a-8074-4882-a432-9c89cd15225b-20261207160544.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEBS",
+  "tags": [
+   "BEBS",
+   "pengunduran diri direktur",
+   "tata kelola perusahaan",
+   "RUPS"
+  ],
+  "body": [
+   "PT Berkah Beton Sadaya Tbk (BEBS) mengumumkan pengunduran diri Ronny Soleh Pahlevi dari jabatan Direktur Perseroan. Dalam surat keterbukaan informasi bernomor 090/BBS-DIR/XI/2026 yang baru disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 7 Desember 2026, perseroan menyebut telah menerima surat penegasan pengunduran diri tersebut pada 12 Oktober 2026, meski surat itu sendiri tertanggal 12 April 2025. Artinya ada selisih waktu sekitar 18 bulan antara tanggal surat dan saat perseroan menyatakan menerimanya.",
+   "Persetujuan atas pengunduran diri Ronny Soleh Pahlevi akan diajukan dalam Rapat Umum Pemegang Saham (RUPS) BEBS, namun jadwal pelaksanaan RUPS tersebut belum ditentukan dan akan diumumkan kemudian. Perseroan, melalui Direktur Utama Firdaus yang menandatangani surat ini, menyatakan bahwa berdasarkan penelaahan internal, pengunduran diri ini tidak membawa dampak material terhadap kegiatan operasional maupun kelangsungan usaha. BEBS juga menegaskan akan tetap memenuhi ketentuan mengenai komposisi dan persyaratan jumlah Direksi sesuai POJK 33/2014 dan Anggaran Dasar perseroan.",
+   "Keterbukaan ini merupakan laporan ketiga BEBS terkait pengunduran diri pengurus perseroan dalam sepekan terakhir, setelah sebelumnya perseroan juga mengungkapkan mundurnya seorang Direktur Madya dan seorang Komisaris Independen, yang pada kasus komisaris disertai keterlambatan pengungkapan ke publik lebih dari 19 bulan."
+  ],
+  "fotoAdegan": "Workers inspecting rotating concrete mixer drums at an industrial batching plant yard under overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi tata kelola BEBS, bukan karena isi pengunduran dirinya yang memang lazim terjadi, melainkan karena pola keterlambatan: surat bertanggal April 2025 baru dinyatakan diterima Oktober 2026, lalu baru diumumkan ke publik Desember 2026, dan ini sudah laporan ketiga dengan pola serupa dalam sepekan. Yang tersentuh di sini bukan laba atau arus kas, tapi struktur Direksi, yaitu jumlah dan susunan orang yang berwenang mengambil keputusan strategis perusahaan, yang diatur minimal jumlahnya oleh regulasi OJK karena menyangkut akuntabilitas pengambilan keputusan. Yang perlu dipantau selanjutnya adalah kapan RUPS BEBS digelar untuk mengesahkan pengunduran diri ini sekaligus menentukan pengganti, mengingat jadwalnya belum diumumkan, serta apakah perseroan akan memperbaiki kecepatan pelaporan keterbukaan informasinya ke depan.",
+  "sentimen": "negatif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan dengan Pengunduran Diri Direktur Perseroan"
+ },
+ {
   "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
   "category": "Bisnis",
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
@@ -29342,8 +29594,8 @@ var ARTICLES = [
  {
   "slug": "adcp-belum-tegaskan-dana-siap-obligasi-rp15-7-m-jatuh-tempo-8-des",
   "category": "Aksi Korporasi",
-  "title": "ADCP Belum Tegaskan Dana Siap, [Obligasi] Rp15,7 M Jatuh Tempo 8 Des",
-  "deck": "ADCP melaporkan kesiapan dana pelunasan obligasi Rp15,7 miliar yang jatuh tempo 8 Desember 2026, tapi hanya menyebut koordinasi dengan penjamin CGIF, tanpa memastikan dana sudah tersedia.",
+  "title": "Obligasi ADCP: Bunga Ke-12 dan Pokok Rp15,7 M [Tertunda]",
+  "deck": "ADCP menyatakan belum bisa memenuhi permintaan KSEI untuk membayar bunga ke-12 dan melunasi pokok Rp15,7 miliar Obligasi III Seri A yang jatuh tempo 8 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T16:37:35",
@@ -29352,17 +29604,17 @@ var ARTICLES = [
   "emiten": "ADCP",
   "tags": [
    "ADCP",
-   "obligasi",
-   "Adhi Commuter Properti",
-   "CGIF"
+   "Obligasi",
+   "Gagal Bayar",
+   "Adhi Commuter Properti"
   ],
   "body": [
-   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan laporan kesiapan dana untuk melunasi pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A kepada Bursa Efek Indonesia pada 17 November 2026. Obligasi ini jatuh tempo pada 8 Desember 2026 dengan kewajiban pembayaran pokok sebesar Rp15,7 miliar. Laporan ini wajib disampaikan paling lambat 15 hari bursa sebelum tanggal jatuh tempo, sesuai Surat Keputusan Direksi BEI Nomor KEP-00087/BEI/12-2025 tanggal 12 Desember 2025 yang mengubah Peraturan I-E tentang kewajiban penyampaian informasi.",
-   "Yang menarik, isi laporan tidak menyatakan secara tegas bahwa dana pelunasan sudah tersedia. ADCP hanya menyebut bahwa perseroan sedang melakukan berbagai upaya dan berkoordinasi secara intensif dengan pihak-pihak terkait, termasuk Credit Guarantee and Investment Facility (CGIF) yang berperan sebagai penjamin Obligasi III ADCP. Perseroan menyatakan terus mengupayakan langkah-langkah strategis agar kewajiban kepada pemegang obligasi terpenuhi, dan menempatkan pembayaran ini sebagai salah satu prioritas perusahaan.",
-   "Laporan ditandatangani secara elektronik oleh Direktur Keuangan ADCP, Aji Bramantyojati, dan disampaikan ke bursa oleh Corporate Secretary ADCP, Bayu Purwana. Dokumen tidak mencantumkan sumber dana spesifik, seperti kas internal, pinjaman baru, atau pencairan dari penjamin, untuk menutup kewajiban pokok tersebut."
+   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan keterbukaan informasi pada 7 Desember 2026 bahwa perseroan belum dapat memenuhi kewajiban pembayaran bunga ke-12 Obligasi III ADCP Tahun 2023 Seri A-B serta pelunasan pokok Obligasi III Seri A. Pengumuman ini menindaklanjuti surat KSEI Nomor KSEI-28653/JKU/1126 tanggal 24 November 2026 yang meminta dana untuk kedua pembayaran tersebut.",
+   "Pokok Obligasi III Seri A yang harus dilunasi sebesar Rp15,7 miliar ini jatuh tempo 8 Desember 2026, sehari setelah keterbukaan ini terbit. Sebelumnya, pada 17 November 2026, ADCP sempat menyampaikan laporan kesiapan dana pelunasan, namun saat itu perseroan hanya menyebut sedang berkoordinasi dengan Credit Guarantee and Investment Facility (CGIF), penjamin obligasi ini, tanpa memastikan dana sudah tersedia. Keterbukaan terbaru ini mengonfirmasi kekhawatiran tersebut: dana belum juga siap menjelang tanggal jatuh tempo.",
+   "ADCP menyebut penundaan ini berpotensi menimbulkan konsekuensi sesuai Perjanjian Perwaliamanatan dan dokumen transaksi terkait, termasuk kemungkinan timbulnya hak-hak tertentu bagi pemegang obligasi. Bagi investor pemegang obligasi, penundaan ini berarti mereka belum menerima bunga dan pokok yang seharusnya dibayarkan sesuai jadwal yang disepakati. Laporan ditandatangani secara elektronik oleh Corporate Secretary ADCP, Bayu Purwana."
   ],
   "fotoAdegan": "Workers inspecting structural columns at a mixed-use apartment and hotel construction site in Jakarta, late afternoon light",
-  "takeaway": "Laporan ini condong negatif bagi ADCP, karena alih-alih memastikan dana sudah siap seperti lazimnya laporan sejenis, perseroan hanya menyebut sedang 'mengupayakan' dan 'berkoordinasi' dengan penjamin obligasi, yang biasanya jadi sinyal bahwa kas internal belum cukup untuk menutup kewajiban. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang benar-benar dipegang perusahaan untuk bayar utang jatuh tempo, serta peran CGIF sebagai penjamin yang bisa saja harus turun tangan membayar kalau ADCP tidak sanggup, sebuah tanda peringatan bagi investor karena berarti ada kemungkinan gagal bayar dari sisi perseroan sendiri. Nilai Rp15,7 miliar yang harus dilunasi relatif tidak besar dibanding ukuran bisnis properti dan perhotelan ADCP, tapi ketidaktegasan soal sumber dana tetap patut dicermati. Yang perlu dipantau berikutnya adalah tanggal jatuh tempo 8 Desember 2026 itu sendiri, apakah ADCP akhirnya melunasi dari kas sendiri, lewat pembiayaan baru, atau harus mengandalkan penjaminan CGIF, serta apakah ada laporan susulan yang akhirnya memastikan dana sudah tersedia sebelum tanggal tersebut.",
+  "takeaway": "Laporan ini jelas negatif bagi ADCP, karena kekhawatiran di laporan sebelumnya kini terbukti: perseroan secara resmi mengaku belum bisa membayar bunga ke-12 maupun melunasi pokok obligasi yang diminta KSEI. Yang tersentuh adalah arus kas, yaitu uang tunai yang seharusnya tersedia untuk membayar utang jatuh tempo, dan di sini jelas tidak cukup. Penundaan semacam ini juga bisa memicu klausul dalam Perjanjian Perwaliamanatan, dokumen yang mengatur hak wali amanat dan pemegang obligasi kalau penerbit gagal bayar, termasuk kemungkinan CGIF selaku penjamin harus turun tangan menutup kewajiban ADCP. Yang perlu dipantau berikutnya adalah tanggal jatuh tempo pokok 8 Desember 2026, besok, apakah ADCP akhirnya melunasi sendiri, lewat pencairan penjaminan CGIF, atau benar-benar gagal bayar, serta apakah ada laporan susulan yang menjelaskan sumber dana atau langkah penyelesaiannya.",
   "sentimen": "negatif",
   "peristiwa": "obligasi",
   "judulIdx": "Laporan Kesiapan Dana Untuk Pelunasan Pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A",
@@ -29371,7 +29623,16 @@ var ARTICLES = [
     "tanggal": "2026-12-08",
     "acara": "Jatuh tempo pelunasan pokok Obligasi III ADCP Seri A"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T16:37:10",
+    "ringkas": "ADCP resmi menyatakan belum bisa membayar bunga ke-12 dan melunasi pokok Rp15,7 miliar Obligasi III Seri A sesuai permintaan KSEI.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ADCP_E019_c9209c49-164f-41f3-8d37-a9f2bd637115-20261207163711.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penundaan Pembayaran Bunga Obligasi III Adhi Commuter Properti Tahun 2023 Seri A-B Ke-12 (Dua Belas) Dan Pelunasan Pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A"
+   }
+  ],
+  "diperbarui": "2026-12-07T16:37:10"
  },
  {
   "slug": "sema-prospek-2027-pendapatan-dan-laba-diproyeksi-naik-signifikan",

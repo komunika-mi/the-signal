@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
+  "category": "Aksi Korporasi",
+  "title": "PRDL [Klarifikasi]: Tak Ada Info Material di Balik Lonjakan Saham",
+  "deck": "PRDL menjawab permintaan penjelasan Bursa soal lonjakan harga dan transaksi sahamnya pada 2 Desember 2026, menegaskan tidak ada info material maupun rencana aksi korporasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T07:19:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PRDL_E023A_71271b9c-e4ce-4b9b-8c86-4fee41e5bd34-20261207071954.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PRDL",
+  "tags": [
+   "PRDL",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Prodia Diagnostic Line Tbk (PRDL) menyampaikan tanggapan resmi atas surat Bursa Efek Indonesia nomor S-14990/BEI.PP1/12-2026 tertanggal 3 Desember 2026, yang meminta penjelasan terkait volatilitas transaksi efek perseroan pada 2 Desember 2026. Dalam surat tanggapan bernomor 2026.l-EKS.001 tertanggal 4 Desember 2026 yang ditandatangani Corporate Secretary Lucia Herminawati, perseroan menyatakan belum mengetahui adanya informasi atau fakta material apa pun, baik yang diatur dalam POJK 31/2015 maupun Peraturan Bursa Nomor I-E, yang dapat menjelaskan kenaikan harga dan aktivitas saham tersebut.",
+   "Perseroan juga menjawab tujuh pertanyaan standar dari Bursa. Di antaranya, PRDL menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK 11/2017 tentang laporan kepemilikan saham, dan tidak memiliki rencana aksi korporasi dalam tiga bulan ke depan yang bisa memengaruhi status pencatatan sahamnya di Bursa. Corporate Secretary juga mengonfirmasi secara langsung kepada pemegang saham utama dan seluruh pihak Pengendali perseroan, yang keduanya menyatakan belum ada rencana menambah, mengurangi, atau mengubah aspek pengendalian atas kepemilikan saham mereka di PRDL hingga surat ini diterbitkan.",
+   "Dengan tanggapan ini, perseroan menutup permintaan klarifikasi Bursa tanpa mengungkap adanya transaksi, negosiasi, atau rencana korporasi baru yang tersembunyi di balik pergerakan harga sahamnya pada awal Desember 2026."
+  ],
+  "fotoAdegan": "Laboratory technicians in white coats examining blood sample tubes inside a busy diagnostic testing facility.",
+  "takeaway": "Laporan ini netral bagi fundamental PRDL, karena isinya hanya konfirmasi rutin bahwa tidak ada fakta material baru, bukan kabar baik atau buruk yang baru. Pos yang sebenarnya disorot di sini bukan laporan keuangan, melainkan struktur kepemilikan dan pengendalian, sesuatu yang pelaku pasar pantau karena perubahan di sana bisa mengubah siapa yang punya hak suara terbesar dan arah kebijakan perusahaan, sementara di sini perseroan menegaskan pemegang saham utama dan Pengendali sama-sama tidak berencana bergerak. Yang perlu dipantau selanjutnya adalah apakah Bursa akan menetapkan status pemantauan khusus atas volatilitas saham PRDL, dan apakah akan muncul laporan kepemilikan baru dari pihak terkait jika memang ada transaksi besar di pasar yang memicu lonjakan harga pada 2 Desember 2026 itu.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan",
   "category": "Energi",
   "title": "Pertamina Kirim [32.500] Liter Air Bersih ke Balikpapan",

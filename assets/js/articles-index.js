@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
+  "category": "Aksi Korporasi",
+  "title": "PRDL [Klarifikasi]: Tak Ada Info Material di Balik Lonjakan Saham",
+  "deck": "PRDL menjawab permintaan penjelasan Bursa soal lonjakan harga dan transaksi sahamnya pada 2 Desember 2026, menegaskan tidak ada info material maupun rencana aksi korporasi.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PRDL",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PRDL_E023A_71271b9c-e4ce-4b9b-8c86-4fee41e5bd34-20261207071954.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan",
   "category": "Energi",
   "title": "Pertamina Kirim [32.500] Liter Air Bersih ke Balikpapan",
@@ -6498,21 +6514,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480630-bri-gelar-jambore-mantri-nasional-2026"
- },
- {
-  "slug": "mang-jawab-bei-soal-volatilitas-saham-tidak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "MANG Jawab BEI soal Volatilitas Saham: [Tidak] Ada Informasi Material",
-  "deck": "Manajemen MANG membantah ada info material yang belum dibuka dan belum punya rencana aksi korporasi dalam tiga bulan ke depan, menjawab permintaan penjelasan BEI atas volatilitas sahamnya.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MANG",
-   "Manggung Polahraya",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_MANG_E023A_d49b5c58-c280-47ae-99dc-75ae41b8bc6d-20261127135417.pdf",
-  "sourceLabel": "IDX"
  }
 ];

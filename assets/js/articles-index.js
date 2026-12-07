@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
+  "deck": "Krakatau Steel memaparkan materi Public Expose Tahunan 2026 pada 10 Desember di Jakarta, laba Tw-III 2026 melonjak 246% jadi US$83,1 juta.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRAS",
+   "Krakatau Steel",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KRAS_E003_0dade11d-5f18-43e3-a1b1-0591d8d5d123-20261207223800.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
   "category": "Aksi Korporasi",
   "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
@@ -83,6 +99,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-jembatani-talenta-muda-desain-dengan-dunia-industri",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
+  "category": "Aksi Korporasi",
+  "title": "KDTN: Intan Perdana Sukses Jual 1 Juta Saham, Suara Turun ke 23,88%",
+  "deck": "Intan Perdana Sukses juga melepas 500.000 saham KDTN pada 30 November, mendahului penjualan 3 Desember; hak suara total turun dari 23,96% ke 23,88%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KDTN",
+   "Puri Sentul Permai",
+   "Laporan Kepemilikan Saham",
+   "Intan Perdana Sukses"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
@@ -277,6 +309,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "doid-produksi-tambang-tabang-pulih-ke-87-usai-force-majeure-bayan",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Produksi Tambang Tabang [Pulih] ke 87% Usai Force Majeure Bayan",
+  "deck": "Produksi di site Tabang milik Bayan Group pulih ke sekitar 87% dari level November 2025, setelah force majeure sempat menghentikan operasi BUMA pada kuartal III 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA",
+   "pertambangan batu bara",
+   "produksi tambang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DOID_E019_5dadd6e2-02e7-42d6-95ee-b42fbb925453-20261207171056.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pkpu-cahaya-sampurna-adhi-sidang-kelengkapan-pihak-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "PKPU Cahaya Sampurna ADHI: [Sidang] Kelengkapan Pihak 9 Desember",
+  "deck": "ADHI menjawab permintaan penjelasan BEI soal PKPU dari CV Cahaya Sampurna, mengaku belum terima panggilan resmi pengadilan meski sidang digelar 9 Desember.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "PKPU",
+   "Adhi Karya",
+   "gugatan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ADHI_E023A_45fb5973-759a-46ce-9d93-7d35ecabc4bf-20261207170948.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
   "category": "Moneter",
   "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
@@ -421,6 +485,70 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "dematerialisasi-gmtd-pemegang-saham-fisik-wajib-lapor-sebelum-2030",
+  "category": "Aksi Korporasi",
+  "title": "[Dematerialisasi] GMTD: Pemegang Saham Fisik Wajib Lapor Sebelum 2030",
+  "deck": "GMTD memulai dematerialisasi saham fisik sesuai POJK 9/2025. Pemegang saham warkat wajib mengonversi sahamnya lewat BAE PT Sharestar Indonesia sebelum 6 Mei 2030.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GMTD",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GMTD_E019_56cbd904-eccb-4e3c-a620-dc0b838c40bf-20261207160155.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akuisisi-agii-7-desember-sgi-kuasai-99-9-saham-samabayu-mandala",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi AGII 7 Desember: SGI [Kuasai] 99,9% Saham Samabayu Mandala",
+  "deck": "Anak usaha AGII, SGI, membeli 48.678 saham (39,9%) PT Samabayu Mandala dari pemegang saham minoritas, menjadikan kepemilikan SGI di SBM 99,9% dan kepemilikan tidak langsung AGII 99,81%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGII",
+   "Samator Indo Gas",
+   "akuisisi",
+   "Samabayu Mandala"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E019_45096626-8264-4125-a01b-ae2f94836e95-20261207155503.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bull-10-des-roe-naik-ke-28-2-armada-20-kapal",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BULL 10 Des: [ROE] Naik ke 28,2%, Armada 20 Kapal",
+  "deck": "Materi public expose BULL menunjukkan ROE naik ke 28,2 persen pada sembilan bulan pertama 2026 dan rencana armada bertambah jadi 20 kapal akhir tahun.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BULL",
+   "public expose",
+   "kinerja keuangan",
+   "FPSO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BULL_E003_bdbbec18-3f70-4815-8c16-fd063442f0b1-20261207155417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "klarifikasi-bursa-gzco-3-desember-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi Bursa GZCO 3 Desember: [Tak Ada] Fakta Material",
+  "deck": "Gozco menjawab permintaan Bursa soal lonjakan saham GZCO 3 Desember 2026: tak ada fakta material baru dan tak ada rencana aksi korporasi dalam 3 bulan ke depan.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GZCO",
+   "Gozco Plantations",
+   "unusual market activity",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GZCO_E023A_4b676c1f-3ffe-4655-9a9b-690fee6dbe06-20261207151905.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
   "category": "Bisnis",
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
@@ -467,6 +595,38 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826526.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "dividen-interim-skrn-rp6-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim SKRN Rp6 per Saham, [Cair] 22 Desember",
+  "deck": "Superkrane Mitra Utama (SKRN) membagikan dividen interim Rp6 per saham, total Rp42,7 miliar, dibayarkan 22 Desember 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SKRN",
+   "dividen interim",
+   "aksi korporasi",
+   "jadwal dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_SKRN_E007_7b129bb6-cae7-4561-97bc-12ce5d778c8d-20261207144934.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "soal-volatilitas-saham-bmbl-tidak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "Soal Volatilitas Saham, BMBL: [Tidak Ada] Informasi Material",
+  "deck": "BEI meminta penjelasan BMBL atas lonjakan transaksi sahamnya. Perseroan menjawab tidak ada informasi atau rencana apa pun yang belum diungkapkan.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMBL",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BMBL_E023A_943bb21b-8347-4c54-b1c6-6206ff9e12d9-20261207143205.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar",
@@ -683,15 +843,15 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim ARCI Rp6 per Saham, [Cair] 22 Desember",
-  "deck": "ARCI membagikan dividen interim Rp151,41 miliar atau Rp6 per saham, dibayar 22 Desember 2026 setelah cum dividen berakhir 11 Desember.",
+  "title": "Dividen Interim ARCI Rp6/Saham: Cum Dividen [Direvisi] ke 15 Desember",
+  "deck": "ARCI mengoreksi jadwal dividen interim Rp6 per saham: cum dividen mundur ke 15 Desember di pasar reguler dan 17 Desember di pasar tunai, pembayaran tetap 22 Desember 2026.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ARCI",
    "dividen interim",
-   "Archi Indonesia",
-   "dividen tunai"
+   "koreksi jadwal",
+   "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ARCI_E007_6056dba3-e772-406a-a80f-fbecbff2fa00-20261207113353.pdf",
   "sourceLabel": "IDX"
@@ -930,15 +1090,15 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim BSBK Rp2 per Saham, [Cair] 23 Desember",
-  "deck": "BSBK membagikan dividen interim Rp2 per saham, total Rp50,18 miliar, dengan pencairan dijadwalkan 23 Desember 2026.",
+  "title": "Dividen Interim BSBK Rp2 per Saham, Cair 22 Desember",
+  "deck": "BSBK merevisi jadwal dividen interim Rp2 per saham: pembayaran dipercepat ke 22 Desember, recording date dimajukan ke 17 Desember, dari rencana awal 23 dan 18 Desember.",
   "date": "5 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BSBK",
    "dividen interim",
-   "properti",
-   "pasar modal"
+   "jadwal dividen",
+   "Wulandari Bangun Laksana"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_BSBK_E019_575aa660-5055-4ef4-983a-56b5eb0312d9-20261205234924.pdf",
   "sourceLabel": "IDX"
@@ -5325,15 +5485,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-pjaa-3-desember-laba-bersih-turun-51-96-yoy",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PJAA 3 Desember: Laba Bersih [Turun] 51,96% YoY",
-  "deck": "Materi public expose PJAA: laba bersih YTD Oktober 2026 turun 51,96% YoY jadi Rp35,5 miliar, reklamasi Ancol Barat 65 hektar mulai pemilihan mitra.",
+  "title": "PJAA: Obligasi Rp446 M Jatuh Tempo Juli 2027, [Refinancing] Dikaji",
+  "deck": "Hasil Public Expose PJAA: obligasi Rp446 miliar jatuh tempo Juli 2027 belum tertutup kas Rp360 miliar; reklamasi Ancol Barat masuk tahap short list, ditargetkan mulai 2027.",
   "date": "30 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PJAA",
-   "Ancol",
-   "kinerja keuangan",
-   "reklamasi"
+   "Public Expose",
+   "Obligasi",
+   "Reklamasi Ancol Barat"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PJAA_E003_0bd121d0-f59d-4d2b-adab-af26ff012f6d-20261130221253.pdf",
   "sourceLabel": "IDX"
@@ -6341,172 +6501,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WGSH_E019_74c108d4-1747-4719-9f2b-8782da61883d-20261130093620.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-inru-berlanjut-30-november-denda-rp150-juta-belum-lunas",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi INRU Berlanjut 30 November: [Denda] Rp150 Juta Belum Lunas",
-  "deck": "BEI melanjutkan suspensi saham INRU sejak sesi I, 30 November 2026, karena Toba Pulp Lestari belum menyerahkan laporan keuangan interim Juni 2026 dan/atau belum membayar denda Rp150 juta.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INRU",
-   "Toba Pulp Lestari",
-   "suspensi saham",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INRU_B007_4fbda390-2d5e-4896-959c-24019ef50551-20261130092126.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "coco-bubarkan-3-anak-usaha-dorman-lewat-likuidasi-27-november",
-  "category": "Aksi Korporasi",
-  "title": "COCO Bubarkan 3 Anak Usaha Dorman lewat [Likuidasi] 27 November",
-  "deck": "PT Wahana Interfood Nusantara (COCO) membubarkan tiga anak usaha yang sejak awal tidak beroperasi, BKI, BKK, dan WNC, efektif 27 November 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "COCO",
-   "likuidasi",
-   "anak usaha",
-   "restrukturisasi korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_COCO_E019_1e25134c-5596-4cba-a184-76ed1f92dfa8-20261130085927.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "assa-teken-fasilitas-syariah-rp300-miliar-modal-kerja-beli-armada",
-  "category": "Aksi Korporasi",
-  "title": "ASSA Teken Fasilitas Syariah Rp300 Miliar: [Modal Kerja] Beli Armada",
-  "deck": "ASSA menandatangani perjanjian pembiayaan syariah Rp300 miliar dengan Bank Nano Syariah untuk modal kerja dan pembelian unit kendaraan sewa.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASSA",
-   "pembiayaan syariah",
-   "modal kerja",
-   "sewa kendaraan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASSA_E019_3387779a-9e3f-40e9-8a1d-309a2c30dd0e-20261130081816.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta",
-  "category": "Industri",
-  "title": "Menperin Usul Mobil [Hybrid] Bebas Ganjil-Genap Jakarta",
-  "deck": "Menteri Perindustrian Sarmuji mendorong mobil hybrid dibebaskan dari ganjil-genap di Jakarta, menyusul fasilitas serupa yang sudah berlaku untuk mobil listrik.",
-  "date": "30 November 2026",
-  "image": "assets/img/menperin-usul-mobil-hybrid-bebas-ganjil-genap-jakarta.jpg",
-  "imageV": "mx2gd8xb",
-  "tags": [
-   "mobil hybrid",
-   "ganjil-genap",
-   "Kementerian Perindustrian",
-   "kendaraan rendah emisi"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/menteri-perindustrian-dorong-mobil-hybrid-bebas-ganjil-genap-di-jakarta/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global",
-  "category": "Industri",
-  "title": "RI Didorong Jadi Bagian Rantai Pasok [Konstruksi] Global",
-  "deck": "LPJK Kementerian PU mendorong industri konstruksi nasional naik kelas dari sekadar pasar menjadi pemain rantai pasok global, saat membuka BDExpo 2026 di Jakarta.",
-  "date": "29 November 2026",
-  "image": "assets/img/ri-didorong-jadi-bagian-rantai-pasok-konstruksi-global.jpg",
-  "imageV": "mx23jlhu",
-  "tags": [
-   "konstruksi",
-   "pameran dagang",
-   "rantai pasok",
-   "LPJK"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481037-lpjk-kementerian-pu-ajak-industri-konstruksi-nasional-masuk-rantai-pasok-global"
- },
- {
-  "slug": "1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal",
-  "category": "UMKM",
-  "title": "1.050 UMKM di 20 Provinsi Didampingi Raih [Sertifikasi] Halal",
-  "deck": "Maybank Syariah dan LPPOM meluncurkan program pendampingan sertifikasi halal bagi 1.050 UMKM di 20 provinsi, didanai zakat Maybank Islamic Berhad, sekaligus memberi literasi keuangan usaha.",
-  "date": "29 November 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
-  "imageV": "mx23jlz6",
-  "tags": [
-   "UMKM",
-   "sertifikasi halal",
-   "Maybank Syariah",
-   "LPPOM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481026-dorong-umkm-go-global-1050-pelaku-usaha-dapat-bantuan-sertifikasi-halal"
- },
- {
-  "slug": "toba-teken-jv-energi-terbarukan-dengan-pln-nr-saham-65-35",
-  "category": "Aksi Korporasi",
-  "title": "TOBA Teken [JV] Energi Terbarukan dengan PLN NR, Saham 65:35",
-  "deck": "TBS Energi Utama lewat anak usaha PT WWE mendirikan perusahaan patungan bersama PLN NR untuk bisnis energi terbarukan, dengan kepemilikan saham 65 persen dan 35 persen.",
-  "date": "29 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOBA",
-   "energi terbarukan",
-   "joint venture",
-   "PLN"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261129_TOBA_E019_fc17cf79-f81e-4fd9-9bd3-fde3808277e2-20261129161205.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "baru-6-hari-dilantik-komisaris-independen-bayan-mundur",
-  "category": "Energi",
-  "title": "Baru 6 Hari Dilantik, Komisaris Independen Bayan [Mundur]",
-  "deck": "Nurfaizi Suwandi mengundurkan diri dari kursi komisaris independen PT Bayan Resources Tbk, hanya enam hari setelah dilantik lewat RUPSLB.",
-  "date": "29 November 2026",
-  "image": "assets/img/baru-6-hari-dilantik-komisaris-independen-bayan-mundur.jpg",
-  "imageV": "mx1lx7js",
-  "tags": [
-   "Bayan Resources",
-   "komisaris independen",
-   "Polri",
-   "RUPSLB"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480988-baru-dilantik-6-hari-nurfaizi-suwandi-mundur-dari-komisaris-independen-bayan"
- },
- {
-  "slug": "bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta",
-  "category": "Perbankan",
-  "title": "BNI Tawarkan Promo Nataru, Hemat hingga [Rp2,6 Juta]",
-  "deck": "BNI menghadirkan promo QRIS wondr dan Kartu BNI selama Natal 2026 dan Tahun Baru 2027, dengan potensi hemat hingga Rp2,6 juta per nasabah.",
-  "date": "29 November 2026",
-  "image": "assets/img/bni-tawarkan-promo-nataru-hemat-hingga-rp2-6-juta.jpg",
-  "imageV": "mx1al4r2",
-  "tags": [
-   "BNI",
-   "wondr by BNI",
-   "QRIS",
-   "promo Nataru"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480945-bni-hadirkan-promo-qris-wondr-dan-kartu-bni-dengan-penghematan-hingga-rp26-juta"
- },
- {
-  "slug": "kawasan-industri-terintegrasi-dongkrak-ekspor-ri",
-  "category": "Industri",
-  "title": "Kawasan Industri [Terintegrasi] Dongkrak Ekspor RI",
-  "deck": "Kawasan industri terintegrasi seperti KEK JIIPE dan Jababeka menopang ekspor manufaktur Indonesia lewat efisiensi logistik dan konektivitas pelabuhan.",
-  "date": "29 November 2026",
-  "image": "assets/img/kawasan-industri-terintegrasi-dongkrak-ekspor-ri.jpg",
-  "imageV": "mx0uivp2",
-  "tags": [
-   "kawasan industri",
-   "ekspor manufaktur",
-   "KEK JIIPE",
-   "hilirisasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480923-mengapa-kawasan-industri-terintegrasi-jadi-kunci-ekspor-indonesia"
  }
 ];

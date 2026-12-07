@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
+  "deck": "Krakatau Steel memaparkan materi Public Expose Tahunan 2026 pada 10 Desember di Jakarta, laba Tw-III 2026 melonjak 246% jadi US$83,1 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T22:37:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KRAS_E003_0dade11d-5f18-43e3-a1b1-0591d8d5d123-20261207223800.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRAS",
+  "tags": [
+   "KRAS",
+   "Krakatau Steel",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "Krakatau Steel (Persero) Tbk menyampaikan materi Public Expose Tahunan 2026 yang akan digelar di Jakarta pada 10 Desember 2026, merujuk pada rencana yang sebelumnya diumumkan melalui surat tertanggal 26 November 2026. Materi tersebut memuat kinerja Triwulan III 2026: pendapatan usaha mencapai US$919,8 juta, naik 30% dibanding periode sama tahun 2025, dengan volume penjualan baja 877,7 ribu ton atau naik 18%. Laba bruto tercatat US$96,7 juta, melonjak 82%, sementara laba periode berjalan mencapai US$83,1 juta, naik 246% dibanding Triwulan III 2025.",
+   "Dari sisi pasar, perseroan mengekspor produk hot rolled coil (HRC) ke Australia, Belgia, Malaysia, Spanyol, Inggris, dan Selandia Baru. Materi juga menyoroti tiga program utama tahun 2026: dukungan modal kerja dari Danantara untuk pembelian bahan baku langsung pabrik HSM, inisiatif non-operasional berupa pemotongan beban utang (haircut) untuk menekan beban keuangan, serta program penataan anak usaha yang difokuskan pada bisnis inti, sinergi, dan tata kelola.",
+   "Sejumlah proyek strategis KSG 2026 juga dipaparkan, mencakup hilirisasi bijih besi menjadi carbon steel slab berkapasitas 2 juta ton per tahun, suplai pipa baja untuk Proyek Strategis Nasional Dumai-Sei Mangkei, pengembangan terminal penerimaan LNG di Cilegon, penyelesaian proyek EPC Coal Handling Facility di Banko, kerja sama jangka panjang (LTSA) pemasok HRC dan HRS dengan Australian Steel Traders Pty Ltd, serta proyek tiang SPKLU berdaya 30 kW dan 20 kW untuk infrastruktur pengisian kendaraan listrik."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting large coils of hot rolled steel on a factory production line, sparks and industrial haze in the background",
+  "takeaway": "Materi ini condong positif bagi Krakatau Steel karena seluruh indikator kinerja Triwulan III 2026 tumbuh signifikan, dengan laba periode berjalan melonjak 246% menjadi US$83,1 juta dan laba bruto naik 82%. Pos yang paling tersentuh adalah beban bunga, yaitu biaya yang dibayar perusahaan atas utang yang dipinjam, karena perseroan sedang menjalankan program pemotongan utang (haircut) untuk menekan beban keuangan, dan laba per saham, ukuran besar bagian laba yang menjadi hak tiap pemegang saham, yang berpotensi ikut naik seiring lonjakan laba bersih selama jumlah saham beredar tidak bertambah. Dukungan modal kerja dari Danantara untuk pembelian bahan baku pabrik HSM juga berarti perseroan punya ruang kas yang lebih longgar untuk operasional. Yang perlu dipantau adalah paparan lengkap dalam acara Public Expose Tahunan di Jakarta pada 10 Desember 2026, terutama sesi tanya jawab yang bisa mengungkap sejauh mana progres program haircut utang dan penataan anak usaha yang disebut dalam materi ini.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Public Expose Tahunan 2026 di Jakarta"
+   }
+  ]
+ },
+ {
   "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
   "category": "Aksi Korporasi",
   "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
@@ -152,6 +186,43 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret dari acara ini adalah angka pesertanya, bukan kebijakan baru. Tahun ini 34 mahasiswa dari delapan kampus mengikuti seleksi karya, tapi hanya 15 yang lanjut ke sesi pertemuan bisnis dengan pelaku industri, termasuk Google dan Tokopedia pada 9 Desember. Program pendampingan desain yang sudah berjalan sejak 2016 pun baru menjaring total 2.127 peserta dalam satu dekade, angka yang kecil dibanding klaim ekspor produk kreatif senilai US$12,48 miliar pada 2025. Yang kena dampak langsung adalah mahasiswa desain dan pelaku usaha kreatif skala kecil yang mengincar pasar ekspor, bukan industri besar. Yang belum terlihat dari siaran ini adalah hasil akhirnya, yaitu berapa dari ribuan peserta program serupa sebelumnya yang pertemuannya benar-benar berlanjut jadi kontrak bisnis atau produk yang jadi diekspor, dan itu baru akan terlihat dari evaluasi IDDC pasca acara ini, bukan dari jumlah peserta yang hadir."
+ },
+ {
+  "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
+  "category": "Aksi Korporasi",
+  "title": "KDTN: Intan Perdana Sukses Jual 1 Juta Saham, Suara Turun ke 23,88%",
+  "deck": "Intan Perdana Sukses juga melepas 500.000 saham KDTN pada 30 November, mendahului penjualan 3 Desember; hak suara total turun dari 23,96% ke 23,88%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T21:43:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KDTN",
+  "tags": [
+   "KDTN",
+   "Puri Sentul Permai",
+   "Laporan Kepemilikan Saham",
+   "Intan Perdana Sukses"
+  ],
+  "body": [
+   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses juga menjual 500.000 saham KDTN pada 30 November 2026 dengan harga Rp230 per saham. Transaksi ini mendahului penjualan 500.000 saham lain yang sudah dilaporkan sebelumnya pada 3 Desember 2026, sehingga total saham yang dilepas Intan Perdana Sukses dalam waktu kurang dari sepekan mencapai 1.000.000 lembar.",
+   "Akibat dua transaksi tersebut, kepemilikan Intan Perdana Sukses di KDTN berkurang dari 299.500.000 lembar menjadi 298.500.000 lembar. Hak suaranya di KDTN turun dari 23,96% menjadi 23,92% setelah transaksi pertama, lalu turun lagi menjadi 23,88% setelah transaksi kedua.",
+   "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Kedua transaksi tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan ke OJK sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. Kedua laporan itu sama-sama disampaikan pada 7 Desember 2026, meski tanggal transaksinya berbeda."
+  ],
+  "fotoAdegan": "Aerial view of hillside villa rooftops and a landscaped golf course in a resort town, soft morning haze, Indonesia",
+  "takeaway": "Penilaian ini tetap netral, karena total 1.000.000 saham yang dilepas Intan Perdana Sukses lewat dua transaksi beruntun hanya setara sekitar 0,33 persen dari kepemilikannya sebelumnya, masih terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN. Yang tersentuh adalah hak suara pelapor, yakni persentase kekuatan suaranya dalam rapat pemegang saham, yang turun dari 23,96 persen menjadi 23,88 persen akibat transaksi pada 30 November dan 3 Desember 2026, tanpa mengubah posisinya sebagai pemegang saham besar non-pengendali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan dalam waktu dekat, karena dua transaksi beruntun dalam kurang dari sepekan ini belum cukup disebut tren tapi juga belum bisa diabaikan; dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T21:36:26",
+    "ringkas": "Intan Perdana Sukses juga menjual 500.000 saham KDTN pada 30 November 2026, mendahului penjualan serupa 3 Desember, hak suara turun ke 23,88%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-0724-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-12-07T21:36:26"
  },
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
@@ -535,6 +606,66 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "doid-produksi-tambang-tabang-pulih-ke-87-usai-force-majeure-bayan",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Produksi Tambang Tabang [Pulih] ke 87% Usai Force Majeure Bayan",
+  "deck": "Produksi di site Tabang milik Bayan Group pulih ke sekitar 87% dari level November 2025, setelah force majeure sempat menghentikan operasi BUMA pada kuartal III 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:10:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DOID_E019_5dadd6e2-02e7-42d6-95ee-b42fbb925453-20261207171056.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA",
+   "pertambangan batu bara",
+   "produksi tambang"
+  ],
+  "body": [
+   "PT Bukit Makmur Mandiri Utama (BUMA), anak usaha utama PT BUMA Internasional Grup Tbk (DOID), merayakan 28 tahun operasinya dengan merilis data pemulihan produksi di site tambangnya. Site terbesar BUMA, yaitu IPR milik Bayan Group di Tabang, sempat berhenti beroperasi pada kuartal ketiga 2026 setelah pelanggan menyatakan force majeure akibat kendala di sisi mereka sendiri. Selama penghentian itu, BUMA tetap mempekerjakan seluruh karyawannya dan menjaga kesiapan armada. Operasi kembali berjalan pada Oktober, dan pada dua minggu terakhir November laju produksi sudah mencapai sekitar 76 persen dari tingkat sebelum penghentian, atau setara 87 persen dari realisasi produksi November 2025 jika dihitung sebulan penuh. Dampaknya terasa ke seluruh operasi BUMA di Indonesia, dengan volume pengupasan tanah penutup (overburden removal) dan produksi batu bara masing-masing naik 35 persen dan 34 persen pada Oktober dibanding September, lalu overburden removal naik lagi 18 persen pada November sehingga total kenaikan sejak September mencapai 59 persen. BUMA dan Bayan disebut sedang membahas rencana menormalkan kembali operasi penuh pada 2027.",
+   "Site terbesar kedua BUMA, Tutupan Selatan milik Adaro, mencatat volume overburden removal kuartalan tertinggi sepanjang 2026 pada kuartal ketiga, naik 26 persen dari kuartal kedua dan 45 persen dari kuartal pertama. Dalam lima bulan sejak Juli hingga November, volumenya bahkan sekitar 10 persen lebih tinggi dibanding total volume sepanjang semester pertama. Di sisi produktivitas alat berat, tim di Tutupan Selatan mengembangkan program yang mendorong produktivitas loader tipe PC2000 menjadi 810 BCM per jam pada Oktober, naik 5 persen dari sebelum program berjalan. Di site Tabang, loader sejenis bahkan mencatat 998 BCM per jam pada November, sekitar 25 persen di atas tingkat produktivitas umum alat tersebut, hanya beberapa minggu setelah operasi kembali berjalan dan di tengah musim hujan.",
+   "Sepanjang 2026, BUMA juga merekrut sejumlah profesional berpengalaman untuk mengisi fungsi operasi tambang, perencanaan, engineering, dan pengelolaan aset. Perusahaan juga meraih 13 penghargaan Keselamatan dan Kesehatan Kerja di lima site, termasuk Zero Accident serta penghargaan Platinum dan Gold, ditambah pengakuan di TOP Human Capital Awards 2026 dan Bronze Award di Indonesia Corporate Sustainability Award 2026. Direktur Utama BUMA, Dian Andyasuri, menyebut tahun ini bukan tahun yang mudah dan berterima kasih kepada mitra pendanaan, pemasok, pelanggan, karyawan, pemerintah, serta masyarakat atas dukungan mereka selama proses pemulihan bisnis BUMA."
+  ],
+  "fotoAdegan": "Heavy mining excavators loading overburden onto large haul trucks at a tropical open-pit coal site under overcast rainy skies.",
+  "takeaway": "Laporan ini condong positif untuk sisi operasional BUMA, karena data yang disampaikan menunjukkan pemulihan produksi yang nyata di dua site utamanya setelah gangguan besar pada kuartal ketiga, bukan sekadar klaim tanpa angka. Yang tersentuh di sini adalah kapasitas produksi, yakni volume tanah yang dipindahkan dan batu bara yang digali, karena pendapatan BUMA sebagai kontraktor jasa tambang dihitung berdasarkan volume ini, sehingga pelaku pasar memakainya sebagai sinyal awal arah pendapatan sebelum laporan keuangan resmi terbit. Perlu diingat, laporan ini tidak menyinggung sisi keuangan grup yang sedang tertekan, seperti gugatan terhadap anak usaha BIRU dan rencana restrukturisasi obligasi BOLD senilai Rp2,8 triliun yang baru terungkap pekan ini. Yang perlu dipantau selanjutnya adalah hasil pembahasan BUMA dengan Bayan Group mengenai rencana normalisasi operasi penuh di site Tabang pada 2027, serta apakah pemulihan volume produksi ini akhirnya tercermin dalam laporan keuangan kuartal keempat 2026.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya BUMA Rayakan 28 Tahun Layanan Pertambangan dengan Kinerja Operasional yang Lebih Kuat"
+ },
+ {
+  "slug": "pkpu-cahaya-sampurna-adhi-sidang-kelengkapan-pihak-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "PKPU Cahaya Sampurna ADHI: [Sidang] Kelengkapan Pihak 9 Desember",
+  "deck": "ADHI menjawab permintaan penjelasan BEI soal PKPU dari CV Cahaya Sampurna, mengaku belum terima panggilan resmi pengadilan meski sidang digelar 9 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:09:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ADHI_E023A_45fb5973-759a-46ce-9d93-7d35ecabc4bf-20261207170948.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "PKPU",
+   "Adhi Karya",
+   "gugatan"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan BEI Nomor S-14926/BEI.PP2/11-2026 tanggal 3 Desember 2026, terkait permohonan penundaan kewajiban pembayaran utang (PKPU) yang diajukan CV Cahaya Sampurna. Permohonan ini tercatat dengan nomor perkara 113/Pdt.Sus-PKPU/2026/PN Niaga Sby, didaftarkan di Pengadilan Niaga pada Pengadilan Negeri Surabaya pada 26 November 2026, dengan ADHI sebagai pihak termohon.",
+   "Dalam jawabannya yang ditandatangani Corporate Secretary Siswanto, ADHI menyatakan sampai saat ini belum menerima relaas atau panggilan resmi dari pengadilan, sehingga perusahaan mengaku belum mengetahui substansi permohonan, termasuk identitas pemohon secara pasti, nilai utang yang digugat, maupun isi petitum yang diminta. Dari penelusuran mandiri melalui Sistem Informasi Penelusuran Perkara (SIPP) Pengadilan Negeri Surabaya, ADHI menemukan jadwal sidang dengan agenda kelengkapan pihak pada Rabu, 9 Desember 2026.",
+   "ADHI menegaskan sedang melakukan koordinasi internal untuk menghadapi permohonan tersebut dan berencana berkomunikasi dengan para kreditur untuk menyelesaikan perkara secara bersama-sama. Perusahaan juga menyatakan permohonan PKPU ini tidak berdampak pada kinerja operasional dan keuangannya, meski pada saat yang sama mengaku belum mengetahui nilai utang yang digugat."
+  ],
+  "fotoAdegan": "Construction workers walking across a large infrastructure building site, cranes in the background, late afternoon light",
+  "takeaway": "Catatan redaksi: laporan ini condong negatif, karena lebih dari sepekan sejak permohonan PKPU didaftarkan, ADHI mengaku masih belum menerima panggilan resmi dan tidak tahu nilai utang yang digugat, sementara ini adalah petisi PKPU kedua dalam waktu berdekatan dari pemohon yang sama, CV Cahaya Sampurna. Kalau permohonan PKPU seperti ini akhirnya dikabulkan pengadilan, perusahaan bisa dipaksa menjadwalkan ulang pembayaran utangnya ke kreditur, yang berpotensi menekan arus kas dan ekuitas kalau nilai utangnya besar, meski ADHI sendiri mengklaim belum ada dampak ke kinerja operasional dan keuangannya saat ini. Yang perlu dipantau adalah sidang dengan agenda kelengkapan pihak di Pengadilan Negeri Surabaya pada 9 Desember 2026, karena di sidang itu biasanya mulai terlihat apakah proses PKPU ini berlanjut dan seberapa besar klaim yang sebenarnya diajukan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Sidang PKPU agenda kelengkapan pihak di PN Surabaya"
+   }
+  ]
+ },
+ {
   "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
   "category": "Moneter",
   "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
@@ -815,6 +946,136 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan dengan Pengunduran Diri Direktur Perseroan"
  },
  {
+  "slug": "dematerialisasi-gmtd-pemegang-saham-fisik-wajib-lapor-sebelum-2030",
+  "category": "Aksi Korporasi",
+  "title": "[Dematerialisasi] GMTD: Pemegang Saham Fisik Wajib Lapor Sebelum 2030",
+  "deck": "GMTD memulai dematerialisasi saham fisik sesuai POJK 9/2025. Pemegang saham warkat wajib mengonversi sahamnya lewat BAE PT Sharestar Indonesia sebelum 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T16:01:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GMTD_E019_56cbd904-eccb-4e3c-a620-dc0b838c40bf-20261207160155.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GMTD",
+  "tags": [
+   "GMTD",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pasar modal"
+  ],
+  "body": [
+   "Gowa Makassar Tourism Development Tbk (GMTD) mengumumkan pelaksanaan dematerialisasi saham, yaitu proses mengubah saham yang masih berbentuk warkat atau Surat Kolektif Saham (SKS) fisik menjadi saham elektronik tanpa warkat (scripless). Langkah ini mengikuti Peraturan OJK Nomor 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset yang Tidak Diklaim di Pasar Modal, yang berlaku sejak 6 Mei 2025. Perseroan menegaskan proses ini bersifat administratif dan tidak mengubah kegiatan usaha maupun kondisi keuangan perusahaan.",
+   "Bagi pemegang saham yang belum memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, Biro Administrasi Efek (BAE) GMTD, PT Sharestar Indonesia, mewajibkan penyerahan SKS asli, salinan KTP dengan NIK terbaru atau paspor bagi warga negara asing, salinan NPWP, alamat email dan nomor telepon aktif, serta pembayaran biaya dematerialisasi. BAE akan menerbitkan Single Investor Identification (SID) dan konfirmasi keabsahan kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima. Pengurusan dapat dilakukan setiap hari kerja pukul 09.00 hingga 15.00 WIB di kantor BAE di Mega Kuningan, Jakarta Selatan.",
+   "Proses dematerialisasi ini wajib diselesaikan dalam lima tahun sejak 6 Mei 2025 dan berakhir pada 6 Mei 2030. Setelah tenggat itu, saham dalam bentuk warkat yang belum didematerialisasi tidak bisa lagi ditransaksikan di bursa maupun di luar bursa, dan akan dikategorikan sebagai aset tidak diklaim (unclaimed asset) yang dikelola oleh pihak yang ditunjuk OJK. Pemegang saham warkat masih berhak mengajukan klaim kepemilikan melalui BAE paling lambat lima tahun setelah tenggat tersebut, sementara penarikan saham dari rekening titipan aset tidak diklaim hanya bisa diajukan dalam rentang 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "Clerk sorting stacks of paper certificates into labeled folders inside a quiet records office, warm afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental GMTD karena murni memenuhi kewajiban regulasi OJK, bukan keputusan bisnis atau aksi korporasi yang mengubah kinerja perusahaan. Tidak ada pos keuangan seperti ekuitas, laba per saham, atau arus kas yang tersentuh di sini, jumlah saham beredar GMTD tetap sama, yang berubah hanya bentuk pencatatan kepemilikannya dari sertifikat fisik menjadi elektronik di sistem KSEI. Hal ini tetap penting diketahui pemegang saham karena sertifikat fisik yang tidak dikonversi akan kehilangan kemampuan diperdagangkan setelah tenggat berakhir. Yang perlu dipantau pemegang saham GMTD yang masih memegang SKS fisik adalah batas waktu 6 Mei 2030, karena setelah tanggal itu sahamnya berisiko masuk kategori aset tidak diklaim dan hanya bisa ditarik kembali lewat proses klaim yang baru dibuka mulai 6 Mei 2035.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir periode dematerialisasi saham warkat GMTD"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode klaim penarikan saham tidak diklaim dari rekening titipan"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Berakhirnya periode pengajuan penarikan saham tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "akuisisi-agii-7-desember-sgi-kuasai-99-9-saham-samabayu-mandala",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi AGII 7 Desember: SGI [Kuasai] 99,9% Saham Samabayu Mandala",
+  "deck": "Anak usaha AGII, SGI, membeli 48.678 saham (39,9%) PT Samabayu Mandala dari pemegang saham minoritas, menjadikan kepemilikan SGI di SBM 99,9% dan kepemilikan tidak langsung AGII 99,81%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T15:55:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E019_45096626-8264-4125-a01b-ae2f94836e95-20261207155503.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGII",
+  "tags": [
+   "AGII",
+   "Samator Indo Gas",
+   "akuisisi",
+   "Samabayu Mandala"
+  ],
+  "body": [
+   "PT Samator Indo Gas Tbk (AGII) melaporkan bahwa anak usahanya, PT Samator Gas Industri (SGI), pada 7 Desember 2026 membeli 48.678 lembar saham PT Samabayu Mandala (SBM). Saham yang dibeli itu setara 39,9 persen dari seluruh modal ditempatkan dan disetor SBM, dan dijual oleh pemegang saham sebelumnya, I Gusti Ngurah Gde Antika. SGI sendiri adalah anak usaha AGII yang sahamnya 99,91 persen dikuasai langsung oleh perseroan.",
+   "Setelah transaksi ini, struktur pemegang saham SBM berubah menjadi SGI dengan 99,9 persen dan Rachmat Harsono dengan 0,1 persen. Itu berarti SGI yang sebelumnya memegang sekitar 60 persen saham SBM kini menguasai hampir seluruh perusahaan tersebut, setelah membeli habis bagian milik Antika. Karena SGI sendiri dimiliki 99,91 persen oleh AGII, secara tidak langsung AGII kini memiliki 99,81 persen saham SBM.",
+   "Dokumen keterbukaan ini tidak menyebutkan nilai transaksi pembelian saham tersebut, maupun tujuan strategis di balik akuisisi ini. Pada bagian keterangan lain-lain, perseroan hanya menulis bahwa tidak ada informasi tambahan, tanpa penjelasan soal rencana penggunaan SBM ke depan atau sumber dana yang dipakai SGI untuk membeli saham tersebut."
+  ],
+  "fotoAdegan": "Technicians inspecting industrial gas cylinders and pipelines at a gas production plant, soft morning light, wide shot",
+  "takeaway": "Laporan ini condong netral bagi AGII, karena nilai transaksi pembelian saham SBM tidak diungkap sehingga besar dampaknya terhadap kas dan laba perseroan belum bisa diukur, meski langkah ini memperkuat kendali SGI atas anak usahanya. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang keluar masuk dari kegiatan operasional dan investasi perseroan, karena pembelian saham ini kemungkinan dibayar tunai oleh SGI meski jumlahnya tidak disebut. Konsolidasi kepemilikan dari minoritas menjadi hampir penuh juga bisa memengaruhi pos ekuitas, yakni modal pemegang saham yang tercatat di laporan keuangan, lewat berkurangnya hak minoritas yang sebelumnya dipegang Antika. Dokumen ini tidak menyebut tanggal atau agenda lanjutan apa pun karena transaksinya sudah selesai pada tanggal pelaporan, sehingga yang perlu dipantau investor adalah laporan keuangan kuartal berikutnya untuk melihat apakah akuisisi ini tercermin dalam konsolidasi aset dan pendapatan SBM ke dalam AGII.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "public-expose-bull-10-des-roe-naik-ke-28-2-armada-20-kapal",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BULL 10 Des: [ROE] Naik ke 28,2%, Armada 20 Kapal",
+  "deck": "Materi public expose BULL menunjukkan ROE naik ke 28,2 persen pada sembilan bulan pertama 2026 dan rencana armada bertambah jadi 20 kapal akhir tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T15:54:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BULL_E003_bdbbec18-3f70-4815-8c16-fd063442f0b1-20261207155417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BULL",
+  "tags": [
+   "BULL",
+   "public expose",
+   "kinerja keuangan",
+   "FPSO"
+  ],
+  "body": [
+   "PT Buana Lintas Lautan Tbk (BULL) menyampaikan materi public expose tahunan yang akan dipaparkan pada 10 Desember 2026 di Jakarta. Dalam materi itu, perusahaan pelayaran minyak dan gas ini memaparkan perbaikan sejumlah indikator keuangan selama sembilan bulan pertama 2026 (9M2026) dibanding tahun-tahun sebelumnya, sekaligus rencana penambahan armada dan ekspansi ke bisnis lepas pantai.",
+   "Dari sisi keuangan, return on equity (ROE), yaitu perbandingan laba bersih terhadap modal yang ditanam pemegang saham, tercatat 28,2 persen pada 9M2026, naik dari 12 persen sepanjang 2025 dan 18,9 persen pada 2023. Margin EBITDA, yakni porsi laba operasional sebelum bunga, pajak, dan penyusutan dibagi pendapatan, juga melonjak ke 54,4 persen pada 9M2026 dari 35,2 persen sepanjang 2025. Pendapatan per ton kapasitas kapal (TCE per DWT) naik dari US$170,9 pada 2025 menjadi US$182,5 pada 9M2026, sementara arus kas operasional per ton kapasitas kapal (FFO per DWT) melonjak dari US$76,4 menjadi US$121,3. Komposisi pendapatan dari luar negeri juga naik ke 99 persen pada 9M2026, dari 82 persen pada 2023.",
+   "Armada BULL saat ini terdiri dari 12 kapal tanker minyak berkapasitas total 675.772 DWT, 2 kapal tanker LNG berkapasitas 286.540 CBM, 1 kapal tanker LPG berkapasitas 3.451 CBM, dan 1 unit FSO (unit penyimpanan dan pengolahan terapung) berkapasitas 76.020 DWT. Perusahaan berencana menambah 3 unit kapal tanker minyak berkapasitas 125.568 DWT serta 1 unit FPSO (unit produksi, penyimpanan, dan bongkar muat lepas pantai) berkapasitas 300 MMSCFD pada kuartal IV 2026, sehingga total armada diperkirakan mencapai 20 kapal pada akhir tahun.",
+   "Untuk bisnis lepas pantai, BULL menyebut ada 12 potensi penempatan FPSO/FSO di Asia Tenggara dengan kontrak berjangka 15 hingga 20 tahun, nilai proyek berkisar US$400 juta hingga US$1,3 miliar, dan BULL sudah tergabung dalam konsorsium proyek FPSO di Vietnam serta mengikuti tender untuk lapangan Tangkulo dan Tuna. Di segmen FSRU (unit penyimpanan dan regasifikasi LNG terapung), BULL menyebut ada 5 proyek besar yang direncanakan dalam rencana usaha penyediaan listrik PLN 2025-2034 senilai US$100 juta hingga US$300 juta per unit, dan konsorsium BULL masuk daftar pendek untuk tender FSRU Bali serta FSRU Jawa Barat 1 yang sedang berjalan. Untuk kapal pengangkut LNG, perusahaan mencatat larangan Uni Eropa terhadap gas Rusia diperkirakan membutuhkan tambahan 60 hingga 70 kapal LNG mulai 2026."
+  ],
+  "fotoAdegan": "A mid-size oil tanker anchored near an Indonesian port, tugboats alongside, soft late afternoon light over calm water.",
+  "takeaway": "Materi ini condong positif bagi BULL, karena hampir semua indikator profitabilitas membaik tajam sepanjang sembilan bulan pertama 2026 dibanding tahun-tahun sebelumnya, ditambah sejumlah proyek besar yang sedang dikejar perusahaan. ROE, yaitu perbandingan laba terhadap modal pemegang saham, naik dari 12 persen pada 2025 menjadi 28,2 persen, didorong margin EBITDA yang melonjak ke 54,4 persen dari 35,2 persen setahun sebelumnya, tanda bisnis inti perusahaan menghasilkan laba operasional yang jauh lebih besar relatif terhadap pendapatannya. Arus kas operasional per ton kapasitas kapal (FFO per DWT) juga naik dari US$76,4 ke US$121,3, berarti kapal-kapal BULL menghasilkan uang tunai lebih banyak dibanding ukuran armadanya. Yang perlu dipantau berikutnya adalah hasil tender FSRU Bali dan FSRU Jawa Barat 1 yang masih berjalan serta kelanjutan konsorsium proyek FPSO di Vietnam dan tender lapangan Tangkulo dan Tuna, karena nilai proyek-proyek lepas pantai ini mencapai US$400 juta hingga US$1,3 miliar dan akan menentukan seberapa besar kontribusi bisnis baru BULL ke depan. Public expose sendiri digelar 10 Desember 2026, saat manajemen biasanya membuka sesi tanya jawab dengan investor soal rincian proyek-proyek tersebut.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pelaksanaan Public Expose Tahunan BULL"
+   }
+  ]
+ },
+ {
+  "slug": "klarifikasi-bursa-gzco-3-desember-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi Bursa GZCO 3 Desember: [Tak Ada] Fakta Material",
+  "deck": "Gozco menjawab permintaan Bursa soal lonjakan saham GZCO 3 Desember 2026: tak ada fakta material baru dan tak ada rencana aksi korporasi dalam 3 bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T15:19:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GZCO_E023A_4b676c1f-3ffe-4655-9a9b-690fee6dbe06-20261207151905.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GZCO",
+  "tags": [
+   "GZCO",
+   "Gozco Plantations",
+   "unusual market activity",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Gozco Plantations Tbk (GZCO) merespons surat permintaan penjelasan dari Bursa Efek Indonesia bernomor S-15033/BEI.PP1/BEI.PP1/12-2026 terkait volatilitas transaksi saham GZCO pada 3 Desember 2026. Dalam surat balasan nomor 035/EXT/GZC-JKT/COR/XII/2026 tertanggal 7 Desember 2026, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan I-E Bursa yang dapat memengaruhi harga efek atau keputusan investor, dan menegaskan seluruh informasi material yang mereka ketahui sudah diungkapkan sesuai ketentuan.",
+   "Perusahaan juga menjawab enam pertanyaan standar dari Bursa: tidak ada aktivitas pemegang saham tertentu yang diketahui sesuai POJK Nomor 11/POJK.04/2017, tidak ada agenda aksi korporasi dalam tiga bulan mendatang yang berdampak pada pencatatan sahamnya di bursa, dan pengendali maupun pemegang saham utama disebut tidak memiliki rencana baru terkait kepemilikan sahamnya. Gozco menyimpulkan bahwa fluktuasi harga dan aktivitas transaksi saham GZCO pada 3 Desember 2026 murni disebabkan mekanisme pasar.",
+   "Surat klarifikasi ini terbit dua hari setelah laporan soal ancaman pencabutan Hak Guna Usaha anak usaha Gozco, PT SKM, akibat kebakaran yang disebut melanda 40 persen area konsesinya, yang sebelumnya diberitakan pada 1 Desember 2026. Dalam surat ini, Gozco tidak mengaitkan isu tersebut dengan pergerakan harga sahamnya maupun menyebutnya sebagai fakta material yang belum terungkap."
+  ],
+  "fotoAdegan": "Rows of oil palm trees under morning haze with a worker inspecting fresh fruit bunches near a dirt plantation road",
+  "takeaway": "Secara fundamental, surat ini netral karena isinya hanya penegasan rutin bahwa perusahaan tidak mengetahui ada informasi harga sensitif yang belum diumumkan, bukan pengungkapan transaksi atau angka baru yang menggerakkan laporan keuangan. Yang disentuh di sini bukan pos kinerja seperti ekuitas atau arus kas, melainkan kewajiban tata kelola keterbukaan informasi, yaitu aturan yang mengharuskan emiten menjelaskan ke Bursa begitu transaksi sahamnya bergerak di luar kebiasaan, agar investor tidak kehilangan informasi yang seharusnya publik. Perlu dicatat, surat ini tidak mengaitkan ancaman pencabutan Hak Guna Usaha anak usahanya, PT SKM, yang sempat diberitakan dua hari sebelumnya, dengan pergerakan harga 3 Desember, maupun menyebutnya sebagai fakta material. Yang perlu dipantau berikutnya adalah apakah Bursa menerima jawaban ini sebagai penutup kasus atau meminta klarifikasi lanjutan, serta kelanjutan sengketa HGU PT SKM yang sejauh ini belum pernah disentuh dalam keterbukaan informasi apa pun dari Gozco.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
   "category": "Bisnis",
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
@@ -895,6 +1156,87 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Angka ini menunjukkan uang primer adjusted, yakni uang tunai yang beredar ditambah simpanan bank di BI yang sudah dikoreksi dari efek insentif likuiditas, tumbuh 4,3 persen dibandingkan setahun lalu, melambat dari 7,0 persen bulan sebelumnya, dengan kenaikan uang kartal 10,8 persen sebagai penopang utama. Pihak yang paling terkait adalah kalangan perbankan, karena uang primer menjadi salah satu indikator dana yang bisa diputar jadi kredit, bukan sesuatu yang langsung dirasakan konsumen. Namun data dua bulan belum cukup untuk memastikan apakah ini awal tren perlambatan likuiditas atau sekadar fluktuasi musiman akhir tahun. Yang masih kurang adalah angka Desember 2026, yang biasanya dirilis BI awal bulan berikutnya, serta data pertumbuhan kredit perbankan periode yang sama untuk melihat apakah perlambatan ini berimbas pada penyaluran pinjaman.",
   "fotoGagal": 4
+ },
+ {
+  "slug": "dividen-interim-skrn-rp6-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim SKRN Rp6 per Saham, [Cair] 22 Desember",
+  "deck": "Superkrane Mitra Utama (SKRN) membagikan dividen interim Rp6 per saham, total Rp42,7 miliar, dibayarkan 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T14:49:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_SKRN_E007_7b129bb6-cae7-4561-97bc-12ce5d778c8d-20261207144934.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SKRN",
+  "tags": [
+   "SKRN",
+   "dividen interim",
+   "aksi korporasi",
+   "jadwal dividen"
+  ],
+  "body": [
+   "PT Superkrane Mitra Utama Tbk (SKRN) akan membagikan dividen tunai interim sebesar Rp6 per saham untuk tahun buku yang berakhir 31 Desember 2026, dengan mengacu pada laporan keuangan kuartal ketiga per 30 September 2026. Keputusan ini sudah disetujui Direksi dan diteken Dewan Komisaris pada 3 Desember 2026. Total dana yang dibagikan dipatok pasti di angka Rp42,70 miliar, tepatnya Rp42.707.998.956, tanpa rentang minimum atau maksimum.",
+   "Jadwalnya berjenjang menurut jenis pasar. Di pasar reguler dan negosiasi, cum dividen jatuh pada 15 Desember 2026 dan ex dividen sehari setelahnya, 16 Desember 2026. Di pasar tunai, cum dividen pada 17 Desember 2026 dan ex dividen pada 18 Desember 2026. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada 17 Desember 2026 pukul 16.15 WIB adalah yang berhak menerima dividen, yang baru benar-benar dibayarkan pada 22 Desember 2026.",
+   "Dasar pembagian dividen ini adalah data keuangan per akhir September 2026. Laba bersih yang bisa diatribusikan ke pemegang saham induk tercatat Rp132,47 miliar. Saldo laba ditahan yang tidak dibatasi penggunaannya, yaitu bagian laba masa lalu yang memang boleh dipakai perusahaan untuk hal seperti dividen, mencapai Rp172,20 miliar, sementara total ekuitas atau modal sendiri perusahaan berada di Rp630,62 miliar. Dengan total dividen Rp42,71 miliar, porsi yang dibagikan setara sekitar 32 persen dari laba bersih periode tersebut."
+  ],
+  "fotoAdegan": "Mobile crane lifting steel beams at a busy construction site in an industrial area, overcast daylight, workers in safety vests.",
+  "takeaway": "Laporan ini condong positif bagi SKRN, karena perusahaan tetap membagikan sebagian labanya ke pemegang saham lewat dividen interim yang sudah pasti jumlahnya, tanda arus kas internal cukup untuk itu tanpa menunggu RUPS tahunan. Yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan, yang akan berkurang sekitar Rp42,7 miliar begitu dividen dibayar, tapi itu hanya sekitar 6,8 persen dari total ekuitas Rp630,62 miliar sehingga tidak menggerus modal secara berarti; porsi dividen terhadap laba bersih juga masih moderat di kisaran 32 persen, bukan pembagian jorjoran yang menguras kas. Yang perlu dipantau pemegang saham adalah tenggat kepemilikan: saham harus sudah dimiliki sebelum tanggal cum dividen, 15 Desember 2026 untuk pasar reguler dan negosiasi atau 17 Desember 2026 untuk pasar tunai, agar tercatat di Daftar Pemegang Saham pada 17 Desember 2026 pukul 16.15 WIB dan berhak atas pencairan dividen pada 22 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Penentuan Daftar Pemegang Saham pukul 16.15 WIB"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "soal-volatilitas-saham-bmbl-tidak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "Soal Volatilitas Saham, BMBL: [Tidak Ada] Informasi Material",
+  "deck": "BEI meminta penjelasan BMBL atas lonjakan transaksi sahamnya. Perseroan menjawab tidak ada informasi atau rencana apa pun yang belum diungkapkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T14:32:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BMBL_E023A_943bb21b-8347-4c54-b1c6-6206ff9e12d9-20261207143205.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMBL",
+  "tags": [
+   "BMBL",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "body": [
+   "PT Lavender Bina Cendikia Tbk (BMBL) menjawab surat Bursa Efek Indonesia Nomor S-14992/BEI.PP3/12-2026 tertanggal 3 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perusahaan. Jawaban itu disampaikan melalui surat Nomor 15.90/LBC/XII/2026 tertanggal 7 Desember 2026 yang ditandatangani oleh Galih Pandekar.",
+   "Dalam suratnya, BMBL menjawab enam pertanyaan standar dari bursa. Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material sesuai Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E, dan tidak ada kejadian penting lain yang belum diungkapkan ke publik. Perseroan juga mengaku tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai Peraturan OJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham.",
+   "Terkait rencana ke depan, BMBL menegaskan tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang, termasuk yang berdampak pada status pencatatan sahamnya di bursa. Perseroan juga menyatakan telah menanyakan langsung kepada pemegang saham utama, dan tidak ada rencana perubahan kepemilikan saham dari pihak tersebut."
+  ],
+  "fotoAdegan": "A wide shot of a modern glass office tower in a Jakarta business district, pedestrians crossing below, midday sunlight.",
+  "takeaway": "Penjelasan ini netral bagi fundamental BMBL, karena isinya semata menegaskan tidak ada perubahan apa pun, bukan mengumumkan transaksi, rencana, atau aksi korporasi baru. Permintaan penjelasan semacam ini biasanya dipicu oleh lonjakan harga atau volume transaksi saham yang tidak wajar di pasar, bukan oleh perubahan pada ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham perseroan, dan karena BMBL menyatakan tidak satu pun pos itu berubah, pelaku pasar tidak mendapat alasan fundamental baru untuk menilai sahamnya. Yang perlu dipantau selanjutnya adalah apakah Bursa akan mengenakan status pemantauan khusus atau meminta penjelasan lanjutan bila volatilitas transaksi saham BMBL berlanjut, karena dokumen ini sendiri tidak menyebut tenggat atau tindak lanjut lain dari bursa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar",
@@ -1306,8 +1648,8 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim ARCI Rp6 per Saham, [Cair] 22 Desember",
-  "deck": "ARCI membagikan dividen interim Rp151,41 miliar atau Rp6 per saham, dibayar 22 Desember 2026 setelah cum dividen berakhir 11 Desember.",
+  "title": "Dividen Interim ARCI Rp6/Saham: Cum Dividen [Direvisi] ke 15 Desember",
+  "deck": "ARCI mengoreksi jadwal dividen interim Rp6 per saham: cum dividen mundur ke 15 Desember di pasar reguler dan 17 Desember di pasar tunai, pembayaran tetap 22 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T11:33:51",
@@ -1317,45 +1659,55 @@ var ARTICLES = [
   "tags": [
    "ARCI",
    "dividen interim",
-   "Archi Indonesia",
-   "dividen tunai"
+   "koreksi jadwal",
+   "pasar modal"
   ],
   "body": [
-   "PT Archi Indonesia Tbk (ARCI) menetapkan pembagian dividen tunai interim untuk tahun buku 2026 sebesar Rp151,41 miliar, atau setara Rp6 per saham. Keputusan ini diambil dalam rapat Direksi yang disetujui Dewan Komisaris pada 4 Desember 2026, dan dividen akan dibayarkan pada 22 Desember 2026.",
-   "Jadwal perdagangan dibagi dua pasar. Untuk pasar reguler dan negosiasi, cum dividen berlaku hingga 11 Desember 2026 dan ex dividen mulai 14 Desember 2026. Untuk pasar tunai, cum dividen berlaku hingga 15 Desember 2026 dan ex dividen mulai 16 Desember 2026. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 17 Desember 2026 pukul 16.00 WIB berhak menerima dividen ini, yang akan didistribusikan melalui KSEI ke rekening dana nasabah pada 22 Desember 2026. Bagi pemegang saham asing yang ingin memakai tarif pajak sesuai perjanjian penghindaran pajak berganda, dokumen DGT Form harus diserahkan ke KSEI atau PT Datindo Entrycom paling lambat 22 Desember 2026 pukul 16.00 WIB, atau dividen akan dipotong pajak penghasilan 20 persen.",
-   "Dasar pembagian dividen ini adalah laporan keuangan kuartal ketiga 2026 yang berakhir 30 September 2026. Dalam periode itu, ARCI membukukan laba bersih yang diatribusikan ke pemegang saham induk sebesar US$108,94 juta, dengan saldo laba ditahan yang tidak dibatasi penggunaannya sebesar US$313,23 juta dan total ekuitas US$442,52 juta."
+   "PT Archi Indonesia Tbk (ARCI) mengoreksi jadwal pembagian dividen tunai interim tahun buku 2026 yang sebelumnya diumumkan pada 4 Desember 2026. Dalam dokumen koreksi bertanggal 7 Desember 2026, tanggal cum dividen di pasar reguler dan negosiasi mundur dari 11 Desember menjadi 15 Desember 2026, dengan ex dividen mundur dari 14 Desember menjadi 16 Desember 2026. Di pasar tunai, cum dividen mundur dari 15 Desember menjadi 17 Desember 2026 dan ex dividen dari 16 Desember menjadi 18 Desember 2026.",
+   "Tanggal pencatatan pemegang saham yang berhak menerima dividen (DPS) tetap pada 17 Desember 2026 pukul 16.00 WIB, dan tanggal pembayaran dividen tetap pada 22 Desember 2026. Nilai dan besaran dividen tidak berubah, yaitu total Rp151,41 miliar atau Rp6 per saham, sesuai keputusan Direksi yang disetujui Dewan Komisaris pada 4 Desember 2026.",
+   "Bagi pemegang saham asing yang ingin memakai tarif pajak sesuai perjanjian penghindaran pajak berganda, dokumen DGT Form tetap harus diserahkan ke KSEI atau PT Datindo Entrycom paling lambat 22 Desember 2026 pukul 16.00 WIB, atau dividen akan dipotong pajak penghasilan 20 persen.",
+   "Dasar pembagian dividen ini tetap laporan keuangan kuartal ketiga 2026 yang berakhir 30 September 2026. Dalam periode itu, ARCI membukukan laba bersih yang diatribusikan ke pemegang saham induk sebesar US$108,94 juta, dengan saldo laba ditahan yang tidak dibatasi penggunaannya sebesar US$313,23 juta dan total ekuitas US$442,52 juta."
   ],
   "fotoAdegan": "Open-pit gold mine with heavy excavators loading ore onto haul trucks, misty tropical hills behind",
-  "takeaway": "Laporan ini condong positif bagi ARCI, karena nilai dividen Rp151,41 miliar jauh lebih kecil dibanding laba bersih sembilan bulan sebesar US$108,94 juta dan saldo laba ditahan US$313,23 juta, sehingga pembagian ini tidak membebani kas maupun modal perusahaan. Yang tersentuh di sini adalah arus kas dan ekuitas: dividen tunai berarti uang benar-benar keluar dari kas perusahaan ke rekening pemegang saham, sementara laba ditahan, yakni bagian keuntungan yang selama ini disimpan perusahaan dan belum dibagikan, menjadi sumber dananya. Karena porsi yang dibagikan relatif kecil dibanding cadangan laba ditahan dan total ekuitas US$442,52 juta, bantalan keuangan perusahaan diperkirakan tidak banyak tergerus. Yang perlu dipantau selanjutnya adalah tanggal pencatatan pemegang saham pada 17 Desember 2026 pukul 16.00 WIB dan tanggal pembayaran pada 22 Desember 2026, serta tenggat penyerahan dokumen pembebasan pajak bagi pemegang saham asing yang jatuh pada tanggal yang sama.",
+  "takeaway": "Koreksi ini tetap positif bagi ARCI karena nilai dan besaran dividen interim, yakni Rp151,41 miliar atau Rp6 per saham, tidak berubah sama sekali; yang direvisi hanya jadwal cum dan ex dividen, yang justru mundur empat hari baik di pasar reguler maupun pasar tunai. Pos yang tersentuh tetap arus kas dan ekuitas: dividen tunai berarti uang kas benar-benar keluar ke rekening pemegang saham, dan dananya diambil dari laba ditahan, yakni keuntungan yang selama ini disimpan perusahaan, bukan dari pinjaman atau penjualan aset. Karena jumlahnya kecil dibanding laba bersih sembilan bulan US$108,94 juta dan total ekuitas US$442,52 juta, revisi jadwal ini tidak mengubah penilaian bahwa pembagian dividen tidak membebani keuangan perusahaan. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 17 Desember 2026 pukul 16.00 WIB, tenggat penyerahan dokumen pembebasan pajak bagi pemegang saham asing pada 22 Desember 2026 pukul 16.00 WIB, dan tanggal pembayaran dividen pada 22 Desember 2026.",
   "sentimen": "positif",
   "peristiwa": "dividen",
   "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
   "jadwal": [
    {
-    "tanggal": "2026-12-11",
-    "acara": "Cum dividen di pasar reguler dan negosiasi"
-   },
-   {
-    "tanggal": "2026-12-14",
-    "acara": "Ex dividen di pasar reguler dan negosiasi"
-   },
-   {
     "tanggal": "2026-12-15",
-    "acara": "Cum dividen di pasar tunai"
+    "acara": "Cum dividen di pasar reguler dan negosiasi (direvisi)"
    },
    {
     "tanggal": "2026-12-16",
-    "acara": "Ex dividen di pasar tunai"
+    "acara": "Ex dividen di pasar reguler dan negosiasi (direvisi)"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Cum dividen di pasar tunai (direvisi)"
    },
    {
     "tanggal": "2026-12-17",
     "acara": "Tanggal pencatatan pemegang saham berhak dividen pukul 16.00 WIB"
    },
    {
+    "tanggal": "2026-12-18",
+    "acara": "Ex dividen di pasar tunai (direvisi)"
+   },
+   {
     "tanggal": "2026-12-22",
     "acara": "Tanggal pembayaran dividen"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T15:03:25",
+    "ringkas": "ARCI mengoreksi jadwal cum/ex dividen interim: cum pasar reguler mundur ke 15 Desember, cum pasar tunai ke 17 Desember, pembayaran tetap 22 Desember.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ARCI_E007_ca0fd3ed-5173-4589-b2ca-b1e1755ebc1e-20261207150327.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-07T15:03:25"
  },
  {
   "slug": "cadangan-devisa-ri-naik-ke-us-147-9-miliar-november",
@@ -1775,8 +2127,8 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim BSBK Rp2 per Saham, [Cair] 23 Desember",
-  "deck": "BSBK membagikan dividen interim Rp2 per saham, total Rp50,18 miliar, dengan pencairan dijadwalkan 23 Desember 2026.",
+  "title": "Dividen Interim BSBK Rp2 per Saham, Cair 22 Desember",
+  "deck": "BSBK merevisi jadwal dividen interim Rp2 per saham: pembayaran dipercepat ke 22 Desember, recording date dimajukan ke 17 Desember, dari rencana awal 23 dan 18 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 Desember 2026",
   "isoDate": "2026-12-05T23:49:22",
@@ -1786,17 +2138,18 @@ var ARTICLES = [
   "tags": [
    "BSBK",
    "dividen interim",
-   "properti",
-   "pasar modal"
+   "jadwal dividen",
+   "Wulandari Bangun Laksana"
   ],
   "body": [
-   "PT Wulandari Bangun Laksana Tbk (BSBK) akan membagikan dividen interim senilai Rp50.183.764.750, setara Rp2 per saham. Keputusan ini diambil direksi perseroan pada 4 Desember 2026, dan persetujuan dewan komisaris efektif pada tanggal yang sama.",
-   "Jadwal pembagian dimulai dengan cum dividen di pasar reguler dan negosiasi pada 15 Desember 2026, diikuti ex dividen pada 16 Desember 2026. Untuk pasar tunai, cum dividen berlaku 17 Desember 2026 dan ex dividen 21 Desember 2026. Pemegang saham yang berhak menerima dividen ditentukan lewat recording date pada 18 Desember 2026, dan pembayarannya dijadwalkan cair pada 23 Desember 2026.",
-   "Laporan yang ditandatangani Corporate Secretary BSBK, Alexsandro Martin Tiga, ini tidak merinci dampak pembagian dividen terhadap kondisi operasional maupun keuangan perusahaan secara spesifik. Dari perhitungan total dividen dibagi nilai per saham, tersirat jumlah saham BSBK yang beredar sekitar 25,09 miliar lembar."
+   "PT Wulandari Bangun Laksana Tbk (BSBK) merevisi jadwal pembagian dividen interim Rp2 per saham untuk tahun buku 2026. Dalam dokumen yang disampaikan ke Bursa Efek Indonesia pada 7 Desember 2026, perseroan memajukan tanggal pembayaran dividen dari semula 23 Desember menjadi 22 Desember 2026. Recording date, batas pencatatan pemegang saham yang berhak menerima dividen, juga dimajukan dari 18 Desember menjadi 17 Desember 2026 pukul 16.00 WIB. Sebagai konsekuensinya, tanggal ex dividen di pasar tunai bergeser dari 21 Desember menjadi 18 Desember 2026.",
+   "Jadwal lain tidak berubah. Cum dividen di pasar reguler dan negosiasi tetap berlaku 15 Desember 2026, diikuti ex dividen pada 16 Desember 2026. Cum dividen di pasar tunai tetap pada 17 Desember 2026. Total dividen yang dibagikan tetap Rp50.183.764.750, sesuai keputusan direksi yang disetujui dewan komisaris pada 4 Desember 2026.",
+   "Dokumen ini juga mengungkap data keuangan yang mendasari pembagian dividen tersebut. Berdasarkan laporan keuangan untuk periode sembilan bulan yang berakhir 30 September 2026, BSBK mencatat laba bersih yang diatribusikan kepada entitas induk sebesar Rp57,52 miliar, saldo laba ditahan yang tidak dibatasi penggunaannya Rp943,17 miliar, dan total ekuitas Rp2,22 triliun. Pembagian dividen interim ini nantinya juga akan diperhitungkan dalam agenda Rapat Umum Pemegang Saham Tahunan untuk tahun buku 2026 yang akan digelar pada 2027.",
+   "Dari perhitungan total dividen dibagi nilai per saham, jumlah saham BSBK yang beredar tetap tersirat sekitar 25,09 miliar lembar, tidak berubah dari pengumuman sebelumnya. Laporan ditandatangani oleh Corporate Secretary BSBK, Alexsandro Martin Tiga."
   ],
   "fotoAdegan": "Modern mixed-use office and apartment towers overlooking a harbor in a tropical Indonesian coastal city, late afternoon light",
-  "takeaway": "Pembagian dividen interim ini condong positif bagi pemegang saham BSBK, karena perusahaan properti ini memilih membagikan sebagian kasnya ke pemegang saham alih-alih menahannya seluruhnya, tanda arus kas operasional memang mencukupi untuk itu. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang benar-benar keluar masuk rekening perusahaan: Rp50,18 miliar akan keluar dari kas BSBK dan masuk ke rekening pemegang saham sesuai porsi kepemilikan masing-masing. Dari pembagian Rp2 per saham atas total itu, tersirat jumlah saham BSBK yang beredar sekitar 25,09 miliar lembar, basis yang nanti dipakai pasar untuk menghitung laba per saham perusahaan. Yang perlu dicatat investor adalah recording date 18 Desember 2026, batas kepemilikan saham untuk berhak atas dividen ini, dengan pencairan dananya dijadwalkan 23 Desember 2026.",
-  "sentimen": "positif",
+  "takeaway": "Revisi jadwal pembagian dividen interim BSBK ini netral bagi pemegang saham, karena hanya menggeser tanggal pelaksanaan satu sampai tiga hari tanpa mengubah jumlah dividen yang sudah diputuskan sejak awal Desember. Yang tersentuh tetap arus kas perusahaan, yaitu uang yang benar-benar keluar dari kas BSBK ke rekening pemegang saham: dokumen ini mengungkap bahwa dividen Rp50,18 miliar itu setara sekitar 87 persen dari laba bersih BSBK untuk periode sembilan bulan yang berakhir 30 September 2026 senilai Rp57,52 miliar, meski porsinya terhadap total ekuitas perusahaan yang Rp2,22 triliun masih kecil, sekitar 2,3 persen. Jumlah saham beredar dan basis penghitungan laba per saham tidak berubah dari pengumuman sebelumnya. Yang perlu dipantau pemegang saham adalah tanggal-tanggal baru ini: recording date kini 17 Desember 2026 pukul 16.00 WIB, bukan 18 Desember seperti rencana awal, dan dana akan cair pada 22 Desember 2026, sehari lebih cepat dari jadwal semula 23 Desember.",
+  "sentimen": "netral",
   "peristiwa": "dividen",
   "judulIdx": "Pembagian dividen interim",
   "jadwal": [
@@ -1813,18 +2166,27 @@ var ARTICLES = [
     "acara": "Cum dividen interim di pasar tunai"
    },
    {
-    "tanggal": "2026-12-18",
-    "acara": "Recording date, penentuan pemegang saham berhak dividen"
+    "tanggal": "2026-12-17",
+    "acara": "Recording date, penentuan pemegang saham berhak dividen (16.00 WIB)"
    },
    {
-    "tanggal": "2026-12-21",
+    "tanggal": "2026-12-18",
     "acara": "Ex dividen interim di pasar tunai"
    },
    {
-    "tanggal": "2026-12-23",
+    "tanggal": "2026-12-22",
     "acara": "Pelaksanaan pembayaran dividen interim"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T23:06:47",
+    "ringkas": "BSBK memajukan jadwal dividen interim: pembayaran jadi 22 Desember dan recording date 17 Desember, masing-masing lebih cepat dari rencana awal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BSBK_E007_4a42b1e1-8d18-4dcd-b0d2-7257cb376d9d-20261207230649.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim"
+   }
+  ],
+  "diperbarui": "2026-12-07T23:06:47"
  },
  {
   "slug": "pertamina-perketat-pengawasan-kilang-balikpapan",
@@ -10250,8 +10612,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pjaa-3-desember-laba-bersih-turun-51-96-yoy",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PJAA 3 Desember: Laba Bersih [Turun] 51,96% YoY",
-  "deck": "Materi public expose PJAA: laba bersih YTD Oktober 2026 turun 51,96% YoY jadi Rp35,5 miliar, reklamasi Ancol Barat 65 hektar mulai pemilihan mitra.",
+  "title": "PJAA: Obligasi Rp446 M Jatuh Tempo Juli 2027, [Refinancing] Dikaji",
+  "deck": "Hasil Public Expose PJAA: obligasi Rp446 miliar jatuh tempo Juli 2027 belum tertutup kas Rp360 miliar; reklamasi Ancol Barat masuk tahap short list, ditargetkan mulai 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T22:12:51",
@@ -10260,26 +10622,36 @@ var ARTICLES = [
   "emiten": "PJAA",
   "tags": [
    "PJAA",
-   "Ancol",
-   "kinerja keuangan",
-   "reklamasi"
+   "Public Expose",
+   "Obligasi",
+   "Reklamasi Ancol Barat"
   ],
   "body": [
-   "PT Pembangunan Jaya Ancol Tbk (PJAA) menyampaikan materi public expose tahunan ke Bursa Efek Indonesia, menjelang pelaksanaan acara tersebut pada 3 Desember 2026. Materi itu memuat kinerja keuangan konsolidasi per Oktober 2026 secara year to date. Pendapatan tercatat Rp881,4 miliar, turun 2,37 persen dibandingkan periode yang sama tahun lalu, atau setara 69 persen dari target dalam Rencana Kerja dan Anggaran Perusahaan (RKAP) 2026. Laba bersih jauh lebih tergerus, hanya Rp35,5 miliar, turun 51,96 persen secara tahunan dan baru mencapai 27 persen dari target RKAP. Total aset tercatat Rp3,50 triliun, turun 3,72 persen dibandingkan posisi akhir Desember 2025, atau 94 persen dari target RKAP.",
-   "Di sisi pengembangan usaha, Perseroan telah menunjuk PT DLS Consultancy Indonesia sebagai Procurement Agent untuk memilih mitra strategis pengembangan reklamasi kawasan Ancol Barat seluas 65 hektar. Perseroan juga sedang mengembangkan proyek properti baru bernama SOHO Tugu Permai, klaster hunian komersial dengan konsep rumah sekaligus kantor (small office home office) sebanyak 15 unit, berlokasi di kawasan Tugu Utara, Koja, Jakarta Utara, sebagai bagian dari diversifikasi bisnis properti.",
-   "Materi tersebut juga mencantumkan bahwa pada 7 April 2026, lembaga pemeringkat PEFINDO memutuskan peringkat idA+ (Single A Plus) atas Obligasi Berkelanjutan III Tahap I Tahun 2024 Seri A, B, dan C, sekaligus peringkat korporasi PJAA. Perseroan juga memaparkan sejumlah capaian operasional sepanjang 2026, termasuk lebih dari 141.279 pengunjung Masjid Apung An-Nur Jakarta di kawasan Ancol sejak diresmikan 16 Oktober 2026, serta penyelenggaraan Pekan Olahraga Nasional (PON) Pantai I pada 21 hingga 27 November 2026 yang melibatkan 1.171 atlet dari 33 kontingen."
+   "PT Pembangunan Jaya Ancol Tbk (PJAA) melaporkan ke Bursa Efek Indonesia hasil Public Expose Tahunan yang berlangsung 3 Desember 2026 di Putri Duyung Ancol, dihadiri 57 peserta di luar internal manajemen. Salah satu sorotan dalam sesi tanya jawab adalah rencana pelunasan Obligasi Berkelanjutan III yang bernilai Rp446 miliar dan jatuh tempo pada 9 Juli 2027. Manajemen menyebut kas konsolidasi perusahaan saat ini sekitar Rp360 miliar, belum termasuk pendapatan Desember, sementara perusahaan juga masih memiliki sisa utang bank sekitar Rp182 miliar. Tiga opsi sedang dikaji untuk melunasi obligasi tersebut: menerbitkan obligasi baru, menambah utang bank, atau menggunakan kas internal, dengan keputusan menunggu kajian kondisi pasar tahun depan dan audit laporan keuangan selesai.",
+   "Soal rencana reklamasi Ancol Barat seluas 65 hektar, manajemen menyampaikan proses pemilihan mitra strategis oleh procurement agent PT DLS Consultancy Indonesia sudah memasuki tahap short list, dengan target pekerjaan reklamasi dimulai tahun 2027. Mitra yang terpilih nantinya akan mengerjakan reklamasi dan mendapat bagi hasil lahan. Untuk tahun 2027, manajemen menetapkan delapan prioritas transformasi dalam RKAP, antara lain mengarahkan strategi dari sekadar jumlah pengunjung tiket menjadi monetisasi lahan, termasuk memetakan seluruh aset tanah ke kategori produktif, kurang termanfaatkan, menganggur, dan cadangan untuk ditawarkan lewat kemitraan atau penyewaan.",
+   "Kinerja keuangan yang menjadi latar belakang sorotan investor masih sama seperti yang disampaikan dalam materi sebelum acara: hingga Oktober 2026 secara tahun berjalan, pendapatan PJAA tercatat Rp881,4 miliar atau turun 2,37 persen dibanding periode yang sama tahun lalu, sedangkan laba bersih anjlok 51,96 persen menjadi Rp35,5 miliar. Manajemen menyebut penurunan itu dipengaruhi oleh daya beli masyarakat yang melemah di tengah beban tetap operasional, pemeliharaan kawasan, dan penyusutan aset yang tetap berjalan. Untuk mengejar target di kuartal keempat yang merupakan musim ramai libur akhir tahun, manajemen mengandalkan event-event besar seperti New Year Fest dan Gempita SCTV, penjualan tambahan non-tiket lewat ekosistem digital Ancol, efisiensi biaya, serta penyerapan unit properti seperti SOHO Tugu Permai.",
+   "Manajemen juga menegaskan bahwa kebijakan dividen tetap mempertimbangkan kinerja keuangan, arus kas, dan kebutuhan modal kerja, dengan keputusan akhir melalui mekanisme RUPS. Perusahaan sebelumnya juga mengantongi peringkat idA+ dari PEFINDO atas Obligasi Berkelanjutan III Tahap I Tahun 2024 dan peringkat korporasi, serta mencatat lebih dari 141 ribu pengunjung ke Masjid Apung An-Nur sejak diresmikan 16 Oktober 2026."
   ],
   "fotoAdegan": "Construction barges and dredging equipment working along a reclaimed coastal shoreline under overcast tropical sky",
-  "takeaway": "Laporan ini condong negatif karena laba bersih anjlok 51,96 persen secara tahunan, jauh lebih dalam dibanding penurunan pendapatan yang hanya 2,37 persen, dan baru mencapai 27 persen dari target RKAP 2026 padahal tahun sudah berjalan sepuluh bulan. Pos yang tersentuh adalah laba bersih, yaitu sisa keuntungan perusahaan setelah semua biaya dan beban dibayar, sehingga penurunan yang jauh lebih tajam dari pendapatan menandakan beban operasional atau biaya lain naik lebih cepat ketimbang uang yang masuk. Total aset juga sedikit menyusut 3,72 persen dari akhir 2025, menunjukkan belum ada suntikan modal besar yang menambah kekayaan perusahaan. Yang perlu dipantau adalah hasil Public Expose pada 3 Desember 2026, terutama kelanjutan pemilihan mitra strategis untuk proyek reklamasi Ancol Barat seluas 65 hektar yang berpotensi menjadi sumber pendapatan baru, serta apakah laba bersih bisa mengejar target RKAP hingga akhir tahun.",
+  "takeaway": "Laporan hasil public expose ini tetap condong negatif, karena fakta inti yang disampaikan ke publik masih sama, laba bersih turun 51,96 persen secara tahunan, sementara informasi baru soal utang justru menambah catatan yang perlu dicermati: kas perusahaan saat ini sekitar Rp360 miliar, lebih kecil dari obligasi Rp446 miliar yang harus dilunasi pada Juli 2027. Pos yang tersentuh adalah arus kas dan beban bunga, yaitu biaya yang harus dibayar perusahaan atas utangnya, karena ketiga opsi yang sedang dikaji, menerbitkan obligasi baru, menambah utang bank, atau memakai kas sendiri, punya konsekuensi berbeda terhadap beban bunga ke depan dan pada akhirnya terhadap laba bersih. Sisi yang lebih positif datang dari progres reklamasi Ancol Barat yang sudah masuk tahap short list mitra, meski ini masih rencana dan belum menghasilkan pendapatan apa pun bagi perusahaan. Yang perlu dipantau berikutnya adalah keputusan skema pelunasan obligasi Rp446 miliar sebelum jatuh tempo 9 Juli 2027, serta apakah hasil seleksi mitra reklamasi Ancol Barat yang ditargetkan mulai bekerja tahun 2027 benar terwujud sesuai jadwal.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-03",
-    "acara": "Pelaksanaan Public Expose Tahunan PJAA"
+    "tanggal": "2027-07-09",
+    "acara": "Jatuh tempo Obligasi Berkelanjutan III Rp446 miliar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T22:50:30",
+    "ringkas": "Hasil public expose PJAA ungkap obligasi Rp446 miliar jatuh tempo Juli 2027, kas baru Rp360 miliar, dan reklamasi Ancol Barat masuk tahap shortlist mitra.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PJAA_E003_2d4e0fdf-b7f8-4250-93fe-5eb9663ee018-20261207225032.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-07T22:50:30"
  },
  {
   "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",

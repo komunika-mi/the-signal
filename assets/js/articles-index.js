@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "penetrasi-internet-indonesia-tembus-81-72-persen",
+  "category": "Teknologi",
+  "title": "Penetrasi Internet Indonesia [Tembus] 81,72 Persen",
+  "deck": "Survei APJII 2026 mencatat penetrasi internet nasional naik jadi 81,72 persen, sementara industri ISP didorong fokus pada kualitas layanan dan efisiensi infrastruktur jaringan.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penetrasi-internet-indonesia-tembus-81-72-persen.jpg",
+  "imageV": "mxdk713l",
+  "tags": [
+   "internet",
+   "ISP",
+   "infrastruktur digital",
+   "APJII"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482446-optimalisasi-infrastruktur-jadi-kunci-sukses-bisnis-jasa-internet-di-indonesia"
+ },
+ {
+  "slug": "ri-inggris-mulai-bahas-cepa-incar-pasar-baru",
+  "category": "Global",
+  "title": "RI-Inggris Mulai Bahas [CEPA], Incar Pasar Baru",
+  "deck": "Indonesia dan Inggris sepakat memulai pembahasan perjanjian dagang CEPA, berjalan paralel dengan proses aksesi Indonesia ke kelompok dagang CPTPP.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/ri-inggris-mulai-bahas-cepa-incar-pasar-baru.jpg",
+  "imageV": "mxdk71gc",
+  "tags": [
+   "CEPA",
+   "Indonesia-Inggris",
+   "CPTPP",
+   "perdagangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482445-indonesiainggris-siapkan-perjanjian-dagang-cepa"
+ },
+ {
+  "slug": "icic-temui-ksp-perkuat-investasi-tiongkok",
+  "category": "Industri",
+  "title": "ICIC Temui KSP, Perkuat Investasi [Tiongkok]",
+  "deck": "Asosiasi pengusaha Tiongkok ICIC menemui Kantor Staf Presiden untuk menjembatani investor dengan sektor infrastruktur, alat berat, dan kelautan Indonesia.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/icic-temui-ksp-perkuat-investasi-tiongkok.jpg",
+  "imageV": "mxdk71sq",
+  "tags": [
+   "ICIC",
+   "investasi Tiongkok",
+   "KSP",
+   "hilirisasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482444-dukung-asta-cita-icic-siap-jadi-jembatan-investasi-tiongkok-di-indonesia"
+ },
+ {
   "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
   "category": "Aksi Korporasi",
   "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
@@ -99,6 +150,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-jembatani-talenta-muda-desain-dengan-dunia-industri",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "diskon-tarif-tol-30-persen-saat-mudik-nataru-2026",
+  "category": "Bisnis",
+  "title": "Diskon Tarif Tol [30] Persen Saat Mudik Nataru 2026",
+  "deck": "Kementerian PU dan BPJT menyiapkan diskon tarif tol 30 persen di 27 ruas untuk libur Natal 2026 dan Tahun Baru 2027, guna menyebar arus kendaraan agar tak menumpuk di satu waktu.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/diskon-tarif-tol-30-persen-saat-mudik-nataru-2026.jpg",
+  "imageV": "mxdk725k",
+  "tags": [
+   "tarif tol",
+   "nataru 2026",
+   "bpjt",
+   "mudik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482431-sambut-nataru-2026-diskon-tarif-tol-30-persen-siap-diberlakukan"
  },
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
@@ -6435,71 +6503,6 @@ var ARTICLES = [
    "WTUPI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INCI_E025A_024d6114-820c-4c50-ba52-bbc5c6fc5e23-20261130102325.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgik-gdk-tambah-464-900-saham-hak-suara-tetap-75-70",
-  "category": "Aksi Korporasi",
-  "title": "DGIK: GDK [Tambah] 464.900 Saham, Hak Suara Tetap 75,70%",
-  "deck": "GDK membeli 464.900 saham DGIK secara tidak langsung pada 27 November 2026 seharga Rp166 per saham untuk investasi, hak suaranya tetap 75,70 persen.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGIK",
-   "Laporan Kepemilikan Saham",
-   "GDK",
-   "Nusa Konstruksi Enjiniring"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-6039-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "brrc-jawab-permintaan-bursa-tak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "BRRC Jawab Permintaan Bursa: [Tak Ada] Informasi Material Baru",
-  "deck": "Menjawab surat Bursa 27 November soal lonjakan transaksi sahamnya, BRRC menyatakan tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRRC",
-   "Unusual Market Activity",
-   "Permintaan Penjelasan Bursa",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BRRC_E023A_dd06a7a3-935d-441d-903f-ac842968db40-20261130095153.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-naik-tembus-rp2-519-000-per-gram",
-  "category": "Makroekonomi",
-  "title": "Harga Emas Antam Naik, Tembus [Rp2.519.000] per Gram",
-  "deck": "Harga emas batangan Antam naik Rp5.000 menjadi Rp2.519.000 per gram pada Senin, sementara harga buyback tercatat Rp2.188.000 per gram.",
-  "date": "30 November 2026",
-  "image": "assets/img/harga-emas-antam-naik-tembus-rp2-519-000-per-gram.jpg",
-  "imageV": "mx2r4zjs",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "Logam Mulia",
-   "pajak emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481085-harga-emas-antam-senin-30-november-2026-tembus-rp2519-juta-per-gram"
- },
- {
-  "slug": "wgsh-jamin-kredit-tumbara-target-rp100-m-di-2027",
-  "category": "Aksi Korporasi",
-  "title": "WGSH [Jamin] Kredit Tumbara, Target Rp100 M di 2027",
-  "deck": "Tumbara, portofolio 20% milik WGSH, meraih fasilitas kredit multifinance dengan penjaminan Perseroan; Tumbara bidik pendapatan di atas Rp100 miliar tahun 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WGSH",
-   "Tumbara",
-   "penjaminan kredit",
-   "investasi holding"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WGSH_E019_74c108d4-1747-4719-9f2b-8782da61883d-20261130093620.pdf",
   "sourceLabel": "IDX"
  }
 ];

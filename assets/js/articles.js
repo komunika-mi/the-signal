@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "penetrasi-internet-indonesia-tembus-81-72-persen",
+  "category": "Teknologi",
+  "title": "Penetrasi Internet Indonesia [Tembus] 81,72 Persen",
+  "deck": "Survei APJII 2026 mencatat penetrasi internet nasional naik jadi 81,72 persen, sementara industri ISP didorong fokus pada kualitas layanan dan efisiensi infrastruktur jaringan.",
+  "image": "assets/img/penetrasi-internet-indonesia-tembus-81-72-persen.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T23:54:24+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482446-optimalisasi-infrastruktur-jadi-kunci-sukses-bisnis-jasa-internet-di-indonesia",
+  "tags": [
+   "internet",
+   "ISP",
+   "infrastruktur digital",
+   "APJII"
+  ],
+  "body": [
+   "Survei terbaru Asosiasi Penyelenggara Jasa Internet Indonesia (APJII) untuk 2026 menunjukkan jumlah pengguna internet di Indonesia naik menjadi 235,26 juta orang, atau 81,72 persen dari total penduduk. Lonjakan ini membuat kalangan penyedia jasa internet, atau ISP, diminta tidak lagi berlomba soal tarif murah, melainkan menata ulang strategi di sekitar kualitas layanan dan pemanfaatan jaringan yang sudah ada. Pergeseran fokus ini penting karena menyangkut bagaimana layanan internet yang dipakai jutaan rumah tangga dan pelaku usaha ke depan dijaga tetap stabil, bukan sekadar murah.",
+   "Wakil Kepala Badan Ekosistem Digital Kadin, Jamalul Izza, mengatakan perkembangan komputasi awan, kecerdasan buatan, dan digitalisasi industri membuat kebutuhan internet makin kompleks, sehingga persaingan antar ISP bergeser dari sekadar harga dan kecepatan ke stabilitas jaringan, efisiensi biaya, dan kemampuan menyediakan solusi digital. \"Persaingan tidak lagi hanya soal harga dan kecepatan internet, tetapi juga kualitas layanan, stabilitas jaringan, efisiensi biaya, dan kemampuan memberikan solusi digital,\" ujarnya, Minggu (6/12/2026). Ia menyarankan ISP yang baru masuk pasar sebaiknya menyasar segmen yang belum banyak digarap, seperti kawasan industri atau instansi pemerintah, ketimbang langsung bersaing di pasar ritel yang sudah padat pemain, sekaligus mendorong ISP berbagi infrastruktur jaringan agar beban biaya investasi tidak membengkak.",
+   "Dari sisi infrastruktur, Ketua Umum Asosiasi Penyelenggara Jaringan Telekomunikasi (APJATEL), Jerry Mangasas Swandy, menyebut total panjang kabel fiber optik di Indonesia sudah mencapai 1.036.000 kilometer. Namun jaringan sepanjang itu baru menjangkau kurang dari 30 persen wilayah kabupaten dan kota di seluruh Indonesia, sehingga masih banyak daerah yang belum tersambung kabel serat optik sama sekali. Untuk mempercepat pemerataan, pelaku industri mulai berkonsolidasi lewat skema berbagi akses dan jaringan bersama, seperti yang dijalankan InfraNexia, dengan target mendukung pemerataan konektivitas nasional pada 2029.",
+   "Dengan dukungan infrastruktur yang lebih andal dan kerja sama antar penyelenggara jaringan, industri telekomunikasi Indonesia dinilai masih memiliki ruang tumbuh yang cukup besar ke depan."
+  ],
+  "fotoAdegan": "Technicians installing underground fiber optic cable along a rural roadside, coils of cable and tools nearby, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/07/6b16e40c09789-ilustrasi-internet_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan cuma angka penetrasi yang naik ke 81,72 persen, tapi arah strategi ISP: dari perang tarif ke berbagi jaringan lewat skema seperti open access, yaitu beberapa operator memakai satu jaringan kabel yang sama alih-alih masing-masing memasang kabel sendiri. Pihak yang kena dampak langsung adalah ISP baru yang disarankan tidak lagi masuk pasar ritel yang sudah penuh, melainkan menyasar kawasan industri dan kantor pemerintah, serta daerah di luar kota besar yang belum terjangkau meski kabel fiber optik nasional sudah terpasang sejauh 1.036.000 kilometer. Fakta bahwa kabel sepanjang itu ternyata baru menjangkau kurang dari 30 persen kabupaten dan kota menunjukkan arah kebijakan sedang bergeser ke konsolidasi jaringan antar operator, seperti yang dilakukan InfraNexia, ketimbang tiap ISP membangun kabel sendiri-sendiri. Yang akan memastikan arah ini benar-benar berjalan adalah seberapa banyak kesepakatan berbagi jaringan baru yang muncul menjelang target pemerataan konektivitas nasional pada 2029.",
+  "imageV": "mxdk713l"
+ },
+ {
+  "slug": "ri-inggris-mulai-bahas-cepa-incar-pasar-baru",
+  "category": "Global",
+  "title": "RI-Inggris Mulai Bahas [CEPA], Incar Pasar Baru",
+  "deck": "Indonesia dan Inggris sepakat memulai pembahasan perjanjian dagang CEPA, berjalan paralel dengan proses aksesi Indonesia ke kelompok dagang CPTPP.",
+  "image": "assets/img/ri-inggris-mulai-bahas-cepa-incar-pasar-baru.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T23:44:37+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482445-indonesiainggris-siapkan-perjanjian-dagang-cepa",
+  "tags": [
+   "CEPA",
+   "Indonesia-Inggris",
+   "CPTPP",
+   "perdagangan"
+  ],
+  "body": [
+   "Indonesia dan Inggris membuka babak baru hubungan dagang dengan mulai membahas pembentukan perjanjian kemitraan ekonomi komprehensif, atau CEPA. Langkah ini berjalan bersamaan dengan proses Indonesia bergabung ke kelompok dagang negara-negara Asia-Pasifik, CPTPP. Bagi pelaku usaha, ini berarti dua jalur pembukaan akses pasar sedang diupayakan sekaligus, bukan hanya satu.",
+   "Pembahasan ini mengemuka dalam pertemuan Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri dengan Menteri Negara Urusan Perdagangan Inggris, Anas Sarwar, di London, Senin (7/12/2026). Kedua pihak menyepakati pembentukan kelompok kerja sebagai tahap awal proses aksesi CPTPP, sekaligus memulai pembicaraan CEPA yang akan berjalan paralel lewat pendekatan dua jalur. Selain perdagangan barang, Roro menyoroti peluang kerja sama di jasa keuangan, perdagangan digital, dan pendidikan sebagai bagian dari penguatan hubungan dua negara.",
+   "Ada satu tenggat yang membuat pembahasan ini mendesak. Indonesia dijadwalkan keluar dari skema keringanan tarif Inggris untuk negara berkembang, Developing Countries Trading Scheme atau DCTS, pada 1 Januari 2027. Roro menekankan pentingnya komunikasi dan koordinasi agar transisi keluar dari skema itu berjalan lancar dan tetap memberi kepastian bagi pelaku usaha di kedua negara.",
+   "Menurut Roro, potensi ekonomi Indonesia dan Inggris saling melengkapi, sehingga kemitraan yang dibangun diharapkan tidak berhenti pada perluasan akses pasar saja. Ia menyebut investasi, transfer teknologi, dan penguatan kapasitas industri sebagai nilai tambah yang ingin dikejar dari kerja sama ini, selain dukungan Inggris terhadap proses aksesi Indonesia ke CPTPP."
+  ],
+  "fotoAdegan": "Container ship being loaded at a busy Indonesian seaport, cranes against a hazy morning sky, dock workers in high-vis vests",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/07/6b16e1b4440f6-wakil-menteri-perdagangan-wamendag-ri-dyah-roro-esti-widya-putri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru pembicaraan awal, bukan kesepakatan jadi: Indonesia dan Inggris sepakat mulai membahas CEPA, semacam perjanjian dagang komprehensif yang mengatur tarif dan investasi, sambil Indonesia tetap mengejar keanggotaan di kelompok dagang Asia-Pasifik, CPTPP. Yang paling terdampak adalah eksportir Indonesia ke Inggris, khususnya yang saat ini memakai skema DCTS, yaitu keringanan bea masuk yang Inggris beri untuk negara berkembang. Masalahnya, keringanan itu dijadwalkan berakhir untuk Indonesia pada 1 Januari 2027, sementara pembahasan CEPA baru dimulai dan belum punya kepastian kapan rampung. Ada dua kemungkinan arah dari sini: kalau CEPA selesai sebelum tenggat itu, eksportir tidak kehilangan keringanan tarifnya, tapi kalau molor, akan ada jeda tanpa fasilitas apa pun sebelum perjanjian baru berlaku. Yang perlu dipantau adalah seberapa jauh pembahasan CEPA bergerak dalam beberapa bulan ke depan, menjelang tenggat graduasi Januari 2027 tersebut.",
+  "imageV": "mxdk71gc"
+ },
+ {
+  "slug": "icic-temui-ksp-perkuat-investasi-tiongkok",
+  "category": "Industri",
+  "title": "ICIC Temui KSP, Perkuat Investasi [Tiongkok]",
+  "deck": "Asosiasi pengusaha Tiongkok ICIC menemui Kantor Staf Presiden untuk menjembatani investor dengan sektor infrastruktur, alat berat, dan kelautan Indonesia.",
+  "image": "assets/img/icic-temui-ksp-perkuat-investasi-tiongkok.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T23:35:29+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482444-dukung-asta-cita-icic-siap-jadi-jembatan-investasi-tiongkok-di-indonesia",
+  "tags": [
+   "ICIC",
+   "investasi Tiongkok",
+   "KSP",
+   "hilirisasi"
+  ],
+  "body": [
+   "Indonesia China Industrial Cooperation Association (ICIC), asosiasi yang menghimpun pengusaha Tiongkok, mendatangi Kantor Staf Presiden (KSP) di Jakarta pada Jumat, 4 Desember, untuk membuka jalur koordinasi investasi dan industrialisasi. Pertemuan ini jadi penting karena menjadi salah satu langkah lanjutan setelah Presiden Prabowo Subianto dan Presiden Xi Jinping bertemu di Shenzhen pada November lalu.",
+   "Ketua Dewan Pengawas ICIC, Beny Hutapea, menyebut organisasinya berfokus pada penguatan ekonomi, hilirisasi, dan penciptaan lapangan kerja, sejalan dengan agenda Asta Cita Presiden Prabowo Subianto. Sebelum menemui KSP, ICIC terlebih dahulu berkoordinasi dengan Kementerian Investasi dan Hilirisasi/BKPM, menandakan pendekatan berjenjang dari kementerian teknis ke lembaga di lingkaran presiden.",
+   "Plt Kepala Staf Presiden, Ariyo Windutomo, menyambut baik langkah ICIC dan berharap investasi Tiongkok memberi dampak positif bagi pertumbuhan ekonomi nasional. Ketua ICIC, Shi Shengfeng, menyatakan pihaknya siap menjembatani investor Tiongkok, dengan sektor infrastruktur, industri alat berat, serta kelautan dan perikanan sebagai fokus penjajakan saat ini.",
+   "Sejauh ini belum ada nilai investasi, proyek spesifik, maupun tenggat waktu yang diumumkan dari pertemuan tersebut. Sifatnya baru perkenalan dan penjajakan koordinasi antara ICIC dan pemerintah Indonesia."
+  ],
+  "fotoAdegan": "Heavy machinery and cargo cranes operating at a busy Indonesian industrial port, workers in safety vests, overcast daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/07/6b16df96699f9-indonesia-china-industrial-cooperation-association-icic-melakukan-kunjungan-ke-kantor-staf-presiden-ksp-di-jakarta-untuk-memperkuat-koordinasi-investasi-dan-industrialisasi-nasional-jumat-412_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari pertemuan ini baru soal jalur komunikasi, bukan soal uang: ICIC resmi membuka koneksi ke Kantor Staf Presiden setelah sebelumnya singgah dulu ke Kementerian Investasi dan Hilirisasi/BKPM, sebagai tindak lanjut pertemuan Presiden Prabowo Subianto dengan Presiden Xi Jinping di Shenzhen bulan lalu. Yang berpotensi terdampak adalah calon investor Tiongkok di tiga sektor yang disebut, yaitu infrastruktur, industri alat berat, serta kelautan dan perikanan, dan pada gilirannya pekerja di sektor-sektor itu kalau investasi benar terealisasi. Tapi berita ini belum menyebut satu pun nilai investasi, nama proyek, atau tenggat waktu, sehingga belum bisa dibaca apakah pertemuan ini akan berlanjut jadi komitmen konkret atau berhenti di tahap perkenalan. Yang perlu dipantau adalah data realisasi investasi Tiongkok pada laporan BKPM berikutnya, serta apakah ada rincian lanjutan dari kesepakatan di Shenzhen yang disebut jadi rujukan pertemuan ini.",
+  "imageV": "mxdk71sq"
+ },
+ {
   "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
   "category": "Aksi Korporasi",
   "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
@@ -186,6 +267,33 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret dari acara ini adalah angka pesertanya, bukan kebijakan baru. Tahun ini 34 mahasiswa dari delapan kampus mengikuti seleksi karya, tapi hanya 15 yang lanjut ke sesi pertemuan bisnis dengan pelaku industri, termasuk Google dan Tokopedia pada 9 Desember. Program pendampingan desain yang sudah berjalan sejak 2016 pun baru menjaring total 2.127 peserta dalam satu dekade, angka yang kecil dibanding klaim ekspor produk kreatif senilai US$12,48 miliar pada 2025. Yang kena dampak langsung adalah mahasiswa desain dan pelaku usaha kreatif skala kecil yang mengincar pasar ekspor, bukan industri besar. Yang belum terlihat dari siaran ini adalah hasil akhirnya, yaitu berapa dari ribuan peserta program serupa sebelumnya yang pertemuannya benar-benar berlanjut jadi kontrak bisnis atau produk yang jadi diekspor, dan itu baru akan terlihat dari evaluasi IDDC pasca acara ini, bukan dari jumlah peserta yang hadir."
+ },
+ {
+  "slug": "diskon-tarif-tol-30-persen-saat-mudik-nataru-2026",
+  "category": "Bisnis",
+  "title": "Diskon Tarif Tol [30] Persen Saat Mudik Nataru 2026",
+  "deck": "Kementerian PU dan BPJT menyiapkan diskon tarif tol 30 persen di 27 ruas untuk libur Natal 2026 dan Tahun Baru 2027, guna menyebar arus kendaraan agar tak menumpuk di satu waktu.",
+  "image": "assets/img/diskon-tarif-tol-30-persen-saat-mudik-nataru-2026.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T22:05:57+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482431-sambut-nataru-2026-diskon-tarif-tol-30-persen-siap-diberlakukan",
+  "tags": [
+   "tarif tol",
+   "nataru 2026",
+   "bpjt",
+   "mudik"
+  ],
+  "body": [
+   "Kementerian Pekerjaan Umum lewat Badan Pengatur Jalan Tol (BPJT) menyiapkan diskon tarif tol sebesar 30 persen untuk masa libur Natal 2026 dan Tahun Baru 2027. Potongan ini berlaku di 27 ruas tol yang mencakup Jabodetabek, Trans Jawa, non-Trans Jawa, hingga Trans Sumatra, dan baru berarti bagi pembaca kalau waktu keberangkatannya disesuaikan dengan jadwal diskon yang ditentukan.",
+   "Menteri PU Dody menjelaskan diskon ini besarnya sama seperti tahun-tahun sebelumnya, dan tujuannya menyebar volume kendaraan ke ruas-ruas tertentu di Trans Jawa agar tidak menumpuk pada waktu yang sama sehingga memicu kemacetan panjang. Kepala BPJT Ni Komang Rasminiati menambahkan, diskon ini khusus untuk perjalanan jarak jauh dari gerbang ke gerbang di jalur Trans Jawa dan Trans Sumatra. Di Jawa, diskon berlaku pada 21-22 Desember dan 28 Desember 2026, sementara di Sumatra pada 21-22 Desember dan 29 Desember 2026.",
+   "Ada pengecualian untuk dua ruas, yaitu Cimanggis-Cibitung dan Kelapa Gading-Pulogebang, yang diskonnya justru berlaku pada hari libur resmi Natal dan Tahun Baru itu sendiri. Beberapa ruas lain memberi potongan tambahan di luar skema utama hingga 31 Desember 2026, yaitu Tol Pemalang-Batang, Tol Krian-Legundi-Bunder-Manyar, dan Tol Cibitung-Cilincing, dengan besaran yang berbeda-beda sesuai golongan kendaraan.",
+   "Untuk mendukung kelancaran arus mudik, pemerintah menyiapkan 77 ruas tol sepanjang 3.151,818 kilometer, 136 tempat istirahat (rest area), serta 509 unit nozzle pengisian kendaraan listrik umum (SPKLU)."
+  ],
+  "fotoAdegan": "Vehicles queuing at a highway toll barrier at dusk, multiple lanes merging under an overhead gantry, moderate holiday traffic",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/07/6b16ca91271b7-ilustrasi-ruas-tol_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Diskon 30 persen ini bukan kebijakan baru, besarannya sama dengan tahun-tahun sebelumnya, yang berubah hanya jadwal dan ruas spesifiknya menyesuaikan kalender libur 2026/2027. Yang kena dampak langsung adalah pengendara jarak jauh di Trans Jawa dan Trans Sumatra, serta badan usaha jalan tol yang menanggung potongan pendapatan selama periode itu. Pola ini menunjukkan diskon dipakai bukan sebagai insentif ekonomi, melainkan alat mengatur kapan orang berangkat, supaya kepadatan tidak menumpuk di hari yang sama. Yang akan menunjukkan apakah cara ini berhasil adalah data volume kendaraan dan laporan kemacetan yang biasanya dirilis BPJT dan Jasa Marga begitu masa libur usai, termasuk apakah lonjakan tetap terjadi di tanggal-tanggal tanpa diskon seperti 23-27 Desember.",
+  "imageV": "mxdk725k"
  },
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
@@ -691,7 +799,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah adalah makin banyak transaksi dagang dan investasi Indonesia dengan tujuh negara mitra, termasuk Tiongkok dan Korea Selatan, yang kini bisa langsung dibayar dengan rupiah dan mata uang setempat tanpa singgah ke dolar AS, dan nilainya sudah lebih dari dua kali lipat dalam setahun. Pembayaran lewat kode QR juga makin lazim dipakai turis asing di Indonesia maupun warga Indonesia yang belanja di luar negeri, karena biayanya lebih murah dibanding transfer bank biasa. Yang kena dampak paling langsung adalah eksportir, importir, dan pelaku usaha yang berdagang dengan ketujuh negara mitra itu, serta wisatawan yang sering bepergian ke Thailand, Malaysia, Singapura, Jepang, Korea Selatan, dan Tiongkok. Arahnya terlihat jelas, Bank Indonesia makin serius mengurangi ketergantungan pada dolar AS dalam transaksi dengan mitra dagang utama dan memperbanyak jaring pengaman di luar cadangan devisa, sebagai respons atas gejolak geopolitik yang makin tak menentu. Yang akan menentukan apakah arah ini berlanjut adalah apakah BI menambah lagi negara mitra transaksi mata uang lokal atau memperluas QRIS antarnegara ke pasar baru pada laporan tahun berikutnya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
@@ -1128,7 +1236,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Rapat ini pada dasarnya mengulang skema tahunan menjelang Natal dan Tahun Baru, yaitu operasi pasar dan pengaturan distribusi, yang kali ini digabung dengan agenda digitalisasi pembayaran daerah yang mengangkat Kota Medan sebagai peringkat satu se-Sumatera. Yang terdampak langsung adalah pedagang pasar, petani hortikultura seperti cabai, tomat, dan bawang yang pasokannya rawan rusak karena gudang penyimpanan masih minim, serta pemerintah kabupaten dan kota yang didorong memperluas transaksi elektronik untuk pajak dan retribusi. Pola ini menunjukkan pemerintah masih mengandalkan mitigasi musiman seperti pasar murah dan sidak, sementara perbaikan gudang pangan yang menurut siaran ini sendiri menjadi akar masalah inflasi hortikultura baru berstatus komitmen, belum terealisasi. Yang akan memastikan apakah langkah ini cukup adalah data inflasi Sumatera Utara pada laporan Desember 2026 dan Januari 2027, saat tekanan permintaan Natal dan Tahun Baru benar-benar terjadi.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "uang-primer-adjusted-ri-melambat-ke-4-3-pada-november",
@@ -1155,7 +1264,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka ini menunjukkan uang primer adjusted, yakni uang tunai yang beredar ditambah simpanan bank di BI yang sudah dikoreksi dari efek insentif likuiditas, tumbuh 4,3 persen dibandingkan setahun lalu, melambat dari 7,0 persen bulan sebelumnya, dengan kenaikan uang kartal 10,8 persen sebagai penopang utama. Pihak yang paling terkait adalah kalangan perbankan, karena uang primer menjadi salah satu indikator dana yang bisa diputar jadi kredit, bukan sesuatu yang langsung dirasakan konsumen. Namun data dua bulan belum cukup untuk memastikan apakah ini awal tren perlambatan likuiditas atau sekadar fluktuasi musiman akhir tahun. Yang masih kurang adalah angka Desember 2026, yang biasanya dirilis BI awal bulan berikutnya, serta data pertumbuhan kredit perbankan periode yang sama untuk melihat apakah perlambatan ini berimbas pada penyaluran pinjaman.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "dividen-interim-skrn-rp6-per-saham-cair-22-desember",

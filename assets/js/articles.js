@@ -3,6 +3,360 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "plan-direksi-antonyo-jual-2-8-juta-saham-via-repo-suara-ke-0-36",
+  "category": "Aksi Korporasi",
+  "title": "PLAN: Direksi Antonyo [Jual] 2,8 Juta Saham via Repo, Suara ke 0,36%",
+  "deck": "Direksi PLAN lepas 2,8 juta saham via repo dua hari beruntun, hak suaranya tergerus ke 0,36 persen setelah sebelumnya juga turun akhir November.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T14:00:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4427-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PLAN",
+  "tags": [
+   "PLAN",
+   "laporan kepemilikan",
+   "insider",
+   "divestasi"
+  ],
+  "body": [
+   "Direksi PT Planet Properindo Jaya Tbk (PLAN), Antonyo Hartono Tanujaya, melaporkan penjualan tidak langsung atas 2.800.000 lembar saham PLAN melalui mekanisme repurchase agreement (repo), sesuai laporan kepemilikan yang disampaikan ke Otoritas Jasa Keuangan pada 7 Desember 2026. Dengan transaksi ini, kepemilikan sahamnya di PLAN turun dari 6.058.100 lembar menjadi 3.258.100 lembar, sementara hak suaranya di perusahaan menyusut dari 0,68 persen menjadi 0,36 persen.",
+   "Berdasarkan dokumen, pelepasan dilakukan dalam dua transaksi dengan tujuan divestasi. Pada 3 Desember 2026, sebanyak 800.000 saham biasa dijual pada harga Rp51 per saham. Sehari berikutnya, 4 Desember 2026, menyusul penjualan 2.000.000 saham biasa pada harga Rp56 per saham. Total nilai dari dua transaksi tersebut sekitar Rp152,8 juta.",
+   "Laporan ini merupakan laporan kedua dalam sepekan terakhir yang mencatat pengurangan kepemilikan Antonyo di PLAN. Pada 30 November 2026, ia sebelumnya juga melaporkan penjualan 9,09 juta saham lewat mekanisme repo yang sama, yang saat itu menyisakan hak suaranya di 1,19 persen. Dengan transaksi terbaru ini, hak suaranya kembali tergerus menjadi 0,36 persen."
+  ],
+  "fotoAdegan": "Afternoon view of mid-rise apartment and office buildings under construction in a Jakarta suburb, cranes against the sky",
+  "takeaway": "Laporan ini condong negatif bagi sentimen kepemilikan insider PLAN, sebab saham yang dilepas mencapai 46,2 persen dari jumlah yang dipegang Antonyo sebelum transaksi, bukan sekadar remah kecil, dan ini adalah laporan pelepasan kedua dari direksi yang sama dalam waktu kurang dari dua minggu. Yang tersentuh di sini adalah hak suara, yaitu persentase kekuatan memilih dalam rapat pemegang saham yang dihitung dari jumlah saham yang dimiliki; posisi hak suara Antonyo yang sudah kecil kini menyusut lagi menjadi 0,36 persen, dan pelaku pasar biasa mencermati pola jual berulang oleh direksi karena bisa mencerminkan pandangan orang dalam terhadap valuasi atau arah perusahaan, meski besarannya terhadap total saham beredar PLAN tetap kecil. Yang perlu dipantau berikutnya adalah apakah Antonyo kembali melaporkan pelepasan lanjutan, mengingat pola dua laporan repo berturut-turut dalam kurang dari dua pekan ini, serta siapa pihak lawan dalam repurchase agreement tersebut jika kelak ikut muncul dalam laporan kepemilikan PLAN.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "atla-direksi-yophi-iswanto-jual-34-9-juta-saham-suara-16-37",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Direksi Yophi Iswanto [Jual] 34,9 Juta Saham, Suara 16,37%",
+  "deck": "Direksi ATLA Yophi Kurniawan Iswanto melepas 34,875 juta saham lewat perjanjian jual-beli kembali pada 4 Desember 2026, hak suaranya turun dari 16,93% menjadi 16,37%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:51:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3380-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATLA",
+  "tags": [
+   "ATLA",
+   "laporan kepemilikan",
+   "direksi",
+   "repo saham"
+  ],
+  "body": [
+   "Direksi PT Atlantis Subsea Indonesia Tbk (ATLA), Yophi Kurniawan Iswanto, melaporkan penjualan tidak langsung 34.875.000 saham ATLA pada 4 Desember 2026 dengan harga Rp18 per saham. Berdasarkan laporan keterbukaan yang disampaikan ke Otoritas Jasa Keuangan pada 7 Desember 2026, transaksi ini dilakukan melalui repurchase agreement, yaitu kesepakatan menjual saham dengan kewajiban membelinya kembali di kemudian hari, bukan penjualan putus.",
+   "Setelah transaksi, jumlah saham ATLA yang dipegang Yophi berkurang dari 1.049.875.000 unit menjadi 1.015.000.000 unit. Selisih 34.875.000 unit itu setara 3,32 persen dari kepemilikannya sebelum transaksi. Akibatnya, hak suara Yophi di ATLA turun dari 16,93 persen menjadi 16,37 persen. Dokumen juga mencatat batas akhir periode pelaksanaan transaksi ini pada 7 Desember 2026, sehari setelah tanggal transaksi.",
+   "Laporan ini terbit sepekan setelah Komisaris ATLA, Rudi Sutantra, juga melaporkan penjualan 15 juta saham pada 4 Desember 2026 yang hanya mengurangi 0,63 persen kepemilikannya. Dengan dua laporan insider dalam waktu berdekatan, pasar kemungkinan akan mencermati apakah ada laporan serupa menyusul dari direksi atau komisaris lain ATLA."
+  ],
+  "fotoAdegan": "A subsea support vessel with crane equipment docked at an Indonesian port, workers inspecting cables on deck, overcast morning light",
+  "takeaway": "Laporan ini netral bagi ATLA. Saham yang dilepas Yophi Kurniawan Iswanto hanya 3,32 persen dari kepemilikannya sendiri, dan hak suaranya di perusahaan masih di atas 16 persen sehingga posisinya sebagai pemegang saham besar tidak banyak berubah. Yang tersentuh di sini cuma struktur kepemilikan pribadi Yophi, bukan jumlah saham beredar ATLA secara keseluruhan, jadi tidak ada dampak langsung ke laba per saham atau ekuitas perusahaan. Perlu dicatat juga mekanismenya adalah repurchase agreement, mirip saham digadaikan untuk mendapat uang tunai dengan janji dibeli kembali nanti, cara yang lazim dipakai kalau pemegang saham butuh likuiditas jangka pendek. Yang perlu dipantau adalah apakah Yophi benar membeli kembali sahamnya sesuai batas akhir periode pelaksanaan pada 7 Desember 2026, dan apakah transaksi serupa menyusul dari direksi atau komisaris ATLA lain setelah laporan Komisaris Rudi Sutantra pekan sebelumnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Batas akhir periode pelaksanaan repurchase agreement saham ATLA"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-ifii-10-desember-laba-bersih-9m2026-naik-2-7",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IFII 10 Desember: [Laba Bersih] 9M2026 Naik 2,7%",
+  "deck": "Materi Paparan Publik Tahunan IFII menunjukkan laba bersih sembilan bulan 2026 naik ke Rp158,7 miliar, dengan target penjualan setahun tumbuh di atas 10 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:51:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IFII_E003_3b0a0baa-b164-44de-adc5-0131523f7a12-20261207135134.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IFII",
+  "tags": [
+   "IFII",
+   "public expose",
+   "laba bersih",
+   "ekspor MDF"
+  ],
+  "body": [
+   "PT Indonesia Fibreboard Industry Tbk (IFII) menyampaikan materi Paparan Publik Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara paparan publik virtual pada Kamis, 10 Desember 2026 pukul 10.00 WIB. Materi itu memuat kinerja keuangan perusahaan sampai akhir September 2026: penjualan bersih tercatat Rp1,11 triliun, naik 9,64 persen dari Rp1,02 triliun pada periode yang sama tahun 2025. Laba periode berjalan naik 2,7 persen menjadi Rp158,7 miliar dari Rp154,6 miliar, sementara laba per saham dasar naik dari Rp16,42 menjadi Rp16,86.",
+   "Penjualan ekspor menyumbang 87,06 persen dari total penjualan atau senilai Rp969,5 miliar, naik 11,34 persen dibanding tahun lalu, sementara penjualan domestik turun tipis 0,53 persen menjadi Rp144,1 miliar. Berdasarkan geografis, pasar Timur Tengah jadi penyumbang terbesar dengan Rp746,1 miliar atau 67 persen dari total penjualan, diikuti Jepang Rp188,9 miliar dan Indonesia Rp144,1 miliar. Hampir seluruh penjualan, 99,95 persen, berasal dari produk Medium Density Fibreboard (MDF). Perseroan memproyeksikan penjualan tahun 2026 tumbuh lebih dari 10 persen dan laba bersih tumbuh lebih dari 5 persen dibanding 2025, didorong kenaikan volume penjualan MDF ke Timur Tengah dan kurs jual rata-rata dolar AS yang naik dari sekitar Rp16.400 menjadi Rp17.400 per dolar. Perseroan juga mencatat tekanan dari kenaikan harga bahan baku kayu dan biaya pengiriman akibat kenaikan harga minyak dunia sepanjang 2026.",
+   "Materi tersebut juga memuat komposisi pemegang saham per 30 November 2026. PT Adrindo Intiperkasa tetap menjadi pemegang saham pengendali dengan 51 persen saham, diikuti SMB Kenzai Co Ltd 25 persen, Direktur Utama Heffy Hartono 5,98 persen, serta Noda Corporation dan Ishinomaki Plywood Mfg Co Ltd masing-masing 3,72 persen. Susunan direksi dan komisaris yang tercantum tidak berubah, dengan Surja Hartono sebagai Komisaris Utama dan Heffy Hartono sebagai Direktur Utama."
+  ],
+  "fotoAdegan": "Workers stacking rows of pressed wood fiberboard panels on pallets inside a timber processing warehouse, warm daylight filtering through high windows",
+  "takeaway": "Laporan ini condong positif bagi IFII, karena penjualan dan laba bersih sembilan bulan pertama 2026 sama-sama naik, dan manajemen bahkan memproyeksikan laju itu berlanjut sampai akhir tahun. Dua pos kinerja yang tersentuh adalah laba per saham, yaitu bagian laba yang secara teoritis menjadi milik setiap satu lembar saham, yang naik dari Rp16,42 jadi Rp16,86, serta beban bunga pinjaman bank yang menurut materi ini diperkirakan ikut menyusut tahun ini dan jadi salah satu alasan utama proyeksi laba bersih naik lebih dari 5 persen. Pelaku pasar memperhatikan laba per saham karena itu mencerminkan langsung manfaat yang didapat pemegang saham, sementara beban bunga yang turun berarti lebih sedikit pendapatan yang harus disisihkan untuk membayar utang. Yang perlu dipantau berikutnya adalah acara paparan publik itu sendiri pada 10 Desember 2026, saat manajemen akan menjelaskan detail proyeksi ini secara langsung, serta laporan keuangan penuh tahun 2026 yang akan menunjukkan apakah target pertumbuhan penjualan di atas 10 persen dan laba bersih di atas 5 persen benar-benar tercapai.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Paparan publik tahunan virtual pukul 10.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "atla-komisaris-rudi-sutantra-jual-10-juta-saham-suara-38-27",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra Jual 10 Juta Saham, Suara 38,27%",
+  "deck": "Rudi Sutantra melepas 10 juta saham ATLA pada 4 Desember 2026 seharga Rp18 per saham, hak suaranya turun dari 38,43% menjadi 38,27%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:42:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3954-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATLA",
+  "tags": [
+   "ATLA",
+   "komisaris",
+   "penjualan saham",
+   "kepemilikan saham"
+  ],
+  "body": [
+   "Rudi R. Sutantra, anggota Dewan Komisaris PT Atlantis Subsea Indonesia Tbk (ATLA), melaporkan penjualan 10 juta lembar saham perusahaan pada 4 Desember 2026 dengan harga Rp18 per saham. Dengan transaksi ini, jumlah saham yang dipegangnya berkurang dari 2.382.463.200 lembar menjadi 2.372.463.200 lembar, sementara hak suaranya di ATLA turun dari 38,43 persen menjadi 38,27 persen.",
+   "Berdasarkan laporan keterbukaan informasi yang disampaikan ke Otoritas Jasa Keuangan pada 7 Desember 2026, transaksi tercatat sebagai penjualan saham secara tidak langsung dengan klasifikasi saham biasa, tanpa keterangan tujuan transaksi di dalam dokumen. Dengan harga Rp18 per saham untuk 10 juta lembar, nilai transaksi ini sekitar Rp180 juta.",
+   "Ini merupakan penjualan kedua yang dilaporkan Sutantra dalam waktu kurang dari sepekan. Pada 4 Desember 2026 ia juga melaporkan penjualan 15 juta saham ATLA yang membuat hak suaranya turun ke 38,43 persen, level yang menjadi titik awal transaksi terbaru ini. Secara kumulatif, dua transaksi tersebut melepas 25 juta saham, namun porsinya masih kecil dibandingkan total kepemilikan Sutantra yang tersisa lebih dari 2,3 miliar lembar saham atau sekitar 38 persen hak suara di ATLA."
+  ],
+  "fotoAdegan": "An offshore support vessel with crane equipment docked beside coiled subsea cables, early morning harbor light.",
+  "takeaway": "Laporan ini netral bagi ATLA. Volume 10 juta saham yang dilepas Sutantra hanya sekitar 0,42 persen dari kepemilikannya sendiri, dan hak suaranya di perusahaan masih bertahan di atas 38 persen, sehingga belum bisa dibaca sebagai sinyal bahwa komisaris kehilangan kepercayaan terhadap prospek ATLA. Yang tersentuh di sini adalah struktur kepemilikan dan hak suara, yakni porsi suara yang dipegang seseorang dalam rapat pemegang saham, yang dipantau pasar karena pergeseran besar bisa mengubah siapa yang mengendalikan keputusan perusahaan, meski dalam kasus ini pergeserannya tipis. Yang perlu diperhatikan ke depan adalah apakah pola penjualan bertahap ini berlanjut, sebab dalam kurang dari sepekan Sutantra sudah dua kali melaporkan pelepasan saham dengan total 25 juta lembar, dan laporan berikutnya akan menentukan apakah ini sekadar penataan portofolio pribadi atau awal dari pengurangan kepemilikan yang lebih besar.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "suspensi-baja-dicabut-7-desember-saham-aktif-lagi-di-sesi-ii",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi BAJA Dicabut 7 Desember, Saham [Aktif] Lagi di Sesi II",
+  "deck": "BEI membuka kembali perdagangan saham BAJA mulai Sesi II, Senin 7 Desember 2026, setelah Saranacentral Bajatama memenuhi kewajiban yang jadi penyebab suspensi sejak 27 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:35:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BAJA_B007_399fce12-5966-4d75-a6e2-541a684cf3cb-20261207133520.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BAJA",
+  "tags": [
+   "BAJA",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mencabut penghentian sementara (suspensi) perdagangan saham PT Saranacentral Bajatama Tbk (BAJA) mulai sesi II perdagangan, Senin, 7 Desember 2026. Pembukaan ini berlaku di Pasar Reguler dan Pasar Tunai dengan mekanisme lelang berkelanjutan (continuous auction), sehingga saham BAJA kembali bisa diperdagangkan secara normal di kedua pasar tersebut.",
+   "Suspensi terhadap BAJA sebelumnya dikenakan BEI sejak sesi pra pembukaan pada 27 November 2026, melalui surat bernomor Peng-S-00039/BEI.PLP/11-2026. Penyebabnya adalah keterbukaan informasi yang tidak memadai terkait data saham free float, yaitu porsi saham yang beredar bebas di tangan publik, dalam Laporan Bulanan Kegiatan Registrasi Kepemilikan Saham untuk periode per 30 September 2026. BEI menyatakan suspensi dibuka karena BAJA, yang tercatat di Papan Pengembangan, telah memenuhi seluruh kewajiban yang menjadi penyebab penghentian perdagangan tersebut.",
+   "Dalam pengumuman yang sama, BEI juga mencabut suspensi dua emiten lain dengan penyebab serupa, yaitu PT Hoffmen Cleanindo Tbk (KING) di Papan Akselerasi dan PT MNC Tourism Indonesia Tbk (KPIG) di Papan Utama, keduanya efektif sejak sesi II pada tanggal yang sama. BEI mengingatkan bahwa jika di kemudian hari ditemukan ketidaksesuaian pada informasi yang menjadi dasar pencabutan suspensi ini, perusahaan tercatat yang bersangkutan akan bertanggung jawab dan bursa dapat mengambil tindakan sesuai peraturan yang berlaku."
+  ],
+  "fotoAdegan": "Workers in protective gear monitoring rolls of galvanized steel sheet moving through an industrial production line",
+  "takeaway": "Pencabutan suspensi ini netral bagi fundamental BAJA, sebab yang berubah hanya status teknis perdagangan sahamnya di bursa, bukan kondisi bisnis atau laporan keuangan perusahaan. Pos yang tersentuh bukan laba, arus kas, atau beban bunga, melainkan keandalan data jumlah saham beredar bebas atau free float, yakni porsi saham yang dipegang publik di luar pemegang saham utama, yang dipakai pasar dan penyedia indeks untuk menilai seberapa likuid sebuah saham. Kesalahan pelaporan data ini bisa membuat investor salah menilai likuiditas riil saham BAJA, meski tidak mengubah ekuitas atau laba per saham perusahaan. Yang perlu dipantau selanjutnya adalah apakah data free float BAJA yang sudah diperbaiki benar benar akurat, karena BEI secara eksplisit menyatakan masih bisa menjatuhkan tindakan susulan jika belakangan ditemukan ketidaksesuaian pada informasi yang menjadi dasar pencabutan suspensi ini.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pembukaan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Suspensi BAJA mulai berlaku di sesi pra pembukaan"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Suspensi dicabut, saham BAJA aktif kembali di Sesi II"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-saham-king-dicabut-7-desember-perdagangan-aktif-lagi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi Saham KING [Dicabut] 7 Desember, Perdagangan Aktif Lagi",
+  "deck": "BEI mencabut suspensi saham PT Hoffmen Cleanindo Tbk (KING) mulai sesi II, Senin 7 Desember 2026, setelah kewajiban terkait sanksi free float dipenuhi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:34:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KING_B007_799439eb-10b6-420f-b6a5-c12496522617-20261207133458.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KING",
+  "tags": [
+   "KING",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) membuka kembali perdagangan saham PT Hoffmen Cleanindo Tbk (KING) mulai sesi II perdagangan reguler dan tunai pada Senin, 7 Desember 2026, melalui sistem continuous auction. Dengan pencabutan ini, status perdagangan saham KING kembali aktif setelah sebelumnya dihentikan sejak sesi I, 27 November 2026.",
+   "Suspensi sebelumnya dijatuhkan melalui pengumuman BEI nomor Peng-S-00039/BEI.PLP/11-2026, terkait ketidaksesuaian penyajian keterbukaan informasi mengenai saham free float dalam laporan bulanan kegiatan registrasi kepemilikan saham untuk periode 30 September 2026. BEI menyatakan suspensi dicabut karena KING telah memenuhi seluruh kewajiban yang menjadi penyebab penghentian perdagangan tersebut. Bursa menambahkan, jika di kemudian hari ditemukan ketidaksesuaian atas informasi yang menjadi dasar pencabutan suspensi ini, tanggung jawabnya berada di tangan perusahaan tercatat, dan Bursa akan mengambil tindakan sesuai aturan yang berlaku.",
+   "Pencabutan suspensi pada hari yang sama juga berlaku untuk dua emiten lain dengan kasus serupa, yaitu PT Saranacentral Bajatama Tbk (BAJA) di papan pencatatan Pengembangan dan PT MNC Tourism Indonesia Tbk (KPIG) di papan Utama."
+  ],
+  "fotoAdegan": "Cleaning service workers in uniform mopping and polishing a large glossy office lobby floor, morning light",
+  "takeaway": "Penilaian saya netral, karena ini murni urusan administratif pasar, bukan perubahan pada bisnis atau keuangan KING. Yang tersentuh bukan pos kinerja seperti ekuitas atau laba per saham, melainkan kepercayaan soal keterbukaan informasi, dalam hal ini akurasi data free float, yaitu porsi saham yang beredar bebas di publik dan dipakai untuk menghitung bobot saham di berbagai indeks serta menilai seberapa likuid saham itu diperdagangkan. Data yang salah di pos ini bisa membuat investor salah menilai seberapa mudah saham tersebut diperjualbelikan. Yang perlu dipantau selanjutnya adalah apakah BEI masih menemukan ketidaksesuaian lain pada data yang dijadikan dasar pencabutan suspensi ini, sebab dokumen menyebut perusahaan tetap bertanggung jawab penuh atas keakuratan informasi tersebut dan Bursa bisa mengambil tindakan lanjutan kalau ada masalah baru.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pembukaan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Suspensi dicabut, saham KING kembali diperdagangkan sesi II"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-kpig-dibuka-7-desember-saham-kembali-aktif",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KPIG Dibuka 7 Desember: Saham Kembali [Aktif]",
+  "deck": "Bursa membuka kembali perdagangan saham KPIG mulai sesi II, Senin 7 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi suspensi akibat data free float yang keliru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:34:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KPIG_B007_305ee31a-b294-47ba-a0b7-e136d2861fc0-20261207133439.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KPIG",
+  "tags": [
+   "KPIG",
+   "suspensi saham",
+   "free float",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mencabut penghentian sementara perdagangan saham MNC Tourism Indonesia Tbk (KPIG) efektif sejak sesi perdagangan kedua pada Senin, 7 Desember 2026, mencakup pasar reguler dan pasar tunai dengan mekanisme continuous auction. Status perdagangan saham KPIG kini dinyatakan aktif kembali.",
+   "Suspensi ini sebelumnya dikenakan sejak sesi pre-opening 27 November 2026 berdasarkan pengumuman bursa nomor Peng-S-00039/BEI.PLP/11-2026, dengan alasan keterbukaan informasi yang tidak memadai terkait data saham free float dalam laporan bulanan kegiatan registrasi kepemilikan saham untuk periode 30 September 2026. Bursa mencabut suspensi tersebut setelah menilai KPIG telah memenuhi seluruh kewajiban yang menjadi penyebab sanksi itu. Pencabutan ini tercantum dalam pengumuman nomor Peng-UPT-00020/BEI.PLP/12-2026 yang ditandatangani Bima Ruditya Surya, Pjs. Kepala Divisi Peraturan dan Layanan Perusahaan Tercatat, dan Pande Made Kusuma Ari A., Kepala Divisi Pengaturan dan Operasional Perdagangan.",
+   "Dalam pengumuman yang sama, bursa juga mencabut suspensi dua emiten lain dengan alasan terpisah, yaitu PT Saranacentral Bajatama Tbk (BAJA) di papan pencatatan Pengembangan dan PT Hoffmen Cleanindo Tbk (KING) di papan Akselerasi, keduanya juga mulai sesi kedua pada tanggal yang sama. Bursa menegaskan bahwa jika di kemudian hari ditemukan ketidaksesuaian pada informasi yang disampaikan perusahaan tercatat dan menjadi dasar pencabutan suspensi ini, perusahaan bersangkutan yang akan bertanggung jawab dan bursa akan mengambil tindakan sesuai aturan yang berlaku."
+  ],
+  "fotoAdegan": "Hotel staff arranging lounge chairs beside an outdoor pool at a tropical beach resort, early morning light",
+  "takeaway": "Laporan ini netral bagi KPIG, sebab pencabutan suspensi hanya mengembalikan akses jual beli sahamnya ke kondisi normal setelah terhenti sejak 27 November 2026, bukan perbaikan kinerja usaha. Pemicunya adalah data 'saham free float', yaitu porsi saham yang betul-betul beredar bebas di tangan investor publik dan bukan dikuasai pemegang saham pengendali. Data ini dipakai bursa untuk menilai likuiditas dan kelayakan sebuah saham masuk indeks, sehingga laporan yang keliru soal porsi ini bisa berujung sanksi seperti suspensi kemarin. Yang perlu dipantau selanjutnya adalah konsistensi KPIG dalam melaporkan data pemegang saham ke depan, karena bursa secara eksplisit menyatakan masih bisa mengambil tindakan lagi jika ditemukan ketidaksesuaian lain pada data yang menjadi dasar pencabutan suspensi ini.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pembukaan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Suspensi dicabut, saham KPIG aktif kembali sejak sesi II"
+   }
+  ]
+ },
+ {
+  "slug": "mtel-keluar-dari-indeks-msci-imbas-konsentrasi-saham",
+  "category": "Aksi Korporasi",
+  "title": "MTEL: [Keluar] dari Indeks MSCI Imbas Konsentrasi Saham",
+  "deck": "MTEL sebut tidak ada info material baru, tapi akui sahamnya keluar dari indeks MSCI Small Cap pada 1 Desember 2026 akibat status konsentrasi pemegang saham (HSC).",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T13:01:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MTEL_E023A_6424e959-a57e-4afd-98f5-c70c9f636a6d-20261207130129.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTEL",
+  "tags": [
+   "MTEL",
+   "Bursa Efek Indonesia",
+   "MSCI",
+   "Buyback Saham"
+  ],
+  "body": [
+   "PT Dayamitra Telekomunikasi Tbk (MTEL) menyampaikan tanggapan atas permintaan penjelasan Bursa Efek Indonesia terkait volatilitas transaksi sahamnya, melalui surat Nomor Tel.6982/LP210/DMT-10000000/2026 tanggal 3 Desember 2026. Permintaan Bursa sendiri dikirim lewat surat elektronik Nomor S-14912/BEI.PP3/12-2026 dan diterima MTEL melalui sistem IDXnet pada 1 Desember 2026. Tanggapan ditandatangani oleh Noorhayati Candrasuci selaku Direktur Investasi yang juga merangkap Sekretaris Perusahaan.",
+   "Dalam jawabannya, manajemen menegaskan tidak ada informasi atau fakta material yang belum diungkapkan ke publik. Namun perusahaan mengakui bahwa tanggal 1 Desember 2026 bertepatan dengan tanggal efektif penyesuaian komposisi indeks global MSCI Small Cap Index, di mana saham MTEL dikeluarkan dari indeks tersebut. Keluarnya saham ini disebut sebagai konsekuensi langsung dari status High Shareholding Concentration (HSC), yakni penandaan Bursa atas saham yang kepemilikannya terkonsentrasi di segelintir pihak, yang sebelumnya sudah diberlakukan terhadap saham Perseroan dan tercantum dalam fact sheet HSC di situs web BEI.",
+   "MTEL juga mengonfirmasi tidak mengetahui adanya aktivitas tertentu dari pemegang saham yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017, dan menyebut pemegang saham utama tidak memiliki rencana mengubah kepemilikan sahamnya sampai tanggal tanggapan ini disampaikan. Soal rencana aksi korporasi, perusahaan menegaskan masih berada dalam periode pelaksanaan pembelian kembali saham (buyback) yang berjalan sejak 30 November 2026 hingga 26 Februari 2027 melalui perdagangan di Bursa Efek Indonesia, mengacu pada POJK Nomor 13 Tahun 2023 serta surat OJK Nomor S-112/D.04/2026 tanggal 9 September 2026 dan Nomor S-137/D.04/2026 tanggal 25 Oktober 2026."
+  ],
+  "fotoAdegan": "Telecommunication towers rising from a green hillside in rural Indonesia, a technician checking equipment at the base in daylight.",
+  "takeaway": "Laporan ini netral bagi fundamental MTEL karena isinya konfirmasi rutin bahwa tidak ada fakta baru yang belum diumumkan, dan penjelasan soal keluarnya saham dari indeks MSCI hanya menguraikan sebab gejolak harga yang sudah terjadi, bukan perubahan baru pada bisnis atau keuangan perusahaan. Pos yang tersentuh di sini adalah soal saham yang diperdagangkan bebas di pasar, karena status High Shareholding Concentration berarti porsi besar saham MTEL dipegang segelintir pihak sehingga MSCI menilainya kurang likuid dan mengeluarkannya dari keranjang indeks; pelaku pasar mencermati ini sebab dana yang mengikuti indeks tersebut otomatis menjual saham yang dikeluarkan, yang bisa menambah tekanan jual sesaat tanpa mengubah kinerja usaha MTEL. Yang perlu dipantau berikutnya adalah kelanjutan program buyback yang masih berjalan hingga 26 Februari 2027, serta apakah status konsentrasi pemegang saham ini bisa berubah pada periode mendatang sehingga saham MTEL berpeluang masuk kembali ke indeks global.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-01",
+    "acara": "Efektif MTEL keluar dari indeks MSCI Small Cap"
+   },
+   {
+    "tanggal": "2027-02-26",
+    "acara": "Akhir periode pelaksanaan buyback saham MTEL"
+   }
+  ]
+ },
+ {
+  "slug": "revisi-lk-menn-pendapatan-rp543-3-juta-utang-tembus-rp19-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Revisi LK MENN: Pendapatan Rp543,3 Juta, [Utang] Tembus Rp19,7 Miliar",
+  "deck": "MENN jelaskan ke Bursa kenapa laporan keuangannya direvisi dari nihil pendapatan jadi Rp543,3 juta, sementara utang usaha melonjak ke Rp19,74 miliar dengan kas hanya Rp385,7 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T12:06:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MENN_E023A_bbfb676c-d47c-48ff-8a40-92a193b586ba-20261207120633.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MENN",
+  "tags": [
+   "MENN",
+   "laporan keuangan",
+   "revisi LK",
+   "likuiditas"
+  ],
+  "body": [
+   "PT Menn Teknologi Indonesia Tbk (MENN) menjawab permintaan penjelasan Bursa Efek Indonesia terkait perbedaan dua laporan keuangan interim per 30 Juni 2026. Pada laporan pertama yang disampaikan 5 November 2026, perusahaan tidak mencatatkan pendapatan sama sekali. Pada laporan revisi yang disampaikan 19 November 2026, tercatat penjualan Rp543,3 juta dengan laba kotor Rp101,4 juta. Menurut Direksi, selisih itu terjadi karena kekeliruan teknis pemetaan akun saat penyusunan laporan awal, di mana pendapatan dan beban langsungnya justru terkompensasi ke pos beban administrasi sehingga tersaji nol. Koreksi dilakukan setelah penelaahan internal pada 6 sampai 17 November 2026, dan Direksi menerbitkan surat pernyataan tanggung jawab pada 18 November 2026.",
+   "Rincian pendapatan Rp543.334.565 itu berasal dari penjualan perangkat GPS AccuGPS sebesar Rp373,33 juta, sewa perangkat GPS Rp151,34 juta, jasa IT dan software Rp17,87 juta, serta jasa instalasi Rp800 ribu, seluruhnya transaksi dengan pelanggan korporasi logistik dan transportasi yang bukan pihak berelasi. Harga pokok penjualannya Rp441,92 juta. Meski pendapatan muncul, rugi tahun berjalan tetap sebesar Rp301,4 juta, tidak berubah dari sebelum revisi, karena beban administrasi dan umum ikut disesuaikan. Angka ini sebenarnya jauh lebih kecil dibanding rugi periode yang sama tahun lalu sebesar Rp3,79 miliar, antara lain karena perusahaan menekan beban administrasi dan umum 89,62 persen dari Rp3,51 miliar menjadi Rp364,15 juta.",
+   "Bursa juga menyoroti saldo kas MENN yang naik dari Rp52,6 juta per akhir 2025 menjadi Rp385,7 juta per 30 Juni 2026, sementara utang usaha melonjak dari nol menjadi Rp19,74 miliar. Perusahaan menjelaskan lonjakan itu berasal dari pengembangan aset perangkat lunak senilai Rp19,37 miliar dan dukungan pembiayaan operasional Rp372,27 juta kepada PT Penajam Makmur Jaya, dengan jatuh tempo 11 Juni 2027. MENN mengakui saldo kasnya belum cukup bila seluruh utang jangka pendek itu harus dilunasi sekaligus, dan menyiapkan mitigasi berupa penjadwalan ulang pembayaran, percepatan penjualan stok perangkat GPS senilai Rp10,80 miliar, serta penjajakan pendanaan dari pemegang saham. Perusahaan menargetkan kembali mencatat laba operasional dan laba bersih positif pada tahun buku 2027. Direksi yang bertanggung jawab atas penyusunan dan revisi laporan keuangan ini adalah Cahyadi selaku Direktur Utama dan Rena Hikmawan selaku Direktur."
+  ],
+  "fotoAdegan": "Technician installing a small GPS tracking device on a delivery truck dashboard inside a logistics depot, daylight.",
+  "takeaway": "Laporan ini condong negatif karena menggabungkan dua sinyal yang kurang mengenakkan: laporan keuangan yang harus direvisi akibat kesalahan pencatatan, dan utang usaha yang melonjak dari nol menjadi Rp19,74 miliar padahal kas perusahaan cuma Rp385,7 juta, sampai-sampai perusahaan sendiri mengakui tidak bisa melunasi utang itu sekaligus bila ditagih serentak. Pos yang perlu dicermati adalah arus kas, yakni uang yang benar-benar masuk dan keluar dari kegiatan usaha, karena perusahaan mengakui salah mengelompokkan dana sekitar Rp333,1 juta sebagai aktivitas investasi padahal seharusnya aktivitas operasional, sehingga gambaran arus kas usahanya belum sepenuhnya rapi. Pos ekuitas atau modal pemegang saham sendiri relatif tidak bergeser akibat revisi ini, jadi bukan sumber kekhawatiran baru. Sisi baiknya, rugi perusahaan menyusut jauh dibanding tahun lalu berkat pemangkasan beban administrasi. Yang perlu dipantau berikutnya adalah tenggat pembayaran utang kepada PT Penajam Makmur Jaya pada 11 Juni 2027, serta apakah target perusahaan untuk kembali mencetak laba di tahun buku 2027 benar-benar tercapai.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-06-11",
+    "acara": "Jatuh tempo utang usaha kepada PT Penajam Makmur Jaya"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ARCI Rp6 per Saham, [Cair] 22 Desember",
+  "deck": "ARCI membagikan dividen interim Rp151,41 miliar atau Rp6 per saham, dibayar 22 Desember 2026 setelah cum dividen berakhir 11 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T11:33:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ARCI_E007_6056dba3-e772-406a-a80f-fbecbff2fa00-20261207113353.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARCI",
+  "tags": [
+   "ARCI",
+   "dividen interim",
+   "Archi Indonesia",
+   "dividen tunai"
+  ],
+  "body": [
+   "PT Archi Indonesia Tbk (ARCI) menetapkan pembagian dividen tunai interim untuk tahun buku 2026 sebesar Rp151,41 miliar, atau setara Rp6 per saham. Keputusan ini diambil dalam rapat Direksi yang disetujui Dewan Komisaris pada 4 Desember 2026, dan dividen akan dibayarkan pada 22 Desember 2026.",
+   "Jadwal perdagangan dibagi dua pasar. Untuk pasar reguler dan negosiasi, cum dividen berlaku hingga 11 Desember 2026 dan ex dividen mulai 14 Desember 2026. Untuk pasar tunai, cum dividen berlaku hingga 15 Desember 2026 dan ex dividen mulai 16 Desember 2026. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 17 Desember 2026 pukul 16.00 WIB berhak menerima dividen ini, yang akan didistribusikan melalui KSEI ke rekening dana nasabah pada 22 Desember 2026. Bagi pemegang saham asing yang ingin memakai tarif pajak sesuai perjanjian penghindaran pajak berganda, dokumen DGT Form harus diserahkan ke KSEI atau PT Datindo Entrycom paling lambat 22 Desember 2026 pukul 16.00 WIB, atau dividen akan dipotong pajak penghasilan 20 persen.",
+   "Dasar pembagian dividen ini adalah laporan keuangan kuartal ketiga 2026 yang berakhir 30 September 2026. Dalam periode itu, ARCI membukukan laba bersih yang diatribusikan ke pemegang saham induk sebesar US$108,94 juta, dengan saldo laba ditahan yang tidak dibatasi penggunaannya sebesar US$313,23 juta dan total ekuitas US$442,52 juta."
+  ],
+  "fotoAdegan": "Open-pit gold mine with heavy excavators loading ore onto haul trucks, misty tropical hills behind",
+  "takeaway": "Laporan ini condong positif bagi ARCI, karena nilai dividen Rp151,41 miliar jauh lebih kecil dibanding laba bersih sembilan bulan sebesar US$108,94 juta dan saldo laba ditahan US$313,23 juta, sehingga pembagian ini tidak membebani kas maupun modal perusahaan. Yang tersentuh di sini adalah arus kas dan ekuitas: dividen tunai berarti uang benar-benar keluar dari kas perusahaan ke rekening pemegang saham, sementara laba ditahan, yakni bagian keuntungan yang selama ini disimpan perusahaan dan belum dibagikan, menjadi sumber dananya. Karena porsi yang dibagikan relatif kecil dibanding cadangan laba ditahan dan total ekuitas US$442,52 juta, bantalan keuangan perusahaan diperkirakan tidak banyak tergerus. Yang perlu dipantau selanjutnya adalah tanggal pencatatan pemegang saham pada 17 Desember 2026 pukul 16.00 WIB dan tanggal pembayaran pada 22 Desember 2026, serta tenggat penyerahan dokumen pembebasan pajak bagi pemegang saham asing yang jatuh pada tanggal yang sama.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal pencatatan pemegang saham berhak dividen pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Tanggal pembayaran dividen"
+   }
+  ]
+ },
+ {
   "slug": "cadangan-devisa-ri-naik-ke-us-147-9-miliar-november",
   "category": "Moneter",
   "title": "Cadangan Devisa RI [Naik] ke US$147,9 Miliar November",

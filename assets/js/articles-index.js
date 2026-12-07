@@ -5,6 +5,166 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "plan-direksi-antonyo-jual-2-8-juta-saham-via-repo-suara-ke-0-36",
+  "category": "Aksi Korporasi",
+  "title": "PLAN: Direksi Antonyo [Jual] 2,8 Juta Saham via Repo, Suara ke 0,36%",
+  "deck": "Direksi PLAN lepas 2,8 juta saham via repo dua hari beruntun, hak suaranya tergerus ke 0,36 persen setelah sebelumnya juga turun akhir November.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PLAN",
+   "laporan kepemilikan",
+   "insider",
+   "divestasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4427-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "atla-direksi-yophi-iswanto-jual-34-9-juta-saham-suara-16-37",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Direksi Yophi Iswanto [Jual] 34,9 Juta Saham, Suara 16,37%",
+  "deck": "Direksi ATLA Yophi Kurniawan Iswanto melepas 34,875 juta saham lewat perjanjian jual-beli kembali pada 4 Desember 2026, hak suaranya turun dari 16,93% menjadi 16,37%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATLA",
+   "laporan kepemilikan",
+   "direksi",
+   "repo saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3380-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-ifii-10-desember-laba-bersih-9m2026-naik-2-7",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IFII 10 Desember: [Laba Bersih] 9M2026 Naik 2,7%",
+  "deck": "Materi Paparan Publik Tahunan IFII menunjukkan laba bersih sembilan bulan 2026 naik ke Rp158,7 miliar, dengan target penjualan setahun tumbuh di atas 10 persen.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IFII",
+   "public expose",
+   "laba bersih",
+   "ekspor MDF"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IFII_E003_3b0a0baa-b164-44de-adc5-0131523f7a12-20261207135134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "atla-komisaris-rudi-sutantra-jual-10-juta-saham-suara-38-27",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra Jual 10 Juta Saham, Suara 38,27%",
+  "deck": "Rudi Sutantra melepas 10 juta saham ATLA pada 4 Desember 2026 seharga Rp18 per saham, hak suaranya turun dari 38,43% menjadi 38,27%.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATLA",
+   "komisaris",
+   "penjualan saham",
+   "kepemilikan saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3954-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-baja-dicabut-7-desember-saham-aktif-lagi-di-sesi-ii",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi BAJA Dicabut 7 Desember, Saham [Aktif] Lagi di Sesi II",
+  "deck": "BEI membuka kembali perdagangan saham BAJA mulai Sesi II, Senin 7 Desember 2026, setelah Saranacentral Bajatama memenuhi kewajiban yang jadi penyebab suspensi sejak 27 November 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAJA",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BAJA_B007_399fce12-5966-4d75-a6e2-541a684cf3cb-20261207133520.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-saham-king-dicabut-7-desember-perdagangan-aktif-lagi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi Saham KING [Dicabut] 7 Desember, Perdagangan Aktif Lagi",
+  "deck": "BEI mencabut suspensi saham PT Hoffmen Cleanindo Tbk (KING) mulai sesi II, Senin 7 Desember 2026, setelah kewajiban terkait sanksi free float dipenuhi.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KING",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KING_B007_799439eb-10b6-420f-b6a5-c12496522617-20261207133458.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-kpig-dibuka-7-desember-saham-kembali-aktif",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KPIG Dibuka 7 Desember: Saham Kembali [Aktif]",
+  "deck": "Bursa membuka kembali perdagangan saham KPIG mulai sesi II, Senin 7 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi suspensi akibat data free float yang keliru.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KPIG",
+   "suspensi saham",
+   "free float",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KPIG_B007_305ee31a-b294-47ba-a0b7-e136d2861fc0-20261207133439.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mtel-keluar-dari-indeks-msci-imbas-konsentrasi-saham",
+  "category": "Aksi Korporasi",
+  "title": "MTEL: [Keluar] dari Indeks MSCI Imbas Konsentrasi Saham",
+  "deck": "MTEL sebut tidak ada info material baru, tapi akui sahamnya keluar dari indeks MSCI Small Cap pada 1 Desember 2026 akibat status konsentrasi pemegang saham (HSC).",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTEL",
+   "Bursa Efek Indonesia",
+   "MSCI",
+   "Buyback Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MTEL_E023A_6424e959-a57e-4afd-98f5-c70c9f636a6d-20261207130129.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "revisi-lk-menn-pendapatan-rp543-3-juta-utang-tembus-rp19-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Revisi LK MENN: Pendapatan Rp543,3 Juta, [Utang] Tembus Rp19,7 Miliar",
+  "deck": "MENN jelaskan ke Bursa kenapa laporan keuangannya direvisi dari nihil pendapatan jadi Rp543,3 juta, sementara utang usaha melonjak ke Rp19,74 miliar dengan kas hanya Rp385,7 juta.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MENN",
+   "laporan keuangan",
+   "revisi LK",
+   "likuiditas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MENN_E023A_bbfb676c-d47c-48ff-8a40-92a193b586ba-20261207120633.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ARCI Rp6 per Saham, [Cair] 22 Desember",
+  "deck": "ARCI membagikan dividen interim Rp151,41 miliar atau Rp6 per saham, dibayar 22 Desember 2026 setelah cum dividen berakhir 11 Desember.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARCI",
+   "dividen interim",
+   "Archi Indonesia",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ARCI_E007_6056dba3-e772-406a-a80f-fbecbff2fa00-20261207113353.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "cadangan-devisa-ri-naik-ke-us-147-9-miliar-november",
   "category": "Moneter",
   "title": "Cadangan Devisa RI [Naik] ke US$147,9 Miliar November",
@@ -6352,166 +6512,6 @@ var ARTICLES = [
    "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0515-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "film-samuel-sekuritas-jual-270-5-juta-saham-suara-ke-8-78",
-  "category": "Aksi Korporasi",
-  "title": "FILM: Samuel Sekuritas Jual 57,8 Juta Saham, Suara jadi 11,60%",
-  "deck": "Direksi FILM atas nama Samuel Sekuritas Indonesia menjual 57,8 juta saham lagi lewat pencairan repo pada 4 Desember 2026, hak suara turun dari 12,13% menjadi 11,60%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FILM",
-   "Samuel Sekuritas Indonesia",
-   "Laporan Kepemilikan",
-   "Repo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3463-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "igar-dematerialisasi-saham-warkat-wajib-konversi-sebelum-2030",
-  "category": "Aksi Korporasi",
-  "title": "IGAR [Dematerialisasi] Saham: Warkat Wajib Konversi Sebelum 2030",
-  "deck": "Champion Pacific Indonesia (IGAR) meminta pemegang saham berbentuk warkat mengonversi sahamnya menjadi scripless sebelum 6 Mei 2030, sesuai POJK Dematerialisasi.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IGAR",
-   "Dematerialisasi Saham",
-   "Champion Pacific Indonesia",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_IGAR_E019_f23f9230-3ee0-4164-8000-6c6cf35f2e96-20261127162310.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-adhi-11-desember-perpanjangan-jatuh-tempo-obligasi-dibahas",
-  "category": "Aksi Korporasi",
-  "title": "RUPO ADHI 11 Desember: [Perpanjangan] Jatuh Tempo Obligasi Dibahas",
-  "deck": "RUPO pertama Obligasi Berkelanjutan III Tahap III ADHI digelar 11 Desember, membahas pengesampingan pembayaran utang jatuh tempo serta perubahan bunga dan tenor.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "obligasi",
-   "RUPO",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_ADHI_E019_4ef79d70-9044-46f0-9cf9-ba407a590211-20261127161853.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "srtg-edwin-soeryadjaya-tambah-453-900-saham-hak-suara-36-16",
-  "category": "Aksi Korporasi",
-  "title": "SRTG: Edwin Soeryadjaya [Tambah] 453.900 Saham, Hak Suara 36,16%",
-  "deck": "Komisaris SRTG Edwin Soeryadjaya menambah 453.900 saham lewat dua transaksi pembelian tidak langsung pada 25-26 November 2026, menaikkan hak suaranya ke 36,1558%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SRTG",
-   "Edwin Soeryadjaya",
-   "kepemilikan saham",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3553-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dagang-ri-uea-tembus-us-5-1-miliar-naik-14-persen",
-  "category": "Global",
-  "title": "Dagang RI-UEA Tembus US$5,1 Miliar, [Naik] 14 Persen",
-  "deck": "Di usia 50 tahun hubungan diplomatik, nilai dagang Indonesia-UEA naik ditopang perjanjian dagang CEPA, sementara investasi UEA ke Indonesia masih tergolong kecil.",
-  "date": "27 November 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
-  "tags": [
-   "Indonesia-UEA",
-   "CEPA",
-   "Perdagangan Bilateral",
-   "Investasi Asing"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7256/pemerintah-jaga-kemitraan-dinamis-dengan-uni-emirat-arab-untuk-tingkatkan-kemakmuran-masyarakat-kedua-negara",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "gold-trimegah-sekuritas-jual-65-64-juta-saham-suara-jadi-0",
-  "category": "Aksi Korporasi",
-  "title": "GOLD: Trimegah Sekuritas [Jual] 65,64 Juta Saham, Suara Jadi 0%",
-  "deck": "Trimegah Sekuritas melepas seluruh 65,64 juta saham GOLD yang dimilikinya pada 24 November 2026, menghapus statusnya sebagai pemegang saham di atas 5 persen.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GOLD",
-   "Trimegah Sekuritas",
-   "kepemilikan saham",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-3163-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmjs-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "PMJS: Dematerialisasi Saham Warkat, [Tenggat] Konversi 6 Mei 2030",
-  "deck": "PMJS mewajibkan pemegang saham berbentuk fisik (warkat) mengonversi ke saham elektronik lewat BAE Sharestar Indonesia, paling lambat 6 Mei 2030.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PMJS",
-   "dematerialisasi saham",
-   "Sharestar Indonesia",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_PMJS_E019_7011a239-c378-4a5b-a202-4e6d35d608b4-20261127154545.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "aspr-jawab-bursa-soal-volatilitas-tak-ada-aksi-korporasi",
-  "category": "Aksi Korporasi",
-  "title": "ASPR Jawab Bursa soal Volatilitas: Tak Ada [Aksi Korporasi]",
-  "deck": "PT Asia Pramulia Tbk (ASPR) menyatakan tidak ada informasi material atau rencana korporasi di balik volatilitas sahamnya, menanggapi surat Bursa tertanggal 24 November 2026.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASPR",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_ASPR_E023A_85a4ef42-ceb1-484c-9899-e214377cc6ab-20261127150317.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "folk-sumber-garam-pratama-jual-82-5-juta-saham-suara-ke-11",
-  "category": "Aksi Korporasi",
-  "title": "FOLK: Sumber Garam Pratama [Jual] 82,5 Juta Saham, Suara ke 11%",
-  "deck": "Sumber Garam Pratama menjual 82,5 juta saham FOLK secara tidak langsung pada 24 November 2026 seharga Rp101 per saham, hak suaranya turun dari 13,02 persen menjadi 11,00 persen.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FOLK",
-   "Multi Garam Utama",
-   "kepemilikan saham",
-   "divestasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-9886-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kkgi-kuartal-iii-2026-laba-bersih-naik-ke-us-11-6-juta-laba",
-  "category": "Aksi Korporasi",
-  "title": "KKGI Kuartal III 2026: Laba Bersih Naik ke US$11,6 Juta [Laba]",
-  "deck": "Laba bersih sembilan bulan 2026 naik hampir 14 kali lipat jadi US$11,61 juta, ditopang efisiensi biaya pokok dan arus kas operasi yang berbalik positif.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KKGI",
-   "Resource Alam Indonesia",
-   "laporan keuangan",
-   "laba bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-42b6bfd6-a3b1-45a1-8e48-9c493f20f891-1/FinancialStatement-2026-III-KKGI.pdf",
   "sourceLabel": "IDX"
  }
 ];

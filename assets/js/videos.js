@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "E8EwHEWotUk",
+  "title": "Presiden Prabowo Resmikan Pabrik Sampah Jadi Energi Listrik",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik pengolahan sampah menjadi energi listrik saat kunjungan kerja ke Sumatra Selatan, Senin (7/12/2026).",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menyangkut diversifikasi sumber energi dari limbah, yang berpotensi membuka peluang investasi di sektor energi terbarukan daerah.",
+  "terbit": "2026-11-27T10:14:23+00:00"
+ },
+ {
   "id": "OttXfr8F7ZU",
   "title": "Blokade AS Bikin Iran Terancam Kehilangan Pendapatan Minyak",
   "category": "Energi",

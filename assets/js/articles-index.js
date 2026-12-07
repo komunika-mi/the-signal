@@ -5,6 +5,71 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
+  "category": "Bisnis",
+  "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
+  "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/warung-makan.jpg",
+  "tags": [
+   "MBG",
+   "KPPU",
+   "Balikpapan",
+   "HET"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-rantai-pasok-dan-kemitraan-program-mbg-di-balikpapan",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "tpid-sumut-siapkan-lima-langkah-jaga-harga-pangan-nataru",
+  "category": "Makroekonomi",
+  "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
+  "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Inflasi",
+   "Sumatera Utara",
+   "TPID",
+   "Digitalisasi Daerah"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7288/sinergi-tpid-tp2dd-se-sumatera-utara-menjaga-stabilitas-harga-menjelang-hbkn-serta-mendorong-perluasan-digitalisasi-pemerintah-daerah",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "uang-primer-adjusted-ri-melambat-ke-4-3-pada-november",
+  "category": "Moneter",
+  "title": "Uang Primer Adjusted RI Melambat ke [4,3%] pada November",
+  "deck": "Pertumbuhan uang primer adjusted Bank Indonesia melambat jadi 4,3 persen pada November 2026, dari 7,0 persen bulan sebelumnya, dengan nilai Rp2.227,5 triliun.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/ruang-dealing.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "uang primer",
+   "likuiditas",
+   "moneter"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826526.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar",
+  "category": "BUMN",
+  "title": "PNM Raih Penghargaan Reputasi ASEAN Lewat Program [Mekaar]",
+  "deck": "PNM meraih penghargaan ASEAN Corporate Reputation Leadership 2026 atas konsistensi menjalankan program pemberdayaan perempuan prasejahtera, Mekaar.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar.jpg",
+  "imageV": "mxd00qjb",
+  "tags": [
+   "PNM",
+   "Mekaar",
+   "APCR 2026",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482378-pnm-raih-penghargaan-asean-corporate-reputation-leadership-apcr-2026"
+ },
+ {
   "slug": "plan-direksi-antonyo-jual-2-8-juta-saham-via-repo-suara-ke-0-36",
   "category": "Aksi Korporasi",
   "title": "PLAN: Direksi Antonyo [Jual] 2,8 Juta Saham via Repo, Suara ke 0,36%",
@@ -19,6 +84,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4427-00.pdf-0.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jaringan-telkom-di-papua-pulih-bertahap-dua-titik-menyusul",
+  "category": "BUMN",
+  "title": "Jaringan Telkom di Papua [Pulih] Bertahap, Dua Titik Menyusul",
+  "deck": "BTS Telkomsel di Jayapura, Maybrat, dan Timika sudah normal, sementara Sorong dan Manokwari ditargetkan pulih 7-8 Desember 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/jaringan-telkom-di-papua-pulih-bertahap-dua-titik-menyusul.jpg",
+  "imageV": "mxd00qx7",
+  "tags": [
+   "Telkom",
+   "Papua",
+   "Telkomsel",
+   "IndiHome"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482373-layanan-berangsur-pulih-telkomgroup-kebut-pemulihan-jaringan-terdampak-di-papua"
  },
  {
   "slug": "atla-direksi-yophi-iswanto-jual-34-9-juta-saham-suara-16-37",
@@ -147,6 +229,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MENN_E023A_bbfb676c-d47c-48ff-8a40-92a193b586ba-20261207120633.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "petani-malang-genjot-panen-ke-18-kali-setahun",
+  "category": "UMKM",
+  "title": "Petani Malang Genjot Panen ke [18] Kali Setahun",
+  "deck": "Program TAMENG binaan Petrokimia Gresik di Desa Tawangargo, Malang, mendorong petani panen hingga 18 kali setahun dan hemat air 65 persen, menarik perhatian tim Ketahanan Pangan.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/petani-malang-genjot-panen-ke-18-kali-setahun.jpg",
+  "imageV": "mxd00rab",
+  "tags": [
+   "petani",
+   "TAMENG",
+   "Petrokimia Gresik",
+   "Malang"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482358-tameng-binaan-petrokimia-gresik-dorong-kemandirian-petani"
+ },
+ {
+  "slug": "transaksi-valas-bali-tembus-rp6-26-triliun",
+  "category": "Moneter",
+  "title": "Transaksi [Valas] Bali Tembus Rp6,26 Triliun",
+  "deck": "Penukaran uang asing di money changer Bali capai Rp6,26 triliun pada triwulan I-2026, turun 4,43 persen akibat gangguan penerbangan turis dari Timur Tengah.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/transaksi-valas-bali-tembus-rp6-26-triliun.jpg",
+  "imageV": "mxd00rmp",
+  "tags": [
+   "valas",
+   "bank indonesia",
+   "wisatawan",
+   "bali"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482357-transaksi-penukaran-mata-uang-asing-di-bali-tembus-rp626-triliun"
  },
  {
   "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
@@ -2397,7 +2513,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -2869,7 +2985,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -3729,7 +3845,7 @@ var ARTICLES = [
   "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
   "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "Neraca Dagang",
    "Ekspor Impor",
@@ -3745,7 +3861,7 @@ var ARTICLES = [
   "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
   "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "Inflasi",
    "Bank Indonesia",
@@ -4006,7 +4122,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -4022,7 +4138,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -4038,7 +4154,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -4375,7 +4491,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -4391,7 +4507,7 @@ var ARTICLES = [
   "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
   "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
   "date": "1 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "bps",
    "kereta api",
@@ -4407,7 +4523,7 @@ var ARTICLES = [
   "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
   "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "ekspor",
    "bps",
@@ -4423,7 +4539,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -4647,7 +4763,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -4663,7 +4779,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -6000,7 +6116,7 @@ var ARTICLES = [
   "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
   "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
   "date": "28 November 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6049,7 +6165,7 @@ var ARTICLES = [
   "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
   "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
   "date": "28 November 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "IEU-CEPA",
    "Tarif AS",
@@ -6400,118 +6516,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_CBDK_E019_596a1a89-f04c-476c-9dce-1df8589f01c4-20261127170643.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nsss-samuel-sekuritas-tambah-315-9-juta-saham-hak-suara-46-21",
-  "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas Jual 121,65 Juta Saham, Hak Suara Jadi 45,07%",
-  "deck": "Dokumen susulan menunjukkan Samuel Sekuritas Indonesia menjual bersih 121,65 juta saham NSSS pada 3 Desember 2026, memangkas hak suaranya ke 45,07% sebelum naik lagi jadi 45,34% sehari berikutnya.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NSSS",
-   "Samuel Sekuritas Indonesia",
-   "laporan kepemilikan",
-   "repo saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8131-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-bbcazpcz6a-ch7a-tidak-disesuaikan-imbas-dividen-bbca",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP BBCAZPCZ6A-CH7A: [Tidak Disesuaikan] Imbas Dividen BBCA",
-  "deck": "Maybank Sekuritas (ZP) memastikan tidak ada penyesuaian syarat dan ketentuan untuk waran terstruktur BBCAZPCZ6A dan BBCAZPCH7A terkait dividen tunai PT Bank Central Asia Tbk.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "Maybank Sekuritas",
-   "waran terstruktur",
-   "BBCA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_ZP_E019_56d0b55f-f951-4b4b-b09d-29d3436cfecc-20261127170224.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rlco-samuel-sekuritas-tambah-24-6-juta-saham-suara-13-50",
-  "category": "Aksi Korporasi",
-  "title": "RLCO: Samuel Sekuritas Jual 29 Juta Saham, Suara Akhir 14,49%",
-  "deck": "Samuel Sekuritas mencairkan 29,04 juta saham repo RLCO pada 3 Desember senilai Rp2.680 per saham, hak suara turun ke 14,17% sebelum naik lagi ke 14,49% pada 4 Desember.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RLCO",
-   "laporan kepemilikan",
-   "repo saham",
-   "Samuel Sekuritas Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-8328-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "relf-komisaris-sadat-tambah-57-29-juta-saham-jadi-3-34",
-  "category": "Aksi Korporasi",
-  "title": "RELF: Komisaris Sadat [Tambah] 57,29 Juta Saham, Jadi 3,34%",
-  "deck": "Komisaris RELF Achmad Machlus Sadat membeli 57,29 juta saham secara tidak langsung pada 23-25 November 2026, hak suaranya naik dari 2,34% menjadi 3,34%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RELF",
-   "kepemilikan saham",
-   "komisaris",
-   "insider buying"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0304-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "idea-komisaris-yukki-tambah-6-18-juta-saham-suara-jadi-1-08",
-  "category": "Aksi Korporasi",
-  "title": "IDEA: Komisaris Yukki [Tambah] 6,18 Juta Saham, Suara jadi 1,08%",
-  "deck": "Komisaris IDEA, Yukki Nugrahawan Hanafi, membeli 6,18 juta saham tambahan pada 16-26 November 2026, menaikkan hak suaranya dari 0,50% menjadi 1,08%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IDEA",
-   "laporan kepemilikan",
-   "komisaris",
-   "Yukki Nugrahawan Hanafi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-1742-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-tak-disesuaikan-usai-bbca-bagi-dividen-rp35",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR [Tak Disesuaikan] usai BBCA Bagi Dividen Rp35",
-  "deck": "RHB Sekuritas Indonesia (DR) menyatakan tidak ada penyesuaian syarat waran terstruktur BBCADRCH7A menyusul pembagian dividen tunai BBCA.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "waran terstruktur",
-   "BBCA",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_DR_E019_b54303de-4b9b-4148-89b2-3874ebeb46aa-20261127164439.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "arko-direksi-aldo-henry-beli-740-700-saham-suara-ke-0-51",
-  "category": "Aksi Korporasi",
-  "title": "ARKO: Direksi Aldo Henry [Beli] 740.700 Saham, Suara ke 0,51%",
-  "deck": "Direksi Arkora Hydro Aldo Henry Artoko menambah 740.700 saham ARKO senilai sekitar Rp904,4 juta pada 26 November 2026, hak suaranya naik ke 0,51%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "Arkora Hydro",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-0515-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

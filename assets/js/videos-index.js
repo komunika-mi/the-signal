@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "E8EwHEWotUk",
+  "title": "Presiden Prabowo Resmikan Pabrik Sampah Jadi Energi Listrik",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik pengolahan sampah menjadi energi listrik saat kunjungan kerja ke Sumatra Selatan, Senin (7/12/2026).",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menyangkut diversifikasi sumber energi dari limbah, yang berpotensi membuka peluang investasi di sektor energi terbarukan daerah."
+ },
+ {
   "id": "OttXfr8F7ZU",
   "title": "Blokade AS Bikin Iran Terancam Kehilangan Pendapatan Minyak",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Elon Musk menjanjikan setiap anak di Amerika Serikat akan menerima dua lembar saham SpaceX. Pengumuman itu disampaikan lewat platform X pada Rabu, seperti dilaporkan Reuters.",
   "takeaway": "Rencana pembagian saham oleh pendiri perusahaan swasta sebesar SpaceX relevan bagi pembaca ekonomi karena menyangkut struktur kepemilikan dan valuasi perusahaan tersebut."
- },
- {
-  "id": "3VEkJbT_kY0",
-  "title": "Menteri Pertanian Tinjau Panen Beras Basmati di Bekasi",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Menteri Pertanian Andi Amran Sulaiman meninjau langsung panen komoditas beras basmati di Kabupaten Bekasi, Jawa Barat, sebagai bagian dari pemantauan produksi pangan dalam negeri.",
-  "takeaway": "Panen komoditas pangan seperti beras berkaitan erat dengan ketahanan pangan dan stabilitas harga yang relevan bagi pembaca ekonomi."
  }
 ];

@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
+  "deck": "Materi Public Expose 2026 AGII menunjukkan laba bersih 9M26 naik 79 persen ke Rp114,3 miliar, didorong efisiensi biaya dan penurunan utang.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T09:54:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E003_d192a39c-ac0d-4af9-87c4-b592af36dfb3-20261207095420.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGII",
+  "tags": [
+   "AGII",
+   "Samator Indo Gas",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Samator Indo Gas Tbk (AGII) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia menjelang pelaksanaan acara pada 10 Desember 2026. Surat pengantar ditandatangani Imelda Harsono selaku Wakil Direktur Utama dan Sekretaris Perusahaan, merujuk pada pemberitahuan rencana acara yang sebelumnya disampaikan pada 26 November 2026.",
+   "Dalam materi tersebut, AGII melaporkan pendapatan sembilan bulan pertama 2026 (9M26) sebesar Rp2,4 triliun, naik 7,5 persen dibanding periode sama tahun sebelumnya yang Rp2.211,2 miliar. Laba kotor naik 11,2 persen menjadi Rp1.129,9 miliar dan EBITDA naik 10,7 persen menjadi Rp709,4 miliar, dengan margin EBITDA 29,9 persen atau naik 87 basis poin. Laba bersih melonjak 79 persen dari Rp63,9 miliar menjadi Rp114,3 miliar, sementara return on equity (ROE) naik 167 basis poin menjadi 3,8 persen. Perseroan menyebut tiga pendorong utama: kenaikan volume penjualan di semua sektor, efisiensi utilisasi pabrik, serta penurunan beban bunga lewat pengurangan utang.",
+   "Dari sisi arus kas, arus kas operasional 9M26 tercatat Rp347,2 miliar, naik 6,3 persen dari Rp326,7 miliar pada 9M25. Arus kas untuk investasi tercatat negatif Rp184,1 miliar, mengecil dibanding negatif Rp317,6 miliar sebelumnya, sedangkan arus kas pendanaan negatif Rp227,5 miliar yang mengindikasikan pembayaran utang. Total aset AGII per 9M26 tercatat Rp8,4 triliun dan total ekuitas Rp3,9 triliun, dengan rasio utang bersih terhadap EBITDA turun menjadi 3,45 kali dari 3,95 kali pada 9M25. Secara operasional, volume produksi naik 2,3 persen, rasio pembaruan kontrak pelanggan mencapai 98 persen, dan cakupan telemetri aset sekitar 68 persen. Untuk 2027, manajemen memaparkan rencana memperdalam penetrasi pasar, mengoptimalkan efisiensi produksi, mendorong produk bermargin tinggi seperti gas campuran dan gas khusus, serta mempercepat digitalisasi proses inti."
+  ],
+  "fotoAdegan": "Industrial gas cylinders stacked on pallets in a factory yard, a worker in safety vest checking valves, daylight.",
+  "takeaway": "Laporan ini condong positif bagi AGII karena hampir semua indikator utama bergerak searah membaik: penjualan, laba, dan margin naik, sementara beban utang turun. Pos yang tersentuh adalah laba bersih, yang melonjak karena volume penjualan naik dan beban bunga mengecil, serta rasio utang bersih terhadap EBITDA, yakni perbandingan utang perusahaan setelah dikurangi kas dengan laba operasionalnya, yang turun dari 3,95 kali ke 3,45 kali, artinya perusahaan makin tidak bergantung pada pinjaman untuk menopang bisnisnya. Arus kas operasional yang naik ke Rp347,2 miliar juga menunjukkan bisnis inti makin mampu menghasilkan uang tunai, bukan sekadar laba di atas kertas. Yang perlu dipantau berikutnya adalah apakah tren penurunan utang dan perbaikan margin ini berlanjut di laporan keuangan tahunan penuh 2026, serta bagaimana rencana 2027 soal diversifikasi produk bermargin tinggi dan digitalisasi benar-benar dieksekusi setelah sesi tanya jawab pada pelaksanaan Public Expose 10 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 AGII"
+   }
+  ]
+ },
+ {
   "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
   "category": "Aksi Korporasi",
   "title": "PRDL [Klarifikasi]: Tak Ada Info Material di Balik Lonjakan Saham",
@@ -24365,8 +24399,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mari-29-desember-dps-pemegang-saham-dicatat-4-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MARI 29 Desember: [DPS] Pemegang Saham Dicatat 4 Desember",
-  "deck": "PT Mahaka Radio Integra Tbk (MARI) menjadwalkan RUPSLB elektronik pada 29 Desember 2026, dengan pemegang saham berhak hadir dicatat per 4 Desember 2026.",
+  "title": "RUPSLB MARI 29 Desember: [Transaksi Material] Jadi Agenda Utama",
+  "deck": "PT Mahaka Radio Integra Tbk (MARI) menerbitkan pemanggilan RUPSLB 29 Desember 2026, mengungkap agenda persetujuan transaksi material dan perubahan anggaran dasar untuk penyesuaian KBLI 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T10:09:16",
@@ -24376,16 +24410,16 @@ var ARTICLES = [
   "tags": [
    "MARI",
    "RUPSLB",
-   "Mahaka Radio Integra",
-   "Rapat Umum Pemegang Saham"
+   "Transaksi Material",
+   "Mahaka Radio Integra"
   ],
   "body": [
-   "PT Mahaka Radio Integra Tbk. (MARI) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 29 Desember 2026 pukul 10.30 WIB. Rapat akan digelar secara elektronik melalui sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia, sesuai POJK 14/2025 tentang pelaksanaan RUPS secara elektronik. Pengumuman ditandatangani oleh Donny Kurniawan Chandra selaku Director & Corporate Secretary pada 20 November 2026.",
-   "Perseroan menetapkan bahwa pemegang saham yang berhak hadir atau diwakili dalam RUPSLB adalah mereka yang namanya tercatat sah di Daftar Pemegang Saham (DPS) Perseroan pada Jumat, 4 Desember 2026 pukul 16.00 WIB, atau kuasa mereka yang sah. Surat pemanggilan resmi yang memuat agenda rapat baru akan diumumkan melalui situs web Perseroan, situs IDX, dan eASY.KSEI pada Senin, 7 Desember 2026, sehingga agenda RUPSLB belum terungkap dalam dokumen ini.",
-   "Perseroan juga menyediakan fasilitas pemberian kuasa elektronik (e-Proxy) melalui eASY.KSEI dengan menunjuk PT Adimitra Jasa Korpora, Biro Administrasi Efek Perseroan, sebagai perwakilan independen penerima kuasa. Fasilitas ini bisa digunakan pemegang saham sejak tanggal pemanggilan hingga 28 Desember 2026, sehari sebelum RUPSLB berlangsung. Berdasarkan anggaran dasar, pemegang saham yang mewakili minimal 1/20 dari total saham berhak suara dapat mengusulkan mata acara RUPSLB secara tertulis kepada Direksi, paling lambat 7 hari sebelum tanggal pemanggilan."
+   "PT Mahaka Radio Integra Tbk. (MARI) menerbitkan surat pemanggilan resmi untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 7 Desember 2026, yang akhirnya mengungkap dua agenda yang akan dibahas pada 29 Desember 2026. Agenda pertama adalah persetujuan rencana transaksi material, yang menurut penjelasan resmi Perseroan tergolong transaksi dengan nilai lebih dari 10 persen dari total aset perusahaan terbuka yang memiliki ekuitas negatif, mengacu pada Peraturan OJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Agenda kedua adalah perubahan Pasal 3 Anggaran Dasar Perseroan untuk menyesuaikan klasifikasi usaha dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, yang menurut Perseroan bersifat administratif dan bukan perubahan kegiatan usaha. Surat pemanggilan belum merinci nilai transaksi, pihak lawan, maupun objek transaksi material tersebut.",
+   "RUPSLB tetap dijadwalkan pada Selasa, 29 Desember 2026 pukul 10.30 WIB, digelar secara elektronik melalui sistem Electronic General Meeting System KSEI (eASY.KSEI), dengan koordinasi penyelenggara di kantor Perseroan, Menara Imperium Lantai P7, dan tempat pelaksanaan rapat di Menara Imperium Lantai 31, Jakarta. Pemegang saham atau kuasanya wajib menyampaikan deklarasi kehadiran, surat kuasa, dan pilihan suara melalui aplikasi eASY.KSEI paling lambat Senin, 28 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat berlangsung. Perseroan tidak mengirimkan undangan tersendiri kepada pemegang saham, sehingga iklan pemanggilan ini berlaku sebagai undangan resmi, dan materi lengkap RUPSLB dapat diunduh pemegang saham melalui situs web Perseroan.",
+   "Rencana penyelenggaraan RUPSLB ini pertama kali diumumkan Perseroan pada 20 November 2026. Pemegang saham yang berhak hadir atau diwakili dalam rapat ini adalah mereka yang tercatat dalam Daftar Pemegang Saham (DPS) Perseroan pada Jumat, 4 Desember 2026 pukul 16.00 WIB. Saat pengumuman awal itu, agenda RUPSLB belum diketahui publik dan baru terungkap melalui surat pemanggilan resmi ini."
   ],
   "fotoAdegan": "Empty radio broadcasting studio with microphones and a mixing console under soft morning light in Jakarta.",
-  "takeaway": "Pengumuman ini netral bagi investor karena isinya sebatas jadwal rapat, belum memuat agenda atau keputusan apa pun yang bisa mengubah kondisi keuangan perusahaan. Dampak sesungguhnya baru akan terlihat setelah surat pemanggilan resmi terbit dan mengungkap agenda, sebab agenda itulah yang menentukan apakah nanti ada perubahan jumlah saham beredar, pembagian dividen, atau pergantian pengurus yang bisa memengaruhi laba per saham dan struktur modal perusahaan. Batas waktu 4 Desember 2026 pukul 16.00 WIB penting karena hanya pemegang saham yang tercatat sampai saat itu yang punya hak suara dalam rapat ini. Yang perlu dipantau berikutnya adalah pemanggilan resmi RUPSLB pada 7 Desember 2026, yang akan mengungkap agenda sebenarnya, serta pelaksanaan RUPSLB itu sendiri pada 29 Desember 2026.",
+  "takeaway": "Pemanggilan ini netral bagi investor MARI, sebab baru mengungkap agenda RUPSLB tanpa memberi nilai transaksi, pihak lawan, atau dampak keuangan konkret yang bisa langsung dinilai. Pos yang tersentuh adalah ekuitas, karena penjelasan resmi menyebut transaksi ini masuk kategori transaksi material untuk perusahaan dengan ekuitas negatif, artinya nilai utang dan kewajiban perusahaan melebihi nilai asetnya, sehingga pelaku pasar perlu mencermati apakah transaksi ini memperbaiki atau justru menambah beban struktur modal Perseroan begitu rinciannya terbuka. Yang perlu dipantau berikutnya adalah batas akhir pengajuan kehadiran, kuasa, dan suara elektronik pada 28 Desember 2026 pukul 12.00 WIB, serta keputusan resmi dalam RUPSLB pada 29 Desember 2026 saat pemegang saham menentukan nasib transaksi material dan perubahan anggaran dasar tersebut.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
@@ -24395,10 +24429,23 @@ var ARTICLES = [
     "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
    },
    {
+    "tanggal": "2026-12-28",
+    "acara": "Batas akhir deklarasi kehadiran, kuasa, dan suara via eASY.KSEI pukul 12.00 WIB"
+   },
+   {
     "tanggal": "2026-12-29",
-    "acara": "RUPSLB MARI diselenggarakan secara elektronik"
+    "acara": "RUPSLB MARI membahas transaksi material dan perubahan anggaran dasar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T09:23:14",
+    "ringkas": "Agenda RUPSLB MARI 29 Desember terungkap: persetujuan transaksi material dan perubahan anggaran dasar untuk KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MARI_E002_3781cd3a-f198-4619-a6c1-29f0c5b0721a-20261207092315.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-07T09:23:14"
  },
  {
   "slug": "public-expose-bfin-26-november-laba-bersih-9m26-naik-12-5",
@@ -24447,8 +24494,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-bima-dijadwalkan-29-desember-agenda-diumumkan-7-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BIMA Dijadwalkan 29 Desember: [Agenda] Diumumkan 7 Desember",
-  "deck": "RUPSLB Primarindo (BIMA) digelar 29 Desember 2026, DPS dicatat 4 Desember, agenda resmi baru diumumkan 7 Desember 2026.",
+  "title": "RUPSLB BIMA 29 Desember: Agenda Diumumkan, Dirut-Wadirut [Mundur]",
+  "deck": "Panggilan resmi RUPSLB BIMA 29 Desember terbit 7 Desember: agenda memuat pengunduran diri Dirut-Wadirut, perubahan Anggaran Dasar, dan pelunasan utang ke PPA dan BPJS Ketenagakerjaan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T09:30:22",
@@ -24458,33 +24505,48 @@ var ARTICLES = [
   "tags": [
    "BIMA",
    "RUPSLB",
-   "Primarindo Asia Infrastructure",
-   "pasar modal"
+   "Pergantian Direksi",
+   "Primarindo"
   ],
   "body": [
-   "PT Primarindo Asia Infrastructure Tbk (BIMA) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 29 Desember 2026 pukul 11.00 WIB, di Hotel Gren Alia Cikini, Jalan Cikini Raya No. 46, Jakarta Pusat. Perseroan menetapkan Daftar Pemegang Saham (DPS) yang berhak hadir atau diwakili dalam rapat tersebut pada 4 Desember 2026 pukul 16.00 WIB, artinya hanya investor yang namanya tercatat sebagai pemegang saham pada tanggal itu yang punya hak suara di RUPSLB.",
-   "Panggilan resmi RUPSLB beserta mata acara atau agendanya belum diumumkan dalam dokumen ini. Perseroan menyebut panggilan resmi itu baru akan ditayangkan melalui situs penyedia e-RUPS, situs web Bursa Efek Indonesia, dan situs web Perseroan pada 7 Desember 2026. Pemegang saham yang ingin mengusulkan mata acara rapat dipersilakan menyampaikannya secara tertulis kepada Direksi, dengan tenggat paling lambat tujuh hari sebelum panggilan resmi tersebut diterbitkan.",
-   "Pemberitahuan kepada pemegang saham ditandatangani oleh Corporate Secretary Mohamad Al Hadi, sementara surat resmi ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia disampaikan oleh Direktur Yati Nurhayati. Penyampaian ini merupakan kewajiban keterbukaan informasi sesuai Peraturan OJK No. 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka."
+   "PT Primarindo Asia Infrastructure Tbk (BIMA) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 7 Desember 2026, lengkap dengan empat mata acara. Agenda pertama adalah perubahan dan pengangkatan direksi menyusul pengunduran diri Direktur Utama Bambang Setiyono dan Wakil Direktur Utama David Jahja, yang suratnya diterima perseroan pada 3 November 2026. Agenda lain adalah perubahan Pasal 11 Anggaran Dasar soal sebutan jabatan direksi, penyesuaian Pasal 3 Anggaran Dasar agar sesuai klasifikasi usaha baru dari Badan Pusat Statistik (KBLI 2025), serta persetujuan penggunaan sebagian dana hasil penjualan tanah dan bangunan perseroan untuk melunasi utang kepada PT Perusahaan Pengelola Aset (PPA) dan BPJS Ketenagakerjaan.",
+   "RUPSLB tetap digelar sesuai jadwal yang sudah diumumkan sebelumnya, yaitu Selasa, 29 Desember 2026 pukul 11.00 WIB di Hotel Gren Alia Cikini, Jalan Cikini Raya No. 46, Jakarta Pusat. Hanya pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada 4 Desember 2026 pukul 16.00 WIB yang berhak hadir atau memberi suara.",
+   "Soal pelunasan utang, dana yang akan dipakai berasal dari penjualan tanah dan bangunan yang sudah disetujui pemegang saham dalam RUPSLB sebelumnya pada 18 Desember 2024. Perseroan kini meminta persetujuan tambahan untuk memakai sebagian dana itu melunasi kewajiban ke PPA dan BPJS Ketenagakerjaan, bukan transaksi aset baru.",
+   "Perseroan mengatur mekanisme kehadiran lewat fasilitas elektronik eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Batas deklarasi kehadiran dan pemberian suara elektronik (e-Proxy/e-Voting) adalah Senin, 28 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat. Pemegang saham yang belum mendeklarasikan kehadiran sampai batas itu wajib registrasi ulang pada hari rapat, 29 Desember 2026, antara pukul 09.30 dan 10.30 WIB.",
+   "Panggilan ini ditandatangani oleh Direksi Primarindo, dengan surat resmi ke Bursa Efek Indonesia dan Otoritas Jasa Keuangan disampaikan oleh Direktur Yati Nurhayati, sebagai pemenuhan kewajiban keterbukaan informasi sesuai Peraturan OJK No. 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka."
   ],
   "fotoAdegan": "Empty hotel ballroom with rows of white chairs facing a small stage, set up for a formal meeting, soft morning light",
-  "takeaway": "Pengumuman ini netral bagi Primarindo karena isinya baru sebatas jadwal rapat, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap bisnis perseroan. Begitu agenda terbuka lewat panggilan resmi nanti, pelaku pasar biasanya mengecek apakah mata acaranya menyentuh pos seperti ekuitas atau jumlah saham beredar, misalnya kalau RUPSLB membahas penambahan modal atau penerbitan saham baru, karena hal semacam itu langsung memengaruhi porsi kepemilikan dan laba per saham pemegang lama. Untuk RUPSLB kali ini dokumennya sama sekali belum menyebut agenda, sehingga penilaian seperti itu belum bisa dilakukan. Yang perlu dipantau berikutnya adalah panggilan resmi RUPSLB beserta mata acaranya yang dijadwalkan terbit 7 Desember 2026, lalu pelaksanaan rapatnya sendiri pada 29 Desember 2026.",
+  "takeaway": "Perkembangan ini kami nilai netral bagi Primarindo: pergantian Direktur Utama dan Wakil Direktur Utama bersifat administratif menyusul pengunduran diri sukarela keduanya, bukan tanda masalah operasional, sementara rencana melunasi utang ke PPA dan BPJS Ketenagakerjaan dari dana penjualan aset justru mengurangi beban kewajiban perseroan. Pos yang tersentuh adalah struktur kepemimpinan dan sisi utang di laporan keuangan, karena utang yang berkurang berarti beban bunga ke depan ikut mengecil, sementara kekosongan di kursi Direktur Utama dan Wakil Direktur Utama perlu segera diisi, sebab Anggaran Dasar mewajibkan jumlah direksi minimal dua orang agar pengunduran diri lama resmi berlaku. Pelaku pasar akan mencermati siapa nama pengganti yang diajukan dalam rapat, karena susunan pimpinan baru ikut menentukan arah perseroan selanjutnya. Yang perlu dipantau berikutnya adalah hasil keputusan RUPSLB pada 29 Desember 2026 soal susunan direksi dan realisasi pelunasan utang ke PPA serta BPJS Ketenagakerjaan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
     "tanggal": "2026-12-04",
-    "acara": "Pencatatan Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
+    "acara": "Pencatatan DPS yang berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-07",
     "acara": "Panggilan resmi RUPSLB beserta agenda diumumkan"
    },
    {
+    "tanggal": "2026-12-28",
+    "acara": "Batas deklarasi kehadiran dan e-Proxy di eASY.KSEI"
+   },
+   {
     "tanggal": "2026-12-29",
     "acara": "RUPSLB digelar di Hotel Gren Alia Cikini, Jakarta Pusat"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T09:41:24",
+    "ringkas": "Panggilan resmi RUPSLB BIMA terbit dengan agenda pengunduran diri Dirut-Wadirut dan pelunasan utang ke PPA-BPJS Ketenagakerjaan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BIMA_E002_ff0fb995-374f-4fea-8c65-1ba092cb4d56-20261207094130.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-07T09:41:24"
  },
  {
   "slug": "buyback-excl-rp1-triliun-pembelian-mulai-23-november-2026",

@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
+  "deck": "Materi Public Expose 2026 AGII menunjukkan laba bersih 9M26 naik 79 persen ke Rp114,3 miliar, didorong efisiensi biaya dan penurunan utang.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGII",
+   "Samator Indo Gas",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E003_d192a39c-ac0d-4af9-87c4-b592af36dfb3-20261207095420.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
   "category": "Aksi Korporasi",
   "title": "PRDL [Klarifikasi]: Tak Ada Info Material di Balik Lonjakan Saham",
@@ -6497,22 +6513,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_TRIN_E019_0e0027cd-64bb-4afb-b319-f53dc7301612-20261127142313.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-gelar-jambore-apresiasi-1-220-mantri-di-bali",
-  "category": "Perbankan",
-  "title": "BRI Gelar Jambore, [Apresiasi] 1.220 Mantri di Bali",
-  "deck": "BRI mengumpulkan 1.220 peserta dalam Jambore Mantri Nasional 2026 di Bali untuk mengapresiasi peran mantri mendampingi pelaku usaha mikro di seluruh Indonesia.",
-  "date": "27 November 2026",
-  "image": "assets/img/bri-gelar-jambore-apresiasi-1-220-mantri-di-bali.jpg",
-  "imageV": "mwyrlfhl",
-  "tags": [
-   "BRI",
-   "Mantri BRI",
-   "UMKM",
-   "Jambore Mantri 2026"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480630-bri-gelar-jambore-mantri-nasional-2026"
  }
 ];

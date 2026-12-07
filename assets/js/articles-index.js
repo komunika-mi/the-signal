@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
+  "deck": "Materi public expose POLY 10 Desember 2026 mengungkap tujuh gugatan PKPU dan satu permohonan pailit yang ditolak pengadilan, serta opini auditor tak memberikan pendapat atas laporan keuangan 2025.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POLY",
+   "Public Expose",
+   "PKPU",
+   "Asia Pacific Fibers"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_POLY_E003_26c63fa4-2151-4bfe-bbb6-2b469856ff66-20261207222306.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-satukan-12-layanan-persaingan-usaha-di-portal-setara",
   "category": "Bisnis",
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
@@ -37,6 +53,22 @@ var ARTICLES = [
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  },
  {
+  "slug": "public-expose-essa-10-des-laba-bersih-naik-140-jadi-us-51-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ESSA 10 Des: [Laba Bersih] Naik 140% jadi US$51 Juta",
+  "deck": "ESSA gelar Public Expose tahunan 10 Desember 2026. Laba bersih 9M26 melonjak 140% menjadi US$51 juta, dividen tunai naik ke Rp52 per saham.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ESSA",
+   "Public Expose",
+   "Laporan Keuangan",
+   "Dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ESSA_E003_72a319ef-7f4d-4476-91b6-77d0cbcd21d0-20261207220730.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-buka-idex-2026-hubungkan-desainer-muda-ke-industri",
   "category": "Industri",
   "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
@@ -51,6 +83,86 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-jembatani-talenta-muda-desain-dengan-dunia-industri",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] VKTR 2026: Penjualan EV Naik 91% YoY",
+  "deck": "VKTR merilis materi Public Expose Tahunan 2026: pendapatan penjualan EV naik 91% dan suku cadang naik 41% secara tahunan hingga kuartal III 2026.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VKTR",
+   "Public Expose Tahunan",
+   "kendaraan listrik",
+   "Bakrie Group"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VKTR_E003_854d4031-426b-4fb9-bf19-d49ba854b2ec-20261207214244.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ppgl-negosiasi-akuisisi-gagal-piutang-pemegang-saham-rp20-m",
+  "category": "Aksi Korporasi",
+  "title": "PPGL: Negosiasi Akuisisi [Gagal], Piutang Pemegang Saham Rp20 M",
+  "deck": "PPGL jelaskan kepada Bursa bahwa negosiasi akuisisi dua perusahaan gagal karena beda pendapat soal struktur dan pendanaan, sementara piutang Rp20 miliar dari divestasi JAYA belum lunas.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGL",
+   "akuisisi",
+   "piutang",
+   "freight forwarding"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_27f4047c-aa71-48d6-b0bc-9e038c7dabeb-20261207211248.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-ppgl-2-desember-saham-turun-9-87-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA PPGL 2 Desember: Saham Turun 9,87%, [Tak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta penjelasan atas lonjakan volume dan anjloknya harga saham PPGL pada 2 Desember 2026. Perseroan membantah ada informasi material yang belum diungkap.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGL",
+   "UMA",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_a78ae49c-776b-46c2-9d34-a328251a3992-20261207210533.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-dgns-revenue-9m26-naik-11-9-rugi-rp4-5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DGNS: Revenue 9M26 Naik 11,9%, [Rugi] Rp4,5 Miliar",
+  "deck": "DGNS merilis materi Public Expose tahunan: pendapatan 9M2026 naik 11,9 persen jadi Rp132,4 miliar, tapi perseroan rugi Rp4,5 miliar karena beban bunga naik 284 persen.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DGNS",
+   "Public Expose",
+   "Diagnos Laboratorium",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E003_428efc57-c4a7-4a36-ba77-78f15c31cc1f-20261207204134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inpc-rombak-komite-pemantau-risiko-dan-komite-audit-efektif-6-des",
+  "category": "Aksi Korporasi",
+  "title": "INPC: Rombak Komite Pemantau Risiko dan Komite Audit, [Efektif] 6 Des",
+  "deck": "Bank Artha Graha mengganti susunan Komite Pemantau Risiko dan Komite Audit lewat SK Direksi yang berlaku sejak 6 Desember 2026 hingga 5 Desember 2029.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INPC",
+   "Bank Artha Graha",
+   "Komite Pemantau Risiko",
+   "Komite Audit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INPC_E019_bfdd4fa3-ff38-4b8d-b385-0c27385c8a4a-20261207200649.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
@@ -130,6 +242,38 @@ var ARTICLES = [
    "Komisaris"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BFIN_E019_4062e58a-924c-4726-9be6-a792a06c709c-20261207172949.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dgns-jawab-bursa-soal-volatilitas-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "DGNS Jawab Bursa soal Volatilitas: [Tak Ada] Info Material Baru",
+  "deck": "Diagnos Laboratorium Utama (DGNS) menegaskan tak ada fakta material yang belum diungkap di balik volatilitas sahamnya, selain laporan kepemilikan yang sudah terbit 4 Desember.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DGNS",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E023A_06d7918c-b58b-405c-8294-2a8b5bde2dae-20261207172401.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pamg-jawab-bursa-rugi-rp2-56-miliar-utang-afiliasi-rp43-52-m",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: [Rugi] Rp2,56 Miliar, Utang Afiliasi Rp43,52 M",
+  "deck": "PAMG menjelaskan ke Bursa Efek Indonesia soal rugi Rp2,56 miliar, pendapatan turun 10,78%, dan utang ke pemegang saham mayoritas yang naik jadi Rp43,52 miliar.",
+  "date": "7 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PAMG",
+   "Bima Sakti Pertiwi",
+   "Mal Pekanbaru",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PAMG_E023A_4c37a6b7-26a8-4fb6-b420-5de90c0a3506-20261207171514.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5683,15 +5827,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-rlco-laba-9m-2026-naik-19-1-garap-fish-maw",
   "category": "Aksi Korporasi",
-  "title": "Public Expose RLCO: [Laba] 9M-2026 Naik 19,1%, Garap Fish Maw",
-  "deck": "RLCO paparkan laba 9M-2026 naik 19,1% jadi Rp24,09 miliar, rasio utang-ekuitas turun ke 1,50x, dan anak usaha baru Marinova mulai ekspor fish maw 2027.",
+  "title": "Public Expose RLCO: Laba 9M Naik 19,1% Meski [Rugi Kurs] Rp6,2 M",
+  "deck": "Public expose 3 Desember dihadiri 17 investor. RLCO ungkap laba 9M-2026 naik 19,1% meski ada rugi selisih kurs Rp6,20 miliar, dan direksi pastikan status HSC tak ganggu kinerja.",
   "date": "30 November 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "RLCO",
-   "public expose",
-   "sarang walet",
-   "fish maw"
+   "Public Expose",
+   "RHBN",
+   "HSC"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RLCO_E003_caeec45c-7546-46aa-9f6e-4b7ed70f37c8-20261130162835.pdf",
   "sourceLabel": "IDX"
@@ -6364,153 +6508,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/480923-mengapa-kawasan-industri-terintegrasi-jadi-kunci-ekspor-indonesia"
- },
- {
-  "slug": "airlangga-tarif-as-percepat-penyelesaian-ieu-cepa",
-  "category": "Global",
-  "title": "Airlangga: Tarif AS [Percepat] Penyelesaian IEU-CEPA",
-  "deck": "Menko Airlangga sebut tarif AS ikut mempercepat penyelesaian IEU-CEPA, sejalan dengan ratifikasi domestik sebelum fasilitas GSP Indonesia berakhir akhir tahun ini.",
-  "date": "28 November 2026",
-  "image": "assets/img/airlangga-tarif-as-percepat-penyelesaian-ieu-cepa.jpg",
-  "imageV": "mx0hn8c4",
-  "tags": [
-   "IEU-CEPA",
-   "Airlangga Hartarto",
-   "tarif AS",
-   "GSP Uni Eropa"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480861-menko-airlangga-sebut-kebijakan-tarif-as-dorong-percepatan-penyelesaian-ieu-cepa"
- },
- {
-  "slug": "ri-uni-eropa-kejar-tenggat-ieu-cepa-sebelum-gsp-berakhir",
-  "category": "Global",
-  "title": "RI-Uni Eropa Kejar Tenggat [IEU-CEPA] Sebelum GSP Berakhir",
-  "deck": "Pemerintah menargetkan kesepakatan dagang IEU-CEPA berlaku 1 Januari 2027, menyusul berakhirnya fasilitas tarif preferensi GSP akhir tahun ini, dengan target nilai dagang naik ke US$60 miliar dalam tiga tahun.",
-  "date": "28 November 2026",
-  "image": "assets/img/2-35-juta-umkm-binaan-pnm-naik-kelas-ke-bank-formal.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "GSP",
-   "Perdagangan"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7259/menko-airlangga-dinamika-perdagangan-global-perkuat-momentum-penyelesaian-ieu-cepa",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "harga-emas-antam-hari-ini-rp2-514-000-per-gram",
-  "category": "Bisnis",
-  "title": "Harga Emas Antam Hari Ini [Rp2.514.000] per Gram",
-  "deck": "Harga emas batangan Antam tercatat Rp2.514.000 per gram pada Sabtu (28/11), sementara harga buyback berada di Rp2.171.000 per gram.",
-  "date": "28 November 2026",
-  "image": "assets/img/harga-emas-antam-hari-ini-rp2-514-000-per-gram.jpg",
-  "imageV": "mx06m5m5",
-  "tags": [
-   "emas batangan",
-   "antam",
-   "harga emas",
-   "pajak emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/480816-harga-emas-antam-hari-ini-di-angka-rp2514000-per-gram"
- },
- {
-  "slug": "dividen-interim-avia-rp5-miliar-dari-dextone-lemindo",
-  "category": "Aksi Korporasi",
-  "title": "[Dividen Interim] AVIA Rp5 Miliar dari Dextone Lemindo",
-  "deck": "PT Avia Avian Tbk menerima dividen interim Rp5 miliar dari Dextone Lemindo, perusahaan asosiasi yang 16,67 persen sahamnya dimiliki AVIA.",
-  "date": "28 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AVIA",
-   "dividen interim",
-   "Dextone Lemindo",
-   "fakta material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261128_AVIA_E019_bfcda6b3-efe1-4d59-af69-7fbbe322d0d4-20261128094438.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemerintah-konsolidasi-5-kementerian-buka-jalan-bebas-tarif-ke-ue",
-  "category": "Global",
-  "title": "Pemerintah Konsolidasi 5 Kementerian, Buka Jalan [Bebas Tarif] ke UE",
-  "deck": "Kemenko Perekonomian mengonsolidasikan lima kementerian menyusul Perpres 98/2026, sembari mengamankan bebas tarif ekspor ke Uni Eropa dan pengecualian tarif AS untuk ribuan produk.",
-  "date": "28 November 2026",
-  "image": "assets/img/20-bank-syariah-temui-51-korporasi-bahas-pembiayaan-ekspansi.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Tarif AS",
-   "CPTPP",
-   "Perpres 98/2026"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7258/tindak-lanjuti-perpres-no-982026-menko-airlangga-konsolidasikan-lima-kementerian-percepat-transformasi-ekonomi-dan-perluas-akses-pasar-global",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "kemendag-gandeng-ui-latih-mahasiswa-jadi-eksportir",
-  "category": "UMKM",
-  "title": "Kemendag Gandeng UI Latih Mahasiswa Jadi [Eksportir]",
-  "deck": "Kemendag dan Universitas Indonesia menandatangani kerja sama Campuspreneur untuk mendampingi mahasiswa dan UMKM binaan kampus menembus pasar ekspor.",
-  "date": "28 November 2026",
-  "image": "assets/img/kemendag-gandeng-ui-latih-mahasiswa-jadi-eksportir.jpg",
-  "imageV": "mwz9q5iu",
-  "tags": [
-   "Kemendag",
-   "Universitas Indonesia",
-   "Campuspreneur",
-   "Ekspor UMKM"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/campuspreneur-kemendag-ajak-mahasiswa-ui-jadi-eksportir",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "obligasi-brpt-rp700-m-jatuh-tempo-delisting-bursa-30-november",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi BRPT Rp700 M Jatuh Tempo: [Delisting] Bursa 30 November",
-  "deck": "Obligasi BRPT03ACN2 senilai Rp700 miliar jatuh tempo dan dilunasi penuh 28 November 2026; perdagangannya di BEI berhenti mulai 30 November 2026.",
-  "date": "28 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRPT",
-   "obligasi",
-   "jatuh tempo obligasi",
-   "Barito Pacific"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261128_BRPT_B012_9abb17e5-c713-4a80-ba2b-6814f27c504a-20261128001938.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgik-gdk-alihkan-25-saham-ke-tokyu-construction-akuisisi",
-  "category": "Aksi Korporasi",
-  "title": "DGIK: Tokyu 25% Tak Wajibkan [Tender Offer], GDK Tetap Pengendali",
-  "deck": "Public Expose Tahunan DGIK 2 Desember memastikan Tokyu Construction 25% tak picu tender offer karena GDK tetap pengendali, dan menargetkan kontrak baru Rp2,1-2,3 triliun pada 2027.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGIK",
-   "Tokyu Construction",
-   "Tender Offer",
-   "Public Expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_DGIK_E003_d89a5fb0-0431-44aa-b048-a27e3b072f97-20261127233622.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "winr-pemenang-nusantara-internasional-jual-saham-suara-ke-37-83",
-  "category": "Aksi Korporasi",
-  "title": "WINR: Pemenang Nusantara Internasional [Jual] Saham, Suara ke 37,83%",
-  "deck": "Pemenang Nusantara Internasional melepas 66,4 juta saham WINR secara tidak langsung pada 25 November 2026 seharga Rp15 per saham, menurunkan hak suaranya dari 39,10% menjadi 37,83%.",
-  "date": "27 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WINR",
-   "kepemilikan saham",
-   "free float",
-   "laporan kepemilikan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-27112026-2401-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

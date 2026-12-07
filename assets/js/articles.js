@@ -3,6 +3,41 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
+  "deck": "Materi public expose POLY 10 Desember 2026 mengungkap tujuh gugatan PKPU dan satu permohonan pailit yang ditolak pengadilan, serta opini auditor tak memberikan pendapat atas laporan keuangan 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T22:23:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_POLY_E003_26c63fa4-2151-4bfe-bbb6-2b469856ff66-20261207222306.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POLY",
+  "tags": [
+   "POLY",
+   "Public Expose",
+   "PKPU",
+   "Asia Pacific Fibers"
+  ],
+  "body": [
+   "PT Asia Pacific Fibers Tbk (POLY) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Google Meet pada 10 Desember 2026. Perseroan menyampaikan materi presentasi acara tersebut ke Bursa Efek Indonesia, memuat kondisi keuangan sembilan bulan terakhir, status sejumlah gugatan kepailitan, serta struktur pemegang saham. Materi ini akan dipaparkan oleh Direktur Utama V. Ravi Shankar bersama Direktur Antonius W. Sumarlin dan Direktur Deddy Sutrisno.",
+   "Dari sisi kinerja, penjualan POLY sepanjang sembilan bulan pertama 2026 (sampai akhir September) tercatat US$35,46 juta, terdiri dari ekspor US$13,01 juta dan penjualan domestik US$22,46 juta. Perseroan membukukan laba bersih US$1,88 juta dalam periode itu, berbalik dari rugi US$19,15 juta sepanjang 2025 dan rugi US$47,89 juta pada 2024. EBITDA, yakni laba operasional sebelum dipotong biaya bunga, pajak, dan penyusutan, juga berbalik positif US$0,51 juta dari sebelumnya negatif US$3,69 juta pada 2025 dan negatif US$7,67 juta pada 2024.",
+   "Materi itu juga mengungkap bahwa sejak akhir 2025 hingga sekarang, POLY telah menerima tujuh permohonan Penundaan Kewajiban Pembayaran Utang (PKPU) dan satu permohonan pailit dari kreditor. Seluruhnya ditolak oleh majelis hakim Pengadilan Niaga, sementara permohonan pailit kini masih berproses kasasi di Mahkamah Agung. Salah satu pemohon PKPU, pada 17 Maret 2026, adalah pemegang saham utama perseroan sendiri, PT Multikarsa Investama. Perseroan juga mencatat bahwa pada 29 April 2026 digelar public expose insidentil menyusul opini auditor yang tidak menyatakan pendapat atas laporan keuangan auditan 2025, yang berarti auditor tidak bisa memastikan kewajaran laporan keuangan tersebut karena keterbatasan bukti audit.",
+   "Soal kepemilikan saham, materi itu mencatat Damiano Investments BV sebagai pemegang saham terbesar dengan 1.443.805.382 saham Seri C atau 57,85%, sementara PT Multikarsa Investama melalui Bina Prima Perdana memegang 131.394.719 saham Seri A atau 5,26%. Total saham free float perseroan tercatat 657.169.547 lembar atau 28,41% dari 2.313.113.365 saham yang tercatat di bursa, memenuhi syarat minimal 15% sesuai Peraturan Bursa I-A. Perseroan juga menyebut dukungan pemerintah berupa kunjungan Penasihat Khusus Presiden Prabowo Subianto Bidang Ketenagakerjaan dan Kesejahteraan Buruh, Said Iqbal, ke pabrik POLY di Kendal pada pertengahan 2026, di tengah upaya perseroan menjaga kelangsungan usaha."
+  ],
+  "fotoAdegan": "Technicians inspecting spools of synthetic polyester yarn on industrial spinning machines inside a textile mill, dim overhead lighting",
+  "takeaway": "Materi public expose ini condong negatif bagi POLY, karena meski laba tipis muncul di sembilan bulan 2026, opini auditor yang tidak menyatakan pendapat atas laporan keuangan 2025 dan beruntunnya tujuh gugatan PKPU plus satu permohonan pailit dalam setahun terakhir menunjukkan tekanan keuangan dan kepercayaan kreditor yang belum pulih, walau pengadilan menolak seluruh gugatan tersebut. Pos yang tersentuh adalah laba bersih dan EBITDA, yaitu ukuran apakah bisnis inti perseroan menghasilkan uang atau justru menggerus kas, dan perbaikan tipis di sini penting karena jadi penentu apakah perseroan bisa membayar utang tanpa terus bergantung pada kreditor baru; sementara opini auditor yang tidak menyatakan pendapat berarti pasar tidak punya kepastian bahwa angka-angka itu sudah teraudit secara memadai. Yang perlu dipantau berikutnya adalah hasil kasasi permohonan pailit di Mahkamah Agung yang belum ada tanggal putusannya, serta paparan lengkap manajemen soal langkah konkret menjaga kelangsungan usaha pada Public Expose Tahunan 10 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 via Google Meet"
+   }
+  ]
+ },
+ {
   "slug": "kppu-satukan-12-layanan-persaingan-usaha-di-portal-setara",
   "category": "Bisnis",
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
@@ -57,6 +92,41 @@ var ARTICLES = [
   "takeaway": "Yang berubah secara konkret dari catatan ini: tarif ojol khusus di Kalimantan Timur disesuaikan setelah tiga aplikator ditegur tertulis, utang pembangunan kebun plasma sawit kini ditanggung langsung oleh perusahaan tanpa bunga bank, dan Pemkab Pringsewu mencabut aturan yang mengarahkan pembelian ke produk BUMD tertentu. Yang terdampak cukup jelas tersegmentasi: mitra pengemudi ojol di Kaltim mendapat tambahan pendapatan bersih, petani plasma sawit memperoleh kejelasan utang, dan pelaku usaha kecil di Pringsewu kini punya kesempatan lebih setara menyaingi BUMD. Pola ini menunjukkan KPPU bergerak dari sekadar menjatuhkan denda ke mendorong koreksi langsung atas kebijakan daerah dan praktik bisnis, sementara denda tunggal terbesar tahun ini, Rp755 miliar untuk kasus pinjaman online, menunjukkan pengawasan yang makin ketat di sektor pembiayaan digital. Yang akan menunjukkan apakah arah ini berlanjut adalah hasil akhir revisi Peraturan LKPP Nomor 12 Tahun 2021, yang menentukan apakah usulan KPPU soal pencegahan praktik pinjam bendera benar-benar masuk ke versi final aturan pengadaan pemerintah."
  },
  {
+  "slug": "public-expose-essa-10-des-laba-bersih-naik-140-jadi-us-51-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ESSA 10 Des: [Laba Bersih] Naik 140% jadi US$51 Juta",
+  "deck": "ESSA gelar Public Expose tahunan 10 Desember 2026. Laba bersih 9M26 melonjak 140% menjadi US$51 juta, dividen tunai naik ke Rp52 per saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T22:07:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ESSA_E003_72a319ef-7f4d-4476-91b6-77d0cbcd21d0-20261207220730.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ESSA",
+  "tags": [
+   "ESSA",
+   "Public Expose",
+   "Laporan Keuangan",
+   "Dividen"
+  ],
+  "body": [
+   "PT ESSA Industries Indonesia Tbk (ESSA) akan menyelenggarakan Paparan Publik Tahunan 2026 secara elektronik pada Kamis, 10 Desember 2026, pukul 14.00 WIB. Penyelenggaraan ini untuk memenuhi ketentuan Peraturan Bursa Efek Indonesia Nomor I-E tentang Kewajiban Penyampaian Informasi. Dalam surat bernomor 0399/LT/EII-EXT/2026 yang diteken Corporate Secretary Shinta Dumasari Utami Siringoringo, perseroan melampirkan materi presentasi yang akan dipaparkan dalam acara tersebut.",
+   "Materi presentasi menunjukkan pendapatan ESSA sepanjang sembilan bulan 2026 (9M26) mencapai US$311 juta, naik 55 persen dari US$200 juta pada periode yang sama tahun lalu. Laba kotor melonjak 113 persen menjadi US$118 juta, EBITDA naik 69 persen menjadi US$125 juta, dan laba bersih yang dapat diatribusikan kepada pemilik induk melompat 140 persen menjadi US$51 juta dari US$21 juta. Kenaikan ini didorong oleh harga jual amonia yang naik 17 persen dan harga LPG yang naik 65 persen secara tahunan pada kuartal III 2026, sementara kontribusi amonia terhadap total pendapatan membesar menjadi 91 persen dari sebelumnya 85 persen.",
+   "Perseroan mencatat neraca bebas utang per akhir September 2026, dengan total ekuitas US$583 juta, aset lancar US$272 juta, dan total liabilitas hanya US$90 juta yang terdiri dari liabilitas jangka pendek US$26 juta dan jangka panjang US$63 juta. Dividen tunai yang dibagikan tahun ini mencapai Rp52 per saham atau setara US$50,5 juta, melonjak dari Rp10 per saham atau US$10,3 juta pada tahun sebelumnya, yang menurut perseroan didorong oleh penurunan utang yang signifikan dan perbaikan margin usaha.",
+   "Materi itu juga mengungkapkan bahwa ESSA dan mitranya menunda proyek Sustainable Aviation Fuel atau bahan bakar pesawat berbasis minyak jelantah, melalui anak usaha PT ESSA SAF Makmur yang 62 persen sahamnya dimiliki ESSA. Proyek berkapasitas sekitar 200.000 ton per tahun itu telah menyelesaikan studi awal pemilihan lahan dan dinilai layak secara teknis, namun perseroan memilih menahan dana untuk proyek dengan risiko lebih rendah di tengah volatilitas pasar energi global. Untuk proyek amonia rendah karbon, ESSA masih dalam tahap studi kelayakan bersama JOGMEC, Mitsubishi, dan Institut Teknologi Bandung, sementara untuk 2027 perseroan memproyeksikan tidak ada pemeliharaan besar pabrik dengan target volume penjualan amonia 795.000 ton."
+  ],
+  "fotoAdegan": "Industrial ammonia and LPG processing towers with steel pipework at a coastal petrochemical plant, overcast sky",
+  "takeaway": "Secara fundamental laporan ini condong positif bagi ESSA, karena pendapatan, laba kotor, EBITDA, dan laba bersih kuartal III 2026 semuanya tumbuh dua digit hingga tiga digit sementara perseroan tetap bebas utang. Pos yang paling tersentuh adalah laba bersih dan dividen per saham, yakni bagian laba yang dibagikan ke pemegang saham untuk setiap lembar sahamnya, yang melonjak ke Rp52 dari Rp10 karena kas perseroan lebih leluasa tanpa beban bunga utang. Ekuitas yang naik ke US$583 juta juga menunjukkan modal pemegang saham yang terus menebal dari akumulasi laba ditahan. Yang perlu dipantau adalah sesi tanya jawab pada Public Expose 10 Desember 2026, termasuk kapan ESSA akan melanjutkan proyek bahan bakar pesawat berkelanjutan yang untuk saat ini ditunda, serta realisasi target produksi amonia dan LPG di 2027 yang diproyeksikan tanpa pemeliharaan besar pabrik.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Public Expose Tahunan ESSA secara elektronik, pukul 14.00 WIB"
+   }
+  ]
+ },
+ {
   "slug": "kemendag-buka-idex-2026-hubungkan-desainer-muda-ke-industri",
   "category": "Industri",
   "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
@@ -82,6 +152,154 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret dari acara ini adalah angka pesertanya, bukan kebijakan baru. Tahun ini 34 mahasiswa dari delapan kampus mengikuti seleksi karya, tapi hanya 15 yang lanjut ke sesi pertemuan bisnis dengan pelaku industri, termasuk Google dan Tokopedia pada 9 Desember. Program pendampingan desain yang sudah berjalan sejak 2016 pun baru menjaring total 2.127 peserta dalam satu dekade, angka yang kecil dibanding klaim ekspor produk kreatif senilai US$12,48 miliar pada 2025. Yang kena dampak langsung adalah mahasiswa desain dan pelaku usaha kreatif skala kecil yang mengincar pasar ekspor, bukan industri besar. Yang belum terlihat dari siaran ini adalah hasil akhirnya, yaitu berapa dari ribuan peserta program serupa sebelumnya yang pertemuannya benar-benar berlanjut jadi kontrak bisnis atau produk yang jadi diekspor, dan itu baru akan terlihat dari evaluasi IDDC pasca acara ini, bukan dari jumlah peserta yang hadir."
+ },
+ {
+  "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] VKTR 2026: Penjualan EV Naik 91% YoY",
+  "deck": "VKTR merilis materi Public Expose Tahunan 2026: pendapatan penjualan EV naik 91% dan suku cadang naik 41% secara tahunan hingga kuartal III 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T21:42:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VKTR_E003_854d4031-426b-4fb9-bf19-d49ba854b2ec-20261207214244.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VKTR",
+  "tags": [
+   "VKTR",
+   "Public Expose Tahunan",
+   "kendaraan listrik",
+   "Bakrie Group"
+  ],
+  "body": [
+   "PT VKTR Teknologi Mobilitas Tbk (VKTR) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 7 Desember 2026, menyusul surat pemberitahuan rencana acara itu yang sudah dikirim pada 25 November 2026. Materi ini ditandatangani oleh Direktur VKTR, Indah Permatasari Saugi, dan memuat kinerja bisnis perusahaan sepanjang sembilan bulan pertama 2026.",
+   "Dalam materi itu, VKTR melaporkan pendapatan dari penjualan kendaraan listrik naik 91 persen secara tahunan, menyumbang sekitar 17,6 persen dari total penjualan bersih perusahaan hingga kuartal ketiga 2026. Pendapatan dari penjualan suku cadang, yang digarap lewat anak usaha Bakrie Autoparts, naik 41 persen secara tahunan dan masih menjadi penyumbang terbesar dengan porsi sekitar 83 persen dari penjualan bersih. Secara kumulatif, VKTR telah menjual 190 bus listrik, 24 truk listrik, 17 forklift listrik, dan 5 transporter listrik, dengan total 236 unit kendaraan listrik terkirim ke pelanggan di 10 sektor berbeda. Sektor di luar transportasi publik kini menyumbang 17 persen dari penjualan unit EV hingga kuartal ketiga 2026, naik dari hanya sekitar 4 persen pada 2023.",
+   "Struktur pemegang saham VKTR per November 2026 menunjukkan PT Bakrie & Brothers Tbk menguasai 18,17 persen saham, PT Bakrie Metal Industries 17,10 persen, dan PT Bakrie Capital Indonesia 8,27 persen, sementara publik dengan kepemilikan di bawah 5 persen masing-masing menguasai total 56,46 persen saham. Susunan pengurus hasil RUPS 19 Mei 2026 menempatkan Anindra Ardiansyah Bakrie sebagai Direktur Utama, H. Sharif Cicip Sutardjo sebagai Komisaris Utama dan Komisaris Independen, serta Anindya N. Bakrie sebagai Wakil Komisaris Utama. Materi ini juga memaparkan target pabrik perakitan VKTR Sakti Industries di Magelang, yang berdiri di lahan 40.500 meter persegi dengan luas bangunan pabrik 19.072 meter persegi, untuk merakit hingga 3.000 unit bus dan truk per tahun serta membuka setidaknya 100 lapangan kerja baru."
+  ],
+  "fotoAdegan": "Workers assembling an electric bus chassis inside a large manufacturing plant, overhead lighting, metal frames and parts nearby.",
+  "takeaway": "Materi Public Expose ini condong positif bagi VKTR, karena menunjukkan pendapatan dari penjualan EV tumbuh 91 persen dan suku cadang tumbuh 41 persen secara tahunan hingga kuartal ketiga 2026, tanda permintaan di kedua lini bisnis utamanya masih naik. Angka pertumbuhan ini menyentuh pos pendapatan atau omzet penjualan, belum sampai ke laba bersih maupun arus kas yakni uang tunai yang benar-benar masuk dan keluar dari kas perusahaan, sehingga pelaku pasar masih perlu menunggu laporan keuangan resmi untuk memastikan apakah kenaikan penjualan ini juga terasa di laba, mengingat pabrik baru di Magelang biasanya menambah beban bunga dan biaya operasional pada masa awal produksi. Yang perlu dipantau berikutnya adalah laporan keuangan audit tahun penuh 2026 dan realisasi target pabrik VKTS mencapai kapasitas produksi 3.000 unit per tahun, karena keduanya akan menentukan apakah pertumbuhan penjualan yang dipaparkan dalam materi ini benar-benar berlanjut menjadi perbaikan margin usaha.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "ppgl-negosiasi-akuisisi-gagal-piutang-pemegang-saham-rp20-m",
+  "category": "Aksi Korporasi",
+  "title": "PPGL: Negosiasi Akuisisi [Gagal], Piutang Pemegang Saham Rp20 M",
+  "deck": "PPGL jelaskan kepada Bursa bahwa negosiasi akuisisi dua perusahaan gagal karena beda pendapat soal struktur dan pendanaan, sementara piutang Rp20 miliar dari divestasi JAYA belum lunas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T21:12:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_27f4047c-aa71-48d6-b0bc-9e038c7dabeb-20261207211248.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGL",
+  "tags": [
+   "PPGL",
+   "akuisisi",
+   "piutang",
+   "freight forwarding"
+  ],
+  "body": [
+   "PT Prima Globalindo Logistik Tbk (PPGL) menyampaikan tanggapan ke Bursa Efek Indonesia atas surat permintaan penjelasan nomor S-14952/BEI.PP2/12-2026 tertanggal 3 Desember 2026, terkait proses penjajakan kerja sama usaha dengan PT Natadana Solusi Pratama dan PT Wani Piro Rek yang berakhir tanpa kesepakatan. Dalam surat yang ditandatangani Direktur Utama Darmawan Suryadi, perseroan menjelaskan penjajakan ini merupakan bagian dari evaluasi alternatif pengembangan usaha setelah mendivestasikan JAYA. Prosesnya berjalan sejak Juli 2026 ketika PPGL mulai menjajaki kedua perusahaan tersebut, dilanjutkan pemahaman profil usaha pada Agustus 2026, negosiasi opsi kerja sama atau akuisisi pada September 2026, hingga pada Oktober 2026 belum ditemukan titik temu. Pada 23 November 2026 direksi memutuskan negosiasi tidak mencapai kesepakatan dan memilih memprioritaskan penguatan bisnis utama, keputusan yang diumumkan lewat surat nomor 014/PGL/XI/2026 pada 24 November 2026.",
+   "Perseroan menegaskan kegagalan negosiasi disebabkan oleh perbedaan pandangan soal struktur kerja sama, kebutuhan pendanaan, serta manfaat usaha dan imbal hasil yang tidak menemukan kesepakatan antara kedua pihak. Sepanjang proses penjajakan, PPGL menyatakan belum pernah menandatangani dokumen mengikat apa pun seperti nota kesepahaman, surat minat, atau perjanjian kerahasiaan dan eksklusivitas, sehingga tidak ada hak maupun kewajiban yang tersisa bagi perseroan maupun calon mitranya. Perseroan juga memastikan belum mengeluarkan biaya apa pun, termasuk untuk jasa konsultan, uji tuntas, atau penilai independen (KJPP), karena proses uji tuntas dan penilaian itu sendiri memang belum pernah dilakukan.",
+   "Terkait rencana usaha ke depan, PPGL menyatakan tetap berfokus pada bisnis inti jasa pengurusan transportasi (freight forwarding) yang sudah berjalan, dengan program penguatan berupa pemetaan pelanggan potensial, penawaran layanan sesuai kebutuhan, evaluasi tarif dan biaya penyedia jasa, serta pemantauan penyelesaian pengiriman dan penagihan. Dalam surat yang sama, perseroan mengungkap status piutang dari transaksi divestasi JAYA kepada pemegang saham pengendali: saldo pokok yang belum dibayar saat ini sebesar Rp20 miliar, setelah sebelumnya dilunasi sebagian, dengan tambahan bunga 0,6 persen per bulan yang dihitung sejak Juli 2026. Perseroan menyatakan tidak ada informasi material lain yang belum diungkapkan kepada publik."
+  ],
+  "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics loading dock, daylight",
+  "takeaway": "Laporan ini condong negatif bagi PPGL, karena peluang ekspansi usaha lewat kerja sama atau akuisisi dua perusahaan kandas setelah lima bulan penjajakan, sementara piutang Rp20 miliar dari pemegang saham pengendali belum juga lunas. Piutang ini menyangkut arus kas, yaitu uang tunai yang semestinya mengalir masuk ke kas perusahaan, dan selama belum diterima perseroan kehilangan dana yang bisa dipakai untuk operasional, meski sudah dikenakan bunga 0,6 persen sebulan sebagai kompensasi keterlambatan. Gagalnya negosiasi juga berarti PPGL tidak mendapat jalur pertumbuhan baru dalam waktu dekat dan untuk sementara hanya mengandalkan bisnis freight forwarding yang sudah ada. Yang perlu dipantau selanjutnya adalah realisasi pelunasan sisa piutang Rp20 miliar tersebut serta perkembangan program penguatan bisnis utama yang sejauh ini baru dijelaskan secara garis besar tanpa target angka yang jelas.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "uma-ppgl-2-desember-saham-turun-9-87-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA PPGL 2 Desember: Saham Turun 9,87%, [Tak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta penjelasan atas lonjakan volume dan anjloknya harga saham PPGL pada 2 Desember 2026. Perseroan membantah ada informasi material yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T21:05:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_a78ae49c-776b-46c2-9d34-a328251a3992-20261207210533.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGL",
+  "tags": [
+   "PPGL",
+   "UMA",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Prima Globalindo Logistik Tbk. (PPGL) menjawab permintaan penjelasan Bursa Efek Indonesia soal lonjakan transaksi dan penurunan harga sahamnya. Dalam surat BEI No. S-14995/BEI.PP2/12-2026 tertanggal 3 Desember 2026, bursa mencatat volume transaksi saham PPGL pada 2 Desember 2026 melonjak menjadi 48.428.400 saham dengan frekuensi 1.150 kali transaksi, jauh di atas hari bursa sebelumnya yang hanya 1.934.800 saham dengan 251 kali transaksi. Pada hari yang sama, harga saham PPGL ditutup turun Rp15 atau 9,87 persen, dari Rp152 menjadi Rp137.",
+   "Dalam surat balasan bertanggal 7 Desember 2026 yang ditandatangani Darmawan Suryadi selaku Direktur Utama, Perseroan menyatakan tidak memiliki rencana tindakan korporasi dalam waktu dekat yang dapat memengaruhi harga saham, dan mengklaim seluruh informasi atau fakta material telah disampaikan sesuai POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu yang memengaruhi harga efek, serta tidak melakukan tindakan apa pun untuk merespons kondisi pasar. Terkait rencana pemegang saham utama, Corporate Secretary telah menanyakan langsung dan mendapat jawaban bahwa status kepemilikannya tidak berubah dan belum ada rencana perubahan kepemilikan saham.",
+   "Perseroan juga menyatakan tidak memiliki rencana aksi korporasi, baik material maupun non-material, dalam tiga bulan mendatang, termasuk yang berdampak pada status pencatatan sahamnya di bursa."
+  ],
+  "fotoAdegan": "Forklifts loading pallets onto cargo trucks inside a busy logistics warehouse, worker in a high-visibility vest directing traffic",
+  "takeaway": "Laporan ini netral bagi penilaian fundamental PPGL, karena isinya hanya bantahan standar bahwa tidak ada informasi material baru, bukan data kinerja apa pun. Yang sebenarnya relevan di sini adalah konfirmasi bahwa pemegang saham utama tidak mengubah kepemilikannya, sehingga hak suara dan struktur kendali perusahaan tetap sama meski harga sahamnya bergerak liar, sesuatu yang pelaku pasar perhatikan karena pergantian pengendali biasanya mengubah arah strategi perusahaan. Yang perlu dipantau selanjutnya adalah apakah lonjakan volume dan penurunan harga pada 2 Desember ini berkaitan dengan kabar gagalnya negosiasi akuisisi yang baru diumumkan Perseroan secara resmi pada 7 Desember, serta apakah Bursa akan mengenakan notasi khusus atau status Unusual Market Activity lanjutan jika volatilitas sahamnya berlanjut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-dgns-revenue-9m26-naik-11-9-rugi-rp4-5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DGNS: Revenue 9M26 Naik 11,9%, [Rugi] Rp4,5 Miliar",
+  "deck": "DGNS merilis materi Public Expose tahunan: pendapatan 9M2026 naik 11,9 persen jadi Rp132,4 miliar, tapi perseroan rugi Rp4,5 miliar karena beban bunga naik 284 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T20:41:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E003_428efc57-c4a7-4a36-ba77-78f15c31cc1f-20261207204134.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DGNS",
+  "tags": [
+   "DGNS",
+   "Public Expose",
+   "Diagnos Laboratorium",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Diagnos Laboratorium Utama Tbk (DGNS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menyusul rencana penyelenggaraan yang sudah diberitahukan lewat surat No. 399-K/DIR/DGNS/XI/2026 tanggal 2 Desember 2026. Dokumen pengantar bernomor 001/CORSEC/DGNS/XII/2026 ini diteken Stefanus Ivanly.",
+   "Dalam materi tersebut, DGNS melaporkan pendapatan sembilan bulan 2026 (9M2026) naik 11,9 persen secara tahunan menjadi Rp132,4 miliar, dari Rp118,3 miliar pada periode yang sama tahun lalu. Pendorongnya adalah pendapatan dari pihak ketiga, yakni klien di luar grup usaha sendiri, yang melonjak sekitar 40 persen baik dari segmen laboratorium maupun klinik. Sebaliknya, pendapatan dari pihak berelasi atau sesama entitas dalam grup justru turun 4 persen menjadi Rp72,5 miliar. Laba kotor naik 8,4 persen, tapi marginnya mengetat dari 49,0 persen menjadi 47,4 persen dari pendapatan.",
+   "Di sisi bawah laporan laba rugi, EBITDA, yaitu laba usaha sebelum dikurangi bunga, pajak, dan penyusutan, turun 11,6 persen menjadi Rp7,6 miliar pada 9M2026, dengan margin merosot dari 7,3 persen menjadi 5,8 persen karena biaya operasional tumbuh lebih cepat dari pendapatan. Akibatnya, DGNS mencatat rugi bersih Rp4,5 miliar pada 9M2026, berbalik dari kinerja tahun buku 2025 penuh yang sempat mencetak laba bersih tumbuh 293 persen. Perseroan menyebut beban bunga melonjak 284 persen sebagai penyebab utama kerugian ini.",
+   "Dari sisi operasional, jaringan outlet DGNS bertambah dari 35 pada September 2025 menjadi 42 pada September 2026, terdiri dari cabang laboratorium independen, titik pengambilan sampel, dan klinik. Secara nasional, perseroan kini mengoperasikan 42 fasilitas laboratorium, yakni 10 fasilitas mandiri dan 32 laboratorium di rumah sakit dan klinik, dengan tiga fasilitas baru yang disebut akan segera dibuka. Rata-rata pendapatan per outlet naik tipis 3,1 persen secara tahunan berjalan. Kontak investor yang tercantum dalam materi ini adalah Dessy Lapagu, Head of Corporate Finance & Investor Relation DGNS."
+  ],
+  "fotoAdegan": "Laboratory technicians in white coats loading blood sample tubes into an automated diagnostic analyzer, bright clinical setting",
+  "takeaway": "Laporan ini saya nilai condong NEGATIF bagi fundamental DGNS karena di balik pertumbuhan pendapatan dua digit, perseroan justru berbalik rugi Rp4,5 miliar pada 9M2026 akibat beban bunga yang melonjak 284 persen. Pos yang tersentuh adalah margin EBITDA, yakni efisiensi laba operasional sebelum bunga dan pajak dibandingkan pendapatan, yang turun dari 7,3 persen ke 5,8 persen, menandakan biaya ekspansi outlet dan utang berbunga mulai menggerus laba meski bisnis inti masih tumbuh. Investor perlu mencermati apakah kenaikan pendapatan dari pihak ketiga, yang melonjak sekitar 40 persen, cukup untuk mengimbangi beban bunga pada laporan keuangan tahun penuh 2026, karena materi ini sendiri tidak menyebutkan tanggal pasti penyelenggaraan Public Expose Tahunan 2026 yang jadi acuannya.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "inpc-rombak-komite-pemantau-risiko-dan-komite-audit-efektif-6-des",
+  "category": "Aksi Korporasi",
+  "title": "INPC: Rombak Komite Pemantau Risiko dan Komite Audit, [Efektif] 6 Des",
+  "deck": "Bank Artha Graha mengganti susunan Komite Pemantau Risiko dan Komite Audit lewat SK Direksi yang berlaku sejak 6 Desember 2026 hingga 5 Desember 2029.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T20:06:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INPC_E019_bfdd4fa3-ff38-4b8d-b385-0c27385c8a4a-20261207200649.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INPC",
+  "tags": [
+   "INPC",
+   "Bank Artha Graha",
+   "Komite Pemantau Risiko",
+   "Komite Audit"
+  ],
+  "body": [
+   "PT Bank Artha Graha Internasional Tbk (INPC) mengubah susunan Komite Pemantau Risiko dan Komite Audit melalui surat keputusan Direksi yang diterbitkan pada 6 Desember 2026. Di Komite Pemantau Risiko, Direksi mengangkat Anas Latief sebagai anggota baru dan menetapkan Elizawatie Simon sebagai Ketua. Dengan perubahan ini, susunan Komite Pemantau Risiko kini terdiri dari Elizawatie Simon sebagai Ketua, serta Suryani Purwita dan Anas Latief sebagai anggota, dengan masa jabatan berlaku sejak 6 Desember 2026 hingga 5 Desember 2029.",
+   "Di Komite Audit, Direksi mengangkat Suryani Purwita sebagai anggota baru dengan periode jabatan yang sama. Susunan Komite Audit setelah perubahan ini menjadi Pesta Uli Sitanggang sebagai Ketua, dengan Suryani Purwita dan Anas Latief sebagai anggota. Perubahan ini merujuk pada Surat Keputusan Dewan Komisaris Nomor 003/BAGI-KOM/XII/2026 tanggal 5 Desember 2026, serta berpijak pada Peraturan OJK Nomor 17 Tahun 2023 tentang Tata Kelola Bagi Bank Umum dan POJK Nomor 55/POJK.04/2015 tentang Komite Audit.",
+   "Manajemen bank menyampaikan perubahan ini kepada Otoritas Jasa Keuangan melalui surat bernomor SK/0278/DIRUT/XII/2026 tertanggal 7 Desember 2026, sesuai kewajiban keterbukaan informasi bagi bank umum. Dokumen tidak merinci dampak perubahan susunan komite ini terhadap kegiatan operasional atau kondisi keuangan bank."
+  ],
+  "fotoAdegan": "Empty leather boardroom chairs arranged around a polished wooden table in a modern bank office, soft morning light through tall windows.",
+  "takeaway": "Perubahan susunan komite ini tergolong netral bagi fundamental INPC, karena murni pengisian jabatan pengawasan internal, bukan keputusan bisnis atau keuangan yang mengubah angka di laporan keuangan. Komite Pemantau Risiko dan Komite Audit adalah organ bantu Dewan Komisaris yang tugasnya mengawasi manajemen risiko bank serta kualitas laporan keuangan, bukan organ yang mengambil keputusan bisnis harian, sehingga pergantian anggotanya tidak langsung menggerakkan pos-pos seperti ekuitas, arus kas, atau laba per saham, meski tetap penting karena menyangkut kualitas pengawasan yang disyaratkan regulator perbankan. Yang perlu dicermati selanjutnya adalah bagaimana komite dengan susunan baru ini bekerja sepanjang masa jabatannya yang berlaku sampai 5 Desember 2029, termasuk apakah kualitas pengawasan risiko dan audit internal bank ini membaik pada periode-periode berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Susunan Anggota Komite Pemantau Risiko",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-06",
+    "acara": "Susunan baru Komite Pemantau Risiko dan Komite Audit mulai berlaku"
+   },
+   {
+    "tanggal": "2029-12-05",
+    "acara": "Masa jabatan anggota komite yang baru berakhir"
+   }
+  ]
  },
  {
   "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
@@ -250,6 +468,71 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "pengurus",
   "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "dgns-jawab-bursa-soal-volatilitas-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "DGNS Jawab Bursa soal Volatilitas: [Tak Ada] Info Material Baru",
+  "deck": "Diagnos Laboratorium Utama (DGNS) menegaskan tak ada fakta material yang belum diungkap di balik volatilitas sahamnya, selain laporan kepemilikan yang sudah terbit 4 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:24:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E023A_06d7918c-b58b-405c-8294-2a8b5bde2dae-20261207172401.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DGNS",
+  "tags": [
+   "DGNS",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Diagnos Laboratorium Utama Tbk (DGNS) menjawab surat Bursa Efek Indonesia Nomor S-14991/BEI.PP1/12-2026 tanggal 3 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Melalui surat bernomor 007-K/CORSEC/DGNS/XII/2026 yang ditandatangani Corporate Secretary Stefanus Ivanly, perseroan menyatakan sampai saat surat terbit tidak ada informasi atau fakta material sesuai POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E yang belum diungkapkan ke publik, kecuali keterbukaan informasi laporan perubahan kepemilikan saham tertanggal 4 Desember 2026 yang mencatat transaksi sepanjang periode September sampai November 2026.",
+   "Menjawab poin soal aktivitas pemegang saham tertentu, perseroan merujuk pada laporan kepemilikan yang sama dan menyatakan tidak ada aktivitas lain dari pemegang saham tertentu yang belum terbuka ke publik. DGNS juga menegaskan tidak memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang bisa memengaruhi status pencatatan sahamnya di Bursa, setidaknya untuk tiga bulan ke depan.",
+   "Terkait permintaan khusus Bursa, Corporate Secretary mengonfirmasi langsung ke pemegang saham utama dan pengendali perseroan. Keduanya menyatakan tidak ada rencana mengubah kepemilikan maupun pengendaliannya di DGNS yang belum diungkap, namun menyampaikan optimisme terhadap prospek usaha ke depan seiring meningkatnya kebutuhan layanan laboratorium klinik dan pemeriksaan kesehatan, serta komitmen mendukung manajemen menjalankan strategi usaha."
+  ],
+  "fotoAdegan": "Lab technicians in white coats examining blood samples under bright lights in a modern clinical laboratory",
+  "takeaway": "Catatan saya: surat ini NETRAL bagi DGNS, karena isinya penegasan standar bahwa tidak ada kabar tersembunyi, bukan berita baru soal kinerja perusahaan. Yang disentuh di sini bukan pos keuangan seperti ekuitas atau laba per saham, melainkan kepastian bahwa lonjakan transaksi saham DGNS belakangan ini tidak dipicu informasi rahasia semacam rencana merger atau masalah keuangan serius, hal yang penting bagi investor agar tidak salah menebak alasan di balik pergerakan harga. Manajemen juga memastikan pemegang saham utama dan pengendali tidak punya rencana mengubah kepemilikan dalam waktu dekat, meski keduanya hanya menyampaikan optimisme tanpa angka atau komitmen konkret. Yang perlu dipantau selanjutnya adalah apakah Bursa memberi notasi khusus atau meminta penjelasan lanjutan jika volatilitas harga saham DGNS berlanjut, serta apakah janji tidak ada aksi korporasi dalam tiga bulan ke depan ini tetap bertahan, mengingat perseroan baru saja melaporkan rugi Rp4,5 miliar pada sembilan bulan pertama tahun ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pamg-jawab-bursa-rugi-rp2-56-miliar-utang-afiliasi-rp43-52-m",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: [Rugi] Rp2,56 Miliar, Utang Afiliasi Rp43,52 M",
+  "deck": "PAMG menjelaskan ke Bursa Efek Indonesia soal rugi Rp2,56 miliar, pendapatan turun 10,78%, dan utang ke pemegang saham mayoritas yang naik jadi Rp43,52 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "7 Desember 2026",
+  "isoDate": "2026-12-07T17:15:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PAMG_E023A_4c37a6b7-26a8-4fb6-b420-5de90c0a3506-20261207171514.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PAMG",
+  "tags": [
+   "PAMG",
+   "Bima Sakti Pertiwi",
+   "Mal Pekanbaru",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "PT Bima Sakti Pertiwi Tbk (PAMG) menjawab permintaan penjelasan Bursa Efek Indonesia atas laporan keuangan per 30 September 2026. Dalam jawaban tersebut, Perseroan mengonfirmasi pendapatan sembilan bulan 2026 turun Rp4,07 miliar atau 10,78% menjadi Rp33,69 miliar dibandingkan periode yang sama 2025, dan membukukan rugi periode berjalan sebesar Rp2,56 miliar. Di sisi lain, utang non-usaha kepada pihak berelasi, yaitu Christopher Sumasto Tjia yang juga Direktur Utama dan pemegang saham mayoritas, naik Rp17,11 miliar atau 64,80% menjadi Rp43,52 miliar dibandingkan akhir 2025.",
+   "Kenaikan utang itu berasal dari pencairan pinjaman baru sesuai perjanjian 25 Juli 2025 dengan plafon maksimal Rp80 miliar, bunga tetap 5,5% per tahun, dan tenor 10 tahun, dengan sisa plafon yang belum ditarik sebesar Rp36,47 miliar. Dari dana yang diterima selama 2026, Rp12,33 miliar dipakai untuk membayar kewajiban ke Bank Victoria dan Rp4,79 miliar untuk belanja modal serta biaya operasional. Bunga pinjaman ini sudah dinilai wajar oleh KJPP Kusnanto & Rekan dalam laporan pendapat kewajaran tertanggal 25 Juli 2025, karena transaksi ini tergolong transaksi afiliasi. Akibatnya, arus kas dari kegiatan usaha sehari-hari justru negatif Rp5,14 miliar, berbalik dari positif Rp722,99 juta pada periode sebelumnya, dan kekurangannya sepenuhnya ditutup oleh pinjaman pemegang saham tersebut. Perseroan juga mengungkap piutang usaha yang lewat jatuh tempo lebih dari 90 hari naik dari Rp74,10 juta menjadi Rp307,66 juta, terutama dari PT Boga Kreasi Indah, dan Perseroan sudah menyegel toko penyewa tersebut.",
+   "Dari sisi okupansi, luas area mal yang disewa di Mal Pekanbaru turun dari 18.305 meter persegi menjadi 15.307 meter persegi, sementara area kosong melebar dari 7.939 meter persegi menjadi 10.851 meter persegi sepanjang periode tersebut. Tiga lantai mal, yaitu lantai satu seluas 4.173 meter persegi (nilai tercatat Rp834,6 juta), lantai dua seluas 4.833 meter persegi (Rp724,95 juta), dan lantai tiga seluas 4.312 meter persegi (Rp431,2 juta), tidak digunakan sejak 2025 karena renovasi, dengan target penyewaan kembali pada Oktober 2027. Bekas unit penyewa Gramedia sudah diisi tenant bernama Azko yang direlokasi dari lantai satu, sedangkan bekas unit Miniso masih direnovasi untuk calon tenant nasional baru. Beban pemasaran naik 19,81% menjadi Rp1,00 miliar karena biaya migrasi program loyalitas pelanggan dari manual ke aplikasi digital.",
+   "Mengenai rencana perluasan Mal Pekanbaru yang sempat disebut membutuhkan dana Rp500 miliar saat penawaran umum perdana 2019, Perseroan menegaskan angka itu salah kutip media dan menyatakan pengembangan tetap berjalan bertahap melalui revitalisasi gedung yang sedang berlangsung. Properti investasi, yang nilainya Rp576,58 miliar atau 96,52% dari total aset Perseroan, naik Rp4,77 miliar sepanjang tahun ini. Pinjaman ke Bank Victoria sebesar Rp84,00 miliar beserta bunga ditangguhkan Rp26,20 miliar mengikuti restrukturisasi 21 Februari 2025 dengan jatuh tempo akhir 15 Maret 2033. Perseroan juga mengakui bahwa saldo cadangan wajib sesuai Undang-Undang Perseroan Terbatas baru Rp1,05 miliar atau 1,68% dari modal disetor, jauh dari syarat minimal 20%, di tengah saldo laba yang turun Rp2,56 miliar menjadi Rp224,83 miliar."
+  ],
+  "fotoAdegan": "Interior of a partially renovated shopping mall corridor with scaffolding, closed storefronts, and quiet walkways, daytime light",
+  "takeaway": "Laporan ini secara keseluruhan condong negatif bagi PAMG, karena pendapatan turun dua digit, Perseroan merugi, dan kekosongan ruang sewa melebar, sementara penopang utamanya hanyalah suntikan utang berbunga rendah dari pemegang saham mayoritas. Yang ikut tersentuh adalah arus kas operasi, yaitu uang yang benar-benar dihasilkan dari kegiatan sewa sehari-hari bukan dari pinjaman, yang berbalik negatif Rp5,14 miliar sehingga kekurangannya harus ditambal utang baru. Pos lain yang perlu diperhatikan adalah cadangan wajib, bagian dari ekuitas yang menurut undang-undang minimal 20% dari modal disetor sebagai penyangga menghadapi kerugian, yang pada PAMG baru terisi 1,68 persen sehingga bantalannya tipis. Yang perlu dipantau selanjutnya adalah realisasi pengisian tiga lantai mal yang ditargetkan rampung Oktober 2027, kelanjutan restrukturisasi utang Bank Victoria yang baru lunas pada 2033, serta rencana penilaian ulang aset properti investasi pada akhir 2027 yang nilainya mendominasi 96,52% dari total aset Perseroan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Rencana penilaian ulang (revaluasi) aset properti investasi"
+   },
+   {
+    "tanggal": "2033-03-15",
+    "acara": "Jatuh tempo akhir restrukturisasi pinjaman Bank Victoria"
+   }
+  ]
  },
  {
   "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
@@ -11034,8 +11317,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-rlco-laba-9m-2026-naik-19-1-garap-fish-maw",
   "category": "Aksi Korporasi",
-  "title": "Public Expose RLCO: [Laba] 9M-2026 Naik 19,1%, Garap Fish Maw",
-  "deck": "RLCO paparkan laba 9M-2026 naik 19,1% jadi Rp24,09 miliar, rasio utang-ekuitas turun ke 1,50x, dan anak usaha baru Marinova mulai ekspor fish maw 2027.",
+  "title": "Public Expose RLCO: Laba 9M Naik 19,1% Meski [Rugi Kurs] Rp6,2 M",
+  "deck": "Public expose 3 Desember dihadiri 17 investor. RLCO ungkap laba 9M-2026 naik 19,1% meski ada rugi selisih kurs Rp6,20 miliar, dan direksi pastikan status HSC tak ganggu kinerja.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T16:28:33",
@@ -11044,17 +11327,18 @@ var ARTICLES = [
   "emiten": "RLCO",
   "tags": [
    "RLCO",
-   "public expose",
-   "sarang walet",
-   "fish maw"
+   "Public Expose",
+   "RHBN",
+   "HSC"
   ],
   "body": [
-   "PT Abadi Lestari Indonesia Tbk (RLCO) menjadwalkan paparan publik tahunan pada Kamis, 3 Desember 2026, pukul 13.00 WIB di Palmerah, Jakarta. Dalam materi yang disampaikan ke Bursa Efek Indonesia, perusahaan sarang burung walet asal Bojonegoro, Jawa Timur, ini melaporkan laba periode berjalan sembilan bulan pertama 2026 (9M-2026) naik 19,1 persen secara tahunan menjadi Rp24,09 miliar, dari Rp20,22 miliar pada periode yang sama 2025. Kenaikan laba ini terjadi meski penjualan justru turun menjadi Rp424,59 miliar dari Rp448,13 miliar, karena perusahaan menekan biaya produksi sekitar Rp28,5 miliar dan merampingkan beban usaha sebesar 8,0 persen. Laba kotor naik 7,8 persen menjadi Rp85,41 miliar, dengan margin kotor menguat dari 17,7 persen menjadi 20,1 persen.",
-   "Penjualan RLCO masih bertumpu pada sarang burung walet olahan (processed protein) yang menyumbang 89,3 persen dari total penjualan, senilai Rp379,19 miliar, seluruhnya dijual ke pembeli di Tiongkok, Hong Kong, dan Amerika Serikat. Porsi penjualan ke Tiongkok dan Hong Kong mencapai 82,7 persen, disusul Amerika Serikat 6,6 persen, dan pasar baru Vietnam di bawah 1 persen sejak Oktober 2025. Sisanya, 10,7 persen atau Rp45,40 miliar, berasal dari lini consumer wellness yang sedang diarahkan ke format baru bermerek Momiku dan Realfood Reserve. Per 30 September 2026, total aset RLCO tercatat Rp838,68 miliar, dengan ekuitas Rp329,43 miliar yang seluruhnya tumbuh dari laba ditahan tanpa setoran modal baru, sementara rasio pinjaman terhadap ekuitas membaik dari 1,60 kali pada akhir 2025 menjadi 1,50 kali. Perusahaan juga menambah persediaan bahan baku 22,6 persen menjadi Rp182,35 miliar untuk menyambut kuartal IV, yang pada 2025 menyumbang 29 persen penjualan dan 51 persen laba tahunan karena musim Natal dan menjelang Imlek.",
-   "Di luar bisnis inti, RLCO mendirikan anak usaha baru, PT Marinova Protein Internasional, pada 18 Februari 2026 melalui PT Realfood Winta Asia, untuk mengolah fish maw atau gelembung renang ikan dengan kapasitas awal 1 hingga 1,5 ton. Marinova sudah mengantongi sertifikat kelayakan pengolahan dari Kementerian Kelautan dan Perikanan pada November 2026, dan menargetkan ekspor perdana ke Hong Kong dan Tiongkok pada semester pertama 2027. Perusahaan juga mengembangkan format baru sarang walet terhidrolisis (RHBN) yang sudah distandardisasi dan dipublikasikan secara ilmiah, serta sedang menjalani uji farmakodinamik untuk potensi obat penurun gula darah dan lemak darah bersama Universitas Airlangga, dengan target rampung Maret 2027. Materi ini juga mencantumkan susunan Dewan Komisaris baru, dengan Achmad Baiquni sebagai Komisaris Utama, Jenifer Puspitasari Widjaja sebagai Komisaris, dan Syafriandi Armand Saleh sebagai Komisaris Independen, yang berlaku setelah Rapat Umum Pemegang Saham Luar Biasa pada 3 Desember 2026."
+   "PT Abadi Lestari Indonesia Tbk (RLCO) menggelar paparan publik tahunan pada Kamis, 3 Desember 2026, secara daring melalui Microsoft Teams Webinar, dihadiri 17 peserta di luar manajemen dan karyawan perusahaan. Dalam laporan hasil paparan yang disampaikan ke Bursa Efek Indonesia, perusahaan mengonfirmasi laba periode berjalan sembilan bulan 2026 naik 19,1 persen menjadi Rp24,09 miliar, meski terdapat rugi selisih kurs sebesar Rp6,20 miliar. Kas dan setara kas perusahaan per akhir September 2026 tercatat Rp64,15 miliar, dan ekuitas naik 7,9 persen menjadi Rp329,43 miliar, seluruhnya berasal dari laba ditahan.",
+   "Dalam sesi tanya jawab, Direktur Utama Edwin Pranata menegaskan status High Shareholding Concentration (HSC) RLCO, yakni kondisi ketika kepemilikan saham sangat terpusat di sedikit pihak sehingga sahamnya tidak dihitung dalam Indeks Harga Saham Gabungan, tidak berpengaruh langsung terhadap kinerja operasional dan keuangan perusahaan. Dampaknya, kalau ada, hanya terasa pada minat sebagian investor. Mengenai pasokan bahan baku, Direktur Witny Widjaja menjelaskan RLCO memitigasi risiko bencana alam di satu wilayah dengan memasok sarang burung walet dari mitra di Kalimantan, Sumatera, Sulawesi, dan Jawa secara bersamaan, sehingga produksi dan pemenuhan pesanan tetap berjalan normal hingga saat ini.",
+   "Soal rencana jangka panjang, manajemen memastikan tidak ada pergeseran fokus usaha meski menambah direktur asal Thailand berlatar farmasi. Sarang burung walet olahan untuk ekspor, termasuk ke Tiongkok, tetap jadi bisnis inti dengan kontribusi 89,3 persen penjualan sembilan bulan 2026. Witny Widjaja menambahkan, pengembangan produk fitofarmaka berbasis RHBN (sarang walet terhidrolisis) sudah melewati tahap karakterisasi dan standardisasi, kini masuk tahap uji praklinik yang akan dilanjutkan ke uji klinik dan registrasi produk, dengan keseluruhan proses diperkirakan memakan waktu sekitar dua tahun. Sembari menunggu, RHBN juga bisa dipakai sebagai bahan baku produk wellness dan perawatan kulit. Untuk anak usaha fish maw, PT Marinova Protein Internasional, hilirisasi menjadi produk turunan seperti serbuk, ekstrak, atau kolagen laut disebut sebagai peluang terbuka, meski prioritas saat ini masih di produksi perdana dan akses pasar ekspor ke Hong Kong dan Tiongkok yang ditargetkan semester I 2027.",
+   "Secara keseluruhan, penjualan sembilan bulan 2026 turun 5,3 persen menjadi Rp424,59 miliar, namun laba kotor naik 7,8 persen menjadi Rp85,41 miliar seiring efisiensi biaya produksi sekitar Rp28,5 miliar dan penurunan beban pemasaran, umum, dan administrasi sebesar 8,0 persen. Rasio pinjaman bank terhadap ekuitas membaik menjadi 1,50 kali dari 1,60 kali. Menjelang kuartal IV yang biasanya menyumbang porsi terbesar penjualan dan laba tahunan, RLCO telah menyiapkan persediaan bahan baku Rp182,35 miliar, naik 22,6 persen dari akhir 2025, dengan target penjualan 2026 melebihi realisasi 2025 sebesar Rp635,17 miliar."
   ],
   "fotoAdegan": "Workers in white coats and hairnets carefully sorting cleaned swiftlet bird's nests on stainless steel trays inside a bright processing facility.",
-  "takeaway": "Laporan ini condong positif bagi RLCO, karena profitabilitas dan struktur permodalan membaik bersamaan meski penjualan sedikit menyusut. Yang perlu diperhatikan adalah dua pos: margin laba, yang naik karena perusahaan menekan biaya produksi dan beban operasional di tengah penjualan yang turun, dan rasio utang terhadap ekuitas, yang turun dari 1,60 kali menjadi 1,50 kali sehingga beban bunga ke depan berpotensi lebih ringan, sementara ekuitas tumbuh organik dari laba ditahan tanpa pengenceran saham baru. Diversifikasi ke bisnis fish maw lewat Marinova dan rencana obat berbasis RHBN menambah sumber pertumbuhan baru, meski keduanya baru ditargetkan mulai berkontribusi pada 2027 sehingga belum tercermin di laba saat ini. Yang perlu dipantau selanjutnya adalah hasil Rapat Umum Pemegang Saham Luar Biasa pada 3 Desember 2026 yang menetapkan susunan komisaris baru, serta realisasi ekspor perdana Marinova dan hasil uji farmakodinamik RHBN yang ditargetkan rampung Maret 2027.",
+  "takeaway": "Laporan hasil paparan publik ini tetap condong positif bagi RLCO, karena klarifikasi direksi memperkuat gambaran bahwa pertumbuhan laba 19,1 persen pada sembilan bulan 2026 solid, bahkan sudah menanggung rugi selisih kurs Rp6,20 miliar, tanpa ada sinyal negatif baru dari sesi tanya jawab. Pos yang tersentuh adalah posisi kas, yang tercatat Rp64,15 miliar, dan ekuitas yang tumbuh 7,9 persen murni dari laba ditahan tanpa penerbitan saham baru, sehingga jumlah saham beredar dan laba per saham tidak terdilusi; rasio utang terhadap ekuitas yang membaik ke 1,50 kali juga berarti beban bunga ke depan punya ruang lebih ringan. Klarifikasi soal status High Shareholding Concentration, yakni kondisi kepemilikan saham yang sangat terpusat sehingga tak dihitung dalam indeks IHSG, juga menenangkan karena manajemen menegaskan tidak ada dampak ke operasional, hanya potensi berkurangnya minat sebagian investor karena saham tak masuk hitungan indeks. Yang perlu dipantau selanjutnya adalah tahap uji praklinik hingga klinik RHBN yang ditarget tuntas dalam sekitar dua tahun, realisasi ekspor perdana Marinova pada semester I 2027, serta apakah penjualan kuartal IV 2026 benar melampaui realisasi 2025 sebesar Rp635,17 miliar seperti target manajemen.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11063,7 +11347,16 @@ var ARTICLES = [
     "tanggal": "2026-12-03",
     "acara": "Public expose tahunan dan RUPSLB RLCO"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-07T17:26:28",
+    "ringkas": "Direksi RLCO konfirmasi laba 9M-2026 naik 19,1% meski ada rugi kurs Rp6,20 miliar, dan pastikan status HSC tak ganggu kinerja operasional.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_RLCO_E003_47a7159f-fa35-4dae-8ade-3a0cbec744fb-20261207172630.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-07T17:26:28"
  },
  {
   "slug": "uma-pnse-19-24-november-tanggapan-saham-turun-24-6-ke-rp282",

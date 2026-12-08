@@ -3,6 +3,128 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
+  "category": "Aksi Korporasi",
+  "title": "PPRE: Pendapatan 9 Bulan Rp3,33 Triliun, [Naik] 20%",
+  "deck": "Hingga kuartal III 2026, PPRE catat pendapatan konsolidasian Rp3,33 triliun, naik 20%, sementara total liabilitas turun 2% menjadi Rp4,20 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T20:07:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPRE_E019_d773e393-3f14-49b9-9f86-a36a6cc92bc1-20261208200705.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRE",
+  "tags": [
+   "PPRE",
+   "PT PP Presisi Tbk",
+   "kinerja keuangan",
+   "Public Expose"
+  ],
+  "body": [
+   "PT PP Presisi Tbk (PPRE) menyampaikan bahwa hingga kuartal III 2026 perusahaan membukukan pendapatan konsolidasian Rp3,33 triliun, naik 20% dibanding periode yang sama tahun sebelumnya. Nilai kontrak baru yang diperoleh tercatat Rp1,79 triliun, dengan jasa pertambangan (mining services) menjadi penyumbang terbesar sebesar 60%, sementara sisanya berasal dari lini civil work dan supporting business. Informasi ini disampaikan dalam acara Public Expose (Pubex) PPRE 2026 pada 8 Desember 2026 di Wisma Subiyanto, Plaza PP, Jakarta Timur, yang dihadiri Direktur Keuangan & HCM PPRE Ramlan Nurdiansah, Managing Director PPRE Ali Firdaus, dan VP Corporate Secretary PPRE Mei Elsa Kembaren.",
+   "Dari sisi belanja modal, realisasi capital expenditure PPRE hingga kuartal III 2026 mencapai Rp244 miliar, yang menurut perusahaan digunakan untuk optimalisasi aset yang sudah dimiliki serta pemenuhan kebutuhan proyek secara selektif. Di sisi lain, total liabilitas perusahaan turun 2%, dari Rp4,27 triliun pada kuartal III 2025 menjadi Rp4,20 triliun pada kuartal III 2026.",
+   "Perusahaan menyebut langkah ini sebagai bagian dari transformasi jangka panjang menuju status sustainable and financially resilient company, dengan tiga fokus utama: penguatan pasar dan pertumbuhan bisnis, optimalisasi operasional dan produktivitas aset, serta penguatan fundamental dan disiplin keuangan."
+  ],
+  "fotoAdegan": "Heavy mining excavator loading ore into a large haul truck at an open-pit mine, dust in bright daylight",
+  "takeaway": "Laporan ini condong netral bagi fundamental PPRE: pendapatan yang naik 20% dan liabilitas yang turun 2% memang sinyal baik, tapi nilai kontrak baru Rp1,79 triliun di sini tidak disertai angka pembanding tahun sebelumnya, padahal Pubex PPRE yang sama sebelumnya pernah dilaporkan menunjukkan kontrak baru turun 49% dan margin yang tergerus. Pos yang tersentuh di sini adalah pendapatan dan total liabilitas, dua angka yang jadi acuan pelaku pasar untuk menilai apakah perusahaan sedang bertumbuh secara sehat atau justru menambah utang demi menutup biaya operasional, dan di laporan ini liabilitasnya justru mengecil sehingga beban utang perusahaan sedikit berkurang. Yang perlu dipantau berikutnya adalah laporan keuangan kuartal IV dan tahun penuh 2026, yang akan menunjukkan apakah perlambatan kontrak baru yang sempat dilaporkan sebelumnya berlanjut atau mulai membaik.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Press Release : PPRE Perkuat Kinerja, Bangun Fondasi Bisnis Berkelanjutan"
+ },
+ {
+  "slug": "public-expose-bren-9m26-laba-bersih-naik-21-8-jadi-us-161-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BREN: 9M26 [Laba Bersih] Naik 21,8% jadi US$161 Juta",
+  "deck": "BREN memaparkan kinerja 9M2026 dalam Public Expose Tahunan: pendapatan naik 9,5% menjadi US$501 juta dan laba bersih naik 21,8% menjadi US$161 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T19:49:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BREN_E003_437b2344-4360-48a5-a2b5-2a53ecf65bf2-20261208194950.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BREN",
+  "tags": [
+   "BREN",
+   "Public Expose",
+   "Panas Bumi",
+   "Energi Terbarukan"
+  ],
+  "body": [
+   "PT Barito Renewables Energy Tbk (BREN) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 8 Desember 2026, memaparkan kinerja sembilan bulan pertama tahun ini. Pendapatan perusahaan pada periode Januari sampai September 2026 naik 9,5 persen dibanding periode yang sama tahun lalu, dari US$457 juta menjadi US$501 juta. EBITDA, yaitu laba sebelum bunga, pajak, depresiasi, dan amortisasi, tumbuh 10,9 persen menjadi US$442 juta dengan marjin 88,2 persen. Laba bersih melonjak 21,8 persen menjadi US$161 juta, dengan marjin laba bersih naik dari 28,8 persen menjadi 32,1 persen, didorong produksi listrik yang lebih tinggi, efisiensi operasional, dan biaya keuangan yang turun 3,2 persen.",
+   "Dari sisi operasional, produksi bersih listrik dan uap panas bumi serta angin BREN naik 6,1 persen menjadi 5.657 gigawatt-jam pada sembilan bulan pertama 2026, dari 5.330 gigawatt-jam pada periode yang sama tahun lalu. Produksi listrik panas bumi naik dari 3.812 menjadi 4.038 gigawatt-jam, sementara produksi listrik tenaga angin melonjak dari 139 menjadi 206 gigawatt-jam, dengan tingkat keterpakaian turbin angin naik dari 27 persen menjadi 40 persen. Kapasitas terpasang perusahaan bertambah 2,5 persen menjadi 1.014 megawatt. Dua proyek retrofit rampung sepanjang 2026: Wayang Windu Unit 1 dan 2 menambah 21,5 megawatt, melampaui target awal 18,4 megawatt, sementara Darajat Unit 3 yang selesai Oktober 2026 menambah 8,55 megawatt dan mengangkat kapasitas unit tersebut dari 122 menjadi 130,55 megawatt.",
+   "BREN juga memaparkan dua proyek konstruksi yang menuju penyelesaian pada kuartal keempat 2026, yaitu Wayang Windu Unit 3 berkapasitas 30 megawatt yang sudah 90 persen rampung dan Salak Unit 7 berkapasitas 40 megawatt yang sudah 97 persen rampung. Jika keduanya selesai sesuai target, kapasitas panas bumi perusahaan akan mendekati 1 gigawatt pada akhir tahun ini, bagian dari rencana jangka panjang menuju 2.300 megawatt pada 2032. Dari sisi struktur keuangan, rasio utang bersih terhadap ekuitas, yang menunjukkan seberapa besar beban utang dibandingkan modal sendiri perusahaan, turun menjadi 1,60 kali pada September 2026 dari 1,87 kali di akhir 2025."
+  ],
+  "fotoAdegan": "White steam rising from geothermal power plant cooling towers in a misty highland valley, early morning light",
+  "takeaway": "Laporan ini condong positif bagi BREN, karena hampir semua indikator utama, pendapatan, EBITDA, dan laba bersih, tumbuh dua digit dibanding tahun lalu sementara beban utang justru menyusut. Yang perlu dicermati investor adalah rasio utang bersih terhadap ekuitas yang terus menurun sejak 2022, menandakan BREN semakin tidak bergantung pada utang untuk membiayai asetnya, serta marjin laba bersih yang naik ke 32,1 persen, tanda efisiensi operasional yang membaik. Yang patut dipantau selanjutnya adalah penyelesaian dua proyek pembangkit, Wayang Windu Unit 3 dan Salak Unit 7, yang menurut materi ini ditargetkan rampung pada kuartal keempat 2026 dan akan menentukan apakah BREN benar-benar mencapai target mendekati 1 gigawatt kapasitas panas bumi tahun ini.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "pmthmetd-ii-bina-rp750-m-modal-inti-kurang-rp357-57-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD II BINA Rp750 M: [Modal Inti] Kurang Rp357,57 Miliar",
+  "deck": "BINA jelaskan ke Bursa: modal inti kurang Rp357,57 miliar dari syarat minimum, picu suntikan Rp750 miliar dari pihak terafiliasi, disetujui RUPS Independen 11 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T19:06:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BINA_E023A_dd62d460-783c-4953-8c25-d3a7234c111f-20261208190700.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BINA",
+  "tags": [
+   "BINA",
+   "PMTHMETD II",
+   "Bank Ina Perdana",
+   "modal inti"
+  ],
+  "body": [
+   "PT Bank Ina Perdana Tbk (BINA) menjawab permintaan penjelasan Bursa Efek Indonesia terkait rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu II (PMTHMETD II), yakni penerbitan saham baru tanpa memberi hak kepada pemegang saham lama untuk membeli lebih dulu. Dalam surat bertanggal 8 Desember 2026 itu, manajemen mengungkapkan bahwa modal inti, yaitu modal utama yang jadi penyangga bank saat menanggung kerugian, per 30 September 2026 tercatat Rp2.642,43 miliar, masih kurang Rp357,57 miliar dari syarat minimum Rp3.000 miliar berdasarkan POJK Nomor 12/POJK.03/2020. Perseroan menyebut rencana penambahan modal ini sebagai tindak lanjut arahan regulator untuk memenuhi kekurangan tersebut, dengan dana yang dibidik sebesar Rp750 miliar berasal dari PT Bakti Nusa Bangsa dan PT Bakti Nusa Jayasentosa, dua pihak yang terafiliasi dengan BINA melalui pemegang saham pengendali utama yang sama.",
+   "Karena calon pemodal merupakan pihak terafiliasi, Perseroan sebenarnya dikecualikan dari wajib menggunakan penilai independen untuk menguji kewajaran transaksi, sesuai POJK Nomor 32/POJK.04/2015. Sebagai gantinya, harga pelaksanaan saham baru wajib mengacu pada Peraturan Bursa Nomor I-A, yaitu paling sedikit 90 persen dari rata-rata harga penutupan saham BINA selama 25 hari bursa terakhir sebelum permohonan pencatatan. Transaksi ini akan mengecilkan persentase kepemilikan pemegang saham lama sekitar 5,39 persen, dan baru bisa dijalankan setelah mendapat persetujuan pemegang saham independen dalam RUPS Independen yang dijadwalkan 11 Desember 2026. Sesuai aturan kepemilikan bank, sebagian saham baru milik PT Bakti Nusa Bangsa dan PT Bakti Nusa Jayasentosa, masing-masing 1.750.000 saham atau 0,027 persen, akan ditetapkan sebagai saham yang tidak tercatat di bursa dan tidak bisa diperdagangkan, sementara sisa saham baru lainnya tidak dikenai masa lock-up atau larangan jual.",
+   "Kebutuhan modal ini muncul setelah BINA membukukan rugi bersih Rp369 miliar sepanjang 2025, terutama karena bank membentuk cadangan kerugian piutang macet sebesar Rp602 miliar dan melakukan hapus buku Rp431 miliar untuk menjaga rasio kredit bermasalah bruto di 2,98 persen dan rasio bersih di 2,00 persen. Akibatnya, ekuitas turun 8,4 persen menjadi Rp3.309,82 miliar pada akhir 2025 dan turun lagi menjadi Rp3.016,15 miliar per 30 September 2026, sementara total aset justru naik 28,1 persen didorong pertumbuhan kredit 15,7 persen dan portofolio surat berharga yang naik 60 persen. Dana segar Rp750 miliar dari PMTHMETD II direncanakan dipakai sebagai modal kerja penyaluran kredit, dengan porsi terbesar 40 persen untuk sektor seperti industri pengolahan, konstruksi, perdagangan, dan transportasi, 30 persen untuk pertambangan dan penggalian, serta sisanya untuk kredit UMKM dan konsumsi rumah tangga.",
+   "Bursa juga mempertanyakan dampak transaksi ini terhadap porsi saham beredar bebas atau free float, karena kepemilikan publik BINA per laporan registrasi Oktober 2026 tercatat 14,13 persen, sudah di bawah syarat minimum Peraturan Bursa Nomor I-A yakni 15 persen dan minimal 50 juta saham. Manajemen menjawab akan memperluas basis investor ritel dan institusi yang tidak berafiliasi lewat komunikasi investor, tanpa menyebut target waktu. Perseroan juga menjelaskan selisih angka kepemilikan publik yang tertulis 47,29 persen dalam dokumen keterbukaan informasi PMTHMETD II, berbeda dari 14 persen di laporan registrasi efek, karena perbedaan tanggal data dan cara pengelompokan pemegang saham di atas 5 persen yang pada dokumen keterbukaan informasi digabung ke dalam kelompok masyarakat."
+  ],
+  "fotoAdegan": "Bank teller helping a customer at a counter inside a busy modern Indonesian bank branch, morning light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik karena mengonfirmasi bank kekurangan modal inti Rp357,57 miliar dari syarat minimum, dan jalan keluarnya adalah suntikan dana dari pihak yang berafiliasi dengan pengendali, bukan dari investor luar yang harganya diuji penilai independen. Yang tersentuh adalah modal inti, dana murni milik bank yang jadi penyangga saat terjadi kerugian, serta jumlah saham beredar yang bertambah sehingga kepemilikan pemegang saham lama otomatis mengecil sekitar 5,39 persen tanpa mereka diberi hak membeli lebih dulu. Rugi bersih Rp369 miliar sepanjang 2025 akibat pencadangan piutang macet yang besar menjadi alasan mendasar mengapa modal bank tergerus dan perlu disuntik ulang. Yang perlu dipantau berikutnya adalah keputusan RUPS Independen pada 11 Desember 2026, karena transaksi dengan pihak terafiliasi ini baru sah dijalankan setelah mendapat persetujuan pemegang saham independen di rapat itu.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPS Independen menyetujui PMTHMETD II"
+   }
+  ]
+ },
+ {
+  "slug": "vtny-jelaskan-ke-bursa-opini-audit-direvisi-cessie-rp147-m-disorot",
+  "category": "Aksi Korporasi",
+  "title": "VTNY Jelaskan ke Bursa: Opini Audit [Direvisi], Cessie Rp147 M Disorot",
+  "deck": "Venteny Fortuna jawab permintaan penjelasan BEI: revisi opini auditor belum final, transaksi pengalihan piutang Rp147 miliar tanpa identitas pembeli, dan laporan dugaan kejanggalan ke polisi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T18:56:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VTNY_E023A_2acac2fa-4622-462b-82bc-ed0ece2391fb-20261208185608.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VTNY",
+  "tags": [
+   "VTNY",
+   "Venteny Fortuna International",
+   "cessie",
+   "BEI"
+  ],
+  "body": [
+   "PT Venteny Fortuna International Tbk (VTNY) menyampaikan jawaban atas surat Bursa Efek Indonesia No. S-15001/BEI.PP2/12-2026 tanggal 4 Desember 2026, yang meminta penjelasan lebih lanjut atas dua tanggapan perseroan sebelumnya. Soal rencana penerbitan ulang opini auditor independen oleh KAP Andi Ruswandi Wisnu dan Rekan (ARWR) agar sesuai standar audit SA 705, perseroan menyatakan belum ada keputusan final. Perseroan beralasan direksi dan dewan komisaris baru, yang disetujui lewat Rapat Umum Pemegang Saham Luar Biasa pada 23 November 2026, masih dalam masa transisi dan memfokuskan koordinasi pada penutupan buku akhir tahun. Evaluasi opini auditor diusulkan digabung ke dalam audit tahun penuh per 31 Desember 2026, dengan penyelesaian mengikuti jadwal penyampaian laporan keuangan tahunan 2026 yang paling lambat akhir Maret 2027. Perseroan juga menegaskan belum ada keputusan menyajikan ulang (restatement) laporan keuangan konsolidasian per 30 Juni maupun 30 September 2026.",
+   "Terkait transaksi pengalihan piutang usaha (cessie) dari penjualan dan pengembangan sistem senilai nominal Rp147 miliar, setara 35,93 persen dari total ekuitas perseroan sebesar Rp409 miliar per akhir 2026, perseroan menjelaskan bahwa pembeli piutang (cessionaris) membayar lebih rendah dari nilai nominal karena transaksi itu berkaitan dengan pelunasan dipercepat utang obligasi privat di level anak usaha, bukan obligasi publik yang diterbitkan lewat prospektus. Pelunasan dipercepat itu disepakati langsung antara kreditur pemegang obligasi dan cessionaris atas permintaan kreditur sendiri, dan hingga surat ini disampaikan cessionaris belum memberi persetujuan untuk membuka identitasnya karena terikat perjanjian kerahasiaan. Perseroan menyebut transaksi tersebut berlangsung Maret sampai Mei 2026 dan sudah tuntas sebelum audit kuartal II 2026 berjalan, sehingga tidak ikut dicatat dalam catatan atas laporan keuangan periode itu.",
+   "Perseroan juga merespons pemberitaan media tanggal 19 November 2026 soal pengaduan bernama Imran Pasaribu ke Bareskrim Polri pada 14 November 2026 dan Polda Metro Jaya pada 18 November 2026 terkait dugaan kejanggalan transaksi penjualan dan pengembangan perangkat lunak perseroan. VTNY menyatakan hanya mengetahui kabar ini dari pemberitaan media daring dan belum menerima surat panggilan, pemberitahuan resmi, atau salinan laporan pengaduan dari kepolisian. Perseroan menegaskan akan kooperatif jika diperlukan klarifikasi aparat hukum, dan membenarkan bahwa transaksi penjualan dan pengembangan sistem yang disorot dalam pengaduan itu adalah transaksi yang sama yang mendasari piutang usaha yang kemudian dialihkan lewat skema cessie Rp147 miliar tersebut."
+  ],
+  "fotoAdegan": "Close-up of hands sorting blurred stacks of paperwork beside a calculator on an office desk, soft morning light",
+  "takeaway": "Laporan ini condong negatif bagi Venteny karena memperlihatkan tiga ganjalan yang belum tuntas sekaligus: opini auditor yang rencananya direvisi tapi belum ada keputusan final, transaksi pengalihan piutang besar yang pembelinya dirahasiakan, dan laporan dugaan kejanggalan transaksi ke polisi. Pos yang tersentuh adalah keandalan laporan keuangan dan ekuitas perseroan, sebab kalau audit tahun penuh nanti menemukan kesalahan material, laporan keuangan periode-periode sebelumnya bisa disajikan ulang alias diperbaiki ulang (restatement), dan nilai piutang atau ekuitas yang sudah dipublikasikan bisa berubah. Besarnya transaksi cessie yang disebut setara 35,93 persen dari total ekuitas membuat risiko ini tidak bisa dianggap kecil kalau detailnya kelak bermasalah. Yang perlu dipantau berikutnya adalah hasil audit tahun penuh untuk tahun buku 2026 yang wajib disampaikan paling lambat akhir Maret 2027, serta perkembangan proses hukum di kepolisian menyusul pengaduan dugaan kejanggalan transaksi yang diajukan pertengahan November 2026.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Penutupan buku tahun 2026, dasar audit tahun penuh dan opini auditor"
+   }
+  ]
+ },
+ {
   "slug": "pemerintah-tetapkan-target-pertumbuhan-6-pada-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
@@ -29,6 +151,105 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang benar-benar baru di sini adalah sistem penilaian risiko lintas kementerian bernama ISRM yang mulai wajib dijalankan 1 Januari 2027, berbarengan dengan dua perjanjian dagang yang sudah diteken, pembukaan 98,4 persen pos tarif oleh Uni Eropa dan penghapusan tarif untuk sekitar 3.100 pos tarif dengan Kanada yang berlaku sejak 1 Desember 2026. Pihak yang paling langsung kena dampak adalah 159 perusahaan eksportir-importir anggota APJP yang berstatus mitra utama bea cukai, karena merekalah yang pertama diukur lewat sistem baru ini sebelum diperluas ke pelaku usaha lain. Pemerintah menyasar pertumbuhan 6 persen pada 2027, padahal proyeksi IMF, Bank Dunia, ADB, dan OECD cuma di kisaran 5,1 sampai 5,3 persen, sehingga arah kebijakannya mengandalkan pembukaan pasar ekspor dan pemangkasan birokrasi logistik untuk mengejar selisih itu, bukan suntikan anggaran besar. Yang akan membuktikan apakah jalan ini manjur adalah dua hal, apakah ISRM benar-benar berjalan sesuai rencana begitu mulai wajib Januari nanti, dan apakah biaya logistik nasional yang masih tercatat 14,29 persen dari PDB, itu pun data tahun 2022, sudah turun saat pemerintah merilis angka yang lebih baru.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback BUDI Rp40 Miliar: [Pembelian] 9 Des-30 Jun 2027",
+  "deck": "BUDI menyiapkan dana hingga Rp40 miliar untuk membeli kembali maksimal 200 juta saham, memanfaatkan kelonggaran OJK saat pasar bergejolak, mulai 9 Desember 2026 hingga 30 Juni 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T18:27:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUDI",
+  "tags": [
+   "BUDI",
+   "buyback",
+   "pembelian kembali saham",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Budi Starch & Sweetener Tbk (BUDI) mengumumkan rencana pembelian kembali saham (buyback) dengan dana maksimal Rp40 miliar, memanfaatkan kelonggaran yang diberikan Otoritas Jasa Keuangan kepada emiten saat kondisi pasar dinilai berfluktuasi secara signifikan. Perusahaan membatasi pembelian pada maksimal 200 juta lembar saham, setara 5 persen dari modal disetor, jauh di bawah batas 20 persen yang sebenarnya diperbolehkan regulator dalam kondisi semacam ini. Harga pembelian dibatasi pada level Rp500 per saham, dan seluruh dana berasal dari kas internal perseroan tanpa pinjaman baru. Pelaksanaan dilakukan melalui perdagangan di Bursa Efek Indonesia dengan menunjuk PT Kay Hian Sekuritas, dahulu bernama UOB Kay Hian Sekuritas, sebagai perantara, berlangsung sejak 9 Desember 2026 sampai 30 Juni 2027. Surat keterbukaan informasi ini ditandatangani Sudarmo Tasmin selaku Wakil Presiden Direktur.",
+   "Dasar dari rencana ini adalah penetapan Otoritas Jasa Keuangan atas kondisi pasar yang berfluktuasi secara signifikan melalui surat edaran nomor S-112/D.04/2026. Dalam suratnya, perseroan mencatat Indeks Harga Saham Gabungan sempat berada di level 6.686,44 dan terkoreksi 22,67 persen secara tahunan, sementara nilai kapitalisasi seluruh pasar saham tercatat Rp11.672,34 triliun atau turun sekitar 26,36 persen secara tahunan. Kondisi itulah yang menjadi dasar hukum perseroan menjalankan buyback berpedoman pada POJK 13/2023 tentang kebijakan menjaga kinerja dan stabilitas pasar modal, serta POJK 29/2023 tentang pembelian kembali saham perusahaan terbuka.",
+   "Perseroan juga memaparkan proforma dampak buyback terhadap laporan keuangan konsolidasian per 30 September 2026. Jika seluruh dana Rp40 miliar terpakai, total aset diproyeksikan turun dari Rp4,19 triliun menjadi Rp4,15 triliun, dan total ekuitas turun dari Rp1,81 triliun menjadi Rp1,77 triliun, dengan penurunan gabungan sekitar Rp40,36 miliar termasuk potensi hilangnya pendapatan bunga deposito. Laba bersih yang dapat diatribusikan ke induk perusahaan diperkirakan turun dari Rp113,92 miliar menjadi Rp113,56 miliar, namun laba per saham dasar justru naik dari Rp25,36 menjadi Rp26,46 karena jumlah saham yang dihitung dalam rasio tersebut berkurang. Manajemen menyatakan buyback tidak akan berdampak negatif material karena modal kerja serta kas dan setara kas perseroan, yang bergerak di bisnis tepung tapioka, pemanis seperti glukosa dan fruktosa, serta karung plastik di bawah Sungai Budi Group, dinilai masih memadai untuk operasional."
+  ],
+  "fotoAdegan": "Workers inspecting sacks of white starch powder on a factory conveyor belt, industrial interior, morning light",
+  "takeaway": "Laporan ini cenderung positif bagi BUDI karena buyback dibiayai penuh dari kas internal tanpa menambah utang, dan proyeksi perusahaan sendiri menunjukkan laba per saham justru naik meski laba bersih sedikit turun. Yang tersentuh di sini adalah ekuitas, yang diperkirakan menyusut tipis sekitar Rp40,36 miliar atau kurang dari 3 persen dari total ekuitas perseroan, serta laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang dipakai investor untuk menilai seberapa mahal harga saham dibanding keuntungan yang dihasilkan per lembarnya. Porsi buyback juga tergolong kecil, hanya 5 persen dari modal disetor, jauh di bawah batas 20 persen yang diizinkan regulator, sehingga dampaknya ke struktur pemegang saham dan hak suara minim. Yang perlu dipantau selanjutnya adalah realisasi pembelian saham selama periode 9 Desember 2026 sampai 30 Juni 2027, serta laporan realisasi buyback yang wajib disampaikan perseroan begitu periode itu berakhir.",
+  "sentimen": "positif",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Pemberitahuan rencana buyback kepada OJK dan BEI"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Mulai periode pembelian kembali saham"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Akhir periode pembelian kembali saham"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CLAY: Laba Bersih Rp28,6 Miliar, [Berbalik] dari Rugi",
+  "deck": "Laporan kuartal III 2026 CLAY menunjukkan laba bersih Rp28,6 miliar, berbalik dari rugi Rp3,3 miliar setahun sebelumnya, didorong lonjakan pendapatan dua hotelnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T18:25:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_CLAY_E003_ac2a962d-0daa-4d21-b3fb-314be5bc9e47-20261208182504.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CLAY",
+  "tags": [
+   "CLAY",
+   "Public Expose",
+   "Citra Putra Realty",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Citra Putra Realty Tbk (CLAY) menyampaikan materi paparan publik tahunan 2026 kepada Bursa Efek Indonesia pada 8 Desember 2026. Penyampaian ini merujuk pada rencana pelaksanaan paparan publik yang sebelumnya diberitahukan perseroan melalui surat tertanggal 27 November 2026. Materi yang diunggah memuat profil bisnis, susunan pengurus, serta kinerja keuangan konsolidasian perseroan dan entitas anak per 30 September 2026.",
+   "Pendapatan konsolidasian CLAY per akhir September 2026 tercatat Rp156,1 miliar, naik 50,73 persen dibanding periode yang sama tahun sebelumnya yang sebesar Rp103,6 miliar. Kontribusi terbesar datang dari The Stones Hotel di Legian, Bali, yang menyumbang Rp153,8 miliar, naik 50,47 persen, sementara Clay Hotel di Menteng, Jakarta Pusat, menyumbang Rp2,3 miliar, tumbuh 70,16 persen. Kenaikan pendapatan ini mendorong laba kotor melonjak 115,95 persen menjadi Rp96,1 miliar, meski beban usaha juga naik 39,47 persen menjadi Rp50,8 miliar. Hasilnya, perseroan membalikkan rugi sebelum pajak Rp4,4 miliar pada September 2025 menjadi laba sebelum pajak Rp37,3 miliar pada September 2026, dengan laba bersih tahun berjalan mencapai Rp28,6 miliar dan laba per saham dasar Rp11,21, berbalik dari rugi per saham Rp1,24 pada periode sebelumnya.",
+   "Dari sisi posisi keuangan, total aset CLAY per 30 September 2026 tercatat Rp517,3 miliar, turun 2,99 persen dibanding akhir 2025 yang sebesar Rp533,2 miliar. Total liabilitas turun lebih tajam, 8,56 persen, menjadi Rp471,9 miliar, dengan liabilitas jangka pendek turun 25 persen menjadi Rp67,9 miliar. Di sisi lain, total ekuitas perseroan melonjak 164,63 persen menjadi Rp45,3 miliar dari sebelumnya Rp17,1 miliar, sejalan dengan laba bersih yang terbentuk sepanjang sembilan bulan pertama 2026.",
+   "Materi paparan publik juga menjabarkan struktur bisnis perseroan yang mengoperasikan dua hotel. The Stones Hotel di Bali memiliki 308 kamar di atas lahan 22.850 meter persegi, sementara Clay Hotel di Jakarta Pusat memiliki 70 kamar di lahan 359 meter persegi dengan lokasi dekat kawasan transit terpadu KRL, MRT, LRT, dan Transjakarta. Susunan direksi perseroan terdiri dari Christofer Wibisono sebagai Direktur Utama, Chairul Umaiya sebagai Direktur Keuangan, dan Hildi Hamid sebagai Direktur Operasional, dengan Dr. H. Raja Sapta Ervian sebagai Komisaris Utama."
+  ],
+  "fotoAdegan": "Hotel pool deck with palm trees and lounge chairs overlooking a tropical garden in Bali, golden afternoon light.",
+  "takeaway": "Laporan ini positif bagi CLAY, karena performa dua hotelnya membalikkan rugi bersih menjadi laba bersih Rp28,6 miliar hanya dalam sembilan bulan, ditopang lonjakan pendapatan Clay Hotel dan The Stones Hotel yang masing-masing tumbuh di atas 50 persen. Pos yang paling tersentuh adalah ekuitas, yaitu modal yang secara akuntansi menjadi hak pemegang saham, yang melonjak 164,63 persen menjadi Rp45,3 miliar karena terisi oleh laba yang terkumpul, serta laba per saham yang berbalik dari negatif Rp1,24 menjadi positif Rp11,21, ukuran yang biasa dipakai investor untuk membandingkan profitabilitas antar periode. Perlu dicatat juga beban usaha ikut naik 39,47 persen, lebih cepat dari sebelumnya, sehingga efisiensi operasional tetap perlu diawasi. Yang perlu dipantau selanjutnya adalah apakah perbaikan kinerja sembilan bulan ini bertahan hingga laporan keuangan audit tahun buku 2026 dirilis, mengingat bisnis hotel biasanya musiman.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "akku-jawab-bursa-free-float-bisa-cuma-23-55-bukan-52-75",
+  "category": "Aksi Korporasi",
+  "title": "AKKU Jawab Bursa: [Free Float] Bisa Cuma 23,55%, Bukan 52,75%",
+  "deck": "AKKU mengakui potensi salah hitung ganda dalam laporan free float Oktober 2026, dan Direktur Utama Irwan Suryadi tercatat kehilangan 55.000 saham tanpa penjelasan sebelumnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T18:16:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_AKKU_E023A_b1e48969-e3a3-494f-a8f9-630b9243bd37-20261208181645.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AKKU",
+  "tags": [
+   "AKKU",
+   "free float",
+   "LBRPE",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Anugerah Kagum Karya Utama Tbk (AKKU) menyampaikan tanggapan tertulis kepada Bursa Efek Indonesia pada 8 Desember 2026, menjawab surat permintaan penjelasan Bursa bernomor S-15009/BEI.PP1/12-2026 tanggal 4 Desember 2026. Surat itu, yang ditandatangani Direktur Utama Irwan Suryadi, mempertanyakan sejumlah kejanggalan dalam Laporan Bulanan Registrasi Pemegang Efek (LBRPE) periode Oktober 2026, terutama soal angka saham free float yang dilaporkan perusahaan.",
+   "Bursa menemukan bahwa saham yang dibatasi pengalihannya (lock up) di LBRPE Oktober 2026 melonjak menjadi 268.024.100 saham, dari sebelumnya hanya 200.000 saham. Kenaikan itu persis sama dengan jumlah saham milik perusahaan modal ventura dan private equity sebesar 267.824.100 saham, yang diduga ikut dikurangkan dua kali dalam penghitungan free float. Akibatnya, Bursa menghitung free float AKKU seharusnya 3.670.086.486 saham atau 56,91 persen, lebih tinggi dari angka yang dilaporkan perusahaan sebesar 3.402.262.386 saham atau 52,75 persen. AKKU mengakui adanya indikasi pengurangan ganda tersebut dan menyatakan akan melakukan verifikasi bersama Biro Administrasi Efek (BAE) serta mengoreksi LBRPE jika temuan itu terkonfirmasi.",
+   "Masalah lain yang lebih besar menyangkut status pengendali. Data KSEI per 30 Oktober 2026 mencatat 13 pemegang saham dengan keterangan \"afiliasi dari pengendali\" yang bersama-sama menguasai 2.151.231.100 saham atau 33,36 persen, yaitu PT Antariksa Bintang Cemerlang, PT Cihampelas Sejuta Busana, PT Kagum Karya Utama, PT Lokasi Emas Indonesia Properti, PT Sukses Selalu Sempurna, PT Jokowow Indonesia Hebat, PT Relbi Jaya Eka Inti, PT Kagum Jaya Eka Inti, PT Rena Jaya Eka Inti, PT Resti Jaya Eka Inti, PT Kagum Utama Jaya, PT Kagum Makmur Utama, dan Rena Luciani Husada. Seluruh kepemilikan itu tidak dikeluarkan dari hitungan free float AKKU, padahal jika dikeluarkan, free float perusahaan akan turun tajam menjadi 1.518.855.386 saham atau hanya 23,55 persen. PT Renaldijaya Ekainti, pemegang 16,08 persen saham dengan Renaldi Davidi sebagai pemilik manfaat, justru dicatat berstatus bukan pengendali. AKKU menyatakan belum bisa menyimpulkan apakah ke-13 pihak tersebut benar merupakan afiliasi pengendali dan akan menelaah lebih lanjut struktur kepemilikan serta hak suaranya.",
+   "Bursa juga mempertanyakan selisih 55.000 saham pada kepemilikan jajaran direksi dan komisaris. AKKU menjelaskan bahwa Direktur Utama Irwan Suryadi tercatat memiliki 55.000 saham pada September 2026, namun turun menjadi nol pada Oktober 2026, sementara Direktur Heni Supartini tetap memegang 100 saham dan Komisaris Wilhelmina Wiriadisastra tetap memegang 2.550 saham. Perusahaan menyebut perubahan itu terindikasi kesalahan administratif dalam penyusunan LBRPE dan akan dikoreksi apabila terkonfirmasi. AKKU juga menegaskan tidak ada fakta material lain yang belum diungkapkan kepada publik."
+  ],
+  "fotoAdegan": "Office clerk sorting stacks of paper shareholder registry documents in a busy securities administration office, fluorescent light.",
+  "takeaway": "Laporan ini condong negatif bagi AKKU karena mengungkap sejumlah kejanggalan pencatatan yang signifikan: potensi penghitungan ganda yang membuat free float terlihat lebih besar dari sebenarnya, status pengendali yang belum jelas pada kelompok 13 pemegang saham berelasi senilai 33,36 persen saham, dan hilangnya 55.000 saham milik Direktur Utama Irwan Suryadi tanpa penjelasan sebelumnya. Yang tersentuh di sini adalah free float, yakni porsi saham yang betul-betul beredar bebas di tangan publik dan bisa diperjualbelikan; angka ini penting karena menentukan likuiditas saham serta kelayakan AKKU tetap masuk indeks-indeks yang mensyaratkan free float minimum. Kalau hasil verifikasi nanti mengonfirmasi bahwa 13 pemegang saham tadi memang terafiliasi dengan pengendali, free float AKKU bisa terpangkas dari 52,75 persen yang dilaporkan menjadi hanya 23,55 persen. Yang perlu dipantau selanjutnya adalah hasil rekonsiliasi AKKU dengan Biro Administrasi Efek dan KSEI serta penyampaian koreksi Laporan Bulanan Registrasi Pemegang Efek periode September dan Oktober 2026, yang dijanjikan perusahaan namun belum disertai tenggat waktu pasti.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
@@ -500,6 +721,96 @@ var ARTICLES = [
     "acara": "Target penyelesaian penggunaan dana hasil obligasi"
    }
   ]
+ },
+ {
+  "slug": "suspensi-wika-lanjut-8-desember-gagal-bayar-kupon-ke-21",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi WIKA Lanjut 8 Desember: [Gagal Bayar] Kupon ke-21",
+  "deck": "BEI melanjutkan suspensi saham WIKA di seluruh pasar setelah perseroan menunda bunga ke-21 obligasi dan bagi hasil sukuk yang jatuh tempo 8 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:59:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_WIKA_B007_5bf77730-21d1-4f64-ab31-36c092cda8b4-20261208155943.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "suspensi",
+   "gagal bayar obligasi",
+   "sukuk mudharabah"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) memutuskan melanjutkan penghentian sementara perdagangan saham PT Wijaya Karya (Persero) Tbk (WIKA) di seluruh pasar, berlaku sejak sesi pertama perdagangan 8 Desember 2026. Alasan yang tercatat dalam pengumuman bursa adalah tidak membayar kupon bunga, dan suspensi ini berlaku hingga ada pengumuman lebih lanjut dari BEI.",
+   "Berdasarkan surat Kustodian Sentral Efek Indonesia (KSEI) nomor KSEI-8938/DIR/1226 tanggal 7 Desember 2026, WIKA menunda pembayaran bunga ke-21 Obligasi Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 Seri C (WIKA02CCN1) dan bagi hasil ke-21 Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 Seri C (SMWIKA02CCN1). Kedua pembayaran itu semula dijadwalkan cair pada 8 Desember 2026.",
+   "Dalam pengumumannya, BEI secara eksplisit menyebut penundaan pembayaran ini mengindikasikan adanya permasalahan pada kelangsungan usaha WIKA. Bursa meminta semua pihak terkait untuk terus memperhatikan keterbukaan informasi yang disampaikan perseroan, menandakan belum ada kepastian kapan saham WIKA bisa kembali diperdagangkan."
+  ],
+  "fotoAdegan": "Idle construction cranes and stacked rebar at a quiet building site under an overcast sky, no workers visible",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena suspensi berlanjut akibat gagal bayar kupon obligasi dan bagi hasil sukuk yang berulang dalam sebulan terakhir, menunjukkan tekanan arus kas perseroan belum teratasi. Pos yang tersentuh adalah arus kas dan beban bunga, karena kupon adalah bunga rutin yang wajib dibayar ke pemegang obligasi, dan ketidakmampuan membayarnya berarti kas perseroan tak cukup menutupi kewajiban jangka pendek, yang bisa memicu kreditor lain menagih pelunasan lebih cepat. Yang perlu dipantau selanjutnya adalah Rapat Umum Pemegang Obligasi (RUPO) yang menurut pemberitaan kami sebelumnya dijadwalkan 30 Desember 2026, serta pengumuman BEI berikutnya soal kapan saham WIKA bisa kembali diperdagangkan.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Penghentian Sementara Perdagangan Efek"
+ },
+ {
+  "slug": "public-expose-pipa-11-des-laba-usaha-positif-rights-issue",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PIPA 11 Des: Laba Usaha Positif, [Rights Issue]",
+  "deck": "Oxala Energy Tbk paparkan materi Public Expose Tahunan 2026 pada 11 Desember: laba usaha kembali positif, rights issue disiapkan untuk danai akuisisi Aztech Pandu Persada.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:58:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E003_f8bf425e-7652-4896-bf40-6f704d11524a-20261208155841.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PIPA",
+  "tags": [
+   "PIPA",
+   "Public Expose",
+   "Rights Issue",
+   "Akuisisi Aztech"
+  ],
+  "body": [
+   "PT Oxala Energy International Tbk (PIPA) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia menjelang pelaksanaan acara pada Jumat, 11 Desember 2026. Penyampaian ini memenuhi ketentuan V.4.2 Peraturan Bursa Efek Indonesia Nomor I-E tentang kewajiban penyampaian informasi. Materi yang disampaikan mencakup profil perusahaan, perkembangan kinerja keuangan dan operasional, tata kelola, perkembangan rencana aksi korporasi, serta prospek usaha.",
+   "Berdasarkan laporan keuangan konsolidasian per 30 September 2026, penjualan neto Oxala Energy turun menjadi Rp15,97 miliar dari Rp25,89 miliar pada periode yang sama tahun 2025. Namun laba kotor justru naik menjadi Rp7,84 miliar dari Rp5,66 miliar, sehingga margin laba kotor melonjak dari 21,9 persen menjadi 49,1 persen dari penjualan. Laba usaha juga berbalik positif menjadi Rp1,61 miliar, dari sebelumnya rugi usaha Rp1,63 miliar. Namun laba periode berjalan turun menjadi Rp1,26 miliar dari Rp2,66 miliar setahun sebelumnya, karena pada 2025 perusahaan masih mendapat pendapatan lain-lain senilai Rp5,48 miliar yang tidak berulang tahun ini. Laba per saham ikut turun dari Rp0,90 menjadi Rp0,37. Di sisi pembiayaan, utang bank jangka pendek turun menjadi sekitar Rp0,75 miliar per September 2026.",
+   "Di bidang tata kelola, Dewan Komisaris pada 3 November 2026 menetapkan dua komite baru: Komite Audit melalui SK No. 009/SKDK-OEI/XI/2026 dengan anggota Husen Basri dan Alfian Riantoni, serta Komite Nominasi dan Remunerasi melalui SK No. 010/SKDK-OEI/XI/2026 dengan anggota Nicolas Sahrial Rasjid dan Sadam Husen, SH. Kedua komite diketuai oleh Komisaris Independen Ramdani Eka Saputra. Pembentukan ini dilaporkan ke OJK dan BEI melalui surat No. 060 dan 061/Oxala-Corsec/XI/2026 tertanggal 5 November 2026.",
+   "Materi itu juga memuat perkembangan rencana akuisisi 75 persen saham PT Aztech Pandu Persada, setelah perjanjian jual beli bersyarat (CSPA) ditandatangani pada 7 September 2026. Perseroan telah menunjuk KJPP Toto Suharto dan Rekan sebagai penilai independen serta KAP Kanaka Puradireja Suhartono-Nexia sebagai akuntan publik. Untuk mendanai rencana ini, Oxala Energy menyiapkan penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD atau rights issue), dengan tahapan berikutnya meliputi pemenuhan syarat pendahuluan, penyusunan dokumen transaksi, proses RUPS, dan pernyataan efektif sesuai aturan yang berlaku. Untuk 2027, fokus utama tetap pada perbaikan penjualan dan arus kas bisnis pipa PVC yang sudah berjalan, sementara Aztech membuka potensi diversifikasi ke layanan sektor energi jika transaksi tuntas."
+  ],
+  "fotoAdegan": "Workers moving stacks of white PVC pipes across a warehouse floor at a plastics factory, forklift nearby, daylight through open bay doors.",
+  "takeaway": "Laporan ini netral bagi fundamental Oxala Energy, sebab perbaikan margin kotor dan kembalinya laba usaha ke zona positif berimbang dengan turunnya penjualan, laba bersih, dan laba per saham dibanding tahun lalu, sehingga belum bisa disebut perbaikan yang menyeluruh. Pos yang tersentuh adalah laba usaha dan laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang jadi acuan pelaku pasar menilai seberapa produktif tiap lembar saham: laba per saham turun dari Rp0,90 menjadi Rp0,37, dan rencana rights issue, yakni penjualan saham baru kepada pemegang saham lama untuk mendanai akuisisi Aztech, berarti jumlah saham beredar bisa bertambah sehingga laba per saham ke depan berpotensi makin terdilusi atau mengecil per lembarnya. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 11 Desember 2026 sebagai forum tanya jawab langsung dengan manajemen, serta kelanjutan proses RUPS dan hasil penilaian independen atas akuisisi 75 persen saham Aztech Pandu Persada yang akan menentukan apakah rencana diversifikasi ke layanan sektor energi benar-benar berjalan.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+   }
+  ]
+ },
+ {
+  "slug": "kblv-tanggapi-permintaan-bursa-tidak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "KBLV Tanggapi Permintaan Bursa: [Tidak Ada] Informasi Material Baru",
+  "deck": "First Media (KBLV) menjawab permintaan penjelasan BEI soal volatilitas transaksi sahamnya, menyatakan tidak ada informasi material yang belum diungkap ke publik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:45:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KBLV_E023A_880bf85e-050a-40d8-8eb9-c8e6559638e8-20261208154538.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KBLV",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT First Media Tbk (KBLV) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat BEI No. S-14905/BEI.PP2/12-2026 tertanggal 1 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Tanggapan bernomor SB-038/FM/DPS/XII/2026 ini disampaikan pada 8 Desember 2026 dan ditandatangani oleh Harianda Noerlan selaku Sekretaris Perusahaan.",
+   "Dalam suratnya, First Media menjawab enam poin pertanyaan Bursa. Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkap ke publik, baik yang diatur dalam POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada fakta penting lain yang dapat memengaruhi harga saham atau kelangsungan usahanya yang masih disembunyikan dari publik.",
+   "Terkait aktivitas pemegang saham, First Media menyatakan tidak mengetahui adanya transaksi atau perubahan kepemilikan tertentu sebagaimana diatur dalam POJK Nomor 4 Tahun 2024 tentang Laporan Kepemilikan Saham dan Penjaminan Saham. Perseroan juga memastikan tidak memiliki rencana aksi korporasi dalam tiga bulan ke depan yang akan berdampak pada status pencatatan sahamnya di Bursa, dan pemegang saham utama belum menyampaikan kepada perseroan adanya rencana transaksi apa pun terkait kepemilikan sahamnya."
+  ],
+  "fotoAdegan": "Technicians installing fiber optic cables on a utility pole along a quiet Jakarta residential street, midday light.",
+  "takeaway": "Laporan ini netral bagi fundamental KBLV karena isinya murni bantahan standar, tidak ada angka transaksi, perubahan kepemilikan, atau rencana korporasi baru yang diungkapkan. Surat semacam ini biasanya muncul setelah Bursa mendeteksi lonjakan atau penurunan harga saham yang tidak wajar (dikenal sebagai permintaan penjelasan volatilitas), dan jawaban 'tidak ada informasi material' berarti tidak ada perubahan pada ekuitas, arus kas, atau jumlah saham beredar perseroan yang bisa menjelaskan pergerakan harga tersebut ke pelaku pasar. Dokumen ini tidak menyebutkan tanggal tindak lanjut tertentu, sehingga yang perlu dipantau adalah apakah Bursa mengambil langkah lanjutan seperti pemantauan khusus atau permintaan penjelasan susulan jika volatilitas harga saham KBLV berlanjut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
@@ -21462,8 +21773,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-pgjo-digelar-30-desember-pemanggilan-8-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PGJO Digelar 30 Desember, [Pemanggilan] 8 Desember",
-  "deck": "PGJO menjadwalkan RUPSLB pada 30 Desember 2026, dengan pemanggilan resmi 8 Desember dan batas usul agenda pemegang saham 1 Desember 2026.",
+  "title": "RUPSLB PGJO 30 Desember: [Agenda] Pinjaman Pengendali Terungkap",
+  "deck": "Pemanggilan resmi RUPSLB PGJO 30 Desember 2026 mengungkap agenda: perubahan anggaran dasar dan pinjaman dari pengendali untuk investasi anak usaha ke bisnis kendaraan listrik.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T20:18:19",
@@ -21473,35 +21784,47 @@ var ARTICLES = [
   "tags": [
    "PGJO",
    "RUPSLB",
+   "transaksi afiliasi",
    "Bahtera Bumi Raya"
   ],
   "body": [
-   "PT Bahtera Bumi Raya Tbk (PGJO) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 30 Desember 2026 pukul 10.00 WIB. Rapat akan berlangsung di Ascott Kuningan Jakarta, Lantai 11, Ruang Meeting 2, Ciputra World 1, Jalan Prof. Dr. Satrio Kav. 3-5, Jakarta Selatan. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Senin, 7 Desember 2026 pukul 16.00 WIB, sedangkan pemanggilan resmi berisi agenda rapat baru akan diumumkan melalui eASY.KSEI, situs Bursa Efek Indonesia, dan situs perseroan pada Selasa, 8 Desember 2026.",
-   "Perseroan membuka ruang bagi pemegang saham yang ingin mengusulkan mata acara rapat, dengan syarat usulan disampaikan paling lambat 1 Desember 2026 melalui email bbr.office@ptbbr.com. Usulan tersebut harus diajukan dengan itikad baik, mempertimbangkan kepentingan perseroan, berupa agenda yang memerlukan keputusan rapat, serta disertai alasan dan bahan pendukung sesuai Pasal 11 Anggaran Dasar Perseroan dan Pasal 16 POJK No.15/2020. RUPSLB ini akan diselenggarakan secara elektronik melalui sarana Easy KSEI dengan mekanisme e-Proxy dan e-Voting. Pengumuman ditandatangani oleh Direksi Perseroan dan Natalia selaku Sekretaris Perusahaan."
+   "PT Bahtera Bumi Raya Tbk (PGJO) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 8 Desember 2026, sekaligus mengungkap untuk pertama kalinya agenda yang akan dibahas pada rapat 30 Desember 2026. Ada dua mata acara: persetujuan perubahan Anggaran Dasar perseroan, dan persetujuan rencana pinjaman dari pemegang saham pengendali PT Batu Investasi Indonesia (BII) yang sebagian akan disalurkan sebagai modal ke anak usaha PT Energi Lestari Cemerlang (ELC) untuk membiayai bisnis baru rekayasa, pengadaan, dan konstruksi stasiun pengisian kendaraan listrik.",
+   "Rapat akan digelar pada Rabu, 30 Desember 2026 pukul 10.00 WIB di Ascott Kuningan Jakarta, Lantai 11, Ruang Meeting 2, Ciputra World 1, Jakarta Selatan, baik secara fisik maupun elektronik melalui sistem eASY.KSEI dengan mekanisme e-Proxy dan e-Voting. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham perseroan per 7 Desember 2026 pukul 16.00 WIB.",
+   "Perseroan menyebut penerimaan pinjaman dari BII ini sebagai transaksi afiliasi sekaligus transaksi material, karena BII adalah pemegang saham pengendali. Sebagian dana pinjaman juga akan dipakai untuk modal kerja dan kebutuhan operasional grup. Karena pinjaman dan investasi anak usaha itu disebut satu rangkaian transaksi, persetujuannya memerlukan suara dari pemegang saham independen, bukan sekadar suara mayoritas biasa. Dokumen pemanggilan tidak menyebutkan nilai pinjaman yang diajukan. Agenda perubahan Anggaran Dasar sendiri bersifat administratif, yakni menyesuaikan pasal kegiatan usaha perseroan dengan klasifikasi baku lapangan usaha terbaru dari Badan Pusat Statistik.",
+   "Perseroan membatasi kehadiran fisik di lokasi rapat maksimal 45 pemegang saham dengan sistem siapa cepat dia dapat, dan yang ingin hadir fisik wajib mengonfirmasi ke bbr.office@ptbbr.com paling lambat 15 Desember 2026. Bagi yang memilih hadir elektronik, deklarasi kehadiran di aplikasi eASY.KSEI dibuka sejak tanggal pemanggilan ini hingga 29 Desember 2026 pukul 12.00 WIB, sementara surat kuasa tertulis bagi pemegang saham berbentuk warkat harus diserahkan ke biro administrasi efek, PT Adimitra Jasa Korpora, paling lambat 29 Desember 2026 pukul 16.00 WIB."
   ],
   "fotoAdegan": "Empty modern meeting room with rows of chairs arranged for a corporate shareholders meeting, soft morning light through windows",
-  "takeaway": "Pengumuman ini netral bagi investor karena isinya baru sebatas jadwal RUPSLB, tanpa menyebutkan agenda atau keputusan apa yang akan dibahas, sehingga belum ada dampak yang bisa dinilai terhadap kinerja perseroan. Belum ada pos kinerja seperti ekuitas, jumlah saham beredar, atau arus kas yang tersentuh pada tahap ini karena materi rapat yang sesungguhnya baru akan diumumkan belakangan. Yang perlu dipantau adalah pemanggilan resmi RUPSLB pada 8 Desember 2026, saat agenda lengkap rapat akan diungkapkan ke publik, serta hasil pelaksanaan RUPSLB itu sendiri pada 30 Desember 2026.",
+  "takeaway": "Pemanggilan ini tergolong netral untuk saat ini, karena meski melibatkan pinjaman dari pemegang saham pengendali ke anak usaha untuk ekspansi ke bisnis kendaraan listrik, dokumen tidak mencantumkan nilai pinjamannya sehingga besaran dampaknya belum bisa diukur oleh pemegang saham publik. Yang perlu diperhatikan adalah beban bunga perseroan yang akan bertambah begitu pinjaman ini cair, serta ekuitas dan arus kas anak usaha ELC yang akan berubah begitu mendapat suntikan modal untuk masuk ke segmen EPC stasiun pengisian kendaraan listrik, bidang di luar kegiatan usaha utama grup selama ini. Karena ini transaksi dengan pihak terkait pengendali, keputusannya harus lolos suara pemegang saham independen, bukan sekadar suara mayoritas, dalam RUPSLB pada 30 Desember 2026. Sebelum itu, pemegang saham yang ingin hadir fisik harus mengonfirmasi paling lambat 15 Desember 2026, sedangkan jalur elektronik ditutup 29 Desember 2026.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-01",
-    "acara": "Batas penyampaian usul agenda dari pemegang saham"
+    "tanggal": "2026-12-15",
+    "acara": "Batas konfirmasi kehadiran fisik RUPSLB"
    },
    {
-    "tanggal": "2026-12-07",
-    "acara": "Tanggal daftar pemegang saham berhak hadir RUPSLB"
+    "tanggal": "2026-12-29",
+    "acara": "Batas deklarasi kehadiran elektronik di eASY.KSEI"
    },
    {
-    "tanggal": "2026-12-08",
-    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat"
+    "tanggal": "2026-12-29",
+    "acara": "Batas penyerahan surat kuasa tertulis ke BAE"
    },
    {
     "tanggal": "2026-12-30",
     "acara": "Pelaksanaan RUPSLB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-08T20:06:46",
+    "ringkas": "Pemanggilan RUPSLB PGJO ungkap agenda: pinjaman dari pengendali untuk investasi anak usaha ke bisnis kendaraan listrik.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PGJO_E002_4c5773af-b759-4a4a-876b-025ca0c35057-20261208200648.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-08T20:06:46"
  },
  {
   "slug": "dgwg-jaminan-perusahaan-rp279-m-ke-bank-mandiri-untuk-anak-usaha",

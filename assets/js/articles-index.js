@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
+  "category": "Aksi Korporasi",
+  "title": "PPRE: Pendapatan 9 Bulan Rp3,33 Triliun, [Naik] 20%",
+  "deck": "Hingga kuartal III 2026, PPRE catat pendapatan konsolidasian Rp3,33 triliun, naik 20%, sementara total liabilitas turun 2% menjadi Rp4,20 triliun.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPRE",
+   "PT PP Presisi Tbk",
+   "kinerja keuangan",
+   "Public Expose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPRE_E019_d773e393-3f14-49b9-9f86-a36a6cc92bc1-20261208200705.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bren-9m26-laba-bersih-naik-21-8-jadi-us-161-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BREN: 9M26 [Laba Bersih] Naik 21,8% jadi US$161 Juta",
+  "deck": "BREN memaparkan kinerja 9M2026 dalam Public Expose Tahunan: pendapatan naik 9,5% menjadi US$501 juta dan laba bersih naik 21,8% menjadi US$161 juta.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BREN",
+   "Public Expose",
+   "Panas Bumi",
+   "Energi Terbarukan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BREN_E003_437b2344-4360-48a5-a2b5-2a53ecf65bf2-20261208194950.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-ii-bina-rp750-m-modal-inti-kurang-rp357-57-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD II BINA Rp750 M: [Modal Inti] Kurang Rp357,57 Miliar",
+  "deck": "BINA jelaskan ke Bursa: modal inti kurang Rp357,57 miliar dari syarat minimum, picu suntikan Rp750 miliar dari pihak terafiliasi, disetujui RUPS Independen 11 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BINA",
+   "PMTHMETD II",
+   "Bank Ina Perdana",
+   "modal inti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BINA_E023A_dd62d460-783c-4953-8c25-d3a7234c111f-20261208190700.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "vtny-jelaskan-ke-bursa-opini-audit-direvisi-cessie-rp147-m-disorot",
+  "category": "Aksi Korporasi",
+  "title": "VTNY Jelaskan ke Bursa: Opini Audit [Direvisi], Cessie Rp147 M Disorot",
+  "deck": "Venteny Fortuna jawab permintaan penjelasan BEI: revisi opini auditor belum final, transaksi pengalihan piutang Rp147 miliar tanpa identitas pembeli, dan laporan dugaan kejanggalan ke polisi.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VTNY",
+   "Venteny Fortuna International",
+   "cessie",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VTNY_E023A_2acac2fa-4622-462b-82bc-ed0ece2391fb-20261208185608.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-tetapkan-target-pertumbuhan-6-pada-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
@@ -19,6 +83,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7290/perkuat-efisiensi-logistik-dan-integrasi-manajemen-risiko-pemerintah-dorong-daya-saing-investasi-dan-ekonomi-nasional",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback BUDI Rp40 Miliar: [Pembelian] 9 Des-30 Jun 2027",
+  "deck": "BUDI menyiapkan dana hingga Rp40 miliar untuk membeli kembali maksimal 200 juta saham, memanfaatkan kelonggaran OJK saat pasar bergejolak, mulai 9 Desember 2026 hingga 30 Juni 2027.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUDI",
+   "buyback",
+   "pembelian kembali saham",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CLAY: Laba Bersih Rp28,6 Miliar, [Berbalik] dari Rugi",
+  "deck": "Laporan kuartal III 2026 CLAY menunjukkan laba bersih Rp28,6 miliar, berbalik dari rugi Rp3,3 miliar setahun sebelumnya, didorong lonjakan pendapatan dua hotelnya.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CLAY",
+   "Public Expose",
+   "Citra Putra Realty",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_CLAY_E003_ac2a962d-0daa-4d21-b3fb-314be5bc9e47-20261208182504.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akku-jawab-bursa-free-float-bisa-cuma-23-55-bukan-52-75",
+  "category": "Aksi Korporasi",
+  "title": "AKKU Jawab Bursa: [Free Float] Bisa Cuma 23,55%, Bukan 52,75%",
+  "deck": "AKKU mengakui potensi salah hitung ganda dalam laporan free float Oktober 2026, dan Direktur Utama Irwan Suryadi tercatat kehilangan 55.000 saham tanpa penjelasan sebelumnya.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AKKU",
+   "free float",
+   "LBRPE",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_AKKU_E023A_b1e48969-e3a3-494f-a8f9-630b9243bd37-20261208181645.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
@@ -242,6 +354,54 @@ var ARTICLES = [
    "realisasi dana"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_57d0ebe3-520c-4621-b5fb-31164d57cea0-20261208160209.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-wika-lanjut-8-desember-gagal-bayar-kupon-ke-21",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi WIKA Lanjut 8 Desember: [Gagal Bayar] Kupon ke-21",
+  "deck": "BEI melanjutkan suspensi saham WIKA di seluruh pasar setelah perseroan menunda bunga ke-21 obligasi dan bagi hasil sukuk yang jatuh tempo 8 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "suspensi",
+   "gagal bayar obligasi",
+   "sukuk mudharabah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_WIKA_B007_5bf77730-21d1-4f64-ab31-36c092cda8b4-20261208155943.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-pipa-11-des-laba-usaha-positif-rights-issue",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PIPA 11 Des: Laba Usaha Positif, [Rights Issue]",
+  "deck": "Oxala Energy Tbk paparkan materi Public Expose Tahunan 2026 pada 11 Desember: laba usaha kembali positif, rights issue disiapkan untuk danai akuisisi Aztech Pandu Persada.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PIPA",
+   "Public Expose",
+   "Rights Issue",
+   "Akuisisi Aztech"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E003_f8bf425e-7652-4896-bf40-6f704d11524a-20261208155841.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kblv-tanggapi-permintaan-bursa-tidak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "KBLV Tanggapi Permintaan Bursa: [Tidak Ada] Informasi Material Baru",
+  "deck": "First Media (KBLV) menjawab permintaan penjelasan BEI soal volatilitas transaksi sahamnya, menyatakan tidak ada informasi material yang belum diungkap ke publik.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KBLV_E023A_880bf85e-050a-40d8-8eb9-c8e6559638e8-20261208154538.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6340,169 +6500,6 @@ var ARTICLES = [
    "Danantara Asset Management"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GMFI_E019_12428104-7451-484f-ba8d-b5b0f08eb080-20261130203515.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm",
-  "category": "Energi",
-  "title": "ESDM Kirim 108 Pengawas ke [1.400] SPBU Jaga Subsidi BBM",
-  "deck": "Kementerian ESDM menerjunkan 108 peserta Program Pengawal Energi 2026 untuk mengawasi penyaluran BBM bersubsidi di 1.400 SPBU di 31 provinsi mulai pekan ini.",
-  "date": "30 November 2026",
-  "image": "assets/img/esdm-kirim-108-pengawas-ke-1-400-spbu-jaga-subsidi-bbm.jpg",
-  "imageV": "mx3atr6l",
-  "tags": [
-   "BBM subsidi",
-   "ESDM",
-   "SPBU",
-   "Pengawal Energi"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/kawal-1400-spbu-di-31-provinsi-wamen-yuliot-ingatkan-pengawal-energi-jaga-subsidi-tepat-sasaran",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "hpe-kakao-turun-5-4-persen-harga-acuan-cpo-juga-turun",
-  "category": "Industri",
-  "title": "HPE Kakao Turun 5,4 Persen, Harga Acuan [CPO] Juga Turun",
-  "deck": "Kemendag menetapkan harga patokan ekspor kakao turun 5,38 persen dan harga referensi sawit turun 2,83 persen untuk Desember 2026, sementara harga getah pinus justru naik.",
-  "date": "30 November 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "CPO",
-   "Kakao",
-   "Bea Keluar",
-   "Kemendag"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hr-cpo-dan-hpe-biji-kakao-terkoreksi-hpe-getah-pinus-naik-hpe-produk-kulit-tetap-dan-hpe-produk-kayu-bervariasi",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bi-dan-kemendag-perpanjang-mou-umkm-insentif-bank-naik-jadi-3",
-  "category": "UMKM",
-  "title": "BI dan Kemendag Perpanjang MoU UMKM, Insentif Bank [Naik] jadi 3%",
-  "deck": "BI dan Kemendag memperbarui MoU dukungan UMKM untuk lima tahun, sementara insentif likuiditas bank penyalur kredit UMKM naik jadi 3 persen dari simpanan nasabah mulai 1 Desember 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/kopi-roasting.jpg",
-  "tags": [
-   "UMKM",
-   "Bank Indonesia",
-   "Kemendag",
-   "Kredit UMKM"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2825926.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "obmd-laba-kuartal-iii-2026-anjlok-92-arus-kas-operasi-negatif",
-  "category": "Aksi Korporasi",
-  "title": "OBMD: Laba Kuartal III 2026 Anjlok 92%, [Arus Kas Operasi Negatif]",
-  "deck": "Laba bersih OBM Drilchem turun dari Rp33,12 miliar jadi Rp2,45 miliar dalam sembilan bulan, penjualan merosot 45 persen dan arus kas operasi berbalik negatif.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OBMD",
-   "laporan keuangan",
-   "laba bersih",
-   "arus kas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-cb2180a4-8287-417d-a269-2319e3e8d905-1/FinancialStatement-2026-III-OBMD.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-adro-us-350-juta-cair-17-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim ADRO US$350 Juta, [Cair] 17 Desember",
-  "deck": "Alamtri Resources Indonesia membagikan dividen tunai interim US$350 juta dari laba sembilan bulan 2026, dibayar 17 Desember.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADRO",
-   "Alamtri Resources",
-   "dividen interim",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ADRO_E007_27bd585d-c1dd-4ba0-bdab-785424ecbe25-20261130200316.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-tcpi-500-juta-saham-rupslb-6-januari-investor-belum-ada",
-  "category": "Aksi Korporasi",
-  "title": "[PMTHMETD] TCPI 500 Juta Saham, RUPSLB 6 Januari: Investor Belum Ada",
-  "deck": "TCPI berencana menerbitkan maksimal 500 juta saham baru (10% modal) tanpa hak memesan efek lebih dulu; RUPSLB penentu 6 Januari 2027, calon investor belum ada.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TCPI",
-   "PMTHMETD",
-   "Private Placement",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E019_582f08d4-b5a1-493d-908c-624e2d646671-20261130193608.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "asbi-jual-saham-bgl-rp145-6-miliar-ke-sit-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "ASBI Perkuat Modal: [Pinjaman Subordinasi] Rp23 Miliar Tunggu OJK",
-  "deck": "ASBI konfirmasi terima Rp85 miliar dari penjualan 99,83% saham BGL ke SIT senilai Rp145,33 miliar, serta ungkap pinjaman subordinasi Rp23 miliar dari pengendali Srihana Utama yang menunggu OJK.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASBI",
-   "BGL",
-   "SIT",
-   "pinjaman subordinasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ASBI_E019_bea88059-2315-4334-8903-b45f0d76b934-20261130192812.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nelayan-usul-ekspor-benih-lobster-lewat-danantara",
-  "category": "Bisnis",
-  "title": "Nelayan Usul Ekspor Benih Lobster Lewat [Danantara]",
-  "deck": "Asosiasi nelayan minta larangan ekspor benih lobster dicabut, dengan usul urusan bisnisnya dikelola BUMN di bawah Danantara.",
-  "date": "30 November 2026",
-  "image": "assets/img/nelayan-usul-ekspor-benih-lobster-lewat-danantara.jpg",
-  "imageV": "mx3ats0g",
-  "tags": [
-   "benih lobster",
-   "nelayan",
-   "Danantara",
-   "ekspor"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481167-asosiasi-nelayan-meminta-pemerintah-membuka-kembali-keran-ekspor-benih-lobster"
- },
- {
-  "slug": "kino-suntik-modal-rp1-miliar-ke-anak-usaha-rli-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "KINO Suntik Modal Rp1 Miliar ke Anak Usaha RLI [Afiliasi]",
-  "deck": "Kino Indonesia menyuntik modal Rp1 miliar ke anak usahanya, PT Ristra Laboratoris Indonesia, lewat penerbitan 1.000 saham baru.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KINO",
-   "Kino Indonesia",
-   "transaksi afiliasi",
-   "Ristra Laboratoris Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_b3758eaa-bc1d-430b-a255-fa4000ee7dcd-20261130190903.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-kino-30-november-suntik-modal-rp12-miliar-ke-rki",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi KINO 30 November: [Suntik Modal] Rp12 Miliar ke RKI",
-  "deck": "KINO menyuntikkan modal Rp12 miliar ke anak usaha PT Ristra Klinik Indonesia lewat penerbitan 12.000 lembar saham baru, sebagai transaksi afiliasi internal grup.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KINO",
-   "transaksi afiliasi",
-   "penyertaan modal",
-   "RKI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_6d378437-d2c5-48e7-8da1-d6ce0d530090-20261130190720.pdf",
   "sourceLabel": "IDX"
  }
 ];

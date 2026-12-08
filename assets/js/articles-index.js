@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-tetapkan-target-pertumbuhan-6-pada-2027",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
+  "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027, ditopang perjanjian dagang dengan Uni Eropa dan Kanada serta sistem manajemen risiko logistik baru.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "ISRM",
+   "CEPA",
+   "pertumbuhan ekonomi",
+   "logistik"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7290/perkuat-efisiensi-logistik-dan-integrasi-manajemen-risiko-pemerintah-dorong-daya-saing-investasi-dan-ekonomi-nasional",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
   "category": "Aksi Korporasi",
   "title": "VICO Suntik Modal VINS Rp10 Miliar via [PMTHMETD] Tahap II",
@@ -413,7 +429,7 @@ var ARTICLES = [
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
   "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
   "date": "8 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "Survei Konsumen",
    "Bank Indonesia",
@@ -1317,7 +1333,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -4308,7 +4324,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -5168,7 +5184,7 @@ var ARTICLES = [
   "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
   "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "Neraca Dagang",
    "Ekspor Impor",
@@ -5184,7 +5200,7 @@ var ARTICLES = [
   "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
   "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
   "date": "1 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "Inflasi",
    "Bank Indonesia",
@@ -5477,7 +5493,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -5814,7 +5830,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -6086,7 +6102,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -6102,7 +6118,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
+  "image": "assets/img/pasar-ikan.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -6487,22 +6503,6 @@ var ARTICLES = [
    "RKI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_KINO_E025A_6d378437-d2c5-48e7-8da1-d6ce0d530090-20261130190720.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbri-obligasi-rp2-35-triliun-jatuh-tempo-1-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "BBRI: Obligasi Rp2,35 Triliun [Jatuh Tempo] 1 Desember 2026",
-  "deck": "Obligasi Berkelanjutan II Bank BRI Tahap I Seri E senilai Rp2,35 triliun jatuh tempo dan berhenti diperdagangkan di BEI mulai 1 Desember 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBRI",
-   "obligasi",
-   "jatuh tempo",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BBRI_B012_85ab94e6-d01b-46c0-8ebc-8d46a999d9ba-20261130190456.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "W60o_oGo_CQ",
+  "title": "Presiden Prabowo Kumpulkan Kabinet Bahas Ekonomi Nasional",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto mengumpulkan sejumlah menteri dan pimpinan lembaga bidang ekonomi di Kompleks Istana Kepresidenan Jakarta, Selasa (8/12), untuk membahas langkah kebijakan ekonomi nasional.",
+  "takeaway": "Pertemuan ini layak disimak pembaca ekonomi karena bisa menjadi sinyal arah kebijakan fiskal dan ekonomi pemerintah ke depan."
+ },
+ {
+  "id": "4XPoOCru5Wk",
+  "title": "DPR Sahkan RUU Kamar Dagang dan Industri",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "DPR RI resmi mengesahkan Rancangan Undang-Undang Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna ke-14 Masa Sidang II Tahun Sidang 2026-2027 di Kompleks Parlemen.",
+  "takeaway": "Pengesahan UU Kadin ini penting bagi pelaku usaha karena menata ulang kelembagaan representasi dunia dagang dan industri nasional."
+ },
+ {
   "id": "taOtQ5m4dNg",
   "title": "Bapisus Kunjungi Koperasi Merah Putih di Boyolali",
   "category": "UMKM",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Token kripto milik keluarga Presiden Amerika Serikat Donald Trump anjlok lebih dari 50 persen dalam waktu singkat, memicu kekhawatiran investor atas potensi kerugian besar.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan volatilitas tinggi di pasar aset kripto yang terhubung dengan tokoh politik berpengaruh."
- },
- {
-  "id": "_M7bF59QeDQ",
-  "title": "Kaleidoskop 2026: Pengawasan DPR atas Uang Rakyat dan APBN",
-  "category": "Makroekonomi",
-  "program": "Kabar Utama",
-  "summary": "Sepanjang 2026, fungsi anggaran dan pengawasan DPR RI berfokus pada pengawalan pelaksanaan APBN 2026 serta penggunaan uang negara.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut pengawasan anggaran negara yang berdampak pada kebijakan fiskal dan belanja publik."
- },
- {
-  "id": "uy5sMmaxx5A",
-  "title": "BP Batam Groundbreaking Proyek SWRO Kabil Rp600 Miliar",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "BP Batam bersama Citramas Group memulai pembangunan fasilitas Sea Water Reverse Osmosis di Kabil senilai Rp600 miliar untuk menopang pasokan air bagi kawasan industri dan data center di Batam.",
-  "takeaway": "Proyek ini relevan bagi pembaca karena menunjukkan arah investasi infrastruktur yang menopang pertumbuhan industri data center di Batam."
  }
 ];

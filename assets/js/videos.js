@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "W60o_oGo_CQ",
+  "title": "Presiden Prabowo Kumpulkan Kabinet Bahas Ekonomi Nasional",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto mengumpulkan sejumlah menteri dan pimpinan lembaga bidang ekonomi di Kompleks Istana Kepresidenan Jakarta, Selasa (8/12), untuk membahas langkah kebijakan ekonomi nasional.",
+  "takeaway": "Pertemuan ini layak disimak pembaca ekonomi karena bisa menjadi sinyal arah kebijakan fiskal dan ekonomi pemerintah ke depan.",
+  "terbit": "2026-12-08T11:09:26+00:00"
+ },
+ {
+  "id": "4XPoOCru5Wk",
+  "title": "DPR Sahkan RUU Kamar Dagang dan Industri",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "DPR RI resmi mengesahkan Rancangan Undang-Undang Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna ke-14 Masa Sidang II Tahun Sidang 2026-2027 di Kompleks Parlemen.",
+  "takeaway": "Pengesahan UU Kadin ini penting bagi pelaku usaha karena menata ulang kelembagaan representasi dunia dagang dan industri nasional.",
+  "terbit": "2026-12-08T10:39:37+00:00"
+ },
+ {
   "id": "taOtQ5m4dNg",
   "title": "Bapisus Kunjungi Koperasi Merah Putih di Boyolali",
   "category": "UMKM",

@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "telkom-solution-raih-empat-penghargaan-idia-awards-2026",
+  "category": "Teknologi",
+  "title": "Telkom Solution Raih Empat [Penghargaan] IDIA Awards 2026",
+  "deck": "Telkom Solution meraih empat penghargaan IDIA Awards 2026 untuk inovasi AI, keamanan siber, cloud, dan transformasi bisnis.",
+  "image": "assets/img/telkom-solution-raih-empat-penghargaan-idia-awards-2026.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T11:44:13+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482520-telkom-solution-raih-empat-penghargaan-idia-awards-2026",
+  "tags": [
+   "Telkom Solution",
+   "IDIA Awards",
+   "Transformasi Digital",
+   "Cyber Security"
+  ],
+  "body": [
+   "Telkom Solution, lini bisnis business-to-business (B2B) milik PT Telkom Indonesia (Persero) Tbk, mengumumkan perolehan empat penghargaan sekaligus dalam ajang Indonesia Digital Innovation and Achievement (IDIA) Awards 2026. Penghargaan ini menyasar empat area berbeda, yaitu kepemimpinan transformasi digital korporat, inovasi dan implementasi digital, solusi serta kemitraan digital, hingga keamanan siber yang berkelanjutan. Bagi pembaca yang mengikuti arah transformasi digital Indonesia, pengakuan ini jadi salah satu indikator bagaimana pemain besar seperti Telkom memposisikan diri di pasar layanan digital korporat yang makin ramai.",
+   "Keempat kategori yang diraih adalah Best Digital Leadership in Enterprise Transformation 2026, Best Digital Innovation and Implementation 2026, Best Digital Solution and Partnership 2026, serta Best Digital Cyber Security & Sustainable 2026. Ajang IDIA Awards sendiri ditujukan bagi organisasi dan perusahaan yang dinilai berhasil mengembangkan inovasi serta mengadopsi teknologi digital demi mendukung pertumbuhan ekonomi berkelanjutan, dengan tema tahun ini 'Ekosistem Inovasi dan Transformasi Digital Menuju Pertumbuhan Ekonomi Baru'. Penyerahan penghargaan berlangsung di Jakarta.",
+   "VP Enterprise Business Strategy Telkom, Tanto Suratno, menyebut penghargaan tersebut sebagai bentuk pengakuan dari para pemangku kepentingan atas langkah Telkom Solution mempercepat transformasi bisnis lewat pengembangan portofolio advanced connectivity, cyber security, cloud, dan artificial intelligence (AI). Ia menambahkan bahwa Telkom akan terus mengembangkan infrastruktur dan layanan digital nasional sebagai fondasi transformasi bisnis, peningkatan daya saing industri, serta kemandirian digital Indonesia.",
+   "Sebagai salah satu pilar bisnis TelkomGroup yang menyasar segmen korporat (B2B), Telkom Solution berfokus memperkuat tiga kapabilitas utama, yakni konektivitas digital, platform digital, dan layanan digital."
+  ],
+  "fotoAdegan": "IT technicians monitoring rows of server racks with blinking status lights inside a dim data center, Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b178a2172b6f-telkom-solution-raih-empat-penghargaan-idia-awards-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Penghargaan ini menegaskan posisi Telkom Solution di empat kategori sekaligus, dari kepemimpinan transformasi digital korporat sampai keamanan siber, yang menunjukkan lini bisnis B2B Telkom sedang diperkuat lewat portofolio connectivity, cloud, dan AI. Yang langsung terdampak adalah citra Telkom Solution di mata calon mitra bisnis dan perusahaan yang jadi target layanan korporatnya, bukan konsumen ritel biasa. Berita ini belum menunjukkan dampak konkret pada bisnis, misalnya penambahan jumlah klien korporat, nilai kontrak baru, atau kontribusi pendapatan dari lini AI dan cyber security tersebut. Yang perlu dipantau adalah laporan kinerja keuangan TelkomGroup berikutnya, untuk melihat apakah penguatan portofolio digital ini benar-benar tercermin dalam pertumbuhan segmen enterprise, atau penghargaan ini sekadar pengakuan industri tanpa korelasi langsung ke angka bisnis.",
+  "imageV": "mxec1koc"
+ },
+ {
+  "slug": "131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm",
+  "category": "UMKM",
+  "title": "131 Tahun BRI, dari Lawan [Rentenir] ke Andalan UMKM",
+  "deck": "BRI merayakan 131 tahun berdiri, bermula dari upaya Raden Aria Wirjaatmadja melawan praktik rentenir di Purwokerto pada 1895 hingga kini menjadi andalan pembiayaan UMKM.",
+  "image": "assets/img/131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T10:39:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482509-lahir-untuk-membantu-rakyat-kecil-melawan-rentenir-131-tahun-bri-jadi-andalan-u",
+  "tags": [
+   "BRI",
+   "UMKM",
+   "sejarah bank",
+   "rentenir"
+  ],
+  "body": [
+   "BRI genap 131 tahun pada Desember 2026, usia yang menautkan sejarah institusi keuangan ini dengan upaya awal melawan jerat utang berbunga tinggi pada masyarakat pribumi di akhir abad ke-19. Momentum ini relevan bagi pembaca karena BRI, yang bermula dari niat menolong orang kecil dari rentenir, kini menjadi salah satu bank terbesar yang menopang pembiayaan usaha mikro, kecil, dan menengah di Indonesia.",
+   "Cikal bakal BRI bermula di Purwokerto, Jawa Tengah, pada 1895, ketika Raden Aria Wirjaatmadja yang menjabat sebagai patih setempat melihat banyak masyarakat pribumi, termasuk kalangan pegawai, kesulitan mendapatkan akses pembiayaan. Keterbatasan itu memaksa mereka meminjam uang dari rentenir dengan bunga yang mencekik. Melihat kondisi tersebut, Raden Aria berinisiatif membentuk lembaga keuangan yang mampu memberikan pinjaman dengan biaya lebih terjangkau.",
+   "Sebagai langkah awal, Raden Aria bahkan menggunakan uang pribadinya untuk melunasi utang seorang pegawai kepada rentenir, lalu menggantinya dengan pinjaman berbunga lebih rendah yang bisa dicicil hingga 20 bulan agar lebih ringan ditanggung. Langkah ini mendapat dukungan luas, hingga bersama Raden Atma Sapradja, Raden Atma Soebrata, dan Raden Djaja Soemitra, ia mewujudkan gagasannya mendirikan lembaga keuangan bagi masyarakat pribumi. Pada 16 Desember 1895, berdirilah Hulp en Spaarbank der Inlandsche Bestuurs Ambtenaren, atau Bank Pertolongan dan Tabungan Priyayi Purwokerto, yang menjadi cikal bakal BRI.",
+   "Dari titik awal yang sederhana itu, gagasan menyediakan akses pembiayaan terjangkau terus berkembang sepanjang perjalanan BRI, mengikuti perubahan zaman dari layanan bagi pegawai pribumi di Purwokerto menjadi jaringan perbankan yang menjangkau pelosok Indonesia. Warisan 131 tahun ini menjadi dasar posisi BRI saat ini sebagai bank yang identik dengan pembiayaan UMKM di Indonesia."
+  ],
+  "fotoAdegan": "Small street vendor arranging goods at a modest traditional Indonesian market stall in early morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b1775ffb6efe-lahir-untuk-membantu-rakyat-kecil-melawan-rentenir-131-tahun-bri-terus-buka-jalan-pemberdayaan-bagi-puluhan-juta-umkm_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Artikel ini isinya napak tilas usia 131 tahun BRI, bukan rilis data kinerja terbaru. Jadi tidak ada angka tahun ini soal berapa banyak pelaku usaha kecil yang terbantu lewat kredit BRI, atau seberapa besar penyaluran pembiayaan mikronya sekarang. Yang kena dampak dari narasi sejarah ini adalah citra BRI di mata jutaan nasabah UMKM yang selama ini menjadi basis bisnisnya, tapi cerita tahun 1895 saja tidak cukup untuk menilai apakah misi awal itu masih berjalan sekuat dulu. Yang perlu dicek untuk menjawabnya adalah laporan kinerja segmen mikro BRI yang biasa dirilis bersama laporan keuangan kuartalan, bukan cerita sejarahnya.",
+  "imageV": "mxec1l73"
+ },
+ {
   "slug": "bi-indeks-keyakinan-konsumen-capai-119-7-di-november-2026",
   "category": "Makroekonomi",
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
@@ -26,7 +80,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di balik angka utama 119,7 itu adalah pergerakan berlawanan arah antara dua komponennya: penilaian masyarakat atas kondisi ekonomi hari ini sedikit menguat, sementara harapan mereka soal enam bulan ke depan sedikit mengendur. Ini relevan bagi siapa saja yang mengikuti arah belanja rumah tangga, karena survei semacam ini biasa dipakai sebagai sinyal dini sebelum data konsumsi resmi keluar. Ada dua kemungkinan arah dari sini: bisa jadi optimisme masyarakat mulai bergeser dari sekadar berharap ke mulai merasakan kondisi yang membaik, atau sebaliknya pelemahan ekspektasi ini adalah awal dari pengetatan keyakinan yang baru akan terlihat jelas belakangan. Yang akan menentukan mana yang lebih tepat adalah hasil Survei Konsumen Bank Indonesia untuk Desember 2026, yang biasanya dirilis pada awal bulan berikutnya.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "public-expose-sstm-16-des-laba-bersih-2026-diproyeksi-rp16-88-m",

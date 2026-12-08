@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "U9PhS-C-ysw",
+  "title": "DPR Sahkan UU Kadin, Perluas Akses Pasar UMKM",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "DPR resmi mengesahkan Undang-Undang tentang Kamar Dagang dan Industri (Kadin) dalam Rapat Paripurna. Pengesahan ini diharapkan memperluas peluang usaha serta akses pasar bagi pelaku UMKM.",
+  "takeaway": "Perubahan aturan kelembagaan Kadin ini layak disimak karena berpotensi mengubah tata kelola organisasi pengusaha sekaligus membuka ruang gerak baru bagi UMKM di pasar domestik.",
+  "terbit": "2026-12-08T04:51:25+00:00"
+ },
+ {
   "id": "TY2DA7V1b-A",
   "title": "TicketHub Nusantara, Platform Wisata AI Karya Anak Bangsa, Diluncurkan",
   "category": "Teknologi",

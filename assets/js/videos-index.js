@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "U9PhS-C-ysw",
+  "title": "DPR Sahkan UU Kadin, Perluas Akses Pasar UMKM",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "DPR resmi mengesahkan Undang-Undang tentang Kamar Dagang dan Industri (Kadin) dalam Rapat Paripurna. Pengesahan ini diharapkan memperluas peluang usaha serta akses pasar bagi pelaku UMKM.",
+  "takeaway": "Perubahan aturan kelembagaan Kadin ini layak disimak karena berpotensi mengubah tata kelola organisasi pengusaha sekaligus membuka ruang gerak baru bagi UMKM di pasar domestik."
+ },
+ {
   "id": "TY2DA7V1b-A",
   "title": "TicketHub Nusantara, Platform Wisata AI Karya Anak Bangsa, Diluncurkan",
   "category": "Teknologi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "AKIS tvOne",
   "summary": "Presiden Prabowo Subianto meminta para pemilik korporasi dan konglomerat membawa pulang kekayaan mereka dari luar negeri serta ikut membangun perekonomian dalam negeri.",
   "takeaway": "Seruan repatriasi kekayaan dan investasi domestik ini penting bagi pembaca ekonomi karena menyangkut arah kebijakan terhadap pelaku usaha besar dan aliran modal nasional."
- },
- {
-  "id": "kjEOdGtoVKs",
-  "title": "Batam: Pusat Investasi Indonesia, Simpul Ekonomi Sumatera",
-  "category": "Bisnis",
-  "program": "Inspirasi Pagi",
-  "summary": "Batam disebut berperan strategis sebagai gerbang investasi berorientasi global sekaligus simpul rantai pasok dan ekonomi utama di koridor barat Indonesia, yakni Sumatera.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena mengangkat posisi Batam sebagai simpul investasi dan rantai pasok di kawasan Sumatera."
  }
 ];

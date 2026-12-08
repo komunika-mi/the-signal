@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "telkom-solution-raih-empat-penghargaan-idia-awards-2026",
+  "category": "Teknologi",
+  "title": "Telkom Solution Raih Empat [Penghargaan] IDIA Awards 2026",
+  "deck": "Telkom Solution meraih empat penghargaan IDIA Awards 2026 untuk inovasi AI, keamanan siber, cloud, dan transformasi bisnis.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/telkom-solution-raih-empat-penghargaan-idia-awards-2026.jpg",
+  "imageV": "mxec1koc",
+  "tags": [
+   "Telkom Solution",
+   "IDIA Awards",
+   "Transformasi Digital",
+   "Cyber Security"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482520-telkom-solution-raih-empat-penghargaan-idia-awards-2026"
+ },
+ {
+  "slug": "131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm",
+  "category": "UMKM",
+  "title": "131 Tahun BRI, dari Lawan [Rentenir] ke Andalan UMKM",
+  "deck": "BRI merayakan 131 tahun berdiri, bermula dari upaya Raden Aria Wirjaatmadja melawan praktik rentenir di Purwokerto pada 1895 hingga kini menjadi andalan pembiayaan UMKM.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm.jpg",
+  "imageV": "mxec1l73",
+  "tags": [
+   "BRI",
+   "UMKM",
+   "sejarah bank",
+   "rentenir"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482509-lahir-untuk-membantu-rakyat-kecil-melawan-rentenir-131-tahun-bri-jadi-andalan-u"
+ },
+ {
   "slug": "bi-indeks-keyakinan-konsumen-capai-119-7-di-november-2026",
   "category": "Makroekonomi",
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
@@ -6472,39 +6506,6 @@ var ARTICLES = [
    "Volatilitas Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MLIA_E023A_b84dbf98-024b-4b94-b140-2f759981345e-20261130150311.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk",
-  "category": "Industri",
-  "title": "Petrokimia Gresik [Borong] 12 Penghargaan Inovasi Pupuk",
-  "deck": "Sembilan gugus inovasi Petrokimia Gresik raih Diamond di TKMPN 2026, naikkan produksi pupuk SP-26 dan asam fosfat, serta tekan konsumsi energi pabrik amoniak.",
-  "date": "30 November 2026",
-  "image": "assets/img/petrokimia-gresik-borong-12-penghargaan-inovasi-pupuk.jpg",
-  "imageV": "mx2zrpi3",
-  "tags": [
-   "petrokimia gresik",
-   "pupuk",
-   "tkmpn",
-   "inovasi industri"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481133-petrokimia-gresik-borong-12-penghargaan-tkmpn-2026"
- },
- {
-  "slug": "paparan-publik-sgro-3-desember-laba-bersih-naik-9-ke-rp951-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik SGRO 3 Desember: [Capex] 2026 Capai Rp600 Miliar",
-  "deck": "Paparan publik SGRO 3 Desember dihadiri 70 investor dan media. Manajemen pastikan capex 2026 naik ke sekitar Rp600 miliar dari Rp380 miliar, sejalan sinergi dengan POSCO International.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SGRO",
-   "Paparan Publik",
-   "Capex",
-   "CPO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
   "sourceLabel": "IDX"
  }
 ];

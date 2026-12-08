@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-05T05:11:13.461+07:00",
+ "diperbarui": "2026-12-08T10:54:31.343+07:00",
  "entri": [
+  {
+   "id": "2026-12-08-2",
+   "edisi": "2026-12-08",
+   "benang": "Pasar Ekspor Melebar, Arus Komoditas Tetap Jalan",
+   "klaim": "Perluasan pasar ekspor Indonesia akan terus berlanjut sambil ditopang kinerja dagang yang masih menguat.",
+   "penanda": "Jadwal putaran pertama perundingan RI-Uruguay dan data neraca dagang November dari BPS",
+   "tenggat": "2026-12-15",
+   "tenggatLabel": "pertengahan Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-08-1",
+   "edisi": "2026-12-08",
+   "benang": "Konsumsi Kecil Jalan, Ekspektasi ke Depan Melemah",
+   "klaim": "Belanja musiman Desember akan bergerak lewat kebutuhan kecil dan harian, sementara belanja besar masih tertahan oleh ekspektasi konsumen yang melemah, dan arah ini hanya akan berbalik jika ekspektasi konsumen membaik serta tren deflasi berhenti.",
+   "penanda": "Rilis Survei Konsumen BI Desember 2026",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-04-3",
    "edisi": "2026-12-04",
@@ -1147,7 +1169,7 @@ var RAPOR = {
    "penanda": "Apakah skema ganjil genap SPBU di Bali berakhir sesuai jadwal tanpa perpanjangan lagi",
    "tenggat": "2026-10-23",
    "tenggatLabel": "23 Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1749,7 +1771,7 @@ var RAPOR = {
    "penanda": "Hasil akhir masa tender sukarela saham SUPR",
    "tenggat": "2026-10-21",
    "tenggatLabel": "masa tender SUPR pada 21 Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

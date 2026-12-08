@@ -2,6 +2,36 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-08",
+  "tanggalLabel": "Selasa, 8 Desember 2026",
+  "judul": "Ekspor Melebar ke Mercosur, Konsumsi Masih Pilih yang Kecil",
+  "ringkas": "Hari ini dua sinyal besar saling melengkapi: konsumsi rumah tangga tetap bergerak tapi memilih yang kecil dan hati-hati, sementara perluasan pasar ekspor dan arus komoditas RI justru makin kencang.",
+  "benang": [
+   {
+    "judul": "Konsumsi Kecil Jalan, Ekspektasi ke Depan Melemah",
+    "isi": "Indeks Keyakinan Konsumen BI bulan November tercatat 119,7, tapi di balik itu, penilaian atas kondisi ekonomi saat ini menguat sementara ekspektasi enam bulan ke depan melemah. Pola hati-hati yang sama muncul di kampanye Harbolnas 12.12 ShopeePay yang menonjolkan voucher jajan Rp10.000 dan flash sale Rp1, bukan diskon belanja besar, serta di festival PNM Mekaar di Jambi yang masih menyosialisasikan bunga yang dipangkas dari 24 persen jadi 8 persen ke sekitar 1.000 nasabah perempuan. Inflasi bulanan yang berada di -0,04 persen pada November, tren turun dalam enam periode terakhir, sejalan dengan gambaran permintaan yang belum menghangat. Dari sini ada dua arah yang terbuka. Yang lebih mungkin menurut data yang ada: belanja musiman Desember bergerak lewat kebutuhan kecil dan harian, sementara belanja besar masih tertahan oleh ekspektasi yang melemah, dan arah ini akan berbalik hanya jika ekspektasi konsumen membaik serta tren deflasi berhenti, sesuatu yang baru akan terlihat dari rilis Survei Konsumen BI Desember 2026 awal Januari 2027."
+   },
+   {
+    "judul": "Pasar Ekspor Melebar, Arus Komoditas Tetap Jalan",
+    "isi": "Indonesia dan Uruguay resmi memulai perundingan CEPA pada 7 Desember, langkah awal menuju blok Mercosur, melanjutkan pola pekan lalu ketika pemerintah membuka sejumlah jalur pasar ekspor sekaligus. Langkah ini berjalan seiring data ekspor yang naik ke US$27,8 miliar pada Oktober dan neraca dagang yang melebar ke surplus US$1,65 miliar, tren naik dalam enam periode terakhir. Di sisi komoditas, Darma Henwa baru mengamankan kontrak Rp4,2 triliun dari Bukit Asam untuk pemindahan dan rehandling batu bara selama lima tahun, menunjukkan arus logistik batu bara, salah satu andalan ekspor RI, masih diminati dalam jangka panjang. Arahnya sudah cukup jelas, perluasan pasar ekspor berlanjut sambil ditopang kinerja dagang yang masih menguat. Yang akan menguji arah ini adalah jadwal putaran pertama perundingan RI-Uruguay serta data neraca dagang November dari BPS yang biasanya terbit pertengahan Desember."
+   }
+  ],
+  "penutup": "Yang paling menentukan arah besok adalah rilis data neraca dagang November dari BPS, yang akan menunjukkan apakah surplus dagang terus melebar atau mulai mengendur seiring redupnya ekspektasi konsumen domestik.",
+  "jumlahBahan": 9,
+  "bahanSlug": [
+   "bi-indeks-keyakinan-konsumen-capai-119-7-di-november-2026",
+   "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",
+   "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
+   "waran-terstruktur-zp-jatuh-tempo-30-desember-pelaksanaan-otomatis",
+   "pamg-jawab-bursa-akui-sanksi-ojk-utang-afiliasi-lunas",
+   "shopeepay-gelar-promo-harbolnas-12-12-jajan-mulai-rp10-ribu",
+   "dewa-menang-tender-bukit-asam-nilai-kontrak-rp4-2-triliun",
+   "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
+   "pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8"
+  ],
+  "dibuat": "2026-12-08T03:50:49.880Z"
+ },
+ {
   "tanggal": "2026-12-04",
   "tanggalLabel": "Jumat, 4 Desember 2026",
   "judul": "Emiten Kecil Angkat Kaki dari Bursa, RI Perluas Pasar Ekspor",
@@ -2519,83 +2549,5 @@ var HARIAN_ARSIP = [
    "unvr-bayar-dividen-rp4-33-triliun-laba-9-bulan-naik-26"
   ],
   "dibuat": "2026-10-22T18:43:20.975Z"
- },
- {
-  "tanggal": "2026-10-21",
-  "tanggalLabel": "Rabu, 21 Oktober 2026",
-  "judul": "Dilusi Emiten Kecil Melebar, Pasar Menguat Disorot MSCI",
-  "ringkas": "Gelombang penambahan modal dilutif di emiten kecil makin lebar hari ini, sementara IHSG dan rupiah menguat di tengah sorotan Bursa atas volatilitas saham beberapa emiten besar. Di sisi lain, sejumlah kementerian serentak merilis data capaian ekonomi menjelang evaluasi dua tahun pemerintahan.",
-  "benang": [
-   {
-    "judul": "Dilusi emiten kecil melebar, bukan lagi sekadar tren",
-    "isi": "Benang dilusi yang muncul kemarin berlanjut dan semakin lebar hari ini. Techno9 (NINE) mengonfirmasi dilusi maksimal 53,11 persen di tengah rugi yang membesar, LAPD mengagendakan rights issue hingga 50,42 persen saham baru sekaligus pergantian pengendali, dan INPS bahkan mencatat dilusi hingga 192 persen untuk menambal ekuitas negatif. MGLV pun meminta restu menjaminkan lebih dari separuh kekayaan bersihnya demi pinjaman baru, sementara POSA mengonfirmasi ekuitas negatif Rp577,10 miliar dengan empat mal yang sudah disita kejaksaan. Arahnya sudah jelas yaitu restrukturisasi modal di emiten kecil berlangsung dengan ongkos dilusi yang makin besar bagi pemegang saham lama. Yang akan menguatkan atau membatalkan sebagian rencana ini adalah hasil RUPSLB PPGL pada 23 Oktober dan LAPD pada 29 Oktober."
-   },
-   {
-    "judul": "Pasar menguat, buyback marak, MSCI jadi sorotan",
-    "isi": "IHSG naik 0,94 persen ke 5.328,36 dan rupiah menguat 0,54 persen ke 17.943 per dolar AS, melanjutkan penguatan yang sudah terlihat sejak pembukaan pagi di 5.310,85. Bank Indonesia menahan BI-Rate di 5,75 persen namun menaikkan bunga simpanan bank dan memperbesar insentif lindung nilai bagi investor asing, mengklaim sudah menarik US$9,9 miliar dana asing sejak Juni. Di tengah itu, Jasa Marga membuka opsi buyback, MBSS menjalankan buyback Rp200 miliar, dan BRIS turut mengkaji buyback usai lonjakan sahamnya disorot Bursa, sementara Jasa Marga sendiri mengaitkan volatilitas sahamnya dengan sentimen peninjauan status pasar Indonesia oleh MSCI. Arah penguatan pasar dan rupiah ini sudah cukup konsisten hari ini. Hal yang paling bisa menguatkan atau mematahkannya adalah hasil peninjauan status pasar RI oleh MSCI yang disebut berulang sebagai pemicu volatilitas saham-saham besar."
-   },
-   {
-    "judul": "Data capaian ekonomi serentak jelang evaluasi dua tahun",
-    "isi": "Beberapa kementerian merilis data capaian dalam waktu berdekatan, mengarah ke momentum evaluasi dua tahun pemerintahan. Kemenko Perekonomian melaporkan KUR tersalur Rp232,66 triliun ke 3,61 juta pelaku usaha, realisasi investasi di 25 kawasan ekonomi khusus baru Rp46 triliun dari target setahun Rp69 triliun, serta IEU-CEPA yang ditargetkan diratifikasi semester II 2026. KKP menambahkan PNBP perikanan naik ke Rp2,4 triliun pada 2025 dan transaksi ikan di 65 kampung nelayan tembus Rp18,77 miliar sejak Juni. Pola ini menunjukkan dorongan komunikasi capaian dari berbagai sektor secara bersamaan, bukan rilis rutin satu per satu. Yang paling konkret untuk dicermati adalah apakah realisasi investasi KEK bisa mengejar sisa sekitar Rp23 triliun dalam tiga bulan terakhir tahun ini."
-   }
-  ],
-  "penutup": "Hasil RUPSLB emiten-emiten dilutif pekan ini dan perkembangan peninjauan status pasar RI oleh MSCI akan paling menentukan arah dua benang utama besok.",
-  "jumlahBahan": 53,
-  "bahanSlug": [
-   "ppgl-batalkan-pmthmetd-piutang-pemegang-saham-rp21-6-m",
-   "ppgl-pastikan-rasio-saham-bonus-6-4-rupslb-23-oktober",
-   "pegadaian-ungkap-modus-lowongan-kerja-palsu",
-   "mglv-panggil-rupslb-untuk-jaminan-aset-lebih-dari-50",
-   "mbss-koreksi-jadwal-buyback-saham-rampung-31-desember",
-   "sanf-bagikan-dividen-interim-rp15-52-miliar-rp27-per-saham",
-   "jasa-marga-pertimbangkan-beli-kembali-saham-jsmr",
-   "kkp-transaksi-ikan-di-65-kampung-nelayan-tembus-rp18-77-miliar",
-   "pnbp-sektor-perikanan-naik-jadi-rp2-4-triliun-di-2025",
-   "kur-umkm-tembus-rp232-66-triliun-turis-asing-naik-5-38",
-   "ri-kejar-ratifikasi-ieu-cepa-sebelum-berlaku-2027",
-   "delegasi-bisnis-vanuatu-jajaki-kerja-sama-dagang-di-tei-2026",
-   "bris-jawab-bursa-soal-lonjakan-saham-buka-opsi-buyback",
-   "kur-bni-rp500-juta-dorong-usaha-mesin-kopi-siantar",
-   "pemerintah-patok-target-ai-lewat-listrik-dan-sdm-digital",
-   "investasi-kek-baru-rp46-triliun-kejar-target-rp69-triliun",
-   "iiff-terbitkan-obligasi-rp1-7-triliun-kupon-tertinggi-7-6-persen",
-   "oasa-koreksi-dana-right-issue-rp400-m-dialihkan",
-   "nine-jawab-bursa-rugi-membesar-rights-issue-dilusi-53",
-   "bcap-pefindo-afirmasi-rating-idbbb-untuk-obligasi-mnc-kapital",
-   "lpgi-sebut-opsi-pelepasan-saham-oleh-pemegang-saham-utama",
-   "toba-buka-pendanaan-s-555-juta-untuk-ekspansi-bisnis-limbah",
-   "cent-refinancing-rp12-48-triliun-pinjaman-afiliasi-diperpanjang",
-   "mbss-siapkan-buyback-saham-rp200-miliar-hingga-januari-2027",
-   "wisl-siapkan-rp500-miliar-lunasi-obligasi-jatuh-tempo-17-november",
-   "sanksi-pajak-bisa-dihapus-penuh-sampai-desember-2026",
-   "bi-tahan-suku-bunga-5-75-perkuat-insentif-jaga-rupiah",
-   "gtra-teken-fasilitas-kredit-rp195-miliar-dari-bank-mandiri",
-   "pudp-jawab-permintaan-bei-soal-volatilitas-transaksi-sahamnya",
-   "ssms-karhutla-tak-ganggu-operasional-dan-produksi-2026",
-   "jsmr-jawab-permintaan-bei-soal-volatilitas-saham",
-   "toba-jadwalkan-rupslb-27-november-dps-ditutup-4-november",
-   "ihsg-dibuka-menguat-ke-level-5-310-85",
-   "lapd-jadwalkan-ulang-rupslb-agendakan-rights-issue-2-miliar-saham",
-   "inps-revisi-rencana-rp125-m-saham-baru-dilusi-192",
-   "posa-catat-ekuitas-negatif-rp577-m-4-mal-disita-jaksa",
-   "bq-sesuaikan-waran-scmabqcx6a-usai-scma-bagi-dividen-rp8-4",
-   "bold-pefindo-taruh-8-obligasi-rp2-8-t-dalam-creditwatch",
-   "smcb-gelar-rupslb-ajukan-aktivasi-bisnis-dagang-bahan-bangunan",
-   "halo-ganti-komisaris-jane-joe-laurence-gantikan-wilfred-schultz",
-   "wika-gagal-bayar-sukuk-rupsu-tak-capai-keputusan",
-   "coin-jawab-bursa-10-dari-31-pakd-tak-lagi-terdaftar-sama",
-   "asdm-jawab-bei-soal-volatilitas-saham-klaim-tak-ada-info-baru",
-   "ppgl-panggil-rupslb-bahas-saham-bonus-dan-rombak-direksi",
-   "apex-tuntaskan-konversi-utang-hsbc-jadi-218-juta-saham",
-   "harga-emas-antam-turun-lagi-ke-rp2-554-000-per-gram",
-   "mtdl-psi-hapus-6-saham-treasuri-kepemilikan-berubah",
-   "idea-jadwalkan-ulang-rupslb-ke-12-november-2026",
-   "pool-pinjam-rp5-miliar-dari-pemegang-saham-gadai-saham-pola",
-   "hatm-laba-bersih-semester-i-2026-turun-53-pendapatan-stagnan",
-   "petani-sawit-swadaya-kaltim-ikuti-pelatihan-standar-industri",
-   "cmnp-jawab-bei-tak-ada-info-tersembunyi-rights-issue-dikaji",
-   "kepala-bnppdt-dorong-program-ekonomi-konkret-perbatasan"
-  ],
-  "dibuat": "2026-10-21T18:49:04.909Z"
  }
 ];

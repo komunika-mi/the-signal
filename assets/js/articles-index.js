@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
+  "category": "Aksi Korporasi",
+  "title": "BEKS Rombak Komite Pemantau Risiko, [Hendra Suparyadi] Lepas Jabatan",
+  "deck": "Bank Banten (BEKS) mengubah susunan Komite Pemantau Risiko setelah kontrak salah satu anggotanya berakhir 3 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEKS",
+   "Bank Banten",
+   "Komite Pemantau Risiko",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BEKS_E019_3f394815-b2bd-473a-a379-b4d9539c4999-20261208092711.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-terstruktur-zp-jatuh-tempo-30-desember-pelaksanaan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur ZP Jatuh Tempo 30 Desember: [Pelaksanaan] Otomatis",
+  "deck": "Maybank Sekuritas mengumumkan jatuh tempo 18 waran terstruktur berbasis saham blue chip pada 30 Desember 2026, perdagangan berhenti 28 Desember.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "waran terstruktur",
+   "Maybank Sekuritas",
+   "structured warrant"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ZP_E019_63974321-e2c2-4def-9c75-ae291cf9b020-20261208091955.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pamg-jawab-bursa-akui-sanksi-ojk-utang-afiliasi-lunas",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: Akui Sanksi OJK, Utang Afiliasi [Lunas]",
+  "deck": "PAMG mengonfirmasi sanksi OJK atas pinjaman tanpa bunga dari pemegang saham pengendali dan menyatakan utang itu sudah dilunasi penuh.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PAMG",
+   "sanksi OJK",
+   "transaksi afiliasi",
+   "tata kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dewa-menang-tender-bukit-asam-nilai-kontrak-rp4-2-triliun",
+  "category": "Aksi Korporasi",
+  "title": "DEWA Menang Tender Bukit Asam, Nilai [Kontrak] Rp4,2 Triliun",
+  "deck": "Darma Henwa ditetapkan sebagai pemenang tender jasa pemindahan material dan rehandling batubara dari PT Bukit Asam, dengan total nilai kontrak sekitar Rp4,2 triliun untuk periode hingga 5 tahun.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEWA",
+   "Bukit Asam",
+   "tender tambang",
+   "kontrak jasa pertambangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DEWA_E019_1578d8e4-548f-439f-9b52-5ded97c2a875-20261208085442.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
   "category": "Global",
   "title": "RI dan Uruguay Mulai Rundingkan [CEPA], Bidik Pasar Mercosur",
@@ -6440,70 +6504,6 @@ var ARTICLES = [
    "kinerja kapal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HUMI_E003_b9eb1bda-cbf6-4b0e-95ca-bc7367a97baa-20261130131642.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "avia-transaksi-afiliasi-beli-tanah-rp46-75-miliar-di-palembang",
-  "category": "Aksi Korporasi",
-  "title": "AVIA [Transaksi Afiliasi] Beli Tanah Rp46,75 Miliar di Palembang",
-  "deck": "AVIA menandatangani perjanjian jual beli tanah 36.000 meter persegi di Palembang senilai Rp46,75 miliar dengan PT Tunas Triasa Tangguh, perusahaan terafiliasi, untuk membangun pabrik mortar baru.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AVIA",
-   "transaksi afiliasi",
-   "Avia Avian",
-   "ekspansi pabrik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E025A_99c9ffeb-3957-431a-a3be-966535b796e5-20261130125732.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "avia-dematerialisasi-saham-warkat-wajib-tuntas-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "AVIA: [Dematerialisasi] Saham Warkat Wajib Tuntas 6 Mei 2030",
-  "deck": "AVIA mengumumkan pelaksanaan dematerialisasi saham. Pemegang saham fisik (warkat/SKS) wajib menukarnya ke format elektronik paling lambat 6 Mei 2030.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AVIA",
-   "dematerialisasi saham",
-   "pemegang saham",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_e03b442e-6959-4dca-8ef8-6e3b5e5d1cac-20261130125658.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-avia-2-desember-pengurangan-modal-lewat-saham-treasuri",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB AVIA 2 Desember: [Pengurangan] Modal Lewat Saham Treasuri",
-  "deck": "RUPSLB AVIA pada 2 Desember 2026 akan membahas pengalihan seluruh saham treasuri lewat pengurangan modal, yang akan mengubah Anggaran Dasar perseroan.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AVIA",
-   "RUPSLB",
-   "saham treasuri",
-   "pengurangan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_AVIA_E019_aa6cbe6b-c0e8-4613-bc26-1ee902be49b1-20261130125639.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "soci-dematerialisasi-saham-fisik-wajib-dikonversi-sebelum-2030",
-  "category": "Aksi Korporasi",
-  "title": "SOCI: [Dematerialisasi] Saham Fisik Wajib Dikonversi Sebelum 2030",
-  "deck": "SOCI mengumumkan pelaksanaan dematerialisasi saham: pemegang saham dengan sertifikat fisik (SKS) wajib mengonversi sahamnya sebelum 6 Mei 2030.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOCI",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SOCI_E019_6c05d9ca-9074-480b-a590-5f0abefc4cea-20261130120434.pdf",
   "sourceLabel": "IDX"
  }
 ];

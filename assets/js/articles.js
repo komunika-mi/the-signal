@@ -3,6 +3,128 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
+  "category": "Aksi Korporasi",
+  "title": "BEKS Rombak Komite Pemantau Risiko, [Hendra Suparyadi] Lepas Jabatan",
+  "deck": "Bank Banten (BEKS) mengubah susunan Komite Pemantau Risiko setelah kontrak salah satu anggotanya berakhir 3 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T09:27:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BEKS_E019_3f394815-b2bd-473a-a379-b4d9539c4999-20261208092711.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEKS",
+  "tags": [
+   "BEKS",
+   "Bank Banten",
+   "Komite Pemantau Risiko",
+   "Tata Kelola"
+  ],
+  "body": [
+   "PT Bank Pembangunan Daerah Banten Tbk (BEKS) menyampaikan keterbukaan informasi tentang perubahan susunan Komite Pemantau Risiko melalui Surat Keputusan Direksi Nomor 409/SK/DIR-BB/XII/2026 tanggal 7 Desember 2026, mengacu pada hasil rapat Dewan Komisaris pada 23 November 2026. Susunan baru komite ini terdiri dari Hoiruddin Hasibuan selaku Ketua, yang juga menjabat Komisaris Utama Independen, dengan dua anggota yaitu Deden Riki Hayatul Firman selaku Komisaris Independen dan Dowval sebagai pihak independen yang memiliki keahlian di bidang manajemen risiko.",
+   "Perubahan ini terjadi karena masa kontrak Hendra Suparyadi berakhir, sehingga ia tidak lagi menjabat sebagai anggota Komite Pemantau Risiko sejak 3 Desember 2026. Keputusan ini sekaligus mencabut dan menggantikan Surat Keputusan Direksi Nomor 387/SK/DIR-BB/XII/2026 yang sebelumnya mengatur susunan komite tersebut. Bank menyebutkan bahwa pergantian ini dilakukan sesuai Peraturan OJK Nomor 17 Tahun 2023 tentang Penerapan Tata Kelola bagi Bank Umum, yang mengatur bahwa pengangkatan dan pemberhentian anggota komite di bawah Dewan Komisaris harus ditetapkan Direksi berdasarkan keputusan rapat Komisaris.",
+   "Dalam laporan ini, manajemen menyatakan perubahan keanggotaan tersebut tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Susunan komite yang baru wajib diungkapkan dalam Laporan Tahunan dan dimuat di situs resmi bank."
+  ],
+  "fotoAdegan": "Empty modern bank boardroom with a long table, leather chairs, and glass partitions lit by soft morning light",
+  "takeaway": "Perubahan ini tergolong netral bagi BEKS, karena sifatnya administratif, hanya mengganti satu anggota komite yang kontraknya berakhir, tanpa ada sinyal masalah tata kelola atau benturan kepentingan yang disebutkan di dokumen. Tidak ada pos keuangan seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, yang berubah adalah struktur pengawasan risiko, yakni tim independen di bawah Dewan Komisaris yang bertugas memastikan bank mengelola risiko kredit dan operasionalnya sesuai aturan OJK, hal ini penting khususnya bagi bank daerah seperti BEKS yang riwayat kualitas asetnya kerap jadi perhatian pasar. Yang perlu dipantau selanjutnya adalah apakah susunan baru ini benar-benar tercantum di Laporan Tahunan BEKS dan situs resminya sebagaimana diwajibkan, karena dokumen ini tidak mencantumkan tenggat RUPS atau agenda korporasi lain yang terkait.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perubahan Keanggotaan Komite Pemantau Risiko PT Bank Pembangunan Daerah Banten (Perseroda) Tbk"
+ },
+ {
+  "slug": "waran-terstruktur-zp-jatuh-tempo-30-desember-pelaksanaan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur ZP Jatuh Tempo 30 Desember: [Pelaksanaan] Otomatis",
+  "deck": "Maybank Sekuritas mengumumkan jatuh tempo 18 waran terstruktur berbasis saham blue chip pada 30 Desember 2026, perdagangan berhenti 28 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T09:19:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ZP_E019_63974321-e2c2-4def-9c75-ae291cf9b020-20261208091955.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "waran terstruktur",
+   "Maybank Sekuritas",
+   "structured warrant"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP) menerbitkan pemberitahuan resmi tanggal 7 Desember 2026 bahwa 18 seri waran terstruktur yang diterbitkannya akan jatuh tempo dan dilaksanakan secara otomatis pada Rabu, 30 Desember 2026 pukul 09.00 WIB. Waran terstruktur ini berbentuk call warrant dengan penyelesaian tunai, artinya pemegangnya hanya berhak menerima uang kas jika nilai penyelesaiannya positif, bukan menerima saham fisik.",
+   "Delapan belas kode waran yang jatuh tempo beserta harga pelaksanaan dan rasio konversinya adalah: AADIZPCZ6A (Rp11.311, rasio 41,8092 waran per 1 saham AADI), AKRAZPCZ6A (Rp1.449, rasio 9,3491), AMRTZPCZ6A (Rp1.455, rasio 10,6680), BBCAZPCZ6A (Rp8.000, rasio 40), BUMIZPCZ6A (Rp280, rasio 5), CMRYZPCZ6A (Rp4.791, rasio 33,5382), CUANZPCZ6A (Rp1.250, rasio 12), DSSAZPCZ6A (Rp4.000, rasio 10), GOTOZPCZ6A (Rp55, rasio 1), INKPZPCZ6A (Rp10.500, rasio 50), ITMGZPCZ6A (Rp32.035, rasio 68,6454), KLBFZPCZ6A (Rp973, rasio 6,8082), MAPIZPCZ6A (Rp1.300, rasio 7), MYORZPCZ6A (Rp1.929, rasio 13,5059), PANIZPCZ6A (Rp8.500, rasio 60), PTROZPCZ6A (Rp4.750, rasio 45), RATUZPCZ6A (Rp5.500, rasio 50), dan UNTRZPCZ6A (Rp37.911, rasio 47,3893).",
+   "Perdagangan waran ini di bursa akan berhenti terakhir pada Rabu, 23 Desember 2026 pukul 16.00 WIB, lalu dihentikan efektif sejak Senin, 28 Desember 2026 pukul 09.00 WIB sebelum jatuh tempo pada 30 Desember. Nilai penyelesaian tunai dihitung dari selisih rata-rata harga penutupan saham acuan selama 5 hari bursa sebelum tanggal pelaksanaan dengan harga pelaksanaan, dibagi rasio konversi, lalu dikalikan jumlah waran yang dieksekusi. Jika hasil hitungan setelah dikurangi biaya pelaksanaan lebih besar dari nol, waran otomatis dieksekusi dan uangnya dibayarkan lewat KSEI satu hari bursa setelah tanggal penyelesaian. Sebaliknya, jika hasilnya nol atau negatif, seluruh waran yang masih beredar berhenti berlaku tanpa ada pembayaran apa pun kepada pemegangnya."
+  ],
+  "fotoAdegan": "Wide exterior shot of a glass office tower in Jakarta's financial district at dusk, lights turning on",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas karena jatuh tempo dan mekanisme pelaksanaan otomatis ini murni mengikuti rumus dan jadwal yang sudah dipatok dalam prospektus waran sejak awal, bukan keputusan bisnis baru dari penerbit. Yang tersentuh adalah sisi arus kas dan kewajiban kontinjensi Maybank Sekuritas sebagai penerbit: untuk setiap seri yang berakhir in-the-money (harga saham acuan di atas harga pelaksanaan), perusahaan wajib membayar tunai ke pemegang waran, sementara seri yang berakhir di bawah harga pelaksanaan gugur tanpa pembayaran sama sekali. Yang perlu dipantau adalah penghentian perdagangan waran efektif 28 Desember 2026, hari terakhir transaksi 23 Desember 2026, dan harga penyelesaian final yang baru bisa dihitung dari rata-rata harga penutupan 18 saham acuan selama lima hari bursa sebelum tanggal pelaksanaan 30 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Terkait Pelaksanaan WT Tanggal 30 Desember 2026",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Hari dan waktu terakhir perdagangan waran terstruktur"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penghentian perdagangan waran terstruktur efektif berlaku"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal pelaksanaan atau jatuh tempo waran terstruktur"
+   }
+  ]
+ },
+ {
+  "slug": "pamg-jawab-bursa-akui-sanksi-ojk-utang-afiliasi-lunas",
+  "category": "Aksi Korporasi",
+  "title": "PAMG Jawab Bursa: Akui Sanksi OJK, Utang Afiliasi [Lunas]",
+  "deck": "PAMG mengonfirmasi sanksi OJK atas pinjaman tanpa bunga dari pemegang saham pengendali dan menyatakan utang itu sudah dilunasi penuh.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T09:18:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PAMG",
+  "tags": [
+   "PAMG",
+   "sanksi OJK",
+   "transaksi afiliasi",
+   "tata kelola"
+  ],
+  "body": [
+   "PT Bima Sakti Pertiwi Tbk (PAMG) membenarkan pemberitaan media mengenai sanksi yang dijatuhkan Otoritas Jasa Keuangan (OJK) terkait transaksi utang piutang dengan pemegang saham. Dalam jawaban resmi ke Bursa Efek Indonesia, perusahaan menjelaskan bahwa transaksi itu berupa pinjaman dari pemegang saham kepada Perseroan yang digunakan untuk membayar angsuran utang kepada pihak bernama Victoria. Pinjaman tersebut tidak dikenakan bunga dan, saat itu, belum didukung penilaian kewajaran transaksi dari Kantor Jasa Penilai Publik (KJPP), yang menjadi salah satu sorotan pengawasan OJK.",
+   "Perseroan menyatakan utang kepada pemegang saham pengendali yang menjadi objek sanksi tersebut telah dilunasi sepenuhnya, sehingga kewajiban atas transaksi itu sudah selesai. Sebagai langkah perbaikan, PAMG mengaku telah melakukan transaksi pinjaman baru dengan pemegang saham yang kali ini sudah dilengkapi fairness opinion dari KJPP, serta telah menyampaikan keterbukaan informasi atas transaksi itu pada 29 Juli 2025 sesuai Peraturan OJK Nomor 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan.",
+   "Soal dampaknya, Perseroan mengakui sanksi tersebut berpengaruh terhadap kegiatan operasional, tetapi menilai dampaknya tidak signifikan terhadap kelangsungan usaha. Perseroan juga menegaskan tidak ada informasi atau kejadian material lain yang belum diungkapkan kepada OJK, Bursa, maupun publik. Surat jawaban ini ditandatangani oleh Riza Budi dari bagian sekretaris perusahaan PAMG."
+  ],
+  "fotoAdegan": "Modern glass-fronted office tower on a provincial Indonesian city street, pedestrians passing below, late afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi PAMG karena mengonfirmasi secara resmi bahwa OJK menjatuhkan sanksi akibat pinjaman dari pemegang saham pengendali yang tanpa bunga dan tanpa penilaian kewajaran independen, sebuah kelemahan tata kelola yang nyata meski akhirnya diperbaiki. Pos yang tersentuh ada di sisi arus kas dan tata kelola: pelunasan utang berarti ada uang kas yang keluar untuk membayar pemegang saham, sementara keharusan memakai fairness opinion ke depan menambah biaya kepatuhan tapi mengurangi risiko konflik kepentingan yang merugikan pemegang saham minoritas. Perlu diingat, laporan ini melanjutkan rangkaian kabar negatif PAMG pekan ini soal utang afiliasi Rp43,52 miliar dan kerugian perusahaan, jadi pelunasan utang ke pemegang saham pengendali yang disebut di sini adalah kabar baik yang terbatas di tengah tren yang masih berat. Dokumen tidak menyebut tenggat atau agenda baru ke depan, misalnya pemeriksaan lanjutan OJK, sehingga yang perlu dipantau investor adalah apakah ada sanksi tambahan atau keterbukaan informasi lanjutan dari Perseroan maupun OJK.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "dewa-menang-tender-bukit-asam-nilai-kontrak-rp4-2-triliun",
+  "category": "Aksi Korporasi",
+  "title": "DEWA Menang Tender Bukit Asam, Nilai [Kontrak] Rp4,2 Triliun",
+  "deck": "Darma Henwa ditetapkan sebagai pemenang tender jasa pemindahan material dan rehandling batubara dari PT Bukit Asam, dengan total nilai kontrak sekitar Rp4,2 triliun untuk periode hingga 5 tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T08:54:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DEWA_E019_1578d8e4-548f-439f-9b52-5ded97c2a875-20261208085442.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEWA",
+  "tags": [
+   "DEWA",
+   "Bukit Asam",
+   "tender tambang",
+   "kontrak jasa pertambangan"
+  ],
+  "body": [
+   "PT Darma Henwa Tbk (DEWA) ditetapkan sebagai pemenang tender oleh PT Bukit Asam (Persero) Tbk untuk dua paket jasa pertambangan batu bara di Tanjung Enim, Sumatera Selatan. Total nilai kedua kontrak mencapai Rp4.197.600.200.000, atau sekitar Rp4,2 triliun, menurut keterbukaan informasi yang disampaikan perusahaan ke Bursa Efek Indonesia pada 8 Desember 2026.",
+   "Paket pertama adalah jasa pemindahan material di Tanjung Enim Mining Site dengan nilai pekerjaan Rp3.657.420.200.000 atau Rp3,66 triliun. Estimasi volume pekerjaannya sekitar 76 juta meter kubik material tambang, dengan jangka waktu kontrak 54 bulan atau 4,5 tahun.",
+   "Paket kedua adalah penyediaan alat rehandling batu bara, yaitu alat pemindah ulang batu bara antar titik penyimpanan, untuk operasional Coal Handling Terminal menggunakan kendaraan listrik. Nilai pekerjaan paket ini Rp540.180.000.000 atau Rp540,18 miliar, dengan estimasi volume 60 juta ton batu bara dan jangka waktu 60 bulan atau 5 tahun. Keterbukaan informasi ditandatangani Mukson Arif Rosyidi, Direktur dan Sekretaris Perusahaan, yang menyebut penetapan sebagai pemenang tender ini berdampak positif terhadap operasional, kondisi keuangan, dan kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Electric-powered heavy equipment moving coal at an open-air coal handling terminal near a river, overcast sky",
+  "takeaway": "Laporan ini positif bagi Darma Henwa karena nilai kedua kontrak, sekitar Rp4,2 triliun, tergolong besar dan mengikat untuk jangka waktu panjang, 54 hingga 60 bulan, dari satu klien besar yaitu PT Bukit Asam. Pos yang tersentuh adalah proyeksi pendapatan dan arus kas, yakni aliran uang masuk dari pekerjaan yang berjalan, karena kontrak multi-tahun ini memberi kepastian pemasukan ke depan dibanding kontrak jangka pendek yang bisa berhenti sewaktu-waktu. Pelaku pasar biasanya mencermati kontrak semacam ini karena menambah jaminan pendapatan, meski seberapa besar pengaruhnya ke laba baru terlihat setelah pekerjaan benar-benar berjalan dan dibukukan bertahap selama masa kontrak. Yang perlu dipantau berikutnya adalah penandatanganan kontrak definitif atau perjanjian kerja sama resmi dengan Bukit Asam, karena dokumen ini baru menyatakan status sebagai pemenang tender, belum rincian perjanjian yang mengikat penuh beserta tanggal mulai kerjanya.",
+  "sentimen": "positif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting"
+ },
+ {
   "slug": "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
   "category": "Global",
   "title": "RI dan Uruguay Mulai Rundingkan [CEPA], Bidik Pasar Mercosur",

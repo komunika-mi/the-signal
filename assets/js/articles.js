@@ -3,6 +3,285 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "sanksi-ojk-ltls-rp25-juta-denda-transaksi-afiliasi-telat-lapor",
+  "category": "Aksi Korporasi",
+  "title": "Sanksi OJK LTLS Rp25 Juta: [Denda] Transaksi Afiliasi Telat Lapor",
+  "deck": "OJK mendenda Lautan Luas Rp25 juta karena telat melaporkan transaksi afiliasi berupa pinjaman antar anak dan asosiasi usaha sejak 2014.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:09:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_LTLS_E023A_1f23a82b-71cf-47da-8881-8dc4da74d533-20261208150939.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LTLS",
+  "tags": [
+   "LTLS",
+   "OJK",
+   "sanksi administratif",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Lautan Luas Tbk (LTLS) membenarkan telah dikenakan sanksi administratif oleh Otoritas Jasa Keuangan (OJK) berupa denda Rp25 juta, sesuai surat OJK No. S-2904/PM.221/2026 tertanggal 19 Oktober 2026 dan diumumkan OJK pada 4 Desember 2026. Sanksi dijatuhkan karena perseroan tidak memenuhi kewajiban pelaporan transaksi afiliasi sesuai Peraturan Bapepam-LK Nomor IX.E.1 yang berlaku saat transaksi berlangsung. Perseroan menyatakan telah melunasi denda tersebut secara penuh pada 26 Oktober 2026, sesuai tenggat yang ditetapkan OJK.",
+   "Transaksi yang dipermasalahkan adalah pemberian pinjaman dari Lautan Luas Singapore Pte. Ltd., anak usaha LTLS, kepada Lautan Hongze Chemical Industry Ltd., perusahaan asosiasi LTLS, untuk mendukung investasi penambahan kapasitas produksi. Perjanjian pinjaman ini pertama kali dibuat pada 26 Oktober 2014, lalu diperpanjang melalui tiga adendum: 10 Juli 2015, 28 Agustus 2019, dan 22 Juli 2022. Transaksi pada 2014, 2015, dan 2019 memang sudah diungkapkan dalam laporan keuangan konsolidasian sebagai transaksi pihak berelasi, tetapi perseroan mengakui tidak melaporkannya secara tersendiri sebagai transaksi afiliasi dalam jangka waktu yang diwajibkan. Pinjaman tersebut sudah selesai dan tidak lagi berlaku sejak dilunasi pada 22 Desember 2023.",
+   "Perseroan menjelaskan bahwa pada 2022 pihaknya baru menunjuk Penilai Independen untuk menilai kewajaran transaksi menggunakan laporan keuangan audit 2021 sebagai basis penilaian, lalu menyampaikan keterbukaan informasi beserta laporan pendapat kewajaran kepada OJK dan publik pada 22 Juli 2022. LTLS menegaskan sanksi ini tidak berdampak pada kondisi keuangan, operasional, reputasi, maupun kelangsungan usahanya, dan mengklaim telah menetapkan ketentuan internal baru soal transaksi afiliasi dan benturan kepentingan yang dipublikasikan di situs resminya sebagai langkah perbaikan tata kelola."
+  ],
+  "fotoAdegan": "Industrial storage tanks and pipelines at a chemical distribution plant, workers in safety vests inspecting equipment, overcast daylight",
+  "takeaway": "Laporan ini condong negatif dari sisi tata kelola, meski besaran dendanya, Rp25 juta, nyaris tidak berarti secara finansial bagi perseroan sebesar Lautan Luas. Yang tersentuh bukan laba atau arus kas, melainkan reputasi kepatuhan: transaksi afiliasi adalah transaksi antara perusahaan dengan pihak yang punya hubungan kepemilikan atau pengurus yang sama, dan wajib dilaporkan terpisah serta dinilai wajar supaya tidak merugikan pemegang saham minoritas lewat harga atau syarat yang menguntungkan sebelah pihak. Celah pelaporan ini berlangsung dari 2014 sampai baru diperbaiki pada 2022, delapan tahun lebih sebelum akhirnya ditindak OJK pada 2026, yang menunjukkan lemahnya pengawasan internal perseroan selama periode itu. Yang perlu dipantau selanjutnya adalah apakah OJK atau bursa menemukan transaksi afiliasi lain dari periode yang sama yang belum terungkap, karena dokumen ini sendiri hanya menutup satu kasus spesifik tanpa memastikan tidak ada kasus serupa lainnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik ENRG: [Laba Bersih] 9M26 Naik 31% ke US$72,8 Juta",
+  "deck": "Paparan publik tahunan ENRG digelar 11 Desember 2026, memuat laba bersih 9M2026 naik 31% menjadi US$72,8 juta dan investasi US$200 juta di HighPeak Energy AS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:09:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ENRG_E003_27c35de8-fe25-4881-8448-1104f59bb736-20261208150922.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ENRG",
+  "tags": [
+   "ENRG",
+   "migas",
+   "paparan publik",
+   "HighPeak Energy"
+  ],
+  "body": [
+   "PT Energi Mega Persada Tbk (ENRG) akan menggelar Paparan Publik Tahunan 2026 pada 11 Desember 2026, dengan pembicara Edoardus Ardianto selaku Wakil Direktur Utama dan CFO, serta Herwin W. Hidayat selaku Head of Investor Relations. Materi yang disampaikan ke Bursa Efek Indonesia menunjukkan penjualan bersih perseroan sepanjang sembilan bulan 2026 mencapai US$426 juta, naik 18 persen dibandingkan periode yang sama tahun lalu sebesar US$361,4 juta. EBITDA naik 23 persen menjadi US$276,7 juta, laba usaha melonjak 44 persen menjadi US$157,6 juta, dan laba bersih tumbuh 31 persen menjadi US$72,8 juta dari sebelumnya US$55,6 juta.",
+   "Dari sisi neraca, total aset perseroan naik 10 persen dari US$1,82 miliar pada akhir Desember 2025 menjadi US$2,01 miliar per September 2026. Ekuitas neto ikut naik 11 persen menjadi US$915,6 juta. Total liabilitas bertambah 9 persen menjadi US$1,09 miliar, dengan komposisi yang berubah: saldo fasilitas pinjaman turun dari US$320 juta menjadi US$201 juta, sementara perseroan mulai mencatatkan obligasi baru senilai US$132,4 juta yang sebelumnya tidak ada. Rasio utang terhadap ekuitas (DER) turun dari 0,39 kali pada 2025 menjadi 0,36 kali per September 2026. Secara operasional, EMP mengelola 14 wilayah kerja migas di Sumatera, Jawa Timur, Sulawesi Selatan, Mozambik, dan Amerika Serikat yang baru diakuisisi pada November 2026, dengan produksi minyak rata-rata 8.196 barel per hari, produksi gas 199 juta kaki kubik per hari, dan cadangan terbukti dan terukur (2P) sebesar 220 juta barel setara minyak. Realisasi belanja modal sampai September 2026 tercatat US$143,9 juta, terbesar di PSC Malacca Strait (27,4 persen) dan PSC Bentu (26,4 persen).",
+   "Materi paparan juga merinci investasi strategis EMP senilai US$200 juta dalam bentuk Series A Convertible Preferred Stock pada HighPeak Energy (HPK), perusahaan migas yang tercatat di NASDAQ dan beroperasi di Midland Basin, Texas, dengan lahan neto 140.439 acre dan cadangan 2P sebesar 433 juta barel setara minyak. Instrumen ini memberi EMP dividen tahunan 6 sampai 10 persen yang bisa dibayar tunai atau dalam bentuk saham (Paid in Kind), hak menominasikan satu direktur di jajaran HPK, serta opsi redemption pada tahun ketiga yang memberi imbal hasil setara 10 persen IRR bagi EMP sebagai investor. Dokumen itu juga memuat ringkasan pinjaman per 30 November 2026, termasuk fasilitas dari Deutsche Bank AG cabang Singapura senilai US$220 juta dengan bunga Term SOFR ditambah 3,50 persen yang jatuh tempo November 2028, serta sejumlah pinjaman dari Bank Mandiri untuk anak usaha dengan bunga 8 sampai 9,5 persen dan tenor hingga 2032."
+  ],
+  "fotoAdegan": "Workers inspecting pipelines and wellhead equipment at an onshore oil field in Sumatra, early morning light, hard hats visible",
+  "takeaway": "Laporan paparan publik ini condong positif bagi ENRG, karena hampir semua pos kinerja utama kompak tumbuh dua digit dan rasio utang justru mengecil, bukan membesar. Ekuitas perseroan naik 11 persen menjadi US$915,6 juta dalam sembilan bulan, modal sendiri yang menjadi penyangga kalau perusahaan merugi, sementara rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,36 kali, tanda porsi utang mengecil dibanding modal sendiri. Satu hal yang perlu dicermati, kemampuan laba usaha menutup beban bunga melandai dari 11,97 kali menjadi 11,73 kali setelah EMP menerbitkan obligasi baru senilai US$132,4 juta, sinyal beban bunga mulai naik meski belum mengkhawatirkan. Yang perlu dipantau berikutnya adalah paparan publik itu sendiri pada 11 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci realisasi target produksi akhir tahun dan perkembangan investasi US$200 juta di HighPeak Energy di Texas.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 ENRG"
+   }
+  ]
+ },
+ {
+  "slug": "unic-sewa-tangki-timbun-rp4-09-miliar-ke-kias-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "UNIC Sewa Tangki Timbun Rp4,09 Miliar ke KIAS: [Transaksi Afiliasi]",
+  "deck": "UNIC menyewa dua tangki timbun berkapasitas 6.200 ton dari PT Karyaindah Alam Sejahtera, pihak terafiliasi, senilai total Rp4,09 miliar untuk lima bulan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:06:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UNIC_E025A_386e29f3-af24-4230-a114-bda0b9d7e08b-20261208150635.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNIC",
+  "tags": [
+   "UNIC",
+   "transaksi afiliasi",
+   "Unggul Indah Cahaya",
+   "KIAS"
+  ],
+  "body": [
+   "PT Unggul Indah Cahaya Tbk (UNIC) menandatangani Perjanjian Sewa Menyewa Tangki Timbun dengan PT Karyaindah Alam Sejahtera (KIAS) pada 4 Desember 2026. Objek sewa adalah dua unit tangki timbun dengan kapasitas masing-masing 6.200 ton. Harga sewa disepakati Rp818,4 juta per bulan untuk periode lima bulan, sehingga total nilai transaksi mencapai Rp4,09 miliar.",
+   "UNIC adalah produsen Linear Alkyl Benzene (LAB), bahan baku pembuatan deterjen, dengan pabrik di Merak, Banten. Perusahaan membutuhkan tangki timbun untuk menyimpan produk jadi agar pasokan ke konsumen di wilayah Indonesia Timur tetap lancar. KIAS, pemilik tangki yang disewa, bergerak di industri pengolahan minyak goreng sawit dan turunannya. Transaksi ini digolongkan sebagai transaksi afiliasi karena Hanny Sutanto, Wakil Presiden Komisaris UNIC yang juga memegang 0,080% saham UNIC, menjabat sebagai Komisaris Utama KIAS dengan kepemilikan 0,003% saham KIAS. Selain itu, Finney Henry Katuari, Komisaris KIAS, juga tercatat sebagai pemegang saham UNIC dengan porsi 0,06%.",
+   "Karena nilai transaksi tidak melebihi 0,5% dari modal disetor UNIC dan tidak melebihi Rp5 miliar, transaksi ini dikecualikan dari kewajiban memperoleh pendapat kewajaran dari penilai independen sesuai Pasal 6 POJK No.42/POJK.04/2020. Dewan Komisaris dan Direksi UNIC menyatakan transaksi ini bukan transaksi material dan tidak mengandung benturan kepentingan."
+  ],
+  "fotoAdegan": "Rows of large cylindrical storage tanks at an industrial chemical plant, pipelines crossing concrete yard, overcast afternoon light.",
+  "takeaway": "Transaksi ini netral bagi fundamental UNIC karena nilainya hanya Rp4,09 miliar, di bawah 0,5% dari modal disetor perusahaan, sehingga terlalu kecil untuk dibaca sebagai sinyal kuat ke arah mana pun, dan sifatnya memang kebutuhan operasional biasa berupa sewa tempat penyimpanan produk jadi. Yang tersentuh hanya pos arus kas keluar UNIC sebesar Rp818,4 juta per bulan selama lima bulan untuk membayar sewa, bukan ekuitas, jumlah saham beredar, atau hak suara, jadi dampaknya ke laporan keuangan UNIC sangat terbatas. Pelaku pasar biasanya tetap mencatat transaksi afiliasi semacam ini karena melibatkan pihak yang punya kesamaan pengurus dan pemegang saham, meski di sini porsi kepemilikan kedua komisaris yang disebut sama-sama di bawah 1% baik di UNIC maupun di KIAS. Yang perlu dipantau selanjutnya adalah apakah UNIC kembali memperpanjang atau menambah kapasitas sewa tangki dari KIAS setelah periode lima bulan ini berakhir, karena dokumen tidak menyebut rencana setelahnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "public-expose-kaqi-22-desember-bahas-kinerja-q3-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KAQI 22 Desember: [Bahas] Kinerja Q3 2026",
+  "deck": "PT Jantra Grupo Indonesia Tbk (KAQI) akan menggelar Public Expose Tahunan pada 22 Desember 2026 pukul 10.00 WIB, membahas kinerja operasional dan keuangan kuartal III 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T14:57:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KAQI_E003_a11a179e-7ea8-40db-821d-e32aa0656531-20261208145800.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KAQI",
+  "tags": [
+   "KAQI",
+   "Public Expose",
+   "Bursa Efek Indonesia",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT Jantra Grupo Indonesia Tbk (KAQI) melaporkan kepada Bursa Efek Indonesia rencana penyelenggaraan Public Expose Tahunan pada Rabu, 22 Desember 2026, pukul 10.00 WIB hingga selesai. Acara digelar secara hybrid, yakni tatap muka di Grand Whiz Poins Simatupang, Jalan R.A. Kartini No. 1, Lebak Bulus, Cilandak, Jakarta Selatan, serta daring melalui Zoom Video Conference dengan tautan yang akan dibagikan kemudian.",
+   "Agenda utama acara ini adalah pemaparan kinerja operasional dan keuangan perseroan untuk periode yang berakhir 30 September 2026 atau kuartal III 2026. Direksi beserta perwakilan perseroan lainnya akan hadir memberikan penjelasan. Perseroan menetapkan bahwa hanya peserta yang sudah mendaftar lebih dulu melalui tautan formulir Google yang disertakan dalam surat yang dapat mengikuti acara tersebut.",
+   "Surat pemberitahuan ini ditandatangani oleh Direktur Utama KAQI, Imam Sujono, dan ditembuskan ke Otoritas Jasa Keuangan serta Dewan Komisaris perseroan, sebagai pemenuhan ketentuan Peraturan I-E Bursa Efek Indonesia soal kewajiban penyampaian informasi dan tata cara pelaksanaan public expose elektronik."
+  ],
+  "fotoAdegan": "Empty conference hall with rows of chairs facing a stage, morning light through tall windows in a Jakarta hotel.",
+  "takeaway": "Laporan ini netral, karena isinya hanya pemberitahuan jadwal sesuai aturan wajib Bursa, bukan keputusan keuangan yang langsung mengubah ekuitas, arus kas, atau laba per saham perseroan. Yang membuat acara ini relevan dipantau adalah agendanya: manajemen akan memaparkan kinerja kuartal III 2026, sambungan dari laporan sebelumnya bahwa laba bersih KAQI melonjak 84 persen meski pendapatan turun 9,7 persen akibat pergeseran ke sistem penjualan konsinyasi. Pemegang saham dan calon investor bisa memanfaatkan sesi tanya jawab dalam acara ini untuk meminta penjelasan langsung soal keberlanjutan tren tersebut. Yang perlu dipantau selanjutnya adalah pelaksanaan Public Expose pada 22 Desember 2026 pukul 10.00 WIB, baik secara langsung di Jakarta Selatan maupun daring via Zoom bagi peserta yang telah terdaftar.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public Expose Tahunan KAQI, hybrid offline dan online"
+   }
+  ]
+ },
+ {
+  "slug": "smcb-go-private-buyback-rp960-saham-total-rp114-08-m",
+  "category": "Aksi Korporasi",
+  "title": "SMCB [Go Private]: Buyback Rp960/Saham, Total Rp114,08 M",
+  "deck": "SMCB mematok harga pembelian kembali saham publik di Rp960 per saham, nilai maksimal Rp114,08 miliar, untuk merampungkan rencana delisting dari BEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T14:45:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E0X1_9cc1238c-b672-43a8-b6e2-ce3132838c6e-20261208144551.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "body": [
+   "PT Solusi Bangun Indonesia Tbk (SMCB) menetapkan harga pembelian kembali (buyback) saham milik pemegang saham publik sebesar Rp960 per saham, dengan total nilai maksimal Rp114,08 miliar. Pembelian kembali ini menyasar seluruh 118.836.094 saham yang dipegang masyarakat dengan kepemilikan di bawah 5 persen, setara 1,32 persen dari total saham perseroan, sebagai bagian dari rencana mengubah status dari perusahaan terbuka menjadi tertutup (go private) sekaligus mencabut pencatatan sahamnya dari Bursa Efek Indonesia (delisting). Harga tersebut ditetapkan sesuai formula dalam POJK Nomor 45 Tahun 2024, dan rencana ini akan dimintakan persetujuan pemegang saham independen, yakni pemegang saham yang tidak berafiliasi dengan direksi, komisaris, atau pengendali perseroan, dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB).",
+   "Perseroan menjelaskan lima alasan di balik rencana ini. Perdagangan saham SMCB di BEI sudah dihentikan sementara (suspensi) sejak 31 Januari 2025 karena tidak memenuhi syarat saham beredar bebas (free float) minimum, sehingga pemegang saham publik sejak itu tidak bisa bertransaksi di bursa. BEI telah menegaskan lewat surat 30 April 2026 bahwa SMCB wajib memenuhi free float 12,5 persen paling lambat 31 Maret 2027 dan 15 persen paling lambat 31 Maret 2028. Jika suspensi berlanjut hingga 24 bulan, yakni melewati 31 Januari 2027, BEI berhak mencabut pencatatan saham secara paksa (forced delisting). Perseroan sudah menyampaikan rencana delisting ini ke BEI dan OJK lewat surat 2 Desember 2026, serta telah menyampaikan laporan fakta material lewat surat 4 Desember 2026. Perseroan juga menyatakan tidak berencana mencari pendanaan baru lewat pasar modal, sehingga status perusahaan terbuka dinilai tidak lagi diperlukan.",
+   "Struktur pemegang saham SMCB saat ini dikuasai PT Semen Indonesia (Persero) Tbk dengan 7.533.148.888 saham atau 83,52 persen, disusul Taiheiyo Cement Corporation dengan 1.367.396.991 saham atau 15,16 persen. Sisanya, 1,32 persen, dipegang publik dan menjadi target buyback ini. Jajaran direksi dipimpin Rizki Kresno Edhie Hambali sebagai Direktur Utama, sementara jajaran komisaris dipimpin Daniel Tumpal S. Simanjuntak sebagai Komisaris Utama."
+  ],
+  "fotoAdegan": "Cement plant silos and conveyor belts under an overcast sky, workers in hard hats near loading trucks, industrial site",
+  "takeaway": "Laporan ini tetap condong negatif bagi pemegang saham publik SMCB, karena harga buyback Rp960 per saham ditetapkan sepihak oleh perseroan di tengah kondisi saham yang sudah tidak bisa diperdagangkan di bursa sejak Januari 2025, sehingga publik tidak punya pembanding harga pasar untuk menilai wajar atau tidaknya tawaran itu. Buyback ini akan mengurangi jumlah saham beredar milik publik menjadi nol dan menyedot kas perseroan hingga Rp114,08 miliar, sementara setelah delisting tidak ada lagi laporan laba per saham yang relevan bagi investor ritel karena sahamnya tak lagi tercatat di bursa. Yang perlu dipantau berikutnya adalah apakah perseroan bisa menuntaskan seluruh proses, termasuk persetujuan RUPSLB dan pelaksanaan buyback, sebelum 31 Januari 2027, tanggal ketika masa suspensi 24 bulan terlampaui dan BEI berpotensi memaksa delisting tanpa skema buyback yang terencana ini.",
+  "sentimen": "negatif",
+  "peristiwa": "tender-offer",
+  "judulIdx": "Aksi Korporasi - Rencana Voluntary Delisting dan Go Private",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-31",
+    "acara": "Ambang batas 24 bulan suspensi, berisiko forced delisting oleh BEI"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Batas waktu pemenuhan free float minimum 12,5 persen"
+   },
+   {
+    "tanggal": "2028-03-31",
+    "acara": "Batas waktu pemenuhan free float minimum 15 persen"
+   }
+  ]
+ },
+ {
+  "slug": "buyback-eraa-rp150-miliar-mulai-9-desember-8-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback ERAA Rp150 Miliar: [Mulai] 9 Desember-8 Maret 2027",
+  "deck": "Erajaya menyiapkan dana maksimal Rp150 miliar untuk membeli kembali sahamnya sendiri selama 9 Desember 2026 hingga 8 Maret 2027, memakai kebijakan OJK untuk kondisi pasar berfluktuasi signifikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T13:57:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de-20261208135717.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "buyback",
+   "Erajaya Swasembada",
+   "OJK"
+  ],
+  "body": [
+   "PT Erajaya Swasembada Tbk (ERAA) mengumumkan rencana pembelian kembali (buyback) sahamnya sendiri dengan dana maksimal Rp150 miliar. Rencana ini memanfaatkan kebijakan khusus Otoritas Jasa Keuangan bagi perusahaan terbuka dalam kondisi pasar yang berfluktuasi signifikan, sesuai POJK No. 13 Tahun 2023 dan surat OJK No. S-296/PM.22/2026 yang memperpanjang berlakunya kebijakan tersebut sampai 31 Desember 2026. Pembelian akan dilakukan bertahap melalui Bursa Efek Indonesia selama tiga bulan, mulai 9 Desember 2026 sampai 8 Maret 2027, dengan PT Ciptadana Sekuritas Asia sebagai perantara pedagang efek. Dana berasal dari kas internal perusahaan, tanpa batas harga khusus, karena pembelian dilakukan pada harga yang dianggap wajar oleh direksi. Jumlah saham yang bisa dibeli maksimal 797,5 juta lembar atau setara 5 persen dari modal disetor, masih jauh di bawah batas 20 persen yang diperbolehkan regulasi.",
+   "Dalam proyeksi keuangan yang disertakan, jika seluruh dana Rp150 miliar terpakai, total aset perusahaan diperkirakan turun dari Rp28,86 triliun menjadi Rp28,71 triliun, dan ekuitas atau kekayaan bersih pemegang saham turun dari Rp10,18 triliun menjadi Rp10,03 triliun per posisi 31 Desember 2025. Laba bersih dan laba per saham diproyeksikan tetap di Rp75,68 per saham karena transaksi ini dibiayai kas, bukan memengaruhi pendapatan atau laba operasional. Manajemen menyatakan buyback ini tidak akan berdampak negatif material terhadap kegiatan usaha karena modal dan arus kas perusahaan dinilai cukup untuk membiayainya bersamaan dengan operasional bisnis.",
+   "Rencana ini terbit sehari setelah Erajaya menutup program buyback sebelumnya. Dokumen menyebutkan laporan hasil pembelian kembali bernomor 178/ERAA/CS/XII/2026 tertanggal 7 Desember 2026 mencatat realisasi 674.381.100 lembar saham dalam periode yang dimulai 3 September 2026, sehingga akumulasi total saham yang pernah dibeli kembali perusahaan sejak 2020 mencapai 1.250.180.400 lembar. Selama periode buyback baru ini berlangsung, komisaris, direktur, pegawai, pemegang saham utama, serta pihak yang punya akses informasi orang dalam dilarang bertransaksi atas saham ERAA, termasuk pada hari yang sama dengan penjualan saham hasil buyback oleh perusahaan."
+  ],
+  "fotoAdegan": "Rows of smartphones and accessories displayed inside a busy electronics retail store, customers browsing under bright lighting",
+  "takeaway": "Rencana buyback ini kami nilai positif bagi fundamental Erajaya, karena dibiayai kas internal tanpa menambah utang, dan nilainya cuma sekitar 1,5 persen dari ekuitas perusahaan yang tercatat Rp10,18 triliun, sehingga risikonya ke kesehatan keuangan sangat kecil. Pos yang tersentuh adalah ekuitas, yaitu kekayaan bersih pemegang saham, yang menurut proyeksi perusahaan akan turun jadi Rp10,03 triliun begitu dana terpakai; jumlah saham beredar juga bisa berkurang sampai 5 persen jika pembelian direalisasikan penuh, yang berpotensi mengangkat laba per saham ke depan karena laba yang sama nantinya dibagi ke saham yang lebih sedikit. Yang perlu dipantau adalah laporan realisasi pembelian setelah periode buyback berakhir pada 8 Maret 2027, serta batas berlakunya kebijakan kondisi pasar berfluktuasi dari OJK yang jatuh 31 Desember 2026, mengingat rencana ini sendiri adalah kelanjutan dari program sebelumnya yang baru ditutup sehari sebelumnya dengan realisasi 674,38 juta saham.",
+  "sentimen": "positif",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Penyampaian keterbukaan informasi rencana buyback ke OJK dan BEI"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Mulai periode pembelian kembali saham"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir berlakunya kebijakan OJK kondisi pasar berfluktuasi signifikan"
+   },
+   {
+    "tanggal": "2027-03-08",
+    "acara": "Akhir periode pembelian kembali saham"
+   }
+  ]
+ },
+ {
+  "slug": "waran-unvrhdcz6a-hd-disesuaikan-efektif-14-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Waran UNVRHDCZ6A HD Disesuaikan: [Efektif] 14 Desember 2026",
+  "deck": "KGI Sekuritas menyesuaikan harga dan rasio pelaksanaan waran terstruktur UNVRHDCZ6A akibat dividen tunai UNVR, berlaku efektif 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T13:54:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_c0a46cdb-d1ab-426b-af03-a7fa364c1745-20261208135417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HD",
+  "tags": [
+   "HD",
+   "waran terstruktur",
+   "UNVR",
+   "KGI Sekuritas"
+  ],
+  "body": [
+   "PT KGI Sekuritas Indonesia (HD) mengumumkan penyesuaian harga pelaksanaan dan rasio pelaksanaan waran terstruktur (structured warrant) berkode UNVRHDCZ6A, produk investasi yang bekerja seperti opsi beli atas saham Unilever Indonesia (UNVR) dan diterbitkan oleh KGI Sekuritas. Penyesuaian ini dipicu oleh aksi korporasi pembagian dividen tunai UNVR, dan akan berlaku efektif mulai 14 Desember 2026.",
+   "Sebelum penyesuaian, harga pelaksanaan warrant ini ditetapkan Rp2.055 per saham, dengan rasio pelaksanaan 5,58919 warrant setara 1 saham UNVR. Artinya, pemegang warrant perlu menukarkan 5,58919 unit warrant untuk memperoleh 1 saham UNVR seharga Rp2.055 tersebut. Formula penyesuaian sudah diumumkan KGI Sekuritas pada 4 Desember 2026, namun angka harga dan rasio pelaksanaan yang baru belum tercantum dalam dokumen ini. Keduanya baru akan ditentukan dan diumumkan oleh KGI Sekuritas setelah penutupan pasar pada cum date 11 Desember 2026, menyesuaikan besaran dividen tunai yang dibagikan UNVR.",
+   "Laporan ini ditandatangani oleh Wahyu Budi Arianto atas nama KGI Sekuritas Indonesia selaku penerbit waran terstruktur."
+  ],
+  "fotoAdegan": "Supermarket aisle stocked with household and personal care products, a shopper browsing under bright fluorescent lights",
+  "takeaway": "Laporan ini netral bagi KGI Sekuritas karena penyesuaian seperti ini bersifat mekanis dan wajib dilakukan setiap kali saham acuan sebuah waran terstruktur, dalam hal ini UNVR, membagikan dividen, bukan keputusan bisnis yang mencerminkan kondisi keuangan penerbit. Yang tersentuh bukan laporan keuangan KGI Sekuritas, melainkan nilai ekonomis yang diterima pemegang waran: tanpa penyesuaian, harga saham UNVR otomatis turun sebesar dividen yang dibagikan pada tanggal tanpa dividen (ex date), sementara harga pelaksanaan warrant tetap, sehingga pemegang warrant dirugikan. Penyesuaian rasio dan harga pelaksanaan ini menjaga agar nilai opsi beli tersebut tidak berubah akibat pembagian dividen. Yang perlu dipantau berikutnya adalah pengumuman harga dan rasio pelaksanaan yang baru, yang akan dirilis KGI Sekuritas setelah penutupan pasar pada cum date 11 Desember 2026, sebelum berlaku efektif pada 14 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Pengumuman formula penyesuaian waran UNVRHDCZ6A"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum date, hasil penyesuaian diumumkan setelah penutupan pasar"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal efektif penyesuaian harga dan rasio pelaksanaan"
+   }
+  ]
+ },
+ {
+  "slug": "uma-pipa-oxala-energy-tak-tahu-pemicu-lonjakan-harga",
+  "category": "Aksi Korporasi",
+  "title": "UMA PIPA: Oxala Energy [Tak Tahu] Pemicu Lonjakan Harga",
+  "deck": "PIPA menjawab permintaan penjelasan BEI atas lonjakan transaksi sahamnya: tidak ada fakta material yang belum diungkap, dan pemegang saham utama belum berencana ubah kepemilikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T13:24:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E023A_26373950-bb8a-47ae-a92b-8193063a9d9f-20261208132437.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PIPA",
+  "tags": [
+   "PIPA",
+   "UMA",
+   "Oxala Energy",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "PT Oxala Energy International Tbk (PIPA) menjawab surat Bursa Efek Indonesia Nomor S-15303/BEI.PP3/12-2026 tanggal 4 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat tanggapan bernomor 061/Corsec-Oxala/XII/2026 tertanggal 8 Desember 2026 yang ditandatangani Corporate Secretary Haerul Maelani, perseroan menyatakan sepanjang pengetahuannya tidak ada informasi atau fakta material sesuai POJK 31/2015 maupun Peraturan Bursa Nomor I-E yang wajib diungkapkan namun belum disampaikan ke publik. Perseroan secara terbuka mengakui tidak mengetahui secara spesifik penyebab kenaikan harga dan aktivitas transaksi sahamnya di bursa.",
+   "Terkait kemungkinan aktivitas pemegang saham tertentu sesuai POJK 11/2017 tentang Laporan Kepemilikan Saham, perseroan menyatakan tidak mengetahui adanya transaksi pihak tertentu yang berkaitan dengan lonjakan volatilitas tersebut. Perseroan juga mengonfirmasi langsung kepada pemegang saham utamanya, dan hasilnya sampai dengan tanggal surat ini belum ada informasi mengenai rencana perubahan kepemilikan saham dari pemegang saham utama tersebut.",
+   "Mengenai rencana aksi korporasi dalam tiga bulan mendatang yang bisa memengaruhi pencatatan saham di bursa, perseroan hanya menyebutkan rencana menggelar Public Expose Tahunan 2026 untuk memaparkan perkembangan kinerja dan kegiatan usahanya, tanpa menyebut tanggal pastinya. Perseroan menegaskan akan menyampaikan setiap perkembangan rencana aksi korporasi melalui keterbukaan informasi resmi sesuai ketentuan yang berlaku."
+  ],
+  "fotoAdegan": "Wide shot of oil and gas pipelines and storage tanks at an industrial energy facility under overcast sky",
+  "takeaway": "Laporan ini netral bagi fundamental Oxala Energy karena isinya murni konfirmasi bahwa tidak ada aksi korporasi atau fakta baru yang menjelaskan lonjakan harga sahamnya, sehingga tidak ada perubahan yang bisa dihitung ke kinerja perusahaan. Tidak ada pos seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, satu-satunya hal yang relevan bagi pelaku pasar adalah soal jumlah saham yang bisa diperjualbelikan: pemegang saham utama memastikan belum berencana mengubah kepemilikannya, sehingga tidak ada sinyal bahwa pemilik besar sedang keluar dari saham ini. Pelaku pasar akan mencermati apakah pergerakan harga saham berikutnya mencerminkan informasi baru atau sekadar sentimen spekulatif, karena surat ini sendiri tidak membawa fakta material apa pun. Yang perlu dipantau berikutnya adalah Public Expose Tahunan 2026 yang disebut akan diselenggarakan dalam waktu dekat, karena di forum itu perseroan baru akan memaparkan kinerja dan rencana usahanya secara lebih rinci, meski tanggal pastinya belum diumumkan dalam surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "telkom-solution-raih-empat-penghargaan-idia-awards-2026",
   "category": "Teknologi",
   "title": "Telkom Solution Raih Empat [Penghargaan] IDIA Awards 2026",
@@ -15427,8 +15706,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-tcpi-11-desember-registrasi-ditutup-10-desember",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TCPI 11 Desember: [Registrasi] Ditutup 10 Desember",
-  "deck": "TCPI menjadwalkan Public Expose Tahunan secara daring pada 11 Desember 2026 pukul 14.00 WIB, pendaftaran ditutup 10 Desember 2026 pukul 17.00 WIB.",
+  "title": "Public Expose TCPI 11 Desember: [Laba Bersih] 9 Bulan Naik 48%",
+  "deck": "TCPI menyerahkan materi Public Expose ke BEI: laba bersih Januari-September 2026 naik 48 persen menjadi Rp210,3 miliar, acara digelar daring 11 Desember pukul 14.00 WIB.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T10:16:29",
@@ -15438,23 +15717,25 @@ var ARTICLES = [
   "tags": [
    "TCPI",
    "Public Expose",
-   "Transcoal Pacific",
-   "BEI"
+   "Laba Bersih",
+   "Transcoal Pacific"
   ],
   "body": [
-   "PT Transcoal Pacific Tbk (TCPI) melaporkan kepada Bursa Efek Indonesia rencana penyelenggaraan Public Expose Tahunan yang akan digelar secara elektronik pada Jumat, 11 Desember 2026, mulai pukul 14.00 WIB hingga selesai. Acara akan disiarkan melalui media telekonferensi Live Event, dengan manajemen yang hadir terdiri dari Direksi dan jajaran manajemen perseroan lainnya. Agenda acara ini adalah paparan publik tahunan kepada investor dan pemegang saham.",
-   "Peserta yang ingin mengikuti acara wajib mendaftar lebih dulu melalui tautan registrasi https://forms.gle/P9bYo33BDfnJUpAR8, dengan masa pendaftaran ditutup pada 10 Desember 2026 pukul 17.00 WIB. Tautan untuk masuk ke acara baru akan dikirimkan ke alamat email yang terdaftar setelah periode registrasi berakhir, dan nama peserta saat login ke aplikasi Zoom harus sesuai dengan data pendaftaran. Surat ini ditandatangani oleh Denry Raymond Lelo selaku Direktur Utama TCPI.",
-   "Sesuai Peraturan I-E Bursa Efek Indonesia, perseroan wajib menyerahkan materi Paparan Publik kepada bursa paling lambat tiga hari bursa sebelum acara berlangsung. TCPI menyatakan akan menyampaikan materi tersebut pada Selasa, 8 Desember 2026."
+   "PT Transcoal Pacific Tbk (TCPI) menyerahkan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada Selasa, 8 Desember 2026, sesuai jadwal yang sudah diumumkan sebelumnya. Materi itu memuat kinerja keuangan terbaru perseroan: laba bersih sepanjang Januari hingga September 2026 tercatat Rp210,28 miliar, naik 48 persen dibandingkan periode yang sama tahun lalu sebesar Rp141,91 miliar.",
+   "Kenaikan laba itu didorong oleh pendapatan usaha yang naik 14 persen menjadi Rp1,63 triliun dan EBITDA, yakni laba sebelum bunga, pajak, depresiasi, dan amortisasi yang jadi ukuran kasar kemampuan perusahaan menghasilkan uang dari operasinya, yang naik 11 persen menjadi Rp551,37 miliar. Rasio laba bersih terhadap pendapatan naik dari 10 persen menjadi 13 persen, artinya setiap rupiah pendapatan yang masuk kini menyisakan laba lebih besar dibandingkan tahun lalu.",
+   "Sesuai rencana yang sudah disampaikan TCPI sejak 27 November 2026, Public Expose Tahunan ini akan digelar secara daring pada Jumat, 11 Desember 2026 pukul 14.00 WIB melalui aplikasi Zoom, dengan Direksi dan jajaran manajemen perseroan hadir memaparkan kinerja dan rencana bisnis. Peserta yang berminat wajib mendaftar lebih dulu melalui tautan resmi, dengan masa pendaftaran ditutup pada 10 Desember 2026 pukul 17.00 WIB, dan tautan masuk ke acara baru dikirim ke email peserta setelah registrasi ditutup.",
+   "Dari sisi posisi keuangan per akhir September 2026, jumlah aset TCPI naik 12 persen menjadi Rp4,32 triliun dan jumlah ekuitas, yaitu selisih antara aset dan utang atau modal yang benar-benar menjadi milik pemegang saham, naik 8 persen menjadi Rp2,39 triliun dibandingkan akhir 2025. Namun rasio lancar, yang mengukur kemampuan aset jangka pendek menutup utang jangka pendek, turun dari 133 persen menjadi 96 persen, artinya aset lancar perseroan kini sedikit lebih kecil dibandingkan utang yang jatuh tempo dalam setahun. Rasio utang terhadap ekuitas juga naik dari 74 persen menjadi 81 persen, menunjukkan porsi utang terhadap modal sendiri yang sedikit membesar.",
+   "Materi itu juga menunjukkan bahwa laba tahun berjalan perseroan hingga September 2026 sebesar Rp210,28 miliar sudah melampaui target laba sepanjang tahun 2026 yang dipatok manajemen sendiri sebesar Rp195 miliar, dengan prognosa laba penuh tahun 2026 diperkirakan mencapai Rp280,01 miliar."
   ],
   "fotoAdegan": "Tugboat pushing a loaded coal barge along a wide brown river under an overcast morning sky",
-  "takeaway": "Laporan ini netral bagi penilaian fundamental TCPI, sebab isinya hanya jadwal dan tata cara pendaftaran acara tahunan, tanpa ada keputusan korporasi atau angka keuangan baru yang diumumkan. Dokumen ini sendiri belum menyentuh pos-pos kinerja seperti ekuitas, arus kas, atau laba per saham, karena yang disampaikan baru rencana acara, bukan isi materi presentasinya, jadi dampaknya ke penilaian perusahaan belum bisa dinilai dari surat ini saja. Yang perlu dipantau selanjutnya adalah materi Paparan Publik yang wajib diserahkan TCPI ke BEI paling lambat 8 Desember 2026, serta pelaksanaan acaranya sendiri pada 11 Desember 2026 pukul 14.00 WIB, karena di situlah biasanya manajemen mengungkap rencana bisnis dan kinerja terbaru perseroan kepada investor.",
-  "sentimen": "netral",
+  "takeaway": "Materi Public Expose ini POSITIF bagi penilaian fundamental TCPI, karena laba bersih sembilan bulan pertama 2026 melonjak 48 persen dan sudah melampaui target laba setahun penuh yang dipatok manajemen sendiri. Yang tersentuh adalah ekuitas, yang tumbuh 8 persen menjadi Rp2,39 triliun seiring laba ditahan yang membesar, serta beban usaha yang justru turun 2 persen meski pendapatan naik, tanda efisiensi operasional yang membaik. Satu sinyal yang perlu dicermati adalah rasio lancar yang merosot dari 133 persen menjadi 96 persen, yang berarti utang jangka pendek perseroan kini sedikit lebih besar daripada aset lancarnya, sementara rasio utang terhadap ekuitas juga naik dari 74 persen menjadi 81 persen seiring pembangunan kapal baru yang digenjot. Yang perlu dipantau selanjutnya adalah pelaksanaan Public Expose pada 11 Desember 2026 pukul 14.00 WIB, karena di situlah manajemen biasanya menjelaskan langsung bagaimana mereka menjaga likuiditas di tengah ekspansi armada yang membesar ini.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-08",
-    "acara": "Batas penyampaian materi Paparan Publik ke BEI"
+    "acara": "Penyampaian materi Public Expose ke BEI"
    },
    {
     "tanggal": "2026-12-10",
@@ -15464,7 +15745,16 @@ var ARTICLES = [
     "tanggal": "2026-12-11",
     "acara": "Pelaksanaan Public Expose Tahunan pukul 14.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-08T14:15:16",
+    "ringkas": "TCPI menyerahkan materi Public Expose: laba bersih 9 bulan 2026 naik 48 persen jadi Rp210,3 miliar, melampaui target setahun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TCPI_E003_112e9ed7-2b03-42af-9ecf-67593cf86931-20261208141518.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-08T14:15:16"
  },
  {
   "slug": "obligasi-sukuk-bwpt-tahap-ii-rp550-m-bunga-9-5-12",
@@ -35930,8 +36220,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-oliv-7-desember-rombak-direksi-dan-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB OLIV 7 Desember: [Rombak] Direksi dan Komisaris",
-  "deck": "RUPSLB OLIV digelar 7 Desember 2026 untuk mengganti seluruh jajaran Direksi dan Dewan Komisaris dengan enam calon pengurus baru.",
+  "title": "RUPSLB OLIV 7 Desember: Rombak Direksi-Komisaris [Disetujui]",
+  "deck": "RUPSLB OLIV menyetujui perombakan Direksi dan Dewan Komisaris dengan dukungan 99,99 persen suara. Susunan baru efektif sejak 7 Desember 2026 hingga 28 Desember 2030.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T14:12:10",
@@ -35942,32 +36232,34 @@ var ARTICLES = [
    "OLIV",
    "RUPSLB",
    "Direksi",
-   "Dewan Komisaris"
+   "Komisaris"
   ],
   "body": [
-   "PT Atlas Nexus Group Tbk (OLIV) memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 7 Desember 2026, pukul 14.00 WIB, di Landmark Pluit Office Tower, Tower E7 Unit 7-C, Jakarta Utara. Rapat juga bisa diikuti secara elektronik melalui sistem eASY.KSEI. Agenda tunggalnya adalah perubahan susunan Direksi dan Dewan Komisaris Perseroan, dengan dasar Pasal 9 ayat 4 huruf e Anggaran Dasar Perseroan dan Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik.",
-   "Dokumen pemanggilan mencantumkan calon pengurus baru. Untuk Direksi: Jayden Lee sebagai calon Direktur Utama, Wang Xiaoxuan dan Sri Rahayu sebagai calon Direktur. Untuk Dewan Komisaris: Yan Xiamei sebagai calon Komisaris Utama, Qiu Shaohua sebagai calon Komisaris, dan Roni sebagai calon Komisaris Independen. Riwayat hidup yang disertakan menunjukkan Wang Xiaoxuan dan Qiu Shaohua saat ini masih menjabat Direktur dan Komisaris di PT Olive Power Invest, sementara Yan Xiamei menjabat Direktur di PT Jieyun Investasi Energi Baru Indonesia. Nama lain membawa latar belakang di sektor keuangan Hong Kong (Jayden Lee, bekas CEO Phoenix Capital Hong Kong), travel (Sri Rahayu, Qiu Shaohua), dan pertambangan (Roni, pernah di PT Blue Birds Investment dan sejumlah perusahaan alat berat).",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham per Kamis, 12 November 2026 pukul 16.00 WIB (recording date). Bagi yang tidak bisa hadir fisik, surat kuasa harus diserahkan ke PT Bima Registra selaku Biro Administrasi Efek paling lambat Jumat, 4 Desember 2026 pukul 16.00 WIB. Perseroan tidak mengirim undangan terpisah, sehingga pemanggilan ini berlaku sebagai undangan resmi bagi seluruh pemegang saham."
+   "PT Atlas Nexus Group Tbk (OLIV) resmi merombak jajaran Direksi dan Dewan Komisaris dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Senin, 7 Desember 2026. Seluruh agenda disetujui dengan dukungan 99,99 persen suara dari pemegang saham yang hadir, sementara 100 suara (0,01 persen) menolak dan tidak ada suara abstain.",
+   "Rapat menyetujui pengunduran diri empat pengurus lama, yaitu Alvien Febryan sebagai Direktur Utama, Jayden Lee sebagai Direktur, Melvin Julian sebagai Komisaris Utama, dan Christiandi Djaya Suryana sebagai Komisaris Independen. Pengunduran diri itu berlaku efektif sejak rapat ditutup, dan Perseroan memberikan pembebasan tanggung jawab penuh (acquit et de charge) kepada mereka atas kinerja yang tercermin dalam laporan tahunan dan laporan keuangan selama masa jabatan masing-masing.",
+   "Sebagai pengganti, rapat mengangkat susunan baru yang berlaku efektif sejak penutupan rapat hingga 28 Desember 2030. Jayden Lee naik menjadi Direktur Utama, didampingi Wang Xiaoxuan dan Sri Rahayu sebagai Direktur. Di jajaran komisaris, Yan Xiamei menjadi Komisaris Utama, didampingi Qiu Shaohua sebagai Komisaris dan Roni sebagai Komisaris Independen. Susunan ini sama persis dengan daftar calon yang sudah diumumkan Perseroan dalam pemanggilan rapat pada pertengahan November lalu.",
+   "Rapat dihadiri pemegang saham yang mewakili 1.290.815.112 saham, atau 67,94 persen dari seluruh saham berhak suara, sehingga syarat kuorum terpenuhi. Agenda tunggal rapat ini adalah perubahan susunan Direksi dan Dewan Komisaris, sesuai dengan yang pertama kali diumumkan melalui pemanggilan RUPSLB sebelumnya."
   ],
   "fotoAdegan": "Rows of chairs arranged in a modern office conference hall before a shareholders meeting, Jakarta high-rise interior, soft morning light.",
-  "takeaway": "Laporan ini netral bagi emiten karena baru berupa pemanggilan rapat, bukan hasil akhir, sehingga belum ada kepastian apakah seluruh calon direksi dan komisaris baru ini akan disetujui pemegang saham. Yang tersentuh di sini adalah tata kelola perusahaan, bukan angka keuangan seperti ekuitas atau laba per saham, tetapi pergantian hampir seluruh jajaran pengurus tetap penting dipantau karena bisa mengubah arah strategi dan cara perusahaan dikelola ke depan, apalagi beberapa calon membawa latar belakang di perusahaan lain yang berbeda sektor. Yang perlu dipantau berikutnya adalah batas akhir penyerahan surat kuasa pada 4 Desember 2026 pukul 16.00 WIB dan hasil voting RUPSLB pada 7 Desember 2026, yang akan menentukan apakah susunan Direksi dan Komisaris baru ini benar-benar disahkan.",
+  "takeaway": "Laporan ini netral bagi OLIV karena hasil RUPSLB, yaitu pergantian hampir seluruh direksi dan komisaris, berjalan sesuai rencana yang sudah diumumkan sejak pemanggilan rapat, tanpa kejutan baru pada struktur permodalan atau arah bisnis perusahaan. Pergantian pengurus semacam ini menyentuh sisi tata kelola perusahaan, bukan angka-angka seperti ekuitas, arus kas, atau laba per saham, tetapi pelaku pasar tetap mencermatinya karena tim manajemen baru bisa membawa perubahan strategi atau kebijakan yang belum tergambar dari dokumen ini. Yang perlu dipantau berikutnya adalah langkah awal dari jajaran Direksi dan Komisaris baru ini, terutama apakah ada perubahan rencana bisnis atau transaksi material yang diumumkan selama masa jabatan mereka yang berlangsung hingga 28 Desember 2030.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-12",
-    "acara": "Recording date, batas pencatatan pemegang saham berhak hadir"
-   },
-   {
-    "tanggal": "2026-12-04",
-    "acara": "Batas akhir penyerahan surat kuasa ke BAE pukul 16.00 WIB"
-   },
-   {
-    "tanggal": "2026-12-07",
-    "acara": "RUPSLB membahas perubahan susunan Direksi dan Komisaris"
+    "tanggal": "2030-12-28",
+    "acara": "Akhir periode jabatan Direksi dan Komisaris baru hasil RUPSLB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-08T14:08:56",
+    "ringkas": "RUPSLB OLIV menyetujui perombakan Direksi-Komisaris dengan 99,99 persen suara, susunan baru resmi berlaku sejak 7 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_OLIV_E013_53065701-1b89-4951-81e4-f9788f285c64-20261208140858.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-08T14:08:56"
  },
  {
   "slug": "kualitas-kredit-bri-membaik-npl-turun-ke-2-85",

@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "sanksi-ojk-ltls-rp25-juta-denda-transaksi-afiliasi-telat-lapor",
+  "category": "Aksi Korporasi",
+  "title": "Sanksi OJK LTLS Rp25 Juta: [Denda] Transaksi Afiliasi Telat Lapor",
+  "deck": "OJK mendenda Lautan Luas Rp25 juta karena telat melaporkan transaksi afiliasi berupa pinjaman antar anak dan asosiasi usaha sejak 2014.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LTLS",
+   "OJK",
+   "sanksi administratif",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_LTLS_E023A_1f23a82b-71cf-47da-8881-8dc4da74d533-20261208150939.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik ENRG: [Laba Bersih] 9M26 Naik 31% ke US$72,8 Juta",
+  "deck": "Paparan publik tahunan ENRG digelar 11 Desember 2026, memuat laba bersih 9M2026 naik 31% menjadi US$72,8 juta dan investasi US$200 juta di HighPeak Energy AS.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ENRG",
+   "migas",
+   "paparan publik",
+   "HighPeak Energy"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ENRG_E003_27c35de8-fe25-4881-8448-1104f59bb736-20261208150922.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "unic-sewa-tangki-timbun-rp4-09-miliar-ke-kias-transaksi-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "UNIC Sewa Tangki Timbun Rp4,09 Miliar ke KIAS: [Transaksi Afiliasi]",
+  "deck": "UNIC menyewa dua tangki timbun berkapasitas 6.200 ton dari PT Karyaindah Alam Sejahtera, pihak terafiliasi, senilai total Rp4,09 miliar untuk lima bulan.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNIC",
+   "transaksi afiliasi",
+   "Unggul Indah Cahaya",
+   "KIAS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UNIC_E025A_386e29f3-af24-4230-a114-bda0b9d7e08b-20261208150635.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-kaqi-22-desember-bahas-kinerja-q3-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KAQI 22 Desember: [Bahas] Kinerja Q3 2026",
+  "deck": "PT Jantra Grupo Indonesia Tbk (KAQI) akan menggelar Public Expose Tahunan pada 22 Desember 2026 pukul 10.00 WIB, membahas kinerja operasional dan keuangan kuartal III 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KAQI",
+   "Public Expose",
+   "Bursa Efek Indonesia",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KAQI_E003_a11a179e-7ea8-40db-821d-e32aa0656531-20261208145800.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smcb-go-private-buyback-rp960-saham-total-rp114-08-m",
+  "category": "Aksi Korporasi",
+  "title": "SMCB [Go Private]: Buyback Rp960/Saham, Total Rp114,08 M",
+  "deck": "SMCB mematok harga pembelian kembali saham publik di Rp960 per saham, nilai maksimal Rp114,08 miliar, untuk merampungkan rencana delisting dari BEI.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMCB",
+   "go private",
+   "delisting",
+   "buyback saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E0X1_9cc1238c-b672-43a8-b6e2-ce3132838c6e-20261208144551.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buyback-eraa-rp150-miliar-mulai-9-desember-8-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback ERAA Rp150 Miliar: [Mulai] 9 Desember-8 Maret 2027",
+  "deck": "Erajaya menyiapkan dana maksimal Rp150 miliar untuk membeli kembali sahamnya sendiri selama 9 Desember 2026 hingga 8 Maret 2027, memakai kebijakan OJK untuk kondisi pasar berfluktuasi signifikan.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "buyback",
+   "Erajaya Swasembada",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de-20261208135717.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-unvrhdcz6a-hd-disesuaikan-efektif-14-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Waran UNVRHDCZ6A HD Disesuaikan: [Efektif] 14 Desember 2026",
+  "deck": "KGI Sekuritas menyesuaikan harga dan rasio pelaksanaan waran terstruktur UNVRHDCZ6A akibat dividen tunai UNVR, berlaku efektif 14 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HD",
+   "waran terstruktur",
+   "UNVR",
+   "KGI Sekuritas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_c0a46cdb-d1ab-426b-af03-a7fa364c1745-20261208135417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-pipa-oxala-energy-tak-tahu-pemicu-lonjakan-harga",
+  "category": "Aksi Korporasi",
+  "title": "UMA PIPA: Oxala Energy [Tak Tahu] Pemicu Lonjakan Harga",
+  "deck": "PIPA menjawab permintaan penjelasan BEI atas lonjakan transaksi sahamnya: tidak ada fakta material yang belum diungkap, dan pemegang saham utama belum berencana ubah kepemilikan.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PIPA",
+   "UMA",
+   "Oxala Energy",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E023A_26373950-bb8a-47ae-a92b-8193063a9d9f-20261208132437.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "telkom-solution-raih-empat-penghargaan-idia-awards-2026",
   "category": "Teknologi",
   "title": "Telkom Solution Raih Empat [Penghargaan] IDIA Awards 2026",
@@ -6376,136 +6504,6 @@ var ARTICLES = [
    "HSC"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RLCO_E003_caeec45c-7546-46aa-9f6e-4b7ed70f37c8-20261130162835.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-pnse-19-24-november-tanggapan-saham-turun-24-6-ke-rp282",
-  "category": "Aksi Korporasi",
-  "title": "UMA PNSE 19-24 November: [Tanggapan] Saham Turun 24,6% ke Rp282",
-  "deck": "BEI meminta penjelasan PNSE setelah harga sahamnya turun 24,60 persen ke Rp282 dan volume transaksi melonjak dalam sepekan terakhir.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNSE",
-   "UMA",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PNSE_E019_980116a8-08e7-49f7-ace9-b16ab28723c8-20261130162157.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-tcpi-6-januari-private-placement-maks-10-saham-baru",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TCPI 6 Januari: [Private Placement] Maks 10% Saham Baru",
-  "deck": "TCPI menggelar RUPSLB 6 Januari 2027 untuk meminta restu pemegang saham independen atas private placement hingga 10 persen saham baru, memperbarui rencana 2025 yang belum terealisasi.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TCPI",
-   "RUPSLB",
-   "Private Placement",
-   "PMTHMETD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TCPI_E001_4e084c6c-0975-4c09-9283-036f1489bb12-20261130161749.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penggabungan-ppln-pln-nd-resmi-gabung-ke-pln-es-efektif-1-november",
-  "category": "Aksi Korporasi",
-  "title": "[Penggabungan] PPLN: PLN ND Resmi Gabung ke PLN ES Efektif 1 November",
-  "deck": "PLN menggabungkan anak usahanya, PLN Nusa Daya, ke dalam PLN ES. Entitas hasil gabungan berganti nama jadi PLN Services, efektif 1 November 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPLN",
-   "penggabungan usaha",
-   "anak usaha",
-   "subholding O&M"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PPLN_E017B_fa93a7c5-acbb-4e00-9d68-3593765ed5b0-20261130161723.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pgun-klarifikasi-uma-tak-ada-rencana-aksi-korporasi",
-  "category": "Aksi Korporasi",
-  "title": "PGUN Klarifikasi [UMA]: Tak Ada Rencana Aksi Korporasi",
-  "deck": "PGUN menyatakan tidak ada fakta material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan, menanggapi permintaan penjelasan Bursa atas volatilitas sahamnya.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PGUN",
-   "Pradiksi Gunatama",
-   "UMA",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PGUN_E023A_f23243a6-7968-4063-9352-53e634a2c439-20261130160130.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-foru-rp555-miliar-pinjaman-ke-borneo-prima",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi FORU Rp555 Miliar: [Pinjaman] ke Borneo Prima",
-  "deck": "FORU meminjamkan hingga Rp555 miliar dana hasil rights issue ke afiliasi Borneo Prima, setara 47,87% ekuitas, tanpa perlu persetujuan RUPS.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FORU",
-   "Transaksi Afiliasi",
-   "Transaksi Material",
-   "Rights Issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FORU_E019_6bd5d727-2d62-4b1e-9cb7-eda9cf51f791-20261130155434.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-sukuk-smii-rp4-61-triliun-dicatatkan-di-bei-21-desember",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi-Sukuk SMII Rp4,61 Triliun: [Dicatatkan] di BEI 21 Desember",
-  "deck": "SMI menerbitkan obligasi tahap III Rp3,37 triliun dan sukuk mudharabah tahap II Rp1,24 triliun, kupon 7,40-8,25 persen per tahun, rating AAA dari Pefindo.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMII",
-   "obligasi",
-   "sukuk mudharabah",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SMII_E021_cbc20e0b-4e45-4fe0-bbba-7650b26ccd1d-20261130154118.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan",
-  "category": "Industri",
-  "title": "KKP dan Polri Luncurkan Program [Blue Policing] untuk Nelayan",
-  "deck": "KKP dan Polri menandatangani komitmen aksi pengamanan laut dan perlindungan nelayan bernama Blue Policing, diresmikan di Kampung Nelayan Merah Putih Tanjung Banun, Batam.",
-  "date": "30 November 2026",
-  "image": "assets/img/kkp-dan-polri-luncurkan-program-blue-policing-untuk-nelayan.jpg",
-  "imageV": "mx2zrp2x",
-  "tags": [
-   "KKP",
-   "Polri",
-   "Blue Policing",
-   "Nelayan"
-  ],
-  "kreditFoto": "Kementerian Kelautan dan Perikanan",
-  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-polri-perkuat-ekonomi-biru-lewat-program-blue-policing-27nJ.html",
-  "sourceLabel": "Kementerian Kelautan dan Perikanan"
- },
- {
-  "slug": "mlia-tanggapi-bursa-soal-volatilitas-saham-nihil-info-material",
-  "category": "Aksi Korporasi",
-  "title": "MLIA Tanggapi Bursa soal Volatilitas Saham: [Nihil] Info Material",
-  "deck": "MLIA menjawab surat Bursa soal lonjakan volatilitas transaksi sahamnya: tidak ada informasi material, rencana aksi korporasi, maupun perubahan kepemilikan pemegang saham utama atau pengendali.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MLIA",
-   "Mulia Industrindo",
-   "Bursa Efek Indonesia",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MLIA_E023A_b84dbf98-024b-4b94-b140-2f759981345e-20261130150311.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -20,6 +20,54 @@ var ARTICLES = [
   "sourceLabel": "Bank Indonesia"
  },
  {
+  "slug": "public-expose-sstm-16-des-laba-bersih-2026-diproyeksi-rp16-88-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SSTM 16 Des: [Laba Bersih] 2026 Diproyeksi Rp16,88 M",
+  "deck": "Materi public expose SSTM memproyeksikan laba bersih 2026 Rp16,88 miliar, berbalik dari rugi Rp19,07 miliar pada 2025, meski penjualan diperkirakan turun.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SSTM",
+   "Sunson Textile",
+   "public expose",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SSTM_E003_3cccacdc-fb8d-4380-be13-9382a9baf872-20261208103318.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "moya-beli-40-saham-abhi-abhu-rp63-5-miliar-dari-pp-infra-akuisisi",
+  "category": "Aksi Korporasi",
+  "title": "MOYA Beli 40% Saham ABHI-ABHU Rp63,5 Miliar dari PP Infra [Akuisisi]",
+  "deck": "MOYA membeli 40% saham dua anak usaha pengolahan air di Batam dari PT PP Infrastruktur senilai total Rp63,5 miliar, dibayar tunai dari kas internal.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MOYA",
+   "akuisisi saham",
+   "anak usaha",
+   "PP Infrastruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MOYA_E019_7f5d09ce-7955-4ec8-97f1-c81831db8595-20261208102401.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-smcb-14-januari-2027-delisting-dan-go-private-dimintakan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SMCB 14 Januari 2027: [Delisting] dan Go Private Dimintakan",
+  "deck": "RUPSLB SMCB dijadwalkan 14 Januari 2027 untuk meminta persetujuan pemegang saham independen atas rencana go private, delisting, dan pembelian kembali seluruh saham publik.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMCB",
+   "RUPSLB",
+   "Delisting",
+   "Go Private"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E001_61be1d15-4ef7-4765-8807-b978e4e5223c-20261208101627.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",
   "category": "Perbankan",
   "title": "bank bjb dan BASARNAS [Jalin] Kerja Sama Layanan Keuangan",
@@ -35,6 +83,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482502-bank-bjb-dan-basarnas-jalin-kerja-sama-perkuat-ekosistem-layanan-keuangan"
+ },
+ {
+  "slug": "ucid-presiden-komisaris-kenji-takaku-mundur-efektif-tunggu-rupslb",
+  "category": "Aksi Korporasi",
+  "title": "UCID: Presiden Komisaris Kenji Takaku Mundur, [Efektif] Tunggu RUPSLB",
+  "deck": "Presiden Komisaris Kenji Takaku mengajukan pengunduran diri pada 7 Desember 2026; keberlakuannya menunggu keputusan RUPSLB terdekat.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UCID",
+   "Uni-Charm Indonesia",
+   "komisaris",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UCID_E019_21e7a0bc-ff4e-4027-aad6-39c96865e8e2-20261208095018.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
@@ -6441,70 +6505,6 @@ var ARTICLES = [
    "CPO"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SGRO_E003_9aed4799-311d-44c8-ba9a-46c9f13b8f84-20261130145702.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mesop-arto-tahap-i-ii-89-9-juta-opsi-rp2-150-mulai-7-des",
-  "category": "Aksi Korporasi",
-  "title": "[MESOP] ARTO Tahap I-II: 89,9 Juta Opsi Rp2.150, Mulai 7 Des",
-  "deck": "Bank Jago membuka periode pelaksanaan opsi saham karyawan Tahap I dan II Periode II 2026 pada harga Rp2.150 per saham, berlangsung 7 Desember 2026 hingga 25 Januari 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARTO",
-   "Bank Jago",
-   "MESOP",
-   "Opsi Saham Karyawan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ARTO_E019_be5e4d48-8c25-4b6e-a335-dc006347177e-20261130141555.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-atic-6-januari-2027-pemanggilan-15-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ATIC 6 Januari 2027: [Pemanggilan] 15 Desember",
-  "deck": "ATIC akan menggelar RUPSLB pada 6 Januari 2027. Pemegang saham per 14 Desember 2026 berhak hadir, agenda resmi baru diumumkan 15 Desember 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATIC",
-   "RUPSLB",
-   "Anabatic Technologies",
-   "Pasar Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ATIC_E001_20c03f37-8b24-48d8-9eb2-5220b0acce0d-20261130141351.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "post-koreksi-susunan-pengurus-komisaris-baru-yoedhi-swastanto",
-  "category": "Aksi Korporasi",
-  "title": "POST Koreksi Susunan Pengurus: [Komisaris] Baru Yoedhi Swastanto",
-  "deck": "Pos Indonesia mengoreksi laporan pengurus dan menegaskan Yoedhi Swastanto jadi komisaris baru sejak 7 September 2026, setelah tiga kali ganti Direktur Utama dalam 14 bulan.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "Pos Indonesia",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E036_0be70200-0d96-45c9-9671-7ead8e136914-20261130141127.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "post-rombak-direksi-komisaris-iskandar-resmi-dirut-utama",
-  "category": "Aksi Korporasi",
-  "title": "POST Rombak Direksi-Komisaris, [Iskandar] Resmi Dirut Utama",
-  "deck": "Pos Indonesia melaporkan susunan direksi dan komisaris baru berdasarkan akta notaris 7 September 2026: Muhammad Iskandar jadi Direktur Utama, didampingi lima direktur dan tujuh komisaris baru.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "Direksi",
-   "Dewan Komisaris",
-   "Pos Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E019_3efddc90-be12-4e1c-9d36-531f162351a5-20261130140034.pdf",
   "sourceLabel": "IDX"
  }
 ];

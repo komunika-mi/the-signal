@@ -29,6 +29,122 @@ var ARTICLES = [
   "fotoGagal": 1
  },
  {
+  "slug": "public-expose-sstm-16-des-laba-bersih-2026-diproyeksi-rp16-88-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SSTM 16 Des: [Laba Bersih] 2026 Diproyeksi Rp16,88 M",
+  "deck": "Materi public expose SSTM memproyeksikan laba bersih 2026 Rp16,88 miliar, berbalik dari rugi Rp19,07 miliar pada 2025, meski penjualan diperkirakan turun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T10:33:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SSTM_E003_3cccacdc-fb8d-4380-be13-9382a9baf872-20261208103318.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SSTM",
+  "tags": [
+   "SSTM",
+   "Sunson Textile",
+   "public expose",
+   "laba bersih"
+  ],
+  "body": [
+   "Sunson Textile Manufacturer Tbk (SSTM) menyampaikan materi public expose tahunan yang akan digelar di Bandung pada 16 Desember 2026. Dalam materi itu, perusahaan pemintal benang ini memaparkan realisasi kinerja Januari-September 2026 sekaligus proyeksi untuk sepanjang tahun 2026.",
+   "Selama sembilan bulan pertama 2026, SSTM mencatat penjualan bersih Rp216,48 miliar dengan laba kotor Rp9,91 miliar atau setara margin 4,58 persen dari penjualan. Namun dari sisi operasional, perusahaan masih merugi Rp2,61 miliar, setara minus 1,21 persen dari penjualan. Meski begitu, laba sebelum pajak tercatat Rp14,85 miliar dan laba bersih Rp14,24 miliar.",
+   "Untuk sepanjang tahun 2026, SSTM memproyeksikan penjualan bersih Rp260 miliar, lebih rendah dibanding realisasi 2025 yang sebesar Rp274,48 miliar. Namun laba usaha diproyeksikan positif Rp5,36 miliar atau margin 2,06 persen, berbalik dari rugi usaha Rp0,89 miliar pada 2025. Laba bersih penuh tahun 2026 diproyeksikan Rp16,88 miliar, berbalik dari rugi bersih Rp19,07 miliar yang dibukukan perusahaan pada 2025. Jajaran direksi perusahaan saat ini dipimpin Presiden Direktur Purnawan Suriadi, dengan Sundjono Suriadi sebagai Presiden Komisaris."
+  ],
+  "fotoAdegan": "Workers monitoring rows of yarn spinning machines in a large textile factory, soft industrial lighting",
+  "takeaway": "Laporan ini condong positif karena SSTM memproyeksikan laba bersih 2026 berbalik dari rugi Rp19,07 miliar di 2025 menjadi untung Rp16,88 miliar, meski perlu dicatat penjualan justru diproyeksikan turun dan laba usaha sembilan bulan pertama masih negatif. Yang tersentuh di sini adalah laba usaha, yaitu untung atau rugi dari bisnis inti pemintalan benang sebelum dihitung pos lain seperti bunga atau selisih kurs, karena itu menunjukkan apakah pabrik benar-benar menghasilkan dari produksi dan penjualan sehari-hari, bukan dari pos di luar operasi. Proyeksi laba usaha positif untuk tahun penuh berarti kuartal keempat harus mencetak lonjakan besar dibanding sembilan bulan yang masih merugi, jadi yang perlu dipantau adalah laporan keuangan audited tahun penuh 2026 setelah public expose yang dijadwalkan 16 Desember 2026 di Bandung, untuk melihat apakah proyeksi itu benar-benar tercapai.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 di Bandung"
+   }
+  ]
+ },
+ {
+  "slug": "moya-beli-40-saham-abhi-abhu-rp63-5-miliar-dari-pp-infra-akuisisi",
+  "category": "Aksi Korporasi",
+  "title": "MOYA Beli 40% Saham ABHI-ABHU Rp63,5 Miliar dari PP Infra [Akuisisi]",
+  "deck": "MOYA membeli 40% saham dua anak usaha pengolahan air di Batam dari PT PP Infrastruktur senilai total Rp63,5 miliar, dibayar tunai dari kas internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T10:23:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MOYA_E019_7f5d09ce-7955-4ec8-97f1-c81831db8595-20261208102401.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MOYA",
+  "tags": [
+   "MOYA",
+   "akuisisi saham",
+   "anak usaha",
+   "PP Infrastruktur"
+  ],
+  "body": [
+   "PT Moya Indonesia (MOYA) membeli 8.000 saham milik PT Pembangunan Perumahan Infrastruktur (PP Infrastruktur) di PT Air Batam Hilir (ABHI), setara 40 persen dari seluruh saham ABHI, dengan nilai Rp51 miliar. Pada waktu yang sama, MOYA juga membeli 8.000 saham PP Infrastruktur di PT Air Batam Hulu (ABHU), juga setara 40 persen dari total saham ABHU, senilai Rp12,5 miliar. Total nilai kedua pembelian ini Rp63,5 miliar, dan seluruhnya dibayar dari kas internal perusahaan tanpa pinjaman baru. Keputusan pembelian diambil pada 30 November 2026 dan dilaporkan ke Otoritas Jasa Keuangan pada 8 Desember 2026. Perusahaan menyatakan tidak ada hubungan afiliasi antara MOYA dan PP Infrastruktur dalam transaksi ini.",
+   "Perubahan kepemilikan ini diikuti perombakan susunan direksi dan komisaris di kedua anak usaha. Di ABHI, Slamet Triyanto diberhentikan dari jabatan Direktur Umum tanpa pengganti, sedangkan Aan Hadiwibowo yang menjabat Komisaris diganti oleh Joedi Herijanto. Di ABHU, Slamet Triyanto juga diberhentikan dari Direktur Umum tanpa pengganti. Aan Hadiwibowo yang sebelumnya menjabat Komisaris Utama diganti oleh Ir. Mohamad Selim, yang sebelumnya hanya Komisaris biasa, sementara Joedi Herijanto diangkat sebagai Komisaris baru di ABHU.",
+   "MOYA menegaskan bahwa pembelian saham di ABHI dan ABHU, maupun perubahan susunan direksi dan komisaris yang menyertainya, tidak menimbulkan dampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, atau kelangsungan usaha perusahaan."
+  ],
+  "fotoAdegan": "Technicians checking pipe valves and gauges at a water treatment facility beside a reservoir, tropical morning light",
+  "takeaway": "Transaksi ini condong positif bagi MOYA karena perusahaan menambah porsi kepemilikan di dua anak usaha pengolahan air di Batam memakai kas sendiri, tanpa utang baru, dan dari pihak yang tidak terafiliasi. Yang tersentuh adalah kas perusahaan, karena Rp63,5 miliar keluar untuk membeli saham ABHI dan ABHU, serta porsi kepemilikan MOYA di kedua anak usaha itu yang kini bertambah setelah mengambil alih 40 persen saham yang sebelumnya dipegang PP Infrastruktur. Kenaikan porsi kepemilikan ini penting bagi pemegang saham karena bagian laba ABHI dan ABHU yang sebelumnya menjadi hak PP Infrastruktur, sekarang sepenuhnya menjadi hak MOYA dalam konsolidasi laporan keuangan. Yang perlu dipantau berikutnya adalah laporan keuangan MOYA pada periode mendatang, untuk melihat bagaimana penambahan kepemilikan ini tercermin pada aset dan laba perusahaan, karena dokumen keterbukaan ini sendiri tidak mencantumkan tanggal RUPS atau tenggat lanjutan lain.",
+  "sentimen": "positif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "rupslb-smcb-14-januari-2027-delisting-dan-go-private-dimintakan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SMCB 14 Januari 2027: [Delisting] dan Go Private Dimintakan",
+  "deck": "RUPSLB SMCB dijadwalkan 14 Januari 2027 untuk meminta persetujuan pemegang saham independen atas rencana go private, delisting, dan pembelian kembali seluruh saham publik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T10:16:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E001_61be1d15-4ef7-4765-8807-b978e4e5223c-20261208101627.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "RUPSLB",
+   "Delisting",
+   "Go Private"
+  ],
+  "body": [
+   "PT Solusi Bangun Indonesia Tbk (SMCB) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 14 Januari 2027, pukul 14.00 WIB, di Pandawa Ballroom, RA Suites Simatupang, Jalan TB Simatupang No. 30, Cilandak, Jakarta Selatan, serta melalui konferensi video. Daftar pemegang saham yang berhak hadir (DPS) ditetapkan pada 22 Desember 2026, dan pemanggilan resmi rapat dijadwalkan 23 Desember 2026. Perseroan akan menyelenggarakan rapat lewat sistem eASY KSEI dengan fasilitas e-proxy dan e-voting.",
+   "Agenda utama RUPSLB adalah meminta persetujuan pemegang saham independen, yakni pemegang saham yang tidak berasal dari direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan mereka, atas rencana mengubah status SMCB dari perusahaan terbuka menjadi tertutup (go private) dan membatalkan pencatatan sahamnya di Bursa Efek Indonesia (delisting). Sebagai pelaksanaan rencana itu, Perseroan akan membeli kembali seluruh saham yang dimiliki pemegang saham publik, dengan harga yang akan ditetapkan sesuai formula dalam POJK Nomor 45 Tahun 2024. Perseroan juga akan mengajukan perubahan anggaran dasar sehubungan dengan rencana go private dan delisting ini, dengan dasar hukum tambahan POJK Nomor 29 Tahun 2023 tentang pembelian kembali saham dan Peraturan BEI Nomor I-N tentang delisting dan relisting.",
+   "Dalam dokumen keterbukaan informasinya, SMCB menjelaskan bahwa perdagangan sahamnya di BEI sudah disuspensi sejak 31 Januari 2025 karena tidak memenuhi syarat minimum saham beredar di publik (free float). Perseroan menghadapi tenggat memenuhi free float minimum 12,5 persen pada 31 Maret 2027 dan 15 persen pada 31 Maret 2028, dan jika suspensi berlanjut hingga genap 24 bulan pada 31 Januari 2027, BEI berwenang mendelisting paksa saham SMCB. Perseroan menyebut rencana go private dan pembelian kembali saham ini sebagai cara tertib untuk memberi pemegang saham publik kesempatan merealisasikan investasinya, mengingat saham mereka tidak bisa diperdagangkan di bursa sejak suspensi berlaku."
+  ],
+  "fotoAdegan": "Workers in hard hats walking past tall cement silos and loading trucks at an industrial plant, early morning haze",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik SMCB, karena skema go private memaksa mereka melepas seluruh saham lewat pembelian kembali yang harganya ditetapkan perseroan sendiri mengikuti formula POJK 45/2024, bukan hasil tawar-menawar di pasar terbuka, sementara perdagangan di bursa sudah beku sejak Januari 2025. Yang tersentuh adalah jumlah saham beredar dan ekuitas: begitu pembelian kembali tuntas, saham publik yang beredar di luar pengendali akan hilang sama sekali dan kas perseroan berkurang untuk membayar buyback itu, sehingga struktur permodalan SMCB berubah total dari perusahaan terbuka menjadi tertutup. Yang perlu dipantau adalah hasil RUPSLB pada 14 Januari 2027, karena persetujuan pemegang saham independen di rapat itu menentukan apakah proses go private berjalan tertib atau SMCB justru terkena delisting paksa oleh BEI begitu masa suspensi genap 24 bulan pada 31 Januari 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir di RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "RUPSLB memutuskan persetujuan go private, delisting, dan buyback"
+   },
+   {
+    "tanggal": "2027-01-31",
+    "acara": "Suspensi genap 24 bulan, ambang batas delisting paksa oleh BEI"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Tenggat pemenuhan free float minimum 12,5 persen"
+   },
+   {
+    "tanggal": "2028-03-31",
+    "acara": "Tenggat pemenuhan free float minimum 15 persen"
+   }
+  ]
+ },
+ {
   "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",
   "category": "Perbankan",
   "title": "bank bjb dan BASARNAS [Jalin] Kerja Sama Layanan Keuangan",
@@ -54,6 +170,39 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang terjadi baru sebatas nota kesepahaman, semacam kesepakatan awal, bukan kontrak kerja sama yang sudah mengikat secara rinci. Karena itu belum ada angka dana yang akan dikelola, jenis rekening, atau produk perbankan spesifik yang disebutkan, semua masih berstatus peluang yang akan dijajaki lebih lanjut. Pihak yang langsung terdampak adalah BASARNAS, yang butuh layanan perbankan cepat untuk mendukung operasi pencarian dan pertolongan darurat, serta bank bjb yang menambah portofolio nasabah kelembagaan dari instansi pemerintah. Untuk tahu seberapa jauh kerja sama ini akan berjalan, perlu ditunggu perjanjian kerja sama lanjutan yang biasanya menyusul MoU semacam ini, yang baru akan memuat detail produk perbankan dan mekanisme pengelolaan dana BASARNAS yang sebenarnya.",
   "imageV": "mxe5o0hu"
+ },
+ {
+  "slug": "ucid-presiden-komisaris-kenji-takaku-mundur-efektif-tunggu-rupslb",
+  "category": "Aksi Korporasi",
+  "title": "UCID: Presiden Komisaris Kenji Takaku Mundur, [Efektif] Tunggu RUPSLB",
+  "deck": "Presiden Komisaris Kenji Takaku mengajukan pengunduran diri pada 7 Desember 2026; keberlakuannya menunggu keputusan RUPSLB terdekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T09:50:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UCID_E019_21e7a0bc-ff4e-4027-aad6-39c96865e8e2-20261208095018.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UCID",
+  "tags": [
+   "UCID",
+   "Uni-Charm Indonesia",
+   "komisaris",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Uni-Charm Indonesia Tbk (UCID) melaporkan ke Otoritas Jasa Keuangan bahwa pada 7 Desember 2026 perusahaan menerima surat pengunduran diri dari Presiden Komisaris, Kenji Takaku. Dalam keterbukaan informasi yang ditandatangani Corporate Secretary Lusia A. Nainggolan, perusahaan menyebut pengunduran diri tersebut baru akan berlaku efektif sejak tanggal yang ditetapkan dalam keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) terdekat, bukan langsung saat surat diterima.",
+   "Perusahaan tidak menjelaskan alasan pengunduran diri Takaku dari posisinya sebagai pemimpin dewan komisaris. Dalam laporan itu, UCID menegaskan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha akibat kejadian ini. Laporan merujuk pada kewajiban keterbukaan informasi sesuai POJK 33/2014 tentang Direksi dan Dewan Komisaris serta POJK 31/2015 tentang Keterbukaan Informasi atau Fakta Material."
+  ],
+  "fotoAdegan": "Exterior of a glass corporate office tower in Jakarta's Sudirman business district at morning, light traffic below",
+  "takeaway": "Laporan ini netral bagi fundamental UCID karena hanya menyangkut satu posisi di dewan komisaris, bukan direksi yang mengelola operasional harian, dan perusahaan sendiri menyatakan tidak ada dampak material. Dewan komisaris bertugas mengawasi kinerja direksi, bukan menjalankan bisnis sehari hari, sehingga pengunduran diri ini tidak langsung mengubah angka seperti ekuitas, arus kas, atau laba per saham perusahaan. Yang perlu diperhatikan adalah soal tata kelola, yaitu kesinambungan pengawasan terhadap manajemen selama posisi ini belum terisi definitif. Yang perlu dipantau selanjutnya adalah kapan UCID menjadwalkan RUPSLB untuk menetapkan tanggal efektif pengunduran diri Takaku dan sekaligus kemungkinan nama penggantinya, karena dokumen ini belum menyebut tanggal RUPSLB tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Perusahaan menerima surat pengunduran diri Presiden Komisaris"
+   }
+  ]
  },
  {
   "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",

@@ -3,6 +3,186 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
+  "category": "Aksi Korporasi",
+  "title": "VICO Suntik Modal VINS Rp10 Miliar via [PMTHMETD] Tahap II",
+  "deck": "VICO menyuntik Rp10 miliar ke anak usahanya VINS lewat penambahan modal tanpa hak memesan efek tahap II, demi penuhi syarat modal minimum OJK akhir Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T17:47:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VICO_E019_2d69783c-02b2-4758-bddc-c5e93602fd1e-20261208174757.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VICO",
+  "tags": [
+   "VICO",
+   "VINS",
+   "PMTHMETD",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Victoria Investama Tbk (VICO) melaporkan transaksi afiliasi berupa pembelian saham dalam Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II yang diterbitkan oleh entitas anaknya, PT Victoria Insurance Tbk (VINS). VICO akan mengambil 53.200.218 lembar saham baru VINS pada harga pelaksanaan Rp188 per saham, sehingga total nilai penyertaan modalnya mencapai Rp10.001.640.984, atau sekitar Rp10 miliar. Laporan ini disampaikan ke Otoritas Jasa Keuangan pada 8 Desember 2026, ditandatangani oleh Direktur Utama VICO.",
+   "Karena VICO adalah pemegang saham pengendali VINS, transaksi pembelian saham ini digolongkan sebagai transaksi afiliasi sesuai POJK No. 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Dokumen menyebutkan tujuan penyertaan modal ini adalah memperkuat permodalan VINS di sektor asuransi, mengikuti POJK No. 23 Tahun 2023 tentang Perizinan Usaha dan Kelembagaan Perusahaan Asuransi, yang mewajibkan perusahaan asuransi memenuhi ekuitas minimum Rp250 miliar pada tahap pertama, paling lambat 31 Desember 2026.",
+   "Perseroan menyatakan transaksi ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha VICO, dan telah dilaksanakan sesuai praktik bisnis yang berlaku umum."
+  ],
+  "fotoAdegan": "Glass-fronted office towers in Jakarta's financial district at dusk, city traffic streaming below, soft lights turning on.",
+  "takeaway": "Laporan ini saya nilai netral karena isinya pemenuhan kewajiban modal minimum anak usaha, bukan sinyal arah bisnis baru bagi VICO sendiri. Pos yang tersentuh adalah arus kas dan ekuitas: VICO mengeluarkan sekitar Rp10 miliar uang tunai untuk membeli saham baru VINS, sehingga kas VICO berkurang tapi nilai penyertaannya di VINS bertambah, sementara di sisi VINS modal disetornya makin kuat. Yang perlu dipantau adalah apakah VINS, lewat suntikan dari VICO ini, berhasil memenuhi syarat ekuitas minimum Rp250 miliar tahap pertama sebelum tenggat 31 Desember 2026 sesuai aturan OJK soal perusahaan asuransi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi dan Fakta Material sehubungan dengan Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas waktu pemenuhan ekuitas minimum tahap pertama VINS Rp250 miliar"
+   }
+  ]
+ },
+ {
+  "slug": "almi-akui-sanksi-ojk-produksi-mandek-audiensi-10-desember",
+  "category": "Aksi Korporasi",
+  "title": "ALMI Akui Sanksi OJK: Produksi Mandek, Audiensi [10 Desember]",
+  "deck": "ALMI membenarkan sanksi OJK terkait transaksi afiliasi dan fasilitas LC, mengaku sudah berhenti produksi sejak Oktober 2024 dan masih mencari investor baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T17:43:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ALMI_E023A_98d23aea-edf2-41b9-85b9-d82241997e47-20261208174334.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ALMI",
+  "tags": [
+   "ALMI",
+   "OJK",
+   "sanksi",
+   "Alumindo"
+  ],
+  "body": [
+   "Alumindo Light Metal Industry Tbk (ALMI) membenarkan pemberitaan media massa mengenai sanksi dari Otoritas Jasa Keuangan (OJK), menyusul permintaan penjelasan dari Bursa Efek Indonesia lewat surat No. S-15084/BEI.PP1/12-2026. Dalam surat balasannya tertanggal 8 Desember 2026, ALMI menyebut sanksi tersebut tercantum dalam tiga surat OJK, yaitu No. S-3480/PM.221/2026, S-3481/PM.221/2026, dan S-3738/PM.221/2026. Perusahaan menjelaskan sanksi itu terkait transaksi penerimaan dan pemberian pinjaman kepada pihak afiliasi, penggunaan fasilitas letter of credit (LC), serta keterlambatan menggelar Rapat Umum Pemegang Saham (RUPS) untuk menyetujui pengunduran diri seorang anggota direksi, yang semuanya terjadi pada 2020. ALMI menyatakan transaksi afiliasi tersebut sebenarnya sudah diungkapkan dan selalu dimintakan persetujuan dalam RUPS Tahunan.",
+   "Terkait kewajiban ke OJK, ALMI mengaku sudah mengajukan surat permohonan keberatan untuk menghapus atau mengurangi sanksi administratif tersebut. Perusahaan juga sudah meminta waktu audiensi dengan Kepala Departemen Pengawasan Emiten dan Perusahaan Publik OJK, yang menurut rencana akan berlangsung pada Kamis, 10 Desember 2026.",
+   "Bagian paling mencolok dari surat ini adalah pengakuan ALMI tentang dampak sanksi terhadap kelangsungan usahanya. Perseroan menyatakan sudah tidak berproduksi sejak Oktober 2024, dan kondisi kas yang sudah ketat bisa memaksa perusahaan membuka utang baru dari pihak afiliasi. ALMI juga mengungkapkan sedang aktif mencari investor baru agar bisa kembali berproduksi, tetapi calon investor mensyaratkan perusahaan harus bersih dari sanksi OJK yang besar. Dengan adanya sanksi denda ini, ALMI menilai calon investor akan menganggap perusahaan masih bermasalah dengan OJK, yang bisa menghambat proses pencarian investor tersebut."
+  ],
+  "fotoAdegan": "Idle aluminum rolling mill machinery standing quiet in a dim industrial factory hall, dust visible in the light",
+  "takeaway": "Laporan ini condong negatif bagi ALMI, bukan karena sanksinya sendiri yang berasal dari kejadian 2020, melainkan karena perusahaan sendiri mengakui sudah tidak berproduksi sejak Oktober 2024 dan sanksi ini berisiko menggagalkan satu-satunya jalan keluarnya, yaitu investor baru. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan sehari-hari. ALMI bilang kasnya sudah ketat sehingga bisa terpaksa berutang lagi ke pihak terafiliasi, yang justru salah satu akar masalah sanksi ini. Yang perlu dipantau adalah hasil audiensi ALMI dengan OJK yang rencananya digelar Kamis, 10 Desember 2026, serta apakah permohonan keberatan ALMI untuk menghapus atau mengurangi sanksi dikabulkan, karena itu yang menentukan apakah proses mencari investor baru bisa berjalan atau justru mandek.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Rencana audiensi ALMI dengan Kepala Departemen Pengawasan Emiten OJK"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-mtsm-laba-usaha-berbalik-positif-jadi-rp797-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MTSM: Laba Usaha [Berbalik Positif] jadi Rp797 Juta",
+  "deck": "Materi public expose MTSM memaparkan laba usaha September 2026 berbalik positif jadi Rp797,2 juta, sembari perseroan masih berupaya memenuhi syarat free float saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T17:09:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MTSM_E003_112b1fa0-e70c-4af8-9f56-0a27e85a38c3-20261208170958.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTSM",
+  "tags": [
+   "MTSM",
+   "Metro Realty",
+   "Public Expose",
+   "Free Float"
+  ],
+  "body": [
+   "Metro Realty Tbk (MTSM) akan menggelar Public Expose Tahunan 2026 pada Jumat, 11 Desember 2026, pukul 10.00 WIB di Gedung Metro Pasar Baru Lantai 10, Jakarta Pusat. Materi yang disampaikan ke bursa memuat kinerja keuangan perseroan hingga September 2026. Pendapatan usaha tercatat Rp24,72 miliar, naik 11,14 persen dari Rp22,24 miliar pada periode yang sama tahun 2025, yang menurut perseroan didorong tambahan pendapatan sewa dan penjualan apartemen. Laba kotor naik lebih tajam, 49,42 persen, dari Rp5,83 miliar menjadi Rp8,71 miliar. Yang paling mencolok, laba usaha berbalik dari rugi Rp35,7 juta pada September 2025 menjadi untung Rp797,2 juta pada September 2026. Total aset perseroan per September 2026 tercatat Rp45,54 miliar, total utang turun dari Rp17,51 miliar menjadi Rp17,43 miliar, sementara ekuitas justru turun sedikit dari Rp28,18 miliar menjadi Rp28,11 miliar.",
+   "Materi itu juga mengungkap langkah pemenuhan syarat free float, yaitu proporsi saham yang wajib dipegang publik sesuai aturan OJK dan bursa. Pemegang saham utama berbentuk perusahaan modal asing (PT PMA) melepas sahamnya kepada warga negara asing Phang Wei Jun, yakni 19,5 juta lembar pada 22 Juli 2026 dan 6,5 juta lembar lagi pada 29 Juli 2026, atau total 26 juta lembar. Karena target free float belum tercapai, pada 4 November 2026 Phang Wei Jun kembali mendivestasikan 4,21 juta lembar kepada Aaron Joseph Widjaja. Perseroan menyebut kondisi nilai tukar rupiah yang kurang stabil menyulitkan negosiasi pasar untuk mencapai ambang batas free float yang disyaratkan.",
+   "Dalam materi yang sama, perseroan memaparkan rencana renovasi sejumlah aset gedung Metro, termasuk pembangunan Metro Sport Center berisi lapangan badminton, padel, tenis meja, serta pusat kebugaran, di samping revitalisasi ruang komersial untuk tenant fashion, kuliner, dan salon. Perseroan juga berencana memperluas bisnis perdagangan emas, dinar, dan logam mulia yang sudah berjalan di Melawai Plaza ke lokasi Pasar Baru."
+  ],
+  "fotoAdegan": "Construction workers installing badminton court flooring inside a renovated commercial building in Jakarta.",
+  "takeaway": "Laporan ini condong positif: pendapatan usaha dan laba kotor MTSM sama-sama tumbuh dua digit, dan yang lebih penting laba usaha berbalik dari rugi Rp35,7 juta menjadi untung Rp797,2 juta pada September 2026, tanda efisiensi operasional membaik. Satu pos yang perlu dicermati adalah ekuitas, yaitu kekayaan bersih yang jadi hak pemegang saham setelah dikurangi utang, yang justru turun tipis dari Rp28,18 miliar menjadi Rp28,11 miliar meski utang perseroan berkurang. Yang perlu dipantau berikutnya adalah kelanjutan pemenuhan free float, yakni syarat minimum saham yang harus dipegang publik di luar pemegang saham utama, karena setelah tiga kali pelepasan saham sepanjang Juli hingga November 2026 perseroan sendiri mengaku target itu belum tercapai, dan materi ini akan dipaparkan langsung dalam Public Expose Tahunan pada 11 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-inpp-dijadwalkan-14-januari-2027-dps-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB INPP [Dijadwalkan] 14 Januari 2027, DPS 22 Desember",
+  "deck": "INPP menjadwalkan RUPSLB pada 14 Januari 2027. Pemegang saham yang tercatat per 22 Desember 2026 berhak hadir, pemanggilan resmi terbit 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:54:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INPP_E001_df86d725-4770-47bb-ad76-608ddab461ec-20261208165405.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INPP",
+  "tags": [
+   "INPP",
+   "RUPSLB",
+   "Indonesian Paradise Property",
+   "RUPS"
+  ],
+  "body": [
+   "Indonesian Paradise Property Tbk (INPP) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 14 Januari 2027, pukul 10.00 WIB di Aceh Gayo Meeting Room, Lantai 2, Citadines Antasari Jakarta, Jalan Pangeran Antasari Kavling 45, Jakarta Selatan. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan dan/atau sub rekening efek KSEI pada penutupan perdagangan saham Selasa, 22 Desember 2026, sampai pukul 16.00 WIB. Surat pemanggilan resmi yang memuat mata acara rapat akan disebarkan Rabu, 23 Desember 2026, melalui situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs perusahaan.",
+   "Perseroan menyediakan mekanisme kuasa elektronik melalui eASY.KSEI bagi pemegang saham yang tidak hadir langsung. Pemegang saham yang ingin memberi kuasa di luar mekanisme itu bisa mengunduh formulir surat kuasa dari situs web perusahaan. Pengumuman ini merujuk pada surat sebelumnya bernomor 053/INPP-CS/XII/2026 tanggal 1 Desember 2026 soal penyampaian mata acara RUPSLB, namun isi agenda itu sendiri belum dimuat dalam dokumen pengumuman jadwal ini.",
+   "Dokumen juga menyebutkan bahwa usulan dari pemegang saham dapat dimasukkan ke agenda rapat jika memenuhi Pasal 16 ayat 1 dan 3 POJK 15/2020, dengan syarat usulan itu sudah diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan. Pengumuman ditandatangani oleh Ispandiati Makmur selaku Corporate Secretary Indonesian Paradise Property Tbk."
+  ],
+  "fotoAdegan": "Staff arranging rows of chairs in an empty hotel ballroom ahead of a corporate meeting, soft morning light through windows",
+  "takeaway": "Penilaian saya netral, karena dokumen ini baru mengumumkan jadwal RUPSLB, belum memuat agenda atau keputusan apa pun yang mengubah kondisi keuangan perusahaan. Yang tersentuh sejauh ini hanya hak suara pemegang saham, yakni siapa yang berhak datang dan mencoblos keputusan nanti, bukan pos seperti ekuitas, arus kas, atau jumlah saham beredar, karena agenda rapat belum diungkap di sini. Pelaku pasar baru bisa menilai dampaknya begitu isi agenda terbuka, sebab RUPSLB biasanya membahas aksi korporasi yang bisa mengubah struktur modal atau kepemilikan. Yang perlu dipantau adalah surat pemanggilan resmi pada 23 Desember 2026, yang seharusnya memuat mata acara lengkap, serta hasil RUPSLB itu sendiri pada 14 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Batas pencatatan pemegang saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pemanggilan resmi RUPSLB disebarkan"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "RUPSLB INPP digelar"
+   }
+  ]
+ },
+ {
+  "slug": "ppln-wakil-komisaris-utama-diganti-nurkholisoh-ibnu-aman",
+  "category": "Aksi Korporasi",
+  "title": "PPLN: [Wakil Komisaris Utama] Diganti, Nurkholisoh Ibnu Aman",
+  "deck": "Suahasil Nazara resmi diberhentikan dari jabatan Wakil Komisaris Utama PPLN sejak 15 September 2026, digantikan Nurkholisoh Ibnu Aman mulai 8 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:45:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPLN_E036_d6c81404-de69-47bc-bd95-8080721487c2-20261208164541.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPLN",
+  "tags": [
+   "PPLN",
+   "PLN",
+   "Dewan Komisaris",
+   "Perubahan Pengurus"
+  ],
+  "body": [
+   "Pengurus PT Perusahaan Listrik Negara (Persero) melaporkan kepada Bursa Efek Indonesia dan Otoritas Jasa Keuangan bahwa pemegang saham, melalui Keputusan Nomor 486 Tahun 2026 dan Nomor SK.185/DI-DAM/DU/2026, mengukuhkan pemberhentian dengan hormat Suahasil Nazara sebagai Wakil Komisaris Utama PLN, terhitung sejak 15 September 2026. Posisi itu sebelumnya diembannya berdasarkan Keputusan Menteri Badan Usaha Milik Negara Nomor SK-269/MBU/11/2024 tanggal 14 November 2024. Sebagai pengganti, pemegang saham mengangkat Nurkholisoh Ibnu Aman sebagai Wakil Komisaris Utama baru, dengan periode jabatan mulai 8 Desember 2026 sampai 8 Desember 2031.",
+   "Dengan perubahan itu, susunan lengkap Dewan Komisaris PLN saat ini terdiri dari Burhanuddin Abdullah sebagai Komisaris Utama merangkap Komisaris Independen, Nurkholisoh Ibnu Aman sebagai Wakil Komisaris Utama, serta Aminuddin Ma'ruf, Ahmad Erani Yustika, Jisman Parada Hutajulu, dan Bambang Eko Suhariyanto sebagai Komisaris. Empat kursi lainnya diisi komisaris independen, yaitu Yazid Fanani, Mutanto Juwono, Andi Arief, dan Ali Masykur Musa.",
+   "Laporan ini disampaikan bersamaan dengan pembaruan data seluruh jajaran direksi dan komisaris PLN ke sistem pelaporan bursa, termasuk Direktur Utama Suroso Isnandar dan sembilan direktur lain yang masa jabatannya tercatat berlangsung dalam rentang 2029 sampai 2031. Perseroan menegaskan perubahan Wakil Komisaris Utama ini tidak membawa dampak material dan operasional perusahaan berjalan seperti biasa sesuai prinsip tata kelola yang baik. Laporan ditandatangani secara elektronik oleh Pelaksana Tugas Sekretaris Perusahaan, Gregorius Adi Trianto, pada 8 Desember 2026."
+  ],
+  "fotoAdegan": "High-voltage transmission towers stretching across a hazy rural landscape at dusk, power lines glinting in fading light.",
+  "takeaway": "Perubahan ini kami nilai netral bagi fundamental PLN karena sifatnya murni pergantian personel pengawas, bukan transaksi yang mengubah kondisi keuangan perusahaan, dan perseroan sendiri menegaskan tidak ada dampak material. Yang berubah adalah komposisi Dewan Komisaris, organ yang mengawasi kebijakan direksi dan memastikan tata kelola perusahaan berjalan sesuai aturan, bukan pos seperti ekuitas, arus kas, atau laba per saham yang biasa dipantau investor. Pelaku pasar tetap mencatat siapa mengisi kursi Wakil Komisaris Utama karena posisi ini ikut menentukan arah pengawasan proyek-proyek besar PLN, termasuk pembangunan infrastruktur listrik yang kerap dibiayai utang berskala besar. Yang perlu dipantau berikutnya adalah masa jabatan Komisaris Ali Masykur Musa yang berakhir 14 Desember 2026, hanya beberapa hari dari sekarang, sehingga susunan komisaris berpotensi berubah lagi dalam waktu dekat.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "RUPS penetapan perubahan pengurus, Wakil Komisaris Utama baru mulai menjabat"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Akhir periode jabatan Komisaris Ali Masykur Musa"
+   }
+  ]
+ },
+ {
   "slug": "kppu-tetapkan-tujuh-syarat-akuisisi-schroder-oleh-manulife",
   "category": "Pasar Modal",
   "title": "KPPU Tetapkan Tujuh [Syarat] Akuisisi Schroder oleh Manulife",
@@ -28,6 +208,270 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar lampu hijau untuk akuisisi, tapi KPPU mengikat Manulife dengan tujuh syarat tertulis sebelum transaksi ini dianggap aman bagi persaingan usaha, mulai dari keterbukaan biaya kelola, kemudahan nasabah pindah ke manajer investasi lain, sampai larangan memaksa nasabah membeli produk tambahan sebagai syarat. Pihak yang kena dampak langsung adalah nasabah reksa dana dan produk investasi yang dikelola Schroder maupun Manulife, serta manajer investasi pesaing yang ikut bersaing dalam tender pengelolaan dana. Pola ini menunjukkan KPPU mulai memakai persetujuan bersyarat, bukan cuma setuju atau tolak, untuk akuisisi di industri keuangan, mirip cara otoritas persaingan usaha menangani merger besar di sektor lain. Yang akan menentukan apakah syarat ini benar-benar ditegakkan atau cuma formalitas adalah format laporan berkala yang wajib disampaikan Manulife pada sidang lanjutan 17 Desember 2026, serta isi laporan itu soal nilai dana kelolaan, besaran biaya, dan jumlah nasabah."
+ },
+ {
+  "slug": "akuisisi-tapg-rp75-78-miliar-kuasai-bm-dan-anp",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi TAPG Rp75,78 Miliar: [Kuasai] BM dan ANP",
+  "deck": "Lewat anak usaha AMP dan PAN, TAPG mengakuisisi saham PT Buana Mudantara dan PT Andalas Nusantara Permai senilai Rp75,78 miliar pada 7 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:26:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TAPG_E019_900478eb-644a-404c-a601-e06a93f97f41-20261208162618.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAPG",
+  "tags": [
+   "TAPG",
+   "akuisisi",
+   "Triputra Agro Persada",
+   "sawit"
+  ],
+  "body": [
+   "PT Triputra Agro Persada Tbk (TAPG) mengumumkan bahwa dua anak usahanya, PT Agro Multi Persada (AMP) dan PT Persada Agro Nusantara (PAN), telah mengakuisisi dan membeli saham PT Buana Mudantara (BM) dan PT Andalas Nusantara Permai (ANP) pada 7 Desember 2026. Total nilai transaksi akuisisi ini mencapai Rp75,78 miliar.",
+   "AMP adalah perusahaan yang 94,93 persen sahamnya dimiliki TAPG, sementara PAN dimiliki TAPG hampir seluruhnya, yakni 99,99 persen. Dalam keterbukaan informasi ke Bursa Efek Indonesia, TAPG menyatakan bahwa BM dan ANP beserta jajaran pengurusnya tidak memiliki hubungan afiliasi dengan perseroan. Dokumen ini tidak merinci bidang usaha, lokasi, atau alasan bisnis di balik akuisisi dua perusahaan tersebut.",
+   "TAPG menegaskan bahwa transaksi ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Laporan keterbukaan informasi ini disampaikan oleh Corporate Secretary TAPG, Joni Tjeng, kepada Otoritas Jasa Keuangan sesuai Peraturan OJK No 31/POJK.04/2015 tentang keterbukaan informasi atau fakta material."
+  ],
+  "fotoAdegan": "Workers tending rows of young palm oil seedlings on a plantation nursery, overcast tropical sky",
+  "takeaway": "Akuisisi ini bersifat netral bagi TAPG, sebab nilainya yang hanya Rp75,78 miliar relatif kecil dibandingkan skala bisnis perkebunan sawit TAPG, dan perseroan sendiri menegaskan tidak ada dampak material. Transaksi ini akan tercatat sebagai pengeluaran kas untuk investasi dan menambah aset yang dikonsolidasikan ke neraca TAPG lewat dua anak usahanya, AMP dan PAN, namun karena nilainya kecil, dampaknya terhadap arus kas dan ekuitas perseroan diperkirakan minim. Yang perlu dipantau selanjutnya adalah apakah TAPG akan mengungkap lebih jauh bidang usaha BM dan ANP serta rencana integrasinya, karena dokumen keterbukaan ini belum menjelaskan untuk apa kedua perusahaan itu diakuisisi.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Akuisisi dan Pembelian saham PT Buana Mudantara Dan PT Andalas Nusantara Permai."
+ },
+ {
+  "slug": "gems-anak-usaha-unsoco-tambah-modal-jadi-rp5-miliar-ganti-nama",
+  "category": "Aksi Korporasi",
+  "title": "GEMS: Anak Usaha Unsoco [Tambah Modal] jadi Rp5 Miliar, Ganti Nama",
+  "deck": "Anak usaha GEMS, PT Unsoco, berganti nama jadi PT Unsoco Sejahtera Logistic dan modal disetornya naik dari Rp1 miliar menjadi Rp5 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:16:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_GEMS_E019_457b99a7-1186-4a44-8d16-1830143d1598-20261208161701.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "Unsoco",
+   "anggaran dasar",
+   "anak usaha"
+  ],
+  "body": [
+   "PT Golden Energy Mines Tbk (GEMS) melaporkan bahwa anak usahanya, PT Unsoco, mengubah Anggaran Dasar pada 8 Desember 2026, berdasarkan Akta Berita Acara Rapat No. 67 yang dibuat di hadapan notaris Hannywati Gunawan di Jakarta. Nama perusahaan berubah menjadi PT Unsoco Sejahtera Logistic. Modal dasar Unsoco naik dari Rp4 miliar menjadi Rp10 miliar, sementara modal disetor naik dari Rp1 miliar menjadi Rp5 miliar, dengan nilai nominal tetap Rp10.000 per saham. Komposisi pemegang saham tidak berubah: GEMS tetap menguasai 99 persen saham, naik dari 99.000 saham menjadi 495.000 saham, sementara PT Golden Energy Indonesia (GEI) memegang 1 persen, naik dari 1.000 saham menjadi 5.000 saham.",
+   "Selain penambahan modal, Unsoco juga memperluas lingkup usahanya. Sebelumnya perusahaan hanya mengurus dua bidang usaha, yaitu aktivitas perusahaan induk atau holding dan konsultasi manajemen. Setelah perubahan, Unsoco menambah tiga bidang usaha baru: perdagangan besar bahan bakar padat, cair, dan gas termasuk batubara, penyewaan bangunan dan lahan non-hunian, serta penyewaan bangunan dan lahan hunian. GEMS menyebut perubahan ini dilakukan untuk menyesuaikan klasifikasi usaha Unsoco dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, sekaligus memperluas kegiatan usaha anak usahanya."
+  ],
+  "fotoAdegan": "Coal stockpiles beside a logistics warehouse yard with forklifts and trucks loading pallets, overcast morning light",
+  "takeaway": "Perubahan ini kami nilai netral bagi GEMS karena hanya terjadi di level anak usaha kecil dan tidak mengubah porsi kepemilikan GEMS yang tetap 99 persen, sehingga tidak ada dilusi bagi pemegang saham GEMS. Yang tersentuh adalah ekuitas Unsoco, yaitu modal yang disetor pemegang sahamnya ke dalam perusahaan, yang naik lima kali lipat dari Rp1 miliar menjadi Rp5 miliar, namun angka ini sangat kecil dibanding skala bisnis tambang batubara GEMS secara konsolidasi sehingga dampaknya ke laporan keuangan induk perusahaan minim. Perluasan izin usaha ke perdagangan bahan bakar dan penyewaan properti menunjukkan Unsoco disiapkan untuk aktivitas logistik dan dagang yang lebih luas, sejalan dengan nama barunya, Sejahtera Logistic. Yang perlu dipantau selanjutnya adalah apakah Unsoco benar benar merealisasikan kegiatan usaha baru ini dan seberapa besar kontribusinya akan terlihat pada laporan keuangan konsolidasi GEMS pada periode mendatang, karena dokumen ini belum menyebut target waktu atau nilai transaksi konkret dari ekspansi usaha tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Anggaran Dasar Entitas Anak Perseroan PT Unsoco (“Unsoco”), anak perusahaan langsung Perseroan"
+ },
+ {
+  "slug": "waran-terstruktur-hd-kedaluwarsa-29-desember-20-produk-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur HD [Kedaluwarsa] 29 Desember: 20 Produk Berakhir",
+  "deck": "KGI Sekuritas (HD) mengingatkan 20 waran terstruktur call atas saham-saham blue chip bakal kedaluwarsa dan diselesaikan tunai pada 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:10:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_16d08b73-25c5-4c3a-8fac-a169baedd86f-20261208161038.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HD",
+  "tags": [
+   "HD",
+   "waran terstruktur",
+   "KGI Sekuritas",
+   "structured warrant"
+  ],
+  "body": [
+   "KGI Sekuritas Indonesia (HD) mengingatkan investor bahwa 20 produk waran terstruktur miliknya akan kedaluwarsa dan diselesaikan secara tunai pada Selasa, 29 Desember 2026, apabila nilainya positif atau dalam kondisi untung (in the money). Seluruh produk ini berjenis waran beli (call) yang melekat pada saham ACES, AKRA, BRPT, BTPS, CTRA, DSNG, ELSA, GOTO, INCO, INDF, INKP, ITMG, KLBF, MAPI, PGAS, PTRO, SCMA, TLKM, TOWR, dan UNVR, dengan kode masing-masing ACESHDCZ6A, AKRAHDCZ6A, BRPTHDCZ6A, BTPSHDCZ6A, CTRAHDCZ6A, DSNGHDCZ6A, ELSAHDCZ6A, GOTOHDCZ6A, INCOHDCZ6A, INDFHDCZ6A, INKPHDCZ6A, ITMGHDCZ6A, KLBFHDCZ6A, MAPIHDCZ6A, PGASHDCZ6A, PTROHDCZ6A, SCMAHDCZ6A, TLKMHDCZ6A, TOWRHDCZ6A, dan UNVRHDCZ6A.",
+   "Hari terakhir perdagangan ke-20 waran ini di pasar reguler dan negosiasi adalah Selasa, 22 Desember 2026 pukul 16.00 WIB. Setelah itu, perdagangan di pasar reguler dan negosiasi disuspensi mulai Rabu, 23 Desember 2026 pukul 09.00 WIB sampai tanggal kedaluwarsa. Investor masih bisa bertransaksi di pasar tunai sampai Senin, 28 Desember 2026 pukul 16.00 WIB, sehari sebelum kedaluwarsa.",
+   "Penyelesaian dilakukan seluruhnya secara tunai dalam rupiah, dihitung dari selisih rata-rata harga penutupan saham acuan di pasar reguler selama lima hari perdagangan sebelum 29 Desember 2026 terhadap harga pelaksanaan yang sudah ditetapkan sejak penerbitan, lalu dibagi rasio pelaksanaan masing-masing waran. Rasio ini berbeda-beda untuk setiap saham acuan, misalnya 1,5 waran GOTOHDCZ6A setara 1 lembar GOTO, 20 waran PTROHDCZ6A setara 1 lembar PTRO, sampai 42,11756 waran ITMGHDCZ6A untuk 1 lembar ITMG. Harga pelaksanaan yang dipatok sejak awal penerbitan juga berbeda-beda, berkisar dari Rp70 hingga Rp29.939 per saham sesuai level harga masing-masing saham acuan. Jika hasil hitungan itu positif, pemegang waran menerima pembayaran tunai secara otomatis pada tanggal kedaluwarsa tanpa perlu mengajukan permohonan."
+  ],
+  "fotoAdegan": "Empty brokerage trading floor at dusk, blurred glowing computer monitors, Jakarta skyline through tall windows",
+  "takeaway": "Laporan ini netral bagi KGI Sekuritas karena kedaluwarsa dan jadwal penyelesaian waran terstruktur sudah ditentukan sejak produk ini diterbitkan, bukan keputusan baru yang mengubah arah bisnis perusahaan. Yang tersentuh adalah potensi kas keluar KGI sebagai penerbit, sebab jika pada 29 Desember 2026 harga saham-saham acuan berada di atas harga pelaksanaan masing-masing waran call ini, KGI wajib membayar selisihnya secara tunai ke pemegang waran, namun besarannya baru bisa dihitung mendekati tanggal kedaluwarsa karena tergantung harga pasar saat itu. Yang perlu dipantau investor adalah rangkaian tanggalnya: perdagangan di pasar reguler dan negosiasi berhenti Selasa, 22 Desember 2026, disusul suspensi penuh mulai Rabu, 23 Desember 2026, hari terakhir transaksi di pasar tunai Senin, 28 Desember 2026, dan penyelesaian tunai otomatis sehari setelahnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengingat untuk Kedaluwarsa pada Selasa, 29 Desember 2026",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Hari terakhir perdagangan waran di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Suspensi perdagangan waran di pasar reguler dan negosiasi dimulai"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Hari terakhir perdagangan waran di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal kedaluwarsa dan penyelesaian tunai waran terstruktur"
+   }
+  ]
+ },
+ {
+  "slug": "ojk-denda-rlco-rp325-juta-transaksi-afiliasi-tak-sesuai-prosedur",
+  "category": "Aksi Korporasi",
+  "title": "OJK Denda RLCO Rp325 Juta: [Transaksi Afiliasi] Tak Sesuai Prosedur",
+  "deck": "OJK mendenda RLCO Rp325 juta karena penambahan modal Rp44 miliar ke anak usaha RWA dinilai tak memenuhi prosedur transaksi afiliasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:08:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_RLCO_E023A_ca19b92c-26c9-4eb8-a666-78786a580f66-20261208160805.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RLCO",
+  "tags": [
+   "RLCO",
+   "sanksi OJK",
+   "transaksi afiliasi",
+   "tata kelola"
+  ],
+  "body": [
+   "Otoritas Jasa Keuangan (OJK) menjatuhkan sanksi administratif berupa denda Rp325 juta kepada PT Abadi Lestari Indonesia Tbk (RLCO) melalui surat No. S-3752/PM.221/2026 tanggal 27 November 2026. Sanksi itu diumumkan lewat Pengumuman OJK No. PENG-10/PM.2/2026 tanggal 4 Desember 2026, dan RLCO baru menjelaskannya ke Bursa Efek Indonesia pada 8 Desember 2026 setelah bursa meminta klarifikasi.",
+   "Pemicunya adalah penambahan modal Rp44 miliar yang disetor RLCO ke anak usahanya, PT Realfood Winta Asia (RWA), pada 17 April 2026. Transaksi itu tertuang dalam Akta No. 38 yang dibuat notaris Tiara Widyantine di Tangerang Selatan dan sudah dilaporkan ke bursa lewat surat tanggal 27 April 2026. Namun hasil pemeriksaan OJK menyimpulkan bahwa penambahan modal ke entitas anak itu termasuk Transaksi Afiliasi, dan prosedurnya tidak memenuhi Pasal 4 ayat (1) huruf a, b, c, Pasal 4 ayat (3) huruf a, serta Pasal 10 POJK No. 42/POJK.04/2020.",
+   "RLCO menyatakan menghormati keputusan OJK dan akan mengikuti arahan tindak lanjutnya. Perseroan menegaskan pelanggaran ini bersifat prosedural, tidak berdampak material pada kelangsungan usaha, dan tidak ada unsur benturan kepentingan yang merugikan perusahaan. Sebagai perbaikan, RLCO berkomitmen memperkuat mekanisme pengendalian dan proses penelaahan internal untuk setiap transaksi afiliasi ke depan."
+  ],
+  "fotoAdegan": "Workers in hairnets and aprons packaging processed food products on a stainless steel production line, industrial lighting",
+  "takeaway": "Laporan ini condong negatif bagi RLCO, karena ini bukan sekadar pemberitahuan rutin melainkan konfirmasi dari regulator bahwa perusahaan melanggar prosedur dalam transaksi dengan anak usahanya sendiri. Yang tersentuh di sini adalah tata kelola perusahaan, bukan arus kas atau laba: transaksi afiliasi adalah transaksi dengan pihak yang punya hubungan khusus, seperti anak usaha, yang semestinya melalui proses kajian dan keterbukaan ekstra agar tidak merugikan pemegang saham minoritas, dan OJK menilai langkah itu tidak dilalui dengan benar meski nilai dendanya sendiri kecil dibanding ukuran modal yang disetor. Yang perlu dipantau berikutnya adalah apakah OJK meminta tindak lanjut lebih jauh selain denda, dan apakah RLCO benar menerapkan perbaikan prosedur yang dijanjikannya pada transaksi afiliasi berikutnya, karena dokumen ini tidak menyebut tenggat atau agenda RUPS terkait hal ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "laporan-dana-sukuk-ppgd-rp299-2-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Dana Sukuk PPGD: Rp299,2 Miliar [Tersalur] 100%",
+  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp299,22 miliar dari sukuk mudharabah tahap II 2026 sudah tersalur 100% untuk modal kerja, tanpa sisa dana dan menjadi laporan terakhir untuk emisi ini.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:03:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_6011b698-dbe1-4431-b8af-f1c015ca2ef3-20261208160337.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGD",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "sukuk mudharabah",
+   "LRPD"
+  ],
+  "body": [
+   "PT Pegadaian (Persero) melaporkan ke Bursa Efek Indonesia bahwa seluruh dana hasil penerbitan Sukuk Mudharabah Berwawasan Sosial Berkelanjutan II Pegadaian Tahap II Tahun 2026 sudah terpakai sepenuhnya. Sukuk ini resmi efektif pada 12 November 2026 dengan total dana yang terkumpul Rp300,03 miliar. Setelah dipotong biaya penawaran umum sebesar Rp813,24 juta, dana bersih yang diterima Pegadaian mencapai Rp299,22 miliar, dan seluruhnya sudah direalisasikan sesuai rencana di prospektus tanpa sisa dana yang mengendap.",
+   "Sesuai rencana awal di prospektus, seluruh dana bersih itu dialokasikan untuk modal kerja, khususnya penyaluran pinjaman kepada nasabah, dengan target penyelesaian penyaluran pada 30 November 2026. Pegadaian mencatat realisasi 100 persen tanpa deviasi dari rencana, dan dana yang belum digunakan tercatat nol rupiah. Dari sisi biaya penerbitan, pos terbesar adalah biaya jasa lembaga penunjang pasar modal sebesar Rp316,37 juta atau 38,9 persen dari total biaya, diikuti biaya jasa manajemen penawaran umum Rp166,52 juta (20,48 persen), biaya jasa profesi penunjang pasar modal Rp117,94 juta (14,5 persen), biaya jasa penjaminan dan biaya jasa penjualan masing-masing Rp49,95 juta (6,14 persen), biaya lain Rp108,02 juta (13,28 persen), serta biaya pendaftaran Rp4,49 juta (0,55 persen).",
+   "Dalam laporan yang ditandatangani Dwi Hadi Atmaka itu, Pegadaian menyatakan bahwa penyampaian ini merupakan Laporan Realisasi Penggunaan Dana (LRPD) terakhir untuk emisi sukuk tersebut, yang berarti tidak ada lagi kewajiban pelaporan penggunaan dana berikutnya untuk instrumen ini."
+  ],
+  "fotoAdegan": "A teller at a modest pawnshop counter weighing gold jewelry brought in by a customer under fluorescent light.",
+  "takeaway": "Laporan ini netral bagi Pegadaian karena isinya hanya mengonfirmasi dana sukuk terpakai tepat sesuai rencana tanpa deviasi, sehingga tidak membawa kabar baru yang mengubah pandangan atas kondisi keuangan perusahaan. Yang tersentuh adalah arus kas dan beban bagi hasil, semacam bunga pada instrumen syariah: dana Rp299,22 miliar ini sempat masuk sebagai kas dari aktivitas pendanaan lalu keluar lagi untuk penyaluran pinjaman ke nasabah, sementara Pegadaian tetap berkewajiban membayar bagi hasil kepada pemegang sukuk sampai jatuh tempo, yang akan terus membebani laporan keuangan ke depan. Karena dokumen ini menyatakan sebagai LRPD terakhir untuk emisi tahap II, investor tidak perlu lagi menunggu laporan penggunaan dana lanjutan untuk sukuk ini. Yang lebih relevan dipantau selanjutnya adalah jadwal pembayaran bagi hasil dan jatuh tempo sukuk yang menentukan beban kas Pegadaian berikutnya, meski tanggal jatuh temponya tidak disebut dalam laporan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-12",
+    "acara": "Tanggal efektif sukuk mudharabah Pegadaian tahap II"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Target penyelesaian penyaluran dana untuk modal kerja"
+   }
+  ]
+ },
+ {
+  "slug": "realisasi-dana-obligasi-ppgd-rp365-27-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi PPGD Rp365,27 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian melaporkan dana bersih Rp365,27 miliar dari Obligasi Berkelanjutan II Tahap III sudah disalurkan seluruhnya untuk modal kerja, sesuai rencana prospektus.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:03:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_dd90d433-097a-4307-9f10-459e8a42f886-20261208160307.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGD",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "obligasi",
+   "penggunaan dana"
+  ],
+  "body": [
+   "PT Pegadaian (Persero) melaporkan ke Bursa Efek Indonesia bahwa seluruh dana hasil penerbitan Obligasi Berwawasan Sosial Berkelanjutan II Pegadaian Tahap III Tahun 2026 sudah habis digunakan sesuai rencana. Obligasi ini resmi efektif pada 12 November 2026 dengan total dana yang terkumpul Rp366,125 miliar. Setelah dipotong biaya penawaran umum sebesar Rp858,47 juta, dana bersih yang diterima Pegadaian adalah Rp365.266.527.888, dan seluruhnya, alias 100 persen, telah direalisasikan untuk modal kerja berupa penyaluran pinjaman, tanpa selisih sama sekali dari yang direncanakan dalam prospektus.",
+   "Dari rincian biaya penawaran umum, porsi terbesar adalah biaya jasa lembaga penunjang pasar modal sebesar Rp373,28 juta atau 43,48 persen dari total biaya, diikuti biaya jasa manajemen penawaran umum Rp203,2 juta (23,67 persen) dan biaya jasa profesi penunjang pasar modal Rp117,94 juta (13,74 persen). Sisanya terbagi antara biaya penjaminan dan penjualan yang masing-masing Rp60,96 juta (7,1 persen), biaya pendaftaran Rp5,91 juta (0,69 persen), serta biaya lain Rp36,22 juta (4,22 persen). Target waktu penyelesaian penggunaan dana tercatat 30 November 2026, dan laporan ini ditandatangani secara elektronik oleh Dwi Hadi Atmaka mewakili manajemen Pegadaian.",
+   "Dalam laporan ini Pegadaian juga menyatakan bahwa penyampaian ini merupakan Laporan Realisasi Penggunaan Dana (LRPD) terakhir untuk emisi obligasi tersebut, karena tidak ada sisa dana yang belum digunakan. Dengan kata lain, siklus pelaporan penggunaan dana untuk Obligasi Berwawasan Sosial Berkelanjutan II Tahap III ini resmi ditutup."
+  ],
+  "fotoAdegan": "A pawnshop teller weighing a gold bracelet on a scale at a counter, customer waiting, warm indoor lighting",
+  "takeaway": "Laporan ini netral bagi Pegadaian karena isinya cuma mengonfirmasi bahwa dana obligasi terpakai tepat seperti rencana tanpa deviasi, bukan kabar baru yang mengubah penilaian terhadap kinerja perusahaan. Pos yang tersentuh adalah arus kas, yakni aliran uang masuk dan keluar perusahaan: dana Rp365,27 miliar dari obligasi ini masuk sebagai utang dan langsung dialirkan lagi sebagai pinjaman ke nasabah gadai, yang berarti Pegadaian kini juga menanggung beban bunga atau imbal hasil atas obligasi ini ke depan. Pelaku pasar memperhatikan laporan semacam ini karena dana publik yang terkumpul dari obligasi wajib dipakai sesuai janji di prospektus, dan penyimpangan penggunaan dana biasanya jadi sinyal masalah tata kelola. Yang perlu dicermati selanjutnya, karena Pegadaian menyatakan ini adalah laporan penggunaan dana terakhir untuk emisi ini, tidak akan ada laporan susulan soal obligasi Tahap III ini, sehingga perhatian investor beralih ke bagaimana pinjaman yang disalurkan dari dana ini berkontribusi pada kinerja penyaluran gadai Pegadaian ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum"
+ },
+ {
+  "slug": "realisasi-dana-sukuk-ppgd-rp355-26-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Sukuk PPGD Rp355,26 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian melaporkan dana bersih Rp355,26 miliar dari Sukuk Mudharabah Tahap III sudah tersalur seluruhnya untuk modal kerja, tanpa deviasi dari rencana.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:02:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_eabcb1b1-d682-40ee-9e42-f51f570b526c-20261208160244.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGD",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "sukuk",
+   "obligasi"
+  ],
+  "body": [
+   "PT Pegadaian (Persero) melaporkan kepada Bursa Efek Indonesia bahwa seluruh dana hasil penerbitan Sukuk Mudharabah Berkelanjutan IV Pegadaian Tahap III Tahun 2026 sudah terpakai sesuai rencana. Sukuk ini efektif pada 12 November 2026 dengan nilai penawaran Rp356,17 miliar. Setelah dipotong biaya penawaran umum sebesar Rp910,34 juta, dana bersih yang diterima Pegadaian adalah Rp355,26 miliar, dan seluruhnya sudah disalurkan 100 persen untuk modal kerja berupa penyaluran pinjaman, dengan target penyelesaian pada 30 November 2026. Deviasi antara rencana dan realisasi tercatat nol persen, dan Pegadaian menyatakan laporan ini adalah laporan penggunaan dana yang terakhir untuk sukuk tahap III tersebut.",
+   "Dari total biaya penawaran umum Rp910,34 juta, porsi terbesar adalah biaya jasa lembaga penunjang pasar modal sebesar Rp359,99 juta atau 39,55 persen dari total biaya. Disusul biaya jasa manajemen penawaran umum (management fee) Rp197,67 juta (21,71 persen), biaya jasa profesi penunjang pasar modal Rp117,94 juta (12,96 persen), biaya lain-lain yang sudah diungkapkan dalam prospektus Rp108,02 juta (11,87 persen), biaya jasa penjaminan (underwriting fee) dan biaya jasa penjualan (selling fee) yang masing-masing Rp59,30 juta (6,51 persen), serta biaya pendaftaran Rp8,11 juta (0,89 persen).",
+   "Laporan ini melengkapi dua laporan realisasi dana surat utang Pegadaian lainnya yang terbit pada hari yang sama, yakni dari Sukuk senilai Rp299,2 miliar dan Obligasi senilai Rp365,27 miliar, yang keduanya juga tercatat tersalur 100 persen tanpa deviasi dari rencana prospektus."
+  ],
+  "fotoAdegan": "Clerk arranging small jewelry items in a glass display case at a modest neighborhood pawnshop counter, warm indoor light",
+  "takeaway": "Laporan ini netral bagi Pegadaian karena isinya cuma mengonfirmasi kewajiban rutin, dana sukuk tahap III terpakai pas seperti rencana tanpa selisih, sehingga tidak ada kabar baru yang mengubah pandangan pasar terhadap perusahaan. Yang tersentuh di sini adalah arus kas dan struktur pendanaan Pegadaian, yakni uang masuk dari penerbitan surat utang yang kemudian dipakai sebagai modal kerja untuk disalurkan lagi sebagai pinjaman gadai, bisnis inti perusahaan ini. Karena sudah menjadi laporan terakhir untuk tranche ini, tidak akan ada laporan susulan soal dana sukuk tahap III ini, sehingga yang lebih relevan dipantau selanjutnya adalah apakah Pegadaian kembali menerbitkan tahap baru dari program Sukuk Mudharabah Berkelanjutan IV ini serta bagaimana kinerja penyaluran pinjaman yang dibiayai dari dana tersebut tercermin pada laporan keuangan berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-12",
+    "acara": "Tanggal efektif Sukuk Mudharabah Berkelanjutan IV Tahap III"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Target penyelesaian penyaluran pinjaman dari dana sukuk"
+   }
+  ]
+ },
+ {
+  "slug": "realisasi-dana-obligasi-ppgd-rp476-62-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi PPGD Rp476,62 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp476,62 miliar dari Obligasi Berkelanjutan VII Tahap III sudah tersalur 100 persen untuk modal kerja penyaluran pinjaman, tanpa sisa dana.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T16:02:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_57d0ebe3-520c-4621-b5fb-31164d57cea0-20261208160209.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGD",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "obligasi",
+   "realisasi dana"
+  ],
+  "body": [
+   "PT Pegadaian (Persero) melaporkan realisasi penggunaan dana hasil penerbitan Obligasi Berkelanjutan VII Pegadaian Tahap III Tahun 2026, yang resmi efektif pada 12 November 2026. Dari total dana yang terkumpul Rp477,675 miliar, setelah dipotong biaya penawaran umum Rp1,05 miliar, hasil bersih yang diterima perseroan adalah Rp476,62 miliar. Seluruh dana itu, atau 100 persen, sudah disalurkan sesuai rencana dalam prospektus, tercatat sebagai modal kerja berupa penyaluran pinjaman gadai, dengan target penyelesaian penggunaan dana pada 30 November 2026. Tidak ada selisih antara rencana dan realisasi, dan tidak ada sisa dana yang belum terpakai.",
+   "Rincian biaya penawaran umum sebesar Rp1,05 miliar terbagi menjadi tujuh pos: biaya jasa penjaminan (underwriting fee) Rp79,53 juta atau 7,57 persen, biaya jasa manajemen penawaran umum (management fee) Rp265,11 juta atau 25,24 persen, biaya jasa penjualan (selling fee) Rp79,53 juta atau 7,57 persen, biaya jasa profesi penunjang pasar modal Rp117,94 juta atau 11,23 persen, biaya jasa lembaga penunjang pasar modal Rp459,95 juta atau 43,79 persen, biaya pendaftaran Rp12,01 juta atau 1,14 persen, dan biaya lain-lain Rp36,22 juta atau 3,45 persen.",
+   "Pegadaian menyatakan laporan ini merupakan Laporan Realisasi Penggunaan Dana (LRPD) terakhir untuk instrumen Tahap III tersebut, yang berarti kewajiban pelaporan periodik atas penggunaan dana obligasi ini sudah selesai. Laporan ditandatangani oleh Dwi Hadi Atmaka atas nama PT Pegadaian (Persero) dan disampaikan ke Bursa Efek Indonesia pada 8 Desember 2026."
+  ],
+  "fotoAdegan": "A pawnshop counter where a clerk weighs gold jewelry on a small scale while a customer waits, warm indoor lighting",
+  "takeaway": "Laporan ini netral bagi Pegadaian karena isinya cuma mengonfirmasi bahwa dana obligasi Rp476,62 miliar sudah tersalur 100 persen sesuai rencana, tanpa selisih atau sisa dana yang mengubah pandangan pasar. Yang tersentuh adalah arus kas dan beban bunga perseroan, karena dana dari obligasi ini menambah utang berbunga yang dipakai untuk modal kerja penyaluran pinjaman gadai, sehingga kupon yang dibayarkan ke pemegang obligasi akan membebani laba ke depan selama obligasi berjalan. Pegadaian menerbitkan tiga laporan realisasi dana sejenis lainnya pada hari yang sama, untuk sukuk Rp299,2 miliar, obligasi Rp365,27 miliar, dan sukuk Rp355,26 miliar, sehingga total dana dari keempat instrumen yang dikonfirmasi tersalur penuh hari ini mencapai sekitar Rp1,5 triliun, skala yang menunjukkan perseroan aktif menarik dana pasar modal untuk membiayai penyaluran pinjamannya. Yang perlu dipantau berikutnya, laporan ini berstatus LRPD terakhir untuk Tahap III sehingga tidak ada lagi kewajiban lapor realisasi untuk instrumen ini, sementara target penyelesaian penggunaan dana sendiri sudah tercatat jatuh pada 30 November 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-12",
+    "acara": "Tanggal efektif Obligasi Berkelanjutan VII Pegadaian Tahap III"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Target penyelesaian penggunaan dana hasil obligasi"
+   }
+  ]
  },
  {
   "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
@@ -86603,8 +87047,8 @@ var ARTICLES = [
  {
   "slug": "ojk-resmi-catat-suntikan-modal-rp13-m-vico-ke-vins",
   "category": "Aksi Korporasi",
-  "title": "OJK Resmi Catat [Suntikan] Modal Rp13 M VICO ke VINS",
-  "deck": "OJK IKNB resmi mencatat penambahan modal Rp13 miliar dari VICO ke anak usahanya VINS lewat penerbitan 92,86 juta saham baru untuk memperkuat modal asuransi ini.",
+  "title": "PMTHMETD VINS Tahap II Rp10 M ke VICO: [Terbit] 16 Desember",
+  "deck": "VINS mengumumkan pelaksanaan tahap kedua PMTHMETD: 53,2 juta saham baru senilai sekitar Rp10 miliar akan diserap VICO, didistribusikan 16 Desember dan tercatat 17 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T11:21:17",
@@ -86614,17 +87058,37 @@ var ARTICLES = [
   "tags": [
    "VINS",
    "VICO",
-   "transaksi afiliasi",
-   "permodalan asuransi"
+   "PMTHMETD",
+   "Penambahan Modal"
   ],
   "body": [
-   "Otoritas Jasa Keuangan Industri Keuangan Non-Bank (OJK IKNB) resmi mencatat pelaksanaan Penambahan Modal tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) yang dilakukan PT Victoria Investama Tbk (VICO) kepada anak usahanya, PT Victoria Insurance Tbk (VINS), pada 9 Oktober 2026. Transaksi ini berupa penerbitan 92.857.143 saham baru VINS yang seluruhnya diambil oleh VICO selaku pemegang saham pengendali, dengan harga pelaksanaan Rp140 per saham, sehingga total dana yang masuk ke VINS mencapai Rp13.000.000.020 atau sekitar Rp13 miliar.",
-   "Berdasarkan keterbukaan informasi yang diteken Direktur Kepatuhan VINS, Rosalina Gunawan, dan Direktur Utama VICO, Aldo Jusuf Tjahaja, dana suntikan ini sebenarnya sudah masuk ke VINS sejak 12 Desember 2025 dan telah dilaporkan ke otoritas pada 15 Desember 2025. VICO kemudian menyampaikan laporan transaksi afiliasi terkait pada 25 Maret 2026, sebelum OJK IKNB akhirnya menuntaskan proses pencatatan resminya pada 9 Oktober 2026. Kedua perusahaan menyatakan transaksi ini dikecualikan dari kewajiban penilaian pihak independen sesuai Pasal 4 ayat (1) POJK No. 42/2020, karena digolongkan sebagai transaksi afiliasi yang dijalankan rutin dan berkelanjutan untuk menghasilkan pendapatan usaha.",
-   "VICO menjelaskan tujuan suntikan modal ini adalah memperkuat struktur permodalan VINS yang bergerak di bidang asuransi umum. Baik VINS maupun VICO menegaskan tidak ada dampak baru dari transaksi ini terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha mereka, karena dana memang sudah efektif masuk sejak akhir 2025 dan langkah OJK IKNB kali ini hanya menuntaskan status administratif atas transaksi yang telah berjalan."
+   "PT Victoria Insurance Tbk (VINS) mengumumkan rencana pelaksanaan tahap kedua (Tahap II) penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) tahun 2026, berupa penerbitan 53.200.218 saham baru dengan harga pelaksanaan Rp188 per saham. Jika terlaksana sesuai rencana, dana yang masuk ke VINS dari tahap ini sekitar Rp10 miliar. Seluruh saham baru itu akan diserap oleh PT Victoria Investama Tbk (VICO), pemegang saham pengendali VINS, sebagai pihak terafiliasi. VINS menjadwalkan distribusi saham baru pada 16 Desember 2026 dan pencatatannya di Bursa Efek Indonesia pada 17 Desember 2026.",
+   "Tahap II ini menyusul Tahap I yang sudah tuntas lebih dulu: VICO menyuntik modal Rp13 miliar ke VINS lewat 92.857.143 saham baru berharga Rp140 per saham, dengan dana yang sudah efektif masuk sejak Desember 2025 dan baru dicatat resmi oleh OJK Industri Keuangan Non-Bank pada 9 Oktober 2026. Dengan tahap kedua ini, total saham baru yang diterbitkan VINS dalam program PMTHMETD 2026 mencapai sekitar 146 juta lembar, seluruhnya diambil oleh VICO.",
+   "Program PMTHMETD ini sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa pada 20 Oktober 2025. VINS menyatakan dana dari Tahap II akan dipakai untuk modal kerja dan memperkuat struktur permodalan, sehingga meningkatkan kemampuan perusahaan menanggung risiko sendiri yang lebih besar dan memperbaiki rasio solvabilitas atau Risk Based Capital (RBC), ukuran kecukupan modal yang wajib dijaga perusahaan asuransi. VINS menegaskan transaksi dengan pihak terafiliasi ini tidak mengubah status pengendalian di perusahaan."
   ],
   "fotoAdegan": "Modern high-rise office tower in Jakarta's business district reflecting the skyline at midday, light traffic below",
-  "takeaway": "Laporan ini condong positif bagi VINS, karena tambahan modal Rp13 miliar dari induk usahanya memperkuat kemampuan VINS memenuhi standar modal minimum yang disyaratkan untuk perusahaan asuransi, dan dana itu datang dari pemegang saham pengendali sendiri, bukan utang baru. Yang tersentuh di sini adalah ekuitas, yaitu modal sendiri perusahaan yang jadi penyangga kalau ada klaim asuransi besar, dan jumlah saham beredar yang naik 92,86 juta lembar, sebuah angka yang pelaku pasar perhatikan karena penambahan saham biasanya bisa menipiskan laba per saham jika laba perusahaan tidak tumbuh sebanding. Dalam kasus ini dampak penipisan itu tertahan karena seluruh saham baru diambil sendiri oleh VICO, bukan dijual ke publik, sehingga porsi pemegang saham minoritas VINS yang terdilusi relatif kecil. Dokumen ini tidak menyebut agenda RUPS atau tenggat baru karena prosesnya sudah tuntas, sehingga yang perlu dipantau selanjutnya adalah apakah rasio kecukupan modal VINS benar naik di laporan keuangan kuartal mendatang, dan apakah VICO akan mengulang pola suntikan modal serupa ke anak usahanya ini.",
-  "sentimen": "positif"
+  "takeaway": "Laporan ini condong positif bagi VINS, karena tahap kedua PMTHMETD ini kembali mendatangkan dana segar dari pemegang saham pengendali sendiri, bukan dari utang, untuk memperkuat modal perusahaan asuransi ini. Yang tersentuh adalah ekuitas, yakni modal sendiri yang jadi penyangga kalau klaim asuransi membengkak, dan jumlah saham beredar yang bertambah 53,2 juta lembar sehingga porsi kepemilikan pemegang saham minoritas sedikit terdilusi, meski dampaknya terbatas karena seluruh saham baru diserap VICO sendiri, bukan investor baru. Penambahan saham beredar ini juga berarti laba perusahaan nanti harus dibagi ke jumlah saham yang lebih banyak, sehingga laba per saham bisa menipis kalau laba usaha tidak tumbuh sebanding. Yang perlu dipantau berikutnya adalah apakah distribusi saham baru ini benar terlaksana pada 16 Desember 2026 dan tercatat di bursa pada 17 Desember 2026 sesuai rencana, serta apakah rasio kecukupan modal atau Risk Based Capital VINS benar naik setelah dana ini masuk.",
+  "sentimen": "positif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-08T17:38:28",
+    "ringkas": "VINS mengumumkan Tahap II PMTHMETD: 53,2 juta saham baru ke VICO seharga Rp188, didistribusikan 16 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VINS_E019_7aad21c1-d078-4abf-a49d-e44d62ea3f56-20261208173829.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II PT Victoria Insurance Tbk Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-08T17:38:28",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Rencana distribusi saham baru PMTHMETD Tahap II"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Rencana pencatatan saham baru di BEI"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "ptro-rencanakan-rights-issue-170-juta-saham-dilusi-1-66",

@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
+  "category": "Aksi Korporasi",
+  "title": "VICO Suntik Modal VINS Rp10 Miliar via [PMTHMETD] Tahap II",
+  "deck": "VICO menyuntik Rp10 miliar ke anak usahanya VINS lewat penambahan modal tanpa hak memesan efek tahap II, demi penuhi syarat modal minimum OJK akhir Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VICO",
+   "VINS",
+   "PMTHMETD",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VICO_E019_2d69783c-02b2-4758-bddc-c5e93602fd1e-20261208174757.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "almi-akui-sanksi-ojk-produksi-mandek-audiensi-10-desember",
+  "category": "Aksi Korporasi",
+  "title": "ALMI Akui Sanksi OJK: Produksi Mandek, Audiensi [10 Desember]",
+  "deck": "ALMI membenarkan sanksi OJK terkait transaksi afiliasi dan fasilitas LC, mengaku sudah berhenti produksi sejak Oktober 2024 dan masih mencari investor baru.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALMI",
+   "OJK",
+   "sanksi",
+   "Alumindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ALMI_E023A_98d23aea-edf2-41b9-85b9-d82241997e47-20261208174334.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-mtsm-laba-usaha-berbalik-positif-jadi-rp797-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MTSM: Laba Usaha [Berbalik Positif] jadi Rp797 Juta",
+  "deck": "Materi public expose MTSM memaparkan laba usaha September 2026 berbalik positif jadi Rp797,2 juta, sembari perseroan masih berupaya memenuhi syarat free float saham.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTSM",
+   "Metro Realty",
+   "Public Expose",
+   "Free Float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MTSM_E003_112b1fa0-e70c-4af8-9f56-0a27e85a38c3-20261208170958.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-inpp-dijadwalkan-14-januari-2027-dps-22-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB INPP [Dijadwalkan] 14 Januari 2027, DPS 22 Desember",
+  "deck": "INPP menjadwalkan RUPSLB pada 14 Januari 2027. Pemegang saham yang tercatat per 22 Desember 2026 berhak hadir, pemanggilan resmi terbit 23 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INPP",
+   "RUPSLB",
+   "Indonesian Paradise Property",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INPP_E001_df86d725-4770-47bb-ad76-608ddab461ec-20261208165405.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ppln-wakil-komisaris-utama-diganti-nurkholisoh-ibnu-aman",
+  "category": "Aksi Korporasi",
+  "title": "PPLN: [Wakil Komisaris Utama] Diganti, Nurkholisoh Ibnu Aman",
+  "deck": "Suahasil Nazara resmi diberhentikan dari jabatan Wakil Komisaris Utama PPLN sejak 15 September 2026, digantikan Nurkholisoh Ibnu Aman mulai 8 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPLN",
+   "PLN",
+   "Dewan Komisaris",
+   "Perubahan Pengurus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPLN_E036_d6c81404-de69-47bc-bd95-8080721487c2-20261208164541.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-tetapkan-tujuh-syarat-akuisisi-schroder-oleh-manulife",
   "category": "Pasar Modal",
   "title": "KPPU Tetapkan Tujuh [Syarat] Akuisisi Schroder oleh Manulife",
@@ -19,6 +99,134 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/manulife-setujui-tujuh-persyaratan-kppu-atas-akuisisi-schroder",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "akuisisi-tapg-rp75-78-miliar-kuasai-bm-dan-anp",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi TAPG Rp75,78 Miliar: [Kuasai] BM dan ANP",
+  "deck": "Lewat anak usaha AMP dan PAN, TAPG mengakuisisi saham PT Buana Mudantara dan PT Andalas Nusantara Permai senilai Rp75,78 miliar pada 7 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAPG",
+   "akuisisi",
+   "Triputra Agro Persada",
+   "sawit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TAPG_E019_900478eb-644a-404c-a601-e06a93f97f41-20261208162618.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gems-anak-usaha-unsoco-tambah-modal-jadi-rp5-miliar-ganti-nama",
+  "category": "Aksi Korporasi",
+  "title": "GEMS: Anak Usaha Unsoco [Tambah Modal] jadi Rp5 Miliar, Ganti Nama",
+  "deck": "Anak usaha GEMS, PT Unsoco, berganti nama jadi PT Unsoco Sejahtera Logistic dan modal disetornya naik dari Rp1 miliar menjadi Rp5 miliar.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "Unsoco",
+   "anggaran dasar",
+   "anak usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_GEMS_E019_457b99a7-1186-4a44-8d16-1830143d1598-20261208161701.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-terstruktur-hd-kedaluwarsa-29-desember-20-produk-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Waran Terstruktur HD [Kedaluwarsa] 29 Desember: 20 Produk Berakhir",
+  "deck": "KGI Sekuritas (HD) mengingatkan 20 waran terstruktur call atas saham-saham blue chip bakal kedaluwarsa dan diselesaikan tunai pada 29 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HD",
+   "waran terstruktur",
+   "KGI Sekuritas",
+   "structured warrant"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_16d08b73-25c5-4c3a-8fac-a169baedd86f-20261208161038.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ojk-denda-rlco-rp325-juta-transaksi-afiliasi-tak-sesuai-prosedur",
+  "category": "Aksi Korporasi",
+  "title": "OJK Denda RLCO Rp325 Juta: [Transaksi Afiliasi] Tak Sesuai Prosedur",
+  "deck": "OJK mendenda RLCO Rp325 juta karena penambahan modal Rp44 miliar ke anak usaha RWA dinilai tak memenuhi prosedur transaksi afiliasi.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RLCO",
+   "sanksi OJK",
+   "transaksi afiliasi",
+   "tata kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_RLCO_E023A_ca19b92c-26c9-4eb8-a666-78786a580f66-20261208160805.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-dana-sukuk-ppgd-rp299-2-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Dana Sukuk PPGD: Rp299,2 Miliar [Tersalur] 100%",
+  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp299,22 miliar dari sukuk mudharabah tahap II 2026 sudah tersalur 100% untuk modal kerja, tanpa sisa dana dan menjadi laporan terakhir untuk emisi ini.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "sukuk mudharabah",
+   "LRPD"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_6011b698-dbe1-4431-b8af-f1c015ca2ef3-20261208160337.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "realisasi-dana-obligasi-ppgd-rp365-27-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi PPGD Rp365,27 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian melaporkan dana bersih Rp365,27 miliar dari Obligasi Berkelanjutan II Tahap III sudah disalurkan seluruhnya untuk modal kerja, sesuai rencana prospektus.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "obligasi",
+   "penggunaan dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_dd90d433-097a-4307-9f10-459e8a42f886-20261208160307.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "realisasi-dana-sukuk-ppgd-rp355-26-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Sukuk PPGD Rp355,26 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian melaporkan dana bersih Rp355,26 miliar dari Sukuk Mudharabah Tahap III sudah tersalur seluruhnya untuk modal kerja, tanpa deviasi dari rencana.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "sukuk",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_eabcb1b1-d682-40ee-9e42-f51f570b526c-20261208160244.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "realisasi-dana-obligasi-ppgd-rp476-62-miliar-tersalur-100",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana Obligasi PPGD Rp476,62 Miliar: [Tersalur] 100%",
+  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp476,62 miliar dari Obligasi Berkelanjutan VII Tahap III sudah tersalur 100 persen untuk modal kerja penyaluran pinjaman, tanpa sisa dana.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "obligasi",
+   "realisasi dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_57d0ebe3-520c-4621-b5fb-31164d57cea0-20261208160209.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
@@ -6295,216 +6503,6 @@ var ARTICLES = [
    "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BBRI_B012_85ab94e6-d01b-46c0-8ebc-8d46a999d9ba-20261130190456.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kadin-bpkn-ri-ganjar-penghargaan-ke-omedi-di-icc-100",
-  "category": "Teknologi",
-  "title": "KADIN-BPKN RI [Ganjar] Penghargaan ke OMEDI di ICC 100",
-  "deck": "KADIN Indonesia dan BPKN-RI menobatkan penyedia sistem rumah sakit OMEDI sebagai pemenang kategori transparansi layanan dalam ajang ICC 100 Expo & Awards 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/kadin-bpkn-ri-ganjar-penghargaan-ke-omedi-di-icc-100.jpg",
-  "imageV": "mx3atslz",
-  "tags": [
-   "kadin",
-   "bpkn-ri",
-   "icc 100",
-   "simrs"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481159-kadin-dan-bpkn-ri-gelar-icc-100-expo-awards-2026"
- },
- {
-  "slug": "dirut-bri-raih-gelar-digital-banker-of-the-year-2026",
-  "category": "Perbankan",
-  "title": "Dirut BRI Raih Gelar [Digital Banker] of the Year 2026",
-  "deck": "Hery Gunardi dinobatkan sebagai Digital Banker of the Year 2026, BRI juga raih Best Digital Banking Award kategori bank bermodal inti terbesar.",
-  "date": "30 November 2026",
-  "image": "assets/img/dirut-bri-raih-gelar-digital-banker-of-the-year-2026.jpg",
-  "imageV": "mx3atsz6",
-  "tags": [
-   "BRI",
-   "Hery Gunardi",
-   "perbankan digital",
-   "Digital Banking Awards"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481157-sukses-dorong-digitalisasi-direktur-utama-bri-hery-gunardi-raih-penghargaan-dig"
- },
- {
-  "slug": "rupslb-gjtl-26-nov-ubah-anggaran-dasar-disetujui-94-7",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB GJTL 26 Nov: [Ubah Anggaran Dasar] Disetujui 94,7%",
-  "deck": "RUPSLB Gajah Tunggal menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan kegiatan usaha dengan KBLI 2025, dengan 94,668% suara setuju dan 5,193% menolak.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GJTL",
-   "RUPSLB",
-   "Anggaran Dasar",
-   "Gajah Tunggal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GJTL_E013_cabe7e34-57ce-4f8b-9c74-fc9e73036244-20261130174437.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-btpn-6-jan-2027-go-private-tender-rp4-500-saham",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BTPN 6 Jan 2027: [Go Private], Tender Rp4.500/Saham",
-  "deck": "Bank SMBC Indonesia (BTPN) menjadwalkan RUPSLB 6 Januari 2027 untuk menyetujui go private dan delisting saham dari BEI, dengan tender SMBC di Rp4.500 per saham.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "Go Private",
-   "Delisting",
-   "Tender Offer"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E019_75365e00-ca47-47ec-b847-006f3df90be2-20261130174322.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-btpn-6-januari-2027-kuorum-keputusan-di-tangan-independen",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BTPN 6 Januari 2027: [Kuorum] Keputusan di Tangan Independen",
-  "deck": "BTPN jadwalkan RUPSLB 6 Januari 2027. Keputusan sahnya ditentukan khusus suara pemegang saham independen, bukan pengendali SMBC.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTPN",
-   "RUPSLB",
-   "go private",
-   "pemegang saham independen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BTPN_E001_eda61a2a-4afa-4d34-923f-cb80589e777d-20261130174257.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-q3-sini-aset-melonjak-ke-rp5-9-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan Q3 SINI: Aset [Melonjak] ke Rp5,9 Triliun",
-  "deck": "Total aset SINI naik hampir empat kali lipat jadi Rp5,9 triliun per September 2026, kas melonjak dan utang bank jangka pendek lunas.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SINI",
-   "laporan keuangan",
-   "pertambangan batu bara",
-   "neraca perusahaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-21aacbbf-aee6-4511-9c1a-4e6c37ca88a2-1/FinancialStatement-2026-III-SINI.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-sukuk-bwpt-tahap-ii-rp515-7-m-terbit-27-november",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi & Sukuk BWPT Tahap II Rp515,7 M: [Terbit] 27 November",
-  "deck": "BWPT merampungkan penerbitan obligasi Rp161,76 miliar dan sukuk mudharabah Rp353,98 miliar pada 27 November 2026, kupon 9,5-12 persen setahun.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BWPT",
-   "Eagle High Plantations",
-   "obligasi",
-   "sukuk mudharabah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_BWPT_E019_6e80de55-1130-4ac6-886e-c6a79dc3f033-20261130170951.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-dvla-rp80-per-saham-cair-30-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim DVLA Rp80 per Saham, [Cair] 30 Desember 2026",
-  "deck": "DVLA akan membagikan dividen interim Rp80 per saham, total Rp89,6 miliar, dibayarkan 30 Desember 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DVLA",
-   "dividen interim",
-   "Darya-Varia",
-   "aksi korporasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_DVLA_E007_cb2a729d-23b5-4b26-996d-c67e118adbb2-20261130170155.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jast-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "JAST: [Dematerialisasi] Saham Warkat, Tenggat 6 Mei 2030",
-  "deck": "JAST mewajibkan pemegang saham berbentuk warkat mengonversi sertifikat fisiknya ke bentuk elektronik sebelum 6 Mei 2030, sesuai aturan OJK.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JAST",
-   "dematerialisasi saham",
-   "OJK",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JAST_E019_8e2859ed-345d-4448-a021-4ae9a4d04c51-20261130170029.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "true-revisi-laporan-realisasi-dana-ipo-2022",
-  "category": "Aksi Korporasi",
-  "title": "TRUE [Revisi] Laporan Realisasi Dana IPO 2022",
-  "deck": "TRUE mengoreksi laporan realisasi penggunaan dana IPO untuk periode Juni dan Desember 2022, mengganti laporan yang sebelumnya disampaikan ke OJK.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "Triniti Dinamik",
-   "penggunaan dana IPO",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_d2406d88-0cbd-4641-b04c-7f8331c0529f-20261130170009.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "true-revisi-laporan-dana-ipo-koreksi-periode-juni-des-2023",
-  "category": "Aksi Korporasi",
-  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Periode Juni-Des 2023",
-  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode 30 Juni dan 31 Desember 2023, dengan sisa dana tak terpakai hanya Rp43,09 juta.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "Triniti Dinamik",
-   "laporan realisasi dana IPO",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_35353445-33f2-4a23-890a-6f74be009f82-20261130165951.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "true-revisi-laporan-dana-ipo-koreksi-ketiga-dalam-sehari",
-  "category": "Aksi Korporasi",
-  "title": "TRUE Revisi Laporan Dana IPO: [Koreksi] Ketiga dalam Sehari",
-  "deck": "Triniti Dinamik mengoreksi laporan realisasi dana IPO periode Juni dan Desember 2024, revisi ketiga dalam sehari setelah dua koreksi laporan dana IPO 2022 dan 2023.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "Triniti Dinamik",
-   "Realisasi Dana IPO",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1ea3daa1-ad07-44dc-a545-08e9a56789d5-20261130165919.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-mtel-rp500-miliar-pembelian-mulai-30-november",
-  "category": "Aksi Korporasi",
-  "title": "Buyback MTEL Rp500 Miliar: [Pembelian] Mulai 30 November",
-  "deck": "Mitratel (MTEL) berencana membeli kembali saham senilai maksimal Rp500 miliar atau hingga 3,06 persen modal disetor, mulai 30 November 2026 hingga 26 Februari 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTEL",
-   "buyback",
-   "Mitratel",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb-20261130164954.pdf",
   "sourceLabel": "IDX"
  }
 ];

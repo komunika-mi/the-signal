@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "xSkuicYczy8",
+  "title": "RUU Kadin Resmi Disahkan Jadi Undang-Undang",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "DPR RI mengesahkan Rancangan Undang-Undang tentang Kamar Dagang dan Industri menjadi undang-undang pada 8 Desember 2026, menggantikan regulasi lama yang telah berusia 39 tahun.",
+  "takeaway": "Pengesahan ini penting bagi pembaca ekonomi karena mengubah dasar hukum organisasi yang menaungi pelaku usaha di seluruh Indonesia.",
+  "terbit": "2026-12-08T16:32:51+00:00"
+ },
+ {
   "id": "W60o_oGo_CQ",
   "title": "Presiden Prabowo Kumpulkan Kabinet Bahas Ekonomi Nasional",
   "category": "Makroekonomi",

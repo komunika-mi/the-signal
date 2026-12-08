@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pasang-target-ekonomi-6-persen-pada-2027",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Pasang Target Ekonomi [6 Persen] pada 2027",
+  "deck": "Kemenko Perekonomian merinci empat strategi, dari ekspor bernilai tambah hingga deregulasi perizinan, untuk mengejar pertumbuhan ekonomi 6 persen pada 2027 di tengah tekanan global.",
+  "image": "assets/img/pemerintah-pasang-target-ekonomi-6-persen-pada-2027.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T23:02:58+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482642-ini-dia-empat-strategi-pemerintah-kejar-pertumbuhan-ekonomi-6-persen-pada-2027",
+  "tags": [
+   "pertumbuhan ekonomi",
+   "Kemenko Perekonomian",
+   "CEPA",
+   "stimulus daya beli"
+  ],
+  "body": [
+   "Kementerian Koordinator Bidang Perekonomian memaparkan empat strategi utama pemerintah untuk mengejar pertumbuhan ekonomi 6 persen pada 2027. Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo menyampaikan hal itu dalam forum Smart Business Outlook 2027 di Jakarta, Selasa (8/12/2026), sembari menyinggung tiga tekanan global yang membayangi target tersebut, yakni lonjakan harga energi, fenomena iklim El Nino, dan pengetatan likuiditas modal dunia. Menurut Dradjad, Indonesia dinilai cukup kuat menghadapi tekanan itu, termasuk tekanan pada kurs rupiah yang menurutnya sedang dijawab bersama oleh pemerintah dan Bank Indonesia.",
+   "Strategi pertama dan kedua berfokus pada sisi ekspor dan investasi. Pemerintah mengandalkan sejumlah perjanjian dagang untuk mendorong ekspor bernilai tambah, mulai dari ICA-CEPA yang sudah berlaku sejak 1 Desember 2026, IEU-CEPA yang dijadwalkan berlaku 1 Januari 2027, hingga proses aksesi ke CPTPP. Di sisi investasi, pemerintah mencatat investasi manufaktur dan hilirisasi senilai Rp300 triliun, seiring pertumbuhan ekonomi digital sebesar 16 persen dan target pencetakan 15.000 talenta kecerdasan artifisial.",
+   "Dua strategi berikutnya diarahkan pada stabilitas eksternal dan efisiensi investasi. Pemerintah memperluas transaksi mata uang lokal dengan tujuh negara mitra dagang senilai mendekati US$53 miliar, agar transaksi dagang tidak selalu bergantung pada dolar Amerika, sekaligus mengoptimalkan devisa hasil ekspor sumber daya alam melalui sistem Danantara Sumberdaya Indonesia. Sementara itu, deregulasi dan penyederhanaan izin usaha diarahkan untuk menekan rasio modal yang dibutuhkan demi setiap kenaikan pertumbuhan, supaya investasi yang masuk lebih efisien mendorong perekonomian.",
+   "Di luar empat strategi utama, pemerintah juga menggelontorkan sejumlah stimulus untuk menjaga daya beli masyarakat, termasuk bantuan pangan, Bantuan Subsidi Upah, diskon tarif transportasi selama libur Natal 2026 dan Tahun Baru 2027, serta perpanjangan pembebasan pajak penghasilan pasal 21 yang ditanggung pemerintah bagi pekerja berpenghasilan sampai Rp10 juta per bulan. Untuk mendukung produktivitas sumber daya manusia pada 2027, pemerintah juga memperluas Program Pemagangan Nasional menjadi 150.000 peserta dan Pelatihan Vokasi menjadi 300.000 peserta."
+  ],
+  "fotoAdegan": "Dock workers guiding stacked shipping containers onto a cargo ship at a busy Indonesian port, early morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/04/25/69ec7e5f86848-ilustrasi-uang-beredar_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah adalah pemerintah merinci peta jalan menuju target pertumbuhan ekonomi 6 persen pada 2027 dengan angka-angka konkret, seperti investasi manufaktur dan hilirisasi Rp300 triliun, transaksi mata uang lokal dengan tujuh negara mitra senilai hampir US$53 miliar untuk meredam tekanan pada kurs, serta perluasan pemagangan ke 150.000 peserta dan pelatihan vokasi ke 300.000 peserta. Yang terdampak langsung adalah pelaku industri manufaktur dan ekspor yang mendapat insentif dari perjanjian dagang ICA-CEPA dan IEU-CEPA, pekerja berpenghasilan sampai Rp10 juta yang pajaknya terus ditanggung negara, serta masyarakat penerima bantuan pangan dan diskon transportasi menjelang libur akhir tahun. Pola yang terlihat adalah kombinasi dua kecepatan, kebijakan struktural seperti deregulasi izin dan perjanjian dagang yang hasilnya baru terasa dalam jangka panjang, digabung dengan stimulus konsumsi jangka pendek yang justru datang menjelang Natal dan Tahun Baru, saat belanja masyarakat biasanya sudah naik dengan sendirinya. Yang akan menentukan apakah kombinasi kebijakan ini cukup untuk mengejar target 6 persen itu adalah angka pertumbuhan ekonomi kuartal IV 2026 yang biasanya dirilis awal Februari, serta apakah IEU-CEPA benar mulai berlaku sesuai jadwal pada 1 Januari 2027.",
+  "imageV": "mxeymsll"
+ },
+ {
+  "slug": "mengenal-deposito-emas-pegadaian-dan-syaratnya",
+  "category": "Perbankan",
+  "title": "Mengenal [Deposito] Emas Pegadaian dan Syaratnya",
+  "deck": "Pegadaian menawarkan Deposito Emas dengan tenor 6, 9, dan 12 bulan, minimal penempatan 5 gram, bagi pemilik Tabungan Emas aktif.",
+  "image": "assets/img/mengenal-deposito-emas-pegadaian-dan-syaratnya.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T22:58:52+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482641-apa-itu-deposito-emas-kenali-cara-kerja-imbal-hasil-dan-syarat-mengajukannya",
+  "tags": [
+   "deposito emas",
+   "Pegadaian",
+   "tabungan emas",
+   "investasi emas"
+  ],
+  "body": [
+   "Pegadaian menawarkan layanan Deposito Emas yang memungkinkan nasabah menyimpan sebagian saldo Tabungan Emas untuk jangka waktu tertentu dan mendapat tambahan gram emas sebagai imbal hasil. Konsepnya mirip deposito di bank, tetapi yang didapat nasabah bukan bunga dalam bentuk uang, melainkan tambahan berat emas. Bagi masyarakat yang sudah menabung emas digital, ini menjadi opsi untuk memutar sebagian saldo tanpa harus menjualnya.",
+   "Layanan ini hanya bisa diakses nasabah yang sudah memiliki rekening Tabungan Emas Pegadaian aktif. Pegadaian menetapkan saldo minimal penempatan sebesar 5 gram dengan kelipatan 1 gram, dan nasabah wajib menyisakan saldo setidaknya 0,1 gram di rekening tabungan emasnya setelah ikut deposito ini. Ada tiga pilihan jangka waktu penempatan yang disediakan, yaitu 6 bulan, 9 bulan, dan 12 bulan, sehingga nasabah bisa menyesuaikan dengan rencana keuangannya.",
+   "Berbeda dari Tabungan Emas Pegadaian biasa yang saldonya bisa dicairkan atau dijual sewaktu-waktu, saldo yang dimasukkan ke Deposito Emas ini terikat selama tenor yang dipilih. Sebagai gantinya, nasabah memperoleh tambahan gram emas di akhir periode, bukan sekadar menyimpan emas tanpa hasil tambahan seperti pada rekening tabungan biasa."
+  ],
+  "fotoAdegan": "Close-up of small stacked gold bars and coins on a counter inside a financial services office, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b1827ff6ab1e-ilustrasi-apa-itu-deposito-emas-pegadaian-kenali-cara-kerja-imbal-hasil-dan-syarat-mengajukannya_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah bentuk keuntungannya: alih-alih bunga dalam rupiah seperti deposito bank biasa, Pegadaian menambah berat emas nasabah kalau saldo Tabungan Emasnya dikunci selama 6, 9, atau 12 bulan, dengan syarat minimal 5 gram. Yang bisa memanfaatkannya hanya nasabah yang sudah punya rekening Tabungan Emas Pegadaian dengan saldo cukup besar, sekitar 5 gram ke atas, sehingga belum tentu menyasar nasabah kecil yang baru mulai menabung emas. Informasi ini belum menyebutkan berapa persen tambahan gram yang dijanjikan untuk tiap pilihan tenor, padahal angka itu yang paling menentukan apakah layanan ini lebih menguntungkan dibanding sekadar menyimpan emas di tabungan biasa. Pembaca yang tertarik perlu mengecek langsung ketentuan resmi Pegadaian atau aplikasi Pegadaian Digital untuk angka imbal hasil pastinya sebelum memutuskan ikut.",
+  "imageV": "mxeymsyl"
+ },
+ {
   "slug": "dividen-interim-towr-rp7-81-saham-cair-23-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim TOWR Rp7,81/Saham, [Cair] 23 Desember 2026",
@@ -83,6 +136,33 @@ var ARTICLES = [
   "takeaway": "Rentetan jawaban ini condong negatif bagi FLMC, karena dana segar PMTHMETD dialihkan ke anak usaha di tengah utang jatuh tempo yang belum dibayar, harga pelaksanaan di bawah rata-rata harga pasar, dan laporan penilai independen yang baru direvisi setelah ditanya bursa untuk menghapus kontradiksi soal boleh tidaknya dipakai di pasar modal. Yang tersentuh adalah ekuitas dan arus kas perseroan, sebab penerbitan saham baru menambah jumlah saham beredar sehingga bisa mendilusi kepemilikan dan laba per saham pemegang saham lama, sementara modal kerja bersih yang masih negatif berarti kewajiban jangka pendek FLMC lebih besar dari aset lancar yang bisa segera dicairkan jadi uang tunai. Keterkaitan keluarga antara pemegang saham baru FLI dan pemegang saham lama FLMC yang baru terbuka lewat jawaban ini, meski diklaim tidak ada kesepakatan bertindak bersama, membuat independensi transaksi ini perlu dicermati lebih jauh. Yang perlu dipantau berikutnya adalah jawaban final soal identitas pemegang saham minoritas 20 persen dan pemberi pinjaman Rp10 miliar yang belum terjawab dalam dokumen ini, konfirmasi jabatan pengurus FLI di perusahaan lain, serta pelaksanaan RUPSLB yang akan memutuskan nasib PMTHMETD ini.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "bsu-2026-cair-usai-14-desember-nominal-tak-dipotong",
+  "category": "Ketenagakerjaan",
+  "title": "BSU 2026 Cair Usai 14 Desember, Nominal [Tak Dipotong]",
+  "deck": "Menko Airlangga Hartarto memastikan Bantuan Subsidi Upah 2026 mulai cair setelah 14 Desember, dengan nilai bulanan tetap Rp300 ribu meski dibayar sekaligus Rp600 ribu.",
+  "image": "assets/img/bsu-2026-cair-usai-14-desember-nominal-tak-dipotong.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T22:02:29+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482624-menko-airlangga-penyaluran-bsu-2026-diharapkan-mulai-setelah-14-desember",
+  "tags": [
+   "BSU 2026",
+   "Airlangga Hartarto",
+   "bantuan pangan",
+   "JKP"
+  ],
+  "body": [
+   "Pemerintah memastikan Bantuan Subsidi Upah (BSU) untuk tahun 2026 mulai disalurkan setelah 14 Desember 2026. Kepastian itu disampaikan Menteri Koordinator Bidang Perekonomian Airlangga Hartarto usai mengikuti rapat terbatas bersama Presiden Prabowo Subianto di Istana Kepresidenan, Jakarta, Selasa (8/12). Ia menegaskan skema bantuan ini sudah disiapkan sejak awal dan tidak ada pemotongan nilai bagi penerima, meski bentuk pencairannya berubah.",
+   "Airlangga menjelaskan bahwa dana yang dicairkan senilai Rp600 ribu sebenarnya mencakup dua bulan masa bantuan, sehingga nilai bulanannya tetap Rp300 ribu seperti sebelumnya. Mekanisme ini disebutnya sebagai carry over, yaitu penyaluran yang digabung dan dilanjutkan ke periode berikutnya, bukan dicairkan terpisah setiap bulan.",
+   "Selain BSU, pemerintah juga melanjutkan penyaluran bantuan pangan yang hingga saat ini sudah menjangkau 5,37 juta penerima. Airlangga menyebut sisa bantuan pangan akan terus digulirkan pada 2027 dengan target naik signifikan menjadi 27,86 juta penerima, dengan total volume bantuan mencapai 835.000 ton.",
+   "Di sisi ketenagakerjaan, pemerintah menyiapkan program magang nasional bagi 150.000 pencari kerja dan program vokasi untuk 300.000 orang pada 2027, yang menurut Airlangga regulasinya sudah rampung disiapkan. Pemerintah juga memperkuat manfaat Jaminan Kehilangan Pekerjaan (JKP) bagi korban PHK, dengan pekerja bergaji di bawah Rp2,3 juta mendapat 100 persen upah selama enam bulan, sementara pekerja bergaji Rp3,83 juta hingga Rp5 juta mendapat 60 persen upah untuk periode yang sama."
+  ],
+  "fotoAdegan": "Garment factory workers walking out through a factory gate at shift change, modest housing rooftops visible beyond, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b18123c3bc05-menteri-koordinator-bidang-perekonomian-airlangga-hartarto-memberikan-pernyataan-pers-di-kompleks-istana-kepresidenan-jakarta-selasa-812_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan nilai BSU, melainkan cara pencairannya: dana tetap senilai Rp300 ribu per bulan, tapi dibayarkan sekaligus Rp600 ribu untuk mencakup dua bulan berjalan, istilah resminya carry over atau rapel ke periode berikutnya. Yang terdampak jelas pekerja berupah rendah penerima BSU, penerima bantuan pangan yang tahun ini sudah menjangkau 5,37 juta orang dan tahun depan ditarget naik ke 27,86 juta orang, serta pencari kerja yang akan mengikuti program magang dan vokasi baru. Pola ini, digabung dengan perluasan manfaat Jaminan Kehilangan Pekerjaan bagi pekerja gaji rendah dan korban PHK, mengarah ke strategi pemerintah menahan nilai nominal bantuan sambil mengubah jadwal dan skema pencairannya menjelang 2027. Yang akan memastikan arah ini adalah tanggal pasti pencairan BSU usai 14 Desember 2026 dan terbitnya regulasi resmi program magang serta vokasi yang menurut Airlangga sudah disiapkan tapi belum diumumkan.",
+  "imageV": "mxeymtf8"
  },
  {
   "slug": "nfcx-esb-terbitkan-saham-baru-kepemilikan-nfcx-turun-ke-24-64",
@@ -166,7 +246,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan target: pemerintah memasang angka pertumbuhan ekonomi 6,0 persen untuk 2027, padahal realisasi kuartal ketiga tahun ini baru 5,47 persen, sehingga ada jarak sekitar setengah poin yang harus dikejar. Jarak itu coba ditutup lewat dua jalur sekaligus, stimulus daya beli di dalam negeri seperti perpanjangan potongan pajak gaji dan bunga KPR tetap 6 persen, serta pembukaan pasar ekspor baru lewat perjanjian dagang dengan Uni Eropa yang mulai berlaku 1 Januari 2027. Yang terdampak langsung adalah pekerja bergaji hingga Rp10 juta yang menerima insentif pajak, calon pembeli rumah yang memanfaatkan kredit bersubsidi bunga, petani yang gabahnya dibeli Bulog dengan harga tetap, dan eksportir yang akan mengincar pasar Eropa serta Kanada. Pola ini mengarah ke strategi mengejar target lewat kombinasi stimulus dan ekspansi pasar, bukan pengetatan anggaran, dan yang akan membuktikan apakah strategi itu berhasil mendekatkan ke target adalah data pertumbuhan ekonomi Triwulan IV 2026 yang biasanya dirilis awal Februari 2027, serta realisasi ekspor begitu perjanjian dagang dengan Uni Eropa mulai berjalan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pembiayaan-ekraf-diusulkan-masuk-rkp-2027",
@@ -194,7 +274,34 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar angka pencapaian 2025, melainkan proses kelembagaan baru: Perpres No 37/2026 yang terbit Juli lalu menempatkan Kemenko Perekonomian sebagai pengawas rencana aksi ekonomi kreatif 2026-2029, dan Kementerian Ekraf mengusulkan agar program hilirisasi industri kreatif berbasis kekayaan intelektual, misalnya hak cipta dan merek, masuk daftar proyek prioritas nasional untuk anggaran 2027. Yang terdampak langsung adalah pelaku usaha kreatif dan pemilik hak kekayaan intelektual, yang selama ini sering kesulitan mengakses kredit bank karena aset berupa karya atau merek jarang diterima sebagai jaminan. Arahnya mengarah ke upaya menjadikan dukungan pembiayaan ekraf sebagai program resmi dan berkelanjutan, bukan sekadar inisiatif satu kali, tapi arah itu baru benar-benar terlihat kalau usulan tersebut lolos masuk RKP 2027 dan skema pembiayaannya dirinci. Yang perlu dipantau adalah hasil penyusunan RKP 2027 serta aturan turunan Rindekraf tahap pertama yang mengatur mekanisme pendanaan dan insentif itu.",
-  "fotoGagal": 1
+  "fotoGagal": 2
+ },
+ {
+  "slug": "kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir",
+  "category": "Ketenagakerjaan",
+  "title": "Kopi [Difabis] Buka Cabang ke-9 di Stasiun Gambir",
+  "deck": "BAZNAS (Bazis) DKI Jakarta dan Tokio Marine Life Insurance membuka gerai Kopi Difabis ke-9 di Stasiun Gambir, mempekerjakan empat penyandang disabilitas tuli.",
+  "image": "assets/img/kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T21:35:42+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482628-lewat-gerai-kopi-di-gambir-kelompok-disabilitas-diberdayakan-secara-ekonomi",
+  "tags": [
+   "disabilitas",
+   "ketenagakerjaan",
+   "BAZNAS",
+   "UMKM"
+  ],
+  "body": [
+   "BAZNAS (Bazis) DKI Jakarta bersama Tokio Marine Life Insurance meresmikan gerai Kopi Difabis cabang kesembilan di Stasiun Gambir, Jakarta Pusat, Selasa (8/12/2026). Gerai ini merupakan perluasan dari program Difabis, singkatan dari Disabilitas Berdaya dan Inklusif, yang dirancang untuk membuka akses kerja dan kemandirian ekonomi bagi penyandang disabilitas.",
+   "Di gerai baru ini, empat penyandang disabilitas tuli dipekerjakan sebagai barista dan petugas layanan, di antaranya David, Sofiah, dan Dina, setelah lebih dulu dibekali pelatihan keterampilan meracik kopi dan melayani pelanggan. Pengelola menyebut gerai ini punya tiga peran sekaligus, yaitu tempat usaha yang memberdayakan penyandang disabilitas secara ekonomi, ruang pertemuan antar komunitas, dan sudut baca dengan koleksi buku untuk pengunjung.",
+   "Senior Vice President Marketing & Corporate Planning Tokio Marine Life, Alexander Mahendrawan, menjelaskan bahwa Stasiun Gambir dipilih karena menjadi titik transit masyarakat dari berbagai daerah, sehingga dianggap strategis untuk memperkenalkan produk dan pekerja dari program ini kepada khalayak yang lebih luas. Ia menyebut dukungan perusahaannya sebagai langkah awal untuk ikut membesarkan cabang kesembilan tersebut.",
+   "Pihak BAZNAS (Bazis) DKI Jakarta menyatakan harapan agar Kopi Difabis Gambir bisa menjadi contoh pemberdayaan ekonomi inklusif yang bertahan lama dan manfaatnya menyebar lebih luas ke masyarakat."
+  ],
+  "fotoAdegan": "A barista using sign language with a colleague while steaming milk at a small kiosk counter inside a busy train station hall.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b1814c71d2c8-berbagai-pihak-turut-menopang-kesetaraan-bagi-kelompok-penyandang-disabilitas-termasuk-kebutuhan-lapangan-kerja_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret dari peristiwa ini adalah angkanya: gerai di Gambir adalah cabang kesembilan dari jaringan Kopi Difabis, dan di lokasi ini empat penyandang disabilitas tuli mendapat pekerjaan tetap sebagai barista setelah dilatih. Yang terdampak langsung adalah keempat pekerja tersebut, sementara penyandang disabilitas lain berpotensi terserap jika jaringan ini terus bertambah. Pertumbuhan dari satu gerai menjadi sembilan menunjukkan pola ekspansi bertahap yang mengandalkan gabungan dana sosial BAZNAS dengan dukungan tanggung jawab sosial perusahaan, dalam kasus ini Tokio Marine Life Insurance sebagai mitra baru. Yang masih belum terlihat dari berita ini adalah total penyandang disabilitas yang sudah terserap di sembilan cabang secara keseluruhan dan apakah ada target penambahan cabang tahun depan, dua data yang baru bisa memastikan apakah model kolaborasi semacam ini akan terus diulang dengan mitra korporasi lain.",
+  "imageV": "mxeymtu0"
  },
  {
   "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
@@ -405,7 +512,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang benar-benar baru di sini adalah sistem penilaian risiko lintas kementerian bernama ISRM yang mulai wajib dijalankan 1 Januari 2027, berbarengan dengan dua perjanjian dagang yang sudah diteken, pembukaan 98,4 persen pos tarif oleh Uni Eropa dan penghapusan tarif untuk sekitar 3.100 pos tarif dengan Kanada yang berlaku sejak 1 Desember 2026. Pihak yang paling langsung kena dampak adalah 159 perusahaan eksportir-importir anggota APJP yang berstatus mitra utama bea cukai, karena merekalah yang pertama diukur lewat sistem baru ini sebelum diperluas ke pelaku usaha lain. Pemerintah menyasar pertumbuhan 6 persen pada 2027, padahal proyeksi IMF, Bank Dunia, ADB, dan OECD cuma di kisaran 5,1 sampai 5,3 persen, sehingga arah kebijakannya mengandalkan pembukaan pasar ekspor dan pemangkasan birokrasi logistik untuk mengejar selisih itu, bukan suntikan anggaran besar. Yang akan membuktikan apakah jalan ini manjur adalah dua hal, apakah ISRM benar-benar berjalan sesuai rencana begitu mulai wajib Januari nanti, dan apakah biaya logistik nasional yang masih tercatat 14,29 persen dari PDB, itu pun data tahun 2022, sudah turun saat pemerintah merilis angka yang lebih baru.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",

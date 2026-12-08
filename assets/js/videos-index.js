@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "xSkuicYczy8",
+  "title": "RUU Kadin Resmi Disahkan Jadi Undang-Undang",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "DPR RI mengesahkan Rancangan Undang-Undang tentang Kamar Dagang dan Industri menjadi undang-undang pada 8 Desember 2026, menggantikan regulasi lama yang telah berusia 39 tahun.",
+  "takeaway": "Pengesahan ini penting bagi pembaca ekonomi karena mengubah dasar hukum organisasi yang menaungi pelaku usaha di seluruh Indonesia."
+ },
+ {
   "id": "W60o_oGo_CQ",
   "title": "Presiden Prabowo Kumpulkan Kabinet Bahas Ekonomi Nasional",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Sepanjang 2026, DPR RI memperkuat fungsi anggaran dan pengawasan terhadap pelaksanaan APBN 2026 sesuai UU Nomor 17 Tahun 2025.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti pengawasan pelaksanaan APBN, instrumen utama kebijakan fiskal pemerintah."
- },
- {
-  "id": "nSh_ywO2hw0",
-  "title": "Token Kripto Keluarga Presiden Trump Anjlok Tajam",
-  "category": "Pasar Modal",
-  "program": "OneNews Update",
-  "summary": "Token kripto milik keluarga Presiden Amerika Serikat Donald Trump anjlok lebih dari 50 persen dalam waktu singkat, memicu kekhawatiran investor atas potensi kerugian besar.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan volatilitas tinggi di pasar aset kripto yang terhubung dengan tokoh politik berpengaruh."
  }
 ];

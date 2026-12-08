@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pasang-target-ekonomi-6-persen-pada-2027",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Pasang Target Ekonomi [6 Persen] pada 2027",
+  "deck": "Kemenko Perekonomian merinci empat strategi, dari ekspor bernilai tambah hingga deregulasi perizinan, untuk mengejar pertumbuhan ekonomi 6 persen pada 2027 di tengah tekanan global.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/pemerintah-pasang-target-ekonomi-6-persen-pada-2027.jpg",
+  "imageV": "mxeymsll",
+  "tags": [
+   "pertumbuhan ekonomi",
+   "Kemenko Perekonomian",
+   "CEPA",
+   "stimulus daya beli"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482642-ini-dia-empat-strategi-pemerintah-kejar-pertumbuhan-ekonomi-6-persen-pada-2027"
+ },
+ {
+  "slug": "mengenal-deposito-emas-pegadaian-dan-syaratnya",
+  "category": "Perbankan",
+  "title": "Mengenal [Deposito] Emas Pegadaian dan Syaratnya",
+  "deck": "Pegadaian menawarkan Deposito Emas dengan tenor 6, 9, dan 12 bulan, minimal penempatan 5 gram, bagi pemilik Tabungan Emas aktif.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/mengenal-deposito-emas-pegadaian-dan-syaratnya.jpg",
+  "imageV": "mxeymsyl",
+  "tags": [
+   "deposito emas",
+   "Pegadaian",
+   "tabungan emas",
+   "investasi emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482641-apa-itu-deposito-emas-kenali-cara-kerja-imbal-hasil-dan-syarat-mengajukannya"
+ },
+ {
   "slug": "dividen-interim-towr-rp7-81-saham-cair-23-desember-2026",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim TOWR Rp7,81/Saham, [Cair] 23 Desember 2026",
@@ -35,6 +69,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_FLMC_E023A_0249eaab-4297-4475-b582-d92ca8c5e122-20261208223943.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bsu-2026-cair-usai-14-desember-nominal-tak-dipotong",
+  "category": "Ketenagakerjaan",
+  "title": "BSU 2026 Cair Usai 14 Desember, Nominal [Tak Dipotong]",
+  "deck": "Menko Airlangga Hartarto memastikan Bantuan Subsidi Upah 2026 mulai cair setelah 14 Desember, dengan nilai bulanan tetap Rp300 ribu meski dibayar sekaligus Rp600 ribu.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/bsu-2026-cair-usai-14-desember-nominal-tak-dipotong.jpg",
+  "imageV": "mxeymtf8",
+  "tags": [
+   "BSU 2026",
+   "Airlangga Hartarto",
+   "bantuan pangan",
+   "JKP"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482624-menko-airlangga-penyaluran-bsu-2026-diharapkan-mulai-setelah-14-desember"
  },
  {
   "slug": "nfcx-esb-terbitkan-saham-baru-kepemilikan-nfcx-turun-ke-24-64",
@@ -101,6 +152,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir",
+  "category": "Ketenagakerjaan",
+  "title": "Kopi [Difabis] Buka Cabang ke-9 di Stasiun Gambir",
+  "deck": "BAZNAS (Bazis) DKI Jakarta dan Tokio Marine Life Insurance membuka gerai Kopi Difabis ke-9 di Stasiun Gambir, mempekerjakan empat penyandang disabilitas tuli.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir.jpg",
+  "imageV": "mxeymtu0",
+  "tags": [
+   "disabilitas",
+   "ketenagakerjaan",
+   "BAZNAS",
+   "UMKM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482628-lewat-gerai-kopi-di-gambir-kelompok-disabilitas-diberdayakan-secara-ekonomi"
  },
  {
   "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
@@ -6434,74 +6502,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1d7e1296-f420-4bb2-beb3-5d203ae9d7f5-20261130233941.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "runs-lelang-aset-kantor-pusat-tidak-laku-utang-rp11-1-m",
-  "category": "Aksi Korporasi",
-  "title": "RUNS: Lelang Aset Kantor Pusat [Tidak Laku], Utang Rp11,1 M",
-  "deck": "BEI minta penjelasan RUNS soal lelang eksekusi kantor pusat yang gagal terjual, gagal bayar ke BCA, dan gugatan BPJS Ketenagakerjaan.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RUNS",
-   "gagal bayar",
-   "BCA",
-   "lelang eksekusi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RUNS_E023A_8d6c5f96-f5c0-4b15-9a37-26126e20146b-20261130233002.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kur-perumahan-bunga-turun-jadi-6-persen",
-  "category": "UMKM",
-  "title": "KUR Perumahan Bunga [Turun] Jadi 6 Persen",
-  "deck": "Pemerintah memastikan bunga KUR Perumahan turun dari 12 persen menjadi 6 persen per tahun dan penyalurannya bebas pungutan liar.",
-  "date": "30 November 2026",
-  "image": "assets/img/kur-perumahan-bunga-turun-jadi-6-persen.jpg",
-  "imageV": "mx3m8com",
-  "tags": [
-   "KUR Perumahan",
-   "UMKM",
-   "Suku Bunga",
-   "Perumahan Subsidi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481209-bunga-kur-perumahan-6-persen-pemerintah-dorong-pertumbuhan-umkm"
- },
- {
-  "slug": "kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm",
-  "category": "UMKM",
-  "title": "Kemendag dan BI Perpanjang Kerja Sama [Ekspor] UMKM",
-  "deck": "Kemendag dan Bank Indonesia memperpanjang MoU sinergi pengembangan UMKM, menyasar perluasan pasar ekspor hingga pemerataan harga pangan antarwilayah.",
-  "date": "30 November 2026",
-  "image": "assets/img/kemendag-dan-bi-perpanjang-kerja-sama-ekspor-umkm.jpg",
-  "imageV": "mx3h3p6d",
-  "tags": [
-   "UMKM",
-   "Kemendag",
-   "Bank Indonesia",
-   "Ekspor"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-bank-indonesia-terus-memperkuat-sinergi-mengembangkan-umkm",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027",
-  "category": "Global",
-  "title": "RI-UE Incar Dagang [US$50] Miliar Saat CEPA Berlaku 2027",
-  "deck": "Kemendag menargetkan nilai dagang Indonesia-Uni Eropa naik dari sekitar US$30 miliar menjadi US$50 miliar dalam lima tahun usai I-EU CEPA berlaku awal 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/ri-ue-incar-dagang-us-50-miliar-saat-cepa-berlaku-2027.jpg",
-  "imageV": "mx3h3sep",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Kemendag",
-   "perdagangan internasional"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

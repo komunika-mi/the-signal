@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bi-indeks-keyakinan-konsumen-capai-119-7-di-november-2026",
+  "category": "Makroekonomi",
+  "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
+  "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Survei Konsumen",
+   "Bank Indonesia",
+   "Keyakinan Konsumen"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",
+  "category": "Perbankan",
+  "title": "bank bjb dan BASARNAS [Jalin] Kerja Sama Layanan Keuangan",
+  "deck": "bank bjb dan BASARNAS menandatangani MoU layanan perbankan untuk mendukung operasional pencarian dan pertolongan serta memperluas ekosistem keuangan bank bjb.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan.jpg",
+  "imageV": "mxe5o0hu",
+  "tags": [
+   "bank bjb",
+   "BASARNAS",
+   "MoU perbankan",
+   "kerja sama lembaga negara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482502-bank-bjb-dan-basarnas-jalin-kerja-sama-perkuat-ekosistem-layanan-keuangan"
+ },
+ {
   "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
   "category": "Aksi Korporasi",
   "title": "BEKS Rombak Komite Pemantau Risiko, [Hendra Suparyadi] Lepas Jabatan",
@@ -51,6 +83,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "shopeepay-gelar-promo-harbolnas-12-12-jajan-mulai-rp10-ribu",
+  "category": "Teknologi",
+  "title": "ShopeePay Gelar Promo [Harbolnas] 12.12, Jajan Mulai Rp10 Ribu",
+  "deck": "ShopeePay menghadirkan voucher jajan Rp10.000, flash sale Rp1, dan cashback dalam kampanye Harbolnas 12.12 yang berlangsung 6-13 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/shopeepay-gelar-promo-harbolnas-12-12-jajan-mulai-rp10-ribu.jpg",
+  "imageV": "mxe5o11x",
+  "tags": [
+   "shopeepay",
+   "harbolnas 12.12",
+   "e-wallet",
+   "promo digital"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482474-jangan-lewatkan-harbolnas-1212-shopeepay-jajan-hokben-atau-chatime-rp10-ribu"
  },
  {
   "slug": "dewa-menang-tender-bukit-asam-nilai-kontrak-rp4-2-triliun",
@@ -801,7 +850,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -3792,7 +3841,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -4652,7 +4701,7 @@ var ARTICLES = [
   "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
   "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "Neraca Dagang",
    "Ekspor Impor",
@@ -4668,7 +4717,7 @@ var ARTICLES = [
   "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
   "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "Inflasi",
    "Bank Indonesia",
@@ -4961,7 +5010,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -5298,7 +5347,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -5570,7 +5619,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -5586,7 +5635,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -6456,54 +6505,6 @@ var ARTICLES = [
    "Pos Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_POST_E019_3efddc90-be12-4e1c-9d36-531f162351a5-20261130140034.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "impc-tunggal-jaya-investama-tambah-4-01-juta-saham-suara-38-93",
-  "category": "Aksi Korporasi",
-  "title": "IMPC: Tunggal Jaya Investama [Tambah] 4,01 Juta Saham, Suara 38,93%",
-  "deck": "Tunggal Jaya Investama menambah 4,01 juta saham IMPC lewat tiga transaksi tidak langsung pada 25-27 November, hak suara naik tipis ke 38,93%.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IMPC",
-   "laporan kepemilikan saham",
-   "Tunggal Jaya Investama",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-30112026-1890-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tirt-sewa-kantor-dari-hjr-rp25-juta-bulan-transaksi-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "TIRT Sewa Kantor dari HJR Rp25 Juta/Bulan, [Transaksi Afiliasi]",
-  "deck": "Tirta Mahakam Resources (TIRT) menyewa ruang kantor dari pemegang saham pengendalinya, PT Harita Jayaraya, senilai Rp25 juta per bulan selama setahun.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TIRT",
-   "transaksi afiliasi",
-   "sewa kantor",
-   "Harita Jayaraya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TIRT_E019_567b1370-a589-4312-9c19-757c10a3b62c-20261130134243.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-humi-laba-9m26-us-3-55-juta-target-2027-us-8-39-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose HUMI: Laba 9M26 US$3,55 Juta, [Target] 2027 US$8,39 Juta",
-  "deck": "Dalam Public Expose Tahunan 25 November 2026, HUMI melaporkan laba bersih US$3,55 juta dan pendapatan US$102,54 juta hingga September 2026, serta menargetkan laba US$8,39 juta pada 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HUMI",
-   "public expose",
-   "laporan keuangan",
-   "kinerja kapal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_HUMI_E003_b9eb1bda-cbf6-4b0e-95ca-bc7367a97baa-20261130131642.pdf",
   "sourceLabel": "IDX"
  }
 ];

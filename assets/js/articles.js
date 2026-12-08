@@ -3,6 +3,115 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-towr-rp7-81-saham-cair-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim TOWR Rp7,81/Saham, [Cair] 23 Desember 2026",
+  "deck": "TOWR membagikan dividen interim tunai Rp7,81 per saham senilai total Rp449,76 miliar, dibayarkan 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T22:54:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TOWR_E007_e772fb31-610f-4aa4-bbaa-ce5590cfa119-20261208225437.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOWR",
+  "tags": [
+   "TOWR",
+   "dividen interim",
+   "Sarana Menara Nusantara",
+   "dividen tunai"
+  ],
+  "body": [
+   "Direksi Sarana Menara Nusantara Tbk (TOWR), setelah mendapat persetujuan Dewan Komisaris pada 8 Desember 2026, memutuskan membagikan dividen interim tunai untuk tahun buku 2026 dengan mengacu pada laporan keuangan kuartal III yang berakhir 30 September 2026. Dividen per saham ditetapkan Rp7,81, dengan total dividen minimum dan maksimum yang sama persis, yaitu Rp449.757.287.668,37 atau sekitar Rp449,76 miliar, artinya jumlah ini sudah final dan tidak berubah lagi.",
+   "Jadwalnya: saham TOWR masih membawa hak dividen (cum dividen) hingga 16 Desember 2026 di pasar reguler dan negosiasi, serta hingga 18 Desember 2026 di pasar tunai. Setelah itu saham diperdagangkan tanpa hak dividen (ex dividen) mulai 17 Desember di pasar reguler dan negosiasi, dan mulai 21 Desember di pasar tunai. Pemegang saham yang namanya tercatat dalam daftar pemegang saham pada 18 Desember 2026 pukul 16.15 WIB adalah yang berhak menerima dividen, dan pembayarannya dilakukan 23 Desember 2026. Dividen untuk saham yang disimpan di KSEI disalurkan lewat perusahaan efek atau bank kustodian, sementara pemegang saham warkat menerima transfer langsung ke rekening bank. Pemegang saham wajib pajak dalam negeri tidak dipotong pajak, sedangkan pemegang saham asing dipotong pajak sesuai aturan yang berlaku, dengan tarif tertinggi 20 persen jika dokumen domisili pajak tidak diserahkan sebelum tenggat 18 Desember 2026 pukul 16.15 WIB.",
+   "Dasar keuangan yang mendukung pembagian ini per 30 September 2026 adalah laba bersih yang diatribusikan ke pemegang saham induk sebesar Rp2,77 triliun, saldo laba ditahan yang tidak dibatasi penggunaannya sebesar Rp23,97 triliun, dan total ekuitas Rp30,18 triliun. Perseroan menyatakan pembagian dividen interim ini tidak membuat kekayaan bersihnya turun di bawah modal disetor ditambah cadangan wajib, sehingga tidak mengganggu kewajiban kepada kreditor. Langkah ini juga merupakan realisasi dari kuasa yang sudah diberikan pemegang saham dalam RUPST 20 Mei 2026, yang secara khusus menyetujui agenda pemberian wewenang kepada Direksi untuk membayar dividen interim tahun buku 2026."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians performing maintenance on a steel tower at dusk, rural Indonesian hillside landscape",
+  "takeaway": "Dividen interim ini condong positif bagi pemegang saham TOWR karena nilainya proporsional kecil dibanding kondisi keuangan perusahaan, sehingga terlihat sebagai pengembalian kas yang wajar, bukan tanda perusahaan kehabisan amunisi. Yang tersentuh di sini adalah arus kas, yakni uang tunai sebesar Rp449,76 miliar yang keluar dari kas perusahaan ke pemegang saham, dan ekuitas, yakni total kekayaan bersih perusahaan setelah dikurangi utang yang tercatat Rp30,18 triliun, sehingga dividen ini hanya mengambil porsi kecil darinya. Laba ditahan, yaitu akumulasi keuntungan tahun-tahun sebelumnya yang belum dibagikan dan disisihkan perusahaan, masih tersisa Rp23,97 triliun setelah pembagian ini, jadi perusahaan tidak menguras tabungannya untuk membayar dividen ini. Yang perlu dipantau selanjutnya adalah tanggal pencatatan pemegang saham pada 18 Desember 2026 pukul 16.15 WIB yang menentukan siapa yang berhak menerima dividen, tanggal pembayaran pada 23 Desember 2026, serta bagaimana dividen interim ini nantinya diperhitungkan dalam keputusan RUPST tahun depan sebagai bagian dari dividen final tahun buku 2026.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas pencatatan pemegang saham berhak dividen, pukul 16.15 WIB"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "pmthmetd-flmc-harga-rp100-diklaim-wajar-utang-rp9-8-m-mandek",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD FLMC: [Harga Rp100] Diklaim Wajar, Utang Rp9,8 M Mandek",
+  "deck": "FLMC menjawab pertanyaan Bursa soal PMTHMETD, termasuk harga Rp100 per saham untuk Futura Living Investama yang lebih rendah dari rata-rata harga pasar, serta utang yang belum dibayar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T22:39:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_FLMC_E023A_0249eaab-4297-4475-b582-d92ca8c5e122-20261208223943.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FLMC",
+  "tags": [
+   "FLMC",
+   "PMTHMETD",
+   "Falmaco Nonwoven",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) menyampaikan jawaban resmi atas surat permintaan penjelasan dan pengingat dari Bursa Efek Indonesia tertanggal 4 Desember 2026 terkait rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Salah satu hal yang disoroti bursa adalah rencana perseroan memakai seluruh dana hasil PMTHMETD untuk penyetoran modal ke anak usaha, padahal perseroan masih punya utang yang sudah jatuh tempo namun belum dibayar, yaitu utang kepada Handoyo Guntoro sebesar Rp9,8 miliar, utang pajak, dan akrual gaji karyawan sebesar Rp2.512.918.792. Bursa juga mencatat bahwa setelah PMTHMETD pun rasio utang terhadap aset perseroan masih di atas 80 persen dan modal kerja bersihnya masih negatif, alias kewajiban jangka pendek lebih besar dari aset lancarnya. FLMC menjawab bahwa penyetoran modal ke anak usaha dipilih karena dianggap bisa memperbaiki kinerja operasional dan memutar arus kas perseroan, sementara jika dana itu dipakai membayar utang, risiko kelangsungan usaha dinilai tidak akan berkurang. Perseroan juga menegaskan hasil penilaian mesin oleh KJPP lain pada 27 Juli 2026, yang menunjukkan nilai pasar Rp32.943.800.000 dibanding nilai buku Rp16.757.044.376, tidak dibukukan sebagai surplus revaluasi sehingga tidak mengubah ekuitas maupun rasio utang terhadap aset perseroan.",
+   "Soal harga pelaksanaan, FLMC menetapkan Rp100 per saham untuk investor baru, PT Futura Living Investama (FLI), meski rata-rata harga penutupan saham FLMC di pasar reguler selama 25 hari bursa dari 22 Oktober sampai 25 November 2026 tercatat Rp149,72, yang berarti 90 persennya setara Rp134,75. Perseroan beralasan harga Rp100 justru di atas nilai wajar saham versi penilai independen KJPP Areyanti, Zainab dan Rekan (AZR) yang menghitung nilai pasar saham FLMC hanya Rp73 per saham per 18 November 2026, sehingga transaksi dengan FLI dianggap wajar. Dilusi bagi pemegang saham lama akibat penerbitan saham baru ini disebut sebesar 9,09 persen. Perseroan juga mengaku tidak menjajaki calon investor lain selain FLI karena belum menemukan pihak lain yang punya kemampuan finansial dan bukti dana yang setara.",
+   "Bursa turut mempertanyakan laporan penilai AZR yang isinya saling bertentangan, di satu bagian menyebut laporan itu bukan untuk kepentingan pasar modal, namun di bagian lain menyatakan sebaliknya, dan ada larangan publikasi laporan. FLMC mengonfirmasi bahwa KJPP telah merevisi laporan tersebut, termasuk mengubah tujuan penilaian menjadi tegas untuk kepentingan PMTHMETD, mencabut larangan publikasi, serta mengganti metode pembanding dari basis nilai buku modal menjadi basis rasio harga terhadap penjualan. Dalam revisi perhitungan dengan metode diskonto arus kas, penilai hanya mengurangkan utang pembiayaan atau leasing sebesar Rp1.131.245.720 dan liabilitas denda Rp7 miliar, sementara sisa utang lain-lain sebesar Rp21.546.654.591 tidak dikurangkan karena disebut sebagai utang kepada pihak afiliasi tanpa bunga. Hasil akhirnya, nilai 100 persen saham FLMC dihitung Rp73.258.321.603, yang setelah dipotong diskon likuiditas 20 persen menjadi Rp58.606.657.283.",
+   "Dari sisi keterkaitan pihak, FLI baru didirikan pada 18 November 2025 dengan modal disetor hanya Rp50 juta, jauh di bawah dana Rp7.812.500.000 yang akan disetorkan ke FLMC, dan menurut perseroan dana itu bersumber dari pemegang saham FLI sendiri. Bursa juga mempertanyakan hubungan FLI dengan Hans Saputra, pemegang 61.541.085 saham FLMC atau 7,88 persen, yang beralamat berdekatan dengan FLI di Bandung. FLMC mengonfirmasi Hans Saputra adalah adik kandung Vincent Saputra, salah satu pihak di FLI, namun menyatakan tidak ada hubungan keluarga lain maupun kesepakatan bertindak bersama dengan pengurus atau pemegang saham FLMC lainnya, sementara konfirmasi soal jabatan pengurus FLI di perusahaan lain masih belum dijawab dan disebut masih dalam proses. Perseroan juga mengakui ada perbedaan struktur kepemilikan anak usaha yang akan dibentuk antara dua dokumen yang terbit berselang tiga hari, dari rencana kepemilikan 80 persen dengan setoran Rp4 miliar dari kas internal menjadi 99,99 persen dengan setoran Rp7.812.500.000 dari dana PMTHMETD, yang menurut perseroan berubah karena komitmen pendanaan dari FLI baru didapat setelah dokumen pertama terbit. Identitas pemegang saham minoritas 20 persen dan pemberi pinjaman Rp10 miliar dalam rencana versi awal belum diungkapkan dalam jawaban ini."
+  ],
+  "fotoAdegan": "Workers in uniforms inspecting large rolls of white nonwoven fabric on an industrial production line inside a textile factory.",
+  "takeaway": "Rentetan jawaban ini condong negatif bagi FLMC, karena dana segar PMTHMETD dialihkan ke anak usaha di tengah utang jatuh tempo yang belum dibayar, harga pelaksanaan di bawah rata-rata harga pasar, dan laporan penilai independen yang baru direvisi setelah ditanya bursa untuk menghapus kontradiksi soal boleh tidaknya dipakai di pasar modal. Yang tersentuh adalah ekuitas dan arus kas perseroan, sebab penerbitan saham baru menambah jumlah saham beredar sehingga bisa mendilusi kepemilikan dan laba per saham pemegang saham lama, sementara modal kerja bersih yang masih negatif berarti kewajiban jangka pendek FLMC lebih besar dari aset lancar yang bisa segera dicairkan jadi uang tunai. Keterkaitan keluarga antara pemegang saham baru FLI dan pemegang saham lama FLMC yang baru terbuka lewat jawaban ini, meski diklaim tidak ada kesepakatan bertindak bersama, membuat independensi transaksi ini perlu dicermati lebih jauh. Yang perlu dipantau berikutnya adalah jawaban final soal identitas pemegang saham minoritas 20 persen dan pemberi pinjaman Rp10 miliar yang belum terjawab dalam dokumen ini, konfirmasi jabatan pengurus FLI di perusahaan lain, serta pelaksanaan RUPSLB yang akan memutuskan nasib PMTHMETD ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "nfcx-esb-terbitkan-saham-baru-kepemilikan-nfcx-turun-ke-24-64",
+  "category": "Aksi Korporasi",
+  "title": "NFCX: ESB Terbitkan Saham Baru, [Kepemilikan] NFCX Turun ke 24,64%",
+  "deck": "Entitas anak NFCX, ESB, menambah modal lewat saham baru yang seluruhnya diambil Volta Global, mendilusi saham NFCX dari 35% jadi 24,64%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T21:44:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_NFCX_E019_78dc0651-4b2a-41ad-97c5-4e1fb61de91c-20261208214436.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NFCX",
+  "tags": [
+   "NFCX",
+   "ESB",
+   "dilusi saham",
+   "entitas asosiasi"
+  ],
+  "body": [
+   "PT Energi Selalu Baru (ESB), entitas anak PT NFC Indonesia Tbk (NFCX) di bidang energi, meningkatkan modal ditempatkan dan disetor sebesar Rp148,37 miliar (setara US$8,13 juta) melalui penerbitan 126.079 saham baru. Berdasarkan Akta No. 57 tertanggal 4 Desember 2026, seluruh saham baru itu diambil oleh Volta Global Pte. Ltd (VGPL), sementara NFCX tidak mengambil bagian sama sekali sehingga tidak ada tambahan modal dari NFCX ke ESB.",
+   "Akibatnya, kepemilikan VGPL di ESB melonjak dari 105.000 saham (35,00%) menjadi 231.079 saham (54,23%), menjadikan VGPL pemegang saham terbesar di ESB. Sebaliknya, porsi saham NFCX di ESB terdilusi dari 35,00% menjadi 24,64%, meski jumlah saham yang dipegang NFCX tetap 105.000 saham, tidak berkurang maupun bertambah. Penurunan porsi ini membuat status ESB di mata NFCX berpotensi berubah dari entitas anak menjadi entitas asosiasi.",
+   "Dalam keterbukaan yang ditandatangani Inda Ayu Susanty, dan surat ke Otoritas Jasa Keuangan yang diteken Direktur Utama NFCX Abraham Theofilus, perseroan menyatakan perubahan ini tidak berdampak material terhadap kegiatan operasional, kondisi hukum, maupun kelangsungan usaha NFCX."
+  ],
+  "fotoAdegan": "Technicians inspecting rows of solar panels and battery storage units on an industrial site, bright daylight.",
+  "takeaway": "Laporan ini condong negatif bagi NFCX, karena kepemilikannya di ESB terdilusi dari 35 persen menjadi 24,64 persen tanpa kompensasi modal apa pun, sementara investor baru, Volta Global, langsung mengambil posisi pemegang saham terbesar di unit usaha energi tersebut. Yang tersentuh adalah cara ESB dicatat di laporan keuangan NFCX: kalau statusnya resmi berubah dari entitas anak menjadi entitas asosiasi, aset dan pendapatan ESB tidak lagi digabung penuh ke neraca dan laporan laba rugi NFCX, melainkan hanya dicatat sebagai bagian laba sesuai porsi saham memakai metode ekuitas, sehingga angka aset dan pendapatan konsolidasi NFCX bisa terlihat lebih kecil walau operasional ESB sendiri tidak banyak berubah. Yang perlu dipantau berikutnya adalah penegasan resmi soal reklasifikasi status ESB ini dalam laporan keuangan NFCX periode mendatang, serta apakah NFCX akan ikut menyuntikkan modal pada kesempatan berikutnya untuk menahan porsi kepemilikannya agar tidak terdilusi lebih jauh.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal Dasar dan Penerbitan Saham Baru PT Energi Selalu Baru (ESB), entitas anak"
+ },
+ {
   "slug": "direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay",
   "category": "Bisnis",
   "title": "Direktur Rajo Rekayasa [Bantah] Tahu Ikut Lelang Pasar Ciparay",
@@ -86,6 +195,40 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar angka pencapaian 2025, melainkan proses kelembagaan baru: Perpres No 37/2026 yang terbit Juli lalu menempatkan Kemenko Perekonomian sebagai pengawas rencana aksi ekonomi kreatif 2026-2029, dan Kementerian Ekraf mengusulkan agar program hilirisasi industri kreatif berbasis kekayaan intelektual, misalnya hak cipta dan merek, masuk daftar proyek prioritas nasional untuk anggaran 2027. Yang terdampak langsung adalah pelaku usaha kreatif dan pemilik hak kekayaan intelektual, yang selama ini sering kesulitan mengakses kredit bank karena aset berupa karya atau merek jarang diterima sebagai jaminan. Arahnya mengarah ke upaya menjadikan dukungan pembiayaan ekraf sebagai program resmi dan berkelanjutan, bukan sekadar inisiatif satu kali, tapi arah itu baru benar-benar terlihat kalau usulan tersebut lolos masuk RKP 2027 dan skema pembiayaannya dirinci. Yang perlu dipantau adalah hasil penyusunan RKP 2027 serta aturan turunan Rindekraf tahap pertama yang mengatur mekanisme pendanaan dan insentif itu.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose INTA 11 Desember: [Ekuitas] Negatif, Rugi Susut",
+  "deck": "Materi public expose tahunan INTA menunjukkan ekuitas makin negatif ke Rp2,174 triliun per September 2026, sementara rugi bersih menyusut ke Rp52,8 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T20:47:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INTA_E003_0b92966e-4522-4eef-b0d3-815b0d811e38-20261208204759.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INTA",
+  "tags": [
+   "INTA",
+   "Intraco Penta",
+   "Public Expose",
+   "Ekuitas Negatif"
+  ],
+  "body": [
+   "Intraco Penta Tbk (INTA) menyampaikan materi Public Expose Tahunan 2026 yang akan digelar di Jakarta pada 11 Desember 2026, berisi rincian kinerja keuangan perusahaan hingga September 2026. Total aset perusahaan turun dari Rp2.365 triliun per Desember 2025 menjadi Rp2.255 triliun per September 2026. Ekuitas tercatat negatif Rp2.174 triliun, melebar dari negatif Rp2.121 triliun pada akhir 2025, sementara total liabilitas justru sedikit turun dari Rp4.487 triliun menjadi Rp4.429 triliun.",
+   "Dari sisi laba rugi, pendapatan usaha sembilan bulan pertama turun dari Rp739 miliar pada September 2025 menjadi Rp656 miliar pada September 2026. Namun beban usaha juga berhasil ditekan dari Rp589 miliar menjadi Rp548 miliar, sehingga rugi bersih periode berjalan menyusut dari Rp60,8 miliar menjadi Rp52,8 miliar secara tahunan.",
+   "Materi tersebut juga memuat perjanjian kerja sama antara anak usaha Intraco Penta Wahana (IPW) dengan Techking dan LFN untuk pengembangan produk ban, yang diteken di Shanghai pada 23 November 2026. Sejak April 2026, volume penjualan rata-rata perseroan ke LFN tercatat 800 pcs per bulan, dan pada 2027 diproyeksikan naik menjadi sekitar 2.000 pcs per bulan dengan estimasi nilai penjualan Rp160 miliar per tahun. Untuk 2027, perseroan memaparkan strategi yang mencakup percepatan pelunasan utang, penguatan segmen key account, pendorongan bisnis berbasis proyek, serta pembatasan belanja modal hanya pada aset yang mendukung bisnis inti."
+  ],
+  "fotoAdegan": "Heavy equipment dealership yard with excavators and mining trucks lined up, technicians inspecting machinery under overcast sky",
+  "takeaway": "Laporan ini netral bagi pemegang saham: ada sisi baik berupa rugi yang menyusut dan prospek penjualan baru dari kerja sama ban dengan LFN, tapi itu dibayangi ekuitas yang tetap negatif dan malah makin dalam. Pos yang tersentuh adalah ekuitas, yakni selisih antara total aset dan total utang perusahaan; kalau angkanya negatif berarti utang sudah melebihi aset, dan ini jadi perhatian pelaku pasar karena menandakan modal pemegang saham sudah habis terpakai menutup kerugian. Pendapatan usaha juga tersentuh, turun sekitar 11 persen dibanding periode yang sama tahun lalu, meski penghematan beban usaha berhasil menahan laju kerugian. Yang perlu dipantau berikutnya adalah realisasi proyeksi penjualan ke LFN pada 2027 yang ditaksir Rp160 miliar per tahun, serta apakah strategi percepatan pelunasan utang yang dipaparkan perseroan benar-benar memperbaiki posisi ekuitasnya di laporan keuangan tahun buku 2026.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Pelaksanaan Public Expose Tahunan INTA"
+   }
+  ]
  },
  {
   "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",

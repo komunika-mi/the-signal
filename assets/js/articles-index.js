@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-towr-rp7-81-saham-cair-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim TOWR Rp7,81/Saham, [Cair] 23 Desember 2026",
+  "deck": "TOWR membagikan dividen interim tunai Rp7,81 per saham senilai total Rp449,76 miliar, dibayarkan 23 Desember 2026.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOWR",
+   "dividen interim",
+   "Sarana Menara Nusantara",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TOWR_E007_e772fb31-610f-4aa4-bbaa-ce5590cfa119-20261208225437.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-flmc-harga-rp100-diklaim-wajar-utang-rp9-8-m-mandek",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD FLMC: [Harga Rp100] Diklaim Wajar, Utang Rp9,8 M Mandek",
+  "deck": "FLMC menjawab pertanyaan Bursa soal PMTHMETD, termasuk harga Rp100 per saham untuk Futura Living Investama yang lebih rendah dari rata-rata harga pasar, serta utang yang belum dibayar.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FLMC",
+   "PMTHMETD",
+   "Falmaco Nonwoven",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_FLMC_E023A_0249eaab-4297-4475-b582-d92ca8c5e122-20261208223943.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nfcx-esb-terbitkan-saham-baru-kepemilikan-nfcx-turun-ke-24-64",
+  "category": "Aksi Korporasi",
+  "title": "NFCX: ESB Terbitkan Saham Baru, [Kepemilikan] NFCX Turun ke 24,64%",
+  "deck": "Entitas anak NFCX, ESB, menambah modal lewat saham baru yang seluruhnya diambil Volta Global, mendilusi saham NFCX dari 35% jadi 24,64%.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NFCX",
+   "ESB",
+   "dilusi saham",
+   "entitas asosiasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_NFCX_E019_78dc0651-4b2a-41ad-97c5-4e1fb61de91c-20261208214436.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay",
   "category": "Bisnis",
   "title": "Direktur Rajo Rekayasa [Bantah] Tahu Ikut Lelang Pasar Ciparay",
@@ -53,6 +101,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose INTA 11 Desember: [Ekuitas] Negatif, Rugi Susut",
+  "deck": "Materi public expose tahunan INTA menunjukkan ekuitas makin negatif ke Rp2,174 triliun per September 2026, sementara rugi bersih menyusut ke Rp52,8 miliar.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INTA",
+   "Intraco Penta",
+   "Public Expose",
+   "Ekuitas Negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INTA_E003_0b92966e-4522-4eef-b0d3-815b0d811e38-20261208204759.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
@@ -6439,69 +6503,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-optimistis-perdagangan-indonesia-ue-capai-usd-50-miliar-dalam-lima-tahun",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "fmfn-wakil-dirut-kisup-wi-mundur-rups-tentukan-nasib",
-  "category": "Aksi Korporasi",
-  "title": "FMFN: Wakil Dirut Kisup Wi Mundur, [RUPS] Tentukan Nasib",
-  "deck": "Wakil Direktur Utama FMFN, Kisup Wi, mengajukan pengunduran diri pada 30 November 2026; keputusan final menunggu RUPS yang tanggalnya belum ditetapkan.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FMFN",
-   "pengunduran diri direksi",
-   "KB Finansia Multi Finance",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_FMFN_E019_2d9ae2f6-1f86-452c-b81d-805bf3de7889-20261130230445.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wege-9m2026-rugi-bersih-rp108-5-miliar-pendapatan-turun-51",
-  "category": "Aksi Korporasi",
-  "title": "WEGE 9M2026: [Rugi] Bersih Rp108,5 Miliar, Pendapatan Turun 51%",
-  "deck": "Laporan keuangan interim WEGE per September 2026 menunjukkan pendapatan turun separuh dan rugi bersih melebar menjadi Rp108,5 miliar.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WEGE",
-   "laporan keuangan",
-   "rugi bersih",
-   "konstruksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/f-f68f5645-92e3-4466-8b72-7f40c344ec0b-1/FinancialStatement-2026-III-WEGE.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pjaa-3-desember-laba-bersih-turun-51-96-yoy",
-  "category": "Aksi Korporasi",
-  "title": "PJAA: Obligasi Rp446 M Jatuh Tempo Juli 2027, [Refinancing] Dikaji",
-  "deck": "Hasil Public Expose PJAA: obligasi Rp446 miliar jatuh tempo Juli 2027 belum tertutup kas Rp360 miliar; reklamasi Ancol Barat masuk tahap short list, ditargetkan mulai 2027.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PJAA",
-   "Public Expose",
-   "Obligasi",
-   "Reklamasi Ancol Barat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_PJAA_E003_0bd121d0-f59d-4d2b-adab-af26ff012f6d-20261130221253.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor",
-  "category": "UMKM",
-  "title": "HUT ke-62 Golkar, Bazar [UMKM] Gandeng 150 Tenant di Bogor",
-  "deck": "Partai Golkar menggelar bazar UMKM dengan 150 tenant dan 30.000 porsi makanan di puncak HUT ke-62 di Bogor, didukung Kementerian UMKM.",
-  "date": "30 November 2026",
-  "image": "assets/img/hut-ke-62-golkar-bazar-umkm-gandeng-150-tenant-di-bogor.jpg",
-  "imageV": "mx3h3sx9",
-  "tags": [
-   "UMKM",
-   "Golkar",
-   "Bogor"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481187-dukung-umkm-partai-golkar-sediakan-30-ribu-porsi-makanan-di-puncak-hut-ke-62"
  }
 ];

@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
+  "category": "Global",
+  "title": "RI dan Uruguay Mulai Rundingkan [CEPA], Bidik Pasar Mercosur",
+  "deck": "Indonesia dan Uruguay resmi memulai perundingan kemitraan ekonomi komprehensif pada 7 Desember 2026, langkah pertama Indonesia menuju blok Mercosur di Amerika Selatan.",
+  "image": "assets/img/ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T00:33:24.481Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-luncurkan-perundingan-cepa-dengan-uruguay-untuk-penetrasi-pasar-amerika-latin",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "CEPA",
+   "Uruguay",
+   "Mercosur",
+   "Kemendag"
+  ],
+  "body": [
+   "Indonesia dan Uruguay resmi meluncurkan perundingan Perjanjian Kemitraan Ekonomi Komprehensif (CEPA) pada Senin, 7 Desember 2026. Peluncuran ditandai penandatanganan pernyataan bersama tingkat menteri secara virtual antara Menteri Perdagangan Budi Santoso dari Jakarta dan Wakil Menteri Luar Negeri Uruguay Valeria Csukasi dari Montevideo. Kesepakatan ini menjadi perundingan pertama Indonesia dengan negara anggota Mercosur, blok ekonomi Amerika Selatan yang beranggotakan Brasil, Argentina, Paraguay, dan Uruguay.",
+   "Perundingan tahap awal akan berfokus pada perdagangan barang, sebelum berlanjut ke sektor jasa, investasi, dan bidang lain yang disepakati kedua negara. Kementerian Perdagangan menyebut perjanjian ini berpotensi membuka akses pasar baru bagi pelaku usaha, termasuk usaha mikro, kecil, dan menengah, lewat perluasan ekspor dan penguatan rantai pasok. Mendag Busan mengatakan tim perunding Indonesia telah diminta bersiap agar proses pembicaraan bisa segera dimulai, meski jadwal putaran pertama belum ditentukan.",
+   "Secara historis, hubungan dagang kedua negara masih tergolong kecil. Pada 2025, total perdagangan Indonesia-Uruguay tercatat US$112,5 juta, dengan Uruguay menjadi tujuan ekspor nonmigas ke-97 dan asal impor nonmigas ke-86 bagi Indonesia. Di antara negara ASEAN, Indonesia merupakan mitra dagang terbesar ketiga Uruguay, di bawah Vietnam dengan US$170,0 juta dan Thailand dengan US$107,5 juta. Sepanjang Januari-Oktober 2026, nilai perdagangan kedua negara mencapai US$63,6 juta, terdiri dari ekspor Indonesia US$49,9 juta dan impor dari Uruguay US$13,7 juta, sehingga Indonesia mencatat surplus US$36,2 juta.",
+   "Produk ekspor potensial Indonesia ke Uruguay meliputi minyak kelapa sawit dan fraksinya, lemak dan minyak nabati serta fraksinya, pasta kakao, kendaraan bermotor untuk pengangkutan orang, serta minyak inti sawit dan minyak babasu beserta fraksinya. Produk ekspor utama Indonesia ke Uruguay pada 2025 adalah minyak kelapa sawit dan fraksinya, alas kaki dari kulit, mesin cetak, alas kaki dari bahan tekstil, serta kelapa, kacang Brazil, dan kacang mete. Sebaliknya, Indonesia mengimpor dari Uruguay berupa bubur kayu atau pulp, kayu dan kayu gergajian, kacang kedelai, krustasea, serta kulit mentah atau kulit samak dari sapi dan kuda."
+  ],
+  "fotoAdegan": "Dock workers stacking palm oil drums near a cargo ship at a busy Indonesian export port, cranes in the background, daylight",
+  "fotoSumber": "https://www.kemendag.go.id/albums/Qf8vNbhDzNpit9YMy4bz48AOsAqenstVKqNi5nTB.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah hari ini baru sebatas dibukanya meja perundingan, bukan kesepakatan dagang yang sudah jadi, dan tahap pertama hanya membahas perdagangan barang dulu sebelum masuk ke jasa dan investasi, tanpa jadwal putaran pertama yang disebutkan. Pihak yang akan merasakan dampaknya kalau perjanjian ini rampung adalah eksportir sawit, kakao, dan alas kaki, termasuk UMKM yang disebut Kementerian Perdagangan sebagai target penerima manfaat perluasan pasar, serta importir yang mengandalkan pulp, kayu, dan kedelai dari Uruguay. Nilai dagang Indonesia dengan Uruguay sendiri masih kecil, hanya US$112,5 juta sepanjang 2025, sehingga daya tarik utamanya bukan pasar Uruguay semata, melainkan status Uruguay sebagai anggota Mercosur, blok ekonomi Amerika Selatan yang juga mencakup Brasil dan Argentina. Karena ini perundingan pertama Indonesia dengan anggota Mercosur, pola yang terlihat adalah uji coba membuka jalan ke blok itu, dan yang akan menunjukkan apakah langkah ini berlanjut adalah jadwal putaran pertama perundingan serta ada tidaknya sinyal pembicaraan dengan anggota Mercosur lain setelahnya.",
+  "imageV": "mxdz0yee"
+ },
+ {
+  "slug": "pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8",
+  "category": "UMKM",
+  "title": "PNM Dorong Pemberdayaan Perempuan lewat Bunga Mekaar [8%]",
+  "deck": "PNM menggelar Madani Festival di Jambi untuk 1.000 nasabah perempuan, menyosialisasikan program Mekaar yang bunganya dipangkas dari 24 persen menjadi 8 persen.",
+  "image": "assets/img/pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T07:11:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482484-pnm-perkuat-pemberdayaan-perempuan-lewat-madani-festival-di-jambi",
+  "tags": [
+   "PNM",
+   "Mekaar",
+   "UMKM Jambi",
+   "Pemberdayaan Perempuan"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) menggelar Madani Festival bertema “Bumi Jambi Berjaya, Usaha Berdaya” di Ratu Convention Center, Jambi, pada Senin, 7 Desember 2026. Acara ini menjadi bagian dari dukungan PNM terhadap perempuan pelaku usaha mikro, sekaligus wujud nyata dari kebijakan pemerintah yang memangkas bunga pembiayaan Mekaar dari 24 persen menjadi 8 persen, kebijakan yang menyasar langsung ibu-ibu pelaku usaha kecil sebagai penggerak ekonomi keluarga.",
+   "Festival ini menghadirkan sekitar 1.000 nasabah PNM yang memamerkan produk usaha mereka, memperoleh pembekalan baru, dan merayakan perjalanan usaha yang telah mereka bangun. Turut hadir Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo, Gubernur Jambi Al Haris, Wali Kota Jambi Maulana, dan Kepala Badan Ketahanan Pangan Johansyah.",
+   "Dalam sambutannya, Dradjad menyebut nasabah Mekaar sebagai pahlawan ekonomi karena perannya menggerakkan roda ekonomi dari tingkat keluarga hingga masyarakat. Ia juga menyoroti rasio kredit bermasalah pada program ini yang disebut sangat rendah, hanya 1,8 persen, dan menjadikannya salah satu alasan pemerintah yakin penurunan bunga yang signifikan ini bisa menggerakkan ekonomi di tingkat bawah serta meningkatkan kesejahteraan masyarakat.",
+   "Melalui skema KPPS Mekaar 8 persen, PNM berupaya meringankan beban pembiayaan sekaligus memberi ruang bagi nasabah untuk mengembangkan usaha dan menambah pendapatan keluarga, mulai dari memenuhi kebutuhan rumah tangga hingga membiayai pendidikan anak."
+  ],
+  "fotoAdegan": "Women smallholder vendors arranging handmade snacks and craft goods on tables inside a spacious convention hall in Sumatra",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b1748bccd0a7-pnm-perkuat-pemberdayaan-perempuan-lewat-madani-festival-di-jambi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Festival ini sebenarnya tidak membawa kebijakan baru. Penurunan bunga Mekaar dari 24 persen menjadi 8 persen sudah berjalan lebih dulu, dan acara di Jambi lebih berfungsi sebagai sosialisasi serta ajang unjuk hasil ke sekitar 1.000 nasabah perempuan. Angka paling konkret dari berita ini adalah rasio kredit macet, yakni persentase pinjaman yang tidak terbayar, pada program Mekaar yang disebut hanya 1,8 persen, dan angka itu dipakai pejabat untuk membenarkan keberlanjutan bunga rendah tersebut. Yang jelas terdampak adalah ibu-ibu pelaku usaha mikro peserta Mekaar di Jambi serta calon nasabah yang menjadi target perluasan program. Yang masih kurang untuk membaca ke mana arah kebijakan ini sebenarnya menuju adalah data penyaluran Mekaar bunga 8 persen secara nasional dan apakah rasio kredit macet 1,8 persen itu tetap rendah setelah bunga murah ini diterapkan lebih luas, bukan hanya di satu provinsi, sehingga laporan penyaluran PNM atau OJK periode berikutnya akan menjadi penanda yang lebih jelas.",
+  "imageV": "mxdz0yv3"
+ },
+ {
   "slug": "penetrasi-internet-indonesia-tembus-81-72-persen",
   "category": "Teknologi",
   "title": "Penetrasi Internet Indonesia [Tembus] 81,72 Persen",

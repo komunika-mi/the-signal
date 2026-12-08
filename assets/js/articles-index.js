@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
+  "category": "Global",
+  "title": "RI dan Uruguay Mulai Rundingkan [CEPA], Bidik Pasar Mercosur",
+  "deck": "Indonesia dan Uruguay resmi memulai perundingan kemitraan ekonomi komprehensif pada 7 Desember 2026, langkah pertama Indonesia menuju blok Mercosur di Amerika Selatan.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur.jpg",
+  "imageV": "mxdz0yee",
+  "tags": [
+   "CEPA",
+   "Uruguay",
+   "Mercosur",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-luncurkan-perundingan-cepa-dengan-uruguay-untuk-penetrasi-pasar-amerika-latin",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8",
+  "category": "UMKM",
+  "title": "PNM Dorong Pemberdayaan Perempuan lewat Bunga Mekaar [8%]",
+  "deck": "PNM menggelar Madani Festival di Jambi untuk 1.000 nasabah perempuan, menyosialisasikan program Mekaar yang bunganya dipangkas dari 24 persen menjadi 8 persen.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8.jpg",
+  "imageV": "mxdz0yv3",
+  "tags": [
+   "PNM",
+   "Mekaar",
+   "UMKM Jambi",
+   "Pemberdayaan Perempuan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482484-pnm-perkuat-pemberdayaan-perempuan-lewat-madani-festival-di-jambi"
+ },
+ {
   "slug": "penetrasi-internet-indonesia-tembus-81-72-persen",
   "category": "Teknologi",
   "title": "Penetrasi Internet Indonesia [Tembus] 81,72 Persen",
@@ -6470,39 +6505,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_SOCI_E019_6c05d9ca-9074-480b-a590-5f0abefc4cea-20261130120434.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ucid-22-desember-agenda-perubahan-susunan-komisaris",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB UCID 22 Desember: [Agenda] Perubahan Susunan Komisaris",
-  "deck": "Uni-Charm Indonesia memanggil RUPSLB 22 Desember 2026 untuk membahas satu agenda, yakni persetujuan perubahan susunan Dewan Komisaris.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UCID",
-   "RUPSLB",
-   "Dewan Komisaris",
-   "Uni-Charm Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_UCID_E002_2fd8cf19-e188-4475-bebb-e96f29d69e94-20261130113636.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
-  "category": "UMKM",
-  "title": "Kemendag Latih Ulang Pengelola [56] Pasar Pascabencana Sumatra",
-  "deck": "Kemendag melatih kembali pengelola 56 pasar rakyat yang rusak akibat bencana Sumatra 2025, menjelang pasar-pasar itu rampung direvitalisasi akhir 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra.jpg",
-  "imageV": "mx2r4z40",
-  "tags": [
-   "pasar rakyat",
-   "bencana Sumatra",
-   "Kemendag",
-   "revitalisasi pasar"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-latih-kembali-pengelola-56-pasar-terdampak-bencana-sumatra",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ekonomi-tumbuh-5-45-pemerintah-siapkan-stimulus-2027",
+  "category": "Makroekonomi",
+  "title": "Ekonomi Tumbuh 5,45%, Pemerintah Siapkan [Stimulus] 2027",
+  "deck": "Ekonomi tumbuh 5,45 persen sepanjang Januari-September 2026, sementara pemerintah menyiapkan sederet subsidi dan insentif baru untuk tahun 2027.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "stimulus 2027",
+   "PPN DTP",
+   "ketenagakerjaan",
+   "pertumbuhan ekonomi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",
   "category": "Aksi Korporasi",
   "title": "ASMI Rugi Rp115,36 Miliar, Ekuitas [Nyaris] Sentuh Batas Minimum OJK",
@@ -289,7 +305,7 @@ var ARTICLES = [
   "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
   "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027, ditopang perjanjian dagang dengan Uni Eropa dan Kanada serta sistem manajemen risiko logistik baru.",
   "date": "8 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "ISRM",
    "CEPA",
@@ -804,7 +820,7 @@ var ARTICLES = [
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
   "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
   "date": "8 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "Survei Konsumen",
    "Bank Indonesia",
@@ -1708,7 +1724,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -4699,7 +4715,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/jalan-tol-konstruksi.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -5293,7 +5309,7 @@ var ARTICLES = [
   "title": "Pemerintah Naikkan Target [KUR] 2026 ke Rp325 Triliun",
   "deck": "Menko Airlangga memaparkan sejumlah agenda ekonomi berjalan, dari kenaikan target KUR 2026 jadi Rp325 triliun hingga penandatanganan IEU-CEPA dan target aksesi OECD 2028.",
   "date": "2 Desember 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "image": "assets/img/pasar-ikan.jpg",
   "tags": [
    "IEU-CEPA",
    "KUR",
@@ -6477,7 +6493,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-ikan.jpg",
+  "image": "assets/img/jembatan-desa.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -6485,22 +6501,6 @@ var ARTICLES = [
    "Angkutan Udara"
   ],
   "sourceUrl": "https://www.bps.go.id/id/pressrelease/171626",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "impor-ri-oktober-naik-20-persen-lampaui-laju-ekspor",
-  "category": "Makroekonomi",
-  "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
-  "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/jembatan-desa.jpg",
-  "tags": [
-   "ekspor",
-   "impor",
-   "neraca dagang",
-   "BPS"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/pressrelease/171219",
   "sourceLabel": "Badan Pusat Statistik"
  }
 ];

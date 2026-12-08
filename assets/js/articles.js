@@ -3,6 +3,43 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",
+  "category": "Aksi Korporasi",
+  "title": "ASMI Rugi Rp115,36 Miliar, Ekuitas [Nyaris] Sentuh Batas Minimum OJK",
+  "deck": "Asuransi Maximus (ASMI) membalik laba jadi rugi Rp115,36 miliar pada Januari-September 2026, dipicu anjloknya harga saham FILM dan NSSS di portofolio investasinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T23:36:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ASMI_E023A_576218fc-a374-42ec-a1f9-539373e11095-20261208233615.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASMI",
+  "tags": [
+   "ASMI",
+   "asuransi",
+   "rugi neto",
+   "solvabilitas"
+  ],
+  "body": [
+   "PT Asuransi Maximus Graha Persada Tbk (ASMI) menjelaskan kepada Bursa Efek Indonesia bahwa perseroan mencatat rugi neto Rp115,36 miliar pada periode sembilan bulan yang berakhir 30 September 2026, berbalik dari laba neto Rp9,65 miliar pada periode yang sama tahun sebelumnya. Direktur Utama Jemmy Atmadja dan Direktur Norvin Osel menyatakan kerugian ini terutama dipicu oleh hasil investasi neto yang negatif Rp110,85 miliar, akibat kerugian belum direalisasi atas penurunan nilai wajar saham yang dimiliki perseroan sebesar Rp119,18 miliar. Di sisi lain, kinerja usaha asuransi perseroan justru membaik, dengan hasil jasa asuransi neto naik menjadi Rp53,97 miliar dari Rp18,58 miliar pada periode sebelumnya, sementara pendapatan jasa asuransi relatif stabil di Rp1,16 triliun.",
+   "Perseroan mengungkapkan bahwa 97,12% dari kerugian belum direalisasi atas saham berasal dari dua emiten, yaitu PT MD Entertainment Tbk (FILM) dan PT Nusantara Sawit Sejahtera Tbk (NSSS). Harga saham FILM yang digunakan perseroan dalam penilaian anjlok dari Rp14.500 per saham pada 31 Desember 2025 menjadi hanya Rp625 per saham pada 30 September 2026, meski jumlah saham FILM yang dimiliki tidak berubah sejak pembelian terakhir pada 14 Juli 2025 lewat right issue. Perseroan memegang 7.050.000 lembar saham FILM dengan harga perolehan rata-rata Rp2.664 per saham senilai total Rp18,78 miliar, dan 75.480.000 lembar saham NSSS dengan harga rata-rata Rp187 per saham senilai Rp14,11 miliar. Per 31 Desember 2025, porsi investasi di FILM dan NSSS masing-masing mencapai 21,40% dan 14,62% dari total investasi perseroan, melampaui batas maksimal 10% per emiten yang diatur POJK Nomor 26 Tahun 2025. Kelebihan porsi itu tidak diperhitungkan sebagai aset yang diperkenankan dalam perhitungan solvabilitas, namun porsinya kini sudah turun di bawah 10% per 30 September 2026, bukan karena penjualan melainkan karena harga pasar yang merosot.",
+   "Akibat kerugian tersebut, ekuitas perseroan turun 30,28% menjadi Rp268,07 miliar per 30 September 2026, hanya Rp18,07 miliar di atas ketentuan ekuitas minimum Rp250 miliar yang wajib dipenuhi perusahaan asuransi paling lambat 31 Desember 2026 berdasarkan POJK Nomor 23 Tahun 2023. Perseroan memproyeksikan ekuitas akhir Desember 2026 sebesar Rp277,78 miliar dengan asumsi harga saham di portofolionya tidak berubah dari posisi 31 Oktober 2026. Tingkat solvabilitas atau risk-based capital perseroan juga turun menjadi 151,08% per 30 September 2026, dari 163,09% pada akhir 2025, meski masih di atas batas minimum OJK sebesar 120%. Perseroan juga mengakui sejumlah inkonsistensi dalam laporan keuangannya yang dipertanyakan bursa, termasuk perbedaan angka hasil investasi dan laba neto antara catatan segmen operasi dengan laporan laba rugi, serta selisih pencatatan penerimaan dari penjualan saham di laporan arus kas. Sementara itu, rencana pembelian kembali saham senilai maksimal Rp17,91 miliar yang telah disetujui RUPS Luar Biasa pada 14 Agustus 2026 belum dilaksanakan hingga surat ini diterbitkan."
+  ],
+  "fotoAdegan": "Modern glass skyscrapers in Jakarta's Sudirman business district reflecting afternoon sunlight, busy street below",
+  "takeaway": "Laporan ini condong negatif bagi ASMI, karena rugi besar bukan cuma angka di atas kertas, melainkan sudah menggerus ekuitas perseroan hingga nyaris menyentuh batas minimum yang diwajibkan OJK. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perseroan yang jadi penyangga kalau terjadi kerugian, dan tingkat solvabilitas atau risk-based capital, yaitu rasio yang mengukur seberapa kuat modal perusahaan asuransi menanggung risiko klaim. Keduanya penting karena kalau ekuitas jatuh di bawah Rp250 miliar atau solvabilitas di bawah 120 persen, OJK bisa mengambil langkah pengawasan tambahan terhadap perseroan. Konsentrasi investasi di dua saham, FILM dan NSSS, juga memperlihatkan pengelolaan risiko yang perlu dibenahi, meski perseroan sudah mulai mengalihkan dana ke surat utang negara dan deposito yang lebih stabil. Yang perlu dipantau berikutnya adalah apakah proyeksi ekuitas Rp277,78 miliar pada 31 Desember 2026 benar tercapai, serta kelanjutan rencana pembelian kembali saham Rp17,91 miliar yang sudah disetujui RUPS Luar Biasa namun belum dijalankan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas waktu pemenuhan ekuitas minimum Rp250 miliar sesuai POJK 23/2023"
+   },
+   {
+    "tanggal": "2028-12-31",
+    "acara": "Batas waktu pemenuhan ketentuan permodalan KPPE 1"
+   }
+  ]
+ },
+ {
   "slug": "pemerintah-pasang-target-ekonomi-6-persen-pada-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Pasang Target Ekonomi [6 Persen] pada 2027",
@@ -41391,8 +41428,8 @@ var ARTICLES = [
  {
   "slug": "prtl-bagikan-dividen-interim-rp200-miliar-rp3-43-saham",
   "category": "Aksi Korporasi",
-  "title": "PRTL Bagikan [Dividen] Interim Rp200 Miliar, Rp3,43/Saham",
-  "deck": "Protelindo (PRTL) membagikan dividen interim Rp3,43 per saham atau total Rp200 miliar untuk tahun buku 2026, sesuai otorisasi RUPST kepada direksi.",
+  "title": "Dividen Interim PRTL Rp1,89/Saham [Kedua], Total Rp110 Miliar",
+  "deck": "Protelindo (PRTL) membagikan dividen interim kedua untuk tahun buku 2026 sebesar Rp1,89 per saham atau total Rp110 miliar, menyusul dividen interim pertama Rp3,43 per saham pada November 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T07:08:18",
@@ -41403,16 +41440,27 @@ var ARTICLES = [
    "PRTL",
    "dividen interim",
    "Protelindo",
-   "RUPST"
+   "menara telekomunikasi"
   ],
   "body": [
-   "PT Profesional Telekomunikasi Indonesia (PRTL), perusahaan menara telekomunikasi yang dikenal dengan nama Protelindo, mengumumkan pembagian dividen interim untuk tahun buku 2026 sebesar Rp3,43 per saham, atau total Rp200 miliar. Keputusan ini tercatat pada 10 November 2026 dan merujuk pada Pasal 72 ayat (1) dan ayat (4) Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas, serta Pasal 18 anggaran dasar perusahaan. Perseroan menyatakan pembagian ini tidak menimbulkan dampak negatif material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya.",
-   "Pembagian dividen ini merupakan realisasi dari kewenangan yang sudah diberikan pemegang saham kepada direksi melalui Keputusan Pemegang Saham sebagai Pengganti Rapat Umum Pemegang Saham Tahunan, yang memberi direksi kuasa untuk menentukan dan membagikan dividen interim tahun buku 2026, dengan persetujuan Dewan Komisaris dan sepanjang kondisi keuangan perusahaan memungkinkan. Struktur pemegang saham PRTL sangat terkonsentrasi: PT Sarana Menara Nusantara Tbk memegang 58.322.620.186 lembar saham atau 99,999999998 persen dari total saham beredar, sementara Ferdinandus Aming Santoso hanya memegang 1 lembar saham atau 0,000000002 persen. Artinya, hampir seluruh dana dividen interim ini akan mengalir ke pemegang saham pengendali tersebut.",
-   "Dokumen keputusan pemegang saham yang menjadi lampiran laporan ini juga menyebutkan bahwa laba bersih konsolidasian perusahaan untuk tahun buku 2025 tercatat sekitar Rp3,69 triliun, dan sepanjang periode September 2025 hingga Januari 2026 perusahaan sudah beberapa kali membagikan dividen interim dari laba tahun 2025 tersebut sebelum sisanya dirampungkan sebagai dividen final. Angka rinci dari dokumen hasil pindaian ini sebagian berasal dari proses OCR sehingga perlu dibaca dengan kehati-hatian. Laporan ditandatangani oleh Corporate Secretary Protelindo, dengan nama yang tercantum pada dokumen berbeda-beda, yakni Maya Marcella dan Monalisa Irawan."
+   "PT Profesional Telekomunikasi Indonesia (PRTL), perusahaan menara telekomunikasi yang dikenal dengan nama Protelindo, kembali membagikan dividen interim untuk tahun buku 2026, kali ini sebesar Rp1,89 per saham atau total sekitar Rp110 miliar. Keputusan ini tercatat pada 8 Desember 2026, merujuk pada dasar hukum yang sama dengan pembagian sebelumnya, yakni Pasal 72 ayat (1) dan ayat (4) UU Nomor 40 Tahun 2007 tentang Perseroan Terbatas serta Pasal 18 anggaran dasar perusahaan. Perseroan menyatakan pembagian ini tidak berdampak negatif material terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya.",
+   "Dividen tahap kedua ini menyusul dividen interim pertama tahun buku 2026 sebesar Rp3,43 per saham atau Rp200 miliar yang diumumkan pada 10 November 2026. Kedua pembagian ini sama-sama merupakan realisasi kewenangan yang diberikan pemegang saham kepada direksi melalui Keputusan Pemegang Saham sebagai Pengganti RUPST, dengan syarat ada persetujuan Dewan Komisaris dan kondisi keuangan perusahaan memungkinkan. Persetujuan Dewan Komisaris untuk dividen tahap kedua ini ditandatangani antara lain oleh Komisaris Utama Ario Wibisono bersama Kenny Harjo, John A. Prasetio, dan Kusmayanto Kadiman.",
+   "Struktur pemegang saham PRTL tetap sangat terkonsentrasi: PT Sarana Menara Nusantara Tbk menguasai 58.322.620.186 lembar saham atau 99,999999998 persen dari total saham beredar, sementara Ferdinandus Aming Santoso hanya memegang 1 lembar saham atau 0,000000002 persen. Artinya, hampir seluruh dana dividen interim tahap kedua ini juga akan mengalir ke pemegang saham pengendali tersebut.",
+   "Dokumen keputusan pemegang saham yang menjadi lampiran laporan ini, hasil pindaian yang sebagian dibaca lewat OCR sehingga perlu dibaca dengan kehati-hatian, menyebutkan bahwa laba bersih konsolidasian Protelindo untuk tahun buku 2025 tercatat sekitar Rp3,69 triliun. Dari laba itu, perusahaan sudah membagikan dividen interim tahun buku 2025 dalam tiga tahap sebelumnya, yakni sekitar Rp125 miliar pada 1 September 2025, Rp290 miliar pada 1 Desember 2025, dan Rp130 miliar pada 30 Januari 2026, sehingga sisa dividen final tahun buku 2025 sekitar Rp405 miliar akan menyusul dibagikan kepada pemegang saham. Dokumen yang sama juga memberi kewenangan kepada direksi untuk membagikan dividen interim tahun buku 2026, yang menjadi dasar dua tahap pembagian dividen interim 2026 sejauh ini. Laporan ditandatangani oleh Corporate Secretary Protelindo, dengan nama yang tercantum pada dokumen berbeda-beda, yakni Maya Marcella dan Monalisa Irawan."
   ],
   "fotoAdegan": "Technicians in hard hats inspecting cables on a tall telecommunications tower against a wide rural Indonesian sky",
-  "takeaway": "Dividen interim ini condong positif bagi pemegang saham karena berarti ada arus kas tunai riil yang dibagikan, dan manajemen menegaskan langkah ini tidak mengganggu kondisi keuangan atau operasional perusahaan. Pembagian ini menyentuh pos ekuitas dan arus kas: begitu dividen dibayarkan, kas perusahaan berkurang sebesar Rp200 miliar dan laba ditahan yang menjadi bagian dari ekuitas ikut menyusut, sehingga pelaku pasar biasanya membandingkan penyusutan itu dengan laba bersih tahun sebelumnya yang sekitar Rp3,69 triliun untuk menilai kewajaran porsinya. Perlu digarisbawahi juga bahwa 99,99 persen saham PRTL dikuasai PT Sarana Menara Nusantara Tbk, sehingga hampir seluruh dana dividen ini mengalir ke pemegang saham pengendali, bukan ke publik dalam porsi berarti. Yang perlu dipantau berikutnya adalah tanggal pembayaran resmi dan tanggal pencatatan (recording date) dividen ini, karena laporan tertanggal 10 November 2026 ini baru mengumumkan keputusan jumlahnya, belum jadwal pencairan dananya ke rekening pemegang saham.",
-  "sentimen": "positif"
+  "takeaway": "Pembagian dividen interim kedua ini condong positif bagi pemegang saham karena Protelindo kembali mengalirkan kas tunai riil tanpa mengganggu operasional atau keuangan perusahaan, sesuai pernyataan manajemen dalam dokumen. Setiap pembayaran dividen mengurangi kas perusahaan dan laba ditahan yang menjadi bagian ekuitas, kali ini sebesar Rp110 miliar, menambah total dividen interim tahun buku 2026 yang sudah dibagikan setelah tahap pertama Rp200 miliar pada November lalu; pelaku pasar biasanya membandingkan total ini dengan laba bersih tahun sebelumnya yang sekitar Rp3,69 triliun untuk menilai kewajaran porsi yang dibagikan. Yang perlu dipantau berikutnya adalah tanggal pencatatan dan pembayaran resmi dividen tahap kedua ini ke rekening pemegang saham, karena dokumen tertanggal 8 Desember 2026 ini baru mengumumkan jumlahnya, belum jadwal pencairannya, dan apakah masih ada tahap dividen interim lanjutan sebelum dividen final tahun buku 2026 dirampungkan nanti.",
+  "sentimen": "positif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-08T23:35:31",
+    "ringkas": "Protelindo (PRTL) membagikan dividen interim kedua tahun buku 2026 senilai Rp1,89 per saham atau Rp110 miliar, menyusul pertama Rp200 miliar pada November.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PRTL_E019_d00a0af8-acad-4792-a4fc-f35765f629df-20261208233533.pdf",
+    "judulIdx": "Pembagian dividen interim"
+   }
+  ],
+  "diperbarui": "2026-12-08T23:35:31",
+  "peristiwa": "dividen"
  },
  {
   "slug": "resign-kerja-begini-cara-cairkan-jht-bpjs-ketenagakerjaan",

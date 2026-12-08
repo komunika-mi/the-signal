@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",
+  "category": "Aksi Korporasi",
+  "title": "ASMI Rugi Rp115,36 Miliar, Ekuitas [Nyaris] Sentuh Batas Minimum OJK",
+  "deck": "Asuransi Maximus (ASMI) membalik laba jadi rugi Rp115,36 miliar pada Januari-September 2026, dipicu anjloknya harga saham FILM dan NSSS di portofolio investasinya.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASMI",
+   "asuransi",
+   "rugi neto",
+   "solvabilitas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ASMI_E023A_576218fc-a374-42ec-a1f9-539373e11095-20261208233615.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-pasang-target-ekonomi-6-persen-pada-2027",
   "category": "Makroekonomi",
   "title": "Pemerintah Pasang Target Ekonomi [6 Persen] pada 2027",
@@ -6486,21 +6502,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bps.go.id/id/pressrelease/171219",
   "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "true-jawab-permintaan-bursa-kas-tipis-rp7-64-miliar-site-visit",
-  "category": "Aksi Korporasi",
-  "title": "TRUE Jawab Permintaan Bursa: Kas Tipis Rp7,64 Miliar [Site Visit]",
-  "deck": "TRUE akui pinjaman pemegang saham lampaui plafon tanpa surat komitmen dukungan dana, sementara kas per akhir Oktober 2026 cuma Rp7,64 miliar.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUE",
-   "Triniti Dinamik",
-   "District East",
-   "utang pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_TRUE_E019_1d7e1296-f420-4bb2-beb3-5d203ae9d7f5-20261130233941.pdf",
-  "sourceLabel": "IDX"
  }
 ];

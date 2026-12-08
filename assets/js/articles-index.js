@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "Direktur Rajo Rekayasa [Bantah] Tahu Ikut Lelang Pasar Ciparay",
+  "deck": "KPPU menelusuri keterlibatan PT Rajo Rekayasa Konstruksi dalam lelang revitalisasi Pasar Ciparay, setelah keterangan direkturnya berbeda antara dokumen pemeriksaan sebelumnya dan persidangan.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay.jpg",
+  "imageV": "mxeta6qc",
+  "tags": [
+   "KPPU",
+   "Persaingan Usaha",
+   "Revitalisasi Pasar",
+   "Kabupaten Bandung"
+  ],
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-keterlibatan-pt-rajo-rekayasa-konstruksi-dalam-beauty-contest-revitalisasi-pasar-ciparay",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "pemerintah-bidik-pertumbuhan-ekonomi-6-0-pada-2027",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Bidik Pertumbuhan Ekonomi [6,0%] pada 2027",
+  "deck": "Kemenko Perekonomian menargetkan pertumbuhan ekonomi 6,0 persen pada 2027, ditopang stimulus daya beli dan perluasan pasar ekspor, setelah realisasi Triwulan III 2026 tercatat 5,47 persen.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/pasar-beras.jpg",
+  "tags": [
+   "pertumbuhan ekonomi 2027",
+   "Kemenko Perekonomian",
+   "rupiah",
+   "daya beli"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7291/wamenko-dradjad-ajak-dunia-usaha-tangkap-peluang-pertumbuhan-ekonomi-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pembiayaan-ekraf-diusulkan-masuk-rkp-2027",
+  "category": "Industri",
+  "title": "Pembiayaan Ekraf Diusulkan Masuk [RKP] 2027",
+  "deck": "Kemenko Perekonomian dan Kementerian Ekraf menyusun skema pembiayaan dan hilirisasi industri kreatif berbasis kekayaan intelektual, menyusul Perpres Rindekraf 2026-2045.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "ekonomi kreatif",
+   "Rindekraf",
+   "kekayaan intelektual",
+   "RKP 2027"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
   "category": "Aksi Korporasi",
   "title": "PPRE: Pendapatan 9 Bulan Rp3,33 Triliun, [Naik] 20%",
@@ -35,6 +85,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BREN_E003_437b2344-4360-48a5-a2b5-2a53ecf65bf2-20261208194950.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hipmi-agrinas-kembangkan-6-000-hektare-lahan-pangan",
+  "category": "BUMN",
+  "title": "HIPMI-Agrinas [Kembangkan] 6.000 Hektare Lahan Pangan",
+  "deck": "BPP HIPMI menjalin kemitraan dengan Agrinas Palma Nusantara untuk mengembangkan 6.000 hektare lahan jagung, kedelai, dan ubi kayu, sekaligus merintis hilirisasi bioetanol.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/hipmi-agrinas-kembangkan-6-000-hektare-lahan-pangan.jpg",
+  "imageV": "mxeta8ao",
+  "tags": [
+   "hipmi",
+   "ketahanan pangan",
+   "bioetanol",
+   "agrinas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482602-dorong-ketahanan-pangan-hipmi-siap-garap-lahan-pertanian-bersama-agrinas"
  },
  {
   "slug": "pmthmetd-ii-bina-rp750-m-modal-inti-kurang-rp357-57-miliar",
@@ -932,7 +999,7 @@ var ARTICLES = [
   "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
   "deck": "Kemendag menggelar Indonesia Design Exchange 2026 selama empat hari untuk menjodohkan desainer muda dengan pelaku industri, di tengah ekspor produk kreatif yang disebut mencapai US$5,96 miliar hingga Agustus 2026.",
   "date": "7 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/buruh-pabrik.jpg",
   "tags": [
    "ekonomi kreatif",
    "ekspor",
@@ -1493,7 +1560,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -2592,7 +2659,7 @@ var ARTICLES = [
   "title": "CPOPC Terima [Nigeria], RI Serahkan Keketuaan ke Malaysia",
   "deck": "Pertemuan tingkat menteri CPOPC di Jakarta menerima Nigeria sebagai anggota keenam dan membentuk task force EUDR, sebelum Indonesia menyerahkan keketuaan ke Malaysia untuk 2027.",
   "date": "4 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "CPOPC",
    "sawit",
@@ -3819,7 +3886,7 @@ var ARTICLES = [
   "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
   "deck": "Pemerintah membahas rancangan aturan rinci pembangunan KPBPB Karimun yang ditargetkan jadi acuan izin investasi pada 2027, terintegrasi dengan sistem perizinan online dan tata ruang digital.",
   "date": "3 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "KPBPB Karimun",
    "investasi",
@@ -3851,7 +3918,7 @@ var ARTICLES = [
   "title": "RI Pacu [Aksesi] OECD, Komite Konsumen Berkunjung Desember",
   "deck": "Wamendag bertemu pejabat OECD di Paris membahas proses aksesi Indonesia; tim Komite Kebijakan Konsumen OECD dijadwalkan ke Indonesia pada 8-10 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -4484,7 +4551,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -5062,7 +5129,7 @@ var ARTICLES = [
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
   "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
   "date": "2 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "Indonesia-AS",
    "Perdagangan",
@@ -5227,7 +5294,7 @@ var ARTICLES = [
   "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
   "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
   "date": "2 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "OECD",
    "Perlindungan Konsumen",
@@ -5344,7 +5411,7 @@ var ARTICLES = [
   "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
   "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
   "date": "1 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "Neraca Dagang",
    "Ekspor Impor",
@@ -5360,7 +5427,7 @@ var ARTICLES = [
   "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
   "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
   "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "Inflasi",
    "Bank Indonesia",
@@ -5621,7 +5688,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -5637,7 +5704,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -5653,7 +5720,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/pedagang-bawang.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -5830,7 +5897,7 @@ var ARTICLES = [
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
   "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "bps",
    "neraca-dagang",
@@ -5846,7 +5913,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
   "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "impor",
    "bps",
@@ -5990,7 +6057,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -6006,7 +6073,7 @@ var ARTICLES = [
   "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
   "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
   "date": "1 Desember 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "bps",
    "kereta api",
@@ -6022,7 +6089,7 @@ var ARTICLES = [
   "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
   "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
   "date": "1 Desember 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
+  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
   "tags": [
    "ekspor",
    "bps",
@@ -6038,7 +6105,7 @@ var ARTICLES = [
   "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
   "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
+  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6262,7 +6329,7 @@ var ARTICLES = [
   "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
   "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
   "date": "1 Desember 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
+  "image": "assets/img/pasar-ikan.jpg",
   "tags": [
    "BPS",
    "Transportasi",
@@ -6278,7 +6345,7 @@ var ARTICLES = [
   "title": "Impor RI Oktober Naik [20] Persen, Lampaui Laju Ekspor",
   "deck": "Impor Indonesia Oktober 2026 naik 20,03 persen, lebih cepat dari ekspor yang naik 15,08 persen, sehingga surplus dagang kumulatif Januari-Oktober tertahan di US$12,26 miliar.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pasar-ikan.jpg",
+  "image": "assets/img/jembatan-desa.jpg",
   "tags": [
    "ekspor",
    "impor",
@@ -6436,70 +6503,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481187-dukung-umkm-partai-golkar-sediakan-30-ribu-porsi-makanan-di-puncak-hut-ke-62"
- },
- {
-  "slug": "obligasi-berkelanjutan-vi-inkp-tahap-iv-penawaran-rp1-5-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi Berkelanjutan VI INKP Tahap IV: [Penawaran] Rp1,5 Triliun",
-  "deck": "INKP menawarkan obligasi Rp1,5 triliun, sukuk mudharabah Rp500 miliar, dan obligasi dolar AS US$25 juta tahap baru; masa penawaran 11-14 Desember 2026.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "Obligasi",
-   "Sukuk Mudharabah",
-   "Obligasi USD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_INKP_E019_d83cb235-1ac5-4f25-9329-74d8fda5aca6-20261130213834.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nest-bentuk-jv-swiftlet-life-science-setor-rp1-8-miliar-49",
-  "category": "Aksi Korporasi",
-  "title": "NEST Bentuk [JV] Swiftlet Life Science, Setor Rp1,8 Miliar (49%)",
-  "deck": "PT Esta Indonesia Tbk menyetor Rp1,837 miliar untuk 49% saham di perusahaan patungan baru, PT Swiftlet Life Science Industry, bersama mitra dari luar negeri.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NEST",
-   "joint venture",
-   "walet",
-   "ekspansi bisnis"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_NEST_E019_d8bc47f5-a91f-4bf7-bd8f-0866c970d283-20261130212733.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027",
-  "category": "Energi",
-  "title": "Proyek Gas Mako Bidik Produksi [Perdana] Kuartal IV 2027",
-  "deck": "SKK Migas dan mitra memulai konversi rig menjadi fasilitas produksi gas untuk Lapangan Mako, menyasar produksi perdana kuartal IV 2027 guna memasok listrik Batam.",
-  "date": "30 November 2026",
-  "image": "assets/img/proyek-gas-mako-bidik-produksi-perdana-kuartal-iv-2027.jpg",
-  "imageV": "mx3h3tdd",
-  "tags": [
-   "gas",
-   "Batam",
-   "SKK Migas",
-   "energi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481184-siapkan-pasokan-gas-batam-proyek-lapangan-mako-mulai-konversi-mopu"
- },
- {
-  "slug": "rupslb-gmfi-8-desember-right-issue-22-miliar-saham-diajukan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB GMFI 8 Desember: [Right Issue] 22 Miliar Saham Diajukan",
-  "deck": "GMFI menjadwalkan RUPSLB pada 8 Desember 2026 untuk menyetujui penerbitan maksimal 22,03 miliar saham Seri B baru dengan nilai nominal Rp19 per saham guna mendanai ekspansi usaha.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GMFI",
-   "rights issue",
-   "RUPSLB",
-   "Danantara Asset Management"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_GMFI_E019_12428104-7451-484f-ba8d-b5b0f08eb080-20261130203515.pdf",
-  "sourceLabel": "IDX"
  }
 ];

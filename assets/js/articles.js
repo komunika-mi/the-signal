@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kppu-tetapkan-tujuh-syarat-akuisisi-schroder-oleh-manulife",
+  "category": "Pasar Modal",
+  "title": "KPPU Tetapkan Tujuh [Syarat] Akuisisi Schroder oleh Manulife",
+  "deck": "KPPU mewajibkan Manulife memenuhi tujuh syarat, termasuk transparansi biaya dan kemudahan nasabah pindah manajer investasi, sebelum akuisisi Schroder Indonesia disetujui penuh.",
+  "image": "assets/img/rapat-manajer-investasi.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T09:38:43.299Z",
+  "sourceUrl": "https://kppu.go.id/berita/manulife-setujui-tujuh-persyaratan-kppu-atas-akuisisi-schroder",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "KPPU",
+   "Manulife",
+   "Schroder",
+   "Akuisisi"
+  ],
+  "body": [
+   "PT Manulife Aset Manajemen Indonesia menyetujui tujuh syarat yang diajukan Komisi Pengawas Persaingan Usaha (KPPU) dalam proses penilaian atas rencana pengambilalihan saham PT Schroder Investment Management Indonesia. Persetujuan itu disampaikan dalam sidang Majelis Komisi di Kantor Pusat KPPU, Jakarta, Selasa, 8 Desember 2026, yang dipimpin Anggota KPPU Eugenia Mardanugraha bersama Mohammad Reza. Keputusan ini penting karena menentukan apakah akuisisi besar di industri manajer investasi bisa berjalan tanpa mengurangi pilihan dan perlindungan bagi nasabah.",
+   "Tujuh syarat yang disetujui Manulife antara lain keterbukaan biaya kelola kepada nasabah, penetapan biaya yang wajar, serta kemudahan bagi nasabah untuk berpindah ke manajer investasi lain. Syarat lainnya mencakup kewajiban mengikuti tender secara kompetitif, larangan mendiskriminasi nasabah atau memaksa pembelian produk tambahan sebagai syarat, perlindungan data nasabah yang sensitif, dan kewajiban melaporkan perkembangan secara berkala kepada KPPU.",
+   "Manulife menyatakan akan menjalankan seluruh syarat tersebut sambil mematuhi Undang-Undang Nomor 5 Tahun 1999 tentang larangan praktik monopoli dan persaingan usaha tidak sehat. Dalam sidang itu, Manulife juga diminta menyusun format laporan berkala yang akan memuat nilai dana kelolaan (asset under management), besaran biaya, jumlah nasabah, portofolio produk, kontrak perjanjian, dan indikator kinerja lainnya.",
+   "Majelis Komisi menunda sidang dan menjadwalkan pertemuan lanjutan pada Kamis, 17 Desember 2026, dengan agenda penyampaian format laporan tersebut oleh Manulife. Menurut KPPU, penilaian menyeluruh atas transaksi ini mencakup dampaknya terhadap struktur pasar, perilaku pelaku usaha, dan pilihan konsumen di industri pengelolaan investasi."
+  ],
+  "fotoAdegan": "Financial professionals reviewing blurred investment fund documents at a glass-walled Jakarta office, soft afternoon light",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Yang berubah bukan sekadar lampu hijau untuk akuisisi, tapi KPPU mengikat Manulife dengan tujuh syarat tertulis sebelum transaksi ini dianggap aman bagi persaingan usaha, mulai dari keterbukaan biaya kelola, kemudahan nasabah pindah ke manajer investasi lain, sampai larangan memaksa nasabah membeli produk tambahan sebagai syarat. Pihak yang kena dampak langsung adalah nasabah reksa dana dan produk investasi yang dikelola Schroder maupun Manulife, serta manajer investasi pesaing yang ikut bersaing dalam tender pengelolaan dana. Pola ini menunjukkan KPPU mulai memakai persetujuan bersyarat, bukan cuma setuju atau tolak, untuk akuisisi di industri keuangan, mirip cara otoritas persaingan usaha menangani merger besar di sektor lain. Yang akan menentukan apakah syarat ini benar-benar ditegakkan atau cuma formalitas adalah format laporan berkala yang wajib disampaikan Manulife pada sidang lanjutan 17 Desember 2026, serta isi laporan itu soal nilai dana kelolaan, besaran biaya, dan jumlah nasabah."
+ },
+ {
+  "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
+  "category": "UMKM",
+  "title": "DPR Sahkan [UU Kadin], Dorong UMKM Naik Kelas",
+  "deck": "DPR resmi mengesahkan UU Kadin 2026 yang memberi Kadin kewenangan membina 65 juta UMKM agar naik kelas dan masuk rantai pasok usaha nasional.",
+  "image": "assets/img/dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas.jpg",
+  "date": "8 Desember 2026",
+  "isoDate": "2026-12-08T15:41:54+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482552-uu-kadin-disahkan-fokus-perkuat-umkm-dan-perluas-lapangan-kerja",
+  "tags": [
+   "UU Kadin",
+   "UMKM",
+   "DPR RI",
+   "Kadin"
+  ],
+  "body": [
+   "DPR RI resmi mengesahkan Undang-Undang Kadin 2026 dalam rapat paripurna di Jakarta, Selasa (8/12). Aturan ini penting karena untuk pertama kalinya memberi Kamar Dagang dan Industri Indonesia kewenangan hukum formal untuk membina dan mendampingi pelaku usaha kecil, sebuah fungsi yang selama ini berjalan tanpa payung aturan yang jelas.",
+   "Ketua Umum Kadin Indonesia, Anindya Bakrie, menyebut undang-undang ini memuat tiga esensi utama. Pertama, penguatan UMKM yang jumlahnya mencapai 65 juta pelaku usaha dan menurutnya banyak belum tersentuh program pembinaan. \"Dalam undang-undang ini Kadin diberikan fungsi pembinaan dan pendampingan kepada UMKM yang jumlahnya sangat banyak. Kami tidak memungut biaya untuk pendaftarannya, tapi kami tetap ingin mereka naik kelas dan masuk ke dalam rantai pasok dunia usaha di Indonesia,\" ujar Anindya.",
+   "Dua poin lain yang disoroti Anindya adalah penciptaan lapangan kerja lewat peningkatan kapasitas sumber daya manusia agar sesuai kebutuhan zaman, serta dukungan agar produk lokal bisa menembus pasar global. Kadin berharap langkah ini pada akhirnya mendongkrak nilai perdagangan, menjaga stabilitas rupiah, dan menarik lebih banyak investasi ke dalam negeri.",
+   "Pengesahan ini berlangsung dalam Rapat Paripurna Ke-14 DPR RI Masa Persidangan II Tahun Sidang 2026-2027, setelah Ketua Komisi VI DPR RI Anggia Ermarini menyampaikan laporan hasil pembahasan tingkat pertama bersama pemerintah. Anggia menyebut penyusunan aturan ini melalui proses panitia kerja serta konsultasi publik yang melibatkan akademisi dan praktisi. Sebelumnya, seluruh fraksi di Komisi VI bersama pemerintah telah menyepakati RUU ini dalam rapat kerja pada 26 November 2026 sebelum dibawa ke rapat paripurna."
+  ],
+  "fotoAdegan": "Small traders arranging handmade crafts and snacks on simple wooden stalls at a crowded Indonesian neighborhood market, early morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/08/6b17c1eb7764f-ketua-umum-kamar-dagang-dan-industri-kadin-indonesia-anindya-bakrie_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah status hukum Kadin: organisasi ini kini resmi diberi fungsi pembinaan dan pendampingan terhadap 65 juta pelaku UMKM di Indonesia, dengan pendaftaran tanpa biaya. Pihak yang langsung terdampak adalah pelaku UMKM itu sendiri, karena mereka yang jadi sasaran program naik kelas dan masuk rantai pasok usaha yang lebih besar. Arah yang terlihat adalah pelembagaan Kadin sebagai mitra resmi negara dalam pembinaan usaha kecil, bukan sekadar perkumpulan pengusaha seperti sebelumnya, sejalan dengan tiga fokus UU ini yaitu SDM, UMKM, dan produk lokal ke pasar global. Yang akan menentukan apakah pelembagaan ini benar berjalan di lapangan atau berhenti di atas kertas adalah aturan turunan yang mengatur mekanisme pembinaan, sumber pendanaan, dan batas kewenangan Kadin atas UMKM, yang belum dijabarkan dalam pengesahan kali ini.",
+  "imageV": "mxeij76u"
+ },
+ {
   "slug": "sanksi-ojk-ltls-rp25-juta-denda-transaksi-afiliasi-telat-lapor",
   "category": "Aksi Korporasi",
   "title": "Sanksi OJK LTLS Rp25 Juta: [Denda] Transaksi Afiliasi Telat Lapor",
@@ -359,7 +413,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di balik angka utama 119,7 itu adalah pergerakan berlawanan arah antara dua komponennya: penilaian masyarakat atas kondisi ekonomi hari ini sedikit menguat, sementara harapan mereka soal enam bulan ke depan sedikit mengendur. Ini relevan bagi siapa saja yang mengikuti arah belanja rumah tangga, karena survei semacam ini biasa dipakai sebagai sinyal dini sebelum data konsumsi resmi keluar. Ada dua kemungkinan arah dari sini: bisa jadi optimisme masyarakat mulai bergeser dari sekadar berharap ke mulai merasakan kondisi yang membaik, atau sebaliknya pelemahan ekspektasi ini adalah awal dari pengetatan keyakinan yang baru akan terlihat jelas belakangan. Yang akan menentukan mana yang lebih tepat adalah hasil Survei Konsumen Bank Indonesia untuk Desember 2026, yang biasanya dirilis pada awal bulan berikutnya.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "public-expose-sstm-16-des-laba-bersih-2026-diproyeksi-rp16-88-m",
@@ -158242,7 +158296,7 @@ var ARTICLES = [
   "category": "Pasar Modal",
   "title": "Harga Emas Antam Hari Ini [Turun] Rp27.000 per Gram",
   "deck": "Harga jual emas batangan Antam turun ke Rp2.723.000 per gram pada 27 Agustus 2026, harga buyback ikut melemah ke Rp2.583.000 per gram.",
-  "image": "assets/img/rapat-manajer-investasi.jpg",
+  "image": "assets/img/grafik-dinding-kantor.jpg",
   "date": "27 Agustus 2026",
   "isoDate": "2026-08-27T10:40:57+07:00",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/462860-harga-emas-antam-hari-ini-27-agustus-2026-merosot-rp27000-buyback-ikut-turun",
@@ -159492,7 +159546,7 @@ var ARTICLES = [
   "category": "Pasar Modal",
   "title": "IHSG Tembus 6.500, Langsung [Ambruk] 1% dalam 4 Menit",
   "deck": "IHSG dibuka menguat tipis ke 6.507, namun anjlok 1,05% hanya empat menit kemudian di tengah mayoritas saham yang melemah.",
-  "image": "assets/img/grafik-dinding-kantor.jpg",
+  "image": "assets/img/trader-dua-layar.jpg",
   "date": "26 Agustus 2026",
   "isoDate": "2026-08-26T11:02:51+07:00",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/462591-ihsg-kembali-ke-6500-tapi-langsung-ambruk-1-di-awal-perdagangan",
@@ -159624,7 +159678,7 @@ var ARTICLES = [
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Turun] Rp18.000 ke Rp2.750.000/Gram",
   "deck": "Harga emas batangan Antam turun Rp18.000 menjadi Rp2.750.000 per gram, sementara harga buyback ikut melemah ke Rp2.610.000 per gram.",
-  "image": "assets/img/trader-dua-layar.jpg",
+  "image": "assets/img/kelas-investor.jpg",
   "date": "26 Agustus 2026",
   "isoDate": "2026-08-26T09:24:32+07:00",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/462577-harga-emas-antam-hari-ini-26-agustus-2026-terpantau-turun-rp18000-jadi-rp2750000-per-gram",

@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-tetapkan-tujuh-syarat-akuisisi-schroder-oleh-manulife",
+  "category": "Pasar Modal",
+  "title": "KPPU Tetapkan Tujuh [Syarat] Akuisisi Schroder oleh Manulife",
+  "deck": "KPPU mewajibkan Manulife memenuhi tujuh syarat, termasuk transparansi biaya dan kemudahan nasabah pindah manajer investasi, sebelum akuisisi Schroder Indonesia disetujui penuh.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/rapat-manajer-investasi.jpg",
+  "tags": [
+   "KPPU",
+   "Manulife",
+   "Schroder",
+   "Akuisisi"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/manulife-setujui-tujuh-persyaratan-kppu-atas-akuisisi-schroder",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
+  "category": "UMKM",
+  "title": "DPR Sahkan [UU Kadin], Dorong UMKM Naik Kelas",
+  "deck": "DPR resmi mengesahkan UU Kadin 2026 yang memberi Kadin kewenangan membina 65 juta UMKM agar naik kelas dan masuk rantai pasok usaha nasional.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas.jpg",
+  "imageV": "mxeij76u",
+  "tags": [
+   "UU Kadin",
+   "UMKM",
+   "DPR RI",
+   "Kadin"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482552-uu-kadin-disahkan-fokus-perkuat-umkm-dan-perluas-lapangan-kerja"
+ },
+ {
   "slug": "sanksi-ojk-ltls-rp25-juta-denda-transaksi-afiliasi-telat-lapor",
   "category": "Aksi Korporasi",
   "title": "Sanksi OJK LTLS Rp25 Juta: [Denda] Transaksi Afiliasi Telat Lapor",
@@ -6472,38 +6505,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb-20261130164954.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "delisting-edge-1-desember-go-private-disetujui-bei",
-  "category": "Aksi Korporasi",
-  "title": "Delisting EDGE 1 Desember: [Go Private] Disetujui BEI",
-  "deck": "BEI resmi menghapus pencatatan saham EDGE efektif 1 Desember 2026, menyusul proses voluntary delisting dan go private PT Indointernet Tbk.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EDGE",
-   "delisting",
-   "go private",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_EDGE_B006_429ea6c3-57c0-4bac-a616-b9845348de34-20261130164831.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-rlco-laba-9m-2026-naik-19-1-garap-fish-maw",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose RLCO: Laba 9M Naik 19,1% Meski [Rugi Kurs] Rp6,2 M",
-  "deck": "Public expose 3 Desember dihadiri 17 investor. RLCO ungkap laba 9M-2026 naik 19,1% meski ada rugi selisih kurs Rp6,20 miliar, dan direksi pastikan status HSC tak ganggu kinerja.",
-  "date": "30 November 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RLCO",
-   "Public Expose",
-   "RHBN",
-   "HSC"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_RLCO_E003_caeec45c-7546-46aa-9f6e-4b7ed70f37c8-20261130162835.pdf",
   "sourceLabel": "IDX"
  }
 ];

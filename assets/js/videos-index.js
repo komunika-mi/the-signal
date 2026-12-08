@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "taOtQ5m4dNg",
+  "title": "Bapisus Kunjungi Koperasi Merah Putih di Boyolali",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Kepala Bapisus Aris Marsudiyanto mengunjungi Koperasi Desa Merah Putih di Boyolali dan mendorong manajer koperasi memperbaiki kinerja, di tengah lebih dari 30 ribu koperasi serupa yang kini beroperasi di berbagai daerah.",
+  "takeaway": "Perkembangan ribuan koperasi desa ini penting bagi pembaca karena menyangkut penguatan ekonomi berbasis desa dan akses permodalan bagi pelaku usaha kecil."
+ },
+ {
+  "id": "FqC6z6B2F90",
+  "title": "Wamenperin Tinjau Produk UMKM Lokal di Kulon Progo",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri UMKM Helvi Moraza meninjau produk pelaku UMKM di Pusat Layanan Usaha, Kulon Progo, Yogyakarta, dalam kunjungan kerja pada Juli 2026.",
+  "takeaway": "Kunjungan ini relevan bagi pembaca karena menyoroti upaya pemerintah memperluas akses pasar dan daya saing produk UMKM di daerah."
+ },
+ {
   "id": "U9PhS-C-ysw",
   "title": "DPR Sahkan UU Kadin, Perluas Akses Pasar UMKM",
   "category": "UMKM",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "BP Batam bersama Citramas Group memulai pembangunan fasilitas Sea Water Reverse Osmosis di Kabil senilai Rp600 miliar untuk menopang pasokan air bagi kawasan industri dan data center di Batam.",
   "takeaway": "Proyek ini relevan bagi pembaca karena menunjukkan arah investasi infrastruktur yang menopang pertumbuhan industri data center di Batam."
- },
- {
-  "id": "YBbQuAIs-WI",
-  "title": "YIA Gelar Pertemuan dengan 33 Maskapai Asing demi Konektivitas Global",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Bandara Internasional Yogyakarta menggelar pertemuan dengan 33 perwakilan maskapai asing pada 25-27 November 2026 untuk memperluas konektivitas penerbangan internasional.",
-  "takeaway": "Pertemuan ini penting bagi pembaca karena berpotensi membuka rute penerbangan baru yang mendorong sektor pariwisata dan bisnis penerbangan di Yogyakarta."
- },
- {
-  "id": "gnQyxK2QB-o",
-  "title": "Presiden Prabowo Minta Konglomerat Bawa Pulang Kekayaan ke RI",
-  "category": "Bisnis",
-  "program": "AKIS tvOne",
-  "summary": "Presiden Prabowo Subianto meminta para pemilik korporasi dan konglomerat membawa pulang kekayaan mereka dari luar negeri serta ikut membangun perekonomian dalam negeri.",
-  "takeaway": "Seruan repatriasi kekayaan dan investasi domestik ini penting bagi pembaca ekonomi karena menyangkut arah kebijakan terhadap pelaku usaha besar dan aliran modal nasional."
  }
 ];

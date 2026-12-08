@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "taOtQ5m4dNg",
+  "title": "Bapisus Kunjungi Koperasi Merah Putih di Boyolali",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Kepala Bapisus Aris Marsudiyanto mengunjungi Koperasi Desa Merah Putih di Boyolali dan mendorong manajer koperasi memperbaiki kinerja, di tengah lebih dari 30 ribu koperasi serupa yang kini beroperasi di berbagai daerah.",
+  "takeaway": "Perkembangan ribuan koperasi desa ini penting bagi pembaca karena menyangkut penguatan ekonomi berbasis desa dan akses permodalan bagi pelaku usaha kecil.",
+  "terbit": "2026-12-08T09:14:39+00:00"
+ },
+ {
+  "id": "FqC6z6B2F90",
+  "title": "Wamenperin Tinjau Produk UMKM Lokal di Kulon Progo",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri UMKM Helvi Moraza meninjau produk pelaku UMKM di Pusat Layanan Usaha, Kulon Progo, Yogyakarta, dalam kunjungan kerja pada Juli 2026.",
+  "takeaway": "Kunjungan ini relevan bagi pembaca karena menyoroti upaya pemerintah memperluas akses pasar dan daya saing produk UMKM di daerah.",
+  "terbit": "2026-12-08T09:13:19+00:00"
+ },
+ {
   "id": "U9PhS-C-ysw",
   "title": "DPR Sahkan UU Kadin, Perluas Akses Pasar UMKM",
   "category": "UMKM",

@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
+  "category": "Aksi Korporasi",
+  "title": "PGEO Teken HoA Lintasarta: [Kaji] Data Center Panas Bumi 5 MW",
+  "deck": "PGEO dan Lintasarta menandatangani Head of Agreement untuk mengkaji pengembangan pusat data berbasis panas bumi, dimulai dari kebutuhan daya 5 MW.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGEO",
+   "panas bumi",
+   "data center",
+   "Lintasarta"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PGEO_E019_e5884db4-eeed-4121-983f-381c3de58688-20261209113032.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mknt-konfirmasi-kekeliruan-lk-2023-2026-revisi-terbit-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Konfirmasi Kekeliruan LK 2023-2026, [Revisi] Terbit 9 Desember",
+  "deck": "PT Remitra Global International (MKNT) mengonfirmasi ke BEI sejumlah kekeliruan pencatatan di laporan keuangan 2023 hingga 2026, termasuk salah saji laba pelepasan anak usaha.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "Remitra Global International",
+   "Laporan Keuangan",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150-20261209110827.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-towr-rp7-81-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen TOWR Rp7,81/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "TOWR membagi dividen tunai Rp7,81 per saham untuk tahun buku 2025, memicu penyesuaian rasio dan harga pelaksanaan Waran Terstruktur DR yang diterbitkan RHB Sekuritas Indonesia.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "TOWR",
+   "Waran Terstruktur",
+   "Dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DR_E019_e3b53aec-0cbc-437a-84bb-a4e219a039e1-20261209110610.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
   "category": "Makroekonomi",
   "title": "Penjualan Eceran November [Diprakirakan] Tumbuh 1,2 Persen",
@@ -19,6 +67,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826826.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "mora-siapkan-dana-pelunasan-sukuk-rp267-28-miliar-jatuh-tempo-2027",
+  "category": "Aksi Korporasi",
+  "title": "MORA Siapkan Dana Pelunasan [Sukuk] Rp267,28 Miliar, Jatuh Tempo 2027",
+  "deck": "MORA memastikan dana Rp267,28 miliar untuk melunasi pokok Sukuk Ijarah Berkelanjutan II Tahap II Seri A sudah siap sebelum jatuh tempo 16 Januari 2027.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MORA",
+   "Sukuk",
+   "Obligasi",
+   "Pelunasan Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E019_3d97c02f-a29c-4c51-a063-72c65788792c-20261209095512.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "harga-emas-antam-turun-lagi-ke-rp2-510-000-gram",
@@ -6440,70 +6504,6 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PICO_E023A_25e52c09-57aa-43e0-bd01-e00304158e67-20261201111013.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cuan-jawab-bursa-volatilitas-saham-tanpa-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "CUAN Jawab Bursa: [Volatilitas] Saham Tanpa Informasi Material Baru",
-  "deck": "CUAN menegaskan tak ada fakta material baru yang menjelaskan gejolak harga sahamnya, menjawab surat permintaan penjelasan BEI tertanggal 24 November 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CUAN",
-   "Petrindo Jaya Kreasi",
-   "Volatilitas Saham",
-   "Permintaan Penjelasan Bursa"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E023A_4c9b6862-1902-4ce1-972a-483471f26a79-20261201104034.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "byan-komisaris-independen-nurfaizi-suwandi-mundur-29-november",
-  "category": "Aksi Korporasi",
-  "title": "BYAN: Komisaris Independen Nurfaizi Suwandi [Mundur] 29 November",
-  "deck": "Nurfaizi Suwandi mengajukan surat pengunduran diri dari jabatan Komisaris Independen Bayan Resources tertanggal 29 November 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "Bayan Resources",
-   "Komisaris Independen",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BYAN_E019_cd3f0347-cecd-44fc-963d-5957b40691ea-20261201095822.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smra-kurangi-modal-3-anak-usaha-transaksi-afiliasi-rp31-m",
-  "category": "Aksi Korporasi",
-  "title": "SMRA Kurangi Modal 3 Anak Usaha [Transaksi Afiliasi] Rp31 M",
-  "deck": "Tiga anak usaha SMRA, dua di antaranya patungan dengan Sumitomo Forestry, memangkas modal disetor senilai total Rp31 miliar yang disetujui akhir November 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMRA",
-   "transaksi afiliasi",
-   "pengurangan modal",
-   "Summarecon"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_SMRA_E019_895329d0-6a82-4674-a341-1161bbca1f93-20261201095740.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inds-transaksi-afiliasi-sewa-7-forklift-listrik-rp1-2-m-tahun",
-  "category": "Aksi Korporasi",
-  "title": "INDS: [Transaksi Afiliasi] Sewa 7 Forklift Listrik Rp1,2 M/Tahun",
-  "deck": "Anak usaha INDS, PT Sinar Indra Nusajaya, menyewa 7 unit forklift listrik dari PT Bagaskoro Mega Langgeng senilai Rp1,2 miliar per tahun, mulai 1 Desember 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INDS",
-   "transaksi afiliasi",
-   "Indospring",
-   "sewa forklift"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_INDS_E025A_6c2ce110-158a-4a74-bb69-e329c0018cad-20261201095643.pdf",
   "sourceLabel": "IDX"
  }
 ];

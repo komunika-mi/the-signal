@@ -3,6 +3,119 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
+  "category": "Aksi Korporasi",
+  "title": "PGEO Teken HoA Lintasarta: [Kaji] Data Center Panas Bumi 5 MW",
+  "deck": "PGEO dan Lintasarta menandatangani Head of Agreement untuk mengkaji pengembangan pusat data berbasis panas bumi, dimulai dari kebutuhan daya 5 MW.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T11:30:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PGEO_E019_e5884db4-eeed-4121-983f-381c3de58688-20261209113032.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGEO",
+  "tags": [
+   "PGEO",
+   "panas bumi",
+   "data center",
+   "Lintasarta"
+  ],
+  "body": [
+   "PT Pertamina Geothermal Energy Tbk (PGEO) menandatangani Head of Agreement (HoA) dengan PT Aplikanusa Lintasarta pada 8 Desember 2026 di Jakarta Pusat. Kesepakatan ini menjadi dasar bagi kedua perusahaan untuk mengkaji bersama pembangunan pusat data berdaulat (sovereign data center) yang dipasok listrik dari panas bumi, di wilayah kerja panas bumi milik PGEO. Penandatanganan dilakukan oleh Direktur Utama PGEO Ahmad Yani dan Presiden Direktur sekaligus CEO Lintasarta Armand Hermawan, disaksikan jajaran direksi Pertamina, Lintasarta, dan PGEO.",
+   "Menurut Direktur Eksplorasi dan Pengembangan PGEO Edwil Suzandi, pengembangan akan dilakukan bertahap dengan kebutuhan daya awal sekitar 5 megawatt, sebelum dipertimbangkan untuk diperluas ke skala yang lebih besar. Studi kelayakan ditargetkan rampung dalam satu tahun ke depan dan akan mencakup aspek teknis, regulasi, potensi pelanggan, komersial dan finansial, keselamatan dan lingkungan, risiko, hingga skema kerja sama. PGEO bertugas mengkaji sisi penyediaan energi dan fasilitas pendukung, sementara Lintasarta mengkaji desain pusat data, jaringan, operasional, dan sisi komersialisasinya. HoA ini merupakan tindak lanjut dari nota kesepahaman kedua perusahaan yang diteken pada Merdeka AI Summit, 11 November 2026.",
+   "Dokumen ini juga menyebut konteks pasar: kapasitas pusat data nasional diproyeksikan naik dari sekitar 520 MW pada 2025 menjadi 1,8 gigawatt pada 2030 seiring pertumbuhan kebutuhan komputasi awan dan kecerdasan buatan. PGEO saat ini mengelola 15 wilayah kerja panas bumi dengan total kapasitas terpasang 1.986,7 MW, di mana 727 MW dioperasikan langsung oleh perusahaan dan sisanya melalui skema kontrak operasi bersama."
+  ],
+  "fotoAdegan": "Steam rising from geothermal cooling towers at a highland power plant surrounded by misty forest, early morning light",
+  "takeaway": "Laporan ini netral bagi kinerja PGEO untuk saat ini, karena Head of Agreement baru mengikat kedua pihak untuk melakukan kajian bersama, belum ada nilai investasi, target pendapatan, atau kontrak komersial yang mengikat secara hukum. Belum ada pos keuangan yang langsung tersentuh, tetapi kalau studi ini berlanjut ke kerja sama komersial, yang perlu dicermati nanti adalah kebutuhan belanja modal untuk infrastruktur penyaluran listrik serta potensi pendapatan baru dari penjualan listrik ke luar jaringan publik, yang bisa menambah arus kas masuk perusahaan jika terwujud. Yang perlu dipantau selanjutnya adalah hasil studi kelayakan yang ditargetkan rampung dalam satu tahun ke depan, serta apakah kajian ini berlanjut ke perjanjian kerja sama komersial yang mengikat dengan nilai transaksi yang jelas.",
+  "sentimen": "netral",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting"
+ },
+ {
+  "slug": "mknt-konfirmasi-kekeliruan-lk-2023-2026-revisi-terbit-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Konfirmasi Kekeliruan LK 2023-2026, [Revisi] Terbit 9 Desember",
+  "deck": "PT Remitra Global International (MKNT) mengonfirmasi ke BEI sejumlah kekeliruan pencatatan di laporan keuangan 2023 hingga 2026, termasuk salah saji laba pelepasan anak usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T11:08:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150-20261209110827.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "Remitra Global International",
+   "Laporan Keuangan",
+   "BEI"
+  ],
+  "body": [
+   "PT Remitra Global International Tbk (MKNT), emiten yang sebelumnya bernama PT Mitra Komunikasi Nusantara Tbk, menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas permintaan penjelasan lanjutan BEI bernomor S-15079/BEI.PP1/12-2026 tertanggal 7 Desember 2026, yang diterima perseroan sehari sesudahnya. Surat tanggapan yang ditandatangani Direktur Utama Santoso Widjojo pada 9 Desember 2026 ini menjawab 11 pertanyaan BEI, dengan rincian paling tebal pada butir pertama yang memuat sepuluh temuan kekeliruan spesifik di laporan keuangan perseroan sepanjang periode 2023 hingga 2026.",
+   "Dari sepuluh temuan itu, beberapa bersifat kesalahan penulisan angka. Di laporan keuangan auditan 30 Juni 2026, saldo kas dan bank di Catatan 5 tertulis Rp22.114.324.814, lebih tinggi sekitar Rp210 juta dari angka di laporan posisi keuangan. Perseroan memastikan angka yang benar adalah Rp22.114.114.814, sementara saldo riil Bank UOB per rekening koran pada tanggal itu hanya Rp6.598.863. Catatan yang sama juga salah menyebut objek pengalihan saham senilai Rp500 juta kepada Oditya Nurwendo Reksoprabowo pada 13 Maret 2026, yang seharusnya adalah saham PT Mitra Bintang Sejahtera Trading (MBST), bukan saham MKNT sendiri. Perseroan juga mengakui dua nama mitra bisnis ditulis tidak konsisten, yakni yang benar adalah PT Mantra Capital Persadan dan PT Bintang Tangguh Pratama.",
+   "Perseroan turut mengonfirmasi kekeliruan yang lebih berarti bagi pembacaan laba rugi. Catatan 19c laporan 30 Juni 2026 sempat menyebut entitas anak merugi sebelum pajak Rp5,11 miliar, padahal yang benar adalah laba sebelum pajak Rp5.109.841.845, dengan kontribusi CBS sebesar Rp4,93 miliar dan RUM Rp179,93 juta, sementara perseroan induk sendiri tetap merugi Rp9,63 miliar sebelum pajak. Untuk laporan keuangan 31 Desember 2024, kesalahannya justru berbalik arah: pelepasan PT Graha Planet Nusantara dalam laporan 2023 dan 2024 dicatat sebagai rugi, padahal transaksi itu sebenarnya menghasilkan laba Rp1.744.029.814, sesuai tabel pelepasan dan Catatan 27 laporan 2023. Perseroan juga mengakui belum lengkap mengungkapkan perpanjangan jangka waktu pinjaman HBEH dan MCP serta gadai saham CBS di Catatan 17, dan belum memperbarui rujukan fasilitas kredit CBS yang sebenarnya telah diubah lewat SPPK 28 Juli 2026 dan addendum 19 Agustus 2026. Seluruh koreksi ini dijadwalkan disajikan dalam revisi laporan keuangan yang terbit 9 Desember 2026."
+  ],
+  "fotoAdegan": "Office archive room with rows of binders and filing cabinets under fluorescent light in a Jakarta building",
+  "takeaway": "Laporan ini kami nilai negatif bagi emiten, karena bukan satu revisi melainkan konfirmasi sepuluh titik kekeliruan yang tersebar di laporan keuangan empat periode berbeda, yakni 2023, 2024, Maret 2026, dan Juni 2026, menambah daftar koreksi yang pekan ini saja sudah terjadi dua kali untuk laporan kuartal yang sama. Kekeliruan ini menyentuh pos-pos inti yang dipakai investor menilai kesehatan perusahaan, yaitu saldo kas dan bank, laba rugi entitas anak sebelum pajak, dan nilai pelepasan anak usaha, sebab angka-angka itu jadi dasar menghitung ekuitas serta laba bersih yang bisa dibagi ke pemegang saham. Yang perlu dipantau berikutnya adalah apakah revisi laporan keuangan yang dijadwalkan terbit pada 9 Desember 2026 benar-benar konsisten dengan sepuluh koreksi ini, serta bagaimana auditor independen menilai ulang keandalan pencatatan perseroan setelah rangkaian kekeliruan berulang ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Revisi laporan keuangan terkoreksi dijadwalkan terbit"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-towr-rp7-81-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen TOWR Rp7,81/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "TOWR membagi dividen tunai Rp7,81 per saham untuk tahun buku 2025, memicu penyesuaian rasio dan harga pelaksanaan Waran Terstruktur DR yang diterbitkan RHB Sekuritas Indonesia.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T11:06:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DR_E019_e3b53aec-0cbc-437a-84bb-a4e219a039e1-20261209110610.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "TOWR",
+   "Waran Terstruktur",
+   "Dividen"
+  ],
+  "body": [
+   "RHB Sekuritas Indonesia, penerbit waran dengan kode DR, mengumumkan penyesuaian syarat dan ketentuan Waran Terstruktur dengan saham acuan PT Sarana Menara Nusantara Tbk (TOWR). Penyesuaian ini menyusul keterbukaan informasi TOWR pada 8 Desember 2026 soal rencana pembagian dividen tunai tahun buku 2025 senilai total Rp449.757.287.668, atau setara Rp7,81 per saham. Keputusan ini sudah disetujui direksi dan dewan komisaris TOWR pada tanggal yang sama, yang juga menjadi tanggal efektif pembagian dividen.",
+   "Jadwalnya, saham TOWR akan cum dividen di pasar reguler dan negosiasi pada 16 Desember 2026, lalu masuk ex dividen sehari setelahnya pada 17 Desember. Untuk pasar tunai, cum dividen jatuh pada 18 Desember dan ex dividen pada 21 Desember. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 18 Desember 2026 pukul 16.00 WIB adalah yang berhak menerima dividen ini, dengan pembayaran paling lambat dilakukan 23 Desember 2026.",
+   "Karena dividen tunai mengurangi nilai saham TOWR sebesar nominal yang dibagikan, RHB Sekuritas akan menyesuaikan rasio pelaksanaan dan harga pelaksanaan Waran Terstruktur DR memakai formula baku yang sudah ditetapkan sejak penerbitan, mengacu pada harga penutupan TOWR di hari bursa terakhir saat diperdagangkan cum-entitlement dikurangi nilai dividen per saham. Dokumen ini juga menyebut bahwa RHB Sekuritas, selaku penerbit, berhak untuk tidak melakukan penyesuaian apabila dianggap tidak tepat, tanpa kewajiban apa pun kepada pemegang waran."
+  ],
+  "fotoAdegan": "Telecom tower technicians in safety harnesses inspecting antenna equipment atop a tall steel tower at sunrise.",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia selaku penerbit waran, karena penyesuaian rasio dan harga pelaksanaan semata mengikuti formula baku di prospektus akibat aksi korporasi TOWR, bukan keputusan bisnis RHB sendiri. Yang tersentuh di sini bukan pos keuangan RHB, melainkan nilai turunan waran, yaitu rasio pelaksanaan (berapa banyak saham TOWR yang didapat per waran) dan harga pelaksanaan (harga beli saham TOWR lewat waran itu), yang keduanya otomatis menyusut mengikuti besaran dividen yang dibagikan TOWR. Yang perlu dipantau berikutnya adalah harga penutupan TOWR pada hari bursa terakhir sebelum cum dividen 16 Desember 2026, karena harga itu jadi dasar hitung formula penyesuaian, serta tanggal pembayaran dividen TOWR pada 23 Desember 2026 yang menandai selesainya seluruh proses ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Tanggal efektif dividen TOWR"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Cum dividen TOWR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Ex dividen TOWR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Cum dividen pasar tunai, recording date DPS pukul 16.00"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Ex dividen TOWR di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas akhir pembayaran dividen TOWR"
+   }
+  ]
+ },
+ {
   "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
   "category": "Makroekonomi",
   "title": "Penjualan Eceran November [Diprakirakan] Tumbuh 1,2 Persen",
@@ -29,6 +142,40 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: perkiraan pertumbuhan penjualan eceran justru sedikit melambat dibanding bulan sebelumnya, dari 1,5 persen menjadi 1,2 persen secara tahunan, sementara ekspektasi pedagang terhadap kenaikan harga untuk Januari 2027 melonjak dari indeks 165 ke 178,3, lalu diperkirakan turun lagi ke 167,7 pada April 2027. Data ini terutama menyasar pedagang eceran yang menyusun strategi stok dan harga, serta jadi bahan pemantauan Bank Indonesia untuk menjaga kestabilan harga menjelang pergantian tahun. Pola kenaikan ekspektasi harga yang tajam untuk Januari lalu mereda lagi di April mengarah ke dugaan bahwa lonjakan itu bersifat musiman, terkait masa libur akhir tahun dan tahun baru, bukan tanda tekanan harga yang menetap. Yang akan memastikan dugaan ini adalah realisasi penjualan eceran dan data harga untuk Desember 2026 dan Januari 2027 yang akan dirilis Bank Indonesia pada bulan-bulan mendatang; kalau kenaikan harga Januari benar terjadi lalu mereda seperti diperkirakan, pola musiman itu terkonfirmasi.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "mora-siapkan-dana-pelunasan-sukuk-rp267-28-miliar-jatuh-tempo-2027",
+  "category": "Aksi Korporasi",
+  "title": "MORA Siapkan Dana Pelunasan [Sukuk] Rp267,28 Miliar, Jatuh Tempo 2027",
+  "deck": "MORA memastikan dana Rp267,28 miliar untuk melunasi pokok Sukuk Ijarah Berkelanjutan II Tahap II Seri A sudah siap sebelum jatuh tempo 16 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T09:55:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E019_3d97c02f-a29c-4c51-a063-72c65788792c-20261209095512.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MORA",
+  "tags": [
+   "MORA",
+   "Sukuk",
+   "Obligasi",
+   "Pelunasan Utang"
+  ],
+  "body": [
+   "PT Ekamas Mora Republik Tbk (MORA) menyatakan telah menyiapkan dana sebesar Rp267,28 miliar untuk melunasi pokok Sukuk Ijarah Berkelanjutan II Moratelindo Tahap II Tahun 2024 Seri A, yang jatuh tempo pada 16 Januari 2027. Dana tersebut akan tersedia di rekening Kustodian Sentral Efek Indonesia (KSEI) paling lambat sebelum tanggal jatuh tempo itu.",
+   "Keterbukaan informasi ini disampaikan perusahaan telekomunikasi tersebut lewat surat bertanggal 7 Desember 2026 yang ditujukan kepada Bursa Efek Indonesia dan PT Bank KB Indonesia Tbk selaku wali amanat sukuk, merujuk pada Peraturan IDX I-E angka IV.2.11 dan Pasal 6.3.20 Perjanjian Perwaliamanatan Sukuk Ijarah Berkelanjutan II Moratelindo Tahap II 2024. Surat itu ditandatangani oleh Resi Yuki Bramani, Direktur dan Sekretaris Perusahaan MORA. Perusahaan menyatakan kesiapan dana ini tidak membawa dampak negatif terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya.",
+   "MORA juga menyebut akan menyampaikan keterbukaan informasi lanjutan setelah pelunasan pokok sukuk benar-benar dilakukan, sesuai Peraturan OJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material. Laporan kali ini disampaikan menggunakan formulir E019 karena formulir E029 belum tersedia pada saat pelaporan dibuat."
+  ],
+  "fotoAdegan": "Technicians climbing a telecommunications tower to check fiber optic cable connections under a clear sky",
+  "takeaway": "Laporan ini condong positif bagi MORA karena menunjukkan perusahaan punya likuiditas yang cukup untuk melunasi utang sukuk senilai Rp267,28 miliar tepat waktu, tanpa perlu menerbitkan utang baru atau menunda pembayaran. Pos yang tersentuh adalah arus kas dan beban bunga: dana sebesar itu akan keluar dari kas perusahaan untuk membayar pokok utang, tetapi begitu lunas, beban bunga sukuk ini akan hilang dari laporan keuangan berikutnya sehingga bisa sedikit membantu laba bersih ke depan. Yang perlu dipantau selanjutnya adalah realisasi pembayaran sebelum atau pada tanggal jatuh tempo 16 Januari 2027, serta keterbukaan informasi lanjutan yang wajib disampaikan MORA begitu pelunasan itu selesai dilakukan.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Kesiapan Dana Pelunasan Pokok Sukuk Ijarah Berkelanjutan II Moratelindo Tahap II Tahun 2024 Seri A",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-16",
+    "acara": "Jatuh tempo pelunasan pokok Sukuk Ijarah Berkelanjutan II Tahap II Seri A"
+   }
+  ]
  },
  {
   "slug": "harga-emas-antam-turun-lagi-ke-rp2-510-000-gram",

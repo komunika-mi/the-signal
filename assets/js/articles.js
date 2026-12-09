@@ -3,6 +3,95 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit BALI Rp414,85 Miliar: [Mandiri] Danai Pelunasan Sukuk",
+  "deck": "BALI teken fasilitas kredit investasi Rp414,85 miliar dari Bank Mandiri untuk melunasi sukuk jatuh tempo, dijamin 511 menara telekomunikasi senilai Rp555,4 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:02:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BALI_E019_1caf7c8d-97ff-4751-a86a-5afd43415984-20261209170243.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BALI",
+  "tags": [
+   "BALI",
+   "Bank Mandiri",
+   "kredit investasi",
+   "sukuk"
+  ],
+  "body": [
+   "PT Bali Towerindo Sentra Tbk (BALI) menandatangani perjanjian fasilitas kredit investasi tambahan dengan PT Bank Mandiri (Persero) Tbk pada 8 Desember 2026. Fasilitas ini bernilai Rp414,85 miliar dengan jangka waktu total 61 bulan sejak tanggal penandatanganan: satu bulan pertama merupakan masa ketersediaan pencairan dana (availability period), lalu masa pembayaran cicilan maksimal 60 bulan dihitung sejak penarikan pertama.",
+   "Dana dari kredit ini akan dipakai untuk membiayai aset menara telekomunikasi milik BALI yang sudah ada, dalam rangka melunasi Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 Seri A yang jatuh tempo. Artinya, pinjaman baru ini pada dasarnya menggantikan kewajiban utang BALI dari penerbitan sukuk sebelumnya, bukan untuk membiayai proyek baru.",
+   "Sebagai jaminan, BALI mengikat 511 menara telekomunikasi miliknya yang tersebar di Pulau Jawa dan Bali secara fidusia dengan nilai sekitar Rp555,4 miliar. Seluruh jaminan ini berlaku cross default dan joint collateral, artinya ikatan jaminan yang sama juga menanggung seluruh fasilitas kredit BALI lainnya di Bank Mandiri, sehingga jika perusahaan gagal bayar di satu fasilitas, seluruh menara yang dijaminkan bisa ikut terdampak. Perseroan menyatakan transaksi ini tidak berdampak signifikan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya. Laporan ini ditandatangani oleh Lily Hidayat, Wakil Direktur Utama dan Sekretaris Perusahaan BALI."
+  ],
+  "fotoAdegan": "Technicians climbing a tall telecommunications tower in a green rural landscape, overcast tropical sky, safety harnesses visible",
+  "takeaway": "Laporan ini netral bagi fundamental BALI, karena pada intinya perusahaan mengganti utang yang akan jatuh tempo berupa sukuk dengan pinjaman bank baru, bukan menambah utang untuk ekspansi atau mencari dana segar. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang harus disiapkan perusahaan sewaktu-waktu: dengan cicilan baru sampai 60 bulan, BALI tidak perlu menyiapkan dana besar sekaligus untuk melunasi sukuknya saat jatuh tempo. Pos lain yang perlu dicermati adalah beban bunga, yaitu biaya yang harus dibayar perusahaan atas pinjamannya, karena besar kecilnya bunga kredit investasi ini dibanding kupon sukuk yang digantikan akan menentukan apakah biaya pendanaan BALI naik atau turun. Sebagai jaminan, 511 menara telekomunikasi BALI di Jawa dan Bali senilai Rp555,4 miliar diikat secara fidusia ke Bank Mandiri dan berlaku cross default untuk seluruh fasilitas BALI di bank itu, sehingga aset itu ikut menanggung risiko jika terjadi gagal bayar di fasilitas lain. Yang perlu dipantau selanjutnya adalah realisasi penarikan dana dalam masa satu bulan sejak penandatanganan serta kepastian pelunasan Sukuk Ijarah Berkelanjutan I Tahap III 2025 Seri A, karena dokumen ini belum mencantumkan tanggal pasti untuk kedua hal tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Fasilitas Kredit dengan PT Bank Mandiri (Persero) Tbk."
+ },
+ {
+  "slug": "imfi-siapkan-rp32-285-miliar-pelunasan-obligasi-seri-c-2027",
+  "category": "Aksi Korporasi",
+  "title": "IMFI Siapkan Rp32,285 Miliar [Pelunasan] Obligasi Seri C 2027",
+  "deck": "IMFI menyiapkan dana Rp32,285 miliar untuk pelunasan pokok dan bunga ke-20 Obligasi Berkelanjutan IV Tahap III Seri C yang jatuh tempo 25 Maret 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T16:55:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IMFI_E019_f0423fa6-c180-40da-805f-fe093cd6d543-20261209165557.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IMFI",
+  "tags": [
+   "IMFI",
+   "Indomobil Finance",
+   "obligasi",
+   "pelunasan utang"
+  ],
+  "body": [
+   "PT Indomobil Finance Indonesia (IMFI) menyampaikan keterbukaan informasi kepada Bursa Efek Indonesia bahwa perusahaan telah menyiapkan dana sebesar Rp32,285 miliar untuk melunasi pokok dan membayar bunga ke-20 Obligasi Berkelanjutan IV Indomobil Finance Tahap III Tahun 2022 Seri C. Obligasi ini jatuh tempo pada 25 Maret 2027. Keterbukaan informasi ini disampaikan berdasarkan Peraturan Bursa Efek Indonesia Nomor I-E tentang Kewajiban Penyampaian Informasi, yang mewajibkan emiten obligasi melaporkan kesiapan dana sebelum jatuh tempo pembayaran.",
+   "Surat bernomor referensi CORFIN/903/IMFI/XII/2026 ini dibuat di Jakarta pada 9 Desember 2026 dan ditandatangani oleh Presiden Direktur IMFI, Edy Handojo Santoso. Surat ditujukan kepada Bursa Efek Indonesia dengan tembusan kepada PT Bank Mega Tbk, yang bertindak sebagai wali amanat atau pihak yang mewakili kepentingan pemegang obligasi dalam penerbitan ini. Dokumen disampaikan secara elektronik melalui sistem pelaporan resmi bursa.",
+   "Obligasi Berkelanjutan IV yang dimaksud merupakan skema penerbitan obligasi bertahap, di mana IMFI bisa menerbitkan beberapa seri surat utang dalam periode tertentu tanpa harus mengajukan izin baru setiap kali. Seri C yang disebut dalam laporan ini adalah bagian dari Tahap III yang diterbitkan pada 2022, dan pembayaran yang disiapkan kali ini mencakup bunga periode ke-20 sekaligus pelunasan pokoknya."
+  ],
+  "fotoAdegan": "Rows of new cars parked at an Indonesian dealership showroom under bright morning light, staff walking between vehicles.",
+  "takeaway": "Laporan ini condong positif karena menegaskan bahwa IMFI memiliki likuiditas cukup untuk melunasi pokok dan bunga obligasi sebesar Rp32,285 miliar tanpa ada tanda kesulitan bayar. Pos yang tersentuh adalah arus kas dan beban utang perusahaan: pelunasan pokok mengurangi total utang yang tercatat di pembukuan sehingga beban bunga ke depan ikut menyusut, sementara pembayaran bunga ke-20 menunjukkan perusahaan konsisten menjaga komitmen ke pemegang obligasinya. Yang perlu dipantau berikutnya adalah realisasi pembayaran itu sendiri pada 25 Maret 2027, saat dana tersebut harus benar-benar cair ke pemegang Obligasi Berkelanjutan IV Seri C, serta kejelasan apakah tanggal itu menandai pelunasan penuh seri ini atau baru satu tahap dari skema obligasi berkelanjutan yang lebih besar.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pembelian kembali atau pembayaran Efek Bersifat Utang dan/atau Sukuk",
+  "jadwal": [
+   {
+    "tanggal": "2027-03-25",
+    "acara": "Jatuh tempo pelunasan pokok dan bunga ke-20 Obligasi Seri C"
+   }
+  ]
+ },
+ {
+  "slug": "nfcx-direktur-niko-navea-aquino-mundur-tunggu-rups",
+  "category": "Aksi Korporasi",
+  "title": "NFCX: Direktur Niko Navea Aquino [Mundur], Tunggu RUPS",
+  "deck": "Direktur Niko Navea Aquino mengajukan pengunduran diri efektif 7 Desember 2026; keputusan final menunggu Rapat Umum Pemegang Saham NFCX terdekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T16:54:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NFCX_E019_41417a8d-7935-48f5-84a9-e4599a367ba7-20261209165439.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NFCX",
+  "tags": [
+   "NFCX",
+   "pengunduran diri direktur",
+   "tata kelola perusahaan",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT NFC Indonesia Tbk (NFCX) menyampaikan keterbukaan informasi bahwa Niko Navea Aquino, salah satu anggota Direksi dengan jabatan Direktur, mengajukan permohonan pengunduran diri per 7 Desember 2026. Perseroan menyatakan permohonan ini merujuk pada Peraturan Otoritas Jasa Keuangan Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik.",
+   "Berdasarkan aturan tersebut, pengunduran diri itu tidak otomatis berlaku begitu surat diterima, melainkan harus diputuskan dalam Rapat Umum Pemegang Saham (RUPS) Perseroan yang terdekat. Dokumen keterbukaan yang ditandatangani oleh Inda Ayu Susanty ini tidak merinci alasan pengunduran diri maupun dampaknya terhadap operasional, hukum, atau kondisi keuangan perusahaan.",
+   "Kabar ini muncul di tengah sejumlah aksi korporasi NFCX lainnya dalam sepekan terakhir, termasuk penurunan kepemilikan Perseroan di ESB menjadi 24,64 persen akibat penerbitan saham baru oleh ESB, serta rencana RUPSLB pada 12 Januari 2027 dengan tanggal pencatatan pemegang saham pada 18 Desember 2026."
+  ],
+  "fotoAdegan": "An empty boardroom with leather chairs arranged around a long table, city skyline visible through large windows",
+  "takeaway": "Laporan ini netral bagi NFCX, karena pengunduran diri satu direktur belum disertai alasan atau penjelasan dampak keuangan, sehingga belum bisa dibaca sebagai sinyal positif atau negatif terhadap fundamental perusahaan. Yang tersentuh di sini adalah tata kelola dan susunan kepemimpinan, bukan pos keuangan seperti ekuitas atau arus kas, tapi investor tetap memperhatikan pergantian direksi karena bisa mengubah arah strategi dan pengambilan keputusan perusahaan, apalagi saat NFCX sedang menjalani beberapa aksi korporasi lain secara bersamaan. Yang perlu dipantau adalah keputusan resmi soal pengunduran diri ini di RUPS terdekat, dan NFCX sendiri sudah menjadwalkan RUPSLB pada 12 Januari 2027 dengan tanggal pencatatan pemegang saham 18 Desember 2026, yang kemungkinan menjadi forum pengesahannya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengunduran Diri Anggota Direksi PT NFC Indonesia Tbk."
+ },
+ {
   "slug": "ri-ue-genjot-harmonisasi-standar-jelang-ieu-cepa-2027",
   "category": "Global",
   "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
@@ -115,6 +204,102 @@ var ARTICLES = [
   "imageV": "mxfy6ad5"
  },
  {
+  "slug": "stock-split-prda-1-5-efektif-18-desember-saham-jadi-rp20",
+  "category": "Aksi Korporasi",
+  "title": "Stock Split PRDA 1:5 [Efektif] 18 Desember, Saham Jadi Rp20",
+  "deck": "Stock split PRDA rasio 1:5 mulai berlaku 18 Desember 2026, jumlah saham beredar naik dari 937,5 juta menjadi 4,6875 miliar lembar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T16:24:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PRDA_E019_137a1ad1-b29a-4e04-ac20-47c317917d6d-20261209162434.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PRDA",
+  "tags": [
+   "PRDA",
+   "stock split",
+   "pemecahan saham",
+   "BEI"
+  ],
+  "body": [
+   "PT Prodia Widyahusada Tbk (PRDA) resmi melaksanakan pemecahan saham atau stock split dengan rasio 1 banding 5, setelah mendapat persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 23 November 2026. Nilai nominal saham turun dari Rp100 menjadi Rp20 per lembar, sementara jumlah saham beredar bertambah dari 937.500.000 saham menjadi 4.687.500.000 saham. Perubahan ini sekaligus mengubah Anggaran Dasar Perseroan pada pasal mengenai modal, yang telah dicatatkan ke Menteri Hukum dan Hak Asasi Manusia pada 26 November 2026.",
+   "Dengan nominal baru, modal dasar Perseroan sebesar Rp300 miliar kini terbagi menjadi 15 miliar saham dengan nilai Rp20 per lembar. Dari jumlah itu, modal ditempatkan dan disetor sebanyak 4.687.500.000 saham atau 31,25 persen dari modal dasar, dengan total nilai nominal Rp93,75 miliar. Bursa Efek Indonesia telah memberikan dua persetujuan untuk aksi korporasi ini, yaitu persetujuan prinsip melalui surat No. S-12795/BEI.PP2/10-2026 tanggal 7 Oktober 2026, dan persetujuan pelaksanaan melalui surat No. S-14951/BEI.PP2/12-2026 tanggal 3 Desember 2026.",
+   "Sesuai jadwal yang diumumkan, perdagangan saham dengan nominal lama di pasar reguler dan negosiasi berakhir pada 17 Desember 2026, dan saham dengan nominal baru mulai diperdagangkan di pasar tersebut pada 18 Desember 2026. Tanggal pencatatan (recording date) ditetapkan 21 Desember 2026, dengan perdagangan di pasar tunai ditiadakan sejak 18 hingga 21 Desember 2026 untuk keperluan penyesuaian. Bagi pemegang saham yang sahamnya disimpan secara kolektif di KSEI, saham hasil stock split akan didistribusikan ke sub rekening efek masing-masing pada 22 Desember 2026, berdasarkan saldo saham pada penutupan perdagangan 21 Desember 2026."
+  ],
+  "fotoAdegan": "Laboratory technicians in white coats examining blood sample tubes under bright lights in a modern clinic.",
+  "takeaway": "Stock split ini netral bagi fundamental Prodia, sebab aksi ini hanya memecah satu saham menjadi lima saham dengan nilai nominal lebih kecil, tanpa menambah kas, mengubah ekuitas, atau mengubah persentase kepemilikan pemegang saham mana pun, seperti menukar satu lembar Rp100.000 dengan lima lembar Rp20.000. Yang berubah adalah jumlah saham beredar yang naik lima kali lipat, dari 937,5 juta menjadi 4,6875 miliar lembar, sehingga laba per saham akan otomatis tampak lebih kecil meski laba total perusahaan tidak berubah, dan investor sering keliru mengartikan ini sebagai sinyal soal kinerja padahal murni soal pecahan angka. Tujuan umum stock split semacam ini biasanya membuat harga per lembar saham terlihat lebih terjangkau sehingga transaksi di pasar lebih leluasa, tanpa mengubah nilai kekayaan pemegang saham secara keseluruhan. Yang perlu dipantau pembaca adalah tanggal pencatatan pada 21 Desember 2026 yang menentukan siapa berhak atas saham hasil pemecahan, serta distribusi saham baru ke rekening efek pada 22 Desember 2026, saat saham dengan nominal Rp20 mulai sepenuhnya menggantikan saham lama di seluruh pasar termasuk pasar tunai.",
+  "sentimen": "netral",
+  "peristiwa": "stock-split",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pelaksanaan Pemecahan Saham Perseroan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal pencatatan (recording date) kepemilikan saham"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Akhir peniadaan perdagangan saham PRDA di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Distribusi saham hasil stock split ke rekening efek di KSEI"
+   }
+  ]
+ },
+ {
+  "slug": "real-anak-usaha-tambah-kbli-ai-dan-perangkat-lunak",
+  "category": "Aksi Korporasi",
+  "title": "REAL: Anak Usaha Tambah KBLI [AI] dan Perangkat Lunak",
+  "deck": "RGST, anak usaha Repower Asia Indonesia (REAL), menambah dua KBLI bidang software dan jasa IT setelah disetujui pemegang saham dan Menteri Hukum pada 9 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T16:23:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_REAL_E019_7e49ad82-8512-446e-940c-c28f4312671e-20261209162308.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "REAL",
+  "tags": [
+   "REAL",
+   "RGST",
+   "KBLI",
+   "AI"
+  ],
+  "body": [
+   "PT Repower Global Sinergitama (RGST), anak usaha PT Repower Asia Indonesia Tbk (REAL), resmi menambah dua kode Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) ke anggaran dasarnya, yaitu KBLI 58290 untuk penerbitan perangkat lunak lainnya dan KBLI 62900 untuk jasa teknologi informasi dan komputer lainnya. Perubahan ini disetujui lewat Akta Keputusan Para Pemegang Saham RGST Nomor 03 tertanggal 8 Desember 2026, dibuat di hadapan Notaris Mutiara Hafidzah, S.H., M.Kn. di Kabupaten Kuningan, Jawa Barat. Sebelumnya, kegiatan usaha RGST hanya mencakup sembilan KBLI di bidang properti dan administrasi kantor, antara lain aktivitas perusahaan induk, pengembangan dan penyewaan bangunan hunian, pengelolaan kawasan ekonomi khusus, pusat perbelanjaan, gudang, gedung perkantoran, serta administrasi kantor.",
+   "Penambahan KBLI ini sudah mendapat persetujuan Menteri Hukum Republik Indonesia melalui Surat Keputusan Nomor AHU-0145875.AH.01.02.TAHUN 2026 yang terbit pada 9 Desember 2026, hari yang sama dengan tanggal kejadian yang dilaporkan ke bursa. Perseroan menyebut langkah ini sebagai bagian dari strategi RGST untuk memperluas bisnis ke bidang teknologi informasi dan kecerdasan buatan (AI), dengan harapan membuka sumber pendapatan baru di luar bisnis properti yang selama ini jadi inti usaha RGST.",
+   "Dalam laporan yang ditandatangani oleh Sjafardamsah selaku Direktur dan Sekretaris Perusahaan, REAL menegaskan bahwa kegiatan usaha IT dan AI itu akan dijalankan RGST sesuai perizinan yang berlaku, dan sampai tanggal laporan ini penambahan KBLI belum menimbulkan dampak material langsung terhadap kegiatan operasional, kondisi keuangan, atau kelangsungan usaha Perseroan."
+  ],
+  "fotoAdegan": "Young professionals collaborating at laptops in a bright glass-walled office, blurred screens, high-rise buildings visible outside",
+  "takeaway": "Laporan ini netral bagi REAL, karena yang terjadi baru perluasan izin usaha di atas kertas, belum ada kontrak, pendapatan, atau investasi baru yang disebutkan, dan perseroan sendiri menegaskan belum ada dampak material. Penambahan KBLI tidak mengubah pos keuangan manapun, bukan ekuitas, bukan arus kas, bukan jumlah saham beredar, karena ini sekadar izin legal yang memperluas jenis kegiatan usaha yang boleh dijalankan RGST, bukan transaksi bisnis yang sudah berjalan. Narasi AI yang disebut perseroan patut dicatat karena tema ini kerap menarik minat pasar, tapi klaim itu baru niat strategis, belum ada bukti pendapatan. Yang perlu dipantau selanjutnya adalah apakah RGST benar-benar merealisasikan bisnis software atau jasa IT itu dalam bentuk kontrak atau produk konkret, dan apakah laporan keuangan REAL ke depan mulai mencatat kontribusi dari segmen baru ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan Klasifikasi Baku Lapangan Usaha Indonesia (“KBLI”) pada entitas anak usaha Perseroan, yaitu PT Repower Global Sinergitama (“RGST”)"
+ },
+ {
+  "slug": "ppgd-pemberhentian-komisaris-mei-ling-susunan-baru-8-orang",
+  "category": "Aksi Korporasi",
+  "title": "PPGD: [Pemberhentian] Komisaris Mei Ling, Susunan Baru 8 Orang",
+  "deck": "Pegadaian (PPGD) memberhentikan Komisaris Mei Ling efektif 4 November 2026, menyusun ulang Dewan Komisaris menjadi delapan orang, dua di antaranya masih menunggu persetujuan OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T16:20:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PPGD_E036_d0931075-5fc0-4c98-a04a-d52395c06342-20261209162100.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGD",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "Dewan Komisaris",
+   "Perubahan Pengurus"
+  ],
+  "body": [
+   "PT Pegadaian (Persero) atau PPGD melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 9 Desember 2026 bahwa pemegang saham telah memberhentikan dengan hormat Mei Ling dari jabatan Komisaris. Keputusan itu tertuang dalam Surat Keputusan Nomor 443 Tahun 2026 dan Nomor 6778-DIR/HBS/11/2026 yang ditandatangani Kepala Badan Pengaturan Badan Usaha Milik Negara Dony Oskaria dan Direktur Utama PT Bank Rakyat Indonesia Hery Gunardi, masing-masing selaku pemegang saham Seri A Dwiwarna dan Seri B Pegadaian. Keputusan berlaku sejak 4 November 2026, meski dokumennya baru diterima manajemen Pegadaian pada 8 Desember 2026, lebih dari sebulan setelah tanggal efektifnya.",
+   "Mei Ling sebelumnya diangkat sebagai Komisaris lewat Keputusan Nomor 85 Tahun 2025 tanggal 15 Desember 2025, sehingga masa jabatannya kurang dari setahun sebelum diberhentikan. Dengan pemberhentian itu, susunan Dewan Komisaris Pegadaian kini terdiri dari delapan orang: AM Putranto sebagai Komisaris Utama, Loto Srinaita Ginting dan Syafaat Perdana sebagai Komisaris, serta Kukrit Suryo Wicaksono, Trimedya Panjaitan, dan Martina sebagai Komisaris Independen. Dua nama lainnya, Abdul Karim sebagai Komisaris Independen dan Syamsulbahri sebagai Komisaris, tercatat dalam dokumen dengan catatan khusus bahwa jabatan mereka baru efektif setelah mendapat persetujuan dari OJK.",
+   "Pegadaian menegaskan jajaran Direksi tidak mengalami perubahan dalam laporan ini. Direktur Utama tetap dijabat Damar Latri Setiawan, Wakil Direktur Utama Budi Wahju Soesilo, dengan enam direktur lain yaitu Ferdian Timur Satyagraha, Eka Pebriansyah, Tribuana Tunggadewi, Ismail Ilyas, Selfie Dewiyanti, dan Yos Iman Jaya Dappu. Perusahaan juga menyebut telah mempublikasikan perubahan susunan Dewan Komisaris ini kepada masyarakat melalui situs resminya sebelum menyampaikan laporan resmi ke bursa."
+  ],
+  "fotoAdegan": "Exterior of a modern multi-story office building facade in central Jakarta with employees walking through the entrance, midday light",
+  "takeaway": "Laporan ini netral bagi Pegadaian karena yang berubah hanya satu komisaris non-direksi, Mei Ling, sementara jajaran direksi dan arah bisnis perusahaan tidak tersentuh. Komisaris adalah organ pengawas, bukan pengelola operasional harian, jadi pergantian ini berkaitan dengan kualitas pengawasan terhadap manajemen dan bukan langsung pada ekuitas, arus kas, atau laba perusahaan. Yang patut dicatat, keputusan ini sudah berlaku sejak 4 November 2026 tapi baru diterima dan dilaporkan Pegadaian pada awal Desember, jeda yang cukup panjang untuk urusan tata kelola. Yang perlu dipantau berikutnya adalah status dua komisaris baru, Abdul Karim dan Syamsulbahri, yang menurut dokumen ini baru efektif menjabat setelah mendapat persetujuan resmi dari OJK.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
   "slug": "durian-ekspor-jadi-andalan-ekonomi-transmigrasi",
   "category": "UMKM",
   "title": "[Durian] Ekspor Jadi Andalan Ekonomi Transmigrasi",
@@ -194,6 +379,34 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan aturan atau angka, melainkan sinyal bahwa BRI makin serius menggarap layanan pengelolaan kekayaan untuk nasabah kaya lewat forum seperti ini, yang menyasar nasabah BRI Private dan BRI Prioritas, kelompok nasabah beraset besar yang biasanya butuh strategi investasi sekaligus perencanaan warisan. Pihak yang terdampak jelas nasabah premium BRI itu sendiri, bukan nasabah bank pada umumnya, karena forum ini memang dirancang tertutup untuk segmen kaya. Berita ini belum menyebut data konkret seperti jumlah nasabah wealth management BRI, nilai dana kelolaan mereka, atau produk baru yang diluncurkan, jadi belum bisa disimpulkan apakah forum ini sekadar acara tahunan atau bagian dari strategi ekspansi bisnis yang lebih besar. Yang perlu dicermati adalah apakah BRI merilis data pertumbuhan dana kelolaan nasabah private banking atau meluncurkan produk wealth management baru pada laporan kinerja kuartal berikutnya.",
   "imageV": "mxfy6bpr"
+ },
+ {
+  "slug": "tpma-direktur-lepas-1-04-juta-saham-free-float-ke-27-30",
+  "category": "Aksi Korporasi",
+  "title": "TPMA: Direktur [Lepas] 1,04 Juta Saham, Free Float ke 27,30%",
+  "deck": "Direktur Daniel Wardojo mengurangi kepemilikan sahamnya di TPMA sebesar 1,04 juta lembar, sementara porsi saham publik naik tipis ke 27,30 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T15:44:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TPMA_E009_ff5c9e30-a37e-41d9-87cb-97f9ea7d9160-20261209154416.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPMA",
+  "tags": [
+   "TPMA",
+   "Trans Power Marine",
+   "struktur pemegang saham",
+   "free float"
+  ],
+  "body": [
+   "Trans Power Marine Tbk (TPMA) melaporkan perubahan struktur pemegang saham untuk periode yang berakhir 7 Desember 2026. Dalam laporan itu, Direktur Daniel Wardojo tercatat mengurangi kepemilikan sahamnya dari 17.321.622 lembar (0,49 persen) menjadi 16.283.322 lembar (0,46 persen), turun 1.038.300 lembar. Tiga direksi lain tidak mengubah kepemilikannya: Ronny Kurniawan tetap memegang 76.060.387 saham (2,17 persen), Rudy Sutiono 1.250.112 saham (0,04 persen), dan Aman Suaedi 950.000 saham (0,03 persen).",
+   "Pengendali perusahaan, PT Dwitunggal Perkasa Mandiri, tetap menguasai 1.825.430.197 saham atau 52,04 persen, tanpa perubahan. PT Patin Resources, yang tercatat sebagai afiliasi pengendali, juga tetap memegang 315.896.590 saham atau 9 persen. Saham yang dipegang publik dengan porsi di bawah 5 persen naik dari 1.259.571.226 lembar (35,92 persen) menjadi 1.260.609.526 lembar (35,95 persen), kenaikan yang besarnya sejalan dengan jumlah saham yang dilepas Daniel Wardojo. Saham treasuri tetap 10.939.900 lembar (0,31 persen) dan total saham tercatat di bursa tidak berubah di angka 3.507.420.034 lembar.",
+   "Jumlah saham free float, yakni saham yang beredar bebas di luar pengendali, afiliasinya, dan direksi atau komisaris dengan porsi besar, naik dari 955.482.053 lembar (27,24 persen) menjadi 957.557.234 lembar (27,30 persen). Jumlah pemegang saham berdasarkan nomor identitas investor (SID) bertambah dari 14.039 menjadi 15.393 investor, naik 1.354 dalam sebulan. Pemilik manfaat tingkat individu di balik pengendali tercatat atas nama Patrica P.S. Prasatya, dengan kepemilikan tidak langsung 52,04 persen melalui PT Dwitunggal Perkasa Mandiri."
+  ],
+  "fotoAdegan": "Tugboat pulling a cargo barge along a wide brown river port at dusk, cranes and containers in the distance",
+  "takeaway": "Laporan ini netral bagi TPMA karena perubahan yang tercatat kecil dan tidak menggeser peta kendali perusahaan. Pelepasan 1,04 juta saham oleh Direktur Daniel Wardojo hanya mengubah kepemilikannya dari 0,49 persen menjadi 0,46 persen, porsi yang terlalu kecil untuk dibaca sebagai sinyal sikap terhadap kinerja perusahaan, sementara pengendali PT Dwitunggal Perkasa Mandiri tetap memegang 52,04 persen suara tanpa perubahan. Yang tersentuh di sini adalah free float, yaitu porsi saham yang beredar bebas di luar pengendali dan afiliasinya; kenaikan tipis ke 27,30 persen dari 27,24 persen berarti sedikit lebih banyak saham tersedia untuk diperdagangkan publik, yang secara teori bisa membantu likuiditas transaksi saham ini. Jumlah pemegang saham juga bertambah 1.354 investor dalam sebulan menjadi 15.393, menunjukkan basis investor yang terus melebar. Yang perlu dipantau adalah laporan registrasi bulan berikutnya, untuk melihat apakah tren pengurangan kepemilikan direksi dan pertambahan investor publik ini berlanjut atau hanya fluktuasi sesaat.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Perubahan Struktur Pemegang Saham"
  },
  {
   "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
@@ -12506,8 +12719,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-fast-pendapatan-naik-16-ekuitas-susut-40",
   "category": "Aksi Korporasi",
-  "title": "Public Expose FAST: Pendapatan Naik 16%, [Ekuitas] Susut 40%",
-  "deck": "Materi public expose PT Fast Food Indonesia Tbk (FAST) mencatat pendapatan 9M 2026 naik 16% menjadi Rp4,13 triliun, sementara ekuitas tergerus 39,9% menjadi Rp262 miliar.",
+  "title": "Public Expose FAST: [Tanpa Rugi] Ditargetkan Mulai 2027",
+  "deck": "FAST menargetkan tak rugi pada 2027, pastikan tak ada rencana right issue hingga semester I 2027, dan akan buka 30-35 gerai baru tahun depan, di tengah ekuitas yang masih tergerus jadi Rp262 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T16:01:09",
@@ -12516,18 +12729,19 @@ var ARTICLES = [
   "emiten": "FAST",
   "tags": [
    "FAST",
-   "Fast Food Indonesia",
-   "public expose",
-   "kinerja keuangan"
+   "Public Expose",
+   "Ekuitas",
+   "Right Issue"
   ],
   "body": [
-   "PT Fast Food Indonesia Tbk (FAST), pemegang waralaba KFC dan Taco Bell di Indonesia, menyampaikan materi public expose tahunan yang akan digelar di Jakarta pada 4 Desember 2026. Dalam materi tersebut, perseroan membuka kinerja sembilan bulan pertama 2026 (9M 2026): pendapatan naik 16,0% menjadi Rp4,13 triliun dari Rp3,56 triliun pada periode sama tahun lalu. Laba bruto naik 9,0% menjadi Rp2,32 triliun, namun margin laba bruto turun dari 59,8% menjadi 56,2% karena beban pokok penjualan melonjak 26,4% menjadi Rp1,81 triliun, lebih cepat dari kenaikan pendapatan. Perseroan menyebut kenaikan harga bahan pangan dan pakan, pelemahan rupiah yang menambah biaya bahan baku impor serta kemasan, dan konsumen yang makin sensitif harga sebagai pemicunya.",
-   "Rugi usaha 9M 2026 tercatat Rp176 miliar, membaik 28% dari rugi Rp245 miliar pada 9M 2025, sementara beban operasional neto hanya naik 5,2% menjadi Rp2,499 triliun, lebih rendah dari laju pertumbuhan pendapatan. Rugi periode berjalan ikut membaik 10,9% menjadi Rp217 miliar. Untuk seluruh tahun 2026, manajemen memperkirakan pendapatan Rp5,61 triliun (naik 15% dari Rp4,88 triliun di 2025), dengan rugi usaha diperkirakan menyusut menjadi Rp284 miliar dan rugi bersih tahunan Rp362 miliar. Perseroan juga mencatat bahwa laba komprehensif 2025 yang tercatat positif Rp174 miliar sebenarnya mengandung surplus revaluasi tanah Rp535,6 miliar, sehingga tanpa surplus itu perseroan sejatinya membukukan rugi komprehensif Rp362 miliar pada 2025.",
-   "Dari sisi posisi keuangan per 30 September 2026, total aset naik 4,6% menjadi Rp5,178 triliun, terutama terkait proyek peternakan ayam terpadu JAI yang digadang memperkuat ketahanan pasokan dan stabilitas biaya. Liabilitas naik lebih tinggi, 8,9% menjadi Rp4,916 triliun, sementara ekuitas justru turun tajam 39,9% menjadi Rp262 miliar akibat rugi komprehensif periode berjalan. Dari sisi jaringan, jumlah gerai turun dari 690 menjadi 683 unit, terdiri dari 676 gerai KFC dan 7 gerai Taco Bell, dengan Jawa sebagai basis utama (390 gerai). Per 30 Oktober 2026, struktur pemegang saham FAST adalah PT Gelael Pratama 41,18%, PT Indoritel Makmur Internasional Tbk 37,51%, masyarakat 21,24%, dan saham treasuri 0,07%. Perseroan juga memaparkan rencana transformasi dari model quick service restaurant menjadi quick experience restaurant lewat empat pilar: pembaruan pengalaman digital, desain gerai baru, inovasi menu, serta identitas komunikasi baru."
+   "Dalam notulensi tanya jawab public expose tahunan 2026 yang dipublikasikan PT Fast Food Indonesia Tbk (FAST) pada 9 Desember 2026, manajemen menyampaikan sejumlah rencana ke depan. Perseroan menargetkan pertumbuhan pendapatan 10% pada 2027 dan menargetkan tidak lagi mencatat rugi bersih tahun tersebut, seiring perbaikan transaksi dan penerapan konsep baru Quick Experience Restaurant (QXR). Manajemen juga menegaskan tidak ada rencana right issue atau private placement sampai akhir semester satu 2027, sehingga untuk saat ini risiko penambahan jumlah saham beredar yang bisa mengecilkan laba per saham belum mengancam.",
+   "Untuk jaringan gerai, Perseroan berencana membuka 30-35 gerai baru pada 2027, mencakup lokasi baru maupun pengganti gerai yang ditutup untuk direlokasi, dengan sasaran jangka panjang mencapai sekitar 1.000 gerai KFC dan Taco Bell pada 2030. Kebutuhan modal untuk membuka satu gerai berkisar Rp3 miliar sampai Rp12 miliar, tergantung jenis gerai (drive-thru, in-line, atau format KFC Box), sementara biaya royalti waralaba sekitar 6,7% dari pendapatan dan diperkirakan tidak berubah dalam lima tahun ke depan. Soal proyek peternakan ayam terpadu PT Jagonya Ayam Indonesia (JAI) yang digadang menekan biaya bahan baku, manajemen menyebut uji coba operasional baru dimulai Juli 2027 dengan kontribusi ke kinerja baru terasa pada 2028.",
+   "Fakta keuangan yang telah diumumkan sebelumnya tetap berlaku: pendapatan sembilan bulan pertama 2026 (9M 2026) naik 16% menjadi Rp4,13 triliun, rugi usaha membaik 28% menjadi Rp176 miliar, namun ekuitas perseroan tergerus 39,9% menjadi hanya Rp262 miliar akibat rugi komprehensif periode berjalan, sementara liabilitas justru naik 8,9% menjadi Rp4,916 triliun. Manajemen menyebut kemungkinan merevaluasi aset yang belum dinilai ulang dan mempertimbangkan penambahan modal dari pemegang saham apabila ekuitas perlu diperkuat. Struktur pemegang saham tidak berubah, dengan PT Gelael Pratama menguasai 41,18%, PT Indoritel Makmur Internasional Tbk 37,51%, masyarakat 21,24%, dan saham treasuri 0,07%, meski susunan direksi berubah berdasarkan keputusan RUPSLB 14 Oktober 2026 sementara susunan komisaris tidak berubah.",
+   "Public expose tahunan ini digelar secara daring pada 4 Desember 2026 dan dihadiri 17 peserta eksternal di luar manajemen dan karyawan perseroan, termasuk analis, media, dan investor publik. Manajemen FAST menegaskan belum berinvestasi dalam mata uang asing atau aset offshore, sehingga eksposur pelemahan rupiah terutama berasal dari pembayaran royalti dan pembelian bahan baku impor seperti bumbu marinasi dan kentang goreng, yang diantisipasi lewat kontrak jangka panjang dengan pemasok."
   ],
   "fotoAdegan": "Employees preparing fried chicken orders behind a quick-service restaurant counter in a busy Indonesian shopping mall.",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham FAST, karena di balik perbaikan rugi usaha 28% dan pertumbuhan pendapatan 16%, ekuitas perseroan justru tergerus 39,9% menjadi hanya Rp262 miliar dalam sembilan bulan. Ekuitas adalah selisih antara aset dan utang perusahaan, berfungsi sebagai bantalan penyerap kerugian; ketika bantalan ini menyusut drastis sementara liabilitas membengkak menjadi Rp4,92 triliun, kemampuan perseroan menanggung kerugian lanjutan menjadi semakin terbatas. Sorotan lain adalah margin laba bruto yang masih tertekan akibat kenaikan harga bahan baku dan pelemahan rupiah, meski beban operasional berhasil ditekan tumbuh lebih lambat dari pendapatan. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada public expose 4 Desember 2026, serta laporan keuangan audit tahun penuh 2026 yang akan menunjukkan apakah target manajemen, rugi usaha Rp284 miliar dan rugi bersih Rp362 miliar, benar tercapai atau justru melebar.",
-  "sentimen": "negatif",
+  "takeaway": "Hasil tanya jawab public expose ini kami nilai netral bagi pemegang saham FAST, karena isinya lebih banyak memperjelas niat manajemen ketimbang mengubah fakta keuangan: manajemen menegaskan tidak ada rencana right issue atau private placement hingga pertengahan 2027 sehingga risiko penambahan jumlah saham beredar yang mengecilkan laba per saham tertunda, tetapi manajemen juga membuka kemungkinan meminta modal tambahan dari pemegang saham kalau ekuitas perlu diperkuat. Pos yang tetap perlu dicermati adalah ekuitas, bantalan penyerap kerugian perusahaan yang kini hanya Rp262 miliar, karena rasio beban pokok penjualan terhadap pendapatan naik dari sekitar 40% menjadi di atas 43% akibat harga bahan baku dan rupiah yang lemah, sementara proyek peternakan ayam terpadu JAI yang digadang menekan biaya itu baru diuji coba Juli 2027 dan dampaknya baru terasa pada 2028. Yang perlu dipantau berikutnya adalah apakah target manajemen tercapai, pertumbuhan pendapatan 10% dan nihil rugi bersih sepanjang 2027, serta apakah rencana pembukaan 30-35 gerai baru tahun depan berjalan sesuai jadwal.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -12535,7 +12749,16 @@ var ARTICLES = [
     "tanggal": "2026-12-04",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 FAST di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:22:08",
+    "ringkas": "FAST targetkan tidak rugi pada 2027, pastikan tak ada right issue, dan akan buka 30-35 gerai baru tahun depan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FAST_E003_40772f7e-d842-41b1-865c-1947cb756503-20261209162210.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:22:08"
  },
  {
   "slug": "public-expose-fire-7-desember-laba-balik-positif-rp2-56-miliar",
@@ -37812,8 +38035,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tama-7-desember-divestasi-aset-rp84-2-miliar-diajukan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TAMA 7 Desember: [Divestasi Aset] Rp84,2 Miliar Diajukan",
-  "deck": "RUPSLB TAMA pada 7 Desember 2026 akan membahas rencana divestasi aset senilai Rp84,2 miliar, perubahan direksi-komisaris, dan ekspansi usaha ke bisnis internet.",
+  "title": "RUPSLB TAMA 7 Desember: [Kuorum] Tak Terpenuhi, Agenda Ditunda",
+  "deck": "RUPSLB TAMA 7 Desember 2026 gagal karena kuorum hanya 0,39%. Tiga agenda, divestasi aset, pergantian direksi-komisaris, dan ekspansi usaha ISP, belum diputuskan; Perseroan akan gelar RUPSLB Kedua.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T17:11:21",
@@ -37823,16 +38046,17 @@ var ARTICLES = [
   "tags": [
    "TAMA",
    "RUPSLB",
-   "divestasi aset",
-   "ISP"
+   "Kuorum",
+   "Divestasi Aset"
   ],
   "body": [
-   "PT Lancartama Sejati Tbk (TAMA) menjadwalkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 7 Desember 2026 pukul 10.00 WIB di Graha Pakubuwono, Jalan Pakubuwono VI No. 71, Kebayoran Baru, Jakarta Selatan. Dalam surat pemanggilan yang disampaikan ke Bursa Efek Indonesia pada 13 November 2026, agenda utama yang diajukan ke pemegang saham adalah persetujuan rencana divestasi aset Perseroan dengan nilai transaksi Rp84.216.982.000. Perseroan juga meminta kewenangan kepada Direksi untuk melaksanakan transaksi tersebut, dengan mengacu pada POJK Nomor 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha.",
-   "Dua agenda lain turut diajukan dalam rapat yang sama. Pertama, persetujuan perubahan susunan anggota Direksi dan Dewan Komisaris, meski dokumen pemanggilan belum menyebut nama calon pengganti maupun alasan spesifik di luar kebutuhan organisasi dan penguatan tata kelola perusahaan. Kedua, persetujuan penambahan kegiatan usaha baru di bidang perusahaan induk (holding company) dan penyedia jasa akses internet atau Internet Service Provider (ISP), disertai perubahan Pasal 3 Anggaran Dasar Perseroan. Bisnis ISP ini direncanakan menyasar segmen rumah tangga, bisnis, dan korporasi memakai teknologi FTTH, Wi-Fi terkelola, dan akses internet khusus (dedicated), yang menurut Perseroan akan bersinergi dengan proyek dan kawasan properti yang sudah dimilikinya.",
-   "Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam daftar pemegang saham per Kamis, 12 November 2026 pukul 16.00 WIB. Perseroan menyediakan mekanisme kehadiran fisik maupun elektronik melalui eASY.KSEI. Batas akhir pemberian atau pencabutan kuasa, baik secara elektronik maupun lewat penyerahan surat kuasa fisik ke biro administrasi efek PT Adimitra Jasa Korpora, adalah Jumat, 4 Desember 2026 pukul 16.00 WIB."
+   "RUPSLB PT Lancartama Sejati Tbk (TAMA) yang digelar Senin, 7 Desember 2026 di Graha Pakubuwono, Jakarta Selatan, gagal membahas agendanya karena tidak memenuhi kuorum. Rapat yang hanya berlangsung lima menit, pukul 10.48 sampai 10.53 WIB, itu dihadiri pemegang saham yang mewakili 4.667.600 saham atau 0,39% dari seluruh saham berhak suara. Karena jumlah itu jauh di bawah syarat kuorum dalam Anggaran Dasar Perseroan, rapat tidak bisa melanjutkan pembahasan dan tidak ada pemungutan suara maupun keputusan yang diambil atas agenda yang diajukan.",
+   "Dalam ringkasan risalah yang disampaikan ke Bursa Efek Indonesia pada 9 Desember 2026, Perseroan menyatakan akan menyelenggarakan RUPSLB Kedua untuk kembali membahas dan mengambil keputusan atas agenda yang sama. Dokumen ini belum mencantumkan tanggal pelaksanaan RUPSLB Kedua tersebut. Pelaksanaan rapat yang gagal kuorum ini dicatat dalam Akta Berita Acara RUPSLB Perseroan Nomor 8 tanggal 7 Desember 2026, sesuai Surat Keterangan Nomor 05/NOT/XII/2026 dari notaris Recky Francky Limpele, S.H.",
+   "Tiga agenda yang gagal dibahas itu sama dengan yang diajukan dalam surat pemanggilan 13 November 2026: persetujuan rencana divestasi aset Perseroan senilai Rp84.216.982.000 beserta kewenangan bagi Direksi untuk melaksanakannya sesuai aturan transaksi material OJK, persetujuan perubahan susunan Direksi dan Dewan Komisaris, serta persetujuan penambahan kegiatan usaha baru di bidang perusahaan induk (holding) dan penyedia jasa akses internet (ISP) yang menyasar segmen rumah tangga, bisnis, dan korporasi memakai teknologi FTTH dan Wi-Fi terkelola.",
+   "Dari jajaran pengurus yang hadir, hanya Komisaris Utama Djaja Julia Supena yang tercatat hadir dalam rapat. Susunan Direksi dan Dewan Komisaris Perseroan untuk saat ini tidak berubah: Alex Widjaja sebagai Direktur Utama dan Kathrin Widjaja sebagai Direktur, dengan Djaja Julia Supena sebagai Komisaris Utama dan Amir Tohar sebagai Komisaris, seluruhnya menjabat hingga 14 Juni 2029."
   ],
   "fotoAdegan": "A technician installing fiber-optic cable lines on a utility pole in a quiet suburban housing complex, midday light.",
-  "takeaway": "Laporan ini netral bagi TAMA karena baru berupa pemanggilan rapat, belum ada keputusan final, dan dokumen tidak menyebut untuk apa dana hasil divestasi Rp84,2 miliar itu akan dipakai. Tiga agenda yang diajukan menyentuh pos berbeda: divestasi aset akan menambah kas masuk tapi mengurangi aset yang dimiliki Perseroan, sementara rencana bisnis baru di ISP berpotensi menambah pendapatan berulang namun juga berarti belanja modal baru yang belum diungkap nilainya. Perubahan susunan direksi dan komisaris sendiri soal tata kelola, tidak langsung mengubah angka keuangan kecuali nanti diumumkan siapa penggantinya. Yang perlu dipantau adalah hasil RUPSLB pada 7 Desember 2026, apakah ketiga agenda disetujui, serta keterbukaan informasi lanjutan soal detail transaksi divestasi sesuai aturan transaksi material OJK.",
+  "takeaway": "Laporan ini netral bagi TAMA karena RUPSLB gagal bukan akibat pemegang saham menolak agenda, melainkan karena kuorum kehadiran yang sangat rendah, hanya 0,39% dari total saham berhak suara. Akibatnya, tiga rencana sekaligus tertunda: kas masuk dari divestasi aset Rp84,2 miliar belum terealisasi, perombakan direksi dan komisaris belum berjalan, dan rencana ekspansi ke bisnis ISP yang bisa menambah pendapatan berulang di masa depan juga tertahan, sehingga belum ada angka keuangan Perseroan yang berubah dari laporan ini. Kuorum yang amat rendah juga pantas dicermati karena menunjukkan minimnya partisipasi pemegang saham, termasuk pemegang saham besar, dalam menentukan arah korporasi lewat forum ini. Yang perlu dipantau selanjutnya adalah jadwal RUPSLB Kedua yang akan digelar Perseroan untuk kembali mengajukan ketiga agenda tersebut, meski dokumen ini belum mencantumkan tanggalnya.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
@@ -37849,7 +38073,16 @@ var ARTICLES = [
     "tanggal": "2026-12-07",
     "acara": "RUPSLB TAMA: divestasi aset, perubahan direksi, ekspansi usaha ISP"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:38:14",
+    "ringkas": "RUPSLB TAMA 7 Desember batal karena kuorum hanya 0,39%; tiga agenda tertunda dan Perseroan akan gelar RUPSLB Kedua.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TAMA_E013_973c31f5-b83b-4b4c-95d0-b7fb60808adf-20261209163816.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:38:14"
  },
  {
   "slug": "telkom-raih-gold-winner-asia-esg-positive-impact-award-2026",
@@ -38863,8 +39096,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-gula-7-desember-agenda-ubah-susunan-direksi-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB GULA 7 Desember: [Agenda] Ubah Susunan Direksi-Komisaris",
-  "deck": "RUPSLB PT Aman Agrindo Tbk (GULA) digelar 7 Desember 2026 untuk membahas perubahan susunan direksi dan komisaris perusahaan.",
+  "title": "RUPSLB GULA 7 Desember: [Dipertahankan], Heru Winarko Jadi Komisaris",
+  "deck": "RUPSLB PT Aman Agrindo Tbk (GULA) pada 7 Desember 2026 mempertahankan jajaran direksi-komisaris lama dan menambah Heru Winarko sebagai komisaris baru hingga 2031.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T09:38:47",
@@ -38874,33 +39107,39 @@ var ARTICLES = [
   "tags": [
    "GULA",
    "RUPSLB",
-   "Direksi",
-   "Komisaris"
+   "Direksi dan Komisaris",
+   "Aman Agrindo"
   ],
   "body": [
-   "PT Aman Agrindo Tbk (GULA) memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 7 Desember 2026, pukul 09.00 WIB di Cyber 2 Tower Lantai 17, Jl. HR Rasuna Said Blok X-5, Jakarta Selatan. Agenda tunggal rapat ini adalah perubahan susunan Direksi dan/atau Dewan Komisaris Perseroan, dengan rujukan pada Pasal 9 ayat (4) huruf e Anggaran Dasar Perseroan dan Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik. Pemanggilan ini belum menyebutkan nama calon pengganti atau pihak yang akan diangkat maupun diberhentikan.",
-   "Pemegang saham yang berhak hadir atau memberi kuasa adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Kamis, 12 November 2026, sampai pukul 16.00 WIB. Perseroan menegaskan tidak mengirim undangan tersendiri sehingga pemanggilan ini berlaku sebagai undangan resmi. Bagi yang tidak dapat hadir secara fisik, surat kuasa harus diserahkan ke PT Bima Registra selaku Biro Administrasi Efek paling lambat Jumat, 4 Desember 2026, pukul 16.00 WIB, sementara deklarasi atau perubahan pilihan suara lewat kuasa dibatasi hingga pukul 12.00 WIB pada hari yang sama.",
-   "Pemanggilan ditandatangani oleh Direktur Utama Andreas Ufomo pada 13 November 2026 dan disampaikan ke Otoritas Jasa Keuangan dengan tembusan ke Bursa Efek Indonesia, PT Kustodian Sentral Efek Indonesia, PT Bima Registra, serta notaris Elizabeth Karina Leonita."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Aman Agrindo Tbk (GULA) yang digelar Senin, 7 Desember 2026, di Cyber 2 Tower, Jakarta Selatan, memutuskan memberhentikan dengan hormat seluruh direksi dan komisaris yang menjabat, lalu mengangkat kembali hampir semua orang yang sama untuk masa jabatan baru. Satu-satunya wajah baru adalah Komisaris Jenderal Polisi (Purnawirawan) Heru Winarko, yang masuk sebagai komisaris.",
+   "Susunan direksi untuk periode 7 Desember 2026 sampai 6 Desember 2031 adalah Andreas Utomo sebagai Direktur Utama, Michael Utomo dan Octen Suhadi sebagai Direktur, semuanya menjalani periode kedua. Susunan dewan komisaris adalah Irsyad Hanif sebagai Komisaris Utama, Andre Hendra Setya sebagai Komisaris Independen, keduanya juga periode kedua, serta Heru Winarko sebagai Komisaris untuk periode pertamanya.",
+   "Rapat dihadiri pemegang saham yang mewakili 751.327.100 saham, atau 70,19 persen dari seluruh saham berhak suara Perseroan. Tidak ada pemegang saham yang mengajukan keberatan atau memilih abstain, sehingga seluruh keputusan disetujui secara bulat.",
+   "RUPSLB ini merupakan kelanjutan dari pemanggilan rapat yang disampaikan Perseroan pada 13 November 2026. Saat itu Perseroan hanya mengumumkan agenda perubahan susunan direksi dan komisaris tanpa menyebut nama calon, sehingga publik baru mengetahui siapa yang dipertahankan dan siapa yang baru masuk setelah risalah rapat ini terbit."
   ],
   "fotoAdegan": "An empty modern corporate boardroom with a long table, leather chairs, and a city skyline through floor to ceiling windows.",
-  "takeaway": "Laporan ini netral bagi investor karena sifatnya masih berupa pemanggilan rapat, belum ada keputusan soal siapa yang akan masuk atau keluar dari jajaran direksi dan komisaris, sehingga belum ada dampak konkret yang bisa dinilai. Perubahan susunan direksi dan komisaris pada dasarnya tidak langsung mengubah pos keuangan seperti ekuitas, arus kas, atau laba per saham, tetapi pergantian pengurus bisa menggeser arah strategi dan kebijakan operasional perusahaan ke depan. Yang perlu dipantau adalah hasil RUPSLB pada 7 Desember 2026, termasuk nama-nama yang akhirnya diangkat atau diberhentikan, serta batas penyerahan surat kuasa pada 4 Desember 2026 bagi pemegang saham yang ingin memastikan haknya tetap terwakili.",
+  "takeaway": "Hasil RUPSLB ini netral bagi pemegang saham karena yang terjadi sebenarnya bukan perombakan, melainkan perpanjangan jabatan bagi lima dari enam pengurus lama, dengan hanya satu tambahan komisaris baru. Pergantian susunan direksi dan komisaris pada dasarnya tidak mengubah pos keuangan seperti ekuitas, arus kas, atau laba per saham perusahaan, tetapi tetap relevan dipantau karena bisa menggeser arah kebijakan operasional dan tata kelola lima tahun ke depan. Kuorum kehadiran 70,19 persen dengan suara bulat tanpa penolakan menunjukkan dukungan pemegang saham mayoritas atas kepengurusan ini. Yang perlu dipantau selanjutnya adalah bagaimana kepengurusan yang mayoritas sama ini menjalankan masa jabatan baru sampai 6 Desember 2031, serta proses pendaftaran resmi perubahan susunan direksi dan komisaris ke instansi berwenang.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-12",
-    "acara": "Recording date pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-04",
-    "acara": "Batas penyerahan surat kuasa ke BAE"
-   },
-   {
     "tanggal": "2026-12-07",
-    "acara": "RUPSLB membahas perubahan direksi dan komisaris"
+    "acara": "RUPSLB menyetujui pemberhentian dan pengangkatan direksi-komisaris baru"
+   },
+   {
+    "tanggal": "2031-12-06",
+    "acara": "Akhir periode jabatan direksi dan komisaris hasil RUPSLB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:31:36",
+    "ringkas": "RUPSLB 7 Desember mempertahankan hampir seluruh direksi-komisaris lama dan menambah Heru Winarko sebagai komisaris baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GULA_E013_16997e47-02ad-4ba5-b71e-0fa55785da80-20261209163138.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:31:36"
  },
  {
   "slug": "harga-emas-antam-turun-jadi-rp2-509-000-per-gram",
@@ -54994,8 +55233,8 @@ var ARTICLES = [
  {
   "slug": "pkpk-lakukan-stock-split-1-10-saham-jadi-12-miliar-lembar",
   "category": "Aksi Korporasi",
-  "title": "PKPK Lakukan [Stock Split] 1:10, Saham Jadi 12 Miliar Lembar",
-  "deck": "Paragon Karya Perkasa akan memecah saham dengan rasio 1:10, menambah jumlah saham beredar dari 1,2 miliar menjadi 12 miliar lembar, menunggu persetujuan RUPSLB pada 11 Desember 2026.",
+  "title": "RUPSLB PKPK 11 Desember: [Stock Split] 1:10, Jadwal Resmi Terbit",
+  "deck": "Keterbukaan informasi resmi stock split 1:10 PKPK terbit 9 Desember 2026, dua hari sebelum RUPSLB, dengan jadwal lengkap hingga distribusi saham baru 4 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T10:46:09",
@@ -55004,18 +55243,55 @@ var ARTICLES = [
   "emiten": "PKPK",
   "tags": [
    "PKPK",
-   "stock split",
+   "Stock Split",
    "RUPSLB",
-   "BEI"
+   "Paragon Karya Perkasa"
   ],
   "body": [
-   "PT Paragon Karya Perkasa Tbk (PKPK) mengumumkan rencana pemecahan nilai nominal saham atau stock split dengan rasio 1 banding 10. Jumlah saham Perseroan akan bertambah dari 1.200.000.000 lembar menjadi 12.000.000.000 lembar, sementara nilai nominal per saham turun dari Rp200 menjadi Rp20. Perubahan ini tidak mengubah modal dasar, modal ditempatkan, maupun modal disetor Perseroan dalam rupiah, karena yang berubah hanya nilai nominal dan jumlah lembar saham. Perseroan menyebut tiga alasan: harga saham saat ini dinilai relatif tinggi sehingga perlu diturunkan agar terjangkau investor ritel, menambah likuiditas perdagangan, dan memperluas basis pemegang saham.",
-   "Karena saham PKPK pernah dihentikan sementara perdagangannya oleh Bursa Efek Indonesia (BEI) dalam rangka pengawasan pasar dalam 12 bulan terakhir sebelum pengajuan izin, Perseroan diwajibkan menyertakan laporan penilaian independen. Penilaian dilakukan oleh KJPP Ihot Dollar dan Raymond, dengan laporan ditandatangani Sulistyawati Sendjaja, bertanggal 12 Oktober 2026 dan tanggal pisah batas 31 Juli 2026. Dengan metode pendapatan (DCF) berbobot 70 persen dan metode pembanding perusahaan tercatat (GCM) berbobot 30 persen, nilai pasar 100 persen ekuitas Perseroan disimpulkan sebesar Rp5,89 triliun, atau setara Rp4.907 per saham berdasarkan jumlah saham sebelum pemecahan.",
-   "BEI telah memberikan persetujuan prinsip melalui surat No. S-13394/BEI.PP3/10-2026 tanggal 23 Oktober 2026, namun persetujuan ini batal demi hukum jika RUPSLB tidak menyetujui rencana stock split. RUPSLB dijadwalkan pada Jumat, 11 Desember 2026 di Sheraton Grand Jakarta Gandaria City Hotel, dengan tanggal pencatatan pemegang saham yang berhak hadir pada 18 November 2026. Jika disetujui, jadwal awal menyebutkan perdagangan dengan nilai nominal lama berakhir 28 Desember 2026, perdagangan nilai nominal baru dimulai 29 Desember 2026, recording date 30 Desember 2026, dan distribusi saham baru melalui KSEI pada 4 Januari 2027. Pelaksanaan stock split paling lambat dilakukan 11 Januari 2027, dan Perseroan menyatakan tidak ada rencana aksi korporasi lain yang mengubah jumlah saham atau permodalan dalam enam bulan setelah tanggal efektif."
+   "PT Paragon Karya Perkasa Tbk (PKPK) menerbitkan keterbukaan informasi resmi mengenai rencana pemecahan saham (stock split) dengan rasio 1 banding 10 pada 9 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan memutuskan rencana ini pada Jumat, 11 Desember 2026. Dokumen ini melengkapi jadwal pelaksanaan yang sebelumnya hanya berupa perkiraan, termasuk pengumuman jadwal pasti melalui website Bursa Efek Indonesia (BEI) pada 21 Desember 2026 dan penghentian sementara perdagangan di pasar tunai pada 29-30 Desember 2026.",
+   "Jika disetujui RUPSLB, jumlah saham PKPK akan bertambah dari 1,2 miliar menjadi 12 miliar lembar, sementara nilai nominal per saham turun dari Rp200 menjadi Rp20. Perseroan menyebut tiga alasan: harga saham dinilai relatif tinggi sehingga perlu diturunkan agar terjangkau investor ritel, menambah likuiditas perdagangan, dan memperluas basis pemegang saham. Perubahan ini tidak mengubah modal dasar, modal ditempatkan, maupun modal disetor Perseroan dalam rupiah.",
+   "Karena saham PKPK pernah dihentikan sementara perdagangannya oleh BEI dalam rangka pengawasan pasar dalam 12 bulan sebelum pengajuan izin, Perseroan menyertakan laporan penilaian independen dari KJPP Ihot Dollar dan Raymond yang ditandatangani Sulistyawati Sendjaja. Dengan metode pendapatan (DCF) berbobot 70 persen dan metode pembanding perusahaan tercatat (GCM) berbobot 30 persen per cut-off 31 Juli 2026, nilai pasar 100 persen ekuitas Perseroan disimpulkan Rp5,89 triliun, atau Rp4.907 per saham berdasarkan jumlah saham sebelum pemecahan. BEI telah memberikan persetujuan prinsip melalui surat No. S-13394/BEI.PP3/10-2026 tanggal 23 Oktober 2026, namun persetujuan ini batal demi hukum jika RUPSLB tidak menyetujui rencana stock split.",
+   "RUPSLB akan digelar Jumat, 11 Desember 2026 di Sheraton Grand Jakarta Gandaria City Hotel, dan sah jika dihadiri minimal dua pertiga pemegang saham serta disetujui lebih dari dua pertiga suara yang hadir. Jika disetujui, jadwal lengkap menyebutkan perdagangan dengan nilai nominal lama berakhir 28 Desember 2026, perdagangan nilai nominal baru dimulai 29 Desember 2026 bersamaan dengan penghentian sementara perdagangan di pasar tunai hingga 30 Desember 2026, lalu distribusi saham baru melalui KSEI dan dimulainya kembali perdagangan di pasar tunai pada 4 Januari 2027. Pelaksanaan stock split paling lambat dilakukan 11 Januari 2027, dan Perseroan menyatakan tidak ada rencana aksi korporasi lain yang mengubah jumlah saham atau permodalan dalam enam bulan setelah tanggal efektif."
   ],
   "fotoAdegan": "Workers on scaffolding at a mid-rise building construction site, cranes overhead, late afternoon light in Jakarta",
-  "takeaway": "Rencana stock split ini netral bagi fundamental Paragon Karya Perkasa, sebab yang berubah hanya jumlah dan nilai nominal saham, bukan jumlah modal, ekuitas, atau laba Perseroan. Pos yang tersentuh adalah jumlah saham beredar, yang bertambah sepuluh kali lipat menjadi 12 miliar lembar, sehingga laba per saham, yakni laba bersih dibagi jumlah saham, otomatis mengecil meski laba total dan persentase kepemilikan pemegang saham tidak berubah. Perlu dicatat juga bahwa laporan penilaian independen ini wajib disertakan karena saham PKPK pernah dihentikan sementara perdagangannya oleh BEI akibat pengawasan pasar dalam setahun terakhir, sebuah syarat tambahan dari aturan bursa, bukan indikasi soal rencana stock split itu sendiri. Yang perlu dipantau berikutnya adalah RUPSLB pada 11 Desember 2026, yang harus dihadiri minimal dua pertiga pemegang saham dan disetujui lebih dari dua pertiga suara yang hadir, karena jika gagal disetujui, persetujuan prinsip dari BEI otomatis batal dan rencana ini tidak bisa dilanjutkan.",
-  "sentimen": "netral"
+  "takeaway": "Keterbukaan informasi resmi ini tetap netral bagi fundamental Paragon Karya Perkasa, sebagaimana dinyatakan tegas dalam dokumen bahwa stock split tidak berdampak material pada kondisi keuangan maupun hukum Perseroan. Pos yang tersentuh hanya jumlah saham beredar, yang akan melonjak sepuluh kali lipat menjadi 12 miliar lembar, sehingga laba per saham, yakni laba bersih dibagi jumlah saham, otomatis mengecil meski laba total dan persentase kepemilikan pemegang saham tidak berubah. Dokumen ini juga memperjelas bahwa Perseroan tidak memiliki efek bersifat ekuitas lain yang bisa dikonversi menjadi saham, sehingga tidak ada dilusi tambahan dari sumber lain. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Jumat, 11 Desember 2026, karena jika kuorum atau suara setuju tidak tercapai, persetujuan prinsip BEI otomatis batal, sementara jika disetujui, pengumuman jadwal pasti pelaksanaan akan terbit di website BEI paling lambat 21 Desember 2026.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:05:34",
+    "ringkas": "Dokumen resmi stock split PKPK terbit, menambahkan jadwal penghentian pasar tunai 29-30 Desember dan pengumuman jadwal pasti 21 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E019_54b1b35e-6270-4fb8-87ac-386c6aa95058-20261209160536.pdf",
+    "judulIdx": "Pemecahan saham atau penggabungan saham"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:05:34",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB memutuskan rencana stock split"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pengumuman jadwal pasti stock split di website BEI"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Akhir perdagangan nilai nominal lama"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Awal perdagangan nominal baru, mulai penghentian pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Akhir penghentian pasar tunai dan recording date"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Distribusi saham baru via KSEI dan perdagangan pasar tunai dimulai lagi"
+   }
+  ],
+  "peristiwa": "stock-split"
  },
  {
   "slug": "pans-umumkan-rupslb-pemegang-saham-tercatat-18-november-2026",
@@ -55123,8 +55399,8 @@ var ARTICLES = [
  {
   "slug": "pkpk-beli-sisa-saham-dpal-rp722-miliar-ekuitas-turun-tajam",
   "category": "Aksi Korporasi",
-  "title": "PKPK Beli Sisa Saham [DPAL] Rp722 Miliar, Ekuitas Turun Tajam",
-  "deck": "Paragon Karya Perkasa (PKPK) akan membeli 50,99% sisa saham anak usahanya, DPAL, senilai Rp722,2 miliar dari pihak terafiliasi untuk menuntaskan akuisisi 99,99%.",
+  "title": "Akuisisi DPAL PKPK Rp722 Miliar: Penilai Independen Nilai [Wajar]",
+  "deck": "Penilai independen KJPP Ihot Dollar & Raymond menyatakan harga pembelian 50,99% sisa saham DPAL oleh PKPK senilai Rp722,2 miliar wajar, dua hari sebelum RUPSLB 11 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T10:14:37",
@@ -55133,18 +55409,39 @@ var ARTICLES = [
   "emiten": "PKPK",
   "tags": [
    "PKPK",
-   "Transaksi Material",
-   "Akuisisi",
-   "DPAL"
+   "DPAL",
+   "Transaksi Afiliasi",
+   "RUPSLB"
   ],
   "body": [
-   "Paragon Karya Perkasa Tbk (PKPK) berencana membeli 677.999 saham Seri A PT Deli Pratama Angkutan Laut (DPAL) dari PT Deli Indonesia Raya (DIR), serta 42.375 saham Seri B dari PT Karya Niaga Gemilang (KNG). Totalnya 720.374 saham atau 50,99% dari seluruh saham DPAL, dengan nilai transaksi Rp722,2 miliar, rinciannya Rp679,7 miliar untuk saham milik DIR dan Rp42,48 miliar untuk saham milik KNG. Transaksi ini adalah tahap kedua dan sekaligus terakhir dari rencana pembelian 99,99% saham DPAL yang disepakati dalam perjanjian pengikatan jual beli tanggal 24 April 2026. Tahap pertama, pembelian saham milik Resources Global Development Limited, sudah selesai pada 17 Juli 2026. Setelah tahap kedua ini rampung, kepemilikan PKPK di saham Seri A DPAL yang berhak suara naik dari 50,52% menjadi 99,99%, sementara DIR tetap memegang 1 saham Seri A. DPAL bergerak di bidang angkutan laut lewat armada tug boat, tongkang, dan kapal kargo, dan sudah menjadi anak usaha PKPK sejak tahap pertama selesai.",
-   "Karena DIR adalah pihak yang terafiliasi dengan PKPK, transaksi ini digolongkan sebagai Transaksi Afiliasi berdasarkan POJK 42/2020, meski perusahaan menyatakan tidak ada benturan kepentingan. Nilainya mencapai 67,30% dari ekuitas PKPK per laporan keuangan 31 Juli 2026, sehingga transaksi ini juga masuk kategori Transaksi Material menurut POJK 17/2020. Itu artinya PKPK wajib mendapat persetujuan pemegang saham independen lewat Rapat Umum Pemegang Saham Luar Biasa yang direncanakan digelar pada 11 Desember 2026. Pembayaran ke DIR dan KNG tidak dikenakan bunga dan harus dilunasi paling lambat 12 bulan sejak akta jual beli saham diteken, dananya akan bersumber dari fasilitas pembiayaan milik Perseroan. Akta jual beli ditargetkan terbit paling lambat 7 hari kerja setelah seluruh prasyarat terpenuhi, dengan batas akhir keseluruhan proses pada 31 Desember 2026.",
-   "Dari sisi laporan keuangan, total aset konsolidasian PKPK tidak berubah karena DPAL sudah tercatat sebagai anak usaha sejak tahap pertama. Perubahan besar justru terjadi di struktur liabilitas dan ekuitas. Total liabilitas naik 44,83% menjadi Rp2,34 triliun, terutama karena munculnya utang baru Rp722,2 miliar kepada DIR dan KNG. Sebaliknya, total ekuitas turun 67,35% dari Rp1,073 triliun menjadi Rp350,34 triliun, didorong oleh berkurangnya kepentingan nonpengendali (porsi kepemilikan minoritas di DPAL) sebesar Rp763,43 miliar seiring saham itu dibeli oleh PKPK."
+   "Penilai independen KJPP Ihot Dollar & Raymond menyatakan rencana pembelian 50,99% sisa saham PT Deli Pratama Angkutan Laut (DPAL) oleh Paragon Karya Perkasa Tbk (PKPK) senilai Rp722,2 miliar sebagai transaksi yang wajar. Kesimpulan ini disampaikan PKPK lewat dokumen tambahan keterbukaan informasi yang terbit 9 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan memutuskan nasib transaksi ini pada 11 Desember 2026.",
+   "Dalam penilaian bertanggal 9 Oktober 2026, penilai independen Sulistyawati Sendjaja menghitung nilai 50,99993% ekuitas DPAL sebesar Rp711,06 miliar, sedikit di bawah harga transaksi Rp722,2 miliar yang disepakati PKPK dengan penjual. Pendapat kewajaran yang terbit 3 November 2026 menyimpulkan bahwa rencana penambahan kepemilikan PKPK di DPAL ini wajar.",
+   "Transaksi ini adalah pembelian 677.999 saham Seri A DPAL dari PT Deli Indonesia Raya (DIR), pihak yang terafiliasi dengan PKPK lewat PT Deli Pratama Nusantara, serta 42.375 saham Seri B dari PT Karya Niaga Gemilang (KNG). Ini tahap kedua dan terakhir dari rencana pembelian 99,99% saham DPAL yang disepakati dalam perjanjian 24 April 2026, setelah tahap pertama rampung 17 Juli 2026. Setelah transaksi ini, kepemilikan PKPK di saham DPAL berhak suara naik dari 50,52% menjadi 99,99%, sementara DIR tetap memegang 1 saham Seri A.",
+   "Karena nilainya mencapai 67,30% dari ekuitas PKPK per 31 Juli 2026, transaksi ini wajib disetujui pemegang saham independen. Dampaknya pada laporan keuangan tetap seperti yang sudah diungkapkan sebelumnya, total aset tidak berubah karena DPAL sudah menjadi anak usaha sejak tahap pertama, tapi total liabilitas naik 44,83% menjadi Rp2,34 triliun akibat utang baru ke DIR dan KNG, sementara total ekuitas turun 67,35% dari Rp1,073 triliun menjadi Rp350,34 triliun karena porsi kepemilikan minoritas di DPAL berkurang."
   ],
   "fotoAdegan": "Tugboat pulling a loaded coal barge through a calm harbor channel, overcast sky, distant port cranes",
-  "takeaway": "Laporan ini condong negatif bagi kesehatan keuangan Paragon, sebab rasio utang terhadap ekuitas melonjak dari sekitar 1,5 kali menjadi hampir 6,7 kali akibat transaksi ini, padahal total aset perusahaan sama sekali tidak bertambah. Yang bergeser adalah struktur permodalan: utang baru Rp722,2 miliar ke DIR dan KNG membuat beban liabilitas naik 44,83%, sementara ekuitas, yaitu modal sendiri yang jadi penyangga kalau bisnis memburuk, susut lebih dari separuh karena porsi kepemilikan minoritas di DPAL yang tadinya tercatat sebagai ekuitas sekarang berubah jadi utang yang wajib dibayar PKPK. Di sisi lain ada kompensasinya, porsi laba DPAL yang masuk ke PKPK naik signifikan karena kepemilikan bertambah dari 50,52% menjadi 99,99%, meski ini tidak langsung berupa uang tunai. Yang perlu dipantau pemegang saham adalah hasil Rapat Umum Pemegang Saham Luar Biasa pada 11 Desember 2026, karena persetujuan pemegang saham independen adalah syarat wajib sebelum transaksi ini bisa berjalan, dan juga tenggat pembayaran utang ke DIR dan KNG paling lambat 12 bulan sejak akta diteken, yang akan menguji kemampuan arus kas Perseroan ke depan.",
-  "sentimen": "negatif"
+  "takeaway": "Rangkaian akuisisi DPAL ini tetap condong negatif bagi kesehatan keuangan PKPK, karena utang baru Rp722,2 miliar ke DIR dan KNG akan mendorong rasio utang terhadap modal sendiri melonjak hampir 6,7 kali, sementara dokumen terbaru ini hanya menambahkan unsur mitigasi berupa penilaian independen yang menyatakan harga pembelian itu wajar, bukan mengubah struktur permodalan tersebut. Yang tersentuh adalah ekuitas, yaitu modal sendiri yang jadi penyangga kalau bisnis memburuk, yang susut karena porsi kepemilikan minoritas di DPAL berubah status dari modal menjadi utang begitu dibeli penuh oleh PKPK. Penilaian wajar dari KJPP Ihot Dollar & Raymond memang mengurangi kekhawatiran bahwa harga ke pihak terafiliasi digelembungkan, sebab nilai appraisal Rp711,06 miliar hanya sedikit di bawah harga transaksi Rp722,2 miliar. Yang perlu dipantau pemegang saham sekarang adalah hasil RUPSLB pada 11 Desember 2026, karena persetujuan pemegang saham independen adalah syarat wajib sebelum transaksi berjalan, serta batas akhir penyelesaian seluruh proses pada 31 Desember 2026.",
+  "sentimen": "negatif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:55:11",
+    "ringkas": "Penilai independen menyatakan harga pembelian sisa saham DPAL oleh PKPK senilai Rp722,2 miliar wajar, menjelang RUPSLB 11 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E025A_590cde60-a1a9-4199-856e-d7cb5fbf6d91-20261209165512.pdf",
+    "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:55:11",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB persetujuan pemegang saham independen"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir penyelesaian transaksi dan akta jual beli saham"
+   }
+  ],
+  "peristiwa": "transaksi"
  },
  {
   "slug": "harga-emas-antam-turun-jadi-rp2-537-000-per-gram",

@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit BALI Rp414,85 Miliar: [Mandiri] Danai Pelunasan Sukuk",
+  "deck": "BALI teken fasilitas kredit investasi Rp414,85 miliar dari Bank Mandiri untuk melunasi sukuk jatuh tempo, dijamin 511 menara telekomunikasi senilai Rp555,4 miliar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BALI",
+   "Bank Mandiri",
+   "kredit investasi",
+   "sukuk"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BALI_E019_1caf7c8d-97ff-4751-a86a-5afd43415984-20261209170243.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "imfi-siapkan-rp32-285-miliar-pelunasan-obligasi-seri-c-2027",
+  "category": "Aksi Korporasi",
+  "title": "IMFI Siapkan Rp32,285 Miliar [Pelunasan] Obligasi Seri C 2027",
+  "deck": "IMFI menyiapkan dana Rp32,285 miliar untuk pelunasan pokok dan bunga ke-20 Obligasi Berkelanjutan IV Tahap III Seri C yang jatuh tempo 25 Maret 2027.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IMFI",
+   "Indomobil Finance",
+   "obligasi",
+   "pelunasan utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IMFI_E019_f0423fa6-c180-40da-805f-fe093cd6d543-20261209165557.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nfcx-direktur-niko-navea-aquino-mundur-tunggu-rups",
+  "category": "Aksi Korporasi",
+  "title": "NFCX: Direktur Niko Navea Aquino [Mundur], Tunggu RUPS",
+  "deck": "Direktur Niko Navea Aquino mengajukan pengunduran diri efektif 7 Desember 2026; keputusan final menunggu Rapat Umum Pemegang Saham NFCX terdekat.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NFCX",
+   "pengunduran diri direktur",
+   "tata kelola perusahaan",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NFCX_E019_41417a8d-7935-48f5-84a9-e4599a367ba7-20261209165439.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ri-ue-genjot-harmonisasi-standar-jelang-ieu-cepa-2027",
   "category": "Global",
   "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
@@ -75,6 +123,54 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "stock-split-prda-1-5-efektif-18-desember-saham-jadi-rp20",
+  "category": "Aksi Korporasi",
+  "title": "Stock Split PRDA 1:5 [Efektif] 18 Desember, Saham Jadi Rp20",
+  "deck": "Stock split PRDA rasio 1:5 mulai berlaku 18 Desember 2026, jumlah saham beredar naik dari 937,5 juta menjadi 4,6875 miliar lembar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PRDA",
+   "stock split",
+   "pemecahan saham",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PRDA_E019_137a1ad1-b29a-4e04-ac20-47c317917d6d-20261209162434.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "real-anak-usaha-tambah-kbli-ai-dan-perangkat-lunak",
+  "category": "Aksi Korporasi",
+  "title": "REAL: Anak Usaha Tambah KBLI [AI] dan Perangkat Lunak",
+  "deck": "RGST, anak usaha Repower Asia Indonesia (REAL), menambah dua KBLI bidang software dan jasa IT setelah disetujui pemegang saham dan Menteri Hukum pada 9 Desember 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "REAL",
+   "RGST",
+   "KBLI",
+   "AI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_REAL_E019_7e49ad82-8512-446e-940c-c28f4312671e-20261209162308.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ppgd-pemberhentian-komisaris-mei-ling-susunan-baru-8-orang",
+  "category": "Aksi Korporasi",
+  "title": "PPGD: [Pemberhentian] Komisaris Mei Ling, Susunan Baru 8 Orang",
+  "deck": "Pegadaian (PPGD) memberhentikan Komisaris Mei Ling efektif 4 November 2026, menyusun ulang Dewan Komisaris menjadi delapan orang, dua di antaranya masih menunggu persetujuan OJK.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGD",
+   "Pegadaian",
+   "Dewan Komisaris",
+   "Perubahan Pengurus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PPGD_E036_d0931075-5fc0-4c98-a04a-d52395c06342-20261209162100.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "durian-ekspor-jadi-andalan-ekonomi-transmigrasi",
   "category": "UMKM",
   "title": "[Durian] Ekspor Jadi Andalan Ekonomi Transmigrasi",
@@ -124,6 +220,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482764-bri-wealth-dialogues-2026-angkat-perspektif-pengelolaan-kekayaan-lintas-generasi"
+ },
+ {
+  "slug": "tpma-direktur-lepas-1-04-juta-saham-free-float-ke-27-30",
+  "category": "Aksi Korporasi",
+  "title": "TPMA: Direktur [Lepas] 1,04 Juta Saham, Free Float ke 27,30%",
+  "deck": "Direktur Daniel Wardojo mengurangi kepemilikan sahamnya di TPMA sebesar 1,04 juta lembar, sementara porsi saham publik naik tipis ke 27,30 persen.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPMA",
+   "Trans Power Marine",
+   "struktur pemegang saham",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TPMA_E009_ff5c9e30-a37e-41d9-87cb-97f9ea7d9160-20261209154416.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
@@ -6405,117 +6517,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481344-jasa-marga-raih-platinum-rating-dalam-ajang-asrrat-2026"
- },
- {
-  "slug": "dematerialisasi-lpli-batas-konversi-sks-warkat-hingga-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "Dematerialisasi LPLI: [Batas] Konversi SKS Warkat hingga 6 Mei 2030",
-  "deck": "Star Pacific Tbk mewajibkan pemegang saham berbentuk warkat mengembalikan Surat Kolektif Saham ke PT Sharestar Indonesia untuk dikonversi jadi saham tanpa warkat, batas waktu 6 Mei 2030.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LPLI",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_LPLI_E019_a0e5099c-f163-4ed0-a7d5-98f9b3619f79-20261201164320.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-interim-adro-efektif-9-des",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen Interim ADRO, Efektif 9 Des",
-  "deck": "Harga pelaksanaan dan rasio konversi waran ADROZPCG7A dan ADROZPCM7A disesuaikan menyusul dividen interim ADRO senilai US$350 juta, efektif 9 Desember 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "ADRO",
-   "waran terstruktur",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ZP_E019_a142c226-421a-42c7-9cf5-6d58ba0b5bf7-20261201163203.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penjelasan-volatilitas-cbpe-tak-ada-aksi-korporasi-baru",
-  "category": "Aksi Korporasi",
-  "title": "Penjelasan Volatilitas CBPE: [Tak Ada] Aksi Korporasi Baru",
-  "deck": "Merespons surat Bursa soal lonjakan harga dan transaksi saham 18-26 November, CBPE sebut tidak ada informasi material baru dan pemegang saham utama belum berencana melepas sahamnya.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBPE",
-   "Citra Buana Prasida",
-   "Bursa Efek Indonesia",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CBPE_E023A_0924f534-67b6-4e76-8140-54c1781cd9b7-20261201161133.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-fast-pendapatan-naik-16-ekuitas-susut-40",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose FAST: Pendapatan Naik 16%, [Ekuitas] Susut 40%",
-  "deck": "Materi public expose PT Fast Food Indonesia Tbk (FAST) mencatat pendapatan 9M 2026 naik 16% menjadi Rp4,13 triliun, sementara ekuitas tergerus 39,9% menjadi Rp262 miliar.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FAST",
-   "Fast Food Indonesia",
-   "public expose",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FAST_E003_d033a277-2c84-4f21-8e72-97438d5d1b48-20261201160111.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-fire-7-desember-laba-balik-positif-rp2-56-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose FIRE 7 Desember: [Laba] Balik Positif Rp2,56 Miliar",
-  "deck": "FIRE membalik rugi Rp7,92 miliar jadi laba Rp2,56 miliar di sembilan bulan 2026, meski pendapatan turun dan kas menyusut tajam, materi dipaparkan dalam public expose 7 Desember.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FIRE",
-   "batu bara",
-   "public expose",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_FIRE_E003_8f16d1c4-9e79-42c9-8142-bfeacd065055-20261201154858.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "surplus-dagang-ri-oktober-susut-jadi-us-1-65-miliar",
-  "category": "Perdagangan",
-  "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
-  "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
-  "tags": [
-   "bps",
-   "neraca-dagang",
-   "ekspor-impor",
-   "ekonomi"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "impor-ri-oktober-tembus-us-26-2-miliar",
-  "category": "Perdagangan",
-  "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
-  "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
-  "tags": [
-   "impor",
-   "bps",
-   "perdagangan",
-   "ekonomi"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
  }
 ];

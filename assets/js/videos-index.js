@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "8SYHO1H8BJs",
+  "title": "Nataru 2026, Momentum Liburan dan Ekonomi Bergerak",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
+  "takeaway": "Stimulus libur Nataru berdampak langsung pada mobilitas masyarakat serta perputaran ekonomi di sektor transportasi dan pariwisata."
+ },
+ {
+  "id": "EF17pKoxI4s",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "AKIM",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, hasil kerja sama Indonesia dan China.",
+  "takeaway": "Peresmian ini menandai langkah hilirisasi industri baterai dan investasi asing di sektor manufaktur kendaraan listrik nasional."
+ },
+ {
+  "id": "nKfKxC-phaw",
+  "title": "Presiden Prabowo Apresiasi Cepatnya Pembangunan Pabrik Baterai",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto memuji kecepatan pembangunan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, yang diresmikan pada Rabu, 9 Desember 2026.",
+  "takeaway": "Apresiasi pemerintah menegaskan dukungan kebijakan terhadap pengembangan industri baterai dan kendaraan listrik di dalam negeri."
+ },
+ {
   "id": "wLpB6ooUfW8",
   "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
   "category": "Industri",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "Indonesia Business Forum mengulas kemampuan APBN menanggung beban subsidi BBM jika angkanya menembus Rp500 triliun, menyusul usulan OECD memangkas subsidi bertahap mulai 2027.",
   "takeaway": "Menyoroti tekanan fiskal dari subsidi energi yang berpotensi membengkak dan memengaruhi kesehatan APBN."
- },
- {
-  "id": "27VoHd2HTc8",
-  "title": "Anggota DEN RI Soroti Beban Subsidi BBM Lebih dari Rp500 Triliun",
-  "category": "Makroekonomi",
-  "program": "Indonesia Business Forum",
-  "summary": "Anggota Dewan Ekonomi Nasional menyoroti beban subsidi BBM yang berpotensi melebihi Rp500 triliun. OECD mengusulkan pengurangan subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan langsung.",
-  "takeaway": "Beban subsidi energi langsung memengaruhi postur APBN dan arah kebijakan fiskal, sehingga relevan bagi pembaca yang mengikuti isu ekonomi makro."
- },
- {
-  "id": "qcWgi0ZaUYI",
-  "title": "Ekonomi Iran Anjlok, Riyal Tembus 3 Juta per Dolar AS",
-  "category": "Global",
-  "program": "Onenews Update",
-  "summary": "Nilai tukar riyal Iran terus merosot hingga menembus level 3 juta riyal per dolar AS, mencerminkan tekanan ekonomi yang makin berat bagi negara tersebut.",
-  "takeaway": "Pelemahan ekstrem mata uang Iran jadi indikator risiko ekonomi yang relevan bagi pembaca yang mengamati dinamika pasar global."
- },
- {
-  "id": "kFHq_-MeorM",
-  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
-  "category": "Energi",
-  "program": "Indonesia Business Forum",
-  "summary": "OECD mengusulkan agar Indonesia mengurangi subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan tunai yang lebih tepat sasaran.",
-  "takeaway": "Arah kebijakan subsidi BBM penting diikuti karena berdampak langsung pada anggaran negara dan daya beli masyarakat."
  }
 ];

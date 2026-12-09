@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "8SYHO1H8BJs",
+  "title": "Nataru 2026, Momentum Liburan dan Ekonomi Bergerak",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
+  "takeaway": "Stimulus libur Nataru berdampak langsung pada mobilitas masyarakat serta perputaran ekonomi di sektor transportasi dan pariwisata.",
+  "terbit": "2026-12-09T12:00:58+00:00"
+ },
+ {
+  "id": "EF17pKoxI4s",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "AKIM",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, hasil kerja sama Indonesia dan China.",
+  "takeaway": "Peresmian ini menandai langkah hilirisasi industri baterai dan investasi asing di sektor manufaktur kendaraan listrik nasional.",
+  "terbit": "2026-12-09T11:39:31+00:00"
+ },
+ {
+  "id": "nKfKxC-phaw",
+  "title": "Presiden Prabowo Apresiasi Cepatnya Pembangunan Pabrik Baterai",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto memuji kecepatan pembangunan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, yang diresmikan pada Rabu, 9 Desember 2026.",
+  "takeaway": "Apresiasi pemerintah menegaskan dukungan kebijakan terhadap pengembangan industri baterai dan kendaraan listrik di dalam negeri.",
+  "terbit": "2026-12-09T11:16:28+00:00"
+ },
+ {
   "id": "wLpB6ooUfW8",
   "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
   "category": "Industri",

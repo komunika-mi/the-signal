@@ -5,6 +5,73 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi",
+  "category": "Bisnis",
+  "title": "KUHAP Baru Beri Korban Pencucian Uang Hak [Ganti Rugi]",
+  "deck": "PPATK dan Kemenko Hukum mendorong pemulihan kerugian korban pencucian uang lewat sita aset dan ganti rugi berdasarkan KUHP dan KUHAP baru, walau hasil kejahatan sudah habis dipakai pelaku.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi.jpg",
+  "imageV": "mxg3dtdi",
+  "tags": [
+   "PPATK",
+   "Pencucian Uang",
+   "KUHAP",
+   "Restitusi Korban"
+  ],
+  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html",
+  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
+ },
+ {
+  "slug": "kppu-ingatkan-koperasi-merah-putih-jangan-gilas-umkm-lokal",
+  "category": "UMKM",
+  "title": "KPPU Ingatkan Koperasi Merah Putih [Jangan] Gilas UMKM Lokal",
+  "deck": "KPPU mengingatkan agar program Koperasi Desa/Kelurahan Merah Putih tidak menutup kesempatan usaha UMKM, koperasi, dan BUMDes yang sudah berjalan lebih dulu.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "KPPU",
+   "Koperasi Merah Putih",
+   "UMKM",
+   "Agrinas Pangan"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dorong-program-kdkmp-tetap-jaga-persaingan-usaha-yang-sehat",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kppu-rampungkan-pemeriksaan-kasus-akuisisi-mandala-oleh-mufg",
+  "category": "Bisnis",
+  "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
+  "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "MUFG",
+   "Mandala Multifinance",
+   "Akuisisi Saham"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-rampungkan-pemeriksaan-akuisisi-mandala-multifinance-oleh-mufg-putusan-segera-diproses",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026",
+  "category": "Industri",
+  "title": "92 Inisiatif Bisnis [Hijau] Diganjar di ICS Award 2026",
+  "deck": "Ajang ICS Award 2026 di Bandung memberi penghargaan kepada 92 inisiatif keberlanjutan terbaik dari 435 pendaftar di 19 kategori, bagian dari dorongan ekonomi hijau Indonesia.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026.jpg",
+  "imageV": "mxg3dtx6",
+  "tags": [
+   "ekonomi hijau",
+   "ICS Award",
+   "keberlanjutan",
+   "Kota Bandung"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482789-mendorong-ekonomi-hijau-92-praktik-keberlanjutan-korporasi-dapat-apresiasi"
+ },
+ {
   "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
   "category": "Aksi Korporasi",
   "title": "Fasilitas Kredit BALI Rp414,85 Miliar: [Mandiri] Danai Pelunasan Sukuk",
@@ -1658,7 +1725,7 @@ var ARTICLES = [
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
   "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
   "date": "7 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "SETARA",
@@ -1674,7 +1741,7 @@ var ARTICLES = [
   "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
   "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
   "date": "7 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -2251,7 +2318,7 @@ var ARTICLES = [
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
   "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
   "date": "7 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "MBG",
    "KPPU",
@@ -2957,7 +3024,7 @@ var ARTICLES = [
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
   "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
   "date": "4 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "Harbolnas",
    "UMKM",
@@ -3977,7 +4044,7 @@ var ARTICLES = [
   "title": "Harga Kedelai [Naik] 25%, KPPU Pantau Pasokan Tahu-Tempe Bandung",
   "deck": "KPPU turun ke sentra produksi tahu di Sukahaji, Bandung, setelah harga kedelai impor naik 25 persen dalam empat bulan menjadi Rp12.000 per kilogram.",
   "date": "4 Desember 2026",
-  "image": "assets/img/batik-umkm.jpg",
+  "image": "assets/img/kopi-roasting.jpg",
   "tags": [
    "kedelai",
    "tahu tempe",
@@ -4786,7 +4853,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/negosiasi-dagang-meja.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -4802,7 +4869,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan [Persekongkolan] Revitalisasi Pasar Ciparay",
   "deck": "KPPU memeriksa kepala desa dan seorang pedagang Pasar Ciparay untuk menelusuri proses pemilihan mitra revitalisasi, menjelang pemeriksaan Terlapor pada 8 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -5836,7 +5903,7 @@ var ARTICLES = [
   "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
   "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
   "date": "2 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "Indonesia-AS",
    "Perdagangan",
@@ -6001,7 +6068,7 @@ var ARTICLES = [
   "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
   "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
   "date": "2 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "OECD",
    "Perlindungan Konsumen",
@@ -6395,7 +6462,7 @@ var ARTICLES = [
   "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
   "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
+  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
   "tags": [
    "bps",
    "hotel",
@@ -6411,7 +6478,7 @@ var ARTICLES = [
   "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
   "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "bps",
    "wisatawan",
@@ -6443,7 +6510,7 @@ var ARTICLES = [
   "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
   "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "padat karya",
    "Bank Indonesia",
@@ -6452,70 +6519,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "adhi-hadapi-pkpu-baru-dari-cv-cahaya-sampurna-di-pn-surabaya",
-  "category": "Aksi Korporasi",
-  "title": "ADHI Hadapi [PKPU Baru] dari CV Cahaya Sampurna di PN Surabaya",
-  "deck": "CV Cahaya Sampurna mendaftarkan permohonan PKPU terhadap ADHI di Pengadilan Niaga PN Surabaya pada 26 November 2026. Perseroan belum menerima pemberitahuan resmi dari pengadilan.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "PKPU",
-   "Adhi Karya",
-   "Pengadilan Niaga"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ADHI_E019_f2cf0297-4283-41c0-85e8-940a0c9efcbc-20261201180230.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-ptpw-2026-akuisisi-anak-usaha-rp7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PTPW 2026: [Akuisisi] Anak Usaha Rp7 Miliar",
-  "deck": "PTPW menyerahkan materi Public Expose 2026 ke BEI, memuat aset Rp785,5 miliar per September 2026 dan akuisisi entitas anak baru senilai Rp7,02 miliar.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPW",
-   "public expose",
-   "laporan keuangan",
-   "akuisisi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPW_E003_4d9b8787-0ae2-4093-bfda-54ba43ea80eb-20261201172907.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-disesuaikan-usai-adro-bagi-dividen-us-350-juta",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR [Disesuaikan] usai ADRO Bagi Dividen US$350 Juta",
-  "deck": "RHB Sekuritas Indonesia menyesuaikan rasio dan harga pelaksanaan waran terstruktur DR beracuan ADRO, menyusul dividen tunai ADRO senilai US$350 juta yang dibayar 17 Desember 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "ADRO",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DR_E019_428d3aeb-a13e-49e7-9e8f-8de406b58b1d-20261201171126.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jasa-marga-raih-rating-platinum-di-asrrat-2026",
-  "category": "BUMN",
-  "title": "Jasa Marga Raih Rating [Platinum] di ASRRAT 2026",
-  "deck": "Jasa Marga naik dari rating Gold ke Platinum dalam ASRRAT 2026 atas laporan keberlanjutan 2025, menyusul penerapan tata kelola ESG yang lebih ketat.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/jasa-marga-raih-rating-platinum-di-asrrat-2026.jpg",
-  "imageV": "mx4lncvk",
-  "tags": [
-   "Jasa Marga",
-   "ESG",
-   "ASRRAT",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481344-jasa-marga-raih-platinum-rating-dalam-ajang-asrrat-2026"
  }
 ];

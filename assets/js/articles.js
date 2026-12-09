@@ -84,6 +84,94 @@ var ARTICLES = [
   "takeaway": "Yang berubah bukan putusan, melainkan tahapan: pemeriksaan atas akuisisi saham Mandala Multifinance oleh MUFG Bank resmi berakhir, dan kasusnya kini masuk musyawarah majelis komisi yang dibatasi maksimal 30 hari kerja. Pihak yang langsung terdampak adalah MUFG Bank selaku pihak yang diduga telat melapor akuisisi ke KPPU, serta Mandala Multifinance dan pemegang sahamnya yang transaksinya sedang diuji kepatuhannya. Siaran pers ini belum menyebut ada tidaknya pelanggaran, apalagi nilai sanksi, karena itu baru ditentukan setelah musyawarah selesai. Yang perlu dipantau adalah putusan Majelis Komisi yang diperkirakan terbit sekitar pertengahan hingga akhir Januari 2027, mengingat batas 30 hari kerja dihitung sejak sidang 9 Desember 2026, karena di situlah baru jelas apakah MUFG terbukti melanggar kewajiban notifikasi akuisisi dalam Pasal 29 UU Nomor 5 Tahun 1999."
  },
  {
+  "slug": "public-expose-gtsi-15-desember-rugi-us-1-22-juta-di-kuartal-iii",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose GTSI 15 Desember: [Rugi] US$1,22 Juta di Kuartal III",
+  "deck": "Materi Public Expose Tahunan GTSI menunjukkan laba bersih kuartal III 2026 berbalik rugi US$1,22 juta, meski pendapatan naik 2,2 persen dan kargo LNG tumbuh 34 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T19:01:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GTSI_E003_5de645e8-ba65-49b9-8657-2a633ce1c227-20261209190136.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTSI",
+  "tags": [
+   "GTSI",
+   "Public Expose",
+   "LNG",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT GTS Internasional Tbk (GTSI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 9 Desember 2026, menjelang acara paparan publik yang dijadwalkan 15 Desember 2026. Dalam materi itu, perusahaan pelayaran dan logistik LNG ini melaporkan pendapatan usaha konsolidasi 2025 sebesar US$34,7 juta, naik 7,92 persen dari tahun sebelumnya, dengan laba bersih US$1,5 juta. Pada kuartal III 2026, pendapatan naik tipis 2,2 persen menjadi US$27,4 juta dibanding periode sama tahun lalu, tetapi laba bersih berbalik menjadi rugi US$1,22 juta, dari sebelumnya laba US$4,88 juta pada kuartal III 2025.",
+   "Margin laba usaha anjlok dari 17,9 persen pada kuartal III 2025 menjadi hanya 0,8 persen pada kuartal III 2026, sementara margin laba bersih berubah dari 18,2 persen menjadi negatif 4,4 persen. Total liabilitas perusahaan per September 2026 naik 28 persen menjadi US$76,96 juta, sementara ekuitas turun 6,4 persen menjadi US$64,76 juta dibanding posisi setahun sebelumnya. Rasio liabilitas terhadap ekuitas naik dari 0,87 kali menjadi 1,19 kali, dan rasio lancar yang mengukur kemampuan membayar utang jangka pendek turun dari 2,05 kali menjadi 1,10 kali.",
+   "Untuk tahun buku 2025, GTSI membagikan dividen tunai total Rp15,82 miliar atau Rp1 per saham untuk 15.819.142.767 saham yang beredar. Perusahaan juga melaporkan kenaikan volume kargo LNG yang diangkut pada 2026 menjadi 63 kargo, naik 34 persen dari 47 kargo pada 2025, dengan proyeksi 76 kargo pada 2027. Untuk ekspansi, GTSI menyiapkan belanja modal US$100-150 juta pada 2027 untuk tiga proyek: konversi satu kapal LNG menjadi unit penyimpanan dan regasifikasi terapung (FSRU) yang ditargetkan pada kuartal IV 2027, penambahan dua unit kapal semi-refrigerated gas carrier pada kuartal II 2027, dan ekspansi jasa pengelolaan kapal (ship management) pada kuartal I 2027. Perusahaan memproyeksikan belanja modal ini dapat mendongkrak pendapatan lebih dari 20 persen."
+  ],
+  "fotoAdegan": "LNG tanker ship docked at a loading terminal, cranes and pipelines visible, tropical coastline in the background, daylight",
+  "takeaway": "Laporan ini condong negatif karena performa kuartal III 2026 menunjukkan pembalikan dari laba menjadi rugi, bukan sekadar perlambatan. Dua pos yang tersentuh perlu dicermati: ekuitas, yakni modal pemegang saham setelah dikurangi utang, turun 6,4 persen, sementara utang tumbuh lebih cepat daripada modal sehingga rasio utang terhadap ekuitas naik dari 0,87 kali ke 1,19 kali, dan rasio lancar yang mengukur kemampuan bayar utang jangka pendek melemah dari 2,05 kali ke 1,10 kali meski masih di atas batas aman. Di sisi lain, pembagian dividen Rp15,82 miliar dan rencana belanja modal besar untuk FSRU serta kapal baru pada 2027 menunjukkan manajemen tetap yakin pada pertumbuhan jangka panjang. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam acara Public Expose Tahunan pada 15 Desember 2026, khususnya soal sebab rugi kuartal III dan kejelasan realisasi belanja modal US$100-150 juta pada 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 GTSI"
+   }
+  ]
+ },
+ {
+  "slug": "pengambilalihan-grpm-oleh-tunas-binatama-batal-per-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan GRPM oleh Tunas Binatama [Batal] per 9 Desember",
+  "deck": "Rencana pengambilalihan GRPM oleh PT Tunas Binatama Lestari dibatalkan pada 9 Desember 2026, mengakhiri negosiasi yang berjalan sejak Februari 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T18:36:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GRPM_E019_12c16a89-b902-4928-a8bf-acb6f7faa96c-20261209183633.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GRPM",
+  "tags": [
+   "GRPM",
+   "pengambilalihan",
+   "Tunas Binatama Lestari",
+   "pembatalan akuisisi"
+  ],
+  "body": [
+   "PT Graha Prima Mentari Tbk (GRPM) menyampaikan bahwa rencana pengambilalihan sahamnya oleh PT Tunas Binatama Lestari resmi dibatalkan. Pembatalan ini disepakati bersama antara Tunas Binatama Lestari, selaku calon pengendali baru, dengan dua pihak penjual yaitu PT Prima Multi Usaha Indonesia Tbk dan Agus Susanto, terhitung sejak 9 Desember 2026.",
+   "Rencana pengambilalihan ini sebelumnya dituangkan dalam term sheet yang diteken 12 Februari 2026 dan sempat diubah melalui addendum pada 2 September 2026. Proses negosiasinya sendiri sudah diumumkan ke publik sejak 13 Februari 2026. Dalam surat pembatalannya, Tunas Binatama Lestari menyebut keputusan untuk tidak melanjutkan transaksi diambil setelah mengevaluasi perkembangan transaksi serta berbagai aspek yang relevan, tanpa merinci alasan spesifiknya.",
+   "GRPM, yang bergerak di bisnis distribusi minuman berkarbonasi, menyatakan pembatalan ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan. Dengan batalnya transaksi ini, struktur pemegang saham pengendali GRPM tetap berada di tangan PT Prima Multi Usaha Indonesia Tbk dan Agus Susanto seperti sebelumnya, tanpa perubahan kepemilikan ke pihak baru."
+  ],
+  "fotoAdegan": "Workers loading crates of bottled soft drinks onto a delivery truck at a warehouse, daylight in Indonesia.",
+  "takeaway": "Pembatalan ini kami nilai netral bagi fundamental GRPM, karena tidak ada perubahan kepemilikan, dana masuk, atau operasional yang benar-benar terjadi, hanya kembalinya status ke kondisi sebelum negosiasi dimulai. Yang tersentuh di sini sebenarnya adalah struktur pemegang saham pengendali, bukan pos keuangan seperti ekuitas atau arus kas, sehingga investor perlu tahu bahwa rencana masuknya pemain baru yang sempat dinegosiasikan hampir setahun ini tidak jadi terwujud. Pelaku pasar biasanya memperhatikan pergantian pengendali karena bisa membawa suntikan modal atau arah bisnis baru, jadi batalnya rencana ini berarti potensi itu untuk saat ini tertutup. Dokumen tidak menyebut rencana lanjutan atau tenggat baru, sehingga yang perlu dipantau adalah apakah GRPM atau pemegang saham pengendalinya mengumumkan calon investor baru ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "rmko-jelaskan-lonjakan-saham-20-47-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "RMKO Jelaskan Lonjakan Saham 20,47%: [Tak Ada] Fakta Material",
+  "deck": "Saham RMKO melonjak 20,47% ke Rp206 pada 7 Desember 2026 dengan volume melesat tajam. Perseroan menyatakan tidak ada informasi material yang mendasarinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T18:32:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_RMKO_E023A_60122237-2695-4846-a6ce-1514ae5d3e50-20261209183203.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RMKO",
+  "tags": [
+   "RMKO",
+   "volatilitas saham",
+   "UMA",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Royaltama Mulia Kontraktorindo Tbk (RMKO) menjelaskan kepada Bursa Efek Indonesia bahwa lonjakan harga dan volume perdagangan sahamnya pada 7 Desember 2026 tidak dipicu oleh informasi material apa pun. Dalam surat bernomor 58/CS/RMKO/12/2026 yang ditandatangani Sekretaris Perusahaan Elbert, perseroan merespons permintaan penjelasan Bursa setelah volume transaksi sahamnya melonjak menjadi 78.489.300 saham dengan frekuensi 13.104 kali, dibandingkan hari bursa sebelumnya yang hanya 2.997.400 saham dengan frekuensi 533 kali. Harga saham ditutup naik Rp35 atau 20,47 persen, dari Rp171 menjadi Rp206.",
+   "Dalam penjelasan tertulis itu, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material sesuai Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E yang dapat mempengaruhi harga saham atau keputusan investor. Perseroan juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017, serta tidak memiliki rencana aksi korporasi yang akan mempengaruhi pencatatan sahamnya di Bursa dalam tiga bulan mendatang.",
+   "Perseroan menambahkan bahwa pemegang saham utamanya saat ini tidak memiliki rencana yang akan mengubah kepemilikan sahamnya di RMKO. Jawaban ini disampaikan menyusul surat permintaan penjelasan dari Kepala Divisi Penilaian Perusahaan 2 Bursa Efek Indonesia, Adi Pratomo Aryyanto, terkait pergerakan saham RMKO yang tidak biasa tersebut."
+  ],
+  "fotoAdegan": "Construction workers in hard hats operating machinery at a building site with cranes under bright midday sun",
+  "takeaway": "Penjelasan ini netral bagi RMKO, karena hanya menegaskan ketiadaan informasi baru dan tidak mengubah apa pun pada bisnis maupun keuangan perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh dalam dokumen ini, sehingga lonjakan harga dan volume transaksi pada 7 Desember tampak lebih didorong oleh aktivitas perdagangan di pasar ketimbang perubahan fundamental perseroan. Yang perlu dicermati selanjutnya adalah apakah Bursa akan mengambil langkah lanjutan seperti pemantauan khusus atas pola transaksi RMKO, mengingat perseroan sendiri menyatakan tidak berencana melakukan aksi korporasi apa pun dalam tiga bulan ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026",
   "category": "Industri",
   "title": "92 Inisiatif Bisnis [Hijau] Diganjar di ICS Award 2026",
@@ -108,6 +196,181 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah secara konkret di sini adalah pemberian penghargaan, bukan aturan atau insentif baru: 92 inisiatif keberlanjutan dari 435 perusahaan pendaftar diganjar di 19 kategori pada ajang yang sudah memasuki tahun ketiga. Yang terdampak langsung adalah perusahaan peserta yang programnya diakui, sementara kehadiran pejabat Bappenas dan Kementerian Lingkungan Hidup menunjukkan pemerintah turut mengamati perkembangan praktik keberlanjutan di sektor industri. Namun berita ini tidak menyebut angka pendaftar pada edisi-edisi sebelumnya, sehingga belum bisa dipastikan apakah minat dunia usaha pada ekonomi hijau memang terus bertambah atau sekadar stabil dari tahun ke tahun. Yang perlu dicek untuk menjawabnya adalah data pendaftar ICS Award edisi berikutnya atau laporan keberlanjutan resmi dari perusahaan-perusahaan yang menang tahun ini.",
   "imageV": "mxg3dtx6"
+ },
+ {
+  "slug": "bata-public-expose-14-des-defisiensi-modal-capai-rp193-miliar",
+  "category": "Aksi Korporasi",
+  "title": "BATA Public Expose 14 Des: [Defisiensi Modal] Capai Rp193 Miliar",
+  "deck": "Materi Public Expose 9M 2026 BATA menunjukkan rugi usaha melebar 22,81% dan defisiensi modal membesar ke Rp193,19 miliar, sementara kas tergerus tajam.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:46:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BATA_E003_694823c2-8c2b-4be5-82fb-d6657b5facc7-20261209174631.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BATA",
+  "tags": [
+   "BATA",
+   "Sepatu Bata",
+   "Public Expose",
+   "Defisiensi Modal"
+  ],
+  "body": [
+   "PT Sepatu Bata Tbk (BATA) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Zoom pada Senin, 14 Desember 2026 pukul 14.00 WIB. Materi presentasi yang disampaikan ke Bursa Efek Indonesia menunjukkan kinerja sembilan bulan pertama 2026 (9M 2026) masih mencatat rugi, dengan penjualan neto turun 1,13 persen menjadi Rp234,27 miliar dari Rp236,93 miliar pada periode yang sama tahun lalu.",
+   "Meski penjualan turun, laba kotor BATA justru naik 11,31 persen menjadi Rp100,22 miliar karena perusahaan menekan beban pokok penjualan 8,75 persen, sehingga margin kotor naik 478 basis poin menjadi 42,78 persen. Namun penghematan itu tergerus oleh kenaikan beban penjualan dan pemasaran 13,36 persen menjadi Rp114,07 miliar serta beban umum dan administrasi yang melonjak 61,17 persen menjadi Rp48,59 miliar. Akibatnya, rugi usaha melebar 22,81 persen menjadi Rp54,26 miliar dan rugi periode berjalan membesar 18,15 persen menjadi Rp61,58 miliar, membuat rugi per saham dasar melebar dari Rp39,99 menjadi Rp47,18.",
+   "Di sisi posisi keuangan, total aset BATA per 30 September 2026 turun menjadi Rp256,94 miliar dari Rp282,56 miliar pada akhir 2025, sementara total liabilitas naik menjadi Rp450,14 miliar dari Rp414,21 miliar. Kondisi ini membuat ekuitas perusahaan semakin negatif, dari defisiensi modal Rp131,65 miliar menjadi Rp193,19 miliar, dengan rasio utang terhadap aset mencapai 175,19 persen. Kas di bank pada akhir periode juga turun tajam menjadi Rp9,02 miliar dari Rp29,88 miliar, meski arus kas dari aktivitas operasi masih positif Rp25,45 miliar.",
+   "Untuk memperkuat likuiditas, Perseroan menjelaskan telah menyelesaikan penjualan aset di Purwakarta senilai Rp79,00 miliar pada 30 Oktober 2026, menarik pinjaman dari Bata Brands SA senilai US$2 juta pada Mei 2026, dan mendapat tambahan pinjaman US$1 juta setara Rp17,90 miliar pada Oktober 2026. BATA saat ini mengoperasikan 217 gerai aktif di seluruh Indonesia dengan jajaran direksi dipimpin Presiden Direktur Raymond Chew dan Direktur Keuangan Anibal Torres, didampingi Presiden Komisaris Shaibal Sinha."
+  ],
+  "fotoAdegan": "Rows of shoes displayed on shelves inside a mall footwear store, shoppers browsing quietly, bright retail lighting",
+  "takeaway": "Materi ini condong negatif bagi BATA karena rugi usaha dan rugi periode berjalan sama-sama melebar dibanding tahun lalu, sementara kas di bank menyusut drastis dari Rp29,88 miliar menjadi Rp9,02 miliar. Pos yang tersentuh adalah ekuitas, yang oleh perusahaan disebut 'defisiensi modal', artinya total utang BATA sudah melampaui total asetnya sehingga rasio utang terhadap aset tercatat 175,19 persen; arus kas dari operasi usaha masih positif Rp25,45 miliar tapi turun dari Rp42,43 miliar tahun lalu, dan rugi per saham ikut melebar jadi Rp47,18 dari Rp39,99, yang berarti setiap lembar saham menanggung kerugian lebih besar. Satu sisi baik yang perlu dicatat adalah margin kotor yang naik ke 42,78 persen karena perusahaan menekan biaya produksi, tapi kenaikan itu belum cukup menutup lonjakan beban administrasi yang melonjak 61,17 persen. Yang perlu dipantau adalah sesi tanya jawab pada public expose 14 Desember 2026, saat manajemen kemungkinan diminta menjelaskan langkah konkret mengatasi defisiensi modal dan menjaga likuiditas setelah kas tergerus tajam.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Public expose tahunan BATA, sesi presentasi dan tanya jawab"
+   }
+  ]
+ },
+ {
+  "slug": "pengambilalihan-udng-batal-puncak-pantai-mundur-dari-51",
+  "category": "Aksi Korporasi",
+  "title": "[Pengambilalihan] UDNG Batal: Puncak Pantai Mundur dari 51%",
+  "deck": "Puncak Pantai Sdn Bhd membatalkan rencana mengambil alih minimal 51% atau 892,5 juta saham UDNG, setelah mengevaluasi ulang kondisi ekonomi global dan domestik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:33:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_UDNG_E023A_fb40486f-1c5d-4b81-af19-e003ed20d4f1-20261209173303.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UDNG",
+  "tags": [
+   "UDNG",
+   "Agro Bahari Nusantara",
+   "pengambilalihan",
+   "Puncak Pantai"
+  ],
+  "body": [
+   "PT Agro Bahari Nusantara Tbk (UDNG) menjawab permintaan penjelasan Bursa Efek Indonesia Nomor S-15081/BEI.PP1/12-2026 tertanggal 7 Desember 2026, dengan menegaskan bahwa rencana pengambilalihan perusahaan oleh Puncak Pantai Sdn Bhd resmi dibatalkan. Rencana itu sebelumnya menyasar minimal 51 persen atau 892.500.000 saham UDNG, jumlah yang jika terealisasi akan mengubah pemegang saham pengendali perusahaan. Puncak Pantai Sdn Bhd adalah perusahaan holding asal Malaysia yang terdaftar di registri perusahaan Malaysia (SSM) dengan nomor registrasi 202601023408, sebelumnya bernomor 1685505-W, berkedudukan di Kuala Lumpur.",
+   "Menurut penjelasan UDNG, rencana pengambilalihan itu dilatarbelakangi strategi investasi serta rencana pengembangan dan ekspansi usaha Puncak Pantai untuk menciptakan sinergi bisnis di masa depan. Karena kewajiban pengumuman rencana pengambilalihan menurut POJK Nomor 9/2018 melekat pada pihak calon pengendali baru, bukan pada UDNG, seluruh pengumuman disampaikan Puncak Pantai lewat surat kabar Harian Ekonomi Neraca: pengumuman negosiasi awal pada 30 Juni 2026, pengumuman perbaikan dan tambahan informasi pada 21 Juli 2026, dan pengumuman pembatalan pada 3 Desember 2026.",
+   "Soal alasan pembatalan, UDNG menyampaikan bahwa berdasarkan pemberitahuan resmi dari Puncak Pantai, keputusan tidak melanjutkan proses ini diambil setelah mempertimbangkan dinamika ekonomi global dan domestik serta perkembangan situasi pasar modal terkini, yang membuat Puncak Pantai mengevaluasi ulang prioritas dan kelayakan rencana investasinya. UDNG, yang ditandatangani Direktur Utama Christian Brandon Limbono, juga menegaskan tidak ada informasi atau fakta material lain yang belum diungkapkan ke Bursa dan publik terkait proses ini."
+  ],
+  "fotoAdegan": "Workers checking floating nets and aerators at a coastal shrimp aquaculture farm, early morning light",
+  "takeaway": "Pembatalan ini netral bagi fundamental UDNG, karena rencana pengambilalihan berhenti sebelum masuk tahap pelaksanaan sehingga tidak ada aset, utang, atau arus kas perusahaan yang benar-benar berubah akibat transaksi ini. Yang sebenarnya hilang bukan pos keuangan, melainkan peluang bagi pemegang saham publik UDNG untuk mendapat penawaran tender wajib, yaitu kewajiban pembeli baru membeli saham milik publik dengan harga tertentu kalau pengambilalihan 51 persen ini jadi terlaksana. Pasar sempat menanti kejelasan soal siapa pengendali baru UDNG, dan itu kini tidak terjadi. Karena UDNG menegaskan tidak ada informasi material lain yang belum diungkap, hal yang perlu dipantau selanjutnya adalah apakah muncul calon pengendali baru lain atau rencana aksi korporasi berikutnya, mengingat proses dengan Puncak Pantai ini resmi berakhir tanpa transaksi apa pun.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-bike-11-desember-pinjaman-rp1-1-triliun-dari-pmj",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BIKE 11 Desember: [Pinjaman] Rp1,1 Triliun dari PMJ",
+  "deck": "Pemegang saham pengendali BIKE, PT Penajam Makmur Jaya, akan menyuntikkan pinjaman siaga hingga Rp1,1 triliun, nilainya puluhan kali lipat ekuitas BIKE sendiri.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:28:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_eafd0ffa-980a-467a-86bc-ebc0cbe69d2f-20261209172843.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "transaksi afiliasi",
+   "RUPSLB",
+   "pinjaman"
+  ],
+  "body": [
+   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) akan menerima fasilitas pinjaman modal kerja berbentuk Standby Loan dengan plafon maksimum Rp1,1 triliun dari PT Penajam Makmur Jaya (PMJ), pemegang saham pengendali yang menguasai 74,90 persen saham BIKE secara langsung. Karena pemberi pinjaman adalah pihak terafiliasi dan nilainya melebihi separuh ekuitas perusahaan, rencana ini wajib mendapat persetujuan pemegang saham independen dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan Jumat, 11 Desember 2026.",
+   "Pinjaman ini bisa ditarik bertahap sesuai kebutuhan, bukan sekaligus, dengan bunga tetap 8 persen per tahun, tanpa jaminan dan tanpa biaya komitmen atas plafon yang belum dipakai. Tenornya 84 bulan dan jatuh tempo akhir pada 8 Agustus 2033. Pembayaran kembali dilakukan lewat skema revenue sweep, yaitu pemotongan 10 persen dari setiap pendapatan kotor proyek, dengan masa tenggang bunga pada dua tahun pertama. Dana ini akan dipakai untuk modal kerja dan membiayai porsi ekuitas 20 persen dari empat proyek baru yang menjadi bagian rencana BIKE bertransformasi dari pedagang sepeda menjadi perusahaan induk di sektor energi: PLTGU Bali, pusat data di Pulomas, kawasan industri hijau di Indramayu, dan lapangan golf di Mandalika.",
+   "Dokumen ini juga membuka data keuangan yang menjadi dasar kategori transaksi material: ekuitas BIKE per 31 Juli 2026 hanya Rp13,17 miliar, sehingga nilai pinjaman Rp1,1 triliun setara 8.352,70 persen dari ekuitas tersebut (atau 1.298,68 persen jika dibandingkan dengan ekuitas audit akhir 2025 yang sebesar Rp84,7 miliar). Bila seluruh plafon ditarik sekaligus, rasio utang terhadap ekuitas (DER) BIKE melonjak dari 0,37 kali menjadi 83,90 kali. Dalam skenario penarikan bertahap yang lebih realistis, proyeksi konsolidasian menunjukkan saldo utang tertinggi Rp541,6 miliar pada akhir 2028 dengan DER puncak 2,62 kali di tahun 2029, baru turun ke 0,99 kali pada 2033. Kas BIKE sendiri tercatat tinggal Rp14,6 juta per 30 September 2026, jauh menyusut dari Rp1,05 miliar pada akhir Juli 2026."
+  ],
+  "fotoAdegan": "Steel pipelines and cooling towers at a gas power plant construction site under an overcast sky, cranes in the distance",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham BIKE, karena perusahaan dengan ekuitas dan kas yang sangat tipis mengikat diri pada utang berjumlah puluhan kali lipat modalnya sendiri, meski suku bunganya memang di bawah rata-rata pasar. Yang tersentuh adalah rasio utang terhadap ekuitas, yakni perbandingan antara utang perusahaan dengan modal sendirinya, yang menurut proyeksi dokumen ini bisa memuncak di 2,62 kali pada 2029 sebelum turun lagi, dan itu penting bagi pelaku pasar karena makin tinggi rasionya, makin besar porsi aset perusahaan yang sebenarnya dibiayai utang, bukan modal sendiri. Proyeksi rasio kemampuan laba usaha menutup beban bunga pada 2029 pun hanya 0,51 kali, yang berarti pada titik puncak itu laba operasional diperkirakan belum cukup menutup bunga yang harus dibayar. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 11 Desember 2026 yang menentukan apakah pemegang saham independen merestui pinjaman ini, serta jadwal jatuh tempo akhir pinjaman pada 8 Agustus 2033 yang menjadi batas akhir pelunasan.",
+  "sentimen": "negatif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya PERUBAHAN DAN ATAU TAMBAHAN INFORMASI ATAS TRANSAKSI AFILIASI DAN PEMINJAMAN MODAL 9 DESEMBER 2026",
+  "jadwal": [
+   {
+    "tanggal": "2033-08-08",
+    "acara": "Jatuh tempo akhir pinjaman dari PMJ"
+   }
+  ]
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-pnmp-10-desember-pelunasan-pokok-rp1-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi PNMP 10 Desember: [Pelunasan] Pokok Rp1 Triliun",
+  "deck": "Obligasi Berkelanjutan IV PNM Tahap I Seri C senilai Rp1 triliun jatuh tempo dan dilunasi penuh pada 10 Desember 2026, sekaligus didelisting dari BEI pada tanggal yang sama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:26:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PNMP_B012_1beb0c30-39d0-4b11-a407-9d0fea7ede88-20261209172650.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNMP",
+  "tags": [
+   "PNMP",
+   "obligasi",
+   "jatuh tempo",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa Obligasi Berkelanjutan IV PNM Tahap I Tahun 2021 Seri C dengan kode PNMP04CCN1 tidak lagi tercatat dan tidak dapat diperdagangkan di bursa mulai 10 Desember 2026. Obligasi ini diterbitkan oleh PT Permodalan Nasional Madani (PNM) pada 10 Desember 2021 dengan nilai pokok Rp1 triliun, bunga tetap 6,25 persen per tahun, dan jangka waktu lima tahun sejak tanggal penerbitan hingga jatuh tempo pada 10 Desember 2026.",
+   "Dalam surat terpisah bernomor S-985/PNM-DIR.KEU/COS/X/26, Direksi PNM menginformasikan kepada pemegang obligasi bahwa pelunasan pokok Seri C sebesar Rp1 triliun akan dibayarkan tepat pada tanggal jatuh tempo, 10 Desember 2026. Pembayaran dilakukan secara penuh dalam satu kali (bullet payment), bukan dengan cara dicicil, sesuai dengan skema yang sudah ditetapkan sejak penerbitan.",
+   "Seri C merupakan satu dari tiga seri dalam Obligasi Berkelanjutan IV PNM Tahap I Tahun 2021 yang total nilainya Rp3 triliun, bagian dari program penawaran umum berkelanjutan senilai maksimal Rp6 triliun. Seri A dan Seri B dari tahap yang sama sudah jatuh tempo lebih dulu, masing-masing pada 20 Desember 2022 dan 10 Desember 2024. Obligasi ini mendapat peringkat idAA (Double A) dari Pefindo saat diterbitkan."
+  ],
+  "fotoAdegan": "A rural microfinance field officer counting cash with a small market vendor in Indonesia, daylight",
+  "takeaway": "Laporan ini netral bagi PNM karena pelunasan obligasi ini bukan kejutan, melainkan kewajiban yang sudah dijadwalkan sejak penerbitan lima tahun lalu dan seharusnya sudah disiapkan dananya. Pos yang tersentuh adalah utang dan arus kas perusahaan: begitu Rp1 triliun pokok obligasi ini dibayar lunas sekaligus pada tanggal jatuh tempo, bukan dicicil, liabilitas obligasi PNM berkurang sebesar itu, tetapi perusahaan perlu mengeluarkan kas dalam jumlah besar dalam satu waktu. Yang perlu dipantau adalah apakah pembayaran benar-benar terealisasi tepat pada 10 Desember 2026 sesuai jadwal di surat resmi PNM, serta apakah PNM menerbitkan obligasi baru untuk menggantikan pendanaan yang jatuh tempo ini, mengingat tahap lanjutan dari program Rp6 triliun tersebut disebut 'akan ditentukan kemudian'.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Obligasi PNMP04CCN1 tidak lagi tercatat dan diperdagangkan di BEI"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pembayaran pelunasan pokok obligasi Rp1 triliun ke pemegang obligasi"
+   }
+  ]
+ },
+ {
+  "slug": "mdiy-capai-1-500-toko-ekspansi-ke-surabaya-5-desember",
+  "category": "Aksi Korporasi",
+  "title": "MDIY Capai 1.500 Toko, [Ekspansi] ke Surabaya 5 Desember",
+  "deck": "MR.D.I.Y. Indonesia (MDIY) membuka toko ke-1.500 di Tunjungan Plaza 3, Surabaya, sekaligus meluncurkan program 10 bulan menuju HUT ke-10 pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T17:14:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MDIY_E019_7df6c3c2-c22b-4e19-bad4-fa3a755759ba-20261209171447.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDIY",
+  "tags": [
+   "MDIY",
+   "ritel",
+   "ekspansi toko",
+   "MR.D.I.Y. Indonesia"
+  ],
+  "body": [
+   "PT Daya Intiguna Yasa Tbk (MDIY) mengumumkan jaringan tokonya kini mencapai 1.500 gerai di seluruh Indonesia. Pencapaian ini ditandai dengan toko ke-1.500 yang resmi beroperasi pada 5 Desember 2026 di Tunjungan Plaza 3, Surabaya, dengan Grand Opening dijadwalkan 11 Desember 2026. Toko ini menjadi Flagship Store ketiga perusahaan dan yang pertama di luar wilayah Jabodetabek, dengan luas lebih dari 1.100 meter persegi dan lebih dari 18.000 jenis produk yang dijual.",
+   "Bersamaan dengan pengumuman itu, perusahaan meluncurkan rangkaian program yang berjalan selama 10 bulan, dari Desember 2026 hingga September 2027, menjelang perayaan satu dekade kehadirannya di Indonesia pada 2027. Program ini terdiri dari tiga bagian: pembagian 1 juta hadiah untuk pelanggan di seluruh Indonesia, 10 video dokumenter bertajuk Cerita Inspirasi Indonesia yang digarap bersama rumah produksi Menjadi Manusia dengan episode pertama tayang Desember 2026, serta rangkaian acara di 10 kota bernama MR.D.I.Y. Untuk Indonesia. Rangkaian acara ini dimulai dengan MR.D.I.Y. Run di Surabaya pada 12 Desember 2026, disusul acara serupa di Yogyakarta pada Januari 2027, mencakup kegiatan olahraga, lingkungan, dan pemberdayaan usaha kecil.",
+   "Direktur Utama MR.D.I.Y. Indonesia, Edwin Cheah, menyebut pencapaian 1.500 toko sebagai bagian penting perjalanan perusahaan sejak membuka toko pertama pada 2017, dan menyatakan perusahaan akan tetap berfokus pada ekspansi yang terukur dan berkelanjutan. Perusahaan menyatakan tidak ada dampak negatif dari pengumuman ini terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Wide aisle inside a busy discount household goods store, shoppers browsing colorful shelves under bright lighting.",
+  "takeaway": "Laporan ini netral bagi fundamental MDIY: pencapaian 1.500 toko dan ekspansi ke Surabaya memang sinyal bisnis terus tumbuh, tapi dokumen ini tidak menyebut angka pendapatan, biaya kampanye, atau laba sehingga belum bisa diukur dampaknya pada keuangan perusahaan. Jumlah toko adalah indikator operasional yang biasa dipakai investor ritel untuk memperkirakan potensi pertumbuhan pendapatan ke depan, meski berbeda dari pos laporan keuangan seperti laba atau arus kas yang baru akan terlihat di laporan kuartalan berikutnya. Program pemasaran 10 bulan ini juga berarti ada biaya tambahan yang besarannya tidak diungkapkan, jadi perlu dicek apakah ini membebani margin. Yang perlu dipantau adalah Grand Opening toko di Tunjungan Plaza 3 Surabaya pada 11 Desember 2026 dan rangkaian acara MR.D.I.Y. Run yang dimulai 12 Desember 2026, serta apakah laporan keuangan MDIY berikutnya menunjukkan kontribusi nyata dari penambahan toko dan kampanye ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers - MR.D.I.Y. Indonesia Capai 1.500 Toko dan Luncurkan Rangkaian Program Menuju Satu Dekade Kehadiran di Indonesia",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-05",
+    "acara": "Toko ke-1.500 resmi beroperasi di Tunjungan Plaza 3, Surabaya"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Grand Opening Flagship Store di Tunjungan Plaza 3, Surabaya"
+   },
+   {
+    "tanggal": "2026-12-12",
+    "acara": "MR.D.I.Y. Run pertama dari rangkaian program 10 kota, di Surabaya"
+   }
+  ]
  },
  {
   "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
@@ -12617,8 +12880,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptpw-2026-akuisisi-anak-usaha-rp7-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTPW 2026: [Akuisisi] Anak Usaha Rp7 Miliar",
-  "deck": "PTPW menyerahkan materi Public Expose 2026 ke BEI, memuat aset Rp785,5 miliar per September 2026 dan akuisisi entitas anak baru senilai Rp7,02 miliar.",
+  "title": "Public Expose PTPW 4 Desember: Direksi Pastikan [Untung] Q3 2026",
+  "deck": "Dalam Public Expose 4 Desember 2026, direksi PTPW menegaskan perseroan tetap mencatat laba di kuartal III 2026, bukan rugi seperti diasumsikan investor, sambil memaparkan strategi 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T17:29:05",
@@ -12627,20 +12890,30 @@ var ARTICLES = [
   "emiten": "PTPW",
   "tags": [
    "PTPW",
-   "public expose",
-   "laporan keuangan",
-   "akuisisi"
+   "Public Expose",
+   "Pratama Widya",
+   "Konstruksi"
   ],
   "body": [
-   "PT Pratama Widya Tbk (PTPW), perusahaan jasa pondasi dan rekayasa tanah yang bergerak di bidang foundation, ground improvement, dan microtunneling, menyampaikan materi paparan publik tahunan 2026 kepada Bursa Efek Indonesia pada 1 Desember 2026 melalui surat bernomor DN.186-PW-XII-2026, menyusul rencana yang sebelumnya diumumkan lewat surat tertanggal 20 November 2026. Materi itu memuat ikhtisar keuangan konsolidasi perusahaan, yang menunjukkan total aset per 30 September 2026 mencapai Rp785,5 miliar dan total ekuitas Rp703,0 miliar, naik dari Rp736,5 miliar dan Rp659,5 miliar pada akhir 2025. Kas dan setara kas perusahaan pada periode yang sama tercatat Rp107,1 miliar.",
-   "Dalam lima tahun terakhir, pendapatan PTPW sempat memuncak pada 2023 di Rp395,5 miliar, tetapi dua tahun berturut-turut turun menjadi Rp372,0 miliar pada 2024 dan Rp314,3 miliar pada 2025. Laba bersih mengikuti pola serupa: dari Rp102,8 miliar pada 2023, anjlok menjadi Rp18,8 miliar pada 2024 seiring kenaikan beban umum dan administrasi menjadi Rp80,4 miliar, lalu membaik menjadi Rp32,6 miliar pada 2025. Laba per saham dasar pun turun dari Rp117 pada 2023 menjadi Rp21 pada 2024, sebelum naik lagi ke Rp37 pada 2025.",
-   "Materi itu juga mengungkap bahwa sepanjang sembilan bulan pertama 2026, perusahaan mengakuisisi sebuah entitas anak senilai Rp7,02 miliar, yang memunculkan pos goodwill baru sebesar Rp1,98 miliar di laporan keuangan, pos yang sebelumnya tidak pernah tercatat. Arus kas dari aktivitas operasi pada periode itu tercatat Rp53,65 miliar, sedikit lebih rendah dibanding Rp55,41 miliar pada periode yang sama tahun sebelumnya. Perusahaan tercatat membagikan dividen Rp5 miliar pada 2025 dan jumlah yang sama hingga September 2026, setelah sempat tidak membagikan dividen pada 2024 dan membagikan Rp17 miliar pada 2023. Surat tersebut ditandatangani oleh Direktur PTPW, Cyrilus Winatama K."
+   "PT Pratama Widya Tbk (PTPW) melaksanakan Public Expose Tahunan 2026 pada Jumat, 4 Desember 2026, pukul 14.00 WIB melalui Zoom, dihadiri 2 anggota direksi, 1 komisaris, dan 14 peserta dari kalangan publik. Hasilnya disampaikan ke Bursa Efek Indonesia pada 9 Desember 2026 melalui surat bernomor DN.193-PW-XII-2026, ditandatangani Direktur Cyrilus Winatama K. Dalam sesi tanya jawab, direksi meluruskan asumsi salah satu peserta bahwa perseroan merugi pada kuartal III 2026. Direksi menegaskan perseroan masih mencatatkan laba pada periode itu, sehingga tidak ada kondisi kerugian yang perlu dipulihkan.",
+   "Soal piutang pelanggan, yang sebagian besar berasal dari perusahaan BUMN, direksi menyatakan belum ada piutang yang dihapuskan karena penagihan masih diupayakan, termasuk lewat jalur hukum. Direksi juga menjelaskan sebab penurunan pendapatan dua tahun berturut-turut sejak 2023: pemerintah mengalihkan sebagian anggaran dari proyek infrastruktur ke sektor lain, sementara perseroan sengaja lebih selektif memilih proyek demi menjaga keuntungan, bukan sekadar mengejar nilai kontrak. Tingkat pemakaian alat berat perseroan disebut berada di atas 80 persen hampir sepanjang 2026, dan perseroan kini memprioritaskan proyek kawasan industri, data center, dan pertambangan, termasuk di Batam, ketimbang proyek pemerintah yang melambat sejak akhir 2025.",
+   "Untuk 2027, direksi belum membuka nilai kontrak baru maupun order book yang dibawa dari tahun ini, dan berencana mengungkapkannya pada Public Expose tahun depan setelah posisi kontrak 2026 lebih jelas. Direksi memperkirakan pendapatan 2027 belum akan kembali ke level 2023 atau 2024, tetapi menargetkan penguatan nilai perusahaan lewat diversifikasi bisnis anak usaha, antara lain perdagangan material konstruksi, manufaktur beton dan tiang pancang, serta fasilitas produksi yang akan memasuki tahun operasional kedua pada 2027.",
+   "Sebagai latar, materi Public Expose yang diserahkan 1 Desember 2026 mencatat total aset PTPW Rp785,5 miliar dan ekuitas Rp703,0 miliar per 30 September 2026, naik dari Rp736,5 miliar dan Rp659,5 miliar di akhir 2025. Sepanjang sembilan bulan pertama 2026, perseroan juga mengakuisisi satu entitas anak senilai Rp7,02 miliar yang memunculkan pos goodwill baru Rp1,98 miliar. Laba bersih sempat anjlok dari Rp102,8 miliar pada 2023 menjadi Rp18,8 miliar pada 2024, sebelum naik ke Rp32,6 miliar pada 2025."
   ],
   "fotoAdegan": "Construction crew operating a large piling rig at a foundation work site, cranes in the background, overcast afternoon light.",
-  "takeaway": "Laporan ini bersifat netral bagi PTPW: pertumbuhan aset, ekuitas, dan langkah akuisisi entitas anak menunjukkan ekspansi yang berlanjut, tetapi pendapatan dan laba yang masih di bawah level 2023 menandakan tekanan bisnis belum sepenuhnya pulih. Yang tersentuh di sini adalah ekuitas, yaitu total kekayaan bersih pemegang saham setelah dikurangi utang, yang naiknya berarti bantalan keuangan perusahaan makin tebal dan biasanya memudahkan perusahaan mencari pinjaman baru. Laba per saham, yaitu jatah untung yang didapat setiap lembar saham, juga perlu dipantau karena penurunannya dari Rp117 ke Rp21 lalu kenaikannya ke Rp37 menunjukkan seberapa jauh pemulihan itu masih berjalan. Dokumen ini tidak menyebut tanggal RUPS atau tenggat baru, sehingga yang perlu ditunggu selanjutnya adalah laporan keuangan tahun buku 2026 secara penuh, untuk melihat apakah tren kenaikan laba berlanjut dan bagaimana kontribusi entitas anak yang baru diakuisisi terhadap kinerja perusahaan.",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi PTPW, karena direksi mengoreksi langsung asumsi investor bahwa perseroan merugi di kuartal III 2026, padahal masih mencatat laba, dan menegaskan tidak ada piutang pelanggan BUMN yang dihapuskan. Yang tersentuh di sini bukan angka baku di laporan keuangan, melainkan prospek laba dan arah bisnis, karena strategi perseroan menjaga keuntungan proyek lebih diutamakan ketimbang mengejar besarnya pendapatan, sehingga laba per saham, yaitu jatah untung setiap lembar saham, berpotensi tetap terjaga walau pendapatan belum pulih ke level 2023-2024. Yang perlu dipantau berikutnya adalah pengumuman nilai kontrak baru dan order book 2027 yang baru akan dibuka pada Public Expose tahun depan, serta laporan keuangan audit tahun buku 2026 penuh untuk melihat apakah tren laba yang membaik ini benar-benar berlanjut.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T19:32:18",
+    "ringkas": "Direksi PTPW menegaskan perseroan tetap untung, bukan rugi, di kuartal III 2026 dan memaparkan strategi 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTPW_E003_faa10b19-1498-4279-af27-c1628cb53a8e-20261209193219.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-09T19:32:18"
  },
  {
   "slug": "waran-terstruktur-dr-disesuaikan-usai-adro-bagi-dividen-us-350-juta",
@@ -12870,8 +13143,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-fire-7-desember-laba-balik-positif-rp2-56-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose FIRE 7 Desember: [Laba] Balik Positif Rp2,56 Miliar",
-  "deck": "FIRE membalik rugi Rp7,92 miliar jadi laba Rp2,56 miliar di sembilan bulan 2026, meski pendapatan turun dan kas menyusut tajam, materi dipaparkan dalam public expose 7 Desember.",
+  "title": "Public Expose FIRE: [Suspensi] Saham Belum Pasti Kapan Lepas",
+  "deck": "Hasil public expose 7 Desember: lonjakan utang bank FIRE dipicu dana ekspor yang wajib ditahan setahun, sementara suspensi saham belum jelas kapan dicabut.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T15:48:56",
@@ -12880,18 +13153,18 @@ var ARTICLES = [
   "emiten": "FIRE",
   "tags": [
    "FIRE",
-   "batu bara",
-   "public expose",
-   "laporan keuangan"
+   "Public Expose",
+   "Suspensi Saham",
+   "Batu Bara"
   ],
   "body": [
-   "PT Alfa Energi Investama Tbk (FIRE), perusahaan dagang batu bara yang tercatat di Bursa Efek Indonesia sejak 9 Juni 2017, akan menggelar Public Expose Tahunan 2026 pada Senin, 7 Desember 2026. Materi yang disiapkan perusahaan menunjukkan kinerja keuangan sembilan bulan yang berakhir 30 September 2026 berbalik dari rugi menjadi laba. Perseroan membukukan laba komprehensif Rp2,56 miliar, naik Rp10,48 miliar dibanding periode yang sama tahun 2025 yang masih merugi Rp7,92 miliar. Kenaikan laba ini terjadi di tengah pendapatan yang justru turun Rp12,19 miliar menjadi Rp218,20 miliar, dari sebelumnya Rp230,39 miliar. Susunan manajemen 2026 tercatat dengan Lyna sebagai Presiden Direktur, didampingi Teguh Budi Santosa dan Denny Fitria Ayu K sebagai Direktur, serta Aris Munandar sebagai Presiden Komisaris bersama Budi Kartika dan Herbert Darwin M Sitorus yang menjabat Komisaris Independen.",
-   "Penurunan pendapatan tersebut dipicu oleh pemotongan kuota produksi oleh pemerintah. Anak usaha Perseroan, PT Alfara Delta Persada yang menambang batu bara di Kecamatan Anggana, Kutai Kartanegara, Kalimantan Timur dengan luas area 2.089 hektare, awalnya mengajukan rencana produksi 690 ribu ton untuk 2026. Pemerintah hanya menyetujui 231 ribu ton di awal tahun, lalu menambah 50 ribu ton pada September 2026, sehingga total kuota produksi tahun ini menjadi 281 ribu ton. Akibatnya, volume penjualan batu bara Perseroan turun 97,72 ribu metrik ton menjadi 213,64 ribu metrik ton, dari 311,36 ribu metrik ton pada periode yang sama tahun sebelumnya. Perseroan juga menyebut biaya produksi naik karena skala produksi yang mengecil, harga solar yang melonjak dua kali lipat akibat kondisi geopolitik global, serta kontrak pasokan ke PLN dengan harga patokan US$70 per ton untuk kalori GAR 6322 yang kini berhadapan dengan biaya produksi yang lebih tinggi. Di sisi perdagangan batu bara, lambatnya proses restitusi pajak disebut turut menekan volume trading dan menggerus posisi kas lancar perusahaan.",
-   "Dari sisi posisi keuangan per 30 September 2026, jumlah aset Perseroan naik menjadi Rp374,77 miliar dari Rp334,66 miliar pada akhir 2025. Namun kas dan setara kas justru turun tajam menjadi Rp3,37 miliar, dari sebelumnya Rp11,09 miliar. Di sisi lain, utang bank jangka pendek melonjak menjadi Rp38,25 miliar dari hanya Rp3,19 miliar, sehingga total liabilitas naik menjadi Rp132,40 miliar dari Rp94,85 miliar. Jumlah ekuitas Perseroan tercatat relatif stabil, naik sedikit menjadi Rp242,37 miliar dari Rp239,81 miliar pada periode yang sama tahun sebelumnya.",
-   "Untuk tahun 2027, PT Alfara Delta Persada mengajukan permohonan kuota produksi yang lebih tinggi dari rencana revisi yang disetujui untuk 2026. Perseroan juga mengembangkan anak usaha PT Berkat Bara Jaya, yang sebelumnya mengurus izin pengangkutan dan penjualan golongan batuan, menjadi perusahaan trading batu agregat dan produk turunan lainnya. Unit ini disebut telah mulai menjalankan usaha trading batu agregat pada triwulan IV 2026. Di luar itu, Perseroan menyatakan mulai menjajaki diversifikasi usaha ke bidang alat berat maupun proyek-proyek non batu bara lainnya."
+   "PT Alfa Energi Investama Tbk (FIRE) melaporkan hasil Public Expose Tahunan 2026 yang digelar secara daring pada 7 Desember 2026, diikuti 11 peserta termasuk manajemen dan enam orang dari kalangan publik serta media. Dalam sesi tanya jawab, manajemen menjelaskan bahwa lonjakan utang bank jangka pendek yang sempat disorot dalam materi public expose dipicu oleh dana hasil ekspor, yaitu uang dari penjualan ekspor dalam mata uang asing yang menurut aturan pemerintah wajib ditahan penuh di rekening khusus selama satu tahun. Karena dana itu tidak bisa langsung dipakai, Perseroan memakai fasilitas pinjaman bank untuk menutup kebutuhan modal kerja, sehingga kas menyusut sementara utang bank melonjak. Dalam forum yang sama, seorang peserta publik menanyakan status suspensi atau penghentian sementara perdagangan saham FIRE yang masih berlangsung akibat masalah pada laporan bulanan registrasi efek ke bursa. Manajemen menjawab bahwa koreksi laporan itu masih dalam proses penyesuaian sesuai arahan bursa, tanpa memberi kepastian kapan suspensi akan dicabut.",
+   "Terkait operasional, manajemen menyebut realisasi produksi batu bara anak usaha PT Alfara Delta Persada (ADP) hingga September 2026 sudah mencapai 188 ribu metrik ton, atau 67 persen dari kuota produksi 2026 sebesar 281 ribu ton, dan diperkirakan kuota itu akan terpenuhi penuh sampai akhir tahun. Manajemen juga mengonfirmasi izin usaha pertambangan operasi produksi milik ADP, yaitu izin resmi untuk menambang dan menjual hasil tambang, sudah terbit sejak April 2026, sehingga legalitas penambangan bukan lagi kendala. Sementara itu, rencana penambahan modal dengan menjual saham baru kepada pemegang saham lama lebih dulu atau rights issue, yang disinggung salah satu peserta, dipastikan manajemen belum ada pelaksanaannya dan akan diinformasikan belakangan jika ada perkembangan. Untuk 2027, ADP mengajukan kuota produksi yang lebih besar dari realisasi tahun ini, sementara anak usaha lain, PT Berkat Bara Jaya, mulai menjalankan usaha trading batu agregat sejak kuartal IV 2026.",
+   "Materi yang dipaparkan dalam public expose itu sendiri menunjukkan kinerja sembilan bulan 2026 Perseroan berbalik dari rugi Rp7,92 miliar pada periode yang sama 2025 menjadi laba komprehensif Rp2,56 miliar, meski pendapatan turun dari Rp230,39 miliar menjadi Rp218,20 miliar akibat pemotongan kuota produksi oleh pemerintah. Posisi kas dan setara kas tercatat turun tajam menjadi Rp3,37 miliar dari Rp11,09 miliar pada akhir 2025, sementara utang bank jangka pendek melonjak menjadi Rp38,25 miliar dari Rp3,19 miliar. Ekuitas Perseroan relatif stabil di Rp242,37 miliar, naik tipis dari Rp239,81 miliar.",
+   "Soal proses pengembalian pajak yang sempat disebut lambat dan menggerus kas, manajemen menjelaskan bahwa untuk wajib pajak di sektor sumber daya alam, proses pengembalian memang sulit saat ini, dan Perseroan sudah menempuh jalur keberatan sesuai prosedur yang berlaku. Manajemen juga menjelaskan laba bisa tetap positif meski volume penjualan turun sekitar 31 persen, karena harga jual batu bara yang relatif bagus turut membantu menutup kenaikan biaya solar, yang naik dari sekitar Rp14.000 menjadi Rp21.000 hingga Rp24.000 per liter, ditambah langkah efisiensi internal Perseroan."
   ],
   "fotoAdegan": "Haul trucks loading coal at an open-pit mine in East Kalimantan, workers in hard hats, dusty haul road, overcast sky.",
-  "takeaway": "Laporan ini netral bagi FIRE: laba memang berbalik positif, tapi perbaikan itu diimbangi kenaikan utang jangka pendek yang tajam dan kas yang menipis, sehingga belum bisa dibaca sebagai perbaikan fundamental yang solid. Pos yang tersentuh di sini adalah arus kas dan beban bunga, dua hal yang dicermati pelaku pasar karena menunjukkan kemampuan perusahaan membayar kewajiban jangka pendeknya: kas perusahaan turun dari Rp11,09 miliar menjadi Rp3,37 miliar, sementara utang bank jangka pendek melonjak dari Rp3,19 miliar menjadi Rp38,25 miliar, yang berarti beban bunga ke depan juga ikut bertambah. Yang perlu dipantau berikutnya adalah materi lengkap yang dipaparkan dalam public expose tahunan pada Senin, 7 Desember 2026, termasuk kejelasan soal proses restitusi pajak yang menurut Perseroan masih lambat dan ikut menggerus kas, serta hasil pengajuan kuota produksi 2027 milik anak usaha ADP yang diharapkan lebih tinggi dari realisasi 2026.",
+  "takeaway": "Laporan hasil public expose ini netral bagi FIRE. Penjelasan manajemen soal kenaikan utang bank meredakan kekhawatiran, karena pemicunya adalah aturan yang mewajibkan dana hasil ekspor ditahan, bukan tanda kesulitan membayar utang, tetapi status suspensi saham yang belum jelas kapan dicabut tetap jadi ganjalan bagi investor. Pos yang tersentuh di sini adalah arus kas dan beban bunga: dana ekspor yang tercatat sebagai milik Perseroan tidak bisa dipakai bebas selama setahun, sehingga Perseroan terpaksa menanggung bunga pinjaman bank untuk menutup kebutuhan modal kerja sehari hari. Yang perlu dipantau berikutnya adalah kapan koreksi laporan bulanan registrasi efek ke bursa selesai sehingga suspensi saham bisa dicabut, bagaimana hasil proses keberatan restitusi pajak yang sedang berjalan, serta kejelasan rencana rights issue dan hasil pengajuan kuota produksi 2027 milik ADP yang masih menunggu persetujuan pemerintah.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -12900,7 +13173,16 @@ var ARTICLES = [
     "tanggal": "2026-12-07",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 FIRE"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T17:53:34",
+    "ringkas": "Hasil public expose FIRE: kenaikan utang dipicu dana DHE yang wajib ditahan, suspensi saham belum jelas kapan dicabut.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FIRE_E003_03ee5fb1-3b42-494f-9415-611543d48817-20261209175336.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-09T17:53:34"
  },
  {
   "slug": "surplus-dagang-ri-oktober-susut-jadi-us-1-65-miliar",
@@ -13053,8 +13335,8 @@ var ARTICLES = [
  {
   "slug": "inru-opini-tidak-wajar-rugi-semester-i-us-125-6-juta",
   "category": "Aksi Korporasi",
-  "title": "INRU: Opini [Tidak Wajar], Rugi Semester I US$125,6 Juta",
-  "deck": "Auditor menyatakan opini tidak wajar atas laporan keuangan interim Toba Pulp Lestari karena ekuitasnya berubah jadi defisiensi modal US$105,7 juta.",
+  "title": "INRU: Rugi 9 Bulan US$129,2 Juta, [Ekuitas] Minus US$109,3 Juta",
+  "deck": "Toba Pulp Lestari (INRU) melaporkan rugi bersih US$129,2 juta untuk sembilan bulan 2026 dan defisiensi modal melebar ke US$109,3 juta, sementara kas tunai perusahaan tersisa hanya US$82 ribu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T15:01:29",
@@ -13064,20 +13346,29 @@ var ARTICLES = [
   "tags": [
    "INRU",
    "Toba Pulp Lestari",
-   "opini tidak wajar",
-   "going concern"
+   "Laporan Keuangan",
+   "Defisiensi Modal"
   ],
   "body": [
-   "Toba Pulp Lestari Tbk (INRU) melaporkan rugi bersih US$125,6 juta untuk semester pertama 2026, jauh lebih besar dibanding rugi US$8,3 juta pada periode yang sama tahun lalu. Auditor independen, KAP Antadaya, Helmiansyah dan Yassirli melalui partner audit Yassirli, CPA, menyatakan kesimpulan tidak wajar atas laporan keuangan interim ini per 30 Juni 2026, dalam laporan review yang terbit 30 November 2026.",
-   "Opini tidak wajar itu didasarkan pada dua masalah utama. Pertama, pencabutan Perizinan Berusaha Pemanfaatan Hutan (PBPH) milik perusahaan oleh pemerintah pada 26 Januari 2026 membuat Toba Pulp Lestari tidak lagi bisa memperoleh pasokan kayu eukaliptus, bahan baku utama produksinya, dari areal hutannya sendiri. Per 30 Juni 2026, liabilitas jangka pendek perusahaan melampaui aset lancarnya sebesar US$28,2 juta, akumulasi kerugian mencapai US$798,1 juta, dan ekuitas perusahaan berubah menjadi defisiensi modal sebesar US$105,7 juta. Auditor mencatat direksi tidak memiliki rencana usaha untuk mengatasi masalah ini. Kedua, perusahaan menerima dana darurat sebesar US$15,5 juta dari Allied Hill Limited, pemegang saham pengendalinya, tetapi tidak memenuhi kewajiban pelaporan transaksi afiliasi sesuai POJK No. 42/POJK.04/2020 dan transaksi material sesuai POJK No. 17/POJK.04/2020.",
-   "Dalam surat terpisah ke Bursa Efek Indonesia, manajemen menjelaskan penyebab penurunan total aset yang melebihi 20 persen tersebut. Total aset perusahaan turun 29,7 persen menjadi US$288,3 juta per 30 Juni 2026 dari US$410,1 juta pada akhir 2025. Aset lancar turun 47,72 persen menjadi US$23,6 juta, terutama karena pembentukan penyisihan kerugian piutang usaha senilai US$10,3 juta akibat piutang yang telah lewat jatuh tempo dan belum tertagih, serta persediaan barang jadi yang turun menjadi nol dari sebelumnya US$10,3 juta setelah perusahaan menghentikan aktivitas produksi. Aset tidak lancar turun 27,49 persen menjadi US$264,7 juta, didorong oleh pencatatan rugi penurunan nilai aset biologis atau tanaman hutan senilai US$123,7 juta sebagai dampak langsung dari pencabutan izin PBPH.",
-   "Rugi bersih per saham dasar tercatat US$0,089262 untuk semester ini, naik tajam dari US$0,005962 pada semester I 2025, dari total 1.388.883.283 saham yang telah diterbitkan dan disetor penuh dengan nilai nominal Rp1.000 per saham."
+   "Toba Pulp Lestari Tbk (INRU) melaporkan rugi bersih US$129,2 juta untuk sembilan bulan pertama 2026, menurut laporan keuangan interim yang tidak diaudit, disampaikan ke Bursa Efek Indonesia pada 9 Desember 2026. Angka ini naik dari rugi US$125,6 juta yang sebelumnya dilaporkan untuk semester pertama 2026, berarti tambahan kerugian di kuartal ketiga jauh lebih kecil dibanding lonjakan besar yang terjadi pada kuartal kedua akibat pencabutan izin hutan. Rugi bersih per saham dasar untuk sembilan bulan tercatat US$0,093034, naik dari US$0,089262 pada semester I, tanpa ada penambahan jumlah saham beredar dari 1.388.883.283 saham.",
+   "Ekuitas perusahaan, yang pada akhir Juni 2026 sudah berubah menjadi defisiensi modal US$105,7 juta, kini melebar menjadi minus US$109,3 juta per 30 September 2026. Akumulasi kerugian bertambah menjadi US$801,7 juta dari US$798,1 juta pada akhir Juni. Kas dan setara kas perusahaan juga menyusut tajam menjadi hanya US$82 ribu per 30 September 2026, dari US$525 ribu pada akhir 2025, sementara liabilitas jangka pendek yang mencapai US$52,97 juta kini melampaui aset lancarnya yang hanya US$23,07 juta, memperlebar defisit modal kerja menjadi sekitar US$29,9 juta dari US$28,2 juta pada akhir Juni.",
+   "Total aset perusahaan turun lagi menjadi US$285,7 juta per 30 September 2026, dari US$288,3 juta pada akhir Juni dan US$410,1 juta pada akhir 2025, penurunan 30,3 persen dibanding akhir tahun lalu. Dalam surat terpisah ke bursa tertanggal 9 Desember 2026, manajemen kembali menjelaskan penurunan ini berasal dari penyisihan kerugian piutang usaha macet US$10,3 juta, persediaan barang jadi yang nol karena produksi terhenti, dan rugi penurunan nilai tanaman hutan senilai US$123,65 juta akibat pencabutan Perizinan Berusaha Pemanfaatan Hutan (PBPH) milik perusahaan oleh pemerintah pada 26 Januari 2026, alasan yang sama dengan yang disampaikan pada laporan semester sebelumnya.",
+   "Laporan arus kas kuartal ketiga ini juga mencatat penerimaan dana sebesar US$17,7 juta dari pihak berelasi selama sembilan bulan 2026, menyusul dana darurat US$15,5 juta dari pemegang saham pengendali Allied Hill Limited yang sebelumnya diungkap lewat laporan auditor atas semester I. Berbeda dari laporan semester yang direview auditor independen dan berujung pada opini tidak wajar, laporan kuartal III ini berstatus tidak diaudit sehingga belum ada opini baru dari akuntan publik atas kondisi keuangan terbaru perusahaan."
   ],
   "fotoAdegan": "A deserted pulp mill timber yard with stacked eucalyptus logs and idle machinery under an overcast Sumatran sky.",
-  "takeaway": "Laporan ini jelas negatif bagi Toba Pulp Lestari, karena auditor sampai pada kesimpulan tidak wajar, bentuk opini paling buruk yang jarang dikeluarkan, disertai peringatan tegas soal kelangsungan usaha. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih perusahaan setelah dikurangi utang: modal itu sudah berubah jadi defisiensi sebesar US$105,7 juta, artinya kerugian yang menumpuk selama ini sudah melebihi seluruh modal yang disetor pemegang saham, sehingga kekayaan bersih perusahaan di atas kertas menjadi negatif. Rugi bersih per saham juga melonjak dari US$0,006 menjadi US$0,09 dalam setahun, bukan karena jumlah saham bertambah, melainkan karena kerugian bersihnya yang jauh lebih besar. Yang perlu dipantau pemegang saham selanjutnya adalah apakah manajemen akhirnya menyusun rencana usaha untuk mengatasi hilangnya pasokan kayu eukaliptus akibat pencabutan izin hutan, sebab dokumen ini secara eksplisit menyebut direksi belum memiliki rencana tersebut, serta bagaimana penyelesaian transaksi dana darurat dari pemegang saham pengendali Allied Hill Limited yang menurut auditor belum memenuhi aturan OJK soal transaksi afiliasi.",
+  "takeaway": "Laporan ini tetap negatif bagi Toba Pulp Lestari, karena defisiensi modal yang sudah tercatat sejak semester I justru melebar lagi dan kas tunai perusahaan kini nyaris habis, meski kecepatan pertambahan rugi di kuartal ketiga jauh melambat dibanding lonjakan besar akibat pencabutan izin hutan pada kuartal kedua. Pos yang paling tersentuh adalah ekuitas, yakni modal bersih perusahaan setelah dikurangi semua utang, yang kini minus US$109,3 juta, berarti di atas kertas kewajiban perusahaan sudah lebih besar daripada seluruh asetnya; dan arus kas, karena kas di tangan perusahaan hanya US$82 ribu sehingga operasionalnya praktis bergantung pada suntikan dana dari pihak berelasi senilai US$17,7 juta yang tercatat pada periode ini. Jumlah saham beredar tidak berubah dari 1.388.883.283 lembar, sehingga kenaikan rugi per saham dasar menjadi US$0,093034 murni berasal dari membesarnya kerugian, bukan dari pengenceran saham. Yang perlu dipantau selanjutnya adalah apakah manajemen akhirnya menyusun rencana usaha untuk mengatasi hilangnya pasokan kayu eukaliptus, bagaimana status pelaporan dana dari pihak berelasi kepada OJK sesuai aturan transaksi afiliasi, serta opini auditor independen atas laporan keuangan tahunan 2026 yang akan menjadi penanda apakah opini tidak wajar pada semester I ini berlanjut.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
-  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T16:45:56",
+    "ringkas": "Rugi 9 bulan INRU membesar jadi US$129,2 juta dan ekuitas makin negatif ke US$109,3 juta, sementara kas tunai perusahaan tersisa US$82 ribu.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e0442cb5-75aa-4df9-b85e-aa4b24ed7e6b-1/FinancialStatement-2026-III-INRU.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   }
+  ],
+  "diperbarui": "2026-12-09T16:45:56"
  },
  {
   "slug": "public-expose-mdln-rugi-bersih-rp908-69-miliar-di-9m26",
@@ -45580,8 +45871,8 @@ var ARTICLES = [
  {
   "slug": "mbma-terbitkan-obligasi-tahap-vi-rp2-5-triliun-bunga-9-10-75",
   "category": "Aksi Korporasi",
-  "title": "Obligasi MBMA Tahap VI Rp600,9 Miliar: [Tercatat] di BEI 26 November",
-  "deck": "Obligasi Tahap VI MBMA resmi tercatat di BEI 26 November 2026 senilai Rp600,91 miliar, melebihi porsi dijamin penuh Rp508,26 miliar, sehingga seluruh sisa utang Fasilitas B dolar bisa dilunasi.",
+  "title": "Obligasi Berkelanjutan I MBMA [Dihentikan], Target Sisa Rp1,9 Triliun",
+  "deck": "MBMA resmi menghentikan program Obligasi dan Sukuk Mudharabah Berkelanjutan I per 7 Desember 2026. Sisa target Rp1,9 triliun batal dihimpun karena perseroan menyiapkan program penerbitan utang baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T22:16:30",
@@ -45591,18 +45882,18 @@ var ARTICLES = [
   "tags": [
    "MBMA",
    "Obligasi Berkelanjutan",
-   "Pencatatan BEI",
-   "Fasilitas B"
+   "Penghentian Program Obligasi",
+   "Pasar Modal"
   ],
   "body": [
-   "PT Merdeka Battery Materials Tbk (MBMA) resmi mencatatkan Obligasi Berkelanjutan I Tahap VI Tahun 2026 di Bursa Efek Indonesia mulai 26 November 2026, menurut pengumuman BEI yang terbit 25 November 2026 malam. Total obligasi yang akhirnya diterbitkan mencapai Rp600,91 miliar, terdiri dari Seri A Rp256,26 miliar berbunga 9 persen per tahun jatuh tempo 2 Desember 2027, Seri B Rp298,28 miliar berbunga 10,25 persen jatuh tempo 25 November 2029, dan Seri C Rp46,37 miliar berbunga 10,75 persen jatuh tempo 25 November 2031. Nilai ini lebih besar dari porsi yang sebelumnya dijamin penuh oleh penjamin emisi senilai Rp508,26 miliar, tanda sebagian porsi kesanggupan terbaik yang sebenarnya tidak wajib terjual ternyata ikut terserap pasar.",
-   "Karena dana yang terkumpul melampaui porsi dijamin penuh, skenario yang berlaku adalah seluruh sisa utang Fasilitas B, pinjaman dolar berjangka dan bergulir senilai sampai US$250 juta yang diteken 3 Oktober 2025, dilunasi lebih dulu, dan kelebihan dananya dipakai untuk modal kerja seperti biaya karyawan, jasa profesional, pajak, dan biaya keuangan. Ini berbeda dari skenario dasar yang hanya melunasi sebagian pokok Fasilitas B senilai US$27,8 juta atau sekitar Rp504,8 miliar, dengan sisa saldo utang sekitar US$85,2 juta tetap berjalan.",
-   "Obligasi ini mendapat peringkat idA atau Single A dari Pefindo, dengan PT Bank Rakyat Indonesia (Persero) Tbk sebagai wali amanat dan penitipan kolektif di PT Kustodian Sentral Efek Indonesia. Penjamin pelaksana emisinya adalah PT Indo Premier Sekuritas, PT Trimegah Sekuritas Indonesia Tbk, PT Sucor Sekuritas, PT Aldiracita Sekuritas Indonesia, PT Bahana Sekuritas, PT CIMB Niaga Sekuritas, PT Mandiri Sekuritas, dan PT Sinarmas Sekuritas. BEI juga menyebut MBMA berhak membeli kembali sebagian atau seluruh obligasi ini satu tahun setelah tanggal penjatahan, tanpa agunan khusus karena obligasi dijamin dengan seluruh harta kekayaan perseroan sesuai Pasal 1131 dan 1132 KUH Perdata.",
-   "Penerbitan Tahap VI ini melanjutkan program Obligasi Berkelanjutan I MBMA yang menargetkan total dana Rp16 triliun. Sebelum tahap ini, MBMA telah menerbitkan Rp13,5 triliun pada tahap-tahap sebelumnya, sehingga dengan tambahan Rp600,91 miliar dari Tahap VI, total obligasi yang sudah diterbitkan dalam program ini menjadi sekitar Rp14,1 triliun."
+   "PT Merdeka Battery Materials Tbk (MBMA) menghentikan program Obligasi Berkelanjutan I dan Sukuk Mudharabah Berkelanjutan I sejak 7 Desember 2026, menurut keterbukaan informasi yang diumumkan 9 Desember 2026. Program gabungan ini awalnya menargetkan dana Rp16 triliun sejak efektif 30 Juni 2025, namun hingga dihentikan sudah menerbitkan Rp18,10 triliun dalam 6 tahap, termasuk Obligasi Tahap VI senilai Rp600,91 miliar yang baru tercatat di Bursa Efek Indonesia pada 26 November 2026. Sisa target sebesar Rp1,9 triliun yang belum dihimpun resmi dibatalkan dan tidak akan diterbitkan lagi lewat program ini.",
+   "MBMA menyebut alasan penghentian adalah rencana menerbitkan program Penawaran Umum Berkelanjutan Obligasi dan Sukuk Mudharabah yang baru, yang menurut perseroan lebih sesuai dengan kebutuhan dan strategi keuangan jangka panjangnya serta memberi fleksibilitas lebih besar untuk menghimpun dana secara optimal. Perseroan belum merinci kapan program baru itu akan diajukan ke OJK atau berapa target dananya.",
+   "Obligasi Tahap VI, bagian terakhir dari program yang kini dihentikan, resmi tercatat di BEI 26 November 2026 senilai Rp600,91 miliar, terdiri dari Seri A Rp256,26 miliar berbunga 9 persen jatuh tempo 2 Desember 2027, Seri B Rp298,28 miliar berbunga 10,25 persen jatuh tempo 25 November 2029, dan Seri C Rp46,37 miliar berbunga 10,75 persen jatuh tempo 25 November 2031. Nilai ini melampaui porsi yang dijamin penuh penjamin emisi senilai Rp508,26 miliar, sehingga seluruh sisa utang Fasilitas B, pinjaman dolar MBMA senilai sampai US$250 juta, bisa dilunasi sekaligus alih-alih hanya sebagian seperti rencana awal.",
+   "Obligasi Tahap VI mendapat peringkat idA dari Pefindo, dengan PT Bank Rakyat Indonesia (Persero) Tbk sebagai wali amanat. Dengan dihentikannya program lama ini, perhatian pasar beralih ke program penerbitan utang baru yang disiapkan MBMA, sementara kewajiban dari obligasi yang sudah terbit, termasuk pembayaran bunga pertama Tahap VI pada 25 Februari 2027 dan jatuh tempo masing-masing seri, tetap harus dipenuhi sesuai jadwal."
   ],
   "fotoAdegan": "Industrial nickel processing plant with workers in hard hats monitoring glowing molten metal flow, steam rising under grey sky",
-  "takeaway": "Pencatatan ini condong positif bagi MBMA karena pasar menyerap obligasi melebihi porsi yang dijamin penuh, sehingga perseroan bisa melunasi seluruh sisa utang Fasilitas B sekaligus, bukan hanya sebagian seperti rencana awal. Pos yang tersentuh adalah utang dan beban bunga: pelunasan penuh utang dolar berjangka ini menghapus kewajiban cicilan utang lama, meski muncul beban bunga baru dari obligasi yang harus dibayar setiap tiga bulan, sehingga efek bersihnya pada kas perseroan tergantung selisih bunga antara utang lama dan obligasi baru ini. Arus kas jangka pendek juga perlu dicermati karena dana obligasi langsung dipakai melunasi utang, bukan disimpan sebagai kas bebas perseroan. Yang perlu dipantau berikutnya adalah pembayaran bunga pertama pada 25 Februari 2027 untuk melihat konsistensi pembayaran kewajiban baru ini, serta jatuh tempo Seri A pada 2 Desember 2027 sebagai ujian pelunasan pokok pertama dari obligasi Tahap VI.",
-  "sentimen": "positif",
+  "takeaway": "Pengumuman ini condong netral bagi MBMA: penghentian program obligasi lama bukan tanda gagal bayar atau pembatalan rencana utang, melainkan langkah administratif karena perseroan mengganti program penerbitan lama dengan yang baru yang diklaim lebih fleksibel. Pos yang tersentuh adalah rencana pendanaan jangka panjang perseroan, karena sisa Rp1,9 triliun yang tadinya bisa dihimpun lewat program ini batal, sehingga kalau MBMA masih butuh dana sebesar itu, perseroan harus menunggu program pengganti disetujui OJK lebih dulu, yang berarti ada potensi jeda waktu sebelum dana benar-benar cair. Obligasi yang sudah terbit, termasuk Tahap VI senilai Rp600,91 miliar, tidak terpengaruh oleh penghentian ini dan tetap berjalan sesuai jadwal bunga dan jatuh temponya masing-masing. Yang perlu dipantau berikutnya adalah kapan MBMA mengajukan pernyataan pendaftaran untuk program obligasi dan sukuk pengganti ke OJK, serta pembayaran bunga pertama Obligasi Tahap VI pada 25 Februari 2027 sebagai kewajiban yang tetap berjalan terlepas dari penghentian program lama.",
+  "sentimen": "netral",
   "pembaruan": [
    {
     "tanggal": "2026-11-20T16:11:49",
@@ -45615,41 +45906,43 @@ var ARTICLES = [
     "ringkas": "Obligasi MBMA Tahap VI resmi tercatat di BEI 26 November 2026 senilai Rp600,91 miliar, lebih besar dari porsi dijamin penuh Rp508,26 miliar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_MBMA_B011_korporasi_cd90a2be-648f-449f-bd41-dae0b51756e3-20261125234153.pdf",
     "judulIdx": "Pencatatan Awal Obligasi/Sukuk Korporasi"
+   },
+   {
+    "tanggal": "2026-12-09T17:47:47",
+    "ringkas": "MBMA hentikan program Obligasi dan Sukuk Mudharabah Berkelanjutan I per 7 Desember 2026, sisa target Rp1,9 triliun batal dihimpun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MBMA_E019_e5456fef-0a13-4aa2-aba7-203f61c64e76-20261209174749.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Penghentian Penawaran Umum Berkelanjutan Obligasi Berkelanjutan I Merdeka Battery Materials dan Penawaran Umum Berkelanjutan Sukuk Mudharabah Berkelanjutan I Merdeka Battery Materials"
    }
   ],
-  "diperbarui": "2026-11-25T23:41:50",
+  "diperbarui": "2026-12-09T17:47:47",
   "jadwal": [
    {
     "tanggal": "2025-06-30",
     "acara": "Tanggal efektif program Obligasi Berkelanjutan I"
    },
    {
-    "tanggal": "2026-11-23",
-    "acara": "Tanggal penjatahan Obligasi Tahap VI"
-   },
-   {
-    "tanggal": "2026-11-25",
-    "acara": "Distribusi elektronik obligasi"
-   },
-   {
     "tanggal": "2026-11-26",
-    "acara": "Pencatatan obligasi di Bursa Efek Indonesia"
+    "acara": "Pencatatan Obligasi Tahap VI di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "Penghentian program Obligasi dan Sukuk Mudharabah Berkelanjutan I"
    },
    {
     "tanggal": "2027-02-25",
-    "acara": "Pembayaran bunga pertama obligasi"
+    "acara": "Pembayaran bunga pertama Obligasi Tahap VI"
    },
    {
     "tanggal": "2027-12-02",
-    "acara": "Jatuh tempo dan pelunasan Obligasi Seri A"
+    "acara": "Jatuh tempo Obligasi Seri A Tahap VI"
    },
    {
     "tanggal": "2029-11-25",
-    "acara": "Jatuh tempo dan pelunasan Obligasi Seri B"
+    "acara": "Jatuh tempo Obligasi Seri B Tahap VI"
    },
    {
     "tanggal": "2031-11-25",
-    "acara": "Jatuh tempo dan pelunasan Obligasi Seri C"
+    "acara": "Jatuh tempo Obligasi Seri C Tahap VI"
    }
   ],
   "peristiwa": "obligasi"

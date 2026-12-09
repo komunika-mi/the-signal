@@ -55,6 +55,54 @@ var ARTICLES = [
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  },
  {
+  "slug": "public-expose-gtsi-15-desember-rugi-us-1-22-juta-di-kuartal-iii",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose GTSI 15 Desember: [Rugi] US$1,22 Juta di Kuartal III",
+  "deck": "Materi Public Expose Tahunan GTSI menunjukkan laba bersih kuartal III 2026 berbalik rugi US$1,22 juta, meski pendapatan naik 2,2 persen dan kargo LNG tumbuh 34 persen.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTSI",
+   "Public Expose",
+   "LNG",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GTSI_E003_5de645e8-ba65-49b9-8657-2a633ce1c227-20261209190136.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengambilalihan-grpm-oleh-tunas-binatama-batal-per-9-desember",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan GRPM oleh Tunas Binatama [Batal] per 9 Desember",
+  "deck": "Rencana pengambilalihan GRPM oleh PT Tunas Binatama Lestari dibatalkan pada 9 Desember 2026, mengakhiri negosiasi yang berjalan sejak Februari 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GRPM",
+   "pengambilalihan",
+   "Tunas Binatama Lestari",
+   "pembatalan akuisisi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GRPM_E019_12c16a89-b902-4928-a8bf-acb6f7faa96c-20261209183633.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rmko-jelaskan-lonjakan-saham-20-47-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "RMKO Jelaskan Lonjakan Saham 20,47%: [Tak Ada] Fakta Material",
+  "deck": "Saham RMKO melonjak 20,47% ke Rp206 pada 7 Desember 2026 dengan volume melesat tajam. Perseroan menyatakan tidak ada informasi material yang mendasarinya.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RMKO",
+   "volatilitas saham",
+   "UMA",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_RMKO_E023A_60122237-2695-4846-a6ce-1514ae5d3e50-20261209183203.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026",
   "category": "Industri",
   "title": "92 Inisiatif Bisnis [Hijau] Diganjar di ICS Award 2026",
@@ -70,6 +118,86 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482789-mendorong-ekonomi-hijau-92-praktik-keberlanjutan-korporasi-dapat-apresiasi"
+ },
+ {
+  "slug": "bata-public-expose-14-des-defisiensi-modal-capai-rp193-miliar",
+  "category": "Aksi Korporasi",
+  "title": "BATA Public Expose 14 Des: [Defisiensi Modal] Capai Rp193 Miliar",
+  "deck": "Materi Public Expose 9M 2026 BATA menunjukkan rugi usaha melebar 22,81% dan defisiensi modal membesar ke Rp193,19 miliar, sementara kas tergerus tajam.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BATA",
+   "Sepatu Bata",
+   "Public Expose",
+   "Defisiensi Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BATA_E003_694823c2-8c2b-4be5-82fb-d6657b5facc7-20261209174631.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengambilalihan-udng-batal-puncak-pantai-mundur-dari-51",
+  "category": "Aksi Korporasi",
+  "title": "[Pengambilalihan] UDNG Batal: Puncak Pantai Mundur dari 51%",
+  "deck": "Puncak Pantai Sdn Bhd membatalkan rencana mengambil alih minimal 51% atau 892,5 juta saham UDNG, setelah mengevaluasi ulang kondisi ekonomi global dan domestik.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UDNG",
+   "Agro Bahari Nusantara",
+   "pengambilalihan",
+   "Puncak Pantai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_UDNG_E023A_fb40486f-1c5d-4b81-af19-e003ed20d4f1-20261209173303.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bike-11-desember-pinjaman-rp1-1-triliun-dari-pmj",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BIKE 11 Desember: [Pinjaman] Rp1,1 Triliun dari PMJ",
+  "deck": "Pemegang saham pengendali BIKE, PT Penajam Makmur Jaya, akan menyuntikkan pinjaman siaga hingga Rp1,1 triliun, nilainya puluhan kali lipat ekuitas BIKE sendiri.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "transaksi afiliasi",
+   "RUPSLB",
+   "pinjaman"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_eafd0ffa-980a-467a-86bc-ebc0cbe69d2f-20261209172843.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-pnmp-10-desember-pelunasan-pokok-rp1-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi PNMP 10 Desember: [Pelunasan] Pokok Rp1 Triliun",
+  "deck": "Obligasi Berkelanjutan IV PNM Tahap I Seri C senilai Rp1 triliun jatuh tempo dan dilunasi penuh pada 10 Desember 2026, sekaligus didelisting dari BEI pada tanggal yang sama.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNMP",
+   "obligasi",
+   "jatuh tempo",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PNMP_B012_1beb0c30-39d0-4b11-a407-9d0fea7ede88-20261209172650.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mdiy-capai-1-500-toko-ekspansi-ke-surabaya-5-desember",
+  "category": "Aksi Korporasi",
+  "title": "MDIY Capai 1.500 Toko, [Ekspansi] ke Surabaya 5 Desember",
+  "deck": "MR.D.I.Y. Indonesia (MDIY) membuka toko ke-1.500 di Tunjungan Plaza 3, Surabaya, sekaligus meluncurkan program 10 bulan menuju HUT ke-10 pada 2027.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDIY",
+   "ritel",
+   "ekspansi toko",
+   "MR.D.I.Y. Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MDIY_E019_7df6c3c2-c22b-4e19-bad4-fa3a755759ba-20261209171447.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
@@ -6390,134 +6518,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_IFSH_E019_f2eda706-a72a-4d34-a82f-286c75cb2cb0-20261201195711.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-arci-obligasi-sukuk-target-desember-2026-lonjakan-harga-pasar",
-  "category": "Aksi Korporasi",
-  "title": "UMA ARCI: [Obligasi-Sukuk] Target Desember 2026, Lonjakan Harga Pasar",
-  "deck": "ARCI menjelaskan ke BEI bahwa lonjakan transaksi sahamnya pada 27 Oktober-3 November murni mekanisme pasar, sembari mengungkap progres rencana penerbitan obligasi dan sukuk Desember 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARCI",
-   "Archi Indonesia",
-   "Obligasi Sukuk",
-   "UMA Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_ARCI_E023A_b9798ba1-8a73-4f98-a3ca-11a743f2e336-20261201193721.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "divestasi-ptpp-rp63-5-miliar-lepas-saham-air-batam-ke-moya",
-  "category": "Aksi Korporasi",
-  "title": "Divestasi PTPP Rp63,5 Miliar: [Lepas] Saham Air Batam ke MOYA",
-  "deck": "PTPP melepas seluruh 40% saham anak usahanya di dua perusahaan air Batam senilai Rp63,5 miliar kepada PT MOYA Indonesia, bagian dari strategi back to core business.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPP",
-   "divestasi",
-   "Air Batam",
-   "MOYA Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_d2ca8f2e-4289-4220-9c15-bc3121828ddf-20261201190633.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina",
-  "category": "BUMN",
-  "title": "PTK Raih [Terbanyak] Penghargaan di Forum Inovasi Pertamina",
-  "deck": "PTK Group meraih gelar Best of The Best di Forum CIP 2026 Pertamina, dengan 157 dari 223 inovasi yang masuk lolos sebagai finalis.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/ptk-raih-terbanyak-penghargaan-di-forum-inovasi-pertamina.jpg",
-  "imageV": "mx4r0wsd",
-  "tags": [
-   "Pertamina",
-   "PTK Group",
-   "BUMN",
-   "Inovasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481363-ptk-dominasi-forum-inovasi-cip-2026-dengan-157-karya-finalis"
- },
- {
-  "slug": "transaksi-material-ketr-rp248-miliar-kredit-dari-bank-ccb",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material KETR Rp248 Miliar: [Kredit] dari Bank CCB",
-  "deck": "KETR mengambil fasilitas kredit investasi dan installment loan senilai Rp248 miliar dari Bank CCB Indonesia pada 27 November 2026, setara 21,24 persen ekuitas perusahaan.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KETR",
-   "transaksi material",
-   "fasilitas kredit",
-   "Bank CCB Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_KETR_E025B_29c32d07-8f9c-4305-af29-cc8e1e05b900-20261201181927.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "okupansi-hotel-bintang-naik-jadi-53-84-di-oktober",
-  "category": "Bisnis",
-  "title": "Okupansi Hotel Bintang Naik Jadi [53,84%] di Oktober",
-  "deck": "Tingkat hunian hotel bintang nasional naik 2,09 poin dibanding bulan sebelumnya, tapi masih di bawah level Juli 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/10-merek-kuliner-ri-teken-mou-ekspansi-ke-5-negara.jpg",
-  "tags": [
-   "bps",
-   "hotel",
-   "pariwisata",
-   "statistik"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "wisatawan-asing-oktober-1-33-juta-turun-lagi",
-  "category": "Bisnis",
-  "title": "Wisatawan Asing Oktober 1,33 Juta, [Turun Lagi]",
-  "deck": "Jumlah turis asing ke Indonesia turun dua bulan berturut-turut, dari 1,60 juta pada Agustus menjadi 1,33 juta pada Oktober 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
-  "tags": [
-   "bps",
-   "wisatawan",
-   "pariwisata",
-   "ekonomi"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "ekonomi-ri-tumbuh-5-47-persen-tertinggi-kedua-di-g20",
-  "category": "Makroekonomi",
-  "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
-  "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
-  "tags": [
-   "pertumbuhan ekonomi",
-   "perjanjian dagang",
-   "investasi",
-   "G20"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7264/wamenko-dradjad-paparkan-empat-mesin-pertumbuhan-ekonomi-menuju-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pemerintah-dan-bi-siapkan-lima-jurus-perkuat-industri-padat-karya",
-  "category": "Industri",
-  "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
-  "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
-  "tags": [
-   "padat karya",
-   "Bank Indonesia",
-   "Rakorpusda",
-   "QRIS"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7265/perkuat-sinergi-pusat-dan-daerah-pemerintah-dan-bank-indonesia-sepakati-lima-langkah-pengembangan-sektor-padat-karya",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

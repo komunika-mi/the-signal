@@ -3,6 +3,194 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
+  "deck": "Indo Straits mengoreksi lokasi Public Expose Tahunan 11 Desember 2026, dari kantor pusat ke Hotel All Sedayu Kelapa Gading pukul 10.30 WIB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T22:04:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTIS",
+  "tags": [
+   "PTIS",
+   "Indo Straits",
+   "Public Expose",
+   "Koreksi Lokasi"
+  ],
+  "body": [
+   "PT Indo Straits Tbk (PTIS) mengoreksi lokasi pelaksanaan Public Expose Tahunan 2026. Semula dijadwalkan di kantor pusat perusahaan, Graha Kirana Building lantai 15, Jalan Yos Sudarso Kavling 88, Jakarta Utara, acara kini dipindah ke Sulawesi Room, Hotel All Sedayu Kelapa Gading, MOI Lobby 5 Boulevard Barat, Kelapa Gading, Jakarta Utara. Tanggal pelaksanaan tetap 11 Desember 2026, dengan jam yang kini dipastikan pukul 10.30 WIB secara tatap muka.",
+   "Koreksi ini hanya menyangkut tempat dan jam acara, tidak mengubah agenda maupun materi yang akan dibahas. Materi Public Expose yang sebelumnya disampaikan tetap berlaku, termasuk kinerja sembilan bulan pertama 2026 di mana margin laba kotor naik dari 16 persen menjadi 16,7 persen dan margin laba bersih melonjak dari 0,3 persen menjadi 2,3 persen. EBITDA, yakni laba usaha sebelum dikurangi bunga, pajak, dan penyusutan, naik 7,2 persen dari US$3,16 juta menjadi US$3,38 juta.",
+   "Untuk keseluruhan tahun 2026, manajemen tetap menargetkan pendapatan US$14,18 juta hingga US$14,82 juta serta laba bersih US$0,46 juta hingga US$0,48 juta, setelah perusahaan membukukan rugi bersih pada 2025. Aset lancar perusahaan per September 2026 bertambah 26 persen, terutama karena piutang usaha dari pihak berelasi melonjak 485 persen, sementara piutang dari pihak ketiga sudah lunas seluruhnya. Rasio lancar tercatat 2,20 kali, sedangkan ROA dan ROE masih tipis di 0,8 persen dan 1,5 persen.",
+   "Dalam RUPS Tahunan 19 Juni 2026, pemegang saham sudah menyetujui laporan keuangan 2025 yang diaudit dengan opini wajar tanpa pengecualian material, dan menyepakati seluruh rugi 2025 dibukukan sebagai akumulasi defisit tanpa pembagian dividen."
+  ],
+  "fotoAdegan": "Excavators and dump trucks working an open-pit coal mine in Kalimantan, dusty haze, heavy machinery under overcast sky",
+  "takeaway": "Laporan ini netral bagi Indo Straits, karena koreksi ini hanya mengubah tempat dan jam Public Expose, bukan substansi kinerja atau proyeksi keuangan yang sudah diumumkan sebelumnya. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh oleh koreksi administratif ini, sehingga perhatian investor tetap pada materi yang sudah ada, yakni perbaikan margin laba dan EBITDA yang masih berjalan beriringan dengan ROA dan ROE di bawah 2 persen akibat akumulasi defisit dari rugi 2025. Lonjakan piutang usaha dari pihak berelasi sebesar 485 persen juga masih pantas ditanyakan asal usulnya. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 11 Desember 2026 pukul 10.30 WIB di Sulawesi Room, Hotel All Sedayu Kelapa Gading, saat investor bisa menagih penjelasan soal piutang pihak berelasi tersebut dan progres pencapaian target pendapatan US$14,18-14,82 juta serta laba bersih US$0,46-0,48 juta untuk tahun ini.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Public Expose Tahunan di Hotel All Sedayu Kelapa Gading, pukul 10.30 WIB"
+   }
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T21:52:20",
+    "ringkas": "PTIS mengoreksi lokasi Public Expose 11 Desember 2026 dari kantor pusat ke Hotel All Sedayu Kelapa Gading, pukul 10.30 WIB.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_9e1c6437-f974-4cf2-a38b-da66b25573bb-20261209215222.pdf",
+    "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-09T21:52:20"
+ },
+ {
+  "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
+  "category": "Aksi Korporasi",
+  "title": "BUVA Rights Issue II Rp1,54 T: Utang Bank Mandiri [Lunas]",
+  "deck": "Materi Public Expose BUVA ungkap dana rights issue II Rp1,54 triliun dipakai ekspansi lahan dan lunasi utang Bank Mandiri 20 November, sementara laba bersih 9 bulan 2026 turun 62,5 persen jadi Rp40,9 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T21:33:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BUVA_E003_da140efe-06ec-4cdc-8c51-3bf0eb7d6f29-20261209213309.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "rights issue",
+   "public expose",
+   "Bukit Uluwatu Villa"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) menyampaikan materi Public Expose Tahunan 2026 pada 9 Desember 2026 yang merinci rampungnya rights issue kedua (PMHMETD II). Perseroan menerbitkan 6.154.263.660 saham baru dengan rasio 4 saham lama berbanding 1 saham baru pada harga pelaksanaan Rp250 per saham, mengumpulkan dana Rp1.538.565.915.100. RUPSLB menyetujui aksi ini pada 26 Februari 2026, OJK menyatakan efektif pada 5 Oktober 2026, saham baru tercatat di BEI pada 19 Oktober 2026, dan penjatahan selesai pada 4 November 2026. Per 30 November 2026, total saham BUVA menjadi 30.771.318.302 lembar dengan nominal Rp50, setara modal disetor Rp1,538 triliun. Komposisi pemegang saham tercatat PT Nusantara Utama Investama 58,20 persen, masyarakat 40,75 persen, dan Hapsoro 1,05 persen.",
+   "Dana rights issue II dialokasikan 73 persen untuk ekspansi lahan dan proyek, serta 27 persen untuk pelunasan utang. Rinciannya: Rp426,3 miliar ke PT Bukit Bali Permai, terdiri dari akuisisi PT Royal Uluwatu Residence Rp199,3 miliar paling lambat Desember 2026 dan penyertaan modal Rp227,1 miliar paling lambat kuartal IV 2027; Rp417,8 miliar untuk pelunasan dipercepat seluruh pokok utang ke Bank Mandiri, yang sudah dilaksanakan pada 20 November 2026; Rp390,3 miliar penyertaan modal ke PT Bukit Permai Properti untuk pengembangan kawasan Premium Uluwatu Estate paling lambat kuartal IV 2026; Rp150 miliar untuk renovasi menyeluruh Alila Ubud; dan Rp150 miliar penyertaan modal ke PT Bukit Lagoi Villa untuk proyek di Lagoi, Bintan, juga paling lambat kuartal IV 2026. Total alokasi mencapai Rp1.534,5 miliar, dengan selisihnya untuk biaya emisi. Perseroan juga melaporkan rights issue pertama (PMHMETD I) pada November 2025 senilai Rp603,99 miliar sudah terealisasi 82,2 persen hingga kuartal III 2026, antara lain dipakai untuk akuisisi 99,99 persen PT Bukit Permai Properti dari PT Summarecon Bali Indah dan PT Bali Indah Development, serta pembelian dan pengembangan lahan di Pecatu senilai Rp416,2 miliar.",
+   "Secara kinerja, pendapatan konsolidasian sembilan bulan 2026 tercatat Rp315,75 miliar, naik 9,37 persen dari Rp288,71 miliar pada periode yang sama tahun sebelumnya, dengan laba usaha naik 26,53 persen menjadi Rp76,47 miliar. Namun laba periode berjalan justru turun 62,50 persen menjadi Rp40,9 miliar dari Rp109,07 miliar, terutama karena bagian laba dari entitas asosiasi anjlok dari Rp78,35 miliar menjadi hanya Rp0,17 miliar, ditambah beban pajak final dan pajak penghasilan yang naik menjadi Rp12,9 miliar. Dari sisi posisi keuangan per 30 September 2026, kas dan setara kas turun 19,1 persen menjadi Rp230,7 miliar, total aset naik 1,5 persen menjadi Rp2.747,8 miliar, pinjaman bank turun 5,9 persen menjadi Rp420,7 miliar, dan ekuitas naik 1,8 persen menjadi Rp2.188,9 miliar, dengan rasio utang terhadap ekuitas 25,5 persen, jauh di bawah batas 150 persen yang disyaratkan perjanjian kredit.",
+   "Dari sisi operasional hotel, Alila Villas Uluwatu mencatat kenaikan tingkat hunian menjadi 65,65 persen, harga kamar rata-rata Rp12,21 juta (naik 10,22 persen), dan RevPAR Rp12,22 juta (naik 14,72 persen) pada kuartal III 2026. Sebaliknya, Alila Ubud dan Alila Manggis mencatat penurunan RevPAR masing-masing 1,40 persen dan 2,51 persen. Perseroan juga memaparkan rencana pengembangan hotel baru di empat lahan: PT Bukit Lagoi Villa di Lagoi, Bintan (16,66 hektare), PT Sitaro Mitra Abadi di Tarabitan, Sulawesi Utara (4,54 hektare), serta PT Bukit Bali Permai (19,5 hektare) dan PT Bukit Permai Properti (0,85 hektare) di Uluwatu, Bali."
+  ],
+  "fotoAdegan": "Villa staff tending an infinity pool overlooking cliffside ocean views at a Bali luxury resort, soft morning light",
+  "takeaway": "Laporan ini netral karena dua sinyal besarnya saling menyeimbangkan: pelunasan utang Bank Mandiri dan pertumbuhan laba usaha yang kuat di satu sisi, berbanding laba bersih yang ambruk lebih dari separuh dan penambahan saham beredar dalam jumlah besar di sisi lain. Pos yang tersentuh adalah laba per saham, yang bisa tergerus karena basis saham beredar bertambah 6,15 miliar lembar lewat rights issue kedua, serta beban bunga yang berpotensi turun ke depan setelah seluruh pokok utang ke Bank Mandiri lunas. Laba bersih yang turun tajam bukan dari bisnis inti, melainkan karena kontribusi laba dari perusahaan asosiasi yang tahun lalu sempat sangat tinggi lalu kembali ke level normal, sehingga perlu dibedakan dari kinerja operasional hotel yang justru tumbuh. Yang perlu dipantau selanjutnya adalah realisasi penyertaan modal ke proyek Uluwatu Estate dan Lagoi, Bintan yang ditenggat paling lambat kuartal IV 2026, serta akuisisi PT Royal Uluwatu Residence yang ditenggat Desember 2026, karena keduanya menentukan apakah ekspansi memakai dana rights issue ini akan menambah pendapatan sesuai target.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "wood-jawab-bursa-tak-ada-info-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "WOOD Jawab Bursa: [Tak Ada] Info Material di Balik Volatilitas Saham",
+  "deck": "WOOD menegaskan tidak ada informasi material, rencana aksi korporasi, atau perubahan kepemilikan pemegang saham utama yang melatari lonjakan volatilitas transaksi sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T21:25:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_WOOD_E023A_e1c501e8-33e3-4e25-8c07-64ff3b2eafa9-20261209212507.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WOOD",
+  "tags": [
+   "WOOD",
+   "Integra Indocabinet",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Integra Indocabinet Tbk (WOOD) menjawab surat Bursa Efek Indonesia No. S-15090/BEI.PP1/12-2026 tanggal 8 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat balasan bernomor 052/WOOD/12/2026 tertanggal 9 Desember 2026, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi nilai efek atau keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E tentang Kewajiban Penyampaian Informasi. Perseroan juga menyebut tidak memiliki informasi atau kejadian penting lain yang material dan belum diungkapkan ke publik.",
+   "Terkait kemungkinan ada pihak yang bergerak di balik lonjakan transaksi, WOOD menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham. Perseroan juga menegaskan belum memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang bisa berakibat pada status pencatatan sahamnya di Bursa, setidaknya untuk tiga bulan mendatang.",
+   "Mengenai rencana pemegang saham utama dan pengendali, Corporate Secretary WOOD mengaku telah berkomunikasi langsung dengan keduanya sebelum menjawab surat Bursa. Hasilnya, tidak ada rencana perubahan kepemilikan saham dari pemegang saham utama maupun rencana apa pun dari pihak pengendali terkait pengendaliannya di perseroan dalam waktu dekat. Perseroan berjanji akan menyampaikan keterbukaan informasi apabila di kemudian hari terjadi perubahan pada kepemilikan atau pengendalian tersebut. Surat ini ditandatangani oleh Wang Sutrisno selaku Direktur perseroan."
+  ],
+  "fotoAdegan": "Furniture factory workers sanding and assembling wooden cabinet panels on an industrial workshop floor in Indonesia",
+  "takeaway": "Tanggapan ini condong netral karena isinya sekadar membantah ada informasi tersembunyi di balik lonjakan transaksi sahamnya, tanpa mengungkap rencana aksi korporasi, transaksi baru, atau perubahan kepemilikan yang bisa mengubah arah fundamental perusahaan. Karena pengendali dan pemegang saham utama disebut tidak berencana mengubah kepemilikannya, jumlah saham beredar dan laba per saham WOOD kemungkinan tetap stabil dalam waktu dekat, sehingga pelaku pasar tidak perlu mengkhawatirkan dilusi atau pergeseran kendali dari kabar ini. Yang perlu dipantau adalah apakah volatilitas transaksi saham WOOD yang memicu surat Bursa ini mereda atau justru berlanjut, sebab kalau berlanjut Bursa bisa meminta penjelasan lanjutan atau menetapkan status pemantauan khusus. Perseroan juga sudah berkomitmen melapor ke Bursa bila di kemudian hari ternyata ada perubahan kepemilikan pemegang saham utama atau pengendali, sehingga pernyataan hari ini sebaiknya dibaca sebagai potret sementara, bukan jaminan permanen.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "mora-tanggapi-bursa-harga-saham-turun-tak-ada-kontrak-baru",
+  "category": "Aksi Korporasi",
+  "title": "MORA Tanggapi Bursa: [Harga Saham] Turun, Tak Ada Kontrak Baru",
+  "deck": "MORA menjawab permintaan penjelasan Bursa: manajemen akui tren penurunan harga saham, tapi tak ada kontrak atau perkara hukum material baru yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T21:02:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E023A_caad0c25-314b-4006-9aa6-54e93495c110-20261209210239.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MORA",
+  "tags": [
+   "MORA",
+   "Ekamas Mora Republik",
+   "Bursa Efek Indonesia",
+   "Harga Saham"
+  ],
+  "body": [
+   "PT Ekamas Mora Republik Tbk (MORA) menyampaikan tanggapan resmi atas permintaan penjelasan dari Bursa Efek Indonesia melalui surat Nomor S-14959/BEI.PP2/12-2026 tertanggal 3 Desember 2026. Dalam surat balasan bernomor 088/EMR/CORSEC/EXT/XII/2026 yang diteken Direktur dan Sekretaris Perusahaan Resi Y. Bramani pada 9 Desember 2026, manajemen MORA mengakui adanya tren penurunan harga saham Perseroan dalam beberapa bulan terakhir, namun menyebut pergerakan itu mengikuti mekanisme permintaan dan penawaran di pasar modal sehingga perusahaan tidak dapat memastikan penyebab pastinya.",
+   "Perseroan menegaskan sejak Laporan Keuangan per 30 September 2026 (tidak diaudit) disampaikan ke Bursa hingga tanggal tanggapan ini, tidak ada kontrak atau sumber pendapatan baru yang signifikan maupun transaksi material lain yang belum diungkapkan. Manajemen juga menyatakan tidak ada perkara hukum material yang sedang dihadapi Perseroan, anak usaha, direksi, maupun komisaris yang belum diumumkan ke publik, dan tidak mengetahui adanya rumor atau pemberitaan spekulatif di media yang memengaruhi harga saham namun belum diungkapkan secara lengkap ke Bursa.",
+   "Soal prospek usaha, manajemen menyebut perekonomian Indonesia masih tumbuh sekitar 5 persen dengan inflasi terjaga dalam target Bank Indonesia, sementara dari sisi industri, permintaan konektivitas internet yang didorong digitalisasi dan target pemerintah memperluas jaringan fiber optik turut mendukung bisnis Perseroan. Dari sisi persaingan, MORA menyatakan tidak melihat pergeseran pangsa pasar yang signifikan yang merugikan posisi kompetitifnya, dan menilai fundamental usahanya masih sejalan dengan rencana bisnis yang dipaparkan pada public expose terakhir."
+  ],
+  "fotoAdegan": "Technician climbing a utility pole to repair fiber optic cables in a quiet suburban street, late afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental MORA, karena isinya adalah klarifikasi formal yang menegaskan tidak ada transaksi, kontrak, atau perkara hukum material baru, bukan perubahan kinerja yang bisa diukur. Yang sebenarnya tersentuh di sini bukan pos laporan keuangan seperti ekuitas atau arus kas, melainkan kepercayaan pasar atas harga sahamnya sendiri, sebab Bursa meminta penjelasan karena pergerakan harga MORA dianggap tidak wajar dan manajemen mengaku tidak bisa memastikan sebabnya selain dinamika permintaan dan penawaran. Pelaku pasar perlu mencermati apakah penurunan ini murni sentimen pasar atau ada faktor fundamental yang belum terungkap, mengingat perusahaan sendiri mengklaim tidak ada sumber pendapatan baru sejak laporan keuangan per 30 September 2026. Yang perlu dipantau selanjutnya adalah apakah tren penurunan harga saham ini berlanjut hingga memicu permintaan penjelasan lanjutan dari Bursa, serta apakah laporan keuangan Perseroan berikutnya tetap menunjukkan kontrak dan sumber pendapatan yang stabil seperti diklaim dalam tanggapan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pmui-rencana-pengambilalihan-gpm-oleh-tunas-binatama-batal",
+  "category": "Aksi Korporasi",
+  "title": "PMUI: Rencana Pengambilalihan GPM oleh Tunas Binatama [Batal]",
+  "deck": "Tunas Binatama Lestari batalkan rencana ambil alih anak usaha PMUI, PT Graha Prima Mentari Tbk, efektif 9 Desember 2026, setelah negosiasi sejak Februari 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T20:36:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E019_1c45053b-b813-4d7e-b7b1-3afda848d4a9-20261209203645.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PMUI",
+  "tags": [
+   "PMUI",
+   "akuisisi",
+   "Graha Prima Mentari",
+   "pembatalan akuisisi"
+  ],
+  "body": [
+   "PT Prima Multi Usaha Indonesia Tbk (PMUI) mengumumkan bahwa rencana pengambilalihan saham anak usahanya, PT Graha Prima Mentari Tbk (GPM), oleh PT Tunas Binatama Lestari resmi dibatalkan. Pembatalan ini efektif berlaku sejak 9 Desember 2026, setelah PMUI, pemegang saham GPM lainnya Agus Susanto, dan Tunas Binatama Lestari menandatangani surat kesepakatan pengakhiran atas Term Sheet yang mereka buat pada 12 Februari 2026 dan sempat diubah lewat addendum pada 2 September 2026.",
+   "Dalam Term Sheet tersebut, rencana transaksinya mencakup tiga hal, yakni pengambilalihan saham GPM oleh Tunas Binatama Lestari, pembelian kembali aset dan bisnis oleh PMUI serta Agus Susanto selaku penjual, dan injeksi aset serta bisnis baru oleh Tunas Binatama Lestari ke GPM. Dalam surat pemberitahuan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, Tunas Binatama Lestari menyebut keputusan mundur ini diambil setelah mengevaluasi perkembangan pasar modal, kondisi ekonomi makro dan mikro, serta pertimbangan internal soal keselarasan visi dan misi usaha kelompok usaha mereka ke depan.",
+   "Sebagai konsekuensi pembatalan, Tunas Binatama Lestari akan menarik kembali dana uang muka sebesar Rp4,3 miliar yang sebelumnya disimpan di rekening escrow untuk transaksi ini. Sebaliknya, sebagai pengganti biaya yang telah dikeluarkan PMUI dan Agus Susanto selama proses negosiasi, Tunas Binatama Lestari akan membayar total sekitar Rp2,15 miliar, dengan rincian sekitar Rp1,9 miliar untuk PMUI dan sekitar Rp250,7 juta untuk Agus Susanto, paling lambat tujuh hari kerja sejak tanggal pengakhiran. PMUI menyatakan pembatalan ini tidak berdampak material terhadap kegiatan operasional, hukum, dan kondisi keuangan maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Warehouse staff stacking boxes of telecommunications equipment onto wooden pallets inside a busy distribution warehouse, late afternoon light.",
+  "takeaway": "Laporan ini condong negatif bagi PMUI, karena rencana memasukkan pengendali baru dan suntikan aset ke anak usahanya, GPM, yang sudah dirundingkan hampir setahun, akhirnya gagal terwujud, dan pembeli sendiri menyebut kondisi pasar modal serta ekonomi makro sebagai alasan mundur. Yang tersentuh di sini adalah arus kas, yaitu aliran uang masuk dan keluar dari kas perusahaan, karena PMUI harus mengembalikan dana muka ke rekening escrow sekaligus menerima ganti biaya dari pembeli, meski nilainya kecil dibanding skala sebuah korporasi publik dan tidak mengubah struktur permodalan atau jumlah saham yang beredar. Yang perlu dipantau selanjutnya adalah apakah PMUI atau GPM akan mengumumkan rencana pengendali baru pengganti dalam waktu dekat, serta kepastian pembayaran ganti biaya Rp2,15 miliar dalam tujuh hari kerja setelah tanggal pengakhiran, sesuai klausul dalam surat kesepakatan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Tanggal efektif pengakhiran Term Sheet pengambilalihan GPM"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-ibfn-laba-rp7-8-miliar-ekuitas-negatif-rp766-m",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] IBFN: Laba Rp7,8 Miliar, Ekuitas Negatif Rp766 M",
+  "deck": "Dalam sesi tanya jawab Public Expose Tahunan 4 Desember 2026, manajemen IBFN mengungkap laba Rp7,8 miliar per September 2026, namun ekuitas masih negatif Rp766 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T20:07:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IBFN_E003_fefd78ca-1cfc-419e-a75b-68f7d8f70326-20261209200735.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IBFN",
+  "tags": [
+   "IBFN",
+   "Intan Baru Prana",
+   "ekuitas negatif",
+   "public expose"
+  ],
+  "body": [
+   "Pada Jumat, 4 Desember 2026 pukul 14.05 sampai 15.00 WIB, PT Intan Baru Prana Tbk (IBFN) menggelar Public Expose Tahunan 2026 secara daring melalui Zoom Meeting, dihadiri seluruh jajaran direksi dan sekitar 44 tamu undangan yang terdiri dari pemegang saham, media, dan tamu lainnya. Acara dipandu oleh Sekretaris Perusahaan Yunita Rivianti Riyadi bersama moderator Cynthia, dengan paparan disampaikan oleh Direktur Keuangan Willy Cahya Sundara dan Komisaris Independen Alexander Reyza, mencakup gambaran usaha, kinerja keuangan, serta rencana bisnis 2027.",
+   "Dalam sesi tanya jawab, Direktur Keuangan Willy Cahya Sundara mengungkap bahwa per September 2026 Perseroan membukukan laba bersih Rp7,8 miliar, ditopang lini bisnis penyewaan alat berat yang mulai digarap sejak akhir 2024. Namun peserta publik bernama Daniel, yang mengajukan pertanyaan analitis, mempertanyakan ekuitas Perseroan yang masih negatif sekitar Rp766 miliar, warisan dari masa ketika IBFN masih menjalankan bisnis pembiayaan. Manajemen menjawab akan memperbaiki posisi itu secara bertahap dalam 2 hingga 3 tahun ke depan melalui ekspansi usaha, dengan strategi menghindari belanja modal sendiri lewat skema sewa dari pihak ketiga (dry rent) agar arus kas tidak tertekan. Untuk 2027, Perseroan membidik sektor tambang dan infrastruktur, dengan proyeksi produksi batu bara nasional sekitar 650 sampai 700 juta metrik ton, sementara produksi nikel diperkirakan sedikit menurun.",
+   "Investor publik Tonny Prajogo juga menyinggung risiko delisting akibat ekuitas negatif tersebut, dan manajemen menyatakan akan terus berekspansi untuk keluar dari kondisi itu tanpa memberi target waktu pasti selain proyeksi 2 sampai 3 tahun. Pertanyaan soal kendala teknis truk listrik HOWO di area tambang tidak dijawab karena dinilai bukan wewenang IBFN, dan diarahkan ke Public Expose induk usaha, PT Intraco Penta Tbk. Lampiran kliping media yang disertakan dalam laporan ini juga mencatat bahwa saham IBFN masih disuspensi bursa sejak Juli 2026 di level Rp63, serta mencatat pendapatan Perseroan per September 2026 naik 8,9 persen menjadi Rp156,61 miliar dengan beban bunga turun 45,27 persen."
+  ],
+  "fotoAdegan": "Rows of yellow heavy equipment excavators parked in an open rental yard, mechanics inspecting machinery under cloudy skies",
+  "takeaway": "Laporan ini netral bagi pemegang saham: ada sinyal pemulihan lewat laba Rp7,8 miliar, tapi angka itu masih jauh lebih kecil dibanding ekuitas negatif Rp766 miliar yang belum berubah, sehingga Public Expose ini lebih banyak mengonfirmasi situasi lama ketimbang membawa titik balik baru. Pos yang tersentuh adalah ekuitas, yakni selisih antara total aset dan total utang Perseroan; kalau angkanya negatif berarti utang sudah melampaui aset, dan ini jadi salah satu alasan saham IBFN masih disuspensi bursa. Strategi pendanaan lewat sewa pihak ketiga (dry rent) juga menyentuh arus kas, yaitu uang tunai yang keluar masuk perusahaan, karena Perseroan memilih menyewa alat dari pihak lain ketimbang membeli sendiri, sehingga risiko modal besar berkurang meski marginnya ikut menyusut. Yang perlu dipantau berikutnya adalah apakah target manajemen memperbaiki ekuitas negatif dalam 2 sampai 3 tahun ke depan benar terealisasi, serta apakah suspensi saham yang sudah berjalan sejak Juli 2026 akan dicabut seiring kinerja yang mulai membalik ke laba.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
   "slug": "kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi",
   "category": "Bisnis",
   "title": "KUHAP Baru Beri Korban Pencucian Uang Hak [Ganti Rugi]",
@@ -9811,8 +9999,8 @@ var ARTICLES = [
  {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
   "category": "Aksi Korporasi",
-  "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
-  "deck": "Direktur Utama Irsyad Hanif dan Komisaris Budi Aditya Erna Mulyanto mengajukan pengunduran diri awal Desember 2026, efektif setelah RUPSLB.",
+  "title": "PPRI: Direktur Catur Jatiwaluyo Juga Mundur, Tunggu [RUPSLB]",
+  "deck": "Direktur Catur Jatiwaluyo mengajukan pengunduran diri 7 Desember 2026, menambah daftar pejabat PPRI yang mundur setelah Dirut dan Komisaris awal bulan ini, semua menanti RUPSLB.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T12:31:51",
@@ -9821,20 +10009,30 @@ var ARTICLES = [
   "emiten": "PPRI",
   "tags": [
    "PPRI",
-   "Paperocks Indonesia",
-   "pengunduran diri direksi",
-   "RUPSLB"
+   "RUPSLB",
+   "pengunduran diri",
+   "direksi"
   ],
   "body": [
-   "PT Paperocks Indonesia Tbk (PPRI) melaporkan bahwa Direktur Utama Irsyad Hanif mengajukan permohonan pengunduran diri pada 1 Desember 2026. Sehari berikutnya, 2 Desember 2026, Komisaris Budi Aditya Erna Mulyanto turut mengajukan pengunduran diri dari jabatannya. Keterbukaan informasi ini disampaikan perusahaan lewat surat bernomor Dir.049/PI/XII/2026 yang ditandatangani Dillon Sutandar selaku Direktur, tertanggal 3 Desember 2026.",
-   "Dalam dokumen yang sama, manajemen menyatakan tidak ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan akibat pengunduran diri ini. Perusahaan juga menegaskan bahwa pengunduran diri kedua pejabat tersebut baru berlaku efektif setelah diputuskan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB), yaitu rapat pemegang saham yang digelar di luar jadwal tahunan untuk mengesahkan keputusan penting seperti pergantian direksi dan komisaris. Dokumen tidak menyebutkan alasan pengunduran diri, tanggal RUPSLB, maupun nama calon pengganti.",
+   "PT Paperocks Indonesia Tbk (PPRI) melaporkan bahwa Direktur Catur Jatiwaluyo mengajukan permohonan pengunduran diri pada 7 Desember 2026. Keterbukaan informasi ini disampaikan lewat surat bernomor Dir.051/PI/XII/2026 yang ditandatangani Dillon Sutandar selaku Direktur, tertanggal 9 Desember 2026. Sama seperti laporan sebelumnya, perusahaan menegaskan tidak ada dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha akibat pengunduran diri ini, dan pengunduran diri baru berlaku efektif setelah diputuskan dalam RUPSLB.",
+   "Pengunduran diri Catur Jatiwaluyo menyusul dua pejabat lain yang sudah lebih dulu mundur awal Desember ini: Direktur Utama Irsyad Hanif mengajukan permohonan pengunduran diri pada 1 Desember 2026, dan sehari berikutnya Komisaris Budi Aditya Erna Mulyanto turut mengajukan pengunduran diri. Dengan laporan terbaru ini, total sudah tiga posisi pimpinan PPRI yang mengajukan mundur dalam kurun waktu kurang dari dua minggu, dan ketiganya sama-sama menunggu RUPSLB untuk disahkan.",
+   "Dokumen terbaru maupun dokumen sebelumnya tidak menyebutkan alasan di balik pengunduran diri para pejabat ini, tanggal pelaksanaan RUPSLB, maupun nama calon pengganti.",
    "PT Paperocks Indonesia Tbk bergerak di bidang perdagangan besar kemasan kertas khusus makanan dan minuman, seperti cup kertas, boks, dan kemasan pembungkus, dengan kantor pusat di Bekasi. Laporan ini merujuk pada ketentuan POJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten, POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi, serta POJK Nomor 45 Tahun 2024."
   ],
   "fotoAdegan": "Workers inspecting stacks of paper cups and food boxes moving along a factory conveyor belt, industrial lighting",
-  "takeaway": "Laporan ini netral bagi fundamental Paperocks karena perusahaan sendiri menegaskan tidak ada dampak operasional atau keuangan, meski mundurnya dua posisi pimpinan, direktur utama dan komisaris, dalam waktu berdekatan tetap pantas dicermati pemegang saham. Yang tersentuh di sini bukan angka seperti ekuitas atau laba per saham, melainkan kesinambungan kepemimpinan: kekosongan dua kursi penting bisa memperlambat pengambilan keputusan strategis perusahaan sampai pengganti resmi ditetapkan. Yang perlu dipantau berikutnya adalah RUPSLB yang akan digelar Paperocks untuk mengesahkan pengunduran diri ini sekaligus menetapkan pengganti kedua posisi tersebut, karena dokumen ini belum menyebutkan tanggal rapat maupun alasan di balik pengunduran diri tersebut.",
+  "takeaway": "Rangkaian ini masih netral bagi fundamental Paperocks karena perusahaan berulang kali menegaskan tidak ada dampak operasional atau keuangan, tetapi bertambahnya pejabat yang mundur dari dua menjadi tiga dalam waktu kurang dari dua minggu membuatnya pantas diawasi lebih ketat oleh pemegang saham. Yang tersentuh bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, melainkan kesinambungan kepemimpinan: kekosongan tiga kursi penting sekaligus bisa memperlambat pengambilan keputusan strategis sampai pengganti resmi ditetapkan. Yang perlu dipantau berikutnya adalah RUPSLB yang akan digelar PPRI untuk mengesahkan ketiga pengunduran diri sekaligus menetapkan pengganti mereka, karena baik dokumen ini maupun dokumen sebelumnya belum menyebutkan tanggal rapat tersebut.",
   "sentimen": "netral",
   "peristiwa": "pengurus",
-  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T20:24:31",
+    "ringkas": "Direktur Catur Jatiwaluyo juga mengajukan mundur per 7 Desember 2026, menjadikan tiga pejabat PPRI yang kini menunggu pengesahan RUPSLB.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PPRI_E019_9af931ee-2fb2-41dc-ba13-bb69401a34c9-20261209202433.pdf",
+    "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+   }
+  ],
+  "diperbarui": "2026-12-09T20:24:31"
  },
  {
   "slug": "issp-saham-warkat-wajib-didematerialisasi-tenggat-6-mei-2030",
@@ -58004,8 +58202,8 @@ var ARTICLES = [
  {
   "slug": "post-batalkan-rupo-dan-rupsi-tunggu-audit-kelar",
   "category": "Aksi Korporasi",
-  "title": "POST Batalkan RUPO dan RUPSI, Tunggu [Audit] Kelar",
-  "deck": "PT Pos Indonesia membatalkan RUPO Obligasi 2022 dan dua RUPSI karena audit laporan keuangan belum tuntas, menyusul downgrade Fitch ke status gagal bayar.",
+  "title": "RUPSI Sukuk Ijarah POST Tahap I-II [Disetujui], Bayar Mundur ke 2027",
+  "deck": "Pemegang sukuk ijarah tahap II Pos Indonesia turut menyetujui penundaan pembayaran cicilan imbalan ke-5 ke 30 Juni 2027 dengan dukungan 89,64 persen suara, melengkapi persetujuan tahap I pekan ini.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T09:25:02",
@@ -58014,17 +58212,51 @@ var ARTICLES = [
   "emiten": "POST",
   "tags": [
    "POST",
-   "obligasi",
-   "sukuk",
-   "gagal bayar"
+   "RUPSI",
+   "Sukuk Ijarah",
+   "Restrukturisasi"
   ],
   "body": [
-   "PT Pos Indonesia (Persero) membatalkan rencana penyelenggaraan tiga rapat pemegang surat utang yang sedianya berlangsung pada Selasa, 17 November 2026. Ketiganya adalah Rapat Umum Pemegang Obligasi (RUPO) untuk Obligasi I Pos Indonesia Tahun 2022, serta dua Rapat Umum Pemegang Sukuk Ijarah (RUPSI) untuk Sukuk Ijarah Berkelanjutan I Tahap I Tahun 2024 dan Tahap II Tahun 2025. Pembatalan disampaikan oleh wali amanat, PT Bank Tabungan Negara (Persero) Tbk, melalui tiga pengumuman terpisah pada 3 November 2026, dan dikonfirmasi lewat surat resmi perseroan bernomor 247/TreasuryandTax/11/2026 yang ditandatangani Corporate Secretary Iwan Gunawan.",
-   "Alasan yang disampaikan sama untuk ketiga rapat, yaitu perseroan masih dalam proses finalisasi audit laporan keuangan. Penyelesaian audit itu disebut diperlukan agar tersedia informasi keuangan yang akurat dan memadai sebagai dasar pembahasan serta pengambilan keputusan oleh pemegang obligasi maupun pemegang sukuk ijarah. Sebagai konsekuensinya, pengumuman RUPO dan RUPSI yang sebelumnya telah dimuat di surat kabar Media Indonesia pada 20 Oktober 2026 juga ikut dibatalkan, dan sampai saat ini perseroan belum mengumumkan jadwal pengganti untuk ketiga rapat tersebut."
+   "Pemegang Sukuk Ijarah Berkelanjutan I Pos Indonesia Tahap II Tahun 2025 menyetujui seluruh agenda Rapat Umum Pemegang Sukuk Ijarah (RUPSI) yang digelar Senin, 7 Desember 2026, di Culture Hall PosBloc Jakarta Pusat. Pemegang sukuk yang hadir, mewakili 89,74 persen dari total pokok sukuk yang belum lunas, menyetujui komitmen penyelesaian kelalaian pembayaran cicilan imbalan ijarah seri A, B, dan C pembayaran ke-5, dengan pembayaran dijadwalkan pada 30 Juni 2027. Setelah suara abstain dihitung mengikuti suara mayoritas sesuai aturan OJK, dukungan untuk agenda ini, rencana restrukturisasi dan perpanjangan periode standstill, serta permintaan pendanaan dari pemegang saham lewat shareholder loan, masing-masing mencapai 89,64 persen.",
+   "Hasil ini menyusul persetujuan serupa dari pemegang Sukuk Ijarah Tahap I Tahun 2024 pada RUPSI yang digelar pada hari yang sama, dengan dukungan sekitar 90 persen suara, yang memundurkan pembayaran cicilan imbalan ke-7 ke tanggal yang sama, 30 Juni 2027. Sebaliknya, pemegang Obligasi I Pos Indonesia Tahun 2022 menolak seluruh usulan serupa pada Rapat Umum Pemegang Obligasi (RUPO) di hari dan tempat yang sama, dengan 82,70 persen suara menolak, termasuk komitmen penyelesaian gagal bayar bunga obligasi seri B pembayaran ke-15. Wali amanat, PT Bank Tabungan Negara (Persero) Tbk, menyatakan masing-masing hasil pemungutan suara itu sah dan mengikat seluruh pemegang efek terkait, termasuk yang tidak hadir.",
+   "RUPSI Tahap II ini sebelumnya dibatalkan bersamaan dengan RUPO dan RUPSI Tahap I pada jadwal awal 17 November 2026, karena Pos Indonesia masih menyelesaikan audit laporan keuangan tahun buku 2025. Keterlambatan laporan keuangan itu berkaitan langsung dengan kelalaian pembayaran bunga dan cicilan imbalan pada sejumlah instrumen utang perseroan. Pembatalan jadwal pada November lalu terjadi sepekan setelah lembaga pemeringkat Fitch menurunkan peringkat obligasi Pos Indonesia ke status gagal bayar.",
+   "Dengan disetujuinya RUPSI Tahap I dan Tahap II, seluruh sukuk ijarah berkelanjutan Pos Indonesia kini punya jadwal pembayaran baru pada 30 Juni 2027. Pos Indonesia belum mengumumkan langkah selanjutnya terkait RUPO obligasi yang ditolak pemegang obligasi, termasuk kemungkinan penyelenggaraan RUPO lanjutan."
   ],
   "fotoAdegan": "Exterior of a postal logistics depot with delivery trucks lined up, overcast afternoon light, no visible signage text",
-  "takeaway": "Laporan ini negatif bagi Pos Indonesia, sebab pembatalan tiga rapat pemegang utang sekaligus karena audit yang belum kelar muncul persis sepekan setelah Fitch menurunkan peringkat obligasi perseroan ke status gagal bayar. RUPO dan RUPSI adalah forum di mana pemegang obligasi dan sukuk ijarah mengambil keputusan soal nasib pembayaran utang mereka, termasuk kemungkinan restrukturisasi, jadi tertundanya rapat berarti kepastian bagi kreditor ikut tertunda, sementara audit yang belum selesai bisa menandakan ada pos keuangan yang masih dibenahi. Yang perlu dipantau selanjutnya adalah kapan audit laporan keuangan itu rampung dan jadwal baru RUPO serta RUPSI ditetapkan, karena perseroan belum menyebut tanggal pengganti setelah pembatalan 17 November 2026 ini.",
-  "sentimen": "negatif"
+  "takeaway": "Persetujuan RUPSI Tahap II ini melengkapi hasil positif bagi Pos Indonesia, karena kini kedua tahap sukuk ijarahnya resmi menyetujui penundaan pembayaran dan rencana restrukturisasi dengan dukungan di atas 89 persen suara, kontras dengan pemegang obligasi yang menolak proposal serupa. Yang tersentuh adalah arus kas perseroan, yakni aliran uang masuk dan keluar, sebab kewajiban membayar cicilan imbalan ijarah seri A, B, dan C tahap II yang sempat macet kini punya jadwal baru pada 30 Juni 2027, sama seperti tahap I, sehingga tekanan pembayaran jangka pendek mengendur untuk kedua instrumen itu. Restu ini juga membuka jalan tambahan bagi pendanaan dari pemegang saham lewat shareholder loan, yang berarti pemerintah selaku pemilik Pos Indonesia berpotensi harus menambah suntikan dana untuk menopang perseroan. Yang perlu dipantau berikutnya adalah apakah Pos Indonesia benar-benar melunasi kedua cicilan imbalan itu pada 30 Juni 2027 sesuai komitmen, dan bagaimana nasib RUPO obligasi yang ditolak pemegang obligasi, termasuk kemungkinan RUPO lanjutan yang jadwalnya belum diumumkan.",
+  "sentimen": "positif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T20:48:11",
+    "ringkas": "RUPO POST pada 7 Desember 2026 menolak seluruh agenda, termasuk rencana restrukturisasi dan pendanaan pemegang saham, dengan 82,70% suara menolak.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_POST_E019_d4a409cb-2708-4aee-8f56-8902d22b2f6f-20261209204813.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Hasil pelaksanaan RUPO Obligasi I PT Pos Indonesia (Persero)"
+   },
+   {
+    "tanggal": "2026-12-09T20:47:36",
+    "ringkas": "RUPSI sukuk ijarah tahap I POST disetujui dengan dukungan sekitar 90%, pembayaran cicilan imbalan mundur ke 30 Juni 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_POST_E019_ad8d44b9-a2e4-4c9a-952f-b5d32fdaf204-20261209204738.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RINGKASAN RISALAH RAPAT UMUM PEMEGANG SUKUK IJARAH (“RUPSI”) SUKUK IJARAH BERKELANJUTAN I POS INDONESIA TAHAP I TAHUN 2024"
+   },
+   {
+    "tanggal": "2026-12-09T20:46:57",
+    "ringkas": "RUPSI sukuk ijarah tahap II POST juga disetujui dengan 89,64% suara, memundurkan pembayaran cicilan imbalan ke-5 ke 30 Juni 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_POST_E019_66ee273f-6e88-4fa0-92a8-be46e592b95d-20261209204659.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RINGKASAN RISALAH RAPAT UMUM PEMEGANG SUKUK IJARAH (“RUPSI”) SUKUK IJARAH BERKELANJUTAN I POS INDONESIA TAHAP II TAHUN 2025"
+   }
+  ],
+  "diperbarui": "2026-12-09T20:46:57",
+  "peristiwa": "rupo",
+  "jadwal": [
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Pembayaran cicilan imbalan ijarah sukuk tahap I (ke-7) dan tahap II (ke-5)"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Akhir periode standstill sukuk ijarah tahap I dan tahap II"
+   }
+  ]
  },
  {
   "slug": "boss-semester-i-2026-masih-nihil-penjualan-defisit-melebar",

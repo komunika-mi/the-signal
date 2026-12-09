@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
+  "deck": "Indo Straits mengoreksi lokasi Public Expose Tahunan 11 Desember 2026, dari kantor pusat ke Hotel All Sedayu Kelapa Gading pukul 10.30 WIB.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTIS",
+   "Indo Straits",
+   "Public Expose",
+   "Koreksi Lokasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
+  "category": "Aksi Korporasi",
+  "title": "BUVA Rights Issue II Rp1,54 T: Utang Bank Mandiri [Lunas]",
+  "deck": "Materi Public Expose BUVA ungkap dana rights issue II Rp1,54 triliun dipakai ekspansi lahan dan lunasi utang Bank Mandiri 20 November, sementara laba bersih 9 bulan 2026 turun 62,5 persen jadi Rp40,9 miliar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "rights issue",
+   "public expose",
+   "Bukit Uluwatu Villa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BUVA_E003_da140efe-06ec-4cdc-8c51-3bf0eb7d6f29-20261209213309.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wood-jawab-bursa-tak-ada-info-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "WOOD Jawab Bursa: [Tak Ada] Info Material di Balik Volatilitas Saham",
+  "deck": "WOOD menegaskan tidak ada informasi material, rencana aksi korporasi, atau perubahan kepemilikan pemegang saham utama yang melatari lonjakan volatilitas transaksi sahamnya.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WOOD",
+   "Integra Indocabinet",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_WOOD_E023A_e1c501e8-33e3-4e25-8c07-64ff3b2eafa9-20261209212507.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mora-tanggapi-bursa-harga-saham-turun-tak-ada-kontrak-baru",
+  "category": "Aksi Korporasi",
+  "title": "MORA Tanggapi Bursa: [Harga Saham] Turun, Tak Ada Kontrak Baru",
+  "deck": "MORA menjawab permintaan penjelasan Bursa: manajemen akui tren penurunan harga saham, tapi tak ada kontrak atau perkara hukum material baru yang belum diungkap.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MORA",
+   "Ekamas Mora Republik",
+   "Bursa Efek Indonesia",
+   "Harga Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E023A_caad0c25-314b-4006-9aa6-54e93495c110-20261209210239.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmui-rencana-pengambilalihan-gpm-oleh-tunas-binatama-batal",
+  "category": "Aksi Korporasi",
+  "title": "PMUI: Rencana Pengambilalihan GPM oleh Tunas Binatama [Batal]",
+  "deck": "Tunas Binatama Lestari batalkan rencana ambil alih anak usaha PMUI, PT Graha Prima Mentari Tbk, efektif 9 Desember 2026, setelah negosiasi sejak Februari 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PMUI",
+   "akuisisi",
+   "Graha Prima Mentari",
+   "pembatalan akuisisi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E019_1c45053b-b813-4d7e-b7b1-3afda848d4a9-20261209203645.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-ibfn-laba-rp7-8-miliar-ekuitas-negatif-rp766-m",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] IBFN: Laba Rp7,8 Miliar, Ekuitas Negatif Rp766 M",
+  "deck": "Dalam sesi tanya jawab Public Expose Tahunan 4 Desember 2026, manajemen IBFN mengungkap laba Rp7,8 miliar per September 2026, namun ekuitas masih negatif Rp766 miliar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IBFN",
+   "Intan Baru Prana",
+   "ekuitas negatif",
+   "public expose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IBFN_E003_fefd78ca-1cfc-419e-a75b-68f7d8f70326-20261209200735.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi",
   "category": "Bisnis",
   "title": "KUHAP Baru Beri Korban Pencucian Uang Hak [Ganti Rugi]",
@@ -5042,15 +5138,15 @@ var ARTICLES = [
  {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
   "category": "Aksi Korporasi",
-  "title": "PPRI: Dirut dan Komisaris [Mundur], Berlaku Efektif Usai RUPSLB",
-  "deck": "Direktur Utama Irsyad Hanif dan Komisaris Budi Aditya Erna Mulyanto mengajukan pengunduran diri awal Desember 2026, efektif setelah RUPSLB.",
+  "title": "PPRI: Direktur Catur Jatiwaluyo Juga Mundur, Tunggu [RUPSLB]",
+  "deck": "Direktur Catur Jatiwaluyo mengajukan pengunduran diri 7 Desember 2026, menambah daftar pejabat PPRI yang mundur setelah Dirut dan Komisaris awal bulan ini, semua menanti RUPSLB.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PPRI",
-   "Paperocks Indonesia",
-   "pengunduran diri direksi",
-   "RUPSLB"
+   "RUPSLB",
+   "pengunduran diri",
+   "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRI_E019_7a5422e4-ddfe-43a5-9749-9f3edcb4d215-20261203123153.pdf",
   "sourceLabel": "IDX"
@@ -6420,103 +6516,6 @@ var ARTICLES = [
    "laba bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-d49cadf3-6946-4a84-bd30-a23a334bc0aa-1/FinancialStatement-2026-II-PRAY.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-ptpp-29-desember-pemegang-3-obligasi-sukuk-diundang",
-  "category": "Aksi Korporasi",
-  "title": "RUPO PTPP 29 Desember: Pemegang 3 Obligasi-Sukuk [Diundang]",
-  "deck": "PTPP menjadwalkan rapat pemegang obligasi dan sukuk untuk tiga seri surat utang pada 29 Desember 2026, agenda baru diumumkan lewat pemanggilan 15 Desember.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPP",
-   "RUPO",
-   "obligasi",
-   "sukuk"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PTPP_E019_71ea88ff-3723-4cfc-bd76-6acdbe4be27b-20261201201553.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "menteri-pu-target-jalan-flores-fungsional-sebelum-2028",
-  "category": "Industri",
-  "title": "Menteri PU Target Jalan Flores [Fungsional] Sebelum 2028",
-  "deck": "Menteri PU Dody Hanggodo meninjau proyek Jalan Lintas Utara Flores dan menggandeng TNI mengejar sisa 22 km yang belum terbuka, menargetkan rute 472 km ini bisa dilalui sebelum 2028.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/menteri-pu-target-jalan-flores-fungsional-sebelum-2028.jpg",
-  "imageV": "mx4r0wd9",
-  "tags": [
-   "flores",
-   "dody hanggodo",
-   "ntt",
-   "labuan bajo"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481385-menteri-pu-tinjau-progres-jalan-lintas-utara-flores-target-rampung-2028"
- },
- {
-  "slug": "doid-bold-restrukturisasi-obligasi-rp2-8-t-rupo-rupsu-9-10-des",
-  "category": "Aksi Korporasi",
-  "title": "DOID: BOLD [Restrukturisasi] Obligasi Rp2,8 T, RUPO-RUPSU 9-10 Des",
-  "deck": "DOID menjawab permintaan BEI soal penurunan rating anak usaha BOLD, sekaligus mengungkap rencana reprofiling obligasi-sukuk Rp2,8 triliun lewat RUPO-RUPSU 9-10 Desember 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BOLD",
-   "restrukturisasi utang",
-   "rating kredit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_16e284a8-1ed3-4ffa-9418-b71764159cb5-20261201200129.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-direktur-dian-paramita-mundur-per-30-november-2026",
-  "category": "Aksi Korporasi",
-  "title": "DOID: Direktur Dian Paramita [Mundur] per 30 November 2026",
-  "deck": "Direktur PT BUMA Internasional Grup Tbk (DOID), Dian Paramita, mengajukan pengunduran diri pada 30 November 2026; perseroan sebut tidak ada dampak material.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA Internasional Grup",
-   "Direksi",
-   "Pengunduran Diri"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DOID_E019_b8cedcc1-7e6a-4d79-a867-5da9ce143522-20261201200039.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gzco-hgu-pt-skm-terancam-dicabut-area-terbakar-40",
-  "category": "Aksi Korporasi",
-  "title": "GZCO: [HGU] PT SKM Terancam Dicabut, Area Terbakar 40%",
-  "deck": "Gozco klaim kebakaran di lahan PT SKM hanya bakar kurang dari 40% HGU, sementara Kabareskrim Polri rekomendasikan pencabutan izin lahan tersebut ke ATR/BPN.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GZCO",
-   "Gozco Plantations",
-   "kebakaran lahan",
-   "HGU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_GZCO_E023A_c40538cb-6e22-4c21-a3dc-acefea7d41b5-20261201195802.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ifsh-tambah-modal-pjm-rp27-2-miliar-saham-tetap-90",
-  "category": "Aksi Korporasi",
-  "title": "IFSH Tambah Modal PJM Rp27,2 Miliar: [Saham] Tetap 90%",
-  "deck": "Ifishdeco menambah penyertaan modal Rp27,24 miliar di anak usahanya PT Patrindo Jaya Makmur lewat penerbitan saham baru, mempertahankan kepemilikan 90 persen.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IFSH",
-   "Patrindo Jaya Makmur",
-   "penyertaan modal",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_IFSH_E019_f2eda706-a72a-4d34-a82f-286c75cb2cb0-20261201195711.pdf",
   "sourceLabel": "IDX"
  }
 ];

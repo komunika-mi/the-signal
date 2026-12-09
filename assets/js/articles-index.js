@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
+  "deck": "ADHI menerima pinjaman pemegang saham Rp723 miliar dari Danantara Asset Management pada 7 Desember 2026, seluruhnya disalurkan ke anak usaha ADCP untuk menutup kewajiban proyek properti.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "transaksi afiliasi",
+   "Danantara Asset Management",
+   "ADCP"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ADHI_E025A_a8c4bd1a-a7ab-4bac-bb48-314f83ec5540-20261209234624.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
   "category": "Global",
   "title": "I-EU CEPA Disahkan Lewat [Perpres], Kejar Tenggat GSP 2027",
@@ -72,6 +88,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482842-prabowo-sebut-ri-kantongi-komitmen-investasi-usd-285-miliar-dalam-tiga-pekan"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-towr-rp7-81-efektif-17-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen TOWR Rp7,81, Efektif 17 Des",
+  "deck": "Harga pelaksanaan dan rasio konversi waran terstruktur TOWRZPCK7A dan TOWRZPCN7A disesuaikan menyusul dividen interim TOWR Rp7,81 per saham, efektif 17 Desember 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "TOWR",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ZP_E019_bc5f5fd3-cf23-4fa7-bedc-091f62920cfd-20261209220911.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
@@ -201,6 +233,38 @@ var ARTICLES = [
    "public expose"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IBFN_E003_fefd78ca-1cfc-419e-a75b-68f7d8f70326-20261209200735.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-ke-2-gems-rp312-per-saham-cair-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ke-2 GEMS Rp312 per Saham, [Cair] 30 Desember",
+  "deck": "GEMS membagikan dividen interim kedua tahun buku 2026 senilai total USD100 juta atau Rp312,46 per saham, dibayar 30 Desember 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "dividen interim",
+   "Golden Energy Mines",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GEMS_E007_1fac6333-f1c1-4938-883c-8b7f7c25b025-20261209194714.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gems-kuartal-iii-2026-aset-naik-34-jadi-us-1-61-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Kuartal III 2026: [Aset] Naik 34% jadi US$1,61 Miliar",
+  "deck": "Total aset Golden Energy Mines (GEMS) naik 34,5 persen jadi US$1,61 miliar per akhir September 2026, didorong kas yang melonjak dari US$112,1 juta menjadi US$401,7 juta.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "Golden Energy Mines",
+   "laporan keuangan",
+   "batu bara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-9c3111b2-b6f9-4315-a52c-359732dc8cd7-1/FinancialStatement-2026-III-GEMS.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -629,6 +693,22 @@ var ARTICLES = [
    "free float"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TPMA_E009_ff5c9e30-a37e-41d9-87cb-97f9ea7d9160-20261209154416.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perubahan-direksi-padi-beba-hawah-ria-resmi-direktur",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Direksi PADI: Beba Hawah Ria Resmi [Direktur]",
+  "deck": "OJK menyetujui pengangkatan Beba Hawah Ria sebagai direktur baru PADI pada 7 Desember 2026, melengkapi persetujuan RUPSLB 21 Agustus 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PADI",
+   "Perubahan Direksi",
+   "Minna Padi Sekuritas",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PADI_E019_de30631a-094c-40d9-8d07-652efdc007b6-20261209145129.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6437,89 +6517,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NISP_E019_d8e6648f-4940-47e4-bd1a-7c1a9ec1e8c6-20261202085605.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "kek-singhasari-gandeng-kampus-india-latih-insinyur-ai",
-  "category": "Teknologi",
-  "title": "KEK Singhasari Gandeng Kampus India [Latih] Insinyur AI",
-  "deck": "KEK Singhasari dan IIM Bangalore India menjalin kerja sama melatih insinyur AI, menyusul target ARM mencetak 15.000 insinyur semikonduktor dalam tiga tahun.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/server-data.jpg",
-  "tags": [
-   "AI",
-   "IIM Bangalore",
-   "KEK Singhasari",
-   "QRIS"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7269/kolaborasi-dengan-iim-bangalore-indonesia-perkuat-kapasitas-sdm-dan-ekosistem-ai",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "digi-akui-salah-saji-lk-koreksi-wajib-rampung-5-hari-bursa",
-  "category": "Aksi Korporasi",
-  "title": "DIGI Akui Salah Saji LK, [Koreksi] Wajib Rampung 5 Hari Bursa",
-  "deck": "DIGI mengoreksi kesalahan pembulatan penyusutan dan mengakui keterlambatan menanggapi BEI, dengan tenggat revisi laporan keuangan kuartal III 2026 dalam lima hari bursa.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DIGI",
-   "Arkadia Digital Media",
-   "BEI",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DIGI_E019_0a00959b-22fd-4223-9538-928d9e732b16-20261201234813.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku",
-  "category": "Global",
-  "title": "Perjanjian Dagang RI-Kanada I-CA CEPA Resmi [Berlaku]",
-  "deck": "Perjanjian kemitraan ekonomi Indonesia-Kanada mulai berlaku 1 Desember 2026. Kemendag membuka dialog dengan pelaku usaha Kanada untuk memuluskan penerapannya.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/perjanjian-dagang-ri-kanada-i-ca-cepa-resmi-berlaku.jpg",
-  "imageV": "mx4wfqcz",
-  "tags": [
-   "I-CA CEPA",
-   "Indonesia-Kanada",
-   "Perdagangan Bilateral",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/dialog-dengan-pelaku-usaha-kanada-muluskan-implementasi-i-ca-cepa",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "kemendag-kirim-cabai-dan-minyak-antardaerah-redam-harga",
-  "category": "Makroekonomi",
-  "title": "Kemendag Kirim [Cabai] dan Minyak Antardaerah Redam Harga",
-  "deck": "Kemendag memfasilitasi pengiriman cabai, jagung, dan Minyakita antardaerah untuk meratakan harga, sementara harga sejumlah bapok turun menjelang Nataru 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/kemendag-kirim-cabai-dan-minyak-antardaerah-redam-harga.jpg",
-  "imageV": "mx4wfxv7",
-  "tags": [
-   "Kemendag",
-   "Harga Pangan",
-   "Nataru 2026",
-   "Distribusi Antardaerah"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/daerah-surplus-produksi-persempit-kesenjangan-harga-bapok",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "surplus-dagang-oktober-menyusut-jadi-us-1-65-miliar",
-  "category": "Makroekonomi",
-  "title": "Surplus Dagang Oktober [Menyusut] Jadi US$1,65 Miliar",
-  "deck": "Neraca dagang Oktober 2026 surplus US$1,65 miliar, turun dari US$3,36 miliar pada September, karena defisit minyak dan gas melebar akibat harga minyak dunia naik.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
-  "tags": [
-   "Neraca Dagang",
-   "Ekspor Impor",
-   "Migas",
-   "Bank Indonesia"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

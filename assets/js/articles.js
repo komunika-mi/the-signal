@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
+  "deck": "ADHI menerima pinjaman pemegang saham Rp723 miliar dari Danantara Asset Management pada 7 Desember 2026, seluruhnya disalurkan ke anak usaha ADCP untuk menutup kewajiban proyek properti.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T23:46:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ADHI_E025A_a8c4bd1a-a7ab-4bac-bb48-314f83ec5540-20261209234624.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "transaksi afiliasi",
+   "Danantara Asset Management",
+   "ADCP"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk menandatangani Perjanjian Pinjaman Pemegang Saham dengan PT Danantara Asset Management (DAM) pada 7 Desember 2026 senilai Rp723 miliar, terdiri atas Fasilitas Tranche A Rp249 miliar dan Fasilitas Tranche B Rp474 miliar. DAM adalah pemegang saham mayoritas ADHI dengan kepemilikan 63,69 persen. Seluruh dana ini diteruskan ADHI ke PT Adhi Commuter Properti Tbk (ADCP), anak usahanya, dalam bentuk pinjaman pemegang saham serupa, untuk mendukung penyelesaian kewajiban terkait CTC, CHC, dan refund konsumen, serta keberlanjutan proyek properti ADCP.",
+   "Nilai transaksi setara 21,99 persen dari ekuitas ADHI per 30 Juni 2026 yang tercatat Rp3,29 triliun, sehingga tergolong transaksi material menurut POJK 17/2020 karena melebihi ambang 20 persen dari ekuitas. Transaksi ini tidak memerlukan persetujuan RUPS karena masih di bawah ambang 50 persen dari ekuitas. Karena DAM adalah pemegang saham utama, transaksi ini juga tergolong transaksi afiliasi, namun karena nilainya sudah memenuhi kriteria transaksi material, ADHI hanya tunduk pada ketentuan POJK 17/2020. Penilai independen KJPP Febriman Siregar dan Rekan, melalui penilai Dra. Chalimatus Sakdiyah, Ak., MAPPI (Cert)., CA., menyimpulkan transaksi ini wajar.",
+   "ADHI menjelaskan ekuitasnya tidak berubah akibat transaksi ini, tapi rasio utang terhadap ekuitas naik dari 730,42 persen menjadi sekitar 747,61 persen setelah dana disalurkan ke ADCP, sementara arus kasnya tetap netral karena dana mengalir lewat rekening escrow yang digadaikan ke DAM. Bunga yang harus dibayar ADHI ke DAM selama tenor pinjaman diperkirakan Rp44,56 miliar, setara sekitar 6,4 persen dari beban keuangan tahunan Perseroan. Dokumen menyebut tiga skenario setelah jatuh tempo pada Desember 2027: jika ADCP melunasi pinjamannya, rasio ADHI kembali ke posisi normal; jika DAM memilih opsi mengonversi utang menjadi ekuitas, ekuitas ADHI diperkirakan bertambah sekitar Rp722 miliar; namun jika ADCP gagal bayar dan DAM tidak mengonversi, ADHI wajib membayar Rp754,08 miliar ke DAM padahal kas yang tersedia saat itu diperkirakan hanya Rp111,8 miliar, sehingga ada potensi kekurangan dana Rp642,28 miliar yang harus ditutup lewat eksekusi jaminan atau pengalihan aset ADCP.",
+   "Perseroan menyebut, tanpa transaksi ini, ADCP berisiko masuk proses PKPU atau pailit, yang bisa membuat nilai investasi ADHI di ADCP, sekitar Rp329,08 miliar, hilang, sekaligus menyeret hak tanggungan Bank Mandiri atas lahan ADCP yang menjamin fasilitas ADHI ke dalam proses kurator."
+  ],
+  "fotoAdegan": "Construction cranes and unfinished apartment towers at a transit-oriented development site, overcast afternoon light, workers on scaffolding.",
+  "takeaway": "Transaksi ini condong negatif bagi ADHI, karena pada dasarnya merupakan talangan ke anak usaha yang berisiko gagal bayar, dan menambah beban utang ADHI yang rasionya sudah tinggi, dari 730 persen menjadi sekitar 748 persen, dengan skenario terburuk berupa kekurangan dana Rp642 miliar yang harus ditutup lewat eksekusi jaminan kalau ADCP gagal bayar. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yakni perbandingan total utang perusahaan dengan modal sendirinya, karena rasio yang makin tinggi membuat perusahaan makin rentan kalau pendapatan seret, serta beban bunga yang menambah pos biaya keuangan ADHI meski sebagian terkompensasi dari bunga yang ADHI terima dari ADCP. Yang perlu dipantau selanjutnya adalah bagaimana ADCP melunasi pinjaman ini sebelum jatuh tempo pada Desember 2027, serta apakah DAM akan memilih opsi mengonversi utang menjadi ekuitas, karena pilihan itu sepenuhnya ada di tangan DAM dan menentukan apakah posisi keuangan ADHI membaik atau justru harus menanggung kekurangan dana besar.",
+  "sentimen": "negatif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
   "category": "Global",
   "title": "I-EU CEPA Disahkan Lewat [Perpres], Kejar Tenggat GSP 2027",
@@ -109,6 +138,43 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret adalah akumulasi komitmen investasi sebesar US$285 miliar dalam tiga pekan, dengan US$194 miliar di antaranya berasal dari New Asia Forum di Bali saja, jauh di atas perkiraan awal panitia yang hanya US$30 miliar. Yang langsung terdampak adalah konsorsium ANTAM, Indonesia Battery Corporation, dan CATL lewat dua proyek fisik yang menyertai pengumuman ini, yaitu pabrik baterai kendaraan listrik di Karawang yang sudah diresmikan dan smelter nikel HPAL di Halmahera yang baru memulai pembangunan, serta investor dan pengelola dana yang hadir dalam forum tersebut. Sebagian komitmen ini sudah terlihat bergerak ke tahap konstruksi nyata, tapi angka total US$285 miliar sendiri masih berstatus janji dari forum investasi, dan pengalaman forum semacam ini di berbagai negara menunjukkan tidak semua komitmen berubah jadi dana yang benar-benar masuk dan terpakai. Yang akan memastikan ke mana arah ini bergerak adalah data realisasi investasi dari Kementerian Investasi atau BKPM pada kuartal-kuartal berikutnya, serta progres fisik smelter HPAL Halmahera yang baru diletakkan batu pertamanya.",
   "imageV": "mxgax5z8"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-towr-rp7-81-efektif-17-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen TOWR Rp7,81, Efektif 17 Des",
+  "deck": "Harga pelaksanaan dan rasio konversi waran terstruktur TOWRZPCK7A dan TOWRZPCN7A disesuaikan menyusul dividen interim TOWR Rp7,81 per saham, efektif 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T22:09:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ZP_E019_bc5f5fd3-cf23-4fa7-bedc-091f62920cfd-20261209220911.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "TOWR",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP), penerbit waran terstruktur TOWRZPCK7A dan TOWRZPCN7A, mengumumkan penyesuaian harga pelaksanaan dan rasio konversi kedua waran tersebut. Penyesuaian ini merujuk pada pengumuman PT Sarana Menara Nusantara Tbk (TOWR) pada 8 Desember 2026 tentang pembagian dividen interim tahun buku 2026 sebesar Rp7,81 per saham.",
+   "Berdasarkan Bagian 3.8 Prospektus waran tertanggal 11 April 2025 dan term sheet TOWRZPCK7A serta TOWRZPCN7A, harga pelaksanaan baru dihitung dengan rumus (P-D)/P dikali harga pelaksanaan lama, sementara rasio konversi baru dihitung dengan rumus yang sama dikali rasio konversi lama. P adalah harga perdagangan terakhir saham TOWR pada cum-date, sedangkan D adalah nilai dividen tunai Rp7,81 per saham. Penyesuaian ini berlaku efektif pada tanggal ex dividen, yakni 17 Desember 2026 untuk pasar reguler dan negosiasi, serta 21 Desember 2026 untuk pasar tunai.",
+   "Dokumen juga menyebutkan klausul diskresi, yaitu Maybank Sekuritas sebagai penerbit berhak memutuskan untuk tidak melakukan penyesuaian sama sekali jika dianggap tidak tepat, tanpa kewajiban apa pun kepada pemegang waran terstruktur."
+  ],
+  "fotoAdegan": "Telecommunication towers rising against a clear sky in a rural Indonesian landscape, late afternoon light",
+  "takeaway": "Informasi ini netral bagi Maybank Sekuritas selaku penerbit waran, sebab penyesuaian harga pelaksanaan dan rasio konversi TOWRZPCK7A serta TOWRZPCN7A ini murni mengikuti rumus baku yang sudah dipatok sejak prospektus waran diterbitkan 11 April 2025, bukan keputusan bisnis baru dari penerbit. Yang tersentuh adalah nilai ekonomis waran itu sendiri, yaitu harga pelaksanaan (harga yang harus dibayar pemegang waran untuk menukar waran jadi saham TOWR) dan rasio konversi (jumlah waran yang dibutuhkan untuk satu saham), bukan ekuitas atau laba Maybank Sekuritas, karena dividen Rp7,81 per saham dari TOWR otomatis mengurangi nilai acuan sahamnya sehingga syarat waran perlu disesuaikan agar pemegang waran tidak dirugikan. Yang perlu dipantau berikutnya adalah harga penutupan saham TOWR pada cum-date sebelum tanggal ex dividen, karena harga itu menentukan besaran penyesuaian final, dengan tanggal efektif 17 Desember 2026 untuk pasar reguler dan negosiasi serta 21 Desember 2026 untuk pasar tunai. Perlu dicatat pula kemungkinan Maybank Sekuritas memutuskan tidak melakukan penyesuaian sama sekali sesuai klausul diskresi yang tercantum dalam dokumen ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Terkait Penyesuaian Syarat Ketentuan WT TOWR",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Penyesuaian waran TOWRZPCK7A/TOWRZPCN7A efektif di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Penyesuaian waran TOWRZPCK7A/TOWRZPCN7A efektif di pasar tunai"
+   }
+  ]
  },
  {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
@@ -351,6 +417,88 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
+  "slug": "dividen-interim-ke-2-gems-rp312-per-saham-cair-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ke-2 GEMS Rp312 per Saham, [Cair] 30 Desember",
+  "deck": "GEMS membagikan dividen interim kedua tahun buku 2026 senilai total USD100 juta atau Rp312,46 per saham, dibayar 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T19:47:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GEMS_E007_1fac6333-f1c1-4938-883c-8b7f7c25b025-20261209194714.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "dividen interim",
+   "Golden Energy Mines",
+   "BEI"
+  ],
+  "body": [
+   "PT Golden Energy Mines Tbk (GEMS) akan membagikan dividen interim kedua untuk tahun buku 2026 senilai total USD100 juta, atau USD0,017 per saham yang setara Rp312,46 per saham menggunakan kurs tengah Bank Indonesia Rp18.380 per dolar AS pada 9 Desember 2026. Keputusan ini diambil oleh direksi dan telah disetujui oleh dewan komisaris pada 9 Desember 2026, berdasarkan laporan keuangan kuartal ketiga yang berakhir 30 September 2026.",
+   "Jadwal pembagian dividen dimulai dengan tanggal cum dividen di pasar reguler dan negosiasi pada 17 Desember 2026, diikuti ex dividen pada 18 Desember 2026. Untuk pasar tunai, cum dividen jatuh pada 21 Desember 2026 dan ex dividen pada 22 Desember 2026. Pemegang saham yang namanya tercatat dalam daftar pemegang saham perseroan sampai 21 Desember 2026 pukul 16.00 WIB berhak menerima dividen ini, yang akan dibayarkan pada 30 Desember 2026.",
+   "Dasar pembagian dividen ini adalah laba bersih yang diatribusikan kepada entitas induk sebesar USD323,66 juta, saldo laba ditahan yang tidak dibatasi penggunaannya sebesar USD517,3 juta, dan total ekuitas perseroan sebesar USD753,86 juta, seluruhnya per 30 September 2026. Perseroan juga menjelaskan bahwa dividen interim ini dikecualikan dari pemotongan pajak penghasilan bagi pemegang saham wajib pajak badan dalam negeri, sementara pemegang saham asing yang ingin memakai tarif pajak perjanjian penghindaran pajak berganda wajib menyerahkan dokumen keterangan domisili pajak ke KSEI paling lambat 21 Desember 2026 pukul 16.00 WIB, atau dividen mereka otomatis dipotong pajak 20 persen sesuai PPh Pasal 26."
+  ],
+  "fotoAdegan": "Coal haul trucks moving across a vast open-pit mine under bright tropical daylight, dust rising from machinery",
+  "takeaway": "Dividen interim kedua ini kami nilai positif bagi GEMS, karena nilainya hanya sekitar 31 persen dari laba bersih Januari-September 2026 yang mencapai USD323,7 juta, sementara saldo laba ditahan yang masih tersisa, yaitu keuntungan masa lalu yang belum dibagikan, sebesar USD517,3 juta jauh lebih besar dari dividen yang dibagikan, jadi pembayaran ini tidak menguras kas perusahaan. Pos yang tersentuh adalah ekuitas, yakni total kekayaan bersih pemegang saham yang tercatat USD753,9 juta per akhir September 2026, karena pembayaran dividen tunai mengurangi kas dan saldo laba ditahan, bukan jumlah saham beredar atau laba per saham sebab ini dividen tunai, bukan dividen saham. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham berhak dividen pada 21 Desember 2026 pukul 16.00 WIB dan tanggal pembayaran pada 30 Desember 2026, serta tenggat yang sama bagi pemegang saham asing untuk menyerahkan dokumen keterangan domisili pajak, karena tanpa dokumen itu dividen mereka otomatis dipotong pajak 20 persen.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Cum dividen interim di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Ex dividen interim di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Cum dividen interim di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pencatatan pemegang saham berhak dividen (DPS) pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Ex dividen interim di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pembayaran dividen interim ke-2"
+   }
+  ]
+ },
+ {
+  "slug": "gems-kuartal-iii-2026-aset-naik-34-jadi-us-1-61-miliar",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Kuartal III 2026: [Aset] Naik 34% jadi US$1,61 Miliar",
+  "deck": "Total aset Golden Energy Mines (GEMS) naik 34,5 persen jadi US$1,61 miliar per akhir September 2026, didorong kas yang melonjak dari US$112,1 juta menjadi US$401,7 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T19:31:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-9c3111b2-b6f9-4315-a52c-359732dc8cd7-1/FinancialStatement-2026-III-GEMS.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "Golden Energy Mines",
+   "laporan keuangan",
+   "batu bara"
+  ],
+  "body": [
+   "Golden Energy Mines Tbk (GEMS) menyampaikan laporan keuangan konsolidasian interim yang telah diaudit untuk periode sembilan bulan yang berakhir 30 September 2026 kepada Bursa Efek Indonesia. Total aset perusahaan tercatat US$1,61 miliar, naik 34,5 persen dari US$1,2 miliar pada akhir 2025. Kenaikan ini terutama didorong oleh kas dan setara kas yang melonjak 258 persen, dari US$112,1 juta menjadi US$401,7 juta. Auditor dari Moore Mulyamin Sensi Suryanto memberikan opini wajar tanpa modifikasian atas laporan ini, yang diteken pada 8 Desember 2026.",
+   "Dalam surat penjelasan perubahan akun aset dan liabilitas yang disampaikan bersamaan, manajemen GEMS merinci bahwa kenaikan kas berasal dari arus kas operasional sebesar US$392,36 juta selama 2026, dikurangi penggunaan untuk aktivitas investasi US$25,68 juta dan aktivitas pendanaan US$72,75 juta, serta dampak selisih kurs US$4,37 juta. Piutang usaha dari pihak ketiga naik 43 persen menjadi US$335,3 juta dan persediaan naik 48 persen menjadi US$59,2 juta, yang menurut perusahaan sejalan dengan kenaikan volume penjualan dan produksi. Utang usaha ke pihak berelasi dan pihak ketiga juga naik, masing-masing 64 persen menjadi US$132,8 juta dan 25 persen menjadi US$280,6 juta, sementara utang pajak melonjak 753 persen menjadi US$33,2 juta karena pajak penghasilan badan tahun 2026. Laporan ini juga mencatat utang dividen baru senilai US$200 juta, sejalan dengan dividen interim kedua Rp312 per saham yang telah diumumkan perusahaan dan dijadwalkan cair pada 30 Desember 2026.",
+   "Dari sisi anak usaha, kontributor aset terbesar tetap PT Borneo Indobara, perusahaan tambang batu bara yang 98,1 persen sahamnya dikuasai GEMS dengan total aset US$976,3 juta, disusul PT Roundhill Capital Indonesia yang 99 persen sahamnya milik GEMS dengan aset US$967,6 juta. Auditor juga menandai satu hal audit utama, yaitu pengujian penurunan nilai atas aset pertambangan senilai US$52,4 juta, aset tetap US$12,0 juta, dan goodwill US$465.871 yang dialokasikan ke entitas anak yang mengalami kerugian, karena perhitungannya bergantung pada asumsi harga jual batu bara, biaya produksi, dan cadangan batu bara yang tingkat ketidakpastiannya tinggi."
+  ],
+  "fotoAdegan": "Loaded coal barges queued along a wide brown river at a Kalimantan mining port under overcast morning light.",
+  "takeaway": "Laporan keuangan interim ini condong positif bagi GEMS, karena kenaikan kas dan aset terutama berasal dari uang tunai yang benar-benar dihasilkan dari kegiatan operasional, bukan dari pinjaman baru yang membengkak. Yang tersentuh di sini adalah arus kas, yaitu catatan uang tunai yang benar-benar masuk dan keluar dari kas perusahaan, pos yang dicermati pelaku pasar karena laba di atas kertas bisa saja tidak diikuti uang tunai yang nyata, sementara GEMS mencatat kas masuk dari operasional US$392,36 juta selama sembilan bulan, jauh lebih besar dari uang yang keluar untuk investasi dan pendanaan. Yang perlu dipantau berikutnya adalah pengujian penurunan nilai atas aset tambang, aset tetap, dan goodwill dengan nilai gabungan sekitar US$64,8 juta di entitas anak yang merugi, karena auditor menilai perhitungannya sangat bergantung pada asumsi harga jual batu bara dan biaya produksi yang bisa berubah pada laporan-laporan berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
  },
  {
   "slug": "kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi",
@@ -1127,6 +1275,34 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
   "judulIdx": "Perubahan Struktur Pemegang Saham"
+ },
+ {
+  "slug": "perubahan-direksi-padi-beba-hawah-ria-resmi-direktur",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Direksi PADI: Beba Hawah Ria Resmi [Direktur]",
+  "deck": "OJK menyetujui pengangkatan Beba Hawah Ria sebagai direktur baru PADI pada 7 Desember 2026, melengkapi persetujuan RUPSLB 21 Agustus 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T14:51:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PADI_E019_de30631a-094c-40d9-8d07-652efdc007b6-20261209145129.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PADI",
+  "tags": [
+   "PADI",
+   "Perubahan Direksi",
+   "Minna Padi Sekuritas",
+   "OJK"
+  ],
+  "body": [
+   "PT Minna Padi Investama Sekuritas Tbk (PADI) resmi memperbarui susunan direksinya setelah Otoritas Jasa Keuangan (OJK) menerbitkan surat No. S-630/PM.11/2026 tertanggal 7 Desember 2026 yang menyetujui pengangkatan Beba Hawah Ria sebagai Direktur. Dengan persetujuan itu, susunan direksi PADI kini terdiri dari Djoko Joelijanto sebagai Direktur Utama, serta Martha Susanti dan Beba Hawah Ria sebagai Direktur.",
+   "Pengangkatan ini sebenarnya sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 21 Agustus 2026, dengan syarat baru berlaku efektif setelah Beba Hawah Ria lolos uji kemampuan dan kepatutan (fit and proper test) dari OJK. Proses itu berjalan sejak permohonan diajukan pada 22 Juni 2026, dilengkapi dokumen tambahan pada 17 Juli, 1 September, dan 28 Oktober 2026, hingga klarifikasi tatap muka pada 2 November 2026. OJK menilai Beba Hawah Ria memenuhi seluruh syarat sebagai anggota direksi perusahaan efek, dan menugaskannya membawahi langsung fungsi Accounting, Finance, Settlement & Custodian, Customer Service, Risk Management & APUPPT (anti pencucian uang dan pendanaan terorisme), serta Compliance.",
+   "Perseroan menyatakan perubahan susunan direksi ini tidak berdampak pada kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan. OJK juga mengingatkan bahwa PADI wajib menyampaikan hasil RUPS terkait pengangkatan ini paling lambat tujuh hari kerja setelah RUPS diselenggarakan, sebelum status Beba Hawah Ria tercatat resmi dalam administrasi OJK. OJK menyebut bahwa persetujuan ini juga bisa dibatalkan di kemudian hari jika ditemukan data atau informasi baru yang menghalangi Beba Hawah Ria menjabat sebagai direktur."
+  ],
+  "fotoAdegan": "Employees walking through a glass-walled office lobby in a Jakarta financial district high-rise, soft morning light",
+  "takeaway": "Perubahan direksi ini bernilai netral bagi fundamental PADI, karena hanya melengkapi proses pengangkatan yang sudah disetujui pemegang saham sejak RUPSLB Agustus lalu, dan perusahaan sendiri menegaskan tidak ada dampak terhadap operasional, hukum, maupun kondisi keuangan. Yang relevan di sini bukan pos laporan keuangan seperti ekuitas atau laba per saham, karena ini bukan transaksi, melainkan fungsi pengawasan internal: Beba Hawah Ria akan membawahi langsung bagian keuangan, settlement, dan terutama manajemen risiko serta kepatuhan anti pencucian uang, yang krusial bagi perusahaan sekuritas karena menjaga agar dana dan transaksi nasabah dikelola sesuai aturan. Pelaku pasar biasanya memperhatikan siapa memegang fungsi-fungsi ini karena berkaitan langsung dengan risiko operasional dan kepatuhan perusahaan terhadap regulator. Yang dipantau berikutnya adalah pencatatan resmi pengangkatan ini dalam administrasi OJK, yang baru dilakukan setelah PADI menyampaikan hasil RUPS terkait kepada regulator.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
  },
  {
   "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
@@ -81394,8 +81570,8 @@ var ARTICLES = [
  {
   "slug": "mdka-resmi-catatkan-obligasi-rp4-12-triliun-di-bei",
   "category": "Aksi Korporasi",
-  "title": "MDKA Resmi Catatkan Obligasi Rp4,12 Triliun di [BEI]",
-  "deck": "Obligasi Berkelanjutan V Tahap IV senilai Rp4,12 triliun milik MDKA mulai dicatatkan di BEI pada 21 Oktober 2026, terbagi dua seri dengan bunga tetap 8,25 persen dan 10 persen per tahun.",
+  "title": "MDKA Hentikan Obligasi Berkelanjutan V: [Rp4,78 T] Tak Terbit",
+  "deck": "MDKA resmi menghentikan program Obligasi Berkelanjutan V Rp15 triliun pada 9 Desember 2026, setelah hanya menghimpun Rp10,22 triliun, demi menyiapkan program obligasi baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 Oktober 2026",
   "isoDate": "2026-10-20T19:10:47",
@@ -81404,18 +81580,29 @@ var ARTICLES = [
   "emiten": "MDKA",
   "tags": [
    "MDKA",
-   "obligasi",
-   "BEI",
-   "pasar modal"
+   "Obligasi Berkelanjutan V",
+   "Obligasi Korporasi",
+   "Merdeka Copper Gold"
   ],
   "body": [
-   "PT Merdeka Copper Gold Tbk (MDKA) resmi mencatatkan Obligasi Berkelanjutan V Tahap IV Tahun 2026 di Bursa Efek Indonesia mulai 21 Oktober 2026, menyusul surat persetujuan BEI Nomor S-13199/BEI.PP1/10-2026 tanggal 19 Oktober 2026. Nilai pokok obligasi yang dicatatkan mencapai Rp4.119.180.000.000, atau sekitar Rp4,12 triliun, diterbitkan tanpa warkat dengan harga penawaran 100 persen dari nilai pokok.",
-   "Obligasi ini terbagi dua seri. Seri A bernilai Rp1.806.015.000.000 dengan bunga tetap 8,25 persen per tahun, berjangka waktu 367 hari kalender sejak tanggal emisi 20 Oktober 2026 dan jatuh tempo 27 Oktober 2027. Seri B bernilai Rp2.313.165.000.000 dengan bunga tetap 10,00 persen per tahun, berjangka waktu tiga tahun sejak tanggal emisi yang sama dan jatuh tempo 20 Oktober 2029. Bunga dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 20 Januari 2027, sedangkan pelunasan pokok masing-masing seri dilakukan penuh sekaligus (bullet payment) saat jatuh tempo, bukan dicicil.",
-   "Penerbitan ini merupakan bagian dari program Penawaran Umum Berkelanjutan Obligasi Berkelanjutan V dengan target total dana Rp15 triliun, setelah sebelumnya perseroan telah menerbitkan Rp6,1 triliun pada tahap-tahap terdahulu. Obligasi ini tidak dijamin dengan agunan khusus, melainkan dengan seluruh harta kekayaan perseroan sesuai Pasal 1131 dan 1132 KUH Perdata, dan berkedudukan pari passu dengan kreditur lain tanpa hak preferen. PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat, dengan peringkat idA+ dari Pefindo. Penjamin pelaksana emisi terdiri dari PT Indo Premier Sekuritas, PT Sucor Sekuritas, PT Aldiracita Sekuritas Indonesia, PT Trimegah Sekuritas Indonesia Tbk, dan PT BCA Sekuritas. Perseroan berhak melakukan pembelian kembali (buyback) sebagian atau seluruh obligasi mulai satu tahun setelah tanggal penjatahan, yakni 19 Oktober 2026."
+   "PT Merdeka Copper Gold Tbk (MDKA) resmi menghentikan program Penawaran Umum Berkelanjutan Obligasi Berkelanjutan V pada 9 Desember 2026, menyusul pengumuman direksi perseroan. Program ini sebelumnya mendapat pernyataan efektif dari OJK pada 17 Desember 2024 dengan target dana Rp15 triliun, namun perseroan baru menerbitkan Rp10.219.700.000.000, sekitar Rp10,22 triliun, dalam empat tahap penerbitan. Sisa target yang batal dihimpun mencapai Rp4.780.300.000.000, sekitar Rp4,78 triliun.",
+   "Perseroan beralasan penghentian ini dilakukan karena berencana menerbitkan program Penawaran Umum Berkelanjutan Obligasi lain yang dinilai lebih sesuai dengan kebutuhan dan strategi keuangan jangka panjang perseroan, serta diharapkan memberi fleksibilitas lebih besar dan dana yang lebih optimal. Perseroan belum merinci nilai, tenor, atau jadwal program obligasi baru tersebut dalam pengumuman ini.",
+   "Tahap terakhir yang sempat terbit dari program ini adalah Obligasi Berkelanjutan V Tahap IV senilai Rp4,12 triliun, yang baru mulai dicatatkan di Bursa Efek Indonesia pada 21 Oktober 2026. Tahap ini terbagi dua seri, Seri A senilai Rp1,81 triliun berbunga tetap 8,25 persen per tahun jatuh tempo 27 Oktober 2027, dan Seri B senilai Rp2,31 triliun berbunga tetap 10 persen per tahun jatuh tempo 20 Oktober 2029.",
+   "Penghentian program Obligasi Berkelanjutan V tidak mengubah kewajiban perseroan atas obligasi yang sudah terbit ini. Bunga tetap dibayar setiap tiga bulan dengan pembayaran pertama pada 20 Januari 2027, dan pelunasan pokok masing-masing seri tetap dilakukan sekaligus (bullet payment) saat jatuh tempo, bukan dicicil."
   ],
   "fotoAdegan": "Industrial mining trucks hauling ore along a dusty access road at an open-pit copper and gold mine, midday sun, eastern Indonesia landscape.",
-  "takeaway": "Laporan ini saya nilai netral bagi MDKA, karena pencatatan di bursa ini cuma formalitas lanjutan dari penerbitan utang yang sudah diberitakan pekan lalu, bukan kabar baru soal arah bisnis atau tambahan modal segar untuk ekspansi. Yang tersentuh adalah beban bunga, yaitu biaya rutin yang wajib dibayar perusahaan ke pemegang obligasi setiap tiga bulan sebagai imbalan pinjaman, dengan bunga tetap 8,25 persen untuk seri yang jatuh tempo tahun depan dan 10 persen untuk seri yang baru lunas pada 2029, sehingga menambah beban tetap di laporan keuangan. Arus kas perusahaan juga perlu dicermati karena pelunasan pokok dilakukan sekaligus (bullet payment), bukan dicicil, sehingga perseroan harus menyiapkan dana besar persis di tanggal jatuh tempo, bukan menyebarnya bertahap. Yang perlu dipantau berikutnya adalah pembayaran bunga pertama pada 20 Januari 2027, jatuh tempo Seri A pada 27 Oktober 2027 senilai Rp1,81 triliun, serta kemungkinan pembelian kembali obligasi yang baru bisa dilakukan perseroan mulai 19 Oktober 2027.",
-  "sentimen": "netral"
+  "takeaway": "Saya menilai pengumuman ini netral bagi MDKA, karena penghentian program ini tidak mengubah kewajiban utang yang sudah berjalan, dan alasan yang diberikan, yakni mencari struktur pendanaan baru yang lebih sesuai, adalah langkah pembiayaan yang umum, bukan tanda kesulitan membayar. Pos yang tersentuh bukan ekuitas atau laba per saham, karena ini instrumen utang bukan saham, melainkan rencana arus kas ke depan: batalnya sisa Rp4,78 triliun yang semula bisa ditarik lewat program ini berarti penambahan utang baru lewat jalur ini urung terjadi, sementara beban bunga dari Rp10,22 triliun yang sudah terbit tetap berjalan sesuai skema sebelumnya. Yang perlu dipantau berikutnya adalah pembayaran bunga pertama Tahap IV pada 20 Januari 2027, jatuh tempo Seri A senilai Rp1,81 triliun pada 27 Oktober 2027, dan rincian program obligasi baru yang disebut perseroan akan menggantikan Obligasi Berkelanjutan V, yang nilainya belum diumumkan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T15:11:24",
+    "ringkas": "MDKA menghentikan program Obligasi Berkelanjutan V Rp15 triliun setelah hanya menghimpun Rp10,22 triliun; sisa Rp4,78 triliun batal demi program baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MDKA_E019_24f23e3c-69fa-4005-8f68-89d1d84dfb4a-20261209151126.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Penghentian Penawaran Umum Berkelanjutan Obligasi Berkelanjutan V Merdeka Copper Gold"
+   }
+  ],
+  "diperbarui": "2026-12-09T15:11:24",
+  "peristiwa": "obligasi"
  },
  {
   "slug": "jeli-klaim-tak-ada-info-material-di-balik-penurunan-harga-saham",
@@ -85340,8 +85527,8 @@ var ARTICLES = [
  {
   "slug": "bren-siapkan-buyback-saham-senilai-rp1-triliun",
   "category": "Aksi Korporasi",
-  "title": "BREN Siapkan Buyback Saham Senilai [Rp1 Triliun]",
-  "deck": "Barito Renewables Energy mengalokasikan dana hingga Rp1 triliun untuk membeli kembali sahamnya sendiri mulai 19 Oktober hingga 31 Desember 2026.",
+  "title": "Buyback BREN Dihentikan 9 Desember: [Penghentian] Jelang Periode Baru",
+  "deck": "BREN mempersingkat periode buyback dari rencana berakhir 31 Desember 2026 menjadi 9 Desember 2026, dan berencana membuka periode buyback baru dengan jumlah dana yang disesuaikan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 Oktober 2026",
   "isoDate": "2026-10-19T08:12:39",
@@ -85351,18 +85538,34 @@ var ARTICLES = [
   "tags": [
    "BREN",
    "buyback saham",
-   "Barito Renewables Energy",
-   "pasar modal"
+   "saham treasuri",
+   "Barito Renewables Energy"
   ],
   "body": [
-   "PT Barito Renewables Energy Tbk (BREN) mengumumkan rencana pembelian kembali saham atau buyback dengan dana maksimal Rp1 triliun. Rencana ini disampaikan ke Bursa Efek Indonesia dan Otoritas Jasa Keuangan pada 19 Oktober 2026, bersamaan dengan pengumuman resminya. Buyback dilandasi POJK 13/2023 tentang kebijakan menjaga kinerja dan stabilitas pasar modal pada kondisi pasar yang berfluktuasi signifikan, serta surat OJK No. S-112/D.04/2026 tertanggal 9 September 2026, dan akan berjalan selama periode 19 Oktober hingga 31 Desember 2026.",
-   "Dana buyback berasal dari kas internal perseroan, yakni dana lebih yang menurut manajemen tidak akan mengganggu kebutuhan operasional. BREN menunjuk PT BNI Sekuritas sebagai pelaksana pembelian saham di bursa, dan tidak ada batasan volume pembelian dalam satu hari perdagangan selama periode tersebut. Selama periode buyback berlangsung, komisaris, direktur, karyawan, dan pemegang saham utama perseroan, termasuk pihak yang baru berhenti menjabat posisi tersebut dalam enam bulan terakhir, dilarang bertransaksi atas saham BREN atau bertransaksi pada hari yang sama dengan penjualan saham hasil buyback oleh perseroan.",
-   "Berdasarkan proforma keuangan per 30 Juni 2026 yang disertakan dalam dokumen, total ekuitas perseroan diproyeksikan turun dari US$944,99 juta menjadi US$889,27 juta, atau berkurang sekitar US$55,72 juta yang setara dengan dana buyback Rp1 triliun menggunakan kurs Rp17.948 per dolar AS per 16 Oktober 2026. Total aset ikut turun dari US$4,04 miliar menjadi US$3,99 miliar dengan selisih yang sama. Sementara itu, laba bersih yang diatribusikan ke pemilik entitas induk tetap di angka US$87,15 juta dan laba per saham dasar tidak berubah dari 0,00065 dolar AS, baik sebelum maupun sesudah buyback.",
-   "Saham hasil buyback akan disimpan sebagai saham treasuri dan wajib dialihkan kembali oleh perseroan dalam waktu tiga tahun sejak berakhirnya periode buyback, sesuai Pasal 16 POJK 29/2023. Dalam waktu 30 hari setelah buyback selesai dilaksanakan atau periode berakhir, perseroan harus menentukan metode pengalihannya, antara lain dijual kembali di bursa atau di luar bursa, ditarik lewat pengurangan modal, digunakan untuk program kepemilikan saham karyawan dan direksi atau komisaris, untuk penyelesaian transaksi tertentu, konversi efek bersifat ekuitas, dibagikan proporsional ke pemegang saham, atau cara lain dengan persetujuan OJK. Selama masih berstatus saham treasuri, saham tersebut tidak memiliki hak suara, tidak dihitung dalam kuorum rapat umum pemegang saham, dan tidak berhak menerima dividen."
+   "PT Barito Renewables Energy Tbk (BREN) menghentikan lebih cepat periode pembelian kembali saham (buyback) yang sedang berjalan. Awalnya dijadwalkan berakhir 31 Desember 2026, perseroan memutuskan menghentikannya pada 9 Desember 2026 di penutupan sesi kedua perdagangan Bursa Efek Indonesia, menurut keterbukaan informasi yang disampaikan pada hari yang sama.",
+   "Perseroan menyebut penghentian ini dilakukan karena berencana menyesuaikan jangka waktu program buyback dengan periode baru, sejalan dengan perpanjangan kebijakan OJK soal pembelian kembali saham pada kondisi pasar yang berfluktuasi, berdasarkan Surat OJK No. S-137/D.04/2026 tanggal 25 Oktober 2026. Perseroan juga akan mengubah jumlah dana yang dialokasikan untuk program tersebut, meski besaran dana yang baru belum diumumkan dalam dokumen ini. Perseroan menegaskan penghentian ini tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, atau kelangsungan usahanya.",
+   "Buyback ini awalnya diumumkan pada 19 Oktober 2026 dengan dana maksimal Rp1 triliun yang diambil dari kas internal perseroan, dengan PT BNI Sekuritas sebagai pelaksana pembelian di bursa dan tanpa batas volume pembelian harian. Berdasarkan proforma keuangan per 30 Juni 2026 yang disertakan dalam pengumuman awal, ekuitas perseroan diproyeksikan berkurang sekitar US$55,72 juta akibat buyback ini, sementara laba per saham dasar diperkirakan tetap di 0,00065 dolar AS karena jumlah saham BREN yang sangat besar membuat dampak proporsionalnya kecil.",
+   "Saham yang sudah dibeli balik selama periode yang baru dihentikan ini tetap berstatus saham treasuri, yang berarti tidak memiliki hak suara, tidak dihitung dalam kuorum rapat umum pemegang saham, dan tidak berhak menerima dividen selama belum dialihkan. Sesuai Pasal 16 POJK 29/2023, perseroan wajib mengalihkan saham treasuri ini dalam waktu tiga tahun sejak periode buyback berakhir, dan harus menentukan metode pengalihannya dalam 30 hari setelah periode berakhir, misalnya dijual kembali di bursa, ditarik lewat pengurangan modal, atau digunakan untuk program kepemilikan saham karyawan."
   ],
   "fotoAdegan": "Steam rising from geothermal power plant cooling towers surrounded by misty green highlands, overcast morning light",
-  "takeaway": "Laporan ini condong positif bagi BREN karena dana buyback diambil dari kas lebih yang menurut manajemen tidak mengganggu operasional, dan hitungan proforma perusahaan sendiri menunjukkan laba per saham tidak berubah sama sekali meski ekuitas berkurang, artinya pembelian ini tidak membebani kinerja per lembar saham bagi pemegang yang tetap bertahan. Pos yang tersentuh adalah ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi utang, yang diproyeksikan turun sekitar Rp1 triliun karena kas keluar untuk membeli saham sendiri, serta laba per saham yang jadi acuan pasar untuk menilai seberapa produktif tiap lembar saham menghasilkan laba, yang dalam kasus ini tetap stabil karena jumlah saham BREN yang sangat besar membuat dampak buyback secara proporsional kecil. Saham hasil buyback akan disimpan sebagai saham treasuri, tidak punya hak suara dan tidak mendapat dividen selama belum dialihkan, sehingga yang perlu dipantau pemegang saham berikutnya adalah batas akhir periode buyback pada 31 Desember 2026 serta kewajiban perseroan mengalihkan kembali saham tersebut dalam tiga tahun sesuai Pasal 16 POJK 29/2023, termasuk metode yang akhirnya dipilih, apakah dijual lagi, dijadikan program kepemilikan saham karyawan, atau ditarik lewat pengurangan modal.",
-  "sentimen": "positif"
+  "takeaway": "Laporan ini condong netral bagi BREN, karena penghentian dini buyback ini bersifat administratif untuk menyiapkan periode dan jumlah dana baru, bukan sinyal perubahan arah kebijakan korporasi, dan perseroan sendiri menegaskan tidak ada dampak material terhadap operasional maupun keuangannya. Pos yang tersentuh adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, yang sebelumnya diproyeksikan berkurang akibat kas yang keluar untuk membeli saham sendiri, namun besaran dampaknya terhadap periode buyback yang baru belum bisa dihitung karena jumlah dana baru belum diumumkan. Jumlah saham beredar dan laba per saham juga relevan dipantau karena saham hasil buyback disimpan sebagai saham treasuri yang mengubah proporsi saham yang aktif diperdagangkan, meski dampaknya selama ini kecil karena skala saham BREN yang besar. Yang perlu dipantau pemegang saham selanjutnya adalah pengumuman periode buyback baru beserta jumlah dana yang disesuaikan, serta tenggat 30 hari sejak periode buyback berakhir bagi perseroan untuk menentukan metode pengalihan saham treasuri sesuai Pasal 16 POJK 29/2023.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T19:55:50",
+    "ringkas": "BREN hentikan periode buyback lebih cepat ke 9 Desember 2026, akan buka periode baru dengan dana yang disesuaikan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3-20261209195552.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penghentian Periode Pembelian Kembali Saham (Buyback)"
+   }
+  ],
+  "diperbarui": "2026-12-09T19:55:50",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Periode pembelian kembali saham (buyback) resmi berakhir"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "cuan-alokasikan-rp500-miliar-untuk-buyback-saham",

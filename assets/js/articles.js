@@ -30,7 +30,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar klaim pertumbuhan, tapi rencana memperbesar bantuan tunai dan keringanan pajak sepanjang 2027, mulai dari perluasan bantuan pangan ke 27,86 juta penerima, penguatan asuransi kehilangan pekerjaan, sampai PPN yang ditanggung pemerintah untuk hampir semua sektor usaha dan pembelian rumah. Yang terdampak langsung adalah pekerja formal dan informal lewat Jaminan Kehilangan Pekerjaan serta diskon iuran kecelakaan kerja, keluarga berpenghasilan menengah bawah lewat program rumah pertama, dan pelaku usaha kecil lewat keringanan PPN bulanan. Pola ini menunjukkan pemerintah memilih memperluas dukungan fiskal menjelang 2027 ketimbang menariknya, kemungkinan untuk menahan daya beli di tengah negosiasi tarif dengan Amerika Serikat yang belum tuntas. Yang akan menentukan apakah arah ini bertahan adalah dua hal konkret, realisasi penyaluran Bantuan Subsidi Upah setelah 14 Desember 2026 dan kepastian kesepakatan tarif resiprokal dengan AS yang ditargetkan rampung akhir Desember 2026 atau Januari 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",
@@ -313,7 +313,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan target: pemerintah memasang angka pertumbuhan ekonomi 6,0 persen untuk 2027, padahal realisasi kuartal ketiga tahun ini baru 5,47 persen, sehingga ada jarak sekitar setengah poin yang harus dikejar. Jarak itu coba ditutup lewat dua jalur sekaligus, stimulus daya beli di dalam negeri seperti perpanjangan potongan pajak gaji dan bunga KPR tetap 6 persen, serta pembukaan pasar ekspor baru lewat perjanjian dagang dengan Uni Eropa yang mulai berlaku 1 Januari 2027. Yang terdampak langsung adalah pekerja bergaji hingga Rp10 juta yang menerima insentif pajak, calon pembeli rumah yang memanfaatkan kredit bersubsidi bunga, petani yang gabahnya dibeli Bulog dengan harga tetap, dan eksportir yang akan mengincar pasar Eropa serta Kanada. Pola ini mengarah ke strategi mengejar target lewat kombinasi stimulus dan ekspansi pasar, bukan pengetatan anggaran, dan yang akan membuktikan apakah strategi itu berhasil mendekatkan ke target adalah data pertumbuhan ekonomi Triwulan IV 2026 yang biasanya dirilis awal Februari 2027, serta realisasi ekspor begitu perjanjian dagang dengan Uni Eropa mulai berjalan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pembiayaan-ekraf-diusulkan-masuk-rkp-2027",
@@ -341,7 +342,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar angka pencapaian 2025, melainkan proses kelembagaan baru: Perpres No 37/2026 yang terbit Juli lalu menempatkan Kemenko Perekonomian sebagai pengawas rencana aksi ekonomi kreatif 2026-2029, dan Kementerian Ekraf mengusulkan agar program hilirisasi industri kreatif berbasis kekayaan intelektual, misalnya hak cipta dan merek, masuk daftar proyek prioritas nasional untuk anggaran 2027. Yang terdampak langsung adalah pelaku usaha kreatif dan pemilik hak kekayaan intelektual, yang selama ini sering kesulitan mengakses kredit bank karena aset berupa karya atau merek jarang diterima sebagai jaminan. Arahnya mengarah ke upaya menjadikan dukungan pembiayaan ekraf sebagai program resmi dan berkelanjutan, bukan sekadar inisiatif satu kali, tapi arah itu baru benar-benar terlihat kalau usulan tersebut lolos masuk RKP 2027 dan skema pembiayaannya dirinci. Yang perlu dipantau adalah hasil penyusunan RKP 2027 serta aturan turunan Rindekraf tahap pertama yang mengatur mekanisme pendanaan dan insentif itu.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir",

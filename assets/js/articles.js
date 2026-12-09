@@ -487,7 +487,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah fokus pemerintah bergeser dari negosiasi tarif ke penyelarasan aturan teknis, karena tarif untuk 98,41 persen pos impor Uni Eropa dari Indonesia dan 97,75 persen sebaliknya sudah disepakati nol atau rendah. Sertifikasi halal, yang sebelumnya jadi salah satu penghambat nontarif, ditahap pemberlakuannya sampai Oktober 2028, dan syarat pemeriksaan sebelum pengiriman sudah dihapus. Pihak yang langsung terdampak adalah eksportir sawit, kopi, tekstil, alas kaki, perikanan, dan furnitur yang mendapat tarif nol persen, serta pelaku usaha yang masih harus menyesuaikan standar nasional dengan mitra Eropa. Arahnya menunjukkan pemerintah ingin perjanjian ini berjalan efektif sejak hari pertama pemberlakuan sementara yang ditargetkan Januari 2027, bukan sekadar simbolis seperti penandatanganan di Brussel bulan lalu. Yang akan memastikan arah ini adalah apakah kesepakatan saling pengakuan uji dan sertifikat antara BSN/KAN dengan lembaga standar Jerman dan Uni Eropa benar-benar selesai sebelum Januari 2027, karena itu yang menentukan apakah pelaku usaha bisa memanfaatkan tarif nol persen tanpa terhambat syarat teknis baru.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang",
@@ -1155,7 +1155,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: perkiraan pertumbuhan penjualan eceran justru sedikit melambat dibanding bulan sebelumnya, dari 1,5 persen menjadi 1,2 persen secara tahunan, sementara ekspektasi pedagang terhadap kenaikan harga untuk Januari 2027 melonjak dari indeks 165 ke 178,3, lalu diperkirakan turun lagi ke 167,7 pada April 2027. Data ini terutama menyasar pedagang eceran yang menyusun strategi stok dan harga, serta jadi bahan pemantauan Bank Indonesia untuk menjaga kestabilan harga menjelang pergantian tahun. Pola kenaikan ekspektasi harga yang tajam untuk Januari lalu mereda lagi di April mengarah ke dugaan bahwa lonjakan itu bersifat musiman, terkait masa libur akhir tahun dan tahun baru, bukan tanda tekanan harga yang menetap. Yang akan memastikan dugaan ini adalah realisasi penjualan eceran dan data harga untuk Desember 2026 dan Januari 2027 yang akan dirilis Bank Indonesia pada bulan-bulan mendatang; kalau kenaikan harga Januari benar terjadi lalu mereda seperti diperkirakan, pola musiman itu terkonfirmasi.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "mora-siapkan-dana-pelunasan-sukuk-rp267-28-miliar-jatuh-tempo-2027",

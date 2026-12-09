@@ -12,7 +12,7 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-08T10:54:31.343+07:00",
+ "diperbarui": "2026-12-09T08:00:48.787+07:00",
  "entri": [
   {
    "id": "2026-12-08-2",
@@ -2480,8 +2480,13 @@ var RAPOR = {
    "penanda": "Laporan keuangan kuartal III 2026 yang terbit Oktober-November 2026, apakah tekanan margin seperti MTFN meluas ke emiten migas dan komoditas lain atau tetap terbatas.",
    "tenggat": "2026-11-30",
    "tenggatLabel": "laporan keuangan kuartal III 2026 yang terbit Oktober-November",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
+    "judul": "Paparan Publik ENRG: Laba Bersih 9M26 Naik 31% ke US$72,8 Juta",
+    "tanggal": "8 Desember 2026",
+    "alasan": "Laporan 9M26 ENRG, emiten migas lain, menunjukkan laba bersih naik 31% dan rasio utang mengecil (bukan tertekan margin bahan baku seperti MTFN), mendukung bahwa tekanan tersebut bersifat kasus per emiten dan tidak meluas ke migas lain."
+   }
   },
   {
    "id": "2026-08-27-2",

@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "hong-kong-jadi-investor-asing-terbesar-kedua-ri",
+  "category": "Global",
+  "title": "Hong Kong Jadi Investor Asing [Terbesar Kedua] RI",
+  "deck": "Wamendag Roro bertemu pejabat dagang Hong Kong, yang investasinya ke Indonesia tembus US$12,84 miliar sepanjang Januari-September 2026 dan jadi sumber modal asing terbesar kedua.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/hong-kong-jadi-investor-asing-terbesar-kedua-ri.jpg",
+  "imageV": "mxfrifuk",
+  "tags": [
+   "Hong Kong",
+   "investasi asing",
+   "Kemendag",
+   "perdagangan"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-integrasi-rantai-pasok-indonesia-hongkong-bahas-penguatan-perdagangan-dan-investasi",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
   "category": "Aksi Korporasi",
   "title": "PGEO Teken HoA Lintasarta: [Kaji] Data Center Panas Bumi 5 MW",
@@ -51,6 +69,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DR_E019_e3b53aec-0cbc-437a-84bb-a4e219a039e1-20261209110610.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "demi-swasembada-sgn-satukan-42-pabrik-gula-nasional",
+  "category": "BUMN",
+  "title": "Demi Swasembada, SGN Satukan [42] Pabrik Gula Nasional",
+  "deck": "PT Sinergi Gula Nusantara menyatukan pengelolaan 42 pabrik gula bekas PTPN, Rajawali, dan Candi Baru untuk mendukung target swasembada gula nasional sesuai Perpres 40/2023.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/demi-swasembada-sgn-satukan-42-pabrik-gula-nasional.jpg",
+  "imageV": "mxfrig8n",
+  "tags": [
+   "gula",
+   "swasembada pangan",
+   "BUMN",
+   "PTPN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482711-dukung-ekonomi-nasional-42-pabrik-gula-dikonsolidasikan"
  },
  {
   "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
@@ -6471,39 +6506,6 @@ var ARTICLES = [
    "Gresik"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AVIA_E025A_752d0c70-f819-489c-9bb7-ae6db9b28430-20261201121336.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bni-dan-pertamina-sepakat-kemitraan-esg-di-cop31",
-  "category": "BUMN",
-  "title": "BNI dan Pertamina [Sepakat] Kemitraan ESG di COP31",
-  "deck": "BNI dan Pertamina menandatangani MoU kemitraan ESG dan layanan ESG Advisory di sela COP31 Antalya, bagian dari sinergi BUMN di ekosistem Danantara menuju ekonomi rendah karbon.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/bni-dan-pertamina-sepakat-kemitraan-esg-di-cop31.jpg",
-  "imageV": "mx49ykz6",
-  "tags": [
-   "BNI",
-   "Pertamina",
-   "ESG",
-   "COP31"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481270-bni-gandeng-pertamina-di-cop31-dorong-transisi-ekonomi-rendah-karbon"
- },
- {
-  "slug": "pico-tegaskan-tak-ada-info-material-di-volatilitas-saham",
-  "category": "Aksi Korporasi",
-  "title": "PICO: [Tegaskan] Tak Ada Info Material di Volatilitas Saham",
-  "deck": "PICO menjawab surat permintaan penjelasan Bursa Efek Indonesia soal volatilitas transaksi sahamnya, menegaskan tidak ada informasi material maupun rencana aksi korporasi dalam waktu dekat.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PICO",
-   "Pelangi Indah Canindo",
-   "Bursa Efek Indonesia",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PICO_E023A_25e52c09-57aa-43e0-bd01-e00304158e67-20261201111013.pdf",
   "sourceLabel": "IDX"
  }
 ];

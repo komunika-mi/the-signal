@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "8hgkzphEc54",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi ketiga di Indonesia yang berlokasi di Karawang, Jawa Barat.",
+  "takeaway": "Peresmian ini menandai perluasan investasi industri kendaraan listrik nasional yang berdampak pada rantai pasok baterai dalam negeri.",
+  "terbit": "2026-12-09T06:14:03+00:00"
+ },
+ {
+  "id": "1qihzZNPodw",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai EV di Karawang",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto dijadwalkan meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, sebagai bagian dari pengembangan industri kendaraan listrik nasional.",
+  "takeaway": "Video ini memberi konteks jadwal dan lokasi peresmian pabrik yang menjadi tonggak pengembangan ekosistem baterai EV di Indonesia.",
+  "terbit": "2026-12-09T05:36:30+00:00"
+ },
+ {
+  "id": "Fa0ipSnnzIA",
+  "title": "Peresmian Pabrik Baterai Kendaraan Listrik Dimulai",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Pabrik baterai kendaraan listrik diresmikan sebagai bagian dari pengembangan industri kendaraan listrik di Indonesia, menjadi salah satu langkah penguatan ekosistem EV dalam negeri.",
+  "takeaway": "Peresmian ini relevan bagi pembaca yang mengikuti perkembangan investasi dan rantai pasok industri kendaraan listrik di Indonesia.",
+  "terbit": "2026-12-09T05:26:22+00:00"
+ },
+ {
+  "id": "RtyxkKSpL2Y",
+  "title": "Penampakan Pabrik Baterai Kendaraan Listrik di Karawang",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, bersiap diresmikan oleh Presiden Prabowo Subianto pada Rabu, 9 Desember 2026.",
+  "takeaway": "Gambaran fasilitas pabrik ini membantu pembaca memahami skala investasi industri baterai EV yang sedang dibangun di Karawang.",
+  "terbit": "2026-12-09T04:40:44+00:00"
+ },
+ {
+  "id": "swwZubDfitU",
+  "title": "Penjualan Motor dan Mobil Meningkat, Presiden Prabowo: Rakyat Punya Uang",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyoroti peningkatan penjualan motor dan mobil sebagai indikasi membaiknya daya beli masyarakat.",
+  "takeaway": "Data penjualan kendaraan menjadi salah satu indikator yang dipantau untuk membaca kondisi konsumsi rumah tangga dan daya beli masyarakat.",
+  "terbit": "2026-12-09T06:05:08+00:00"
+ },
+ {
   "id": "cufUsstu29E",
   "title": "Kasus Penyadapan Presiden Berdampak ke Ekonomi, Investor Lari?",
   "category": "Makroekonomi",

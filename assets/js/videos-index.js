@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "8hgkzphEc54",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi ketiga di Indonesia yang berlokasi di Karawang, Jawa Barat.",
+  "takeaway": "Peresmian ini menandai perluasan investasi industri kendaraan listrik nasional yang berdampak pada rantai pasok baterai dalam negeri."
+ },
+ {
+  "id": "1qihzZNPodw",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai EV di Karawang",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto dijadwalkan meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, sebagai bagian dari pengembangan industri kendaraan listrik nasional.",
+  "takeaway": "Video ini memberi konteks jadwal dan lokasi peresmian pabrik yang menjadi tonggak pengembangan ekosistem baterai EV di Indonesia."
+ },
+ {
+  "id": "Fa0ipSnnzIA",
+  "title": "Peresmian Pabrik Baterai Kendaraan Listrik Dimulai",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Pabrik baterai kendaraan listrik diresmikan sebagai bagian dari pengembangan industri kendaraan listrik di Indonesia, menjadi salah satu langkah penguatan ekosistem EV dalam negeri.",
+  "takeaway": "Peresmian ini relevan bagi pembaca yang mengikuti perkembangan investasi dan rantai pasok industri kendaraan listrik di Indonesia."
+ },
+ {
+  "id": "RtyxkKSpL2Y",
+  "title": "Penampakan Pabrik Baterai Kendaraan Listrik di Karawang",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, bersiap diresmikan oleh Presiden Prabowo Subianto pada Rabu, 9 Desember 2026.",
+  "takeaway": "Gambaran fasilitas pabrik ini membantu pembaca memahami skala investasi industri baterai EV yang sedang dibangun di Karawang."
+ },
+ {
+  "id": "swwZubDfitU",
+  "title": "Penjualan Motor dan Mobil Meningkat, Presiden Prabowo: Rakyat Punya Uang",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyoroti peningkatan penjualan motor dan mobil sebagai indikasi membaiknya daya beli masyarakat.",
+  "takeaway": "Data penjualan kendaraan menjadi salah satu indikator yang dipantau untuk membaca kondisi konsumsi rumah tangga dan daya beli masyarakat."
+ },
+ {
   "id": "cufUsstu29E",
   "title": "Kasus Penyadapan Presiden Berdampak ke Ekonomi, Investor Lari?",
   "category": "Makroekonomi",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Pandu Sjahrir resmi mengundurkan diri dari jabatan Chief Investment Officer Danantara Indonesia efektif 30 November 2026 setelah hampir dua tahun menjabat.",
   "takeaway": "Pergantian pucuk pimpinan investasi di Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara ke depan."
- },
- {
-  "id": "vrc8hYQybhM",
-  "title": "Prancis Resmi Masuk Resesi, Ekonomi Terkontraksi Dua Kuartal",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Prancis resmi memasuki resesi teknikal setelah ekonominya menyusut dua kuartal berturut-turut, di tengah tekanan utang dan defisit anggaran yang makin membengkak.",
-  "takeaway": "Perlambatan ekonomi Prancis penting dipantau karena mencerminkan risiko perlambatan yang lebih luas di kawasan Eropa, mitra dagang penting Indonesia."
- },
- {
-  "id": "px9JAeE9L_8",
-  "title": "Pandu Sjahrir Mundur dari Danantara, Airlangga Beri Penjelasan",
-  "category": "BUMN",
-  "program": "Kabar Merah Putih",
-  "summary": "Pandu Sjahrir resmi mengundurkan diri sebagai Chief Investment Officer BPI Danantara efektif 30 November 2026 dengan alasan ingin fokus pada keluarga. Menteri Airlangga Hartarto memberikan tanggapan atas keputusan tersebut.",
-  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara."
- },
- {
-  "id": "52vwMhUQMo4",
-  "title": "Pandu Sjahrir Mundur dari Danantara",
-  "category": "BUMN",
-  "program": "Breaking News",
-  "summary": "Pandu Sjahrir mengundurkan diri dari jabatan Chief Investment Officer dan CEO PT Danantara Investment Management efektif 30 November 2026 untuk fokus pada keluarga.",
-  "takeaway": "Perubahan kepemimpinan di lembaga investasi negara ini berpotensi memengaruhi kelangsungan strategi investasi BPI Danantara ke depan."
- },
- {
-  "id": "IZrkgQxZy_g",
-  "title": "Kemandirian Alat Kesehatan Nasional Lewat Kolaborasi Strategis",
-  "category": "Industri",
-  "program": "Inspirasi Sehat",
-  "summary": "PT Endo Medical menjalin kolaborasi strategis untuk mendorong kemandirian industri alat kesehatan nasional, demi mendukung peningkatan kualitas layanan kesehatan di Indonesia.",
-  "takeaway": "Topik ini relevan bagi pembaca ekonomi karena menyangkut penguatan industri alat kesehatan dalam negeri dan upaya mengurangi ketergantungan pada produk impor."
- },
- {
-  "id": "HCBbrLGhV8s",
-  "title": "Pemprov Jakarta Dorong Sinergi Perusahaan dan RS Tekan Kecelakaan Kerja",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Pagi",
-  "summary": "Pemprov DKI Jakarta mendorong sinergi antara BUMN, BUMD, dan perusahaan swasta dengan rumah sakit serta puskesmas untuk menekan angka kecelakaan kerja di wilayah Jakarta.",
-  "takeaway": "Relevan bagi pelaku usaha karena menyangkut biaya kesehatan pekerja dan upaya menjaga produktivitas tenaga kerja."
  }
 ];

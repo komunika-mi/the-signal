@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "hong-kong-jadi-investor-asing-terbesar-kedua-ri",
+  "category": "Global",
+  "title": "Hong Kong Jadi Investor Asing [Terbesar Kedua] RI",
+  "deck": "Wamendag Roro bertemu pejabat dagang Hong Kong, yang investasinya ke Indonesia tembus US$12,84 miliar sepanjang Januari-September 2026 dan jadi sumber modal asing terbesar kedua.",
+  "image": "assets/img/hong-kong-jadi-investor-asing-terbesar-kedua-ri.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T06:37:36.310Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-integrasi-rantai-pasok-indonesia-hongkong-bahas-penguatan-perdagangan-dan-investasi",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Hong Kong",
+   "investasi asing",
+   "Kemendag",
+   "perdagangan"
+  ],
+  "body": [
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri bertemu dengan Secretary for Commerce and Economic Development Hong Kong, Algernon Yau Ying-wah, di Jakarta pada Selasa, 8 Desember 2026. Pertemuan ini membahas rencana memperluas promosi dagang, kemitraan bisnis, dan investasi di sektor-sektor pendukung ekspor antara Indonesia dan Hong Kong. Pembahasan ini penting karena Hong Kong kini menjadi salah satu sumber modal asing terbesar bagi Indonesia.",
+   "Berdasarkan data Badan Pusat Statistik, nilai perdagangan Indonesia dengan Hong Kong mencapai US$5,45 miliar pada 2025, dengan rata-rata pertumbuhan hanya 1,63 persen per tahun dalam lima tahun terakhir. Pada Januari hingga Oktober 2026, nilai perdagangan kedua pihak tercatat US$4,69 miliar, naik 3,82 persen dibanding periode yang sama tahun sebelumnya. Sementara itu, investasi Hong Kong ke Indonesia mencapai US$12,84 miliar pada Januari-September 2026, menjadikan Hong Kong sumber investasi asing terbesar kedua bagi Indonesia.",
+   "Roro menyebut investasi Hong Kong selama ini terpusat di industri logam, utilitas, dan mineral nonlogam, meski minat ke energi hijau, ekonomi digital, dan manufaktur mulai tumbuh. Indonesia berharap dapat menarik investasi tambahan ke sektor pengolahan pangan dan hasil laut, pergudangan, rantai dingin, logistik, industri kreatif, serta manufaktur berorientasi ekspor. Yau menambahkan, Hong Kong juga tengah memperkuat posisinya sebagai platform perdagangan dan pembiayaan komoditas, termasuk komoditas tambang asal Indonesia, serta telah mengoperasikan sistem pelayanan dagang digital tahap ketiga untuk menekan biaya transaksi pelaku usaha. Roro turut mengundang lebih banyak pelaku usaha Hong Kong untuk ikut Trade Expo Indonesia 2027.",
+   "Di sela pertemuan, Roro juga menghadiri peringatan 10 tahun berdirinya Hong Kong Economic and Trade Office di Jakarta. Yau mengungkapkan nilai perdagangan barang antara Hong Kong dan ASEAN melonjak dari US$107 miliar pada 2016 menjadi US$213 miliar pada 2025, naik hampir dua kali lipat. Ia menyebut Hong Kong berupaya memperdalam kerja sama dengan ASEAN, termasuk melalui penjajakan aksesi ke Kemitraan Ekonomi Komprehensif Regional."
+  ],
+  "fotoAdegan": "Shipping containers being loaded onto a cargo vessel at an Indonesian port, cranes against a hazy sky, workers in safety vests nearby",
+  "fotoSumber": "https://www.kemendag.go.id/albums/HsAAwPJQCcnfNfu6wmyMGnxNs8uqJolGvVC4k9g7.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah adalah posisi Hong Kong yang kini jadi penyumbang modal asing terbesar kedua ke Indonesia, dengan nilai investasi US$12,84 miliar sepanjang Januari-September 2026, yakni uang yang ditanam investor Hong Kong untuk membangun usaha atau membeli saham perusahaan di sini, bukan sekadar nilai barang yang diperjualbelikan. Yang paling terdampak adalah pelaku usaha di sektor logam, pengolahan mineral, dan utilitas karena di situ investasi Hong Kong selama ini terkonsentrasi, sementara UMKM berpotensi kena dampak lewat rencana memperluas akses ke pasar Hong Kong dan kawasan Teluk Besar Tiongkok. Arahnya terlihat bergeser dari sekadar jual-beli barang, yang pertumbuhannya cuma 1,63 persen per tahun dalam lima tahun terakhir, ke penanaman modal yang lebih besar nilainya dan mulai menyasar sektor baru seperti energi hijau dan ekonomi digital. Yang akan memastikan apakah pergeseran ini berlanjut adalah data investasi kuartal keempat 2026 dan jumlah pelaku usaha Hong Kong yang benar-benar ikut Trade Expo Indonesia 2027.",
+  "imageV": "mxfrifuk"
+ },
+ {
   "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
   "category": "Aksi Korporasi",
   "title": "PGEO Teken HoA Lintasarta: [Kaji] Data Center Panas Bumi 5 MW",
@@ -116,6 +144,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "demi-swasembada-sgn-satukan-42-pabrik-gula-nasional",
+  "category": "BUMN",
+  "title": "Demi Swasembada, SGN Satukan [42] Pabrik Gula Nasional",
+  "deck": "PT Sinergi Gula Nusantara menyatukan pengelolaan 42 pabrik gula bekas PTPN, Rajawali, dan Candi Baru untuk mendukung target swasembada gula nasional sesuai Perpres 40/2023.",
+  "image": "assets/img/demi-swasembada-sgn-satukan-42-pabrik-gula-nasional.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T10:46:41+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482711-dukung-ekonomi-nasional-42-pabrik-gula-dikonsolidasikan",
+  "tags": [
+   "gula",
+   "swasembada pangan",
+   "BUMN",
+   "PTPN"
+  ],
+  "body": [
+   "PT Sinergi Gula Nusantara (SGN), anak usaha holding BUMN perkebunan PTPN III, menyatukan pengelolaan 42 pabrik gula yang sebelumnya tersebar di bawah beberapa badan usaha berbeda. Langkah ini menjadi bagian dari tugas yang diberikan pemerintah lewat Peraturan Presiden Nomor 40 Tahun 2023 untuk mengejar target produksi gula dalam negeri. Bagi pembaca, ini menandai upaya merapikan industri gula yang selama ini terpecah di banyak pabrik dan perusahaan agar lebih mudah dikendalikan dari satu pusat.",
+   "Dari 42 pabrik yang digabung, 36 unit sebelumnya berada di bawah PTPN, dua di PT PG Rajawali I, tiga di PT PG Rajawali II, dan satu di PT Candi Baru. Pabrik-pabrik ini tersebar luas, mulai dari Sumatera Utara sampai Sulawesi Selatan. Direktur Utama SGN, Mahmudi, mengatakan pencapaian target swasembada gula membutuhkan kerja sama semua lini perusahaan, mulai dari direksi, manajemen, hingga unit kerja di lapangan.",
+   "Konsolidasi ini disebut sebagai bagian dari restrukturisasi bisnis dan transformasi industri gula yang lebih luas, mencakup pengolahan tebu, pola kemitraan dengan petani, upaya meningkatkan kesejahteraan petani tebu rakyat, hingga penguatan mata rantai industri dari hulu sampai hilir. Untuk menyatukan koordinasi internal antarpabrik yang baru digabung, jajaran direksi dan manajemen SGN juga menggelar kegiatan bersama bertajuk Sugar Track pada Senin, 7 Desember 2026, dengan rute dari Kebun Jengkol menuju kawasan Gunung Kelud di Jawa Timur.",
+   "SGN sendiri berdiri sejak 17 Agustus 2021 dan tercatat sebagai salah satu Proyek Strategis Nasional. Lewat penyatuan pabrik dan penataan operasional ini, perusahaan berharap produktivitas dan efisiensi industri gula bisa terdongkrak, sejalan dengan target swasembada yang dicanangkan pemerintah."
+  ],
+  "fotoAdegan": "Workers unloading cut sugarcane stalks from a truck at a rural mill yard, factory chimneys in the background, daylight.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b18cd983c1dc-aktivitas-pengangkutan-tebu-ke-truk_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah status kelembagaan, 42 pabrik gula yang tadinya berada di bawah empat badan usaha berbeda (PTPN, eks Rajawali I, Rajawali II, dan Candi Baru) kini dikendalikan satu perusahaan, SGN, sesuai mandat Perpres 40/2023. Yang langsung terdampak adalah pekerja dan manajemen di puluhan pabrik itu sendiri, serta petani tebu rakyat yang bermitra dengan pabrik-pabrik tersebut karena disebut jadi salah satu fokus penataan. Berita ini belum menyebut target produksi gula atau tenggat waktu swasembada yang ingin dicapai, sehingga belum bisa dipastikan apakah penyatuan struktural ini akan benar-benar mendongkrak jumlah gula yang dihasilkan atau baru sebatas merapikan organisasi di atas kertas. Yang perlu dicermati adalah data produksi gula SGN pada tahun berikutnya atau aturan turunan Perpres 40/2023 yang biasanya memuat target dan tenggat waktu lebih rinci.",
+  "imageV": "mxfrig8n"
+ },
+ {
   "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
   "category": "Makroekonomi",
   "title": "Penjualan Eceran November [Diprakirakan] Tumbuh 1,2 Persen",
@@ -141,7 +196,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret: perkiraan pertumbuhan penjualan eceran justru sedikit melambat dibanding bulan sebelumnya, dari 1,5 persen menjadi 1,2 persen secara tahunan, sementara ekspektasi pedagang terhadap kenaikan harga untuk Januari 2027 melonjak dari indeks 165 ke 178,3, lalu diperkirakan turun lagi ke 167,7 pada April 2027. Data ini terutama menyasar pedagang eceran yang menyusun strategi stok dan harga, serta jadi bahan pemantauan Bank Indonesia untuk menjaga kestabilan harga menjelang pergantian tahun. Pola kenaikan ekspektasi harga yang tajam untuk Januari lalu mereda lagi di April mengarah ke dugaan bahwa lonjakan itu bersifat musiman, terkait masa libur akhir tahun dan tahun baru, bukan tanda tekanan harga yang menetap. Yang akan memastikan dugaan ini adalah realisasi penjualan eceran dan data harga untuk Desember 2026 dan Januari 2027 yang akan dirilis Bank Indonesia pada bulan-bulan mendatang; kalau kenaikan harga Januari benar terjadi lalu mereda seperti diperkirakan, pola musiman itu terkonfirmasi.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "mora-siapkan-dana-pelunasan-sukuk-rp267-28-miliar-jatuh-tempo-2027",
@@ -361,7 +416,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan sekadar klaim pertumbuhan, tapi rencana memperbesar bantuan tunai dan keringanan pajak sepanjang 2027, mulai dari perluasan bantuan pangan ke 27,86 juta penerima, penguatan asuransi kehilangan pekerjaan, sampai PPN yang ditanggung pemerintah untuk hampir semua sektor usaha dan pembelian rumah. Yang terdampak langsung adalah pekerja formal dan informal lewat Jaminan Kehilangan Pekerjaan serta diskon iuran kecelakaan kerja, keluarga berpenghasilan menengah bawah lewat program rumah pertama, dan pelaku usaha kecil lewat keringanan PPN bulanan. Pola ini menunjukkan pemerintah memilih memperluas dukungan fiskal menjelang 2027 ketimbang menariknya, kemungkinan untuk menahan daya beli di tengah negosiasi tarif dengan Amerika Serikat yang belum tuntas. Yang akan menentukan apakah arah ini bertahan adalah dua hal konkret, realisasi penyaluran Bantuan Subsidi Upah setelah 14 Desember 2026 dan kepastian kesepakatan tarif resiprokal dengan AS yang ditargetkan rampung akhir Desember 2026 atau Januari 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",

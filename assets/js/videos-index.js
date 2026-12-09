@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "MP4rLB3gCwM",
+  "title": "Nataru 2026, Liburan Semarak Ekonomi Bergerak",
+  "category": "Makroekonomi",
+  "program": "IBF tvOne",
+  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
+  "takeaway": "Stimulus transportasi Nataru berdampak langsung pada mobilitas masyarakat dan perputaran ekonomi musim liburan."
+ },
+ {
+  "id": "DkbO2b6in1Q",
+  "title": "ASITA Imbau Jangan Pilih Travel Hanya karena Harga Murah",
+  "category": "Bisnis",
+  "program": "IBF tvOne",
+  "summary": "ASITA mengimbau masyarakat tidak memilih jasa travel hanya berdasarkan harga murah menjelang libur Nataru 2026, di tengah stimulus transportasi senilai Rp883,37 miliar dari pemerintah.",
+  "takeaway": "Imbauan ini relevan bagi konsumen dan pelaku industri pariwisata yang menghadapi lonjakan permintaan jasa perjalanan saat Nataru."
+ },
+ {
+  "id": "6X4jtNdt8YM",
+  "title": "Respons BAKOM RI Soal Stimulus Ekonomi Jelang Libur Nataru",
+  "category": "Makroekonomi",
+  "program": "IBF tvOne",
+  "summary": "BAKOM RI memberikan tanggapan terkait kebijakan stimulus ekonomi pemerintah berupa anggaran Rp883,37 miliar untuk tarif dan angkutan gratis menjelang libur Nataru 2026/2027.",
+  "takeaway": "Tanggapan otoritas atas kebijakan ini penting untuk menilai efektivitas belanja negara dalam mendorong konsumsi masyarakat."
+ },
+ {
   "id": "Td_zd7xqs0Q",
   "title": "INDEF: Dibutuhkan Stimulus untuk Dunia Usaha",
   "category": "Makroekonomi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Presiden Prabowo Subianto menyebut sejumlah BUMN di bawah Danantara mengalami kenaikan laba hingga ratusan persen, termasuk perusahaan tambang timah.",
   "takeaway": "Kinerja Danantara penting diikuti karena menyangkut pengelolaan aset negara dan profitabilitas BUMN."
- },
- {
-  "id": "J6iM0Xtm4Ho",
-  "title": "Presiden Prabowo Bahas MBG dan Penghapusan Regulasi Petani",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto memaparkan perjalanan program makan bergizi gratis serta rencana menghapus regulasi yang menghambat petani di hadapan investor dalam New Asia Forum 2026.",
-  "takeaway": "Rencana deregulasi bagi petani berpotensi berdampak langsung pada rantai pasok dan biaya produksi pangan."
- },
- {
-  "id": "_swa6yjYIe4",
-  "title": "Presiden Prabowo Hadiri New Asia Forum 2026 di Bali",
-  "category": "Global",
-  "program": "tvOneNews",
-  "summary": "Presiden Prabowo Subianto menghadiri dan meresmikan New Asia Forum 2026 di Nusa Dua, Bali, forum investasi global yang mempertemukan pemimpin negara dan investor.",
-  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena dapat memengaruhi arah investasi asing dan kerja sama ekonomi Indonesia dengan mitra global."
- },
- {
-  "id": "Q9lN_1OIaWI",
-  "title": "BPJS Kesehatan Defisit Rp2 Triliun, PDIP Soroti Program JKN",
-  "category": "Makroekonomi",
-  "program": "Kabar Pagi",
-  "summary": "PDIP menyoroti defisit Rp2 triliun yang dialami BPJS Kesehatan dan mendesak perbaikan sistem pendataan desil kesejahteraan agar hak warga atas layanan kesehatan tidak hilang.",
-  "takeaway": "Defisit BPJS Kesehatan menyangkut keberlanjutan pembiayaan program jaminan kesehatan nasional yang berdampak pada anggaran negara."
  }
 ];

@@ -5,6 +5,36 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
+  "category": "UMKM",
+  "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",
+  "deck": "Kemendag gandeng Google dan Tokopedia melatih UMKM, desainer, dan mahasiswa memakai AI untuk riset pasar dan mempercantik tampilan produk ekspor di e-commerce dalam IDEx 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor.jpg",
+  "imageV": "mxgh953q",
+  "tags": [
+   "UMKM",
+   "ekspor",
+   "AI",
+   "IDEx 2026"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "spklu-ultra-fast-24-jam-baru-hadir-di-bekasi",
+  "category": "Energi",
+  "title": "SPKLU Ultra Fast [24 Jam] Baru Hadir di Bekasi",
+  "deck": "Summarecon Crown Gading mengoperasikan SPKLU dengan 18 konektor pengisian cepat yang beroperasi nonstop, hasil kolaborasi dengan PLN dan PT Listrik Anugerah Divina.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/spklu-ultra-fast-24-jam-baru-hadir-di-bekasi.jpg",
+  "imageV": "mxgh95k4",
+  "tags": [],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482861-spklu-18-konektor-ultra-fast-charging-yang-beroperasi-24-jam-hadir-di-bekasi"
+ },
+ {
   "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
@@ -6484,38 +6514,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-perbaruan-kebijakan-perlindungan-konsumen",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "harga-emas-antam-turun-lagi-ke-rp2-495-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Turun] Lagi ke Rp2.495.000/Gram",
-  "deck": "Harga emas Antam turun Rp2.000 menjadi Rp2.495.000 per gram pada 2 Desember 2026, sementara harga buyback tercatat Rp2.146.000 per gram.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-lagi-ke-rp2-495-000-gram.jpg",
-  "imageV": "mx5iwr53",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481462-harga-emas-antam-hari-ini-2-desember-2026-turun-lagi-jadi-rp2495000-per-gram"
- },
- {
-  "slug": "nisp-ptos-batalkan-akuisisi-99-99-saham-esi",
-  "category": "Aksi Korporasi",
-  "title": "NISP: PTOS Batalkan [Akuisisi] 99,99% Saham ESI",
-  "deck": "Anak usaha Bank OCBC NISP, PTOS, membatalkan rencana pengambilalihan 99,99% saham PT Ekuator Swarna Investama yang baru disepakati dua pekan sebelumnya.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NISP",
-   "OCBC NISP",
-   "akuisisi",
-   "PTOS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NISP_E019_d8e6648f-4940-47e4-bd1a-7c1a9ec1e8c6-20261202085605.pdf",
-  "sourceLabel": "IDX"
  }
 ];

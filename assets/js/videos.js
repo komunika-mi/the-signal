@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "MP4rLB3gCwM",
+  "title": "Nataru 2026, Liburan Semarak Ekonomi Bergerak",
+  "category": "Makroekonomi",
+  "program": "IBF tvOne",
+  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
+  "takeaway": "Stimulus transportasi Nataru berdampak langsung pada mobilitas masyarakat dan perputaran ekonomi musim liburan.",
+  "terbit": "2026-12-09T16:08:57+00:00"
+ },
+ {
+  "id": "DkbO2b6in1Q",
+  "title": "ASITA Imbau Jangan Pilih Travel Hanya karena Harga Murah",
+  "category": "Bisnis",
+  "program": "IBF tvOne",
+  "summary": "ASITA mengimbau masyarakat tidak memilih jasa travel hanya berdasarkan harga murah menjelang libur Nataru 2026, di tengah stimulus transportasi senilai Rp883,37 miliar dari pemerintah.",
+  "takeaway": "Imbauan ini relevan bagi konsumen dan pelaku industri pariwisata yang menghadapi lonjakan permintaan jasa perjalanan saat Nataru.",
+  "terbit": "2026-12-09T15:56:58+00:00"
+ },
+ {
+  "id": "6X4jtNdt8YM",
+  "title": "Respons BAKOM RI Soal Stimulus Ekonomi Jelang Libur Nataru",
+  "category": "Makroekonomi",
+  "program": "IBF tvOne",
+  "summary": "BAKOM RI memberikan tanggapan terkait kebijakan stimulus ekonomi pemerintah berupa anggaran Rp883,37 miliar untuk tarif dan angkutan gratis menjelang libur Nataru 2026/2027.",
+  "takeaway": "Tanggapan otoritas atas kebijakan ini penting untuk menilai efektivitas belanja negara dalam mendorong konsumsi masyarakat.",
+  "terbit": "2026-12-09T15:47:48+00:00"
+ },
+ {
   "id": "Td_zd7xqs0Q",
   "title": "INDEF: Dibutuhkan Stimulus untuk Dunia Usaha",
   "category": "Makroekonomi",

@@ -3,6 +3,56 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
+  "category": "UMKM",
+  "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",
+  "deck": "Kemendag gandeng Google dan Tokopedia melatih UMKM, desainer, dan mahasiswa memakai AI untuk riset pasar dan mempercantik tampilan produk ekspor di e-commerce dalam IDEx 2026.",
+  "image": "assets/img/kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-09T18:38:27.904Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "UMKM",
+   "ekspor",
+   "AI",
+   "IDEx 2026"
+  ],
+  "body": [
+   "Kementerian Perdagangan menggelar Digital Design Lab pada hari ketiga rangkaian Indonesia Design Exchange (IDEx) 2026, Rabu (9/12), untuk melatih pelaku UMKM, desainer, dan mahasiswa memanfaatkan kecerdasan artifisial dalam mengenali tren pasar ekspor dan memperbaiki tampilan produk di platform belanja daring. Pelatihan ini menjadi bagian dari upaya pemerintah mendorong produk Indonesia naik kelas lewat desain, bukan sekadar mengandalkan bahan mentah, agar pelaku usaha kecil punya jalan lebih konkret menembus pasar global.",
+   "Kementerian Perdagangan mencatat kontribusi industri pengolahan terhadap total ekspor nasional naik dari 80,35 persen pada Januari-Oktober 2025 menjadi 82,60 persen pada periode yang sama tahun ini. Nilai ekspor industri pengolahan tercatat US$205,74 miliar, tumbuh 9,55 persen dibanding tahun sebelumnya. Artinya, produk olahan yang sudah diberi nilai tambah makin mendominasi ekspor Indonesia dibanding komoditas mentah seperti hasil tambang atau perkebunan yang belum diolah.",
+   "Dalam pelatihan tersebut, Google Indonesia dan Tokopedia dilibatkan untuk membagikan keterampilan digital kepada peserta. Product Marketing Manager Google Indonesia, Dora Songco, menjelaskan cara memakai asisten AI Gemini untuk meriset peluang pasar ekspor, sementara Head of Public Policy and Government Relations TikTok Group, Noudhy Valdryno, membagikan strategi menata tampilan produk dan konten agar lebih menarik calon pembeli di e-commerce. Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri menyebut desain sebagai kekuatan strategis yang bisa menaikkan nilai tambah produk UMKM, bukan sekadar soal tampilan.",
+   "Sehari sebelumnya, Kementerian Perdagangan juga memfasilitasi sesi business matching yang mempertemukan 14 mahasiswa desainer terpilih dengan 13 pelaku usaha di bidang desain komunikasi visual, desain produk, dan fesyen. Dalam sesi ini, mahasiswa mendapat masukan langsung soal kesiapan pasar, penetapan harga, dan potensi produksi. Salah satu karya yang mendapat perhatian adalah HanHub, platform edukasi digital yang dinilai pelaku industri sudah siap memasuki pasar, sementara penjajakan pendanaan dibuka dengan sejumlah perusahaan, antara lain Astragraphia, Damakara, dan Gamecomm Indonesia.",
+   "Pemilik usaha camilan Keju Kriwil dari Tangerang, Ani Susanti, yang mengikuti pelatihan ini berharap kegiatan serupa dapat menjangkau lebih banyak pelaku UMKM di berbagai daerah agar produk mereka makin siap bersaing di pasar yang lebih luas."
+  ],
+  "fotoAdegan": "Indonesian craftsperson arranging handmade textile products on a simple tabletop photography setup under soft studio lighting",
+  "fotoSumber": "https://www.kemendag.go.id/albums/NU6YaKJ1fYOFyocbKeEU39GSp2tan0SJn7HWByBL.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah bukan aturan baru, melainkan pendekatan: Kemendag kini menggandeng langsung platform teknologi besar seperti Google dan TikTok/Tokopedia untuk melatih pelaku usaha kecil, bukan hanya memberi insentif atau regulasi ekspor seperti biasanya. Yang terdampak langsung adalah UMKM, desainer, dan mahasiswa peserta pelatihan, terutama yang produknya bergantung pada bahan baku lokal dan ingin masuk pasar ekspor lewat e-commerce. Pola ini, digabung dengan data kontribusi industri pengolahan yang naik ke 82,6 persen dari total ekspor, menunjukkan arah kebijakan bergeser dari sekadar mendorong volume ekspor komoditas mentah ke peningkatan nilai tambah lewat kemitraan swasta-teknologi. Yang akan membuktikan apakah pendekatan ini berdampak nyata atau sekadar seremoni pelatihan adalah apakah penjajakan pendanaan dengan perusahaan seperti Astragraphia dan Damakara untuk desainer mahasiswa benar terealisasi menjadi kontrak atau produksi, bukan cuma pertemuan satu kali di sela acara IDEx 2026.",
+  "imageV": "mxgh953q"
+ },
+ {
+  "slug": "spklu-ultra-fast-24-jam-baru-hadir-di-bekasi",
+  "category": "Energi",
+  "title": "SPKLU Ultra Fast [24 Jam] Baru Hadir di Bekasi",
+  "deck": "Summarecon Crown Gading mengoperasikan SPKLU dengan 18 konektor pengisian cepat yang beroperasi nonstop, hasil kolaborasi dengan PLN dan PT Listrik Anugerah Divina.",
+  "image": "assets/img/spklu-ultra-fast-24-jam-baru-hadir-di-bekasi.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T00:00:42+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482861-spklu-18-konektor-ultra-fast-charging-yang-beroperasi-24-jam-hadir-di-bekasi",
+  "tags": [],
+  "body": [
+   "Kawasan Summarecon Crown Gading di Kabupaten Bekasi resmi mengoperasikan stasiun pengisian daya kendaraan listrik umum (SPKLU) bernama EVCity pada Rabu, 9 Desember 2026. Fasilitas ini dibangun lewat kerja sama Summarecon dengan PT Listrik Anugerah Divina dan PLN Unit Induk Distribusi Jakarta Raya, menambah titik pengisian cepat bagi pengguna kendaraan listrik yang melintas di jalur Jakarta-Bekasi.",
+   "Berlokasi di area Emerald Commercial, SPKLU ini beroperasi 24 jam dengan kapasitas listrik 1,38 MVA, satuan yang menunjukkan daya besar yang memang disiapkan khusus untuk pengisian cepat. Di dalamnya terpasang 9 unit mesin pengisi cepat arus searah berkapasitas 240 kW dengan total 18 konektor, yang bisa mengisi baterai dari 20 persen ke 80 persen dalam waktu sekitar 20 menit. Pengguna juga bisa memanfaatkan ruang tunggu, toilet, dan musholla selama menunggu pengisian selesai.",
+   "Executive Director Summarecon Crown Gading, Magdalena Juliati, menyebut kehadiran SPKLU ini sebagai bentuk penyesuaian kawasan terhadap kebutuhan mobilitas masyarakat saat ini. Sebelumnya, kawasan ini juga telah bekerja sama dengan KADOU Shuttle untuk layanan transportasi rute Jakarta, dan terus mengembangkan fasilitas pendukung lain seperti area komersial, pendidikan, dan sarana olahraga sebagai bagian dari konsep kawasan terpadu."
+  ],
+  "fotoAdegan": "",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b19883e9567d-spklu-baru-dengan-18-konektor-ultra-fast-charging-yang-beroperasi-24-jam-hadir-di-bekasi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah satu titik baru pengisian cepat berkapasitas besar, 9 mesin dengan 18 konektor dan daya 1,38 MVA, yang dibangun bukan oleh PLN sendirian melainkan lewat kerja sama tiga pihak, pengembang kawasan, perusahaan listrik swasta, dan PLN wilayah Jakarta Raya. Yang langsung terdampak adalah pemilik kendaraan listrik yang melintasi jalur Bekasi-Jakarta, sementara bagi Summarecon ini menambah nilai jual kawasan komersialnya. Berita ini belum memberi gambaran apakah skema kerja sama swasta-PLN semacam ini akan diperluas ke kawasan lain, karena tidak ada angka soal jumlah SPKLU PLN secara nasional atau rencana penambahan berikutnya. Yang masih perlu dipantau adalah apakah Summarecon atau pengembang kawasan lain mengumumkan proyek serupa di lokasi lain, karena itu yang akan menunjukkan apakah model kolaborasi ini jadi pola atau sekadar proyek tunggal.",
+  "imageV": "mxgh95k4"
+ },
+ {
   "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
@@ -985,7 +1035,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah fokus pemerintah bergeser dari negosiasi tarif ke penyelarasan aturan teknis, karena tarif untuk 98,41 persen pos impor Uni Eropa dari Indonesia dan 97,75 persen sebaliknya sudah disepakati nol atau rendah. Sertifikasi halal, yang sebelumnya jadi salah satu penghambat nontarif, ditahap pemberlakuannya sampai Oktober 2028, dan syarat pemeriksaan sebelum pengiriman sudah dihapus. Pihak yang langsung terdampak adalah eksportir sawit, kopi, tekstil, alas kaki, perikanan, dan furnitur yang mendapat tarif nol persen, serta pelaku usaha yang masih harus menyesuaikan standar nasional dengan mitra Eropa. Arahnya menunjukkan pemerintah ingin perjanjian ini berjalan efektif sejak hari pertama pemberlakuan sementara yang ditargetkan Januari 2027, bukan sekadar simbolis seperti penandatanganan di Brussel bulan lalu. Yang akan memastikan arah ini adalah apakah kesepakatan saling pengakuan uji dan sertifikat antara BSN/KAN dengan lembaga standar Jerman dan Uni Eropa benar-benar selesai sebelum Januari 2027, karena itu yang menentukan apakah pelaku usaha bisa memanfaatkan tarif nol persen tanpa terhambat syarat teknis baru.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang",

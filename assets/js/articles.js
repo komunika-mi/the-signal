@@ -3,6 +3,128 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
+  "category": "Aksi Korporasi",
+  "title": "LPPI: Dana Obligasi Rp996,1 Miliar [Terserap] 100%, Final",
+  "deck": "LPPI melaporkan seluruh dana hasil Obligasi Berkelanjutan IV Tahap IV 2026 senilai Rp996,1 miliar sudah terpakai sesuai rencana, untuk bayar utang dan modal kerja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T14:18:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_LPPI_E022_dd9aa352-b95c-4bc8-aabb-e19fade3df6e-20261209141831.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LPPI",
+  "tags": [
+   "LPPI",
+   "obligasi",
+   "penggunaan dana",
+   "Lontar Papyrus"
+  ],
+  "body": [
+   "PT Lontar Papyrus Pulp & Paper Industry (LPPI) melaporkan ke Otoritas Jasa Keuangan bahwa seluruh dana hasil penerbitan Obligasi Berkelanjutan IV Tahap IV Tahun 2026, yang bernilai total Rp1 triliun dan efektif sejak 1 Oktober 2026, sudah terserap sepenuhnya per akhir November 2026. Setelah dipotong biaya penawaran umum sebesar Rp3,9 miliar, dana bersih yang diterima perusahaan adalah Rp996,1 miliar, dan seluruhnya sudah direalisasikan tepat sesuai rencana dalam prospektus tanpa ada sisa dana yang mengendap.",
+   "Dari dana bersih tersebut, Rp780 miliar atau 78,31 persen dipakai untuk membayar utang, mencakup pokok pinjaman bank jangka panjang, angsuran pokok, dan bunga utang obligasi, dengan target penyelesaian 30 November 2026. Sisanya, Rp216,1 miliar atau 21,69 persen, dialokasikan sebagai modal kerja untuk membayar utang usaha operasional perusahaan, dengan target waktu yang sama. Dari total biaya penerbitan Rp3,9 miliar, porsi terbesar adalah biaya jasa manajemen penawaran umum sebesar Rp1,69 miliar atau 43,49 persen, diikuti biaya penjaminan dan biaya penjualan yang masing-masing Rp847,5 juta atau 21,75 persen, serta biaya jasa profesi dan lembaga penunjang pasar modal.",
+   "Laporan yang ditandatangani Direktur LPPI, Kosim Sutiono, ini disebut sebagai laporan realisasi dana hasil penawaran umum terakhir untuk obligasi tahap ini, sesuai ketentuan Peraturan OJK Nomor 40 Tahun 2025 tentang Penggunaan Dana Hasil Penawaran Umum. Tembusan laporan juga dikirimkan ke Bursa Efek Indonesia serta dua wali amanat obligasi, yaitu PT Bank KB Indonesia Tbk dan PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk."
+  ],
+  "fotoAdegan": "Workers inspecting large rolls of paper on a production line inside an industrial pulp and paper mill",
+  "takeaway": "Laporan ini netral bagi LPPI karena hanya mengonfirmasi bahwa dana obligasi dipakai sesuai rencana yang memang sudah diumumkan sejak penerbitan, tanpa penyimpangan atau sisa dana yang mengendap. Pos yang tersentuh adalah beban utang perusahaan, sebab Rp780 miliar dari dana ini dipakai melunasi pokok dan bunga pinjaman bank serta obligasi, yang berarti kewajiban utang LPPI berkurang dan beban bunga ke depan semestinya ikut turun; sisanya untuk modal kerja membayar utang usaha, bagian yang menjaga arus kas operasional perusahaan tidak tertekan kebutuhan jangka pendek. Karena dokumen ini menyatakan sebagai laporan realisasi terakhir untuk obligasi tahap IV, tidak ada lagi tenggat pelaporan lanjutan untuk tahap ini, sehingga yang perlu dicermati berikutnya adalah bagaimana pelunasan utang ini tercermin pada rasio utang dan beban bunga LPPI di laporan keuangan tahunan mendatang, serta apakah perusahaan akan menerbitkan tahap lanjutan dari program obligasi berkelanjutan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-01",
+    "acara": "Tanggal efektif Obligasi Berkelanjutan IV Tahap IV 2026"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Target penyelesaian penggunaan dana hasil obligasi"
+   }
+  ]
+ },
+ {
+  "slug": "nasa-ke-bursa-satu-dari-7-anak-usaha-hasilkan-pendapatan",
+  "category": "Aksi Korporasi",
+  "title": "NASA ke Bursa: [Satu] dari 7 Anak Usaha Hasilkan Pendapatan",
+  "deck": "Menjawab permintaan penjelasan BEI, NASA mengakui hanya satu anak usaha pengelola hotel yang menghasilkan pendapatan, sementara dana ratusan miliar rupiah masih mengendap di lahan belum produktif.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T14:00:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NASA_E023A_f18ee38f-4b89-46e3-aa23-204bf2e4dac9-20261209140039.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NASA",
+  "tags": [
+   "NASA",
+   "Andalan Perkasa Abadi",
+   "properti",
+   "Penjelasan Bursa"
+  ],
+  "body": [
+   "PT Andalan Perkasa Abadi Tbk (NASA) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia nomor S-15065/BEI.PP3/12-2026 tertanggal 7 Desember 2026. Surat tanggapan bernomor 040/Corsec-NASA/XII/2026 itu ditandatangani Elariska Sihaloho selaku Direktur sekaligus Corporate Secretary perseroan, dan dikirim ke Bursa pada 9 Desember 2026. Salah satu poin yang diungkap adalah jumlah karyawan tetap di seluruh grup usaha yang hanya 10 orang, terdiri dari 5 orang di NASA, 2 orang di PT Andara Indonesia (AI), serta masing-masing 1 orang di PT Duta Nusantara Utamaraya (DNU), PT Akasa Legian Karya (ALK), dan PT Galuh Kencana Utamaraya (GKU). Tiga entitas anak lain, yaitu PT Ayana Properti International (API), PT Ayana Hotel Indonesia (AHI), dan PT Mandiri Berdikari Jayaraya (MBJ), tidak memiliki karyawan sama sekali.",
+   "Perseroan juga menjelaskan bahwa ALK telah memindahkan kantor dan operasionalnya dari Grand Wijaya Center, Kebayoran Baru, Jakarta Selatan, ke Pondok Aren, Tangerang Selatan. Alasannya adalah kemudahan koordinasi dengan entitas anak lain, efisiensi, dan karena masa sewa gedung di Kebayoran Baru sudah berakhir sejak 2021. NASA menyatakan ALK tetap beroperasi normal dan kini menjadi pemilik sendiri tanah serta bangunan kantor di Pondok Aren.",
+   "Terkait dana hasil penawaran umum perdana saham pada 2017 senilai Rp300 miliar bersih, NASA menjelaskan bahwa rencana awal penempatan modal 25 persen atau Rp75 miliar ke AHI dan 75 persen atau Rp225 miliar ke API telah diubah melalui RUPS Tahunan 2019. Seluruh dana Rp300 miliar akhirnya ditempatkan di API, yang kemudian meneruskannya sebagai pinjaman, yaitu Rp75 miliar ke ALK untuk pengembangan usaha dan Rp225 miliar melalui MBJ ke DNU dan GKU. Dana tersebut kini tercatat dalam pos Persediaan Real Estat Tanah Belum Dikembangkan dan Uang Muka Pembelian di laporan keuangan perseroan.",
+   "Mengenai lahan seluas 873.178 meter persegi di Cilejet, Bogor, milik DNU, NASA mengatakan tanah itu direncanakan untuk proyek perumahan dan ruko, namun pembangunan belum bisa dimulai karena masih menunggu akuisisi lahan sekitar agar menjadi satu hamparan, proses perizinan, dan sertifikasi induk, dengan target rampung pada 2029. Tanah tersebut masih atas nama pihak lain meski sudah dilengkapi surat pelepasan hak. Terpisah, perseroan telah membayar uang muka Rp330,63 miliar kepada pihak ketiga, PT Abdi Nusa Ekapersada (ANE), sejak 2017 untuk membebaskan 40 hektare lahan di kawasan yang sama, namun hingga 30 September 2026 baru 393.717 meter persegi yang berhasil dibebaskan. NASA menyebut kendalanya adalah sebagian warga setempat belum mau menjual tanah, dan menegaskan tidak ada hubungan afiliasi dengan ANE selain kerja sama bisnis yang terjalin sebelum 2017.",
+   "Untuk lahan 10.992 meter persegi di Tangerang Selatan yang sebelumnya direncanakan menjadi apartemen, NASA mengubah rencana menjadi proyek rumah sakit, meski saat ini masih dalam tahap penyusunan RAB, desain, dan perizinan. Lahan itu sudah bersertifikat SHGB atas nama ALK. Di Blora, Jawa Tengah, perseroan membeli lahan kosong seluas 101.407 meter persegi pada 2024 untuk calon proyek vila atau tempat peristirahatan karena lokasinya di perbukitan, namun belum ada rencana pemanfaatan dan sertifikasi atas nama GKU masih berproses. NASA juga mengonfirmasi bahwa saat ini sumber pendapatan grup hanya berasal dari AI, entitas anak yang mengoperasikan hotel Calm Villa, serta menyatakan tidak ada rencana tindakan korporasi dalam 12 bulan ke depan."
+  ],
+  "fotoAdegan": "A vast empty cleared plot of land bordered by trees under an overcast sky in rural West Java, no buildings yet.",
+  "takeaway": "Penjelasan ini condong negatif bagi fundamental NASA, karena mengonfirmasi bahwa pendapatan grup sepenuhnya bertumpu pada satu entitas anak pengelola hotel, sementara dana hasil IPO dan uang muka ratusan miliar rupiah masih mengendap di lahan yang belum produktif selama bertahun-tahun. Pos yang tersentuh adalah persediaan real estat dan uang muka pembelian, yaitu aset tidak lancar bernilai besar yang belum menghasilkan arus kas, sehingga menahan potensi laba perseroan meski modalnya sudah tertanam sejak 2017. Pelaku pasar biasanya mencermati pos ini karena menunjukkan seberapa efisien modal perusahaan diputar untuk menghasilkan pendapatan, dan tanah yang mangkrak lama menandakan modal yang menganggur. Yang perlu dipantau selanjutnya adalah progres sertifikasi dan pembebasan lahan di Cilejet, Bogor, yang ditargetkan perseroan rampung pada 2029, serta kemungkinan perubahan rencana mengingat NASA sendiri menyatakan tidak ada rencana tindakan korporasi dalam 12 bulan ke depan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ATIC: [Laba Bersih] 9M2026 Turun 12,5% Jadi Rp221 Miliar",
+  "deck": "Materi Public Expose tahunan ATIC ungkap pendapatan 9M2026 naik 17,8% jadi Rp7,6 triliun, tapi laba bersih turun 12,5% akibat beban naik dan leverage melebar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T13:59:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ATIC_E003_4eab4f0c-4e8b-4ff5-a970-09e3653995e4-20261209135917.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATIC",
+  "tags": [
+   "ATIC",
+   "Anabatic Technologies",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Anabatic Technologies Tbk (ATIC) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 9 Desember 2026, merujuk pada rencana yang telah diumumkan lewat surat tertanggal 30 November 2026. Materi ini memaparkan kinerja keuangan sembilan bulan pertama 2026 (9M2026): pendapatan neto Rp7,6 triliun, naik 17,8 persen dibandingkan periode yang sama tahun lalu, didorong penjualan hardware dan software yang melonjak 38,8 persen menjadi Rp5,78 triliun. Namun segmen IT solution & services justru turun 23,9 persen menjadi Rp1,42 triliun dan system integration anjlok 36,2 persen menjadi Rp35,6 miliar. Di sisi laba, laba bersih malah turun 12,5 persen menjadi Rp221 miliar dari Rp253 miliar pada 9M2025, karena beban usaha naik 16,6 persen dan beban pokok pendapatan ikut membesar lebih cepat dari pendapatan.",
+   "Total aset ATIC per akhir September 2026 tercatat Rp6,91 triliun, melonjak 38,1 persen dibandingkan periode yang sama tahun sebelumnya, seiring ekuitas yang tumbuh 57,8 persen menjadi Rp1,18 triliun dari Rp744 miliar. Akan tetapi rasio utang terhadap EBITDA (ukuran seberapa berat beban utang dibanding laba operasional sebelum penyusutan) melebar dari 2,2 kali menjadi 3,54 kali, dan rasio lancar (kemampuan membayar utang jangka pendek dengan aset lancar) turun dari 1,16 kali menjadi 1,07 kali. Imbal hasil atas ekuitas (ROE) pun menyusut dari 46,5 persen menjadi 23,7 persen.",
+   "Dalam bagian strategi, Anabatic memaparkan dua lini yang digadang jadi penopang pertumbuhan ke depan. Anak usaha KPSG mengembangkan chatbot berbasis kecerdasan buatan bernama ARSI, dengan pendapatan naik dari Rp13,4 miliar pada 9M2025 menjadi Rp24,6 miliar pada 9M2026, dan berencana ekspansi ke Thailand dan Jepang sambil mengklaim bisa memangkas biaya operasional pelanggan hingga 40 persen. Di lini keamanan siber, layanan Security Operations Center milik Anabatic, Defenxor, disebut tumbuh 48,4 persen dibandingkan periode yang sama tahun sebelumnya, ditopang proyeksi kenaikan belanja teknologi informasi empat bank besar RI serta rencana Otoritas Jasa Keuangan membatasi distribusi dividen bank hingga 100 persen laba agar perbankan menyisihkan lebih banyak laba ditahan untuk investasi teknologi.",
+   "Materi ini juga mencantumkan struktur pemegang saham per 31 Oktober 2026: Mega Inti Supra menguasai 29,84 persen saham ATIC, TISI Inc 22,96 persen, Artha Investama Jaya 13,94 persen, Handoko Anindya Tanuadji 8,94 persen, dan Inti Global Resources Indonesia 5,62 persen, sementara saham beredar bebas tercatat 18,71 persen dan sisanya di bawah 5 persen dipegang pihak lain."
+  ],
+  "fotoAdegan": "Technicians monitoring banks of server racks with blinking status lights in a dim data center control room",
+  "takeaway": "Laporan ini netral bagi Anabatic: pendapatan tumbuh dua digit dan ekuitas membesar signifikan, tapi kenaikan itu dibayangi laba bersih yang turun 12,5 persen dan rasio utang terhadap EBITDA yang melebar, sehingga belum bisa dibaca sepihak sebagai sinyal positif maupun negatif menyeluruh. Yang tersentuh adalah marjin laba bersih, yaitu porsi pendapatan yang benar-benar jadi untung, yang menyusut dari 3,91 persen ke 2,91 persen, serta rasio utang terhadap EBITDA yang naik dari 2,2 kali ke 3,54 kali, dua ukuran yang diperhatikan pasar karena menunjukkan beban utang makin berat dibanding kas operasional yang dihasilkan. Pelaku pasar juga akan mencermati realisasi ekspansi ARSI ke Thailand dan Jepang serta pertumbuhan Defenxor, karena perusahaan menyebut dua lini ini sebagai penopang pertumbuhan jangka panjang meski besarannya masih kecil dari total pendapatan. Yang perlu dipantau berikutnya adalah laporan keuangan audit penuh tahun buku 2026 serta perkembangan realisasi dua rencana ekspansi tersebut pada kuartal-kuartal mendatang.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "agrs-jelaskan-lonjakan-transaksi-7-desember-tidak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "AGRS Jelaskan Lonjakan Transaksi 7 Desember: [Tidak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta penjelasan AGRS atas lonjakan volume transaksi 11 kali lipat pada 7 Desember, namun harga saham hanya naik Rp1 menjadi Rp56.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T13:57:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_AGRS_E023A_2d5144e5-8d7e-4fb7-af72-44c80c7639ff-20261209135738.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGRS",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "PT Bank IBK Indonesia Tbk (AGRS) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul lonjakan aktivitas perdagangan sahamnya pada 7 Desember 2026. Volume transaksi melonjak menjadi 34.165.900 saham dengan frekuensi 1.804 kali, dibandingkan hari bursa sebelumnya yang hanya 3.031.500 saham dengan frekuensi 130 kali transaksi. Meski volume naik lebih dari sepuluh kali lipat, harga saham AGRS hanya naik Rp1 atau 1,82 persen, dari Rp55 menjadi Rp56. Lonjakan ini terjadi di tengah Indeks Harga Saham Gabungan yang justru turun 52,69 poin dan indeks sektor keuangan yang turun 9,58 poin pada hari yang sama.",
+   "Menjawab enam pertanyaan standar dari Bursa dalam surat bernomor S-15122/BEI.PP3/12-2026 tanggal 8 Desember 2026, manajemen AGRS yang diwakili Direktur Lee Seongyoon dan Direktur Kepatuhan Alexander Frans Rori menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik, sesuai aturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa I-E. Perusahaan juga mengaku tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham.",
+   "Manajemen menegaskan belum memiliki rencana aksi korporasi yang berdampak pada pencatatan saham dalam tiga bulan mendatang, dan menyatakan pemegang saham utama belum menyampaikan rencana apa pun terkait kepemilikan sahamnya di Perseroan, setelah Corporate Secretary dimintai mengonfirmasi hal tersebut langsung kepada pemegang saham utama."
+  ],
+  "fotoAdegan": "Stock brokers standing near a wall of blurred ticker screens on a busy Jakarta exchange floor, dim ambient lighting.",
+  "takeaway": "Laporan ini netral bagi AGRS karena manajemen menegaskan tidak ada informasi material baru dan tidak ada rencana aksi korporasi dalam tiga bulan mendatang, sementara kenaikan harga yang memicu pertanyaan Bursa sebenarnya sangat kecil, hanya Rp1 atau 1,82 persen. Yang lebih menarik justru volume dan frekuensi transaksi yang melonjak lebih dari sepuluh kali lipat dibanding hari sebelumnya, sebuah ukuran likuiditas saham, yaitu seberapa aktif saham itu diperjualbelikan di pasar. Lonjakan volume tanpa diikuti lonjakan harga yang sepadan biasanya menunjukkan ada pihak yang bertransaksi dalam jumlah besar tanpa mengubah keseimbangan penawaran dan permintaan secara berarti, bukan tanda perubahan fundamental perusahaan. Yang perlu dipantau selanjutnya adalah apakah volume transaksi AGRS kembali ke level normal pada hari-hari perdagangan berikutnya, serta apakah pemegang saham utama akhirnya mengungkapkan rencana terkait kepemilikannya, sebagaimana disinggung dalam jawaban perusahaan kepada Bursa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "hong-kong-jadi-investor-asing-terbesar-kedua-ri",
   "category": "Global",
   "title": "Hong Kong Jadi Investor Asing [Terbesar Kedua] RI",
@@ -29,6 +151,40 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah adalah posisi Hong Kong yang kini jadi penyumbang modal asing terbesar kedua ke Indonesia, dengan nilai investasi US$12,84 miliar sepanjang Januari-September 2026, yakni uang yang ditanam investor Hong Kong untuk membangun usaha atau membeli saham perusahaan di sini, bukan sekadar nilai barang yang diperjualbelikan. Yang paling terdampak adalah pelaku usaha di sektor logam, pengolahan mineral, dan utilitas karena di situ investasi Hong Kong selama ini terkonsentrasi, sementara UMKM berpotensi kena dampak lewat rencana memperluas akses ke pasar Hong Kong dan kawasan Teluk Besar Tiongkok. Arahnya terlihat bergeser dari sekadar jual-beli barang, yang pertumbuhannya cuma 1,63 persen per tahun dalam lima tahun terakhir, ke penanaman modal yang lebih besar nilainya dan mulai menyasar sektor baru seperti energi hijau dan ekonomi digital. Yang akan memastikan apakah pergeseran ini berlanjut adalah data investasi kuartal keempat 2026 dan jumlah pelaku usaha Hong Kong yang benar-benar ikut Trade Expo Indonesia 2027.",
   "imageV": "mxfrifuk"
+ },
+ {
+  "slug": "rupslb-bike-11-desember-tambah-7-kbli-ubah-jadi-holding",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BIKE 11 Desember: [Tambah] 7 KBLI, Ubah Jadi Holding",
+  "deck": "BIKE ajukan tambahan keterbukaan informasi jelang RUPSLB 11 Desember 2026: rencana tambah 7 KBLI baru ubah bisnis dari dagang sepeda jadi holding investasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T12:04:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_49af4f75-b311-47d5-b40a-9ad857d0af26-20261209120415.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "RUPSLB",
+   "KBLI",
+   "perubahan kegiatan usaha"
+  ],
+  "body": [
+   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE), emiten yang sebelumnya bernama PT Sepeda Bersama Indonesia Tbk, menyampaikan perubahan dan tambahan keterbukaan informasi menjelang Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada 11 Desember 2026. Dokumen ini melengkapi keterbukaan sebelumnya soal rencana penambahan 7 klasifikasi baku lapangan usaha (KBLI) baru, yaitu pembangkit tenaga listrik (KBLI 35111), pembangkit-transmisi-distribusi-penjualan listrik terpadu (KBLI 35115), aplikasi e-commerce (KBLI 62191), infrastruktur komputasi dan hosting data center (KBLI 63102), fasilitas lapangan golf (KBLI 93114), kawasan industri (KBLI 68130), dan aktivitas perusahaan induk atau holding (KBLI 64210). Ketujuh KBLI baru ini akan dijadikan kegiatan usaha utama, yang secara langsung mengubah bisnis utama Perseroan dari perdagangan besar sepeda menjadi perusahaan induk investasi.",
+   "Perseroan merinci sejumlah proyek rintisan di balik penambahan KBLI tersebut. Untuk sektor listrik, BIKE berencana menjadi kontraktor utama pembangunan Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Bali berkapasitas 200 MW, melalui rencana pengambilalihan PT Karya Bersinar Indonesia (KBI) yang akan menjalankan proyek itu dalam skema Kerja Sama Operasi bersama Magnus Power, dengan porsi KBI 80 persen dan Magnus Power 20 persen, berdasarkan kontrak pekerjaan dengan PT PLN (Persero). Proyek lain meliputi Data Center Pulomas berkapasitas 10 MW berstandar Tier III, Kawasan Industri Hijau Indramayu seluas 1.300 hektare yang memakai PLTS dan sistem penyimpanan baterai (BESS), serta Mandalika International Golf Course seluas 127,3 hektare. Dari segi waktu, konstruksi PLTGU Bali berjalan 2027 sampai 2029 dengan masa pemeliharaan hingga 2030, Data Center Pulomas beroperasi komersial pada 2029, Kawasan Industri Indramayu pada 2032, dan proyek golf Mandalika juga menargetkan operasi komersial pada 2032.",
+   "Perseroan menegaskan usaha dagang sepeda dengan merek United, Genio, dan Avand tetap dijalankan langsung dan tidak dialihkan ke anak usaha, hanya mengalami penyesuaian bertahap seperti efisiensi rantai pasok dan penambahan lini sepeda listrik. RUPSLB nanti juga akan dimintakan persetujuan untuk memindahkan tempat kedudukan dan alamat kantor pusat Perseroan dari Alam Sutera, Tangerang Selatan, karena Perseroan sudah menjalankan aktivitas operasional di Jalan Prof. Dr. Soepomo, Tebet, Jakarta Selatan. Berdasarkan data pemegang saham per 30 September 2026, PT Penajam Makmur Jaya (PMJ) menguasai 74,90 persen saham BIKE, disusul Sendi 5,89 persen, Nadila Syafira 0,13 persen, dan publik 19,08 persen. PMJ sendiri dikuasai oleh PT Sarjana Sama Indah 80 persen dan PT Kalimantan Sejahtera Indonesia 20 persen, dengan pemilik manfaat akhir Cahyadi yang juga menjabat Direktur PMJ. Sesuai POJK 17/2020, rencana ini wajib mendapat persetujuan RUPS dan studi kelayakan dari penilai independen, yang dalam hal ini disusun oleh KJPP Tobing Panuturi Dan Rekan.",
+   "Ikhtisar keuangan dalam dokumen menunjukkan tekanan yang signifikan. Ekuitas Perseroan turun dari Rp128,6 miliar pada akhir 2024 menjadi Rp84,7 miliar pada akhir 2025, lalu merosot lagi menjadi Rp13,2 miliar per 31 Juli 2026. Perseroan membukukan rugi tahun berjalan Rp24,4 miliar pada 2025, dan rugi itu melebar menjadi Rp71,5 miliar hanya dalam tujuh bulan pertama 2026, dengan beban usaha yang melonjak menjadi Rp56,3 miliar dalam periode itu saja, lebih tinggi dari total beban usaha sepanjang 2025 yang sebesar Rp41,6 miliar."
+  ],
+  "fotoAdegan": "Workers in hard hats and safety vests inspecting steel scaffolding at a power plant construction site, overcast tropical sky",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham BIKE, karena perubahan haluan bisnis besar-besaran ini terjadi di tengah memburuknya kondisi keuangan, bukan dari posisi yang kuat. Ekuitas, yaitu selisih antara total aset dan utang yang jadi bantalan kalau perusahaan merugi, merosot tajam dari Rp84,7 miliar di akhir 2025 menjadi hanya Rp13,2 miliar per Juli 2026, sementara beban usaha dalam tujuh bulan saja sudah melampaui beban usaha setahun penuh 2025. Proyek baru seperti pembangkit listrik, pusat data, kawasan industri, dan lapangan golf semuanya masih tahap rintisan dan baru ditargetkan menghasilkan pendapatan antara 2029 sampai 2032, sehingga tidak ada penopang pendapatan baru dalam waktu dekat untuk menutup kerugian yang sudah terjadi. Yang perlu dipantau adalah hasil RUPSLB pada 11 Desember 2026, karena persetujuan pemegang saham atas perubahan Anggaran Dasar ini jadi syarat sebelum Perseroan bisa mengurus izin sektoral ke Kementerian ESDM, Kementerian Perindustrian, dan otoritas terkait lainnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya PERUBAHAN DAN/ATAU TAMBAHAN KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAM PT BHINEKA INOVASIKETAHANAN ENERGI TBK (“PERSEROAN”)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB membahas penambahan 7 KBLI baru dan perubahan alamat kantor pusat"
+   }
+  ]
  },
  {
   "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",

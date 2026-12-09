@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
+  "category": "Aksi Korporasi",
+  "title": "LPPI: Dana Obligasi Rp996,1 Miliar [Terserap] 100%, Final",
+  "deck": "LPPI melaporkan seluruh dana hasil Obligasi Berkelanjutan IV Tahap IV 2026 senilai Rp996,1 miliar sudah terpakai sesuai rencana, untuk bayar utang dan modal kerja.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LPPI",
+   "obligasi",
+   "penggunaan dana",
+   "Lontar Papyrus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_LPPI_E022_dd9aa352-b95c-4bc8-aabb-e19fade3df6e-20261209141831.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nasa-ke-bursa-satu-dari-7-anak-usaha-hasilkan-pendapatan",
+  "category": "Aksi Korporasi",
+  "title": "NASA ke Bursa: [Satu] dari 7 Anak Usaha Hasilkan Pendapatan",
+  "deck": "Menjawab permintaan penjelasan BEI, NASA mengakui hanya satu anak usaha pengelola hotel yang menghasilkan pendapatan, sementara dana ratusan miliar rupiah masih mengendap di lahan belum produktif.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NASA",
+   "Andalan Perkasa Abadi",
+   "properti",
+   "Penjelasan Bursa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NASA_E023A_f18ee38f-4b89-46e3-aa23-204bf2e4dac9-20261209140039.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ATIC: [Laba Bersih] 9M2026 Turun 12,5% Jadi Rp221 Miliar",
+  "deck": "Materi Public Expose tahunan ATIC ungkap pendapatan 9M2026 naik 17,8% jadi Rp7,6 triliun, tapi laba bersih turun 12,5% akibat beban naik dan leverage melebar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATIC",
+   "Anabatic Technologies",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ATIC_E003_4eab4f0c-4e8b-4ff5-a970-09e3653995e4-20261209135917.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "agrs-jelaskan-lonjakan-transaksi-7-desember-tidak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "AGRS Jelaskan Lonjakan Transaksi 7 Desember: [Tidak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta penjelasan AGRS atas lonjakan volume transaksi 11 kali lipat pada 7 Desember, namun harga saham hanya naik Rp1 menjadi Rp56.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_AGRS_E023A_2d5144e5-8d7e-4fb7-af72-44c80c7639ff-20261209135738.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "hong-kong-jadi-investor-asing-terbesar-kedua-ri",
   "category": "Global",
   "title": "Hong Kong Jadi Investor Asing [Terbesar Kedua] RI",
@@ -21,6 +85,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-integrasi-rantai-pasok-indonesia-hongkong-bahas-penguatan-perdagangan-dan-investasi",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "rupslb-bike-11-desember-tambah-7-kbli-ubah-jadi-holding",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BIKE 11 Desember: [Tambah] 7 KBLI, Ubah Jadi Holding",
+  "deck": "BIKE ajukan tambahan keterbukaan informasi jelang RUPSLB 11 Desember 2026: rencana tambah 7 KBLI baru ubah bisnis dari dagang sepeda jadi holding investasi.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "RUPSLB",
+   "KBLI",
+   "perubahan kegiatan usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_49af4f75-b311-47d5-b40a-9ad857d0af26-20261209120415.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
@@ -6426,86 +6506,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bps.go.id/id/statistics-table",
   "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "penumpang-kereta-api-oktober-naik-jadi-51-24-juta",
-  "category": "Bisnis",
-  "title": "Penumpang Kereta Api Oktober Naik Jadi [51,24 Juta]",
-  "deck": "Jumlah penumpang kereta api naik 5,55% dari September dan 3,88% dari Oktober 2025, mendekati rekor Juli yang capai 52,12 juta orang.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
-  "tags": [
-   "bps",
-   "kereta api",
-   "transportasi",
-   "mobilitas"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "ekspor-oktober-tembus-27-8-miliar-us",
-  "category": "Perdagangan",
-  "title": "Ekspor Oktober Tembus [27,8 Miliar US$]",
-  "deck": "Nilai ekspor Indonesia naik tipis dari bulan sebelumnya, tapi melonjak 15,08% dibanding Oktober tahun lalu",
-  "date": "1 Desember 2026",
-  "image": "assets/img/14-produsen-pangan-ri-teken-mou-ekspor-potensi-us-25-2-juta.jpg",
-  "tags": [
-   "ekspor",
-   "bps",
-   "perdagangan",
-   "ekonomi"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "indonesia-ue-teken-cepa-tarif-ekspor-nol-mulai-2027",
-  "category": "Global",
-  "title": "Indonesia-UE Teken CEPA, Tarif Ekspor [Nol] Mulai 2027",
-  "deck": "Indonesia dan Uni Eropa menandatangani CEPA dan perjanjian investasi pada 21 November, menargetkan tarif ekspor nol untuk sebagian besar produk mulai Januari 2027.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/168-mou-senilai-us-13-2-miliar-diteken-di-tei-ke-41.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "Perdagangan",
-   "Investasi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7262/menko-airlangga-pacu-dunia-usaha-maksimalkan-peluang-ieu-cepa-jadi-manfaat-ekonomi-konkret",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pnm-turunkan-bunga-kredit-perempuan-ke-8-per-tahun",
-  "category": "UMKM",
-  "title": "PNM Turunkan Bunga Kredit Perempuan ke [8%] per Tahun",
-  "deck": "Lewat program KPPS, PNM memangkas bunga pinjaman ultra mikro bagi perempuan prasejahtera menjadi 8 persen per tahun tanpa jaminan, menyusul arahan Presiden Prabowo Subianto.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/pnm-turunkan-bunga-kredit-perempuan-ke-8-per-tahun.jpg",
-  "imageV": "mx49yjr8",
-  "tags": [
-   "PNM",
-   "UMKM",
-   "KPPS",
-   "Pembiayaan Perempuan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481277-lewat-kpps-8-presiden-prabowo-dorong-kemajuan-ekonomi-rakyat"
- },
- {
-  "slug": "avia-beli-tanah-gresik-rp26-75-miliar-dari-afiliasi-pabrik-mortar",
-  "category": "Aksi Korporasi",
-  "title": "AVIA Beli Tanah Gresik Rp26,75 Miliar dari Afiliasi [Pabrik Mortar]",
-  "deck": "AVIA membeli tanah 16.776,95 m2 di Gresik dari PT Wotanindo Industrial Nusantara, perusahaan terafiliasi, seharga Rp26,75 miliar untuk pabrik mortar baru.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AVIA",
-   "transaksi afiliasi",
-   "akuisisi tanah",
-   "Gresik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AVIA_E025A_752d0c70-f819-489c-9bb7-ae6db9b28430-20261201121336.pdf",
-  "sourceLabel": "IDX"
  }
 ];

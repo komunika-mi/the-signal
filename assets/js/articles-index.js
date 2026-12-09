@@ -5,6 +5,75 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
+  "category": "Global",
+  "title": "I-EU CEPA Disahkan Lewat [Perpres], Kejar Tenggat GSP 2027",
+  "deck": "Pemerintah dan DPR sepakat meratifikasi I-EU CEPA lewat Peraturan Presiden, mengejar tenggat sebelum fasilitas bebas tarif GSP Uni Eropa berakhir awal 2027.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027.jpg",
+  "imageV": "mxgax4hw",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "Kementerian Perdagangan",
+   "GSP"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-akan-disahkan-melalui-peraturan-presiden",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "lpdb-koperasi-sabet-dua-penghargaan-digital-2026",
+  "category": "UMKM",
+  "title": "LPDB Koperasi Sabet [Dua] Penghargaan Digital 2026",
+  "deck": "LPDB Koperasi dan Direktur Utamanya Krisdianto meraih dua penghargaan TOP Digital Awards 2026 atas implementasi digital dalam layanan dana bergulir koperasi.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/lpdb-koperasi-sabet-dua-penghargaan-digital-2026.jpg",
+  "imageV": "mxgax53f",
+  "tags": [
+   "LPDB Koperasi",
+   "TOP Digital Awards",
+   "transformasi digital",
+   "KDKMP"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482844-transformasi-digital-didorong-untuk-permudah-akses-layanan-koperasi"
+ },
+ {
+  "slug": "paradoks-pangan-produsen-lokal-tak-ikut-untung",
+  "category": "Makroekonomi",
+  "title": "Paradoks Pangan: Produsen Lokal Tak Ikut [Untung]",
+  "deck": "Forum Katadata Green Strategic Dialogue menyoroti daerah penghasil pangan yang belum menikmati nilai tambah karena rantai distribusi panjang dan pengolahan terpusat di luar wilayah.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/paradoks-pangan-produsen-lokal-tak-ikut-untung.jpg",
+  "imageV": "mxgax5jf",
+  "tags": [
+   "pangan",
+   "ekonomi daerah",
+   "ketahanan pangan",
+   "WRI Indonesia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482837-transformasi-ekonomi-pangan-perkuat-nilai-tambah-dan-ekonomi-lokal"
+ },
+ {
+  "slug": "presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo: Komitmen Investasi RI [Tembus] US$285 Miliar",
+  "deck": "Presiden Prabowo menyebut Indonesia mengumpulkan komitmen investasi US$285 miliar dalam tiga pekan dari KTT APEC Shenzhen dan New Asia Forum di Bali.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar.jpg",
+  "imageV": "mxgax5z8",
+  "tags": [
+   "komitmen investasi",
+   "New Asia Forum",
+   "hilirisasi nikel",
+   "Danantara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482842-prabowo-sebut-ri-kantongi-komitmen-investasi-usd-285-miliar-dalam-tiga-pekan"
+ },
+ {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
   "category": "Aksi Korporasi",
   "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
@@ -19,6 +88,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda",
+  "category": "BUMN",
+  "title": "Water Taxi Bali [Rampung] FS, DPR Ingatkan Sinergi Moda",
+  "deck": "Studi kelayakan water taxi Bandara Ngurah Rai-Canggu rampung digarap ASDP, DPR minta proyek ini selaras dengan rencana trem dan tarifnya tetap terjangkau warga.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda.jpg",
+  "imageV": "mxgax6fw",
+  "tags": [
+   "water taxi",
+   "ASDP",
+   "Bali",
+   "DPR"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482830-soal-water-taxi-bali-dpr-ingatkan-sinergi-moda-transportasi-dan-kearifan-lokal"
  },
  {
   "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
@@ -83,6 +169,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E019_1c45053b-b813-4d7e-b7b1-3afda848d4a9-20261209203645.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026",
+  "category": "BUMN",
+  "title": "Dirut PNM Kindaris Raih [Penghargaan] CNBC Awards 2026",
+  "deck": "Direktur Utama PNM, Kindaris, meraih penghargaan Outstanding Leadership in Inclusive Financing di CNBC Indonesia Awards 2026 atas kontribusinya memperluas pembiayaan inklusif.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026.jpg",
+  "imageV": "mxgax6wn",
+  "tags": [
+   "PNM",
+   "CNBC Awards 2026",
+   "Kindaris",
+   "Pembiayaan Inklusif"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482815-dirut-pnm-kindaris-raih-penghargaan-outstanding-leadership-di-cnbc-awards-2026"
  },
  {
   "slug": "public-expose-ibfn-laba-rp7-8-miliar-ekuitas-negatif-rp766-m",
@@ -6418,104 +6521,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "inflasi-tahunan-november-melandai-ke-3-01-persen",
-  "category": "Makroekonomi",
-  "title": "Inflasi Tahunan November [Melandai] ke 3,01 Persen",
-  "deck": "Inflasi tahunan turun ke 3,01 persen pada November 2026, dari 3,23 persen bulan sebelumnya, didorong turunnya harga pangan bergejolak dan harga emas global.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
-  "tags": [
-   "Inflasi",
-   "Bank Indonesia",
-   "IHK",
-   "Harga Pangan"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "real-masuk-bisnis-ai-soft-launching-repowerhub-ai-lewat-rgst",
-  "category": "Aksi Korporasi",
-  "title": "REAL Masuk Bisnis AI: [Soft Launching] Repowerhub.AI Lewat RGST",
-  "deck": "Lewat anak usaha RGST, REAL memperkenalkan platform Repowerhub.AI di Jakarta sebagai langkah awal masuk ke industri kecerdasan buatan dan data center.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "REAL",
-   "Repowerhub.AI",
-   "kecerdasan buatan",
-   "data center"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_REAL_E019_67bdf4aa-48d5-42be-a5d5-5dc9d631de96-20261201220041.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "beasiswa-s2-karyawan-jasa-marga-diganjar-penghargaan-ui",
-  "category": "BUMN",
-  "title": "Beasiswa S2 Karyawan, Jasa Marga Diganjar [Penghargaan] UI",
-  "deck": "Jasa Marga diapresiasi Universitas Indonesia atas program beasiswa magister bagi karyawan; 48 pegawai telah mengikuti program itu hingga November 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/beasiswa-s2-karyawan-jasa-marga-diganjar-penghargaan-ui.jpg",
-  "imageV": "mx4wfz0b",
-  "tags": [
-   "Jasa Marga",
-   "Universitas Indonesia",
-   "Beasiswa",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481394-jasa-marga-investasikan-pendidikan-s2-demi-transformasi-sdm-perusahaan"
- },
- {
-  "slug": "kppu-ingatkan-risiko-monopoli-dalam-rencana-bank-multi-lisensi",
-  "category": "Perbankan",
-  "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
-  "deck": "KPPU mengingatkan rencana penerapan bank berlisensi ganda (universal banking) berisiko memicu konsentrasi pasar, penguasaan data berlebih, dan hambatan bagi pesaing baru.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/brankas-bank.jpg",
-  "tags": [
-   "KPPU",
-   "universal banking",
-   "persaingan usaha",
-   "LPS"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-soroti-risiko-konsentrasi-pasar-dalam-implementasi-universal-banking",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-dalami-beauty-contest-di-kasus-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "KPPU Dalami [Beauty Contest] di Kasus Pasar Ciparay",
-  "deck": "KPPU memeriksa ahli dari LKPP soal mekanisme beauty contest dalam perkara dugaan pelanggaran persaingan usaha pada proyek revitalisasi Pasar Ciparay, Kabupaten Bandung.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/kppu-dalami-beauty-contest-di-kasus-pasar-ciparay.jpg",
-  "imageV": "mx4r0vvz",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "Persaingan Usaha",
-   "LKPP"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-mekanisme-beauty-contest-dalam-perkara-revitalisasi-pasar-ciparay-hadirkan-ahli-lkpp",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "laporan-keuangan-pray-semester-i-2026-laba-bersih-turun-32",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan PRAY Semester I 2026: [Laba Bersih] Turun 32%",
-  "deck": "Laba bersih PRAY turun 32 persen menjadi Rp55,92 miliar pada semester I 2026 meski pendapatan naik 30 persen, akibat lonjakan beban pajak.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRAY",
-   "laporan keuangan",
-   "rumah sakit",
-   "laba bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-d49cadf3-6946-4a84-bd30-a23a334bc0aa-1/FinancialStatement-2026-II-PRAY.pdf",
-  "sourceLabel": "IDX"
  }
 ];

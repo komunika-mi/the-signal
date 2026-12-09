@@ -3,6 +3,114 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
+  "category": "Global",
+  "title": "I-EU CEPA Disahkan Lewat [Perpres], Kejar Tenggat GSP 2027",
+  "deck": "Pemerintah dan DPR sepakat meratifikasi I-EU CEPA lewat Peraturan Presiden, mengejar tenggat sebelum fasilitas bebas tarif GSP Uni Eropa berakhir awal 2027.",
+  "image": "assets/img/i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T15:41:04.619Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-akan-disahkan-melalui-peraturan-presiden",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "Kementerian Perdagangan",
+   "GSP"
+  ],
+  "body": [
+   "Pemerintah dan DPR RI sepakat meratifikasi Persetujuan Kemitraan Ekonomi Komprehensif Indonesia-Uni Eropa (I-EU CEPA) melalui Peraturan Presiden. Keputusan ini mengemuka dalam rapat kerja Menteri Perdagangan Budi Santoso dengan Komisi VI DPR RI di Jakarta, Rabu, 9 Desember 2026. Jalur Perpres dipilih di tengah tenggat yang mendesak, karena fasilitas keringanan tarif sepihak dari Uni Eropa untuk Indonesia akan berakhir 1 Januari 2027.",
+   "Uni Eropa merupakan pasar besar dengan 27 negara anggota dan sekitar 450 juta konsumen, namun ekspor Indonesia ke sana masih menumpuk di tiga negara, yaitu Belanda, Italia, dan Jerman, yang menyerap 57 persen dari total ekspor Indonesia ke Uni Eropa pada 2025. Kemendag menyebut masih ada peluang di 24 negara anggota lain, antara lain Polandia dengan potensi ekspor sekitar US$1,5 miliar, serta Swedia, Denmark, Ceko, Austria, Irlandia, Rumania, dan Finlandia. Total perdagangan barang Indonesia-Uni Eropa pada 2025 tercatat US$31,65 miliar, tumbuh 4,12 persen dari tahun sebelumnya, dengan Indonesia mencatat surplus US$7,15 miliar. Di sisi jasa, nilainya US$10,46 miliar, naik 11,16 persen, tetapi Indonesia masih mengalami defisit US$2,68 miliar.",
+   "Dalam perjanjian ini, Uni Eropa berkomitmen menghapus tarif pada 98,35 persen pos tarif atau 9.593 pos. Begitu perjanjian berlaku, 90,42 persen pos tarif itu langsung bertarif nol persen, meliputi 96,31 persen nilai ekspor Indonesia ke Uni Eropa. Sisanya, 7,92 persen pos tarif dihapus bertahap dalam 3 sampai 15 tahun, dan 44 pos tarif lain mendapat tarif preferensi dengan batas kuota tertentu. Produk yang langsung bebas tarif antara lain minyak kelapa sawit dan turunannya, karet, tekstil dan pakaian jadi, alas kaki, serta kopi, sementara kakao, kayu, makanan olahan, dan perikanan masuk kategori produk potensial.",
+   "Perjanjian ini juga melindungi 72 produk indikasi geografis Indonesia, seperti kopi, rempah, beras, buah, gula, garam, dan madu, dari peniruan nama di pasar Uni Eropa. Kemendag menyebut kerja sama di sektor jasa, investasi, dan perdagangan digital membuka peluang bagi industri farmasi, kendaraan dan baterai listrik, elektronik, serta energi terbarukan, dengan proyeksi tambahan investasi ke Indonesia sebesar US$121,81 juta.",
+   "Wakil Ketua Komisi VI DPR RI, Nurdin Halid, meminta pemerintah memastikan kesiapan dalam mengoptimalkan manfaat perjanjian ini, termasuk penguatan kapasitas produksi, produktivitas, pembiayaan, dan pemenuhan standar internasional agar industri nasional makin kompetitif. Ia juga meminta liberalisasi perdagangan tetap melindungi industri domestik sekaligus memberi manfaat nyata bagi UMKM, koperasi, petani, dan pelaku usaha daerah lewat kemudahan akses pembiayaan, sertifikasi, dan fasilitas ekspor."
+  ],
+  "fotoAdegan": "Dock workers loading pallets of rubber and palm oil products onto a cargo ship at a busy Indonesian export terminal, midday light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/JDQevJMW0zntMlKuikbs3k2MyWv2g6H89Jm5DfxZ.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah di sini bukan isi perjanjian I-EU CEPA, melainkan jalur pengesahannya: pemerintah dan DPR sepakat meratifikasi lewat Peraturan Presiden, bukan lewat undang-undang yang biasanya butuh proses lebih panjang di DPR. Pilihan ini kemungkinan terkait tenggat yang mendesak, sebab keringanan tarif sepihak dari Uni Eropa untuk Indonesia akan berakhir 1 Januari 2027, kurang dari sebulan setelah rapat ini digelar. Yang langsung kena dampak adalah eksportir sawit, karet, tekstil, alas kaki, dan kopi yang sekarang masih menikmati keringanan tarif lama, serta UMKM dan petani komoditas seperti kopi dan rempah yang produknya dilindungi dari peniruan nama di pasar Eropa. Ada dua arah yang mungkin terjadi dari sini: jika Perpres ini rampung dan berlaku sebelum awal Januari, eksportir bisa langsung beralih dari fasilitas lama ke tarif preferensi CEPA tanpa jeda, tetapi jika prosesnya molor, akan muncul celah waktu di mana sejumlah produk ekspor kehilangan keringanan tarif sebelum fasilitas baru berjalan. Yang perlu dipantau adalah kapan tepatnya Perpres ini diteken dan diundangkan, karena sisa waktu sampai akhir Desember 2026 sangat sempit.",
+  "imageV": "mxgax4hw"
+ },
+ {
+  "slug": "lpdb-koperasi-sabet-dua-penghargaan-digital-2026",
+  "category": "UMKM",
+  "title": "LPDB Koperasi Sabet [Dua] Penghargaan Digital 2026",
+  "deck": "LPDB Koperasi dan Direktur Utamanya Krisdianto meraih dua penghargaan TOP Digital Awards 2026 atas implementasi digital dalam layanan dana bergulir koperasi.",
+  "image": "assets/img/lpdb-koperasi-sabet-dua-penghargaan-digital-2026.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T22:34:36+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482844-transformasi-digital-didorong-untuk-permudah-akses-layanan-koperasi",
+  "tags": [
+   "LPDB Koperasi",
+   "TOP Digital Awards",
+   "transformasi digital",
+   "KDKMP"
+  ],
+  "body": [
+   "Lembaga Pengelola Dana Bergulir Koperasi, lembaga pembiayaan milik pemerintah yang menyalurkan pinjaman bergulir ke gerakan koperasi, meraih dua penghargaan sekaligus dalam ajang TOP Digital Awards 2026. Lembaga ini mendapat predikat bintang lima untuk kategori implementasi digital, sementara Direktur Utama LPDB Koperasi Krisdianto secara pribadi dianugerahi penghargaan TOP Leader on Digital Implementation 2026. Ajang ini diselenggarakan oleh Majalah ItWorks, bagian dari grup TOP Business.",
+   "Penghargaan diserahkan dalam malam puncak di Dian Ballroom, Raffles Hotel Jakarta, pada Senin, 7 Desember 2026. Proses penjurian sendiri sudah berlangsung lebih awal, yakni wawancara langsung di kantor LPDB Koperasi pada 20 November 2026, di mana lembaga ini memaparkan sejumlah inovasi teknologi informasi yang dijalankannya. Krisdianto menyampaikan terima kasih kepada Menteri Koperasi dan Wakil Menteri Koperasi serta jajaran dewan juri ajang tersebut.",
+   "Krisdianto menegaskan bahwa ukuran keberhasilan digitalisasi bukan pada kecanggihan sistem, melainkan pada manfaat yang terasa langsung, yaitu layanan yang lebih mudah, proses yang lebih cepat, dan tata kelola organisasi yang lebih transparan. Ia menyebut penguatan sistem digital ini diarahkan untuk mengoptimalkan penyaluran dana bergulir bagi koperasi sektor riil dan Koperasi Desa/Kelurahan Merah Putih, program koperasi desa yang menjadi prioritas pemerintah saat ini."
+  ],
+  "fotoAdegan": "Cooperative members queuing at a small village cooperative office counter to submit loan paperwork, folders stacked, morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b1973beb3802-lpdb-koperasi-borong-dua-penghargaan-bergengsi-di-ajang-top-digital-awards-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru soal pengakuan, LPDB Koperasi dan direkturnya mendapat predikat bintang lima serta gelar pemimpin digital dari penyelenggara independen, bukan peluncuran sistem atau aturan layanan baru. Yang kena dampaknya adalah koperasi sektor riil dan Koperasi Desa/Kelurahan Merah Putih yang mengajukan pembiayaan dana bergulir ke LPDB, karena lembaga ini menyebut digitalisasi diarahkan untuk mempercepat proses pengajuan mereka. Berita ini belum menyebut sistem digital apa saja yang dinilai juri, berapa dana bergulir yang sudah tersalur lewat kanal digital, atau target layanan ke depan, sehingga belum bisa dibaca apakah penghargaan ini mencerminkan perbaikan yang sudah dirasakan koperasi atau baru klaim di atas kertas. Yang perlu dipantau adalah laporan kinerja LPDB Koperasi untuk tahun 2026 atau data realisasi dana bergulir ke Koperasi Desa/Kelurahan Merah Putih, karena dari situ baru terlihat apakah transformasi digital yang diklaim benar-benar memangkas waktu proses pembiayaan di lapangan.",
+  "imageV": "mxgax53f"
+ },
+ {
+  "slug": "paradoks-pangan-produsen-lokal-tak-ikut-untung",
+  "category": "Makroekonomi",
+  "title": "Paradoks Pangan: Produsen Lokal Tak Ikut [Untung]",
+  "deck": "Forum Katadata Green Strategic Dialogue menyoroti daerah penghasil pangan yang belum menikmati nilai tambah karena rantai distribusi panjang dan pengolahan terpusat di luar wilayah.",
+  "image": "assets/img/paradoks-pangan-produsen-lokal-tak-ikut-untung.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T22:33:37+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482837-transformasi-ekonomi-pangan-perkuat-nilai-tambah-dan-ekonomi-lokal",
+  "tags": [
+   "pangan",
+   "ekonomi daerah",
+   "ketahanan pangan",
+   "WRI Indonesia"
+  ],
+  "body": [
+   "Sebuah forum diskusi di Jakarta, Rabu (9/12/2026), mengangkat apa yang disebut 'Paradoks Pangan Indonesia': daerah yang menghasilkan bahan pangan justru belum ikut menikmati nilai ekonomi dari komoditas yang mereka produksi sendiri. Isu ini penting karena menyangkut langsung kesejahteraan warga di sentra produksi pangan, bukan hanya statistik produksi nasional.",
+   "Dalam forum Katadata Green Strategic Dialogue itu, Senior Lead Economics Policy and Governance WRI Indonesia, Mercyta Glorya, menjelaskan bahwa rantai perdagangan yang panjang dan pusat pengolahan yang berlokasi di luar daerah membuat nilai tambah justru mengalir ke tempat lain. Contoh yang ia sebut adalah Lebak, yang memproduksi gabah tetapi warganya tetap harus membeli beras dari daerah lain, sehingga harga barang di tingkat konsumen ikut terkerek naik. Kondisi ini diperberat oleh perubahan iklim yang mengancam hasil panen dan memicu perubahan tata guna lahan yang berisiko merusak ekosistem.",
+   "Menanggapi hal itu, Country Director WRI Indonesia, Nirarta Samadhi, mengusulkan pendekatan yang disebut New Food Economy, yakni memposisikan pangan sebagai penggerak transformasi ekonomi daerah yang melibatkan pemerintah, pelaku usaha, dan masyarakat sekaligus. Guru Besar IPB University, Prof. Damayanti Buchori, menambahkan pentingnya agroekologi serta diversifikasi pangan yang memanfaatkan kearifan lokal dan pengetahuan masyarakat adat.",
+   "Dari sisi pemerintah, Wakil Menteri Koordinator Bidang Pangan, Hanif Faisol Nurofiq, menegaskan perlunya koordinasi lintas kementerian agar target ketahanan pangan nasional selaras dengan potensi tiap daerah, termasuk mengacu pada target yang tercantum dalam Rencana Pembangunan Jangka Menengah Nasional. Forum tersebut juga menyoroti pentingnya akses pembiayaan yang lebih adaptif terhadap risiko iklim, khususnya bagi kelompok nelayan dan pelaku usaha mikro dan kecil."
+  ],
+  "fotoAdegan": "Workers sorting freshly harvested paddy grain into sacks at a small rural rice mill, morning light, Indonesian countryside",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b196e008ff78-sektor-pangan-di-indonesia-perlu-bertransformasi-dari-sekadar-pemenuhan-produksi-menuju-penguatan-ekonomi-daerah-berbasis-kearifan-lokal_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Forum ini belum menghasilkan aturan baru, ia baru menandai masalahnya: daerah penghasil pangan, misalnya Lebak yang memproduksi gabah, justru harus membeli beras jadi dari luar daerah karena pabrik pengolahannya berada di tempat lain, sehingga harga di tingkat warga ikut naik. Yang terdampak langsung adalah petani dan warga di daerah produsen pangan, juga nelayan dan pelaku usaha kecil yang disebut perlu akses pembiayaan yang lebih tahan terhadap risiko cuaca ekstrem. Gagasan 'ekonomi pangan baru' dan janji koordinasi antar kementerian, termasuk mengacu ke rencana kerja pemerintah lima tahunan, masih berupa arah besar, belum disertai aturan turunan, target angka, atau tenggat waktu yang jelas. Yang masih harus ditunggu adalah langkah konkret dari Kementerian Koordinator Bidang Pangan yang menerjemahkan janji koordinasi itu menjadi program dan anggaran yang bisa diperiksa publik.",
+  "imageV": "mxgax5jf"
+ },
+ {
+  "slug": "presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo: Komitmen Investasi RI [Tembus] US$285 Miliar",
+  "deck": "Presiden Prabowo menyebut Indonesia mengumpulkan komitmen investasi US$285 miliar dalam tiga pekan dari KTT APEC Shenzhen dan New Asia Forum di Bali.",
+  "image": "assets/img/presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T22:25:02+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482842-prabowo-sebut-ri-kantongi-komitmen-investasi-usd-285-miliar-dalam-tiga-pekan",
+  "tags": [
+   "komitmen investasi",
+   "New Asia Forum",
+   "hilirisasi nikel",
+   "Danantara"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto menyebut Indonesia mengumpulkan komitmen investasi senilai US$285 miliar, hampir mencapai US$300 miliar, hanya dalam tiga pekan terakhir. Ia menyebut pencapaian itu sebagai rekor baru yang belum pernah terjadi sepanjang sejarah Republik Indonesia. Pengumuman ini penting karena menyangkut kepercayaan investor global terhadap Indonesia, di tengah upaya pemerintah memperkuat posisi negara sebagai tujuan investasi dunia.",
+   "Komitmen investasi tersebut berasal dari dua forum internasional, yaitu KTT APEC di Shenzhen, Tiongkok, dan New Asia Forum di Bali. New Asia Forum tercatat sebagai penyumbang terbesar dengan komitmen rencana investasi proyek di Indonesia senilai US$194 miliar, jauh melampaui perkiraan awal panitia yang hanya memperkirakan US$30 miliar. Jumlah peserta forum itu juga melonjak dari target awal 2.000 undangan menjadi sekitar 4.000 orang, termasuk investor besar dan pengelola dana investasi dari berbagai negara.",
+   "Presiden Prabowo menyampaikan capaian ini saat meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, serta meletakkan batu pertama pembangunan smelter nikel bertipe High Pressure Acid Leaching (HPAL) di Halmahera, Maluku Utara, Rabu (9/12/2026). Kedua proyek tersebut merupakan hasil kerja sama konsorsium PT ANTAM, Indonesia Battery Corporation, dan CATL, bagian dari agenda hilirisasi nikel untuk mendukung industri baterai kendaraan listrik dalam negeri."
+  ],
+  "fotoAdegan": "Workers in blue uniforms inspecting rows of electric vehicle battery packs on a factory assembly line, bright industrial lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b19722eea2de-prabowo-sebut-ri-kantongi-komitmen-investasi-usd-285-miliar-dalam-tiga-pekan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah akumulasi komitmen investasi sebesar US$285 miliar dalam tiga pekan, dengan US$194 miliar di antaranya berasal dari New Asia Forum di Bali saja, jauh di atas perkiraan awal panitia yang hanya US$30 miliar. Yang langsung terdampak adalah konsorsium ANTAM, Indonesia Battery Corporation, dan CATL lewat dua proyek fisik yang menyertai pengumuman ini, yaitu pabrik baterai kendaraan listrik di Karawang yang sudah diresmikan dan smelter nikel HPAL di Halmahera yang baru memulai pembangunan, serta investor dan pengelola dana yang hadir dalam forum tersebut. Sebagian komitmen ini sudah terlihat bergerak ke tahap konstruksi nyata, tapi angka total US$285 miliar sendiri masih berstatus janji dari forum investasi, dan pengalaman forum semacam ini di berbagai negara menunjukkan tidak semua komitmen berubah jadi dana yang benar-benar masuk dan terpakai. Yang akan memastikan ke mana arah ini bergerak adalah data realisasi investasi dari Kementerian Investasi atau BKPM pada kuartal-kuartal berikutnya, serta progres fisik smelter HPAL Halmahera yang baru diletakkan batu pertamanya.",
+  "imageV": "mxgax5z8"
+ },
+ {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
   "category": "Aksi Korporasi",
   "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
@@ -45,6 +153,33 @@ var ARTICLES = [
    }
   ],
   "diperbarui": "2026-12-09T21:52:20"
+ },
+ {
+  "slug": "water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda",
+  "category": "BUMN",
+  "title": "Water Taxi Bali [Rampung] FS, DPR Ingatkan Sinergi Moda",
+  "deck": "Studi kelayakan water taxi Bandara Ngurah Rai-Canggu rampung digarap ASDP, DPR minta proyek ini selaras dengan rencana trem dan tarifnya tetap terjangkau warga.",
+  "image": "assets/img/water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T21:45:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482830-soal-water-taxi-bali-dpr-ingatkan-sinergi-moda-transportasi-dan-kearifan-lokal",
+  "tags": [
+   "water taxi",
+   "ASDP",
+   "Bali",
+   "DPR"
+  ],
+  "body": [
+   "PT ASDP Indonesia Ferry memastikan studi kelayakan proyek water taxi di Bali sudah selesai, mencakup kajian teknis, rute, dan model operasionalnya. Rute awal yang disiapkan menghubungkan Bandara I Gusti Ngurah Rai dengan kawasan Canggu atau Berawa, dua titik yang selama ini kerap macet lewat jalur darat. Realisasinya kini tinggal menunggu keputusan resmi dari pemerintah.",
+   "Direktur Utama ASDP Heru Widodo menyampaikan kabar ini dalam konferensi pers di Kementerian Perhubungan, Rabu (9/12/2026). Studi tersebut disusun bersama PT Angkasa Pura Indonesia, dua perusahaan yang menguasai akses bandara dan pelabuhan di Bali. Jika terealisasi, waktu tempuh dari bandara ke Canggu yang biasanya satu hingga dua jam lewat darat diperkirakan bisa dipangkas menjadi hanya 20 sampai 30 menit lewat jalur air.",
+   "Anggota Komisi V DPR RI dari Fraksi PDI Perjuangan, Sofwan Dedy Ardyanto, menyambut baik langkah ini. Ia menyebut proyek water taxi adalah tindak lanjut dari rekomendasi Komisi V saat kunjungan kerja ke Bali awal tahun ini, yang kini ditindaklanjuti pemerintah lewat studi ASDP.",
+   "Meski mendukung, Sofwan Dedy mengingatkan agar water taxi tidak tumpang tindih dengan rencana pembangunan trem yang akan dikelola PT KAI dan pemerintah daerah Bali. Ia juga menekankan agar tarifnya terjangkau bagi masyarakat umum, bukan hanya layanan eksklusif bagi wisatawan."
+  ],
+  "fotoAdegan": "Small motorized passenger boats moored along a quiet tropical canal near a Bali beach, morning light, palm trees in background",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b1967d77e138-ilustrasi-water-taxi-bali_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah status proyek: studi kelayakan water taxi Bandara Ngurah Rai-Canggu sudah selesai digarap ASDP bersama Angkasa Pura Indonesia, lengkap dengan rute dan rencana memangkas waktu tempuh dari satu-dua jam jadi 20-30 menit, sehingga tinggal menunggu persetujuan resmi pemerintah. Yang terdampak langsung adalah warga dan pekerja di jalur Canggu-Berawa yang selama ini terjebak kemacetan ke bandara, serta operator transportasi darat yang melayani rute serupa. Dorongan dari Komisi V DPR menunjukkan proyek ini bergerak dari sekadar wacana menuju tahap yang punya tekanan politik untuk segera diputuskan, tapi dua syarat yang mereka ajukan, yakni keselarasan dengan rencana trem KAI dan tarif yang terjangkau bagi warga lokal, belum punya jawaban konkret di berita ini. Yang akan menentukan apakah water taxi ini jadi transportasi publik harian atau sekadar layanan premium wisatawan adalah keputusan resmi pemerintah soal skema operasional dan tarifnya, yang belum disebutkan tenggat waktunya.",
+  "imageV": "mxgax6fw"
  },
  {
   "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
@@ -161,6 +296,33 @@ var ARTICLES = [
     "acara": "Tanggal efektif pengakhiran Term Sheet pengambilalihan GPM"
    }
   ]
+ },
+ {
+  "slug": "dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026",
+  "category": "BUMN",
+  "title": "Dirut PNM Kindaris Raih [Penghargaan] CNBC Awards 2026",
+  "deck": "Direktur Utama PNM, Kindaris, meraih penghargaan Outstanding Leadership in Inclusive Financing di CNBC Indonesia Awards 2026 atas kontribusinya memperluas pembiayaan inklusif.",
+  "image": "assets/img/dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T20:36:18+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482815-dirut-pnm-kindaris-raih-penghargaan-outstanding-leadership-di-cnbc-awards-2026",
+  "tags": [
+   "PNM",
+   "CNBC Awards 2026",
+   "Kindaris",
+   "Pembiayaan Inklusif"
+  ],
+  "body": [
+   "Kindaris, Direktur Utama PT Permodalan Nasional Madani (PNM), dianugerahi penghargaan Outstanding Leadership in Inclusive Financing dalam CNBC Indonesia Awards 2026. Penghargaan ini diberikan atas kepemimpinannya dalam mendorong perluasan akses pembiayaan bagi pelaku usaha skala ultra mikro di Indonesia.",
+   "Penilaian terhadap Kindaris mempertimbangkan pengalamannya lebih dari dua puluh tahun membangun PNM, sejak bergabung sebagai Account Officer pada 2000. Ia kemudian memimpin cabang di Pekanbaru dan Bandung, menjabat Direktur Bisnis pada 2021, lalu Direktur Kepatuhan dan Manajemen Risiko pada 2022 hingga 2025, sebelum kembali ke posisi Direktur Bisnis dan akhirnya ditunjuk sebagai Direktur Utama pada Mei 2026.",
+   "Rekam jejak di tiga bidang berbeda, bisnis, kepatuhan, dan manajemen risiko, dinilai menjadi modal utama dalam memimpin perusahaan yang kini mempekerjakan lebih dari 70 ribu orang dan melayani pengusaha ultra mikro di berbagai wilayah Indonesia. Seiring skala operasional yang besar itu, PNM memperbarui Pedoman Tata Kelola Perusahaan pada November 2026 agar sejalan dengan aturan terkini, dengan lima prinsip utama yaitu transparansi, akuntabilitas, pertanggungjawaban, kemandirian, dan kewajaran.",
+   "Kindaris menyebut penguatan tata kelola dan manajemen risiko sebagai fondasi penting agar pertumbuhan pembiayaan inklusif bisa berlanjut secara berkelanjutan, bukan sekadar mengejar perluasan jumlah nasabah."
+  ],
+  "fotoAdegan": "A small vendor arranging goods at a traditional market stall while a field credit officer reviews a notebook nearby, early morning light.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b1957f3c3302-dirut-pnm-kindaris-raih-penghargaan-outstanding-leadership-di-cnbc-awards-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah PNM memperbarui Pedoman Tata Kelola Perusahaan pada November 2026, dengan lima prinsip yaitu keterbukaan informasi, kejelasan tanggung jawab, kehati-hatian, kemandirian dari campur tangan, dan keadilan antar pihak. Yang terkena dampak langsung adalah lebih dari 70 ribu pekerja PNM dan pengusaha ultra mikro di berbagai daerah yang mengandalkan perusahaan ini untuk modal usaha. Pembaruan aturan ini muncul bersamaan dengan pergantian pucuk pimpinan dan penghargaan yang menyoroti gaya kepemimpinan yang menyeimbangkan pertumbuhan bisnis dengan kehati-hatian, sehingga arahnya terlihat ke penguatan kontrol internal sambil tetap memperluas pembiayaan, bukan memilih salah satu di antaranya. Yang akan memastikan arah ini adalah bagaimana isi pedoman tersebut diterapkan di lapangan dan apakah kualitas portofolio pembiayaan ultra mikro PNM tetap terjaga pada laporan berikutnya, karena detail itu belum diungkap dalam pengumuman ini.",
+  "imageV": "mxgax6wn"
  },
  {
   "slug": "public-expose-ibfn-laba-rp7-8-miliar-ekuitas-negatif-rp766-m",
@@ -675,7 +837,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah fokus pemerintah bergeser dari negosiasi tarif ke penyelarasan aturan teknis, karena tarif untuk 98,41 persen pos impor Uni Eropa dari Indonesia dan 97,75 persen sebaliknya sudah disepakati nol atau rendah. Sertifikasi halal, yang sebelumnya jadi salah satu penghambat nontarif, ditahap pemberlakuannya sampai Oktober 2028, dan syarat pemeriksaan sebelum pengiriman sudah dihapus. Pihak yang langsung terdampak adalah eksportir sawit, kopi, tekstil, alas kaki, perikanan, dan furnitur yang mendapat tarif nol persen, serta pelaku usaha yang masih harus menyesuaikan standar nasional dengan mitra Eropa. Arahnya menunjukkan pemerintah ingin perjanjian ini berjalan efektif sejak hari pertama pemberlakuan sementara yang ditargetkan Januari 2027, bukan sekadar simbolis seperti penandatanganan di Brussel bulan lalu. Yang akan memastikan arah ini adalah apakah kesepakatan saling pengakuan uji dan sertifikat antara BSN/KAN dengan lembaga standar Jerman dan Uni Eropa benar-benar selesai sebelum Januari 2027, karena itu yang menentukan apakah pelaku usaha bisa memanfaatkan tarif nol persen tanpa terhambat syarat teknis baru.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang",

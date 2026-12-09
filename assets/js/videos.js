@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Td_zd7xqs0Q",
+  "title": "INDEF: Dibutuhkan Stimulus untuk Dunia Usaha",
+  "category": "Makroekonomi",
+  "program": "IBF",
+  "summary": "INDEF menilai dunia usaha masih memerlukan stimulus tambahan di tengah alokasi anggaran Rp883,37 miliar untuk subsidi tarif dan angkutan gratis Nataru 2026/2027 yang diproyeksikan dipakai 127,78 juta pemudik.",
+  "takeaway": "Masukan INDEF ini penting bagi pembaca yang ingin memahami arah kebijakan stimulus ekonomi pemerintah menjelang akhir tahun.",
+  "terbit": "2026-12-09T15:26:20+00:00"
+ },
+ {
+  "id": "606CNHPCSZE",
+  "title": "Kadin: Perputaran Uang Nataru Capai Rp126 Triliun",
+  "category": "Makroekonomi",
+  "program": "IBF",
+  "summary": "Kadin memperkirakan perputaran uang selama periode Natal dan Tahun Baru mencapai Rp126 triliun, sejalan dengan proyeksi 127,78 juta orang yang akan melakukan perjalanan pada libur Nataru 2026/2027.",
+  "takeaway": "Angka perputaran uang ini jadi indikator penting bagi pembaca untuk melihat dampak musim liburan terhadap konsumsi domestik.",
+  "terbit": "2026-12-09T15:17:06+00:00"
+ },
+ {
+  "id": "JGtVjHTghrw",
+  "title": "Peresmian Pabrik Baterai Listrik dan Smelter HPAL",
+  "category": "Industri",
+  "program": "Indonesia Terkini",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, sementara Bahlil Lahadalia menyebut proyek smelter HPAL ini memperkuat ekosistem industri baterai nasional.",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai perluasan investasi hilirisasi nikel dan rantai pasok kendaraan listrik di Indonesia.",
+  "terbit": "2026-12-09T14:58:27+00:00"
+ },
+ {
+  "id": "yh3U5KqpKZY",
+  "title": "Koperasi Desa Merah Putih, Harapan Baru Ekonomi Desa",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Koperasi Desa Merah Putih telah menyerap 39.000 tenaga kerja dengan total omzet lebih dari Rp403 miliar hingga awal Desember 2026, menjadi salah satu penggerak ekonomi di tingkat desa.",
+  "takeaway": "Data penyerapan tenaga kerja dan omzet ini penting untuk melihat efektivitas program koperasi desa dalam menggerakkan ekonomi lokal.",
+  "terbit": "2026-12-09T14:13:16+00:00"
+ },
+ {
+  "id": "_pGm3hyg5lA",
+  "title": "Kadin Buka Layanan Pengajuan Paspor Pekerja Migran",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Utama",
+  "summary": "Kadin Indonesia menggandeng Kementerian Imigrasi mempercepat pengurusan paspor bagi calon pekerja migran ke Turki, dari 500 calon yang lulus wawancara, hampir 300 orang belum mengurus dokumen tersebut.",
+  "takeaway": "Kemudahan administrasi ini berpengaruh pada kelancaran pengiriman tenaga kerja migran, salah satu sumber devisa dan penyerapan tenaga kerja Indonesia.",
+  "terbit": "2026-12-09T14:11:09+00:00"
+ },
+ {
   "id": "8SYHO1H8BJs",
   "title": "Nataru 2026, Momentum Liburan dan Ekonomi Bergerak",
   "category": "Makroekonomi",

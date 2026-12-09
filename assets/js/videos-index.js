@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Td_zd7xqs0Q",
+  "title": "INDEF: Dibutuhkan Stimulus untuk Dunia Usaha",
+  "category": "Makroekonomi",
+  "program": "IBF",
+  "summary": "INDEF menilai dunia usaha masih memerlukan stimulus tambahan di tengah alokasi anggaran Rp883,37 miliar untuk subsidi tarif dan angkutan gratis Nataru 2026/2027 yang diproyeksikan dipakai 127,78 juta pemudik.",
+  "takeaway": "Masukan INDEF ini penting bagi pembaca yang ingin memahami arah kebijakan stimulus ekonomi pemerintah menjelang akhir tahun."
+ },
+ {
+  "id": "606CNHPCSZE",
+  "title": "Kadin: Perputaran Uang Nataru Capai Rp126 Triliun",
+  "category": "Makroekonomi",
+  "program": "IBF",
+  "summary": "Kadin memperkirakan perputaran uang selama periode Natal dan Tahun Baru mencapai Rp126 triliun, sejalan dengan proyeksi 127,78 juta orang yang akan melakukan perjalanan pada libur Nataru 2026/2027.",
+  "takeaway": "Angka perputaran uang ini jadi indikator penting bagi pembaca untuk melihat dampak musim liburan terhadap konsumsi domestik."
+ },
+ {
+  "id": "JGtVjHTghrw",
+  "title": "Peresmian Pabrik Baterai Listrik dan Smelter HPAL",
+  "category": "Industri",
+  "program": "Indonesia Terkini",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, sementara Bahlil Lahadalia menyebut proyek smelter HPAL ini memperkuat ekosistem industri baterai nasional.",
+  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai perluasan investasi hilirisasi nikel dan rantai pasok kendaraan listrik di Indonesia."
+ },
+ {
+  "id": "yh3U5KqpKZY",
+  "title": "Koperasi Desa Merah Putih, Harapan Baru Ekonomi Desa",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Koperasi Desa Merah Putih telah menyerap 39.000 tenaga kerja dengan total omzet lebih dari Rp403 miliar hingga awal Desember 2026, menjadi salah satu penggerak ekonomi di tingkat desa.",
+  "takeaway": "Data penyerapan tenaga kerja dan omzet ini penting untuk melihat efektivitas program koperasi desa dalam menggerakkan ekonomi lokal."
+ },
+ {
+  "id": "_pGm3hyg5lA",
+  "title": "Kadin Buka Layanan Pengajuan Paspor Pekerja Migran",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Utama",
+  "summary": "Kadin Indonesia menggandeng Kementerian Imigrasi mempercepat pengurusan paspor bagi calon pekerja migran ke Turki, dari 500 calon yang lulus wawancara, hampir 300 orang belum mengurus dokumen tersebut.",
+  "takeaway": "Kemudahan administrasi ini berpengaruh pada kelancaran pengiriman tenaga kerja migran, salah satu sumber devisa dan penyerapan tenaga kerja Indonesia."
+ },
+ {
   "id": "8SYHO1H8BJs",
   "title": "Nataru 2026, Momentum Liburan dan Ekonomi Bergerak",
   "category": "Makroekonomi",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "PDIP menyoroti defisit Rp2 triliun yang dialami BPJS Kesehatan dan mendesak perbaikan sistem pendataan desil kesejahteraan agar hak warga atas layanan kesehatan tidak hilang.",
   "takeaway": "Defisit BPJS Kesehatan menyangkut keberlanjutan pembiayaan program jaminan kesehatan nasional yang berdampak pada anggaran negara."
- },
- {
-  "id": "q_E9ZfDrV_A",
-  "title": "INDEF: Pencabutan Subsidi BBM Bisa Tingkatkan Kemiskinan",
-  "category": "Energi",
-  "program": "tvOneNews",
-  "summary": "Kepala Pusat Energi dan Pangan INDEF menilai usulan OECD mencabut subsidi BBM sejak 2027 berisiko menambah kemiskinan jika bantuan tunai pengganti tidak tepat sasaran.",
-  "takeaway": "Relevan karena menyoroti dampak sosial dari rencana reformasi subsidi energi yang diusulkan OECD."
- },
- {
-  "id": "49jXDoAu4TQ",
-  "title": "Sampai Kapan Subsidi BBM Bisa Bertahan?",
-  "category": "Energi",
-  "program": "Indonesia Business Forum",
-  "summary": "Diskusi Indonesia Business Forum membahas usulan OECD agar subsidi BBM dikurangi bertahap mulai 2027 dan dialihkan ke bantuan tunai yang lebih tepat sasaran.",
-  "takeaway": "Memberi gambaran arah kebijakan subsidi energi yang berdampak langsung pada APBN dan daya beli masyarakat."
- },
- {
-  "id": "jODZfxbS9cU",
-  "title": "INDEF: Jangan Bermain-main dengan Harga BBM Subsidi",
-  "category": "Energi",
-  "program": "Indonesia Business Forum",
-  "summary": "Kepala Pusat Energi dan Pangan INDEF mengingatkan pemerintah agar tidak gegabah mengubah harga BBM subsidi, menyusul usulan OECD memangkas subsidi secara bertahap sejak 2027.",
-  "takeaway": "Menyajikan pandangan ekonom soal risiko kebijakan harga energi bersubsidi bagi stabilitas ekonomi."
- },
- {
-  "id": "T_E2ZumUeaQ",
-  "title": "Pengamat: Subsidi Energi Jangan Jadi Beban, Tapi Penghormatan",
-  "category": "Energi",
-  "program": "Indonesia Business Forum",
-  "summary": "Pengamat ketahanan energi menilai subsidi BBM semestinya dipandang sebagai bentuk penghormatan negara kepada rakyat, bukan sekadar beban anggaran, di tengah usulan pengurangan subsidi oleh OECD.",
-  "takeaway": "Menambah perspektif soal filosofi kebijakan subsidi energi di tengah tekanan efisiensi anggaran."
- },
- {
-  "id": "qvbKRJXKPFo",
-  "title": "Jika Beban Subsidi BBM Tembus Rp500 Triliun, APBN Kuat?",
-  "category": "Makroekonomi",
-  "program": "Indonesia Business Forum",
-  "summary": "Indonesia Business Forum mengulas kemampuan APBN menanggung beban subsidi BBM jika angkanya menembus Rp500 triliun, menyusul usulan OECD memangkas subsidi bertahap mulai 2027.",
-  "takeaway": "Menyoroti tekanan fiskal dari subsidi energi yang berpotensi membengkak dan memengaruhi kesehatan APBN."
  }
 ];

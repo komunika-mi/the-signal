@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "cufUsstu29E",
+  "title": "Kasus Penyadapan Presiden Berdampak ke Ekonomi, Investor Lari?",
+  "category": "Makroekonomi",
+  "program": "AKIP tvOne",
+  "summary": "Dugaan penyadapan terhadap Presiden Prabowo Subianto memunculkan kekhawatiran soal stabilitas politik dan berpotensi mengganggu iklim investasi di Indonesia.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena risiko politik semacam ini bisa memengaruhi sentimen investor dan arah pasar keuangan domestik."
+ },
+ {
   "id": "xSkuicYczy8",
   "title": "RUU Kadin Resmi Disahkan Jadi Undang-Undang",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Pemprov DKI Jakarta mendorong sinergi antara BUMN, BUMD, dan perusahaan swasta dengan rumah sakit serta puskesmas untuk menekan angka kecelakaan kerja di wilayah Jakarta.",
   "takeaway": "Relevan bagi pelaku usaha karena menyangkut biaya kesehatan pekerja dan upaya menjaga produktivitas tenaga kerja."
- },
- {
-  "id": "m3Pp0HJ9ii8",
-  "title": "Kaleidoskop 2026: Uang Rakyat dalam Sorotan Parlemen",
-  "category": "Makroekonomi",
-  "program": "Kabar Utama",
-  "summary": "Sepanjang 2026, DPR RI memperkuat fungsi anggaran dan pengawasan terhadap pelaksanaan APBN 2026 sesuai UU Nomor 17 Tahun 2025.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti pengawasan pelaksanaan APBN, instrumen utama kebijakan fiskal pemerintah."
  }
 ];

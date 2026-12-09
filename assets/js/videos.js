@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "cufUsstu29E",
+  "title": "Kasus Penyadapan Presiden Berdampak ke Ekonomi, Investor Lari?",
+  "category": "Makroekonomi",
+  "program": "AKIP tvOne",
+  "summary": "Dugaan penyadapan terhadap Presiden Prabowo Subianto memunculkan kekhawatiran soal stabilitas politik dan berpotensi mengganggu iklim investasi di Indonesia.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena risiko politik semacam ini bisa memengaruhi sentimen investor dan arah pasar keuangan domestik.",
+  "terbit": "2026-12-09T02:48:21+00:00"
+ },
+ {
   "id": "xSkuicYczy8",
   "title": "RUU Kadin Resmi Disahkan Jadi Undang-Undang",
   "category": "Bisnis",

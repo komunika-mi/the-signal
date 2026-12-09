@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
+  "category": "Makroekonomi",
+  "title": "Penjualan Eceran November [Diprakirakan] Tumbuh 1,2 Persen",
+  "deck": "Bank Indonesia memperkirakan penjualan eceran November 2026 tumbuh 1,2 persen secara tahunan, sementara ekspektasi harga pedagang untuk Januari 2027 melonjak.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/pedagang-bawang.jpg",
+  "tags": [
+   "penjualan eceran",
+   "Bank Indonesia",
+   "ekspektasi harga",
+   "IPR"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826826.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "harga-emas-antam-turun-lagi-ke-rp2-510-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Lagi ke Rp2.510.000/Gram",
+  "deck": "Harga emas Antam hari ini turun Rp15.000 jadi Rp2.510.000 per gram, sementara harga buyback juga melemah ke Rp2.235.000 per gram.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-lagi-ke-rp2-510-000-gram.jpg",
+  "imageV": "mxfl1q9f",
+  "tags": [
+   "emas antam",
+   "harga emas antam",
+   "antam",
+   "harga emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482696-harga-emas-antam-hari-ini-9-desember-2026-turun-lagi-jadi-rp2510000-per-gram"
+ },
+ {
   "slug": "pkpu-pura-ditolak-gugatan-clemont-finance-kandas",
   "category": "Aksi Korporasi",
   "title": "PKPU PURA Ditolak: Gugatan Clemont Finance [Kandas]",
@@ -5948,7 +5981,7 @@ var ARTICLES = [
   "title": "Ekonomi RI Tumbuh [5,47] Persen, Tertinggi Kedua di G20",
   "deck": "Wamenko Dradjad Hari Wibowo memaparkan empat mesin pertumbuhan menuju target 6 persen pada 2027, saat ekonomi triwulan III 2026 tumbuh 5,47 persen, tertinggi kedua di G20.",
   "date": "1 Desember 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "perjanjian dagang",
@@ -6285,7 +6318,7 @@ var ARTICLES = [
   "title": "BPS Catat Deflasi [-0,04%] di November 2026",
   "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
   "date": "1 Desember 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
+  "image": "assets/img/jembatan-desa.jpg",
   "tags": [
    "inflasi",
    "bps",
@@ -6472,35 +6505,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_INDS_E025A_6c2ce110-158a-4a74-bb69-e329c0018cad-20261201095643.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "dart-ke-bursa-tak-ada-informasi-material-di-balik-lonjakan-saham",
-  "category": "Aksi Korporasi",
-  "title": "DART ke Bursa: [Tak Ada] Informasi Material di Balik Lonjakan Saham",
-  "deck": "DART menjawab permintaan penjelasan Bursa atas volatilitas sahamnya: tidak ada informasi material, aktivitas pemegang saham tertentu, atau aksi korporasi yang mendasarinya.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DART"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DART_E023A_e490a4dd-024e-4e70-9b46-8937ab1d021e-20261201095030.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-turun-rp22-000-ke-rp2-497-000",
-  "category": "Bisnis",
-  "title": "Harga [Emas Antam] Turun Rp22.000 ke Rp2.497.000",
-  "deck": "Harga emas Antam turun Rp22.000 menjadi Rp2.497.000 per gram pada 1 Desember 2026, sementara harga buyback tercatat Rp2.150.000 per gram.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-rp22-000-ke-rp2-497-000.jpg",
-  "imageV": "mx49yl2m",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481256-anjlok-di-awal-bulan-harga-emas-antam-hari-ini-1-desember-2026-rp2497000-per-gram"
  }
 ];

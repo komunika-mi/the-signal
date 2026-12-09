@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "wLpB6ooUfW8",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, sekaligus melakukan groundbreaking smelter nikel yang mendukung ekosistem industri kendaraan listrik nasional.",
+  "takeaway": "Proyek ini menandai kelanjutan investasi hilirisasi nikel dan pengembangan ekosistem kendaraan listrik di Indonesia.",
+  "terbit": "2026-12-09T09:06:06+00:00"
+ },
+ {
+  "id": "fj6PEHRJJy4",
+  "title": "Pemerintah Pastikan Stok BBM dan Elpiji Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah memastikan pasokan bahan bakar minyak dan elpiji mencukupi untuk memenuhi kebutuhan masyarakat selama periode Natal 2026 dan Tahun Baru.",
+  "takeaway": "Kepastian stok energi menjelang Nataru berpengaruh langsung pada stabilitas harga dan daya beli masyarakat.",
+  "terbit": "2026-12-09T09:02:35+00:00"
+ },
+ {
+  "id": "4edjHSXgeXs",
+  "title": "Airlangga: Tingkat Kemiskinan Turun 0,16 Poin per Maret 2026",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Menko Perekonomian Airlangga Hartarto melaporkan kepada Presiden Prabowo Subianto bahwa tingkat kemiskinan nasional turun 0,16 poin per Maret 2026, menandakan perbaikan kinerja ekonomi.",
+  "takeaway": "Data kemiskinan terbaru menjadi indikator penting kinerja kebijakan ekonomi pemerintah menjelang akhir tahun.",
+  "terbit": "2026-12-09T08:59:35+00:00"
+ },
+ {
+  "id": "Wmt6zbw5yxo",
+  "title": "Kadin Gelar Syukuran Usai UU Kadin Disahkan DPR",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Kadin Indonesia menggelar syukuran di Jakarta setelah DPR RI menyetujui RUU Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna.",
+  "takeaway": "Pengesahan UU Kadin berpotensi memperkuat landasan hukum organisasi pengusaha dalam mendukung aktivitas dunia usaha.",
+  "terbit": "2026-12-09T08:55:23+00:00"
+ },
+ {
+  "id": "th78rGDJUAw",
+  "title": "Baznas dan BSI Luncurkan Fitur Pembayaran DAM Haji",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Baznas RI berkolaborasi dengan Bank Syariah Indonesia menghadirkan fitur pembayaran kurban dan DAM haji pada aplikasi BYOND BSI.",
+  "takeaway": "Kolaborasi ini menunjukkan perluasan layanan digital perbankan syariah untuk kebutuhan ibadah masyarakat.",
+  "terbit": "2026-12-09T08:48:13+00:00"
+ },
+ {
   "id": "8hgkzphEc54",
   "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
   "category": "Industri",

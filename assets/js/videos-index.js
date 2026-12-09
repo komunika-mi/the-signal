@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "wLpB6ooUfW8",
+  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, sekaligus melakukan groundbreaking smelter nikel yang mendukung ekosistem industri kendaraan listrik nasional.",
+  "takeaway": "Proyek ini menandai kelanjutan investasi hilirisasi nikel dan pengembangan ekosistem kendaraan listrik di Indonesia."
+ },
+ {
+  "id": "fj6PEHRJJy4",
+  "title": "Pemerintah Pastikan Stok BBM dan Elpiji Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah memastikan pasokan bahan bakar minyak dan elpiji mencukupi untuk memenuhi kebutuhan masyarakat selama periode Natal 2026 dan Tahun Baru.",
+  "takeaway": "Kepastian stok energi menjelang Nataru berpengaruh langsung pada stabilitas harga dan daya beli masyarakat."
+ },
+ {
+  "id": "4edjHSXgeXs",
+  "title": "Airlangga: Tingkat Kemiskinan Turun 0,16 Poin per Maret 2026",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Menko Perekonomian Airlangga Hartarto melaporkan kepada Presiden Prabowo Subianto bahwa tingkat kemiskinan nasional turun 0,16 poin per Maret 2026, menandakan perbaikan kinerja ekonomi.",
+  "takeaway": "Data kemiskinan terbaru menjadi indikator penting kinerja kebijakan ekonomi pemerintah menjelang akhir tahun."
+ },
+ {
+  "id": "Wmt6zbw5yxo",
+  "title": "Kadin Gelar Syukuran Usai UU Kadin Disahkan DPR",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Kadin Indonesia menggelar syukuran di Jakarta setelah DPR RI menyetujui RUU Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna.",
+  "takeaway": "Pengesahan UU Kadin berpotensi memperkuat landasan hukum organisasi pengusaha dalam mendukung aktivitas dunia usaha."
+ },
+ {
+  "id": "th78rGDJUAw",
+  "title": "Baznas dan BSI Luncurkan Fitur Pembayaran DAM Haji",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Baznas RI berkolaborasi dengan Bank Syariah Indonesia menghadirkan fitur pembayaran kurban dan DAM haji pada aplikasi BYOND BSI.",
+  "takeaway": "Kolaborasi ini menunjukkan perluasan layanan digital perbankan syariah untuk kebutuhan ibadah masyarakat."
+ },
+ {
   "id": "8hgkzphEc54",
   "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
   "category": "Industri",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "OECD mengusulkan agar Indonesia mengurangi subsidi BBM secara bertahap mulai 2027 dan mengalihkannya ke bantuan tunai yang lebih tepat sasaran.",
   "takeaway": "Arah kebijakan subsidi BBM penting diikuti karena berdampak langsung pada anggaran negara dan daya beli masyarakat."
- },
- {
-  "id": "-XekwMmQ9v8",
-  "title": "Pandu Sjahrir Mundur dari Danantara Indonesia",
-  "category": "BUMN",
-  "program": "AKIS",
-  "summary": "Danantara Indonesia mengumumkan pengunduran diri Pandu Sjahrir dari jabatan Chief Investment Officer BPI Danantara, efektif per 30 November 2026, dengan alasan ingin fokus kepada keluarga.",
-  "takeaway": "Pergantian pucuk pimpinan investasi di BPI Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan kekayaan investasi negara ke depan."
- },
- {
-  "id": "1eekMMSvVrQ",
-  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menghadiri panen raya 1.935 ton bawang putih di Desa Sembalun Bumbung, Lombok Timur, sebagai bagian dari program swasembada pangan.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut target swasembada bawang putih yang berpotensi menekan impor dan menstabilkan harga komoditas pangan."
- },
- {
-  "id": "o_um0e3KjyQ",
-  "title": "Polri Jadi Penggerak Swasembada Bawang Putih, Target 4.093 Ton",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Kapolri Jenderal Pol. Suyudi Ario Seto memaparkan capaian budi daya bawang putih dengan target produksi 4.093 ton di hadapan Presiden Prabowo Subianto saat panen raya di Sembalun, Lombok Timur.",
-  "takeaway": "Keterlibatan institusi negara dalam program swasembada bawang putih menunjukkan upaya pemerintah menekan ketergantungan impor komoditas pangan."
- },
- {
-  "id": "9hldR-yhAno",
-  "title": "Presiden Prabowo Hadiri Panen Raya Bawang Putih di Lombok",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto mengunjungi Desa Sembalun Bumbung, Lombok Timur, untuk menghadiri panen raya bawang putih bersama petani sebagai bagian dari program swasembada pangan.",
-  "takeaway": "Panen raya ini menjadi indikator kemajuan target swasembada pangan yang berpotensi mengurangi beban impor nasional."
- },
- {
-  "id": "bIYDuXMGKwE",
-  "title": "Pandu Sjahrir Mundur dari Jabatan CIO Danantara",
-  "category": "BUMN",
-  "program": "Kabar Pagi",
-  "summary": "Pandu Sjahrir resmi mengundurkan diri dari jabatan Chief Investment Officer Danantara Indonesia efektif 30 November 2026 setelah hampir dua tahun menjabat.",
-  "takeaway": "Pergantian pucuk pimpinan investasi di Danantara relevan bagi pembaca ekonomi karena menyangkut arah pengelolaan dana investasi negara ke depan."
  }
 ];

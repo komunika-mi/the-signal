@@ -5,6 +5,127 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-ue-genjot-harmonisasi-standar-jelang-ieu-cepa-2027",
+  "category": "Global",
+  "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
+  "deck": "Pemerintah mempercepat harmonisasi standar teknis sebelum IEU-CEPA berlaku sementara mulai Januari 2027, ketika tarif ke Uni Eropa untuk sejumlah produk turun hingga nol persen.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "IEU-CEPA",
+   "Uni Eropa",
+   "Tarif Ekspor",
+   "Standar Teknis"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7296/jelang-implementasi-ieu-cepa-wamenko-dradjad-tekankan-transparansi-regulasi-teknis-dan-penyelarasan-standar",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang",
+  "category": "Energi",
+  "title": "Pabrik Baterai EV Senilai US$5,7 Miliar [Resmi] Beroperasi di Karawang",
+  "deck": "Presiden Prabowo meresmikan pabrik baterai kendaraan listrik CATIB di Karawang dan memulai pembangunan fasilitas pengolahan nikel di Halmahera Timur, bagian dari ekosistem investasi US$5,7 miliar.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang.jpg",
+  "imageV": "mxfy65su",
+  "tags": [
+   "baterai EV",
+   "hilirisasi nikel",
+   "Karawang",
+   "Halmahera Timur"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/resmikan-pabrik-baterai-di-karawang-presiden-prabowo-pabrik-sudah-berdiri-produk-sudah-ada",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "pabrik-baterai-catib-karawang-diresmikan-kapasitas-15-gwh",
+  "category": "Energi",
+  "title": "Pabrik Baterai CATIB Karawang Diresmikan, Kapasitas [15 GWh]",
+  "deck": "Presiden Prabowo meresmikan pabrik baterai CATIB di Karawang, bagian investasi US$5,7 miliar untuk kapasitas 15 gigawatt-jam baterai EV dan penyimpan energi surya.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/pabrik-baterai-catib-karawang-diresmikan-kapasitas-15-gwh.jpg",
+  "imageV": "mxfy67so",
+  "tags": [
+   "Baterai",
+   "CATL",
+   "Karawang",
+   "Hilirisasi"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/rampung-1-tahun-5-bulan-sejak-groundbreaking-pabrik-baterai-catib-di-karawang-diresmikan-presiden-prabowo",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "indonesia-uni-eropa-genjot-aturan-turunan-cepa",
+  "category": "Global",
+  "title": "Indonesia-Uni Eropa Genjot [Aturan Turunan] CEPA",
+  "deck": "Pemerintah mendorong penyelesaian aturan pelaksana dan standar teknis bersama Uni Eropa agar I-EU CEPA, yang diteken 21 November 2026, bisa segera diterapkan pelaku usaha.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/indonesia-uni-eropa-genjot-aturan-turunan-cepa.jpg",
+  "imageV": "mxfy6ad5",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "Kemendag",
+   "Standar Teknis"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-uni-eropa-percepat-implementasi-i-eu-cepa",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "durian-ekspor-jadi-andalan-ekonomi-transmigrasi",
+  "category": "UMKM",
+  "title": "[Durian] Ekspor Jadi Andalan Ekonomi Transmigrasi",
+  "deck": "Durian dari kawasan transmigrasi Parigi Moutong mulai diekspor ke Tiongkok tahun ini, mendongkrak harga di tingkat petani hingga enam kali lipat.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/durian-ekspor-jadi-andalan-ekonomi-transmigrasi.jpg",
+  "imageV": "mxfy6aun",
+  "tags": [
+   "durian",
+   "kawasan transmigrasi",
+   "petani",
+   "ekspor"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482768-ekspor-durian-dan-produk-unggulan-dorong-ekonomi-kawasan-transmigrasi"
+ },
+ {
+  "slug": "baznas-buka-opsi-bayar-dam-haji-lewat-bsi",
+  "category": "UMKM",
+  "title": "BAZNAS Buka Opsi Bayar [DAM] Haji Lewat BSI",
+  "deck": "BAZNAS RI menyediakan layanan pembayaran DAM haji lewat Bank Syariah Indonesia, dengan tarif Rp3,5 juta untuk penyembelihan di Indonesia atau Rp3,6 juta di Arab Saudi musim haji 1448 H/2027 M.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/baznas-buka-opsi-bayar-dam-haji-lewat-bsi.jpg",
+  "imageV": "mxfy6baa",
+  "tags": [
+   "BAZNAS",
+   "DAM haji",
+   "Bank Syariah Indonesia",
+   "peternak lokal"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482765-baznas-ri-hadirkan-layanan-dam-haji-yang-praktis-dan-berdampak-sosial-luas"
+ },
+ {
+  "slug": "bri-gelar-wealth-dialogues-bahas-warisan-lintas-generasi",
+  "category": "Perbankan",
+  "title": "BRI Gelar Wealth Dialogues, Bahas [Warisan] Lintas Generasi",
+  "deck": "BRI menggelar forum pengelolaan kekayaan bagi nasabah premium, membahas investasi, perlindungan aset, dan perencanaan warisan lintas generasi.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/bri-gelar-wealth-dialogues-bahas-warisan-lintas-generasi.jpg",
+  "imageV": "mxfy6bpr",
+  "tags": [
+   "BRI",
+   "Wealth Management",
+   "BRI Private",
+   "BRI Prioritas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482764-bri-wealth-dialogues-2026-angkat-perspektif-pengelolaan-kekayaan-lintas-generasi"
+ },
+ {
   "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
   "category": "Aksi Korporasi",
   "title": "LPPI: Dana Obligasi Rp996,1 Miliar [Terserap] 100%, Final",
@@ -35,6 +156,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NASA_E023A_f18ee38f-4b89-46e3-aa23-204bf2e4dac9-20261209140039.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupiah-melemah-lagi-ke-rp18-440-tembus-rekor-baru",
+  "category": "Moneter",
+  "title": "Rupiah [Melemah] Lagi ke Rp18.440, Tembus Rekor Baru",
+  "deck": "Rupiah dua kali mencetak titik terendah sepanjang sejarah dalam sebulan, kini di kisaran Rp18.425-Rp18.440 per dolar AS, seiring pelemahan yang juga melanda banyak mata uang Asia lain.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/rupiah-melemah-lagi-ke-rp18-440-tembus-rekor-baru.jpg",
+  "imageV": "mxfy6c40",
+  "tags": [
+   "rupiah",
+   "dolar AS",
+   "nilai tukar",
+   "Piter Abdullah Redjalam"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482745-memaknai-pelemahan-rupiah"
  },
  {
   "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
@@ -525,6 +663,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BREN_E003_437b2344-4360-48a5-a2b5-2a53ecf65bf2-20261208194950.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hipmi-garap-6-000-hektare-lahan-pangan-dan-bioetanol",
+  "category": "Industri",
+  "title": "HIPMI Garap [6.000] Hektare Lahan Pangan dan Bioetanol",
+  "deck": "HIPMI menjajaki kerja sama dengan Agrinas Palma Nusantara untuk menggarap 6.000 hektare lahan jagung, kedelai, dan ubi kayu, sekaligus merintis hilirisasi bioetanol.",
+  "date": "8 Desember 2026",
+  "image": "assets/img/hipmi-garap-6-000-hektare-lahan-pangan-dan-bioetanol.jpg",
+  "imageV": "mxfy6cir",
+  "tags": [
+   "HIPMI",
+   "ketahanan pangan",
+   "bioetanol",
+   "Agrinas Palma Nusantara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482602-dorong-ketahanan-pangan-bpp-hipmi-siap-garap-lahan-pertanian-bersama-agrinas"
  },
  {
   "slug": "hipmi-agrinas-kembangkan-6-000-hektare-lahan-pangan",
@@ -3596,7 +3751,7 @@ var ARTICLES = [
   "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
   "deck": "Menko Airlangga dan Menteri Investasi Arab Saudi membentuk komite bersama untuk mendorong kerja sama dagang dan investasi, dengan pertemuan tingkat menteri pertama dijadwalkan awal 2027.",
   "date": "4 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "Arab Saudi",
    "Investasi",
@@ -3612,7 +3767,7 @@ var ARTICLES = [
   "title": "ICA-CEPA Berlaku, Ekspor RI ke Kanada Bisa [Naik] ke US$11,8 M",
   "deck": "ICA-CEPA yang berlaku sejak 1 Desember 2026 diproyeksikan mendongkrak ekspor Indonesia ke Kanada hingga US$11,8 miliar pada 2030, menurut Kemenko Perekonomian.",
   "date": "4 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "ICA-CEPA",
    "Indonesia-Kanada",
@@ -4326,7 +4481,7 @@ var ARTICLES = [
   "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
   "deck": "Pemerintah membahas rancangan aturan rinci pembangunan KPBPB Karimun yang ditargetkan jadi acuan izin investasi pada 2027, terintegrasi dengan sistem perizinan online dan tata ruang digital.",
   "date": "3 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KPBPB Karimun",
    "investasi",
@@ -4615,7 +4770,7 @@ var ARTICLES = [
   "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
   "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
   "date": "3 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
+  "image": "assets/img/jalur-perakitan.jpg",
   "tags": [
    "KPPU",
    "Covidien",
@@ -6176,7 +6331,7 @@ var ARTICLES = [
   "title": "Pemerintah dan BI Siapkan [Lima] Jurus Perkuat Industri Padat Karya",
   "deck": "Pemerintah dan Bank Indonesia menyepakati lima langkah memperkuat sektor padat karya, dari insentif pajak tekstil hingga target kredit Rp600 miliar pada 2027.",
   "date": "1 Desember 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
+  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
   "tags": [
    "padat karya",
    "Bank Indonesia",
@@ -6337,7 +6492,7 @@ var ARTICLES = [
   "title": "Surplus Dagang RI Oktober Susut Jadi [US$1,65 Miliar]",
   "deck": "Surplus turun dari US$3,36 miliar di September menjadi US$1,65 miliar di Oktober, melanjutkan penurunan dua bulan beruntun.",
   "date": "1 Desember 2026",
-  "image": "assets/img/10-produk-umkm-pangan-tembus-rak-ritel-aeon.jpg",
+  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
   "tags": [
    "bps",
    "neraca-dagang",
@@ -6353,155 +6508,11 @@ var ARTICLES = [
   "title": "Impor RI Oktober Tembus [US$26,2 Miliar]",
   "deck": "Nilai impor Oktober 2026 naik 8,03% dari September dan melonjak 20,03% dibanding Oktober tahun lalu.",
   "date": "1 Desember 2026",
-  "image": "assets/img/100-umkm-pangan-jabar-dilatih-ekspor-taiwan-jadi-target-baru.jpg",
+  "image": "assets/img/12-proyek-lrt-city-dilanjutkan-danantara-kucurkan-rp456-m.jpg",
   "tags": [
    "impor",
    "bps",
    "perdagangan",
-   "ekonomi"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/statistics-table",
-  "sourceLabel": "Badan Pusat Statistik"
- },
- {
-  "slug": "akpi-public-expose-4-desember-laba-bersih-naik-ke-rp110-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose AKPI 4 Desember: [Right Issue] Belum Direncanakan",
-  "deck": "Laporan hasil public expose AKPI 4 Desember 2026 mengungkap manajemen belum berencana right issue, menerapkan hedging alami kurs, dan menghadapi persaingan produk impor murah di film PET.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AKPI",
-   "public expose",
-   "right issue",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_AKPI_E003_5f9609eb-4592-4591-a5f4-5b8fd3afedb0-20261201152548.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bnga-rp53-59-per-saham-cair-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BNGA Rp53,59 per Saham, [Cair] 16 Desember",
-  "deck": "CIMB Niaga membagikan dividen interim Rp53,59 per saham senilai sekitar Rp1,35 triliun, dibayarkan 16 Desember 2026 kepada pemegang saham per 11 Desember.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BNGA",
-   "dividen interim",
-   "CIMB Niaga",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BNGA_E007_35776ce5-710d-4a5c-a78b-1f2b5658f552-20261201151351.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inru-opini-tidak-wajar-rugi-semester-i-us-125-6-juta",
-  "category": "Aksi Korporasi",
-  "title": "INRU: Opini [Tidak Wajar], Rugi Semester I US$125,6 Juta",
-  "deck": "Auditor menyatakan opini tidak wajar atas laporan keuangan interim Toba Pulp Lestari karena ekuitasnya berubah jadi defisiensi modal US$105,7 juta.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INRU",
-   "Toba Pulp Lestari",
-   "opini tidak wajar",
-   "going concern"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f203f829-b1fd-480f-a27c-115083a0696e-1/FinancialStatement-2026-II-INRU.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-mdln-rugi-bersih-rp908-69-miliar-di-9m26",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MDLN: [Rugi] Bersih Rp908,69 Miliar di 9M26",
-  "deck": "Materi Public Expose Tahunan 2026 MDLN menunjukkan ekuitas turun dari Rp3,74 triliun ke Rp2,95 triliun dan rugi bersih Rp908,69 miliar pada sembilan bulan 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDLN",
-   "Modernland Realty",
-   "Public Expose",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_MDLN_E003_f14b725d-924b-4b7f-b841-bc5d2e5431ed-20261201145633.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "saham-psdn-melonjak-34-ke-rp141-perseroan-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "Saham PSDN [Melonjak] 34% ke Rp141, Perseroan: Tak Ada Info Material",
-  "deck": "Saham PSDN naik 34,29 persen ke Rp141 pada 27 November 2026 dengan volume transaksi melonjak hampir 13 kali lipat; manajemen sebut tak ada info material.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PSDN",
-   "volatilitas saham",
-   "UMA",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_PSDN_E023A_305167ee-7a0a-4398-8def-8ff83435016d-20261201142904.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-bapi-kuartal-iii-rugi-melonjak-ke-rp11-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan BAPI Kuartal III: [Rugi] Melonjak ke Rp11,7 Miliar",
-  "deck": "Rugi bersih BAPI melonjak jadi Rp11,7 miliar dalam sembilan bulan 2026, terutama karena beban bunga baru setelah utang bank Rp40 miliar dialihkan ke utang pihak berelasi.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAPI",
-   "laporan keuangan",
-   "properti",
-   "utang pihak berelasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-147aeec7-3477-4bfc-aa87-0047ff1da25b-1/FinancialStatement-2026-III-BAPI.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sukuk-post-tahap-ii-seri-a-c6-gagal-bayar-kupon-rp11-66-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Sukuk POST Tahap II Seri A-C6: [Gagal Bayar] Kupon Rp11,66 Miliar",
-  "deck": "Pos Indonesia menunda pembayaran kupon ke-6 Sukuk Ijarah Tahap II senilai Rp11,66 miliar yang jatuh tempo 27 November 2026 karena kondisi kas belum memungkinkan.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "Pos Indonesia",
-   "sukuk",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_65414118-77fb-497b-a877-b5adbc4ad9bf-20261201134305.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-post-2025-ekuitas-anjlok-95-jadi-rp85-6-miliar",
-  "category": "Aksi Korporasi",
-  "title": "LK 2023 POST Diterbitkan Ulang: [Modal Kerja] Defisit Rp2,57 Triliun",
-  "deck": "Pos Indonesia menerbitkan ulang laporan keuangan 2023, kali ini diaudit kantor akuntan berbeda. Auditor temukan modal kerja negatif Rp2,57 triliun dan arus kas operasi minus Rp1,33 triliun di tahun itu.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POST",
-   "restatement",
-   "laporan keuangan",
-   "Pos Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_POST_E019_2b2947a2-f1e4-48b8-a701-610438ea327b-20261201134237.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bps-catat-deflasi-0-04-di-november-2026",
-  "category": "Makroekonomi",
-  "title": "BPS Catat Deflasi [-0,04%] di November 2026",
-  "deck": "Angka ini turun dari 0,22% pada Oktober dan menjadi deflasi kedua dalam enam bulan terakhir, setelah terjadi juga pada Juli 2026.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/jembatan-desa.jpg",
-  "tags": [
-   "inflasi",
-   "bps",
-   "deflasi",
    "ekonomi"
   ],
   "sourceUrl": "https://www.bps.go.id/id/statistics-table",

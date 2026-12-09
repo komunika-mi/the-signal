@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pkpu-pura-ditolak-gugatan-clemont-finance-kandas",
+  "category": "Aksi Korporasi",
+  "title": "PKPU PURA Ditolak: Gugatan Clemont Finance [Kandas]",
+  "deck": "Pengadilan Niaga Surabaya menolak permohonan PKPU terhadap PURA yang diajukan PT Clemont Finance Indonesia, putusan dijatuhkan 7 Desember 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PURA",
+   "PKPU",
+   "hukum",
+   "Putra Rajawali Kencana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PURA_E019_0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-20261209093414.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bq-waran-unvrbqcz6a-disesuaikan-ikuti-dividen-unvr-rp60-saham",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran UNVRBQCZ6A [Disesuaikan] Ikuti Dividen UNVR Rp60/Saham",
+  "deck": "Waran terstruktur UNVRBQCZ6A disesuaikan mengikuti dividen interim UNVR Rp60 per saham, bernilai total Rp2,28 triliun, dengan ex dividen 14 Desember 2026.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BQ",
+   "UNVR",
+   "Dividen",
+   "Waran Terstruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BQ_E019_70f1a203-0d00-42fc-9130-a0b605b318d9-20261209092609.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fitt-dirikan-3-anak-usaha-rambah-bisnis-tambang",
+  "category": "Aksi Korporasi",
+  "title": "FITT Dirikan 3 Anak Usaha, [Rambah] Bisnis Tambang",
+  "deck": "FITT mendirikan tiga anak usaha baru pekan ini, menandai langkah awal masuk ke bisnis pertambangan di luar usaha inti hotel dan pariwisata.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FITT",
+   "anak usaha",
+   "tambang",
+   "ekspansi bisnis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FITT_E019_0fa7028c-65c1-4553-98f6-753472e2bf72-20261209084615.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "volatilitas-saham-pmui-konfirmasi-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham PMUI: [Konfirmasi] Tak Ada Info Material",
+  "deck": "Bursa Efek Indonesia minta klarifikasi atas volatilitas saham PMUI; perseroan sebut tak ada informasi material yang belum diungkap dan tak ada rencana korporasi terdekat.",
+  "date": "9 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PMUI",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E023A_68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8-20261209083552.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekonomi-tumbuh-5-45-pemerintah-siapkan-stimulus-2027",
   "category": "Makroekonomi",
   "title": "Ekonomi Tumbuh 5,45%, Pemerintah Siapkan [Stimulus] 2027",
@@ -6438,69 +6502,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481256-anjlok-di-awal-bulan-harga-emas-antam-hari-ini-1-desember-2026-rp2497000-per-gram"
- },
- {
-  "slug": "baja-dematerialisasi-saham-warkat-wajib-dikonversi-ke-bae",
-  "category": "Aksi Korporasi",
-  "title": "BAJA: [Dematerialisasi] Saham, Warkat Wajib Dikonversi ke BAE",
-  "deck": "Saranacentral Bajatama (BAJA) meminta pemegang saham berbentuk warkat atau SKS mengonversi ke saham tanpa warkat lewat BAE, sesuai aturan OJK No. 9/2025.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAJA",
-   "Saranacentral Bajatama",
-   "dematerialisasi saham",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_BAJA_E019_fd654fb7-85fd-42d5-8e12-94609f78999a-20261201091307.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemeliharaan-terjadwal-tpia-april-2027-tam-60-90-hari-3-fasilitas",
-  "category": "Aksi Korporasi",
-  "title": "Pemeliharaan Terjadwal TPIA April 2027: [TAM] 60-90 Hari, 3 Fasilitas",
-  "deck": "Chandra Asri Pacific (TPIA) akan menghentikan sementara fasilitas Ethylene, Butadiene, dan sebagian Utility di Cilegon selama 60-90 hari mulai April 2027 untuk pemeliharaan terjadwal rutin.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TPIA",
-   "Chandra Asri Pacific",
-   "petrokimia",
-   "pemeliharaan terjadwal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_TPIA_E019_1e663121-5b77-4281-8002-0d54dcaf5e18-20261201084829.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "medc-laba-bersih-9-bulan-2026-melonjak-ke-us-424-5-juta",
-  "category": "Aksi Korporasi",
-  "title": "MEDC: Laba Bersih 9 Bulan 2026 [Melonjak] ke US$424,5 Juta",
-  "deck": "Laba bersih MEDC sembilan bulan 2026 naik hampir lima kali lipat menjadi US$424,5 juta, didorong kenaikan pendapatan dan efisiensi operasional.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDC",
-   "laporan keuangan",
-   "laba bersih",
-   "migas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-fc525f79-924f-4477-beb2-0b6fbea57335-1/FinancialStatement-2026-III-MEDC.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penumpang-angkutan-laut-dan-udara-oktober-naik",
-  "category": "Makroekonomi",
-  "title": "Penumpang Angkutan Laut dan Udara Oktober [Naik]",
-  "deck": "BPS mencatat penumpang angkutan laut domestik naik 11,28 persen dan udara domestik naik 10,88 persen pada Oktober 2026, meski data kumulatif Januari-Oktober masih bervariasi antar moda.",
-  "date": "1 Desember 2026",
-  "image": "assets/img/jembatan-desa.jpg",
-  "tags": [
-   "BPS",
-   "Transportasi",
-   "Angkutan Laut",
-   "Angkutan Udara"
-  ],
-  "sourceUrl": "https://www.bps.go.id/id/pressrelease/171626",
-  "sourceLabel": "Badan Pusat Statistik"
  }
 ];

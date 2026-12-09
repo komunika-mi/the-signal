@@ -3,6 +3,135 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pkpu-pura-ditolak-gugatan-clemont-finance-kandas",
+  "category": "Aksi Korporasi",
+  "title": "PKPU PURA Ditolak: Gugatan Clemont Finance [Kandas]",
+  "deck": "Pengadilan Niaga Surabaya menolak permohonan PKPU terhadap PURA yang diajukan PT Clemont Finance Indonesia, putusan dijatuhkan 7 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T09:34:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PURA_E019_0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-20261209093414.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PURA",
+  "tags": [
+   "PURA",
+   "PKPU",
+   "hukum",
+   "Putra Rajawali Kencana"
+  ],
+  "body": [
+   "Pengadilan Niaga pada Pengadilan Negeri Surabaya menolak permohonan Penundaan Kewajiban Pembayaran Utang (PKPU) terhadap PT Putra Rajawali Kencana Tbk (PURA) yang diajukan oleh PT Clemont Finance Indonesia. Perkara dengan nomor register 96/Pdt.Sus-PKPU/2026/PN Niaga Sby itu diputus pada 7 Desember 2026, sesuai tanggal yang tercatat di Sistem Informasi Penelusuran Perkara (SIPP) Pengadilan Negeri Surabaya.",
+   "Dalam laporan keterbukaan informasi yang disampaikan ke Otoritas Jasa Keuangan, manajemen PURA menyatakan bahwa putusan penolakan PKPU tersebut berdampak positif terhadap keberlangsungan usaha perseroan. Laporan ditandatangani oleh Direktur Utama Ariel Wibisono dan dikirim dari kantor perusahaan di Surabaya, Jawa Timur. PURA bergerak di bidang angkutan barang."
+  ],
+  "fotoAdegan": "Rows of freight trucks parked at a logistics depot in an industrial area, workers checking cargo straps, morning light",
+  "takeaway": "Laporan ini positif bagi PURA karena perusahaan lolos dari permohonan penundaan pembayaran utang yang diajukan krediturnya, PT Clemont Finance Indonesia, sehingga tidak perlu menjalani proses negosiasi ulang utang yang bisa membatasi operasional dan akses pendanaan jangka pendek. PKPU sendiri adalah jalur hukum yang memberi perusahaan kesempatan berunding ulang dengan kreditur soal utangnya, tapi kalau gagal disepakati bisa berujung pailit, sehingga ditolaknya permohonan ini menjaga arus kas dan kelangsungan usaha PURA tanpa harus melalui proses tersebut. Yang perlu dipantau berikutnya adalah apakah PT Clemont Finance Indonesia menempuh upaya hukum lanjutan atas putusan ini, karena dokumen keterbukaan belum menyebut langkah lanjutan dari pihak pemohon.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perkara hukum Permohonan Penundaan Kewajiban Pembayaran Utang/PKPU dan Pencabutannya PT Putra Rajawali Kencana Tbk"
+ },
+ {
+  "slug": "bq-waran-unvrbqcz6a-disesuaikan-ikuti-dividen-unvr-rp60-saham",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran UNVRBQCZ6A [Disesuaikan] Ikuti Dividen UNVR Rp60/Saham",
+  "deck": "Waran terstruktur UNVRBQCZ6A disesuaikan mengikuti dividen interim UNVR Rp60 per saham, bernilai total Rp2,28 triliun, dengan ex dividen 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T09:26:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BQ_E019_70f1a203-0d00-42fc-9130-a0b605b318d9-20261209092609.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BQ",
+  "tags": [
+   "BQ",
+   "UNVR",
+   "Dividen",
+   "Waran Terstruktur"
+  ],
+  "body": [
+   "PT Korea Investment and Sekuritas Indonesia (BQ), penerbit waran terstruktur UNVRBQCZ6A, mengumumkan penyesuaian rasio dan harga pelaksanaan waran tersebut menyusul keputusan Direksi PT Unilever Indonesia Tbk (UNVR) yang telah disetujui Dewan Komisaris pada 3 Desember 2026 untuk membagikan dividen interim tunai. Total dividen yang dibagikan UNVR senilai Rp2.278.873.998.000, atau setara Rp60 per saham.",
+   "Jadwal pembagian dividen UNVR yang menjadi dasar penyesuaian ini adalah: cum dividen di pasar reguler dan negosiasi pada 11 Desember 2026, ex dividen di pasar reguler dan negosiasi pada 14 Desember 2026, cum dividen di pasar tunai pada 15 Desember 2026, ex dividen di pasar tunai pada 16 Desember 2026, dan tanggal daftar pemegang saham yang berhak atas dividen juga pada 15 Desember 2026. Dividen akan dibayarkan pada 29 Desember 2026.",
+   "Sesuai term sheet dan Bagian 3.9 Prospektus Waran Terstruktur, rasio pelaksanaan dan harga pelaksanaan UNVRBQCZ6A akan disesuaikan dengan rumus (P-D)/P dikali rasio atau harga yang berlaku sebelumnya, di mana P adalah harga penutupan saham UNVR pada hari bursa terakhir sebelum ex dividen dan D adalah nilai dividen per saham UNVR yang mendasari waran. BQ juga mencatat bahwa penyesuaian ini bisa saja tidak dilakukan apabila berdasarkan kebijaksanaan BQ sebagai penerbit, tanpa kewajiban apa pun kepada pemegang waran, penyesuaian dianggap tidak diperlukan."
+  ],
+  "fotoAdegan": "Exterior plaza of a Jakarta stock exchange tower with pedestrians crossing under a clear morning sky",
+  "takeaway": "Penyesuaian ini netral bagi BQ karena sifatnya murni mekanis, mengikuti rumus baku yang sudah tertulis dalam prospektus waran sejak awal penerbitan, bukan keputusan baru yang mengubah risiko emiten penerbit warannya sendiri. Yang tersentuh adalah nilai ekonomis waran terstruktur UNVRBQCZ6A: begitu UNVR membagi dividen, harga sahamnya otomatis turun sebesar nilai dividen itu pada tanggal ex dividen, sehingga rasio dan harga pelaksanaan waran perlu disesuaikan agar pemegang waran tidak dirugikan oleh penurunan harga yang sebenarnya cuma soal pembagian dividen, bukan soal memburuknya kinerja UNVR. Yang perlu dipantau adalah tanggal ex dividen UNVR di pasar reguler pada 14 Desember 2026, saat penyesuaian rasio dan harga pelaksanaan ini resmi berlaku, serta tanggal pembayaran dividen UNVR pada 29 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Cum dividen UNVR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Ex dividen UNVR di pasar reguler dan negosiasi, penyesuaian waran berlaku"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Cum dividen pasar tunai dan tanggal daftar pemegang saham UNVR"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Ex dividen UNVR di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pembayaran dividen interim UNVR"
+   }
+  ]
+ },
+ {
+  "slug": "fitt-dirikan-3-anak-usaha-rambah-bisnis-tambang",
+  "category": "Aksi Korporasi",
+  "title": "FITT Dirikan 3 Anak Usaha, [Rambah] Bisnis Tambang",
+  "deck": "FITT mendirikan tiga anak usaha baru pekan ini, menandai langkah awal masuk ke bisnis pertambangan di luar usaha inti hotel dan pariwisata.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T08:46:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FITT_E019_0fa7028c-65c1-4553-98f6-753472e2bf72-20261209084615.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FITT",
+  "tags": [
+   "FITT",
+   "anak usaha",
+   "tambang",
+   "ekspansi bisnis"
+  ],
+  "body": [
+   "PT Fortune Resources Investment Tbk (FITT) mendirikan tiga anak usaha baru sekaligus: PT Andalan Cipta Nusantara (ACN), PT Mitra Jaya Mineral (MJM), dan PT Jaya Adi Nusantara (JAN). Ketiganya didirikan berdasarkan akta pendirian tertanggal 3 Desember 2026 di hadapan notaris Dr. Sugih Haryati SH., M.Kn di Jakarta Selatan, dan memperoleh pengesahan dari Menteri Hukum Republik Indonesia pada 8 Desember 2026, masing-masing melalui SK Nomor AHU-0098192 untuk ACN, AHU-0098193 untuk MJM, dan AHU-0098199 untuk JAN. Ketiga perusahaan berkedudukan di Jakarta Selatan dan secara resmi bergerak di bidang aktivitas perusahaan holding serta konsultasi manajemen dan bisnis lainnya.",
+   "Porsi kepemilikan FITT berbeda di tiap entitas. Di ACN, FITT memegang 875 dari total 1.250 saham (70 persen, senilai Rp875 juta dari modal Rp1,25 miliar), sementara PT Fajar Mineral Gemilang Bersama memegang 250 saham (20 persen) dan PT Cakra Bumindo Jaya 125 saham (10 persen). Di MJM dan JAN, FITT justru hampir menguasai seluruh saham, yaitu 1.249.999 dari 1.250.000 saham di masing-masing perusahaan, dengan PT Cakra Bumindo Jaya hanya kebagian 1 saham senilai Rp1.000 di tiap entitas. Modal disetor di MJM dan JAN masing-masing tercatat Rp1,25 miliar.",
+   "Dalam laporan yang ditandatangani Direktur Utama FITT Gao Shufang, perseroan menyatakan pendirian ketiga anak usaha ini untuk menyelaraskan rencana FITT mengembangkan bisnis pertambangan dan industri terkait, di luar bisnis inti perseroan selama ini sebagai perusahaan induk di bidang jasa pengelolaan hotel dan pariwisata."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting heavy equipment at a dusty open mining site in Indonesia, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi kondisi keuangan FITT saat ini, karena modal yang disetor ke tiga anak usaha baru ini masih kecil, masing-masing sekitar Rp1,25 miliar, sehingga belum mengubah signifikan ukuran usaha perseroan secara keseluruhan. Yang tersentuh adalah pos arus kas dan ekuitas: begitu modal disetor ke anak usaha, kas FITT berkurang dan digantikan pos investasi pada entitas anak di laporan keuangan konsolidasi, sehingga belum otomatis menambah pendapatan sampai anak usaha ini benar-benar beroperasi. Yang lebih penting dicermati adalah arah bisnisnya, yaitu FITT yang selama ini bergerak di hotel dan pariwisata kini merambah sektor tambang lewat tiga entitas baru ini. Dokumen ini tidak menyebut tanggal mulai operasi komersial atau izin usaha pertambangan dari anak usaha tersebut, sehingga laporan keuangan kuartal berikutnya akan jadi indikator apakah ekspansi ini benar-benar berjalan atau baru sebatas pendirian badan hukum.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material sehubungan dengan Pendirian Anak Perusahaan"
+ },
+ {
+  "slug": "volatilitas-saham-pmui-konfirmasi-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham PMUI: [Konfirmasi] Tak Ada Info Material",
+  "deck": "Bursa Efek Indonesia minta klarifikasi atas volatilitas saham PMUI; perseroan sebut tak ada informasi material yang belum diungkap dan tak ada rencana korporasi terdekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "9 Desember 2026",
+  "isoDate": "2026-12-09T08:35:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E023A_68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8-20261209083552.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PMUI",
+  "tags": [
+   "PMUI",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Prima Multi Usaha Indonesia Tbk (PMUI) menjawab permintaan penjelasan dari Bursa Efek Indonesia terkait volatilitas transaksi saham perseroan. Dalam surat bernomor 1-00185/PMUI-CORP/XII/2026 tertanggal 9 Desember 2026, yang menanggapi surat Bursa No. S-15126/BEI.PP1/12-2026 tertanggal 8 Desember 2026, Direktur dan Sekretaris Perusahaan PMUI, Ari Purwandini, menyatakan perseroan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E.",
+   "PMUI juga menegaskan tidak ada informasi, fakta, atau kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Perseroan menyatakan tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang, termasuk yang dapat berdampak pada status pencatatan sahamnya di Bursa. Menjawab poin keenam surat Bursa, yang meminta Sekretaris Perusahaan mengonfirmasi langsung ke pemegang saham utama, PMUI menyatakan pemegang saham utama tidak memiliki rencana apa pun terkait kepemilikan sahamnya di perseroan.",
+   "Surat permintaan penjelasan dari Bursa semacam ini lazimnya terbit setelah sistem pemantauan transaksi mendeteksi lonjakan atau penurunan harga saham yang tidak biasa dalam periode tertentu. Dalam kasus PMUI, isi jawaban perseroan sepenuhnya berupa penyangkalan standar tanpa ada angka, rencana, atau kejadian baru yang diungkapkan ke publik."
+  ],
+  "fotoAdegan": "Glass office tower exterior in Jakarta's Sudirman financial district, reflective windows, late afternoon sunlight",
+  "takeaway": "Netral bagi fundamental PMUI, karena seluruh jawaban dalam surat ini adalah penyangkalan baku tanpa ada angka atau peristiwa baru yang mengubah kondisi keuangan perseroan. Yang justru perlu digarisbawahi, dokumen ini tidak menyentuh satu pun pos kinerja seperti ekuitas, arus kas, atau laba per saham, sehingga kalau benar tidak ada informasi material, lonjakan atau gejolak harga saham PMUI yang memicu pertanyaan Bursa ini murni gerakan pasar, bukan didorong perbaikan atau perburukan kinerja perusahaan. Pelaku pasar biasanya mewaspadai pola seperti ini karena harga yang bergerak tanpa dasar fundamental lebih rawan koreksi tajam begitu minat spekulatif mereda. Dokumen ini tidak memuat tanggal RUPS, jadwal aksi korporasi, atau tenggat apa pun untuk dipantau selanjutnya, sehingga yang paling relevan untuk terus diikuti adalah apakah Bursa akan mengeluarkan surat permintaan penjelasan lanjutan jika volatilitas transaksi saham PMUI berlanjut, serta apakah pemegang saham utama benar konsisten tidak mengubah kepemilikannya seperti yang dinyatakan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "ekonomi-tumbuh-5-45-pemerintah-siapkan-stimulus-2027",
   "category": "Makroekonomi",
   "title": "Ekonomi Tumbuh 5,45%, Pemerintah Siapkan [Stimulus] 2027",
@@ -38252,8 +38381,8 @@ var ARTICLES = [
  {
   "slug": "rups-independen-gtra-7-desember-private-placement-189-4-juta-saham",
   "category": "Aksi Korporasi",
-  "title": "RUPS Independen GTRA 7 Desember: [Private Placement] 189,4 Juta Saham",
-  "deck": "GTRA memanggil RUPS Independen 7 Desember 2026 untuk meminta persetujuan private placement hingga 189,4 juta saham baru, maksimal 10 persen modal disetor.",
+  "title": "RUPS Independen GTRA: [Private Placement] 189,4 Juta Saham Disetujui",
+  "deck": "RUPS Independen GTRA 7 Desember menyetujui 100 persen rencana private placement hingga 189,4 juta saham baru, namun harga dan penerima saham belum diumumkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T05:49:30",
@@ -38262,17 +38391,17 @@ var ARTICLES = [
   "emiten": "GTRA",
   "tags": [
    "GTRA",
+   "Private Placement",
    "RUPS Independen",
-   "private placement",
    "PMTHMETD"
   ],
   "body": [
-   "PT Grahaprima Suksesmandiri Tbk (GTRA) memanggil Rapat Umum Pemegang Saham Independen pada Senin, 7 Desember 2026, pukul 10.00 WIB di Sotis Hotel Pejompongan, Jalan Penjernihan I No. 10B, Bendungan Hilir, Jakarta Pusat. Satu-satunya agenda rapat adalah persetujuan atas penambahan modal tanpa hak memesan efek terlebih dahulu, atau private placement, melalui penerbitan saham baru sebanyak-banyaknya 189.437.500 lembar dengan nilai nominal Rp100 per saham. Jumlah itu setara maksimum 10 persen dari total modal disetor dan ditempatkan perseroan saat ini.",
-   "Karena transaksi ini termasuk kategori yang diatur Pasal 8A ayat (2) POJK 14/2019, kuorum kehadiran dan pengambilan suara hanya dihitung dari pemegang saham independen, yaitu pihak yang tidak memiliki kepentingan ekonomis pribadi atas transaksi ini dan bukan anggota direksi, komisaris, pemegang saham utama, pengendali, atau pihak terafiliasi dari mereka. Pemegang saham yang berhak hadir adalah yang namanya tercatat pada penutupan perdagangan saham di Bursa Efek Indonesia Kamis, 12 November 2026, pukul 16.00 WIB. Jika persetujuan diperoleh dan penambahan modal benar-benar dilaksanakan, Pasal 4 ayat (2) Anggaran Dasar perseroan tentang modal ditempatkan dan disetor akan diubah mengikuti realisasinya, dan direksi serta dewan komisaris diberi kuasa untuk mengurus pelaksanaan teknisnya.",
-   "Bagi pemegang saham yang tidak hadir fisik, kuasa dapat diberikan melalui PT Adimitra Jasa Korpora selaku biro administrasi efek, paling lambat Jumat, 4 Desember 2026, sebelum pukul 16.00 WIB, atau secara elektronik lewat eASY.KSEI paling lambat pukul 12.00 WIB di hari yang sama. Surat panggilan ini merujuk pada pengumuman awal rencana RUPS Independen bernomor 431/GT-CORSEC/X/2026 tertanggal 29 Oktober 2026, dan ditandatangani oleh Presiden Direktur GTRA, Ronny Senjaya, pada 13 November 2026."
+   "Rapat Umum Pemegang Saham Independen PT Grahaprima Suksesmandiri Tbk (GTRA) yang digelar Senin, 7 Desember 2026 di Sotis Residence, Bendungan Hilir, Jakarta Pusat, menyetujui rencana penambahan modal tanpa hak memesan efek terlebih dahulu atau private placement. Rapat dihadiri pemegang saham yang mewakili 195.345.400 saham, setara 51,61 persen dari seluruh saham milik pemegang saham independen atau 10,31 persen dari total saham perseroan. Seluruh suara yang hadir, 100 persen, menyatakan setuju, tanpa suara menolak atau abstain.",
+   "Keputusan ini menyetujui penerbitan saham baru sebanyak-banyaknya 189.437.500 lembar dengan nilai nominal Rp100 per saham, atau maksimum 10 persen dari modal ditempatkan dan disetor perseroan saat ini. Rapat juga memberi kuasa kepada direksi, dengan persetujuan dewan komisaris, untuk menentukan jumlah pasti saham yang diterbitkan, harga pelaksanaan, pihak yang akan menyerap saham baru, jadwal pelaksanaan, serta penggunaan dananya, sekaligus kuasa mengubah Pasal 4 ayat 2 Anggaran Dasar perseroan menyesuaikan realisasi penambahan modal.",
+   "Transaksi ini masuk kategori yang diatur Pasal 8A ayat (2) POJK 14/2019, sehingga kuorum dan hak suara hanya dihitung dari pemegang saham independen, yaitu pihak yang tidak berkepentingan ekonomis pribadi atas transaksi dan bukan direksi, komisaris, pemegang saham utama, pengendali, atau pihak terafiliasi mereka. Rencana ini pertama kali diumumkan 29 Oktober 2026 dan dipanggil resmi pada 13 November 2026."
   ],
   "fotoAdegan": "A fleet of commuter buses parked in neat rows at a transport depot, workers inspecting tires, early morning light",
-  "takeaway": "Laporan ini saya nilai netral: belum ada harga pelaksanaan saham baru maupun identitas pihak yang akan menyerapnya, sehingga dampaknya masih bergantung pada detail yang belum diungkap. Yang tersentuh adalah jumlah saham beredar dan ekuitas perusahaan, menambah saham baru hingga 10 persen berarti setiap saham lama akan mewakili porsi kepemilikan dan laba per saham yang lebih kecil dibanding sebelumnya, sementara modal disetor perseroan membesar. Satu hal yang perlu dicatat, keputusan ini sengaja hanya dihitung dari suara pemegang saham independen, bukan direksi, komisaris, atau pemegang saham utama, karena aturan OJK mewajibkan pola kuorum semacam ini untuk private placement yang berpotensi melibatkan pihak terafiliasi. Yang perlu dipantau berikutnya adalah hasil RUPS Independen pada 7 Desember 2026, serta pengumuman lanjutan soal harga pelaksanaan dan calon pemegang saham baru yang belum termuat dalam dokumen ini.",
+  "takeaway": "Laporan ini saya nilai netral: persetujuan RUPS memang bulat 100 persen, tetapi harga pelaksanaan saham baru dan identitas pihak yang akan menyerapnya masih belum diumumkan, sehingga dampak nyata bagi pemegang saham lama belum bisa dihitung. Yang tersentuh adalah jumlah saham beredar, yang bisa bertambah hingga 10 persen, dan laba per saham, yang berpotensi terdilusi karena keuntungan perusahaan nantinya dibagi ke lebih banyak lembar saham, sementara ekuitas perseroan baru akan bertambah jika dan ketika saham baru benar-benar terjual. Perlu dicatat juga kuorum rapat ini hanya mewakili 10,31 persen dari total saham perseroan karena suara pemegang saham terafiliasi memang sengaja dikeluarkan dari penghitungan sesuai aturan OJK. Yang perlu dipantau berikutnya adalah pengumuman harga pelaksanaan dan pihak yang akan mengambil bagian atas saham baru, serta laporan realisasi penambahan modal yang akan mengubah Pasal 4 ayat 2 Anggaran Dasar perseroan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Independen",
@@ -38289,7 +38418,16 @@ var ARTICLES = [
     "tanggal": "2026-12-07",
     "acara": "RUPS Independen GTRA di Sotis Hotel Pejompongan, Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-09T08:08:55",
+    "ringkas": "RUPS Independen GTRA menyetujui 100 persen rencana private placement hingga 189,4 juta saham baru pada 7 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GTRA_E013_5d818829-b95c-4e76-8c48-d5219a979e7a-20261209080858.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-09T08:08:55"
  },
  {
   "slug": "ekspor-umkm-binaan-kemendag-tembus-us-360-juta-pada-2026",

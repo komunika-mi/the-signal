@@ -114,6 +114,67 @@ var ARTICLES = [
   "imageV": "mxgygiiv"
  },
  {
+  "slug": "uma-widi-saham-naik-75-ke-rp42-emiten-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "[UMA] WIDI: Saham Naik 75% ke Rp42, Emiten Tak Ada Info Material",
+  "deck": "Bursa minta penjelasan setelah saham WIDI melonjak 75% ke Rp42 dengan volume transaksi naik hampir empat kali lipat dalam sepekan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T08:46:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIDI_E023A_3cd9e4bf-711b-468b-862b-29082c64b357-20261210084640.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Bursa Efek Indonesia mengirim surat permintaan penjelasan Nomor S-15325/BEI.PP2/12-2026 tanggal 9 Desember 2026 kepada PT Widiant Jaya Krenindo Tbk (WIDI) terkait volatilitas transaksi efeknya. Dalam surat itu, bursa mencatat harga saham WIDI ditutup naik kumulatif Rp18, atau 75 persen, dari harga penutupan Rp24 pada 27 November 2026 menjadi Rp42. Rata-rata volume transaksi hariannya juga melonjak menjadi 10.086.657 saham dengan frekuensi 250 kali transaksi, jauh di atas 2.681.200 saham dengan frekuensi 149 kali pada 27 November 2026.",
+   "Menjawab permintaan itu melalui surat Nomor 057/WIDI-CORSEC/XII/2026 tanggal 10 Desember 2026, Corporate Secretary Rizki Akbar Maularta menyatakan perseroan tidak mengetahui adanya informasi atau fakta material apa pun sesuai Peraturan OJK Nomor 31/POJK.04/2015 yang bisa menjelaskan lonjakan harga dan volume tersebut. Perseroan juga mengklaim sudah memenuhi kewajiban penyampaian informasi sesuai Peraturan Bursa Nomor I-E, tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017, dan belum memiliki rencana tindakan korporasi apa pun dalam tiga bulan mendatang.",
+   "Terkait kemungkinan pergerakan kepemilikan, perseroan menyebut telah mengonfirmasi langsung kepada Bernard Widianto selaku Pemegang Saham Pengendali. Hasilnya, sampai tanggal surat dibuat belum ada rencana atau keputusan untuk mengubah kepemilikan sahamnya di WIDI, dan ia berkomitmen akan terbuka serta mengikuti prosedur keterbukaan informasi apabila rencana itu berubah di kemudian hari."
+  ],
+  "fotoAdegan": "Traders' hands moving quickly over computer keyboards in a dim brokerage office, screens blurred in the background",
+  "takeaway": "Laporan ini netral bagi fundamental WIDI karena perseroan menegaskan tidak ada kontrak baru, aksi korporasi, atau perubahan bisnis apa pun yang mendasari lonjakan harga sahamnya, sehingga secara pembukuan tidak ada yang berubah. Permintaan penjelasan semacam ini adalah mekanisme standar bursa ketika harga dan volume saham bergerak jauh dari kebiasaannya tanpa pengumuman resmi, tujuannya memastikan tidak ada investor yang bertransaksi berdasarkan informasi yang tidak merata. Karena jawabannya hanya berupa penegasan tidak tahu-menahu tanpa data keuangan baru, laporan ini tidak menyentuh pos seperti ekuitas, arus kas, atau laba per saham. Yang perlu dipantau berikutnya adalah apakah pola transaksi WIDI kembali normal dalam hari-hari berikutnya, serta apakah Bernard Widianto sebagai pemegang saham pengendali benar-benar tidak mengubah posisinya seperti yang ia nyatakan dalam konfirmasi ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp164 Miliar: [PO] dari KSO Pratiwi-Nindya",
+  "deck": "RGAS dan dua anak usahanya menerima pesanan pembelian Rp163,99 miliar dari KSO Pratiwi-Nindya untuk proyek jaringan gas rumah tangga, setara 157,82 persen ekuitas perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T08:34:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_RGAS_E025B_6fc13d24-d064-4500-9558-57d56c0d19b1-20261210083409.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RGAS",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "transaksi afiliasi",
+   "jaringan gas bumi"
+  ],
+  "body": [
+   "PT Kian Santang Muliatama Tbk (RGAS) mengumumkan bahwa pada 8 Desember 2026 perseroan bersama dua anak usahanya, PT Kian Santang (KS) dan PT Karya Instrumindo Simpati (KIS), menerima rangkaian pesanan pembelian dari KSO Pratiwi-Nindya, konsorsium kerja sama operasi antara PT Pratiwi Putri Sulung dan PT Nindya Karya (Persero). Pesanan itu untuk pengadaan material jaringan gas bumi rumah tangga di Depok, Jombang, Lamongan, dan Pasuruan dengan nomor proyek 26C-KPN000-001. Total nilainya Rp163.986.615.615 sebelum PPN, setara 157,82 persen ekuitas RGAS per 31 Desember 2025 yang tercatat Rp103,9 miliar, dan 60,16 persen dari pendapatan usaha RGAS tahun 2025 yang sebesar Rp272,5 miliar. Dari total itu, Rp24,5 miliar masuk ke RGAS sendiri, Rp52,48 miliar ke KIS, dan Rp87 miliar ke KS.",
+   "Rincian pesanan terdiri atas enam nomor PO. PO 2600041 untuk KIS berupa fitting galvanis sambungan kompor dan sambungan rumah senilai Rp32,89 miliar. PO 2600067 untuk KS berupa meter gas rumah tangga dan valve galvanis senilai Rp87 miliar. PO 2600056 untuk RGAS (disebut KSM dalam dokumen) berupa pipa galvanis, casing, dan aksesori senilai Rp12,86 miliar. PO 2600072 untuk KIS berupa regulator rumah tangga senilai Rp19,59 miliar. PO 2600073 untuk RGAS berupa pipa polyethylene senilai Rp10,19 miliar. PO 2600081 untuk RGAS berupa peralatan kerja pengelasan pipa senilai Rp1,44 miliar. Seluruh PO ditandatangani pembeli pada 3 dan 7 Desember 2026, lalu diterima perseroan pada 8 Desember 2026. Penyerahan barang dijadwalkan bertahap sampai 15 Desember 2026, kecuali peralatan kerja yang berlaku syarat siap kirim. Termin pembayaran untuk PO 2600041, 2600067, dan 2600072 adalah uang muka 10 persen ditambah sisa 30 hari setelah barang dan faktur diterima pembeli. PO 2600056 dan 2600073 dibayar penuh 30 hari setelah pengiriman, sementara PO 2600081 dibayar di muka.",
+   "RGAS menjelaskan bahwa KSO Pratiwi-Nindya adalah pihak terafiliasi karena ada kesamaan pemegang saham antara RGAS dan anggota konsorsium PT Pratiwi Putri Sulung, dan sejumlah direksi serta komisaris RGAS juga tercatat sebagai pemegang saham di PT Pratiwi Putri Sulung. Sebaliknya, tidak ada hubungan afiliasi dengan PT Nindya Karya (Persero). Karena transaksi ini merupakan kegiatan usaha utama yang berjalan rutin dan berulang untuk menghasilkan pendapatan, perseroan menyatakan transaksi ini dikecualikan dari kewajiban memakai jasa penilai dan dari persetujuan RUPS berdasarkan Pasal 13 ayat (1) POJK 17/2020, serta dikecualikan dari ketentuan transaksi afiliasi dalam Pasal 4 ayat (1) POJK 42/2020 berdasarkan Pasal 8 ayat (1) POJK yang sama, meski tetap wajib dilaporkan ke OJK. Perseroan mencatat kebutuhan modal kerja tambahan dan konsentrasi piutang pada satu pembeli terafiliasi akibat termin pembayaran yang baru cair 30 hari setelah pengiriman, dengan kebutuhan modal kerja itu akan dipenuhi dari kas internal dan atau fasilitas perbankan."
+  ],
+  "fotoAdegan": "Workers stacking galvanized pipes and gas fittings in a warehouse yard, forklift nearby, overcast daylight",
+  "takeaway": "Transaksi ini condong positif bagi RGAS, karena yang terjadi bukan pelepasan aset atau tambahan utang, melainkan masuknya pesanan kerja senilai Rp164 miliar, setara 60 persen pendapatan setahun, yang akan tercatat sebagai pendapatan begitu barang dikirim ke pembeli. Pos yang tersentuh adalah modal kerja dan piutang usaha, karena sebagian besar termin pembayaran baru cair 30 hari setelah barang diserahkan, sehingga perseroan harus menalangi dulu biaya produksi dan pengiriman sebelum uangnya benar-benar masuk, dan karena pembelinya satu pihak terafiliasi, piutang itu menumpuk di satu tangan saja. Yang perlu dipantau berikutnya adalah apakah perseroan bisa memenuhi tenggat pengiriman bertahap sampai 15 Desember 2026 tanpa mengganggu arus kas selama masa tunggu pembayaran, serta pengungkapan realisasi transaksi ini di Laporan Tahunan Perseroan karena transaksi ini memang dikecualikan dari persetujuan RUPS.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Batas akhir penyerahan bertahap material pesanan KSO Pratiwi-Nindya"
+   }
+  ]
+ },
+ {
   "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
   "category": "UMKM",
   "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",

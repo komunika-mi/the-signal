@@ -76,6 +76,38 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482900-pnm-gandeng-polda-metro-jaya-perluas-peluang-ekonomi-bagi-masyarakat-marginal"
  },
  {
+  "slug": "uma-widi-saham-naik-75-ke-rp42-emiten-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "[UMA] WIDI: Saham Naik 75% ke Rp42, Emiten Tak Ada Info Material",
+  "deck": "Bursa minta penjelasan setelah saham WIDI melonjak 75% ke Rp42 dengan volume transaksi naik hampir empat kali lipat dalam sepekan.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIDI_E023A_3cd9e4bf-711b-468b-862b-29082c64b357-20261210084640.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp164 Miliar: [PO] dari KSO Pratiwi-Nindya",
+  "deck": "RGAS dan dua anak usahanya menerima pesanan pembelian Rp163,99 miliar dari KSO Pratiwi-Nindya untuk proyek jaringan gas rumah tangga, setara 157,82 persen ekuitas perseroan.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "transaksi afiliasi",
+   "jaringan gas bumi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_RGAS_E025B_6fc13d24-d064-4500-9558-57d56c0d19b1-20261210083409.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
   "category": "UMKM",
   "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",
@@ -6485,38 +6517,6 @@ var ARTICLES = [
    "delisting"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_DR_E019_ccc9682a-56f7-40e4-a717-579a115bb063-20261202103923.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-bles-rp10-1-per-saham-cair-23-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BLES Rp10,1 per Saham, [Cair] 23 Desember 2026",
-  "deck": "PT Superior Prima Sukses Tbk (BLES) membagikan dividen interim Rp10,1 per saham, total Rp89,79 miliar, dibayarkan 23 Desember 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BLES",
-   "dividen interim",
-   "Superior Prima Sukses",
-   "KSEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BLES_E007_df4e61f3-63ec-43ee-b7a5-3cf2de64cc9a-20261202100120.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pamg-jawab-bursa-utang-ke-pemegang-saham-tembus-rp43-52-miliar",
-  "category": "Aksi Korporasi",
-  "title": "PAMG Jawab Bursa: [Utang] ke Pemegang Saham Tembus Rp43,52 Miliar",
-  "deck": "PAMG menjelaskan ke BEI bahwa utang kepada Direktur Utama Christopher Sumasto Tjia naik 64,80% menjadi Rp43,52 miliar, sementara perusahaan membukukan rugi Rp2,56 miliar pada sembilan bulan 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PAMG",
-   "Bima Sakti Pertiwi",
-   "Mal Pekanbaru",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PAMG_E023A_499e35f1-508c-4feb-bc5e-f704ca53b256-20261202095742.pdf",
   "sourceLabel": "IDX"
  }
 ];

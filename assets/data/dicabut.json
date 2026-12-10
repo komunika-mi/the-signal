@@ -1,0 +1,330 @@
+{
+ "keterangan": "Artikel yang dicabut. URL tetap ada; isinya diganti pengumuman pencabutan beserta alasannya (lihat scripts/dokumen-uji.mjs). Diputuskan pemilik 10 Desember 2026: berita dari dokumen uji coba sistem pelaporan BEI.",
+ "artikel": [
+  {
+   "slug": "potensi-delisting-dmy-shm-suspensi-genap-24-bulan-21-november",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "amortisasi-tes-obl3-19-nov-2027-rp100-m-pokok-obligasi-dipangkas",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rups-dmy-shm-30-november-right-issue-100-000-saham-disetujui",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dividen-tunai-dmy-shm-rp199-per-saham-cair-30-november",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rups-dmy-shm-30-desember-transaksi-material-ditolak",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "private-placement-dmy-shm-30-des-90-000-saham-baru-dilusi-90",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dividen-tunai-dmy-shm-rp960-per-saham-cair-21-november",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dividen-tunai-dmy-shm-rp1-per-saham-cair-5-februari-2027",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "buyback-dmy-shm-21-november-harga-limit-rp2-876-biaya-rp3-514",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rupst-dmy-shm-6-januari-dividen-disetujui-direksi-baru",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "perubahan-pengurus-dmy-shm-direktur-utama-baru-gantikan-arif",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rating-dmy-obl-pefindo-tahan-idaa-stable-untuk-3-seri-obligasi",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dmy-shm-realisasi-dana-ipo-baru-44-6-target-molor-ke-2027",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "penggabungan-usaha-dmy-shm-serap-dummy-distribusi-pangan",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "pkpu-dmy-shm-tagihan-rp805-material-setara-100-total-aset",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "tender-wajib-dmy-shm-21-november-pengendali-baru-pegang-9-22",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dmy-shm-komisaris-kurangi-1-32-juta-saham-hak-suara-2-17",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dividen-dmy-dire-rp100-unit-cair-20-november-2026",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "pemantauan-khusus-dmy-shm-21-november-masuk-imbas-anak-usaha-pkpu",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rups-dmy-shm-18-november-direksi-yoga-gantikan-teguh-yang-mundur",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "transaksi-material-dmy-shm-rp35-miliar-mesin-mi-instan-tanpa-rups",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "transaksi-afiliasi-dmy-shm-beli-kemasan-rp18-m-dari-anak-usaha",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "pkpu-dmy-shm-gugatan-pemasok-rp1-25-miliar-tak-material",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "penggabungan-usaha-dmy-shm-efektif-1-desember-2026",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "pengambilalihan-dmy-shm-investor-baru-incar-600-juta-saham-akuisisi",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "private-placement-dmy-shm-14-desember-terbit-62-5-juta-saham",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rupst-dmy-shm-21-november-komisaris-baru-disetujui",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rupslb-dmy-shm-21-november-stock-split-disetujui",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "efektif-hmetd-dmy-shm-20-november-right-issue-mulai-bergulir",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "rups-dmy-shm-18-november-right-issue-140-25-juta-saham-disetujui",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dividen-tunai-dmy-shm-rp7-saham-cair-11-desember-2026",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "reverse-stock-dmy-shm-5-1-saham-beredar-jadi-250-juta",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "stock-split-dmy-shm-4-desember-rasio-1-2-disetujui",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "right-issue-dmy-shm-10-1-hmetd-rp400-saham-dana-rp54-7-m",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm3-potensi-delisting-suspensi-saham-sudah-18-bulan",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "tender-wajib-testdwhshm-terserap-47-78-dari-80-17-miliar-saham",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "testdwhshm-manajer-investasi-baru-jadi-indo-premier-13-nov",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "testdwhshm-perubahan-pengurus-direksi-dan-komisaris-berganti",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "suspensi-testdwhsh3-13-november-going-concern-perdagangan-disetop",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm3-rampungkan-tender-wajib-beli-5-98-juta-saham",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm-rencanakan-buyback-saham-senilai-rp10-miliar",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm-bagi-dividen-rp100-m-siapkan-rights-issue-rp1-t",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm-rencanakan-hmetd-rp1-triliun-dilusi-maks-20",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "test-shm-panggil-rups-25-november-bahas-dividen-dan-rights-issue",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "bika-masuk-pemantauan-khusus-bei-imbas-ekuitas-negatif",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "saham-bima-disuspensi-bursa-atas-perintah-ojk",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "aadi-resmi-delisting-dari-bursa-efektif-hari-ini",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "saham-test-resmi-delisting-dari-bursa-efektif-26-september",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "dummypoc-masuk-papan-pemantauan-khusus-akibat-likuiditas-rendah",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "saham-bima-disetop-sementara-usai-mogok-karyawan",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "bei-delisting-etf-xbig-efektif-21-september-2026",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "testdire03-delisting-dari-bei-efektif-28-september-2026",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "tks-korsfu-panggil-rups-ada-agenda-baru-saham-bonus",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "tks-korsfu-gelar-rups-bahas-dividen-dan-pmthmetd",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "testsbkd-disuspensi-bei-usai-opini-audit-disclaimer-2-tahun",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "testsbkd-ganti-direktur-utama-dan-satu-komisaris",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "bei-delisting-saham-spusf-efektif-29-agustus-imbas-ojk",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "bei-cabut-mapb-dari-papan-pemantauan-khusus",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "hotl-masuk-papan-pemantauan-khusus-usai-anak-usaha-kena-pkpu",
+   "tanggal": "2026-12-10",
+   "alasan": "uji"
+  },
+  {
+   "slug": "arko-obligasi-hijau-rp21-8-miliar-delisting-2027",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  },
+  {
+   "slug": "arko-obligasi-hijau-rp318-miliar-delisting-per-30-september",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  },
+  {
+   "slug": "obligasi-arko-rp318-miliar-jatuh-tempo-stop-transaksi-30-sep",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  },
+  {
+   "slug": "arko-obligasi-rp318-miliar-jatuh-tempo-dihapus-dari-bei",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  },
+  {
+   "slug": "sril-masuk-papan-pemantauan-khusus-imbas-ekuitas-negatif",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  },
+  {
+   "slug": "kuki-catatkan-obligasi-rp1-miliar-bunga-10-persen",
+   "tanggal": "2026-12-10",
+   "alasan": "dugaan"
+  }
+ ]
+}

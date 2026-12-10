@@ -29,6 +29,7 @@
 import { BASE, log } from './lib.mjs';
 import { GA4_ID, VERIFIKASI_GSC } from './analitik.mjs';
 import { masukGoogle } from './masuk-google.mjs';
+import { JEJAK_UJI } from './dokumen-uji.mjs';
 
 const NOINDEX_ROBOTS = /<meta name="robots" content="[^"]*noindex/i;
 const NOINDEX_GOOGLE = /<meta name="googlebot" content="[^"]*noindex/i;
@@ -379,6 +380,35 @@ async function periksaContoh(locUtama) {
   ok('contoh halaman', contoh.length + ' dari sitemap terbuka untuk Google, berita.html sesuai aturan');
 }
 
+// ---------- dokumen uji coba BEI di halaman untuk Google ----------
+//
+// 10 Desember 2026 ditemukan 65 berita dari dokumen uji coba sistem pelaporan
+// BEI (DMY-SHM, TEST-SHM, surat bernomor TEST-B007-BIMA), dan datanya tampil
+// di agenda, rubrik, peristiwa, tema, serta edisi yang masuk Google. Data
+// palsu di topik keuangan persis yang dinilai paling buruk oleh pedoman
+// Google. SEMUA url sitemap disapu, bukan contoh: kebocorannya dulu justru
+// di halaman daftar yang tidak pernah terambil sebagai contoh.
+async function periksaDokumenUji(locUtama) {
+  if (!locUtama || !locUtama.length) return;
+  const jalur = locUtama.map(u => u.slice(BASE.length));
+  const kena = [];
+  let gagalAmbil = 0;
+  for (let i = 0; i < jalur.length; i += 6) {
+    const hasil = await Promise.all(jalur.slice(i, i + 6).map(async j => ({ j, ...(await ambil(j)) })));
+    for (const h of hasil) {
+      if (h.status !== 200) { gagalAmbil++; continue; }
+      const m = h.teks.match(JEJAK_UJI);
+      if (m) kena.push(h.j + ' (' + m[0] + ')');
+    }
+  }
+  if (kena.length) {
+    return salah('dokumen uji BEI', kena.length + ' halaman untuk Google memuat jejak dokumen uji coba, contoh: ' +
+      kena.slice(0, 3).join(', ') + '. Lihat scripts/dokumen-uji.mjs');
+  }
+  ok('dokumen uji BEI', 'tidak ada di ' + (jalur.length - gagalAmbil) + ' halaman sitemap' +
+    (gagalAmbil ? ' (' + gagalAmbil + ' gagal diambil, diperiksa pemeriksaan lain)' : ''));
+}
+
 // ---------- llms.txt dan feed ----------
 async function periksaLlms() {
   const { status, teks, galat } = await ambil('/llms.txt');
@@ -404,6 +434,7 @@ async function main() {
   await periksaBeranda();
   await periksaArtikel(loc, locBerita);
   await periksaContoh(loc);
+  await periksaDokumenUji(loc);
   await periksaLlms();
   await periksaFeed();
 

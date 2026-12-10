@@ -11,6 +11,7 @@ import { pasangFoto } from './assign-images.mjs';
 import { pastikanFotoArtikel } from './foto-artikel.mjs';
 import { muatTolakan } from './tolakan.mjs';
 import { jenisDariIDX, cariSasaranGabung, sumberArtikel, terapkanPembaruan } from './peristiwa.mjs';
+import { kodeUji, nomorUji } from './dokumen-uji.mjs';
 
 // TARGET SEKARANG MENGIKUTI TUNGGAKAN, tidak lagi dipaku di 8.
 //
@@ -180,7 +181,14 @@ async function main() {
   const semuaKandidat = await ambilKeterbukaan({ maks: MAKS_KANDIDAT * 4, hariKeBelakang: HARI });
   const nonMaterial = semuaKandidat.filter(k => !k.dugaanMaterial).length;
   if (nonMaterial) log('dilewati ' + nonMaterial + ' laporan non-material (tidak diterbitkan sejak 11 Nov 2026)');
+  // DOKUMEN UJI COBA BEI TIDAK DIBERITAKAN, sejak 10 Desember 2026.
+  // Saringan pertama di sini, dari kode emitennya, sebelum satu PDF pun
+  // diunduh. Saringan kedua (nomor surat uji pada emiten asli) menunggu isi
+  // dokumennya terbaca, di dalam loop. Alasan lengkap di dokumen-uji.mjs.
+  const kodeTes = semuaKandidat.filter(k => kodeUji(k.emiten)).length;
+  if (kodeTes) log('dilewati ' + kodeTes + ' dokumen ber-kode emiten uji coba BEI');
   const belumTerbit = semuaKandidat
+    .filter(k => !kodeUji(k.emiten))
     .filter(k => k.dugaanMaterial)
     .filter(k => !k.lampiran || !sumberAda.has(k.lampiran));
   const kandidat = belumTerbit
@@ -205,7 +213,7 @@ async function main() {
   // sasaran yang sama dengan artikel baru: biaya model dan waktunya sama.
   const diperbarui = [];
   let gagalError = 0, ditolak = 0, dilewatiDokumen = 0, errorTerakhir = '';
-  let remah = 0, tanpaInfoBaru = 0;
+  let remah = 0, tanpaInfoBaru = 0, dokumenUji = 0;
   let dipotongWaktu = false;
 
   for (const k of kandidat) {
@@ -254,6 +262,15 @@ async function main() {
           '. Tulis berita HANYA dari judul dan perihal resmi di atas. Sebutkan terang di badan ' +
           'berita bahwa rincian dokumen belum terbaca otomatis dan pembaca bisa membuka dokumen ' +
           'aslinya lewat tautan IDX. JANGAN mengarang angka, nama, tanggal, atau rincian apa pun.]';
+      }
+      // Surat uji coba BEI tentang emiten ASLI: kodenya lolos saringan di atas,
+      // nomor suratnya yang membuka kedoknya (TEST-B007-BIMA, TEST.AADI.001).
+      // Dicatat sebagai tolakan supaya tidak diunduh ulang tiap putaran.
+      if (nomorUji(k.isiDokumen) || nomorUji(k.judulAsli) || nomorUji(k.perihal)) {
+        dokumenUji++;
+        tolakan.catat(kunciTolak(k), 'dokumen uji coba BEI');
+        log('  dokumen uji coba BEI, tidak diberitakan: ' + (k.emiten || '----') + ' ' + String(k.judulAsli || '').slice(0, 48));
+        continue;
       }
       k.angka = k.isiDokumen ? bacaAngkaKepemilikan(k.isiDokumen) : null;
       if (k.isiDokumen) {
@@ -364,6 +381,13 @@ async function main() {
         continue;
       }
 
+      // Pagar terakhir: kode atau nomor uji yang baru muncul di tulisan model.
+      if (kodeUji(hasil.emiten) || nomorUji([hasil.title, hasil.deck, ...(hasil.body || [])].join(' '))) {
+        dokumenUji++;
+        tolakan.catat(kunciTolak(k), 'dokumen uji coba BEI (terbaca di hasil tulisan)');
+        log('  dokumen uji coba BEI, tidak diberitakan: ' + (hasil.emiten || '----') + ' ' + String(hasil.title || '').slice(0, 48));
+        continue;
+      }
       const sidik = hasil.emiten + '|' + hasil.title.replace(/[\[\]]/g, '').toLowerCase();
       if (sidikAda.has(sidik) || baru.some(b => b.slug === hasil.slug)) {
         ditolak++; log('  lewati (kembar): ' + hasil.slug.slice(0, 50)); continue;
@@ -394,6 +418,7 @@ async function main() {
   // baru dicatat akan hilang kalau penyimpanannya ditaruh sesudahnya.
   tolakan.simpan();
 
+  if (dokumenUji) log('dokumen uji coba BEI ditolak: ' + dokumenUji + ' (lihat dokumen-uji.mjs)');
   if (remah || tanpaInfoBaru || diperbarui.length) {
     log('peristiwa: ' + diperbarui.length + ' artikel diperbarui dokumen lanjutan, ' +
       tanpaInfoBaru + ' lanjutan tanpa info baru, ' + remah + ' transaksi remah tidak diterbitkan');

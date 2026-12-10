@@ -566,7 +566,7 @@ var PEKANAN_ARSIP = [
    },
    {
     "judul": "Pengawasan Emiten Kecil Menajam, Minoritas Tergerus",
-    "isi": "Kamis, UVCR mengonfirmasi penerbitan 200 juta saham baru yang seluruhnya mengalir ke pengendali sehingga ROE turun 19,6 persen, HRTA memanggil rapat untuk dilusi hingga 10 persen tanpa harga jelas, dan DPNS maupun IBOS disorot karena keterlambatan laporan keuangan bertahun-tahun. Jumat hingga Sabtu, pola serupa berlanjut, pemegang saham Levoca melepas 3,77 miliar saham BNBR, komisaris dan direksi MPIX masing-masing melepas 80 persen kepemilikan pribadi, BIKA masuk pemantauan khusus karena ekuitas negatif, BIMA disuspensi atas perintah OJK, dan AADI maupun TEST resmi delisting paksa dari bursa. Polanya berulang di banyak emiten berbeda dalam waktu berdekatan, aksi korporasi yang mengurangi porsi pemegang saham minoritas serta keterlambatan tata kelola yang terus disorot otoritas. Arahnya menuju pengawasan yang makin ketat terhadap emiten kecil bermasalah. Yang akan mengujinya adalah jawaban resmi LCKM ke Bursa yang jatuh tempo pekan depan soal hilangnya kepemilikan Maju Mekar 19,36 persen."
+    "isi": "Kamis, UVCR mengonfirmasi penerbitan 200 juta saham baru yang seluruhnya mengalir ke pengendali sehingga ROE turun 19,6 persen, HRTA memanggil rapat untuk dilusi hingga 10 persen tanpa harga jelas, dan DPNS maupun IBOS disorot karena keterlambatan laporan keuangan bertahun-tahun. Jumat hingga Sabtu, pola serupa berlanjut, pemegang saham Levoca melepas 3,77 miliar saham BNBR, sementara komisaris dan direksi MPIX masing-masing melepas 80 persen kepemilikan pribadi. Polanya berulang di banyak emiten berbeda dalam waktu berdekatan, aksi korporasi yang mengurangi porsi pemegang saham minoritas serta keterlambatan tata kelola yang terus disorot otoritas. Arahnya menuju pengawasan yang makin ketat terhadap emiten kecil bermasalah. Yang akan mengujinya adalah jawaban resmi LCKM ke Bursa yang jatuh tempo pekan depan soal hilangnya kepemilikan Maju Mekar 19,36 persen."
    }
   ],
   "menanti": [
@@ -599,7 +599,13 @@ var PEKANAN_ARSIP = [
   "penutup": "Arah pekan depan paling ditentukan oleh apakah RUPSLB ADHI dan WSBP benar merampungkan konversi utang menjadi saham, sementara rilis inflasi September akan menunjukkan apakah tekanan rupiah yang menguat sepanjang pekan ini mulai mereda atau justru menetap.",
   "jumlahEdisi": 4,
   "jumlahBerita": 322,
-  "dibuat": "2026-09-27T17:06:58.264Z"
+  "dibuat": "2026-09-27T17:06:58.264Z",
+  "ralat": {
+   "tanggal": "2026-12-10",
+   "waktu": "2026-12-10T19:20:39+07:00",
+   "label": "10 Desember 2026",
+   "teks": "Versi sebelumnya menyebut BIKA masuk pemantauan khusus, BIMA disuspensi atas perintah OJK, serta AADI dan TEST didelisting paksa. Keempat hal itu berasal dari dokumen uji coba sistem pelaporan Bursa Efek Indonesia, bukan pengumuman resmi, sehingga bagian itu kami hapus. Berita sumbernya juga sudah kami cabut."
+  }
  },
  {
   "tanggal": "2026-09-20",
@@ -773,16 +779,16 @@ var PEKANAN_ARSIP = [
    "selesai": "2026-08-30"
   },
   "rentangLabel": "24 Agustus - 30 Agustus 2026",
-  "judul": "BUMN Karya Melebar ke Pos Indonesia, Bursa dari Tegur ke Delisting",
-  "ringkas": "Sepekan ini menegaskan dua arah yang menguat sejak Senin: distres utang BUMN karya tidak mereda, malah merembet dari ADHI dan PTPP ke WIKA dan akhirnya Pos Indonesia, sementara Bursa Efek Indonesia terus menaikkan level responsnya dari surat teguran rutin sampai delisting paksa satu emiten. Di sisi lain, klaim awal pekan bahwa tekanan kredit masih terkurung di sektor konstruksi pelat merah mulai terbantah begitu sinyal serupa muncul di emiten migas, pelayaran, dan pembayaran digital menjelang akhir pekan.",
+  "judul": "BUMN Karya Melebar ke Pos Indonesia, Bursa dari Tegur ke Sanksi",
+  "ringkas": "Sepekan ini menegaskan dua arah yang menguat sejak Senin: distres utang BUMN karya tidak mereda, malah merembet dari ADHI dan PTPP ke WIKA dan akhirnya Pos Indonesia, sementara Bursa Efek Indonesia terus menaikkan level responsnya dari surat teguran rutin sampai peringatan tertulis dan papan pemantauan khusus. Di sisi lain, klaim awal pekan bahwa tekanan kredit masih terkurung di sektor konstruksi pelat merah mulai terbantah begitu sinyal serupa muncul di emiten migas, pelayaran, dan pembayaran digital menjelang akhir pekan.",
   "pola": [
    {
     "judul": "Distres BUMN Karya Menajam, Merembet ke Pos Indonesia",
     "isi": "Rentetan sepekan menunjukkan tekanan utang BUMN konstruksi terus menajam sekaligus melebar ke luar sektor karya. Senin, ADHI disuspensi BEI di seluruh pasar setelah gagal membayar bunga ke-17 obligasi seri B dan C senilai Rp60,8 miliar yang jatuh tempo 24 Agustus, sementara PTPP memanggil RUPSLB 15 September untuk restrukturisasi lewat Master Restructuring Agreement. Selasa, RUPO ADHI gagal mencapai kuorum sehingga rapat lanjutan digeser ke 11 September. Rabu, WIKA memanggil pemegang sukuk ke empat RUPSU berbeda pada 9-15 September sekaligus memohon pengesampingan gagal bayar bagi hasil ke-14, sementara BEI mengoreksi jadwal kupon ADHI yang justru menumpuk dua kewajiban ke tanggal yang sama. Kamis, Pefindo memangkas peringkat utang PTPP dari idBBB+ ke idBB dengan status pengawasan negatif. Menutup pekan, laporan keuangan WIKA mengonfirmasi ekuitas anjlok ke Rp130 miliar dengan rugi Rp1,55 triliun semester I, dan Pos Indonesia resmi mengajukan permintaan restrukturisasi serta waiver ke pemegang sukuknya, tanda tekanan ini mulai menjalar dari konstruksi ke logistik pelat merah. Arah pekan depan akan ditentukan oleh hasil RUPO dan RUPSU PTPP awal September serta RUPSU sukuk Pos Indonesia pada 4 September, yang menentukan apakah restrukturisasi berjalan tertib atau berujung gagal bayar resmi."
    },
    {
-    "judul": "Bursa Naik Level dari Tegur ke Delisting Nyata",
-    "isi": "Sepanjang pekan, Bursa Efek Indonesia konsisten menaikkan level respons atas pergerakan saham tak wajar, dari sekadar meminta penjelasan menjadi sanksi konkret. Senin, enam emiten menjawab surat volatilitas dengan jawaban serupa, tidak ada informasi material, sementara REFI menerima Peringatan Tertulis I karena telat menyampaikan laporan keuangan dan GTBO masuk Papan Pemantauan Khusus. Rabu dan Kamis pola berulang, empat emiten lain menjawab surat serupa, CSMI dan YPAS diwajibkan menggelar public expose insidentil 28 Agustus, DOOH diminta public expose 4 September, dan BKDP masuk Papan Pemantauan Khusus mulai 28 Agustus. Jumat giliran SAFE ditegur setelah harganya melonjak 24,87 persen dalam sehari, sementara IHSG bertahan di rentang sempit dan ditutup pekan di 6.518,12. Puncaknya, BEI resmi mendelisting paksa saham SPUSF pada 29 Agustus atas perintah OJK, langkah yang jauh lebih tegas dibanding sekadar surat teguran di awal pekan. Arahnya jelas menguat ke pengawasan yang lebih ketat, dan yang akan mengujinya adalah public expose DOOH pada 4 September serta apakah REFI menepati janji merampungkan laporan keuangannya sebelum tenggat 30 September agar tidak naik ke Peringatan Tertulis II."
+    "judul": "Bursa Naik Level dari Tegur ke Sanksi",
+    "isi": "Sepanjang pekan, Bursa Efek Indonesia konsisten menaikkan level respons atas pergerakan saham tak wajar, dari sekadar meminta penjelasan menjadi sanksi konkret. Senin, enam emiten menjawab surat volatilitas dengan jawaban serupa, tidak ada informasi material, sementara REFI menerima Peringatan Tertulis I karena telat menyampaikan laporan keuangan dan GTBO masuk Papan Pemantauan Khusus. Rabu dan Kamis pola berulang, empat emiten lain menjawab surat serupa, CSMI dan YPAS diwajibkan menggelar public expose insidentil 28 Agustus, DOOH diminta public expose 4 September, dan BKDP masuk Papan Pemantauan Khusus mulai 28 Agustus. Jumat giliran SAFE ditegur setelah harganya melonjak 24,87 persen dalam sehari, sementara IHSG bertahan di rentang sempit dan ditutup pekan di 6.518,12. Arahnya jelas menguat ke pengawasan yang lebih ketat, dan yang akan mengujinya adalah public expose DOOH pada 4 September serta apakah REFI menepati janji merampungkan laporan keuangannya sebelum tenggat 30 September agar tidak naik ke Peringatan Tertulis II."
    },
    {
     "judul": "Klaim Kredit Aman Awal Pekan Mulai Terbantah",
@@ -819,7 +825,13 @@ var PEKANAN_ARSIP = [
   "penutup": "Hasil pemungutan suara pemegang obligasi dan sukuk PTPP serta Pos Indonesia awal September menjadi penentu utama, apakah rentetan restrukturisasi BUMN pekan ini berakhir tertib atau meningkat jadi gagal bayar resmi di lebih banyak instrumen.",
   "jumlahEdisi": 5,
   "jumlahBerita": 219,
-  "dibuat": "2026-08-30T15:57:54.023Z"
+  "dibuat": "2026-08-30T15:57:54.023Z",
+  "ralat": {
+   "tanggal": "2026-12-10",
+   "waktu": "2026-12-10T19:20:39+07:00",
+   "label": "10 Desember 2026",
+   "teks": "Versi sebelumnya menyebut BEI mendelisting paksa saham SPUSF pada 29 Agustus atas perintah OJK. Informasi itu berasal dari dokumen uji coba sistem pelaporan Bursa Efek Indonesia, bukan pengumuman resmi, sehingga kalimat itu kami hapus dan judulnya kami sesuaikan. Berita sumbernya juga sudah kami cabut."
+  }
  },
  {
   "tanggal": "2026-08-23",

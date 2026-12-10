@@ -12,13 +12,34 @@ import { NODE_IDENTITAS, RUJUK_ORGANISASI, RUJUK_SITUS, halamanKoleksi, halamanI
 import { kanonisasi, slugTopik, daftarTopik } from './entitas.mjs';
 import { KANONIK_GANDA } from './kanonik-ganda.mjs';
 import { masukGoogle, META_LUAR_GOOGLE, DIPERKAYA } from './masuk-google.mjs';
+import { muatDicabut, artikelUji, ALASAN, PENUTUP, labelTanggal, JEJAK_UJI } from './dokumen-uji.mjs';
 
 function muat(file) {
   const src = fs.readFileSync(path.join(ROOT, 'assets/js', file), 'utf8');
   const i = src.indexOf('['), j = src.lastIndexOf(']');
   return JSON.parse(src.slice(i, j + 1));
 }
-const ARTICLES = muat('articles.js');
+// ARTIKEL YANG DICABUT keluar dari SEMUA daftar di bawah: beranda, arsip,
+// rubrik, agenda, peristiwa, tema, topik, emiten, edisi, sitemap, feed, dan
+// indeks bot. Halamannya sendiri TETAP ADA di URL yang sama, berisi
+// pengumuman pencabutan dan alasannya (dibangun di bagian "artikel dicabut").
+// Daftarnya di assets/data/dicabut.json. Artikel yang ciri dokumen ujinya
+// terbaca dari datanya sendiri ikut dicabut walau belum tercatat, dengan
+// peringatan, supaya kebocoran baru tidak tayang sambil menunggu daftar
+// diperbarui tangan. Latar lengkap di dokumen-uji.mjs.
+const SEMUA_ARTIKEL = muat('articles.js');
+const DICABUT = muatDicabut();
+for (const a of SEMUA_ARTIKEL) {
+  if (!DICABUT.has(a.slug) && artikelUji(a)) {
+    console.warn('PERINGATAN: artikel dari dokumen uji coba BEI belum tercatat di dicabut.json, dicabut otomatis: ' + a.slug);
+    DICABUT.set(a.slug, { tanggal: new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10), alasan: 'uji' });
+  }
+}
+const ARTIKEL_DICABUT = SEMUA_ARTIKEL.filter(a => DICABUT.has(a.slug));
+const ARTICLES = SEMUA_ARTIKEL.filter(a => !DICABUT.has(a.slug));
+for (const slug of DICABUT.keys()) {
+  if (!SEMUA_ARTIKEL.some(a => a.slug === slug)) console.warn('PERINGATAN: dicabut.json menyebut slug yang tidak ada: ' + slug);
+}
 const VIDEOS = muat('videos.js');
 
 // Penjaga peta duplikat. Slug yang tidak ada berarti canonical menunjuk
@@ -1076,6 +1097,43 @@ ARTICLES.forEach(function (a) {
 
   fs.writeFileSync(ROOT + '/berita/' + a.slug + '.html', html, 'utf8');
 });
+
+// ---------- artikel dicabut ----------
+// URL tetap hidup (bukan 404) supaya pembaca yang datang lewat tautan lama
+// tahu beritanya dicabut dan kenapa. Pedoman Pemberitaan Media Siber: berita
+// tidak dihapus diam-diam; pencabutan disertai alasan dan diumumkan.
+// Isi lama TIDAK ditampilkan lagi, kecuali judulnya sebagai penanda. Meta
+// robots noindex (bukan cuma googlebot): isinya keliru, jadi tidak ada mesin
+// pencari atau mesin jawab yang boleh mengindeksnya.
+ARTIKEL_DICABUT.forEach(function (a) {
+  const c = DICABUT.get(a.slug);
+  const label = labelTanggal(c.tanggal);
+  const html = head({
+    title: 'Dicabut: ' + plain(a.title),
+    desc: 'Berita ini dicabut pada ' + label + '. ' + ALASAN[c.alasan],
+    url: articleUrl(a),
+    noindex: true,
+    image: BASE + '/' + a.image,
+  }) +
+    `<div class="rail breadcrumb"><a href="/">Beranda</a> &rsaquo; Berita dicabut</div>` +
+    `<section class="rail article-hero"><div class="hero-teks">` +
+    `<span class="eyebrow">Berita dicabut</span>` +
+    `<h1 class="article-title">Berita ini dicabut</h1>` +
+    `<p class="article-deck">Judul semula: ${esc(plain(a.title))}</p>` +
+    `<div class="hero-meta" style="border-top:none;padding-top:0;margin-top:1rem;">` +
+    `<span>Terbit <span class="num">${esc(a.date)}</span></span>` +
+    `<span>Dicabut <span class="num">${esc(label)}</span></span></div>` +
+    `</div></section>` +
+    `<div class="rail article-layout"><div class="article-main">` +
+    `<aside class="ralat"><b class="ralat-label">Dicabut, ${esc(label)}</b>` +
+    `<p>${esc(ALASAN[c.alasan])}</p><p>${esc(PENUTUP)}</p></aside>` +
+    `<div class="article-source-box"><p>Koreksi dan pencabutan berita di The Signal mengikuti pedoman media siber kami.</p>` +
+    `<a href="/pedoman-media-siber.html">Baca pedoman media siber &rarr;</a>` +
+    `<a class="koreksi-link" href="/kontak.html#koreksi">Menemukan kekeliruan lain? Beri tahu redaksi &rarr;</a></div>` +
+    `</div></div>` + FOOT;
+  fs.writeFileSync(ROOT + '/berita/' + a.slug + '.html', html, 'utf8');
+});
+if (ARTIKEL_DICABUT.length) console.log('artikel dicabut:', ARTIKEL_DICABUT.length, 'halaman pengumuman');
 
 // ---------- video pages ----------
 VIDEOS.forEach(function (v) {
@@ -2285,7 +2343,20 @@ function bersihkanYatim(folder, sahSet) {
   }
   return hapus;
 }
-const yatimBerita = bersihkanYatim("berita", new Set(ARTICLES.map(a => a.slug + ".html")));
+const yatimBerita = bersihkanYatim("berita", new Set(SEMUA_ARTIKEL.map(a => a.slug + ".html")));
+// Halaman topik tidak punya pembersih yatim (topik yang turun di bawah ambang
+// sengaja dibiarkan tayang). Pengecualiannya halaman topik basi yang memuat
+// jejak dokumen uji coba BEI, misalnya /topik/dmy-shm.html: isinya cuma
+// berita yang sudah dicabut, jadi dibuang.
+{
+  const dirTopik = path.join(ROOT, 'topik');
+  let n = 0;
+  if (fs.existsSync(dirTopik)) for (const f of fs.readdirSync(dirTopik)) {
+    if (!f.endsWith('.html') || TOPIK_TAYANG.has(f.slice(0, -5))) continue;
+    if (JEJAK_UJI.test(fs.readFileSync(path.join(dirTopik, f), 'utf8'))) { fs.unlinkSync(path.join(dirTopik, f)); n++; }
+  }
+  if (n) console.log('halaman topik basi berisi dokumen uji dihapus:', n);
+}
 const yatimVideo = bersihkanYatim("tayangan", new Set(VIDEOS.map(v => v.id + ".html")));
 // Halaman emiten dan tema ikut dibersihkan: emiten yang artikelnya sudah
 // terdorong keluar arsip, atau tema yang turun di bawah ambang, tidak boleh

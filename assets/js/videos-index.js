@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "udUOTg1UjMc",
+  "title": "GAPASDAP Gelar Musyawarah Nasional Ke-10",
+  "category": "Industri",
+  "program": "Kabar Pagi",
+  "summary": "Gabungan Pengusaha Angkutan Sungai, Danau, dan Penyeberangan (GAPASDAP) menggelar Musyawarah Nasional ke-10 sebagai forum konsolidasi dan evaluasi organisasi para pelaku usaha penyeberangan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tata kelola asosiasi pengusaha transportasi penyeberangan yang menjadi penunjang konektivitas dan distribusi barang antarwilayah."
+ },
+ {
   "id": "MP4rLB3gCwM",
   "title": "Nataru 2026, Liburan Semarak Ekonomi Bergerak",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Presiden Prabowo Subianto memaparkan perkembangan program Koperasi Desa Merah Putih di New Asia Forum 2026, dengan target 25 ribu koperasi beroperasi pada akhir tahun ini.",
   "takeaway": "Target jumlah koperasi desa ini menjadi indikator perkembangan ekonomi berbasis UMKM di tingkat desa."
- },
- {
-  "id": "pbs4WJrtwps",
-  "title": "Presiden Prabowo: Danantara Catat Profit dalam Satu Tahun",
-  "category": "BUMN",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menyebut sejumlah BUMN di bawah Danantara mengalami kenaikan laba hingga ratusan persen, termasuk perusahaan tambang timah.",
-  "takeaway": "Kinerja Danantara penting diikuti karena menyangkut pengelolaan aset negara dan profitabilitas BUMN."
  }
 ];

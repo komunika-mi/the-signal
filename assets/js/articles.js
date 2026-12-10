@@ -3,6 +3,117 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
+  "category": "Industri",
+  "title": "Harga Kedelai Naik, Pasokan Tahu Tempe Bandung Barat [Seret]",
+  "deck": "KPPU Bandung memantau Pasar Tagog Padalarang karena pasokan tahu dan tempe menyusut akibat kenaikan harga kedelai, menjelang libur Natal dan Tahun Baru.",
+  "image": "assets/img/harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T02:39:47.122Z",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-dampak-kenaikan-harga-kedelai-terhadap-pasokan-tahu-dan-tempe",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "tahu tempe",
+   "kedelai",
+   "KPPU",
+   "Bandung Barat"
+  ],
+  "body": [
+   "Komisi Pengawas Persaingan Usaha (KPPU) perwakilan Bandung turun ke Pasar Tagog Padalarang, Kabupaten Bandung Barat, untuk memeriksa langsung kondisi harga dan pasokan bahan pokok menjelang libur Natal dan Tahun Baru. Perhatian khusus diberikan pada dampak kenaikan harga kedelai terhadap produksi tahu dan tempe, setelah sejumlah perajin di Jawa Barat dilaporkan menghentikan produksi sementara karena biaya bahan baku yang naik.",
+   "Kepala Dinas Perindustrian dan Perdagangan Kabupaten Bandung Barat, R. Eriska Hendrayana, menyebut tahu dan tempe secara umum masih tersedia di pasar tradisional wilayah itu, tetapi pasokan menipis khusus di Pasar Tagog Padalarang dan Pasar Barukai Cisarua. Kekurangan di dua pasar ini diduga terkait pemasok yang berbeda dari pasar lain. Dari pemantauan langsung, pedagang tahu dan tempe di Pasar Tagog Padalarang tidak berjualan sejak 8 Desember 2026 dan baru diperkirakan kembali berdagang pada 11 Desember 2026, meski masih ada pedagang yang menjual tempe dalam jumlah sangat terbatas.",
+   "Saat pedagang kembali berjualan, harga tahu dan tempe diperkirakan naik sekitar Rp500 hingga Rp1.000 per satuan, seiring kenaikan biaya bahan baku kedelai. Di luar dua komoditas itu, harga dan ketersediaan bahan pokok lain di Pasar Tagog Padalarang masih terpantau stabil.",
+   "KPPU Bandung menyatakan akan terus memantau dinamika di tingkat produsen, pemasok, dan pedagang untuk mengidentifikasi potensi masalah dalam rantai pasok, termasuk memastikan tidak ada praktik persaingan usaha tidak sehat menjelang periode libur akhir tahun."
+  ],
+  "fotoAdegan": "A traditional Indonesian market stall with just a few blocks of tempeh and tofu left on a wooden table, early morning light",
+  "fotoSumber": "https://kppu.go.id/uploads/news/1796812504_6b192ed831c93_eba45c0b-68c2-43e1-aeeb-5245fa8c3997.jpeg",
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "takeaway": "Yang berubah di sini bukan aturan baru, tapi dampak kenaikan harga kedelai terhadap pasokan tahu dan tempe di dua pasar tradisional Bandung Barat, yaitu Pasar Tagog Padalarang dan Pasar Barukai Cisarua. Pedagang di kedua pasar itu berhenti berjualan sejak 8 Desember karena bahan bakunya lebih mahal, dan baru diperkirakan jualan lagi pada 11 Desember dengan harga naik Rp500 sampai Rp1.000 per potong. Yang kena dampak langsung adalah pedagang kecil dan konsumen di wilayah itu, karena kenaikan ini terjadi menjelang libur Natal dan Tahun Baru, saat belanja rumah tangga biasanya ikut naik. Arahnya terlihat ke kenaikan harga yang menetap, bukan sekadar kelangkaan sesaat, sebab pemicunya adalah biaya kedelai yang lebih mahal, bukan permintaan musiman yang nanti surut sendiri. Yang akan memastikan pembacaan ini adalah apakah harga tahu dan tempe di Pasar Tagog Padalarang benar-benar kembali ke level semula setelah 11 Desember, atau justru bertahan tinggi meski pasokan sudah pulih.",
+  "imageV": "mxgygbur"
+ },
+ {
+  "slug": "i-eu-cepa-ditarget-berlaku-1-januari-2027",
+  "category": "Global",
+  "title": "I-EU CEPA Ditarget Berlaku [1 Januari 2027]",
+  "deck": "Pemerintah mengejar ratifikasi I-EU CEPA agar berlaku 1 Januari 2027, saat tarif nol berlaku untuk 90,4 persen pos tarif Uni Eropa dan 78,7 persen pos tarif Indonesia.",
+  "image": "assets/img/i-eu-cepa-ditarget-berlaku-1-januari-2027.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T02:38:27.447Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "tarif ekspor",
+   "Kemendag"
+  ],
+  "body": [
+   "Pemerintah melalui Kementerian Perdagangan mengajak pelaku usaha mempersiapkan diri menyambut Indonesia-European Union Comprehensive Economic Partnership Agreement (I-EU CEPA), yang ditargetkan mulai berlaku 1 Januari 2027. Dalam forum sosialisasi bersama EuroCham dan Asosiasi Pengusaha Indonesia (APINDO) di Jakarta, Selasa (8/12), Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri menegaskan Kemendag akan menyediakan informasi pasar, pendampingan teknis, promosi dagang, dan layanan pencocokan bisnis lewat platform InaExport agar eksportir bisa langsung memanfaatkan perjanjian begitu berlaku. Kepastian jadwal ini penting karena menentukan sejak kapan eksportir Indonesia mulai menikmati keringanan tarif saat mengirim barang ke pasar Uni Eropa.",
+   "Secara teknis, I-EU CEPA akan menghapus tarif masuk untuk 90,4 persen pos tarif di Uni Eropa dan 78,7 persen pos tarif di Indonesia, khusus produk yang memenuhi ketentuan asal barang dalam perjanjian. Perjanjian ini membuka akses dua arah antara pasar Uni Eropa yang berpenduduk sekitar 450 juta orang dengan pasar Indonesia yang dihuni lebih dari 290 juta jiwa. Pada 2025, sekitar 56,7 persen ekspor Indonesia ke Uni Eropa terkonsentrasi hanya ke tiga negara, yaitu Belanda, Italia, dan Jerman, sehingga Kemendag berharap CEPA bisa memperluas jangkauan produk Indonesia ke negara-negara UE lainnya.",
+   "Untuk mengejar target awal 2027, pemerintah dan DPR sedang mempercepat proses ratifikasi, sementara aturan pelaksana termasuk daftar tarif preferensi disiapkan secara paralel. Dirjen Perundingan Perdagangan Internasional Kemendag Johni Martha menyebut kedua pihak berupaya mempercepat proses tersebut agar perjanjian segera bisa diimplementasikan, dan mengajak pelaku usaha mempelajari detail teks perjanjian supaya bisa langsung memanfaatkannya sejak hari pertama berlaku.",
+   "Ketua APINDO Shinta Kamdani menyebut proses menuju kesepakatan ini telah berjalan satu dekade, dan kini saatnya pelaku usaha di kedua pihak mendorong realisasi arus dagang dua arah. Ketua EuroCham Indonesia Pirmin Riegger menambahkan tiga hal yang perlu dikawal dalam implementasi, yaitu kemudahan pelaksanaan di lapangan, konsistensi serta kepastian aturan, dan dialog rutin antara pemerintah dengan pelaku usaha untuk menyelesaikan kendala teknis."
+  ],
+  "fotoAdegan": "Workers loading pallets of packaged export goods into a shipping container at a busy Indonesian port, forklift nearby, daylight",
+  "fotoSumber": "https://www.kemendag.go.id/albums/ycFroAClcIy31t4p2yH9NM3FYTQHxKjXaPh8u7ZL.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah bukan sekadar sosialisasi, melainkan target waktu konkret, yaitu I-EU CEPA diharapkan berlaku 1 Januari 2027 dengan tarif masuk nol untuk sebagian besar barang di kedua pasar. Yang langsung terdampak adalah eksportir Indonesia, terutama yang selama ini mengandalkan Belanda, Italia, dan Jerman sebagai tujuan utama ke Uni Eropa. Alasan pemerintah mengejar tanggal tersebut cukup spesifik, yaitu menghindari jeda antara berakhirnya fasilitas GSP, keringanan tarif sepihak yang selama ini diberikan Uni Eropa kepada negara berkembang seperti Indonesia, dengan mulai berlakunya CEPA yang akan menggantikannya. Kalau proses ratifikasi di DPR atau penyusunan aturan tarif preferensi molor dari target, ada risiko eksportir sempat kehilangan keringanan tarif itu di masa transisi sehingga biaya ekspor naik sementara. Yang akan menentukan apakah risiko ini terjadi adalah kecepatan ratifikasi di DPR dan terbitnya aturan turunan tarif preferensi yang disebut sedang disiapkan paralel.",
+  "imageV": "mxgyggf5"
+ },
+ {
+  "slug": "ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026",
+  "category": "Bisnis",
+  "title": "Ekspor Rempah RI ke Taiwan [Naik] 16,26 Persen Sepanjang 2026",
+  "deck": "PT Indoniaga Makmur Sejahtera kembali ekspor rempah senilai Rp1,12 miliar ke Taiwan, menyusul kenaikan ekspor rempah Indonesia ke Taiwan 16,26 persen pada Januari-Oktober 2026.",
+  "image": "assets/img/ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T02:38:21.802Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Ekspor",
+   "Rempah",
+   "Taiwan",
+   "Perdagangan"
+  ],
+  "body": [
+   "PT Indoniaga Makmur Sejahtera (IMS), pelaku usaha rempah yang berbasis di Tangerang Selatan, Banten, kembali mengirim kapulaga dan cengkeh senilai Rp1,12 miliar ke Taiwan pada 8 Desember 2026. Pengiriman ini merupakan ekspor kedua perusahaan tersebut ke Taiwan, setelah ekspor perdana pada 29 September 2026. Keberlanjutan transaksi ini menjadi penanda bahwa permintaan rempah Indonesia di pasar Taiwan tidak berhenti pada satu kali pengiriman saja.",
+   "Masuknya PT IMS ke pasar Taiwan tidak lepas dari fasilitasi Kantor Dagang dan Ekonomi Indonesia (KDEI) di Taipei, lembaga yang menjalankan fungsi perwakilan dagang Indonesia di Taiwan karena kedua negara tidak memiliki hubungan diplomatik resmi. Sebelum menembus pasar tersebut, PT IMS beberapa kali mengikuti pameran dagang yang difasilitasi KDEI, yakni Food Taipei pada Juni 2026 dan Bio Asia Taiwan pada Juli 2026. Rempah yang dikirim kali ini akan digunakan sebagai bahan ramuan herbal tradisional di Taiwan.",
+   "Data Badan Pusat Statistik (BPS) menunjukkan, ekspor empat komoditas rempah utama, yaitu pala, cengkeh, lada, dan jahe, dari Indonesia ke Taiwan naik 16,26 persen pada Januari-Oktober 2026 dibanding periode yang sama tahun sebelumnya. Secara keseluruhan, total perdagangan Indonesia dengan Taiwan pada Januari-Oktober 2026 tercatat US$10,11 miliar, dengan ekspor Indonesia ke Taiwan sebesar US$4,62 miliar. Sebagai pembanding, sepanjang 2025 total perdagangan kedua negara mencapai US$9,95 miliar, dengan ekspor Indonesia US$5,54 miliar dan impor dari Taiwan US$4,41 miliar, sehingga Indonesia mencatat surplus US$1,14 miliar.",
+   "PT IMS sendiri memproduksi berbagai komoditas rempah lain seperti serai, jahe, kayu manis, kemiri, lada, dan gula aren untuk memenuhi kebutuhan pasar dalam negeri maupun luar negeri. Pemilik PT IMS, Ami Amrullah, menyebut pemenuhan standar dan persyaratan pasar Taiwan yang ketat menjadi tantangan utama dalam proses ekspor, yang menurutnya berhasil dipenuhi melalui komitmen menjaga kualitas produk."
+  ],
+  "fotoAdegan": "Workers sorting dried cloves and cardamom pods into burlap sacks inside a spice warehouse, morning light through open doors",
+  "fotoSumber": "https://www.kemendag.go.id/albums/WZ3jyZt4fjXnYWgPyrTXyn6IG2Q4u68JHEPxTLfQ.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah bukan sekadar satu kali kirim barang. Pengiriman rempah senilai Rp1,12 miliar ke Taiwan ini adalah ekspor kedua PT Indoniaga Makmur Sejahtera (IMS) ke negara itu, artinya pembeli di sana kembali memesan setelah transaksi pertama pada September. Data Badan Pusat Statistik menunjukkan ekspor rempah seperti pala, cengkeh, lada, dan jahe dari Indonesia ke Taiwan naik 16,26 persen pada Januari-Oktober 2026 dibanding setahun sebelumnya, padahal total nilai ekspor Indonesia ke Taiwan untuk semua jenis barang pada periode yang sama, kalau disetahunkan, kurang lebih sama saja dengan total setahun penuh 2025. Dengan kata lain, perdagangan Indonesia-Taiwan secara keseluruhan relatif datar, tapi permintaan khusus rempah untuk bahan jamu dan obat herbal tumbuh lebih cepat dari rata-rata itu, dan pelaku usaha kecil seperti PT IMS yang merasakan dampaknya lewat jalur pameran dagang yang difasilitasi kantor perwakilan dagang Indonesia di Taipei. Yang perlu dipantau adalah data ekspor rempah BPS untuk dua bulan terakhir 2026 serta ada atau tidaknya pelaku usaha rempah lain yang menyusul membuka jalur ekspor serupa ke Taiwan.",
+  "imageV": "mxgygi1v"
+ },
+ {
+  "slug": "pnm-polda-metro-jaya-buka-akses-lewat-poliran",
+  "category": "UMKM",
+  "title": "PNM-Polda Metro Jaya Buka Akses Lewat [POLIRAN]",
+  "deck": "PNM dan Polda Metro Jaya menjalankan program POLIRAN untuk membuka pelatihan kerja dan pembiayaan usaha bagi penyandang disabilitas, lansia, dan masyarakat marginal.",
+  "image": "assets/img/pnm-polda-metro-jaya-buka-akses-lewat-poliran.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T09:16:10+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482900-pnm-gandeng-polda-metro-jaya-perluas-peluang-ekonomi-bagi-masyarakat-marginal",
+  "tags": [
+   "PNM",
+   "Polda Metro Jaya",
+   "POLIRAN",
+   "Mekaar"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) menjalin kerja sama dengan Polda Metro Jaya untuk membuka lebih banyak jalur ekonomi bagi kelompok yang selama ini sulit mengakses pekerjaan maupun modal usaha, termasuk penyandang disabilitas dan lanjut usia. Kolaborasi ini dikemas dalam program bernama Polisi Peduli Pengangguran atau POLIRAN, yang menyasar masyarakat agar lebih mandiri secara ekonomi lewat kombinasi pelatihan kerja dan dukungan pembiayaan.",
+   "Ada tiga bentuk kegiatan yang dijalankan dalam kerja sama ini. Difabel Berdaya berisi pelatihan keterampilan dan persiapan kerja khusus untuk penyandang disabilitas. Lansiapreneur mendorong warga lanjut usia tetap berkegiatan ekonomi, sementara KEMBANGS mengarahkan kelompok masyarakat mengubah sampah menjadi barang yang punya nilai jual.",
+   "Direktur Utama PNM, Kindaris, menyebut pemberdayaan semacam ini perlu menjangkau lebih banyak lapisan masyarakat supaya setiap orang punya ruang mengembangkan kemampuan dan menambah penghasilan keluarga. Ia menekankan bahwa dukungan yang diberikan tidak berhenti pada akses pembiayaan, tetapi juga pada keberlanjutan orang-orang tersebut untuk tetap produktif dan berkarya.",
+   "Dari sisi kepolisian, Kapolda Metro Jaya Komjen Dadang Hartanto mengatakan program pemberdayaan seperti ini juga menjadi cara polisi mendekatkan diri dengan masyarakat sekaligus menjawab kebutuhan mereka. Di luar POLIRAN, PNM juga punya program andalan bernama Mekaar yang sudah berjalan, yakni pembiayaan usaha tanpa jaminan untuk perempuan prasejahtera, termasuk istri pengemudi ojek online dan perempuan penyandang disabilitas."
+  ],
+  "fotoAdegan": "Community workers sorting recyclable waste into bins at an urban collection point in a Jakarta backstreet, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1a09d7d2ae9-pnm-gandeng-polda-metro-jaya-perluas-peluang-ekonomi-bagi-masyarakat-marginal_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang benar-benar baru di sini adalah bentuk kerja samanya, PNM merancang tiga kegiatan konkret bersama kepolisian, yakni pelatihan kerja untuk penyandang disabilitas, pendampingan usaha untuk lansia, dan pengelolaan sampah bernilai ekonomi lewat KEMBANGS. Yang kena dampak jelas dari isi beritanya: penyandang disabilitas, warga lanjut usia, kelompok pengelola sampah, dan perempuan prasejahtera penerima Mekaar termasuk istri pengemudi ojek online. Soal ke mana arah program ini, beritanya belum memberi pegangan karena tidak ada angka jumlah peserta yang ditarget, besaran dana yang dikucurkan, atau wilayah pelaksanaan di luar cakupan Polda Metro Jaya yaitu Jakarta Raya. Yang masih perlu dicek adalah apakah PNM dan kepolisian akan merilis data jumlah penerima manfaat atau nilai pembiayaan dari POLIRAN, sebab tanpa itu sulit membedakan apakah ini program berskala kecil di beberapa wilayah atau langkah awal yang akan diperluas ke daerah lain.",
+  "imageV": "mxgygiiv"
+ },
+ {
   "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
   "category": "UMKM",
   "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",

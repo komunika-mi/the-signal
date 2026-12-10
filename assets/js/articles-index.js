@@ -5,6 +5,77 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
+  "category": "Industri",
+  "title": "Harga Kedelai Naik, Pasokan Tahu Tempe Bandung Barat [Seret]",
+  "deck": "KPPU Bandung memantau Pasar Tagog Padalarang karena pasokan tahu dan tempe menyusut akibat kenaikan harga kedelai, menjelang libur Natal dan Tahun Baru.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret.jpg",
+  "imageV": "mxgygbur",
+  "tags": [
+   "tahu tempe",
+   "kedelai",
+   "KPPU",
+   "Bandung Barat"
+  ],
+  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-dampak-kenaikan-harga-kedelai-terhadap-pasokan-tahu-dan-tempe",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "i-eu-cepa-ditarget-berlaku-1-januari-2027",
+  "category": "Global",
+  "title": "I-EU CEPA Ditarget Berlaku [1 Januari 2027]",
+  "deck": "Pemerintah mengejar ratifikasi I-EU CEPA agar berlaku 1 Januari 2027, saat tarif nol berlaku untuk 90,4 persen pos tarif Uni Eropa dan 78,7 persen pos tarif Indonesia.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/i-eu-cepa-ditarget-berlaku-1-januari-2027.jpg",
+  "imageV": "mxgyggf5",
+  "tags": [
+   "I-EU CEPA",
+   "Uni Eropa",
+   "tarif ekspor",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026",
+  "category": "Bisnis",
+  "title": "Ekspor Rempah RI ke Taiwan [Naik] 16,26 Persen Sepanjang 2026",
+  "deck": "PT Indoniaga Makmur Sejahtera kembali ekspor rempah senilai Rp1,12 miliar ke Taiwan, menyusul kenaikan ekspor rempah Indonesia ke Taiwan 16,26 persen pada Januari-Oktober 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026.jpg",
+  "imageV": "mxgygi1v",
+  "tags": [
+   "Ekspor",
+   "Rempah",
+   "Taiwan",
+   "Perdagangan"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "pnm-polda-metro-jaya-buka-akses-lewat-poliran",
+  "category": "UMKM",
+  "title": "PNM-Polda Metro Jaya Buka Akses Lewat [POLIRAN]",
+  "deck": "PNM dan Polda Metro Jaya menjalankan program POLIRAN untuk membuka pelatihan kerja dan pembiayaan usaha bagi penyandang disabilitas, lansia, dan masyarakat marginal.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/pnm-polda-metro-jaya-buka-akses-lewat-poliran.jpg",
+  "imageV": "mxgygiiv",
+  "tags": [
+   "PNM",
+   "Polda Metro Jaya",
+   "POLIRAN",
+   "Mekaar"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482900-pnm-gandeng-polda-metro-jaya-perluas-peluang-ekonomi-bagi-masyarakat-marginal"
+ },
+ {
   "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
   "category": "UMKM",
   "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",
@@ -6447,72 +6518,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PAMG_E023A_499e35f1-508c-4feb-bc5e-f704ca53b256-20261202095742.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "bq-waran-aadibqcz6a-disesuaikan-ikuti-dividen-aadi-us-500-juta",
-  "category": "Aksi Korporasi",
-  "title": "BQ: Waran AADIBQCZ6A [Disesuaikan] Ikuti Dividen AADI US$500 Juta",
-  "deck": "Harga dan rasio pelaksanaan waran AADIBQCZ6A disesuaikan setelah AADI membagikan dividen interim US$500 juta, dibayarkan 11 Desember 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BQ",
-   "AADI",
-   "waran terstruktur",
-   "dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BQ_E019_cbb5968d-a79b-4e42-9654-c00a9955c061-20261202095303.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-dukung-new-asia-forum-2026-di-bali",
-  "category": "BUMN",
-  "title": "BRI [Dukung] New Asia Forum 2026 di Bali",
-  "deck": "BRI menyatakan dukungan terhadap New Asia Forum 2026 yang digagas Danantara Indonesia, forum investasi di Bali untuk memperkuat posisi Indonesia menarik modal global.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/bri-dukung-new-asia-forum-2026-di-bali.jpg",
-  "imageV": "mx5my1pc",
-  "tags": [
-   "BRI",
-   "Danantara Indonesia",
-   "New Asia Forum",
-   "investasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481464-bri-dukung-new-asia-forum-2026-perkuat-investasi-global-di-indonesia"
- },
- {
-  "slug": "ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen",
-  "category": "Perbankan",
-  "title": "PPATK: Dana Korban Scam yang [Dikembalikan] Baru 22 Persen",
-  "deck": "Dari dana hasil penipuan online yang rekeningnya berhasil diblokir otoritas, baru sekitar 22 persen yang kembali ke korban hingga akhir Oktober 2026, menurut data PPATK dan OJK.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/ppatk-dana-korban-scam-yang-dikembalikan-baru-22-persen.jpg",
-  "imageV": "mx5iwqon",
-  "tags": [
-   "PPATK",
-   "pencucian uang",
-   "scam online",
-   "OJK"
-  ],
-  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
-  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1713/melalui-brew-2026-ppatk-dan-aatki-perkuat-peran-strategis-analis-dalam-memerangi-kejahatan-keuangan.html",
-  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
- },
- {
-  "slug": "ri-revisi-uu-konsumen-kejar-aksesi-oecd",
-  "category": "Global",
-  "title": "RI Revisi UU Konsumen, Kejar Aksesi [OECD]",
-  "deck": "Pemerintah merevisi UU Perlindungan Konsumen 1999 untuk mengatur transaksi digital seperti live shopping, seiring proses aksesi RI ke OECD yang menyasar kebijakan perdagangan dan konsumen.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
-  "tags": [
-   "OECD",
-   "Perlindungan Konsumen",
-   "Kemendag",
-   "Perdagangan Digital"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-perbaruan-kebijakan-perlindungan-konsumen",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

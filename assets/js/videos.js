@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "udUOTg1UjMc",
+  "title": "GAPASDAP Gelar Musyawarah Nasional Ke-10",
+  "category": "Industri",
+  "program": "Kabar Pagi",
+  "summary": "Gabungan Pengusaha Angkutan Sungai, Danau, dan Penyeberangan (GAPASDAP) menggelar Musyawarah Nasional ke-10 sebagai forum konsolidasi dan evaluasi organisasi para pelaku usaha penyeberangan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tata kelola asosiasi pengusaha transportasi penyeberangan yang menjadi penunjang konektivitas dan distribusi barang antarwilayah.",
+  "terbit": "2026-12-10T01:56:31+00:00"
+ },
+ {
   "id": "MP4rLB3gCwM",
   "title": "Nataru 2026, Liburan Semarak Ekonomi Bergerak",
   "category": "Makroekonomi",

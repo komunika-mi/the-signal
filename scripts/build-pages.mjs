@@ -653,7 +653,7 @@ function kartuFakta(a) {
     baris.push(['Jenis', 'Siaran pers resmi']);
   } else {
     baris.push(['Sumber', 'tvOneNews']);
-    baris.push(['Jenis', 'Rangkuman redaksi']);
+    baris.push(['Jenis', 'Rangkuman dengan AI']);
   }
 
   baris.push(['Rubrik', '<a href="/rubrik/' + catSlug(a.category) + '.html">' + esc(a.category) + '</a>']);
@@ -809,7 +809,7 @@ const FOOT = `
     <div class="rail footer-grid">
       <div class="footer-brand">
         <div class="logo">The Signal</div>
-        <p>Liputan dan analisis ekonomi Indonesia, dari kebijakan moneter sampai dompet rumah tangga. Dirangkum dari tvOneNews, keterbukaan informasi IDX, dan siaran pers lembaga resmi.</p>
+        <p>Liputan dan analisis ekonomi Indonesia, dari kebijakan moneter sampai dompet rumah tangga. Dirangkum otomatis dengan AI dari tvOneNews, keterbukaan informasi IDX, dan siaran pers lembaga resmi.</p>
         <div class="footer-aksi">
           <a class="btn-telegram" href="https://t.me/thesignalid" target="_blank" rel="noopener">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.7 19.4c-.24 1.08-.88 1.35-1.79.84l-4.93-3.63-2.38 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.13-8.25c.4-.35-.09-.55-.62-.2L6.19 12.6 1.32 11.08c-1.06-.33-1.08-1.06.22-1.57l19.05-7.34c.88-.32 1.65.2 1.35 2.13z"/></svg>
@@ -857,7 +857,7 @@ const FOOT = `
       </div>
     </div>
     <div class="rail footer-bottom">
-      <span>&copy; 2026 The Signal. Dirangkum dari tvOneNews, IDX, dan lembaga resmi, dengan tautan sumber di tiap artikel.</span>
+      <span>&copy; 2026 The Signal. Dirangkum otomatis dengan AI dari tvOneNews, IDX, dan lembaga resmi, dengan tautan sumber di tiap artikel.</span>
       <span>Data pasar dari sumber publik, bukan feed resmi bursa</span>
       <span><a href="/privasi.html">Kebijakan Privasi</a> &middot; <a href="/pedoman-media-siber.html">Pedoman Media Siber</a></span>
     </div>
@@ -1039,11 +1039,11 @@ ARTICLES.forEach(function (a) {
     // sebagai pernyataan yang bersumber. Teksnya sengaja di luar
     // .article-body supaya pengekstrak isi tidak menyatukannya dengan
     // rangkuman yang memang berasal dari dokumen.
-    (a.takeaway ? `<aside class="arah-blok" role="note" aria-label="Pembacaan redaksi">` +
+    (a.takeaway ? `<aside class="arah-blok" role="note" aria-label="Pembacaan AI">` +
       `<b class="arah-label">Arahnya ke mana${a.sentimen ? ` <span class="sentimen sentimen-${a.sentimen}">${
         { positif: 'Cenderung positif', negatif: 'Cenderung negatif', netral: 'Netral' }[a.sentimen]
       }</span>` : ''}</b>` +
-      `<p class="arah-sumber">Pembacaan redaksi The Signal, bukan pernyataan dari sumber.</p>` +
+      `<p class="arah-sumber">Pembacaan ini disusun otomatis dengan AI, bukan pernyataan dari sumber.</p>` +
       `<p class="arah-isi">${esc(a.takeaway)}</p>` +
       `</aside>` : '') +
     blokRalat(a.ralat) +
@@ -1073,9 +1073,9 @@ ARTICLES.forEach(function (a) {
       ? 'Foto dari ' + esc(a.kreditFoto) + ', dipakai sebagai dokumentasi peristiwa yang diberitakan.'
       : 'Foto ilustrasi dibuat dengan AI. Bukan dokumentasi peristiwa yang diberitakan.'}</p>` +
     `<div class="article-source-box"><p>${
-      jenisSumber(a) === 'idx' ? 'Berita ini disusun redaksi The Signal dari keterbukaan informasi resmi yang disampaikan emiten ke Bursa Efek Indonesia. Catatan redaksi bersifat penjelasan, bukan rekomendasi investasi.'
-      : jenisSumber(a) === 'gov' ? 'Berita ini disusun redaksi The Signal dari siaran pers resmi ' + esc(a.sourceLabel) + '. Angka dan ketentuan mengikuti dokumen aslinya; klaim yang belum terverifikasi ditulis sebagai pernyataan lembaga, bukan fakta.'
-      : 'Artikel ini rangkuman editorial The Signal dari liputan tvOneNews, bukan salinan langsung. Untuk versi lengkap dan mutakhir, baca artikel aslinya.'}</p>` +
+      jenisSumber(a) === 'idx' ? 'Berita ini disusun otomatis dengan AI oleh The Signal dari keterbukaan informasi resmi yang disampaikan emiten ke Bursa Efek Indonesia. Pembacaan arahnya bersifat penjelasan, bukan rekomendasi investasi.'
+      : jenisSumber(a) === 'gov' ? 'Berita ini disusun otomatis dengan AI oleh The Signal dari siaran pers resmi ' + esc(a.sourceLabel) + '. Angka dan ketentuan mengikuti dokumen aslinya; klaim yang belum terverifikasi ditulis sebagai pernyataan lembaga, bukan fakta.'
+      : 'Artikel ini rangkuman otomatis dengan AI oleh The Signal dari liputan tvOneNews, bukan salinan langsung. Untuk versi lengkap dan mutakhir, baca artikel aslinya.'}</p>` +
     `<a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener">${
       jenisSumber(a) === 'idx' ? 'Lihat dokumen resmi di IDX &rarr;'
       : jenisSumber(a) === 'gov' ? 'Baca siaran pers asli di ' + esc(a.sourceLabel) + ' &rarr;'
@@ -1190,10 +1190,10 @@ VIDEOS.forEach(function (v) {
     `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>` +
     `<div class="article-video-caption">Sumber tayangan: kanal YouTube resmi tvOneNews</div></div>` +
     `<div class="article-body" style="margin-top:1.8rem;"><p>${esc(v.summary)}</p></div>` +
-    `<div class="video-takeaway catatan-video"><b>Catatan redaksi</b>${esc(v.takeaway)}</div>` +
+    `<div class="video-takeaway catatan-video"><b>Catatan (disusun dengan AI)</b>${esc(v.takeaway)}</div>` +
     `<div class="article-tags"><span class="article-tag">${esc(v.category)}</span>` +
     `<span class="article-tag">${esc(v.program)}</span><span class="article-tag">Video</span></div>` +
-    `<div class="article-source-box"><p>Tayangan ini di-embed langsung dari kanal YouTube resmi tvOneNews. Ringkasan dan catatan redaksi ditulis tim The Signal, bukan transkrip resmi.</p>` +
+    `<div class="article-source-box"><p>Tayangan ini di-embed langsung dari kanal YouTube resmi tvOneNews. Ringkasan dan catatannya disusun otomatis dengan AI oleh The Signal, bukan transkrip resmi.</p>` +
     `<a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Tonton di YouTube tvOneNews &rarr;</a></div>` +
     `</div><aside class="article-side">${KARTU_PASAR}<h4>Tayangan Lain</h4>${relatedHtml}${relArticlesHtml}</aside></div>` + FOOT;
 
@@ -1431,9 +1431,10 @@ function itemLinimasa(a, opsi = {}) {
 }
 const DISCLAIMER_SINYAL =
   `<div class="article-source-box" style="max-width:var(--kolom-baca);margin-top:2rem;">` +
-  `<p>Penilaian arah di halaman ini menyangkut fundamental dan isi dokumen resminya, ` +
-  `bukan anjuran membeli atau menjual saham. Tiap artikel menautkan dokumen aslinya.</p>` +
-  `<a href="/tentang.html">Cara kerja redaksi The Signal &rarr;</a></div>`;
+  `<p>Rangkuman dan penilaian arah di halaman ini disusun otomatis dengan AI dari dokumen resmi. ` +
+  `Penilaiannya menyangkut fundamental dan isi dokumen, bukan anjuran membeli atau menjual saham. ` +
+  `Tiap artikel menautkan dokumen aslinya.</p>` +
+  `<a href="/tentang.html">Cara kerja The Signal &rarr;</a></div>`;
 
 // Urutan kedua membandingkan WAKTU, bukan untaian teks.
 //
@@ -1637,9 +1638,9 @@ for (const p of PERISTIWA) {
     barisSilang('Lihat juga', [{ url: '/emiten/' + p.emiten + '.html', teks: 'Semua laporan ' + p.emiten }]
       .concat(lain.map(x => ({ url: urlPeristiwa(x), teks: namaPeristiwa(x) + ' ' + bulanPeristiwa(x) })))) +
     `<div class="peristiwa-badan">` +
-    (terbaru.takeaway ? `<aside class="arah-blok" role="note" aria-label="Pembacaan redaksi">` +
+    (terbaru.takeaway ? `<aside class="arah-blok" role="note" aria-label="Pembacaan AI">` +
       `<b class="arah-label">Arah terbaru${terbaru.sentimen ? ' ' + chipSentimen(terbaru.sentimen) : ''}</b>` +
-      `<p class="arah-sumber">Pembacaan redaksi The Signal atas laporan terakhir, bukan pernyataan dari sumber.</p>` +
+      `<p class="arah-sumber">Pembacaan atas laporan terakhir ini disusun otomatis dengan AI, bukan pernyataan dari sumber.</p>` +
       `<p class="arah-isi">${esc(terbaru.takeaway)}</p>` +
       `<p class="peristiwa-lanjut"><a href="${articleUrl(terbaru)}">${esc(plain(terbaru.title))} &rarr;</a></p>` +
       `</aside>` : '') +
@@ -2110,7 +2111,7 @@ if (HARIAN) {
     (HARIAN.penutup ? `<p class="harian-penutup">${esc(HARIAN.penutup)}</p>` : '') +
     `</div>` +
     daftarBahan(HARIAN) +
-    `<div class="article-source-box" style="max-width:70ch;"><p>Signal Harian disusun redaksi The Signal ` +
+    `<div class="article-source-box" style="max-width:70ch;"><p>Signal Harian disusun otomatis dengan AI oleh The Signal ` +
     `dari seluruh berita yang terbit hari itu. Isinya pembacaan arah, bukan penilaian benar atau salah ` +
     `atas kebijakan, dan bukan rekomendasi investasi.</p>` +
     `<a href="/berita.html">Baca berita hari ini &rarr;</a></div>` +
@@ -2231,8 +2232,8 @@ if (PEKANAN && PEKANAN.judul) {
       : '') +
     (PEKANAN.penutup ? `<p class="harian-penutup">${esc(PEKANAN.penutup)}</p>` : '') +
     `</div>` +
-    `<div class="article-source-box" style="max-width:70ch;"><p>Signal Mingguan disusun redaksi ` +
-    `The Signal dari seluruh edisi harian dan berita sepekan. Isinya pembacaan arah, bukan ` +
+    `<div class="article-source-box" style="max-width:70ch;"><p>Signal Mingguan disusun otomatis dengan AI ` +
+    `oleh The Signal dari seluruh edisi harian dan berita sepekan. Isinya pembacaan arah, bukan ` +
     `penilaian benar atau salah atas kebijakan, dan bukan rekomendasi investasi. Tanggal pada ` +
     `bagian "yang menanti" diambil dari dokumen resmi yang diberitakan, dan yang berlabel ` +
     `perkiraan mengikuti pola rilis, bukan pengumuman resmi.</p>` +
@@ -2633,7 +2634,7 @@ fs.mkdirSync(ROOT + '/arsip-tayangan', { recursive: true });
         title: 'Arsip Tayangan, halaman ' + hal,
         desc: 'Arsip tayangan video The Signal halaman ' + hal + ' dari ' + total +
           ': ' + isiHal.length + ' tayangan ekonomi dari kanal YouTube tvOneNews ' +
-          'dengan ringkasan dan catatan redaksi.',
+          'dengan ringkasan dan catatan yang disusun dengan AI.',
         url,
         image: BASE + '/assets/img/og-card.jpg', imgW: 1200, imgH: 630,
         navVideo: true,
@@ -2928,9 +2929,11 @@ fs.writeFileSync(ROOT + '/sitemap.xml',
     '- Setiap artikel menyertakan tautan ke dokumen aslinya di kolom sumber dan',
     '  pada properti isBasedOn di data terstrukturnya. Kutip dokumen itu kalau',
     '  Anda butuh sumber primer.',
-    '- Aturan redaksi melarang penambahan fakta di luar sumber. Angka, tanggal,',
-    '  dan nama di artikel berasal dari dokumen yang ditautkan.',
-    '- Bagian "Arahnya ke mana" adalah PEMBACAAN redaksi, bukan fakta dari',
+    '- Artikel, edisi, dan rangkuman peristiwa disusun otomatis dengan AI, di',
+    '  bawah aturan yang melarang penambahan fakta di luar sumber. Angka,',
+    '  tanggal, dan nama seharusnya berasal dari dokumen yang ditautkan;',
+    '  cocokkan dengan dokumen itu sebelum mengutip angka.',
+    '- Bagian "Arahnya ke mana" adalah PEMBACAAN yang disusun AI, bukan fakta dari',
     '  sumber. Bedakan keduanya saat mengutip.',
     '- Kekeliruan yang terkonfirmasi diperbaiki di artikel yang sama disertai',
     '  catatan ralat yang terlihat, dan dateModified pada data terstrukturnya',
@@ -3020,7 +3023,7 @@ function isiFeed(h) {
   if (h.penutup) bagian.push('<p>' + esc(h.penutup) + '</p>');
   bagian.push('<hr>');
   bagian.push('<p><a href="' + BASE + '/signal-harian.html">Baca di situs</a> &middot; ' +
-    'Signal Harian dirangkai redaksi The Signal dari berita ekonomi hari itu, ' +
+    'Signal Harian dirangkai otomatis dengan AI oleh The Signal dari berita ekonomi hari itu, ' +
     'bersumber dari tvOneNews, keterbukaan informasi IDX, dan siaran pers lembaga resmi.</p>');
   return bagian.join('\n');
 }

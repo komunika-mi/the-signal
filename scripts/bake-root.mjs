@@ -296,7 +296,7 @@ function sumberRingkas(ARTICLES) {
   if (adaIdx) bagian.push('keterbukaan informasi emiten di Bursa Efek Indonesia');
   if (nama.length) bagian.push('siaran pers resmi ' + gabungDaftar(nama, 'serta'));
   if (!bagian.length) return '';
-  return 'Redaksi The Signal merangkum dari ' + gabungDaftar(bagian, 'dan') +
+  return 'The Signal merangkum secara otomatis dengan AI dari ' + gabungDaftar(bagian, 'dan') +
     '. Tiap artikel menyertakan tautan ke berita atau dokumen aslinya.';
 }
 

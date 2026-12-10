@@ -136,10 +136,11 @@ async function periksaSitemap() {
   const { status, teks, galat } = await ambil('/sitemap.xml');
   if (status !== 200) return salah('sitemap.xml', 'status ' + status + (galat ? ' (' + galat + ')' : ''));
   const loc = antara(teks, '<loc>', '</loc>');
-  // 50, bukan 100 seperti dulu: sejak 27 November 2026 sitemap hanya memuat
-  // halaman untuk Google, sekitar 110 sampai 200 URL. Di bawah 50 berarti
-  // ada jenis halaman yang hilang utuh, misalnya semua rubrik atau peristiwa.
-  if (loc.length < 50) return salah('sitemap.xml', 'cuma ' + loc.length + ' url, terlalu sedikit');
+  // 15: sejak 10 Desember 2026 edisi, peristiwa, dan tema hanya masuk setelah
+  // diperiksa orang (masuk-google.mjs), jadi bawaannya tinggal 10 halaman
+  // tetap dan 14 rubrik. Di bawah 15 berarti ada jenis halaman yang hilang
+  // utuh, misalnya semua rubrik.
+  if (loc.length < 15) return salah('sitemap.xml', 'cuma ' + loc.length + ' url, terlalu sedikit');
   const asing = loc.filter(u => !u.startsWith(BASE + '/'));
   if (asing.length) return salah('sitemap.xml', asing.length + ' url bukan milik ' + BASE);
   // Saringan masuk-google rusak = ribuan halaman otomatis kembali diajukan ke

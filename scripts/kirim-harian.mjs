@@ -223,8 +223,8 @@ function badanEmail(h) {
   // email lama seminggu kemudian tidak boleh mendarat di edisi lain.
   b.push('<p><a href="' + BASE + '/signal-harian.html?edisi=' + esc(h.tanggal) +
     '">Baca edisi ini di situs</a></p>');
-  b.push('<p style="font-size:13px;color:#6b6858">Signal Harian dirangkai redaksi ' +
-    'The Signal dari berita ekonomi hari itu, bersumber dari tvOneNews, keterbukaan ' +
+  b.push('<p style="font-size:13px;color:#6b6858">Signal Harian dirangkai otomatis ' +
+    'dengan AI oleh The Signal dari berita ekonomi hari itu, bersumber dari tvOneNews, keterbukaan ' +
     'informasi IDX, dan siaran pers lembaga resmi. Tiap artikel di situs menyertakan ' +
     'tautan ke dokumen aslinya.</p>');
   return b.join('\n');

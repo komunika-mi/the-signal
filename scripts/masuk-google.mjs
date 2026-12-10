@@ -52,10 +52,29 @@ const HALAMAN_TETAP = new Set([
   '/pedoman-media-siber.html',
 ]);
 
-// Rubrik, rangkuman peristiwa, dan tema. Rangkuman peristiwa di bawah tiga
-// dokumen sudah ber-noindex robots sendiri (AMBANG_INDEKS_PERISTIWA di
-// build-pages.mjs), jadi tidak perlu disaring ulang di sini.
-const POLA_TETAP = /^\/(rubrik|peristiwa|tema)\/[^/]+\.html$/;
+// Rubrik: daftar berita per bidang.
+const POLA_TETAP = /^\/rubrik\/[^/]+\.html$/;
+
+// TEKS AI YANG DIPERIKSA ORANG, sejak 10 Desember 2026.
+//
+// Edisi Signal Harian dan Mingguan, rangkuman peristiwa, dan halaman tema
+// adalah tulisan AI yang terbit tanpa dibaca orang lebih dulu. Panduan
+// Google untuk konten AI meminta semuanya "manually factcheck and review"
+// sebelum terbit, dan kasus dokumen uji coba BEI (dicabut 10 Desember)
+// membuktikan kenapa: data palsu ikut tampil di halaman-halaman ini.
+// Disetujui pemilik 10 Desember 2026: halaman jenis ini keluar dari Google,
+// lalu masuk lagi SATU PER SATU setelah dibaca orang. Tetap tayang untuk
+// pembaca dan tetap terindeks Bing.
+//
+// Cara memasukkan kembali: tambahkan ke assets/data/masuk-google.json
+//   { "halaman": [ { "url": "/edisi/mingguan-2026-12-07.html",
+//                    "penyunting": "Nama orang yang membaca", "tanggal": "2026-12-11" } ] }
+// Tanpa nama penyunting, entri diabaikan. Halaman peristiwa dan tema terus
+// diperbarui otomatis; kalau isinya berubah banyak, bacalah ulang lalu
+// perbarui tanggalnya, atau keluarkan entrinya.
+// Rangkuman peristiwa di bawah tiga dokumen tetap ber-noindex robots sendiri
+// (AMBANG_INDEKS_PERISTIWA di build-pages.mjs), diperiksa atau tidak.
+const POLA_DIPERIKSA = /^\/(?:(?:peristiwa|tema|edisi)\/[^/]+\.html|signal-harian\.html|signal-mingguan\.html)$/;
 
 // Diputuskan pemilik 27 November 2026: halaman emiten dan dua halaman induk
 // daftar keluar, edisi Signal Harian dan Mingguan masuk. Halaman emiten tetap
@@ -63,7 +82,7 @@ const POLA_TETAP = /^\/(rubrik|peristiwa|tema)\/[^/]+\.html$/;
 // Google. Membalik salah satu pilihan cukup mengubah nilainya di sini.
 export const PILIHAN = {
   emiten: false,        // /emiten.html dan /emiten/KODE.html
-  edisi: true,          // /signal-harian.html, /signal-mingguan.html, /edisi/*
+  // edisi: sejak 10 Desember 2026 mengikuti POLA_DIPERIKSA di atas.
   indukDaftar: false,   // /berita.html dan /video.html
 };
 
@@ -83,14 +102,23 @@ function muatDiperkaya() {
 }
 export const DIPERKAYA = muatDiperkaya();
 
+function muatDiperiksa() {
+  const p = path.join(ROOT, 'assets/data/masuk-google.json');
+  if (!fs.existsSync(p)) return new Map();
+  const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+  return new Map((data.halaman || [])
+    .filter(x => x && x.url && String(x.penyunting || '').trim() && x.tanggal)
+    .map(x => [String(x.url).replace(/^https?:\/\/[^/]+/, ''), x]));
+}
+export const DIPERIKSA = muatDiperiksa();
+
 export function masukGoogle(url) {
   const u = String(url || '').replace(/^https?:\/\/[^/]+/, '').split(/[?#]/)[0];
   if (HALAMAN_TETAP.has(u) || POLA_TETAP.test(u)) return true;
+  if (POLA_DIPERIKSA.test(u)) return DIPERIKSA.has(u);
   const artikel = u.match(/^\/berita\/([^/]+)\.html$/);
   if (artikel) return DIPERKAYA.has(artikel[1]);
   if (u === '/emiten.html' || /^\/emiten\/[^/]+\.html$/.test(u)) return PILIHAN.emiten;
-  if (u === '/signal-harian.html' || u === '/signal-mingguan.html' ||
-      /^\/edisi\/[^/]+\.html$/.test(u)) return PILIHAN.edisi;
   if (u === '/berita.html' || u === '/video.html') return PILIHAN.indukDaftar;
   // Sisanya: tayangan, topik, arsip berita, arsip tayangan, dan jenis
   // halaman baru apa pun.

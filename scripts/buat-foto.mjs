@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, log, UA, wajibAlat, dijalankanLangsung } from './lib.mjs';
+import { tandaiAI } from './tanda-ai.mjs';
 
 const MODEL = process.env.FOTO_MODEL || 'z_image';
 const IMG_DIR = path.join(ROOT, 'assets/img');
@@ -75,6 +76,9 @@ export function buatFoto(nama, isiPrompt) {
     '-vf', 'scale=1200:-2', '-update', '1', '-q:v', '7',
     '-map_metadata', '-1', tujuan], { encoding: 'utf8' });
   fs.rmSync(tmp + '.png', { force: true });
+  // -map_metadata -1 di atas membuang semua metadata; penanda AI ditanam
+  // sesudahnya (lihat tanda-ai.mjs).
+  tandaiAI(tujuan);
 
   const kb = Math.round(fs.statSync(tujuan).size / 1024);
   log('OK ' + nama + '.jpg (' + kb + ' KB)');

@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "belanja-akhir-tahun-ditarget-rp45-triliun-lewat-program-bina",
+  "category": "Bisnis",
+  "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
+  "deck": "Pemerintah menargetkan transaksi Rp45 triliun dari program belanja BINA Indonesia Great Sale 2026 untuk mendorong konsumsi domestik menjelang libur akhir tahun.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "BINA Indonesia Great Sale",
+   "Konsumsi Domestik",
+   "Airlangga Hartarto",
+   "UMKM"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7300/dorong-konsumsi-domestik-dan-perkuat-aktivitas-perdagangan-bina-indonesia-great-sale-2026-targetkan-transaksi-rp45-triliun",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "bri-peduli-latih-dan-magangkan-disabilitas-di-makassar",
+  "category": "BUMN",
+  "title": "BRI Peduli Latih dan Magangkan [Disabilitas] di Makassar",
+  "deck": "BRI Peduli menggelar pelatihan dan pemagangan bagi 90 penyandang disabilitas di Makassar dan sekitarnya, lalu menyalurkan mereka ke 44 mitra magang dari delapan sektor usaha.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/bri-peduli-latih-dan-magangkan-disabilitas-di-makassar.jpg",
+  "imageV": "mxh7zqrd",
+  "tags": [
+   "BRI Peduli",
+   "disabilitas",
+   "TJSL",
+   "BBRI"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482944-bri-peduli-buka-peluang-kerja-bagi-penyandang-disabilitas"
+ },
+ {
   "slug": "trja-jelaskan-lonjakan-transaksi-tak-ada-info-material-baru",
   "category": "Aksi Korporasi",
   "title": "TRJA Jelaskan Lonjakan Transaksi: [Tak Ada] Info Material Baru",
@@ -537,7 +570,7 @@ var ARTICLES = [
   "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
   "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
   "date": "9 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -2362,7 +2395,7 @@ var ARTICLES = [
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
   "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
   "date": "7 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "SETARA",
@@ -2378,7 +2411,7 @@ var ARTICLES = [
   "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
   "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
   "date": "7 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -2955,7 +2988,7 @@ var ARTICLES = [
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
   "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
   "date": "7 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "MBG",
    "KPPU",
@@ -3661,7 +3694,7 @@ var ARTICLES = [
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
   "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
   "date": "4 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/negosiasi-dagang-meja.jpg",
   "tags": [
    "Harbolnas",
    "UMKM",
@@ -5490,7 +5523,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -5506,7 +5539,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan [Persekongkolan] Revitalisasi Pasar Ciparay",
   "deck": "KPPU memeriksa kepala desa dan seorang pedagang Pasar Ciparay untuk menelusuri proses pemilihan mitra revitalisasi, menjelang pemeriksaan Terlapor pada 8 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -6483,39 +6516,6 @@ var ARTICLES = [
    "Laba Bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_STTP_E003_3af6a0a5-e87c-4177-a3ae-c66a9d99a7e6-20261202132521.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
-  "category": "BUMN",
-  "title": "Telkom Lanjutkan [Perampingan] 50 Anak Usaha",
-  "deck": "Telkom merampingkan 50 dari 68 anak usaha, 28 selesai dan 22 sisanya ditargetkan tuntas akhir 2026, sejalan dengan peralihan perannya jadi pengelola strategi dan modal grup.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/telkom-lanjutkan-perampingan-50-anak-usaha.jpg",
-  "imageV": "mx5tjzw3",
-  "tags": [
-   "Telkom",
-   "BUMN",
-   "restrukturisasi",
-   "TelkomGroup"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481502-fokus-bangun-bisnis-yang-lebih-kompetitif-telkom-lanjutkan-streamlining"
- },
- {
-  "slug": "go-private-igar-rupslb-9-desember-buyback-rp1-050-saham",
-  "category": "Aksi Korporasi",
-  "title": "Go Private IGAR, RUPSLB 9 Desember: [Buyback] Rp1.050/Saham",
-  "deck": "IGAR berencana go private dan delisting dari BEI, membeli kembali 155,6 juta saham publik (16,78%) senilai maksimal Rp163,44 miliar pada harga Rp1.050 per saham.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IGAR",
-   "go private",
-   "delisting",
-   "buyback saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_IGAR_E019_88c029db-78f0-4558-b7c0-b81db5069197-20261202124257.pdf",
   "sourceLabel": "IDX"
  }
 ];

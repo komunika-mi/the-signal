@@ -85578,8 +85578,8 @@ var ARTICLES = [
  {
   "slug": "bren-siapkan-buyback-saham-senilai-rp1-triliun",
   "category": "Aksi Korporasi",
-  "title": "Buyback BREN Dihentikan 9 Desember: [Penghentian] Jelang Periode Baru",
-  "deck": "BREN mempersingkat periode buyback dari rencana berakhir 31 Desember 2026 menjadi 9 Desember 2026, dan berencana membuka periode buyback baru dengan jumlah dana yang disesuaikan.",
+  "title": "Buyback BREN Rp2 Triliun: [Periode Baru] Mulai 10 Desember",
+  "deck": "BREN membuka periode buyback baru senilai maksimal Rp2 triliun pada 10 Desember 2026 hingga 28 Februari 2027, menggantikan rencana lama yang dihentikan lebih cepat pada 9 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 Oktober 2026",
   "isoDate": "2026-10-19T08:12:39",
@@ -85588,18 +85588,18 @@ var ARTICLES = [
   "emiten": "BREN",
   "tags": [
    "BREN",
-   "buyback saham",
-   "saham treasuri",
-   "Barito Renewables Energy"
+   "buyback",
+   "Barito Renewables",
+   "pasar modal"
   ],
   "body": [
-   "PT Barito Renewables Energy Tbk (BREN) menghentikan lebih cepat periode pembelian kembali saham (buyback) yang sedang berjalan. Awalnya dijadwalkan berakhir 31 Desember 2026, perseroan memutuskan menghentikannya pada 9 Desember 2026 di penutupan sesi kedua perdagangan Bursa Efek Indonesia, menurut keterbukaan informasi yang disampaikan pada hari yang sama.",
-   "Perseroan menyebut penghentian ini dilakukan karena berencana menyesuaikan jangka waktu program buyback dengan periode baru, sejalan dengan perpanjangan kebijakan OJK soal pembelian kembali saham pada kondisi pasar yang berfluktuasi, berdasarkan Surat OJK No. S-137/D.04/2026 tanggal 25 Oktober 2026. Perseroan juga akan mengubah jumlah dana yang dialokasikan untuk program tersebut, meski besaran dana yang baru belum diumumkan dalam dokumen ini. Perseroan menegaskan penghentian ini tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, atau kelangsungan usahanya.",
-   "Buyback ini awalnya diumumkan pada 19 Oktober 2026 dengan dana maksimal Rp1 triliun yang diambil dari kas internal perseroan, dengan PT BNI Sekuritas sebagai pelaksana pembelian di bursa dan tanpa batas volume pembelian harian. Berdasarkan proforma keuangan per 30 Juni 2026 yang disertakan dalam pengumuman awal, ekuitas perseroan diproyeksikan berkurang sekitar US$55,72 juta akibat buyback ini, sementara laba per saham dasar diperkirakan tetap di 0,00065 dolar AS karena jumlah saham BREN yang sangat besar membuat dampak proporsionalnya kecil.",
-   "Saham yang sudah dibeli balik selama periode yang baru dihentikan ini tetap berstatus saham treasuri, yang berarti tidak memiliki hak suara, tidak dihitung dalam kuorum rapat umum pemegang saham, dan tidak berhak menerima dividen selama belum dialihkan. Sesuai Pasal 16 POJK 29/2023, perseroan wajib mengalihkan saham treasuri ini dalam waktu tiga tahun sejak periode buyback berakhir, dan harus menentukan metode pengalihannya dalam 30 hari setelah periode berakhir, misalnya dijual kembali di bursa, ditarik lewat pengurangan modal, atau digunakan untuk program kepemilikan saham karyawan."
+   "PT Barito Renewables Energy Tbk (BREN) resmi membuka periode baru pembelian kembali saham (buyback) mulai 10 Desember 2026 hingga 28 Februari 2027, dengan dana yang dialokasikan naik dua kali lipat menjadi maksimal Rp2 triliun dari sebelumnya Rp1 triliun. Menurut keterbukaan informasi yang disampaikan pada 10 Desember 2026, perseroan menetapkan batas harga pembelian di Rp4.200 per saham dan tetap menggunakan kas internal sebagai sumber dana, dengan PT BNI Sekuritas sebagai pelaksana pembelian di bursa.",
+   "Rencana ini merupakan kelanjutan dari program buyback sebelumnya yang dihentikan lebih cepat pada 9 Desember 2026, dari jadwal awal yang semestinya berakhir 31 Desember 2026. Penghentian dini itu dilakukan perseroan untuk menyesuaikan periode dan jumlah dana buyback dengan perpanjangan kebijakan OJK soal pembelian kembali saham pada kondisi pasar yang berfluktuasi, sesuai Surat OJK No. S-137/D.04/2026 tanggal 25 Oktober 2026 yang memperpanjang surat sebelumnya, S-102/D.04/2025.",
+   "Berdasarkan proforma laporan keuangan per 30 September 2026, pelaksanaan buyback senilai Rp2 triliun ini diperkirakan mengurangi ekuitas perseroan sekitar US$108,8 juta, dari sebelumnya US$1,01 miliar menjadi US$900,1 juta, dengan kurs acuan Rp18.380 per dolar AS pada 9 Desember 2026. Sementara itu, laba per saham dasar diperkirakan naik tipis dari 0,00099 dolar AS menjadi 0,00100 dolar AS karena jumlah saham beredar yang mengecil akibat buyback.",
+   "Seperti pada periode sebelumnya, saham hasil buyback akan disimpan sebagai saham treasuri yang tidak memiliki hak suara, tidak dihitung dalam kuorum rapat umum pemegang saham, dan tidak berhak menerima dividen selama belum dialihkan. Sesuai Pasal 16 POJK 29/2023, perseroan wajib mengalihkan saham tersebut dalam waktu tiga tahun sejak periode buyback berakhir, dengan metode pengalihan yang harus ditentukan dalam 30 hari setelah buyback selesai dilaksanakan atau periode berakhir, misalnya dijual kembali di bursa, ditarik lewat pengurangan modal, atau digunakan untuk program kepemilikan saham karyawan."
   ],
   "fotoAdegan": "Steam rising from geothermal power plant cooling towers surrounded by misty green highlands, overcast morning light",
-  "takeaway": "Laporan ini condong netral bagi BREN, karena penghentian dini buyback ini bersifat administratif untuk menyiapkan periode dan jumlah dana baru, bukan sinyal perubahan arah kebijakan korporasi, dan perseroan sendiri menegaskan tidak ada dampak material terhadap operasional maupun keuangannya. Pos yang tersentuh adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, yang sebelumnya diproyeksikan berkurang akibat kas yang keluar untuk membeli saham sendiri, namun besaran dampaknya terhadap periode buyback yang baru belum bisa dihitung karena jumlah dana baru belum diumumkan. Jumlah saham beredar dan laba per saham juga relevan dipantau karena saham hasil buyback disimpan sebagai saham treasuri yang mengubah proporsi saham yang aktif diperdagangkan, meski dampaknya selama ini kecil karena skala saham BREN yang besar. Yang perlu dipantau pemegang saham selanjutnya adalah pengumuman periode buyback baru beserta jumlah dana yang disesuaikan, serta tenggat 30 hari sejak periode buyback berakhir bagi perseroan untuk menentukan metode pengalihan saham treasuri sesuai Pasal 16 POJK 29/2023.",
+  "takeaway": "Laporan ini condong netral bagi BREN: menaikkan dana buyback dari Rp1 triliun menjadi Rp2 triliun menunjukkan perseroan merasa kas internalnya cukup kuat untuk program yang lebih besar tanpa menambah utang, tapi ekuitas yang tergerus ikut membesar sehingga ini belum bisa disebut sinyal positif murni. Pos yang tersentuh adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, yang menurut proforma per 30 September 2026 berkurang sekitar US$108,8 juta menjadi US$900,1 juta karena kas yang dipakai membeli saham sendiri; jumlah saham beredar juga ikut tersimpan sebagai saham treasuri tanpa hak suara dan hak dividen, meski dampaknya ke laba per saham nyaris nol karena skala saham BREN yang sangat besar. Yang perlu dipantau pemegang saham berikutnya adalah realisasi pembelian sepanjang periode 10 Desember 2026 hingga 28 Februari 2027, serta tenggat 30 hari setelah buyback selesai atau periode berakhir bagi perseroan untuk menentukan metode pengalihan saham treasuri sesuai Pasal 16 POJK 29/2023.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -85607,13 +85607,27 @@ var ARTICLES = [
     "ringkas": "BREN hentikan periode buyback lebih cepat ke 9 Desember 2026, akan buka periode baru dengan dana yang disesuaikan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3-20261209195552.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penghentian Periode Pembelian Kembali Saham (Buyback)"
+   },
+   {
+    "tanggal": "2026-12-10T07:08:44",
+    "ringkas": "BREN membuka periode buyback baru Rp2 triliun pada 10 Desember 2026-28 Februari 2027, dua kali lipat dari dana sebelumnya Rp1 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00-20261210070846.pdf",
+    "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan"
    }
   ],
-  "diperbarui": "2026-12-09T19:55:50",
+  "diperbarui": "2026-12-10T07:08:44",
   "jadwal": [
    {
     "tanggal": "2026-12-09",
-    "acara": "Periode pembelian kembali saham (buyback) resmi berakhir"
+    "acara": "Periode buyback lama resmi berakhir"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Periode buyback baru Rp2 triliun resmi dimulai"
+   },
+   {
+    "tanggal": "2027-02-28",
+    "acara": "Periode buyback baru dijadwalkan berakhir"
    }
   ],
   "peristiwa": "buyback"

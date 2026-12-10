@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-09T08:00:48.787+07:00",
+ "diperbarui": "2026-12-10T12:15:59.633+07:00",
  "entri": [
+  {
+   "id": "2026-12-10-2",
+   "edisi": "2026-12-10",
+   "benang": "Diversifikasi Pasar Ekspor Makin Konkret",
+   "klaim": "Pasar ekspor Indonesia tidak lagi bersandar pada tujuan tradisional saja, sebagaimana ditunjukkan oleh kenaikan 16,26 persen ekspor rempah ke Taiwan dan target pemberlakuan I-EU CEPA, dan momentum diversifikasi ini akan berlanjut dengan rampungnya ratifikasi I-EU CEPA sebelum tenggatnya.",
+   "penanda": "Rampung atau tidaknya ratifikasi I-EU CEPA sebelum berlaku",
+   "tenggat": "2027-01-01",
+   "tenggatLabel": "tenggat 1 Januari 2027 yang disebut pemerintah sendiri",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-10-1",
+   "edisi": "2026-12-10",
+   "benang": "Validasi Eksternal Perkuat Optimisme Pertumbuhan",
+   "klaim": "Optimisme terhadap pertumbuhan ekonomi RI 2026, yang disokong oleh revisi naik proyeksi ADB (5,2 ke 5,4 persen) dan Bank Dunia (5,0 ke 5,3 persen) serta melebarnya kewajiban neto investasi internasional RI akibat derasnya modal asing masuk, akan terus berlanjut dan terkonfirmasi.",
+   "penanda": "Rilis pertumbuhan ekonomi triwulan IV 2026 oleh BPS",
+   "tenggat": "2027-02-10",
+   "tenggatLabel": "diperkirakan terbit awal Februari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-08-2",
    "edisi": "2026-12-08",

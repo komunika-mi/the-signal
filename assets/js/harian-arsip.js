@@ -2,6 +2,37 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-10",
+  "tanggalLabel": "Kamis, 10 Desember 2026",
+  "judul": "Optimisme Pertumbuhan Terkonfirmasi, Ekspor Meluas",
+  "ringkas": "Dua lembaga internasional menaikkan proyeksi pertumbuhan RI 2026 persis saat modal asing makin deras masuk, sementara ekspor merambah pasar baru lewat Taiwan dan rencana CEPA dengan Uni Eropa.",
+  "benang": [
+   {
+    "judul": "Validasi Eksternal Perkuat Optimisme Pertumbuhan",
+    "isi": "ADB menaikkan proyeksi pertumbuhan ekonomi RI 2026 dari 5,2 persen menjadi 5,4 persen, Bank Dunia dari 5,0 persen menjadi 5,3 persen, keduanya kini mendekati realisasi riil triwulan III yang sudah 5,47 persen. Bersamaan dengan itu, Bank Indonesia mencatat kewajiban neto investasi internasional RI melebar dari US$197,2 miliar menjadi US$202,9 miliar pada triwulan III, karena dana asing yang masuk ke saham, obligasi, dan investasi langsung naik 1,6 persen, lebih cepat dibanding aset Indonesia di luar negeri yang naik 1,2 persen. Kedua sinyal bergerak ke arah yang sama, lembaga di luar pemerintah menilai ekonomi RI makin solid, dan modal asing pun makin banyak masuk ketimbang keluar. Arah ini melanjutkan benang Kejar Target 6% 2027 dari edisi Selasa lalu, kini dengan sokongan angka dari pihak luar pemerintah sendiri. Penguat atau pematah arah ini akan terlihat dari rilis pertumbuhan ekonomi triwulan IV 2026 oleh BPS, yang diperkirakan terbit awal Februari 2027."
+   },
+   {
+    "judul": "Diversifikasi Pasar Ekspor Makin Konkret",
+    "isi": "Ekspor rempah RI ke Taiwan naik 16,26 persen pada Januari-Oktober 2026, dibuktikan dengan PT Indoniaga Makmur Sejahtera yang kembali mengirim rempah senilai Rp1,12 miliar setelah transaksi pertamanya pada September. Di jalur lain, pemerintah menargetkan I-EU CEPA berlaku 1 Januari 2027, dengan tarif nol untuk 90,4 persen pos tarif Uni Eropa dan 78,7 persen pos tarif Indonesia, yang langsung menyasar eksportir yang mengandalkan Belanda, Italia, dan Jerman. Satu sudah terbukti lewat data riil, satu lagi masih berupa target kebijakan, tapi keduanya menunjukkan arah yang sama, pasar ekspor Indonesia tidak lagi bersandar pada tujuan tradisional saja. Arah ini sejalan dengan neraca dagang yang terus melebar ke US$1,65 miliar pada Oktober, dengan ekspor naik ke US$27,8 miliar sementara impor turun ke US$26,2 miliar. Yang akan menentukan apakah momentum ini berlanjut adalah rampung atau tidaknya ratifikasi I-EU CEPA sebelum tenggat 1 Januari 2027 yang disebut pemerintah sendiri."
+   }
+  ],
+  "penutup": "Yang paling menentukan besok adalah apakah penguatan di tingkat makro dan ekspor ini juga menjalar ke pasar tradisional, tempat kenaikan harga kedelai sudah menghentikan dagangan tahu dan tempe di dua pasar Bandung Barat sejak 8 Desember.",
+  "jumlahBahan": 10,
+  "bahanSlug": [
+   "adb-dan-bank-dunia-naikkan-proyeksi-ekonomi-ri-2026",
+   "posisi-investasi-neto-ri-ke-luar-negeri-melebar",
+   "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
+   "i-eu-cepa-ditarget-berlaku-1-januari-2027",
+   "ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026",
+   "emas-antam-naik-rp20-000-jadi-rp2-530-000-gram",
+   "pnm-polda-metro-jaya-buka-akses-lewat-poliran",
+   "uma-widi-saham-naik-75-ke-rp42-emiten-tak-ada-info-material",
+   "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
+   "spklu-ultra-fast-24-jam-baru-hadir-di-bekasi"
+  ],
+  "dibuat": "2026-12-10T05:10:55.535Z"
+ },
+ {
   "tanggal": "2026-12-08",
   "tanggalLabel": "Selasa, 8 Desember 2026",
   "judul": "Kejar Target 6% 2027, Ganjalan Tata Kelola Emiten Kecil",
@@ -2518,94 +2549,5 @@ var HARIAN_ARSIP = [
    "mytx-catat-laba-semu-dari-kurs-ekuitas-masih-minus-rp559-m"
   ],
   "dibuat": "2026-10-23T18:35:30.803Z"
- },
- {
-  "tanggal": "2026-10-22",
-  "tanggalLabel": "Kamis, 22 Oktober 2026",
-  "judul": "Buyback Marak, Tata Kelola Kecil Disorot, Dividen Jumbo Berjalan",
-  "ringkas": "Pasar saham menguat secara indeks, tetapi di baliknya muncul tiga pola yang berjalan sendiri-sendiri: lonjakan permintaan penjelasan volatilitas, sorotan tata kelola emiten kecil yang melebar, dan jarak yang makin jauh antara emiten berkas kuat dan emiten yang masih berkutat dengan utang lama.",
-  "benang": [
-   {
-    "judul": "Buyback Darurat Marak Saat IHSG Justru Menguat",
-    "isi": "IHSG naik 1,12 persen hari ini, namun BEI dalam waktu singkat meminta penjelasan volatilitas kepada setidaknya tujuh emiten, TLKM, MIKA, SGRO, LUCY, RATU, TGKA, dan RAAM, yang semuanya menjawab tidak ada informasi material baru. Saham TGKA sendiri sempat melonjak 6,06 persen dengan volume transaksi naik hampir sepuluh kali lipat pada 19 Oktober. Di sisi lain, AMMN dan BBRI masing-masing menyiapkan buyback hingga Rp1 triliun dengan memanfaatkan aturan OJK untuk kondisi pasar yang berfluktuasi signifikan, meski porsinya kecil, sekitar 0,37 persen saham beredar untuk AMMN dan 0,3 persen ekuitas untuk BBRI. Dua arah masih terbuka: lebih mungkin ini sekadar pemanfaatan kelonggaran aturan untuk buyback rutin, mengingat ukurannya kecil dan indeks sendiri menguat, dibanding langkah antisipasi menjelang tekanan yang belum terlihat di angka indeks harian. Pembedanya akan terlihat dari laporan realisasi buyback periodik emiten dalam beberapa pekan mendatang, serta apakah permintaan penjelasan serupa dari BEI terus bertambah menjelang penyesuaian bobot MSCI akhir November yang sudah disorot sejak kemarin."
-   },
-   {
-    "judul": "Sorotan Tata Kelola Emiten Kecil Terus Melebar",
-    "isi": "Pola dilusi emiten kecil yang muncul kemarin berlanjut hari ini lewat jalur lain, yakni kualitas keterbukaan informasi. NAYZ mengoreksi nilai akuisisi Bangkok Tellink menjadi Rp2,24 triliun, setara 80,4 kali ekuitas target yang hanya Rp27,9 miliar, dan didanai lewat rights issue yang menambah saham beredar. BYAN belum menjelaskan ke bursa alasan saham keluarga pendiri dijual Rp2.588 per saham, jauh di bawah harga beli Rp11.200 empat hari sebelumnya oleh pihak yang sama. BUKK melaporkan piutang jatuh tempo melonjak 82 persen menjadi Rp146 miliar disertai koreksi klasifikasi beban Rp28,9 miliar, sementara MTPS memajukan RUPSLB penjualan gedungnya dari 24 November menjadi 3 November, memperpendek waktu pemegang saham mencermati kewajaran transaksi. Arahnya konsisten, bukan insiden tunggal, karena pertanyaan soal kewajaran harga dan waktu pengungkapan muncul di lebih dari satu emiten pada hari yang sama, dan yang akan menentukan kelanjutannya adalah jawaban lanjutan BYAN ke bursa serta hasil RUPSLB MTPS pada 3 November."
-   },
-   {
-    "judul": "Dividen Jumbo Berjalan Berdampingan dengan Gagal Bayar",
-    "isi": "Sejumlah emiten besar menuntaskan pembagian kas ke pemegang saham: UNVR membayar dividen Rp4,33 triliun seiring laba sembilan bulan naik 26 persen menjadi Rp4,2 triliun, TSPC menjadwalkan dividen interim Rp338,2 miliar, TLDN sudah mendistribusikan Rp258,9 miliar, dan PRTL menyetujui Rp176 miliar. Di jalur yang berbeda, WIKA gagal mendapat kuorum penyelesaian gagal bayar sukuk mudharabah setelah 71,7 persen pemegang suara menolak usulannya, BOSS menggelar RUPS rangkap tiga tahun buku di tengah opini audit wajar dengan pengecualian dan anak usaha yang masih pailit, serta PPRO mencatat rugi bersih Rp298,34 miliar, naik enam kali lipat dalam sembilan bulan. Satu titik berbeda muncul dari PTPP, yang memastikan restrukturisasi utang perbankannya resmi berlaku efektif 21 Oktober, menunjukkan jalur penyelesaian lewat negosiasi ulang tetap terbuka. Arah yang terlihat adalah jarak yang melebar antara emiten dengan kas berlebih dan emiten yang masih berkutat dengan kewajiban lama, dan yang akan menentukan langkah WIKA selanjutnya adalah apakah perseroan mengajukan proposal penyelesaian baru ke pemegang sukuk setelah RUPSU kali ini gagal."
-   }
-  ],
-  "penutup": "Yang paling menentukan arah besok adalah apakah laporan realisasi buyback, jawaban lanjutan BYAN ke bursa, dan hasil RUPSLB MTPS mulai mengisi bagian yang masih kosong di masing-masing pola ini.",
-  "jumlahBahan": 64,
-  "bahanSlug": [
-   "pack-ubah-bisnis-akuisisi-nikel-dan-gelar-rights-issue",
-   "pack-jadwalkan-rupslb-pada-30-november-2026",
-   "boss-gelar-rups-ratifikasi-keterlambatan-tiga-tahun-buku",
-   "prtl-setujui-dividen-interim-rp176-miliar-untuk-2026",
-   "tlkm-tanggapi-bei-pemegang-saham-mayoritas-kaji-langkah",
-   "adhi-rupslb-bahas-divestasi-saham-jasamarga-jogja-solo",
-   "bei-tetapkan-ulang-film-sebagai-saham-terkonsentrasi-tinggi",
-   "produksi-gas-kaltim-naik-ke-750-juta-kaki-kubik-hari",
-   "djki-gelar-forum-bisnis-paten-buka-peluang-investasi-teknologi",
-   "wika-gagal-penuhi-kuorum-rupsu-usulan-penyelesaian-sukuk-ditolak",
-   "tlkm-tuntaskan-buyback-saham-rp36-5-miliar-imbas-spin-off-fiber",
-   "bank-mandiri-pertama-kantongi-izin-bulion-di-ri",
-   "vktr-r-perdagangan-hmetd-berakhir-23-oktober-2026",
-   "msin-gelar-public-expose-insidentil-atas-permintaan-bursa",
-   "konservasi-laut-ri-capai-31-6-juta-hektare-per-oktober-2026",
-   "iiff-koreksi-laporan-realisasi-dana-obligasi-tahap-i-2026",
-   "investasi-era-presiden-prabowo-tembus-rp3-923-triliun",
-   "pemerintah-pasang-target-pertumbuhan-6-untuk-2027",
-   "cepa-ri-kanada-resmi-berlaku-1-desember-2026",
-   "dewa-bentuk-anak-usaha-baru-di-bidang-logistik",
-   "mika-bantah-ada-info-material-tegaskan-program-buyback-lanjut",
-   "kdtn-catat-laba-9-bulan-naik-6-kali-utang-bank-lunas",
-   "wifi-rombak-direksi-dan-komisaris-tambah-kbli-konstruksi",
-   "mtps-ubah-jadwal-rupslb-penjualan-gedung-jadi-3-november",
-   "laba-jadwalkan-rups-30-november-pencatatan-5-november",
-   "life-catat-laba-bersih-69-dalam-paparan-publik-h1-2026",
-   "ppro-rugi-rp298-miliar-di-sembilan-bulan-2026-naik-6-kali",
-   "tspc-jadwalkan-dividen-interim-rp75-per-saham-rp338-miliar",
-   "smmt-laba-bersih-turun-3-produksi-triaryani-naik",
-   "tfco-jawab-bursa-laba-stabil-garap-properti-di-surabaya",
-   "bi-jatim-dorong-riset-jadi-basis-kebijakan-ekonomi",
-   "sgro-jawab-bursa-klaim-tak-ada-info-material-baru",
-   "dua-terminal-bus-ditawarkan-ke-investor-lewat-skema-kpbu",
-   "lucy-bantah-ada-informasi-material-di-balik-volatilitas-sahamnya",
-   "byan-tak-konfirmasi-transaksi-rp2-588-jb-pegang-30-25",
-   "lansia-depok-ikut-berkarya-lewat-program-pnm",
-   "bukk-jawab-bursa-piutang-jatuh-tempo-naik-ke-rp146-m",
-   "cent-panggil-rupslb-direktur-eka-kania-mundur",
-   "raam-tak-ada-info-material-di-balik-volatilitas-saham",
-   "ri-australia-lanjutkan-prospera-kejar-aksesi-oecd-2028",
-   "kemendag-kirim-17-asn-ke-korea-bangun-trade-corpu",
-   "nayz-akuisisi-btl-dinilai-80-4x-book-value-capai-rp2-24-triliun",
-   "akku-gelar-paparan-publik-usai-suspensi-transparansi-diuji",
-   "kota-tunda-rupslb-rights-issue-ojk-masih-minta-data-tambahan",
-   "strk-calon-pengendali-baru-negosiasi-ambil-alih-61-87-saham",
-   "ratu-jawab-permintaan-bursa-soal-volatilitas-saham",
-   "tldn-bagi-dividen-interim-rp20-saham-rp258-9-miliar",
-   "bi-penyaluran-kredit-baru-diprediksi-meningkat-akhir-2026",
-   "tgka-jelaskan-ke-bei-soal-lonjakan-harga-6-06",
-   "pelajar-sma-luncurkan-minuman-gizi-nurivo-untuk-remaja",
-   "harga-emas-antam-turun-lagi-jadi-rp2-550-000-gram",
-   "ptpp-restrukturisasi-utang-ke-bank-resmi-berlaku",
-   "pgun-laba-kuartal-iii-naik-34-piutang-berelasi-melonjak",
-   "fore-pendapatan-rp1-6-triliun-ebitda-naik-71-pada-9m26",
-   "adcp-panggil-rupslb-bahas-perombakan-direksi-komisaris",
-   "fore-liabilitas-melonjak-25-7-imbas-sewa-gerai-baru",
-   "ammn-siapkan-buyback-saham-rp1-triliun-di-tengah-gejolak-pasar",
-   "bbri-siapkan-buyback-saham-rp1-triliun-rampung-3-bulan",
-   "inet-ganti-wali-amanat-sukuk-ijarah-ke-cimb-niaga",
-   "moya-bentuk-usaha-patungan-olah-air-rp6-6-miliar",
-   "agrs-jadwalkan-rupslb-30-november-agenda-belum-diumumkan",
-   "dcii-aset-naik-51-liabilitas-melonjak-karena-utang-baru",
-   "yule-laba-kuartal-iii-naik-27-ambil-utang-bank-rp100-m",
-   "unvr-bayar-dividen-rp4-33-triliun-laba-9-bulan-naik-26"
-  ],
-  "dibuat": "2026-10-22T18:43:20.975Z"
  }
 ];

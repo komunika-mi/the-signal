@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027",
+  "category": "Moneter",
+  "title": "BI Siapkan Dua Fokus Kebijakan Pembayaran [2027]",
+  "deck": "BI menetapkan akselerasi ekosistem digital dan penguatan manajemen risiko sebagai fokus kebijakan sistem pembayaran 2027, di tengah lonjakan transaksi digital.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/bi-siapkan-dua-fokus-kebijakan-pembayaran-2027.jpg",
+  "imageV": "mxi7aybo",
+  "tags": [
+   "Bank Indonesia",
+   "sistem pembayaran",
+   "digital",
+   "keamanan siber"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483084-bank-indonesia-siapkan-dua-fokus-kebijakan-sistem-pembayaran-2027"
+ },
+ {
   "slug": "brrc-jawab-bursa-akui-salah-saji-lk-piutang-gfl-mundur-ke-2027",
   "category": "Aksi Korporasi",
   "title": "BRRC Jawab Bursa: [Akui] Salah Saji LK, Piutang GFL Mundur ke 2027",
@@ -6490,22 +6507,6 @@ var ARTICLES = [
    "WKI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WSKT_E025A_d65f3e3b-51a2-42b7-9fa3-c59b2f5c2276-20261202235110.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tlkm-ke-bei-bukan-tersangka-korupsi-kpk-2017-2018-klarifikasi",
-  "category": "Aksi Korporasi",
-  "title": "TLKM ke BEI: Bukan Tersangka Korupsi KPK 2017-2018 [Klarifikasi]",
-  "deck": "TLKM menjawab permintaan BEI terkait pemberitaan dugaan korupsi pengadaan fiktif 2017-2018 di KPK, menegaskan tidak jadi tersangka dan belum ada dampak material.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TLKM",
-   "KPK",
-   "korupsi",
-   "Telkom Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TLKM_E023A_aa6fd3e8-4590-4ced-ab49-d1147f995ea2-20261202222847.pdf",
   "sourceLabel": "IDX"
  }
 ];

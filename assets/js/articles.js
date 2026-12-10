@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027",
+  "category": "Moneter",
+  "title": "BI Siapkan Dua Fokus Kebijakan Pembayaran [2027]",
+  "deck": "BI menetapkan akselerasi ekosistem digital dan penguatan manajemen risiko sebagai fokus kebijakan sistem pembayaran 2027, di tengah lonjakan transaksi digital.",
+  "image": "assets/img/bi-siapkan-dua-fokus-kebijakan-pembayaran-2027.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T05:00:48+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483084-bank-indonesia-siapkan-dua-fokus-kebijakan-sistem-pembayaran-2027",
+  "tags": [
+   "Bank Indonesia",
+   "sistem pembayaran",
+   "digital",
+   "keamanan siber"
+  ],
+  "body": [
+   "Bank Indonesia menyampaikan bahwa kebijakan sistem pembayaran untuk tahun 2027 akan bertumpu pada dua hal, yaitu mempercepat perluasan ekosistem transaksi digital dan memperkuat pengelolaan risikonya. Deputi Gubernur BI Filianingsih Hendarta mengatakan pertumbuhan transaksi digital yang pesat harus dibarengi kesiapan infrastruktur, keamanan siber, dan tata kelola industri, karena transformasi digital tidak cukup hanya mengejar jumlah transaksi tapi juga harus menjaga kepercayaan masyarakat.",
+   "Filianingsih mencontohkan transaksi ekonomi dan keuangan digital, yang mencakup transaksi lewat dompet elektronik dan layanan pembayaran digital lain, melonjak dari 8 juta transaksi pada 2020 menjadi 63,8 juta transaksi pada 2026. BI memproyeksikan jumlah itu akan melesat lagi hampir empat kali lipat menjadi 266,1 juta transaksi pada 2032. Di sisi lain, kemajuan teknologi seperti kecerdasan buatan dan sambungan pembayaran lintas negara juga membuka celah kejahatan siber yang lebih besar, sehingga BI terus memperkuat infrastrukturnya lewat BI-FAST, sistem transfer cepat antarbank, serta mengembangkan Industri Fast Payment atau IN-FAST.",
+   "\"Kita semua berada dalam industri yang sangat mengutamakan kepercayaan,\" ujar Filianingsih. Ia menegaskan keberhasilan transformasi sistem pembayaran tidak hanya ditentukan oleh pertumbuhan volume transaksi atau kecanggihan teknologi, melainkan juga oleh kolaborasi industri, tata kelola yang kuat, keandalan infrastruktur, dan konsistensi pengelolaan risiko.",
+   "Dari sisi pelaku industri, Direktur Utama PT Artajasa Pembayaran Elektronis Haryati Lawidjaja menilai kemajuan teknologi mengubah pola transaksi dan interaksi masyarakat, namun harus diiringi pertumbuhan kepercayaan, integritas, dan tata kelola yang sama kuatnya. Ia menegaskan kecerdasan buatan hanya teknologi pendukung yang penggunaannya tetap harus melibatkan peran manusia secara tepat. Selama lebih dari dua dekade menghubungkan ratusan institusi perbankan dan nonperbankan serta mendukung transaksi lintas negara, Artajasa disebut terus memanfaatkan data dan AI untuk meningkatkan keandalan layanan dan efisiensi operasional."
+  ],
+  "fotoAdegan": "A technician inspecting blinking server racks in a dim data center aisle in Indonesia, blue indicator lights glowing",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/04/25/69ec7e5f86848-ilustrasi-uang-beredar_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah adalah arah kebijakan BI untuk sistem pembayaran tahun 2027, yakni mempercepat perluasan transaksi digital sekaligus memperkuat pengamanan dari risiko kejahatan siber. Dorongannya tercermin pada angka, transaksi ekonomi dan keuangan digital seperti dompet elektronik dan QRIS melonjak dari 8 juta pada 2020 menjadi 63,8 juta pada 2026, dan BI memperkirakan akan naik lagi hampir empat kali lipat menjadi 266,1 juta transaksi pada 2032. Yang terdampak adalah pelaku industri pembayaran seperti bank dan perusahaan switching semacam Artajasa, yang harus menanggung beban investasi keamanan sistem, serta pada akhirnya masyarakat pengguna transaksi digital yang keamanan datanya jadi taruhan. Pernyataan ini masih berupa arah besar dan belum memuat aturan teknis baru, sehingga yang perlu ditunggu adalah aturan turunan soal standar keamanan IN-FAST, sistem pembayaran cepat yang sedang dikembangkan BI, serta target konkret ekosistem digital 2027 yang biasanya diumumkan BI dalam pertemuan tahunan awal tahun.",
+  "imageV": "mxi7aybo"
+ },
+ {
   "slug": "brrc-jawab-bursa-akui-salah-saji-lk-piutang-gfl-mundur-ke-2027",
   "category": "Aksi Korporasi",
   "title": "BRRC Jawab Bursa: [Akui] Salah Saji LK, Piutang GFL Mundur ke 2027",

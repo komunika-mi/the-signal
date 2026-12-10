@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
+  "category": "Aksi Korporasi",
+  "title": "ALDO Jawab Bursa: [Piutang] Naik 29,48%, Siklus Kas 112 Hari",
+  "deck": "ALDO menjelaskan ke BEI, piutang usaha naik 29,48% melebihi pertumbuhan penjualan, siklus konversi kas memanjang ke 112 hari dari 96 hari.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALDO",
+   "piutang usaha",
+   "siklus konversi kas",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ALDO_E023A_fe204c96-486b-403b-89aa-a7ec6fcb1c60-20261210173443.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gems-gei-tambah-modal-ke-rp5-miliar-ekspansi-ke-sawit-dan-properti",
+  "category": "Aksi Korporasi",
+  "title": "GEMS: GEI Tambah Modal ke Rp5 Miliar, [Ekspansi] ke Sawit dan Properti",
+  "deck": "Anak usaha GEMS, PT GEMS Energy Indonesia, menaikkan modal disetor jadi Rp5 miliar dan menambah izin usaha ke sektor sawit serta properti, tanpa mengubah porsi kepemilikan 99% GEMS.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "GEI",
+   "Anggaran Dasar",
+   "KBLI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GEMS_E019_a90a351e-2c4b-45a7-8043-a946c4fd348c-20261210172944.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "maxi-public-expose-target-penjualan-rp200-miliar-tanpa-dividen",
+  "category": "Aksi Korporasi",
+  "title": "MAXI Public Expose: Target Penjualan Rp200 Miliar, [Tanpa] Dividen",
+  "deck": "Paparan publik tahunan MAXI pada 4 Juni 2026 mengungkap target penjualan Rp200 miliar untuk 2026, capex Rp10 miliar di dua pabrik, dan tanpa pembagian dividen.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MAXI",
+   "Public Expose",
+   "Capex",
+   "Target Penjualan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MAXI_E003_0a5c5e0f-0b50-462b-a95c-e652b224e3be-20261210171520.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "goto-melissa-dan-kevin-alihkan-saham-seri-b-ke-andre-soelistyo",
+  "category": "Aksi Korporasi",
+  "title": "GOTO: Melissa dan Kevin [Alihkan] Saham Seri B ke Andre Soelistyo",
+  "deck": "Melissa Siska Juminto dan Kevin Bryan Aluwi akan mengalihkan seluruh saham Seri B berhak suara multipel mereka, 4,36 miliar lembar, ke Andre Soelistyo. Rasio hak suara 30:1 tidak berubah.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOTO",
+   "saham seri B",
+   "hak suara multipel",
+   "corporate governance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GOTO_E019_706ce106-923f-497f-92de-dd76c3fcffd1-20261210171252.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "target-pertumbuhan-6-pemerintah-genjot-ekspor-dan-investasi",
   "category": "Makroekonomi",
   "title": "Target Pertumbuhan [6%], Pemerintah Genjot Ekspor dan Investasi",
@@ -19,6 +83,70 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7301/menko-airlangga-dorong-kolaborasi-dunia-usaha-untuk-perkuat-sumber-pertumbuhan-ekonomi-baru",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "Waran TOWRHDCZ6A HD Disesuaikan: [Efektif] 17 Desember 2026",
+  "deck": "Harga dan rasio pelaksanaan waran terstruktur TOWRHDCZ6A disesuaikan menyusul dividen tunai saham acuan TOWR, hasil final diumumkan setelah pasar tutup 16 Desember 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HD",
+   "TOWR",
+   "waran terstruktur",
+   "structured warrant"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_HD_E019_d84bf076-c5a3-4b68-ad93-506e3b7bb9f7-20261210163507.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "baby-jawab-permintaan-bursa-mayoritas-tak-ubah-kepemilikan",
+  "category": "Aksi Korporasi",
+  "title": "BABY Jawab Permintaan Bursa: [Mayoritas] Tak Ubah Kepemilikan",
+  "deck": "BABY menjawab permintaan penjelasan BEI, memastikan tak ada fakta material baru dan pemegang saham mayoritas Blooming Years Pte Ltd tetap berkomitmen tanpa rencana mengubah kepemilikan.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BABY",
+   "Multitrend Indo",
+   "Bursa Efek Indonesia",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BABY_E023A_af4d7c3b-7090-479e-ab9f-a25e0eb0f65f-20261210163334.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-kdsi-16-desember-laba-bersih-q3-melonjak-3-8x",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KDSI 16 Desember: [Laba Bersih] Q3 Melonjak 3,8x",
+  "deck": "Materi public expose Kedawung Setia Industrial menunjukkan laba bersih kuartal III 2026 melonjak 3,8 kali lipat menjadi Rp52,6 miliar, paparan publik digelar 16 Desember.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KDSI",
+   "Public Expose",
+   "Laba Bersih",
+   "Dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KDSI_E003_b6cabf97-ede8-4b94-a6e5-3150ba662937-20261210163119.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kblv-presiden-direktur-harianda-noerlan-mundur-tunggu-rups",
+  "category": "Aksi Korporasi",
+  "title": "KBLV: Presiden Direktur Harianda Noerlan [Mundur], Tunggu RUPS",
+  "deck": "Presiden Direktur First Media, Harianda Noerlan, mengajukan pengunduran diri sejak 8 Desember 2026, menanti persetujuan RUPS berikutnya.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "Presiden Direktur",
+   "Pengunduran Diri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBLV_E019_2d2409a5-c6d1-4b19-bcb4-d39bfba07799-20261210162931.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "taspen-gelar-seminar-antikorupsi-hakordia-2026",
@@ -36,6 +164,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482985-peringati-hakordia-2026-taspen-perkuat-gerakan-antikorupsi"
+ },
+ {
+  "slug": "public-expose-pmjs-15-desember-laba-bersih-naik-187-5",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PMJS 15 Desember: [Laba Bersih] Naik 187,5%",
+  "deck": "Materi public expose tahunan PMJS memuat laba bersih kuartal III 2026 Rp267,35 miliar, melonjak 187,5% dari Rp92,99 miliar setahun sebelumnya.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PMJS",
+   "Public Expose",
+   "kinerja keuangan",
+   "otomotif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PMJS_E003_895ad134-a2e4-4db1-8115-d134bb4d4ba6-20261210162204.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-cita-rp116-per-saham-cair-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim CITA Rp116 per Saham, [Cair] 30 Desember",
+  "deck": "Cita Mineral Investindo (CITA) membagikan dividen interim Rp116 per saham, total Rp459,4 miliar, dibayar 30 Desember 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CITA",
+   "dividen interim",
+   "Cita Mineral Investindo",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_CITA_E007_6fc82031-137d-452e-9a6d-7ba6c6d145c0-20261210161952.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar",
@@ -2715,15 +2875,15 @@ var ARTICLES = [
  {
   "slug": "inkp-obligasi-dan-sukuk-rp585-miliar-delisting-8-desember",
   "category": "Aksi Korporasi",
-  "title": "INKP: Obligasi dan Sukuk Rp585 Miliar [Delisting] 8 Desember",
-  "deck": "Obligasi Seri C senilai Rp338,34 miliar dan sukuk mudharabah Seri C senilai Rp247,09 miliar milik INKP dihapus dari perdagangan BEI mulai 8 Desember 2026 karena jatuh tempo.",
+  "title": "Obligasi dan Sukuk INKP Rp585 Miliar, [Lunas] 8 Desember 2026",
+  "deck": "INKP memastikan pokok obligasi dan sukuk mudharabah Seri C senilai total Rp585,43 miliar telah dibayar lunas kepada pemegangnya lewat KSEI pada 8 Desember 2026, bersamaan dengan delisting dari BEI.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "INKP",
-   "obligasi",
-   "sukuk mudharabah",
-   "jatuh tempo"
+   "Obligasi",
+   "Sukuk Mudharabah",
+   "Pelunasan Utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INKP_B012_95476c2b-fc25-42ed-9588-6d74510c9f3f-20261207192510.pdf",
   "sourceLabel": "IDX"
@@ -6352,168 +6512,6 @@ var ARTICLES = [
    "OJK"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MTMH_E019_713de3ea-6bad-4b56-9583-da66c89a71ab-20261202165905.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mina-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
-  "category": "Aksi Korporasi",
-  "title": "MINA: Tak Ada Info Material Soal [Volatilitas] Saham ke Bursa",
-  "deck": "Sanurhasta Mitra menjawab permintaan penjelasan BEI atas volatilitas sahamnya, menyatakan tidak ada fakta material maupun rencana korporasi yang belum diungkap.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MINA",
-   "Sanurhasta Mitra",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MINA_E023A_b5a0238b-25f4-4aba-b2fd-315002151fa5-20261202163954.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-swat-8-januari-2027-cut-off-pemegang-saham-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB SWAT 8 Januari 2027: [Cut-off] Pemegang Saham 16 Desember",
-  "deck": "PT Sriwahana Adityakarta Tbk (SWAT) menjadwalkan RUPSLB pada 8 Januari 2027 di Hotel Aston Surakarta, dengan batas pencatatan pemegang saham pada 16 Desember 2026 untuk menentukan hak suara.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SWAT",
-   "RUPSLB",
-   "RUPS",
-   "Sriwahana Adityakarta"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SWAT_E001_3659932f-e16c-466b-b86e-edd6fdb3fe91-20261202163050.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jasa-marga-raih-6-penghargaan-inovasi-nasional",
-  "category": "BUMN",
-  "title": "Jasa Marga Raih 6 Penghargaan [Inovasi] Nasional",
-  "deck": "Jasa Marga mengantongi dua Diamond, satu Platinum, dan tiga Gold di ajang inovasi nasional TKMPN XXX 2026, lewat inovasi berbasis AI hingga pengolahan air hujan.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/jasa-marga-raih-6-penghargaan-inovasi-nasional.jpg",
-  "imageV": "mx5z1xqe",
-  "tags": [
-   "jasa marga",
-   "jalan tol",
-   "inovasi",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481541-jasa-marga-borong-6-penghargaan-lewat-inovasi-canggih-di-jalan-tol"
- },
- {
-  "slug": "pesta-nasabah-mekaar-catat-transaksi-ratusan-juta",
-  "category": "UMKM",
-  "title": "Pesta Nasabah Mekaar Catat Transaksi [Ratusan Juta]",
-  "deck": "Pesta Nasabah Mekaar 2026 di Yogyakarta membukukan transaksi ratusan juta rupiah dari puluhan usaha mikro binaan PNM, menandai perluasan program dari sekadar pembiayaan ke pendampingan pasar.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pesta-nasabah-mekaar-catat-transaksi-ratusan-juta.jpg",
-  "imageV": "mx5z1y62",
-  "tags": [
-   "PNM Mekaar",
-   "UMKM",
-   "pemberdayaan perempuan",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481539-usaha-perempuan-mekaar-catat-transaksi-ratusan-juta-begini-strategi-pnm"
- },
- {
-  "slug": "runs-kalah-gugatan-bpjs-tk-bayar-rp452-64-juta-lewat-tenggat",
-  "category": "Aksi Korporasi",
-  "title": "RUNS Kalah Gugatan BPJS TK, [Bayar] Rp452,64 Juta Lewat Tenggat",
-  "deck": "PN Sleman memutus RUNS wajib bayar Rp452,64 juta tunggakan dan denda BPJS Ketenagakerjaan, tenggat dua bulan sejak putusan sudah lewat tanpa pembayaran.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RUNS",
-   "BPJS Ketenagakerjaan",
-   "gugatan",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_RUNS_E019_4504996b-f5c3-4650-8722-202d7beac59d-20261202154430.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "truk-pengendalian-beralih-ke-prk-30-jika-tender-offer-tuntas",
-  "category": "Aksi Korporasi",
-  "title": "TRUK: [Pengendalian] Beralih ke PRK 30% Jika Tender Offer Tuntas",
-  "deck": "TRUK menjelaskan ke BEI bahwa kendali akan beralih ke PT Pukul Rata Kanan dengan 30% saham jika tender offer sukarela tuntas, serta merinci biaya sengketa akses jalan di Balaraja.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRUK",
-   "tender offer",
-   "perubahan pengendali",
-   "Guna Timur Raya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TRUK_E023A_01d4d27a-5aca-4d84-a3d9-89aaaf40ebb0-20261202152539.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-part-pemegang-saham-utama-tak-berencana-lepas-saham",
-  "category": "Aksi Korporasi",
-  "title": "UMA PART: [Pemegang Saham Utama] Tak Berencana Lepas Saham",
-  "deck": "Menjawab permintaan Bursa soal volatilitas saham PART 19-27 November 2026, manajemen sebut tak ada info material baru dan pemegang saham utama belum berencana ubah kepemilikan saham.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PART",
-   "volatilitas saham",
-   "rights issue",
-   "pemegang saham utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PART_E023A_29464a99-60f9-4139-a137-6f1bdd9d9016-20261202150242.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-pnse-manajemen-tak-tahu-pemicu-saham-ambrol-24-6-ke-rp282",
-  "category": "Aksi Korporasi",
-  "title": "UMA PNSE: Manajemen [Tak Tahu] Pemicu Saham Ambrol 24,6% ke Rp282",
-  "deck": "PNSE menyatakan tidak ada informasi material atau rencana aksi korporasi di balik anjloknya saham 24,6% ke Rp282 pada 19-24 November 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNSE",
-   "UMA",
-   "volatilitas saham",
-   "Pudjiadi & Sons"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PNSE_E023A_c505a816-9b28-46a9-8743-8b38e4314663-20261202145353.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "netv-jawab-permintaan-bursa-rups-digelar-usai-dirut-mundur",
-  "category": "Aksi Korporasi",
-  "title": "NETV Jawab Permintaan Bursa: [RUPS] Digelar Usai Dirut Mundur",
-  "deck": "Bursa meminta penjelasan atas volatilitas transaksi saham NETV; perseroan menyatakan tak ada informasi material dan akan menggelar RUPS menyusul mundurnya Direktur Utama.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NETV",
-   "RUPS",
-   "volatilitas saham",
-   "pergantian direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_NETV_E023A_2c5fed1d-7f7c-4784-8ef4-9e3bc0ac7044-20261202145016.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pico-umumkan-dematerialisasi-saham-warkat-sesuai-pojk-9-2025",
-  "category": "Aksi Korporasi",
-  "title": "PICO Umumkan [Dematerialisasi] Saham Warkat Sesuai POJK 9/2025",
-  "deck": "Pemegang saham PICO yang masih memegang saham fisik (warkat) diminta menyerahkan Surat Kolektif Saham ke BAE untuk dikonversi ke bentuk elektronik.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PICO",
-   "Dematerialisasi Saham",
-   "POJK 9/2025",
-   "Pelangi Indah Canindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PICO_E019_5355ba70-a7dd-4057-bb2c-f854aaa6142d-20261202143943.pdf",
   "sourceLabel": "IDX"
  }
 ];

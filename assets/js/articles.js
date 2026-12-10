@@ -3,6 +3,82 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "trja-jelaskan-lonjakan-transaksi-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "TRJA Jelaskan Lonjakan Transaksi: [Tak Ada] Info Material Baru",
+  "deck": "Transaksi saham TRJA melonjak dari 218.400 jadi 7,9 juta lembar sehari, harga naik Rp4 ke Rp102. Perseroan dan pengendali MYOH memastikan tidak ada informasi atau rencana baru yang mendasarinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T12:55:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRJA_E023A_ab445e91-bdd2-468e-8d84-fd04bb551fd7-20261210125519.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRJA",
+  "tags": [
+   "TRJA",
+   "Transkon Jaya",
+   "Volatilitas Saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Transkon Jaya Tbk (TRJA) menjawab permintaan penjelasan Bursa Efek Indonesia terkait lonjakan aktivitas perdagangan sahamnya. Dalam surat bernomor S-15201/BEI.PP2/12-2026 tertanggal 7 Desember 2026, bursa mencatat volume transaksi saham TRJA melonjak jadi 7.924.700 lembar dengan 1.685 kali transaksi, jauh di atas hari bursa sebelumnya yang hanya 218.400 lembar dengan 65 kali transaksi. Harga penutupan ikut naik Rp4 atau 4,08 persen, dari Rp98 menjadi Rp102.",
+   "Menjawab enam pertanyaan standar bursa, manajemen TRJA menyatakan tidak mengetahui adanya informasi atau fakta material apa pun yang bisa mempengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan POJK 31/2015 tentang keterbukaan informasi maupun Peraturan Bursa Nomor I-E. Perseroan juga menyatakan tidak ada kejadian penting lain yang belum diungkapkan ke publik, tidak mengetahui adanya aktivitas tertentu dari pemegang saham sebagaimana diatur POJK 4/2024, dan belum memiliki rencana aksi korporasi yang akan berdampak pada pencatatan sahamnya di bursa dalam tiga bulan mendatang.",
+   "Secara khusus, Corporate Secretary TRJA mengonfirmasi langsung kepada pemegang saham utama perseroan, PT Samindo Resources Tbk (MYOH), yang menyatakan tidak memiliki rencana apa pun terkait kepemilikan sahamnya yang dapat mengubah statusnya sebagai pemegang saham utama. Surat tersebut ditandatangani secara elektronik dan ditujukan kepada Adi Pratomo Aryanto, Kepala Divisi Penilaian Perusahaan 2 di Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "A fleet of rental sedans parked in neat rows at a vehicle depot in Balikpapan, overcast tropical sky, wide shot",
+  "takeaway": "Laporan ini netral bagi TRJA karena perseroan menegaskan tidak ada informasi fundamental baru di balik lonjakan transaksi, dan pemegang saham utamanya memastikan tidak ada perubahan posisi kepemilikan, jadi ini konfirmasi status quo, bukan sinyal arah bisnis. Yang tersentuh di sini bukan laporan keuangan, melainkan stabilitas kendali pemegang saham utama, yang penting bagi investor karena perubahan di sana bisa mengubah arah strategi perusahaan, serta pola transaksi di pasar, di mana lonjakan volume dan frekuensi tanpa pendorong fundamental yang jelas biasanya dibaca sebagai pergerakan spekulatif jangka pendek. Karena perseroan menyebut belum ada rencana aksi korporasi dalam tiga bulan ke depan terhitung dari tanggal surat ini, hal yang perlu dipantau adalah apakah lonjakan volume dan harga ini berlanjut pada hari-hari perdagangan berikutnya, atau justru mereda tanpa tindak lanjut dari perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "peringkat-bjtm-2026-pefindo-tegaskan-idaa-outlook-stabil",
+  "category": "Aksi Korporasi",
+  "title": "Peringkat BJTM 2026: PEFINDO Tegaskan [idAA-] Outlook Stabil",
+  "deck": "PEFINDO mempertahankan peringkat idAA- dengan outlook stabil untuk Bank Jatim dan obligasi berkelanjutannya, berlaku 2 Juli 2026 hingga 1 Juli 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T12:49:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BJTM_E030_25081a7a-8990-4841-9999-cbee8afcceaf-20261210124934.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BJTM",
+  "tags": [
+   "BJTM",
+   "Pemeringkatan",
+   "PEFINDO",
+   "Obligasi"
+  ],
+  "body": [
+   "PT Pemeringkat Efek Indonesia (PEFINDO) menetapkan peringkat idAA- dengan outlook stabil untuk PT Bank Pembangunan Daerah Jawa Timur Tbk (BJTM), hasil rapat Komite Pemeringkatan pada Kamis, 2 Juli 2026. Peringkat yang sama juga diberikan untuk Obligasi Berkelanjutan I Bank Jatim Tahun 2025 senilai maksimum Rp5 triliun, program penerbitan bertahap yang bisa digunakan selama dua tahun sejak Pernyataan Pendaftaran efektif pada 23 September 2025 hingga 23 September 2027. Seluruh peringkat berlaku untuk periode 2 Juli 2026 sampai 1 Juli 2027 dan tidak berubah dari penilaian tahun sebelumnya.",
+   "Secara spesifik, Obligasi Berkelanjutan I Tahap I Tahun 2025 Seri A dan Seri B senilai Rp2 triliun juga memperoleh idAA-. Dua seri obligasi yang sudah diterbitkan dan beredar, yakni BJTM01ACN1 senilai Rp1 triliun yang jatuh tempo 1 Oktober 2028 dan BJTM01BCN1 senilai Rp1 triliun yang jatuh tempo 1 Oktober 2030, keduanya tercatat idAA- dengan outlook stabil dan dikonfirmasi tidak berbeda dari peringkat periode sebelumnya.",
+   "PEFINDO menyatakan peringkat ini disusun berdasarkan data dan informasi dari perseroan, termasuk laporan keuangan tidak diaudit per 31 Maret 2026 dan laporan keuangan audit per 31 Desember 2025. Keterbukaan informasi ke Otoritas Jasa Keuangan ditandatangani oleh Direktur Keuangan dan Tresuri Wahyukusumo Wisnubroto bersama Pejabat sementara Vice President Treasury Renny Wulandari E, dengan tembusan ke Bursa Efek Indonesia, OJK Provinsi Jawa Timur, dan PT Bank Negara Indonesia (Persero) Tbk selaku wali amanat."
+  ],
+  "fotoAdegan": "Teller counters inside a modern bank branch in Surabaya, customers waiting quietly, soft indoor lighting, blurred background",
+  "takeaway": "Ini kabar netral, PEFINDO sekadar menegaskan ulang peringkat tahun lalu tanpa ada kenaikan atau penurunan, jadi tidak ada sinyal baru bagi investor obligasi maupun pemegang saham. Yang tersentuh di sini adalah beban bunga dan kemampuan bayar utang Bank Jatim, peringkat idAA- berarti lembaga pemeringkat menilai kemampuan bank membayar bunga dan pokok obligasinya sangat kuat, hanya sedikit di bawah kategori tertinggi, sementara outlook stabil berarti PEFINDO belum melihat alasan untuk menaikkan atau menurunkannya dalam waktu dekat. Yang perlu dipantau adalah akhir periode berlakunya peringkat ini pada 1 Juli 2027 ketika PEFINDO biasanya melakukan pemantauan ulang, serta batas akhir penggunaan jatah penerbitan program obligasi berkelanjutan Rp5 triliun pada 23 September 2027, selain tanggal jatuh tempo dua obligasi yang sudah beredar pada 1 Oktober 2028 dan 1 Oktober 2030.",
+  "sentimen": "netral",
+  "judulIdx": "Pemeringkatan Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-07-02",
+    "acara": "Mulai berlaku peringkat idAA-/Stable dari PEFINDO"
+   },
+   {
+    "tanggal": "2027-07-01",
+    "acara": "Akhir periode peringkat idAA- saat ini"
+   },
+   {
+    "tanggal": "2027-09-23",
+    "acara": "Akhir masa penerbitan Obligasi Berkelanjutan I Rp5 triliun"
+   },
+   {
+    "tanggal": "2028-10-01",
+    "acara": "Jatuh tempo obligasi BJTM01ACN1"
+   },
+   {
+    "tanggal": "2030-10-01",
+    "acara": "Jatuh tempo obligasi BJTM01BCN1"
+   }
+  ]
+ },
+ {
   "slug": "adb-dan-bank-dunia-naikkan-proyeksi-ekonomi-ri-2026",
   "category": "Makroekonomi",
   "title": "ADB dan Bank Dunia [Naikkan] Proyeksi Ekonomi RI 2026",
@@ -59,6 +135,39 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah: kewajiban neto Indonesia ke investor asing naik dari US$197,2 miliar menjadi US$202,9 miliar dalam satu kuartal, karena dana asing yang masuk ke saham, obligasi, dan investasi langsung di Indonesia (naik 1,6 persen) tumbuh lebih cepat dibanding aset Indonesia di luar negeri (naik 1,2 persen). Pihak yang paling terdampak adalah otoritas moneter dan fiskal yang harus menjaga nilai tukar dan ketahanan ekonomi dari luar negeri, sebab rasio kewajiban neto ini terhadap total perekonomian nasional sudah mencapai 13,6 persen. Karena mayoritas kewajiban itu berbentuk investasi langsung berjangka panjang, bukan dana jangka pendek yang rawan ditarik tiba-tiba, arah sementara ini mengarah ke ketergantungan modal asing yang relatif stabil ketimbang rentan dilarikan mendadak. Yang akan menentukan apakah arah ini bertahan adalah angka PII triwulan IV 2026 mendatang, terutama di tengah dinamika ekonomi global yang menurut Bank Indonesia sendiri masih perlu dicermati.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "realisasi-dana-ipo-kbag-rp23-4-miliar-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana IPO KBAG: Rp23,4 Miliar [Molor] ke 2027",
+  "deck": "KBAG melaporkan sisa Rp23,41 miliar dana modal kerja hasil IPO 2020 belum terealisasi, target penyelesaiannya diundur ke akhir 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T10:09:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBAG_E022_a04b992e-3c86-4b03-bfe7-89bb6f68dfa6-20261210101002.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KBAG",
+  "tags": [
+   "KBAG",
+   "IPO",
+   "penggunaan dana",
+   "laporan keterbukaan"
+  ],
+  "body": [
+   "PT Karya Bersama Anugerah Tbk (KBAG) melaporkan kepada Bursa Efek Indonesia bahwa dari dana bersih Rp210,72 miliar hasil penawaran umum saham perdana (IPO) pada April 2020, masih ada Rp23,41 miliar dana modal kerja yang belum terealisasi per 30 Juni 2026. Laporan ini merupakan koreksi atas pengumuman nomor 045/KBA/CORSEC/VII/2026 tanggal 13 Juli 2026. Perseroan menyatakan sisa dana itu kini ditempatkan dalam deposito berjangka satu bulan di Bank Mayapada dengan bunga 7 persen per tahun, yang akan terus diperpanjang otomatis setiap bulan selama belum digunakan, dan Bank Mayapada bukan pihak terafiliasi dengan perseroan.",
+   "Setelah pemegang saham menyetujui perubahan rencana penggunaan dana lewat RUPS pada 11 Mei 2026, alokasi untuk belanja modal tetap terealisasi penuh senilai Rp128,91 miliar atau 61,17 persen dari dana bersih, sama seperti rencana awal. Namun pos modal kerja yang direncanakan sebesar Rp81,82 miliar atau 38,83 persen baru terpakai Rp58,40 miliar atau 27,72 persen, sehingga tercatat deviasi 11,11 persen dari target. Akibat kekurangan realisasi itu, target waktu penyelesaian penggunaan dana modal kerja yang semula dipatok 30 Juni 2021 kini diundur menjadi 31 Desember 2027.",
+   "Dari total dana hasil penawaran umum Rp215 miliar, biaya penawaran umum yang dipotong mencapai Rp4,28 miliar, terdiri dari biaya penjaminan emisi Rp974,4 juta, biaya jasa profesi penunjang pasar modal Rp1,16 miliar, biaya jasa lembaga penunjang pasar modal Rp148,5 juta, dan biaya lain-lain Rp2 miliar. Perseroan juga menegaskan bahwa laporan ini bukan laporan realisasi penggunaan dana (LRPD) yang terakhir, sehingga masih akan ada laporan lanjutan sampai seluruh dana benar-benar terserap."
+  ],
+  "fotoAdegan": "Construction workers grading cleared land for a new housing development, bright tropical sky, Kalimantan",
+  "takeaway": "Laporan ini condong negatif bagi KBAG karena menunjukkan dana modal kerja hasil IPO 2020 masih mangkrak lebih dari enam tahun, dengan target penyelesaian yang kini diundur dari pertengahan 2021 ke akhir 2027. Pos yang tersentuh adalah arus kas perusahaan, karena Rp23,41 miliar dana yang seharusnya sudah dipakai untuk operasional kini hanya mengendap sebagai deposito berbunga 7 persen, bukan digunakan menggerakkan bisnis seperti rencana awal yang disetujui pemegang saham. Pelaku pasar biasanya mencermati pos ini karena dana menganggur dalam jumlah besar bisa berarti kebutuhan modal kerja perusahaan belum senyata rencananya, atau proyek yang disasar tertunda. Yang perlu dipantau berikutnya adalah apakah KBAG bisa merealisasikan sisa dana itu sebelum tenggat baru 31 Desember 2027, atau kembali mengajukan perubahan rencana seperti yang baru disetujui lewat RUPS 11 Mei 2026 ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Target penyelesaian realisasi dana modal kerja hasil IPO"
+   }
+  ]
  },
  {
   "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
@@ -3508,8 +3617,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik ENRG: [Laba Bersih] 9M26 Naik 31% ke US$72,8 Juta",
-  "deck": "Paparan publik tahunan ENRG digelar 11 Desember 2026, memuat laba bersih 9M2026 naik 31% menjadi US$72,8 juta dan investasi US$200 juta di HighPeak Energy AS.",
+  "title": "Paparan Publik ENRG: [Revisi] Cadangan HighPeak Jadi 288 Juta Barel",
+  "deck": "Materi Paparan Publik ENRG direvisi sehari sebelum acara 11 Desember: cadangan 2P HighPeak Energy dikoreksi dari 433 juta jadi 288 juta barel.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T15:09:21",
@@ -3518,18 +3627,19 @@ var ARTICLES = [
   "emiten": "ENRG",
   "tags": [
    "ENRG",
-   "migas",
-   "paparan publik",
-   "HighPeak Energy"
+   "Paparan Publik",
+   "HighPeak Energy",
+   "Cadangan Migas"
   ],
   "body": [
-   "PT Energi Mega Persada Tbk (ENRG) akan menggelar Paparan Publik Tahunan 2026 pada 11 Desember 2026, dengan pembicara Edoardus Ardianto selaku Wakil Direktur Utama dan CFO, serta Herwin W. Hidayat selaku Head of Investor Relations. Materi yang disampaikan ke Bursa Efek Indonesia menunjukkan penjualan bersih perseroan sepanjang sembilan bulan 2026 mencapai US$426 juta, naik 18 persen dibandingkan periode yang sama tahun lalu sebesar US$361,4 juta. EBITDA naik 23 persen menjadi US$276,7 juta, laba usaha melonjak 44 persen menjadi US$157,6 juta, dan laba bersih tumbuh 31 persen menjadi US$72,8 juta dari sebelumnya US$55,6 juta.",
-   "Dari sisi neraca, total aset perseroan naik 10 persen dari US$1,82 miliar pada akhir Desember 2025 menjadi US$2,01 miliar per September 2026. Ekuitas neto ikut naik 11 persen menjadi US$915,6 juta. Total liabilitas bertambah 9 persen menjadi US$1,09 miliar, dengan komposisi yang berubah: saldo fasilitas pinjaman turun dari US$320 juta menjadi US$201 juta, sementara perseroan mulai mencatatkan obligasi baru senilai US$132,4 juta yang sebelumnya tidak ada. Rasio utang terhadap ekuitas (DER) turun dari 0,39 kali pada 2025 menjadi 0,36 kali per September 2026. Secara operasional, EMP mengelola 14 wilayah kerja migas di Sumatera, Jawa Timur, Sulawesi Selatan, Mozambik, dan Amerika Serikat yang baru diakuisisi pada November 2026, dengan produksi minyak rata-rata 8.196 barel per hari, produksi gas 199 juta kaki kubik per hari, dan cadangan terbukti dan terukur (2P) sebesar 220 juta barel setara minyak. Realisasi belanja modal sampai September 2026 tercatat US$143,9 juta, terbesar di PSC Malacca Strait (27,4 persen) dan PSC Bentu (26,4 persen).",
-   "Materi paparan juga merinci investasi strategis EMP senilai US$200 juta dalam bentuk Series A Convertible Preferred Stock pada HighPeak Energy (HPK), perusahaan migas yang tercatat di NASDAQ dan beroperasi di Midland Basin, Texas, dengan lahan neto 140.439 acre dan cadangan 2P sebesar 433 juta barel setara minyak. Instrumen ini memberi EMP dividen tahunan 6 sampai 10 persen yang bisa dibayar tunai atau dalam bentuk saham (Paid in Kind), hak menominasikan satu direktur di jajaran HPK, serta opsi redemption pada tahun ketiga yang memberi imbal hasil setara 10 persen IRR bagi EMP sebagai investor. Dokumen itu juga memuat ringkasan pinjaman per 30 November 2026, termasuk fasilitas dari Deutsche Bank AG cabang Singapura senilai US$220 juta dengan bunga Term SOFR ditambah 3,50 persen yang jatuh tempo November 2028, serta sejumlah pinjaman dari Bank Mandiri untuk anak usaha dengan bunga 8 sampai 9,5 persen dan tenor hingga 2032."
+   "PT Energi Mega Persada Tbk (ENRG) merevisi materi Paparan Publik Tahunan 2026 yang sebelumnya disampaikan ke Bursa Efek Indonesia, hanya sehari sebelum acara itu digelar pada 11 Desember 2026. Revisi disampaikan melalui surat tertanggal 10 Desember 2026, yang mengubah empat halaman presentasi, yakni halaman 6, 20, 22, dan 23. Perubahan paling berarti ada di halaman 23: cadangan terbukti dan terukur (2P) milik HighPeak Energy (HPK), perusahaan migas Amerika Serikat yang baru mendapat investasi US$200 juta dari EMP, dikoreksi turun menjadi 288 juta barel setara minyak dari sebelumnya dilaporkan 433 juta barel. Materi revisi juga mencantumkan cadangan kontinjensi (2C) HPK sebesar 102 juta barel, serta produksi neto 45.300 barel setara minyak per hari, dengan 64 persen berupa minyak mentah dan 83 persen berupa cairan (liquids, gabungan minyak dan NGL).",
+   "Luas lahan neto HPK di Midland Basin, Texas, tetap tercatat 140.439 acre, tidak berubah dari materi sebelumnya. Struktur investasi EMP di HPK juga tidak berubah: EMP menanamkan US$200 juta dalam bentuk Series A Convertible Preferred Stock yang memberi dividen tahunan 6 sampai 10 persen, bisa dibayar tunai atau dalam bentuk saham (Paid in Kind), hak menominasikan satu direktur di jajaran HPK, serta opsi redemption pada tahun ketiga yang memberi EMP imbal hasil setara 10 persen IRR, ukuran keuntungan investasi tahunan yang disetarakan.",
+   "Dari sisi kinerja keuangan EMP sendiri, revisi ini tidak mengubah satu pun angka. Penjualan bersih sembilan bulan 2026 tetap US$426 juta, naik 18 persen dari periode yang sama tahun lalu, dengan laba bersih tumbuh 31 persen menjadi US$72,8 juta. Ekuitas neto naik 11 persen menjadi US$915,6 juta per September 2026, sementara rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,36 kali setelah EMP melunasi sebagian pinjaman meski mulai mencatatkan obligasi baru senilai US$132,4 juta. Realisasi belanja modal sampai September 2026 juga tetap US$143,9 juta, terbesar di PSC Malacca Strait dan PSC Bentu.",
+   "Paparan Publik Tahunan 2026 ENRG dijadwalkan berlangsung 11 Desember 2026, dengan pembicara Edoardus Ardianto selaku Wakil Direktur Utama dan CFO, serta Herwin W. Hidayat selaku Head of Investor Relations. Rencana paparan publik ini pertama disampaikan melalui surat 26 November 2026, sebelum materinya direvisi sehari sebelum acara berlangsung."
   ],
   "fotoAdegan": "Workers inspecting pipelines and wellhead equipment at an onshore oil field in Sumatra, early morning light, hard hats visible",
-  "takeaway": "Laporan paparan publik ini condong positif bagi ENRG, karena hampir semua pos kinerja utama kompak tumbuh dua digit dan rasio utang justru mengecil, bukan membesar. Ekuitas perseroan naik 11 persen menjadi US$915,6 juta dalam sembilan bulan, modal sendiri yang menjadi penyangga kalau perusahaan merugi, sementara rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,36 kali, tanda porsi utang mengecil dibanding modal sendiri. Satu hal yang perlu dicermati, kemampuan laba usaha menutup beban bunga melandai dari 11,97 kali menjadi 11,73 kali setelah EMP menerbitkan obligasi baru senilai US$132,4 juta, sinyal beban bunga mulai naik meski belum mengkhawatirkan. Yang perlu dipantau berikutnya adalah paparan publik itu sendiri pada 11 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci realisasi target produksi akhir tahun dan perkembangan investasi US$200 juta di HighPeak Energy di Texas.",
-  "sentimen": "positif",
+  "takeaway": "Koreksi materi ini condong netral bagi ENRG sendiri, karena seluruh angka kinerja keuangan perseroan, dari penjualan, laba, sampai rasio utang, tidak berubah sedikit pun; yang direvisi hanya data pendukung mengenai aset HighPeak Energy di Amerika Serikat. Yang tersentuh adalah cadangan 2P, yakni volume minyak dan gas yang secara teknis dan ekonomi punya kemungkinan besar bisa diambil dan dijual, salah satu ukuran utama investor menilai seberapa besar nilai aset yang dibeli EMP senilai US$200 juta itu; koreksi dari 433 juta menjadi 288 juta barel berarti dasar penilaian itu mengecil sekitar sepertiga, meski luas lahan dan nilai investasi tidak berubah. Yang perlu dipantau berikutnya adalah pelaksanaan Paparan Publik Tahunan 2026 pada 11 Desember 2026, saat manajemen EMP berkesempatan menjelaskan langsung kepada investor penyebab revisi angka cadangan HighPeak Energy ini.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -3537,7 +3647,16 @@ var ARTICLES = [
     "tanggal": "2026-12-11",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 ENRG"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T11:40:09",
+    "ringkas": "Materi paparan publik ENRG direvisi: cadangan 2P HighPeak dikoreksi dari 433 juta menjadi 288 juta barel, angka keuangan EMP sendiri tidak berubah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ENRG_E003_ee272630-8baa-4880-9eac-e1a38992d6ed-20261210114011.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-10T11:40:09"
  },
  {
   "slug": "unic-sewa-tangki-timbun-rp4-09-miliar-ke-kias-transaksi-afiliasi",
@@ -12394,8 +12513,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-sttp-8-desember-laba-bersih-stagnan-0-43",
   "category": "Aksi Korporasi",
-  "title": "Public Expose STTP 8 Desember: [Laba Bersih] Stagnan 0,43%",
-  "deck": "Siantar Top menggelar Public Expose Tahunan pada 8 Desember di Surabaya, memaparkan penjualan sembilan bulan 2026 naik 11,24% tapi laba bersih cuma tumbuh 0,43%.",
+  "title": "Public Expose STTP: [Laba] 2026 Diproyeksi Tumbuh Di Bawah 5%",
+  "deck": "Public Expose Tahunan STTP pada 8 Desember di Surabaya menghasilkan proyeksi laba bersih 2026 tumbuh di bawah 5%, penjualan dua digit, dan rencana capex Rp200 miliar pada 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 Desember 2026",
   "isoDate": "2026-12-02T13:25:20",
@@ -12404,17 +12523,17 @@ var ARTICLES = [
   "emiten": "STTP",
   "tags": [
    "STTP",
+   "Public Expose",
    "Siantar Top",
-   "public expose",
-   "laporan keuangan"
+   "Laba Bersih"
   ],
   "body": [
-   "PT Siantar Top Tbk (STTP) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara pemaparan kinerja yang dijadwalkan Selasa, 8 Desember 2026 pukul 10.00 WIB di Vasa Hotel Surabaya. Agenda utamanya adalah presentasi kinerja perseroan untuk periode sembilan bulan yang berakhir 30 September 2026. Dari materi yang sama terungkap bahwa penjualan bersih perseroan naik 11,24 persen menjadi Rp4,29 triliun dibandingkan Rp3,86 triliun pada periode yang sama tahun lalu, namun laba bersih hanya tumbuh 0,43 persen menjadi Rp888 miliar dari Rp885 miliar.",
-   "Laba kotor perseroan pun hanya naik 1,96 persen menjadi Rp1,23 triliun, jauh di bawah laju pertumbuhan penjualan, yang berarti biaya produksi naik lebih cepat daripada pendapatan. Dari sisi neraca per akhir September 2026, total aset STTP tercatat Rp8,99 triliun, naik dari Rp8,01 triliun pada akhir Desember 2025. Ekuitas perseroan ikut naik dari Rp7,31 triliun menjadi Rp8,21 triliun, sementara jumlah kewajiban hanya Rp780 miliar, naik tipis dari Rp687 miliar, yang menunjukkan perseroan tetap mengandalkan modal sendiri ketimbang utang untuk membiayai operasinya.",
-   "Materi paparan juga menyebutkan komposisi penjualan berdasarkan lokasi pabrik, yaitu 67 persen dari pabrik Sidoarjo, 23 persen dari Bekasi, dan 10 persen dari Medan. Susunan direksi dan komisaris yang disebutkan dalam materi adalah Armin Suwanto sebagai Direktur Utama, Shindo Sumidomo dan Osbert Kosasih sebagai Direktur, Juwita Wijaya sebagai Komisaris Independen, serta satu posisi Komisaris Utama."
+   "PT Siantar Top Tbk (STTP) melaporkan kepada Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah terlaksana sesuai jadwal, yaitu Selasa, 8 Desember 2026 pukul 10.00 WIB di Vasa Hotel Surabaya, dihadiri 36 peserta di luar manajemen dan karyawan perseroan, terdiri dari tamu undangan, investor, dan media massa. Dalam sesi tanya jawab, manajemen mengungkapkan bahwa penjualan tahun 2026 ditargetkan tumbuh dua digit, tetapi pertumbuhan laba bersih diperkirakan masih di bawah 5 persen, melanjutkan tren tekanan margin yang sudah terlihat pada laporan sembilan bulan sebelumnya.",
+   "Manajemen memaparkan komposisi penjualan hingga kuartal III 2026, yaitu sekitar 80 persen dari pasar domestik dan 20 persen dari ekspor, yang menurut perseroan didukung strategi multi-distributor dan multi-produk di berbagai negara. Untuk menghadapi kenaikan harga bahan baku dan fluktuasi nilai tukar, perseroan menyebut melakukan efisiensi di lini produksi dan distribusi, antara lain konsolidasi pengiriman dalam volume lebih besar dan penjajakan bahan baku alternatif. Untuk tahun 2027, perseroan mengalokasikan belanja modal (capex) sekitar Rp200 miliar untuk pengembangan sarana dan prasarana guna menunjang produktivitas.",
+   "Paparan kinerja yang menjadi dasar acara ini menunjukkan penjualan bersih STTP selama sembilan bulan 2026 naik 11,24 persen menjadi Rp4,29 triliun, dari Rp3,86 triliun pada periode yang sama tahun lalu. Namun laba bersih hanya tumbuh 0,43 persen menjadi Rp888 miliar dari Rp885 miliar, karena laba kotor cuma naik 1,96 persen menjadi Rp1,23 triliun, jauh di bawah laju pertumbuhan penjualan. Per akhir September 2026, total aset perseroan Rp8,99 triliun, ekuitas Rp8,21 triliun, dan total kewajiban Rp780 miliar, yang menunjukkan perseroan masih mengandalkan modal sendiri ketimbang utang untuk membiayai operasinya."
   ],
   "fotoAdegan": "Workers in blue uniforms monitoring a conveyor line of fried snack crackers in an Indonesian food factory",
-  "takeaway": "Laporan ini cenderung netral dengan sedikit catatan waspada: penjualan sembilan bulan 2026 tumbuh dua digit, tapi laba bersih nyaris tidak bergerak karena laba kotor tumbuh jauh lebih lambat dari penjualan, tanda biaya produksi menggerus margin. Yang perlu diperhatikan investor adalah margin laba, yaitu berapa persen dari setiap rupiah penjualan yang akhirnya menjadi keuntungan bersih, karena di sinilah tekanan biaya terlihat meski omzet naik. Di sisi lain, ekuitas perseroan yang naik dari Rp7,31 triliun menjadi Rp8,21 triliun dengan utang yang relatif kecil menunjukkan fondasi keuangan STTP masih kuat. Yang perlu dipantau berikutnya adalah pemaparan lengkap di acara Public Expose Tahunan pada 8 Desember 2026, termasuk penjelasan manajemen soal penyebab tekanan margin tersebut dan rencana mengatasinya ke depan.",
+  "takeaway": "Laporan hasil Public Expose ini netral dengan nuansa waspada yang melanjutkan sinyal dari laporan sebelumnya: manajemen sendiri memproyeksikan laba bersih 2026 hanya tumbuh di bawah 5 persen padahal penjualan ditargetkan naik dua digit, konfirmasi bahwa tekanan margin yang terlihat pada sembilan bulan pertama belum akan berbalik di akhir tahun. Yang tersentuh adalah margin laba, yakni porsi dari setiap rupiah penjualan yang akhirnya menjadi keuntungan bersih setelah dikurangi biaya produksi dan operasional, karena di situlah terlihat apakah kenaikan omzet benar-benar berubah jadi laba. Rencana belanja modal Rp200 miliar untuk 2027 relatif kecil dibanding ekuitas perseroan yang sudah Rp8,21 triliun dan kewajiban yang hanya Rp780 miliar, sehingga tidak membebani arus kas atau menambah utang secara berarti. Yang perlu dipantau berikutnya adalah laporan keuangan audit tahun buku 2026, yang akan mengonfirmasi apakah proyeksi pertumbuhan laba di bawah 5 persen itu benar terjadi atau tekanan biaya justru makin dalam.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -12423,7 +12542,16 @@ var ARTICLES = [
     "tanggal": "2026-12-08",
     "acara": "Pelaksanaan Public Expose Tahunan STTP di Surabaya"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T10:08:51",
+    "ringkas": "Manajemen STTP memproyeksikan laba bersih 2026 tumbuh di bawah 5% dan menganggarkan capex Rp200 miliar untuk 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_STTP_E003_601cdb89-e102-4176-aa4f-e0396576c8b0-20261210100853.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-10T10:08:51"
  },
  {
   "slug": "telkom-lanjutkan-perampingan-50-anak-usaha",
@@ -75305,8 +75433,8 @@ var ARTICLES = [
  {
   "slug": "smma-panggil-rupslb-17-november-agenda-rombak-direksi",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SMMA 17 November: [Direksi] Lenny Marlina Jadi Dirut Baru",
-  "deck": "RUPSLB SMMA menyetujui Lenny Marlina sebagai Direktur Utama baru menggantikan Burhanuddin Abdullah, serta mengesahkan perubahan Pasal 3 anggaran dasar soal klasifikasi usaha.",
+  "title": "RUPSLB SMMA 17 November: Pergantian Direksi [Disahkan] Kemenkumham",
+  "deck": "Kementerian Hukum sahkan perubahan anggaran dasar SMMA 9 Desember 2026, merampungkan proses hukum RUPSLB 17 November yang mengangkat Lenny Marlina sebagai Dirut baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "26 Oktober 2026",
   "isoDate": "2026-10-26T09:52:31",
@@ -75320,13 +75448,13 @@ var ARTICLES = [
    "Anggaran Dasar"
   ],
   "body": [
-   "PT Sinar Mas Multiartha Tbk (SMMA) resmi merombak jajaran direksinya setelah Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 17 November 2026, menyetujui pengunduran diri Burhanuddin Abdullah dari posisi Direktur Utama dan mengangkat Lenny Marlina sebagai penggantinya. Rapat juga mengangkat Anup Kumar sebagai direktur baru perseroan. Keputusan ini disetujui 99,99 persen suara dari pemegang saham yang hadir, yang mewakili 72,41 persen dari seluruh saham perseroan dengan hak suara sah.",
-   "Dengan susunan baru ini, jajaran Direksi SMMA menjadi: Lenny Marlina sebagai Direktur Utama, Eric Febrianto Buntoro sebagai Wakil Direktur Utama, serta Agus Leman Gunawan, Felix, Ir. Dumoly Freddy Pardede, Tjong Huei Wey, Lynn Ramli, dan Anup Kumar sebagai Direktur. Sementara Dewan Komisaris tetap diisi Fuganto Widjaja sebagai Komisaris Utama, didampingi Robinson Simbolon dan Ketut Sanjaya sebagai Komisaris Independen. Burhanuddin Abdullah diberikan pembebasan dan pelunasan penuh (acquit et de charge) atas tindakan pengurusannya selama menjabat.",
-   "Agenda kedua rapat, yakni perubahan Pasal 3 Anggaran Dasar tentang maksud, tujuan, dan kegiatan usaha perseroan, juga disetujui dengan persentase suara yang sama. Perubahan ini dilakukan untuk menyesuaikan klasifikasi usaha perseroan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 yang ditetapkan Badan Pusat Statistik, bukan perubahan bidang bisnis perusahaan.",
-   "Rapat ini merupakan kelanjutan dari pemanggilan yang diumumkan SMMA pada 26 Oktober 2026, menyusul pemberitahuan rencana rapat kepada Otoritas Jasa Keuangan pada 2 Oktober 2026. Keputusan RUPSLB tertuang dalam Akta Berita Acara Rapat Nomor 16 tanggal 17 November 2026, yang salinannya masih dalam proses penyelesaian di kantor notaris."
+   "Proses hukum atas keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Sinar Mas Multiartha Tbk (SMMA) pada 17 November 2026 kini resmi tuntas. Kementerian Hukum menerbitkan Surat Keputusan Nomor AHU-0146181.AH.01.02.Tahun 2026 tanggal 9 Desember 2026 yang menyetujui perubahan Pasal 3 Anggaran Dasar perseroan tentang klasifikasi usaha. Sebelumnya, pada 27 November 2026, Kementerian Hukum juga sudah mencatat perubahan susunan Direksi dan Dewan Komisaris perseroan melalui surat Nomor AHU-AH.01.09.0444976. Dengan dua persetujuan ini, seluruh keputusan RUPSLB, termasuk pengangkatan Lenny Marlina sebagai Direktur Utama baru, resmi berkekuatan hukum penuh.",
+   "RUPSLB pada 17 November 2026 itu menyetujui pengunduran diri Burhanuddin Abdullah dari jabatan Direktur Utama dan mengangkat Lenny Marlina sebagai penggantinya, serta mengangkat Anup Kumar sebagai direktur baru. Keputusan ini disetujui 99,99 persen suara dari pemegang saham yang hadir, yang mewakili 72,41 persen dari seluruh saham perseroan dengan hak suara sah. Burhanuddin Abdullah diberi pembebasan dan pelunasan penuh (acquit et de charge) atas tindakan pengurusannya selama menjabat.",
+   "Dengan susunan baru ini, jajaran Direksi SMMA kini terdiri dari Lenny Marlina sebagai Direktur Utama, Eric Febrianto Buntoro sebagai Wakil Direktur Utama, serta Agus Leman Gunawan, Felix, Dumoly Freddy Pardede, Tjong Huei Wey, Lynn Ramli, dan Anup Kumar sebagai Direktur. Dewan Komisaris tetap diisi Fuganto Widjaja sebagai Komisaris Utama, didampingi Robinson Simbolon dan Ketut Sanjaya sebagai Komisaris Independen.",
+   "Perubahan Pasal 3 Anggaran Dasar yang disahkan Kementerian Hukum itu hanya menyesuaikan klasifikasi usaha perseroan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 yang ditetapkan Badan Pusat Statistik, bukan mengubah bidang bisnis perseroan sebagai perusahaan induk. Rapat ini sendiri merupakan kelanjutan dari pemberitahuan rencana RUPSLB yang disampaikan SMMA kepada OJK pada 2 Oktober 2026 dan pemanggilan kepada pemegang saham pada 26 Oktober 2026."
   ],
   "fotoAdegan": "Empty boardroom with a long polished table and leather chairs arranged for a corporate shareholders meeting, soft morning light through windows",
-  "takeaway": "Pergantian direksi dan perubahan anggaran dasar ini netral bagi pemegang saham karena sifatnya administratif dan internal, tanpa angka transaksi, dana masuk, atau perubahan utang yang memengaruhi kas perusahaan secara langsung. Yang tersentuh adalah tata kelola: susunan direksi menentukan siapa mengambil keputusan bisnis sehari-hari, sementara perubahan Pasal 3 hanya menyesuaikan klasifikasi usaha ke aturan Badan Pusat Statistik terbaru, bukan mengubah lini bisnis perseroan. Pasar tetap mencermati pergantian pucuk pimpinan semacam ini karena arah strategi perusahaan bisa bergeser di bawah pimpinan baru. Yang perlu dipantau berikutnya adalah kinerja perseroan di bawah Direktur Utama baru Lenny Marlina, serta penyelesaian salinan Akta Berita Acara Rapat Nomor 16 yang masih diproses notaris, karena baru setelah itu keputusan rapat ini berkekuatan hukum penuh.",
+  "takeaway": "Rampungnya persetujuan Kementerian Hukum atas perubahan direksi dan anggaran dasar ini netral bagi pemegang saham, karena dokumen pelaporannya sendiri menyatakan tidak ada dampak terhadap kegiatan operasional, hukum, atau kondisi keuangan perseroan. Yang tersentuh hanya tata kelola, yaitu keabsahan hukum susunan direksi baru yang akan mengambil keputusan bisnis sehari hari, serta penyesuaian klasifikasi usaha di anggaran dasar yang tidak mengubah lini bisnis perseroan sebagai perusahaan induk. Pasar tetap mencermati pergantian pucuk pimpinan semacam ini karena arah strategi perusahaan bisa bergeser di bawah nakhoda baru. Yang perlu dipantau berikutnya adalah kinerja perseroan pada laporan keuangan mendatang di bawah Direktur Utama baru Lenny Marlina, karena seluruh proses legal pergantian direksi dan perubahan anggaran dasar sudah tuntas sejak persetujuan Kementerian Hukum pada 9 Desember 2026.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -75334,10 +75462,26 @@ var ARTICLES = [
     "ringkas": "RUPSLB SMMA menyetujui Lenny Marlina sebagai Dirut baru menggantikan Burhanuddin Abdullah dan mengesahkan perubahan Pasal 3 anggaran dasar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/0582806856_c1e783b1f2.pdf",
     "judulIdx": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-10T12:44:55",
+    "ringkas": "Kemenkumham sahkan perubahan anggaran dasar SMMA 9 Desember 2026, merampungkan proses hukum RUPSLB yang mengganti direksi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SMMA_E019_7b065b70-67ec-4f00-b51f-cfdc0580ddf3-20261210124456.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PengirimanAkta Berita Acara RUPS Luar BiasaPTSinar Mas Multiartha Tbk"
    }
   ],
-  "diperbarui": "2026-11-18T13:48:48",
-  "peristiwa": "rups"
+  "diperbarui": "2026-12-10T12:44:55",
+  "peristiwa": "rups",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Kemenkumham mencatat perubahan direksi dan komisaris SMMA"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Kemenkumham sahkan perubahan anggaran dasar SMMA"
+   }
+  ]
  },
  {
   "slug": "dewi-sujito-ngatiman-jual-saham-hak-suara-turun-ke-7-70",

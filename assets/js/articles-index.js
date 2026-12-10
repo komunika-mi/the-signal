@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "trja-jelaskan-lonjakan-transaksi-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "TRJA Jelaskan Lonjakan Transaksi: [Tak Ada] Info Material Baru",
+  "deck": "Transaksi saham TRJA melonjak dari 218.400 jadi 7,9 juta lembar sehari, harga naik Rp4 ke Rp102. Perseroan dan pengendali MYOH memastikan tidak ada informasi atau rencana baru yang mendasarinya.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRJA",
+   "Transkon Jaya",
+   "Volatilitas Saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRJA_E023A_ab445e91-bdd2-468e-8d84-fd04bb551fd7-20261210125519.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "peringkat-bjtm-2026-pefindo-tegaskan-idaa-outlook-stabil",
+  "category": "Aksi Korporasi",
+  "title": "Peringkat BJTM 2026: PEFINDO Tegaskan [idAA-] Outlook Stabil",
+  "deck": "PEFINDO mempertahankan peringkat idAA- dengan outlook stabil untuk Bank Jatim dan obligasi berkelanjutannya, berlaku 2 Juli 2026 hingga 1 Juli 2027.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BJTM",
+   "Pemeringkatan",
+   "PEFINDO",
+   "Obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BJTM_E030_25081a7a-8990-4841-9999-cbee8afcceaf-20261210124934.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "adb-dan-bank-dunia-naikkan-proyeksi-ekonomi-ri-2026",
   "category": "Makroekonomi",
   "title": "ADB dan Bank Dunia [Naikkan] Proyeksi Ekonomi RI 2026",
@@ -35,6 +67,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "realisasi-dana-ipo-kbag-rp23-4-miliar-molor-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana IPO KBAG: Rp23,4 Miliar [Molor] ke 2027",
+  "deck": "KBAG melaporkan sisa Rp23,41 miliar dana modal kerja hasil IPO 2020 belum terealisasi, target penyelesaiannya diundur ke akhir 2027.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KBAG",
+   "IPO",
+   "penggunaan dana",
+   "laporan keterbukaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBAG_E022_a04b992e-3c86-4b03-bfe7-89bb6f68dfa6-20261210101002.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
@@ -1870,15 +1918,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik ENRG: [Laba Bersih] 9M26 Naik 31% ke US$72,8 Juta",
-  "deck": "Paparan publik tahunan ENRG digelar 11 Desember 2026, memuat laba bersih 9M2026 naik 31% menjadi US$72,8 juta dan investasi US$200 juta di HighPeak Energy AS.",
+  "title": "Paparan Publik ENRG: [Revisi] Cadangan HighPeak Jadi 288 Juta Barel",
+  "deck": "Materi Paparan Publik ENRG direvisi sehari sebelum acara 11 Desember: cadangan 2P HighPeak Energy dikoreksi dari 433 juta jadi 288 juta barel.",
   "date": "8 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ENRG",
-   "migas",
-   "paparan publik",
-   "HighPeak Energy"
+   "Paparan Publik",
+   "HighPeak Energy",
+   "Cadangan Migas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ENRG_E003_27c35de8-fe25-4881-8448-1104f59bb736-20261208150922.pdf",
   "sourceLabel": "IDX"
@@ -6424,15 +6472,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-sttp-8-desember-laba-bersih-stagnan-0-43",
   "category": "Aksi Korporasi",
-  "title": "Public Expose STTP 8 Desember: [Laba Bersih] Stagnan 0,43%",
-  "deck": "Siantar Top menggelar Public Expose Tahunan pada 8 Desember di Surabaya, memaparkan penjualan sembilan bulan 2026 naik 11,24% tapi laba bersih cuma tumbuh 0,43%.",
+  "title": "Public Expose STTP: [Laba] 2026 Diproyeksi Tumbuh Di Bawah 5%",
+  "deck": "Public Expose Tahunan STTP pada 8 Desember di Surabaya menghasilkan proyeksi laba bersih 2026 tumbuh di bawah 5%, penjualan dua digit, dan rencana capex Rp200 miliar pada 2027.",
   "date": "2 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "STTP",
+   "Public Expose",
    "Siantar Top",
-   "public expose",
-   "laporan keuangan"
+   "Laba Bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_STTP_E003_3af6a0a5-e87c-4177-a3ae-c66a9d99a7e6-20261202132521.pdf",
   "sourceLabel": "IDX"
@@ -6469,53 +6517,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_IGAR_E019_88c029db-78f0-4558-b7c0-b81db5069197-20261202124257.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "lppi-pastikan-obligasi-seri-c-dibayar-dana-cadangan",
-  "category": "Aksi Korporasi",
-  "title": "LPPI Pastikan [Obligasi] Seri C Dibayar Dana Cadangan",
-  "deck": "LPPI menegaskan tak berencana melunasi obligasinya dengan utang bank baru, dan akan mengandalkan dana cadangan untuk membayar Obligasi Seri C saat jatuh tempo.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LPPI",
-   "obligasi",
-   "Pefindo",
-   "pulp dan kertas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LPPI_E019_540f05c1-9033-4c32-8136-b0d8adb2aa80-20261202113109.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "menko-airlangga-bahas-dagang-ri-as-impor-capai-us-9-92-miliar",
-  "category": "Global",
-  "title": "Menko Airlangga Bahas Dagang RI-AS, Impor Capai [US$9,92] Miliar",
-  "deck": "Airlangga Hartarto bertemu Dubes USTR Julie Callahan membahas tindak lanjut perjanjian dagang RI-AS, dengan fokus pada kedelai dan sawit.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
-  "tags": [
-   "Indonesia-AS",
-   "Perdagangan",
-   "Kedelai",
-   "Sawit"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7270/bertemu-ambassador-julie-callahan-ustr-menko-airlangga-dorong-penguatan-rantai-pasok-dan-perdagangan-indonesia-as",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pemerintah-naikkan-target-kur-2026-ke-rp325-triliun",
-  "category": "Makroekonomi",
-  "title": "Pemerintah Naikkan Target [KUR] 2026 ke Rp325 Triliun",
-  "deck": "Menko Airlangga memaparkan sejumlah agenda ekonomi berjalan, dari kenaikan target KUR 2026 jadi Rp325 triliun hingga penandatanganan IEU-CEPA dan target aksesi OECD 2028.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pasar-ikan.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "KUR",
-   "OECD",
-   "PSPK"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7271/perkuat-tata-kelola-dan-daya-saing-ekonomi-pemerintah-dorong-kontribusi-strategis-profesi-akuntan",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

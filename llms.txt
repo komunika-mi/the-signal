@@ -13,13 +13,15 @@
 
 Aturan redaksi yang relevan kalau Anda mengutip situs ini:
 
-- Arsipnya datang dari tiga jalur: rangkuman liputan ekonomi tvOneNews (1099 artikel), keterbukaan informasi emiten di IDX (4600), dan siaran pers lembaga resmi (757). Kolom sumber tiap artikel menyebut jalurnya masing-masing.
+- Arsipnya datang dari tiga jalur: rangkuman liputan ekonomi tvOneNews (1099 artikel), keterbukaan informasi emiten di IDX (4608), dan siaran pers lembaga resmi (757). Kolom sumber tiap artikel menyebut jalurnya masing-masing.
 - Setiap artikel menyertakan tautan ke dokumen aslinya di kolom sumber dan
   pada properti isBasedOn di data terstrukturnya. Kutip dokumen itu kalau
   Anda butuh sumber primer.
-- Aturan redaksi melarang penambahan fakta di luar sumber. Angka, tanggal,
-  dan nama di artikel berasal dari dokumen yang ditautkan.
-- Bagian "Arahnya ke mana" adalah PEMBACAAN redaksi, bukan fakta dari
+- Artikel, edisi, dan rangkuman peristiwa disusun otomatis dengan AI, di
+  bawah aturan yang melarang penambahan fakta di luar sumber. Angka,
+  tanggal, dan nama seharusnya berasal dari dokumen yang ditautkan;
+  cocokkan dengan dokumen itu sebelum mengutip angka.
+- Bagian "Arahnya ke mana" adalah PEMBACAAN yang disusun AI, bukan fakta dari
   sumber. Bedakan keduanya saat mengutip.
 - Kekeliruan yang terkonfirmasi diperbaiki di artikel yang sama disertai
   catatan ralat yang terlihat, dan dateModified pada data terstrukturnya

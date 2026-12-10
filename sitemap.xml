@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://the-signal.id/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
-  <url><loc>https://the-signal.id/signal-harian.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://the-signal.id/data-ekonomi.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://the-signal.id/signal-mingguan.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://the-signal.id/agenda.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://the-signal.id/rapor.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://the-signal.id/tema.html</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
@@ -12,90 +10,6 @@
   <url><loc>https://the-signal.id/kontak.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
   <url><loc>https://the-signal.id/privasi.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
   <url><loc>https://the-signal.id/pedoman-media-siber.html</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/buyback-eraa-2026-09.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-unvr-2026-10.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-flmc-2026-10.html</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-viva-2026-10.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-inps-2026-09.html</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-cpri-2026-10.html</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-mtfn-2026-09.html</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/dividen-prtl-2026-10.html</loc><lastmod>2026-12-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-giaa-2026-09.html</loc><lastmod>2026-11-10</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/buyback-nfcx-2026-11.html</loc><lastmod>2026-11-10</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-kios-2026-09.html</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-boss-2026-09.html</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-bata-2026-09.html</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-bris-2026-09.html</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-dooh-2026-10.html</loc><lastmod>2026-11-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/buyback-prda-2026-08.html</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-rdtx-2026-09.html</loc><lastmod>2026-11-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-kota-2026-09.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/dividen-meta-2026-11.html</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-lapd-2026-09.html</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-ultj-2026-09.html</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-bina-2026-10.html</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-bipp-2026-08.html</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-army-2026-09.html</loc><lastmod>2026-11-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-inps-2026-09.html</loc><lastmod>2026-11-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-bike-2026-09.html</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-yelo-2026-09.html</loc><lastmod>2026-11-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/buyback-tpia-2026-10.html</loc><lastmod>2026-10-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-cbmf-2026-10.html</loc><lastmod>2026-11-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-mglv-2026-09.html</loc><lastmod>2026-10-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/dividen-untr-2026-09.html</loc><lastmod>2026-10-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-mtps-2026-10.html</loc><lastmod>2026-10-27</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-ppro-2026-09.html</loc><lastmod>2026-10-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-uvcr-2026-09.html</loc><lastmod>2026-10-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/tender-offer-ipac-2026-09.html</loc><lastmod>2026-10-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/tender-offer-supr-2026-08.html</loc><lastmod>2026-10-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-adhi-2026-08.html</loc><lastmod>2026-11-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-mglv-2026-09.html</loc><lastmod>2026-11-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-lapd-2026-09.html</loc><lastmod>2026-11-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-smcb-2026-08.html</loc><lastmod>2026-10-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-ppgl-2026-09.html</loc><lastmod>2026-10-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-apex-2026-09.html</loc><lastmod>2026-10-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-idea-2026-09.html</loc><lastmod>2026-11-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-visi-2026-08.html</loc><lastmod>2026-10-20</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-hrta-2026-09.html</loc><lastmod>2026-10-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-bipp-2026-08.html</loc><lastmod>2026-10-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-abmm-2026-09.html</loc><lastmod>2026-10-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-ctbn-2026-09.html</loc><lastmod>2026-10-19</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-giaa-2026-09.html</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-kdtn-2026-09.html</loc><lastmod>2026-10-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-mine-2026-08.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-wsbp-2026-08.html</loc><lastmod>2026-10-13</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-humi-2026-09.html</loc><lastmod>2026-10-12</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-cash-2026-09.html</loc><lastmod>2026-10-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/tender-offer-ibst-2026-09.html</loc><lastmod>2026-10-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-btps-2026-09.html</loc><lastmod>2026-10-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/tender-offer-edge-2026-08.html</loc><lastmod>2026-10-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-nayz-2026-08.html</loc><lastmod>2026-10-05</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-mknt-2026-08.html</loc><lastmod>2026-10-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-dmnd-2026-08.html</loc><lastmod>2026-10-02</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-beer-2026-08.html</loc><lastmod>2026-10-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/akuisisi-pipa-2026-08.html</loc><lastmod>2026-10-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-wifi-2026-08.html</loc><lastmod>2026-09-29</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-uang-2026-08.html</loc><lastmod>2026-09-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-irsx-2026-08.html</loc><lastmod>2026-09-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-luck-2026-08.html</loc><lastmod>2026-09-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-vico-2026-08.html</loc><lastmod>2026-09-22</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-hexa-2026-08.html</loc><lastmod>2026-09-21</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/buyback-klbf-2026-09.html</loc><lastmod>2026-09-16</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-rans-2026-08.html</loc><lastmod>2026-09-14</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-hatm-2026-08.html</loc><lastmod>2026-09-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/right-issue-ratu-2026-09.html</loc><lastmod>2026-09-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-ratu-2026-08.html</loc><lastmod>2026-09-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-meja-2026-08.html</loc><lastmod>2026-08-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/peristiwa/rups-padi-2026-08.html</loc><lastmod>2026-08-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://the-signal.id/tema/pembatasan-pertalite.html</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/transisi-gubernur-bi.html</loc><lastmod>2026-09-23</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/rebalancing-msci.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/kendaraan-listrik.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/pembiayaan-umkm.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/gagal-bayar-emiten.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/go-private-emiten.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/danantara.html</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/tema/ruu-ketenagakerjaan.html</loc><lastmod>2026-09-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://the-signal.id/rubrik/aksi-korporasi.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://the-signal.id/rubrik/makroekonomi.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
   <url><loc>https://the-signal.id/rubrik/umkm.html</loc><lastmod>2026-12-10</lastmod><priority>0.7</priority></url>
@@ -110,51 +24,4 @@
   <url><loc>https://the-signal.id/rubrik/teknologi.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://the-signal.id/rubrik/ketenagakerjaan.html</loc><lastmod>2026-12-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://the-signal.id/rubrik/perdagangan.html</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-10.html</loc><lastmod>2026-12-10</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-08.html</loc><lastmod>2026-12-08</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-04.html</loc><lastmod>2026-12-04</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-03.html</loc><lastmod>2026-12-03</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-02.html</loc><lastmod>2026-12-02</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-12-01.html</loc><lastmod>2026-12-01</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-27.html</loc><lastmod>2026-11-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-26.html</loc><lastmod>2026-11-26</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-25.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-24.html</loc><lastmod>2026-11-24</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-23.html</loc><lastmod>2026-11-23</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-19.html</loc><lastmod>2026-11-19</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-18.html</loc><lastmod>2026-11-18</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-17.html</loc><lastmod>2026-11-17</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-16.html</loc><lastmod>2026-11-16</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-13.html</loc><lastmod>2026-11-13</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-12.html</loc><lastmod>2026-11-12</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-11.html</loc><lastmod>2026-11-11</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-10.html</loc><lastmod>2026-11-10</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-09.html</loc><lastmod>2026-11-09</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-06.html</loc><lastmod>2026-11-06</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-05.html</loc><lastmod>2026-11-05</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-04.html</loc><lastmod>2026-11-04</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-03.html</loc><lastmod>2026-11-03</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-11-02.html</loc><lastmod>2026-11-02</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-10-30.html</loc><lastmod>2026-10-30</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-10-28.html</loc><lastmod>2026-10-28</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-10-27.html</loc><lastmod>2026-10-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-10-26.html</loc><lastmod>2026-10-26</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/harian-2026-10-23.html</loc><lastmod>2026-10-23</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-12-07.html</loc><lastmod>2026-12-07</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-11-30.html</loc><lastmod>2026-11-30</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-11-23.html</loc><lastmod>2026-11-23</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-11-16.html</loc><lastmod>2026-11-16</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-11-09.html</loc><lastmod>2026-11-09</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-11-02.html</loc><lastmod>2026-11-02</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-10-25.html</loc><lastmod>2026-10-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-10-18.html</loc><lastmod>2026-10-18</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-10-12.html</loc><lastmod>2026-10-12</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-10-04.html</loc><lastmod>2026-10-04</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-09-28.html</loc><lastmod>2026-09-28</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-09-20.html</loc><lastmod>2026-09-20</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-09-13.html</loc><lastmod>2026-09-13</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-09-06.html</loc><lastmod>2026-09-06</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-08-30.html</loc><lastmod>2026-08-30</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-08-23.html</loc><lastmod>2026-08-23</lastmod><priority>0.4</priority></url>
-  <url><loc>https://the-signal.id/edisi/mingguan-2026-08-17.html</loc><lastmod>2026-08-17</lastmod><priority>0.4</priority></url>
 </urlset>

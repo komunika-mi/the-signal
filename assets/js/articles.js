@@ -3,6 +3,89 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wika-pefindo-pangkas-rating-obligasi-tahap-ii-ke-idd",
+  "category": "Aksi Korporasi",
+  "title": "WIKA: Pefindo [Pangkas] Rating Obligasi Tahap II ke idD",
+  "deck": "Pefindo menurunkan rating Obligasi dan Sukuk Berkelanjutan I Tahap II WIKA dari idCCC jadi idD, menyusul gagal bayar pokok dan kupon jatuh tempo 3 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T20:23:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIKA_E030_fc569e32-dcdc-467c-ba2d-856fbc2332c7-20261210202308.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "gagal bayar",
+   "obligasi",
+   "Pefindo"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk (WIKA) melaporkan ke Otoritas Jasa Keuangan bahwa Pefindo menurunkan peringkat Obligasi Berkelanjutan I Tahap II dan Sukuk Mudharabah Berkelanjutan I Tahap II perusahaan menjadi idD dan idD(sy), dari sebelumnya idCCC dan idCCC(sy). Penurunan ini berlaku untuk enam seri sekaligus: WIKA01ACN2 senilai Rp495 miliar, WIKA01BCN2 Rp745,5 miliar, WIKA01CCN2 Rp1,26 triliun, SMWIKA01ACN2 Rp134,3 miliar, SMWIKA01BCN2 Rp211,6 miliar, dan SMWIKA01CCN2 Rp154,1 miliar, atau total sekitar Rp3 triliun. Hasil pemeringkatan ini terbit 4 Desember 2026 dan diterima WIKA pada 8 Desember 2026 lewat surat Nomor SE.01.00/A.CORSEC.00388/2026, yang ditandatangani Corporate Secretary WIKA, Ngatemin.",
+   "Menurut rilis Pefindo yang dikutip WIKA, downgrade ini adalah tindak lanjut dari penangguhan pembayaran pokok dan kupon untuk Obligasi, serta pokok dan bagi hasil untuk Sukuk, yang jatuh tempo pada 3 Desember 2026. Gagal bayar ini sebelumnya sudah diumumkan lewat keterbukaan informasi terpisah Nomor SE.01.00/A.CORSEC.00357/2026 pada 30 Oktober 2026. WIKA menyatakan akan terus berkomunikasi secara intensif dengan wali amanat serta pemegang obligasi dan sukuk untuk mencari kesepakatan penyelesaian kewajiban yang mengakomodir kepentingan semua pihak.",
+   "Tidak semua seri terdampak downgrade kali ini. Tiga seri dari tahap pertama, yaitu WIKA01ACN1 (Rp231 miliar), WIKA01BCN1 (Rp429 miliar), dan WIKA01CCN1 (Rp740 miliar), tetap berada di peringkat idCCC tanpa perubahan. Sementara itu, belasan seri obligasi dan sukuk lain dari program WIKA01, WIKA02, dan WIKA03 yang sudah lebih dulu berstatus idD atau idD(sy) pada pemeringkatan sebelumnya juga tidak berubah pada laporan ini. Periode rating saat ini berlaku sejak 3 Desember 2026 hingga 1 Juli 2027."
+  ],
+  "fotoAdegan": "Idle construction cranes and unfinished concrete pillars at a quiet infrastructure project site, overcast light",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena secara resmi mengonfirmasi status gagal bayar pada enam seri obligasi dan sukuk senilai sekitar Rp3 triliun, menambah daftar surat utang perusahaan yang sudah bermasalah sejak awal Desember 2026. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang masuk dan keluar dari kas perusahaan, karena perusahaan terbukti tidak punya cukup dana untuk membayar pokok dan bunga utang saat jatuh tempo, dan beban bunga yang tertunda ini akan terus menumpuk sampai ada penyelesaian. Pemegang obligasi dan sukuk memperhatikan rating idD karena itu adalah kode standar industri untuk status default, yang memengaruhi berapa besar dana yang mungkin bisa mereka tagih kembali. Yang perlu dipantau selanjutnya adalah hasil komunikasi WIKA dengan wali amanat dan pemegang surat utang soal skema penyelesaian, serta tinjauan rating berikutnya yang menurut dokumen ini berlaku sampai 1 Juli 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Pemeringkatan Karena Terdapat Fakta Material",
+  "jadwal": [
+   {
+    "tanggal": "2027-07-01",
+    "acara": "Akhir periode rating idD saat ini, berpotensi ditinjau ulang Pefindo"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-nckl-rp29-35-per-saham-cair-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim NCKL Rp29,35 per Saham, [Cair] 30 Desember",
+  "deck": "NCKL membagikan dividen interim Rp1,85 triliun atau Rp29,35 per saham, dibayar 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T19:52:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_NCKL_E007_0df0379c-ca0d-4f48-ad47-157fbc26d857-20261210195241.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NCKL",
+  "tags": [
+   "NCKL",
+   "dividen interim",
+   "Trimegah Bangun Persada",
+   "dividen tunai"
+  ],
+  "body": [
+   "PT Trimegah Bangun Persada Tbk (NCKL) akan membagikan dividen interim tahun buku 2026 senilai total Rp1,85 triliun, setara Rp29,35 per saham. Keputusan ini diambil oleh Direksi Perseroan dan disetujui Dewan Komisaris pada 9 Desember 2026, untuk dibagikan kepada 62.987.866.700 lembar saham yang beredar.",
+   "Jadwal pembagiannya sudah ditentukan. Cum dividen di pasar reguler dan negosiasi berlaku sampai 18 Desember 2026, lalu masuk periode ex dividen mulai 21 Desember 2026. Di pasar tunai, cum dividen jatuh pada 22 Desember 2026 dan ex dividen pada 23 Desember 2026. Pemegang saham yang namanya tercatat dalam daftar pemegang saham pada 22 Desember 2026 pukul 16.00 WIB yang berhak menerima dividen, dan pembayarannya dilakukan pada 30 Desember 2026 melalui KSEI ke rekening efek masing-masing.",
+   "Pembagian dividen ini mengacu pada laporan keuangan per 30 September 2026, dengan laba bersih yang diatribusikan kepada pemilik induk sebesar Rp8,69 triliun, sehingga dividen Rp1,85 triliun itu setara sekitar 21 persen dari laba tersebut. Saldo laba ditahan yang tidak dibatasi penggunaannya tercatat Rp25,08 triliun, dan total ekuitas perseroan Rp55,99 triliun. Perseroan juga menjelaskan dividen ini dikecualikan dari pajak penghasilan bagi pemegang saham badan dalam negeri, sementara pemegang saham asing dikenai pajak sesuai perjanjian penghindaran pajak berganda jika menyerahkan dokumen domisili pajak paling lambat 30 Desember 2026 pukul 16.00 WIB."
+  ],
+  "fotoAdegan": "Industrial nickel smelting plant with stacked ore piles and heavy haul trucks under an overcast tropical sky",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham karena dividen tunai ini berasal dari laba yang benar-benar dihasilkan perseroan, bukan dari kas cadangan, dan porsinya sekitar 21 persen dari laba bersih tergolong moderat sehingga tidak menguras modal perusahaan. Pos yang tersentuh adalah ekuitas dan arus kas, karena dividen diambil dari saldo laba ditahan sehingga sedikit mengurangi ekuitas, sementara kas sebesar Rp1,85 triliun akan keluar dari kas perusahaan pada tanggal pembayaran. Pelaku pasar memperhatikan rasio pembagian dividen karena porsi yang terlalu besar bisa menggerus kas yang sebenarnya dibutuhkan untuk operasional, sementara porsi di bawah separuh laba seperti ini umumnya dianggap wajar dan menandakan perseroan tetap punya ruang kas untuk kebutuhan lain. Yang perlu dipantau berikutnya adalah tanggal daftar pemegang saham pada 22 Desember 2026 pukul 16.00 WIB yang menentukan siapa berhak menerima dividen, tanggal pembayaran pada 30 Desember 2026, serta batas akhir penyerahan dokumen domisili pajak bagi pemegang saham asing pada tanggal yang sama.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Cum dividen di pasar tunai dan batas daftar pemegang saham (DPS)"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal pembayaran dividen interim"
+   }
+  ]
+ },
+ {
   "slug": "vktr-catat-penjualan-kendaraan-listrik-melonjak-235",
   "category": "Industri",
   "title": "VKTR Catat Penjualan Kendaraan Listrik [Melonjak] 235%",
@@ -27,6 +110,151 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang patut dicatat, kenaikan volume penjualan sebesar 235 persen itu jauh lebih tinggi daripada kenaikan uang yang diterima dari penjualan kendaraan listrik, yang hanya 91 persen. Artinya rata-rata harga jual per unit kendaraan listrik VKTR cenderung turun dibanding tahun lalu, kemungkinan karena bauran penjualan masih bertumpu pada bus dan sasis yang porsinya mencapai 90 persen dari total unit terjual. Yang terdampak langsung adalah pemegang saham publik VKTR yang menilai kualitas pertumbuhan perusahaan, serta calon pembeli di sektor transportasi publik, agrikultur, dan pertambangan yang jadi sasaran ekspansi berikutnya. Arah yang terlihat dari data ini adalah pertumbuhan VKTR saat ini lebih ditopang oleh jumlah unit yang terjual ketimbang nilai jual per kendaraan, dan ini akan lebih jelas terbaca kalau VKTR mengungkap rincian harga rata-rata per unit atau laporan keuangan audit tahun buku 2026 nanti.",
   "imageV": "mxhjrizg"
+ },
+ {
+  "slug": "public-expose-smbr-15-desember-laba-semester-i-turun-72",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SMBR 15 Desember: [Laba] Semester I Turun 72%",
+  "deck": "Materi public expose SMBR mengungkap laba bersih semester I 2026 turun 72 persen jadi Rp21 miliar akibat gangguan pasokan batu bara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:40:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SMBR_E003_bcc19882-d892-480b-ac62-69fcd91d4433-20261210184042.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMBR",
+  "tags": [
+   "SMBR",
+   "Semen Baturaja",
+   "public expose",
+   "laba bersih"
+  ],
+  "body": [
+   "PT Semen Baturaja (Persero) Tbk (SMBR) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, yang akan dipaparkan dalam acara daring pada Selasa, 15 Desember 2026, pukul 14.00 WIB melalui Microsoft Teams. Materi tersebut mengungkap laba bersih setelah pajak perusahaan pada semester I 2026 turun 72 persen menjadi Rp21 miliar, dari Rp77 miliar pada periode yang sama tahun lalu, seiring penurunan produksi dan penjualan semen akibat gangguan pasokan batu bara.",
+   "Perusahaan menjelaskan bahwa instruksi Pemerintah Provinsi Sumatera Selatan yang membatasi angkutan batu bara menyebabkan kekurangan pasokan di pabrik, sehingga sejumlah tungku pembakaran (kiln) harus dihentikan sementara. Akibatnya, produksi terak turun 21 persen secara tahunan menjadi 639.817 ton, dan produksi semen turun 16 persen menjadi 965.619 ton pada semester I 2026. Volume penjualan semen ikut turun 15 persen menjadi 962.256 ton, meski permintaan semen nasional pada periode yang sama justru tumbuh 10 persen dan permintaan di wilayah penjualan Sumatera Selatan dan Lampung naik 16 persen, artinya SMBR kehilangan pangsa pasar karena tidak mampu memenuhi permintaan yang sedang tumbuh.",
+   "Dari sisi keuangan, laba usaha perusahaan turun 58 persen menjadi Rp55 miliar dan laba kotor turun 18 persen menjadi Rp265 miliar, tertekan kenaikan biaya operasional sekitar 10 persen. Total aset tercatat Rp4,68 triliun per semester I 2026, turun dari Rp4,77 triliun pada akhir 2025, sementara total liabilitas turun 6 persen menjadi Rp1,28 triliun, terutama karena pembayaran pokok utang berbunga yang membuat utang berbunga turun dari Rp406 miliar menjadi Rp300 miliar. Rasio utang bersih terhadap ekuitas membaik dari 0,45 kali menjadi 0,38 kali, sementara ekuitas perusahaan relatif stabil di sekitar Rp3,4 triliun, hanya turun 0,4 persen.",
+   "Materi yang sama juga memaparkan sejumlah proyek infrastruktur yang menjadi target penyerapan produk SMBR, antara lain ruas Tol Trans Sumatera Palembang-Betung dan Betung-Jambi, program Koperasi Desa Merah Putih, serta Sekolah Rakyat di Lampung, dengan total target penyerapan sekitar 550.000 ton semen sepanjang 2026. Hingga semester I 2026, realisasi penyerapan dari proyek-proyek tersebut baru mencapai sekitar 258.000 ton, kurang dari separuh target tahunan."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting rotary kiln machinery at a cement factory, grey dust in the air, overcast morning light",
+  "takeaway": "Laporan ini condong negatif bagi performa SMBR, karena laba bersih dan laba usaha semester I 2026 anjlok tajam akibat gangguan pasokan batu bara yang menekan produksi dan penjualan semen, meski ada sisi baik berupa utang berbunga dan rasio utang terhadap ekuitas yang membaik. Pos kinerja yang paling tersentuh adalah laba usaha dan laba bersih, sebab penurunan laba bersih sebesar 72 persen berarti laba per saham, yaitu bagian laba yang secara teoritis menjadi milik setiap lembar saham, juga ikut tertekan tanpa ada penambahan jumlah saham beredar. Arus kas perusahaan pun melemah, tercermin dari kas dan setara kas yang turun dari Rp61 miliar menjadi Rp59 miliar karena penerimaan kas dari pelanggan yang lebih kecil. Yang perlu dipantau berikutnya adalah pemaparan manajemen dalam public expose pada Selasa, 15 Desember 2026 pukul 14.00 WIB, khususnya langkah mengamankan pasokan batu bara, upaya merebut kembali pangsa pasar di Sumatera Selatan dan Lampung, dan realisasi penyerapan semen dari proyek infrastruktur yang baru mencapai 258.000 ton dari target 550.000 ton.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Public expose tahunan SMBR, pukul 14.00 WIB via Microsoft Teams"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-adro-kurs-rp18-391-us-rp223-52-saham",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ADRO: [Kurs] Rp18.391/US$, Rp223,52/Saham",
+  "deck": "ADRO menetapkan kurs tengah BI 10 Desember 2026 sebesar Rp18.391 per dolar AS untuk dividen interim, setara Rp223,52 per saham atau total Rp6,44 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:33:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADRO_E019_a8d13efe-e7d4-402b-80a0-267989036cd6-20261210183336.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADRO",
+  "tags": [
+   "ADRO",
+   "dividen interim",
+   "kurs dividen",
+   "Alamtri Resources"
+  ],
+  "body": [
+   "Alamtri Resources Indonesia Tbk (ADRO) mengumumkan kurs konversi yang dipakai untuk membagikan dividen tunai interim tahun buku 2026. Kurs yang digunakan adalah kurs tengah Bank Indonesia pada 10 Desember 2026, yaitu Rp18.391 per dolar Amerika Serikat. Berdasarkan kurs itu, total dividen interim yang dibagikan dalam rupiah mencapai Rp6.436.741.918.464, atau sekitar Rp6,44 triliun, untuk 28.797.163.200 saham yang beredar. Dengan demikian, nilai dividen per saham adalah Rp223,52.",
+   "Pengumuman ini merupakan tindak lanjut dari keterbukaan informasi ADRO pada 30 November 2026 mengenai jadwal dan tata cara pembagian dividen tunai interim. Dalam dokumen yang sama, perseroan menyatakan bahwa informasi kurs ini tidak berdampak signifikan terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha ADRO. Dokumen ditandatangani oleh Sekretaris Perusahaan ADRO, Maharani Cindy Opssedha."
+  ],
+  "fotoAdegan": "Wide shot of a coal stockpile and loading conveyor at an open pit mine, dusty morning light, workers in safety vests in the distance.",
+  "takeaway": "Informasi ini netral bagi fundamental ADRO, karena hanya menetapkan kurs teknis untuk dividen yang keputusannya sudah diambil sejak pengumuman 30 November 2026, bukan keputusan dividen baru. Yang tersentuh adalah arus kas perusahaan, sebab Rp6,44 triliun akan keluar dari kas ADRO untuk dibagikan ke pemegang saham, sehingga mengurangi dana tunai yang tersedia untuk operasional atau investasi dalam jangka pendek. Pelaku pasar juga mencermati angka Rp223,52 per saham ini karena itu jadi ukuran langsung imbal hasil tunai yang diterima setiap pemegang saham. Yang perlu dipantau selanjutnya adalah realisasi pembayaran dividen ini sesuai jadwal yang sudah diumumkan pada 30 November 2026, karena dokumen ini tidak menyebutkan tanggal pembayaran pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
+  "slug": "akuisisi-bull-us-52-75-juta-caplok-operator-fpso-di-uea",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi BULL US$52,75 Juta: [Caplok] Operator FPSO di UEA",
+  "deck": "Anak usaha BULL, PT Anjasmoro Maritime, mengakuisisi 100% saham Saras Investment FZE senilai US$52,75 juta untuk masuk bisnis FPSO, tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:32:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BULL_E025B_6a4db01a-cf21-448f-86aa-78358bcab04c-20261210183249.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BULL",
+  "tags": [
+   "BULL",
+   "akuisisi",
+   "FPSO",
+   "transaksi material"
+  ],
+  "body": [
+   "PT Anjasmoro Maritime, anak usaha PT Buana Lintas Lautan Tbk (BULL), menandatangani Perjanjian Jual Beli Saham dengan RAS Logistics and Transportation LLC-FZ pada 8 Desember 2026 untuk membeli 100 persen saham Saras Investment FZE, perusahaan asal Uni Emirat Arab yang bergerak di bidang fasilitas produksi dan penyimpanan terapung untuk minyak dan gas (FPSO/FSO). Nilai transaksinya US$52,75 juta.",
+   "Berdasarkan laporan keuangan per 30 Juni 2026, nilai transaksi ini setara 20,14 persen dari ekuitas BULL yang tercatat US$261,85 juta, dan total aset Saras setara 36,43 persen dari total aset BULL yang sebesar US$461,34 juta. Namun kontribusi laba bersih dan pendapatan usaha Saras terhadap BULL masing-masing baru 0,01 persen. KJPP Kusnanto & Rekan, melalui penilai independen Willy D. Kusnanto, menyimpulkan nilai wajar saham Saras sebesar US$55,004 juta dan memberikan opini bahwa transaksi ini wajar bagi BULL.",
+   "Karena nilai transaksi dan rasio aset tidak melebihi 50 persen, transaksi ini tidak memerlukan persetujuan RUPS sesuai Pasal 6 POJK 17/2020, dan BULL menyatakan ini bukan transaksi afiliasi. Akuisisi ini disebut sebagai implementasi pilar ketiga dari empat pilar strategi pengembangan usaha BULL, yakni fasilitas produksi dan penyimpanan minyak dan gas terapung, setelah transportasi minyak, transportasi LNG, dan sebelum fasilitas regasifikasi LNG. Penjual wajib memenuhi sejumlah syarat sebelum Tanggal Penyelesaian Efektif, termasuk persetujuan seluruh pemegang saham Saras, pengunduran diri direksi dan komisaris Saras yang terhubung dengan penjual, serta pengalihan kendali penuh rekening bank dan dokumen perusahaan kepada BULL."
+  ],
+  "fotoAdegan": "A large floating production and storage vessel anchored off an Indonesian coastline, support tugboats alongside, overcast tropical sky, wide shot",
+  "takeaway": "Transaksi ini condong positif bagi BULL karena harga pembelian US$52,75 juta berada di bawah nilai wajar hasil penilaian independen sebesar US$55,004 juta, sekaligus membawa perusahaan masuk ke lini bisnis baru FPSO/FSO yang menjadi pilar ketiga strategi ekspansinya. Yang perlu dicermati, aset Saras menyumbang 36,43 persen dari total aset BULL, porsi yang cukup besar, tetapi kontribusi laba bersihnya ke BULL baru 0,01 persen, jadi untuk saat ini akuisisi ini menambah ukuran aset perusahaan tanpa menambah banyak laba dalam waktu dekat. Karena dibayar oleh anak usaha dan bukan lewat penerbitan saham baru, jumlah saham beredar BULL tidak bertambah sehingga laba per saham pemegang saham lama tidak langsung terdilusi oleh transaksi ini. Yang perlu dipantau selanjutnya adalah Tanggal Penyelesaian Efektif, yaitu saat peralihan saham Saras resmi disetujui dan dicatatkan oleh otoritas berwenang serta direksi dan komisaris baru yang ditunjuk BULL mulai menjabat, karena dokumen ini belum menyebutkan tanggal pastinya.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "public-expose-bswd-10-desember-laba-bersih-melonjak-145-58",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BSWD 10 Desember: Laba Bersih [Melonjak] 145,58%",
+  "deck": "Materi public expose BSWD mengungkap laba bersih Rp81,62 miliar hingga November 2026, naik 145,58% dibanding setahun sebelumnya, didorong turunnya beban pencadangan kredit.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:32:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BSWD_E003_8372d7d6-9cb9-4b6f-be44-a3412f088bb1-20261210183221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BSWD",
+  "tags": [
+   "BSWD",
+   "Bank of India Indonesia",
+   "Public Expose",
+   "Kinerja Bank"
+  ],
+  "body": [
+   "Bank of India Indonesia Tbk (BSWD) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 10 Desember 2026. Penyampaian ini merujuk pada rencana pelaksanaan public expose yang sudah diajukan perseroan melalui surat tertanggal 1 Desember 2026. Materi yang disusun direksi, dengan Direktur Utama K S B Chandramouli, memaparkan kinerja keuangan bank per November 2026 dibandingkan periode yang sama tahun sebelumnya.",
+   "Laba bersih BSWD tercatat Rp81,62 miliar hingga November 2026, melonjak 145,58 persen dari Rp33,24 miliar pada November 2025. Lonjakan ini terutama ditopang oleh turunnya beban pencadangan kerugian kredit (CKPN) sebesar 70,73 persen menjadi Rp44,74 miliar. Di sisi lain, pendapatan bunga bersih relatif stagnan di Rp257,16 miliar, sementara pendapatan operasional lain anjlok 87,89 persen menjadi Rp9,99 miliar akibat beban operasional yang naik 10,19 persen menjadi Rp117,91 miliar.",
+   "Total aset BSWD naik 4,75 persen menjadi Rp7,27 triliun per November 2026. Penyaluran kredit tumbuh 17,59 persen menjadi Rp4,92 triliun, tetapi dana pihak ketiga justru turun 3,62 persen menjadi Rp3,28 triliun karena deposito susut 6,52 persen meski tabungan dan giro (CASA) naik 10,20 persen. Akibatnya, rasio kredit terhadap dana pihak ketiga (LDR) melonjak dari 122,98 persen menjadi 150,04 persen. Rasio kecukupan modal (CAR) turun dari 88,68 persen menjadi 81,25 persen, sementara rasio kredit bermasalah (NPL gross) membaik dari 6,12 persen menjadi 4,82 persen dan NPL net dari 4,94 persen menjadi 3,06 persen.",
+   "Materi ini juga memuat struktur pemegang saham BSWD, dengan Bank of India selaku pengendali menguasai 90,96 persen atau 3.355.488.000 saham, PT Panca Mantra Jaya memegang 1,44 persen atau 52.974.500 saham, dan publik memegang 7,60 persen atau 280.404.345 saham. Selain Chandramouli, jajaran direksi terdiri dari Amit Kumar Singh sebagai Direktur Bisnis, Carolina Dina Rusdiana sebagai Direktur Operasional, Dennis Kusuma Halim sebagai Direktur Kepatuhan, dan Rahmat Hendratama sebagai Direktur Keuangan, dengan Ashok Kumar Pathak menjabat Komisaris Utama. Materi itu juga mencatat bahwa Fitch Ratings Indonesia memberikan peringkat A+(idn) dengan outlook positif kepada BSWD pada 1 Oktober 2026."
+  ],
+  "fotoAdegan": "Bank teller assisting a customer at a counter inside a modern Jakarta bank branch, soft morning daylight",
+  "takeaway": "Secara keseluruhan sinyal dari materi ini netral: laba bersih yang melonjak 145,58 persen terlihat bagus di atas kertas, tetapi sebagian besar lonjakan itu berasal dari turunnya beban pencadangan kredit, bukan dari pertumbuhan pendapatan inti, karena pendapatan bunga bersih justru stagnan dan pendapatan operasional lain anjlok tajam. Yang perlu diperhatikan adalah ekuitas bank yang masih tumbuh 2,96 persen menjadi Rp3,59 triliun sehingga permodalan tetap aman, namun dana pihak ketiga yang jadi sumber utama pendanaan justru menyusut 3,62 persen sementara kredit yang disalurkan tumbuh pesat, membuat rasio kredit terhadap dana pihak ketiga melonjak ke 150,04 persen, jauh di atas kisaran yang biasanya dianggap sehat. Rasio kecukupan modal turun dari 88,68 persen menjadi 81,25 persen, tapi angka itu masih jauh di atas syarat minimum otoritas sehingga belum mengkhawatirkan. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam sesi tanya jawab public expose ini soal strategi menambal selisih antara kredit dan dana pihak ketiga, serta apakah tren rasio kredit yang tinggi itu berlanjut pada laporan keuangan periode berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "shid-jelaskan-volatilitas-saham-ke-bursa-tidak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "SHID Jelaskan Volatilitas Saham ke Bursa: [Tidak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta Hotel Sahid Jaya International Tbk (SHID) menjelaskan pergerakan tak wajar sahamnya; perseroan menyatakan tidak ada informasi material yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:03:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SHID_E023A_58d50397-5d92-4ad9-8528-a91bf965dfd1-20261210180312.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SHID",
+  "tags": [
+   "SHID",
+   "Hotel Sahid Jaya",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Hotel Sahid Jaya International Tbk (SHID) menyampaikan jawaban resmi kepada Bursa Efek Indonesia menyusul surat BEI Nomor S-15123/BEI.PP3/12-2026 tertanggal 8 Desember 2026 yang meminta penjelasan atas volatilitas transaksi efek perseroan. Jawaban disampaikan melalui surat internal Nomor 017/CS-HSJI/XII/2026 tertanggal 9 Desember 2026, lalu diunggah ke sistem keterbukaan informasi bursa pada 10 Desember 2026 melalui surat Nomor 032/CS-HSJI/XII/2026 yang ditandatangani Basuki Wahyu Kuncoro selaku Corporate Secretary.",
+   "Dalam jawabannya, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material, maupun Peraturan Bursa Nomor I-E butir III.2.1 dan IV.2.1. Perseroan juga menegaskan tidak ada informasi atau kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak ada aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham.",
+   "Lebih lanjut, SHID menyatakan tidak memiliki rencana aksi korporasi dalam waktu dekat, setidaknya dalam tiga bulan mendatang, yang akan berakibat pada status pencatatan sahamnya di bursa. Perseroan juga mengonfirmasi tidak ada rencana dari pemegang saham utama terkait kepemilikan sahamnya di perseroan."
+  ],
+  "fotoAdegan": "Exterior facade of an upscale Jakarta hotel entrance with a doorman and parked taxis, soft morning light.",
+  "takeaway": "Laporan ini netral bagi emiten karena isinya murni penyangkalan rutin, tidak ada aksi korporasi, transaksi, atau informasi baru yang mengubah kondisi keuangan Hotel Sahid Jaya International. Respons semacam ini tidak menyentuh pos kinerja seperti ekuitas, arus kas, atau laba per saham, tetapi tetap penting bagi pelaku pasar karena surat permintaan penjelasan dari bursa biasanya muncul setelah ada lonjakan atau penurunan harga saham yang tidak wajar, dan jawaban 'tidak ada informasi material' berarti perseroan dan sementara ini bursa menilai pergerakan itu tidak didasari perubahan fundamental. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia mengambil langkah lanjutan seperti pemantauan khusus atau penghentian sementara perdagangan jika volatilitas berlanjut, serta apakah perseroan benar-benar tidak mengambil tindakan korporasi dalam tiga bulan ke depan seperti yang dinyatakan dalam surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
@@ -434,6 +662,34 @@ var ARTICLES = [
     "acara": "Pembayaran dividen interim"
    }
   ]
+ },
+ {
+  "slug": "kblv-komisaris-independen-ganesh-grover-mundur-tunggu-rups",
+  "category": "Aksi Korporasi",
+  "title": "KBLV: Komisaris Independen Ganesh Grover Mundur, [Tunggu] RUPS",
+  "deck": "Ganesh Chander Grover mengundurkan diri dari Presiden Komisaris Independen First Media per 8 Desember 2026, menunggu persetujuan RUPS terdekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T16:17:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBLV_E019_b30854d5-3805-42cd-99d2-b3b1dc131ceb-20261210161749.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KBLV",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "komisaris independen",
+   "pergantian direksi"
+  ],
+  "body": [
+   "First Media Tbk (KBLV) melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa perseroan menerima surat pengunduran diri Ganesh Chander Grover dari jabatan Presiden Komisaris Independen pada 8 Desember 2026. Keterbukaan informasi ini disampaikan perseroan pada 10 Desember 2026 dan merujuk pada Pasal 27 Peraturan OJK No. 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik, yang mengharuskan pengunduran diri komisaris diumumkan ke publik.",
+   "Perseroan menyatakan pengunduran diri tersebut akan dimintakan persetujuan dalam Rapat Umum Pemegang Saham terdekat yang akan diselenggarakan, tanpa menyebut tanggal pastinya. Manajemen First Media menegaskan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha perseroan akibat pengunduran diri ini. Laporan ditandatangani oleh Harianda Noerlan selaku Corporate Secretary.",
+   "Laporan ini terbit pada hari yang sama dengan keterbukaan informasi lain dari KBLV mengenai pengunduran diri Presiden Direktur Harianda Noerlan yang juga menunggu persetujuan RUPS. Dengan demikian, dalam waktu berdekatan perseroan melaporkan pengunduran diri dua pejabat puncak sekaligus, yakni di jajaran direksi dan dewan komisaris independen."
+  ],
+  "fotoAdegan": "An empty boardroom with leather chairs around a long table in a Jakarta high-rise office, soft afternoon light through windows",
+  "takeaway": "Laporan ini cenderung negatif bagi tata kelola First Media, bukan karena satu komisaris mundur itu sendiri, melainkan karena ini adalah pengunduran diri pejabat puncak kedua yang diumumkan perseroan dalam waktu berdekatan, setelah Presiden Direktur Harianda Noerlan juga melaporkan mundur pada hari yang sama. Pos yang tersentuh di sini bukan angka keuangan seperti ekuitas atau laba per saham, melainkan struktur pengawasan perusahaan. Komisaris independen bertugas mengawasi kinerja direksi secara bebas dari kepentingan pemegang saham mayoritas, sehingga kekosongan posisi ini di tengah pergantian Presiden Direktur berarti perusahaan kehilangan dua figur kunci pengawasan dan eksekusi hampir bersamaan. Perseroan sendiri menyatakan tidak ada dampak material terhadap operasional atau keuangan, dan pengunduran diri ini baru final setelah mendapat persetujuan RUPS. Yang perlu dipantau pemegang saham adalah kapan RUPS tersebut digelar dan siapa pengganti yang diajukan untuk kedua posisi itu, karena dokumen ini belum menyebutkan tanggal maupun calon penggantinya.",
+  "sentimen": "negatif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengunduran diri Presiden Komisaris (Independen) Perseroan"
  },
  {
   "slug": "kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar",
@@ -10890,8 +11146,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-yupi-8-desember-laba-rp449-16-miliar-per-september-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose YUPI 8 Desember: [Laba] Rp449,16 Miliar per September 2026",
-  "deck": "YUPI menjadwalkan Public Expose Tahunan 2026 pada 8 Desember, memaparkan laba periode berjalan Rp449,16 miliar dan lima entitas anak baru di luar negeri.",
+  "title": "Public Expose YUPI 8 Desember: Manajemen Tegaskan [HSC] Bukan Sanksi",
+  "deck": "YUPI gelar Public Expose Tahunan 8 Desember dengan 13 peserta; manajemen tegaskan status HSC bukan pelanggaran dan belum beri proyeksi kinerja 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T17:09:49",
@@ -10901,17 +11157,18 @@ var ARTICLES = [
   "tags": [
    "YUPI",
    "Public Expose",
-   "Yupi Indo Jelly Gum",
-   "ekspansi internasional"
+   "HSC",
+   "Laba"
   ],
   "body": [
-   "PT Yupi Indo Jelly Gum Tbk (YUPI) menyampaikan materi Public Expose Tahunan 2026 ke Bursa Efek Indonesia menjelang acara yang akan digelar Selasa, 8 Desember 2026, melalui Google Meet. Acara terbagi dua sesi, pemaparan materi dan tanya jawab, disampaikan dalam Bahasa Indonesia. Peserta wajib bergabung dengan nama yang sesuai formulir pendaftaran, dan pertanyaan tertulis dari formulir pendaftaran akan dijawab lebih dulu sebelum pertanyaan dari kolom chat.",
-   "Dalam materi tersebut, YUPI memaparkan kinerja per 30 September 2026 yang belum diaudit. Total aset perusahaan tercatat Rp3,11 triliun, dengan total liabilitas Rp1,39 triliun dan total ekuitas Rp1,72 triliun. Pendapatan dari kontrak dengan pelanggan mencapai Rp2,24 triliun, laba usaha Rp599,56 miliar, dan laba periode berjalan sembilan bulan sebesar Rp449,16 miliar. Manajemen menyebut realisasi target kinerja tahun ini relatif terjaga di tengah tantangan dinamika perdagangan internasional, ketidakpastian geopolitik, fluktuasi harga komoditas, serta tekanan daya beli pada produk nonprimer.",
-   "Materi itu juga mengungkap ekspansi YUPI ke pasar internasional lewat pendirian lima entitas anak baru dalam setahun terakhir: Y Confectionery Pte. Ltd. di Singapura (8 Desember 2025), Y Confectionery (Thailand) Co., Ltd. (12 Januari 2026), Y Confectionery Malaysia Sdn. Bhd. (17 Maret 2026), Y Confectionery (Shanghai) Co., Ltd. di Tiongkok (2 Juni 2026), dan Y Confectionery Philippines Trading Inc. (25 September 2026), dengan kepemilikan saham mayoritas hingga penuh oleh perusahaan induk. Perseroan menyebut strategi peningkatan kinerja ke depan mencakup penguatan proses produksi, optimalisasi jaringan distribusi, dan pengembangan produk yang mengikuti preferensi konsumen."
+   "PT Yupi Indo Jelly Gum Tbk (YUPI) menyampaikan laporan hasil Public Expose Tahunan 2026 yang digelar Selasa, 8 Desember 2026 pukul 10.00 WIB secara daring. Acara dihadiri Direktur Perseroan serta 13 peserta di luar manajemen dan karyawan, termasuk sejumlah media massa dan satu peserta dari institusi keuangan DBS.",
+   "Salah satu pertanyaan yang muncul adalah soal status High Shareholding Concentration (HSC), yakni penandaan oleh Bursa Efek Indonesia dan KSEI terhadap emiten yang kepemilikan sahamnya terkonsentrasi pada segelintir pihak. Manajemen YUPI menegaskan status HSC bukan sanksi maupun bukti pelanggaran aturan pasar modal, melainkan bagian dari fungsi pengawasan rutin BEI dan KSEI, dan perseroan akan terus mencermati perkembangan kebijakan terkait.",
+   "Manajemen juga mengonfirmasi tidak mempublikasikan proyeksi kinerja 2027 secara kuantitatif, meski menyebut masih ada peluang pertumbuhan lewat penguatan produksi, distribusi, dan pengembangan produk. Risiko utama yang diakui perseroan meliputi persaingan di industri soft candy, tekanan daya beli konsumen, perubahan persepsi terhadap merek, kelangkaan sumber daya, serta kondisi makroekonomi global.",
+   "Materi yang dipaparkan dalam Public Expose tetap merujuk pada kinerja per 30 September 2026: total aset Rp3,11 triliun, total ekuitas Rp1,72 triliun, dan laba periode berjalan sembilan bulan Rp449,16 miliar. Dalam setahun terakhir, YUPI juga mendirikan lima entitas anak baru di Singapura, Thailand, Malaysia, Tiongkok, dan Filipina sebagai bagian ekspansi pasar internasional."
   ],
   "fotoAdegan": "Workers in hairnets inspecting colorful gummy candies moving along a conveyor belt inside a bright confectionery factory",
-  "takeaway": "Laporan ini condong positif bagi YUPI, karena perusahaan masih mencetak laba signifikan di tengah tekanan daya beli, dan sedang memperluas jejak bisnis ke lima negara dalam setahun terakhir. Pos yang tersentuh di sini adalah ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi utang, yang tercatat Rp1,72 triliun, serta laba usaha dan laba bersih yang jadi tolok ukur efisiensi perusahaan menghasilkan untung dari penjualan. Pelaku pasar biasanya memperhatikan dua pos ini karena ekuitas menunjukkan daya tahan keuangan, sementara laba menunjukkan apakah ekspansi ke luar negeri sudah mulai terbayar atau justru masih membebani biaya. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada acara Public Expose tanggal 8 Desember 2026, karena di situ manajemen biasanya menjelaskan lebih rinci soal biaya dan target dari lima entitas anak baru tersebut.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil Public Expose ini bersifat netral bagi YUPI, sebab tidak membawa angka keuangan baru dan isinya hanya mengklarifikasi bahwa status HSC bukan pelanggaran, sementara proyeksi 2027 masih belum diungkap secara kuantitatif. Tidak ada pos ekuitas, laba, atau arus kas yang berubah dari dokumen ini, yang disinggung justru status HSC, yaitu penandaan BEI dan KSEI terhadap emiten dengan kepemilikan saham terkonsentrasi pada sedikit pihak, hal yang pelaku pasar pantau karena berkaitan dengan likuiditas perdagangan saham di bursa. Yang perlu dipantau berikutnya adalah perkembangan kebijakan HSC lanjutan dari BEI dan KSEI serta langkah konkret yang akan diambil perseroan, sebab dokumen ini tidak menyebutkan tenggat waktu tertentu untuk itu.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -10919,7 +11176,16 @@ var ARTICLES = [
     "tanggal": "2026-12-08",
     "acara": "Public Expose Tahunan 2026 YUPI secara daring via Google Meet"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T18:17:57",
+    "ringkas": "Hasil Public Expose YUPI 8 Desember: manajemen jelaskan status HSC bukan sanksi, belum beri proyeksi 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_YUPI_E003_4ccde035-abf5-421c-a013-84d4be26fc62-20261210181759.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-10T18:17:57"
  },
  {
   "slug": "digi-q3-2026-rugi-susut-ke-rp730-juta-ekuitas-tetap-negatif",
@@ -52394,8 +52660,8 @@ var ARTICLES = [
  {
   "slug": "pack-panggil-rupslb-rencanakan-ubah-bisnis-dan-akuisisi-nikel",
   "category": "Aksi Korporasi",
-  "title": "PACK Panggil RUPSLB, Rencanakan Ubah Bisnis dan [Akuisisi] Nikel",
-  "deck": "PACK memanggil RUPSLB dan RUPS Independen 30 November 2026 untuk membahas perubahan bisnis, akuisisi saham PT Bukit Makmur Istindo Nikeltama, dan rencana penerbitan saham baru.",
+  "title": "RUPSLB PACK 16 Desember: [Ditunda], OJK Minta Klarifikasi Tambahan",
+  "deck": "RUPSLB dan RUPS Independen PACK ditunda lagi dari 11 ke 16 Desember 2026 setelah OJK minta klarifikasi tambahan atas rencana bisnis, rights issue, dan transaksi afiliasi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T16:02:56",
@@ -52405,17 +52671,38 @@ var ARTICLES = [
   "tags": [
    "PACK",
    "RUPSLB",
-   "rights issue",
-   "akuisisi"
+   "transaksi afiliasi",
+   "rights issue"
   ],
   "body": [
-   "PT Abadi Nusantara Hijau Investama Tbk (PACK) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) sekaligus Rapat Umum Pemegang Saham Independen pada Senin, 30 November 2026, pukul 10.00 WIB di Ruang Kulintang, Ascott Sudirman Jakarta. Pemegang saham yang berhak hadir atau diwakili adalah yang namanya tercatat dalam daftar pemegang saham per Kamis, 5 November 2026, pukul 16.00 WIB.",
-   "Dalam RUPSLB, Direksi meminta persetujuan pemegang saham atas tiga agenda. Pertama, perubahan kegiatan usaha Perseroan beserta Laporan Studi Kelayakan dan perubahan Pasal 3 Anggaran Dasar, sehubungan dengan ketentuan POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Kedua, transaksi akuisisi saham PT Bukit Makmur Istindo Nikeltama, sekaligus pemberian kuasa kepada Direksi untuk melaksanakan segala tindakan terkait transaksi itu. Ketiga, rencana menaikkan modal dasar serta modal ditempatkan dan disetor Perseroan lewat penerbitan Hak Memesan Efek Terlebih Dahulu (PMHMETD), yakni penawaran saham baru yang ditawarkan dulu ke pemegang saham lama, termasuk perubahan anggaran dasar yang menyertainya.",
-   "Secara terpisah, dalam RUPS Independen, Perseroan meminta persetujuan khusus dari pemegang saham independen untuk rencana pembelian saham Denway Development Limited. Dokumen pemanggilan ini belum mencantumkan nilai transaksi akuisisi PT Bukit Makmur Istindo Nikeltama maupun pembelian saham Denway Development Limited, berapa saham baru yang akan diterbitkan lewat PMHMETD, atau harganya. Pemegang saham yang ingin hadir atau memberi kuasa elektronik lewat aplikasi eASY.KSEI wajib mendaftar paling lambat 27 November 2026 pukul 12.00 WIB, sementara surat kuasa tertulis harus diserahkan ke BAE Perseroan, PT Adimitra Jasa Korpora, paling lambat pada hari yang sama pukul 16.00 WIB."
+   "Direksi PT Abadi Nusantara Hijau Investama Tbk (PACK) kembali menunda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen, kali ini dari rencana 11 Desember 2026 menjadi Rabu, 16 Desember 2026, pukul 10.00 WIB, di tempat yang sama, Ruang Kulintang, Ascott Sudirman Jakarta. Perseroan menyebut penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) meminta tambahan informasi dan klarifikasi atas empat hal sekaligus: rencana perubahan kegiatan usaha, transaksi material akuisisi saham PT Bukit Makmur Istindo Nikeltama, rencana penambahan modal lewat Hak Memesan Efek Terlebih Dahulu (HMETD, penjualan saham baru yang ditawarkan dulu ke pemegang saham lama), serta transaksi material dengan pihak afiliasi Perseroan.",
+   "Ini adalah penundaan kedua. RUPSLB yang semula dijadwalkan 30 November 2026 lebih dulu ditunda ke 11 Desember 2026 lewat pengumuman 4 Desember 2026, sebelum kini ditunda lagi ke 16 Desember 2026. Mata acara rapat tidak berubah sejak panggilan pertama tanggal 6 November 2026, yaitu persetujuan perubahan kegiatan usaha Perseroan, akuisisi saham PT Bukit Makmur Istindo Nikeltama, dan rencana penerbitan saham baru lewat PMHMETD, sementara RUPS Independen secara khusus meminta persetujuan pemegang saham independen untuk pembelian saham Denway Development Limited.",
+   "Perseroan menegaskan pemegang saham yang berhak mengikuti rapat tetap mengacu pada Daftar Pemegang Saham per 5 November 2026, sesuai pemanggilan rapat 6 November 2026. Surat pernyataan independensi, surat kuasa, dan suara yang sudah disampaikan lewat sistem elektronik eASY.KSEI untuk jadwal rapat sebelumnya tetap berlaku untuk rapat 16 Desember 2026, dan Perseroan tidak akan mengirim panggilan ulang karena penundaan jenis ini dikecualikan dari ketentuan pemanggilan baru berdasarkan Pasal 19 ayat 3 POJK No. 15/POJK.04/2020.",
+   "Dokumen ini tetap belum mengungkap nilai transaksi akuisisi PT Bukit Makmur Istindo Nikeltama, nilai pembelian saham Denway Development Limited, maupun jumlah dan harga saham baru yang bakal diterbitkan lewat PMHMETD. Yang baru terkonfirmasi adalah penyebutan resmi bahwa transaksi dengan Denway Development Limited termasuk kategori transaksi material dengan pihak afiliasi, bukan sekadar membutuhkan persetujuan independen seperti disebut pada keterbukaan sebelumnya."
   ],
   "fotoAdegan": "Workers at a nickel ore stockyard guiding excavators loading red lateritic soil onto trucks, overcast tropical sky",
-  "takeaway": "Penilaian kami netral untuk sekarang, bukan karena rencananya kecil, tapi karena pemanggilan ini belum memuat satu pun angka penentu: nilai akuisisi PT Bukit Makmur Istindo Nikeltama, nilai pembelian saham Denway Development Limited, atau berapa saham baru yang akan dilepas lewat rights issue. Yang jelas tersentuh adalah jumlah saham beredar, karena PMHMETD berarti Perseroan menjual saham baru lebih dulu ke pemegang saham lama. Kalau saham baru itu jumlahnya besar dibanding saham yang sudah ada, laba per saham bisa tergerus karena keuntungan yang sama harus dibagi ke lebih banyak lembar saham. Perlu dicermati juga bahwa pembelian saham Denway Development Limited butuh persetujuan khusus dari pemegang saham independen, mekanisme yang biasanya dipakai ketika transaksi menyangkut pihak yang punya keterkaitan dengan Perseroan, sehingga layak ditunggu keterbukaan rincian hubungan afiliasinya. Yang perlu dipantau adalah hasil RUPSLB dan RUPS Independen pada 30 November 2026, serta keterbukaan nilai dan rasio pasti dari akuisisi maupun rights issue yang biasanya baru diumumkan menjelang atau setelah rapat itu.",
-  "sentimen": "netral"
+  "takeaway": "Penilaian kami netral: penundaan ini adalah bagian dari proses pengawasan OJK, bukan temuan baru yang merugikan Perseroan secara langsung, tapi layak dicermati karena ini penundaan kedua dan OJK secara eksplisit meminta klarifikasi atas transaksi dengan pihak afiliasi, kategori yang lazim diperiksa lebih ketat karena potensi konflik kepentingan. Pos yang tersentuh tetap sama seperti sebelumnya, yaitu jumlah saham beredar lewat PMHMETD, penjualan saham baru ke pemegang saham lama yang bisa mendilusi laba per saham karena keuntungan yang sama harus dibagi ke lebih banyak lembar saham, ditambah risiko kewajaran harga pada transaksi afiliasi yang kini dikonfirmasi statusnya. Yang perlu dipantau adalah RUPSLB dan RUPS Independen pada 16 Desember 2026, serta Keterbukaan Informasi tambahan yang wajib diterbitkan Perseroan untuk menjawab permintaan OJK sebelum rapat itu digelar.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T20:08:02",
+    "ringkas": "RUPSLB PACK ditunda lagi ke 16 Desember 2026 setelah OJK minta klarifikasi atas rencana bisnis, rights issue, dan transaksi afiliasi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PACK_E019_ad87724d-889c-4b66-8197-9fb88cf2846c-20261210200803.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Penundaan dan Penjadwalan Kembali Rapat Umum Pemegang Saham Luar Biasa PT Abadi Nusantara Hijau Investama Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-10T20:08:02",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-05",
+    "acara": "Cut-off Daftar Pemegang Saham yang berhak hadir RUPSLB dan RUPS Independen PACK"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "RUPSLB dan RUPS Independen PACK, ditunda dari rencana 11 Desember"
+   }
+  ],
+  "peristiwa": "rups"
  },
  {
   "slug": "srtg-komisaris-edwin-soeryadjaya-beli-1-7-juta-saham",
@@ -66034,8 +66321,8 @@ var ARTICLES = [
  {
   "slug": "wika-tunda-pembayaran-bunga-obligasi-dan-sukuk-mudharabah",
   "category": "Aksi Korporasi",
-  "title": "WIKA [Tunda] Pembayaran Bunga Obligasi dan Sukuk Mudharabah",
-  "deck": "Setelah RUPO dan RUPSU gagal kuorum pada akhir Oktober 2026, WIKA menunda pembayaran bunga obligasi dan bagi hasil sukuk mudharabah di seluruh seri yang jatuh tempo November-Desember 2026.",
+  "title": "WIKA [Lalai] Bayar Obligasi-Sukuk Seri II Jatuh Tempo 18 November",
+  "deck": "Wali amanat Bank Mega menyatakan WIKA lalai bayar bunga obligasi dan bagi hasil sukuk Seri II Tahap II 2022 yang jatuh tempo 18 November 2026, usai masa perbaikan terlewat.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 Oktober 2026",
   "isoDate": "2026-10-30T20:11:04",
@@ -66049,13 +66336,34 @@ var ARTICLES = [
    "gagal bayar"
   ],
   "body": [
-   "PT Wijaya Karya (Persero) Tbk (WIKA) menyatakan menunda pembayaran bunga seluruh seri obligasi berkelanjutan dan pendapatan bagi hasil seluruh seri sukuk mudharabah berkelanjutan yang diterbitkannya. Penundaan ini diumumkan setelah Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSU) yang digelar pada 19, 20, 21, 27, dan 28 Oktober 2026 tidak mencapai kuorum persetujuan atas usulan penjadwalan ulang pembayaran yang diajukan perseroan.",
-   "Pembayaran yang ditunda mencakup lima jadwal jatuh tempo berturut-turut. Pada 3 November 2026, giliran bunga ke-16 Seri A, B, dan C Obligasi Berkelanjutan III Tahap I 2022, serta bagi hasil ke-15 Seri A dan ke-16 Seri B dan C Sukuk Mudharabah Berkelanjutan III Tahap I 2022. Pada 18 November 2026, giliran bunga ke-19 Seri A, B, dan C Obligasi Berkelanjutan II Tahap II 2022, serta bagi hasil ke-15 Seri A dan ke-19 Seri B dan C Sukuk Mudharabah Berkelanjutan II Tahap II 2022. Pada 3 Desember 2026, giliran bunga ke-23 Seri A, B, dan C Obligasi Berkelanjutan I Tahap II 2021, serta bagi hasil ke-23 Seri A, B, dan C Sukuk Mudharabah Berkelanjutan I Tahap II 2021. Pada 8 Desember 2026, giliran bunga ke-21 Seri B dan C Obligasi Berkelanjutan II Tahap I 2021, serta bagi hasil ke-21 Seri B dan C Sukuk Mudharabah Berkelanjutan II Tahap I 2021. Terakhir pada 18 Desember 2026, giliran bunga ke-24 Seri A, B, dan C Obligasi Berkelanjutan I Tahap I 2020, serta bagi hasil ke-23 Seri B dan ke-24 Seri C Sukuk Mudharabah Berkelanjutan I Tahap I 2020.",
-   "Dalam suratnya ke OJK, WIKA menjelaskan bahwa sejak pertengahan 2024 kondisi usahanya menurun akibat tergerusnya pangsa pasar konstruksi seiring perubahan fokus dan kebijakan nasional. Perseroan mencatat kontrak baru senilai Rp9,78 triliun pada periode ini, naik dari Rp6,19 triliun pada periode yang sama tahun sebelumnya, dan membukukan kinerja positif di bisnis inti di luar penyertaan pada proyek Kereta Cepat Jakarta Bandung. Namun perbaikan itu disebut belum cukup menutup beban bunga pinjaman dan kerugian tahunan yang ditanggung perseroan akibat penugasan proyek strategis nasional sejak 2016, sehingga WIKA menyatakan membutuhkan waktu serta dukungan seluruh pihak untuk memulihkan kondisi usaha dan keuangannya. Perseroan mengatakan akan terus berkomunikasi secara intensif dengan wali amanat serta pemegang obligasi dan sukuk untuk mencari kesepakatan penyelesaian kewajiban yang mengakomodasi kepentingan semua pihak."
+   "PT Bank Mega Tbk, selaku wali amanat untuk Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022 dan Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap II Tahun 2022, menyatakan PT Wijaya Karya (Persero) Tbk (WIKA) resmi lalai atau default dalam memenuhi kewajiban pembayaran kepada pemegang obligasi dan sukuk tersebut. Pernyataan ini disampaikan pada 10 Desember 2026, setelah masa perbaikan yang ditetapkan dalam perjanjian perwaliamanatan terlewat tanpa ada pelunasan.",
+   "Kelalaian yang dimaksud adalah bunga ke-19 Seri A, B, dan C Obligasi Berkelanjutan II Tahap II 2022, serta bagi hasil ke-15 Seri A dan ke-19 Seri B dan C Sukuk Mudharabah Berkelanjutan II Tahap II 2022, yang semuanya jatuh tempo pada 18 November 2026. Bank Mega menyatakan akan segera mengambil tindakan sesuai ketentuan dalam perjanjian perwaliamanatan, meski belum merinci langkah konkretnya.",
+   "Status default ini menyusul pengumuman WIKA akhir Oktober 2026 bahwa perseroan menunda pembayaran bunga dan bagi hasil di seluruh lima program obligasi dan sukuk berkelanjutannya, setelah Rapat Umum Pemegang Obligasi dan Rapat Umum Pemegang Sukuk yang digelar lima kali sepanjang 19-28 Oktober 2026 gagal mencapai kuorum persetujuan atas usulan penjadwalan ulang pembayaran. Selain seri Tahap II 2022 yang kini dinyatakan lalai, WIKA juga masih menunda pembayaran untuk seri Berkelanjutan III Tahap I 2022 (jatuh tempo 3 November 2026), Berkelanjutan I Tahap II 2021 (3 Desember 2026), Berkelanjutan II Tahap I 2021 (8 Desember 2026), dan Berkelanjutan I Tahap I 2020 (18 Desember 2026).",
+   "WIKA sebelumnya menjelaskan bahwa sejak pertengahan 2024 kondisi usahanya menurun akibat tergerusnya pangsa pasar konstruksi seiring perubahan fokus dan kebijakan nasional. Perseroan mencatat kontrak baru senilai Rp9,78 triliun pada periode tersebut, naik dari Rp6,19 triliun pada periode yang sama tahun sebelumnya, namun perbaikan itu disebut belum cukup menutup beban bunga pinjaman dan kerugian tahunan yang ditanggung perseroan akibat penugasan proyek strategis nasional sejak 2016."
   ],
   "fotoAdegan": "Elevated toll road construction site with concrete pillars and tower cranes, workers in hard hats, overcast afternoon light in an Indonesian city",
-  "takeaway": "Laporan ini negatif bagi WIKA karena menunjukkan penundaan pembayaran bunga dan bagi hasil di seluruh lima program obligasi dan sukuk berkelanjutannya, menyusul rapat pemegang obligasi dan sukuk yang berulang kali gagal mencapai kuorum persetujuan sepanjang Oktober 2026. Pos yang langsung tersentuh adalah beban bunga dan arus kas, yaitu uang tunai yang semestinya keluar untuk membayar pemegang obligasi dan sukuk, karena dana itu kini tertahan di kas perseroan sementara liabilitas bunga yang belum dibayar tetap menumpuk di laporan keuangan. Yang perlu dipantau adalah rangkaian lima tanggal jatuh tempo berikutnya, yakni 3 November, 18 November, 3 Desember, 8 Desember, dan 18 Desember 2026, serta apakah WIKA dan wali amanat berhasil menggelar RUPO atau RUPSU baru yang mencapai kuorum sebelum tanggal-tanggal itu tiba.",
-  "sentimen": "negatif"
+  "takeaway": "Pernyataan lalai dari wali amanat Bank Mega ini negatif bagi WIKA, karena menandai eskalasi dari sekadar penundaan pembayaran menjadi status default resmi yang mengaktifkan hak wali amanat untuk mengambil tindakan atas nama pemegang obligasi dan sukuk. Status ini menambah tekanan pada arus kas, yaitu uang tunai yang keluar masuk perusahaan, sebab kewajiban yang sebelumnya hanya ditunda kini berstatus formal gagal bayar yang biasanya memicu klausul cross default, yakni ketentuan yang membuat utang lain WIKA bisa ikut dianggap jatuh tempo lebih cepat jika tidak ada penyelesaian. Beban bunga yang belum dibayar juga tetap menumpuk di laporan keuangan selama belum ada kesepakatan restrukturisasi. Yang perlu dipantau berikutnya adalah langkah konkret yang akan diambil Bank Mega sesuai perjanjian perwaliamanatan, hasil negosiasi WIKA dengan pemegang obligasi dan sukuk, serta apakah status lalai serupa akan menyusul untuk seri yang jatuh tempo pada 3 Desember, 8 Desember, dan 18 Desember 2026.",
+  "sentimen": "negatif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T20:22:40",
+    "ringkas": "Wali amanat Bank Mega menyatakan WIKA resmi lalai (default) atas bunga obligasi dan bagi hasil sukuk Seri II Tahap II 2022 yang jatuh tempo 18 November 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIKA_E019_3ae1583b-86e2-4817-9586-d672b410ac15-20261210202242.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Informasi atas Obligasi dan Sukuk Mudharabah Berkelanjutan PT Wijaya Karya (Persero) Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-10T20:22:40",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-18",
+    "acara": "Jatuh tempo Obligasi-Sukuk II Tahap II 2022, WIKA dinyatakan lalai wali amanat"
+   },
+   {
+    "tanggal": "2026-12-03",
+    "acara": "Jatuh tempo bunga Obligasi I Tahap II 2021 dan bagi hasil Sukuk I Tahap II 2021"
+   }
+  ],
+  "peristiwa": "obligasi"
  },
  {
   "slug": "wika-gagal-lagi-sukuk-tahap-ii-rp500-m-kandas",

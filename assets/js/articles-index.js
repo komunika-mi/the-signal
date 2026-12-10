@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wika-pefindo-pangkas-rating-obligasi-tahap-ii-ke-idd",
+  "category": "Aksi Korporasi",
+  "title": "WIKA: Pefindo [Pangkas] Rating Obligasi Tahap II ke idD",
+  "deck": "Pefindo menurunkan rating Obligasi dan Sukuk Berkelanjutan I Tahap II WIKA dari idCCC jadi idD, menyusul gagal bayar pokok dan kupon jatuh tempo 3 Desember 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "gagal bayar",
+   "obligasi",
+   "Pefindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIKA_E030_fc569e32-dcdc-467c-ba2d-856fbc2332c7-20261210202308.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-nckl-rp29-35-per-saham-cair-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim NCKL Rp29,35 per Saham, [Cair] 30 Desember",
+  "deck": "NCKL membagikan dividen interim Rp1,85 triliun atau Rp29,35 per saham, dibayar 30 Desember 2026.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NCKL",
+   "dividen interim",
+   "Trimegah Bangun Persada",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_NCKL_E007_0df0379c-ca0d-4f48-ad47-157fbc26d857-20261210195241.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "vktr-catat-penjualan-kendaraan-listrik-melonjak-235",
   "category": "Industri",
   "title": "VKTR Catat Penjualan Kendaraan Listrik [Melonjak] 235%",
@@ -20,6 +52,86 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483013-vktr-catat-lonjakan-penjualan-kendaraan-listrik-235-persen-pada-9m26"
+ },
+ {
+  "slug": "public-expose-smbr-15-desember-laba-semester-i-turun-72",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SMBR 15 Desember: [Laba] Semester I Turun 72%",
+  "deck": "Materi public expose SMBR mengungkap laba bersih semester I 2026 turun 72 persen jadi Rp21 miliar akibat gangguan pasokan batu bara.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMBR",
+   "Semen Baturaja",
+   "public expose",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SMBR_E003_bcc19882-d892-480b-ac62-69fcd91d4433-20261210184042.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-adro-kurs-rp18-391-us-rp223-52-saham",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim ADRO: [Kurs] Rp18.391/US$, Rp223,52/Saham",
+  "deck": "ADRO menetapkan kurs tengah BI 10 Desember 2026 sebesar Rp18.391 per dolar AS untuk dividen interim, setara Rp223,52 per saham atau total Rp6,44 triliun.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADRO",
+   "dividen interim",
+   "kurs dividen",
+   "Alamtri Resources"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADRO_E019_a8d13efe-e7d4-402b-80a0-267989036cd6-20261210183336.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akuisisi-bull-us-52-75-juta-caplok-operator-fpso-di-uea",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi BULL US$52,75 Juta: [Caplok] Operator FPSO di UEA",
+  "deck": "Anak usaha BULL, PT Anjasmoro Maritime, mengakuisisi 100% saham Saras Investment FZE senilai US$52,75 juta untuk masuk bisnis FPSO, tanpa perlu persetujuan RUPS.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BULL",
+   "akuisisi",
+   "FPSO",
+   "transaksi material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BULL_E025B_6a4db01a-cf21-448f-86aa-78358bcab04c-20261210183249.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bswd-10-desember-laba-bersih-melonjak-145-58",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BSWD 10 Desember: Laba Bersih [Melonjak] 145,58%",
+  "deck": "Materi public expose BSWD mengungkap laba bersih Rp81,62 miliar hingga November 2026, naik 145,58% dibanding setahun sebelumnya, didorong turunnya beban pencadangan kredit.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSWD",
+   "Bank of India Indonesia",
+   "Public Expose",
+   "Kinerja Bank"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BSWD_E003_8372d7d6-9cb9-4b6f-be44-a3412f088bb1-20261210183221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "shid-jelaskan-volatilitas-saham-ke-bursa-tidak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "SHID Jelaskan Volatilitas Saham ke Bursa: [Tidak Ada] Info Material",
+  "deck": "Bursa Efek Indonesia meminta Hotel Sahid Jaya International Tbk (SHID) menjelaskan pergerakan tak wajar sahamnya; perseroan menyatakan tidak ada informasi material yang belum diungkap.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SHID",
+   "Hotel Sahid Jaya",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SHID_E023A_58d50397-5d92-4ad9-8528-a91bf965dfd1-20261210180312.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
@@ -229,6 +341,22 @@ var ARTICLES = [
    "dividen tunai"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_CITA_E007_6fc82031-137d-452e-9a6d-7ba6c6d145c0-20261210161952.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kblv-komisaris-independen-ganesh-grover-mundur-tunggu-rups",
+  "category": "Aksi Korporasi",
+  "title": "KBLV: Komisaris Independen Ganesh Grover Mundur, [Tunggu] RUPS",
+  "deck": "Ganesh Chander Grover mengundurkan diri dari Presiden Komisaris Independen First Media per 8 Desember 2026, menunggu persetujuan RUPS terdekat.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "komisaris independen",
+   "pergantian direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBLV_E019_b30854d5-3805-42cd-99d2-b3b1dc131ceb-20261210161749.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5619,15 +5747,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-yupi-8-desember-laba-rp449-16-miliar-per-september-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose YUPI 8 Desember: [Laba] Rp449,16 Miliar per September 2026",
-  "deck": "YUPI menjadwalkan Public Expose Tahunan 2026 pada 8 Desember, memaparkan laba periode berjalan Rp449,16 miliar dan lima entitas anak baru di luar negeri.",
+  "title": "Public Expose YUPI 8 Desember: Manajemen Tegaskan [HSC] Bukan Sanksi",
+  "deck": "YUPI gelar Public Expose Tahunan 8 Desember dengan 13 peserta; manajemen tegaskan status HSC bukan pelanggaran dan belum beri proyeksi kinerja 2027.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "YUPI",
    "Public Expose",
-   "Yupi Indo Jelly Gum",
-   "ekspansi internasional"
+   "HSC",
+   "Laba"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_YUPI_E003_86bd92b6-20df-40ca-b4ba-fee686589db2-20261203170951.pdf",
   "sourceLabel": "IDX"
@@ -6378,142 +6506,6 @@ var ARTICLES = [
    "pemegang saham pengendali"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SKRN_E023A_7f828179-bd68-4422-8431-9133ef67f656-20261202183003.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bmri-siapkan-rp1-triliun-untuk-pelunasan-obligasi-29-desember",
-  "category": "Aksi Korporasi",
-  "title": "BMRI Siapkan Rp1 Triliun untuk [Pelunasan] Obligasi 29 Desember",
-  "deck": "Bank Mandiri menyatakan telah menyiapkan dana Rp1 triliun untuk melunasi pokok Obligasi Keberlanjutan Berkelanjutan I Tahap I 2025 Seri A yang jatuh tempo 29 Desember 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMRI",
-   "Bank Mandiri",
-   "obligasi",
-   "pembayaran utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BMRI_E019_f282f8f3-28ed-4697-bdaa-dd53a8c10364-20261202175122.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perdagangan-hmetd-bmas-r-berakhir-3-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Perdagangan HMETD BMAS-R [Berakhir] 3 Desember 2026",
-  "deck": "Masa perdagangan hak beli saham baru BMAS-R tutup 3 Desember 2026, kodenya dicabut dari bursa mulai hari berikutnya.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMAS-R",
-   "BMAS",
-   "HMETD",
-   "Bank Kasikorn Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/Peng-Batas Akhir Perdagangan BMAS-R261203-No. Peng-00235BEI.POP12-2026.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo",
-  "category": "BUMN",
-  "title": "Pupuk Indonesia Buka [Demplot] Pertanian Modern di Kulon Progo",
-  "deck": "PT Pupuk Indonesia membangun lahan percontohan pertanian modern 5 hektare di Kulon Progo, sembari penyaluran pupuk bersubsidi di DIY mencapai 78 persen dari alokasi tahun ini.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pupuk-indonesia-buka-demplot-pertanian-modern-di-kulon-progo.jpg",
-  "imageV": "mx5z1moy",
-  "tags": [
-   "Pupuk Indonesia",
-   "Pupuk Bersubsidi",
-   "Yogyakarta",
-   "Pertanian Modern"
-  ],
-  "kreditFoto": "PT Pupuk Indonesia (Persero)",
-  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/925/pupuk-indonesia-dorong-modernisasi-pertanian-di-yogyakarta-melalui-demplot-pm-aas",
-  "sourceLabel": "PT Pupuk Indonesia (Persero)"
- },
- {
-  "slug": "pupuk-indonesia-garap-rencana-pabrik-amonia-us-500-juta-di-batam",
-  "category": "BUMN",
-  "title": "Pupuk Indonesia Garap Rencana Pabrik Amonia [US$500 Juta] di Batam",
-  "deck": "Pupuk Indonesia menjajaki pabrik amonia senilai US$500 juta di Batam untuk mengincar bisnis bahan bakar kapal berbasis amonia yang mulai digarap Singapura.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pupuk-indonesia-garap-rencana-pabrik-amonia-us-500-juta-di-batam.jpg",
-  "imageV": "mx5z1npi",
-  "tags": [
-   "Pupuk Indonesia",
-   "Ammonia Hub",
-   "Batam",
-   "BP Batam"
-  ],
-  "kreditFoto": "PT Pupuk Indonesia (Persero)",
-  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/926/bermodal-us500-juta-pupuk-indonesia-incar-pasar-ammonia-bunkering-singapura",
-  "sourceLabel": "PT Pupuk Indonesia (Persero)"
- },
- {
-  "slug": "esdm-baru-0-4-persen-potensi-energi-bersih-ri-tergarap",
-  "category": "Energi",
-  "title": "ESDM: Baru [0,4 Persen] Potensi Energi Bersih RI Tergarap",
-  "deck": "Potensi energi baru terbarukan RI tercatat 3.687 gigawatt, tapi yang terbangun baru 0,4 persennya. RUPTL PLN 2025-2034 targetkan 76 persen tambahan listrik dari EBT.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/esdm-baru-0-4-persen-potensi-energi-bersih-ri-tergarap.jpg",
-  "imageV": "mx5z1p9e",
-  "tags": [
-   "Energi Terbarukan",
-   "ESDM",
-   "RUPTL",
-   "PLN"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/energi-jadi-benteng-pertahanan-negara-bahlil-dorong-optimalisasi-potensi-ebt-3687-gw",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "permendag-baru-wajibkan-keterbukaan-ai-dalam-e-commerce",
-  "category": "Teknologi",
-  "title": "Permendag Baru Wajibkan Keterbukaan [AI] dalam E-Commerce",
-  "deck": "Aturan baru Kemendag mewajibkan platform e-commerce mengungkap penggunaan AI dalam rekomendasi produk, dibahas RI di forum OECD Paris.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/permendag-baru-wajibkan-keterbukaan-ai-dalam-e-commerce.jpg",
-  "imageV": "mx5z1xak",
-  "tags": [
-   "AI",
-   "Kementerian Perdagangan",
-   "OECD",
-   "Perlindungan Konsumen"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-dorong-tata-kelola-ai-yang-berorientasi-perlindungan-konsumen",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "kadi-selidiki-ulang-antidumping-serat-polyester-3-negara",
-  "category": "Industri",
-  "title": "KADI [Selidiki] Ulang Antidumping Serat Polyester 3 Negara",
-  "deck": "KADI memulai peninjauan ulang bea masuk antidumping serat polyester (PSF) dari India, Tiongkok, dan Taiwan yang berlaku sejak 2022, di tengah lonjakan impor dari ketiga negara itu.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/mesin-tekstil.jpg",
-  "tags": [
-   "antidumping",
-   "polyester staple fiber",
-   "KADI",
-   "impor tekstil"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kadi-inisiasi-penyelidikan-sunset-review-antidumping-impor-polyester-staple-fiber-asal-india-tiongkok-dan-taiwan",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "direktur-operasional-futr-mundur-rupslb-digelar-14-desember",
-  "category": "Aksi Korporasi",
-  "title": "Direktur Operasional FUTR Mundur, [RUPSLB] Digelar 14 Desember",
-  "deck": "Dana Wijaya mengajukan pengunduran diri dari jabatan Direktur Operasional FUTR, keputusan akhir ditentukan RUPSLB 14 Desember 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FUTR",
-   "pergantian direksi",
-   "RUPSLB",
-   "Direktur Operasional"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_FUTR_E019_cec53ac4-42cc-4585-bfc4-297f7123787b-20261202170757.pdf",
   "sourceLabel": "IDX"
  }
 ];

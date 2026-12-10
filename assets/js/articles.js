@@ -742,7 +742,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target pertumbuhan ekonomi pemerintah dinaikkan ke 6 persen, padahal realisasi kumulatif sampai triwulan III 2026 baru 5,45 persen, sehingga ada selisih yang mesti dikejar lewat ekspor dan investasi, bukan cuma konsumsi rumah tangga yang sudah tumbuh 5,04 persen. Yang terdampak terutama pelaku usaha berorientasi ekspor ke Uni Eropa, calon insinyur chip lewat kerja sama pelatihan 15.000 orang bersama Arm, dan daerah luar Jawa yang menampung 51,4 persen dari realisasi investasi Rp1.539,2 triliun. Arah kebijakannya terlihat mengandalkan pembukaan pasar ekspor baru, lewat IEU-CEPA, perundingan dagang dengan Amerika Serikat, dan upaya masuk CPTPP, untuk mengejar selisih pertumbuhan itu ketimbang mengandalkan stimulus domestik semata. Yang akan jadi ukuran pertama apakah strategi ini berjalan adalah mulai berlakunya IEU-CEPA pada 1 Januari 2027, saat produk Indonesia mendapat tarif nol persen ke pasar Eropa.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",

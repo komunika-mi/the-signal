@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen",
+  "category": "UMKM",
+  "title": "PNM Jangkau [1,7 Juta] Nasabah Lewat Bunga 8 Persen",
+  "deck": "PNM merealisasikan target penyaluran KPPS 8 persen pada 2026, dengan 1,7 juta nasabah perempuan prasejahtera kini menikmati bunga pembiayaan yang lebih ringan untuk usaha mereka.",
+  "image": "assets/img/pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:41:04+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483076-pnm-lebarkan-akses-pembiayaan-tembus-17-juta-nasabah-penerima-kpps-8-persen",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "perempuan prasejahtera"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) mencatat pencapaian atas Program Perempuan Prasejahtera (KPPS) dengan bunga 8 persen yang digulirkan sepanjang 2026. Hingga 6 Desember 2026, sebanyak 1.756.879 nasabah telah menerima pembiayaan dengan bunga tersebut, jauh lebih terjangkau dibanding skema pembiayaan mikro pada umumnya. Pencapaian ini penting karena menyasar kelompok yang selama ini paling sering tersisih dari layanan keuangan formal, yakni perempuan pelaku usaha ultra mikro.",
+   "Direktur Bisnis dan SDM PNM, Henry Yunus Kamang Pangemanan, menyebut program bunga 8 persen ini sebagai salah satu langkah pemerintahan Presiden Prabowo Subianto untuk meringankan beban pembiayaan bagi perempuan pengusaha ultra mikro yang akses layanan keuangan formalnya masih sangat terbatas. Menurutnya, keberhasilan program tidak cukup diukur dari jumlah pembiayaan yang tersalurkan, melainkan juga dari dampaknya terhadap keberlangsungan usaha nasabah.",
+   "Selisih bunga yang lebih kecil itu memberi nasabah ruang tambahan untuk mengelola modal kerja, menutup kebutuhan usaha harian, hingga menyisihkan sebagian pendapatan untuk kebutuhan keluarga dan pendidikan anak. Henry menegaskan akses pembiayaan murah ini perlu berjalan bersama pendampingan yang berkelanjutan, supaya manfaatnya benar-benar terasa pada produktivitas usaha dan kemampuan keluarga memenuhi kebutuhan sehari-hari. PNM juga menyatakan tetap menjaga ketepatan sasaran penerima serta kualitas pembiayaan dan kesiapan operasional di lapangan agar penyaluran berjalan sesuai aturan.",
+   "Mengusung kampanye #PNMuntukUMKM dan #PNMPemberdayaanUMKM, PNM menyatakan optimistis bisa menjangkau lebih banyak perempuan prasejahtera dengan skema bunga 8 persen ini pada 2027."
+  ],
+  "fotoAdegan": "A woman arranging goods at a small roadside stall in a rural Indonesian village, soft morning light, no signage visible",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1ad44e2fbc5-pt-permodalan-nasional-madani-pnm-bersama-nasabah-penerima-kpps-8-persen_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret dari berita ini adalah realisasi bunga 8 persen untuk 1.756.879 nasabah sampai 6 Desember 2026, artinya target penyaluran program sudah tercapai pada tahun ini. Yang merasakan dampaknya adalah perempuan pelaku usaha ultra mikro, kelompok yang menurut PNM selama ini paling terbatas aksesnya ke layanan keuangan formal karena skala usahanya kecil. Arahnya tampak berlanjut, bukan berhenti di 2026, karena PNM sudah menyatakan optimistis menjangkau lebih banyak perempuan prasejahtera dengan bunga murah yang sama pada 2027. Yang masih kurang untuk memastikan arah itu adalah angka target penyaluran 2027 dan penjelasan dari mana selisih bunga ditutup, sebab pembiayaan berbunga rendah biasanya butuh penyangga dana agar PNM tidak menanggung kerugian sendirian. Itu baru akan terlihat jelas saat PNM mengumumkan rincian program pembiayaan untuk tahun depan.",
+  "imageV": "mxhulm47"
+ },
+ {
   "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
   "category": "UMKM",
   "title": "Desa di Bogor Mulai [Ekspor] Ikan Hias ke Tiga Negara",
@@ -29,6 +56,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang konkret berubah adalah satu desa, Jampang di Bogor, yang sebelumnya hanya menyetok ikan hias ke eksportir lain, sekarang resmi berstatus desa ekspor dan menjual sendiri ke luar negeri senilai US$524 ribu ke Mesir, Pakistan, dan Kanada. Yang terdampak langsung adalah 15 pembudidaya ikan hias di desa itu, yang kini terhubung dalam satu koperasi dari pembibitan sampai penjualan. Tapi dilihat dari angka nasional, pertumbuhan ekspor ikan hias Indonesia justru melambat, dari 4,37 persen sepanjang 2025 menjadi hanya 0,64 persen pada Januari-September tahun ini. Pemerintah sendiri baru menilai 787 dari 2.495 desa yang dipetakan sebagai benar-benar siap ekspor, sementara 1.708 desa lainnya masih dianggap belum siap. Ini menunjukkan program desa ekspor masih di tahap memperluas jumlah desa binaan, belum terlihat mendorong ekspor nasional secara nyata, dan itu akan terlihat dari apakah data ekspor ikan hias tahun depan naik lebih cepat dari 0,64 persen.",
   "imageV": "mxhp78zl"
+ },
+ {
+  "slug": "ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua",
+  "category": "Bisnis",
+  "title": "AHY [Apresiasi] Inovasi Kampus untuk Transmigrasi Papua",
+  "deck": "AHY mengapresiasi hasil riset 10 perguruan tinggi dalam program Tim Ekspedisi Patriot untuk pengembangan kawasan transmigrasi di Papua.",
+  "image": "assets/img/ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T22:06:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483055-ahy-apresiasi-inovasi-tim-ekspedisi-patriot-untuk-kemajuan-kawasan-transmigrasi",
+  "tags": [
+   "transmigrasi papua",
+   "tim ekspedisi patriot",
+   "ahy",
+   "kementerian transmigrasi"
+  ],
+  "body": [
+   "Kementerian Transmigrasi terus menggarap kawasan transmigrasi di Papua dengan menggandeng dunia kampus lewat program Tim Ekspedisi Patriot (TEP), yang mengajak mahasiswa, dosen, dan peneliti menggali potensi daerah sekaligus mendorong kesejahteraan warga setempat. Hasil kerja program ini mendapat apresiasi dari Menteri Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan, Agus Harimurti Yudhoyono, saat meninjau Festival Transmigrasi Papua 2026 di Jakarta, Kamis, 10 Desember 2026. Ini relevan karena menunjukkan pemerintah mencoba memakai riset akademik sebagai dasar perencanaan wilayah transmigrasi, bukan sekadar penempatan penduduk.",
+   "Peninjauan itu berlangsung di sela Diseminasi Hasil Tim Ekspedisi Patriot 2026 yang digelar Kementerian Transmigrasi pada 9 sampai 11 Desember 2026 di Hotel Sari Pacific, Jakarta. Sebanyak 10 perguruan tinggi mitra memaparkan hasil penelitian dan pendampingan mereka di kawasan transmigrasi, mulai dari pengenalan komoditas unggulan, peluang usaha, revitalisasi kawasan, hingga uji kelayakan model bisnis setempat.",
+   "Dalam kunjungan tersebut, AHY didampingi Menteri Transmigrasi M. Iftitah Sulaiman Suryanagara melihat langsung berbagai hasil penelitian, produk unggulan, dan inovasi yang dikembangkan mahasiswa, dosen, serta peneliti di lokasi transmigrasi. AHY menyebut program ini memberi kontribusi nyata baik bagi Orang Asli Papua maupun warga transmigran. \"Saya semakin bersukacita melihat para mahasiswa, dosen, dan peneliti yang tergabung dalam Tim Ekspedisi Patriot telah memberikan kontribusi nyata bagi masyarakat,\" ujarnya.",
+   "Seluruh paparan dari 10 kampus itu disiapkan menjadi bahan rekomendasi untuk pelaksanaan Tim Ekspedisi Patriot pada 2027, sehingga diseminasi tiga hari ini berfungsi sebagai penyaringan temuan sebelum program lanjutan dirancang."
+  ],
+  "fotoAdegan": "Farmers tending rows of crops on a cleared transmigration settlement in Papua, forested hills in the background, midday light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1ab87572471-menteri-koordinator-bidang-infrastruktur-dan-pembangunan-kewilayahan-agus-harimurti-yudhoyono-ahy-saat-meninjau-festival-transmigrasi-papua-2026-di-jakarta-kamis-10122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah pelembagaan riset kampus ke dalam perencanaan kawasan transmigrasi: 10 perguruan tinggi memaparkan temuan soal komoditas, peluang usaha, dan kelayakan model bisnis di kawasan transmigrasi Papua, dan hasilnya dijadikan bahan rekomendasi untuk program TEP 2027. Yang langsung kena dampaknya adalah warga Orang Asli Papua dan warga transmigran di kawasan yang jadi lokasi penelitian, serta mahasiswa dan dosen yang terlibat sebagai peneliti lapangan. Soal ke mana arah kebijakan ini belum bisa disimpulkan, karena berita ini tidak menyebut rekomendasi konkret apa yang dihasilkan, kawasan mana yang diprioritaskan, atau apakah ada anggaran yang dialokasikan untuk menindaklanjutinya. Yang perlu dipantau adalah hasil akhir diseminasi yang berakhir 11 Desember 2026 dan rancangan program Tim Ekspedisi Patriot 2027, karena di situ baru terlihat apakah temuan kampus ini benar-benar diadopsi jadi kebijakan atau berhenti sebagai laporan akademik.",
+  "imageV": "mxhulmmv"
  },
  {
   "slug": "kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang",
@@ -499,7 +553,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target pertumbuhan ekonomi pemerintah dinaikkan ke 6 persen, padahal realisasi kumulatif sampai triwulan III 2026 baru 5,45 persen, sehingga ada selisih yang mesti dikejar lewat ekspor dan investasi, bukan cuma konsumsi rumah tangga yang sudah tumbuh 5,04 persen. Yang terdampak terutama pelaku usaha berorientasi ekspor ke Uni Eropa, calon insinyur chip lewat kerja sama pelatihan 15.000 orang bersama Arm, dan daerah luar Jawa yang menampung 51,4 persen dari realisasi investasi Rp1.539,2 triliun. Arah kebijakannya terlihat mengandalkan pembukaan pasar ekspor baru, lewat IEU-CEPA, perundingan dagang dengan Amerika Serikat, dan upaya masuk CPTPP, untuk mengejar selisih pertumbuhan itu ketimbang mengandalkan stimulus domestik semata. Yang akan jadi ukuran pertama apakah strategi ini berjalan adalah mulai berlakunya IEU-CEPA pada 1 Januari 2027, saat produk Indonesia mendapat tarif nol persen ke pasar Eropa.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",
@@ -925,7 +979,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah angka targetnya: pemerintah menggabungkan tiga program belanja akhir tahun, BINA Rp45 triliun, Harbolnas Rp40 triliun, dan EPIC Sale Rp30,6 triliun, menjadi total lebih dari Rp115 triliun transaksi yang diharapkan terjadi dalam waktu sekitar sebulan. Yang paling terdampak adalah pedagang kecil dan UMKM yang ikut program diskon ini lewat akses kredit usaha rakyat, serta daerah penyelenggara seperti Jakarta, Surabaya, Bali, dan Tangerang yang jadi lokasi festival belanja. Pola ini menunjukkan pemerintah mengandalkan belanja musiman libur akhir tahun sebagai pendorong konsumsi, karena belanja rumah tangga menyumbang sekitar separuh dari seluruh perekonomian Indonesia. Namun data yang dirilis kali ini hanya memuat target, bukan hasil program serupa tahun-tahun sebelumnya, sehingga belum jelas apakah target itu realistis; yang akan menjawabnya adalah laporan realisasi transaksi BINA setelah periode promosi berakhir, yang biasanya baru diumumkan pada awal tahun berikutnya.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen",
+  "category": "UMKM",
+  "title": "PNM Jangkau [1,7 Juta] Nasabah Lewat Bunga 8 Persen",
+  "deck": "PNM merealisasikan target penyaluran KPPS 8 persen pada 2026, dengan 1,7 juta nasabah perempuan prasejahtera kini menikmati bunga pembiayaan yang lebih ringan untuk usaha mereka.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen.jpg",
+  "imageV": "mxhulm47",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "perempuan prasejahtera"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483076-pnm-lebarkan-akses-pembiayaan-tembus-17-juta-nasabah-penerima-kpps-8-persen"
+ },
+ {
   "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
   "category": "UMKM",
   "title": "Desa di Bogor Mulai [Ekspor] Ikan Hias ke Tiga Negara",
@@ -21,6 +38,23 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua",
+  "category": "Bisnis",
+  "title": "AHY [Apresiasi] Inovasi Kampus untuk Transmigrasi Papua",
+  "deck": "AHY mengapresiasi hasil riset 10 perguruan tinggi dalam program Tim Ekspedisi Patriot untuk pengembangan kawasan transmigrasi di Papua.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua.jpg",
+  "imageV": "mxhulmmv",
+  "tags": [
+   "transmigrasi papua",
+   "tim ekspedisi patriot",
+   "ahy",
+   "kementerian transmigrasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483055-ahy-apresiasi-inovasi-tim-ekspedisi-patriot-untuk-kemajuan-kawasan-transmigrasi"
  },
  {
   "slug": "kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang",
@@ -6476,37 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_17562005-a97d-4dc2-851d-88469463526a-20261202200411.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-wika-30-desember-panggilan-dimuat-media-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPO WIKA 30 Desember: [Panggilan] Dimuat Media 16 Desember",
-  "deck": "Wali amanat Bank Mega mengumumkan panggilan RUPO obligasi WIKA tahap I 2020 akan dimuat di koran nasional 16 Desember, rapat digelar 30 Desember di Jakarta.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "obligasi",
-   "RUPO",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_06a3218d-a113-425a-9470-7328a2943f0a-20261202200402.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "airlangga-target-ekonomi-ri-tumbuh-6-tahun-2027",
-  "category": "Makroekonomi",
-  "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
-  "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/timbangan-pasar.jpg",
-  "tags": [
-   "pertumbuhan ekonomi",
-   "pajak penghasilan",
-   "New Asia Forum",
-   "izin usaha"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7275/menko-airlangga-paparkan-empat-mesin-pertumbuhan-ekonomi-6-di-new-asia-forum-bali",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "adb-dan-bank-dunia-naikkan-proyeksi-ekonomi-ri-2026",
+  "category": "Makroekonomi",
+  "title": "ADB dan Bank Dunia [Naikkan] Proyeksi Ekonomi RI 2026",
+  "deck": "ADB dan Bank Dunia merevisi naik proyeksi pertumbuhan ekonomi Indonesia 2026, sejalan dengan data manufaktur dan inflasi domestik terbaru.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "tags": [
+   "ADB",
+   "Bank Dunia",
+   "pertumbuhan ekonomi",
+   "proyeksi 2026"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7298/outlook-adb-dan-bank-dunia-sama-sama-naikkan-proyeksi-ekonomi-indonesia-pertumbuhan-di-atas-5-inflasi-terjaga-manufaktur-ekspansi",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "posisi-investasi-neto-ri-ke-luar-negeri-melebar",
+  "category": "Makroekonomi",
+  "title": "Posisi Investasi Neto RI ke Luar Negeri [Melebar]",
+  "deck": "Kewajiban neto investasi internasional Indonesia naik ke US$202,9 miliar pada triwulan III 2026, didorong derasnya modal asing ke saham, obligasi, dan investasi langsung.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "Investasi Asing",
+   "Neraca Eksternal",
+   "Triwulan III 2026"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
   "category": "Industri",
   "title": "Harga Kedelai Naik, Pasokan Tahu Tempe Bandung Barat [Seret]",
@@ -57,6 +89,23 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "emas-antam-naik-rp20-000-jadi-rp2-530-000-gram",
+  "category": "Pasar Modal",
+  "title": "Emas Antam [Naik] Rp20.000, Jadi Rp2.530.000/Gram",
+  "deck": "Harga emas batangan Antam naik Rp20.000 menjadi Rp2.530.000 per gram pada 10 Desember 2026, sementara harga beli kembali naik lebih besar lagi.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/emas-antam-naik-rp20-000-jadi-rp2-530-000-gram.jpg",
+  "imageV": "mxh1qxsl",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482905-melonjak-harga-emas-antam-hari-ini-10-desember-2026-jadi-rp2530000-per-gram"
  },
  {
   "slug": "pnm-polda-metro-jaya-buka-akses-lewat-poliran",
@@ -1143,7 +1192,7 @@ var ARTICLES = [
   "title": "Ekonomi Tumbuh 5,45%, Pemerintah Siapkan [Stimulus] 2027",
   "deck": "Ekonomi tumbuh 5,45 persen sepanjang Januari-September 2026, sementara pemerintah menyiapkan sederet subsidi dan insentif baru untuk tahun 2027.",
   "date": "9 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "stimulus 2027",
    "PPN DTP",
@@ -1455,7 +1504,7 @@ var ARTICLES = [
   "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
   "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027, ditopang perjanjian dagang dengan Uni Eropa dan Kanada serta sistem manajemen risiko logistik baru.",
   "date": "8 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "ISRM",
    "CEPA",
@@ -1970,7 +2019,7 @@ var ARTICLES = [
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
   "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
   "date": "8 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "Survei Konsumen",
    "Bank Indonesia",
@@ -2874,7 +2923,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -5865,7 +5914,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -6468,55 +6517,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7271/perkuat-tata-kelola-dan-daya-saing-ekonomi-pemerintah-dorong-kontribusi-strategis-profesi-akuntan",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027",
-  "category": "Global",
-  "title": "Indonesia Kejar Aksesi OECD, UU Konsumen [Direvisi] untuk 2027",
-  "deck": "Kemendag membahas kemajuan aksesi Indonesia ke OECD di Paris, seiring revisi UU Perlindungan Konsumen 1999 yang ditargetkan selesai pada 2027.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/indonesia-kejar-aksesi-oecd-uu-konsumen-direvisi-untuk-2027.jpg",
-  "imageV": "mx5my17r",
-  "tags": [
-   "OECD",
-   "Kementerian Perdagangan",
-   "Perlindungan Konsumen",
-   "Ekspor"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-pastikan-aksesi-ke-oecd-seiring-dengan-perbaruan-kebijakan-perlindungan-konsumen",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "rupslb-bpfi-8-januari-2027-jadwal-dps-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BPFI 8 Januari 2027: [Jadwal] DPS 16 Desember",
-  "deck": "BPFI menjadwalkan RUPSLB pada 8 Januari 2027, dengan tanggal pencatatan pemegang saham 16 Desember 2026 dan pemanggilan resmi 17 Desember 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BPFI",
-   "RUPSLB",
-   "Woori Finance Indonesia",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_BPFI_E001_8132ca2d-ce96-4dc7-bd0d-fb22fc9be563-20261202111108.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-seri-38-berakhir-21-des-delisting-22-des",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR Seri 38 Berakhir 21 Des, [Delisting] 22 Des",
-  "deck": "Sepuluh seri waran terstruktur terbitan RHB Sekuritas (DR) berhenti diperdagangkan 16 Desember dan dilaksanakan otomatis 21 Desember 2026, lalu didelisting sehari setelahnya.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "waran terstruktur",
-   "RHB Sekuritas",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_DR_E019_ccc9682a-56f7-40e4-a717-579a115bb063-20261202103923.pdf",
-  "sourceLabel": "IDX"
  }
 ];

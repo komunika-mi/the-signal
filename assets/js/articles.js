@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "vktr-catat-penjualan-kendaraan-listrik-melonjak-235",
+  "category": "Industri",
+  "title": "VKTR Catat Penjualan Kendaraan Listrik [Melonjak] 235%",
+  "deck": "Penjualan kendaraan listrik VKTR naik 235 persen pada sembilan bulan pertama 2026, ditopang permintaan bus listrik dan sasis komersial.",
+  "image": "assets/img/vktr-catat-penjualan-kendaraan-listrik-melonjak-235.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T18:54:44+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483013-vktr-catat-lonjakan-penjualan-kendaraan-listrik-235-persen-pada-9m26",
+  "tags": [
+   "VKTR",
+   "kendaraan listrik",
+   "EV komersial",
+   "bus listrik"
+  ],
+  "body": [
+   "PT VKTR Teknologi Mobilitas Tbk (VKTR), pionir kendaraan listrik komersial di Indonesia, melaporkan volume penjualan kendaraan listriknya melonjak 235 persen dibanding periode yang sama tahun lalu selama sembilan bulan pertama 2026. Capaian ini dipaparkan dalam acara Public Expose 2026 di Jakarta, Kamis (10/12). Lonjakan ini menandakan pasar kendaraan listrik komersial di Indonesia terus meluas, dari angkutan penumpang hingga alat bantu di sektor industri, agrikultur, dan pertambangan.",
+   "Secara rinci, penjualan itu masih didominasi bus listrik yang menyumbang 52,5 persen dari total volume, disusul sasis kendaraan 37,7 persen, transporter listrik 8,2 persen, dan forklift listrik 1,6 persen. Variasi produk ini menunjukkan kendaraan listrik VKTR kini dipakai untuk kebutuhan yang lebih beragam, tidak hanya transportasi umum tapi juga alat operasional di gudang dan pabrik. Dari sisi pendapatan, penjualan bersih segmen kendaraan listrik tumbuh 91 persen dibanding tahun sebelumnya, sementara lini bisnis manufaktur komponen otomotif milik VKTR mencatat kenaikan penjualan bersih 42 persen, didorong permintaan komponen untuk kendaraan niaga di berbagai sektor.",
+   "Direktur Utama VKTR, A. Ardiansyah Bakrie, menyebut pertumbuhan 235 persen ini sebagai indikasi bahwa pasar kendaraan listrik komersial di Indonesia terus berkembang. Ia mengatakan perusahaan melihat peluang tidak hanya di transportasi publik, tetapi juga di sektor produktif seperti agrikultur dan industri, dan akan memperluas jangkauan pasar sesuai kebutuhan operasional pelanggan."
+  ],
+  "fotoAdegan": "Electric buses parked in a depot yard at dawn, workers checking charging cables and battery compartments, industrial setting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1a91c538bc6-vktr-catat-lonjakan-penjualan-kendaraan-listrik_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang patut dicatat, kenaikan volume penjualan sebesar 235 persen itu jauh lebih tinggi daripada kenaikan uang yang diterima dari penjualan kendaraan listrik, yang hanya 91 persen. Artinya rata-rata harga jual per unit kendaraan listrik VKTR cenderung turun dibanding tahun lalu, kemungkinan karena bauran penjualan masih bertumpu pada bus dan sasis yang porsinya mencapai 90 persen dari total unit terjual. Yang terdampak langsung adalah pemegang saham publik VKTR yang menilai kualitas pertumbuhan perusahaan, serta calon pembeli di sektor transportasi publik, agrikultur, dan pertambangan yang jadi sasaran ekspansi berikutnya. Arah yang terlihat dari data ini adalah pertumbuhan VKTR saat ini lebih ditopang oleh jumlah unit yang terjual ketimbang nilai jual per kendaraan, dan ini akan lebih jelas terbaca kalau VKTR mengungkap rincian harga rata-rata per unit atau laporan keuangan audit tahun buku 2026 nanti.",
+  "imageV": "mxhjrizg"
+ },
+ {
   "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
   "category": "Aksi Korporasi",
   "title": "ALDO Jawab Bursa: [Piutang] Naik 29,48%, Siklus Kas 112 Hari",
@@ -113,6 +139,33 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi sehubungan dengan Pengalihan Saham Dengan Hak Suara Multipel oleh Pemegang Saham Seri B PT GoTo Gojek Tokopedia Tbk"
  },
  {
+  "slug": "jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi",
+  "category": "BUMN",
+  "title": "Jasa Marga Naik ke Peringkat [2] Keterbukaan Informasi",
+  "deck": "Jasa Marga meraih peringkat kedua kategori BUMN pada Anugerah Keterbukaan Informasi Publik 2026 dengan skor 99,76, mempertahankan status Informatif empat tahun berturut-turut.",
+  "image": "assets/img/jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T17:10:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482995-jasa-marga-perkuat-layanan-informasi-real-time-bagi-pengguna-jalan-tol",
+  "tags": [
+   "Jasa Marga",
+   "BUMN",
+   "Travoy",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "Jasa Marga meraih peringkat kedua kategori BUMN pada Anugerah Keterbukaan Informasi Publik 2026 yang diberikan Komisi Informasi Pusat, dengan skor 99,76. Capaian ini membuat perusahaan mempertahankan status \"Informatif\" selama empat tahun berturut-turut, sekaligus naik satu peringkat dibandingkan tahun 2025. Bagi pengguna jalan tol, status ini relevan karena berkaitan langsung dengan seberapa cepat dan akurat informasi kondisi lalu lintas yang bisa mereka akses sebelum bepergian.",
+   "Penghargaan diserahkan Ketua KIP, Handoko Agung Saputro, kepada Direktur Utama Jasa Marga, Rivan A. Purwantono, di Jakarta pada Selasa, 8 Desember 2026. Rivan menyebut hasil ini sebagai buah komitmen perusahaan menghadirkan data akurat dan real-time, yang menurutnya membantu masyarakat menentukan waktu serta rute perjalanan di tengah kondisi jalan, pekerjaan pemeliharaan, atau rekayasa lalu lintas.",
+   "Data lalu lintas tersebut dikelola melalui Jasamarga Tollroad Command Center dan disalurkan ke publik lewat aplikasi Travoy serta layanan Call Center 133. Di luar kebutuhan pengguna jalan, data yang sama juga menjadi rujukan sejumlah lembaga negara, yakni Polri, Kementerian Perhubungan, dan Kementerian Pekerjaan Umum, dalam menyusun kebijakan terkait lalu lintas.",
+   "Menteri Komunikasi dan Digital, Meutya Hafid, menekankan bahwa keberhasilan keterbukaan informasi semestinya diukur dari manfaat yang benar-benar dirasakan masyarakat, bukan sekadar predikat formal. Jasa Marga menyatakan akan melanjutkan inovasi digital dan penguatan tata kelola informasi, seiring agenda keterbukaan yang terus didorong pemerintah."
+  ],
+  "fotoAdegan": "Vehicles moving steadily along an elevated Jakarta toll road at dusk, a CCTV camera mounted on an overhead gantry",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1a79fc6a9ed-jasa-marga-optimalkan-data-lalu-lintas-real-time-untuk-mendukung-efektivitas-perjalanan-masyarakat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah posisi Jasa Marga naik satu tingkat jadi peringkat kedua BUMN paling terbuka soal informasi publik, dengan skor 99,76 dari Komisi Informasi Pusat, dan status Informatif itu sudah dipegang empat tahun beruntun. Yang kena dampak langsung adalah pengguna jalan tol, karena data lalu lintas yang sama dipakai di aplikasi Travoy dan layanan telepon 133, sementara Polri, Kementerian Perhubungan, dan Kementerian PU memakainya sebagai bahan pengambilan keputusan soal lalu lintas. Berita ini belum menyebut skor atau peringkat Jasa Marga tahun lalu secara pasti, jadi belum jelas apakah kenaikan ini bagian dari tren keterbukaan BUMN yang makin meluas atau sekadar pencapaian internal satu perusahaan. Yang perlu dipantau adalah hasil penilaian KIP tahun depan dan apakah instansi pemerintah yang disebut di atas benar-benar menerbitkan kebijakan lalu lintas yang secara eksplisit mengutip data dari pusat komando Jasa Marga ini.",
+  "imageV": "mxhjrjcc"
+ },
+ {
   "slug": "target-pertumbuhan-6-pemerintah-genjot-ekspor-dan-investasi",
   "category": "Makroekonomi",
   "title": "Target Pertumbuhan [6%], Pemerintah Genjot Ekspor dan Investasi",
@@ -138,7 +191,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target pertumbuhan ekonomi pemerintah dinaikkan ke 6 persen, padahal realisasi kumulatif sampai triwulan III 2026 baru 5,45 persen, sehingga ada selisih yang mesti dikejar lewat ekspor dan investasi, bukan cuma konsumsi rumah tangga yang sudah tumbuh 5,04 persen. Yang terdampak terutama pelaku usaha berorientasi ekspor ke Uni Eropa, calon insinyur chip lewat kerja sama pelatihan 15.000 orang bersama Arm, dan daerah luar Jawa yang menampung 51,4 persen dari realisasi investasi Rp1.539,2 triliun. Arah kebijakannya terlihat mengandalkan pembukaan pasar ekspor baru, lewat IEU-CEPA, perundingan dagang dengan Amerika Serikat, dan upaya masuk CPTPP, untuk mengejar selisih pertumbuhan itu ketimbang mengandalkan stimulus domestik semata. Yang akan jadi ukuran pertama apakah strategi ini berjalan adalah mulai berlakunya IEU-CEPA pada 1 Januari 2027, saat produk Indonesia mendapat tarif nol persen ke pasar Eropa.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",
@@ -536,7 +589,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah angka targetnya: pemerintah menggabungkan tiga program belanja akhir tahun, BINA Rp45 triliun, Harbolnas Rp40 triliun, dan EPIC Sale Rp30,6 triliun, menjadi total lebih dari Rp115 triliun transaksi yang diharapkan terjadi dalam waktu sekitar sebulan. Yang paling terdampak adalah pedagang kecil dan UMKM yang ikut program diskon ini lewat akses kredit usaha rakyat, serta daerah penyelenggara seperti Jakarta, Surabaya, Bali, dan Tangerang yang jadi lokasi festival belanja. Pola ini menunjukkan pemerintah mengandalkan belanja musiman libur akhir tahun sebagai pendorong konsumsi, karena belanja rumah tangga menyumbang sekitar separuh dari seluruh perekonomian Indonesia. Namun data yang dirilis kali ini hanya memuat target, bukan hasil program serupa tahun-tahun sebelumnya, sehingga belum jelas apakah target itu realistis; yang akan menjawabnya adalah laporan realisasi transaksi BINA setelah periode promosi berakhir, yang biasanya baru diumumkan pada awal tahun berikutnya.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
@@ -737,7 +790,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah dua lembaga berbeda, ADB dan Bank Dunia, menaikkan proyeksi pertumbuhan 2026 dalam waktu berdekatan, dari 5,2 menjadi 5,4 persen dan dari 5,0 menjadi 5,3 persen, dan keduanya kini sejalan dengan data riil BPS yang sudah mencatat pertumbuhan 5,47 persen pada triwulan III. Pihak yang paling relevan mencermati ini adalah pelaku usaha di sektor hilirisasi logam seperti pengolahan stainless steel, aluminium, dan tembaga, karena Bank Dunia secara spesifik mengaitkan proyeksi ekspor dengan sektor itu, serta investor yang menunggu progres proyek Danantara yang disebut sebagai pendorong utama kenaikan investasi 7,6 persen pada 2027-2028. Konsistensi dua proyeksi independen dengan data aktual ini mengarah pada penguatan optimisme pertumbuhan ketimbang sekadar proyeksi di atas kertas, meski keduanya masih menyandarkan sebagian perkiraan pada faktor yang belum terjadi, yaitu realisasi investasi Danantara dan dampak El Nino terhadap pangan yang justru sedang diantisipasi pemerintah sendiri. Yang akan menguji apakah arah ini bertahan adalah rilis pertumbuhan ekonomi triwulan IV 2026 oleh BPS, serta apakah harga pangan menjelang Natal dan Tahun Baru benar-benar terkendali seperti yang coba dijaga pemerintah lewat pengaturan pola tanam dan irigasi.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "posisi-investasi-neto-ri-ke-luar-negeri-melebar",
@@ -765,7 +818,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah: kewajiban neto Indonesia ke investor asing naik dari US$197,2 miliar menjadi US$202,9 miliar dalam satu kuartal, karena dana asing yang masuk ke saham, obligasi, dan investasi langsung di Indonesia (naik 1,6 persen) tumbuh lebih cepat dibanding aset Indonesia di luar negeri (naik 1,2 persen). Pihak yang paling terdampak adalah otoritas moneter dan fiskal yang harus menjaga nilai tukar dan ketahanan ekonomi dari luar negeri, sebab rasio kewajiban neto ini terhadap total perekonomian nasional sudah mencapai 13,6 persen. Karena mayoritas kewajiban itu berbentuk investasi langsung berjangka panjang, bukan dana jangka pendek yang rawan ditarik tiba-tiba, arah sementara ini mengarah ke ketergantungan modal asing yang relatif stabil ketimbang rentan dilarikan mendadak. Yang akan menentukan apakah arah ini bertahan adalah angka PII triwulan IV 2026 mendatang, terutama di tengah dinamika ekonomi global yang menurut Bank Indonesia sendiri masih perlu dicermati.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "realisasi-dana-ipo-kbag-rp23-4-miliar-molor-ke-2027",

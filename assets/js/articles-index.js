@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "vktr-catat-penjualan-kendaraan-listrik-melonjak-235",
+  "category": "Industri",
+  "title": "VKTR Catat Penjualan Kendaraan Listrik [Melonjak] 235%",
+  "deck": "Penjualan kendaraan listrik VKTR naik 235 persen pada sembilan bulan pertama 2026, ditopang permintaan bus listrik dan sasis komersial.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/vktr-catat-penjualan-kendaraan-listrik-melonjak-235.jpg",
+  "imageV": "mxhjrizg",
+  "tags": [
+   "VKTR",
+   "kendaraan listrik",
+   "EV komersial",
+   "bus listrik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483013-vktr-catat-lonjakan-penjualan-kendaraan-listrik-235-persen-pada-9m26"
+ },
+ {
   "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
   "category": "Aksi Korporasi",
   "title": "ALDO Jawab Bursa: [Piutang] Naik 29,48%, Siklus Kas 112 Hari",
@@ -67,6 +84,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GOTO_E019_706ce106-923f-497f-92de-dd76c3fcffd1-20261210171252.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi",
+  "category": "BUMN",
+  "title": "Jasa Marga Naik ke Peringkat [2] Keterbukaan Informasi",
+  "deck": "Jasa Marga meraih peringkat kedua kategori BUMN pada Anugerah Keterbukaan Informasi Publik 2026 dengan skor 99,76, mempertahankan status Informatif empat tahun berturut-turut.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi.jpg",
+  "imageV": "mxhjrjcc",
+  "tags": [
+   "Jasa Marga",
+   "BUMN",
+   "Travoy",
+   "Keterbukaan Informasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482995-jasa-marga-perkuat-layanan-informasi-real-time-bagi-pengguna-jalan-tol"
  },
  {
   "slug": "target-pertumbuhan-6-pemerintah-genjot-ekspor-dan-investasi",
@@ -6480,38 +6514,6 @@ var ARTICLES = [
    "Direktur Operasional"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_FUTR_E019_cec53ac4-42cc-4585-bfc4-297f7123787b-20261202170757.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tama-akui-pinjaman-pengendali-rp142-23-m-belum-diungkap",
-  "category": "Aksi Korporasi",
-  "title": "TAMA Akui Pinjaman Pengendali Rp142,23 M Belum [Diungkap]",
-  "deck": "TAMA akui pinjaman Rp142,23 miliar dari pengendali LTA belum diungkap sesuai aturan, sementara dana divestasi aset Rp84,22 miliar ke PNM kini diarahkan untuk melunasi utang tersebut.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAMA",
-   "Lancartama Sejati",
-   "transaksi afiliasi",
-   "divestasi aset"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TAMA_E023A_841d8605-755b-4be9-aad0-b2fdda3fedc9-20261202170255.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mtmh-dematerialisasi-saham-warkat-wajib-dikonversi-tenggat-2030",
-  "category": "Aksi Korporasi",
-  "title": "MTMH: [Dematerialisasi] Saham Warkat Wajib Dikonversi, Tenggat 2030",
-  "deck": "PT Murni Sadar Tbk mewajibkan pemegang saham berbentuk warkat mengonversi sahamnya ke bentuk elektronik sebelum 6 Mei 2030, sesuai POJK No. 9/2025.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTMH",
-   "dematerialisasi saham",
-   "pemegang saham",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MTMH_E019_713de3ea-6bad-4b56-9583-da66c89a71ab-20261202165905.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "JtbrJg0nOFg",
+  "title": "Bulog Sidak Pasar dan Gudang Jelang Nataru",
+  "category": "BUMN",
+  "program": "Kabar Petang",
+  "summary": "Perum Bulog menggelar inspeksi mendadak di pasar dan gudang di seluruh Indonesia untuk memastikan stok pangan aman, harga terjangkau, dan distribusi lancar menjelang libur Natal dan Tahun Baru.",
+  "takeaway": "Kesiapan stok dan harga pangan BUMN pangan menjadi indikator penting stabilitas ekonomi rumah tangga menjelang periode konsumsi tinggi akhir tahun."
+ },
+ {
   "id": "9AMH3Iea0FU",
   "title": "Indonesia Raih Komitmen Investasi US$285 Miliar dalam 3 Minggu",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Presiden Prabowo Subianto mengungkapkan pemerintah sedang mematangkan rencana proyek tanggul laut raksasa atau giant sea wall di pantai utara dengan nilai investasi mencapai Rp1.843 triliun.",
   "takeaway": "Proyek infrastruktur senilai triliunan rupiah ini penting diikuti karena berpotensi mendorong investasi dan pertumbuhan ekonomi kawasan pesisir."
- },
- {
-  "id": "Ez3u4d7FcgI",
-  "title": "Harga Pangan Iran Melonjak Lebih dari 100 Persen",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Harga pangan di Iran naik lebih dari 100 persen dan membebani kehidupan masyarakat hingga memicu ancaman kekurangan gizi, seiring melemahnya nilai tukar rial dan inflasi yang terus meningkat.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan bagaimana depresiasi mata uang dan inflasi tinggi bisa berdampak langsung pada ketahanan pangan sebuah negara."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "JtbrJg0nOFg",
+  "title": "Bulog Sidak Pasar dan Gudang Jelang Nataru",
+  "category": "BUMN",
+  "program": "Kabar Petang",
+  "summary": "Perum Bulog menggelar inspeksi mendadak di pasar dan gudang di seluruh Indonesia untuk memastikan stok pangan aman, harga terjangkau, dan distribusi lancar menjelang libur Natal dan Tahun Baru.",
+  "takeaway": "Kesiapan stok dan harga pangan BUMN pangan menjadi indikator penting stabilitas ekonomi rumah tangga menjelang periode konsumsi tinggi akhir tahun.",
+  "terbit": "2026-12-10T11:04:14+00:00"
+ },
+ {
   "id": "9AMH3Iea0FU",
   "title": "Indonesia Raih Komitmen Investasi US$285 Miliar dalam 3 Minggu",
   "category": "Makroekonomi",

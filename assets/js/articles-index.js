@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "klarifikasi-volatilitas-ptmp-rencana-korporasi-tertunda-ojk",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi Volatilitas PTMP: Rencana Korporasi Tertunda, [OJK]",
+  "deck": "PTMP menjawab permintaan penjelasan Bursa soal fluktuasi sahamnya, mengungkap aksi korporasi tertunda karena perseroan sedang diperiksa OJK.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTMP",
+   "UMA",
+   "OJK",
+   "Mitra Pack"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PTMP_E023A_a196b7fc-f0ee-481b-9b39-dd23e461a1bb-20261210143529.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-srsn-8-desember-direksi-baru-komisaris-tetap",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SRSN 8 Desember: [Direksi] Baru, Komisaris Tetap",
+  "deck": "RUPSLB Indo Acidatama (SRSN) pada 8 Desember 2026 menyetujui direksi baru dipimpin Budhi Moeljono sebagai Presiden Direktur, komisaris tidak berubah.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRSN",
+   "Indo Acidatama",
+   "RUPSLB",
+   "Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SRSN_E019_08b6c971-f211-4e86-aa04-8c2e16f53c8b-20261210143004.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "direksi-padi-resmi-ojk-setujui-beba-hawah-ria-per-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direksi PADI Resmi: [OJK] Setujui Beba Hawah Ria per 7 Desember",
+  "deck": "OJK resmi menyetujui Beba Hawah Ria sebagai Direktur PADI efektif 7 Desember 2026, melengkapi pengangkatan yang sudah disetujui RUPSLB sejak Agustus lalu.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PADI",
+   "Minna Padi Investama Sekuritas",
+   "Perubahan Direksi",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PADI_E036_9b8326d8-9a46-4613-813d-30f6aaf6274a-20261210142230.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "belanja-akhir-tahun-ditarget-rp45-triliun-lewat-program-bina",
   "category": "Bisnis",
   "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
@@ -19,6 +67,38 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7300/dorong-konsumsi-domestik-dan-perkuat-aktivitas-perdagangan-bina-indonesia-great-sale-2026-targetkan-transaksi-rp45-triliun",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MANG 16 Desember: [Target] Pendapatan 2026 Rp60 Miliar",
+  "deck": "PT Manggung Polahraya menargetkan pendapatan Rp60 miliar pada 2026 dan Rp80 miliar pada 2027, saat pendapatan sembilan bulan 2026 turun 33,7 persen dari realisasi penuh tahun 2025.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MANG",
+   "Public Expose",
+   "Manggung Polahraya",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MANG_E003_dbb53668-5d8f-4ca4-99f9-6e082e35c4a6-20261210140328.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] TRGU 16 Desember: Laba Bersih 9M26 Naik 100%",
+  "deck": "TRGU gelar Public Expose Tahunan pada 16 Desember, materinya tunjukkan laba bersih sembilan bulan 2026 melonjak 100% dibanding periode sama tahun lalu.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRGU",
+   "Cerestar Indonesia",
+   "Public Expose",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRGU_E003_38f4e1ab-d15f-471a-85fd-916e19022fc3-20261210131714.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bri-peduli-latih-dan-magangkan-disabilitas-di-makassar",
@@ -6437,85 +6517,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ica-cepa-berlaku-pintu-ekspor-indonesia-ke-kanada-terbuka-lebar",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "idx-minta-inov-koreksi-lk-q3-piutang-dan-aset-rp83-37-m-keliru",
-  "category": "Aksi Korporasi",
-  "title": "IDX Minta INOV Koreksi LK Q3: [Piutang] dan Aset Rp83,37 M Keliru",
-  "deck": "INOV akui kesalahan rumus Excel bikin piutang keliru tercatat dan reklasifikasi aset sewa Rp83,37 miliar salah dicatat. Bursa minta koreksi laporan keuangan dalam lima hari bursa.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INOV",
-   "laporan keuangan",
-   "Bursa Efek Indonesia",
-   "restatement"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_23d4da0c-88b2-45f8-8c1a-ee918c633b1e-20261202141110.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inov-jawab-bursa-divestasi-urecel-ke-cip-capital-tuntas-2027",
-  "category": "Aksi Korporasi",
-  "title": "INOV Jawab Bursa: [Divestasi] Urecel ke CIP Capital, Tuntas 2027",
-  "deck": "Inocycle menjelaskan ke Bursa rencana melepas 45,8% saham Urecel Indonesia ke CIP Capital Pte Ltd, sekaligus mengoreksi data piutang kuartal III-2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INOV",
-   "divestasi",
-   "Urecel Indonesia",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_INOV_E023A_39d728a7-43b4-4092-a55a-090329d94f2c-20261202140755.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kupon-obligasi-excl-rp15-4-m-step-up-0-34-usai-downgrade-fitch",
-  "category": "Aksi Korporasi",
-  "title": "Kupon Obligasi EXCL Rp15,4 M: [Step-Up] 0,34% Usai Downgrade Fitch",
-  "deck": "EXCL membayar kupon ke-17 tiga seri obligasi senilai total Rp15,39 miliar pada 1 Desember 2026, termasuk tambahan bunga 0,34% akibat penurunan rating Fitch.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EXCL",
-   "obligasi",
-   "kupon",
-   "Fitch Ratings"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_EXCL_E019_53d8e7e0-344d-49a4-b1b1-07501542d41a-20261202140527.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dematerialisasi-saham-widi-tenggat-warkat-dikonversi-2030",
-  "category": "Aksi Korporasi",
-  "title": "Dematerialisasi Saham WIDI: [Tenggat] Warkat Dikonversi 2030",
-  "deck": "WIDI mengumumkan pemegang saham berbentuk warkat atau SKS wajib dikonversi lewat PT Bima Registra sebelum 6 Mei 2030, atau berisiko masuk status saham tidak diklaim.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIDI",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIDI_E019_6a36b63d-0988-4265-840b-a67ecf9a8fc0-20261202133616.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-sttp-8-desember-laba-bersih-stagnan-0-43",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose STTP: [Laba] 2026 Diproyeksi Tumbuh Di Bawah 5%",
-  "deck": "Public Expose Tahunan STTP pada 8 Desember di Surabaya menghasilkan proyeksi laba bersih 2026 tumbuh di bawah 5%, penjualan dua digit, dan rencana capex Rp200 miliar pada 2027.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "STTP",
-   "Public Expose",
-   "Siantar Top",
-   "Laba Bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_STTP_E003_3af6a0a5-e87c-4177-a3ae-c66a9d99a7e6-20261202132521.pdf",
-  "sourceLabel": "IDX"
  }
 ];

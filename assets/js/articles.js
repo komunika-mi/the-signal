@@ -3,6 +3,106 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "klarifikasi-volatilitas-ptmp-rencana-korporasi-tertunda-ojk",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi Volatilitas PTMP: Rencana Korporasi Tertunda, [OJK]",
+  "deck": "PTMP menjawab permintaan penjelasan Bursa soal fluktuasi sahamnya, mengungkap aksi korporasi tertunda karena perseroan sedang diperiksa OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T14:35:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PTMP_E023A_a196b7fc-f0ee-481b-9b39-dd23e461a1bb-20261210143529.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTMP",
+  "tags": [
+   "PTMP",
+   "UMA",
+   "OJK",
+   "Mitra Pack"
+  ],
+  "body": [
+   "PT Mitra Pack Tbk (PTMP) merespons surat permintaan penjelasan dari Bursa Efek Indonesia Nomor S-15097/BEI.PP2/12-2026 terkait fluktuasi harga dan aktivitas transaksi sahamnya. Dalam surat balasan bernomor 135/SP-DIR/XII/2026 tertanggal 10 Desember 2026 yang ditujukan kepada Adi Pratomo Aryanto dari Divisi Penilaian Perusahaan 2 BEI, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek maupun keputusan investasi pemodal, baik menurut POJK Nomor 31/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menyebut tidak ada informasi, fakta, atau kejadian penting lain yang belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sesuai POJK Nomor 11/2017 tentang laporan kepemilikan saham.",
+   "Namun pada poin soal rencana aksi korporasi, perseroan mengakui memiliki rencana tindakan korporasi yang berpotensi memengaruhi pencatatan sahamnya di Bursa dalam waktu dekat, yakni dalam kurun yang ditanyakan Bursa sekitar tiga bulan mendatang. Rencana itu disebutkan masih menunggu persetujuan Otoritas Jasa Keuangan, karena perseroan saat ini sedang berada dalam pemeriksaan oleh OJK. Dokumen tidak merinci jenis aksi korporasi yang dimaksud maupun substansi pemeriksaan OJK tersebut.",
+   "Terkait rencana pemegang saham utama, perseroan menyatakan tidak ada rencana apa pun dari pemegang saham utama terhadap kepemilikan sahamnya. Surat penjelasan ini ditandatangani oleh Direktur Utama Edward Kusuma."
+  ],
+  "fotoAdegan": "Workers inspecting rolls of plastic packaging film on an industrial production line, factory floor lighting",
+  "takeaway": "Laporan ini condong negatif bagi PTMP, karena perseroan secara terbuka mengakui sedang diperiksa oleh OJK dan rencana aksi korporasinya tertahan menunggu persetujuan otoritas tersebut. Pos yang tersentuh bukan laporan keuangan langsung, melainkan kepastian jumlah saham beredar ke depan, sebab aksi korporasi yang disebut bisa mengubah pencatatan saham perseroan di Bursa, semacam penambahan atau pengurangan lembar saham yang pada akhirnya ikut mengubah laba per saham, yaitu bagian keuntungan yang jatuh ke setiap lembar saham. Pelaku pasar juga mencermati status pemeriksaan OJK karena bisa berujung pada sanksi atau syarat tambahan sebelum aksi korporasi itu bisa berjalan. Yang perlu dipantau selanjutnya adalah hasil pemeriksaan OJK dan apakah rencana aksi korporasi itu akhirnya disetujui, karena dokumen ini tidak menyebutkan tenggat waktu pasti untuk keduanya.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-srsn-8-desember-direksi-baru-komisaris-tetap",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SRSN 8 Desember: [Direksi] Baru, Komisaris Tetap",
+  "deck": "RUPSLB Indo Acidatama (SRSN) pada 8 Desember 2026 menyetujui direksi baru dipimpin Budhi Moeljono sebagai Presiden Direktur, komisaris tidak berubah.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T14:30:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SRSN_E019_08b6c971-f211-4e86-aa04-8c2e16f53c8b-20261210143004.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRSN",
+  "tags": [
+   "SRSN",
+   "Indo Acidatama",
+   "RUPSLB",
+   "Direksi"
+  ],
+  "body": [
+   "PT Indo Acidatama Tbk (SRSN) mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar pada 8 Desember 2026, yang menyetujui perubahan susunan Direksi perseroan. Berdasarkan keterbukaan informasi yang disampaikan pada 10 Desember 2026, susunan direksi baru dipimpin oleh Budhi Moeljono sebagai Presiden Direktur, didampingi Mulyadi Utomo Budhi Moeljono sebagai Wakil Presiden Direktur, serta tiga direktur yaitu Shelumiel Setijo, Wong Lukas Yoyok Nurcahya, dan Nurdjono Kusumohadi.",
+   "Sementara itu, susunan Dewan Komisaris tidak mengalami perubahan. Biantoro Setijo tetap menjabat Presiden Komisaris, didampingi Wakil Presiden Komisaris Budhi Santoso, dua Komisaris Independen yaitu FS Bahari Nusantara dan Stephanus Junianto, serta dua Komisaris yaitu Budhi Hartono dan Wymbo Widjaksono.",
+   "Dalam laporan tersebut, perseroan menyatakan bahwa perubahan susunan direksi ini tidak menimbulkan dampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Laporan ini disampaikan untuk memenuhi ketentuan POJK No. 33/2014 tentang Direksi dan Dewan Komisaris Emiten, POJK No. 15/2020 tentang RUPS Perusahaan Terbuka, serta Peraturan Bursa Efek Indonesia Nomor I-E."
+  ],
+  "fotoAdegan": "Workers in protective gear monitoring pipelines and storage tanks at a chemical processing plant in daylight",
+  "takeaway": "Laporan ini condong netral karena sekadar menegaskan hasil RUPSLB yang menata ulang jajaran direksi, sementara jajaran komisaris tidak berubah sama sekali dan perseroan sendiri menyatakan tidak ada dampak material terhadap operasional maupun keuangan. Pergantian direksi tidak langsung menggerakkan pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi pelaku pasar tetap mencermatinya karena susunan pengurus menentukan siapa yang mengeksekusi strategi perusahaan ke depan, apalagi kursi Presiden Direktur berganti tangan. Yang perlu dipantau berikutnya adalah apakah direksi baru ini membawa perubahan arah bisnis atau rencana kerja yang akan diumumkan menyusul pergantian ini, mengingat dokumen tidak menyebut agenda lanjutan selain tanggal RUPSLB itu sendiri pada 8 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "direksi-padi-resmi-ojk-setujui-beba-hawah-ria-per-7-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direksi PADI Resmi: [OJK] Setujui Beba Hawah Ria per 7 Desember",
+  "deck": "OJK resmi menyetujui Beba Hawah Ria sebagai Direktur PADI efektif 7 Desember 2026, melengkapi pengangkatan yang sudah disetujui RUPSLB sejak Agustus lalu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T14:22:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PADI_E036_9b8326d8-9a46-4613-813d-30f6aaf6274a-20261210142230.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PADI",
+  "tags": [
+   "PADI",
+   "Minna Padi Investama Sekuritas",
+   "Perubahan Direksi",
+   "OJK"
+  ],
+  "body": [
+   "Otoritas Jasa Keuangan (OJK) resmi menyetujui Beba Hawah Ria sebagai Direktur PT Minna Padi Investama Sekuritas Tbk (PADI) melalui surat Nomor S-630/PM.11/2026 tertanggal 7 Desember 2026, setelah ia menjalani uji kemampuan dan kepatutan (fit and proper test) pada 2 November 2026. Dengan persetujuan ini, susunan Direksi PADI kini terdiri dari Djoko Joelijanto sebagai Direktur Utama, Martha Susanti sebagai Direktur, dan Beba Hawah Ria sebagai Direktur baru yang bertanggung jawab atas fungsi Accounting, Finance, Settlement & Custodian, Customer Service, Risk Management & APUPPT, dan Compliance.",
+   "Pengangkatan Beba Hawah Ria sebenarnya sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua pada 21 Agustus 2026 di Jakarta, namun baru efektif setelah lolos uji OJK. Rapat yang dihadiri pemegang saham dan kuasanya yang mewakili 4,68 miliar saham, atau 34,47 persen dari total 13,57 miliar saham PADI, itu juga menyetujui penetapan Djoko Joelijanto sebagai pengendali perusahaan atau pemilik manfaat akhir (ultimate beneficial owner). Kedua agenda disetujui dengan suara setuju 99,98 persen dari pemegang saham yang hadir, sementara 733.900 saham menyatakan tidak setuju dan 107,69 juta saham memilih abstain.",
+   "Dalam susunan Dewan Komisaris, Poltak Sihotang tetap menjabat Komisaris Utama yang independen dan Wijaya Mulia sebagai Komisaris, keduanya diangkat kembali untuk periode yang berakhir pada RUPS Tahunan 2031. Dokumen keterbukaan ini juga mencatat rangkap jabatan pengurus PADI di perusahaan lain, yakni Wijaya Mulia yang juga menjabat Direktur di PT Permata Mulia, serta Poltak Sihotang yang merangkap Komisaris di PT Terang Dunia Internusa Tbk."
+  ],
+  "fotoAdegan": "Modern glass office towers in Jakarta's SCBD business district, morning light, pedestrians crossing below",
+  "takeaway": "Laporan ini netral bagi fundamental PADI, karena hanya menuntaskan proses pergantian direktur yang sudah disetujui pemegang saham sejak Agustus lalu, tanpa menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham. Yang berubah adalah struktur kendali perusahaan, termasuk penetapan resmi Djoko Joelijanto sebagai pengendali atau pemilik manfaat akhir, yaitu pihak yang diakui secara hukum memegang kendali atas PADI meski kepemilikan sahamnya bisa saja tidak langsung atas namanya, penetapan semacam ini penting bagi pemegang saham karena menentukan siapa yang sebenarnya bertanggung jawab atas arah dan kepatuhan perusahaan. Yang perlu dipantau selanjutnya adalah bagaimana pembagian tugas baru berjalan, karena Beba Hawah Ria kini memegang fungsi sensitif seperti keuangan, manajemen risiko, dan kepatuhan, sementara masa jabatan seluruh direksi dan komisaris yang baru ini baru akan diuji kembali pada RUPS Tahunan 2031.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-08-21",
+    "acara": "RUPSLB Kedua menyetujui perubahan Direksi dan status pengendali"
+   },
+   {
+    "tanggal": "2026-11-02",
+    "acara": "Uji kemampuan dan kepatutan OJK untuk Beba Hawah Ria"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "OJK menerbitkan surat persetujuan, Direktur baru efektif"
+   },
+   {
+    "tanggal": "2031-06-30",
+    "acara": "Akhir periode jabatan Direksi dan Dewan Komisaris saat ini"
+   }
+  ]
+ },
+ {
   "slug": "belanja-akhir-tahun-ditarget-rp45-triliun-lewat-program-bina",
   "category": "Bisnis",
   "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
@@ -30,6 +130,75 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah angka targetnya: pemerintah menggabungkan tiga program belanja akhir tahun, BINA Rp45 triliun, Harbolnas Rp40 triliun, dan EPIC Sale Rp30,6 triliun, menjadi total lebih dari Rp115 triliun transaksi yang diharapkan terjadi dalam waktu sekitar sebulan. Yang paling terdampak adalah pedagang kecil dan UMKM yang ikut program diskon ini lewat akses kredit usaha rakyat, serta daerah penyelenggara seperti Jakarta, Surabaya, Bali, dan Tangerang yang jadi lokasi festival belanja. Pola ini menunjukkan pemerintah mengandalkan belanja musiman libur akhir tahun sebagai pendorong konsumsi, karena belanja rumah tangga menyumbang sekitar separuh dari seluruh perekonomian Indonesia. Namun data yang dirilis kali ini hanya memuat target, bukan hasil program serupa tahun-tahun sebelumnya, sehingga belum jelas apakah target itu realistis; yang akan menjawabnya adalah laporan realisasi transaksi BINA setelah periode promosi berakhir, yang biasanya baru diumumkan pada awal tahun berikutnya.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MANG 16 Desember: [Target] Pendapatan 2026 Rp60 Miliar",
+  "deck": "PT Manggung Polahraya menargetkan pendapatan Rp60 miliar pada 2026 dan Rp80 miliar pada 2027, saat pendapatan sembilan bulan 2026 turun 33,7 persen dari realisasi penuh tahun 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T14:03:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MANG_E003_dbb53668-5d8f-4ca4-99f9-6e082e35c4a6-20261210140328.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MANG",
+  "tags": [
+   "MANG",
+   "Public Expose",
+   "Manggung Polahraya",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Manggung Polahraya Tbk (MANG) akan menggelar Public Expose Tahunan 2026 di Jakarta pada 16 Desember 2026, sesuai materi yang disampaikan ke Bursa Efek Indonesia melalui surat tertanggal 10 Desember 2026. Dalam materi itu, manajemen menetapkan target pendapatan tahun 2026 sebesar Rp60 miliar, naik dari realisasi 2025 sebesar Rp39,8 miliar, dan menaikkan target lagi menjadi Rp80 miliar pada 2027 seiring sejumlah proyek baru di berbagai segmen usaha.",
+   "Materi tersebut juga memuat kinerja keuangan Perseroan. Pendapatan per 30 September 2026 tercatat Rp26,39 miliar, turun 33,70 persen dibandingkan realisasi sepanjang tahun 2025 yang sebesar Rp39,81 miliar. Laba bruto turun 32,27 persen menjadi Rp4,61 miliar, sementara rugi bersih tercatat Rp7,30 miliar per September 2026, turun 38,28 persen dari rugi Rp11,83 miliar sepanjang 2025. Di sisi neraca, total aset relatif stabil di Rp169,65 miliar, tetapi total liabilitas naik 19,74 persen menjadi Rp39,02 miliar sementara total ekuitas turun 5,29 persen menjadi Rp130,63 miliar.",
+   "Susunan direksi Perseroan terdiri dari Mohamad Raviali sebagai Direktur Utama, Satrijo Heru Broho sebagai Direktur Keuangan, dan Lie Kurniawan sebagai Direktur Pengembangan Usaha. Dewan komisaris diisi oleh Wiwik Robiatul Adawiyah sebagai Komisaris Utama, Jaenal Effendi sebagai Komisaris, dan Dedy Handoko sebagai Komisaris Independen. Komposisi pemegang saham dalam materi ini menunjukkan Mohamad Reza Pahlevi menguasai 54,56 persen saham, disusul Wiwik Robiatul Adawiyah 9,57 persen, Ni Ketut Mariani 9,05 persen, Niazie Gani 6,82 persen, dan sisanya 20 persen dimiliki publik.",
+   "Pada 2026, Perseroan mengerjakan sejumlah proyek, antara lain Perumahan Green Kemiling di Lampung, Cluster The Spring di Tangerang, Socia Garden di Karawang, pembangunan jalan dan saluran di Palembang, serta proyek Kampung Nelayan Merah Putih di Kabupaten Mesuji, Ogan Komering Ilir, dan Musi Rawas."
+  ],
+  "fotoAdegan": "Construction workers laying bricks for a row of small houses at a suburban housing development site, piles of sand, midday light",
+  "takeaway": "Materi ini condong negatif bagi fundamental Manggung Polahraya, karena pendapatan turun tajam sementara utang bertambah dan modal pemegang saham justru menyusut, walau rugi bersihnya mengecil dibanding periode sebelumnya. Yang tersentuh di sini adalah ekuitas, yaitu selisih antara aset dan utang yang jadi milik pemegang saham, serta total liabilitas, yaitu seluruh utang yang harus dibayar perusahaan; ekuitas MANG turun 5,29 persen menjadi Rp130,63 miliar sementara utangnya naik 19,74 persen, pola yang membuat perusahaan makin bergantung pada utang untuk membiayai usahanya. Perlu dicatat pula bahwa perbandingan ini tidak sepenuhnya setara karena angka 2026 baru mencakup sembilan bulan sedangkan angka 2025 mencakup setahun penuh. Yang perlu dipantau berikutnya adalah apakah target pendapatan Rp60 miliar untuk 2026 bisa tercapai, mengingat realisasi sembilan bulan baru Rp26,39 miliar, serta jawaban manajemen dalam sesi tanya jawab Public Expose yang dijadwalkan 16 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] TRGU 16 Desember: Laba Bersih 9M26 Naik 100%",
+  "deck": "TRGU gelar Public Expose Tahunan pada 16 Desember, materinya tunjukkan laba bersih sembilan bulan 2026 melonjak 100% dibanding periode sama tahun lalu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T13:17:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRGU_E003_38f4e1ab-d15f-471a-85fd-916e19022fc3-20261210131714.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRGU",
+  "tags": [
+   "TRGU",
+   "Cerestar Indonesia",
+   "Public Expose",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Cerestar Indonesia Tbk (TRGU) akan menggelar Public Expose Tahunan 2026 secara virtual melalui aplikasi Lark pada Rabu, 16 Desember 2026, pukul 14.00 sampai 15.00 WIB, dipimpin oleh Direktur Utama Indra Irawan. Materi paparan yang disampaikan perseroan ke Bursa Efek Indonesia menunjukkan laba bersih sembilan bulan pertama 2026 (9M26) melonjak 100 persen menjadi Rp40 miliar, dibandingkan Rp20 miliar pada periode yang sama tahun lalu (9M25), ditopang kenaikan penjualan 12 persen menjadi Rp3.048 miliar dari Rp2.726 miliar.",
+   "Materi tersebut juga memuat perbandingan kinerja setahun penuh 2025 dengan 2024. Penjualan perseroan justru turun 26 persen, dari Rp5.179 miliar menjadi Rp3.813 miliar. Namun laba kotor naik 42 persen menjadi Rp229 miliar, EBITDA naik 68 persen menjadi Rp165 miliar, dan laba operasional melonjak 80 persen menjadi Rp231 miliar. Dari sisi neraca, total aset perseroan per akhir 2025 tercatat Rp3.290 miliar, dengan liabilitas Rp966 miliar dan ekuitas Rp2.324 miliar, turun tipis dari Rp2.375 miliar pada 2024.",
+   "TRGU, produsen tepung terigu melalui anak usaha PT Harvestar Flour Mills dan PT Cerestar Flour Mills, juga memiliki lini usaha bahan pakan ternak lewat PT Agristar Grain Industry. Perseroan menyebut perbaikan laba bersih pada 9M26 didorong oleh strategi penjualan yang tepat dan operasional yang semakin efisien. Public Expose Tahunan ini merupakan kewajiban rutin perusahaan tercatat sesuai Peraturan BEI Nomor I-E tentang Kewajiban Penyampaian Informasi."
+  ],
+  "fotoAdegan": "Workers monitoring wheat flour milling machinery inside a large industrial processing plant, dusty light beams",
+  "takeaway": "Kinerja TRGU condong POSITIF: setelah penjualan sepanjang 2025 turun 26 persen dari tahun sebelumnya, perseroan membalikkan arah pada sembilan bulan pertama 2026 dengan penjualan naik 12 persen dan laba bersih melonjak 100 persen, pertanda biaya produksi mulai lebih terkendali. Pos yang perlu dicermati adalah ekuitas, yaitu modal bersih milik pemegang saham setelah dikurangi semua utang, yang justru menyusut tipis dari Rp2.375 miliar menjadi Rp2.324 miliar sepanjang 2025, sementara margin laba bersih perseroan masih tipis di kisaran 1 persen dari penjualan meski membaik dari tahun sebelumnya. Investor perlu menunggu penjelasan lebih rinci dalam sesi Public Expose Tahunan pada Rabu, 16 Desember 2026, untuk melihat apakah pemulihan laba pada kuartal ketiga 2026 bisa berlanjut di kuartal-kuartal berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Public Expose Tahunan TRGU secara virtual via Lark"
+   }
+  ]
  },
  {
   "slug": "bri-peduli-latih-dan-magangkan-disabilitas-di-makassar",
@@ -30813,8 +30982,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-sema-7-desember-online-bahas-kinerja-2027",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SEMA: [Target] Penjualan 2027 Rp1,5 Triliun",
-  "deck": "Materi Public Expose SEMA memuat target penjualan 2027 Rp1,5 triliun dengan margin bersih 8-10 persen, sementara laba bersih semester I 2026 tercatat turun.",
+  "title": "Public Expose SEMA: [Hasil] Target 2027 Tetap Rp1,5-2 Triliun",
+  "deck": "Hasil Public Expose Insidentil SEMA 7 Desember mengonfirmasi target penjualan 2027 Rp1,5-2 triliun, sementara penjualan per September 2026 baru Rp111 miliar dan pendanaan proyek masih diupayakan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "20 November 2026",
   "isoDate": "2026-11-20T13:01:09",
@@ -30824,18 +30993,18 @@ var ARTICLES = [
   "tags": [
    "SEMA",
    "Public Expose",
-   "Target 2027",
-   "Laba Bersih"
+   "Pendanaan Proyek",
+   "Data Center"
   ],
   "body": [
-   "PT Semacom Integrated Tbk (SEMA) merilis materi Public Expose Insidentil pada 2 Desember 2026, lima hari sebelum acara berlangsung pada 7 Desember 2026. Materi itu memuat target manajemen untuk tahun 2027: penjualan Rp1,5 triliun dengan target margin laba bersih 8-10 persen, yang menurut perhitungan manajemen setara laba bersih indikatif Rp120 miliar hingga Rp150 miliar. Manajemen menegaskan angka-angka ini adalah target dan estimasi yang bisa berubah, bukan kepastian, karena bergantung pada perkembangan proyek, pendanaan, biaya, dan waktu pengakuan pendapatan.",
-   "Di sisi pendanaan, perseroan sudah menerima uang muka untuk sebagian proyek 2027, sementara pendanaan dari perbankan Indonesia dan sumber luar negeri masih diupayakan dan ditargetkan rampung pada kuartal I 2027. Manajemen juga memperkirakan penandatanganan nota kesepahaman (MOU) dengan pihak pendana pada pertengahan Desember 2026. Kapasitas produksi perseroan di fasilitas Gunung Sindur, Bogor, saat ini mencapai 300 panel listrik per bulan, setara sekitar 75 persen dari estimasi kapasitas nilai penjualan perseroan terhadap target 2027.",
-   "Materi ini juga membuka data kinerja historis: penjualan tahun buku 2025 tercatat Rp168,3 miliar, tumbuh sekitar 55 persen dibanding tahun sebelumnya, dan penjualan semester I 2026 Rp86,5 miliar, tumbuh sekitar 32 persen. Namun laba bersih semester I 2026 hanya Rp1,9 miliar, menurun dibanding semester I 2025. Manajemen menyebut prioritas ke depan adalah menjaga kualitas laba dan arus kas, bukan sekadar mengejar pertumbuhan penjualan. Proyek-proyek yang mendasari target 2027 disebut dengan nama samaran 'Proyek Data Center Swasta' karena identitas pelanggan dan rincian kontrak dilindungi perjanjian kerahasiaan (NDA).",
-   "Soal pembatasan ekspor chip NVIDIA yang belakangan ramai dibahas terkait pembangunan data center secara global, manajemen SEMA menilai kebijakan itu tidak mengubah potensi kinerja perseroan pada 2027, dengan alasan keterlibatan produsen teknologi besar sebagai pemilik proyek dinilai memperkuat keyakinan atas kesinambungan proyek dalam jangka panjang.",
-   "Public Expose Insidentil ini sendiri akan berlangsung secara daring pada Senin, 7 Desember 2026, pukul 10.00 hingga 12.00 WIB, seperti sudah diumumkan perseroan pada 20 November 2026. Manajemen yang dijadwalkan hadir adalah Direktur Utama Rudi Hartono Intan, Direktur Riany Sandra Widjaja, dan Sekretaris Perusahaan Dian Tresnawati."
+   "PT Semacom Integrated Tbk (SEMA) melaporkan hasil Public Expose Insidentil yang digelar secara daring pada Senin, 7 Desember 2026, dengan 21 peserta dari kalangan analis, investor, media, dan masyarakat umum. Dalam sesi tanya jawab, manajemen mengonfirmasi bahwa penjualan perseroan dari Januari hingga September 2026 baru mencapai Rp111 miliar, jauh di bawah target penjualan 2027 sebesar Rp1,5 triliun yang sebelumnya diumumkan dalam materi Public Expose pada 2 Desember 2026.",
+   "Manajemen tetap mempertahankan target penjualan 2027 Rp1,5 triliun dengan target margin laba bersih 8 hingga 10 persen, setara laba bersih indikatif Rp120 miliar hingga Rp150 miliar. Materi presentasi juga membuka data baru bahwa kapasitas produksi perseroan, dengan fasilitas 7.200 meter persegi di Gunung Sindur, Bogor, dan kandungan komponen dalam negeri (TKDN) sekitar 47 persen, setara nilai penjualan hingga Rp2 triliun, sekitar Rp500 miliar di atas target 2027. Saat menjawab pertanyaan media soal target yang disebut agresif, manajemen menyebut rentang Rp1,5 triliun sampai Rp2 triliun sebagai angka yang mereka yakini bisa tercapai berdasarkan kontrak yang sudah mereka pegang, namun tetap menegaskan ini adalah target dan estimasi yang bisa berubah.",
+   "Soal pendanaan, manajemen menyebut uang muka untuk sebagian proyek 2027 sudah diterima, sementara pendanaan dari perbankan Indonesia dan sumber luar negeri masih diupayakan dengan estimasi rampung pada kuartal I 2027, termasuk penandatanganan nota kesepahaman dengan pihak pendana yang diperkirakan pada pertengahan Desember 2026. Manajemen menyebut risiko utama yang bisa menghambat target 2027 adalah ketersediaan material atau komponen, dan mengatakan sudah punya jadwal kerja untuk mengantisipasinya. Soal risiko pelemahan rupiah, manajemen mengklaim dampaknya minim karena sebagian besar produk dibeli dari prinsipal yang berbasis di Indonesia sehingga transaksi dilakukan dalam rupiah.",
+   "Dalam sesi tanya jawab, manajemen mengatakan belum memutuskan soal pembagian dividen untuk tahun 2027, dan belum bisa mengungkap rencana aksi korporasi untuk tahun depan karena masih terikat perjanjian kerahasiaan dengan mitra proyek. Manajemen memperkirakan sekitar 70 persen pendapatan perseroan pada 2027 akan berasal dari proyek pusat data (data center), dengan sekitar 10 persen dari proyek sektor pemerintahan terkait panel surya (PLTS). Soal pembatasan ekspor chip NVIDIA, manajemen kembali menegaskan hal itu tidak mengubah potensi kinerja 2027, dengan alasan pemilik proyek yang mereka kerjakan sudah menyatakan tidak terdampak.",
+   "Latar belakang: perseroan merilis materi Public Expose ini pada 2 Desember 2026, lima hari sebelum acara berlangsung, menyusul Keterbukaan Informasi sebelumnya pada 13 November 2026. Data historis yang masih berlaku menunjukkan penjualan tahun buku 2025 tercatat Rp168,3 miliar, tumbuh sekitar 55 persen dibanding tahun sebelumnya, dan penjualan semester I 2026 Rp86,5 miliar, tumbuh sekitar 32 persen, tetapi laba bersih semester I 2026 hanya Rp1,9 miliar, menurun dibanding semester I 2025. Manajemen yang hadir dalam acara ini adalah Direktur Utama Rudi Hartono Intan, Direktur Riany Sandra Widjaja, dan Sekretaris Perusahaan Dian Tresnawati."
   ],
   "fotoAdegan": "A person taking notes while joining a video conference call on a laptop at a home desk, soft morning light",
-  "takeaway": "Paparan ini netral bagi SEMA: target penjualan Rp1,5 triliun untuk 2027, hampir sembilan kali lipat penjualan 2025 yang Rp168,3 miliar, memang ambisius, tetapi manajemen sendiri menyebutnya target dan estimasi yang bisa berubah, dan laba bersih semester I 2026 justru menurun meski penjualan naik 32 persen, jadi belum ada bukti kuat bahwa pertumbuhan penjualan ini akan terjemahkan ke laba. Pos kinerja yang tersentuh di sini adalah margin, yaitu seberapa besar laba yang tersisa dari setiap rupiah penjualan setelah dikurangi biaya, karena target margin 8-10 persen itulah yang menentukan apakah laba bersih indikatif Rp120-150 miliar bisa tercapai; arus kas juga relevan karena uang muka proyek yang sudah masuk membantu modal kerja, tapi pendanaan utama dari bank dan sumber luar negeri masih belum pasti. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose itu sendiri pada 7 Desember 2026, saat investor bisa bertanya langsung soal asumsi di balik target ini, serta rencana penandatanganan MOU pendanaan yang diperkirakan manajemen pada pertengahan Desember 2026 dan kepastian pendanaan proyek yang ditargetkan rampung kuartal I 2027.",
+  "takeaway": "Hasil Public Expose ini netral bagi SEMA: manajemen mempertahankan target 2027 dan menjawab pertanyaan publik secara terbuka, tetapi tidak ada kontrak baru, kepastian pendanaan, atau bukti konkret yang diumumkan, sementara penjualan sembilan bulan pertama 2026 yang baru Rp111 miliar menunjukkan jarak yang masih sangat jauh dari target Rp1,5 triliun untuk tahun depan. Pos kinerja yang paling relevan dipantau adalah margin, yaitu persentase laba yang tersisa dari setiap rupiah penjualan setelah dikurangi biaya, karena manajemen hanya menjelaskan kenaikan margin dari sekitar 2 persen menjadi 8-10 persen secara umum tanpa merinci kontrak yang mendasarinya, dan arus kas, karena uang muka proyek yang sudah masuk menopang modal kerja sementara dana dari perbankan dan sumber luar negeri belum pasti cair. Yang perlu dipantau selanjutnya adalah penandatanganan nota kesepahaman pendanaan yang diperkirakan manajemen pada pertengahan Desember 2026, serta kepastian pendanaan proyek yang ditargetkan rampung pada kuartal I 2027, karena keduanya akan menentukan apakah target penjualan Rp1,5 triliun hingga Rp2 triliun itu punya fondasi pendanaan yang nyata.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Insidentil",
@@ -30851,9 +31020,15 @@ var ARTICLES = [
     "ringkas": "SEMA merilis materi Public Expose: target penjualan 2027 Rp1,5 triliun, margin 8-10 persen, namun laba bersih semester I 2026 turun.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SEMA_E003_65db0b4c-fa64-45b1-8c49-607315976b45-20261202152720.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Insidentil"
+   },
+   {
+    "tanggal": "2026-12-10T13:50:05",
+    "ringkas": "Hasil Public Expose SEMA 7 Desember: penjualan Januari-September 2026 baru Rp111 miliar, manajemen pertahankan target 2027 Rp1,5-2 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SEMA_E003_285d2f1d-88b0-4955-b5af-e67c5f92013b-20261210135007.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Insidentil"
    }
   ],
-  "diperbarui": "2026-12-02T15:27:18"
+  "diperbarui": "2026-12-10T13:50:05"
  },
  {
   "slug": "dividen-interim-bfin-rp35-per-saham-cair-17-desember-2026",
@@ -36350,8 +36525,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mbma-8-desember-private-placement-10-8-miliar-saham",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MBMA 8 Desember: [Private Placement] 10,8 Miliar Saham",
-  "deck": "MBMA gelar RUPS Independen 8 Desember 2026 untuk minta restu private placement hingga 10,8 miliar saham, setara 10 persen modal disetor, tanpa hak memesan efek lebih dulu.",
+  "title": "RUPSLB MBMA 8 Desember: [Private Placement] 10,8 Miliar Saham Lolos",
+  "deck": "RUPS Independen MBMA menyetujui rencana private placement hingga 10,8 miliar saham (PMTHMETD II) pada 8 Desember 2026, namun harga pelaksanaan dan pihak penyerap saham baru belum diumumkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 November 2026",
   "isoDate": "2026-11-16T20:57:01",
@@ -36362,32 +36537,34 @@ var ARTICLES = [
    "MBMA",
    "RUPSLB",
    "Private Placement",
-   "PMTHMETD"
+   "PMTHMETD II"
   ],
   "body": [
-   "PT Merdeka Battery Materials Tbk (MBMA) mengundang pemegang saham untuk menghadiri Rapat Umum Pemegang Saham (RUPS) Independen pada Selasa, 8 Desember 2026, pukul 14.00 WIB. Rapat digelar secara elektronik melalui sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia (KSEI). Yang berhak hadir dan memberi suara adalah pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham per 13 November 2026, tanggal pencatatan yang menjadi batas kepesertaan rapat.",
-   "Agenda tunggal rapat ini adalah meminta persetujuan Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu II (PMTHMETD II), yaitu rencana MBMA menerbitkan saham baru sebanyak-banyaknya 10.799.541.990 lembar atau maksimal 10 persen dari total saham yang telah ditempatkan dan disetor penuh, dengan nilai nominal Rp100 per saham, tanpa menawarkan hak beli lebih dulu kepada pemegang saham lama. Karena agenda ini berpotensi mengubah Pasal 4 ayat (2) Anggaran Dasar soal besaran modal disetor, persetujuannya harus datang dari Pemegang Saham Independen, yaitu pemegang saham yang bukan anggota direksi, komisaris, pemegang saham utama, pengendali, atau afiliasi dari pihak-pihak tersebut. Dokumen pemanggilan ini belum mencantumkan harga pelaksanaan saham baru maupun pihak yang akan menyerapnya.",
-   "Pemegang saham yang berhalangan hadir dapat memberi kuasa secara elektronik lewat eASY.KSEI paling lambat satu hari kerja sebelum rapat, atau menggunakan surat kuasa konvensional yang harus diterima Perseroan atau PT Datindo Entrycom selaku biro administrasi efek paling lambat 2 Desember 2026 pukul 15.00 WIB. Pemanggilan ini merupakan tindak lanjut dari pengumuman rencana RUPS yang telah dipublikasikan MBMA pada 30 Oktober 2026."
+   "Rapat Umum Pemegang Saham Independen PT Merdeka Battery Materials Tbk (MBMA) menyetujui rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu II (PMTHMETD II) pada rapat yang digelar 8 Desember 2026. Persetujuan ini memberi MBMA izin menerbitkan saham baru sebanyak-banyaknya 10.799.541.990 lembar, atau maksimal 10 persen dari total saham disetor perseroan, tanpa menawarkan hak beli lebih dulu kepada pemegang saham lama.",
+   "Rapat yang berlangsung secara elektronik lewat platform eASY.KSEI ini dihadiri pemegang saham yang mewakili 19.481.707.048 saham, atau 56,95 persen dari seluruh saham dengan hak suara sah milik Pemegang Saham Independen. Dari jumlah itu, 19.164.155.048 saham (56,02 persen) menyatakan setuju, 417.300 saham (0,001 persen) menolak, dan 317.134.700 saham (0,93 persen) abstain. Karena suara abstain dihitung ikut mayoritas, total dukungan mencapai 19.481.289.748 saham atau 56,95 persen.",
+   "Pemanggilan rapat yang terbit akhir Oktober dan November lalu belum mencantumkan harga pelaksanaan saham baru maupun pihak yang akan menyerapnya, dan ringkasan risalah hasil RUPS ini juga belum mengungkap keduanya. Berdasarkan keputusan RUPS, kewenangan menentukan harga pelaksanaan dan pihak penyerap saham baru diserahkan kepada Direksi dengan persetujuan Dewan Komisaris, sementara kepastian jumlah saham yang akhirnya diterbitkan juga baru ditetapkan Dewan Komisaris setelah proses itu rampung. Seluruh anggota Direksi hadir dalam rapat, sementara seluruh anggota Dewan Komisaris tidak hadir.",
+   "Dengan persetujuan ini, keputusan RUPS juga mengubah Pasal 4 ayat (2) Anggaran Dasar soal besaran modal disetor perseroan, dan penerbitan saham baru dapat dilakukan sekaligus atau bertahap sesuai ketentuan pasar modal yang berlaku."
   ],
   "fotoAdegan": "Workers inspecting stacked nickel ore stockpiles at an open-pit mining site under an overcast tropical sky.",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama: MBMA meminta restu menerbitkan saham baru hingga 10 persen dari modal disetor tanpa hak memesan efek terlebih dahulu, sementara pemanggilan ini tidak merinci harga pelaksanaan, pihak penyerap saham, atau untuk apa dananya dipakai. Penambahan saham sebesar itu menambah jumlah saham beredar, sehingga laba per saham, yakni bagian laba bersih yang menjadi hak tiap lembar saham, berpotensi terdilusi, dan proporsi hak suara pemegang saham yang tidak ikut ambil bagian akan otomatis mengecil. Yang perlu dipantau adalah hasil pemungutan suara pada RUPS Independen 8 Desember 2026, serta keterbukaan informasi lanjutan yang semestinya mengungkap harga dan pihak pembeli saham baru begitu rencana ini disetujui.",
+  "takeaway": "Laporan ini tetap condong negatif bagi pemegang saham lama: RUPS Independen resmi meloloskan rencana penerbitan saham baru hingga 10 persen dari modal disetor, tetapi harga pelaksanaan dan pihak yang akan menyerap saham itu masih belum diumumkan bahkan setelah persetujuan didapat. Yang tersentuh adalah jumlah saham beredar yang akan bertambah hingga 10 persen, sehingga laba per saham, yakni bagian laba bersih yang menjadi hak tiap lembar saham, berpotensi terdilusi, dan proporsi hak suara pemegang saham yang tidak menambah kepemilikan otomatis mengecil. Di sisi lain, dukungan pemegang saham independen yang hadir sangat kuat, sekitar 98 persen dari suara yang masuk menyatakan setuju, menunjukkan minoritas yang berpartisipasi tidak keberatan dengan rencana ini. Yang perlu dipantau berikutnya adalah pengumuman harga pelaksanaan dan pihak penyerap saham baru dari Direksi dan Dewan Komisaris, karena baru dari situ dampak dilusi riil terhadap kepemilikan pemegang saham bisa dihitung.",
   "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Independen",
   "jadwal": [
    {
-    "tanggal": "2026-11-13",
-    "acara": "Recording date pemegang saham berhak hadir RUPS"
-   },
-   {
-    "tanggal": "2026-12-02",
-    "acara": "Batas penyerahan surat kuasa konvensional pukul 15.00 WIB"
-   },
-   {
     "tanggal": "2026-12-08",
-    "acara": "RUPS Independen bahas persetujuan PMTHMETD II"
+    "acara": "RUPS Independen menyetujui PMTHMETD II"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T15:25:11",
+    "ringkas": "RUPS Independen MBMA menyetujui private placement hingga 10,8 miliar saham pada 8 Desember 2026, tanpa mengumumkan harga atau pembeli.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MBMA_E013_f77d27f8-d9ce-4f28-aae3-3fbb87f3ca2f-20261210152514.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-10T15:25:11"
  },
  {
   "slug": "pemerintah-ajukan-revisi-uu-kadin-ke-dpr-perkuat-satu-wadah-usaha",
@@ -37245,8 +37422,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-srsn-8-desember-pergantian-direksi-dan-ubah-anggaran-dasar",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SRSN 8 Desember: [Direksi] Sharad Ugrankar Resmi Mundur",
-  "deck": "Dokumen bahan RUPSLB SRSN ungkap nama direktur independen yang mundur: Sharad Ganesh Ugrankar, efektif 30 September 2026. RUPSLB tetap 8 Desember.",
+  "title": "RUPSLB SRSN 8 Desember: [Disetujui] Sharad Ugrankar Resmi Mundur",
+  "deck": "RUPSLB SRSN resmi menyetujui pengunduran diri Direktur Sharad Ganesh Ugrankar, 8 Desember 2026. Direksi kini lima orang tanpa pengganti; revisi anggaran dasar KBLI 2025 juga disahkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 November 2026",
   "isoDate": "2026-11-16T14:42:23",
@@ -37260,13 +37437,13 @@ var ARTICLES = [
    "Direksi"
   ],
   "body": [
-   "Materi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Indo Acidatama Tbk (SRSN) yang beredar menyebut nama direktur yang mengundurkan diri: Sharad Ganesh Ugrankar, yang menjabat Direktur Independen, berhenti efektif 30 September 2026. Sebelumnya perseroan hanya menyebut adanya pengunduran diri tanpa nama.",
-   "RUPSLB tetap dijadwalkan Selasa, 8 Desember 2026 pukul 14.00 WIB di Vienna Room, Lantai 7 Albergo Tower, The Bellezza Suites, Jalan Soepeno Nomor 34, Permata Hijau, Jakarta Selatan. Agenda pertama adalah persetujuan pergantian direksi menyusul pengunduran diri Sharad Ganesh Ugrankar, sesuai Peraturan OJK Nomor 33/POJK.04/2014 yang mewajibkan setiap pergantian direksi mendapat persetujuan RUPS. Dokumen belum menyebutkan nama calon pengganti.",
-   "Agenda kedua tetap persetujuan perubahan Pasal 3 Anggaran Dasar perseroan soal maksud, tujuan, dan kegiatan usaha, disesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025). Perseroan menegaskan penyesuaian ini tidak mengubah kegiatan usaha yang sudah berjalan.",
-   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per 13 November 2026 pukul 16.00 WIB. Rapat digelar elektronik melalui eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dan pemegang saham dapat memberi kuasa elektronik sejak pemanggilan hingga 7 Desember 2026 pukul 12.00 WIB. Direksi, komisaris, dan karyawan perseroan dilarang menjadi kuasa dalam mekanisme elektronik, meski bisa menjadi kuasa non-elektronik dengan suara tidak dihitung."
+   "RUPSLB Indo Acidatama Tbk (SRSN) yang digelar Selasa, 8 Desember 2026, resmi menyetujui pengunduran diri Sharad Ganesh Ugrankar dari jabatan Direktur, berlaku sejak rapat ditutup. Rapat dihadiri pemegang saham yang mewakili 4.177.035.276 saham, atau 69,39 persen dari total saham dengan hak suara. Keputusan ini disetujui hampir bulat, dengan 4.177.035.076 saham setuju, dan hanya 100 saham menyatakan tidak setuju serta 100 saham abstain.",
+   "Dengan keluarnya Ugrankar, susunan Direksi Perseroan kini beranggotakan lima orang tanpa penggantinya: Budhi Moeljono (Presiden Direktur), Mulyadi Utomo Budhi Moeljono (Wakil Presiden Direktur), serta Shelumiel Setijo, Wong Lukas Yoyok Nurcahya, dan Nurdjono Kusumohadi yang masing-masing menjabat Direktur. Susunan Dewan Komisaris tidak berubah: Biantoro Setijo (Presiden Komisaris), Budhi Santoso (Wakil Presiden Komisaris), Budhi Hartono dan Wymbo Widjaksono (Komisaris), serta FS Bahari Nusantara dan Stephanus Junianto (Komisaris Independen).",
+   "Rapat yang sama juga menyetujui perubahan Pasal 3 Anggaran Dasar Perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025), tanpa mengubah kegiatan usaha yang sudah berjalan. Perseroan menegaskan perubahan ini tidak tergolong transaksi material menurut POJK Nomor 17/POJK.04/2020, sehingga tidak memerlukan proses persetujuan tambahan di luar RUPS.",
+   "Rencana pergantian direksi ini pertama kali diumumkan lewat materi RUPSLB pada pertengahan November, yang saat itu menyebut Ugrankar mengundurkan diri efektif 30 September 2026. Risalah RUPS kini menyatakan pengunduran diri itu baru resmi berlaku sejak Rapat ditutup pada 8 Desember 2026, sehingga tanggal itulah yang menjadi acuan efektif menurut keputusan RUPS yang sah."
   ],
   "fotoAdegan": "Workers inspecting stainless steel distillation tanks at a chemical processing plant in Central Java, morning light",
-  "takeaway": "Laporan ini netral bagi Indo Acidatama: terungkapnya nama direktur independen yang mundur, Sharad Ganesh Ugrankar, hanya melengkapi informasi tata kelola, bukan sinyal soal kinerja keuangan perseroan. Yang tersentuh adalah susunan direksi dan independensi dewan, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga pelaku pasar biasanya menunggu siapa pengganti dan apakah ada pergeseran arah strategi di baliknya. Perlu dipantau hasil RUPSLB pada 8 Desember 2026, termasuk nama direktur pengganti yang disetujui dan apakah revisi anggaran dasar disahkan, serta batas akhir pemberian kuasa elektronik pada 7 Desember 2026 pukul 12.00 WIB.",
+  "takeaway": "Hasil RUPSLB ini netral bagi Indo Acidatama: pengunduran diri Sharad Ganesh Ugrankar dan revisi anggaran dasar disetujui hampir bulat, sebagaimana lazimnya keputusan administratif yang sudah bisa diperkirakan sejak materi rapat beredar sebulan lalu. Yang tersentuh adalah susunan direksi, yang kini berkurang menjadi lima orang tanpa pengganti, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga tidak ada dampak langsung ke kinerja finansial perseroan. Independensi dewan juga tidak tergerus karena posisi dua komisaris independen, FS Bahari Nusantara dan Stephanus Junianto, tidak berubah. Yang perlu dipantau berikutnya adalah apakah Perseroan akan mengangkat direktur baru untuk mengisi kekosongan itu, serta proses pendaftaran perubahan Pasal 3 Anggaran Dasar ke Kementerian Hukum yang kini sudah dikuasakan kepada Direksi.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
@@ -37281,7 +37458,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-08",
-    "acara": "Pelaksanaan RUPSLB SRSN"
+    "acara": "Pelaksanaan RUPSLB SRSN, pengunduran diri direktur disahkan"
    }
   ],
   "pembaruan": [
@@ -37290,9 +37467,15 @@ var ARTICLES = [
     "ringkas": "Dokumen baru mengungkap nama direktur independen yang mundur: Sharad Ganesh Ugrankar, efektif 30 September 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_SRSN_E002_3650a990-663f-4134-bdde-4726036fb972-20261124154316.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-10T14:29:51",
+    "ringkas": "RUPS menyetujui pengunduran diri Direktur Sharad Ganesh Ugrankar dan revisi anggaran dasar KBLI 2025, direksi kini lima orang tanpa pengganti.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SRSN_E013_b29c632b-ff74-4858-89b2-6923ab032d50-20261210142953.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T15:43:14"
+  "diperbarui": "2026-12-10T14:29:51"
  },
  {
   "slug": "rupslb-trin-8-desember-pergantian-susunan-direksi-komisaris",
@@ -70309,8 +70492,8 @@ var ARTICLES = [
  {
   "slug": "gmfi-gelar-rupslb-bahas-rights-issue-22-miliar-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB GMFI Diundur ke 8 Desember: [Rights Issue] 22 Miliar Saham",
-  "deck": "GMFI mengubah jadwal RUPSLB rencana rights issue 22,03 miliar saham dari 19 November menjadi 8 Desember 2026, dengan daftar pemegang saham yang berhak hadir juga diperbarui ke 13 November 2026.",
+  "title": "RUPSLB GMFI 8 Desember: Rights Issue 22 Miliar Saham [Disetujui]",
+  "deck": "RUPSLB GMFI pada 8 Desember 2026 menyetujui rencana penerbitan sebanyak-banyaknya 22,03 miliar saham baru lewat rights issue, dengan dukungan 99,99 persen suara yang hadir.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Oktober 2026",
   "isoDate": "2026-10-28T15:33:58",
@@ -70319,18 +70502,17 @@ var ARTICLES = [
   "emiten": "GMFI",
   "tags": [
    "GMFI",
+   "rights issue",
    "RUPSLB",
-   "Rights Issue",
    "PMHMETD"
   ],
   "body": [
-   "PT Garuda Maintenance Facility Aero Asia Tbk (GMFI) mengundurkan jadwal Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dari semula Kamis, 19 November 2026, menjadi Selasa, 8 Desember 2026, pukul 10.00 sampai 12.00 WIB. Lokasi rapat tetap di Ruang Auditorium Gedung Manajemen Garuda, Area Perkantoran Bandar Udara Soekarno-Hatta, Tangerang, dan tetap bisa diikuti secara elektronik lewat platform eASY.KSEI. Perubahan ini disampaikan lewat ralat pemanggilan rapat pada 16 November 2026. Agenda rapat tidak berubah, yaitu satu-satunya mata acara berupa persetujuan rencana penambahan modal dengan hak memesan efek terlebih dahulu atau rights issue, sebanyak-banyaknya 22.029.751.488 saham baru Seri B dengan nilai nominal Rp19 per saham.",
-   "Bersamaan dengan pengunduran jadwal ini, GMFI juga memperbarui tanggal pencatatan pemegang saham yang berhak hadir, yang dikenal sebagai recording date, menjadi Jumat, 13 November 2026 pukul 16.00 WIB, menggantikan tanggal sebelumnya 27 Oktober 2026. Batas akhir pemberian atau pencabutan kuasa secara elektronik lewat e-Proxy di eASY.KSEI mundur menjadi Senin, 7 Desember 2026 pukul 12.00 WIB. Sementara itu, surat kuasa asli bagi pemegang saham dengan saham dalam bentuk warkat yang ingin diwakili secara fisik wajib diterima Biro Administrasi Efek, PT Datindo Entrycom, di Jalan Hayam Wuruk Nomor 28, Jakarta, paling lambat Kamis, 3 Desember 2026 pukul 16.15 WIB.",
-   "Rencana rights issue ini bertujuan memenuhi ketentuan jumlah saham beredar publik atau free float sesuai Peraturan Bursa Efek Indonesia Nomor I-A poin V.1.1, sekaligus memperkuat struktur permodalan perseroan untuk mendukung pengembangan usaha dan kebutuhan operasional secara berkelanjutan. Saham baru yang akan diterbitkan memiliki hak yang sama dan sederajat dengan seluruh saham lama GMFI yang telah ditempatkan dan disetor penuh.",
-   "Sesuai Anggaran Dasar perseroan, RUPSLB baru bisa mengambil keputusan yang sah jika dihadiri oleh pemegang saham atau kuasanya yang mewakili lebih dari separuh total saham dengan hak suara."
+   "PT Garuda Maintenance Facility Aero Asia Tbk (GMFI) resmi mengantongi restu pemegang saham untuk menerbitkan saham baru lewat skema rights issue. Dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Selasa, 8 Desember 2026, di Gedung Manajemen Garuda, Tangerang, pemegang saham menyetujui rencana penambahan modal dengan hak memesan efek terlebih dahulu sebanyak-banyaknya 22.029.751.488 saham Seri B bernilai nominal Rp19 per saham. Rapat yang dihadiri pemegang saham mewakili 116.727.560.580 saham, atau 93,51 persen dari seluruh saham berhak suara, menyetujui agenda tersebut dengan 99,9999977 persen suara setuju, tanpa suara menolak, dan hanya 0,0000023 persen suara abstain.",
+   "Persetujuan ini menuntaskan proses yang sempat tertunda. GMFI sebelumnya menjadwalkan RUPSLB pada 19 November 2026, lalu mengundurkannya ke 8 Desember 2026 lewat ralat pemanggilan rapat yang terbit 16 November 2026, bersamaan dengan pembaruan tanggal pencatatan pemegang saham berhak hadir menjadi 13 November 2026. Rencana rights issue ini bertujuan memenuhi ketentuan jumlah saham beredar publik atau free float sesuai Peraturan Bursa Efek Indonesia Nomor I-A poin V.1.1, sekaligus memperkuat struktur permodalan perseroan untuk mendukung pengembangan usaha dan kebutuhan operasional perseroan secara berkelanjutan.",
+   "Dalam RUPSLB ini, pemegang saham juga memberi kuasa kepada Dewan Komisaris dan Direksi untuk mengurus seluruh teknis pelaksanaan rights issue, termasuk menetapkan jumlah final saham yang diterbitkan, harga pelaksanaan Hak Memesan Efek Terlebih Dahulu (HMETD), rasio pembagian hak bagi pemegang saham lama, penggunaan dana hasil rights issue, serta jadwal pelaksanaannya. Angka-angka krusial itu, yakni harga dan rasio, belum diumumkan dalam dokumen ini dan baru akan ditentukan kemudian oleh manajemen perseroan."
   ],
   "fotoAdegan": "Aircraft maintenance technicians in coveralls working beneath a wide-body jet inside a large hangar, daylight streaming through open hangar doors",
-  "takeaway": "Pengunduran jadwal ini sendiri netral bagi fundamental GMF, karena hanya menggeser waktu rapat dan memperbarui pencatatan pemegang saham yang berhak hadir, tanpa mengubah substansi rencana rights issue yang akan dibahas. Pos yang tetap perlu diperhatikan adalah jumlah saham beredar dan laba per saham, yaitu laba perusahaan dibagi jumlah saham beredar, karena penerbitan hingga 22,03 miliar saham baru berpotensi mendilusi pemegang saham lama yang tidak ikut menyerap haknya, sementara ekuitas perseroan, yaitu modal bersih milik pemegang saham, berpotensi membesar dari dana segar yang masuk. Yang perlu dipantau berikutnya adalah hasil keputusan RUPSLB pada 8 Desember 2026, termasuk apakah rencana rights issue disetujui dan kapan harga pelaksanaan serta rasionya diumumkan, karena itu yang akan menentukan besaran dilusi sesungguhnya bagi pemegang saham lama.",
+  "takeaway": "Persetujuan RUPSLB ini bersifat netral bagi fundamental GMF, karena hasilnya sudah bisa diperkirakan sejak awal lewat dukungan pemegang saham mayoritas yang hampir mutlak, dan belum ada angka harga atau rasio pelaksanaan yang mengubah hitungan dilusi bagi investor. Pos yang tetap perlu dicermati adalah jumlah saham beredar dan laba per saham, yaitu laba perusahaan dibagi jumlah sahamnya, karena penerbitan hingga 22,03 miliar saham baru Seri B akan menambah jumlah saham beredar secara signifikan dan bisa menekan laba per saham bagi pemegang saham yang tidak menyerap haknya, sementara ekuitas, yaitu modal bersih milik pemegang saham, berpotensi membesar dari dana segar yang masuk. Yang perlu dipantau berikutnya adalah pengumuman harga pelaksanaan HMETD dan rasio pembagiannya oleh Direksi dan Dewan Komisaris, karena dokumen ini belum mencantumkan tanggal pastinya, sehingga besaran dilusi sesungguhnya baru bisa dihitung setelah angka itu terbit.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -70338,9 +70520,15 @@ var ARTICLES = [
     "ringkas": "GMFI mengundur RUPSLB rights issue dari 19 November ke 8 Desember 2026, dengan pencatatan pemegang saham diperbarui ke 13 November 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/99e9430f6f_7a10e849b8.pdf",
     "judulIdx": "Perubahan Jadwal Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-10T13:16:14",
+    "ringkas": "RUPSLB GMFI 8 Desember menyetujui rencana rights issue hingga 22,03 miliar saham Seri B dengan dukungan 99,99 persen suara yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GMFI_E013_0e5cb592-1350-4ade-8d2b-e1a53714af66-20261210131616.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-16T15:26:11",
+  "diperbarui": "2026-12-10T13:16:14",
   "jadwal": [
    {
     "tanggal": "2026-11-13",

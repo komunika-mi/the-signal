@@ -4,6 +4,38 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "9AMH3Iea0FU",
+  "title": "Indonesia Raih Komitmen Investasi US$285 Miliar dalam 3 Minggu",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menyatakan Indonesia mengumpulkan komitmen investasi senilai US$285 miliar, setara sekitar Rp5.240 triliun, hanya dalam tiga pekan terakhir.",
+  "takeaway": "Angka komitmen investasi sebesar ini menjadi indikator penting kepercayaan investor terhadap arah kebijakan ekonomi pemerintah saat ini."
+ },
+ {
+  "id": "PA2Hf65Dm0w",
+  "title": "Program Swasembada Pangan, Ratusan Petani Terima Pompa Air BBG",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Ratusan kelompok tani di Kabupaten Kuningan, Jawa Barat menerima pompa air berbahan bakar gas sebagai bagian konversi BBM ke BBG dalam program swasembada pangan.",
+  "takeaway": "Konversi bahan bakar pada alat pertanian ini berpotensi menekan biaya produksi petani dan mendukung target swasembada pangan nasional."
+ },
+ {
+  "id": "UWTgDamsnsE",
+  "title": "BPH Migas Komitmen Jaga Ketahanan Energi Nasional",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "BPH Migas memperkuat sinergi dengan para pemangku kepentingan di sektor hilir minyak dan gas bumi untuk menjaga pasokan serta distribusi energi nasional.",
+  "takeaway": "Kelancaran pasokan dan distribusi BBM serta gas menyangkut langsung stabilitas harga energi yang dirasakan dunia usaha dan masyarakat."
+ },
+ {
+  "id": "HfN62Lu2DCE",
+  "title": "Penghargaan Perempuan Berdaya 2026 Dorong Kemandirian Ekonomi",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Yayasan Indonesia Setara mendampingi lebih dari 1.000 perempuan melalui program inkubasi Perempuan Berdaya sepanjang 2026 untuk memperkuat kemandirian ekonomi mereka.",
+  "takeaway": "Program pemberdayaan ekonomi perempuan seperti ini relevan sebagai indikator perluasan partisipasi perempuan dalam kegiatan usaha skala kecil."
+ },
+ {
   "id": "udUOTg1UjMc",
   "title": "GAPASDAP Gelar Musyawarah Nasional Ke-10",
   "category": "Industri",
@@ -450,37 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Harga pangan di Iran naik lebih dari 100 persen dan membebani kehidupan masyarakat hingga memicu ancaman kekurangan gizi, seiring melemahnya nilai tukar rial dan inflasi yang terus meningkat.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menunjukkan bagaimana depresiasi mata uang dan inflasi tinggi bisa berdampak langsung pada ketahanan pangan sebuah negara."
- },
- {
-  "id": "1LlOyuhNbyo",
-  "title": "Platform Ojek Online Lokal Tanpa Potongan Komisi Per-Perjalanan",
-  "category": "Bisnis",
-  "program": "Kabar Merah Putih",
-  "summary": "Sebuah platform ojek online lokal disebut tidak mengenakan potongan komisi per perjalanan kepada pengemudi, berbeda dari model bisnis platform ride-hailing pada umumnya.",
-  "takeaway": "Isu potongan komisi menjadi perhatian dalam ekonomi digital karena menyangkut langsung pendapatan dan kesejahteraan pengemudi ojek online."
- },
- {
-  "id": "OR_KpgXomlk",
-  "title": "Sandiaga Uno Jadi Pembicara di Event 1T Summit",
-  "category": "Global",
-  "program": "Kabar Merah Putih",
-  "summary": "Sandiaga Uno menjadi pembicara di 1T Summit 2026 bertema The New Race for Global Capital in Southeast Asia di Ho Chi Minh City, Vietnam, pada 3 Desember 2026.",
-  "takeaway": "Forum ini relevan bagi pembaca ekonomi karena membahas persaingan menarik aliran modal global ke kawasan Asia Tenggara."
- },
- {
-  "id": "oYpknhCj2TQ",
-  "title": "Presiden Prabowo Bidik Investasi US$30 Miliar di New Asia Forum",
-  "category": "Makroekonomi",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menegaskan tekad Indonesia menjadi negara mandiri dengan membidik komitmen investasi hingga US$30 miliar dalam ajang New Asia Forum 2026 di Bali.",
-  "takeaway": "Target investasi sebesar ini layak disimak karena menyangkut arah kebijakan dan daya tarik investasi asing ke Indonesia."
- },
- {
-  "id": "hpjKXJt0who",
-  "title": "Presiden Prabowo Paparkan Progres Koperasi Merah Putih",
-  "category": "UMKM",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto memaparkan perkembangan program Koperasi Desa Merah Putih di New Asia Forum 2026, dengan target 25 ribu koperasi beroperasi pada akhir tahun ini.",
-  "takeaway": "Target jumlah koperasi desa ini menjadi indikator perkembangan ekonomi berbasis UMKM di tingkat desa."
  }
 ];

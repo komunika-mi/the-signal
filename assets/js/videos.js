@@ -2,6 +2,42 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "9AMH3Iea0FU",
+  "title": "Indonesia Raih Komitmen Investasi US$285 Miliar dalam 3 Minggu",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menyatakan Indonesia mengumpulkan komitmen investasi senilai US$285 miliar, setara sekitar Rp5.240 triliun, hanya dalam tiga pekan terakhir.",
+  "takeaway": "Angka komitmen investasi sebesar ini menjadi indikator penting kepercayaan investor terhadap arah kebijakan ekonomi pemerintah saat ini.",
+  "terbit": "2026-12-10T09:15:11+00:00"
+ },
+ {
+  "id": "PA2Hf65Dm0w",
+  "title": "Program Swasembada Pangan, Ratusan Petani Terima Pompa Air BBG",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Ratusan kelompok tani di Kabupaten Kuningan, Jawa Barat menerima pompa air berbahan bakar gas sebagai bagian konversi BBM ke BBG dalam program swasembada pangan.",
+  "takeaway": "Konversi bahan bakar pada alat pertanian ini berpotensi menekan biaya produksi petani dan mendukung target swasembada pangan nasional.",
+  "terbit": "2026-12-10T09:12:00+00:00"
+ },
+ {
+  "id": "UWTgDamsnsE",
+  "title": "BPH Migas Komitmen Jaga Ketahanan Energi Nasional",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "BPH Migas memperkuat sinergi dengan para pemangku kepentingan di sektor hilir minyak dan gas bumi untuk menjaga pasokan serta distribusi energi nasional.",
+  "takeaway": "Kelancaran pasokan dan distribusi BBM serta gas menyangkut langsung stabilitas harga energi yang dirasakan dunia usaha dan masyarakat.",
+  "terbit": "2026-12-10T09:03:47+00:00"
+ },
+ {
+  "id": "HfN62Lu2DCE",
+  "title": "Penghargaan Perempuan Berdaya 2026 Dorong Kemandirian Ekonomi",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Yayasan Indonesia Setara mendampingi lebih dari 1.000 perempuan melalui program inkubasi Perempuan Berdaya sepanjang 2026 untuk memperkuat kemandirian ekonomi mereka.",
+  "takeaway": "Program pemberdayaan ekonomi perempuan seperti ini relevan sebagai indikator perluasan partisipasi perempuan dalam kegiatan usaha skala kecil.",
+  "terbit": "2026-12-10T09:10:20+00:00"
+ },
+ {
   "id": "udUOTg1UjMc",
   "title": "GAPASDAP Gelar Musyawarah Nasional Ke-10",
   "category": "Industri",

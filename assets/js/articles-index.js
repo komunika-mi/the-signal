@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "target-pertumbuhan-6-pemerintah-genjot-ekspor-dan-investasi",
+  "category": "Makroekonomi",
+  "title": "Target Pertumbuhan [6%], Pemerintah Genjot Ekspor dan Investasi",
+  "deck": "Airlangga Hartarto memaparkan data ekonomi dan rencana dagang baru untuk mengejar target pertumbuhan 6 persen, didukung akses pasar Eropa dan AS.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/pasar-beras.jpg",
+  "tags": [
+   "pertumbuhan ekonomi",
+   "investasi",
+   "IEU-CEPA",
+   "ekspor"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7301/menko-airlangga-dorong-kolaborasi-dunia-usaha-untuk-perkuat-sumber-pertumbuhan-ekonomi-baru",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "taspen-gelar-seminar-antikorupsi-hakordia-2026",
+  "category": "BUMN",
+  "title": "TASPEN Gelar Seminar [Antikorupsi] HAKORDIA 2026",
+  "deck": "TASPEN menggelar seminar Hari Antikorupsi Sedunia 2026 untuk memperkuat budaya integritas di kalangan karyawan, anak usaha, dan mitra bisnis.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/taspen-gelar-seminar-antikorupsi-hakordia-2026.jpg",
+  "imageV": "mxhefjpl",
+  "tags": [
+   "TASPEN",
+   "HAKORDIA 2026",
+   "antikorupsi",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482985-peringati-hakordia-2026-taspen-perkuat-gerakan-antikorupsi"
+ },
+ {
+  "slug": "kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar",
+  "category": "UMKM",
+  "title": "KUR BRI Rp50 Juta, Omzet Pengepul Matoa Tembus [Rp1 Miliar]",
+  "deck": "Berkat pinjaman KUR BRI Rp50 juta, pengepul buah matoa di Pati, Jawa Tengah melebarkan pasar hingga luar Jawa dan menaikkan omzet bulanan lebih dari 100 persen.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar.jpg",
+  "imageV": "mxhefk6x",
+  "tags": [
+   "KUR BRI",
+   "UMKM",
+   "buah matoa",
+   "Pati"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/482984-kisah-petani-buah-matoa-rasakan-peningkatan-omzet-penjualan-berkat-kur-bri"
+ },
+ {
   "slug": "klarifikasi-volatilitas-ptmp-rencana-korporasi-tertunda-ojk",
   "category": "Aksi Korporasi",
   "title": "Klarifikasi Volatilitas PTMP: Rencana Korporasi Tertunda, [OJK]",
@@ -1502,7 +1552,7 @@ var ARTICLES = [
   "title": "Pemerintah Bidik Pertumbuhan Ekonomi [6,0%] pada 2027",
   "deck": "Kemenko Perekonomian menargetkan pertumbuhan ekonomi 6,0 persen pada 2027, ditopang stimulus daya beli dan perluasan pasar ekspor, setelah realisasi Triwulan III 2026 tercatat 5,47 persen.",
   "date": "8 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "pertumbuhan ekonomi 2027",
    "Kemenko Perekonomian",
@@ -1665,7 +1715,7 @@ var ARTICLES = [
   "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
   "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027, ditopang perjanjian dagang dengan Uni Eropa dan Kanada serta sistem manajemen risiko logistik baru.",
   "date": "8 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
+  "image": "assets/img/petani-sawah.jpg",
   "tags": [
    "ISRM",
    "CEPA",
@@ -2180,7 +2230,7 @@ var ARTICLES = [
   "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
   "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
   "date": "8 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
+  "image": "assets/img/bendungan.jpg",
   "tags": [
    "Survei Konsumen",
    "Bank Indonesia",
@@ -3084,7 +3134,7 @@ var ARTICLES = [
   "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
   "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
   "date": "7 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
+  "image": "assets/img/koperasi-desa.jpg",
   "tags": [
    "Inflasi",
    "Sumatera Utara",
@@ -6075,7 +6125,7 @@ var ARTICLES = [
   "title": "Airlangga Target Ekonomi RI Tumbuh [6%] Tahun 2027",
   "deck": "Pemerintah menetapkan target pertumbuhan ekonomi 6 persen pada 2027, ditopang insentif pajak pekerja, percepatan izin usaha, dan perluasan ekspor lewat perjanjian dagang baru.",
   "date": "2 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
+  "image": "assets/img/timbangan-pasar.jpg",
   "tags": [
    "pertumbuhan ekonomi",
    "pajak penghasilan",
@@ -6465,57 +6515,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_PICO_E019_5355ba70-a7dd-4057-bb2c-f854aaa6142d-20261202143943.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-adrohdch7a-hd-disesuaikan-efektif-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "Waran ADROHDCH7A HD [Disesuaikan]: Efektif 9 Desember",
-  "deck": "Harga dan rasio pelaksanaan waran ADROHDCH7A disesuaikan karena ADRO bagi dividen, angka final diumumkan usai cum date 8 Desember, efektif 9 Desember.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "ADRO",
-   "waran terstruktur",
-   "ADROHDCH7A"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_HD_E019_392b269c-6084-485c-ba52-e397c6457524-20261202143930.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember",
-  "category": "Energi",
-  "title": "Harga Batu Bara Acuan [Naik] ke US$136 per Ton Desember",
-  "deck": "Kementerian ESDM menetapkan Harga Batu Bara Acuan periode I Desember 2026 sebesar US$136,01 per ton, naik 3,98 persen dari periode sebelumnya dan jadi dasar hitung royalti tambang.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/harga-batu-bara-acuan-naik-ke-us-136-per-ton-desember.jpg",
-  "imageV": "mx5tjwqc",
-  "tags": [
-   "Batu Bara",
-   "ESDM",
-   "Royalti",
-   "Harga Komoditas"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/awali-desember-2026-harga-batu-bara-acuan-menguat-jadi-usd-13601-per-ton",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun",
-  "category": "Global",
-  "title": "RI-Kanada [ICA-CEPA] Mulai Berlaku, Tarif Ekspor Turun",
-  "deck": "Perjanjian dagang Indonesia-Kanada resmi berlaku 1 Desember 2026, membuka tarif preferensial untuk tekstil, alas kaki, elektronik, hingga jasa profesional ke pasar Kanada.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/ri-kanada-ica-cepa-mulai-berlaku-tarif-ekspor-turun.jpg",
-  "imageV": "mx5tjzee",
-  "tags": [
-   "ICA-CEPA",
-   "ekspor",
-   "Kanada",
-   "perdagangan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/ica-cepa-berlaku-pintu-ekspor-indonesia-ke-kanada-terbuka-lebar",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

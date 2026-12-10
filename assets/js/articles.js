@@ -42323,8 +42323,8 @@ var ARTICLES = [
  {
   "slug": "kaii-obligasi-rp1-1-triliun-siap-dilunasi-13-desember",
   "category": "Aksi Korporasi",
-  "title": "KAII: Obligasi Rp1,1 Triliun [Siap] Dilunasi 13 Desember",
-  "deck": "KAI menyatakan dana pelunasan pokok Obligasi II Seri B senilai Rp1,1 triliun yang jatuh tempo 13 Desember 2026 telah tersedia.",
+  "title": "Obligasi KAII [Lunas]: Pokok Rp1,1 Triliun Dibayar 10 Desember",
+  "deck": "KAI melunasi pokok Obligasi II Seri B Rp1,1 triliun dan membayar bunga ke-28 sebesar Rp22,55 miliar pada 10 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T18:01:19",
@@ -42334,25 +42334,34 @@ var ARTICLES = [
   "tags": [
    "KAII",
    "obligasi",
-   "Kereta Api Indonesia",
-   "pelunasan utang"
+   "pelunasan pokok",
+   "KAI"
   ],
   "body": [
-   "PT Kereta Api Indonesia (Persero) menyampaikan kepada Bursa Efek Indonesia bahwa dana untuk melunasi pokok Obligasi II Kereta Api Indonesia Tahun 2019 Seri B sudah tersedia. Obligasi dengan kode emiten KAII ini bernilai Rp1,1 triliun dan akan jatuh tempo pada 13 Desember 2026. Laporan ditandatangani Wisnu Pramudyo, Executive Vice President Corporate Secretary KAI, pada 12 November 2026.",
-   "Penyampaian ini merupakan kewajiban yang diatur dalam Surat Keputusan Direksi BEI Nomor Kep-00087/BEI/12-2025 tanggal 12 Desember 2025, yang mengubah Peraturan I-E tentang kewajiban penyampaian informasi. Aturan itu mewajibkan penerbit obligasi melaporkan kesiapan dana pelunasan paling lambat 15 hari bursa sebelum tanggal jatuh tempo efek bersifat utang. Surat resmi KAI ditujukan kepada Direktur Penilaian Perusahaan BEI, dengan tembusan kepada PT Bank Mega Tbk selaku wali amanat atas obligasi tersebut.",
-   "Dalam kolom dampak kejadian terhadap kondisi operasional, hukum, keuangan, atau kelangsungan usaha, KAI tidak mencantumkan keterangan tambahan selain konfirmasi bahwa dana sudah siap."
+   "PT Kereta Api Indonesia (Persero) resmi menuntaskan kewajiban Obligasi II Kereta Api Indonesia Tahun 2019 Seri B. Perusahaan dengan kode emiten KAII ini membayar bunga ke-28 sebesar Rp22,55 miliar sekaligus melunasi pokok obligasi senilai Rp1,1 triliun pada Kamis, 10 Desember 2026, tiga hari lebih cepat dari tanggal jatuh tempo yang sebelumnya diumumkan, 13 Desember 2026.",
+   "Pembayaran ini merupakan kelanjutan dari laporan KAI kepada Bursa Efek Indonesia pada 12 November 2026, yang saat itu menyatakan dana pelunasan sudah tersedia. Pembayaran juga menindaklanjuti surat KSEI Nomor KSEI-29125/JKU/1126 tanggal 30 November 2026 yang meminta dana bunga dan pelunasan pokok untuk seri obligasi ini. Laporan ditandatangani Wisnu Pramudyo, Executive Vice President Corporate Secretary KAI, dengan tembusan kepada PT Bank Mega Tbk selaku wali amanat.",
+   "Dalam kolom dampak kejadian terhadap kondisi operasional, hukum, keuangan, atau kelangsungan usaha, KAI tidak mencantumkan keterangan tambahan selain konfirmasi bahwa pembayaran bunga dan pelunasan pokok telah dilakukan."
   ],
   "fotoAdegan": "A commuter train departing a busy Indonesian railway platform at dusk, passengers waiting near the tracks.",
-  "takeaway": "Laporan ini positif bagi KAI karena menegaskan perusahaan punya dana cukup untuk melunasi pokok obligasi Rp1,1 triliun tanpa perlu menunda pembayaran atau mencari utang baru, sehingga risiko gagal bayar untuk seri obligasi ini praktis hilang. Yang tersentuh di sini adalah arus kas perusahaan, yaitu aliran uang masuk dan keluar dari kas KAI, karena pembayaran pokok sebesar Rp1,1 triliun adalah pengeluaran besar dalam waktu dekat dan kepastian dana sudah tersedia berarti kas operasional KAI tidak akan terganggu signifikan olehnya. Yang perlu dipantau selanjutnya adalah realisasi pembayaran itu sendiri pada tanggal jatuh tempo, 13 Desember 2026, serta apakah KAI kemudian menerbitkan konfirmasi resmi bahwa obligasi ini sudah lunas sepenuhnya.",
+  "takeaway": "Laporan ini positif bagi KAI karena menunjukkan pelunasan pokok dan bunga obligasi benar-benar terlaksana sesuai komitmen yang diumumkan sebulan sebelumnya, tanpa penundaan atau gagal bayar. Yang tersentuh adalah arus kas perusahaan, yaitu aliran uang masuk dan keluar dari kas KAI, karena pengeluaran tunai Rp1,1 triliun plus bunga Rp22,55 miliar ini langsung mengurangi kas tapi juga menghapus beban bunga periodik atas obligasi ini ke depan, sehingga pos beban bunga, yakni biaya yang dibayar perusahaan atas utangnya, akan berkurang pada laporan keuangan berikutnya. Dengan pembayaran ini, rangkaian keterbukaan informasi soal Obligasi II Seri B praktis selesai, dari pemberitahuan kesiapan dana pada 12 November sampai realisasi pembayaran pada 10 Desember. Yang perlu dipantau selanjutnya adalah apakah KAI atau wali amanat PT Bank Mega Tbk menerbitkan konfirmasi akhir bahwa seluruh kewajiban obligasi ini sudah tuntas tanpa sisa tunggakan.",
   "sentimen": "positif",
   "peristiwa": "obligasi",
   "judulIdx": "Penyampaian Kesiapan Dana Untuk Pelunasan Efek Bersifat Utang Obligasi II Kereta Api Indonesia Tahun 2019 Seri B",
   "jadwal": [
    {
-    "tanggal": "2026-12-13",
-    "acara": "Jatuh tempo pokok Obligasi II KAI 2019 Seri B, Rp1,1 triliun"
+    "tanggal": "2026-12-10",
+    "acara": "Pembayaran bunga ke-28 dan pelunasan pokok Obligasi II KAI Seri B"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-10T22:21:34",
+    "ringkas": "KAI resmi melunasi pokok Rp1,1 triliun dan bunga Rp22,55 miliar Obligasi II Seri B pada 10 Desember, lebih cepat dari jatuh tempo 13 Desember.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KAII_E019_07827e02-b1e5-4b79-af13-c6216c3b53d3-20261210222136.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pembayaran Bunga Efek Bersifat Utang dan Pelunasan Pokok"
+   }
+  ],
+  "diperbarui": "2026-12-10T22:21:34"
  },
  {
   "slug": "rupslb-ketr-12-november-direktur-utama-diganti-ke-vidcy-octory",

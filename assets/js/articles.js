@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
+  "category": "UMKM",
+  "title": "Desa di Bogor Mulai [Ekspor] Ikan Hias ke Tiga Negara",
+  "deck": "Desa Jampang di Bogor melepas ekspor ikan hias US$524 ribu ke Mesir, Pakistan, dan Kanada, menyusul penetapannya sebagai desa binaan ekspor Kemendag.",
+  "image": "assets/img/desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T15:08:46.256Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "ekspor",
+   "ikan hias",
+   "Kemendag",
+   "desa binaan"
+  ],
+  "body": [
+   "Desa Jampang di Kabupaten Bogor, Jawa Barat, resmi melepas ekspor ikan hias senilai US$524 ribu, atau sekitar Rp9,64 miliar, ke Mesir, Pakistan, dan Kanada pada Kamis (10/12). Pelepasan ini juga menandai penetapan desa tersebut sebagai bagian dari program Desa Berani Inovasi, Siap Adaptasi Ekspor (Desa BISA Ekspor) milik Kementerian Perdagangan untuk komoditas ikan hias. Hal ini menunjukkan produk dari desa binaan, bukan hanya pelaku usaha besar di kota, mulai bisa menembus pasar luar negeri sendiri.",
+   "Desa Jampang merupakan desa penghasil ikan hias binaan PT Aneka Tambang (Persero) Tbk yang mendapat pelatihan, pendampingan, indukan dan bibit, hingga fasilitas produksi. Program ini melibatkan 15 pembudidaya dan telah menyalurkan 130 paket hapa atau keramba, 20 akuarium, serta 37.200 ekor bibit ikan. Ketua Koperasi Desa Ikan Hias Jampang, Nunu Rohmani, menyebut pendampingan ini membantu pembudidaya memahami legalitas usaha, sertifikasi, dan jenis ikan yang boleh diekspor. Ia mengatakan koperasi yang sebelumnya hanya memasok ikan hias ke eksportir lain kini mulai mengembangkan kemampuan ekspor sendiri.",
+   "Secara nasional, ekspor ikan hias Indonesia pada Januari-September 2026 tercatat US$31,98 juta, tumbuh 0,64 persen dibanding periode yang sama tahun lalu. Sepanjang 2025, nilai ekspor ikan hias Indonesia mencapai US$42,43 juta dengan pertumbuhan 4,37 persen dibanding 2024, menjadikan Indonesia pemasok ikan hias terbesar kedua dunia dengan pangsa pasar, atau porsi penguasaan pasar global, sebesar 12,69 persen. Pasar utama ikan hias Indonesia selama ini adalah Tiongkok, Amerika Serikat, Jepang, Inggris, dan Australia, berbeda dari tiga negara tujuan ekspor Desa Jampang kali ini.",
+   "Kementerian Perdagangan menyebut telah memetakan 2.495 desa dan 121 sentra industri kecil dan menengah untuk program Desa BISA Ekspor. Dari jumlah itu, 787 desa dinilai masuk kategori siap ekspor, sementara 1.708 desa lainnya masih berada pada kategori belum siap. Di Kabupaten Bogor sendiri terdapat 25 desa binaan, terdiri dari 13 desa kategori siap ekspor dan 12 desa belum siap. Kementerian juga mengklaim mendukung akses pasar desa-desa ini lewat jaringan 46 perwakilan perdagangan Indonesia di 33 negara."
+  ],
+  "fotoAdegan": "Rural fish farmers in rubber boots inspecting rows of covered breeding ponds and small aquariums, lush greenery surrounding a West Java village",
+  "fotoSumber": "https://www.kemendag.go.id/albums/smkTLlLsLB4le5nGjzeczpzxmFsmApyotdcNYUMt.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang konkret berubah adalah satu desa, Jampang di Bogor, yang sebelumnya hanya menyetok ikan hias ke eksportir lain, sekarang resmi berstatus desa ekspor dan menjual sendiri ke luar negeri senilai US$524 ribu ke Mesir, Pakistan, dan Kanada. Yang terdampak langsung adalah 15 pembudidaya ikan hias di desa itu, yang kini terhubung dalam satu koperasi dari pembibitan sampai penjualan. Tapi dilihat dari angka nasional, pertumbuhan ekspor ikan hias Indonesia justru melambat, dari 4,37 persen sepanjang 2025 menjadi hanya 0,64 persen pada Januari-September tahun ini. Pemerintah sendiri baru menilai 787 dari 2.495 desa yang dipetakan sebagai benar-benar siap ekspor, sementara 1.708 desa lainnya masih dianggap belum siap. Ini menunjukkan program desa ekspor masih di tahap memperluas jumlah desa binaan, belum terlihat mendorong ekspor nasional secara nyata, dan itu akan terlihat dari apakah data ekspor ikan hias tahun depan naik lebih cepat dari 0,64 persen.",
+  "imageV": "mxhp78zl"
+ },
+ {
+  "slug": "kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang",
+  "category": "Ketenagakerjaan",
+  "title": "Kiai BAJA Jalin MoU, [1.000] Pekerja RI Dibidik ke Jepang",
+  "deck": "Dewan Pakar BAJA Indonesia Raya meneken MoU dengan perusahaan Jepang TSK Reseneo, membuka potensi penempatan 1.000 tenaga kerja RI di sektor pertanian dan pengolahan makanan.",
+  "image": "assets/img/kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T20:50:41+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483044-kh-fajar-laksana-buka-peluang-kerja-bagi-1000-pemuda-ri-di-jepang",
+  "tags": [
+   "tenaga kerja",
+   "Jepang",
+   "KH M Fajar Laksana",
+   "pertanian"
+  ],
+  "body": [
+   "Dewan Pakar Barisan Jaga (BAJA) Indonesia Raya, KH M Fajar Laksana, menandatangani nota kesepahaman dengan perusahaan Jepang TSK Reseneo yang berbasis di Kota Ibaraki pada 23 November 2026. Kerja sama ini membuka potensi penempatan lebih dari 1.000 tenaga kerja asal Indonesia di sektor pertanian dan pengolahan makanan, tersebar di empat provinsi di Jepang. Jika benar terealisasi sesuai rencana, ini menjadi salah satu jalur penempatan kerja ke luar negeri dengan skala cukup besar bagi pekerja muda Indonesia.",
+   "KH Fajar Laksana, yang juga Pimpinan Pondok Pesantren Dzikir Al-Fath, meneken MoU itu tepat setelah mengikuti pengajian di Masjid NU At-Taqwa, Ibaraki. Ia menekankan bahwa semangat saja tidak cukup bagi anak muda untuk bersaing mendapatkan kesempatan ini, karena dibutuhkan kedisiplinan dan etos kerja yang matang. Pihak BAJA menyatakan akan mengawal tindak lanjut program penempatan ini agar berjalan terarah dan transparan, bukan sekadar seremoni penandatanganan.",
+   "KH Fajar Laksana berharap kerja sama ini menjadi jembatan bagi generasi muda Indonesia untuk mengasah keterampilan dan membangun karier profesional di luar negeri. Ia menyebut langkah ini sebagai pembuka jalan bagi anak muda untuk meningkatkan kompetensi sekaligus menunjukkan daya saing tenaga kerja Indonesia di tingkat global."
+  ],
+  "fotoAdegan": "Young Indonesian trainees in work uniforms sorting fresh vegetables inside an agricultural packing greenhouse, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1aad7eac0ac-kh-fajar-laksana-jalin-kerja-sama-penempatan-1000-tenaga-kerja-di-jepang_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang baru terjadi di sini adalah penandatanganan nota kesepahaman, bukan kontrak kerja yang sudah mengikat, sehingga angka 1.000 tenaga kerja itu masih berupa potensi, bukan kepastian jumlah orang yang akan benar-benar diberangkatkan. Pihak yang berpotensi terdampak adalah anak muda Indonesia yang berminat kerja di sektor pertanian dan pengolahan makanan, terutama yang terhubung dengan jaringan pesantren dan ormas BAJA Indonesia Raya. Berita ini belum menjelaskan mekanisme perekrutannya, siapa yang menanggung biaya keberangkatan calon pekerja, dan apakah penempatan ini berjalan lewat jalur resmi yang diawasi Badan Pelindungan Pekerja Migran Indonesia, lembaga negara yang mengurus perlindungan pekerja migran ke luar negeri. Sebelum menilai seberapa besar peluang ini benar-benar terbuka, perlu ditunggu detail lanjutan soal jadwal rekrutmen dan syarat resmi penempatannya.",
+  "imageV": "mxhp79g0"
+ },
+ {
   "slug": "wika-pefindo-pangkas-rating-obligasi-tahap-ii-ke-idd",
   "category": "Aksi Korporasi",
   "title": "WIKA: Pefindo [Pangkas] Rating Obligasi Tahap II ke idD",
@@ -34,6 +88,32 @@ var ARTICLES = [
     "acara": "Akhir periode rating idD saat ini, berpotensi ditinjau ulang Pefindo"
    }
   ]
+ },
+ {
+  "slug": "kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut",
+  "category": "Makroekonomi",
+  "title": "Kementerian PU Rampungkan Irigasi di [194] Lokasi Sulut",
+  "deck": "Kementerian PU merampungkan program irigasi P3-TGAI di 194 lokasi, tujuh kabupaten/kota Sulawesi Utara, untuk mendukung produktivitas pertanian.",
+  "image": "assets/img/kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T20:07:09+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483033-kemen-pu-perkuat-irigasi-di-194-lokasi-sulawesi-utara-lewat-program-p3-tgai",
+  "tags": [
+   "irigasi",
+   "pertanian",
+   "sulawesi utara",
+   "kementerian pu"
+  ],
+  "body": [
+   "Kementerian Pekerjaan Umum merampungkan program padat karya Percepatan Peningkatan Tata Guna Air Irigasi (P3-TGAI) di 194 lokasi yang tersebar di tujuh kabupaten/kota di Provinsi Sulawesi Utara sepanjang 2026. Program ini menjadi bagian dari upaya pemerintah mendorong produktivitas pertanian dan mendukung target swasembada pangan yang menjadi prioritas Presiden Prabowo Subianto. Bagi warga di tujuh daerah tersebut, rampungnya proyek ini berarti perbaikan akses air irigasi ke sawah mereka benar-benar terealisasi, bukan sekadar rencana di atas kertas.",
+   "Berdasarkan data Balai Wilayah Sungai Sulawesi I Manado, pengerjaan mencakup jaringan irigasi sepanjang 47.051 meter yang mampu mengairi lahan pertanian seluas 1.842 hektare. Proyek ini juga menyerap 130.950 hari kerja warga setempat, yang berarti ribuan warga desa mendapat upah harian selama proses pembangunan berlangsung. Pengerjaan dilakukan dengan melibatkan kelompok Perkumpulan Petani Pemakai Air (P3A) agar distribusi air ke lahan sawah bisa diatur langsung oleh petani yang menjadi penerima manfaatnya.",
+   "Menteri PU Dody Hanggodo menyebut program ini tidak sekadar membangun saluran air, tetapi juga melibatkan warga desa sebagai pelaku sekaligus penerima manfaat pembangunan. Pernyataan itu disampaikan saat mengumumkan rampungnya program tersebut, Kamis (10/12). Pendekatan padat karya seperti ini merupakan pola yang dijalankan Kementerian PU setiap tahun melalui program P3-TGAI di berbagai provinsi di Indonesia."
+  ],
+  "fotoAdegan": "Workers repairing a concrete irrigation canal beside rice paddies in a rural Sulawesi valley, overcast morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/10/6b1aa350c4d75-kemen-pu-rampungkan-p3-tgai-di-194-lokasi-sulawesi-utara-untuk-tingkatkan-produktivitas-pertanian_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah penyelesaian fisik proyek: jaringan irigasi sepanjang 47 ribu meter rampung dikerjakan di 194 titik di tujuh kabupaten/kota Sulawesi Utara, dengan luas lahan yang terairi mencapai 1.842 hektare. Pihak yang merasakan dampak langsung adalah petani di tujuh daerah itu melalui kelompok pengguna air setempat, serta warga desa yang ikut mengerjakan proyek dan mendapat upah harian dari 130.950 hari kerja yang terserap selama pembangunan. Berita ini belum menunjukkan apakah penyelesaian di Sulawesi Utara ini sudah memenuhi target nasional program P3-TGAI tahun 2026 atau baru sebagian kecil dari rencana yang lebih besar, karena tidak disebut angka anggaran total atau target jumlah lokasi se-Indonesia. Yang masih perlu dipantau adalah laporan realisasi P3-TGAI secara nasional dan apakah program ini berlanjut dengan skala serupa pada 2027, agar bisa dinilai sejauh mana dampaknya terhadap ketahanan pangan di luar Sulawesi Utara.",
+  "imageV": "mxhp7a05"
  },
  {
   "slug": "dividen-interim-nckl-rp29-35-per-saham-cair-30-desember",
@@ -419,7 +499,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret di sini adalah target pertumbuhan ekonomi pemerintah dinaikkan ke 6 persen, padahal realisasi kumulatif sampai triwulan III 2026 baru 5,45 persen, sehingga ada selisih yang mesti dikejar lewat ekspor dan investasi, bukan cuma konsumsi rumah tangga yang sudah tumbuh 5,04 persen. Yang terdampak terutama pelaku usaha berorientasi ekspor ke Uni Eropa, calon insinyur chip lewat kerja sama pelatihan 15.000 orang bersama Arm, dan daerah luar Jawa yang menampung 51,4 persen dari realisasi investasi Rp1.539,2 triliun. Arah kebijakannya terlihat mengandalkan pembukaan pasar ekspor baru, lewat IEU-CEPA, perundingan dagang dengan Amerika Serikat, dan upaya masuk CPTPP, untuk mengejar selisih pertumbuhan itu ketimbang mengandalkan stimulus domestik semata. Yang akan jadi ukuran pertama apakah strategi ini berjalan adalah mulai berlakunya IEU-CEPA pada 1 Januari 2027, saat produk Indonesia mendapat tarif nol persen ke pasar Eropa.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",
@@ -845,7 +925,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah angka targetnya: pemerintah menggabungkan tiga program belanja akhir tahun, BINA Rp45 triliun, Harbolnas Rp40 triliun, dan EPIC Sale Rp30,6 triliun, menjadi total lebih dari Rp115 triliun transaksi yang diharapkan terjadi dalam waktu sekitar sebulan. Yang paling terdampak adalah pedagang kecil dan UMKM yang ikut program diskon ini lewat akses kredit usaha rakyat, serta daerah penyelenggara seperti Jakarta, Surabaya, Bali, dan Tangerang yang jadi lokasi festival belanja. Pola ini menunjukkan pemerintah mengandalkan belanja musiman libur akhir tahun sebagai pendorong konsumsi, karena belanja rumah tangga menyumbang sekitar separuh dari seluruh perekonomian Indonesia. Namun data yang dirilis kali ini hanya memuat target, bukan hasil program serupa tahun-tahun sebelumnya, sehingga belum jelas apakah target itu realistis; yang akan menjawabnya adalah laporan realisasi transaksi BINA setelah periode promosi berakhir, yang biasanya baru diumumkan pada awal tahun berikutnya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
@@ -1046,7 +1126,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah dua lembaga berbeda, ADB dan Bank Dunia, menaikkan proyeksi pertumbuhan 2026 dalam waktu berdekatan, dari 5,2 menjadi 5,4 persen dan dari 5,0 menjadi 5,3 persen, dan keduanya kini sejalan dengan data riil BPS yang sudah mencatat pertumbuhan 5,47 persen pada triwulan III. Pihak yang paling relevan mencermati ini adalah pelaku usaha di sektor hilirisasi logam seperti pengolahan stainless steel, aluminium, dan tembaga, karena Bank Dunia secara spesifik mengaitkan proyeksi ekspor dengan sektor itu, serta investor yang menunggu progres proyek Danantara yang disebut sebagai pendorong utama kenaikan investasi 7,6 persen pada 2027-2028. Konsistensi dua proyeksi independen dengan data aktual ini mengarah pada penguatan optimisme pertumbuhan ketimbang sekadar proyeksi di atas kertas, meski keduanya masih menyandarkan sebagian perkiraan pada faktor yang belum terjadi, yaitu realisasi investasi Danantara dan dampak El Nino terhadap pangan yang justru sedang diantisipasi pemerintah sendiri. Yang akan menguji apakah arah ini bertahan adalah rilis pertumbuhan ekonomi triwulan IV 2026 oleh BPS, serta apakah harga pangan menjelang Natal dan Tahun Baru benar-benar terkendali seperti yang coba dijaga pemerintah lewat pengaturan pola tanam dan irigasi.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "posisi-investasi-neto-ri-ke-luar-negeri-melebar",
@@ -1074,7 +1155,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah: kewajiban neto Indonesia ke investor asing naik dari US$197,2 miliar menjadi US$202,9 miliar dalam satu kuartal, karena dana asing yang masuk ke saham, obligasi, dan investasi langsung di Indonesia (naik 1,6 persen) tumbuh lebih cepat dibanding aset Indonesia di luar negeri (naik 1,2 persen). Pihak yang paling terdampak adalah otoritas moneter dan fiskal yang harus menjaga nilai tukar dan ketahanan ekonomi dari luar negeri, sebab rasio kewajiban neto ini terhadap total perekonomian nasional sudah mencapai 13,6 persen. Karena mayoritas kewajiban itu berbentuk investasi langsung berjangka panjang, bukan dana jangka pendek yang rawan ditarik tiba-tiba, arah sementara ini mengarah ke ketergantungan modal asing yang relatif stabil ketimbang rentan dilarikan mendadak. Yang akan menentukan apakah arah ini bertahan adalah angka PII triwulan IV 2026 mendatang, terutama di tengah dinamika ekonomi global yang menurut Bank Indonesia sendiri masih perlu dicermati.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "realisasi-dana-ipo-kbag-rp23-4-miliar-molor-ke-2027",

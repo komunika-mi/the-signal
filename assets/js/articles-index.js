@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
+  "category": "UMKM",
+  "title": "Desa di Bogor Mulai [Ekspor] Ikan Hias ke Tiga Negara",
+  "deck": "Desa Jampang di Bogor melepas ekspor ikan hias US$524 ribu ke Mesir, Pakistan, dan Kanada, menyusul penetapannya sebagai desa binaan ekspor Kemendag.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara.jpg",
+  "imageV": "mxhp78zl",
+  "tags": [
+   "ekspor",
+   "ikan hias",
+   "Kemendag",
+   "desa binaan"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang",
+  "category": "Ketenagakerjaan",
+  "title": "Kiai BAJA Jalin MoU, [1.000] Pekerja RI Dibidik ke Jepang",
+  "deck": "Dewan Pakar BAJA Indonesia Raya meneken MoU dengan perusahaan Jepang TSK Reseneo, membuka potensi penempatan 1.000 tenaga kerja RI di sektor pertanian dan pengolahan makanan.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang.jpg",
+  "imageV": "mxhp79g0",
+  "tags": [
+   "tenaga kerja",
+   "Jepang",
+   "KH M Fajar Laksana",
+   "pertanian"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483044-kh-fajar-laksana-buka-peluang-kerja-bagi-1000-pemuda-ri-di-jepang"
+ },
+ {
   "slug": "wika-pefindo-pangkas-rating-obligasi-tahap-ii-ke-idd",
   "category": "Aksi Korporasi",
   "title": "WIKA: Pefindo [Pangkas] Rating Obligasi Tahap II ke idD",
@@ -19,6 +54,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIKA_E030_fc569e32-dcdc-467c-ba2d-856fbc2332c7-20261210202308.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut",
+  "category": "Makroekonomi",
+  "title": "Kementerian PU Rampungkan Irigasi di [194] Lokasi Sulut",
+  "deck": "Kementerian PU merampungkan program irigasi P3-TGAI di 194 lokasi, tujuh kabupaten/kota Sulawesi Utara, untuk mendukung produktivitas pertanian.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut.jpg",
+  "imageV": "mxhp7a05",
+  "tags": [
+   "irigasi",
+   "pertanian",
+   "sulawesi utara",
+   "kementerian pu"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483033-kemen-pu-perkuat-irigasi-di-194-lokasi-sulawesi-utara-lewat-program-p3-tgai"
  },
  {
   "slug": "dividen-interim-nckl-rp29-35-per-saham-cair-30-desember",
@@ -6456,56 +6508,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7275/menko-airlangga-paparkan-empat-mesin-pertumbuhan-ekonomi-6-di-new-asia-forum-bali",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga",
-  "category": "UMKM",
-  "title": "Koperasi Desa Dikelola [Agrinas] Dua Tahun sebelum ke Warga",
-  "deck": "Mendag Budi Santoso meninjau Koperasi Desa Merah Putih di Badung, Bali, bagian kunjungan serempak ke 141 titik koperasi se-Indonesia yang diatur Perpres 82/2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/koperasi-desa-dikelola-agrinas-dua-tahun-sebelum-ke-warga.jpg",
-  "imageV": "mx64tu25",
-  "tags": [
-   "KDKMP",
-   "Koperasi Desa Merah Putih",
-   "Kementerian Perdagangan",
-   "Bali"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-dorong-kdkmp-segera-berfungsi-penuh",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pertamina-trans-kontinental-raih-bisra-lewat-desa-energi-berdikari",
-  "category": "BUMN",
-  "title": "Pertamina Trans Kontinental Raih BISRA Lewat [Desa Energi Berdikari]",
-  "deck": "Pertamina Trans Kontinental menang penghargaan BISRA 2026 atas program Desa Energi Berdikari di Kariangau, Balikpapan, yang memadukan budidaya pangan dan energi surya untuk warga sekitar.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pertamina-trans-kontinental-raih-bisra-lewat-desa-energi-berdikari.jpg",
-  "imageV": "mx64tuym",
-  "tags": [
-   "Pertamina",
-   "BUMN",
-   "CSR",
-   "Desa Energi Berdikari"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481589-strategi-ptk-dorong-ekonomi-sirkular-dan-energi-bersih-bagi-masyarakat-kariangau"
- },
- {
-  "slug": "skrn-jawab-permintaan-bursa-tidak-ada-aksi-korporasi-3-bulan",
-  "category": "Aksi Korporasi",
-  "title": "SKRN Jawab Permintaan Bursa: [Tidak Ada] Aksi Korporasi 3 Bulan",
-  "deck": "SKRN menegaskan ke Bursa Efek Indonesia tidak ada fakta material tersembunyi, dan pemegang saham pengendali belum berencana mengubah kepemilikannya.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SKRN",
-   "Superkrane Mitra Utama",
-   "Bursa Efek Indonesia",
-   "pemegang saham pengendali"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SKRN_E023A_7f828179-bd68-4422-8431-9133ef67f656-20261202183003.pdf",
-  "sourceLabel": "IDX"
  }
 ];

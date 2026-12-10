@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "152KvghuLRY",
+  "title": "VKTR Catat Lonjakan Pendapatan Penjualan EV",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "PT VKTR Teknologi Mobilitas Tbk mencatat pertumbuhan penjualan kendaraan listrik sebesar 91 persen secara tahunan hingga September 2026, sementara pendapatan dari penjualan suku cadang tumbuh 41 persen.",
+  "takeaway": "Angka pertumbuhan ini jadi indikator penting bagi investor dan pelaku industri otomotif untuk menilai arah pasar kendaraan listrik di dalam negeri.",
+  "terbit": "2026-12-10T14:10:16+00:00"
+ },
+ {
   "id": "JtbrJg0nOFg",
   "title": "Bulog Sidak Pasar dan Gudang Jelang Nataru",
   "category": "BUMN",

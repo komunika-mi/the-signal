@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "152KvghuLRY",
+  "title": "VKTR Catat Lonjakan Pendapatan Penjualan EV",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "PT VKTR Teknologi Mobilitas Tbk mencatat pertumbuhan penjualan kendaraan listrik sebesar 91 persen secara tahunan hingga September 2026, sementara pendapatan dari penjualan suku cadang tumbuh 41 persen.",
+  "takeaway": "Angka pertumbuhan ini jadi indikator penting bagi investor dan pelaku industri otomotif untuk menilai arah pasar kendaraan listrik di dalam negeri."
+ },
+ {
   "id": "JtbrJg0nOFg",
   "title": "Bulog Sidak Pasar dan Gudang Jelang Nataru",
   "category": "BUMN",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Danantara Indonesia menyatakan ajang New Asia Forum membahas rencana investasi dengan nilai total mencapai US$194 miliar.",
   "takeaway": "Angka investasi sebesar ini layak dicermati karena berpotensi memengaruhi arus modal asing dan arah pembangunan ekonomi nasional."
- },
- {
-  "id": "SMl4pjgyETI",
-  "title": "Presiden Prabowo Bangun Giant Sea Wall Senilai Rp1.843 Triliun",
-  "category": "Industri",
-  "program": "OneNews Update",
-  "summary": "Presiden Prabowo Subianto mengungkapkan pemerintah sedang mematangkan rencana proyek tanggul laut raksasa atau giant sea wall di pantai utara dengan nilai investasi mencapai Rp1.843 triliun.",
-  "takeaway": "Proyek infrastruktur senilai triliunan rupiah ini penting diikuti karena berpotensi mendorong investasi dan pertumbuhan ekonomi kawasan pesisir."
  }
 ];

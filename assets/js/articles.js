@@ -3,6 +3,104 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "brrc-jawab-bursa-akui-salah-saji-lk-piutang-gfl-mundur-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Bursa: [Akui] Salah Saji LK, Piutang GFL Mundur ke 2027",
+  "deck": "BRRC mengakui kesalahan penyajian uang muka dan piutang usaha, memperpanjang tenggat piutang GFL ke 31 Maret 2027, dan menyambut rencana site visit BEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:57:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BRRC_E023A_df045ccf-1807-4030-9653-467f89500b69-20261210235706.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BRRC",
+  "tags": [
+   "BRRC",
+   "laporan keuangan",
+   "piutang usaha",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Raja Roti Cemerlang Tbk (BRRC) menyampaikan jawaban atas surat lanjutan Bursa Efek Indonesia (BEI) tertanggal 7 Desember 2026 yang meminta penjelasan atas sejumlah temuan di laporan keuangan per 30 September 2026, sekaligus mengonfirmasi kesiapan menerima kunjungan lapangan (site visit) dari tim BEI. Dalam suratnya, manajemen mengakui adanya kesalahan penyajian pada pos uang muka pembelian dan utang usaha. Uang muka pembelian tercatat turun dari Rp17,9 miliar pada 31 Maret 2026 menjadi Rp13,15 miliar pada 30 September 2026, sementara kas Perseroan menyusut tajam dari Rp313,76 juta menjadi hanya Rp70,54 juta pada periode yang sama. Perseroan menjelaskan, penurunan uang muka yang terlihat kecil itu karena saldo uang muka ke pemasok tepung PT Jaya Fermex seharusnya disaling-hapuskan dengan utang usaha ke pemasok yang sama, bukan dicatat terpisah. Setelah koreksi penyandingan itu, saldo bersih uang muka pembelian per 30 September 2026 adalah Rp10,02 miliar, dan manajemen berjanji memperbaiki penyajian pada laporan keuangan periode berikutnya.",
+   "Soal status CV Golden Food Lestari (GFL) dan CV Bumbu Asik Nusantara (BAN) yang berubah dari pihak berelasi menjadi pihak ketiga, BRRC menjelaskan perubahan itu terjadi sejak Agustus dan September 2024, saat Ari Sudarsono, salah satu direktur Perseroan, tidak lagi menjabat sebagai pengurus di kedua perusahaan tersebut berdasarkan akta notaris. GFL tercatat membukukan penjualan Rp32,36 miliar dan piutang Rp26,19 miliar ke BRRC, sementara BAN membukukan beban pokok penjualan Rp14,06 miliar dan uang muka pembelian operasional Rp9,39 miliar. Piutang GFL yang jauh melampaui termin pembayaran 30 hari, menurut Perseroan, karena pada 25 September 2026 kedua pihak menyepakati perjanjian baru yang mengubah jadwal pembayaran menjadi bertahap dengan jatuh tempo akhir 31 Maret 2027. Sampai 9 Desember 2026, GFL sudah membayar Rp8,04 miliar dari total piutang tersebut. Perseroan juga mengakui penyisihan kerugian penurunan nilai piutang sebesar Rp1,22 miliar belum dihitung ulang sejak akhir 2025, dan baru akan dievaluasi ulang pada laporan keuangan periode berikutnya.",
+   "Perseroan juga menjelaskan transaksi saham milik pengendali, Ari Sudarsono, yang pada 6 Juli 2026 menjual 69.089.408 saham (6,95 persen) senilai Rp3,45 miliar seharga Rp50 per saham kepada PT Rejo Mulya Rejeki (RMR). Pada 10 November 2026, sehari setelah surat permintaan penjelasan dari Bursa, RMR menjual balik seluruh saham tersebut kepada Ari Sudarsono dengan jumlah dan harga yang sama, sehingga kepemilikan Ari kembali ke 42,42 persen. BRRC mengoreksi pernyataan sebelumnya yang masih menyebut RMR sebagai pemegang saham, dan menegaskan transaksi balik itu terjadi karena kerja sama usaha dengan RMR tidak dilanjutkan, bukan karena surat Bursa.",
+   "Terkait penambahan aset tetap Rp28,43 miliar pada 2025 dan Rp17,13 miliar pada Januari-September 2026, Perseroan memastikan seluruhnya dibiayai dari kas internal dan sebagian melalui transaksi jual dan sewa-balik mesin senilai Rp4 miliar dengan PT Dana Unico Finance, bukan dari dana hasil penawaran umum. Perseroan juga mengonfirmasi bahwa bangunan pabrik utamanya di Bekasi berdiri di atas tanah milik Ari Sudarsono selaku pengendali, sementara fasilitas di Solo menggunakan tanah milik pihak afiliasi lain, Ngadimin, dan pihak ketiga PT Bengawan Sari Pangan. Dua fasilitas produksi lain di Makassar dan Medan, yang mulai beroperasi sejak September 2025 dan Februari 2025, disewa dari pihak ketiga dengan nilai sewa masing-masing Rp400 juta dan Rp160 juta. Perseroan menyatakan penambahan aset tetap itu masih memenuhi batas 20 persen dari nilai aset tetap tahun sebelumnya yang disyaratkan dalam perjanjian kredit dengan PT Bank Rakyat Indonesia (Persero) Tbk, dengan realisasi perhitungan sekitar 11 persen."
+  ],
+  "fotoAdegan": "Workers stacking sacks of flour on pallets inside a busy Indonesian bakery production warehouse, forklift nearby, early morning light.",
+  "takeaway": "Laporan ini condong negatif bagi BRRC, karena perusahaan sendiri mengakui beberapa kesalahan penyajian di laporan keuangannya dan sebagian besar fasilitas produksi utamanya bergantung pada tanah milik pengendali dan pihak afiliasi, bukan milik sendiri. Dua pos yang pantas dicermati investor adalah kas perusahaan, yang menyusut jadi hanya Rp70,54 juta pada akhir September, dan piutang usaha ke GFL, karena uang yang semestinya sudah tertagih dalam 30 hari justru baru dijadwalkan lunas akhir Maret 2027, tanda arus kas masuk perusahaan lebih seret dari yang terlihat di laporan sebelum dikoreksi. Transaksi saham pengendali yang dijual lalu dibeli kembali dengan harga dan jumlah sama tidak mengubah hak suara BRRC secara permanen, sehingga bukan sinyal pelepasan kendali, tapi tetap patut diawasi karena waktunya persis sehari setelah surat Bursa. Yang perlu dipantau berikutnya adalah pelunasan sisa piutang GFL sampai tenggat 31 Maret 2027, serta hasil kunjungan lapangan tim Bursa yang kesiapannya sudah dikonfirmasi Perseroan, karena temuan langsung di pabrik bisa memunculkan catatan baru di luar yang sudah dijawab lewat surat ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Tenggat akhir pembayaran bertahap piutang GFL ke BRRC"
+   }
+  ]
+ },
+ {
+  "slug": "futr-ajukan-penambahan-kbli-holding-energi-rupslb-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "FUTR Ajukan Penambahan KBLI Holding Energi, [RUPSLB] 14 Desember",
+  "deck": "FUTR merevisi studi kelayakan rencana penambahan KBLI Aktivitas Perusahaan Induk dan Administrasi Kantor setelah diminta OJK; RUPSLB 14 Desember 2026 akan memutuskan persetujuannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:51:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_FUTR_E019_b2571c2a-1f73-44a6-a728-1c71ec83dbf9-20261210235117.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FUTR",
+  "tags": [
+   "FUTR",
+   "RUPSLB",
+   "KBLI",
+   "energi hijau"
+  ],
+  "body": [
+   "PT Futura Energi Global Tbk (FUTR) menyampaikan keterbukaan informasi tambahan tentang rencana penambahan dua klasifikasi usaha baru, yaitu Aktivitas Perusahaan Induk (KBLI 64210) dan Aktivitas Administrasi Kantor dan Penunjang Kantor (KBLI 82100), yang akan dimasukkan ke dalam Pasal 3 Anggaran Dasar perusahaan. Rencana ini memerlukan persetujuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada 14 Desember 2026. Dokumen ini juga memuat revisi laporan studi kelayakan yang disusun penilai independen KJPP Yufrizal, Deny Kamal dan Rekan, setelah sebelumnya OJK melalui surat tanggal 2 Desember 2026 meminta klarifikasi dan penyempurnaan atas laporan versi awal 5 November 2026. Studi kelayakan revisi ini bertanggal efektif 30 Juni 2026 dan berlaku sampai 31 Desember 2026.",
+   "Penambahan dua klasifikasi usaha ini merupakan langkah administratif untuk mendukung transformasi FUTR, yang sebelumnya bernama PT Lini Imaji Kreasi Ekosistem Tbk dan bergerak di bidang periklanan, menjadi perusahaan induk di sektor energi baru terbarukan dan infrastruktur hijau sejak diakuisisi PT Aurora Dhana Nusantara (Ardhantara), yang kini menguasai 45 persen saham FUTR. Perusahaan memiliki dua entitas anak, PT Hexa Putra Mekanikal dan PT Futura Energi Prima, masing-masing dengan kepemilikan 99,99 persen. Dua proyek yang sedang dijajaki adalah proyek panas bumi di Baturaden, Jawa Tengah, dengan potensi kapasitas sekitar 220 MW melalui PT Sejahtera Alam Energy setelah menyelesaikan pengeboran tiga sumur eksplorasi, serta proyek pembangkit listrik tenaga surya di Bali berkapasitas rencana sekitar 130 MW yang masih dalam tahap awal. Secara terpisah, FUTR juga berencana mengambil alih 74.353 saham atau 51 persen saham PT Dumai Tirta Persada dari PT Adhi Karya (Persero) Tbk senilai Rp141 miliar, perusahaan yang mengoperasikan sistem penyediaan air minum Kota Dumai berkapasitas 250 liter per detik dan direncanakan bertambah menjadi 450 liter per detik.",
+   "Dari sisi keuangan, pendapatan konsolidasian FUTR tercatat Rp6,72 miliar pada semester pertama 2026, jauh menyusut dari Rp32,74 miliar sepanjang 2025. Perusahaan masih mencatat rugi periode berjalan Rp6,91 miliar pada semester pertama 2026, dibandingkan rugi Rp40,08 miliar sepanjang 2025, sementara jumlah ekuitas turun dari Rp176,59 miliar pada akhir 2025 menjadi Rp169,68 miliar per Juni 2026. Dokumen ini juga mengonfirmasi bahwa Direktur Operasional Dana Wijaya telah mengajukan pengunduran diri yang diterima perusahaan pada 30 November 2026, dan keputusan atas pengunduran diri tersebut akan diambil dalam RUPSLB yang sama pada 14 Desember 2026."
+  ],
+  "fotoAdegan": "Steam rising from geothermal well pipes on a forested hillside, workers in hard hats inspecting valves, overcast morning",
+  "takeaway": "Laporan ini netral bagi fundamental FUTR, karena penambahan dua klasifikasi usaha ini pada dasarnya formalitas hukum yang menyesuaikan izin usaha dengan arah transformasi perusahaan menjadi holding energi hijau yang sudah diumumkan sebelumnya, bukan transaksi baru yang langsung mengubah nilai perusahaan. Yang patut dicermati adalah ekuitas, yaitu modal bersih pemegang saham setelah dikurangi utang, yang terus menyusut dari Rp176,59 miliar menjadi Rp169,68 miliar dalam enam bulan karena perusahaan masih merugi meski pendapatannya kecil, sehingga bantalan keuangannya makin tipis. Rencana besar lain yang menyertai transformasi ini, yaitu akuisisi 51 persen saham PT Dumai Tirta Persada senilai Rp141 miliar dari PT Adhi Karya, disebutkan akan dibiayai sebagian dari pinjaman pemegang saham pengendali Ardhantara, yang berarti menambah transaksi dengan pihak terafiliasi yang pengawasannya diatur terpisah. Yang perlu dipantau berikutnya adalah RUPSLB pada 14 Desember 2026, yang akan memutuskan persetujuan penambahan dua klasifikasi usaha ini sekaligus pengunduran diri Direktur Operasional Dana Wijaya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Tambahan dan/atau perubahan atas Keterbukaan Informasi Penambahan Klasifikasi Baku Lapangan Usaha Indonesia (“KBLI”)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "RUPSLB memutuskan penambahan KBLI dan pengunduran diri direktur"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Masa berlaku laporan studi kelayakan KBLI berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "soul-laporan-keuangan-auditan-2025-molor-ke-akhir-desember",
+  "category": "Aksi Korporasi",
+  "title": "SOUL: Laporan Keuangan Auditan 2025 [Molor] ke Akhir Desember",
+  "deck": "Menjawab permintaan Bursa, Mitra Tirta Buwana (SOUL) mengakui LK Auditan 2025 yang dijanjikan rampung 14 Agustus 2026 belum terbit, kini mundur ke akhir Desember karena status tanah pabrik belum bersertifikat HGB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:45:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SOUL_E023A_d5dece84-63f0-430d-a0ed-39b9d23101c6-20261210234555.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOUL",
+  "tags": [
+   "SOUL",
+   "Mitra Tirta Buwana",
+   "laporan keuangan auditan",
+   "going concern"
+  ],
+  "body": [
+   "PT Mitra Tirta Buwana Tbk (SOUL) menjawab surat permintaan penjelasan Bursa Efek Indonesia No. S-15099/BEI.PP1/12-2026 tertanggal 8 Desember 2026, melalui surat bernomor 021/DIR-MTB/XII-2026 yang ditandatangani Direktur Utama Kasmin. Poin utama yang disorot Bursa adalah belum disampaikannya Laporan Keuangan Auditan Tahun 2025, padahal perusahaan sebelumnya berjanji melalui surat 27 Juli 2025 akan menyelesaikannya paling lambat 14 Agustus 2026. Perseroan menyatakan penyebabnya adalah status tanah lokasi pabrik baru di Desa Bimomartani, Kecamatan Ngemplak, Kabupaten Sleman, yang hingga kini belum berstatus Hak Guna Bangunan (HGB) atas nama perusahaan, sehingga auditor independen meminta kepastian hukum atas aset tersebut sebelum laporan bisa diselesaikan. Manajemen menargetkan laporan tersebut baru bisa disampaikan pada akhir Desember 2026.",
+   "Terkait kondisi usaha, Perseroan mengonfirmasi bahwa laporan keuangan publik terakhir yang disampaikan adalah per 30 Juni 2025, dan sejak itu perusahaan mengalami kerugian yang memperbesar saldo defisit akibat penurunan pendapatan dan operasional yang masih tertekan. Pembangunan fisik pabrik baru di Bimomartani, yang dimulai Februari 2025 dengan target rampung Desember 2025, sudah selesai dan sudah digunakan. Namun pabrik itu belum beroperasi pada kapasitas optimal karena masih memerlukan penyempurnaan mesin produksi, fasilitas pendukung, penyesuaian proses, serta kenaikan permintaan pasar. Sumber pendanaan operasional saat ini berasal dari kas penjualan air minum dalam kemasan (AMDK), pengelolaan piutang dan modal kerja, serta dukungan dana dari pemegang saham sesuai kebutuhan, tanpa ada rencana aksi korporasi konkret seperti rights issue atau private placement yang sudah dipastikan.",
+   "Manajemen mengakui empat risiko utama yang mengancam kelangsungan usaha: tekanan keuangan akibat akumulasi kerugian, keterbatasan likuiditas untuk membayar pemasok dan karyawan, pabrik baru yang belum memberi kontribusi pendapatan optimal, serta ketergantungan pada dukungan pendanaan pemegang saham yang belum terealisasi secara pasti. Sebagai langkah mitigasi, Perseroan menyebut akan menekan biaya operasional, menyesuaikan volume produksi dengan permintaan aktual, memperluas kerja sama produksi (makloon) dengan pihak ketiga, memperketat penagihan piutang, dan jika perlu menyesuaikan skala kegiatan usaha sesuai kemampuan arus kas."
+  ],
+  "fotoAdegan": "Workers monitoring bottling machinery filling large water gallons on a factory production line, humid morning light through high windows",
+  "takeaway": "Laporan ini condong negatif bagi SOUL, karena memuat pengakuan going concern yang gamblang: target penyampaian laporan keuangan auditan sudah molor dari 14 Agustus ke akhir Desember 2026, defisit terus bertambah, dan pabrik baru yang sudah jadi masih belum menghasilkan pendapatan optimal. Yang tersentuh di sini adalah ekuitas, yaitu modal pemegang saham yang nilainya tergerus karena kerugian terus menumpuk jadi defisit, serta arus kas, yaitu uang masuk dan keluar perusahaan yang disebut sendiri sudah ketat sehingga pembayaran ke pemasok dan karyawan harus diatur berdasarkan prioritas. Keterlambatan laporan keuangan lebih dari setahun ini juga berarti investor publik belum punya data keuangan terbaru untuk menilai perusahaan secara utuh. Yang perlu dipantau berikutnya adalah apakah Perseroan benar menyampaikan Laporan Keuangan Auditan 2025 pada akhir Desember 2026 seperti target barunya, serta kelanjutan penyelesaian sertifikat HGB tanah pabrik yang menjadi syarat auditor untuk menuntaskan laporan itu.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen",
   "category": "UMKM",
   "title": "PNM Jangkau [1,7 Juta] Nasabah Lewat Bunga 8 Persen",
@@ -28,6 +126,97 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang konkret dari berita ini adalah realisasi bunga 8 persen untuk 1.756.879 nasabah sampai 6 Desember 2026, artinya target penyaluran program sudah tercapai pada tahun ini. Yang merasakan dampaknya adalah perempuan pelaku usaha ultra mikro, kelompok yang menurut PNM selama ini paling terbatas aksesnya ke layanan keuangan formal karena skala usahanya kecil. Arahnya tampak berlanjut, bukan berhenti di 2026, karena PNM sudah menyatakan optimistis menjangkau lebih banyak perempuan prasejahtera dengan bunga murah yang sama pada 2027. Yang masih kurang untuk memastikan arah itu adalah angka target penyaluran 2027 dan penjelasan dari mana selisih bunga ditutup, sebab pembiayaan berbunga rendah biasanya butuh penyangga dana agar PNM tidak menanggung kerugian sendirian. Itu baru akan terlihat jelas saat PNM mengumumkan rincian program pembiayaan untuk tahun depan.",
   "imageV": "mxhulm47"
+ },
+ {
+  "slug": "rights-issue-giaa-dilusi-maks-37-92-efektif-ojk-11-des",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue GIAA: [Dilusi] Maks 37,92%, Efektif OJK 11 Des",
+  "deck": "Materi public expose GIAA memuat pembaruan rights issue hingga 248,71 miliar saham baru dengan dilusi maksimal 37,92%, serta kinerja 9M 2026 di mana rugi bersih menyusut 3%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:39:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GIAA_E003_8aa04bbc-19f0-40c9-80fb-3644e25c7326-20261210233913.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GIAA",
+  "tags": [
+   "GIAA",
+   "Garuda Indonesia",
+   "rights issue",
+   "GMF AeroAsia"
+  ],
+  "body": [
+   "Garuda Indonesia (GIAA) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara yang akan digelar secara hybrid pada Selasa, 15 Desember 2026, pukul 15.00 hingga 16.00 WIB di Gedung Manajemen Garuda, Tangerang. Materi presentasi memuat pembaruan proses penawaran umum terbatas (rights issue) ketiga perseroan: hingga 248,71 miliar saham Seri E baru akan diterbitkan dengan nilai nominal Rp25 per saham, pada kisaran indikatif harga pelaksanaan Rp58 sampai Rp68 per saham. Harga final dan rasio penebusan akan diumumkan dalam prospektus.",
+   "Danantara Asset Management, pemegang 91,11% saham Garuda, akan menebus seluruh haknya bukan dengan uang tunai, melainkan dengan menyetorkan 82,10 miliar saham GMF AeroAsia yang setara 65,77% kepemilikan di perusahaan perawatan pesawat itu, dengan nilai Rp5,66 triliun. Lewat skema ini, Garuda kembali memegang mayoritas langsung di GMF AeroAsia tanpa mengubah pendapatan maupun laba konsolidasi, karena GMF AeroAsia memang sudah dikonsolidasikan sebelumnya. Pemegang saham publik yang ikut menebus haknya akan membayar tunai, dan dananya dialokasikan untuk program transformasi seperti penyegaran kabin, peningkatan layanan konektivitas di pesawat, dan pengecatan ulang badan pesawat. Jika pemegang saham publik tidak melaksanakan haknya, dilusi atau penyusutan porsi kepemilikan mereka bisa mencapai maksimal 37,92%.",
+   "Selain pembaruan rights issue, materi public expose juga memuat kinerja sembilan bulan 2026. Pendapatan grup naik 13,2% menjadi US$2.706,8 juta dari US$2.390,4 juta pada periode yang sama tahun lalu, didorong pendapatan penerbangan berjadwal yang naik 12,6% dan pendapatan non-penerbangan yang naik 31,3% menjadi US$322,8 juta. Di sisi lain, laba usaha (EBIT) justru turun 27,4% menjadi US$97,2 juta karena biaya bahan bakar melonjak 42,9% menjadi US$1.032,0 juta. Kerugian bersih kelompok usaha menyusut 3,0% menjadi US$179,3 juta dari US$185,0 juta, terbantu oleh turunnya beban keuangan. Dari sisi operasional, jumlah penumpang naik 6,6% menjadi 16,7 juta orang, ketepatan waktu penerbangan naik dari 86,2% menjadi 92,0%, dan jumlah pesawat yang layak terbang bertambah 17 unit menjadi 106 pesawat."
+  ],
+  "fotoAdegan": "Airport ground crew guiding a wide-body passenger aircraft toward the gate at dusk, tarmac lights glowing",
+  "takeaway": "Laporan ini kami nilai netral: rights issue memperkuat posisi Garuda di GMF AeroAsia dan menambah modal tanpa membebani kas karena mayoritas setoran berbentuk saham, tapi ada risiko dilusi yang nyata bagi pemegang saham publik, sementara kinerja operasional kuartal ini masih tertekan oleh bahan bakar. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: penambahan hingga 248,71 miliar saham baru memperbesar basis saham perseroan, sehingga laba per saham, yaitu laba bersih dibagi jumlah saham beredar, bisa makin mengecil per lembarnya kalau laba belum pulih sepenuhnya. Pelaku pasar juga mencermati beban bahan bakar yang naik tajam, karena itu yang membuat laba usaha turun 27,4% walau pendapatan tumbuh dua digit. Yang perlu dipantau berikutnya adalah target pernyataan efektif dari OJK pada 11 Desember 2026, serta periode perdagangan dan pelaksanaan hak pada 29 Desember 2026 sampai 7 Januari 2027, karena dari situ akan terlihat berapa banyak pemegang saham publik yang benar-benar menebus haknya dan seberapa besar dilusi yang akhirnya terjadi.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Public expose tahunan Garuda Indonesia"
+   }
+  ]
+ },
+ {
+  "slug": "shareholder-loan-adhi-ke-adcp-rp173-m-bunga-7-31",
+  "category": "Aksi Korporasi",
+  "title": "Shareholder Loan ADHI ke ADCP Rp173 M: [Bunga] 7,31%",
+  "deck": "ADHI menyalurkan pinjaman pemegang saham hingga Rp173 miliar ke ADCP berbunga 7,31% per tahun untuk membiayai refund konsumen dan penyelesaian proyek LRT City.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:29:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADCP_E019_3ac4d7db-1834-4303-9902-9a4ce975177f-20261210232913.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADCP",
+  "tags": [
+   "ADCP",
+   "ADHI",
+   "transaksi afiliasi",
+   "shareholder loan"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk (ADHI), pemegang 89,9996% saham PT Adhi Commuter Properti Tbk (ADCP), menyalurkan fasilitas pinjaman pemegang saham (shareholder loan) hingga Rp173 miliar kepada ADCP. Dana ini berasal dari Danantara Asset Management yang disalurkan lewat ADHI. Pinjaman berbunga 7,31 persen per tahun secara tetap, bertenor 12 bulan sejak penandatanganan perjanjian, dengan masa tenggang bunga 6 bulan pertama dan pelunasan pokok sekaligus di akhir tenor. Pinjaman ini dijamin hak tanggungan atas tanah milik ADCP senilai minimal 100 persen dari pokok. Dananya dipakai untuk mengembalikan dana (refund) ke konsumen dan membayar biaya penyelesaian konstruksi proyek-proyek LRT City.",
+   "Kantor Jasa Penilai Publik Ferdinand, Danar, Ichsan dan Rekan menilai transaksi ini wajar bagi ADCP. Nilai pinjaman Rp173 miliar setara 47,31 persen dari ekuitas ADCP per 30 Juni 2026 yang tercatat Rp365,65 miliar, sehingga transaksi ini masuk kategori transaksi material karena melebihi ambang 20 persen dari ekuitas. Karena ADHI adalah pemegang saham pengendali ADCP, transaksi ini juga tergolong transaksi afiliasi, meski penilai menyatakan tidak ada benturan kepentingan di dalamnya.",
+   "Dalam proforma keuangan per 30 Juni 2026, begitu seluruh dana cair, kas dan setara kas ADCP naik dari Rp11,86 miliar menjadi Rp184,86 miliar, sementara utang lain-lain ke pihak berelasi naik dari Rp622,17 miliar menjadi Rp795,17 miliar. Total aset ADCP naik menjadi Rp5,25 triliun dan total liabilitas naik menjadi Rp4,89 triliun, sementara ekuitas tetap di Rp365,65 miliar karena dana ini tercatat sebagai utang. Rasio utang terhadap ekuitas (DER) naik dari 5,55 kali menjadi 6,02 kali.",
+   "Penilai memperkirakan beban bunga setahun sekitar Rp12,82 miliar, sehingga total pokok dan bunga yang harus diselesaikan saat jatuh tempo sekitar Rp185,82 miliar. Proyeksi manajemen memperkirakan kas ADCP hanya Rp157,6 miliar di akhir 2026 dan Rp159,99 miliar di akhir 2027, setara 0,86 kali dari total kewajiban itu, atau kekurangan sekitar Rp25,83 miliar jika dilunasi tunai. Proyeksi ini mengandalkan pinjaman lain senilai Rp821,29 miliar pada 2027 dan mengasumsikan pinjaman shareholder loan ini dikonversi menjadi modal pada tahun yang sama, yang berpotensi mendilusi kepemilikan pemegang saham publik yang kini 10,0004 persen. Opsi pelunasan lain adalah pengalihan aset tanah, bangunan, atau unit berdasarkan penilaian independen, dengan ADCP memiliki aset real estat sekitar Rp4,5 triliun pada akhir 2026."
+  ],
+  "fotoAdegan": "Construction workers finishing exterior walls of a high-rise apartment tower beside an elevated light rail line, overcast afternoon.",
+  "takeaway": "Laporan ini condong negatif bagi ADCP, karena pinjaman pemegang saham ini pada dasarnya adalah talangan dari induk usaha di tengah tekanan likuiditas yang sudah terlihat dari tertundanya pembayaran bunga dan pokok obligasi ADCP pertengahan November lalu, dan kemampuan membayar kembali pinjaman ini pun diragukan dalam proyeksi penilai sendiri karena kas akhir 2027 cuma menutup 0,86 kali dari total kewajiban. Yang tersentuh adalah rasio utang terhadap ekuitas, yakni perbandingan utang dengan modal sendiri perusahaan, yang naik dari 5,55 kali menjadi 6,02 kali, sementara ekuitas belum berubah karena dana ini masih tercatat sebagai utang, bukan modal. Yang perlu dipantau berikutnya adalah penandatanganan perjanjian pinjaman definitif antara ADHI dan ADCP yang akan menentukan tanggal jatuh tempo pasti, serta keputusan pada 2027 soal konversi utang ini menjadi modal yang bisa mengurangi porsi kepemilikan pemegang saham publik dari 10,0004 persen saat ini.",
+  "sentimen": "negatif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Transaksi Afiliasi antara PT Adhi Karya (Persero) Tbk. kepada PT Adhi Commuter Properti Tbk."
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp199-26-miliar-suntik-modal-ke-bbp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp199,26 Miliar: [Suntik] Modal ke BBP",
+  "deck": "BUVA menambah penyertaan modal Rp199,259 miliar ke anak usahanya, PT Bukit Bali Permai, menaikkan kepemilikannya jadi 99,9998%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "10 Desember 2026",
+  "isoDate": "2026-12-10T23:05:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BUVA_E025A_a3b3d416-8f68-468f-a675-770baeefab43-20261210230507.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "Transaksi Afiliasi",
+   "Bukit Bali Permai",
+   "Penambahan Modal"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) menambah penyertaan modal ke anak usahanya, PT Bukit Bali Permai (BBP), sebesar Rp199.259.000.000 pada 8 Desember 2026. Transaksi ini dicatat sebagai transaksi afiliasi karena BUVA berstatus pengendali BBP, serta kedua perusahaan memiliki anggota direksi dan dewan komisaris yang sama.",
+   "Dengan tambahan modal ini, modal dasar BBP naik dari Rp100 miliar menjadi Rp600 miliar, sementara modal ditempatkan dan disetor penuh BBP naik dari Rp78.572.000.000 menjadi Rp277.831.000.000. Seluruh tambahan modal itu disetor oleh BUVA, sehingga jumlah saham BUVA di BBP naik dari 78.571.425 saham menjadi 277.830.425 saham, dan persentase kepemilikannya naik dari 99,999% menjadi 99,9998%. Pemegang saham minoritas BBP, PT Nusantara Bali Realti, tetap memegang 575 saham tanpa penambahan, sehingga porsinya otomatis turun dari 0,001% menjadi 0,0002% akibat membesarnya jumlah saham total.",
+   "Perseroan menyatakan transaksi ini tidak berdampak material terhadap operasional dan kelangsungan usaha BUVA. Secara hukum, transaksi mengubah struktur permodalan BBP. Secara keuangan, transaksi menambah nilai investasi BUVA pada BBP sekaligus menimbulkan pengeluaran kas BUVA sebesar nilai penyertaan modal tersebut. Transaksi ini dinyatakan wajar, namun tanpa melibatkan Kantor Jasa Penilai Publik atau penilai independen eksternal, karena kolom nama KJPP dan penilai independen pada dokumen dikosongkan."
+  ],
+  "fotoAdegan": "A luxury clifftop resort villa overlooking the Indian Ocean in Bali, infinity pool reflecting the late afternoon sky, no people in focus",
+  "takeaway": "Penilaian saya netral, karena ini pada dasarnya perpindahan dana di dalam grup usaha sendiri, dari induk ke anak usaha yang memang sudah dikuasai hampir sepenuhnya, bukan dana segar dari luar atau pelepasan aset ke pihak ketiga. Yang tersentuh adalah arus kas BUVA, yang berkurang Rp199,259 miliar karena dibayarkan sebagai setoran modal, namun di sisi lain nilai investasi BUVA pada BBP di laporan keuangan naik dengan jumlah yang sama, sehingga secara konsolidasi kekayaan grup tidak berubah, hanya berpindah pos dari kas menjadi investasi jangka panjang. Dokumen ini tidak menyebutkan agenda RUPS atau tenggat baru apa pun ke depan, sehingga yang perlu dipantau pembaca adalah laporan keuangan BUVA periode berikutnya untuk melihat bagaimana tambahan modal ini benar-benar dipakai oleh BBP, terutama karena penilaian kewajaran transaksi dibuat tanpa penilai independen eksternal.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
  },
  {
   "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
@@ -19043,8 +19232,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WSKT [Diundur] ke 15 Desember dari 2 Desember",
-  "deck": "Waskita mengundurkan jadwal Public Expose Tahunan 2026 dari 2 Desember menjadi 15 Desember 2026, sementara proses pembukaan suspensi saham masih menunggu syarat administratif ke BEI.",
+  "title": "Public Expose WSKT 15 Desember: [NKB] Kontrak Baru Susut ke Rp7,4 T",
+  "deck": "Waskita menyerahkan materi Public Expose 15 Desember ke BEI: kontrak baru susut ke Rp7,4 triliun, muncul utang regres klaim penjaminan Rp722 miliar, ekuitas masih tipis Rp1,0 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T23:01:20",
@@ -19058,13 +19247,13 @@ var ARTICLES = [
    "Waskita Karya"
   ],
   "body": [
-   "PT Waskita Karya (Persero) Tbk (WSKT) mengundurkan jadwal Public Expose Tahunan 2026 yang semula direncanakan Rabu, 2 Desember 2026, menjadi Selasa, 15 Desember 2026, pukul 10.00 WIB. Perubahan ini disampaikan lewat surat Nomor 1284/WK/DIR/2026 tanggal 30 November 2026, merujuk pada surat sebelumnya Nomor 1216/WK/DIR/2026 tanggal 17 November 2026. Acara tetap digelar daring lewat Zoom Webinar dengan pembicara jajaran Direksi Waskita, dan peserta bisa mendaftar lewat tautan bit.ly/PubexWSKT_2026. Perseroan menyebut materi Public Expose sudah disampaikan sebelumnya, sehingga isinya masih sama dengan yang sudah dilaporkan ke Bursa Efek Indonesia.",
-   "Materi yang sudah beredar itu memuat kinerja sembilan bulan pertama 2026 (9M26): pendapatan usaha Rp8,1 triliun, naik 53,7 persen dibanding periode sama tahun lalu, terutama dari kontrak baru proyek Kementerian Pekerjaan Umum, PT Waskita Sriwijaya Tol, dan PT Trans Jabar Tol. Rugi bersih menyempit 9,1 persen menjadi Rp3,3 triliun, dari Rp3,6 triliun pada 9M25, didorong kenaikan pendapatan dan beban keuangan yang turun 1,6 persen menjadi Rp2,8 triliun. Namun total ekuitas perusahaan terus menyusut, dari Rp7,9 triliun di akhir 2024 menjadi Rp3,7 triliun di akhir 2025, dan tersisa Rp1,0 triliun per akhir September 2026, sementara total liabilitas mencapai Rp72,0 triliun berbanding total aset Rp73,1 triliun.",
-   "Soal suspensi saham yang berlaku sejak 8 Mei 2023, Waskita menyatakan seluruh rangkaian restrukturisasi dan klaim penjaminan pemerintah sudah selesai, dengan persetujuan restrukturisasi diperoleh 3 September 2026. Perseroan saat ini sedang memenuhi persyaratan administratif ke Bursa Efek Indonesia sebagai tahap sebelum saham bisa diperdagangkan kembali. Per 31 Oktober 2026, jumlah saham beredar WSKT mencapai 28.806.807.016 lembar, dengan saham free float 7.101.173.654 lembar atau 24,65 persen dari saham beredar, dan kapitalisasi pasar Rp5,82 triliun berdasarkan harga terakhir Rp202 per lembar. Komposisi pemegang saham adalah PT Danantara Asset Management 74,60 persen, Badan Pengaturan BUMN 0,75 persen, dan publik 24,65 persen.",
-   "Dari sisi restrukturisasi utang, pokok utang Master Restructuring Agreement (MRA) perbankan turun dari Rp26,3 triliun pada Oktober 2024 menjadi Rp23,8 triliun pada Oktober 2026, termasuk pelunasan dini sekitar Rp1,5 triliun dari hasil divestasi Tol Cimanggis-Cibitung. Utang Kredit Modal Kerja Perbankan (KMKP) turun dari Rp5,2 triliun menjadi Rp5,0 triliun dengan tenor diperpanjang dua tahun hingga Oktober 2026. Perseroan juga telah merestrukturisasi obligasi non-penjaminan senilai Rp4,7 triliun dalam 4 seri berbunga 5 persen per tahun jatuh tempo 2034, serta obligasi dan sukuk penjaminan senilai Rp4,3 triliun dalam 5 seri berbunga 6-7 persen per tahun."
+   "PT Waskita Karya (Persero) Tbk (WSKT) pada 10 Desember 2026 menyerahkan materi lengkap yang akan dipaparkan dalam Public Expose Tahunan 2026 ke Bursa Efek Indonesia, menjelang acara yang dijadwalkan Selasa, 15 Desember 2026 pukul 10.00 WIB. Materi ini merinci dua hal yang belum pernah diungkap sebelumnya. Pertama, nilai kontrak baru (NKB) Waskita Grup, yakni nilai proyek baru yang berhasil didapat perusahaan, terus menyusut dari Rp20,2 triliun sepanjang 2022 menjadi hanya Rp7,4 triliun dalam sepuluh bulan pertama 2026, dengan tingkat kemenangan tender baru 20 persen. Kedua, muncul rincian utang baru bernama utang regres atas klaim penjaminan sebesar Rp722 miliar, yaitu utang yang timbul karena pemerintah lebih dulu membayarkan sebagian kewajiban Waskita ke kreditor lewat program penjaminan, dan kini ditagihkan balik ke perusahaan dengan bunga 4,62 sampai 9 persen per tahun serta jatuh tempo pada 2031.",
+   "Materi ini juga menegaskan ulang kinerja sembilan atau sepuluh bulan pertama 2026 yang sudah dilaporkan sebelumnya. Pendapatan usaha naik 53,7 persen secara tahunan menjadi Rp8,1 triliun, didorong kontrak dari proyek Kementerian Pekerjaan Umum, PT Waskita Sriwijaya Tol, dan PT Trans Jabar Tol. Rugi bersih menyempit 9,1 persen menjadi Rp3,3 triliun. Namun laba kotor justru turun 2,1 persen menjadi sekitar Rp1,0 triliun akibat kenaikan harga material, sebuah angka yang baru terungkap detailnya dalam materi ini. Total ekuitas perusahaan tetap tipis di Rp1,0 triliun per akhir September 2026, jauh menyusut dari Rp7,9 triliun di akhir 2024, sementara total liabilitas mencapai Rp72,0 triliun berbanding total aset Rp73,1 triliun.",
+   "Soal restrukturisasi utang, materi ini merinci ulang bahwa pokok pinjaman Master Restructuring Agreement (MRA) perbankan turun dari Rp26,3 triliun pada Oktober 2024 menjadi Rp23,8 triliun pada Oktober 2026, termasuk pelunasan dini sekitar Rp1,5 triliun dari hasil divestasi Tol Cimanggis-Cibitung. Utang Kredit Modal Kerja Perbankan turun dari Rp5,2 triliun menjadi Rp5,0 triliun dengan tenor diperpanjang dua tahun hingga Oktober 2026. Obligasi non-penjaminan senilai Rp4,7 triliun dalam 4 seri berbunga 5 persen jatuh tempo 2034, serta obligasi dan sukuk penjaminan senilai Rp4,3 triliun dalam 5 seri berbunga 6 sampai 7 persen, tidak berubah dari yang sudah dilaporkan sebelumnya.",
+   "Status suspensi saham WSKT yang berlaku sejak 8 Mei 2023 juga tidak berubah. Perseroan sudah mengantongi persetujuan restrukturisasi sejak 3 September 2026 dan menyelesaikan klaim penjaminan pemerintah, namun saat ini masih memenuhi persyaratan administratif ke Bursa Efek Indonesia sebelum saham bisa diperdagangkan kembali. Per 31 Oktober 2026, jumlah saham beredar WSKT mencapai 28.806.807.016 lembar dengan saham beredar bebas (free float) 7.101.173.654 lembar atau 24,65 persen, kapitalisasi pasar Rp5,82 triliun berdasarkan harga terakhir Rp202 per lembar. Komposisi pemegang saham tetap PT Danantara Asset Management 74,60 persen, Badan Pengaturan BUMN 0,75 persen, dan publik 24,65 persen."
   ],
   "fotoAdegan": "Workers inspecting rebar on an elevated highway construction site in Indonesia, cranes visible in the background at midday.",
-  "takeaway": "Laporan ini netral bagi Waskita karena isinya sekadar pengunduran jadwal acara publik, bukan perubahan materi keuangan atau status suspensi. Dokumen ini sendiri tidak menyentuh pos-pos kinerja seperti ekuitas, beban bunga, atau jumlah saham beredar, tapi angka-angka yang sudah terungkap sebelumnya, yakni ekuitas yang susut ke Rp1,0 triliun dan rugi bersih Rp3,3 triliun pada September 2026, tetap jadi latar penting di acara ini karena ekuitas adalah bantal pengaman bagi pemegang saham jika perusahaan bermasalah keuangan, dan bantal itu kini sangat menipis. Public Expose penting dipantau karena di sana manajemen biasanya menjelaskan langsung rencana pemulihan keuangan dan progres pembukaan suspensi kepada investor, bukan hanya lewat dokumen tertulis ke bursa. Yang perlu dipantau selanjutnya adalah Public Expose Tahunan pada 15 Desember 2026 pukul 10.00 WIB, serta kelanjutan pemenuhan syarat administratif ke Bursa Efek Indonesia yang akan menentukan kapan saham WSKT, yang disuspensi sejak Mei 2023, bisa diperdagangkan kembali.",
+  "takeaway": "Materi yang akhirnya disampaikan Waskita ke bursa ini bernada netral, karena angka-angka inti seperti kenaikan pendapatan dan penyempitan rugi sudah diketahui publik sejak materi serupa diungkap bulan lalu, sementara dua rincian yang baru muncul belum mengubah gambaran besar perusahaan. Pos yang tersentuh adalah ekuitas, yang masih tipis di Rp1,0 triliun sehingga jadi bantal pengaman yang kian menipis bagi pemegang saham jika terjadi masalah keuangan, dan nilai kontrak baru yang jadi indikator pendapatan masa depan karena mencerminkan proyek yang baru didapat, dan angka ini turun tajam dari Rp20,2 triliun pada 2022 menjadi Rp7,4 triliun dalam sepuluh bulan pertama 2026. Rincian utang regres klaim penjaminan Rp722 miliar yang baru terungkap juga tergolong kecil dibanding total liabilitas Rp72,0 triliun, sehingga belum menjadi sinyal baru yang signifikan. Yang perlu dipantau berikutnya adalah pemaparan langsung manajemen pada Public Expose Tahunan 15 Desember 2026 pukul 10.00 WIB, terutama soal progres pemenuhan syarat administratif ke Bursa Efek Indonesia yang akan menentukan kapan saham WSKT, yang disuspensi sejak Mei 2023, bisa diperdagangkan kembali.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -19080,9 +19269,15 @@ var ARTICLES = [
     "ringkas": "Public Expose Tahunan WSKT diundur dari 2 Desember menjadi 15 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_WSKT_E003_d616dec0-0190-4a22-95a8-f1ffad09cea6-20261130201151.pdf",
     "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-10T22:28:45",
+    "ringkas": "Materi Public Expose WSKT ke BEI mengungkap kontrak baru susut ke Rp7,4 triliun dan utang regres klaim penjaminan Rp722 miliar yang baru terungkap.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WSKT_E003_2838ad91-424f-4b65-a5aa-87e75bc194eb-20261210222846.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-11-30T20:11:50"
+  "diperbarui": "2026-12-10T22:28:45"
  },
  {
   "slug": "cass-kuartal-iii-2026-laba-bersih-naik-7-5-jadi-rp680-miliar",
@@ -54328,8 +54523,8 @@ var ARTICLES = [
  {
   "slug": "futr-jadwalkan-rupslb-14-desember-agenda-belum-diumumkan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FUTR 14 Desember: [Agenda] Tambah Usaha dan Ganti Direksi",
-  "deck": "FUTR mengumumkan agenda resmi RUPSLB 14 Desember 2026: persetujuan penambahan kegiatan usaha sesuai KBLI 2025 dan perubahan susunan direksi. Pemanggilan resmi diterbitkan 20 November 2026.",
+  "title": "RUPSLB FUTR 14 Desember: [Lokasi] Pindah ke Hotel Gran Mahakam",
+  "deck": "FUTR mengubah lokasi RUPSLB 14 Desember 2026 dari Gedung Graha Parama ke Hotel Gran Mahakam, Kebayoran Baru. Waktu dan agenda, yaitu penambahan usaha dan pergantian direksi, tidak berubah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T21:55:40",
@@ -54339,16 +54534,16 @@ var ARTICLES = [
   "tags": [
    "FUTR",
    "RUPSLB",
-   "Direksi",
-   "KBLI 2025"
+   "Pergantian Direksi",
+   "Futura Energi Global"
   ],
   "body": [
-   "PT Futura Energi Global Tbk (FUTR) akhirnya mengumumkan agenda resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Senin, 14 Desember 2026 pukul 11:00 WIB. Lewat pemanggilan resmi yang diterbitkan 20 November 2026, perseroan menyebut dua mata acara: persetujuan penambahan kegiatan usaha termasuk perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, serta perubahan susunan Direksi Perseroan.",
-   "Rapat akan berlangsung di Gedung GrahaParama, Jalan KH Achmad Dahlan No. 69 A-B, Kramat Pela, Kebayoran Baru, Jakarta Selatan, dengan pilihan hadir secara fisik atau elektronik lewat Electronic General Meeting System milik PT Kustodian Sentral Efek Indonesia (eASY.KSEI). Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per penutupan perdagangan 19 November 2026.",
-   "RUPSLB ini sebelumnya hanya diumumkan sebatas jadwal pada awal November, tanpa agenda, sehingga pasar belum bisa menilai dampaknya. Rencana ini muncul tidak lama setelah FUTR melaporkan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga penambahan lini usaha dan pergantian direksi bisa dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnis."
+   "PT Futura Energi Global Tbk (FUTR) mengubah tempat penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang tetap digelar Senin, 14 Desember 2026 pukul 11.00 WIB. Lewat surat bernomor 115/FUTR-OJK/RUPS/XII/2026 tertanggal 10 Desember 2026, perseroan memindahkan lokasi dari Gedung Graha Parama, Jalan KH Achmad Dahlan No. 69 A-B, Kramat Pela, Kebayoran Baru, ke Hotel Gran Mahakam, Jalan Mahakam I No. 6, Kebayoran Baru, Jakarta Selatan 12130.",
+   "Perseroan menegaskan bahwa agenda dan ketentuan RUPSLB tetap mengikuti pemanggilan resmi yang sudah diterbitkan 20 November 2026, yaitu persetujuan penambahan kegiatan usaha sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 beserta perubahan Pasal 3 Anggaran Dasar, dan perubahan susunan Direksi Perseroan. Pemegang saham yang berhak hadir, baik fisik maupun elektronik lewat eASY.KSEI, tetap ditentukan dari Daftar Pemegang Saham per penutupan perdagangan 19 November 2026.",
+   "RUPSLB ini muncul tidak lama setelah FUTR melaporkan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga rencana penambahan lini usaha dan pergantian direksi masih dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnis. Dokumen perubahan lokasi ini sendiri tidak menyebut nama direksi baru maupun rincian lini usaha tambahan, sehingga agenda inti RUPSLB belum berubah, hanya tempatnya."
   ],
   "fotoAdegan": "Empty corporate boardroom in a Jakarta office tower with a video conferencing camera on the table and city skyline through large windows, soft morning light",
-  "takeaway": "Pemanggilan ini netral bagi FUTR karena agenda yang dibuka, yaitu penambahan izin usaha dan pergantian direksi, belum menyertakan satu angka pun yang bisa dihitung dampaknya ke kantong pemegang saham. Tidak ada pos ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang langsung tersentuh dari dua agenda ini, karena keduanya soal izin usaha dan susunan pengurus, bukan soal modal atau utang. Penambahan lini usaha baru memang bisa membuka sumber pendapatan tambahan kalau benar dieksekusi, sementara pergantian direksi bisa mengubah arah strategi perseroan tergantung siapa yang masuk menggantikan siapa, tapi dokumen ini belum menyebut nama. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 14 Desember 2026 pukul 11:00 WIB, terutama nama direksi baru dan rincian lini usaha yang disetujui, karena di situlah baru bisa dinilai apakah langkah ini benar mengubah fundamental perseroan yang belakangan mencatat rugi bersih Rp7,75 miliar.",
+  "takeaway": "Perubahan ini netral bagi FUTR karena isinya murni soal lokasi acara, bukan soal uang atau keputusan bisnis. Tidak ada pos ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang tersentuh, sebab yang berubah hanya gedung tempat rapat digelar, dari Gedung Graha Parama ke Hotel Gran Mahakam, sementara tanggal, jam, dan agenda tetap sama. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Senin, 14 Desember 2026 pukul 11.00 WIB di Hotel Gran Mahakam, Kebayoran Baru, terutama nama direksi baru dan rincian lini usaha tambahan yang disetujui, karena di situlah baru ada fakta yang benar memengaruhi arah bisnis perseroan setelah rugi bersih Rp7,75 miliar yang dicatatnya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -54356,9 +54551,15 @@ var ARTICLES = [
     "ringkas": "FUTR mengumumkan agenda RUPSLB 14 Desember: penambahan usaha sesuai KBLI 2025 dan pergantian direksi.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_FUTR_E002_9e9eb77d-ce1e-466a-aa4d-878d43a32fbc-20261123234436.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-10T23:30:30",
+    "ringkas": "FUTR memindahkan lokasi RUPSLB 14 Desember 2026 ke Hotel Gran Mahakam, Kebayoran Baru; waktu dan agenda tidak berubah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_FUTR_E019_e6d36520-802d-4d97-a9f0-984449c303a7-20261210233031.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Perubahan Tempat Penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-23T23:44:35",
+  "diperbarui": "2026-12-10T23:30:30",
   "jadwal": [
    {
     "tanggal": "2026-11-19",
@@ -54369,8 +54570,12 @@ var ARTICLES = [
     "acara": "Pemanggilan resmi RUPSLB diterbitkan"
    },
    {
+    "tanggal": "2026-12-10",
+    "acara": "Pemberitahuan perubahan tempat RUPSLB diterbitkan"
+   },
+   {
     "tanggal": "2026-12-14",
-    "acara": "RUPSLB membahas penambahan usaha dan pergantian direksi"
+    "acara": "RUPSLB di Hotel Gran Mahakam membahas penambahan usaha dan pergantian direksi"
    }
   ],
   "peristiwa": "rups"

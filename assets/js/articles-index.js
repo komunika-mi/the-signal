@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "brrc-jawab-bursa-akui-salah-saji-lk-piutang-gfl-mundur-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "BRRC Jawab Bursa: [Akui] Salah Saji LK, Piutang GFL Mundur ke 2027",
+  "deck": "BRRC mengakui kesalahan penyajian uang muka dan piutang usaha, memperpanjang tenggat piutang GFL ke 31 Maret 2027, dan menyambut rencana site visit BEI.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BRRC",
+   "laporan keuangan",
+   "piutang usaha",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BRRC_E023A_df045ccf-1807-4030-9653-467f89500b69-20261210235706.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "futr-ajukan-penambahan-kbli-holding-energi-rupslb-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "FUTR Ajukan Penambahan KBLI Holding Energi, [RUPSLB] 14 Desember",
+  "deck": "FUTR merevisi studi kelayakan rencana penambahan KBLI Aktivitas Perusahaan Induk dan Administrasi Kantor setelah diminta OJK; RUPSLB 14 Desember 2026 akan memutuskan persetujuannya.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FUTR",
+   "RUPSLB",
+   "KBLI",
+   "energi hijau"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_FUTR_E019_b2571c2a-1f73-44a6-a728-1c71ec83dbf9-20261210235117.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "soul-laporan-keuangan-auditan-2025-molor-ke-akhir-desember",
+  "category": "Aksi Korporasi",
+  "title": "SOUL: Laporan Keuangan Auditan 2025 [Molor] ke Akhir Desember",
+  "deck": "Menjawab permintaan Bursa, Mitra Tirta Buwana (SOUL) mengakui LK Auditan 2025 yang dijanjikan rampung 14 Agustus 2026 belum terbit, kini mundur ke akhir Desember karena status tanah pabrik belum bersertifikat HGB.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOUL",
+   "Mitra Tirta Buwana",
+   "laporan keuangan auditan",
+   "going concern"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SOUL_E023A_d5dece84-63f0-430d-a0ed-39b9d23101c6-20261210234555.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen",
   "category": "UMKM",
   "title": "PNM Jangkau [1,7 Juta] Nasabah Lewat Bunga 8 Persen",
@@ -20,6 +68,54 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483076-pnm-lebarkan-akses-pembiayaan-tembus-17-juta-nasabah-penerima-kpps-8-persen"
+ },
+ {
+  "slug": "rights-issue-giaa-dilusi-maks-37-92-efektif-ojk-11-des",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue GIAA: [Dilusi] Maks 37,92%, Efektif OJK 11 Des",
+  "deck": "Materi public expose GIAA memuat pembaruan rights issue hingga 248,71 miliar saham baru dengan dilusi maksimal 37,92%, serta kinerja 9M 2026 di mana rugi bersih menyusut 3%.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GIAA",
+   "Garuda Indonesia",
+   "rights issue",
+   "GMF AeroAsia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GIAA_E003_8aa04bbc-19f0-40c9-80fb-3644e25c7326-20261210233913.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "shareholder-loan-adhi-ke-adcp-rp173-m-bunga-7-31",
+  "category": "Aksi Korporasi",
+  "title": "Shareholder Loan ADHI ke ADCP Rp173 M: [Bunga] 7,31%",
+  "deck": "ADHI menyalurkan pinjaman pemegang saham hingga Rp173 miliar ke ADCP berbunga 7,31% per tahun untuk membiayai refund konsumen dan penyelesaian proyek LRT City.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADCP",
+   "ADHI",
+   "transaksi afiliasi",
+   "shareholder loan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADCP_E019_3ac4d7db-1834-4303-9902-9a4ce975177f-20261210232913.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp199-26-miliar-suntik-modal-ke-bbp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp199,26 Miliar: [Suntik] Modal ke BBP",
+  "deck": "BUVA menambah penyertaan modal Rp199,259 miliar ke anak usahanya, PT Bukit Bali Permai, menaikkan kepemilikannya jadi 99,9998%.",
+  "date": "10 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "Transaksi Afiliasi",
+   "Bukit Bali Permai",
+   "Penambahan Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BUVA_E025A_a3b3d416-8f68-468f-a675-770baeefab43-20261210230507.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
@@ -6410,105 +6506,6 @@ var ARTICLES = [
    "Telkom Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_TLKM_E023A_aa6fd3e8-4590-4ced-ab49-d1147f995ea2-20261202222847.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan",
-  "category": "UMKM",
-  "title": "PNM Genjot Penyaluran Kredit Bunga [8 Persen] untuk Perempuan",
-  "deck": "PNM memperkuat pendampingan petugas lapangan untuk memperluas penyaluran kredit berbunga 8 persen bagi target 1,7 juta perempuan prasejahtera lewat program KPPS.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/pnm-genjot-penyaluran-kredit-bunga-8-persen-untuk-perempuan.jpg",
-  "imageV": "mx6exozj",
-  "tags": [
-   "PNM",
-   "KPPS",
-   "kredit perempuan",
-   "UMKM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481620-pnm-perkuat-pelayanan-untuk-perluas-penyaluran-kpps-8-persen"
- },
- {
-  "slug": "sqmi-dirut-oktavia-mundur-plt-andrianto-gantikan-30-nov",
-  "category": "Aksi Korporasi",
-  "title": "SQMI: Dirut Oktavia Mundur, [Plt] Andrianto Gantikan 30 Nov",
-  "deck": "RUPST Wilton Makmur Indonesia menyetujui pengunduran diri Direktur Utama efektif 30 November 2026; Andrianto D. Lawrence jadi Plt Dirut.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SQMI",
-   "Wilton Makmur Indonesia",
-   "pergantian direksi",
-   "RUPST"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_SQMI_E036_84ae7dbc-3ddf-4897-8a90-405c572841cc-20261202220545.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar",
-  "category": "Industri",
-  "title": "IYMA Berdiri, [Benahi] Izin dan Marina Kapal Pesiar",
-  "deck": "Asosiasi baru pelaku usaha yacht nasional, IYMA, resmi berdiri untuk menyatukan suara industri yang selama ini terpecah dalam urusan izin dan infrastruktur marina.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/iyma-berdiri-benahi-izin-dan-marina-kapal-pesiar.jpg",
-  "imageV": "mx69lbwd",
-  "tags": [
-   "kapal pesiar",
-   "IYMA",
-   "wisata bahari",
-   "marina"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481618-asosiasi-kapal-pesiar-maritim-indonesia-resmi-berdiri"
- },
- {
-  "slug": "mknt-revisi-laporan-keuangan-interim-usai-permintaan-bei",
-  "category": "Aksi Korporasi",
-  "title": "MKNT Revisi Laporan Keuangan [Interim] Usai Permintaan BEI",
-  "deck": "MKNT menjawab permintaan penjelasan lanjutan BEI soal pemilik anak usaha energi HBEH, sekaligus menyatakan laporan keuangan kuartal III 2026 akan direvisi.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "Bursa Efek Indonesia",
-   "struktur kepemilikan",
-   "revisi laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_MKNT_E023A_2133518d-acfd-4fb0-9c50-fdc8fb2cd414-20261202213253.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kementerian-transmigrasi-raih-opini-wtp-dari-bpk",
-  "category": "Makroekonomi",
-  "title": "Kementerian Transmigrasi Raih Opini [WTP] dari BPK",
-  "deck": "Kementerian Transmigrasi menuntaskan 26 rekomendasi BPK dan menyetor Rp2,69 miliar ke kas negara, meraih opini WTP serta apresiasi Komisi V DPR.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/kementerian-transmigrasi-raih-opini-wtp-dari-bpk.jpg",
-  "imageV": "mx69lcbu",
-  "tags": [
-   "Kementerian Transmigrasi",
-   "BPK",
-   "DPR",
-   "WTP"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481599-kementerian-transmigrasi-tuntaskan-seluruh-rekomendasi-bpk-tahun-2025"
- },
- {
-  "slug": "wika-gagal-bayar-kupon-obligasi-dan-sukuk-rupo-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "WIKA Gagal Bayar Kupon Obligasi dan Sukuk, [RUPO] 30 Desember",
-  "deck": "WIKA dinyatakan lalai membayar bunga obligasi dan bagi hasil sukuk yang jatuh tempo 3 November 2026; RUPO/RUPSU empat seri surat utang digelar 30 Desember.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "obligasi",
-   "sukuk",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WIKA_E019_17562005-a97d-4dc2-851d-88469463526a-20261202200411.pdf",
   "sourceLabel": "IDX"
  }
 ];

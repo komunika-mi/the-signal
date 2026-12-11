@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "xjzft1f9crc",
+  "title": "Strategi Pemerintah Jaga Daya Beli Kelas Menengah ke Bawah",
+  "category": "Makroekonomi",
+  "program": "tvOneNews",
+  "summary": "Pemimpin redaksi tvOne mempertanyakan strategi pemerintah dalam menjaga daya beli masyarakat kelas menengah bawah di tengah tantangan ekonomi domestik saat ini.",
+  "takeaway": "Daya beli kelas menengah bawah adalah indikator penting kesehatan ekonomi rumah tangga yang relevan dipantau pembaca The Signal."
+ },
+ {
   "id": "EBuDnmdIkZ8",
   "title": "Presiden Prabowo: Jangan Ada Manipulasi Bisnis",
   "category": "Bisnis",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Kadin DKI Jakarta memberikan penghargaan kepada sekitar 30 perusahaan yang lolos seleksi Kadin DKI Jakarta Award 2026 atas kinerja yang produktif dan berdampak.",
   "takeaway": "Ajang ini memberi gambaran pelaku usaha di Jakarta yang dinilai berkinerja baik, relevan bagi pembaca yang mengikuti dinamika dunia bisnis ibu kota."
- },
- {
-  "id": "STPbvers8-Q",
-  "title": "Perang AS-Iran Guncang Ekonomi Global, Dua Negara Jatuh ke Resesi",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Konflik militer Amerika Serikat dan Iran disebut memicu guncangan ekonomi global, dengan setidaknya dua negara yang kini jatuh ke jurang resesi menjelang akhir 2026.",
-  "takeaway": "Penting dipantau karena menggambarkan bagaimana rambatan konflik geopolitik bisa menyeret stabilitas ekonomi dunia menjelang 2027."
  }
 ];

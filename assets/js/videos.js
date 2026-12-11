@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "xjzft1f9crc",
+  "title": "Strategi Pemerintah Jaga Daya Beli Kelas Menengah ke Bawah",
+  "category": "Makroekonomi",
+  "program": "tvOneNews",
+  "summary": "Pemimpin redaksi tvOne mempertanyakan strategi pemerintah dalam menjaga daya beli masyarakat kelas menengah bawah di tengah tantangan ekonomi domestik saat ini.",
+  "takeaway": "Daya beli kelas menengah bawah adalah indikator penting kesehatan ekonomi rumah tangga yang relevan dipantau pembaca The Signal.",
+  "terbit": "2026-12-11T15:16:19+00:00"
+ },
+ {
   "id": "EBuDnmdIkZ8",
   "title": "Presiden Prabowo: Jangan Ada Manipulasi Bisnis",
   "category": "Bisnis",

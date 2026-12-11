@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
+  "category": "Perbankan",
+  "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
+  "deck": "Bank bjb turut mendukung Anugerah Guru Linuhung Jawa Barat 2026 di Bandung, sekaligus menyerahkan penghargaan program Tabungan Pelajar bjb KEJAR Istimewa.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026.jpg",
+  "imageV": "mxj6rwic",
+  "tags": [
+   "bank bjb",
+   "Anugerah Guru Linuhung",
+   "Jawa Barat",
+   "Tabungan Pelajar"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483240-bank-bjb-dorong-kemajuan-pendidikan-dan-penghargaan-bagi-guru"
+ },
+ {
+  "slug": "mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm",
+  "category": "UMKM",
+  "title": "Mandiri Mikro Fest 2026 Rambah [5 Kota], Dampingi 300 UMKM",
+  "deck": "Program pendampingan UMKM dari Bank Mandiri ini menjaring 1.730 pelaku usaha di lima kota dan memilih 300 untuk pelatihan, pemasaran digital, dan akses pembiayaan.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm.jpg",
+  "imageV": "mxj6rwz9",
+  "tags": [
+   "UMKM",
+   "Mandiri Mikro Fest 2026",
+   "Pemasaran Digital UMKM",
+   "Kredit Usaha Mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483235-mandiri-mikro-fest-2026-dampingi-umkm-naik-kelas-dan-perluas-pasar-di-5-kota"
+ },
+ {
+  "slug": "bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur",
+  "category": "UMKM",
+  "title": "BRI Salurkan [KUR] Rp211 Triliun ke 3,98 Juta Debitur",
+  "deck": "BRI merealisasikan KUR Rp211,07 triliun kepada 3,98 juta debitur UMKM sepanjang Januari-November 2026, setara 93,81 persen dari target tahunan Rp225 triliun.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur.jpg",
+  "imageV": "mxj6rxhp",
+  "tags": [
+   "BRI",
+   "KUR",
+   "UMKM",
+   "ekonomi kerakyatan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483229-bri-salurkan-kur-rp21107-triliun-kepada-398-juta-debitur-di-pelosok-negeri"
+ },
+ {
   "slug": "kredit-bni-soho-diperpanjang-plafon-jaminan-tender-rp600-m",
   "category": "Aksi Korporasi",
   "title": "Kredit BNI-SOHO [Diperpanjang], Plafon Jaminan Tender Rp600 M",
@@ -6458,55 +6509,6 @@ var ARTICLES = [
    "Cahaya Bintang Medan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CBMF_E019_31251048-48f1-468e-83c7-163460ecadda-20261203180700.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose WEGE 8 Desember: Kontrak Baru [Tembus] Rp1,5 Triliun",
-  "deck": "Hasil Public Expose WEGE 8 Desember: kontrak baru sudah lampaui Rp1,5 triliun per November 2026, diproyeksikan Rp2,8 triliun akhir tahun; divestasi aset ditargetkan kuartal I-II 2027.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WEGE",
-   "Public Expose",
-   "Kontrak Baru",
-   "Divestasi Aset"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_WEGE_E003_c22a1c09-fa25-4b6b-920f-d8652522a26e-20261203173014.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bni-teken-mou-transisi-energi-di-new-asia-forum",
-  "category": "Perbankan",
-  "title": "BNI Teken MoU [Transisi] Energi di New Asia Forum",
-  "deck": "BNI menandatangani MoU dengan PLN dan Danantara Investment Management di New Asia Forum 2026 untuk memperluas pembiayaan transisi energi dan proyek investasi nasional.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/bni-teken-mou-transisi-energi-di-new-asia-forum.jpg",
-  "imageV": "mx7jp3me",
-  "tags": [
-   "BNI",
-   "New Asia Forum",
-   "Danantara",
-   "PLN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481768-bni-perluas-kerja-sama-investasi-dan-pembiayaan-di-new-asia-forum-2026"
- },
- {
-  "slug": "smmt-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "SMMT Umumkan Dematerialisasi Saham Warkat, [Tenggat] 5 Mei 2030",
-  "deck": "Golden Eagle Energy (SMMT) meminta pemegang saham bersertifikat fisik mengonversi sahamnya menjadi elektronik lewat PT Adimitra Jasa Korpora, paling lambat 5 Mei 2030.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMMT",
-   "dematerialisasi saham",
-   "OJK",
-   "Golden Eagle Energy"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMMT_E019_6ea67e1d-2e71-4506-82b5-760b644860b8-20261203172031.pdf",
   "sourceLabel": "IDX"
  }
 ];

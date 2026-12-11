@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
+  "category": "Perbankan",
+  "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
+  "deck": "Bank bjb turut mendukung Anugerah Guru Linuhung Jawa Barat 2026 di Bandung, sekaligus menyerahkan penghargaan program Tabungan Pelajar bjb KEJAR Istimewa.",
+  "image": "assets/img/bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T22:04:45+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483240-bank-bjb-dorong-kemajuan-pendidikan-dan-penghargaan-bagi-guru",
+  "tags": [
+   "bank bjb",
+   "Anugerah Guru Linuhung",
+   "Jawa Barat",
+   "Tabungan Pelajar"
+  ],
+  "body": [
+   "Bank bjb ambil bagian dalam acara Anugerah Guru Linuhung Provinsi Jawa Barat Tahun 2026 bertajuk 'Milangkeun Waruhna Guru', yang digelar Dinas Pendidikan Jawa Barat di Sasana Budaya Ganesha, Bandung, pada Kamis, 10 Desember 2026. Acara ini merupakan bagian dari Peringatan Hari Guru Nasional 2026 dan ditujukan sebagai bentuk penghargaan atas dedikasi para guru dan tenaga pendidik di Jawa Barat.",
+   "Dalam kegiatan itu, bank bjb hadir sebagai mitra pemerintah provinsi dalam urusan pendidikan. Turut hadir Gubernur Jawa Barat Dedi Mulyadi, Direktur Utama bank bjb Ayi Subarna, Direktur Konsumer dan Ritel Nunung Suhartini, serta Direktur Operasional Herfinia beserta jajaran masing-masing.",
+   "Selain memberi dukungan pada acara penghargaan guru, bank bjb juga menyerahkan penghargaan program bjb KEJAR Istimewa. Penghargaan ini diberikan kepada mitra pendidikan, seperti sekolah atau pihak terkait, yang berhasil membukakan jumlah Tabungan Pelajar terbanyak bagi siswanya selama periode program berjalan.",
+   "Bank bjb menyatakan pendidikan sebagai salah satu fondasi kemajuan daerah, dengan penekanan bahwa peningkatan kualitas pendidikan tidak lepas dari perhatian terhadap kesejahteraan dan penghargaan bagi guru. Lewat dukungan pada Anugerah Guru Linuhung dan program Tabungan Pelajar, bank bjb memposisikan diri turut memperluas akses layanan keuangan di kalangan pelajar."
+  ],
+  "fotoAdegan": "A teacher guiding elementary school students through a hands-on reading activity in a modest Indonesian classroom, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1c102460837-anugerah-guru-linuhung-provinsi-jawa-barat-tahun-2026-bertajuk-milangkeun-waruhna-guru_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di balik acara ini sebenarnya kecil dan spesifik: bank bjb menyerahkan penghargaan program bjb KEJAR Istimewa kepada sekolah atau mitra pendidikan yang paling banyak membukakan rekening Tabungan Pelajar bagi siswanya. Yang terdampak langsung adalah sekolah mitra program itu dan siswa yang jadi nasabah baru, bukan nasabah bank bjb secara umum. Beritanya tidak menyebut berapa sekolah yang menang, berapa rekening Tabungan Pelajar yang terbuka, atau berapa total dana yang terkumpul, sehingga belum bisa dinilai seberapa besar program literasi keuangan pelajar ini sebenarnya atau seberapa jauh ia menambah dana murah bagi bank. Yang masih ditunggu adalah laporan kinerja program bjb KEJAR Istimewa, kalau dipublikasikan, supaya angka partisipasi pelajarnya terlihat jelas.",
+  "imageV": "mxj6rwic"
+ },
+ {
+  "slug": "mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm",
+  "category": "UMKM",
+  "title": "Mandiri Mikro Fest 2026 Rambah [5 Kota], Dampingi 300 UMKM",
+  "deck": "Program pendampingan UMKM dari Bank Mandiri ini menjaring 1.730 pelaku usaha di lima kota dan memilih 300 untuk pelatihan, pemasaran digital, dan akses pembiayaan.",
+  "image": "assets/img/mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T21:35:20+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483235-mandiri-mikro-fest-2026-dampingi-umkm-naik-kelas-dan-perluas-pasar-di-5-kota",
+  "tags": [
+   "UMKM",
+   "Mandiri Mikro Fest 2026",
+   "Pemasaran Digital UMKM",
+   "Kredit Usaha Mikro"
+  ],
+  "body": [
+   "Bank Mandiri kembali menggelar Mandiri Mikro Fest (MMF) pada 2026, kini memasuki tahun kedua, dengan memperluas jangkauan ke lima kota sekaligus, yaitu Semarang, Balikpapan, Makassar, Denpasar, dan Bandung. Program ini menyasar persoalan yang sering menghambat usaha mikro naik kelas, bukan hanya soal kualitas produk, melainkan kemampuan memasarkan barang, menjangkau konsumen baru, mengelola transaksi, dan mendapat tambahan modal.",
+   "Bank Mandiri mengutip data bahwa sektor UMKM menyumbang 60,5 persen produk domestik bruto dan menyerap sekitar 97 persen tenaga kerja di Indonesia, sehingga pengembangan kapasitas pelaku usaha mikro dianggap berpengaruh langsung ke ekonomi masyarakat secara luas. Minat terhadap MMF 2026 pun besar, tercermin dari 1.730 UMKM yang mengikuti proses kurasi di lima kota tersebut, sebelum akhirnya 300 pelaku usaha terpilih untuk ikut pelatihan dan pendampingan lebih intensif.",
+   "Dalam rangkaian pelatihan, peserta mendapat materi strategi pemasaran, peluang kemitraan usaha, serta cara menyusun rencana pengembangan bisnis. Para finalis kemudian diminta mempresentasikan rencana bisnis mereka di tahap yang disebut champion. SVP Micro Development & Agent Banking Bank Mandiri, Bayu Trisno Arief Setiawan, menyebut program ini dirancang agar pelaku usaha bisa mengambil langkah yang paling mereka butuhkan, mulai dari memperbaiki cara memasarkan produk hingga menambah kapasitas produksi ketika permintaan naik.",
+   "Pendekatan ini membuat evaluasi kebutuhan bisnis tidak hanya berhenti di soal penjualan, tetapi juga mencakup kesiapan produksi, cara menjangkau konsumen, dan kemampuan membangun kemitraan. Dengan begitu, pendampingan diarahkan sesuai tahap pertumbuhan masing-masing usaha, bukan pendekatan seragam untuk semua peserta."
+  ],
+  "fotoAdegan": "Small-scale traders arranging handmade snacks and crafts on stalls while a mentor reviews notes nearby, airy community hall",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1c08a8a48bf-mandiri-mikro-fest-2026-dampingi-umkm-naik-kelas-dan-perluas-pasar-di-5-kota_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah skala acara, dari penyelenggaraan tahun sebelumnya, MMF 2026 merambah lima kota sekaligus dan menyaring 1.730 pendaftar UMKM menjadi 300 peserta yang mendapat pelatihan serta pendampingan langsung. Yang terdampak jelas adalah pelaku usaha mikro di Semarang, Balikpapan, Makassar, Denpasar, dan Bandung yang lolos seleksi, sekaligus Bank Mandiri sendiri, karena program seperti ini biasanya juga menjadi pintu masuk bank menjaring calon nasabah kredit usaha mikro baru. Yang belum bisa disimpulkan adalah apakah perluasan ini benar memperbesar bisnis pembiayaan mikro bank atau sekadar acara tahunan yang membesar, sebab berita ini tidak menyebut berapa peserta angkatan pertama yang akhirnya naik kelas atau mengambil pembiayaan baru dari Bank Mandiri. Yang perlu dipantau adalah laporan hasil dari batch sebelumnya serta apakah jumlah kota MMF bertambah lagi tahun depan, karena itu baru akan menunjukkan apakah ini strategi jangka panjang membangun ekosistem nasabah mikro atau program sekali jalan.",
+  "imageV": "mxj6rwz9"
+ },
+ {
+  "slug": "bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur",
+  "category": "UMKM",
+  "title": "BRI Salurkan [KUR] Rp211 Triliun ke 3,98 Juta Debitur",
+  "deck": "BRI merealisasikan KUR Rp211,07 triliun kepada 3,98 juta debitur UMKM sepanjang Januari-November 2026, setara 93,81 persen dari target tahunan Rp225 triliun.",
+  "image": "assets/img/bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T21:17:38+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483229-bri-salurkan-kur-rp21107-triliun-kepada-398-juta-debitur-di-pelosok-negeri",
+  "tags": [
+   "BRI",
+   "KUR",
+   "UMKM",
+   "ekonomi kerakyatan"
+  ],
+  "body": [
+   "PT Bank Rakyat Indonesia (Persero) Tbk mencatatkan penyaluran Kredit Usaha Rakyat (KUR) senilai Rp211,07 triliun kepada 3,98 juta debitur sepanjang Januari hingga November 2026. Sebagai bank penyalur KUR terbesar di Indonesia, capaian ini menjadi penanda sejauh mana akses permodalan bagi pelaku usaha mikro, kecil, dan menengah sudah menjangkau hingga wilayah pelosok.",
+   "Realisasi tersebut setara 93,81 persen dari target penyaluran KUR BRI tahun 2026 sebesar Rp225 triliun, dengan sisa waktu satu bulan hingga akhir tahun. Dari sisi komposisi, Rp145,82 triliun atau 69,08 persen dana mengalir ke sektor produksi, sementara Rp65,25 triliun atau 30,92 persen masuk ke sektor nonproduksi. Sektor pertanian, perburuan, dan kehutanan menjadi penerima terbesar dengan porsi 42,85 persen dari total penyaluran.",
+   "Besarnya alokasi ke sektor pertanian ini dinilai berperan dalam menjaga ketahanan pangan dan rantai pasok di berbagai daerah, sekaligus menggerakkan aktivitas ekonomi masyarakat setempat. Direktur Micro BRI, Akhmad Purwakajaya, menyebut komposisi penyaluran itu mencerminkan konsistensi BRI mengarahkan pembiayaan ke sektor yang langsung menggerakkan perekonomian masyarakat.",
+   "Menurut Akhmad, dominasi sektor produksi dalam penyaluran KUR menunjukkan peran program ini dalam mendorong produktivitas dan menciptakan nilai tambah bagi UMKM di berbagai daerah."
+  ],
+  "fotoAdegan": "Smallholder farmers loading sacks of harvested rice onto a pickup truck in a village yard under morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1c02d8c788c-bri-salurkan-kur-rp21107-triliun-kepada-398-juta-debitur-di-pelosok-negeri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Angka yang lebih penting dari total Rp211,07 triliun itu sendiri adalah ke mana dana itu mengalir. Sekitar 69 persen KUR BRI masuk ke sektor produktif, yaitu usaha yang menghasilkan barang atau jasa, bukan sekadar modal dagang harian, dan hampir separuhnya, 42,85 persen, khusus ke sektor pertanian, perburuan, dan kehutanan. Ini berarti yang paling merasakan dampaknya adalah petani dan pelaku usaha produksi di daerah, bukan pedagang eceran di kota besar. Dengan realisasi sudah 93,81 persen dari target Rp225 triliun pada bulan ke-11, sisa dana yang masih bisa disalurkan Desember relatif tipis, sehingga data akhir tahun nanti akan menunjukkan apakah pemihakan ke sektor pertanian dan produksi ini berlanjut atau berubah proporsinya saat pemerintah menetapkan target KUR 2027.",
+  "imageV": "mxj6rxhp"
+ },
+ {
   "slug": "kredit-bni-soho-diperpanjang-plafon-jaminan-tender-rp600-m",
   "category": "Aksi Korporasi",
   "title": "Kredit BNI-SOHO [Diperpanjang], Plafon Jaminan Tender Rp600 M",
@@ -374,7 +455,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran pers ini baru sebatas agenda dan jadwal, bukan hasil akhir: posisi Indonesia sedang dirundingkan dari tingkat teknis sampai naskah deklarasi pemimpin yang rencananya diteken pada 14-15 Desember 2026. Pihak yang paling berpotensi terdampak adalah pelaku usaha yang mengincar kerja sama dagang dan investasi dengan Amerika Serikat, karena pemerintah membuka forum bisnis dan penjajakan kesepakatan baru di sela-sela pertemuan itu. Yang masih belum bisa dipastikan dari sini adalah isi final rancangan deklarasi dan apakah penjajakan kesepakatan bisnis Indonesia-Amerika Serikat benar berlanjut sampai tanda tangan, karena keduanya masih dalam tahap negosiasi menjelang KTT. Itu akan mulai terlihat begitu KTT berlangsung dan hasil forum CEO maupun teks final deklarasi diumumkan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",

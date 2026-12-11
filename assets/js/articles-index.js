@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
+  "category": "Aksi Korporasi",
+  "title": "HUMI Beli Kapal Tanker Rp131,4 Miliar: [Ekspansi] Armada MATRANS",
+  "deck": "HUMI lewat anak usaha MATRANS membeli satu kapal Oil/Chemical Tanker senilai Rp131,39 miliar dari PT Samudera Shipping Indonesia, dibiayai pinjaman bank dan kas internal.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HUMI",
+   "Humpuss Maritim",
+   "Pembelian Kapal",
+   "MATRANS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_933abf96-d2ab-43ac-93a0-9ed3b17aa5d2-20261211064449.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027",
   "category": "Moneter",
   "title": "BI Siapkan Dua Fokus Kebijakan Pembayaran [2027]",
@@ -6492,21 +6508,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-intensifkan-dialog-dengan-as-pastikan-perdagangan-saling-menguntungkan",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "wskt-wki-transaksi-afiliasi-bunga-pinjaman-turun-ke-4-2",
-  "category": "Aksi Korporasi",
-  "title": "WSKT-WKI [Transaksi Afiliasi]: Bunga Pinjaman Turun ke 4,2%",
-  "deck": "WSKT dan anak usahanya WKI memangkas bunga pinjaman pemegang saham dari 10 persen jadi 4,2 persen lewat tiga amendemen bertanggal 30 November 2026.",
-  "date": "2 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSKT",
-   "Waskita Karya",
-   "transaksi afiliasi",
-   "WKI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_WSKT_E025A_d65f3e3b-51a2-42b7-9fa3-c59b2f5c2276-20261202235110.pdf",
-  "sourceLabel": "IDX"
  }
 ];

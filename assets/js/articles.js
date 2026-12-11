@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
+  "category": "Aksi Korporasi",
+  "title": "HUMI Beli Kapal Tanker Rp131,4 Miliar: [Ekspansi] Armada MATRANS",
+  "deck": "HUMI lewat anak usaha MATRANS membeli satu kapal Oil/Chemical Tanker senilai Rp131,39 miliar dari PT Samudera Shipping Indonesia, dibiayai pinjaman bank dan kas internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T06:44:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_933abf96-d2ab-43ac-93a0-9ed3b17aa5d2-20261211064449.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HUMI",
+  "tags": [
+   "HUMI",
+   "Humpuss Maritim",
+   "Pembelian Kapal",
+   "MATRANS"
+  ],
+  "body": [
+   "PT Humpuss Maritim Internasional Tbk (HUMI) melalui anak usahanya, PT Hutama Trans Kencana (MATRANS), membeli satu unit kapal Oil/Chemical Tanker senilai Rp131.385.400.000 atau sekitar Rp131,39 miliar. Transaksi ini terjadi pada 10 Desember 2026, berdasarkan keterbukaan informasi yang disampaikan perseroan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia.",
+   "Kapal tersebut dibeli dari PT Samudera Shipping Indonesia, perusahaan yang berdomisili di Jalan S. Parman, Jakarta Barat, dan tidak memiliki hubungan afiliasi dengan HUMI maupun MATRANS. Pembiayaan pembelian berasal dari kombinasi pinjaman bank dan kas internal perusahaan. MATRANS sendiri merupakan anak usaha tidak langsung HUMI, dikuasai 99,9 persen melalui PT PCS Internasional (PCSI), yang 99,99 persen sahamnya dimiliki HUMI. Salinan pindaian surat menyebut nama kapal tersebut sebagai 'Sinar Agra', namun nama ini hanya muncul di bagian hasil pemindaian dokumen sehingga perlu dibaca dengan hati-hati.",
+   "Manajemen perseroan menegaskan transaksi ini bukan transaksi afiliasi sesuai POJK 42/2020, karena dilakukan antara dua perusahaan yang menurut Undang-Undang Pasar Modal tidak tergolong terafiliasi. Nilai transaksi juga tidak masuk kategori transaksi material berdasarkan POJK 17/2020, karena jumlahnya tidak melebihi 20 persen dari nilai ekuitas perseroan menurut laporan keuangan teraudit tahun buku 2025. HUMI menyebut pembelian kapal ini sebagai bagian dari pengembangan usaha anak perusahaannya."
+  ],
+  "fotoAdegan": "A mid-sized oil tanker docked at a bustling Indonesian port, mooring lines taut, cargo pipes and cranes nearby, hazy tropical afternoon light.",
+  "takeaway": "Transaksi ini condong netral bagi HUMI, karena nilai pembelian kapal relatif kecil dibandingkan ekuitas perseroan dan tidak masuk kategori transaksi material, sehingga belum menggambarkan ekspansi besar atau risiko keuangan yang mencolok. Yang tersentuh dari langkah ini adalah sisi utang dan kas perusahaan: sebagian dana pembelian berasal dari pinjaman bank, yang berarti HUMI menambah beban bunga ke depan, sementara sisanya memakai kas internal yang mengurangi dana tunai yang tersedia untuk kebutuhan lain. Investor perlu menunggu laporan keuangan periode berikutnya untuk melihat seberapa besar utang baru ini membebani neraca HUMI dan apakah kapal tambahan benar menambah pendapatan anak usahanya, karena dokumen ini tidak menyebutkan tenggat atau agenda lanjutan yang pasti.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Pembelian Kapal"
+ },
+ {
   "slug": "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027",
   "category": "Moneter",
   "title": "BI Siapkan Dua Fokus Kebijakan Pembayaran [2027]",

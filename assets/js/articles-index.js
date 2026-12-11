@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
+  "category": "Aksi Korporasi",
+  "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
+  "deck": "Perseroan mengajukan permohonan penetapan jumlah pemegang saham ke OJK pada 10 Desember 2026, salah satu syarat go private dan delisting, dengan keputusan OJK ditargetkan terbit 17 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HITS",
+   "go private",
+   "delisting",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HITS_E003_932d863d-e353-4971-9989-1c89d3106bf5-20261211185459.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cbdk-klarifikasi-kebakaran-pik2-bukan-area-operasional",
+  "category": "Aksi Korporasi",
+  "title": "CBDK Klarifikasi Kebakaran PIK2: [Bukan Area Operasional]",
+  "deck": "CBDK menegaskan ke Bursa Efek Indonesia bahwa kebakaran dekat kawasan PIK2 pada 9 Desember 2026 bukan di area operasionalnya, berjarak sekitar 318 meter dan tidak berdampak material.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBDK",
+   "kebakaran",
+   "PIK2",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBDK_E023A_990fa4be-db98-4b67-8bda-a4ed0d1ff129-20261211181126.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-revisi-asli-q3-2026-laba-bersih-rp5-8-m-revisi",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan Revisi ASLI Q3 2026: Laba Bersih Rp5,8 M [Revisi]",
+  "deck": "ASLI merilis revisi laporan keuangan kuartal III 2026, laba bersih Rp5,8 miliar setelah rugi Rp27 miliar tahun lalu, tapi tagihan belum tertagih melonjak 15 kali lipat.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASLI",
+   "laporan keuangan",
+   "restatement",
+   "pemegang saham pengendali"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f85e5474-6d23-40b7-a0e8-00eb679c2c9b-1/FinancialStatement-2026-III-ASLI.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kkp-targetkan-5-000-kampung-nelayan-hingga-2029",
   "category": "UMKM",
   "title": "KKP Targetkan [5.000] Kampung Nelayan hingga 2029",
@@ -57,6 +105,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "almi-ke-bursa-utang-ke-maspion-us-20-19-juta-rasio-lancar-0-37x",
+  "category": "Aksi Korporasi",
+  "title": "ALMI ke Bursa: [Utang] ke Maspion US$20,19 Juta, Rasio Lancar 0,37x",
+  "deck": "ALMI mengaku utang ke Maspion US$20,19 juta tanpa jangka waktu, rasio lancar cuma 0,37 kali, dan belum ada aksi korporasi dalam tiga bulan ke depan.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALMI",
+   "suspensi",
+   "Maspion",
+   "likuiditas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ALMI_E023A_2b5061ae-c773-4ffe-846b-48d963c98990-20261211171250.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor",
   "category": "UMKM",
   "title": "UMKM Subang Sulap Limbah Kelapa Jadi Produk [Ekspor]",
@@ -72,6 +136,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483180-limbah-kelapa-disulap-jadi-produk-ekspor-umkm-subang-ini-tembus-pasar-global"
+ },
+ {
+  "slug": "akta-perdamaian-hrme-10-desember-perkara-gugatan-batam-selesai",
+  "category": "Aksi Korporasi",
+  "title": "Akta Perdamaian HRME 10 Desember: [Perkara] Gugatan Batam Selesai",
+  "deck": "Pengadilan Negeri Batam menerbitkan Akta Perdamaian 10 Desember 2026, mengakhiri gugatan terkait pengalihan hak tagih Bank Mandiri ke PT Euro Tanada dengan jaminan dua sertifikat HGB di Menteng.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HRME",
+   "Akta Perdamaian",
+   "Pengadilan Negeri Batam",
+   "gugatan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HRME_E019_93a23de5-7e67-4cb3-bf30-0a982790ce7c-20261211171220.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-psab-akuisisi-jrbm-rampung-kepemilikan-99-99",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PSAB: [Akuisisi] JRBM Rampung, Kepemilikan 99,99%",
+  "deck": "PSAB merampungkan akuisisi sisa saham minoritas JRBM dari PT Lebong Tandai, menaikkan kepemilikan J Resources Nusantara jadi 99,99%, dengan estimasi utang turun jadi US$102 juta akhir 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSAB",
+   "Public Expose",
+   "Akuisisi JRBM",
+   "Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PSAB_E003_72062dda-8f19-4571-882f-9c4c4f9b9561-20261211170939.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
@@ -3464,15 +3560,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] VKTR 2026: Penjualan EV Naik 91% YoY",
-  "deck": "VKTR merilis materi Public Expose Tahunan 2026: pendapatan penjualan EV naik 91% dan suku cadang naik 41% secara tahunan hingga kuartal III 2026.",
+  "title": "Public Expose VKTR 10 Desember: [Laba Bersih] Naik 47%",
+  "deck": "Public Expose 10 Desember: laba bersih VKTR naik 47% jadi Rp12,1 miliar meski margin segmen EV turun dan saham beredar bertambah usai Rights Issue Rp3 triliun.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "VKTR",
-   "Public Expose Tahunan",
-   "kendaraan listrik",
-   "Bakrie Group"
+   "Public Expose",
+   "Rights Issue",
+   "Laba Bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VKTR_E003_854d4031-426b-4fb9-bf19-d49ba854b2ec-20261207214244.pdf",
   "sourceLabel": "IDX"
@@ -4106,15 +4202,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ifii-10-desember-laba-bersih-9m2026-naik-2-7",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IFII 10 Desember: [Laba Bersih] 9M2026 Naik 2,7%",
-  "deck": "Materi Paparan Publik Tahunan IFII menunjukkan laba bersih sembilan bulan 2026 naik ke Rp158,7 miliar, dengan target penjualan setahun tumbuh di atas 10 persen.",
+  "title": "Public Expose IFII: Beban Pengapalan Naik, [Laba Usaha] Tertekan",
+  "deck": "Laporan hasil paparan publik IFII mengungkap laba usaha sembilan bulan 2026 tertekan beban pengapalan yang melonjak ke Rp171 miliar, meski laba bersih tetap naik 2,7 persen.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IFII",
-   "public expose",
-   "laba bersih",
-   "ekspor MDF"
+   "Public Expose",
+   "Laba Usaha",
+   "MDF"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IFII_E003_3b0a0baa-b164-44de-adc5-0131523f7a12-20261207135134.pdf",
   "sourceLabel": "IDX"
@@ -6410,102 +6506,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_STAA_E019_ad761bc2-ab34-4d5e-825d-69afdcda7da1-20261203164614.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bksl-pendapatan-q3-naik-47-3-rp1-2-t",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BKSL: Pendapatan Q3 Naik 47,3% [Rp1,2 T]",
-  "deck": "Sentul City (BKSL) melaporkan pendapatan Rp1,2 triliun dan laba bersih Rp124,2 miliar hingga kuartal III 2026, masing-masing naik 47,3% dan 67,5% secara tahunan.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BKSL",
-   "Sentul City",
-   "Paparan Publik",
-   "Properti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BKSL_E019_a34d8509-9830-4d87-bbbd-88d0c24b545a-20261203164348.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "private-placement-gtra-189-4-juta-saham-rups-7-desember",
-  "category": "Aksi Korporasi",
-  "title": "Private Placement GTRA 189,4 Juta Saham: [RUPS] 7 Desember",
-  "deck": "GTRA menjadwalkan RUPS pemegang saham independen pada 7 Desember 2026 untuk menyetujui penerbitan hingga 189,4 juta saham baru guna melunasi utang.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTRA",
-   "Private Placement",
-   "PMTHMETD",
-   "RUPS Independen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_GTRA_E019_ca6abbd1-8160-47ca-8b2b-f71854d28471-20261203162716.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027",
-  "category": "BUMN",
-  "title": "MRT Jakarta Target Bundaran HI-Monas [Beroperasi] 2027",
-  "deck": "PT MRT Jakarta menargetkan rute Bundaran HI-Monas, lengkap dengan Stasiun Thamrin dan Monas, bisa dipakai publik akhir 2027 setelah pengujian pertengahan tahun itu.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/mrt-jakarta-target-bundaran-hi-monas-beroperasi-2027.jpg",
-  "imageV": "mx7egena",
-  "tags": [
-   "mrt jakarta",
-   "bundaran hi",
-   "monas",
-   "infrastruktur transportasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481755-mrt-jakarta-targetkan-rute-bundaran-himonas-dapat-dinikmati-publik-pada-2027"
- },
- {
-  "slug": "bbkp-hentikan-pub-obligasi-plafon-sisa-rp962-49-miliar-dibatalkan",
-  "category": "Aksi Korporasi",
-  "title": "BBKP Hentikan PUB Obligasi: [Plafon] Sisa Rp962,49 Miliar Dibatalkan",
-  "deck": "Direksi BBKP memutuskan berhenti menghimpun sisa dana Rp962,49 miliar dari dua program obligasi berkelanjutan per 3 Desember 2026, untuk membuka program baru yang lebih fleksibel.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBKP",
-   "obligasi korporasi",
-   "KB Bank",
-   "pendanaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBKP_E019_e95b87f7-02cb-4f72-b9ae-70985641d9e5-20261203152540.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-seri-42-berakhir-21-des-delisting-22-des",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR Seri 42 [Berakhir] 21 Des, Delisting 22 Des",
-  "deck": "RHB Sekuritas (DR) umumkan waran terstruktur seri ke-42 berakhir 21 Desember 2026 dan delisting 22 Desember, mencakup 14 saham acuan dari AADI hingga PTRO.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "Waran Terstruktur",
-   "RHB Sekuritas",
-   "Delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DR_E019_a58386c7-8c68-4d11-8c0f-0cfcc3c0e9e4-20261203151654.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-dalami-dugaan-telat-notifikasi-akuisisi-mandala-multifinance",
-  "category": "Bisnis",
-  "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
-  "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
-  "tags": [
-   "KPPU",
-   "MUFG Bank",
-   "Mandala Multifinance",
-   "akuisisi"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-periksa-bukti-dugaan-keterlambatan-notifikasi-akuisisi-mandala-multifinance-oleh-mufg-bank",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
  }
 ];

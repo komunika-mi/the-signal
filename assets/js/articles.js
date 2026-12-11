@@ -3,6 +3,96 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
+  "category": "Aksi Korporasi",
+  "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
+  "deck": "Perseroan mengajukan permohonan penetapan jumlah pemegang saham ke OJK pada 10 Desember 2026, salah satu syarat go private dan delisting, dengan keputusan OJK ditargetkan terbit 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T18:54:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HITS_E003_932d863d-e353-4971-9989-1c89d3106bf5-20261211185459.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HITS",
+  "tags": [
+   "HITS",
+   "go private",
+   "delisting",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Humpuss Intermoda Transportasi Tbk (HITS) mengajukan permohonan penetapan jumlah pemegang saham kepada Otoritas Jasa Keuangan (OJK) pada 10 Desember 2026, salah satu syarat administratif sebelum perseroan bisa resmi menjadi perusahaan tertutup (go private) dan keluar dari pencatatan Bursa Efek Indonesia (delisting). Dalam materi public expose tahunan yang disampaikan ke bursa, perseroan menyebut penetapan dari OJK ini ditargetkan terbit pada 17 Desember 2026.",
+   "Proses go private HITS sudah berjalan sejak awal 2025. Perseroan meminta suspensi sementara perdagangan sahamnya pada 25 Maret 2025 dan dikabulkan BEI sehari setelahnya. Pada 8 April 2025 perseroan mengumumkan rencana delisting dan go private, lalu mendapat persetujuan dari pemegang saham independen melalui RUPS Independen pada 10 April 2025. Sebagai bagian dari proses itu, PT Joyoagung Permata (JAP) menggelar penawaran tender sukarela pada 24 Juni hingga 24 Juli 2025 untuk membeli sebanyak-banyaknya 74.861.121 saham publik HITS, setara 1,05 persen dari seluruh saham yang diperdagangkan di bursa, dengan harga Rp330 per saham.",
+   "Untuk pemegang saham yang tidak dapat dihubungi, Pengadilan Negeri Jakarta Selatan menerbitkan penetapan ketidakhadiran (afwezigheid) pada 3 Februari 2026 dengan nomor perkara 907/Pdt.P/2025/PN JKT.SEL, yang memungkinkan perseroan melanjutkan proses go private tanpa persetujuan langsung dari pemegang saham yang tidak diketahui keberadaannya. Setelah penetapan jumlah pemegang saham oleh OJK, HITS masih harus mendapat konfirmasi atas seluruh kewajibannya kepada OJK, KSEI, dan BEI, mengubah anggaran dasar menjadi perusahaan tertutup, sebelum akhirnya mengajukan permohonan pernyataan efektif delisting yang menurut POJK 45/2024 diproses sekitar 14 hari kerja oleh OJK.",
+   "Di luar proses go private, kinerja keuangan HITS sepanjang Januari-September 2026 membaik dibanding periode sama tahun lalu. Dengan total armada 55 kapal per akhir 2025, pendapatan usaha naik 5 persen menjadi US$105,30 juta dan laba bersih melonjak 39,2 persen menjadi US$1,93 juta, sementara EBITDA naik 2,9 persen menjadi US$30,92 juta meski total beban usaha naik lebih cepat, 10,7 persen, menjadi US$109,69 juta. Pendapatan jasa sewa kapal, kontributor utama, naik 4,6 persen menjadi US$103,32 juta, dengan rincian sewa kapal kimia naik 27,9 persen menjadi US$36,88 juta, kapal LNG naik tipis 1,6 persen menjadi US$28,56 juta, kapal minyak mentah dan BBM turun 10,1 persen menjadi US$27,47 juta, dan segmen lain seperti penunjang armada laut, pengerukan, reklamasi, dan kapal OSV naik 7,7 persen menjadi US$10,40 juta. Pendapatan dari manajemen awak dan kapal naik 32,8 persen menjadi US$1,99 juta. Nilai buku armada naik 11,2 persen menjadi US$180,91 juta, dengan komposisi per 30 September 2026 didominasi kapal LNG (42,6 persen dari nilai buku), disusul kapal minyak jadi (23,6 persen), kapal kimia cair (13,7 persen), kapal tunda (11,6 persen), kapal minyak mentah (4,7 persen), kapal keruk (2,7 persen), dan tongkang (1,1 persen). Perseroan menyebut ke depan kegiatan usaha grup akan ditopang oleh PT Humpuss Maritim Internasional Tbk, dengan tujuan memberi keleluasaan lebih untuk investasi armada dan efisiensi."
+  ],
+  "fotoAdegan": "Cargo and tanker ships anchored in a busy Indonesian port, tugboats moving nearby, late afternoon light",
+  "takeaway": "Laporan ini condong positif karena kinerja keuangan sembilan bulan 2026 membaik nyata, pendapatan naik 5 persen dan laba bersih melonjak 39,2 persen dibanding periode sama tahun lalu, sementara proses go private berjalan sesuai rencana tanpa kendala baru. Pos yang tersentuh adalah laba bersih dan EBITDA, yaitu ukuran laba operasional sebelum bunga, pajak, dan penyusutan yang biasa dipakai investor menilai kemampuan perusahaan menghasilkan kas dari bisnis intinya; EBITDA HITS naik 2,9 persen jadi US$30,92 juta meski beban usaha naik lebih cepat, 10,7 persen. Nilai buku armada kapal, yakni nilai aset kapal yang tercatat di pembukuan perusahaan, juga naik 11,2 persen menjadi US$180,91 juta, menandakan penambahan kapasitas. Yang perlu dipantau berikutnya adalah keputusan OJK soal penetapan jumlah pemegang saham yang ditargetkan terbit 17 Desember 2026, salah satu syarat terakhir sebelum HITS bisa mengajukan perubahan anggaran dasar dan akhirnya delisting resmi dari bursa.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Target terbitnya penetapan OJK atas jumlah pemegang saham HITS"
+   }
+  ]
+ },
+ {
+  "slug": "cbdk-klarifikasi-kebakaran-pik2-bukan-area-operasional",
+  "category": "Aksi Korporasi",
+  "title": "CBDK Klarifikasi Kebakaran PIK2: [Bukan Area Operasional]",
+  "deck": "CBDK menegaskan ke Bursa Efek Indonesia bahwa kebakaran dekat kawasan PIK2 pada 9 Desember 2026 bukan di area operasionalnya, berjarak sekitar 318 meter dan tidak berdampak material.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T18:11:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBDK_E023A_990fa4be-db98-4b67-8bda-a4ed0d1ff129-20261211181126.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBDK",
+  "tags": [
+   "CBDK",
+   "kebakaran",
+   "PIK2",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Bursa Efek Indonesia meminta penjelasan PT Bangun Kosambi Sukses Tbk (CBDK) melalui surat No. S-15357/BEI.PP3/12-2026 tanggal 10 Desember 2026, menyusul pemberitaan media massa pada 9 Desember 2026 soal kebakaran yang disebut terjadi di kawasan PIK2. Dalam surat balasan tanggal 11 Desember 2026, CBDK menegaskan lokasi kejadian bukan bagian dari kawasan pengembangan maupun wilayah operasional dan bisnis perseroan beserta entitas anaknya.",
+   "Perseroan menjelaskan titik kebakaran berada di Kawasan Pergudangan Pantai Indah Dadap. Jarak dari titik kebakaran ke pagar beton pemisah sekitar 65 meter, dari pagar itu ke jalan samping Tol Kataraja 28 meter, dari jalan samping ke badan Tol Kataraja 25 meter, lebar Tol Kataraja 44 meter, dari jalan utama boulevard PIK2 atau Jalan Laksamana Yos Sudarso ke titik Lands End 114 meter, dan ke jalan utama itu 42 meter, sehingga total bentangan jarak sekitar 318 meter. Keduanya juga dipisahkan secara fisik oleh Jalan Tol Kataraja dan tembok beton solid setinggi sekitar 3 meter.",
+   "CBDK memastikan kegiatan operasionalnya tetap berjalan normal tanpa penutupan lokasi usaha, dan menyebut tidak ada dampak material terhadap kondisi keuangan maupun kegiatan operasional karena lokasi kejadian bukan aset, area, atau tenant dari kawasan pengembangannya. Kendati begitu, perseroan menyalurkan bantuan penanganan berupa 2 unit mobil pemadam kebakaran milik kawasan, 15 unit mobil tangki air yang dikelola kawasan PIK2, dan 56 personel gabungan tim pengelola kawasan serta tim pendukung sejak 9 Desember 2026. Hingga surat ini dikirim, api dilaporkan sudah padam meski sisa asap masih terlihat di titik kejadian."
+  ],
+  "fotoAdegan": "Firefighters spraying water on smoldering warehouse rooftops beside a busy toll road, thick smoke drifting, water tanker trucks parked nearby.",
+  "takeaway": "Laporan ini netral bagi fundamental CBDK karena isinya hanya menegaskan bahwa lokasi kebakaran berada di luar kawasan pengembangannya, bukan memuat perubahan kondisi keuangan atau operasional perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau beban bunga yang tersentuh di sini, sebab perseroan sendiri menyatakan tidak ada dampak material terhadap keuangan maupun operasionalnya, sehingga klaim jarak dan batas kawasan ini masih berupa keterangan sepihak tanpa verifikasi independen dari pihak luar. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia menerima penjelasan ini sebagai final atau meminta klarifikasi tambahan, serta perkembangan kondisi di Kawasan Pergudangan Pantai Indah Dadap mengingat sisa asap masih dilaporkan ada saat surat dikirim pada 11 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "laporan-keuangan-revisi-asli-q3-2026-laba-bersih-rp5-8-m-revisi",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan Revisi ASLI Q3 2026: Laba Bersih Rp5,8 M [Revisi]",
+  "deck": "ASLI merilis revisi laporan keuangan kuartal III 2026, laba bersih Rp5,8 miliar setelah rugi Rp27 miliar tahun lalu, tapi tagihan belum tertagih melonjak 15 kali lipat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T18:01:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f85e5474-6d23-40b7-a0e8-00eb679c2c9b-1/FinancialStatement-2026-III-ASLI.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASLI",
+  "tags": [
+   "ASLI",
+   "laporan keuangan",
+   "restatement",
+   "pemegang saham pengendali"
+  ],
+  "body": [
+   "PT Asri Karya Lestari Tbk (ASLI) menyampaikan revisi laporan keuangan konsolidasian interim untuk periode sembilan bulan yang berakhir 30 September 2026, tidak diaudit, kepada bursa pada 11 Desember 2026. Revisi ini disertai Surat Pernyataan Direksi tentang Tanggung Jawab atas Revisi Laporan Keuangan Konsolidasian yang ditandatangani Direktur Utama Agus Karianto dan Direktur Keuangan Bambang Setiadji di Bekasi, menyusul laporan keuangan periode yang sama yang sebelumnya diminta direvisi oleh bursa.",
+   "Dalam laporan revisi ini, pendapatan bersih ASLI tercatat Rp236,69 miliar, naik 73 persen dari Rp136,49 miliar pada periode yang sama tahun lalu. Perusahaan membalik posisi dari rugi bersih Rp27,03 miliar menjadi laba bersih Rp5,81 miliar, dengan laba per saham dasar Rp0,93 dibanding rugi Rp4,32 per saham tahun lalu. Namun pos tagihan bruto pemberi kerja, yaitu nilai pekerjaan yang sudah diakui sebagai pendapatan tapi belum ditagihkan ke pelanggan, melonjak dari Rp9,24 miliar pada akhir 2025 menjadi Rp146,21 miliar pada akhir September 2026, naik lebih dari 15 kali lipat. Di sisi liabilitas, muncul pos baru utang proyek senilai Rp151,6 miliar yang sebelumnya nol. Kas dan setara kas naik dari Rp8,03 miliar menjadi Rp38,88 miliar, didukung arus kas operasi yang berbalik positif Rp44,3 miliar dari sebelumnya negatif Rp40,68 miliar, serta pinjaman dari pemegang saham sebesar Rp10 miliar.",
+   "Dokumen juga mencatat perubahan susunan pengurus berdasarkan akta notaris No. 32 tanggal 27 April 2026. Komisaris Utama berganti dari Rezhi Yuliatmoko menjadi Drs. Yazid Fanani M.Si, Komisaris Independen berganti dari Ardian Asmar menjadi Erry Firmansyah, dan ditambahkan Komisaris Wilson. Sejak tanggal yang sama, pemegang saham pengendali ASLI berubah menjadi PT Wahana Konstruksi Mandiri, dengan Hariono sebagai pemilik manfaat utama. Perusahaan memiliki dua anak usaha yang dikonsolidasi, yaitu PT Bumi Prima Konstruksi Mandiri dengan kepemilikan 99,8 persen dan aset Rp141,26 miliar, serta PT Manyar Perkasa Mandiri dengan kepemilikan 100 persen dan aset Rp139,59 miliar."
+  ],
+  "fotoAdegan": "Construction crew pouring concrete at an elevated building pillar site, cranes overhead, overcast tropical sky",
+  "takeaway": "Laporan ini condong negatif bagi ASLI, sebab lonjakan laba yang dilaporkan justru bertumpu pada masalah yang sama yang membuat bursa meminta revisi sebelumnya, yakni pendapatan yang diakui dari tagihan proyek yang belum dibayar pelanggan. Kenaikan tagihan bruto pemberi kerja sebesar Rp137 miliar bahkan lebih besar dari kenaikan total pendapatan Rp100 miliar, artinya sebagian besar pertumbuhan pendapatan masih berupa catatan di atas kertas, belum uang tunai yang diterima, dan keberhasilan menagihnya masih harus dibuktikan. Di sisi lain, arus kas dari operasi memang berbalik positif dan kas perusahaan bertambah, sebagian ditopang pinjaman Rp10 miliar dari pemegang saham, yang menunjukkan likuiditas jangka pendek membaik meski kualitas labanya masih dipertanyakan. Yang perlu dipantau berikutnya adalah apakah tagihan proyek senilai Rp146 miliar dan utang proyek baru Rp151,6 miliar ini benar-benar cair menjadi kas pada laporan keuangan periode berikutnya, mengingat pola serupa sebelumnya memicu permintaan revisi dari bursa. Perubahan pemegang saham pengendali ke PT Wahana Konstruksi Mandiri sejak April 2026 juga layak diikuti karena bisa mengubah arah kebijakan perusahaan ke depan.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+ },
+ {
   "slug": "kkp-targetkan-5-000-kampung-nelayan-hingga-2029",
   "category": "UMKM",
   "title": "KKP Targetkan [5.000] Kampung Nelayan hingga 2029",
@@ -88,6 +178,33 @@ var ARTICLES = [
   "imageV": "mxivqm91"
  },
  {
+  "slug": "almi-ke-bursa-utang-ke-maspion-us-20-19-juta-rasio-lancar-0-37x",
+  "category": "Aksi Korporasi",
+  "title": "ALMI ke Bursa: [Utang] ke Maspion US$20,19 Juta, Rasio Lancar 0,37x",
+  "deck": "ALMI mengaku utang ke Maspion US$20,19 juta tanpa jangka waktu, rasio lancar cuma 0,37 kali, dan belum ada aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T17:12:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ALMI_E023A_2b5061ae-c773-4ffe-846b-48d963c98990-20261211171250.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ALMI",
+  "tags": [
+   "ALMI",
+   "suspensi",
+   "Maspion",
+   "likuiditas"
+  ],
+  "body": [
+   "Alumindo Light Metal Industry (ALMI) menyampaikan tanggapan ke Bursa Efek Indonesia atas surat permintaan penjelasan bernomor S-15098/BEI.PP1/12-2026 tertanggal 9 Desember 2026, yang diteken Direktur Wibowo Suryadinata pada 11 Desember 2026. Dalam tanggapan itu, perseroan menjelaskan progres pencarian investor strategis untuk memenuhi syarat saham beredar di publik (free float): investor asal China (RRC) baru di tahap penjajakan awal dengan progres 40 persen, sementara investor lokal sudah di tahap pembahasan dan negosiasi lanjutan dengan progres 50 persen, dengan target penyelesaian pada 2027. Perseroan menegaskan tidak ada rencana aksi korporasi dalam tiga bulan ke depan, dan pabrik aluminium sheet, coil, dan foil milik ALMI yang berhenti produksi sejak Oktober 2024 tetap dirawat rutin agar sewaktu-waktu bisa dioperasikan kembali, meski belum ada rencana diversifikasi usaha karena mesin yang dimiliki memang khusus untuk produk tersebut.",
+   "Soal keuangan, ALMI mengungkap utang modal kerja kepada pihak berelasi PT Maspion, bagian dari grup usaha pemegang saham pengendali, yang mencapai US$20,19 juta dengan bunga 9,5 persen per tahun pada Agustus 2026 dan naik menjadi 9,75 persen pada September 2026. Pinjaman ini bersifat plafon tanpa jangka waktu pengembalian tetap, dengan tujuan utama melunasi kewajiban yang sudah jatuh tempo dan menutup biaya pemeliharaan selama perseroan tidak beroperasi. Akibatnya, beban bunga melonjak 94,65 persen dari US$142.240 pada akhir 2025 menjadi US$276.757 per September 2026. Kas perseroan sempat terisi dari pelunasan pelanggan Hanwa Co., Ltd sebesar US$858.298 atas penjualan barang sisa produksi yang tidak bisa diolah lebih lanjut, tetapi sebagian besar langsung terpakai untuk membayar beban berjalan sehingga saldo kas per September 2026 hanya tersisa US$5.507.",
+   "ALMI juga mengakui modal kerjanya negatif sekitar US$12,84 juta, dengan rasio lancar, yaitu perbandingan aset yang mudah dicairkan terhadap utang jangka pendek, hanya 0,37 kali, jauh di bawah angka 1 yang dianggap sehat. Arus kas dari aktivitas operasi tercatat negatif US$609.460 untuk periode sembilan bulan hingga September 2026. Perseroan menyatakan pemegang saham pengendali dan Grup Maspion akan tetap memberi dukungan keuangan, khususnya berupa jaminan pembayaran utang kepada kreditur, agar kelangsungan usaha bisa dipertahankan sambil menunggu kepastian investor baru."
+  ],
+  "fotoAdegan": "Rows of idle aluminum coil rolling machines standing silent inside a dim, dusty industrial warehouse hall.",
+  "takeaway": "Laporan ini jelas condong negatif bagi ALMI, sebab setelah lebih dari dua tahun berhenti produksi perseroan masih sepenuhnya bergantung pada suntikan dan jaminan utang dari induk usahanya, Grup Maspion, sementara penjajakan investor baru masih di tahap awal. Yang tersentuh adalah arus kas dan modal kerja, arus kas operasi negatif berarti kegiatan usaha belum menghasilkan uang tunai sama sekali, sedangkan rasio lancar 0,37 kali menunjukkan aset yang bisa dicairkan cepat jauh lebih kecil dari utang yang harus dibayar dalam waktu dekat, sehingga perseroan makin bergantung pada dana talangan Maspion yang terus menambah beban bunga setiap bulan. Yang perlu dipantau berikutnya adalah apakah penjajakan investor asal China yang masih di progres 40 persen dan investor lokal di progres 50 persen benar-benar berlanjut ke kesepakatan konkret menjelang target 2027, mengingat perseroan sendiri memastikan tidak ada aksi korporasi dalam tiga bulan ke depan dan sahamnya tetap disuspensi di seluruh pasar.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor",
   "category": "UMKM",
   "title": "UMKM Subang Sulap Limbah Kelapa Jadi Produk [Ekspor]",
@@ -113,6 +230,61 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah limbah kelapa, sabut dan tempurung yang biasanya dibuang, diolah Dakey House menjadi produk bernilai jual seperti cocopeat, pot serabut, spons, hingga mangkuk dan hiasan dari tempurung, dan produk itu berhasil menembus pasar ekspor di Singapura dan Malaysia. Yang merasakan dampaknya adalah pelaku UMKM pengolahan kelapa itu sendiri sebagai sumber penghasilan baru, konsumen yang mencari produk ramah lingkungan, dan secara tidak langsung warga sekitar Subang yang limbah kelapanya kini punya nilai jual. Namun berita ini hanya menceritakan satu kasus UMKM binaan Rumah BUMN BRI, tanpa angka nilai ekspor, volume penjualan, atau berapa banyak UMKM binaan program sejenis yang berhasil tembus pasar global, sehingga belum bisa disimpulkan apakah ini kasus tunggal atau bagian dari pola pembinaan yang lebih luas. Yang akan menjawabnya adalah data kinerja agregat program Rumah BUMN BRI, misalnya jumlah UMKM binaan yang berhasil ekspor dalam setahun, yang biasanya diungkap lewat laporan tahunan atau laporan keberlanjutan perusahaan.",
   "imageV": "mxivqmmx"
+ },
+ {
+  "slug": "akta-perdamaian-hrme-10-desember-perkara-gugatan-batam-selesai",
+  "category": "Aksi Korporasi",
+  "title": "Akta Perdamaian HRME 10 Desember: [Perkara] Gugatan Batam Selesai",
+  "deck": "Pengadilan Negeri Batam menerbitkan Akta Perdamaian 10 Desember 2026, mengakhiri gugatan terkait pengalihan hak tagih Bank Mandiri ke PT Euro Tanada dengan jaminan dua sertifikat HGB di Menteng.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T17:12:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HRME_E019_93a23de5-7e67-4cb3-bf30-0a982790ce7c-20261211171220.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HRME",
+  "tags": [
+   "HRME",
+   "Akta Perdamaian",
+   "Pengadilan Negeri Batam",
+   "gugatan"
+  ],
+  "body": [
+   "PT Menteng Heritage Realty Tbk (HRME) menyampaikan keterbukaan informasi kepada OJK pada 11 Desember 2026 bahwa Majelis Hakim Pengadilan Negeri Batam telah menerbitkan Akta Perdamaian (Acta van Dading) pada 10 Desember 2026. Akta ini mengakhiri perkara gugatan perbuatan melawan hukum dengan Nomor Perkara 511/Pdt.G/2025/PN Btm, yang terdaftar di pengadilan tersebut sejak 18 Desember 2025.",
+   "Perdamaian ini merupakan tindak lanjut dari kesepakatan damai para pihak terkait pengalihan hak tagih (cessie), yaitu pemindahan hak untuk menagih utang dari satu kreditur ke kreditur lain, dari PT Bank Mandiri (Persero) Tbk kepada PT Euro Tanada pada 4 Desember 2025. Pengalihan tersebut disertai jaminan berupa dua Sertifikat Hak Guna Bangunan, yakni HGB No. 4035/Menteng dan HGB No. 4269/Menteng, yang keduanya berlokasi di Jalan Cilacap No. 4, Kelurahan Menteng, Kecamatan Menteng, Jakarta Pusat, satu kawasan dengan properti yang dioperasikan perseroan.",
+   "Perseroan menyatakan akan melaksanakan dan menindaklanjuti kewajiban yang diatur dalam Akta Perdamaian tersebut, tanpa merinci bentuk atau nilai kewajiban itu dalam dokumen ini. Keterbukaan informasi ditandatangani oleh Budi Kurniawan atas nama perseroan, dengan surat resminya diteken oleh Lira Christina Ratulangi selaku Corporate Secretary."
+  ],
+  "fotoAdegan": "Exterior facade of an old colonial-era heritage building on a quiet Menteng Jakarta street, soft morning light",
+  "takeaway": "Laporan ini condong netral karena penyelesaian gugatan lewat perdamaian umumnya mengurangi ketidakpastian hukum, tetapi dokumen tidak menyebutkan nilai kewajiban yang harus dipenuhi perseroan sehingga dampaknya terhadap kas perusahaan belum bisa dipastikan. Yang tersentuh di sini adalah aset tetap perseroan, yaitu dua sertifikat Hak Guna Bangunan yang dipakai sebagai jaminan ketika hak tagih utang dipindahkan dari Bank Mandiri ke PT Euro Tanada, pengalihan semacam ini berarti kewajiban membayar utang yang tadinya ke bank kini beralih ke kreditur baru. Pelaku pasar memperhatikan status jaminan seperti ini karena kalau sampai dieksekusi, aset properti milik perseroan bisa berkurang. Yang perlu dipantau berikutnya adalah langkah konkret perseroan dalam memenuhi kewajiban yang diatur dalam Akta Perdamaian, sebab dokumen ini belum merinci tenggat waktu atau bentuk kewajibannya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Penyelesaian Perkara Perdata atas Gugatan No. 511/Pdt.G/2025/Pn Btm pada Pengadilan Negeri Batam melalui Akta Perdamaian (Acta Van Dadi"
+ },
+ {
+  "slug": "public-expose-psab-akuisisi-jrbm-rampung-kepemilikan-99-99",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PSAB: [Akuisisi] JRBM Rampung, Kepemilikan 99,99%",
+  "deck": "PSAB merampungkan akuisisi sisa saham minoritas JRBM dari PT Lebong Tandai, menaikkan kepemilikan J Resources Nusantara jadi 99,99%, dengan estimasi utang turun jadi US$102 juta akhir 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T17:09:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PSAB_E003_72062dda-8f19-4571-882f-9c4c4f9b9561-20261211170939.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PSAB",
+  "tags": [
+   "PSAB",
+   "Public Expose",
+   "Akuisisi JRBM",
+   "Utang"
+  ],
+  "body": [
+   "J Resources Asia Pasifik Tbk (PSAB) menyampaikan materi Public Expose Tahunan 2026 yang memuat sejumlah informasi korporasi, termasuk rampungnya akuisisi sisa saham minoritas JRBM. Transaksi ini dilakukan dari PT Lebong Tandai dan menaikkan kepemilikan efektif anak usaha PSAB, PT J Resources Nusantara, di JRBM menjadi 99,99 persen. Perubahan susunan kepemilikan saham tersebut telah disetujui Kementerian Energi dan Sumber Daya Mineral (ESDM) pada 8 September 2026.",
+   "Dalam materi yang sama, perusahaan memproyeksikan total utangnya pada akhir 2026 turun menjadi US$102 juta, berkurang US$145 juta dibandingkan posisi Desember 2025. Dari sisi kinerja keuangan, penjualan sepanjang Januari-September 2026 tercatat US$272 juta, sementara liabilitas jangka pendek dan jangka panjang masing-masing turun menjadi US$138 juta dan US$73 juta, dari sebelumnya US$182 juta dan US$184 juta pada akhir 2025. Laba bersih dari aktivitas operasional untuk periode sembilan bulan itu tercatat US$96 juta, sedangkan total laba bersih termasuk pos di luar operasional mencapai US$204 juta.",
+   "Pada sisi operasional, materi juga memuat data cadangan dan sumber daya di tambang Bakan dengan cadangan bijih 522 ribu ons dan sumber daya mineral 1.073 ribu ons, serta tambang Penjom dengan cadangan bijih 384 ribu ons dan sumber daya mineral 1.387 ribu ons. Dari program pengeboran yang direncanakan sepanjang 46,5 kilometer untuk 2026-2027, realisasinya hingga saat ini mencapai 99 titik bor sepanjang 19.888,6 meter, dengan tinjauan teknis atas hasil pengeboran dijadwalkan berlangsung pada Desember 2026. Perusahaan juga melaporkan nihil kecelakaan kerja fatal dan nihil insiden lingkungan di seluruh lokasi tambang sepanjang 2026, serta berstatus kandidat PROPER Hijau dari pemerintah untuk kinerja pengelolaan lingkungannya."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving extracted ore at an open-pit gold mine in forested hills, early morning haze",
+  "takeaway": "Materi Public Expose ini condong POSITIF bagi emiten, karena dua sinyal utamanya sejalan: total utang diperkirakan turun US$145 juta dan liabilitas jangka pendek maupun jangka panjang sama-sama menyusut dibandingkan akhir tahun lalu. Penurunan utang ini langsung berefek pada beban bunga, yaitu biaya yang harus dibayar perusahaan atas pinjamannya, karena pokok utang yang lebih kecil membuat biaya bunga ke depan ikut mengecil. Rampungnya akuisisi saham minoritas JRBM hingga 99,99 persen juga berarti makin sedikit laba anak usaha itu yang harus dibagi ke pemegang saham minoritas di luar grup, sehingga laba yang mengalir ke pemegang saham PSAB, yang tercermin pada laba per saham, berpotensi lebih besar. Yang perlu dipantau selanjutnya adalah hasil tinjauan teknis atas program pengeboran yang dijadwalkan pada Desember 2026 serta realisasi sisa target pengeboran 26,6 kilometer yang masih berlanjut hingga 2027, karena keduanya akan menentukan apakah cadangan dan sumber daya mineral di Bakan bisa bertambah pada laporan berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
  },
  {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
@@ -6620,8 +6792,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] VKTR 2026: Penjualan EV Naik 91% YoY",
-  "deck": "VKTR merilis materi Public Expose Tahunan 2026: pendapatan penjualan EV naik 91% dan suku cadang naik 41% secara tahunan hingga kuartal III 2026.",
+  "title": "Public Expose VKTR 10 Desember: [Laba Bersih] Naik 47%",
+  "deck": "Public Expose 10 Desember: laba bersih VKTR naik 47% jadi Rp12,1 miliar meski margin segmen EV turun dan saham beredar bertambah usai Rights Issue Rp3 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T21:42:42",
@@ -6630,20 +6802,30 @@ var ARTICLES = [
   "emiten": "VKTR",
   "tags": [
    "VKTR",
-   "Public Expose Tahunan",
-   "kendaraan listrik",
-   "Bakrie Group"
+   "Public Expose",
+   "Rights Issue",
+   "Laba Bersih"
   ],
   "body": [
-   "PT VKTR Teknologi Mobilitas Tbk (VKTR) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 7 Desember 2026, menyusul surat pemberitahuan rencana acara itu yang sudah dikirim pada 25 November 2026. Materi ini ditandatangani oleh Direktur VKTR, Indah Permatasari Saugi, dan memuat kinerja bisnis perusahaan sepanjang sembilan bulan pertama 2026.",
-   "Dalam materi itu, VKTR melaporkan pendapatan dari penjualan kendaraan listrik naik 91 persen secara tahunan, menyumbang sekitar 17,6 persen dari total penjualan bersih perusahaan hingga kuartal ketiga 2026. Pendapatan dari penjualan suku cadang, yang digarap lewat anak usaha Bakrie Autoparts, naik 41 persen secara tahunan dan masih menjadi penyumbang terbesar dengan porsi sekitar 83 persen dari penjualan bersih. Secara kumulatif, VKTR telah menjual 190 bus listrik, 24 truk listrik, 17 forklift listrik, dan 5 transporter listrik, dengan total 236 unit kendaraan listrik terkirim ke pelanggan di 10 sektor berbeda. Sektor di luar transportasi publik kini menyumbang 17 persen dari penjualan unit EV hingga kuartal ketiga 2026, naik dari hanya sekitar 4 persen pada 2023.",
-   "Struktur pemegang saham VKTR per November 2026 menunjukkan PT Bakrie & Brothers Tbk menguasai 18,17 persen saham, PT Bakrie Metal Industries 17,10 persen, dan PT Bakrie Capital Indonesia 8,27 persen, sementara publik dengan kepemilikan di bawah 5 persen masing-masing menguasai total 56,46 persen saham. Susunan pengurus hasil RUPS 19 Mei 2026 menempatkan Anindra Ardiansyah Bakrie sebagai Direktur Utama, H. Sharif Cicip Sutardjo sebagai Komisaris Utama dan Komisaris Independen, serta Anindya N. Bakrie sebagai Wakil Komisaris Utama. Materi ini juga memaparkan target pabrik perakitan VKTR Sakti Industries di Magelang, yang berdiri di lahan 40.500 meter persegi dengan luas bangunan pabrik 19.072 meter persegi, untuk merakit hingga 3.000 unit bus dan truk per tahun serta membuka setidaknya 100 lapangan kerja baru."
+   "PT VKTR Teknologi Mobilitas Tbk (VKTR) melaksanakan Public Expose Tahunan 2026 secara daring melalui Zoom pada Kamis, 10 Desember 2026, pukul 14.05 hingga 15.15 WIB, dihadiri 44 peserta dari kalangan pemegang saham publik, media, dan individu di luar jajaran direksi dan karyawan perusahaan. Dalam sesi tanya jawab, manajemen mengungkap bahwa pendapatan VKTR hingga kuartal ketiga 2026 mencapai Rp1,06 triliun, naik 48,55 persen secara tahunan, dan laba bersih tercatat Rp12,1 miliar atau tumbuh sekitar 47 persen pada periode yang sama, angka yang belum diungkap dalam materi Public Expose yang disampaikan sebelumnya pada 7 Desember 2026.",
+   "Direktur Utama VKTR, A. Ardiansyah Bakrie, menjawab pertanyaan pemegang saham publik soal strategi menjaga laba di tengah bertambahnya jumlah saham beredar usai Rights Issue, dengan menyebut perusahaan akan fokus pada bisnis sewa kendaraan listrik berulang (electric Mobility-as-a-Service) lewat anak usaha PT Sarana Ekomobilitas Indonesia (SEI), peningkatan pemakaian fasilitas perakitan di Magelang, serta perluasan komponen lokal untuk menekan biaya produksi. Soal margin, manajemen mengakui pendapatan segmen kendaraan listrik yang melonjak 91,04 persen secara tahunan menjadi Rp186,6 miliar hingga kuartal ketiga 2026 justru diiringi penurunan margin kotor segmen itu dari 10,14 persen menjadi 7,96 persen, karena kenaikan volume penjualan belum sepenuhnya diikuti efisiensi biaya produksi dan utilisasi pabrik yang belum optimal.",
+   "VKTR juga mengonfirmasi bahwa dana hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I atau Rights Issue) senilai Rp3 triliun telah selesai direalisasikan pada Oktober 2026, dengan sekitar 66,86 persen dari dana bersihnya dialokasikan sebagai tambahan modal ke SEI untuk pengadaan kendaraan listrik dari VKTR sepanjang 2026-2027. Perusahaan menyebut pipeline bisnis e-MaaS yang digarap SEI mencapai sekitar 1.600 unit untuk 2027, namun manajemen menegaskan jumlah itu masih berasal dari nota kesepahaman dan surat minat yang bersifat tidak mengikat, belum berupa pesanan atau pendapatan yang terkontrak. Untuk segmen bus listrik TransJakarta, VKTR tengah menjalankan proyek peremajaan armada dengan skema bulk order, sebagian unit ditargetkan diserahkan akhir Desember 2026 dan sisanya awal 2027, sembari menunggu proses tender baru TransJakarta untuk tahun 2027.",
+   "Menjawab pertanyaan investor soal harga saham VKTR yang terkoreksi sekitar 55 persen sepanjang tahun ini, lebih dalam dari koreksi IHSG yang sekitar 38 persen, Direktur VKTR Indah Permatasari Saugi menyebut tekanan itu sejalan dengan kondisi pasar modal secara umum, termasuk ketidakpastian suku bunga The Fed dan keluarnya modal asing, serta dipengaruhi penyesuaian harga pasca Rights Issue. Struktur pemegang saham VKTR per November 2026 masih menunjukkan PT Bakrie & Brothers Tbk menguasai 18,17 persen saham, PT Bakrie Metal Industries 17,10 persen, dan PT Bakrie Capital Indonesia 8,27 persen, dengan pabrik perakitan VKTS di Magelang berkapasitas hingga 3.000 unit bus dan truk per tahun yang masih menjadi andalan untuk menaikkan utilisasi produksi ke depan."
   ],
   "fotoAdegan": "Workers assembling an electric bus chassis inside a large manufacturing plant, overhead lighting, metal frames and parts nearby.",
-  "takeaway": "Materi Public Expose ini condong positif bagi VKTR, karena menunjukkan pendapatan dari penjualan EV tumbuh 91 persen dan suku cadang tumbuh 41 persen secara tahunan hingga kuartal ketiga 2026, tanda permintaan di kedua lini bisnis utamanya masih naik. Angka pertumbuhan ini menyentuh pos pendapatan atau omzet penjualan, belum sampai ke laba bersih maupun arus kas yakni uang tunai yang benar-benar masuk dan keluar dari kas perusahaan, sehingga pelaku pasar masih perlu menunggu laporan keuangan resmi untuk memastikan apakah kenaikan penjualan ini juga terasa di laba, mengingat pabrik baru di Magelang biasanya menambah beban bunga dan biaya operasional pada masa awal produksi. Yang perlu dipantau berikutnya adalah laporan keuangan audit tahun penuh 2026 dan realisasi target pabrik VKTS mencapai kapasitas produksi 3.000 unit per tahun, karena keduanya akan menentukan apakah pertumbuhan penjualan yang dipaparkan dalam materi ini benar-benar berlanjut menjadi perbaikan margin usaha.",
+  "takeaway": "Laporan pelaksanaan Public Expose ini condong positif bagi VKTR, karena untuk kali pertama perusahaan mengonfirmasi bahwa laba bersih sembilan bulan 2026 juga ikut tumbuh 47 persen menjadi Rp12,1 miliar, sejalan dengan kenaikan pendapatan 48,55 persen, menjawab kekhawatiran pasar sebelumnya bahwa kenaikan penjualan belum tentu sampai ke laba. Yang perlu dicermati adalah margin kotor segmen kendaraan listrik, yakni persentase keuntungan dari harga jual setelah dikurangi biaya produksi, yang justru turun dari 10,14 persen menjadi 7,96 persen meski volume penjualan melonjak, tanda biaya produksi belum efisien di tengah ekspansi; dana Rights Issue Rp3 triliun yang rampung Oktober 2026 juga sebagian besar dialokasikan sebagai tambahan modal atau ekuitas ke SEI, bukan untuk melunasi utang, tetapi menambah jumlah saham beredar yang berisiko mendilusi laba per saham dalam jangka pendek. Yang dipantau berikutnya adalah realisasi pipeline bisnis sewa kendaraan listrik (e-MaaS) sekitar 1.600 unit yang diakui manajemen masih sebatas penjajakan awal dan belum berstatus kontrak pasti, hasil tender bus listrik TransJakarta 2027, serta laporan keuangan audit tahun penuh 2026 yang akan menunjukkan apakah pertumbuhan laba ini berlanjut atau justru tergerus beban penyusutan pabrik Magelang.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T17:39:01",
+    "ringkas": "Public Expose 10 Desember mengungkap laba bersih VKTR naik 47% ke Rp12,1 miliar meski margin EV turun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_VKTR_E003_78ad7da8-dc11-45d0-a29e-eda18dace354-20261211173903.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T17:39:01"
  },
  {
   "slug": "ppgl-negosiasi-akuisisi-gagal-piutang-pemegang-saham-rp20-m",
@@ -7877,8 +8059,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ifii-10-desember-laba-bersih-9m2026-naik-2-7",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IFII 10 Desember: [Laba Bersih] 9M2026 Naik 2,7%",
-  "deck": "Materi Paparan Publik Tahunan IFII menunjukkan laba bersih sembilan bulan 2026 naik ke Rp158,7 miliar, dengan target penjualan setahun tumbuh di atas 10 persen.",
+  "title": "Public Expose IFII: Beban Pengapalan Naik, [Laba Usaha] Tertekan",
+  "deck": "Laporan hasil paparan publik IFII mengungkap laba usaha sembilan bulan 2026 tertekan beban pengapalan yang melonjak ke Rp171 miliar, meski laba bersih tetap naik 2,7 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T13:51:33",
@@ -7887,18 +8069,19 @@ var ARTICLES = [
   "emiten": "IFII",
   "tags": [
    "IFII",
-   "public expose",
-   "laba bersih",
-   "ekspor MDF"
+   "Public Expose",
+   "Laba Usaha",
+   "MDF"
   ],
   "body": [
-   "PT Indonesia Fibreboard Industry Tbk (IFII) menyampaikan materi Paparan Publik Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara paparan publik virtual pada Kamis, 10 Desember 2026 pukul 10.00 WIB. Materi itu memuat kinerja keuangan perusahaan sampai akhir September 2026: penjualan bersih tercatat Rp1,11 triliun, naik 9,64 persen dari Rp1,02 triliun pada periode yang sama tahun 2025. Laba periode berjalan naik 2,7 persen menjadi Rp158,7 miliar dari Rp154,6 miliar, sementara laba per saham dasar naik dari Rp16,42 menjadi Rp16,86.",
-   "Penjualan ekspor menyumbang 87,06 persen dari total penjualan atau senilai Rp969,5 miliar, naik 11,34 persen dibanding tahun lalu, sementara penjualan domestik turun tipis 0,53 persen menjadi Rp144,1 miliar. Berdasarkan geografis, pasar Timur Tengah jadi penyumbang terbesar dengan Rp746,1 miliar atau 67 persen dari total penjualan, diikuti Jepang Rp188,9 miliar dan Indonesia Rp144,1 miliar. Hampir seluruh penjualan, 99,95 persen, berasal dari produk Medium Density Fibreboard (MDF). Perseroan memproyeksikan penjualan tahun 2026 tumbuh lebih dari 10 persen dan laba bersih tumbuh lebih dari 5 persen dibanding 2025, didorong kenaikan volume penjualan MDF ke Timur Tengah dan kurs jual rata-rata dolar AS yang naik dari sekitar Rp16.400 menjadi Rp17.400 per dolar. Perseroan juga mencatat tekanan dari kenaikan harga bahan baku kayu dan biaya pengiriman akibat kenaikan harga minyak dunia sepanjang 2026.",
-   "Materi tersebut juga memuat komposisi pemegang saham per 30 November 2026. PT Adrindo Intiperkasa tetap menjadi pemegang saham pengendali dengan 51 persen saham, diikuti SMB Kenzai Co Ltd 25 persen, Direktur Utama Heffy Hartono 5,98 persen, serta Noda Corporation dan Ishinomaki Plywood Mfg Co Ltd masing-masing 3,72 persen. Susunan direksi dan komisaris yang tercantum tidak berubah, dengan Surja Hartono sebagai Komisaris Utama dan Heffy Hartono sebagai Direktur Utama."
+   "PT Indonesia Fibreboard Industry Tbk (IFII) melaporkan kepada Bursa Efek Indonesia bahwa Paparan Publik Tahunan 2026 telah berlangsung pada Kamis, 10 Desember 2026, pukul 10.00 sampai 10.30 WIB melalui Microsoft Teams, dihadiri jajaran direksi dan 10 peserta publik. Dalam sesi tanya jawab, manajemen mengungkap bahwa laba usaha perseroan justru turun pada sembilan bulan pertama 2026, meski penjualan dan laba bruto sama-sama naik. Sebabnya, beban pengapalan melonjak dari Rp86 miliar pada September 2025 menjadi Rp171 miliar pada September 2026, karena perseroan mengubah syarat pengiriman dari FOB Shipping Point menjadi FOB Destination atau Cost and Freight, yang membuat ongkos kirim barang lebih banyak ditanggung perseroan sendiri.",
+   "Penjelasan ini melengkapi materi paparan publik yang disampaikan perseroan pada 7 Desember 2026, yang menunjukkan penjualan bersih sembilan bulan 2026 tercatat Rp1,11 triliun, naik 9,64 persen dari Rp1,02 triliun pada periode yang sama tahun 2025, dengan laba bersih naik 2,7 persen menjadi Rp158,7 miliar dari Rp154,6 miliar. Laba per saham dasar naik dari Rp16,42 menjadi Rp16,86. Penjualan ekspor menyumbang 87,06 persen dari total penjualan, dengan pasar Timur Tengah sebagai penyumbang terbesar senilai Rp746,1 miliar. Perseroan tetap memproyeksikan penjualan tahun 2026 tumbuh di atas 10 persen dan laba bersih tumbuh di atas 5 persen dibanding 2025.",
+   "Soal pasokan bahan baku, manajemen menyebut perseroan sudah 100 persen menggunakan kayu akasia untuk menggantikan kayu alam, dengan kualitas produk yang disebut setara dan tetap diterima pelanggan di Jepang maupun pasar lokal. Harga beli kayu akasia disebut sekitar dua kali lipat kayu alam, tetapi diimbangi kenaikan harga jual MDF berbahan akasia sehingga margin tetap setara. Pasokan dari Sumatra Selatan dan Jambi disebut masih lancar, dan perseroan menambah sumber baru dari Lampung untuk memperluas cakupan wilayah. Log yard perseroan saat ini mampu menampung kebutuhan produksi untuk 2,5 sampai 3 bulan.",
+   "Perseroan juga mengungkap sudah membeli dua unit mesin Short-Cycle Press untuk laminasi melamine paper, dan menargetkan mulai memasarkan produk baru berupa MDF melamine paper pada semester kedua tahun depan, sebagai langkah menambah kontribusi produk bernilai tambah di luar MDF standar."
   ],
   "fotoAdegan": "Workers stacking rows of pressed wood fiberboard panels on pallets inside a timber processing warehouse, warm daylight filtering through high windows",
-  "takeaway": "Laporan ini condong positif bagi IFII, karena penjualan dan laba bersih sembilan bulan pertama 2026 sama-sama naik, dan manajemen bahkan memproyeksikan laju itu berlanjut sampai akhir tahun. Dua pos kinerja yang tersentuh adalah laba per saham, yaitu bagian laba yang secara teoritis menjadi milik setiap satu lembar saham, yang naik dari Rp16,42 jadi Rp16,86, serta beban bunga pinjaman bank yang menurut materi ini diperkirakan ikut menyusut tahun ini dan jadi salah satu alasan utama proyeksi laba bersih naik lebih dari 5 persen. Pelaku pasar memperhatikan laba per saham karena itu mencerminkan langsung manfaat yang didapat pemegang saham, sementara beban bunga yang turun berarti lebih sedikit pendapatan yang harus disisihkan untuk membayar utang. Yang perlu dipantau berikutnya adalah acara paparan publik itu sendiri pada 10 Desember 2026, saat manajemen akan menjelaskan detail proyeksi ini secara langsung, serta laporan keuangan penuh tahun 2026 yang akan menunjukkan apakah target pertumbuhan penjualan di atas 10 persen dan laba bersih di atas 5 persen benar-benar tercapai.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil paparan publik ini condong netral bagi IFII. Tidak ada angka keuangan baru yang mengubah laba bersih sembilan bulan 2026 yang sudah dilaporkan naik 2,7 persen, tetapi penjelasan manajemen mengonfirmasi tekanan nyata pada laba usaha, yaitu selisih antara pendapatan dan beban operasional sebelum pos-pos lain seperti laba kurs, akibat beban pengapalan yang melonjak hampir dua kali lipat menjadi Rp171 miliar. Pelaku pasar memperhatikan laba usaha karena pos ini menunjukkan seberapa sehat bisnis inti perseroan tanpa dibantu faktor eksternal seperti kurs, sehingga kalau laba bersih tetap naik sementara laba usaha tertekan, kualitas pertumbuhan laba itu perlu dicermati lebih teliti. Di sisi lain, penjelasan soal diversifikasi pasokan kayu ke Lampung dan rencana produk MDF melamine paper menunjukkan perseroan punya rencana mitigasi dan ekspansi, meski belum tercermin dalam angka. Yang perlu dipantau berikutnya adalah laporan keuangan audit tahun penuh 2026, yang akan menunjukkan apakah tekanan beban pengapalan ini berlanjut hingga akhir tahun, serta realisasi pemasaran produk MDF melamine paper yang ditargetkan mulai semester kedua 2027.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -7906,7 +8089,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Paparan publik tahunan virtual pukul 10.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T18:18:13",
+    "ringkas": "Hasil public expose 10 Desember mengungkap laba usaha IFII tertekan beban pengapalan yang naik ke Rp171 miliar, meski laba bersih 9M2026 tetap naik 2,7%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IFII_E003_505494cd-a99b-4cac-a044-6193f240abe3-20261211181814.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T18:18:13"
  },
  {
   "slug": "atla-komisaris-rudi-sutantra-jual-10-juta-saham-suara-38-27",

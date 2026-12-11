@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "EBuDnmdIkZ8",
+  "title": "Presiden Prabowo: Jangan Ada Manipulasi Bisnis",
+  "category": "Bisnis",
+  "program": "AKIM",
+  "summary": "Presiden Prabowo Subianto menyoroti praktik kartel, oligopoli, dan manipulasi laporan ekspor yang disebut menguntungkan tengkulak hingga Rp300 triliun per tahun, serta pentingnya mekanisme pasar yang adil.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti praktik bisnis curang yang bisa memengaruhi harga pangan dan daya saing ekspor nasional.",
+  "terbit": "2026-12-11T13:09:28+00:00"
+ },
+ {
   "id": "152KvghuLRY",
   "title": "VKTR Catat Lonjakan Pendapatan Penjualan EV",
   "category": "Industri",

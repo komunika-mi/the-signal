@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026",
+  "category": "Makroekonomi",
+  "title": "Ekonomi RI Tumbuh [5,47] Persen di Kuartal III 2026",
+  "deck": "Mendag Budi Santoso mengajak investor asing berdagang dan berinvestasi di Indonesia, sembari memaparkan pertumbuhan ekonomi 5,47 persen dan surplus dagang yang kembali pulih sejak Juli 2026.",
+  "image": "assets/img/ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T13:37:16.877Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/di-pertemuan-kadin-mendag-busan-ajak-dunia-berdagang-dengan-indonesia",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Perdagangan",
+   "Investasi",
+   "Pertumbuhan Ekonomi",
+   "KADIN"
+  ],
+  "body": [
+   "Menteri Perdagangan Budi Santoso mengundang kalangan diplomatik dan pelaku usaha dari negara-negara mitra untuk memperluas perdagangan dan investasi dengan Indonesia. Ajakan itu disampaikan dalam forum Kamar Dagang dan Industri Indonesia (KADIN) Monthly Economic Diplomatic Breakfast di Jakarta, Jumat (11/12). Ia menyebut Indonesia sebagai ekonomi terbesar di Asia Tenggara dengan posisi geografis strategis di antara Samudra Hindia dan Pasifik, sekaligus pintu masuk ke pasar ASEAN.",
+   "Sebagai dasar ajakan tersebut, Mendag memaparkan pertumbuhan ekonomi Indonesia pada kuartal III 2026 mencapai 5,47 persen, naik dari 5,29 persen pada kuartal sebelumnya. Menurutnya, laju pertumbuhan Indonesia konsisten berada di atas 5 persen sejak 2022.",
+   "Dari sisi perdagangan, ekspor Indonesia pada Januari-Oktober 2026 tumbuh 6,56 persen menjadi US$249,07 miliar, dengan surplus dagang tercatat US$12,26 miliar. Industri pengolahan menyumbang 82,60 persen dari total ekspor, naik dari 80,35 persen pada periode yang sama tahun sebelumnya. Setelah surplus beruntun selama 72 bulan, neraca dagang sempat defisit US$1,61 miliar pada Mei dan US$0,45 miliar pada Juni 2026 akibat harga minyak dunia yang melonjak di atas US$110 per barel, jauh dari kisaran normal US$60-65 per barel. Surplus kembali tercatat sejak Juli sebesar US$0,12 miliar dan bertahan hingga kini.",
+   "Dari sisi investasi, realisasi penanaman modal Januari-September 2026 mencapai Rp1.539,2 triliun atau 75,4 persen dari target tahunan, dengan penanaman modal asing menyumbang 50,5 persen dari total tersebut. Investasi pada kuartal III 2026 tercatat tumbuh 7,6 persen. Wakil Ketua Umum Koordinator Bidang Luar Negeri KADIN, James Riady, menyebut rampungnya perjanjian dagang Indonesia-Uni Eropa (I-EU CEPA), pengesahan Undang-Undang KADIN yang baru, dan masuknya Indonesia ke International Organization for Mediation (IOMed) sebagai capaian penting bagi dunia usaha."
+  ],
+  "fotoAdegan": "Container ships docked at a bustling Indonesian port, cranes loading cargo under a hazy morning sky",
+  "fotoSumber": "https://www.kemendag.go.id/albums/TiKXW2kiZofHpRCdDD8Kzjooii8VukBSXEPiq2wn.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Angka yang dipaparkan Mendag menunjukkan upaya pemerintah membuktikan bahwa defisit dagang Mei-Juni 2026 hanya sentilan sesaat akibat lonjakan harga minyak dunia ke atas US$110 per barel, bukan tanda pelemahan struktural, karena surplus sudah kembali bertahan sejak Juli. Capaian realisasi investasi Rp1.539,2 triliun yang sudah 75,4 persen dari target tahunan, dengan lebih dari separuhnya disumbang modal asing, menjadi bahan utama ajakan ini ke diplomat dan pengusaha negara sahabat. Pihak yang terdampak langsung adalah investor asing yang dibidik pemerintah serta industri pengolahan, karena sektor ini menyumbang 82,6 persen ekspor dan jadi andalan menjaga surplus. Arah yang terlihat adalah pemerintah mengandalkan sisa kuartal IV untuk mengejar 24,6 persen target investasi tahunan yang belum tercapai, dan ini akan ketahuan saat laporan realisasi investasi penuh tahun 2026 dirilis awal tahun depan.",
+  "imageV": "mxj1cwr7"
+ },
+ {
+  "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
+  "category": "Perbankan",
+  "title": "Bank BJB Raih [Penghargaan] Kontribusi Dividen Daerah",
+  "deck": "Bank BJB menerima penghargaan Excellence in Regional Dividend Contribution di STAR CF 2026 atas kontribusinya memperkuat pendapatan daerah.",
+  "image": "assets/img/bank-bjb-raih-penghargaan-kontribusi-dividen-daerah.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T19:45:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483204-perkuat-kontribusi-terhadap-pendapatan-daerah-bank-bjb-raih-apresiasi-star-cf",
+  "tags": [
+   "Bank BJB",
+   "STAR CF 2026",
+   "dividen daerah",
+   "bank pembangunan daerah"
+  ],
+  "body": [
+   "Bank BJB kembali mendapat pengakuan atas perannya menopang keuangan daerah, kali ini lewat penghargaan Excellence in Regional Dividend Contribution dalam ajang STAR CF 2026 atau Smart Transformation for Regional Creative Finance. Ajang yang digelar Metro TV ini mengangkat tema transformasi pembiayaan kreatif dan penguatan keuangan daerah, dan penghargaan diserahkan pada Kamis, 10 Desember 2026.",
+   "Penghargaan diterima oleh Gekan Purnama Zainal, Pemimpin Grup Investor Relations and Capital Corporate Action Bank BJB. Dasar penilaiannya adalah kontribusi dividen, yakni bagian laba yang dibagikan bank kepada pemegang sahamnya, yang bagi Bank BJB sebagian besar adalah pemerintah daerah di Jawa Barat dan Banten.",
+   "Manajemen menyebut keberhasilan bank pembangunan daerah tidak cukup diukur dari pertumbuhan bisnis semata, tapi juga dari dampak ekonominya ke masyarakat dan lingkungan usaha setempat. Ke depan, perusahaan mengatakan akan memperkuat inovasi, transformasi digital, kualitas layanan, serta tata kelola yang hati-hati, sambil memperluas sinergi dengan pemerintah daerah, pelaku usaha, dan komunitas untuk membuka akses pembiayaan baru."
+  ],
+  "fotoAdegan": "Rows of teller counters inside a busy regional bank branch, customers waiting, staff assisting them, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1bee4953c17-bank-bjb-raih-penghargaan-star-cf-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Penghargaan ini soal kontribusi dividen, yaitu bagian keuntungan bank yang dibagikan ke pemegang sahamnya, dan untuk Bank BJB pemegang saham utamanya adalah pemerintah daerah Jawa Barat dan Banten beserta kabupaten dan kota di dalamnya. Artinya pihak yang paling berkepentingan dari kinerja dividen BJB adalah kas daerah tersebut, karena dividen ini menjadi salah satu sumber pendapatan asli daerah. Berita ini tidak menyebut berapa besar dividen yang dibagikan tahun ini atau bagaimana trennya dibanding tahun sebelumnya, jadi belum bisa disimpulkan apakah kontribusi ke daerah ini sedang membesar atau justru datar. Yang perlu ditunggu adalah laporan kinerja keuangan Bank BJB untuk kuartal terakhir dan keputusan pembagian dividen tahun buku 2026, karena dari situ baru terlihat apakah penghargaan ini sejalan dengan tren kinerja riil perusahaan.",
+  "imageV": "mxj1cx65"
+ },
+ {
   "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
   "category": "Aksi Korporasi",
   "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
@@ -147,7 +201,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran pers ini baru sebatas agenda dan jadwal, bukan hasil akhir: posisi Indonesia sedang dirundingkan dari tingkat teknis sampai naskah deklarasi pemimpin yang rencananya diteken pada 14-15 Desember 2026. Pihak yang paling berpotensi terdampak adalah pelaku usaha yang mengincar kerja sama dagang dan investasi dengan Amerika Serikat, karena pemerintah membuka forum bisnis dan penjajakan kesepakatan baru di sela-sela pertemuan itu. Yang masih belum bisa dipastikan dari sini adalah isi final rancangan deklarasi dan apakah penjajakan kesepakatan bisnis Indonesia-Amerika Serikat benar berlanjut sampai tanda tangan, karena keduanya masih dalam tahap negosiasi menjelang KTT. Itu akan mulai terlihat begitu KTT berlangsung dan hasil forum CEO maupun teks final deklarasi diumumkan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",

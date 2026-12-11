@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "EBuDnmdIkZ8",
+  "title": "Presiden Prabowo: Jangan Ada Manipulasi Bisnis",
+  "category": "Bisnis",
+  "program": "AKIM",
+  "summary": "Presiden Prabowo Subianto menyoroti praktik kartel, oligopoli, dan manipulasi laporan ekspor yang disebut menguntungkan tengkulak hingga Rp300 triliun per tahun, serta pentingnya mekanisme pasar yang adil.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti praktik bisnis curang yang bisa memengaruhi harga pangan dan daya saing ekspor nasional."
+ },
+ {
   "id": "152KvghuLRY",
   "title": "VKTR Catat Lonjakan Pendapatan Penjualan EV",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Konflik militer Amerika Serikat dan Iran disebut memicu guncangan ekonomi global, dengan setidaknya dua negara yang kini jatuh ke jurang resesi menjelang akhir 2026.",
   "takeaway": "Penting dipantau karena menggambarkan bagaimana rambatan konflik geopolitik bisa menyeret stabilitas ekonomi dunia menjelang 2027."
- },
- {
-  "id": "z8iz0hX4CMI",
-  "title": "Danantara Targetkan Investasi US$194 Miliar lewat New Asia Forum",
-  "category": "BUMN",
-  "program": "Kabar Utama",
-  "summary": "Danantara Indonesia menyatakan ajang New Asia Forum membahas rencana investasi dengan nilai total mencapai US$194 miliar.",
-  "takeaway": "Angka investasi sebesar ini layak dicermati karena berpotensi memengaruhi arus modal asing dan arah pembangunan ekonomi nasional."
  }
 ];

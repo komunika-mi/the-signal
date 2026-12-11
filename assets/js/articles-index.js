@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026",
+  "category": "Makroekonomi",
+  "title": "Ekonomi RI Tumbuh [5,47] Persen di Kuartal III 2026",
+  "deck": "Mendag Budi Santoso mengajak investor asing berdagang dan berinvestasi di Indonesia, sembari memaparkan pertumbuhan ekonomi 5,47 persen dan surplus dagang yang kembali pulih sejak Juli 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026.jpg",
+  "imageV": "mxj1cwr7",
+  "tags": [
+   "Perdagangan",
+   "Investasi",
+   "Pertumbuhan Ekonomi",
+   "KADIN"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/di-pertemuan-kadin-mendag-busan-ajak-dunia-berdagang-dengan-indonesia",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
+  "category": "Perbankan",
+  "title": "Bank BJB Raih [Penghargaan] Kontribusi Dividen Daerah",
+  "deck": "Bank BJB menerima penghargaan Excellence in Regional Dividend Contribution di STAR CF 2026 atas kontribusinya memperkuat pendapatan daerah.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/bank-bjb-raih-penghargaan-kontribusi-dividen-daerah.jpg",
+  "imageV": "mxj1cx65",
+  "tags": [
+   "Bank BJB",
+   "STAR CF 2026",
+   "dividen daerah",
+   "bank pembangunan daerah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483204-perkuat-kontribusi-terhadap-pendapatan-daerah-bank-bjb-raih-apresiasi-star-cf"
+ },
+ {
   "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
   "category": "Aksi Korporasi",
   "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
@@ -6473,38 +6508,6 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BRNA_E023A_07990106-4d5e-4ff7-abec-a7eca474604d-20261203170011.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sofn-direksi-christopher-presiden-direktur-nobuta-komisaris",
-  "category": "Aksi Korporasi",
-  "title": "SOFN [Direksi]: Christopher Presiden Direktur, Nobuta Komisaris",
-  "deck": "SOFN resmi mengangkat Christopher sebagai Presiden Direktur dan Yuki Nobuta sebagai Komisaris, efektif 3 Desember 2026 setelah lolos uji kepatutan OJK.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOFN",
-   "Summit Oto Finance",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SOFN_E019_0b3170a5-8d5c-4b62-8a34-02c7edb51138-20261203165309.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "staa-pemegang-saham-warkat-wajib-dematerialisasi-hingga-2030",
-  "category": "Aksi Korporasi",
-  "title": "STAA: Pemegang Saham Warkat Wajib [Dematerialisasi] hingga 2030",
-  "deck": "STAA mengumumkan pelaksanaan dematerialisasi saham warkat sesuai POJK No. 9/2025, pemegang saham diberi waktu hingga 6 Mei 2030 untuk mengonversi sahamnya.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "STAA",
-   "dematerialisasi saham",
-   "OJK",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_STAA_E019_ad761bc2-ab34-4d5e-825d-69afdcda7da1-20261203164614.pdf",
   "sourceLabel": "IDX"
  }
 ];

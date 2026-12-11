@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
+  "category": "Aksi Korporasi",
+  "title": "MRAT Jawab BEI soal Volatilitas Saham: [Nihil] Info Material",
+  "deck": "BEI minta MRAT jelaskan volatilitas transaksi sahamnya; perseroan menjawab tak ada info material tersembunyi maupun rencana aksi korporasi.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MRAT",
+   "Mustika Ratu",
+   "BEI",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MRAT_E023A_368ae708-30b6-46d8-afdd-2499cf741a53-20261211103304.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cpin-dematerialisasi-saham-lapor-sks-ke-bae-hingga-2030",
+  "category": "Aksi Korporasi",
+  "title": "CPIN [Dematerialisasi] Saham: Lapor SKS ke BAE hingga 2030",
+  "deck": "Pemegang saham CPIN yang masih memegang sertifikat fisik (SKS) harus mengonversinya lewat BAE sebelum 6 Mei 2030, atau sahamnya berisiko masuk kategori aset tak diklaim.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CPIN",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CPIN_E019_487e0b89-8c55-4932-bcf7-f3fbee745423-20261211100221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
   "category": "Aksi Korporasi",
   "title": "HUMI Beli Kapal Tanker Rp131,4 Miliar: [Ekspansi] Armada MATRANS",
@@ -937,15 +969,15 @@ var ARTICLES = [
  {
   "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
-  "deck": "ADHI menerima pinjaman pemegang saham Rp723 miliar dari Danantara Asset Management pada 7 Desember 2026, seluruhnya disalurkan ke anak usaha ADCP untuk menutup kewajiban proyek properti.",
+  "title": "Transaksi Afiliasi ADHI Rp173 Miliar: [Pinjaman] Tahap I ke ADCP",
+  "deck": "ADHI menandatangani pinjaman pemegang saham tahap pertama Rp173 miliar ke ADCP pada 8 Desember 2026, transaksi afiliasi non-material yang dinilai wajar oleh penilai independen.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ADHI",
-   "transaksi afiliasi",
-   "Danantara Asset Management",
-   "ADCP"
+   "ADCP",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ADHI_E025A_a8c4bd1a-a7ab-4bac-bb48-314f83ec5540-20261209234624.pdf",
   "sourceLabel": "IDX"
@@ -1347,15 +1379,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-bike-11-desember-pinjaman-rp1-1-triliun-dari-pmj",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BIKE 11 Desember: [Pinjaman] Rp1,1 Triliun dari PMJ",
-  "deck": "Pemegang saham pengendali BIKE, PT Penajam Makmur Jaya, akan menyuntikkan pinjaman siaga hingga Rp1,1 triliun, nilainya puluhan kali lipat ekuitas BIKE sendiri.",
+  "title": "RUPSLB BIKE 11 Desember: [Ditunda] Pinjaman PMJ Rp1,1 Triliun",
+  "deck": "RUPSLB BIKE digelar 11 Desember, tetapi agenda persetujuan pinjaman Rp1,1 triliun dari PMJ dan perubahan kegiatan usaha ditunda menyusul arahan OJK, tiga agenda lain tetap berjalan.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BIKE",
-   "transaksi afiliasi",
    "RUPSLB",
-   "pinjaman"
+   "Transaksi Material",
+   "Pinjaman Afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_eafd0ffa-980a-467a-86bc-ebc0cbe69d2f-20261209172843.pdf",
   "sourceLabel": "IDX"
@@ -5880,15 +5912,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
-  "deck": "WEGE menggelar Public Expose Tahunan 8 Desember 2026, memaparkan rencana divestasi tiga aset dan kontrak baru yang naik 29,5% jadi Rp790,17 miliar.",
+  "title": "Public Expose WEGE 8 Desember: Kontrak Baru [Tembus] Rp1,5 Triliun",
+  "deck": "Hasil Public Expose WEGE 8 Desember: kontrak baru sudah lampaui Rp1,5 triliun per November 2026, diproyeksikan Rp2,8 triliun akhir tahun; divestasi aset ditargetkan kuartal I-II 2027.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WEGE",
    "Public Expose",
-   "divestasi aset",
-   "WIKA Gedung"
+   "Kontrak Baru",
+   "Divestasi Aset"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_WEGE_E003_c22a1c09-fa25-4b6b-920f-d8652522a26e-20261203173014.pdf",
   "sourceLabel": "IDX"
@@ -6316,15 +6348,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ppre-kontrak-baru-turun-49-margin-tergerus",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PPRE: Kontrak Baru [Turun] 49%, Margin Tergerus",
-  "deck": "Materi Public Expose Tahunan PPRE menunjukkan kontrak baru kuartal III 2026 turun 49% dan margin kotor tergerus ke 11,63%, di tengah rencana reset keuangan lima tahun.",
+  "title": "Public Expose PPRE: [Ekuitas] 2026 Diproyeksi Longsor 72% ke Rp593 M",
+  "deck": "Hasil tanya jawab Public Expose PPRE mengungkap proyeksi ekuitas akhir 2026 anjlok 72% ke Rp593 miliar, dipicu rencana divestasi anak usaha dan pemotongan anggaran proyek tambang.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PPRE",
    "Public Expose",
-   "PP Presisi",
-   "kinerja keuangan"
+   "Ekuitas",
+   "Kontrak Baru"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRE_E003_c1b188f3-e336-4fd0-bee9-0948f0bc070a-20261203111534.pdf",
   "sourceLabel": "IDX"
@@ -6472,41 +6504,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TIFA_E019_75fd5d4a-acce-4804-8042-bc2201fab66d-20261203085221.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "ombudsman-94-daerah-timur-belum-dapat-konversi-lpg",
-  "category": "Energi",
-  "title": "Ombudsman: 94 Daerah Timur Belum Dapat [Konversi] LPG",
-  "deck": "Ombudsman menemukan 94 kabupaten/kota di Indonesia Timur belum tersentuh konversi LPG, dengan harga di sejumlah daerah jauh melampaui HET. ESDM punya waktu 30 hari untuk menanggapi rekomendasi.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/ombudsman-94-daerah-timur-belum-dapat-konversi-lpg.jpg",
-  "imageV": "mx6v3tp5",
-  "tags": [
-   "LPG",
-   "Ombudsman",
-   "ESDM",
-   "Indonesia Timur"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bermitra-dengan-ombudsman-kementerian-esdm-perkuat-tata-kelola-distribusi-lpg-dan-siapkan-peta-jalan-konversi",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa",
-  "category": "Global",
-  "title": "RI-AS Bahas Dagang, Permendag Baru Larang Produk [Kerja Paksa]",
-  "deck": "Kemendag menerima delegasi AS untuk membahas keseimbangan dagang kedua negara, sekaligus menegaskan aturan baru yang melarang impor barang hasil kerja paksa.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/ri-as-bahas-dagang-permendag-baru-larang-produk-kerja-paksa.jpg",
-  "imageV": "mx6v3whs",
-  "tags": [
-   "Perdagangan",
-   "Indonesia-AS",
-   "Kerja Paksa",
-   "Ekspor Impor"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-intensifkan-dialog-dengan-as-pastikan-perdagangan-saling-menguntungkan",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

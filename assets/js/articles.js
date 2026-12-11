@@ -3,6 +3,74 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
+  "category": "Aksi Korporasi",
+  "title": "MRAT Jawab BEI soal Volatilitas Saham: [Nihil] Info Material",
+  "deck": "BEI minta MRAT jelaskan volatilitas transaksi sahamnya; perseroan menjawab tak ada info material tersembunyi maupun rencana aksi korporasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T10:33:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MRAT_E023A_368ae708-30b6-46d8-afdd-2499cf741a53-20261211103304.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MRAT",
+  "tags": [
+   "MRAT",
+   "Mustika Ratu",
+   "BEI",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "Mustika Ratu Tbk (MRAT) menjawab surat Bursa Efek Indonesia nomor S-15323/BEI.PP3/12-2026 tanggal 9 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Jawaban dikirim lewat surat nomor 079/MR/CS/XII/2026 tanggal 10 Desember 2026, ditandatangani sekretaris perusahaan Jodi Andrea Suryokusumo, ditujukan kepada Kepala Divisi Penilaian Perusahaan 3 BEI, Lidia M. Panjaitan. Perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang belum diumumkan ke publik, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang keterbukaan informasi, maupun Peraturan Bursa Nomor I-E butir III.2.1 dan IV.2.1. Sampai dengan 8 Desember 2026, saat aktivitas saham di pasar berlangsung, perseroan juga menyatakan tidak ada kejadian penting lain yang material bagi harga saham atau kelangsungan usahanya yang belum diungkap.",
+   "Soal kemungkinan ada pihak tertentu yang bergerak di balik pergerakan saham, perseroan menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham yang dapat memengaruhi harga. Perseroan juga menegaskan belum memiliki rencana tindakan korporasi dalam tiga bulan mendatang yang berdampak pada status pencatatan sahamnya di bursa, dan untuk saat ini masih fokus menjalankan transformasi serta inovasi bisnis.",
+   "Terkait rencana pemegang saham utama, corporate secretary menyatakan telah meminta konfirmasi langsung ke pihak pengendali dan pemegang saham utama perseroan. Hasilnya, hingga saat ini tidak ada rencana dari pengendali atau pemegang saham utama untuk mengubah porsi kepemilikan sahamnya di MRAT yang bisa memengaruhi struktur kepemilikan perseroan."
+  ],
+  "fotoAdegan": "Workers inspecting bottled cosmetic products moving along a conveyor belt in a bright factory",
+  "takeaway": "Penilaian kami netral, sebab surat ini murni jawaban formal yang membantah adanya informasi tersembunyi dan tidak membawa data keuangan baru apa pun. Tidak ada pos kinerja seperti ekuitas, kas, atau laba per saham yang tersentuh di sini, nilainya justru soal transparansi pasar, memastikan ke investor bahwa lonjakan transaksi saham MRAT bukan dipicu kabar orang dalam yang belum terbuka ke publik. Menariknya, penjelasan ini ditandatangani Jodi Andrea Suryokusumo, nama yang sama dengan direksi yang pekan sebelumnya kami laporkan menambah 17.400 saham MRAT, jumlah yang terlalu kecil untuk menjelaskan volatilitas yang membuat Bursa sampai mengirim surat. Yang perlu dipantau berikutnya adalah apakah pergerakan harga saham MRAT mereda setelah klarifikasi ini, dan apakah perseroan benar tidak mengumumkan aksi korporasi dalam tiga bulan ke depan seperti yang dinyatakannya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "cpin-dematerialisasi-saham-lapor-sks-ke-bae-hingga-2030",
+  "category": "Aksi Korporasi",
+  "title": "CPIN [Dematerialisasi] Saham: Lapor SKS ke BAE hingga 2030",
+  "deck": "Pemegang saham CPIN yang masih memegang sertifikat fisik (SKS) harus mengonversinya lewat BAE sebelum 6 Mei 2030, atau sahamnya berisiko masuk kategori aset tak diklaim.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T10:02:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CPIN_E019_487e0b89-8c55-4932-bcf7-f3fbee745423-20261211100221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CPIN",
+  "tags": [
+   "CPIN",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "Charoen Pokphand Indonesia Tbk (CPIN) menyampaikan keterbukaan informasi fakta material terkait pelaksanaan dematerialisasi saham, sesuai Pasal 7 Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset Yang Tidak Diklaim di Pasar Modal. Bersama Biro Administrasi Efek (BAE) perseroan, PT Adimitra Jasa Korpora, CPIN mengumumkan bahwa pemegang saham yang masih memegang Surat Kolektif Saham (SKS) dalam bentuk warkat atau fisik wajib mengembalikan sertifikat tersebut untuk dikonversi menjadi saham tanpa warkat yang tercatat di Rekening Titipan.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST milik KSEI dengan biaya mengikuti jumlah saham yang dikonversi. Bagi yang belum memiliki Sub Rekening Efek, saham akan masuk Rekening Titipan atas nama pemegang saham, dengan syarat menyerahkan SKS asli, salinan KTP dengan NIK terbaru (atau paspor bagi WNA), NPWP, alamat email, nomor telepon, serta membayar biaya dematerialisasi ke BAE di Kirana Boutique Office, Kelapa Gading, Jakarta Utara, setiap hari kerja pukul 09.00 hingga 15.00 WIB. BAE akan menerbitkan konfirmasi dalam dua hari kerja berupa nomor identitas investor tunggal (SID) dan keterangan kepemilikan saham.",
+   "Proses dematerialisasi ini berjangka waktu lima tahun, terhitung sejak 6 Mei 2025 dan berakhir 6 Mei 2030. Jika sampai tenggat itu pemegang saham belum memperbarui data, sahamnya akan dipindahkan ke kelompok Aset Yang Tidak Diklaim yang dikelola pihak yang ditunjuk OJK, dan SKS lama otomatis dinyatakan tidak berlaku serta tidak bisa diperdagangkan sampai proses dematerialisasi diselesaikan. Pemegang saham yang terlambat masih punya hak mengajukan klaim lewat BAE paling lama lima tahun setelah periode berakhir, atau mengajukan penarikan saham dari rekening titipan dalam rentang 6 Mei 2035 hingga 6 Mei 2065, dengan melengkapi dokumen bukti kepemilikan dan membayar biaya validasi."
+  ],
+  "fotoAdegan": "Clerks sorting stacks of aged paper certificates into folders inside a quiet corporate archive office, soft daylight through blinds",
+  "takeaway": "Laporan ini netral bagi kinerja CPIN, karena yang berubah hanya cara pencatatan kepemilikan saham, bukan keputusan bisnis atau keuangan, dan perusahaan sendiri menyatakan tidak ada dampak pada operasional maupun kondisi keuangan. Dematerialisasi cuma mengganti bukti kepemilikan dari sertifikat fisik menjadi catatan elektronik di Rekening Titipan, sehingga tidak menyentuh ekuitas, arus kas, atau jumlah saham beredar CPIN, murni soal administrasi pemegang saham lama. Yang justru perlu diperhatikan adalah investor ritel yang masih memegang sertifikat fisik lawas, karena begitu lewat 6 Mei 2030 saham yang belum dikonversi akan dipindahkan ke kelompok Aset Yang Tidak Diklaim dan sertifikat lamanya tidak lagi berlaku. Yang perlu dipantau selanjutnya adalah tenggat 6 Mei 2030 sebagai batas akhir periode dematerialisasi, serta jendela klaim lewat BAE sampai 6 Mei 2035 bagi pemegang saham yang terlambat mengurus datanya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Akhir periode pelaksanaan dematerialisasi saham CPIN"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Batas akhir klaim kepemilikan saham lewat BAE bagi yang terlambat"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode penarikan saham dari rekening titipan aset tak diklaim"
+   }
+  ]
+ },
+ {
   "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
   "category": "Aksi Korporasi",
   "title": "HUMI Beli Kapal Tanker Rp131,4 Miliar: [Ekspansi] Armada MATRANS",
@@ -1741,8 +1809,8 @@ var ARTICLES = [
  {
   "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi ADHI Rp723 Miliar: [Pinjaman] DAM ke ADCP",
-  "deck": "ADHI menerima pinjaman pemegang saham Rp723 miliar dari Danantara Asset Management pada 7 Desember 2026, seluruhnya disalurkan ke anak usaha ADCP untuk menutup kewajiban proyek properti.",
+  "title": "Transaksi Afiliasi ADHI Rp173 Miliar: [Pinjaman] Tahap I ke ADCP",
+  "deck": "ADHI menandatangani pinjaman pemegang saham tahap pertama Rp173 miliar ke ADCP pada 8 Desember 2026, transaksi afiliasi non-material yang dinilai wajar oleh penilai independen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T23:46:22",
@@ -1751,21 +1819,30 @@ var ARTICLES = [
   "emiten": "ADHI",
   "tags": [
    "ADHI",
-   "transaksi afiliasi",
-   "Danantara Asset Management",
-   "ADCP"
+   "ADCP",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk menandatangani Perjanjian Pinjaman Pemegang Saham dengan PT Danantara Asset Management (DAM) pada 7 Desember 2026 senilai Rp723 miliar, terdiri atas Fasilitas Tranche A Rp249 miliar dan Fasilitas Tranche B Rp474 miliar. DAM adalah pemegang saham mayoritas ADHI dengan kepemilikan 63,69 persen. Seluruh dana ini diteruskan ADHI ke PT Adhi Commuter Properti Tbk (ADCP), anak usahanya, dalam bentuk pinjaman pemegang saham serupa, untuk mendukung penyelesaian kewajiban terkait CTC, CHC, dan refund konsumen, serta keberlanjutan proyek properti ADCP.",
-   "Nilai transaksi setara 21,99 persen dari ekuitas ADHI per 30 Juni 2026 yang tercatat Rp3,29 triliun, sehingga tergolong transaksi material menurut POJK 17/2020 karena melebihi ambang 20 persen dari ekuitas. Transaksi ini tidak memerlukan persetujuan RUPS karena masih di bawah ambang 50 persen dari ekuitas. Karena DAM adalah pemegang saham utama, transaksi ini juga tergolong transaksi afiliasi, namun karena nilainya sudah memenuhi kriteria transaksi material, ADHI hanya tunduk pada ketentuan POJK 17/2020. Penilai independen KJPP Febriman Siregar dan Rekan, melalui penilai Dra. Chalimatus Sakdiyah, Ak., MAPPI (Cert)., CA., menyimpulkan transaksi ini wajar.",
-   "ADHI menjelaskan ekuitasnya tidak berubah akibat transaksi ini, tapi rasio utang terhadap ekuitas naik dari 730,42 persen menjadi sekitar 747,61 persen setelah dana disalurkan ke ADCP, sementara arus kasnya tetap netral karena dana mengalir lewat rekening escrow yang digadaikan ke DAM. Bunga yang harus dibayar ADHI ke DAM selama tenor pinjaman diperkirakan Rp44,56 miliar, setara sekitar 6,4 persen dari beban keuangan tahunan Perseroan. Dokumen menyebut tiga skenario setelah jatuh tempo pada Desember 2027: jika ADCP melunasi pinjamannya, rasio ADHI kembali ke posisi normal; jika DAM memilih opsi mengonversi utang menjadi ekuitas, ekuitas ADHI diperkirakan bertambah sekitar Rp722 miliar; namun jika ADCP gagal bayar dan DAM tidak mengonversi, ADHI wajib membayar Rp754,08 miliar ke DAM padahal kas yang tersedia saat itu diperkirakan hanya Rp111,8 miliar, sehingga ada potensi kekurangan dana Rp642,28 miliar yang harus ditutup lewat eksekusi jaminan atau pengalihan aset ADCP.",
-   "Perseroan menyebut, tanpa transaksi ini, ADCP berisiko masuk proses PKPU atau pailit, yang bisa membuat nilai investasi ADHI di ADCP, sekitar Rp329,08 miliar, hilang, sekaligus menyeret hak tanggungan Bank Mandiri atas lahan ADCP yang menjamin fasilitas ADHI ke dalam proses kurator."
+   "PT Adhi Karya (Persero) Tbk menandatangani Perjanjian Pinjaman Pemegang Saham dengan anak usahanya, PT Adhi Commuter Properti Tbk (ADCP), pada 8 Desember 2026 senilai Rp173 miliar. Dana ini merupakan tahap pertama dari fasilitas Rp723 miliar yang sebelumnya diterima ADHI dari PT Danantara Asset Management (DAM) pada 7 Desember 2026, dan digunakan ADCP untuk mendukung penyelesaian kewajiban terkait CTC, CHC, serta refund konsumen.",
+   "Berbeda dari transaksi induknya yang tergolong transaksi material, penyaluran Rp173 miliar ke ADCP ini hanya setara 5,26 persen dari ekuitas ADHI per 30 Juni 2026 yang tercatat Rp3,29 triliun, sehingga di bawah ambang 20 persen yang disyaratkan POJK 17/2020. Karena ADHI adalah pemegang saham mayoritas ADCP dengan porsi 90 persen, transaksi ini tetap tergolong transaksi afiliasi menurut POJK 42/2020, namun tidak memerlukan persetujuan RUPS. Penilai independen KJPP Febriman Siregar dan Rekan, melalui penilai Dra. Chalimatus Sakdiyah, Ak., MAPPI (Cert)., CA., kembali menyimpulkan transaksi ini wajar.",
+   "ADHI menyebut dampak transaksi ini terhadap rasio keuangan konsolidasiannya kecil. Rasio kas cepat turun 0,40 poin persentase karena kas berkurang, sementara rasio utang terhadap ekuitas justru turun 4,62 poin persentase karena dana refund mengurangi uang muka konsumen yang sebelumnya tercatat sebagai utang. Bunga tahap pertama ini ditetapkan tetap 7,31 persen per tahun, sedikit lebih tinggi dari bunga 7,30 persen yang dikenakan DAM ke ADHI, sehingga ADHI memperoleh marjin bunga sekitar Rp18 juta selama tenor pinjaman. Tingkat bunga ini juga berada di bawah biaya dana ADHI dari pihak independen yang berkisar 8,70 persen hingga 11,00 persen.",
+   "Seperti diberitakan sebelumnya, keseluruhan fasilitas pinjaman Rp723 miliar dari DAM ke ADHI terdiri atas Fasilitas Tranche A Rp249 miliar dan Fasilitas Tranche B Rp474 miliar, dan tergolong transaksi material karena setara 21,99 persen dari ekuitas ADHI. Perseroan sebelumnya menyebut tanpa dukungan dana ini, ADCP berisiko masuk proses PKPU atau pailit, yang bisa membuat nilai investasi ADHI di ADCP sekitar Rp329,08 miliar hilang, sekaligus menyeret hak tanggungan Bank Mandiri atas lahan ADCP yang menjamin fasilitas ADHI ke dalam proses kurator. ADHI tetap berkedudukan sebagai debitur ke DAM dan wajib membayar meski ADCP terlambat, dengan potensi dilusi bagi pemegang saham ADHI jika DAM kelak memilih mengonversi pinjaman ini menjadi saham."
   ],
   "fotoAdegan": "Construction cranes and unfinished apartment towers at a transit-oriented development site, overcast afternoon light, workers on scaffolding.",
-  "takeaway": "Transaksi ini condong negatif bagi ADHI, karena pada dasarnya merupakan talangan ke anak usaha yang berisiko gagal bayar, dan menambah beban utang ADHI yang rasionya sudah tinggi, dari 730 persen menjadi sekitar 748 persen, dengan skenario terburuk berupa kekurangan dana Rp642 miliar yang harus ditutup lewat eksekusi jaminan kalau ADCP gagal bayar. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yakni perbandingan total utang perusahaan dengan modal sendirinya, karena rasio yang makin tinggi membuat perusahaan makin rentan kalau pendapatan seret, serta beban bunga yang menambah pos biaya keuangan ADHI meski sebagian terkompensasi dari bunga yang ADHI terima dari ADCP. Yang perlu dipantau selanjutnya adalah bagaimana ADCP melunasi pinjaman ini sebelum jatuh tempo pada Desember 2027, serta apakah DAM akan memilih opsi mengonversi utang menjadi ekuitas, karena pilihan itu sepenuhnya ada di tangan DAM dan menentukan apakah posisi keuangan ADHI membaik atau justru harus menanggung kekurangan dana besar.",
-  "sentimen": "negatif",
+  "takeaway": "Penyaluran tahap pertama senilai Rp173 miliar ini condong netral bagi ADHI, karena nilainya hanya 5,26 persen dari ekuitas Perseroan, jauh di bawah ambang transaksi material, dan dampaknya ke rasio keuangan konsolidasi pun kecil, bahkan rasio utang terhadap ekuitas tercatat turun 4,62 poin persentase karena dana refund mengurangi kewajiban uang muka konsumen. Pos yang tersentuh adalah rasio utang terhadap ekuitas, perbandingan total utang perusahaan dengan modal sendirinya, dan rasio kas cepat, ukuran seberapa mudah perusahaan membayar utang jangka pendek dari aset paling likuid, keduanya dipantau pasar karena menunjukkan bantalan keuangan ADHI sebelum rasio utangnya yang sudah tinggi akibat talangan ke ADCP makin memberatkan. ADHI tetap berkedudukan sebagai debitur penuh ke DAM meski dana sudah diteruskan ke ADCP, sehingga risiko gagal bayar ADCP tetap berujung ke ADHI. Yang perlu dipantau berikutnya adalah pencairan tahap-tahap selanjutnya dari total komitmen Rp723 miliar DAM ke ADHI, serta apakah DAM akan menggunakan opsi mengonversi pinjaman ini menjadi saham ADHI, karena opsi itu sepenuhnya di tangan DAM dan bisa mendilusi kepemilikan pemegang saham publik ADHI.",
+  "sentimen": "netral",
   "peristiwa": "transaksi",
-  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T08:30:42",
+    "ringkas": "ADHI cairkan pinjaman tahap I Rp173 miliar ke ADCP pada 8 Desember 2026, transaksi afiliasi non-material yang dinilai wajar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ADHI_E025A_c5cf69fb-f2ee-4fff-baee-7067ce7f245a-20261211083043.pdf",
+    "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+   }
+  ],
+  "diperbarui": "2026-12-11T08:30:42"
  },
  {
   "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
@@ -2496,8 +2573,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-bike-11-desember-pinjaman-rp1-1-triliun-dari-pmj",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BIKE 11 Desember: [Pinjaman] Rp1,1 Triliun dari PMJ",
-  "deck": "Pemegang saham pengendali BIKE, PT Penajam Makmur Jaya, akan menyuntikkan pinjaman siaga hingga Rp1,1 triliun, nilainya puluhan kali lipat ekuitas BIKE sendiri.",
+  "title": "RUPSLB BIKE 11 Desember: [Ditunda] Pinjaman PMJ Rp1,1 Triliun",
+  "deck": "RUPSLB BIKE digelar 11 Desember, tetapi agenda persetujuan pinjaman Rp1,1 triliun dari PMJ dan perubahan kegiatan usaha ditunda menyusul arahan OJK, tiga agenda lain tetap berjalan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T17:28:41",
@@ -2506,17 +2583,18 @@ var ARTICLES = [
   "emiten": "BIKE",
   "tags": [
    "BIKE",
-   "transaksi afiliasi",
    "RUPSLB",
-   "pinjaman"
+   "Transaksi Material",
+   "Pinjaman Afiliasi"
   ],
   "body": [
-   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) akan menerima fasilitas pinjaman modal kerja berbentuk Standby Loan dengan plafon maksimum Rp1,1 triliun dari PT Penajam Makmur Jaya (PMJ), pemegang saham pengendali yang menguasai 74,90 persen saham BIKE secara langsung. Karena pemberi pinjaman adalah pihak terafiliasi dan nilainya melebihi separuh ekuitas perusahaan, rencana ini wajib mendapat persetujuan pemegang saham independen dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan Jumat, 11 Desember 2026.",
-   "Pinjaman ini bisa ditarik bertahap sesuai kebutuhan, bukan sekaligus, dengan bunga tetap 8 persen per tahun, tanpa jaminan dan tanpa biaya komitmen atas plafon yang belum dipakai. Tenornya 84 bulan dan jatuh tempo akhir pada 8 Agustus 2033. Pembayaran kembali dilakukan lewat skema revenue sweep, yaitu pemotongan 10 persen dari setiap pendapatan kotor proyek, dengan masa tenggang bunga pada dua tahun pertama. Dana ini akan dipakai untuk modal kerja dan membiayai porsi ekuitas 20 persen dari empat proyek baru yang menjadi bagian rencana BIKE bertransformasi dari pedagang sepeda menjadi perusahaan induk di sektor energi: PLTGU Bali, pusat data di Pulomas, kawasan industri hijau di Indramayu, dan lapangan golf di Mandalika.",
-   "Dokumen ini juga membuka data keuangan yang menjadi dasar kategori transaksi material: ekuitas BIKE per 31 Juli 2026 hanya Rp13,17 miliar, sehingga nilai pinjaman Rp1,1 triliun setara 8.352,70 persen dari ekuitas tersebut (atau 1.298,68 persen jika dibandingkan dengan ekuitas audit akhir 2025 yang sebesar Rp84,7 miliar). Bila seluruh plafon ditarik sekaligus, rasio utang terhadap ekuitas (DER) BIKE melonjak dari 0,37 kali menjadi 83,90 kali. Dalam skenario penarikan bertahap yang lebih realistis, proyeksi konsolidasian menunjukkan saldo utang tertinggi Rp541,6 miliar pada akhir 2028 dengan DER puncak 2,62 kali di tahun 2029, baru turun ke 0,99 kali pada 2033. Kas BIKE sendiri tercatat tinggal Rp14,6 juta per 30 September 2026, jauh menyusut dari Rp1,05 miliar pada akhir Juli 2026."
+   "RUPSLB PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) yang digelar Jumat, 11 Desember 2026, menunda pembahasan dua agenda paling krusial: persetujuan perubahan kegiatan usaha dan persetujuan transaksi material berupa pinjaman modal kerja Rp1,1 triliun dari PT Penajam Makmur Jaya (PMJ), pemegang saham pengendali BIKE. Perseroan menyatakan penundaan ini dilakukan karena masih menindaklanjuti arahan Otoritas Jasa Keuangan (OJK) sesuai surat tertanggal 10 Desember 2026 yang meminta perubahan dan/atau tambahan informasi atas transaksi afiliasi, transaksi material, dan perubahan kegiatan usaha BIKE.",
+   "Tiga agenda lain dalam rapat yang sama, yaitu persetujuan perubahan kedudukan dan alamat perseroan, perubahan susunan direksi dan komisaris, serta penegasan susunan pemegang saham, tetap dilangsungkan sesuai jadwal pemanggilan rapat 19 November 2026. Perseroan menegaskan kegiatan operasionalnya tetap berjalan normal.",
+   "Rencana pinjaman yang persetujuannya ditunda ini berbentuk fasilitas Standby Loan dengan plafon maksimum Rp1,1 triliun dari PMJ, yang menguasai 74,90 persen saham BIKE. Pinjaman berbunga tetap 8 persen per tahun, tanpa jaminan, bertenor 84 bulan dengan jatuh tempo akhir 8 Agustus 2033, dan dicicil lewat skema revenue sweep berupa pemotongan 10 persen dari setiap pendapatan kotor proyek. Dana ini rencananya dipakai untuk modal kerja dan membiayai porsi ekuitas 20 persen dari empat proyek baru, yaitu PLTGU Bali, pusat data di Pulomas, kawasan industri hijau di Indramayu, dan lapangan golf di Mandalika, bagian dari rencana BIKE bertransformasi dari pedagang sepeda menjadi perusahaan induk di sektor energi.",
+   "Dokumen sebelumnya mencatat ekuitas BIKE hanya Rp13,17 miliar per 31 Juli 2026, sehingga nilai pinjaman Rp1,1 triliun setara 8.352,70 persen dari ekuitas tersebut. Jika seluruh plafon ditarik sekaligus, rasio utang terhadap ekuitas (DER) BIKE bisa melonjak dari 0,37 kali menjadi 83,90 kali, meski proyeksi penarikan bertahap menunjukkan DER memuncak di 2,62 kali pada 2029. Kas BIKE sendiri tercatat tinggal Rp14,6 juta per 30 September 2026."
   ],
   "fotoAdegan": "Steel pipelines and cooling towers at a gas power plant construction site under an overcast sky, cranes in the distance",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham BIKE, karena perusahaan dengan ekuitas dan kas yang sangat tipis mengikat diri pada utang berjumlah puluhan kali lipat modalnya sendiri, meski suku bunganya memang di bawah rata-rata pasar. Yang tersentuh adalah rasio utang terhadap ekuitas, yakni perbandingan antara utang perusahaan dengan modal sendirinya, yang menurut proyeksi dokumen ini bisa memuncak di 2,62 kali pada 2029 sebelum turun lagi, dan itu penting bagi pelaku pasar karena makin tinggi rasionya, makin besar porsi aset perusahaan yang sebenarnya dibiayai utang, bukan modal sendiri. Proyeksi rasio kemampuan laba usaha menutup beban bunga pada 2029 pun hanya 0,51 kali, yang berarti pada titik puncak itu laba operasional diperkirakan belum cukup menutup bunga yang harus dibayar. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 11 Desember 2026 yang menentukan apakah pemegang saham independen merestui pinjaman ini, serta jadwal jatuh tempo akhir pinjaman pada 8 Agustus 2033 yang menjadi batas akhir pelunasan.",
+  "takeaway": "Penundaan ini condong negatif bagi pemegang saham BIKE, karena memperpanjang ketidakpastian atas rencana pinjaman jumbo yang sudah berisiko tinggi, sekaligus menandakan OJK masih punya catatan yang perlu dijawab perseroan sebelum pemegang saham independen boleh memberikan suara. Pos yang tersentuh tetap sama seperti sebelumnya, yakni rasio utang terhadap ekuitas (DER), perbandingan antara utang perusahaan dengan modal sendirinya, yang menurut proyeksi lama bisa memuncak di 2,62 kali pada 2029 bila pinjaman ini akhirnya disetujui dan ditarik bertahap; makin tinggi rasio ini, makin besar porsi aset yang dibiayai utang, bukan modal sendiri. Yang perlu dipantau berikutnya adalah kapan BIKE menjadwalkan ulang RUPSI untuk agenda pinjaman dan perubahan kegiatan usaha ini, serta apakah tambahan informasi yang diminta OJK lewat surat 10 Desember 2026 mengubah struktur atau nilai transaksi sebelum diajukan kembali ke pemegang saham.",
   "sentimen": "negatif",
   "peristiwa": "transaksi",
   "judulIdx": "Informasi atau Fakta Material lainnya PERUBAHAN DAN ATAU TAMBAHAN INFORMASI ATAS TRANSAKSI AFILIASI DAN PEMINJAMAN MODAL 9 DESEMBER 2026",
@@ -2525,7 +2603,16 @@ var ARTICLES = [
     "tanggal": "2033-08-08",
     "acara": "Jatuh tempo akhir pinjaman dari PMJ"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T09:24:18",
+    "ringkas": "Agenda RUPSLB BIKE soal pinjaman Rp1,1 triliun dari PMJ dan perubahan kegiatan usaha ditunda menyusul arahan OJK, tiga agenda lain tetap berjalan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BIKE_E019_325ad0b6-1bd9-4eb5-974d-73fbef459826-20261211092420.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penundaan Mata Acara Perubahan Kegiatan Usaha dan Transaksi Material dalam RUPSLB PT Bhineka Inovasi Ketahanan Energi Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-11T09:24:18"
  },
  {
   "slug": "jatuh-tempo-obligasi-pnmp-10-desember-pelunasan-pokok-rp1-triliun",
@@ -11341,8 +11428,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wege-8-desember-divestasi-tiga-aset-dibahas",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WEGE 8 Desember: [Divestasi] Tiga Aset Dibahas",
-  "deck": "WEGE menggelar Public Expose Tahunan 8 Desember 2026, memaparkan rencana divestasi tiga aset dan kontrak baru yang naik 29,5% jadi Rp790,17 miliar.",
+  "title": "Public Expose WEGE 8 Desember: Kontrak Baru [Tembus] Rp1,5 Triliun",
+  "deck": "Hasil Public Expose WEGE 8 Desember: kontrak baru sudah lampaui Rp1,5 triliun per November 2026, diproyeksikan Rp2,8 triliun akhir tahun; divestasi aset ditargetkan kuartal I-II 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T17:30:12",
@@ -11352,16 +11439,17 @@ var ARTICLES = [
   "tags": [
    "WEGE",
    "Public Expose",
-   "divestasi aset",
-   "WIKA Gedung"
+   "Kontrak Baru",
+   "Divestasi Aset"
   ],
   "body": [
-   "PT Wijaya Karya Bangunan Gedung Tbk (WEGE) akan menggelar Public Expose Tahunan 2026 secara daring pada Selasa, 8 Desember 2026, pukul 10.00 hingga 10.45 WIB. Materi yang disampaikan perseroan mencakup profil dan susunan pemegang saham, strategi lini bisnis, rencana divestasi aset, peta jalan ESG, serta produk konstruksi modular. Acara diisi paparan manajemen selama 25 menit, dilanjutkan sesi tanya jawab dengan investor.",
-   "Materi tersebut memuat kembali kinerja keuangan sembilan bulan 2026, dengan pendapatan Rp575,61 miliar, turun 51,0% dibanding periode yang sama tahun lalu, dan rugi neto melebar menjadi Rp108,54 miliar dari Rp50,37 miliar pada 9M2025. Arus kas operasi masih negatif Rp203,23 miliar, meski arus kas keluar neto dari operasi 67,3% lebih kecil dibanding tahun sebelumnya. Di sisi lain, kontrak baru kumulatif perseroan naik 29,5% menjadi Rp790,17 miliar per September 2026, dari Rp610,17 miliar pada Juni 2026, bertambah Rp180 miliar dalam tiga bulan.",
-   "Untuk memperkuat kas, WEGE berencana memonetisasi tiga aset, yaitu Fave Hotel, de Braga Hotel, dan unit kantor di lantai 10 dan 15 Menara MTH. Perseroan menyebut realisasi dan waktu penerimaan kas dari rencana ini masih bergantung pada kajian valuasi, minat pembeli, hak mitra, dan persetujuan terkait. Pada aspek keberlanjutan, WEGE mencatat skor Corporate Sustainability Assessment S&P Global sebesar 70 dari 100 yang diumumkan 9 November 2026, dengan proyek bersertifikasi hijau menyumbang sekitar 49% pendapatan usaha 2025. Per 30 September 2026, Wijaya Karya tetap menjadi pemegang saham utama dengan 69,3% dari total 9.572.000.000 saham beredar, disusul Kokar WIKA 0,7% dan publik 30,0%."
+   "PT Wijaya Karya Bangunan Gedung Tbk (WEGE) melaporkan hasil Public Expose Tahunan 2026 yang digelar daring pada Selasa, 8 Desember 2026, dan dihadiri 90 peserta, terdiri dari 81 orang lewat Zoom dan 9 orang lewat YouTube, termasuk 7 perwakilan media. Dalam sesi tanya jawab, manajemen mengungkapkan bahwa realisasi kontrak baru kumulatif sampai November 2026 sudah melampaui Rp1,5 triliun, jauh di atas Rp790,17 miliar yang tercatat per September 2026, dan diproyeksikan mencapai sekitar Rp2,8 triliun pada akhir Desember 2026. Perolehan yang terkonsentrasi di November dan Desember ini akan menjadi bekal produksi bagi kinerja perseroan pada 2027.",
+   "Soal rencana divestasi tiga aset, yaitu Fave Hotel, de Braga Hotel, dan unit kantor di Menara MTH, manajemen menjelaskan nilai transaksi tidak diumumkan terbuka karena prosesnya berjalan lewat mekanisme business-to-business maupun business-to-consumer. Nilai baru ditetapkan setelah ada surat minat dari calon pembeli, melalui kajian internal dan penilaian dari Kantor Jasa Penilai Publik (KJPP). Perseroan mengakui realisasi penjualan aset sepanjang 2026 masih terbatas, dan kini menargetkan percepatan realisasi pada kuartal I atau kuartal II 2027, mundur dari rencana sebelumnya yang sebagian besar dijadwalkan rampung tahun ini.",
+   "Manajemen juga menjelaskan arus kas operasi yang masih negatif turut dipengaruhi oleh penyelesaian pembayaran kepada mitra kerja, sembari perseroan terus menagih ke pemberi kerja yang mayoritas berasal dari instansi pemerintah, BUMN, dan lembaga keuangan. Sesuai siklus bisnis konstruksi, arus kas operasi biasanya baru mencapai titik impas pada kuartal IV. Perseroan juga sedang menjalankan penyesuaian struktur biaya usaha (rightsizing) yang dampaknya diperkirakan baru terlihat jelas pada laporan keuangan tahunan penuh 2026. Di sisi korporasi, WEGE telah merampingkan dua entitas anak usaha dan afiliasi di bidang pracetak gedung dan konsesi lewat penandatanganan Conditional Merger Agreement, sembari menyatakan dukungan penuh pada rencana merger WIKA dan Waskita Karya (WSKT) pada 2027 meski belum menerima arahan resmi.",
+   "Kinerja sembilan bulan 2026 yang menjadi latar laporan ini tetap berlaku: pendapatan WEGE tercatat Rp575,61 miliar, turun 51,0% dibanding periode sama tahun lalu, dengan rugi neto melebar menjadi Rp108,54 miliar dari Rp50,37 miliar pada 9M2025. Susunan pemegang saham juga tidak berubah, dengan Wijaya Karya tetap sebagai pemegang saham utama dengan 69,3% dari total 9.572.000.000 saham beredar, disusul Kokar WIKA 0,7% dan publik 30,0%."
   ],
   "fotoAdegan": "Modular housing units being assembled on an open construction yard, workers in safety vests near steel frames, overcast daylight.",
-  "takeaway": "Laporan ini kami nilai netral bagi fundamental WEGE, karena pelemahan kinerja sembilan bulan 2026 sudah lebih dulu diberitakan, sementara isi baru di materi ini, rencana divestasi aset dan kenaikan kontrak baru, masih berupa rencana dan belum terealisasi menjadi kas. Yang perlu dicermati adalah arus kas operasi, yaitu uang tunai yang benar-benar masuk dan keluar dari kegiatan usaha sehari-hari, karena meski membaik dari tahun lalu angkanya masih negatif Rp203,23 miliar, tanda perusahaan belum menghasilkan kas dari operasionalnya sendiri. Rencana penjualan tiga aset properti juga penting dipantau karena akan menambah kas segar jika terealisasi, sementara kenaikan kontrak baru 29,5% jadi sinyal potensi perbaikan pendapatan ke depan meski belum tercermin di laporan laba rugi. Dua hal yang akan menentukan arah selanjutnya adalah hasil sesi tanya jawab pada Public Expose 8 Desember 2026, dan kejelasan skema serta waktu realisasi penjualan Fave Hotel, de Braga Hotel, serta unit kantor Menara MTH yang masih menunggu kajian dan persetujuan.",
+  "takeaway": "Kami menilai laporan hasil Public Expose ini netral bagi WEGE, karena ada dua sinyal yang saling mengimbangi: lonjakan kontrak baru menjadi lebih dari Rp1,5 triliun pada November, dari Rp790,17 miliar di akhir September, menunjukkan perbaikan nyata pada order book, tetapi target realisasi kas dari penjualan tiga aset justru mundur ke kuartal I-II 2027 dari rencana semula sebagian besar di 2026. Kontrak baru adalah proyek yang sudah diteken tapi pendapatannya baru masuk laporan laba rugi seiring pengerjaan berjalan, sementara arus kas operasi, yaitu uang tunai yang keluar masuk dari kegiatan usaha sehari-hari, masih negatif karena penagihan ke pemberi kerja belum tuntas meski risiko gagal bayarnya relatif rendah lantaran mayoritas klien adalah instansi pemerintah dan BUMN. Yang perlu dipantau selanjutnya adalah apakah realisasi kontrak baru benar mencapai target Rp2,8 triliun pada akhir Desember 2026, hasil laporan keuangan tahunan penuh 2026 yang akan mencerminkan dampak efisiensi biaya, serta kejelasan skema divestasi tiga aset pada kuartal I-II 2027 dan perkembangan arahan resmi soal konsolidasi dengan WIKA dan Waskita Karya.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11370,7 +11458,16 @@ var ARTICLES = [
     "tanggal": "2026-12-08",
     "acara": "Public Expose Tahunan 2026 secara daring"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T10:08:07",
+    "ringkas": "Public Expose WEGE: kontrak baru lampaui Rp1,5 triliun per November, divestasi aset ditargetkan rampung kuartal I-II 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WEGE_E003_6f669dc8-61a2-424e-a11f-67bda959edd2-20261211100809.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T10:08:07"
  },
  {
   "slug": "bni-teken-mou-transisi-energi-di-new-asia-forum",
@@ -12244,8 +12341,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ppre-kontrak-baru-turun-49-margin-tergerus",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PPRE: Kontrak Baru [Turun] 49%, Margin Tergerus",
-  "deck": "Materi Public Expose Tahunan PPRE menunjukkan kontrak baru kuartal III 2026 turun 49% dan margin kotor tergerus ke 11,63%, di tengah rencana reset keuangan lima tahun.",
+  "title": "Public Expose PPRE: [Ekuitas] 2026 Diproyeksi Longsor 72% ke Rp593 M",
+  "deck": "Hasil tanya jawab Public Expose PPRE mengungkap proyeksi ekuitas akhir 2026 anjlok 72% ke Rp593 miliar, dipicu rencana divestasi anak usaha dan pemotongan anggaran proyek tambang.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T11:15:32",
@@ -12255,17 +12352,17 @@ var ARTICLES = [
   "tags": [
    "PPRE",
    "Public Expose",
-   "PP Presisi",
-   "kinerja keuangan"
+   "Ekuitas",
+   "Kontrak Baru"
   ],
   "body": [
-   "PT PP Presisi Tbk (PPRE) menyampaikan materi presentasi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, yang akan dipaparkan dalam webinar pada 8 Desember 2026. Materi tersebut memuat kinerja kuartal III 2026 dibandingkan periode yang sama tahun sebelumnya, sejumlah rasio keuangan, serta peta jalan strategis lima tahun bertajuk 'Grand Design 2027-2031'.",
-   "Margin kotor perusahaan, yaitu porsi pendapatan yang tersisa setelah dikurangi biaya langsung proyek, turun dari 20,85 persen pada kuartal III 2025 menjadi 11,63 persen pada kuartal III 2026. Margin operasi ikut turun dari 18,32 persen menjadi 9,45 persen. Rasio utang terhadap modal (debt to equity ratio) naik dari 1,16 kali menjadi 2,02 kali, dan rasio utang berbunga terhadap modal naik dari 0,48 kali menjadi 0,78 kali, meski keduanya masih di bawah batas maksimal 3 kali yang disyaratkan dalam perjanjian utang. Rasio lancar, yang mengukur kemampuan membayar utang jangka pendek dengan aset lancar, turun dari 1,74 menjadi 1,37 kali, namun masih di atas syarat minimal 1,1 kali.",
-   "Perolehan kontrak baru sepanjang kuartal III 2026 tercatat Rp1.789 miliar, turun 49 persen dibanding Rp3.513 miliar pada periode yang sama tahun 2025, dan jauh di bawah total perolehan kontrak sepanjang tahun 2025 yang mencapai Rp4.400 miliar. Belanja modal terealisasi Rp244 miliar hingga kuartal III 2026, sedikit lebih rendah dari Rp259 miliar pada periode sama tahun sebelumnya, dengan target belanja modal sepanjang 2026 sebesar Rp322 miliar, turun dari realisasi tahun 2025 yang sebesar Rp466 miliar.",
-   "Dalam materi itu, manajemen PPRE memaparkan peta jalan 'Grand Design 2027-2031' yang terbagi dalam empat fase: 2026 sebagai tahun 'Reset' untuk pembenahan keuangan dan bisnis, 2027 'Recover' untuk memulihkan arus kas operasional, 2028-2029 'Stabilize' untuk memulihkan profitabilitas dan stabilitas keuangan, serta 2030-2031 'Strengthen' untuk memperkuat bisnis dan keberlanjutan keuangan jangka panjang. Materi juga menyebut perusahaan mengoperasikan 3.127 unit alat berat per September 2026, dengan proyek aktif antara lain hauling di Ithaca, Kalimantan Timur senilai Rp6,1 triliun dan proyek nikel Wedabay senilai Rp6,5 triliun."
+   "PT PP Presisi Tbk (PPRE) melaporkan hasil Public Expose Tahunan 2026 yang digelar secara daring pada 8 Desember 2026 dan dihadiri 50 peserta dari luar manajemen, termasuk investor ritel dan media. Dalam sesi tanya jawab, manajemen mengungkap bahwa proyeksi ekuitas perusahaan pada akhir 2026 diperkirakan turun 72 persen menjadi Rp593 miliar. Ekuitas adalah selisih antara total aset dan total utang yang menjadi hak pemegang saham, jadi penurunan tajam ini berarti bantalan modal perusahaan menipis jauh dibanding tahun lalu. Manajemen menyebut penyebabnya adalah rencana pelepasan anak usaha PT Lancarjaya Mandiri Abadi serta pemotongan Rencana Kerja dan Anggaran Biaya (RKAB) oleh pemilik proyek tambang, yang menekan target produksi di lapangan. Soal penurunan kontrak baru 49 persen yang sudah dilaporkan sebelumnya, manajemen menjelaskan itu bagian dari strategi sengaja memilih proyek dengan margin lebih sehat, dengan fokus mempertahankan pasar inti di Halmahera dan Sulawesi.",
+   "Manajemen menegaskan seluruh rasio keuangan per kuartal III 2026 masih memenuhi batas yang disyaratkan kreditur (covenant): rasio utang berbunga terhadap modal 0,78 kali (batas maksimal 3,0 kali), rasio kemampuan membayar utang dari arus kas operasional (DSCR) 1,43 kali (batas minimal 1,0 kali), rasio kemampuan membayar bunga (ISCR) 3,12 kali (batas minimal 1,25 kali), dan rasio lancar 1,37 kali (batas minimal 1,1 kali). Total liabilitas pada proyeksi akhir 2026 juga diperkirakan turun 61 persen menjadi Rp1,80 triliun, sejalan dengan program pengurangan utang bertahap. Artinya, ukuran neraca perusahaan mengecil, tetapi beban utangnya ikut berkurang, bukan hanya ekuitasnya yang tergerus sendirian.",
+   "Sebagai latar, perolehan kontrak baru sampai kuartal III 2026 tercatat Rp1,79 triliun, turun 49 persen dari Rp3,51 triliun pada periode sama tahun lalu, dengan komposisi jasa pertambangan 60 persen, konstruksi sipil 37 persen, dan persewaan alat berat 3 persen. Sebanyak 99 persen kontrak itu berasal dari pemberi kerja di luar Grup PT PP, menunjukkan basis pelanggan eksternal perusahaan tetap terjaga. Margin kotor, yaitu porsi pendapatan yang tersisa setelah dikurangi biaya langsung proyek, tercatat turun dari 20,85 persen menjadi 11,63 persen, dan margin operasi turun dari 18,32 persen menjadi 9,45 persen, seperti telah dilaporkan sebelumnya.",
+   "Untuk kelanjutannya, manajemen menyebut 2027 sebagai fase 'Recover' yang difokuskan memulihkan arus kas operasional, namun tanpa menyebutkan target angka yang jelas. Proyek Land Development Sugar Cane di Merauke disebut rampung pada 2026, sementara proyek nikel di Halmahera, pekerjaan infrastruktur tambang, proyek jasa konstruksi untuk PHR di Sumatera, dan proyek bauksit di Mempawah milik Grup Antam akan berlanjut ke 2027. Manajemen juga menyinggung prospek pasar yang disebut tetap cerah, dengan realisasi investasi hilirisasi semester I 2026 mencapai Rp300,1 triliun, tumbuh 6,9 persen dibanding tahun sebelumnya, dan target investasi hilirisasi 2027 sebesar Rp675,6 triliun."
   ],
   "fotoAdegan": "Yellow mining dump trucks and excavators lined up on a dusty haul road at an Indonesian nickel mine, overcast sky.",
-  "takeaway": "Laporan ini condong negatif bagi fundamental PPRE, sebab materi yang disampaikan bukan sekadar presentasi rutin melainkan memuat margin yang mengecil dan utang terhadap modal yang justru naik dibanding tahun lalu. Yang tersentuh adalah margin kotor dan operasi, yakni porsi pendapatan yang tersisa setelah dikurangi biaya proyek dan beban operasional, serta rasio utang terhadap modal yang dipantau pasar karena menunjukkan seberapa besar perusahaan bersandar pada utang dibanding modal sendiri, membuatnya lebih rentan terhadap kenaikan beban bunga meski rasio itu masih di bawah batas yang disyaratkan kreditur. Yang perlu dipantau berikutnya adalah pemaparan lebih rinci dalam webinar Public Expose pada 8 Desember 2026, serta apakah tahap pertama peta jalan lima tahun perusahaan, yang menyebut 2026 sebagai tahun reset keuangan, benar-benar membawa perbaikan arus kas operasional seperti ditargetkan mulai 2027.",
+  "takeaway": "Laporan hasil tanya jawab ini tetap condong negatif bagi fundamental PPRE, sebab proyeksi ekuitas akhir tahun yang disampaikan manajemen sendiri anjlok 72 persen menjadi Rp593 miliar, lebih dalam dari sekadar penurunan kontrak baru yang sudah diketahui sebelumnya. Yang tersentuh adalah ekuitas, yaitu bagian aset yang menjadi hak pemegang saham setelah utang dikurangkan, serta rasio utang berbunga terhadap modal yang dipantau pasar karena menunjukkan seberapa besar perusahaan bersandar pada pinjaman, meski manajemen menegaskan rasio itu, 0,78 kali, masih jauh di bawah batas 3 kali yang disyaratkan kreditur. Penurunan ekuitas ini sebagian dipicu rencana melepas anak usaha dan pemotongan anggaran kerja oleh pemilik proyek tambang, bukan oleh kerugian operasional semata, sehingga tidak otomatis berarti perusahaan kesulitan membayar utang jangka pendek. Yang perlu dipantau berikutnya adalah apakah proyeksi akhir 2026 ini terkonfirmasi begitu laporan keuangan resmi terbit, serta apakah fase 'Recover' pada 2027 benar-benar memulihkan arus kas operasional seperti ditargetkan.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -12274,7 +12371,16 @@ var ARTICLES = [
     "tanggal": "2026-12-08",
     "acara": "Webinar pemaparan materi Public Expose Tahunan PPRE"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T09:29:54",
+    "ringkas": "PPRE ungkap proyeksi ekuitas akhir 2026 anjlok 72% jadi Rp593 miliar, akibat divestasi anak usaha dan pemotongan anggaran proyek tambang.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PPRE_E003_d0c99694-784e-4ab7-bad3-33bd258be429-20261211092957.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T09:29:54"
  },
  {
   "slug": "perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan",

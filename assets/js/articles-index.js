@@ -5,6 +5,18 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
+  "category": "Teknologi",
+  "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",
+  "deck": "Danantara memproyeksikan ekonomi digital jadi penopang utama perekonomian nasional pada 2030, dengan e-commerce sebagai penyumbang terbesar.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/danantara-sebut-e-commerce-motor-ekonomi-digital-2030.jpg",
+  "imageV": "mxjmqfvj",
+  "tags": [],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483259-danantara-bocorkan-sektor-ekonomi-yang-bakal-jadi-motor-utama-ekonomian-nasional"
+ },
+ {
   "slug": "amran-jadi-wapres-analis-nilai-beri-sentimen-positif",
   "category": "Pasar Modal",
   "title": "Amran Jadi Wapres, Analis Nilai Beri Sentimen [Positif]",
@@ -6492,22 +6504,6 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMKL_E023A_60b4bc8f-af45-4078-a27a-d1abfb0077e8-20261203213408.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-tama-7-desember-divestasi-aset-dibatalkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TAMA 7 Desember: [Divestasi] Aset Dibatalkan",
-  "deck": "TAMA membatalkan rencana divestasi dua properti investasi yang sempat jadi agenda RUPSLB, setelah ekuitas dan modal kerja bersihnya tercatat negatif per 30 Juni 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAMA",
-   "RUPSLB",
-   "Divestasi Aset",
-   "Ekuitas Negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_9998121e-0d5e-494d-8247-8d495116277f-20261203212110.pdf",
   "sourceLabel": "IDX"
  }
 ];

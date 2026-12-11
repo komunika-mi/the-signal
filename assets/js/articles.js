@@ -3,6 +3,27 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
+  "category": "Teknologi",
+  "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",
+  "deck": "Danantara memproyeksikan ekonomi digital jadi penopang utama perekonomian nasional pada 2030, dengan e-commerce sebagai penyumbang terbesar.",
+  "image": "assets/img/danantara-sebut-e-commerce-motor-ekonomi-digital-2030.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T06:00:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483259-danantara-bocorkan-sektor-ekonomi-yang-bakal-jadi-motor-utama-ekonomian-nasional",
+  "tags": [],
+  "body": [
+   "Badan Pengelola Investasi Danantara Indonesia memperkirakan ekonomi digital akan menjadi salah satu penyokong utama perekonomian nasional pada 2030. Proyeksi ini disampaikan Managing Director Strategic Technology Initiatives Danantara, Ricardo Irwan Rei, dalam Padisera Business Forum and Showcase 2026 di Jakarta, Jumat (11/12/2026). Perkiraan tersebut merujuk pada nilai transaksi atau Gross Merchandise Value (GMV) ekonomi digital Indonesia yang diproyeksikan Kementerian Koordinator Bidang Perekonomian bisa mencapai 180 miliar hingga 340 miliar dolar AS pada 2030.",
+   "Dari total nilai transaksi itu, sektor e-commerce atau perdagangan daring diperkirakan menjadi penggerak terbesar dengan nilai sekitar 140 miliar dolar AS, atau sekitar 41 persen dari seluruh GMV ekonomi digital nasional. Tiga sektor lain turut menyumbang porsi signifikan, yaitu platform perjalanan daring dengan proyeksi 17 miliar dolar AS, platform transportasi dan pesan-antar makanan dengan 16 miliar dolar AS, serta media daring dengan 15 miliar dolar AS.",
+   "Ricardo menekankan bahwa untuk mewujudkan potensi pertumbuhan tersebut dalam tiga tahun ke depan, dibutuhkan kolaborasi berbagai pemangku kepentingan agar usaha mikro, kecil, dan menengah (UMKM) mendapat ruang dan dukungan lebih luas untuk masuk ke ekosistem digital. Ia menyebut penguatan UMKM sebagai bagian yang relevan dari strategi mendorong ekonomi digital nasional."
+  ],
+  "fotoAdegan": "",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/08/27/6a903034b09b9-pameran-danantara-housing-expo_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru berupa proyeksi, bukan kebijakan atau alokasi dana yang sudah ditetapkan. Danantara menyebut angka GMV ekonomi digital bisa mencapai 180 sampai 340 miliar dolar AS pada 2030, dengan e-commerce menyumbang porsi terbesar sekitar 41 persen. Pihak yang disebut kena dampak langsung adalah pelaku UMKM, karena Ricardo menyatakan pertumbuhan ini baru terwujud kalau UMKM diberi ruang lebih besar masuk ke platform digital seperti e-commerce, transportasi, dan perjalanan daring. Yang masih kurang untuk membaca ke mana arah ini sebenarnya bergerak adalah rincian konkret: belum ada angka investasi, skema pendanaan, atau program nyata dari Danantara untuk mendorong UMKM masuk ke ekosistem digital tersebut, jadi perlu ditunggu apakah proyeksi ini akan diikuti rencana investasi atau kerja sama yang lebih spesifik.",
+  "imageV": "mxjmqfvj"
+ },
+ {
   "slug": "amran-jadi-wapres-analis-nilai-beri-sentimen-positif",
   "category": "Pasar Modal",
   "title": "Amran Jadi Wapres, Analis Nilai Beri Sentimen [Positif]",

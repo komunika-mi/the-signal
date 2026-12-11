@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
+  "category": "Aksi Korporasi",
+  "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
+  "deck": "HUMI menambah kapal Sinar Agra lewat MATRANS, menargetkan 61 unit armada pada akhir 2026, naik 15,1% dari 53 unit pada 2025.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HUMI",
+   "ekspansi armada",
+   "oil and chemical tanker",
+   "Humpuss Maritim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_756759df-6fdf-4e57-ab4a-10a684d35b57-20261211154940.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-pnlf-17-desember-laba-bersih-naik-4-63-ke-q3-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNLF 17 Desember: [Laba Bersih] Naik 4,63% ke Q3 2026",
+  "deck": "Panin Financial memaparkan kinerja Januari-September 2026 dalam Public Expose 17 Desember 2026: aset turun 1,67% tapi laba bersih naik 4,63% menjadi Rp2,68 triliun.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNLF",
+   "Panin Financial",
+   "Public Expose",
+   "Laporan Keuangan Q3 2026"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNLF_E003_62104fb0-c2fa-4547-b135-d5e237637fda-20261211154936.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-miti-16-des-laba-bersih-turun-98-jadi-rp0-18-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MITI 16 Des: [Laba Bersih] Turun 98% Jadi Rp0,18 Miliar",
+  "deck": "Laba bersih Mitra Investindo turun 98% jadi Rp0,18 miliar pada kuartal III 2026, materi public expose tahunan dipaparkan 16 Desember.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MITI",
+   "Mitra Investindo",
+   "Public Expose",
+   "Proyek Silika"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MITI_E003_33d35737-2e54-4133-86bf-cad11b15688f-20261211154901.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-bold-9-des-ditolak-perpanjangan-pokok-obligasi-ii",
+  "category": "Aksi Korporasi",
+  "title": "RUPO BOLD 9 Des: [Ditolak] Perpanjangan Pokok Obligasi II",
+  "deck": "Pemegang Obligasi II BUMA Tahun 2024 menolak usulan perpanjangan jatuh tempo pokok dan penurunan bunga, hanya menyetujui pengesampingan rasio utang untuk tahun buku 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "Obligasi",
+   "RUPO",
+   "BUMA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_7aa80064-3782-4f89-b4e0-eba84d39928e-20261211154254.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "imfi-siapkan-rp2-18-triliun-pelunasan-obligasi-jatuh-tempo-4-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "IMFI Siapkan Rp2,18 Triliun, [Pelunasan] Obligasi Jatuh Tempo 4 Maret 2027",
+  "deck": "Perseroan menyatakan sudah menyiapkan dana Rp2,18 triliun untuk melunasi pokok dan bunga ke-4 Obligasi Berkelanjutan VI Seri A yang jatuh tempo 4 Maret 2027.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IMFI",
+   "Indomobil Finance",
+   "obligasi",
+   "pelunasan utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IMFI_E019_4ee9cfef-e610-4639-a5a8-c05fd5215105-20261211154240.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
   "category": "BUMN",
   "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
@@ -4184,15 +4264,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
   "category": "Aksi Korporasi",
-  "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
-  "deck": "Materi Public Expose 2026 AGII menunjukkan laba bersih 9M26 naik 79 persen ke Rp114,3 miliar, didorong efisiensi biaya dan penurunan utang.",
+  "title": "Public Expose AGII: [CAPEX] 2027 Ditargetkan Rp380 Miliar",
+  "deck": "Dalam sesi tanya jawab Public Expose 10 Desember yang dihadiri 31 peserta, manajemen AGII memaparkan rencana CAPEX 2027 sekitar Rp380 miliar dan target margin EBITDA tetap di atas 30 persen.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "AGII",
-   "Samator Indo Gas",
    "Public Expose",
-   "kinerja keuangan"
+   "CAPEX 2027",
+   "Laba Bersih 9M26"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E003_d192a39c-ac0d-4af9-87c4-b592af36dfb3-20261207095420.pdf",
   "sourceLabel": "IDX"
@@ -5959,15 +6039,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-depo-8-desember-laba-bersih-naik-16-4",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEPO 8 Desember: [Laba Bersih] Naik 16,4%",
-  "deck": "Penjualan YTD September 2026 naik tipis 0,1% menjadi Rp2,11 triliun, sementara laba bersih melonjak 16,4% menjadi Rp58,70 miliar seiring penambahan dua toko baru.",
+  "title": "Public Expose DEPO: Proyeksi 2026 [Rp87 Miliar], Target 2027 Rp3 T",
+  "deck": "Hasil Public Expose 8 Desember: manajemen DEPO proyeksikan laba 2026 sekitar Rp87 miliar dan penjualan Rp2,93 triliun, incar pendapatan Rp3 triliun di 2027 dengan toko baru di Samarinda dan Bali.",
   "date": "3 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DEPO",
    "Public Expose",
-   "kinerja keuangan",
-   "ritel bahan bangunan"
+   "Guidance 2027",
+   "Ekspansi Toko"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DEPO_E003_f15f8c13-f1be-4aea-85cf-8462e80b96ed-20261203181945.pdf",
   "sourceLabel": "IDX"
@@ -6422,88 +6502,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRI_E019_7a5422e4-ddfe-43a5-9749-9f3edcb4d215-20261203123153.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "issp-saham-warkat-wajib-didematerialisasi-tenggat-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "ISSP: Saham Warkat Wajib Didematerialisasi, [Tenggat] 6 Mei 2030",
-  "deck": "ISSP meminta pemegang saham yang masih memegang sertifikat fisik (SKS) mengurus dematerialisasi sebelum 6 Mei 2030, kalau tidak sahamnya masuk kategori aset tidak diklaim.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ISSP",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "administrasi efek"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ISSP_E019_b802b678-eebb-49d1-a571-45ad6b020e85-20261203122549.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-periksa-dugaan-diskriminasi-distributor-benang-bedah-covidien",
-  "category": "Industri",
-  "title": "KPPU Periksa Dugaan [Diskriminasi] Distributor Benang Bedah Covidien",
-  "deck": "KPPU memulai persidangan dugaan perjanjian tertutup dan diskriminasi dalam distribusi benang bedah Covidien, melibatkan empat terlapor termasuk distributor lama dan penggantinya.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/jalur-perakitan.jpg",
-  "tags": [
-   "KPPU",
-   "Covidien",
-   "Persaingan Usaha",
-   "Distribusi Alat Kesehatan"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-sidangkan-dugaan-perjanjian-tertutup-dan-diskriminasi-benang-bedah-covidien",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "telkom-dan-telkomsel-terima-lhp-pemeriksaan-bpk",
-  "category": "BUMN",
-  "title": "Telkom dan Telkomsel Terima [LHP] Pemeriksaan BPK",
-  "deck": "Telkom dan Telkomsel menerima Laporan Hasil Pemeriksaan kinerja dari BPK RI untuk semester II 2025, bagian dari pengawasan negara atas tata kelola BUMN telekomunikasi.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/telkom-dan-telkomsel-terima-lhp-pemeriksaan-bpk.jpg",
-  "imageV": "mx73h8te",
-  "tags": [
-   "Telkom",
-   "Telkomsel",
-   "BPK RI",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481699-terima-lhp-bpk-telkomgroup-perkuat-komitmen-tata-kelola-dan-kinerja-perusahaan"
- },
- {
-  "slug": "public-expose-ppre-kontrak-baru-turun-49-margin-tergerus",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PPRE: [Ekuitas] 2026 Diproyeksi Longsor 72% ke Rp593 M",
-  "deck": "Hasil tanya jawab Public Expose PPRE mengungkap proyeksi ekuitas akhir 2026 anjlok 72% ke Rp593 miliar, dipicu rencana divestasi anak usaha dan pemotongan anggaran proyek tambang.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRE",
-   "Public Expose",
-   "Ekuitas",
-   "Kontrak Baru"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRE_E003_c1b188f3-e336-4fd0-bee9-0948f0bc070a-20261203111534.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan",
-  "category": "Industri",
-  "title": "Perpres Baru Atur Gerakan [Makan Ikan] Dua Kali Sepekan",
-  "deck": "KKP menindaklanjuti Perpres Nomor 74 Tahun 2026 tentang Gemarikan dengan mengajak masyarakat makan ikan minimal dua kali sepekan, didukung enam program penguatan pasokan ikan nasional.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/perpres-baru-atur-gerakan-makan-ikan-dua-kali-sepekan.jpg",
-  "imageV": "mx70gz0t",
-  "tags": [
-   "Gemarikan",
-   "KKP",
-   "Perpres 74/2026",
-   "konsumsi ikan"
-  ],
-  "kreditFoto": "Kementerian Kelautan dan Perikanan",
-  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu-00l7.html",
-  "sourceLabel": "Kementerian Kelautan dan Perikanan"
  }
 ];

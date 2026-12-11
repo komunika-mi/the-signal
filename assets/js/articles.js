@@ -3,6 +3,177 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
+  "category": "Aksi Korporasi",
+  "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
+  "deck": "HUMI menambah kapal Sinar Agra lewat MATRANS, menargetkan 61 unit armada pada akhir 2026, naik 15,1% dari 53 unit pada 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:49:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_756759df-6fdf-4e57-ab4a-10a684d35b57-20261211154940.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HUMI",
+  "tags": [
+   "HUMI",
+   "ekspansi armada",
+   "oil and chemical tanker",
+   "Humpuss Maritim"
+  ],
+  "body": [
+   "PT Humpuss Maritim Internasional Tbk (HUMI) menambah satu unit kapal Oil & Chemical Tanker bernama Sinar Agra melalui anak usahanya, PT Hutama Trans Kencana (MATRANS), yang merupakan anak usaha PT PCS Internasional. Penambahan ini bagian dari program ekspansi armada yang menargetkan tambahan 10 unit kapal baru sepanjang 2026, mencakup oil tanker, oil & chemical tanker, tug assist, self-propelled hopper barge, dan crane barge.",
+   "Dengan tambahan Sinar Agra, HUMI menargetkan total armada grup mencapai 61 unit pada akhir 2026, tumbuh 15,1 persen dari 53 unit pada 2025. Perseroan menyebut segmen angkutan oil & chemical sebagai mesin pertumbuhan utama, sementara pendapatan dari sewa kapal menyumbang 98,1 persen dari total pendapatan HUMI. Langkah ini disebut sebagai pijakan untuk mengejar target pendapatan sekitar US$174 juta pada 2027.",
+   "Direktur Utama HUMI Rudi Satwiko mengatakan kehadiran Sinar Agra adalah bukti komitmen perseroan untuk terus tumbuh dan memberikan layanan terbaik di sektor logistik energi nasional. Perseroan menyatakan akan terus memperkuat dan mendiversifikasi armadanya secara selektif untuk menangkap peluang di sektor maritim dan energi nasional."
+  ],
+  "fotoAdegan": "A chemical tanker ship anchored near an Indonesian port, cranes and smaller vessels in the background, calm morning light.",
+  "takeaway": "Siaran pers ini condong netral bagi HUMI, karena target penambahan armada dan proyeksi pendapatan 2027 masih berupa rencana ke depan, bukan hasil keuangan yang sudah terjadi, sehingga belum bisa dibaca sebagai sinyal pasti bagi fundamental perseroan saat ini. Yang perlu dicermati adalah arus kas dan beban bunga perseroan, karena penambahan kapal biasanya dibiayai lewat utang atau kas internal, sementara ketergantungan pendapatan pada sewa kapal yang mencapai 98,1 persen dari total pendapatan membuat kinerja HUMI sangat bergantung pada tingkat pemakaian dan tarif sewa armada yang terus bertambah ini. Yang perlu dipantau berikutnya adalah realisasi sembilan kapal lagi dari target 10 unit sepanjang 2026, serta laporan keuangan mendatang yang akan menunjukkan apakah ekspansi ini benar mendorong pendapatan menuju target US$174 juta pada 2027, sebab dokumen ini tidak menyebut tanggal pasti untuk pencapaian target tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Press Release - HUMI Perkuat Armada dengan Kapal Oil & Chemical Tanker"
+ },
+ {
+  "slug": "public-expose-pnlf-17-desember-laba-bersih-naik-4-63-ke-q3-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNLF 17 Desember: [Laba Bersih] Naik 4,63% ke Q3 2026",
+  "deck": "Panin Financial memaparkan kinerja Januari-September 2026 dalam Public Expose 17 Desember 2026: aset turun 1,67% tapi laba bersih naik 4,63% menjadi Rp2,68 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:49:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNLF_E003_62104fb0-c2fa-4547-b135-d5e237637fda-20261211154936.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNLF",
+  "tags": [
+   "PNLF",
+   "Panin Financial",
+   "Public Expose",
+   "Laporan Keuangan Q3 2026"
+  ],
+  "body": [
+   "Panin Financial Tbk (PNLF) akan menggelar Public Expose Tahunan 2026 pada Kamis, 17 Desember 2026, pukul 13.00 WIB. Perseroan menyampaikan materi acara tersebut kepada Bursa Efek Indonesia melalui surat No 099/XII/PF/2026 untuk memenuhi ketentuan Peraturan Bursa Nomor I-E tentang kewajiban penyampaian informasi. Dalam acara itu, Direksi yang dipimpin Presiden Direktur Marwan Noor dan Wakil Presiden Direktur Dedi Setiawan akan memaparkan kinerja Perseroan hingga kuartal III 2026, dilanjutkan sesi tanya jawab bagi pemegang saham.",
+   "Materi yang diunggah menunjukkan posisi keuangan per 30 September 2026: total aset Rp247,51 triliun, turun 1,67% dari Rp251,70 triliun pada akhir Desember 2025. Liabilitas tercatat Rp178,38 triliun, turun 2,30% dari Rp182,57 triliun. Ekuitas relatif stabil di Rp69,13 triliun, hampir tidak bergeser dari posisi akhir 2025.",
+   "Dari sisi laba rugi sembilan bulan pertama 2026 dibandingkan periode sama 2025, pendapatan bunga neto naik 3,96% menjadi Rp6,82 triliun. Namun pendapatan neto secara total justru turun 9,13% menjadi Rp8,43 triliun, dan hasil investasi neto anjlok 49,3% menjadi Rp259,98 miliar dari Rp513,49 miliar. Di sisi lain, beban perusahaan berhasil ditekan 16,1% menjadi Rp5,15 triliun dari Rp6,14 triliun, sehingga laba bersih tahun berjalan tetap naik 4,63% menjadi Rp2,68 triliun dari Rp2,56 triliun. Materi juga mencantumkan struktur pemegang saham per 30 September 2026: PT Paninvest Tbk menguasai 67,86% saham, sisanya 32,14% dimiliki publik dengan kepemilikan di bawah 5% masing-masing, dengan harga saham sepanjang periode Oktober 2025 hingga September 2026 bergerak antara Rp190 dan Rp334."
+  ],
+  "fotoAdegan": "Bank tellers assisting customers at service counters inside a modern Jakarta financial district branch, soft morning light.",
+  "takeaway": "Laporan ini netral bagi pemegang saham: laba bersih memang naik 4,63%, tapi kenaikan itu ditopang penekanan beban 16,1%, bukan oleh pertumbuhan pendapatan, sementara pendapatan neto total malah turun 9,13% dan hasil investasi anjlok hampir separuh. Yang pantas dicermati adalah hasil investasi neto, yaitu keuntungan dari penempatan dana perusahaan di saham, obligasi, atau instrumen lain, karena anjlok 49,3% bisa mengindikasikan tekanan di portofolio investasi entitas anak seperti Panindai-ichi Life. Ekuitas, atau total kekayaan bersih yang jadi hak pemegang saham, juga nyaris tidak bergerak dari Rp69,13 triliun meski laba bersih tumbuh, yang berarti laba yang dihasilkan belum banyak menambah modal perusahaan. Yang perlu dipantau berikutnya adalah sesi tanya jawab dalam Public Expose pada Kamis, 17 Desember 2026, pukul 13.00 WIB, untuk melihat apakah manajemen menjelaskan penyebab merosotnya hasil investasi dan apakah penekanan beban ini bisa dipertahankan ke depan atau cuma bersifat sementara.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Public Expose Tahunan 2026 Panin Financial, pukul 13.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-miti-16-des-laba-bersih-turun-98-jadi-rp0-18-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MITI 16 Des: [Laba Bersih] Turun 98% Jadi Rp0,18 Miliar",
+  "deck": "Laba bersih Mitra Investindo turun 98% jadi Rp0,18 miliar pada kuartal III 2026, materi public expose tahunan dipaparkan 16 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:48:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MITI_E003_33d35737-2e54-4133-86bf-cad11b15688f-20261211154901.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MITI",
+  "tags": [
+   "MITI",
+   "Mitra Investindo",
+   "Public Expose",
+   "Proyek Silika"
+  ],
+  "body": [
+   "PT Mitra Investindo Tbk (MITI) memaparkan kinerja keuangan kuartal III 2026 dalam materi Public Expose Tahunan yang disampaikan ke Bursa Efek Indonesia, Jumat (11 Desember 2026). Pendapatan perusahaan turun 11 persen menjadi Rp151,31 miliar per akhir September 2026, dari Rp170,33 miliar pada periode yang sama tahun sebelumnya. Perusahaan menyebut penurunan ini dipicu perlambatan ekonomi yang menekan aktivitas bisnis pelanggan utama di lini usaha pelayaran dan logistik. Laba kotor ikut tergerus 21 persen menjadi Rp37,75 miliar karena beban pokok penjualan naik, terutama akibat biaya pelabuhan dan bahan bakar untuk kapal kru yang sedang tidak disewa. Akibatnya, perusahaan mencatat rugi usaha Rp1,45 miliar, berbalik dari laba usaha Rp12,50 miliar setahun sebelumnya, dan laba bersih merosot tajam 98 persen menjadi hanya Rp0,18 miliar dari Rp10,96 miliar. Laba per saham berubah dari Rp2,12 menjadi negatif Rp0,39.",
+   "Di sisi aset, kas perusahaan berkurang 6,4 persen menjadi Rp209,11 miliar karena ada tambahan investasi ke proyek silika. Aset tidak lancar justru naik 8,5 persen menjadi Rp283,66 miliar, seiring pembelian tiga unit kapal tunda (tugboat) dan satu unit kapal LCT senilai Rp22,75 miliar untuk memperkuat armada anak usaha PT Wasesa Line. Total liabilitas melonjak 17,5 persen menjadi Rp67,90 miliar, dipicu kredit modal kerja baru dari Bank Mandiri. Total ekuitas nyaris stabil di Rp511,64 miliar, turun tipis 0,3 persen dari Rp513,01 miliar. Dari sisi pemegang saham, komposisi kepemilikan MITI per laporan ini adalah PT Prime Asia Capital 45,15 persen, PT Inti Bina Utama 29,96 persen, Andreas Tjahjadi 5,48 persen, PT Samala Serasi Utama 1,58 persen, PT Sumber Sari Rejeki 1,49 persen, dan masyarakat 16,33 persen.",
+   "Untuk proyek pengembangan silika, Mitra Investindo menandatangani nota kesepahaman dengan PT CNEC Engineering Indonesia pada 29 September 2026 terkait kerja sama pengembangan sumber daya mineral dan layanan teknis. Beberapa anak usaha tengah mengurus izin, antara lain PT Kendawangan Berkah Kersik yang RKAB 2026 nya sudah disetujui untuk tahap eksplorasi September sampai Desember 2026, serta PT Danau Buntar Kuarsa dan PT Kendawangan Prima Silika yang masih menindaklanjuti izin pinjam pakai dan penggunaan kawasan hutan. PT Ketapang Prima Resources masih berada di tahap studi pra kelayakan sebelum investasi lanjutan diputuskan. Perusahaan memproyeksikan pendapatan penuh tahun 2026 mencapai Rp236,41 miliar dengan laba bersih Rp9,21 miliar, didorong tambahan pendapatan dari kapal-kapal baru tersebut. Paparan publik tahunan ini akan digelar pada 16 Desember 2026 pukul 14.30 sampai 15.30 WIB di Pondok Indah Golf Course, Jakarta."
+  ],
+  "fotoAdegan": "A tugboat towing a loaded barge past a busy port terminal under overcast skies in Indonesia",
+  "takeaway": "Laporan ini condong negatif bagi fundamental MITI karena laba bersih ambruk 98 persen dan unit usaha utamanya berbalik rugi operasional, sementara sisi positifnya baru berupa ekspansi armada dan proyek silika yang belum menghasilkan pendapatan. Yang tersentuh adalah laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang berubah dari positif Rp2,12 jadi negatif Rp0,39, tanda setiap lembar saham publik kini menanggung kerugian, bukan keuntungan. Liabilitas yang naik 17,5 persen karena pinjaman modal kerja dari Bank Mandiri juga perlu dicermati karena utang baru menambah beban bunga ke depan, meski dipakai membiayai kapal yang diharapkan mendongkrak pendapatan. Yang perlu dipantau berikutnya adalah Public Expose Tahunan pada 16 Desember 2026 di Pondok Indah Golf Course, saat manajemen biasanya menjawab langsung pertanyaan investor soal realisasi target pendapatan Rp236,41 miliar untuk kuartal akhir tahun ini, serta kelanjutan studi pra kelayakan PT Ketapang Prima Resources yang menentukan apakah proyek silika ini berlanjut ke investasi lebih besar.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Public Expose Tahunan MITI di Pondok Indah Golf Course"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-bold-9-des-ditolak-perpanjangan-pokok-obligasi-ii",
+  "category": "Aksi Korporasi",
+  "title": "RUPO BOLD 9 Des: [Ditolak] Perpanjangan Pokok Obligasi II",
+  "deck": "Pemegang Obligasi II BUMA Tahun 2024 menolak usulan perpanjangan jatuh tempo pokok dan penurunan bunga, hanya menyetujui pengesampingan rasio utang untuk tahun buku 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:42:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_7aa80064-3782-4f89-b4e0-eba84d39928e-20261211154254.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "Obligasi",
+   "RUPO",
+   "BUMA"
+  ],
+  "body": [
+   "Pemegang Obligasi II BUMA Tahun 2024 menolak dua dari tiga usulan yang diajukan PT Bukit Makmur Mandiri Utama (BOLD) dalam Rapat Umum Pemegang Obligasi (RUPO) yang digelar Rabu, 9 Desember 2026, di Financial Hall, Graha CIMB Niaga, Jakarta Selatan. Usulan perpanjangan jadwal pelunasan pokok obligasi dan usulan penurunan bunga sama-sama kandas karena tidak mencapai ambang 75 persen suara setuju dari pemegang obligasi yang hadir, sementara permintaan pengesampingan syarat rasio utang hanya disetujui untuk tahun buku 2026.",
+   "Pada agenda pertama, usulan menggeser jatuh tempo pokok Obligasi Seri B dari 8 Oktober 2027 menjadi 30 September 2028, dan Seri C dari 8 Oktober 2029 menjadi 30 September 2030, ditolak setelah hanya mendapat 22,34 persen suara setuju atau senilai Rp164 miliar, berbanding Rp570 miliar atau 77,66 persen yang menolak. Pada agenda kedua, usulan menurunkan bunga Seri B dari 9,25 persen menjadi 7,25 persen dan Seri C dari 9,75 persen menjadi 7,75 persen, dengan selisih 2 persen yang rencananya ditangguhkan dan dibayar saat jatuh tempo pokok, juga ditolak dengan hanya 20,30 persen suara setuju atau Rp149 miliar, berbanding 79,70 persen atau Rp585 miliar yang menolak. Pada agenda ketiga soal pengesampingan rasio Net Debt to EBITDA, pemegang obligasi menyetujui pengesampingan untuk tahun buku yang berakhir 31 Desember 2026 dengan 98,64 persen suara setuju atau Rp724 miliar, tetapi menolak pengesampingan untuk tahun buku yang berakhir 31 Desember 2027 karena suara setuju hanya 52,04 persen atau Rp382 miliar, di bawah ambang 75 persen yang disyaratkan.",
+   "Rapat dihadiri pemegang obligasi yang mewakili Rp734 miliar atau 98 persen dari total Rp748,965 miliar Obligasi II BUMA Tahun 2024 yang belum dilunasi, tidak termasuk obligasi yang dipegang emiten dan afiliasinya. Pada agenda ketiga muncul empat pertanyaan dari dua pemegang obligasi, sementara agenda pertama dan kedua tidak ada pertanyaan yang diajukan. Hasil rapat dituangkan dalam Akta Berita Acara Rapat Nomor 11 tanggal 9 Desember 2026 yang dibuat notaris Aulia Taufani, S.H., dan salinannya masih diproses untuk dikirim ke perusahaan. PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat dalam proses ini."
+  ],
+  "fotoAdegan": "Heavy mining dump trucks hauling coal at an open-pit mine, excavators working under an overcast tropical sky, Indonesia",
+  "takeaway": "Laporan ini negatif bagi BUMA, karena dua dari tiga permintaan restrukturisasi yang justru diajukan sendiri oleh perusahaan ditolak pemegang obligasi, dan pengesampingan syarat utang hanya didapat untuk tahun ini, bukan tahun depan. Yang tersentuh adalah beban bunga dan risiko pelanggaran rasio utang terhadap laba operasional, yang dikenal sebagai Net Debt to EBITDA, yaitu syarat dalam perjanjian obligasi yang kalau dilanggar bisa membuat utang dianggap gagal bayar teknis, dan pelaku pasar memperhatikannya sebagai sinyal apakah arus kas perusahaan cukup menanggung utangnya. Dengan penurunan bunga dan perpanjangan jatuh tempo ditolak, BUMA tetap harus menyiapkan dana untuk melunasi pokok Obligasi Seri B pada 8 Oktober 2027 dan Seri C pada 8 Oktober 2029 sesuai jadwal semula, sementara bunga tetap di level awal 9,25 persen dan 9,75 persen. Yang perlu dipantau berikutnya adalah posisi rasio utang BUMA pada akhir tahun buku 2027, karena pengesampingan rasio itu baru disetujui untuk 2026 dan belum untuk 2027, serta terbitnya salinan akta notaris Berita Acara Rapat Nomor 11 tanggal 9 Desember 2026 yang akan memuat rincian resmi keputusan ini.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Hasil RUPO atas Obligasi II BUMA Tahun 2024",
+  "jadwal": [
+   {
+    "tanggal": "2027-10-08",
+    "acara": "Jatuh tempo pokok Obligasi II BUMA Seri B, tanpa perpanjangan"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Akhir tahun buku 2027, rasio utang tanpa pengesampingan"
+   },
+   {
+    "tanggal": "2029-10-08",
+    "acara": "Jatuh tempo pokok Obligasi II BUMA Seri C, tanpa perpanjangan"
+   }
+  ]
+ },
+ {
+  "slug": "imfi-siapkan-rp2-18-triliun-pelunasan-obligasi-jatuh-tempo-4-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "IMFI Siapkan Rp2,18 Triliun, [Pelunasan] Obligasi Jatuh Tempo 4 Maret 2027",
+  "deck": "Perseroan menyatakan sudah menyiapkan dana Rp2,18 triliun untuk melunasi pokok dan bunga ke-4 Obligasi Berkelanjutan VI Seri A yang jatuh tempo 4 Maret 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:42:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IMFI_E019_4ee9cfef-e610-4639-a5a8-c05fd5215105-20261211154240.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IMFI",
+  "tags": [
+   "IMFI",
+   "Indomobil Finance",
+   "obligasi",
+   "pelunasan utang"
+  ],
+  "body": [
+   "PT Indomobil Finance Indonesia (IMFI) menyampaikan keterbukaan informasi kepada Bursa Efek Indonesia pada 11 Desember 2026 yang menyatakan perseroan telah menyiapkan dana untuk melunasi pokok dan membayar bunga ke-4 atas Obligasi Berkelanjutan VI Indomobil Finance Tahap II Tahun 2026 Seri A. Nilainya Rp2.175.490.000.000, atau sekitar Rp2,18 triliun, dan obligasi ini jatuh tempo pada 4 Maret 2027. Laporan merujuk pada Peraturan Bursa Efek Indonesia Nomor I-E tentang Kewajiban Penyampaian Informasi, yang mewajibkan emiten mengonfirmasi kesiapan dana menjelang jatuh tempo surat utang.",
+   "Surat bernomor referensi CORFIN/906/IMFI/XII/2026 itu ditujukan ke BEI dengan tembusan kepada PT Bank Mega Tbk selaku wali amanat, pihak yang mewakili kepentingan pemegang obligasi dalam penerbitan ini. Dokumen resmi yang dihasilkan sistem pelaporan elektronik BEI ditandatangani atas nama perseroan oleh Fajar Setiawan, sementara salinan surat ke BEI tercatat ditandatangani oleh Presiden Direktur Edy Handojo Santoso.",
+   "Pengumuman ini muncul dua hari setelah IMFI melaporkan kesiapan dana untuk obligasi lain, Seri C yang jatuh tempo 2027, senilai Rp32,285 miliar. Dengan dua laporan kesiapan dana dalam sepekan untuk seri obligasi berbeda, perseroan menunjukkan sedang mengelola jadwal pembayaran utang jatuh tempo secara bertahap sepanjang akhir 2026 hingga awal 2027."
+  ],
+  "fotoAdegan": "Rows of new sedans and SUVs parked at a car dealership lot under a cloudy sky, workers walking between vehicles",
+  "takeaway": "Laporan ini condong positif bagi IMFI karena perseroan secara proaktif menyatakan sudah memegang dana Rp2,18 triliun, jumlah yang jauh lebih besar dari kewajiban Seri C yang dilaporkan dua hari sebelumnya, tanpa ada sinyal kesulitan kas. Yang tersentuh di sini adalah arus kas, yaitu aliran uang masuk dan keluar perusahaan, karena kewajiban membayar pokok dan bunga sebesar itu akan menyedot kas dalam jumlah besar begitu jatuh tempo, dan kemampuan menyiapkannya lebih dini menunjukkan perusahaan menjaga penyangga likuiditas yang cukup untuk kewajiban pembiayaan kendaraan yang jadi bisnis utamanya. Beban bunga, yaitu biaya yang harus dibayar perusahaan atas pinjaman atau obligasinya, juga disebut sudah dianggarkan lewat pembayaran bunga ke-4 ini. Yang perlu dipantau selanjutnya adalah realisasi pembayaran pada tanggal jatuh tempo 4 Maret 2027, apakah benar-benar tuntas tanpa penundaan, serta apakah laporan kesiapan dana serupa akan muncul lagi untuk seri-seri obligasi IMFI lainnya yang jatuh tempo berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pembelian kembali atau pembayaran Efek Bersifat Utang dan/atau Sukuk",
+  "jadwal": [
+   {
+    "tanggal": "2027-03-04",
+    "acara": "Jatuh tempo pelunasan pokok dan bunga ke-4 Obligasi Seri A"
+   }
+  ]
+ },
+ {
   "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
   "category": "BUMN",
   "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
@@ -8105,8 +8276,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
   "category": "Aksi Korporasi",
-  "title": "Public Expose AGII 10 Desember: Laba Bersih 9M26 [Melonjak] 79%",
-  "deck": "Materi Public Expose 2026 AGII menunjukkan laba bersih 9M26 naik 79 persen ke Rp114,3 miliar, didorong efisiensi biaya dan penurunan utang.",
+  "title": "Public Expose AGII: [CAPEX] 2027 Ditargetkan Rp380 Miliar",
+  "deck": "Dalam sesi tanya jawab Public Expose 10 Desember yang dihadiri 31 peserta, manajemen AGII memaparkan rencana CAPEX 2027 sekitar Rp380 miliar dan target margin EBITDA tetap di atas 30 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T09:54:08",
@@ -8115,17 +8286,18 @@ var ARTICLES = [
   "emiten": "AGII",
   "tags": [
    "AGII",
-   "Samator Indo Gas",
    "Public Expose",
-   "kinerja keuangan"
+   "CAPEX 2027",
+   "Laba Bersih 9M26"
   ],
   "body": [
-   "PT Samator Indo Gas Tbk (AGII) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia menjelang pelaksanaan acara pada 10 Desember 2026. Surat pengantar ditandatangani Imelda Harsono selaku Wakil Direktur Utama dan Sekretaris Perusahaan, merujuk pada pemberitahuan rencana acara yang sebelumnya disampaikan pada 26 November 2026.",
-   "Dalam materi tersebut, AGII melaporkan pendapatan sembilan bulan pertama 2026 (9M26) sebesar Rp2,4 triliun, naik 7,5 persen dibanding periode sama tahun sebelumnya yang Rp2.211,2 miliar. Laba kotor naik 11,2 persen menjadi Rp1.129,9 miliar dan EBITDA naik 10,7 persen menjadi Rp709,4 miliar, dengan margin EBITDA 29,9 persen atau naik 87 basis poin. Laba bersih melonjak 79 persen dari Rp63,9 miliar menjadi Rp114,3 miliar, sementara return on equity (ROE) naik 167 basis poin menjadi 3,8 persen. Perseroan menyebut tiga pendorong utama: kenaikan volume penjualan di semua sektor, efisiensi utilisasi pabrik, serta penurunan beban bunga lewat pengurangan utang.",
-   "Dari sisi arus kas, arus kas operasional 9M26 tercatat Rp347,2 miliar, naik 6,3 persen dari Rp326,7 miliar pada 9M25. Arus kas untuk investasi tercatat negatif Rp184,1 miliar, mengecil dibanding negatif Rp317,6 miliar sebelumnya, sedangkan arus kas pendanaan negatif Rp227,5 miliar yang mengindikasikan pembayaran utang. Total aset AGII per 9M26 tercatat Rp8,4 triliun dan total ekuitas Rp3,9 triliun, dengan rasio utang bersih terhadap EBITDA turun menjadi 3,45 kali dari 3,95 kali pada 9M25. Secara operasional, volume produksi naik 2,3 persen, rasio pembaruan kontrak pelanggan mencapai 98 persen, dan cakupan telemetri aset sekitar 68 persen. Untuk 2027, manajemen memaparkan rencana memperdalam penetrasi pasar, mengoptimalkan efisiensi produksi, mendorong produk bermargin tinggi seperti gas campuran dan gas khusus, serta mempercepat digitalisasi proses inti."
+   "PT Samator Indo Gas Tbk (AGII) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, setelah acara digelar secara daring pada Kamis, 10 Desember 2026, pukul 15.00 hingga 15.30 WIB, dan diikuti 31 peserta terdaftar. Dalam sesi tanya jawab, manajemen memaparkan rencana belanja modal (capex) 2027 sekitar Rp380 miliar, yang dialokasikan untuk perawatan fasilitas produksi (maintenance) serta proyek ekspansi dan pengembangan usaha (growth and projects), dengan pelaksanaan bertahap agar arus kas tetap sehat.",
+   "Untuk proyeksi 2027, manajemen menargetkan pertumbuhan pendapatan di kisaran 1 hingga 1,5 kali pertumbuhan ekonomi, serta margin EBITDA, yaitu laba sebelum bunga, pajak, depresiasi, dan amortisasi dibagi pendapatan, terjaga di atas 30 persen. Target ini didasari asumsi permintaan gas industri yang terus meningkat dan posisi AGII sebagai pemimpin pasar. Soal kenaikan harga bahan bakar yang menekan biaya distribusi, manajemen menyebut dampaknya sudah diredam lewat efisiensi rute pengiriman, konsolidasi muatan, dan penyesuaian harga terukur ke pelanggan, sehingga biaya distribusi sebagai persentase penjualan justru turun.",
+   "Paparan ini melanjutkan materi Public Expose yang disampaikan AGII pada 7 Desember 2026, yang menunjukkan laba bersih sembilan bulan pertama 2026 (9M26) melonjak 79 persen menjadi Rp114,3 miliar, dari Rp63,9 miliar pada 9M25. Pendapatan naik 7,5 persen menjadi Rp2,4 triliun, laba kotor naik 11,2 persen menjadi Rp1.129,9 miliar, dan EBITDA naik 10,7 persen menjadi Rp709,4 miliar dengan margin 29,9 persen. Rasio utang bersih terhadap EBITDA turun ke 3,45 kali dari 3,95 kali pada 9M25, menandakan ketergantungan perusahaan pada utang berkurang.",
+   "Arus kas operasional 9M26 tercatat Rp347,2 miliar, naik 6,3 persen dari Rp326,7 miliar setahun sebelumnya, sementara arus kas pendanaan negatif Rp227,5 miliar yang mengindikasikan pembayaran utang. Total aset Perseroan per 9M26 mencapai Rp8,4 triliun dengan total ekuitas Rp3,9 triliun. Acara Public Expose dipandu oleh moderator internal Perseroan, Meyliana, dengan pembicara Wakil Direktur Utama Imelda Harsono yang memaparkan kinerja keuangan, dan Wakil Direktur Utama Sigit Purwanto yang memaparkan kinerja operasional serta rencana strategis."
   ],
   "fotoAdegan": "Industrial gas cylinders stacked on pallets in a factory yard, a worker in safety vest checking valves, daylight.",
-  "takeaway": "Laporan ini condong positif bagi AGII karena hampir semua indikator utama bergerak searah membaik: penjualan, laba, dan margin naik, sementara beban utang turun. Pos yang tersentuh adalah laba bersih, yang melonjak karena volume penjualan naik dan beban bunga mengecil, serta rasio utang bersih terhadap EBITDA, yakni perbandingan utang perusahaan setelah dikurangi kas dengan laba operasionalnya, yang turun dari 3,95 kali ke 3,45 kali, artinya perusahaan makin tidak bergantung pada pinjaman untuk menopang bisnisnya. Arus kas operasional yang naik ke Rp347,2 miliar juga menunjukkan bisnis inti makin mampu menghasilkan uang tunai, bukan sekadar laba di atas kertas. Yang perlu dipantau berikutnya adalah apakah tren penurunan utang dan perbaikan margin ini berlanjut di laporan keuangan tahunan penuh 2026, serta bagaimana rencana 2027 soal diversifikasi produk bermargin tinggi dan digitalisasi benar-benar dieksekusi setelah sesi tanya jawab pada pelaksanaan Public Expose 10 Desember 2026.",
+  "takeaway": "Laporan hasil public expose ini condong positif karena manajemen memberi angka konkret untuk tahun depan: rencana belanja modal (capex) 2027 sekitar Rp380 miliar, target margin EBITDA tetap di atas 30 persen, dan strategi meredam kenaikan biaya bahan bakar yang sudah terbukti menahan biaya distribusi. Pos yang tersentuh adalah arus kas investasi, yang akan terpakai untuk capex tahun depan, serta margin EBITDA, yakni perbandingan laba operasional sebelum bunga, pajak, dan penyusutan terhadap pendapatan, yang jadi ukuran efisiensi inti bisnis gas industri ini. Beban bunga dan rasio utang terhadap EBITDA yang sudah turun di 9M26 juga relevan dipantau, karena capex baru bisa menambah kebutuhan pendanaan tahun depan. Yang perlu dipantau berikutnya adalah realisasi capex Rp380 miliar sepanjang 2027, konsistensi margin EBITDA di atas 30 persen pada kuartal-kuartal berikutnya, serta laporan keuangan audit tahunan penuh 2026 yang akan mengonfirmasi apakah tren perbaikan laba dan penurunan utang berlanjut.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -8134,7 +8306,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 AGII"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T16:07:57",
+    "ringkas": "Manajemen AGII memaparkan rencana CAPEX 2027 sekitar Rp380 miliar dan target margin EBITDA tetap di atas 30 persen dalam sesi tanya jawab Public Expose.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_AGII_E003_61cddee6-6bd9-41ea-8b1d-78cdc1d37200-20261211160759.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T16:07:57"
  },
  {
   "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
@@ -11539,8 +11720,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-depo-8-desember-laba-bersih-naik-16-4",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEPO 8 Desember: [Laba Bersih] Naik 16,4%",
-  "deck": "Penjualan YTD September 2026 naik tipis 0,1% menjadi Rp2,11 triliun, sementara laba bersih melonjak 16,4% menjadi Rp58,70 miliar seiring penambahan dua toko baru.",
+  "title": "Public Expose DEPO: Proyeksi 2026 [Rp87 Miliar], Target 2027 Rp3 T",
+  "deck": "Hasil Public Expose 8 Desember: manajemen DEPO proyeksikan laba 2026 sekitar Rp87 miliar dan penjualan Rp2,93 triliun, incar pendapatan Rp3 triliun di 2027 dengan toko baru di Samarinda dan Bali.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T18:19:43",
@@ -11550,25 +11731,35 @@ var ARTICLES = [
   "tags": [
    "DEPO",
    "Public Expose",
-   "kinerja keuangan",
-   "ritel bahan bangunan"
+   "Guidance 2027",
+   "Ekspansi Toko"
   ],
   "body": [
-   "PT Caturkarda Depo Bangunan Tbk (DEPO) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang akan digelar pada Selasa, 8 Desember 2026 pukul 14.00 hingga 15.00 WIB melalui Zoom. Dalam materi tersebut, perusahaan ritel bahan bangunan ini melaporkan penjualan bersih sebesar Rp2,11 triliun untuk periode Januari hingga September 2026, naik tipis 0,1% dibandingkan periode yang sama tahun lalu. Meski penjualan nyaris stagnan, laba bersih perusahaan justru melonjak 16,4% menjadi Rp58,70 miliar, setara 2,8% dari penjualan, naik dari 2,4% pada periode yang sama tahun sebelumnya. Laba kotor tercatat Rp427,19 miliar dengan margin 20,3%, naik dari 19,8%.",
-   "Jumlah transaksi sepanjang sembilan bulan pertama 2026 justru turun 5,5% menjadi 1,54 juta transaksi dari 1,63 juta transaksi pada periode yang sama tahun lalu. Namun nilai belanja rata-rata per transaksi naik 5,9% menjadi Rp1,38 juta, yang menjelaskan mengapa penjualan tetap tumbuh meski jumlah pelanggan yang bertransaksi berkurang. Penjualan daring tumbuh 9,3% menjadi Rp317,13 miliar, atau 15% dari total penjualan. Perseroan juga mencatat penambahan jumlah toko dari 16 menjadi 18 gerai, setelah membuka toko baru di Pekanbaru pada kuartal keempat 2025 dan di Palembang pada kuartal ketiga 2026. Jumlah member tercatat melonjak 32,2% menjadi 1.272.200 orang dari 962.113 orang pada September 2025.",
-   "Dari sisi neraca, total aset perusahaan naik menjadi Rp2,404 triliun dari Rp2,267 triliun, didorong kenaikan persediaan sebesar 11% menjadi Rp734 miliar seiring penambahan gerai baru. Ekuitas tumbuh 5,6% menjadi Rp1,41 triliun dari Rp1,33 triliun pada September 2025, sementara utang usaha melonjak 23% menjadi Rp530 miliar, yang menurut perusahaan terjadi karena bertambahnya gerai baru yang membutuhkan pasokan barang lebih banyak secara kredit. Untuk tahun 2027, manajemen berencana membuka dua toko baru dan menargetkan penyelesaian penuh sistem ERP dan POS baru yang mulai digunakan sejak 5 Januari 2026."
+   "PT Caturkarda Depo Bangunan Tbk (DEPO) melaporkan hasil Public Expose Tahunan 2026 yang digelar Selasa, 8 Desember 2026, kepada Bursa Efek Indonesia, dihadiri 29 peserta eksternal di luar manajemen dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengungkapkan proyeksi kinerja setahun penuh 2026, penjualan diperkirakan mencapai Rp2,93 triliun dengan laba bersih sekitar Rp87 miliar. Untuk 2027, Direktur Utama Henryanto Komala dan Chief Financial Officer Shelly Leo menargetkan pendapatan tembus lebih dari Rp3 triliun dengan persentase margin laba bersih yang relatif stabil dibanding tahun ini.",
+   "Perseroan juga mengonfirmasi rencana membuka dua toko baru pada 2027, masing-masing di Samarinda yang pembangunannya sudah mendekati tahap final, dan di Bali yang pembangunannya baru akan dimulai tahun depan. Belanja modal atau capex untuk tahun 2027 dipatok maksimal Rp100 miliar, seluruhnya dibiayai dari kas internal perseroan tanpa menambah utang. Soal dividen, Direktur Utama Henryanto Komala menyatakan perseroan berkomitmen membagikan dividen setiap tahun, namun besarannya akan mengikuti kinerja dan kebutuhan modal perusahaan.",
+   "Menjawab pertanyaan analis mengenai lonjakan laba bersih 16,4% di tengah penjualan yang hanya naik 0,1% untuk periode Januari-September 2026, Direktur Amanda Grace Kettin menjelaskan kenaikan itu didorong oleh perbaikan margin kotor melalui diversifikasi produk eksklusif serta efisiensi operasional. Ia juga menjelaskan penurunan jumlah transaksi sebesar 5,5% meski toko bertambah menjadi 18 gerai, disebabkan oleh pelemahan traffic di toko-toko Jawa, khususnya Jabodetabek dan Surabaya, ukuran toko baru yang lebih kecil, serta gangguan traffic akibat renovasi besar di gerai Kalimalang dan Tangerang Selatan.",
+   "Manajemen juga mengklarifikasi kenaikan persediaan 11% dan utang usaha 23% pada laporan kuartal ketiga, yang menurut CFO Shelly Leo merupakan efek normal dari pembukaan toko baru di Palembang pada Agustus 2026, ditambah termin pembayaran 30 hari dari pemasok yang membuat pencatatan utang usaha tertinggal dari masuknya persediaan. Secara keseluruhan, laporan kuartal ketiga 2026 yang mendasari public expose ini mencatat penjualan Rp2,11 triliun, naik tipis 0,1%, dengan laba bersih Rp58,70 miliar, melonjak 16,4%, serta jumlah member yang tumbuh 32,2% menjadi 1.272.200 orang."
   ],
   "fotoAdegan": "Wide aisles of a home improvement warehouse stacked with ceramic tiles, paint buckets and lumber, customers browsing under bright lighting",
-  "takeaway": "Laporan ini condong positif bagi DEPO, karena perbaikan margin dan laba bersih yang signifikan menunjukkan efisiensi operasional membaik, meski penjualan inti nyaris tidak tumbuh dan jumlah transaksi justru menyusut. Yang tersentuh di sini adalah ekuitas, yaitu selisih antara total harta perusahaan dan utangnya yang menjadi modal bersih pemegang saham, yang naik 5,6%, serta margin laba bersih yang naik dari 2,4% menjadi 2,8% dari penjualan, tanda setiap rupiah penjualan menyisakan lebih banyak keuntungan dibanding tahun lalu. Pelaku pasar juga memperhatikan kenaikan utang usaha sebesar 23%, karena ini menunjukkan ekspansi toko baru dibiayai sebagian lewat kredit dari pemasok, bukan kas sendiri. Yang perlu dipantau berikutnya adalah paparan publik DEPO pada 8 Desember 2026 pukul 14.00 WIB, di mana manajemen kemungkinan akan menjelaskan lebih rinci rencana pembukaan dua toko baru pada 2027 dan target penyelesaian penuh sistem ERP serta POS baru yang dipatok awal tahun 2027.",
+  "takeaway": "Hasil public expose ini menguatkan sinyal positif yang sudah terlihat dari laporan kuartalan sebelumnya, karena manajemen memberi proyeksi konkret, laba bersih 2026 diperkirakan Rp87 miliar dan penjualan Rp2,93 triliun, serta menargetkan pendapatan tembus Rp3 triliun di 2027, sambil menegaskan belanja modal tahun depan dibatasi maksimal Rp100 miliar dan didanai dari kas internal tanpa utang baru. Yang tersentuh di sini adalah arus kas dan beban bunga, karena ekspansi dua toko baru di Samarinda dan Bali dibiayai dari dana sendiri berarti perusahaan tidak perlu menambah pinjaman berbunga yang bisa menggerus laba, sementara kenaikan persediaan dan utang usaha yang sempat dipertanyakan investor dijelaskan manajemen sebagai efek normal dari pembukaan gerai baru dengan termin pembayaran 30 hari ke pemasok, bukan tanda masalah arus kas. Satu catatan yang perlu diimbangi, jumlah transaksi yang masih turun akibat lemahnya traffic di Jabodetabek dan Surabaya serta renovasi gerai Kalimalang dan Tangerang Selatan menunjukkan pertumbuhan laba saat ini lebih ditopang efisiensi dan margin ketimbang pertumbuhan pelanggan baru. Yang perlu dipantau berikutnya adalah realisasi penjualan dan laba akhir tahun 2026 dibandingkan dengan proyeksi manajemen, serta progres pembukaan toko baru di Samarinda dan Bali yang ditargetkan mulai beroperasi pada 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-08",
-    "acara": "Public Expose Tahunan DEPO via Zoom pukul 14.00-15.00 WIB"
+    "acara": "Public Expose Tahunan DEPO dilaksanakan via Zoom pukul 14.00-15.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T16:05:51",
+    "ringkas": "Hasil Public Expose: manajemen DEPO proyeksikan laba 2026 Rp87 miliar dan incar pendapatan Rp3 triliun di 2027 dengan toko baru di Samarinda dan Bali.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_DEPO_E003_9afd3701-b82c-46b8-83f3-8e995e7928c5-20261211160553.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T16:05:51"
  },
  {
   "slug": "rupslb-ptpw-11-januari-2027-dps-dicatat-17-desember",
@@ -41157,8 +41348,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tama-7-desember-divestasi-aset-rp84-2-miliar-diajukan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TAMA 7 Desember: [Kuorum] Tak Terpenuhi, Agenda Ditunda",
-  "deck": "RUPSLB TAMA 7 Desember 2026 gagal karena kuorum hanya 0,39%. Tiga agenda, divestasi aset, pergantian direksi-komisaris, dan ekspansi usaha ISP, belum diputuskan; Perseroan akan gelar RUPSLB Kedua.",
+  "title": "RUPSLB Kedua TAMA 18 Desember: [Tanpa Divestasi], ISP & Direksi",
+  "deck": "TAMA memanggil RUPSLB Kedua pada 18 Desember 2026 setelah rapat pertama gagal kuorum. Agendanya kini dua: direksi-komisaris dan ekspansi ISP; agenda divestasi aset Rp84,2 miliar tak lagi tercantum.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T17:11:21",
@@ -41168,32 +41359,32 @@ var ARTICLES = [
   "tags": [
    "TAMA",
    "RUPSLB",
-   "Kuorum",
-   "Divestasi Aset"
+   "ISP",
+   "Lancartama Sejati"
   ],
   "body": [
-   "RUPSLB PT Lancartama Sejati Tbk (TAMA) yang digelar Senin, 7 Desember 2026 di Graha Pakubuwono, Jakarta Selatan, gagal membahas agendanya karena tidak memenuhi kuorum. Rapat yang hanya berlangsung lima menit, pukul 10.48 sampai 10.53 WIB, itu dihadiri pemegang saham yang mewakili 4.667.600 saham atau 0,39% dari seluruh saham berhak suara. Karena jumlah itu jauh di bawah syarat kuorum dalam Anggaran Dasar Perseroan, rapat tidak bisa melanjutkan pembahasan dan tidak ada pemungutan suara maupun keputusan yang diambil atas agenda yang diajukan.",
-   "Dalam ringkasan risalah yang disampaikan ke Bursa Efek Indonesia pada 9 Desember 2026, Perseroan menyatakan akan menyelenggarakan RUPSLB Kedua untuk kembali membahas dan mengambil keputusan atas agenda yang sama. Dokumen ini belum mencantumkan tanggal pelaksanaan RUPSLB Kedua tersebut. Pelaksanaan rapat yang gagal kuorum ini dicatat dalam Akta Berita Acara RUPSLB Perseroan Nomor 8 tanggal 7 Desember 2026, sesuai Surat Keterangan Nomor 05/NOT/XII/2026 dari notaris Recky Francky Limpele, S.H.",
-   "Tiga agenda yang gagal dibahas itu sama dengan yang diajukan dalam surat pemanggilan 13 November 2026: persetujuan rencana divestasi aset Perseroan senilai Rp84.216.982.000 beserta kewenangan bagi Direksi untuk melaksanakannya sesuai aturan transaksi material OJK, persetujuan perubahan susunan Direksi dan Dewan Komisaris, serta persetujuan penambahan kegiatan usaha baru di bidang perusahaan induk (holding) dan penyedia jasa akses internet (ISP) yang menyasar segmen rumah tangga, bisnis, dan korporasi memakai teknologi FTTH dan Wi-Fi terkelola.",
-   "Dari jajaran pengurus yang hadir, hanya Komisaris Utama Djaja Julia Supena yang tercatat hadir dalam rapat. Susunan Direksi dan Dewan Komisaris Perseroan untuk saat ini tidak berubah: Alex Widjaja sebagai Direktur Utama dan Kathrin Widjaja sebagai Direktur, dengan Djaja Julia Supena sebagai Komisaris Utama dan Amir Tohar sebagai Komisaris, seluruhnya menjabat hingga 14 Juni 2029."
+   "PT Lancartama Sejati Tbk (TAMA) mengeluarkan pemanggilan kedua Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Jumat, 18 Desember 2026, pukul 10.00 WIB, di Graha Pakubuwono, Jakarta Selatan, baik secara fisik maupun elektronik lewat eASY.KSEI. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 10 Desember 2026 pukul 16.00 WIB.",
+   "Dalam pemanggilan ini, agenda rapat berkurang menjadi dua dari tiga agenda yang diajukan pada RUPSLB pertama: persetujuan perubahan susunan Direksi dan Dewan Komisaris Perseroan, serta persetujuan penambahan kegiatan usaha di bidang perusahaan induk (holding) dan penyedia jasa akses internet (ISP) beserta perubahan Pasal 3 Anggaran Dasar. Agenda ISP ini diarahkan melayani segmen rumah tangga, bisnis, dan korporasi lewat FTTH, Wi-Fi terkelola, dan koneksi internet khusus, yang menurut Perseroan diharapkan menghasilkan pendapatan berulang dan bersinergi dengan bisnis properti Perseroan.",
+   "Agenda persetujuan rencana divestasi aset Perseroan senilai Rp84.216.982.000, yang menjadi salah satu dari tiga agenda RUPSLB pertama pada 7 Desember 2026, tidak tercantum dalam pemanggilan kedua ini. RUPSLB pertama itu gagal membahas ketiga agendanya karena kuorum kehadiran hanya 0,39% dari total saham berhak suara, jauh di bawah syarat Anggaran Dasar Perseroan, sehingga Perseroan menyatakan akan menggelar RUPSLB Kedua untuk kembali mengambil keputusan.",
+   "Pemegang saham yang ingin memberi atau mencabut kuasa secara elektronik lewat e-Proxy KSEI, maupun yang menyerahkan surat kuasa fisik ke Biro Administrasi Efek PT Adimitra Jasa Korpora, diberi waktu paling lambat Kamis, 17 Desember 2026 pukul 16.00 WIB. Susunan Direksi dan Dewan Komisaris Perseroan saat ini belum berubah: Alex Widjaja sebagai Direktur Utama dan Kathrin Widjaja sebagai Direktur, dengan Djaja Julia Supena sebagai Komisaris Utama dan Amir Tohar sebagai Komisaris, seluruhnya menjabat hingga 14 Juni 2029."
   ],
   "fotoAdegan": "A technician installing fiber-optic cable lines on a utility pole in a quiet suburban housing complex, midday light.",
-  "takeaway": "Laporan ini netral bagi TAMA karena RUPSLB gagal bukan akibat pemegang saham menolak agenda, melainkan karena kuorum kehadiran yang sangat rendah, hanya 0,39% dari total saham berhak suara. Akibatnya, tiga rencana sekaligus tertunda: kas masuk dari divestasi aset Rp84,2 miliar belum terealisasi, perombakan direksi dan komisaris belum berjalan, dan rencana ekspansi ke bisnis ISP yang bisa menambah pendapatan berulang di masa depan juga tertahan, sehingga belum ada angka keuangan Perseroan yang berubah dari laporan ini. Kuorum yang amat rendah juga pantas dicermati karena menunjukkan minimnya partisipasi pemegang saham, termasuk pemegang saham besar, dalam menentukan arah korporasi lewat forum ini. Yang perlu dipantau selanjutnya adalah jadwal RUPSLB Kedua yang akan digelar Perseroan untuk kembali mengajukan ketiga agenda tersebut, meski dokumen ini belum mencantumkan tanggalnya.",
+  "takeaway": "Laporan ini netral bagi TAMA: pemanggilan kedua ini sekadar menjadwalkan ulang pemungutan suara yang gagal kuorum pada 7 Desember, bukan keputusan baru, tapi patut dicermati karena agenda divestasi aset Rp84,2 miliar yang sempat diajukan pada RUPSLB pertama tidak lagi tercantum dalam pemanggilan ini. Pos kinerja yang akan tersentuh baru muncul kalau agenda ini disahkan nanti, yaitu susunan Direksi dan Dewan Komisaris jika agenda pertama disetujui, serta potensi pendapatan berulang dari bisnis ISP jika agenda kedua disetujui; sampai hari ini ekuitas, arus kas, dan jumlah saham beredar Perseroan belum berubah karena belum ada pemungutan suara yang sah. Yang perlu dipantau adalah pelaksanaan RUPSLB Kedua pada Jumat, 18 Desember 2026, batas akhir pemberian atau pencabutan kuasa pada Kamis, 17 Desember 2026 pukul 16.00 WIB, dan apakah agenda divestasi aset Rp84,2 miliar yang hilang dari pemanggilan ini akan diajukan kembali di kemudian hari.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-12",
-    "acara": "Recording date, batas pencatatan pemegang saham berhak hadir RUPSLB"
+    "tanggal": "2026-12-10",
+    "acara": "Recording date, batas pencatatan pemegang saham berhak hadir RUPSLB Kedua"
    },
    {
-    "tanggal": "2026-12-04",
-    "acara": "Batas akhir pemberian atau pencabutan kuasa, elektronik maupun fisik"
+    "tanggal": "2026-12-17",
+    "acara": "Batas akhir pemberian/pencabutan kuasa elektronik dan fisik, pukul 16.00 WIB"
    },
    {
-    "tanggal": "2026-12-07",
-    "acara": "RUPSLB TAMA: divestasi aset, perubahan direksi, ekspansi usaha ISP"
+    "tanggal": "2026-12-18",
+    "acara": "RUPSLB Kedua TAMA: perubahan direksi-komisaris dan penambahan usaha ISP"
    }
   ],
   "pembaruan": [
@@ -41202,9 +41393,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB TAMA 7 Desember batal karena kuorum hanya 0,39%; tiga agenda tertunda dan Perseroan akan gelar RUPSLB Kedua.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TAMA_E013_973c31f5-b83b-4b4c-95d0-b7fb60808adf-20261209163816.pdf",
     "judulIdx": "Ringkasan Risalah RUPS"
+   },
+   {
+    "tanggal": "2026-12-11T15:49:46",
+    "ringkas": "TAMA menjadwalkan RUPSLB Kedua 18 Desember 2026, agenda direksi-komisaris dan ISP; agenda divestasi aset Rp84,2 miliar tak lagi tercantum.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TAMA_E002_df786aab-f7e6-4e68-be35-a21604997410-20261211154947.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-12-09T16:38:14"
+  "diperbarui": "2026-12-11T15:49:46"
  },
  {
   "slug": "telkom-raih-gold-winner-asia-esg-positive-impact-award-2026",

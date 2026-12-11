@@ -5,6 +5,75 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kkp-targetkan-5-000-kampung-nelayan-hingga-2029",
+  "category": "UMKM",
+  "title": "KKP Targetkan [5.000] Kampung Nelayan hingga 2029",
+  "deck": "KKP menggandeng Aspeksindo mengejar target 5.000 Kampung Nelayan Merah Putih pada 2029, dengan 1.269 titik dan 1.500 lokasi budidaya ditargetkan rampung akhir Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/kkp-targetkan-5-000-kampung-nelayan-hingga-2029.jpg",
+  "imageV": "mxivqd0i",
+  "tags": [
+   "KKP",
+   "Kampung Nelayan Merah Putih",
+   "Aspeksindo",
+   "Perikanan"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-gandeng-aspeksindo-percepat-pembangunan-5000-kampung-nelayan-merah-putih-LJ6W.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "indonesia-bawa-agenda-investasi-dan-energi-ke-g20-miami",
+  "category": "Global",
+  "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
+  "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "G20 Miami",
+   "Airlangga Hartarto",
+   "Prabowo Subianto",
+   "Diplomasi Ekonomi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7302/jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-agenda-ekonomi-global-indonesia",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",
+  "category": "UMKM",
+  "title": "[Pijak] Bumi, Sandal Daur Ulang, Juara Desain Indonesia 2026",
+  "deck": "Kemendag menobatkan sandal ramah lingkungan Pijak Bumi sebagai Design of the Year 2026, sekaligus mengarahkan produk desain lokal menembus pasar Uni Eropa lewat I-EU CEPA.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026.jpg",
+  "imageV": "mxivqm91",
+  "tags": [
+   "GDI 2026",
+   "Ekspor UMKM",
+   "I-EU CEPA",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pemerintah-terus-perkuat-daya-saing-produk-melalui-desain-berkualitas",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor",
+  "category": "UMKM",
+  "title": "UMKM Subang Sulap Limbah Kelapa Jadi Produk [Ekspor]",
+  "deck": "Dakey House, UMKM binaan Rumah BUMN BRI di Subang, mengolah sabut dan tempurung kelapa menjadi produk ramah lingkungan yang menembus pasar Singapura dan Malaysia.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor.jpg",
+  "imageV": "mxivqmmx",
+  "tags": [
+   "UMKM",
+   "ekspor",
+   "limbah kelapa",
+   "Rumah BUMN BRI"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483180-limbah-kelapa-disulap-jadi-produk-ekspor-umkm-subang-ini-tembus-pasar-global"
+ },
+ {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
   "category": "Aksi Korporasi",
   "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
@@ -1685,7 +1754,7 @@ var ARTICLES = [
   "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
   "deck": "Pemerintah mempercepat harmonisasi standar teknis sebelum IEU-CEPA berlaku sementara mulai Januari 2027, ketika tarif ke Uni Eropa untuk sejumlah produk turun hingga nol persen.",
   "date": "9 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -5506,7 +5575,7 @@ var ARTICLES = [
   "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
   "deck": "Menko Airlangga dan Menteri Investasi Arab Saudi membentuk komite bersama untuk mendorong kerja sama dagang dan investasi, dengan pertemuan tingkat menteri pertama dijadwalkan awal 2027.",
   "date": "4 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "Arab Saudi",
    "Investasi",
@@ -5522,7 +5591,7 @@ var ARTICLES = [
   "title": "ICA-CEPA Berlaku, Ekspor RI ke Kanada Bisa [Naik] ke US$11,8 M",
   "deck": "ICA-CEPA yang berlaku sejak 1 Desember 2026 diproyeksikan mendongkrak ekspor Indonesia ke Kanada hingga US$11,8 miliar pada 2030, menurut Kemenko Perekonomian.",
   "date": "4 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "ICA-CEPA",
    "Indonesia-Kanada",
@@ -6268,7 +6337,7 @@ var ARTICLES = [
   "title": "RI Pacu [Aksesi] OECD, Komite Konsumen Berkunjung Desember",
   "deck": "Wamendag bertemu pejabat OECD di Paris membahas proses aksesi Indonesia; tim Komite Kebijakan Konsumen OECD dijadwalkan ke Indonesia pada 8-10 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "OECD",
    "aksesi OECD",
@@ -6429,7 +6498,7 @@ var ARTICLES = [
   "title": "KPPU Dalami Dugaan Telat Notifikasi Akuisisi [Mandala] Multifinance",
   "deck": "KPPU memeriksa alat bukti dugaan keterlambatan pemberitahuan akuisisi PT Mandala Multifinance Tbk oleh MUFG Bank Ltd, dengan sidang penyerahan simpulan dijadwalkan 9 Desember 2026.",
   "date": "3 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "KPPU",
    "MUFG Bank",
@@ -6438,69 +6507,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-periksa-bukti-dugaan-keterlambatan-notifikasi-akuisisi-mandala-multifinance-oleh-mufg-bank",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-dalami-dugaan-persekongkolan-revitalisasi-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "KPPU Dalami Dugaan [Persekongkolan] Revitalisasi Pasar Ciparay",
-  "deck": "KPPU memeriksa kepala desa dan seorang pedagang Pasar Ciparay untuk menelusuri proses pemilihan mitra revitalisasi, menjelang pemeriksaan Terlapor pada 8 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "persekongkolan usaha",
-   "revitalisasi pasar"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-proses-pemilihan-mitra-dan-kondisi-pedagang-dalam-perkara-revitalisasi-pasar-ciparay",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "mrei-direktur-keuangan-dan-sekper-mundur-rups-diagendakan",
-  "category": "Aksi Korporasi",
-  "title": "MREI: Direktur Keuangan dan Sekper [Mundur], RUPS Diagendakan",
-  "deck": "Lukcimo Jahja mengajukan pengunduran diri dari jabatan Direktur Keuangan dan Sekretaris Perusahaan MREI pada 2 Desember 2026 karena alasan pribadi, menunggu keputusan RUPS.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MREI",
-   "pengunduran diri direksi",
-   "sekretaris perusahaan",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MREI_E019_37fad73e-96dc-4223-a963-41f44f16ae55-20261203140605.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ANDI 11 Januari 2027: Agenda Ganti Direksi, [Rombak AD]",
-  "deck": "PT Andira Agro Tbk memperluas agenda RUPSLB 11 Januari 2027: perubahan Anggaran Dasar kini juga menyesuaikan seluruh AD dengan aturan OJK terbaru, bukan cuma klasifikasi usaha. Jadwal rapat tidak berubah.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ANDI",
-   "RUPSLB",
-   "Anggaran Dasar",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_ANDI_E001_f9737e3e-5ddd-4921-903c-5b7e5bb42acd-20261203132256.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
-  "category": "Aksi Korporasi",
-  "title": "PPRI: Direktur Catur Jatiwaluyo Juga Mundur, Tunggu [RUPSLB]",
-  "deck": "Direktur Catur Jatiwaluyo mengajukan pengunduran diri 7 Desember 2026, menambah daftar pejabat PPRI yang mundur setelah Dirut dan Komisaris awal bulan ini, semua menanti RUPSLB.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRI",
-   "RUPSLB",
-   "pengunduran diri",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PPRI_E019_7a5422e4-ddfe-43a5-9749-9f3edcb4d215-20261203123153.pdf",
-  "sourceLabel": "IDX"
  }
 ];

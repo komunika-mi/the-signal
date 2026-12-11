@@ -5,6 +5,52 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
+  "category": "BUMN",
+  "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
+  "deck": "Komisaris Utama Pertamina menegaskan pelaporan Dirut PHE ke Polda Metro Jaya adalah keputusan bersama Dewan Komisaris, bukan inisiatif pribadi.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/iwan-bule-pelaporan-dirut-phe-keputusan-kolektif.jpg",
+  "imageV": "mxiqtm4w",
+  "tags": [],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483151-tanggapi-soal-pelaporan-dirut-phe-komut-iwan-bule-itu-keputusan-kolektif"
+ },
+ {
+  "slug": "taspen-integrasikan-simgaji-dengan-sipd-ri",
+  "category": "BUMN",
+  "title": "TASPEN [Integrasikan] SIMGAJI dengan SIPD-RI",
+  "deck": "TASPEN menyambungkan aplikasi gaji ASN, SIMGAJI Web, dengan sistem keuangan daerah SIPD-RI milik Kemendagri untuk mempercepat rekonsiliasi gaji dan iuran pegawai negeri.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/taspen-integrasikan-simgaji-dengan-sipd-ri.jpg",
+  "imageV": "mxiqtml7",
+  "tags": [
+   "TASPEN",
+   "SIMGAJI",
+   "SIPD-RI",
+   "ASN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483142-dorong-akurasi-data-gaji-asn-taspen-integrasikan-simgaji-web-dengan-sipd-ri"
+ },
+ {
+  "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
+  "category": "BUMN",
+  "title": "Program Lansia PNM Raih [Anugerah] CSR 2026",
+  "deck": "PNM Lansiapreneur, program budidaya ayam petelur dan ikan nila untuk lansia di panti wreda, meraih penghargaan IDX Channel Anugerah CSR 2026 kategori Social Development Initiatives.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/program-lansia-pnm-raih-anugerah-csr-2026.jpg",
+  "imageV": "mxiqtmzs",
+  "tags": [
+   "PNM",
+   "Lansiapreneur",
+   "CSR",
+   "lansia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483135-pnm-lansiapreneur-raih-anugerah-csr-2026-dorong-lansia-tetap-produktif"
+ },
+ {
   "slug": "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
   "category": "Aksi Korporasi",
   "title": "Buyback SCPI Rp100.000: [Premium] 3x Harga Pasar, FPKS 14 Desember",
@@ -19,6 +65,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SCPI_E019_6e45032a-5572-4503-9f86-5702a027ce58-20261211130221.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bank-bjb-raih-penghargaan-jawa-pos-innovation-award",
+  "category": "Perbankan",
+  "title": "bank bjb Raih [Penghargaan] Jawa Pos Innovation Award",
+  "deck": "bank bjb meraih penghargaan Inovasi Pembiayaan Cerdas Sektor Publik di ajang 77th Jawa Pos Innovation Award atas pengembangan layanan pembiayaan untuk pemerintah daerah.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/bank-bjb-raih-penghargaan-jawa-pos-innovation-award.jpg",
+  "imageV": "mxiqtnkl",
+  "tags": [
+   "bank bjb",
+   "Jawa Pos",
+   "perbankan",
+   "pembiayaan sektor publik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483132-bank-bjb-raih-77th-jawa-pos-innovation-award-melalui-inovasi-pembiayaan-cerdas-sektor-publik"
  },
  {
   "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
@@ -6442,71 +6505,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-ajak-masyarakat-makan-ikan-dua-kali-dalam-seminggu-00l7.html",
   "sourceLabel": "Kementerian Kelautan dan Perikanan"
- },
- {
-  "slug": "sulsel-deflasi-0-13-kppu-awasi-tarif-bus-jelang-nataru",
-  "category": "Makroekonomi",
-  "title": "Sulsel Deflasi 0,13%, KPPU [Awasi] Tarif Bus Jelang Nataru",
-  "deck": "BPS mencatat Sulawesi Selatan deflasi 0,13 persen pada November 2026, sementara KPPU Makassar mulai mencermati potensi kenaikan tarif bus menjelang Natal dan Tahun Baru.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/terminal-bus.jpg",
-  "tags": [
-   "KPPU",
-   "tarif bus",
-   "deflasi Sulsel",
-   "Nataru"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-makassar-cermati-potensi-kenaikan-tarif-bus-jelang-nataru",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "pasar-lada-global-diprediksi-tumbuh-2-33-per-tahun-hingga-2034",
-  "category": "Industri",
-  "title": "Pasar Lada Global Diprediksi Tumbuh [2,33]% per Tahun hingga 2034",
-  "deck": "Indonesia memperkuat daya saing lada nasional saat Pertemuan Tahunan IPC Ke-54 digelar di Bali, di tengah proyeksi pasar lada dunia tumbuh 2,33 persen per tahun hingga 2034.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/pasar-lada-global-diprediksi-tumbuh-2-33-per-tahun-hingga-2034.jpg",
-  "imageV": "mx70h2nz",
-  "tags": [
-   "lada",
-   "IPC",
-   "Kemendag",
-   "ekspor rempah"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/peningkatan-daya-saing-kunci-manfaatkan-pertumbuhan-pasar-lada-global-233-persen",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bolt-jelaskan-ke-bursa-lonjakan-harga-2-72-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "BOLT Jelaskan ke Bursa: [Lonjakan] Harga 2,72% Tak Ada Info Material",
-  "deck": "BOLT merespons permintaan Bursa terkait lonjakan volume dan harga saham pada 30 November 2026, menyatakan tidak ada informasi material yang diketahui.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLT",
-   "Garuda Metalindo",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BOLT_E023A_b50e1312-1947-40e1-a613-299efa905943-20261203102900.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ltls-18-januari-2027-dps-pemegang-saham-17-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB LTLS 18 Januari 2027: [DPS] Pemegang Saham 17 Desember",
-  "deck": "Lautan Luas (LTLS) menjadwalkan RUPSLB pada 18 Januari 2027, dengan pencatatan pemegang saham berhak hadir per 17 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LTLS",
-   "RUPSLB",
-   "Lautan Luas",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_LTLS_E001_1ec85706-9b0a-4a64-a7f8-ce59cc17d693-20261203102540.pdf",
-  "sourceLabel": "IDX"
  }
 ];

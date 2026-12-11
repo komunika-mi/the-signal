@@ -3,6 +3,81 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
+  "category": "BUMN",
+  "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
+  "deck": "Komisaris Utama Pertamina menegaskan pelaporan Dirut PHE ke Polda Metro Jaya adalah keputusan bersama Dewan Komisaris, bukan inisiatif pribadi.",
+  "image": "assets/img/iwan-bule-pelaporan-dirut-phe-keputusan-kolektif.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:02:35+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483151-tanggapi-soal-pelaporan-dirut-phe-komut-iwan-bule-itu-keputusan-kolektif",
+  "tags": [],
+  "body": [
+   "Komisaris Utama PT Pertamina, Mochamad Iriawan yang akrab disapa Iwan Bule, menegaskan bahwa pelaporan Direktur Utama Pertamina Hulu Energi (PHE) ke Polda Metro Jaya bukan keputusan pribadinya. Ia menyebut langkah hukum itu merupakan hasil mufakat seluruh Dewan Komisaris, bukan kehendak satu orang komisaris saja.",
+   "Direktur Utama PHE, Sunaryanto, telah ditetapkan sebagai tersangka dan ditahan sejak Kamis, 3 Desember 2026, dalam perkara dugaan transmisi dokumen elektronik tanpa hak sesuai Undang-Undang Informasi dan Transaksi Elektronik. Iwan Bule mengatakan Dewan Komisaris sebenarnya sudah memberi peringatan kepada Sunaryanto lebih dulu, namun akhirnya memutuskan melapor ke polisi karena menilai perbuatan tersebut sudah masuk ranah pidana.",
+   "Menurut Iwan Bule, keputusan ini diambil untuk menjaga kerahasiaan informasi strategis perusahaan sekaligus menegakkan prinsip tata kelola perusahaan yang baik. Ia juga menyebut langkah tersebut sebagai bagian dari fungsi pengawasan Dewan Komisaris terhadap pengelolaan Pertamina beserta anak-anak usahanya."
+  ],
+  "fotoAdegan": "",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/09/6b191e6ae4eee-komisaris-utama-pt-pertamina-persero-mochamad-iriawan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan sekadar satu direktur yang ditahan, melainkan cara Pertamina menanganinya: Dewan Komisaris memilih jalur pidana lewat Polda Metro Jaya setelah peringatan internal tidak mempan, dan membungkusnya sebagai urusan tata kelola, bukan konflik pribadi. Yang kena dampak langsung adalah manajemen Pertamina Hulu Energi, anak usaha yang mengurus kegiatan hulu minyak dan gas Pertamina, sementara secara tidak langsung ini juga sinyal ke pejabat anak usaha lain soal batas penanganan dokumen internal. Arahnya terlihat menuju pengawasan yang lebih ketat dari kantor pusat Pertamina terhadap anak-anak usahanya terkait kerahasiaan data, bukan kasus tunggal yang berdiri sendiri. Yang akan memastikan apakah ini benar pola baru atau cuma kasus Sunaryanto adalah perkembangan proses hukumnya di persidangan nanti, serta apakah ada langkah serupa menyasar pejabat anak usaha Pertamina lainnya.",
+  "imageV": "mxiqtm4w"
+ },
+ {
+  "slug": "taspen-integrasikan-simgaji-dengan-sipd-ri",
+  "category": "BUMN",
+  "title": "TASPEN [Integrasikan] SIMGAJI dengan SIPD-RI",
+  "deck": "TASPEN menyambungkan aplikasi gaji ASN, SIMGAJI Web, dengan sistem keuangan daerah SIPD-RI milik Kemendagri untuk mempercepat rekonsiliasi gaji dan iuran pegawai negeri.",
+  "image": "assets/img/taspen-integrasikan-simgaji-dengan-sipd-ri.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:28:07+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483142-dorong-akurasi-data-gaji-asn-taspen-integrasikan-simgaji-web-dengan-sipd-ri",
+  "tags": [
+   "TASPEN",
+   "SIMGAJI",
+   "SIPD-RI",
+   "ASN"
+  ],
+  "body": [
+   "PT TASPEN (Persero) resmi mengintegrasikan aplikasi SIMGAJI Web dengan Sistem Informasi Pemerintahan Daerah (SIPD-RI) milik Kementerian Dalam Negeri. Langkah ini diluncurkan di Palembang pada Kamis, 10 Desember 2026, dengan tujuan memperkuat akurasi data gaji aparatur sipil negara (ASN) di seluruh daerah. Acara ini penting karena menyangkut cara pemerintah daerah mengelola dan melaporkan gaji pegawainya, yang selama ini masih melibatkan proses manual antar sistem.",
+   "Peluncuran dihadiri jajaran direksi TASPEN, yakni Direktur Utama Rony Hanityo Aprianto, Direktur Operasional Tribuna Phitera Djaja, dan Direktur Keuangan Elmamber Sinaga, bersama Direktur Jenderal Bina Keuangan Daerah Kemendagri Agus Fatoni, Sekretaris Daerah Sumatera Selatan Edward Candra, Direktur Utama Asuransi Jiwa Taspen R. Bayu Irawan, serta gubernur, bupati, dan wali kota dari berbagai daerah. Integrasi ini merupakan tindak lanjut dari nota kesepahaman TASPEN dan Kemendagri bernomor 100.4.7.1/6789/SJ dan MOU-10 DIR/2024 yang diteken 23 Desember 2024, serta hasil uji coba interkoneksi yang dimulai 22 September 2026.",
+   "Lingkup kerja sama mencakup penyediaan, pertukaran, dan pemanfaatan data ASN antara SIMGAJI Web dan SIPD-RI, termasuk untuk pelaporan gaji ASN daerah dan rekonsiliasi antara data gaji dengan data realisasi gaji. Dengan penyelarasan kode Satuan Kerja Perangkat Daerah (SKPD), kedua sistem bisa saling bertukar data secara langsung tanpa proses unduh dan unggah berkas secara manual. Sistem ini juga dirancang mempercepat penghitungan, penyetoran, pencatatan, pemantauan, dan rekonsiliasi iuran, termasuk Perhitungan Pihak Ketiga (PFK), serta mempermudah penelusuran dokumen dari kedua aplikasi.",
+   "Corporate Secretary TASPEN, Henra, menyatakan integrasi ini bertujuan meningkatkan efisiensi administrasi sekaligus memperkuat sinergi antara TASPEN dan Kemendagri dalam pengelolaan kepegawaian dan pembayaran gaji ASN."
+  ],
+  "fotoAdegan": "Government office employees typing at computers from a side angle inside a regional administration office, soft natural light.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1ba57027457-taspen-dorong-penggunaan-simgaji_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Perubahan intinya adalah penyambungan otomatis antara aplikasi gaji TASPEN dengan sistem keuangan daerah milik Kemendagri, sehingga data gaji pegawai negeri tidak perlu lagi diunduh lalu diunggah ulang secara manual antar dua sistem. Caranya memakai pencocokan kode antar satuan kerja daerah, semacam kode identitas dinas-dinas di pemerintah daerah, agar data yang dikirim dari satu sistem langsung terbaca di sistem lain. Yang terdampak adalah pemerintah daerah di seluruh Indonesia yang hadir dalam peluncuran ini, ASN sebagai penerima gaji yang datanya makin akurat, dan TASPEN sendiri yang mengelola iuran pensiun serta potongan gaji untuk pihak ketiga seperti pajak dan asuransi. Karena kerjasama ini baru diresmikan setelah uji coba sejak September dan langsung dihadiri kepala daerah se-Indonesia, arahnya tampak menuju penerapan serupa secara nasional, bukan sekadar proyek di satu daerah. Yang akan memastikan arah itu adalah apakah daerah-daerah lain benar-benar mengaktifkan sistem ini dalam laporan rekonsiliasi gaji ASN pada periode berikutnya.",
+  "imageV": "mxiqtml7"
+ },
+ {
+  "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
+  "category": "BUMN",
+  "title": "Program Lansia PNM Raih [Anugerah] CSR 2026",
+  "deck": "PNM Lansiapreneur, program budidaya ayam petelur dan ikan nila untuk lansia di panti wreda, meraih penghargaan IDX Channel Anugerah CSR 2026 kategori Social Development Initiatives.",
+  "image": "assets/img/program-lansia-pnm-raih-anugerah-csr-2026.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T13:18:36+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483135-pnm-lansiapreneur-raih-anugerah-csr-2026-dorong-lansia-tetap-produktif",
+  "tags": [
+   "PNM",
+   "Lansiapreneur",
+   "CSR",
+   "lansia"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) meraih penghargaan kategori Social Development Initiatives dalam ajang IDX Channel Anugerah CSR 2026. Penghargaan ini diberikan untuk program PNM Lansiapreneur, yang mengajak lanjut usia di panti wreda tetap beraktivitas lewat budidaya ayam petelur dan ikan nila. Malam penganugerahan berlangsung di MNC Concert Hall, iNews Tower, Jakarta, pada Kamis, 10 Desember 2026.",
+   "Program ini hadir di tengah data terbaru Badan Pusat Statistik. Survei Penduduk Antar Sensus 2025 yang dirilis 5 Mei 2026 mencatat proporsi penduduk lanjut usia Indonesia sudah mencapai 11,97 persen dari total populasi. Angka itu menandakan Indonesia memasuki fase populasi menua, yakni kondisi ketika jumlah penduduk usia 60 tahun ke atas terus bertambah dibanding kelompok usia lain, sehingga kebutuhan akan program yang menjaga kemandirian ekonomi dan kualitas hidup lansia makin mendesak.",
+   "Dalam pelaksanaannya, PNM menyediakan sarana budidaya serta memastikan pasokan pakan ternak dan ikan disalurkan secara berkala. Para lansia juga mendapat pendampingan teknis, dan PNM menyiapkan kerja sama dengan off-taker, yakni pihak yang siap membeli hasil panen, agar telur dan ikan yang dihasilkan tidak menumpuk tanpa pembeli. Kegiatan dirancang menyesuaikan kemampuan fisik penghuni panti supaya menjadi rutinitas ringan, bukan pekerjaan yang membebani.",
+   "Di luar sisi ekonomi, program ini membawa manfaat sosial bagi penghuni panti wreda. Kegiatan merawat ayam dan ikan menciptakan rutinitas baru, mendorong interaksi antarpenghuni, dan hasilnya bisa dinikmati bersama."
+  ],
+  "fotoAdegan": "Elderly residents tending a small backyard chicken coop and fish pond together in a quiet nursing home courtyard",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1b947533d7b-pnm-lansiapreneur-raih-anugerah-csr-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru pada level satu program CSR, yakni PNM memberi penghuni panti wreda sarana ternak ayam petelur dan ikan nila, lengkap dengan pasokan pakan, pendampingan teknis, dan pembeli hasil panen lewat skema off-taker. Pihak yang kena dampak langsung jelas, yakni lansia penghuni panti wreda yang menjadi peserta program dan PNM sendiri sebagai BUMN pelaksana CSR. Yang belum tergambar dari berita ini adalah skala programnya, berapa panti wreda dan berapa lansia yang sudah ikut, serta berapa besar nilai bantuan atau hasil penjualan yang diperoleh. Tanpa angka skala itu, belum bisa dibaca apakah Lansiapreneur akan direplikasi lebih luas seiring data BPS yang menunjukkan populasi lansia Indonesia sudah 11,97 persen, atau sekadar jadi program percontohan di segelintir lokasi. Yang perlu dipantau adalah apakah PNM merilis data jumlah panti dan peserta program ini di laporan CSR atau laporan tahunan berikutnya.",
+  "imageV": "mxiqtmzs"
+ },
+ {
   "slug": "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
   "category": "Aksi Korporasi",
   "title": "Buyback SCPI Rp100.000: [Premium] 3x Harga Pasar, FPKS 14 Desember",
@@ -57,6 +132,33 @@ var ARTICLES = [
    }
   ],
   "diperbarui": "2026-12-11T13:02:04"
+ },
+ {
+  "slug": "bank-bjb-raih-penghargaan-jawa-pos-innovation-award",
+  "category": "Perbankan",
+  "title": "bank bjb Raih [Penghargaan] Jawa Pos Innovation Award",
+  "deck": "bank bjb meraih penghargaan Inovasi Pembiayaan Cerdas Sektor Publik di ajang 77th Jawa Pos Innovation Award atas pengembangan layanan pembiayaan untuk pemerintah daerah.",
+  "image": "assets/img/bank-bjb-raih-penghargaan-jawa-pos-innovation-award.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T12:51:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483132-bank-bjb-raih-77th-jawa-pos-innovation-award-melalui-inovasi-pembiayaan-cerdas-sektor-publik",
+  "tags": [
+   "bank bjb",
+   "Jawa Pos",
+   "perbankan",
+   "pembiayaan sektor publik"
+  ],
+  "body": [
+   "bank bjb menerima penghargaan dalam kategori Inovasi Pembiayaan Cerdas Sektor Publik pada ajang 77th Jawa Pos Innovation & Over 100 Years Brand Award. Penghargaan ini diberikan atas pengembangan layanan dan solusi pembiayaan yang dinilai mampu menyesuaikan diri dengan kebutuhan sektor publik, termasuk pemerintah daerah.",
+   "Penghargaan diterima oleh Pemimpin Divisi Corporate Secretary bank bjb, Irwan Riswandi, yang diserahkan langsung oleh Direktur Utama PT Jawa Pos Koran dan CEO Jawa Pos Media, Leak Kustiyo, bersama Pemimpin Redaksi Jawa Pos Koran, Eko Priyono. Acara berlangsung di Jakarta pada Kamis, 10 Desember 2026, dan turut dihadiri Menteri Perindustrian Muhammad Sarmuji serta Gubernur Jawa Timur Emil Elistianto Dardak.",
+   "Dalam keterangan resminya, bank bjb menyebut penghargaan ini mencerminkan pentingnya solusi keuangan yang sesuai dengan karakteristik sektor publik, mulai dari dukungan pembangunan daerah, pengelolaan keuangan, hingga hubungan antara lembaga keuangan dengan ekosistem pemerintahan.",
+   "bank bjb menyatakan pengembangan pembiayaan untuk sektor publik perlu memperhatikan kebutuhan pemerintah daerah dan pemangku kepentingan terkait, agar layanan yang dihadirkan responsif terhadap dinamika ekonomi di daerah. Perbankan, menurut bjb, diharapkan bisa menjadi mitra pemerintah daerah dan pelaku usaha dalam mengoptimalkan potensi ekonomi setempat."
+  ],
+  "fotoAdegan": "Bank officer reviewing documents with a local government employee at a teller counter in a modest regional branch, daytime",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/11/6b1b8e73c2aa8-bank-bjb-raih-77th-jawa-pos-innovation-award-melalui-inovasi-pembiayaan-cerdas-sektor-publik_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret dari berita ini baru sebatas pengakuan industri, bukan perubahan produk atau kebijakan: bank bjb diganjar penghargaan untuk kategori pembiayaan sektor publik, tanpa disertai angka realisasi pembiayaan, target bisnis, atau produk baru yang diluncurkan. Pihak yang relevan jelas bank bjb sendiri dan pemerintah daerah yang menjadi mitra pembiayaannya, tapi berita ini tidak menjelaskan skema atau nilai pembiayaan yang membuat bank bjb dianggap unggul di segmen ini. Karena itu belum bisa dibaca apakah penghargaan ini akan diikuti perluasan konkret bisnis pembiayaan sektor publik bank bjb atau sekadar pengakuan seremonial. Yang perlu dipantau adalah laporan kinerja keuangan bank bjb periode berikutnya, terutama porsi pembiayaan ke pemerintah daerah, untuk melihat apakah klaim keunggulan ini tercermin dalam pertumbuhan segmen tersebut.",
+  "imageV": "mxiqtnkl"
  },
  {
   "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",

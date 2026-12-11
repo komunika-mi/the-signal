@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kredit-bni-soho-diperpanjang-plafon-jaminan-tender-rp600-m",
+  "category": "Aksi Korporasi",
+  "title": "Kredit BNI-SOHO [Diperpanjang], Plafon Jaminan Tender Rp600 M",
+  "deck": "BNI menyetujui perpanjangan dua fasilitas kredit untuk SOHO, Soho Industri Pharmasi, dan Parit Padang Global, dengan plafon jaminan tender hingga Rp600 miliar.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOHO",
+   "kredit bank",
+   "BNI",
+   "transaksi material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SOHO_E019_80f5c082-14f6-43e5-8508-0175b23d15dc-20261211211626.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "medc-teken-fasilitas-pinjaman-dbs-us-300-juta-tenor-5-tahun",
+  "category": "Aksi Korporasi",
+  "title": "MEDC Teken Fasilitas Pinjaman DBS US$300 Juta, [Tenor] 5 Tahun",
+  "deck": "Medco Energi menandatangani perjanjian fasilitas perbankan dengan Bank DBS Indonesia senilai maksimum US$300 juta pada 9 Desember 2026, bertenor lima tahun.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDC",
+   "Medco Energi",
+   "pinjaman bank",
+   "DBS Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MEDC_E019_c9cac683-8c45-490b-a597-ee98bd82ea24-20261211203837.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026",
   "category": "Makroekonomi",
   "title": "Ekonomi RI Tumbuh [5,47] Persen di Kuartal III 2026",
@@ -23,6 +55,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "public-expose-wsbp-ekuitas-negatif-rp2-37-triliun-per-september",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose WSBP: [Ekuitas Negatif] Rp2,37 Triliun per September",
+  "deck": "Materi public expose WSBP menunjukkan defisiensi modal melebar ke Rp2,37 triliun pada September 2026, sementara pendapatan turun 7,7 persen dari tahun sebelumnya.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSBP",
+   "Waskita Beton Precast",
+   "Public Expose",
+   "Ekuitas Negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WSBP_E003_b125f4cc-f7d4-4a47-9d62-1d6ad3b5de09-20261211202626.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
   "category": "Perbankan",
   "title": "Bank BJB Raih [Penghargaan] Kontribusi Dividen Daerah",
@@ -38,6 +86,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483204-perkuat-kontribusi-terhadap-pendapatan-daerah-bank-bjb-raih-apresiasi-star-cf"
+ },
+ {
+  "slug": "public-expose-asjt-2026-rugi-rp3-93-miliar-per-oktober",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ASJT 2026: [Rugi] Rp3,93 Miliar per Oktober",
+  "deck": "Materi Public Expose ASJT per Oktober 2026 menunjukkan laba sebelum pajak berbalik jadi rugi Rp3,93 miliar, turun 155,13% dari untung Rp7,13 miliar setahun sebelumnya.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASJT",
+   "Public Expose",
+   "Asuransi Jasa Tania",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASJT_E003_bcc2a3f4-d7f0-448f-aab5-4dd1dce3067c-20261211192533.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sanf-pefindo-pertahankan-rating-perusahaan-dan-obligasi-idaa",
+  "category": "Aksi Korporasi",
+  "title": "SANF: PEFINDO Pertahankan Rating Perusahaan dan Obligasi [idAA+]",
+  "deck": "PEFINDO menegaskan peringkat idAA+ outlook stabil untuk SANF dan enam seri obligasinya, berlaku 9 Desember 2026 hingga 1 Desember 2027, tanpa perubahan dari tahun lalu.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SANF",
+   "PEFINDO",
+   "peringkat obligasi",
+   "multifinance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SANF_E030_46f18da9-f2a6-407a-806a-e1861e643133-20261211190947.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
@@ -140,6 +220,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "pani-kebakaran-dekat-pik2-bukan-wilayah-operasional-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "PANI: Kebakaran Dekat PIK2 Bukan Wilayah Operasional [Klarifikasi]",
+  "deck": "PANI menegaskan lokasi kebakaran 9 Desember dekat PIK2 bukan bagian kawasan pengembangan atau bisnisnya, dan tidak ada dampak material.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PANI",
+   "kebakaran",
+   "PIK2",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PANI_E023A_d0cab123-431a-47dd-9722-9721a726fedb-20261211172207.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "almi-ke-bursa-utang-ke-maspion-us-20-19-juta-rasio-lancar-0-37x",
   "category": "Aksi Korporasi",
   "title": "ALMI ke Bursa: [Utang] ke Maspion US$20,19 Juta, Rasio Lancar 0,37x",
@@ -202,6 +298,54 @@ var ARTICLES = [
    "Utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PSAB_E003_72062dda-8f19-4571-882f-9c4c4f9b9561-20261211170939.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-nckl-rp29-35-efektif-21-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen NCKL Rp29,35, Efektif 21 Des",
+  "deck": "Maybank Sekuritas menyesuaikan harga pelaksanaan dan rasio konversi waran NCKLZPCG7A dan NCKLZPCN7A imbas dividen interim NCKL Rp29,35, efektif 21 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "NCKL",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ZP_E019_c16e8816-edc7-4c6f-ae12-5b995b34ce66-20261211170715.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "buyback-aces-rp200-miliar-berlangsung-14-des-12-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback ACES Rp200 Miliar, [Berlangsung] 14 Des-12 Maret 2027",
+  "deck": "ACES merencanakan buyback saham senilai maksimal Rp200 miliar atau hingga 514 juta lembar (3 persen modal), berlangsung 14 Desember 2026 sampai 12 Maret 2027.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ACES",
+   "buyback",
+   "pasar modal",
+   "Aspirasi Hidup Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad-20261211164617.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "byan-ganti-direktur-utama-ary-bastari-gantikan-low-tuck-kwong",
+  "category": "Aksi Korporasi",
+  "title": "BYAN Ganti Direktur Utama: [Ary Bastari] Gantikan Low Tuck Kwong",
+  "deck": "RUPSLB BYAN 23 November 2026 merombak hampir seluruh direksi dan komisaris, Ary Bastari jadi Direktur Utama baru menggantikan pendiri Dato' Dr. Low Tuck Kwong.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "Perubahan Direksi",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BYAN_E036_2d2b6128-a2df-43c0-a6e1-fb6eb2b78aa9-20261211164331.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -3482,15 +3626,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
   "category": "Aksi Korporasi",
-  "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
-  "deck": "Materi public expose POLY 10 Desember 2026 mengungkap tujuh gugatan PKPU dan satu permohonan pailit yang ditolak pengadilan, serta opini auditor tak memberikan pendapat atas laporan keuangan 2025.",
+  "title": "Public Expose POLY 10 Desember: [Disclaimer] karena Ekuitas Negatif",
+  "deck": "Hasil Public Expose POLY ungkap opini disclaimer dipicu defisiensi modal: liabilitas jangka pendek lampaui aset lancar, tanpa dukungan dana pemegang saham pengendali untuk 2026.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "POLY",
+   "Asia Pacific Fibers",
    "Public Expose",
-   "PKPU",
-   "Asia Pacific Fibers"
+   "PKPU"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_POLY_E003_26c63fa4-2151-4bfe-bbb6-2b469856ff66-20261207222306.pdf",
   "sourceLabel": "IDX"
@@ -5140,15 +5284,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ARKO: [Laba Bersih] 9M26 Naik 18,7% ke Rp56,6 Miliar",
-  "deck": "Materi public expose tahunan Arkora Hydro memuat laba bersih 9M26 naik 18,7% menjadi Rp56,6 miliar meski pendapatan turun tipis akibat El Nino, serta progres proyek Tomoni dan Pongbembe.",
+  "title": "Public Expose ARKO: Pipeline [Hydropower] 300 MW Tunggu PLN",
+  "deck": "Public expose ARKO 9 Desember mengungkap pipeline hydropower baru sekitar 300 MW yang menunggu proses pengadaan PLN, selain faktor pendorong produksi listrik 2027.",
   "date": "4 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ARKO",
-   "Arkora Hydro",
-   "public expose",
-   "energi terbarukan"
+   "Public Expose",
+   "Pipeline Hydropower",
+   "PLTS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ARKO_E003_08f5537d-743b-4a4e-82ba-0db294dbc3f7-20261204185524.pdf",
   "sourceLabel": "IDX"
@@ -6363,151 +6507,6 @@ var ARTICLES = [
    "Golden Eagle Energy"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMMT_E019_6ea67e1d-2e71-4506-82b5-760b644860b8-20261203172031.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih",
-  "category": "Energi",
-  "title": "Pertamina Salurkan [431 Ribu] Tabung LPG ke Koperasi Merah Putih",
-  "deck": "Pertamina Patra Niaga menyalurkan sekitar 431.375 tabung LPG 3 Kg ke 5.611 Koperasi Desa/Kelurahan Merah Putih hingga 1 Desember 2026, lewat 1.461 agen penyalur.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/pertamina-salurkan-431-ribu-tabung-lpg-ke-koperasi-merah-putih.jpg",
-  "imageV": "mx7jp42j",
-  "tags": [
-   "Pertamina",
-   "LPG 3 Kg",
-   "Koperasi Merah Putih",
-   "KDKMP"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481767-pertamina-salurkan-431-ribu-tabung-lpg-3-kg-ke-5611-koperasi-merah-putih"
- },
- {
-  "slug": "dividen-interim-unvr-rp60-per-saham-cair-29-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim UNVR Rp60 per Saham, [Cair] 29 Desember",
-  "deck": "Direksi dan Komisaris Unilever Indonesia menyetujui dividen interim Rp2,28 triliun atau Rp60 per saham, cum dividen mulai 11 Desember, dibayar 29 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNVR",
-   "dividen interim",
-   "Unilever Indonesia",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNVR_E007_03684fd8-2b39-4956-8726-0d3a2c2884f0-20261203171541.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-yupi-8-desember-laba-rp449-16-miliar-per-september-2026",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose YUPI 8 Desember: Manajemen Tegaskan [HSC] Bukan Sanksi",
-  "deck": "YUPI gelar Public Expose Tahunan 8 Desember dengan 13 peserta; manajemen tegaskan status HSC bukan pelanggaran dan belum beri proyeksi kinerja 2027.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "YUPI",
-   "Public Expose",
-   "HSC",
-   "Laba"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_YUPI_E003_86bd92b6-20df-40ca-b4ba-fee686589db2-20261203170951.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "digi-q3-2026-rugi-susut-ke-rp730-juta-ekuitas-tetap-negatif",
-  "category": "Aksi Korporasi",
-  "title": "DIGI Q3 2026: [Rugi] Susut ke Rp730 Juta, Ekuitas Tetap Negatif",
-  "deck": "Rugi bersih DIGI menyusut 73,9 persen menjadi Rp730 juta pada kuartal III 2026, tetapi ekuitas perseroan makin negatif dan kas anjlok 86 persen.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DIGI",
-   "laporan keuangan",
-   "ekuitas negatif",
-   "kelangsungan usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-131924c4-573e-46c5-a4ed-dd4dd4124381-1/FinancialStatement-2026-III-DIGI.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemenko-rancang-aturan-investasi-kpbpb-karimun-target-2027",
-  "category": "Industri",
-  "title": "Kemenko Rancang Aturan Investasi KPBPB Karimun, Target [2027]",
-  "deck": "Pemerintah membahas rancangan aturan rinci pembangunan KPBPB Karimun yang ditargetkan jadi acuan izin investasi pada 2027, terintegrasi dengan sistem perizinan online dan tata ruang digital.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
-  "tags": [
-   "KPBPB Karimun",
-   "investasi",
-   "Kepulauan Riau",
-   "Kemenko Perekonomian"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7276/perkuat-pengembangan-kawasan-kemenko-perekonomian-bahas-rencana-pembangunan-kpbpb-karimun",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ri-baru-penuhi-40-syarat-aturan-lobi-jelang-aksesi-oecd-2028",
-  "category": "Makroekonomi",
-  "title": "RI Baru Penuhi [40%] Syarat Aturan Lobi Jelang Aksesi OECD 2028",
-  "deck": "Indonesia menargetkan jadi anggota penuh OECD pada 2028, tapi baru memenuhi 40 persen syarat aturan lobi dan 11 persen penerapannya menurut Kemenko Perekonomian.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/bongkar-muat-truk.jpg",
-  "tags": [
-   "OECD",
-   "regulasi lobi",
-   "reformasi struktural",
-   "antikorupsi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7277/bangun-ekosistem-integritas-menuju-aksesi-oecd-sesmenko-susiwijono-tekankan-pengaturan-lobi-yang-transparan",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ri-pacu-aksesi-oecd-komite-konsumen-berkunjung-desember",
-  "category": "Global",
-  "title": "RI Pacu [Aksesi] OECD, Komite Konsumen Berkunjung Desember",
-  "deck": "Wamendag bertemu pejabat OECD di Paris membahas proses aksesi Indonesia; tim Komite Kebijakan Konsumen OECD dijadwalkan ke Indonesia pada 8-10 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "OECD",
-   "aksesi OECD",
-   "Kementerian Perdagangan",
-   "perlindungan konsumen"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-daya-saing-indonesia-akselerasi-proses-aksesi-oecd",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "bi-ubah-limbah-uang-rusak-jadi-listrik-untuk-30-624-rumah",
-  "category": "Moneter",
-  "title": "BI Ubah Limbah Uang Rusak Jadi Listrik untuk [30.624] Rumah",
-  "deck": "Bank Indonesia mengolah limbah uang rusak menjadi listrik bersama PLN, dengan hasil yang disebut cukup memasok sekitar 30.624 rumah tangga di lima pembangkit.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/brankas-uang-sentral.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "Limbah Uang",
-   "PLN",
-   "Energi Terbarukan"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826326.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "brna-jawab-uma-bursa-lonjakan-22-77-tanpa-info-material",
-  "category": "Aksi Korporasi",
-  "title": "BRNA Jawab [UMA] Bursa: Lonjakan 22,77% Tanpa Info Material",
-  "deck": "Harga BRNA melompat Rp115 ke Rp620 pada 1 Desember dengan volume melonjak. Perseroan menyatakan tak ada informasi material yang memicunya.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRNA",
-   "Berlina Tbk",
-   "UMA",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BRNA_E023A_07990106-4d5e-4ff7-abec-a7eca474604d-20261203170011.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kredit-bni-soho-diperpanjang-plafon-jaminan-tender-rp600-m",
+  "category": "Aksi Korporasi",
+  "title": "Kredit BNI-SOHO [Diperpanjang], Plafon Jaminan Tender Rp600 M",
+  "deck": "BNI menyetujui perpanjangan dua fasilitas kredit untuk SOHO, Soho Industri Pharmasi, dan Parit Padang Global, dengan plafon jaminan tender hingga Rp600 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T21:16:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SOHO_E019_80f5c082-14f6-43e5-8508-0175b23d15dc-20261211211626.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOHO",
+  "tags": [
+   "SOHO",
+   "kredit bank",
+   "BNI",
+   "transaksi material"
+  ],
+  "body": [
+   "PT Soho Global Health Tbk (SOHO) bersama dua anak usahanya, PT Soho Industri Pharmasi dan PT Parit Padang Global, menandatangani perpanjangan dua perjanjian kredit dengan PT Bank Negara Indonesia Tbk (BNI) pada 11 Desember 2026 di Jakarta. Dokumen yang diteken adalah Persetujuan Perubahan Kedua terhadap Perjanjian Kredit Modal Kerja Nomor (2) 31 dan Persetujuan Perubahan Kedua terhadap Perjanjian Fasilitas Kredit Tidak Langsung Nomor (2) 32. Ketiga perusahaan berstatus sebagai peminjam (Para Peminjam) dalam perjanjian ini.",
+   "Perpanjangan ini mencakup dua jenis fasilitas. Pertama, kredit modal kerja untuk tambahan modal kerja usaha serta fasilitas Letter of Credit (L/C) dan SKBDN. Kedua, fasilitas kredit tidak langsung untuk kebutuhan jaminan tender, uang muka, pembelian, pelaksanaan pekerjaan, pemeliharaan, serta garansi bank atau SBLC lain atas kontrak, surat perintah kerja, purchase order, atau invoice yang disetujui BNI. Untuk fasilitas kredit tidak langsung ini, plafon maksimumnya ditetapkan Rp600 miliar. Perseroan dan anak usahanya bisa menarik sebagian atau seluruh fasilitas ini cukup dengan mengajukan surat permohonan ke BNI, tanpa perlu negosiasi ulang perjanjian.",
+   "Dalam keterbukaan informasi ke Otoritas Jasa Keuangan, SOHO menyatakan transaksi ini tergolong Transaksi Material berdasarkan POJK 17/2020 karena nilainya berada di kisaran 20 persen sampai 50 persen dari ekuitas Perseroan. Karena sifatnya perpanjangan fasilitas pinjaman langsung dari bank, transaksi ini dikecualikan dari kewajiban memakai jasa penilai independen dan tidak memerlukan persetujuan Rapat Umum Pemegang Saham. Perseroan tetap wajib melaporkan hasil pelaksanaan transaksi ini dalam Laporan Tahunan mendatang."
+  ],
+  "fotoAdegan": "Workers loading boxed pharmaceutical products onto a delivery truck at a warehouse loading dock, overcast daylight",
+  "takeaway": "Netral bagi SOHO, karena ini perpanjangan fasilitas kredit yang sudah berjalan dengan bank yang sama, bukan penambahan utang baru atau tanda adanya tekanan keuangan. Yang tersentuh adalah pos utang dan arus kas Perseroan, tapi dampaknya baru terasa kalau fasilitas ini benar-benar ditarik: fasilitas kredit tidak langsung seperti jaminan tender atau garansi bank umumnya baru membebani kas kalau klaimnya cair, sementara kredit modal kerja menambah beban bunga hanya sebesar yang benar-benar dipakai. Nilainya memang besar, setara 20 sampai 50 persen ekuitas Perseroan, sehingga aturan OJK mewajibkan pengumuman seperti ini meski tidak perlu persetujuan pemegang saham. Yang perlu dipantau pemegang saham adalah Laporan Tahunan Perseroan mendatang, yang akan mengungkap berapa dari plafon Rp600 miliar itu yang benar-benar terpakai dan untuk kebutuhan apa.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Transaksi Penandatanganan Persetujuan Perubahan Perjanjian Fasilitas Kredit Tidak Langsung Nomor (2) 32 dan Persetujuan Perubahan Perjanjian Kredit Modal Kerja No"
+ },
+ {
+  "slug": "medc-teken-fasilitas-pinjaman-dbs-us-300-juta-tenor-5-tahun",
+  "category": "Aksi Korporasi",
+  "title": "MEDC Teken Fasilitas Pinjaman DBS US$300 Juta, [Tenor] 5 Tahun",
+  "deck": "Medco Energi menandatangani perjanjian fasilitas perbankan dengan Bank DBS Indonesia senilai maksimum US$300 juta pada 9 Desember 2026, bertenor lima tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T20:38:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MEDC_E019_c9cac683-8c45-490b-a597-ee98bd82ea24-20261211203837.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEDC",
+  "tags": [
+   "MEDC",
+   "Medco Energi",
+   "pinjaman bank",
+   "DBS Indonesia"
+  ],
+  "body": [
+   "PT Medco Energi Internasional Tbk (MEDC) menandatangani Perjanjian Fasilitas Perbankan dengan PT Bank DBS Indonesia pada 9 Desember 2026. Nilai pokok pinjaman yang disepakati maksimum US$300 juta. Keterbukaan informasi ini disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 11 Desember 2026, ditandatangani oleh Siendy K. Wisandana selaku Corporate Secretary Medco.",
+   "Dalam dokumen yang sama, Medco menjelaskan bahwa dana dari fasilitas ini akan dipakai untuk keperluan korporasi secara umum, yang mencakup empat hal: pembiayaan ulang atas utang yang sudah ada, pembayaran biaya dan ongkos yang timbul dari transaksi ini, pembiayaan belanja modal termasuk akuisisi dan investasi, serta keperluan korporasi umum lainnya. Jangka waktu pinjaman ditetapkan 60 bulan atau lima tahun, dihitung sejak tanggal penandatanganan perjanjian.",
+   "Medco mengklasifikasikan laporan ini sebagai jenis informasi material berupa kejadian yang akan menambah kewajiban keuangan secara konsolidasi, namun perusahaan menyatakan tidak ada dampak khusus terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya selain pemenuhan kewajiban keterbukaan informasi sesuai POJK No. 31/2015."
+  ],
+  "fotoAdegan": "Offshore oil and gas platform rig standing in calm sea waters under a hazy morning sky, support vessel nearby",
+  "takeaway": "Laporan ini netral bagi Medco, karena fasilitas pinjaman baru ini punya dua sisi yang saling mengimbangi: sebagian dananya dipakai membiayai ulang utang lama, yang sifatnya menukar utang dengan utang baru tanpa menambah beban riil, sementara sisanya dialokasikan untuk belanja modal dan akuisisi yang bisa mendukung pertumbuhan bisnis ke depan. Pos yang langsung tersentuh adalah utang perusahaan, atau yang disebut kewajiban keuangan konsolidasi dalam dokumen ini, karena pinjaman sampai US$300 juta ini akan tercatat sebagai tambahan utang di laporan keuangan Medco meski belum tentu ditarik penuh, dan makin besar utang biasanya makin besar pula beban bunga tahunan yang pada akhirnya mengurangi laba bersih. Yang perlu dipantau selanjutnya adalah berapa porsi dari pagu US$300 juta itu yang benar-benar ditarik dan untuk keperluan apa, sebab dokumen ini belum merinci pembagian antara pembiayaan ulang utang lama dan belanja modal baru, serta berapa suku bunganya karena itu yang akan menentukan besaran beban yang ditanggung Medco selama lima tahun mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perjanjian Fasilitas Perbankan dengan PT Bank DBS Indonesia pada tanggal 9 Desember 2026"
+ },
+ {
   "slug": "ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026",
   "category": "Makroekonomi",
   "title": "Ekonomi RI Tumbuh [5,47] Persen di Kuartal III 2026",
@@ -31,6 +85,34 @@ var ARTICLES = [
   "imageV": "mxj1cwr7"
  },
  {
+  "slug": "public-expose-wsbp-ekuitas-negatif-rp2-37-triliun-per-september",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose WSBP: [Ekuitas Negatif] Rp2,37 Triliun per September",
+  "deck": "Materi public expose WSBP menunjukkan defisiensi modal melebar ke Rp2,37 triliun pada September 2026, sementara pendapatan turun 7,7 persen dari tahun sebelumnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T20:26:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WSBP_E003_b125f4cc-f7d4-4a47-9d62-1d6ad3b5de09-20261211202626.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSBP",
+  "tags": [
+   "WSBP",
+   "Waskita Beton Precast",
+   "Public Expose",
+   "Ekuitas Negatif"
+  ],
+  "body": [
+   "PT Waskita Beton Precast Tbk (WSBP) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, memenuhi kewajiban paparan publik tahunan sesuai Peraturan BEI No. I-E. Penyampaian ini merujuk pada rencana pelaksanaan public expose yang sebelumnya diumumkan perusahaan melalui surat tertanggal 3 Desember 2026, dengan materi dipaparkan oleh Kepala Divisi Corporate Secretary Fandy Dewanto.",
+   "Dari sisi operasional, nilai kontrak baru WSBP per November 2026 tercatat Rp1,30 triliun, dengan 72,92 persen berasal dari pelanggan eksternal yaitu BUMN, pemerintah, dan swasta. Pendapatan usaha hingga September 2026 (9M26) sebesar Rp1,08 triliun, turun 7,7 persen dibanding Rp1,17 triliun pada periode yang sama tahun lalu. Segmen precast menyumbang porsi terbesar pendapatan sebesar Rp419 miliar, diikuti jasa konstruksi Rp389 miliar, readymix dan quarry Rp260 miliar, serta sewa alat berat Rp9 miliar. Laba kotor perusahaan tercatat Rp129,83 miliar dengan margin 12,05 persen, sementara kerugian EBITDA menyusut dari minus Rp234 miliar menjadi minus Rp221 miliar, didukung penurunan beban umum dan administrasi sebesar 13,05 persen secara tahunan.",
+   "Dari sisi posisi keuangan, total aset WSBP per September 2026 tercatat Rp2,88 triliun, menyusut dari Rp3,13 triliun pada September 2025. Sementara itu total liabilitas naik menjadi Rp5,25 triliun dari Rp4,93 triliun, dengan utang berbunga (interest bearing debt) sebesar Rp2,81 triliun. Akibatnya, total ekuitas perusahaan berada pada posisi defisiensi modal sebesar minus Rp2,37 triliun, melebar dari minus Rp1,80 triliun pada September 2025 dan terus memburuk sejak minus Rp0,66 triliun pada akhir 2023."
+  ],
+  "fotoAdegan": "Workers inspecting large precast concrete girders stacked at an outdoor factory yard, overcast morning light in Indonesia",
+  "takeaway": "Materi ini condong negatif karena defisiensi modal WSBP justru melebar dari Rp1,80 triliun pada September tahun lalu menjadi Rp2,37 triliun pada September 2026, sementara pendapatan usaha dalam periode yang sama turun 7,7 persen. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan; kalau angkanya minus, artinya utang WSBP sudah lebih besar daripada seluruh harta yang dimilikinya, dan pelaku pasar memantaunya karena ini menyangkut kemampuan perusahaan menutup kewajiban jangka panjangnya. Ada sisi baik yang perlu ditimbang, yaitu kerugian operasional sebelum bunga dan pajak (EBITDA) menyusut dari minus Rp234 miliar menjadi minus Rp221 miliar, dan beban administrasi turun 13,05 persen, tanda upaya efisiensi mulai terasa meski belum cukup membalikkan tren modal negatif. Yang perlu dipantau selanjutnya adalah apakah kontrak baru senilai Rp1,30 triliun per November 2026, yang didominasi pelanggan eksternal, benar-benar terealisasi menjadi pendapatan dan memperbaiki posisi ekuitas pada laporan keuangan tahun penuh 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
   "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
   "category": "Perbankan",
   "title": "Bank BJB Raih [Penghargaan] Kontribusi Dividen Daerah",
@@ -55,6 +137,97 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Penghargaan ini soal kontribusi dividen, yaitu bagian keuntungan bank yang dibagikan ke pemegang sahamnya, dan untuk Bank BJB pemegang saham utamanya adalah pemerintah daerah Jawa Barat dan Banten beserta kabupaten dan kota di dalamnya. Artinya pihak yang paling berkepentingan dari kinerja dividen BJB adalah kas daerah tersebut, karena dividen ini menjadi salah satu sumber pendapatan asli daerah. Berita ini tidak menyebut berapa besar dividen yang dibagikan tahun ini atau bagaimana trennya dibanding tahun sebelumnya, jadi belum bisa disimpulkan apakah kontribusi ke daerah ini sedang membesar atau justru datar. Yang perlu ditunggu adalah laporan kinerja keuangan Bank BJB untuk kuartal terakhir dan keputusan pembagian dividen tahun buku 2026, karena dari situ baru terlihat apakah penghargaan ini sejalan dengan tren kinerja riil perusahaan.",
   "imageV": "mxj1cx65"
+ },
+ {
+  "slug": "public-expose-asjt-2026-rugi-rp3-93-miliar-per-oktober",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ASJT 2026: [Rugi] Rp3,93 Miliar per Oktober",
+  "deck": "Materi Public Expose ASJT per Oktober 2026 menunjukkan laba sebelum pajak berbalik jadi rugi Rp3,93 miliar, turun 155,13% dari untung Rp7,13 miliar setahun sebelumnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T19:25:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASJT_E003_bcc2a3f4-d7f0-448f-aab5-4dd1dce3067c-20261211192533.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASJT",
+  "tags": [
+   "ASJT",
+   "Public Expose",
+   "Asuransi Jasa Tania",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT Asuransi Jasa Tania Tbk (ASJT) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, menyusul rencana penyelenggaraan yang sebelumnya diberitahukan lewat surat bertanggal 2 Desember 2026. Materi itu memuat kinerja perseroan sampai dengan 31 Oktober 2026, yang menunjukkan laba sebelum pajak berbalik menjadi rugi Rp3,93 miliar, turun 155,13% dibandingkan untung Rp7,13 miliar pada periode yang sama tahun 2025.",
+   "Dari sisi neraca, total aset ASJT tercatat Rp587,91 miliar per akhir Oktober 2026, naik tipis 0,82% dari Rp583,12 miliar setahun sebelumnya. Liabilitas justru naik lebih cepat, 10,22% menjadi Rp278,85 miliar, sementara ekuitas turun 6,38% menjadi Rp309,05 miliar dari sebelumnya Rp330,12 miliar. Pendapatan jasa asuransi tumbuh 16,46% menjadi Rp210,27 miliar, tetapi hasil jasa asuransi, yaitu selisih pendapatan setelah dikurangi beban klaim dan reasuransi, turun 11,77% menjadi Rp46,45 miliar. Beban usaha naik 3,99% menjadi Rp59,30 miliar, dan hasil investasi turun 8,42% menjadi Rp8,29 miliar.",
+   "Meski laba tergerus, rasio solvabilitas perseroan tercatat 440,53%, rasio likuiditas 170%, dan rasio kecukupan investasi 215%, semuanya di atas batas minimum yang ditetapkan regulator. Untuk sepanjang 2026, perseroan menargetkan pendapatan jasa asuransi Rp250,23 miliar, hasil jasa asuransi Rp68,24 miliar, dan laba sebelum pajak Rp3,63 miliar, dengan aset ditargetkan naik menjadi Rp698,94 miliar dan ekuitas Rp412,67 miliar. Pemegang saham pengendali ASJT adalah Dana Pensiun Perkebunan (DAPENBUN) dengan 77,39% saham, Direktur Hasbi Ashsiddiqi tercatat memegang 40.000 saham atau 0,003%, dan sisanya 22,607% dimiliki publik."
+  ],
+  "fotoAdegan": "An insurance claims adjuster inspecting a dented car bumper in a Jakarta parking lot under overcast afternoon light.",
+  "takeaway": "Laporan ini condong negatif bagi ASJT karena laba sebelum pajak yang sebelumnya untung Rp7,13 miliar pada Oktober 2025 berbalik jadi rugi Rp3,93 miliar pada Oktober 2026, sementara ekuitas ikut menyusut 6,38% menjadi Rp309,05 miliar. Pos yang tersentuh adalah ekuitas, yaitu modal bersih milik pemegang saham setelah dikurangi utang, dan laba sebelum pajak, dua angka yang jadi acuan utama investor menilai kesehatan keuangan sebuah perusahaan asuransi karena menunjukkan apakah bisnis intinya masih menghasilkan uang atau justru menggerus modal sendiri. Di sisi lain, rasio solvabilitas dan likuiditas masih jauh di atas batas minimum regulator, jadi perseroan belum menghadapi risiko gagal bayar klaim dalam waktu dekat. Yang perlu dipantau berikutnya adalah pemaparan manajemen pada Public Expose Tahunan 2026 yang materinya bertanggal 16 Desember 2026, serta apakah target laba sebelum pajak Rp3,63 miliar untuk sepanjang tahun masih bisa tercapai setelah rugi di sepuluh bulan pertama.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pelaksanaan Public Expose Tahunan ASJT"
+   }
+  ]
+ },
+ {
+  "slug": "sanf-pefindo-pertahankan-rating-perusahaan-dan-obligasi-idaa",
+  "category": "Aksi Korporasi",
+  "title": "SANF: PEFINDO Pertahankan Rating Perusahaan dan Obligasi [idAA+]",
+  "deck": "PEFINDO menegaskan peringkat idAA+ outlook stabil untuk SANF dan enam seri obligasinya, berlaku 9 Desember 2026 hingga 1 Desember 2027, tanpa perubahan dari tahun lalu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T19:09:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SANF_E030_46f18da9-f2a6-407a-806a-e1861e643133-20261211190947.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SANF",
+  "tags": [
+   "SANF",
+   "PEFINDO",
+   "peringkat obligasi",
+   "multifinance"
+  ],
+  "body": [
+   "PT Pemeringkat Efek Indonesia (PEFINDO) menegaskan peringkat idAA+ dengan outlook stabil untuk PT Surya Artha Nusantara Finance (SANF), berlaku untuk periode 9 Desember 2026 sampai 1 Desember 2027. Keputusan ini diambil dalam rapat Komite Pemeringkatan pada Rabu, 9 Desember 2026, berdasarkan laporan keuangan tidak diaudit per 30 September 2026 dan laporan keuangan audit per 31 Desember 2025. Dokumen menyebut peringkat ini tidak berbeda dari peringkat sebelumnya.",
+   "Enam seri obligasi SANF juga mendapat peringkat idAA+ dengan outlook stabil untuk periode yang sama, semuanya tanpa perubahan dari peringkat sebelumnya. Rinciannya: SANF04BCN3 senilai Rp550 miliar jatuh tempo 20 Juni 2027, SANF04CCN2 Rp250 miliar jatuh tempo 16 Maret 2028, SANF05BCN1 Rp853 miliar jatuh tempo 8 Juli 2028, SANF05ACN2 Rp591,99 miliar jatuh tempo 5 Maret 2027, SANF05BCN2 Rp600 miliar jatuh tempo 25 Februari 2029, dan SANF05CCN2 Rp8,01 miliar jatuh tempo 25 Februari 2031. Total pokok keenam seri ini mencapai sekitar Rp2,85 triliun.",
+   "Sebagian obligasi tersebut merupakan bagian dari Obligasi Berkelanjutan V SANF dengan tingkat bunga tetap, yang memiliki nilai maksimum penerbitan Rp6 triliun dan berlaku selama dua tahun sejak Pernyataan Pendaftaran efektif pada 30 Juni 2025 sampai 30 Juni 2027. PEFINDO menyatakan peringkat idAA+ berarti kemampuan SANF memenuhi komitmen keuangan jangka panjangnya, dibandingkan emiten lain di Indonesia, tergolong sangat kuat, dengan tanda tambah menunjukkan posisi yang relatif kuat di dalam kategori AA."
+  ],
+  "fotoAdegan": "Rows of cars and motorcycles parked at a vehicle financing dealership lot in Jakarta, dusk lighting",
+  "takeaway": "Reafirmasi ini netral bagi SANF: semua peringkat, baik untuk perusahaan maupun keenam seri obligasinya, persis sama dengan periode sebelumnya, jadi ini konfirmasi status quo, bukan sinyal perbaikan atau perburukan. Yang tersentuh di sini adalah beban bunga, yaitu biaya yang harus dibayar SANF saat meminjam dana lewat obligasi: peringkat AA+ menandakan risiko gagal bayar dinilai sangat rendah oleh PEFINDO, sehingga perusahaan pembiayaan ini biasanya bisa menerbitkan utang baru dengan bunga yang relatif lebih murah dibanding emiten berperingkat lebih rendah. Yang perlu dipantau berikutnya adalah batas akhir periode penerbitan Obligasi Berkelanjutan V pada 30 Juni 2027, karena setelah tanggal itu SANF perlu program penerbitan baru untuk terus mendanai bisnis pembiayaannya, serta jatuh tempo seri terdekat, SANF05ACN2 senilai Rp591,99 miliar pada 5 Maret 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Pemeringkatan Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2027-03-05",
+    "acara": "Jatuh tempo obligasi SANF05ACN2"
+   },
+   {
+    "tanggal": "2027-06-20",
+    "acara": "Jatuh tempo obligasi SANF04BCN3"
+   },
+   {
+    "tanggal": "2027-12-01",
+    "acara": "Akhir periode berlaku rating saat ini"
+   },
+   {
+    "tanggal": "2028-03-16",
+    "acara": "Jatuh tempo obligasi SANF04CCN2"
+   },
+   {
+    "tanggal": "2028-07-08",
+    "acara": "Jatuh tempo obligasi SANF05BCN1"
+   },
+   {
+    "tanggal": "2029-02-25",
+    "acara": "Jatuh tempo obligasi SANF05BCN2"
+   },
+   {
+    "tanggal": "2031-02-25",
+    "acara": "Jatuh tempo obligasi SANF05CCN2"
+   }
+  ]
  },
  {
   "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
@@ -232,6 +405,33 @@ var ARTICLES = [
   "imageV": "mxivqm91"
  },
  {
+  "slug": "pani-kebakaran-dekat-pik2-bukan-wilayah-operasional-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "PANI: Kebakaran Dekat PIK2 Bukan Wilayah Operasional [Klarifikasi]",
+  "deck": "PANI menegaskan lokasi kebakaran 9 Desember dekat PIK2 bukan bagian kawasan pengembangan atau bisnisnya, dan tidak ada dampak material.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T17:22:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PANI_E023A_d0cab123-431a-47dd-9722-9721a726fedb-20261211172207.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PANI",
+  "tags": [
+   "PANI",
+   "kebakaran",
+   "PIK2",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Pantai Indah Kapuk Dua Tbk (PANI) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15358/BEI.PP3/12-2026 tanggal 10 Desember 2026, yang muncul setelah media massa memberitakan kejadian kebakaran pada 9 Desember 2026 di sekitar kawasan PIK2. Dalam surat bernomor 201/PIK2-PANI/BEI/CORSEC/XII/2026 yang ditandatangani Christy Grassela, perusahaan menyatakan lokasi kebakaran bukan bagian dari kawasan pengembangan maupun wilayah operasional dan bisnis PANI beserta entitas anak. Perseroan menjelaskan titik kebakaran sebenarnya berada di Kawasan Pergudangan Pantai Indah Dadap, yang terpisah dari kawasan pengembangan PIK2 oleh Jalan Tol Kataraja dan jalan boulevard Jalan Laksamana Yos Sudarso, dengan total jarak bentangan sekitar 318 meter serta pagar pembatas berupa tembok beton setinggi kurang lebih 3 meter.",
+   "Perseroan memastikan kegiatan operasionalnya tetap berjalan normal tanpa ada penutupan sementara lokasi usaha, karena area yang terbakar bukan aset, area, maupun tenant milik PANI. Sampai tanggal surat ini dikirim, kejadian tersebut dinilai tidak menimbulkan dampak material terhadap kondisi keuangan maupun kegiatan operasional perusahaan, sehingga tidak ada rencana perbaikan atau target waktu penyelesaian yang diperlukan. Untuk jangka pendek, perusahaan akan terus memantau perkembangan situasi di sekitar kawasan guna mengantisipasi potensi kebakaran meluas, sementara untuk jangka panjang perusahaan menyatakan akan memperkuat aspek keselamatan dan kesiapsiagaan risiko kebakaran di wilayah operasionalnya sendiri.",
+   "Meski menegaskan lokasi kejadian di luar tanggung jawabnya, pengelola kawasan PIK2 turut mengirim bantuan ke lokasi kebakaran, yaitu dua unit mobil pemadam kebakaran milik kawasan, 15 unit mobil tangki air yang membantu pasokan air pemadaman sejak 9 Desember 2026, dan 56 personel gabungan dari tim pengelola kawasan serta tim pendukung. Pada saat surat disampaikan, kondisi api di lokasi kejadian sudah padam, meski sisa asap masih terpantau di titik kebakaran."
+  ],
+  "fotoAdegan": "Firefighters hosing down smoldering warehouses near an elevated toll road, thick smoke drifting over nearby rooftops, overcast afternoon light.",
+  "takeaway": "Laporan ini netral bagi fundamental PANI, sebab isinya hanya menegaskan bahwa insiden kebakaran tidak menyentuh aset atau operasional perusahaan, bukan mengumumkan perubahan kondisi keuangan apa pun. Yang sebenarnya dipertaruhkan di sini adalah kelangsungan usaha, yaitu kelancaran penjualan dan penyewaan properti di kawasan PIK2, karena kebakaran di dekat sebuah proyek properti biasa memicu kekhawatiran investor soal akses jalan atau citra kawasan meski tidak merusak aset secara langsung. Perseroan memastikan jarak lokasi kebakaran ke area pengembangannya sekitar 318 meter dan dipisahkan oleh jalan tol serta tembok beton setinggi 3 meter, sehingga tidak ada penutupan operasional maupun dampak ke kas perusahaan. Yang perlu dipantau selanjutnya adalah apakah asap sisa di lokasi kebakaran kembali membesar, serta apakah Bursa akan meminta klarifikasi tambahan mengingat sorotan media masih berlangsung, sebab dokumen ini tidak menyebutkan tenggat waktu baru untuk pelaporan lanjutan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "almi-ke-bursa-utang-ke-maspion-us-20-19-juta-rasio-lancar-0-37x",
   "category": "Aksi Korporasi",
   "title": "ALMI ke Bursa: [Utang] ke Maspion US$20,19 Juta, Rasio Lancar 0,37x",
@@ -339,6 +539,123 @@ var ARTICLES = [
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-nckl-rp29-35-efektif-21-des",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen NCKL Rp29,35, Efektif 21 Des",
+  "deck": "Maybank Sekuritas menyesuaikan harga pelaksanaan dan rasio konversi waran NCKLZPCG7A dan NCKLZPCN7A imbas dividen interim NCKL Rp29,35, efektif 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T17:07:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ZP_E019_c16e8816-edc7-4c6f-ae12-5b995b34ce66-20261211170715.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "NCKL",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP), selaku penerbit waran terstruktur, mengumumkan penyesuaian syarat dan ketentuan dua seri warannya, NCKLZPCG7A dan NCKLZPCN7A. Penyesuaian ini dipicu oleh pengumuman PT Trimegah Bangun Persada Tbk (NCKL) pada 10 Desember 2026 tentang pembagian dividen interim tahun buku 2026 sebesar Rp29,35 per saham. Karena saham NCKL adalah aset acuan dari kedua waran tersebut, pembagian dividen itu otomatis memicu penyesuaian harga pelaksanaan dan rasio konversi waran, sesuai Bagian 3.8 Prospektus 11 April 2025 dan Term Sheet NCKLZPCG7A serta NCKLZPCN7A.",
+   "Harga pelaksanaan baru dan rasio konversi baru dihitung dengan rumus yang sama: nilai lama dikalikan selisih antara harga perdagangan terakhir NCKL pada cum-date dengan nilai dividen Rp29,35, lalu dibagi harga perdagangan terakhir itu sendiri. Dengan kata lain, penyesuaian ini hanya mengompensasi penurunan harga saham NCKL akibat dividen yang dibagikan, agar nilai ekonomis waran bagi pemegangnya tidak berubah. Penyesuaian berlaku efektif pada tanggal ex dividen, yaitu 21 Desember 2026 untuk pasar reguler dan negosiasi, serta 23 Desember 2026 untuk pasar tunai.",
+   "Maybank Sekuritas juga mencantumkan klausul bahwa penyesuaian ini bisa saja tidak dilakukan apabila, berdasarkan kebijakan perusahaan sebagai penerbit, hal itu dianggap tidak diperlukan, tanpa kewajiban apa pun kepada pemegang waran terstruktur. Ini merupakan penyesuaian ketiga yang dilaporkan ZP dalam sepekan terakhir, setelah sebelumnya menyesuaikan waran berbasis saham TOWR dan UNVR dengan mekanisme serupa."
+  ],
+  "fotoAdegan": "Heavy machinery loading reddish nickel ore onto haul trucks at an open-pit mine, dusty air, overcast sky",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas selaku penerbit waran, sebab penyesuaian harga pelaksanaan dan rasio konversi NCKLZPCG7A serta NCKLZPCN7A ini murni mengikuti rumus baku yang sudah dipatok sejak prospektus terbit, bukan keputusan bisnis baru dari Maybank. Pos yang tersentuh adalah nilai ekonomis waran itu sendiri, bukan laporan keuangan Maybank: rasio konversi menentukan berapa saham NCKL yang bisa diperoleh pemegang waran saat pelaksanaan, dan harga pelaksanaan menentukan berapa yang harus dibayar, sehingga keduanya wajib disesuaikan setiap kali ada dividen agar nilai waran tidak tergerus begitu saja. Yang perlu dipantau adalah tanggal ex dividen 21 Desember 2026 di pasar reguler dan negosiasi serta 23 Desember 2026 di pasar tunai, karena di situlah penyesuaian baru benar-benar berlaku, dan juga kemungkinan Maybank memutuskan tidak melakukan penyesuaian sama sekali sesuai hak diskresinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Terkait Penyesuaian Syarat Ketentuan WT NCKL",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Penyesuaian waran efektif, ex dividen pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Penyesuaian waran efektif, ex dividen pasar tunai"
+   }
+  ]
+ },
+ {
+  "slug": "buyback-aces-rp200-miliar-berlangsung-14-des-12-maret-2027",
+  "category": "Aksi Korporasi",
+  "title": "Buyback ACES Rp200 Miliar, [Berlangsung] 14 Des-12 Maret 2027",
+  "deck": "ACES merencanakan buyback saham senilai maksimal Rp200 miliar atau hingga 514 juta lembar (3 persen modal), berlangsung 14 Desember 2026 sampai 12 Maret 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T16:46:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad-20261211164617.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ACES",
+  "tags": [
+   "ACES",
+   "buyback",
+   "pasar modal",
+   "Aspirasi Hidup Indonesia"
+  ],
+  "body": [
+   "PT Aspirasi Hidup Indonesia Tbk (ACES) menyampaikan rencana pembelian kembali saham (buyback) dengan nilai maksimal Rp200 miliar, termasuk biaya transaksi dan biaya lain, yang seluruhnya berasal dari kas internal perusahaan. Jumlah saham yang akan dibeli maksimal 514 juta lembar atau setara 3 persen dari modal ditempatkan dan disetor penuh perusahaan. Buyback akan dilaksanakan melalui Bursa Efek Indonesia selama periode 14 Desember 2026 hingga 12 Maret 2027, dengan PT Mandiri Sekuritas ditunjuk sebagai perantara pedagang efek yang mengeksekusi transaksi.",
+   "Rencana ini merujuk pada Peraturan OJK Nomor 13 Tahun 2023 tentang kebijakan buyback dalam kondisi pasar yang berfluktuasi secara signifikan, serta Surat OJK No. S-112/D.04/2026 tertanggal 9 September 2026. Skema ini memungkinkan emiten melakukan buyback tanpa lebih dulu meminta persetujuan RUPS, dengan syarat jumlah saham yang dibeli tidak melebihi 20 persen dari modal disetor. Perseroan tidak menetapkan batas harga pembelian dan akan membeli di harga yang dianggap wajar sesuai kondisi pasar saat transaksi berlangsung.",
+   "Berdasarkan laporan keuangan per 30 September 2026, manajemen memperkirakan total aset turun dari Rp8,41 triliun menjadi Rp8,21 triliun dan total ekuitas turun dari Rp6,67 triliun menjadi Rp6,47 triliun, masing-masing berkurang Rp200 miliar sesuai nilai buyback. Laba bersih diperkirakan turun dari Rp612,4 miliar menjadi Rp594,8 miliar, sehingga laba bersih per saham ikut turun dari Rp35,23 menjadi Rp34,39. Manajemen menyebut penurunan laba juga dipengaruhi oleh belum terpenuhinya ambang batas free float 40 persen yang disyaratkan untuk mendapat insentif tarif pajak badan, namun menegaskan hal itu tidak akan mengganggu kinerja bisnis maupun menunda rencana buyback, dan seluruh dananya berasal dari kas internal tanpa menambah utang baru."
+  ],
+  "fotoAdegan": "Wide aisle inside a home improvement retail store, shelves of tools and housewares, customers browsing under bright fluorescent lighting",
+  "takeaway": "Rencana buyback ini tergolong netral bagi fundamental ACES: ukurannya cukup nyata tapi masih dalam batas wajar, dan dibiayai kas internal tanpa menambah utang baru. Ekuitas, yaitu total kekayaan bersih perusahaan setelah dikurangi semua utang, akan berkurang Rp200 miliar karena sebagian kas dipakai membeli saham sendiri, bukan untuk ekspansi usaha. Laba per saham, yaitu laba bersih dibagi jumlah saham beredar yang biasa dipakai investor untuk menilai mahal-murahnya saham, dalam hitungan pro forma dokumen ini justru turun dari Rp35,23 menjadi Rp34,39, berbeda dari klaim manajemen bahwa buyback berpotensi mengangkat laba per saham ke depan. Yang perlu dipantau adalah realisasi pembelian sepanjang periode 14 Desember 2026 sampai 12 Maret 2027, berapa saham yang benar-benar terbeli dan laporan realisasi dananya setelah periode itu berakhir, serta kelanjutan status ambang batas free float 40 persen yang disebut memengaruhi insentif pajak badan perusahaan.",
+  "sentimen": "netral",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Penyampaian keterbukaan informasi rencana buyback ke OJK dan BEI"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Mulai periode pembelian kembali saham"
+   },
+   {
+    "tanggal": "2027-03-12",
+    "acara": "Berakhirnya periode pembelian kembali saham"
+   }
+  ]
+ },
+ {
+  "slug": "byan-ganti-direktur-utama-ary-bastari-gantikan-low-tuck-kwong",
+  "category": "Aksi Korporasi",
+  "title": "BYAN Ganti Direktur Utama: [Ary Bastari] Gantikan Low Tuck Kwong",
+  "deck": "RUPSLB BYAN 23 November 2026 merombak hampir seluruh direksi dan komisaris, Ary Bastari jadi Direktur Utama baru menggantikan pendiri Dato' Dr. Low Tuck Kwong.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T16:43:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BYAN_E036_2d2b6128-a2df-43c0-a6e1-fb6eb2b78aa9-20261211164331.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BYAN",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "Perubahan Direksi",
+   "RUPSLB"
+  ],
+  "body": [
+   "Bayan Resources Tbk (BYAN) melaporkan perubahan susunan direksi dan dewan komisaris hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 23 November 2026. Ary Bastari ditetapkan sebagai Direktur Utama baru, menggantikan Dato' Dr. Low Tuck Kwong yang selama ini identik dengan kendali perusahaan tambang batu bara ini. Jabatan direksi baru berlaku sejak 23 November 2026 hingga 30 Juni 2029.",
+   "Selain Direktur Utama, tiga kursi direksi lain juga berganti orang: Liana Saputri menggantikan Jenny Quantero, Taufik Hidayat Kesatria menggantikan Lim Chai Hock, dan Daud Kala' Bombang menggantikan Low Yi Ngo, semuanya menjabat sebagai Direktur dengan periode sama hingga 30 Juni 2029. Satu direktur, Siyoung Park, justru diangkat kembali untuk periode yang sudah berjalan sejak 10 Juni 2026 sampai 30 Juni 2029.",
+   "Di jajaran komisaris, Drs. Budi Waseso masuk sebagai Komisaris Utama menggantikan Hendarman S.H., sementara Indra Surya menggantikan Moermahadi Soerja Djanegara dan Tony Tribagus Spontana menggantikan Budiman, keduanya sebagai Komisaris biasa. Dua kursi komisaris independen diisi Ir. M. Hatta Rajasa, menggantikan Timur Pradopo, dan Dr. Nurfaizi M.M. yang baru pertama kali menjabat di posisi itu. Lifransyah Gumay diangkat kembali sebagai Komisaris untuk periode ketiganya, sambil tetap merangkap sebagai Komisaris di PT Pradiksi Gunatama Tbk. Seluruh jabatan komisaris baru ini berlaku sampai 30 Juni 2027.",
+   "Bayan menjelaskan bahwa laporan ini sebenarnya pelengkap administratif dari hasil RUPSLB yang sudah diumumkan ke bursa pada 25 November 2026 lewat laporan informasi dan fakta material. Penyampaian terpisah ini diperlukan karena sistem pelaporan elektronik bursa, SPE/IDXNET, sedang bermigrasi ke versi baru sehingga data pengurus baru belum bisa langsung tercatat pada laporan RUPSLB sebelumnya."
+  ],
+  "fotoAdegan": "Wide-angle view of an open-pit coal mine with haul trucks and excavators, workers in safety gear in the foreground, overcast sky",
+  "takeaway": "Perubahan pengurus ini condong netral bagi fundamental Bayan karena tidak ada transaksi keuangan yang menyertainya, tapi pergantian Direktur Utama dari sosok yang selama ini identik dengan kendali perusahaan, Dato' Dr. Low Tuck Kwong, ke Ary Bastari tetap pantas dicermati sebagai sinyal perubahan arah tata kelola. Rombakan direksi dan komisaris semacam ini tidak langsung mengubah ekuitas, arus kas, atau laba per saham perusahaan, tapi pasar memperhatikannya karena kursi Direktur Utama dan Komisaris Utama menentukan arah strategi bisnis ke depan, apalagi dua kursi komisaris independen kini diisi tokoh publik dengan jaringan luas, Budi Waseso dan M. Hatta Rajasa. Yang perlu dipantau berikutnya adalah bagaimana jajaran direksi baru ini menjalankan strategi Bayan, serta masa jabatan yang berakhir pada 30 Juni 2027 untuk komisaris dan 30 Juni 2029 untuk direksi, saat susunan pengurus kembali ditentukan RUPS.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Akhir periode jabatan dewan komisaris baru"
+   },
+   {
+    "tanggal": "2029-06-30",
+    "acara": "Akhir periode jabatan direksi baru"
+   }
+  ]
  },
  {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
@@ -6625,8 +6942,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
   "category": "Aksi Korporasi",
-  "title": "Public Expose POLY 10 Desember: [PKPU] 7 Gugatan Ditolak",
-  "deck": "Materi public expose POLY 10 Desember 2026 mengungkap tujuh gugatan PKPU dan satu permohonan pailit yang ditolak pengadilan, serta opini auditor tak memberikan pendapat atas laporan keuangan 2025.",
+  "title": "Public Expose POLY 10 Desember: [Disclaimer] karena Ekuitas Negatif",
+  "deck": "Hasil Public Expose POLY ungkap opini disclaimer dipicu defisiensi modal: liabilitas jangka pendek lampaui aset lancar, tanpa dukungan dana pemegang saham pengendali untuk 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T22:23:04",
@@ -6635,18 +6952,18 @@ var ARTICLES = [
   "emiten": "POLY",
   "tags": [
    "POLY",
+   "Asia Pacific Fibers",
    "Public Expose",
-   "PKPU",
-   "Asia Pacific Fibers"
+   "PKPU"
   ],
   "body": [
-   "PT Asia Pacific Fibers Tbk (POLY) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Google Meet pada 10 Desember 2026. Perseroan menyampaikan materi presentasi acara tersebut ke Bursa Efek Indonesia, memuat kondisi keuangan sembilan bulan terakhir, status sejumlah gugatan kepailitan, serta struktur pemegang saham. Materi ini akan dipaparkan oleh Direktur Utama V. Ravi Shankar bersama Direktur Antonius W. Sumarlin dan Direktur Deddy Sutrisno.",
-   "Dari sisi kinerja, penjualan POLY sepanjang sembilan bulan pertama 2026 (sampai akhir September) tercatat US$35,46 juta, terdiri dari ekspor US$13,01 juta dan penjualan domestik US$22,46 juta. Perseroan membukukan laba bersih US$1,88 juta dalam periode itu, berbalik dari rugi US$19,15 juta sepanjang 2025 dan rugi US$47,89 juta pada 2024. EBITDA, yakni laba operasional sebelum dipotong biaya bunga, pajak, dan penyusutan, juga berbalik positif US$0,51 juta dari sebelumnya negatif US$3,69 juta pada 2025 dan negatif US$7,67 juta pada 2024.",
-   "Materi itu juga mengungkap bahwa sejak akhir 2025 hingga sekarang, POLY telah menerima tujuh permohonan Penundaan Kewajiban Pembayaran Utang (PKPU) dan satu permohonan pailit dari kreditor. Seluruhnya ditolak oleh majelis hakim Pengadilan Niaga, sementara permohonan pailit kini masih berproses kasasi di Mahkamah Agung. Salah satu pemohon PKPU, pada 17 Maret 2026, adalah pemegang saham utama perseroan sendiri, PT Multikarsa Investama. Perseroan juga mencatat bahwa pada 29 April 2026 digelar public expose insidentil menyusul opini auditor yang tidak menyatakan pendapat atas laporan keuangan auditan 2025, yang berarti auditor tidak bisa memastikan kewajaran laporan keuangan tersebut karena keterbatasan bukti audit.",
-   "Soal kepemilikan saham, materi itu mencatat Damiano Investments BV sebagai pemegang saham terbesar dengan 1.443.805.382 saham Seri C atau 57,85%, sementara PT Multikarsa Investama melalui Bina Prima Perdana memegang 131.394.719 saham Seri A atau 5,26%. Total saham free float perseroan tercatat 657.169.547 lembar atau 28,41% dari 2.313.113.365 saham yang tercatat di bursa, memenuhi syarat minimal 15% sesuai Peraturan Bursa I-A. Perseroan juga menyebut dukungan pemerintah berupa kunjungan Penasihat Khusus Presiden Prabowo Subianto Bidang Ketenagakerjaan dan Kesejahteraan Buruh, Said Iqbal, ke pabrik POLY di Kendal pada pertengahan 2026, di tengah upaya perseroan menjaga kelangsungan usaha."
+   "Laporan hasil Public Expose Tahunan 2026 PT Asia Pacific Fibers Tbk (POLY), yang digelar 10 Desember 2026 secara virtual dan dihadiri 5 peserta di luar manajemen, merinci untuk pertama kalinya alasan opini auditor yang tidak menyatakan pendapat (disclaimer) atas laporan keuangan 2025. Manajemen menjelaskan opini itu dipicu tiga hal: rugi komprehensif dua tahun berturut-turut pada 2024 dan 2025 yang menggerus modal kerja dan mengetatkan likuiditas, liabilitas jangka pendek perseroan yang melebihi aset lancarnya sehingga terjadi defisiensi modal dan membuat neraca perusahaan tidak bankable alias sulit dipakai sebagai jaminan ke bank, serta belum adanya surat dukungan keuangan dari pemegang saham pengendali untuk kegiatan operasional 2026 dan seterusnya.",
+   "Manajemen juga memerinci asal tujuh permohonan PKPU dan satu permohonan pailit yang diterima sejak akhir 2025, yang seluruhnya sudah ditolak Pengadilan Niaga. PT Multikarsa Investama, pemegang saham utama perseroan dari Grup Texmaco, tercatat mengajukan PKPU sebanyak empat kali dan seluruhnya ditolak. Kurator PT Texmaco Jaya Tbk, anak usaha POLY yang berstatus pailit, mengajukan satu PKPU dan satu permohonan pailit yang juga ditolak dan kini masih dalam proses kasasi di Mahkamah Agung. Dua permohonan PKPU sisanya dari pemohon lain juga ditolak. Manajemen menyebut permohonan-permohonan itu berasal dari tagihan lama yang sudah tidak aktif dari proses restrukturisasi sebelumnya.",
+   "Soal kinerja, manajemen menjelaskan penjualan domestik yang anjlok dari US$158,6 juta pada 2024 menjadi US$28,8 juta pada 2025 disebabkan penutupan dua pabrik di Karawang pada November 2024 karena permintaan fiber turun drastis dan biaya produksi membengkak akibat utilisasi rendah. Sejak itu hanya pabrik filamen di Kendal yang beroperasi, dengan utilisasi sekitar 30%. Perseroan juga mengklarifikasi jumlah karyawan saat ini berkisar 900 hingga hampir 1.000 orang, dan berharap bisa merekrut sekitar 2.000 tenaga kerja tambahan di Kendal jika restrukturisasi dan revitalisasi berhasil, didukung alokasi anggaran pemerintah sebesar US$6 miliar untuk revitalisasi industri tekstil dan produk tekstil.",
+   "Laba bersih sembilan bulan 2026 tetap tercatat US$1,88 juta dengan margin tipis sekitar 0,5%, yang menurut manajemen tertekan oleh selisih waktu antara pembelian bahan baku dan harga jual yang mengikuti pergerakan harga minyak, pelemahan permintaan domestik dan ekspor pada kuartal ketiga, serta pelemahan rupiah. Struktur pemegang saham tidak berubah dari materi sebelumnya: Damiano Investments BV sebagai pemegang saham terbesar dengan 57,85% saham Seri C, dan PT Multikarsa Investama lewat Bina Prima Perdana memegang 5,26% saham Seri A, dengan free float 28,41% yang memenuhi syarat minimal bursa."
   ],
   "fotoAdegan": "Technicians inspecting spools of synthetic polyester yarn on industrial spinning machines inside a textile mill, dim overhead lighting",
-  "takeaway": "Materi public expose ini condong negatif bagi POLY, karena meski laba tipis muncul di sembilan bulan 2026, opini auditor yang tidak menyatakan pendapat atas laporan keuangan 2025 dan beruntunnya tujuh gugatan PKPU plus satu permohonan pailit dalam setahun terakhir menunjukkan tekanan keuangan dan kepercayaan kreditor yang belum pulih, walau pengadilan menolak seluruh gugatan tersebut. Pos yang tersentuh adalah laba bersih dan EBITDA, yaitu ukuran apakah bisnis inti perseroan menghasilkan uang atau justru menggerus kas, dan perbaikan tipis di sini penting karena jadi penentu apakah perseroan bisa membayar utang tanpa terus bergantung pada kreditor baru; sementara opini auditor yang tidak menyatakan pendapat berarti pasar tidak punya kepastian bahwa angka-angka itu sudah teraudit secara memadai. Yang perlu dipantau berikutnya adalah hasil kasasi permohonan pailit di Mahkamah Agung yang belum ada tanggal putusannya, serta paparan lengkap manajemen soal langkah konkret menjaga kelangsungan usaha pada Public Expose Tahunan 10 Desember 2026.",
+  "takeaway": "Laporan hasil Public Expose ini condong negatif bagi POLY, karena untuk pertama kalinya mengonfirmasi secara rinci bahwa opini disclaimer auditor bukan sekadar formalitas administratif, melainkan mencerminkan defisiensi modal nyata dan ketiadaan komitmen dana dari pemegang saham pengendali untuk tahun berjalan. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi ukuran apakah modal perusahaan masih positif, serta arus kas dan modal kerja, yaitu dana yang dipakai membiayai operasional sehari-hari; keduanya tertekan karena liabilitas jangka pendek sudah melampaui aset lancar sehingga ruang gerak keuangan perseroan makin sempit. Perbaikan laba tipis pada sembilan bulan 2026 belum cukup mengimbangi sinyal ini karena hanya satu dari dua pabrik yang beroperasi dengan utilisasi rendah. Yang perlu dipantau berikutnya adalah hasil kasasi atas permohonan pailit Kurator Texmaco Jaya di Mahkamah Agung yang belum ada tanggal putusan, serta kelanjutan pengajuan proposal restrukturisasi utang terpisah dari Grup Texmaco ke DJKN dan Kementerian Keuangan yang sampai dokumen ini terbit masih belum menemukan titik temu.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -6655,7 +6972,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 via Google Meet"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T16:56:46",
+    "ringkas": "Hasil Public Expose POLY ungkap opini disclaimer dipicu defisiensi modal dan tanpa dukungan dana pemegang saham pengendali untuk 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_POLY_E003_4851fbea-2ddd-4048-9a14-493728ae1e95-20261211165647.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T16:56:46"
  },
  {
   "slug": "kppu-satukan-12-layanan-persaingan-usaha-di-portal-setara",
@@ -9954,8 +10280,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ARKO: [Laba Bersih] 9M26 Naik 18,7% ke Rp56,6 Miliar",
-  "deck": "Materi public expose tahunan Arkora Hydro memuat laba bersih 9M26 naik 18,7% menjadi Rp56,6 miliar meski pendapatan turun tipis akibat El Nino, serta progres proyek Tomoni dan Pongbembe.",
+  "title": "Public Expose ARKO: Pipeline [Hydropower] 300 MW Tunggu PLN",
+  "deck": "Public expose ARKO 9 Desember mengungkap pipeline hydropower baru sekitar 300 MW yang menunggu proses pengadaan PLN, selain faktor pendorong produksi listrik 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:55:22",
@@ -9964,20 +10290,30 @@ var ARTICLES = [
   "emiten": "ARKO",
   "tags": [
    "ARKO",
-   "Arkora Hydro",
-   "public expose",
-   "energi terbarukan"
+   "Public Expose",
+   "Pipeline Hydropower",
+   "PLTS"
   ],
   "body": [
-   "PT Arkora Hydro Tbk (ARKO) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia pada 4 Desember 2026, berisi paparan kinerja operasional dan keuangan sembilan bulan pertama tahun ini (9M26). Perusahaan mencatat laba bersih Rp56,6 miliar sepanjang periode itu, naik 18,7 persen dibandingkan Rp47,7 miliar pada periode yang sama tahun lalu, meski pendapatan justru turun tipis 1 persen menjadi Rp244,9 miliar dari Rp247,4 miliar. Margin laba bersih, yakni porsi pendapatan yang berubah jadi laba setelah dipotong semua beban, naik dari 19,3 persen menjadi 23,1 persen. Perusahaan menyebut kenaikan ini ditopang oleh diversifikasi ke pembangkit listrik tenaga surya di tengah dampak El Nino yang biasa menekan produksi pembangkit tenaga air.",
-   "Dari sisi operasional, Arkora saat ini mengoperasikan empat pembangkit listrik tenaga air (PLTA) dengan total kapasitas 32,8 MW dan dua pembangkit listrik tenaga surya (PLTS) berkapasitas 21,3 MWp. Dua proyek PLTA baru sedang dibangun: Tomoni di Luwu Timur, Sulawesi Selatan, berkapasitas 10 MW dengan progres konstruksi 88,5 persen per Oktober 2026 dan target mulai beroperasi komersial pada kuartal pertama 2027, serta Pongbembe di Tana Toraja berkapasitas 20 MW yang baru 6,5 persen rampung dengan target operasi komersial kuartal keempat 2030. Perusahaan juga menyiapkan tiga proyek PLTS baru di Batam dan Bintan dengan kapasitas gabungan 34 MWp, dilengkapi sistem penyimpanan baterai (BESS) berkapasitas total 28,3 MWh. Dengan tambahan proyek ini, perusahaan memproyeksikan produksi listrik naik dari 176,4 GWh pada 2026 menjadi 250,1 GWh pada 2027, atau tumbuh 41,7 persen.",
-   "Dari sisi keuangan, per akhir September 2026 total aset Arkora tercatat Rp2.071 miliar, dengan total liabilitas Rp1.509 miliar dan total ekuitas, yaitu modal milik pemegang saham, sebesar Rp562 miliar. Perusahaan juga melaporkan pengurangan emisi gas rumah kaca kumulatif 2020-2026 sekitar 270.638 ton CO2 ekuivalen, dengan potensi pengurangan tahunan mencapai sekitar 181.503 ton CO2 ekuivalen setelah keenam proyek PLTA, termasuk Tomoni dan Pongbembe, beroperasi penuh."
+   "PT Arkora Hydro Tbk (ARKO) melaporkan kepada Bursa Efek Indonesia bahwa paparan publik tahunan 2026 telah digelar pada 9 Desember 2026 secara daring melalui Zoom, dihadiri oleh 24 peserta selain manajemen dan karyawan perusahaan. Dalam sesi tanya jawab, Direktur Utama Aldo Artoko mengungkapkan bahwa Arkora memiliki pipeline atau daftar proyek pembangkit listrik tenaga air baru dengan total kapasitas sekitar 300 MW yang sudah melewati kajian kelayakan dan kini menunggu proses pengadaan oleh PT PLN (Persero). Jika proses ini berjalan, pipeline tersebut berpotensi menjadi sumber pertumbuhan kapasitas yang jauh lebih besar dibanding proyek Tomoni dan Pongbembe yang sedang dibangun saat ini.",
+   "Direktur Terry Tando juga memaparkan tiga alasan optimisme perusahaan terhadap pertumbuhan produksi listrik pada 2027, yaitu pembangkit Tomoni berkapasitas 10 MW yang ditargetkan mulai beroperasi komersial pada kuartal pertama 2027, kontribusi penuh selama setahun dari pembangkit listrik tenaga surya yang sudah beroperasi sejak akhir Agustus 2026, dan dampak El Nino terhadap produksi pembangkit tenaga air yang diperkirakan mulai mereda tahun depan. Soal ekspansi tenaga surya, Direktur Ricky Hartono menyebut Arkora sedang bersiap membangun proyek PLTS berkapasitas 34 MWp yang dilengkapi sistem penyimpanan baterai sekitar 28 MWh, dengan konstruksi direncanakan berjalan sepanjang 2026, selain terus mengkaji proyek PLTS lain.",
+   "Sebagaimana sudah dilaporkan sebelumnya dalam materi public expose awal Desember, laba bersih Arkora sepanjang sembilan bulan pertama 2026 (9M26) naik 18,7 persen menjadi Rp56,6 miliar dari Rp47,7 miliar pada periode yang sama tahun lalu, meski pendapatan turun tipis 1 persen menjadi Rp244,9 miliar akibat dampak El Nino terhadap produksi listrik tenaga air. Margin laba bersih, yaitu porsi pendapatan yang berubah jadi laba setelah dipotong semua beban, naik dari 19,3 persen menjadi 23,1 persen, ditopang diversifikasi ke pembangkit tenaga surya.",
+   "Arkora saat ini mengoperasikan empat PLTA berkapasitas total 32,8 MW dan dua PLTS berkapasitas 21,3 MWp. Proyek PLTA Tomoni di Luwu Timur, Sulawesi Selatan, sudah 88,5 persen rampung per Oktober 2026, sementara proyek Pongbembe di Tana Toraja baru 6,5 persen rampung dengan target operasi komersial kuartal keempat 2030. Per akhir September 2026, total aset perusahaan tercatat Rp2.071 miliar, dengan total liabilitas Rp1.509 miliar dan total ekuitas, yaitu modal milik pemegang saham, sebesar Rp562 miliar."
   ],
   "fotoAdegan": "Construction workers reinforcing a concrete intake tunnel at a run-of-river hydropower project site in a forested mountain valley, daytime light.",
-  "takeaway": "Materi public expose ini condong positif bagi Arkora Hydro, karena laba bersih 9M26 tetap tumbuh dua digit dan marginnya membaik meski pendapatan sedikit tertekan oleh El Nino. Yang tersentuh di sini adalah laba per rupiah pendapatan (margin laba bersih yang naik ke 23,1 persen) dan ekuitas, yaitu modal milik pemegang saham yang tercatat Rp562 miliar, dua ukuran yang jadi acuan investor untuk melihat apakah pertumbuhan perusahaan dibiayai secara sehat. Pelaku pasar juga akan memperhatikan arus kas dari proyek-proyek yang masih dibangun, karena konstruksi butuh dana besar sebelum pembangkitnya menghasilkan pendapatan. Yang perlu dipantau berikutnya adalah penyelesaian Proyek Tomoni yang ditargetkan mulai beroperasi komersial pada kuartal pertama 2027, serta progres Pongbembe yang baru 6,5 persen rampung per Oktober 2026 dengan target operasi komersial di kuartal keempat 2030, karena molornya salah satu proyek ini bisa menunda proyeksi lonjakan produksi listrik ke 250,1 GWh pada 2027.",
+  "takeaway": "Laporan hasil public expose ini condong positif bagi Arkora Hydro, karena mengungkap pipeline proyek pembangkit listrik tenaga air baru sekitar 300 MW yang sudah lolos kajian kelayakan, sebuah sumber pertumbuhan jangka panjang yang sebelumnya belum diungkap secara rinci ke publik. Pos yang tersentuh adalah arus kas dan ekuitas, yaitu dana dan modal yang dibutuhkan untuk membiayai konstruksi proyek PLTS baru 34 MWp yang direncanakan dibangun sepanjang 2026, karena pembangunan pembangkit butuh dana besar sebelum menghasilkan pendapatan. Besarnya pengaruh pipeline hydropower 300 MW terhadap proyeksi produksi listrik jangka panjang perusahaan masih bergantung pada hasil proses pengadaan oleh PT PLN (Persero) yang belum ada kepastian waktunya. Yang perlu dipantau berikutnya adalah proses pengadaan atau lelang oleh PLN untuk pipeline tersebut, penyelesaian konstruksi PLTS 34 MWp sepanjang 2026, serta kepastian beroperasinya Tomoni pada kuartal pertama 2027 yang menjadi salah satu penopang utama target produksi listrik 250,1 GWh pada 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T16:54:25",
+    "ringkas": "Public expose ARKO 9 Desember mengungkap pipeline proyek hydropower baru sekitar 300 MW yang menunggu proses pengadaan PLN.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ARKO_E003_7ae29086-6e28-44df-b559-f9848d390d89-20261211165426.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T16:54:25"
  },
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
@@ -43560,8 +43896,8 @@ var ARTICLES = [
  {
   "slug": "kaii-obligasi-rp1-1-triliun-siap-dilunasi-13-desember",
   "category": "Aksi Korporasi",
-  "title": "Obligasi KAII [Lunas]: Pokok Rp1,1 Triliun Dibayar 10 Desember",
-  "deck": "KAI melunasi pokok Obligasi II Seri B Rp1,1 triliun dan membayar bunga ke-28 sebesar Rp22,55 miliar pada 10 Desember 2026.",
+  "title": "Obligasi KAII Delisting 14 Desember, Pelunasan Rp1,1 T [Tuntas]",
+  "deck": "BEI resmi menghentikan pencatatan Obligasi II KAI Seri B mulai 14 Desember 2026, menyusul pelunasan pokok dan bunga yang sudah tuntas dibayar KAI pada 10 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T18:01:19",
@@ -43570,17 +43906,17 @@ var ARTICLES = [
   "emiten": "KAII",
   "tags": [
    "KAII",
-   "obligasi",
-   "pelunasan pokok",
-   "KAI"
+   "Obligasi",
+   "Delisting",
+   "Pelunasan Obligasi"
   ],
   "body": [
-   "PT Kereta Api Indonesia (Persero) resmi menuntaskan kewajiban Obligasi II Kereta Api Indonesia Tahun 2019 Seri B. Perusahaan dengan kode emiten KAII ini membayar bunga ke-28 sebesar Rp22,55 miliar sekaligus melunasi pokok obligasi senilai Rp1,1 triliun pada Kamis, 10 Desember 2026, tiga hari lebih cepat dari tanggal jatuh tempo yang sebelumnya diumumkan, 13 Desember 2026.",
-   "Pembayaran ini merupakan kelanjutan dari laporan KAI kepada Bursa Efek Indonesia pada 12 November 2026, yang saat itu menyatakan dana pelunasan sudah tersedia. Pembayaran juga menindaklanjuti surat KSEI Nomor KSEI-29125/JKU/1126 tanggal 30 November 2026 yang meminta dana bunga dan pelunasan pokok untuk seri obligasi ini. Laporan ditandatangani Wisnu Pramudyo, Executive Vice President Corporate Secretary KAI, dengan tembusan kepada PT Bank Mega Tbk selaku wali amanat.",
-   "Dalam kolom dampak kejadian terhadap kondisi operasional, hukum, keuangan, atau kelangsungan usaha, KAI tidak mencantumkan keterangan tambahan selain konfirmasi bahwa pembayaran bunga dan pelunasan pokok telah dilakukan."
+   "Bursa Efek Indonesia mengumumkan bahwa Obligasi II Kereta Api Indonesia Tahun 2019 Seri B dengan kode KAII02B tidak lagi tercatat dan tidak dapat diperdagangkan lagi di BEI mulai 14 Desember 2026. Pengumuman bernomor Peng-JTO-00071/BEI.PP3/12-2026 ini diteken oleh Divisi Penilaian Perusahaan 3 dan Divisi Pengaturan dan Operasional Perdagangan BEI, menyusul tanggal jatuh tempo obligasi ini pada 13 Desember 2026.",
+   "Delisting ini terjadi setelah KAI, dengan kode emiten KAII, lebih dulu melunasi seluruh kewajibannya atas seri obligasi ini. Pada 10 Desember 2026, tiga hari sebelum jatuh tempo, KAI membayar bunga ke-28 sebesar Rp22,55 miliar sekaligus melunasi pokok obligasi senilai Rp1,1 triliun. Pembayaran itu menindaklanjuti surat KSEI Nomor KSEI-29125/JKU/1126 tanggal 30 November 2026 yang meminta dana bunga dan pelunasan pokok untuk seri ini.",
+   "Obligasi II KAI Seri B diterbitkan dengan prospektus tanggal 9 Desember 2019 dan mulai tercatat di bursa pada 13 Desember 2019, dengan PT Bank Mega Tbk sebagai wali amanat. Dengan pengumuman delisting ini, rangkaian keterbukaan informasi atas seri obligasi tersebut, dari pemberitahuan kesiapan dana pada 12 November 2026 hingga pelunasan pada 10 Desember, resmi ditutup oleh bursa."
   ],
   "fotoAdegan": "A commuter train departing a busy Indonesian railway platform at dusk, passengers waiting near the tracks.",
-  "takeaway": "Laporan ini positif bagi KAI karena menunjukkan pelunasan pokok dan bunga obligasi benar-benar terlaksana sesuai komitmen yang diumumkan sebulan sebelumnya, tanpa penundaan atau gagal bayar. Yang tersentuh adalah arus kas perusahaan, yaitu aliran uang masuk dan keluar dari kas KAI, karena pengeluaran tunai Rp1,1 triliun plus bunga Rp22,55 miliar ini langsung mengurangi kas tapi juga menghapus beban bunga periodik atas obligasi ini ke depan, sehingga pos beban bunga, yakni biaya yang dibayar perusahaan atas utangnya, akan berkurang pada laporan keuangan berikutnya. Dengan pembayaran ini, rangkaian keterbukaan informasi soal Obligasi II Seri B praktis selesai, dari pemberitahuan kesiapan dana pada 12 November sampai realisasi pembayaran pada 10 Desember. Yang perlu dipantau selanjutnya adalah apakah KAI atau wali amanat PT Bank Mega Tbk menerbitkan konfirmasi akhir bahwa seluruh kewajiban obligasi ini sudah tuntas tanpa sisa tunggakan.",
+  "takeaway": "Pengumuman ini positif bagi KAI karena bursa secara resmi menutup pencatatan Obligasi KAII02B tanpa ada catatan gagal bayar atau tunggakan, menandai akhir yang bersih dari seri obligasi ini. Pos yang tersentuh adalah arus kas, yaitu aliran uang masuk dan keluar dari kas perusahaan, yang sudah berkurang Rp1,1 triliun plus bunga Rp22,55 miliar saat pelunasan pada 10 Desember, sementara beban bunga, yakni biaya periodik atas utang ini, otomatis hilang dari laporan keuangan KAI ke depan karena obligasinya sudah lunas. Delisting ini bersifat administratif, bukan keuangan, karena hanya menghentikan perdagangan obligasi di bursa, bukan menimbulkan pembayaran baru. Yang perlu dipantau adalah tanggal efektif delisting itu sendiri, 14 Desember 2026, setelah itu seri KAII02B tidak lagi bisa diperjualbelikan di BEI, sehingga pemegang obligasi yang belum menerima pencairan dana melalui KSEI sebaiknya memastikan prosesnya selesai sebelum tanggal tersebut.",
   "sentimen": "positif",
   "peristiwa": "obligasi",
   "judulIdx": "Penyampaian Kesiapan Dana Untuk Pelunasan Efek Bersifat Utang Obligasi II Kereta Api Indonesia Tahun 2019 Seri B",
@@ -43588,6 +43924,14 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-10",
     "acara": "Pembayaran bunga ke-28 dan pelunasan pokok Obligasi II KAI Seri B"
+   },
+   {
+    "tanggal": "2026-12-13",
+    "acara": "Tanggal jatuh tempo Obligasi II KAI Seri B"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Obligasi II KAI Seri B resmi tidak tercatat dan tidak dapat diperdagangkan di BEI"
    }
   ],
   "pembaruan": [
@@ -43596,9 +43940,15 @@ var ARTICLES = [
     "ringkas": "KAI resmi melunasi pokok Rp1,1 triliun dan bunga Rp22,55 miliar Obligasi II Seri B pada 10 Desember, lebih cepat dari jatuh tempo 13 Desember.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KAII_E019_07827e02-b1e5-4b79-af13-c6216c3b53d3-20261210222136.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pembayaran Bunga Efek Bersifat Utang dan Pelunasan Pokok"
+   },
+   {
+    "tanggal": "2026-12-11T19:04:55",
+    "ringkas": "BEI mengumumkan Obligasi KAII02B resmi delisting dari perdagangan mulai 14 Desember 2026, menyusul pelunasan pokok dan bunga yang sudah tuntas.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_KAII_B012_578d8f90-a79b-4f06-a2c2-ebd44ad1b20e-20261211190514.pdf",
+    "judulIdx": "Pengumuman Jatuh Tempo Obligasi"
    }
   ],
-  "diperbarui": "2026-12-10T22:21:34"
+  "diperbarui": "2026-12-11T19:04:55"
  },
  {
   "slug": "rupslb-ketr-12-november-direktur-utama-diganti-ke-vidcy-octory",
@@ -64547,8 +64897,8 @@ var ARTICLES = [
  {
   "slug": "ranc-gelar-rupslb-9-desember-bahas-perubahan-kegiatan-usaha",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB RANC 9 Desember: [Pemanggilan] Resmi, Bahas Studi Kelayakan",
-  "deck": "Supra Boga Lestari (RANC) resmi mengirim pemanggilan RUPSLB 9 Desember 2026, mengungkap studi kelayakan penambahan usaha oleh KJPP Benedictus Darmapuspita dan penyesuaian KBLI 2025.",
+  "title": "RUPSLB RANC 9 Desember: [Disetujui] 4 Usaha Baru Termasuk Alkohol",
+  "deck": "RUPSLB RANC pada 9 Desember 2026 menyetujui penambahan 4 kegiatan usaha baru: minuman beralkohol, gudang dingin, pergudangan, dan distribusi besar farmasi, sesuai studi kelayakan KJPP.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 November 2026",
   "isoDate": "2026-11-02T11:06:21",
@@ -64559,16 +64909,16 @@ var ARTICLES = [
    "RANC",
    "RUPSLB",
    "Supra Boga Lestari",
-   "Perubahan Kegiatan Usaha"
+   "Perubahan Anggaran Dasar"
   ],
   "body": [
-   "Supra Boga Lestari Tbk (RANC) resmi menerbitkan surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 17 November 2026, menyusul pemberitahuan rencana rapat yang sudah diumumkan dua pekan sebelumnya. RUPSLB akan digelar Rabu, 9 Desember 2026 pukul 09.30 WIB di SBL Academy, Farmers Market Pondok Kopi, Jakarta Timur, serta bisa diikuti secara elektronik lewat eASY.KSEI. Pemanggilan ini memastikan Daftar Pemegang Saham yang berhak hadir ditetapkan pada 16 November 2026 (recording date), sehari sebelum pemanggilan ini terbit.",
-   "Dalam dokumen pemanggilan, Perseroan mengungkap bahwa Laporan Studi Kelayakan atas rencana penambahan kegiatan usaha disusun oleh Kantor Jasa Penilai Publik (KJPP) Benedictus Darmapuspita dan Rekan, dengan nomor laporan 00361/2.0103-00/BS/05/0121/1/X/2026 tertanggal 16 Oktober 2026. Laporan ini akan dipaparkan dan dibahas dalam RUPSLB sebelum pemegang saham dimintai persetujuan atas penambahan kegiatan usaha. Agenda RUPSLB juga mencakup penyesuaian kode dan uraian kegiatan usaha Perseroan saat ini dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 yang berlaku, sesuai aturan Badan Pusat Statistik. Dokumen ini masih belum merinci sektor usaha baru apa yang akan ditambahkan ke Pasal 3 anggaran dasar.",
-   "RUPSLB ini sebelumnya dijadwalkan atas permintaan Dewan Komisaris Perseroan lewat surat bernomor 172/CORSEC-SBL/X/2026 tanggal 19 Oktober 2026, bukan inisiatif direksi, dengan tujuan mengubah Pasal 3 anggaran dasar yang mengatur ruang lingkup bisnis resmi perusahaan. Pembahasan ini wajib disertai Laporan Studi Kelayakan sesuai Peraturan OJK No. 17/2020 tentang transaksi material dan perubahan kegiatan usaha.",
-   "Bahan RUPSLB, termasuk Laporan Studi Kelayakan, tersedia bagi pemegang saham sejak tanggal pemanggilan ini, 17 November 2026, hingga hari rapat, dan bisa diunduh di ranchmarket.co.id serta eASY.KSEI. Pemegang saham yang ingin memberi kuasa secara elektronik (e-Proxy) lewat eASY.KSEI bisa melakukannya sampai 8 Desember 2026, sehari sebelum RUPSLB berlangsung."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Supra Boga Lestari Tbk (RANC) resmi digelar Rabu, 9 Desember 2026, pukul 09.41 hingga 09.59 WIB di SBL Academy, Farmers Market Pondok Kopi, Jakarta Timur, dan menyetujui penambahan empat kegiatan usaha baru. Berdasarkan Laporan Studi Kelayakan yang disusun KJPP Benedictus Darmapuspita dan Rekan, empat lini baru yang disetujui adalah KBLI 47221 (perdagangan eceran minuman beralkohol), KBLI 52109 (pergudangan dan penyimpanan lainnya), KBLI 52102 (aktivitas gudang dingin), dan KBLI 46441 (perdagangan besar sediaan farmasi untuk manusia atau PBF). Keputusan ini sekaligus mengubah Pasal 3 Anggaran Dasar Perseroan yang mengatur ruang lingkup bisnis resmi perusahaan.",
+   "RUPSLB dihadiri pemegang saham yang mewakili 1.489.346.431 saham, atau 95,2 persen dari 1.564.487.500 total saham beredar Perseroan. Seluruh saham yang hadir menyetujui agenda ini tanpa ada suara menolak maupun abstain, dan tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat selama rapat. Rapat dipimpin oleh Komisaris Utama Kusumo Martanto, dengan notaris Rudy Siswanto, S.H. yang mencatat risalah resminya.",
+   "RUPSLB ini sebelumnya dijadwalkan atas permintaan Dewan Komisaris lewat surat 19 Oktober 2026, dengan pemanggilan resmi diterbitkan 17 November 2026. Saat pemanggilan terbit, Perseroan baru mengungkap bahwa KJPP Benedictus Darmapuspita menyusun Laporan Studi Kelayakan tertanggal 16 Oktober 2026, tanpa merinci sektor usaha baru yang dibidik. Kini terungkap bahwa penambahan usaha itu mencakup penjualan minuman beralkohol dan distribusi besar farmasi, dua segmen yang berbeda dari bisnis inti RANC sebagai peritel bahan makanan premium.",
+   "Selain menambah empat lini usaha baru, keputusan RUPSLB juga menyesuaikan seluruh kode dan uraian kegiatan usaha Perseroan, baik kegiatan usaha utama maupun penunjang, mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 sesuai aturan Badan Pusat Statistik. RUPSLB memberi kuasa kepada Direksi dan Dewan Komisaris untuk menuangkan keputusan ini ke akta notaris dan mengurus persetujuan perubahan anggaran dasar ke instansi berwenang."
   ],
   "fotoAdegan": "Shoppers browsing fresh produce aisles in a modern Indonesian supermarket, bright overhead lighting, stocked shelves in soft focus",
-  "takeaway": "Laporan ini tetap netral bagi RANC, karena rangkaian pemberitahuan sampai pemanggilan ini hanya memastikan RUPSLB berjalan sesuai jadwal dan membuka siapa penyusun studi kelayakannya, tanpa mengungkap sektor usaha baru yang sebenarnya akan dimasuki perusahaan. Perubahan Pasal 3 anggaran dasar menyentuh ruang lingkup bisnis resmi perusahaan, yang bisa menambah sumber pendapatan dan memengaruhi laba per saham jika lini usaha baru itu benar dijalankan, sehingga regulator mewajibkan Laporan Studi Kelayakan, semacam kajian independen yang menilai apakah rencana bisnis baru itu masuk akal secara finansial, dipaparkan dulu ke pemegang saham sebelum pemungutan suara. Yang perlu dipantau berikutnya adalah hasil pemungutan suara dalam RUPSLB pada 9 Desember 2026 yang menentukan apakah penambahan kegiatan usaha disetujui, serta isi lengkap Laporan Studi Kelayakan yang kini bisa diunduh di ranchmarket.co.id untuk mengetahui sektor usaha yang sebenarnya dibidik Perseroan, dengan batas akhir pemberian kuasa elektronik pada 8 Desember 2026.",
+  "takeaway": "Hasil RUPSLB ini netral bagi RANC: pemegang saham memang resmi menyetujui perluasan ruang gerak bisnis lewat empat kegiatan usaha baru, yakni perdagangan eceran minuman beralkohol, pergudangan, gudang dingin, dan distribusi besar farmasi, tetapi dokumen ini tidak menyebut nilai investasi, target pendapatan, atau jadwal realisasi apa pun dari lini-lini itu. Perubahan ini menyentuh Pasal 3 anggaran dasar, yaitu daftar resmi bidang usaha yang boleh dijalankan perusahaan, bukan laporan keuangan, sehingga belum ada angka ekuitas, arus kas, atau laba per saham yang berubah hari ini, dan dampaknya baru akan terasa kalau lini usaha baru itu benar dijalankan dan menghasilkan pendapatan. Dukungan pemegang saham juga bulat, seluruh 1.489.346.431 saham yang hadir atau 95,2 persen dari total saham beredar menyetujui tanpa suara menolak maupun abstain, menandakan tidak ada friksi internal soal rencana ini. Yang perlu dipantau berikutnya adalah proses pendaftaran akta perubahan anggaran dasar ke instansi berwenang serta apakah RANC benar mengurus izin usaha untuk penjualan minuman beralkohol dan distribusi farmasi, dua sektor yang berbeda jauh dari bisnis inti supermarketnya selama ini.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -64576,9 +64926,15 @@ var ARTICLES = [
     "ringkas": "RANC resmi memanggil RUPSLB 9 Desember, Laporan Studi Kelayakan disusun KJPP Benedictus Darmapuspita untuk penambahan usaha dan penyesuaian KBLI 2025.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8cf91cda01_3b47863f4b.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-11T16:59:20",
+    "ringkas": "RUPSLB RANC menyetujui 4 usaha baru: minuman beralkohol, gudang dingin, pergudangan, dan distribusi farmasi, disetujui 100% suara hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_RANC_E013_a2b3c0c5-36e5-4313-b1e9-995712faed0b-20261211165923.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-17T11:03:33",
+  "diperbarui": "2026-12-11T16:59:20",
   "jadwal": [
    {
     "tanggal": "2026-11-16",

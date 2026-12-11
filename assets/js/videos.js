@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Mk_yXMNLOpI",
+  "title": "BPJS Kesehatan Gandeng tvOne dan JIEP Lindungi Pekerja",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Utama",
+  "summary": "BPJS Kesehatan berkolaborasi dengan tvOne dan PT JIEP menggelar program pemberdayaan sekaligus perlindungan sosial bagi pekerja dan warga di kawasan industri Pulogadung.",
+  "takeaway": "Program ini relevan bagi isu ketenagakerjaan karena menyangkut perluasan jaminan sosial bagi pekerja di kawasan industri.",
+  "terbit": "2026-12-11T16:33:07+00:00"
+ },
+ {
   "id": "xjzft1f9crc",
   "title": "Strategi Pemerintah Jaga Daya Beli Kelas Menengah ke Bawah",
   "category": "Makroekonomi",

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Mk_yXMNLOpI",
+  "title": "BPJS Kesehatan Gandeng tvOne dan JIEP Lindungi Pekerja",
+  "category": "Ketenagakerjaan",
+  "program": "Kabar Utama",
+  "summary": "BPJS Kesehatan berkolaborasi dengan tvOne dan PT JIEP menggelar program pemberdayaan sekaligus perlindungan sosial bagi pekerja dan warga di kawasan industri Pulogadung.",
+  "takeaway": "Program ini relevan bagi isu ketenagakerjaan karena menyangkut perluasan jaminan sosial bagi pekerja di kawasan industri."
+ },
+ {
   "id": "xjzft1f9crc",
   "title": "Strategi Pemerintah Jaga Daya Beli Kelas Menengah ke Bawah",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Kenaikan tajam harga kedelai sebagai bahan baku utama membuat usaha tahu skala kecil di Kulon Progo mengalami tekanan biaya produksi yang cukup berat.",
   "takeaway": "Lonjakan harga komoditas kedelai penting diikuti karena berdampak langsung pada kelangsungan usaha mikro dan kecil berbasis pangan."
- },
- {
-  "id": "pmyvPAlO_9g",
-  "title": "Kadin DKI Jakarta Beri Penghargaan ke 30 Perusahaan",
-  "category": "Bisnis",
-  "program": "Kabar Pagi",
-  "summary": "Kadin DKI Jakarta memberikan penghargaan kepada sekitar 30 perusahaan yang lolos seleksi Kadin DKI Jakarta Award 2026 atas kinerja yang produktif dan berdampak.",
-  "takeaway": "Ajang ini memberi gambaran pelaku usaha di Jakarta yang dinilai berkinerja baik, relevan bagi pembaca yang mengikuti dinamika dunia bisnis ibu kota."
  }
 ];

@@ -588,7 +588,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran pers ini baru sebatas agenda dan jadwal, bukan hasil akhir: posisi Indonesia sedang dirundingkan dari tingkat teknis sampai naskah deklarasi pemimpin yang rencananya diteken pada 14-15 Desember 2026. Pihak yang paling berpotensi terdampak adalah pelaku usaha yang mengincar kerja sama dagang dan investasi dengan Amerika Serikat, karena pemerintah membuka forum bisnis dan penjajakan kesepakatan baru di sela-sela pertemuan itu. Yang masih belum bisa dipastikan dari sini adalah isi final rancangan deklarasi dan apakah penjajakan kesepakatan bisnis Indonesia-Amerika Serikat benar berlanjut sampai tanda tangan, karena keduanya masih dalam tahap negosiasi menjelang KTT. Itu akan mulai terlihat begitu KTT berlangsung dan hasil forum CEO maupun teks final deklarasi diumumkan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",

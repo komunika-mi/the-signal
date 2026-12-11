@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "amran-jadi-wapres-analis-nilai-beri-sentimen-positif",
+  "category": "Pasar Modal",
+  "title": "Amran Jadi Wapres, Analis Nilai Beri Sentimen [Positif]",
+  "deck": "Analis pasar modal menilai terpilihnya Andi Amran Sulaiman sebagai Wapres bisa meredakan ketidakpastian politik dan memicu aksi beli saham murah, meski penguatan IHSG diperkirakan masih terbatas.",
+  "image": "assets/img/amran-jadi-wapres-analis-nilai-beri-sentimen-positif.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T02:00:38+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483254-terpilihnya-amran-sulaiman-jadi-wapres-beri-sentimen-positif-ke-pasar-saham",
+  "tags": [
+   "Amran Sulaiman",
+   "Wakil Presiden",
+   "IHSG",
+   "Pasar Saham"
+  ],
+  "body": [
+   "Andi Amran Sulaiman resmi ditetapkan sebagai Wakil Presiden ke-15 Republik Indonesia melalui musyawarah mufakat dalam Sidang Paripurna MPR RI di Jakarta, Jumat (11/12/2026). Analis pasar modal Elandry Pratama menilai peristiwa ini berpotensi memberi sentimen positif bagi pasar saham karena bisa meredakan ketidakpastian politik yang sebelumnya membayangi pelaku pasar.",
+   "Menurut Elandry, meredanya ketidakpastian politik berpotensi memicu aksi beli saham yang harganya dianggap sudah turun terlalu dalam, atau yang biasa disebut bargain hunting. Optimisme pelaku pasar juga bertumpu pada rekam jejak Amran di sektor pertanian, yang diharapkan memperkuat ketahanan pangan, menjaga stabilitas harga kebutuhan pokok, dan menekan ketergantungan impor. Namun Elandry menegaskan dampak nyatanya baru akan terlihat jika kebijakan tersebut benar terealisasi secara konsisten.",
+   "Proses pemilihan di MPR berlangsung melalui aklamasi setelah Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono, yang juga calon wakil presiden nomor urut 2, mempersilakan Amran dipilih demi menjaga kekompakan dan mendukung visi Presiden Prabowo Subianto. Ketua MPR RI Ahmad Muzani mengumumkan keputusan itu disetujui bulat oleh seluruh anggota MPR.",
+   "Pada hari yang sama, Indeks Harga Saham Gabungan justru ditutup melemah 117,87 poin atau 2,22 persen ke level 5.194,49, sementara indeks LQ45 turun 13,14 poin atau 2,36 persen ke 534,59. Transaksi hari itu mencapai 1,08 juta kali dengan 27,51 miliar lembar saham senilai Rp9,59 triliun, dengan 128 saham menguat berbanding 554 saham melemah. Elandry mengingatkan bahwa investor tetap mencermati arus dana asing, stabilitas nilai tukar rupiah, arah suku bunga bank sentral Amerika Serikat, serta dinamika geopolitik di Timur Tengah."
+  ],
+  "fotoAdegan": "Workers harvesting rice in flooded paddies at sunrise, misty hills in the background, rural Indonesia farmland scene",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/08/14/6a7ef97b6908c-ilustrasi-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-bei_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah kursi Wapres yang kini terisi lewat aklamasi MPR, dan klaim analis bahwa ini meredakan ketidakpastian politik di mata pelaku pasar saham. Yang terdampak langsung adalah investor di pasar modal, lalu secara tidak langsung sektor pertanian dan pangan karena optimisme pasar digantungkan pada rekam jejak Amran di bidang itu. Tapi arah yang lebih jujur terbaca dari data hari itu sendiri, IHSG justru melemah 2,22 persen tepat saat pengangkatan diumumkan, yang menunjukkan sentimen politik domestik ini kalah kuat dibanding tekanan dari luar negeri seperti arah suku bunga bank sentral Amerika Serikat dan pergerakan nilai tukar rupiah. Dengan kata lain, kelegaan politik ini lebih mungkin jadi faktor peredam gejolak jangka pendek ketimbang pendorong kenaikan saham yang nyata. Yang akan memastikan arah ini adalah pergerakan IHSG dalam beberapa hari perdagangan berikutnya serta kebijakan pangan konkret pertama yang diambil Amran setelah resmi menjabat.",
+  "imageV": "mxjhe19u"
+ },
+ {
   "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
   "category": "Aksi Korporasi",
   "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
@@ -588,7 +615,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran pers ini baru sebatas agenda dan jadwal, bukan hasil akhir: posisi Indonesia sedang dirundingkan dari tingkat teknis sampai naskah deklarasi pemimpin yang rencananya diteken pada 14-15 Desember 2026. Pihak yang paling berpotensi terdampak adalah pelaku usaha yang mengincar kerja sama dagang dan investasi dengan Amerika Serikat, karena pemerintah membuka forum bisnis dan penjajakan kesepakatan baru di sela-sela pertemuan itu. Yang masih belum bisa dipastikan dari sini adalah isi final rancangan deklarasi dan apakah penjajakan kesepakatan bisnis Indonesia-Amerika Serikat benar berlanjut sampai tanda tangan, karena keduanya masih dalam tahap negosiasi menjelang KTT. Itu akan mulai terlihat begitu KTT berlangsung dan hasil forum CEO maupun teks final deklarasi diumumkan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",

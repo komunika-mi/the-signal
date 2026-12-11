@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "amran-jadi-wapres-analis-nilai-beri-sentimen-positif",
+  "category": "Pasar Modal",
+  "title": "Amran Jadi Wapres, Analis Nilai Beri Sentimen [Positif]",
+  "deck": "Analis pasar modal menilai terpilihnya Andi Amran Sulaiman sebagai Wapres bisa meredakan ketidakpastian politik dan memicu aksi beli saham murah, meski penguatan IHSG diperkirakan masih terbatas.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/amran-jadi-wapres-analis-nilai-beri-sentimen-positif.jpg",
+  "imageV": "mxjhe19u",
+  "tags": [
+   "Amran Sulaiman",
+   "Wakil Presiden",
+   "IHSG",
+   "Pasar Saham"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483254-terpilihnya-amran-sulaiman-jadi-wapres-beri-sentimen-positif-ke-pasar-saham"
+ },
+ {
   "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
   "category": "Aksi Korporasi",
   "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
@@ -6491,22 +6508,6 @@ var ARTICLES = [
    "Ekuitas Negatif"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_9998121e-0d5e-494d-8247-8d495116277f-20261203212110.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vern-gugatan-rp10-6-m-ditolak-di-banding-2-kasus-baru-muncul",
-  "category": "Aksi Korporasi",
-  "title": "VERN: Gugatan Rp10,6 M [Ditolak] di Banding, 2 Kasus Baru Muncul",
-  "deck": "VERN menjelaskan ke Bursa tiga gugatan: klaim Rp10,6 miliar dari mantan karyawan ditolak di banding, dua gugatan baru pemeran sinetron senilai Rp5,07 miliar masih dalam mediasi.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VERN",
-   "gugatan hukum",
-   "Bursa Efek Indonesia",
-   "Verona Indah Pictures"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_VERN_E023A_61881ea9-b38e-48ea-bc3b-303c69c6527b-20261203202022.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-10T12:15:59.633+07:00",
+ "diperbarui": "2026-12-11T14:19:51.528+07:00",
  "entri": [
+  {
+   "id": "2026-12-11-2",
+   "edisi": "2026-12-11",
+   "benang": "Bursa Pelototi Volatilitas MRAT dan EKAD",
+   "klaim": "Lonjakan harga saham MRAT dan EKAD berasal dari aktivitas transaksi pasar, bukan perubahan fundamental yang sedang disembunyikan perusahaan.",
+   "penanda": "Tindak lanjut BEI berupa notasi khusus atau Unusual Market Activity jika volatilitas berlanjut setelah surat balasan resmi 9 Desember 2026",
+   "tenggat": null,
+   "tenggatLabel": "jika volatilitas berlanjut setelah bantahan resmi ini",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-11-1",
+   "edisi": "2026-12-11",
+   "benang": "CBRE dan NIRO Hadapi Tenggat Modal Desember",
+   "klaim": "Tekanan modal yang membesar pada CBRE dan NIRO akan terjawab arahnya, mereda atau justru melebar, lewat hasil RUPSLB ketiga CBRE dan kelancaran pembayaran MTN NIRO.",
+   "penanda": "Hasil RUPSLB ketiga CBRE pada 16 Desember 2026 dan kelancaran pembayaran MTN Rp750 miliar NIRO yang jatuh tempo 21 Desember 2026",
+   "tenggat": "2026-12-21",
+   "tenggatLabel": "RUPSLB ketiga CBRE pada 16 Desember 2026 dan jatuh tempo MTN NIRO pada 21 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-10-2",
    "edisi": "2026-12-10",
@@ -591,8 +613,13 @@ var RAPOR = {
    "penanda": "Yang perlu dipantau berikutnya adalah tanggal efektif pernyataan pendaftaran dari OJK pada 11 Desember 2026, serta penetapan harga pelaksanaan dan rasio HMETD final sebelum periode perdagangan dimulai 29 Desember 2026.",
    "tenggat": "2026-12-11",
    "tenggatLabel": "11 Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "rights-issue-giaa-dilusi-maks-37-92-efektif-ojk-11-des",
+    "judul": "Rights Issue GIAA: Dilusi Maks 37,92%, Efektif OJK 11 Des",
+    "tanggal": "10 Desember 2026",
+    "alasan": "Artikel ini melaporkan rights issue GIAA dengan dilusi maksimal 37,92% dan pernyataan pendaftaran OJK efektif 11 Desember 2026 sesuai yang dipantau, serta mengonfirmasi setoran mayoritas berbentuk saham (terkait GMF AeroAsia), menunjukkan proses berjalan sesuai jadwal yang diklaim."
+   }
   },
   {
    "id": "arah-go-private-emiten-2026-11-12",
@@ -1057,7 +1084,7 @@ var RAPOR = {
    "penanda": "Laporan ini negatif bagi ADCP karena PEFINDO mempertahankan status pengawasan ketat dengan kecenderungan turun, menilai ada probabilitas tinggi perusahaan gagal membayar kupon Sukuk Ijarah yang jatuh tempo 26 Oktober 2026, sejalan dengan…",
    "tenggat": "2026-10-26",
    "tenggatLabel": "26 Oktober 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

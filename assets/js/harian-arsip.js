@@ -2,6 +2,35 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-11",
+  "tanggalLabel": "Jumat, 11 Desember 2026",
+  "judul": "Tenggat Desember Uji Napas Keuangan Emiten Kecil",
+  "ringkas": "Sorotan pasar modal domestik hari ini datang dari dua arah yang saling melengkapi: tekanan modal di emiten kecil yang mengarah ke tanggal jatuh tempo konkret akhir tahun, dan pengawasan bursa atas lonjakan harga saham yang menurut emitennya sendiri tak berdasar informasi baru.",
+  "benang": [
+   {
+    "judul": "CBRE dan NIRO Hadapi Tenggat Modal Desember",
+    "isi": "Ekuitas CBRE sudah berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, setelah rencana penambahan modal lewat rights issue PMHMETD I dua kali gagal efektif dan kini bergantung pada RUPSLB ketiga 16 Desember 2026. NIRO berada di posisi berbeda namun arahnya serupa, rasio utang terhadap ekuitasnya naik ke 5 kali dalam setengah tahun terakhir meski lembaga pemeringkat KRI masih mengafirmasi BBB+ stabil, sementara MTN senilai Rp750 miliar jatuh tempo 21 Desember 2026. Keduanya menunjukkan tekanan modal yang membesar di balik proses korporasi yang tampak berjalan normal. Yang akan menjawab apakah tekanan ini mereda atau justru melebar adalah dua tanggal itu sendiri, hasil RUPSLB CBRE pada 16 Desember dan kelancaran pembayaran MTN NIRO pada 21 Desember."
+   },
+   {
+    "judul": "Bursa Pelototi Volatilitas MRAT dan EKAD",
+    "isi": "Dalam rentang beberapa hari yang berdekatan, BEI meminta penjelasan dari MRAT dan EKAD soal lonjakan volatilitas transaksi saham masing-masing, dan surat balasan 9 Desember 2026 untuk EKAD maupun MRAT berisi jawaban yang sama, tidak ada informasi material tersembunyi atau rencana aksi korporasi yang memicu pergerakan harga. Pola ini mengarah jelas ke satu kesimpulan, lonjakan harga di dua saham lapis dua ini berasal dari aktivitas transaksi pasar, bukan perubahan fundamental yang sedang disembunyikan perusahaan. Hal konkret yang akan menguatkan atau mematahkan pembacaan ini adalah apakah BEI menindaklanjuti dengan notasi khusus atau Unusual Market Activity jika volatilitas berlanjut setelah bantahan resmi ini."
+   }
+  ],
+  "penutup": "Dalam sepekan ke depan, yang paling menentukan adalah hasil RUPSLB CBRE pada 16 Desember dan jatuh tempo MTN NIRO pada 21 Desember, dua titik yang akan memperlihatkan apakah tekanan modal di emiten kecil mulai teratasi atau makin melebar.",
+  "jumlahBahan": 8,
+  "bahanSlug": [
+   "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
+   "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
+   "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
+   "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
+   "cpin-dematerialisasi-saham-lapor-sks-ke-bae-hingga-2030",
+   "volatilitas-saham-ekad-tak-ada-info-material-baru",
+   "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
+   "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027"
+  ],
+  "dibuat": "2026-12-11T07:14:26.327Z"
+ },
+ {
   "tanggal": "2026-12-10",
   "tanggalLabel": "Kamis, 10 Desember 2026",
   "judul": "Optimisme Pertumbuhan Terkonfirmasi, Ekspor Meluas",
@@ -2449,105 +2478,5 @@ var HARIAN_ARSIP = [
    "adhi-perjanjian-restrukturisasi-utang-mra-resmi-efektif"
   ],
   "dibuat": "2026-10-26T20:04:25.473Z"
- },
- {
-  "tanggal": "2026-10-23",
-  "tanggalLabel": "Jumat, 23 Oktober 2026",
-  "judul": "Buyback Meluas, Utang BUMN Karya Menumpuk, Dilusi Berlanjut",
-  "ringkas": "Buyback besar-besaran meluas ke emiten raksasa saat IHSG justru menguat, sementara tekanan utang di BUMN karya dan pola dilusi saham di emiten kecil terus berjalan tanpa jeda.",
-  "benang": [
-   {
-    "judul": "Tekanan Utang BUMN Karya Melebar",
-    "isi": "Dalam sepekan terakhir, tekanan utang di perusahaan konstruksi pelat merah terus menumpuk. RUPSU sukuk WIKA dua kali gagal mengambil keputusan pada 21 Oktober, pertama karena suara setuju penyelesaian bagi hasil ke-14 dan ke-15 hanya 48,2 persen, lalu usulan penjadwalan ulang bagi hasil ke-22 dan ke-23 ditolak 71,4 persen suara, keduanya jauh dari syarat 75 persen. PTPP bahkan sudah gagal membayar bunga obligasi dan bagi hasil sukuk yang jatuh tempo 22 Oktober, sehingga BEI melanjutkan suspensi sahamnya dengan alasan eksplisit soal kelangsungan usaha. ADHI masih mencatat laba bersih yang melonjak tiga kali lipat jadi Rp15,34 miliar, tapi arus kas operasinya berbalik negatif dan kas perusahaan menyusut separuh. Arahnya sudah terlihat jelas memburuk di sektor ini, yang akan menegaskannya adalah apakah WIKA berhasil menjadwalkan ulang RUPSU berikutnya atau PTPP bisa melunasi kupon susulan sebelum jatuh ke status gagal bayar penuh."
-   },
-   {
-    "judul": "Buyback Darurat Meluas ke Emiten Besar",
-    "isi": "Pola buyback yang muncul kemarin kini terlihat lebih sistemik, bukan sekadar kasus satu dua emiten. Indofood, Indofood CBP, dan London Sumatra sama-sama menyiapkan buyback maksimal Rp750 miliar dari kas internal dengan periode yang sama, 26 Oktober hingga 31 Desember 2026, memakai aturan OJK soal pasar bergejolak. Padahal pada hari pengumuman ini IHSG justru menguat 0,95 persen ke 5.439,26, bukan sedang jatuh tajam seperti kondisi yang biasanya memicu aturan itu. Arah polanya sudah jelas meluas, dari sekadar respons darurat menjadi semacam cara baku memakai kas perusahaan besar. Hal yang akan menegaskan apakah ini terus berlanjut adalah sikap OJK menjelang akhir tahun, apakah kelonggaran aturan buyback tanpa RUPS ini diperpanjang atau dicabut begitu volatilitas pasar mengendur."
-   },
-   {
-    "judul": "Dilusi Saham Non-Proporsional Terus Muncul",
-    "isi": "Di tengah OJK mencatat total denda Rp2,52 triliun ke pelanggar pasar modal, dengan tiga kasus DSSA, BREN, dan CUAN menyumbang Rp2,1 triliun atau sekitar 83 persen dari seluruhnya, kasus dilusi baru tetap bermunculan dari emiten lain. VIVA mengonfirmasi dilusi 72,35 persen dari penambahan modal tanpa hak memesan efek terlebih dahulu ke dua pihak afiliasi pengendali, menekan free float publik ke 15,04 persen. UVCR merevisi rencana serupa, menerbitkan hingga 200 juta saham baru atau 9,99 persen ke satu investor tunggal tanpa ditawarkan ke pemegang saham lama. UNSP memang berhasil membalik ekuitas jadi positif Rp2,77 triliun, tetapi lewat konversi utang yang mendilusi pemegang saham lama hingga 13 kali lipat. Arahnya sudah jelas, pola penambahan modal yang menggerus porsi pemegang saham publik ini terus berjalan meski pengawasan pasar modal sedang disorot."
-   }
-  ],
-  "penutup": "Yang paling menentukan pekan depan adalah mulainya periode buyback massal pada 26 Oktober dan apakah PTPP serta WIKA bisa keluar dari status gagal bayar sebelum tenggat pembayaran berikutnya.",
-  "jumlahBahan": 75,
-  "bahanSlug": [
-   "pssi-tetapkan-rasio-pembagian-saham-treasuri-1-30-rupslb-28-okt",
-   "pssi-ralat-rencana-distribusi-172-juta-saham-treasuri",
-   "psgo-pks-anak-usaha-terbakar-kontribusi-30-pendapatan-terhenti",
-   "psgo-ungkap-asuransi-rp267-6-miliar-untuk-pks-nusa-yang-terbakar",
-   "pura-restrukturisasi-utang-ke-mandiri-bunga-ditangguhkan-3-bulan",
-   "esdm-targetkan-seluruh-desa-berlistrik-pada-2029",
-   "esdm-kerek-target-penerimaan-jadi-rp165-triliun",
-   "kemendag-klaim-ekspor-tumbuh-4-74-persen-di-dua-tahun-kabinet",
-   "umkm-kriya-yogyakarta-dibekali-aturan-ekspor-ke-uni-eropa",
-   "icbp-indofood-tambah-saham-jadi-80-56-volatilitas",
-   "sger-siap-lunasi-obligasi-rp273-6-miliar-jatuh-tempo-25-oktober",
-   "adhi-laba-pemilik-melonjak-tapi-arus-kas-operasi-negatif",
-   "wika-divestasi-saham-winner-ke-wika-rekon-rp641-juta",
-   "wika-rupsu-sukuk-gagal-keputusan-usulan-ditolak-51-8",
-   "wika-usulan-sukuk-ditolak-lagi-71-4-suara-tak-setuju",
-   "enrg-catatkan-obligasi-rp500-miliar-tahap-v-di-bei",
-   "soho-jual-seluruh-saham-di-pfizer-indonesia-ke-pfizer-hong-kong",
-   "prda-siapkan-stock-split-rupslb-digelar-23-november",
-   "lsip-siapkan-buyback-saham-rp750-miliar-hingga-akhir-2026",
-   "vtny-laba-bersih-anjlok-82-pada-kuartal-iii-2026",
-   "viva-jelaskan-ke-bei-pmthmetd-dilusi-saham-72-35",
-   "indf-siapkan-rp750-miliar-untuk-buyback-saham",
-   "icbp-siapkan-buyback-rp750-miliar-di-tengah-pasar-bergejolak",
-   "ekonomi-digital-ri-tembus-us-100-miliar-terbesar-di-asia-tenggara",
-   "bi-perkuat-sinergi-jaga-inflasi-pangan-di-sulampua",
-   "doid-ekuitas-buma-anjlok-94-89-persen-ke-semester-i-2026",
-   "buka-bukukan-rugi-rp881-miliar-di-sembilan-bulan-2026",
-   "uvcr-revisi-rencana-terbitkan-200-juta-saham-baru-picu-dilusi",
-   "uvcr-jelaskan-rincian-dana-pmthmetd-rp27-miliar-di-rupslb",
-   "ojk-jatuhkan-denda-rp2-52-triliun-ke-pelanggar-pasar-modal",
-   "tgra-ganti-lapkeu-q3-jadi-audited-sinyal-rights-issue",
-   "unsp-catat-dilusi-13-kali-lipat-saat-ekuitas-balik-positif",
-   "prda-buyback-capai-2-87-harga-beli-tembus-rp3-586",
-   "msin-bagikan-materi-pubex-laba-bersih-h1-naik-14-pubex",
-   "ptpp-gagal-bayar-kupon-obligasi-saham-disuspensi-lanjut",
-   "mknt-resmi-keluar-dari-pemantauan-khusus-bei-efektif-26-oktober",
-   "koni-bantah-ada-info-material-di-balik-volatilitas-sahamnya",
-   "zp-sesuaikan-waran-sido-usai-dividen-interim-rp10-saham",
-   "pskt-jelaskan-volatilitas-saham-singgung-rencana-buyback",
-   "pegadaian-raih-penghargaan-inovasi-asia-2026",
-   "pajak-ntb-tembus-rp2-18-triliun-tumbuh-15-36",
-   "xmes-manajer-investasi-etf-emas-ganti-ke-danareksa",
-   "ipac-apac-tawar-tender-rp250-saham-demi-go-private",
-   "xmsk-manajer-investasi-etf-sri-kehati-beralih-ke-danareksa",
-   "btps-laba-9-bulan-naik-7-ke-rp1-01-triliun-aset-rp24-t",
-   "xmlf-ganti-manajer-investasi-jadi-danareksa-im-efektif-23-oktober",
-   "xdes-manajer-investasi-gold-etf-syariah-beralih-ke-danareksa",
-   "cfin-kuartal-iii-laba-naik-13-liabilitas-turun-24",
-   "sido-bagi-dividen-interim-rp300-miliar-rp10-per-saham",
-   "xdif-manajer-investasi-beralih-ke-danareksa-usai-merger-bumn",
-   "ipcc-laba-9-bulan-turun-6-9-jadi-rp177-2-miliar",
-   "jelang-nataru-pemerintah-waspadai-lonjakan-harga-cabai",
-   "baik-ganti-komisaris-utama-jadi-yeni-isnawati",
-   "arto-jadwalkan-mesop-tahap-i-periode-ii-harga-rp1-550",
-   "nsss-jadwalkan-rupslb-1-desember-cum-date-6-november",
-   "ultj-jadwalkan-ulang-rupslb-ojk-minta-klarifikasi-rights-issue",
-   "pack-jelaskan-detail-akuisisi-nikel-dan-rights-issue-dalam-koreksi",
-   "presiden-prabowo-targetkan-kredit-rakyat-rp400-triliun-di-2027",
-   "kilang-balikpapan-99-persen-rampung-stok-bbm-dipastikan-aman",
-   "india-hentikan-penyelidikan-antisubsidi-kaca-ri",
-   "uang-beredar-tumbuh-8-3-meski-penyaluran-kredit-melambat",
-   "bjlb01-dana-amortisasi-pokok-rp100-m-siap-dibayar-31-okt",
-   "bwpt-dana-sukuk-rp40-miliar-tuntas-dibelanjakan-untuk-cpo",
-   "bwpt-dana-obligasi-rp98-3-miliar-tuntas-lunasi-utang-bank",
-   "rgas-pendapatan-9-bulan-anjlok-52-arus-kas-operasi-negatif",
-   "mknt-ganti-nama-ke-remitra-ekuitas-jadi-positif",
-   "harga-emas-antam-turun-lagi-ke-rp2-540-000-per-gram",
-   "ocap-defisiensi-modal-melebar-ke-rp302-85-miliar-di-kuartal-iii",
-   "supr-protelindo-rampungkan-tender-saham-publik-3-periode",
-   "totl-gelar-rupslb-16-november-bahas-perubahan-direksi",
-   "hero-jawab-bei-soal-anjloknya-saham-8-07-volatilitas",
-   "pidl-tawarkan-obligasi-dan-sukuk-rp3-5-triliun-tahap-ii",
-   "akra-cetak-laba-rp2-44-triliun-di-kuartal-iii-2026",
-   "wamen-investasi-raih-honorary-fellow-dari-asean-di-cafeo-44",
-   "mytx-catat-laba-semu-dari-kurs-ekuitas-masih-minus-rp559-m"
-  ],
-  "dibuat": "2026-10-23T18:35:30.803Z"
  }
 ];

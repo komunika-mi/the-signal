@@ -3,6 +3,112 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
+  "deck": "Public Expose Tahunan ASMI digelar 16 Desember 2026; ekuitas interim per September tercatat Rp268,1 miliar dengan rasio solvabilitas 151,08 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T23:56:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASMI_E003_0d034780-30f9-4f8c-9b8e-953e015acb99-20261211235658.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASMI",
+  "tags": [
+   "ASMI",
+   "asuransi",
+   "public expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Asuransi Maximus Graha Persada Tbk (ASMI) akan menggelar Public Expose Tahunan 2026 pada Rabu, 16 Desember 2026, melalui Zoom. Materi yang diunggah ke keterbukaan informasi Bursa Efek Indonesia menyertakan struktur pemegang saham per 30 November 2026: PT Asuransi Jiwa Kresna memegang 2.684.208.800 saham atau 29,96 persen, PT Indomitra Prima Sejati memegang 90.215.000 saham atau 1,01 persen, dan sisanya 6.183.956.660 saham atau 69,03 persen dipegang publik yang masing-masing di bawah 5 persen, dari total 8.958.380.460 saham beredar. Susunan pengurus yang disampaikan terdiri dari Komisaris Utama ML Denny Tewu, Komisaris Independen Hendra Sudjaka dan Muhamad Idrus, dengan Direktur Utama Jemmy Atmadja didampingi Direktur Norvin Osel dan Lianny.",
+   "Materi tersebut juga memuat kinerja keuangan interim per 30 September 2026. Total aset Perseroan tercatat Rp1,02 triliun, dengan total liabilitas Rp747,8 miliar dan ekuitas Rp268,1 miliar, serta rasio solvabilitas 151,08 persen. Pendapatan jasa asuransi turun tipis dari Rp1.163,95 miliar pada sembilan bulan pertama 2025 menjadi Rp1.161,18 miliar pada periode yang sama tahun ini, sementara beban jasa asuransi turun 19,1 persen dari Rp272,83 miliar menjadi Rp220,64 miliar. Setelah memperhitungkan beban kontrak reasuransi yang naik dari Rp872,54 miliar menjadi Rp886,57 miliar, hasil jasa asuransi neto Perseroan naik dari Rp18,59 miliar menjadi Rp53,97 miliar.",
+   "Dalam materi strategi, manajemen menyebut lima upaya: disiplin underwriting yang menekan beban jasa asuransi, bauran portofolio yang lebih selektif termasuk lini kendaraan bermotor, perluasan kanal distribusi lewat bank, multifinance, pialang, dan agen, pengelolaan klaim melalui survei risiko dan strategi anti-fraud, serta efisiensi lewat digitalisasi core system dan otomasi penerbitan polis. Perseroan juga melaporkan bahwa pengembalian izin Unit Syariah telah selesai pada Juni 2026 berdasarkan persetujuan OJK Nomor KEP-285/PD.02/2026, serta penerapan standar akuntansi baru PSAK 117 untuk kontrak asuransi. Pada aspek kepatuhan, disebutkan pelatihan anti pencucian uang bagi pegawai dan sertifikasi keamanan informasi ISO/IEC 27001:2022, selain penghargaan Investortrust Best Insurance 2026 dan gelar Infobank Top 100 CEO 2026 yang diraih Direktur Utama Jemmy Atmadja pada 3 Desember 2026."
+  ],
+  "fotoAdegan": "Insurance surveyors inspecting a row of parked vehicles in a service yard under overcast Jakarta morning light",
+  "takeaway": "Laporan ini netral bagi ASMI: kinerja operasional membaik, tapi tekanan pada modal yang sudah disorot sebelumnya belum terlihat benar-benar reda. Pos yang tersentuh adalah hasil jasa asuransi neto, yaitu selisih pendapatan premi dengan beban klaim setelah bagian ke reasuradur, yang naik dari Rp18,59 miliar menjadi Rp53,97 miliar karena beban klaim turun 19,1 persen, sinyal perbaikan di seleksi risiko dan penanganan klaim. Namun ekuitas, yaitu selisih aset dan utang yang menjadi penyangga Perseroan kalau terjadi kerugian, masih berada di Rp268,1 miliar, level yang pada pemberitaan kami sebelumnya disebut nyaris menyentuh batas modal minimum yang diwajibkan OJK, sementara rasio solvabilitas tercatat 151,08 persen. Yang perlu dipantau adalah sesi tanya jawab pada Public Expose 16 Desember 2026 serta laporan keuangan audited tahun buku 2026 berikutnya, untuk melihat apakah perbaikan hasil usaha ini cukup memperkuat posisi modal Perseroan.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Public Expose Tahunan ASMI melalui Zoom"
+   }
+  ]
+ },
+ {
+  "slug": "nfcx-setor-rp370-juta-ke-idd-saham-naik-ke-6-250-lembar-25-tetap",
+  "category": "Aksi Korporasi",
+  "title": "NFCX Setor Rp370 Juta ke IDD: [Saham] Naik ke 6.250 Lembar, 25% Tetap",
+  "deck": "NFCX menyetor tambahan modal Rp370 juta ke anak usaha IDD, menambah saham dari 2.550 ke 6.250 lembar tanpa mengubah porsi kepemilikan 25%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T23:40:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NFCX_E019_ff6ebeb5-a43a-47fa-a140-4366d30666e4-20261211234037.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NFCX",
+  "tags": [
+   "NFCX",
+   "Inova Duapuluh Duapuluh",
+   "penambahan modal",
+   "anak usaha"
+  ],
+  "body": [
+   "PT NFC Indonesia Tbk (NFCX) mengambil bagian dalam peningkatan modal disetor PT Inova Duapuluh Duapuluh (IDD), anak usahanya di bidang teknologi informasi dan digital. Berdasarkan akta No. 125 tanggal 30 November 2026 yang telah disetujui Menteri Hukum dan Hak Asasi Manusia pada 9 Desember 2026, IDD menaikkan modal dasar serta modal ditempatkan dan disetornya. NFCX mengambil 3.700 lembar saham baru dengan nilai transaksi Rp370 juta, dihitung sesuai nilai nominal (at par) Rp100.000 per lembar. Dengan tambahan ini, kepemilikan NFCX di IDD naik dari 2.550 lembar menjadi 6.250 lembar, namun persentase kepemilikannya tetap di 25 persen karena pemegang saham lain juga menambah modal secara proporsional.",
+   "Susunan pemegang saham IDD setelah penambahan modal ini menjadi: PT NFC Indonesia Tbk 6.250 lembar (25,0%), PT Inti Dot Com 3.750 lembar (15,0%), Martin Suharlie 5.000 lembar (20,0%), PT Anugerah Inti Dektos 5.000 lembar (20,0%), dan Noah Victory Digital Pte Ltd 5.000 lembar (20,0%). Total modal disetor penuh IDD kini 25.000 lembar atau setara Rp2,5 miliar.",
+   "Akta yang sama juga mengubah susunan Dewan Komisaris dan Direksi IDD. Martin Suharlie menjadi Komisaris, Abraham Theofilus menjadi Direktur Utama, serta Raynata dan Helena Lie menjadi Direktur. Perusahaan menyebut bahwa Abraham Theofilus dan Helena Lie adalah wakil NFCX yang duduk di jajaran direksi IDD. Dalam laporannya ke Bursa Efek Indonesia, NFCX menegaskan tidak ada dampak material terhadap operasional, kondisi hukum, maupun keuangan perseroan, dan status NFCX sebagai pihak pengendali IDD tetap tidak berubah."
+  ],
+  "fotoAdegan": "Technicians checking cables and server racks in a dimly lit data center aisle, blue indicator lights glowing softly",
+  "takeaway": "Laporan ini netral bagi NFCX karena penambahan modal Rp370 juta ini hanya menjaga porsi kepemilikannya di IDD tetap 25 persen, tanpa menambah atau mengurangi kendali maupun keuntungan ekonomisnya. Pos yang tersentuh adalah investasi NFCX pada entitas anak, yakni dana yang perusahaan tanam di anak usahanya, sehingga kas NFCX berkurang sejumlah Rp370 juta sementara nilai kepemilikannya di IDD bertambah secara proporsional, bukan sebuah untung atau rugi langsung. Yang perlu dipantau adalah apakah IDD, dengan modal yang lebih besar dan jajaran direksi baru, mulai menunjukkan kinerja usaha yang memengaruhi laporan keuangan konsolidasi NFCX ke depan, karena dokumen ini tidak mencantumkan rencana bisnis atau target penggunaan dana tambahan tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal disetor PT NFC Indonesia Tbk (“NFCX”) di PT Inova Duapuluh Duapuluh (“IDD”).",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Penandatanganan akta No. 125 perubahan anggaran dasar IDD"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Persetujuan Kemenkumham atas peningkatan modal disetor IDD"
+   }
+  ]
+ },
+ {
+  "slug": "tebe-public-expose-laba-turun-24-pkkprl-pelabuhan-baru-terbit",
+  "category": "Aksi Korporasi",
+  "title": "TEBE Public Expose: Laba Turun 24%, [PKKPRL] Pelabuhan Baru Terbit",
+  "deck": "Materi Public Expose Tahunan TEBE: laba bersih kuartal III 2026 turun 24% jadi Rp61,98 miliar, izin pelabuhan baru di Muara Jawa terbit 9 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T23:01:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TEBE_E003_2dd21696-cfa0-4f17-a043-092c62b68884-20261211230113.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TEBE",
+  "tags": [
+   "TEBE",
+   "Public Expose",
+   "Kinerja Keuangan",
+   "Pelabuhan Muara Jawa"
+  ],
+  "body": [
+   "PT Dana Brata Luhur Tbk (TEBE) menyampaikan materi Public Expose Tahunan 2026 yang akan dipresentasikan pada 16 Desember 2026. Materi itu memuat kinerja operasional Januari-September 2026: volume barging batu bara tercatat 3,79 juta metrik ton (MT), turun 22% dari 4,87 juta MT pada periode yang sama 2025, dengan penurunan terdalam di kuartal II sebesar 39%. Namun September 2026 menjadi bulan tertinggi tahun ini dengan 810 ribu MT, naik 15% dari September 2025. Volume hauling sembilan bulan tercatat 3,86 juta MT, setara 102% dari volume barging, dengan kuartal III menyumbang 46% dari total volume tersebut.",
+   "Dari sisi pelanggan, 483 barge dimuat dari 11 shipper dengan rata-rata 7.850 MT per barge. Tiga shipper terbesar adalah PT Amanah Batu Alam Persada dengan 979 ribu MT, CV Cinta Puri Pratama 965 ribu MT, dan PT Indomarta Multi Mining 666 ribu MT. Shipper lainnya tercatat PT Damai Mitra Cendana 392 ribu MT, PT Merge Mining Industri 241 ribu MT, CV Sinar Makmur Gemilang 174 ribu MT, dan gabungan lima shipper kecil lainnya 373 ribu MT.",
+   "Secara keuangan, pendapatan usaha kuartal III 2026 tercatat Rp319,89 miliar, turun tipis 1,08% dari Rp323,38 miliar pada kuartal III 2025. Beban pokok pendapatan justru naik 25,67% menjadi Rp245,16 miliar, sehingga laba kotor turun 41,75% menjadi Rp74,73 miliar dan laba bersih turun 24,31% menjadi Rp61,98 miliar dari Rp81,88 miliar. Manajemen menyebut penyebabnya adalah pembiayaan imbalan kerja, kenaikan biaya angkutan batu bara tambang, pembelian batu bara, biaya konsesi pelabuhan, dan kenaikan harga bahan bakar. Per 30 September 2026, total aset perseroan Rp1,14 triliun, turun 11,5% dari Rp1,29 triliun pada akhir 2025, dengan kas turun Rp196,25 miliar menjadi Rp455,3 miliar akibat pembayaran dividen di awal tahun, sementara piutang usaha naik 153,5% menjadi Rp63,55 miliar. Ekuitas turun 11,4% menjadi Rp1,09 triliun, dan perseroan tercatat hampir tanpa utang berbunga dengan rasio lancar 12,1 kali.",
+   "Materi itu juga memaparkan rencana bisnis proyek ship-to-ship transfer (STS) Muara Jawa di Perairan Muara Jawa, Kalimantan Timur. Anak usaha perseroan, PT PTB, ditetapkan Menteri Perhubungan sebagai pemrakarsa konsesi pada 7 Oktober 2026. Izin pemanfaatan ruang laut (PKKPRL) untuk area 4.815,36 hektare dari Kementerian Kelautan dan Perikanan terbit 9 Desember 2026, setelah perseroan melunasi penerimaan negara bukan pajak (PNBP) senilai Rp89,95 miliar pada 3 Desember 2026. Proses selanjutnya adalah pemenuhan kewajiban berkas yang akan direviu oleh BPKP sebelum tahap pelelangan dan penandatanganan konsesi."
+  ],
+  "fotoAdegan": "Coal barges being towed along a wide river in Kalimantan, tugboat pushing load, overcast tropical sky",
+  "takeaway": "Laporan ini condong negatif bagi TEBE karena kinerja inti kuartal ketiga melemah: laba bersih turun 24,31 persen menjadi Rp61,98 miliar, sementara margin laba kotor tergerus dari 41,1 persen di akhir 2025 menjadi 23,4 persen akibat naiknya biaya angkutan batu bara dan harga bahan bakar yang tidak bisa diimbangi kenaikan pendapatan. Margin laba kotor ini penting karena menunjukkan berapa bagian dari setiap rupiah pendapatan yang tersisa setelah menutup biaya produksi langsung, jadi penyusutannya berarti perusahaan harus bekerja lebih keras untuk menghasilkan laba yang sama; ekuitas atau modal pemegang saham juga turun 11,4 persen, namun sebagian besar karena kas dibagikan sebagai dividen di awal tahun, bukan karena kerugian usaha. Perseroan tetap hampir tanpa utang berbunga dengan rasio lancar 12,1 kali, sehingga ruang keuangannya masih longgar untuk membiayai proyek pelabuhan baru di Muara Jawa yang izin pemanfaatan ruang lautnya baru terbit 9 Desember 2026. Yang perlu dipantau selanjutnya adalah paparan publik tahunan yang dijadwalkan 16 Desember 2026, saat manajemen kemungkinan menjelaskan lebih jauh dampak proyek STS Muara Jawa terhadap kinerja ke depan serta tahap reviu BPKP sebelum pelelangan dan penandatanganan konsesi pelabuhan tersebut.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Public Expose Tahunan 2026 TEBE"
+   }
+  ]
+ },
+ {
   "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
   "category": "Perbankan",
   "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
@@ -28,6 +134,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di balik acara ini sebenarnya kecil dan spesifik: bank bjb menyerahkan penghargaan program bjb KEJAR Istimewa kepada sekolah atau mitra pendidikan yang paling banyak membukakan rekening Tabungan Pelajar bagi siswanya. Yang terdampak langsung adalah sekolah mitra program itu dan siswa yang jadi nasabah baru, bukan nasabah bank bjb secara umum. Beritanya tidak menyebut berapa sekolah yang menang, berapa rekening Tabungan Pelajar yang terbuka, atau berapa total dana yang terkumpul, sehingga belum bisa dinilai seberapa besar program literasi keuangan pelajar ini sebenarnya atau seberapa jauh ia menambah dana murah bagi bank. Yang masih ditunggu adalah laporan kinerja program bjb KEJAR Istimewa, kalau dipublikasikan, supaya angka partisipasi pelajarnya terlihat jelas.",
   "imageV": "mxj6rwic"
+ },
+ {
+  "slug": "tlkm-investigasi-sec-doj-transaksi-fiktif-belum-rampung",
+  "category": "Aksi Korporasi",
+  "title": "TLKM: Investigasi SEC-DOJ [Transaksi Fiktif] Belum Rampung",
+  "deck": "Telkom menjawab permintaan penjelasan BEI bahwa investigasi SEC dan DOJ atas dugaan transaksi fiktif belum bisa diprediksi waktu maupun hasilnya, sambil membentuk direktorat compliance baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T21:59:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TLKM_E023A_5f54d2af-9b0d-49f8-8487-de282ba0babc-20261211215939.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "SEC",
+   "investigasi",
+   "tata kelola"
+  ],
+  "body": [
+   "PT Telkom Indonesia (Persero) Tbk (TLKM) menyampaikan jawaban resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan bernomor S-15351/BEI.PP2/12-2026 tertanggal 9 Desember 2026. Jawaban bernomor Tel.129/LP000/COP-M0000000/2026 ini disampaikan pada 11 Desember 2026 dan ditandatangani Edie Kurniawan, SVP Corporate Secretary Telkom, menanggapi permintaan perkembangan terkini atas investigasi yang sebelumnya diungkap lewat keterbukaan informasi 11 Maret 2026 dan 30 April 2026.",
+   "Dalam jawabannya, Telkom menegaskan tidak dapat memprediksi jangka waktu, hasil, maupun dampak dari penyelidikan Securities and Exchange Commission (SEC) dan Department of Justice (DOJ) Amerika Serikat karena prosesnya masih berlangsung. Perusahaan menyatakan akan terus mengevaluasi setiap perkembangan, mengungkapkan informasi tambahan sesuai ketentuan hukum yang berlaku, serta akan membentuk provisi atau dana cadangan apabila kriteria yang dipersyaratkan sudah terpenuhi.",
+   "Sebagai langkah perbaikan pengendalian internal atas pelaporan keuangan, Telkom menyebut telah mengambil tindakan disipliner terhadap karyawan yang terlibat dalam transaksi fiktif, merekrut tambahan tenaga profesional di bidang akuntansi, keuangan, dan hukum, melibatkan konsultan untuk keahlian teknis akuntansi, serta menyederhanakan struktur organisasinya agar pengawasan fungsi akuntansi lebih ketat. Sepanjang tahun buku yang berakhir 31 Desember 2025, perusahaan juga membentuk jabatan baru, yaitu Direktorat Legal & Compliance dan Chief Integrity Officer, untuk memperkuat tata kelola dan kepatuhan perusahaan."
+  ],
+  "fotoAdegan": "Office workers in formal attire having a quiet meeting in a modern glass conference room, Jakarta skyline visible, daytime",
+  "takeaway": "Laporan ini condong negatif bagi Telkom karena investigasi SEC dan DOJ atas dugaan transaksi fiktif masih berlangsung tanpa kepastian waktu maupun hasilnya, dan perusahaan sendiri mengakui kemungkinan membentuk provisi jika syaratnya terpenuhi. Provisi adalah dana cadangan yang wajib disisihkan perusahaan ketika risiko kerugian dari suatu perkara dinilai cukup besar dan bisa diukur, dan begitu dibentuk, provisi ini langsung mengurangi laba periode berjalan serta ekuitas, sehingga pelaku pasar membacanya sebagai sinyal seberapa besar potensi kerugian dari kasus ini. Di sisi lain, pembentukan Direktorat Legal & Compliance dan posisi Chief Integrity Officer baru menunjukkan Telkom mulai memperbaiki pengawasan internalnya, meski ini baru langkah administratif dan belum memberi kepastian hukum. Yang perlu dipantau selanjutnya adalah keterbukaan informasi lanjutan yang wajib disampaikan Telkom begitu ada perkembangan baru dari SEC atau DOJ, sebab dokumen ini belum memuat tenggat atau tanggal pasti kapan investigasi tersebut akan rampung.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm",
@@ -739,6 +872,77 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "jatuh-tempo-obligasi-oppm-12-desember-delisting-rp970-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi OPPM 12 Desember: [Delisting] Rp970 Miliar",
+  "deck": "Empat seri obligasi dan sukuk OPPM senilai sekitar Rp970 miliar plus US$5,7 juta jatuh tempo 12 Desember 2026 dan berhenti diperdagangkan di BEI mulai 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T16:37:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261211163751.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OPPM",
+  "tags": [
+   "OPPM",
+   "obligasi",
+   "sukuk",
+   "jatuh tempo"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan empat seri obligasi dan sukuk berkode OPPM resmi jatuh tempo pada 12 Desember 2026. Sejak 14 Desember 2026, keempat efek ini tidak lagi tercatat dan tidak bisa diperdagangkan di BEI. Total nilai keempat seri yang berdenominasi rupiah mencapai sekitar Rp969,89 miliar, ditambah satu seri dalam dolar Amerika senilai US$5,7365 juta.",
+   "Rinciannya, Obligasi Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode OPPM01BCN2 bernilai Rp633,865 miliar. Sukuk Mudharabah Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode SMOPPM01BCN2 bernilai Rp280,905 miliar. Obligasi USD Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode USDOPPM01BCN2 bernilai US$5,7365 juta. Obligasi Berwawasan Lingkungan Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode OPPM01BGNCN2 bernilai Rp55,115 miliar.",
+   "Keempat seri ini sama-sama berasal dari prospektus yang diterbitkan 8 Desember 2023, dengan tanggal penerbitan efek 12 Desember 2023, sehingga tenornya tepat tiga tahun hingga jatuh tempo pada 12 Desember 2026. Pengumuman bernomor Peng-JTO-00070/BEI.PP3/12-2026 ini juga melampirkan dokumen kesiapan dana dari penerbit sebagai syarat administratif sebelum efek dinyatakan jatuh tempo dan dihapus dari pencatatan bursa."
+  ],
+  "fotoAdegan": "Large rolls of paper pulp stacked inside an industrial mill warehouse, a forklift moving between rows, dim overhead lighting",
+  "takeaway": "Penilaian saya netral, karena jatuh tempo obligasi memang sudah terjadwal sejak penerbitan tiga tahun lalu dan bukan kejutan bagi pasar. Yang tersentuh adalah arus kas dan beban utang perusahaan, sebab emiten harus menyiapkan dana sekitar Rp970 miliar ditambah US$5,7 juta untuk melunasi pokok kepada pemegang obligasi dan sukuk, sementara setelah lunas beban bunga dari utang ini akan hilang dari pembukuan ke depan. Pelaku pasar biasanya memperhatikan arus kas karena dari situ terlihat apakah perusahaan benar-benar punya dana tunai untuk membayar utang yang jatuh tempo, bukan sekadar mencatat laba di atas kertas. Yang perlu dipantau berikutnya adalah apakah pelunasan pokok benar terlaksana tepat pada tanggal jatuh tempo 12 Desember 2026, sesuai dokumen kesiapan dana yang dilampirkan BEI dalam pengumuman ini.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-12",
+    "acara": "Jatuh tempo obligasi dan sukuk OPPM Seri B"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Efek OPPM tidak lagi tercatat dan diperdagangkan di BEI"
+   }
+  ]
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-smii-rp600-miliar-delisting-bei-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi SMII Rp600 Miliar: [Delisting] BEI 14 Desember",
+  "deck": "Obligasi Berkelanjutan III Sarana Multi Infrastruktur Tahap IV 2023 Seri B senilai Rp600 miliar jatuh tempo 14 Desember 2026 dan berhenti diperdagangkan di BEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T16:37:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261211163740.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMII",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "jatuh tempo",
+   "delisting"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa Obligasi Berkelanjutan III Sarana Multi Infrastruktur Tahap IV Tahun 2023 Seri B dengan kode SMII03BCN4 akan jatuh tempo pada 14 Desember 2026. Nilai seri obligasi ini saat ini tercatat Rp600 miliar dalam denominasi rupiah. Mulai tanggal jatuh tempo tersebut, obligasi ini tidak lagi tercatat dan tidak dapat diperdagangkan melalui BEI.",
+   "Obligasi ini diterbitkan pada 14 Desember 2023, sehingga tenornya tepat tiga tahun sejak penerbitan. Pengumuman tertuang dalam surat bernomor Peng-JTO-00072/BEI.PP3/12-2026, yang ditandatangani oleh Lidia M. Panjaitan dari Divisi Penilaian Perusahaan 3 dan Pande Made Kusuma Ari A dari Divisi Pengaturan dan Operasional Perdagangan BEI."
+  ],
+  "fotoAdegan": "Workers inspecting rebar and concrete pillars at a highway overpass construction site at dusk",
+  "takeaway": "Laporan ini netral bagi SMII karena jatuh tempo obligasi memang sudah dijadwalkan sejak tanggal penerbitan tiga tahun lalu, bukan sinyal baru soal kondisi keuangan perusahaan saat ini. Yang tersentuh adalah pos utang dan arus kas perusahaan, sebab pelunasan senilai Rp600 miliar ini berarti perusahaan harus menyiapkan dana sebesar itu untuk membayar pemegang obligasi, yang kalau berjalan lancar justru mengurangi beban bunga yang harus dibayar ke depan. Yang perlu dipantau adalah konfirmasi pelunasan pokok obligasi oleh SMII kepada pemegang obligasi pada atau sekitar 14 Desember 2026, tanggal saat obligasi ini resmi berhenti diperdagangkan di Bursa Efek Indonesia.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Obligasi SMII03BCN4 jatuh tempo, berhenti diperdagangkan di BEI"
+   }
+  ]
+ },
+ {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
   "category": "Aksi Korporasi",
   "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
@@ -910,6 +1114,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "port-jawab-bursa-soal-volatilitas-saham-tak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "PORT Jawab Bursa soal Volatilitas Saham: [Tak Ada] Informasi Material",
+  "deck": "Menjawab surat BEI No. S-15096/BEI.PP2/12-2026, PT Nusantara Pelabuhan Handal menyatakan tidak ada fakta material, rencana aksi korporasi, maupun rencana pemegang saham utama yang bisa menjelaskan gejolak harga sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T15:09:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PORT_E023A_627eea9a-07f9-43e3-b3f3-18d9f82e5a8b-20261211150946.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PORT",
+  "tags": [
+   "PORT",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Nusantara Pelabuhan Handal Tbk. (PORT) mengirim surat penjelasan kepada Bursa Efek Indonesia pada 11 Desember 2026, menanggapi surat BEI No. S-15096/BEI.PP2/12-2026 tertanggal 8 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan.",
+   "Dalam surat balasannya, manajemen PORT menyatakan sampai dengan tanggal surat tersebut tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi nilai efek atau keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun dalam Peraturan I-E BEI poin III.2.1 dan IV.2.1. Perseroan juga menegaskan tidak ada informasi, fakta, atau kejadian penting lain yang material dan belum diungkapkan ke publik yang bisa mempengaruhi harga saham atau kelangsungan usahanya.",
+   "Perseroan menambahkan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham, serta tidak memiliki rencana aksi korporasi dalam waktu dekat, setidaknya untuk tiga bulan mendatang, yang akan berdampak pada pencatatan sahamnya di bursa. Setelah dikonfirmasi oleh corporate secretary, pemegang saham utama PORT juga menyatakan tidak ada rencana apa pun terkait kepemilikan sahamnya di perseroan. Surat ini ditandatangani oleh Andika Manaon atas nama PT Nusantara Pelabuhan Handal Tbk."
+  ],
+  "fotoAdegan": "Container cranes loading cargo onto a docked ship at a busy Indonesian seaport, late afternoon light",
+  "takeaway": "Penjelasan ini netral bagi pemegang saham PORT karena isinya murni menegaskan tidak ada perubahan apa pun, bukan kabar baik atau buruk baru. Surat ini tidak menyentuh pos kinerja apa pun seperti ekuitas, arus kas, atau laba per saham, karena fungsinya hanya menjawab pertanyaan bursa soal kenapa harga sahamnya bergerak tajam, bukan melaporkan transaksi atau aksi korporasi. Yang perlu diperhatikan, perseroan menegaskan tidak ada rencana aksi korporasi setidaknya untuk tiga bulan ke depan dan pemegang saham utama juga mengaku tidak berencana mengubah kepemilikannya, sehingga pasar bisa menilai pergerakan harga belakangan ini lebih didorong faktor teknis atau spekulasi ketimbang informasi fundamental baru. Investor sebaiknya memantau apakah Bursa akan mengirim permintaan penjelasan lanjutan jika volatilitas sahamnya berlanjut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
   "category": "BUMN",
   "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
@@ -929,6 +1160,51 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan sekadar satu direktur yang ditahan, melainkan cara Pertamina menanganinya: Dewan Komisaris memilih jalur pidana lewat Polda Metro Jaya setelah peringatan internal tidak mempan, dan membungkusnya sebagai urusan tata kelola, bukan konflik pribadi. Yang kena dampak langsung adalah manajemen Pertamina Hulu Energi, anak usaha yang mengurus kegiatan hulu minyak dan gas Pertamina, sementara secara tidak langsung ini juga sinyal ke pejabat anak usaha lain soal batas penanganan dokumen internal. Arahnya terlihat menuju pengawasan yang lebih ketat dari kantor pusat Pertamina terhadap anak-anak usahanya terkait kerahasiaan data, bukan kasus tunggal yang berdiri sendiri. Yang akan memastikan apakah ini benar pola baru atau cuma kasus Sunaryanto adalah perkembangan proses hukumnya di persidangan nanti, serta apakah ada langkah serupa menyasar pejabat anak usaha Pertamina lainnya.",
   "imageV": "mxiqtm4w"
+ },
+ {
+  "slug": "inci-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "INCI Umumkan [Dematerialisasi] Saham Warkat, Tenggat 5 Mei 2030",
+  "deck": "Intanwijaya (INCI) meminta pemegang saham berbentuk warkat menukar sertifikat fisiknya menjadi saham tanpa warkat sebelum 5 Mei 2030, sesuai POJK No. 9/2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:34:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_INCI_E019_b464a14d-6c8a-4a2d-a649-d0db75c7572c-20261211143502.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INCI",
+  "tags": [
+   "INCI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "body": [
+   "Intanwijaya Internasional Tbk (INCI) mengumumkan kepada pemegang saham yang masih memegang saham dalam bentuk fisik, yaitu Surat Kolektif Saham (SKS), untuk segera mengurus konversi menjadi saham tanpa warkat (scripless). Pengumuman tertanggal 10 Desember 2026 ini merupakan pelaksanaan Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas, yang mewajibkan seluruh perusahaan terbuka dan pemegang saham warkatnya menuntaskan proses ini dalam lima tahun sejak aturan berlaku pada 6 Mei 2025, sehingga batas akhirnya jatuh pada 5 Mei 2030.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek di perusahaan efek atau bank kustodian, konversi bisa dilakukan lewat sistem C-BEST milik KSEI dengan biaya konversi yang besarnya tergantung jumlah saham. Bagi yang belum punya sub rekening, sahamnya akan dititipkan atas nama pemilik sendiri di Rekening Titipan, dengan syarat menyerahkan SKS asli, salinan KTP ber-NIK terbaru atau paspor untuk WNA, salinan NPWP, alamat email, dan nomor telepon aktif kepada Biro Administrasi Efek (BAE) PT EDI Indonesia di Wisma SMR, Jakarta. BAE menyatakan akan menerbitkan Single Investor Identification dan surat keterangan keabsahan kepemilikan dalam dua hari kerja setelah dokumen diterima lengkap.",
+   "Dokumen ini juga menegaskan konsekuensi bagi yang tidak mengurus dematerialisasi tepat waktu. Setelah 5 Mei 2030, saham warkat yang belum dikonversi tidak bisa lagi diperjualbelikan baik di bursa maupun di luar bursa, dan akan dipindahkan ke status aset tidak diklaim (unclaimed asset) yang dikelola pihak yang ditunjuk OJK. Pemilik saham yang sahamnya masuk kategori ini masih punya hak mengajukan klaim kepemilikan, tetapi jendela pengajuannya baru dibuka mulai 6 Mei 2035 dan ditutup pada 5 Mei 2065, lengkap dengan syarat pembuktian waris bagi ahli waris pemegang saham yang bersangkutan."
+  ],
+  "fotoAdegan": "Office clerk arranging rows of archived certificate folders in a securities registrar's record room, soft fluorescent light.",
+  "takeaway": "Laporan ini netral bagi INCI karena sifatnya murni kepatuhan administratif, berlaku sama untuk semua emiten di bursa sesuai POJK No. 9/2025, dan tidak mencerminkan kondisi bisnis atau kinerja perusahaan. Proses ini hanya mengubah bentuk pencatatan kepemilikan saham dari fisik menjadi elektronik, tanpa mengubah jumlah saham beredar, hak suara, ekuitas, maupun laba per saham investor yang ada. Yang perlu dipantau pemegang saham warkat INCI adalah tenggat 5 Mei 2030 untuk menuntaskan konversi, sebab setelah tanggal itu saham fisik yang belum didaftarkan ulang tidak bisa lagi diperdagangkan dan baru bisa diklaim kembali lewat jendela waktu 6 Mei 2035 hingga 5 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Dematerialiasi Saham",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Tanggal pengumuman dematerialisasi saham warkat INCI"
+   },
+   {
+    "tanggal": "2030-05-05",
+    "acara": "Tenggat akhir dematerialisasi saham warkat INCI"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai bisa ajukan penarikan saham dari rekening titipan unclaimed asset"
+   },
+   {
+    "tanggal": "2065-05-05",
+    "acara": "Batas akhir pengajuan penarikan saham unclaimed asset"
+   }
+  ]
  },
  {
   "slug": "taspen-integrasikan-simgaji-dengan-sipd-ri",
@@ -956,6 +1232,155 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Perubahan intinya adalah penyambungan otomatis antara aplikasi gaji TASPEN dengan sistem keuangan daerah milik Kemendagri, sehingga data gaji pegawai negeri tidak perlu lagi diunduh lalu diunggah ulang secara manual antar dua sistem. Caranya memakai pencocokan kode antar satuan kerja daerah, semacam kode identitas dinas-dinas di pemerintah daerah, agar data yang dikirim dari satu sistem langsung terbaca di sistem lain. Yang terdampak adalah pemerintah daerah di seluruh Indonesia yang hadir dalam peluncuran ini, ASN sebagai penerima gaji yang datanya makin akurat, dan TASPEN sendiri yang mengelola iuran pensiun serta potongan gaji untuk pihak ketiga seperti pajak dan asuransi. Karena kerjasama ini baru diresmikan setelah uji coba sejak September dan langsung dihadiri kepala daerah se-Indonesia, arahnya tampak menuju penerapan serupa secara nasional, bukan sekadar proyek di satu daerah. Yang akan memastikan arah itu adalah apakah daerah-daerah lain benar-benar mengaktifkan sistem ini dalam laporan rekonsiliasi gaji ASN pada periode berikutnya.",
   "imageV": "mxiqtml7"
+ },
+ {
+  "slug": "iiff-bayar-imbal-hasil-surat-berharga-perpetual-30-des-2026",
+  "category": "Aksi Korporasi",
+  "title": "IIFF Bayar Imbal Hasil [Surat Berharga Perpetual] 30 Des 2026",
+  "deck": "Pemegang saham IIFF menyetujui pembayaran pertama imbal bagi hasil surat berharga perpetual tahap I 2026, dicairkan 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:26:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IIFF_E019_4f70a20d-f680-47f9-b3bb-b725045850d1-20261211142609.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IIFF",
+  "tags": [
+   "IIFF",
+   "surat berharga perpetual",
+   "Indonesia Infrastructure Finance",
+   "obligasi"
+  ],
+  "body": [
+   "PT Indonesia Infrastructure Finance (IIFF) akan membayar imbal bagi hasil pertama atas Surat Berharga Perpetual Berkelanjutan I Tahap I Tahun 2026 pada 30 Desember 2026. Keputusan ini disetujui pemegang saham perseroan melalui keputusan sirkuler pada 4 Desember 2026 sebagai pengganti rapat umum pemegang saham luar biasa, dan dinyatakan kembali dalam akta notaris No. 32 tanggal 9 Desember 2026 yang dibuat di hadapan notaris Utiek R. Abdurachman di Jakarta.",
+   "Persetujuan pemegang saham diperlukan karena sumber dana pembayaran ini berasal dari laba bersih perseroan. Berdasarkan Pasal 5 ayat 5.4 poin 4 huruf a Perjanjian Perwaliamanatan antara IIFF dan PT CIMB Niaga Tbk selaku wali amanat, yang tertuang dalam Akta Addendum dan Pernyataan Kembali Perjanjian Perwaliamanatan No. 60 tanggal 25 Juni 2026, setiap penetapan pembayaran imbal bagi hasil yang memakai laba bersih wajib lebih dulu mendapat persetujuan Rapat Umum Pemegang Saham.",
+   "Sesuai ketentuan perjanjian wali amanat, distribusi imbal bagi hasil kepada pemegang surat berharga perpetual dijadwalkan setiap enam bulan sejak tanggal emisi, yakni setiap 30 Juni dan 30 Desember. Pengumuman pembayaran ini telah dipublikasikan di surat kabar nasional Investor Daily pada 10 Desember 2026, dan diperbaiki melalui ralat pada 11 Desember 2026 yang hanya mengoreksi redaksi nama akta keputusan sirkuler, tanpa mengubah substansi jadwal maupun keputusan pembayaran."
+  ],
+  "fotoAdegan": "Engineers inspecting a toll road construction site at dusk, cranes and steel beams in the background",
+  "takeaway": "Laporan ini netral bagi IIFF, karena isinya adalah pelaksanaan rutin kewajiban pembayaran atas instrumen yang sudah diterbitkan, bukan keputusan baru yang mengubah struktur permodalan atau menambah risiko. Yang tersentuh adalah ekuitas dan arus kas perseroan, karena dana pembayaran diambil dari laba bersih yang berarti mengurangi laba ditahan, dan kas perusahaan akan berkurang saat pembayaran dicairkan, dua pos yang memang wajar diawasi pemegang surat berharga perpetual maupun kreditor lain. Dokumen ini tidak menyebutkan nominal pembayaran per unit atau total dana yang akan dibayarkan, sehingga besaran dampaknya terhadap keuangan perseroan belum bisa diukur dari laporan ini saja. Yang perlu dipantau berikutnya adalah realisasi pembayaran pada 30 Desember 2026 itu sendiri, sebagai bukti perseroan memenuhi komitmen ke pemegang surat berharga perpetual, serta pembayaran periode berikutnya yang terjadwal setiap 30 Juni sesuai siklus enam bulanan instrumen ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pembayaran Imbal Bagi Hasil Surat Berharga Perpetual Berkelanjutan I Indonesia Infrastructure Finance Tahap I Tahun 2026",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-04",
+    "acara": "Keputusan sirkuler pemegang saham menyetujui pembayaran pertama"
+   },
+   {
+    "tanggal": "2026-12-09",
+    "acara": "Akta notaris No. 32 menyatakan kembali keputusan sirkuler"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Pengumuman pembayaran dipublikasikan di surat kabar nasional"
+   },
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Ralat redaksi pengumuman diterbitkan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pembayaran imbal bagi hasil dilaksanakan"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-rupsi-doid-10-des-covenant-diwaive-reprofiling-tenor-gagal",
+  "category": "Aksi Korporasi",
+  "title": "RUPO-RUPSI DOID 10 Des: Covenant Diwaive, [Reprofiling] Tenor Gagal",
+  "deck": "Pengesampingan rasio keuangan disetujui untuk empat instrumen utang BUMA, tapi usulan perpanjangan tenor dan perubahan bunga obligasi serta sukuk tidak lolos.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:24:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_DOID_E019_e964edc3-9982-48f7-adec-421ce2c0dead-20261211142413.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "obligasi",
+   "restrukturisasi utang",
+   "BUMA"
+  ],
+  "body": [
+   "PT Bukit Makmur Mandiri Utama (BUMA), anak usaha utama PT BUMA Internasional Grup Tbk (DOID), menggelar Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Ijarah (RUPSI) pada 9 dan 10 Desember 2026. Rapat ini membahas empat instrumen utang sekaligus, yaitu Obligasi I BUMA Tahun 2023, Obligasi II Tahun 2024, Obligasi III Tahun 2025, dan Sukuk Ijarah I Tahun 2025. Agenda yang diajukan manajemen mencakup tiga hal: perpanjangan jadwal pelunasan pokok, perubahan tingkat bunga dan imbal hasil sukuk, serta pengesampingan ketentuan rasio keuangan (financial covenant) untuk tahun buku 2026 dan 2027.",
+   "Dari tiga usulan itu, hanya pengesampingan rasio keuangan yang memperoleh persetujuan. Untuk testing date 31 Desember 2026, keempat instrumen mendapat persetujuan pengesampingan covenant. Obligasi III Tahun 2025 bahkan memperoleh persetujuan tambahan untuk testing date 31 Desember 2027. Sebaliknya, usulan perpanjangan jatuh tempo pokok dan perubahan bunga atau imbal hasil sukuk tidak mencapai ambang persetujuan yang disyaratkan, sehingga kedua poin itu batal untuk saat ini.",
+   "Manajemen BUMA bersama wali amanat menyatakan sedang mengkaji implikasi dari hasil rapat dan mengevaluasi langkah lanjutan sesuai dokumen penerbitan dan perjanjian perwaliamanatan. Perusahaan mengklaim tetap fokus memenuhi kewajiban keuangannya sambil menjajaki opsi lain untuk utang yang akan jatuh tempo. Di sisi operasional, perusahaan melaporkan site tambang terbesarnya, IPR milik Bayan Group di Tabang, mencapai sekitar 80 persen dari tingkat produksi sebelum penghentian sementara pada sepuluh hari pertama Desember 2026, dengan volume pengupasan lapisan tanah penutup di seluruh operasi Indonesia pada November naik 59 persen dibandingkan September."
+  ],
+  "fotoAdegan": "Large excavator loading coal onto a haul truck at an open-pit mine, dust rising under overcast tropical sky",
+  "takeaway": "Laporan ini condong negatif, karena bagian paling penting dari usulan reprofiling, yaitu perpanjangan jatuh tempo pokok dan penyesuaian bunga atau imbal hasil sukuk, justru ditolak pemegang obligasi dan sukuk, sementara yang lolos hanya pengesampingan rasio keuangan yang sifatnya sementara. Yang tersentuh di sini adalah arus kas dan beban bunga perusahaan: kalau tenor tidak diperpanjang, BUMA tetap harus menyiapkan dana pelunasan pokok sesuai jadwal lama, padahal salah satu alasan reprofiling adalah menyesuaikan beban utang dengan kinerja operasional yang baru mulai pulih. Pengesampingan covenant sendiri penting karena rasio keuangan yang gagal dipenuhi biasanya bisa dianggap sebagai pelanggaran teknis perjanjian utang, jadi persetujuan ini sekadar menghindarkan status itu untuk sementara, bukan menyelesaikan masalah utangnya. Yang perlu dipantau berikutnya adalah langkah lanjutan yang disebut sedang dikaji manajemen bersama wali amanat, serta dua titik evaluasi rasio keuangan berikutnya pada 31 Desember 2026 dan, khusus Obligasi III 2025, pada 31 Desember 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Usai Pelaksanaan RUPO dan RUPSI, BUMA Jaga Momentum Penguatan Kinerja Operasional",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Testing date pengesampingan rasio keuangan empat instrumen"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Testing date pengesampingan rasio keuangan Obligasi III 2025"
+   }
+  ]
+ },
+ {
+  "slug": "trgu-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "TRGU Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
+  "deck": "Merespons surat BEI soal volatilitas sahamnya, TRGU menyatakan tidak ada fakta material yang disembunyikan dan pemegang saham utama belum berencana mengubah kepemilikannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:22:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TRGU_E023A_8c0f4c50-f263-4173-aba7-0b607e877af6-20261211142216.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRGU",
+  "tags": [
+   "TRGU",
+   "Volatilitas Saham",
+   "BEI",
+   "Cerestar Indonesia"
+  ],
+  "body": [
+   "PT Cerestar Indonesia Tbk (TRGU) menyampaikan jawaban resmi atas surat permintaan penjelasan dari Bursa Efek Indonesia terkait volatilitas transaksi saham perseroan. Surat permintaan itu, bernomor S-15382/BEI.PP1/12-2026, dikirim BEI pada 10 Desember 2026, dan dijawab TRGU sehari setelahnya lewat surat bernomor SPVT/CI/001/XII/2026 yang diteken Direktur Utama Indra Irawan.",
+   "Dalam jawabannya, TRGU menyatakan tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada informasi, fakta, atau kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu yang semestinya dilaporkan sesuai POJK Nomor 11/2017 tentang laporan kepemilikan saham.",
+   "Soal rencana ke depan, TRGU menyebut belum memiliki rencana aksi korporasi yang berdampak pada status pencatatan sahamnya di bursa dalam tiga bulan mendatang. Perseroan juga mengonfirmasi, setelah menanyakan langsung kepada pemegang saham utama, bahwa pemegang saham utama tersebut belum berencana mengubah kepemilikannya di TRGU."
+  ],
+  "fotoAdegan": "A modern glass office tower in Jakarta's business district photographed from street level under soft afternoon light",
+  "takeaway": "Penjelasan ini kami nilai netral bagi TRGU, karena isinya sebatas bantahan standar bahwa tidak ada informasi tersembunyi, bukan data baru yang mengubah gambaran kinerja perseroan. Surat semacam ini wajib dikirim emiten setiap kali BEI mencurigai ada yang memicu pergerakan harga saham tidak wajar, status yang lazim disebut Unusual Market Activity, karena pelaku pasar perlu memastikan pergerakan harga bukan didorong insider yang tahu kabar lebih dulu daripada investor publik. Dokumen ini sendiri tidak menyentuh pos-pos kinerja seperti laba, ekuitas, atau arus kas TRGU, jadi tidak mengubah hitungan fundamental yang sudah dipublikasikan lewat laporan kuartalan terakhir. Yang perlu dipantau berikutnya adalah apakah harga saham TRGU kembali stabil setelah penjelasan ini terbit, sebab jika volatilitas berlanjut, BEI berwenang meminta klarifikasi lanjutan atau bahkan menghentikan sementara perdagangan sahamnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-pnin-17-desember-laba-induk-naik-27-71",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNIN 17 Desember: [Laba] Induk Naik 27,71%",
+  "deck": "Paninvest (PNIN) gelar public expose tahunan 17 Desember 2026; laba induk naik 27,71% jadi Rp805,64 miliar, meski pendapatan turun 4,55%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:17:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNIN_E003_aa1f28e0-9689-4e07-a755-6c47c95feeb2-20261211141749.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNIN",
+  "tags": [
+   "PNIN",
+   "Paninvest",
+   "Public Expose",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Paninvest Tbk (PNIN) akan menggelar Public Expose Tahunan 2026 pada 17 Desember 2026 di Jakarta, menyusul rencana yang sudah diumumkan perseroan pada 30 November 2026. Dalam materi presentasi yang diserahkan ke Bursa Efek Indonesia, perseroan membuka kinerja keuangan interim per September 2026 yang belum diaudit. Laba yang dapat diatribusikan kepada pemilik entitas induk naik 27,71 persen menjadi Rp805,64 miliar, dari Rp630,85 miliar pada periode sebelumnya, sejalan dengan kenaikan laba per saham dari Rp155,06 menjadi Rp198,03.",
+   "Kenaikan laba ini terjadi meski pendapatan perseroan justru turun 4,55 persen menjadi Rp8,40 triliun dari Rp8,80 triliun. Penurunan beban lain-lain sebesar 11,77 persen menjadi Rp5,15 triliun ikut menopang laba, sementara bagian atas laba entitas asosiasi menyusut 14,58 persen menjadi Rp24,77 miliar. Secara konsolidasi, termasuk bagian pemegang saham non pengendali, total laba periode berjalan naik 11,14 persen menjadi Rp2,65 triliun. Namun laba komprehensif, yang juga mencakup perubahan nilai wajar aset yang belum terealisasi, anjlok 74,16 persen menjadi Rp559,18 miliar, dengan porsi milik pemegang saham non pengendali turun paling dalam, 83,24 persen menjadi Rp399,44 miliar.",
+   "Dari sisi neraca, aset perseroan per akhir September 2026 tercatat Rp249,07 triliun, turun 1,70 persen dari posisi akhir 2025 sebesar Rp253,37 triliun, sejalan dengan penurunan kewajiban 3,16 persen menjadi Rp162,63 triliun. Ekuitas yang dapat diatribusikan kepada pemilik entitas induk naik tipis 0,71 persen menjadi Rp22,53 triliun, sementara jumlah ekuitas konsolidasi relatif stabil di kisaran Rp70,82 triliun. Materi tersebut juga mencantumkan jumlah saham beredar 4.068.323.920 saham dengan nilai nominal Rp250 per saham, serta susunan manajemen terkini: Presiden Komisaris Mu'min Ali Gunawan, Wakil Presiden Komisaris Richard Budi Gunawan, dan Komisaris Independen Sugeng Purwanto, didampingi direksi yang dipimpin Presiden Direktur Akijat Lukito bersama Wakil Presiden Direktur Helen Rahardjo dan Direktur Christine Dewi.",
+   "Paninvest awalnya berdiri pada 1973 dengan nama PT Pan Union Insurance dan tercatat sebagai perusahaan asuransi kerugian pertama di Indonesia yang mencatatkan saham pada 1983. Pada 2014, perseroan mengalihkan seluruh portofolio pertanggungan asuransinya ke anak usaha dan mengubah lini bisnis utamanya menjadi pariwisata. Perseroan tergabung dalam Panin Group, kelompok usaha jasa keuangan yang juga membawahi lini asuransi jiwa, asuransi kerugian, perbankan, dan sekuritas."
+  ],
+  "fotoAdegan": "Travel agency counter with staff assisting customers booking tour packages, Jakarta office interior, soft morning light",
+  "takeaway": "Laporan ini netral bagi fundamental Paninvest, karena sinyalnya bercampur: laba bersih dan laba per saham tumbuh dua digit, tetapi pendapatan inti justru menyusut dan laba komprehensif ambles tajam. Yang tersentuh ada tiga pos: laba per saham (keuntungan yang jadi milik setiap lembar saham, naik dari Rp155 ke Rp198), ekuitas (modal bersih perseroan, yang hanya naik tipis meski labanya melonjak), dan laba komprehensif (laba bersih ditambah untung atau rugi dari aset yang belum dijual, misalnya surat berharga yang nilainya naik turun tiap kuartal, yang anjlok 74 persen dan menjelaskan mengapa ekuitas tidak ikut melonjak seperti labanya). Yang perlu dipantau berikutnya adalah laporan keuangan audited kuartal IV 2026 untuk melihat apakah penurunan laba komprehensif ini sementara atau berlanjut, serta sesi Public Expose Tahunan pada 17 Desember 2026 saat manajemen biasanya menjelaskan langsung penyebab divergensi antara laba dan laba komprehensif tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Public Expose Tahunan 2026 Paninvest"
+   }
+  ]
  },
  {
   "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
@@ -11071,8 +11496,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-tugu-9-desember-laba-9m26-naik-17-4-jadi-rp495-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TUGU 9 Desember: [Laba] 9M26 Naik 17,4% Jadi Rp495 M",
-  "deck": "Public Expose virtual TUGU digelar Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, bersamaan materi yang menunjukkan laba bersih 9M26 naik 17,4% jadi Rp495 miliar.",
+  "title": "Public Expose TUGU 9 Desember: [Syariah] Tuntas 31 Desember",
+  "deck": "Public Expose TUGU 9 Desember dihadiri 57 peserta; sesi tanya jawab ungkap pengalihan unit syariah ditargetkan tuntas 31 Desember, laba 9M26 tetap naik 17,4 persen jadi Rp495 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T15:24:42",
@@ -11082,25 +11507,35 @@ var ARTICLES = [
   "tags": [
    "TUGU",
    "Public Expose",
-   "asuransi",
-   "laporan keuangan"
+   "unit syariah",
+   "asuransi"
   ],
   "body": [
-   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Zoom Webinar pada Rabu, 9 Desember 2026, pukul 14.00 sampai 15.00 WIB. Pendaftaran peserta sudah dibuka sejak 24 November 2026 melalui tautan yang disediakan perseroan. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan sembilan bulan 2026 (9M26): pendapatan jasa asuransi, yang sebelumnya disebut premi bruto, naik 4,5 persen menjadi Rp6.727 miliar dari Rp6.436 miliar pada periode sama tahun lalu. Hasil jasa asuransi, dulu disebut hasil underwriting, tumbuh lebih kencang yaitu 17,2 persen menjadi Rp602 miliar. Laba yang menjadi hak pemegang saham induk naik 17,4 persen menjadi Rp495 miliar, meski hasil investasi justru turun 31,2 persen menjadi Rp342 miliar dari Rp497 miliar, seiring kinerja IHSG yang tercatat sebagai salah satu indeks terlemah di dunia sepanjang 2026.",
-   "Dari sisi permodalan, rasio solvabilitas (RBC) entitas induk naik dari 360,9 persen menjadi 363,4 persen per September 2026, rasio kecukupan investasi naik dari 644,1 persen menjadi 672,2 persen, sementara rasio likuiditas sedikit melandai dari 219,1 persen menjadi 214,6 persen. Beban klaim, usaha, dan komisi terhadap premi neto naik dari 33,3 persen menjadi 37,8 persen. Materi juga menegaskan ekuitas TUGU masih di atas ambang modal minimum POJK 23/2023, yang akan naik bertahap hingga Rp500 miliar atau Rp1 triliun pada 2028 bagi perusahaan asuransi umum. Lembaga pemeringkat AM Best menegaskan kembali peringkat TUGU pada 5 Januari 2026, yaitu kekuatan keuangan A- dan peringkat skala nasional aaa.ID, yang disebut sudah dipegang TUGU sejak 2016, yang pertama dan terlama di Indonesia. Pemegang saham utama tetap PT Pertamina (Persero) dengan 58,5 persen, diikuti UOB Kay Hian Pte Ltd 15,8 persen, Samsung Fire & Marine Insurance Co Ltd 5,3 persen, dan publik 20,4 persen. Dalam jajaran komisaris, Bambang Wijanarko dan Clifford Patrick Wuisan masih berstatus menunggu hasil fit and proper test OJK.",
-   "Materi juga memuat riwayat dividen tunai TUGU: Rp126,6 miliar untuk tahun buku 2021, Rp138,9 miliar untuk 2022, Rp529 miliar untuk 2023 (termasuk dividen interim Rp90,7 miliar dan final Rp438,2 miliar), Rp280,3 miliar untuk 2024, dan Rp355,5 miliar untuk 2025, dengan rasio pembayaran konsisten di kisaran 40 persen sejak 2022. Soal valuasi, saham TUGU ditutup di Rp1.475 per 30 September 2026, dengan kisaran 52 minggu antara Rp995 dan Rp1.645, membentuk kapitalisasi pasar sekitar Rp5,2 triliun. Rasio harga terhadap nilai buku (PBV) TUGU tercatat 0,5 kali, lebih rendah dari rata-rata emiten asuransi umum sejenis di BEI yang 0,8 kali dan sektor keuangan BEI yang 1,3 kali, sementara kapitalisasi pasarnya jauh di bawah kas dan aset likuid perseroan yang mencapai Rp11,7 triliun."
+   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) telah menggelar Public Expose Tahunan 2026 secara virtual pada Rabu, 9 Desember 2026, dihadiri 57 peserta dari kalangan investor ritel, institusi, analis, dan media. Dalam sesi tanya jawab, manajemen mengungkapkan bahwa proses pengalihan unit usaha syariah, yang sebelumnya direncanakan lewat pendirian entitas baru, kini diubah menjadi pengalihan portofolio kepesertaan ke perusahaan asuransi syariah dalam ekosistem Danantara, sesuai keputusan RUPSLB 29 September 2026. Perseroan menegaskan target menuntaskan proses ini sebelum batas waktu yang ditetapkan regulator, yaitu 31 Desember 2026. Karena pengalihan memakai skema akad wakalah, bukan transaksi jual beli komersial, manajemen memastikan tidak akan ada untung atau rugi tambahan (one-off gain/loss) yang tercatat di laporan keuangan akibat perpindahan ini.",
+   "Fakta kinerja keuangan yang sudah diumumkan sebelumnya tidak berubah. Pendapatan jasa asuransi TUGU pada sembilan bulan 2026 (9M26) tumbuh 4,5 persen menjadi Rp6.727 miliar, ditopang lini offshore, kebakaran, penerbangan, dan rekayasa. Hasil jasa asuransi (dulu disebut hasil underwriting) naik lebih kencang, 17,2 persen menjadi Rp602 miliar, sehingga margin hasil jasa asuransi terhadap pendapatannya naik dari 8,0 menjadi 9,0 persen. Namun hasil investasi turun 31,2 persen menjadi Rp342 miliar akibat pelemahan IHSG yang tercatat sebagai salah satu indeks terlemah di dunia sepanjang 2026. Laba yang menjadi hak pemegang saham induk tetap naik 17,4 persen menjadi Rp495 miliar, dengan imbal hasil modal (ROE) disetahunkan naik dari 6,4 menjadi 6,9 persen.",
+   "Dari sisi permodalan, rasio solvabilitas (RBC) entitas induk naik dari 360,9 persen menjadi 363,4 persen per September 2026, jauh di atas syarat minimum OJK, sementara rasio likuiditas sedikit melandai dari 219,1 persen menjadi 214,6 persen dan beban klaim, usaha, serta komisi terhadap premi neto naik dari 33,3 menjadi 37,8 persen. Pemegang saham utama TUGU tetap PT Pertamina (Persero) dengan 58,5 persen, diikuti UOB Kay Hian Pte Ltd 15,8 persen, Samsung Fire & Marine Insurance Co Ltd 5,3 persen, dan publik 20,4 persen. Dua calon komisaris, Bambang Wijanarko dan Clifford Patrick Wuisan, masih menunggu hasil fit and proper test OJK.",
+   "Manajemen juga memaparkan arah strategi 2027 yang menitikberatkan pada penguatan posisi di ekosistem asuransi energi Pertamina Group dan SKK Migas, diversifikasi bertahap ke lini non-energi serta ritel seperti kendaraan bermotor, dan penguatan disiplin underwriting serta pengelolaan reasuransi. Lembaga pemeringkat AM Best kembali menegaskan peringkat kekuatan keuangan A- dan peringkat skala nasional aaa.ID untuk TUGU, status yang sudah dipegang sejak 2016 sebagai yang pertama dan terlama di Indonesia."
   ],
   "fotoAdegan": "Offshore oil platform workers in hard hats inspecting equipment near the rig edge, supply boat and open sea behind them",
-  "takeaway": "Laporan ini condong positif bagi TUGU: laba bersih yang jadi hak pemegang saham naik 17,4 persen pada sembilan bulan 2026 menjadi Rp495 miliar, ditopang pertumbuhan pendapatan premi dan hasil underwriting, meski hasil investasi turun 31,2 persen seiring pelemahan bursa saham domestik. Pos yang tersentuh adalah laba per hasil investasi dan rasio kecukupan modal, rasio solvabilitas (RBC) 363,4 persen berarti modal TUGU jauh melebihi syarat minimum OJK, jadi perseroan tidak perlu buru-buru mencari modal tambahan meski aturan baru bertahap memperberat syarat ekuitas sampai 2028. Pelaku pasar juga akan mencermati rasio beban terhadap premi neto yang naik dari 33,3 menjadi 37,8 persen, karena kenaikan ini menggerus margin ke depan kalau berlanjut. Yang perlu dipantau berikutnya adalah paparan langsung manajemen dalam Public Expose virtual Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, serta hasil fit and proper test OJK atas dua calon komisaris yang statusnya masih sementara.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil Public Expose ini condong netral bagi TUGU: tidak ada data keuangan baru yang mengubah laba bersih 9M26 yang sudah dilaporkan naik 17,4 persen, dan pengalihan unit usaha syariah ke ekosistem Danantara dipastikan tidak menimbulkan untung atau rugi tambahan karena memakai skema akad wakalah, bukan jual beli komersial. Pos yang tersentuh adalah struktur portofolio dan beban operasional, karena pengalihan ini memindahkan tanggung jawab atas dana peserta syariah keluar dari TUGU tanpa membebani laba perseroan. Pelaku pasar akan mencermati apakah perseroan benar menuntaskan pengalihan ini sebelum tenggat regulator 31 Desember 2026, serta hasil fit and proper test OJK atas dua calon komisaris, Bambang Wijanarko dan Clifford Patrick Wuisan, yang masih menunggu keputusan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-09",
-    "acara": "Public Expose Tahunan 2026 TUGU secara virtual, pukul 14.00-15.00 WIB"
+    "tanggal": "2026-12-31",
+    "acara": "Batas waktu regulator untuk pengalihan portofolio unit usaha syariah TUGU"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T14:35:48",
+    "ringkas": "Hasil Public Expose 9 Desember mengungkap pengalihan unit usaha syariah TUGU ke ekosistem Danantara ditargetkan tuntas pada 31 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TUGU_E003_d8c818e5-9028-456f-9797-38a90ffb3673-20261211143550.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-11T14:35:48"
  },
  {
   "slug": "transaksi-afiliasi-bnii-pinjam-pakai-kantor-aeii-rp60-juta-tahun",

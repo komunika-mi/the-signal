@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
+  "deck": "Public Expose Tahunan ASMI digelar 16 Desember 2026; ekuitas interim per September tercatat Rp268,1 miliar dengan rasio solvabilitas 151,08 persen.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASMI",
+   "asuransi",
+   "public expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASMI_E003_0d034780-30f9-4f8c-9b8e-953e015acb99-20261211235658.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nfcx-setor-rp370-juta-ke-idd-saham-naik-ke-6-250-lembar-25-tetap",
+  "category": "Aksi Korporasi",
+  "title": "NFCX Setor Rp370 Juta ke IDD: [Saham] Naik ke 6.250 Lembar, 25% Tetap",
+  "deck": "NFCX menyetor tambahan modal Rp370 juta ke anak usaha IDD, menambah saham dari 2.550 ke 6.250 lembar tanpa mengubah porsi kepemilikan 25%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NFCX",
+   "Inova Duapuluh Duapuluh",
+   "penambahan modal",
+   "anak usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NFCX_E019_ff6ebeb5-a43a-47fa-a140-4366d30666e4-20261211234037.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tebe-public-expose-laba-turun-24-pkkprl-pelabuhan-baru-terbit",
+  "category": "Aksi Korporasi",
+  "title": "TEBE Public Expose: Laba Turun 24%, [PKKPRL] Pelabuhan Baru Terbit",
+  "deck": "Materi Public Expose Tahunan TEBE: laba bersih kuartal III 2026 turun 24% jadi Rp61,98 miliar, izin pelabuhan baru di Muara Jawa terbit 9 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TEBE",
+   "Public Expose",
+   "Kinerja Keuangan",
+   "Pelabuhan Muara Jawa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TEBE_E003_2dd21696-cfa0-4f17-a043-092c62b68884-20261211230113.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
   "category": "Perbankan",
   "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
@@ -20,6 +68,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483240-bank-bjb-dorong-kemajuan-pendidikan-dan-penghargaan-bagi-guru"
+ },
+ {
+  "slug": "tlkm-investigasi-sec-doj-transaksi-fiktif-belum-rampung",
+  "category": "Aksi Korporasi",
+  "title": "TLKM: Investigasi SEC-DOJ [Transaksi Fiktif] Belum Rampung",
+  "deck": "Telkom menjawab permintaan penjelasan BEI bahwa investigasi SEC dan DOJ atas dugaan transaksi fiktif belum bisa diprediksi waktu maupun hasilnya, sambil membentuk direktorat compliance baru.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "SEC",
+   "investigasi",
+   "tata kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TLKM_E023A_5f54d2af-9b0d-49f8-8487-de282ba0babc-20261211215939.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm",
@@ -400,6 +464,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "jatuh-tempo-obligasi-oppm-12-desember-delisting-rp970-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi OPPM 12 Desember: [Delisting] Rp970 Miliar",
+  "deck": "Empat seri obligasi dan sukuk OPPM senilai sekitar Rp970 miliar plus US$5,7 juta jatuh tempo 12 Desember 2026 dan berhenti diperdagangkan di BEI mulai 14 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OPPM",
+   "obligasi",
+   "sukuk",
+   "jatuh tempo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261211163751.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "jatuh-tempo-obligasi-smii-rp600-miliar-delisting-bei-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi SMII Rp600 Miliar: [Delisting] BEI 14 Desember",
+  "deck": "Obligasi Berkelanjutan III Sarana Multi Infrastruktur Tahap IV 2023 Seri B senilai Rp600 miliar jatuh tempo 14 Desember 2026 dan berhenti diperdagangkan di BEI.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "jatuh tempo",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261211163740.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
   "category": "Aksi Korporasi",
   "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
@@ -480,6 +576,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "port-jawab-bursa-soal-volatilitas-saham-tak-ada-informasi-material",
+  "category": "Aksi Korporasi",
+  "title": "PORT Jawab Bursa soal Volatilitas Saham: [Tak Ada] Informasi Material",
+  "deck": "Menjawab surat BEI No. S-15096/BEI.PP2/12-2026, PT Nusantara Pelabuhan Handal menyatakan tidak ada fakta material, rencana aksi korporasi, maupun rencana pemegang saham utama yang bisa menjelaskan gejolak harga sahamnya.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PORT",
+   "Bursa Efek Indonesia",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PORT_E023A_627eea9a-07f9-43e3-b3f3-18d9f82e5a8b-20261211150946.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
   "category": "BUMN",
   "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
@@ -490,6 +602,22 @@ var ARTICLES = [
   "tags": [],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483151-tanggapi-soal-pelaporan-dirut-phe-komut-iwan-bule-itu-keputusan-kolektif"
+ },
+ {
+  "slug": "inci-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "INCI Umumkan [Dematerialisasi] Saham Warkat, Tenggat 5 Mei 2030",
+  "deck": "Intanwijaya (INCI) meminta pemegang saham berbentuk warkat menukar sertifikat fisiknya menjadi saham tanpa warkat sebelum 5 Mei 2030, sesuai POJK No. 9/2025.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INCI",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_INCI_E019_b464a14d-6c8a-4a2d-a649-d0db75c7572c-20261211143502.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "taspen-integrasikan-simgaji-dengan-sipd-ri",
@@ -507,6 +635,70 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483142-dorong-akurasi-data-gaji-asn-taspen-integrasikan-simgaji-web-dengan-sipd-ri"
+ },
+ {
+  "slug": "iiff-bayar-imbal-hasil-surat-berharga-perpetual-30-des-2026",
+  "category": "Aksi Korporasi",
+  "title": "IIFF Bayar Imbal Hasil [Surat Berharga Perpetual] 30 Des 2026",
+  "deck": "Pemegang saham IIFF menyetujui pembayaran pertama imbal bagi hasil surat berharga perpetual tahap I 2026, dicairkan 30 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IIFF",
+   "surat berharga perpetual",
+   "Indonesia Infrastructure Finance",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IIFF_E019_4f70a20d-f680-47f9-b3bb-b725045850d1-20261211142609.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-rupsi-doid-10-des-covenant-diwaive-reprofiling-tenor-gagal",
+  "category": "Aksi Korporasi",
+  "title": "RUPO-RUPSI DOID 10 Des: Covenant Diwaive, [Reprofiling] Tenor Gagal",
+  "deck": "Pengesampingan rasio keuangan disetujui untuk empat instrumen utang BUMA, tapi usulan perpanjangan tenor dan perubahan bunga obligasi serta sukuk tidak lolos.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "obligasi",
+   "restrukturisasi utang",
+   "BUMA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_DOID_E019_e964edc3-9982-48f7-adec-421ce2c0dead-20261211142413.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "trgu-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "TRGU Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
+  "deck": "Merespons surat BEI soal volatilitas sahamnya, TRGU menyatakan tidak ada fakta material yang disembunyikan dan pemegang saham utama belum berencana mengubah kepemilikannya.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRGU",
+   "Volatilitas Saham",
+   "BEI",
+   "Cerestar Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TRGU_E023A_8c0f4c50-f263-4173-aba7-0b607e877af6-20261211142216.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-pnin-17-desember-laba-induk-naik-27-71",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNIN 17 Desember: [Laba] Induk Naik 27,71%",
+  "deck": "Paninvest (PNIN) gelar public expose tahunan 17 Desember 2026; laba induk naik 27,71% jadi Rp805,64 miliar, meski pendapatan turun 4,55%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNIN",
+   "Paninvest",
+   "Public Expose",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNIN_E003_aa1f28e0-9689-4e07-a755-6c47c95feeb2-20261211141749.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
@@ -5674,15 +5866,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-tugu-9-desember-laba-9m26-naik-17-4-jadi-rp495-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose TUGU 9 Desember: [Laba] 9M26 Naik 17,4% Jadi Rp495 M",
-  "deck": "Public Expose virtual TUGU digelar Rabu, 9 Desember 2026 pukul 14.00-15.00 WIB, bersamaan materi yang menunjukkan laba bersih 9M26 naik 17,4% jadi Rp495 miliar.",
+  "title": "Public Expose TUGU 9 Desember: [Syariah] Tuntas 31 Desember",
+  "deck": "Public Expose TUGU 9 Desember dihadiri 57 peserta; sesi tanya jawab ungkap pengalihan unit syariah ditargetkan tuntas 31 Desember, laba 9M26 tetap naik 17,4 persen jadi Rp495 miliar.",
   "date": "4 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TUGU",
    "Public Expose",
-   "asuransi",
-   "laporan keuangan"
+   "unit syariah",
+   "asuransi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TUGU_E003_5104a77d-b587-4af2-9bd3-983622927d2f-20261204152444.pdf",
   "sourceLabel": "IDX"
@@ -6318,197 +6510,5 @@ var ARTICLES = [
   "kreditFoto": "PT Pupuk Indonesia (Persero)",
   "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/927/tinjau-gudang-pekanbaru-pupuk-indonesia-siapkan-5924-ton-pupuk-bersubsidi-di-riau",
   "sourceLabel": "PT Pupuk Indonesia (Persero)"
- },
- {
-  "slug": "pmthmetd-tgra-rp10-saham-ekuitas-dinilai-rp0-ams-jadi-pengendali",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD TGRA Rp10/Saham: [Ekuitas] Dinilai Rp0, AMS Jadi Pengendali",
-  "deck": "Penjelasan Bursa TGRA mengungkap nilai ekuitas Perseroan ditaksir Rp0, harga pelaksanaan saham baru Rp10, dan PT AMS bakal jadi pengendali baru pasca PMTHMETD.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TGRA",
-   "PMTHMETD",
-   "private placement",
-   "pengendali baru"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TGRA_E023A_efcbd0f4-507f-40df-907f-4184e3ec57b2-20261203193915.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ketr-pergantian-direksi-komisaris-anak-usaha-tmi-jmp",
-  "category": "Aksi Korporasi",
-  "title": "KETR: [Pergantian] Direksi-Komisaris Anak Usaha TMI, JMP",
-  "deck": "KETR mengganti direksi dan komisaris dua anak usaha, TMI dan Jejaring Mitra Persada, efektif 3 Desember 2026 untuk memperkuat tata kelola.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KETR",
-   "Direksi",
-   "Komisaris",
-   "Anak Usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_KETR_E019_847e9b9a-0a1c-42eb-ab8d-874daaaa8b63-20261203192118.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nayz-jawab-bursa-saiko-kuasai-37-02-siapkan-rights-issue",
-  "category": "Aksi Korporasi",
-  "title": "NAYZ Jawab Bursa: Saiko Kuasai 37,02%, Siapkan [Rights Issue]",
-  "deck": "NAYZ menjawab permintaan penjelasan Bursa: Saiko dan SCG kini kuasai 37,02% saham tanpa wajib refloat, serta berencana rights issue dengan suntikan aset non-tunai pada 2027.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NAYZ",
-   "rights issue",
-   "tender offer",
-   "PMHMETD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_NAYZ_E023A_e13b27b4-15d3-406d-8a63-cb4c712865aa-20261203190243.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-dooh-10-november-komisaris-utama-diganti-ke-hendrik-tee",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB DOOH 10 November: [Komisaris Utama] Diganti ke Hendrik Tee",
-  "deck": "RUPSLB DOOH pada 10 November 2026 mengganti Komisaris Utama dari Muhammad Fakhri Azhari ke Hendrik Tee, susunan Direksi tak berubah.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "RUPSLB",
-   "Dewan Komisaris",
-   "Direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_f7847cf1-5f09-446b-b3ab-0cc5ea8cbad6-20261203185320.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "babp-jawab-bursa-penarikan-atm-dibatasi-rp2-juta-lcr-81-09",
-  "category": "Aksi Korporasi",
-  "title": "BABP Jawab Bursa: Penarikan ATM [Dibatasi] Rp2 Juta, LCR 81,09%",
-  "deck": "BABP membatasi penarikan tunai dan transfer antarbank maksimal Rp2 juta per hari, sementara rasio likuiditas LCR tercatat 81,09 persen per September 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BABP",
-   "likuiditas perbankan",
-   "LCR",
-   "Bank MNC Internasional"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BABP_E023A_fd9b8736-ba13-40bb-be66-6a21a8f20c70-20261203185143.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dooh-ganti-nama-jadi-nexora-energy-infrastructure-per-1-desember",
-  "category": "Aksi Korporasi",
-  "title": "DOOH Ganti Nama Jadi [Nexora Energy Infrastructure] per 1 Desember",
-  "deck": "PT Era Media Sejahtera Tbk resmi berganti nama dan logo menjadi PT Nexora Energy Infrastructure Tbk setelah Kementerian Hukum menyetujui perubahan anggaran dasarnya.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOOH",
-   "ganti nama perusahaan",
-   "Nexora Energy Infrastructure",
-   "rebranding"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DOOH_E019_64f208d9-813c-4851-ad68-2cea9d74941d-20261203184427.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ctra-volatilitas-transaksi-30-november-nihil-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "CTRA Volatilitas Transaksi 30 November: [Nihil] Info Material Baru",
-  "deck": "BEI minta penjelasan atas lonjakan volume transaksi saham CTRA pada 30 November 2026; Ciputra menyatakan tidak ada informasi material baru yang belum diungkap.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CTRA",
-   "Ciputra Development",
-   "BEI",
-   "volatilitas transaksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CTRA_E023A_e0e639df-149d-45b9-a33d-79fbd3f64b68-20261203183636.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-depo-8-desember-laba-bersih-naik-16-4",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DEPO: Proyeksi 2026 [Rp87 Miliar], Target 2027 Rp3 T",
-  "deck": "Hasil Public Expose 8 Desember: manajemen DEPO proyeksikan laba 2026 sekitar Rp87 miliar dan penjualan Rp2,93 triliun, incar pendapatan Rp3 triliun di 2027 dengan toko baru di Samarinda dan Bali.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DEPO",
-   "Public Expose",
-   "Guidance 2027",
-   "Ekspansi Toko"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_DEPO_E003_f15f8c13-f1be-4aea-85cf-8462e80b96ed-20261203181945.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ptpw-11-januari-2027-dps-dicatat-17-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PTPW 11 Januari 2027: DPS [Dicatat] 17 Desember",
-  "deck": "RUPSLB PTPW digelar 11 Januari 2027 di Tangerang. DPS dicatat 17 Desember 2026, pemanggilan resmi 18 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPW",
-   "RUPSLB",
-   "RUPS",
-   "Pratama Widya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_PTPW_E001_7b3a7832-b4b2-4478-b5ff-8d979692e727-20261203181735.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pelunasan-obligasi-biif-rp101-39-miliar-lunas-3-desember",
-  "category": "Aksi Korporasi",
-  "title": "Pelunasan Obligasi BIIF Rp101,39 Miliar: [Lunas] 3 Desember",
-  "deck": "BIIF melunasi pokok Rp100 miliar dan bunga Rp1,39 miliar Obligasi Berkelanjutan IV Tahap II Seri A Ke-4 melalui KSEI pada 3 Desember 2026.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIIF",
-   "obligasi",
-   "pelunasan utang",
-   "Maybank Finance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BIIF_E019_5513f8c7-1bd4-4154-9509-9e13e024cadd-20261203181339.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mglv-jawab-bei-soal-volatilitas-saham-psp-tambah-kepemilikan",
-  "category": "Aksi Korporasi",
-  "title": "MGLV Jawab BEI soal Volatilitas Saham: PSP [Tambah] Kepemilikan",
-  "deck": "NexAI Digital Infrastruktur menegaskan tak ada info material baru di balik volatilitas sahamnya, dan mengungkap pengendali menyerap kelebihan saham rights issue.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MGLV",
-   "rights issue",
-   "volatilitas saham",
-   "pemegang saham pengendali"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MGLV_E023A_b9ae7891-0137-46fb-a66b-5f6f248b4af7-20261203181157.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupst-cbmf-4-desember-ditunda-jadwal-baru-belum-ditetapkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPST CBMF 4 Desember [Ditunda]: Jadwal Baru Belum Ditetapkan",
-  "deck": "RUPST CBMF untuk tahun buku 2023, 2024, dan 2025 yang dijadwalkan 4 Desember 2026 ditunda tanpa jadwal pengganti yang pasti.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBMF",
-   "RUPST",
-   "Tata Kelola Perusahaan",
-   "Cahaya Bintang Medan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_CBMF_E019_31251048-48f1-468e-83c7-163460ecadda-20261203180700.pdf",
-  "sourceLabel": "IDX"
  }
 ];

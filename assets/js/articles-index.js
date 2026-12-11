@@ -701,6 +701,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "public-expose-cani-rugi-neto-susut-68-ekuitas-minus-us-34-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CANI: [Rugi Neto] Susut 68%, Ekuitas Minus US$34 Juta",
+  "deck": "Materi public expose CANI tahun buku 2025 menunjukkan rugi neto susut jadi US$724.004, namun ekuitas perseroan tetap negatif US$34,25 juta dan pendapatan turun hampir 30 persen.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CANI",
+   "Public Expose",
+   "rugi neto",
+   "ekuitas negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CANI_E003_20dbfb89-dc18-488d-996f-0ccb74d8ccc1-20261211140152.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-bold-9-des-perpanjangan-bunga-obligasi-i-ditolak",
+  "category": "Aksi Korporasi",
+  "title": "RUPO BOLD 9 Des: Perpanjangan & Bunga Obligasi I [Ditolak]",
+  "deck": "RUPO Obligasi I BUMA menolak perpanjangan pokok dan penurunan bunga, hanya meloloskan pelonggaran rasio keuangan untuk tahun buku 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "RUPO",
+   "obligasi",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_ad8ed123-67e3-4137-b92f-88f9852c9f6f-20261211135321.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
   "category": "BUMN",
   "title": "Program Lansia PNM Raih [Anugerah] CSR 2026",
@@ -6476,39 +6508,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_VERN_E023A_61881ea9-b38e-48ea-bc3b-303c69c6527b-20261203202022.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "untr-transaksi-afiliasi-epn-tambah-modal-rhe-rp83-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "UNTR: [Transaksi Afiliasi] EPN Tambah Modal RHE Rp83,7 Miliar",
-  "deck": "Anak usaha UNTR, EPN, menambah kepemilikan saham di RHE senilai Rp83,7 miliar untuk modal kerja, sehingga total kepemilikannya naik jadi Rp94,197 miliar.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNTR",
-   "transaksi afiliasi",
-   "Redelong Hydro Energy",
-   "energi terbarukan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_UNTR_E025A_e4515b44-b918-43bb-9ffa-f10d271f8ba9-20261203201512.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen",
-  "category": "BUMN",
-  "title": "Stok Pupuk Bersubsidi Riau [5.924] Ton, Realisasi 77 Persen",
-  "deck": "Pupuk Indonesia mencatat stok pupuk bersubsidi di Riau 5.924 ton per akhir November 2026, sementara realisasi penyaluran tahun ini baru 77 persen dari alokasi 16.368 ton.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/stok-pupuk-bersubsidi-riau-5-924-ton-realisasi-77-persen.jpg",
-  "imageV": "mx7jp2mn",
-  "tags": [
-   "Pupuk Bersubsidi",
-   "Riau",
-   "Pupuk Indonesia",
-   "Musim Tanam"
-  ],
-  "kreditFoto": "PT Pupuk Indonesia (Persero)",
-  "sourceUrl": "https://www.pupuk-indonesia.com/media-info/detail/927/tinjau-gudang-pekanbaru-pupuk-indonesia-siapkan-5924-ton-pupuk-bersubsidi-di-riau",
-  "sourceLabel": "PT Pupuk Indonesia (Persero)"
  }
 ];

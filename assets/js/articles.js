@@ -1383,6 +1383,78 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "public-expose-cani-rugi-neto-susut-68-ekuitas-minus-us-34-juta",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CANI: [Rugi Neto] Susut 68%, Ekuitas Minus US$34 Juta",
+  "deck": "Materi public expose CANI tahun buku 2025 menunjukkan rugi neto susut jadi US$724.004, namun ekuitas perseroan tetap negatif US$34,25 juta dan pendapatan turun hampir 30 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T14:01:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CANI_E003_20dbfb89-dc18-488d-996f-0ccb74d8ccc1-20261211140152.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CANI",
+  "tags": [
+   "CANI",
+   "Public Expose",
+   "rugi neto",
+   "ekuitas negatif"
+  ],
+  "body": [
+   "PT Capitol Nusantara Indonesia Tbk (CANI) menyampaikan materi paparan publik tahunan untuk tahun buku yang berakhir 30 Juni 2026 kepada Bursa Efek Indonesia, menjelang acara paparan publik yang dijadwalkan Rabu, 16 Desember 2026 pukul 11.00 WIB secara daring lewat Zoom dan tatap muka di kantor sekretariat perseroan di Kedoya Elok Plaza, Jakarta Barat. Dalam materi itu, pendapatan perseroan tercatat US$2.319.946 pada tahun buku 2025, turun dari US$3.306.310 setahun sebelumnya, terutama dari sewa kapal time charter yang menyumbang 99,2 persen pendapatan dan sewa freight charter sebesar 0,8 persen. Rugi neto menyusut dari US$2.275.576 menjadi US$724.004, sementara rugi usaha menyusut dari US$2.256.289 menjadi US$538.919.",
+   "Meski rugi mengecil, posisi keuangan perseroan masih lemah. Total aset tercatat US$5.888.000, turun dari US$9.064.000, sebagian besar karena aset tetap menyusut dari US$6.436.000 menjadi US$4.148.000. Total liabilitas tercatat US$40.135.000, turun dari US$42.591.000, tetapi jumlah ekuitas tetap negatif, dari minus US$33.527.000 menjadi minus US$34.247.000. Untuk tahun buku 2026, perseroan menargetkan pendapatan US$3.141.827, laba usaha US$62.288, dan laba komprehensif US$395.709, dengan rencana tidak membagikan dividen.",
+   "Selama tahun buku berjalan, CANI juga menggelar dua Rapat Umum Pemegang Saham Luar Biasa. Pada 23 April 2026, rapat menerima pengunduran diri Richie Limson sebagai Komisaris Utama dan (alm) Heryanto Cokro sebagai Komisaris Independen, lalu mengangkat Ang Kok Tian sebagai Komisaris Utama baru dan Jansen O.R. Warokka sebagai Komisaris Independen baru. Pada 26 Juni 2026, rapat menyetujui transaksi material dan transaksi afiliasi berupa penjualan kapal motor (tug boat) ASL Delta, kapal tongkang Limin3301, kapal tongkang Capitol 1801, dan crawler crane Kobelco Crane SHH 7250 2F senilai US$1.700.000, karena nilainya melebihi separuh kekayaan bersih perseroan. Dewan Komisaris juga merombak Komite Audit pada 24 April 2026 dengan masa jabatan hingga 30 Juni 2027, diketuai Jansen O.R. Warokka dengan Sem Damaris sebagai anggota."
+  ],
+  "fotoAdegan": "A tugboat towing a loaded barge along a wide industrial river channel under an overcast sky, crew in life vests on deck",
+  "takeaway": "Laporan ini condong negatif bagi CANI karena ekuitas perseroan tetap negatif dan malah makin dalam, kondisi yang belum tertutup meski rugi neto menyusut tajam dan total utang ikut berkurang. Ekuitas negatif US$34,25 juta berarti modal pemegang saham sudah terkikis habis oleh akumulasi rugi bertahun-tahun, dan utang perseroan sebesar US$40,14 juta jauh melampaui asetnya yang hanya US$5,89 juta, rasio yang dipantau pelaku pasar sebagai indikator kemampuan perseroan membayar kewajiban. Di sisi lain, utang berkurang sekitar US$2,46 juta dan rugi usaha menyusut dari US$2,26 juta menjadi US$538.919, menandakan upaya efisiensi membawa hasil meski ditopang penjualan sejumlah kapal operasional pada Juni 2026. Yang perlu dipantau berikutnya adalah paparan publik pada 16 Desember 2026 serta apakah realisasi tahun buku 2026 benar-benar mencapai target balik untung yang dipatok perseroan sendiri.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Paparan publik (public expose) tahun buku 2025 CANI"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-bold-9-des-perpanjangan-bunga-obligasi-i-ditolak",
+  "category": "Aksi Korporasi",
+  "title": "RUPO BOLD 9 Des: Perpanjangan & Bunga Obligasi I [Ditolak]",
+  "deck": "RUPO Obligasi I BUMA menolak perpanjangan pokok dan penurunan bunga, hanya meloloskan pelonggaran rasio keuangan untuk tahun buku 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T13:53:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_ad8ed123-67e3-4137-b92f-88f9852c9f6f-20261211135321.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "RUPO",
+   "obligasi",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Bukit Makmur Mandiri Utama (BOLD) menyampaikan hasil Rapat Umum Pemegang Obligasi (RUPO) atas Obligasi I BUMA Tahun 2023 yang digelar Rabu, 9 Desember 2026, di Financial Hall, Graha CIMB Niaga, Jakarta Selatan. Rapat dihadiri pemegang obligasi yang mewakili Rp211 miliar atau 98,73% dari total Rp213,71 miliar Obligasi I yang masih belum dilunasi. PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat dalam rapat ini.",
+   "Rapat menolak dua opsi perpanjangan jadwal pelunasan pokok Obligasi I Seri B dan Seri C. Opsi pertama, yang mengusulkan Seri B diperpanjang dari 28 Desember 2026 menjadi 28 Desember 2027 dan Seri C dari 28 Desember 2028 menjadi 28 Desember 2029, hanya disetujui 15,64% suara atau setara Rp33 miliar, sementara 84,36% atau Rp178 miliar menyatakan menolak. Opsi kedua, yang mengusulkan perpanjangan lebih singkat untuk Seri B saja hingga 28 Maret 2027, juga ditolak dengan proporsi suara yang sama. Usulan penurunan bunga, dari 9,10% menjadi 7,10% untuk Seri B dan dari 9,70% menjadi 7,70% untuk Seri C dengan selisih 2 persen yang ditangguhkan dan dibayar sekaligus saat jatuh tempo pokok, juga ditolak, hanya disetujui 10,90% suara berbanding 89,10% yang menolak.",
+   "Satu-satunya usulan yang disetujui adalah pengesampingan sementara ketentuan rasio keuangan (financial covenant), yaitu Fixed Charge Coverage Ratio dan Net Debt to EBITDA Ratio, untuk tahun buku yang berakhir 31 Desember 2026, dengan 76,30% suara setuju. Usulan serupa untuk tahun buku yang berakhir 31 Desember 2027 tidak disetujui karena hanya memperoleh 65,88% suara, di bawah ambang 75% yang disyaratkan perjanjian perwaliamanatan untuk keputusan yang mengikat. Seluruh hasil rapat ini dituangkan dalam Akta Berita Acara Rapat Nomor 10 tanggal 9 Desember 2026 yang disusun notaris Aulia Taufani, dan salinannya masih dalam proses penyelesaian."
+  ],
+  "fotoAdegan": "Rows of large yellow mining haul trucks hauling coal along a dusty open-pit road at dusk",
+  "takeaway": "Laporan ini negatif bagi BUMA, karena pemegang obligasi menolak tegas dua proposal yang diajukan sendiri oleh perusahaan, yaitu perpanjangan jatuh tempo pokok dan pemangkasan bunga, sehingga BUMA tetap wajib membayar pokok dan bunga sesuai jadwal dan tingkat semula. Yang tersentuh adalah arus kas perusahaan, sebab tanpa perpanjangan, dana pelunasan pokok Obligasi I Seri B harus siap paling lambat 28 Desember 2026, sementara syarat rasio keuangan dalam perjanjian obligasi, semacam batas utang dibanding laba operasional dan kemampuan membayar bunga yang kalau dilanggar bisa dianggap gagal bayar teknis, hanya dilonggarkan untuk tahun buku 2026, bukan 2027. Hasil ini senada dengan RUPO Obligasi II BUMA pada hari yang sama yang juga menolak perpanjangan pokok, menambah tekanan pada upaya restrukturisasi utang perusahaan secara keseluruhan. Yang perlu dipantau berikutnya adalah jatuh tempo pokok Obligasi I Seri B pada 28 Desember 2026 dan terbitnya salinan akta notaris resmi atas rapat ini, yang per laporan masih diproses.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Hasil RUPO atas Obligasi I BUMA Tahun 2023",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Jatuh tempo pokok Obligasi I BUMA Seri B"
+   },
+   {
+    "tanggal": "2028-12-28",
+    "acara": "Jatuh tempo pokok Obligasi I BUMA Seri C"
+   }
+  ]
+ },
+ {
   "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
   "category": "BUMN",
   "title": "Program Lansia PNM Raih [Anugerah] CSR 2026",

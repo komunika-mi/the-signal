@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Buyback SCPI Rp100.000: [Premium] 3x Harga Pasar, FPKS 14 Desember",
+  "deck": "Dokumen resmi SCPI mengungkap harga buyback Rp100.000 per saham tiga kali lipat rata-rata harga pasar 90 hari terakhir, sementara pengajuan FPKS tetap dibuka 14 Desember 2026 - 12 Januari 2027.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SCPI",
+   "buyback",
+   "go private",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SCPI_E019_6e45032a-5572-4503-9f86-5702a027ce58-20261211130221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "CBRE Public Expose: Ekuitas Negatif, PMHMETD [Tertunda] ke 2027",
+  "deck": "Ekuitas CBRE berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, sementara rencana rights issue PMHMETD I gagal efektif dua kali dan menunggu RUPSLB ketiga 16 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBRE",
+   "Public Expose",
+   "PMHMETD I",
+   "Ekuitas Negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBRE_E003_a6146174-ba34-4cbe-8619-423de2523990-20261211124846.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
+  "category": "Aksi Korporasi",
+  "title": "NIRO: KRI Afirmasi Rating [BBB+], MTN Rp750 M Jatuh Tempo 21 Des",
+  "deck": "KRI mengafirmasi peringkat NIRO di level BBB+ dengan outlook stabil, sembari menyoroti rasio utang yang naik dan MTN Rp750 miliar yang jatuh tempo 21 Desember 2026.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NIRO",
+   "Pemeringkatan Efek",
+   "MTN",
+   "Refinancing"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NIRO_E019_86a020e2-bcf5-45f9-be14-020b29e76467-20261211113108.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
   "category": "Aksi Korporasi",
   "title": "MRAT Jawab BEI soal Volatilitas Saham: [Nihil] Info Material",
@@ -34,6 +82,22 @@ var ARTICLES = [
    "pemegang saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CPIN_E019_487e0b89-8c55-4932-bcf7-f3fbee745423-20261211100221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "volatilitas-saham-ekad-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham EKAD: [Tak Ada] Info Material Baru",
+  "deck": "Ekadharma International (EKAD) menjawab surat Bursa 9 Desember 2026 soal volatilitas transaksi sahamnya: tidak ada informasi material atau rencana aksi korporasi yang disembunyikan.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EKAD",
+   "Ekadharma International",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_EKAD_E023A_399f73d2-a678-48a9-be20-c9284fa26465-20261211100120.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -4024,14 +4088,14 @@ var ARTICLES = [
  {
   "slug": "go-private-igar-buyback-rp1-200-jadwal-bayar-4-tahap-ke-2027",
   "category": "Aksi Korporasi",
-  "title": "Go Private IGAR: [Buyback] Rp1.200, Jadwal Bayar 4 Tahap ke 2027",
-  "deck": "RUPSLB go private dan delisting IGAR digelar 9 Desember, buyback 155,66 juta saham publik seharga Rp1.200 per saham dibayar empat tahap hingga 2 November 2027.",
+  "title": "RUPSLB IGAR 9 Desember: [Go Private] Disetujui, Buyback Dibuka",
+  "deck": "RUPSLB IGAR menyetujui go private dan delisting pada 9 Desember 2026. Periode penawaran buyback saham publik dibuka 10 Desember 2026 sampai 3 Februari 2027, pembayaran tahap pertama 15 Februari 2027.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IGAR",
    "go private",
-   "buyback saham",
+   "buyback",
    "delisting"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf",
@@ -6443,66 +6507,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_LTLS_E001_1ec85706-9b0a-4a64-a7f8-ce59cc17d693-20261203102540.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-iikp-realisasi-pemulihan-masih-0-tenggat-jan-2027",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi IIKP: Realisasi Pemulihan [Masih 0%], Tenggat Jan 2027",
-  "deck": "Laporan progres pemulihan suspensi IIKP mencatat keempat rencana masih 0%, dengan tenggat berturut pada akhir Desember 2026 dan akhir Januari 2027.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IIKP",
-   "Inti Agri Resources",
-   "suspensi saham",
-   "arwana super red"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_IIKP_E019_07b332d2-12ef-4e82-94c2-45a7441547e9-20261203101231.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bbtn-rampungkan-transfer-aset-kredit-smbci-final-rp7-47-triliun",
-  "category": "Aksi Korporasi",
-  "title": "BBTN Rampungkan Transfer Aset Kredit SMBCI, [Final] Rp7,47 Triliun",
-  "deck": "BBTN dan SMBC Indonesia menandatangani laporan penyelesaian final pengalihan aset pinjaman pensiunan, nilai akhir Rp7,47 triliun, naik dari estimasi awal Rp7,34 triliun.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBTN",
-   "SMBC Indonesia",
-   "pengalihan aset pinjaman",
-   "perbankan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_BBTN_E019_f1d2d892-9575-4542-828e-e41d140898a8-20261203093231.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-naik-tipis-ke-rp2-505-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.505.000/Gram",
-  "deck": "Harga emas batangan Antam naik Rp10.000 menjadi Rp2.505.000 per gram pada 3 Desember 2026, sementara harga buyback tercatat Rp2.171.000 per gram.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-505-000-gram.jpg",
-  "imageV": "mx70h2z1",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481676-harga-emas-antam-hari-ini-3-desember-2026-naik-tipis-jadi-rp2505000-per-gram"
- },
- {
-  "slug": "tifa-dapat-pinjaman-us-10-juta-dari-kdb-transaksi-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "TIFA Dapat Pinjaman US$10 Juta dari KDB: [Transaksi Afiliasi]",
-  "deck": "KDB Tifa Finance menerima fasilitas kredit US$10 juta, sekitar Rp183,92 miliar, dari pemegang saham pengendalinya, Korea Development Bank, bertenor dua tahun.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TIFA",
-   "KDB Tifa Finance",
-   "transaksi afiliasi",
-   "fasilitas kredit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TIFA_E019_75fd5d4a-acce-4804-8042-bc2201fab66d-20261203085221.pdf",
   "sourceLabel": "IDX"
  }
 ];

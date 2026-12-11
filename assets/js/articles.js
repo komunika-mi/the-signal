@@ -3,6 +3,130 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "Buyback SCPI Rp100.000: [Premium] 3x Harga Pasar, FPKS 14 Desember",
+  "deck": "Dokumen resmi SCPI mengungkap harga buyback Rp100.000 per saham tiga kali lipat rata-rata harga pasar 90 hari terakhir, sementara pengajuan FPKS tetap dibuka 14 Desember 2026 - 12 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T13:02:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SCPI_E019_6e45032a-5572-4503-9f86-5702a027ce58-20261211130221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SCPI",
+  "tags": [
+   "SCPI",
+   "buyback",
+   "go private",
+   "delisting"
+  ],
+  "body": [
+   "Keterbukaan Informasi resmi PT Organon Pharma Indonesia Tbk (SCPI) yang terbit 11 Desember 2026 memerinci dasar penetapan harga pembelian kembali saham sebesar Rp100.000 per saham, yaitu jauh di atas rata-rata harga tertinggi perdagangan saham ini selama 90 hari sebelum pengumuman RUPSLB terkait, yang hanya sekitar Rp32.063 per saham. Dokumen itu juga menegaskan bahwa pembelian kembali ini dibiayai sepenuhnya dari kas internal perusahaan, bukan dari dana hasil penawaran umum atau pinjaman, dan diperkirakan membuat kas Organon berkurang sebanyak-banyaknya Rp4,37 miliar dari posisi Rp202,39 miliar per 30 September 2026.",
+   "Karena jumlah saham beredar di publik akan berkurang sekitar 1,213 persen, Organon memproyeksikan laba per saham dasar naik dari Rp72.408 menjadi Rp73.297, rasio pengembalian aset (ROA) naik dari 12,09 persen menjadi 12,12 persen, dan rasio pengembalian ekuitas (ROE) naik dari 16,38 persen menjadi 16,42 persen. Perseroan menegaskan pembelian kembali saham ini tidak mengganggu operasional maupun kemampuan membayar kewajiban yang jatuh tempo.",
+   "Seperti telah diberitakan sebelumnya, Organon membuka periode pengajuan Formulir Pembelian Kembali Saham (FPKS) mulai 14 Desember 2026 sampai 12 Januari 2027, untuk membeli maksimal 43.664 saham milik pemegang saham publik dengan total nilai maksimal sekitar Rp4,37 miliar, dengan pembayaran kepada pemegang saham yang ikut serta dijadwalkan pada 19 Januari 2027. Langkah ini merupakan bagian dari proses perubahan status Organon dari perusahaan terbuka menjadi tertutup (go private) sekaligus delisting dari Bursa Efek Indonesia.",
+   "Proses go private ini sebenarnya sudah disetujui lewat RUPS Independen pada 23 Januari 2014, dan baru bisa dilanjutkan setelah Otoritas Jasa Keuangan menerbitkan surat tanggapan pada 28 November 2026 yang mengizinkan Organon melakukan pembelian kembali saham untuk mengurangi jumlah pemegang sahamnya menjadi di bawah 50 pihak. Pemegang saham publik yang ingin ikut serta wajib sudah membuka rekening efek di Kustodian Sentral Efek Indonesia (KSEI) paling lambat 4 Januari 2027, mengisi FPKS, dan menyampaikannya ke biro administrasi efek PT Ficomindo Buana Registrar serta menginstruksikan partisipasi lewat sistem C-BEST."
+  ],
+  "fotoAdegan": "Pharmaceutical factory workers in white coats inspecting medicine bottles on a conveyor belt, bright industrial lighting",
+  "takeaway": "Laporan rinci ini sifatnya netral bagi Organon Pharma, karena nilai pembelian kembali saham maksimal Rp4,37 miliar hanya sekitar 2 persen dari kas perusahaan yang tercatat Rp202,39 miliar per akhir September 2026, dan seluruhnya dibayar dari kas sendiri tanpa pinjaman baru. Yang tersentuh adalah jumlah saham yang beredar di tangan investor publik, yang akan berkurang 1,213 persen, sehingga laba per saham, yaitu laba bersih dibagi jumlah saham beredar, naik tipis dari Rp72.408 menjadi Rp73.297, dan rasio pengembalian aset serta modal (ROA dan ROE) ikut naik beberapa basis poin karena jumlah penyebutnya mengecil, bukan karena laba perusahaan membesar. Harga pembelian Rp100.000 per saham jauh di atas rata-rata harga tertinggi perdagangan saham ini dalam catatan historisnya, sekitar Rp32.063, tapi itu menguntungkan pemegang saham yang ikut menjual dan bukan indikasi apa pun tentang kinerja Organon ke depan. Yang perlu dipantau berikutnya adalah batas akhir pembukaan rekening efek pada 4 Januari 2027 bagi pemegang saham yang sahamnya masih berbentuk warkat, batas akhir pengajuan formulir pada 12 Januari 2027, dan tanggal pembayaran pada 19 Januari 2027, karena rangkaian tanggal itu menentukan kapan proses go private dan delisting SCPI benar-benar tuntas.",
+  "sentimen": "netral",
+  "peristiwa": "tender-offer",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Formulir Pembelian Kembali Saham (FPKS) dalam rangka Pelaksanaan Pembelian Kembali Saham untuk Go Private dan Delisting PT Organon Pharma Indonesia Tb",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Mulai periode pengajuan FPKS / pembelian kembali saham"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Batas akhir pembukaan rekening efek di KSEI bagi pemegang saham warkat"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Batas akhir pengajuan FPKS"
+   },
+   {
+    "tanggal": "2027-01-19",
+    "acara": "Tanggal pembayaran kepada pemegang saham"
+   }
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T13:02:04",
+    "ringkas": "Dokumen resmi mengungkap harga buyback SCPI tiga kali rata-rata harga pasar historis dan dampaknya ke laba per saham serta kas perusahaan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SCPI_E019_44c4f9c4-8deb-4da0-b968-2abad5c4b741-20261211130206.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi kepada Pemegang Saham sehubungan dengan Pelaksanaan Pembelian Kembali Saham (Buyback) dalam rangka Perubahan Status Perusahaan Terbuka menjadi Perusahaan Tertutup (Go Private) dan Delisting PT Organon Pharma Indonesia Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-11T13:02:04"
+ },
+ {
+  "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "CBRE Public Expose: Ekuitas Negatif, PMHMETD [Tertunda] ke 2027",
+  "deck": "Ekuitas CBRE berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, sementara rencana rights issue PMHMETD I gagal efektif dua kali dan menunggu RUPSLB ketiga 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T12:48:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBRE_E003_a6146174-ba34-4cbe-8619-423de2523990-20261211124846.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBRE",
+  "tags": [
+   "CBRE",
+   "Public Expose",
+   "PMHMETD I",
+   "Ekuitas Negatif"
+  ],
+  "body": [
+   "PT Cakra Buana Resources Energi Tbk (CBRE) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, menjelang acara paparan publik yang dijadwalkan berlangsung 16 Desember 2026 di Jakarta. Susunan direksi dan komisaris Perseroan saat ini terdiri dari Suganto Gunawan sebagai Komisaris Utama, Suwito sebagai Komisaris, H.R. Agung Laksono sebagai Komisaris Independen, Suminto Husin Giman sebagai Direktur Utama, dan Amanda Octania sebagai Direktur. Perseroan yang berdiri pada 17 Juni 2016 dan mulai tercatat di bursa pada 29 Desember 2022 ini menghimpun dana Rp79,70 miliar dari penawaran umum perdana 738 juta lembar saham, dan kini mengoperasikan delapan unit kapal yang terdiri dari empat kapal tongkang, dua kapal tunda, satu kapal induk Bulk Carrier Supramax bernama MV Majestic Laksono, serta satu kapal Offshore Support Vessel bernama Gunanusa Hai Long 106.",
+   "Materi tersebut mengungkap ekuitas Perseroan per kuartal III 2026 berbalik menjadi negatif Rp144,86 miliar, dari posisi positif Rp46,91 miliar pada akhir 2025. Perseroan menjelaskan perubahan ini terutama disebabkan rugi neto Rp191,77 miliar yang dipengaruhi kerugian selisih kurs, rugi bruto, dan beban keuangan. Dari sisi laba rugi, pendapatan Perseroan memang naik menjadi Rp140,45 miliar dari Rp28,54 miliar pada periode yang sama tahun sebelumnya, namun rugi bruto ikut melebar menjadi Rp26,69 miliar dan rugi sebelum pajak membesar menjadi Rp190,09 miliar. Di sisi liabilitas, utang jangka pendek justru turun Rp569,03 miliar menjadi Rp239,97 miliar setelah Perseroan melunasi utang kepada Hilong Shipping Holding Limited terkait pembelian kapal Gunanusa Hai Long 106, yang sebelumnya dibiayai fasilitas pinjaman US$45 juta bertenor delapan tahun dari Bank Maybank Indonesia. Sebaliknya, utang jangka panjang melonjak Rp706,09 miliar menjadi Rp1.855,42 miliar, terutama akibat penarikan pinjaman bank baru dan pengakuan utang kepada PT Garuda Nusantara Mineral atas pengalihan hak tagih promissory note senilai US$20 juta.",
+   "Dokumen juga memaparkan perkembangan rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I) yang sudah disetujui dalam RUPS sejak 18 Desember 2025, namun dua kali gagal memperoleh pernyataan efektif dari Otoritas Jasa Keuangan (OJK). Pendaftaran pertama diajukan ke OJK pada 13 Maret 2026 dengan target efektif Juni 2026, dan pendaftaran kedua diajukan pada 1 September 2026 dengan target efektif Oktober 2026, namun OJK menyatakan Perseroan belum memenuhi sejumlah persyaratan dan ketentuan di bidang Pasar Modal pada kedua kesempatan itu. Perseroan kini menyiapkan pendaftaran ketiga, dengan rencana persetujuan RUPSLB pada 16 Desember 2026, target penyampaian pernyataan pendaftaran ke OJK akhir Desember 2026, dan estimasi efektif pada Februari 2027.",
+   "Di sisi operasional, Perseroan menyebut kapal tunda miliknya saat ini menganggur di Batam dan proses docking-nya ditunda sambil menunggu hasil evaluasi penilaian aset, karena dinilai sudah tidak ekonomis. Manajemen sedang mengevaluasi opsi divestasi atas aset tersebut, sementara kapal Offshore Support Vessel Gunanusa Hai Long 106 terus dioptimalkan melalui kerja sama dengan PT Gunanusa Utama Fabricators untuk mendukung proyek Hidayah Field Phase 1 yang mulai berjalan sejak Agustus 2026."
+  ],
+  "fotoAdegan": "A tugboat and empty barge moored idle at a quiet Batam harbor dock, grey overcast sky, crew checking mooring lines",
+  "takeaway": "Laporan ini condong negatif bagi fundamental CBRE, karena ekuitas perseroan sudah berbalik minus dan rencana penambahan modal untuk menambal kondisi itu dua kali ditolak otoritas pasar modal. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang yang mencerminkan kekayaan bersih pemegang saham, yang kini negatif Rp144,86 miliar akibat rugi bersih Rp191,77 miliar, ditambah utang jangka panjang yang melonjak ke Rp1.855,42 miliar dari pinjaman bank baru dan pengalihan utang promissory note senilai US$20 juta. Ekuitas negatif berarti total utang perseroan sudah melebihi asetnya, kondisi yang biasanya mendorong kreditor dan regulator meminta penguatan modal segera, dan penguatan modal lewat skema hak memesan efek terlebih dahulu itulah yang justru dua kali gagal lolos OJK. Yang perlu dipantau berikutnya adalah RUPSLB 16 Desember 2026 untuk menyetujui pendaftaran ketiga PMHMETD I, serta apakah OJK akhirnya memberi pernyataan efektif pada estimasi Februari 2027, karena tanpa suntikan modal baru posisi ekuitas negatif ini berisiko berlanjut.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "RUPSLB persetujuan pendaftaran ketiga PMHMETD I dan Public Expose Tahunan"
+   }
+  ]
+ },
+ {
+  "slug": "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
+  "category": "Aksi Korporasi",
+  "title": "NIRO: KRI Afirmasi Rating [BBB+], MTN Rp750 M Jatuh Tempo 21 Des",
+  "deck": "KRI mengafirmasi peringkat NIRO di level BBB+ dengan outlook stabil, sembari menyoroti rasio utang yang naik dan MTN Rp750 miliar yang jatuh tempo 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T11:31:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NIRO_E019_86a020e2-bcf5-45f9-be14-020b29e76467-20261211113108.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NIRO",
+  "tags": [
+   "NIRO",
+   "Pemeringkatan Efek",
+   "MTN",
+   "Refinancing"
+  ],
+  "body": [
+   "PT Kredit Rating Indonesia (KRI) mengafirmasi peringkat City Retail Developments Tbk (NIRO) di level irBBB+ dengan outlook stabil, sesuai surat No. RC-002/KRI-DIR/XII/2026 tanggal 8 Desember 2026. Hasil pemeringkatan ini disampaikan NIRO ke OJK dan Bursa Efek Indonesia pada 11 Desember 2026 melalui Corporate Secretary Musa Sinambela. KRI juga mengafirmasi peringkat BBB+ untuk MTN City Retail Developments I Tahun 2021 senilai Rp750 miliar, surat utang yang sebelumnya dipakai NIRO untuk ekspansi bisnis dan akan jatuh tempo pada 21 Desember 2026.",
+   "Menurut KRI, performa operasional NIRO membaik. Pendapatan semester I 2026 tercatat Rp818 miliar, naik 12 persen dibanding periode yang sama tahun lalu sebesar Rp729 miliar, didorong naiknya tingkat hunian dan pendapatan sewa, termasuk kontribusi dari pembukaan Citimall Tuban pada Desember 2025. Tingkat hunian rata-rata mal milik NIRO naik dari 90 persen pada sembilan bulan pertama 2025 menjadi 94 persen pada periode yang sama 2026, dengan 19 mal mencatat hunian di atas 95 persen. Pada akhir September 2026, NIRO melepas bisnis logistiknya untuk memperkuat struktur permodalan, dengan hasil penjualan dialokasikan untuk membayar utang.",
+   "Di sisi lain, KRI mencatat rasio cakupan bunga NIRO masih di bawah 1 kali, dan rasio utang terhadap ekuitas naik menjadi 5,0 kali per akhir Juni 2026, dari 4,6 kali pada akhir 2025 dan 3,0 kali pada akhir 2023. Ekuitas perusahaan menyusut dari Rp2,07 triliun pada akhir 2023 menjadi Rp1,59 triliun per Juni 2026, sementara NIRO masih mencatat rugi bersih Rp237,6 miliar pada semester I 2026, setelah rugi tahunan Rp520,1 miliar pada 2025 dan Rp504,6 miliar pada 2024. Untuk melunasi MTN Rp750 miliar yang jatuh tempo 21 Desember 2026, perusahaan berencana menerbitkan obligasi baru sebagai refinancing. Komposisi pemegang saham per akhir Juni 2026 adalah PT Orion Global Development sebesar 75,25 persen dan publik 24,75 persen."
+  ],
+  "fotoAdegan": "Escalators and shoppers moving through a large indoor mall atrium, glass skylight casting afternoon light over a weekday crowd.",
+  "takeaway": "Laporan ini condong negatif bagi NIRO karena di balik peringkat BBB+ yang dipertahankan, angka-angkanya menunjukkan tekanan yang terus membesar: rugi bersih berlanjut beberapa tahun beruntun, ekuitas menyusut, dan utang terhadap ekuitas naik ke 5 kali dalam setengah tahun terakhir. Yang tersentuh di sini adalah ekuitas, yakni selisih aset dan utang yang jadi bantalan perusahaan kalau rugi terus berlanjut, serta beban bunga, karena rasio cakupan bunga di bawah 1 kali berarti pendapatan usaha NIRO belum cukup untuk membayar bunga utangnya sendiri. Sisi baiknya, pendapatan dan tingkat hunian mal memang naik, dan pelepasan bisnis logistik memberi sedikit ruang bernapas untuk membayar utang. Yang perlu dipantau berikutnya adalah apakah NIRO berhasil menerbitkan obligasi pengganti sebelum MTN senilai Rp750 miliar jatuh tempo pada 21 Desember 2026, karena kalau refinancing ini meleset, dampaknya langsung terasa pada kemampuan bayar perusahaan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Hasil Pemeringkatan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Jatuh tempo MTN Rp750 miliar yang berencana direfinancing lewat obligasi baru"
+   }
+  ]
+ },
+ {
   "slug": "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
   "category": "Aksi Korporasi",
   "title": "MRAT Jawab BEI soal Volatilitas Saham: [Nihil] Info Material",
@@ -69,6 +193,33 @@ var ARTICLES = [
     "acara": "Akhir periode penarikan saham dari rekening titipan aset tak diklaim"
    }
   ]
+ },
+ {
+  "slug": "volatilitas-saham-ekad-tak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham EKAD: [Tak Ada] Info Material Baru",
+  "deck": "Ekadharma International (EKAD) menjawab surat Bursa 9 Desember 2026 soal volatilitas transaksi sahamnya: tidak ada informasi material atau rencana aksi korporasi yang disembunyikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T10:01:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_EKAD_E023A_399f73d2-a678-48a9-be20-c9284fa26465-20261211100120.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EKAD",
+  "tags": [
+   "EKAD",
+   "Ekadharma International",
+   "Bursa Efek Indonesia",
+   "volatilitas saham"
+  ],
+  "body": [
+   "Ekadharma International Tbk (EKAD) menyampaikan jawaban resmi atas surat Bursa Efek Indonesia No. S-15322/BEI.PP3/12-2026 tertanggal 9 Desember 2026, yang meminta penjelasan terkait volatilitas transaksi saham perseroan. Dalam surat balasan bernomor LP-EI/057/XII/2026 yang ditandatangani Lie Phing, perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang bisa mempengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E poin III.2.1 dan IV.2.1.",
+   "Perseroan juga menyatakan tidak mengetahui adanya aktivitas dari pemegang saham tertentu sebagaimana diatur dalam Peraturan OJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham, dan menegaskan tidak memiliki rencana aksi korporasi apa pun dalam tiga bulan mendatang yang akan berdampak pada status pencatatan sahamnya di Bursa. Tidak ada pula informasi atau fakta penting lain yang material bagi harga saham atau kelangsungan usaha perseroan yang belum diungkapkan ke publik.",
+   "Untuk pertanyaan Bursa mengenai rencana pemegang saham utama atas kepemilikan sahamnya, Corporate Secretary EKAD menyebut telah menanyakan hal tersebut namun belum menerima informasi lebih lanjut dari pemegang saham utama yang dimaksud. Dengan demikian seluruh enam pertanyaan dalam surat permintaan penjelasan Bursa dijawab dengan konfirmasi bahwa tidak ada perubahan atau rencana yang mendasari lonjakan transaksi saham EKAD belakangan ini."
+  ],
+  "fotoAdegan": "Rows of adhesive tape rolls moving along an industrial production line, workers in uniform inspecting output under factory lighting",
+  "takeaway": "Laporan ini netral bagi fundamental EKAD, karena isinya semata konfirmasi rutin bahwa tidak ada informasi tersembunyi di balik pergerakan harga sahamnya, bukan pengumuman aksi atau angka baru. Pos yang disentuh hanya bersifat potensial: jumlah saham beredar bisa saja berubah kalau ada aksi korporasi, dan hak suara pemegang saham utama relevan kalau porsi kepemilikannya bergeser, tapi keduanya ditegaskan belum terjadi dan tidak direncanakan dalam waktu dekat. Pasar memperhatikan surat semacam ini karena menjadi penanda resmi bahwa lonjakan harga atau volume transaksi bukan dipicu rencana perusahaan, melainkan faktor di luar kendali manajemen seperti aksi investor di pasar sekunder. Yang perlu dipantau selanjutnya adalah apakah pemegang saham utama EKAD akhirnya mengumumkan rencana atas kepemilikannya, mengingat Corporate Secretary mengaku belum mendapat jawaban dari pihak tersebut saat surat ini dibuat pada 9 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
@@ -7753,8 +7904,8 @@ var ARTICLES = [
  {
   "slug": "go-private-igar-buyback-rp1-200-jadwal-bayar-4-tahap-ke-2027",
   "category": "Aksi Korporasi",
-  "title": "Go Private IGAR: [Buyback] Rp1.200, Jadwal Bayar 4 Tahap ke 2027",
-  "deck": "RUPSLB go private dan delisting IGAR digelar 9 Desember, buyback 155,66 juta saham publik seharga Rp1.200 per saham dibayar empat tahap hingga 2 November 2027.",
+  "title": "RUPSLB IGAR 9 Desember: [Go Private] Disetujui, Buyback Dibuka",
+  "deck": "RUPSLB IGAR menyetujui go private dan delisting pada 9 Desember 2026. Periode penawaran buyback saham publik dibuka 10 Desember 2026 sampai 3 Februari 2027, pembayaran tahap pertama 15 Februari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T10:13:20",
@@ -7764,16 +7915,17 @@ var ARTICLES = [
   "tags": [
    "IGAR",
    "go private",
-   "buyback saham",
+   "buyback",
    "delisting"
   ],
   "body": [
-   "Champion Pacific Indonesia Tbk (IGAR) menerbitkan tambahan keterbukaan informasi terkait rencana perubahan status dari perusahaan terbuka menjadi perusahaan tertutup dan penghapusan pencatatan saham dari Bursa Efek Indonesia. RUPSLB untuk menyetujui rencana ini dijadwalkan Rabu, 9 Desember 2026 pukul 10.00 WIB di Mitsui House Jakarta, dan juga dapat diikuti secara elektronik melalui sistem eASY.KSEI. Rencana ini menyusul suspensi perdagangan saham IGAR di seluruh pasar BEI yang berlaku sejak 16 Oktober 2026, setelah perseroan mengajukan permohonan delisting dan suspensi ke BEI dan OJK pada 15 Oktober 2026.",
-   "Setelah RUPSLB menyetujui, perseroan akan membeli kembali seluruh saham milik pemegang saham publik, yaitu 155.658.180 saham atau sekitar 16,78 persen dari total saham yang telah ditempatkan dan disetor penuh, dengan harga Rp1.200 per saham. Total nilai pembelian kembali ini sekitar Rp186,8 miliar. PT Equity Sekuritas Indonesia ditunjuk sebagai perusahaan efek yang menjalankan transaksi dan menyalurkan pembayaran kepada pemegang saham publik melalui KSEI. Perseroan menyatakan memiliki dana internal yang cukup untuk membiayai pembelian kembali ini, dengan tambahan dari anak usahanya, PT Avesta Continental Pack, bila diperlukan.",
-   "Pembayaran kepada pemegang saham publik yang mengajukan partisipasi akan dilakukan dalam empat periode dengan tanggal pembayaran masing masing 15 Februari 2027, 14 Mei 2027, 16 Agustus 2027, dan 2 November 2027. Batas akhir pengajuan permohonan oleh pemegang saham publik yang ingin ikut serta adalah 21 Oktober 2027 pukul 16.00 WIB, dan keseluruhan jangka waktu pelaksanaan pembelian kembali saham paling lama 12 bulan sejak keterbukaan informasi pertama diumumkan pada 2 November 2026, yaitu sampai 2 November 2027. Pemegang saham yang berhak hadir dan memberi suara dalam RUPSLB ditentukan berdasarkan daftar pemegang saham per 16 November 2026, sehari sebelum pemanggilan resmi RUPSLB pada 17 November 2026."
+   "RUPSLB Champion Pacific Indonesia (IGAR) pada 9 Desember 2026 menyetujui rencana perusahaan berubah dari perusahaan terbuka menjadi tertutup, termasuk penghapusan pencatatan saham dari Bursa Efek Indonesia. Dengan persetujuan ini, perseroan membuka periode penawaran pembelian kembali (buyback) saham milik pemegang saham publik mulai 10 Desember 2026 sampai 3 Februari 2027, dengan pembayaran tahap pertama pada 15 Februari 2027.",
+   "Perseroan menawarkan harga Rp1.200 per saham untuk membeli kembali seluruh saham milik pemegang saham publik, yaitu sebanyak-banyaknya 155.658.180 saham atau sekitar 16,78 persen dari total saham IGAR, dengan nilai total sekitar Rp186,8 miliar. Perseroan menyebut harga ini mengandung premium 152,97 persen dibandingkan rata-rata harga tertinggi harian saham IGAR selama 90 hari sebelum pengumuman RUPSLB sebesar Rp474,37, dan premium 135,29 persen dibandingkan harga penutupan terakhir sebelum pengumuman sebesar Rp510.",
+   "Pembayaran kepada pemegang saham publik yang berpartisipasi dilakukan dalam empat tahap, masing masing 15 Februari 2027, 14 Mei 2027, 16 Agustus 2027, dan 2 November 2027, dengan batas akhir pengajuan permohonan partisipasi 21 Oktober 2027. Pemegang saham yang sahamnya masih berbentuk warkat (sertifikat fisik) wajib mengonversinya menjadi scripless dan terdaftar dalam Penitipan Kolektif KSEI paling lambat 13 Oktober 2027 agar bisa ikut serta. Perseroan menanggung seluruh biaya transaksi buyback termasuk komisi bursa dan biaya KSEI, namun pemegang saham tetap dikenai pajak penjualan sebesar 0,1 persen dari nilai transaksi, atau 0,6 persen khusus untuk saham milik pendiri perseroan.",
+   "Rencana ini menyusul suspensi perdagangan saham IGAR di seluruh pasar BEI sejak 16 Oktober 2026, setelah perseroan mengajukan permohonan delisting dan suspensi ke BEI dan OJK pada 15 Oktober 2026. Perseroan menunjuk PT Equity Sekuritas Indonesia sebagai perantara transaksi buyback dan PT Adimitra Jasa Korpora sebagai biro administrasi efek yang menerima formulir pembelian kembali saham dari pemegang saham publik yang ingin berpartisipasi."
   ],
   "fotoAdegan": "Exterior facade of the Indonesia Stock Exchange tower in Jakarta, pedestrians crossing a wide plaza, overcast daylight.",
-  "takeaway": "Rangkaian pelaporan ini tetap condong negatif bagi pemegang saham publik IGAR, karena mengonfirmasi perseroan akan mengeluarkan sekitar Rp186,8 miliar kas internal untuk menarik 16,78 persen sahamnya dari bursa, bukan untuk membiayai ekspansi usaha. Yang tersentuh adalah posisi kas dan ekuitas perseroan, sebab dana yang biasanya bisa dipakai untuk operasional atau investasi kini dialokasikan membeli saham sendiri, sementara jumlah saham yang beredar di publik akan menyusut habis sehingga likuiditas perdagangan bagi pemegang saham yang belum menjual turut hilang begitu status perseroan berubah jadi tertutup. Yang perlu dipantau adalah hasil persetujuan pemegang saham independen dalam RUPSLB pada 9 Desember 2026, karena rencana go private dan delisting ini bisa batal jika RUPSLB atau OJK tidak memberi persetujuan, dan setelah itu pembayaran tahap pertama kepada pemegang saham publik yang berpartisipasi pada 15 Februari 2027.",
+  "takeaway": "Perkembangan ini tetap condong negatif bagi pemegang saham publik IGAR secara struktural, karena persetujuan RUPSLB memastikan perseroan akan benar-benar menarik 16,78 persen sahamnya dari bursa dan pemegang saham yang tidak ikut buyback akan terkunci di perusahaan yang tidak lagi diperdagangkan di BEI, meski harga yang ditawarkan mengandung premium besar dibanding harga pasar terakhir. Yang tersentuh adalah posisi kas dan ekuitas perseroan, karena sekitar Rp186,8 miliar dana internal dialokasikan untuk membeli saham sendiri bukan untuk ekspansi usaha, sementara jumlah saham yang beredar di publik akan menyusut habis sehingga siapa pun yang masih memegang saham IGAR setelah proses ini kehilangan pasar untuk menjualnya kembali di bursa. Yang perlu dipantau berikutnya adalah akhir periode penawaran buyback tahap pertama pada 3 Februari 2027 untuk melihat berapa banyak pemegang saham publik yang memilih ikut serta, pembayaran tahap pertama pada 15 Februari 2027, serta batas waktu 13 Oktober 2027 bagi pemegang saham dengan saham warkat untuk mengonversi dan mendaftar di KSEI agar tetap bisa berpartisipasi sebelum tenggat akhir 21 Oktober 2027.",
   "sentimen": "negatif",
   "peristiwa": "buyback",
   "judulIdx": "Informasi atau Fakta Material lainnya Perubahan dan atau Informasi Tambahan Keterbukaan Informasi kepada Pemegang Saham dalam Rangka Perubahan StatusPerusahaan Terbuka menjadi Perusahaan Tertutup dan ",
@@ -7781,6 +7933,10 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-09",
     "acara": "RUPSLB persetujuan go private dan delisting IGAR"
+   },
+   {
+    "tanggal": "2027-02-03",
+    "acara": "Akhir periode penawaran buyback tahap I"
    },
    {
     "tanggal": "2027-02-15",
@@ -7795,6 +7951,10 @@ var ARTICLES = [
     "acara": "Pembayaran buyback saham publik Periode III"
    },
    {
+    "tanggal": "2027-10-13",
+    "acara": "Batas pendaftaran scripless bagi pemegang saham warkat"
+   },
+   {
     "tanggal": "2027-10-21",
     "acara": "Batas akhir pengajuan permohonan partisipasi buyback"
    },
@@ -7802,7 +7962,16 @@ var ARTICLES = [
     "tanggal": "2027-11-02",
     "acara": "Pembayaran buyback Periode IV, akhir jangka waktu buyback"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-11T10:44:30",
+    "ringkas": "RUPSLB IGAR menyetujui go private 9 Desember 2026, formulir dan periode penawaran buyback saham publik dibuka 10 Desember 2026 hingga 3 Februari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1-20261211104432.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Perubahan dan atau Informasi Tambahan Keterbukaan Informasi kepada Pemegang Saham dalam Rangka Perubahan StatusPerusahaan Terbuka menjadi Perusahaan Tertutup dan Pelaksanaan Pembelian Kembali Saham"
+   }
+  ],
+  "diperbarui": "2026-12-11T10:44:30"
  },
  {
   "slug": "telkom-bidik-investasi-pusat-data-ai-di-forum-naf-2026",
@@ -63850,8 +64019,8 @@ var ARTICLES = [
  {
   "slug": "igar-rencanakan-go-private-dan-delisting-dari-bei",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB IGAR 9 Desember: [Go Private] Pemanggilan Resmi Terbit",
-  "deck": "IGAR resmi memanggil pemegang saham untuk RUPSLB 9 Desember 2026 soal go private dan delisting, dengan tenggat kuasa 4 dan 8 Desember. Harga buyback belum diumumkan.",
+  "title": "RUPSLB IGAR 9 Desember: [Go Private] Disetujui 62,2% Independen",
+  "deck": "RUPSLB IGAR pada 9 Desember 2026 menyetujui rencana go private dan delisting dengan dukungan 62,2% suara pemegang saham independen. Harga pembelian kembali saham belum diumumkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 November 2026",
   "isoDate": "2026-11-02T08:29:42",
@@ -63865,13 +64034,13 @@ var ARTICLES = [
    "Delisting"
   ],
   "body": [
-   "PT Champion Pacific Indonesia Tbk (IGAR) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 17 November 2026, mengonfirmasi pelaksanaan rapat pada Rabu, 9 Desember 2026 pukul 10.00 WIB di Mitsui House, Menteng, Jakarta Pusat, untuk meminta restu pemegang saham independen atas rencana go private dan delisting dari Bursa Efek Indonesia.",
-   "Pemanggilan ini menetapkan dua tenggat penting bagi pemegang saham yang tidak hadir langsung. Kuasa tertulis konvensional lewat PT Adimitra Jasa Korpora dibuka sejak 17 November dan ditutup Jumat, 4 Desember 2026 pukul 16.00 WIB. Kuasa elektronik lewat aplikasi eASY.KSEI dibuka pada periode yang sama tetapi ditutup lebih dekat ke hari rapat, yaitu Selasa, 8 Desember 2026 pukul 12.00 WIB.",
-   "Agenda rapat tidak berubah dari pengumuman sebelumnya: persetujuan rencana go private dan delisting saham dari bursa, perubahan status Perseroan dari terbuka menjadi tertutup, serta pembelian kembali saham sebagai mekanisme pelaksanaannya. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Senin, 16 November 2026. Dasar hukumnya adalah POJK No. 45 Tahun 2024 dan Peraturan Bursa Efek Indonesia No. I-N tentang delisting.",
-   "Dokumen ini juga memerinci kuorum berjenjang: jika RUPSLB pertama tidak memenuhi kuorum pemegang saham independen, rapat kedua bisa digelar 10 sampai 21 hari sesudahnya, dan rapat ketiga baru bisa digelar setelah mendapat penetapan kuorum dari OJK. Namun dokumen ini tetap tidak mengungkap harga atau skema pembelian kembali saham yang akan menjadi acuan nilai keluar bagi pemegang saham minoritas."
+   "PT Champion Pacific Indonesia Tbk (IGAR) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 9 Desember 2026 di Mitsui House, Menteng, Jakarta Pusat, dan pemegang saham menyetujui rencana go private serta delisting saham dari Bursa Efek Indonesia. Untuk agenda ini, pemegang saham independen yang hadir mewakili 96.831.100 dari 155.658.180 saham independen, atau 62,21 persen, dan dari suara yang masuk, 62,2 persen (96.829.100 suara) menyatakan setuju, 0,002 persen tidak setuju, dan 0,018 persen abstain.",
+   "Agenda kedua, yakni perubahan seluruh Anggaran Dasar Perseroan untuk mengubah status dari perusahaan terbuka menjadi perusahaan tertutup, juga disetujui dengan dukungan jauh lebih besar, 99,99 persen dari 868.953.520 saham yang hadir dari total 927.780.600 saham Perseroan yang beredar. Perubahan ini termasuk kemungkinan status Perseroan berubah menjadi perusahaan penanaman modal asing.",
+   "Keputusan ini melanjutkan proses yang sudah berjalan sejak pemanggilan resmi RUPSLB terbit 17 November 2026, lengkap dengan tenggat kuasa konvensional 4 Desember dan e-proxy 8 Desember 2026. Dengan persetujuan RUPSLB ini, Direksi kini memegang wewenang penuh untuk menjalankan pembelian kembali saham sebagai mekanisme pelaksanaan go private, namun harga dan skema pembelian kembali tersebut masih belum diumumkan ke publik.",
+   "Susunan Direksi dan Dewan Komisaris Perseroan tidak berubah pascarapat ini, dengan Masanobu Ojima tetap sebagai Direktur Utama dan Budi Dharma Wreksoatmodjo tetap sebagai Komisaris Utama. Risalah notaris menyebutkan keputusan rapat telah dituangkan dalam akta Nomor 92 tanggal 9 Desember 2026, yang salinannya masih dalam proses penyelesaian."
   ],
   "fotoAdegan": "Empty formal meeting hall with rows of chairs facing a podium, elegant Jakarta hotel ballroom, soft morning light",
-  "takeaway": "Pemanggilan resmi ini tetap condong negatif bagi pemegang saham publik IGAR, sebab seluruh proses berjalan sesuai rencana menuju go private dan delisting sementara harga pembelian kembali saham yang akan menentukan nilai keluar pemegang saham minoritas belum diungkap sama sekali. Yang tersentuh adalah jumlah saham beredar di tangan publik, karena pembelian kembali akan menariknya dari pasar, dan status keterbukaan Perseroan, karena begitu berubah jadi perusahaan tertutup, IGAR lepas dari kewajiban melaporkan kinerja secara berkala ke publik. Yang perlu dipantau berikutnya adalah tenggat penyerahan kuasa pada 4 Desember 2026 untuk kuasa konvensional dan 8 Desember 2026 untuk e-proxy, serta hasil pemungutan suara pemegang saham independen pada RUPSLB 9 Desember 2026, karena agenda go private hanya lolos bila disetujui mayoritas suara independen, bukan pengendali.",
+  "takeaway": "Hasil RUPSLB ini tetap negatif bagi pemegang saham publik IGAR, karena rencana go private dan delisting resmi disetujui pemegang saham independen, sementara harga pembelian kembali saham yang akan menentukan nilai keluar bagi pemegang saham minoritas tetap belum diumumkan sampai keputusan ini diambil. Yang tersentuh adalah jumlah saham beredar di tangan publik, karena pembelian kembali akan menariknya dari pasar, serta status keterbukaan Perseroan, karena setelah delisting IGAR tidak lagi wajib melaporkan kinerja keuangan secara berkala kepada publik seperti perusahaan tercatat lainnya. Perubahan Anggaran Dasar yang turut disetujui membuka kemungkinan status Perseroan beralih menjadi perusahaan penanaman modal asing, yang akan mengubah kewajiban pelaporannya ke depan. Yang perlu dipantau berikutnya adalah pengumuman harga dan skema pelaksanaan pembelian kembali saham oleh Direksi, serta kelanjutan proses delisting resmi dari Bursa Efek Indonesia menyusul persetujuan RUPSLB ini.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -63879,9 +64048,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB IGAR terbit, memuat tenggat kuasa 4 dan 8 Desember serta kuorum berjenjang, harga buyback belum diumumkan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4ce859e708_038565420a.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   },
+   {
+    "tanggal": "2026-12-11T10:43:05",
+    "ringkas": "RUPSLB IGAR 9 Desember menyetujui go private dan delisting dengan dukungan 62,2% suara independen; harga buyback belum diumumkan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IGAR_E013_c77a86f4-4bb6-4e43-b847-3c9c0d43fd81-20261211104307.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-17T09:07:09",
+  "diperbarui": "2026-12-11T10:43:05",
   "jadwal": [
    {
     "tanggal": "2026-11-16",
@@ -63901,7 +64076,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-09",
-    "acara": "RUPSLB dan RUPS Independen IGAR"
+    "acara": "RUPSLB IGAR: go private dan delisting disetujui 62,2% suara independen"
    }
   ],
   "peristiwa": "rups"

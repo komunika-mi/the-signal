@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Setu7l3qNRg",
+  "title": "Harga Sejumlah Bahan Pangan di Berbagai Daerah Terus Naik",
+  "category": "Makroekonomi",
+  "program": "AKAP",
+  "summary": "Harga sejumlah bahan pangan di berbagai daerah masih tinggi. Badan Pangan Nasional menyebut kenaikan harga di tingkat konsumen bukan karena masalah produksi, melainkan faktor lain dalam rantai distribusi.",
+  "takeaway": "Pergerakan harga pangan berkaitan langsung dengan inflasi dan daya beli masyarakat, dua indikator yang selalu dipantau pembaca ekonomi."
+ },
+ {
   "id": "9VI37YHEYs0",
   "title": "Indonesia Kumpulkan Investasi US$285 Miliar",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "CEO Nvidia Jensen Huang menyebut kemungkinan cip kecerdasan buatan buatan perusahaannya diselundupkan ke China, meski menegaskan Nvidia tidak terlibat langsung dalam praktik tersebut.",
   "takeaway": "Isu ini menyangkut rantai pasok industri semikonduktor global dan ketegangan dagang teknologi antara Amerika Serikat dan China."
- },
- {
-  "id": "VpmbbYiYQvA",
-  "title": "Mentan Amran Uji Metode PM-AAS untuk Genjot Produksi Padi",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Menteri Pertanian Andi Amran Sulaiman mendorong penerapan metode Pertanian Modern Advanced Agriculture System untuk melipatgandakan produktivitas padi hingga 10-13 ton per hektare.",
-  "takeaway": "Peningkatan produktivitas padi berpotensi memperkuat ketahanan pangan dan menekan ketergantungan pada impor beras."
  }
 ];

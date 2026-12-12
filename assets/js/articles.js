@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "penjualan-mobil-ri-naik-lagi-di-november-2026",
+  "category": "Industri",
+  "title": "Penjualan Mobil RI [Naik] Lagi di November 2026",
+  "deck": "Penjualan mobil baru di Indonesia naik secara bulanan dan tahunan pada November 2026, dengan Toyota, Daihatsu, dan Suzuki tetap mendominasi pasar menurut data GAIKINDO.",
+  "image": "assets/img/penjualan-mobil-ri-naik-lagi-di-november-2026.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T09:41:04.950Z",
+  "sourceUrl": "https://www.gaikindo.or.id/10-merek-mobil-paling-laris-di-ri-november-2026/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "tags": [
+   "penjualan mobil",
+   "GAIKINDO",
+   "Toyota",
+   "industri otomotif"
+  ],
+  "body": [
+   "Penjualan mobil baru di Indonesia pada November 2026 tercatat naik, baik dari sisi distribusi pabrikan ke dealer maupun penjualan dealer ke konsumen akhir. Kenaikan ini terjadi baik dibandingkan bulan sebelumnya maupun periode yang sama tahun lalu, menurut data Gabungan Industri Kendaraan Bermotor Indonesia (GAIKINDO). Tren penjualan mobil ini kerap dipakai sebagai salah satu penanda daya beli masyarakat kelas menengah ke atas, terutama menjelang akhir tahun.",
+   "Secara whole sales, yakni penjualan dari pabrikan ke dealer, volume November mencapai 84.985 unit, naik 4,27 persen dari 81.504 unit pada Oktober. Secara tahunan, angka ini melonjak 14,66 persen dibanding November 2025 yang tercatat 74.120 unit. Sementara retail sales, yaitu penjualan dari dealer ke konsumen akhir, naik 4,32 persen secara bulanan menjadi 86.014 unit, dan naik 8,41 persen dibanding setahun sebelumnya yang sebesar 79.338 unit.",
+   "Dari sepuluh merek mobil paling laris bulan ini, delapan di antaranya merek Jepang dan dua merek asal China. Toyota tetap memimpin pasar dengan porsi 29,19 persen dari whole sales dan 28,73 persen dari retail sales. Di belakangnya, Daihatsu menguasai 15,73 persen whole sales dan 15,78 persen retail sales, disusul Suzuki dengan 7,69 persen whole sales dan 7,85 persen retail sales."
+  ],
+  "fotoAdegan": "Rows of new cars parked tightly in an outdoor dealership lot, reflections on polished hoods, soft morning light",
+  "fotoSumber": "https://www.gaikindo.or.id/wp-content/uploads/2026/11/cin.avif",
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "takeaway": "Yang patut dicermati bukan sekadar kenaikan penjualan, tapi selisih laju whole sales (pengiriman pabrikan ke dealer) dan retail sales (penjualan dealer ke konsumen) secara tahunan: whole sales naik 14,66 persen sementara retail hanya 8,41 persen. Artinya pabrikan mengirim mobil ke dealer lebih cepat daripada laju konsumen membelinya, yang bisa berarti stok mobil di showroom menumpuk menjelang akhir tahun. Kalau pola ini berlanjut, dealer berpotensi menggelar diskon lebih besar untuk menghabiskan stok, dan ini yang paling terasa bagi konsumen yang berencana membeli mobil baru serta dealer merek Jepang yang masih mendominasi pasar. Yang akan memastikan arah ini adalah data penjualan Desember 2026 dan Januari 2027: kalau selisih whole sales dan retail menyempit berarti stok terserap normal, kalau melebar tandanya penumpukan makin nyata.",
+  "imageV": "mxk87hzi"
+ },
+ {
+  "slug": "jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru",
+  "category": "BUMN",
+  "title": "Jasa Marga Buka [Fungsional] Tol Jogja-Bawen Saat Nataru",
+  "deck": "Dua ruas Tol Yogyakarta-Bawen dibuka gratis secara situasional pada 18 Desember 2026 hingga 5 Januari 2027 untuk mengurai kepadatan libur akhir tahun.",
+  "image": "assets/img/jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T16:26:50+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483332-jasa-marga-siapkan-dua-seksi-jalur-fungsional-tol-jogja-bawen-untuk-nataru",
+  "tags": [
+   "jasa marga",
+   "tol jogja-bawen",
+   "nataru",
+   "mudik"
+  ],
+  "body": [
+   "PT Jasa Marga melalui anak usahanya, PT Jasamarga Jogja Bawen, menyiapkan dua ruas Jalan Tol Yogyakarta-Bawen untuk dibuka secara fungsional selama libur Natal 2026 dan Tahun Baru 2027. Langkah ini diambil untuk membantu memecah kepadatan lalu lintas di jalur utama Yogyakarta-Semarang yang biasanya padat saat musim liburan akhir tahun.",
+   "Ruas yang dibuka adalah Seksi 1 Yogyakarta-Banyurejo sepanjang 8,8 kilometer dan Seksi 6 Ambarawa-Bawen sepanjang 4,98 kilometer. Keduanya akan dioperasikan mulai 18 Desember 2026 sampai 5 Januari 2027, setiap hari pukul 07.00 hingga 17.00 WIB, dan hanya untuk kendaraan golongan I nonbus. Jasa Marga menegaskan pembukaan ini bersifat situasional, artinya bisa ditutup kapan saja sesuai keputusan kepolisian di lapangan.",
+   "Selama periode ini, pengguna jalan tidak dipungut tarif untuk melintasi Seksi 1 Yogyakarta-Banyurejo. Sementara di Seksi 6 Ambarawa-Bawen, kendaraan tetap harus tapping kartu uang elektronik di gerbang tol Ambarawa meski tanpa dikenai biaya. Direktur Utama Jasa Marga, Rivan A. Purwantono, mengatakan pembukaan jalur ini diharapkan mendukung kelancaran, keamanan, dan kenyamanan perjalanan masyarakat selama libur akhir tahun.",
+   "Untuk mengantisipasi gangguan di jalur fungsional, Jasamarga Jogja Bawen menyiagakan petugas, ambulans, dan mobil derek, serta berkoordinasi dengan Patroli Jalan Raya kepolisian untuk mengatur lalu lintas. Perusahaan juga akan memantau kepadatan di simpang akses keluar tol, dan bisa menutup sementara akses jalur fungsional jika terjadi antrean panjang agar arus di jalan nasional tetap terurai. Jasa Marga mengimbau pengguna jalan memastikan kondisi fisik, kendaraan, dan saldo uang elektronik sebelum berangkat."
+  ],
+  "fotoAdegan": "Tow truck and patrol car parked along a newly paved elevated toll road through green hills, light car traffic, midday sun",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/12/6b1d125f8381c-direktur-utama-jasa-marga-rivan-a-purwantono_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan tarif atau rute permanen, melainkan jam buka sementara dua ruas tol yang belum resmi beroperasi penuh, hanya pukul 07.00 sampai 17.00 WIB selama 18 Desember 2026 sampai 5 Januari 2027, dan hanya untuk mobil pribadi nonbus. Yang terdampak langsung adalah pemudik di jalur Yogyakarta-Semarang yang bisa memotong waktu tempuh lewat tol, sementara bus dan kendaraan besar tetap harus lewat jalan nasional biasa. Pola ini, membuka ruas tol baru tanpa tarif secara terbatas saat musim liburan sebelum beroperasi komersial penuh, biasa dipakai pengelola tol untuk ruas yang masih dalam tahap penyelesaian, jadi ini kemungkinan menandakan Tol Jogja-Bawen mendekati tahap commercial operation date. Yang akan memastikan arah ini benar adalah pengumuman penetapan tarif resmi atau peresmian operasional penuh oleh Badan Pengatur Jalan Tol setelah periode Nataru berakhir pada awal Januari 2027.",
+  "imageV": "mxk87igc"
+ },
+ {
   "slug": "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
   "category": "Industri",
   "title": "Penjualan Mobil November [Naik], Target GAIKINDO Nyaris Tercapai",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Setu7l3qNRg",
+  "title": "Harga Sejumlah Bahan Pangan di Berbagai Daerah Terus Naik",
+  "category": "Makroekonomi",
+  "program": "AKAP",
+  "summary": "Harga sejumlah bahan pangan di berbagai daerah masih tinggi. Badan Pangan Nasional menyebut kenaikan harga di tingkat konsumen bukan karena masalah produksi, melainkan faktor lain dalam rantai distribusi.",
+  "takeaway": "Pergerakan harga pangan berkaitan langsung dengan inflasi dan daya beli masyarakat, dua indikator yang selalu dipantau pembaca ekonomi.",
+  "terbit": "2026-12-12T08:47:49+00:00"
+ },
+ {
   "id": "9VI37YHEYs0",
   "title": "Indonesia Kumpulkan Investasi US$285 Miliar",
   "category": "Makroekonomi",

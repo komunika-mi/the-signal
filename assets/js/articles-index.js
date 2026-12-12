@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "penjualan-mobil-ri-naik-lagi-di-november-2026",
+  "category": "Industri",
+  "title": "Penjualan Mobil RI [Naik] Lagi di November 2026",
+  "deck": "Penjualan mobil baru di Indonesia naik secara bulanan dan tahunan pada November 2026, dengan Toyota, Daihatsu, dan Suzuki tetap mendominasi pasar menurut data GAIKINDO.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penjualan-mobil-ri-naik-lagi-di-november-2026.jpg",
+  "imageV": "mxk87hzi",
+  "tags": [
+   "penjualan mobil",
+   "GAIKINDO",
+   "Toyota",
+   "industri otomotif"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/10-merek-mobil-paling-laris-di-ri-november-2026/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru",
+  "category": "BUMN",
+  "title": "Jasa Marga Buka [Fungsional] Tol Jogja-Bawen Saat Nataru",
+  "deck": "Dua ruas Tol Yogyakarta-Bawen dibuka gratis secara situasional pada 18 Desember 2026 hingga 5 Januari 2027 untuk mengurai kepadatan libur akhir tahun.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru.jpg",
+  "imageV": "mxk87igc",
+  "tags": [
+   "jasa marga",
+   "tol jogja-bawen",
+   "nataru",
+   "mudik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483332-jasa-marga-siapkan-dua-seksi-jalur-fungsional-tol-jogja-bawen-untuk-nataru"
+ },
+ {
   "slug": "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
   "category": "Industri",
   "title": "Penjualan Mobil November [Naik], Target GAIKINDO Nyaris Tercapai",
@@ -6473,39 +6508,6 @@ var ARTICLES = [
    "KSEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GGRP_E001_d0a6dbd9-0cca-4e30-b8c7-209b18bb14b7-20261204102114.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama",
-  "category": "Bisnis",
-  "title": "JAFF Market 2026 Dibuka, [Amar Bank] Jadi Sponsor Utama",
-  "deck": "Pasar industri JAFF Market edisi ketiga dibuka di Jogja Expo Center, 28-30 November 2026, mempertemukan pembuat film, pemilik IP, dan mitra bisnis dari dalam dan luar negeri, disponsori Amar Bank.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama.jpg",
-  "imageV": "mx8fvjqc",
-  "tags": [
-   "JAFF Market",
-   "industri film",
-   "Amar Bank",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481856-jaff-market-2026-powered-by-amar-bank-dibuka-penghubung-industri-film-indonesia"
- },
- {
-  "slug": "emmi-raih-tender-alkes-isdb-rp810-1-miliar-lima-paket-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "EMMI Raih Tender Alkes ISDB Rp810,1 Miliar: [Lima] Paket Disetujui",
-  "deck": "EMMI ditunjuk sebagai penyedia alat kesehatan untuk lima paket proyek rumah sakit rujukan onkologi senilai Rp810,1 miliar, setara 1,8 kali pendapatan 2025.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EMMI",
-   "tender alat kesehatan",
-   "IsDB",
-   "Kementerian Kesehatan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_EMMI_E019_c96411cc-8ec8-439b-8000-400d5708c863-20261204095618.pdf",
   "sourceLabel": "IDX"
  }
 ];

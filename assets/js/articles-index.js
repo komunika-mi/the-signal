@@ -40,6 +40,86 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483307-akhir-pekan-harga-emas-antam-12-desember-2026-naik-jadi-2495000-per-gram"
  },
  {
+  "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPO Obligasi WIKA [Diundur] ke 22 Desember dari 16 Desember",
+  "deck": "RUPO pemegang Obligasi Berkelanjutan II WIKA Tahap II 2022 diundur dari 16 menjadi 22 Desember 2026, agenda dan tempat tetap sama.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_c647c232-7b0b-4faf-8214-f6a64b88a6fc-20261212105942.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diundur] ke 22 Desember dari 15 Desember",
+  "deck": "RUPSU pemegang Sukuk Mudharabah WIKA Tahap I 2020 diundur dari 15 ke 22 Desember 2026, jam mulai juga berubah dari 14.00 ke 09.00 WIB.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "sukuk mudharabah",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_79fd7343-5fff-43c5-873c-b3f8f5d85038-20261212105850.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diralat]: Mundur ke 21 Desember, 14.00 WIB",
+  "deck": "Wali amanat Bank Mega meralat jadwal RUPSU Sukuk Mudharabah III WIKA Tahap I: mundur dari 15 Desember menjadi Senin, 21 Desember 2026 pukul 14.00 WIB.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "Sukuk Mudharabah",
+   "wali amanat"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_f884b793-5dba-4400-9ade-2eb68ca4bdcb-20261212105820.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diralat]: Rapat Mundur ke 21 Desember, 11.00 WIB",
+  "deck": "Wali amanat Bank Mega mengoreksi jadwal RUPSU Sukuk Mudharabah II Tahap II WIKA, dari semula 14 Desember pukul 14.00 WIB menjadi 21 Desember pukul 11.00 WIB.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "Sukuk Mudharabah",
+   "Wali Amanat"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_6dd32ee8-376a-4eb7-a973-ce4ec68d17c6-20261212105745.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA Mundur ke 21 Desember, [Tambah] Gagal Bayar ke-21",
+  "deck": "RUPSU pemegang sukuk WIKA diundur dari 14 ke 21 Desember 2026; agenda bertambah dengan kelalaian bagi hasil ke-21 Seri C, selain kelalaian ke-20 dan Dana Sukuk Seri B yang sudah ada.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "gagal bayar",
+   "RUPSU"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_53ec8ad4-e4d4-4268-a591-de3b2a69aaed-20261212105628.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
   "category": "Teknologi",
   "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",
@@ -6424,87 +6504,6 @@ var ARTICLES = [
    "go private"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_B007_1f243f60-81ad-4c40-adff-cce4b7b351b4-20261204092829.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgns-arwin-rasyid-tambah-55-01-juta-saham-hak-suara-jadi-5",
-  "category": "Aksi Korporasi",
-  "title": "DGNS: Arwin Rasyid [Tambah] 55,01 Juta Saham, Hak Suara Jadi 5%",
-  "deck": "Arwin Rasyid menambah kepemilikan di DGNS lewat pembelian tidak langsung sejak September, hak suaranya naik dari 1 persen menjadi 5 persen pada awal Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGNS",
-   "Diagnos Laboratorium Utama",
-   "kepemilikan saham",
-   "Arwin Rasyid"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1685-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smcb-ajukan-delisting-dan-go-private-rupslb-8-desember",
-  "category": "Aksi Korporasi",
-  "title": "SMCB Ajukan [Delisting] dan Go Private, RUPSLB 8 Desember",
-  "deck": "SMCB mengajukan rencana penghapusan pencatatan saham dan perubahan jadi perusahaan tertutup, setelah dua tahun sahamnya disuspensi. Rinciannya menyusul bersama pengumuman RUPSLB 8 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "delisting",
-   "go private",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_E019_9ab51da8-52dd-4445-8315-e9f4355ae432-20261204062806.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "presiden-prabowo-sebut-ekonomi-ri-pragmatisme-rambah-otomotif",
-  "category": "Industri",
-  "title": "Presiden Prabowo Sebut Ekonomi RI [Pragmatisme], Rambah Otomotif",
-  "deck": "Presiden Prabowo menyebut Indonesia memadukan sisi terbaik kapitalisme dan sosialisme lewat filosofi pragmatisme, sekaligus menargetkan produksi sedan dan baterai EV nasional pada 2038.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/presiden-prabowo-sebut-ekonomi-ri-pragmatisme-rambah-otomotif.jpg",
-  "imageV": "mx7zpj5t",
-  "tags": [
-   "Presiden Prabowo",
-   "New Asia Forum 2026",
-   "Industri Otomotif",
-   "Baterai EV"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481833-presiden-prabowo-indonesia-padukan-sisi-terbaik-kapitalisme-dan-sosialisme"
- },
- {
-  "slug": "rupslb-tama-7-desember-penambahan-usaha-transaksi-101-77-aset",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TAMA 7 Desember: [Penambahan Usaha] Transaksi 101,77% Aset",
-  "deck": "TAMA menanggapi surat OJK soal rencana menambah usaha holding dan ISP, mengakui ekuitasnya negatif dan nilai transaksi capai 101,77% dari total aset.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAMA",
-   "RUPSLB",
-   "ekuitas negatif",
-   "ISP"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_TAMA_E019_470a8b41-da81-4643-b94e-4e2024370efa-20261203233442.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mdia-jawab-bursa-tak-ada-fakta-material-di-balik-volatilitas",
-  "category": "Aksi Korporasi",
-  "title": "MDIA Jawab Bursa: Tak Ada Fakta Material di Balik [Volatilitas]",
-  "deck": "Intermedia Capital (MDIA) menegaskan tidak ada informasi material, rencana aksi korporasi, maupun rencana pemegang saham utama dan pengendali di balik volatilitas transaksi sahamnya.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDIA",
-   "Intermedia Capital",
-   "Bursa Efek Indonesia",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MDIA_E023A_7d12fbd0-f9ef-4959-8edf-efb3b5a862e9-20261203232358.pdf",
   "sourceLabel": "IDX"
  }
 ];

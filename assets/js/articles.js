@@ -57,6 +57,175 @@ var ARTICLES = [
   "imageV": "mxjwo4iu"
  },
  {
+  "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPO Obligasi WIKA [Diundur] ke 22 Desember dari 16 Desember",
+  "deck": "RUPO pemegang Obligasi Berkelanjutan II WIKA Tahap II 2022 diundur dari 16 menjadi 22 Desember 2026, agenda dan tempat tetap sama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T10:59:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_c647c232-7b0b-4faf-8214-f6a64b88a6fc-20261212105942.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPO",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk mengumumkan ralat atas panggilan Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022. Rapat yang semula dijadwalkan Rabu, 16 Desember 2026 pukul 14.00 WIB, diundur menjadi Selasa, 22 Desember 2026 pada jam yang sama. Perubahan ini disampaikan oleh PT Bank Mega Tbk selaku wali amanat obligasi tersebut, berdasarkan Perjanjian Perwaliamanatan Akta No. 48 tanggal 21 Januari 2022 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito di Jakarta.",
+   "Dalam ralat ini, tempat, waktu pelaksanaan, dan agenda rapat dinyatakan tetap mengikuti ralat pengumuman dan panggilan RUPO sebelumnya yang diiklankan di harian Harian Terbit pada 23 November 2026. Artinya hanya tanggal penyelenggaraan yang berubah, tanpa ada perubahan pada materi yang akan dibahas pemegang obligasi.",
+   "RUPO ini berlangsung di tengah status gagal bayar WIKA atas sejumlah seri obligasi dan sukuknya. Lembaga pemeringkat Pefindo baru-baru ini memangkas rating obligasi tahap ini ke idD setelah perseroan dinyatakan lalai membayar kupon, dan perdagangan sahamnya masih disuspensi bursa akibat rangkaian gagal bayar tersebut."
+  ],
+  "fotoAdegan": "Cranes standing idle over an unfinished building site in Jakarta, overcast sky, construction scaffolding in foreground",
+  "takeaway": "Laporan ini netral bagi WIKA, karena isinya hanya menggeser tanggal rapat enam hari ke depan tanpa mengubah tempat, waktu, maupun agenda yang akan dibahas pemegang obligasi. Yang perlu dipahami, RUPO semacam ini biasanya membahas langkah lanjutan terkait arus kas perusahaan, misalnya opsi perpanjangan waktu bayar atau restrukturisasi, karena obligasi yang menjadi objek rapat ini sudah dinyatakan gagal bayar dan sahamnya disuspensi bursa. Mundurnya tanggal rapat tidak serta merta berarti kabar baik atau buruk, tapi menunjukkan proses penyelesaian utang WIKA dengan pemegang obligasi masih berjalan dan belum tuntas. Yang perlu dipantau adalah hasil RUPO pada 22 Desember 2026, karena keputusan di rapat itulah yang akan menentukan nasib pembayaran obligasi senilai total sekitar Rp3 triliun yang sudah dinyatakan lalai.",
+  "sentimen": "netral",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "RUPO Obligasi Berkelanjutan II WIKA Tahap II 2022"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diundur] ke 22 Desember dari 15 Desember",
+  "deck": "RUPSU pemegang Sukuk Mudharabah WIKA Tahap I 2020 diundur dari 15 ke 22 Desember 2026, jam mulai juga berubah dari 14.00 ke 09.00 WIB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T10:58:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_79fd7343-5fff-43c5-873c-b3f8f5d85038-20261212105850.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "sukuk mudharabah",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk mengumumkan ralat jadwal Rapat Umum Pemegang Sukuk (RUPSU) Mudharabah Berkelanjutan I WIKA Tahap I Tahun 2020. Rapat yang semula dijadwalkan Selasa, 15 Desember 2026 pukul 14.00 WIB, diundur menjadi Selasa, 22 Desember 2026 pukul 09.00 WIB. Tempat dan agenda rapat tetap mengikuti pengumuman dan panggilan sebelumnya yang diiklankan di harian Terbit pada 23 November 2026.",
+   "Pengumuman ini disampaikan oleh PT Bank Mega Tbk selaku wali amanat sukuk tersebut, berdasarkan Perjanjian Perwaliamanatan Akta Nomor 36 tanggal 22 September 2020 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito di Jakarta. Ralat ini hanya mengubah waktu penyelenggaraan rapat, tanpa mengubah substansi agenda yang akan dibahas para pemegang sukuk.",
+   "Perubahan jadwal ini membuat RUPSU sukuk mudharabah jatuh pada tanggal yang sama dengan Rapat Umum Pemegang Obligasi (RUPO) WIKA yang juga diundur ke 22 Desember 2026, sebagaimana diberitakan sebelumnya. Kedua rapat ini digelar di tengah status gagal bayar WIKA atas sejumlah obligasi dan sukuk, termasuk penurunan peringkat oleh Pefindo ke level idD dan suspensi perdagangan efek yang masih berlanjut."
+  ],
+  "fotoAdegan": "Construction cranes and unfinished high-rise structures at a building site under an overcast Jakarta sky.",
+  "takeaway": "Laporan ini netral bagi WIKA, karena isinya cuma menggeser jadwal rapat tujuh hari ke depan dan mengubah jam mulai, tanpa mengubah tempat maupun agenda yang akan dibahas pemegang sukuk. Yang disentuh di sini adalah arus kas dan beban keuangan WIKA, karena rapat pemegang sukuk mudharabah ini biasanya membahas langkah lanjutan atas gagal bayar bagi hasil dan pokok yang sudah diumumkan sebelumnya, termasuk kemungkinan restrukturisasi utang. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSU pada 22 Desember 2026, karena keputusan di rapat itu akan menentukan skema penyelesaian kewajiban WIKA kepada pemegang sukuknya, dan tanggal itu juga bertepatan dengan RUPO pemegang obligasi WIKA yang sudah dijadwalkan ulang ke hari yang sama.",
+  "sentimen": "netral",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN I WIJAYA KARYA TAHAP I TAHUN 2020",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "RUPSU Sukuk Mudharabah Berkelanjutan I WIKA Tahap I 2020"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diralat]: Mundur ke 21 Desember, 14.00 WIB",
+  "deck": "Wali amanat Bank Mega meralat jadwal RUPSU Sukuk Mudharabah III WIKA Tahap I: mundur dari 15 Desember menjadi Senin, 21 Desember 2026 pukul 14.00 WIB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T10:58:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_f884b793-5dba-4400-9ade-2eb68ca4bdcb-20261212105820.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "Sukuk Mudharabah",
+   "wali amanat"
+  ],
+  "body": [
+   "PT Bank Mega Tbk, selaku wali amanat Sukuk Mudharabah Berkelanjutan III Wijaya Karya Tahap I Tahun 2022, menerbitkan ralat atas panggilan Rapat Umum Pemegang Sukuk Mudharabah (RUPSU) yang sebelumnya sudah diiklankan di harian Harian Terbit pada 23 November 2026. Lewat pengumuman tertanggal 12 Desember 2026 ini, jadwal RUPSU diundur dari semula Selasa, 15 Desember 2026 pukul 09.00 WIB, menjadi Senin, 21 Desember 2026 pukul 14.00 WIB.",
+   "Wali amanat menegaskan bahwa tempat dan agenda RUPSU tidak berubah, tetap mengikuti ralat pengumuman dan panggilan rapat yang telah diiklankan sebelumnya kepada para pemegang sukuk. Dasar penunjukan Bank Mega sebagai wali amanat adalah Akta Perjanjian Perwaliamanatan Nomor 47 tanggal 20 Juli 2022 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito, S.H., beserta perubahan-perubahannya.",
+   "Surat ini ditandatangani atas nama WIKA oleh pejabat perusahaan, Ngatemin, dan merupakan koreksi lanjutan setelah sebelumnya sudah ada satu kali perubahan jadwal untuk rapat yang sama."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting steel rebar at a large infrastructure construction site under an overcast sky",
+  "takeaway": "Laporan ini netral bagi WIKA karena isinya cuma mengoreksi kembali jadwal rapat pemegang sukuk, dari rencana semula 15 Desember menjadi 21 Desember 2026, tanpa mengubah tempat maupun agenda yang akan dibahas. RUPSU atau Rapat Umum Pemegang Sukuk Mudharabah adalah forum resmi yang memberi hak suara kepada investor sukuk untuk menyetujui atau menolak langkah yang diajukan penerbit, termasuk saat ada masalah pembayaran, sehingga pelaku pasar memperhatikan jalannya rapat ini di tengah rentetan gagal bayar WIKA pada sejumlah seri obligasi dan sukuk lain yang membuat peringkat utangnya dipangkas Pefindo ke idD. Yang perlu dipantau selanjutnya adalah hasil RUPSU pada Senin, 21 Desember 2026 pukul 14.00 WIB, karena keputusan pemegang sukuk dalam rapat itu akan menentukan apakah WIKA mendapat kelonggaran waktu pembayaran atau menghadapi langkah hukum lanjutan dari wali amanat.",
+  "sentimen": "netral",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN III WIJAYA KARYA TAHAP I TAHUN 2022",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPSU Sukuk Mudharabah III WIKA Tahap I, pukul 14.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA [Diralat]: Rapat Mundur ke 21 Desember, 11.00 WIB",
+  "deck": "Wali amanat Bank Mega mengoreksi jadwal RUPSU Sukuk Mudharabah II Tahap II WIKA, dari semula 14 Desember pukul 14.00 WIB menjadi 21 Desember pukul 11.00 WIB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T10:57:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_6dd32ee8-376a-4eb7-a973-ce4ec68d17c6-20261212105745.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "Sukuk Mudharabah",
+   "Wali Amanat"
+  ],
+  "body": [
+   "PT Bank Mega Tbk selaku wali amanat Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap II Tahun 2022 menerbitkan ralat atas panggilan Rapat Umum Pemegang Sukuk Mudharabah (RUPSU) yang sebelumnya sudah diiklankan di harian Terbit pada 23 November 2026. Jadwal rapat yang semula ditetapkan Senin, 14 Desember 2026 pukul 14.00 WIB, diubah menjadi Senin, 21 Desember 2026 pukul 11.00 WIB.",
+   "Dasar hubungan wali amanat dengan emiten ini adalah Perjanjian Perwaliamanatan yang tercatat dalam akta nomor 51 tanggal 21 Januari 2022, dibuat di hadapan notaris Nanette Cahyanie Handari Adi Warsito di Jakarta. Tempat dan agenda RUPSU tidak berubah dan tetap mengikuti ralat pengumuman serta panggilan rapat yang sudah diiklankan sebelumnya. Dokumen ini tidak merinci agenda RUPSU maupun alasan di balik pengunduran waktu rapat."
+  ],
+  "fotoAdegan": "Workers walking past unfinished concrete pillars of an elevated highway construction site under overcast sky",
+  "takeaway": "Laporan ini netral bagi WIKA, karena isinya hanya mengoreksi waktu rapat pemegang sukuk, dari rencana pukul 14.00 WIB menjadi pukul 11.00 WIB pada tanggal yang sama, 21 Desember 2026, tanpa mengubah tempat maupun agenda yang akan dibahas. Yang perlu dicermati justru konteksnya: RUPSU ini digelar di tengah status gagal bayar WIKA atas sejumlah obligasi dan sukuk, termasuk seri tahap II ini, sehingga agenda rapat kemungkinan menyangkut negosiasi ulang jadwal pembayaran atau kelonggaran dari pemegang sukuk, hal yang langsung bersentuhan dengan arus kas dan kemampuan perusahaan membayar bagi hasil ke depan. Pemegang sukuk dan investor perlu memantau pelaksanaan RUPSU pada 21 Desember 2026 pukul 11.00 WIB, karena keputusan dalam rapat itu akan menentukan apakah pemegang sukuk memberi keringanan waktu atau menuntut penyelesaian kewajiban WIKA segera.",
+  "sentimen": "netral",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPSU Sukuk Mudharabah II Tahap II WIKA, pukul 11.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU Sukuk WIKA Mundur ke 21 Desember, [Tambah] Gagal Bayar ke-21",
+  "deck": "RUPSU pemegang sukuk WIKA diundur dari 14 ke 21 Desember 2026; agenda bertambah dengan kelalaian bagi hasil ke-21 Seri C, selain kelalaian ke-20 dan Dana Sukuk Seri B yang sudah ada.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T10:56:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_53ec8ad4-e4d4-4268-a591-de3b2a69aaed-20261212105628.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "gagal bayar",
+   "RUPSU"
+  ],
+  "body": [
+   "PT Bank Mega Tbk selaku wali amanat Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 menerbitkan ralat panggilan Rapat Umum Pemegang Sukuk Mudharabah (RUPSU). Tanggal rapat yang semula dijadwalkan Senin, 14 Desember 2026 pukul 09.00 WIB, diubah menjadi Senin, 21 Desember 2026, pada jam yang sama. Tempat dan ketentuan lain tetap mengikuti ralat pengumuman sebelumnya yang diiklankan di harian Harian Terbit pada 23 November 2026.",
+   "Perubahan yang lebih berarti ada pada agenda rapat. Sebelumnya, RUPSU hanya akan membahas kelalaian WIKA dalam memenuhi kewajiban pembayaran Pendapatan Bagi Hasil ke-20 untuk Sukuk Seri B dan Seri C, serta kewajiban pembayaran kembali Dana Sukuk Seri B tahun 2022. Dalam ralat ini, ditambahkan satu poin kelalaian baru, yaitu kewajiban pembayaran Pendapatan Bagi Hasil ke-21 untuk Sukuk Seri C.",
+   "Dengan penambahan itu, pemegang sukuk pada RUPSU 21 Desember 2026 akan diminta menentukan sikap sekaligus atas tiga kelalaian WIKA: bagi hasil ke-20 Seri B dan C, bagi hasil ke-21 Seri C, dan pengembalian Dana Sukuk Seri B. Dokumen ini ditandatangani bersama oleh WIKA selaku emiten dan PT Bank Mega Tbk selaku wali amanat di Jakarta pada 12 Desember 2026."
+  ],
+  "fotoAdegan": "Exterior of a modern construction company office tower with scaffolding on one side, dusk street-level view.",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena bukan sekadar pengunduran jadwal rapat, melainkan penambahan satu lagi kewajiban yang gagal dibayar ke dalam agenda, yaitu bagi hasil ke-21 untuk Sukuk Seri C, menyusul bagi hasil ke-20 dan dana sukuk Seri B yang sudah menunggak sebelumnya. Bagi hasil sukuk ini pada dasarnya berfungsi seperti bunga pada obligasi konvensional, sehingga tiap kali ada pembayaran baru yang tidak terpenuhi, itu sinyal arus kas perusahaan masih tertekan dan daftar utang jatuh tempo yang menumpuk terus bertambah. Yang perlu dipantau adalah RUPSU pada 21 Desember 2026, saat pemegang sukuk akan menentukan sikap atas ketiga kelalaian itu sekaligus, termasuk usulan penyelesaian yang akan diajukan WIKA.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN II WIJAYA KARYA TAHAP I TAHUN 2021",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPSU pemegang Sukuk Mudharabah WIKA Tahap I 2021"
+   }
+  ]
+ },
+ {
   "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
   "category": "Teknologi",
   "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",

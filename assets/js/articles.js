@@ -3,6 +3,48 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",
+  "deck": "Bakrie Telecom menjadwalkan paparan publik tahunan secara daring pada 30 Desember 2026 pukul 11.00, membahas kinerja dan rencana usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T23:41:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_BTEL_E003_227785cf-7319-4447-932a-6595fc109844-20261212234112.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BTEL",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "Public Expose",
+   "Corporate Secretary"
+  ],
+  "body": [
+   "Bakrie Telecom Tbk (BTEL) melaporkan kepada Bursa Efek Indonesia rencana penyelenggaraan Public Expose Tahunan 2026 pada Rabu, 30 Desember 2026, pukul 11.00 WIB hingga selesai. Acara akan digelar sepenuhnya secara daring melalui Zoom, dengan agenda menyampaikan kinerja perseroan dalam menjalankan usahanya serta peluang usaha untuk beberapa tahun mendatang. Surat ditandatangani oleh Purwoko Suatmadji selaku Corporate Secretary perseroan.",
+   "Perseroan wajib menyerahkan materi paparan kepada Bursa paling lambat tiga hari bursa sebelum acara, yakni pada Rabu, 23 Desember 2026. Bagi pemegang saham atau investor yang ingin hadir secara elektronik, registrasi harus dilakukan lebih dulu dan ditutup pada Senin, 28 Desember 2026 pukul 18.00. Setelah mendaftar, peserta akan menerima konfirmasi dan tautan masuk melalui email yang didaftarkan, karena tautan Zoom belum dicantumkan dalam surat ini.",
+   "Paparan publik ini berlangsung tidak lama setelah laporan auditor BTEL yang menyatakan keraguan atas kelangsungan usaha perseroan akibat defisiensi modal sebesar Rp5,97 triliun. Dengan agenda membahas kinerja dan peluang usaha ke depan, forum ini kemungkinan menjadi kesempatan bagi pemegang saham untuk meminta penjelasan langsung dari manajemen mengenai bagaimana perseroan berencana mengatasi kondisi keuangan tersebut."
+  ],
+  "fotoAdegan": "Telecommunications technician inspecting rooftop antenna equipment against a cloudy Jakarta skyline, midday light",
+  "takeaway": "Laporan ini sendiri netral, karena hanya menjadwalkan acara rutin tahunan dan tidak memuat keputusan korporasi, perubahan angka keuangan, atau transaksi apa pun. Tidak ada pos kinerja yang berubah lewat dokumen ini, tetapi relevansinya terletak pada forumnya sebagai satu-satunya kesempatan rutin bagi pemegang saham untuk bertanya langsung ke manajemen, termasuk soal opini auditor yang baru-baru ini meragukan kelangsungan usaha perseroan karena modalnya tergerus defisiensi besar. Yang perlu dipantau adalah tiga tenggat dalam surat ini: penyerahan materi paparan ke Bursa paling lambat 23 Desember 2026, penutupan registrasi peserta pada 28 Desember 2026 pukul 18.00, dan pelaksanaan acara pada 30 Desember 2026, saat publik bisa menilai sendiri bagaimana manajemen menjawab sorotan auditor tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas penyerahan materi Paparan Publik ke Bursa"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penutupan registrasi peserta paparan publik pukul 18.00"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pelaksanaan Paparan Publik Tahunan secara daring"
+   }
+  ]
+ },
+ {
   "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
   "category": "Bisnis",
   "title": "GENPRO Kumpulkan 500 Pengusaha Bahas [Daya Beli]",
@@ -650,6 +692,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "gotom-melissa-siska-juminto-jual-1-09-juta-saham-hak-suara-ke-0",
+  "category": "Aksi Korporasi",
+  "title": "GOTOM: Melissa Siska Juminto [Jual] 1,09 Juta Saham, Hak Suara ke 0%",
+  "deck": "Melissa Siska Juminto menjual seluruh 1.087.292 saham GOTOM miliknya pada 11 Desember 2026, hak suara turun dari 1,26% menjadi 0%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T22:38:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-6074-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GOTOM",
+  "tags": [
+   "GOTOM",
+   "kepemilikan saham",
+   "repurchase agreement",
+   "hak suara"
+  ],
+  "body": [
+   "Melissa Siska Juminto melaporkan ke Otoritas Jasa Keuangan bahwa ia menjual seluruh 1.087.292 lembar saham GOTOM yang dimilikinya secara langsung. Transaksi dilakukan pada 11 Desember 2026 dengan harga Rp35 per saham, untuk klasifikasi saham dengan hak suara multiple. Jenis transaksi tercatat sebagai repurchase agreement dengan tujuan penjualan, dan dengan transaksi ini kepemilikannya turun dari 1.087.292 lembar menjadi nol, sementara hak suaranya di GOTOM turun dari 1,26% menjadi 0,00%.",
+   "Dalam dokumen, pelapor dicatat bukan merupakan anggota direksi maupun dewan komisaris GOTOM, dan kolom jabatan dalam formulir dibiarkan kosong. Saham yang dilepas berjenis saham dengan hak suara multiple, yakni kelas saham khusus yang memberi setiap lembarnya bobot suara lebih besar dibanding saham biasa, model yang biasa dipakai pada struktur kepemilikan pendiri perusahaan rintisan teknologi. Laporan tidak mencantumkan nilai total transaksi maupun identitas pihak pembeli."
+  ],
+  "fotoAdegan": "Workers sorting cardboard parcels on conveyor belts inside a busy e-commerce warehouse, fluorescent lighting overhead",
+  "takeaway": "Laporan ini netral bagi fundamental GOTOM karena merupakan transaksi kepemilikan pribadi antar pemegang saham, bukan aksi korporasi yang mengubah kas atau modal perusahaan. Yang tersentuh hanya hak suara dan posisi kepemilikan pelapor, bukan jumlah saham beredar maupun laba per saham GOTOM, sebab tidak ada saham baru yang diterbitkan dalam transaksi ini. Skalanya memang besar bagi pelapor sendiri, seluruh 1.087.292 saham dan hak suara 1,26% miliknya habis terjual, tetapi porsi itu terlalu kecil dari total saham GOTOM yang beredar untuk mengubah peta pengendalian perusahaan. Jenis transaksi yang tercatat sebagai repurchase agreement patut dicermati karena skema ini lazim dipakai untuk pembiayaan dengan opsi membeli kembali saham di kemudian hari, sehingga pelepasan ini belum tentu bersifat permanen. Yang perlu dipantau berikutnya adalah apakah akan terbit laporan lanjutan dari Melissa Siska Juminto yang menunjukkan saham tersebut kembali dimiliki, karena dokumen ini sendiri tidak menyebutkan tenggat perjanjian repo tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
   "category": "Perbankan",
   "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
@@ -729,6 +798,34 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret di sini adalah skala acara, dari penyelenggaraan tahun sebelumnya, MMF 2026 merambah lima kota sekaligus dan menyaring 1.730 pendaftar UMKM menjadi 300 peserta yang mendapat pelatihan serta pendampingan langsung. Yang terdampak jelas adalah pelaku usaha mikro di Semarang, Balikpapan, Makassar, Denpasar, dan Bandung yang lolos seleksi, sekaligus Bank Mandiri sendiri, karena program seperti ini biasanya juga menjadi pintu masuk bank menjaring calon nasabah kredit usaha mikro baru. Yang belum bisa disimpulkan adalah apakah perluasan ini benar memperbesar bisnis pembiayaan mikro bank atau sekadar acara tahunan yang membesar, sebab berita ini tidak menyebut berapa peserta angkatan pertama yang akhirnya naik kelas atau mengambil pembiayaan baru dari Bank Mandiri. Yang perlu dipantau adalah laporan hasil dari batch sebelumnya serta apakah jumlah kota MMF bertambah lagi tahun depan, karena itu baru akan menunjukkan apakah ini strategi jangka panjang membangun ekosistem nasabah mikro atau program sekali jalan.",
   "imageV": "mxj6rwz9"
+ },
+ {
+  "slug": "okas-direksi-tambah-600-000-saham-hak-suara-ke-0-11",
+  "category": "Aksi Korporasi",
+  "title": "OKAS: Direksi [Tambah] 600.000 Saham, Hak Suara ke 0,11%",
+  "deck": "Direksi OKAS, Ratno Paskalis Hendrawan, menambah 600.000 saham pada 10 Desember 2026 seharga Rp117 per saham, hak suaranya naik dari 0,084% menjadi 0,11%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T21:30:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-4703-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OKAS",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "Direktur Ancora Indonesia Resources Tbk (OKAS), Ratno Paskalis Hendrawan, melaporkan ke Otoritas Jasa Keuangan bahwa ia membeli 600.000 lembar saham biasa perusahaan pada 10 Desember 2026 dengan harga Rp117 per saham. Dengan pembelian ini, kepemilikan sahamnya bertambah dari 2.000.000 lembar menjadi 2.600.000 lembar.",
+   "Laporan yang diterima bursa pada 11 Desember 2026 itu mencatat jenis transaksi sebagai pembelian tidak langsung dengan tujuan investasi. Nilai transaksi ini sekitar Rp70,2 juta, dihitung dari 600.000 lembar dikali harga Rp117 per saham. Akibat penambahan tersebut, hak suara Ratno di perusahaan naik dari 0,084% menjadi 0,11% dari total saham beredar OKAS.",
+   "Pelaporan ini merupakan kewajiban bagi direksi dan komisaris perusahaan terbuka sesuai Peraturan OJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham, yang mengharuskan setiap perubahan kepemilikan saham oleh insider diumumkan ke publik."
+  ],
+  "fotoAdegan": "Open-pit coal stockpile under hazy daylight with a loader moving material in the background, wide industrial view",
+  "takeaway": "Transaksi ini netral bagi fundamental Ancora Indonesia Resources karena nilainya sangat kecil, direksi hanya menambah saham senilai sekitar Rp70,2 juta dan hak suaranya di perusahaan masih di bawah 1 persen setelah naik dari 0,084% menjadi 0,11%. Yang tersentuh di sini adalah jumlah saham yang dipegang direksi dan hak suaranya secara pribadi, bukan struktur modal atau kendali perusahaan secara keseluruhan, karena porsinya terhadap total saham beredar OKAS tetap sangat kecil. Pembelian oleh direksi memang kadang dibaca pasar sebagai tanda keyakinan pada prospek perusahaan sendiri, tetapi ukuran transaksi ini terlalu kecil untuk ditafsirkan sebagai sinyal kuat ke arah mana pun. Yang perlu dipantau selanjutnya adalah apakah direksi atau komisaris lain OKAS melakukan pembelian serupa dalam waktu dekat, karena akumulasi berulang dari banyak pihak dalam baru akan cukup berarti untuk dibaca sebagai sinyal, bukan transaksi tunggal sekecil ini.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur",
@@ -866,6 +963,62 @@ var ARTICLES = [
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
+  "category": "Aksi Korporasi",
+  "title": "NSSS: Samuel Sekuritas [Jual] 564,5 Juta Saham, Hak Suara ke 41,56%",
+  "deck": "Rekening Samuel Sekuritas Indonesia yang mewakili direksi NSSS menjual 564,5 juta saham lewat pencairan repo pada 10 Desember 2026, memangkas hak suaranya dari 43,93% menjadi 41,56%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T20:06:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-5743-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NSSS",
+  "tags": [
+   "NSSS",
+   "kepemilikan saham",
+   "direksi",
+   "repo saham"
+  ],
+  "body": [
+   "PT Nusantara Sawit Sejahtera Tbk (NSSS) menerima laporan keterbukaan kepemilikan saham dari Samuel Sekuritas Indonesia, pihak yang tercatat sebagai direksi perusahaan. Berdasarkan laporan yang disampaikan ke Otoritas Jasa Keuangan pada 11 Desember 2026, jumlah saham yang dipegang pihak ini turun dari 10.457.152.800 lembar menjadi 9.892.626.300 lembar, berkurang 564.526.500 lembar.",
+   "Penjualan dilakukan dalam dua transaksi pada 10 Desember 2026, dengan tujuan yang tertulis sebagai pencairan perjanjian pembelian kembali atau repo. Transaksi pertama sebanyak 412.477.200 saham biasa terjual pada harga Rp610 per saham, dan transaksi kedua sebanyak 152.049.300 saham biasa terjual pada harga Rp675 per saham. Total nilai kedua transaksi tersebut sekitar Rp354,24 miliar.",
+   "Akibat penjualan ini, hak suara yang dipegang Samuel Sekuritas Indonesia di NSSS turun dari 43,93% menjadi 41,56%. Pihak ini tetap memegang porsi suara dominan di atas 40%, namun jumlah yang dilepas setara sekitar 5,4% dari total kepemilikannya sebelum transaksi."
+  ],
+  "fotoAdegan": "Workers loading harvested oil palm fruit bunches onto a truck at a plantation collection point, tropical morning light",
+  "takeaway": "Laporan ini condong negatif karena penjualan saham sebesar ini dipicu oleh pencairan perjanjian repo, bukan keputusan strategis biasa, yang biasanya menandakan pemegang saham butuh dana tunai segera atau gagal memperpanjang pembiayaan. Yang tersentuh di sini bukan kas atau laba perusahaan, melainkan struktur kepemilikan dan hak suara, karena porsi direksi turun dari 43,93% menjadi 41,56% meski masih dominan di atas 40%. Konsentrasi kepemilikan yang besar di satu pihak penting diperhatikan investor karena memengaruhi siapa yang mengendalikan keputusan strategis perusahaan ke depan. Yang perlu dipantau berikutnya adalah apakah masih ada sisa saham yang direpokan oleh pihak ini yang bisa kembali dilepas, serta laporan kepemilikan susulan dari direksi atau pengendali NSSS lainnya.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "sini-deli-indonesia-raya-tambah-754-000-saham-suara-7-78",
+  "category": "Aksi Korporasi",
+  "title": "SINI: Deli Indonesia Raya [Tambah] 754.000 Saham, Suara 7,78%",
+  "deck": "PT Deli Indonesia Raya menambah 754.000 saham SINI pada 9-11 Desember 2026, menaikkan hak suaranya dari 7,72% menjadi 7,78%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "11 Desember 2026",
+  "isoDate": "2026-12-11T19:47:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-2272-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SINI",
+  "tags": [
+   "SINI",
+   "Singaraja Putra",
+   "kepemilikan saham",
+   "hak suara"
+  ],
+  "body": [
+   "PT Deli Indonesia Raya melaporkan kepada Otoritas Jasa Keuangan bahwa pihaknya membeli saham PT Singaraja Putra Tbk (SINI) secara tidak langsung sebanyak 754.000 lembar pada 9 hingga 11 Desember 2026. Dengan pembelian ini, kepemilikan PT Deli Indonesia Raya di SINI naik dari 92.807.400 lembar menjadi 93.561.400 lembar, sementara hak suaranya bertambah dari 7,72 persen menjadi 7,78 persen.",
+   "Transaksi dilakukan dalam puluhan kali pembelian dengan jumlah bervariasi, pada harga antara Rp8.500 hingga Rp9.150 per saham, seluruhnya berupa saham biasa dan ditujukan untuk investasi. Pembelian berlangsung bertahap selama tiga hari perdagangan berturut-turut, dari 9 Desember sampai 11 Desember 2026, dengan status kepemilikan tercatat tidak langsung, artinya saham tidak dipegang atas nama PT Deli Indonesia Raya sendiri melainkan melalui pihak lain yang mewakilinya.",
+   "Dalam laporan tersebut, PT Deli Indonesia Raya menyatakan bukan merupakan anggota direksi atau dewan komisaris SINI, dan melaporkan transaksi ini sesuai ketentuan POJK Nomor 4/2024 tentang laporan kepemilikan saham perusahaan terbuka."
+  ],
+  "fotoAdegan": "A busy Jakarta financial district street at morning rush hour, glass office towers and pedestrians crossing",
+  "takeaway": "Laporan ini kami nilai netral bagi SINI, sebab penambahan 754.000 saham hanya setara 0,81 persen dari total kepemilikan PT Deli Indonesia Raya sendiri dan tidak mengubah peta kendali perusahaan. Yang tersentuh di sini hanya komposisi pemegang saham dan hak suara, bukan ekuitas atau kas perusahaan, karena transaksi ini terjadi di pasar sekunder antarpemegang saham sehingga tidak menambah jumlah saham beredar SINI maupun dana yang masuk ke kas perusahaan. Yang perlu dipantau selanjutnya adalah apakah PT Deli Indonesia Raya akan terus menambah kepemilikannya pada periode mendatang, karena setiap perubahan kepemilikan wajib dilaporkan kembali ke OJK.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
@@ -11438,8 +11591,8 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "Koreksi Kedua MKNT: [Ekuitas] Jadi Positif Rp11,99 Miliar",
-  "deck": "MKNT merevisi laporan keuangan kuartal III 2026 untuk kedua kalinya: ekuitas berbalik positif Rp11,99 miliar dan pendapatan melonjak ke Rp312,7 miliar setelah konsolidasi entitas anak baru.",
+  "title": "MKNT [Revisi] LK Juni 2026: Ekuitas Defisit Rp13,66 Miliar",
+  "deck": "BEI minta penjelasan lanjutan, MKNT revisi laporan keuangan auditan per 30 Juni 2026: ekuitas masih defisit Rp13,66 miliar, rugi Rp4,14 miliar meski penjualan naik ke Rp75,88 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:21:58",
@@ -11448,20 +11601,29 @@ var ARTICLES = [
   "emiten": "MKNT",
   "tags": [
    "MKNT",
-   "laporan keuangan",
-   "koreksi laporan keuangan",
-   "Remitra Global International"
+   "Remitra Global International",
+   "revisi laporan keuangan",
+   "BEI"
   ],
   "body": [
-   "PT Remitra Global International Tbk (MKNT), nama baru dari PT Mitra Komunikasi Nusantara Tbk, menyampaikan koreksi kedua atas laporan keuangan interim kuartal III 2026 yang tidak diaudit, lewat surat bernomor 060/MKNT/EXT/BEI/XII/2026 tertanggal 4 Desember 2026. Surat itu ditandatangani oleh Deasy Triastuty Alamsyah atas nama perusahaan, mengacu pada POJK Nomor 14/POJK.04/2022 dan Keputusan Direksi BEI No. Kep-00087/BEI/12-2025 tentang kewajiban penyampaian informasi.",
-   "Angka yang direvisi cukup besar. Ekuitas perusahaan, yaitu selisih antara total aset dan total utang, berbalik dari defisit Rp7,35 miliar pada akhir 2025 menjadi positif Rp11,99 miliar per 30 September 2026. Pendapatan bersih sembilan bulan melonjak dari Rp3,69 miliar pada periode yang sama tahun lalu menjadi Rp312,7 miliar, selisih Rp309 miliar, sementara laba tahun berjalan naik dari Rp2,68 miliar menjadi Rp21,5 miliar dan laba per saham naik dari Rp0,49 menjadi Rp3,91. Total aset naik dari Rp826,09 miliar menjadi Rp1,47 triliun dan total liabilitas naik dari Rp833,44 miliar menjadi Rp1,46 triliun, kenaikan yang sama-sama di atas 20 persen sehingga perusahaan wajib menyampaikan penjelasan tambahan ke bursa sesuai Peraturan BEI No. I-E butir III.1.1.4.",
-   "Laporan perubahan ekuitas dan arus kas menunjukkan lonjakan itu terkait dengan penambahan entitas anak melalui kepemilikan langsung, dengan saldo kas awal entitas anak sebelum akuisisi tercatat Rp67,22 miliar. Artinya, sebagian besar kenaikan aset dan pendapatan berasal dari masuknya laporan keuangan perusahaan yang baru diakuisisi ke dalam konsolidasi, bukan semata dari pertumbuhan bisnis yang sudah berjalan sebelumnya."
+   "PT Remitra Global International Tbk (MKNT), dahulu PT Mitra Komunikasi Nusantara Tbk, menyampaikan revisi laporan keuangan konsolidasian periode enam bulan yang berakhir 30 Juni 2026, kali ini yang sudah diaudit dan bukan sekadar interim. Revisi ini menyusul surat Bursa Efek Indonesia No. S-14441 tanggal 23 November 2026 soal kunjungan lapangan dan permintaan penjelasan lanjutan, surat lanjutan No. S-15079 tanggal 7 Desember 2026, serta tanggapan perusahaan tanggal 9 Desember 2026. Auditor memberi opini wajar tanpa modifikasian atas laporan ini, dengan laporan audit bertanggal 21 Agustus 2026. Per 30 Juni 2026, ekuitas perusahaan, yaitu selisih antara total aset dan total utang, masih defisit Rp13,66 miliar, melebar dari defisit Rp7,35 miliar pada akhir 2025. Total aset tercatat Rp1,45 triliun dan total liabilitas Rp1,47 triliun, sementara perusahaan masih merugi Rp4,14 miliar untuk periode enam bulan itu meski penjualan bersih melonjak ke Rp75,88 miliar dari Rp1,15 miliar setahun sebelumnya. Rugi per saham tercatat Rp0,75.",
+   "Surat revisi ini merinci enam koreksi. Pertama, saldo Bank UOB dikoreksi menjadi Rp6.598.863 sesuai rekening koran. Kedua, dana pengalihan Rp500 juta yang sebelumnya dicatat mengalir ke individu bernama Oditya Nurwendo Reksoprabowo pada 13 Maret 2026 dikoreksi menjadi pembelian saham PT Mitra Bintang Sejahtera Trading. Ketiga, penulisan nama dua pihak terkait diseragamkan menjadi PT Mantra Capital Persadan dan PT Bintang Tangguh Pratama. Keempat, perusahaan mengungkapkan perpanjangan dan amandemen perjanjian pinjaman dengan PT Headwell Bintang Energi Hijau dan PT Mantra Capital Persadan, termasuk gadai saham PT Citra Baru Steel ke pihak pertama dan saham PT Radja Udang Malingping ke pihak kedua sebagai jaminan, serta pernyataan penegasan pelunasan pinjaman lewat konversi menjadi saham pada 29 September 2026. Kelima, diungkapkan penyelesaian akuisisi Citra Baru Steel dan Radja Udang Malingping pada 29 Mei 2026 lewat akta jual beli saham, termasuk pengesampingan syarat persetujuan RUPS untuk penambahan modal tanpa hak memesan efek terlebih dahulu yang semula disyaratkan. Keenam, laba sebelum pajak dua entitas anak itu dikoreksi menjadi Rp5,11 miliar, terdiri dari Citra Baru Steel Rp4,93 miliar dan Radja Udang Malingping Rp179,93 juta.",
+   "Citra Baru Steel dan Radja Udang Malingping adalah dua entitas anak yang sama yang disebut dalam koreksi kedua laporan kuartal III 2026 sebagai sumber lonjakan aset dan pendapatan lewat konsolidasi. Pada koreksi kedua itu, yang terbit 4 Desember 2026, ekuitas per 30 September 2026 sempat tercatat berbalik positif Rp11,99 miliar dengan pendapatan sembilan bulan melonjak ke Rp312,7 miliar. Angka audit per 30 Juni 2026 yang baru disampaikan ini menunjukkan bahwa tiga bulan sebelumnya, ekuitas perusahaan masih defisit dan bahkan melebar dari posisi akhir 2025, sebelum akhirnya berbalik positif pada kuartal berikutnya. Surat ini juga menegaskan bahwa item nomor 7 sampai 18 dari daftar permintaan BEI berkaitan dengan laporan keuangan periode lain, termasuk kemungkinan laporan kuartal III yang sudah dua kali dikoreksi, dan akan dijawab terpisah."
   ],
   "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
-  "takeaway": "Laporan ini kami nilai negatif, bukan karena angkanya buruk, tapi karena ini sudah koreksi kedua atas laporan kuartal yang sama dalam hitungan hari, menyusul koreksi pertama yang mengungkap perusahaan tidak bisa memastikan siapa pemilik sebenarnya di balik dua entitas terkait transaksinya. Ekuitas, yaitu kekayaan bersih perusahaan setelah utang dikurangkan, memang berbalik dari minus jadi plus, dan itu penting karena ekuitas negatif biasanya jadi tanda bahaya solvabilitas bagi investor. Namun lonjakan ekuitas, pendapatan, dan laba per saham di laporan ini sebagian besar datang dari masuknya entitas anak baru ke dalam konsolidasi, bukan dari bisnis lama yang membesar, sehingga perbaikan di atas kertas ini perlu dibaca dengan hati-hati. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia menerima penjelasan resmi soal kenaikan aset dan liabilitas yang melebihi 20 persen itu, serta apakah laporan keuangan auditan untuk tahun buku 2026 nanti mengonfirmasi angka interim ini atau justru memicu koreksi ketiga.",
+  "takeaway": "Laporan ini kami nilai negatif, karena di balik opini audit wajar tanpa modifikasian, isinya justru mengungkap rangkaian koreksi atas transaksi yang sebelumnya salah dicatat, termasuk gadai saham dua entitas anak sebagai jaminan utang dan rencana pelunasan utang lewat konversi menjadi saham. Pos yang tersentuh adalah ekuitas, yakni kekayaan bersih perusahaan setelah utang dikurangkan, yang per 30 Juni 2026 masih defisit Rp13,66 miliar dan justru melebar dari akhir 2025, serta potensi jumlah saham beredar bertambah lewat konversi utang menjadi saham, yang bisa menggerus laba per saham ke depan karena laba yang sama harus dibagi ke lebih banyak lembar saham. Gadai saham Citra Baru Steel dan Radja Udang Malingping kepada dua kreditor juga berarti kendali perusahaan atas dua entitas anak utamanya bergantung pada pelunasan pinjaman tersebut. Yang perlu dipantau selanjutnya adalah apakah pernyataan penegasan pelunasan pinjaman lewat konversi saham tanggal 29 September 2026 benar-benar membebaskan gadai itu, serta apakah laporan keuangan auditan penuh tahun buku 2026 nanti konsisten dengan angka kuartal III yang sudah direvisi dua kali sebelumnya.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
-  "judulIdx": "Penyampaian Laporan Keuangan"
+  "judulIdx": "Penyampaian Laporan Keuangan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-12T22:23:21",
+    "ringkas": "MKNT merevisi laporan keuangan auditan Juni 2026 usai kunjungan lapangan BEI: ekuitas masih defisit Rp13,66 miliar, saham dua anak usaha digadaikan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-926cde0a-7d6b-4327-b044-5daa30c33c93-1/FinancialStatement-2026-II-MKNT.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+   }
+  ],
+  "diperbarui": "2026-12-12T22:23:21"
  },
  {
   "slug": "mdiy-direksi-michael-tambah-200-saham-hak-suara-0",

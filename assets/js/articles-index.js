@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",
+  "deck": "Bakrie Telecom menjadwalkan paparan publik tahunan secara daring pada 30 Desember 2026 pukul 11.00, membahas kinerja dan rencana usaha.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "Public Expose",
+   "Corporate Secretary"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_BTEL_E003_227785cf-7319-4447-932a-6595fc109844-20261212234112.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
   "category": "Bisnis",
   "title": "GENPRO Kumpulkan 500 Pengusaha Bahas [Daya Beli]",
@@ -365,6 +381,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "gotom-melissa-siska-juminto-jual-1-09-juta-saham-hak-suara-ke-0",
+  "category": "Aksi Korporasi",
+  "title": "GOTOM: Melissa Siska Juminto [Jual] 1,09 Juta Saham, Hak Suara ke 0%",
+  "deck": "Melissa Siska Juminto menjual seluruh 1.087.292 saham GOTOM miliknya pada 11 Desember 2026, hak suara turun dari 1,26% menjadi 0%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GOTOM",
+   "kepemilikan saham",
+   "repurchase agreement",
+   "hak suara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-6074-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
   "category": "Perbankan",
   "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
@@ -413,6 +445,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483235-mandiri-mikro-fest-2026-dampingi-umkm-naik-kelas-dan-perluas-pasar-di-5-kota"
+ },
+ {
+  "slug": "okas-direksi-tambah-600-000-saham-hak-suara-ke-0-11",
+  "category": "Aksi Korporasi",
+  "title": "OKAS: Direksi [Tambah] 600.000 Saham, Hak Suara ke 0,11%",
+  "deck": "Direksi OKAS, Ratno Paskalis Hendrawan, menambah 600.000 saham pada 10 Desember 2026 seharga Rp117 per saham, hak suaranya naik dari 0,084% menjadi 0,11%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-4703-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur",
@@ -495,6 +543,38 @@ var ARTICLES = [
    "Ekuitas Negatif"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WSBP_E003_b125f4cc-f7d4-4a47-9d62-1d6ad3b5de09-20261211202626.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
+  "category": "Aksi Korporasi",
+  "title": "NSSS: Samuel Sekuritas [Jual] 564,5 Juta Saham, Hak Suara ke 41,56%",
+  "deck": "Rekening Samuel Sekuritas Indonesia yang mewakili direksi NSSS menjual 564,5 juta saham lewat pencairan repo pada 10 Desember 2026, memangkas hak suaranya dari 43,93% menjadi 41,56%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NSSS",
+   "kepemilikan saham",
+   "direksi",
+   "repo saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-5743-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sini-deli-indonesia-raya-tambah-754-000-saham-suara-7-78",
+  "category": "Aksi Korporasi",
+  "title": "SINI: Deli Indonesia Raya [Tambah] 754.000 Saham, Suara 7,78%",
+  "deck": "PT Deli Indonesia Raya menambah 754.000 saham SINI pada 9-11 Desember 2026, menaikkan hak suaranya dari 7,72% menjadi 7,78%.",
+  "date": "11 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SINI",
+   "Singaraja Putra",
+   "kepemilikan saham",
+   "hak suara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-2272-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5887,15 +5967,15 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "Koreksi Kedua MKNT: [Ekuitas] Jadi Positif Rp11,99 Miliar",
-  "deck": "MKNT merevisi laporan keuangan kuartal III 2026 untuk kedua kalinya: ekuitas berbalik positif Rp11,99 miliar dan pendapatan melonjak ke Rp312,7 miliar setelah konsolidasi entitas anak baru.",
+  "title": "MKNT [Revisi] LK Juni 2026: Ekuitas Defisit Rp13,66 Miliar",
+  "deck": "BEI minta penjelasan lanjutan, MKNT revisi laporan keuangan auditan per 30 Juni 2026: ekuitas masih defisit Rp13,66 miliar, rugi Rp4,14 miliar meski penjualan naik ke Rp75,88 miliar.",
   "date": "4 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MKNT",
-   "laporan keuangan",
-   "koreksi laporan keuangan",
-   "Remitra Global International"
+   "Remitra Global International",
+   "revisi laporan keuangan",
+   "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MKNT_E019_21021b60-49a9-46f2-b911-4620f47d0792-20261204182159.pdf",
   "sourceLabel": "IDX"
@@ -6430,87 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PSAT_E023A_ca20d5f8-66f0-4517-b531-ccdb5504b847-20261204131637.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-arab-saudi-bentuk-komite-investasi-dan-dagang-baru",
-  "category": "Global",
-  "title": "RI-Arab Saudi Bentuk Komite [Investasi] dan Dagang Baru",
-  "deck": "Menko Airlangga dan Menteri Investasi Arab Saudi membentuk komite bersama untuk mendorong kerja sama dagang dan investasi, dengan pertemuan tingkat menteri pertama dijadwalkan awal 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
-  "tags": [
-   "Arab Saudi",
-   "Investasi",
-   "Airlangga Hartarto",
-   "Kerja Sama Ekonomi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7280/menko-airlangga-dan-menteri-investasi-kerajaan-arab-saudi-sepakat-perkuat-kerja-sama-ekonomi-perdagangan-dan-investasi-indonesia-dan-arab-saudi",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ica-cepa-berlaku-ekspor-ri-ke-kanada-bisa-naik-ke-us-11-8-m",
-  "category": "Global",
-  "title": "ICA-CEPA Berlaku, Ekspor RI ke Kanada Bisa [Naik] ke US$11,8 M",
-  "deck": "ICA-CEPA yang berlaku sejak 1 Desember 2026 diproyeksikan mendongkrak ekspor Indonesia ke Kanada hingga US$11,8 miliar pada 2030, menurut Kemenko Perekonomian.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "ICA-CEPA",
-   "Indonesia-Kanada",
-   "Airlangga Hartarto",
-   "perdagangan"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7281/menko-airlangga-dorong-optimalisasi-ica-cepa-perkuat-peluang-perdagangan-dan-investasi-indonesia-kanada",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "atla-komisaris-rudi-sutantra-jual-15-juta-saham-suara-38-43",
-  "category": "Aksi Korporasi",
-  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 15 Juta Saham, Suara 38,43%",
-  "deck": "Komisaris ATLA Rudi R. Sutantra melepas 15 juta saham lewat perjanjian repo pada 3 Desember 2026, hak suaranya turun dari 38,67% menjadi 38,43%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATLA",
-   "laporan kepemilikan",
-   "Dewan Komisaris",
-   "repurchase agreement"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-7438-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua",
-  "category": "Teknologi",
-  "title": "TelkomGroup Jamin Tak Ada [Pemadaman] Internet di Papua",
-  "deck": "TelkomGroup menyebut gangguan jaringan di sejumlah wilayah Papua akibat masalah infrastruktur dan listrik, bukan kebijakan pemadaman internet.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/telkomgroup-jamin-tak-ada-pemadaman-internet-di-papua.jpg",
-  "imageV": "mx8l0ix0",
-  "tags": [
-   "telkomgroup",
-   "infranexia",
-   "telkomsel",
-   "papua"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481881-telkomgroup-perkuat-upaya-jaga-konektivitas-di-wilayah-papua"
- },
- {
-  "slug": "jaff-market-2026-catat-dampak-ekonomi-rp119-84-miliar",
-  "category": "Industri",
-  "title": "JAFF Market 2026 Catat Dampak Ekonomi [Rp119,84] Miliar",
-  "deck": "Pasar film terbesar di Indonesia ini ditutup di Yogyakarta dengan dampak ekonomi Rp119,84 miliar dan nilai kesepakatan bisnis Rp43,5 miliar.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/jaff-market-2026-catat-dampak-ekonomi-rp119-84-miliar.jpg",
-  "imageV": "mx8l0jce",
-  "tags": [
-   "JAFF Market 2026",
-   "Amar Bank",
-   "Industri Film",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481857-jaff-market-2026-powered-by-amar-bank-ditutup-perputaran-ekonomi-capai-rp11984"
  }
 ];

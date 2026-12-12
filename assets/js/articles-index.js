@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dewan-pengarah-insw-tetapkan-tiga-fokus-ekspor-impor-2027",
+  "category": "Bisnis",
+  "title": "Dewan Pengarah INSW Tetapkan [Tiga] Fokus Ekspor-Impor 2027",
+  "deck": "Rapat Dewan Pengarah INSW menetapkan penguatan sistem penilai risiko pelaku usaha, integrasi surat keterangan asal, dan pengendalian ekspor barang dual-use sebagai agenda 2027.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "tags": [
+   "INSW",
+   "ekspor-impor",
+   "ISRM",
+   "perdagangan internasional"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7303/perkuat-integrasi-layanan-ekspor-impor-dewan-pengarah-insw-fokuskan-tiga-isu-strategis-pada-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
   "category": "Perbankan",
   "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",
@@ -5449,7 +5465,7 @@ var ARTICLES = [
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
   "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
   "date": "4 Desember 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "Harbolnas",
    "UMKM",
@@ -6371,7 +6387,7 @@ var ARTICLES = [
   "title": "ICA-CEPA Berlaku, Ekspor RI ke Kanada Bisa [Naik] ke US$11,8 M",
   "deck": "ICA-CEPA yang berlaku sejak 1 Desember 2026 diproyeksikan mendongkrak ekspor Indonesia ke Kanada hingga US$11,8 miliar pada 2030, menurut Kemenko Perekonomian.",
   "date": "4 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "ICA-CEPA",
    "Indonesia-Kanada",
@@ -6493,22 +6509,6 @@ var ARTICLES = [
    "Medco Power"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MEDP_E019_2dbe9ada-e567-45b8-b495-7a953c076ef8-20261204103153.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-tifa-12-januari-2027-recording-date-18-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TIFA 12 Januari 2027: [Recording Date] 18 Desember 2026",
-  "deck": "KDB Tifa Finance menjadwalkan RUPSLB pada 12 Januari 2027, pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TIFA",
-   "RUPSLB",
-   "KDB Tifa Finance",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TIFA_E001_17aff815-1523-43c6-aad9-c7cf5128eb87-20261204103053.pdf",
   "sourceLabel": "IDX"
  }
 ];

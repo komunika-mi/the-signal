@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "B3dvHfUMjoE",
+  "title": "Senat AS Sepakati Anggaran Sementara, Cegah Penutupan Pemerintah",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Senat Amerika Serikat menyepakati anggaran sementara untuk mencegah penghentian operasional pemerintah yang sempat membayangi negara itu.",
+  "takeaway": "Kebijakan fiskal AS lazim memengaruhi arus modal dan pasar keuangan global, termasuk Indonesia."
+ },
+ {
+  "id": "vvHkVfCqzOM",
+  "title": "Krisis Energi, Iran Kembali Tutup Sekolah dan Kantor Pemerintah",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Pemerintah Iran kembali meliburkan sekolah dan kantor pemerintahan hingga 21 Desember 2026 guna menekan konsumsi energi di tengah krisis pasokan.",
+  "takeaway": "Krisis energi di Iran relevan sebagai indikator tekanan pasokan yang bisa berdampak pada harga energi global."
+ },
+ {
   "id": "Setu7l3qNRg",
   "title": "Harga Sejumlah Bahan Pangan di Berbagai Daerah Terus Naik",
   "category": "Makroekonomi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Pemerintah melalui Kementerian Koordinator Bidang Pangan mengembangkan teknologi pengolahan sampah menjadi energi untuk mengurangi penumpukan di tempat pembuangan akhir, mengikuti langkah yang telah diterapkan China.",
   "takeaway": "Teknologi pengolahan sampah jadi energi berpotensi membuka sumber energi baru sekaligus menekan biaya pengelolaan limbah perkotaan."
- },
- {
-  "id": "Qlk-HSmX4D0",
-  "title": "Potensi Panas Bumi RI Capai 23,2 Gigawatt, Dongkrak Ekonomi Rakyat",
-  "category": "Energi",
-  "program": "tvOneNews",
-  "summary": "Indonesia memiliki potensi panas bumi sekitar 23.202,77 megawatt, namun kapasitas pembangkit listrik tenaga panas bumi yang terpasang baru sekitar 2.770 megawatt.",
-  "takeaway": "Pemanfaatan panas bumi yang masih jauh dari potensinya menyimpan peluang investasi energi dan dampak ekonomi bagi masyarakat sekitar."
- },
- {
-  "id": "IPNcxtJfmAw",
-  "title": "Bos Nvidia Yakini Cip AI Diselundupkan ke China",
-  "category": "Teknologi",
-  "program": "OneNews Update",
-  "summary": "CEO Nvidia Jensen Huang menyebut kemungkinan cip kecerdasan buatan buatan perusahaannya diselundupkan ke China, meski menegaskan Nvidia tidak terlibat langsung dalam praktik tersebut.",
-  "takeaway": "Isu ini menyangkut rantai pasok industri semikonduktor global dan ketegangan dagang teknologi antara Amerika Serikat dan China."
  }
 ];

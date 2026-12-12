@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "B3dvHfUMjoE",
+  "title": "Senat AS Sepakati Anggaran Sementara, Cegah Penutupan Pemerintah",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Senat Amerika Serikat menyepakati anggaran sementara untuk mencegah penghentian operasional pemerintah yang sempat membayangi negara itu.",
+  "takeaway": "Kebijakan fiskal AS lazim memengaruhi arus modal dan pasar keuangan global, termasuk Indonesia.",
+  "terbit": "2026-12-12T13:30:29+00:00"
+ },
+ {
+  "id": "vvHkVfCqzOM",
+  "title": "Krisis Energi, Iran Kembali Tutup Sekolah dan Kantor Pemerintah",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Pemerintah Iran kembali meliburkan sekolah dan kantor pemerintahan hingga 21 Desember 2026 guna menekan konsumsi energi di tengah krisis pasokan.",
+  "takeaway": "Krisis energi di Iran relevan sebagai indikator tekanan pasokan yang bisa berdampak pada harga energi global.",
+  "terbit": "2026-12-12T13:00:18+00:00"
+ },
+ {
   "id": "Setu7l3qNRg",
   "title": "Harga Sejumlah Bahan Pangan di Berbagai Daerah Terus Naik",
   "category": "Makroekonomi",

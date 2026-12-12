@@ -21,6 +21,38 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  },
  {
+  "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",
+  "category": "Aksi Korporasi",
+  "title": "BTEL: Auditor Ragukan [Kelangsungan Usaha], Defisiensi Rp5,97 T",
+  "deck": "Auditor Heliantono & Rekan memberi opini wajar dengan pengecualian dan meragukan kelangsungan usaha BTEL, dengan defisiensi modal Rp5,97 triliun per akhir 2025.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "opini audit",
+   "kelangsungan usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-47ac5c54-9760-488b-a0d5-1c20b214d14e-1/FinancialStatement-2025-Tahunan-BTEL.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "winr-didenda-ojk-rp650-juta-transaksi-afiliasi-tak-dilaporkan",
+  "category": "Aksi Korporasi",
+  "title": "WINR Didenda OJK Rp650 Juta: [Transaksi Afiliasi] Tak Dilaporkan",
+  "deck": "OJK menjatuhkan denda Rp650 juta dan peringatan tertulis ke WINR atas transaksi afiliasi pinjaman yang tak dilalui prosedur serta RUPS Tahunan 2021 yang telat digelar.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINR",
+   "Sanksi OJK",
+   "Transaksi Afiliasi",
+   "RUPST"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WINR_E023A_f0cc474c-d5eb-462f-9241-6f366f72c80d-20261212194117.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
   "category": "Perbankan",
   "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",
@@ -6477,38 +6509,6 @@ var ARTICLES = [
    "Hero Global Investment"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3486-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-kedelai-naik-25-kppu-pantau-pasokan-tahu-tempe-bandung",
-  "category": "UMKM",
-  "title": "Harga Kedelai [Naik] 25%, KPPU Pantau Pasokan Tahu-Tempe Bandung",
-  "deck": "KPPU turun ke sentra produksi tahu di Sukahaji, Bandung, setelah harga kedelai impor naik 25 persen dalam empat bulan menjadi Rp12.000 per kilogram.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/kopi-roasting.jpg",
-  "tags": [
-   "kedelai",
-   "tahu tempe",
-   "KPPU",
-   "Jawa Barat"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-kenaikan-harga-kedelai-dan-pasokan-tahu-tempe",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "rupo-medp-2-desember-alihkan-rp493-m-dana-ke-geothermal-pltgu-batam",
-  "category": "Aksi Korporasi",
-  "title": "RUPO MEDP 2 Desember: [Alihkan] Rp493 M Dana ke Geothermal-PLTGU Batam",
-  "deck": "RUPO Obligasi Berkelanjutan I MEDP menyetujui pengalihan total Rp493,41 miliar dana obligasi untuk proyek eksplorasi panas bumi Bonjol dan ekspansi PLTGU Batam, disetujui 2 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDP",
-   "obligasi",
-   "RUPO",
-   "Medco Power"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MEDP_E019_2dbe9ada-e567-45b8-b495-7a953c076ef8-20261204103153.pdf",
   "sourceLabel": "IDX"
  }
 ];

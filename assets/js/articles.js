@@ -31,6 +31,61 @@ var ARTICLES = [
   "fotoGagal": 1
  },
  {
+  "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",
+  "category": "Aksi Korporasi",
+  "title": "BTEL: Auditor Ragukan [Kelangsungan Usaha], Defisiensi Rp5,97 T",
+  "deck": "Auditor Heliantono & Rekan memberi opini wajar dengan pengecualian dan meragukan kelangsungan usaha BTEL, dengan defisiensi modal Rp5,97 triliun per akhir 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T20:08:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-47ac5c54-9760-488b-a0d5-1c20b214d14e-1/FinancialStatement-2025-Tahunan-BTEL.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BTEL",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "opini audit",
+   "kelangsungan usaha"
+  ],
+  "body": [
+   "Auditor independen Heliantono & Rekan memberikan opini wajar dengan pengecualian atas laporan keuangan konsolidasian Bakrie Telecom Tbk (BTEL) untuk tahun buku 2025, dengan partner penandatangan Jansen yang sudah menjabat tiga tahun. Pengecualian itu muncul karena BTEL dinilai belum mengakui secara memadai liabilitas Pajak Penghasilan Pasal 26 atas bunga utang dana hasil wesel senior kepada Bakrie Telecom Pte. Ltd. (BTPL), menyusul kesepakatan bahwa bunga atas porsi tunai utang tersebut baru dibayarkan bersamaan dengan jatuh tempo akhir pembayaran pokoknya. Auditor menyebut kondisi ini membuat liabilitas dan beban pajak perusahaan berpotensi tercatat lebih rendah dari seharusnya.",
+   "Laporan auditor juga mencantumkan paragraf ketidakpastian material terkait kelangsungan usaha. Per 31 Desember 2025, BTEL dan entitas anak mencatat total aset hanya Rp63,88 miliar, sementara total liabilitas mencapai Rp6,04 triliun, membuat perusahaan mengalami defisiensi modal Rp5,97 triliun. Dari total liabilitas itu, Rp5,16 triliun merupakan utang yang diselesaikan melalui skema Penundaan Kewajiban Pembayaran Utang (PKPU), termasuk utang penerbitan wesel senior sebesar Rp1,38 triliun yang pelunasannya mengacu pada perjanjian perdamaian PKPU yang dihomologasi pada 9 Desember 2014 dan diakui oleh pengadilan kepailitan New York. Sisanya, Rp822,19 miliar, adalah liabilitas jangka pendek yang melampaui aset lancar perusahaan sebesar Rp777,64 miliar, dan Catatan 35 laporan ini juga mengungkap adanya sanksi dari OJK dan Bursa Efek Indonesia atas keterlambatan penyampaian laporan keuangan BTEL.",
+   "Auditor juga menyoroti dua hal audit utama. Pertama, pendapatan dari jasa layanan dan pemakaian alat pemancar multipleksing (MUX) sebesar Rp87,57 miliar, yang menyumbang 79,29 persen dari total pendapatan usaha konsolidasian BTEL, sebagian besar berasal dari transaksi dengan pihak berelasi dalam Kelompok Usaha Bakrie. Kedua, piutang usaha neto BTEL sebesar Rp41,62 miliar, atau 65,15 persen dari total aset perusahaan, setelah dikurangi penyisihan kerugian kredit ekspektasian Rp82,15 miliar, dengan mayoritas piutang pihak berelasi juga berasal dari entitas Kelompok Usaha Bakrie. Dari dua anak usaha BTEL, PT Bakrie Connectivity sudah tidak beroperasi dengan aset tersisa Rp37 juta, sementara PT Anugerah Andalan Investama, yang 99,8 persen sahamnya dimiliki BTEL, masih tercatat aktif dengan aset Rp17,39 miliar."
+  ],
+  "fotoAdegan": "A telecommunications tower with cables and antennas standing in an empty lot under a cloudy afternoon sky in Jakarta.",
+  "takeaway": "Laporan ini negatif bagi pemegang saham BTEL, karena auditor menyatakan keraguan material atas kelangsungan usaha perusahaan sekaligus memberi opini wajar dengan pengecualian atas potensi utang pajak yang belum tercatat penuh. Pos yang paling tersentuh adalah ekuitas, yang sudah negatif Rp5,97 triliun, artinya total utang BTEL jauh melampaui total asetnya, kondisi yang disebut defisiensi modal. Likuiditas perusahaan juga tertekan karena liabilitas yang wajib dibayar dalam setahun jauh lebih besar dari aset lancarnya, sehingga arus kas jangka pendeknya rawan seret. Opini wajar dengan pengecualian sendiri berarti auditor menilai laporan keuangan secara umum bisa dipercaya, kecuali untuk satu masalah spesifik, yaitu potensi utang pajak bunga wesel senior ke Bakrie Telecom Pte. Ltd. yang belum diakui penuh. Yang perlu dipantau selanjutnya adalah realisasi rencana aksi manajemen yang disebut dalam catatan 35 laporan keuangan untuk menjaga kelangsungan usaha, serta kelanjutan sanksi OJK dan Bursa Efek Indonesia atas keterlambatan penyampaian laporan ini, meski dokumen tidak menyebutkan tenggat waktu pastinya.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan"
+ },
+ {
+  "slug": "winr-didenda-ojk-rp650-juta-transaksi-afiliasi-tak-dilaporkan",
+  "category": "Aksi Korporasi",
+  "title": "WINR Didenda OJK Rp650 Juta: [Transaksi Afiliasi] Tak Dilaporkan",
+  "deck": "OJK menjatuhkan denda Rp650 juta dan peringatan tertulis ke WINR atas transaksi afiliasi pinjaman yang tak dilalui prosedur serta RUPS Tahunan 2021 yang telat digelar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T19:12:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WINR_E023A_f0cc474c-d5eb-462f-9241-6f366f72c80d-20261212194117.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINR",
+  "tags": [
+   "WINR",
+   "Sanksi OJK",
+   "Transaksi Afiliasi",
+   "RUPST"
+  ],
+  "body": [
+   "Otoritas Jasa Keuangan (OJK) menjatuhkan sanksi administratif kepada PT Winner Nusantara Jaya Tbk (WINR) berupa denda Rp650 juta dan peringatan tertulis, sebagaimana diumumkan pada 4 Desember 2026. Sanksi ini terkait dua pelanggaran, yakni tidak dijalankannya prosedur transaksi afiliasi atas pinjaman yang diterima WINR, dan terlambatnya penyelenggaraan Rapat Umum Pemegang Saham Tahunan (RUPST) untuk tahun buku 2021. Penjelasan ini disampaikan WINR menanggapi permintaan klarifikasi Bursa Efek Indonesia bernomor S-15048/BEI.PP3/12-2026 tertanggal 7 Desember 2026.",
+   "Pelanggaran pertama berasal dari pinjaman senilai Rp3.769.160.368 yang diberikan pemegang saham induk, PT Pemenang Nusantara Internasional (PNI), kepada WINR sejak sebelum perseroan resmi melantai di bursa pada 14 April 2022, dan telah dilunasi pada September 2022. WINR sebelumnya menilai transaksi ini tidak perlu melalui penilai independen karena nilainya di bawah ambang Rp5 miliar sesuai POJK 42/2020. Namun OJK menghitung ambang batas itu seharusnya 0,5 persen dari modal disetor WINR yang sebesar Rp74,704 miliar, atau setara Rp373,52 juta, sehingga pinjaman yang nilainya setara 5,09 persen dari modal disetor itu jauh melampaui batas dan wajib melalui prosedur transaksi afiliasi. Pelanggaran serupa berlaku untuk pinjaman PNI kepada anak usaha WINR, PT Angkasa Pura Sanjaya, yang menurut OJK tetap tergolong transaksi berelasi karena hubungan induk dan anak usaha, meski WINR semula beranggapan sebaliknya karena tidak terlibat langsung dalam transaksi itu.",
+   "Pelanggaran kedua terkait RUPST tahun buku 2021 yang digelar WINR pada 29 Juli 2022. WINR berdalih penyelenggaraan itu masih sesuai relaksasi OJK yang memperpanjang tenggat RUPST sampai 31 Juli 2022 akibat pandemi Covid-19. Namun OJK tetap menganggapnya terlambat karena merujuk pada tenggat normal, yakni enam bulan setelah tutup tahun buku atau paling lambat 30 Juni 2022. WINR menyatakan telah mengajukan surat permohonan penghapusan denda ke OJK pada 5 Desember 2026 dan masih menunggu jawaban. Perseroan menyebut sanksi ini berdampak pada arus kas operasional namun tidak mengganggu kelangsungan usaha, dengan sumber pembayaran denda nantinya berasal dari kas operasional perseroan."
+  ],
+  "fotoAdegan": "A commercial office tower in Batam's Nagoya business district, cars passing on the street below, daytime haze.",
+  "takeaway": "Laporan ini condong negatif bagi WINR karena menunjukkan lemahnya kepatuhan tata kelola, perusahaan tidak menjalankan prosedur transaksi afiliasi selama lebih dari setahun dan baru terungkap lewat pemeriksaan OJK, meski nilai dendanya sendiri relatif kecil dibanding modal disetor perseroan yang mencapai Rp74,7 miliar. Pos yang tersentuh adalah arus kas operasional, yaitu uang tunai yang dipakai perusahaan untuk kegiatan sehari-hari, karena WINR mengonfirmasi dana pelunasan denda akan diambil dari kas operasional, bukan dari pinjaman baru atau penjualan aset. Yang perlu dipantau berikutnya adalah jawaban OJK atas permohonan penghapusan denda yang diajukan WINR pada 5 Desember 2026, sebab sampai sekarang perseroan belum punya kepastian soal jumlah akhir dan tanggal pembayaran denda tersebut.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
   "category": "Perbankan",
   "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",

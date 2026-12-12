@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
+  "category": "Industri",
+  "title": "Penjualan Mobil November [Naik], Target GAIKINDO Nyaris Tercapai",
+  "deck": "Penjualan mobil nasional naik 4,3 persen pada November, membuat industri otomotif hanya butuh sekitar 5 ribu unit lagi untuk menyentuh target 850 ribu unit sepanjang 2026.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai.jpg",
+  "imageV": "mxk2ur14",
+  "tags": [
+   "GAIKINDO",
+   "industri otomotif",
+   "penjualan mobil",
+   "wholesale"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/penjualan-mobil-november-2026-naik-target-gaikindo-makin-dekat/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "business-matching-kemendag-capai-us-364-72-juta-hingga-november",
+  "category": "UMKM",
+  "title": "Business Matching Kemendag Capai [US$364,72] Juta hingga November",
+  "deck": "Kemendag mencatat hasil business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November 2026, dengan US$77,46 juta sudah berupa pesanan pembelian nyata.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "Kemendag",
+   "UMKM",
+   "ekspor",
+   "business matching"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hingga-november-2026-business-matching-kemendag-bukukan-usd-36472-juta",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
   "category": "Energi",
   "title": "SPKLU Masih [Timpang], Satu Unit Layani 43 Mobil Listrik",
@@ -2223,7 +2257,7 @@ var ARTICLES = [
   "title": "KPPU Ingatkan Koperasi Merah Putih [Jangan] Gilas UMKM Lokal",
   "deck": "KPPU mengingatkan agar program Koperasi Desa/Kelurahan Merah Putih tidak menutup kesempatan usaha UMKM, koperasi, dan BUMDes yang sudah berjalan lebih dulu.",
   "date": "9 Desember 2026",
-  "image": "assets/img/batik-umkm.jpg",
+  "image": "assets/img/gula-merah.jpg",
   "tags": [
    "KPPU",
    "Koperasi Merah Putih",
@@ -6472,38 +6506,6 @@ var ARTICLES = [
    "Kementerian Kesehatan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_EMMI_E019_c96411cc-8ec8-439b-8000-400d5708c863-20261204095618.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Naik] ke Rp2.525.000, Buyback Melonjak",
-  "deck": "Harga emas Antam naik Rp20.000 menjadi Rp2.525.000 per gram, sementara harga buyback melonjak Rp53.000 ke Rp2.224.000 per gram.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-ke-rp2-525-000-buyback-melonjak.jpg",
-  "imageV": "mx8fvjur",
-  "tags": [
-   "emas antam",
-   "harga emas antam",
-   "buyback"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481871-harga-emas-antam-hari-ini-4-desember-2026-rp2525000-per-gram-buyback-melonjak"
- },
- {
-  "slug": "suspensi-smcb-4-desember-delisting-saham-dihentikan-seluruh-pasar",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi SMCB 4 Desember: [Delisting] Saham Dihentikan Seluruh Pasar",
-  "deck": "Bursa menghentikan sementara perdagangan saham SMCB di seluruh pasar sejak sesi pra-pembukaan Jumat, 4 Desember 2026, menyusul proses delisting dan go private.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "suspensi",
-   "delisting",
-   "go private"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMCB_B007_1f243f60-81ad-4c40-adff-cce4b7b351b4-20261204092829.pdf",
   "sourceLabel": "IDX"
  }
 ];

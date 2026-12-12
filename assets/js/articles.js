@@ -123,7 +123,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret ada tiga: sistem penilai risiko pelaku usaha (ISRM) yang sudah 85 persen rampung dan ditargetkan jalan penuh Januari 2027, penyatuan dokumen surat keterangan asal barang ke satu sistem ekspor, dan pengawasan khusus untuk barang yang bisa dipakai ganda seperti terkait nuklir. Yang terdampak adalah eksportir dan importir, terutama yang mengandalkan tarif dagang preferensial lewat perjanjian internasional yang mulai berlaku Januari 2027, serta pelaku usaha di sektor berisiko tinggi yang akan diawasi lebih ketat begitu sistem baru berjalan. Arahnya adalah pengawasan ekspor-impor yang makin dibedakan berdasarkan profil risiko perusahaan, bukan pemeriksaan yang sama untuk semua pelaku usaha. Yang akan membuktikan apakah arah ini benar-benar terwujud adalah apakah ISRM memang mulai berlaku penuh Januari 2027 seperti dijadwalkan, dengan laporan perkembangannya baru akan terkonfirmasi lewat rapat Dewan Pengarah INSW pertengahan 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",

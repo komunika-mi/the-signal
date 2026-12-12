@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
+  "category": "Energi",
+  "title": "SPKLU Masih [Timpang], Satu Unit Layani 43 Mobil Listrik",
+  "deck": "Rasio SPKLU terhadap mobil listrik di Indonesia baru satu banding 43, jauh dari target pemerintah satu banding 17, menurut WRI Indonesia.",
+  "image": "assets/img/spklu-masih-timpang-satu-unit-layani-43-mobil-listrik.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T04:17:21.235Z",
+  "sourceUrl": "https://www.gaikindo.or.id/rasio-jumlah-spklu-dan-populasi-mobil-listrik-143-di-bawah-target-pemerintah/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "tags": [
+   "SPKLU",
+   "kendaraan listrik",
+   "WRI Indonesia",
+   "infrastruktur"
+  ],
+  "body": [
+   "Ketersediaan stasiun pengisian kendaraan listrik umum (SPKLU) di Indonesia masih tertinggal jauh dari jumlah mobil listrik yang beredar. Menurut I Made Vikannanda, Senior Manager for Resilience, Cities & Transport di World Resources Institute (WRI) Indonesia, saat ini satu SPKLU harus melayani 43 mobil listrik, padahal pemerintah menargetkan rasio satu SPKLU untuk setiap 17 mobil listrik. Kesenjangan ini penting bagi pemilik kendaraan listrik karena menentukan seberapa mudah mereka menemukan tempat mengisi daya di luar rumah.",
+   "Vikannanda menyampaikan hal itu dalam Media Forum WRI Indonesia di Jakarta, Rabu, 9 Desember 2026, sebagaimana dikutip KONTAN. Ia mencatat bahwa pembangunan SPKLU dalam tiga tahun terakhir sebenarnya tumbuh cukup cepat, didorong oleh PT PLN (Persero) dan makin banyaknya perusahaan swasta yang masuk ke bisnis infrastruktur pengisian daya.",
+   "Meski begitu, perluasan jaringan SPKLU masih terhambat oleh pola saling menunggu antara penyedia infrastruktur dan pertumbuhan permintaan kendaraan listrik. Vikannanda menyebut kondisi ini seperti dilema ayam dan telur, di mana penyedia baru memperluas jaringan setelah melihat sinyal pasar yang meyakinkan. Kebutuhan infrastruktur ini akan makin mendesak seiring dorongan elektrifikasi kendaraan komersial, terutama truk listrik yang butuh kepastian titik pengisian daya di sepanjang jalur distribusi barang.",
+   "Untuk mengatasi kesenjangan itu, WRI merekomendasikan agar pemerintah membangun koridor logistik hijau dengan infrastruktur pengisian daya di sepanjang jalur angkutan barang, disertai insentif bagi pelaku usaha yang beralih ke kendaraan listrik. WRI juga mendorong perluasan elektrifikasi transportasi publik ke kota-kota di luar Jakarta, agar pemanfaatan kendaraan listrik tidak hanya bertumpu pada kendaraan pribadi."
+  ],
+  "fotoAdegan": "Electric cars plugged into outdoor charging stations in a city parking area, cables connected, dusk lighting.",
+  "fotoSumber": "https://www.gaikindo.or.id/wp-content/uploads/2026/12/sp.avif",
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan konfirmasi bahwa rasio satu SPKLU untuk 43 mobil listrik masih jauh dari target pemerintah satu SPKLU untuk 17 mobil listrik, padahal jumlah stasiun pengisian sudah tumbuh cepat dalam tiga tahun terakhir lewat PLN dan pemain swasta. Yang paling terdampak adalah pemilik mobil listrik yang masih kesulitan menemukan tempat mengisi daya, serta pelaku usaha logistik yang baru mulai mempertimbangkan truk listrik dan butuh kepastian titik pengisian di sepanjang jalur distribusi. Pola yang terlihat adalah penyedia infrastruktur baru membangun SPKLU setelah melihat sinyal permintaan naik, bukan membangun lebih dulu untuk memancing permintaan, sehingga kesenjangan rasio ini kemungkinan menyempit bertahap mengikuti pertumbuhan pasar, bukan mengejar target pemerintah dalam waktu dekat. Dorongan WRI agar pemerintah membangun jalur logistik hijau dan insentif truk listrik juga menandakan perhatian mulai bergeser dari kendaraan pribadi ke elektrifikasi angkutan barang. Yang akan menunjukkan apakah arah ini berubah adalah respons pemerintah terhadap usulan tersebut dan angka rasio SPKLU pada laporan berikutnya.",
+  "imageV": "mxjwo4du"
+ },
+ {
+  "slug": "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] ke Rp2.495.000 per Gram",
+  "deck": "Harga emas batangan Antam naik Rp10.000 menjadi Rp2.495.000 per gram pada Sabtu, 12 Desember 2026, buyback juga naik ke Rp2.223.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-ke-rp2-495-000-per-gram.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T11:01:58+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483307-akhir-pekan-harga-emas-antam-12-desember-2026-naik-jadi-2495000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam kembali naik pada akhir pekan, Sabtu, 12 Desember 2026, memberi acuan baru bagi masyarakat yang membeli emas sebagai simpanan maupun investasi jangka panjang. Kenaikan ini juga berarti orang yang ingin menjual kembali emasnya ke Antam mendapat harga yang sedikit lebih tinggi dibanding hari sebelumnya.",
+   "Berdasarkan pemantauan di laman resmi Logam Mulia, harga emas Antam naik Rp10.000 per gram, dari Rp2.485.000 menjadi Rp2.495.000 per gram. Harga buyback, yaitu harga beli kembali yang dibayarkan Antam kepada orang yang menjual emasnya, juga naik menjadi Rp2.223.000 per gram.",
+   "Selisih antara harga jual dan harga buyback itu mencerminkan margin yang biasa diambil Antam dalam setiap transaksi emas batangan. Antam sendiri mengingatkan bahwa harga emas batangannya bisa berubah sewaktu-waktu dalam sehari, sehingga harga yang tercatat pagi hari belum tentu sama dengan sore harinya."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars stacked on a velvet tray inside a jewelry display case, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Perubahan yang tercatat hari ini hanya kenaikan Rp10.000 per gram, dari Rp2.485.000 ke Rp2.495.000, dan itu langsung terasa oleh dua pihak: orang yang berencana membeli emas batangan sebagai simpanan, dan orang yang mau menjual kembali emasnya ke Antam karena harga buyback-nya ikut naik. Tapi kenaikan sekecil ini, kurang dari setengah persen, belum cukup untuk menyimpulkan apakah harga emas sedang betul-betul naik atau cuma riak harian biasa. Data ini tidak menyertakan pembanding mingguan atau bulanan, juga tidak menyebut harga emas dunia dan kurs rupiah yang biasanya jadi penggerak utama harga emas Antam. Untuk membaca ke arah mana harga ini bergerak, perlu dipantau pergerakan harga emas Antam dalam beberapa hari ke depan, terutama menjelang akhir tahun ketika permintaan emas untuk simpanan biasanya ikut naik.",
+  "imageV": "mxjwo4iu"
+ },
+ {
   "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
   "category": "Teknologi",
   "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",

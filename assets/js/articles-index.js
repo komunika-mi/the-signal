@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
+  "category": "Energi",
+  "title": "SPKLU Masih [Timpang], Satu Unit Layani 43 Mobil Listrik",
+  "deck": "Rasio SPKLU terhadap mobil listrik di Indonesia baru satu banding 43, jauh dari target pemerintah satu banding 17, menurut WRI Indonesia.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/spklu-masih-timpang-satu-unit-layani-43-mobil-listrik.jpg",
+  "imageV": "mxjwo4du",
+  "tags": [
+   "SPKLU",
+   "kendaraan listrik",
+   "WRI Indonesia",
+   "infrastruktur"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/rasio-jumlah-spklu-dan-populasi-mobil-listrik-143-di-bawah-target-pemerintah/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] ke Rp2.495.000 per Gram",
+  "deck": "Harga emas batangan Antam naik Rp10.000 menjadi Rp2.495.000 per gram pada Sabtu, 12 Desember 2026, buyback juga naik ke Rp2.223.000 per gram.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-ke-rp2-495-000-per-gram.jpg",
+  "imageV": "mxjwo4iu",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483307-akhir-pekan-harga-emas-antam-12-desember-2026-naik-jadi-2495000-per-gram"
+ },
+ {
   "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
   "category": "Teknologi",
   "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",
@@ -6470,40 +6505,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_MDIA_E023A_7d12fbd0-f9ef-4959-8edf-efb3b5a862e9-20261203232358.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "indonesia-temukan-cadangan-tanah-jarang-us-200-miliar",
-  "category": "Energi",
-  "title": "Indonesia Temukan Cadangan Tanah Jarang [US$200 Miliar]",
-  "deck": "Presiden Prabowo Subianto umumkan cadangan logam tanah jarang US$200 miliar dan tembaga-emas US$300 miliar, pemerintah genjot hilirisasi mineral.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/indonesia-temukan-cadangan-tanah-jarang-us-200-miliar.jpg",
-  "imageV": "mx7p2xpj",
-  "tags": [
-   "hilirisasi",
-   "logam tanah jarang",
-   "nikel",
-   "ESDM"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/temukan-cadangan-logam-tanah-jarang-lebih-dari-usd200-miliar-indonesia-bidik-kekuatan-industri-global",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "uma-smkl-saham-turun-6-53-tak-ada-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "UMA SMKL: Saham Turun 6,53%, [Tak Ada] Fakta Material",
-  "deck": "SMKL menjawab permintaan penjelasan Bursa atas lonjakan transaksi dan penurunan harga sahamnya pada 30 November 2026, menyatakan tidak ada informasi material yang belum diungkapkan.",
-  "date": "3 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMKL",
-   "UMA",
-   "Bursa Efek Indonesia",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261203_SMKL_E023A_60b4bc8f-af45-4078-a27a-d1abfb0077e8-20261203213408.pdf",
   "sourceLabel": "IDX"
  }
 ];

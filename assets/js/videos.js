@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "9VI37YHEYs0",
+  "title": "Indonesia Kumpulkan Investasi US$285 Miliar",
+  "category": "Makroekonomi",
+  "program": "AKIP",
+  "summary": "Indonesia mencatatkan nilai investasi yang terkumpul mencapai US$285 miliar, mencerminkan tingkat kepercayaan investor terhadap perekonomian nasional.",
+  "takeaway": "Angka investasi sebesar ini penting bagi pembaca ekonomi karena menjadi indikator daya tarik Indonesia di mata investor global.",
+  "terbit": "2026-12-12T03:09:13+00:00"
+ },
+ {
+  "id": "Su-sODYr4uU",
+  "title": "Investortrust Gelar Forum Outlook Investasi 2027",
+  "category": "Pasar Modal",
+  "program": "Kabar Pagi",
+  "summary": "Investortrust menggelar forum Investment Outlook 2027 di Jakarta pada 10 Desember 2026, membahas strategi investasi saham, reksa dana, dan kripto di tengah tekanan pasar.",
+  "takeaway": "Forum ini relevan bagi pembaca yang ingin memahami proyeksi dan strategi investasi di pasar modal menjelang tahun 2027.",
+  "terbit": "2026-12-12T02:20:38+00:00"
+ },
+ {
+  "id": "hfiRhr_ZFiE",
+  "title": "APINDO Ajukan 10 Agenda Strategis ke Pemerintah",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "APINDO menyampaikan 10 agenda strategis kepada pemerintah untuk memperkuat daya saing dunia usaha dan menjaga momentum pertumbuhan ekonomi pada 2027.",
+  "takeaway": "Agenda APINDO penting diikuti pelaku usaha karena menggambarkan prioritas dunia usaha dalam merespons tantangan ekonomi tahun mendatang.",
+  "terbit": "2026-12-12T02:17:01+00:00"
+ },
+ {
   "id": "H3eBDkhTURU",
   "title": "Ekspor Ikan Hias dari Desa di Bogor Menargetkan Tiga Negara",
   "category": "Bisnis",

@@ -12,8 +12,55 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-11T14:19:51.528+07:00",
+ "diperbarui": "2026-12-12T14:24:50.253+07:00",
  "entri": [
+  {
+   "id": "2026-12-12-3",
+   "edisi": "2026-12-12",
+   "benang": "Klaim Sentimen Positif Belum Terbukti di Data Pasar",
+   "klaim": "Pelemahan IHSG dan rupiah hari ini lebih mungkin masih dipengaruhi faktor lain ketimbang ketidakpastian politik, sehingga efek sentimen positif dari terpilihnya Wapres baru lewat aklamasi MPR baru akan terlihat setelah proses pelantikan berjalan penuh, dibuktikan jika IHSG dan rupiah berbalik menguat begitu pelantikan selesai.",
+   "penanda": "Penutupan IHSG pada hari-hari perdagangan pekan depan",
+   "tenggat": "2026-12-19",
+   "tenggatLabel": "pekan depan, 15 sampai 19 Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-12-2",
+   "edisi": "2026-12-12",
+   "benang": "Penjualan Mobil Nyaris Capai Target, SPKLU Tertinggal",
+   "klaim": "Pertumbuhan pasar mobil nasional secara total tampak akan mencapai target tahunan GAIKINDO 850.000 unit, sementara transisi ke kendaraan listrik tertahan karena rasio SPKLU terhadap mobil listrik masih jauh dari target pemerintah 1:17.",
+   "penanda": "Data penambahan jumlah SPKLU dan penjualan mobil listrik pada akhir tahun",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "akhir tahun",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-12-1",
+   "edisi": "2026-12-12",
+   "benang": "WIKA Tambah Gagal Bayar di Tengah Tenggat Desember",
+   "klaim": "Tekanan arus kas WIKA terus berlanjut, ditandai bertambahnya pos gagal bayar (kelalaian bagi hasil ke-21 Seri C menyusul kelalaian ke-20 dan Dana Sukuk Seri B), dan arah selanjutnya akan ditentukan oleh apakah pemegang sukuk menyepakati restrukturisasi atau perpanjangan waktu bayar dalam RUPSU.",
+   "penanda": "Hasil RUPSU pemegang sukuk WIKA soal restrukturisasi atau perpanjangan waktu bayar",
+   "tenggat": "2026-12-21",
+   "tenggatLabel": "RUPSU 21 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "arah-gagal-bayar-emiten-2026-12-14",
+   "edisi": null,
+   "isu": "gagal-bayar-emiten",
+   "isuNama": "Gagal Bayar dan Restrukturisasi Utang",
+   "benang": "Apakah gagal bayar surat utang emiten meluas, atau tetap kasus per kasus?",
+   "cabang": "Meluas ke lebih banyak emiten",
+   "klaim": "Gagal bayar surat utang emiten meluas, tidak lagi terbatas pada WIKA, karena penerbit lain seperti BUMA, DOID, Pos Indonesia, dan RUNS juga mencatat gagal bayar kupon atau gagal dalam upaya restrukturisasi menjelang 14 Desember 2026.",
+   "penanda": "Jadwal rapat yang semula ditetapkan Senin, 14 Desember 2026 pukul 14.00 WIB, diubah menjadi Senin, 21 Desember 2026 pukul 11.00 WIB.",
+   "tenggat": "2026-12-14",
+   "tenggatLabel": "14 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-11-2",
    "edisi": "2026-12-11",
@@ -555,8 +602,13 @@ var RAPOR = {
    "penanda": "hasil RUPO dan RUPSI BUMA",
    "tenggat": "2026-12-10",
    "tenggatLabel": "RUPO dan RUPSI BUMA yang dijadwalkan 10 Desember",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "rupo-bold-9-des-perpanjangan-bunga-obligasi-i-ditolak",
+    "judul": "RUPO BOLD 9 Des: Perpanjangan & Bunga Obligasi I Ditolak",
+    "tanggal": "11 Desember 2026",
+    "alasan": "RUPO BOLD (BUMA) 9 Desember menolak proposal perpanjangan jatuh tempo dan pemangkasan bunga Obligasi I, serta RUPO lain menolak perpanjangan pokok Obligasi II, menunjukkan restrukturisasi utang BUMA gagal dan tekanan belum mereda."
+   }
   },
   {
    "id": "2026-11-12-1",

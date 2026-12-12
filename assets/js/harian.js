@@ -1,30 +1,37 @@
 // Signal Harian. Dibuat otomatis oleh scripts/signal-harian.mjs.
 var HARIAN = {
- "tanggal": "2026-12-11",
- "tanggalLabel": "Jumat, 11 Desember 2026",
- "judul": "Tenggat Desember Uji Napas Keuangan Emiten Kecil",
- "ringkas": "Sorotan pasar modal domestik hari ini datang dari dua arah yang saling melengkapi: tekanan modal di emiten kecil yang mengarah ke tanggal jatuh tempo konkret akhir tahun, dan pengawasan bursa atas lonjakan harga saham yang menurut emitennya sendiri tak berdasar informasi baru.",
+ "tanggal": "2026-12-12",
+ "tanggalLabel": "Sabtu, 12 Desember 2026",
+ "judul": "WIKA Tambah Gagal Bayar, Sentimen Pasar Belum Terbukti",
+ "ringkas": "Tenggat Desember kembali menekan WIKA setelah satu lagi kewajiban bagi hasil sukuk gagal dibayar, sementara penjualan mobil nasional hampir menyentuh target tahunan dan klaim sentimen positif pasar belum tercermin di data IHSG maupun rupiah hari ini.",
  "benang": [
   {
-   "judul": "CBRE dan NIRO Hadapi Tenggat Modal Desember",
-   "isi": "Ekuitas CBRE sudah berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, setelah rencana penambahan modal lewat rights issue PMHMETD I dua kali gagal efektif dan kini bergantung pada RUPSLB ketiga 16 Desember 2026. NIRO berada di posisi berbeda namun arahnya serupa, rasio utang terhadap ekuitasnya naik ke 5 kali dalam setengah tahun terakhir meski lembaga pemeringkat KRI masih mengafirmasi BBB+ stabil, sementara MTN senilai Rp750 miliar jatuh tempo 21 Desember 2026. Keduanya menunjukkan tekanan modal yang membesar di balik proses korporasi yang tampak berjalan normal. Yang akan menjawab apakah tekanan ini mereda atau justru melebar adalah dua tanggal itu sendiri, hasil RUPSLB CBRE pada 16 Desember dan kelancaran pembayaran MTN NIRO pada 21 Desember."
+   "judul": "WIKA Tambah Gagal Bayar di Tengah Tenggat Desember",
+   "isi": "RUPO dan RUPSU pemegang obligasi serta sukuk WIKA kembali diundur, kali ini ke 21 dan 22 Desember 2026, hanya sehari setelah edisi kemarin mencatat Desember sebagai bulan uji napas keuangan emiten kecil seperti CBRE dan NIRO. Yang berubah bukan sekadar jadwal, agenda RUPSU kali ini bertambah dengan kelalaian bagi hasil ke-21 Seri C, menyusul kelalaian ke-20 dan Dana Sukuk Seri B yang sudah tercatat sebelumnya. Penambahan pos gagal bayar ini menunjukkan tekanan arus kas WIKA berlanjut, bukan sekadar soal administrasi jadwal rapat. Hal konkret yang akan menentukan arah selanjutnya adalah hasil RUPSU 21 Desember, apakah pemegang sukuk menyepakati restrukturisasi atau perpanjangan waktu bayar."
   },
   {
-   "judul": "Bursa Pelototi Volatilitas MRAT dan EKAD",
-   "isi": "Dalam rentang beberapa hari yang berdekatan, BEI meminta penjelasan dari MRAT dan EKAD soal lonjakan volatilitas transaksi saham masing-masing, dan surat balasan 9 Desember 2026 untuk EKAD maupun MRAT berisi jawaban yang sama, tidak ada informasi material tersembunyi atau rencana aksi korporasi yang memicu pergerakan harga. Pola ini mengarah jelas ke satu kesimpulan, lonjakan harga di dua saham lapis dua ini berasal dari aktivitas transaksi pasar, bukan perubahan fundamental yang sedang disembunyikan perusahaan. Hal konkret yang akan menguatkan atau mematahkan pembacaan ini adalah apakah BEI menindaklanjuti dengan notasi khusus atau Unusual Market Activity jika volatilitas berlanjut setelah bantahan resmi ini."
+   "judul": "Penjualan Mobil Nyaris Capai Target, SPKLU Tertinggal",
+   "isi": "Penjualan mobil nasional naik 4,3 persen pada November, menyisakan kebutuhan sekitar 5.261 unit secara retail untuk menyentuh target GAIKINDO 850.000 unit sepanjang 2026, target yang kemungkinan besar tercapai hanya dengan penjualan Desember senilai rata-rata bulanan tahun ini yang sudah di atas 76.000 unit. Di sisi lain, data WRI Indonesia menunjukkan rasio SPKLU terhadap mobil listrik masih satu berbanding 43, jauh dari target pemerintah satu berbanding 17. Pertumbuhan pasar kendaraan secara total tampak akan mencapai target tahunannya, sementara transisi ke kendaraan listrik tertahan oleh infrastruktur pengisian yang belum mengejar target rasio. Yang akan menguatkan atau mematahkan pembacaan ini adalah data penambahan jumlah SPKLU dan penjualan mobil listrik pada akhir tahun."
+  },
+  {
+   "judul": "Klaim Sentimen Positif Belum Terbukti di Data Pasar",
+   "isi": "Kemendag mencatat business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November, namun baru US$77,46 juta, sekitar seperlima, yang sudah berbentuk pesanan pembelian nyata, sisanya masih berupa nota kesepahaman. Pada hari yang sama, analis pasar modal menilai terpilihnya Wapres baru lewat aklamasi MPR bisa meredakan ketidakpastian politik dan memicu aksi beli saham, tetapi data hari ini justru mencatat IHSG turun 2,22 persen ke 5.194,49 dan rupiah melemah 0,38 persen ke Rp18.295 per dolar AS. Ada dua kemungkinan arah dari sini. Yang lebih mungkin menurut data yang ada sekarang adalah pasar belum sepenuhnya mencerna faktor politik ini, sehingga pelemahan hari ini masih dipengaruhi faktor lain, dan efek sentimen baru terlihat setelah proses pelantikan berjalan penuh. Kemungkinan lain adalah ketidakpastian politik ternyata bukan penentu utama arah pasar, sehingga klaim sentimen positif tidak banyak terbukti. Pembedanya adalah apakah IHSG dan rupiah berbalik menguat begitu proses pelantikan selesai, dan ini akan ketahuan dari penutupan IHSG di beberapa hari perdagangan pekan depan, 15 sampai 19 Desember."
   }
  ],
- "penutup": "Dalam sepekan ke depan, yang paling menentukan adalah hasil RUPSLB CBRE pada 16 Desember dan jatuh tempo MTN NIRO pada 21 Desember, dua titik yang akan memperlihatkan apakah tekanan modal di emiten kecil mulai teratasi atau makin melebar.",
- "jumlahBahan": 8,
+ "penutup": "Yang paling menentukan besok adalah apakah pelemahan IHSG dan rupiah hari ini berlanjut atau berbalik begitu proses pelantikan Wapres baru rampung, serta apakah RUPSU WIKA pekan depan menghasilkan kesepakatan atas tunggakan bagi hasil yang terus bertambah.",
+ "jumlahBahan": 11,
  "bahanSlug": [
-  "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
-  "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
-  "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
-  "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
-  "cpin-dematerialisasi-saham-lapor-sks-ke-bae-hingga-2030",
-  "volatilitas-saham-ekad-tak-ada-info-material-baru",
-  "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
-  "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027"
+  "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
+  "business-matching-kemendag-capai-us-364-72-juta-hingga-november",
+  "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
+  "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
+  "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
+  "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
+  "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
+  "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
+  "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
+  "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
+  "amran-jadi-wapres-analis-nilai-beri-sentimen-positif"
  ],
- "dibuat": "2026-12-11T07:14:26.327Z"
+ "dibuat": "2026-12-12T07:18:48.969Z"
 };

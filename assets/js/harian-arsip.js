@@ -2,6 +2,42 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-12",
+  "tanggalLabel": "Sabtu, 12 Desember 2026",
+  "judul": "WIKA Tambah Gagal Bayar, Sentimen Pasar Belum Terbukti",
+  "ringkas": "Tenggat Desember kembali menekan WIKA setelah satu lagi kewajiban bagi hasil sukuk gagal dibayar, sementara penjualan mobil nasional hampir menyentuh target tahunan dan klaim sentimen positif pasar belum tercermin di data IHSG maupun rupiah hari ini.",
+  "benang": [
+   {
+    "judul": "WIKA Tambah Gagal Bayar di Tengah Tenggat Desember",
+    "isi": "RUPO dan RUPSU pemegang obligasi serta sukuk WIKA kembali diundur, kali ini ke 21 dan 22 Desember 2026, hanya sehari setelah edisi kemarin mencatat Desember sebagai bulan uji napas keuangan emiten kecil seperti CBRE dan NIRO. Yang berubah bukan sekadar jadwal, agenda RUPSU kali ini bertambah dengan kelalaian bagi hasil ke-21 Seri C, menyusul kelalaian ke-20 dan Dana Sukuk Seri B yang sudah tercatat sebelumnya. Penambahan pos gagal bayar ini menunjukkan tekanan arus kas WIKA berlanjut, bukan sekadar soal administrasi jadwal rapat. Hal konkret yang akan menentukan arah selanjutnya adalah hasil RUPSU 21 Desember, apakah pemegang sukuk menyepakati restrukturisasi atau perpanjangan waktu bayar."
+   },
+   {
+    "judul": "Penjualan Mobil Nyaris Capai Target, SPKLU Tertinggal",
+    "isi": "Penjualan mobil nasional naik 4,3 persen pada November, menyisakan kebutuhan sekitar 5.261 unit secara retail untuk menyentuh target GAIKINDO 850.000 unit sepanjang 2026, target yang kemungkinan besar tercapai hanya dengan penjualan Desember senilai rata-rata bulanan tahun ini yang sudah di atas 76.000 unit. Di sisi lain, data WRI Indonesia menunjukkan rasio SPKLU terhadap mobil listrik masih satu berbanding 43, jauh dari target pemerintah satu berbanding 17. Pertumbuhan pasar kendaraan secara total tampak akan mencapai target tahunannya, sementara transisi ke kendaraan listrik tertahan oleh infrastruktur pengisian yang belum mengejar target rasio. Yang akan menguatkan atau mematahkan pembacaan ini adalah data penambahan jumlah SPKLU dan penjualan mobil listrik pada akhir tahun."
+   },
+   {
+    "judul": "Klaim Sentimen Positif Belum Terbukti di Data Pasar",
+    "isi": "Kemendag mencatat business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November, namun baru US$77,46 juta, sekitar seperlima, yang sudah berbentuk pesanan pembelian nyata, sisanya masih berupa nota kesepahaman. Pada hari yang sama, analis pasar modal menilai terpilihnya Wapres baru lewat aklamasi MPR bisa meredakan ketidakpastian politik dan memicu aksi beli saham, tetapi data hari ini justru mencatat IHSG turun 2,22 persen ke 5.194,49 dan rupiah melemah 0,38 persen ke Rp18.295 per dolar AS. Ada dua kemungkinan arah dari sini. Yang lebih mungkin menurut data yang ada sekarang adalah pasar belum sepenuhnya mencerna faktor politik ini, sehingga pelemahan hari ini masih dipengaruhi faktor lain, dan efek sentimen baru terlihat setelah proses pelantikan berjalan penuh. Kemungkinan lain adalah ketidakpastian politik ternyata bukan penentu utama arah pasar, sehingga klaim sentimen positif tidak banyak terbukti. Pembedanya adalah apakah IHSG dan rupiah berbalik menguat begitu proses pelantikan selesai, dan ini akan ketahuan dari penutupan IHSG di beberapa hari perdagangan pekan depan, 15 sampai 19 Desember."
+   }
+  ],
+  "penutup": "Yang paling menentukan besok adalah apakah pelemahan IHSG dan rupiah hari ini berlanjut atau berbalik begitu proses pelantikan Wapres baru rampung, serta apakah RUPSU WIKA pekan depan menghasilkan kesepakatan atas tunggakan bagi hasil yang terus bertambah.",
+  "jumlahBahan": 11,
+  "bahanSlug": [
+   "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
+   "business-matching-kemendag-capai-us-364-72-juta-hingga-november",
+   "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
+   "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
+   "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
+   "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
+   "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
+   "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
+   "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
+   "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
+   "amran-jadi-wapres-analis-nilai-beri-sentimen-positif"
+  ],
+  "dibuat": "2026-12-12T07:18:48.969Z"
+ },
+ {
   "tanggal": "2026-12-11",
   "tanggalLabel": "Jumat, 11 Desember 2026",
   "judul": "Tenggat Desember Uji Napas Keuangan Emiten Kecil",
@@ -2372,111 +2408,5 @@ var HARIAN_ARSIP = [
    "esdm-periksa-kebun-sawit-diduga-nyambi-tambang"
   ],
   "dibuat": "2026-10-27T19:33:01.482Z"
- },
- {
-  "tanggal": "2026-10-26",
-  "tanggalLabel": "Senin, 26 Oktober 2026",
-  "judul": "Negara Perkuat Kendali Energi, Korporasi Pilih Jalur Utang",
-  "ringkas": "Tiga langkah ESDM dalam satu hari menunjukkan negara mengambil kendali lebih langsung atas rantai pasok energi, sementara laporan kuartal ketiga sejumlah emiten lintas sektor memperlihatkan ekspansi yang makin ditopang utang baru ketimbang kas internal.",
-  "benang": [
-   {
-    "judul": "Negara Perketat Kendali Rantai Energi",
-    "isi": "Dalam satu hari, ESDM mengambil tiga langkah yang searah: memeriksa kebun sawit yang diduga merangkap usaha tambang tanpa izin tambahan, termasuk yang melibatkan perusahaan asing, memangkas ekspor gas pipa sekitar 8 persen (31 dari 409,55 unit volume harian) demi mengamankan pasokan PLN, dan lewat Perpres 107/2026 mengalihkan pengadaan minyak mentah, BBM, serta LPG dari tender terbuka antarbadan usaha menjadi kerja sama langsung antarpemerintah lewat badan layanan umum yang ditugaskan negara, dengan Pertamina dan Patra Niaga sebagai pihak yang paling terdampak. Ketiganya menuju arah yang sama, yaitu negara mengambil kendali lebih langsung atas siapa boleh mengelola dan siapa boleh membeli sumber energi strategis, menggeser mekanisme tender dan pasar terbuka ke penugasan serta negosiasi langsung. Yang akan menguatkan arah ini adalah seberapa cepat badan layanan umum hasil Perpres 107/2026 benar-benar mulai beroperasi menggantikan tender Pertamina dalam beberapa bulan mendatang."
-   },
-   {
-    "judul": "Ekspansi Kuartal Ini Banyak Dibayar Utang",
-    "isi": "Sejumlah emiten lintas sektor melaporkan kinerja sembilan bulan 2026 dengan pola yang sama, yaitu tumbuh atau berekspansi tapi dengan utang yang naik lebih cepat dari sebelumnya. Liabilitas MAPI naik 23,8 persen dan MAPA naik 65 persen, keduanya terutama karena utang pembelian saham untuk akuisisi Sports Direct Malaysia, sementara UNTR berbalik dari posisi kas bersih menjadi utang bersih setelah akuisisi tambang emas dan buyback saham, sejalan dengan laba bersihnya yang turun 61 persen. BBLD menambah fasilitas Rp500 miliar sehingga total utangnya mencapai 152,73 persen ekuitas, dan BLOG mencatat laba naik 10,9 persen tapi utang bank melonjak 20,5 persen sementara kasnya susut hampir separuh menjadi Rp91,2 miliar. Arahnya cukup jelas, pembiayaan ekspansi dan akuisisi tahun ini lebih banyak ditopang utang baru ketimbang kas internal. Yang akan menunjukkan apakah pola ini berlanjut atau mulai mereda adalah rasio utang terhadap ekuitas di laporan keuangan tahunan 2026 masing-masing perusahaan yang terbit awal tahun depan."
-   },
-   {
-    "judul": "Buyback Darurat Mereda Jadi Rutinitas Kecil",
-    "isi": "Edisi Jumat lalu menyoroti perluasan buyback darurat ke emiten besar. Hari ini tiga perusahaan kembali mengumumkan buyback, tapi dengan skala jauh lebih kecil dan ditegaskan tidak mengubah fundamental: BRIS mengajukan buyback maksimal Rp500 miliar atau sekitar 1 persen ekuitas, BBNI merampungkan realisasi buyback hanya 22,95 juta saham dari pagu maksimal Rp627 miliar, dan PSKT menyiapkan buyback Rp5 miliar yang diperkirakan hanya menyerap kurang dari 0,3 persen saham beredar. Arahnya mengarah ke pelonggaran, dari sinyal darurat di tengah gejolak pasar menjadi langkah administratif rutin dengan nilai kecil. Yang akan mengonfirmasi arah ini adalah apakah ada emiten besar baru yang mengajukan buyback skala besar dalam sepekan mendatang, atau justru berhenti di tiga nama kecil ini."
-   }
-  ],
-  "penutup": "Yang paling menentukan arah besok adalah bagaimana badan layanan umum hasil Perpres 107/2026 mulai bekerja menggantikan tender Pertamina, di tengah IHSG yang melemah 1,22 persen hari ini ke 5.373,09 dan rupiah yang melemah ke Rp18.110 per dolar AS.",
-  "jumlahBahan": 81,
-  "bahanSlug": [
-   "esdm-selidiki-kebun-sawit-yang-diduga-rangkap-usaha-tambang",
-   "ekspor-gas-pipa-dipotong-8-diprioritaskan-untuk-pln",
-   "program-mbg-serap-100-ribu-pekerja-di-bogor",
-   "viva-panggil-rups-konversi-utang-rp1-72-t-jadi-saham-17-nov",
-   "oppm-tawarkan-obligasi-rp3-33-triliun-tahap-vi-dan-us-25-juta",
-   "andi-aps-lepas-seluruh-699-97-juta-saham-hak-suara-ke-0",
-   "mmix-mengky-mangarek-tambah-saham-ke-6-02",
-   "andi-cep-lepas-2-38-miliar-saham-hak-suara-ke-24-22",
-   "andi-pjs-jadi-pengendali-baru-lewat-akuisisi-33-saham-pengendali",
-   "swid-tarik-pinjaman-rp70-miliar-dari-bank-raya-untuk-hotel-alana",
-   "andi-pjs-beli-3-08-miliar-saham-rp30-lembar-pengendali",
-   "bach-naikkan-fasilitas-pinjaman-ke-rp350-miliar-dari-smbc",
-   "pegadaian-gelar-undian-badai-emas-2026-lewat-aplikasi-tring",
-   "materi-public-expose-lapd-ungkap-ekuitas-negatif-rp2-65-m",
-   "smii-koreksi-laporan-keuangan-laba-semester-i-naik-16",
-   "bmri-laba-bank-mandiri-melonjak-20-7-ke-rp45-5-triliun",
-   "mhki-jelaskan-volatilitas-transaksi-klaim-tak-ada-info-baru",
-   "mapa-laba-bersih-9m2026-naik-25-5-ke-rp1-4-triliun",
-   "mapi-laba-bersih-9m2026-naik-25-1-jadi-rp2-1-t",
-   "pnmp-lunasi-sukuk-rp800-miliar-delisting-bei-27-oktober",
-   "laba-chek-turun-43-di-kuartal-iii-meski-pendapatan-naik",
-   "djp-rombak-aturan-pembayaran-pajak-sanksi-bisa-hapus-100",
-   "pgjo-dirikan-anak-usaha-baru-di-bisnis-logistik",
-   "bris-rencanakan-buyback-saham-rp500-miliar",
-   "alii-jelaskan-volatilitas-afiliasi-rathod-beli-12-6-juta-saham",
-   "mapi-liabilitas-naik-23-8-usai-akuisisi-sports-direct-malaysia",
-   "bbld-tambah-fasilitas-kredit-rp500-miliar-dari-bank-danamon",
-   "bmri-jawab-lagi-permintaan-bursa-soal-kredit-jhonlin",
-   "mapa-liabilitas-naik-65-usai-akuisisi-sports-direct",
-   "blog-laba-naik-10-9-utang-bank-melonjak-20-5",
-   "toba-pastikan-tak-ada-info-material-di-balik-volatilitas-saham",
-   "mapb-catat-rugi-bersih-rp157-5-miliar-per-september-2026",
-   "pjhb-w-bei-ingatkan-jadwal-delisting-waran-per-5-november",
-   "untr-laba-bersih-turun-61-jadi-rp4-47-triliun-di-9m-2026",
-   "smar-gelar-rupslb-17-november-rombak-komisaris",
-   "city-gelar-public-expose-9-november-laba-naik-50",
-   "tguk-keluar-dari-papan-pemantauan-khusus-bei-per-27-oktober",
-   "bnga-jelaskan-volatilitas-saham-pengendali-belum-ambil-keputusan",
-   "oils-laba-kuartal-iii-naik-4-kali-lipat-utang-ikut-membengkak",
-   "bmas-free-float-tak-capai-15-kvf-siap-beli-sisa-saham-rp350",
-   "trio-direktur-matthew-paul-richards-mundur",
-   "perpres-baru-rombak-mekanisme-impor-minyak-dan-lpg-ri",
-   "ssia-buka-periode-pelaksanaan-mesop-opsi-82-3-juta-saham",
-   "ptro-dua-anak-usaha-jual-beli-kapal-senilai-rp5-46-miliar",
-   "mmix-pukul-rata-kanan-tambah-saham-ke-4-33",
-   "elit-pendapatan-turun-25-laba-bersih-tetap-stabil",
-   "sstm-cetak-laba-bersih-naik-tapi-rugi-usaha-inti-berlanjut",
-   "hdit-pendapatan-ambruk-98-rugi-bersih-rp17-m",
-   "ppro-lengkapi-direksi-rombak-jabatan-lewat-rupslb",
-   "pdpp-gelar-rupslb-2-desember-batas-usul-agenda-2-november",
-   "ikpm-cetak-laba-rp3-74-miliar-keluar-dari-rugi-kuartal-iii-2026",
-   "gema-panggil-rupslb-agendakan-perubahan-komisaris",
-   "mbss-teken-kontrak-angkutan-material-5-tahun-dengan-gel",
-   "bbni-rampungkan-buyback-22-95-juta-saham-periode-juli-oktober",
-   "laba-bles-melonjak-484-di-kuartal-iii-2026",
-   "bina-berhentikan-kepala-audit-internal-tunjuk-pjs-baru",
-   "ahap-aca-lepas-582-juta-saham-untuk-perkuat-free-float",
-   "rise-catat-laba-bersih-melonjak-167-persen-di-kuartal-iii-2026",
-   "acst-rugi-rp263-6-miliar-ekuitas-negatif-makin-dalam",
-   "bren-rampungkan-retrofit-unit-3-darajat-ke-935-55-mw",
-   "mdla-direksi-tambah-1-500-saham-senilai-rp282-ribu",
-   "pjhb-cetak-laba-rp8-6-miliar-saham-beredar-naik-33",
-   "laba-bles-melonjak-hampir-6-kali-lipat-di-kuartal-iii-2026",
-   "kaii-angkat-adityo-haryo-bimo-jadi-komisaris-baru",
-   "mbss-andy-wibowo-beli-8-47-juta-saham-senilai-rp24-6-m",
-   "pskt-siapkan-buyback-saham-rp5-miliar-hingga-januari-2027",
-   "avia-jadwalkan-rupslb-pada-2-desember-2026",
-   "raam-tegaskan-rencana-rights-issue-belum-dibatalkan",
-   "arko-direksi-tambah-saham-beli-rp1-48-miliar-di-pasar",
-   "hatm-laba-bersih-turun-9-8-di-kuartal-iii-2026",
-   "arko-komisaris-tambah-saham-beli-rp419-juta-di-pasar",
-   "akpi-henry-liem-jual-200-000-saham-lagi",
-   "smma-panggil-rupslb-17-november-agenda-rombak-direksi",
-   "dewi-sujito-ngatiman-jual-saham-hak-suara-turun-ke-7-70",
-   "bank-laba-bank-aladin-syariah-anjlok-63-di-kuartal-iii",
-   "pidl-rampungkan-obligasi-dan-sukuk-rp2-28-triliun",
-   "ammn-panggil-rupslb-rombak-komisaris-17-november",
-   "bumi-akuisisi-100-saham-mount-margaret-senilai-us-22-juta",
-   "bq-sesuaikan-waran-sidobqcz6a-usai-sido-bagi-dividen-rp10-saham",
-   "unsp-batalkan-rupslb-yang-dijadwalkan-20-november",
-   "adhi-perjanjian-restrukturisasi-utang-mra-resmi-efektif"
-  ],
-  "dibuat": "2026-10-26T20:04:25.473Z"
  }
 ];

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "H3eBDkhTURU",
+  "title": "Ekspor Ikan Hias dari Desa di Bogor Menargetkan Tiga Negara",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Menteri Perdagangan Budi Santoso melepas ekspor ikan hias dari Desa Jampang, Kabupaten Bogor, senilai US$524 ribu atau setara Rp9,64 miliar, dengan tujuan antara lain Mesir dan Pakistan.",
+  "takeaway": "Menunjukkan potensi ekspor produk UMKM berbasis desa sebagai sumber devisa baru di luar komoditas utama."
+ },
+ {
   "id": "Mk_yXMNLOpI",
   "title": "BPJS Kesehatan Gandeng tvOne dan JIEP Lindungi Pekerja",
   "category": "Ketenagakerjaan",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Garis Batas",
   "summary": "Proyek pengolahan sampah menjadi energi listrik di Bantargebang, Bekasi, ditargetkan mengolah 2.000 ton sampah per hari dan menghasilkan listrik hingga 40 megawatt dengan nilai investasi sekitar Rp3 triliun.",
   "takeaway": "Proyek ini layak diikuti sebagai contoh investasi energi berskala besar yang sekaligus menjawab masalah pengelolaan sampah di kawasan perkotaan."
- },
- {
-  "id": "Uq0HGL3LRKE",
-  "title": "Harga Kedelai Melonjak, Perajin Tahu Kulon Progo Tertekan",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "Kenaikan tajam harga kedelai sebagai bahan baku utama membuat usaha tahu skala kecil di Kulon Progo mengalami tekanan biaya produksi yang cukup berat.",
-  "takeaway": "Lonjakan harga komoditas kedelai penting diikuti karena berdampak langsung pada kelangsungan usaha mikro dan kecil berbasis pangan."
  }
 ];

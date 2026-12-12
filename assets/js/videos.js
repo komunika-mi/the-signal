@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "H3eBDkhTURU",
+  "title": "Ekspor Ikan Hias dari Desa di Bogor Menargetkan Tiga Negara",
+  "category": "Bisnis",
+  "program": "Kabar Pagi",
+  "summary": "Menteri Perdagangan Budi Santoso melepas ekspor ikan hias dari Desa Jampang, Kabupaten Bogor, senilai US$524 ribu atau setara Rp9,64 miliar, dengan tujuan antara lain Mesir dan Pakistan.",
+  "takeaway": "Menunjukkan potensi ekspor produk UMKM berbasis desa sebagai sumber devisa baru di luar komoditas utama.",
+  "terbit": "2026-12-12T01:59:34+00:00"
+ },
+ {
   "id": "Mk_yXMNLOpI",
   "title": "BPJS Kesehatan Gandeng tvOne dan JIEP Lindungi Pekerja",
   "category": "Ketenagakerjaan",

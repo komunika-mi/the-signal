@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
+  "category": "Perbankan",
+  "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",
+  "deck": "Menjelang usia ke-131 tahun, BRI menegaskan strategi memperluas layanan lewat BRImo, agen BRILink, dan Teras Kapal hingga wilayah perbatasan negara.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri.jpg",
+  "imageV": "mxkdjxtc",
+  "tags": [
+   "BRI",
+   "BRImo",
+   "BRILink",
+   "Perbankan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483347-selama-131-tahun-hadir-bri-kian-dekat-dengan-rakyat"
+ },
+ {
   "slug": "penjualan-mobil-ri-naik-lagi-di-november-2026",
   "category": "Industri",
   "title": "Penjualan Mobil RI [Naik] Lagi di November 2026",
@@ -6492,22 +6509,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TIFA_E001_17aff815-1523-43c6-aad9-c7cf5128eb87-20261204103053.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-ggrp-jadwal-rapat-12-januari-2027-pendaftaran-18-des",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB GGRP: [Jadwal] Rapat 12 Januari 2027, Pendaftaran 18 Des",
-  "deck": "GGRP menjadwalkan RUPSLB pada 12 Januari 2027. Pendaftaran pemegang saham ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GGRP",
-   "RUPSLB",
-   "Gunung Raja Paksi",
-   "KSEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GGRP_E001_d0a6dbd9-0cca-4e30-b8c7-209b18bb14b7-20261204102114.pdf",
   "sourceLabel": "IDX"
  }
 ];

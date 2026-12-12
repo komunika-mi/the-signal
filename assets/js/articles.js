@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
+  "category": "Perbankan",
+  "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",
+  "deck": "Menjelang usia ke-131 tahun, BRI menegaskan strategi memperluas layanan lewat BRImo, agen BRILink, dan Teras Kapal hingga wilayah perbatasan negara.",
+  "image": "assets/img/bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T17:39:15+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483347-selama-131-tahun-hadir-bri-kian-dekat-dengan-rakyat",
+  "tags": [
+   "BRI",
+   "BRImo",
+   "BRILink",
+   "Perbankan"
+  ],
+  "body": [
+   "Menjelang hari ulang tahunnya yang ke-131, BRI kembali menegaskan komitmennya untuk memperluas jangkauan layanan perbankan hingga ke wilayah yang sulit dijangkau. Bagi perseroan, luasnya wilayah Indonesia dan jarak antar pulau tidak boleh jadi alasan warga di pelosok kesulitan mengakses layanan keuangan. Strategi ini penting karena menyangkut akses perbankan bagi pedagang kecil, nelayan, dan masyarakat di kawasan terpencil yang selama ini sering tertinggal dari layanan bank konvensional.",
+   "Direktur Operations BRI Hakim Putratama menyampaikan bahwa sepanjang 131 tahun berdiri, BRI tumbuh mengikuti kebutuhan masyarakat yang terus berubah. Ia menekankan bahwa kemajuan layanan perbankan tidak hanya diukur dari kecanggihan teknologi, tetapi juga dari seberapa luas manfaatnya dirasakan masyarakat di berbagai daerah. Pernyataan ini disampaikan dalam keterangan resmi perseroan pada Sabtu (12/12/2026).",
+   "Untuk mewujudkan komitmen tersebut, BRI mengandalkan kombinasi jaringan kantor fisik dengan layanan digital seperti aplikasi BRImo, agen BRILink yang tersebar di warung dan toko warga, serta Teras Kapal yang melayani wilayah kepulauan lewat kapal. Jangkauan ini juga mencakup kawasan perbatasan negara, dengan 20 unit kerja BRI yang tersebar di garis depan Indonesia, terdiri dari 14 unit di perbatasan Indonesia dengan Timor Leste, satu unit di perbatasan Indonesia dengan Papua Nugini, dan lima unit di perbatasan Indonesia dengan Malaysia."
+  ],
+  "fotoAdegan": "A small boat-based bank service point moored near a remote coastal village, worker assisting a villager, calm morning sea",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/12/6b1d22a020fde-bri-hadir-untuk-masyarakat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Rilis ini sebenarnya tidak memuat kebijakan atau produk baru, melainkan BRI menegaskan ulang strategi lama lewat kombinasi kantor fisik, aplikasi BRImo di ponsel, agen BRILink yang jadi perwakilan bank di warung warga, dan Teras Kapal, layanan perbankan keliling berbasis kapal untuk wilayah kepulauan. Angka konkret yang disebutkan hanya soal 20 unit kerja di perbatasan negara, yakni 14 di perbatasan dengan Timor Leste, satu di perbatasan dengan Papua Nugini, dan lima di perbatasan dengan Malaysia. Pihak yang paling kena dampak langsung adalah masyarakat di wilayah terpencil dan perbatasan, termasuk pedagang kecil dan nelayan yang disebut rilis ini sebagai sasaran layanan. Yang masih kurang untuk membaca ke mana arah strategi ini adalah data pertumbuhan, misalnya berapa tambahan jumlah agen BRILink atau unit Teras Kapal dari tahun ke tahun, serta rencana ekspansi konkret yang belum disinggung dalam rilis ulang tahun ini. Laporan keuangan BRI pada kuartal berikutnya bisa jadi penanda apakah perluasan jaringan ini benar-benar menambah jumlah nasabah baru di luar kota besar.",
+  "imageV": "mxkdjxtc"
+ },
+ {
   "slug": "penjualan-mobil-ri-naik-lagi-di-november-2026",
   "category": "Industri",
   "title": "Penjualan Mobil RI [Naik] Lagi di November 2026",

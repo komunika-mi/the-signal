@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IDgxNb-55lk",
+  "title": "Koperasi Merah Putih Giwangan Jadi Proyek Percontohan",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Pemerintah Kota Yogyakarta menjadikan Koperasi Kelurahan Merah Putih Giwangan sebagai proyek percontohan pengembangan koperasi di tingkat kelurahan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut model penguatan koperasi dan UMKM berbasis kelurahan yang bisa direplikasi daerah lain."
+ },
+ {
   "id": "B3dvHfUMjoE",
   "title": "Senat AS Sepakati Anggaran Sementara, Cegah Penutupan Pemerintah",
   "category": "Global",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Presiden Prabowo Subianto memimpin rapat terbatas di sela New Era Forum Bali untuk membahas percepatan proyek pembangkit sampah jadi listrik di berbagai wilayah.",
   "takeaway": "Akselerasi proyek PSEL berpotensi membuka peluang investasi infrastruktur energi berbasis limbah."
- },
- {
-  "id": "APcQIBz2d0E",
-  "title": "Indonesia Susul China Kelola Sampah Jadi Energi",
-  "category": "Energi",
-  "program": "Kabar Petang",
-  "summary": "Pemerintah melalui Kementerian Koordinator Bidang Pangan mengembangkan teknologi pengolahan sampah menjadi energi untuk mengurangi penumpukan di tempat pembuangan akhir, mengikuti langkah yang telah diterapkan China.",
-  "takeaway": "Teknologi pengolahan sampah jadi energi berpotensi membuka sumber energi baru sekaligus menekan biaya pengelolaan limbah perkotaan."
  }
 ];

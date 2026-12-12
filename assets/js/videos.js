@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "IDgxNb-55lk",
+  "title": "Koperasi Merah Putih Giwangan Jadi Proyek Percontohan",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Pemerintah Kota Yogyakarta menjadikan Koperasi Kelurahan Merah Putih Giwangan sebagai proyek percontohan pengembangan koperasi di tingkat kelurahan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut model penguatan koperasi dan UMKM berbasis kelurahan yang bisa direplikasi daerah lain.",
+  "terbit": "2026-12-12T15:00:28+00:00"
+ },
+ {
   "id": "B3dvHfUMjoE",
   "title": "Senat AS Sepakati Anggaran Sementara, Cegah Penutupan Pemerintah",
   "category": "Global",

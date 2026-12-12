@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
+  "category": "Bisnis",
+  "title": "GENPRO Kumpulkan 500 Pengusaha Bahas [Daya Beli]",
+  "deck": "Sekitar 500 pengusaha dari berbagai daerah berkumpul di Yogyakarta membahas cara bertahan di tengah naiknya biaya produksi dan lemahnya daya beli, menjelang ekspansi organisasi 2027.",
+  "image": "assets/img/genpro-kumpulkan-500-pengusaha-bahas-daya-beli.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T23:25:54+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483400-sekitar-500-pengusaha-hadiri-genpro-presidential-summit-2026",
+  "tags": [
+   "GENPRO",
+   "UMKM",
+   "daya beli",
+   "Yogyakarta"
+  ],
+  "body": [
+   "Komunitas pengusaha Global Entrepreneur Professional (GENPRO) menggelar GENPRO Presidential Summit (GPS) 2026 di Prima SR Convention & Hotel, Yogyakarta, pada 11-12 Desember 2026. Acara ini dihadiri sekitar 500 pelaku usaha dan pengurus dari berbagai daerah di Indonesia, dan dijadikan forum konsolidasi nasional sebelum organisasi memasuki fase ekspansi pada 2027. Selain evaluasi perjalanan organisasi setahun terakhir, forum ini kembali menegaskan posisi bisnis sebagai alat untuk menekan kemiskinan dan mendorong kesejahteraan.",
+   "Presiden GENPRO Nuri Ardiansyah menyoroti perlunya pelaku usaha lebih adaptif menghadapi kenaikan biaya produksi dan tekanan daya beli masyarakat saat ini. 'Ekonomi boleh turun, tetapi bisnis harus tetap naik,' ujarnya, mendorong anggota GENPRO untuk terus mencari solusi agar usahanya tetap bertumbuh di tengah kondisi yang menekan. Arah pembinaan organisasi digarap lewat delapan aspek sekaligus, mulai dari spiritualitas, kewirausahaan, kepemimpinan, kesehatan, keselarasan visi keluarga, bakti kepada orang tua, tata kelola bisnis, hingga kontribusi sosial.",
+   "Pendampingan usaha dijalankan lewat GENPRO Mastermind Class, tempat anggota mendapat bimbingan sesuai tahap pertumbuhan bisnisnya masing-masing, termasuk pembelajaran manajemen dan diskusi antarpelaku usaha. Pengusaha yang sudah lebih mapan didorong mendampingi generasi pengusaha berikutnya. GPS 2026 juga menghadirkan sejumlah pembicara dari berbagai sektor, yaitu Ust. Abu Syauqi, Ust. Salim A. Fillah, Nuri Ardiansyah, CEO Astana Group Ghofar Rozaq Nazila, CEO Syaamil Group H. Riza Zacharias, CEO PT Herbatech Innopharma Industry Azif Yunan Hashinudin, serta Founder & CEO Alif's Bakery & Cookies Wiji Asih Setiawati, yang berbagi pengalaman soal bisnis berbasis nilai, strategi perusahaan, dan pola pikir wirausaha.",
+   "Rangkaian acara dilengkapi dengan GENPRO Rewind 2026 sebagai kilas balik perjalanan organisasi, serta Wisuda Intensive Business Class (IBC) Nasional 1.0 bagi anggota yang menyelesaikan program pembinaan."
+  ],
+  "fotoAdegan": "Rows of business professionals seated at round tables inside a large conference hall, soft morning light, traditional Javanese architectural details visible",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/12/6b1d74c86e45f-genpro-presidential-summit-gps-2026-di-prima-sr-convention-hotel-yogyakarta-pada-11-12-desember-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari acara ini adalah GENPRO resmi menyatakan masuk fase ekspansi pada 2027 dan merapikan pembinaan anggotanya jadi delapan aspek sekaligus, dari urusan bisnis sampai keluarga dan sosial. Yang kena dampaknya jelas anggota GENPRO sendiri, yaitu pelaku usaha lintas daerah yang sedang menghadapi biaya produksi naik sementara daya beli masyarakat, alias kemampuan orang buat belanja, sedang melemah. Tapi berita ini tidak menyebut berapa besar kenaikan biaya produksi atau seberapa dalam daya beli turun, dan juga tidak merinci apa target konkret ekspansi 2027 itu, misalnya jumlah anggota baru atau daerah yang disasar. Tanpa angka-angka itu, belum bisa dibaca apakah forum ini akan benar mengubah strategi bisnis anggotanya atau sekadar jadi ajang motivasi tahunan. Yang perlu ditunggu adalah rincian program ekspansi 2027 itu kalau nanti diumumkan GENPRO.",
+  "imageV": "mxkoaevb"
+ },
+ {
+  "slug": "pertamina-bagikan-50-motor-ke-driver-ojol-loyal",
+  "category": "Energi",
+  "title": "Pertamina Bagikan [50] Motor ke Driver Ojol Loyal",
+  "deck": "Lewat program BOOM periode ketiga, Pertamina mengundi 50 motor dan 20 beasiswa untuk mitra ojek online pengguna MyPertamina, total 100 motor sejak Februari 2026.",
+  "image": "assets/img/pertamina-bagikan-50-motor-ke-driver-ojol-loyal.jpg",
+  "date": "12 Desember 2026",
+  "isoDate": "2026-12-12T23:03:34+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483391-total-100-motor-dibagi-pertamina-untuk-mitra-ojol-lewat-program-boom",
+  "tags": [
+   "Pertamina",
+   "ojek online",
+   "MyPertamina",
+   "BUMN"
+  ],
+  "body": [
+   "PT Pertamina Patra Niaga menggelar pengundian hadiah bagi pengemudi ojek online yang rutin bertransaksi lewat aplikasi MyPertamina. Dalam acara di Jakarta pada Jumat (11/12), perusahaan mengundi 50 unit sepeda motor, terdiri dari Yamaha NMAX 155 dan Honda PCX 160, untuk mitra pengemudi yang bertransaksi sepanjang Agustus hingga Oktober 2026. Program bernama Berkah Ojek Online MyPertamina atau BOOM ini disebut sebagai bentuk penghargaan perusahaan kepada pengemudi ojol yang memakai produk Pertamina seperti Pertamax Turbo, Pertamax Green 95, Pertamax, dan pelumas Enduro.",
+   "Direktur Pemasaran Ritel Pertamina Patra Niaga, Eko Ricky Susanto, menyebut pengemudi ojol sebagai mitra karena keseharian mereka bergantung pada produk bahan bakar dan pelumas Pertamina. Pada periode ketiga ini, tercatat 3.695 peserta yang mengumpulkan total 249.887 kupon valid untuk diundi. Selain motor, Pertamina juga menyiapkan 20 paket beasiswa pendidikan bagi mitra ojol dengan jumlah kupon terbanyak sepanjang 2026 yang belum pernah menang di periode-periode sebelumnya.",
+   "Program BOOM sendiri sudah berjalan sejak 1 Februari 2026, dan hingga periode ketiga ini total sudah mendistribusikan 100 unit sepeda motor kepada mitra pengemudi ojek online. Proses pengundian diklaim dilakukan secara transparan dengan disaksikan notaris, pihak kepolisian, instansi sosial, serta perwakilan dari berbagai perusahaan aplikasi ojek online."
+  ],
+  "fotoAdegan": "Motorcycle taxi driver filling a scooter with fuel at a busy gas station pump, early morning commuter traffic nearby.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/12/6b1d6f86a6f6b-pt-pertamina-patra-niaga-sukses-menggelar-pengundian-program-berkah-ojek-online-mypertamina-boom-periode-iii-di-jakarta-jumat-1112_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret, periode ketiga BOOM sendirian membagikan 50 motor, setara dengan total gabungan periode pertama dan kedua sejak program ini dimulai Februari 2026. Artinya skala hadiah per periode naik dua kali lipat, sejalan dengan jumlah peserta yang mencapai 3.695 orang dan 249.887 kupon yang didapat dari transaksi lewat aplikasi MyPertamina. Yang terdampak adalah pengemudi ojek online yang membeli bahan bakar nonsubsidi seperti Pertamax dan Pertamax Turbo lewat aplikasi itu, karena kupon undian hanya didapat dari transaksi jenis itu, bukan dari BBM bersubsidi. Pola kenaikan ini mengarah ke perluasan program loyalitas digital Pertamina untuk mendorong lebih banyak pengemudi ojol mencatat transaksi lewat aplikasi dan memakai bahan bakar nonsubsidi. Yang akan memastikan apakah kenaikan ini jadi tren atau cuma lonjakan sesaat adalah jumlah peserta dan motor yang dibagikan pada periode keempat BOOM.",
+  "imageV": "mxkoafa0"
+ },
+ {
   "slug": "dewan-pengarah-insw-tetapkan-tiga-fokus-ekspor-impor-2027",
   "category": "Bisnis",
   "title": "Dewan Pengarah INSW Tetapkan [Tiga] Fokus Ekspor-Impor 2027",
@@ -28,7 +81,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret ada tiga: sistem penilai risiko pelaku usaha (ISRM) yang sudah 85 persen rampung dan ditargetkan jalan penuh Januari 2027, penyatuan dokumen surat keterangan asal barang ke satu sistem ekspor, dan pengawasan khusus untuk barang yang bisa dipakai ganda seperti terkait nuklir. Yang terdampak adalah eksportir dan importir, terutama yang mengandalkan tarif dagang preferensial lewat perjanjian internasional yang mulai berlaku Januari 2027, serta pelaku usaha di sektor berisiko tinggi yang akan diawasi lebih ketat begitu sistem baru berjalan. Arahnya adalah pengawasan ekspor-impor yang makin dibedakan berdasarkan profil risiko perusahaan, bukan pemeriksaan yang sama untuk semua pelaku usaha. Yang akan membuktikan apakah arah ini benar-benar terwujud adalah apakah ISRM memang mulai berlaku penuh Januari 2027 seperti dijadwalkan, dengan laporan perkembangannya baru akan terkonfirmasi lewat rapat Dewan Pengarah INSW pertengahan 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",

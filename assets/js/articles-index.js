@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
+  "category": "Bisnis",
+  "title": "GENPRO Kumpulkan 500 Pengusaha Bahas [Daya Beli]",
+  "deck": "Sekitar 500 pengusaha dari berbagai daerah berkumpul di Yogyakarta membahas cara bertahan di tengah naiknya biaya produksi dan lemahnya daya beli, menjelang ekspansi organisasi 2027.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/genpro-kumpulkan-500-pengusaha-bahas-daya-beli.jpg",
+  "imageV": "mxkoaevb",
+  "tags": [
+   "GENPRO",
+   "UMKM",
+   "daya beli",
+   "Yogyakarta"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483400-sekitar-500-pengusaha-hadiri-genpro-presidential-summit-2026"
+ },
+ {
+  "slug": "pertamina-bagikan-50-motor-ke-driver-ojol-loyal",
+  "category": "Energi",
+  "title": "Pertamina Bagikan [50] Motor ke Driver Ojol Loyal",
+  "deck": "Lewat program BOOM periode ketiga, Pertamina mengundi 50 motor dan 20 beasiswa untuk mitra ojek online pengguna MyPertamina, total 100 motor sejak Februari 2026.",
+  "date": "12 Desember 2026",
+  "image": "assets/img/pertamina-bagikan-50-motor-ke-driver-ojol-loyal.jpg",
+  "imageV": "mxkoafa0",
+  "tags": [
+   "Pertamina",
+   "ojek online",
+   "MyPertamina",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483391-total-100-motor-dibagi-pertamina-untuk-mitra-ojol-lewat-program-boom"
+ },
+ {
   "slug": "dewan-pengarah-insw-tetapkan-tiga-fokus-ekspor-impor-2027",
   "category": "Bisnis",
   "title": "Dewan Pengarah INSW Tetapkan [Tiga] Fokus Ekspor-Impor 2027",
@@ -6478,37 +6512,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/481857-jaff-market-2026-powered-by-amar-bank-ditutup-perputaran-ekonomi-capai-rp11984"
- },
- {
-  "slug": "dkft-q3-2026-laba-bersih-tumbuh-14-5-jadi-rp506-88-miliar",
-  "category": "Aksi Korporasi",
-  "title": "DKFT Q3-2026: [Laba Bersih] Tumbuh 14,5% Jadi Rp506,88 Miliar",
-  "deck": "Laba bersih Central Omega Resources naik 14,50% menjadi Rp506,88 miliar pada sembilan bulan 2026, ditopang penjualan yang tumbuh 17,27%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DKFT",
-   "Central Omega Resources",
-   "laba bersih",
-   "kinerja keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DKFT_E019_5cc8185a-bdc2-4f7b-b9a8-4a74d20a75d0-20261204111947.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hgii-direksi-robin-sunyoto-tambah-300-000-saham-hak-suara-0-27",
-  "category": "Aksi Korporasi",
-  "title": "HGII: Direksi Robin Sunyoto [Tambah] 300.000 Saham, Hak Suara 0,27%",
-  "deck": "Direksi HGII Robin Sunyoto membeli tambahan 300.000 saham lewat perjanjian pembelian kembali pada 1-2 Desember 2026, hak suaranya tetap 0,27%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HGII",
-   "Laporan Kepemilikan Saham",
-   "Direksi",
-   "Hero Global Investment"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3486-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

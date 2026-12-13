@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "J-tyUUAhVB4",
+  "title": "Program Kampung Nelayan Merah Putih Bawa Asa di Bone",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Program Kampung Nelayan Merah Putih dari Kementerian Kelautan dan Perikanan mulai memberi harapan baru bagi nelayan di Kabupaten Bone, termasuk warga Desa Angkue, Kecamatan Kajuara.",
+  "takeaway": "Program ini relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah meningkatkan kesejahteraan ekonomi nelayan di daerah."
+ },
+ {
+  "id": "2GfKZJNtaKc",
+  "title": "Panen Potensi Investasi, Indonesia Menanti Realisasi",
+  "category": "Makroekonomi",
+  "program": "Ulas Utas",
+  "summary": "Realisasi investasi Indonesia mencapai Rp1.539,2 triliun pada Januari-September 2026, naik 7,3 persen secara tahunan dan menyerap 2,19 juta tenaga kerja, sementara komitmen investasi lanjutan masih menanti realisasi.",
+  "takeaway": "Data ini penting bagi pembaca ekonomi untuk memantau tren pertumbuhan investasi dan penyerapan tenaga kerja nasional."
+ },
+ {
   "id": "c0J4e8oVKwU",
   "title": "Pemerintah Siapkan Aceh Tengah Jadi Sentra Bawang Putih",
   "category": "Industri",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Council of Palm Oil Producing Countries menggelar pertemuan tingkat menteri ke-14 di Jakarta, membahas kerja sama negara produsen sawit termasuk Indonesia.",
   "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia sebagai salah satu produsen sawit terbesar dunia di pasar global."
- },
- {
-  "id": "cWkK1rKEHUo",
-  "title": "Kadin Indonesia Tandatangani Dua MoU Kemitraan Global",
-  "category": "Bisnis",
-  "program": "Kabar Siang",
-  "summary": "Kadin Indonesia menandatangani dua MoU kemitraan internasional dalam rangkaian New Asia Forum 2026 di Bali untuk memperkuat hubungan ekonomi dan bisnis.",
-  "takeaway": "Kerja sama ini mencerminkan upaya pelaku usaha Indonesia memperluas akses pasar dan investasi di tingkat global."
- },
- {
-  "id": "NK0wR9rts_k",
-  "title": "Presiden Prabowo Subianto Perintahkan Percepatan Proyek PSEL",
-  "category": "Energi",
-  "program": "Kabar Siang",
-  "summary": "Presiden Prabowo Subianto meminta percepatan pembangunan proyek pengolahan sampah menjadi energi listrik untuk mengatasi penumpukan sampah di sejumlah daerah.",
-  "takeaway": "Proyek PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis sampah di Indonesia."
  }
 ];

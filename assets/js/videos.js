@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "J-tyUUAhVB4",
+  "title": "Program Kampung Nelayan Merah Putih Bawa Asa di Bone",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Program Kampung Nelayan Merah Putih dari Kementerian Kelautan dan Perikanan mulai memberi harapan baru bagi nelayan di Kabupaten Bone, termasuk warga Desa Angkue, Kecamatan Kajuara.",
+  "takeaway": "Program ini relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah meningkatkan kesejahteraan ekonomi nelayan di daerah.",
+  "terbit": "2026-12-13T13:47:07+00:00"
+ },
+ {
+  "id": "2GfKZJNtaKc",
+  "title": "Panen Potensi Investasi, Indonesia Menanti Realisasi",
+  "category": "Makroekonomi",
+  "program": "Ulas Utas",
+  "summary": "Realisasi investasi Indonesia mencapai Rp1.539,2 triliun pada Januari-September 2026, naik 7,3 persen secara tahunan dan menyerap 2,19 juta tenaga kerja, sementara komitmen investasi lanjutan masih menanti realisasi.",
+  "takeaway": "Data ini penting bagi pembaca ekonomi untuk memantau tren pertumbuhan investasi dan penyerapan tenaga kerja nasional.",
+  "terbit": "2026-12-13T13:12:18+00:00"
+ },
+ {
   "id": "c0J4e8oVKwU",
   "title": "Pemerintah Siapkan Aceh Tengah Jadi Sentra Bawang Putih",
   "category": "Industri",

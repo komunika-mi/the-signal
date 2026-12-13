@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "c0J4e8oVKwU",
+  "title": "Pemerintah Siapkan Aceh Tengah Jadi Sentra Bawang Putih",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "Pemerintah pusat menetapkan Kabupaten Aceh Tengah sebagai salah satu daerah pengembangan bawang putih nasional untuk mengejar target swasembada pada 2029.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah menekan ketergantungan impor bawang putih yang selama ini membebani neraca perdagangan.",
+  "terbit": "2026-12-13T10:50:31+00:00"
+ },
+ {
   "id": "bzHuJ18TyQ0",
   "title": "Indonesia Innovation Summit and Expo 2026",
   "category": "Teknologi",

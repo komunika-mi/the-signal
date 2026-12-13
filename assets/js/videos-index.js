@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "c0J4e8oVKwU",
+  "title": "Pemerintah Siapkan Aceh Tengah Jadi Sentra Bawang Putih",
+  "category": "Industri",
+  "program": "Kabar Petang",
+  "summary": "Pemerintah pusat menetapkan Kabupaten Aceh Tengah sebagai salah satu daerah pengembangan bawang putih nasional untuk mengejar target swasembada pada 2029.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah menekan ketergantungan impor bawang putih yang selama ini membebani neraca perdagangan."
+ },
+ {
   "id": "bzHuJ18TyQ0",
   "title": "Indonesia Innovation Summit and Expo 2026",
   "category": "Teknologi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Presiden Prabowo Subianto meminta percepatan pembangunan proyek pengolahan sampah menjadi energi listrik untuk mengatasi penumpukan sampah di sejumlah daerah.",
   "takeaway": "Proyek PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis sampah di Indonesia."
- },
- {
-  "id": "Jl5qd03ramU",
-  "title": "Pemerintah Percepat Pengelolaan Sampah Jadi Listrik",
-  "category": "Energi",
-  "program": "Kabar Pagi",
-  "summary": "Pemerintah mempercepat program pengolahan sampah menjadi energi listrik di sejumlah wilayah, sementara pakar menjelaskan alur teknologi di balik proses tersebut.",
-  "takeaway": "Proyek sampah jadi listrik menyangkut investasi infrastruktur energi dan kebijakan pengelolaan limbah yang berdampak pada anggaran daerah."
  }
 ];

@@ -11646,8 +11646,8 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "MKNT [Revisi] LK Juni 2026: Ekuitas Defisit Rp13,66 Miliar",
-  "deck": "BEI minta penjelasan lanjutan, MKNT revisi laporan keuangan auditan per 30 Juni 2026: ekuitas masih defisit Rp13,66 miliar, rugi Rp4,14 miliar meski penjualan naik ke Rp75,88 miliar.",
+  "title": "MKNT [Revisi Ketiga] LK September 2026: Ekuitas Minus Rp6,44 Miliar",
+  "deck": "MKNT revisi ketiga LK Kuartal III 2026: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak jadi 1,03 triliun lembar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:21:58",
@@ -11656,17 +11656,18 @@ var ARTICLES = [
   "emiten": "MKNT",
   "tags": [
    "MKNT",
-   "Remitra Global International",
-   "revisi laporan keuangan",
-   "BEI"
+   "laporan keuangan",
+   "dilusi saham",
+   "konversi utang"
   ],
   "body": [
-   "PT Remitra Global International Tbk (MKNT), dahulu PT Mitra Komunikasi Nusantara Tbk, menyampaikan revisi laporan keuangan konsolidasian periode enam bulan yang berakhir 30 Juni 2026, kali ini yang sudah diaudit dan bukan sekadar interim. Revisi ini menyusul surat Bursa Efek Indonesia No. S-14441 tanggal 23 November 2026 soal kunjungan lapangan dan permintaan penjelasan lanjutan, surat lanjutan No. S-15079 tanggal 7 Desember 2026, serta tanggapan perusahaan tanggal 9 Desember 2026. Auditor memberi opini wajar tanpa modifikasian atas laporan ini, dengan laporan audit bertanggal 21 Agustus 2026. Per 30 Juni 2026, ekuitas perusahaan, yaitu selisih antara total aset dan total utang, masih defisit Rp13,66 miliar, melebar dari defisit Rp7,35 miliar pada akhir 2025. Total aset tercatat Rp1,45 triliun dan total liabilitas Rp1,47 triliun, sementara perusahaan masih merugi Rp4,14 miliar untuk periode enam bulan itu meski penjualan bersih melonjak ke Rp75,88 miliar dari Rp1,15 miliar setahun sebelumnya. Rugi per saham tercatat Rp0,75.",
-   "Surat revisi ini merinci enam koreksi. Pertama, saldo Bank UOB dikoreksi menjadi Rp6.598.863 sesuai rekening koran. Kedua, dana pengalihan Rp500 juta yang sebelumnya dicatat mengalir ke individu bernama Oditya Nurwendo Reksoprabowo pada 13 Maret 2026 dikoreksi menjadi pembelian saham PT Mitra Bintang Sejahtera Trading. Ketiga, penulisan nama dua pihak terkait diseragamkan menjadi PT Mantra Capital Persadan dan PT Bintang Tangguh Pratama. Keempat, perusahaan mengungkapkan perpanjangan dan amandemen perjanjian pinjaman dengan PT Headwell Bintang Energi Hijau dan PT Mantra Capital Persadan, termasuk gadai saham PT Citra Baru Steel ke pihak pertama dan saham PT Radja Udang Malingping ke pihak kedua sebagai jaminan, serta pernyataan penegasan pelunasan pinjaman lewat konversi menjadi saham pada 29 September 2026. Kelima, diungkapkan penyelesaian akuisisi Citra Baru Steel dan Radja Udang Malingping pada 29 Mei 2026 lewat akta jual beli saham, termasuk pengesampingan syarat persetujuan RUPS untuk penambahan modal tanpa hak memesan efek terlebih dahulu yang semula disyaratkan. Keenam, laba sebelum pajak dua entitas anak itu dikoreksi menjadi Rp5,11 miliar, terdiri dari Citra Baru Steel Rp4,93 miliar dan Radja Udang Malingping Rp179,93 juta.",
-   "Citra Baru Steel dan Radja Udang Malingping adalah dua entitas anak yang sama yang disebut dalam koreksi kedua laporan kuartal III 2026 sebagai sumber lonjakan aset dan pendapatan lewat konsolidasi. Pada koreksi kedua itu, yang terbit 4 Desember 2026, ekuitas per 30 September 2026 sempat tercatat berbalik positif Rp11,99 miliar dengan pendapatan sembilan bulan melonjak ke Rp312,7 miliar. Angka audit per 30 Juni 2026 yang baru disampaikan ini menunjukkan bahwa tiga bulan sebelumnya, ekuitas perusahaan masih defisit dan bahkan melebar dari posisi akhir 2025, sebelum akhirnya berbalik positif pada kuartal berikutnya. Surat ini juga menegaskan bahwa item nomor 7 sampai 18 dari daftar permintaan BEI berkaitan dengan laporan keuangan periode lain, termasuk kemungkinan laporan kuartal III yang sudah dua kali dikoreksi, dan akan dijawab terpisah."
+   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi ketiga atas laporan keuangan konsolidasian interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, menyusul surat Bursa Efek Indonesia No. S-15079 tanggal 7 Desember 2026 dan tanggapan perusahaan tanggal 9 Desember 2026. Revisi ini mengoreksi penjabaran utang usaha anak usaha PT Citra Baru Steel kepada pemasok luar negeri dalam dolar Amerika Serikat dan yuan Tiongkok, yang semula dicatat dengan kurs pada tanggal transaksi, kini memakai kurs penutup per 30 September 2026 yaitu Rp17.998 per dolar AS dan Rp2.684 per yuan. Akibatnya, ekuitas konsolidasian per 30 September 2026 berbalik menjadi defisit Rp6,44 miliar, bukan surplus Rp11,99 miliar seperti yang sempat dilaporkan dalam koreksi kedua pada 4 Desember 2026.",
+   "Perusahaan menegaskan defisit itu bersifat sementara. Setelah penambahan modal tanpa hak memesan efek terlebih dahulu, semacam penerbitan saham baru tanpa menawarkannya lebih dulu ke pemegang saham lama, efektif berlaku pada 9 Oktober 2026, ekuitas MKNT kembali positif menjadi Rp1,02 triliun. Tambahan modal itu senilai Rp1.024.490.000.000, terdiri dari konversi dua pinjaman menjadi saham baru seri B senilai Rp822,93 miliar dan setoran tunai Rp201,56 miliar, semuanya pada harga pelaksanaan Rp1 per saham. Pinjaman dari PT Headwell Bintang Energi Hijau senilai Rp668 miliar dikonversi menjadi 668 miliar saham baru, dan pinjaman dari PT Mantra Capital Persadan senilai Rp154,93 miliar dikonversi menjadi 154,93 miliar saham baru, sesuai pernyataan penegasan pelunasan pinjaman tertanggal 29 September 2026. Dengan tambahan itu, jumlah saham beredar MKNT melonjak dari 5,5 miliar menjadi sekitar 1,03 triliun lembar.",
+   "Koreksi ini merupakan rangkaian dari permintaan penjelasan lanjutan yang sama dengan yang mendasari revisi laporan keuangan auditan Juni 2026 yang diumumkan 12 Desember 2026, yaitu surat BEI No. S-14441 tanggal 23 November 2026 soal kunjungan lapangan dan surat lanjutan No. S-15079 tanggal 7 Desember 2026. Dua pinjaman dari Headwell Bintang Energi Hijau dan Mantra Capital Persadan itu sebelumnya dijamin dengan gadai saham dua entitas anak MKNT, PT Citra Baru Steel dan PT Radja Udang Malingping, sebagaimana diungkap dalam revisi Juni 2026. Dengan pelunasan lewat konversi saham yang ditegaskan pada 29 September 2026, status gadai saham itu seharusnya ikut selesai, meski dokumen ini tidak merinci ulang pencabutan gadainya.",
+   "Secara operasional, penjualan bersih sembilan bulan MKNT tercatat Rp312,70 miliar, jauh melonjak dari Rp3,69 miliar pada periode yang sama tahun lalu, terutama berkat konsolidasi dua entitas anak, Citra Baru Steel dan Radja Udang Malingping. Perusahaan membukukan laba periode berjalan Rp3,07 miliar dengan laba per saham Rp0,16, berbeda dari gambaran rugi pada laporan-laporan sebelumnya. Total aset tercatat Rp1,47 triliun dan total liabilitas Rp1,476 triliun per 30 September 2026, sebelum dampak penambahan modal yang baru efektif awal Oktober."
   ],
   "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
-  "takeaway": "Laporan ini kami nilai negatif, karena di balik opini audit wajar tanpa modifikasian, isinya justru mengungkap rangkaian koreksi atas transaksi yang sebelumnya salah dicatat, termasuk gadai saham dua entitas anak sebagai jaminan utang dan rencana pelunasan utang lewat konversi menjadi saham. Pos yang tersentuh adalah ekuitas, yakni kekayaan bersih perusahaan setelah utang dikurangkan, yang per 30 Juni 2026 masih defisit Rp13,66 miliar dan justru melebar dari akhir 2025, serta potensi jumlah saham beredar bertambah lewat konversi utang menjadi saham, yang bisa menggerus laba per saham ke depan karena laba yang sama harus dibagi ke lebih banyak lembar saham. Gadai saham Citra Baru Steel dan Radja Udang Malingping kepada dua kreditor juga berarti kendali perusahaan atas dua entitas anak utamanya bergantung pada pelunasan pinjaman tersebut. Yang perlu dipantau selanjutnya adalah apakah pernyataan penegasan pelunasan pinjaman lewat konversi saham tanggal 29 September 2026 benar-benar membebaskan gadai itu, serta apakah laporan keuangan auditan penuh tahun buku 2026 nanti konsisten dengan angka kuartal III yang sudah direvisi dua kali sebelumnya.",
+  "takeaway": "Laporan koreksi ketiga ini kami nilai negatif bagi pemegang saham lama, karena cara yang dipakai untuk membalik ekuitas dari defisit menjadi positif adalah mencetak saham baru dalam jumlah yang jauh lebih besar daripada saham yang sudah beredar sebelumnya. Pos yang tersentuh adalah jumlah saham beredar, yang melonjak dari 5,5 miliar menjadi sekitar 1,03 triliun lembar lewat konversi dua pinjaman dan setoran tunai baru, sehingga laba perusahaan ke depan harus dibagi ke jauh lebih banyak lembar saham dan otomatis menekan laba per saham yang sudah ada. Ekuitas memang berubah dari defisit Rp6,44 miliar per 30 September menjadi positif Rp1,02 triliun setelah penambahan modal itu efektif 9 Oktober 2026, tapi kenaikan itu berasal dari konversi utang dan dana segar baru, bukan dari perbaikan laba usaha yang masih tipis di Rp3,07 miliar untuk sembilan bulan. Ini juga koreksi ketiga atas laporan kuartal III yang sama dalam waktu kurang dari dua bulan, sehingga pembaca sebaiknya menunggu laporan keuangan auditan penuh tahun 2026 sebelum menganggap angka mana pun final. Yang perlu dipantau selanjutnya adalah apakah Bursa masih memiliki pertanyaan lanjutan atas item nomor 7 sampai 18 yang disebut dalam revisi Juni 2026, serta apakah laporan audit tahunan nanti konsisten dengan struktur permodalan baru pasca penambahan modal ini.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
@@ -11676,9 +11677,25 @@ var ARTICLES = [
     "ringkas": "MKNT merevisi laporan keuangan auditan Juni 2026 usai kunjungan lapangan BEI: ekuitas masih defisit Rp13,66 miliar, saham dua anak usaha digadaikan.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-926cde0a-7d6b-4327-b044-5daa30c33c93-1/FinancialStatement-2026-II-MKNT.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+   },
+   {
+    "tanggal": "2026-12-13T10:30:02",
+    "ringkas": "Koreksi ketiga LK Kuartal III MKNT: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak ke 1,03 triliun lembar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-6bdf98da-c814-4296-8c8d-ae07479da3ef-1/FinancialStatement-2026-III-MKNT.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
    }
   ],
-  "diperbarui": "2026-12-12T22:23:21"
+  "diperbarui": "2026-12-13T10:30:02",
+  "jadwal": [
+   {
+    "tanggal": "2026-09-29",
+    "acara": "Penegasan pelunasan pinjaman HBEH dan MCP via konversi saham"
+   },
+   {
+    "tanggal": "2026-10-09",
+    "acara": "Penambahan modal tanpa HMETD efektif, saham beredar jadi 1,03 triliun lembar"
+   }
+  ]
  },
  {
   "slug": "mdiy-direksi-michael-tambah-200-saham-hak-suara-0",

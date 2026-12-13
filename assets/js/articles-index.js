@@ -6001,15 +6001,15 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "MKNT [Revisi] LK Juni 2026: Ekuitas Defisit Rp13,66 Miliar",
-  "deck": "BEI minta penjelasan lanjutan, MKNT revisi laporan keuangan auditan per 30 Juni 2026: ekuitas masih defisit Rp13,66 miliar, rugi Rp4,14 miliar meski penjualan naik ke Rp75,88 miliar.",
+  "title": "MKNT [Revisi Ketiga] LK September 2026: Ekuitas Minus Rp6,44 Miliar",
+  "deck": "MKNT revisi ketiga LK Kuartal III 2026: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak jadi 1,03 triliun lembar.",
   "date": "4 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MKNT",
-   "Remitra Global International",
-   "revisi laporan keuangan",
-   "BEI"
+   "laporan keuangan",
+   "dilusi saham",
+   "konversi utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MKNT_E019_21021b60-49a9-46f2-b911-4620f47d0792-20261204182159.pdf",
   "sourceLabel": "IDX"

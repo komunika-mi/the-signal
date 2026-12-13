@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan",
+  "category": "UMKM",
+  "title": "Harga Kedelai Naik, Tempe Bekasi [Mengecil] demi Bertahan",
+  "deck": "Perajin tempe rumahan di Kabupaten Bekasi mengecilkan ukuran produk untuk menahan harga jual, setelah harga kedelai naik ke Rp12.000 per kilogram dalam empat bulan terakhir.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan.jpg",
+  "imageV": "mxmeevfc",
+  "tags": [
+   "tempe",
+   "harga kedelai",
+   "bekasi",
+   "umkm"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483546-perajin-tempe-di-bekasi-terpaksa-perkecil-ukuran-demi-bertahan"
+ },
+ {
   "slug": "batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara",
   "category": "Energi",
   "title": "Batara Grup Rintis Jalur Dagang Batu Bara ke [Enam] Negara",
@@ -6497,22 +6514,6 @@ var ARTICLES = [
    "Red Dragon Capital"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3125-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-dmmx-12-januari-2027-pendaftaran-tutup-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB DMMX 12 Januari 2027: [Pendaftaran] Tutup 18 Desember",
-  "deck": "Digital Mediatama Maxima (DMMX) menjadwalkan RUPSLB pada 12 Januari 2027; pendaftaran pemegang saham yang berhak hadir ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DMMX",
-   "RUPSLB",
-   "Digital Mediatama Maxima",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DMMX_E001_d5f6275f-51cb-4947-b91d-9083d881ba47-20261204142944.pdf",
   "sourceLabel": "IDX"
  }
 ];

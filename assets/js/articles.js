@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan",
+  "category": "UMKM",
+  "title": "Harga Kedelai Naik, Tempe Bekasi [Mengecil] demi Bertahan",
+  "deck": "Perajin tempe rumahan di Kabupaten Bekasi mengecilkan ukuran produk untuk menahan harga jual, setelah harga kedelai naik ke Rp12.000 per kilogram dalam empat bulan terakhir.",
+  "image": "assets/img/harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T03:20:07+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483546-perajin-tempe-di-bekasi-terpaksa-perkecil-ukuran-demi-bertahan",
+  "tags": [
+   "tempe",
+   "harga kedelai",
+   "bekasi",
+   "umkm"
+  ],
+  "body": [
+   "Perajin tempe rumahan di Kabupaten Bekasi, Jawa Barat, memilih memperkecil ukuran produknya ketimbang menaikkan harga jual, sebagai cara bertahan di tengah lonjakan harga kedelai yang berlangsung sejak empat bulan terakhir. Pilihan ini penting karena menyangkut kelangsungan usaha skala rumahan yang bergantung penuh pada kedelai impor sebagai bahan baku utama.",
+   "Harga kedelai saat ini berada di angka Rp12.000 per kilogram, jauh di atas harga normal yang biasanya berkisar Rp10.000 hingga Rp10.200 per kilogram. Sigit, pekerja di usaha tempe rumahan di Cikarang Utara, mengatakan biaya produksi yang membengkak membuat hitungan untung semakin tipis, sehingga mengecilkan ukuran tempe menjadi jalan keluar yang dipilih. Akibat strategi ini, keuntungan bersih yang diperoleh merosot hingga tinggal separuh dari biasanya.",
+   "Ketua Komunitas Tempe Indonesia, Dulawi, menjelaskan bahwa lonjakan harga ini dipicu oleh pelemahan nilai tukar rupiah terhadap dolar AS, ditambah pasokan kedelai impor yang terbatas akibat hasil panen yang kurang maksimal di negara asal. Tekanan ganda ini membuat banyak perajin terpaksa memangkas volume produksi harian mereka.",
+   "Di tengah kondisi itu, para perajin berharap pemerintah turun tangan lewat subsidi kedelai yang dibagikan secara merata. Dulawi menegaskan agar bantuan tidak hanya menyasar anggota koperasi tempe tahu tertentu seperti yang terjadi pada tahun sebelumnya."
+  ],
+  "fotoAdegan": "Workers wrapping small soybean tempeh blocks in banana leaves on a wooden table inside a modest home workshop",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b1ed611368b2-pekerja-usaha-rumahan-tempe-di-wilayah-kecamatan-cikarang-utara-kabupaten-bekasi-jawa-barat-minggu-1312_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah jelas pada angkanya: harga kedelai naik dari sekitar Rp10.000-10.200 per kilogram menjadi Rp12.000, dan karena perajin memilih memperkecil ukuran tempe ketimbang menaikkan harga jual, keuntungan bersih mereka tergerus hingga tinggal separuh. Yang kena dampak langsung adalah perajin tempe rumahan dan pekerjanya di Bekasi, sementara konsumen terkena secara tidak langsung lewat ukuran tempe yang mengecil, bukan lewat harga yang naik. Ke depan, arahnya bergantung pada bagaimana pemerintah merespons permintaan subsidi kedelai ini: tahun lalu subsidi hanya menyasar anggota koperasi tempe tahu, sehingga ada dua kemungkinan, yaitu subsidi diperluas merata seperti yang diminta perajin, atau pola tahun lalu yang terbatas itu berulang lagi. Yang akan memastikan ke arah mana ini bergerak adalah keputusan subsidi kedelai dari pemerintah untuk periode mendatang, yang belum diumumkan dalam kabar ini.",
+  "imageV": "mxmeevfc"
+ },
+ {
   "slug": "batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara",
   "category": "Energi",
   "title": "Batara Grup Rintis Jalur Dagang Batu Bara ke [Enam] Negara",

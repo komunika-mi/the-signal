@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rans-bantah-konflik-kepentingan-kontrak-kementerian-bumn",
+  "category": "Aksi Korporasi",
+  "title": "RANS: [Bantah] Konflik Kepentingan Kontrak Kementerian-BUMN",
+  "deck": "Manajemen RANS menegaskan kerja sama dengan Kementerian dan BUMN memakai prosedur resmi, dan membantah kabar tarif Instagram Story Rp500 juta per detik, dalam konferensi pers 13 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "13 Desember 2026",
+  "isoDate": "2026-12-13T22:08:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261213_RANS_E019_ec5d62a4-07ff-4d6b-bdfb-0b04866a0380-20261213220837.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RANS",
+  "tags": [
+   "RANS",
+   "konferensi pers",
+   "konflik kepentingan",
+   "media dan hiburan"
+  ],
+  "body": [
+   "PT Rans Entertainmen Indonesia Tbk (RANS) menggelar konferensi pers pada Minggu, 13 Desember 2026, di Jakarta Selatan. Acara ini dihadiri pendiri perusahaan, jajaran Dewan Komisaris dan Direksi, pengacara Hotman Paris Hutapea, serta sekitar sembilan puluh media dan pihak lain. Tiga narasumber yang tampil adalah Komisaris Utama RANS D. Cyril Noerhadi, Direktur Utama RANS Nagita Slavina, dan Hotman Paris Hutapea selaku kuasa hukum. Tujuannya menjelaskan kegiatan usaha serta kerja sama komersial Perseroan dengan Kementerian dan Badan Usaha Milik Negara (BUMN), termasuk menjawab pertanyaan publik soal kewajaran nilai kontrak dan dugaan konflik kepentingan.",
+   "Direktur Utama Nagita Slavina memaparkan bahwa sejak 2019 hingga September 2026, RANS Group memiliki total 1.501 klien, baik brand maupun distributor, dengan kontribusi pendapatan terbesar berasal dari klien swasta. Secara spesifik, sejak 2024 hingga 2026 RANS mengerjakan empat proyek bersama kementerian, yaitu tiga proyek dengan Kementerian Kelautan dan Perikanan di Rote, Karawang, dan Natuna, serta satu proyek dengan Kementerian Kebudayaan. Dari keempat proyek itu, Perseroan mencatat hasil 52,6 juta views, 24,8 juta impressions, dan 5,8 juta engagement, dengan realisasi 154 dari 132 benefit yang disepakati atau sekitar 117 persen dari target. Nagita Slavina juga membantah kabar yang beredar bahwa tarif Instagram Story RANS mencapai Rp500 juta per detik, dan menyebut informasi tersebut tidak benar.",
+   "Perseroan menegaskan kerja sama dengan kementerian dan BUMN sudah terjalin sejak sebelum Raffi Ahmad diangkat sebagai Utusan Khusus Presiden pada Oktober 2024. Komisaris Utama D. Cyril Noerhadi menyatakan seluruh kerja sama dijalankan lewat mekanisme resmi dan transparan sesuai ketentuan pengadaan barang dan jasa, seleksi vendor, serta tata kelola masing-masing perusahaan, dengan ruang lingkup, nilai kontrak, dan deliverables yang terdokumentasi. Perseroan turut memaparkan kerja sama dengan PT Metra Digital Media mencakup kegiatan off-air di berbagai kota, serta menyebut RANS Carnival 2026 di Subang, Purwokerto, Pekanbaru, Ambon, dan Lombok menarik 283.431 pengunjung langsung dan menghasilkan lebih dari 36 juta views serta 120 juta impressions. Dalam laporan resminya ke OJK dan BEI, RANS menyatakan konferensi pers ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Perseroan."
+  ],
+  "fotoAdegan": "Journalists with cameras and voice recorders seated closely in a crowded indoor press conference hall in Jakarta, evening lighting.",
+  "takeaway": "Konferensi pers ini bersifat netral bagi fundamental RANS: isinya klarifikasi atas sorotan publik soal kerja sama dengan kementerian dan BUMN, bukan transaksi keuangan baru, sehingga tidak ada perubahan modal, utang, atau pendapatan yang diumumkan. Yang tersentuh bukan pos keuangan baku seperti ekuitas, yaitu modal milik pemegang saham, atau laba per saham, melainkan risiko reputasi dan kelangsungan kerja sama dengan instansi pemerintah, sebab pelaku pasar biasanya mencermati isu tata kelola semacam ini karena berpotensi memengaruhi kepercayaan klien dan mitra bisnis ke depan. Perseroan sendiri menunjukkan bahwa empat proyek kementerian sejak 2024 hanya sebagian kecil dari 1.501 total klien RANS sejak 2019, sehingga ketergantungan pendapatan pada proyek pemerintah relatif kecil dibanding basis klien swasta. Dokumen ini tidak mencantumkan tenggat atau agenda formal lanjutan seperti RUPS atau tanggal efektif ke bursa, sehingga yang perlu dipantau adalah apakah OJK, BEI, atau publik meminta klarifikasi tambahan setelah konferensi pers ini, dan apakah kerja sama dengan kementerian serta BUMN tetap berjalan tanpa gangguan ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya"
+ },
+ {
   "slug": "bri-raih-skor-tertinggi-tata-kelola-2025",
   "category": "Perbankan",
   "title": "BRI Raih Skor [Tertinggi] Tata Kelola 2025",
@@ -8511,8 +8538,8 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual 1,5 Juta Saham, Suara ke 23,88%",
-  "deck": "Laporan baru OJK ungkap transaksi 27 November yang mendahului dua penjualan lain; total tiga transaksi Intan Perdana Sukses capai 1,5 juta saham, hak suara KDTN turun dari 24,00% ke 23,88%.",
+  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,80%",
+  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 11 Desember 2026 seharga Rp310, hak suara turun dari 23,84% ke 23,80%, melanjutkan rangkaian penjualan sejak 27 November.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T21:43:20",
@@ -8521,17 +8548,17 @@ var ARTICLES = [
   "emiten": "KDTN",
   "tags": [
    "KDTN",
+   "Puri Sentul Permai",
    "Laporan Kepemilikan Saham",
-   "Intan Perdana Sukses",
-   "Puri Sentul Permai"
+   "Intan Perdana Sukses"
   ],
   "body": [
-   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses menjual 500.000 saham KDTN pada 27 November 2026 dengan harga Rp240 per saham. Transaksi ini ternyata mendahului dua transaksi lain yang sudah dilaporkan sebelumnya, yaitu penjualan 500.000 saham pada 30 November 2026 dan 500.000 saham pada 3 Desember 2026. Dengan laporan terbaru ini, total saham yang dilepas Intan Perdana Sukses dalam rangkaian tiga transaksi tersebut mencapai 1.500.000 lembar.",
-   "Sebelum transaksi 27 November, Intan Perdana Sukses memegang 300.000.000 lembar saham KDTN dengan hak suara 24,00%. Tiga transaksi penjualan berturut-turut mengurangi kepemilikannya secara bertahap: menjadi 299.500.000 lembar (23,96%) setelah transaksi 27 November, 299.000.000 lembar (23,92%) setelah transaksi 30 November, dan akhirnya 298.500.000 lembar (23,88%) setelah transaksi 3 Desember 2026.",
-   "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Ketiga transaksi tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan ke OJK sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. Meski tanggal transaksinya berbeda-beda, yaitu 27 November, 30 November, dan 3 Desember 2026, ketiga laporan itu sama-sama disampaikan ke OJK pada 7 Desember 2026."
+   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses kembali menjual 500.000 saham KDTN, kali ini pada 11 Desember 2026 dengan harga Rp310 per saham. Transaksi ini membawa kepemilikan Intan Perdana Sukses dari 298.000.000 lembar (23,84%) menjadi 297.500.000 lembar (23,80%). Laporan disampaikan ke OJK pada 13 Desember 2026.",
+   "Penjualan ini menyambung rangkaian transaksi serupa yang sudah dilaporkan sebelumnya: 500.000 saham pada 27 November 2026, 500.000 saham pada 30 November 2026, dan 500.000 saham pada 3 Desember 2026, yang bersama-sama membawa hak suara Intan Perdana Sukses turun dari 24,00% menjadi 23,88% sebelum transaksi terbaru ini. Dengan transaksi 11 Desember, Intan Perdana Sukses sudah melaporkan empat kali penjualan beruntun dalam waktu kurang dari tiga pekan.",
+   "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Seperti transaksi-transaksi sebelumnya, penjualan ini tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka."
   ],
   "fotoAdegan": "Aerial view of hillside villa rooftops and a landscaped golf course in a resort town, soft morning haze, Indonesia",
-  "takeaway": "Penilaian ini tetap netral, karena total 1.500.000 saham yang dilepas Intan Perdana Sukses lewat tiga transaksi beruntun hanya setara sekitar 0,5 persen dari kepemilikannya semula sebanyak 300 juta lembar, masih terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN. Yang tersentuh adalah hak suara pelapor, yakni persentase kekuatan suaranya dalam rapat pemegang saham, yang turun dari 24,00 persen menjadi 23,88 persen akibat tiga transaksi pada 27 November, 30 November, dan 3 Desember 2026, tanpa mengubah posisinya sebagai pemegang saham besar non-pengendali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan, karena pola tiga transaksi beruntun dalam waktu kurang dari dua pekan ini mulai menunjukkan kecenderungan bertahap meski besarannya masih kecil. Dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
+  "takeaway": "Penilaian atas laporan ini tetap netral, sebab penjualan 500.000 saham kali ini hanya setara 0,17 persen dari kepemilikan Intan Perdana Sukses sebelum transaksi, terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN, apalagi ini sudah transaksi keempat berturut-turut sejak 27 November 2026 dengan ukuran yang sama-sama remah. Yang tersentuh hanyalah hak suara pelapor, yaitu persentase kekuatan suaranya di rapat pemegang saham, yang turun dari 23,84 persen menjadi 23,80 persen akibat transaksi 11 Desember ini, melanjutkan penurunan bertahap dari 24,00 persen pada akhir November; ini bukan aksi korporasi KDTN seperti right issue atau buyback yang mengubah jumlah saham beredar atau ekuitas perusahaan, karena hanya perpindahan kepemilikan antar pemegang saham di pasar sekunder. Status Intan Perdana Sukses sebagai pemegang saham besar non-pengendali tidak berubah meski rangkaian penjualannya sudah berlangsung empat kali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan, karena pola empat transaksi beruntun dalam waktu kurang dari tiga pekan ini mulai menunjukkan kecenderungan pelepasan bertahap, sementara dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
   "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
@@ -8547,9 +8574,15 @@ var ARTICLES = [
     "ringkas": "Dokumen baru ungkap transaksi 27 November: Intan Perdana Sukses jual 500.000 saham lagi, total tiga transaksi jadi 1,5 juta saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3474-00.pdf-0.pdf",
     "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   },
+   {
+    "tanggal": "2026-12-13T21:41:38",
+    "ringkas": "Intan Perdana Sukses jual lagi 500.000 saham KDTN pada 11 Desember 2026, hak suara turun dari 23,84% ke 23,80%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13122026-7841-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
    }
   ],
-  "diperbarui": "2026-12-07T21:28:43"
+  "diperbarui": "2026-12-13T21:41:38"
  },
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",

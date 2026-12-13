@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rans-bantah-konflik-kepentingan-kontrak-kementerian-bumn",
+  "category": "Aksi Korporasi",
+  "title": "RANS: [Bantah] Konflik Kepentingan Kontrak Kementerian-BUMN",
+  "deck": "Manajemen RANS menegaskan kerja sama dengan Kementerian dan BUMN memakai prosedur resmi, dan membantah kabar tarif Instagram Story Rp500 juta per detik, dalam konferensi pers 13 Desember 2026.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RANS",
+   "konferensi pers",
+   "konflik kepentingan",
+   "media dan hiburan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261213_RANS_E019_ec5d62a4-07ff-4d6b-bdfb-0b04866a0380-20261213220837.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bri-raih-skor-tertinggi-tata-kelola-2025",
   "category": "Perbankan",
   "title": "BRI Raih Skor [Tertinggi] Tata Kelola 2025",
@@ -4457,15 +4473,15 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual 1,5 Juta Saham, Suara ke 23,88%",
-  "deck": "Laporan baru OJK ungkap transaksi 27 November yang mendahului dua penjualan lain; total tiga transaksi Intan Perdana Sukses capai 1,5 juta saham, hak suara KDTN turun dari 24,00% ke 23,88%.",
+  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,80%",
+  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 11 Desember 2026 seharga Rp310, hak suara turun dari 23,84% ke 23,80%, melanjutkan rangkaian penjualan sejak 27 November.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KDTN",
+   "Puri Sentul Permai",
    "Laporan Kepemilikan Saham",
-   "Intan Perdana Sukses",
-   "Puri Sentul Permai"
+   "Intan Perdana Sukses"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -6496,22 +6512,6 @@ var ARTICLES = [
    "volatilitas saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MPRO_E023A_9a4a3dda-e7dd-470f-862c-6f6c3b6a37f4-20261204134548.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tpia-anggarkan-capex-us-600-juta-2027-ca-edc-dapat-us-200-juta",
-  "category": "Aksi Korporasi",
-  "title": "TPIA Anggarkan CAPEX US$600 Juta 2027: [CA-EDC] Dapat US$200 Juta",
-  "deck": "TPIA alokasikan CAPEX hingga US$600 juta untuk 2027, termasuk US$200 juta proyek CA-EDC senilai total US$800 juta bersama Danantara dan INA.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TPIA",
-   "Chandra Asri",
-   "CAPEX",
-   "petrokimia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TPIA_E019_4dae2dfa-e707-4222-9a2a-53d0bf03bc04-20261204134405.pdf",
   "sourceLabel": "IDX"
  }
 ];

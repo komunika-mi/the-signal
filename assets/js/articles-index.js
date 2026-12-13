@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami",
+  "category": "Global",
+  "title": "Airlangga Dampingi Presiden Prabowo di KTT [G20] Miami",
+  "deck": "Menko Airlangga Hartarto mendampingi Presiden Prabowo Subianto di KTT G20 Miami untuk memperjuangkan investasi, ketahanan energi, dan akses pasar bagi Indonesia.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami.jpg",
+  "imageV": "mxle0147",
+  "tags": [
+   "G20",
+   "Airlangga Hartarto",
+   "Presiden Prabowo Subianto",
+   "Diplomasi Ekonomi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483457-jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-diplomasi-ekonomi-indonesia"
+ },
+ {
+  "slug": "pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun",
+  "category": "BUMN",
+  "title": "PNM Pertahankan Predikat [Most Trusted] Dua Tahun Beruntun",
+  "deck": "PNM kembali masuk kategori Sangat Terpercaya dalam penilaian tata kelola CGPI 2025, mempertahankan predikat yang sama untuk tahun kedua berturut-turut.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun.jpg",
+  "imageV": "mxle01hc",
+  "tags": [
+   "PNM",
+   "CGPI",
+   "Tata Kelola Perusahaan",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483448-dua-tahun-beruntun-pnm-pertahankan-predikat-indonesia-most-trusted-company-di-c"
+ },
+ {
   "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",
@@ -6477,38 +6511,6 @@ var ARTICLES = [
    "Trimegah Sumber Mas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3648-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kri-pertahankan-peringkat-inkp-di-raa-stable-outlook-2026-2027",
-  "category": "Aksi Korporasi",
-  "title": "KRI Pertahankan Peringkat INKP di rAA, [Stable Outlook] 2026-2027",
-  "deck": "KRI menegaskan kembali peringkat kredit INKP di rAA, outlook stabil, untuk periode 2 Desember 2026 hingga 1 Desember 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "peringkat kredit",
-   "obligasi",
-   "KRI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_INKP_E019_1d17054f-d81b-4a8f-b983-aee5b825b320-20261204132334.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "psat-jawab-bursa-soal-volatilitas-saham-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "PSAT Jawab Bursa soal [Volatilitas] Saham: Tak Ada Info Material",
-  "deck": "BEI meminta penjelasan PSAT soal volatilitas transaksi sahamnya; perseroan menyatakan tidak ada informasi material maupun rencana aksi korporasi yang belum diungkapkan.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PSAT",
-   "volatilitas saham",
-   "Bursa Efek Indonesia",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PSAT_E023A_ca20d5f8-66f0-4517-b531-ccdb5504b847-20261204131637.pdf",
   "sourceLabel": "IDX"
  }
 ];

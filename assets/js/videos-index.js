@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ZDlkBRJd2VQ",
+  "title": "382 Ribu Tiket KA Daop 1 Jakarta Terjual Jelang Nataru",
+  "category": "BUMN",
+  "program": "AKIP",
+  "summary": "PT KAI Daop 1 Jakarta mencatat 382.700 tiket kereta jarak jauh terjual untuk masa Angkutan Nataru 2026/2027, atau sekitar 45 persen dari total kapasitas yang disediakan.",
+  "takeaway": "Data penjualan tiket ini menjadi indikator awal permintaan transportasi publik jelang libur akhir tahun sekaligus kinerja bisnis BUMN perkeretaapian."
+ },
+ {
   "id": "IDgxNb-55lk",
   "title": "Koperasi Merah Putih Giwangan Jadi Proyek Percontohan",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Kadin Indonesia menandatangani dua nota kesepahaman dengan mitra internasional dalam rangkaian New Asia Forum 2026 di Nusa Dua, Bali.",
   "takeaway": "Perluasan kemitraan Kadin menunjukkan upaya memperkuat posisi dunia usaha Indonesia di pasar global."
- },
- {
-  "id": "nphWOA0-yvo",
-  "title": "Presiden Prabowo Instruksikan Percepatan Proyek PSEL",
-  "category": "Energi",
-  "program": "Kabar Pagi",
-  "summary": "Presiden Prabowo Subianto memimpin rapat terbatas di sela New Era Forum Bali untuk membahas percepatan proyek pembangkit sampah jadi listrik di berbagai wilayah.",
-  "takeaway": "Akselerasi proyek PSEL berpotensi membuka peluang investasi infrastruktur energi berbasis limbah."
  }
 ];

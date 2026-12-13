@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ZDlkBRJd2VQ",
+  "title": "382 Ribu Tiket KA Daop 1 Jakarta Terjual Jelang Nataru",
+  "category": "BUMN",
+  "program": "AKIP",
+  "summary": "PT KAI Daop 1 Jakarta mencatat 382.700 tiket kereta jarak jauh terjual untuk masa Angkutan Nataru 2026/2027, atau sekitar 45 persen dari total kapasitas yang disediakan.",
+  "takeaway": "Data penjualan tiket ini menjadi indikator awal permintaan transportasi publik jelang libur akhir tahun sekaligus kinerja bisnis BUMN perkeretaapian.",
+  "terbit": "2026-12-13T02:40:41+00:00"
+ },
+ {
   "id": "IDgxNb-55lk",
   "title": "Koperasi Merah Putih Giwangan Jadi Proyek Percontohan",
   "category": "UMKM",

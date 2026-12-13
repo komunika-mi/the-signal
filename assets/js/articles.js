@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami",
+  "category": "Global",
+  "title": "Airlangga Dampingi Presiden Prabowo di KTT [G20] Miami",
+  "deck": "Menko Airlangga Hartarto mendampingi Presiden Prabowo Subianto di KTT G20 Miami untuk memperjuangkan investasi, ketahanan energi, dan akses pasar bagi Indonesia.",
+  "image": "assets/img/airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami.jpg",
+  "date": "13 Desember 2026",
+  "isoDate": "2026-12-13T11:30:58+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483457-jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-diplomasi-ekonomi-indonesia",
+  "tags": [
+   "G20",
+   "Airlangga Hartarto",
+   "Presiden Prabowo Subianto",
+   "Diplomasi Ekonomi"
+  ],
+  "body": [
+   "Pemerintah Indonesia memperkuat diplomasi ekonomi menjelang Konferensi Tingkat Tinggi (KTT) G20 di Miami, Amerika Serikat, yang berlangsung pada 14-15 Desember 2026. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto dijadwalkan mendampingi Presiden Prabowo Subianto dalam forum tersebut untuk membawa kepentingan ekonomi nasional, mulai dari investasi, ketahanan energi, sampai perluasan akses pasar perdagangan. Kehadiran Indonesia menjadi penting karena forum ini akan mengesahkan deklarasi bersama yang berpotensi memengaruhi arah kebijakan ekonomi global ke depan.",
+   "Airlangga berperan sebagai pengampu Sherpa Track G20, yaitu jalur perundingan teknis yang menyiapkan substansi pembahasan sebelum pertemuan para kepala negara. Jalur ini baru menuntaskan putaran keempat Pertemuan Sherpa di Miami pada 10-12 Desember 2026, yang membahas rancangan Deklarasi Pemimpin G20 Doral yang rencananya diadopsi dalam KTT. Presidensi G20 Amerika Serikat tahun ini mengusung pendekatan yang disebut kembali ke dasar, yakni memfokuskan forum pada pertumbuhan ekonomi dan stabilitas keuangan, dengan empat agenda utama: pertumbuhan dan deregulasi, ketersediaan energi, inovasi, serta perdagangan.",
+   "Dalam proses perundingan, Indonesia memposisikan diri sebagai penjembatan kepentingan antarnegara, mendorong agar agenda pertumbuhan ekonomi global tetap memberi ruang kebijakan bagi negara berkembang dan menghasilkan manfaat yang konkret. Kepentingan yang diperjuangkan mencakup pertumbuhan ekonomi berbasis investasi dan penciptaan lapangan kerja, ketahanan serta keterjangkauan energi yang disesuaikan dengan kondisi masing-masing negara, pengembangan teknologi yang aman dan berorientasi pada manusia, serta sistem perdagangan global yang lebih adil dan seimbang.",
+   "Airlangga Hartarto menegaskan bahwa partisipasi Indonesia dalam G20 harus mampu memperkuat kepentingan nasional sekaligus memberi kontribusi nyata bagi stabilitas dan pertumbuhan ekonomi global. Ia menyatakan Indonesia akan terus mendorong kerja sama yang pragmatis, menjaga ruang kebijakan bagi negara berkembang, dan memastikan agenda G20 membuka peluang lebih besar bagi investasi, penciptaan lapangan kerja, ketahanan energi, serta peningkatan daya saing."
+  ],
+  "fotoAdegan": "Rows of national flags fluttering outside a modern convention center entrance, delegates in suits walking up wide steps, bright daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/13/6b1d7f7f0681e-menteri-koordinator-bidang-perekonomian-airlangga-hartarto-jakarta-sabtu-12122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini sebatas jadwal, Presiden Prabowo Subianto dan Menko Airlangga akan hadir di KTT G20 Miami pada 14 dan 15 Desember 2026, setelah perundingan tingkat sherpa di kota yang sama rampung pekan ini. Pihak yang berkepentingan adalah pelaku usaha yang bergantung pada investasi asing, sektor energi, dan perdagangan lintas negara, karena tiga isu itulah yang dibawa Indonesia ke meja perundingan. Berita ini belum memuat substansi konkret seperti target investasi dalam dolar atau komitmen energi yang disepakati, sebab yang ada baru rencana kehadiran dan posisi tawar Indonesia. Yang perlu ditunggu adalah teks resmi Deklarasi Pemimpin G20 Doral yang rencananya diadopsi pada 14-15 Desember 2026, karena di situ baru terlihat apakah usulan Indonesia soal ruang kebijakan bagi negara berkembang benar-benar masuk ke kesepakatan akhir.",
+  "imageV": "mxle0147"
+ },
+ {
+  "slug": "pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun",
+  "category": "BUMN",
+  "title": "PNM Pertahankan Predikat [Most Trusted] Dua Tahun Beruntun",
+  "deck": "PNM kembali masuk kategori Sangat Terpercaya dalam penilaian tata kelola CGPI 2025, mempertahankan predikat yang sama untuk tahun kedua berturut-turut.",
+  "image": "assets/img/pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun.jpg",
+  "date": "13 Desember 2026",
+  "isoDate": "2026-12-13T09:58:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483448-dua-tahun-beruntun-pnm-pertahankan-predikat-indonesia-most-trusted-company-di-c",
+  "tags": [
+   "PNM",
+   "CGPI",
+   "Tata Kelola Perusahaan",
+   "BUMN"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (Persero) atau PNM kembali meraih predikat Indonesia Most Trusted Company pada ajang Corporate Governance Perception Index (CGPI) 2025. Pencapaian ini menandai tahun kedua berturut-turut perusahaan pembiayaan ultra mikro milik negara tersebut mempertahankan predikat serupa, sekaligus menegaskan posisinya di antara perusahaan yang dinilai konsisten menjalankan prinsip tata kelola yang baik.",
+   "Penghargaan ini digelar oleh The Indonesian Institute for Corporate Governance (IICG) bersama Majalah SWA, dengan tema tahun ini mengangkat pentingnya tata kelola dalam membangun ekosistem bisnis yang sehat, adaptif, kolaboratif, dan berkelanjutan. Dalam penilaian CGPI 2025, PNM masuk kategori Sangat Terpercaya bersama 21 perusahaan lainnya, setelah melalui proses pengisian mandiri, pemeriksaan dokumen, dan pengamatan langsung yang mengukur tiga aspek, yakni struktur, proses, dan hasil tata kelola perusahaan.",
+   "Wakil Direktur Utama PNM, Sunar Basuki, mengatakan pencapaian dua tahun berturut-turut ini menjadi pengingat sekaligus dorongan bagi perusahaan untuk terus konsisten menerapkan tata kelola yang baik. \"Bagi PNM, kepercayaan bukan sekadar predikat yang diraih melalui sebuah penghargaan, tetapi amanah yang harus dijaga melalui setiap proses dan keputusan perusahaan,\" ujar Sunar, seraya menambahkan bahwa capaian ini mendorong perusahaan untuk terus memperkuat transparansi dan akuntabilitas ke depan.",
+   "Sebagai bagian dari mandat pemberdayaan, PNM berfokus membantu perempuan prasejahtera memperoleh akses pembiayaan usaha sekaligus pendampingan dalam menjalankan bisnis. Perusahaan menilai kepercayaan dari nasabah, mitra, dan pemegang saham sebagai modal penting untuk menjalankan peran tersebut secara berkelanjutan."
+  ],
+  "fotoAdegan": "Group of Indonesian women vendors arranging produce together at a small outdoor market stall, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/13/6b1e04fceef6b-dua-tahun-berturut-turut-pnm-kembali-raih-predikat-indonesia-most-trusted-company-dalam-ajang-cgpi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini murni soal predikat: PNM kembali masuk kategori Sangat Terpercaya dalam penilaian tata kelola CGPI 2025, bersama 21 perusahaan lain, setelah dinilai lewat pengisian mandiri, pemeriksaan dokumen, dan pengamatan langsung atas cara perusahaan dikelola. Yang kena dampaknya adalah pihak-pihak yang bergantung pada kepercayaan terhadap PNM, yaitu nasabah perempuan prasejahtera penerima pembiayaan usaha mikro, mitra kerja, dan pemegang saham selaku BUMN yang dimiliki negara. Berita ini tidak menyebut skor penilaian PNM secara rinci maupun data kinerja bisnis seperti jumlah nasabah yang dilayani atau tingkat kredit macet, sehingga belum bisa dipastikan apakah predikat tata kelola ini sejalan dengan perbaikan kinerja riil di lapangan. Yang perlu ditunggu adalah laporan kinerja tahunan PNM berikutnya, yang akan menunjukkan apakah tata kelola yang dipuji ini juga diikuti perbaikan terukur dalam penyaluran pembiayaan dan kualitas kreditnya.",
+  "imageV": "mxle01hc"
+ },
+ {
   "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
   "category": "Aksi Korporasi",
   "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",

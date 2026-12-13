@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara",
+  "category": "Energi",
+  "title": "Batara Grup Rintis Jalur Dagang Batu Bara ke [Enam] Negara",
+  "deck": "Batara Grup meluncurkan gagasan ekspedisi pasar batu bara ke enam negara Asia Tenggara dan China, dengan skema yang menjaga produksi dan pajak tetap di Indonesia.",
+  "image": "assets/img/batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara.jpg",
+  "date": "13 Desember 2026",
+  "isoDate": "2026-12-13T23:50:43+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483537-program-ekspedisi-ini-sokong-pasar-internasional-batu-bara-indonesia",
+  "tags": [
+   "batu bara",
+   "ekspor",
+   "pertambangan",
+   "perdagangan internasional"
+  ],
+  "body": [
+   "Perusahaan tambang swasta Bandar Tambang Nusantara Grup, atau Batara Grup, memperkenalkan gagasan bertajuk E-SAR BARA ERA, singkatan dari Ekspedisi Pasar Batu Bara Enam Negara. Program ini menyasar enam negara tujuan, yakni Vietnam, Kamboja, Thailand, Filipina, Malaysia, dan China, sebagai pasar ekspor batu bara Indonesia. Founder Batara Grup, HRM Khalilur R Ab S, menyampaikan gagasan ini di Jakarta pada Minggu, 13 Desember 2026.",
+   "Menurut Khalilur, skema dagang yang ditawarkan menempatkan Indonesia sebagai pusat produksi sekaligus sumber penerimaan negara, bukan sekadar lokasi tambang yang hasilnya dijual lewat perantara di luar negeri. Ia menyebut empat prinsip utama: produksi tetap dilakukan di Indonesia, kewajiban pajak dan pungutan dibayar di Indonesia, kontrak dagang dilakukan langsung antara perusahaan Indonesia dengan pembeli akhir di negara tujuan, dan Singapura dijadikan pusat pemasaran.",
+   "Dengan skema ini, Batara Grup berharap bisa menghubungkan produsen batu bara Indonesia langsung dengan kebutuhan energi di enam negara tersebut, tanpa melalui rantai perantara yang selama ini lazim dalam perdagangan komoditas tambang. Khalilur menegaskan bahwa inisiatif ini bukan sekadar mencari pasar baru, melainkan upaya memperkuat posisi tawar Indonesia dalam perdagangan batu bara dunia."
+  ],
+  "fotoAdegan": "Workers monitoring a conveyor belt loading coal onto a bulk cargo ship at an export terminal, overcast coastal sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/13/6b1ec5d3427fb-ilustrasi-sumber-daya-batu-bara-yang-dimiliki-ri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru sebatas gagasan skema dagang, bukan kontrak yang sudah berjalan: Batara Grup menjanjikan produksi dan pajak tetap di Indonesia, sementara kontrak jual beli dilakukan langsung dengan pembeli di enam negara dan Singapura dipakai sebagai basis pemasaran. Pihak yang berpotensi terdampak adalah perusahaan tambang batu bara yang nanti bermitra dengan Batara Grup, serta industri energi di Vietnam, Kamboja, Thailand, Filipina, Malaysia, dan China yang jadi sasaran pasar. Berita ini belum menyebut angka volume batu bara yang ditargetkan, nilai kontrak, atau nama perusahaan mitra, sehingga belum bisa dipastikan apakah skema ini sudah punya pembeli nyata atau masih tahap tawaran konsep. Yang perlu ditunggu adalah apakah muncul pengumuman kontrak dagang konkret atau dukungan resmi dari asosiasi tambang maupun pemerintah, karena itu yang akan menentukan apakah E-SAR BARA ERA menjadi jalur ekspor baru yang nyata atau sekadar wacana pemasaran satu perusahaan.",
+  "imageV": "mxm3paga"
+ },
+ {
   "slug": "rans-bantah-konflik-kepentingan-kontrak-kementerian-bumn",
   "category": "Aksi Korporasi",
   "title": "RANS: [Bantah] Konflik Kepentingan Kontrak Kementerian-BUMN",

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara",
+  "category": "Energi",
+  "title": "Batara Grup Rintis Jalur Dagang Batu Bara ke [Enam] Negara",
+  "deck": "Batara Grup meluncurkan gagasan ekspedisi pasar batu bara ke enam negara Asia Tenggara dan China, dengan skema yang menjaga produksi dan pajak tetap di Indonesia.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara.jpg",
+  "imageV": "mxm3paga",
+  "tags": [
+   "batu bara",
+   "ekspor",
+   "pertambangan",
+   "perdagangan internasional"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483537-program-ekspedisi-ini-sokong-pasar-internasional-batu-bara-indonesia"
+ },
+ {
   "slug": "rans-bantah-konflik-kepentingan-kontrak-kementerian-bumn",
   "category": "Aksi Korporasi",
   "title": "RANS: [Bantah] Konflik Kepentingan Kontrak Kementerian-BUMN",
@@ -6496,22 +6513,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DMMX_E001_d5f6275f-51cb-4947-b91d-9083d881ba47-20261204142944.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "MPRO Jawab Bursa soal Volatilitas Saham: [Tak Ada] Fakta Material",
-  "deck": "Bursa minta penjelasan soal volatilitas transaksi saham MPRO; perusahaan menyatakan belum ada fakta material maupun rencana aksi korporasi baru.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPRO",
-   "Bursa Efek Indonesia",
-   "keterbukaan informasi",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MPRO_E023A_9a4a3dda-e7dd-470f-862c-6f6c3b6a37f4-20261204134548.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "bzHuJ18TyQ0",
+  "title": "Indonesia Innovation Summit and Expo 2026",
+  "category": "Teknologi",
+  "program": "Kabar Siang",
+  "summary": "Badan Riset dan Inovasi Nasional (BRIN) menggelar Indonesia Innovation Summit and Expo 2026 di ICE BSD, Tangerang, pada 10 hingga 13 Desember, mengusung tema percepatan inovasi.",
+  "takeaway": "Ajang ini relevan bagi pembaca ekonomi karena menggambarkan arah kebijakan riset dan inovasi yang berpotensi mendorong daya saing industri dalam negeri."
+ },
+ {
   "id": "ZDlkBRJd2VQ",
   "title": "382 Ribu Tiket KA Daop 1 Jakarta Terjual Jelang Nataru",
   "category": "BUMN",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Pemerintah mempercepat program pengolahan sampah menjadi energi listrik di sejumlah wilayah, sementara pakar menjelaskan alur teknologi di balik proses tersebut.",
   "takeaway": "Proyek sampah jadi listrik menyangkut investasi infrastruktur energi dan kebijakan pengelolaan limbah yang berdampak pada anggaran daerah."
- },
- {
-  "id": "4jXMyxn9bHk",
-  "title": "Kadin Indonesia Perluas Kemitraan Internasional",
-  "category": "Bisnis",
-  "program": "Kabar Pagi",
-  "summary": "Kadin Indonesia menandatangani dua nota kesepahaman dengan mitra internasional dalam rangkaian New Asia Forum 2026 di Nusa Dua, Bali.",
-  "takeaway": "Perluasan kemitraan Kadin menunjukkan upaya memperkuat posisi dunia usaha Indonesia di pasar global."
  }
 ];

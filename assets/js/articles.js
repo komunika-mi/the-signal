@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bri-raih-skor-tertinggi-tata-kelola-2025",
+  "category": "Perbankan",
+  "title": "BRI Raih Skor [Tertinggi] Tata Kelola 2025",
+  "deck": "BRI meraih skor tertinggi 95,44 dan peringkat pertama CGPI 2025, mengungguli 40 perusahaan peserta program pemeringkatan tata kelola dari IICG dan Majalah SWA.",
+  "image": "assets/img/bri-raih-skor-tertinggi-tata-kelola-2025.jpg",
+  "date": "13 Desember 2026",
+  "isoDate": "2026-12-13T15:14:09+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483485-bri-raih-peringkat-pertama-cgpi-2025-dengan-skor-tertinggi",
+  "tags": [
+   "BRI",
+   "BBRI",
+   "tata kelola",
+   "CGPI"
+  ],
+  "body": [
+   "BRI menduduki peringkat pertama dalam Corporate Governance Perception Index (CGPI) 2025 dengan skor 95,44, predikat tertinggi dalam penilaian yaitu Sangat Tepercaya. Pencapaian ini membuat BRI unggul di antara 40 perusahaan yang ikut dalam program penilaian tata kelola tersebut, termasuk sejumlah bank besar lain di sektor perbankan.",
+   "CGPI 2025 diselenggarakan oleh Indonesian Institute for Corporate Governance (IICG) bersama Majalah SWA dengan tema Membangun Ekosistem Bisnis dalam Kerangka Good Corporate Governance. Dari 40 perusahaan peserta, 22 perusahaan memperoleh predikat Sangat Tepercaya dan 18 sisanya mendapat predikat Tepercaya. Selain BRI sebagai induk usaha, lima perusahaan yang tergabung dalam BRI Group turut meraih predikat Sangat Tepercaya pada penilaian yang sama.",
+   "Corporate Secretary BRI, Dhanny, menyebut penghargaan ini sebagai pengakuan atas upaya berkelanjutan perseroan menerapkan tata kelola yang baik di seluruh lini organisasi. Ia menegaskan bahwa penerapan GCG bagi BRI bukan sekadar pemenuhan kewajiban regulasi, melainkan fondasi dalam pengambilan keputusan bisnis, pengelolaan risiko, serta menjaga kepercayaan nasabah dan pemangku kepentingan lainnya.",
+   "Bagi BRI, hasil pemeringkatan ini sekaligus menjadi cerminan konsistensi dalam memperkuat sistem pengawasan, manajemen risiko, kepatuhan, dan mutu proses pengambilan keputusan bisnis selama ini."
+  ],
+  "fotoAdegan": "Customers queuing at teller counters inside a modern bank branch in Indonesia, bright interior lighting, documentary style",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/13/6b1e528e7f4b2-bri-raih-peringkat-pertama-cgpi-2025_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret dari berita ini adalah angkanya, BRI meraih skor 95,44 dan menduduki posisi pertama di antara 40 perusahaan peserta, sementara lima perusahaan di bawah BRI Group juga mendapat predikat tertinggi yang sama. Pihak yang terdampak langsung adalah citra tata kelola BRI di mata pemegang saham dan nasabah, karena predikat semacam ini kerap dipakai sebagai salah satu rujukan saat investor atau lembaga lain menilai risiko sebuah perusahaan. Namun berita ini belum cukup untuk membaca ke mana arah tata kelola BRI bergerak, sebab tidak ada pembanding skor CGPI BRI pada tahun-tahun sebelumnya. Yang masih dibutuhkan adalah data skor CGPI BRI di periode lalu atau laporan tata kelola tahunan perusahaan, supaya jelas apakah pencapaian ini bagian dari tren naik atau sekadar mempertahankan posisi yang sudah ada.",
+  "imageV": "mxlmlm4m"
+ },
+ {
   "slug": "gen-z-paling-bangga-produk-lokal-indeks-bbi-naik",
   "category": "UMKM",
   "title": "Gen Z Paling Bangga Produk Lokal, Indeks BBI [Naik]",

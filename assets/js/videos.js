@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "bzHuJ18TyQ0",
+  "title": "Indonesia Innovation Summit and Expo 2026",
+  "category": "Teknologi",
+  "program": "Kabar Siang",
+  "summary": "Badan Riset dan Inovasi Nasional (BRIN) menggelar Indonesia Innovation Summit and Expo 2026 di ICE BSD, Tangerang, pada 10 hingga 13 Desember, mengusung tema percepatan inovasi.",
+  "takeaway": "Ajang ini relevan bagi pembaca ekonomi karena menggambarkan arah kebijakan riset dan inovasi yang berpotensi mendorong daya saing industri dalam negeri.",
+  "terbit": "2026-12-13T06:36:07+00:00"
+ },
+ {
   "id": "ZDlkBRJd2VQ",
   "title": "382 Ribu Tiket KA Daop 1 Jakarta Terjual Jelang Nataru",
   "category": "BUMN",

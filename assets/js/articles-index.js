@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bri-raih-skor-tertinggi-tata-kelola-2025",
+  "category": "Perbankan",
+  "title": "BRI Raih Skor [Tertinggi] Tata Kelola 2025",
+  "deck": "BRI meraih skor tertinggi 95,44 dan peringkat pertama CGPI 2025, mengungguli 40 perusahaan peserta program pemeringkatan tata kelola dari IICG dan Majalah SWA.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/bri-raih-skor-tertinggi-tata-kelola-2025.jpg",
+  "imageV": "mxlmlm4m",
+  "tags": [
+   "BRI",
+   "BBRI",
+   "tata kelola",
+   "CGPI"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483485-bri-raih-peringkat-pertama-cgpi-2025-dengan-skor-tertinggi"
+ },
+ {
   "slug": "gen-z-paling-bangga-produk-lokal-indeks-bbi-naik",
   "category": "UMKM",
   "title": "Gen Z Paling Bangga Produk Lokal, Indeks BBI [Naik]",
@@ -6495,22 +6512,6 @@ var ARTICLES = [
    "petrokimia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TPIA_E019_4dae2dfa-e707-4222-9a2a-53d0bf03bc04-20261204134405.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "atic-direksi-adriansyah-tambah-37-600-saham-hak-suara-0-046",
-  "category": "Aksi Korporasi",
-  "title": "ATIC: Direksi Adriansyah [Tambah] 37.600 Saham, Hak Suara 0,046%",
-  "deck": "Direksi ATIC Adriansyah Adnan membeli 37.600 saham pada 2 Desember 2026, menambah kepemilikannya menjadi 1.323.100 lembar.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATIC",
-   "Anabatic Technologies",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-0748-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

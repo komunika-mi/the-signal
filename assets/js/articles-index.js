@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "gen-z-paling-bangga-produk-lokal-indeks-bbi-naik",
+  "category": "UMKM",
+  "title": "Gen Z Paling Bangga Produk Lokal, Indeks BBI [Naik]",
+  "deck": "Survei Kemendag: Gen Z paling bangga pada produk dalam negeri, indeks BBI nasional naik ke 80,19 poin, dan aturan baru wajibkan e-commerce utamakan produk lokal.",
+  "date": "13 Desember 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "Bangga Buatan Indonesia",
+   "UMKM",
+   "e-commerce",
+   "survei konsumen"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indeks-bbi-naik-gen-z-paling-bangga-produk-dalam-negeri",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami",
   "category": "Global",
   "title": "Airlangga Dampingi Presiden Prabowo di KTT [G20] Miami",
@@ -212,7 +228,7 @@ var ARTICLES = [
   "title": "Business Matching Kemendag Capai [US$364,72] Juta hingga November",
   "deck": "Kemendag mencatat hasil business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November 2026, dengan US$77,46 juta sudah berupa pesanan pembelian nyata.",
   "date": "12 Desember 2026",
-  "image": "assets/img/batik-umkm.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "Kemendag",
    "UMKM",
@@ -2521,7 +2537,7 @@ var ARTICLES = [
   "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
   "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
   "date": "9 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -4346,7 +4362,7 @@ var ARTICLES = [
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
   "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
   "date": "7 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "SETARA",
@@ -4362,7 +4378,7 @@ var ARTICLES = [
   "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
   "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
   "date": "7 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -4939,7 +4955,7 @@ var ARTICLES = [
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
   "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
   "date": "7 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "MBG",
    "KPPU",
@@ -5645,7 +5661,7 @@ var ARTICLES = [
   "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
   "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
   "date": "4 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "Harbolnas",
    "UMKM",
@@ -6495,22 +6511,6 @@ var ARTICLES = [
    "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-0748-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uvcr-trimegah-sumber-mas-tambah-43-3-juta-saham-hak-suara-23-05",
-  "category": "Aksi Korporasi",
-  "title": "UVCR: Trimegah Sumber Mas [Tambah] 43,3 Juta Saham, Hak Suara 23,05%",
-  "deck": "Trimegah Sumber Mas membeli 43,3 juta saham UVCR secara tidak langsung lewat repurchase agreement pada 2 Desember 2026, menaikkan hak suaranya ke 23,05 persen.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UVCR",
-   "Trimegah Karya Pratama",
-   "kepemilikan saham",
-   "Trimegah Sumber Mas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3648-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-kirim-150-ton-beras-untuk-warga-wamena",
+  "category": "BUMN",
+  "title": "BULOG Kirim [150] Ton Beras untuk Warga Wamena",
+  "deck": "Perum BULOG mengirim 150 ton beras darurat dan menyiapkan ribuan paket bantuan pangan lain untuk warga Jayawijaya yang terdampak kerusuhan di Wamena.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/bulog-kirim-150-ton-beras-untuk-warga-wamena.jpg",
+  "imageV": "mxn9kwlc",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Bantuan Pangan",
+   "Papua Pegunungan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/13/tindak-lanjuti-agenda-wapres-amran-bulog-gerak-cepat-turun-ke-wamena/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "ri-as-sepakati-kerja-sama-usd3-4-miliar-di-g20-miami",
+  "category": "Global",
+  "title": "RI-AS Sepakati Kerja Sama [USD3,4 Miliar] di G20 Miami",
+  "deck": "Indonesia dan Amerika Serikat menyepakati tujuh proyek kerja sama senilai USD3,4 miliar di sela KTT G20 Miami, mencakup energi, teknologi, siber, SDM, dan pertahanan.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/tambang-mineral.jpg",
+  "tags": [
+   "G20 Miami",
+   "Indonesia-AS",
+   "Investasi",
+   "Hilirisasi Mineral"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7304/diplomasi-ekonomi-ktt-g20-miami-hasilkan-tujuh-komitmen-kerja-sama-indonesiaas-senilai-usd34-miliar",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",
+  "category": "Bisnis",
+  "title": "Harga [Ayam] di Kupang Lampaui Acuan Jelang Nataru",
+  "deck": "Harga bapok di Kupang umumnya terkendali jelang Nataru, tapi daging ayam dan gula pasir masih di atas harga acuan pemerintah akibat ketergantungan pasokan luar daerah.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/harga-ayam-di-kupang-lampaui-acuan-jelang-nataru.jpg",
+  "imageV": "mxn9l10q",
+  "tags": [
+   "Kemendag",
+   "harga pangan",
+   "NTT",
+   "Nataru"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harga-bapok-di-kupang-terkendali-kemendag-optimalkan-perdagangan-antarpulau",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
   "category": "Aksi Korporasi",
   "title": "RELI: Reliance Capital [Jual] 4,17 Juta Saham, Hak Suara 84,21%",
@@ -6465,57 +6517,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "sourceUrl": "https://kkp.go.id/news/news-detail/satgas-p2bbl-berhasil-gagalkan-upaya-penyelundupan-619-ribu-ekor-bbl-senilai-rp9265-m-krJY.html",
   "sourceLabel": "Kementerian Kelautan dan Perikanan"
- },
- {
-  "slug": "indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp",
-  "category": "Global",
-  "title": "Indonesia-Inggris Rintis [CEPA] di Tengah Proses Aksesi CPTPP",
-  "deck": "Indonesia dan Inggris menyepakati pembahasan paralel perjanjian dagang bilateral I-UK CEPA dan aksesi Indonesia ke CPTPP, menjelang berakhirnya skema preferensi tarif DCTS pada 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/indonesia-inggris-rintis-cepa-di-tengah-proses-aksesi-cptpp.jpg",
-  "imageV": "mx91fner",
-  "tags": [
-   "CPTPP",
-   "Inggris",
-   "I-UK CEPA",
-   "DCTS"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/bertemu-mendag-inggris-wamendag-roro-dorong-kemitraan-dan-aksesi-cptpp",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester",
-  "category": "Global",
-  "title": "Wamendag Paparkan [Strategi] Dagang RI di Universitas Manchester",
-  "deck": "Wamendag Dyah Roro Esti memaparkan strategi dagang Indonesia dalam kuliah tamu di Manchester, sambil menyinggung surplus dagang Oktober 2026 senilai US$1,65 miliar.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/wamendag-paparkan-strategi-dagang-ri-di-universitas-manchester.jpg",
-  "imageV": "mx91fpig",
-  "tags": [
-   "perdagangan internasional",
-   "Kementerian Perdagangan",
-   "ekspor",
-   "UMKM"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/strategi-indonesia-perkuat-daya-saing-perdagangan-global",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "eral-direksi-djohan-sutanto-tambah-170-000-saham-suara-0-03",
-  "category": "Aksi Korporasi",
-  "title": "ERAL: Direksi Djohan Sutanto [Tambah] 170.000 Saham, Suara 0,03%",
-  "deck": "Direksi ERAL Djohan Sutanto menambah 170.000 saham secara tidak langsung pada 3 November 2026, hak suara tetap 0,03 persen.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ERAL",
-   "Djohan Sutanto",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1315-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

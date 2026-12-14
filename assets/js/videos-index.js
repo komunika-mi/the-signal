@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "nbs7h9YxVok",
+  "title": "Merintis Bisnis dan Membangun Mimpi dari Nol",
+  "category": "UMKM",
+  "program": "Inspirasi Pagi",
+  "summary": "Segmen ini membahas bahwa merintis bisnis dari nol membutuhkan keberanian mengambil langkah kecil, konsistensi, serta perencanaan matang agar usaha bisa bertahan dan memberi dampak.",
+  "takeaway": "Relevan bagi pembaca yang ingin memulai usaha karena memaparkan prinsip dasar membangun bisnis secara bertahap."
+ },
+ {
+  "id": "IdvnlS20Q6c",
+  "title": "KAI Daop 3 Cirebon Siapkan 76 Ribu Lebih Tiket Nataru",
+  "category": "BUMN",
+  "program": "Kabar Petang",
+  "summary": "PT KAI Daop 3 Cirebon menyiapkan 76.680 tempat duduk untuk melayani penumpang selama masa Angkutan Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Penting bagi pembaca karena menggambarkan kesiapan BUMN transportasi menghadapi lonjakan mobilitas masyarakat saat libur akhir tahun."
+ },
+ {
   "id": "r4jppHItOoU",
   "title": "Pertumbuhan Ekonomi di Tengah Tantangan Daya Beli Masyarakat",
   "category": "Makroekonomi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Presiden Prabowo Subianto meresmikan proyek pengolahan sampah menjadi energi listrik (PSEL) berkapasitas 21 megawatt di Palembang.",
   "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai investasi infrastruktur energi baru berbasis pengolahan limbah perkotaan."
- },
- {
-  "id": "o97Wb_W58wc",
-  "title": "Presiden Prabowo: Sampah Jadi Masalah Nasional",
-  "category": "Energi",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menyebut pengelolaan sampah sebagai masalah nasional saat meresmikan proyek sampah menjadi energi listrik berkapasitas 21 megawatt di Palembang.",
-  "takeaway": "Pernyataan ini menunjukkan arah kebijakan pemerintah mendorong investasi energi alternatif sebagai solusi masalah limbah perkotaan."
- },
- {
-  "id": "E8EwHEWotUk",
-  "title": "Presiden Prabowo Resmikan Pabrik Sampah Jadi Energi Listrik",
-  "category": "Energi",
-  "program": "tvOneNews",
-  "summary": "Presiden Prabowo Subianto meresmikan pabrik pengolahan sampah menjadi energi listrik saat kunjungan kerja ke Sumatra Selatan, Senin (7/12/2026).",
-  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menyangkut diversifikasi sumber energi dari limbah, yang berpotensi membuka peluang investasi di sektor energi terbarukan daerah."
  }
 ];

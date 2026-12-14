@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "nbs7h9YxVok",
+  "title": "Merintis Bisnis dan Membangun Mimpi dari Nol",
+  "category": "UMKM",
+  "program": "Inspirasi Pagi",
+  "summary": "Segmen ini membahas bahwa merintis bisnis dari nol membutuhkan keberanian mengambil langkah kecil, konsistensi, serta perencanaan matang agar usaha bisa bertahan dan memberi dampak.",
+  "takeaway": "Relevan bagi pembaca yang ingin memulai usaha karena memaparkan prinsip dasar membangun bisnis secara bertahap.",
+  "terbit": "2026-12-14T11:57:42+00:00"
+ },
+ {
+  "id": "IdvnlS20Q6c",
+  "title": "KAI Daop 3 Cirebon Siapkan 76 Ribu Lebih Tiket Nataru",
+  "category": "BUMN",
+  "program": "Kabar Petang",
+  "summary": "PT KAI Daop 3 Cirebon menyiapkan 76.680 tempat duduk untuk melayani penumpang selama masa Angkutan Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Penting bagi pembaca karena menggambarkan kesiapan BUMN transportasi menghadapi lonjakan mobilitas masyarakat saat libur akhir tahun.",
+  "terbit": "2026-12-14T11:14:20+00:00"
+ },
+ {
   "id": "r4jppHItOoU",
   "title": "Pertumbuhan Ekonomi di Tengah Tantangan Daya Beli Masyarakat",
   "category": "Makroekonomi",

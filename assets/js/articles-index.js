@@ -5,6 +5,51 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "fasilitas-kredit-grpm-rp19-miliar-dari-bsi-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit GRPM Rp19 Miliar dari BSI: [Modal Kerja]",
+  "deck": "GRPM menandatangani fasilitas pembiayaan rekening koran syariah Rp19 miliar dengan Bank Syariah Indonesia untuk menopang modal kerja.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GRPM"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_GRPM_E019_d456cba3-f406-4eb7-ab0d-b7a854da7749-20261214115824.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pcar-pool-advista-beli-5-juta-saham-hak-suara-jadi-5-06",
+  "category": "Aksi Korporasi",
+  "title": "PCAR: Pool Advista [Beli] 5 Juta Saham, Hak Suara Jadi 5,06%",
+  "deck": "PT Pool Advista Indonesia, direksi PCAR, membeli 5 juta saham PCAR seharga Rp75 per saham pada 11 Desember 2026, menaikkan hak suaranya dari 4,63% menjadi 5,06%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PCAR",
+   "kepemilikan saham",
+   "direksi",
+   "Pool Advista"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8250-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pefindo-pertahankan-peringkat-inkp-di-ida",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Tahap IV INKP Rp1,5 Triliun: [Dicatatkan] di BEI 18 Desember",
+  "deck": "INKP menerbitkan Obligasi Tahap IV Rp1,5 triliun, Sukuk Mudharabah Tahap IV Rp500 miliar, dan Obligasi USD Tahap III US$25 juta, dicatatkan di BEI 18 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "Obligasi Berkelanjutan",
+   "Sukuk Mudharabah",
+   "Pasar Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
   "category": "BUMN",
   "title": "BULOG Kirim Bantuan Pangan ke Papua, Wamena Jalur [Darurat]",
@@ -56,6 +101,102 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483589-vktr-mulai-pengiriman-bus-listrik-untuk-transjakarta-melalui-mayasari-bakti"
+ },
+ {
+  "slug": "rupslb-mapi-20-januari-2027-jadwal-dps-28-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MAPI 20 Januari 2027: [Jadwal] DPS 28 Desember 2026",
+  "deck": "MAPI menjadwalkan RUPSLB pada 20 Januari 2027 di Jakarta, dengan batas pencatatan pemegang saham yang berhak hadir pada 28 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MAPI",
+   "RUPSLB",
+   "Mitra Adiperkasa",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MAPI_E001_5add192a-205d-4bd2-8f8a-2fe80b274481-20261214105708.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "arko-direksi-tambah-1-51-juta-saham-hak-suara-ke-0-61",
+  "category": "Aksi Korporasi",
+  "title": "ARKO: Direksi [Tambah] 1,51 Juta Saham, Hak Suara ke 0,61%",
+  "deck": "Direksi Arkora Hydro, Aldo Henry Artoko, membeli 1.513.300 saham ARKO pada 9-11 Desember 2026, mengangkat hak suaranya dari 0,56% menjadi 0,61%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0200-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akpi-komisaris-henry-liem-jual-994-000-saham-suara-jadi-0-047",
+  "category": "Aksi Korporasi",
+  "title": "AKPI: Komisaris Henry Liem [Jual] 994.000 Saham, Suara Jadi 0,047%",
+  "deck": "Komisaris AKPI Henry Liem menjual 994.000 saham pada 11 Desember 2026, memangkas kepemilikannya dari 1,28 juta menjadi 288.359 lembar.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AKPI",
+   "Argha Karya Prima Industry",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8268-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-sukuk-smii-rp4-6-triliun-penawaran-14-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi & Sukuk SMII Rp4,6 Triliun: [Penawaran] 14-15 Desember",
+  "deck": "SMII menawarkan obligasi Rp3,37 triliun dan sukuk mudharabah Rp1,24 triliun pada 14-15 Desember 2026, dengan peringkat tertinggi idAAA dari Pefindo.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bold-fitch-tempatkan-peringkat-ke-rating-watch-negative",
+  "category": "Aksi Korporasi",
+  "title": "BOLD: Fitch Tempatkan Peringkat ke [Rating Watch Negative]",
+  "deck": "Fitch menempatkan peringkat kredit BUMA dan obligasi/sukuknya ke status Rating Watch Negative pada 3 Desember 2026, menyusul proposal restrukturisasi utang yang sebagian ditolak kreditor.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "Fitch Ratings",
+   "Rating Watch Negative",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_ee255cc7-293a-41e3-a4e1-b31ab9eb0fac-20261214093058.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bq-waran-towrbqcz6a-disesuaikan-ikuti-dividen-towr-rp7-81-saham",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran TOWRBQCZ6A [Disesuaikan] Ikuti Dividen TOWR Rp7,81/Saham",
+  "deck": "BQ menyesuaikan rasio dan harga pelaksanaan waran terstruktur TOWRBQCZ6A menyusul dividen interim TOWR Rp7,81 per saham yang cum dividen 16 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BQ",
+   "TOWR",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E019_995ebbb2-be7d-4611-a80e-8454afba6585-20261214091736.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
@@ -6376,150 +6517,6 @@ var ARTICLES = [
    "dividen interim"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ZP_E019_2a2fca2c-30d0-4e2c-9e1f-4d583bde0b9a-20261204163527.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-dr-disesuaikan-usai-unvr-bagi-dividen-rp60-saham",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur DR [Disesuaikan] usai UNVR Bagi Dividen Rp60/Saham",
-  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur DR berbasis UNVR, menyusul dividen tunai UNVR Rp60 per saham senilai Rp2,28 triliun.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "UNVR",
-   "Waran Terstruktur",
-   "Dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DR_E019_4912911b-6f7b-428a-a256-a187c7e582ce-20261204163130.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "okas-direksi-ratno-paskalis-tambah-1-juta-saham-suara-0-042",
-  "category": "Aksi Korporasi",
-  "title": "OKAS: Direksi Ratno Paskalis [Tambah] 1 Juta Saham, Suara 0,042%",
-  "deck": "Direksi OKAS Ratno Paskalis Hendrawan membeli 1 juta saham pada 2-3 Desember 2026, hak suaranya naik dari 0% menjadi 0,042%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-5153-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-cmpp-9-desember-ebitda-minus-rp530-miliar-di-q3",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose CMPP 9 Desember: EBITDA [Minus] Rp530 Miliar di Q3",
-  "deck": "Materi Public Expose tahunan CMPP: EBITDA kuartal III 2026 berbalik rugi Rp530 miliar dari untung Rp172 miliar, pesawat menyusut dari 29 ke 23 unit.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CMPP",
-   "AirAsia Indonesia",
-   "Public Expose",
-   "EBITDA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CMPP_E003_8a1e3881-c866-4bb8-9b2f-bf8e87ee8a02-20261204155930.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sdpc-wajibkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "SDPC Wajibkan Dematerialisasi Saham [Warkat], Tenggat 6 Mei 2030",
-  "deck": "Millennium Pharmacon International (SDPC) mengumumkan dematerialisasi saham warkat sesuai POJK 9/2025, dengan tenggat konversi 6 Mei 2030 sebelum saham dianggap tidak diklaim.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SDPC",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDPC_E019_a5f4cd0c-9f77-4809-ae2a-924fdb2d292c-20261204155308.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-bbsi-12-januari-2027-dps-pemegang-saham-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BBSI 12 Januari 2027: [DPS] Pemegang Saham 18 Desember",
-  "deck": "Krom Bank Indonesia (BBSI) menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta Design Center. Pemegang saham yang tercatat per 18 Desember 2026 berhak hadir, pemanggilan resmi terbit 21 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BBSI",
-   "RUPSLB",
-   "Krom Bank Indonesia",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BBSI_E001_32455b66-033c-4ed2-b69f-db6b631a9b61-20261204155203.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bksl-samuel-sekuritas-indonesia-jual-224-1-juta-saham-suara-5-18",
-  "category": "Aksi Korporasi",
-  "title": "BKSL: Samuel Sekuritas Indonesia [Jual] 224,1 Juta Saham, Suara 5,18%",
-  "deck": "Samuel Sekuritas Indonesia, pelapor berstatus Direksi BKSL, melepas 224,1 juta saham lewat pencairan repo pada 4 Desember 2026, hak suara turun ke 5,18%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BKSL",
-   "Sentul City",
-   "kepemilikan saham",
-   "repo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3695-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-nest-sewa-kantor-dari-swiftlet-rp18-juta",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi NEST: [Sewa] Kantor dari Swiftlet Rp18 Juta",
-  "deck": "NEST menyewa ruang kantor dari PT Swiftlet Life Science Industry, pemegang saham utamanya, senilai Rp18 juta, dinyatakan wajar tanpa penilai independen.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NEST",
-   "transaksi afiliasi",
-   "Swiftlet Life Science Industry",
-   "sewa kantor"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NEST_E025A_8aa03f64-4dc8-494b-95e4-0543d4c1c430-20261204153149.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-tugu-9-desember-laba-9m26-naik-17-4-jadi-rp495-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose TUGU 9 Desember: [Syariah] Tuntas 31 Desember",
-  "deck": "Public Expose TUGU 9 Desember dihadiri 57 peserta; sesi tanya jawab ungkap pengalihan unit syariah ditargetkan tuntas 31 Desember, laba 9M26 tetap naik 17,4 persen jadi Rp495 miliar.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TUGU",
-   "Public Expose",
-   "unit syariah",
-   "asuransi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TUGU_E003_5104a77d-b587-4af2-9bd3-983622927d2f-20261204152444.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-bnii-pinjam-pakai-kantor-aeii-rp60-juta-tahun",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BNII: [Pinjam Pakai] Kantor AEII Rp60 Juta/Tahun",
-  "deck": "BNII menandatangani perjanjian pinjam pakai dua ruang kantor cabang dengan anak usahanya, AEII, senilai Rp60 juta per tahun untuk periode lima tahun.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BNII",
-   "transaksi afiliasi",
-   "Maybank Indonesia",
-   "AEII"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BNII_E025A_0e07566c-b331-4604-a68f-f62677883f5d-20261204150638.pdf",
   "sourceLabel": "IDX"
  }
 ];

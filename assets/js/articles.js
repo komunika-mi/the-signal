@@ -3,6 +3,125 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "fasilitas-kredit-grpm-rp19-miliar-dari-bsi-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit GRPM Rp19 Miliar dari BSI: [Modal Kerja]",
+  "deck": "GRPM menandatangani fasilitas pembiayaan rekening koran syariah Rp19 miliar dengan Bank Syariah Indonesia untuk menopang modal kerja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T11:58:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_GRPM_E019_d456cba3-f406-4eb7-ab0d-b7a854da7749-20261214115824.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GRPM",
+  "tags": [
+   "GRPM"
+  ],
+  "body": [
+   "PT Graha Prima Mentari Tbk (GRPM), distributor minuman berkarbonasi, menandatangani Perjanjian Pembiayaan Rekening Koran Syariah dengan PT Bank Syariah Indonesia (Persero) Tbk pada 11 Desember 2026. Nilai pokok fasilitas kredit ini Rp19 miliar, sebagaimana disampaikan dalam keterbukaan informasi bernomor 1-201/GRPM-CORP/XII/2026 yang diterbitkan 14 Desember 2026.",
+   "Perseroan menyebut transaksi ini memberikan tambahan fleksibilitas keuangan untuk mendukung kebutuhan modal kerja dan kas operasional sehari-hari. Keterbukaan informasi ini ditandatangani oleh Lili Solihah atas nama perseroan.",
+   "Dalam surat pernyataan terpisah yang ditandatangani Corporate Secretary Agus Susanto, Dewan Komisaris dan Direksi GRPM menegaskan bahwa transaksi ini tidak mengandung benturan kepentingan dan bukan merupakan transaksi afiliasi sebagaimana diatur dalam POJK Nomor 42/POJK.04/2020. Perseroan juga menyatakan seluruh informasi material terkait transaksi ini telah diungkapkan secara lengkap."
+  ],
+  "fotoAdegan": "",
+  "takeaway": "Laporan ini kami nilai netral bagi fundamental GRPM: fasilitas kredit baru menambah dana segar yang bisa dipakai sewaktu-waktu, tapi di sisi lain menambah beban utang dan kewajiban pembayaran ke depan, jadi dua sisinya saling menyeimbangkan. Pos yang tersentuh adalah arus kas dan beban bunga, karena rekening koran syariah ini pada dasarnya kredit modal kerja yang fleksibel, bisa ditarik dan dilunasi berulang sesuai kebutuhan kas perusahaan, hanya saja memakai skema bagi hasil atau imbal jasa sesuai prinsip syariah dan bukan bunga konvensional, sehingga menambah kewajiban yang harus dibayar perseroan ke kreditur. Dokumen ini tidak mencantumkan tenor, biaya, atau jadwal pencairan fasilitas, sehingga belum bisa dinilai seberapa besar manfaatnya dibanding beban yang ditimbulkan. Yang perlu dipantau selanjutnya adalah bagaimana dana ini benar-benar terpakai, yang baru akan terlihat dari laporan keuangan GRPM pada kuartal mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material atas Penandatanganan Fasilitas Pinjaman"
+ },
+ {
+  "slug": "pcar-pool-advista-beli-5-juta-saham-hak-suara-jadi-5-06",
+  "category": "Aksi Korporasi",
+  "title": "PCAR: Pool Advista [Beli] 5 Juta Saham, Hak Suara Jadi 5,06%",
+  "deck": "PT Pool Advista Indonesia, direksi PCAR, membeli 5 juta saham PCAR seharga Rp75 per saham pada 11 Desember 2026, menaikkan hak suaranya dari 4,63% menjadi 5,06%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T11:45:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8250-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PCAR",
+  "tags": [
+   "PCAR",
+   "kepemilikan saham",
+   "direksi",
+   "Pool Advista"
+  ],
+  "body": [
+   "PT Pool Advista Indonesia Tbk, yang berkedudukan sebagai anggota direksi PT Prima Cakrawala Abadi Tbk (PCAR), melaporkan kepada Otoritas Jasa Keuangan bahwa pihaknya membeli 5.000.000 saham PCAR pada 11 Desember 2026. Transaksi dilakukan secara tidak langsung dengan skema repurchase agreement, pada harga Rp75 per saham, sehingga nilai transaksinya sekitar Rp375 juta. Tujuan transaksi disebutkan dalam laporan sebagai investasi portofolio.",
+   "Dengan tambahan ini, jumlah saham PCAR yang dikuasai Pool Advista Indonesia naik dari 54.078.900 lembar menjadi 59.078.900 lembar. Porsi hak suaranya di PCAR pun naik dari 4,63 persen menjadi 5,06 persen, melewati ambang 5 persen yang membuat kepemilikannya kini masuk kategori signifikan. Kenaikan 5 juta lembar itu setara dengan tambahan sekitar 9,25 persen dari jumlah saham yang sudah dimiliki Pool Advista sebelumnya."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, morning light, pedestrians walking below",
+  "takeaway": "Laporan ini condong positif, sebab direksi menambah kepemilikan saham sendiri secara tunai, bukan melepasnya, dan tambahan sebesar 9,25 persen dari kepemilikan sebelumnya tergolong cukup besar untuk dibaca sebagai tanda keyakinan, bukan sekadar formalitas. Yang berubah di sini adalah peta pemegang saham dan hak suara, yakni porsi suara Pool Advista di PCAR yang naik dari 4,63 persen menjadi 5,06 persen dan melewati ambang 5 persen yang membuat kepemilikannya wajib dipantau lebih ketat; jumlah saham PCAR yang beredar di pasar sendiri tidak berubah, jadi laba per saham investor lain tidak ikut terdilusi oleh transaksi ini. Yang perlu dipantau berikutnya adalah apakah Pool Advista akan terus menambah porsinya sampai mendekati atau melewati status pemegang saham pengendali, yang biasanya memicu kewajiban keterbukaan baru dari PCAR.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "pefindo-pertahankan-peringkat-inkp-di-ida",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Tahap IV INKP Rp1,5 Triliun: [Dicatatkan] di BEI 18 Desember",
+  "deck": "INKP menerbitkan Obligasi Tahap IV Rp1,5 triliun, Sukuk Mudharabah Tahap IV Rp500 miliar, dan Obligasi USD Tahap III US$25 juta, dicatatkan di BEI 18 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T11:43:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "Obligasi Berkelanjutan",
+   "Sukuk Mudharabah",
+   "Pasar Modal"
+  ],
+  "body": [
+   "PT Indah Kiat Pulp & Paper Tbk (INKP) menetapkan jadwal penerbitan tahap terbaru dari tiga instrumen utang berkelanjutannya: Obligasi Berkelanjutan VI Tahap IV senilai maksimum Rp1,5 triliun, Sukuk Mudharabah Berkelanjutan V Tahap IV senilai maksimum Rp500 miliar, dan Obligasi USD Berkelanjutan III Tahap III senilai maksimum US$25 juta. Masa penawaran umum dimulai 14 Desember 2026, penjatahan pada 15 Desember, pengembalian uang pemesanan serta distribusi elektronik obligasi dan sukuk pada 17 Desember, dan pencatatan di Bursa Efek Indonesia pada 18 Desember 2026.",
+   "Obligasi Tahap IV ini terbagi dua seri: Seri A berbunga tetap 10,25 persen per tahun selama tiga tahun, dan Seri B 10,75 persen per tahun selama lima tahun, dengan pelunasan penuh di akhir masa jatuh tempo. Sukuk Mudharabah Tahap IV memakai skema bagi hasil dengan indikasi setara 10,25 persen (Seri A, tiga tahun) dan 10,75 persen (Seri B, lima tahun) per tahun. Obligasi USD Tahap III berbunga 7,00 persen (Seri A, tiga tahun) dan 7,50 persen (Seri B, lima tahun). Bunga dan bagi hasil dibayar setiap tiga bulan, dengan pembayaran pertama pada 17 Maret 2027, dan jatuh tempo pada 17 Desember 2029 untuk Seri A serta 17 Desember 2031 untuk Seri B. Penjaminan dilakukan sejumlah sekuritas antara lain Aldiracita Sekuritas, BCA Sekuritas, BNI Sekuritas, Indo Premier Sekuritas, Mandiri Sekuritas, dan Trimegah Sekuritas, dengan PT Bank KB Indonesia Tbk sebagai wali amanat.",
+   "Penerbitan tahap IV ini melanjutkan program penawaran umum berkelanjutan yang sudah berjalan sejak awal 2026. Untuk Obligasi Berkelanjutan VI, Perseroan sebelumnya sudah menerbitkan Tahap I senilai Rp628,095 miliar, Tahap II Rp2,275 triliun, dan Tahap III Rp2 triliun, dari target total Rp10 triliun. Sukuk Mudharabah Berkelanjutan V sudah menerbitkan Tahap I Rp811,105 miliar, Tahap II Rp2,331 triliun, dan Tahap III Rp1,5 triliun, dari target total Rp10 triliun. Obligasi USD Berkelanjutan III sudah menerbitkan Tahap I US$15,52 juta dan Tahap II US$13,76 juta, dari target total US$100 juta.",
+   "Dalam dokumen ini, INKP juga mencantumkan peringkat yang sudah diperoleh untuk ketiga instrumen tersebut: idA+ dari PEFINDO, yang baru saja ditegaskan ulang lewat rapat 9 Desember 2026 untuk periode pemantauan sampai 1 Desember 2027, serta peringkat irAA dari PT Kredit Rating Indonesia (KRI) untuk obligasi dan obligasi dolar, dan irAA(sy) untuk sukuk. Seluruh tahap penerbitan di bawah program ini, termasuk tahap IV, harus rampung sebelum pernyataan pendaftaran efektif berakhir masa berlakunya pada 13 Maret 2028."
+  ],
+  "fotoAdegan": "Stacks of brown paper rolls in a large pulp and paper mill warehouse, forklift moving between rows, industrial lighting",
+  "takeaway": "Laporan ini netral bagi INKP karena penerbitan Tahap IV ini sudah sesuai rencana pagu besar yang diumumkan sejak awal, bukan utang baru di luar rencana, dan dua lembaga pemeringkat tetap memberi skor yang relatif baik untuk instrumen ini. Yang tersentuh adalah beban bunga dan arus kas perusahaan, karena kupon 10,25 sampai 10,75 persen untuk rupiah dan 7 sampai 7,5 persen untuk dolar itu harus dibayar setiap tiga bulan mulai 17 Maret 2027, sementara jumlah utang obligasi dan sukuk yang beredar terus mendekati batas pagu Rp10 triliun per instrumen rupiah dan US$100 juta untuk instrumen dolar. Yang perlu dipantau berikutnya adalah pencatatan resmi di Bursa Efek Indonesia pada 18 Desember 2026, pembayaran bunga dan bagi hasil pertama pada 17 Maret 2027, serta evaluasi ulang peringkat PEFINDO saat periode pemantauan berakhir pada 1 Desember 2027.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Sertifikat PEFINDO Tentang Pemantauan Pemeringkatan atas ObligasiBerkelanjutan, Obligasi USD Berkelanjutan dan Sukuk Mudharabah Berkelanjutan PT Indah",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Masa penawaran umum Obligasi, Sukuk Mudharabah, dan Obligasi USD Tahap IV/III dimulai"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Pengembalian uang pemesanan dan distribusi elektronik obligasi/sukuk"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-17",
+    "acara": "Pembayaran bunga/bagi hasil pertama"
+   },
+   {
+    "tanggal": "2027-12-01",
+    "acara": "Berakhirnya periode pemantauan peringkat idA+ saat ini"
+   },
+   {
+    "tanggal": "2028-03-13",
+    "acara": "Batas akhir masa penerbitan dari pernyataan pendaftaran efektif"
+   }
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-14T11:07:37",
+    "ringkas": "INKP menjadwalkan penerbitan Tahap IV obligasi Rp1,5 triliun, sukuk Rp500 miliar, dan obligasi dolar US$25 juta, dicatat di BEI 18 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_cde3cdaf-7e0b-4b9c-9b46-292b45372190-20261214110740.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasi Tambahan dan/atau Perbaikan atas Informasi Tambahan Ringkas dalam rangka Penawaran Umum Berkelanjutan Obligasi Berkelanjutan VI Indah Kiat Pulp & Paper Tahap IV Tahun 2026, Sukuk Mudharabah Berkelanjutan V Indah Kiat Pulp & Paper Tahap IV Tahun 2026 dan Obligasi USD Berkelanjutan III Indah Kiat Pulp & Paper Tahap III Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-14T11:07:37"
+ },
+ {
   "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
   "category": "BUMN",
   "title": "BULOG Kirim Bantuan Pangan ke Papua, Wamena Jalur [Darurat]",
@@ -83,6 +202,241 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah status proyek bus listrik Transjakarta, dari sekadar kontrak pemesanan 52 unit menjadi mulai ada unit yang benar-benar dikirim, meski baru dua unit yang terealisasi. Yang terdampak langsung adalah Mayasari Bakti sebagai operator pemesan, Transjakarta beserta penumpang BRT Jakarta yang nantinya naik bus ini, serta rantai pemasok nasional seperti Laksana, SongZ, EasyGo, dan VKTR Sakti Industries yang kebagian pekerjaan produksi. Soal arahnya, VKTR menargetkan 30 unit tuntas sampai 31 Desember 2026, padahal saat berita ini terbit baru dua unit yang terkirim dan waktu tersisa tinggal belasan hari, sehingga ada dua kemungkinan: produksi dikebut drastis dalam sisa waktu itu, atau target meleset dan baru benar-benar tercapai belakangan. Yang akan memastikan skenario mana yang benar adalah angka riil unit yang diserahterimakan saat tenggat 31 Desember 2026 itu jatuh tempo.",
   "imageV": "mxmrdbyj"
+ },
+ {
+  "slug": "rupslb-mapi-20-januari-2027-jadwal-dps-28-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MAPI 20 Januari 2027: [Jadwal] DPS 28 Desember 2026",
+  "deck": "MAPI menjadwalkan RUPSLB pada 20 Januari 2027 di Jakarta, dengan batas pencatatan pemegang saham yang berhak hadir pada 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:57:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MAPI_E001_5add192a-205d-4bd2-8f8a-2fe80b274481-20261214105708.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MAPI",
+  "tags": [
+   "MAPI",
+   "RUPSLB",
+   "Mitra Adiperkasa",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Mitra Adiperkasa Tbk (MAPI) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 20 Januari 2027 pukul 10.00 WIB. Rapat akan berlangsung secara fisik di MAP Retail Academy, Sahid Sudirman Center lantai 58, Jalan Jenderal Sudirman Kav. 86 Jakarta Pusat, sekaligus secara elektronik lewat fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia.",
+   "Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) MAPI sampai 28 Desember 2026 pukul 16.15 WIB, baik yang dicatat lewat biro administrasi efek PT Datindo Entrycom untuk saham di luar penitipan kolektif, maupun yang tercatat di rekening efek atau bank kustodian KSEI pada penutupan perdagangan di Bursa Efek Indonesia tanggal yang sama. Surat pemanggilan resmi yang memuat agenda rapat baru akan diterbitkan pada 29 Desember 2026, lewat situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs resmi MAPI.",
+   "Perseroan mempersilakan pemegang saham mengusulkan mata acara tambahan, dengan syarat diajukan oleh pemegang satu per dua puluh atau lebih dari total saham berhak suara dan diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan. MAPI juga menganjurkan pemegang saham memberi kuasa lewat mekanisme e-Proxy di eASY.KSEI, yang bisa diakses sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, yakni 19 Januari 2027. Surat ini ditandatangani Corporate Secretary MAPI, Eva Andrianie."
+  ],
+  "fotoAdegan": "Shoppers browsing clothing racks in a bright department store inside a Jakarta shopping mall, afternoon light",
+  "takeaway": "Laporan ini netral bagi emiten, karena isinya baru pengumuman jadwal RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja perusahaan. Yang disentuh di sini adalah soal hak suara, yaitu pemegang saham yang namanya tercatat di Daftar Pemegang Saham MAPI sampai 28 Desember 2026 yang berhak hadir dan memberi suara dalam RUPSLB, sehingga investor yang baru membeli saham setelah tanggal itu belum tentu punya hak suara di rapat ini. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 29 Desember 2026, karena di situlah agenda RUPSLB akan diumumkan lengkap dengan usulan keputusannya, serta batas akhir pemberian kuasa elektronik pada 19 Januari 2027, sehari sebelum rapat digelar pada 20 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-19",
+    "acara": "Batas akhir pemberian kuasa elektronik e-Proxy"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Pelaksanaan RUPSLB MAPI"
+   }
+  ]
+ },
+ {
+  "slug": "arko-direksi-tambah-1-51-juta-saham-hak-suara-ke-0-61",
+  "category": "Aksi Korporasi",
+  "title": "ARKO: Direksi [Tambah] 1,51 Juta Saham, Hak Suara ke 0,61%",
+  "deck": "Direksi Arkora Hydro, Aldo Henry Artoko, membeli 1.513.300 saham ARKO pada 9-11 Desember 2026, mengangkat hak suaranya dari 0,56% menjadi 0,61%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:38:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0200-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "Aldo Henry Artoko, anggota Direksi PT Arkora Hydro Tbk (ARKO), melaporkan kepada Otoritas Jasa Keuangan bahwa ia membeli saham perusahaan dalam dua transaksi tidak langsung. Pada 9 Desember 2026 ia membeli 387.800 saham biasa dengan harga Rp1.265 per saham, dan pada 11 Desember 2026 sebanyak 1.125.500 saham biasa dengan harga Rp1.221 per saham. Kedua transaksi tercatat dengan jenis repurchase agreement dan tujuan investasi.",
+   "Total saham yang dibeli dalam dua transaksi tersebut mencapai 1.513.300 lembar. Dengan tambahan itu, kepemilikan Aldo Henry Artoko di ARKO naik dari 16.401.600 saham menjadi 17.914.900 saham, atau bertambah sekitar 9,2% dari kepemilikannya sebelumnya. Hak suaranya di perusahaan ikut naik dari 0,56% menjadi 0,61%."
+  ],
+  "fotoAdegan": "Technicians inspecting turbine and pipe machinery inside a small hydroelectric power plant, dim industrial lighting",
+  "takeaway": "Laporan ini netral bagi fundamental Arkora Hydro, sebab besaran pembelian terlalu kecil untuk mengubah peta kendali perusahaan: hak suara Aldo Henry Artoko hanya naik dari 0,56% menjadi 0,61%, jauh di bawah ambang yang biasa dibaca sebagai sinyal kuat. Transaksi ini tidak menambah jumlah saham beredar ARKO karena sahamnya berpindah dari pemegang lain, bukan dari penerbitan baru, sehingga laba per saham investor lain tidak ikut terdilusi. Yang perlu dicermati adalah apakah pembelian oleh direksi ini berlanjut dalam laporan-laporan berikutnya, karena pembelian berulang oleh orang dalam biasanya lebih berarti dibanding transaksi tunggal seperti ini; dokumen kali ini sendiri tidak mencantumkan agenda atau tenggat lanjutan yang perlu dipantau.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "akpi-komisaris-henry-liem-jual-994-000-saham-suara-jadi-0-047",
+  "category": "Aksi Korporasi",
+  "title": "AKPI: Komisaris Henry Liem [Jual] 994.000 Saham, Suara Jadi 0,047%",
+  "deck": "Komisaris AKPI Henry Liem menjual 994.000 saham pada 11 Desember 2026, memangkas kepemilikannya dari 1,28 juta menjadi 288.359 lembar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:37:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8268-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AKPI",
+  "tags": [
+   "AKPI",
+   "Argha Karya Prima Industry",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "body": [
+   "Henry Liem, anggota Dewan Komisaris PT Argha Karya Prima Industry Tbk (AKPI), melaporkan penjualan sahamnya sendiri ke Otoritas Jasa Keuangan pada 14 Desember 2026. Penjualan dilakukan dalam dua transaksi pada 11 Desember 2026: 400.000 lembar saham biasa dengan harga Rp520 per saham, dan 600.000 lembar saham biasa dengan harga Rp515 per saham. Kedua transaksi tercatat dengan tujuan jual saham dan sifat kepemilikan tidak langsung.",
+   "Sebelum transaksi, Henry Liem memegang 1.282.359 lembar saham AKPI, setara 0,2104 persen dari total hak suara perusahaan. Setelah menjual 994.000 lembar, kepemilikannya tersisa 288.359 lembar dengan hak suara 0,0471 persen. Jumlah yang dilepas setara sekitar 77,5 persen dari saham yang ia pegang sebelumnya, dengan total nilai transaksi sekitar Rp517 juta berdasarkan harga yang tercatat dalam laporan.",
+   "Laporan ini disampaikan sesuai Pasal 2 Ayat 1 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka, yang mewajibkan setiap komisaris, direksi, atau pemegang saham tertentu melaporkan perubahan kepemilikan mereka ke OJK."
+  ],
+  "fotoAdegan": "Workers monitoring rolls of clear plastic film unwinding along an industrial packaging production line, bright factory lighting",
+  "takeaway": "Laporan ini condong negatif tipis bagi AKPI karena Henry Liem melepas sekitar 77,5 persen dari saham yang ia pegang sendiri hanya dalam satu hari, porsi yang terlalu besar untuk disebut remah meski total kepemilikannya di perusahaan memang kecil. Yang berubah di sini hanya hak suara pribadinya, dari 0,21 persen menjadi 0,047 persen dari seluruh saham AKPI, bukan jumlah saham beredar perusahaan atau laba per saham, karena ini pengalihan kepemilikan antar investor di pasar, bukan penerbitan saham baru oleh AKPI. Pelaku pasar biasanya membaca penjualan oleh orang dalam seperti ini sebagai sinyal soal keyakinan mereka terhadap prospek perusahaan, meski di kasus ini nilainya relatif kecil, sekitar Rp517 juta berdasarkan harga yang tercatat. Yang perlu dipantau berikutnya adalah apakah Henry Liem melanjutkan pengurangan kepemilikannya atau komisaris dan direksi lain AKPI turut melaporkan transaksi serupa dalam waktu dekat, karena dokumen ini sendiri tidak mencantumkan agenda atau tenggat lanjutan.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "obligasi-sukuk-smii-rp4-6-triliun-penawaran-14-15-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi & Sukuk SMII Rp4,6 Triliun: [Penawaran] 14-15 Desember",
+  "deck": "SMII menawarkan obligasi Rp3,37 triliun dan sukuk mudharabah Rp1,24 triliun pada 14-15 Desember 2026, dengan peringkat tertinggi idAAA dari Pefindo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:06:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMII",
+  "tags": [
+   "SMII",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Sarana Multi Infrastruktur (Persero) atau SMII menyampaikan perbaikan informasi tambahan atas prospektus penawaran umum berkelanjutan Obligasi Berkelanjutan V Tahap III dan Sukuk Mudharabah Berkelanjutan IV Tahap II tahun 2026, setelah mendapat persetujuan Otoritas Jasa Keuangan. Obligasi tahap III ini bernilai pokok Rp3,37 triliun, terbagi empat seri dengan bunga 7,40 persen untuk tenor 370 hari kalender (Seri A, Rp700,29 miliar), 7,90 persen untuk tenor 3 tahun (Seri B, Rp930,05 miliar), 8,15 persen untuk tenor 5 tahun (Seri C, Rp1,07 triliun), dan 8,25 persen untuk tenor 7 tahun (Seri D, Rp664,06 miliar). Sukuk mudharabah tahap II senilai Rp1,24 triliun terbagi tiga seri dengan indikasi bagi hasil setara 7,40 persen, 7,90 persen, dan 8,15 persen untuk tenor yang sama dengan obligasi Seri A sampai C.",
+   "Masa penawaran umum berlangsung 14 sampai 15 Desember 2026, diikuti penjatahan pada 16 Desember, pembayaran dari investor 17 Desember, distribusi elektronik 18 Desember, dan pencatatan di Bursa Efek Indonesia pada 21 Desember 2026. Dana yang terkumpul digunakan untuk kegiatan usaha utama SMII, yaitu pembiayaan infrastruktur. Pefindo memberi peringkat idAAA untuk obligasi dan idAAA(sy) untuk sukuk, peringkat tertinggi yang tersedia, dengan skema penjaminan kesanggupan penuh oleh PT BNI Sekuritas, PT Indo Premier Sekuritas, PT Mandiri Sekuritas, PT Mega Capital Sekuritas, dan PT Trimegah Sekuritas Indonesia Tbk, serta PT Bank Mandiri (Persero) Tbk sebagai wali amanat.",
+   "Penerbitan tahap III dan tahap II ini merupakan kelanjutan dari program yang lebih besar. Obligasi Berkelanjutan V menargetkan total dana Rp20 triliun, setelah sebelumnya menerbitkan Tahap I senilai Rp2 triliun dan Tahap II senilai Rp3,3 triliun. Sukuk Mudharabah Berkelanjutan IV menargetkan Rp8 triliun, setelah Tahap I senilai Rp500 miliar. Obligasi dan sukuk ini tidak dijamin agunan khusus, namun dilindungi oleh seluruh harta kekayaan perseroan sesuai KUH Perdata, dengan hak pemegang yang setara dengan kreditur lain perseroan."
+  ],
+  "fotoAdegan": "Construction workers welding steel reinforcement bars at a toll road bridge site, dusk light, Indonesia",
+  "takeaway": "Laporan ini netral bagi SMII karena penerbitan tahap III dan tahap II ini hanya kelanjutan terjadwal dari program obligasi dan sukuk yang sudah efektif sejak Juni 2026, bukan informasi baru soal kondisi keuangan perusahaan. Yang tersentuh adalah beban bunga, yaitu biaya yang harus dibayar perusahaan kepada pemegang obligasi dan sukuk setiap tiga bulan, karena SMII menambah utang baru senilai gabungan Rp4,6 triliun dengan bunga berkisar 7,4 sampai 8,25 persen per tahun. Peringkat idAAA dari Pefindo, peringkat tertinggi yang ada, menunjukkan lembaga pemeringkat menilai risiko gagal bayar perusahaan ini sangat rendah meski utangnya bertambah. Yang perlu dipantau selanjutnya adalah tanggal penjatahan pada 16 Desember 2026, pencatatan di Bursa Efek Indonesia pada 21 Desember 2026, dan pembayaran bunga serta bagi hasil pertama pada 18 Maret 2027.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetPerbaikan Informasi Tambahan Penawaran Umum Berkelanjutan Obligasi Berkelanjutan V Sarana Multi Infrastruktur Tahap III dan Sukuk Mudharabah Berkelanjutan I",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Masa penawaran umum obligasi dan sukuk dimulai"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Masa penawaran umum obligasi dan sukuk berakhir"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal pembayaran dari investor"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Distribusi elektronik dan pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-18",
+    "acara": "Pembayaran bunga obligasi dan bagi hasil sukuk pertama"
+   }
+  ]
+ },
+ {
+  "slug": "bold-fitch-tempatkan-peringkat-ke-rating-watch-negative",
+  "category": "Aksi Korporasi",
+  "title": "BOLD: Fitch Tempatkan Peringkat ke [Rating Watch Negative]",
+  "deck": "Fitch menempatkan peringkat kredit BUMA dan obligasi/sukuknya ke status Rating Watch Negative pada 3 Desember 2026, menyusul proposal restrukturisasi utang yang sebagian ditolak kreditor.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T09:30:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_ee255cc7-293a-41e3-a4e1-b31ab9eb0fac-20261214093058.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "Fitch Ratings",
+   "Rating Watch Negative",
+   "obligasi"
+  ],
+  "body": [
+   "PT Fitch Ratings Indonesia menempatkan peringkat kredit PT Bukit Makmur Mandiri Utama (BOLD) dalam status Rating Watch Negative (RWN), berdasarkan surat pemeringkatan dan pengumuman di situs resmi Fitch yang sama-sama terbit pada 3 Desember 2026. Peringkat Nasional Jangka Panjang perusahaan di level CCC-(idn) dimasukkan ke RWN, begitu juga Peringkat Nasional Jangka Panjang CC(idn) atas Obligasi Rupiah I, II, dan III serta Sukuk tanpa jaminan BUMA yang masih beredar.",
+   "Menurut keterbukaan informasi yang ditandatangani Corporate Secretary BUMA, Riska Aurisna Febriane, status RWN ini mencerminkan pandangan Fitch bahwa rencana BUMA meminta persetujuan pemegang obligasi dan sukuk atas perpanjangan jadwal pembayaran pokok, penyesuaian tingkat kupon atau imbal hasil, serta pengesampingan syarat keuangan (financial covenants) berpotensi meningkatkan risiko terjadinya pertukaran utang bermasalah (distressed debt exchange). Perusahaan menegaskan bahwa penempatan status RWN tidak mengubah tingkat peringkat yang berlaku saat ini baik untuk perusahaan, obligasi, maupun sukuk.",
+   "BUMA menyatakan akan terus memantau kondisi keuangan dan likuiditasnya serta mengupayakan langkah pengelolaan kewajiban keuangan, termasuk rencana perubahan ketentuan Obligasi dan Sukuk yang akan dimintakan persetujuan pemegang obligasi dan sukuk sesuai perjanjian perwaliamanatan yang berlaku. Dalam laporan ini perusahaan tidak mencantumkan keterangan tambahan lain dan berjanji menyampaikan informasi lebih lanjut kepada publik jika ada perkembangan material."
+  ],
+  "fotoAdegan": "Heavy mining haul trucks loading overburden at a dusty open-pit coal site under overcast sky",
+  "takeaway": "Laporan ini negatif bagi BUMA, karena status Rating Watch Negative mencerminkan penilaian Fitch bahwa risiko pertukaran utang bermasalah meningkat setelah proposal restrukturisasi yang diajukan perusahaan sendiri sebagian ditolak pemegang obligasi, seperti yang sudah diberitakan pada rapat umum pemegang obligasi 9 Desember lalu. Yang tersentuh di sini adalah peringkat kredit perusahaan dan surat utangnya, yakni penilaian independen soal seberapa besar kemungkinan BUMA bisa membayar bunga dan pokok obligasi serta sukuknya tepat waktu; status pengawasan negatif ini belum menurunkan peringkat CCC-(idn) dan CC(idn) yang sudah berada di level sangat rendah, tapi menandakan Fitch sedang menimbang penurunan lebih lanjut dalam waktu dekat. Pertukaran utang bermasalah yang disebut Fitch berarti skenario di mana kreditor terpaksa menerima syarat baru yang lebih longgar bagi perusahaan, misalnya bunga lebih rendah atau jatuh tempo lebih panjang, karena khawatir perusahaan gagal bayar sama sekali. Yang perlu dipantau berikutnya adalah bagaimana BUMA merundingkan ulang syarat Obligasi I, II, III, dan Sukuknya dengan pemegang surat utang menyusul penolakan sebagian proposal restrukturisasi pada awal Desember, serta apakah Fitch akhirnya menurunkan peringkat begitu hasil renegosiasi itu jelas.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penempatan Peringkat Kredit Perseroan dalam Status Rating Watch Negative oleh PT Fitch Ratings Indonesia"
+ },
+ {
+  "slug": "bq-waran-towrbqcz6a-disesuaikan-ikuti-dividen-towr-rp7-81-saham",
+  "category": "Aksi Korporasi",
+  "title": "BQ: Waran TOWRBQCZ6A [Disesuaikan] Ikuti Dividen TOWR Rp7,81/Saham",
+  "deck": "BQ menyesuaikan rasio dan harga pelaksanaan waran terstruktur TOWRBQCZ6A menyusul dividen interim TOWR Rp7,81 per saham yang cum dividen 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T09:17:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E019_995ebbb2-be7d-4611-a80e-8454afba6585-20261214091736.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BQ",
+  "tags": [
+   "BQ",
+   "TOWR",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Korea Investment and Sekuritas Indonesia (BQ) mengumumkan penyesuaian syarat dan ketentuan waran terstruktur TOWRBQCZ6A. Penyesuaian ini dipicu oleh keterbukaan informasi PT Sarana Menara Nusantara Tbk (TOWR), perusahaan yang sahamnya menjadi acuan atau underlying dari waran tersebut, soal pembagian dividen interim. Keputusan dividen TOWR itu sudah disetujui Direksi dan Dewan Komisaris TOWR pada 8 Desember 2026, dengan total dividen Rp449,76 miliar atau setara Rp7,81 untuk setiap saham TOWR.",
+   "Jadwal pembagian dividen TOWR sudah ditetapkan. Di pasar reguler dan negosiasi, tanggal cum dividen jatuh pada 16 Desember 2026 dan ex dividen pada 17 Desember 2026. Di pasar tunai, cum dividen pada 18 Desember 2026 dan ex dividen pada 21 Desember 2026. Pemegang saham TOWR yang namanya tercatat di daftar pemegang saham pada 18 Desember 2026 berhak atas dividen ini, yang akan dibayarkan pada 23 Desember 2026.",
+   "Karena TOWR membagikan dividen tunai, rasio pelaksanaan dan harga pelaksanaan waran TOWRBQCZ6A ikut disesuaikan mengikuti rumus baku yang sejak awal sudah tercantum dalam term sheet dan prospektus waran, tepatnya bagian 3.9. Rumus itu memakai harga penutupan saham TOWR pada hari bursa terakhir sebelum ex dividen, dikurangi nilai dividen per saham, lalu dibagi harga penutupan tersebut. BQ selaku penerbit waran juga mencatat bahwa penyesuaian ini bisa saja tidak dilakukan jika menurut kebijakan BQ sendiri dianggap tidak perlu, tanpa kewajiban apa pun kepada pemegang waran."
+  ],
+  "fotoAdegan": "Modern office towers in Jakarta's financial district skyline at dusk, wide exterior street view",
+  "takeaway": "Laporan ini netral bagi BQ karena isinya murni penyesuaian teknis yang mengikuti rumus baku di prospektus sejak waran ini diterbitkan, bukan keputusan bisnis baru dari BQ sendiri. Yang tersentuh bukan ekuitas atau laba BQ, melainkan harga pelaksanaan dan rasio pelaksanaan waran TOWRBQCZ6A, dua angka yang menentukan berapa harga dan berapa banyak saham TOWR yang bisa ditebus pemegang waran nantinya, sehingga pelaku pasar waran perlu menghitung ulang nilainya begitu dividen TOWR cair. Yang perlu dipantau berikutnya adalah tanggal ex dividen TOWR pada 17 Desember 2026 di pasar reguler, karena itu titik resmi berlakunya penyesuaian rasio dan harga pelaksanaan waran, serta tanggal pembayaran dividen TOWR pada 23 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Cum dividen TOWR di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Ex dividen TOWR di pasar reguler, pemicu penyesuaian waran"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Cum dividen TOWR di pasar tunai, tanggal DPS"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Ex dividen TOWR di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pembayaran dividen TOWR"
+   }
+  ]
  },
  {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
@@ -57501,8 +57855,8 @@ var ARTICLES = [
  {
   "slug": "futr-jadwalkan-rupslb-14-desember-agenda-belum-diumumkan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FUTR 14 Desember: [Lokasi] Pindah ke Hotel Gran Mahakam",
-  "deck": "FUTR mengubah lokasi RUPSLB 14 Desember 2026 dari Gedung Graha Parama ke Hotel Gran Mahakam, Kebayoran Baru. Waktu dan agenda, yaitu penambahan usaha dan pergantian direksi, tidak berubah.",
+  "title": "RUPSLB FUTR 23 Desember: [Ditunda] Tunggu Klarifikasi OJK",
+  "deck": "FUTR menunda RUPSLB dari 14 ke 23 Desember 2026 di lokasi yang sama karena OJK masih meminta klarifikasi atas rencana penambahan usaha. Agenda tidak berubah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T21:55:40",
@@ -57512,16 +57866,17 @@ var ARTICLES = [
   "tags": [
    "FUTR",
    "RUPSLB",
-   "Pergantian Direksi",
-   "Futura Energi Global"
+   "OJK",
+   "penundaan rapat"
   ],
   "body": [
-   "PT Futura Energi Global Tbk (FUTR) mengubah tempat penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang tetap digelar Senin, 14 Desember 2026 pukul 11.00 WIB. Lewat surat bernomor 115/FUTR-OJK/RUPS/XII/2026 tertanggal 10 Desember 2026, perseroan memindahkan lokasi dari Gedung Graha Parama, Jalan KH Achmad Dahlan No. 69 A-B, Kramat Pela, Kebayoran Baru, ke Hotel Gran Mahakam, Jalan Mahakam I No. 6, Kebayoran Baru, Jakarta Selatan 12130.",
-   "Perseroan menegaskan bahwa agenda dan ketentuan RUPSLB tetap mengikuti pemanggilan resmi yang sudah diterbitkan 20 November 2026, yaitu persetujuan penambahan kegiatan usaha sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 beserta perubahan Pasal 3 Anggaran Dasar, dan perubahan susunan Direksi Perseroan. Pemegang saham yang berhak hadir, baik fisik maupun elektronik lewat eASY.KSEI, tetap ditentukan dari Daftar Pemegang Saham per penutupan perdagangan 19 November 2026.",
-   "RUPSLB ini muncul tidak lama setelah FUTR melaporkan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga rencana penambahan lini usaha dan pergantian direksi masih dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnis. Dokumen perubahan lokasi ini sendiri tidak menyebut nama direksi baru maupun rincian lini usaha tambahan, sehingga agenda inti RUPSLB belum berubah, hanya tempatnya."
+   "PT Futura Energi Global Tbk (FUTR) menunda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang semula dijadwalkan Senin, 14 Desember 2026, menjadi Rabu, 23 Desember 2026, pukul 11.00 WIB, masih di tempat yang sama, Hotel Gran Mahakam, Jalan Mahakam I No. 6, Kebayoran Baru, Jakarta Selatan. Lewat surat bernomor 120/FUTR-OJK/RUPS/XII/2026 tertanggal 14 Desember 2026, perseroan menyebut penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) masih meminta tambahan informasi dan klarifikasi atas keterbukaan informasi yang sudah disampaikan terkait rencana penambahan kegiatan usaha perseroan.",
+   "Perseroan menegaskan agenda RUPSLB tidak berubah, tetap mengikuti pemanggilan resmi 20 November 2026, yaitu persetujuan penambahan kegiatan usaha sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025 beserta perubahan Pasal 3 Anggaran Dasar, dan perubahan susunan Direksi. Karena memakai mekanisme penundaan, bukan pembatalan, FUTR tidak perlu melakukan pemanggilan ulang sesuai Pasal 19 ayat (3) Peraturan OJK No. 15/POJK.04/2020, sehingga pemegang saham yang berhak hadir tetap ditentukan dari Daftar Pemegang Saham per penutupan perdagangan 19 November 2026.",
+   "Sebelumnya pada 10 Desember 2026, perseroan juga sudah memindahkan lokasi rapat dari Gedung Graha Parama ke Hotel Gran Mahakam tanpa mengubah tanggal maupun agenda. RUPSLB ini muncul setelah FUTR membukukan rugi bersih Rp7,75 miliar dengan pendapatan yang susut 64 persen, sehingga rencana penambahan lini usaha dan pergantian direksi masih dibaca sebagai bagian dari upaya perseroan menata ulang arah bisnis.",
+   "Perseroan berjanji akan mengumumkan keterbukaan informasi tambahan atau perubahan kepada pemegang saham sesuai ketentuan yang berlaku, untuk memastikan setiap mata acara sudah dijelaskan memadai sebelum pengambilan keputusan dalam RUPSLB."
   ],
   "fotoAdegan": "Empty corporate boardroom in a Jakarta office tower with a video conferencing camera on the table and city skyline through large windows, soft morning light",
-  "takeaway": "Perubahan ini netral bagi FUTR karena isinya murni soal lokasi acara, bukan soal uang atau keputusan bisnis. Tidak ada pos ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang tersentuh, sebab yang berubah hanya gedung tempat rapat digelar, dari Gedung Graha Parama ke Hotel Gran Mahakam, sementara tanggal, jam, dan agenda tetap sama. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Senin, 14 Desember 2026 pukul 11.00 WIB di Hotel Gran Mahakam, Kebayoran Baru, terutama nama direksi baru dan rincian lini usaha tambahan yang disetujui, karena di situlah baru ada fakta yang benar memengaruhi arah bisnis perseroan setelah rugi bersih Rp7,75 miliar yang dicatatnya.",
+  "takeaway": "Penundaan ini netral bagi FUTR karena yang bergeser hanya tanggal rapat, bukan keputusan bisnis atau angka keuangan apa pun. Tidak ada pos ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang tersentuh, sebab OJK baru meminta tambahan penjelasan atas rencana penambahan usaha sebelum keputusan itu diambil pemegang saham. Permintaan klarifikasi dari OJK memang menandakan keterbukaan informasi sebelumnya belum dianggap lengkap, tetapi ini soal kelengkapan dokumen, bukan soal kesehatan keuangan perseroan. Yang perlu dipantau berikutnya adalah apakah FUTR menerbitkan keterbukaan informasi tambahan untuk menjawab OJK, serta hasil RUPSLB yang kini dijadwalkan Rabu, 23 Desember 2026 pukul 11.00 WIB di Hotel Gran Mahakam, karena di situlah baru akan diketahui nama direksi baru dan lini usaha tambahan yang disetujui.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -57535,9 +57890,15 @@ var ARTICLES = [
     "ringkas": "FUTR memindahkan lokasi RUPSLB 14 Desember 2026 ke Hotel Gran Mahakam, Kebayoran Baru; waktu dan agenda tidak berubah.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_FUTR_E019_e6d36520-802d-4d97-a9f0-984449c303a7-20261210233031.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Perubahan Tempat Penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-14T10:32:26",
+    "ringkas": "RUPSLB FUTR ditunda dari 14 ke 23 Desember 2026 karena OJK masih meminta klarifikasi atas rencana penambahan usaha.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_FUTR_E019_81abc770-73e5-406c-9935-3fc7adca4fb0-20261214103227.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PENGUMUMAN PENUNDAAN RAPAT UMUM PEMEGANG SAHAM LUAR BIASA (“RUPSLB”)"
    }
   ],
-  "diperbarui": "2026-12-10T23:30:30",
+  "diperbarui": "2026-12-14T10:32:26",
   "jadwal": [
    {
     "tanggal": "2026-11-19",
@@ -57553,7 +57914,11 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-14",
-    "acara": "RUPSLB di Hotel Gran Mahakam membahas penambahan usaha dan pergantian direksi"
+    "acara": "Pengumuman penundaan RUPSLB diterbitkan"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "RUPSLB dijadwalkan ulang di Hotel Gran Mahakam"
    }
   ],
   "peristiwa": "rups"
@@ -63313,8 +63678,8 @@ var ARTICLES = [
  {
   "slug": "post-batalkan-rupo-dan-rupsi-tunggu-audit-kelar",
   "category": "Aksi Korporasi",
-  "title": "RUPSI Sukuk Ijarah POST Tahap I-II [Disetujui], Bayar Mundur ke 2027",
-  "deck": "Pemegang sukuk ijarah tahap II Pos Indonesia turut menyetujui penundaan pembayaran cicilan imbalan ke-5 ke 30 Juni 2027 dengan dukungan 89,64 persen suara, melengkapi persetujuan tahap I pekan ini.",
+  "title": "RUPO Obligasi POST 11 Januari 2027: [Susulan] Usai Ditolak Desember",
+  "deck": "Wali amanat BTN mengumumkan RUPO lanjutan Obligasi I POST digelar 11 Januari 2027, menyusul penolakan pemegang obligasi atas rencana restrukturisasi pada 7 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T09:25:02",
@@ -63323,19 +63688,19 @@ var ARTICLES = [
   "emiten": "POST",
   "tags": [
    "POST",
-   "RUPSI",
-   "Sukuk Ijarah",
-   "Restrukturisasi"
+   "RUPO",
+   "Obligasi",
+   "Pos Indonesia"
   ],
   "body": [
-   "Pemegang Sukuk Ijarah Berkelanjutan I Pos Indonesia Tahap II Tahun 2025 menyetujui seluruh agenda Rapat Umum Pemegang Sukuk Ijarah (RUPSI) yang digelar Senin, 7 Desember 2026, di Culture Hall PosBloc Jakarta Pusat. Pemegang sukuk yang hadir, mewakili 89,74 persen dari total pokok sukuk yang belum lunas, menyetujui komitmen penyelesaian kelalaian pembayaran cicilan imbalan ijarah seri A, B, dan C pembayaran ke-5, dengan pembayaran dijadwalkan pada 30 Juni 2027. Setelah suara abstain dihitung mengikuti suara mayoritas sesuai aturan OJK, dukungan untuk agenda ini, rencana restrukturisasi dan perpanjangan periode standstill, serta permintaan pendanaan dari pemegang saham lewat shareholder loan, masing-masing mencapai 89,64 persen.",
-   "Hasil ini menyusul persetujuan serupa dari pemegang Sukuk Ijarah Tahap I Tahun 2024 pada RUPSI yang digelar pada hari yang sama, dengan dukungan sekitar 90 persen suara, yang memundurkan pembayaran cicilan imbalan ke-7 ke tanggal yang sama, 30 Juni 2027. Sebaliknya, pemegang Obligasi I Pos Indonesia Tahun 2022 menolak seluruh usulan serupa pada Rapat Umum Pemegang Obligasi (RUPO) di hari dan tempat yang sama, dengan 82,70 persen suara menolak, termasuk komitmen penyelesaian gagal bayar bunga obligasi seri B pembayaran ke-15. Wali amanat, PT Bank Tabungan Negara (Persero) Tbk, menyatakan masing-masing hasil pemungutan suara itu sah dan mengikat seluruh pemegang efek terkait, termasuk yang tidak hadir.",
-   "RUPSI Tahap II ini sebelumnya dibatalkan bersamaan dengan RUPO dan RUPSI Tahap I pada jadwal awal 17 November 2026, karena Pos Indonesia masih menyelesaikan audit laporan keuangan tahun buku 2025. Keterlambatan laporan keuangan itu berkaitan langsung dengan kelalaian pembayaran bunga dan cicilan imbalan pada sejumlah instrumen utang perseroan. Pembatalan jadwal pada November lalu terjadi sepekan setelah lembaga pemeringkat Fitch menurunkan peringkat obligasi Pos Indonesia ke status gagal bayar.",
-   "Dengan disetujuinya RUPSI Tahap I dan Tahap II, seluruh sukuk ijarah berkelanjutan Pos Indonesia kini punya jadwal pembayaran baru pada 30 Juni 2027. Pos Indonesia belum mengumumkan langkah selanjutnya terkait RUPO obligasi yang ditolak pemegang obligasi, termasuk kemungkinan penyelenggaraan RUPO lanjutan."
+   "PT Bank Tabungan Negara (Persero) Tbk, selaku wali amanat, mengumumkan akan menggelar Rapat Umum Pemegang Obligasi (RUPO) lanjutan untuk Obligasi I Pos Indonesia Tahun 2022 di Jakarta pada Senin, 11 Januari 2027, atas permintaan Pos Indonesia (POST). Sesuai perjanjian perwaliamanatan, pemanggilan resmi rapat ini akan dimuat di satu surat kabar harian berbahasa Indonesia berperedaran nasional pada Senin, 28 Desember 2026. Dokumen keterbukaan yang terbit 14 Desember 2026 ini belum mencantumkan agenda spesifik rapat, berbeda dari pengumuman RUPO sebelumnya yang memuat rincian usulan.",
+   "RUPO lanjutan ini menyusul penolakan pemegang Obligasi I Pos Indonesia Tahun 2022 pada RUPO sebelumnya, 7 Desember 2026, dengan 82,70 persen suara menolak seluruh usulan, termasuk komitmen penyelesaian gagal bayar bunga obligasi seri B pembayaran ke-15, rencana restrukturisasi dan perpanjangan periode standstill, serta permintaan pendanaan dari pemegang saham lewat shareholder loan. Penolakan ini kontras dengan hasil RUPSI pemegang sukuk ijarah tahap I dan tahap II pada hari yang sama, yang masing-masing menyetujui proposal serupa dengan dukungan sekitar 90 persen dan 89,64 persen suara, sehingga pembayaran cicilan imbalan kedua tahap itu kini dijadwalkan ulang ke 30 Juni 2027.",
+   "Gagal bayar ini berawal dari keterlambatan audit laporan keuangan tahun buku 2025 Pos Indonesia, yang berkaitan langsung dengan kelalaian pembayaran bunga dan cicilan imbalan pada sejumlah instrumen utang perseroan. Masalah ini sempat membuat lembaga pemeringkat Fitch menurunkan peringkat obligasi Pos Indonesia ke status gagal bayar, dan memicu pembatalan jadwal RUPO serta RUPSI pada 17 November 2026.",
+   "Hingga kini Pos Indonesia belum mengumumkan perubahan apa pun pada usulan yang sebelumnya ditolak pemegang obligasi. Yang pasti, perseroan kembali meminta digelarnya forum pemegang obligasi, sementara nasib bunga obligasi seri B pembayaran ke-15 yang macet masih menggantung sampai hasil RUPO 11 Januari 2027 diketahui."
   ],
   "fotoAdegan": "Exterior of a postal logistics depot with delivery trucks lined up, overcast afternoon light, no visible signage text",
-  "takeaway": "Persetujuan RUPSI Tahap II ini melengkapi hasil positif bagi Pos Indonesia, karena kini kedua tahap sukuk ijarahnya resmi menyetujui penundaan pembayaran dan rencana restrukturisasi dengan dukungan di atas 89 persen suara, kontras dengan pemegang obligasi yang menolak proposal serupa. Yang tersentuh adalah arus kas perseroan, yakni aliran uang masuk dan keluar, sebab kewajiban membayar cicilan imbalan ijarah seri A, B, dan C tahap II yang sempat macet kini punya jadwal baru pada 30 Juni 2027, sama seperti tahap I, sehingga tekanan pembayaran jangka pendek mengendur untuk kedua instrumen itu. Restu ini juga membuka jalan tambahan bagi pendanaan dari pemegang saham lewat shareholder loan, yang berarti pemerintah selaku pemilik Pos Indonesia berpotensi harus menambah suntikan dana untuk menopang perseroan. Yang perlu dipantau berikutnya adalah apakah Pos Indonesia benar-benar melunasi kedua cicilan imbalan itu pada 30 Juni 2027 sesuai komitmen, dan bagaimana nasib RUPO obligasi yang ditolak pemegang obligasi, termasuk kemungkinan RUPO lanjutan yang jadwalnya belum diumumkan.",
-  "sentimen": "positif",
+  "takeaway": "Pengumuman ini netral bagi Pos Indonesia, sebab baru sebatas jadwal rapat baru tanpa kepastian isi usulan maupun sinyal bahwa hasilnya akan berbeda dari penolakan sebelumnya. Yang tersentuh tetap arus kas dan beban bunga perseroan, karena bunga obligasi seri B pembayaran ke-15 masih berstatus gagal bayar sampai ada kesepakatan baru dengan pemegang obligasi, berbeda dari dua sukuk ijarah yang sudah punya jadwal pembayaran baru. Perlu dicermati apakah pemanggilan resmi di surat kabar pada 28 Desember 2026 akan memuat usulan yang sama atau direvisi, dan yang lebih menentukan, apakah RUPO pada 11 Januari 2027 akhirnya disetujui setelah upaya sebelumnya kandas dengan 82,70 persen suara menolak.",
+  "sentimen": "netral",
   "pembaruan": [
    {
     "tanggal": "2026-12-09T20:48:11",
@@ -63354,11 +63719,25 @@ var ARTICLES = [
     "ringkas": "RUPSI sukuk ijarah tahap II POST juga disetujui dengan 89,64% suara, memundurkan pembayaran cicilan imbalan ke-5 ke 30 Juni 2027.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_POST_E019_66ee273f-6e88-4fa0-92a8-be46e592b95d-20261209204659.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya RINGKASAN RISALAH RAPAT UMUM PEMEGANG SUKUK IJARAH (“RUPSI”) SUKUK IJARAH BERKELANJUTAN I POS INDONESIA TAHAP II TAHUN 2025"
+   },
+   {
+    "tanggal": "2026-12-14T10:48:47",
+    "ringkas": "Wali amanat mengumumkan RUPO lanjutan untuk Obligasi I POST pada 11 Januari 2027, menyusul penolakan pemegang obligasi pada 7 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_POST_E019_2b956849-d680-4b93-bbdb-d7f6d2824353-20261214104849.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PENGUMUMAN RAPAT UMUM PEMEGANG OBLIGASI(“RUPO”) OBLIGASI I POS INDONESIA TAHUN 2022"
    }
   ],
-  "diperbarui": "2026-12-09T20:46:57",
+  "diperbarui": "2026-12-14T10:48:47",
   "peristiwa": "rupo",
   "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pemanggilan RUPO lanjutan Obligasi I POST di surat kabar nasional"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "RUPO lanjutan Obligasi I Pos Indonesia Tahun 2022"
+   },
    {
     "tanggal": "2027-06-30",
     "acara": "Pembayaran cicilan imbalan ijarah sukuk tahap I (ke-7) dan tahap II (ke-5)"

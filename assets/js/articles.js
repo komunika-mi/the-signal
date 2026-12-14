@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",
+  "deck": "Anabatic Technologies melunasi pokok Obligasi Konversi 2018 senilai Rp559,99 miliar pada 11 Desember 2026, mengakhiri seluruh kewajiban terkait obligasi tersebut.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T07:31:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ATIC_E019_65009a04-4b38-4d9d-9f02-57ed3debbedc-20261214073159.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATIC",
+  "tags": [
+   "ATIC",
+   "Obligasi Konversi",
+   "Anabatic Technologies",
+   "Pelunasan Utang"
+  ],
+  "body": [
+   "PT Anabatic Technologies Tbk (ATIC) melunasi pokok Obligasi Konversi Anabatic Tahun 2018 senilai Rp559.993.857.416 pada 11 Desember 2026. Pembayaran pokok ini dilakukan bersamaan dengan pembayaran bunga obligasi yang ke-17. Perseroan menyatakan bahwa dengan pelunasan ini, seluruh kewajibannya terkait Obligasi Konversi Anabatic Tahun 2018 telah terpenuhi dan berakhir.",
+   "Obligasi ini awalnya diterbitkan pada 2018 lewat penawaran umum terbatas dengan hak memesan efek terlebih dahulu (right issue) I, berdasarkan akta perjanjian perwaliamanatan tertanggal 25 April 2018, untuk menambah modal perseroan. Karena pelunasan kali ini dibayar penuh secara tunai, bukan dengan menukar obligasi menjadi saham baru, maka tidak ada penambahan saham beredar akibat peristiwa ini.",
+   "Laporan ke Otoritas Jasa Keuangan ini ditandatangani oleh Presiden Direktur Harry Surjanto Hambali, sementara surat pemberitahuan ke bursa ditandatangani oleh Camelia Suryana Bong selaku perwakilan perseroan. Keterbukaan informasi ini disampaikan untuk memenuhi POJK 31/2015 tentang Keterbukaan Informasi, POJK 45/2024, dan Peraturan Bursa Efek Indonesia Nomor I-E."
+  ],
+  "fotoAdegan": "Rows of server racks with blinking status lights in a modern data center, a technician walking between aisles",
+  "takeaway": "Laporan ini condong netral: pelunasan Rp559,99 miliar ini sudah dijadwalkan sejak obligasi diterbitkan pada 2018, bukan keputusan mendadak, meski ada sisi baik yang nyata, yaitu karena dibayar tunai dan bukan ditukar jadi saham baru, jumlah saham beredar dan laba per saham pemegang saham lama tidak ikut terdilusi. Obligasi konversi sendiri adalah surat utang yang penerbitnya bisa memilih melunasi dengan uang tunai atau menukarnya jadi saham baru; pos yang tersentuh di sini adalah arus kas keluar sebesar Rp559,99 miliar sekaligus, serta hilangnya pos utang obligasi dan beban bunga rutin dari neraca ke depan. Yang perlu dipantau adalah laporan keuangan tahun buku 2026 untuk melihat dampak pembayaran sebesar itu terhadap posisi kas perseroan, terutama karena laba bersih sembilan bulan pertama 2026 sempat turun 12,5 persen menjadi Rp221 miliar.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pelunasan Pokok Obligasi Konversi Anabatic Tahun 2018"
+ },
+ {
   "slug": "pemerintah-minta-perusahaan-beri-wfa-saat-nataru",
   "category": "Ketenagakerjaan",
   "title": "Pemerintah Minta Perusahaan Beri [WFA] Saat Nataru",

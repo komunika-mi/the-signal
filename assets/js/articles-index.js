@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",
+  "deck": "Anabatic Technologies melunasi pokok Obligasi Konversi 2018 senilai Rp559,99 miliar pada 11 Desember 2026, mengakhiri seluruh kewajiban terkait obligasi tersebut.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATIC",
+   "Obligasi Konversi",
+   "Anabatic Technologies",
+   "Pelunasan Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ATIC_E019_65009a04-4b38-4d9d-9f02-57ed3debbedc-20261214073159.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-minta-perusahaan-beri-wfa-saat-nataru",
   "category": "Ketenagakerjaan",
   "title": "Pemerintah Minta Perusahaan Beri [WFA] Saat Nataru",
@@ -6499,22 +6515,6 @@ var ARTICLES = [
    "insider buying"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-8776-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lk-q3-inov-direvisi-laba-naik-ke-rp91-m-piutang-direklasifikasi",
-  "category": "Aksi Korporasi",
-  "title": "LK Q3 INOV [Direvisi]: Laba Naik ke Rp91 M, Piutang Direklasifikasi",
-  "deck": "Inocycle merilis revisi laporan keuangan kuartal III 2026: laba bersih sembilan bulan naik ke Rp91,07 miliar, piutang direklasifikasi, dan fasilitas pinjaman bank diperpanjang ke 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INOV",
-   "laporan keuangan",
-   "koreksi laporan",
-   "pinjaman bank"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
   "sourceLabel": "IDX"
  }
 ];

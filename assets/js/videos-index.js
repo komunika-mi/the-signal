@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "r4jppHItOoU",
+  "title": "Pertumbuhan Ekonomi di Tengah Tantangan Daya Beli Masyarakat",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Segmen ini membahas kondisi pertumbuhan ekonomi nasional yang masih dibayangi pelemahan daya beli masyarakat.",
+  "takeaway": "Isu daya beli penting bagi pembaca untuk menilai arah kebijakan ekonomi ke depan."
+ },
+ {
+  "id": "wxYeBqgO2yg",
+  "title": "KNMP Gebang Mekar Kembangkan Kemitraan Usaha Perikanan",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Koperasi Kampung Nelayan Merah Putih di Desa Gebang Mekar, Cirebon, mulai mengembangkan kemitraan usaha perikanan untuk menggerakkan ekonomi pesisir.",
+  "takeaway": "Menunjukkan bagaimana model koperasi nelayan bisa menjadi penggerak ekonomi lokal di sektor perikanan."
+ },
+ {
+  "id": "g19ESdIcoa4",
+  "title": "Amalia: Pertumbuhan Ekonomi Nasional Dibentuk dari Ekonomi Lokal",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Kepala BPS Amalia Adininggar Widyasanti menjelaskan bahwa pertumbuhan ekonomi nasional dibentuk oleh aktivitas ekonomi di tingkat daerah.",
+  "takeaway": "Pernyataan resmi BPS ini memberi konteks data makro yang relevan bagi pembaca yang mengikuti arah ekonomi daerah."
+ },
+ {
   "id": "VhZ6xV3SQGs",
   "title": "Pelindo Siapkan Infrastruktur Pelabuhan Ciwandan Jelang Nataru",
   "category": "BUMN",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "tvOneNews",
   "summary": "Presiden Prabowo Subianto meresmikan pabrik pengolahan sampah menjadi energi listrik saat kunjungan kerja ke Sumatra Selatan, Senin (7/12/2026).",
   "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menyangkut diversifikasi sumber energi dari limbah, yang berpotensi membuka peluang investasi di sektor energi terbarukan daerah."
- },
- {
-  "id": "OttXfr8F7ZU",
-  "title": "Blokade AS Bikin Iran Terancam Kehilangan Pendapatan Minyak",
-  "category": "Energi",
-  "program": "OneNews Update",
-  "summary": "Iran diperkirakan kehilangan seluruh pendapatan dari ekspor minyak pada akhir Desember 2026 akibat blokade laut yang diberlakukan Amerika Serikat.",
-  "takeaway": "Hilangnya pendapatan minyak Iran berpotensi mengubah pasokan energi global dan ikut memengaruhi pergerakan harga minyak dunia."
- },
- {
-  "id": "KkrA9ubdSEU",
-  "title": "Pemprov Jateng Beri Modal dan Akses Pemasaran untuk UMKM",
-  "category": "UMKM",
-  "program": "AKAP",
-  "summary": "Pemerintah Provinsi Jawa Tengah menyalurkan modal dan membuka akses pemasaran bagi kelompok usaha bersama melalui kolaborasi dengan dunia usaha.",
-  "takeaway": "Relevan karena menunjukkan upaya pemerintah daerah mendorong pertumbuhan usaha mikro dan kecil lewat dukungan permodalan."
- },
- {
-  "id": "W5UBzR2YwjY",
-  "title": "Kadin Soroti Pentingnya Ekosistem Kendaraan Listrik",
-  "category": "Industri",
-  "program": "AKAP",
-  "summary": "Ketua Umum Kadin Indonesia Anindya Novian Bakrie menekankan pentingnya kolaborasi investasi asing dan industri lokal untuk membangun ekosistem kendaraan listrik di Indonesia.",
-  "takeaway": "Penting karena menyangkut arah kebijakan investasi dan daya saing industri otomotif listrik nasional."
  }
 ];

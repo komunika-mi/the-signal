@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-gelar-pasar-murah-di-kupang-jelang-natal",
+  "category": "Makroekonomi",
+  "title": "Kemendag Gelar Pasar [Murah] di Kupang Jelang Natal",
+  "deck": "Kemendag dan Pemkot Kupang menggelar pasar murah dengan diskon bahan pokok Rp5.000 hingga Rp20.000 untuk menjaga keterjangkauan harga jelang Natal dan Tahun Baru.",
+  "image": "assets/img/kemendag-gelar-pasar-murah-di-kupang-jelang-natal.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:07:20.995Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-pemkot-kupang-sinergikan-pasar-murah-sambut-natal",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "pasar murah",
+   "Kemendag",
+   "Nataru",
+   "NTT"
+  ],
+  "body": [
+   "Kementerian Perdagangan bersama Pemerintah Kota Kupang menggelar pasar murah di Gereja Paroki Santo Yoseph, Kupang, Nusa Tenggara Timur, sebagai bagian dari upaya menjaga keterjangkauan harga bahan pokok menjelang Natal 2026 dan Tahun Baru 2027. Sejumlah komoditas dijual dengan potongan harga Rp5.000 hingga Rp20.000 tergantung jenisnya. Acara ini diselenggarakan oleh Dinas Perindustrian dan Perdagangan Kota Kupang dan ditinjau langsung oleh Menteri Perdagangan Budi Santoso.",
+   "Harga yang ditawarkan antara lain beras premium BULOG Rp57.000 per 5 kilogram, beras premium Rp69.000 per 5 kilogram, dan telur ayam ras Rp42.000 per 30 butir, masing-masing setelah potongan Rp20.000. Komoditas lain yang didiskon yakni minyak goreng premium menjadi Rp20.000 per liter, gula pasir Rp17.000 per kilogram, bawang merah Rp25.000 per kilogram, bawang putih Rp30.000 per kilogram, dan cabai rawit Rp50.000 per kilogram.",
+   "Menteri Perdagangan menyampaikan apresiasi kepada pemerintah daerah, badan usaha milik negara, dan badan usaha milik daerah yang dinilai membantu menjaga kelancaran distribusi dan stabilitas harga di NTT. Ia juga meminta media ikut melaporkan bila ditemukan harga bahan pokok yang melonjak di suatu daerah, agar pemerintah dapat segera mengirim pasokan tambahan ke lokasi yang kekurangan barang.",
+   "Kegiatan ini turut dihadiri Direktur Jenderal Perdagangan Dalam Negeri Kemendag Iqbal Shoffan Shofwan, Gubernur NTT Emanuel Melkiades Laka Lena, dan Sekretaris Daerah Kupang Jeffry Pelt. Seorang warga Kupang yang ditemui di lokasi mengaku terbantu dengan adanya pasar murah tersebut untuk memenuhi kebutuhan menjelang Natal."
+  ],
+  "fotoAdegan": "Outdoor market stalls with sacks of rice and bottled cooking oil, customers browsing produce, tropical morning light in eastern Indonesia",
+  "fotoSumber": "https://www.kemendag.go.id/albums/9BkE5JXXhAO64QzLdgdqKxCCIuRi6IbneKO4qDF8.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah di sini hanya harga di satu titik pasar murah, diskon Rp5.000 sampai Rp20.000 untuk beras, telur, minyak goreng, gula, dan bumbu dapur, berlaku bagi warga yang datang langsung ke lokasi di Kupang. Yang kena dampak jelas warga NTT menjelang Natal dan Tahun Baru, tapi siaran pers ini tidak menyebut berapa banyak titik pasar murah serupa yang digelar Kemendag di seluruh NTT atau secara nasional, maupun total stok yang disiapkan. Tanpa angka cakupan itu, belum bisa dibaca apakah ini sekadar seremoni kunjungan menteri atau bagian dari program stabilisasi harga yang signifikan menjelang Nataru. Yang perlu ditunggu adalah data pemantauan harga bahan pokok di NTT setelah Natal dan Tahun Baru, untuk melihat apakah harga tetap terkendali setelah pasar murah ini selesai.",
+  "imageV": "mxn43pj3"
+ },
+ {
+  "slug": "bni-pertahankan-predikat-informatif-4-tahun-beruntun",
+  "category": "BUMN",
+  "title": "BNI Pertahankan Predikat [Informatif] 4 Tahun Beruntun",
+  "deck": "BNI kembali meraih predikat tertinggi keterbukaan informasi publik dari Komisi Informasi Pusat, konsisten sejak 2023.",
+  "image": "assets/img/bni-pertahankan-predikat-informatif-4-tahun-beruntun.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T14:51:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483622-bni-pertahankan-predikat-tertinggi-keterbukaan-informasi-publik-selama-4-tahun",
+  "tags": [
+   "BNI",
+   "Keterbukaan Informasi Publik",
+   "BUMN",
+   "Komisi Informasi Pusat"
+  ],
+  "body": [
+   "PT Bank Negara Indonesia (Persero) Tbk kembali mendapat predikat Informatif, status tertinggi dalam penilaian keterbukaan informasi publik yang digelar Komisi Informasi Pusat (KIP). Ini merupakan tahun keempat berturut-turut BNI mempertahankan predikat tersebut sejak pertama kali diraih pada 2023, yang berarti perusahaan ini bukan sekadar lolos sekali lalu turun kelas, tetapi konsisten memenuhi standar transparansi selama empat tahun.",
+   "Penghargaan diserahkan dalam acara puncak Anugerah Keterbukaan Informasi Publik 2026 di Hotel Bidakara, Jakarta, pada 8 Desember 2026. Penilaian ini didasarkan pada Monitoring dan Evaluasi (Monev) KIP terhadap 385 badan publik di Indonesia, mulai dari kementerian, lembaga negara, hingga perusahaan milik negara, untuk mengukur seberapa mudah masyarakat mengakses informasi dari lembaga-lembaga tersebut.",
+   "Dari total 385 badan publik yang dinilai, 245 di antaranya meraih predikat Informatif, 28 Menuju Informatif, sembilan Cukup Informatif, 21 Kurang Informatif, dan 82 lainnya masih berstatus Tidak Informatif, predikat paling rendah. Khusus di kelompok Badan Usaha Milik Negara (BUMN), BNI menjadi satu dari 38 perusahaan pelat merah yang berhasil menyandang predikat Informatif tahun ini.",
+   "Corporate Secretary BNI Okki Rushartomo mengatakan pencapaian ini mendorong perseroan terus memperbaiki kualitas keterbukaan informasi sebagai bagian dari tata kelola perusahaan yang baik. Untuk itu, BNI memperkuat fungsi Pejabat Pengelola Informasi dan Dokumentasi, mengembangkan kanal informasi digital, dan mempercepat respons atas permintaan informasi dari masyarakat maupun pemangku kepentingan, sejalan dengan posisinya sebagai BUMN dalam ekosistem Danantara Indonesia."
+  ],
+  "fotoAdegan": "Bank customer service hall with tellers assisting customers at counters, modern clean interior, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b1f9e7087d78-bni-pertahankan-predikat-tertinggi-keterbukaan-informasi-publik-empat-tahun-berturut-turut_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah sebenarnya tidak banyak, BNI cuma mempertahankan status yang sama empat tahun beruntun, tapi angka di baliknya layak dicermati. Dari 385 lembaga publik yang dinilai KIP tahun ini, 82 di antaranya, sekitar satu dari lima, masih berstatus Tidak Informatif, status paling buruk, artinya kesenjangan keterbukaan antar lembaga publik di Indonesia masih lebar meski sebagian seperti BNI sudah konsisten di level teratas. Yang terdampak langsung adalah reputasi tata kelola BNI di mata investor dan nasabah, tapi secara lebih luas ini juga jadi catatan bagi 37 BUMN lain yang sama-sama meraih predikat Informatif serta seluruh perusahaan negara yang kini berada di bawah pengawasan Danantara Indonesia. Karena BNI sendiri mengaitkan pencapaian ini dengan posisinya di ekosistem Danantara, pertanyaan yang belum terjawab adalah apakah predikat KIP ini akan dijadikan Danantara sebagai semacam standar wajib bagi seluruh BUMN atau tetap sekadar pengakuan tahunan yang sifatnya sukarela. Yang akan memastikan arahnya adalah hasil Monev KIP tahun depan, apakah jumlah badan publik berstatus Tidak Informatif menyusut atau tetap stagnan di kisaran yang sama.",
+  "imageV": "mxn43q00"
+ },
+ {
   "slug": "rupsi-sukuk-bold-10-des-perpanjangan-ditolak-covenant-disetujui",
   "category": "Aksi Korporasi",
   "title": "RUPSI Sukuk BOLD 10 Des: [Perpanjangan] Ditolak, Covenant Disetujui",

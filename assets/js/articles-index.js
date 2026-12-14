@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-gelar-pasar-murah-di-kupang-jelang-natal",
+  "category": "Makroekonomi",
+  "title": "Kemendag Gelar Pasar [Murah] di Kupang Jelang Natal",
+  "deck": "Kemendag dan Pemkot Kupang menggelar pasar murah dengan diskon bahan pokok Rp5.000 hingga Rp20.000 untuk menjaga keterjangkauan harga jelang Natal dan Tahun Baru.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/kemendag-gelar-pasar-murah-di-kupang-jelang-natal.jpg",
+  "imageV": "mxn43pj3",
+  "tags": [
+   "pasar murah",
+   "Kemendag",
+   "Nataru",
+   "NTT"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-pemkot-kupang-sinergikan-pasar-murah-sambut-natal",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bni-pertahankan-predikat-informatif-4-tahun-beruntun",
+  "category": "BUMN",
+  "title": "BNI Pertahankan Predikat [Informatif] 4 Tahun Beruntun",
+  "deck": "BNI kembali meraih predikat tertinggi keterbukaan informasi publik dari Komisi Informasi Pusat, konsisten sejak 2023.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/bni-pertahankan-predikat-informatif-4-tahun-beruntun.jpg",
+  "imageV": "mxn43q00",
+  "tags": [
+   "BNI",
+   "Keterbukaan Informasi Publik",
+   "BUMN",
+   "Komisi Informasi Pusat"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483622-bni-pertahankan-predikat-tertinggi-keterbukaan-informasi-publik-selama-4-tahun"
+ },
+ {
   "slug": "rupsi-sukuk-bold-10-des-perpanjangan-ditolak-covenant-disetujui",
   "category": "Aksi Korporasi",
   "title": "RUPSI Sukuk BOLD 10 Des: [Perpanjangan] Ditolak, Covenant Disetujui",
@@ -6484,39 +6519,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-5296-00.pdf-0.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-periksa-lokasi-proyek-pasar-ciparay-di-bandung",
-  "category": "Bisnis",
-  "title": "KPPU [Periksa] Lokasi Proyek Pasar Ciparay di Bandung",
-  "deck": "KPPU meninjau langsung lokasi proyek revitalisasi Pasar Ciparay sebagai bagian penyelidikan dugaan persekongkolan dalam proses tendernya.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/kppu-periksa-lokasi-proyek-pasar-ciparay-di-bandung.jpg",
-  "imageV": "mx8vze9v",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "Persaingan Usaha",
-   "Bandung"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-fakta-lapangan-perkara-revitalisasi-pasar-ciparay-melalui-pemeriksaan-setempat",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "cpopc-terima-nigeria-ri-serahkan-keketuaan-ke-malaysia",
-  "category": "Industri",
-  "title": "CPOPC Terima [Nigeria], RI Serahkan Keketuaan ke Malaysia",
-  "deck": "Pertemuan tingkat menteri CPOPC di Jakarta menerima Nigeria sebagai anggota keenam dan membentuk task force EUDR, sebelum Indonesia menyerahkan keketuaan ke Malaysia untuk 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
-  "tags": [
-   "CPOPC",
-   "sawit",
-   "EUDR",
-   "biodiesel"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7284/tutup-keketuaan-indonesia-di-cpopc-menko-airlangga-tegaskan-komitmen-negara-produsen-jadi-penentu-standar-sawit-global",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

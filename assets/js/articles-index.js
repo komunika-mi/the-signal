@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
+  "category": "Aksi Korporasi",
+  "title": "RELI: Reliance Capital [Jual] 4,17 Juta Saham, Hak Suara 84,21%",
+  "deck": "PT Reliance Capital Management melepas 4.165.000 saham RELI pada 10 Desember 2026 seharga Rp482 per saham demi menambah porsi saham beredar bebas, hak suaranya turun tipis ke 84,21%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RELI",
+   "Reliance Sekuritas",
+   "kepemilikan saham",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8875-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-gelar-pasar-murah-di-kupang-jelang-natal",
   "category": "Makroekonomi",
   "title": "Kemendag Gelar Pasar [Murah] di Kupang Jelang Natal",
@@ -21,6 +37,150 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-pemkot-kupang-sinergikan-pasar-murah-sambut-natal",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "oasa-direksi-gafur-jual-11-4-juta-saham-suara-29-67",
+  "category": "Aksi Korporasi",
+  "title": "OASA: Direksi Gafur [Jual] 11,4 Juta Saham, Suara 29,67%",
+  "deck": "Direksi Maharaksa Biru Energi (OASA) Gafur Sulistyo Umar melepas 11,42 juta saham pada 11 Desember 2026, hak suaranya turun jadi 29,67%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OASA",
+   "laporan kepemilikan saham",
+   "direksi",
+   "Maharaksa Biru Energi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3018-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bkdp-17-desember-okupansi-fairway-nine-37",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BKDP 17 Desember: [Okupansi] Fairway Nine 37%",
+  "deck": "BKDP memaparkan materi Public Expose Tahunan 2026 pada 17 Desember, mengungkap okupansi Fairway Nine Mall baru 37% dan proyek hotel Hyatt Centric 210 kamar.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BKDP",
+   "Public Expose",
+   "Fairway Nine",
+   "Hyatt Centric"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BKDP_E003_cd6aa829-7859-4f07-b80d-cd58bda89865-20261214165912.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-wico-20-jan-2027-jual-gudang-rp52-m-ke-taka-hydrocore",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WICO 20 Jan 2027: [Jual Gudang] Rp52 M ke Taka Hydrocore",
+  "deck": "WICO akan menjual tanah dan gudang non-operasional di Bandung seluas 13.555 m² ke PT Taka Hydrocore Indonesia seharga Rp52 miliar, menunggu persetujuan RUPSLB 20 Januari 2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WICO",
+   "Transaksi Material",
+   "RUPSLB",
+   "Penjualan Aset"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E0X1_45678824-b91d-463d-a01a-f01aa795521d-20261214160808.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "btel-pemantauan-khusus-15-desember-tambah-kriteria-pendapatan-nihil",
+  "category": "Aksi Korporasi",
+  "title": "BTEL Pemantauan Khusus 15 Desember: [Tambah] Kriteria Pendapatan Nihil",
+  "deck": "BEI menambahkan kriteria pemantauan khusus bagi BTEL karena tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir, efektif 15 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "Pemantauan Khusus",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BTEL_B031_dd8569fc-b46e-478a-b57a-af78611e5841-20261214155750.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemantauan-khusus-bei-15-desember-inru-mknt-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "Pemantauan Khusus BEI 15 Desember: INRU, MKNT [Ekuitas Negatif]",
+  "deck": "Bursa Efek Indonesia memasukkan INRU dan MKNT ke papan pemantauan khusus mulai 15 Desember 2026 karena ekuitas keduanya tercatat negatif pada laporan keuangan terakhir.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INRU",
+   "MKNT",
+   "pemantauan khusus",
+   "ekuitas negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261214155727.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lopi-tjeuw-heryanto-tambah-12-5-juta-saham-suara-ke-6-11",
+  "category": "Aksi Korporasi",
+  "title": "LOPI: Tjeuw Heryanto [Tambah] 12,5 Juta Saham, Suara ke 6,11%",
+  "deck": "Tjeuw Heryanto membeli bersih 12,54 juta saham LOPI pada 13 Oktober 2026, mendorong hak suaranya dari 4,97% menjadi 6,11% dan melewati ambang pemegang saham utama.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LOPI",
+   "Logisticsplus International",
+   "kepemilikan saham",
+   "Tjeuw Heryanto"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5721-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-rdtx-rp11-5-per-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim RDTX Rp11,5 per Saham, [Cair] 13 Januari 2027",
+  "deck": "RDTX membagikan dividen interim Rp11,5 per saham senilai total Rp61,8 miliar untuk tahun buku 2026, dibayar 13 Januari 2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RDTX",
+   "dividen interim",
+   "Roda Vivatex",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RDTX_E007_c3b9510f-d0ce-4c93-9eec-8d0d28785437-20261214153416.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penjelasan-bursa-inru-selisih-us-1-000-pembulatan-pabrik-berhenti",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Bursa INRU: Selisih US$1.000 [Pembulatan], Pabrik Berhenti",
+  "deck": "INRU menjelaskan ke Bursa bahwa selisih US$1.000 di laporan keuangan semester I 2026 cuma pembulatan, bukan penjualan baru, dan operasional pabrik masih terhenti sejak izin hutan dicabut Januari 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "PBPH",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INRU_E023A_a8cef85a-70c1-4d70-a2fa-8279310a951e-20261214153324.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hdfa-jawab-bursa-soal-uma-tak-ada-aksi-korporasi-3-bulan",
+  "category": "Aksi Korporasi",
+  "title": "HDFA Jawab Bursa soal [UMA]: Tak Ada Aksi Korporasi 3 Bulan",
+  "deck": "Radana Bhaskara Finance (HDFA) merespons permintaan penjelasan BEI atas volatilitas sahamnya, menegaskan tak ada informasi material tersembunyi dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HDFA",
+   "UMA",
+   "volatilitas saham",
+   "Radana Bhaskara Finance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bni-pertahankan-predikat-informatif-4-tahun-beruntun",
@@ -6356,168 +6516,6 @@ var ARTICLES = [
    "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-1315-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sdra-tippy-joesoef-efektif-jadi-presiden-komisaris-3-des",
-  "category": "Aksi Korporasi",
-  "title": "SDRA: Tippy Joesoef Efektif Jadi [Presiden Komisaris] 3 Des",
-  "deck": "OJK menyetujui dan Direksi menetapkan Tippy Joesoef efektif menjabat Presiden Komisaris Independen SDRA sejak 3 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SDRA",
-   "Bank Woori Saudara",
-   "Komisaris",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SDRA_E019_88a61501-4873-4bdf-b27d-012f8265dab1-20261204203742.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-jawab-bursa-soal-gugatan-biru-rp21-8-miliar-belum-dilaporkan",
-  "category": "Aksi Korporasi",
-  "title": "DOID Jawab Bursa Soal Gugatan BIRU Rp21,8 Miliar [Belum Dilaporkan]",
-  "deck": "DOID jelaskan ke Bursa dua gugatan Rp21,8 miliar terhadap anak usaha BIRU, belum dilaporkan ke OJK karena dinilai tidak material. Sidang lanjutan 8-9 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA Internasional Grup",
-   "perkara hukum",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_DOID_E023A_f785f4c3-1f3e-46d4-9a29-d42d3df334bc-20261204202722.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko",
-  "category": "Ketenagakerjaan",
-  "title": "TUKU Pekerjakan 12 [Teman Tuli] Jadi Barista di 6 Toko",
-  "deck": "Toko Kopi TUKU menerima apresiasi dari Pemprov DKI Jakarta karena mempekerjakan 12 Teman Tuli sebagai barista di enam tokonya di Jabodetabek dan Bandung.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/tuku-pekerjakan-12-teman-tuli-jadi-barista-di-6-toko.jpg",
-  "imageV": "mx91fpv0",
-  "tags": [
-   "teman tuli",
-   "disabilitas",
-   "toko kopi tuku",
-   "ketenagakerjaan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481954-melalui-tuku-maka-grup-terus-belajar-membangun-lingkungan-kerja-yang-inklusif"
- },
- {
-  "slug": "go-private-igar-buyback-naik-ke-rp1-200-rupslb-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "Go Private IGAR: [Buyback] Naik ke Rp1.200, RUPSLB 9 Desember",
-  "deck": "IGAR merevisi harga pembelian kembali saham publik jadi Rp1.200 per saham dari sebelumnya Rp1.050, berlaku untuk 155,66 juta saham menjelang RUPSLB 9 Desember.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IGAR",
-   "go private",
-   "delisting",
-   "buyback saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IGAR_E019_b92c90d9-048c-4b6e-ab53-ca9c7d3cca55-20261204200142.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "futr-jawab-bei-soal-lonjakan-harga-tak-ada-fakta-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "FUTR Jawab BEI soal Lonjakan Harga: [Tak Ada] Fakta Material Baru",
-  "deck": "FUTR menyatakan tak ada fakta material baru selain pengunduran diri direksi yang sudah diumumkan, menanggapi permintaan penjelasan BEI atas lonjakan harga dan transaksi sahamnya pada 1 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FUTR",
-   "volatilitas saham",
-   "RUPSLB",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_FUTR_E023A_d2e9f5b9-ece6-4706-b358-667087dd0eb0-20261204200045.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-smii-rp2-5-triliun-delisting-bei-7-desember",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi SMII Rp2,5 Triliun: [Delisting] BEI 7 Desember",
-  "deck": "Dua seri surat utang SMII senilai total Rp2,5 triliun berhenti diperdagangkan di BEI mulai 7 Desember 2026 karena jatuh tempo.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMII",
-   "obligasi",
-   "sukuk",
-   "jatuh tempo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_SMII_B012_7bd6216e-d5cd-4095-8ca3-e80c56b8342a-20261204193924.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hipmi-dorong-maskapai-sajikan-menu-umkm-lokal",
-  "category": "UMKM",
-  "title": "HIPMI Dorong Maskapai Sajikan Menu [UMKM] Lokal",
-  "deck": "BPP HIPMI mengajak maskapai domestik menyajikan makanan olahan UMKM daerah di pesawat agar jadi pasar tetap dan etalase kuliner Nusantara.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/hipmi-dorong-maskapai-sajikan-menu-umkm-lokal.jpg",
-  "imageV": "mx91fq7e",
-  "tags": [
-   "HIPMI",
-   "UMKM",
-   "maskapai",
-   "kuliner daerah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481946-hipmi-dorong-maskapai-dalam-negeri-sajikan-makanan-umkm-lokal"
- },
- {
-  "slug": "public-expose-arko-laba-bersih-9m26-naik-18-7-ke-rp56-6-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ARKO: Pipeline [Hydropower] 300 MW Tunggu PLN",
-  "deck": "Public expose ARKO 9 Desember mengungkap pipeline hydropower baru sekitar 300 MW yang menunggu proses pengadaan PLN, selain faktor pendorong produksi listrik 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "Public Expose",
-   "Pipeline Hydropower",
-   "PLTS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ARKO_E003_08f5537d-743b-4a4e-82ba-0db294dbc3f7-20261204185524.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
-  "category": "Aksi Korporasi",
-  "title": "MKNT [Revisi Ketiga] LK September 2026: Ekuitas Minus Rp6,44 Miliar",
-  "deck": "MKNT revisi ketiga LK Kuartal III 2026: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak jadi 1,03 triliun lembar.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "laporan keuangan",
-   "dilusi saham",
-   "konversi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MKNT_E019_21021b60-49a9-46f2-b911-4620f47d0792-20261204182159.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mdiy-direksi-michael-tambah-200-saham-hak-suara-0",
-  "category": "Aksi Korporasi",
-  "title": "MDIY: [Direksi] Michael Tambah 200 Saham, Hak Suara 0%",
-  "deck": "Direksi MDIY, Michael, menambah 200 saham secara tidak langsung pada 3 Desember 2026 seharga Rp750 per saham; hak suara tetap 0 persen.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDIY",
-   "Daya Intiguna Yasa",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-5296-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
+  "category": "Aksi Korporasi",
+  "title": "RELI: Reliance Capital [Jual] 4,17 Juta Saham, Hak Suara 84,21%",
+  "deck": "PT Reliance Capital Management melepas 4.165.000 saham RELI pada 10 Desember 2026 seharga Rp482 per saham demi menambah porsi saham beredar bebas, hak suaranya turun tipis ke 84,21%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T17:15:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8875-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RELI",
+  "tags": [
+   "RELI",
+   "Reliance Sekuritas",
+   "kepemilikan saham",
+   "free float"
+  ],
+  "body": [
+   "PT Reliance Capital Management melaporkan kepada Otoritas Jasa Keuangan bahwa pihaknya menjual 4.165.000 saham Reliance Sekuritas Indonesia Tbk (RELI) secara tidak langsung. Transaksi berlangsung pada 10 Desember 2026 dengan harga Rp482 per saham. Dalam dokumen, tujuan transaksi ditulis secara eksplisit sebagai upaya meningkatkan free float, yaitu porsi saham RELI yang beredar bebas dan bisa diperjualbelikan publik di pasar.",
+   "Akibat penjualan ini, jumlah saham yang dikuasai PT Reliance Capital Management turun dari 1.519.916.135 unit menjadi 1.515.751.135 unit. Hak suaranya di RELI ikut turun dari 84,44% menjadi 84,21%. Jika dibandingkan dengan total saham yang dipegangnya sebelum transaksi, yang dilepas hanya setara 0,27%, sehingga posisinya sebagai pemegang saham mayoritas RELI tetap utuh.",
+   "Laporan ini disampaikan sesuai Pasal 2 Ayat 2 Peraturan OJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. Pelapor berstatus warga negara Indonesia dan bukan anggota direksi atau dewan komisaris RELI, melainkan pemegang saham pengendali yang melapor karena ambang batas kepemilikannya berubah."
+  ],
+  "fotoAdegan": "Exterior of a glass office tower in Jakarta's financial district, pedestrians crossing below, late afternoon golden light reflecting off windows",
+  "takeaway": "Laporan ini netral bagi fundamental RELI karena porsi saham yang dilepas cuma 0,27% dari kepemilikan PT Reliance Capital Management, dan posisinya sebagai pengendali RELI tidak goyah meski hak suaranya turun tipis dari 84,44% menjadi 84,21%. Yang tersentuh adalah struktur hak suara dan besarnya free float, yaitu porsi saham yang benar-benar beredar bebas di pasar dan bisa diperjualbelikan publik, yang diperhatikan investor karena free float yang lebih besar biasanya membuat saham lebih likuid dan punya peluang lebih besar masuk hitungan indeks. Tujuan transaksi yang dicantumkan langsung dalam dokumen, yaitu menambah free float, menunjukkan ini langkah terukur dari pengendali, bukan sinyal ingin melepas kendali atas RELI. Yang perlu dipantau berikutnya adalah apakah PT Reliance Capital Management kembali melaporkan pelepasan saham serupa lewat KSEI dalam waktu dekat, karena penambahan free float semacam ini biasanya dilakukan bertahap sampai mencapai target tertentu.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "kemendag-gelar-pasar-murah-di-kupang-jelang-natal",
   "category": "Makroekonomi",
   "title": "Kemendag Gelar Pasar [Murah] di Kupang Jelang Natal",
@@ -29,6 +57,301 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah di sini hanya harga di satu titik pasar murah, diskon Rp5.000 sampai Rp20.000 untuk beras, telur, minyak goreng, gula, dan bumbu dapur, berlaku bagi warga yang datang langsung ke lokasi di Kupang. Yang kena dampak jelas warga NTT menjelang Natal dan Tahun Baru, tapi siaran pers ini tidak menyebut berapa banyak titik pasar murah serupa yang digelar Kemendag di seluruh NTT atau secara nasional, maupun total stok yang disiapkan. Tanpa angka cakupan itu, belum bisa dibaca apakah ini sekadar seremoni kunjungan menteri atau bagian dari program stabilisasi harga yang signifikan menjelang Nataru. Yang perlu ditunggu adalah data pemantauan harga bahan pokok di NTT setelah Natal dan Tahun Baru, untuk melihat apakah harga tetap terkendali setelah pasar murah ini selesai.",
   "imageV": "mxn43pj3"
+ },
+ {
+  "slug": "oasa-direksi-gafur-jual-11-4-juta-saham-suara-29-67",
+  "category": "Aksi Korporasi",
+  "title": "OASA: Direksi Gafur [Jual] 11,4 Juta Saham, Suara 29,67%",
+  "deck": "Direksi Maharaksa Biru Energi (OASA) Gafur Sulistyo Umar melepas 11,42 juta saham pada 11 Desember 2026, hak suaranya turun jadi 29,67%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T17:00:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3018-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OASA",
+  "tags": [
+   "OASA",
+   "laporan kepemilikan saham",
+   "direksi",
+   "Maharaksa Biru Energi"
+  ],
+  "body": [
+   "Direksi PT Maharaksa Biru Energi Tbk (OASA), Ir. Gafur Sulistyo Umar MBA, melaporkan ke Otoritas Jasa Keuangan bahwa ia menjual 11.424.700 lembar saham OASA secara tidak langsung pada 11 Desember 2026. Transaksi dilakukan di harga Rp165 per saham dengan tujuan yang disebut sebagai realokasi investasi.",
+   "Sebelum transaksi, Gafur memegang 1.894.766.293 lembar saham OASA dengan hak suara 29,85 persen. Setelah penjualan tersebut, kepemilikannya menjadi 1.883.341.593 lembar dengan hak suara 29,67 persen. Laporan ini disampaikan sesuai kewajiban pelaporan kepemilikan saham berdasarkan POJK Nomor 4/2024."
+  ],
+  "fotoAdegan": "Quiet geothermal power plant steam vents rising against hills at dusk, industrial pipework in the foreground",
+  "takeaway": "Transaksi ini netral bagi fundamental OASA, sebab saham yang dilepas Gafur cuma 0,6 persen dari kepemilikannya sendiri, porsi yang terlalu kecil untuk dibaca sebagai sinyal soal arah bisnis perusahaan ke depan. Yang tersentuh di sini hanya hak suara pelapor, yaitu proporsi kendalinya dalam rapat pemegang saham, yang turun tipis dari 29,85 persen jadi 29,67 persen, sementara jumlah total saham beredar OASA tidak berubah sehingga tidak ada dilusi bagi pemegang saham lain. Dokumen ini tidak menyebut agenda lanjutan seperti RUPS atau tenggat baru, jadi yang perlu dipantau adalah apakah pola penjualan serupa oleh direksi ini berlanjut di laporan kepemilikan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "public-expose-bkdp-17-desember-okupansi-fairway-nine-37",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BKDP 17 Desember: [Okupansi] Fairway Nine 37%",
+  "deck": "BKDP memaparkan materi Public Expose Tahunan 2026 pada 17 Desember, mengungkap okupansi Fairway Nine Mall baru 37% dan proyek hotel Hyatt Centric 210 kamar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T16:59:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BKDP_E003_cd6aa829-7859-4f07-b80d-cd58bda89865-20261214165912.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BKDP",
+  "tags": [
+   "BKDP",
+   "Public Expose",
+   "Fairway Nine",
+   "Hyatt Centric"
+  ],
+  "body": [
+   "Bukit Darmo Property Tbk (BKDP) akan menggelar Public Expose Tahunan untuk tahun buku 2025 pada Kamis, 17 Desember 2026 pukul 10.00 WIB, bertempat di Ruang Tournamen Club House Bukit Darmo Golf, Surabaya. Agenda yang diumumkan adalah pemaparan laporan keuangan perseroan sampai September 2026 dan rencana pengembangan usaha ke depan. Corporate Secretary BKDP, Brasada Chandra, menyampaikan materi presentasi tersebut ke Bursa Efek Indonesia melalui surat tertanggal 14 Desember 2026, menindaklanjuti surat rencana penyelenggaraan yang sudah dikirim sebelumnya pada 3 Desember 2026.",
+   "Dalam materi presentasi, BKDP membuka data okupansi pusat perbelanjaan Fairway Nine. Dari seluruh ruang sewa, 37 persen sudah berstatus tenant yang beroperasi (tenant open), 2 persen sedang proses fit out, 2 persen sudah teken letter of intent (LOI), 5 persen LOI dalam proses, 7 persen masih tahap negosiasi, 17 persen berstatus tertarik atau letter of offer, dan 30 persen masih kosong. Perseroan juga mencantumkan lima calon penyewa baru yang akan mengisi Fairway Nine: Cork & Screw seluas 506 meter persegi di Fairway Walk, Natural Farm seluas 46 meter persegi di lantai LG, Just Yoga seluas 310 meter persegi di lantai 1, fasilitas lapangan badminton dan basket seluas sekitar 800 meter persegi di lantai 2, serta GPIA Sakurael Ministry Church seluas 555 meter persegi juga di lantai 2.",
+   "Materi tersebut juga memperbarui progres hotel Hyatt Centric yang dibangun di lantai 6 sampai 36 gedung yang sama, dengan total 210 kamar yang terbagi dalam enam tipe: Centric king 68 kamar, Centric twin 63 kamar, Deluxe king 42 kamar, Deluxe suite 31 kamar, Centric suite 5 kamar, dan Presidential suite 1 kamar. Perseroan menampilkan konsep area kolam renang, bar, ruang makan sepanjang hari di lantai mezzanine, serta ruang pertemuan dan pre-function hall, meski belum ada kepastian tanggal operasional hotel tersebut dalam dokumen ini."
+  ],
+  "fotoAdegan": "Interior of a modern shopping mall atrium with escalators, some empty storefronts, shoppers walking past retail spaces, daytime lighting",
+  "takeaway": "Laporan ini netral bagi BKDP karena isinya sebatas materi presentasi untuk acara Public Expose, bukan angka laba atau arus kas final, jadi belum bisa dibaca sebagai sinyal positif atau negatif yang jelas. Yang tersentuh adalah proyeksi pendapatan sewa Fairway Nine Mall, karena okupansi yang baru 37 persen terisi penuh dengan 30 persen masih kosong berarti potensi uang sewa yang masuk ke kas perusahaan belum maksimal, sementara proyek hotel Hyatt Centric yang 210 kamarnya belum beroperasi berarti dana besar yang sudah ditanam di situ belum menghasilkan pemasukan. Yang perlu dipantau adalah Public Expose itu sendiri pada 17 Desember 2026, saat BKDP dijadwalkan membeberkan laporan keuangan sampai September 2026 dan rencana ekspansi usahanya secara lebih rinci, termasuk kemungkinan kepastian jadwal operasional Hyatt Centric.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Public Expose Tahunan BKDP tahun buku 2025"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-wico-20-jan-2027-jual-gudang-rp52-m-ke-taka-hydrocore",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WICO 20 Jan 2027: [Jual Gudang] Rp52 M ke Taka Hydrocore",
+  "deck": "WICO akan menjual tanah dan gudang non-operasional di Bandung seluas 13.555 m² ke PT Taka Hydrocore Indonesia seharga Rp52 miliar, menunggu persetujuan RUPSLB 20 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T16:08:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E0X1_45678824-b91d-463d-a01a-f01aa795521d-20261214160808.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WICO",
+  "tags": [
+   "WICO",
+   "Transaksi Material",
+   "RUPSLB",
+   "Penjualan Aset"
+  ],
+  "body": [
+   "Wicaksana Overseas International Tbk (WICO) berencana menjual tanah seluas 13.555 meter persegi beserta bangunan gudang dan kantor seluas 5.215 meter persegi di Jalan Soekarno Hatta No. 853, Cipadung Wetan, Panyileukan, Bandung, kepada PT Taka Hydrocore Indonesia, perusahaan survei geofisika dan geoteknik lepas pantai dan darat yang tidak terafiliasi dengan WICO. Harga jual disepakati Rp52 miliar, di luar PPN, biaya transaksi, dan pajak terkait. Menurut penilai independen Andi Raharja dari KJPP Willson dan Rekan yang berasosiasi dengan Knight Frank, nilai pasar aset tersebut per 30 September 2026 adalah Rp51,78 miliar, sehingga harga jual sedikit di atas taksiran. Bangunan yang terdiri dari dua unit gudang kantor seluas sekitar 3.600 meter persegi dan 1.615 meter persegi itu sudah tidak beroperasi sejak 2025 dan dalam kondisi kurang terawat menurut laporan penilai.",
+   "WICO dan Taka Hydrocore sudah meneken Letter of Agreement (LOA) sejak 15 Oktober 2026, yang mengikat sejumlah kewajiban awal meski jual beli belum final. Biaya pemesanan pembeli saat ini masih ditahan di rekening escrow dan belum menjadi hak WICO. Uang muka baru akan cair setelah penandatanganan perjanjian pengikatan jual beli, sementara pelunasan dilakukan bersamaan dengan akta jual beli setelah seluruh syarat penutupan, termasuk persetujuan RUPSLB, terpenuhi. Penggunaan dana hasil penjualan belum ditentukan secara spesifik dan akan diputuskan direksi sesuai kebutuhan perusahaan.",
+   "Transaksi ini tergolong material karena nilainya mencapai 29 persen dari total aset konsolidasian WICO per 30 September 2026 yang sebesar Rp176,83 miliar. Perusahaan mencatat ekuitas konsolidasian negatif Rp229,56 miliar alias defisiensi modal total, serta modal kerja bersih negatif Rp32,96 miliar karena liabilitas jangka pendek Rp146,73 miliar melebihi aset lancar Rp113,76 miliar. Karena kondisi ekuitas negatif itu, WICO memakai pengecualian Pasal 11 huruf g POJK 17/2020 sehingga tidak wajib memperoleh pendapat kewajaran maupun persetujuan RUPS berdasarkan aturan transaksi material tersebut. Meski begitu, perusahaan tetap akan meminta persetujuan RUPSLB yang dijadwalkan 20 Januari 2027 untuk memenuhi Pasal 102 Undang-Undang Perseroan Terbatas."
+  ],
+  "fotoAdegan": "A weathered industrial warehouse and office building standing idle in an overgrown yard under cloudy skies in Bandung.",
+  "takeaway": "Laporan ini condong positif bagi WICO: penjualan aset menganggur ini mendatangkan kas Rp52 miliar yang nilainya melebihi kekurangan modal kerja perusahaan sebesar Rp32,96 miliar, meski belum menutup defisiensi ekuitas totalnya yang mencapai Rp229,56 miliar. Pos yang tersentuh adalah modal kerja, yaitu selisih antara aset yang bisa cepat dicairkan dengan utang yang jatuh tempo dekat, dan ekuitas, yaitu selisih total aset dikurangi total utang perusahaan, dua ukuran yang jadi perhatian kreditor dan pemegang saham karena keduanya sedang negatif di WICO. Yang perlu dipantau selanjutnya adalah hasil RUPSLB 20 Januari 2027 yang menentukan apakah transaksi ini disetujui, serta kejelasan penggunaan dana hasil penjualan begitu kas benar cair, karena dokumen ini baru menyebut dana akan diatur direksi tanpa rincian alokasi.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Aksi Korporasi - Rencana Transaksi Material Dengan Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-20",
+    "acara": "RUPSLB persetujuan penjualan aset gudang Bandung"
+   }
+  ]
+ },
+ {
+  "slug": "btel-pemantauan-khusus-15-desember-tambah-kriteria-pendapatan-nihil",
+  "category": "Aksi Korporasi",
+  "title": "BTEL Pemantauan Khusus 15 Desember: [Tambah] Kriteria Pendapatan Nihil",
+  "deck": "BEI menambahkan kriteria pemantauan khusus bagi BTEL karena tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir, efektif 15 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:57:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BTEL_B031_dd8569fc-b46e-478a-b57a-af78611e5841-20261214155750.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BTEL",
+  "tags": [
+   "BTEL",
+   "Bakrie Telecom",
+   "Pemantauan Khusus",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan perubahan status papan pencatatan saham Bakrie Telecom Tbk (BTEL) melalui surat Nomor Peng-UK-00047/BEI.PLP/12-2026. Saham BTEL kini tercatat di Papan Pemantauan Khusus, berubah dari sebelumnya di Papan Pengembangan, dengan perubahan ini berlaku efektif mulai 15 Desember 2026.",
+   "Bursa juga menambahkan satu kriteria pemantauan khusus baru bagi BTEL, yaitu kriteria nomor 3: perusahaan tidak mencatatkan pendapatan, atau tidak ada perubahan pendapatan pada laporan keuangan terakhir dibandingkan laporan sebelumnya. Dengan tambahan ini, BTEL kini memenuhi dua kriteria pemantauan khusus sekaligus, yakni kriteria 3 tersebut dan kriteria 5 yang sudah lebih dulu melekat, yaitu ekuitas negatif pada laporan keuangan terakhir. Dokumen bursa juga mencantumkan status BTEL untuk kriteria saham dengan hak suara multipel sebagai 'Tidak', artinya saham BTEL tidak termasuk kategori tersebut.",
+   "Penambahan kriteria ini melengkapi catatan buruk BTEL yang sebelumnya sudah diberitakan, yaitu opini disclaimer dari auditor dan ekuitas negatif Rp5,97 triliun pada laporan keuangan terakhir. Dengan status pemantauan khusus yang kini ditopang dua kriteria sekaligus, bursa secara formal menandai bahwa kondisi keuangan BTEL masih dalam sorotan ketat."
+  ],
+  "fotoAdegan": "Rusting telecommunication tower standing in an overgrown lot on Jakarta's outskirts, late afternoon light",
+  "takeaway": "Laporan ini negatif bagi BTEL, karena penambahan kriteria pemantauan khusus mengonfirmasi bahwa kondisi keuangan perusahaan belum membaik, bahkan bertambah berat dari yang sudah diberitakan sebelumnya. Dua pos yang tersentuh adalah pendapatan dan ekuitas: tidak adanya pendapatan atau perubahan pendapatan berarti bisnis utama BTEL praktis tidak menghasilkan uang, sementara ekuitas negatif berarti total utang perusahaan sudah melebihi total asetnya, sehingga modal pemegang saham sudah habis bahkan minus. Pelaku pasar memperhatikan dua hal ini karena keduanya jadi indikator paling dasar apakah sebuah perusahaan masih punya fondasi usaha yang jalan. Yang perlu dipantau berikutnya adalah berlakunya perubahan papan pencatatan ini pada 15 Desember 2026, serta apakah BTEL bisa menunjukkan perbaikan pendapatan atau ekuitas pada laporan keuangan berikutnya agar kriteria pemantauan khusus bisa dicabut, bukan bertambah lagi.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Perubahan Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Perubahan papan pencatatan BTEL ke Pemantauan Khusus berlaku efektif"
+   }
+  ]
+ },
+ {
+  "slug": "pemantauan-khusus-bei-15-desember-inru-mknt-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "Pemantauan Khusus BEI 15 Desember: INRU, MKNT [Ekuitas Negatif]",
+  "deck": "Bursa Efek Indonesia memasukkan INRU dan MKNT ke papan pemantauan khusus mulai 15 Desember 2026 karena ekuitas keduanya tercatat negatif pada laporan keuangan terakhir.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:57:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261214155727.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "",
+  "tags": [
+   "INRU",
+   "MKNT",
+   "pemantauan khusus",
+   "ekuitas negatif"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengumumkan dua emiten masuk ke daftar Efek Bersifat Ekuitas Dalam Pemantauan Khusus, yaitu INRU (Toba Pulp Lestari Tbk) dan MKNT (PT Remitra Global International Tbk). Pengumuman bernomor Peng-PK-00077/BEI.PLP/12-2026 ini menyebut kedua emiten dikenai kriteria nomor 5, yakni memiliki ekuitas negatif pada laporan keuangan terakhir.",
+   "Keduanya tercatat berada di papan pencatatan Pengembangan, dan status di dokumen ini ditandai 'Masuk' atau 'Enter', artinya ini pertama kalinya kedua kode tersebut dimasukkan ke papan pemantauan khusus berdasarkan kriteria tersebut. BEI menjelaskan bahwa perubahan penempatan papan pencatatan ini berlaku efektif mulai 15 Desember 2026.",
+   "Dari sebelas kriteria yang diatur bursa untuk menentukan status pemantauan khusus, mulai dari opini disclaimer atas laporan keuangan hingga kondisi PKPU atau pailit, INRU dan MKNT masuk daftar lewat jalur ekuitas negatif, bukan kriteria lain. Dokumen tidak merinci angka ekuitas maupun penyebab spesifik di balik kondisi tersebut pada masing-masing perusahaan."
+  ],
+  "fotoAdegan": "Wide shot of a pulp mill with stacked timber logs and steam rising from processing towers under an overcast sky",
+  "takeaway": "Laporan ini negatif bagi kedua emiten, karena ekuitas negatif berarti total kewajiban perusahaan sudah melebihi total asetnya, bukan sekadar administrasi bursa biasa. Ekuitas sendiri adalah kekayaan bersih yang tersisa untuk pemegang saham setelah semua utang dikurangkan dari aset, jadi kalau angkanya minus, itu tanda bantalan keuangan perusahaan sudah habis dan risiko gagal bayar ke kreditur meningkat. Pelaku pasar biasanya mencermati status pemantauan khusus karena saham di daftar ini dianggap berisiko lebih tinggi dan bisa menghadapi pembatasan transaksi oleh bursa. Yang perlu dipantau berikutnya adalah laporan keuangan periode mendatang dari INRU dan MKNT, karena itu yang akan menentukan apakah ekuitas keduanya membaik sehingga bisa keluar dari papan pemantauan khusus, atau justru tetap tertahan di sana setelah status ini efektif berlaku 15 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Status pemantauan khusus INRU dan MKNT efektif berlaku"
+   }
+  ]
+ },
+ {
+  "slug": "lopi-tjeuw-heryanto-tambah-12-5-juta-saham-suara-ke-6-11",
+  "category": "Aksi Korporasi",
+  "title": "LOPI: Tjeuw Heryanto [Tambah] 12,5 Juta Saham, Suara ke 6,11%",
+  "deck": "Tjeuw Heryanto membeli bersih 12,54 juta saham LOPI pada 13 Oktober 2026, mendorong hak suaranya dari 4,97% menjadi 6,11% dan melewati ambang pemegang saham utama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:57:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5721-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LOPI",
+  "tags": [
+   "LOPI",
+   "Logisticsplus International",
+   "kepemilikan saham",
+   "Tjeuw Heryanto"
+  ],
+  "body": [
+   "Tjeuw Heryanto, pemegang saham PT Logisticsplus International Tbk (LOPI) yang bukan anggota direksi maupun dewan komisaris perusahaan, melaporkan ke Otoritas Jasa Keuangan bahwa kepemilikannya di LOPI bertambah dari 54.715.200 lembar saham menjadi 67.260.000 lembar saham. Kenaikan bersih 12.544.800 lembar itu setara 22,93 persen dari jumlah saham yang ia pegang sebelumnya, dan mendorong hak suaranya naik dari 4,97 persen menjadi 6,11 persen, melewati ambang 5 persen yang menandai status pemegang saham utama.",
+   "Berdasarkan rincian transaksi yang dilampirkan, kenaikan ini merupakan hasil dari belasan transaksi pembelian dan penjualan saham secara tidak langsung yang seluruhnya tercatat pada 13 Oktober 2026, dengan batas akhir periode pelaksanaan 15 Oktober 2026. Total pembelian mencapai sekitar 13,69 juta lembar saham biasa dengan harga berkisar Rp63 hingga Rp70 per saham, sementara penjualan sekitar 1,14 juta lembar pada kisaran harga Rp67 hingga Rp72 per saham. Dokumen menyebutkan tujuan seluruh transaksi tersebut sebagai strategi investasi.",
+   "Dalam laporan itu, Tjeuw Heryanto tercatat sebagai warga negara Indonesia dan bukan bagian dari jajaran direksi atau komisaris LOPI, sehingga pelaporan ini masuk kategori kewajiban keterbukaan kepemilikan saham bagi pemegang saham dengan posisi signifikan, bukan dari unsur insider manajemen perusahaan."
+  ],
+  "fotoAdegan": "Forklift moving stacked cardboard boxes across a logistics warehouse loading dock, trucks parked outside, daylight",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham lain, sebab yang terjadi bukan pencatatan rutin melainkan akumulasi signifikan: pembelian bersih 12,54 juta saham setara hampir 23 persen dari kepemilikan sebelumnya, cukup besar untuk mendorong hak suara pelapor melewati ambang 5 persen. Yang berubah bukan jumlah saham beredar perusahaan, karena transaksi ini hanya perpindahan kepemilikan antarpemegang saham di pasar sekunder, melainkan peta pemegang saham dan hak suara LOPI. Pelaku pasar memperhatikan ambang 5 persen itu karena begitu terlewati, pemegang saham bersangkutan berstatus pemegang saham utama yang wajib melaporkan setiap perubahan kepemilikannya ke OJK, sehingga pergerakannya jadi lebih mudah dipantau publik. Seluruh transaksi dalam laporan ini sudah tuntas, tercatat pada 13 Oktober 2026 dengan batas akhir periode pelaksanaan 15 Oktober 2026. Yang perlu dipantau berikutnya adalah apakah Tjeuw Heryanto kembali menambah kepemilikannya di laporan-laporan mendatang, mengingat kenaikan kali ini sudah cukup besar untuk mengubah peta pemegang saham LOPI.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "dividen-interim-rdtx-rp11-5-per-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim RDTX Rp11,5 per Saham, [Cair] 13 Januari 2027",
+  "deck": "RDTX membagikan dividen interim Rp11,5 per saham senilai total Rp61,8 miliar untuk tahun buku 2026, dibayar 13 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:34:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RDTX_E007_c3b9510f-d0ce-4c93-9eec-8d0d28785437-20261214153416.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RDTX",
+  "tags": [
+   "RDTX",
+   "dividen interim",
+   "Roda Vivatex",
+   "pasar modal"
+  ],
+  "body": [
+   "Direksi PT Roda Vivatex Tbk (RDTX) memutuskan membagikan dividen interim untuk tahun buku 2026, yakni periode 1 Januari sampai 30 September 2026, sebesar Rp11,5 per saham dengan total nilai Rp61,8 miliar. Keputusan ini tertuang dalam keputusan sirkuler direksi tertanggal 10 Desember 2026 yang ditandatangani Direktur Utama Wiriady Widjaja dan Direktur Karta Widjaja, serta telah disetujui Dewan Komisaris yang beranggotakan Komisaris Utama Herrijanto Widjaja, Komisaris Lilik Erika, dan Komisaris Independen Irene.",
+   "Perseroan menjadwalkan tanggal cum dividen, batas akhir membeli saham sambil tetap berhak atas dividen, pada 22 Desember 2026 untuk pasar reguler dan negosiasi, serta 28 Desember 2026 untuk pasar tunai. Setelahnya saham memasuki masa ex dividen mulai 23 Desember 2026 di pasar reguler dan negosiasi, dan 29 Desember 2026 di pasar tunai. Daftar pemegang saham yang berhak atas dividen ditutup pada 28 Desember 2026 pukul 16.00 WIB, dan dividen dibayarkan pada 13 Januari 2027, didistribusikan KSEI bagi saham dalam penitipan kolektif atau ditransfer langsung ke rekening bagi pemegang saham warkat.",
+   "Dasar pembagian dividen ini adalah laporan keuangan per 30 September 2026, dengan laba bersih yang diatribusikan ke entitas induk sebesar Rp307,1 miliar, saldo laba ditahan yang tidak dibatasi penggunaannya Rp3,31 triliun, dan total ekuitas Rp3,43 triliun. Perseroan menegaskan dividen interim ini nantinya akan diperhitungkan dengan dividen final yang akan diputuskan dalam Rapat Umum Pemegang Saham Tahunan mendatang."
+  ],
+  "fotoAdegan": "Textile factory workers tending rows of yarn spinning machines under industrial lighting in an Indonesian mill",
+  "takeaway": "Pembagian dividen interim ini condong positif karena porsinya hanya sekitar 20 persen dari laba bersih periode Januari-September 2026, longgar dan tidak memaksakan kas perusahaan, sementara saldo laba ditahan yang tersisa masih sangat besar yaitu Rp3,31 triliun. Dividen ini memang mengurangi ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi kewajiban, sebesar Rp61,8 miliar, tapi itu kurang dari 2 persen dari total ekuitas Rp3,43 triliun sehingga dampaknya ke permodalan kecil. Pembayaran dividen juga berarti ada arus kas keluar dari kas perusahaan ke rekening pemegang saham, sehingga perlu dicermati apakah kas operasional perseroan cukup kuat menopangnya tanpa menambah utang. Yang perlu dipantau berikutnya adalah realisasi pembayaran pada 13 Januari 2027 dan keputusan Rapat Umum Pemegang Saham Tahunan mendatang, karena dividen interim ini akan diperhitungkan dengan dividen final yang baru ditetapkan di rapat tersebut.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cum dividen pasar tunai dan tanggal pencatatan pemegang saham (DPS) pukul 16.00"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "penjelasan-bursa-inru-selisih-us-1-000-pembulatan-pabrik-berhenti",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Bursa INRU: Selisih US$1.000 [Pembulatan], Pabrik Berhenti",
+  "deck": "INRU menjelaskan ke Bursa bahwa selisih US$1.000 di laporan keuangan semester I 2026 cuma pembulatan, bukan penjualan baru, dan operasional pabrik masih terhenti sejak izin hutan dicabut Januari 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:33:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INRU_E023A_a8cef85a-70c1-4d70-a2fa-8279310a951e-20261214153324.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INRU",
+  "tags": [
+   "INRU",
+   "Toba Pulp Lestari",
+   "PBPH",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Toba Pulp Lestari Tbk (INRU) menjawab surat permintaan penjelasan Bursa Efek Indonesia No. S-14957/BEI.PP3/12-2026 tanggal 3 Desember 2026, yang diterima lewat SPE-IDXnet pada 7 Desember 2026. Bursa mempertanyakan selisih nilai penjualan antara laporan keuangan per 30 Juni 2026 yang ditelaah terbatas dan disampaikan 1 Desember 2026, sebesar US$10,153 ribu, dengan laporan keuangan per 31 Maret 2026 yang tidak diaudit, sebesar US$10,152 ribu, selisih US$1.000. Dalam surat balasan No. 716/TPL-P/XII/26 tanggal 10 Desember 2026 yang ditandatangani Direktur Utama Jandres Halomoan Silalahi, perusahaan menegaskan selisih itu murni pembulatan penyajian angka, bukan transaksi penjualan baru.",
+   "Perusahaan melampirkan rincian pendapatan Januari sampai Juni 2026 dengan total US$10.152.603, antara lain pendapatan Januari 2026 tercatat US$2.374.849, sementara sebagian rincian bulan lain pada dokumen sulit terbaca akibat kualitas pindaian. Beban pokok penjualan tercatat sama persis, US$10.298.000, baik per 31 Maret maupun per 30 Juni 2026, sehingga selisih beban pokoknya nol. Penerimaan kas dari pelanggan sebesar US$8.158.000 direkonsiliasi dari total penjualan US$10.153.000 ditambah saldo awal piutang usaha kotor US$8.302.000 dan saldo akhir uang jaminan pelanggan US$22.000.000, dikurangi saldo akhir piutang usaha kotor US$10.297.000 dan saldo awal uang jaminan pelanggan US$22.000.000.",
+   "Soal mengapa penjualan nyaris tidak bergerak, perusahaan menjelaskan bahwa sejak izin Perizinan Berusaha Pemanfaatan Hutan (PBPH) dicabut lewat Surat Keputusan Menteri Kehutanan No. 87 Tahun 2026 tanggal 26 Januari 2026, seluruh kegiatan operasional pemanfaatan hutan, operasional pabrik, serta fasilitas dan aset penunjang produksi dihentikan. Perseroan menyatakan sampai saat ini belum bisa menetapkan rencana bisnis jangka panjang yang final dan terukur, karena keberlanjutan usahanya sangat bergantung pada perkembangan status PBPH dan kebijakan pemerintah yang berada di luar kendalinya."
+  ],
+  "fotoAdegan": "Idle pulp mill conveyor belts and silent stacked timber logs inside a large industrial yard, overcast light, no workers present",
+  "takeaway": "Laporan ini negatif bagi Toba Pulp Lestari, karena penjelasan resmi perusahaan sendiri mengonfirmasi bahwa pendapatan usaha utamanya nyaris nihil, dan selisih angka yang dipertanyakan Bursa cuma salah bulat, bukan penjualan riil. Pos yang tersentuh adalah pendapatan usaha dan arus kas dari pelanggan: uang kas US$8,158 juta yang masuk ternyata berasal dari pencairan piutang lama dan uang jaminan pelanggan, bukan dari penjualan produk baru, sementara beban pokok penjualan (biaya produksi) sama sekali tidak bergerak selama tiga bulan, tanda pabrik memang tidak berproduksi. Ini memperkuat gambaran yang sudah negatif sejak laporan rugi sembilan bulan dan ekuitas minus yang diberitakan awal Desember. Yang perlu dipantau adalah perkembangan izin PBPH yang dicabut sejak 26 Januari 2026, karena perusahaan sendiri mengaku belum bisa menyusun rencana bisnis jangka panjang selama status izin dan kebijakan pemerintah itu belum jelas.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "hdfa-jawab-bursa-soal-uma-tak-ada-aksi-korporasi-3-bulan",
+  "category": "Aksi Korporasi",
+  "title": "HDFA Jawab Bursa soal [UMA]: Tak Ada Aksi Korporasi 3 Bulan",
+  "deck": "Radana Bhaskara Finance (HDFA) merespons permintaan penjelasan BEI atas volatilitas sahamnya, menegaskan tak ada informasi material tersembunyi dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:13:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HDFA",
+  "tags": [
+   "HDFA",
+   "UMA",
+   "volatilitas saham",
+   "Radana Bhaskara Finance"
+  ],
+  "body": [
+   "PT Radana Bhaskara Finance Tbk (HDFA) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas surat BEI Nomor S-15383/BEI.PP1/12-2026 tanggal 10 Desember 2026 yang meminta penjelasan terkait volatilitas transaksi efek perseroan. Tanggapan bernomor 210/LCS/BEI/XII/2026 ini disampaikan pada 14 Desember 2026 dan ditandatangani oleh Direktur Setiawan Nurtjahja.",
+   "Dalam jawabannya, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan I-E BEI. Perseroan juga menyebut tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan atau perubahan kepemilikan saham.",
+   "Soal rencana ke depan, perseroan mengakui memiliki rencana strategis dan aspirasi untuk melakukan aksi korporasi guna mendukung arah pengembangan bisnis yang telah ditetapkan para pemangku kepentingan, namun rencana itu disebut masih dalam tahap perencanaan tanpa kepastian waktu pelaksanaan. Perseroan secara tegas menyatakan belum memiliki rencana melaksanakan aksi korporasi apa pun sekurang-kurangnya dalam tiga bulan ke depan. Pemegang saham utama maupun pengendali perseroan, berdasarkan informasi yang diterima manajemen, juga belum memiliki rencana apa pun terkait kepemilikan sahamnya di HDFA."
+  ],
+  "fotoAdegan": "Exterior plaza of a modern stock exchange skyscraper in Jakarta's business district, pedestrians walking at midday",
+  "takeaway": "Laporan ini netral bagi emiten, karena isinya adalah jawaban standar atas permintaan klarifikasi bursa ketika harga atau volume perdagangan saham bergerak tidak wajar, bukan kabar baru soal kinerja perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang disebut berubah di sini, yang disinggung hanya rencana strategis jangka panjang yang masih sebatas aspirasi, dan baru akan berdampak ke jumlah saham beredar atau laba per saham kalau nanti benar-benar direalisasikan misalnya lewat penerbitan saham baru. Yang perlu dipantau selanjutnya adalah apakah perseroan membuka rincian lebih lanjut begitu rencana aksi korporasi itu mendapat kepastian waktu, serta memastikan konsistensi janji tertulis bahwa tidak akan ada aksi korporasi sekurang-kurangnya hingga tiga bulan sejak surat ini terbit pada 14 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "bni-pertahankan-predikat-informatif-4-tahun-beruntun",
@@ -63900,8 +64223,8 @@ var ARTICLES = [
  {
   "slug": "halo-jadwalkan-rupslb-pada-10-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB HALO 10 Desember: [Agenda] Ubah Direksi-Komisaris",
-  "deck": "Pemanggilan resmi RUPSLB Haloni Jane (HALO) 10 Desember 2026 mengungkap agenda: pergantian direksi/komisaris dan penyesuaian anggaran dasar ke KBLI 2025.",
+  "title": "RUPSLB HALO 10 Desember: [Direksi] Taufan Mundur, Ali Giffari Masuk",
+  "deck": "RUPSLB HALO 10 Desember 2026 menyetujui mundurnya Direktur Taufan Kurniawan, pengangkatan Ali Giffari, dan revisi Pasal 3 ke KBLI 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T10:01:06",
@@ -63911,16 +64234,17 @@ var ARTICLES = [
   "tags": [
    "HALO",
    "RUPSLB",
-   "Haloni Jane",
-   "Direksi Komisaris"
+   "Direksi",
+   "KBLI 2025"
   ],
   "body": [
-   "PT Haloni Jane Tbk (HALO) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang sebelumnya hanya dijadwalkan tanpa agenda. Pemanggilan bernomor 652/HJ-Tbk/XI/2026 ini akhirnya membuka dua mata acara rapat yang akan digelar Kamis, 10 Desember 2026 pukul 10.00 WIB di Gedung Shamrock, Jalan Angkasa 35, Gunung Sahari Selatan, Jakarta Pusat.",
-   "Agenda pertama adalah persetujuan perubahan susunan anggota Direksi dan/atau Dewan Komisaris Perseroan. Perseroan belum menyebut nama pengganti dalam dokumen ini, hanya menyatakan akan meminta persetujuan pemegang saham sesuai Pasal 11 dan 14 Anggaran Dasar serta Pasal 94 dan 111 Undang-Undang Perseroan Terbatas. Agenda kedua adalah persetujuan perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan kegiatan usaha Perseroan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, sebuah langkah administratif agar sejalan dengan sistem perizinan berusaha elektronik (OSS).",
-   "Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham per Selasa, 17 November 2026 pukul 16.00 WIB berhak hadir dan memberi suara. Rapat dapat diikuti secara elektronik lewat aplikasi eASY.KSEI, kehadiran fisik, atau pemberian kuasa. Bagi yang ingin memberi kuasa tertulis, berkas harus sudah diterima Biro Administrasi Efek, PT Sinartama Gunita, paling lambat Senin, 7 Desember 2026 pukul 16.00 WIB, sementara deklarasi kehadiran atau pemberian suara elektronik melalui eASY.KSEI harus dilakukan paling lambat Rabu, 9 Desember 2026 pukul 12.00 WIB."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Haloni Jane Tbk (HALO) yang digelar Kamis, 10 Desember 2026 di Gedung Shamrock, Jakarta Pusat, menyetujui kedua agenda yang diajukan. Rapat dihadiri pemegang saham yang mewakili 5.002.101.402 saham atau 82,29 persen dari total 6.078.729.117 saham dengan hak suara sah, sehingga kuorum sah tercapai.",
+   "Pada agenda pertama, pemegang saham menerima pengunduran diri Taufan Kurniawan dari jabatan Direktur, berlaku efektif sejak 21 Oktober 2026, dan mengangkat Ali Giffari sebagai Direktur baru, efektif sejak penutupan rapat hingga penutupan RUPS Tahunan yang akan digelar pada 2027. Susunan pengurus Perseroan kini terdiri dari Direktur Utama Louis Hans Laurence, Direktur Juliana, dan Direktur Ali Giffari, sedangkan Dewan Komisaris tetap terdiri dari Komisaris Utama Imelda Lin, Komisaris Jane Joe Laurence, dan Komisaris Independen Doktorandus I Dewa Gde Suthapa.",
+   "Pada agenda kedua, pemegang saham menyetujui perubahan Pasal 3 Anggaran Dasar Perseroan mengenai maksud, tujuan, dan kegiatan usaha, untuk menyesuaikan dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025. Perseroan menegaskan perubahan ini tidak mengubah kegiatan usaha inti sebagaimana diatur dalam POJK 17/2020. Kedua agenda disetujui dengan hasil identik, yaitu 5.002.101.302 suara setuju atau 100 persen dari suara yang menyatakan sikap, tanpa suara tidak setuju, dan 100 suara abstain.",
+   "Rapat ini merupakan tindak lanjut dari pemanggilan resmi RUPSLB yang diterbitkan Haloni Jane pada November 2026, yang saat itu baru membuka dua agenda tersebut tanpa menyebut nama pengganti direktur. Rapat dipimpin oleh Doktorandus I Dewa Gde Suthapa selaku Komisaris Independen, karena anggota Direksi dan Komisaris lain, yaitu Imelda Lin, Jane Joe Laurence, Louis Hans Laurence, dan Juliana, tercatat tidak hadir. Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat dalam rapat ini."
   ],
   "fotoAdegan": "Rows of empty conference chairs facing a podium in a quiet corporate meeting hall, soft morning light through tall windows",
-  "takeaway": "Penilaian saya netral, sebab agenda yang akhirnya terbuka ini bersifat tata kelola dan administratif, bukan aksi yang langsung mengubah keuangan atau jumlah saham beredar Haloni Jane. Agenda pertama, pergantian susunan direksi dan/atau komisaris, tetap layak dicermati karena merekalah yang nanti menentukan arah strategi dan keputusan operasional perusahaan, meski dokumen ini belum menyebut nama pengganti. Agenda kedua, penyesuaian Pasal 3 anggaran dasar ke KBLI 2025, murni mengikuti aturan perizinan berusaha baru dan tidak mengubah kegiatan usaha inti perusahaan. Yang perlu dipantau berikutnya adalah hasil pemungutan suara dalam RUPSLB pada 10 Desember 2026, termasuk nama-nama direksi dan komisaris baru jika disetujui, serta batas deklarasi kehadiran elektronik pada 9 Desember 2026 bagi pemegang saham yang ingin tetap memberikan suara.",
+  "takeaway": "Penilaian saya netral, sebab inti RUPSLB ini adalah pergantian satu direktur dan penyesuaian klasifikasi usaha yang administratif, bukan aksi yang mengubah ekuitas, arus kas, utang, atau jumlah saham beredar Haloni Jane. Pos yang tersentuh di sini bukan angka keuangan, melainkan susunan direksi, karena merekalah yang menentukan keputusan operasional dan arah strategi perusahaan sehari-hari, sehingga pelaku pasar tetap mencermati siapa yang memimpin meski tidak ada dampak langsung ke laporan keuangan. Patut dicatat, rapat ini justru dipimpin oleh komisaris independen karena direktur utama dan sebagian besar komisaris tidak hadir, sesuatu yang layak dipantau tanpa buru-buru ditafsirkan sebagai sinyal tertentu. Yang perlu dipantau berikutnya adalah kinerja susunan direksi baru ini hingga RUPS Tahunan 2027, saat mandat mereka berakhir dan pemegang saham kembali menentukan komposisi pengurus Perseroan.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -63928,25 +64252,19 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB HALO terbit, agenda ubah direksi/komisaris dan sesuaikan anggaran dasar ke KBLI 2025.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/6888677054_9e9ac605ce.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-14T17:13:10",
+    "ringkas": "RUPSLB HALO menyetujui mundurnya Direktur Taufan Kurniawan, pengangkatan Ali Giffari, dan revisi Pasal 3 ke KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HALO_E013_94723f87-3cb7-4039-a29a-ff1de9c2361d-20261214171312.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-18T15:08:50",
+  "diperbarui": "2026-12-14T17:13:10",
   "jadwal": [
    {
-    "tanggal": "2026-11-17",
-    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-07",
-    "acara": "Batas penyerahan surat kuasa tertulis ke BAE"
-   },
-   {
-    "tanggal": "2026-12-09",
-    "acara": "Batas deklarasi kehadiran dan suara elektronik eASY.KSEI"
-   },
-   {
     "tanggal": "2026-12-10",
-    "acara": "RUPSLB HALO digelar di Gedung Shamrock, Jakarta Pusat"
+    "acara": "RUPSLB HALO digelar, pergantian direksi dan revisi KBLI 2025 disetujui"
    }
   ],
   "peristiwa": "rups"

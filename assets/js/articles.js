@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pemerintah-minta-perusahaan-beri-wfa-saat-nataru",
+  "category": "Ketenagakerjaan",
+  "title": "Pemerintah Minta Perusahaan Beri [WFA] Saat Nataru",
+  "deck": "Pemerintah mengimbau perusahaan swasta memberi opsi kerja dari luar kantor pada 23 Desember dan 4 Januari agar pekerja leluasa menikmati libur Natal dan Tahun Baru 2026/2027.",
+  "image": "assets/img/pemerintah-minta-perusahaan-beri-wfa-saat-nataru.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T05:40:57+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483558-libur-nataru-pemerintah-dorong-sektor-swasta-terapkan-wfa-bagi-pekerja",
+  "tags": [
+   "nataru",
+   "wfa",
+   "ketenagakerjaan",
+   "tahun baru 2027"
+  ],
+  "body": [
+   "Pemerintah mengimbau perusahaan swasta menerapkan kebijakan kerja dari luar kantor atau Work from Anywhere (WFA) bagi karyawan selama libur Natal dan Tahun Baru 2026/2027, khususnya pada 23 Desember 2026 dan 4 Januari 2027. Langkah ini menyasar jutaan pekerja yang berencana pulang kampung atau berlibur bersama keluarga, sekaligus diharapkan mengurangi penumpukan kendaraan pada hari-hari sibuk keberangkatan dan kepulangan.",
+   "Imbauan ini tertuang dalam Surat Edaran Menteri Ketenagakerjaan Nomor M/11/HK.04/XII/2026. Pemerintah menegaskan bahwa WFA tidak mengurangi jatah cuti tahunan maupun upah karyawan, namun karyawan tetap wajib menjalankan pekerjaannya secara profesional meski dari luar kantor. Plt Deputi IV Bakom RI Hariqo Wibawa Satria menyebut langkah ini sebagai jalan tengah antara kebutuhan pekerja untuk berkumpul dengan keluarga dan kepentingan operasional dunia usaha.",
+   "Pemerintah memperkirakan pergerakan masyarakat selama masa Nataru bisa mencapai 127,78 juta orang. Dengan memecah waktu keberangkatan lewat skema WFA pada tanggal-tanggal tertentu, arus mudik dan arus balik diharapkan tidak menumpuk sekaligus di titik waktu yang sama. Pemerintah juga berharap durasi libur yang lebih leluasa mendorong masyarakat lebih banyak berwisata dan berbelanja di daerah, termasuk menggerakkan usaha kecil setempat.",
+   "Meski mengeluarkan imbauan yang sama untuk semua perusahaan, pemerintah tetap memberi ruang bagi tiap perusahaan menyesuaikan teknis pelaksanaan WFA dengan kebutuhan operasional masing-masing, mengingat tidak semua sektor usaha bisa menjalankan kerja jarak jauh."
+  ],
+  "fotoAdegan": "Toll road traffic flowing steadily at dusk with buses and private cars leaving a city during holiday travel season",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b1ef95fdb173-ilustrasi-momen-nataru-penumpang-padati-stasiun-yogyakarta-di-wilayah-daop-6-yogyakarta_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini cuma imbauan, bukan aturan wajib: perusahaan diminta memberi opsi kerja dari luar kantor pada dua hari saja, 23 Desember dan 4 Januari, tanpa memotong cuti atau gaji karyawan. Yang kena dampak langsung adalah pekerja kantoran yang pekerjaannya bisa dikerjakan dari jarak jauh, sementara pekerja pabrik, toko, atau layanan publik yang harus tetap hadir fisik tidak banyak terbantu oleh kebijakan ini. Polanya mirip imbauan kerja fleksibel yang biasa dikeluarkan pemerintah menjelang libur panjang Lebaran, sehingga arahnya lebih ke upaya mengatur waktu kepergian warga lewat imbauan sukarela, bukan pembatasan atau aturan kerja permanen. Karena sifatnya imbauan tanpa sanksi, efektivitasnya baru akan terlihat dari data kepadatan arus lalu lintas dan realisasi jumlah pergerakan masyarakat selama libur Nataru dibanding proyeksi 127,78 juta orang yang disebut pemerintah.",
+  "imageV": "mxmjrmsz"
+ },
+ {
   "slug": "harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan",
   "category": "UMKM",
   "title": "Harga Kedelai Naik, Tempe Bekasi [Mengecil] demi Bertahan",

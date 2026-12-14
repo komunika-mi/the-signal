@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-minta-perusahaan-beri-wfa-saat-nataru",
+  "category": "Ketenagakerjaan",
+  "title": "Pemerintah Minta Perusahaan Beri [WFA] Saat Nataru",
+  "deck": "Pemerintah mengimbau perusahaan swasta memberi opsi kerja dari luar kantor pada 23 Desember dan 4 Januari agar pekerja leluasa menikmati libur Natal dan Tahun Baru 2026/2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/pemerintah-minta-perusahaan-beri-wfa-saat-nataru.jpg",
+  "imageV": "mxmjrmsz",
+  "tags": [
+   "nataru",
+   "wfa",
+   "ketenagakerjaan",
+   "tahun baru 2027"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483558-libur-nataru-pemerintah-dorong-sektor-swasta-terapkan-wfa-bagi-pekerja"
+ },
+ {
   "slug": "harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan",
   "category": "UMKM",
   "title": "Harga Kedelai Naik, Tempe Bekasi [Mengecil] demi Bertahan",
@@ -6498,22 +6515,6 @@ var ARTICLES = [
    "pinjaman bank"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-09e14ea8-5b92-4c95-94f1-b2971c315d16-1/FinancialStatement-2026-III-INOV.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wmpp-red-dragon-capital-jual-148-juta-saham-hak-suara-jadi-5-81",
-  "category": "Aksi Korporasi",
-  "title": "WMPP: Red Dragon Capital [Jual] 148 Juta Saham, Hak Suara Jadi 5,81%",
-  "deck": "Direksi WMPP, Red Dragon Capital Ltd, melepas 148 juta saham pada 2 Desember 2026 seharga Rp22 per saham, hak suara turun dari 6,32% menjadi 5,81%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WMPP",
-   "Widodo Makmur Perkasa",
-   "kepemilikan saham",
-   "Red Dragon Capital"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-3125-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

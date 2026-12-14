@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pnm-siapkan-program-disabilitas-siap-kerja-2027",
+  "category": "Ketenagakerjaan",
+  "title": "PNM Siapkan Program Disabilitas [Siap Kerja] 2027",
+  "deck": "PNM bersama INDISI memperluas pemberdayaan penyandang disabilitas lewat pelatihan keterampilan, menuju program Disabilitas Siap Kerja pada 2027.",
+  "image": "assets/img/pnm-siapkan-program-disabilitas-siap-kerja-2027.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T23:44:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483692-perkuat-kolaborasi-pemberdayaan-disabilitas-pnm-akan-hadirkan-program-siap",
+  "tags": [
+   "PNM",
+   "disabilitas",
+   "ketenagakerjaan",
+   "INDISI"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNM) berencana meluncurkan program bernama Disabilitas Siap Kerja pada 2027, sebagai kelanjutan dari rangkaian pelatihan keterampilan yang sudah berjalan sejak 2025. Program ini disiapkan untuk membekali penyandang disabilitas dengan kemampuan dasar dan sikap kerja yang dibutuhkan agar lebih siap masuk ke dunia kerja formal, bukan sekadar menambah keterampilan untuk usaha mandiri.",
+   "Sejauh ini PNM tercatat telah menggelar 28 kegiatan pelatihan yang menjangkau 1.067 penerima manfaat dari kalangan penyandang disabilitas. Materinya meliputi membatik, memasak, tata boga, pembuatan kue, kerajinan tangan, kewirausahaan digital, budidaya, hingga bahasa Inggris, yang sebagian besar diarahkan untuk mendukung kemampuan berwirausaha.",
+   "Selain pelatihan keterampilan, PNM juga membangun akses pendidikan lewat dua fasilitas bernama Ruang Pintar Disabilitas, yaitu Ruang Pintar Belma SCBC dan Ruang Pintar Jendela Ibu, yang dirancang sebagai ruang belajar inklusif dengan pendekatan dan tenaga pengajar yang disesuaikan kebutuhan peserta. Pada 2026, PNM menggandeng Institut Disabilitas Indonesia (INDISI) menyelenggarakan pelatihan bahasa Inggris untuk 100 anak penyandang disabilitas dari YPAC dan SLBN 1 Jakarta, dengan penyerahan sertifikat kelulusan digelar di Menara PNM, Jakarta, pada Senin, 14 Desember 2026.",
+   "Direktur Utama PNM Kindaris menyebut, pemberdayaan perusahaan selama ini banyak diarahkan ke perempuan prasejahtera pelaku usaha ultra mikro, sementara penyandang disabilitas juga dinilai punya kemampuan yang perlu mendapat dukungan serta kesempatan berkembang. Program Disabilitas Siap Kerja pada 2027 disebut akan memperkuat kerja sama PNM dengan INDISI untuk tujuan tersebut."
+  ],
+  "fotoAdegan": "Young trainees with assistive mobility aids practicing handicraft skills at a table in a bright inclusive community classroom.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b201bccb45eb-pt-permodalan-nasional-madani-pnm-persero-memperkokoh-kolaborasi-untuk-pemberdayaan-disabilitas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah pergeseran arah PNM, dari sekadar pelatihan keterampilan seperti membatik dan memasak yang sudah diikuti 1.067 penerima manfaat sejak 2025, menuju program bernama Disabilitas Siap Kerja yang secara khusus menyasar kesiapan masuk dunia kerja formal mulai 2027. Pihak yang langsung terdampak adalah penyandang disabilitas peserta program, termasuk 100 anak dari YPAC dan SLBN 1 Jakarta yang baru saja menyelesaikan pelatihan bahasa Inggris bersama INDISI. Yang belum terlihat dari berita ini adalah rincian program 2027 itu sendiri, misalnya berapa target peserta, apakah ada perusahaan yang berkomitmen menyerap lulusannya, atau bagaimana peserta akan benar-benar dipindahkan dari ruang pelatihan ke tempat kerja. Yang perlu dipantau adalah pengumuman resmi skema program ini menjelang 2027, karena di situlah akan terlihat apakah ini program penempatan kerja yang konkret atau kelanjutan pelatihan dengan nama baru.",
+  "imageV": "mxnmcdck"
+ },
+ {
   "slug": "runs-jual-kantor-pusat-rp13-14-m-rekening-diblokir-pajak",
   "category": "Aksi Korporasi",
   "title": "RUNS: [Jual] Kantor Pusat Rp13-14 M, Rekening Diblokir Pajak",
@@ -29,6 +56,33 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi RUNS karena perusahaan terpaksa melepas gedung kantor pusatnya di bawah nilai buku sembari rekening banknya diblokir otoritas pajak, dua tanda nyata tekanan arus kas yang serius, meski pelunasan utang ke BCA nantinya meringankan beban bunga. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih perusahaan setelah dikurangi utang, karena rugi pelepasan aset sekitar Rp7,1 miliar sampai Rp8,1 miliar bersifat non-kas namun tetap mengurangi laba dan menggerus modal itu, sementara arus kas ke depan diuntungkan karena cicilan bank Rp1,68 miliar per tahun dan bunga pinjaman akan berhenti begitu utang lunas. Yang perlu dipantau berikutnya adalah persetujuan tertulis BCA atas rencana penjualan ini, tanggapan OJK soal penerapan aturan transaksi material, serta kelanjutan permohonan angsuran utang pajak yang sampai sekarang belum disetujui secara tertulis.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "biaya-tersembunyi-transaksi-digital-gerus-margin-usaha",
+  "category": "UMKM",
+  "title": "Biaya Tersembunyi Transaksi Digital [Gerus] Margin Usaha",
+  "deck": "Pelaku usaha diminta memetakan lima komponen biaya payment gateway, dari QRIS sampai e-wallet, agar biaya transaksi tidak diam-diam menggerus untung.",
+  "image": "assets/img/biaya-tersembunyi-transaksi-digital-gerus-margin-usaha.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T23:10:43+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483685-tips-efisiensi-bisnis-evaluasi-biaya-transaksi-digital-agar-tidak-boncos",
+  "tags": [
+   "transaksi digital",
+   "QRIS",
+   "payment gateway",
+   "UMKM"
+  ],
+  "body": [
+   "Semakin banyak transaksi lewat kanal digital membuat pelaku usaha perlu lebih cermat menghitung biaya layanan pembayaran yang mereka pakai. Kalau dibiarkan tanpa perhitungan, biaya-biaya kecil yang menempel di setiap transaksi bisa menumpuk dan menggerogoti keuntungan usaha tanpa disadari pemiliknya.",
+   "Perwakilan penyedia payment gateway Finpay, Kaylina, menyebut pelaku usaha perlu memahami dulu struktur tarif sebelum memilih mitra penyedia pembayaran. Menurutnya, pemahaman itu membantu usaha memperkirakan pengeluaran, menyusun anggaran operasional, dan memilih kanal bayar yang paling cocok dengan kebiasaan pelanggan.",
+   "Ada lima jenis biaya yang biasanya dikenakan penyedia layanan pembayaran digital. Pertama, biaya transaksi yang dipungut setiap transaksi berhasil, bisa berupa nominal tetap atau persentase. Kedua, Merchant Discount Rate atau MDR, yaitu potongan berbasis persentase yang besarannya berbeda tergantung kategori usaha. Ketiga, biaya awal untuk aktivasi atau pemasangan sistem. Keempat, biaya langganan yang mengikuti paket layanan yang dipilih. Kelima, biaya tambahan seperti pengembalian dana atau penanganan sengketa transaksi atau chargeback.",
+   "Sebagai gambaran, Kaylina mencontohkan usaha dengan 200 transaksi per bulan bisa dikenai biaya hingga 1,33 persen dari omzetnya. Angka itu penting dijadikan acuan saat menyusun harga pokok penjualan supaya target laba tetap tercapai. Ia menyarankan usaha rutin mengecek kanal bayar mana yang paling sering dipakai pelanggan, membandingkan seluruh struktur biaya di luar tarif dasar, dan memilih platform yang skalanya sesuai kebutuhan agar tidak membayar fitur yang jarang terpakai."
+  ],
+  "fotoAdegan": "Small food stall vendor handing a phone to a customer tapping to pay, simple cash box on the counter, daylight street market",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b2013aaf3173-ilustrasi-transaksi-pembayaran-digital-nirsentuh-contactless-melalui-ponsel-pintar_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Artikel ini sebenarnya bukan soal perubahan aturan, melainkan imbauan dari penyedia payment gateway agar pelaku usaha menghitung ulang biaya transaksi digital mereka. Yang terdampak jelas pelaku usaha, terutama yang mengandalkan QRIS, virtual account, atau e-wallet untuk menerima pembayaran, karena merekalah yang menanggung MDR dan biaya tambahan tersebut dari setiap transaksi. Contoh di berita ini, biaya hingga 1,33 persen dari omzet untuk 200 transaksi per bulan, baru gambaran dari satu penyedia dan belum tentu mewakili rata-rata industri. Yang masih kurang untuk menilai seberapa besar beban ini secara umum adalah data pembanding MDR antar penyedia dan kanal pembayaran, serta aturan Bank Indonesia soal batas tarif QRIS untuk kategori usaha mikro dan kecil, yang tidak disinggung dalam berita ini.",
+  "imageV": "mxnmcdxd"
  },
  {
   "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
@@ -372,7 +426,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah di sini adalah angka baru, komitmen senilai USD3,4 miliar untuk tujuh proyek kerja sama RI-AS, menyusul komitmen yang jauh lebih besar pada Februari 2026 senilai USD38,4 miliar di Washington. Pihak yang berpotensi terdampak adalah industri yang disebut dalam kerja sama ini, yaitu produsen nikel dan pelaku hilirisasi mineral atau pengolahan bahan tambang jadi barang bernilai lebih tinggi, industri pertahanan, serta rencana pabrik perakitan dan pengujian cip di Batam dan Jawa Barat. Siaran pers ini sendiri tidak merinci ketujuh kesepakatan itu satu per satu, dan Menko Airlangga sendiri mengakui bahwa langkah yang masih harus dikerjakan adalah mempercepat konversi komitmen menjadi proyek yang benar-benar layak secara bisnis, artinya kerja sama ini masih berupa kesepakatan di atas kertas, bukan proyek yang sudah berjalan. Pola dua putaran komitmen besar RI-AS dalam setahun ini baru bisa dibaca arahnya kalau publik melihat berapa dari komitmen Februari senilai USD38,4 miliar yang sudah terealisasi menjadi investasi nyata, dan itu yang layak ditunggu pada laporan realisasi investasi pemerintah berikutnya, bukan angka komitmen baru semata.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",

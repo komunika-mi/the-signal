@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pnm-siapkan-program-disabilitas-siap-kerja-2027",
+  "category": "Ketenagakerjaan",
+  "title": "PNM Siapkan Program Disabilitas [Siap Kerja] 2027",
+  "deck": "PNM bersama INDISI memperluas pemberdayaan penyandang disabilitas lewat pelatihan keterampilan, menuju program Disabilitas Siap Kerja pada 2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/pnm-siapkan-program-disabilitas-siap-kerja-2027.jpg",
+  "imageV": "mxnmcdck",
+  "tags": [
+   "PNM",
+   "disabilitas",
+   "ketenagakerjaan",
+   "INDISI"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483692-perkuat-kolaborasi-pemberdayaan-disabilitas-pnm-akan-hadirkan-program-siap"
+ },
+ {
   "slug": "runs-jual-kantor-pusat-rp13-14-m-rekening-diblokir-pajak",
   "category": "Aksi Korporasi",
   "title": "RUNS: [Jual] Kantor Pusat Rp13-14 M, Rekening Diblokir Pajak",
@@ -19,6 +36,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "biaya-tersembunyi-transaksi-digital-gerus-margin-usaha",
+  "category": "UMKM",
+  "title": "Biaya Tersembunyi Transaksi Digital [Gerus] Margin Usaha",
+  "deck": "Pelaku usaha diminta memetakan lima komponen biaya payment gateway, dari QRIS sampai e-wallet, agar biaya transaksi tidak diam-diam menggerus untung.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/biaya-tersembunyi-transaksi-digital-gerus-margin-usaha.jpg",
+  "imageV": "mxnmcdxd",
+  "tags": [
+   "transaksi digital",
+   "QRIS",
+   "payment gateway",
+   "UMKM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483685-tips-efisiensi-bisnis-evaluasi-biaya-transaksi-digital-agar-tidak-boncos"
  },
  {
   "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
@@ -6476,39 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261206_RLCO_E036_f71626f9-2024-49f8-b6f9-b1e6caa64d96-20261206225212.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "dirut-bank-bjb-raih-penghargaan-transformasi-digital",
-  "category": "Perbankan",
-  "title": "Dirut bank bjb Raih [Penghargaan] Transformasi Digital",
-  "deck": "Direktur Utama bank bjb Ayi Subarna menerima People of The Year 2026 dari Metro TV atas inovasi digitalisasi akses pembiayaan masyarakat.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/dirut-bank-bjb-raih-penghargaan-transformasi-digital.jpg",
-  "imageV": "mxc3o4et",
-  "tags": [
-   "bank bjb",
-   "Ayi Subarna",
-   "Perbankan Digital",
-   "People of The Year 2026"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482281-dirut-bank-bjb-raih-people-of-the-year-2026-perkuat-perbankan-digital-inklusif"
- },
- {
-  "slug": "oecd-soroti-kesiapan-infrastruktur-chip-indonesia",
-  "category": "Industri",
-  "title": "OECD Soroti Kesiapan [Infrastruktur] Chip Indonesia",
-  "deck": "OECD menilai ekosistem semikonduktor Indonesia masih tahap awal, dengan kontribusi ke PDB di bawah 0,1 persen, dan mendorong perbaikan infrastruktur serta talenta.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/oecd-soroti-kesiapan-infrastruktur-chip-indonesia.jpg",
-  "imageV": "mxblyyf6",
-  "tags": [
-   "semikonduktor",
-   "OECD",
-   "Airlangga Hartarto",
-   "RPJMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482238-oecd-soroti-kesiapan-infrastruktur-dan-talenta-pemerintah-perkuat-ekosistem-semikonduktor-nasional"
  }
 ];

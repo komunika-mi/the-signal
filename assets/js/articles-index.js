@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp5 Triliun: [Pinjaman] PAMA ke Induk",
+  "deck": "UNTR meneken perjanjian pinjaman modal kerja senilai Rp5 triliun dari anak usahanya, PAMA, dengan bunga INDONIA+2,25 persen per tahun selama 3 tahun.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "PAMA",
+   "pinjaman"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_UNTR_E025A_d4e70068-2e94-4f84-8f36-4990f0269fae-20261214200036.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "free-float-anjt-belum-putuskan-opsi-penuhi-15",
+  "category": "Aksi Korporasi",
+  "title": "Free Float ANJT: [Belum] Putuskan Opsi Penuhi 15%",
+  "deck": "ANJT jawab permintaan penjelasan BEI soal rencana penuhi syarat free float minimum 15%, namun belum ada keputusan final soal bentuk aksi korporasi.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ANJT",
+   "free float",
+   "First Resources",
+   "tender wajib"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ANJT_E023A_0256bf12-84f8-4b5d-86e1-813f6f8aeee5-20261214195537.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pgeo-gandeng-pln-igeo-dirikan-jv-modal-us-22-5-juta-pltp-45-mw",
+  "category": "Aksi Korporasi",
+  "title": "PGEO Gandeng PLN IGEO Dirikan [JV], Modal US$22,5 Juta PLTP 45 MW",
+  "deck": "PGEO menyuntik modal US$22,5 juta mendirikan dua perusahaan patungan dengan PLN IGEO untuk membangun PLTP binary 45 MW yang listriknya dijual ke PLN selama 30 tahun.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGEO",
+   "panas bumi",
+   "PLN IGEO",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PGEO_E025A_538d26a4-a311-4255-b8be-918250df7e4b-20261214195405.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-kirim-150-ton-beras-untuk-warga-wamena",
   "category": "BUMN",
   "title": "BULOG Kirim [150] Ton Beras untuk Warga Wamena",
@@ -55,6 +103,86 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harga-bapok-di-kupang-terkendali-kemendag-optimalkan-perdagangan-antarpulau",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "taxi-kontrak-sewa-kendaraan-avi-berlaku-hingga-13-desember-2031",
+  "category": "Aksi Korporasi",
+  "title": "TAXI Kontrak Sewa Kendaraan AVI: [Berlaku] hingga 13 Desember 2031",
+  "deck": "Express Transindo Utama (TAXI) teken perjanjian sewa menyewa kendaraan dengan PT Asia Vehicle Rental Indonesia, berlaku sampai 13 Desember 2031.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAXI",
+   "kontrak",
+   "sewa kendaraan",
+   "Express Transindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TAXI_E019_9d2bcd85-eb65-4bc6-a507-75a7ba87732a-20261214190148.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rights-issue-bmas-rampung-rp1-01-t-modal-baru-masuk-10-desember",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue BMAS Rampung, [Rp1,01 T] Modal Baru Masuk 10 Desember",
+  "deck": "BMAS tuntaskan rights issue senilai sekitar Rp1,01 triliun pada 10 Desember 2026, sementara pengendali KVF bersiap melepas sebagian sahamnya demi penuhi syarat free float.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMAS",
+   "rights issue",
+   "free float",
+   "Bank Kasikorn Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_E023A_93472adc-f1b9-49d1-9f86-1e711fa70188-20261214184837.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-netv-20-januari-2027-dps-per-28-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB NETV 20 Januari 2027: [DPS] per 28 Desember 2026",
+  "deck": "MDTV Media Technologies (NETV) menjadwalkan RUPSLB 20 Januari 2027 di Jakarta Selatan. Pemegang saham per 28 Desember 2026 yang berhak hadir dan mengusulkan agenda.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NETV",
+   "RUPSLB",
+   "MDTV Media Technologies",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_NETV_E001_082056b3-b139-4e79-a407-aa4bfebcdf4f-20261214183910.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pani-tanggapi-bursa-keluar-dari-ihsg-dan-daftar-margin",
+  "category": "Aksi Korporasi",
+  "title": "PANI Tanggapi Bursa: [Keluar] dari IHSG dan Daftar Margin",
+  "deck": "PANI menjawab permintaan penjelasan Bursa: saham perseroan keluar dari penghitungan IHSG sejak 13 November dan dari daftar margin sejak 26 November 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PANI",
+   "IHSG",
+   "saham margin",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANI_E023A_7db9244d-a086-4bd9-b09e-89437323bd4c-20261214180606.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi MDKA Jatuh Tempo 15 Desember: [Pelunasan] Rp1,29 Triliun",
+  "deck": "Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Seri B senilai Rp1,29 triliun jatuh tempo dan dilunasi penuh 15 Desember 2026, lalu berhenti diperdagangkan di BEI.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDKA",
+   "Obligasi",
+   "Jatuh Tempo",
+   "Merdeka Copper Gold"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
@@ -6392,130 +6520,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "kaqi-jawab-permintaan-bursa-laba-naik-84-pendapatan-turun-9-7",
-  "category": "Aksi Korporasi",
-  "title": "KAQI Jawab Permintaan Bursa: [Laba] Naik 84% Pendapatan Turun 9,7%",
-  "deck": "Jawaban KAQI atas permintaan penjelasan BEI mengungkap laba bersih naik 84,05% ke Rp11,75 miliar meski pendapatan turun 9,74%, didorong pergeseran ke sistem konsinyasi suku cadang.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KAQI",
-   "Permintaan Penjelasan Bursa",
-   "Laporan Keuangan",
-   "Ekspansi Cabang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_KAQI_E023A_9c9feb90-097e-4acf-9ebc-70404acf3ec1-20261204223449.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tebe-bayar-rp89-95-miliar-pkkprl-untuk-ekspansi-pelabuhan",
-  "category": "Aksi Korporasi",
-  "title": "TEBE Bayar Rp89,95 Miliar PKKPRL untuk [Ekspansi] Pelabuhan",
-  "deck": "Anak usaha TEBE, PT Pelabuhan Talenta Bumi, membayar tagihan PKKPRL Rp89,95 miliar untuk konsesi pelabuhan baru di Muara Jawa, Kalimantan Timur.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TEBE",
-   "PT Pelabuhan Talenta Bumi",
-   "PKKPRL",
-   "konsesi pelabuhan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_TEBE_E019_ef502306-32f5-4eb5-a516-e6b8790de5b3-20261204220757.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-ii-mbma-rencana-tambah-saham-baru-maksimal-10",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD II MBMA: [Rencana] Tambah Saham Baru Maksimal 10%",
-  "deck": "MBMA merilis tambahan kedua keterbukaan informasi soal rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD II) hingga 10,79 miliar saham, maksimal 10% dari modal disetor.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MBMA",
-   "PMTHMETD II",
-   "Private Placement",
-   "Merdeka Battery Materials"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MBMA_E019_3f1b0691-f80f-47a0-8115-fd1caa87bedd-20261204220209.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "asli-restatement-laporan-keuangan-q3-usai-dapat-surat-bursa",
-  "category": "Aksi Korporasi",
-  "title": "ASLI [Restatement] Laporan Keuangan Q3 Usai Dapat Surat Bursa",
-  "deck": "ASLI akan menyampaikan ulang laporan keuangan Kuartal III 2026 untuk memperbaiki penyajian akun sesuai PSAK 115, setelah Bursa menyoroti konsentrasi pendapatan dari Kemhan dan likuiditas yang menipis.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASLI",
-   "Kemhan",
-   "likuiditas",
-   "PSAK 115"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASLI_E019_3f034d73-db20-485d-a161-6a3055d2de08-20261204211015.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tender-offer-wajib-idea-14-des-harga-rp66-per-saham",
-  "category": "Aksi Korporasi",
-  "title": "Tender Offer Wajib IDEA 14 Des: Harga [Rp66] per Saham",
-  "deck": "Tender offer wajib IDEA ditetapkan Rp66 per saham, jauh di bawah harga pasar Rp494, sementara rights issue besar untuk pivot ke bisnis tambang berpotensi mendilusi pemegang saham lama.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IDEA",
-   "tender offer",
-   "rights issue",
-   "pengambilalihan perusahaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_IDEA_E023A_6746dfc2-2b5f-475a-8e0c-aed6b7f80373-20261204210343.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-wskt-12-januari-2027-jadwal-ditetapkan-dps-18-des",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB WSKT 12 Januari 2027: [Jadwal] Ditetapkan, DPS 18 Des",
-  "deck": "Waskita Karya menjadwalkan RUPS Luar Biasa pada 12 Januari 2027 secara elektronik lewat eASY.KSEI, dengan pemegang saham per 18 Desember 2026 yang berhak hadir.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSKT",
-   "RUPSLB",
-   "Waskita Karya",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_WSKT_E001_f3328574-1df0-4de6-a297-2ab3bad5f3b2-20261204205708.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-unvr-29-januari-2027-jadwal-rapat-dan-tenggat-usul-agenda",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB UNVR 29 Januari 2027: [Jadwal] Rapat dan Tenggat Usul Agenda",
-  "deck": "Unilever Indonesia menjadwalkan RUPSLB 29 Januari 2027, dengan pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNVR",
-   "RUPSLB",
-   "Unilever Indonesia",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UNVR_E001_5cfe7208-695b-4a61-b9ec-0507075a426e-20261204205329.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
-  "category": "Industri",
-  "title": "Satgas [Gagalkan] Penyelundupan 619 Ribu Benih Lobster",
-  "deck": "Satgas P2BBL mengklaim menggagalkan penyelundupan sekitar 619 ribu ekor benih bening lobster senilai Rp92,65 miliar lewat 10 operasi sejak September hingga awal Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/satgas-gagalkan-penyelundupan-619-ribu-benih-lobster.jpg",
-  "imageV": "mx91fk8u",
-  "tags": [],
-  "kreditFoto": "Kementerian Kelautan dan Perikanan",
-  "sourceUrl": "https://kkp.go.id/news/news-detail/satgas-p2bbl-berhasil-gagalkan-upaya-penyelundupan-619-ribu-ekor-bbl-senilai-rp9265-m-krJY.html",
-  "sourceLabel": "Kementerian Kelautan dan Perikanan"
  }
 ];

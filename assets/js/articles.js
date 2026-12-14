@@ -3,6 +3,96 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp5 Triliun: [Pinjaman] PAMA ke Induk",
+  "deck": "UNTR meneken perjanjian pinjaman modal kerja senilai Rp5 triliun dari anak usahanya, PAMA, dengan bunga INDONIA+2,25 persen per tahun selama 3 tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T20:00:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_UNTR_E025A_d4e70068-2e94-4f84-8f36-4990f0269fae-20261214200036.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "PAMA",
+   "pinjaman"
+  ],
+  "body": [
+   "PT United Tractors Tbk (UNTR) menandatangani perjanjian pinjaman dengan anak usahanya, PT Pamapersada Nusantara (PAMA), pada 10 Desember 2026. Berdasarkan perjanjian itu, PAMA memberikan fasilitas pinjaman bergulir kepada UNTR dengan batas maksimum Rp5 triliun, yang akan dipakai UNTR sebagai modal kerja. Bunga pinjaman ditetapkan mengacu pada suku bunga acuan INDONIA ditambah 2,25 persen per tahun, dan fasilitas ini berlaku selama 3 tahun sejak tanggal perjanjian.",
+   "Transaksi ini tergolong transaksi afiliasi karena ada kesamaan jajaran pengurus di kedua perusahaan. Iwan Hadiantoro menjabat Presiden Direktur UNTR sekaligus Komisaris PAMA, Hendra Hutahean menjabat Direktur UNTR sekaligus Presiden Direktur PAMA, dan Frans Kesuma menjabat Presiden Komisaris di kedua perusahaan tersebut. PAMA sendiri merupakan anak usaha yang hampir seluruh sahamnya dimiliki UNTR. Dalam dokumen keterbukaan ini, manajemen UNTR menjelaskan bahwa meminjam dari PAMA memberi mereka syarat yang lebih fleksibel dan tidak perlu menyediakan jaminan, dibandingkan jika transaksi serupa dilakukan dengan pihak ketiga, sambil tetap memperhatikan kewajaran harga pinjaman.",
+   "Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan sehingga tidak memerlukan persetujuan pemegang saham independen, dan juga bukan transaksi material menurut aturan OJK tentang transaksi material karena nilainya di bawah ambang batas yang diatur. Karena itu, kewajiban UNTR hanya mengumumkan keterbukaan informasi ini ke publik dan melaporkannya ke Otoritas Jasa Keuangan. Penilaian kewajaran oleh penilai independen juga dikecualikan untuk transaksi semacam ini, dan laporan menyebut opini kewajaran transaksinya adalah wajar."
+  ],
+  "fotoAdegan": "Large yellow mining haul trucks moving along a dusty road inside an open-pit coal mine at midday",
+  "takeaway": "Transaksi ini netral bagi fundamental UNTR, karena pinjaman Rp5 triliun ini mengalir dari anak usaha sendiri, PAMA, ke induknya, sehingga di level grup konsolidasian tidak menambah utang baru ke pihak luar, hanya memindahkan kas dari satu kantong ke kantong lain dalam grup yang sama. Yang tersentuh adalah beban bunga di laporan keuangan UNTR sebagai entitas tersendiri, karena perusahaan kini membayar bunga sebesar acuan INDONIA ditambah 2,25 persen per tahun kepada PAMA, sementara di neraca konsolidasi beban dan pendapatan bunga ini akan saling meniadakan karena berasal dari perusahaan dalam grup yang sama. Yang perlu dipantau berikutnya adalah bagaimana realisasi penarikan pinjaman bergulir ini muncul di laporan keuangan UNTR ke depan, mengingat fasilitas ini berjalan selama 3 tahun sejak perjanjian diteken pada 10 Desember 2026, serta apakah UNTR akan menambah fasilitas serupa dari anak usaha lain untuk menutup kebutuhan modal kerjanya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Penandatanganan perjanjian pinjaman PAMA ke UNTR senilai Rp5 triliun"
+   }
+  ]
+ },
+ {
+  "slug": "free-float-anjt-belum-putuskan-opsi-penuhi-15",
+  "category": "Aksi Korporasi",
+  "title": "Free Float ANJT: [Belum] Putuskan Opsi Penuhi 15%",
+  "deck": "ANJT jawab permintaan penjelasan BEI soal rencana penuhi syarat free float minimum 15%, namun belum ada keputusan final soal bentuk aksi korporasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T19:55:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ANJT_E023A_0256bf12-84f8-4b5d-86e1-813f6f8aeee5-20261214195537.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ANJT",
+  "tags": [
+   "ANJT",
+   "free float",
+   "First Resources",
+   "tender wajib"
+  ],
+  "body": [
+   "PT Austindo Nusantara Jaya Tbk (ANJT) menjawab surat permintaan penjelasan dari Bursa Efek Indonesia terkait rencana pemenuhan ketentuan minimum saham free float sebesar 15 persen dari total saham tercatat, sebagaimana diatur dalam Peraturan Bursa Nomor I-A. Dalam suratnya tertanggal 14 Desember 2026, manajemen menegaskan belum ada keputusan final mengenai bentuk aksi korporasi perusahaan maupun tindakan dari pemegang saham pengendali untuk memenuhi syarat tersebut.",
+   "Kondisi free float ANJT yang di bawah ambang batas berawal dari perubahan struktur kepemilikan setelah First Resources Limited mengambil alih perusahaan sebagai pemegang saham pengendali pada 2025, yang diikuti Penawaran Tender Wajib (Mandatory Tender Offer) yang rampung pada 3 Oktober 2025. Dalam mengevaluasi langkah ke depan, perusahaan bersama First Resources juga mempertimbangkan kewajiban pengalihan kembali saham pasca-tender wajib sesuai POJK Nomor 9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka.",
+   "ANJT memetakan tiga skenario sesuai kondisi pasar. Jika pasar membaik, ditandai penguatan IHSG, kenaikan harga dan likuiditas saham ANJT, serta minat investor yang naik, perusahaan akan melanjutkan evaluasi termasuk kemungkinan aksi korporasi dan/atau tindakan pemegang saham pengendali. Jika pasar relatif stabil, evaluasi dan koordinasi dengan pengendali akan berlanjut sesuai kesiapan internal. Jika pasar tidak kondusif, ditandai tekanan atau volatilitas tinggi pada IHSG dan harga saham serta likuiditas yang menurun, perusahaan hanya akan melakukan evaluasi berkala sambil tetap memperhatikan jangka waktu pemenuhan yang ditetapkan Bursa.",
+   "Perusahaan menyebut proses pemenuhan nantinya bisa mencakup koordinasi internal, koordinasi dengan pemegang saham pengendali, evaluasi alternatif, hingga Rapat Umum Pemegang Saham (RUPS) dan penyampaian pernyataan pendaftaran ke regulator, bergantung pada struktur aksi yang akhirnya dipilih. ANJT berkomitmen memenuhi tenggat yang ditetapkan Bursa dan akan melaporkan ke BEI setiap ada perkembangan material atas rencana ini."
+  ],
+  "fotoAdegan": "Stock traders walking past the Indonesia Stock Exchange tower facade in Jakarta's financial district, overcast morning light",
+  "takeaway": "Laporan ini netral tapi perlu diwaspadai: lebih dari setahun sejak tender wajib rampung, ANJT masih belum punya keputusan konkret soal cara memenuhi syarat free float, dan tiga skenario yang diajukan semuanya bersifat 'akan dievaluasi lebih lanjut' tanpa angka atau tenggat pasti. Yang tersentuh di sini adalah jumlah saham beredar bebas di pasar, yang menentukan seberapa mudah saham ANJT diperdagangkan: kalau nanti opsinya berupa penerbitan saham baru, porsi kepemilikan pemegang saham lama termasuk laba per saham bisa terdilusi, sementara kalau opsinya penjualan sebagian saham milik First Resources ke publik, dilusi itu tidak terjadi karena jumlah saham beredar tidak bertambah. Yang perlu dipantau selanjutnya adalah keputusan final soal bentuk aksi ini serta kemungkinan RUPS atau pernyataan pendaftaran ke regulator begitu mekanismenya dipilih, karena dokumen ini sendiri tidak menyebut tanggal batas waktu yang konkret dari Bursa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pgeo-gandeng-pln-igeo-dirikan-jv-modal-us-22-5-juta-pltp-45-mw",
+  "category": "Aksi Korporasi",
+  "title": "PGEO Gandeng PLN IGEO Dirikan [JV], Modal US$22,5 Juta PLTP 45 MW",
+  "deck": "PGEO menyuntik modal US$22,5 juta mendirikan dua perusahaan patungan dengan PLN IGEO untuk membangun PLTP binary 45 MW yang listriknya dijual ke PLN selama 30 tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T19:54:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PGEO_E025A_538d26a4-a311-4255-b8be-918250df7e4b-20261214195405.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGEO",
+  "tags": [
+   "PGEO",
+   "panas bumi",
+   "PLN IGEO",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Pertamina Geothermal Energy Tbk (PGEO) menandatangani Perjanjian Pemegang Saham dengan PT PLN Indonesia Geothermal (PLN IGEO) pada 11 Desember 2026, diikuti pendirian dua perusahaan patungan, yaitu PT Geothermal Power Indonesia Ulubelu (GEPI Ulubelu) dan PT Geothermal Power Indonesia Lahendong (GEPI Lahendong). PGEO memegang 51 persen saham di masing-masing perusahaan patungan ini, sementara PLN IGEO memegang 49 persen. Total modal yang akan disetor PGEO ke kedua JV ini mencapai US$22.487.679, terdiri dari US$14.896.369 untuk GEPI Ulubelu dan US$7.591.310 untuk GEPI Lahendong, yang akan dicairkan bertahap: tahap pendirian sebesar US$5.602 atau setara Rp102 juta, tahap kedua US$1.805.132 setelah JVCo meneken kontrak jual beli listrik dengan PLN, dan tahap ketiga US$20.676.945 sebelum pembayaran pertama kepada kontraktor EPCC.",
+   "Kedua perusahaan patungan ini akan membangun pembangkit listrik tenaga panas bumi (PLTP) jenis binary berteknologi Organic Rankine Cycle, yaitu PLTP Ulubelu Binary berkapasitas 30 MW di Kabupaten Tanggamus, Lampung, dan PLTP Lahendong Binary berkapasitas 15 MW di Kabupaten Minahasa, Sulawesi Utara. Keduanya memanfaatkan brine atau air panas sisa dari PLTP eksisting milik PGEO yang dipasok tanpa biaya ke JVCo. Listrik yang dihasilkan akan dijual seluruhnya ke PLN melalui kontrak jual beli listrik selama 30 tahun sejak mulai beroperasi secara komersial, dengan target commercial operation date pada Desember 2028. Struktur pendanaan proyek terdiri dari utang senior 70 hingga 80 persen dari biaya proyek, sisanya ditanggung modal pemegang saham.",
+   "Transaksi ini tergolong transaksi afiliasi karena PGEO dan PLN IGEO sama-sama dikendalikan secara tidak langsung oleh Negara Republik Indonesia, masing-masing lewat PT Pertamina (Persero) dan PT PLN (Persero), sebagaimana telah ditegaskan Otoritas Jasa Keuangan melalui surat tanggal 28 Oktober 2026. Nilai penyertaan modal ini setara 1,11 persen dari ekuitas konsolidasian PGEO per 31 Agustus 2026 yang tercatat sebesar US$2.021.744 ribu, sehingga tidak tergolong transaksi material. Penilai independen KJPP Ruky, Safrudin & Rekan melalui penilai Nursatrio menyatakan transaksi ini wajar dalam laporan pendapat kewajaran tertanggal 10 Desember 2026."
+  ],
+  "fotoAdegan": "Steam rises from geothermal pipelines winding through misty green hills at an Indonesian power plant site",
+  "takeaway": "Laporan ini condong positif bagi PGEO karena menambah kapasitas pembangkit 45 megawatt dengan modal yang hanya setara 1,11 persen dari ekuitas perusahaan, sementara pembeli listriknya sudah pasti yaitu PLN lewat kontrak jual beli listrik 30 tahun dan bahan bakunya adalah brine sisa dari pembangkit yang sudah ada, bukan sumber panas bumi baru yang mahal dicari. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar dari kas PGEO untuk disetor bertahap ke dua perusahaan patungan baru ini, bukan jumlah saham beredar atau laba per saham pemegang saham publik, sebab penyertaan modal ke anak usaha patungan tidak menerbitkan saham baru PGEO di bursa. Yang perlu dipantau berikutnya adalah penandatanganan final kontrak jual beli listrik oleh kedua perusahaan patungan dengan PLN, penyetoran modal tahap kedua dan ketiga yang nilainya jauh lebih besar dari tahap pendirian, serta pencapaian target commercial operation date pada Desember 2028.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "bulog-kirim-150-ton-beras-untuk-warga-wamena",
   "category": "BUMN",
   "title": "BULOG Kirim [150] Ton Beras untuk Warga Wamena",
@@ -85,6 +175,177 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah konkret di sini adalah dua komoditas, daging ayam dan gula pasir, yang harganya di Kupang melewati batas harga acuan yang ditetapkan pemerintah: ayam ras Rp50.000 per kilogram padahal acuannya Rp40.000, atau sekitar 25 persen lebih mahal, dan gula Rp18.000 padahal acuannya Rp17.500. Yang kena dampak langsung adalah warga NTT yang harus membayar lebih mahal untuk dua bahan pokok ini, karena menurut Kemendag penyebabnya NTT masih bergantung pasokan dari luar pulau dan ongkos angkutnya mahal. Solusi yang ditawarkan sejauh ini baru sebatas memindahkan stok dari daerah surplus ke daerah kekurangan, seperti contoh pengiriman 7 ton cabai rawit dari Probolinggo ke Halmahera Utara bulan lalu, bukan menekan biaya distribusi itu sendiri. Arahnya karena itu lebih ke pemerataan stok antarpulau jangka pendek jelang libur Nataru, ketimbang perbaikan struktur ongkos logistik yang membuat harga di daerah seperti NTT selalu lebih tinggi. Yang akan menunjukkan apakah ini sekadar lonjakan musiman atau masalah menahun adalah data SP2KP sesudah libur nanti, yaitu apakah selisih harga ayam dan gula di Kupang mengecil atau tetap lebar.",
   "imageV": "mxn9l10q"
+ },
+ {
+  "slug": "taxi-kontrak-sewa-kendaraan-avi-berlaku-hingga-13-desember-2031",
+  "category": "Aksi Korporasi",
+  "title": "TAXI Kontrak Sewa Kendaraan AVI: [Berlaku] hingga 13 Desember 2031",
+  "deck": "Express Transindo Utama (TAXI) teken perjanjian sewa menyewa kendaraan dengan PT Asia Vehicle Rental Indonesia, berlaku sampai 13 Desember 2031.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T19:01:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TAXI_E019_9d2bcd85-eb65-4bc6-a507-75a7ba87732a-20261214190148.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAXI",
+  "tags": [
+   "TAXI",
+   "kontrak",
+   "sewa kendaraan",
+   "Express Transindo"
+  ],
+  "body": [
+   "PT Express Transindo Utama Tbk (TAXI) menyampaikan keterbukaan informasi perolehan kontrak baru kepada Otoritas Jasa Keuangan pada 14 Desember 2026. Kontrak berupa perjanjian sewa menyewa kendaraan dengan PT Asia Vehicle Rental Indonesia (AVI), pihak yang tidak memiliki hubungan afiliasi dengan perseroan. Laporan ditandatangani oleh Johannes B.E. Triatmojo selaku Sekretaris Perusahaan, dan kontrak ini berlaku sampai dengan 13 Desember 2031.",
+   "Dalam dokumen tersebut, perseroan tidak mencantumkan nilai kontrak dalam angka pasti. Nilai kontrak disebut akan mengikuti realisasi operasional yang berjalan bertahap, sehingga besarannya baru akan terlihat seiring berjalannya kerja sama. Alasan perolehan kontrak disebutkan sebagai kerja sama sewa kendaraan untuk mendukung operasional perusahaan.",
+   "Perseroan, yang bergerak di bidang pengangkutan darat, menyebut dampak dari kontrak ini berupa penambahan volume bisnis dan peningkatan aktivitas operasional. Tidak ada keterangan tambahan lain yang disertakan dalam laporan ini."
+  ],
+  "fotoAdegan": "Rows of white sedan taxis parked in a vehicle rental yard, workers inspecting tires, overcast Jakarta afternoon",
+  "takeaway": "Laporan ini netral bagi TAXI, sebab menambah volume bisnis lewat kontrak sewa kendaraan jangka panjang hingga 2031, tapi nilai kontraknya tidak diungkap sehingga besarnya dampak ke pendapatan belum bisa dinilai. Pos yang berpotensi tersentuh adalah pendapatan usaha dari jasa sewa kendaraan, karena penambahan volume bisnis biasanya muncul di situ, namun tanpa angka kontrak pasar belum bisa menghitung kontribusinya terhadap laba perseroan. Yang perlu dipantau berikutnya adalah laporan keuangan mendatang, karena di sanalah realisasi operasional dari kerja sama dengan AVI ini baru akan terlihat dalam angka, bukan dari dokumen keterbukaan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal kejadian, kontrak sewa kendaraan dengan AVI diteken"
+   },
+   {
+    "tanggal": "2031-12-13",
+    "acara": "Berakhirnya jangka waktu kontrak sewa kendaraan dengan AVI"
+   }
+  ]
+ },
+ {
+  "slug": "rights-issue-bmas-rampung-rp1-01-t-modal-baru-masuk-10-desember",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue BMAS Rampung, [Rp1,01 T] Modal Baru Masuk 10 Desember",
+  "deck": "BMAS tuntaskan rights issue senilai sekitar Rp1,01 triliun pada 10 Desember 2026, sementara pengendali KVF bersiap melepas sebagian sahamnya demi penuhi syarat free float.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:48:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_E023A_93472adc-f1b9-49d1-9f86-1e711fa70188-20261214184837.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMAS",
+  "tags": [
+   "BMAS",
+   "rights issue",
+   "free float",
+   "Bank Kasikorn Indonesia"
+  ],
+  "body": [
+   "PT Bank Kasikorn Indonesia Tbk (BMAS) menjawab permintaan penjelasan Bursa Efek Indonesia terkait volatilitas transaksi sahamnya lewat surat tertanggal 14 Desember 2026. Manajemen mengonfirmasi bahwa penambahan modal dengan hak memesan efek terlebih dahulu keempat, atau PMHMETD IV, telah rampung pada 10 Desember 2026. Perseroan menerbitkan 2.874.315.845 saham baru dengan nilai nominal Rp100 per saham dan harga pelaksanaan Rp350 per saham, sehingga dana segar yang masuk dari penerbitan saham baru ini sekitar Rp1,01 triliun. Aksi ini sebelumnya disetujui pemegang saham dalam RUPSLB pada 27 Agustus 2026 dan mendapat pernyataan efektif dari Otoritas Jasa Keuangan pada 13 November 2026.",
+   "Bursa juga meminta BMAS mengonfirmasi rencana pemegang saham utama dan pengendali terkait kepemilikan sahamnya. Corporate Secretary BMAS menyampaikan bahwa Kasikorn Vision Financial Company Pte Ltd (KVF), yang berstatus ganda sebagai pemegang saham utama sekaligus pengendali, tengah menyiapkan langkah divestasi dengan menjual sebagian sahamnya kepada calon investor. Perseroan menyebut langkah ini sebagai bagian dari komitmen memenuhi ketentuan poin V.1.1 Peraturan Bursa Efek Indonesia Nomor I-A soal batas minimum saham yang beredar di publik atau free float. Dokumen tidak mencantumkan berapa jumlah saham yang akan dilepas KVF maupun kapan transaksi itu akan terjadi.",
+   "Di luar dua hal tersebut, manajemen menegaskan tidak mengetahui adanya informasi atau fakta material lain yang belum diungkapkan ke publik, dan tidak memiliki rencana aksi korporasi lain dalam tiga bulan ke depan yang dapat berdampak pada pencatatan saham BMAS di bursa. Surat penjelasan ini ditandatangani oleh Direktur Utama Kasemsri Charoensiddhi dan Direktur Kepatuhan Viktor Ebenheizer Fanggidae."
+  ],
+  "fotoAdegan": "Glass-fronted office towers in Jakarta's Sudirman business district photographed from a street corner in overcast daylight.",
+  "takeaway": "Laporan ini netral bagi BMAS: rampungnya rights issue menambah modal segar sekitar Rp1,01 triliun yang memperkuat permodalan bank, tetapi bersamaan dengan itu pengendali KVF bersiap melepas sebagian sahamnya tanpa menyebut jumlahnya, sehingga belum bisa dibaca sebagai sinyal kuat ke satu arah. Rights issue ini menambah jumlah saham beredar perseroan hampir 2,9 miliar lembar, yang berpotensi menggerus laba per saham bagi pemegang lama yang tidak ikut menambah modal, sementara dana segar yang masuk biasanya memperbaiki rasio kecukupan modal bank sehingga ruang penyaluran kreditnya bertambah. Yang perlu dipantau selanjutnya adalah realisasi penjualan saham KVF, yaitu kepada siapa, berapa banyak, dan apakah transaksi itu membuat porsi saham publik BMAS akhirnya memenuhi batas minimum free float yang disyaratkan Peraturan Bursa Nomor I-A, karena dokumen ini belum mencantumkan angka maupun tenggat waktunya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-netv-20-januari-2027-dps-per-28-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB NETV 20 Januari 2027: [DPS] per 28 Desember 2026",
+  "deck": "MDTV Media Technologies (NETV) menjadwalkan RUPSLB 20 Januari 2027 di Jakarta Selatan. Pemegang saham per 28 Desember 2026 yang berhak hadir dan mengusulkan agenda.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:39:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_NETV_E001_082056b3-b139-4e79-a407-aa4bfebcdf4f-20261214183910.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "NETV",
+  "tags": [
+   "NETV",
+   "RUPSLB",
+   "MDTV Media Technologies",
+   "pasar modal"
+  ],
+  "body": [
+   "PT MDTV Media Technologies Tbk (NETV) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa Tahun 2027 pada 20 Januari 2027 pukul 14.00 WIB, bertempat di MD Place, Jalan Setiabudi Selatan No. 7, Jakarta Selatan. Rapat ini akan digelar melalui sarana elektronik eASY.KSEI dengan fasilitas e-proxy dan e-voting, mengacu pada POJK No. 15/2020 dan POJK No. 16/2020 tentang penyelenggaraan RUPS perusahaan terbuka secara elektronik.",
+   "Perseroan menetapkan 28 Desember 2026 pukul 16.00 WIB sebagai batas Daftar Pemegang Saham, yaitu pemegang saham yang namanya tercatat di daftar tersebut serta pemilik saham di sub-rekening efek KSEI pada penutupan perdagangan BEI tanggal itu yang berhak hadir atau diwakili dalam rapat. Pemanggilan resmi RUPSLB, yang akan memuat agenda rapat beserta prosedur pemberian kuasa, dijadwalkan terbit 29 Desember 2026 di situs BEI, platform eASY.KSEI, dan situs resmi perseroan.",
+   "Dokumen ini juga menyebutkan bahwa pemegang saham yang memiliki 1/20 atau lebih dari total saham dengan hak suara sah dapat mengajukan usulan mata acara rapat kepada direksi, dengan batas waktu paling lambat 7 hari kalender sebelum tanggal pemanggilan, yakni 22 Desember 2026. Pengumuman ini belum memuat agenda substantif RUPSLB itu sendiri."
+  ],
+  "fotoAdegan": "Technicians working at a television broadcast control desk with blurred monitor screens, soft studio lighting, Jakarta",
+  "takeaway": "Pengumuman ini sendiri netral karena baru memuat jadwal dan syarat partisipasi, belum ada agenda atau keputusan korporasi yang bisa dinilai dampaknya ke bisnis NETV. Yang disentuh di sini adalah hak suara pemegang saham, yaitu siapa yang berhak ikut memutuskan dalam rapat ditentukan oleh posisi kepemilikan saham pada 28 Desember 2026, bukan oleh kinerja keuangan perseroan. Yang perlu dipantau adalah pemanggilan resmi pada 29 Desember 2026, karena di situlah agenda sesungguhnya RUPSLB baru akan diumumkan, sementara batas pemegang saham mengusulkan agenda sendiri jatuh pada 22 Desember 2026 dan rapatnya sendiri berlangsung 20 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Batas usul mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cut-off Daftar Pemegang Saham yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Pelaksanaan RUPSLB di MD Place, Jakarta Selatan"
+   }
+  ]
+ },
+ {
+  "slug": "pani-tanggapi-bursa-keluar-dari-ihsg-dan-daftar-margin",
+  "category": "Aksi Korporasi",
+  "title": "PANI Tanggapi Bursa: [Keluar] dari IHSG dan Daftar Margin",
+  "deck": "PANI menjawab permintaan penjelasan Bursa: saham perseroan keluar dari penghitungan IHSG sejak 13 November dan dari daftar margin sejak 26 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:06:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANI_E023A_7db9244d-a086-4bd9-b09e-89437323bd4c-20261214180606.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PANI",
+  "tags": [
+   "PANI",
+   "IHSG",
+   "saham margin",
+   "free float"
+  ],
+  "body": [
+   "PT Pantai Indah Kapuk Dua Tbk (PANI) menanggapi surat Bursa Efek Indonesia Nomor S-15396/BEI.PP3/12-2026 tanggal 11 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Tanggapan disampaikan melalui surat Nomor 202/PIK2-PANI/BEI/CORSEC/XII/2026 tanggal 14 Desember 2026 yang ditandatangani Christy Grassela. Perseroan menyatakan telah mengungkapkan seluruh informasi material sesuai POJK Nomor 31/POJK.04/2015 dan Peraturan Bursa Nomor I-E, dengan tambahan bahwa dalam periode 2 hingga 9 Desember 2026 perseroan menyampaikan Laporan Bulanan Registrasi Pemegang Efek untuk periode November 2026, dan tidak ada perubahan kepemilikan yang bersifat material dalam laporan itu.",
+   "Dalam jawabannya, PANI mengonfirmasi bahwa sahamnya telah masuk klasifikasi High Shareholdings Concentration (HSC) melalui pengumuman Bursa dan KSEI tanggal 11 November 2026, status yang diberikan ketika kepemilikan saham terlalu terpusat di sedikit pihak. Akibatnya, mengikuti penyesuaian kriteria evaluasi IHSG oleh Bursa, saham PANI dikecualikan dari penghitungan indeks IHSG sejak 13 November 2026. Perseroan sendiri menyatakan pengecualian ini berpotensi menekan harga saham dalam jangka pendek, karena sejumlah pemegang saham institusi yang portofolionya wajib mengikuti komposisi IHSG biasanya harus mengurangi posisi pada saham yang sudah tidak masuk indeks.",
+   "Selain itu, berdasarkan Pengumuman Bursa Nomor Peng-00229/BEI.POP/11-2026 tanggal 26 November 2026, saham PANI juga dikeluarkan dari Daftar Efek Margin, sehingga tidak lagi bisa ditransaksikan memakai fasilitas pembiayaan margin maupun dijadikan jaminan dalam transaksi margin. Perseroan menilai hal ini mempersempit segmen investor yang bisa bertransaksi di sahamnya dan berpotensi menekan minat serta aktivitas perdagangan dalam jangka pendek. Meski begitu, PANI menegaskan belum punya rencana aksi korporasi dalam tiga bulan ke depan, masih berkoordinasi dengan Bursa soal pemenuhan ketentuan free float, dan pemegang saham utama telah memastikan tidak berniat mengubah porsi investasinya di perseroan."
+  ],
+  "fotoAdegan": "Wide shot of a busy brokerage trading floor in Jakarta, employees watching blurred ticker screens, dim ambient lighting",
+  "takeaway": "Laporan ini condong negatif bagi PANI karena perusahaan sendiri mengakui dua pukulan nyata terhadap likuiditas sahamnya: keluar dari penghitungan indeks IHSG sejak 13 November dan keluar dari daftar saham yang bisa ditransaksikan dengan margin sejak 26 November 2026, keduanya dipicu konsentrasi kepemilikan saham yang terlalu tinggi di tangan sedikit pihak. Yang tersentuh bukan laba atau arus kas perusahaan, melainkan permintaan beli di pasar sekunder: investor institusi yang portofolionya wajib mengikuti komposisi IHSG biasanya mengurangi saham yang keluar dari indeks, sementara investor yang biasa memakai fasilitas margin atau menjaminkan sahamnya kini tidak bisa lagi melakukannya di saham PANI, sehingga jumlah pembeli potensial menyempit. Kabar baiknya, pemegang saham utama memastikan tidak berniat mengubah porsi investasinya dan manajemen belum merencanakan aksi korporasi dalam tiga bulan ke depan, jadi tekanan ini sejauh ini bersifat struktural pasar, bukan sinyal masalah pada bisnis inti perusahaan. Yang perlu dipantau adalah hasil koordinasi PANI dengan Bursa Efek Indonesia soal pemenuhan syarat free float, yaitu porsi saham yang beredar bebas di tangan publik, karena pemenuhan itulah yang akan menentukan kapan saham PANI bisa kembali masuk indeks IHSG dan Daftar Efek Margin.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi MDKA Jatuh Tempo 15 Desember: [Pelunasan] Rp1,29 Triliun",
+  "deck": "Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Seri B senilai Rp1,29 triliun jatuh tempo dan dilunasi penuh 15 Desember 2026, lalu berhenti diperdagangkan di BEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T17:53:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDKA",
+  "tags": [
+   "MDKA",
+   "Obligasi",
+   "Jatuh Tempo",
+   "Merdeka Copper Gold"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa mulai 15 Desember 2026, obligasi berkode MDKA04BCN4 milik PT Merdeka Copper Gold Tbk tidak lagi tercatat dan tidak bisa diperdagangkan di bursa. Obligasi ini adalah Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Tahun 2023 Seri B, dengan nilai pokok saat ini Rp1.292.020.000.000, setara Rp1,29 triliun. Obligasi diterbitkan pada 15 Desember 2023 dan jatuh tempo tepat tiga tahun kemudian pada 15 Desember 2026.",
+   "Berdasarkan prospektus penerbitannya, obligasi Tahap IV ini sebenarnya terbit dalam dua seri. Seri A senilai Rp800,98 miliar berbunga tetap 7,75 persen per tahun dengan tenor 367 hari, yang sudah lunas pada 22 Desember 2024. Seri B yang kini jatuh tempo berbunga tetap 9,50 persen per tahun dengan tenor tiga tahun, dan sesuai perjanjian, pelunasan pokoknya dilakukan sekaligus penuh (bullet payment) saat jatuh tempo, bukan dicicil. Bunga obligasi ini dibayarkan setiap triwulan sejak pembayaran pertama pada 15 Maret 2024.",
+   "Obligasi ini tidak dijamin dengan aset khusus, melainkan dengan seluruh harta kekayaan perseroan sesuai ketentuan umum perdata, dan kedudukan pemegang obligasi setara (pari passu) dengan kreditur lain perseroan. Saat diterbitkan, obligasi ini mendapat peringkat idA+ dari Pefindo, dengan PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat."
+  ],
+  "fotoAdegan": "Open-pit copper and gold mine with haul trucks and excavators working under bright daylight, dust rising",
+  "takeaway": "Laporan ini netral bagi Merdeka Copper Gold, karena jadwal dan nilai pelunasan sudah ditetapkan sejak penerbitan pada 2023 dan bukan keputusan baru atau kejutan. Dua pos yang tersentuh adalah arus kas dan beban bunga: perseroan harus mengeluarkan dana tunai Rp1,29 triliun untuk melunasi pokok sekaligus, sementara beban bunga tahunan sebesar 9,5 persen dari pokok itu otomatis hilang dari pembukuan setelah pelunasan, sehingga memperingan beban bunga ke depan. Yang perlu dipantau adalah dari mana dana pelunasan ini berasal, mengingat pada Oktober 2026 perseroan membatalkan rencana Obligasi Berkelanjutan V senilai Rp4,78 triliun yang bisa saja dimaksudkan sebagai salah satu sumber pendanaan pengganti.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Obligasi MDKA04BCN4 jatuh tempo dan berhenti tercatat di BEI"
+   }
+  ]
  },
  {
   "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
@@ -60758,8 +61019,8 @@ var ARTICLES = [
  {
   "slug": "bina-ajukan-pmthmetd-ii-rencana-tambah-350-juta-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "BINA Ajukan [PMTHMETD] II, Rencana Tambah 350 Juta Saham Baru",
-  "deck": "Bank Ina berencana menerbitkan hingga 350 juta saham baru tanpa hak memesan terlebih dahulu untuk memperkuat modal, menunggu persetujuan RUPS Independen 11 Desember 2026.",
+  "title": "PMTHMETD II BINA: [Pelaksanaan] 350 Juta Saham Mulai 21 Desember",
+  "deck": "Bank Ina menjadwalkan pelaksanaan PMTHMETD II, penerbitan hingga 350 juta saham baru, pada 21 Desember 2026; hasil diumumkan paling lambat 23 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T19:42:11",
@@ -60768,18 +61029,46 @@ var ARTICLES = [
   "emiten": "BINA",
   "tags": [
    "BINA",
-   "Bank Ina Perdana",
    "PMTHMETD",
-   "penambahan modal"
+   "Bank Ina Perdana",
+   "Penambahan Modal"
   ],
   "body": [
-   "PT Bank Ina Perdana Tbk (BINA) mengajukan rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) II, yakni menerbitkan sebanyak-banyaknya 350.000.000 saham biasa baru dengan nilai nominal Rp100 per saham, atau setara maksimal 5,69 persen dari seluruh saham yang telah disetor penuh. Karena tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak otomatis mendapat jatah membeli saham baru ini. Pembayaran atas saham baru dilakukan tunai, dan rencana ini masih memerlukan persetujuan pemegang saham independen dalam RUPS Independen yang dijadwalkan Jumat, 11 Desember 2026.",
-   "Perseroan menyatakan dana hasil PMTHMETD II akan dipakai seluruhnya sebagai modal kerja untuk penyaluran kredit, sekaligus untuk memenuhi kewajiban modal inti minimum bank. Per 30 September 2026, modal inti Bank Ina tercatat Rp2,64 triliun. Pelaksanaan bisa dilakukan sekaligus atau bertahap dalam dua tahun sejak RUPS Independen menyetujuinya. Perseroan wajib mengumumkan rencana pelaksanaan kepada OJK dan publik paling lambat lima hari kerja sebelum eksekusi, lalu melaporkan hasilnya, termasuk pihak penyetor, jumlah, dan harga saham, paling lambat dua hari kerja setelahnya.",
-   "Rencana ini menyusul PMTHMETD I yang baru rampung: dari jatah maksimal 80.000.000 saham (1,30 persen) yang disetujui pemegang saham independen pada Juni 2026, Bank Ina akhirnya menerbitkan 13.812.155 saham baru dengan harga pelaksanaan Rp3.620 per saham pada 3 November 2026. Karena PMTHMETD I sudah selesai, perseroan berhak mengajukan PMTHMETD II hingga 10 persen saham, namun memilih mengajukan maksimal 5,69 persen. Susunan pemegang saham per 3 November 2026 menunjukkan PT Indolife Pensiontama sebagai pengendali menguasai 22,78 persen, PT Samudra Biru 18,12 persen, PT Gaya Hidup Masa Kini 11,81 persen, dan publik 47,29 persen, dengan free float 20,63 persen. Secara keuangan, total aset Bank Ina naik menjadi Rp31,3 triliun pada akhir 2025 dari Rp24,4 triliun setahun sebelumnya, tetapi total ekuitas justru turun menjadi Rp3,31 triliun dari Rp3,61 triliun."
+   "PT Bank Ina Perdana Tbk (BINA) menjadwalkan pelaksanaan Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) II pada Senin, 21 Desember 2026, menyusul persetujuan Rapat Umum Pemegang Saham Independen (RUPS Independen) pada 11 Desember 2026. Rangkaian jadwalnya: pembayaran biaya pencatatan saham ke Bursa Efek Indonesia pada 18 Desember 2026, pelaksanaan PMTHMETD pada 21 Desember 2026, dan pengumuman hasil pelaksanaan paling lambat 23 Desember 2026.",
+   "PMTHMETD II ini berupa penerbitan saham biasa baru sebanyak-banyaknya 350.000.000 lembar dengan nilai nominal Rp100 per saham, atau setara maksimal 5,69 persen dari seluruh saham Bank Ina yang telah disetor penuh. Karena tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak otomatis mendapat jatah membeli saham baru ini. Dana hasil penerbitan akan dipakai seluruhnya sebagai modal kerja penyaluran kredit, sekaligus memenuhi kewajiban modal inti minimum bank, yang per 30 September 2026 tercatat Rp2,64 triliun.",
+   "Rencana ini menyusul PMTHMETD I yang telah rampung lebih dulu: dari jatah maksimal 80.000.000 saham (1,30 persen) yang disetujui pemegang saham independen pada Juni 2026, Bank Ina menerbitkan 13.812.155 saham baru dengan harga pelaksanaan Rp3.620 per saham pada 3 November 2026. Susunan pemegang saham per 3 November 2026 menunjukkan PT Indolife Pensiontama sebagai pengendali menguasai 22,78 persen, PT Samudra Biru 18,12 persen, PT Gaya Hidup Masa Kini 11,81 persen, dan publik 47,29 persen dengan free float 20,63 persen. Total aset Bank Ina naik menjadi Rp31,3 triliun pada akhir 2025 dari Rp24,4 triliun setahun sebelumnya, sementara total ekuitas justru turun menjadi Rp3,31 triliun dari Rp3,61 triliun."
   ],
   "fotoAdegan": "Teller counter inside a modern Indonesian bank branch, customers waiting on benches, soft afternoon light through glass facade",
-  "takeaway": "Kami menilai rencana ini netral, karena manfaat penguatan modal berimbang dengan risiko penambahan jumlah saham beredar yang bisa menggerus porsi kepemilikan pemegang saham publik. Yang tersentuh adalah permodalan bank dan jumlah saham beredar: suntikan dana baru menambah bantalan modal yang dibutuhkan bank untuk menyalurkan kredit, tapi karena penerbitan ini tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak otomatis kebagian jatah dan porsinya bisa tergerus hingga 5,69 persen, yang pada gilirannya bisa membuat laba per saham terdilusi karena laba yang sama kini dibagi untuk jumlah saham yang lebih banyak. Perlu dicatat juga bahwa ekuitas Bank Ina memang sudah turun 8,9 persen sepanjang 2025, sehingga suntikan modal baru ini datang di saat permodalan sedang melemah. Yang perlu dipantau selanjutnya adalah hasil RUPS Independen pada Jumat, 11 Desember 2026, serta pengumuman harga dan jumlah saham final yang wajib disampaikan Bank Ina paling lambat dua hari kerja setelah pelaksanaan PMTHMETD II.",
-  "sentimen": "netral"
+  "takeaway": "Pengumuman ini kami nilai netral, karena sekadar menegaskan jadwal pelaksanaan dari rencana PMTHMETD II yang sudah lebih dulu disetujui pemegang saham independen, tanpa mengubah besaran dilusi yang sudah diketahui publik sejak awal November. Yang tersentuh adalah permodalan dan jumlah saham beredar Bank Ina: hingga 350 juta saham baru, atau maksimal 5,69 persen dari saham yang sudah beredar, akan ditambahkan untuk memperkuat modal inti bank, dan karena diterbitkan tanpa hak memesan efek terlebih dahulu, pemegang saham lama berisiko porsi kepemilikannya tergerus sehingga laba per saham ke depan terbagi untuk jumlah saham yang lebih banyak. Yang perlu dipantau selanjutnya adalah pengumuman hasil pelaksanaan PMTHMETD II yang wajib disampaikan Bank Ina paling lambat 23 Desember 2026, karena di situlah baru akan terlihat harga pelaksanaan final, jumlah saham yang benar-benar diterbitkan, dan pihak yang menyetor dananya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-14T18:07:28",
+    "ringkas": "Bank Ina menjadwalkan pelaksanaan PMTHMETD II 21 Desember 2026, hasil diumumkan paling lambat 23 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BINA_E019_750a2b77-833b-4354-9d81-0f1d7047ce35-20261214180730.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (“PMTHMETD”) PT Bank Ina Perdana Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-14T18:07:28",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Pemberitahuan ke OJK dan pengumuman rencana pelaksanaan PMTHMETD"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pembayaran biaya pencatatan saham ke BEI"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Tanggal pelaksanaan PMTHMETD II"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas akhir pengumuman hasil pelaksanaan PMTHMETD II"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "true-akui-human-error-berulang-di-laporan-kuartal-iii-2026",
@@ -61937,8 +62226,8 @@ var ARTICLES = [
  {
   "slug": "bina-jadwalkan-rupslb-dan-rups-independen-11-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BINA 11 Desember: [Private Placement] 350 Juta Saham",
-  "deck": "Pemanggilan resmi RUPS BINA 11 Desember mengungkap agenda sesungguhnya: RUPSLB mengubah susunan direksi/komisaris, RUPS Independen meminta restu private placement hingga 350 juta saham (5,69%).",
+  "title": "RUPSLB BINA 11 Desember: [Private Placement] 350 Juta Saham Disetujui",
+  "deck": "RUPSLB dan RUPS Independen BINA 11 Desember menyetujui private placement maksimal 350 juta saham (5,69%) dan mengangkat dua direktur baru yang masih menunggu restu OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T13:07:45",
@@ -61948,18 +62237,17 @@ var ARTICLES = [
   "tags": [
    "BINA",
    "RUPSLB",
-   "RUPS Independen",
-   "Private Placement"
+   "PMTHMETD",
+   "Pergantian Direksi"
   ],
   "body": [
-   "PT Bank Ina Perdana Tbk (BINA) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen pada Kamis, 19 November 2026, yang untuk pertama kalinya mengungkap agenda sesungguhnya dari rapat yang akan digelar 11 Desember 2026. RUPSLB akan membahas perubahan susunan pengurus perseroan, sementara RUPS Independen dimintai restu atas rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD), yaitu penerbitan saham baru tanpa menawarkannya dulu kepada pemegang saham lama.",
-   "Dalam dokumen itu, Bank Ina menyebut rencana PMTHMETD akan menerbitkan saham biasa baru sebanyak-banyaknya 350.000.000 lembar, atau setara maksimal 5,69 persen dari seluruh saham yang telah disetor penuh perseroan saat ini. Jika disetujui dan dilaksanakan, perseroan juga akan mengubah Pasal 4 ayat (2) Anggaran Dasar terkait peningkatan modal ditempatkan dan disetor, serta memberi kuasa kepada Direksi dan/atau Dewan Komisaris untuk menjalankan seluruh tindakan yang diperlukan dalam proses tersebut. Pemanggilan ini belum merinci harga pelaksanaan maupun kepada siapa saham baru itu akan dijual.",
-   "Dokumen ini tidak merinci nama atau jabatan yang akan diganti dalam agenda perubahan susunan pengurus di RUPSLB, sehingga rinciannya baru akan diketahui saat rapat berlangsung.",
-   "Seperti sudah diumumkan sebelumnya, pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam Daftar Pemegang Saham per Rabu, 18 November 2026, sampai penutupan perdagangan hari itu. Pemanggilan terbaru menambahkan tenggat baru: batas waktu memberi atau mengubah kuasa suara lewat eASY.KSEI, maupun menyerahkan surat kuasa fisik ke PT Raya Saham Registra, jatuh pada Kamis, 10 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat digelar di Gedung Ariobimo Sentral Lantai 10, Jakarta.",
-   "Keharusan meminta restu lewat RUPS Independen, bukan RUPS biasa, berarti transaksi PMTHMETD ini dianggap berpotensi menyangkut kepentingan pihak yang tidak boleh ikut menentukan keputusannya sendiri, seperti direksi, komisaris, pemegang saham utama, atau pihak terafiliasi mereka. Karena itu suara penentu ada di tangan pemegang saham yang tidak memiliki kepentingan pribadi atas transaksi tersebut."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen PT Bank Ina Perdana Tbk (BINA) yang digelar Jumat, 11 Desember 2026, resmi menyetujui dua agenda yang sebelumnya baru sebatas rencana: pengangkatan dua direktur baru, dan rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) atau private placement sebanyak-banyaknya 350 juta saham, setara maksimal 5,69 persen dari seluruh saham Bank Ina yang telah disetor penuh.",
+   "RUPSLB yang membahas perubahan susunan pengurus dihadiri pemegang saham yang mewakili 5.602.631.190 saham, atau 91,121 persen dari total 6.148.528.820 saham berhak suara. Seluruh pemegang saham yang hadir menyetujui pengangkatan Williem Rudy sebagai Direktur dan Thio Sucy sebagai Direktur Manajemen Risiko dan Kepatuhan, tanpa ada suara menolak, dengan 10.355.870 saham (0,185 persen) memilih abstain. Namun pengangkatan keduanya baru berlaku efektif setelah mendapat persetujuan dari Otoritas Jasa Keuangan (OJK) atas penilaian kemampuan dan kepatutan (fit and proper test), dan batal dengan sendirinya jika salah satu dari mereka tidak lolos. Dengan tambahan ini, susunan Direksi Bank Ina menjadi: Henry Koenaifi (Direktur Utama), Yulius Purnama Junaedi (Wakil Direktur Utama), Kiung Hui Ngo (Direktur), Dewi Kurniawati Prodjohartono (Direktur), Williem Rudy (Direktur), dan Thio Sucy (Direktur Manajemen Risiko dan Kepatuhan). Susunan Dewan Komisaris tidak berubah: Inawaty Handojo (Komisaris Utama Independen), Yohanes Santoso Wibowo (Komisaris Independen), dan Josavia Rachman Ichwan (Komisaris).",
+   "Pada RUPS Independen yang digelar terpisah di hari yang sama, pemegang saham independen, yakni pemegang saham di luar pihak yang punya kepentingan pribadi atas transaksi ini, yang mewakili 1.995.842.960 saham atau 85,815 persen dari 2.325.750.490 saham independen yang berhak suara, menyetujui rencana PMTHMETD tanpa ada suara menolak. Sebanyak 1.985.487.090 saham menyatakan setuju dan 10.355.870 saham (0,445 persen) abstain. Dengan persetujuan ini, Bank Ina mendapat restu menerbitkan saham baru sebanyak-banyaknya 350 juta lembar dengan nilai nominal Rp100 per saham, sekaligus mengubah Pasal 4 anggaran dasar terkait modal ditempatkan dan disetor. Risalah rapat ini belum menyebutkan harga pelaksanaan maupun pihak yang akan membeli saham baru tersebut.",
+   "Rencana ini pertama kali diungkap lewat keterbukaan informasi pada 4 November 2026, lalu dipertegas lewat pemanggilan resmi RUPS pada 19 November 2026. Kedua rapat akhirnya digelar pada hari dan tempat yang sama, Gedung Ariobimo Sentral Lantai 10, Jakarta, dengan RUPSLB berlangsung pukul 10.11 hingga 11.31 WIB dan RUPS Independen pukul 10.48 hingga 11.11 WIB."
   ],
   "fotoAdegan": "Rows of empty boardroom chairs around a long table in a glass-walled Jakarta office tower, soft afternoon light",
-  "takeaway": "Kami menilai pemanggilan ini netral karena baru membuka agenda, bukan hasil akhir, dan dampaknya dua arah: di satu sisi rencana penambahan modal ini bisa memperkuat basis modal bank, di sisi lain penerbitan saham baru sampai 5,69 persen akan menambah jumlah saham beredar sehingga laba per saham pemegang saham lama berpotensi terdilusi tanpa mereka diberi kesempatan membeli lebih dulu, karena PMTHMETD memang berarti saham baru tidak ditawarkan ke pemegang saham lama seperti pada right issue biasa. Pos yang tersentuh adalah jumlah saham beredar dan modal disetor perseroan, dua angka yang menentukan seberapa besar kue perusahaan terbagi dan seberapa kuat permodalan bank menyerap risiko. Pemanggilan ini juga belum mengungkap harga pelaksanaan atau pihak yang akan menerima saham baru, informasi yang sebenarnya paling menentukan besar kecilnya dilusi bagi pemegang saham lama. Yang perlu dipantau berikutnya adalah tenggat kuasa suara pada 10 Desember 2026 pukul 12.00 WIB dan hasil RUPSLB sekaligus RUPS Independen pada 11 Desember 2026, saat kedua agenda ini akan diputuskan.",
+  "takeaway": "Kami menilai hasil RUPS ini netral bagi Bank Ina, karena dua keputusan yang disetujui punya efek yang saling menyeimbangkan dan detail yang paling menentukan belum diumumkan. Pos yang tersentuh adalah jumlah saham beredar dan modal disetor: kalau private placement 350 juta saham ini dilaksanakan penuh, jumlah saham beredar Bank Ina bertambah hingga 5,69 persen, sehingga laba bersih yang sama akan dibagi ke lebih banyak saham dan laba per saham pemegang lama berpotensi terdilusi. Di sisi lain, dana segar dari penerbitan saham baru bisa memperkuat modal bank, yaitu bantalan yang menyerap kerugian sebelum mengganggu operasional, meski besarannya baru bisa dihitung setelah harga pelaksanaan dan pembeli saham diumumkan. Penambahan dua direktur baru juga tidak menyingkirkan direksi lama, jadi lebih terbaca sebagai perkuatan tim manajemen ketimbang pergantian paksa. Yang perlu dipantau berikutnya adalah hasil uji kemampuan dan kepatutan OJK atas Williem Rudy dan Thio Sucy, serta pengumuman lanjutan soal harga pelaksanaan dan pihak penerima saham baru PMTHMETD, karena dua hal itu yang akan menentukan seberapa besar dampak nyatanya bagi pemegang saham lama.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -61967,9 +62255,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi ungkap agenda RUPS BINA 11 Desember: ubah pengurus dan private placement maksimal 350 juta saham (5,69%).",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/04ad491f4a_5247c9d2c2.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   },
+   {
+    "tanggal": "2026-12-14T17:22:29",
+    "ringkas": "RUPSLB dan RUPS Independen BINA menyetujui private placement maksimal 350 juta saham (5,69%) dan pengangkatan dua direktur baru menunggu persetujuan OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BINA_E013_fc7be17b-d783-4063-b2e6-43be3594331e-20261214172231.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-19T17:38:30",
+  "diperbarui": "2026-12-14T17:22:29",
   "jadwal": [
    {
     "tanggal": "2026-11-18",

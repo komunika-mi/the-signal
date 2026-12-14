@@ -426,7 +426,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah di sini adalah angka baru, komitmen senilai USD3,4 miliar untuk tujuh proyek kerja sama RI-AS, menyusul komitmen yang jauh lebih besar pada Februari 2026 senilai USD38,4 miliar di Washington. Pihak yang berpotensi terdampak adalah industri yang disebut dalam kerja sama ini, yaitu produsen nikel dan pelaku hilirisasi mineral atau pengolahan bahan tambang jadi barang bernilai lebih tinggi, industri pertahanan, serta rencana pabrik perakitan dan pengujian cip di Batam dan Jawa Barat. Siaran pers ini sendiri tidak merinci ketujuh kesepakatan itu satu per satu, dan Menko Airlangga sendiri mengakui bahwa langkah yang masih harus dikerjakan adalah mempercepat konversi komitmen menjadi proyek yang benar-benar layak secara bisnis, artinya kerja sama ini masih berupa kesepakatan di atas kertas, bukan proyek yang sudah berjalan. Pola dua putaran komitmen besar RI-AS dalam setahun ini baru bisa dibaca arahnya kalau publik melihat berapa dari komitmen Februari senilai USD38,4 miliar yang sudah terealisasi menjadi investasi nyata, dan itu yang layak ditunggu pada laporan realisasi investasi pemerintah berikutnya, bukan angka komitmen baru semata.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",

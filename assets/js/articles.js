@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
+  "category": "Energi",
+  "title": "Pertamina Temukan Cadangan [Gas] Baru di Indramayu",
+  "deck": "PHE menemukan cadangan gas dan kondensat di sumur eksplorasi Indramayu dengan potensi sekitar 6 juta kaki kubik gas per hari.",
+  "image": "assets/img/pertamina-temukan-cadangan-gas-baru-di-indramayu.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T22:46:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483680-temuan-cadangan-gas-bumi-sokong-program-ketahanan-energi-nasional",
+  "tags": [
+   "gas bumi",
+   "Pertamina",
+   "ketahanan energi",
+   "Indramayu"
+  ],
+  "body": [
+   "PT Pertamina Hulu Energi (PHE), anak usaha Pertamina EP, mengumumkan temuan cadangan gas bumi dan kondensat dari pengeboran sumur eksplorasi Northeast Tugu (NET)-001 di Kabupaten Indramayu, Jawa Barat. Temuan ini disebut sebagai bagian dari upaya memperkuat program ketahanan energi nasional, di tengah kebutuhan Indonesia menambah pasokan gas dari sumber-sumber baru.",
+   "Potensi cadangan yang ditemukan diperkirakan sekitar 6 MMSCFD, satuan yang berarti sekitar 6 juta kaki kubik gas bisa mengalir setiap hari jika sumur ini diproduksikan. Guru besar ekonomi Universitas Airlangga, Imron Mawardi, menyebut angka tersebut tergolong tinggi dan, jika berhasil dieksploitasi, dapat menambah produksi gas nasional sekaligus membuka opsi memperkuat ketahanan energi dalam negeri.",
+   "Menurut Imron, tambahan pasokan gas dari temuan semacam ini berpotensi menambah penerimaan negara dan mengurangi beban impor migas. Ia menambahkan, manfaat itu bisa lebih besar lagi bagi industri dalam negeri apabila diiringi kebijakan pemerintah yang mengutamakan alokasi gas untuk kebutuhan domestik.",
+   "Di sisi lain, Imron mengingatkan bahwa mengubah temuan cadangan menjadi produksi gas yang benar-benar mengalir bukan perkara sederhana. Ia menyebut proses eksploitasi memerlukan investasi besar dan menghadapi risiko yang tinggi, sehingga hasil temuan ini masih harus melalui tahap pengembangan lebih lanjut sebelum bisa dirasakan dampaknya."
+  ],
+  "fotoAdegan": "An onshore gas drilling rig with steel pipes and storage tanks surrounded by tropical fields, technicians in orange coveralls working at dusk",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b200ebb77419-ilustrasi-gas-bumi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret berubah baru sebatas temuan cadangan di satu sumur eksplorasi, NET-001 Indramayu, dengan potensi sekitar 6 juta kaki kubik gas per hari, bukan gas yang sudah mengalir ke pasar. Pihak yang berkepentingan jelas, yaitu Pertamina Hulu Energi sebagai operator, calon pengguna gas di industri dalam negeri, dan penerimaan negara lewat sektor migas. Tapi arah ke depannya masih terbelah dua, sesuai pengakuan sumber sendiri, karena eksploitasi butuh investasi besar dengan risiko tinggi, dan manfaat bagi industri dalam negeri disebut bergantung pada kebijakan alokasi gas domestik yang belum ada. Kalau PHE melanjutkan ke tahap rencana pengembangan dan pemerintah menerbitkan aturan alokasi gas untuk industri dalam negeri, cadangan ini bisa benar-benar menambah pasokan. Kalau salah satu dari dua hal itu tidak terjadi, temuan ini akan tetap jadi angka potensi di atas kertas, jadi yang perlu dipantau adalah pengumuman rencana pengembangan sumur NET-001 dan ada tidaknya aturan turunan soal alokasi gas domestik.",
+  "imageV": "mxngcqh9"
+ },
+ {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
   "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
@@ -290,7 +317,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah di sini adalah angka baru, komitmen senilai USD3,4 miliar untuk tujuh proyek kerja sama RI-AS, menyusul komitmen yang jauh lebih besar pada Februari 2026 senilai USD38,4 miliar di Washington. Pihak yang berpotensi terdampak adalah industri yang disebut dalam kerja sama ini, yaitu produsen nikel dan pelaku hilirisasi mineral atau pengolahan bahan tambang jadi barang bernilai lebih tinggi, industri pertahanan, serta rencana pabrik perakitan dan pengujian cip di Batam dan Jawa Barat. Siaran pers ini sendiri tidak merinci ketujuh kesepakatan itu satu per satu, dan Menko Airlangga sendiri mengakui bahwa langkah yang masih harus dikerjakan adalah mempercepat konversi komitmen menjadi proyek yang benar-benar layak secara bisnis, artinya kerja sama ini masih berupa kesepakatan di atas kertas, bukan proyek yang sudah berjalan. Pola dua putaran komitmen besar RI-AS dalam setahun ini baru bisa dibaca arahnya kalau publik melihat berapa dari komitmen Februari senilai USD38,4 miliar yang sudah terealisasi menjadi investasi nyata, dan itu yang layak ditunggu pada laporan realisasi investasi pemerintah berikutnya, bukan angka komitmen baru semata.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",

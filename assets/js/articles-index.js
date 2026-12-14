@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
+  "category": "Energi",
+  "title": "Pertamina Temukan Cadangan [Gas] Baru di Indramayu",
+  "deck": "PHE menemukan cadangan gas dan kondensat di sumur eksplorasi Indramayu dengan potensi sekitar 6 juta kaki kubik gas per hari.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/pertamina-temukan-cadangan-gas-baru-di-indramayu.jpg",
+  "imageV": "mxngcqh9",
+  "tags": [
+   "gas bumi",
+   "Pertamina",
+   "ketahanan energi",
+   "Indramayu"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483680-temuan-cadangan-gas-bumi-sokong-program-ketahanan-energi-nasional"
+ },
+ {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
   "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
@@ -6501,22 +6518,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-05122026-5014-00.pdf-0.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026",
-  "category": "Teknologi",
-  "title": "Telkom [Dukung] Infrastruktur Digital di New Asia Forum 2026",
-  "deck": "Telkom jadi mitra konektivitas di New Asia Forum 2026, forum investasi Danantara di Bali yang menargetkan mobilisasi dana US$30 miliar dengan infrastruktur digital jadi sektor andalan.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/telkom-dukung-infrastruktur-digital-di-new-asia-forum-2026.jpg",
-  "imageV": "mx9zldko",
-  "tags": [
-   "Telkom",
-   "New Asia Forum",
-   "Danantara",
-   "Infrastruktur Digital"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482046-telkom-dukung-new-asia-forum-2026-siapkan-fondasi-digital-indonesia"
  }
 ];

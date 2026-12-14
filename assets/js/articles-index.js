@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "runs-jual-kantor-pusat-rp13-14-m-rekening-diblokir-pajak",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: [Jual] Kantor Pusat Rp13-14 M, Rekening Diblokir Pajak",
+  "deck": "RUNS menjawab permintaan penjelasan lanjutan Bursa soal rencana penjualan gedung kantor pusat Rp13-14 miliar ke pihak yang diperkenalkan BCA, sembari rekening banknya diblokir otoritas pajak.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RUNS",
+   "penjualan kantor pusat",
+   "penyitaan pajak",
+   "BCA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
   "category": "Energi",
   "title": "Pertamina Temukan Cadangan [Gas] Baru di Indramayu",
@@ -20,6 +36,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483680-temuan-cadangan-gas-bumi-sokong-program-ketahanan-energi-nasional"
+ },
+ {
+  "slug": "alii-jawab-bursa-piutang-macet-rp415-8-m-dari-2-pelanggan-tambang",
+  "category": "Aksi Korporasi",
+  "title": "ALII Jawab Bursa: Piutang [Macet] Rp415,8 M dari 2 Pelanggan Tambang",
+  "deck": "Ancara Logistics menjelaskan ke BEI bahwa piutang Rp415,8 miliar yang jatuh tempo berasal dari dua pelanggan tambang batu bara yang tengah kesulitan arus kas.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALII",
+   "Ancara Logistics",
+   "piutang usaha",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ALII_E023A_4f26ac67-14e1-4a5e-8ff4-665657c733dc-20261214224628.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
@@ -205,6 +237,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "mtdl-komisaris-ben-aristarchus-tambah-20-000-saham-suara-0-004",
+  "category": "Aksi Korporasi",
+  "title": "MTDL: Komisaris Ben Aristarchus [Tambah] 20.000 Saham, Suara 0,004%",
+  "deck": "Komisaris MTDL Ben Aristarchus W membeli 20.000 saham pada 11 Desember 2026 seharga Rp410 per saham, namun hak suaranya di perusahaan tetap 0,004%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTDL",
+   "Metrodata Electronics",
+   "laporan kepemilikan saham",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8823-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "taxi-kontrak-sewa-kendaraan-avi-berlaku-hingga-13-desember-2031",
   "category": "Aksi Korporasi",
   "title": "TAXI Kontrak Sewa Kendaraan AVI: [Berlaku] hingga 13 Desember 2031",
@@ -253,6 +301,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "atla-komisaris-rudi-sutantra-jual-30-juta-saham-suara-37-62",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 30 Juta Saham, Suara 37,62%",
+  "deck": "Komisaris ATLA Rudi R Sutantra melepas 30 juta saham lewat perjanjian repo pada 11 Desember 2026, hak suaranya turun dari 38,11% menjadi 37,62%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATLA",
+   "Atlantis Subsea Indonesia",
+   "Kepemilikan Saham",
+   "Komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0252-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pani-tanggapi-bursa-keluar-dari-ihsg-dan-daftar-margin",
   "category": "Aksi Korporasi",
   "title": "PANI Tanggapi Bursa: [Keluar] dari IHSG dan Daftar Margin",
@@ -269,6 +333,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "bmri-komisaris-yuliot-beli-15-000-saham-hak-suara-0-0003",
+  "category": "Aksi Korporasi",
+  "title": "BMRI: Komisaris Yuliot [Beli] 15.000 Saham, Hak Suara 0,0003%",
+  "deck": "Komisaris Bank Mandiri Yuliot membeli 15.000 saham tambahan pada 11 Desember 2026 seharga Rp3.830 per lembar, menambah kepemilikannya jadi 250.000 saham.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMRI",
+   "Bank Mandiri",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-7289-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sukuk-bali-jatuh-tempo-15-desember-pelunasan-rp414-85-miliar-siap",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk BALI Jatuh Tempo 15 Desember: [Pelunasan] Rp414,85 Miliar Siap",
+  "deck": "BALI menyatakan dana pelunasan pokok sukuk Seri A senilai Rp414,85 miliar sudah siap, obligasi berhenti diperdagangkan di bursa mulai 15 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BALI",
+   "sukuk",
+   "obligasi",
+   "jatuh tempo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
   "category": "Aksi Korporasi",
   "title": "Obligasi MDKA Jatuh Tempo 15 Desember: [Pelunasan] Rp1,29 Triliun",
@@ -282,6 +378,22 @@ var ARTICLES = [
    "Merdeka Copper Gold"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bksl-samuel-sekuritas-jual-1-53-miliar-saham-suara-jadi-4-27",
+  "category": "Aksi Korporasi",
+  "title": "BKSL: Samuel Sekuritas [Jual] 1,53 Miliar Saham, Suara jadi 4,27%",
+  "deck": "Samuel Sekuritas Indonesia melepas 1,53 miliar saham BKSL melalui pencairan repo seharga Rp42 per saham, hak suara turun dari 5,18% menjadi 4,27%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BKSL",
+   "Sentul City Tbk",
+   "Laporan Kepemilikan Saham",
+   "Repo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-2987-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -399,6 +511,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "efek-pemantauan-khusus-mknt-inru-masuk-imbas-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "Efek Pemantauan Khusus: MKNT, INRU [Masuk] Imbas Ekuitas Negatif",
+  "deck": "Bursa memasukkan PT Remitra Global International (MKNT) dan Toba Pulp Lestari (INRU) ke papan pemantauan khusus karena ekuitas negatif, efektif 15 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "INRU",
+   "pemantauan khusus",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261215000008.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemantauan-khusus-bei-15-desember-inru-mknt-ekuitas-negatif",
   "category": "Aksi Korporasi",
   "title": "Pemantauan Khusus BEI 15 Desember: INRU, MKNT [Ekuitas Negatif]",
@@ -460,6 +588,22 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INRU_E023A_a8cef85a-70c1-4d70-a2fa-8279310a951e-20261214153324.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pool-prodana-indo-investa-tambah-36-4-juta-saham-suara-5-89",
+  "category": "Aksi Korporasi",
+  "title": "POOL: Prodana Indo Investa [Tambah] 36,4 Juta Saham, Suara 5,89%",
+  "deck": "Direksi Pool Advista Indonesia lewat PT Prodana Indo Investa membeli 36,39 juta saham POOL pada 3 Desember 2026, hak suaranya naik dari 4,34% jadi 5,89%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POOL",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Pool Advista Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9313-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -1528,15 +1672,15 @@ var ARTICLES = [
  {
   "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
   "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas [Jual] 564,5 Juta Saham, Hak Suara ke 41,56%",
-  "deck": "Rekening Samuel Sekuritas Indonesia yang mewakili direksi NSSS menjual 564,5 juta saham lewat pencairan repo pada 10 Desember 2026, memangkas hak suaranya dari 43,93% menjadi 41,56%.",
+  "title": "NSSS: Samuel Sekuritas Beli 162,94 Juta Saham, Hak Suara ke 42,25%",
+  "deck": "Samuel Sekuritas Indonesia, direksi NSSS, membeli 162,94 juta saham pada 14 Desember 2026 seharga Rp630 per lembar untuk ditempatkan sebagai jaminan repo, menaikkan hak suaranya dari 41,56% menjadi 42,25%.",
   "date": "11 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "NSSS",
-   "kepemilikan saham",
-   "direksi",
-   "repo saham"
+   "laporan kepemilikan",
+   "repo",
+   "Samuel Sekuritas Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-5743-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -5370,14 +5514,13 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,80%",
-  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 11 Desember 2026 seharga Rp310, hak suara turun dari 23,84% ke 23,80%, melanjutkan rangkaian penjualan sejak 27 November.",
+  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,76%",
+  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 14 Desember 2026 seharga Rp370, hak suara turun dari 23,80% ke 23,76%, melanjutkan rangkaian penjualan sejak 27 November.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KDTN",
-   "Puri Sentul Permai",
-   "Laporan Kepemilikan Saham",
+   "laporan kepemilikan",
    "Intan Perdana Sukses"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
@@ -6367,156 +6510,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482238-oecd-soroti-kesiapan-infrastruktur-dan-talenta-pemerintah-perkuat-ekosistem-semikonduktor-nasional"
- },
- {
-  "slug": "produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi",
-  "category": "Industri",
-  "title": "Produk [Hilirisasi] Sawit Jatim Tembus Pasar Arab Saudi",
-  "deck": "Produk olahan sawit asal Jawa Timur dikirim ke Jeddah, Arab Saudi, awal Desember 2026, sebagai langkah memperluas pasar ekspor ke Timur Tengah.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/produk-hilirisasi-sawit-jatim-tembus-pasar-arab-saudi.jpg",
-  "imageV": "mxbh3rva",
-  "tags": [
-   "sawit",
-   "ekspor",
-   "hilirisasi",
-   "arab saudi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482209-hilirisasi-sawit-jatim-produk-olahan-dikirim-ke-jeddah"
- },
- {
-  "slug": "pnm-perkuat-pendanaan-jaga-bunga-mekaar-8",
-  "category": "UMKM",
-  "title": "PNM Perkuat Pendanaan Jaga Bunga Mekaar [8%]",
-  "deck": "PNM menata ulang sumber pendanaan dari bank, pasar modal, dan pemerintah agar bunga Mekaar yang turun ke 8 persen tetap bisa dipertahankan tanpa mengganggu layanan ke nasabah.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/pnm-perkuat-pendanaan-jaga-bunga-mekaar-8.jpg",
-  "imageV": "mxbap0e3",
-  "tags": [
-   "PNM Mekaar",
-   "KPPS",
-   "UMKM",
-   "pembiayaan mikro"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482196-jaga-keberlanjutan-kpps-8-pnm-perkuat-strategi-pendanaan-untuk-dukung-ekonomi"
- },
- {
-  "slug": "pemerintah-siapkan-rp1-28-triliun-untuk-25-juta-warga-tanpa-rekening",
-  "category": "Perbankan",
-  "title": "Pemerintah Siapkan [Rp1,28 Triliun] untuk 25 Juta Warga Tanpa Rekening",
-  "deck": "Survei 2025 mencatat literasi keuangan syariah baru 43 persen, sementara 25 juta warga dewasa belum punya rekening bank. Pemerintah siapkan stimulus Rp1,28 triliun untuk dorong rekening baru.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/teller-bank.jpg",
-  "tags": [
-   "literasi keuangan",
-   "keuangan syariah",
-   "inklusi keuangan",
-   "rekening bank"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7286/perkuat-literasi-keuangan-dan-kualitas-sdm-sesmenko-susiwijono-dorong-generasi-muda-siap-hadapi-masa-depan",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "dividen-interim-bsbk-rp2-per-saham-cair-23-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim BSBK Rp2 per Saham, Cair 22 Desember",
-  "deck": "BSBK merevisi jadwal dividen interim Rp2 per saham: pembayaran dipercepat ke 22 Desember, recording date dimajukan ke 17 Desember, dari rencana awal 23 dan 18 Desember.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSBK",
-   "dividen interim",
-   "jadwal dividen",
-   "Wulandari Bangun Laksana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_BSBK_E019_575aa660-5055-4ef4-983a-56b5eb0312d9-20261205234924.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pertamina-perketat-pengawasan-kilang-balikpapan",
-  "category": "Energi",
-  "title": "Pertamina [Perketat] Pengawasan Kilang Balikpapan",
-  "deck": "Pertamina Patra Niaga memperketat pemantauan fasilitas di Kilang Balikpapan setelah situasi darurat di Tank Farm R3, sembari memastikan penyaluran BBM dan stok tetap normal.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/pertamina-perketat-pengawasan-kilang-balikpapan.jpg",
-  "imageV": "mxao7af8",
-  "tags": [
-   "pertamina",
-   "kilang balikpapan",
-   "bbm",
-   "keselamatan kerja"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482158-pasca-insiden-tank-farm-pertamina-tingkatkan-pemantauan-fasilitas-kilang"
- },
- {
-  "slug": "pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban",
-  "category": "Energi",
-  "title": "Pertamina: Insiden Tangki Kilang Balikpapan Tak Ada [Korban]",
-  "deck": "Pertamina Patra Niaga memastikan insiden di Tank Farm R3 Kilang Balikpapan tidak menimbulkan korban jiwa dan warga sekitar tidak perlu dievakuasi.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/pertamina-insiden-tangki-kilang-balikpapan-tak-ada-korban.jpg",
-  "imageV": "mxaiu6kl",
-  "tags": [
-   "pertamina",
-   "kilang balikpapan",
-   "energi",
-   "keselamatan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482123-insiden-tangki-r3-kilang-balikpapan-pertamina-pastikan-tidak-ada-korban-jiwa"
- },
- {
-  "slug": "binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja",
-  "category": "Ketenagakerjaan",
-  "title": "Binawan Rayakan Usia [Emas] ke-50, Klaim 131.000 Pekerja",
-  "deck": "Binawan Group merayakan 50 tahun berdiri lewat Town Hall 2026 di Jakarta, mengklaim telah menempatkan lebih dari 131.000 tenaga kerja Indonesia ke pasar internasional.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/binawan-rayakan-usia-emas-ke-50-klaim-131-000-pekerja.jpg",
-  "imageV": "mxaiu6yz",
-  "tags": [
-   "Binawan Group",
-   "tenaga kerja migran",
-   "pendidikan vokasi",
-   "SDM Indonesia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482109-menjaga-warisan-nilai-dan-inovasi-untuk-masa-depan-sdm-tanah-air"
- },
- {
-  "slug": "ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa",
-  "category": "Bisnis",
-  "title": "RI Incar Ekspor Kopi dan Furnitur [Berkelanjutan] ke Eropa",
-  "deck": "Wamendag Dyah Roro Esti mendorong pelaku usaha menjadikan standar ramah lingkungan sebagai peluang memperkuat ekspor kopi, furnitur, dan tekstil ke Uni Eropa, Inggris, dan Selandia Baru.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/ri-incar-ekspor-kopi-dan-furnitur-berkelanjutan-ke-eropa.jpg",
-  "imageV": "mxacfvqv",
-  "tags": [
-   "ekspor",
-   "keberlanjutan",
-   "UMKM",
-   "kopi"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/keberlanjutan-jadi-peluang-strategis-ekspor-indonesia",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "winr-pemenang-nusantara-jual-30-juta-saham-suara-35-66",
-  "category": "Aksi Korporasi",
-  "title": "WINR: Pemenang Nusantara [Jual] 30 Juta Saham, Suara 35,66%",
-  "deck": "Pemenang Nusantara Internasional melepas 30 juta saham WINR seharga Rp15 per saham, hak suara turun dari 36,23% jadi 35,66%.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WINR",
-   "laporan kepemilikan saham",
-   "free float",
-   "Winner Nusantara Jaya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-05122026-5014-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

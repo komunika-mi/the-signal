@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "runs-jual-kantor-pusat-rp13-14-m-rekening-diblokir-pajak",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: [Jual] Kantor Pusat Rp13-14 M, Rekening Diblokir Pajak",
+  "deck": "RUNS menjawab permintaan penjelasan lanjutan Bursa soal rencana penjualan gedung kantor pusat Rp13-14 miliar ke pihak yang diperkenalkan BCA, sembari rekening banknya diblokir otoritas pajak.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T23:31:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RUNS",
+  "tags": [
+   "RUNS",
+   "penjualan kantor pusat",
+   "penyitaan pajak",
+   "BCA"
+  ],
+  "body": [
+   "PT Global Sukses Solusi Tbk (RUNS) menjelaskan kepada Bursa Efek Indonesia bahwa perusahaan berencana menjual tanah dan bangunan kantor pusatnya (SHGB No. 02585) di luar mekanisme lelang kepada pembeli pihak ketiga yang diperkenalkan oleh PT Bank Central Asia Tbk (BCA), dengan indikasi harga Rp13 miliar sampai Rp14 miliar. Dalam surat tertanggal 14 Desember 2026 yang merespons permintaan penjelasan lanjutan Bursa Nomor S-15354/BEI.PP1/12-2026 tanggal 10 Desember 2026, manajemen RUNS memastikan calon pembeli tidak berafiliasi dengan perusahaan, direksi, komisaris, maupun pemegang saham utama. Komunikasi dengan calon pembeli masih sebatas lisan, belum ada kesepakatan tertulis, dan Corporate Secretary RUNS, Aryo Ramandito, menegaskan perusahaan tidak akan melaksanakan penjualan sebelum mendapat persetujuan tertulis dari BCA selaku pemegang hak tanggungan atas aset tersebut. Permohonan persetujuan ke BCA sudah diajukan 8 Desember 2026, namun hingga surat ini terbit belum dijawab.",
+   "Berdasarkan penilaian KJPP Agus, Firdaus & Rekan per 25 Juni 2026, nilai pasar aset itu Rp17,77 miliar, yang menjadi limit lelang pertama pada 19 November 2026, sementara nilai likuidasinya Rp12,44 miliar yang disebut BCA secara lisan sebagai rencana limit lelang kedua sekitar Februari 2027. Karena harga jual Rp13-14 miliar setara 22,1 sampai 23,8 persen dari ekuitas perusahaan per akhir 2025 yang tercatat Rp58,85 miliar, transaksi ini masuk kategori Transaksi Material menurut POJK Nomor 17/2020, tapi karena di bawah 50 persen ekuitas tidak memerlukan persetujuan RUPS. RUNS masih menunggu tanggapan Otoritas Jasa Keuangan atas permohonan konfirmasi penerapan aturan itu, termasuk kemungkinan pengecualian kewajiban penilai independen berdasarkan Pasal 11, yang diajukan sejak 2 Desember 2026.",
+   "Dari hasil penjualan, dana terbesar akan dipakai melunasi pokok dan bunga pinjaman BCA senilai Rp11,01 miliar, disusul pembayaran BPJS Ketenagakerjaan Rp527,76 juta, gaji dan tunjangan hari raya karyawan sekitar Rp776 juta sampai Rp1,17 miliar, pajak final 2,5 persen Rp325 juta sampai Rp350 juta, serta sisanya untuk sewa kantor baru, biaya notaris, pemindahan kantor, dan kebutuhan operasional. Karena nilai buku tanah dan bangunan itu Rp21,13 miliar, penjualan di harga Rp13-14 miliar akan mencatatkan rugi pelepasan aset non-kas sekitar Rp7,13 miliar sampai Rp8,13 miliar, yang menurunkan proyeksi ekuitas perusahaan dari Rp54,97 miliar menjadi sekitar Rp46,51 miliar sampai Rp47,48 miliar berdasarkan perhitungan proforma per 30 Juni 2026. Sebagai kompensasi, pelunasan utang BCA akan menghapus kewajiban bunga pinjaman sekitar Rp612 juta pada 2027 dan total sekitar Rp2,41 miliar hingga jatuh tempo pinjaman Oktober 2033, serta menghilangkan kebutuhan arus kas keluar untuk cicilan Rp1,68 miliar per tahun.",
+   "Di luar urusan properti, RUNS juga mengungkap bahwa rekening perusahaan di PT Bank Syariah Indonesia Tbk telah diblokir sejak 18 Mei 2026 berdasarkan Surat Perintah Melakukan Penyitaan dari Direktorat Jenderal Pajak. Pemblokiran itu menyusul Surat Paksa Nomor BASP-00246/CT/KPP.0708/2026 tanggal 31 Agustus 2026 atas tunggakan PPN Dalam Negeri masa Januari dan Februari 2026 senilai Rp500.000 per masa pajak, total Rp1 juta, yang belum dilunasi. Perusahaan sudah mengajukan permohonan angsuran utang pajak sejak 17 September 2026 dengan indikasi cicilan Rp20 juta sampai Rp30 juta per bulan hasil komunikasi lisan dengan juru sita pajak, tetapi persetujuan tertulisnya belum turun. Sepanjang 2026, RUNS baru membayar kewajiban pajak senilai Rp76,8 juta."
+  ],
+  "fotoAdegan": "A modest multi-story office building facade on a quiet street in Yogyakarta, motorcycles parked outside, soft midday light",
+  "takeaway": "Laporan ini condong negatif bagi RUNS karena perusahaan terpaksa melepas gedung kantor pusatnya di bawah nilai buku sembari rekening banknya diblokir otoritas pajak, dua tanda nyata tekanan arus kas yang serius, meski pelunasan utang ke BCA nantinya meringankan beban bunga. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih perusahaan setelah dikurangi utang, karena rugi pelepasan aset sekitar Rp7,1 miliar sampai Rp8,1 miliar bersifat non-kas namun tetap mengurangi laba dan menggerus modal itu, sementara arus kas ke depan diuntungkan karena cicilan bank Rp1,68 miliar per tahun dan bunga pinjaman akan berhenti begitu utang lunas. Yang perlu dipantau berikutnya adalah persetujuan tertulis BCA atas rencana penjualan ini, tanggapan OJK soal penerapan aturan transaksi material, serta kelanjutan permohonan angsuran utang pajak yang sampai sekarang belum disetujui secara tertulis.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
   "category": "Energi",
   "title": "Pertamina Temukan Cadangan [Gas] Baru di Indramayu",
@@ -28,6 +56,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang konkret berubah baru sebatas temuan cadangan di satu sumur eksplorasi, NET-001 Indramayu, dengan potensi sekitar 6 juta kaki kubik gas per hari, bukan gas yang sudah mengalir ke pasar. Pihak yang berkepentingan jelas, yaitu Pertamina Hulu Energi sebagai operator, calon pengguna gas di industri dalam negeri, dan penerimaan negara lewat sektor migas. Tapi arah ke depannya masih terbelah dua, sesuai pengakuan sumber sendiri, karena eksploitasi butuh investasi besar dengan risiko tinggi, dan manfaat bagi industri dalam negeri disebut bergantung pada kebijakan alokasi gas domestik yang belum ada. Kalau PHE melanjutkan ke tahap rencana pengembangan dan pemerintah menerbitkan aturan alokasi gas untuk industri dalam negeri, cadangan ini bisa benar-benar menambah pasokan. Kalau salah satu dari dua hal itu tidak terjadi, temuan ini akan tetap jadi angka potensi di atas kertas, jadi yang perlu dipantau adalah pengumuman rencana pengembangan sumur NET-001 dan ada tidaknya aturan turunan soal alokasi gas domestik.",
   "imageV": "mxngcqh9"
+ },
+ {
+  "slug": "alii-jawab-bursa-piutang-macet-rp415-8-m-dari-2-pelanggan-tambang",
+  "category": "Aksi Korporasi",
+  "title": "ALII Jawab Bursa: Piutang [Macet] Rp415,8 M dari 2 Pelanggan Tambang",
+  "deck": "Ancara Logistics menjelaskan ke BEI bahwa piutang Rp415,8 miliar yang jatuh tempo berasal dari dua pelanggan tambang batu bara yang tengah kesulitan arus kas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T22:46:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ALII_E023A_4f26ac67-14e1-4a5e-8ff4-665657c733dc-20261214224628.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ALII",
+  "tags": [
+   "ALII",
+   "Ancara Logistics",
+   "piutang usaha",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Ancara Logistics Indonesia Tbk (ALII) menyampaikan jawaban atas surat Bursa Efek Indonesia Nomor S-15385/BEI.PP1/12-2026 tertanggal 10 Desember 2026 yang meminta penjelasan atas sejumlah pos dalam laporan keuangan interim per 30 September 2026. Salah satu sorotan utama adalah piutang usaha yang telah jatuh tempo mencapai Rp415,84 miliar dari total piutang usaha Rp530,03 miliar. Perseroan menjelaskan bahwa piutang macet itu sebagian besar berasal dari dua pelanggan tambang batu bara, PT Ade Putra Tanrajeng dan PT Guruh Putra Bersama, yang belum bisa membayar sesuai jadwal karena proses evakuasi batu bara dari tambang mereka belum lancar sehingga stok batu bara menumpuk dan arus kas mereka tertekan. Meski begitu, ALII menyebut rata-rata penerimaan pembayaran justru naik dari Rp80,48 miliar per bulan pada 2025 menjadi Rp90,23 miliar per bulan pada 2026, dan penyisihan kerugian piutang yang disiapkan dinilai manajemen sudah cukup.",
+   "Perseroan juga menjelaskan penurunan pemakaian bahan bakar menjadi Rp85,25 miliar untuk periode Januari-September 2026, sejalan dengan pendapatan yang turun menjadi Rp701,52 miliar dari Rp764,71 miliar pada periode yang sama tahun 2025. Bahan bakar dipasok oleh PT Borneo Petrol Jaya dan PT Petro Perkasa Indonesia, dengan perjanjian jual beli bersama PT Borneo Petrol Jaya berlaku tiga tahun sejak 1 Januari 2026 hingga 31 Desember 2028. Kenaikan uang muka pembayaran ke vendor turut dikaitkan dengan perjanjian kredit yang diteken ALII dengan PT Bank Rakyat Indonesia (Persero) Tbk pada April 2026, yang mewajibkan Perseroan melunasi seluruh kewajiban seperti biaya notaris dan premi asuransi, meski dana itu disebut masih ditahan BRI dan belum disalurkan ke vendor terkait.",
+   "Di sisi utang, ALII melaporkan utang usaha yang telah jatuh tempo lebih dari satu tahun sebesar Rp51,80 miliar, dengan rincian terbesar ke PT Bandar Abadi senilai Rp32,11 miliar dan PT Citra Belayan senilai Rp9,95 miliar. Perseroan beralasan tunggakan ini masih dalam proses rekonsiliasi dengan vendor, dan diperparah oleh musim kemarau panjang sejak Agustus 2026 yang menurunkan debit air sungai di wilayah operasi sehingga tongkang tidak bisa beroperasi normal, berdampak pada penerimaan dan arus kas Perseroan. Total utang usaha per 30 September 2026 sebenarnya sudah turun menjadi Rp105,86 miliar dari Rp114,32 miliar pada akhir 2025, dan ALII menyatakan tetap berupaya melunasi kewajiban ke pemasok secara bertahap."
+  ],
+  "fotoAdegan": "A tugboat pushing an empty barge along a shallow river with exposed sandbanks and large coal stockpiles on the bank, dry season haze",
+  "takeaway": "Laporan ini condong negatif karena mengungkap pendapatan yang turun dan piutang jumbo yang macet ke pelanggan yang justru sedang kesulitan uang sendiri. Yang tersentuh adalah piutang usaha, yaitu tagihan ke pelanggan yang belum dibayar, dan arus kas, yaitu uang tunai yang benar-benar masuk dan keluar dari kas perusahaan; penyisihan kerugian piutang yang disiapkan ALII hanya sekitar Rp7 miliar, jauh lebih kecil dari piutang macet senilai Rp415,8 miliar yang berisiko tak tertagih. Kekeringan panjang sejak Agustus 2026 yang membuat tongkang tak bisa beroperasi juga ikut menahan arus kas dan membuat ALII menunggak pembayaran ke sejumlah vendor lebih dari setahun. Yang perlu dipantau berikutnya adalah laporan keuangan tahunan 2026, untuk melihat apakah piutang dari PT Ade Putra Tanrajeng dan PT Guruh Putra Bersama akhirnya cair seiring rencana evakuasi batu bara yang disebut makin dekat, serta apakah musim kering mereda sehingga operasional tongkang kembali normal.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
@@ -348,6 +403,33 @@ var ARTICLES = [
   "imageV": "mxn9l10q"
  },
  {
+  "slug": "mtdl-komisaris-ben-aristarchus-tambah-20-000-saham-suara-0-004",
+  "category": "Aksi Korporasi",
+  "title": "MTDL: Komisaris Ben Aristarchus [Tambah] 20.000 Saham, Suara 0,004%",
+  "deck": "Komisaris MTDL Ben Aristarchus W membeli 20.000 saham pada 11 Desember 2026 seharga Rp410 per saham, namun hak suaranya di perusahaan tetap 0,004%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T19:32:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8823-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTDL",
+  "tags": [
+   "MTDL",
+   "Metrodata Electronics",
+   "laporan kepemilikan saham",
+   "komisaris"
+  ],
+  "body": [
+   "Dewan Komisaris Metrodata Electronics Tbk (MTDL), Ben Aristarchus W, melaporkan pembelian 20.000 saham perusahaan pada 11 Desember 2026 dengan harga Rp410 per lembar. Transaksi ini tercatat sebagai pembelian tidak langsung dengan tujuan investasi, sesuai laporan kepemilikan saham yang disampaikan ke Otoritas Jasa Keuangan pada 14 Desember 2026.",
+   "Dengan tambahan tersebut, jumlah saham yang dimiliki Ben Aristarchus di MTDL naik dari 421.300 lembar menjadi 441.300 lembar, bertambah sekitar 4,75 persen dari kepemilikannya sebelumnya. Meski demikian, porsi hak suaranya di perusahaan tetap di angka 0,004 persen, tidak berubah dibanding sebelum transaksi, karena jumlah saham yang dibeli sangat kecil dibandingkan total saham MTDL yang beredar di pasar."
+  ],
+  "fotoAdegan": "Warehouse staff checking stacked computer hardware boxes on shelves inside a technology distribution warehouse, daytime lighting",
+  "takeaway": "Pembelian saham oleh komisaris ini netral bagi MTDL, karena nilainya kecil dan hak suaranya di perusahaan tidak bergeser sama sekali dari 0,004 persen. Yang tersentuh di sini hanya catatan kepemilikan pribadi sang komisaris, bukan struktur permodalan atau kinerja keuangan MTDL, sebab transaksi senilai sekitar Rp8,2 juta ini terlalu kecil untuk memengaruhi jumlah saham beredar atau laba per saham perusahaan. Pelaku pasar biasanya membaca pembelian oleh orang dalam seperti direksi atau komisaris sebagai tanda keyakinan terhadap prospek perusahaan, tapi ukuran transaksi ini jauh dari cukup untuk disebut sinyal yang berarti. Yang perlu dipantau berikutnya adalah apakah pembelian serupa oleh komisaris atau direksi MTDL lain berlanjut dalam jumlah yang lebih besar, karena setiap perubahan kepemilikan wajib dilaporkan kembali ke OJK.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "taxi-kontrak-sewa-kendaraan-avi-berlaku-hingga-13-desember-2031",
   "category": "Aksi Korporasi",
   "title": "TAXI Kontrak Sewa Kendaraan AVI: [Berlaku] hingga 13 Desember 2031",
@@ -458,6 +540,39 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "atla-komisaris-rudi-sutantra-jual-30-juta-saham-suara-37-62",
+  "category": "Aksi Korporasi",
+  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 30 Juta Saham, Suara 37,62%",
+  "deck": "Komisaris ATLA Rudi R Sutantra melepas 30 juta saham lewat perjanjian repo pada 11 Desember 2026, hak suaranya turun dari 38,11% menjadi 37,62%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:17:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0252-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATLA",
+  "tags": [
+   "ATLA",
+   "Atlantis Subsea Indonesia",
+   "Kepemilikan Saham",
+   "Komisaris"
+  ],
+  "body": [
+   "Anggota Dewan Komisaris PT Atlantis Subsea Indonesia Tbk (ATLA), Rudi R Sutantra, melaporkan kepada Otoritas Jasa Keuangan bahwa ia menjual 30.000.000 lembar saham ATLA secara tidak langsung pada 11 Desember 2026 dengan harga Rp17 per saham. Laporan yang diterima OJK pada 14 Desember 2026 ini mencatat transaksi tersebut berjenis repurchase agreement atau perjanjian jual dengan janji beli kembali, dengan batas akhir periode pelaksanaan pada tanggal yang sama, 14 Desember 2026. Tujuan transaksi tidak dicantumkan dalam dokumen.",
+   "Sebelum transaksi, kepemilikan Rudi tercatat 2.362.463.200 lembar saham atau setara 38,11% hak suara di ATLA. Setelah penjualan 30 juta lembar tersebut, kepemilikannya menjadi 2.332.463.200 lembar dengan hak suara 37,62%. Jumlah yang dilepas setara sekitar 1,27% dari total saham yang sebelumnya ia pegang, dan klasifikasi saham yang ditransaksikan adalah saham biasa."
+  ],
+  "fotoAdegan": "Close-up of hands exchanging a pen over a partially blurred contract document on an office desk, soft daylight",
+  "takeaway": "Laporan ini netral bagi ATLA karena ukurannya kecil, 30 juta saham yang dijual hanya sekitar 1,27% dari kepemilikan Rudi sendiri dan hak suaranya cuma turun tipis dari 38,11% ke 37,62%, jauh dari ambang kehilangan kendali. Yang tersentuh di sini cuma sebaran kepemilikan saham di antara pemegang saham lama, bukan jumlah saham beredar perusahaan maupun laba per saham, sebab transaksi repo semacam ini memindahkan saham yang sudah ada, bukan menerbitkan saham baru seperti pada rights issue, sehingga tidak ada dilusi. Perjanjian jual dengan janji beli kembali ini sendiri lazimnya berarti si penjual berencana menebus sahamnya lagi di kemudian hari, jadi yang perlu dipantau adalah apakah Rudi melaporkan pembelian kembali saham tersebut lewat laporan kepemilikan berikutnya, sementara batas akhir periode pelaksanaan transaksi ini sendiri sudah jatuh pada 14 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Batas akhir periode pelaksanaan perjanjian repo saham ATLA"
+   }
+  ]
+ },
+ {
   "slug": "pani-tanggapi-bursa-keluar-dari-ihsg-dan-daftar-margin",
   "category": "Aksi Korporasi",
   "title": "PANI Tanggapi Bursa: [Keluar] dari IHSG dan Daftar Margin",
@@ -483,6 +598,67 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi PANI karena perusahaan sendiri mengakui dua pukulan nyata terhadap likuiditas sahamnya: keluar dari penghitungan indeks IHSG sejak 13 November dan keluar dari daftar saham yang bisa ditransaksikan dengan margin sejak 26 November 2026, keduanya dipicu konsentrasi kepemilikan saham yang terlalu tinggi di tangan sedikit pihak. Yang tersentuh bukan laba atau arus kas perusahaan, melainkan permintaan beli di pasar sekunder: investor institusi yang portofolionya wajib mengikuti komposisi IHSG biasanya mengurangi saham yang keluar dari indeks, sementara investor yang biasa memakai fasilitas margin atau menjaminkan sahamnya kini tidak bisa lagi melakukannya di saham PANI, sehingga jumlah pembeli potensial menyempit. Kabar baiknya, pemegang saham utama memastikan tidak berniat mengubah porsi investasinya dan manajemen belum merencanakan aksi korporasi dalam tiga bulan ke depan, jadi tekanan ini sejauh ini bersifat struktural pasar, bukan sinyal masalah pada bisnis inti perusahaan. Yang perlu dipantau adalah hasil koordinasi PANI dengan Bursa Efek Indonesia soal pemenuhan syarat free float, yaitu porsi saham yang beredar bebas di tangan publik, karena pemenuhan itulah yang akan menentukan kapan saham PANI bisa kembali masuk indeks IHSG dan Daftar Efek Margin.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "bmri-komisaris-yuliot-beli-15-000-saham-hak-suara-0-0003",
+  "category": "Aksi Korporasi",
+  "title": "BMRI: Komisaris Yuliot [Beli] 15.000 Saham, Hak Suara 0,0003%",
+  "deck": "Komisaris Bank Mandiri Yuliot membeli 15.000 saham tambahan pada 11 Desember 2026 seharga Rp3.830 per lembar, menambah kepemilikannya jadi 250.000 saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:03:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-7289-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMRI",
+  "tags": [
+   "BMRI",
+   "Bank Mandiri",
+   "kepemilikan saham",
+   "komisaris"
+  ],
+  "body": [
+   "Dewan Komisaris PT Bank Mandiri (Persero) Tbk, Yuliot, melaporkan pembelian tambahan 15.000 saham BMRI pada 11 Desember 2026 melalui skema repurchase agreement dengan harga Rp3.830 per saham. Dalam laporan ke Otoritas Jasa Keuangan yang disampaikan 14 Desember 2026, tujuan transaksi tertulis sebagai investasi. Dengan tambahan ini, kepemilikan saham Yuliot di BMRI naik dari 235.000 lembar menjadi 250.000 lembar.",
+   "Kenaikan jumlah saham tersebut mengubah hak suara Yuliot di BMRI dari 0,0002% menjadi 0,0003% dari total saham perseroan yang beredar. Secara nilai, transaksi ini setara sekitar Rp57,45 juta, dihitung dari 15.000 saham dikalikan harga Rp3.830 per lembar. Laporan ini merupakan kewajiban rutin direksi dan komisaris perusahaan terbuka sesuai Peraturan OJK Nomor 4/2024 tentang pelaporan kepemilikan saham."
+  ],
+  "fotoAdegan": "Pedestrians and office workers passing a bank branch entrance in Jakarta's financial district at midday",
+  "takeaway": "Laporan ini netral bagi fundamental BMRI karena nilai transaksinya sangat kecil, hanya sekitar Rp57,45 juta dari pembelian 15.000 saham, dan tidak mengubah posisi kendali Yuliot di perseroan. Yang tersentuh di sini cuma hak suara pribadi sang komisaris, yaitu porsi suara yang ia miliki dari seluruh saham BMRI yang beredar, dan itu pun cuma bergeser dari 0,0002% menjadi 0,0003%, angka yang nyaris tidak berarti dibanding total saham beredar bank pelat merah ini. Yang perlu dipantau ke depan adalah apakah Yuliot akan mengulangi pola pembelian kecil semacam ini di laporan-laporan berikutnya, karena baru kalau terjadi berulang dalam jumlah besar hal ini bisa dibaca sebagai sinyal keyakinan manajemen terhadap saham BMRI.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "sukuk-bali-jatuh-tempo-15-desember-pelunasan-rp414-85-miliar-siap",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk BALI Jatuh Tempo 15 Desember: [Pelunasan] Rp414,85 Miliar Siap",
+  "deck": "BALI menyatakan dana pelunasan pokok sukuk Seri A senilai Rp414,85 miliar sudah siap, obligasi berhenti diperdagangkan di bursa mulai 15 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T18:01:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BALI",
+  "tags": [
+   "BALI",
+   "sukuk",
+   "obligasi",
+   "jatuh tempo"
+  ],
+  "body": [
+   "PT Bali Towerindo Sentra Tbk (BALI) menyatakan kepada Bursa Efek Indonesia bahwa dana untuk melunasi pokok Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 Seri A, dengan kode SIBALI01ACN3 senilai Rp414,85 miliar, sudah siap. Sukuk ini jatuh tempo pada 15 Desember 2026, dan mulai tanggal tersebut efek ini tidak lagi tercatat dan tidak bisa diperdagangkan di bursa.",
+   "Pernyataan ini disampaikan lewat surat bernomor 291/BTS-CORSEC/XI/2026 tertanggal 24 November 2026, ditandatangani Lily Hidayat selaku Wakil Direktur Utama merangkap Corporate Secretary BALI. Surat itu merupakan kewajiban keterbukaan informasi sesuai Peraturan OJK Nomor 31/POJK.04/2015 dan aturan Bursa nomor IV.2.11, yang mewajibkan emiten melaporkan kesiapan dana sebelum obligasi atau sukuk jatuh tempo. Perseroan akan menyetor dana pelunasan ke rekening PT Kustodian Sentral Efek Indonesia (KSEI) sesuai jadwal, dan akan mengumumkan keterbukaan informasi susulan begitu pelunasan selesai dilakukan.",
+   "Sukuk Seri A ini merupakan bagian dari Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 yang total sisa imbalannya mencapai Rp1,354 triliun, terbagi menjadi Seri A senilai Rp414,85 miliar berjangka 370 hari sejak diterbitkan 5 Desember 2025, dan Seri B senilai Rp939,15 miliar berjangka tiga tahun yang baru jatuh tempo 5 Desember 2028. Pelunasan pokok Seri A ini dilakukan sekaligus di akhir masa (bullet payment), dan sumber dananya berkaitan dengan fasilitas kredit dari Bank Mandiri senilai sama, Rp414,85 miliar, yang diumumkan perseroan pada 9 Desember 2026."
+  ],
+  "fotoAdegan": "Telecommunication towers standing on a hillside in Bali at dusk, a technician checking equipment cables near the base",
+  "takeaway": "Laporan ini netral bagi fundamental BALI, karena intinya hanya menegaskan rencana yang sudah diketahui pasar sejak 9 Desember 2026: utang sukuk lama dibayar pakai pinjaman bank baru, bukan dari kas operasional atau penerbitan saham baru. Yang tersentuh adalah arus kas, yakni aliran uang masuk dan keluar perusahaan, karena BALI harus menyetor Rp414,85 miliar ke rekening kustodian sebelum tanggal jatuh tempo, sementara ekuitas dan jumlah saham beredar tidak berubah sama sekali. Yang perlu dipantau berikutnya adalah tanggal 15 Desember 2026, saat sukuk ini resmi jatuh tempo dan didelisting dari bursa, serta keterbukaan informasi susulan yang wajib disampaikan BALI begitu pelunasan benar-benar rampung sesuai POJK 31/POJK.04/2015.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Sukuk SIBALI01ACN3 jatuh tempo dan berhenti diperdagangkan di bursa"
+   }
+  ]
  },
  {
   "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
@@ -517,6 +693,33 @@ var ARTICLES = [
     "acara": "Obligasi MDKA04BCN4 jatuh tempo dan berhenti tercatat di BEI"
    }
   ]
+ },
+ {
+  "slug": "bksl-samuel-sekuritas-jual-1-53-miliar-saham-suara-jadi-4-27",
+  "category": "Aksi Korporasi",
+  "title": "BKSL: Samuel Sekuritas [Jual] 1,53 Miliar Saham, Suara jadi 4,27%",
+  "deck": "Samuel Sekuritas Indonesia melepas 1,53 miliar saham BKSL melalui pencairan repo seharga Rp42 per saham, hak suara turun dari 5,18% menjadi 4,27%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T17:23:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-2987-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BKSL",
+  "tags": [
+   "BKSL",
+   "Sentul City Tbk",
+   "Laporan Kepemilikan Saham",
+   "Repo"
+  ],
+  "body": [
+   "PT Samuel Sekuritas Indonesia melaporkan kepada Otoritas Jasa Keuangan (OJK) bahwa pihaknya menjual 1.529.265.900 saham PT Sentul City Tbk (BKSL) pada 14 Desember 2026. Transaksi dilakukan pada harga Rp42 per saham, sehingga nilainya setara sekitar Rp64,2 miliar. Dalam dokumen laporan, Samuel Sekuritas tercatat berstatus direksi emiten dan menyebut tujuan transaksi sebagai pencairan repurchase agreement atau repo, yakni pelunasan perjanjian jual beli saham dengan janji membeli kembali yang lazim dipakai sebagai skema pinjaman berjaminan saham.",
+   "Sebelum transaksi, kepemilikan Samuel Sekuritas atas saham BKSL tercatat 8.685.420.700 lembar atau setara hak suara 5,18%. Setelah penjualan, jumlah itu berkurang menjadi 7.156.154.800 lembar dengan hak suara 4,27%. Penurunan 1,53 miliar lembar itu setara 17,6% dari total kepemilikan sebelumnya, cukup besar untuk membuat hak suaranya turun dari atas 5% menjadi di bawah ambang pemegang saham dengan hak suara signifikan."
+  ],
+  "fotoAdegan": "Exterior of Jakarta's financial district skyscrapers reflecting morning sunlight, busy street traffic below",
+  "takeaway": "Laporan ini condong negatif bagi emiten, karena pelepasan 1,53 miliar saham ini setara 17,6% dari kepemilikan pelapor dan membuat hak suaranya turun dari 5,18% menjadi 4,27%, sehingga ia tak lagi tercatat memegang hak suara di atas 5%. Yang tersentuh di sini adalah hak suara dan struktur pemegang saham BKSL, bukan kas atau utang emiten secara langsung, karena ini transaksi jual beli di pasar sekunder yang dananya tidak masuk ke kas perusahaan. Perlu dicermati bahwa alasan transaksinya adalah pencairan repo, yaitu pelunasan perjanjian pinjam meminjam dengan saham sebagai jaminan, yang biasanya dipicu kebutuhan melunasi utang atau menutup kekurangan jaminan, bukan sekadar keputusan investasi biasa. Yang perlu dipantau selanjutnya adalah apakah kepemilikan Samuel Sekuritas di BKSL terus berkurang pada laporan-laporan berikutnya, karena dokumen ini tidak mencantumkan tanggal atau agenda lanjutan apa pun.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "public-expose-soss-22-desember-rugi-bersih-2025-rp25-miliar",
@@ -738,6 +941,40 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "efek-pemantauan-khusus-mknt-inru-masuk-imbas-ekuitas-negatif",
+  "category": "Aksi Korporasi",
+  "title": "Efek Pemantauan Khusus: MKNT, INRU [Masuk] Imbas Ekuitas Negatif",
+  "deck": "Bursa memasukkan PT Remitra Global International (MKNT) dan Toba Pulp Lestari (INRU) ke papan pemantauan khusus karena ekuitas negatif, efektif 15 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:57:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261215000008.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "",
+  "tags": [
+   "MKNT",
+   "INRU",
+   "pemantauan khusus",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengumumkan dua emiten masuk ke daftar Efek Bersifat Ekuitas Dalam Pemantauan Khusus, yakni PT Remitra Global International Tbk (MKNT) dan Toba Pulp Lestari Tbk (INRU). Keduanya dipindahkan ke papan pencatatan Pengembangan dengan status 'Masuk' atau Enter, berdasarkan surat bernomor Peng-PK-00077/BEI.PLP/12-2026.",
+   "Alasan yang dicantumkan bursa untuk kedua emiten sama, yaitu kriteria nomor 5 dalam aturan pemantauan khusus, yang berbunyi perusahaan memiliki ekuitas negatif pada laporan keuangan terakhirnya. Bursa tidak mencantumkan kriteria lain yang terpicu untuk MKNT maupun INRU dalam pengumuman ini.",
+   "Perubahan penempatan papan pencatatan ini berlaku efektif mulai 15 Desember 2026. Bursa menyatakan pengumuman lengkap dapat diakses melalui situs resminya dengan kata kunci Daftar Efek Bersifat Ekuitas dalam Pemantauan Khusus."
+  ],
+  "fotoAdegan": "Modern glass office towers in Jakarta's financial district, pedestrians crossing a busy street, overcast afternoon light",
+  "takeaway": "Laporan ini negatif bagi kedua emiten, karena masuk papan pemantauan khusus menandakan otoritas bursa menilai kondisi keuangan mereka bermasalah, bukan sekadar administrasi rutin. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan; kalau utang sudah melebihi aset, ekuitas jadi negatif dan itu berarti perusahaan secara teknis kehabisan modal sendiri untuk menutup kewajibannya. Pelaku pasar memperhatikan pos ini karena ekuitas negatif biasanya mempersulit perusahaan mendapat pinjaman baru atau menerbitkan saham tambahan, sekaligus jadi lampu kuning bagi kreditur. Yang perlu dipantau berikutnya adalah laporan keuangan periode mendatang MKNT dan INRU, untuk melihat apakah ekuitas membaik atau justru berlanjut mendekati kriteria penghapusan pencatatan dari bursa. Perubahan papan pencatatan ini sendiri mulai berlaku 15 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Perubahan papan pencatatan MKNT dan INRU efektif berlaku"
+   }
+  ]
+ },
+ {
   "slug": "pemantauan-khusus-bei-15-desember-inru-mknt-ekuitas-negatif",
   "category": "Aksi Korporasi",
   "title": "Pemantauan Khusus BEI 15 Desember: INRU, MKNT [Ekuitas Negatif]",
@@ -875,6 +1112,33 @@ var ARTICLES = [
   "takeaway": "Laporan ini negatif bagi Toba Pulp Lestari, karena penjelasan resmi perusahaan sendiri mengonfirmasi bahwa pendapatan usaha utamanya nyaris nihil, dan selisih angka yang dipertanyakan Bursa cuma salah bulat, bukan penjualan riil. Pos yang tersentuh adalah pendapatan usaha dan arus kas dari pelanggan: uang kas US$8,158 juta yang masuk ternyata berasal dari pencairan piutang lama dan uang jaminan pelanggan, bukan dari penjualan produk baru, sementara beban pokok penjualan (biaya produksi) sama sekali tidak bergerak selama tiga bulan, tanda pabrik memang tidak berproduksi. Ini memperkuat gambaran yang sudah negatif sejak laporan rugi sembilan bulan dan ekuitas minus yang diberitakan awal Desember. Yang perlu dipantau adalah perkembangan izin PBPH yang dicabut sejak 26 Januari 2026, karena perusahaan sendiri mengaku belum bisa menyusun rencana bisnis jangka panjang selama status izin dan kebijakan pemerintah itu belum jelas.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pool-prodana-indo-investa-tambah-36-4-juta-saham-suara-5-89",
+  "category": "Aksi Korporasi",
+  "title": "POOL: Prodana Indo Investa [Tambah] 36,4 Juta Saham, Suara 5,89%",
+  "deck": "Direksi Pool Advista Indonesia lewat PT Prodana Indo Investa membeli 36,39 juta saham POOL pada 3 Desember 2026, hak suaranya naik dari 4,34% jadi 5,89%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:30:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9313-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POOL",
+  "tags": [
+   "POOL",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Pool Advista Indonesia"
+  ],
+  "body": [
+   "PT Prodana Indo Investa, pihak yang berstatus Direksi di PT Pool Advista Indonesia Tbk (POOL), melaporkan ke Otoritas Jasa Keuangan bahwa pihaknya membeli tambahan 36.392.200 lembar saham POOL pada 3 Desember 2026. Pembelian dilakukan secara tidak langsung dengan harga Rp11 per saham, atau senilai sekitar Rp400,3 juta, dengan tujuan transaksi yang dicatat sebagai investasi.",
+   "Dengan tambahan itu, kepemilikan saham Prodana Indo Investa di POOL naik dari 101.553.900 lembar menjadi 137.946.100 lembar, bertambah sekitar 35,84% dari posisi sebelumnya. Hak suaranya di perusahaan pun terkerek dari 4,34% menjadi 5,89%. Laporan ini disampaikan sesuai kewajiban Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka."
+  ],
+  "fotoAdegan": "Wide view of the Indonesia Stock Exchange building facade in Jakarta, pedestrians passing by at dusk, city lights glowing",
+  "takeaway": "Laporan ini condong positif bagi emiten karena pihak yang terafiliasi dengan jajaran Direksi menambah kepemilikan dalam jumlah yang cukup besar, naik 35,84% dari posisi lamanya, bukan sekadar recehan yang bisa diabaikan. Yang tersentuh di sini bukan ekuitas atau laba per saham perusahaan, sebab ini jual beli saham yang sudah beredar di pasar, bukan penerbitan saham baru, melainkan struktur kepemilikan dan hak suara, yakni porsi kendali yang bisa dipakai pemegang saham dalam RUPS, yang kini makin terkonsentrasi di tangan pihak terkait Direksi sekaligus mengurangi porsi saham yang beredar bebas di publik. Dokumen ini tidak mencantumkan agenda RUPS atau tenggat lanjutan, sehingga yang perlu dipantau adalah apakah Prodana Indo Investa kembali menambah posisi lewat laporan kepemilikan berikutnya, karena pola pembelian bertahap seperti ini lazim dipakai pihak terkait manajemen untuk memperkuat kendali secara perlahan.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "hdfa-jawab-bursa-soal-uma-tak-ada-aksi-korporasi-3-bulan",
@@ -2902,8 +3166,8 @@ var ARTICLES = [
  {
   "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
   "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas [Jual] 564,5 Juta Saham, Hak Suara ke 41,56%",
-  "deck": "Rekening Samuel Sekuritas Indonesia yang mewakili direksi NSSS menjual 564,5 juta saham lewat pencairan repo pada 10 Desember 2026, memangkas hak suaranya dari 43,93% menjadi 41,56%.",
+  "title": "NSSS: Samuel Sekuritas Beli 162,94 Juta Saham, Hak Suara ke 42,25%",
+  "deck": "Samuel Sekuritas Indonesia, direksi NSSS, membeli 162,94 juta saham pada 14 Desember 2026 seharga Rp630 per lembar untuk ditempatkan sebagai jaminan repo, menaikkan hak suaranya dari 41,56% menjadi 42,25%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T20:06:41",
@@ -2912,20 +3176,30 @@ var ARTICLES = [
   "emiten": "NSSS",
   "tags": [
    "NSSS",
-   "kepemilikan saham",
-   "direksi",
-   "repo saham"
+   "laporan kepemilikan",
+   "repo",
+   "Samuel Sekuritas Indonesia"
   ],
   "body": [
-   "PT Nusantara Sawit Sejahtera Tbk (NSSS) menerima laporan keterbukaan kepemilikan saham dari Samuel Sekuritas Indonesia, pihak yang tercatat sebagai direksi perusahaan. Berdasarkan laporan yang disampaikan ke Otoritas Jasa Keuangan pada 11 Desember 2026, jumlah saham yang dipegang pihak ini turun dari 10.457.152.800 lembar menjadi 9.892.626.300 lembar, berkurang 564.526.500 lembar.",
-   "Penjualan dilakukan dalam dua transaksi pada 10 Desember 2026, dengan tujuan yang tertulis sebagai pencairan perjanjian pembelian kembali atau repo. Transaksi pertama sebanyak 412.477.200 saham biasa terjual pada harga Rp610 per saham, dan transaksi kedua sebanyak 152.049.300 saham biasa terjual pada harga Rp675 per saham. Total nilai kedua transaksi tersebut sekitar Rp354,24 miliar.",
-   "Akibat penjualan ini, hak suara yang dipegang Samuel Sekuritas Indonesia di NSSS turun dari 43,93% menjadi 41,56%. Pihak ini tetap memegang porsi suara dominan di atas 40%, namun jumlah yang dilepas setara sekitar 5,4% dari total kepemilikannya sebelum transaksi."
+   "PT Nusantara Sawit Sejahtera Tbk (NSSS) menerima laporan kepemilikan baru dari Samuel Sekuritas Indonesia, pihak yang tercatat sebagai direksi perusahaan. Berdasarkan laporan yang disampaikan ke Otoritas Jasa Keuangan pada 14 Desember 2026, pihak ini membeli 162.936.500 saham biasa pada harga Rp630 per saham, dengan total nilai transaksi sekitar Rp102,65 miliar. Transaksi tercatat pada tanggal yang sama, dengan tujuan penempatan ke perjanjian pembelian kembali atau repo.",
+   "Akibat pembelian ini, jumlah saham yang dipegang Samuel Sekuritas Indonesia naik dari 9.892.626.300 lembar menjadi 10.055.562.800 lembar, dan hak suaranya di NSSS naik dari 41,56% menjadi 42,25%. Kenaikan ini hanya setara 1,65% dari kepemilikannya sebelum transaksi.",
+   "Pergerakan ini merupakan kelanjutan dari transaksi sebelumnya. Pada 10 Desember 2026, pihak yang sama menjual 564.526.500 saham senilai sekitar Rp354,24 miliar untuk mencairkan perjanjian repo, yang memangkas hak suaranya dari 43,93% menjadi 41,56%. Dengan transaksi terbaru ini, hak suara Samuel Sekuritas Indonesia sebagian pulih, namun masih di bawah posisi sebelum pencairan repo awal Desember.",
+   "Repo adalah perjanjian jual beli saham dengan kesepakatan dibeli kembali di kemudian hari, cara yang lazim dipakai untuk mendapatkan dana tunai dengan saham sebagai jaminan. Pencairan berarti saham dijual untuk melunasi perjanjian itu, sedangkan penempatan berarti saham kembali dimasukkan sebagai jaminan dalam perjanjian baru."
   ],
   "fotoAdegan": "Workers loading harvested oil palm fruit bunches onto a truck at a plantation collection point, tropical morning light",
-  "takeaway": "Laporan ini condong negatif karena penjualan saham sebesar ini dipicu oleh pencairan perjanjian repo, bukan keputusan strategis biasa, yang biasanya menandakan pemegang saham butuh dana tunai segera atau gagal memperpanjang pembiayaan. Yang tersentuh di sini bukan kas atau laba perusahaan, melainkan struktur kepemilikan dan hak suara, karena porsi direksi turun dari 43,93% menjadi 41,56% meski masih dominan di atas 40%. Konsentrasi kepemilikan yang besar di satu pihak penting diperhatikan investor karena memengaruhi siapa yang mengendalikan keputusan strategis perusahaan ke depan. Yang perlu dipantau berikutnya adalah apakah masih ada sisa saham yang direpokan oleh pihak ini yang bisa kembali dilepas, serta laporan kepemilikan susulan dari direksi atau pengendali NSSS lainnya.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini condong netral karena pembelian 162,94 juta saham oleh Samuel Sekuritas Indonesia hanya setara 1,65% dari kepemilikannya sebelum transaksi, dan tujuannya adalah penempatan ke perjanjian repo baru, bukan pembelian terbuka yang biasanya dibaca sebagai sinyal keyakinan. Yang tersentuh adalah struktur kepemilikan dan hak suara, karena porsi direksi ini naik dari 41,56% menjadi 42,25%, sebagian memulihkan penurunan tajam akibat pencairan repo pada 10 Desember 2026 lalu. Investor memperhatikan hak suara karena itu menentukan siapa yang punya kendali efektif atas keputusan strategis NSSS, dan pergerakan bolak balik lewat mekanisme repo membuat porsi kepemilikan direksi ini terlihat kurang stabil dibanding pemegang saham yang tidak memakai skema serupa. Yang perlu dipantau berikutnya adalah apakah saham yang baru ditempatkan ke repo ini akan kembali dicairkan atau dijual seperti transaksi sebelumnya, serta laporan kepemilikan susulan dari direksi atau pengendali NSSS lainnya.",
+  "sentimen": "netral",
   "peristiwa": "kepemilikan",
-  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-14T17:29:20",
+    "ringkas": "Samuel Sekuritas Indonesia membeli 162,94 juta saham NSSS pada 14 Desember 2026, menaikkan hak suaranya dari 41,56% jadi 42,25% untuk penempatan repo.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-1913-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-12-14T17:29:20"
  },
  {
   "slug": "sini-deli-indonesia-raya-tambah-754-000-saham-suara-7-78",
@@ -10366,8 +10640,8 @@ var ARTICLES = [
  {
   "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
   "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,80%",
-  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 11 Desember 2026 seharga Rp310, hak suara turun dari 23,84% ke 23,80%, melanjutkan rangkaian penjualan sejak 27 November.",
+  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,76%",
+  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 14 Desember 2026 seharga Rp370, hak suara turun dari 23,80% ke 23,76%, melanjutkan rangkaian penjualan sejak 27 November.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T21:43:20",
@@ -10376,17 +10650,16 @@ var ARTICLES = [
   "emiten": "KDTN",
   "tags": [
    "KDTN",
-   "Puri Sentul Permai",
-   "Laporan Kepemilikan Saham",
+   "laporan kepemilikan",
    "Intan Perdana Sukses"
   ],
   "body": [
-   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses kembali menjual 500.000 saham KDTN, kali ini pada 11 Desember 2026 dengan harga Rp310 per saham. Transaksi ini membawa kepemilikan Intan Perdana Sukses dari 298.000.000 lembar (23,84%) menjadi 297.500.000 lembar (23,80%). Laporan disampaikan ke OJK pada 13 Desember 2026.",
-   "Penjualan ini menyambung rangkaian transaksi serupa yang sudah dilaporkan sebelumnya: 500.000 saham pada 27 November 2026, 500.000 saham pada 30 November 2026, dan 500.000 saham pada 3 Desember 2026, yang bersama-sama membawa hak suara Intan Perdana Sukses turun dari 24,00% menjadi 23,88% sebelum transaksi terbaru ini. Dengan transaksi 11 Desember, Intan Perdana Sukses sudah melaporkan empat kali penjualan beruntun dalam waktu kurang dari tiga pekan.",
+   "PT Puri Sentul Permai Tbk (KDTN) melaporkan ke OJK bahwa pemegang saham Intan Perdana Sukses kembali menjual 500.000 saham KDTN, kali ini pada 14 Desember 2026 dengan harga Rp370 per saham. Transaksi ini membawa kepemilikan Intan Perdana Sukses dari 297.500.000 lembar (23,80%) menjadi 297.000.000 lembar (23,76%). Laporan disampaikan ke OJK pada 14 Desember 2026.",
+   "Penjualan ini menyambung rangkaian transaksi serupa yang sudah berlangsung sejak akhir November: 500.000 saham pada 27 November 2026, 500.000 saham pada 30 November 2026, 500.000 saham pada 3 Desember 2026, dan 500.000 saham pada 11 Desember 2026, yang bersama-sama membawa hak suara Intan Perdana Sukses turun dari 24,00% menjadi 23,80% sebelum transaksi terbaru ini. Dengan transaksi 14 Desember, Intan Perdana Sukses sudah melaporkan lima kali penjualan beruntun dalam waktu kurang dari tiga pekan, dengan total 2,5 juta saham terjual.",
    "Intan Perdana Sukses adalah pemegang saham KDTN yang bukan anggota direksi maupun dewan komisaris perusahaan. Seperti transaksi-transaksi sebelumnya, penjualan ini tercatat sebagai jenis repurchase agreement dengan tujuan penjualan, dan dilaporkan sesuai Pasal 2 Ayat 2 POJK Nomor 4/2024 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka."
   ],
   "fotoAdegan": "Aerial view of hillside villa rooftops and a landscaped golf course in a resort town, soft morning haze, Indonesia",
-  "takeaway": "Penilaian atas laporan ini tetap netral, sebab penjualan 500.000 saham kali ini hanya setara 0,17 persen dari kepemilikan Intan Perdana Sukses sebelum transaksi, terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN, apalagi ini sudah transaksi keempat berturut-turut sejak 27 November 2026 dengan ukuran yang sama-sama remah. Yang tersentuh hanyalah hak suara pelapor, yaitu persentase kekuatan suaranya di rapat pemegang saham, yang turun dari 23,84 persen menjadi 23,80 persen akibat transaksi 11 Desember ini, melanjutkan penurunan bertahap dari 24,00 persen pada akhir November; ini bukan aksi korporasi KDTN seperti right issue atau buyback yang mengubah jumlah saham beredar atau ekuitas perusahaan, karena hanya perpindahan kepemilikan antar pemegang saham di pasar sekunder. Status Intan Perdana Sukses sebagai pemegang saham besar non-pengendali tidak berubah meski rangkaian penjualannya sudah berlangsung empat kali. Yang perlu dipantau berikutnya adalah apakah Intan Perdana Sukses kembali melaporkan penjualan susulan, karena pola empat transaksi beruntun dalam waktu kurang dari tiga pekan ini mulai menunjukkan kecenderungan pelepasan bertahap, sementara dokumen-dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya.",
+  "takeaway": "Penilaian atas laporan ini tetap netral, sebab penjualan 500.000 saham kali ini hanya setara 0,17 persen dari kepemilikan Intan Perdana Sukses sebelum transaksi, terlalu kecil untuk dibaca sebagai perubahan sikap pelapor terhadap KDTN, meski ini sudah transaksi kelima berturut-turut sejak 27 November 2026. Yang tersentuh hanyalah hak suara pelapor, yaitu persentase kekuatan suaranya di rapat pemegang saham, yang turun dari 23,80 persen menjadi 23,76 persen akibat transaksi 14 Desember ini, melanjutkan penurunan bertahap dari 24,00 persen pada akhir November; ini bukan aksi korporasi KDTN seperti right issue atau buyback yang mengubah jumlah saham beredar atau ekuitas perusahaan, karena hanya perpindahan kepemilikan antar pemegang saham di pasar sekunder. Status Intan Perdana Sukses sebagai pemegang saham besar non-pengendali tidak berubah, namun harga transaksi kali ini naik ke Rp370 dari Rp310 pada transaksi sebelumnya, dan yang perlu dipantau berikutnya adalah apakah pola lima transaksi beruntun ini masih berlanjut, karena dokumen ini sendiri tidak menyebut agenda korporasi KDTN lainnya maupun batas akhir periode pelaksanaan.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
   "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
@@ -10408,9 +10681,15 @@ var ARTICLES = [
     "ringkas": "Intan Perdana Sukses jual lagi 500.000 saham KDTN pada 11 Desember 2026, hak suara turun dari 23,84% ke 23,80%.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-13122026-7841-00.pdf-0.pdf",
     "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   },
+   {
+    "tanggal": "2026-12-14T18:47:57",
+    "ringkas": "Intan Perdana Sukses jual lagi 500.000 saham KDTN pada 14 Desember 2026, hak suara turun dari 23,80% ke 23,76%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-4800-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
    }
   ],
-  "diperbarui": "2026-12-13T21:41:38"
+  "diperbarui": "2026-12-14T18:47:57"
  },
  {
   "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "NbGC4itL1X4",
+  "title": "Ngawi Jadi Salah Satu Penopang Produksi Pangan Nasional",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "Kabupaten Ngawi, Jawa Timur, disebut sebagai salah satu daerah penyangga produksi pangan nasional dengan kemampuan panen padi hingga tiga kali dalam setahun.",
+  "takeaway": "Kinerja produksi pangan daerah seperti Ngawi relevan bagi pembaca ekonomi karena berkaitan langsung dengan ketahanan pangan dan stabilitas harga di tingkat nasional.",
+  "terbit": "2026-12-14T14:12:32+00:00"
+ },
+ {
   "id": "nbs7h9YxVok",
   "title": "Merintis Bisnis dan Membangun Mimpi dari Nol",
   "category": "UMKM",

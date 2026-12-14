@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "NbGC4itL1X4",
+  "title": "Ngawi Jadi Salah Satu Penopang Produksi Pangan Nasional",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "Kabupaten Ngawi, Jawa Timur, disebut sebagai salah satu daerah penyangga produksi pangan nasional dengan kemampuan panen padi hingga tiga kali dalam setahun.",
+  "takeaway": "Kinerja produksi pangan daerah seperti Ngawi relevan bagi pembaca ekonomi karena berkaitan langsung dengan ketahanan pangan dan stabilitas harga di tingkat nasional."
+ },
+ {
   "id": "nbs7h9YxVok",
   "title": "Merintis Bisnis dan Membangun Mimpi dari Nol",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "tvOneNews",
   "summary": "TicketHub Nusantara resmi melakukan soft launching di Grand City Surabaya pada 4 Desember 2026, memperkenalkan platform perjalanan digital berbasis kecerdasan buatan karya anak bangsa.",
   "takeaway": "Peluncuran ini relevan bagi pembaca yang mengikuti perkembangan industri teknologi dan bisnis pariwisata digital dalam negeri."
- },
- {
-  "id": "b8fN8KCDPS0",
-  "title": "Presiden Prabowo Resmikan Proyek Sampah Jadi Listrik di Palembang",
-  "category": "Energi",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto meresmikan proyek pengolahan sampah menjadi energi listrik (PSEL) berkapasitas 21 megawatt di Palembang.",
-  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai investasi infrastruktur energi baru berbasis pengolahan limbah perkotaan."
  }
 ];

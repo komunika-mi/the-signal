@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "icp-november-turun-ke-us-95-11-per-barel",
+  "category": "Energi",
+  "title": "ICP November [Turun] ke US$95,11 per Barel",
+  "deck": "Pemerintah menetapkan ICP November 2026 sebesar US$95,11 per barel, turun 18,88 persen dari bulan sebelumnya seiring redanya ketegangan geopolitik dan prospek surplus pasokan minyak global.",
+  "image": "assets/img/icp-november-turun-ke-us-95-11-per-barel.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T15:07:35.523Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-november-2026-turun-1888-persen-ke-us9511-per-barel-seiring-meredanya-ketegangan-geopolitik",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "ICP",
+   "Harga Minyak",
+   "ESDM",
+   "Migas"
+  ],
+  "body": [
+   "Pemerintah menetapkan harga rata-rata Minyak Mentah Indonesia atau Indonesian Crude Price (ICP) untuk November 2026 sebesar US$95,11 per barel, turun US$22,13 atau sekitar 18,88 persen dibandingkan Oktober yang tercatat US$117,24 per barel. Penurunan ini penting karena ICP menjadi acuan utama penerimaan negara dari sektor minyak dan gas, sekaligus dasar perhitungan subsidi energi dan harga bahan bakar dalam negeri.",
+   "Penetapan tersebut tertuang dalam Keputusan Menteri ESDM Nomor 471.K/MG.03/MEM.M/2026. Direktur Jenderal Minyak dan Gas Bumi Kementerian ESDM, Laode Sulaeman, menjelaskan bahwa penurunan harga sejalan dengan melemahnya harga minyak dunia, setelah meredanya ketegangan antara Amerika Serikat dan Iran yang sebelumnya mendorong harga naik karena kekhawatiran gangguan pasokan.",
+   "Menurut Laode, pulihnya aliran minyak dari Timur Tengah, termasuk jalur pelayaran Selat Hormuz, serta naiknya persediaan minyak mentah Amerika Serikat turut menekan harga. Badan Energi Internasional (IEA) bahkan memperkirakan pasar minyak global akan mengalami surplus pasokan sekitar 1,7 juta barel per hari pada kuartal IV 2026, yang ikut membentuk sentimen pelaku pasar.",
+   "Memasuki Desember 2026, Kementerian ESDM memproyeksikan ICP akan berada pada kisaran US$92-97 per barel. Pemerintah menyatakan akan terus memantau perkembangan geopolitik serta keseimbangan pasokan dan permintaan minyak global sebagai bagian dari upaya menjaga ketahanan energi nasional."
+  ],
+  "fotoAdegan": "An oil tanker moored at a refinery jetty with large pipeline hoses connected, port cranes and cloudy sky in the background",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-icp-november-2026-turun-1888-persen-ke-us9511-per-barel-seiring-meredanya-ketegangan-geopolitik-1xgmmho.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "ICP adalah harga resmi minyak mentah Indonesia yang dipakai pemerintah sebagai dasar menghitung penerimaan negara dari minyak dan gas, sekaligus acuan dalam perhitungan subsidi bahan bakar. Penurunan 18,88 persen dalam sebulan, dari US$117,24 menjadi US$95,11 per barel, berarti setiap barel minyak yang dijual kini mendatangkan pendapatan jauh lebih kecil bagi negara dan perusahaan hulu migas dibanding bulan sebelumnya. Yang terdampak langsung adalah penerimaan negara dari sektor migas dan pelaku usaha hulu minyak dan gas, sementara dampaknya ke harga BBM dalam negeri baru akan terlihat kalau pemerintah mengubah formula harga jual. Proyeksi Kementerian ESDM untuk Desember 2026 ada di kisaran US$92-97 per barel, hampir sama dengan level November, sehingga arahnya tampak menuju harga yang stabil di level lebih rendah ketimbang lonjakan Oktober, bukan penurunan tajam yang berlanjut. Yang akan memastikan arah ini adalah angka ICP Desember yang biasanya diumumkan pertengahan Januari, serta perkembangan hubungan Amerika Serikat dan Iran yang selama ini jadi pemicu utama naik turunnya harga.",
+  "imageV": "mxnettr6"
+ },
+ {
+  "slug": "den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027",
+  "category": "Makroekonomi",
+  "title": "DEN Ingatkan [Tiga] Tekanan Ancam Ekonomi RI pada 2027",
+  "deck": "Wakil Ketua Dewan Ekonomi Nasional Mari Elka Pangestu menyebut Indonesia akan menghadapi tiga tekanan sekaligus pada 2027: pergeseran politik global, ketidakpastian ekonomi, dan ancaman iklim El Nino.",
+  "image": "assets/img/den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T21:20:11+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483669-ekonomi-indonesia-hadapi-tantangan-berlapis-pada-2027-el-nino-hingga-disrupsi-t",
+  "tags": [
+   "Dewan Ekonomi Nasional",
+   "Mari Elka Pangestu",
+   "El Nino",
+   "ekonomi 2027"
+  ],
+  "body": [
+   "Dalam diskusi akhir tahun yang digelar Serikat Wartawan Senior Indonesia (SW60+) di Jakarta, Senin (14/12/2026), Wakil Ketua Dewan Ekonomi Nasional (DEN) Mari Elka Pangestu mengingatkan bahwa ekonomi Indonesia pada 2027 akan dihimpit tiga tekanan sekaligus. Ketiganya adalah pergeseran arah politik global, ketidakpastian ekonomi dunia, dan ancaman krisis iklim berupa El Nino. Peringatan ini penting karena menyangkut ruang gerak kebijakan pemerintah tahun depan, bukan sekadar risiko di satu sektor saja.",
+   "Dari sisi politik, Mari menyoroti kecenderungan negara-negara yang semakin mengutamakan kepentingan nasional masing-masing, sehingga kerja sama multilateral makin sulit dan hubungan antarnegara makin tidak pasti. Perubahan ini berpotensi mengganggu arus perdagangan dan investasi global, termasuk yang bersinggungan dengan Indonesia.",
+   "Dari sisi ekonomi, Mari menunjuk kenaikan harga minyak dunia, konflik geopolitik di Timur Tengah terkait Iran, serta ketidakpastian akibat kebijakan tarif Amerika Serikat sebagai sumber tekanan. Menurutnya, harga minyak dunia berpotensi bertahan tinggi selama penyelesaian konflik Iran belum jelas, yang pada gilirannya bisa mendorong biaya energi dan memengaruhi arah perdagangan Indonesia.",
+   "Tekanan ketiga, yakni ancaman iklim berupa El Nino, disebut Mari sebagai faktor yang juga perlu diwaspadai bersama dua tekanan lainnya. Ia menegaskan pemerintah perlu menyiapkan langkah antisipasi dan kebijakan yang tepat agar dampak ketiga tekanan itu tidak semakin meluas ke perekonomian nasional."
+  ],
+  "fotoAdegan": "Cracked, dry rice field under a hazy sky, a farmer inspecting withered stalks during drought season",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b1ff5e8ce26a-ekonomi-indonesia-dibayangi-3-tekanan-pada-2027-ini-peringatan-mari-elka-pangestu-di-forum-sw60_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan Mari Elka Pangestu di forum SW60+ ini masih berupa peringatan dini soal tiga risiko besar untuk 2027, bukan keputusan atau angka kebijakan yang sudah final. Pihak yang berpotensi terkena dampak beragam: sektor yang bergantung pada impor energi akan merasakan tekanan jika harga minyak dunia terus tinggi karena konflik Iran, pelaku usaha yang mengandalkan ekspor-impor akan terpengaruh bila proteksionisme dan tarif AS makin mengetat, dan sektor pertanian berisiko paling langsung terkena dampak El Nino. Arah yang bisa dibaca dari pernyataan ini adalah bahwa pemerintah tengah bersiap menghadapi tahun yang lebih berat, bukan tahun normal, tapi berita ini belum menyebutkan langkah antisipasi konkret apa yang akan diambil DEN atau pemerintah. Yang perlu ditunggu untuk memastikan arah sebenarnya adalah asumsi makro dalam APBN 2027, terutama asumsi harga minyak dan proyeksi dampak iklim, serta kebijakan turunan yang dijanjikan menyusul peringatan ini.",
+  "imageV": "mxnetu7w"
+ },
+ {
   "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi UNTR Rp5 Triliun: [Pinjaman] PAMA ke Induk",
@@ -146,7 +201,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang konkret berubah di sini adalah angka baru, komitmen senilai USD3,4 miliar untuk tujuh proyek kerja sama RI-AS, menyusul komitmen yang jauh lebih besar pada Februari 2026 senilai USD38,4 miliar di Washington. Pihak yang berpotensi terdampak adalah industri yang disebut dalam kerja sama ini, yaitu produsen nikel dan pelaku hilirisasi mineral atau pengolahan bahan tambang jadi barang bernilai lebih tinggi, industri pertahanan, serta rencana pabrik perakitan dan pengujian cip di Batam dan Jawa Barat. Siaran pers ini sendiri tidak merinci ketujuh kesepakatan itu satu per satu, dan Menko Airlangga sendiri mengakui bahwa langkah yang masih harus dikerjakan adalah mempercepat konversi komitmen menjadi proyek yang benar-benar layak secara bisnis, artinya kerja sama ini masih berupa kesepakatan di atas kertas, bukan proyek yang sudah berjalan. Pola dua putaran komitmen besar RI-AS dalam setahun ini baru bisa dibaca arahnya kalau publik melihat berapa dari komitmen Februari senilai USD38,4 miliar yang sudah terealisasi menjadi investasi nyata, dan itu yang layak ditunggu pada laporan realisasi investasi pemerintah berikutnya, bukan angka komitmen baru semata.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",

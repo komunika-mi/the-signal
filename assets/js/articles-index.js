@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "icp-november-turun-ke-us-95-11-per-barel",
+  "category": "Energi",
+  "title": "ICP November [Turun] ke US$95,11 per Barel",
+  "deck": "Pemerintah menetapkan ICP November 2026 sebesar US$95,11 per barel, turun 18,88 persen dari bulan sebelumnya seiring redanya ketegangan geopolitik dan prospek surplus pasokan minyak global.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/icp-november-turun-ke-us-95-11-per-barel.jpg",
+  "imageV": "mxnettr6",
+  "tags": [
+   "ICP",
+   "Harga Minyak",
+   "ESDM",
+   "Migas"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-november-2026-turun-1888-persen-ke-us9511-per-barel-seiring-meredanya-ketegangan-geopolitik",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027",
+  "category": "Makroekonomi",
+  "title": "DEN Ingatkan [Tiga] Tekanan Ancam Ekonomi RI pada 2027",
+  "deck": "Wakil Ketua Dewan Ekonomi Nasional Mari Elka Pangestu menyebut Indonesia akan menghadapi tiga tekanan sekaligus pada 2027: pergeseran politik global, ketidakpastian ekonomi, dan ancaman iklim El Nino.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027.jpg",
+  "imageV": "mxnetu7w",
+  "tags": [
+   "Dewan Ekonomi Nasional",
+   "Mari Elka Pangestu",
+   "El Nino",
+   "ekonomi 2027"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483669-ekonomi-indonesia-hadapi-tantangan-berlapis-pada-2027-el-nino-hingga-disrupsi-t"
+ },
+ {
   "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi UNTR Rp5 Triliun: [Pinjaman] PAMA ke Induk",
@@ -6484,41 +6519,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang",
-  "category": "Global",
-  "title": "RI Jajaki [CEPA] dengan Inggris, Minta Tarif DCTS Diperpanjang",
-  "deck": "Wamendag RI dan anggota parlemen Inggris membahas penjajakan I-UK CEPA secara paralel dengan aksesi CPTPP, serta perpanjangan tarif DCTS bagi ekspor Indonesia.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/ri-jajaki-cepa-dengan-inggris-minta-tarif-dcts-diperpanjang.jpg",
-  "imageV": "mx96dv3y",
-  "tags": [
-   "Indonesia-Inggris",
-   "CEPA",
-   "CPTPP",
-   "DCTS"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-gandeng-parlemen-inggris-perluas-akses-perdagangan-bilateral",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "harbolnas-2026-bidik-transaksi-rp40-triliun",
-  "category": "Bisnis",
-  "title": "Harbolnas 2026 Bidik Transaksi [Rp40 Triliun]",
-  "deck": "Kemendag menargetkan transaksi Harbolnas 2026 tembus Rp40 triliun dan untuk pertama kali memperluas promosi ke sektor jasa, dibarengi aturan baru soal laman produk lokal di platform digital.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/harbolnas-2026-bidik-transaksi-rp40-triliun.jpg",
-  "imageV": "mx96dyii",
-  "tags": [
-   "Harbolnas",
-   "e-commerce",
-   "UMKM",
-   "Permendag PMSE"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harbolnas-2026-bidik-transaksi-rp40-triliun",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

@@ -3,6 +3,88 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
+  "category": "BUMN",
+  "title": "BULOG Kirim Bantuan Pangan ke Papua, Wamena Jalur [Darurat]",
+  "deck": "Perum BULOG mengirim 14 ton beras dan bahan pokok ke komunitas Papua di sembilan kota, dengan pengiriman khusus ke Wamena lewat pesawat TNI AU.",
+  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T04:11:36.922Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-hadir-untuk-papua-satukan-kepedulian-di-9-kota-indonesia/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Papua",
+   "Wamena",
+   "bantuan pangan"
+  ],
+  "body": [
+   "Perum BULOG menyalurkan total 14 ton beras beserta sejumlah kebutuhan pokok lain kepada komunitas masyarakat Papua di sembilan kota di Indonesia, menyusul situasi yang sedang bergejolak di Papua. Penyaluran ini dilakukan lewat program tanggung jawab sosial perusahaan bertajuk BULOG Peduli Aksi Berbagi, mencakup kota-kota tempat warga asal Papua tinggal di luar tanah Papua, hingga pengiriman khusus ke Wamena yang kondisinya disebut sebagai situasi darurat.",
+   "Di tujuh kota, yaitu Medan, Jakarta, Bandung, Semarang, Yogyakarta, Surabaya, dan Kendari, BULOG mengalokasikan masing-masing 1.000 kilogram beras premium untuk komunitas Papua setempat. Mamuju mendapat alokasi lebih besar, yakni 2.000 kilogram beras premium. Sementara itu, bantuan untuk Wamena dikirim secara bertahap lewat jalur udara dari Makassar, bukan lewat jalur distribusi darat atau laut seperti biasanya.",
+   "Khusus untuk Wamena, BULOG menyiapkan 5 ton beras, 10.000 liter minyak goreng bersubsidi Minyakita, 7.000 kilogram telur ayam, 200 dus mi instan, dan 100 dus sarden. Pengiriman ini melibatkan kerja sama dengan Kementerian Pertanian, Badan Pangan Nasional, dan TNI Angkatan Udara, yang menunjukkan pasokan ke wilayah tersebut membutuhkan dukungan pesawat militer, bukan sekadar truk atau kapal seperti rute distribusi pangan pada umumnya.",
+   "Menurut Direktur Utama BULOG, Ahmad Rizal Ramdhani, langkah ini merupakan wujud kehadiran perusahaan di luar fungsi utamanya menjaga stabilitas pangan nasional. Perusahaan juga mengaitkan program ini dengan target pembangunan berkelanjutan di bidang pengentasan kemiskinan, meski dampak nyatanya terhadap kondisi warga Papua belum bisa diukur hanya dari siaran ini."
+  ],
+  "fotoAdegan": "Workers loading sacks of rice and food supplies onto a military cargo plane on an airport tarmac, overcast highland sky",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.03.33.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Yang berubah di sini adalah cara BULOG mengirim bantuan ke Wamena, lewat pesawat TNI Angkatan Udara dari Makassar secara bertahap, bukan jalur darat atau laut yang biasa dipakai untuk distribusi pangan, dan situasi di sana disebut sebagai kondisi darurat. Itu mengindikasikan ada gangguan akses ke Wamena yang cukup serius sampai perlu melibatkan kekuatan logistik militer. Yang terdampak jelas warga Papua di Wamena yang butuh pasokan beras, Minyakita, telur, dan bahan pokok lain, serta komunitas Papua di sembilan kota lain yang menerima bantuan dalam jumlah lebih kecil. Siaran pers ini tidak menjelaskan penyebab gangguan itu, berapa lama kondisi darurat akan berlangsung, atau apakah pengiriman lewat jalur udara ini akan berulang. Yang perlu dipantau adalah pernyataan resmi dari pemerintah atau TNI soal situasi di Wamena, karena itu yang akan menentukan apakah ini kebutuhan sementara atau tanda masalah pasokan yang lebih panjang.",
+  "imageV": "mxmrd9vl"
+ },
+ {
+  "slug": "bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena",
+  "category": "BUMN",
+  "title": "BULOG Kirim Bantuan Pangan ke Dapur Umum [Wamena]",
+  "deck": "Perum BULOG mengirim beras, minyak goreng, dan bahan pokok lain ke Jayawijaya untuk mendukung dapur umum darurat di Wamena, Papua.",
+  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T04:11:32.139Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-wamena-bergerak-untuk-kemanusiaan-salurkan-beras-dan-sembako-melalui-dapur-umum/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Jayawijaya",
+   "Bantuan Pangan"
+  ],
+  "body": [
+   "Perum BULOG melalui kantor cabangnya di Wamena mengirim bantuan bahan pokok kepada Pemerintah Kabupaten Jayawijaya untuk mendukung operasional dapur umum, menyusul situasi darurat yang terjadi di Wamena, Papua. Langkah ini penting karena menyangkut kelancaran pasokan pangan bagi warga yang kebutuhan dasarnya bergantung pada dapur umum selama kondisi tersebut berlangsung.",
+   "Bahan pokok dikirim bertahap melalui jalur udara dari Pangkalan TNI AU Sultan Hasanuddin, Makassar, berupa 5 ton beras premium, 10.000 liter minyak goreng, 7.000 kilogram telur ayam, 200 dus mi instan, dan 100 dus sarden. Seluruh komoditas yang tiba di Wamena dikawal langsung menuju Kantor Bupati Jayawijaya.",
+   "Bantuan ini diserahkan oleh Pemimpin Cabang Perum BULOG Wamena, Dedi Rachman Eko Prasetio, kepada Bupati Jayawijaya, Atenius Murip. Selanjutnya, bahan pokok tersebut akan disalurkan melalui dapur umum yang dikelola Dinas Sosial Kabupaten Jayawijaya di sejumlah titik, yaitu Kodim, Polres, puskesmas, dan gereja."
+  ],
+  "fotoAdegan": "Workers loading sacks of rice and jerry cans of cooking oil onto a military cargo plane on an airbase tarmac",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-17.09.10-1.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Yang berubah di sini adalah masuknya pasokan darurat BULOG ke Jayawijaya, lima ton beras ditambah minyak goreng, telur, mi instan, dan sarden, yang dikirim lewat jalur udara khusus dari Makassar. Pihak yang langsung terdampak adalah warga Wamena yang bergantung pada dapur umum di Kodim, Polres, puskesmas, dan gereja selama situasi darurat berlangsung, serta Pemkab Jayawijaya yang harus mengatur distribusinya. Siaran pers ini tidak menyebutkan apa penyebab darurat itu, berapa lama diperkirakan berlangsung, atau apakah pasokan ini cukup untuk kebutuhan sebulan ke depan, sehingga belum bisa dibaca apakah ini bantuan sekali kirim atau awal dari rangkaian pasokan berkelanjutan. Yang perlu dipantau adalah apakah BULOG atau Pemkab Jayawijaya mengumumkan pengiriman susulan dalam beberapa minggu ke depan, karena itu yang akan menunjukkan skala sebenarnya dari kebutuhan darurat di Wamena.",
+  "imageV": "mxmrdbhl"
+ },
+ {
+  "slug": "vktr-kirim-bus-listrik-perdana-ke-transjakarta",
+  "category": "Industri",
+  "title": "VKTR [Kirim] Bus Listrik Perdana ke Transjakarta",
+  "deck": "VKTR mulai mengirim bus listrik 12 meter pertama dari pesanan 52 unit untuk Transjakarta lewat Mayasari Bakti, dengan target 30 unit rampung akhir 2026.",
+  "image": "assets/img/vktr-kirim-bus-listrik-perdana-ke-transjakarta.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T10:59:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483589-vktr-mulai-pengiriman-bus-listrik-untuk-transjakarta-melalui-mayasari-bakti",
+  "tags": [
+   "VKTR",
+   "bus listrik",
+   "Transjakarta",
+   "Mayasari Bakti"
+  ],
+  "body": [
+   "PT VKTR Teknologi Mobilitas Tbk mulai merealisasikan pengiriman tahap pertama bus listrik berukuran 12 meter untuk memperkuat armada Transjakarta, yang disalurkan melalui operator bus PT Mayasari Bakti. Langkah ini menjadi penanda konkret bahwa proyek elektrifikasi bus Jakarta yang sebelumnya hanya berupa kontrak pemesanan kini mulai memasuki tahap serah terima unit ke lapangan.",
+   "Dari total 52 unit bus listrik yang dipesan Mayasari Bakti, baru dua unit yang rampung dirakit dan dilepas dalam seremoni di pabrik PT Laksana Manufaktur di Ungaran, Jawa Tengah, pada Jumat, 11 Desember 2026. VKTR menargetkan 30 unit bisa diserahkan hingga 31 Desember 2026, sementara 22 unit sisanya baru akan diselesaikan dan dikirim secara bertahap sepanjang 2027.",
+   "Direktur Utama VKTR, A. Ardiansyah Bakrie, menyebut pengiriman ini sebagai bukti kepercayaan Transjakarta dan Mayasari Bakti terhadap industri kendaraan listrik dalam negeri, sekaligus komitmen perusahaan menjaga kualitas dan ketepatan waktu produksi. Proses produksinya melibatkan beberapa perusahaan nasional sekaligus, Laksana berperan sebagai pembuat bodi atau karoseri, PT Sejuk Sejahtera Santosa (SongZ) memasok sistem pendingin udara, EasyGo menyediakan sistem telematika atau pelacakan kendaraan, dan VKTR Sakti Industries merakit sasis bus.",
+   "Direktur Teknik Laksana, Stefan Arman, menilai kerja sama ini membuka peluang bagi industri karoseri nasional untuk mengambil peran lebih besar dalam ekosistem kendaraan listrik, karena menggabungkan kemampuan manufaktur bodi bus dengan teknologi elektrifikasi yang dikembangkan di dalam negeri."
+  ],
+  "fotoAdegan": "Workers inspecting an electric city bus chassis on an assembly line inside an Indonesian bus manufacturing plant, bright hall lighting.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/14/6b1f686dab503-vktr-mulai-pengiriman-bus-listrik-untuk-transjakarta-melalui-mayasari-bakti_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah status proyek bus listrik Transjakarta, dari sekadar kontrak pemesanan 52 unit menjadi mulai ada unit yang benar-benar dikirim, meski baru dua unit yang terealisasi. Yang terdampak langsung adalah Mayasari Bakti sebagai operator pemesan, Transjakarta beserta penumpang BRT Jakarta yang nantinya naik bus ini, serta rantai pemasok nasional seperti Laksana, SongZ, EasyGo, dan VKTR Sakti Industries yang kebagian pekerjaan produksi. Soal arahnya, VKTR menargetkan 30 unit tuntas sampai 31 Desember 2026, padahal saat berita ini terbit baru dua unit yang terkirim dan waktu tersisa tinggal belasan hari, sehingga ada dua kemungkinan: produksi dikebut drastis dalam sisa waktu itu, atau target meleset dan baru benar-benar tercapai belakangan. Yang akan memastikan skenario mana yang benar adalah angka riil unit yang diserahterimakan saat tenggat 31 Desember 2026 itu jatuh tempo.",
+  "imageV": "mxmrdbyj"
+ },
+ {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
   "category": "Aksi Korporasi",
   "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",

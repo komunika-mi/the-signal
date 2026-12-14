@@ -5,6 +5,59 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
+  "category": "BUMN",
+  "title": "BULOG Kirim Bantuan Pangan ke Papua, Wamena Jalur [Darurat]",
+  "deck": "Perum BULOG mengirim 14 ton beras dan bahan pokok ke komunitas Papua di sembilan kota, dengan pengiriman khusus ke Wamena lewat pesawat TNI AU.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat.jpg",
+  "imageV": "mxmrd9vl",
+  "tags": [
+   "BULOG",
+   "Papua",
+   "Wamena",
+   "bantuan pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-hadir-untuk-papua-satukan-kepedulian-di-9-kota-indonesia/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena",
+  "category": "BUMN",
+  "title": "BULOG Kirim Bantuan Pangan ke Dapur Umum [Wamena]",
+  "deck": "Perum BULOG mengirim beras, minyak goreng, dan bahan pokok lain ke Jayawijaya untuk mendukung dapur umum darurat di Wamena, Papua.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena.jpg",
+  "imageV": "mxmrdbhl",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Jayawijaya",
+   "Bantuan Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-wamena-bergerak-untuk-kemanusiaan-salurkan-beras-dan-sembako-melalui-dapur-umum/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "vktr-kirim-bus-listrik-perdana-ke-transjakarta",
+  "category": "Industri",
+  "title": "VKTR [Kirim] Bus Listrik Perdana ke Transjakarta",
+  "deck": "VKTR mulai mengirim bus listrik 12 meter pertama dari pesanan 52 unit untuk Transjakarta lewat Mayasari Bakti, dengan target 30 unit rampung akhir 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/vktr-kirim-bus-listrik-perdana-ke-transjakarta.jpg",
+  "imageV": "mxmrdbyj",
+  "tags": [
+   "VKTR",
+   "bus listrik",
+   "Transjakarta",
+   "Mayasari Bakti"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483589-vktr-mulai-pengiriman-bus-listrik-untuk-transjakarta-melalui-mayasari-bakti"
+ },
+ {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
   "category": "Aksi Korporasi",
   "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",
@@ -6467,54 +6520,6 @@ var ARTICLES = [
    "AEII"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BNII_E025A_0e07566c-b331-4604-a68f-f62677883f5d-20261204150638.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ufoe-sewa-gedung-gresik-dari-segatama-rp7-63-m-transaksi-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "UFOE Sewa Gedung Gresik dari Segatama Rp7,63 M [Transaksi Afiliasi]",
-  "deck": "UFOE menyewa bangunan bekas pabrik di Gresik milik PT Segatama Lestari, perusahaan terafiliasi dengan komisaris utamanya, senilai Rp7,63 miliar untuk dua tahun.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UFOE",
-   "transaksi afiliasi",
-   "sewa properti",
-   "Gresik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_UFOE_E025A_09fb49fe-bae3-4cd8-b54b-7fa53612e1ca-20261204150530.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pembiayaan-pool-rp30-miliar-gadai-32-7-saham-pola-ke-everrise",
-  "category": "Aksi Korporasi",
-  "title": "Pembiayaan POOL Rp30 Miliar: [Gadai] 32,7% Saham POLA ke Everrise",
-  "deck": "POOL memperoleh pembiayaan Rp30 miliar dari Everrise Asset Management dengan menjaminkan 32,7% saham anak usahanya, POLA, berbunga 12 persen per tahun hingga Mei 2027.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POOL",
-   "POLA",
-   "Pembiayaan Saham",
-   "Everrise"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_POOL_E019_b9070a15-3b0e-49fc-b808-2bc57d707fe5-20261204150243.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "idea-direksi-riandri-prasetya-beli-87-700-saham-suara-0-01",
-  "category": "Aksi Korporasi",
-  "title": "IDEA: Direksi Riandri Prasetya [Beli] 87.700 Saham, Suara 0,01%",
-  "deck": "Direksi IDEA Mochamad Riandri Prasetya membeli 87.700 saham pada 23 November 2026 di harga Rp380-Rp390, hak suaranya naik dari 0 menjadi 0,01 persen.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IDEA",
-   "laporan kepemilikan",
-   "direksi",
-   "insider buying"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-04122026-8776-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

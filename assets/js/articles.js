@@ -3,6 +3,40 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
+  "deck": "DEWA gelar Public Expose tahunan 17 Desember 2026 via Zoom; materi presentasi menunjukkan laba bersih 9M26 melonjak 114,5 persen jadi Rp513,1 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T22:15:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DEWA",
+  "tags": [
+   "DEWA",
+   "Public Expose",
+   "Darma Henwa",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "Darma Henwa Tbk (DEWA) akan menggelar Public Expose tahunan pada Kamis, 17 Desember 2026, pukul 10.00 sampai 11.00 WIB, secara daring melalui aplikasi Zoom. Agenda utamanya adalah paparan kinerja perusahaan sepanjang 2026, dan perseroan telah menyerahkan materi presentasinya ke Bursa Efek Indonesia sesuai ketentuan keterbukaan informasi. Surat pemberitahuan ditandatangani oleh Ricardo Silaen selaku Direktur sekaligus Sekretaris Perusahaan.",
+   "Materi presentasi memuat kinerja keuangan sembilan bulan pertama 2026. Pendapatan tercatat Rp5,10 triliun, naik 9,7 persen dibanding periode sama tahun lalu, didorong produksi yang lebih tinggi dan kontribusi proyek baru di Sebuku Sejaka Coal. Laba kotor melonjak 53,7 persen menjadi Rp1,03 triliun karena biaya pokok produksi hanya naik tipis sementara pendapatan naik signifikan, yang menurut perseroan mencerminkan efisiensi biaya subkontraktor. Laba bersih melonjak 114,5 persen menjadi Rp513,1 miliar, disumbang kenaikan laba operasional Rp221 miliar dan keuntungan perubahan nilai wajar investasi di PEB sebesar Rp229 miliar, meski sebagian tergerus kenaikan beban bunga Rp141 miliar akibat pendanaan belanja modal. Total aset naik 8,4 persen menjadi Rp18,14 triliun, tapi ekuitas justru turun dari Rp8,59 triliun menjadi Rp8,27 triliun seiring liabilitas yang naik dari Rp8,14 triliun menjadi Rp9,87 triliun. Belanja modal turun 19,2 persen menjadi Rp2,06 triliun.",
+   "Di luar angka keuangan, materi juga merangkum perkembangan korporasi sepanjang 2026. Perseroan memperpanjang kontrak jasa pertambangan dengan Arutmin Indonesia untuk proyek Asam-Asam dan Kintap di Kalimantan Selatan senilai Rp10,5 triliun berlaku seumur tambang, serta mengantongi kontrak baru di proyek Sebuku, Pulau Laut, senilai US$1,3 miliar untuk lima tahun yang bisa diperpanjang. Perseroan juga membentuk empat anak usaha baru di bidang kelistrikan, infrastruktur, perhotelan, dan logistik, masing-masing dimiliki 99,90 persen. Pada Januari 2026, PEFINDO memberi peringkat kredit pertama DEWA di level idA dengan outlook stabil dan mengafirmasinya dua kali hingga Agustus 2026. DEWA juga membagikan dividen pertama dalam sejarahnya sebesar Rp1,5 per saham atau total Rp58,6 miliar, setara 11,4 persen dari laba inti 2025 sebesar Rp514,3 miliar, serta masuk ke lima indeks utama bursa termasuk LQ45, IDX30, dan Kompas100 sepanjang tahun ini."
+  ],
+  "fotoAdegan": "Large mining excavators loading dump trucks with overburden at an open-pit coal site, dusty morning light",
+  "takeaway": "Paparan publik ini secara keseluruhan positif bagi fundamental Darma Henwa: laba bersih yang lebih dari dua kali lipat, margin yang menebal di semua lini, dan rentetan kontrak besar baru menunjukkan perbaikan nyata, meski penguatan ini sebagian dibiayai dari utang. Dua pos yang pantas dicermati adalah ekuitas, yaitu modal bersih pemegang saham, yang justru turun dari Rp8,59 triliun menjadi Rp8,27 triliun karena laba yang dibagikan sebagai dividen pertama dan tambahan utang baru, serta beban bunga yang naik Rp141 miliar akibat belanja modal besar yang dibiayai dari pinjaman, dua hal yang diawasi pelaku pasar karena bisa menggerus laba bila terus membesar. Yang perlu dipantau selanjutnya adalah sesi public expose itu sendiri pada Kamis, 17 Desember 2026 pukul 10.00 WIB, saat manajemen biasanya menjelaskan proyeksi kinerja penuh tahun 2026 serta kelanjutan proyek Sebuku dan kontrak Bukit Asam yang baru mulai beroperasi pada 2027.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Public Expose tahunan DEWA pukul 10.00-11.00 WIB via Zoom"
+   }
+  ]
+ },
+ {
   "slug": "icp-november-turun-ke-us-95-11-per-barel",
   "category": "Energi",
   "title": "ICP November [Turun] ke US$95,11 per Barel",
@@ -31,6 +65,34 @@ var ARTICLES = [
   "imageV": "mxnettr6"
  },
  {
+  "slug": "okas-direksi-tambah-1-juta-saham-hak-suara-ke-0-211",
+  "category": "Aksi Korporasi",
+  "title": "OKAS: Direksi [Tambah] 1 Juta Saham, Hak Suara ke 0,211%",
+  "deck": "Direksi OKAS, Gian Putra Wirjawan, membeli 1 juta saham tambahan pada 11-14 Desember 2026, menaikkan kepemilikannya ke 5 juta lembar dan hak suara ke 0,211%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T21:30:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3323-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OKAS",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "laporan kepemilikan",
+   "direksi"
+  ],
+  "body": [
+   "Direksi Ancora Indonesia Resources Tbk (OKAS), Gian Putra Wirjawan, melaporkan penambahan kepemilikan saham perusahaan melalui empat transaksi pembelian tidak langsung yang berlangsung pada 11 dan 14 Desember 2026. Berdasarkan laporan kepemilikan yang disampaikan ke Otoritas Jasa Keuangan pada 14 Desember 2026, jumlah sahamnya naik dari 4.000.000 lembar menjadi 5.000.000 lembar, bertambah 1.000.000 lembar. Seluruh transaksi tercatat dengan tujuan investasi.",
+   "Rinciannya, pembelian tidak langsung sebesar 123.900 saham terjadi pada 11 Desember 2026 di harga Rp113 per saham, disusul 226.100 saham pada hari yang sama di harga Rp119 per saham. Pada 14 Desember 2026, transaksi berlanjut dengan 231.900 saham di harga Rp119 dan 418.100 saham di harga Rp122 per saham. Dengan penambahan ini, hak suara Gian Putra Wirjawan di Ancora Indonesia Resources naik dari 0,169% menjadi 0,211%.",
+   "Penambahan ini melanjutkan pola yang sudah terlihat dalam laporan keterbukaan OKAS pada 11 Desember 2026, saat direksi yang sama tercatat menambah 600.000 saham dengan hak suara naik ke 0,11%. Dalam beberapa hari terakhir, kepemilikannya terus bertambah secara bertahap melalui serangkaian pembelian kecil."
+  ],
+  "fotoAdegan": "Wide shot of a quiet stock exchange building hallway in Jakarta, blurred ticker screens far in the background, soft morning light",
+  "takeaway": "Laporan ini netral bagi fundamental Ancora Indonesia Resources karena kenaikan hak suara Gian Putra Wirjawan hanya bergerak dari 0,169% ke 0,211%, porsi yang masih sangat kecil dari total saham beredar perusahaan sehingga tidak mengubah peta kendali. Yang tersentuh di sini adalah hak suara, yaitu porsi suara seseorang dalam keputusan RUPS, dan pelaku pasar memperhatikannya karena penambahan saham oleh orang dalam kadang dibaca sebagai bentuk keyakinan terhadap prospek perusahaan, meski besarannya di sini belum signifikan secara korporat. Yang perlu dipantau berikutnya adalah apakah pola pembelian beruntun ini terus berlanjut, mengingat laporan sebelumnya pada 11 Desember 2026 oleh direksi yang sama juga mencatat penambahan saham, dan dua dari empat transaksi pada laporan ini pun terjadi pada tanggal yang sama, 14 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027",
   "category": "Makroekonomi",
   "title": "DEN Ingatkan [Tiga] Tekanan Ancam Ekonomi RI pada 2027",
@@ -56,6 +118,33 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang disampaikan Mari Elka Pangestu di forum SW60+ ini masih berupa peringatan dini soal tiga risiko besar untuk 2027, bukan keputusan atau angka kebijakan yang sudah final. Pihak yang berpotensi terkena dampak beragam: sektor yang bergantung pada impor energi akan merasakan tekanan jika harga minyak dunia terus tinggi karena konflik Iran, pelaku usaha yang mengandalkan ekspor-impor akan terpengaruh bila proteksionisme dan tarif AS makin mengetat, dan sektor pertanian berisiko paling langsung terkena dampak El Nino. Arah yang bisa dibaca dari pernyataan ini adalah bahwa pemerintah tengah bersiap menghadapi tahun yang lebih berat, bukan tahun normal, tapi berita ini belum menyebutkan langkah antisipasi konkret apa yang akan diambil DEN atau pemerintah. Yang perlu ditunggu untuk memastikan arah sebenarnya adalah asumsi makro dalam APBN 2027, terutama asumsi harga minyak dan proyeksi dampak iklim, serta kebijakan turunan yang dijanjikan menyusul peringatan ini.",
   "imageV": "mxnetu7w"
+ },
+ {
+  "slug": "tpia-proyek-ca-edc-capai-90-operasi-komersial-ditarget-2027",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Proyek CA-EDC Capai 90%, [Operasi] Komersial Ditarget 2027",
+  "deck": "Menteri Perindustrian meninjau proyek CA-EDC Chandra Asri Group di Cilegon yang telah rampung 90% per Desember 2026, dengan nilai investasi lebih dari US$800 juta dan target operasi komersial 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T20:39:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TPIA_E019_40a3306e-55cc-4516-ae7d-1faaa955a2f0-20261214203948.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TPIA",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "CA-EDC",
+   "hilirisasi"
+  ],
+  "body": [
+   "Menteri Perindustrian Muhammad Sarmuji mengunjungi fasilitas Chlor-Alkali dan Ethylene Dichloride (CA-EDC) milik PT Chandra Asri Alkali (CAA), anak usaha PT Chandra Asri Pacific Tbk (TPIA), di Cilegon, Banten, pada 14 Desember 2026. Proyek berstatus Proyek Strategis Nasional (PSN) ini sudah mencapai sekitar 90 persen penyelesaian konstruksi per Desember 2026, dengan nilai investasi lebih dari US$800 juta atau sekitar Rp15 triliun. Perusahaan menargetkan fasilitas ini mulai beroperasi secara komersial pada 2027, dengan dukungan kemitraan investasi dari Danantara Indonesia dan Indonesia Investment Authority (INA).",
+   "Setelah beroperasi, fasilitas ini dirancang berkapasitas 400.000 ton soda kaustik padat dan 500.000 ton Ethylene Dichloride (EDC) per tahun. Soda kaustik akan dipakai untuk pengolahan nikel dan alumina, pengolahan air, industri pulp dan kertas, sabun, serta deterjen, sementara EDC menjadi bahan baku utama produksi Polyvinyl Chloride (PVC) yang berpeluang diekspor. Direktur Legal dan Hubungan Eksternal Chandra Asri Group, Edi Riva'i, menyebut proyek ini bisa menghemat devisa lewat substitusi impor soda kaustik senilai US$293 juta per tahun atau menghasilkan devisa dari ekspor EDC senilai US$300 juta per tahun, dengan taksiran dampak ekonomi sekitar Rp10 triliun per tahun dari substitusi impor soda kaustik saja.",
+   "Dari sisi tenaga kerja dan rantai pasok, proyek ini telah melibatkan sekitar 3.000 pekerja konstruksi dan diperkirakan membuka sekitar 250 lapangan kerja saat beroperasi nanti, dengan prioritas bagi lulusan Politeknik Industri Petrokimia Banten (PIPB) di bawah Kementerian Perindustrian. Nilai kerja sama proyek dengan pelaku usaha mikro, kecil, dan menengah (UMKM) tercatat sekitar Rp132,6 miliar."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting large steel pipelines at a petrochemical plant under construction, industrial towers in overcast daylight",
+  "takeaway": "Laporan ini condong positif: proyek CA-EDC senilai lebih dari US$800 juta berjalan sesuai rencana, sudah rampung 90 persen per Desember 2026, dan tetap ditargetkan beroperasi komersial pada 2027 tanpa sinyal penundaan atau pembengkakan biaya yang sering membayangi proyek sebesar ini. Yang disentuh di sini bukan angka laporan keuangan TPIA saat ini, melainkan proyeksi kapasitas produksi dan devisa, karena begitu beroperasi, pabrik ini berpotensi menambah pendapatan dari penjualan EDC dan menekan beban impor bahan baku lewat substitusi soda kaustik, yang baru akan terlihat di laporan laba rugi dan arus kas perusahaan setelah fasilitas benar-benar beroperasi. Dokumen ini juga tidak merinci struktur pendanaan proyek, sehingga belum bisa dipastikan berapa porsi yang berasal dari utang perusahaan yang nantinya memengaruhi beban bunga TPIA. Yang perlu dipantau berikutnya adalah penyelesaian sisa 10 persen konstruksi dan apakah target mulai beroperasi komersial pada 2027 itu benar-benar tercapai sesuai jadwal.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers: Menteri Perindustrian Tinjau Proyek CA-EDC Chandra Asri Group, Perkuat Hilirisasi dan Kemandirian Industri Kimia Nasional"
  },
  {
   "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
@@ -399,6 +488,40 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-15",
     "acara": "Obligasi MDKA04BCN4 jatuh tempo dan berhenti tercatat di BEI"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-soss-22-desember-rugi-bersih-2025-rp25-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SOSS 22 Desember: [Rugi] Bersih 2025 Rp25 Miliar",
+  "deck": "Materi Public Expose ALSOK Indonesia (SOSS) ungkap pendapatan naik 8,9% tapi laba bersih berbalik rugi Rp25 miliar; acara digelar 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T17:17:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SOSS_E003_cadb1418-7ee7-4981-a3fa-1da68487000a-20261214171736.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SOSS",
+  "tags": [
+   "SOSS",
+   "Public Expose",
+   "Laporan Keuangan",
+   "ALSOK Indonesia"
+  ],
+  "body": [
+   "PT ALSOK Indonesia Services Tbk (SOSS), lewat surat bernomor S.052/XII/2026/CORPSEC tertanggal 14 Desember 2026 yang ditandatangani Presiden Direktur Yoshinobu Nagao, menyerahkan ke Bursa Efek Indonesia materi Paparan Publik Tahunan untuk tahun buku 2025. Paparan ini akan disampaikan secara daring lewat Microsoft Teams pada Selasa, 22 Desember 2026 pukul 14.30 WIB, menindaklanjuti surat rencana penyelenggaraan yang sudah disampaikan Perseroan pada 8 Desember 2026.",
+   "Materi tersebut memuat laporan keuangan auditan Perseroan untuk tahun buku 2025 atau periode 1 Januari sampai 31 Desember 2025. Pendapatan bersih naik 8,9 persen menjadi Rp2,04 triliun dari Rp1,87 triliun pada 2024, kenaikan sekitar Rp166,1 miliar yang menurut Perseroan berasal dari klien dan proyek baru. Namun laba bersih justru berbalik menjadi rugi Rp24,97 miliar, dari sebelumnya untung Rp12,26 miliar pada 2024, penurunan sekitar Rp37,23 miliar atau 304 persen, yang menurut dokumen dipicu oleh revisi metode perhitungan akrual pesangon karyawan. Dari sisi neraca, total aset naik tipis 2,9 persen menjadi Rp467,28 miliar, sementara total liabilitas melonjak 25,6 persen menjadi Rp194,26 miliar dan ekuitas turun 8,8 persen menjadi Rp273,02 miliar dari sebelumnya Rp299,33 miliar.",
+   "Materi presentasi juga merunut aksi korporasi yang menyertai perubahan nama Perseroan dari PT Shield On Service Tbk. RUPSLB pada 22 Desember 2025 menyetujui rencana penggabungan usaha dengan PT ALSOK BASS Indonesia Security Services, yang baru efektif berlaku pada 1 April 2026. Selanjutnya, RUPSLB 22 Mei 2026 menyetujui penggunaan nama baru menjadi PT ALSOK Indonesia Services Tbk sekaligus perubahan susunan Direksi dan Dewan Komisaris. Perseroan kini dipimpin Presiden Direktur Yoshinobu Nagao bersama tiga direktur lain, diawasi lima komisaris termasuk dua komisaris independen, dengan lebih dari 20.000 pekerja yang tersebar di kantor pusat Jakarta dan 14 kantor cabang di seluruh Indonesia."
+  ],
+  "fotoAdegan": "Uniformed security guards checking an access gate at a corporate office building lobby in Jakarta, daylight filtering through glass doors.",
+  "takeaway": "Laporan ini condong negatif bagi emiten karena di balik kenaikan pendapatan 8,9 persen, laba bersih justru berbalik jadi rugi Rp24,97 miliar dari untung Rp12,26 miliar setahun sebelumnya, dan ekuitas Perseroan ikut tergerus 8,8 persen menjadi Rp273,02 miliar. Yang tersentuh di sini adalah laba bersih, yakni selisih pendapatan dikurangi semua beban yang jadi ukuran paling dasar untung atau ruginya bisnis, serta ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang yang berfungsi sebagai bantalan kalau rugi berlanjut. Liabilitas atau total utang Perseroan juga naik jauh lebih cepat, 25,6 persen, dibanding kenaikan aset yang cuma 2,9 persen, tanda beban kewajiban membesar lebih dulu ketimbang hartanya. Perseroan sendiri mengaitkan kerugian ini dengan perubahan metode pencatatan akrual pesangon karyawan, bukan kas yang benar-benar keluar, sehingga perlu dilihat apakah ini koreksi akuntansi satu kali atau cermin dari beban operasional yang memang membengkak. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam sesi Public Expose pada 22 Desember 2026, termasuk tanya jawab investor soal dampak lanjutan penggabungan usaha dengan ALSOK BASS terhadap kinerja 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public Expose tahunan daring via Microsoft Teams pukul 14.30 WIB"
    }
   ]
  },
@@ -8270,8 +8393,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bren-9m26-laba-bersih-naik-21-8-jadi-us-161-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BREN: 9M26 [Laba Bersih] Naik 21,8% jadi US$161 Juta",
-  "deck": "BREN memaparkan kinerja 9M2026 dalam Public Expose Tahunan: pendapatan naik 9,5% menjadi US$501 juta dan laba bersih naik 21,8% menjadi US$161 juta.",
+  "title": "Public Expose BREN: [Wayang Windu Unit 3] Resmi Beroperasi Komersial",
+  "deck": "Dalam Public Expose Tahunan 11 Desember 2026, BREN mengabarkan PLTP Wayang Windu Unit 3 (30 MW) resmi beroperasi komersial, sementara Salak Unit 7 ditargetkan diuji sebelum akhir tahun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T19:49:49",
@@ -8285,15 +8408,25 @@ var ARTICLES = [
    "Energi Terbarukan"
   ],
   "body": [
-   "PT Barito Renewables Energy Tbk (BREN) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 8 Desember 2026, memaparkan kinerja sembilan bulan pertama tahun ini. Pendapatan perusahaan pada periode Januari sampai September 2026 naik 9,5 persen dibanding periode yang sama tahun lalu, dari US$457 juta menjadi US$501 juta. EBITDA, yaitu laba sebelum bunga, pajak, depresiasi, dan amortisasi, tumbuh 10,9 persen menjadi US$442 juta dengan marjin 88,2 persen. Laba bersih melonjak 21,8 persen menjadi US$161 juta, dengan marjin laba bersih naik dari 28,8 persen menjadi 32,1 persen, didorong produksi listrik yang lebih tinggi, efisiensi operasional, dan biaya keuangan yang turun 3,2 persen.",
-   "Dari sisi operasional, produksi bersih listrik dan uap panas bumi serta angin BREN naik 6,1 persen menjadi 5.657 gigawatt-jam pada sembilan bulan pertama 2026, dari 5.330 gigawatt-jam pada periode yang sama tahun lalu. Produksi listrik panas bumi naik dari 3.812 menjadi 4.038 gigawatt-jam, sementara produksi listrik tenaga angin melonjak dari 139 menjadi 206 gigawatt-jam, dengan tingkat keterpakaian turbin angin naik dari 27 persen menjadi 40 persen. Kapasitas terpasang perusahaan bertambah 2,5 persen menjadi 1.014 megawatt. Dua proyek retrofit rampung sepanjang 2026: Wayang Windu Unit 1 dan 2 menambah 21,5 megawatt, melampaui target awal 18,4 megawatt, sementara Darajat Unit 3 yang selesai Oktober 2026 menambah 8,55 megawatt dan mengangkat kapasitas unit tersebut dari 122 menjadi 130,55 megawatt.",
-   "BREN juga memaparkan dua proyek konstruksi yang menuju penyelesaian pada kuartal keempat 2026, yaitu Wayang Windu Unit 3 berkapasitas 30 megawatt yang sudah 90 persen rampung dan Salak Unit 7 berkapasitas 40 megawatt yang sudah 97 persen rampung. Jika keduanya selesai sesuai target, kapasitas panas bumi perusahaan akan mendekati 1 gigawatt pada akhir tahun ini, bagian dari rencana jangka panjang menuju 2.300 megawatt pada 2032. Dari sisi struktur keuangan, rasio utang bersih terhadap ekuitas, yang menunjukkan seberapa besar beban utang dibandingkan modal sendiri perusahaan, turun menjadi 1,60 kali pada September 2026 dari 1,87 kali di akhir 2025."
+   "PT Barito Renewables Energy Tbk (BREN) melaporkan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 14 Desember 2026, menyusul acara yang digelar secara elektronik pada 11 Desember 2026 pukul 14.00 sampai 14.45 WIB dan dihadiri 41 peserta dari luar manajemen dan karyawan perusahaan. Dalam sesi tanya jawab, Direksi mengungkapkan bahwa PLTP Wayang Windu Unit 3 berkapasitas 30 megawatt telah resmi beroperasi secara komersial, lebih cepat dari status proyek yang sebelumnya dilaporkan baru rampung 90 persen. Adapun Salak Unit 7, yang progres konstruksinya sudah mencapai 97 persen, ditargetkan menjalani pengujian sebelum akhir 2026, meski manajemen mengakui jadwal itu bisa mundur ke awal 2027. Setelah kedua proyek ini tuntas, total kapasitas terpasang panas bumi BREN diperkirakan naik ke atas 1.000 megawatt.",
+   "BREN juga membuka rencana belanja modal 2027 senilai US$150 juta, yang akan dipakai untuk pengembangan aset baru (greenfield) dan pengeboran sumur panas bumi. Perusahaan tengah melakukan studi kelayakan di wilayah kerja panas bumi Hamiding dan Sekincau, dengan potensi kapasitas gabungan sekitar 1.200 sampai 1.500 megawatt, termasuk menjajaki pasokan listrik untuk kebutuhan industri seperti pusat data, dan menargetkan studi itu rampung pada semester pertama 2027. Perusahaan juga masih membidik proyek PLTB Sidrap 2 dengan potensi kapasitas 80 sampai 100 megawatt, dengan proses tender yang diharapkan berjalan pada semester pertama 2027, dan menyebut rencana ini tidak terganggu oleh kontrak jual beli listrik PLN dengan Vena Energy untuk 130 megawatt PLTB lain di Sulawesi Selatan.",
+   "Soal kepatuhan terhadap ketentuan free float, yakni porsi saham yang wajib beredar bebas di publik, manajemen BREN menyatakan masih mengkaji sejumlah alternatif bersama pemegang saham pengendali dan akan mengumumkan strategi resminya sesuai aturan yang berlaku begitu ditetapkan.",
+   "Kinerja keuangan sembilan bulan pertama 2026 yang dipaparkan pada awal Desember tetap menjadi latar belakang penting: pendapatan BREN naik 9,5 persen menjadi US$501 juta, laba bersih melonjak 21,8 persen menjadi US$161 juta, EBITDA tumbuh 10,9 persen, dan rasio utang bersih terhadap ekuitas turun menjadi 1,60 kali dari 1,87 kali pada akhir 2025."
   ],
   "fotoAdegan": "White steam rising from geothermal power plant cooling towers in a misty highland valley, early morning light",
-  "takeaway": "Laporan ini condong positif bagi BREN, karena hampir semua indikator utama, pendapatan, EBITDA, dan laba bersih, tumbuh dua digit dibanding tahun lalu sementara beban utang justru menyusut. Yang perlu dicermati investor adalah rasio utang bersih terhadap ekuitas yang terus menurun sejak 2022, menandakan BREN semakin tidak bergantung pada utang untuk membiayai asetnya, serta marjin laba bersih yang naik ke 32,1 persen, tanda efisiensi operasional yang membaik. Yang patut dipantau selanjutnya adalah penyelesaian dua proyek pembangkit, Wayang Windu Unit 3 dan Salak Unit 7, yang menurut materi ini ditargetkan rampung pada kuartal keempat 2026 dan akan menentukan apakah BREN benar-benar mencapai target mendekati 1 gigawatt kapasitas panas bumi tahun ini.",
+  "takeaway": "Laporan hasil public expose ini condong positif bagi BREN, karena mengonfirmasi bahwa PLTP Wayang Windu Unit 3 sudah resmi beroperasi secara komersial, lebih cepat dari progres 90 persen yang dilaporkan sebelumnya, sekaligus memperjelas rencana belanja modal dan ekspansi kapasitas ke depan. Yang tersentuh adalah kapasitas terpasang perusahaan, yang akan naik ke atas 1.000 megawatt begitu Salak Unit 7 rampung, serta arus kas investasi lewat anggaran belanja modal US$150 juta untuk 2027 yang dipakai membiayai proyek baru dan pengeboran sumur panas bumi. Satu isu yang masih menggantung dan berpotensi memengaruhi likuiditas perdagangan saham BREN adalah kepatuhan terhadap ketentuan free float, yaitu porsi saham yang beredar bebas di publik, yang menurut manajemen masih dikaji strateginya bersama pemegang saham pengendali. Yang perlu dipantau selanjutnya adalah pengujian Salak Unit 7 yang ditargetkan rampung sebelum akhir 2026 namun berisiko mundur ke awal 2027, pengumuman strategi pemenuhan free float, serta hasil studi kelayakan di Hamiding dan Sekincau yang ditargetkan selesai semester pertama 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-14T17:35:33",
+    "ringkas": "Hasil public expose BREN ungkap PLTP Wayang Windu Unit 3 sudah beroperasi komersial dan capex 2027 dianggarkan US$150 juta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BREN_E003_e4f0bbda-0ae8-4e26-a395-6028deeaca1b-20261214173535.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-14T17:35:33"
  },
  {
   "slug": "hipmi-garap-6-000-hektare-lahan-pangan-dan-bioetanol",
@@ -9976,8 +10109,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
-  "deck": "Krakatau Steel memaparkan materi Public Expose Tahunan 2026 pada 10 Desember di Jakarta, laba Tw-III 2026 melonjak 246% jadi US$83,1 juta.",
+  "title": "Public Expose KRAS 11 Des: [Target] Produksi HSM 75 Ribu Ton/Bulan",
+  "deck": "Krakatau Steel melaporkan hasil Public Expose Tahunan yang digelar 11 Desember 2026 via Zoom, dihadiri 82 peserta, mengungkap target produksi HSM dan CRM untuk 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T22:37:58",
@@ -9986,17 +10119,17 @@ var ARTICLES = [
   "emiten": "KRAS",
   "tags": [
    "KRAS",
-   "Krakatau Steel",
    "Public Expose",
-   "kinerja keuangan"
+   "Krakatau Steel",
+   "Produksi Baja"
   ],
   "body": [
-   "Krakatau Steel (Persero) Tbk menyampaikan materi Public Expose Tahunan 2026 yang akan digelar di Jakarta pada 10 Desember 2026, merujuk pada rencana yang sebelumnya diumumkan melalui surat tertanggal 26 November 2026. Materi tersebut memuat kinerja Triwulan III 2026: pendapatan usaha mencapai US$919,8 juta, naik 30% dibanding periode sama tahun 2025, dengan volume penjualan baja 877,7 ribu ton atau naik 18%. Laba bruto tercatat US$96,7 juta, melonjak 82%, sementara laba periode berjalan mencapai US$83,1 juta, naik 246% dibanding Triwulan III 2025.",
-   "Dari sisi pasar, perseroan mengekspor produk hot rolled coil (HRC) ke Australia, Belgia, Malaysia, Spanyol, Inggris, dan Selandia Baru. Materi juga menyoroti tiga program utama tahun 2026: dukungan modal kerja dari Danantara untuk pembelian bahan baku langsung pabrik HSM, inisiatif non-operasional berupa pemotongan beban utang (haircut) untuk menekan beban keuangan, serta program penataan anak usaha yang difokuskan pada bisnis inti, sinergi, dan tata kelola.",
-   "Sejumlah proyek strategis KSG 2026 juga dipaparkan, mencakup hilirisasi bijih besi menjadi carbon steel slab berkapasitas 2 juta ton per tahun, suplai pipa baja untuk Proyek Strategis Nasional Dumai-Sei Mangkei, pengembangan terminal penerimaan LNG di Cilegon, penyelesaian proyek EPC Coal Handling Facility di Banko, kerja sama jangka panjang (LTSA) pemasok HRC dan HRS dengan Australian Steel Traders Pty Ltd, serta proyek tiang SPKLU berdaya 30 kW dan 20 kW untuk infrastruktur pengisian kendaraan listrik."
+   "Krakatau Steel (Persero) Tbk menyampaikan laporan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia. Acara yang semula dijadwalkan 10 Desember ternyata digelar Kamis, 11 Desember 2026 pukul 14.00-15.00 WIB melalui video conference Zoom, dihadiri 82 peserta di luar manajemen dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengungkap target produksi 2027: lini Hot Strip Mill (HSM) ditargetkan stabil di minimal 75 ribu ton per bulan, sementara lini Cold Rolling Mill (CRM) menargetkan produksi soft product sekitar 28 ribu ton per bulan mulai April 2027 setelah revitalisasi fasilitas.",
+   "Manajemen juga menjelaskan bahwa lonjakan laba Triwulan III 2026 terutama didorong oleh inisiatif pengelolaan keuangan dan optimalisasi portofolio non-operasional, bukan semata dari kinerja usaha inti, dan berjanji memperkuat kontribusi dari operasional utama ke depan. Soal penataan anak usaha (streamlining), manajemen menyebut tujuannya membangun struktur bisnis Krakatau Steel Group yang lebih efektif dan berorientasi nilai, dengan setiap opsi masih dikaji berdasarkan kinerja dan tata kelola, tanpa merinci jadwal atau anak usaha yang dimaksud. Perseroan juga membuka peluang kemitraan dengan investor domestik maupun asing untuk pengembangan bisnis hulu-hilir baja, produk bernilai tambah, serta kawasan industri dan energi.",
+   "Fakta kinerja Triwulan III 2026 yang sebelumnya diumumkan tetap berlaku: pendapatan usaha US$919,8 juta (naik 30%), volume penjualan baja 877,7 ribu ton (naik 18%), laba bruto US$96,7 juta (naik 82%), dan laba periode berjalan US$83,1 juta (naik 246%) dibanding Triwulan III 2025. Perseroan juga masih menjalankan dukungan modal kerja dari Danantara untuk bahan baku pabrik HSM, program pemotongan beban utang (haircut), serta sejumlah proyek strategis seperti hilirisasi bijih besi menjadi carbon steel slab dan pipa baja untuk proyek Dumai-Sei Mangkei."
   ],
   "fotoAdegan": "Workers in hard hats inspecting large coils of hot rolled steel on a factory production line, sparks and industrial haze in the background",
-  "takeaway": "Materi ini condong positif bagi Krakatau Steel karena seluruh indikator kinerja Triwulan III 2026 tumbuh signifikan, dengan laba periode berjalan melonjak 246% menjadi US$83,1 juta dan laba bruto naik 82%. Pos yang paling tersentuh adalah beban bunga, yaitu biaya yang dibayar perusahaan atas utang yang dipinjam, karena perseroan sedang menjalankan program pemotongan utang (haircut) untuk menekan beban keuangan, dan laba per saham, ukuran besar bagian laba yang menjadi hak tiap pemegang saham, yang berpotensi ikut naik seiring lonjakan laba bersih selama jumlah saham beredar tidak bertambah. Dukungan modal kerja dari Danantara untuk pembelian bahan baku pabrik HSM juga berarti perseroan punya ruang kas yang lebih longgar untuk operasional. Yang perlu dipantau adalah paparan lengkap dalam acara Public Expose Tahunan di Jakarta pada 10 Desember 2026, terutama sesi tanya jawab yang bisa mengungkap sejauh mana progres program haircut utang dan penataan anak usaha yang disebut dalam materi ini.",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi Krakatau Steel karena manajemen memberi target produksi 2027 yang konkret sekaligus mengakui secara terbuka bahwa lonjakan laba Triwulan III lebih banyak berasal dari pengelolaan utang ketimbang kinerja usaha inti, sebuah pengakuan yang justru menambah kredibilitas angka yang sebelumnya dipublikasikan. Pos yang tersentuh adalah beban bunga, yaitu biaya yang dibayar perseroan atas utang yang dipinjam, karena jawaban manajemen menegaskan perbaikan laba terkait erat dengan program pemotongan utang, serta volume produksi yang akan memengaruhi pendapatan jika target utilisasi pabrik tercapai. Soal penataan anak usaha, manajemen baru menjelaskan tujuan besarnya tanpa kepastian skema, sehingga belum bisa dinilai dampaknya terhadap neraca perseroan. Yang perlu dipantau berikutnya adalah realisasi target produksi Cold Rolling Mill sekitar 28 ribu ton per bulan yang dijadwalkan mulai April 2027, serta perkembangan konkret dari rencana penataan anak usaha dan kemitraan investor yang disebut masih dalam tahap kajian.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10005,7 +10138,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Public Expose Tahunan 2026 di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-14T20:05:44",
+    "ringkas": "Hasil Public Expose KRAS 11 Desember ungkap target produksi HSM 75 ribu ton dan CRM 28 ribu ton per bulan mulai 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_KRAS_E003_b1f4587b-a99d-4445-8be9-564991e90f63-20261214200546.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-14T20:05:44"
  },
  {
   "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
@@ -57474,8 +57616,8 @@ var ARTICLES = [
  {
   "slug": "pack-panggil-rupslb-rencanakan-ubah-bisnis-dan-akuisisi-nikel",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PACK 16 Desember: [Ditunda], OJK Minta Klarifikasi Tambahan",
-  "deck": "RUPSLB dan RUPS Independen PACK ditunda lagi dari 11 ke 16 Desember 2026 setelah OJK minta klarifikasi tambahan atas rencana bisnis, rights issue, dan transaksi afiliasi.",
+  "title": "RUPSLB PACK 16 Desember: [Keterbukaan Tambahan] Terbit, Rapat Jalan",
+  "deck": "PACK menerbitkan keterbukaan informasi tambahan yang diminta OJK, memastikan RUPSLB dan RUPS Independen tetap digelar 16 Desember 2026 dengan rincian agenda, pengendali, dan data keuangan terbaru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T16:02:56",
@@ -57485,17 +57627,17 @@ var ARTICLES = [
   "tags": [
    "PACK",
    "RUPSLB",
-   "transaksi afiliasi",
-   "rights issue"
+   "PMHMETD",
+   "Transaksi Afiliasi"
   ],
   "body": [
-   "Direksi PT Abadi Nusantara Hijau Investama Tbk (PACK) kembali menunda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen, kali ini dari rencana 11 Desember 2026 menjadi Rabu, 16 Desember 2026, pukul 10.00 WIB, di tempat yang sama, Ruang Kulintang, Ascott Sudirman Jakarta. Perseroan menyebut penundaan ini terjadi karena Otoritas Jasa Keuangan (OJK) meminta tambahan informasi dan klarifikasi atas empat hal sekaligus: rencana perubahan kegiatan usaha, transaksi material akuisisi saham PT Bukit Makmur Istindo Nikeltama, rencana penambahan modal lewat Hak Memesan Efek Terlebih Dahulu (HMETD, penjualan saham baru yang ditawarkan dulu ke pemegang saham lama), serta transaksi material dengan pihak afiliasi Perseroan.",
-   "Ini adalah penundaan kedua. RUPSLB yang semula dijadwalkan 30 November 2026 lebih dulu ditunda ke 11 Desember 2026 lewat pengumuman 4 Desember 2026, sebelum kini ditunda lagi ke 16 Desember 2026. Mata acara rapat tidak berubah sejak panggilan pertama tanggal 6 November 2026, yaitu persetujuan perubahan kegiatan usaha Perseroan, akuisisi saham PT Bukit Makmur Istindo Nikeltama, dan rencana penerbitan saham baru lewat PMHMETD, sementara RUPS Independen secara khusus meminta persetujuan pemegang saham independen untuk pembelian saham Denway Development Limited.",
-   "Perseroan menegaskan pemegang saham yang berhak mengikuti rapat tetap mengacu pada Daftar Pemegang Saham per 5 November 2026, sesuai pemanggilan rapat 6 November 2026. Surat pernyataan independensi, surat kuasa, dan suara yang sudah disampaikan lewat sistem elektronik eASY.KSEI untuk jadwal rapat sebelumnya tetap berlaku untuk rapat 16 Desember 2026, dan Perseroan tidak akan mengirim panggilan ulang karena penundaan jenis ini dikecualikan dari ketentuan pemanggilan baru berdasarkan Pasal 19 ayat 3 POJK No. 15/POJK.04/2020.",
-   "Dokumen ini tetap belum mengungkap nilai transaksi akuisisi PT Bukit Makmur Istindo Nikeltama, nilai pembelian saham Denway Development Limited, maupun jumlah dan harga saham baru yang bakal diterbitkan lewat PMHMETD. Yang baru terkonfirmasi adalah penyebutan resmi bahwa transaksi dengan Denway Development Limited termasuk kategori transaksi material dengan pihak afiliasi, bukan sekadar membutuhkan persetujuan independen seperti disebut pada keterbukaan sebelumnya."
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menerbitkan keterbukaan informasi tambahan pada 14 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan RUPS Independen yang dijadwalkan 16 Desember 2026. Dokumen ini disebut sebagai jawaban atas permintaan klarifikasi Otoritas Jasa Keuangan (OJK) yang sebelumnya membuat rapat ini ditunda dua kali, dan memastikan rapat tetap berjalan sesuai jadwal baru tanpa penundaan ketiga.",
+   "Dokumen ini merinci empat agenda yang akan dimintakan persetujuan pemegang saham sekaligus: penambahan kegiatan usaha berupa Perdagangan Besar Bijih dan Konsentrat Logam serta Aktivitas Konsultasi Manajemen dan Bisnis Lainnya, akuisisi saham PT Bukit Makmur Istindo Nikeltama, penambahan modal lewat Hak Memesan Efek Terlebih Dahulu kedua (PMHMETD II), dan pembelian saham Denway Development Limited yang berstatus transaksi dengan pihak afiliasi. Kantor Jasa Penilai Publik Kusnanto & Rekan ditunjuk sebagai penilai independen untuk studi kelayakan atas perubahan usaha itu serta pendapat kewajaran atas dua transaksi saham tersebut. Pemegang saham pengendali akhir Perseroan diungkap sebagai Deng Weiming, yang mengendalikan lewat PT Eco Energi Perkasa (38,54 persen saham). Pemegang saham lain adalah H Samsudin Andi Arsyad (20,03 persen), Komisaris Utama Magdalena Veronika (0,14 persen), dan publik (41,30 persen).",
+   "Laporan keuangan per 31 Agustus 2026 yang disertakan dalam dokumen ini menunjukkan kas di bank Perseroan naik menjadi Rp807,27 miliar, dari Rp65,36 miliar pada akhir 2025. Investasi pada entitas asosiasi juga melonjak menjadi Rp4,498 triliun dari Rp2,860 triliun pada periode yang sama. Dokumen ini juga mengungkap bahwa dari total 32.586.939.356 lembar obligasi wajib konversi (surat utang yang wajib diubah jadi saham) yang diterbitkan efektif akhir 2025, sisa yang belum dikonversi tinggal 44.187.873 lembar per 12 November 2026, sehingga total saham yang sudah beredar saat ini adalah 34.140.150.471 lembar.",
+   "Rapat ini sebelumnya sempat dijadwalkan 30 November 2026, lalu ditunda ke 11 Desember 2026 lewat pengumuman 4 Desember 2026, sebelum ditunda lagi ke 16 Desember 2026 karena OJK meminta klarifikasi tambahan atas rencana perubahan usaha, akuisisi, rights issue, dan transaksi afiliasi. Mata acara rapat tidak berubah sejak panggilan pertama 6 November 2026, dan pemegang saham yang berhak hadir tetap mengacu pada Daftar Pemegang Saham per 5 November 2026 tanpa panggilan ulang."
   ],
   "fotoAdegan": "Workers at a nickel ore stockyard guiding excavators loading red lateritic soil onto trucks, overcast tropical sky",
-  "takeaway": "Penilaian kami netral: penundaan ini adalah bagian dari proses pengawasan OJK, bukan temuan baru yang merugikan Perseroan secara langsung, tapi layak dicermati karena ini penundaan kedua dan OJK secara eksplisit meminta klarifikasi atas transaksi dengan pihak afiliasi, kategori yang lazim diperiksa lebih ketat karena potensi konflik kepentingan. Pos yang tersentuh tetap sama seperti sebelumnya, yaitu jumlah saham beredar lewat PMHMETD, penjualan saham baru ke pemegang saham lama yang bisa mendilusi laba per saham karena keuntungan yang sama harus dibagi ke lebih banyak lembar saham, ditambah risiko kewajaran harga pada transaksi afiliasi yang kini dikonfirmasi statusnya. Yang perlu dipantau adalah RUPSLB dan RUPS Independen pada 16 Desember 2026, serta Keterbukaan Informasi tambahan yang wajib diterbitkan Perseroan untuk menjawab permintaan OJK sebelum rapat itu digelar.",
+  "takeaway": "Penilaian kami netral: dokumen ini secara prosedural positif karena menjawab permintaan OJK dan akhirnya memastikan RUPSLB berjalan 16 Desember tanpa penundaan ketiga, tapi substansi transaksinya tidak berubah dan tetap membawa risiko pengenceran bagi pemegang saham lama. Pos yang tersentuh adalah jumlah saham beredar lewat PMHMETD II, yang akan menambah lembar saham baru sehingga laba per saham bisa terdilusi karena keuntungan yang sama harus dibagi ke lebih banyak pemegang saham, serta ekuitas dan kas yang menurut neraca per Agustus 2026 sudah melonjak signifikan, mengindikasikan skala akuisisi yang sedang berjalan. Yang perlu dipantau berikutnya adalah hasil RUPSLB dan RUPS Independen pada 16 Desember 2026 yang akan memutuskan keempat agenda sekaligus, serta proses perizinan usaha pertambangan yang menurut dokumen ini baru bisa diajukan setelah persetujuan RUPS dan diperkirakan memakan waktu tiga sampai empat bulan.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -57503,9 +57645,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB PACK ditunda lagi ke 16 Desember 2026 setelah OJK minta klarifikasi atas rencana bisnis, rights issue, dan transaksi afiliasi.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PACK_E019_ad87724d-889c-4b66-8197-9fb88cf2846c-20261210200803.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Penundaan dan Penjadwalan Kembali Rapat Umum Pemegang Saham Luar Biasa PT Abadi Nusantara Hijau Investama Tbk"
+   },
+   {
+    "tanggal": "2026-12-14T21:55:52",
+    "ringkas": "PACK terbitkan keterbukaan tambahan yang diminta OJK, memastikan RUPSLB tetap digelar 16 Desember 2026 dengan rincian agenda lengkap.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PACK_E019_ef8a0164-3fd0-4be1-b5bb-6231898fa72d-20261214215554.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Informasi Tambahan Sehubungan dengan pelaksanaan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-12-10T20:08:02",
+  "diperbarui": "2026-12-14T21:55:52",
   "jadwal": [
    {
     "tanggal": "2026-11-05",
@@ -57513,7 +57661,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-16",
-    "acara": "RUPSLB dan RUPS Independen PACK, ditunda dari rencana 11 Desember"
+    "acara": "RUPSLB dan RUPS Independen PACK memutuskan perubahan usaha, akuisisi, PMHMETD II, dan pembelian saham DDL"
    }
   ],
   "peristiwa": "rups"

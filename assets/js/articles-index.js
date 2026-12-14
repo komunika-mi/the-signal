@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
+  "deck": "DEWA gelar Public Expose tahunan 17 Desember 2026 via Zoom; materi presentasi menunjukkan laba bersih 9M26 melonjak 114,5 persen jadi Rp513,1 miliar.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DEWA",
+   "Public Expose",
+   "Darma Henwa",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "icp-november-turun-ke-us-95-11-per-barel",
   "category": "Energi",
   "title": "ICP November [Turun] ke US$95,11 per Barel",
@@ -23,6 +39,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
  },
  {
+  "slug": "okas-direksi-tambah-1-juta-saham-hak-suara-ke-0-211",
+  "category": "Aksi Korporasi",
+  "title": "OKAS: Direksi [Tambah] 1 Juta Saham, Hak Suara ke 0,211%",
+  "deck": "Direksi OKAS, Gian Putra Wirjawan, membeli 1 juta saham tambahan pada 11-14 Desember 2026, menaikkan kepemilikannya ke 5 juta lembar dan hak suara ke 0,211%.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "laporan kepemilikan",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3323-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027",
   "category": "Makroekonomi",
   "title": "DEN Ingatkan [Tiga] Tekanan Ancam Ekonomi RI pada 2027",
@@ -38,6 +70,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483669-ekonomi-indonesia-hadapi-tantangan-berlapis-pada-2027-el-nino-hingga-disrupsi-t"
+ },
+ {
+  "slug": "tpia-proyek-ca-edc-capai-90-operasi-komersial-ditarget-2027",
+  "category": "Aksi Korporasi",
+  "title": "TPIA: Proyek CA-EDC Capai 90%, [Operasi] Komersial Ditarget 2027",
+  "deck": "Menteri Perindustrian meninjau proyek CA-EDC Chandra Asri Group di Cilegon yang telah rampung 90% per Desember 2026, dengan nilai investasi lebih dari US$800 juta dan target operasi komersial 2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TPIA",
+   "Chandra Asri",
+   "CA-EDC",
+   "hilirisasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TPIA_E019_40a3306e-55cc-4516-ae7d-1faaa955a2f0-20261214203948.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
@@ -217,6 +265,22 @@ var ARTICLES = [
    "Merdeka Copper Gold"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-soss-22-desember-rugi-bersih-2025-rp25-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SOSS 22 Desember: [Rugi] Bersih 2025 Rp25 Miliar",
+  "deck": "Materi Public Expose ALSOK Indonesia (SOSS) ungkap pendapatan naik 8,9% tapi laba bersih berbalik rugi Rp25 miliar; acara digelar 22 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SOSS",
+   "Public Expose",
+   "Laporan Keuangan",
+   "ALSOK Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SOSS_E003_cadb1418-7ee7-4981-a3fa-1da68487000a-20261214171736.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -4316,8 +4380,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bren-9m26-laba-bersih-naik-21-8-jadi-us-161-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BREN: 9M26 [Laba Bersih] Naik 21,8% jadi US$161 Juta",
-  "deck": "BREN memaparkan kinerja 9M2026 dalam Public Expose Tahunan: pendapatan naik 9,5% menjadi US$501 juta dan laba bersih naik 21,8% menjadi US$161 juta.",
+  "title": "Public Expose BREN: [Wayang Windu Unit 3] Resmi Beroperasi Komersial",
+  "deck": "Dalam Public Expose Tahunan 11 Desember 2026, BREN mengabarkan PLTP Wayang Windu Unit 3 (30 MW) resmi beroperasi komersial, sementara Salak Unit 7 ditargetkan diuji sebelum akhir tahun.",
   "date": "8 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
@@ -5176,15 +5240,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KRAS 10 Des: [Laba] Tw-III Naik 246% ke US$83,1 Juta",
-  "deck": "Krakatau Steel memaparkan materi Public Expose Tahunan 2026 pada 10 Desember di Jakarta, laba Tw-III 2026 melonjak 246% jadi US$83,1 juta.",
+  "title": "Public Expose KRAS 11 Des: [Target] Produksi HSM 75 Ribu Ton/Bulan",
+  "deck": "Krakatau Steel melaporkan hasil Public Expose Tahunan yang digelar 11 Desember 2026 via Zoom, dihadiri 82 peserta, mengungkap target produksi HSM dan CRM untuk 2027.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KRAS",
-   "Krakatau Steel",
    "Public Expose",
-   "kinerja keuangan"
+   "Krakatau Steel",
+   "Produksi Baja"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KRAS_E003_0dade11d-5f18-43e3-a1b1-0591d8d5d123-20261207223800.pdf",
   "sourceLabel": "IDX"
@@ -6454,70 +6518,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482046-telkom-dukung-new-asia-forum-2026-siapkan-fondasi-digital-indonesia"
- },
- {
-  "slug": "harga-emas-antam-naik-jadi-rp2-540-000-per-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Naik] Jadi Rp2.540.000 per Gram",
-  "deck": "Harga jual emas Antam naik Rp15.000 ke Rp2.540.000 per gram, sementara harga buyback naik lebih tinggi ke Rp2.259.000 per gram.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-jadi-rp2-540-000-per-gram.jpg",
-  "imageV": "mx9zlduh",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "buyback emas",
-   "logam mulia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482044-akhir-pekan-harga-emas-antam-hari-ini-5-desember-2026-naik-jadi-rp2540000-per-gram"
- },
- {
-  "slug": "rupslb-pack-ditunda-ke-11-desember-ojk-minta-klarifikasi-tambahan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB PACK Ditunda ke 11 Desember, [OJK] Minta Klarifikasi Tambahan",
-  "deck": "RUPSLB PACK yang semula dijadwalkan 8 Desember ditunda lagi ke 11 Desember 2026 setelah OJK minta tambahan informasi soal rencana right issue dan transaksi afiliasi.",
-  "date": "5 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PACK",
-   "RUPSLB",
-   "right issue",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261205_PACK_E019_f41d573c-84f6-41ac-a857-2de5cd90d8e0-20261205094536.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-cfin-rp38-per-saham-cair-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim CFIN Rp38 per Saham, [Cair] 22 Desember",
-  "deck": "CFIN akan membagikan dividen interim Rp151,4 miliar atau Rp38 per saham, dibayarkan 22 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CFIN",
-   "dividen interim",
-   "Clipan Finance",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CFIN_E007_62764691-6939-4ef2-8b40-752e33dcdca4-20261204232027.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harbolnas-2026-targetkan-transaksi-rp40-triliun",
-  "category": "Bisnis",
-  "title": "Harbolnas 2026 Targetkan Transaksi [Rp40 Triliun]",
-  "deck": "Harbolnas 2026 digelar 10-16 Desember dengan target transaksi Rp40 triliun, naik dari realisasi Rp36,4 triliun tahun lalu, serta menyasar hingga 2.000 UMKM.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "Harbolnas",
-   "UMKM",
-   "e-commerce",
-   "daya beli"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7285/dukung-daya-beli-masyarakat-dan-perluas-pasar-produk-lokal-harbolnas-2026-resmi-dibuka-dengan-target-transaksi-rp40-triliun",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

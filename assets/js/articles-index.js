@@ -199,6 +199,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "harga-emas-antam-hari-ini-rp2-495-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas [Antam] Hari Ini Rp2.495.000 per Gram",
+  "deck": "Harga emas Antam Senin (14/12) tercatat Rp2.495.000 per gram, dengan harga buyback Rp2.223.000 per gram menurut Logam Mulia.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/harga-emas-antam-hari-ini-rp2-495-000-per-gram.jpg",
+  "imageV": "mxmxpq49",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483574-harga-emas-antam-hari-ini-senin-14-desember-2026-1-gram-rp2495-juta"
+ },
+ {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
   "category": "Aksi Korporasi",
   "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",
@@ -6501,22 +6518,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NFCX_E001_212a56e4-939e-4849-9720-f64eb580c1e4-20261204163550.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-unvr-rp60-efektif-14-des",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen UNVR Rp60, Efektif 14 Des",
-  "deck": "Harga pelaksanaan dan rasio konversi waran UNVRZPCJ7A dan UNVRZPCM7A disesuaikan menyusul dividen interim UNVR Rp60 per saham, berlaku mulai 14 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "UNVR",
-   "waran terstruktur",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ZP_E019_2a2fca2c-30d0-4e2c-9e1f-4d583bde0b9a-20261204163527.pdf",
   "sourceLabel": "IDX"
  }
 ];

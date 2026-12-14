@@ -439,6 +439,32 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "harga-emas-antam-hari-ini-rp2-495-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas [Antam] Hari Ini Rp2.495.000 per Gram",
+  "deck": "Harga emas Antam Senin (14/12) tercatat Rp2.495.000 per gram, dengan harga buyback Rp2.223.000 per gram menurut Logam Mulia.",
+  "image": "assets/img/harga-emas-antam-hari-ini-rp2-495-000-per-gram.jpg",
+  "date": "14 Desember 2026",
+  "isoDate": "2026-12-14T09:06:58+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483574-harga-emas-antam-hari-ini-senin-14-desember-2026-1-gram-rp2495-juta",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "body": [
+   "Harga emas Antam pada Senin, 14 Desember 2026, tercatat Rp2.495.000 per gram berdasarkan pemantauan di laman resmi Logam Mulia pukul 08.40 WIB. Angka ini menjadi acuan bagi masyarakat yang ingin membeli emas batangan Antam hari ini, sementara harga jual kembali atau buyback berada di Rp2.223.000 per gram.",
+   "Selisih antara harga jual dan harga buyback tersebut mencapai Rp272.000 per gram, yang pada praktiknya menjadi semacam biaya bagi siapa saja yang membeli emas lalu langsung menjualnya kembali dalam waktu dekat. Logam Mulia menegaskan bahwa harga ini dapat berubah sewaktu-waktu mengikuti pergerakan pasar, sehingga angka pada jam lain di hari yang sama bisa berbeda.",
+   "Transaksi jual beli emas Antam juga dikenakan pajak penghasilan (PPh) Pasal 22. Pembelian emas batangan dikenakan tarif 0,25 persen dari harga dasar yang tercantum di laman resmi, sementara transaksi buyback dengan nilai di atas Rp10 juta dikenakan tarif lebih tinggi, 1,5 persen, yang dipotong langsung dari total nilai transaksi saat pencairan berlangsung."
+  ],
+  "fotoAdegan": "Stacks of small gold bullion bars on a velvet tray at a jewelry counter, soft indoor lighting, no signage visible",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/11/16/6afa6b5fcabc6-ilustrasi-emas-antam_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret hari ini adalah dua angka: harga jual Rp2.495.000 per gram dan harga buyback Rp2.223.000 per gram, dengan selisih Rp272.000 per gram yang jadi semacam biaya bagi orang yang membeli lalu langsung menjualnya kembali. Yang terdampak adalah pembeli dan penjual emas batangan Antam, terutama yang menjual kembali dalam jumlah besar karena transaksi buyback di atas Rp10 juta kena potongan pajak penghasilan 1,5 persen langsung saat pencairan. Data ini hanya potret satu hari tanpa pembanding harga kemarin atau pekan sebelumnya, jadi belum bisa disimpulkan apakah harga sedang bergerak naik atau turun. Yang perlu dilihat adalah pergerakan harga di laman Logam Mulia dalam beberapa hari ke depan untuk memastikan arah tren jangka pendeknya.",
+  "imageV": "mxmxpq49"
+ },
+ {
   "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
   "category": "Aksi Korporasi",
   "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",

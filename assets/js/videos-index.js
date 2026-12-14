@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "VhZ6xV3SQGs",
+  "title": "Pelindo Siapkan Infrastruktur Pelabuhan Ciwandan Jelang Nataru",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "Pelindo Regional 2 Banten menyiapkan Pelabuhan Ciwandan menghadapi libur Natal dan Tahun Baru, dengan 11 kapal disiagakan serta penguatan dermaga dan akses jalan.",
+  "takeaway": "Kesiapan infrastruktur pelabuhan ini penting untuk menjaga kelancaran distribusi logistik dan rantai pasok nasional menjelang masa liburan panjang."
+ },
+ {
+  "id": "Cvz2q1zY_Zs",
+  "title": "Pemerintah Pastikan Pasokan Pangan Aman Jelang Nataru",
+  "category": "Makroekonomi",
+  "program": "AKIS",
+  "summary": "Pemerintah memastikan stok pangan nasional aman menjelang Natal 2026 dan Tahun Baru 2027, dengan cadangan beras Bulog mencapai 4,36 juta ton per 9 Desember 2026.",
+  "takeaway": "Data ketersediaan stok pangan ini jadi indikator penting bagi stabilitas harga dan tekanan inflasi menjelang musim liburan."
+ },
+ {
   "id": "J-tyUUAhVB4",
   "title": "Program Kampung Nelayan Merah Putih Bawa Asa di Bone",
   "category": "UMKM",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "AKAP",
   "summary": "Ketua Umum Kadin Indonesia Anindya Novian Bakrie menekankan pentingnya kolaborasi investasi asing dan industri lokal untuk membangun ekosistem kendaraan listrik di Indonesia.",
   "takeaway": "Penting karena menyangkut arah kebijakan investasi dan daya saing industri otomotif listrik nasional."
- },
- {
-  "id": "zAFyYtXLQBc",
-  "title": "Mobil Terbang China Berpeluang Diproduksi di Indonesia",
-  "category": "Industri",
-  "program": "OneNews Update",
-  "summary": "Teknologi mobil terbang asal China yang didemonstrasikan dalam ajang New Asia Forum 2026 di Bali disebut berpeluang diproduksi di Indonesia ke depan.",
-  "takeaway": "Relevan bagi pembaca karena menyangkut peluang investasi dan pengembangan industri manufaktur kendaraan masa depan di dalam negeri."
- },
- {
-  "id": "jI-ktEU4ydw",
-  "title": "Negara Produsen Sawit Gelar Pertemuan Menteri ke-14 di Jakarta",
-  "category": "Industri",
-  "program": "Kabar Siang",
-  "summary": "Council of Palm Oil Producing Countries menggelar pertemuan tingkat menteri ke-14 di Jakarta, membahas kerja sama negara produsen sawit termasuk Indonesia.",
-  "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia sebagai salah satu produsen sawit terbesar dunia di pasar global."
  }
 ];

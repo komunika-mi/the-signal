@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "VhZ6xV3SQGs",
+  "title": "Pelindo Siapkan Infrastruktur Pelabuhan Ciwandan Jelang Nataru",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "Pelindo Regional 2 Banten menyiapkan Pelabuhan Ciwandan menghadapi libur Natal dan Tahun Baru, dengan 11 kapal disiagakan serta penguatan dermaga dan akses jalan.",
+  "takeaway": "Kesiapan infrastruktur pelabuhan ini penting untuk menjaga kelancaran distribusi logistik dan rantai pasok nasional menjelang masa liburan panjang.",
+  "terbit": "2026-12-14T07:05:55+00:00"
+ },
+ {
+  "id": "Cvz2q1zY_Zs",
+  "title": "Pemerintah Pastikan Pasokan Pangan Aman Jelang Nataru",
+  "category": "Makroekonomi",
+  "program": "AKIS",
+  "summary": "Pemerintah memastikan stok pangan nasional aman menjelang Natal 2026 dan Tahun Baru 2027, dengan cadangan beras Bulog mencapai 4,36 juta ton per 9 Desember 2026.",
+  "takeaway": "Data ketersediaan stok pangan ini jadi indikator penting bagi stabilitas harga dan tekanan inflasi menjelang musim liburan.",
+  "terbit": "2026-12-14T06:55:17+00:00"
+ },
+ {
   "id": "J-tyUUAhVB4",
   "title": "Program Kampung Nelayan Merah Putih Bawa Asa di Bone",
   "category": "UMKM",

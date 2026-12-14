@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupsi-sukuk-bold-10-des-perpanjangan-ditolak-covenant-disetujui",
+  "category": "Aksi Korporasi",
+  "title": "RUPSI Sukuk BOLD 10 Des: [Perpanjangan] Ditolak, Covenant Disetujui",
+  "deck": "Pemegang Sukuk Ijarah I BUMA menolak perpanjangan jatuh tempo dan penurunan cicilan, tapi meloloskan pengesampingan rasio utang untuk 2026 dan 2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "Sukuk Ijarah",
+   "RUPSI",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_c0f3b42a-88e7-46e4-ab15-97711eb1223f-20261214143317.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-bold-obligasi-iii-10-des-perpanjangan-bunga-ditolak",
+  "category": "Aksi Korporasi",
+  "title": "RUPO BOLD Obligasi III 10 Des: Perpanjangan & Bunga [Ditolak]",
+  "deck": "RUPO Obligasi III BUMA Tahun 2025 menolak perpanjangan jatuh tempo pokok dan penurunan bunga, namun menyetujui pengesampingan rasio utang untuk tahun buku 2026-2027.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "RUPO",
+   "obligasi",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_0b1a6223-e369-4dab-b962-d90a72cc83d4-20261214142700.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-nckl-rp29-35-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen NCKL Rp29,35/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "RHB Sekuritas Indonesia (DR) menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur NCKL menyusul dividen tunai NCKL Rp29,35 per saham, cum dividen 18 Desember 2026.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "NCKL",
+   "waran terstruktur",
+   "dividen tunai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DR_E019_1c02f379-e359-4e8a-bd84-c298c63aecbd-20261214141236.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-epmt-penjualan-naik-10-9-jadi-rp27-1-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose EPMT: [Penjualan] Naik 10,9% jadi Rp27,1 Triliun",
+  "deck": "EPMT: penjualan 9 bulan 2026 naik 10,9% jadi Rp27,1 triliun, laba bersih naik 15,8% jadi Rp0,7 triliun, menjelang Public Expose 17 Desember.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EPMT",
+   "Public Expose",
+   "Enseval",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_EPMT_E003_cc1f040f-a555-4e19-a34c-4497ed5967d7-20261214133337.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-wico-20-januari-2027-agendakan-jual-gudang-ganti-direksi",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WICO 20 Januari 2027: [Agendakan] Jual Gudang & Ganti Direksi",
+  "deck": "RUPSLB WICO digelar 20 Januari 2027 dengan agenda pergantian direksi-komisaris dan penjualan gudang di Bandung yang bisa melebihi 50 persen kekayaan bersih perseroan.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WICO",
+   "RUPSLB",
+   "Penjualan Aset",
+   "Pergantian Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E001_015f3240-94a5-406e-887f-20f5b2e8a921-20261214133031.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pelunasan-obligasi-bssb-rp620-miliar-siap-jatuh-tempo-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "Pelunasan Obligasi BSSB Rp620 Miliar: [Siap] Jatuh Tempo 29 Desember",
+  "deck": "Bank Sulselbar (BSSB) menyatakan siap melunasi pokok obligasi Rp620 miliar yang jatuh tempo 29 Desember 2026, didukung dana likuid Rp5,59 triliun.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSSB",
+   "obligasi",
+   "Bank Sulselbar",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BSSB_E019_0bb48515-a7c6-48fe-bd00-4899568dba3e-20261214132008.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pjhb-luncurkan-lct-cjh-99-berkapasitas-2-500-dwt",
+  "category": "Aksi Korporasi",
+  "title": "PJHB Luncurkan LCT CJH 99 Berkapasitas [2.500 DWT]",
+  "deck": "PJHB meluncurkan kapal LCT Cipta Jaya Harapan 99 berkapasitas 2.500 DWT pada 12 Desember 2026 untuk menambah kapasitas armada angkutan laut.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PJHB",
+   "pelayaran",
+   "armada kapal",
+   "angkutan laut"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PJHB_E019_bbeb98a5-da0f-4f8a-99da-1461a40b27e3-20261214122022.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmui-anak-usaha-grpm-teken-fasilitas-rp19-miliar-dari-bsi",
+  "category": "Aksi Korporasi",
+  "title": "PMUI: Anak Usaha GRPM Teken [Fasilitas] Rp19 Miliar dari BSI",
+  "deck": "Entitas anak PMUI, PT Graha Prima Mentari Tbk, menandatangani fasilitas pembiayaan rekening koran syariah Rp19 miliar dari Bank Syariah Indonesia untuk modal kerja.",
+  "date": "14 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PMUI",
+   "GRPM",
+   "fasilitas pinjaman",
+   "Bank Syariah Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PMUI_E019_252b9f30-a1d1-4849-8186-7ac2f2d472bc-20261214121452.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "fasilitas-kredit-grpm-rp19-miliar-dari-bsi-modal-kerja",
   "category": "Aksi Korporasi",
   "title": "Fasilitas Kredit GRPM Rp19 Miliar dari BSI: [Modal Kerja]",
@@ -3956,15 +4084,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-mtsm-laba-usaha-berbalik-positif-jadi-rp797-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MTSM: Laba Usaha [Berbalik Positif] jadi Rp797 Juta",
-  "deck": "Materi public expose MTSM memaparkan laba usaha September 2026 berbalik positif jadi Rp797,2 juta, sembari perseroan masih berupaya memenuhi syarat free float saham.",
+  "title": "Public Expose MTSM: [Capex] 2027 Rp1-2 M, Free Float Belum Tuntas",
+  "deck": "Laporan hasil Public Expose Tahunan MTSM 11 Desember: dihadiri 12 peserta, capex 2027 dianggarkan Rp1-2 miliar, sementara syarat free float saham masih belum terpenuhi.",
   "date": "8 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MTSM",
-   "Metro Realty",
    "Public Expose",
-   "Free Float"
+   "Free Float",
+   "Capex"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MTSM_E003_112b1fa0-e70c-4af8-9f56-0a27e85a38c3-20261208170958.pdf",
   "sourceLabel": "IDX"
@@ -5055,15 +5183,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-irsx-10-desember-rights-issue-12-39-miliar-saham",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IRSX 10 Desember: [Rights Issue] 12,39 Miliar Saham",
-  "deck": "Materi Public Expose IRSX memuat laba bersih 9M 2026 Rp33,85 miliar dan rencana rights issue hingga 12,39 miliar saham yang masih menunggu izin OJK.",
+  "title": "Public Expose IRSX 10 Desember: [Rights Issue] Masih Tunggu OJK",
+  "deck": "Public Expose Tahunan IRSX 10 Desember dihadiri 50 peserta eksternal. Arus kas operasional positif Rp172,6 miliar; rights issue 12,39 miliar saham masih tunggu efektif OJK.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IRSX",
    "Public Expose",
    "Rights Issue",
-   "Folago Global Nusantara"
+   "Arus Kas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IRSX_E003_ac398512-cfd9-493e-b7b5-9a48ee68e58a-20261207163821.pdf",
   "sourceLabel": "IDX"
@@ -6390,134 +6518,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7284/tutup-keketuaan-indonesia-di-cpopc-menko-airlangga-tegaskan-komitmen-negara-produsen-jadi-penentu-standar-sawit-global",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "area-rugi-rp3-5-m-di-9m26-meski-pendapatan-naik-25",
-  "category": "Aksi Korporasi",
-  "title": "AREA: [Rugi] Rp3,5 M di 9M26 meski Pendapatan Naik 25%",
-  "deck": "Materi Public Expose AREA 9 Desember 2026: laba bruto turun 34%, perusahaan berbalik rugi Rp3,5 miliar di 9M26 meski pendapatan naik 25,3% dan utang berbunga turun 36%.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AREA",
-   "data center",
-   "public expose",
-   "laba rugi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_AREA_E003_04313af6-77e7-4999-a685-2516209b7351-20261204175309.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-mcas-12-januari-2027-jadwal-dps-18-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB MCAS 12 Januari 2027: [Jadwal] DPS 18 Desember 2026",
-  "deck": "MCAS menjadwalkan RUPSLB pada 12 Januari 2027, dengan pendaftaran pemegang saham ditutup 18 Desember 2026. Agenda rapat belum diungkap.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MCAS",
-   "RUPSLB",
-   "RUPS",
-   "M Cash Integrasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_MCAS_E001_38e926a6-c8cd-4d13-860b-8f9ff69f6f1a-20261204173105.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera",
-  "category": "UMKM",
-  "title": "Telkom Latih 180 Fasilitator [AI] untuk UMKM Sumatera",
-  "deck": "Program Rural Youth AI Facilitator melatih 180 mahasiswa dan 30 mentor bersertifikat untuk mendampingi 60 UMKM di Aceh, Medan, dan Padang memanfaatkan teknologi AI.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera.jpg",
-  "imageV": "mx8vzfed",
-  "tags": [
-   "Telkom Indonesia",
-   "UMKM",
-   "AI",
-   "Sumatera"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/481930-telkom-dorong-umkm-sumatera-manfaatkan-ai-lewat-rural-youth-ai-facilitator"
- },
- {
-  "slug": "obligasi-palm-jatuh-tempo-26-des-dana-pelunasan-disiapkan",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi PALM Jatuh Tempo 26 Des: [Dana Pelunasan] Disiapkan",
-  "deck": "PALM menyatakan dana untuk melunasi pokok dan membayar bunga keempat Obligasi Berkelanjutan III Seri A, 5,75% per tahun, sudah siap sebelum jatuh tempo 26 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PALM",
-   "obligasi",
-   "Provident Investasi Bersama",
-   "KSEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_PALM_E019_23c758a6-80fc-4a56-96e5-c1c48dfd5e34-20261204171000.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "asjt-jawab-bursa-soal-volatilitas-saham-tak-ada-aksi-korporasi",
-  "category": "Aksi Korporasi",
-  "title": "ASJT Jawab Bursa soal Volatilitas Saham: [Tak Ada] Aksi Korporasi",
-  "deck": "ASJT menyatakan tidak ada informasi material baru di balik volatilitas sahamnya, namun pemegang saham utama sedang mengkaji dampak aturan permodalan baru OJK bagi perusahaan asuransi.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASJT",
-   "Asuransi Jasa Tania",
-   "UMA",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ASJT_E023A_0e705e84-5dd2-4325-85f1-12dd13b2dd10-20261204170626.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-saham-cent-4-desember-tak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Saham CENT 4 Desember: [Tak Ada] Informasi Material Baru",
-  "deck": "CENT menjawab permintaan penjelasan BEI atas volatilitas harga sahamnya, menegaskan tak ada informasi material baru dan pemegang saham utama tak berencana mengubah kepemilikan.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CENT",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_CENT_E023A_10d78e4c-68b1-425e-bc29-132005bb55da-20261204170538.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-obligasi-bold-9-des-perpanjangan-pokok-ke-2027-diusulkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPO Obligasi BOLD 9 Des: [Perpanjangan] Pokok ke 2027 Diusulkan",
-  "deck": "BUMA (BOLD) mengusulkan perpanjangan jatuh tempo pokok Obligasi I Seri B Rp200,57 miliar dari akhir 2026 ke akhir 2027, lewat RUPO 9 Desember 2026.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "obligasi",
-   "RUPO",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_BOLD_E019_400029dc-9c55-42ff-bdd7-c0fa74243ac0-20261204165628.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-nfcx-12-januari-2027-dps-pencatatan-saham-18-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB NFCX 12 Januari 2027: [DPS] Pencatatan Saham 18 Desember",
-  "deck": "NFCX menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta. Pemegang saham yang tercatat hingga 18 Desember 2026 berhak hadir dan memberi suara lewat eASY.KSEI.",
-  "date": "4 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NFCX",
-   "RUPSLB",
-   "NFC Indonesia",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_NFCX_E001_212a56e4-939e-4849-9720-f64eb580c1e4-20261204163550.pdf",
-  "sourceLabel": "IDX"
  }
 ];

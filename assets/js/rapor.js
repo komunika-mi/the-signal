@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-12T14:24:50.253+07:00",
+ "diperbarui": "2026-12-15T18:41:11.076+07:00",
  "entri": [
+  {
+   "id": "2026-12-15-3",
+   "edisi": "2026-12-15",
+   "benang": "KPPU Percepat Tiga Perkara Persaingan Usaha Sekaligus",
+   "klaim": "Naiknya status tiga perkara berbeda ke tahap lanjutan pada hari yang sama menunjukkan pola intensitas pengawasan KPPU yang meningkat serentak di beberapa sektor, bukan soal siapa benar atau salah dalam perkara itu sendiri.",
+   "penanda": "Putusan pertama dari salah satu ketiga perkara itu begitu Pemeriksaan Lanjutan rampung.",
+   "tenggat": null,
+   "tenggatLabel": "begitu Pemeriksaan Lanjutan rampung",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-15-2",
+   "edisi": "2026-12-15",
+   "benang": "Dolar Menguat, Harga Emas Tertekan di Dua Front",
+   "klaim": "Tekanan dolar AS yang menguat sedang menjalar dari acuan harga ekspor ke harga pasar domestik emas, menekan harga emas di dua front sekaligus.",
+   "penanda": "Pergerakan imbal hasil obligasi AS dalam beberapa hari ke depan serta penetapan HPE emas periode awal Januari 2027.",
+   "tenggat": "2027-01-01",
+   "tenggatLabel": "penetapan HPE emas periode awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-15-1",
+   "edisi": "2026-12-15",
+   "benang": "Koperasi Didorong Jadi Infrastruktur Ekonomi Mikro",
+   "klaim": "Dua kebijakan yang berjalan sekaligus hari ini menunjukkan arah yang sama, yaitu menjadikan koperasi tulang punggung ekonomi mikro, baik lewat unit baru Kopdes Merah Putih maupun jaringan koperasi aktif yang sudah berjalan sebagai agregator ekspor UMKM.",
+   "penanda": "Laporan Kemenkop berikutnya soal berapa banyak dari sekitar 19.000 unit Kopdes yang tersisa akhirnya ikut beroperasi.",
+   "tenggat": null,
+   "tenggatLabel": "laporan Kemenkop berikutnya",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-12-3",
    "edisi": "2026-12-12",
@@ -1221,7 +1254,7 @@ var RAPOR = {
    "penanda": "Hasil RUPSLB PPGL dan RUPSLB LAPD",
    "tenggat": "2026-10-29",
    "tenggatLabel": "RUPSLB PPGL pada 23 Oktober dan LAPD pada 29 Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1742,7 +1775,7 @@ var RAPOR = {
    "penanda": "Apakah BEI mengkaji ulang kebijakan tanpa batas bawah harga itu atau membiarkannya terus berjalan",
    "tenggat": "2026-10-30",
    "tenggatLabel": "dalam beberapa pekan mendatang",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

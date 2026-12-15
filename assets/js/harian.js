@@ -1,37 +1,63 @@
 // Signal Harian. Dibuat otomatis oleh scripts/signal-harian.mjs.
 var HARIAN = {
- "tanggal": "2026-12-12",
- "tanggalLabel": "Sabtu, 12 Desember 2026",
- "judul": "WIKA Tambah Gagal Bayar, Sentimen Pasar Belum Terbukti",
- "ringkas": "Tenggat Desember kembali menekan WIKA setelah satu lagi kewajiban bagi hasil sukuk gagal dibayar, sementara penjualan mobil nasional hampir menyentuh target tahunan dan klaim sentimen positif pasar belum tercermin di data IHSG maupun rupiah hari ini.",
+ "tanggal": "2026-12-15",
+ "tanggalLabel": "Selasa, 15 Desember 2026",
+ "judul": "Koperasi Diperkuat, Dolar Tekan Emas, KPPU Percepat Tiga Perkara",
+ "ringkas": "Hari ini ada tiga sinyal yang bergerak di panggung berbeda tapi arahnya searah: koperasi makin didorong jadi infrastruktur ekonomi mikro, harga emas tertekan penguatan dolar di dua front sekaligus, dan KPPU mempercepat tiga perkara persaingan usaha di sektor yang berlainan pada waktu bersamaan.",
  "benang": [
   {
-   "judul": "WIKA Tambah Gagal Bayar di Tengah Tenggat Desember",
-   "isi": "RUPO dan RUPSU pemegang obligasi serta sukuk WIKA kembali diundur, kali ini ke 21 dan 22 Desember 2026, hanya sehari setelah edisi kemarin mencatat Desember sebagai bulan uji napas keuangan emiten kecil seperti CBRE dan NIRO. Yang berubah bukan sekadar jadwal, agenda RUPSU kali ini bertambah dengan kelalaian bagi hasil ke-21 Seri C, menyusul kelalaian ke-20 dan Dana Sukuk Seri B yang sudah tercatat sebelumnya. Penambahan pos gagal bayar ini menunjukkan tekanan arus kas WIKA berlanjut, bukan sekadar soal administrasi jadwal rapat. Hal konkret yang akan menentukan arah selanjutnya adalah hasil RUPSU 21 Desember, apakah pemegang sukuk menyepakati restrukturisasi atau perpanjangan waktu bayar."
+   "judul": "Koperasi Didorong Jadi Infrastruktur Ekonomi Mikro",
+   "isi": "Pemerintah mendorong koperasi dari dua arah sekaligus hari ini. Kemenkop melaporkan baru 13.000 dari 32.000 unit Kopdes Merah Putih yang dianggap beroperasi, dengan syarat operasional yang sudah dilonggarkan cukup menyalurkan LPG, pupuk, minyak goreng, atau beras SPHP, menghasilkan transaksi Rp529,69 miliar. Di sisi lain, Kementerian Perdagangan mendorong 222.462 koperasi aktif dengan 31,85 juta anggota untuk berperan sebagai agregator ekspor UMKM, mengumpulkan produk usaha kecil agar bisa masuk ke pasar modern maupun ekspor. Dua kebijakan ini menunjukkan arah yang sama, yaitu menjadikan koperasi tulang punggung ekonomi mikro, baik lewat unit baru maupun jaringan yang sudah berjalan. Yang akan menunjukkan apakah dorongan ini membuahkan hasil adalah laporan Kemenkop berikutnya soal berapa banyak dari sekitar 19.000 unit Kopdes yang tersisa akhirnya ikut beroperasi."
   },
   {
-   "judul": "Penjualan Mobil Nyaris Capai Target, SPKLU Tertinggal",
-   "isi": "Penjualan mobil nasional naik 4,3 persen pada November, menyisakan kebutuhan sekitar 5.261 unit secara retail untuk menyentuh target GAIKINDO 850.000 unit sepanjang 2026, target yang kemungkinan besar tercapai hanya dengan penjualan Desember senilai rata-rata bulanan tahun ini yang sudah di atas 76.000 unit. Di sisi lain, data WRI Indonesia menunjukkan rasio SPKLU terhadap mobil listrik masih satu berbanding 43, jauh dari target pemerintah satu berbanding 17. Pertumbuhan pasar kendaraan secara total tampak akan mencapai target tahunannya, sementara transisi ke kendaraan listrik tertahan oleh infrastruktur pengisian yang belum mengejar target rasio. Yang akan menguatkan atau mematahkan pembacaan ini adalah data penambahan jumlah SPKLU dan penjualan mobil listrik pada akhir tahun."
+   "judul": "Dolar Menguat, Harga Emas Tertekan di Dua Front",
+   "isi": "Harga emas tertekan di dua front sekaligus hari ini. Kemendag menurunkan Harga Patokan Ekspor emas periode 15-31 Desember sebesar 4,5 persen, dengan alasan eksplisit penguatan dolar AS dan naiknya imbal hasil obligasi global yang menekan permintaan emas. Sejalan dengan itu, harga emas batangan Antam turun Rp24.000 menjadi Rp2.471.000 per gram pada hari yang sama, ketika kurs rupiah juga tercatat melemah tipis 0,08 persen terhadap dolar AS. Arahnya sudah jelas, tekanan dolar yang menguat sedang menjalar dari acuan ekspor ke harga pasar domestik. Yang akan menguatkan atau mematahkan arah ini adalah pergerakan imbal hasil obligasi AS dalam beberapa hari ke depan serta penetapan HPE emas periode awal Januari 2027."
   },
   {
-   "judul": "Klaim Sentimen Positif Belum Terbukti di Data Pasar",
-   "isi": "Kemendag mencatat business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November, namun baru US$77,46 juta, sekitar seperlima, yang sudah berbentuk pesanan pembelian nyata, sisanya masih berupa nota kesepahaman. Pada hari yang sama, analis pasar modal menilai terpilihnya Wapres baru lewat aklamasi MPR bisa meredakan ketidakpastian politik dan memicu aksi beli saham, tetapi data hari ini justru mencatat IHSG turun 2,22 persen ke 5.194,49 dan rupiah melemah 0,38 persen ke Rp18.295 per dolar AS. Ada dua kemungkinan arah dari sini. Yang lebih mungkin menurut data yang ada sekarang adalah pasar belum sepenuhnya mencerna faktor politik ini, sehingga pelemahan hari ini masih dipengaruhi faktor lain, dan efek sentimen baru terlihat setelah proses pelantikan berjalan penuh. Kemungkinan lain adalah ketidakpastian politik ternyata bukan penentu utama arah pasar, sehingga klaim sentimen positif tidak banyak terbukti. Pembedanya adalah apakah IHSG dan rupiah berbalik menguat begitu proses pelantikan selesai, dan ini akan ketahuan dari penutupan IHSG di beberapa hari perdagangan pekan depan, 15 sampai 19 Desember."
+   "judul": "KPPU Percepat Tiga Perkara Persaingan Usaha Sekaligus",
+   "isi": "Tiga perkara persaingan usaha yang ditangani KPPU sama-sama naik status ke tahap lanjutan hari ini, di tiga sektor berbeda. Perkara distribusi benang bedah Covidien lanjut ke Pemeriksaan Lanjutan setelah empat Terlapor membantah semua tuduhan, perkara akuisisi Golden Eagle Energy oleh Geo Energy Investama juga naik ke tahap yang sama soal dugaan telat notifikasi, dan sidang tender Pasar Ciparay diwarnai pencabutan keterangan saksi yang mengaku sempat mengikuti arahan Terlapor lain. Pola yang muncul bukan soal siapa benar atau salah, melainkan intensitas pengawasan KPPU yang meningkat serentak di beberapa sektor pada waktu yang sama. Hal konkret yang akan menunjukkan ke mana pola ini bermuara adalah putusan pertama dari salah satu ketiga perkara itu begitu Pemeriksaan Lanjutan rampung."
   }
  ],
- "penutup": "Yang paling menentukan besok adalah apakah pelemahan IHSG dan rupiah hari ini berlanjut atau berbalik begitu proses pelantikan Wapres baru rampung, serta apakah RUPSU WIKA pekan depan menghasilkan kesepakatan atas tunggakan bagi hasil yang terus bertambah.",
- "jumlahBahan": 11,
+ "penutup": "Yang paling menentukan besok adalah apakah pelemahan rupiah terhadap dolar berlanjut atau tertahan, karena itulah yang langsung memengaruhi ke mana harga emas domestik bergerak berikutnya.",
+ "jumlahBahan": 37,
  "bahanSlug": [
-  "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
-  "business-matching-kemendag-capai-us-364-72-juta-hingga-november",
-  "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
-  "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
-  "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
-  "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
-  "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
-  "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
-  "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
-  "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
-  "amran-jadi-wapres-analis-nilai-beri-sentimen-positif"
+  "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
+  "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
+  "13-ribu-kopdes-merah-putih-beroperasi-transaksi-rp529-69-m",
+  "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
+  "ratu-teken-jasa-konsultasi-ke-pjuc-rp1-2-m-wajar",
+  "transaksi-afiliasi-ratu-us-5-44-juta-ke-pjuc-cash-call-wajar",
+  "hero-crossing-2-66-miliar-saham-ke-dfi-investments-63-59",
+  "inru-pindah-ke-papan-pemantauan-khusus-mulai-16-desember",
+  "kementrans-ingin-transmigrasi-jadi-pusat-ekonomi-baru",
+  "pola-jawab-bursa-soal-volatilitas-rupslb-direncanakan-segera",
+  "mppa-suntik-modal-twi-rp4-miliar-kepemilikan-jadi-82-82",
+  "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
+  "bulog-salurkan-1-920-ton-beras-untuk-pemulihan-wamena",
+  "kasus-akuisisi-golden-eagle-energy-masuk-pemeriksaan-lanjutan",
+  "polu-lepas-70-saham-omi-divestasi-senilai-rp100-juta",
+  "anda-resmi-melantai-di-bei-himpun-dana-rp316-76-miliar",
+  "polu-lepas-99-saham-gfa-divestasi-senilai-rp100-juta",
+  "kementrans-gandeng-kampus-atasi-konflik-lahan-transmigrasi",
+  "direksi-bike-berubah-presiden-direktur-baru-per-11-desember",
+  "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
+  "trin-mettadc-bentuk-jv-data-center-di-karawang-dan-serpong",
+  "rupslb-trgu-22-januari-2027-pemanggilan-resmi-30-desember",
+  "bukk-terima-dividen-rp122-56-miliar-dari-malea-energy",
+  "meds-peroleh-fasilitas-kredit-rp10-miliar-dari-bpr-ks",
+  "hpe-dan-hr-emas-turun-4-5-persen-di-periode-kedua-desember",
+  "utang-luar-negeri-ri-naik-jadi-us-461-3-miliar-di-oktober",
+  "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
+  "public-expose-jmas-laba-rugi-rp965-juta-di-semester-i-2026",
+  "beks-deden-apriandhi-resmi-jabat-komisaris-efektif-14-desember",
+  "harga-emas-antam-turun-ke-rp2-471-000-per-gram-hari-ini",
+  "bvic-tegaskan-tak-ada-informasi-material-baru-ke-bursa",
+  "dgns-investasi-nss-rp10-miliar-via-promes-konvertibel",
+  "bino-turun-7-9-desember-bursa-minta-penjelasan-refloat-tertunda",
+  "saksi-cabut-keterangan-di-sidang-kppu-tender-pasar-ciparay",
+  "kemendag-dorong-koperasi-jadi-agregator-ekspor-umkm",
+  "csis-anak-usaha-ubah-anggaran-dasar-izinkan-dividen-interim",
+  "smra-sulisman-graha-tambah-183-66-juta-saham-suara-jadi-6-63"
  ],
- "dibuat": "2026-12-12T07:18:48.969Z"
+ "dibuat": "2026-12-15T11:36:49.724Z"
 };

@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
+  "category": "Aksi Korporasi",
+  "title": "WBSA: Anak Usaha Beli 4 Kapal [Rp44 Miliar]",
+  "deck": "PT Beruang Maritim Indonesia, anak usaha tidak langsung WBSA, merampungkan pembelian 2 tugboat dan 2 tongkang senilai tidak kurang dari Rp44 miliar untuk menunjang operasional.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WBSA",
+   "akuisisi kapal",
+   "PT Beruang Maritim Indonesia",
+   "logistik maritim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WBSA_E019_ebbd2383-4ffe-4469-b302-580b04304cba-20261215142057.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "trin-mettadc-bentuk-jv-data-center-di-karawang-dan-serpong",
+  "category": "Aksi Korporasi",
+  "title": "TRIN-MettaDC Bentuk [JV] Data Center di Karawang dan Serpong",
+  "deck": "TRINLAND dan MettaDC membentuk perusahaan patungan dengan kepemilikan saham 50-50 untuk menggarap bisnis data center, diawali dua proyek di Karawang dan Serpong.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRIN",
+   "data center",
+   "joint venture",
+   "MettaDC"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E019_561c2e47-8311-48bb-a0f7-c2a496ab77d5-20261215141131.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-trgu-22-januari-2027-pemanggilan-resmi-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TRGU 22 Januari 2027: [Pemanggilan] Resmi 30 Desember",
+  "deck": "TRGU menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan pemanggilan resmi terbit 30 Desember 2026 dan pemegang saham tercatat 29 Desember 2026 berhak hadir.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRGU",
+   "RUPSLB",
+   "Cerestar Indonesia",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRGU_E001_7b3fa9a8-ca2d-4c95-8ccc-e4e82c5f2738-20261215135811.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bukk-terima-dividen-rp122-56-miliar-dari-malea-energy",
+  "category": "Aksi Korporasi",
+  "title": "BUKK Terima [Dividen] Rp122,56 Miliar dari Malea Energy",
+  "deck": "BUKK menerima dividen tunai Rp122,56 miliar dari asosiasinya PT Malea Energy, setelah Malea membagikan dividen total Rp265 miliar pada 11 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUKK",
+   "dividen",
+   "Malea Energy",
+   "perusahaan asosiasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUKK_E019_f6ba0dce-c94e-4256-8558-365df142ff4b-20261215130144.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "meds-peroleh-fasilitas-kredit-rp10-miliar-dari-bpr-ks",
+  "category": "Aksi Korporasi",
+  "title": "MEDS Peroleh [Fasilitas Kredit] Rp10 Miliar dari BPR KS",
+  "deck": "MEDS menandatangani fasilitas kredit Rp10 miliar dari BPR Karyajatnika Sadaya pada 11 Desember 2026, terbagi Rp8 miliar investasi mesin dan Rp2 miliar modal kerja, bunga 11 persen per tahun.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDS",
+   "fasilitas kredit",
+   "BPR Karyajatnika Sadaya",
+   "Hetzer Medical Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MEDS_E019_39a3ec81-59e7-4707-a41c-c2d6ec29241e-20261215123820.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "hpe-dan-hr-emas-turun-4-5-persen-di-periode-kedua-desember",
   "category": "Industri",
   "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
@@ -6422,86 +6502,6 @@ var ARTICLES = [
    "MDF"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IFII_E003_3b0a0baa-b164-44de-adc5-0131523f7a12-20261207135134.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "atla-komisaris-rudi-sutantra-jual-10-juta-saham-suara-38-27",
-  "category": "Aksi Korporasi",
-  "title": "ATLA: Komisaris Rudi Sutantra Jual 10 Juta Saham, Suara 38,27%",
-  "deck": "Rudi Sutantra melepas 10 juta saham ATLA pada 4 Desember 2026 seharga Rp18 per saham, hak suaranya turun dari 38,43% menjadi 38,27%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATLA",
-   "komisaris",
-   "penjualan saham",
-   "kepemilikan saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3954-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-baja-dicabut-7-desember-saham-aktif-lagi-di-sesi-ii",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi BAJA Dicabut 7 Desember, Saham [Aktif] Lagi di Sesi II",
-  "deck": "BEI membuka kembali perdagangan saham BAJA mulai Sesi II, Senin 7 Desember 2026, setelah Saranacentral Bajatama memenuhi kewajiban yang jadi penyebab suspensi sejak 27 November 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAJA",
-   "suspensi saham",
-   "BEI",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BAJA_B007_399fce12-5966-4d75-a6e2-541a684cf3cb-20261207133520.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-saham-king-dicabut-7-desember-perdagangan-aktif-lagi",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi Saham KING [Dicabut] 7 Desember, Perdagangan Aktif Lagi",
-  "deck": "BEI mencabut suspensi saham PT Hoffmen Cleanindo Tbk (KING) mulai sesi II, Senin 7 Desember 2026, setelah kewajiban terkait sanksi free float dipenuhi.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KING",
-   "suspensi saham",
-   "BEI",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KING_B007_799439eb-10b6-420f-b6a5-c12496522617-20261207133458.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-kpig-dibuka-7-desember-saham-kembali-aktif",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi KPIG Dibuka 7 Desember: Saham Kembali [Aktif]",
-  "deck": "Bursa membuka kembali perdagangan saham KPIG mulai sesi II, Senin 7 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi suspensi akibat data free float yang keliru.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KPIG",
-   "suspensi saham",
-   "free float",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KPIG_B007_305ee31a-b294-47ba-a0b7-e136d2861fc0-20261207133439.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mtel-keluar-dari-indeks-msci-imbas-konsentrasi-saham",
-  "category": "Aksi Korporasi",
-  "title": "MTEL: [Keluar] dari Indeks MSCI Imbas Konsentrasi Saham",
-  "deck": "MTEL sebut tidak ada info material baru, tapi akui sahamnya keluar dari indeks MSCI Small Cap pada 1 Desember 2026 akibat status konsentrasi pemegang saham (HSC).",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTEL",
-   "Bursa Efek Indonesia",
-   "MSCI",
-   "Buyback Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MTEL_E023A_6424e959-a57e-4afd-98f5-c70c9f636a6d-20261207130129.pdf",
   "sourceLabel": "IDX"
  }
 ];

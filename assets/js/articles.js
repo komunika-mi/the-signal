@@ -3,6 +3,157 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
+  "category": "Aksi Korporasi",
+  "title": "WBSA: Anak Usaha Beli 4 Kapal [Rp44 Miliar]",
+  "deck": "PT Beruang Maritim Indonesia, anak usaha tidak langsung WBSA, merampungkan pembelian 2 tugboat dan 2 tongkang senilai tidak kurang dari Rp44 miliar untuk menunjang operasional.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T14:20:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WBSA_E019_ebbd2383-4ffe-4469-b302-580b04304cba-20261215142057.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WBSA",
+  "tags": [
+   "WBSA",
+   "akuisisi kapal",
+   "PT Beruang Maritim Indonesia",
+   "logistik maritim"
+  ],
+  "body": [
+   "PT BSA Logistics Indonesia Tbk (WBSA) melaporkan bahwa anak usaha tidak langsungnya, PT Beruang Maritim Indonesia (PT BMI), telah merampungkan transaksi perolehan dua set kapal pada 14 Desember 2026. Transaksi itu terdiri dari dua unit tugboat (kapal tunda) dari PT Karyasindo Samudra Biru Shipyard dan dua unit tongkang dari PT Amnor Shipyard, dengan nilai total transaksi tidak kurang dari Rp44 miliar. Perusahaan menyebut tujuan perolehan kapal tersebut adalah untuk menunjang kegiatan operasional PT BMI.",
+   "Dalam keterbukaan informasi itu, manajemen menegaskan bahwa PT Karyasindo Samudra Biru Shipyard maupun PT Amnor Shipyard tidak memiliki hubungan afiliasi dengan PT BMI, sehingga transaksi ini tidak tergolong Transaksi Afiliasi sebagaimana diatur POJK No. 42/POJK.04/2020. Perusahaan juga menegaskan nilai transaksi ini tidak termasuk kategori Transaksi Material berdasarkan POJK No. 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha.",
+   "Manajemen menyatakan tidak ada dampak material yang merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan akibat transaksi ini. Dokumen tidak merinci dari mana dana pembelian berasal, apakah kas internal perusahaan atau pembiayaan dari pihak ketiga."
+  ],
+  "fotoAdegan": "Two tugboats towing a loaded cargo barge along a busy Indonesian port channel at dawn, cranes in the distance.",
+  "takeaway": "Laporan ini condong positif bagi WBSA karena anak usahanya menambah armada operasional, empat unit kapal senilai Rp44 miliar, tanpa ada indikasi dampak merugikan yang diungkapkan perusahaan. Yang tersentuh di sini adalah pos aset tetap dan arus kas, yaitu uang yang benar-benar keluar atau masuk dari kegiatan usaha: kalau dibayar tunai maka kas perusahaan berkurang, tapi kalau dibiayai utang maka akan muncul beban bunga, yaitu biaya pinjaman yang harus dibayar rutin ke depan, dan dokumen ini tidak menjelaskan mana yang terjadi. Karena transaksi sudah rampung dan dokumen ini tidak mencantumkan tenggat atau agenda lanjutan, yang perlu dipantau adalah laporan keuangan kuartal berikutnya untuk melihat sumber pendanaan pembelian kapal ini dan efeknya pada kas serta beban bunga perusahaan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perolehan unit kapal oleh entitas anak Perusahaan tidak langsung Perseroan yaitu PT Beruang Maritim Indonesia (PT BMI)."
+ },
+ {
+  "slug": "trin-mettadc-bentuk-jv-data-center-di-karawang-dan-serpong",
+  "category": "Aksi Korporasi",
+  "title": "TRIN-MettaDC Bentuk [JV] Data Center di Karawang dan Serpong",
+  "deck": "TRINLAND dan MettaDC membentuk perusahaan patungan dengan kepemilikan saham 50-50 untuk menggarap bisnis data center, diawali dua proyek di Karawang dan Serpong.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T14:11:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E019_561c2e47-8311-48bb-a0f7-c2a496ab77d5-20261215141131.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRIN",
+  "tags": [
+   "TRIN",
+   "data center",
+   "joint venture",
+   "MettaDC"
+  ],
+  "body": [
+   "PT Perintis Triniti Properti Tbk (TRIN) atau TRINLAND menjalin kemitraan strategis dengan PT MettaDC Teknologi Indonesia untuk masuk ke bisnis pusat data (data center). Kerja sama yang diteken pada 14 Desember 2026 ini mewujud dalam bentuk JV Holding, perusahaan patungan yang sahamnya dimiliki masing-masing pihak sebesar 50 persen. Perusahaan patungan ini akan menjadi wadah pengambilan keputusan untuk pengembangan platform data center TRINLAND dan MettaDC ke depan.",
+   "Pembagian perannya jelas: TRINLAND menyediakan lahan serta mengembangkan aset dan infrastruktur fisik yang dibutuhkan, sementara MettaDC mengurus sisi bisnisnya, mulai dari mencari pelanggan, memasarkan layanan, hingga mengoperasikan data center sehari-hari. Sebagai langkah awal, keduanya menyasar dua lokasi, yaitu proyek District East di Karawang, Jawa Barat, dan Collins Boulevard di Serpong, Tangerang. Dokumen tidak menyebutkan nilai investasi, skema pendanaan, atau target waktu operasional dari dua proyek tersebut.",
+   "Co-Founder dan Group CEO TRINLAND Ishak Chandra menyebut langkah ini sebagai cara menggabungkan kemampuan TRINLAND dalam mengembangkan lahan dan aset dengan pengalaman MettaDC mengelola bisnis data center. Senada, Direktur Utama MettaDC Kurnia Rumdhony mengatakan kedua perusahaan punya visi yang sejalan dan berharap kolaborasi ini membuka peluang bisnis baru di ekosistem data center Indonesia, yang permintaannya terus naik seiring pertumbuhan layanan cloud dan kecerdasan buatan."
+  ],
+  "fotoAdegan": "Technicians walking between rows of server racks inside a newly built data center hall, dim blue ambient lighting",
+  "takeaway": "Kami menilai kabar ini netral bagi TRINLAND, karena arah diversifikasi ke bisnis baru di luar properti memang masuk akal secara strategis, tapi dokumen ini belum menyertakan angka investasi, skema pendanaan, atau proyeksi pendapatan yang bisa dipakai mengukur dampaknya. Yang perlu diperhatikan adalah bahwa menyediakan lahan dan membangun infrastruktur data center butuh belanja modal besar, yang kalau dibiayai utang akan menambah beban bunga perusahaan, dan baru akan terlihat di laporan arus kas serta neraca pada periode-periode mendatang begitu nilainya diungkapkan. Ke depan, yang patut dipantau adalah kapan TRINLAND mengungkap nilai setoran modal ke JV Holding ini, skema pendanaannya, serta progres pembangunan dua proyek di Karawang dan Serpong, karena rilis ini sendiri belum mencantumkan tanggal atau nilai pastinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Press Release - Perluas Pengembangan Bisnis ke Sektor Data Center, TRINLAND Jalin Kemitraan Strategis dengan MettaDC"
+ },
+ {
+  "slug": "rupslb-trgu-22-januari-2027-pemanggilan-resmi-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TRGU 22 Januari 2027: [Pemanggilan] Resmi 30 Desember",
+  "deck": "TRGU menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan pemanggilan resmi terbit 30 Desember 2026 dan pemegang saham tercatat 29 Desember 2026 berhak hadir.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T13:58:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRGU_E001_7b3fa9a8-ca2d-4c95-8ccc-e4e82c5f2738-20261215135811.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRGU",
+  "tags": [
+   "TRGU",
+   "RUPSLB",
+   "Cerestar Indonesia",
+   "RUPS"
+  ],
+  "body": [
+   "PT Cerestar Indonesia Tbk (TRGU) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 22 Januari 2027 pukul 14.00 WIB, bertempat di The City Tower, Jalan M.H. Thamrin No. 81, Jakarta Pusat. Pemegang saham yang berhak hadir atau diwakili adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 29 Desember 2026 sampai penutupan perdagangan di Bursa Efek Indonesia pada tanggal tersebut. Perseroan akan menggelar rapat ini melalui sistem eASY.KSEI dengan fasilitas e-proxy dan e-voting, sehingga pemegang saham bisa hadir atau memberi kuasa secara elektronik.",
+   "Pemanggilan resmi yang memuat agenda lengkap RUPSLB baru akan diumumkan pada 30 Desember 2026 melalui situs web Bursa Efek Indonesia, situs resmi Cerestar, dan sistem eASY.KSEI. Dokumen pengumuman rencana ini sendiri belum menyebutkan mata acara atau keputusan yang akan dibahas, dan baru menjadi tahap awal sesuai kewajiban POJK Nomor 15/POJK.04/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka serta POJK Nomor 16/POJK.04/2020 tentang pelaksanaan RUPS secara elektronik.",
+   "Perseroan juga mengimbau pemegang saham yang ingin memberi kuasa secara manual untuk mengunduh dan mengisi formulir surat kuasa di situs resminya, lalu menyerahkannya ke perseroan atau Biro Administrasi Efek paling lambat tiga hari sebelum rapat berlangsung. Pengumuman ini ditandatangani oleh Direksi Cerestar Indonesia, Mulyadi Chandra, dan terbit 15 Desember 2026."
+  ],
+  "fotoAdegan": "Rows of empty conference chairs set up in a corporate meeting hall ahead of a shareholders assembly, soft morning light through tall windows",
+  "takeaway": "Pengumuman ini kami nilai netral bagi TRGU, karena isinya baru jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa mengubah gambaran kinerja perseroan. RUPSLB biasanya menjadi wadah keputusan besar seperti perubahan struktur modal, pembagian dividen, atau pergantian direksi dan komisaris, yang kalau terjadi bisa mengubah jumlah saham beredar atau laba per saham, makanya pelaku pasar biasanya menunggu agendanya sebelum menilai dampaknya. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 30 Desember 2026, yang semestinya baru memuat mata acara rapat secara rinci, serta jalannya RUPSLB itu sendiri pada 22 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda diumumkan"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "RUPSLB digelar di The City Tower, Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "bukk-terima-dividen-rp122-56-miliar-dari-malea-energy",
+  "category": "Aksi Korporasi",
+  "title": "BUKK Terima [Dividen] Rp122,56 Miliar dari Malea Energy",
+  "deck": "BUKK menerima dividen tunai Rp122,56 miliar dari asosiasinya PT Malea Energy, setelah Malea membagikan dividen total Rp265 miliar pada 11 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T13:01:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUKK_E019_f6ba0dce-c94e-4256-8558-365df142ff4b-20261215130144.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUKK",
+  "tags": [
+   "BUKK",
+   "dividen",
+   "Malea Energy",
+   "perusahaan asosiasi"
+  ],
+  "body": [
+   "PT Bukaka Teknik Utama Tbk (BUKK) menerima dividen tunai sebesar Rp122.562.500.000, setara Rp122,56 miliar, dari PT Malea Energy, perusahaan asosiasinya yang bergerak di bidang pembangkitan tenaga listrik. Pembagian ini berdasarkan Keputusan Sirkuler Para Pemegang Saham di Luar Rapat Malea Energy tertanggal 11 Desember 2026.",
+   "Malea Energy beralamat di Jl. Raya Narogong Bekasi Km 19,5, Limusnunggal, Cileungsi, Kabupaten Bogor. BUKK tercatat sebagai pemegang saham Malea dengan kepemilikan 46,25 persen, sehingga berstatus perusahaan asosiasi, bukan anak usaha yang dikonsolidasi penuh. Total dividen yang diputuskan Malea untuk seluruh pemegang sahamnya mencapai Rp265 miliar, dibagikan secara proporsional sesuai persentase kepemilikan masing-masing, dan porsi BUKK dari jumlah itu adalah Rp122,56 miliar tersebut.",
+   "Dalam keterbukaan informasi ini, BUKK menyebut penerimaan dividen tersebut menambah kas perusahaan sebesar Rp122,56 miliar dan berdampak positif terhadap likuiditasnya, tanpa dampak negatif terhadap kegiatan operasional, aspek hukum, maupun kelangsungan usaha. Pelaporan dilakukan untuk memenuhi ketentuan Pasal 2 juncto Pasal 6 huruf g Peraturan OJK Nomor 31/POJK.04/2015 tentang Keterbukaan atas Informasi atau Fakta Material."
+  ],
+  "fotoAdegan": "Engineers in safety vests inspecting turbines and pipes at a hydroelectric power plant in a forested Indonesian valley, overcast daylight",
+  "takeaway": "Laporan ini positif bagi BUKK karena murni menambah kas perusahaan sebesar Rp122,56 miliar tanpa ada konsekuensi negatif yang disebutkan, sehingga memperkuat posisi likuiditasnya menjelang akhir tahun. Yang tersentuh di sini adalah arus kas dan pendapatan dari investasi di perusahaan asosiasi, yaitu kepemilikan minoritas di perusahaan lain yang tidak digabung penuh ke laporan keuangan BUKK karena porsinya cuma 46,25 persen. Karena itu dividen tunai seperti ini penting diperhatikan investor, sebab berbeda dari sekadar bagian laba yang dicatat di atas kertas, uangnya memang benar-benar masuk kas Bukaka. Yang perlu dipantau berikutnya adalah realisasi pencairan dana ini ke rekening BUKK, karena dokumen baru menyebut tanggal persetujuan di tingkat Malea pada 11 Desember 2026, belum ada tanggal pasti transfer dananya, sehingga dampaknya ke laporan keuangan baru bisa dipastikan lewat laporan kuartal berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Pendapatan berupa dividen yang luar biasa sifatnya"
+ },
+ {
+  "slug": "meds-peroleh-fasilitas-kredit-rp10-miliar-dari-bpr-ks",
+  "category": "Aksi Korporasi",
+  "title": "MEDS Peroleh [Fasilitas Kredit] Rp10 Miliar dari BPR KS",
+  "deck": "MEDS menandatangani fasilitas kredit Rp10 miliar dari BPR Karyajatnika Sadaya pada 11 Desember 2026, terbagi Rp8 miliar investasi mesin dan Rp2 miliar modal kerja, bunga 11 persen per tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T12:38:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MEDS_E019_39a3ec81-59e7-4707-a41c-c2d6ec29241e-20261215123820.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEDS",
+  "tags": [
+   "MEDS",
+   "fasilitas kredit",
+   "BPR Karyajatnika Sadaya",
+   "Hetzer Medical Indonesia"
+  ],
+  "body": [
+   "PT Hetzer Medical Indonesia Tbk (MEDS) menandatangani perjanjian kredit dengan PT BPR Karyajatnika Sadaya (BPR KS) pada 11 Desember 2026. Perjanjian ini mencakup dua fasilitas Kredit Angsuran Berjangka dengan total nilai Rp10 miliar. Fasilitas pertama senilai Rp8 miliar dipakai untuk investasi, yaitu pembelian mesin, sementara fasilitas kedua senilai Rp2 miliar dipakai untuk modal kerja. Keduanya berjangka waktu 48 bulan sejak penandatanganan, dengan suku bunga efektif 11 persen per tahun yang bisa berubah mengikuti kondisi pasar.",
+   "Untuk mendapatkan fasilitas ini, MEDS menyerahkan sejumlah jaminan. Tiga sertifikat SHGB diikat di hadapan notaris: SHGB No. 2375 dan SHGB No. 01839 atas nama PT Hetzer Medical Indonesia masing-masing seluas 253 meter persegi di Mekarwangi dan 1.828 meter persegi di Blue Sky Industrial, serta SHGB No. 2376 seluas 253 meter persegi atas nama Jemmy Kurniawan dan Yenny Marlina yang juga menjabat Direktur Utama perseroan. Selain itu, perusahaan mengikat jaminan fidusia berupa 3 unit kendaraan, 10 unit mesin TPM C400K merek Fanuc, dan 1 unit mesin Hision T5 CNC Drill & Tapping Machine Center. Seluruh agunan yang bisa diasuransikan juga diwajibkan memiliki polis asuransi dengan BPR KS sebagai penerima manfaat, dengan biaya premi ditanggung MEDS.",
+   "Perseroan menyatakan tidak ada hubungan afiliasi dengan BPR KS, sehingga transaksi ini masuk kategori transaksi material yang dikecualikan berdasarkan POJK Nomor 17/2020 karena merupakan pinjaman langsung dari bank. Manajemen menyebut dampak terhadap kondisi keuangan terbatas pada kewajiban membayar bunga dan pokok pinjaman secara berkala, dan tidak ada dampak material terhadap aspek hukum perseroan. Tujuan utama pinjaman ini adalah mendukung kebutuhan modal kerja dan pembelian mesin guna menambah kapasitas produksi serta mendukung pengembangan usaha."
+  ],
+  "fotoAdegan": "Workers operating CNC machining equipment on a factory floor producing medical equipment components, bright industrial lighting",
+  "takeaway": "Laporan ini kami nilai netral karena menambah utang baru sebesar Rp10 miliar, namun dananya langsung dipakai untuk membeli mesin produksi dan menambah modal kerja, bukan untuk menambal masalah keuangan. Pos yang tersentuh adalah beban bunga, yaitu biaya atas pinjaman yang harus dibayar MEDS sebesar 11 persen per tahun selama 48 bulan, yang akan mengurangi laba bersih ke depan meski besarannya belum tentu signifikan dibanding skala usaha perseroan. Yang perlu dipantau adalah apakah mesin dan modal kerja baru ini benar-benar terealisasi menjadi tambahan kapasitas produksi dan pendapatan, sebab kalau tidak, cicilan bulanan justru hanya menambah beban arus kas MEDS hingga pinjaman lunas. Perlu dicatat pula bahwa sebagian jaminan berupa tanah berstatus SHGB atas nama pribadi Direktur Utama Yenny Marlina dan Jemmy Kurniawan ikut diikat untuk menjamin utang perusahaan ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Perolehan Fasilitas Kredit"
+ },
+ {
   "slug": "hpe-dan-hr-emas-turun-4-5-persen-di-periode-kedua-desember",
   "category": "Industri",
   "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
@@ -23015,8 +23166,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tcpi-6-januari-private-placement-maks-10-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TCPI 6 Januari: [Private Placement] Maks 10% Saham Baru",
-  "deck": "TCPI menggelar RUPSLB 6 Januari 2027 untuk meminta restu pemegang saham independen atas private placement hingga 10 persen saham baru, memperbarui rencana 2025 yang belum terealisasi.",
+  "title": "RUPSLB TCPI 6 Januari: [Pemanggilan] Resmi Terbit, PMTHMETD 10%",
+  "deck": "TCPI resmi menerbitkan surat pemanggilan RUPSLB 6 Januari 2027, menambahkan agenda pemberian kuasa ke direksi untuk PMTHMETD dan tenggat kuasa elektronik 4 Januari pukul 12.00 WIB.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T16:17:48",
@@ -23026,41 +23177,47 @@ var ARTICLES = [
   "tags": [
    "TCPI",
    "RUPSLB",
-   "Private Placement",
-   "PMTHMETD"
+   "PMTHMETD",
+   "Private Placement"
   ],
   "body": [
-   "PT Transcoal Pacific Tbk (TCPI) akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 14.00 WIB di Caroline Astor Ballroom I, The St. Regis Jakarta. Agenda utamanya adalah meminta persetujuan pemegang saham independen untuk penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), yaitu penerbitan saham baru bernilai nominal Rp100 per saham dari portepel, maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh perseroan.",
-   "Karena PMTHMETD ini bukan untuk memperbaiki posisi keuangan, aturan OJK mewajibkan persetujuan khusus dari pemegang saham independen, yakni pemegang saham yang bukan direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan perseroan. Keputusan baru sah jika rapat dihadiri lebih dari separuh saham dengan hak suara milik kelompok independen tersebut, dan disetujui oleh lebih dari separuh suara yang hadir. Jika kuorum pertama tidak tercapai, rapat kedua dan ketiga bisa digelar dengan syarat kuorum yang lebih longgar sesuai aturan OJK.",
-   "Dokumen menyebut bahwa rencana PMTHMETD ini adalah perpanjangan dari rencana serupa yang sudah disetujui RUPSLB pada 6 Januari 2025, namun belum direalisasikan oleh perseroan. Lewat RUPSLB baru ini, manajemen TCPI bermaksud memperoleh kembali restu pemegang saham independen atas rencana yang sama. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham per Senin, 14 Desember 2026 pukul 16.00 WIB, dengan pemanggilan resmi RUPS dijadwalkan 15 Desember 2026. Usulan mata acara dari pemegang saham harus diterima direksi paling lambat 8 Desember 2026, sementara pemberian kuasa elektronik lewat eASY.KSEI dibuka sampai 4 Januari 2027."
+   "PT Transcoal Pacific Tbk (TCPI) resmi mengeluarkan surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 15 Desember 2026, mengonfirmasi bahwa rapat akan digelar Rabu, 6 Januari 2027, pukul 14.00 WIB, di Caroline Astor Ballroom I, The St. Regis Jakarta. Agenda utama rapat tetap sama seperti yang diumumkan sebelumnya, yakni meminta persetujuan pemegang saham independen atas penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) berupa penerbitan saham baru bernilai nominal Rp100 per saham dari portepel, maksimal 10 persen dari jumlah saham yang telah ditempatkan dan disetor penuh.",
+   "Surat pemanggilan ini juga memuat agenda kedua yang belum disebutkan di pengumuman rencana sebelumnya, yaitu permintaan persetujuan untuk memberi wewenang dan kuasa, termasuk hak substitusi, kepada direksi perseroan untuk mengurus seluruh proses pelaksanaan PMTHMETD dan perubahan struktur permodalan, mulai dari menuangkannya dalam akta notaris, mengubah anggaran dasar, hingga melaporkannya ke instansi berwenang.",
+   "Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam daftar pemegang saham pada 14 Desember 2026 saat penutupan perdagangan di Bursa Efek Indonesia. Pemberian kuasa secara elektronik lewat eASY.KSEI atau deklarasi kehadiran paling lambat diberikan satu hari kerja sebelum rapat, yaitu Senin, 4 Januari 2027 pukul 12.00 WIB. Pemegang saham independen yang hadir juga wajib menyerahkan Surat Pernyataan Pemegang Saham Independen yang sudah diisi dan ditandatangani sebelum rapat dimulai. Proses RUPS ini dibantu notaris Rahayu Ningsih, S.H., dengan biro administrasi efek PT Adimitra Jasa Korpora.",
+   "Rencana PMTHMETD ini merupakan perpanjangan dari rencana serupa yang sudah disetujui RUPSLB pada 6 Januari 2025, namun belum direalisasikan oleh perseroan hingga kini. Karena PMTHMETD ini bukan untuk memperbaiki posisi keuangan, aturan Otoritas Jasa Keuangan mewajibkan persetujuan khusus dari pemegang saham independen, yaitu pemegang saham yang bukan direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan perseroan. Keputusan baru sah jika rapat dihadiri lebih dari separuh saham dengan hak suara milik kelompok independen tersebut, dan disetujui oleh lebih dari separuh suara yang hadir, dengan kuorum yang lebih longgar berlaku jika rapat kedua atau ketiga diperlukan."
   ],
   "fotoAdegan": "A tugboat towing a loaded coal barge along a calm tropical coastline under afternoon light",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham minoritas TCPI, karena perseroan kembali meminta izin menerbitkan saham baru tanpa memberi hak memesan efek terlebih dahulu kepada pemegang saham lama, hingga 10 persen dari saham yang sudah ada, tanpa menyebut calon pembeli atau tujuan penggunaan dananya. Penerbitan saham baru menambah jumlah saham beredar, sehingga laba per saham dan persentase kepemilikan pemegang saham yang tidak ikut serta bisa terdilusi, sementara ekuitas perseroan baru akan bertambah kalau penambahan modal ini benar-benar terlaksana dan dananya cair. Yang perlu dicermati adalah hasil pemungutan suara pemegang saham independen pada RUPSLB 6 Januari 2027, sebab rencana serupa yang disetujui pada RUPSLB 6 Januari 2025 ternyata tidak pernah direalisasikan, sehingga belum jelas apakah rencana kali ini akan benar-benar dijalankan.",
+  "takeaway": "Laporan ini tetap condong negatif bagi pemegang saham minoritas TCPI, karena pemanggilan resmi ini mengonfirmasi perseroan melanjutkan rencana penerbitan saham baru tanpa hak memesan efek terlebih dahulu hingga 10 persen, dan kini menambahkan agenda pemberian kuasa luas kepada direksi untuk mengurus seluruh prosesnya tanpa rincian lebih lanjut soal calon pembeli atau penggunaan dananya. Penambahan saham sebesar itu memperbesar jumlah saham beredar, sehingga laba per saham dan persentase kepemilikan pemegang saham yang tidak ikut serta berpotensi terdilusi, sementara ekuitas perseroan baru akan bertambah kalau penambahan modal ini benar-benar terlaksana dan dananya cair. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pemegang saham independen pada RUPSLB 6 Januari 2027, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada 4 Januari 2027 pukul 12.00 WIB, mengingat rencana serupa yang disetujui pada RUPSLB 6 Januari 2025 ternyata tidak pernah direalisasikan oleh perseroan.",
   "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-08",
-    "acara": "Batas akhir usulan mata acara RUPS dari pemegang saham"
-   },
-   {
     "tanggal": "2026-12-14",
-    "acara": "Tanggal daftar pemegang saham (DPS) berhak hadir RUPS"
+    "acara": "Tanggal daftar pemegang saham (DPS) berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-15",
-    "acara": "Tanggal pemanggilan resmi RUPSLB"
+    "acara": "Penerbitan resmi surat pemanggilan RUPSLB"
    },
    {
     "tanggal": "2027-01-04",
-    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
+    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI, pukul 12.00 WIB"
    },
    {
     "tanggal": "2027-01-06",
     "acara": "Pelaksanaan RUPSLB TCPI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T11:38:31",
+    "ringkas": "TCPI terbitkan pemanggilan RUPSLB 6 Januari, tambahkan agenda kuasa ke direksi untuk PMTHMETD, tenggat kuasa elektronik 4 Januari pukul 12.00 WIB.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TCPI_E002_28402a80-4694-40b6-ac13-bad8f50395b6-20261215113833.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Independen"
+   }
+  ],
+  "diperbarui": "2026-12-15T11:38:31"
  },
  {
   "slug": "penggabungan-ppln-pln-nd-resmi-gabung-ke-pln-es-efektif-1-november",
@@ -23370,8 +23527,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-atic-6-januari-2027-pemanggilan-15-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ATIC 6 Januari 2027: [Pemanggilan] 15 Desember",
-  "deck": "ATIC akan menggelar RUPSLB pada 6 Januari 2027. Pemegang saham per 14 Desember 2026 berhak hadir, agenda resmi baru diumumkan 15 Desember 2026.",
+  "title": "RUPSLB ATIC 6 Januari 2027: [Agenda] Ubah Pasal Direksi-Komisaris",
+  "deck": "Pemanggilan resmi RUPSLB ATIC 6 Januari 2027 terbit, agenda tunggalnya mengubah Anggaran Dasar soal pengunduran diri direksi-komisaris dan jumlah anggota Dewan Komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T14:13:50",
@@ -23381,40 +23538,39 @@ var ARTICLES = [
   "tags": [
    "ATIC",
    "RUPSLB",
-   "Anabatic Technologies",
-   "Pasar Modal"
+   "Anggaran Dasar",
+   "Tata Kelola"
   ],
   "body": [
-   "PT Anabatic Technologies Tbk (ATIC) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 10.00 WIB, di Ruang Auditorium, Graha Anabatic Lantai 12, Jalan Scientia Boulevard Kavling U2, Summarecon Serpong, Tangerang. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau di rekening efek KSEI per Senin, 14 Desember 2026 pukul 16.00 WIB. Agenda lengkap rapat belum diumumkan dalam surat ini, Perseroan baru akan menerbitkannya lewat pemanggilan resmi pada Selasa, 15 Desember 2026, melalui situs Bursa Efek Indonesia, situs KSEI, dan situs perusahaan.",
-   "Perseroan memberi kesempatan kepada pemegang saham untuk mengusulkan mata acara rapat. Usulan beserta alasannya harus disampaikan tertulis kepada Direksi paling lambat tujuh hari kalender sebelum pemanggilan, yaitu Selasa, 8 Desember 2026 pukul 16.00 WIB, sesuai Pasal 10 ayat (10) Anggaran Dasar Perseroan dan Pasal 16 POJK No. 15/2020. Untuk pemegang saham yang tidak bisa hadir secara fisik, Anabatic mengimbau penggunaan fasilitas kuasa elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Fasilitas ini bisa dipakai sejak tanggal pemanggilan 15 Desember 2026 sampai sehari sebelum rapat, yaitu 5 Januari 2027."
+   "PT Anabatic Technologies Tbk (ATIC) menerbitkan pemanggilan resmi untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 6 Januari 2027, pukul 10.00 WIB, di Ruang Auditorium, Graha Anabatic Lantai 12, Jalan Scientia Boulevard Kavling U2, Summarecon Serpong, Tangerang. Pemanggilan yang terbit Selasa, 15 Desember 2026 ini sekaligus membuka agenda yang sebelumnya dirahasiakan: satu-satunya mata acara RUPSLB adalah persetujuan perubahan Anggaran Dasar Perseroan, yaitu Pasal 12 ayat (4) dan ayat (6) serta Pasal 15 ayat (1), (4), (5), dan (6).",
+   "Menurut penjelasan resmi perusahaan, perubahan itu menyangkut jangka waktu dan tata cara pengunduran diri anggota Direksi dan Dewan Komisaris, serta ketentuan mengenai jumlah anggota Dewan Komisaris Perseroan. Anabatic menyebut perubahan ini untuk menyelaraskan Anggaran Dasar dengan peraturan yang berlaku dan memperkuat tata kelola perusahaan yang baik.",
+   "Ketentuan yang sudah diumumkan sebelumnya tetap berlaku: pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per Senin, 14 Desember 2026 pukul 16.00 WIB. Bagi yang tidak bisa hadir fisik, Perseroan menyediakan mekanisme kuasa elektronik lewat aplikasi eASY.KSEI di tautan akses.ksei.co.id, yang bisa dipakai sejak tanggal pemanggilan ini sampai sehari sebelum rapat, yaitu 5 Januari 2027.",
+   "Bahan-bahan RUPSLB, termasuk penjelasan lengkap agenda, sudah bisa diakses di situs web Anabatic atau diambil langsung di Kantor Operasional Perseroan sejak tanggal pemanggilan ini hingga hari pelaksanaan rapat. Pemegang saham atau kuasanya diminta hadir di lokasi paling lambat pukul 09.30 WIB pada hari rapat."
   ],
   "fotoAdegan": "Empty rows of chairs facing a stage inside a modern corporate auditorium, soft morning light, Indonesia.",
-  "takeaway": "Pengumuman ini netral bagi kinerja Anabatic karena baru memberitahu rencana RUPSLB tanpa membuka agenda atau angka keuangan apa pun, jadi belum ada dampak yang bisa dinilai. Begitu agenda resmi terbit lewat pemanggilan 15 Desember 2026, baru akan terlihat apakah rapat ini menyentuh pos seperti jumlah saham beredar atau struktur modal perusahaan, yang biasa diperhatikan investor karena bisa mengubah laba per saham atau hak suara pemegang saham lama. Yang perlu dipantau pemegang saham: tenggat mengusulkan mata acara rapat pada 8 Desember 2026 pukul 16.00 WIB, pencatatan pemegang saham yang berhak hadir per 14 Desember 2026, pemanggilan resmi berisi agenda lengkap pada 15 Desember 2026, dan RUPSLB itu sendiri pada 6 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi kinerja Anabatic, sebab satu-satunya agenda yang diumumkan murni soal aturan internal perusahaan, bukan angka keuangan. Pasar biasanya mencermati agenda RUPSLB kalau ada yang menyentuh ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, karena perubahan di pos-pos itu bisa langsung mengubah nilai kepemilikan pemegang saham lama, tetapi usulan ATIC kali ini hanya mengubah aturan jangka waktu dan cara pengunduran diri direksi-komisaris serta jumlah anggota Dewan Komisaris, jadi tidak menyentuh satu pun pos tersebut. Yang perlu dipantau berikutnya adalah hasil pemungutan suara di RUPSLB pada 6 Januari 2027, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada 5 Januari 2027 bagi pemegang saham yang tidak hadir langsung.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
-   {
-    "tanggal": "2026-12-08",
-    "acara": "Tenggat pengajuan usulan mata acara RUPSLB oleh pemegang saham"
-   },
-   {
-    "tanggal": "2026-12-14",
-    "acara": "Tanggal Daftar Pemegang Saham yang berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-15",
-    "acara": "Pemanggilan resmi RUPSLB berisi agenda lengkap"
-   },
    {
     "tanggal": "2027-01-05",
     "acara": "Batas akhir pemberian kuasa elektronik e-Proxy KSEI"
    },
    {
     "tanggal": "2027-01-06",
-    "acara": "Pelaksanaan RUPSLB ATIC"
+    "acara": "Pelaksanaan RUPSLB ATIC, agenda perubahan Anggaran Dasar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T13:57:10",
+    "ringkas": "Agenda RUPSLB ATIC terungkap: perubahan Anggaran Dasar soal pengunduran diri direksi-komisaris dan jumlah anggota Dewan Komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATIC_E002_1e42992b-7c1e-455d-b409-d6e8cdb85c03-20261215135712.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-15T13:57:10"
  },
  {
   "slug": "post-koreksi-susunan-pengurus-komisaris-baru-yoedhi-swastanto",
@@ -58209,8 +58365,8 @@ var ARTICLES = [
  {
   "slug": "laba-panggil-rupslb-agendakan-perombakan-direksi-dan-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB Kedua LABA 11 Desember: RUPS Pertama [Gagal Kuorum]",
-  "deck": "Risalah resmi menunjukkan RUPSLB pertama LABA pada 30 November hanya dihadiri 38,16% pemegang saham, jauh dari syarat lebih dari separuh, sehingga agenda pergantian direksi dan komisaris ditunda ke RUPSLB kedua 11 Desember 2026.",
+  "title": "RUPSLB Kedua LABA 11 Desember: [Komisaris] Rina dan Alqindi Disetujui",
+  "deck": "RUPSLB kedua LABA 11 Desember 2026 mencapai kuorum 37,78% dan menyetujui Rina sebagai Komisaris Utama baru serta Alqindi Patriana sebagai Komisaris, menggantikan dua pejabat yang mengundurkan diri.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T16:36:02",
@@ -58220,17 +58376,17 @@ var ARTICLES = [
   "tags": [
    "LABA",
    "RUPSLB",
-   "Direksi dan Komisaris",
-   "Green Power Group"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "Ringkasan risalah resmi yang diterbitkan Green Power Group pada 2 Desember 2026 mengonfirmasi bahwa RUPSLB pertama pada 30 November 2026 hanya dihadiri pemegang saham yang mewakili 421.016.600 saham, atau 38,16% dari 1.103.402.553 saham dengan hak suara yang beredar. Jumlah itu jauh di bawah syarat kuorum, yaitu kehadiran lebih dari separuh pemegang saham, sehingga rapat yang hanya berlangsung 13 menit (pukul 10.05 sampai 10.18 WIB) itu dinyatakan tidak sah dan agenda tunggalnya, perubahan susunan direksi dan dewan komisaris, batal diputuskan. Rapat yang digelar di Axa Tower, Jakarta Selatan, itu dipimpin oleh Komisaris Independen Erik Djaja.",
-   "Karena kuorum tidak tercapai, perseroan sudah memanggil RUPSLB kedua pada Jumat, 11 Desember 2026 pukul 10.00 WIB, di lokasi yang sama, dan bisa diikuti secara daring lewat platform Easy KSEI. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per penutupan perdagangan Bursa Efek Indonesia pada 1 Desember 2026. Agendanya tetap sama seperti rapat pertama, yaitu satu mata acara tunggal berupa persetujuan pengangkatan kembali atau perubahan susunan direksi dan/atau dewan komisaris, dan sampai pemanggilan ini terbit, perseroan belum mengungkap nama kandidat yang diusulkan mengisi kursi tersebut.",
-   "Bagi pemegang saham yang memilih lewat Easy KSEI, deklarasi kehadiran, kuasa, dan pilihan suara harus disampaikan paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat. Pemegang saham atau kuasanya yang tidak menyampaikan pilihan suara sampai sesi pemungutan per mata acara ditutup otomatis dihitung sebagai abstain.",
-   "Risalah ini juga mencatat susunan direksi dan komisaris yang masih menjabat sambil menunggu keputusan RUPSLB kedua: Direksi terdiri dari Chen Xiaoxiao sebagai Direktur Utama, serta Kurnia Ngatimin dan Wahyu Eka Saputra sebagai Direktur. Dewan Komisaris terdiri dari Sutanty Jakidjan sebagai Komisaris Utama, serta Hanry Darsono dan Erik Djaja sebagai Komisaris."
+   "RUPSLB kedua PT Green Power Group Tbk (LABA) pada Jumat, 11 Desember 2026, akhirnya mencapai kuorum setelah rapat pertama gagal. Pemegang saham yang hadir mewakili 416.909.400 saham atau 37,78% dari 1.103.402.553 saham beredar, memenuhi syarat kuorum kehadiran rapat kedua yang hanya mensyaratkan minimal sepertiga saham. Lewat musyawarah mufakat tanpa suara tidak setuju maupun abstain, rapat menyetujui perubahan susunan direksi dan dewan komisaris.",
+   "Susunan baru yang disahkan: Direksi terdiri dari Chen Xiaoxiao sebagai Direktur Utama dan Wahyu Eka Saputra sebagai Direktur, setelah Kurnia Ngatimin mengundurkan diri dari kursi direktur dan kursinya tidak diisi ulang sehingga direksi kini hanya berisi dua orang. Dewan Komisaris terdiri dari Rina, S.E. sebagai Komisaris Utama menggantikan Sutanty Jakidjan, Alqindi Patriana sebagai Komisaris menggantikan Hanry Darsono, dan Erik Djaja yang tetap menjabat Komisaris Independen. Masa jabatan mereka berlaku mulai 11 Desember 2026 sampai penutupan RUPST Perseroan pada 2031.",
+   "Sebelumnya, RUPSLB pertama pada 30 November 2026 gagal memenuhi kuorum karena hanya dihadiri 421.016.600 saham atau 38,16% dari seluruh saham berhak suara, jauh di bawah syarat kehadiran lebih dari separuh pemegang saham untuk rapat pertama. Karena itu, agenda pergantian direksi dan komisaris ditunda ke rapat kedua yang ambang kuorumnya lebih rendah.",
+   "Rapat kedua berlangsung singkat, hanya tujuh menit dari pukul 10.35 sampai 10.42 WIB, digelar di Axa Tower Lantai 39, Jakarta Selatan, dan dipimpin oleh Komisaris Independen Erik Djaja. Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat selama rapat berlangsung."
   ],
   "fotoAdegan": "Empty corporate boardroom with a long table, leather chairs, and city skyline visible through floor to ceiling windows, soft morning light",
-  "takeaway": "Risalah ini tetap netral bagi fundamental Green Power Group, sebab yang gagal diputuskan hanya susunan direksi dan komisaris, bukan permodalan, arus kas, atau beban bunga perusahaan. Yang tersentuh di sini adalah tata kelola kepemimpinan: kuorum kehadiran cuma 38,16%, jauh di bawah syarat lebih dari separuh pemegang saham, yang menandakan belum ada kekuatan pemegang saham yang cukup solid untuk memutuskan arah kepemimpinan perseroan saat ini. Pos keuangan seperti ekuitas, laba per saham, atau arus kas belum tersentuh sama sekali oleh agenda ini, karena mata acaranya memang bukan soal modal atau utang. Yang perlu dipantau berikutnya adalah hasil RUPSLB kedua pada 11 Desember 2026: apakah kuorum kali ini tercapai, dan nama-nama kandidat direksi serta komisaris yang akhirnya diusulkan, sebab belum ada dokumen yang mengungkap kandidatnya sampai sekarang.",
+  "takeaway": "Keputusan ini netral bagi fundamental Green Power Group, sebab yang berubah hanya susunan kepengurusan, bukan permodalan atau arus kas perusahaan. Direksi kini hanya berisi dua orang setelah kursi Kurnia Ngatimin kosong tanpa pengganti, sementara jajaran komisaris tetap tiga orang dengan wajah baru di kursi Komisaris Utama dan Komisaris; perubahan semacam ini tidak menyentuh ekuitas, laba per saham, atau beban bunga perseroan, tapi menentukan arah kebijakan perusahaan ke depan. Satu catatan positif, ketidakpastian kepemimpinan yang menggantung sejak RUPSLB pertama gagal kuorum pada 30 November kini selesai, karena rapat kedua hanya mensyaratkan kuorum kehadiran minimal sepertiga pemegang saham dan itu sudah terpenuhi dengan 37,78%. Yang perlu dipantau berikutnya adalah langkah awal kepengurusan baru, terutama Komisaris Utama Rina yang menggantikan Sutanty Jakidjan, serta apakah direksi yang kini hanya dua orang akan ditambah lagi, mengingat masa jabatan mereka berlangsung sampai penutupan RUPST pada 2031.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -58244,17 +58400,19 @@ var ARTICLES = [
     "ringkas": "Risalah resmi: RUPSLB pertama LABA hanya dihadiri 38,16% pemegang saham, jauh dari syarat kuorum, agenda direksi-komisaris tertunda.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_LABA_E013_549bda43-4051-4d48-8621-f3076bc40ca0-20261202225545.pdf",
     "judulIdx": "Ringkasan Risalah RUPS"
-   }
-  ],
-  "diperbarui": "2026-12-02T22:55:43",
-  "jadwal": [
-   {
-    "tanggal": "2026-12-01",
-    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB kedua"
    },
    {
-    "tanggal": "2026-12-11",
-    "acara": "RUPSLB kedua LABA digelar"
+    "tanggal": "2026-12-15T14:10:00",
+    "ringkas": "RUPSLB kedua LABA 11 Desember 2026 capai kuorum, susunan direksi dan komisaris baru resmi disetujui, dipimpin Komisaris Utama baru Rina dan Dirut Chen Xiaoxiao.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_LABA_E013_fff3bba9-f911-4ef4-8554-f008f489aa32-20261215141002.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-15T14:10:00",
+  "jadwal": [
+   {
+    "tanggal": "2031-12-11",
+    "acara": "Masa jabatan direksi dan komisaris baru berakhir"
    }
   ],
   "peristiwa": "rups"
@@ -62721,8 +62879,8 @@ var ARTICLES = [
  {
   "slug": "bike-jadwalkan-rupsi-dan-rupslb-11-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB-RUPSI BIKE 11 Desember: [Agenda] Pinjaman Rp1,1 T dari PMJ",
-  "deck": "Pemanggilan resmi RUPSLB dan RUPSI BIKE terbit 19 November, mengungkap agenda RUPSI berupa persetujuan pinjaman afiliasi Rp1,1 triliun dari PMJ. Jadwal rapat tetap 11 Desember 2026.",
+  "title": "RUPSLB BIKE 11 Desember: [Pinjaman PMJ] Rp1 Triliun Ditunda",
+  "deck": "Risalah RUPSLB 11 Desember menunjukkan agenda pinjaman afiliasi Rp1 triliun dari PMJ dan penambahan KBLI ditunda menunggu izin OJK, sementara direksi, komisaris, dan domisili baru disetujui penuh.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T15:43:54",
@@ -62733,39 +62891,35 @@ var ARTICLES = [
    "BIKE",
    "RUPSLB",
    "RUPSI",
-   "transaksi afiliasi"
+   "PMJ"
   ],
   "body": [
-   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) resmi menerbitkan surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen (RUPSI) pada Kamis, 19 November 2026. Berbeda dari pengumuman sebelumnya yang baru sebatas jadwal, surat pemanggilan ini untuk pertama kali membuka agenda lengkap rapat, termasuk agenda RUPSI yang selama ini belum diketahui, yaitu persetujuan transaksi afiliasi berupa penambahan modal melalui pinjaman senilai Rp1,1 triliun dari pihak yang disebut PMJ.",
-   "Dalam RUPSLB, Direksi BIKE juga meminta persetujuan pemegang saham untuk empat agenda lain: perubahan kedudukan dan alamat kantor pusat perseroan beserta perubahan Pasal 3 Anggaran Dasar, perubahan susunan Direksi dan Dewan Komisaris berupa permohonan pengunduran diri dan/atau pengangkatan anggota baru, penegasan atas susunan pemegang saham berdasarkan data terbaru dari PT Adimitra Jasa Korpora selaku Biro Administrasi Efek dan PT Kustodian Sentral Efek Indonesia, serta penambahan klasifikasi usaha (KBLI) baru sesuai studi kelayakan yang disusun Kantor Jasa Penilai Publik.",
-   "Khusus untuk agenda pinjaman Rp1,1 triliun itu, perseroan menjelaskan bahwa persetujuannya memerlukan suara pemegang saham independen karena transaksi tersebut tergolong transaksi afiliasi yang berpotensi mengandung benturan kepentingan, mengacu pada Peraturan OJK Nomor 42/POJK.04/2020. Perseroan menyertakan laporan pendapat kewajaran (fairness opinion) dari Kantor Jasa Penilai Publik sebagai dasar rekomendasi kepada pemegang saham.",
-   "Rapat tetap digelar Jumat, 11 Desember 2026, pukul 14.00 WIB, di Jl. Prof Dr. Soepomo No. 323, Tebet, Jakarta Selatan, dengan opsi hadir secara daring lewat video conference eASY.KSEI. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Rabu, 18 November 2026. Bagi yang tidak hadir langsung, kuasa dan pilihan suara elektronik lewat eASY.KSEI, atau kuasa tertulis kepada BAE PT Adimitra, harus disampaikan paling lambat Kamis, 10 Desember 2026, pukul 16.00 WIB.",
-   "BIKE belakangan sempat mengoreksi tiga pengumuman akuisisi, yaitu FBM, PNE, dan BUM, dan mengakui ketiganya melibatkan direksi perseroan sendiri sehingga memerlukan mekanisme RUPS Independen. Dokumen pemanggilan ini tidak menyebut ketiga akuisisi tersebut dalam agendanya, sehingga agenda pinjaman Rp1,1 triliun dari PMJ tampak sebagai transaksi afiliasi yang berdiri sendiri dari tiga koreksi akuisisi sebelumnya."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan Rapat Umum Pemegang Saham Independen (RUPSI) PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) akhirnya digelar Jumat, 11 Desember 2026, pukul 14.34 sampai 14.57 WIB. Dari lima agenda yang diajukan, hanya tiga yang benar-benar diputuskan: perubahan domisili dan alamat perseroan, perombakan susunan Direksi dan Dewan Komisaris, serta penegasan data pemegang saham. Dua agenda yang paling ditunggu pasar, yaitu penambahan klasifikasi usaha (KBLI) baru dan persetujuan transaksi afiliasi berupa pinjaman modal Rp1 triliun dari PT Penajam Makmur Jaya (PMJ), justru ditunda. Menurut risalah notaris, penundaan terjadi karena mata acara RUPS Independen itu belum mendapatkan persetujuan dari Otoritas Jasa Keuangan (OJK).",
+   "Agenda yang disetujui penuh dengan suara 100 persen dari pemegang saham yang hadir mencakup perpindahan domisili perseroan dari Tangerang Selatan ke Jakarta Selatan, dengan alamat baru di Jalan Prof. Dr. Soepomo Nomor 323, Tebet Barat, Jakarta Selatan. Pemegang saham juga menyetujui pemberhentian seluruh direksi dan komisaris lama, lalu mengangkat susunan baru: Reymondus Wicaksono Triseptoari sebagai Direktur Utama, Muhamad Kuswandi dan Sintami sebagai Direktur, Sendi sebagai Komisaris Utama, dan Chen Qianshu sebagai Komisaris Independen. Rapat turut menegaskan komposisi pemegang saham per 18 November 2026, yaitu PT Penajam Makmur Jaya menguasai 969.174.700 lembar saham, Sendi 76.269.740 lembar saham, dan sisanya 248.471.964 lembar saham dimiliki publik.",
+   "Rapat ini adalah kelanjutan dari surat pemanggilan RUPSLB-RUPSI yang terbit 19 November 2026, yang untuk pertama kali membuka agenda pinjaman afiliasi dari PMJ. Angka pinjaman yang tertulis eksplisit dalam risalah notaris, Rp1.000.000.000.000 atau satu triliun rupiah, sedikit berbeda dari angka Rp1,1 triliun yang disebut dalam pemanggilan sebelumnya. Transaksi ini tetap memerlukan suara pemegang saham independen karena tergolong transaksi afiliasi yang berpotensi mengandung benturan kepentingan sesuai Peraturan OJK Nomor 42/POJK.04/2020, dan baru bisa dilaksanakan setelah BIKE mendapat izin OJK untuk menggelar RUPS Independen."
   ],
   "fotoAdegan": "Rows of empty formal chairs facing a small stage in a corporate conference hall, soft morning light, no visible signage.",
-  "takeaway": "Pemanggilan ini condong negatif bagi BIKE, karena agenda RUPSI yang akhirnya terungkap justru meminta persetujuan menambah utang baru senilai Rp1,1 triliun dari pihak berafiliasi, nilai yang besar untuk emiten seukuran BIKE, dan transaksi ini butuh mekanisme Independen karena berpotensi benturan kepentingan. Pos yang tersentuh adalah beban bunga dan arus kas, sebab pinjaman baru berarti ada bunga dan cicilan pokok yang harus dibayar perseroan ke depan, mengurangi kas yang bisa dipakai untuk operasional atau ekspansi; perubahan susunan Direksi dan Komisaris yang diajukan dalam rapat yang sama turut menyentuh tata kelola perseroan. Yang perlu dipantau pemegang saham adalah hasil pemungutan suara RUPSLB dan RUPSI pada 11 Desember 2026, khususnya apakah pemegang saham independen, yang suaranya tidak menghitung pihak berafiliasi dengan PMJ, menyetujui pinjaman tersebut, serta batas akhir pemberian kuasa elektronik pada 10 Desember 2026 pukul 16.00 WIB bagi yang tak bisa hadir langsung.",
-  "sentimen": "negatif",
+  "takeaway": "Hasil rapat ini condong netral bagi BIKE: ancaman utang baru yang paling dikhawatirkan pasar, yaitu pinjaman afiliasi Rp1 triliun dari PMJ, belum terealisasi karena ditunda menunggu izin OJK, sementara perombakan direksi yang disetujui mengubah wajah manajemen tapi belum tentu memperburuk atau memperbaiki kinerja perseroan. Pos yang perlu diperhatikan adalah arus kas dan beban bunga, sebab keduanya baru akan tersentuh kalau pinjaman itu benar-benar cair, bukan sekarang; jumlah saham beredar juga tidak berubah dari rapat ini sehingga laba per saham investor publik belum terdilusi. Yang perlu dipantau pemegang saham selanjutnya adalah jadwal pelaksanaan ulang RUPS Independen untuk dua agenda yang tertunda, penambahan KBLI dan pinjaman Rp1 triliun dari PMJ, begitu BIKE mengantongi persetujuan OJK, karena dokumen ini sendiri belum mencantumkan tanggal barunya.",
+  "sentimen": "netral",
   "pembaruan": [
    {
     "tanggal": "2026-11-19T19:47:10",
     "ringkas": "Pemanggilan resmi RUPSLB-RUPSI BIKE terbit, mengungkap agenda RUPSI: persetujuan pinjaman afiliasi Rp1,1 triliun dari PMJ.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/105443359a_d31c443de1.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   },
+   {
+    "tanggal": "2026-12-15T14:15:59",
+    "ringkas": "RUPSLB 11 Desember menyetujui direksi dan domisili baru, tapi menunda pinjaman Rp1 triliun dari PMJ serta KBLI baru menunggu izin OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BIKE_E013_d4c05a1d-774e-4283-bee4-bc3613bf4f07-20261215141602.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-19T19:47:10",
+  "diperbarui": "2026-12-15T14:15:59",
   "jadwal": [
    {
-    "tanggal": "2026-11-18",
-    "acara": "Recording date pemegang saham berhak hadir RUPSLB/RUPSI"
-   },
-   {
-    "tanggal": "2026-12-10",
-    "acara": "Batas pemberian kuasa elektronik/tertulis, pukul 16.00 WIB"
-   },
-   {
     "tanggal": "2026-12-11",
-    "acara": "RUPSLB dan RUPSI BIKE, pukul 14.00 WIB"
+    "acara": "RUPSLB-RUPSI BIKE digelar, agenda KBLI dan pinjaman PMJ ditunda"
    }
   ],
   "peristiwa": "rups"

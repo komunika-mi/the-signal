@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "csis-anak-usaha-ubah-anggaran-dasar-izinkan-dividen-interim",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: Anak Usaha Ubah Anggaran Dasar, [Izinkan] Dividen Interim",
+  "deck": "Entitas anak CSIS, Bogorindo Cemerlang, mengubah nilai nominal saham, klasifikasi saham, dan aturan dividen interim setelah disahkan Kemenkumham 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T07:38:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b-20261215073856.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CSIS",
+  "tags": [
+   "CSIS",
+   "Bogorindo Cemerlang",
+   "anggaran dasar",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Cahayasakti Investindo Sukses Tbk (CSIS) melaporkan bahwa entitas anaknya, PT Bogorindo Cemerlang (BC), telah menerima pemberitahuan persetujuan perubahan anggaran dasar dari Kementerian Hukum dan Hak Asasi Manusia dengan nomor AHU-AH.01.03-0283373 tertanggal 14 Desember 2026. Persetujuan ini berdasarkan akta notaris nomor 21 tanggal 14 Desember 2026 yang dibuat oleh notaris Leolin Jayayanti.",
+   "Ada tiga pasal anggaran dasar BC yang berubah. Pasal 4 diubah terkait nilai nominal saham, Pasal 5 diubah terkait klasifikasi saham, dan Pasal 18 diubah agar BC bisa membagikan dividen interim sebelum tahun buku perusahaan berakhir. Dokumen yang diterbitkan CSIS tidak mencantumkan angka nilai nominal baru maupun rincian klasifikasi saham tersebut.",
+   "CSIS menegaskan perubahan ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan, dan tidak mengubah kepemilikan CSIS atas BC."
+  ],
+  "fotoAdegan": "Rows of newly built houses in a suburban Bogor housing development, construction cranes in the background, midday light",
+  "takeaway": "Laporan ini netral bagi CSIS, karena tidak ada angka transaksi atau perubahan kepemilikan, dan perseroan sendiri menegaskan tidak ada dampak material terhadap operasional maupun keuangannya. Yang paling relevan dari tiga perubahan itu adalah pasal baru yang membuka jalan bagi BC membagikan dividen interim, yaitu pembagian laba ke pemegang saham sebelum tahun buku perusahaan selesai dihitung, karena jika benar direalisasikan ini bisa menjadi aliran kas tambahan dari anak usaha ke CSIS; sementara perubahan nilai nominal dan klasifikasi saham sifatnya teknis internal dan tidak mengubah jumlah saham CSIS yang beredar di pasar. Yang perlu dipantau berikutnya adalah apakah BC benar merealisasikan pembagian dividen interim tersebut, karena dokumen ini baru mengesahkan aturannya dan belum menyebut jumlah maupun tanggal pembagian.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Anggaran Dasar PT Bogorindo Cemerlang (“BC”) yang merupakan Entitas Anak Perseroan."
+ },
+ {
+  "slug": "smra-sulisman-graha-tambah-183-66-juta-saham-suara-jadi-6-63",
+  "category": "Aksi Korporasi",
+  "title": "SMRA: Sulisman Graha [Tambah] 183,66 Juta Saham, Suara Jadi 6,63%",
+  "deck": "Sulisman Graha membeli 183,66 juta saham SMRA pada 9-14 Desember 2026, menaikkan hak suaranya dari 5,52% menjadi 6,63%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T07:38:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-1273-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMRA",
+  "tags": [
+   "SMRA",
+   "Summarecon Agung",
+   "kepemilikan saham",
+   "pemegang saham"
+  ],
+  "body": [
+   "Sulisman Graha, pemegang saham PT Summarecon Agung Tbk (SMRA) yang bukan anggota direksi atau dewan komisaris, melaporkan ke Otoritas Jasa Keuangan bahwa ia membeli 183.660.600 lembar saham SMRA secara tidak langsung sepanjang 9 hingga 14 Desember 2026. Pembelian ini menaikkan kepemilikannya dari 910.693.100 lembar menjadi 1.094.353.700 lembar saham, sekaligus mengerek hak suaranya dari 5,52 persen menjadi 6,63 persen.",
+   "Transaksi tercatat dalam lima kali pembelian dengan tujuan investasi. Pada 9 Desember, Sulisman membeli 105.000.000 lembar seharga Rp250 per saham dan 3.000.000 lembar seharga Rp259 per saham. Pada 11 Desember, ia menambah 74.015.000 lembar seharga Rp254 per saham dan 1.345.600 lembar seharga Rp258 per saham. Pembelian terakhir pada 14 Desember sebanyak 300.000 lembar seharga Rp258 per saham.",
+   "Total tambahan saham ini setara 20,17 persen dari jumlah kepemilikan Sulisman Graha sebelum transaksi, sehingga tergolong penambahan yang cukup besar, bukan sekadar penyesuaian kecil."
+  ],
+  "fotoAdegan": "Aerial view of a mixed-use residential township with rows of houses and a shopping mall rooftop, bright midday light",
+  "takeaway": "Laporan ini condong positif bagi SMRA, karena menunjukkan penambahan kepemilikan dalam jumlah besar, setara 20 persen dari posisi sebelumnya, oleh seorang pemegang saham dalam rentang kurang dari sepekan. Yang tersentuh di sini adalah hak suara, yaitu porsi suara yang dipakai pemegang saham untuk ikut memutuskan arah perusahaan lewat RUPS, bukan arus kas atau ekuitas Summarecon sendiri, sebab transaksi ini terjadi di pasar sekunder antar investor dan tidak menambah dana segar ke kas perusahaan. Yang perlu dipantau berikutnya adalah apakah Sulisman Graha terus menambah kepemilikan pada laporan-laporan selanjutnya, karena porsinya kini sudah mendekati 7 persen dan berpotensi menggeser peta kekuatan suara pada RUPS mendatang.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "pnm-siapkan-program-disabilitas-siap-kerja-2027",
   "category": "Ketenagakerjaan",
   "title": "PNM Siapkan Program Disabilitas [Siap Kerja] 2027",

@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "csis-anak-usaha-ubah-anggaran-dasar-izinkan-dividen-interim",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: Anak Usaha Ubah Anggaran Dasar, [Izinkan] Dividen Interim",
+  "deck": "Entitas anak CSIS, Bogorindo Cemerlang, mengubah nilai nominal saham, klasifikasi saham, dan aturan dividen interim setelah disahkan Kemenkumham 14 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CSIS",
+   "Bogorindo Cemerlang",
+   "anggaran dasar",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b-20261215073856.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smra-sulisman-graha-tambah-183-66-juta-saham-suara-jadi-6-63",
+  "category": "Aksi Korporasi",
+  "title": "SMRA: Sulisman Graha [Tambah] 183,66 Juta Saham, Suara Jadi 6,63%",
+  "deck": "Sulisman Graha membeli 183,66 juta saham SMRA pada 9-14 Desember 2026, menaikkan hak suaranya dari 5,52% menjadi 6,63%.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMRA",
+   "Summarecon Agung",
+   "kepemilikan saham",
+   "pemegang saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-1273-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pnm-siapkan-program-disabilitas-siap-kerja-2027",
   "category": "Ketenagakerjaan",
   "title": "PNM Siapkan Program Disabilitas [Siap Kerja] 2027",
@@ -6477,38 +6509,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482306-pertamina-patra-niaga-salurkan-bantuan-air-bersih-bagi-warga-balikpapan"
- },
- {
-  "slug": "kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism",
-  "category": "Industri",
-  "title": "KEK Industropolis Batang Dorong Ekonomi Lewat [Sport Tourism]",
-  "deck": "Industropolis Run 2026 di KEK Batang diikuti 2.026 pelari, menandai strategi kawasan industri memadukan sport tourism dengan promosi investasi dan UMKM lokal.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/kek-industropolis-batang-dorong-ekonomi-lewat-sport-tourism.jpg",
-  "imageV": "mxc3o3ul",
-  "tags": [
-   "KEK Industropolis Batang",
-   "sport tourism",
-   "kawasan industri",
-   "UMKM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482299-industropolis-run-2026-wadah-sport-tourism-dan-promosi-investasi"
- },
- {
-  "slug": "rupslb-rlco-3-desember-2026-direktur-baru-diangkat",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB RLCO 3 Desember 2026: [Direktur] Baru Diangkat",
-  "deck": "RUPSLB RLCO pada 3 Desember 2026 menyetujui pengangkatan Chanatta Triumnack sebagai direktur baru, tanpa ada direksi atau komisaris yang mundur.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RLCO",
-   "Perubahan Direksi",
-   "RUPSLB",
-   "Abadi Lestari Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261206_RLCO_E036_f71626f9-2024-49f8-b6f9-b1e6caa64d96-20261206225212.pdf",
-  "sourceLabel": "IDX"
  }
 ];

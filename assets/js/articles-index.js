@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "hpe-dan-hr-emas-turun-4-5-persen-di-periode-kedua-desember",
+  "category": "Industri",
+  "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
+  "deck": "Kemendag menetapkan HPE dan HR emas periode 15-31 Desember 2026 turun 4,5 persen, dipicu penguatan dolar AS dan naiknya imbal hasil obligasi global yang menekan permintaan emas.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "HPE emas",
+   "harga referensi emas",
+   "Kemendag",
+   "bea keluar ekspor"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hpe-dan-hr-emas-periode-ii-desember-2026-masih-terus-lanjutkan-pelemahan",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "utang-luar-negeri-ri-naik-jadi-us-461-3-miliar-di-oktober",
+  "category": "Makroekonomi",
+  "title": "Utang Luar Negeri RI [Naik] Jadi US$461,3 Miliar di Oktober",
+  "deck": "Posisi utang luar negeri Indonesia naik tipis ke US$461,3 miliar pada Oktober 2026, didorong kenaikan utang pemerintah dan bank sentral, sementara utang swasta relatif stabil.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/pasar-ikan.jpg",
+  "tags": [
+   "utang luar negeri",
+   "Bank Indonesia",
+   "SBN",
+   "SRBI"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827026.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
   "category": "Aksi Korporasi",
   "title": "Lelang Aset WSBP: 275 Unit Peralatan [Terjual] Rp1,12 Miliar",
@@ -51,6 +83,18 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BEKS_E019_edf1a936-1f89-49c8-a270-41cbcc73849d-20261215103443.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "harga-emas-antam-turun-ke-rp2-471-000-per-gram-hari-ini",
+  "category": "Bisnis",
+  "title": "Harga [Emas Antam] Turun ke Rp2.471.000 per Gram Hari Ini",
+  "deck": "Harga emas batangan Antam turun Rp24.000 menjadi Rp2.471.000 per gram pada 15 Desember 2026, sementara harga buyback turun jadi Rp2.189.000 per gram.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-ke-rp2-471-000-per-gram-hari-ini.jpg",
+  "imageV": "mxo9zhb0",
+  "tags": [],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483742-harga-emas-antam-hari-ini-15-desember-2026-merosot-jadi-rp2471000-per-gram"
  },
  {
   "slug": "bvic-tegaskan-tak-ada-informasi-material-baru-ke-bursa",
@@ -5680,7 +5724,7 @@ var ARTICLES = [
   "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
   "deck": "Kemendag menggelar Indonesia Design Exchange 2026 selama empat hari untuk menjodohkan desainer muda dengan pelaku industri, di tengah ekspor produk kreatif yang disebut mencapai US$5,96 miliar hingga Agustus 2026.",
   "date": "7 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "ekonomi kreatif",
    "ekspor",
@@ -6459,55 +6503,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MTEL_E023A_6424e959-a57e-4afd-98f5-c70c9f636a6d-20261207130129.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "revisi-lk-menn-pendapatan-rp543-3-juta-utang-tembus-rp19-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Revisi LK MENN: Pendapatan Rp543,3 Juta, [Utang] Tembus Rp19,7 Miliar",
-  "deck": "MENN jelaskan ke Bursa kenapa laporan keuangannya direvisi dari nihil pendapatan jadi Rp543,3 juta, sementara utang usaha melonjak ke Rp19,74 miliar dengan kas hanya Rp385,7 juta.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MENN",
-   "laporan keuangan",
-   "revisi LK",
-   "likuiditas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MENN_E023A_bbfb676c-d47c-48ff-8a40-92a193b586ba-20261207120633.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "petani-malang-genjot-panen-ke-18-kali-setahun",
-  "category": "UMKM",
-  "title": "Petani Malang Genjot Panen ke [18] Kali Setahun",
-  "deck": "Program TAMENG binaan Petrokimia Gresik di Desa Tawangargo, Malang, mendorong petani panen hingga 18 kali setahun dan hemat air 65 persen, menarik perhatian tim Ketahanan Pangan.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/petani-malang-genjot-panen-ke-18-kali-setahun.jpg",
-  "imageV": "mxd00rab",
-  "tags": [
-   "petani",
-   "TAMENG",
-   "Petrokimia Gresik",
-   "Malang"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482358-tameng-binaan-petrokimia-gresik-dorong-kemandirian-petani"
- },
- {
-  "slug": "transaksi-valas-bali-tembus-rp6-26-triliun",
-  "category": "Moneter",
-  "title": "Transaksi [Valas] Bali Tembus Rp6,26 Triliun",
-  "deck": "Penukaran uang asing di money changer Bali capai Rp6,26 triliun pada triwulan I-2026, turun 4,43 persen akibat gangguan penerbangan turis dari Timur Tengah.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/transaksi-valas-bali-tembus-rp6-26-triliun.jpg",
-  "imageV": "mxd00rmp",
-  "tags": [
-   "valas",
-   "bank indonesia",
-   "wisatawan",
-   "bali"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482357-transaksi-penukaran-mata-uang-asing-di-bali-tembus-rp626-triliun"
  }
 ];

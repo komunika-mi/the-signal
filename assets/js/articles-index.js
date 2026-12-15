@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Lelang Aset WSBP: 275 Unit Peralatan [Terjual] Rp1,12 Miliar",
+  "deck": "WSBP melepas 275 unit peralatan dan cetakan non-produktif lewat lelang KPKNL Purwakarta senilai Rp1,12 miliar, serah terima rampung 14 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSBP",
+   "lelang aset",
+   "asset disposal",
+   "likuiditas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_74dc021d-dc2f-49c3-bd01-dfd399f78f53-20261215103835.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-jmas-laba-rugi-rp965-juta-di-semester-i-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose JMAS: Laba [Rugi] Rp965 Juta di Semester I 2026",
+  "deck": "Materi Public Expose Tahunan 2026 JMAS menunjukkan laba bersih anjlok 85,92% menjadi Rp398 juta sepanjang 2025, lalu berbalik rugi Rp965 juta pada semester I 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JMAS",
+   "Asuransi Jiwa Syariah",
+   "Laba Bersih",
+   "Public Expose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_JMAS_E003_94c7600c-5038-4279-94d1-9e68437e4b02-20261215103642.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "beks-deden-apriandhi-resmi-jabat-komisaris-efektif-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "BEKS: Deden Apriandhi Resmi Jabat Komisaris, [Efektif] 14 Desember",
+  "deck": "Deden Apriandhi resmi menjabat Komisaris Non Independen Bank Banten (BEKS) sejak 14 Desember 2026 setelah lolos uji kelayakan OJK.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEKS",
+   "Bank Banten",
+   "Dewan Komisaris",
+   "Tata Kelola"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BEKS_E019_edf1a936-1f89-49c8-a270-41cbcc73849d-20261215103443.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bvic-tegaskan-tak-ada-informasi-material-baru-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "BVIC Tegaskan [Tak Ada] Informasi Material Baru ke Bursa",
+  "deck": "BVIC menjawab permintaan penjelasan BEI: tidak ada informasi material baru dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BVIC",
+   "Bank Victoria",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BVIC_E023A_62168208-e510-45b0-8625-bcd1b8707130-20261215100902.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dgns-investasi-nss-rp10-miliar-via-promes-konvertibel",
+  "category": "Aksi Korporasi",
+  "title": "DGNS Investasi NSS Rp10 Miliar via [Promes Konvertibel]",
+  "deck": "Diagnos Laboratorium (DGNS) teken perjanjian investasi Rp10 miliar ke PT Nusantara Sehat Senantiasa, dicairkan bertahap mulai Rp5 miliar Februari 2027.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DGNS",
+   "Nusantara Sehat Senantiasa",
+   "convertible note",
+   "investasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E019_ca73358a-49d9-4f12-b652-bf6365f9460a-20261215100714.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bino-turun-7-9-desember-bursa-minta-penjelasan-refloat-tertunda",
+  "category": "Aksi Korporasi",
+  "title": "BINO Turun 7% 9 Desember, Bursa Minta Penjelasan: [Refloat] Tertunda",
+  "deck": "Saham BINO turun 7 persen ke Rp93 dengan volume melonjak drastis pada 9 Desember 2026. Bursa minta penjelasan, dan rencana refloat pemegang saham utama masih tertunda.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BINO",
+   "Perma Plasindo",
+   "refloat",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c-20261215094145.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "saksi-cabut-keterangan-di-sidang-kppu-tender-pasar-ciparay",
   "category": "Bisnis",
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
@@ -899,15 +995,15 @@ var ARTICLES = [
  {
   "slug": "pefindo-pertahankan-peringkat-inkp-di-ida",
   "category": "Aksi Korporasi",
-  "title": "Obligasi Tahap IV INKP Rp1,5 Triliun: [Dicatatkan] di BEI 18 Desember",
-  "deck": "INKP menerbitkan Obligasi Tahap IV Rp1,5 triliun, Sukuk Mudharabah Tahap IV Rp500 miliar, dan Obligasi USD Tahap III US$25 juta, dicatatkan di BEI 18 Desember 2026.",
+  "title": "Obligasi Tahap IV INKP: [Hasil] Rp1,15 Triliun, di Bawah Pagu Rp1,5 T",
+  "deck": "Penawaran Obligasi, Sukuk Mudharabah, dan Obligasi USD Tahap IV/III INKP ditutup: realisasi Rp1,153 triliun, Rp165,2 miliar, dan US$5,485 juta, di bawah pagu maksimal sebelumnya.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "INKP",
-   "Obligasi Berkelanjutan",
+   "Obligasi Korporasi",
    "Sukuk Mudharabah",
-   "Pasar Modal"
+   "Obligasi USD"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf",
   "sourceLabel": "IDX"
@@ -2082,15 +2178,15 @@ var ARTICLES = [
  {
   "slug": "jatuh-tempo-obligasi-oppm-12-desember-delisting-rp970-miliar",
   "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi OPPM 12 Desember: [Delisting] Rp970 Miliar",
-  "deck": "Empat seri obligasi dan sukuk OPPM senilai sekitar Rp970 miliar plus US$5,7 juta jatuh tempo 12 Desember 2026 dan berhenti diperdagangkan di BEI mulai 14 Desember 2026.",
+  "title": "Pelunasan Obligasi OPPM 14 Desember: [Pokok] Rp970 Miliar Lunas",
+  "deck": "OPPM melunasi pokok empat seri obligasi dan sukuk senilai sekitar Rp970 miliar plus US$5,7 juta via KSEI pada 14 Desember 2026, sehari sebelum efek ini resmi delisting dari BEI.",
   "date": "11 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "OPPM",
    "obligasi",
-   "sukuk",
-   "jatuh tempo"
+   "pelunasan utang",
+   "delisting"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261211163751.pdf",
   "sourceLabel": "IDX"
@@ -4739,15 +4835,15 @@ var ARTICLES = [
  {
   "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",
   "category": "Aksi Korporasi",
-  "title": "Buyback BUDI Rp40 Miliar: [Pembelian] 9 Des-30 Jun 2027",
-  "deck": "BUDI menyiapkan dana hingga Rp40 miliar untuk membeli kembali maksimal 200 juta saham, memanfaatkan kelonggaran OJK saat pasar bergejolak, mulai 9 Desember 2026 hingga 30 Juni 2027.",
+  "title": "Buyback BUDI Rp40 Miliar: [Periode] Dipangkas ke 8 Maret 2027",
+  "deck": "BUDI memangkas periode buyback dari 30 Juni 2027 menjadi 8 Maret 2027 dan menambahkan rincian nilai nominal saham maksimal Rp25 miliar; dana Rp40 miliar tetap.",
   "date": "8 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BUDI",
    "buyback",
-   "pembelian kembali saham",
-   "pasar modal"
+   "pasar modal",
+   "IDX"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf",
   "sourceLabel": "IDX"
@@ -6413,102 +6509,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482357-transaksi-penukaran-mata-uang-asing-di-bali-tembus-rp626-triliun"
- },
- {
-  "slug": "dividen-interim-arci-rp6-per-saham-cair-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim ARCI Rp6/Saham: Cum Dividen [Direvisi] ke 15 Desember",
-  "deck": "ARCI mengoreksi jadwal dividen interim Rp6 per saham: cum dividen mundur ke 15 Desember di pasar reguler dan 17 Desember di pasar tunai, pembayaran tetap 22 Desember 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARCI",
-   "dividen interim",
-   "koreksi jadwal",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ARCI_E007_6056dba3-e772-406a-a80f-fbecbff2fa00-20261207113353.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cadangan-devisa-ri-naik-ke-us-147-9-miliar-november",
-  "category": "Moneter",
-  "title": "Cadangan Devisa RI [Naik] ke US$147,9 Miliar November",
-  "deck": "Cadangan devisa Indonesia naik menjadi US$147,9 miliar pada akhir November 2026, didukung penerbitan sukuk dan obligasi global pemerintah di tengah pembayaran utang luar negeri yang jatuh tempo.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/rupiah-kurs.jpg",
-  "tags": [
-   "cadangan devisa",
-   "Bank Indonesia",
-   "rupiah",
-   "utang luar negeri"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "mrat-direksi-jodi-andrea-tambah-17-400-saham-hak-suara-0-44",
-  "category": "Aksi Korporasi",
-  "title": "MRAT: Direksi Jodi Andrea [Tambah] 17.400 Saham, Hak Suara 0,44%",
-  "deck": "Direksi Mustika Ratu menambah kepemilikan tidak langsung sebanyak 17.400 saham dalam tiga transaksi awal Desember, hak suaranya naik dari 0,04% menjadi 0,44%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MRAT",
-   "Mustika Ratu",
-   "kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-7732-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "go-private-igar-buyback-rp1-200-jadwal-bayar-4-tahap-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB IGAR 9 Desember: [Go Private] Disetujui, Buyback Dibuka",
-  "deck": "RUPSLB IGAR menyetujui go private dan delisting pada 9 Desember 2026. Periode penawaran buyback saham publik dibuka 10 Desember 2026 sampai 3 Februari 2027, pembayaran tahap pertama 15 Februari 2027.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IGAR",
-   "go private",
-   "buyback",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-bidik-investasi-pusat-data-ai-di-forum-naf-2026",
-  "category": "Teknologi",
-  "title": "Telkom Bidik Investasi [Pusat Data] AI di Forum NAF 2026",
-  "deck": "TelkomGroup menjajaki peluang investasi pusat data AI di New Asia Forum 2026 Bali, seiring arahan Danantara menjadikan bisnis ini prioritas dengan peta jalan yang terukur.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/telkom-bidik-investasi-pusat-data-ai-di-forum-naf-2026.jpg",
-  "imageV": "mxcraxka",
-  "tags": [
-   "Telkom",
-   "Data Center",
-   "AI",
-   "Danantara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482343-naf-2026-telkomgroup-bidik-peluang-investasi-data-center-siapkan-infrastruktur"
- },
- {
-  "slug": "public-expose-agii-10-desember-laba-bersih-9m26-melonjak-79",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose AGII: [CAPEX] 2027 Ditargetkan Rp380 Miliar",
-  "deck": "Dalam sesi tanya jawab Public Expose 10 Desember yang dihadiri 31 peserta, manajemen AGII memaparkan rencana CAPEX 2027 sekitar Rp380 miliar dan target margin EBITDA tetap di atas 30 persen.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGII",
-   "Public Expose",
-   "CAPEX 2027",
-   "Laba Bersih 9M26"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E003_d192a39c-ac0d-4af9-87c4-b592af36dfb3-20261207095420.pdf",
-  "sourceLabel": "IDX"
  }
 ];

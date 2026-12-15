@@ -3,6 +3,182 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Lelang Aset WSBP: 275 Unit Peralatan [Terjual] Rp1,12 Miliar",
+  "deck": "WSBP melepas 275 unit peralatan dan cetakan non-produktif lewat lelang KPKNL Purwakarta senilai Rp1,12 miliar, serah terima rampung 14 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T10:38:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_74dc021d-dc2f-49c3-bd01-dfd399f78f53-20261215103835.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSBP",
+  "tags": [
+   "WSBP",
+   "lelang aset",
+   "asset disposal",
+   "likuiditas"
+  ],
+  "body": [
+   "PT Waskita Beton Precast Tbk (WSBP) menuntaskan lelang atas 275 unit atau set peralatan dan cetakan non-produktif miliknya melalui Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Purwakarta. Lelang dilakukan secara elektronik dengan metode penawaran tertulis terbuka, berlangsung dari 19 hingga 25 November 2026, merujuk pada Surat Keputusan Direksi WSBP Nomor 5/SK/WBP/PEN/2026 tanggal 27 Januari 2026 tentang penghapusbukuan dan penjualan aset tetap perseroan.",
+   "Aset yang dilelang tersebar di tiga pabrik. Plant Karawang melepas 7 set cetakan MCB. Plant Sadang melepas porsi terbesar berupa 1 unit mobile crane, 20 unit impact tool, 5 unit bar bender, 2 unit bar cutter, 1 unit concrete vibrator converter, 1 unit stressing machine, serta berbagai cetakan tetrapod, cetakan jaring laba-laba, cetakan MCB, dan cetakan spun pile dengan total ratusan set. Plant Kalijati menyumbang 117 set cetakan tetrapod. Nilai buku aset-aset ini di laporan keuangan audited Desember 2024 tercatat Rp0, sementara nilai limit lelang berdasarkan penilaian independen Kantor Jasa Penilai Publik Firdaus, Ali dan Rekan per 31 Agustus 2026 ditetapkan Rp1.057.705.680 termasuk PPN 11 persen. Harga yang akhirnya terbentuk dari proses lelang adalah Rp1.124.705.680, juga termasuk PPN. Proses serah terima aset ke pemenang lelang berlangsung bertahap sejak 1 Desember hingga 14 Desember 2026, dan kini sudah selesai.",
+   "Dalam keterbukaan informasi ini, WSBP menyatakan transaksi tidak berdampak pada kegiatan operasional, aspek hukum, maupun kelangsungan usaha perseroan. Dari sisi keuangan, perseroan menyebut pelepasan aset ini memperkuat likuiditas serta memangkas beban pemeliharaan, penyusutan, dan penyimpanan alat yang selama ini menganggur di tiga lokasi pabrik tersebut."
+  ],
+  "fotoAdegan": "Weathered concrete pile molds and old plant machinery stacked in an open industrial yard, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi kondisi keuangan WSBP karena nilainya, Rp1,12 miliar, jauh terlalu kecil untuk mengubah gambaran besar perseroan yang per September 2026 mencatat defisiensi modal hingga Rp2,37 triliun. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar masuk ke kas perusahaan dari penjualan, serta beban operasional seperti biaya perawatan dan penyimpanan alat yang kini tidak perlu dikeluarkan lagi karena asetnya sudah berpindah tangan. Karena nilai buku akuntansi aset-aset ini sudah tercatat Rp0, seluruh hasil penjualan pada dasarnya tercatat sebagai keuntungan tambahan, meski jumlahnya kecil dibanding skala utang dan defisit modal perseroan. Proses lelang dan serah terima pada laporan ini sudah rampung per 14 Desember 2026, jadi tidak ada tenggat lanjutan dari dokumen ini; yang perlu dipantau adalah apakah langkah efisiensi semacam ini, jika berlanjut dan terakumulasi, mulai terlihat dampaknya di laporan keuangan kuartal berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Fakta Material atas Lelang Aset (Asset Disposal) atas Peralatan Non-Produktif Perseroan."
+ },
+ {
+  "slug": "public-expose-jmas-laba-rugi-rp965-juta-di-semester-i-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose JMAS: Laba [Rugi] Rp965 Juta di Semester I 2026",
+  "deck": "Materi Public Expose Tahunan 2026 JMAS menunjukkan laba bersih anjlok 85,92% menjadi Rp398 juta sepanjang 2025, lalu berbalik rugi Rp965 juta pada semester I 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T10:36:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_JMAS_E003_94c7600c-5038-4279-94d1-9e68437e4b02-20261215103642.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JMAS",
+  "tags": [
+   "JMAS",
+   "Asuransi Jiwa Syariah",
+   "Laba Bersih",
+   "Public Expose"
+  ],
+  "body": [
+   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 15 Desember 2026, menindaklanjuti rencana yang sudah diumumkan lewat surat bernomor 751/JMA-DIR/XII/2026 tertanggal 8 Desember 2026. Materi itu memuat kinerja keuangan yang memburuk. Laba bersih sepanjang 2025 anjlok 85,92 persen menjadi Rp398 juta, dari sebelumnya Rp2,83 miliar pada 2024. Pada semester pertama 2026, perusahaan bahkan berbalik mencatat rugi bersih Rp965 juta, dari laba Rp3,02 miliar pada periode yang sama tahun sebelumnya.",
+   "Penurunan laba sejalan dengan pendapatan usaha yang ikut menyusut. Pendapatan usaha 2025 turun 7,17 persen menjadi Rp73,78 miliar, dan pada semester I 2026 turun lagi 18,79 persen menjadi Rp34,10 miliar dibanding periode sama tahun lalu. Sebaliknya, total aset JMAS justru tumbuh 21,36 persen menjadi Rp371,56 miliar pada akhir 2025, lalu naik lagi 15,66 persen menjadi Rp429,77 miliar pada akhir semester I 2026, didorong kenaikan nilai investasi perusahaan. Ekuitas, yaitu kekayaan bersih milik pemegang saham, nyaris stagnan di Rp123,42 miliar pada akhir 2025 lalu turun tipis 1,65 persen menjadi Rp121,38 miliar pada pertengahan 2026.",
+   "Dana Tabarru', yaitu kas bersama yang dikumpulkan dari kontribusi peserta untuk membayar klaim dalam skema asuransi syariah, masih mencatat defisit Rp60,88 miliar pada akhir 2025, melebar 14,94 persen dari defisit Rp52,97 miliar setahun sebelumnya. Defisit itu mengecil 17,90 persen menjadi Rp49,98 miliar pada semester I 2026. Rasio kecukupan modal dana tersebut terhadap risiko klaim, yang disebut RBC Tabarru', turun dari 204,91 persen pada 2024 menjadi 120 persen pada 2025, pas di batas minimum yang ditetapkan regulator, dan bertahan di level yang sama hingga semester I 2026. Sementara itu, RBC Perusahaan yang mengukur kecukupan modal secara keseluruhan justru menguat dari 194,98 persen menjadi 296,75 persen pada 2025, dan tercatat 281,96 persen pada semester I 2026.",
+   "Materi ini juga memuat rencana strategis 2027 yang menargetkan rasio beban operasional terhadap pendapatan kontribusi di angka 12,05 persen dan rasio beban komisi 11,3 persen, serta komitmen memperkuat permodalan agar memenuhi ketentuan modal minimum sesuai Peraturan OJK Nomor 23 Tahun 2023 dengan tenggat 2028. Susunan direksi yang dicantumkan terdiri dari Basuki Agus sebagai Direktur Utama, Gus Imron Gunasendjaja sebagai Direktur Pemasaran, dan Aji Darmaji sebagai Direktur Operasional. Di jajaran komisaris, kursi Komisaris Utama masih kosong karena kandidatnya masih menjalani proses uji kemampuan dan kepatuhan (fit and proper test) sesuai ketentuan OJK, sementara dua Komisaris Independen yang menjabat adalah Ahmad Nugraha dan Dhimas Achmad Sidharta."
+  ],
+  "fotoAdegan": "Insurance customer service agents in modest attire assisting an elderly client at a branch office desk in Jakarta, warm lighting",
+  "takeaway": "Materi ini condong negatif karena laba bersih yang sudah anjlok sepanjang 2025 berbalik jadi rugi pada semester pertama 2026, sementara pendapatan usaha ikut menyusut dua periode berturut-turut. Yang tersentuh adalah laba bersih dan ekuitas, yaitu modal bersih pemegang saham yang jadi dasar perhitungan return on equity atau imbal hasil atas modal; ekuitas JMAS memang baru turun tipis 1,65 persen, tapi arah labanya yang berbalik rugi patut diwaspadai pelaku pasar. Dana Tabarru', kas bersama peserta untuk membayar klaim, juga masih defisit meski mengecil pada semester I 2026, dan rasio kecukupan modalnya (RBC Tabarru') pas di batas minimum 120 persen yang ditetapkan regulator sehingga ruang geraknya tipis. Yang perlu dipantau berikutnya adalah apakah rugi ini berlanjut atau terkoreksi pada kinerja semester kedua 2026, rampungnya proses uji kemampuan dan kepatuhan calon Komisaris Utama yang masih kosong, serta realisasi penguatan permodalan yang ditarget perusahaan rampung pada 2028 sesuai aturan OJK.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "beks-deden-apriandhi-resmi-jabat-komisaris-efektif-14-desember",
+  "category": "Aksi Korporasi",
+  "title": "BEKS: Deden Apriandhi Resmi Jabat Komisaris, [Efektif] 14 Desember",
+  "deck": "Deden Apriandhi resmi menjabat Komisaris Non Independen Bank Banten (BEKS) sejak 14 Desember 2026 setelah lolos uji kelayakan OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T10:34:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BEKS_E019_edf1a936-1f89-49c8-a270-41cbcc73849d-20261215103443.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEKS",
+  "tags": [
+   "BEKS",
+   "Bank Banten",
+   "Dewan Komisaris",
+   "Tata Kelola"
+  ],
+  "body": [
+   "PT Bank Pembangunan Daerah Banten Tbk (BEKS) mengumumkan pengangkatan Deden Apriandhi sebagai Komisaris Non Independen, efektif sejak 14 Desember 2026. Pengangkatan ini ditetapkan lewat Surat Keputusan Dewan Komisaris Nomor 020/SK/KOM-BB/XII/2026 tertanggal 14 Desember 2026.",
+   "Proses ini bermula dari keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang tertuang dalam Akta PKR Nomor 03 tanggal 12 Juni 2026. Setelahnya, Otoritas Jasa Keuangan (OJK) melakukan uji kemampuan dan kepatutan terhadap Deden Apriandhi, dan hasilnya disetujui lewat Keputusan Anggota Dewan Komisioner OJK Nomor KEPR-207/D.03/2026 serta surat OJK Nomor SR-664/PB.13/2026, keduanya tertanggal 27 November 2026.",
+   "Dengan keluarnya surat keputusan internal pada 14 Desember 2026, Bank Banten menyatakan Deden Apriandhi sah mewakili perseroan dalam segala tindakan kepengurusan maupun kepemilikan, sesuai Anggaran Dasar dan peraturan perundang-undangan yang berlaku."
+  ],
+  "fotoAdegan": "Facade of a multi-story bank office building with glass windows on a city street in Indonesia, daytime, pedestrians passing by",
+  "takeaway": "Laporan ini netral bagi BEKS, karena hanya menuntaskan proses administratif yang sudah disetujui pemegang saham sejak RUPSLB Juni 2026 dan disahkan OJK pada akhir November, tanpa ada angka keuangan baru yang berubah. Pengangkatan komisaris sendiri tidak langsung mengubah ekuitas, arus kas, atau laba per saham bank, tapi pelaku pasar tetap memperhatikan siapa yang duduk di Dewan Komisaris karena merekalah yang mengawasi keputusan strategis direksi, termasuk soal permodalan bank daerah ini ke depan. Yang perlu dipantau berikutnya adalah apakah susunan Direksi dan Dewan Komisaris BEKS sudah lengkap pasca pengangkatan ini, mengingat judul laporan menyebut kemungkinan masih ada perubahan anggota direksi dan/atau komisaris lain yang belum diumumkan secara rinci di dokumen ini.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "bvic-tegaskan-tak-ada-informasi-material-baru-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "BVIC Tegaskan [Tak Ada] Informasi Material Baru ke Bursa",
+  "deck": "BVIC menjawab permintaan penjelasan BEI: tidak ada informasi material baru dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T10:09:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BVIC_E023A_62168208-e510-45b0-8625-bcd1b8707130-20261215100902.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BVIC",
+  "tags": [
+   "BVIC",
+   "Bank Victoria",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Bank Victoria International Tbk (BVIC) menyampaikan jawaban atas surat permintaan penjelasan dari Bursa Efek Indonesia pada 15 Desember 2026, melalui surat bernomor 005/CORSEC-EKS/12/26. Dalam surat itu, perseroan menjawab enam pertanyaan baku yang biasa diajukan bursa kepada emiten, antara lain soal ada tidaknya informasi atau fakta material yang belum diungkap ke publik sebagaimana diatur POJK Nomor 31/POJK.04/2015 dan Peraturan Bursa Nomor I-E tentang kewajiban penyampaian informasi.",
+   "Perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai saham maupun keputusan investor, dan tidak ada kejadian penting lain yang belum diungkapkan ke publik. BVIC juga menyatakan tidak mengetahui aktivitas pemegang saham tertentu di luar yang sudah pernah dilaporkan sesuai POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham, serta tidak memiliki rencana aksi korporasi apa pun, termasuk yang berdampak pada pencatatan sahamnya di bursa, setidaknya dalam tiga bulan mendatang.",
+   "Soal rencana pemegang saham utama terkait kepemilikan sahamnya, BVIC menyatakan menghormati hak pemegang saham utama untuk menentukan kebijakannya sendiri, namun sampai saat ini belum memperoleh informasi resmi mengenai rencana tersebut. Surat ini dijawab oleh Caprie Ardira Azhar dari divisi Corporate Secretary BVIC, sesuai kode CORSEC pada nomor suratnya."
+  ],
+  "fotoAdegan": "Exterior of a glass-facade office tower along a busy Jakarta avenue, overcast morning light, cars passing below",
+  "takeaway": "Penjelasan ini netral bagi BVIC karena isinya murni konfirmasi rutin yang membantah adanya informasi tersembunyi, bukan sinyal baru soal arah bisnis atau keuangan perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, yang disinggung justru soal kepastian informasi dan rencana pemegang saham utama, karena kalau pemegang saham utama melepas sahamnya dalam jumlah besar, hak suara pengendali bisa berubah dan itu memengaruhi siapa yang mengendalikan arah perusahaan ke depan. Dokumen ini tidak menyebut tanggal atau agenda lanjutan, jadi yang perlu dipantau adalah apakah BEI kembali mengirim permintaan serupa bila harga sahamnya bergerak tidak wajar, dan apakah pemegang saham utama akhirnya mengumumkan rencana resminya soal kepemilikan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "dgns-investasi-nss-rp10-miliar-via-promes-konvertibel",
+  "category": "Aksi Korporasi",
+  "title": "DGNS Investasi NSS Rp10 Miliar via [Promes Konvertibel]",
+  "deck": "Diagnos Laboratorium (DGNS) teken perjanjian investasi Rp10 miliar ke PT Nusantara Sehat Senantiasa, dicairkan bertahap mulai Rp5 miliar Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T10:07:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E019_ca73358a-49d9-4f12-b652-bf6365f9460a-20261215100714.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DGNS",
+  "tags": [
+   "DGNS",
+   "Nusantara Sehat Senantiasa",
+   "convertible note",
+   "investasi"
+  ],
+  "body": [
+   "PT Diagnos Laboratorium Utama Tbk (DGNS) menandatangani Perjanjian Berlangganan Bersyarat atas Surat Promes Konvertibel pada 14 Desember 2026 sehubungan dengan rencana investasi di PT Nusantara Sehat Senantiasa (NSS). NSS beserta tiga anak usahanya, yaitu PT Kehamilan Sehat Sejahtera, PT Senantiasa Sehat Selalu, dan PT Anugerah Sehat Senantiasa, menjalankan jaringan klinik kehamilan, kesuburan, maternitas, dan pediatrik dengan merek Kehamilan Sehat. Selain DGNS dan NSS, perjanjian ini juga melibatkan dua pendiri NSS, yaitu Agus Jatmika Soegiarto dan Tjoa Kian Kok, serta tujuh pemegang saham lain NSS, yaitu Donny Rozali, Santos, Siau Supirman, Jefriezal, Lysmuna, PT Garam Ventura Indonesia, dan PT Bersama Karta Asia.",
+   "Berdasarkan perjanjian itu, DGNS akan mengambil bagian atas surat promes konvertibel yang diterbitkan NSS dengan total pokok Rp10 miliar, dicairkan bertahap sesuai kebutuhan belanja modal NSS. Pencairan tahap pertama sebesar Rp5 miliar akan dilakukan pada Tanggal Penyelesaian yang direncanakan 8 Februari 2027. Surat utang ini berbunga 15 persen per tahun dan jatuh tempo pada 31 Desember 2029. Pada saat jatuh tempo, atau lebih awal sesuai ketentuan perjanjian, pokok yang sudah dicairkan akan dikonversi menjadi saham baru NSS dengan harga konversi mengacu pada delapan kali EBITDA NSS, dengan syarat nilai NSS setelah pendanaan tidak melebihi Rp200 miliar dan DGNS mendapat tidak kurang dari 5 persen saham NSS secara terdilusi penuh. Kalau syarat itu tidak terpenuhi, opsinya adalah NSS melunasi seluruh pokok beserta bunga yang sudah berjalan.",
+   "Penyelesaian transaksi masih bergantung pada sejumlah syarat pendahuluan, antara lain persetujuan RUPS NSS, pengesampingan hak memesan efek terlebih dahulu oleh pemegang saham NSS, dan tindak lanjut hasil uji tuntas. Pada tanggal penyelesaian nanti, DGNS belum otomatis mendapat saham NSS, karena dana yang sudah dicairkan berstatus pinjaman dari DGNS ke NSS sampai terjadi konversi atau pelunasan. Nilai transaksi Rp10 miliar ini setara 4,37 persen dari ekuitas DGNS per 30 September 2026, sehingga berada di bawah ambang batas transaksi material 20 persen menurut aturan OJK. Perseroan menyatakan NSS, para pendiri, dan pemegang saham lain NSS bukan pihak terafiliasi DGNS, dan dana investasi berasal dari kas internal perusahaan."
+  ],
+  "fotoAdegan": "Nurses organizing medical trolleys in a bright maternity clinic corridor, soft morning daylight through windows",
+  "takeaway": "Transaksi ini tergolong netral bagi DGNS: nilainya hanya Rp10 miliar atau 4,37 persen dari ekuitas perusahaan per akhir September 2026, jadi dampaknya ke neraca belum signifikan, sementara penyelesaiannya sendiri masih bersyarat dan belum pasti terjadi. Pos yang tersentuh adalah kas dan ekuitas DGNS: dana yang dicairkan dicatat sebagai pinjaman ke NSS sampai nanti dikonversi jadi saham atau dilunasi, jadi untuk sementara ini tidak menambah aset produktif perusahaan, hanya piutang berbunga 15 persen per tahun. Perlindungan bagi DGNS cukup jelas karena kesepakatan mematok batas atas valuasi NSS di Rp200 miliar dan memastikan DGNS tidak mendapat kurang dari 5 persen saham NSS kalau konversi terjadi, sehingga risiko kerugian akibat valuasi yang kemahalan relatif terbatas. Yang perlu dipantau berikutnya adalah Tanggal Penyelesaian yang direncanakan 8 Februari 2027, karena baru di tanggal itu terlihat apakah syarat pendahuluan seperti persetujuan RUPS NSS dan hasil uji tuntas benar-benar terpenuhi, dan DGNS wajib menyampaikan keterbukaan informasi lanjutan paling lambat dua hari kerja setelahnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material",
+  "jadwal": [
+   {
+    "tanggal": "2027-02-08",
+    "acara": "Rencana Tanggal Penyelesaian investasi DGNS ke NSS"
+   },
+   {
+    "tanggal": "2029-12-31",
+    "acara": "Jatuh tempo surat promes konvertibel DGNS ke NSS"
+   }
+  ]
+ },
+ {
+  "slug": "bino-turun-7-9-desember-bursa-minta-penjelasan-refloat-tertunda",
+  "category": "Aksi Korporasi",
+  "title": "BINO Turun 7% 9 Desember, Bursa Minta Penjelasan: [Refloat] Tertunda",
+  "deck": "Saham BINO turun 7 persen ke Rp93 dengan volume melonjak drastis pada 9 Desember 2026. Bursa minta penjelasan, dan rencana refloat pemegang saham utama masih tertunda.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T09:41:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c-20261215094145.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BINO",
+  "tags": [
+   "BINO",
+   "Perma Plasindo",
+   "refloat",
+   "volatilitas saham"
+  ],
+  "body": [
+   "Bursa Efek Indonesia melayangkan surat permintaan penjelasan kepada PT Perma Plasindo Tbk (BINO) terkait lonjakan volatilitas transaksi sahamnya pada 9 Desember 2026. Dalam surat balasannya tertanggal 15 Desember 2026, Perseroan menjelaskan bahwa pada hari itu volume transaksi saham BINO melonjak menjadi 4.388.400 saham dengan 1.135 kali transaksi, jauh di atas hari bursa sebelumnya yang hanya 27.800 saham dengan 34 kali transaksi. Harga saham ditutup turun Rp7 atau 7 persen, dari Rp100 menjadi Rp93. Pada hari yang sama IHSG turun 90,02 poin dan indeks sektor industrial turun 26,52 poin, sehingga sebagian penurunan BINO sejalan dengan pelemahan pasar secara umum.",
+   "Menjawab enam pertanyaan bursa, Corporate Secretary sekaligus Direktur BINO, Lie Fonda, menyatakan Perseroan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik sesuai POJK Nomor 31/2015 maupun ketentuan Peraturan I-E Bursa. Perseroan juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/2017 tentang laporan kepemilikan saham, serta belum memiliki rencana aksi korporasi dalam tiga bulan ke depan yang bisa memengaruhi pencatatan sahamnya di bursa.",
+   "Poin paling substantif ada pada jawaban keenam. Setelah dikonfirmasi langsung, pemegang saham utama BINO menyatakan belum ada perubahan rencana kepemilikan sahamnya. Rencana itu tetap mengacu pada upaya pemenuhan kewajiban refloat, yaitu kewajiban melepas sebagian saham ke publik agar jumlah saham yang beredar bebas memenuhi syarat minimum pencatatan di bursa. Perpanjangan waktu untuk kewajiban ini sudah diajukan ke OJK melalui surat bertanggal 31 Agustus 2026, yang dikirim lewat surat elektronik pada 4 September 2026, dan sampai saat laporan ini terbit belum ada kabar baru soal kapan kewajiban tersebut akhirnya dipenuhi."
+  ],
+  "fotoAdegan": "Workers monitoring rows of plastic sheet extrusion machines on a factory floor under bright industrial lighting",
+  "takeaway": "Laporan ini netral bagi BINO: penurunan harga 7 persen pada 9 Desember itu tidak dipicu informasi baru yang diungkap Perseroan, dan sebagian besarnya sejalan dengan pelemahan IHSG hari itu, jadi tidak ada sinyal fundamental baru yang bisa dibaca pasar. Yang justru perlu diperhatikan adalah pos jumlah saham beredar bebas ke publik, karena jawaban soal refloat menunjukkan pemegang saham utama BINO belum juga melepas porsi sahamnya sesuai kewajiban minimum itu, walau sudah meminta perpanjangan waktu sejak akhir Agustus 2026. Saham yang beredar bebas ke publiknya sedikit membuat harga gampang bergejolak seperti yang terjadi pada 9 Desember, karena transaksi kecil saja bisa menggerakkan harga secara signifikan. Yang perlu dipantau selanjutnya adalah kelanjutan permohonan perpanjangan kewajiban refloat ke OJK itu, sebab dokumen ini tidak menyebut batas waktu baru dan Perseroan hanya mengulang status permohonan yang sudah diajukan sejak Agustus, sehingga investor perlu menunggu kabar resmi berikutnya soal keputusan OJK atau langkah pelepasan saham oleh pemegang saham utama.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "saksi-cabut-keterangan-di-sidang-kppu-tender-pasar-ciparay",
   "category": "Bisnis",
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
@@ -1715,8 +1891,8 @@ var ARTICLES = [
  {
   "slug": "pefindo-pertahankan-peringkat-inkp-di-ida",
   "category": "Aksi Korporasi",
-  "title": "Obligasi Tahap IV INKP Rp1,5 Triliun: [Dicatatkan] di BEI 18 Desember",
-  "deck": "INKP menerbitkan Obligasi Tahap IV Rp1,5 triliun, Sukuk Mudharabah Tahap IV Rp500 miliar, dan Obligasi USD Tahap III US$25 juta, dicatatkan di BEI 18 Desember 2026.",
+  "title": "Obligasi Tahap IV INKP: [Hasil] Rp1,15 Triliun, di Bawah Pagu Rp1,5 T",
+  "deck": "Penawaran Obligasi, Sukuk Mudharabah, dan Obligasi USD Tahap IV/III INKP ditutup: realisasi Rp1,153 triliun, Rp165,2 miliar, dan US$5,485 juta, di bawah pagu maksimal sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T11:43:47",
@@ -1725,30 +1901,22 @@ var ARTICLES = [
   "emiten": "INKP",
   "tags": [
    "INKP",
-   "Obligasi Berkelanjutan",
+   "Obligasi Korporasi",
    "Sukuk Mudharabah",
-   "Pasar Modal"
+   "Obligasi USD"
   ],
   "body": [
-   "PT Indah Kiat Pulp & Paper Tbk (INKP) menetapkan jadwal penerbitan tahap terbaru dari tiga instrumen utang berkelanjutannya: Obligasi Berkelanjutan VI Tahap IV senilai maksimum Rp1,5 triliun, Sukuk Mudharabah Berkelanjutan V Tahap IV senilai maksimum Rp500 miliar, dan Obligasi USD Berkelanjutan III Tahap III senilai maksimum US$25 juta. Masa penawaran umum dimulai 14 Desember 2026, penjatahan pada 15 Desember, pengembalian uang pemesanan serta distribusi elektronik obligasi dan sukuk pada 17 Desember, dan pencatatan di Bursa Efek Indonesia pada 18 Desember 2026.",
-   "Obligasi Tahap IV ini terbagi dua seri: Seri A berbunga tetap 10,25 persen per tahun selama tiga tahun, dan Seri B 10,75 persen per tahun selama lima tahun, dengan pelunasan penuh di akhir masa jatuh tempo. Sukuk Mudharabah Tahap IV memakai skema bagi hasil dengan indikasi setara 10,25 persen (Seri A, tiga tahun) dan 10,75 persen (Seri B, lima tahun) per tahun. Obligasi USD Tahap III berbunga 7,00 persen (Seri A, tiga tahun) dan 7,50 persen (Seri B, lima tahun). Bunga dan bagi hasil dibayar setiap tiga bulan, dengan pembayaran pertama pada 17 Maret 2027, dan jatuh tempo pada 17 Desember 2029 untuk Seri A serta 17 Desember 2031 untuk Seri B. Penjaminan dilakukan sejumlah sekuritas antara lain Aldiracita Sekuritas, BCA Sekuritas, BNI Sekuritas, Indo Premier Sekuritas, Mandiri Sekuritas, dan Trimegah Sekuritas, dengan PT Bank KB Indonesia Tbk sebagai wali amanat.",
-   "Penerbitan tahap IV ini melanjutkan program penawaran umum berkelanjutan yang sudah berjalan sejak awal 2026. Untuk Obligasi Berkelanjutan VI, Perseroan sebelumnya sudah menerbitkan Tahap I senilai Rp628,095 miliar, Tahap II Rp2,275 triliun, dan Tahap III Rp2 triliun, dari target total Rp10 triliun. Sukuk Mudharabah Berkelanjutan V sudah menerbitkan Tahap I Rp811,105 miliar, Tahap II Rp2,331 triliun, dan Tahap III Rp1,5 triliun, dari target total Rp10 triliun. Obligasi USD Berkelanjutan III sudah menerbitkan Tahap I US$15,52 juta dan Tahap II US$13,76 juta, dari target total US$100 juta.",
-   "Dalam dokumen ini, INKP juga mencantumkan peringkat yang sudah diperoleh untuk ketiga instrumen tersebut: idA+ dari PEFINDO, yang baru saja ditegaskan ulang lewat rapat 9 Desember 2026 untuk periode pemantauan sampai 1 Desember 2027, serta peringkat irAA dari PT Kredit Rating Indonesia (KRI) untuk obligasi dan obligasi dolar, dan irAA(sy) untuk sukuk. Seluruh tahap penerbitan di bawah program ini, termasuk tahap IV, harus rampung sebelum pernyataan pendaftaran efektif berakhir masa berlakunya pada 13 Maret 2028."
+   "PT Indah Kiat Pulp & Paper Tbk (INKP) menutup masa penawaran umum Obligasi Berkelanjutan VI Tahap IV, Sukuk Mudharabah Berkelanjutan V Tahap IV, dan Obligasi USD Berkelanjutan III Tahap III pada 14 Desember 2026, dan pada 15 Desember 2026 mengumumkan hasil akhirnya. Skema penawaran ini memakai basis best effort, sehingga jumlah yang benar-benar terserap bisa lebih kecil dari pagu maksimal yang diumumkan sebelumnya, dan itu yang terjadi di ketiga instrumen: Obligasi hanya terserap Rp1.153.365.000.000 (sekitar Rp1,153 triliun) dari pagu maksimal Rp1,5 triliun, Sukuk Mudharabah terserap Rp165.201.000.000 (sekitar Rp165,2 miliar) dari pagu maksimal Rp500 miliar, dan Obligasi USD terserap US$5.485.000 (sekitar US$5,485 juta) dari pagu maksimal US$25 juta.",
+   "Obligasi Tahap IV terbagi dua seri: Seri A Rp1.067.140.000.000 dengan bunga tetap 10,25 persen per tahun selama tiga tahun, dan Seri B Rp86.225.000.000 dengan bunga tetap 10,75 persen per tahun selama lima tahun. Sukuk Mudharabah Tahap IV juga dua seri: Seri A Rp147.311.000.000 dengan nisbah pemegang sukuk 62,43 persen yang setara indikasi bagi hasil 10,25 persen per tahun selama tiga tahun, dan Seri B Rp17.890.000.000 dengan nisbah 65,48 persen setara 10,75 persen per tahun selama lima tahun. Obligasi USD Tahap III terbagi Seri A US$4.311.000 berbunga 7,00 persen per tahun selama tiga tahun, dan Seri B US$1.174.000 berbunga 7,50 persen per tahun selama lima tahun. Penjamin emisi terbesar adalah Aldiracita Sekuritas Indonesia, yang menanggung 63,71 persen porsi Obligasi dan 25,03 persen porsi Sukuk Mudharabah, sementara BCA Sekuritas menjadi penjamin terbesar untuk Obligasi USD dengan porsi 41,12 persen. Penjamin lain yang ikut menanggung emisi ini adalah BNI Sekuritas, CIMB Niaga Sekuritas, Indo Premier Sekuritas, Mandiri Sekuritas, Maybank Sekuritas Indonesia, Trimegah Sekuritas Indonesia, dan KB Valbury Sekuritas untuk Sukuk Mudharabah serta Obligasi USD.",
+   "Tahap IV ini melanjutkan program penawaran umum berkelanjutan yang sudah berjalan sejak awal 2026. Dengan tambahan realisasi Tahap IV, total Obligasi Berkelanjutan VI yang sudah diterbitkan menjadi sekitar Rp6,06 triliun dari target pagu Rp10 triliun, sementara total Sukuk Mudharabah Berkelanjutan V menjadi sekitar Rp4,81 triliun dari target pagu Rp10 triliun, dan total Obligasi USD Berkelanjutan III menjadi sekitar US$34,77 juta dari target pagu US$100 juta. Ketiga instrumen ini tetap memegang peringkat idA+ dari PEFINDO, yang ditegaskan ulang lewat rapat pemeringkatan 9 Desember 2026 untuk periode pemantauan sampai 1 Desember 2027, serta peringkat irAA dari PT Kredit Rating Indonesia untuk obligasi dan obligasi dolar, dan irAA(sy) untuk sukuk.",
+   "Bunga dan bagi hasil dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 17 Maret 2027, dan jatuh tempo pada 17 Desember 2029 untuk seluruh Seri A serta 17 Desember 2031 untuk seluruh Seri B di ketiga instrumen. Pengembalian uang pemesanan serta distribusi elektronik obligasi dan sukuk dijadwalkan 17 Desember 2026, dan ketiganya akan dicatatkan di Bursa Efek Indonesia pada 18 Desember 2026. Seluruh tahap penerbitan di bawah program ini harus rampung sebelum pernyataan pendaftaran efektif berakhir pada 13 Maret 2028."
   ],
   "fotoAdegan": "Stacks of brown paper rolls in a large pulp and paper mill warehouse, forklift moving between rows, industrial lighting",
-  "takeaway": "Laporan ini netral bagi INKP karena penerbitan Tahap IV ini sudah sesuai rencana pagu besar yang diumumkan sejak awal, bukan utang baru di luar rencana, dan dua lembaga pemeringkat tetap memberi skor yang relatif baik untuk instrumen ini. Yang tersentuh adalah beban bunga dan arus kas perusahaan, karena kupon 10,25 sampai 10,75 persen untuk rupiah dan 7 sampai 7,5 persen untuk dolar itu harus dibayar setiap tiga bulan mulai 17 Maret 2027, sementara jumlah utang obligasi dan sukuk yang beredar terus mendekati batas pagu Rp10 triliun per instrumen rupiah dan US$100 juta untuk instrumen dolar. Yang perlu dipantau berikutnya adalah pencatatan resmi di Bursa Efek Indonesia pada 18 Desember 2026, pembayaran bunga dan bagi hasil pertama pada 17 Maret 2027, serta evaluasi ulang peringkat PEFINDO saat periode pemantauan berakhir pada 1 Desember 2027.",
+  "takeaway": "Laporan penutupan penawaran Tahap IV ini netral bagi INKP: skema best effort yang dipakai memang tidak menjanjikan penyerapan penuh, dan meski ketiga instrumen hanya terserap sebagian dari pagu maksimal yang diumumkan sebelumnya, dana itu tetap masuk tanpa membuka utang baru di luar program yang sudah disetujui investor. Yang tersentuh adalah beban bunga dan arus kas, karena pokok utang yang benar-benar diterbitkan lebih kecil dari rencana awal sehingga kewajiban bunga setiap tiga bulan mulai 17 Maret 2027 juga otomatis lebih ringan dari proyeksi, sementara total obligasi dan sukuk yang sudah beredar dari program senilai Rp10 triliun ini naik jadi sekitar Rp6,06 triliun untuk obligasi dan Rp4,81 triliun untuk sukuk, serta US$34,77 juta dari pagu US$100 juta untuk obligasi dolar. Yang perlu dipantau berikutnya adalah pencatatan resmi ketiga instrumen di Bursa Efek Indonesia pada 18 Desember 2026, pembayaran bunga dan bagi hasil pertama pada 17 Maret 2027, serta apakah tahap-tahap berikutnya bisa mendekati pagu penuh sebelum pernyataan pendaftaran efektif berakhir pada 13 Maret 2028.",
   "sentimen": "netral",
   "peristiwa": "obligasi",
   "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Sertifikat PEFINDO Tentang Pemantauan Pemeringkatan atas ObligasiBerkelanjutan, Obligasi USD Berkelanjutan dan Sukuk Mudharabah Berkelanjutan PT Indah",
   "jadwal": [
-   {
-    "tanggal": "2026-12-14",
-    "acara": "Masa penawaran umum Obligasi, Sukuk Mudharabah, dan Obligasi USD Tahap IV/III dimulai"
-   },
-   {
-    "tanggal": "2026-12-15",
-    "acara": "Tanggal penjatahan"
-   },
    {
     "tanggal": "2026-12-17",
     "acara": "Pengembalian uang pemesanan dan distribusi elektronik obligasi/sukuk"
@@ -1768,6 +1936,14 @@ var ARTICLES = [
    {
     "tanggal": "2028-03-13",
     "acara": "Batas akhir masa penerbitan dari pernyataan pendaftaran efektif"
+   },
+   {
+    "tanggal": "2029-12-17",
+    "acara": "Jatuh tempo Obligasi, Sukuk, dan Obligasi USD Seri A"
+   },
+   {
+    "tanggal": "2031-12-17",
+    "acara": "Jatuh tempo Obligasi, Sukuk, dan Obligasi USD Seri B"
    }
   ],
   "pembaruan": [
@@ -1776,9 +1952,15 @@ var ARTICLES = [
     "ringkas": "INKP menjadwalkan penerbitan Tahap IV obligasi Rp1,5 triliun, sukuk Rp500 miliar, dan obligasi dolar US$25 juta, dicatat di BEI 18 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_cde3cdaf-7e0b-4b9c-9b46-292b45372190-20261214110740.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasi Tambahan dan/atau Perbaikan atas Informasi Tambahan Ringkas dalam rangka Penawaran Umum Berkelanjutan Obligasi Berkelanjutan VI Indah Kiat Pulp & Paper Tahap IV Tahun 2026, Sukuk Mudharabah Berkelanjutan V Indah Kiat Pulp & Paper Tahap IV Tahun 2026 dan Obligasi USD Berkelanjutan III Indah Kiat Pulp & Paper Tahap III Tahun 2026"
+   },
+   {
+    "tanggal": "2026-12-15T10:45:42",
+    "ringkas": "Hasil akhir penawaran Tahap IV INKP: Obligasi Rp1,153 triliun, Sukuk Rp165,2 miliar, Obligasi USD US$5,485 juta, semuanya di bawah pagu maksimal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_INKP_E019_81c70576-67d4-46ff-840f-1e5891fa6132-20261215104544.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perbaikan dan/atau Tambahan Informasi atas Informasi Tambahan Ringkas dalam rangka Penawaran Umum Berkelanjutan Obligasi Berkelanjutan VI Indah Kiat Pulp & Paper Tahap IV Tahun 2026, Sukuk Mudharabah Berkelanjutan V Indah Kiat Pulp & Paper Tahap IV Tahun 2026 dan Obligasi USD Berkelanjutan III Indah Kiat Pulp & Paper Tahap III Tahun 2026"
    }
   ],
-  "diperbarui": "2026-12-14T11:07:37"
+  "diperbarui": "2026-12-15T10:45:42"
  },
  {
   "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
@@ -3944,8 +4126,8 @@ var ARTICLES = [
  {
   "slug": "jatuh-tempo-obligasi-oppm-12-desember-delisting-rp970-miliar",
   "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi OPPM 12 Desember: [Delisting] Rp970 Miliar",
-  "deck": "Empat seri obligasi dan sukuk OPPM senilai sekitar Rp970 miliar plus US$5,7 juta jatuh tempo 12 Desember 2026 dan berhenti diperdagangkan di BEI mulai 14 Desember 2026.",
+  "title": "Pelunasan Obligasi OPPM 14 Desember: [Pokok] Rp970 Miliar Lunas",
+  "deck": "OPPM melunasi pokok empat seri obligasi dan sukuk senilai sekitar Rp970 miliar plus US$5,7 juta via KSEI pada 14 Desember 2026, sehari sebelum efek ini resmi delisting dari BEI.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T16:37:49",
@@ -3955,17 +4137,18 @@ var ARTICLES = [
   "tags": [
    "OPPM",
    "obligasi",
-   "sukuk",
-   "jatuh tempo"
+   "pelunasan utang",
+   "delisting"
   ],
   "body": [
-   "Bursa Efek Indonesia mengumumkan empat seri obligasi dan sukuk berkode OPPM resmi jatuh tempo pada 12 Desember 2026. Sejak 14 Desember 2026, keempat efek ini tidak lagi tercatat dan tidak bisa diperdagangkan di BEI. Total nilai keempat seri yang berdenominasi rupiah mencapai sekitar Rp969,89 miliar, ditambah satu seri dalam dolar Amerika senilai US$5,7365 juta.",
-   "Rinciannya, Obligasi Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode OPPM01BCN2 bernilai Rp633,865 miliar. Sukuk Mudharabah Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode SMOPPM01BCN2 bernilai Rp280,905 miliar. Obligasi USD Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode USDOPPM01BCN2 bernilai US$5,7365 juta. Obligasi Berwawasan Lingkungan Berkelanjutan I OKI Pulp & Paper Mills Tahap II Tahun 2023 Seri B berkode OPPM01BGNCN2 bernilai Rp55,115 miliar.",
-   "Keempat seri ini sama-sama berasal dari prospektus yang diterbitkan 8 Desember 2023, dengan tanggal penerbitan efek 12 Desember 2023, sehingga tenornya tepat tiga tahun hingga jatuh tempo pada 12 Desember 2026. Pengumuman bernomor Peng-JTO-00070/BEI.PP3/12-2026 ini juga melampirkan dokumen kesiapan dana dari penerbit sebagai syarat administratif sebelum efek dinyatakan jatuh tempo dan dihapus dari pencatatan bursa."
+   "PT OKI Pulp & Paper Mills (OPPM) telah melunasi pokok empat seri surat utangnya pada 14 Desember 2026 melalui PT Kustodian Sentral Efek Indonesia (KSEI), sesuai keterbukaan informasi yang disampaikan perusahaan pada 15 Desember 2026. Pelunasan ini menuntaskan kewajiban yang jatuh tempo dua hari sebelumnya, pada 12 Desember 2026.",
+   "Rincian dana yang dibayarkan: Obligasi Berkelanjutan I Tahap II 2023 Seri B (OPPM01BCN2) sebesar Rp633,865 miliar, Sukuk Mudharabah Berkelanjutan I Tahap II 2023 Seri B (SMOPPM01BCN2) sebesar Rp280,905 miliar, Obligasi USD Berkelanjutan I Tahap II 2023 (USDOPPM01BCN2) sebesar US$5.736.500, dan Obligasi Berwawasan Lingkungan Berkelanjutan I Tahap II 2023 (OPPM01BGNCN2) sebesar Rp55,115 miliar. Totalnya sekitar Rp969,89 miliar ditambah US$5,7 juta, dibayarkan penuh kepada pemegang efek.",
+   "Keempat seri ini sudah lebih dulu diumumkan Bursa Efek Indonesia sebagai jatuh tempo pada 12 Desember 2026, dengan efeknya resmi berhenti tercatat dan diperdagangkan di BEI sejak 14 Desember 2026. Keempatnya berasal dari prospektus yang diterbitkan 8 Desember 2023, dengan tanggal penerbitan efek 12 Desember 2023, sehingga tenornya tepat tiga tahun.",
+   "Dengan pelunasan ini, OPPM menyatakan tidak ada dampak lanjutan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya yang perlu diungkapkan lebih lanjut."
   ],
   "fotoAdegan": "Large rolls of paper pulp stacked inside an industrial mill warehouse, a forklift moving between rows, dim overhead lighting",
-  "takeaway": "Penilaian saya netral, karena jatuh tempo obligasi memang sudah terjadwal sejak penerbitan tiga tahun lalu dan bukan kejutan bagi pasar. Yang tersentuh adalah arus kas dan beban utang perusahaan, sebab emiten harus menyiapkan dana sekitar Rp970 miliar ditambah US$5,7 juta untuk melunasi pokok kepada pemegang obligasi dan sukuk, sementara setelah lunas beban bunga dari utang ini akan hilang dari pembukuan ke depan. Pelaku pasar biasanya memperhatikan arus kas karena dari situ terlihat apakah perusahaan benar-benar punya dana tunai untuk membayar utang yang jatuh tempo, bukan sekadar mencatat laba di atas kertas. Yang perlu dipantau berikutnya adalah apakah pelunasan pokok benar terlaksana tepat pada tanggal jatuh tempo 12 Desember 2026, sesuai dokumen kesiapan dana yang dilampirkan BEI dalam pengumuman ini.",
-  "sentimen": "netral",
+  "takeaway": "Penilaian saya condong positif, karena dokumen ini mengonfirmasi perusahaan benar-benar membayar penuh pokok utangnya tepat waktu, bukan sekadar janji atau jadwal di atas kertas. Yang tersentuh adalah arus kas dan beban utang: OPPM harus mengeluarkan dana tunai sekitar Rp970 miliar ditambah US$5,7 juta sekaligus, tetapi sebagai gantinya total utang obligasi dan sukuknya berkurang nyata dan beban bunga dari keempat seri ini akan hilang dari pembukuan ke depan. Pelaku pasar memperhatikan hal ini karena kemampuan melunasi utang besar tepat waktu, tanpa gagal bayar, menjadi bukti konkret soal kesehatan arus kas perusahaan, bukan sekadar klaim di laporan keuangan. Yang perlu dipantau berikutnya adalah laporan keuangan OPPM periode mendatang, untuk melihat bagaimana pelunasan Rp970 miliar ini tercermin pada posisi kas dan total utang perusahaan setelah efeknya resmi delisting dari BEI sejak 14 Desember 2026.",
+  "sentimen": "positif",
   "peristiwa": "obligasi",
   "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
   "jadwal": [
@@ -3975,9 +4158,18 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-14",
-    "acara": "Efek OPPM tidak lagi tercatat dan diperdagangkan di BEI"
+    "acara": "Pelunasan pokok obligasi OPPM dibayar via KSEI, efek delisting dari BEI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T09:30:44",
+    "ringkas": "OPPM resmi melunasi pokok empat seri obligasi dan sukuk senilai sekitar Rp970 miliar plus US$5,7 juta via KSEI pada 14 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OPPM_E019_5b95231f-b5f5-4418-8c6f-d239b87eb0dc-20261215093046.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Mengenai Pelunasan Obligasi, Sukuk Mudharabah, Obligasi USD, dan Obligasi Berwawasan Lingkungan"
+   }
+  ],
+  "diperbarui": "2026-12-15T09:30:44"
  },
  {
   "slug": "jatuh-tempo-obligasi-smii-rp600-miliar-delisting-bei-14-desember",
@@ -9048,8 +9240,8 @@ var ARTICLES = [
  {
   "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",
   "category": "Aksi Korporasi",
-  "title": "Buyback BUDI Rp40 Miliar: [Pembelian] 9 Des-30 Jun 2027",
-  "deck": "BUDI menyiapkan dana hingga Rp40 miliar untuk membeli kembali maksimal 200 juta saham, memanfaatkan kelonggaran OJK saat pasar bergejolak, mulai 9 Desember 2026 hingga 30 Juni 2027.",
+  "title": "Buyback BUDI Rp40 Miliar: [Periode] Dipangkas ke 8 Maret 2027",
+  "deck": "BUDI memangkas periode buyback dari 30 Juni 2027 menjadi 8 Maret 2027 dan menambahkan rincian nilai nominal saham maksimal Rp25 miliar; dana Rp40 miliar tetap.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T18:27:58",
@@ -9059,17 +9251,18 @@ var ARTICLES = [
   "tags": [
    "BUDI",
    "buyback",
-   "pembelian kembali saham",
-   "pasar modal"
+   "pasar modal",
+   "IDX"
   ],
   "body": [
-   "PT Budi Starch & Sweetener Tbk (BUDI) mengumumkan rencana pembelian kembali saham (buyback) dengan dana maksimal Rp40 miliar, memanfaatkan kelonggaran yang diberikan Otoritas Jasa Keuangan kepada emiten saat kondisi pasar dinilai berfluktuasi secara signifikan. Perusahaan membatasi pembelian pada maksimal 200 juta lembar saham, setara 5 persen dari modal disetor, jauh di bawah batas 20 persen yang sebenarnya diperbolehkan regulator dalam kondisi semacam ini. Harga pembelian dibatasi pada level Rp500 per saham, dan seluruh dana berasal dari kas internal perseroan tanpa pinjaman baru. Pelaksanaan dilakukan melalui perdagangan di Bursa Efek Indonesia dengan menunjuk PT Kay Hian Sekuritas, dahulu bernama UOB Kay Hian Sekuritas, sebagai perantara, berlangsung sejak 9 Desember 2026 sampai 30 Juni 2027. Surat keterbukaan informasi ini ditandatangani Sudarmo Tasmin selaku Wakil Presiden Direktur.",
-   "Dasar dari rencana ini adalah penetapan Otoritas Jasa Keuangan atas kondisi pasar yang berfluktuasi secara signifikan melalui surat edaran nomor S-112/D.04/2026. Dalam suratnya, perseroan mencatat Indeks Harga Saham Gabungan sempat berada di level 6.686,44 dan terkoreksi 22,67 persen secara tahunan, sementara nilai kapitalisasi seluruh pasar saham tercatat Rp11.672,34 triliun atau turun sekitar 26,36 persen secara tahunan. Kondisi itulah yang menjadi dasar hukum perseroan menjalankan buyback berpedoman pada POJK 13/2023 tentang kebijakan menjaga kinerja dan stabilitas pasar modal, serta POJK 29/2023 tentang pembelian kembali saham perusahaan terbuka.",
-   "Perseroan juga memaparkan proforma dampak buyback terhadap laporan keuangan konsolidasian per 30 September 2026. Jika seluruh dana Rp40 miliar terpakai, total aset diproyeksikan turun dari Rp4,19 triliun menjadi Rp4,15 triliun, dan total ekuitas turun dari Rp1,81 triliun menjadi Rp1,77 triliun, dengan penurunan gabungan sekitar Rp40,36 miliar termasuk potensi hilangnya pendapatan bunga deposito. Laba bersih yang dapat diatribusikan ke induk perusahaan diperkirakan turun dari Rp113,92 miliar menjadi Rp113,56 miliar, namun laba per saham dasar justru naik dari Rp25,36 menjadi Rp26,46 karena jumlah saham yang dihitung dalam rasio tersebut berkurang. Manajemen menyatakan buyback tidak akan berdampak negatif material karena modal kerja serta kas dan setara kas perseroan, yang bergerak di bisnis tepung tapioka, pemanis seperti glukosa dan fruktosa, serta karung plastik di bawah Sungai Budi Group, dinilai masih memadai untuk operasional."
+   "PT Budi Starch & Sweetener Tbk (BUDI) menyampaikan perubahan atau koreksi atas keterbukaan informasi rencana pembelian kembali saham (buyback) yang sebelumnya diumumkan 8 Desember 2026. Koreksi ini memperpendek periode pelaksanaan buyback, dari semula 9 Desember 2026 hingga 30 Juni 2027, menjadi 9 Desember 2026 hingga 8 Maret 2027. Perseroan juga menambahkan rincian perkiraan nilai nominal seluruh saham yang akan dibeli kembali, yakni maksimal Rp25 miliar, dihitung dari nilai nominal Rp125 per saham dikalikan maksimal 200 juta lembar saham yang akan dibeli.",
+   "Seluruh ketentuan lain dalam rencana buyback tidak berubah. Dana yang dicadangkan tetap maksimal Rp40 miliar, seluruhnya berasal dari kas internal perseroan tanpa pinjaman baru, dengan batas pembelian maksimal 200 juta lembar saham atau setara 5 persen dari modal disetor. Harga pembelian tetap dibatasi pada level Rp500 per saham, dan pelaksanaan tetap dilakukan melalui perdagangan di Bursa Efek Indonesia dengan menunjuk PT Kay Hian Sekuritas, dahulu bernama UOB Kay Hian Sekuritas, sebagai perantara. Rencana ini tetap berpijak pada kelonggaran yang diberikan Otoritas Jasa Keuangan melalui surat edaran nomor S-112/D.04/2026 terkait kondisi pasar yang berfluktuasi secara signifikan.",
+   "Proforma dampak buyback terhadap laporan keuangan konsolidasian per 30 September 2026 juga tidak berubah. Jika seluruh dana Rp40 miliar terpakai, total aset diproyeksikan turun dari Rp4,19 triliun menjadi Rp4,15 triliun, dan total ekuitas turun dari Rp1,81 triliun menjadi Rp1,77 triliun. Laba bersih yang dapat diatribusikan kepada pemilik entitas induk diperkirakan turun dari Rp113,92 miliar menjadi Rp113,56 miliar, namun laba per saham dasar justru naik dari Rp25,36 menjadi Rp26,46 karena jumlah saham yang dihitung dalam rasio tersebut berkurang.",
+   "Surat perubahan keterbukaan informasi ini ditandatangani Sudarmo Tasmin selaku Wakil Presiden Direktur dan disampaikan ke Otoritas Jasa Keuangan serta Bursa Efek Indonesia pada 15 Desember 2026. Perseroan menegaskan bahwa buyback tidak akan berdampak negatif material karena modal kerja serta kas dan setara kas yang dimiliki, dari bisnis tepung tapioka, pemanis seperti glukosa dan fruktosa, serta karung plastik di bawah Sungai Budi Group, dinilai masih memadai untuk operasional."
   ],
   "fotoAdegan": "Workers inspecting sacks of white starch powder on a factory conveyor belt, industrial interior, morning light",
-  "takeaway": "Laporan ini cenderung positif bagi BUDI karena buyback dibiayai penuh dari kas internal tanpa menambah utang, dan proyeksi perusahaan sendiri menunjukkan laba per saham justru naik meski laba bersih sedikit turun. Yang tersentuh di sini adalah ekuitas, yang diperkirakan menyusut tipis sekitar Rp40,36 miliar atau kurang dari 3 persen dari total ekuitas perseroan, serta laba per saham, yaitu laba bersih dibagi jumlah saham beredar, yang dipakai investor untuk menilai seberapa mahal harga saham dibanding keuntungan yang dihasilkan per lembarnya. Porsi buyback juga tergolong kecil, hanya 5 persen dari modal disetor, jauh di bawah batas 20 persen yang diizinkan regulator, sehingga dampaknya ke struktur pemegang saham dan hak suara minim. Yang perlu dipantau selanjutnya adalah realisasi pembelian saham selama periode 9 Desember 2026 sampai 30 Juni 2027, serta laporan realisasi buyback yang wajib disampaikan perseroan begitu periode itu berakhir.",
-  "sentimen": "positif",
+  "takeaway": "Koreksi ini bersifat netral bagi BUDI karena tidak mengubah besaran dana, jumlah saham, maupun harga maksimal buyback, dan semata memperpendek jendela waktu pelaksanaan serta melengkapi rincian administratif nilai nominal saham. Yang tersentuh tetap pos yang sama seperti sebelumnya, yaitu ekuitas yang berpotensi menyusut tipis sekitar Rp40,36 miliar atau kurang dari 3 persen dari total ekuitas, serta laba per saham, yakni laba bersih dibagi jumlah saham beredar yang dipakai investor menilai kewajaran harga saham dibanding keuntungan per lembarnya; laba per saham diperkirakan tetap naik meski laba bersih sedikit turun karena jumlah saham yang dihitung berkurang. Jumlah saham beredar juga jadi perhatian karena buyback akan menariknya turun hingga maksimal 200 juta lembar, meski porsinya tetap kecil yakni 5 persen dari modal disetor. Yang perlu dipantau selanjutnya adalah realisasi pembelian saham, yang kini harus rampung lebih cepat, sebelum 8 Maret 2027, bukan lagi 30 Juni 2027 seperti rencana semula, serta laporan realisasi buyback yang wajib disampaikan begitu periode tersebut berakhir.",
+  "sentimen": "netral",
   "peristiwa": "buyback",
   "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
   "jadwal": [
@@ -9082,10 +9275,23 @@ var ARTICLES = [
     "acara": "Mulai periode pembelian kembali saham"
    },
    {
-    "tanggal": "2027-06-30",
-    "acara": "Akhir periode pembelian kembali saham"
+    "tanggal": "2026-12-15",
+    "acara": "Koreksi keterbukaan informasi buyback disampaikan"
+   },
+   {
+    "tanggal": "2027-03-08",
+    "acara": "Akhir periode pembelian kembali saham (dikoreksi dari 30 Juni 2027)"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T09:59:49",
+    "ringkas": "BUDI pangkas periode buyback dari akhir Juni 2027 jadi 8 Maret 2027, tambahkan rincian nilai nominal saham maksimal Rp25 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c-20261215095951.pdf",
+    "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-15T09:59:49"
  },
  {
   "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
@@ -48436,8 +48642,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-ptpp-11-november-restrukturisasi-ditolak",
   "category": "Aksi Korporasi",
-  "title": "RUPO PTPP 11 November: Bunga ke-21 Macet, [Restrukturisasi] Ditolak",
-  "deck": "PTPP mengoreksi hasil RUPO 11 November: bunga yang telat dibayar dan diusulkan ditunda ternyata bunga ke-21, bukan ke-18. Keempat usulan restrukturisasi tetap ditolak.",
+  "title": "RUPO PTPP 29 Desember: [Panggilan] Rapat Lanjutan Soal Bunga Macet",
+  "deck": "PTPP memanggil RUPO dan RUPSu baru pada 29 Desember 2026 untuk tiga instrumen utang sekaligus, menyusul kelalaian pembayaran bunga dan bagi hasil yang terus berlanjut.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T09:20:50",
@@ -48446,18 +48652,18 @@ var ARTICLES = [
   "emiten": "PTPP",
   "tags": [
    "PTPP",
-   "Obligasi",
    "RUPO",
-   "Restrukturisasi Utang"
+   "gagal bayar",
+   "obligasi"
   ],
   "body": [
-   "PT PP (Persero) Tbk mengoreksi pengumuman hasil Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan III PTPP Tahap I Tahun 2021 Seri B yang terbit 12 November 2026. Lewat surat koreksi bertanggal 16 November 2026, perseroan memperbaiki nomor bunga yang menjadi obyek sengketa: bunga yang telat dibayar dan diusulkan mendapat keringanan ternyata bunga ke-21, bukan bunga ke-18 seperti disebutkan sebelumnya. Usulan pembayaran 1 persen per tahun juga dikoreksi, dari semula untuk bunga ke-19 dan ke-20 menjadi untuk bunga ke-22, ke-23, dan ke-24.",
-   "Hasil pemungutan suara pada RUPO yang digelar Selasa, 11 November 2026 di Park Hotel Jakarta itu tidak berubah: keempat usulan restrukturisasi tetap ditolak pemegang obligasi. Rapat dihadiri pemegang obligasi yang mewakili Rp572,3 miliar suara atau 88,73 persen dari total obligasi seri ini yang belum dilunasi sebesar Rp645 miliar, sehingga kuorum terpenuhi. Usulan pertama, yaitu waiver atas bunga ke-21 yang tidak terbayar sekaligus penundaan bunga sampai jatuh tempo 2027 tanpa denda, ditolak 97,59 persen suara berbanding 2,41 persen setuju. Usulan kedua, opsi membayar bunga 1 persen per tahun untuk bunga ke-22, ke-23, dan ke-24 dengan sisa kewajiban ditangguhkan sampai jatuh tempo 2027, ditolak tipis 50,03 persen berbanding 49,97 persen.",
-   "Usulan ketiga, pemberian kuasa kepada wali amanat PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk untuk menandatangani perubahan perjanjian, juga ditolak tipis dengan 50,90 persen berbanding 49,10 persen. Usulan keempat, yaitu pembebasan wali amanat dari segala tuntutan di kemudian hari, sebenarnya mendapat suara setuju mayoritas 61,33 persen, namun tetap dinyatakan tidak disetujui karena Perjanjian Perwaliamanatan mensyaratkan persetujuan minimal 75 persen dari suara yang hadir.",
-   "Dengan ditolaknya seluruh usulan, PTPP tetap menanggung kewajiban bunga ke-21 yang sudah telat dibayar, tanpa penangguhan atau keringanan denda, sesuai ketentuan awal perjanjian. Hasil ini sejalan dengan penolakan serupa pada RUPSu sukuk PTPP yang sudah diberitakan sebelumnya, menegaskan pola yang sama di beberapa instrumen utang perseroan."
+   "PT PP (Persero) Tbk memanggil Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Mudharabah (RUPSu) baru yang akan digelar Selasa, 29 Desember 2026 di Park Hotel Jakarta. Rapat ini mencakup tiga instrumen utang sekaligus, yaitu Obligasi Berkelanjutan III PTPP Tahap I Tahun 2021 Seri B, Sukuk Mudharabah Berkelanjutan I PTPP Tahap I Tahun 2021 Seri B, dan Obligasi Berkelanjutan III PTPP Tahap II Tahun 2022 Seri B. Agenda ketiganya sama, yakni pembahasan dan pengambilan keputusan pemegang obligasi atau sukuk atas kelalaian PTPP memenuhi kewajiban pembayaran bunga obligasi dan bagi hasil sukuk.",
+   "Panggilan ini menyusul RUPO 11 November 2026 yang menolak keempat usulan restrukturisasi atas Obligasi Tahap I Seri B, setelah bunga ke-21 telat dibayar. Usulan waiver dan penundaan bunga sampai jatuh tempo 2027 ditolak 97,59 persen suara, usulan pembayaran 1 persen per tahun untuk bunga ke-22 sampai ke-24 ditolak tipis 50,03 persen, dan pemberian kuasa kepada wali amanat untuk mengubah perjanjian ditolak 50,90 persen. Usulan pembebasan wali amanat dari tuntutan sebenarnya disetujui 61,33 persen suara, tetapi tetap gagal karena syarat minimal 75 persen tidak terpenuhi.",
+   "RUPO lanjutan ini masih diselenggarakan oleh wali amanat PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb), sama seperti rapat sebelumnya. Yang baru, panggilan kali ini juga mencantumkan Obligasi Berkelanjutan III PTPP Tahap II Tahun 2022 Seri B, seri yang sebelumnya belum pernah disebut bermasalah dalam pemberitaan soal gagal bayar PTPP, berdampingan dengan RUPSu sukuk mudharabah yang sudah lebih dulu diketahui bernasib serupa.",
+   "Ketiga rapat dijadwalkan berurutan di hari yang sama: RUPO Obligasi Tahap I Seri B pukul 08.30-10.00 WIB, RUPSu Sukuk Mudharabah pukul 10.30-12.00 WIB, dan RUPO Obligasi Tahap II Seri B pukul 13.30-15.00 WIB. Untuk ketiganya, kuorum kehadiran minimal dua pertiga dari total obligasi atau sukuk yang belum dilunasi, dan keputusan sah jika disetujui minimal separuh suara yang hadir."
   ],
   "fotoAdegan": "Construction workers on scaffolding at a tall building site in Jakarta, cranes against an overcast sky.",
-  "takeaway": "Koreksi ini tetap bernuansa negatif bagi PTPP, karena fakta intinya tidak berubah, yakni keempat usulan restrukturisasi bunga obligasi tetap kandas, sementara koreksi nomor bunga dari ke-18 menjadi ke-21 justru menunjukkan tunggakan sudah berjalan lebih panjang dari yang pertama kali diumumkan. Yang tersentuh adalah arus kas dan beban bunga perseroan, sebab tanpa keringanan, PTPP wajib membayar bunga ke-21 yang telat itu sesuai jadwal awal, sementara bunga ke-22 sampai ke-24 juga tidak mendapat penangguhan, sehingga tekanan likuiditas jangka pendek belum berkurang. Yang perlu dipantau berikutnya adalah bagaimana PTPP akhirnya melunasi tunggakan bunga ke-21 itu dan apakah wali amanat bank bjb akan menggelar RUPO lanjutan, mengingat pokok obligasi ini baru jatuh tempo pada 2027.",
+  "takeaway": "Panggilan RUPO dan RUPSu baru ini tetap bernuansa negatif bagi PTPP, karena perseroan kini meminta keputusan pemegang utang atas kelalaian pembayaran yang meluas ke tiga instrumen sekaligus, termasuk Obligasi Berkelanjutan III Tahap II Tahun 2022 Seri B yang sebelumnya belum pernah disebut bermasalah. Yang tersentuh tetap arus kas dan beban bunga perseroan, karena tanpa kesepakatan restrukturisasi, PTPP wajib membayar seluruh tunggakan bunga dan bagi hasil sesuai jadwal awal, sehingga tekanan terhadap kas berpotensi bertambah seiring bertambahnya jumlah surat utang yang berstatus gagal bayar. Yang perlu dipantau berikutnya adalah hasil tiga rapat pada 29 Desember 2026 di Park Hotel Jakarta, karena rapat ini sekaligus akan menentukan nasib obligasi Tahap I yang sudah menolak restrukturisasi, sukuk mudharabah Tahap I, dan obligasi Tahap II 2022 yang baru pertama kali masuk daftar bermasalah.",
   "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Hasil RUPO PP (Persero) Tbk",
@@ -48467,9 +48673,29 @@ var ARTICLES = [
     "ringkas": "PTPP mengoreksi nomor bunga obligasi yang telat dibayar dari ke-18 menjadi ke-21, sementara keempat usulan restrukturisasi tetap ditolak.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/c321b64f7c_e1c8f6aff6.pdf",
     "judulIdx": "Pemberitahuan Hasil RUPO PP (Persero) Tbk (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-15T11:19:48",
+    "ringkas": "PTPP memanggil RUPO dan RUPSu baru 29 Desember 2026 untuk tiga surat utang, termasuk satu seri obligasi yang baru pertama kali disebut gagal bayar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_23709fc8-c612-48f8-baa1-90a1cb0bb139-20261215111950.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk"
    }
   ],
-  "diperbarui": "2026-11-16T16:57:31"
+  "diperbarui": "2026-12-15T11:19:48",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPO Obligasi Tahap I 2021 Seri B bahas kelalaian bunga"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPSu Sukuk Mudharabah Tahap I 2021 Seri B bahas bagi hasil"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "RUPO Obligasi Tahap II 2022 Seri B bahas kelalaian bunga"
+   }
+  ]
  },
  {
   "slug": "rupsu-ptpp-11-november-restrukturisasi-sukuk-ditolak-setuju-68",
@@ -83870,8 +84096,8 @@ var ARTICLES = [
  {
   "slug": "ipac-apac-tawar-tender-rp250-saham-demi-go-private",
   "category": "Aksi Korporasi",
-  "title": "IPAC: APAC Tawar [Tender] Rp250/Saham demi Go Private",
-  "deck": "APAC Investment 2, pengendali IPAC, resmi menawarkan Rp250 per saham untuk membeli sisa 9,4 persen saham publik, bagian dari rencana go private dan delisting dari BEI.",
+  "title": "Tender Offer IPAC Efektif 14 Desember: [Penawaran] Mulai 15 Desember",
+  "deck": "OJK nyatakan efektif penawaran tender IPAC pada 14 Desember 2026; periode penawaran 15 Desember 2026-13 Januari 2027, pembayaran 22 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T15:22:26",
@@ -83880,18 +84106,47 @@ var ARTICLES = [
   "emiten": "IPAC",
   "tags": [
    "IPAC",
-   "tender sukarela",
+   "tender offer",
    "go private",
    "delisting"
   ],
   "body": [
-   "PT Era Graharealty Tbk (IPAC) melaporkan ke OJK dan BEI bahwa pemegang saham pengendalinya, APAC Investment 2 Pte. Ltd., resmi mengajukan Pernyataan Penawaran Tender Sukarela untuk membeli sebanyak-banyaknya 89.305.900 saham milik pemegang saham publik, atau 9,402 persen dari seluruh saham IPAC yang beredar. Harga yang ditawarkan Rp250 per saham, dibayar tunai. Saat ini APAC sudah menguasai 860.562.600 saham atau 90,598 persen dari total saham IPAC. Jika seluruh saham publik terserap, kepemilikan APAC akan naik menjadi 949.868.500 saham atau 100 persen, dan IPAC akan sepenuhnya menjadi perusahaan tertutup.",
-   "Penawaran ini merupakan kelanjutan dari rencana go private dan penghapusan pencatatan (delisting) saham IPAC dari Bursa Efek Indonesia yang sudah disetujui dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 20 Oktober 2026. Harga Rp250 per saham ditetapkan 45,31 persen lebih tinggi dari harga minimum Rp172,05 per saham, yaitu patokan yang dihitung dari rata-rata harga tertinggi perdagangan harian IPAC di BEI selama 90 hari sebelum pengumuman RUPSLB pada 11 September 2026, sesuai formula yang diwajibkan POJK 45/2024. Dari daftar harga harian yang dilampirkan, harga tertinggi yang pernah tercatat pada periode acuan itu adalah Rp204 pada 10 September 2026, sehingga harga tawaran Rp250 berada di atas seluruh harga harian pada periode tersebut.",
-   "Proses jual beli saham publik akan dilaksanakan melalui mekanisme crossing di BEI dengan PT Kay Hian Sekuritas sebagai perusahaan efek yang ditunjuk, dan PT Datindo Entrycom sebagai biro administrasi efek. Berdasarkan jadwal yang dilampirkan, pernyataan penawaran ini diterbitkan 23 Oktober 2026, perkiraan pernyataan efektif dari OJK pada 17 Desember 2026, periode penawaran tender sukarela diperkirakan berlangsung 21 Desember 2026 sampai 19 Januari 2027, dan tanggal pembayaran kepada pemegang saham yang menerima tawaran diperkirakan 26 Januari 2027. Pemegang saham publik yang tidak bersedia menjual sahamnya akan tetap menjadi pemegang saham IPAC setelah statusnya berubah menjadi perusahaan tertutup. Laporan ke OJK dan BEI ditandatangani oleh Direktur Utama IPAC, Darmadi Darmawangsa."
+   "Otoritas Jasa Keuangan telah menyatakan efektif Pernyataan Penawaran Tender Sukarela yang diajukan APAC Investment 2 Pte. Ltd. untuk membeli saham publik PT Era Graharealty Tbk (IPAC), dengan tanggal efektif 14 Desember 2026. Berdasarkan jadwal terbaru yang disampaikan IPAC ke OJK dan BEI pada 15 Desember 2026, periode penawaran tender kini berlangsung mulai 15 Desember 2026 sampai 13 Januari 2027, lebih cepat dari perkiraan sebelumnya yang baru dimulai 21 Desember 2026. Tanggal pembayaran kepada pemegang saham yang menerima tawaran juga dimajukan menjadi 22 Januari 2027, dari perkiraan semula 26 Januari 2027.",
+   "Jumlah saham yang ditawarkan tidak berubah, yaitu sebanyak-banyaknya 89.305.900 saham milik pemegang saham publik, atau 9,402 persen dari seluruh saham IPAC yang beredar, dengan harga tetap Rp250 per saham dibayar tunai. APAC saat ini menguasai 860.562.600 saham atau 90,598 persen dari total saham IPAC, dan jika seluruh saham publik terserap, kepemilikannya akan naik menjadi 949.868.500 saham atau 100 persen, sehingga IPAC sepenuhnya menjadi perusahaan tertutup dan sahamnya dihapus dari pencatatan BEI.",
+   "Harga Rp250 per saham ini tetap mengacu pada formula POJK 45/2024, yaitu 45,31 persen lebih tinggi dari harga minimum Rp172,05 per saham yang dihitung dari rata-rata harga tertinggi perdagangan harian IPAC di BEI selama 90 hari sebelum pengumuman RUPSLB pada 11 September 2026. Penawaran ini merupakan kelanjutan dari rencana go private dan delisting yang sudah disetujui dalam RUPSLB pada 20 Oktober 2026, dengan proses jual beli saham publik tetap dilaksanakan melalui mekanisme crossing di BEI, PT Kay Hian Sekuritas sebagai perusahaan efek yang ditunjuk, dan PT Datindo Entrycom sebagai biro administrasi efek.",
+   "Dokumen ini menegaskan tidak ada informasi material lain yang belum diungkapkan dan hingga tanggal pengumuman tidak ada keberatan dari pihak manapun atas rencana penawaran tender ini. Pemegang saham publik yang tidak bersedia menjual sahamnya akan tetap menjadi pemegang saham IPAC setelah statusnya berubah menjadi perusahaan tertutup."
   ],
   "fotoAdegan": "Real estate agents in business attire showing a furnished apartment unit to a young couple, bright daylight interior",
-  "takeaway": "Laporan ini netral bagi fundamental IPAC, karena isinya hanya pelaksanaan teknis dari rencana go private yang sudah disetujui pemegang saham sejak 20 Oktober 2026, dan harga tawaran Rp250 per saham justru berada di atas seluruh harga tertinggi harian IPAC selama 90 hari sebelum pengumuman rencana ini, jadi tidak ada indikasi pemegang saham publik dirugikan dari sisi harga. Yang tersentuh di sini adalah susunan pemegang saham dan status pencatatan IPAC, bukan kinerja keuangan seperti laba atau utang, karena bila seluruh saham publik terserap, kepemilikan APAC naik dari 90,6 persen menjadi 100 persen dan saham IPAC akan berhenti diperdagangkan di bursa sehingga publik kehilangan akses jual beli terbuka atas saham ini. Yang perlu dipantau berikutnya adalah tanggal efektif dari OJK yang diperkirakan 17 Desember 2026, periode penawaran yang diperkirakan berjalan 21 Desember 2026 sampai 19 Januari 2027, dan tanggal pembayaran kepada pemegang saham yang menerima tawaran pada 26 Januari 2027.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi fundamental IPAC, karena isinya hanya mempercepat jadwal pelaksanaan tender offer yang sudah disetujui sejak RUPSLB 20 Oktober 2026, tanpa mengubah harga Rp250 per saham maupun jumlah saham yang ditawarkan, yakni 89.305.900 saham atau 9,402 persen dari total saham IPAC. Yang tersentuh adalah susunan pemegang saham dan status pencatatan IPAC di bursa, bukan laba atau utang perusahaan, karena jika seluruh saham publik terserap, kepemilikan APAC naik dari 90,598 persen menjadi 100 persen dan saham IPAC berhenti diperdagangkan secara terbuka. Yang perlu dipantau berikutnya adalah periode penawaran tender yang kini berlangsung 15 Desember 2026 sampai 13 Januari 2027, dan tanggal pembayaran kepada pemegang saham yang menerima tawaran pada 22 Januari 2027.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T10:34:52",
+    "ringkas": "OJK nyatakan efektif tender offer IPAC per 14 Desember 2026, periode penawaran dipercepat jadi 15 Desember 2026-13 Januari 2027, pembayaran 22 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_IPAC_E019_38e1cb9f-d6fd-4357-a34b-73bcfe53a86d-20261215103454.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Dokumen dan Keterbukaan Informasi PernyataanPenawaran Tender Sukarela"
+   }
+  ],
+  "diperbarui": "2026-12-15T10:34:52",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Efektif Pernyataan Penawaran Tender Sukarela"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Mulai periode penawaran tender sukarela"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Berakhir periode penawaran tender sukarela"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Pembayaran kepada pemegang saham yang menerima tawaran"
+   }
+  ],
+  "peristiwa": "tender-offer"
  },
  {
   "slug": "spma-pengendali-lepas-1-98-juta-saham-kendali-tetap-75",

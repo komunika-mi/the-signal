@@ -3,6 +3,180 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "gtsi-jawab-bursa-kas-turun-44-7-jadi-us-16-77-juta",
+  "category": "Aksi Korporasi",
+  "title": "GTSI Jawab Bursa: [Kas] Turun 44,7% jadi US$16,77 Juta",
+  "deck": "GTSI menjelaskan ke BEI bahwa kasnya turun 44,7% akibat uang muka pengedokan kapal, sambil menyiapkan belanja modal US$100-150 juta pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:45:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GTSI_E023A_70d572e2-b8c8-433c-b807-0ccb5e63b433-20261215194550.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTSI",
+  "tags": [
+   "GTSI",
+   "LNG",
+   "likuiditas",
+   "capex"
+  ],
+  "body": [
+   "PT GTS Internasional Tbk (GTSI) menyampaikan jawaban resmi atas surat permintaan penjelasan dari Bursa Efek Indonesia nomor S-15397/BEI.PP2/12-2016 tanggal 11 Desember 2026. Jawaban yang disampaikan pada 15 Desember 2026 ini mencakup tiga hal yang diminta bursa: strategi dan prospek bisnis perseroan, serta penyebab turunnya kas perseroan.",
+   "Kas dan setara kas GTSI per 30 September 2026 tercatat US$16,77 juta, turun US$13,54 juta atau 44,7 persen dibanding posisi akhir Desember 2025 yang sebesar US$30,31 juta. Perseroan menyebut penurunan ini terutama berasal dari arus kas investasi, yaitu uang muka pengedokan kapal Ekaputra 1 dan pengedokan kapal Danaputri 1. Manajemen menilai rasio lancar sebesar 1,1 kali per akhir September 2026 masih memadai untuk menutup kewajiban jangka pendek, dan berencana mempercepat penerbitan tagihan serta penagihan piutang untuk menjaga arus kas masuk.",
+   "Soal strategi usaha, GTSI menjelaskan arah bisnisnya bergeser dari pelayaran LNG menjadi penyedia infrastruktur gas terintegrasi. Pendapatan utama perseroan masih berasal dari sewa kapal LNG, yaitu US$33,9 juta dari total pendapatan US$34,7 juta pada 2025. Saat ini perseroan mengoperasikan 6 kapal, terdiri dari 3 LNG carrier, 1 FSRU yang dimiliki bersama lewat skema konsorsium, dan 2 kapal pendukung yang dioperasikan anak usaha. Dengan beroperasinya kapal Danaputri 1, jumlah kargo LNG yang diangkut pada 2026 mencapai 63 kargo, naik 34 persen dari 47 kargo pada 2025, dan ditargetkan naik lagi menjadi 76 kargo pada 2027.",
+   "Untuk 2027, GTSI merencanakan belanja modal US$100 juta hingga US$150 juta yang diproyeksikan dapat mendongkrak pendapatan setidaknya 20 persen. Rencana ini mencakup konversi satu unit kapal LNG menjadi FSRU pada kuartal IV 2027, penambahan dua kapal semi-refrigerated gas carrier pada kuartal II 2027, dan perluasan pangsa pasar jasa ship management pada kuartal I 2027. Perseroan menegaskan realisasi investasi akan dilakukan bertahap, menyesuaikan kepastian kontrak dan ketersediaan pendanaan."
+  ],
+  "fotoAdegan": "Technicians inspecting a large LNG carrier docked at an Indonesian shipyard, scaffolding and cranes overhead, daylight",
+  "takeaway": "Penjelasan ini condong netral: kas turun karena belanja investasi armada, bukan karena kinerja operasional yang memburuk, tapi besarnya penurunan dan tipisnya bantalan likuiditas membuatnya perlu dicermati, bukan diabaikan begitu saja. Yang tersentuh adalah posisi kas dan rasio lancar, yaitu perbandingan aset yang mudah dicairkan dengan utang jangka pendek, yang kini hanya 1,1 kali, artinya aset lancar perseroan nyaris pas-pasan untuk menutup kewajiban jangka pendeknya. Yang perlu dipantau berikutnya adalah dari mana perseroan akan mendanai belanja modal US$100-150 juta pada 2027, mengingat kas di tangan saat ini jauh lebih kecil dari angka itu, serta progres realisasi konversi kapal menjadi FSRU yang ditargetkan rampung pada kuartal IV 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "bmas-terima-pinjaman-afiliasi-us-4-juta-dari-kbank",
+  "category": "Aksi Korporasi",
+  "title": "BMAS Terima [Pinjaman] Afiliasi US$4 Juta dari KBank",
+  "deck": "BMAS menerima pinjaman bilateral US$4 juta dari pengendali utamanya, KasikornBank, untuk menopang likuiditas jangka pendek.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:43:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BMAS_E025A_93332dc2-78cc-41d8-88d7-f85c1ceb8d1f-20261215194345.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMAS",
+  "tags": [
+   "BMAS",
+   "transaksi afiliasi",
+   "KasikornBank",
+   "pinjaman bilateral"
+  ],
+  "body": [
+   "PT Bank Kasikorn Indonesia Tbk (BMAS) menerima pinjaman bilateral senilai US$4 juta dari KASIKORNBANK PUBLIC COMPANY LIMITED (KBank), yang berstatus sebagai pemegang saham pengendali utama (ultimate shareholder) perseroan. Dalam keterbukaan informasi yang disampaikan ke Otoritas Jasa Keuangan pada 15 Desember 2026, transaksi ini digolongkan sebagai transaksi afiliasi karena KBank menguasai BMAS secara tidak langsung melalui anak usahanya, Kasikorn Vision Financial Company Pte. Ltd. (KVF), dengan porsi kepemilikan 87,80 persen, atau 90,91 persen jika dihitung bersama seluruh kelompok usaha KasikornBank.",
+   "Pinjaman ini bertenor maksimal satu bulan sejak tanggal penarikan dana, dengan bunga mengacu pada SOFR (acuan suku bunga pasar uang dolar Amerika Serikat) ditambah margin sesuai kondisi pasar. Manajemen BMAS menyatakan dana ini digunakan untuk mendukung likuiditas jangka pendek serta menunjang penyaluran kredit kepada nasabah. Perseroan menegaskan transaksi ini tidak mengandung benturan kepentingan sebagaimana diatur dalam POJK Nomor 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan, dan opini kewajaran transaksi dinyatakan wajar, meski dokumen tidak mencantumkan nama penilai independen atau KJPP yang melakukan kajian.",
+   "Transaksi ini muncul tak lama setelah BMAS merampungkan rights issue yang menambah modal sekitar Rp1,01 triliun pada 10 Desember 2026. Berbeda dari rights issue yang memperkuat permodalan inti jangka panjang, pinjaman bilateral dari KBank ini bersifat jangka pendek dan semata untuk kebutuhan likuiditas operasional sehari-hari."
+  ],
+  "fotoAdegan": "Bank employees working in a modern corporate office tower lobby in Jakarta's Sudirman business district, daytime light.",
+  "takeaway": "Laporan ini netral bagi BMAS karena pinjaman US$4 juta ini bersifat rutin dan bertenor pendek, hanya untuk menutup kebutuhan likuiditas sesaat, bukan sinyal perbaikan maupun perburukan kondisi keuangan bank secara struktural. Yang tersentuh adalah arus kas dan beban bunga, karena bank meminjam dana tunai dari pemegang saham pengendalinya dengan bunga mengambang SOFR plus margin, artinya biaya bunga ini naik turun mengikuti suku bunga pasar dolar AS, bukan bunga tetap. Pinjaman dari pihak afiliasi semacam ini perlu diawasi karena berpotensi menimbulkan benturan kepentingan, meski BMAS menegaskan dalam laporan ini bahwa transaksinya tidak mengandung benturan kepentingan sesuai aturan OJK dan dinyatakan wajar. Yang perlu dipantau selanjutnya adalah apakah pinjaman ini dilunasi sesuai tenornya, maksimal satu bulan sejak tanggal penarikan dana, atau justru diperpanjang, karena pinjaman afiliasi berulang bisa menandakan bank makin bergantung pada induk usahanya untuk menjaga likuiditas.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp150-miliar-suntik-modal-ke-blv",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp150 Miliar: [Suntik Modal] ke BLV",
+  "deck": "BUVA menambah modal disetor anak usaha PT Bukit Lagoi Villa Rp150 miliar, kepemilikannya naik tipis jadi 99,96%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:42:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_eb4bb549-b145-40ed-97ff-8d5015a58609-20261215194244.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "BLV",
+   "penambahan modal"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) melaporkan transaksi afiliasi berupa penambahan modal ditempatkan dan disetor pada anak usahanya, PT Bukit Lagoi Villa (BLV), senilai Rp150 miliar pada 11 Desember 2026. Modal disetor dan ditempatkan BLV naik dari Rp451,261 miliar menjadi Rp601,261 miliar, dengan nilai nominal Rp1 juta per lembar saham. Saham BUVA di BLV bertambah dari 451.011 lembar menjadi 601.011 lembar, sehingga kepemilikan BUVA di BLV naik dari 99,94% menjadi 99,96%.",
+   "Pemegang saham minoritas BLV, PT Nusantara Bali Realti, tetap memegang 250 lembar saham yang sama baik sebelum maupun sesudah transaksi, namun porsi kepemilikannya terdilusi dari 0,06% menjadi 0,04% karena hanya BUVA yang menambah setoran modal. Transaksi ini digolongkan afiliasi karena BUVA berstatus pengendali BLV lewat kepemilikan mayoritas dan kesamaan direksi atau komisaris di kedua perusahaan. Dalam dokumen, transaksi dinyatakan wajar meski tidak ada nama KJPP atau penilai independen yang disebut, dan laporan ditandatangani Direktur BUVA Cindy Budijono.",
+   "Laporan ini terbit lima hari setelah BUVA menyuntik modal Rp199,26 miliar ke anak usaha lain, PT Bukit Bedugul Pratama (BBP), pada 10 Desember 2026, dan sepekan setelah BUVA merampungkan rights issue kedua senilai Rp1,54 triliun pada 9 Desember 2026 yang sebagian dipakai melunasi utang ke Bank Mandiri."
+  ],
+  "fotoAdegan": "Construction workers finishing a cliffside villa resort in Bali, scaffolding visible, ocean view, soft morning light",
+  "takeaway": "Netral, karena transaksi ini pada dasarnya hanya memindahkan dana dari BUVA sebagai induk ke BLV yang memang sudah dikuasai hampir penuh, bukan dana segar dari pihak luar yang menambah kekayaan pemegang saham publik. Yang tersentuh adalah pos ekuitas: modal disetor dan ditempatkan BLV naik Rp150 miliar, tapi di neraca konsolidasi BUVA ini cuma pemindahan dari pos investasi menjadi modal anak usaha, sehingga ekuitas gabungan tidak bertambah. Pemegang saham minoritas BLV, PT Nusantara Bali Realti, tetap memegang 250 lembar saham yang sama, tapi porsinya terdilusi dari 0,06% jadi 0,04% karena hanya BUVA yang menambah setoran. Dokumen ini tidak menyebut tenggat atau agenda lanjutan, tapi patut dicermati apakah pola suntikan modal ke anak usaha seperti ini berlanjut ke entitas lain menyusul rampungnya rights issue BUVA Rp1,54 triliun pada 9 Desember lalu.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp390-34-miliar-suntik-modal-ke-bpp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp390,34 Miliar: [Suntik Modal] ke BPP",
+  "deck": "BUVA menyuntik modal Rp390,34 miliar ke anak usaha BPP, menambah saham BUVA di sana dari 478,8 juta menjadi 869,2 juta lembar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:42:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_cf46af5e-2f37-4870-b17b-ab16b5038831-20261215194232.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "anak usaha"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) melaporkan penambahan modal ditempatkan dan disetor pada anak usahanya, PT Bukit Permai Properti (BPP), senilai Rp390.339.565.000 pada 11 Desember 2026. Dengan setoran ini, jumlah saham BUVA di BPP naik dari 478.838.110 lembar menjadi 869.177.675 lembar, bertambah 390.339.565 lembar dengan nilai nominal Rp1.000 per saham, persis sama dengan nilai transaksi yang dilaporkan. Kepemilikan BUVA di BPP tetap dominan di kisaran 99,99% setelah transaksi, sementara pemegang saham minoritas PT Nusantara Bali Realti tetap memegang 50.000 lembar saham tanpa penambahan. Total modal ditempatkan dan disetor BPP naik dari Rp478,89 miliar menjadi Rp869,23 miliar, sedangkan modal dasar BPP tidak berubah di Rp1 triliun.",
+   "Transaksi ini digolongkan sebagai transaksi afiliasi karena BUVA adalah pengendali BPP dengan kepemilikan 99,99%, terdapat anggota direksi dan komisaris yang sama di kedua perusahaan, dan keduanya dikendalikan oleh pihak yang sama. Karena transaksi ini pada dasarnya penyertaan modal antara induk dan anak usaha yang memang sudah dikuasai hampir penuh, BUVA tidak menggunakan jasa penilai independen dan menilai sendiri transaksi ini wajar pada 11 Desember 2026. Dokumen yang ditandatangani Direktur BUVA, Cindy Budijono, menyebutkan transaksi ini tidak berdampak material terhadap operasional dan kelangsungan usaha BUVA, tetapi mengakibatkan kenaikan nilai investasi BUVA pada BPP di neraca serta pengeluaran kas BUVA sebesar nilai setoran modal tersebut.",
+   "Laporan ini melengkapi rangkaian penyetoran modal BUVA ke anak-anak usahanya dalam sepekan terakhir. Sebelumnya BUVA menyuntik Rp150 miliar ke BLV pada 15 Desember dan Rp199,26 miliar ke BBP pada 10 Desember, sehingga total penyertaan modal ke anak usaha dalam periode ini mendekati Rp740 miliar. Rangkaian ini muncul tak lama setelah BUVA merampungkan rights issue senilai Rp1,54 triliun yang sebagian dananya digunakan untuk melunasi utang ke Bank Mandiri."
+  ],
+  "fotoAdegan": "Infinity pool deck of a clifftop villa resort near Uluwatu, Bali, palm trees, construction scaffolding visible on a nearby building.",
+  "takeaway": "Transaksi ini netral bagi fundamental BUVA, karena dana yang disetor hanya berpindah dari kas induk ke anak usaha yang sudah dikuasai 99,99%, bukan modal segar dari pihak luar yang menambah kapasitas usaha secara nyata. Yang tersentuh adalah pos ekuitas dan arus kas: nilai investasi BUVA pada BPP di neraca naik, tapi kas BUVA berkurang sebesar nilai setoran itu, jadi ini bukan tambahan laba, hanya pergeseran bentuk aset dari uang tunai menjadi penyertaan saham. Pelaku pasar perlu mencermati pos ini karena setoran serupa sudah tiga kali terjadi dalam sepekan terakhir, ke BLV, BBP, dan kini BPP, dengan total mendekati Rp740 miliar, tak lama setelah BUVA merampungkan rights issue Rp1,54 triliun yang sebagian dipakai melunasi utang ke Bank Mandiri. Yang perlu dipantau berikutnya adalah ke mana sisa dana rights issue itu benar-benar mengalir, dan apakah pola penyetoran modal berturutan ke anak usaha ini masih berlanjut pada laporan keuangan BUVA periode selanjutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp227-08-miliar-suntik-modal-ke-bbp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp227,08 Miliar: [Suntik Modal] ke BBP",
+  "deck": "BUVA menambah modal disetor di anak usahanya, PT Bukit Bali Permai, senilai Rp227,08 miliar pada 11 Desember 2026, bagian dari rangkaian suntikan serupa ke beberapa entitas anak sepekan terakhir.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:42:18",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_843e90ce-4d58-4f52-9581-db973fbb3436-20261215194221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "Bukit Bali Permai",
+   "penambahan modal"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) menambah modal ditempatkan dan disetor di anak usahanya, PT Bukit Bali Permai (BBP), senilai Rp227,08 miliar pada 11 Desember 2026. Transaksi ini tergolong transaksi afiliasi karena BUVA mengendalikan BBP lewat kepemilikan saham sebesar 99,9998 persen, dan sejumlah anggota direksi serta komisaris di kedua perusahaan itu sama. Lembaga penilai independen menyatakan transaksi ini wajar, meski BUVA tidak mencantumkan nama kantor jasa penilai publik yang melakukan asesmen tersebut.",
+   "Dengan suntikan ini, modal ditempatkan dan disetor penuh BBP naik dari Rp277,83 miliar atau 277.831.000 saham menjadi Rp504,91 miliar atau 504.911.000 saham, bertambah 227.080.000 saham dengan nilai nominal Rp1.000 per saham. Modal dasar BBP tidak berubah, tetap di kisaran Rp600 miliar atau 600 juta saham. Pemegang saham minoritas BBP, PT Nusantara Bali Realti, tetap memegang 575 saham tanpa ikut menambah setoran, sehingga porsi kepemilikannya otomatis mengecil karena total saham BBP membesar, sementara BUVA tetap mendominasi dengan porsi di atas 99,99 persen.",
+   "BUVA menyebut transaksi ini tidak berdampak material terhadap kegiatan operasional dan kelangsungan usahanya sendiri. Dari sisi hukum, suntikan ini hanya mengubah struktur permodalan BBP. Dari sisi keuangan, nilai investasi BUVA di BBP bertambah sejalan dengan kas yang keluar dari BUVA sebesar nilai setoran modal tersebut. Ini adalah suntikan modal ketiga dalam sepekan terakhir yang dilaporkan BUVA ke entitas anaknya, setelah sebelumnya BUVA juga menyuntik BLV senilai Rp150 miliar dan BPP senilai Rp390,34 miliar."
+  ],
+  "fotoAdegan": "Groundskeepers maintaining a tropical resort villa's garden and infinity pool overlooking cliffs in Bali at sunrise.",
+  "takeaway": "Penilaian saya netral, karena transaksi ini sekadar memindahkan dana dari kas BUVA ke anak usaha yang memang sudah dikuasai hampir penuh, bukan modal segar dari investor luar yang bisa mengubah peta kendali. Pos yang tersentuh adalah kas dan nilai investasi BUVA: kas keluar sebesar Rp227,08 miliar, tetapi nilai aset BUVA berupa kepemilikan di BBP naik dengan jumlah yang sama, sehingga ekuitas konsolidasian BUVA secara keseluruhan tidak berkurang. Yang perlu dipantau adalah apakah pola suntikan modal berantai ke beberapa anak usaha dalam sepekan terakhir ini, menyusul rights issue besar BUVA yang baru dituntaskan pada 9 Desember 2026 untuk melunasi utang ke Bank Mandiri, mengarah pada rencana penataan ulang permodalan grup yang lebih besar dan belum diungkap rinciannya ke publik.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "paparan-publik-dkhh-18-desember-marjin-usaha-ke-8-6",
+  "category": "Aksi Korporasi",
+  "title": "[Paparan Publik] DKHH 18 Desember: Marjin Usaha ke 8,6%",
+  "deck": "Materi Paparan Publik Tahunan DKHH menunjukkan marjin usaha 9M2026 naik ke 8,6% dari 5,9%, tapi marjin laba bersih justru turun ke 5,1% dari 6,1%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:26:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DKHH_E003_c214f26b-a02a-420d-95a3-551180aa74df-20261215192603.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DKHH",
+  "tags": [
+   "DKHH",
+   "Paparan Publik",
+   "Rumah Sakit",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Cipta Sarana Medika Tbk (DKHH), pengelola jaringan RS DKH Hospitals, akan menggelar Paparan Publik Tahunan 2026 pada Jumat, 18 Desember 2026 pukul 08.00 WIB melalui Zoom Meeting. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan konsolidasian sembilan bulan pertama 2026 (9M2026) dibanding periode yang sama tahun 2025. Marjin laba kotor naik dari 22,9% menjadi 28,3%, dan marjin laba usaha naik dari 5,9% menjadi 8,6%. Namun marjin laba bersih justru turun, dari 6,1% menjadi 5,1%.",
+   "Dari sisi arus kas, kas dari kegiatan usaha sehari-hari (arus kas operasi) tercatat positif Rp4,8 miliar, lebih rendah dari Rp14,8 miliar pada periode yang sama 2025. Arus kas dari aktivitas investasi turun menjadi Rp2,2 miliar dari Rp28,6 miliar. Sebaliknya, arus kas dari aktivitas pendanaan, yakni dana dari utang atau setoran modal, mencapai Rp35,0 miliar dan menjadi sumber utama kenaikan kas dan likuiditas perseroan. Total ekuitas perseroan didukung oleh laba periode berjalan sebesar Rp6,0 miliar, dengan imbal hasil ekuitas (ROE) 3,8% dan imbal hasil aset (ROA) 2,1% yang sudah disetahunkan untuk kuartal III 2026. Seluruh dana syirkah temporer perseroan tercatat sudah diselesaikan per 30 September 2026. DKHH sendiri tercatat di BEI sejak Mei 2025, dengan pemegang saham mayoritas PT Siliwangi Djajakusumah Hospitals sebesar 79,21% dan sisanya 20,79% dimiliki masyarakat.",
+   "Secara operasional, tingkat keterisian tempat tidur (BOR) tiga rumah sakit grup ini kompak naik: RS DKH Cibadak ke 82,8% (naik 8,0 poin persentase), RS DKH Sukatani ke 66,2% (naik 1,0 poin persentase), dan RS DKH Kedungwaringin ke 72,2% (naik 0,2 poin persentase). Namun volume pasien di RS DKH Kedungwaringin justru anjlok, dengan pasien rawat jalan turun 36,0%, rawat inap turun 18,4%, dan tindakan operasi turun 21,5% secara tahunan. Sepanjang 2026, ketiga rumah sakit juga menuntaskan proses akreditasi dan rekredensialing BPJS Kesehatan dengan jadwal yang berbeda-beda, dan perseroan merealisasikan rencana kerja berupa layanan BDRS dan ESWL di Cibadak, renovasi IGD di Sukatani, serta peremajaan sarana prasarana di Kedungwaringin. Untuk 2027, manajemen menyiapkan penguatan pemasaran ke fasilitas kesehatan tingkat pertama, penambahan layanan dan alat kesehatan baru, serta inovasi teknologi untuk proses bisnis rumah sakit."
+  ],
+  "fotoAdegan": "Nurses and staff moving through a busy regional hospital corridor past diagnostic equipment, daylight through windows",
+  "takeaway": "Sinyalnya campuran sehingga laporan ini saya nilai netral bagi DKHH: efisiensi operasional membaik, tapi kualitas laba dan arus kas justru melemah. Yang tersentuh adalah marjin laba usaha dan laba bersih, serta arus kas operasi, yakni uang tunai asli yang dihasilkan dari kegiatan rumah sakit sehari-hari, bukan sekadar angka laba di atas kertas; arus kas operasi DKHH turun dari Rp14,8 miliar menjadi Rp4,8 miliar, sementara kenaikan kas justru ditopang arus kas pendanaan Rp35,0 miliar yang berarti dana itu kemungkinan berasal dari utang atau setoran modal baru, bukan dari bisnis inti. Penurunan tajam volume pasien di RS DKH Kedungwaringin juga perlu dicermati karena berbeda arah dengan dua rumah sakit lain dalam grup. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada Paparan Publik 18 Desember 2026 pukul 08.00 WIB, yang bisa mengungkap penjelasan manajemen soal penurunan arus kas operasi dan ketergantungan pada arus kas pendanaan tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Paparan Publik Tahunan 2026 DKHH via Zoom, pukul 08.00 WIB"
+   }
+  ]
+ },
+ {
   "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
   "category": "Bisnis",
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
@@ -7449,8 +7623,8 @@ var ARTICLES = [
  {
   "slug": "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Material RGAS Rp164 Miliar: [PO] dari KSO Pratiwi-Nindya",
-  "deck": "RGAS dan dua anak usahanya menerima pesanan pembelian Rp163,99 miliar dari KSO Pratiwi-Nindya untuk proyek jaringan gas rumah tangga, setara 157,82 persen ekuitas perseroan.",
+  "title": "Transaksi Material RGAS Rp188 Miliar: [Tahap 2] Tambah Rp24,2 Miliar",
+  "deck": "RGAS menerima PO tahap kedua Rp24,25 miliar dari KSO Pratiwi-Nindya pada 14 Desember 2026, sehingga total pesanan proyek jaringan gas rumah tangga ini menjadi Rp188,23 miliar, setara 181,16 persen ekuitas perseroan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T08:34:07",
@@ -7459,26 +7633,36 @@ var ARTICLES = [
   "emiten": "RGAS",
   "tags": [
    "RGAS",
-   "transaksi material",
-   "transaksi afiliasi",
-   "jaringan gas bumi"
+   "Transaksi Material",
+   "KSO Pratiwi-Nindya",
+   "Jaringan Gas"
   ],
   "body": [
-   "PT Kian Santang Muliatama Tbk (RGAS) mengumumkan bahwa pada 8 Desember 2026 perseroan bersama dua anak usahanya, PT Kian Santang (KS) dan PT Karya Instrumindo Simpati (KIS), menerima rangkaian pesanan pembelian dari KSO Pratiwi-Nindya, konsorsium kerja sama operasi antara PT Pratiwi Putri Sulung dan PT Nindya Karya (Persero). Pesanan itu untuk pengadaan material jaringan gas bumi rumah tangga di Depok, Jombang, Lamongan, dan Pasuruan dengan nomor proyek 26C-KPN000-001. Total nilainya Rp163.986.615.615 sebelum PPN, setara 157,82 persen ekuitas RGAS per 31 Desember 2025 yang tercatat Rp103,9 miliar, dan 60,16 persen dari pendapatan usaha RGAS tahun 2025 yang sebesar Rp272,5 miliar. Dari total itu, Rp24,5 miliar masuk ke RGAS sendiri, Rp52,48 miliar ke KIS, dan Rp87 miliar ke KS.",
-   "Rincian pesanan terdiri atas enam nomor PO. PO 2600041 untuk KIS berupa fitting galvanis sambungan kompor dan sambungan rumah senilai Rp32,89 miliar. PO 2600067 untuk KS berupa meter gas rumah tangga dan valve galvanis senilai Rp87 miliar. PO 2600056 untuk RGAS (disebut KSM dalam dokumen) berupa pipa galvanis, casing, dan aksesori senilai Rp12,86 miliar. PO 2600072 untuk KIS berupa regulator rumah tangga senilai Rp19,59 miliar. PO 2600073 untuk RGAS berupa pipa polyethylene senilai Rp10,19 miliar. PO 2600081 untuk RGAS berupa peralatan kerja pengelasan pipa senilai Rp1,44 miliar. Seluruh PO ditandatangani pembeli pada 3 dan 7 Desember 2026, lalu diterima perseroan pada 8 Desember 2026. Penyerahan barang dijadwalkan bertahap sampai 15 Desember 2026, kecuali peralatan kerja yang berlaku syarat siap kirim. Termin pembayaran untuk PO 2600041, 2600067, dan 2600072 adalah uang muka 10 persen ditambah sisa 30 hari setelah barang dan faktur diterima pembeli. PO 2600056 dan 2600073 dibayar penuh 30 hari setelah pengiriman, sementara PO 2600081 dibayar di muka.",
-   "RGAS menjelaskan bahwa KSO Pratiwi-Nindya adalah pihak terafiliasi karena ada kesamaan pemegang saham antara RGAS dan anggota konsorsium PT Pratiwi Putri Sulung, dan sejumlah direksi serta komisaris RGAS juga tercatat sebagai pemegang saham di PT Pratiwi Putri Sulung. Sebaliknya, tidak ada hubungan afiliasi dengan PT Nindya Karya (Persero). Karena transaksi ini merupakan kegiatan usaha utama yang berjalan rutin dan berulang untuk menghasilkan pendapatan, perseroan menyatakan transaksi ini dikecualikan dari kewajiban memakai jasa penilai dan dari persetujuan RUPS berdasarkan Pasal 13 ayat (1) POJK 17/2020, serta dikecualikan dari ketentuan transaksi afiliasi dalam Pasal 4 ayat (1) POJK 42/2020 berdasarkan Pasal 8 ayat (1) POJK yang sama, meski tetap wajib dilaporkan ke OJK. Perseroan mencatat kebutuhan modal kerja tambahan dan konsentrasi piutang pada satu pembeli terafiliasi akibat termin pembayaran yang baru cair 30 hari setelah pengiriman, dengan kebutuhan modal kerja itu akan dipenuhi dari kas internal dan atau fasilitas perbankan."
+   "PT Kian Santang Muliatama Tbk (RGAS) menerima tambahan pesanan pembelian atau purchase order (PO) tahap kedua dari KSO Pratiwi-Nindya pada 14 Desember 2026. Tahap ini terdiri atas PO 2600093 senilai Rp236,72 juta untuk pipa polyethylene 20 mm, dan PO 2600080 senilai Rp24,01 miliar untuk pipa polyethylene 180 mm dan 63 mm merek Rucika yang akan dikirim ke Depok dan Lamongan. Total PO tahap kedua ini Rp24.246.405.000 sebelum PPN, setara 23,34 persen ekuitas RGAS per 31 Desember 2025 dan 8,90 persen pendapatan usaha RGAS tahun 2025. Pesanan ini berlaku ketentuan siap kirim dengan termin pembayaran 30 hari setelah barang dan faktur lengkap diterima pembeli.",
+   "Dengan tambahan ini, total nilai seluruh pesanan dari proyek yang sama kini mencapai Rp188.233.020.615 sebelum PPN, setara 181,16 persen ekuitas perseroan dan 69,07 persen pendapatan usaha 2025. Angka ini adalah gabungan PO tahap kedua dengan PO tahap pertama senilai Rp163,99 miliar yang sudah diumumkan RGAS pada 8 Desember 2026.",
+   "Pesanan ini masih bagian dari proyek pengadaan material jaringan gas bumi rumah tangga di Depok, Jombang, Lamongan, dan Pasuruan dengan nomor proyek 26C-KPN000-001, dari KSO Pratiwi-Nindya, konsorsium PT Pratiwi Putri Sulung dan PT Nindya Karya (Persero). RGAS menyebut transaksi ini sebagai transaksi afiliasi karena ada kesamaan pemegang saham antara RGAS dan PT Pratiwi Putri Sulung, serta sejumlah direksi dan komisaris RGAS yang juga menjadi pemegang saham di perusahaan itu. Seperti tahap pertama, transaksi ini dikecualikan dari kewajiban memakai jasa penilai dan dari persetujuan RUPS karena tergolong kegiatan usaha utama yang rutin dan berulang, meski tetap wajib dilaporkan ke OJK dan diumumkan ke publik.",
+   "RGAS kembali mencatat bahwa pesanan ini menambah kebutuhan modal kerja dan konsentrasi piutang pada satu pembeli terafiliasi, karena sebagian besar termin pembayaran baru cair 30 hari setelah barang dikirim. Kebutuhan modal kerja itu akan dipenuhi dari kas internal dan atau fasilitas perbankan, sama seperti yang dijelaskan perseroan pada pelaporan tahap pertama."
   ],
   "fotoAdegan": "Workers stacking galvanized pipes and gas fittings in a warehouse yard, forklift nearby, overcast daylight",
-  "takeaway": "Transaksi ini condong positif bagi RGAS, karena yang terjadi bukan pelepasan aset atau tambahan utang, melainkan masuknya pesanan kerja senilai Rp164 miliar, setara 60 persen pendapatan setahun, yang akan tercatat sebagai pendapatan begitu barang dikirim ke pembeli. Pos yang tersentuh adalah modal kerja dan piutang usaha, karena sebagian besar termin pembayaran baru cair 30 hari setelah barang diserahkan, sehingga perseroan harus menalangi dulu biaya produksi dan pengiriman sebelum uangnya benar-benar masuk, dan karena pembelinya satu pihak terafiliasi, piutang itu menumpuk di satu tangan saja. Yang perlu dipantau berikutnya adalah apakah perseroan bisa memenuhi tenggat pengiriman bertahap sampai 15 Desember 2026 tanpa mengganggu arus kas selama masa tunggu pembayaran, serta pengungkapan realisasi transaksi ini di Laporan Tahunan Perseroan karena transaksi ini memang dikecualikan dari persetujuan RUPS.",
+  "takeaway": "Laporan tahap kedua ini tetap condong positif bagi RGAS, karena yang bertambah adalah pesanan kerja, bukan utang atau pelepasan aset, sehingga total order dari satu proyek kini mencapai Rp188,23 miliar atau 181 persen ekuitas perseroan, meski ukuran order yang sudah melampaui ekuitas sendiri itu menunjukkan betapa besarnya proyek ini dibanding modal perusahaan. Pos yang tersentuh adalah modal kerja dan piutang usaha, karena uang dari pesanan sebesar ini baru benar-benar masuk 30 hari setelah barang dikirim, sehingga perseroan harus menalangi dulu biaya produksi dan pengiriman, dan karena pembelinya satu pihak terafiliasi yang sama, piutang menumpuk makin tebal di satu tangan seiring bertambahnya nilai pesanan. Yang perlu dipantau berikutnya adalah realisasi pengiriman pipa ke Depok dan Lamongan dari PO tahap kedua ini, serta pengungkapan dampak kumulatif seluruh pesanan senilai 181 persen ekuitas itu pada Laporan Tahunan Perseroan, mengingat transaksi ini memang dikecualikan dari persetujuan RUPS.",
   "sentimen": "positif",
   "peristiwa": "transaksi",
   "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
   "jadwal": [
    {
     "tanggal": "2026-12-15",
-    "acara": "Batas akhir penyerahan bertahap material pesanan KSO Pratiwi-Nindya"
+    "acara": "Batas akhir penyerahan bertahap material PO tahap pertama KSO Pratiwi-Nindya"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T19:33:45",
+    "ringkas": "RGAS menerima PO tahap kedua Rp24,25 miliar dari KSO Pratiwi-Nindya, total pesanan proyek ini naik jadi Rp188,23 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RGAS_E025B_505ac774-4f3d-4ed1-8f1e-9118be102235-20261215193347.pdf",
+    "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-15T19:33:45"
  },
  {
   "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
@@ -8235,8 +8419,8 @@ var ARTICLES = [
  {
   "slug": "bata-public-expose-14-des-defisiensi-modal-capai-rp193-miliar",
   "category": "Aksi Korporasi",
-  "title": "BATA Public Expose 14 Des: [Defisiensi Modal] Capai Rp193 Miliar",
-  "deck": "Materi Public Expose 9M 2026 BATA menunjukkan rugi usaha melebar 22,81% dan defisiensi modal membesar ke Rp193,19 miliar, sementara kas tergerus tajam.",
+  "title": "Public Expose BATA 14 Desember: [Target 2027] Pendapatan +17%",
+  "deck": "Manajemen BATA menargetkan pendapatan tumbuh 17% dan ekuitas kembali positif mulai 2027, menyusul defisiensi modal Rp193,19 miliar pada kuartal III 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T17:46:29",
@@ -8245,19 +8429,19 @@ var ARTICLES = [
   "emiten": "BATA",
   "tags": [
    "BATA",
-   "Sepatu Bata",
    "Public Expose",
+   "Sepatu Bata",
    "Defisiensi Modal"
   ],
   "body": [
-   "PT Sepatu Bata Tbk (BATA) akan menggelar Public Expose Tahunan 2026 secara virtual melalui Zoom pada Senin, 14 Desember 2026 pukul 14.00 WIB. Materi presentasi yang disampaikan ke Bursa Efek Indonesia menunjukkan kinerja sembilan bulan pertama 2026 (9M 2026) masih mencatat rugi, dengan penjualan neto turun 1,13 persen menjadi Rp234,27 miliar dari Rp236,93 miliar pada periode yang sama tahun lalu.",
-   "Meski penjualan turun, laba kotor BATA justru naik 11,31 persen menjadi Rp100,22 miliar karena perusahaan menekan beban pokok penjualan 8,75 persen, sehingga margin kotor naik 478 basis poin menjadi 42,78 persen. Namun penghematan itu tergerus oleh kenaikan beban penjualan dan pemasaran 13,36 persen menjadi Rp114,07 miliar serta beban umum dan administrasi yang melonjak 61,17 persen menjadi Rp48,59 miliar. Akibatnya, rugi usaha melebar 22,81 persen menjadi Rp54,26 miliar dan rugi periode berjalan membesar 18,15 persen menjadi Rp61,58 miliar, membuat rugi per saham dasar melebar dari Rp39,99 menjadi Rp47,18.",
-   "Di sisi posisi keuangan, total aset BATA per 30 September 2026 turun menjadi Rp256,94 miliar dari Rp282,56 miliar pada akhir 2025, sementara total liabilitas naik menjadi Rp450,14 miliar dari Rp414,21 miliar. Kondisi ini membuat ekuitas perusahaan semakin negatif, dari defisiensi modal Rp131,65 miliar menjadi Rp193,19 miliar, dengan rasio utang terhadap aset mencapai 175,19 persen. Kas di bank pada akhir periode juga turun tajam menjadi Rp9,02 miliar dari Rp29,88 miliar, meski arus kas dari aktivitas operasi masih positif Rp25,45 miliar.",
-   "Untuk memperkuat likuiditas, Perseroan menjelaskan telah menyelesaikan penjualan aset di Purwakarta senilai Rp79,00 miliar pada 30 Oktober 2026, menarik pinjaman dari Bata Brands SA senilai US$2 juta pada Mei 2026, dan mendapat tambahan pinjaman US$1 juta setara Rp17,90 miliar pada Oktober 2026. BATA saat ini mengoperasikan 217 gerai aktif di seluruh Indonesia dengan jajaran direksi dipimpin Presiden Direktur Raymond Chew dan Direktur Keuangan Anibal Torres, didampingi Presiden Komisaris Shaibal Sinha."
+   "Dalam sesi tanya jawab Public Expose Tahunan BATA pada Senin, 14 Desember 2026, yang dihadiri 9 peserta di luar manajemen dan karyawan, manajemen PT Sepatu Bata Tbk menyatakan ekuitas perusahaan yang kini negatif akan pulih kalau laba bersih berbalik positif mulai 2027, didukung tenor kredit dari pemasok alas kaki China, BATA CFS, dan pinjaman yang terus dipertahankan dari Bata Brands untuk operasional BATA Indonesia. Untuk tahun 2027, manajemen menargetkan pertumbuhan pendapatan 17 persen dengan menyesuaikan harga jual terhadap nilai tambah produk, memperkuat operasional gerai yang produktif, dan mengoptimalkan kanal penjualan daring FA2A (from anywhere to anywhere) seperti Shopee dan TikTok. Perseroan juga berencana membuka enam gerai baru pada 2027 di lokasi strategis, tanpa rencana membangun pabrik baru; pasokan produk saat ini sekitar 55 persen dari Tiongkok melalui BATA CFS dan 45 persen dari pemasok dalam negeri.",
+   "Soal beban umum dan administrasi yang melonjak 61,17 persen pada laporan 9M 2026, manajemen menjelaskan penyebab utamanya adalah perubahan cara mencatat sewa toko. Pada 2025, sebagian besar kontrak sewa berjangka lebih dari 12 bulan sehingga dicatat sebagai aset sewa, sedangkan pada 2026 banyak kontrak hanya berjangka 12 bulan sehingga otomatis tercatat sebagai beban operasional langsung. Adapun dana Rp79,00 miliar dari penjualan aset Purwakarta diprioritaskan untuk membayar utang usaha ke Bata Singapore, yang membiayai pemesanan produk dari BATA CFS, dan membayar utang kepada Bata Brands; manajemen menyatakan pembayaran kepada Bata Brands itu sudah dilakukan pada saat Public Expose berlangsung.",
+   "Laporan kinerja sembilan bulan pertama 2026 yang menjadi dasar diskusi ini sebelumnya menunjukkan penjualan neto turun 1,13 persen menjadi Rp234,27 miliar, meski laba kotor naik 11,31 persen menjadi Rp100,22 miliar karena efisiensi beban pokok penjualan. Rugi usaha tetap melebar 22,81 persen menjadi Rp54,26 miliar dan rugi periode berjalan membesar 18,15 persen menjadi Rp61,58 miliar, sehingga rugi per saham dasar melebar dari Rp39,99 menjadi Rp47,18. Manajemen menyebut pertumbuhan pendapatan 11 persen pada kuartal ketiga 2026 lebih mencerminkan kondisi operasional terkini dibanding penurunan pada semester pertama.",
+   "Dari sisi posisi keuangan, total aset BATA per 30 September 2026 turun menjadi Rp256,94 miliar dari Rp282,56 miliar pada akhir 2025, sementara total liabilitas naik menjadi Rp450,14 miliar, membuat defisiensi modal membesar menjadi Rp193,19 miliar dengan rasio utang terhadap aset 175,19 persen. Kas di bank juga turun tajam menjadi Rp9,02 miliar dari Rp29,88 miliar, meski arus kas dari aktivitas operasi masih positif Rp25,45 miliar. Selain penjualan aset Purwakarta, Perseroan sebelumnya juga menarik pinjaman US$2 juta dari Bata Brands SA pada Mei 2026 dan tambahan US$1 juta setara Rp17,90 miliar pada Oktober 2026, sembari tetap mengoperasikan 217 gerai di seluruh Indonesia."
   ],
   "fotoAdegan": "Rows of shoes displayed on shelves inside a mall footwear store, shoppers browsing quietly, bright retail lighting",
-  "takeaway": "Materi ini condong negatif bagi BATA karena rugi usaha dan rugi periode berjalan sama-sama melebar dibanding tahun lalu, sementara kas di bank menyusut drastis dari Rp29,88 miliar menjadi Rp9,02 miliar. Pos yang tersentuh adalah ekuitas, yang oleh perusahaan disebut 'defisiensi modal', artinya total utang BATA sudah melampaui total asetnya sehingga rasio utang terhadap aset tercatat 175,19 persen; arus kas dari operasi usaha masih positif Rp25,45 miliar tapi turun dari Rp42,43 miliar tahun lalu, dan rugi per saham ikut melebar jadi Rp47,18 dari Rp39,99, yang berarti setiap lembar saham menanggung kerugian lebih besar. Satu sisi baik yang perlu dicatat adalah margin kotor yang naik ke 42,78 persen karena perusahaan menekan biaya produksi, tapi kenaikan itu belum cukup menutup lonjakan beban administrasi yang melonjak 61,17 persen. Yang perlu dipantau adalah sesi tanya jawab pada public expose 14 Desember 2026, saat manajemen kemungkinan diminta menjelaskan langkah konkret mengatasi defisiensi modal dan menjaga likuiditas setelah kas tergerus tajam.",
-  "sentimen": "negatif",
+  "takeaway": "Hasil sesi tanya jawab ini netral bagi BATA: manajemen menjelaskan rencana mengatasi defisiensi modal dan beban yang melonjak, tetapi semuanya masih berupa target dan janji untuk 2027, bukan angka yang sudah terealisasi. Pos yang tersentuh adalah ekuitas, yang menurut manajemen baru akan pulih kalau laba bersih berbalik positif mulai 2027 dengan dukungan tenor kredit dari BATA CFS dan pinjaman berkelanjutan dari Bata Brands; beban umum dan administrasi yang melonjak 61,17 persen juga dijelaskan sebagian besar berasal dari perubahan cara mencatat sewa toko jangka pendek, bukan semata pemborosan baru. Sisi yang agak melegakan, dana hasil penjualan aset Purwakarta sudah dipakai membayar utang usaha ke Bata Singapore dan utang ke Bata Brands, yang berarti sebagian beban utang berkurang meski jumlah persisnya tidak diungkap. Yang perlu dipantau berikutnya adalah apakah target pertumbuhan pendapatan 17 persen dan rencana pembukaan enam gerai baru pada 2027 benar-benar tercapai, karena realisasi itulah yang akan menentukan apakah defisiensi modal Rp193,19 miliar mulai mengecil atau justru membesar lagi.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -8265,7 +8449,16 @@ var ARTICLES = [
     "tanggal": "2026-12-14",
     "acara": "Public expose tahunan BATA, sesi presentasi dan tanya jawab"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T19:19:07",
+    "ringkas": "Manajemen BATA menargetkan ekuitas pulih dan pendapatan tumbuh 17% mulai 2027, setelah membayar utang ke Bata Brands dari dana jual aset Purwakarta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BATA_E003_82129f78-1f39-41f8-b92a-cdd80458276f-20261215191909.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T19:19:07"
  },
  {
   "slug": "pengambilalihan-udng-batal-puncak-pantai-mundur-dari-51",
@@ -11737,8 +11930,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-essa-10-des-laba-bersih-naik-140-jadi-us-51-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ESSA 10 Des: [Laba Bersih] Naik 140% jadi US$51 Juta",
-  "deck": "ESSA gelar Public Expose tahunan 10 Desember 2026. Laba bersih 9M26 melonjak 140% menjadi US$51 juta, dividen tunai naik ke Rp52 per saham.",
+  "title": "Public Expose ESSA 10 Des: [Dividen] Rasio Capai 125%, Lanjut 2027",
+  "deck": "Risalah tanya jawab Public Expose ESSA 10 Desember ungkap rasio dividen tahun ini capai 125 persen dari laba, rencana dividen berlanjut di 2027, dan kapasitas produksi amonia tembus 2.200 ton per hari.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T22:07:29",
@@ -11748,17 +11941,17 @@ var ARTICLES = [
   "tags": [
    "ESSA",
    "Public Expose",
-   "Laporan Keuangan",
-   "Dividen"
+   "Dividen",
+   "Kapasitas Produksi"
   ],
   "body": [
-   "PT ESSA Industries Indonesia Tbk (ESSA) akan menyelenggarakan Paparan Publik Tahunan 2026 secara elektronik pada Kamis, 10 Desember 2026, pukul 14.00 WIB. Penyelenggaraan ini untuk memenuhi ketentuan Peraturan Bursa Efek Indonesia Nomor I-E tentang Kewajiban Penyampaian Informasi. Dalam surat bernomor 0399/LT/EII-EXT/2026 yang diteken Corporate Secretary Shinta Dumasari Utami Siringoringo, perseroan melampirkan materi presentasi yang akan dipaparkan dalam acara tersebut.",
-   "Materi presentasi menunjukkan pendapatan ESSA sepanjang sembilan bulan 2026 (9M26) mencapai US$311 juta, naik 55 persen dari US$200 juta pada periode yang sama tahun lalu. Laba kotor melonjak 113 persen menjadi US$118 juta, EBITDA naik 69 persen menjadi US$125 juta, dan laba bersih yang dapat diatribusikan kepada pemilik induk melompat 140 persen menjadi US$51 juta dari US$21 juta. Kenaikan ini didorong oleh harga jual amonia yang naik 17 persen dan harga LPG yang naik 65 persen secara tahunan pada kuartal III 2026, sementara kontribusi amonia terhadap total pendapatan membesar menjadi 91 persen dari sebelumnya 85 persen.",
-   "Perseroan mencatat neraca bebas utang per akhir September 2026, dengan total ekuitas US$583 juta, aset lancar US$272 juta, dan total liabilitas hanya US$90 juta yang terdiri dari liabilitas jangka pendek US$26 juta dan jangka panjang US$63 juta. Dividen tunai yang dibagikan tahun ini mencapai Rp52 per saham atau setara US$50,5 juta, melonjak dari Rp10 per saham atau US$10,3 juta pada tahun sebelumnya, yang menurut perseroan didorong oleh penurunan utang yang signifikan dan perbaikan margin usaha.",
-   "Materi itu juga mengungkapkan bahwa ESSA dan mitranya menunda proyek Sustainable Aviation Fuel atau bahan bakar pesawat berbasis minyak jelantah, melalui anak usaha PT ESSA SAF Makmur yang 62 persen sahamnya dimiliki ESSA. Proyek berkapasitas sekitar 200.000 ton per tahun itu telah menyelesaikan studi awal pemilihan lahan dan dinilai layak secara teknis, namun perseroan memilih menahan dana untuk proyek dengan risiko lebih rendah di tengah volatilitas pasar energi global. Untuk proyek amonia rendah karbon, ESSA masih dalam tahap studi kelayakan bersama JOGMEC, Mitsubishi, dan Institut Teknologi Bandung, sementara untuk 2027 perseroan memproyeksikan tidak ada pemeliharaan besar pabrik dengan target volume penjualan amonia 795.000 ton."
+   "PT ESSA Industries Indonesia Tbk (ESSA) menyampaikan laporan hasil Paparan Publik Tahunan 2026 pada 15 Desember 2026, berisi risalah tanya jawab dari acara yang digelar 10 Desember lalu secara daring. Acara itu dihadiri 32 peserta di luar manajemen dan karyawan perseroan, terdiri dari 15 investor atau pemegang saham individu, 3 media, 1 sekuritas, dan 13 pihak lainnya. Dalam sesi tanya jawab, manajemen mengonfirmasi rasio pembagian dividen tahun ini naik menjadi 125 persen dari laba, dan perseroan berencana mengusulkan pembagian dividen lagi pada 2027, dengan besaran yang masih menunggu keputusan pemegang saham. Manajemen juga mengungkapkan kapasitas produksi pabrik amonia saat ini sudah mencapai sekitar 2.200 ton per hari, melampaui kapasitas desain pabrik yang sebesar 1.900 ton per hari, setelah pemeliharaan besar atau turnaround Pabrik Amonia Banggai rampung lebih cepat dari jadwal yang ditetapkan.",
+   "Capaian ini melanjutkan kinerja kuat ESSA sepanjang sembilan bulan 2026, dengan pendapatan mencapai US$311 juta, naik 55 persen dari tahun sebelumnya, laba kotor melonjak 113 persen menjadi US$118 juta, EBITDA naik 69 persen menjadi US$125 juta, dan laba bersih yang dapat diatribusikan kepada pemilik induk melompat 140 persen menjadi US$51 juta dari US$21 juta. Kenaikan ini didorong oleh harga jual amonia yang naik 17 persen dan harga LPG yang naik 65 persen secara tahunan pada kuartal III 2026.",
+   "Perseroan tetap mencatat neraca bebas utang signifikan, dengan total ekuitas US$583 juta per akhir September 2026 dan total liabilitas hanya US$90 juta. Dividen tunai yang dibagikan tahun ini mencapai Rp52 per saham atau setara US$50,5 juta, melonjak dari Rp10 per saham atau US$10,3 juta pada tahun sebelumnya, yang kini dijelaskan manajemen setara dengan rasio pembayaran dividen 125 persen dari laba, didorong oleh penurunan utang dan perbaikan margin usaha.",
+   "Untuk ekspansi pasar, manajemen mengungkapkan sekitar 3 persen penjualan amonia perseroan kini masuk ke pasar Finlandia, dan berharap Eropa bersama Asia menjadi penggerak pertumbuhan penjualan baru ke depan. Di sisi proyek, ESSA dan mitranya menunda proyek bahan bakar pesawat berbasis minyak jelantah atau Sustainable Aviation Fuel melalui anak usaha PT ESSA SAF Makmur, sementara proyek amonia rendah karbon masih dalam tahap studi kelayakan bersama JOGMEC, Mitsubishi, dan Institut Teknologi Bandung. Untuk 2027, perseroan menargetkan volume penjualan amonia 795.000 ton tanpa pemeliharaan besar pabrik, sementara ruang penambahan kapasitas dari fasilitas yang ada disebut sudah mendekati batas maksimal sehingga pertumbuhan produksi selanjutnya bergantung pada pembangunan pabrik baru yang masih dalam tahap pengembangan."
   ],
   "fotoAdegan": "Industrial ammonia and LPG processing towers with steel pipework at a coastal petrochemical plant, overcast sky",
-  "takeaway": "Secara fundamental laporan ini condong positif bagi ESSA, karena pendapatan, laba kotor, EBITDA, dan laba bersih kuartal III 2026 semuanya tumbuh dua digit hingga tiga digit sementara perseroan tetap bebas utang. Pos yang paling tersentuh adalah laba bersih dan dividen per saham, yakni bagian laba yang dibagikan ke pemegang saham untuk setiap lembar sahamnya, yang melonjak ke Rp52 dari Rp10 karena kas perseroan lebih leluasa tanpa beban bunga utang. Ekuitas yang naik ke US$583 juta juga menunjukkan modal pemegang saham yang terus menebal dari akumulasi laba ditahan. Yang perlu dipantau adalah sesi tanya jawab pada Public Expose 10 Desember 2026, termasuk kapan ESSA akan melanjutkan proyek bahan bakar pesawat berkelanjutan yang untuk saat ini ditunda, serta realisasi target produksi amonia dan LPG di 2027 yang diproyeksikan tanpa pemeliharaan besar pabrik.",
+  "takeaway": "Risalah tanya jawab ini condong positif bagi ESSA, karena manajemen menegaskan komitmen pembagian dividen tinggi akan berlanjut pada 2027 sekaligus mengonfirmasi kapasitas produksi amonia sudah melampaui desain pabrik tanpa perlu belanja modal besar untuk mencapainya. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar untuk membayar dividen sebesar 125 persen dari laba tahun ini, serta volume produksi yang menentukan pendapatan ke depan karena kapasitas pabrik saat ini sudah mendekati batas maksimal. Yang perlu dipantau berikutnya adalah realisasi target penjualan amonia 795.000 ton pada 2027 tanpa pemeliharaan besar pabrik, kepastian besaran dividen baru yang menurut manajemen baru akan diusulkan tahun depan, serta perkembangan proyek pabrik baru yang disebut akan diumumkan dalam waktu dekat.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11767,7 +11960,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Public Expose Tahunan ESSA secara elektronik, pukul 14.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T19:39:51",
+    "ringkas": "Risalah Public Expose ESSA: rasio dividen capai 125%, dividen berlanjut 2027, kapasitas produksi amonia 2.200 ton per hari lampaui desain.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ESSA_E003_d490faff-415a-4866-a382-a02d79bf3a86-20261215193955.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T19:39:51"
  },
  {
   "slug": "kemendag-buka-idex-2026-hubungkan-desainer-muda-ke-industri",
@@ -11972,8 +12174,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-dgns-revenue-9m26-naik-11-9-rugi-rp4-5-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DGNS: Revenue 9M26 Naik 11,9%, [Rugi] Rp4,5 Miliar",
-  "deck": "DGNS merilis materi Public Expose tahunan: pendapatan 9M2026 naik 11,9 persen jadi Rp132,4 miliar, tapi perseroan rugi Rp4,5 miliar karena beban bunga naik 284 persen.",
+  "title": "Public Expose DGNS 10 Desember: [Ekspansi] Direm, Target Laba 2027",
+  "deck": "Public Expose DGNS digelar 10 Desember 2026: manajemen sebut rugi 9M26 bagian siklus investasi, payback 24 bulan, dan ekspansi outlet direm pada 2027 demi kejar laba.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T20:41:32",
@@ -11983,20 +12185,30 @@ var ARTICLES = [
   "tags": [
    "DGNS",
    "Public Expose",
-   "Diagnos Laboratorium",
-   "Laporan Keuangan"
+   "Laporan Keuangan",
+   "Diagnos Laboratorium Utama"
   ],
   "body": [
-   "PT Diagnos Laboratorium Utama Tbk (DGNS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menyusul rencana penyelenggaraan yang sudah diberitahukan lewat surat No. 399-K/DIR/DGNS/XI/2026 tanggal 2 Desember 2026. Dokumen pengantar bernomor 001/CORSEC/DGNS/XII/2026 ini diteken Stefanus Ivanly.",
-   "Dalam materi tersebut, DGNS melaporkan pendapatan sembilan bulan 2026 (9M2026) naik 11,9 persen secara tahunan menjadi Rp132,4 miliar, dari Rp118,3 miliar pada periode yang sama tahun lalu. Pendorongnya adalah pendapatan dari pihak ketiga, yakni klien di luar grup usaha sendiri, yang melonjak sekitar 40 persen baik dari segmen laboratorium maupun klinik. Sebaliknya, pendapatan dari pihak berelasi atau sesama entitas dalam grup justru turun 4 persen menjadi Rp72,5 miliar. Laba kotor naik 8,4 persen, tapi marginnya mengetat dari 49,0 persen menjadi 47,4 persen dari pendapatan.",
-   "Di sisi bawah laporan laba rugi, EBITDA, yaitu laba usaha sebelum dikurangi bunga, pajak, dan penyusutan, turun 11,6 persen menjadi Rp7,6 miliar pada 9M2026, dengan margin merosot dari 7,3 persen menjadi 5,8 persen karena biaya operasional tumbuh lebih cepat dari pendapatan. Akibatnya, DGNS mencatat rugi bersih Rp4,5 miliar pada 9M2026, berbalik dari kinerja tahun buku 2025 penuh yang sempat mencetak laba bersih tumbuh 293 persen. Perseroan menyebut beban bunga melonjak 284 persen sebagai penyebab utama kerugian ini.",
-   "Dari sisi operasional, jaringan outlet DGNS bertambah dari 35 pada September 2025 menjadi 42 pada September 2026, terdiri dari cabang laboratorium independen, titik pengambilan sampel, dan klinik. Secara nasional, perseroan kini mengoperasikan 42 fasilitas laboratorium, yakni 10 fasilitas mandiri dan 32 laboratorium di rumah sakit dan klinik, dengan tiga fasilitas baru yang disebut akan segera dibuka. Rata-rata pendapatan per outlet naik tipis 3,1 persen secara tahunan berjalan. Kontak investor yang tercantum dalam materi ini adalah Dessy Lapagu, Head of Corporate Finance & Investor Relation DGNS."
+   "PT Diagnos Laboratorium Utama Tbk (DGNS) melaporkan kepada Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah digelar pada Kamis, 10 Desember 2026, pukul 10.00 hingga 11.00 WIB secara virtual lewat Zoom, dihadiri 31 peserta di luar jajaran manajemen dan karyawan perseroan.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan bahwa rugi bersih Rp4,5 miliar pada sembilan bulan pertama 2026 (9M2026) adalah bagian dari siklus investasi, yaitu pembukaan outlet baru dan perekrutan karyawan yang menekan laba sebelum investasi itu mulai menghasilkan. Direktur Utama Fergus Richard dan jajarannya menyebut rata-rata waktu balik modal (payback period) investasi outlet baru sekitar 24 bulan, dan bila outlet baru dikeluarkan dari hitungan, EBITDA, yaitu laba usaha sebelum bunga, pajak, dan penyusutan, perseroan masih positif. Untuk 2027, manajemen menyatakan tidak akan melakukan ekspansi outlet semasif tahun 2026, dan akan lebih dulu memastikan investasi tahun ini membuahkan hasil sebelum membuka outlet baru lagi.",
+   "Manajemen juga mengungkapkan komposisi pendapatan bergeser menjauh dari sesama entitas dalam grup usaha sendiri alias pihak berelasi: kontribusinya turun dari sekitar 65 persen pada 2025 menjadi sekitar 55 persen pada 2026, seiring ekspansi ke pelanggan di luar grup. Volume pemeriksaan laboratorium naik 19 persen menjadi sekitar 739 ribu tes, didorong lonjakan lebih dari 50 persen pada segmen pelanggan individu, sementara segmen korporasi justru menyusut karena persaingan harga yang ketat.",
+   "Perseroan tetap mengandalkan strategi tes spesialis atau advanced test, yang menyumbang sekitar 45 persen pendapatan dari hanya sekitar sepersepuluh volume tes rutin, dengan harga rata-rata 8 sampai 10 kali lipat harga tes rutin. Sekitar 80 persen pendapatan tes spesialis berasal dari empat pilar layanan, yaitu fertility, infectious disease, rare disease, dan oncology yang disingkat FIRO. Manajemen menyebut strategi ini sebagai cara menghindari persaingan harga ketat di pemeriksaan rutin yang banyak digarap laboratorium rumah sakit.",
+   "Laporan ini melengkapi materi Public Expose yang sebelumnya disampaikan DGNS, yang mencatat pendapatan 9M2026 naik 11,9 persen secara tahunan menjadi Rp132,4 miliar, dengan jaringan outlet bertambah dari 35 menjadi 42 titik. Perseroan membukukan rugi bersih Rp4,5 miliar pada periode yang sama akibat beban bunga yang melonjak 284 persen, berbalik dari kinerja tahun buku 2025 penuh yang sempat mencetak laba bersih tumbuh 293 persen. Perseroan menargetkan pertumbuhan pendapatan double digit pada 2027, namun rincian target laba bersih belum bisa disampaikan karena anggaran tahun depan masih difinalisasi."
   ],
   "fotoAdegan": "Laboratory technicians in white coats loading blood sample tubes into an automated diagnostic analyzer, bright clinical setting",
-  "takeaway": "Laporan ini saya nilai condong NEGATIF bagi fundamental DGNS karena di balik pertumbuhan pendapatan dua digit, perseroan justru berbalik rugi Rp4,5 miliar pada 9M2026 akibat beban bunga yang melonjak 284 persen. Pos yang tersentuh adalah margin EBITDA, yakni efisiensi laba operasional sebelum bunga dan pajak dibandingkan pendapatan, yang turun dari 7,3 persen ke 5,8 persen, menandakan biaya ekspansi outlet dan utang berbunga mulai menggerus laba meski bisnis inti masih tumbuh. Investor perlu mencermati apakah kenaikan pendapatan dari pihak ketiga, yang melonjak sekitar 40 persen, cukup untuk mengimbangi beban bunga pada laporan keuangan tahun penuh 2026, karena materi ini sendiri tidak menyebutkan tanggal pasti penyelenggaraan Public Expose Tahunan 2026 yang jadi acuannya.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil Public Expose ini saya nilai NETRAL bagi DGNS: penjelasan manajemen soal rugi 9M2026 masuk akal secara bisnis, tapi sifatnya penjelasan lisan tanpa angka keuangan baru yang mengubah posisi rugi yang sudah dilaporkan sebelumnya. Pos yang tersentuh adalah arus kas dan beban bunga, karena ekspansi outlet yang dibiayai utang berbunga itulah yang menekan laba bersih, sementara EBITDA, yakni laba operasional sebelum bunga, pajak, dan penyusutan, disebut tetap positif kalau outlet baru yang masih rugi dikeluarkan dari hitungan. Pergeseran komposisi pendapatan menjauh dari pihak berelasi, dari sekitar 65 persen ke 55 persen, juga pantas dicatat karena mengurangi ketergantungan pada entitas sendiri dalam grup, meski belum tentu langsung memperbaiki laba. Yang perlu dipantau berikutnya adalah realisasi rencana manajemen menahan ekspansi outlet pada 2027 serta anggaran tahun 2027 yang menurut manajemen masih difinalisasi dan akan menentukan apakah target pertumbuhan laba double digit itu tercapai.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T19:49:20",
+    "ringkas": "Public Expose DGNS digelar 10 Desember: manajemen sebut rugi 9M26 bagian siklus investasi dan akan menahan ekspansi outlet pada 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E003_7fe6dec2-3326-4dcd-8ebc-ddd62d7e06c8-20261215194921.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T19:49:20"
  },
  {
   "slug": "inpc-rombak-komite-pemantau-risiko-dan-komite-audit-efektif-6-des",
@@ -23305,8 +23517,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-btpn-6-januari-2027-kuorum-keputusan-di-tangan-independen",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BTPN 6 Januari 2027: [Kuorum] Keputusan di Tangan Independen",
-  "deck": "BTPN jadwalkan RUPSLB 6 Januari 2027. Keputusan sahnya ditentukan khusus suara pemegang saham independen, bukan pengendali SMBC.",
+  "title": "RUPSLB BTPN 6 Januari 2027: [Agenda] Delisting dan Go Private",
+  "deck": "BTPN resmi memanggil RUPSLB 6 Januari 2027 dengan empat agenda: delisting dari bursa, perubahan status jadi tertutup, perubahan anggaran dasar, dan wewenang direksi jalankan go private.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T17:42:56",
@@ -23317,15 +23529,16 @@ var ARTICLES = [
    "BTPN",
    "RUPSLB",
    "go private",
-   "pemegang saham independen"
+   "delisting"
   ],
   "body": [
-   "PT Bank SMBC Indonesia Tbk (BTPN) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 6 Januari 2027, pukul 09.00 WIB, di Menara SMBC, CBD Mega Kuningan, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau rekening efek di KSEI per Senin, 14 Desember 2026, pukul 16.00 WIB. Surat pemanggilan resmi yang memuat mata acara rapat secara rinci baru akan diunggah ke situs KSEI, Bursa Efek Indonesia, dan situs Perseroan pada 15 Desember 2026.",
-   "Yang membedakan rapat ini dari RUPS biasa, keputusannya harus mendapat restu dari pemegang saham independen, sesuai Pasal 44 POJK 15/2020 dan Pasal 11 ayat 8 Anggaran Dasar Perseroan. Pemegang saham independen didefinisikan sebagai pemegang saham yang bukan direksi, komisaris, pemegang saham utama, pengendali, atau afiliasi dari pihak-pihak itu, dan tidak punya kepentingan ekonomis pribadi atas transaksi yang dibahas. Artinya suara pemegang saham pengendali tidak dihitung dalam mata acara ini. Rapat pertama sah jika dihadiri lebih dari separuh saham berhak suara milik pemegang saham independen, dan keputusannya sah jika disetujui lebih dari separuh saham independen yang hadir. Kalau kuorum rapat pertama tidak terpenuhi, rapat kedua akan digelar 10 sampai 21 hari sesudahnya.",
-   "Perseroan membuka tiga jalur partisipasi, hadir fisik, hadir elektronik lewat aplikasi eASY.KSEI, atau memberi kuasa. Pemberian kuasa elektronik (e-proxy) melalui eASY.KSEI paling lambat Senin, 4 Januari 2027 pukul 12.00 WIB, sehari sebelum rapat. Kuasa fisik harus dikirim ke biro administrasi efek PT Datindo Entrycom di Jakarta paling lambat 30 Desember 2026, tiga hari kerja sebelum rapat. Rapat yang sama ini sebelumnya sudah dikaitkan Perseroan dengan rencana go private lewat tender offer Rp4.500 per saham, meski pengumuman ini sendiri belum merinci mata acara karena agenda lengkap baru akan disampaikan dalam pemanggilan 15 Desember 2026."
+   "PT Bank SMBC Indonesia Tbk (BTPN) resmi mengunggah surat pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 15 Desember 2026, yang untuk pertama kalinya merinci empat agenda rapat: persetujuan delisting saham dari Bursa Efek Indonesia, persetujuan perubahan status Perseroan dari perusahaan terbuka menjadi tertutup, persetujuan perubahan seluruh anggaran dasar terkait perubahan status itu, dan pemberian wewenang kepada direksi untuk menjalankan rencana go private. RUPSLB akan digelar Rabu, 6 Januari 2027, pukul 09.00 WIB, di Menara SMBC Lantai 27, CBD Mega Kuningan, Jakarta Selatan.",
+   "Dua agenda pertama, delisting dan perubahan status perusahaan, hanya boleh diputuskan oleh pemegang saham independen, yaitu investor yang bukan direksi, komisaris, pemegang saham utama, pengendali, atau afiliasi dari pihak-pihak itu. Rapat untuk kedua agenda ini sah jika dihadiri lebih dari separuh saham milik pemegang saham independen, dan keputusannya sah jika disetujui lebih dari separuh saham independen yang hadir. Dua agenda berikutnya, perubahan anggaran dasar dan wewenang direksi melaksanakan go private, membutuhkan kuorum kehadiran sedikitnya dua pertiga saham berhak suara dan persetujuan lebih dari dua pertiga yang hadir, tetapi Perseroan menegaskan dua agenda ini tidak akan dibahas sama sekali jika dua agenda pertama tidak lolos kuorum atau tidak disetujui pemegang saham independen.",
+   "Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau rekening efek di KSEI per Senin, 14 Desember 2026, pukul 16.00 WIB. Perseroan membuka tiga jalur partisipasi: hadir fisik, hadir elektronik lewat aplikasi eASY.KSEI, atau memberi kuasa. Pemberian kuasa elektronik (e-proxy) lewat eASY.KSEI paling lambat Senin, 4 Januari 2027 pukul 12.00 WIB, sedangkan kuasa fisik harus sudah diterima biro administrasi efek PT Datindo Entrycom di Jakarta paling lambat 30 Desember 2026.",
+   "Rencana go private ini sebelumnya sudah dikaitkan Perseroan dengan tender offer saham publik seharga Rp4.500 per saham, yang diumumkan bersamaan dengan rencana RUPSLB pada 30 November 2026. Jika kedua agenda delisting dan perubahan status disetujui, saham BTPN akan berhenti diperdagangkan di Bursa Efek Indonesia dan Perseroan kembali menjadi perusahaan tertutup."
   ],
   "fotoAdegan": "Wide view of a corporate high-rise tower in Jakarta's Mega Kuningan business district under a clear sky, morning light",
-  "takeaway": "Netral bagi fundamental BTPN, pengumuman ini sekadar jadwal teknis rapat yang agendanya, rencana go private lewat tender offer Rp4.500 per saham, sudah lebih dulu diumumkan Perseroan hari ini. Yang patut dicatat justru mekanismenya, karena menyangkut transaksi yang bisa mengubah status pengendalian, suara yang menentukan bukan dari pemegang saham mayoritas SMBC, melainkan dari pemegang saham independen, yaitu investor publik yang tidak berafiliasi dengan direksi, komisaris, atau pengendali. Mekanisme ini mencegah pengendali memutuskan sendiri nasib saham yang beredar di publik, sehingga hasil akhirnya benar-benar bergantung pada suara investor ritel dan institusi non-afiliasi. Yang perlu dipantau berikutnya adalah pemanggilan resmi dengan agenda lengkap pada 15 Desember 2026, batas pencatatan pemegang saham pada 14 Desember 2026, dan pelaksanaan RUPSLB itu sendiri pada 6 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi fundamental BTPN, karena hanya menegaskan secara formal agenda go private dan delisting yang sudah lebih dulu diumumkan Perseroan pada 30 November 2026, tanpa angka transaksi baru. Yang tersentuh adalah status saham beredar di publik, karena agenda pertama dan kedua menyangkut penghapusan pencatatan di bursa dan perubahan dari perusahaan terbuka menjadi tertutup, yang kalau disetujui akan membuat saham BTPN tidak lagi diperdagangkan publik dan pemegang saham minoritas kehilangan akses jual beli di bursa. Pasar perlu mencermati bahwa agenda ketiga dan keempat, perubahan anggaran dasar dan pemberian wewenang ke direksi untuk menjalankan go private, hanya akan dibahas kalau agenda pertama dan kedua lebih dulu disetujui oleh pemegang saham independen, sehingga suara investor non-afiliasi itulah penentu sebenarnya. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 6 Januari 2027, terutama apakah kuorum kehadiran pemegang saham independen, yang disyaratkan lebih dari separuh saham independen, bisa terpenuhi pada percobaan pertama.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23333,10 +23546,6 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-14",
     "acara": "Batas daftar pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-15",
-    "acara": "Pemanggilan RUPS dengan agenda lengkap diunggah"
    },
    {
     "tanggal": "2026-12-30",
@@ -23348,9 +23557,18 @@ var ARTICLES = [
    },
    {
     "tanggal": "2027-01-06",
-    "acara": "RUPSLB BTPN digelar"
+    "acara": "RUPSLB BTPN dengan agenda delisting dan go private"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T19:57:23",
+    "ringkas": "Pemanggilan resmi RUPSLB BTPN merinci empat agenda: delisting, perubahan status tertutup, perubahan anggaran dasar, dan wewenang go private.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BTPN_E002_5cf1f3bf-b64c-44fc-a41c-97eb28ad9243-20261215195725.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   }
+  ],
+  "diperbarui": "2026-12-15T19:57:23"
  },
  {
   "slug": "laporan-keuangan-q3-sini-aset-melonjak-ke-rp5-9-triliun",

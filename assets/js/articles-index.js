@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "gtsi-jawab-bursa-kas-turun-44-7-jadi-us-16-77-juta",
+  "category": "Aksi Korporasi",
+  "title": "GTSI Jawab Bursa: [Kas] Turun 44,7% jadi US$16,77 Juta",
+  "deck": "GTSI menjelaskan ke BEI bahwa kasnya turun 44,7% akibat uang muka pengedokan kapal, sambil menyiapkan belanja modal US$100-150 juta pada 2027.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTSI",
+   "LNG",
+   "likuiditas",
+   "capex"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GTSI_E023A_70d572e2-b8c8-433c-b807-0ccb5e63b433-20261215194550.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bmas-terima-pinjaman-afiliasi-us-4-juta-dari-kbank",
+  "category": "Aksi Korporasi",
+  "title": "BMAS Terima [Pinjaman] Afiliasi US$4 Juta dari KBank",
+  "deck": "BMAS menerima pinjaman bilateral US$4 juta dari pengendali utamanya, KasikornBank, untuk menopang likuiditas jangka pendek.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMAS",
+   "transaksi afiliasi",
+   "KasikornBank",
+   "pinjaman bilateral"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BMAS_E025A_93332dc2-78cc-41d8-88d7-f85c1ceb8d1f-20261215194345.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp150-miliar-suntik-modal-ke-blv",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp150 Miliar: [Suntik Modal] ke BLV",
+  "deck": "BUVA menambah modal disetor anak usaha PT Bukit Lagoi Villa Rp150 miliar, kepemilikannya naik tipis jadi 99,96%.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "BLV",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_eb4bb549-b145-40ed-97ff-8d5015a58609-20261215194244.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp390-34-miliar-suntik-modal-ke-bpp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp390,34 Miliar: [Suntik Modal] ke BPP",
+  "deck": "BUVA menyuntik modal Rp390,34 miliar ke anak usaha BPP, menambah saham BUVA di sana dari 478,8 juta menjadi 869,2 juta lembar.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "penyertaan modal",
+   "anak usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_cf46af5e-2f37-4870-b17b-ab16b5038831-20261215194232.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-buva-rp227-08-miliar-suntik-modal-ke-bbp",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BUVA Rp227,08 Miliar: [Suntik Modal] ke BBP",
+  "deck": "BUVA menambah modal disetor di anak usahanya, PT Bukit Bali Permai, senilai Rp227,08 miliar pada 11 Desember 2026, bagian dari rangkaian suntikan serupa ke beberapa entitas anak sepekan terakhir.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "transaksi afiliasi",
+   "Bukit Bali Permai",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_843e90ce-4d58-4f52-9581-db973fbb3436-20261215194221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "paparan-publik-dkhh-18-desember-marjin-usaha-ke-8-6",
+  "category": "Aksi Korporasi",
+  "title": "[Paparan Publik] DKHH 18 Desember: Marjin Usaha ke 8,6%",
+  "deck": "Materi Paparan Publik Tahunan DKHH menunjukkan marjin usaha 9M2026 naik ke 8,6% dari 5,9%, tapi marjin laba bersih justru turun ke 5,1% dari 6,1%.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DKHH",
+   "Paparan Publik",
+   "Rumah Sakit",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DKHH_E003_c214f26b-a02a-420d-95a3-551180aa74df-20261215192603.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
   "category": "Bisnis",
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
@@ -3898,15 +3994,15 @@ var ARTICLES = [
  {
   "slug": "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Material RGAS Rp164 Miliar: [PO] dari KSO Pratiwi-Nindya",
-  "deck": "RGAS dan dua anak usahanya menerima pesanan pembelian Rp163,99 miliar dari KSO Pratiwi-Nindya untuk proyek jaringan gas rumah tangga, setara 157,82 persen ekuitas perseroan.",
+  "title": "Transaksi Material RGAS Rp188 Miliar: [Tahap 2] Tambah Rp24,2 Miliar",
+  "deck": "RGAS menerima PO tahap kedua Rp24,25 miliar dari KSO Pratiwi-Nindya pada 14 Desember 2026, sehingga total pesanan proyek jaringan gas rumah tangga ini menjadi Rp188,23 miliar, setara 181,16 persen ekuitas perseroan.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "RGAS",
-   "transaksi material",
-   "transaksi afiliasi",
-   "jaringan gas bumi"
+   "Transaksi Material",
+   "KSO Pratiwi-Nindya",
+   "Jaringan Gas"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_RGAS_E025B_6fc13d24-d064-4500-9558-57d56c0d19b1-20261210083409.pdf",
   "sourceLabel": "IDX"
@@ -4322,14 +4418,14 @@ var ARTICLES = [
  {
   "slug": "bata-public-expose-14-des-defisiensi-modal-capai-rp193-miliar",
   "category": "Aksi Korporasi",
-  "title": "BATA Public Expose 14 Des: [Defisiensi Modal] Capai Rp193 Miliar",
-  "deck": "Materi Public Expose 9M 2026 BATA menunjukkan rugi usaha melebar 22,81% dan defisiensi modal membesar ke Rp193,19 miliar, sementara kas tergerus tajam.",
+  "title": "Public Expose BATA 14 Desember: [Target 2027] Pendapatan +17%",
+  "deck": "Manajemen BATA menargetkan pendapatan tumbuh 17% dan ekuitas kembali positif mulai 2027, menyusul defisiensi modal Rp193,19 miliar pada kuartal III 2026.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BATA",
-   "Sepatu Bata",
    "Public Expose",
+   "Sepatu Bata",
    "Defisiensi Modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BATA_E003_694823c2-8c2b-4be5-82fb-d6657b5facc7-20261209174631.pdf",
@@ -6098,15 +6194,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-essa-10-des-laba-bersih-naik-140-jadi-us-51-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ESSA 10 Des: [Laba Bersih] Naik 140% jadi US$51 Juta",
-  "deck": "ESSA gelar Public Expose tahunan 10 Desember 2026. Laba bersih 9M26 melonjak 140% menjadi US$51 juta, dividen tunai naik ke Rp52 per saham.",
+  "title": "Public Expose ESSA 10 Des: [Dividen] Rasio Capai 125%, Lanjut 2027",
+  "deck": "Risalah tanya jawab Public Expose ESSA 10 Desember ungkap rasio dividen tahun ini capai 125 persen dari laba, rencana dividen berlanjut di 2027, dan kapasitas produksi amonia tembus 2.200 ton per hari.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ESSA",
    "Public Expose",
-   "Laporan Keuangan",
-   "Dividen"
+   "Dividen",
+   "Kapasitas Produksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ESSA_E003_72a319ef-7f4d-4476-91b6-77d0cbcd21d0-20261207220730.pdf",
   "sourceLabel": "IDX"
@@ -6210,15 +6306,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-dgns-revenue-9m26-naik-11-9-rugi-rp4-5-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DGNS: Revenue 9M26 Naik 11,9%, [Rugi] Rp4,5 Miliar",
-  "deck": "DGNS merilis materi Public Expose tahunan: pendapatan 9M2026 naik 11,9 persen jadi Rp132,4 miliar, tapi perseroan rugi Rp4,5 miliar karena beban bunga naik 284 persen.",
+  "title": "Public Expose DGNS 10 Desember: [Ekspansi] Direm, Target Laba 2027",
+  "deck": "Public Expose DGNS digelar 10 Desember 2026: manajemen sebut rugi 9M26 bagian siklus investasi, payback 24 bulan, dan ekspansi outlet direm pada 2027 demi kejar laba.",
   "date": "7 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DGNS",
    "Public Expose",
-   "Diagnos Laboratorium",
-   "Laporan Keuangan"
+   "Laporan Keuangan",
+   "Diagnos Laboratorium Utama"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E003_428efc57-c4a7-4a36-ba77-78f15c31cc1f-20261207204134.pdf",
   "sourceLabel": "IDX"
@@ -6413,102 +6509,6 @@ var ARTICLES = [
    "divestasi saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3166-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fpni-tanggapi-uma-bursa-harga-saham-melonjak-24-6-ke-rp486",
-  "category": "Aksi Korporasi",
-  "title": "FPNI Tanggapi UMA Bursa: Harga Saham [Melonjak] 24,6% ke Rp486",
-  "deck": "Lotte Chemical Titan (FPNI) menegaskan tidak ada informasi material di balik lonjakan harga sahamnya 24,62 persen ke Rp486 pada 2 Desember 2026, menyusul permintaan penjelasan Bursa Efek Indonesia.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FPNI",
-   "UMA",
-   "Lotte Chemical Titan",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_FPNI_E023A_01d66b66-087b-49b9-a06e-2f543e282910-20261207164648.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cybr-inv-management-tambah-4-15-juta-saham-hak-suara-36-81",
-  "category": "Aksi Korporasi",
-  "title": "CYBR: INV Management [Tambah] 4,15 Juta Saham, Hak Suara 36,81%",
-  "deck": "INV Management Pte Ltd menambah 4,15 juta saham ITSEC Asia (CYBR) lewat 16 kali pembelian pada 19 November hingga 4 Desember 2026, hak suaranya naik menjadi 36,807 persen.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CYBR",
-   "ITSEC Asia",
-   "kepemilikan saham",
-   "INV Management"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4688-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-irsx-10-desember-rights-issue-12-39-miliar-saham",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose IRSX 10 Desember: [Rights Issue] Masih Tunggu OJK",
-  "deck": "Public Expose Tahunan IRSX 10 Desember dihadiri 50 peserta eksternal. Arus kas operasional positif Rp172,6 miliar; rights issue 12,39 miliar saham masih tunggu efektif OJK.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IRSX",
-   "Public Expose",
-   "Rights Issue",
-   "Arus Kas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IRSX_E003_ac398512-cfd9-493e-b7b5-9a48ee68e58a-20261207163821.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-yupi-dijadwalkan-13-januari-2027-dps-21-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB YUPI Dijadwalkan 13 Januari 2027, [DPS] 21 Desember 2026",
-  "deck": "YUPI menjadwalkan RUPSLB pada 13 Januari 2027. Pemegang saham berhak hadir adalah yang tercatat di daftar pemegang saham per 21 Desember 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "YUPI",
-   "RUPSLB",
-   "Yupi Indo Jelly Gum",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_YUPI_E001_d43021ec-9b2e-419a-a81d-5ddb2bcc4644-20261207163548.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-nobu-rp50-miliar-pembelian-mulai-7-desember",
-  "category": "Aksi Korporasi",
-  "title": "Buyback NOBU Rp50 Miliar: [Pembelian] Mulai 7 Desember",
-  "deck": "NOBU akan membeli kembali sahamnya senilai maksimal Rp50 miliar pada 7 Desember 2026 sampai 6 Maret 2027 memakai dana internal.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NOBU",
-   "buyback saham",
-   "Bank Nationalnobu",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720-20261207162513.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jecx-same-dan-msl-berencana-tambah-kepemilikan-saham",
-  "category": "Aksi Korporasi",
-  "title": "JECX: SAME dan MSL Berencana [Tambah] Kepemilikan Saham",
-  "deck": "Dua pemegang saham JECX, SAME (35,75%) dan MSL (9,21%), menyatakan berencana menambah kepemilikan saham, menjawab permintaan penjelasan Bursa atas volatilitas transaksi saham JECX.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JECX",
-   "pemegang saham",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_JECX_E023A_9a49a9fc-248e-444a-9cad-cf9e6f691bb7-20261207161238.pdf",
   "sourceLabel": "IDX"
  }
 ];

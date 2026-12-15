@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "kU4umEb7fSg",
+  "title": "Kemenkeu: Pemerintah Belum Ambil Alih Utang Whoosh",
+  "category": "BUMN",
+  "program": "OneNews Update",
+  "summary": "Kementerian Keuangan menyatakan masih mengkaji sejumlah alternatif restrukturisasi utang proyek Kereta Cepat Jakarta-Bandung (Whoosh) dan belum mengambil alih utang tersebut.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut beban fiskal negara dan keberlanjutan proyek infrastruktur strategis berstatus BUMN.",
+  "terbit": "2026-12-15T10:21:19+00:00"
+ },
+ {
   "id": "RKm5o5wypVY",
   "title": "Presiden Prabowo Bawa Misi Diplomasi Ekonomi ke KTT G20",
   "category": "Global",

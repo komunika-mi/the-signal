@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "kU4umEb7fSg",
+  "title": "Kemenkeu: Pemerintah Belum Ambil Alih Utang Whoosh",
+  "category": "BUMN",
+  "program": "OneNews Update",
+  "summary": "Kementerian Keuangan menyatakan masih mengkaji sejumlah alternatif restrukturisasi utang proyek Kereta Cepat Jakarta-Bandung (Whoosh) dan belum mengambil alih utang tersebut.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut beban fiskal negara dan keberlanjutan proyek infrastruktur strategis berstatus BUMN."
+ },
+ {
   "id": "RKm5o5wypVY",
   "title": "Presiden Prabowo Bawa Misi Diplomasi Ekonomi ke KTT G20",
   "category": "Global",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Kepala Bapisus Aris Marsudiyanto mengunjungi Koperasi Desa Merah Putih di Boyolali dan mendorong manajer koperasi memperbaiki kinerja, di tengah lebih dari 30 ribu koperasi serupa yang kini beroperasi di berbagai daerah.",
   "takeaway": "Perkembangan ribuan koperasi desa ini penting bagi pembaca karena menyangkut penguatan ekonomi berbasis desa dan akses permodalan bagi pelaku usaha kecil."
- },
- {
-  "id": "FqC6z6B2F90",
-  "title": "Wamenperin Tinjau Produk UMKM Lokal di Kulon Progo",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Wakil Menteri UMKM Helvi Moraza meninjau produk pelaku UMKM di Pusat Layanan Usaha, Kulon Progo, Yogyakarta, dalam kunjungan kerja pada Juli 2026.",
-  "takeaway": "Kunjungan ini relevan bagi pembaca karena menyoroti upaya pemerintah memperluas akses pasar dan daya saing produk UMKM di daerah."
  }
 ];

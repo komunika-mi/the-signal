@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
+  "category": "Bisnis",
+  "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
+  "deck": "Empat perusahaan Terlapor membantah dugaan pelanggaran persaingan usaha soal distribusi benang bedah Covidien; KPPU lanjutkan perkara ke Pemeriksaan Lanjutan.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "Persaingan Usaha",
+   "Covidien",
+   "Alat Kesehatan"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/empat-perusahaan-bantah-dugaan-pelanggaran-dalam-perkara-distribusi-benang-bedah-covidien",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
+  "category": "BUMN",
+  "title": "PTPN III Raih Predikat [Informatif] dari KIP, Skor 99,44",
+  "deck": "Holding BUMN perkebunan ini naik ke peringkat ke-7 nasional dalam penilaian Keterbukaan Informasi Publik 2026 oleh Komisi Informasi Pusat.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44.jpg",
+  "imageV": "mxols568",
+  "tags": [
+   "PTPN III",
+   "BUMN",
+   "Komisi Informasi Pusat",
+   "Keterbukaan Informasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483810-ptpn-iii-raih-skor-9944-dalam-penilaian-keterbukaan-informasi-publik-2026"
+ },
+ {
+  "slug": "13-ribu-kopdes-merah-putih-beroperasi-transaksi-rp529-69-m",
+  "category": "UMKM",
+  "title": "13 Ribu Kopdes Merah Putih [Beroperasi], Transaksi Rp529,69 M",
+  "deck": "Kemenkop catat 13.000 dari 32.000 unit Kopdes Merah Putih sudah beroperasi dengan transaksi Rp529,69 miliar hingga 15 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/13-ribu-kopdes-merah-putih-beroperasi-transaksi-rp529-69-m.jpg",
+  "imageV": "mxols5k6",
+  "tags": [
+   "koperasi desa",
+   "kopdes merah putih",
+   "kemenkop",
+   "subsidi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483808-13-ribu-koperasi-desa-merah-putih-beroperasi-bukukan-transaksi-rp529-miliar"
+ },
+ {
   "slug": "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
   "category": "Aksi Korporasi",
   "title": "RUPSLB TRIN Digelar 21 Januari 2027: [Pendaftaran] Tutup 29 Desember",
@@ -85,6 +135,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "kementrans-ingin-transmigrasi-jadi-pusat-ekonomi-baru",
+  "category": "Makroekonomi",
+  "title": "Kementrans Ingin Transmigrasi Jadi [Pusat] Ekonomi Baru",
+  "deck": "Wamentrans Viva Yoga Mauladi menyebut keberhasilan transmigrasi harus diukur dari peningkatan kesejahteraan, bukan sekadar jumlah penduduk yang dipindahkan.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/kementrans-ingin-transmigrasi-jadi-pusat-ekonomi-baru.jpg",
+  "imageV": "mxols5yn",
+  "tags": [
+   "transmigrasi",
+   "kementerian transmigrasi",
+   "wamentrans",
+   "viva yoga mauladi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483801-tak-sekadar-pindahkan-penduduk-wamentrans-viva-yoga-ingin-transmigrasi-ciptakan"
+ },
+ {
   "slug": "pola-jawab-bursa-soal-volatilitas-rupslb-direncanakan-segera",
   "category": "Aksi Korporasi",
   "title": "POLA Jawab Bursa Soal Volatilitas: [RUPSLB] Direncanakan Segera",
@@ -158,7 +225,7 @@ var ARTICLES = [
   "title": "Kasus Akuisisi Golden Eagle Energy Masuk Pemeriksaan [Lanjutan]",
   "deck": "KPPU melanjutkan perkara dugaan keterlambatan notifikasi akuisisi saham Golden Eagle Energy oleh Geo Energy Investama ke tahap Pemeriksaan Lanjutan, setelah Terlapor membantah tuduhan tersebut.",
   "date": "15 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "akuisisi",
@@ -476,7 +543,7 @@ var ARTICLES = [
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
   "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
   "date": "15 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -3585,7 +3652,7 @@ var ARTICLES = [
   "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
   "deck": "Pemerintah menargetkan transaksi Rp45 triliun dari program belanja BINA Indonesia Great Sale 2026 untuk mendorong konsumsi domestik menjelang libur akhir tahun.",
   "date": "10 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "BINA Indonesia Great Sale",
    "Konsumsi Domestik",
@@ -4177,7 +4244,7 @@ var ARTICLES = [
   "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
   "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
   "date": "9 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -6002,7 +6069,7 @@ var ARTICLES = [
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
   "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
   "date": "7 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "KPPU",
    "SETARA",
@@ -6018,7 +6085,7 @@ var ARTICLES = [
   "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
   "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
   "date": "7 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -6442,70 +6509,6 @@ var ARTICLES = [
    "Bursa Efek Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_JECX_E023A_9a49a9fc-248e-444a-9cad-cf9e6f691bb7-20261207161238.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bebs-direktur-madya-yuni-santosa-mundur-rups-jadi-penentu",
-  "category": "Aksi Korporasi",
-  "title": "BEBS: Direktur Madya Yuni Santosa Mundur, [RUPS] Jadi Penentu",
-  "deck": "Direktur BEBS Madya Yuni Santosa mengajukan pengunduran diri efektif menunggu persetujuan RUPS, jadwal rapat belum diumumkan.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEBS",
-   "pergantian direksi",
-   "RUPS",
-   "Berkah Beton Sadaya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_f8be1ed7-aa3e-457a-8776-73299493429e-20261207160705.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "komisaris-independen-bebs-mundur-rups-jadi-penentu",
-  "category": "Aksi Korporasi",
-  "title": "Komisaris Independen BEBS Mundur, [RUPS] Jadi Penentu",
-  "deck": "Komisaris Independen BEBS, Gilman Pradana Nugraha, mundur sejak 4 April 2025; persetujuan menunggu RUPS yang belum dijadwalkan, baru diumumkan 19 bulan kemudian.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEBS",
-   "Komisaris Independen",
-   "RUPS",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_5932b118-8a38-4d7a-8154-05cf9bf697c7-20261207160638.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "direktur-bebs-ronny-soleh-pahlevi-mundur-rups-jadi-penentu",
-  "category": "Aksi Korporasi",
-  "title": "Direktur BEBS Ronny Soleh Pahlevi [Mundur], RUPS Jadi Penentu",
-  "deck": "Surat pengunduran diri Direktur BEBS bertanggal April 2025 baru diproses perseroan 18 bulan kemudian, Oktober 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEBS",
-   "pengunduran diri direktur",
-   "tata kelola perusahaan",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BEBS_E019_574db22a-8074-4882-a432-9c89cd15225b-20261207160544.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "srtg-edwin-soeryadjaya-tambah-688-500-saham-hak-suara-36-18",
-  "category": "Aksi Korporasi",
-  "title": "SRTG: Edwin Soeryadjaya [Tambah] 688.500 Saham, Hak Suara 36,18%",
-  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 688.500 saham lewat perjanjian repo pada 3-4 Desember 2026, hak suaranya naik tipis jadi 36,1771%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SRTG",
-   "Edwin Soeryadjaya",
-   "kepemilikan saham",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3624-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027",
+  "category": "Industri",
+  "title": "Pangsa Pasar Mobil [Listrik] Diproyeksi Capai 20% pada 2027",
+  "deck": "GAIKINDO memperkirakan pangsa pasar mobil listrik naik ke sekitar 20 persen pada 2027, dari posisi 18-19 persen saat ini, didorong insentif dan kenaikan harga BBM.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027.jpg",
+  "imageV": "mxpcihse",
+  "tags": [
+   "GAIKINDO",
+   "mobil listrik",
+   "TKDN",
+   "otomotif"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/proyeksi-gaikindo-pangsa-pasar-mobil-listrik-mencapai-20-persen-pada-2027/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "indonesia-as-tandatangani-amendemen-perjanjian-dagang",
+  "category": "Global",
+  "title": "Indonesia-AS Tandatangani [Amendemen] Perjanjian Dagang",
+  "deck": "Di sela KTT G20 Miami, Indonesia dan AS merevisi perjanjian dagang resiprokal untuk merespons ancaman tarif tambahan yang diusulkan USTR akhir November 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "perdagangan",
+   "tarif",
+   "Amerika Serikat",
+   "ekspor"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7308/indonesia-dan-amerika-serikat-tandatangani-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-bagi-ekspor-indonesia",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",
   "category": "Makroekonomi",
   "title": "RI Pangkas [145] Regulasi Pupuk, Kejar Tutup 1.000 BUMN 2027",
@@ -2976,7 +3010,7 @@ var ARTICLES = [
   "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
   "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
   "date": "11 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "G20 Miami",
    "Airlangga Hartarto",
@@ -4974,7 +5008,7 @@ var ARTICLES = [
   "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
   "deck": "Pemerintah mempercepat harmonisasi standar teknis sebelum IEU-CEPA berlaku sementara mulai Januari 2027, ketika tarif ke Uni Eropa untuk sejumlah produk turun hingga nol persen.",
   "date": "9 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6483,39 +6517,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-luncurkan-perundingan-cepa-dengan-uruguay-untuk-penetrasi-pasar-amerika-latin",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8",
-  "category": "UMKM",
-  "title": "PNM Dorong Pemberdayaan Perempuan lewat Bunga Mekaar [8%]",
-  "deck": "PNM menggelar Madani Festival di Jambi untuk 1.000 nasabah perempuan, menyosialisasikan program Mekaar yang bunganya dipangkas dari 24 persen menjadi 8 persen.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/pnm-dorong-pemberdayaan-perempuan-lewat-bunga-mekaar-8.jpg",
-  "imageV": "mxdz0yv3",
-  "tags": [
-   "PNM",
-   "Mekaar",
-   "UMKM Jambi",
-   "Pemberdayaan Perempuan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482484-pnm-perkuat-pemberdayaan-perempuan-lewat-madani-festival-di-jambi"
- },
- {
-  "slug": "penetrasi-internet-indonesia-tembus-81-72-persen",
-  "category": "Teknologi",
-  "title": "Penetrasi Internet Indonesia [Tembus] 81,72 Persen",
-  "deck": "Survei APJII 2026 mencatat penetrasi internet nasional naik jadi 81,72 persen, sementara industri ISP didorong fokus pada kualitas layanan dan efisiensi infrastruktur jaringan.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penetrasi-internet-indonesia-tembus-81-72-persen.jpg",
-  "imageV": "mxdk713l",
-  "tags": [
-   "internet",
-   "ISP",
-   "infrastruktur digital",
-   "APJII"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482446-optimalisasi-infrastruktur-jadi-kunci-sukses-bisnis-jasa-internet-di-indonesia"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
+  "category": "Energi",
+  "title": "Harga Acuan Batu Bara [Tembus] US$136,48 per Ton, Tertinggi 3 Tahun",
+  "deck": "Harga patokan batu bara periode kedua Desember 2026 naik jadi US$136,48 per ton, tertinggi dalam tiga tahun terakhir, didorong kenaikan harga transaksi ekspor.",
+  "image": "assets/img/harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T13:27:46.675Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "HBA",
+   "batu bara",
+   "ESDM",
+   "harga komoditas"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral menetapkan Harga Batubara Acuan (HBA) periode kedua Desember 2026, berlaku 15-31 Desember, sebesar US$136,48 per ton. Angka ini naik 35,38 persen dibanding periode yang sama tahun lalu yang sebesar US$100,81 per ton, sekaligus menjadi level tertinggi dalam tiga tahun terakhir. HBA menjadi dasar perhitungan royalti dan setoran batu bara ke negara, sehingga kenaikannya langsung memengaruhi besaran kewajiban yang dibayar perusahaan tambang maupun penerimaan negara dari sektor ini.",
+   "Dibanding periode pertama Desember 2026 yang sebesar US$136,01 per ton, kenaikan kali ini hanya US$0,47 per ton atau 0,35 persen. Ini merupakan capaian tertinggi sejak November 2023, ketika HBA sempat menyentuh US$139,80 per ton. Kenaikan ditopang oleh naiknya harga jual aktual batu bara pada transaksi ekspor dengan tanggal pengapalan 22 Oktober hingga 21 November 2026, yang tercatat dalam sistem elektronik penerimaan negara bukan pajak dari sektor mineral dan batu bara.",
+   "Seluruh kelompok kalori batu bara ikut naik pada periode ini, tidak hanya batu bara berkalori tinggi. Kenaikan terbesar terjadi pada kelompok HBA I, yakni batu bara dengan kalori sekitar 5.300 kilokalori per kilogram, yang naik 6,53 persen dibanding periode sebelumnya.",
+   "HBA selanjutnya dipakai sebagai dasar penetapan harga patokan batu bara, yang disesuaikan lagi dengan karakteristik tiap jenis batu bara seperti kadar air, kandungan sulfur, dan kandungan abu. Dengan cara ini, harga yang dipakai untuk menghitung kewajiban ke negara mengikuti harga transaksi riil di pasar, bukan angka tetap."
+  ],
+  "fotoAdegan": "Stacks of coal being loaded by conveyor belt onto a bulk carrier ship at a busy export port, overcast sky",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir-9jlcnzt.jpg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Kenaikan HBA kali ini memang mencapai rekor tiga tahun, tapi dibanding periode sebelumnya di awal Desember kenaikannya cuma 0,35 persen, jauh melambat dari lonjakan 35,38 persen dibanding tahun lalu. Pola ini mengarah ke harga yang mulai mendekati titik jenuh, bukan melesat lagi, dan masih di bawah rekor tertinggi November 2023 sebesar US$139,80 per ton. Pihak yang paling merasakan dampaknya adalah perusahaan tambang batu bara, karena HBA menjadi dasar perhitungan royalti dan setoran ke negara, jadi makin tinggi HBA, makin besar pula kewajiban yang mereka bayar. Yang akan menunjukkan apakah kenaikan ini benar-benar mulai mentok atau masih berlanjut adalah penetapan HBA periode pertama Januari 2027, yang biasanya terbit pada awal bulan.",
+  "imageV": "mxoqrbea"
+ },
+ {
   "slug": "gtsi-jawab-bursa-kas-turun-44-7-jadi-us-16-77-juta",
   "category": "Aksi Korporasi",
   "title": "GTSI Jawab Bursa: [Kas] Turun 44,7% jadi US$16,77 Juta",
@@ -957,7 +985,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan utang luar negeri Oktober ini punya dua sumber yang berbeda sifat: pemerintah menarik pinjaman baru dan menerima dana asing di SBN untuk membiayai anggaran, sementara bank sentral mencatat kenaikan karena investor asing menambah kepemilikan di SRBI, surat utang jangka pendek yang bisa ditarik kembali dengan cepat. Yang terdampak adalah pemerintah yang menanggung bunga pinjaman itu, serta stabilitas nilai tukar rupiah yang makin bergantung pada minat investor asing terhadap SRBI. Di sisi swasta, arahnya juga terbelah, perusahaan non-keuangan mengurangi utang luar negeri sementara lembaga keuangan menambahnya, pola yang berlawanan dengan yang terjadi di pemerintah dan bank sentral. Yang perlu dipantau adalah apakah kepemilikan asing di SRBI dan SBN terus bertambah pada edisi data SULNI bulan depan, karena itu akan menentukan apakah stabilitas rupiah makin bersandar pada arus modal jangka pendek atau tidak.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",

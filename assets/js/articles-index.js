@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
+  "category": "Energi",
+  "title": "Harga Acuan Batu Bara [Tembus] US$136,48 per Ton, Tertinggi 3 Tahun",
+  "deck": "Harga patokan batu bara periode kedua Desember 2026 naik jadi US$136,48 per ton, tertinggi dalam tiga tahun terakhir, didorong kenaikan harga transaksi ekspor.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun.jpg",
+  "imageV": "mxoqrbea",
+  "tags": [
+   "HBA",
+   "batu bara",
+   "ESDM",
+   "harga komoditas"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "gtsi-jawab-bursa-kas-turun-44-7-jadi-us-16-77-juta",
   "category": "Aksi Korporasi",
   "title": "GTSI Jawab Bursa: [Kas] Turun 44,7% jadi US$16,77 Juta",
@@ -6494,21 +6512,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826626.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "ppri-direksi-irsyad-hanif-jual-5-juta-saham-hak-suara-3-72",
-  "category": "Aksi Korporasi",
-  "title": "PPRI: Direksi Irsyad Hanif [Jual] 5 Juta Saham, Hak Suara 3,72%",
-  "deck": "Direktur Paperocks Indonesia, Irsyad Hanif, melepas 5 juta saham PPRI pada 1 Desember 2026 seharga Rp63 per saham, hak suaranya turun dari 4,19 persen menjadi 3,72 persen.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRI",
-   "laporan kepemilikan saham",
-   "direksi",
-   "divestasi saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3166-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

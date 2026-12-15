@@ -3,6 +3,141 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pemerintah-longgarkan-syarat-kredit-industri-padat-karya",
+  "category": "Perbankan",
+  "title": "Pemerintah [Longgarkan] Syarat Kredit Industri Padat Karya",
+  "deck": "Pemerintah merevisi aturan Kredit Industri Padat Karya untuk memperluas akses modal kerja dan menurunkan syarat bagi industri kecil-menengah serta sektor logistik.",
+  "image": "assets/img/teller-bank.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:12:04.067Z",
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian",
+  "tags": [
+   "KIPK",
+   "Kredit Padat Karya",
+   "Logistik",
+   "Industri Kecil Menengah"
+  ],
+  "body": [
+   "Pemerintah memperbarui aturan Kredit Industri Padat Karya (KIPK), skema pembiayaan bank yang disiapkan khusus untuk perusahaan yang banyak menyerap tenaga kerja, supaya lebih mudah diakses. Lewat Peraturan Menteri Koordinator Bidang Perekonomian Nomor 10 Tahun 2026, cakupan kredit yang semula hanya untuk investasi kini bisa dipakai juga sebagai modal kerja sehari-hari. Perubahan ini menyasar dua sektor besar penopang ekonomi, yaitu industri pengolahan serta transportasi dan pergudangan, yang selama ini juga bergantung pada kelancaran arus barang dan alat logistik.",
+   "Pada kuartal III 2026, industri pengolahan tumbuh 5,87 persen, sementara sektor transportasi dan pergudangan tumbuh lebih cepat yaitu 8 persen, dengan sumbangan ke produk domestik bruto sebesar 6,24 persen. Untuk mendorong penyerapan kredit di dua sektor itu, plafon pembiayaan investasi atau kombinasi dinaikkan hingga Rp10 miliar, sedangkan plafon modal kerja mencapai Rp2 miliar. Uang muka juga diturunkan menjadi 10 persen untuk industri kecil dan 25 persen untuk industri menengah, sementara syarat jumlah pekerja minimal diperlonggar dari sebelumnya 50 orang menjadi 25 orang. Cakupan sektor penerima turut diperluas ke usaha angkutan barang umum dan barang khusus.",
+   "Dari sisi realisasi, penyaluran KIPK baru mencapai Rp200,8 miliar kepada 84 peminjam per 14 Desember 2026, menurut Kementerian Koordinator Bidang Perekonomian. Pemerintah menilai masih ada ruang besar untuk meningkatkan pemanfaatannya, sehingga akan dilakukan pemetaan kebutuhan pembiayaan pelaku usaha, penguatan koordinasi dengan bank penyalur, serta mempertemukan langsung pelaku usaha dengan skema kredit lewat kegiatan business matching. Pemerataan penyaluran ke luar Pulau Jawa juga menjadi perhatian, karena selama ini penyerapan dinilai masih terpusat.",
+   "Sebagai tindak lanjut, pemerintah bersama asosiasi usaha dan perbankan akan menyiapkan daftar calon peminjam, memberi pendampingan lewat coaching clinic, serta menyelaraskan data perizinan di sistem OSS dan SIKP agar proses pengajuan kredit lebih lancar. Untuk tahun 2027, sejumlah bank penyalur sudah mengajukan kebutuhan penyaluran KIPK senilai Rp745 miliar, jauh di atas realisasi yang tercapai sepanjang tahun ini."
+  ],
+  "fotoAdegan": "Warehouse workers operating a forklift to stack pallets of goods inside a large distribution warehouse, daytime",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Perubahan paling konkret di sini adalah pelonggaran syarat kredit: uang muka turun jadi 10-25 persen, syarat jumlah pekerja minimal turun dari 50 jadi 25 orang, dan dananya kini boleh dipakai untuk modal kerja sehari-hari, bukan cuma beli alat baru. Yang kena dampak langsung adalah pengusaha kecil dan menengah padat karya, termasuk perusahaan angkutan barang dan pergudangan yang sebelumnya sulit memenuhi syarat lama. Yang menarik, realisasi kredit ini baru Rp200,8 miliar untuk 84 peminjam sampai pertengahan Desember 2026, sementara bank penyalur sudah mengajukan kebutuhan Rp745 miliar untuk tahun depan, hampir empat kali lipat dari capaian tahun ini. Pelonggaran syarat yang baru berlaku ini tampaknya memang ditujukan untuk mengejar selisih besar itu, jadi arahnya bukan sekadar aturan administratif melainkan upaya mendongkrak penyerapan yang masih jauh dari target. Yang akan memastikan berhasil tidaknya strategi ini adalah angka realisasi KIPK pada kuartal IV 2026 dan progres penyaluran di awal 2027 dibandingkan usulan Rp745 miliar tersebut.",
+  "fotoGagal": 1
+ },
+ {
+  "slug": "27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het",
+  "category": "Bisnis",
+  "title": "27 Kontainer MinyaKita ke Indonesia Timur, Harga Masih di Atas [HET]",
+  "deck": "Kemendag mengirim 27 kontainer minyak goreng MinyaKita ke delapan kabupaten di Papua dan Maluku jelang Nataru, meski harga di sana masih di atas harga eceran tertinggi Rp15.700 per liter.",
+  "image": "assets/img/27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:11:42.550Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/nataru-kemendag-kirim-27-kontainer-minyakita-ke-indonesia-timur",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "MinyaKita",
+   "Gerai Maritim",
+   "Indonesia Timur",
+   "Nataru"
+  ],
+  "body": [
+   "Kementerian Perdagangan melepas pengiriman lima kontainer minyak goreng bersubsidi MinyaKita dari Pelabuhan Tanjung Perak, Surabaya, menuju Kabupaten Buru dan Maluku Barat Daya di Provinsi Maluku. Pengiriman ini melengkapi target 27 kontainer MinyaKita ke delapan kabupaten di Indonesia Timur yang digarap lewat program Gerai Maritim, sebagai upaya menjaga pasokan dan harga minyak goreng menjelang libur Natal 2026 dan Tahun Baru 2027. Menteri Perdagangan Budi Santoso menyebut distribusi ke wilayah seperti Papua dan Halmahera punya kendala logistik tersendiri sehingga perlu skema khusus.",
+   "Pada pekan pertama Desember 2026, Kemendag sebelumnya sudah mengirim 22 kontainer MinyaKita memakai fasilitas tol laut ke enam kabupaten lain, yakni Merauke, Nabire, Fakfak, Teluk Wondama, Pulau Morotai, dan Halmahera Utara. Pengiriman ini melibatkan Kementerian Perhubungan, Pemerintah Provinsi Jawa Timur, pemerintah daerah tujuan, serta sejumlah badan usaha seperti Bulog, ID Food, Pelindo, Pelni, dan perusahaan pelayaran swasta. Namun berdasarkan data Sistem Pemantauan Pasar Kebutuhan Pokok Kemendag per 11 Desember 2026, harga MinyaKita di sejumlah provinsi Indonesia Timur masih berada di atas harga eceran tertinggi yang ditetapkan sebesar Rp15.700 per liter.",
+   "Mendag Budi Santoso menjelaskan bahwa produsen minyak goreng wajib memenuhi kebutuhan dalam negeri lebih dulu melalui skema kewajiban pasok domestik sebelum diizinkan mengekspor. Karena itu, kelancaran distribusi di dalam negeri turut memengaruhi kelancaran dan biaya ekspor produsen, sehingga pasokan domestik tidak boleh sampai kekurangan meski Indonesia menjadi produsen besar minyak sawit.",
+   "Sepanjang 2026, program Gerai Maritim yang memanfaatkan tol laut telah melibatkan 1.236 pelaku usaha di 68 kabupaten dan kota lewat 41 trayek, dengan realisasi muatan berangkat 215.831,25 ton dan muatan balik 37.856,42 ton pada Januari-September 2026. Di luar 27 kontainer MinyaKita, program yang sama juga mengangkut 58 kontainer bahan pokok lain seperti beras, gula, dan daging ayam ras pada periode yang sama. Kemendag turut menjalankan skema Perdagangan Antar Wilayah, antara lain mengirim 7 ton cabai dari Probolinggo ke Halmahera Utara pada awal November 2026, dan berencana mengirim jagung dari Nusa Tenggara Barat ke Jawa Tengah."
+  ],
+  "fotoAdegan": "Dock workers guiding a shipping container onto a cargo vessel at a busy Indonesian seaport, cranes overhead, early morning light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/4QkqNPC0190yZDhgTcclGi4eGkCn12q4Bc6HwSGB.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah adalah volume distribusi minyak goreng MinyaKita ke wilayah timur Indonesia, 27 kontainer dikirim lewat program Gerai Maritim ke delapan kabupaten di Papua dan Maluku jelang libur Natal dan Tahun Baru, ditambah 58 kontainer bahan pokok lain seperti beras dan gula. Yang kena dampak langsung adalah konsumen di daerah seperti Buru, Maluku Barat Daya, Merauke, dan Halmahera Utara, karena data pemerintah per 11 Desember 2026 menunjukkan harga MinyaKita di sana masih di atas batas harga jual tertinggi resmi, yaitu Rp15.700 per liter. Pola ini mengarah pada kesimpulan bahwa penambahan pasokan lewat kapal belum serta-merta menekan harga di lapangan, kemungkinan karena ongkos dan waktu tempuh distribusi ke wilayah terpencil masih jadi hambatan utama. Yang akan memastikan apakah pengiriman kali ini berhasil menurunkan harga adalah data pemantauan harga Kemendag pada periode berikutnya, yakni apakah harga MinyaKita di delapan kabupaten tujuan bergerak mendekati Rp15.700 per liter dalam beberapa minggu ke depan.",
+  "imageV": "mxowmnvr"
+ },
+ {
+  "slug": "presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo Paparkan [Pembubaran] 450 BUMN di G20 Miami",
+  "deck": "Di forum G20 Miami, Presiden Prabowo Subianto memaparkan deregulasi sektor pupuk dan rencana menyisakan hanya 70 dari 1.074 BUMN pada 2027.",
+  "image": "assets/img/presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T22:38:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483878-presiden-prabowo-paparkan-agenda-efisiensi-ekonomi-indonesia-di-forum-g20-miami",
+  "tags": [
+   "BUMN",
+   "deregulasi",
+   "G20",
+   "pupuk"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto menyampaikan agenda efisiensi ekonomi Indonesia di forum G20 yang berlangsung di Miami, Amerika Serikat, Senin (14/12). Ia memaparkan dua capaian utama, yaitu pemangkasan aturan distribusi pupuk yang menekan harga di tingkat petani, dan perampingan besar-besaran jumlah badan usaha milik negara. Paparan ini penting karena menyangkut langsung biaya produksi pertanian dan masa depan ratusan perusahaan negara yang selama ini membebani anggaran publik.",
+   "Di sektor pupuk, pemerintah mencabut 145 regulasi yang sebelumnya mengatur alur distribusi pupuk dari pabrik sampai ke petani. Aturan lama itu mensyaratkan persetujuan berjenjang dari 14 kementerian, 38 provinsi, dan 514 kabupaten atau kota sebelum pupuk bisa disalurkan. Setelah seluruh ketentuan itu dihapus, Presiden Prabowo Subianto menyebut harga pupuk di tingkat petani turun 20 persen.",
+   "Di sektor BUMN, pemerintah telah menutup 450 perusahaan negara hingga pertengahan Desember 2026, dari total 1.074 BUMN yang ada saat awal masa jabatannya, dan menargetkan tambahan 150 penutupan lagi sebelum tahun ini berakhir. Rencana jangka panjangnya lebih jauh, yakni hanya menyisakan sekitar 70 BUMN yang dinilai benar-benar efektif dan efisien hingga 15 Agustus 2027. Langkah ini diklaim telah menghemat anggaran negara hingga miliaran dolar Amerika Serikat, meski Presiden Prabowo Subianto tidak merinci angka pastinya.",
+   "Presiden Prabowo Subianto menambahkan bahwa pemerintah telah membentuk satuan tugas deregulasi dan akan memperluas penggunaan layanan pemerintah berbasis digital untuk terus memangkas birokrasi yang dinilai menghambat investasi."
+  ],
+  "fotoAdegan": "Workers stacking fertilizer sacks onto a flatbed truck at a rural distribution depot, Indonesian countryside, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b215d2c5c35f-presiden-prabowo-paparkan-agenda-efisiensi-ekonomi-indonesia-di-forum-g20-miami-dari-pupuk-hingga-bumn_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret adalah jumlah BUMN yang dibubarkan, dari 1.074 perusahaan negara di awal pemerintahan, sudah 450 ditutup per pertengahan Desember 2026, dan pemerintah menargetkan tambahan 150 lagi sebelum tahun ini berakhir sehingga totalnya mendekati 600. Yang terdampak langsung adalah karyawan dan manajemen ratusan BUMN yang dibubarkan atau digabung, serta pemerintah daerah dan kementerian yang sebelumnya ikut mengeluarkan izin distribusi pupuk, karena 145 aturan yang melibatkan mereka kini dihapus dan membuat harga pupuk di tingkat petani turun 20 persen. Arahnya menuju konsolidasi BUMN besar-besaran, sebab target akhirnya hanya menyisakan sekitar 70 perusahaan pada Agustus 2027, artinya dalam waktu kurang dari setahun setelah akhir 2026 pemerintah masih harus membubarkan atau menggabungkan lebih dari 500 BUMN lagi, jauh lebih cepat dari pencapaian dua tahun pertama. Yang akan memastikan apakah target itu realistis adalah laporan realisasi 150 penutupan BUMN yang dijanjikan rampung sebelum akhir 2026 ini, karena kalau jadwal itu meleset, target 70 BUMN pada 2027 kemungkinan besar juga ikut mundur.",
+  "imageV": "mxowmokg"
+ },
+ {
+  "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
+  "category": "Bisnis",
+  "title": "Wakaf [Sawit] di Aceh Kian Luas, Topang Ekonomi Warga",
+  "deck": "Lahan wakaf kebun sawit di Aceh Singkil berkembang dari 6,7 jadi 20 hektare dalam enam tahun, menyalurkan manfaat sekitar Rp100 juta ke warga.",
+  "image": "assets/img/wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T22:15:26+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483873-wakaf-sawit-di-aceh-turut-perkuat-ekonomi-wilayah",
+  "tags": [
+   "wakaf produktif",
+   "sawit",
+   "Aceh Singkil",
+   "ekonomi daerah"
+  ],
+  "body": [
+   "Kebun kelapa sawit berstatus wakaf produktif yang dikelola Yayasan Himpunan Masyarakat Aceh Singkil-Subulussalam (HMSS) Sejahtera Bersama kini mencapai luas 20 hektare, naik dari 6,7 hektare saat pertama dibeli enam tahun lalu. Dari pengelolaan lahan itu, yayasan telah menyalurkan manfaat senilai sekitar Rp100 juta kepada masyarakat. Perkembangan ini menarik karena menunjukkan bagaimana dana wakaf tidak hanya disimpan, tetapi diputar menjadi aset produktif yang terus membesar dan memberi manfaat ekonomi berkelanjutan bagi daerah asal para pewakafnya.",
+   "Program ini bermula dari inisiatif warga Aceh Singkil dan Subulussalam yang merantau dan tergabung dalam HMSS. Pada 2016 mereka patungan dan berhasil mengumpulkan dana sekitar Rp400 juta, yang kemudian dipakai untuk membeli kebun sawit seluas 6,7 hektare di Desa Telaga Bhakti, Kecamatan Singkil Utara, pada 2020. Ketua Pengelola Badan Wakaf Yayasan HMSS Sejahtera Bersama, AKBP (Purn) Syuhaimi, menyebut sawit dipilih sebagai komoditas wakaf karena status lahannya jelas secara hukum, pasarnya pasti, dan hasilnya sudah terbukti menguntungkan.",
+   "Memasuki tahun keenam pengelolaan, yayasan ini mengukuhkan kepengurusan baru untuk periode 2026-2031 di Jakarta Pusat. Ketua Pembina Yayasan HMSS Sejahtera Bersama, Mayjen TNI (Purn) Amiruddin Usam, mengatakan prinsip wakaf produktif adalah mengelola dan mengembangkan aset agar terus menghasilkan pendapatan secara berkelanjutan. Ia menyebut kegiatan ini sebagai bentuk ibadah dan pengabdian bagi kampung halaman."
+  ],
+  "fotoAdegan": "Plantation workers loading harvested oil palm fruit bunches onto a cart under an overcast tropical sky in rural Sumatra",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b2158d7d0966-wakaf-sawit-di-aceh-turut-perkuat-ekonomi-wilayah_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah luas lahan wakaf yang membesar dari 6,7 hektare menjadi 20 hektare dalam enam tahun, dengan manfaat yang sudah disalurkan ke masyarakat sekitar Rp100 juta. Yang terdampak adalah warga Aceh Singkil dan Subulussalam, baik yang menjadi pemberi wakaf saat merantau maupun penerima manfaat di kampung halaman. Pengukuhan kepengurusan baru untuk periode 2026-2031 menunjukkan pengelolaan ini bergerak dari sekadar proyek patungan warga menjadi model wakaf produktif yang ingin dikelola lebih permanen dan terus diperbesar. Yang akan memastikan arah ini benar adalah apakah luas lahan dan nilai manfaat yang disalurkan terus bertambah pada laporan-laporan yayasan berikutnya di periode kepengurusan yang baru ini.",
+  "imageV": "mxowmp2d"
+ },
+ {
+  "slug": "kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi",
+  "category": "Bisnis",
+  "title": "Kementerian Transmigrasi Dorong [Satu Data] Lahan Transmigrasi",
+  "deck": "Wamentrans Viva Yoga Mauladi mendorong penyatuan data pertanahan lintas kementerian untuk mencegah konflik lahan di kawasan transmigrasi.",
+  "image": "assets/img/kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T22:05:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483868-transmigration-executive-dialogue-wamen-viva-yoga-pentingnya-satu-data-pertana",
+  "tags": [
+   "kementerian transmigrasi",
+   "viva yoga mauladi",
+   "data pertanahan",
+   "transmigrasi"
+  ],
+  "body": [
+   "Kementerian Transmigrasi menggelar forum Transmigration Executive Dialogue (TED) di Jakarta pada 15 Desember 2026 untuk membahas persoalan status lahan di kawasan transmigrasi. Isu utamanya adalah data pertanahan yang selama ini tersebar dan dipegang sendiri-sendiri oleh berbagai kementerian dan lembaga, sehingga berpotensi memicu sengketa batas dan status lahan. Forum ini penting karena hasilnya diarahkan menjadi rekomendasi resmi, bukan sekadar diskusi seremonial.",
+   "Wakil Menteri Transmigrasi Viva Yoga Mauladi mengatakan setiap kementerian dan lembaga negara memiliki basis data pertanahan masing-masing, sehingga perlu diintegrasikan dan disinkronkan menjadi satu data pertanahan nasional. Menurutnya, rekomendasi satu data itu nantinya akan disampaikan kepada berbagai kementerian dan lembaga terkait, termasuk Kementerian ATR/BPN yang turut hadir dalam dialog tersebut. Ia menyebut langkah ini sebagai bagian dari upaya merealisasikan agenda strategis pemerintahan Presiden Prabowo Subianto.",
+   "Dialog ini juga melibatkan akademisi dari delapan perguruan tinggi dalam negeri, yaitu UI, ITB, IPB, UGM, Universitas Brawijaya, ITS, Universitas Airlangga, dan Universitas Hasanuddin, serta akademisi dari Malaysia, Vietnam, dan Jerman. Kehadiran akademisi lintas negara ini diharapkan memberi masukan tambahan bagi Kementerian Transmigrasi dalam merumuskan solusi atas persoalan lahan, termasuk di kawasan transmigrasi yang selama ini rawan tumpang tindih klaim."
+  ],
+  "fotoAdegan": "A land surveyor using a measuring instrument on a cleared plot in a rural transmigration settlement, tropical trees in the background, midday light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b215399590f5-transmigration-executive-dialogue-wamen-viva-yoga-pentingnya-satu-data-pertanahan-agar-menghindarkan-konflik-lahan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari forum ini bukan aturan baru, melainkan dorongan agar data pertanahan yang selama ini terpisah di berbagai kementerian dan lembaga disatukan menjadi satu data nasional. Pihak yang terdampak langsung adalah instansi pemegang data pertanahan seperti Kementerian ATR/BPN, serta warga di kawasan transmigrasi yang selama ini berisiko terjebak sengketa karena status lahannya tidak jelas. Arahnya belum bisa dipastikan sebab Kementerian Transmigrasi baru akan menyampaikan rekomendasi ini kepada kementerian dan lembaga lain, belum ada mekanisme atau tenggat resmi kapan penyatuan data itu benar-benar dijalankan. Yang perlu dipantau adalah apakah rekomendasi dari TED ini berlanjut menjadi langkah konkret, misalnya nota kesepahaman antarlembaga atau kebijakan turunan dari Kementerian ATR/BPN dan Kementerian Transmigrasi.",
+  "imageV": "mxowmqan"
+ },
+ {
   "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
   "category": "Aksi Korporasi",
   "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
@@ -103,6 +238,60 @@ var ARTICLES = [
     "acara": "Batas akhir penyelesaian pengalihan portofolio UUS ke Jasindo Syariah"
    }
   ]
+ },
+ {
+  "slug": "bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026",
+  "category": "Makroekonomi",
+  "title": "Bakom RI: Ekonomi Tumbuh [5,47] Persen di Triwulan III 2026",
+  "deck": "Bakom RI menyebut ekonomi Indonesia tumbuh 5,47 persen pada triwulan III 2026, bagian refleksi dua tahun pemerintahan Presiden Prabowo Subianto.",
+  "image": "assets/img/bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T21:17:09+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483853-refleksi-2-tahun-pemerintahan-ekonomi-indonesia-tumbuh-positif-547-persen",
+  "tags": [
+   "Bakom RI",
+   "Pertumbuhan Ekonomi",
+   "Presiden Prabowo Subianto",
+   "Ketenagakerjaan"
+  ],
+  "body": [
+   "Badan Komunikasi Pemerintah (Bakom) RI merilis refleksi akhir tahun yang menyebut ekonomi Indonesia tumbuh 5,47 persen pada triwulan III 2026, angka yang disampaikan sebagai bagian dari capaian dua tahun pemerintahan Presiden Prabowo Subianto. Wakil Kepala Bakom RI, Fadli Tri Hartono, menegaskan bahwa angka pertumbuhan hanyalah instrumen, dan yang lebih penting adalah apakah pertumbuhan itu benar-benar terasa dalam kehidupan sehari-hari masyarakat. Pernyataan ini disampaikan dalam diskusi panel di Jakarta, Selasa (15/12).",
+   "Secara kumulatif hingga September 2026, ekonomi Indonesia tumbuh 5,45 persen, ditopang konsumsi rumah tangga yang naik 5,04 persen dan investasi yang tumbuh 6,06 persen. Dari sisi sektor, industri pengolahan tumbuh 5,87 persen, sementara perdagangan mencatat pertumbuhan tertinggi yakni 7,14 persen, menjadikan keduanya motor utama pertumbuhan tahun ini.",
+   "Di pasar tenaga kerja, jumlah penduduk yang bekerja per Agustus 2026 tercatat 147,99 juta orang, sementara tingkat pengangguran terbuka turun ke 4,75 persen. Kesejahteraan petani turut membaik, tercermin dari Nilai Tukar Petani yang naik 7,09 persen menjadi 132,84 pada November 2026.",
+   "Fadli menyebut capaian ini diraih di tengah tantangan geopolitik global dan perubahan kebijakan dagang internasional, yang direspons pemerintah lewat program penguatan ketahanan pangan dan energi, percepatan investasi, serta perluasan akses pendidikan dan kesehatan. Memasuki 2027, pemerintah menyatakan akan menjaga momentum pertumbuhan yang telah dicapai."
+  ],
+  "fotoAdegan": "Vendors arranging fresh produce at a bustling traditional market alley, buyers browsing stalls under morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b214ad0a5d8e-memasuki-pengujung-2026-badan-komunikasi-pemerintah-bakom-ri-memaparkan-refleksi-capaian-ekonomi-nasional-selama-dua-tahun-masa-kepemimpinan-presiden-prabowo-subianto_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Paparan ini bukan rilis data baru, melainkan rangkuman yang disusun sendiri oleh Bakom RI untuk menandai dua tahun pemerintahan Presiden Prabowo Subianto menjelang akhir 2026. Yang konkret dari paparan itu: pertumbuhan ekonomi bertahan di kisaran 5,4 sampai 5,47 persen sepanjang tahun, jumlah pekerja naik menjadi 147,99 juta orang dengan pengangguran turun ke 4,75 persen, dan kesejahteraan petani terangkat lewat Nilai Tukar Petani, yakni ukuran apakah harga jual hasil tani naik lebih cepat dari biaya hidup petani, yang kini berada di 132,84. Yang merasakan dampak paling langsung adalah pekerja di sektor industri pengolahan dan perdagangan, dua sektor dengan pertumbuhan tertinggi, serta petani yang daya belinya membaik. Bersama performa dua tahun yang stabil di kisaran 5,4 persen, ini mengarah ke pertumbuhan yang bertahan di level jelajah lama Indonesia ketimbang melesat naik, meski Bakom RI sendiri menyebut ada tekanan dari perubahan kebijakan dagang global. Yang akan memastikan apakah level ini bertahan atau tergerus adalah rilis pertumbuhan ekonomi kuartal IV sekaligus angka tahun penuh 2026 dari Badan Pusat Statistik, yang biasanya terbit awal Februari 2027.",
+  "imageV": "mxowmqoz"
+ },
+ {
+  "slug": "esdm-raih-opini-kualitas-tertinggi-pelayanan-publik",
+  "category": "Energi",
+  "title": "ESDM Raih Opini Kualitas [Tertinggi] Pelayanan Publik",
+  "deck": "Kementerian ESDM masuk kelompok 79 dari 573 instansi yang meraih opini kualitas tertinggi dalam penilaian maladministrasi Ombudsman RI 2026.",
+  "image": "assets/img/esdm-raih-opini-kualitas-tertinggi-pelayanan-publik.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T20:38:55+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483844-kementerian-esdm-raih-predikat-kualitas-tertinggi-pelayanan-publik-dari-ombudsma",
+  "tags": [
+   "kementerian esdm",
+   "pelayanan publik",
+   "ombudsman ri",
+   "maladministrasi"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral menerima opini kualitas tertinggi dari Ombudsman Republik Indonesia dalam penilaian maladministrasi pelayanan publik tahun 2026, yang diumumkan di Jakarta, Selasa (15/12). Predikat ini hanya diberikan kepada 79 dari 573 instansi pemerintah yang dinilai, atau sekitar 13,8 persen, sehingga ESDM masuk kelompok kecil kementerian dan lembaga dengan skor layanan tertinggi secara nasional. Bagi masyarakat yang mengurus perizinan di sektor energi dan pertambangan, predikat ini menjadi penanda bahwa layanan kementerian tersebut sudah diperiksa pihak eksternal, bukan sekadar klaim internal.",
+   "Penilaian ini berasal dari audit Ombudsman yang berlangsung sejak Agustus hingga November 2026, mencakup lima aspek yaitu masukan, proses kerja, hasil layanan, penanganan pengaduan, dan tingkat kepercayaan publik. Dengan hanya 79 dari 573 instansi yang lolos kategori tertinggi, sebagian besar instansi yang diperiksa, atau sekitar 86 persen, belum mencapai standar yang sama, sehingga posisi ESDM tergolong jarang dicapai secara nasional.",
+   "Inspektur Jenderal Kementerian ESDM, Yudhiawan Wibisono, menyampaikan bahwa penghargaan ini tidak hanya menjadi pengakuan, tetapi juga dorongan bagi seluruh jajaran kementerian untuk terus memperbaiki integritas dan transparansi layanan kepada masyarakat. Ia menambahkan bahwa kementerian tidak akan berpuas diri dan akan melanjutkan evaluasi berkelanjutan, penguatan pengawasan internal, serta inovasi layanan ke depan.",
+   "Ketua Ombudsman RI, Nuzran Joher, menyebut penilaian semacam ini penting sebagai alat pengawasan dan penyeimbang bagi kinerja pemerintahan. Ia mengingatkan bahwa praktik maladministrasi seperti pungutan liar dan penyimpangan prosedur masih ditemukan di lapangan, sehingga opini Ombudsman diharapkan mendorong perbaikan pelayanan publik secara lebih luas, bukan hanya bagi instansi yang sudah meraih predikat tertinggi."
+  ],
+  "fotoAdegan": "Clerks assisting a line of visitors at a government public service counter inside an office lobby, soft morning light, Jakarta.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b21424c078d7-kementerian-esdm-raih-predikat-kualitas-tertinggi-pelayanan-publik-dari-ombudsman_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah posisi Kementerian ESDM yang masuk kelompok 79 dari 573 instansi pemerintah, sekitar 14 persen, yang dinilai Ombudsman punya kualitas pelayanan publik tertinggi lewat audit Agustus sampai November 2026. Yang terdampak langsung adalah masyarakat yang mengurus izin dan layanan di sektor energi serta tambang, karena predikat ini dipakai Ombudsman sebagai alat pengawasan atas pungutan liar dan penyimpangan prosedur yang menurut ketua Ombudsman masih terjadi di lapangan secara umum. Berita ini belum menyebutkan apakah ESDM meraih predikat serupa pada penilaian tahun-tahun sebelumnya, sehingga belum jelas apakah ini perbaikan baru atau sekadar mempertahankan posisi lama. Yang perlu ditunggu adalah rincian hasil audit untuk ratusan instansi lain yang belum masuk kelompok ini, serta apakah Ombudsman merilis evaluasi serupa pada siklus penilaian berikutnya, karena dari situ baru terlihat apakah standar ini mendorong perbaikan layanan publik secara luas atau hanya jadi sertifikasi tahunan bagi segelintir instansi.",
+  "imageV": "mxowmr29"
  },
  {
   "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
@@ -1211,7 +1400,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan utang luar negeri Oktober ini punya dua sumber yang berbeda sifat: pemerintah menarik pinjaman baru dan menerima dana asing di SBN untuk membiayai anggaran, sementara bank sentral mencatat kenaikan karena investor asing menambah kepemilikan di SRBI, surat utang jangka pendek yang bisa ditarik kembali dengan cepat. Yang terdampak adalah pemerintah yang menanggung bunga pinjaman itu, serta stabilitas nilai tukar rupiah yang makin bergantung pada minat investor asing terhadap SRBI. Di sisi swasta, arahnya juga terbelah, perusahaan non-keuangan mengurangi utang luar negeri sementara lembaga keuangan menambahnya, pola yang berlawanan dengan yang terjadi di pemerintah dan bank sentral. Yang perlu dipantau adalah apakah kepemilikan asing di SRBI dan SBN terus bertambah pada edisi data SULNI bulan depan, karena itu akan menentukan apakah stabilitas rupiah makin bersandar pada arus modal jangka pendek atau tidak.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
@@ -14428,7 +14618,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "Pemerintah Siapkan [Rp1,28 Triliun] untuk 25 Juta Warga Tanpa Rekening",
   "deck": "Survei 2025 mencatat literasi keuangan syariah baru 43 persen, sementara 25 juta warga dewasa belum punya rekening bank. Pemerintah siapkan stimulus Rp1,28 triliun untuk dorong rekening baru.",
-  "image": "assets/img/teller-bank.jpg",
+  "image": "assets/img/brankas-bank.jpg",
   "date": "6 Desember 2026",
   "isoDate": "2026-12-06T00:59:49.484Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7286/perkuat-literasi-keuangan-dan-kualitas-sdm-sesmenko-susiwijono-dorong-generasi-muda-siap-hadapi-masa-depan",
@@ -21206,7 +21396,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "KPPU Ingatkan [Risiko] Monopoli dalam Rencana Bank Multi-Lisensi",
   "deck": "KPPU mengingatkan rencana penerapan bank berlisensi ganda (universal banking) berisiko memicu konsentrasi pasar, penguasaan data berlebih, dan hambatan bagi pesaing baru.",
-  "image": "assets/img/brankas-bank.jpg",
+  "image": "assets/img/mobile-banking.jpg",
   "date": "1 Desember 2026",
   "isoDate": "2026-12-01T13:40:41.120Z",
   "sourceUrl": "https://kppu.go.id/berita/kppu-soroti-risiko-konsentrasi-pasar-dalam-implementasi-universal-banking",
@@ -93561,7 +93751,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "Pemerintah [Luncurkan] Dashboard Akses Keuangan Daerah",
   "deck": "Kemenko Perekonomian, OJK, dan Bappenas meluncurkan dashboard IKAD untuk memantau akses keuangan masyarakat hingga level kabupaten/kota.",
-  "image": "assets/img/mobile-banking.jpg",
+  "image": "assets/img/perahu-nelayan.jpg",
   "date": "19 Oktober 2026",
   "isoDate": "2026-10-19T07:37:10.439Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7165/perkuat-pemerataan-pembangunan-daerah-menko-airlangga-dorong-pemanfaatan-dashboard-ikad",
@@ -153645,7 +153835,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "Inklusi Keuangan Syariah Baru [13] Persen, Jauh Tertinggal",
   "deck": "Pemerintah menyoroti kesenjangan akses keuangan syariah yang baru menjangkau 13 persen masyarakat, jauh di bawah layanan konvensional yang sudah 93,53 persen.",
-  "image": "assets/img/perahu-nelayan.jpg",
+  "image": "assets/img/nasabah-desa-antre.jpg",
   "date": "8 September 2026",
   "isoDate": "2026-09-08T14:47:24.646Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7085/perkuat-ekosistem-ekonomi-syariah-menko-airlangga-dorong-inklusi-keuangan-dan-pemberdayaan-ekonomi",
@@ -154888,7 +155078,7 @@ var ARTICLES = [
   "category": "Perbankan",
   "title": "Pemerintah Siapkan [Rekening] Warga Lewat BRI dan BSI",
   "deck": "Pemerintah menyiapkan rekening bank bagi warga lewat BRI dan BSI, dipadukan data Dukcapil dan QRIS, untuk memperluas akses layanan keuangan formal.",
-  "image": "assets/img/nasabah-desa-antre.jpg",
+  "image": "assets/img/petugas-layani-nasabah.jpg",
   "date": "8 September 2026",
   "isoDate": "2026-09-08T04:27:14.201Z",
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7083/tingkatkan-literasi-dan-inklusi-keuangan-pemerintah-siapkan-layanan-rekening-dan-integrasi-qris-bagi-masyarakat",

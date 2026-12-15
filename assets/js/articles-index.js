@@ -5,6 +5,91 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-longgarkan-syarat-kredit-industri-padat-karya",
+  "category": "Perbankan",
+  "title": "Pemerintah [Longgarkan] Syarat Kredit Industri Padat Karya",
+  "deck": "Pemerintah merevisi aturan Kredit Industri Padat Karya untuk memperluas akses modal kerja dan menurunkan syarat bagi industri kecil-menengah serta sektor logistik.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/teller-bank.jpg",
+  "tags": [
+   "KIPK",
+   "Kredit Padat Karya",
+   "Logistik",
+   "Industri Kecil Menengah"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het",
+  "category": "Bisnis",
+  "title": "27 Kontainer MinyaKita ke Indonesia Timur, Harga Masih di Atas [HET]",
+  "deck": "Kemendag mengirim 27 kontainer minyak goreng MinyaKita ke delapan kabupaten di Papua dan Maluku jelang Nataru, meski harga di sana masih di atas harga eceran tertinggi Rp15.700 per liter.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het.jpg",
+  "imageV": "mxowmnvr",
+  "tags": [
+   "MinyaKita",
+   "Gerai Maritim",
+   "Indonesia Timur",
+   "Nataru"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/nataru-kemendag-kirim-27-kontainer-minyakita-ke-indonesia-timur",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo Paparkan [Pembubaran] 450 BUMN di G20 Miami",
+  "deck": "Di forum G20 Miami, Presiden Prabowo Subianto memaparkan deregulasi sektor pupuk dan rencana menyisakan hanya 70 dari 1.074 BUMN pada 2027.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami.jpg",
+  "imageV": "mxowmokg",
+  "tags": [
+   "BUMN",
+   "deregulasi",
+   "G20",
+   "pupuk"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483878-presiden-prabowo-paparkan-agenda-efisiensi-ekonomi-indonesia-di-forum-g20-miami"
+ },
+ {
+  "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
+  "category": "Bisnis",
+  "title": "Wakaf [Sawit] di Aceh Kian Luas, Topang Ekonomi Warga",
+  "deck": "Lahan wakaf kebun sawit di Aceh Singkil berkembang dari 6,7 jadi 20 hektare dalam enam tahun, menyalurkan manfaat sekitar Rp100 juta ke warga.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga.jpg",
+  "imageV": "mxowmp2d",
+  "tags": [
+   "wakaf produktif",
+   "sawit",
+   "Aceh Singkil",
+   "ekonomi daerah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483873-wakaf-sawit-di-aceh-turut-perkuat-ekonomi-wilayah"
+ },
+ {
+  "slug": "kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi",
+  "category": "Bisnis",
+  "title": "Kementerian Transmigrasi Dorong [Satu Data] Lahan Transmigrasi",
+  "deck": "Wamentrans Viva Yoga Mauladi mendorong penyatuan data pertanahan lintas kementerian untuk mencegah konflik lahan di kawasan transmigrasi.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi.jpg",
+  "imageV": "mxowmqan",
+  "tags": [
+   "kementerian transmigrasi",
+   "viva yoga mauladi",
+   "data pertanahan",
+   "transmigrasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483868-transmigration-executive-dialogue-wamen-viva-yoga-pentingnya-satu-data-pertana"
+ },
+ {
   "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
   "category": "Aksi Korporasi",
   "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
@@ -51,6 +136,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TUGU_E019_d2e549d7-7854-4520-a110-91723c3ba5fb-20261215212556.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026",
+  "category": "Makroekonomi",
+  "title": "Bakom RI: Ekonomi Tumbuh [5,47] Persen di Triwulan III 2026",
+  "deck": "Bakom RI menyebut ekonomi Indonesia tumbuh 5,47 persen pada triwulan III 2026, bagian refleksi dua tahun pemerintahan Presiden Prabowo Subianto.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026.jpg",
+  "imageV": "mxowmqoz",
+  "tags": [
+   "Bakom RI",
+   "Pertumbuhan Ekonomi",
+   "Presiden Prabowo Subianto",
+   "Ketenagakerjaan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483853-refleksi-2-tahun-pemerintahan-ekonomi-indonesia-tumbuh-positif-547-persen"
+ },
+ {
+  "slug": "esdm-raih-opini-kualitas-tertinggi-pelayanan-publik",
+  "category": "Energi",
+  "title": "ESDM Raih Opini Kualitas [Tertinggi] Pelayanan Publik",
+  "deck": "Kementerian ESDM masuk kelompok 79 dari 573 instansi yang meraih opini kualitas tertinggi dalam penilaian maladministrasi Ombudsman RI 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/esdm-raih-opini-kualitas-tertinggi-pelayanan-publik.jpg",
+  "imageV": "mxowmr29",
+  "tags": [
+   "kementerian esdm",
+   "pelayanan publik",
+   "ombudsman ri",
+   "maladministrasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483844-kementerian-esdm-raih-predikat-kualitas-tertinggi-pelayanan-publik-dari-ombudsma"
  },
  {
   "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
@@ -6399,118 +6518,6 @@ var ARTICLES = [
    "Laba Bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VKTR_E003_854d4031-426b-4fb9-bf19-d49ba854b2ec-20261207214244.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppgl-negosiasi-akuisisi-gagal-piutang-pemegang-saham-rp20-m",
-  "category": "Aksi Korporasi",
-  "title": "PPGL: Negosiasi Akuisisi [Gagal], Piutang Pemegang Saham Rp20 M",
-  "deck": "PPGL jelaskan kepada Bursa bahwa negosiasi akuisisi dua perusahaan gagal karena beda pendapat soal struktur dan pendanaan, sementara piutang Rp20 miliar dari divestasi JAYA belum lunas.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGL",
-   "akuisisi",
-   "piutang",
-   "freight forwarding"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_27f4047c-aa71-48d6-b0bc-9e038c7dabeb-20261207211248.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-ppgl-2-desember-saham-turun-9-87-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "UMA PPGL 2 Desember: Saham Turun 9,87%, [Tak Ada] Info Material",
-  "deck": "Bursa Efek Indonesia meminta penjelasan atas lonjakan volume dan anjloknya harga saham PPGL pada 2 Desember 2026. Perseroan membantah ada informasi material yang belum diungkap.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGL",
-   "UMA",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PPGL_E023A_a78ae49c-776b-46c2-9d34-a328251a3992-20261207210533.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-dgns-revenue-9m26-naik-11-9-rugi-rp4-5-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DGNS 10 Desember: [Ekspansi] Direm, Target Laba 2027",
-  "deck": "Public Expose DGNS digelar 10 Desember 2026: manajemen sebut rugi 9M26 bagian siklus investasi, payback 24 bulan, dan ekspansi outlet direm pada 2027 demi kejar laba.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGNS",
-   "Public Expose",
-   "Laporan Keuangan",
-   "Diagnos Laboratorium Utama"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E003_428efc57-c4a7-4a36-ba77-78f15c31cc1f-20261207204134.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inpc-rombak-komite-pemantau-risiko-dan-komite-audit-efektif-6-des",
-  "category": "Aksi Korporasi",
-  "title": "INPC: Rombak Komite Pemantau Risiko dan Komite Audit, [Efektif] 6 Des",
-  "deck": "Bank Artha Graha mengganti susunan Komite Pemantau Risiko dan Komite Audit lewat SK Direksi yang berlaku sejak 6 Desember 2026 hingga 5 Desember 2029.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INPC",
-   "Bank Artha Graha",
-   "Komite Pemantau Risiko",
-   "Komite Audit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INPC_E019_bfdd4fa3-ff38-4b8d-b385-0c27385c8a4a-20261207200649.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "divestasi-foods-unvr-ke-mccormick-rp20-5-triliun-premium-4-75",
-  "category": "Aksi Korporasi",
-  "title": "Divestasi Foods UNVR ke McCormick Rp20,5 Triliun: [Premium] 4,75%",
-  "deck": "Unilever Indonesia merinci ke Bursa bahwa harga jual bisnis Foods ke McCormick senilai Rp20,5 triliun adalah premi 4,75% di atas nilai wajar, dengan RUPS pada 29 Januari 2027.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNVR",
-   "Unilever Indonesia",
-   "McCormick",
-   "transaksi material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_UNVR_E023A_e381c800-504c-45e3-90e8-6d80f7495ee4-20261207194331.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inkp-obligasi-dan-sukuk-rp585-miliar-delisting-8-desember",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi dan Sukuk INKP Rp585 Miliar, [Lunas] 8 Desember 2026",
-  "deck": "INKP memastikan pokok obligasi dan sukuk mudharabah Seri C senilai total Rp585,43 miliar telah dibayar lunas kepada pemegangnya lewat KSEI pada 8 Desember 2026, bersamaan dengan delisting dari BEI.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "Obligasi",
-   "Sukuk Mudharabah",
-   "Pelunasan Utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_INKP_B012_95476c2b-fc25-42ed-9588-6d74510c9f3f-20261207192510.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-elsa-13-januari-2027-pemanggilan-resmi-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ELSA 13 Januari 2027: [Pemanggilan] Resmi 22 Desember",
-  "deck": "ELSA menjadwalkan RUPSLB elektronik 13 Januari 2027; pemanggilan resmi beserta agenda rapat baru diumumkan 22 Desember 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ELSA",
-   "RUPSLB",
-   "Elnusa Tbk",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ELSA_E001_37c310a8-d2b7-4b5b-84b5-48fd5256213b-20261207183226.pdf",
   "sourceLabel": "IDX"
  }
 ];

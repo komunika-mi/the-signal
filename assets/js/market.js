@@ -1,27 +1,27 @@
 // Data pasar harian. Dibuat otomatis - jangan diedit manual.
 var MARKET = {
- "diperbarui": "2026-12-15T04:05:52.938Z",
+ "diperbarui": "2026-12-15T05:05:59.479Z",
  "ihsg": {
-  "nilai": "5.078,46",
-  "delta": "▼1,78%",
+  "nilai": "5.126,98",
+  "delta": "▼0,84%",
   "naik": false
  },
  "usdidr": {
-  "nilai": "18.430",
-  "delta": "▲0,16%",
+  "nilai": "18.435",
+  "delta": "▲0,19%",
   "naik": true
  },
- "usdidrRaw": 18430,
+ "usdidrRaw": 18435,
  "emas": {
-  "nilai": "Rp2.189rb",
-  "delta": "▲0,81%",
+  "nilai": "Rp2.197rb",
+  "delta": "▲1,08%",
   "naik": true
  },
- "emasRaw": 2188996.326886517,
+ "emasRaw": 2196512.878157885,
  "btc": {
   "nilai": "Rp0,83 M",
-  "delta": "▼4,84%",
+  "delta": "▼5,25%",
   "naik": false
  },
- "tanggalWIB": "Selasa, 15 Desember 2026 &middot; 11.05 WIB"
+ "tanggalWIB": "Selasa, 15 Desember 2026 &middot; 12.06 WIB"
 };

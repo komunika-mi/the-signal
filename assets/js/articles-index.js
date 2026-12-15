@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "saksi-cabut-keterangan-di-sidang-kppu-tender-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
+  "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "Persekongkolan Tender",
+   "Persaingan Usaha"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-penggunaan-dokumen-perusahaan-dalam-perkara-pasar-ciparay",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kemendag-dorong-koperasi-jadi-agregator-ekspor-umkm",
+  "category": "UMKM",
+  "title": "Kemendag Dorong Koperasi Jadi [Agregator] Ekspor UMKM",
+  "deck": "Wamendag menyebut koperasi berpotensi memperluas akses pasar UMKM lewat konsolidasi produk dan ekspor digital, di tengah 222.462 koperasi aktif yang mayoritas berskala mikro.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/kemendag-dorong-koperasi-jadi-agregator-ekspor-umkm.jpg",
+  "imageV": "mxo3krel",
+  "tags": [
+   "koperasi",
+   "UMKM",
+   "ekspor",
+   "Kemendag"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/koperasi-berpotensi-ambil-peran-lebih-besar-dalam-perdagangan-domestik-dan-global",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "csis-anak-usaha-ubah-anggaran-dasar-izinkan-dividen-interim",
   "category": "Aksi Korporasi",
   "title": "CSIS: Anak Usaha Ubah Anggaran Dasar, [Izinkan] Dividen Interim",
@@ -3085,7 +3119,7 @@ var ARTICLES = [
   "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
   "deck": "Pemerintah menargetkan transaksi Rp45 triliun dari program belanja BINA Indonesia Great Sale 2026 untuk mendorong konsumsi domestik menjelang libur akhir tahun.",
   "date": "10 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "BINA Indonesia Great Sale",
    "Konsumsi Domestik",
@@ -3677,7 +3711,7 @@ var ARTICLES = [
   "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
   "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
   "date": "9 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -5502,7 +5536,7 @@ var ARTICLES = [
   "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
   "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
   "date": "7 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "SETARA",
@@ -5518,7 +5552,7 @@ var ARTICLES = [
   "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
   "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
   "date": "7 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -6094,7 +6128,7 @@ var ARTICLES = [
   "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
   "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
   "date": "7 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "MBG",
    "KPPU",
@@ -6476,38 +6510,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E003_d192a39c-ac0d-4af9-87c4-b592af36dfb3-20261207095420.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "prdl-klarifikasi-tak-ada-info-material-di-balik-lonjakan-saham",
-  "category": "Aksi Korporasi",
-  "title": "PRDL [Klarifikasi]: Tak Ada Info Material di Balik Lonjakan Saham",
-  "deck": "PRDL menjawab permintaan penjelasan Bursa soal lonjakan harga dan transaksi sahamnya pada 2 Desember 2026, menegaskan tidak ada info material maupun rencana aksi korporasi.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRDL",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PRDL_E023A_71271b9c-e4ce-4b9b-8c86-4fee41e5bd34-20261207071954.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan",
-  "category": "Energi",
-  "title": "Pertamina Kirim [32.500] Liter Air Bersih ke Balikpapan",
-  "deck": "Pertamina Patra Niaga mengirim 32.500 liter air bersih dan 200 dus air mineral untuk empat kelurahan sekitar Kilang Balikpapan yang kesulitan air bersih.",
-  "date": "6 Desember 2026",
-  "image": "assets/img/pertamina-kirim-32-500-liter-air-bersih-ke-balikpapan.jpg",
-  "imageV": "mxc3o3h9",
-  "tags": [
-   "Pertamina",
-   "Kilang Balikpapan",
-   "air bersih",
-   "CSR"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482306-pertamina-patra-niaga-salurkan-bantuan-air-bersih-bagi-warga-balikpapan"
  }
 ];

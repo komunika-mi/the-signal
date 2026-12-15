@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "RKm5o5wypVY",
+  "title": "Presiden Prabowo Bawa Misi Diplomasi Ekonomi ke KTT G20",
+  "category": "Global",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menghadiri KTT G20 di Miami, Amerika Serikat, pada 14-15 Desember 2026, membawa agenda diplomasi ekonomi, ketahanan energi, dan penguatan investasi bagi Indonesia.",
+  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia dalam isu investasi dan energi di forum ekonomi global.",
+  "terbit": "2026-12-15T00:46:34+00:00"
+ },
+ {
+  "id": "k9Q0suuXV3k",
+  "title": "Momen Presiden Prabowo Hadiri KTT G20 di Miami",
+  "category": "Global",
+  "program": "AKIP",
+  "summary": "Liputan momen Presiden Prabowo Subianto mengikuti rangkaian KTT G20 di Miami, Amerika Serikat, yang menjadi ajang diplomasi ekonomi dan penguatan investasi bagi Indonesia.",
+  "takeaway": "Relevan untuk pembaca ekonomi karena menggambarkan langkah diplomasi ekonomi Presiden Prabowo yang berpotensi memengaruhi arus investasi ke Indonesia.",
+  "terbit": "2026-12-15T00:43:56+00:00"
+ },
+ {
   "id": "NbGC4itL1X4",
   "title": "Ngawi Jadi Salah Satu Penopang Produksi Pangan Nasional",
   "category": "Industri",

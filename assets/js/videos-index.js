@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "RKm5o5wypVY",
+  "title": "Presiden Prabowo Bawa Misi Diplomasi Ekonomi ke KTT G20",
+  "category": "Global",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menghadiri KTT G20 di Miami, Amerika Serikat, pada 14-15 Desember 2026, membawa agenda diplomasi ekonomi, ketahanan energi, dan penguatan investasi bagi Indonesia.",
+  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia dalam isu investasi dan energi di forum ekonomi global."
+ },
+ {
+  "id": "k9Q0suuXV3k",
+  "title": "Momen Presiden Prabowo Hadiri KTT G20 di Miami",
+  "category": "Global",
+  "program": "AKIP",
+  "summary": "Liputan momen Presiden Prabowo Subianto mengikuti rangkaian KTT G20 di Miami, Amerika Serikat, yang menjadi ajang diplomasi ekonomi dan penguatan investasi bagi Indonesia.",
+  "takeaway": "Relevan untuk pembaca ekonomi karena menggambarkan langkah diplomasi ekonomi Presiden Prabowo yang berpotensi memengaruhi arus investasi ke Indonesia."
+ },
+ {
   "id": "NbGC4itL1X4",
   "title": "Ngawi Jadi Salah Satu Penopang Produksi Pangan Nasional",
   "category": "Industri",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Wakil Menteri UMKM Helvi Moraza meninjau produk pelaku UMKM di Pusat Layanan Usaha, Kulon Progo, Yogyakarta, dalam kunjungan kerja pada Juli 2026.",
   "takeaway": "Kunjungan ini relevan bagi pembaca karena menyoroti upaya pemerintah memperluas akses pasar dan daya saing produk UMKM di daerah."
- },
- {
-  "id": "U9PhS-C-ysw",
-  "title": "DPR Sahkan UU Kadin, Perluas Akses Pasar UMKM",
-  "category": "UMKM",
-  "program": "Kabar Siang",
-  "summary": "DPR resmi mengesahkan Undang-Undang tentang Kamar Dagang dan Industri (Kadin) dalam Rapat Paripurna. Pengesahan ini diharapkan memperluas peluang usaha serta akses pasar bagi pelaku UMKM.",
-  "takeaway": "Perubahan aturan kelembagaan Kadin ini layak disimak karena berpotensi mengubah tata kelola organisasi pengusaha sekaligus membuka ruang gerak baru bagi UMKM di pasar domestik."
- },
- {
-  "id": "TY2DA7V1b-A",
-  "title": "TicketHub Nusantara, Platform Wisata AI Karya Anak Bangsa, Diluncurkan",
-  "category": "Teknologi",
-  "program": "tvOneNews",
-  "summary": "TicketHub Nusantara resmi melakukan soft launching di Grand City Surabaya pada 4 Desember 2026, memperkenalkan platform perjalanan digital berbasis kecerdasan buatan karya anak bangsa.",
-  "takeaway": "Peluncuran ini relevan bagi pembaca yang mengikuti perkembangan industri teknologi dan bisnis pariwisata digital dalam negeri."
  }
 ];

@@ -3,6 +3,108 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
+  "deck": "Materi public expose MDRN untuk acara 28 Desember 2026 memuat penjualan sembilan bulan 2026 turun 20,9% jadi Rp22,4 miliar serta kerja sama strategis dengan Genertec China.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T21:43:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDRN_E003_4aa26a0e-f64b-458f-8095-6b3e571524b1-20261215214353.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MDRN",
+  "tags": [
+   "MDRN",
+   "Modern Internasional",
+   "Genertec",
+   "Public Expose"
+  ],
+  "body": [
+   "PT Modern Internasional Tbk (MDRN) merilis materi public expose tahunan yang akan digelar 28 Desember 2026, berisi kinerja keuangan sembilan bulan pertama 2026 yang belum diaudit. Penjualan bersih Perseroan tercatat Rp22,4 miliar, turun 20,9 persen dari Rp28,3 miliar pada periode yang sama tahun 2025. Laba kotor ikut turun 18,0 persen, dari Rp20,6 miliar menjadi Rp16,9 miliar. Meski begitu, total laba komprehensif Perseroan justru naik dari Rp29,7 miliar menjadi Rp32,6 miliar.",
+   "Berdasarkan rincian divisi, penjualan produk pencitraan merek Ricoh yang dijalankan anak usaha PT Modern Data Solusi (MDS) menyumbang Rp21,0 miliar, turun 22,3 persen dari Rp27,0 miliar. MDS menyebut penurunan ini dipicu efisiensi anggaran sejumlah pelanggan, terutama instansi pemerintah, yang menunda belanja perangkat dan layanan kantor. Sebaliknya, divisi Industrial Machines tumbuh 29,8 persen menjadi Rp1,4 miliar dari Rp1,1 miliar, sementara divisi Medical tidak mencatat penjualan sama sekali setelah sebelumnya hanya Rp0,2 miliar. Perseroan menyatakan kegiatan restrukturisasi kewajiban kepada para krediturnya masih terus berjalan.",
+   "Di luar kinerja keuangan, Perseroan memaparkan kerja sama strategis dengan Genertec (General Technology of China), badan usaha milik negara China yang berkantor pusat di Beijing, melalui nota kesepahaman yang diteken pada 2025. Kerja sama ini mencakup pemasaran mesin CNC untuk manufaktur berteknologi tinggi, dengan calon pelanggan yang sudah dihubungkan Perseroan antara lain PT Dirgantara Indonesia, PT PAL Indonesia, dan sejumlah perusahaan manufaktur di kawasan Cikarang-Karawang. Di sektor kesehatan, Perseroan bersama mitra Genertec menjajaki penyediaan teknologi rumah sakit pintar, bedah robotik, serta alat pencitraan medis seperti CT-Scan, MRI, dan X-Ray digital, meski seluruh rencana ini masih berupa penjajakan tanpa nilai kontrak yang disebutkan."
+  ],
+  "fotoAdegan": "Technician servicing a large multifunction office printer in a corporate workspace, toner cartridges and cables visible, daytime",
+  "takeaway": "Laporan ini condong negatif karena bisnis inti Perseroan, yakni distribusi produk kantor Ricoh lewat anak usaha PT Modern Data Solusi, masih menyusut dua digit sementara restrukturisasi utang ke kreditor belum juga tuntas. Yang berubah di sini adalah margin kotor, yaitu selisih antara harga jual dan biaya pokok barang, yang turun 18 persen karena penjualan Ricoh anjlok akibat instansi pemerintah menunda belanja perangkat kantor, sementara total laba komprehensif, yang mencakup pos di luar aktivitas usaha sehari-hari, justru naik jadi Rp32,6 miliar sehingga kenaikan itu belum tentu mencerminkan membaiknya bisnis utama. Yang perlu dipantau adalah pelaksanaan public expose pada 28 Desember 2026, saat Perseroan kemungkinan memberi kejelasan lebih jauh soal progres restrukturisasi kewajiban ke kreditor serta kelanjutan kerja sama dengan Genertec yang sejauh ini baru sebatas nota kesepahaman tanpa nilai kontrak pasti.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 MDRN"
+   }
+  ]
+ },
+ {
+  "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
+  "category": "Aksi Korporasi",
+  "title": "AWAN Public Expose 21 Desember: [Cloud] Topang Laba Rp2,2 M",
+  "deck": "Materi public expose AWAN menunjukkan laba bersih kembali positif Rp2,2 miliar pada sembilan bulan 2026, ditopang bisnis cloud Eranyacloud yang tumbuh dan mulai untung.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T21:27:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AWAN_E003_645caf89-0f86-4108-a0e6-dedd09e6e28e-20261215212746.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AWAN",
+  "tags": [
+   "AWAN",
+   "Eranyacloud",
+   "Public Expose",
+   "Data Center"
+  ],
+  "body": [
+   "PT Era Digital Media Tbk (AWAN) menyampaikan materi Public Expose Tahunan 2026 kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia, menjelang acara yang akan digelar Senin, 21 Desember 2026, pukul 15.00 hingga 16.00 WIB secara daring melalui Zoom. Materi tersebut memaparkan kinerja keuangan sembilan bulan pertama 2026 sekaligus arah bisnis perseroan ke depan, dengan sorotan utama pada lini bisnis komputasi awan (cloud) Eranyacloud yang kini menjadi penopang utama grup.",
+   "Berdasarkan materi itu, pendapatan Eranyacloud pada sembilan bulan 2026 tercatat Rp24,7 miliar, naik 17,3 persen dibanding periode sama tahun lalu, dan porsinya terhadap total pendapatan grup melonjak dari 39 persen menjadi 53 persen. Segmen cloud ini membukukan laba setelah pajak Rp2,4 miliar pada sembilan bulan 2026, berbalik dari rugi sepanjang 2025. Secara keseluruhan perseroan mencatat laba bersih Rp2,2 miliar pada sembilan bulan 2026, berbalik dari rugi bersih Rp6,2 miliar sepanjang 2025, ketika pendapatan bisnis konten lawas anjlok dari Rp17,2 miliar menjadi Rp8,4 miliar tanpa diikuti penurunan biaya yang setara. Sebagai pembanding, manajemen sebelumnya menargetkan pendapatan 2025 di kisaran Rp75 miliar sampai Rp80 miliar dengan margin kotor 55 sampai 60 persen dan margin bersih 10 sampai 12 persen, namun realisasinya meleset jauh: pendapatan hanya Rp63,1 miliar, margin kotor 34,6 persen, dan margin bersih minus 9,9 persen. Pendapatan total grup pada sembilan bulan 2026 sebesar Rp46,4 miliar pun masih lebih rendah dibanding Rp54,6 miliar pada periode sama 2025, karena bisnis konten lawas dan aktivasi merek terus menyusut.",
+   "Materi itu juga mengungkap pendapatan berulang bulanan (MRR) dari layanan cloud mencapai Rp2,75 miliar, naik 18 persen dari Rp2,34 miliar pada kuartal III 2025, dengan 281 pelanggan aktif. Dari sisi kapasitas, unit GPU generasi pertama NVIDIA A30 sudah terpakai penuh, GPU NVIDIA L4 baru terpakai 25 persen, sementara GPU RTX PRO 6000 Blackwell yang beroperasi sejak Agustus 2026 baru terikat kontrak 33 persen. Perseroan juga mengembangkan anak usaha PT Era Global Data, didirikan 27 Agustus 2026 dan dimiliki 99,6 persen oleh AWAN, untuk membangun kapasitas pusat data baru di tengah proyeksi kekurangan kapasitas pusat data nasional sekitar 1 gigawatt pada 2030. Untuk 2027, manajemen menargetkan MRR cloud naik ke Rp4 miliar, meluncurkan platform self-service awanpod.ai, dan mengamankan lokasi pusat data pertama."
+  ],
+  "fotoAdegan": "Technicians in uniform inspecting rows of server racks with blinking status lights inside a humming data center",
+  "takeaway": "Laporan ini condong positif bagi AWAN, karena bisnis cloud Eranyacloud yang kini jadi tulang punggung grup berhasil membawa perseroan kembali mencetak laba bersih Rp2,2 miliar pada sembilan bulan 2026, setelah rugi Rp6,2 miliar sepanjang 2025. Pos yang perlu diperhatikan adalah margin kotor dan laba bersih, karena keduanya menunjukkan apakah kenaikan pendapatan benar-benar berubah jadi untung, bukan sekadar membesar di atas kertas; margin kotor AWAN naik dari 34,6 persen pada 2025 menjadi 48,1 persen pada sembilan bulan 2026. Namun piutang usaha ikut melonjak dari Rp12,1 miliar menjadi Rp23,3 miliar dalam sembilan bulan, artinya sebagian pendapatan yang sudah dicatat belum berubah jadi uang tunai, sementara kas perseroan justru menipis dari Rp1,6 miliar menjadi Rp1,2 miliar. Yang perlu dipantau berikutnya adalah hasil Public Expose pada Senin, 21 Desember 2026, serta kemajuan target manajemen menaikkan pendapatan berulang bulanan cloud menjadi Rp4 miliar pada akhir 2027 dan kepastian lokasi pusat data pertama lewat anak usaha PT Era Global Data.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan AWAN secara daring"
+   }
+  ]
+ },
+ {
+  "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
+  "category": "Aksi Korporasi",
+  "title": "TUGU Alihkan Portofolio UUS ke Jasindo Syariah, [Tuntas] 31 Des 2026",
+  "deck": "OJK menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah TUGU ke PT Asuransi Jasindo Syariah, proses rampung paling lambat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T21:25:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TUGU_E019_d2e549d7-7854-4520-a110-91723c3ba5fb-20261215212556.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TUGU",
+  "tags": [
+   "TUGU",
+   "asuransi syariah",
+   "pengalihan portofolio",
+   "OJK"
+  ],
+  "body": [
+   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) melaporkan bahwa Otoritas Jasa Keuangan (OJK) telah menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah (UUS) Tugu Insurance kepada PT Asuransi Jasindo Syariah. Persetujuan itu tertuang dalam surat OJK Nomor S-183/PD.1/2026 tanggal 15 Desember 2026, dan proses pengalihan ditargetkan selesai paling lambat 31 Desember 2026 sesuai batas waktu yang ditetapkan regulator.",
+   "Langkah ini merupakan kelanjutan dari penyesuaian Rencana Kerja dan Pengembangan Usaha Syariah (RKPUS) UUS Tugu Insurance yang sudah disetujui dalam Rapat Umum Pemegang Saham (RUPS) pada 29 September 2026, lengkap dengan rencana pengalihan portofolionya. OJK sebelumnya juga telah menyetujui rencana pengalihan tersebut melalui surat Nomor S-1267/PD.11/2026 tanggal 19 Oktober 2026, yang dipublikasikan ke publik pada 27 Oktober 2026. Dengan persetujuan terbaru ini, seluruh tahapan regulator untuk pemindahan polis nasabah syariah dari TUGU ke Jasindo Syariah sudah lengkap.",
+   "Dalam laporannya ke Bursa Efek Indonesia, TUGU menyatakan dampak kejadian ini adalah berpindahnya portofolio kepesertaan UUS Tugu Insurance ke PT Asuransi Jasindo Syariah. Laporan ditandatangani oleh Corporate Secretary TUGU, Dudi Subekti, tanpa menyebut nilai transaksi atau jumlah polis yang dipindahkan."
+  ],
+  "fotoAdegan": "Insurance office clerks discussing paperwork folders at a tidy desk, soft afternoon light through window blinds",
+  "takeaway": "Laporan ini netral bagi TUGU karena isinya hanya menandai tahap administratif terakhir dari proses pemisahan unit syariah yang sudah disetujui sejak September, tanpa ada angka premi, jumlah polis, atau nilai transaksi baru yang diungkap. Pengalihan portofolio kepesertaan semacam ini tidak langsung menyentuh pos seperti ekuitas atau arus kas TUGU, karena yang berpindah adalah kumpulan polis nasabah syariah ke Jasindo Syariah, bukan aset modal atau kas perusahaan induk. Yang perlu dicermati adalah apakah proses ini benar rampung sebelum tenggat 31 Desember 2026 yang ditetapkan OJK, karena keterlambatan berarti TUGU meleset dari jadwal yang sudah disetujui regulator sendiri.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir penyelesaian pengalihan portofolio UUS ke Jasindo Syariah"
+   }
+  ]
+ },
+ {
   "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
   "category": "Energi",
   "title": "Harga Acuan Batu Bara [Tembus] US$136,48 per Ton, Tertinggi 3 Tahun",
@@ -205,6 +307,103 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "bnbr-private-placement-26-3-miliar-saham-rupslb-22-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "BNBR Private Placement [26,3 Miliar Saham]: RUPSLB 22 Jan 2027",
+  "deck": "BNBR berencana private placement maksimal 26,33 miliar saham, dilusi 9,09%, untuk mendanai proyek listrik dari sampah di Surabaya. RUPSLB digelar 22 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:14:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BNBR_E0X1_c39ce7c0-dcdd-4639-a84c-72e0555c6beb-20261215191415.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNBR",
+  "tags": [
+   "BNBR",
+   "Private Placement",
+   "PMTHMETD",
+   "RUPSLB"
+  ],
+  "body": [
+   "PT Bakrie & Brothers Tbk (BNBR) mengumumkan rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD), atau dikenal sebagai private placement, dengan menerbitkan saham baru sebanyak-banyaknya 26.333.667.158 lembar. Jumlah itu setara maksimal 10 persen dari total saham yang sudah ditempatkan dan disetor penuh, yakni 263.336.671.587 saham. Rencana ini akan dimintakan persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan Jumat, 22 Januari 2027. Jika disetujui dan seluruh jatah saham terserap, kepemilikan pemegang saham lama akan terdilusi 9,09 persen, sementara status pemegang saham pengendali perseroan dipastikan tidak berubah.",
+   "Harga pelaksanaan saham baru ini belum ditetapkan dalam dokumen keterbukaan informasi. Perseroan hanya menyebut bahwa sesuai Peraturan Bursa Efek Indonesia No. I-A, harganya wajib minimal 90 persen dari rata-rata harga penutupan saham BNBR di pasar reguler selama 25 hari bursa berturut-turut sebelum tanggal pengajuan pencatatan saham tambahan. Perseroan memperkirakan periode pelaksanaan penambahan modal ini berlangsung sejak 22 Januari 2027 hingga 22 Januari 2029.",
+   "Dana hasil private placement akan dipakai BNBR untuk menambah penyertaan modal pada anak usahanya, PT Bakrie Power (BP), guna memenuhi porsi setoran ekuitas BP dalam konsorsium proyek Pengolahan Sampah Menjadi Energi Listrik (PSEL) di wilayah Surabaya Raya. Konsorsium tempat BP bergabung sudah ditetapkan sebagai mitra terpilih proyek ini sejak 17 Juli 2026. Proyek tersebut dirancang mengolah 1.100 ton sampah per hari dengan kapasitas pembangkit sekitar 20 sampai 22 MW dan estimasi produksi listrik bersih 140.000 MWh per tahun selama masa operasi komersial 30 tahun, dengan listrik yang dihasilkan rencananya dibeli oleh PT PLN (Persero). Sebelum proyek benar-benar berjalan, masih ada tahapan studi kelayakan, desain rekayasa awal, pembentukan badan usaha patungan, serta penandatanganan perjanjian kerja sama dengan pemerintah daerah dan PLN yang harus dirampungkan lebih dulu. Manajemen BNBR menyebut skema pendanaan berbasis ekuitas ini dipilih supaya tidak menambah beban utang dan bunga perseroan."
+  ],
+  "fotoAdegan": "Waste collection trucks unloading garbage at an industrial waste to energy plant, steam rising from tall stacks, overcast sky",
+  "takeaway": "Laporan ini netral bagi fundamental BNBR: dana yang digalang dipakai untuk mendanai proyek infrastruktur energi baru lewat anak usaha, bukan menambal utang atau defisit kas, dan status pemegang saham pengendali tidak berubah, tapi dilusi 9,09 persen bagi pemegang saham lama bukan angka kecil yang bisa diabaikan. Yang tersentuh di sini adalah ekuitas perseroan yang bertambah dari suntikan modal baru, serta laba per saham yang berpotensi mengecil karena jumlah saham beredar bisa naik hingga 10 persen sementara labanya belum tentu naik sebanding. Investor perlu tahu juga bahwa karena ini pendanaan berbasis saham, bukan pinjaman, beban bunga BNBR ke depan tidak ikut bertambah. Yang perlu dipantau selanjutnya adalah hasil RUPSLB pada 22 Januari 2027 yang menentukan jadi tidaknya aksi ini, harga pelaksanaan final yang baru akan terlihat dari rata-rata harga saham 25 hari bursa sebelum pencatatan saham tambahan, serta perkembangan pembentukan badan usaha patungan proyek PSEL Surabaya Raya yang menjadi tujuan akhir dana ini.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Aksi Korporasi - Penambahan modal tanpa HMETD - Penempatan Terbatas (Private Placement)",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-22",
+    "acara": "RUPSLB memutuskan persetujuan private placement"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Mulai perkiraan periode pelaksanaan penambahan modal"
+   },
+   {
+    "tanggal": "2029-01-22",
+    "acara": "Akhir perkiraan periode pelaksanaan penambahan modal"
+   }
+  ]
+ },
+ {
+  "slug": "lelang-aset-wsbp-29-set-cetakan-terjual-rp794-8-juta",
+  "category": "Aksi Korporasi",
+  "title": "Lelang Aset WSBP: 29 Set Cetakan [Terjual] Rp794,8 Juta",
+  "deck": "WSBP melepas 29 set cetakan beton non-produktif di Plant Cibitung lewat lelang KPKNL Bekasi, laku Rp794,8 juta, jauh di atas harga limit Rp344,8 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T19:04:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_ded1456c-8c7e-4815-bf6b-fb3cf4ee1ab1-20261215190402.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSBP",
+  "tags": [
+   "WSBP",
+   "lelang aset",
+   "Waskita Beton Precast",
+   "aset non-produktif"
+  ],
+  "body": [
+   "PT Waskita Beton Precast Tbk (WSBP) melepas 29 set cetakan beton yang sudah tidak produktif melalui lelang terbuka yang digelar Kantor Pelayanan Kekayaan Negara dan Lelang (KPKNL) Bekasi. Lelang berlangsung secara elektronik tanpa kehadiran fisik peserta, dimulai dari pengumuman pada 15 Oktober 2026 di harian Karawang Bekasi Ekspress hingga penetapan pemenang pada 22 Oktober 2026. Aset yang dilelang berasal dari Plant Cibitung, terbagi dalam dua paket besi scrap, yaitu paket pertama berisi 14 set cetakan Full Slab dan 1 set cetakan FCSP, serta paket kedua berisi 13 set cetakan Full Slab dan 1 set cetakan FCSP.",
+   "Nilai buku aset-aset ini menurut laporan audit Desember 2024 tercatat Rp0, karena sudah habis disusutkan. Berdasarkan penilaian independen Kantor Jasa Penilai Publik Firdaus, Ali dan Rekan per 31 Agustus 2026, harga limit lelang ditetapkan Rp344.810.400 (sudah termasuk PPN 11 persen). Proses lelang kompetitif justru mendorong harga akhir terbentuk di Rp794.810.400, atau sekitar 2,3 kali lipat dari harga limit awal. Lelang ini merujuk pada Surat Keputusan Direksi WSBP nomor 5/SK/WBP/PEN/2026 tanggal 27 Januari 2026 tentang penghapusbukuan dan penjualan aset tetap perseroan, dan serah terima aset ke pemenang lelang dilakukan bertahap sejak 23 November hingga 14 Desember 2026.",
+   "Perseroan menyebut hasil lelang ini memperkuat likuiditas dan memangkas beban pemeliharaan, penyusutan, serta penyimpanan alat yang sebelumnya menganggur, tanpa dampak terhadap kegiatan operasional, aspek hukum, maupun kelangsungan usaha."
+  ],
+  "fotoAdegan": "Stacks of discarded steel concrete mould frames in an industrial precast yard, forklift nearby, overcast daylight",
+  "takeaway": "Laporan ini netral bagi WSBP, karena dana Rp794,8 juta yang masuk dari lelang ini terlalu kecil untuk mengubah gambaran keuangan perseroan yang per September 2026 mencatat ekuitas negatif atau defisiensi modal Rp2,37 triliun, yaitu kondisi ketika total utang perseroan sudah melampaui total asetnya. Yang tersentuh di sini hanya sisi arus kas, uang tunai yang keluar masuk perusahaan, karena hasil lelang menambah kas dan mengurangi beban pemeliharaan serta penyusutan aset menganggur, bukan memperbaiki struktur modal secara mendasar. Menariknya, harga jual yang terbentuk dari lelang jauh di atas harga limitnya, menunjukkan ada minat pembeli yang cukup kompetitif untuk aset bekas semacam ini. Dokumen ini tidak menyebut tenggat baru karena seluruh proses lelang dan serah terima asetnya sudah selesai per 14 Desember 2026, sehingga yang perlu dipantau selanjutnya adalah apakah program penjualan aset non-produktif WSBP berlanjut ke paket-paket lain dan seberapa besar akumulasinya bisa membantu menambal defisit modal perseroan pada laporan keuangan periode berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Fakta Material atas Lelang Aset (Asset Disposal) atas Peralatan Non-Produktif Perseroan."
+ },
+ {
+  "slug": "msti-komisaris-lepas-99-juta-saham-ke-dua-direktur-kendali-tetap",
+  "category": "Aksi Korporasi",
+  "title": "MSTI: Komisaris [Lepas] 99 Juta Saham ke Dua Direktur, Kendali Tetap",
+  "deck": "Komisaris Jupri Wijaya melepas 99 juta saham MSTI ke dua direktur di harga Rp1.075 per saham, kepemilikan gabungan kelompok pengendali tetap 84,98 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T18:11:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MSTI_E019_ec0a3d38-d2b5-4691-94bc-ca321d2c8e9e-20261215181105.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MSTI",
+  "tags": [
+   "MSTI",
+   "Kepemilikan Saham",
+   "Pemegang Saham Pengendali",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Mastersystem Infotama Tbk (MSTI) melaporkan transaksi restrukturisasi kepemilikan saham di antara kelompok pemegang saham pengendali pada 15 Desember 2026. Transaksi dilakukan di pasar negosiasi Bursa Efek Indonesia dengan harga pelaksanaan Rp1.075 per saham. Komisaris Jupri Wijaya melepas 99.003.200 saham, sehingga kepemilikannya turun dari 902.673.334 saham atau 28,75 persen menjadi 803.670.134 saham atau 25,60 persen.",
+   "Saham yang dilepas Jupri Wijaya diserap oleh dua direktur perseroan. Eddy Anthony menambah 29.491.600 saham sehingga kepemilikannya naik dari 902.673.334 saham (28,75 persen) menjadi 932.164.934 saham (29,69 persen). Joko Gunawan menambah 69.511.600 saham, dari 862.653.332 saham (27,48 persen) menjadi 932.164.932 saham (29,69 persen). Dengan nilai transaksi Rp1.075 per saham, nilai saham yang berpindah dari Jupri Wijaya ke dua direktur tersebut mencapai sekitar Rp106,43 miliar.",
+   "Ketiganya, bersama empat direktur lain dengan porsi kepemilikan kecil, tercatat sebagai kelompok pemegang saham terorganisasi yang merupakan pengendali Perseroan sejak pernyataan bersama pada 9 Oktober 2023. Setelah transaksi ini, kepemilikan gabungan kelompok tersebut tetap sejumlah 2.668.000.000 saham atau 84,98 persen dari total saham beredar perseroan, sehingga perusahaan menegaskan tidak terjadi perubahan pengendalian."
+  ],
+  "fotoAdegan": "Exterior of a glass-facade high-rise office tower in Jakarta's Sudirman business district at dusk, busy street below.",
+  "takeaway": "Transaksi ini netral bagi fundamental MSTI karena hanya memindahkan saham yang sudah beredar di antara anggota kelompok pengendali yang sama, bukan menerbitkan saham baru atau menyuntik dana ke kas perusahaan. Jumlah saham beredar perseroan tidak berubah, begitu juga ekuitas dan laba per saham, sehingga tidak ada pos kinerja keuangan perusahaan yang benar-benar tersentuh; yang bergeser hanya komposisi kekuasaan di dalam kelompok pengendali, dengan porsi Komisaris Jupri Wijaya turun sekitar 3 poin persentase sementara dua direktur, Eddy Anthony dan Joko Gunawan, masing-masing naik menjadi 29,69 persen. Yang perlu dipantau selanjutnya adalah apakah pergeseran dari komisaris ke dua direktur ini berlanjut di transaksi-transaksi berikutnya, karena kalau polanya terus berulang bisa menandakan pergeseran pengaruh operasional di internal pengendali meski total kepemilikan kolektif 84,98 persen itu sendiri belum berubah.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material"
+ },
+ {
   "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
   "category": "Bisnis",
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
@@ -229,6 +428,33 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah sejauh ini baru soal prosedur: keempat perusahaan resmi menyatakan menolak semua tuduhan, dan KPPU menaikkan status perkara dari tahap tanggapan ke Pemeriksaan Lanjutan, tahap pembuktian dengan saksi dan ahli. Pihak yang langsung terdampak adalah keempat perusahaan itu sendiri, yakni produsen dan dua distributor benang bedah Covidien, sementara dampak lanjutannya bisa menyentuh rumah sakit dan tenaga medis yang memakai produk tersebut kalau nanti terbukti ada pembatasan pasokan atau harga. Siaran pers ini tidak menjelaskan apa sebenarnya bentuk dugaan pelanggarannya, apakah soal pembagian wilayah distribusi, penetapan harga, atau pembatasan distributor lain, sehingga arah perkara ini belum bisa dibaca. Yang perlu ditunggu adalah isi detail dugaan pelanggaran saat proses pembuktian berjalan, serta jadwal sidang Pemeriksaan Lanjutan berikutnya yang belum diumumkan KPPU."
+ },
+ {
+  "slug": "kontrak-baru-ptpp-rp4-19-triliun-jargas-520-745-rumah-tangga",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak Baru PTPP Rp4,19 Triliun: [Jargas] 520.745 Rumah Tangga",
+  "deck": "PTPP menangkan kontrak jaringan gas rumah tangga dari Ditjen Migas ESDM senilai Rp4,19 triliun, melayani 520.745 sambungan di empat kabupaten.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T17:55:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_3fd220c7-e5b5-4788-b071-5512974373e9-20261215175555.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPP",
+  "tags": [
+   "PTPP",
+   "kontrak baru",
+   "jaringan gas bumi",
+   "konstruksi"
+  ],
+  "body": [
+   "PP (Persero) Tbk atau PTPP memperoleh kontrak baru dari Direktorat Jenderal Minyak dan Gas Bumi, Kementerian Energi dan Sumber Daya Mineral, untuk membangun jaringan gas bumi rumah tangga di Kabupaten Bogor, Kabupaten Tangerang, Kabupaten Bekasi, dan Kabupaten Cirebon. Nilai kontraknya Rp4,19 triliun, diteken pada 27 November 2026 di Jakarta, dan akan dikerjakan melalui skema Kerja Sama Operasi atau KSO, yaitu kerja sama dengan pembagian peran dan risiko antar pihak dalam menggarap satu proyek.",
+   "Proyek ini mencakup pembangunan pipa gas sepanjang total sekitar 8,28 juta meter untuk melayani 520.745 sambungan rumah di empat kabupaten tersebut. Rinciannya terdiri dari pipa distribusi sepanjang 7.774.928 meter, pipa induk 461.201 meter, dan pipa distribusi tekanan tinggi 44.745 meter. Setiap rumah juga akan mendapat sambungan kompor dan kompor gas dua tungku, masing-masing sebanyak 520.745 unit, sehingga pekerjaannya meliputi perpipaan, fasilitas pengaturan dan pengamanan gas, hingga penyediaan perangkat di tingkat rumah tangga.",
+   "Corporate Secretary PTPP, Joko Raharjo, menyebut perolehan kontrak ini sebagai bentuk kepercayaan pemerintah terhadap kapabilitas perseroan di proyek infrastruktur energi. Ia menambahkan bahwa PTPP akan mengedepankan kualitas pekerjaan, efektivitas pelaksanaan, dan pengelolaan risiko. Manajemen menyebut kontrak ini sejalan dengan strategi 'Back to Core', yakni memprioritaskan proyek yang sesuai dengan kompetensi utama perseroan di bidang konstruksi."
+  ],
+  "fotoAdegan": "Construction workers laying gas distribution pipes in a residential street trench, safety vests, overcast daylight",
+  "takeaway": "Kontrak baru ini condong positif bagi PTPP karena menambah portofolio proyek di sektor energi dengan nilai cukup besar, Rp4,19 triliun, sejalan dengan strategi perusahaan untuk kembali fokus ke bisnis inti konstruksi. Yang tersentuh adalah backlog dan arus kas proyek, backlog artinya nilai pekerjaan yang sudah terkontrak tapi belum selesai dikerjakan, sehingga pendapatannya baru tercatat bertahap seiring progres pembangunan pipa dan pemasangan sambungan rumah, bukan langsung masuk sekaligus. Arus kasnya juga bergantung pada pencairan termin dari Ditjen Migas ESDM selaku pemberi kerja dalam skema KSO. Yang perlu dipantau selanjutnya adalah realisasi pengerjaan di lapangan dan kelancaran pencairan termin tersebut, mengingat PTPP masih menghadapi proses RUPO pada 29 Desember 2026 terkait gagal bayar bunga kepada pemegang obligasinya, sehingga kontrak baru ini sebaiknya dibaca sebagai penambah pendapatan, bukan penyelesai masalah utang yang sedang berjalan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Press Release &#34;Perkuat Bisnis Inti, PTPP Raih Kontrak Baru Jaringan Gas Bumi untuk Rumah Tangga Senilai Rp4,19 Triliun&#"
  },
  {
   "slug": "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
@@ -2012,8 +2238,8 @@ var ARTICLES = [
  {
   "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
   "category": "Aksi Korporasi",
-  "title": "Obligasi MDKA Jatuh Tempo 15 Desember: [Pelunasan] Rp1,29 Triliun",
-  "deck": "Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Seri B senilai Rp1,29 triliun jatuh tempo dan dilunasi penuh 15 Desember 2026, lalu berhenti diperdagangkan di BEI.",
+  "title": "Obligasi MDKA04BCN4 Lunas: [Pelunasan] Rp1,32 Triliun ke Pemegang",
+  "deck": "MDKA melunasi pokok Rp1,29 triliun dan bunga Rp30,69 miliar Obligasi MDKA04BCN4, total Rp1,32 triliun, dibayarkan ke pemegang obligasi lewat KSEI pada 15 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T17:53:30",
@@ -2022,26 +2248,40 @@ var ARTICLES = [
   "emiten": "MDKA",
   "tags": [
    "MDKA",
-   "Obligasi",
-   "Jatuh Tempo",
-   "Merdeka Copper Gold"
+   "obligasi",
+   "pelunasan obligasi",
+   "KSEI"
   ],
   "body": [
-   "Bursa Efek Indonesia mengumumkan bahwa mulai 15 Desember 2026, obligasi berkode MDKA04BCN4 milik PT Merdeka Copper Gold Tbk tidak lagi tercatat dan tidak bisa diperdagangkan di bursa. Obligasi ini adalah Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Tahun 2023 Seri B, dengan nilai pokok saat ini Rp1.292.020.000.000, setara Rp1,29 triliun. Obligasi diterbitkan pada 15 Desember 2023 dan jatuh tempo tepat tiga tahun kemudian pada 15 Desember 2026.",
-   "Berdasarkan prospektus penerbitannya, obligasi Tahap IV ini sebenarnya terbit dalam dua seri. Seri A senilai Rp800,98 miliar berbunga tetap 7,75 persen per tahun dengan tenor 367 hari, yang sudah lunas pada 22 Desember 2024. Seri B yang kini jatuh tempo berbunga tetap 9,50 persen per tahun dengan tenor tiga tahun, dan sesuai perjanjian, pelunasan pokoknya dilakukan sekaligus penuh (bullet payment) saat jatuh tempo, bukan dicicil. Bunga obligasi ini dibayarkan setiap triwulan sejak pembayaran pertama pada 15 Maret 2024.",
-   "Obligasi ini tidak dijamin dengan aset khusus, melainkan dengan seluruh harta kekayaan perseroan sesuai ketentuan umum perdata, dan kedudukan pemegang obligasi setara (pari passu) dengan kreditur lain perseroan. Saat diterbitkan, obligasi ini mendapat peringkat idA+ dari Pefindo, dengan PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat."
+   "PT Merdeka Copper Gold Tbk (MDKA) telah menyelesaikan pelunasan Obligasi Berkelanjutan IV Tahap IV Tahun 2023 Seri B, obligasi berkode MDKA04BCN4, pada 15 Desember 2026. Total dana yang dibayarkan mencapai Rp1,32 triliun, terdiri dari pokok obligasi Rp1,29 triliun dan bunga triwulan kedua belas atau terakhir sebesar Rp30,69 miliar. Perseroan sudah menyetorkan seluruh dana itu ke PT Kustodian Sentral Efek Indonesia (KSEI) selaku agen pembayaran pada 11 Desember 2026, empat hari sebelum jatuh tempo, untuk selanjutnya dibagikan KSEI kepada para pemegang obligasi tepat pada tanggal jatuh tempo.",
+   "Menurut keterbukaan informasi yang disampaikan perseroan ke Bursa Efek Indonesia, dana pelunasan ini berasal dari hasil penerbitan Obligasi Berkelanjutan V Merdeka Copper Gold Tahap IV Tahun 2026 serta kas internal perseroan. Ini menjawab pertanyaan dari mana dana pelunasan akan berasal, setelah pada Oktober 2026 perseroan sempat membatalkan rencana penerbitan Obligasi Berkelanjutan V senilai Rp4,78 triliun yang semula diduga bisa menjadi salah satu sumber pendanaan pengganti.",
+   "Obligasi MDKA04BCN4 ini diterbitkan pada 15 Desember 2023 dengan bunga tetap 9,5 persen per tahun dan jangka waktu tiga tahun, sehingga jatuh tempo tepat pada 15 Desember 2026. Sesuai perjanjian penerbitannya, pokok obligasi dibayar sekaligus penuh saat jatuh tempo, bukan dicicil bertahap, sementara bunganya dibayarkan setiap tiga bulan sejak pembayaran pertama pada 15 Maret 2024. Obligasi ini merupakan Seri B dari Obligasi Berkelanjutan IV Tahap IV Tahun 2023, setelah Seri A senilai Rp800,98 miliar dengan bunga 7,75 persen dan tenor 367 hari lebih dulu lunas pada 22 Desember 2024.",
+   "Obligasi ini tidak dijamin dengan aset khusus, melainkan dengan seluruh harta kekayaan perseroan, dan kedudukan pemegang obligasi setara dengan kreditur lain perseroan, sebuah prinsip yang disebut pari passu. Saat diterbitkan, obligasi ini mendapat peringkat idA+ dari lembaga pemeringkat Pefindo, dengan PT Bank Rakyat Indonesia (Persero) Tbk bertindak sebagai wali amanat yang mewakili kepentingan pemegang obligasi. Dalam keterbukaan informasi terbarunya, perseroan menyatakan bahwa dengan pelunasan ini seluruh kewajibannya atas obligasi tersebut telah berakhir dan tidak ada dampak material lain terhadap kegiatan operasional, kondisi hukum, maupun keuangan perseroan."
   ],
   "fotoAdegan": "Open-pit copper and gold mine with haul trucks and excavators working under bright daylight, dust rising",
-  "takeaway": "Laporan ini netral bagi Merdeka Copper Gold, karena jadwal dan nilai pelunasan sudah ditetapkan sejak penerbitan pada 2023 dan bukan keputusan baru atau kejutan. Dua pos yang tersentuh adalah arus kas dan beban bunga: perseroan harus mengeluarkan dana tunai Rp1,29 triliun untuk melunasi pokok sekaligus, sementara beban bunga tahunan sebesar 9,5 persen dari pokok itu otomatis hilang dari pembukuan setelah pelunasan, sehingga memperingan beban bunga ke depan. Yang perlu dipantau adalah dari mana dana pelunasan ini berasal, mengingat pada Oktober 2026 perseroan membatalkan rencana Obligasi Berkelanjutan V senilai Rp4,78 triliun yang bisa saja dimaksudkan sebagai salah satu sumber pendanaan pengganti.",
+  "takeaway": "Laporan pelunasan ini netral bagi Merdeka Copper Gold, karena kewajiban membayar obligasi ini memang sudah diketahui sejak penerbitannya pada 2023 dan bukan keputusan dadakan, tetapi penyelesaiannya yang tepat waktu, dengan dana yang sudah disetor empat hari lebih awal, menunjukkan perseroan tidak mengalami kendala likuiditas dalam memenuhi komitmennya. Dua pos yang tersentuh adalah arus kas dan beban bunga: kas perseroan keluar Rp1,32 triliun untuk pelunasan, namun sebagian besar tergantikan oleh dana masuk dari penerbitan obligasi baru, sementara beban bunga tahunan 9,5 persen dari pokok lama otomatis berhenti dibukukan dan digantikan oleh beban bunga dari obligasi penggantinya. Yang perlu dipantau selanjutnya adalah rincian Obligasi Berkelanjutan V Tahap IV Tahun 2026 yang menjadi salah satu sumber dana pelunasan ini, termasuk besaran bunga dan jangka waktunya, begitu perseroan mengumumkannya secara rinci ke publik.",
   "sentimen": "netral",
   "peristiwa": "obligasi",
   "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
   "jadwal": [
    {
+    "tanggal": "2026-12-11",
+    "acara": "Dana pelunasan disetor Perseroan ke KSEI selaku agen pembayaran"
+   },
+   {
     "tanggal": "2026-12-15",
-    "acara": "Obligasi MDKA04BCN4 jatuh tempo dan berhenti tercatat di BEI"
+    "acara": "Obligasi MDKA04BCN4 jatuh tempo, lunas, dan berhenti tercatat di BEI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T20:35:26",
+    "ringkas": "Merdeka Copper Gold melunasi pokok dan bunga Obligasi MDKA04BCN4 senilai Rp1,32 triliun, didanai obligasi baru dan kas internal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDKA_E019_96de0be7-7425-470d-8f85-e4d28d1aeed0-20261215203528.pdf",
+    "judulIdx": "Pembelian kembali atau pembayaran Efek Bersifat Utang dan/atau Sukuk"
+   }
+  ],
+  "diperbarui": "2026-12-15T20:35:26"
  },
  {
   "slug": "bksl-samuel-sekuritas-jual-1-53-miliar-saham-suara-jadi-4-27",
@@ -13027,8 +13267,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bull-10-des-roe-naik-ke-28-2-armada-20-kapal",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BULL 10 Des: [ROE] Naik ke 28,2%, Armada 20 Kapal",
-  "deck": "Materi public expose BULL menunjukkan ROE naik ke 28,2 persen pada sembilan bulan pertama 2026 dan rencana armada bertambah jadi 20 kapal akhir tahun.",
+  "title": "Public Expose BULL 10 Desember: [FPSO/FSRU] Kontribusi 2028",
+  "deck": "Public expose BULL 10 Desember mengungkap kapal FPSO/FSRU baru mulai menyumbang pendapatan akhir 2028, dan kesepakatan penambahan armada kapal sudah diteken manajemen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T15:54:16",
@@ -13037,18 +13277,19 @@ var ARTICLES = [
   "emiten": "BULL",
   "tags": [
    "BULL",
-   "public expose",
-   "kinerja keuangan",
-   "FPSO"
+   "Public Expose",
+   "FPSO",
+   "FSRU"
   ],
   "body": [
-   "PT Buana Lintas Lautan Tbk (BULL) menyampaikan materi public expose tahunan yang akan dipaparkan pada 10 Desember 2026 di Jakarta. Dalam materi itu, perusahaan pelayaran minyak dan gas ini memaparkan perbaikan sejumlah indikator keuangan selama sembilan bulan pertama 2026 (9M2026) dibanding tahun-tahun sebelumnya, sekaligus rencana penambahan armada dan ekspansi ke bisnis lepas pantai.",
-   "Dari sisi keuangan, return on equity (ROE), yaitu perbandingan laba bersih terhadap modal yang ditanam pemegang saham, tercatat 28,2 persen pada 9M2026, naik dari 12 persen sepanjang 2025 dan 18,9 persen pada 2023. Margin EBITDA, yakni porsi laba operasional sebelum bunga, pajak, dan penyusutan dibagi pendapatan, juga melonjak ke 54,4 persen pada 9M2026 dari 35,2 persen sepanjang 2025. Pendapatan per ton kapasitas kapal (TCE per DWT) naik dari US$170,9 pada 2025 menjadi US$182,5 pada 9M2026, sementara arus kas operasional per ton kapasitas kapal (FFO per DWT) melonjak dari US$76,4 menjadi US$121,3. Komposisi pendapatan dari luar negeri juga naik ke 99 persen pada 9M2026, dari 82 persen pada 2023.",
-   "Armada BULL saat ini terdiri dari 12 kapal tanker minyak berkapasitas total 675.772 DWT, 2 kapal tanker LNG berkapasitas 286.540 CBM, 1 kapal tanker LPG berkapasitas 3.451 CBM, dan 1 unit FSO (unit penyimpanan dan pengolahan terapung) berkapasitas 76.020 DWT. Perusahaan berencana menambah 3 unit kapal tanker minyak berkapasitas 125.568 DWT serta 1 unit FPSO (unit produksi, penyimpanan, dan bongkar muat lepas pantai) berkapasitas 300 MMSCFD pada kuartal IV 2026, sehingga total armada diperkirakan mencapai 20 kapal pada akhir tahun.",
-   "Untuk bisnis lepas pantai, BULL menyebut ada 12 potensi penempatan FPSO/FSO di Asia Tenggara dengan kontrak berjangka 15 hingga 20 tahun, nilai proyek berkisar US$400 juta hingga US$1,3 miliar, dan BULL sudah tergabung dalam konsorsium proyek FPSO di Vietnam serta mengikuti tender untuk lapangan Tangkulo dan Tuna. Di segmen FSRU (unit penyimpanan dan regasifikasi LNG terapung), BULL menyebut ada 5 proyek besar yang direncanakan dalam rencana usaha penyediaan listrik PLN 2025-2034 senilai US$100 juta hingga US$300 juta per unit, dan konsorsium BULL masuk daftar pendek untuk tender FSRU Bali serta FSRU Jawa Barat 1 yang sedang berjalan. Untuk kapal pengangkut LNG, perusahaan mencatat larangan Uni Eropa terhadap gas Rusia diperkirakan membutuhkan tambahan 60 hingga 70 kapal LNG mulai 2026."
+   "PT Buana Lintas Lautan Tbk (BULL) melaporkan hasil public expose tahunan yang digelar 10 Desember 2026 secara virtual, dihadiri 63 peserta di luar manajemen. Dalam sesi tanya jawab, Direktur Wong Kevin menyebut kapal FPSO dan FSRU baru yang tengah diincar perusahaan baru akan mulai menyumbang pendapatan pada akhir 2028, karena unit-unit itu masih harus dibangun. Ia juga menegaskan sudah ada kesepakatan untuk menambah kapal, baik tipe LNG maupun jenis lain, meski tidak mengonfirmasi detail unit tertentu yang sempat diberitakan media soal akuisisi sebuah kapal tanker LNG.",
+   "Soal pendanaan ekspansi ke bisnis FPSO dan FSRU, manajemen menyebut investasi yang nilainya bisa mencapai ratusan juta hingga miliaran dolar AS akan dibiayai dari kombinasi modal sendiri hasil arus kas operasi perusahaan dan pinjaman perbankan, dengan alasan mitra-mitra proyek berstatus investment grade. Untuk tender FPSO di Vietnam, Tangkulo, dan Tuna, serta FSRU Bali dan Jawa Barat 1, manajemen menyebut proses sudah berjalan lama dan merasa cukup yakin bisa memenangkannya, dengan hasil diperkirakan keluar dalam waktu dekat meski tidak disebut tanggal pasti.",
+   "Fakta lama yang masih berlaku: materi public expose yang disampaikan sebelum acara ini menunjukkan ROE (perbandingan laba terhadap modal pemegang saham) BULL naik ke 28,2 persen pada sembilan bulan pertama 2026, dari 12 persen sepanjang 2025, didorong margin EBITDA yang melonjak ke 54,4 persen. Armada perusahaan saat ini terdiri dari 12 kapal tanker minyak, 2 kapal tanker LNG, 1 kapal tanker LPG, dan 1 unit FSO, dengan rencana penambahan 3 kapal tanker minyak dan 1 unit FPSO pada kuartal IV 2026 sehingga total armada mencapai 20 kapal.",
+   "Manajemen juga menjawab pertanyaan soal ketahanan tarif sewa kapal tanker minyak jika perang mereda, dengan alasan pergeseran kebijakan banyak negara dari mengejar efisiensi menjadi menumpuk cadangan strategis energi akan tetap menopang permintaan. Untuk segmen LNG, manajemen menyebut dua kapal LNG BULL saat ini berkinerja baik dan berencana memperbesar armada LNG, dengan alasan larangan Uni Eropa mengimpor LNG Rusia yang mulai berlaku 1 Januari 2027 berpotensi memperpanjang rute pelayaran dan meningkatkan permintaan jasa angkut.",
+   "Soal kepatuhan terhadap sanksi internasional, manajemen menyatakan sudah menerapkan prosedur baku yang ketat untuk menilai risiko setiap kargo, termasuk pernah menolak kargo bernilai jutaan dolar AS selama pandemi Covid-19 karena berisiko melanggar sanksi."
   ],
   "fotoAdegan": "A mid-size oil tanker anchored near an Indonesian port, tugboats alongside, soft late afternoon light over calm water.",
-  "takeaway": "Materi ini condong positif bagi BULL, karena hampir semua indikator profitabilitas membaik tajam sepanjang sembilan bulan pertama 2026 dibanding tahun-tahun sebelumnya, ditambah sejumlah proyek besar yang sedang dikejar perusahaan. ROE, yaitu perbandingan laba terhadap modal pemegang saham, naik dari 12 persen pada 2025 menjadi 28,2 persen, didorong margin EBITDA yang melonjak ke 54,4 persen dari 35,2 persen setahun sebelumnya, tanda bisnis inti perusahaan menghasilkan laba operasional yang jauh lebih besar relatif terhadap pendapatannya. Arus kas operasional per ton kapasitas kapal (FFO per DWT) juga naik dari US$76,4 ke US$121,3, berarti kapal-kapal BULL menghasilkan uang tunai lebih banyak dibanding ukuran armadanya. Yang perlu dipantau berikutnya adalah hasil tender FSRU Bali dan FSRU Jawa Barat 1 yang masih berjalan serta kelanjutan konsorsium proyek FPSO di Vietnam dan tender lapangan Tangkulo dan Tuna, karena nilai proyek-proyek lepas pantai ini mencapai US$400 juta hingga US$1,3 miliar dan akan menentukan seberapa besar kontribusi bisnis baru BULL ke depan. Public expose sendiri digelar 10 Desember 2026, saat manajemen biasanya membuka sesi tanya jawab dengan investor soal rincian proyek-proyek tersebut.",
+  "takeaway": "Laporan hasil public expose ini condong positif bagi BULL, karena manajemen menegaskan ekspansi ke FPSO dan FSRU sudah terikat kesepakatan dan akan dibiayai lewat kombinasi modal sendiri dari arus kas operasi serta pinjaman bank, bukan dengan menambah utang yang membebani neraca secara sepihak. Pos yang tersentuh adalah arus kas dan struktur modal perusahaan, sebab investasi ratusan juta hingga miliaran dolar untuk kapal-kapal baru ini akan didanai dari ekuitas internal ditambah pinjaman perbankan, yang membuat rasio utang terhadap modal layak dipantau begitu proyek mulai berjalan. Yang perlu diingat, kapal FPSO dan FSRU baru itu baru akan menyumbang pendapatan mulai akhir 2028 karena harus dibangun terlebih dahulu, sehingga dampaknya ke laba belum terasa dalam waktu dekat. Yang dipantau berikutnya adalah pengumuman pemenang tender FPSO Vietnam, Tangkulo, Tuna, serta FSRU Bali dan Jawa Barat 1, yang menurut manajemen diperkirakan keluar dalam waktu dekat meski belum ada tanggal pasti.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -13057,7 +13298,16 @@ var ARTICLES = [
     "tanggal": "2026-12-10",
     "acara": "Pelaksanaan Public Expose Tahunan BULL"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T22:29:33",
+    "ringkas": "Laporan hasil public expose BULL mengungkap kapal FPSO/FSRU baru menyumbang pendapatan mulai akhir 2028 dan konfirmasi kesepakatan tambahan armada.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BULL_E003_7edf696f-ab3f-4971-a98b-b2bf09e75ed7-20261215222935.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T22:29:33"
  },
  {
   "slug": "pura-cgs-international-jual-2-3-juta-saham-hak-suara-ke-5-96",
@@ -48556,8 +48806,8 @@ var ARTICLES = [
  {
   "slug": "rupo-adhi-11-desember-2026-obligasi-tahap-iii-2022-dibahas",
   "category": "Aksi Korporasi",
-  "title": "[RUPO] ADHI 11 Desember 2026: Obligasi Tahap III 2022 Dibahas",
-  "deck": "ADHI mengumumkan rencana RUPO untuk Obligasi Berkelanjutan III Tahap III 2022 pada 11 Desember 2026, panggilan resmi terbit 27 November 2026.",
+  "title": "RUPO ADHI 11 Desember: Kuorum Tak Tercapai, [RUPO Kedua]",
+  "deck": "RUPO ADHI 11 Desember 2026 gagal penuhi kuorum untuk mengubah jatuh tempo dan bunga Obligasi Tahap III 2022, RUPO kedua wajib digelar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T21:16:47",
@@ -48568,16 +48818,17 @@ var ARTICLES = [
    "ADHI",
    "RUPO",
    "Obligasi",
-   "Bank Mega"
+   "Restrukturisasi Utang"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk melalui Corporate Secretary Siswanto mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Obligasi (RUPO) untuk Obligasi Berkelanjutan III Adhi Karya Tahap III Tahun 2022. Rapat dijadwalkan pada Jumat, 11 Desember 2026, pukul 10.00 WIB, bertempat di ADHI Tower Lantai 16, Jalan MT Haryono Kavling 27, Cawang, Jakarta Timur. Dokumen keterbukaan yang diterbitkan perseroan belum mencantumkan agenda rapat secara spesifik.",
-   "Wali amanat obligasi ini adalah PT Bank Mega Tbk, yang bertindak berdasarkan Perjanjian Perwaliamanatan Akta Nomor 53 tanggal 22 April 2022 di hadapan notaris Ashoya Ratam, S.H., M.Kn., berikut perubahannya. Mengacu pada Peraturan OJK Nomor 20/POJK.04/2020 tentang Kontrak Perwaliamanatan Efek Bersifat Utang dan/atau Sukuk, panggilan resmi untuk RUPO tersebut baru akan dimuat di satu surat kabar harian berperedaran nasional pada Jumat, 27 November 2026. Artinya, rincian agenda rapat kemungkinan baru terbuka ke publik lewat panggilan itu, bukan dari pengumuman rencana ini.",
-   "Pengumuman ini terbit sehari setelah ADHI mengoreksi laporan keuangannya dan mencatat rugi bersih Rp19,18 miliar pada semester pertama 2026, dengan kas perusahaan yang menyusut lebih dari separuh menjadi Rp813 miliar dalam enam bulan. Dokumen RUPO ini sendiri tidak menyebut kaitan langsung dengan koreksi laporan keuangan tersebut."
+   "Rapat Umum Pemegang Obligasi (RUPO) PT Adhi Karya (Persero) Tbk untuk Obligasi Berkelanjutan III Tahap III Tahun 2022 yang digelar Jumat, 11 Desember 2026 di ADHI Tower, Jakarta Timur, tidak sah karena kuorum kehadiran tidak terpenuhi. Pemegang obligasi yang hadir mewakili Rp1,6991 triliun dari total Rp2,4638 triliun obligasi yang beredar, atau 68,96 persen, namun jumlah itu tetap di bawah ambang batas kuorum yang disyaratkan perjanjian perwaliamanatan. Karena RUPO pertama ini tidak sah, keputusan apa pun yang dibahas di dalamnya tidak mengikat pemegang obligasi, dan sesuai aturan, ADHI serta wali amanat PT Bank Mega Tbk wajib menggelar RUPO kedua dalam rentang 14 sampai 21 hari kalender sejak RUPO pertama.",
+   "Dua agenda yang dibahas dalam RUPO ini baru terungkap lewat ringkasan risalah ini. Pertama, pengesampingan kewajiban membayar jumlah terhutang atas obligasi ini, mengikuti keputusan RUPO sebelumnya pada 30 Oktober 2026. Kedua, persetujuan perubahan ketentuan dalam perjanjian perwaliamanatan, yakni perubahan tanggal jatuh tempo obligasi, perubahan tingkat bunga, serta perubahan tata cara dan jadwal pembayaran bunga. Dengan kata lain, RUPO ini dimaksudkan untuk menegosiasikan ulang syarat pembayaran utang obligasi ADHI kepada krediturnya, tetapi belum bisa diputuskan karena kuorum tidak tercapai.",
+   "Sebelumnya, ADHI mengumumkan rencana RUPO ini pada 12 November 2026, disusul panggilan resmi di surat kabar nasional pada 27 November 2026, tanpa membuka rincian agenda. Pengumuman rencana RUPO itu sendiri terbit sehari setelah ADHI mengoreksi laporan keuangannya dan mencatat rugi bersih Rp19,18 miliar pada semester pertama 2026, dengan kas perusahaan yang menyusut lebih dari separuh menjadi Rp813 miliar dalam enam bulan.",
+   "RUPO dihadiri jajaran direksi ADHI, yaitu Direktur Utama Moeharmein Zein Chaniago, Direktur Keuangan Bani Iqbal, Direktur Human Capital dan Legal Ki Syahgolang Permata, Direktur Operasi I Harimawan, dan Direktur Portofolio Bisnis dan Risiko Rozi Sparta, didampingi konsultan hukum dari Armand Yapsunto Muharamsyah & Partners dan konsultan dari PT BNI Sekuritas. Notaris Dewantari Handayani mencatat berita acara rapat ini."
   ],
   "fotoAdegan": "Exterior view of a tall modern office tower in a Jakarta business district, construction cranes faintly visible, late afternoon light",
-  "takeaway": "Penilaian saya netral untuk saat ini, karena dokumen resmi ini belum membuka agenda RUPO sehingga publik belum bisa memastikan apakah pertemuan ini membahas permintaan keringanan dari pemegang obligasi atau sekadar agenda rutin wali amanat. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang benar-benar keluar masuk kas perusahaan, dan beban bunga, yaitu biaya yang wajib dibayar emiten ke pemegang obligasi setiap periode. Pelaku pasar memperhatikan RUPO karena rapat semacam ini biasanya baru dipanggil kalau ada isu terkait kemampuan bayar emiten ke krediturnya, dan kebetulan ADHI baru saja melaporkan rugi bersih serta kas yang menyusut lebih dari separuh menjadi Rp813 miliar. Yang perlu dipantau selanjutnya adalah publikasi panggilan resmi RUPO di surat kabar nasional pada 27 November 2026 yang akan memuat agenda lengkapnya, lalu RUPO itu sendiri pada 11 Desember 2026 yang akan menentukan apakah ada perubahan syarat atas Obligasi Berkelanjutan III Tahap III 2022.",
-  "sentimen": "netral",
+  "takeaway": "Penilaian saya condong negatif, karena upaya ADHI merundingkan ulang syarat pembayaran obligasi ini, yaitu pengesampingan utang yang jatuh tempo serta perubahan jadwal dan bunga, gagal diputuskan akibat kuorum tidak tercapai, sehingga ketidakpastian soal kemampuan bayar emiten ini ke krediturnya berlanjut. Yang tersentuh adalah arus kas, yakni uang tunai yang benar-benar masuk dan keluar dari kas perusahaan, serta beban bunga, yakni biaya yang wajib dibayar ADHI ke pemegang obligasi setiap periode, dua pos yang jadi perhatian pasar karena ADHI baru saja melaporkan rugi bersih dan kas yang menyusut lebih dari separuh. Pelaku pasar memperhatikan rapat semacam ini karena hasilnya menentukan apakah emiten mendapat keringanan membayar utang atau tetap terikat jadwal dan bunga lama. Yang perlu dipantau selanjutnya adalah RUPO kedua, yang menurut aturan perjanjian perwaliamanatan wajib digelar paling cepat 14 hari dan paling lambat 21 hari kalender sejak 11 Desember 2026, karena di situlah baru bisa dipastikan apakah perubahan jatuh tempo dan bunga Obligasi Tahap III 2022 disetujui.",
+  "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Rencana RUPO PT Adhi Karya (Persero) Tbk.",
   "jadwal": [
@@ -48589,7 +48840,16 @@ var ARTICLES = [
     "tanggal": "2026-12-11",
     "acara": "RUPO Obligasi Berkelanjutan III Tahap III 2022 digelar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T20:49:23",
+    "ringkas": "RUPO ADHI 11 Desember gagal kuorum untuk mengubah jatuh tempo dan bunga Obligasi Tahap III 2022, RUPO kedua wajib digelar dalam 14-21 hari kalender.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ADHI_E019_d2d773ec-4712-48ef-b6e6-d1d7a9f50fe1-20261215204924.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Risalah Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan III PT ADHI KARYA (Persero) Tahap III Tahun 2022"
+   }
+  ],
+  "diperbarui": "2026-12-15T20:49:23"
  },
  {
   "slug": "public-expose-mdia-rugi-bersih-melebar-ke-rp32-3-miliar-di-6m2026",
@@ -51640,8 +51900,8 @@ var ARTICLES = [
  {
   "slug": "giaa-luncurkan-rights-issue-rp6-2-triliun-dilusi-37-9",
   "category": "Aksi Korporasi",
-  "title": "GIAA Luncurkan Rights Issue Rp6,2 Triliun, [Dilusi] 37,9%",
-  "deck": "Garuda menawarkan hingga 248,7 miliar saham baru seri E seharga Rp58-Rp68 per saham, dengan Danantara membayar mayoritas haknya pakai saham GMFI, bukan kas segar.",
+  "title": "[Right Issue] GIAA Efektif OJK: Harga Rp63, Dilusi 19,51%",
+  "deck": "OJK menyatakan efektif rights issue Garuda, dengan harga final Rp63 per saham dan dilusi maksimal 19,51 persen, lebih kecil dari perkiraan awal 37,92 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T23:57:52",
@@ -51650,19 +51910,63 @@ var ARTICLES = [
   "emiten": "GIAA",
   "tags": [
    "GIAA",
-   "rights issue",
-   "Danantara",
-   "GMFI"
+   "Rights Issue",
+   "Garuda Indonesia",
+   "HMETD"
   ],
   "body": [
-   "Garuda Indonesia (GIAA) menawarkan sebanyak-banyaknya 248.705.613.200 saham baru Seri E bernilai nominal Rp25 per saham lewat penambahan modal dengan hak memesan efek terlebih dahulu ketiga (PMHMETD III). Harga pelaksanaannya dipatok dalam kisaran Rp58 sampai Rp68 per saham, sehingga total nilai penawaran bisa mencapai Rp6,22 triliun. Jumlah saham baru ini mewakili sebanyak-banyaknya 37,92 persen dari modal disetor perseroan setelah rights issue selesai. Setiap pemegang saham lama yang namanya tercatat dalam daftar pemegang saham per 23 Desember 2026 pukul 16.15 WIB mendapat hak memesan efek terlebih dahulu (HMETD), sementara rasio pastinya baru akan diumumkan setelah harga pelaksanaan final ditetapkan.",
-   "Danantara Asset Management (DAM), pemegang saham utama Garuda dengan 370.902.553.959 saham atau 91,11 persen dari modal disetor, sudah menyatakan akan melaksanakan seluruh haknya. Sebagian besar pembayarannya bukan uang tunai, melainkan penyetoran aset berupa 82.100.173.900 saham Seri B milik DAM di PT Garuda Maintenance Facility Aero Asia Tbk (GMFI), setara 65,77 persen dari modal disetor GMFI. DAM menyatakan punya dana tunai yang cukup untuk melunasi sisa haknya yang tidak dibayar lewat saham GMFI tersebut.",
-   "Dalam skenario seluruh pemegang saham berpartisipasi dengan harga pelaksanaan di batas bawah Rp58, jumlah saham Garuda yang beredar akan naik dari 407.091.703.837 menjadi 514.292.399.190 saham, dengan 107.200.695.353 di antaranya saham baru Seri E atau 20,84 persen dari total. Dari porsi Seri E itu, jatah yang jatuh ke pemegang saham publik di bawah 5 persen hanya 1,66 persen, menandakan sebagian besar saham baru memang diarahkan untuk diserap DAM. Pemegang saham yang tidak ikut melaksanakan haknya bisa terdilusi sampai 37,92 persen.",
-   "Perseroan menjadwalkan HMETD diperdagangkan pada 29 Desember 2026 sampai 7 Januari 2027, dengan pencatatan saham baru di Bursa Efek Indonesia pada 29 Desember 2026 dan tanggal terakhir pelaksanaan HMETD pada 7 Januari 2027. Rencana ini sudah disetujui dalam RUPSLB pada 6 November 2026. Dalam prospektus, Garuda menyebut risiko utama yang masih dihadapi perseroan adalah keterbatasan likuiditas, sementara investor juga dihadapkan pada risiko harga dan likuiditas saham yang dipengaruhi kondisi pasar modal Indonesia."
+   "Garuda Indonesia (GIAA) menetapkan harga pelaksanaan final rights issue pada Rp63 per saham, setelah Otoritas Jasa Keuangan (OJK) menyatakan pernyataan pendaftaran penambahan modal ini efektif pada 14 Desember 2026. Dengan harga tersebut, perseroan akan menerbitkan sebanyak-banyaknya 98.692.704.000 saham baru seri E, mewakili dilusi maksimal 19,51 persen dari modal disetor setelah rights issue, jauh lebih kecil dari perkiraan awal 37,92 persen yang diumumkan saat rencana ini pertama kali diluncurkan. Total dana yang bisa terkumpul dari aksi ini tetap sekitar Rp6,22 triliun, sama seperti target semula. Setiap pemegang 1 miliar saham lama yang tercatat pada 28 Desember 2026 pukul 16.15 WIB berhak atas 242.433.592 hak memesan efek terlebih dahulu (HMETD), di mana satu HMETD bisa dipakai membeli satu saham baru.",
+   "Danantara Asset Management (DAM), pemegang 91,11 persen saham Garuda, tetap akan melaksanakan seluruh haknya dengan membayar memakai 82.100.173.900 saham seri B PT Garuda Maintenance Facility Aero Asia Tbk (GMFI) miliknya, setara 65,77 persen modal disetor GMFI, bukan dengan uang tunai. Dewan Komisaris Garuda sudah menyetujui harga pelaksanaan Rp63 ini lewat surat tertanggal 8 Desember 2026. Di sisi lain, Badan Pengaturan BUMN yang mewakili negara dan memegang 3.746.490.444 saham seri A Dwiwarna atau 0,92 persen dari modal disetor Garuda, menyatakan lewat surat tertanggal 14 Desember 2026 bahwa pemerintah tidak akan melaksanakan haknya dalam rights issue ini, sehingga porsi kepemilikan negara di maskapai pelat merah ini akan mengecil setelah aksi korporasi ini selesai.",
+   "Rencana PMHMETD III ini sudah disetujui dalam RUPSLB pada 6 November 2026, dengan ringkasan risalah rapat sudah diumumkan sejak 9 November 2026. Saat pertama diluncurkan, Garuda menyebut kisaran harga pelaksanaan Rp58 sampai Rp68 per saham dengan dilusi maksimal diperkirakan sampai 37,92 persen. Harga dan dilusi final yang kini ditetapkan berada di ujung yang lebih ringan dari kisaran tersebut.",
+   "Garuda masih mencantumkan keterbatasan likuiditas sebagai risiko utama perseroan dalam prospektus rights issue ini, sehingga suntikan saham GMFI dari Danantara belum tentu langsung menambah kas yang bisa dipakai membayar kewajiban jangka pendek. HMETD akan diperdagangkan di Bursa Efek Indonesia mulai 30 Desember 2026 sampai 8 Januari 2027, dengan batas akhir pembayaran pesanan saham tambahan pada 12 Januari 2027 dan penjatahan pada 13 Januari 2027."
   ],
   "fotoAdegan": "Ground crew inspecting a wide-body jet engine on an airport apron at dawn, a fuel truck parked nearby",
-  "takeaway": "Rights issue ini condong netral bagi fundamental Garuda, karena menambah modal lewat suntikan aset dari Danantara, bukan menguras kas pemegang saham publik, tapi juga tidak langsung mengisi kas perusahaan dengan uang tunai segar. Yang tersentuh adalah ekuitas dan jumlah saham beredar: modal disetor yang lebih besar bisa memperbaiki rasio utang terhadap modal, tapi tambahan saham hingga 37,92 persen juga berarti laba yang sama nantinya dibagi ke lebih banyak lembar saham, sehingga laba per saham berpotensi terdilusi. Perseroan sendiri masih mengakui risiko keterbatasan likuiditas sebagai risiko utama, jadi suntikan saham GMFI ini belum tentu menambah uang kas yang bisa langsung dipakai membayar kewajiban jangka pendek. Yang perlu dipantau berikutnya adalah tanggal efektif pernyataan pendaftaran dari OJK pada 11 Desember 2026, serta penetapan harga pelaksanaan dan rasio HMETD final sebelum periode perdagangan dimulai 29 Desember 2026.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini condong netral bagi fundamental Garuda, karena dilusi yang akhirnya ditetapkan OJK jauh lebih kecil dari perkiraan awal, tapi perusahaan tetap tidak menerima uang tunai segar dari aksi ini. Yang tersentuh adalah ekuitas dan jumlah saham beredar: dengan harga pelaksanaan final Rp63 dan maksimal 98,69 miliar saham baru, saham beredar Garuda bisa bertambah sampai 19,51 persen, bukan 37,92 persen seperti estimasi kisaran harga sebelumnya, sehingga potensi tergerusnya laba per saham bagi pemegang lama yang tidak ikut rights issue ini juga mengecil. Pemerintah lewat Badan Pengaturan BUMN, pemegang 0,92 persen saham seri A Dwiwarna, sudah menyatakan tidak akan melaksanakan haknya, sehingga porsi kepemilikan negara di Garuda otomatis mengecil setelah rights issue ini rampung. Yang perlu dipantau berikutnya adalah periode pelaksanaan dan perdagangan HMETD pada 30 Desember 2026 sampai 8 Januari 2027, batas akhir pembayaran pesanan saham tambahan pada 12 Januari 2027, serta penjatahan pada 13 Januari 2027, karena dari situ baru terlihat berapa saham yang benar-benar terserap pasar.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T21:31:12",
+    "ringkas": "OJK efektifkan rights issue GIAA, harga final Rp63 per saham dengan dilusi maksimal 19,51 persen, turun dari estimasi awal 37,92 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GIAA_E019_21fcf21a-ff17-4e86-b824-3adcafba348a-20261215213114.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAM DALAM RANGKA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU III (“PMHMETD III”) PT GARUDA INDONESIA (PERSERO) TBK"
+   }
+  ],
+  "diperbarui": "2026-12-15T21:31:12",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Akhir perdagangan saham dengan HMETD di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Recording date pemegang saham berhak atas HMETD"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Distribusi HMETD"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pencatatan HMETD di BEI, mulai periode perdagangan dan pelaksanaan"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Akhir periode perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Batas akhir pembayaran pesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Penjatahan pesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Tanggal pengembalian uang pemesanan"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "bpdp-dorong-pasar-sawit-dan-umkm-di-pameran-ifbc-2026",
@@ -52841,8 +53145,8 @@ var ARTICLES = [
  {
   "slug": "heli-rencanakan-akuisisi-60-saham-pear-rp14-4-miliar",
   "category": "Aksi Korporasi",
-  "title": "HELI Rencanakan [Akuisisi] 60% Saham PEAR Rp14,4 Miliar",
-  "deck": "HELI akan membeli 60 persen saham PT Putra Elang Angkasaraya senilai Rp14,4 miliar dari PT Multi Angkasa Indonesia, menunggu persetujuan RUPSLB 17 Desember 2026.",
+  "title": "RUPSLB HELI 17 Desember: [Akuisisi] PEAR Rp14,4 M Dinilai Wajar",
+  "deck": "Dokumen tambahan yang direvisi atas permintaan OJK dan BEI menyebut nilai wajar 60 persen saham PEAR Rp15,47 miliar, di atas harga beli Rp14,4 miliar, menjelang RUPSLB HELI 17 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T16:28:20",
@@ -52851,19 +53155,39 @@ var ARTICLES = [
   "emiten": "HELI",
   "tags": [
    "HELI",
-   "akuisisi",
-   "transaksi material",
-   "RUPSLB"
+   "Akuisisi",
+   "RUPSLB",
+   "PEAR"
   ],
   "body": [
-   "PT Jaya Trishindo Tbk (HELI) menandatangani Perjanjian Pokok pada 3 November 2026 untuk membeli 12.960 saham PT Putra Elang Angkasaraya (PEAR) milik PT Multi Angkasa Indonesia (MAI). Saham yang dialihkan itu bernilai nominal Rp500.000 per lembar dan mewakili 60 persen dari modal ditempatkan dan disetor PEAR, dengan harga pembelian seluruhnya Rp14,4 miliar. Karena pendapatan PEAR setara 64,49 persen dari pendapatan HELI, jauh di atas ambang 50 persen, transaksi ini wajib mendapat persetujuan pemegang saham dalam RUPSLB yang dijadwalkan 17 Desember 2026.",
-   "PEAR adalah perusahaan perawatan dan perbaikan pesawat udara serta pemasok suku cadang yang beroperasi sejak 1995 di Tangerang Selatan, dengan Komisaris Teguh Handoko dan Direktur Mohammad Amin Usman. HELI menjalankan usaha angkutan udara niaga tidak berjadwal dan penyewaan helikopter lewat entitas anaknya, PT Komala Indonesia, yang selama ini bergantung pada jasa perawatan dan pasokan suku cadang pesawat. Manajemen HELI menyebut akuisisi ini sebagai langkah untuk memperkuat rantai perawatan armada sekaligus membuka sumber pendapatan baru dari jasa perawatan dan suku cadang ke pihak ketiga.",
-   "Setelah transaksi rampung, PEAR menjadi entitas anak HELI dengan kepemilikan 60 persen dan laporan keuangannya dikonsolidasikan, sementara 40 persen sisanya tercatat sebagai kepentingan nonpengendali. Berdasarkan hitungan proforma yang juga memperhitungkan penambahan modal baru tanpa hak memesan efek terlebih dahulu, total aset konsolidasi HELI diproyeksikan naik dari Rp191,29 miliar menjadi Rp229,84 miliar, dan total ekuitas naik dari Rp91,73 miliar menjadi Rp117,96 miliar, termasuk kepentingan nonpengendali atas PEAR sebesar Rp9,85 miliar. Dana pembayaran Rp14,4 miliar ke MAI berasal dari hasil penerbitan saham baru tersebut, bukan dari kas operasional atau utang baru.",
-   "KJPP Syarif, Endang & Rekan selaku penilai independen menyatakan harga transaksi wajar dan memproyeksikan akuisisi ini akan meningkatkan laba bersih serta rasio likuiditas HELI, sekaligus menurunkan rasio utang terhadap ekuitas dan terhadap aset ke depan. Namun laporan keuangan PEAR per Juni 2026 menunjukkan laba bersihnya hanya Rp193,7 juta untuk semester pertama tahun ini, turun tajam dari Rp4,05 miliar pada periode yang sama tahun lalu."
+   "PT Jaya Trishindo Tbk (HELI) menerbitkan keterbukaan informasi tambahan pada 15 Desember 2026 yang merevisi laporan penilaian dan pendapat kewajaran sebelumnya menyusul penelaahan Otoritas Jasa Keuangan dan Bursa Efek Indonesia. KJPP Syarif, Endang & Rekan menyimpulkan nilai wajar 60 persen saham PT Putra Elang Angkasaraya (PEAR) sebesar Rp15,468 miliar, lebih tinggi dari harga beli yang disepakati HELI sebesar Rp14,4 miliar, dan menyatakan harga transaksi itu wajar. Revisi ini juga menambah rincian soal pasar perawatan pesawat, cakupan izin dan kapasitas sembilan fasilitas bengkel PEAR. Dokumen ini juga menegaskan tanggal transaksi dijadwalkan rampung 30 Desember 2026, sementara RUPSLB yang akan memutuskan persetujuannya digelar 17 Desember 2026.",
+   "Rencana dasarnya tidak berubah: HELI menandatangani Perjanjian Pokok pada 3 November 2026 untuk membeli 12.960 saham atau 60 persen PEAR milik PT Multi Angkasa Indonesia (MAI) senilai total Rp14,4 miliar. PEAR adalah perusahaan perawatan, perbaikan, dan pemasok suku cadang pesawat yang beroperasi sejak 1995 di Tangerang Selatan, dipimpin Komisaris Teguh Handoko dan Direktur Mohammad Amin Usman. Bisnis angkutan udara dan penyewaan helikopter HELI lewat entitas anaknya, PT Komala Indonesia, selama ini bergantung pada jasa perawatan dan suku cadang dari PEAR, sehingga akuisisi ini wajib mendapat persetujuan RUPS karena pendapatan PEAR setara 64,49 persen pendapatan HELI.",
+   "Keterbukaan informasi ini juga memuat rincian baru kondisi keuangan PEAR yang memperkuat sinyal kewaspadaan yang sudah terlihat sebelumnya. Ekuitas PEAR turun 18,05 persen menjadi Rp24,63 miliar per Juni 2026 dari Rp30,05 miliar akhir 2025, setelah perusahaan menarik utang bank baru Rp5,3 miliar dan menyisakan utang dividen Rp5 miliar yang belum dibayar. Akibatnya, rasio utang terhadap ekuitas PEAR melonjak dari 22,26 persen menjadi 50,06 persen, sementara kemampuannya membayar utang jangka pendek, yang diukur lewat rasio lancar, turun dari 588 persen menjadi 316,57 persen. Laba bersih PEAR pada semester pertama 2026 juga hanya Rp193,7 juta, anjlok dari Rp4,05 miliar pada periode yang sama tahun lalu.",
+   "Dalam RUPSLB yang sama, pemegang saham independen HELI juga diminta menyetujui penerbitan saham baru tanpa hak memesan efek terlebih dahulu sebanyak-banyaknya 83.286.238 saham, yang menjadi sumber dana pembayaran Rp14,4 miliar ke MAI, bukan dari kas operasional atau utang baru. Agenda akuisisi dan agenda penerbitan saham baru itu diputuskan secara terpisah. Berdasarkan hitungan proforma, total aset konsolidasi HELI diproyeksikan naik menjadi Rp229,84 miliar dan total ekuitas menjadi Rp117,96 miliar, termasuk kepentingan nonpengendali atas PEAR sebesar Rp9,85 miliar. Akta Pengambilalihan saham baru bisa ditandatangani paling lambat tiga hari kerja setelah seluruh syarat dalam Perjanjian Pokok terpenuhi."
   ],
   "fotoAdegan": "Technicians inspecting a small aircraft engine inside an open hangar, tools and spare parts laid out on a workbench, daylight streaming in",
-  "takeaway": "Laporan ini netral bagi HELI: ekspansi ke bisnis perawatan pesawat lewat dana nonutang punya alasan bisnis yang jelas, tetapi laba bersih PEAR yang anjlok hampir 95 persen pada semester pertama 2026 adalah sinyal kewaspadaan yang tidak boleh diabaikan begitu saja. Pos yang tersentuh adalah ekuitas, yang naik di atas kertas karena konsolidasi aset PEAR tapi sebagian porsinya jadi milik pemegang saham minoritas PEAR, bukan milik pemegang saham HELI; jumlah saham beredar HELI juga akan bertambah banyak dari penerbitan saham baru yang mendanai akuisisi ini, sehingga laba per saham bisa terdilusi meski laba konsolidasi naik di atas kertas. Arus kas HELI tidak langsung terbebani karena pembayaran Rp14,4 miliar diambil dari dana setoran modal baru, bukan dari kas operasional. Yang perlu dipantau adalah hasil RUPSLB 17 Desember 2026, karena persetujuan pemegang saham independen untuk transaksi ini dan untuk penerbitan saham barunya diputuskan dalam agenda yang terpisah, serta penandatanganan Akta Pengambilalihan yang baru bisa dilakukan paling lambat tiga hari kerja setelah seluruh syarat dalam Perjanjian Pokok terpenuhi.",
-  "sentimen": "netral"
+  "takeaway": "Laporan tambahan ini netral bagi HELI: penilaian independen yang menyebut harga beli Rp14,4 miliar lebih rendah dari nilai wajar Rp15,47 miliar adalah kabar baik soal harga, tetapi rincian baru keuangan PEAR menunjukkan bebannya makin berat sehingga tidak mengubah gambaran besarnya. Pos yang tersentuh adalah ekuitas dan rasio utang PEAR: ekuitasnya turun 18,05 persen menjadi Rp24,63 miliar per Juni 2026 karena perusahaan menarik utang bank baru Rp5,3 miliar dan menyisakan utang dividen Rp5 miliar yang belum dibayar, membuat rasio utang terhadap ekuitas, yaitu ukuran seberapa besar utang dibanding modal sendiri perusahaan, melonjak dari 22,26 persen menjadi 50,06 persen. Di sisi HELI, jumlah saham beredar akan bertambah banyak lewat penerbitan saham baru sebanyak-banyaknya 83.286.238 lembar untuk mendanai akuisisi ini, yang bisa membuat laba per saham pemegang saham lama terdilusi meski laba konsolidasi naik di atas kertas. Yang perlu dipantau berikutnya adalah hasil RUPSLB 17 Desember 2026, yang memutuskan persetujuan akuisisi dan persetujuan penerbitan saham baru dalam agenda terpisah, serta penyelesaian transaksi yang dijadwalkan 30 Desember 2026.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T18:57:14",
+    "ringkas": "KJPP menilai 60% saham PEAR wajar Rp15,47 miliar, di atas harga beli HELI Rp14,4 miliar, menjelang RUPSLB 17 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HELI_E0X2_d0f3c61e-89e5-4d88-8ad0-63b3ce23f481-20261215185715.pdf",
+    "judulIdx": "Aksi Korporasi - Rencana Transaksi Material Dengan Persetujuan RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-15T18:57:14",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "RUPSLB persetujuan akuisisi PEAR dan penerbitan saham baru"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal penyelesaian transaksi akuisisi PEAR"
+   }
+  ],
+  "peristiwa": "transaksi"
  },
  {
   "slug": "cash-koreksi-lk-2023-ketiga-kali-liabilitas-melonjak-83",

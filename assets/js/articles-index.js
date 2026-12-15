@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
+  "deck": "Materi public expose MDRN untuk acara 28 Desember 2026 memuat penjualan sembilan bulan 2026 turun 20,9% jadi Rp22,4 miliar serta kerja sama strategis dengan Genertec China.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MDRN",
+   "Modern Internasional",
+   "Genertec",
+   "Public Expose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDRN_E003_4aa26a0e-f64b-458f-8095-6b3e571524b1-20261215214353.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
+  "category": "Aksi Korporasi",
+  "title": "AWAN Public Expose 21 Desember: [Cloud] Topang Laba Rp2,2 M",
+  "deck": "Materi public expose AWAN menunjukkan laba bersih kembali positif Rp2,2 miliar pada sembilan bulan 2026, ditopang bisnis cloud Eranyacloud yang tumbuh dan mulai untung.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AWAN",
+   "Eranyacloud",
+   "Public Expose",
+   "Data Center"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AWAN_E003_645caf89-0f86-4108-a0e6-dedd09e6e28e-20261215212746.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
+  "category": "Aksi Korporasi",
+  "title": "TUGU Alihkan Portofolio UUS ke Jasindo Syariah, [Tuntas] 31 Des 2026",
+  "deck": "OJK menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah TUGU ke PT Asuransi Jasindo Syariah, proses rampung paling lambat 31 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TUGU",
+   "asuransi syariah",
+   "pengalihan portofolio",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TUGU_E019_d2e549d7-7854-4520-a110-91723c3ba5fb-20261215212556.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
   "category": "Energi",
   "title": "Harga Acuan Batu Bara [Tembus] US$136,48 per Ton, Tertinggi 3 Tahun",
@@ -119,6 +167,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "bnbr-private-placement-26-3-miliar-saham-rupslb-22-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "BNBR Private Placement [26,3 Miliar Saham]: RUPSLB 22 Jan 2027",
+  "deck": "BNBR berencana private placement maksimal 26,33 miliar saham, dilusi 9,09%, untuk mendanai proyek listrik dari sampah di Surabaya. RUPSLB digelar 22 Januari 2027.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNBR",
+   "Private Placement",
+   "PMTHMETD",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BNBR_E0X1_c39ce7c0-dcdd-4639-a84c-72e0555c6beb-20261215191415.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lelang-aset-wsbp-29-set-cetakan-terjual-rp794-8-juta",
+  "category": "Aksi Korporasi",
+  "title": "Lelang Aset WSBP: 29 Set Cetakan [Terjual] Rp794,8 Juta",
+  "deck": "WSBP melepas 29 set cetakan beton non-produktif di Plant Cibitung lewat lelang KPKNL Bekasi, laku Rp794,8 juta, jauh di atas harga limit Rp344,8 juta.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSBP",
+   "lelang aset",
+   "Waskita Beton Precast",
+   "aset non-produktif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_ded1456c-8c7e-4815-bf6b-fb3cf4ee1ab1-20261215190402.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "msti-komisaris-lepas-99-juta-saham-ke-dua-direktur-kendali-tetap",
+  "category": "Aksi Korporasi",
+  "title": "MSTI: Komisaris [Lepas] 99 Juta Saham ke Dua Direktur, Kendali Tetap",
+  "deck": "Komisaris Jupri Wijaya melepas 99 juta saham MSTI ke dua direktur di harga Rp1.075 per saham, kepemilikan gabungan kelompok pengendali tetap 84,98 persen.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MSTI",
+   "Kepemilikan Saham",
+   "Pemegang Saham Pengendali",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MSTI_E019_ec0a3d38-d2b5-4691-94bc-ca321d2c8e9e-20261215181105.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
   "category": "Bisnis",
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
@@ -133,6 +229,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/empat-perusahaan-bantah-dugaan-pelanggaran-dalam-perkara-distribusi-benang-bedah-covidien",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kontrak-baru-ptpp-rp4-19-triliun-jargas-520-745-rumah-tangga",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak Baru PTPP Rp4,19 Triliun: [Jargas] 520.745 Rumah Tangga",
+  "deck": "PTPP menangkan kontrak jaringan gas rumah tangga dari Ditjen Migas ESDM senilai Rp4,19 triliun, melayani 520.745 sambungan di empat kabupaten.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPP",
+   "kontrak baru",
+   "jaringan gas bumi",
+   "konstruksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_3fd220c7-e5b5-4788-b071-5512974373e9-20261215175555.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
@@ -1114,15 +1226,15 @@ var ARTICLES = [
  {
   "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
   "category": "Aksi Korporasi",
-  "title": "Obligasi MDKA Jatuh Tempo 15 Desember: [Pelunasan] Rp1,29 Triliun",
-  "deck": "Obligasi Berkelanjutan IV Merdeka Copper Gold Tahap IV Seri B senilai Rp1,29 triliun jatuh tempo dan dilunasi penuh 15 Desember 2026, lalu berhenti diperdagangkan di BEI.",
+  "title": "Obligasi MDKA04BCN4 Lunas: [Pelunasan] Rp1,32 Triliun ke Pemegang",
+  "deck": "MDKA melunasi pokok Rp1,29 triliun dan bunga Rp30,69 miliar Obligasi MDKA04BCN4, total Rp1,32 triliun, dibayarkan ke pemegang obligasi lewat KSEI pada 15 Desember 2026.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MDKA",
-   "Obligasi",
-   "Jatuh Tempo",
-   "Merdeka Copper Gold"
+   "obligasi",
+   "pelunasan obligasi",
+   "KSEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
   "sourceLabel": "IDX"
@@ -6400,117 +6512,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ELSA_E001_37c310a8-d2b7-4b5b-84b5-48fd5256213b-20261207183226.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "perubahan-dana-ipo-mdla-alihkan-rp23-98-miliar-ke-aam",
-  "category": "Aksi Korporasi",
-  "title": "Perubahan Dana IPO MDLA: [Alihkan] Rp23,98 Miliar ke AAM",
-  "deck": "Direksi Medela Potentia mengalihkan Rp23,98 miliar dana IPO dari setoran modal GoApotik menjadi tambahan modal kerja untuk anak usaha distributor farmasi, Anugrah Argon Medica.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDLA",
-   "Medela Potentia",
-   "penggunaan dana IPO",
-   "GoApotik"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_MDLA_E019_e9f783e4-dc25-42a2-8732-3f79a5d841fb-20261207174424.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rups-bfin-27-november-susunan-direksi-komisaris-baru-ditetapkan",
-  "category": "Aksi Korporasi",
-  "title": "RUPS BFIN 27 November: [Susunan] Direksi-Komisaris Baru Ditetapkan",
-  "deck": "BFI Finance Indonesia menetapkan susunan baru Direksi, Komisaris, dan Dewan Pengawas Syariah menyusul RUPS 27 November 2026, dengan Sutadi sebagai Presiden Direktur dan Francis Lay Sioe Ho sebagai Presiden Komisaris.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BFIN",
-   "BFI Finance",
-   "Direksi",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BFIN_E019_4062e58a-924c-4726-9be6-a792a06c709c-20261207172949.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgns-jawab-bursa-soal-volatilitas-tak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "DGNS Jawab Bursa soal Volatilitas: [Tak Ada] Info Material Baru",
-  "deck": "Diagnos Laboratorium Utama (DGNS) menegaskan tak ada fakta material yang belum diungkap di balik volatilitas sahamnya, selain laporan kepemilikan yang sudah terbit 4 Desember.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGNS",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DGNS_E023A_06d7918c-b58b-405c-8294-2a8b5bde2dae-20261207172401.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pamg-jawab-bursa-rugi-rp2-56-miliar-utang-afiliasi-rp43-52-m",
-  "category": "Aksi Korporasi",
-  "title": "PAMG Jawab Bursa: [Rugi] Rp2,56 Miliar, Utang Afiliasi Rp43,52 M",
-  "deck": "PAMG menjelaskan ke Bursa Efek Indonesia soal rugi Rp2,56 miliar, pendapatan turun 10,78%, dan utang ke pemegang saham mayoritas yang naik jadi Rp43,52 miliar.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PAMG",
-   "Bima Sakti Pertiwi",
-   "Mal Pekanbaru",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PAMG_E023A_4c37a6b7-26a8-4fb6-b420-5de90c0a3506-20261207171514.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "doid-produksi-tambang-tabang-pulih-ke-87-usai-force-majeure-bayan",
-  "category": "Aksi Korporasi",
-  "title": "DOID: Produksi Tambang Tabang [Pulih] ke 87% Usai Force Majeure Bayan",
-  "deck": "Produksi di site Tabang milik Bayan Group pulih ke sekitar 87% dari level November 2025, setelah force majeure sempat menghentikan operasi BUMA pada kuartal III 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "BUMA",
-   "pertambangan batu bara",
-   "produksi tambang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_DOID_E019_5dadd6e2-02e7-42d6-95ee-b42fbb925453-20261207171056.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pkpu-cahaya-sampurna-adhi-sidang-kelengkapan-pihak-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "PKPU Cahaya Sampurna ADHI: [Sidang] Kelengkapan Pihak 9 Desember",
-  "deck": "ADHI menjawab permintaan penjelasan BEI soal PKPU dari CV Cahaya Sampurna, mengaku belum terima panggilan resmi pengadilan meski sidang digelar 9 Desember.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "PKPU",
-   "Adhi Karya",
-   "gugatan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ADHI_E023A_45fb5973-759a-46ce-9d93-7d35ecabc4bf-20261207170948.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-mata-uang-lokal-ri-tembus-us-55-72-miliar-naik-116",
-  "category": "Moneter",
-  "title": "[Transaksi] Mata Uang Lokal RI Tembus US$55,72 Miliar, Naik 116%",
-  "deck": "Bank Indonesia melaporkan transaksi mata uang lokal dengan tujuh negara mitra dagang naik lebih dari dua kali lipat hingga Oktober 2026, seiring perluasan QRIS lintas negara.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/konpers-bank.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "Kerja Sama Internasional",
-   "QRIS Antarnegara",
-   "Transaksi Mata Uang Lokal"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826626.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

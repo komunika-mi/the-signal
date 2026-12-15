@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",
+  "category": "Aksi Korporasi",
+  "title": "DKFT Jelaskan ke Bursa: Data Pengendali dan SID [Dikoreksi]",
+  "deck": "Central Omega Resources menjawab permintaan penjelasan Bursa soal kesalahan pencatatan kategori pemegang saham pengendali dan jumlah pemegang SID di laporan bulanan September-November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T00:34:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DKFT_E023A_bdbe05aa-4605-4b26-b004-f8023054e6a8-20261216003448.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DKFT",
+  "tags": [
+   "DKFT",
+   "Central Omega Resources",
+   "LBRPE",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Central Omega Resources Tbk (DKFT) menjawab surat permintaan penjelasan Bursa Efek Indonesia No. S-15418/BEI.PP1/12-2026 tanggal 11 Desember 2026 melalui surat No. 467/COR/XII/26 tanggal 15 Desember 2026 yang ditandatangani Corporate Secretary Yohanes Supriady. Bursa mempertanyakan perbedaan pencatatan kategori pemegang saham pengendali di Laporan Bulanan Registrasi Pemegang Efek (LBRPE). Pada periode September 2026, kategori pengendali tercatat 3.739.071.322 saham, gabungan kepemilikan PT Jinsheng Mining dan Kiki Hamidjaja sebesar 142.400.044 saham. Pada LBRPE Oktober dan November 2026, kategori pengendali hanya mencantumkan 3.708.576.978 saham milik PT Jinsheng Mining, sementara Kiki Hamidjaja dipindahkan ke bagian Direksi dan Komisaris. Perseroan menjelaskan perbedaan itu akibat kekeliruan pengelompokan data seorang pemegang saham pengendali yang juga menjabat direksi, dan menegaskan Kiki Hamidjaja tetap masuk kelompok pengendali sesuai Peraturan BEI Nomor I-A sehingga jumlah saham free float yang sudah dilaporkan tidak berubah.",
+   "Bursa juga mempertanyakan persentase kepemilikan Kiki Hamidjaja yang tercantum 3% di LBRPE September dan Oktober 2026, padahal data KSEI per akhir September dan Oktober 2026 menunjukkan kepemilikannya 142.400.044 saham atau 2,53% dari total saham tercatat. Perseroan mengakui angka 3% tersebut adalah pembulatan dari 2,53% yang sebenarnya, dan koreksinya sudah disampaikan dalam LBRPE November 2026 yang diserahkan pada 7 Desember 2026.",
+   "Poin ketiga menyangkut jumlah pemegang saham nasabah pemilik Single Investor Identification (SID), yakni identitas tunggal investor di KSEI. LBRPE September dan Oktober 2026 masing-masing mencatat 12.834 dan 12.685 pemegang SID, padahal lampiran dari Biro Administrasi Efek PT Sinartama Gunita mencatat 15.076 dan 14.213 pemegang dengan kepemilikan di bawah 5%. Perseroan menjelaskan kekeliruan itu terjadi karena salah mengutip data SID, dan angka yang benar menurut Biro Administrasi Efek adalah 15.077 pemegang untuk September 2026, 14.214 untuk Oktober 2026, dan 11.928 untuk November 2026, sebagaimana sudah disesuaikan dalam LBRPE November 2026 yang disampaikan 7 Desember 2026."
+  ],
+  "fotoAdegan": "Wide shot of a glass-walled stock exchange building facade in Jakarta, blurred pedestrians crossing below, midday light",
+  "takeaway": "Penjelasan ini netral bagi investor karena isinya pembetulan cara mencatat data, bukan perubahan kepemilikan sungguhan, dan perseroan menegaskan jumlah saham publik yang beredar bebas (free float) tidak berubah sama sekali akibat koreksi ini. Yang tersentuh adalah data kategori pemegang saham pengendali dan jumlah pemegang SID, dua angka yang dipakai pasar untuk menghitung porsi saham publik beredar serta menilai sebaran kepemilikan saham, sehingga kesalahan pencatatannya bisa membuat gambaran soal struktur pemegang saham DKFT keliru dibaca selama beberapa bulan. Yang perlu dipantau berikutnya adalah apakah Bursa menerima koreksi yang sudah disampaikan DKFT lewat LBRPE 7 Desember 2026 ini sebagai penyelesaian, sebab surat permintaan penjelasan resmi semacam ini biasanya jadi awal pengawasan lanjutan kalau jawabannya dianggap belum tuntas.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "perubahan-penggunaan-dana-buva-rp32-m-batalkan-jual-beli-tanah-blv",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Penggunaan Dana BUVA: [Rp32 M] Batalkan Jual Beli Tanah BLV",
+  "deck": "BUVA mengalihkan Rp32 miliar dana rights issue II untuk bayar kompensasi pembatalan jual beli tanah BLV ke PT SAS, Rp118 miliar sisanya tetap untuk pembangunan Bintan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T23:13:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E019_183688b3-cc75-426b-9dab-e682b784a7ba-20261215231333.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUVA",
+  "tags": [
+   "BUVA",
+   "rights issue",
+   "penggunaan dana",
+   "Bintan"
+  ],
+  "body": [
+   "PT Bukit Uluwatu Villa Tbk (BUVA) mengubah sebagian rencana penggunaan dana hasil Penawaran Umum Terbatas II (rights issue II). Berdasarkan keputusan sirkuler direksi tertanggal 11 Desember 2026, dana sebesar Rp150 miliar yang sebelumnya seluruhnya dialokasikan untuk anak usaha PT Bukit Lagoi Villa (BLV) guna membangun infrastruktur kawasan wisata terpadu di Lagoi, Bintan, kini dipecah menjadi dua pos. Sebanyak Rp118 miliar tetap dipakai untuk pembangunan tersebut, sedangkan Rp32 miliar dialihkan untuk membayar biaya kompensasi atas pembatalan 12 akta pengikatan jual beli (PJB) tanah antara BLV dengan PT SAS Gramarindo Sentosa.",
+   "Akta-akta PJB itu berasal dari transaksi lama. Pada 10 Januari 2014, BLV selaku penjual menandatangani enam akta PJB dengan PT SAS selaku pembeli atas sejumlah bidang tanah milik BLV di Sebong Lagoi, Bintan, salah satunya bidang seluas 3.026 meter persegi yang tercatat dalam Sertipikat Hak Guna Bangunan No. 364/Sebong Lagoi. BUVA kini berencana membatalkan transaksi jual beli tanah tersebut karena lahan itu justru dibutuhkan BLV untuk proyek pengembangan kawasan wisata terpadu Lagoi, sehingga perusahaan harus membayar kompensasi kepada PT SAS agar ikatan jual beli itu berakhir.",
+   "Dana Rp150 miliar untuk BLV ini merupakan satu dari lima pos penggunaan dana rights issue II senilai total Rp1,54 triliun, yang pencatatan sahamnya rampung pada 6 November 2026. Pos lain mencakup penyertaan modal Rp426,339 miliar ke PT Bukit Bali Permai untuk akuisisi dan pengembangan PT Royal Uluwatu Residence, pelunasan dipercepat utang ke Bank Mandiri senilai Rp417,8 miliar, renovasi menyeluruh Hotel Alila Ubud senilai Rp150 miliar, serta penyertaan modal Rp390,34 miliar ke PT Bukit Permai Properti untuk proyek Uluwatu Estate. Seluruh penyertaan modal ke anak usaha, termasuk ke BLV, ditargetkan rampung paling lambat triwulan IV 2026."
+  ],
+  "fotoAdegan": "Excavator clearing a forested coastal plot of land near a tropical bay for future resort construction, workers nearby",
+  "takeaway": "Perubahan ini saya nilai netral bagi fundamental BUVA, karena nilainya kecil, Rp32 miliar hanya sekitar 2 persen dari total dana rights issue Rp1,54 triliun, dan dananya memang sudah ada di kas perusahaan sejak pencatatan saham rampung awal November, jadi bukan beban baru dari luar. Yang tersentuh adalah kualitas arus kas investasi perusahaan: dana yang tadinya direncanakan untuk belanja modal, yaitu membangun infrastruktur yang menambah aset tetap perusahaan, sebagian kini dipakai untuk membayar kompensasi pembatalan kontrak lama, yang sifatnya menyelesaikan kewajiban masa lalu dan tidak langsung menambah aset baru. Yang perlu dipantau selanjutnya adalah apakah pembatalan 12 akta PJB dengan PT SAS benar-benar tuntas dan penyertaan modal ke BLV terealisasi sesuai target, yaitu paling lambat triwulan IV 2026, sebelum pembangunan kawasan wisata Lagoi, Bintan bisa berjalan sesuai rencana.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya KETERBUKAAN INFORMASI KEPADA PARA PEMEGANG SAHAM PT BUKIT ULUWATU VILLA TBK DALAM RANGKA RENCANA PERUBAHAN PENGGUNAAN DANA PENAWARAN UMUM TERBATAS II UNTUK MEMENU"
+ },
+ {
   "slug": "pemerintah-longgarkan-syarat-kredit-industri-padat-karya",
   "category": "Perbankan",
   "title": "Pemerintah [Longgarkan] Syarat Kredit Industri Padat Karya",
@@ -59,6 +113,71 @@ var ARTICLES = [
   "imageV": "mxowmnvr"
  },
  {
+  "slug": "rupslb-kblv-11-desember-rusbianto-wijaya-presiden-direktur-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KBLV 11 Desember: Rusbianto Wijaya [Presiden Direktur] Baru",
+  "deck": "RUPSLB First Media menetapkan Rusbianto Wijaya sebagai Presiden Direktur baru, sementara Harianda Noerlan pindah ke kursi komisaris menggantikan Ganesh Grover yang mundur.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T23:03:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_KBLV_E036_03cde51d-ca4f-4369-82cc-c669375dbf1e-20261215230401.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KBLV",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "Perubahan Direksi",
+   "RUPSLB"
+  ],
+  "body": [
+   "First Media Tbk (KBLV) mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) tanggal 11 Desember 2026 yang mengubah susunan direksi dan komisaris perusahaan. Rusbianto Wijaya diangkat sebagai Presiden Direktur baru, menggantikan Harianda Noerlan yang sebelumnya menjabat posisi tersebut. Harianda Noerlan sendiri tidak meninggalkan perusahaan, melainkan dipindahkan menjadi anggota Dewan Komisaris, mengisi kursi yang ditinggalkan Ganesh Chander Grover yang sebelumnya menjabat Presiden Komisaris. Masa jabatan keduanya berlaku sejak 11 Desember 2026 sampai 29 Juni 2029.",
+   "Selain dua perubahan itu, RUPSLB juga mengukuhkan kembali dua pengurus lama di posisi yang sama. Johannes Tong diangkat kembali sebagai Direktur untuk periode 29 Mei 2026 sampai 29 Juni 2029, jabatan keempatnya di posisi tersebut. Widjaya Hambali, komisaris independen, juga diangkat kembali sebagai Komisaris untuk periode yang sama, jabatan ketiganya.",
+   "First Media menjelaskan bahwa laporan ini disampaikan melalui form E036 untuk memastikan nama-nama pengurus baru tercatat di sistem pelaporan elektronik bursa, dan merupakan bagian tak terpisahkan dari laporan hasil RUPSLB yang sebelumnya sudah disampaikan lewat form E019."
+  ],
+  "fotoAdegan": "Technician checking fiber optic cable trays and networking racks inside a telecommunications data center, indoor lighting",
+  "takeaway": "Laporan ini netral bagi fundamental First Media, karena hanya melengkapi proses suksesi yang sudah diketahui pasar sejak pengunduran diri Harianda Noerlan dan Ganesh Grover awal Desember lalu, tanpa membawa dampak keuangan baru. Fakta bahwa Harianda Noerlan tidak benar-benar keluar dari perusahaan, melainkan pindah dari kursi Presiden Direktur ke kursi komisaris, justru sedikit meredakan kekhawatiran tata kelola yang sempat muncul dari rentetan pengunduran diri sebelumnya. Pergantian direksi dan komisaris semacam ini tidak langsung mengubah ekuitas, arus kas, atau laba per saham perusahaan, tapi tetap diperhatikan pelaku pasar karena merekalah yang akan mengambil keputusan strategis dan bisnis perusahaan ke depan. Yang perlu dipantau berikutnya adalah arah strategi First Media di bawah kepemimpinan baru ini, dengan masa jabatan seluruh pengurus yang baru ditetapkan berlaku sampai 29 Juni 2029.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "RUPSLB menetapkan susunan direksi dan komisaris baru"
+   },
+   {
+    "tanggal": "2029-06-29",
+    "acara": "Akhir masa jabatan direksi dan komisaris yang baru diangkat"
+   }
+  ]
+ },
+ {
+  "slug": "klarifikasi-rans-kerja-sama-kementerian-bumn-capai-rp45-m",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi RANS: [Kerja Sama] Kementerian-BUMN Capai Rp45 M",
+  "deck": "RANS merinci nilai kerja sama dengan KKP, Kemendikbud, dan anak usaha Telkom senilai total sekitar Rp45 miliar, serta menegaskan Raffi Ahmad sudah tidak menjabat di perseroan sejak Maret 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T22:44:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RANS_E019_1a81ee66-b438-47e1-89b0-e79ff03ade2e-20261215224447.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RANS",
+  "tags": [
+   "RANS",
+   "Raffi Ahmad",
+   "Keterbukaan Informasi",
+   "Konflik Kepentingan"
+  ],
+  "body": [
+   "PT Rans Entertainmen Indonesia Tbk (RANS) menerbitkan klarifikasi resmi pada 15 Desember 2026 untuk menjawab pemberitaan media dan permintaan penjelasan dari otoritas bursa, menyusul konferensi pers yang digelar perseroan pada 13 Desember 2026. Dalam klarifikasi itu, RANS menegaskan bahwa Raffi Ahmad, pendiri sekaligus mantan Komisaris Utama, sudah tidak lagi menjabat sebagai pengurus perseroan sejak Maret 2026. Ketika RANS melaksanakan penawaran umum perdana pada Juli 2026, posisi Raffi Ahmad adalah pemegang saham mayoritas dengan kepemilikan 62,93 persen, tanpa jabatan di jajaran direksi maupun komisaris.",
+   "Perseroan juga membantah adanya hubungan keluarga antara Direktur Utama RANS, Nagita Slavina, dengan Chief Operating Officer Danantara, Donny Oskaria. RANS menegaskan keduanya tidak memiliki hubungan darah maupun hubungan karena perkawinan.",
+   "Terkait tudingan proyek pemerintah yang dikaitkan dengan posisi politik Raffi Ahmad, RANS merinci bahwa kerja sama dengan Kementerian Kelautan dan Perikanan sepanjang 2025-2026 bernilai Rp10,8 miliar termasuk PPN, terbagi dalam tiga lokasi: Kabupaten Rote Ndao untuk program swasembada garam nasional senilai Rp3,6 miliar, Kabupaten Karawang untuk modelling budidaya ikan nila salin senilai Rp3,6 miliar, dan Kabupaten Natuna untuk publikasi program kampung nelayan senilai Rp3,6 miliar, melibatkan 25 kru produksi dan talent RANS. Adapun kerja sama promosi museum dan cagar budaya dengan Kementerian Kebudayaan senilai Rp3,9 miliar untuk tiga kota, yaitu Jakarta, Pacitan, dan Yogyakarta, menurut RANS merupakan kelanjutan kontrak yang berjalan sebelum Raffi Ahmad dilantik sebagai Utusan Khusus Presiden, bukan proyek baru. Selama program ini berjalan, jumlah pengunjung museum naik 131 persen dari 1,82 juta menjadi 4,21 juta orang, dan pendapatan museum naik 142 persen dari Rp26 miliar menjadi Rp63 miliar.",
+   "RANS juga mengungkap kerja sama dengan PT Metra Digital Media, anak usaha Telkom, yang sudah berjalan sejak 2019 dan tercatat senilai Rp30,3 miliar hingga September 2026. Kerja sama ini antara lain menghasilkan lima perhelatan RANS Carnival sepanjang 2026 di Subang, Purwokerto, Pekanbaru, Ambon, dan Lombok, dengan total pengunjung lebih dari 283.000 orang serta jutaan tayangan video di setiap kota."
+  ],
+  "fotoAdegan": "Workers raking harvested white sea salt in shallow coastal evaporation ponds under bright midday sun",
+  "takeaway": "Klarifikasi ini netral bagi fundamental RANS karena tidak membawa dampak keuangan baru, hanya memperjelas angka kerja sama yang memang sudah berjalan sebelumnya. Yang tersentuh di sini bukan laporan keuangan, melainkan persepsi tata kelola: nilai kerja sama dengan kementerian dan anak usaha BUMN yang terungkap, sekitar Rp45 miliar gabungan, menegaskan RANS memang punya pendapatan nyata dari kerja sama institusi publik, bukan sekadar proyek karena kedekatan politik Raffi Ahmad. Pelaku pasar memperhatikan isu semacam ini karena tudingan benturan kepentingan bisa memicu pemeriksaan lebih lanjut dari regulator atau mitra bisnis, meski di sini perusahaan menegaskan kontraknya mendahului jabatan publik Raffi Ahmad sebagai Utusan Khusus Presiden. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia menerima penjelasan ini sebagai jawaban final atas permintaan klarifikasinya, karena dokumen tidak menyebut tenggat baru maupun agenda RUPS terkait isu ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Klarifikasi Atas Pemberitaan di Media"
+ },
+ {
   "slug": "presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami",
   "category": "Makroekonomi",
   "title": "Presiden Prabowo Paparkan [Pembubaran] 450 BUMN di G20 Miami",
@@ -84,6 +203,41 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret adalah jumlah BUMN yang dibubarkan, dari 1.074 perusahaan negara di awal pemerintahan, sudah 450 ditutup per pertengahan Desember 2026, dan pemerintah menargetkan tambahan 150 lagi sebelum tahun ini berakhir sehingga totalnya mendekati 600. Yang terdampak langsung adalah karyawan dan manajemen ratusan BUMN yang dibubarkan atau digabung, serta pemerintah daerah dan kementerian yang sebelumnya ikut mengeluarkan izin distribusi pupuk, karena 145 aturan yang melibatkan mereka kini dihapus dan membuat harga pupuk di tingkat petani turun 20 persen. Arahnya menuju konsolidasi BUMN besar-besaran, sebab target akhirnya hanya menyisakan sekitar 70 perusahaan pada Agustus 2027, artinya dalam waktu kurang dari setahun setelah akhir 2026 pemerintah masih harus membubarkan atau menggabungkan lebih dari 500 BUMN lagi, jauh lebih cepat dari pencapaian dua tahun pertama. Yang akan memastikan apakah target itu realistis adalah laporan realisasi 150 penutupan BUMN yang dijanjikan rampung sebelum akhir 2026 ini, karena kalau jadwal itu meleset, target 70 BUMN pada 2027 kemungkinan besar juga ikut mundur.",
   "imageV": "mxowmokg"
+ },
+ {
+  "slug": "mina-laba-9m26-rp1-28-m-realisasi-dana-hmetd-baru-10-51",
+  "category": "Aksi Korporasi",
+  "title": "MINA: Laba 9M26 Rp1,28 M, [Realisasi Dana HMETD] Baru 10,51%",
+  "deck": "Public expose tahunan MINA ungkap laba bersih kuartal III 2026 berbalik positif Rp1,28 miliar, sementara dana hasil rights issue 2025 senilai Rp161,77 miliar baru terserap 10,51%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T22:36:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MINA_E003_bc9996fd-f010-496c-b867-8504abe391ee-20261215223643.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MINA",
+  "tags": [
+   "MINA",
+   "Public Expose",
+   "Rights Issue",
+   "Realisasi Dana"
+  ],
+  "body": [
+   "PT Sanurhasta Mitra Tbk (MINA) memaparkan materi Public Expose Tahunan 2026 yang akan digelar pada 18 Desember 2026, sekaligus mengungkap bahwa dana hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I atau rights issue) senilai Rp161,77 miliar baru terserap Rp16,99 miliar atau 10,51 persen per 30 Juni 2026. Di sisi lain, kinerja kuartal III 2026 Perseroan membaik dengan laba neto berbalik positif menjadi Rp1,28 miliar, dari rugi Rp3,80 miliar pada periode yang sama tahun lalu.",
+   "Rights issue tersebut memperoleh pernyataan efektif dari Otoritas Jasa Keuangan pada 30 Juni 2025, dengan saham baru dicatatkan di Bursa Efek Indonesia pada 14 Juli 2025. Periode perdagangan dan pelaksanaan Hak Memesan Efek Terlebih Dahulu berlangsung 14 sampai 25 Juli 2025, menerbitkan 3.281.250.000 saham baru dengan nilai nominal Rp20 per saham melalui rasio 2 saham lama berbanding 1 HMETD, pada harga pelaksanaan Rp50 per saham. Aksi ini menghasilkan dana segar Rp164,06 miliar dan menambah jumlah saham beredar Perseroan sebesar 50 persen, dari 6.562.500.000 menjadi 9.843.750.000 saham.",
+   "Dari hasil bersih Rp161,77 miliar, porsi terbesar sebesar 67,04 persen direncanakan untuk belanja modal Perseroan berupa pembelian tanah dan bangunan, namun realisasinya baru Rp846,11 juta atau 0,52 persen dari rencana Rp108,45 miliar. Modal kerja Perseroan terserap Rp15,15 miliar dari rencana Rp49,05 miliar atau 9,37 persen. Modal kerja untuk PT Sanur Hasta Resorts, pengelola resor The Santai di Bali, belum terserap sama sekali dari rencana Rp3,27 miliar, sementara modal kerja untuk PT Sanur Hasta Griya sebesar Rp1 miliar sudah terserap penuh. Dengan demikian, sisa dana yang belum digunakan mencapai Rp144,77 miliar.",
+   "Dari sisi struktur kepemilikan per 30 September 2026, PT Tirta Orisa Yasa, pemegang saham pengendali yang dulu bernama PT Basis Utama Prima, menguasai 30,48 persen saham MINA. Hapsoro memegang 19,68 persen, Djoni 5,33 persen, dan sisanya 44,51 persen dimiliki publik. Secara keuangan, pendapatan Perseroan hingga September 2026 tercatat Rp7,30 miliar, turun 2,41 persen dibanding periode sama tahun lalu, namun rugi usaha membaik 29,03 persen menjadi Rp3,28 miliar. Total liabilitas Perseroan juga menyusut tajam menjadi Rp2,8 miliar dari Rp12,3 miliar pada akhir 2025, sehingga rasio utang terhadap ekuitas atau DER turun ke 1,12 persen dari 4,93 persen, sementara total ekuitas naik menjadi Rp251,6 miliar."
+  ],
+  "fotoAdegan": "Workers trimming tropical gardens beside a quiet swimming pool at a boutique Balinese villa resort, early morning light",
+  "takeaway": "Laporan ini netral bagi pemegang saham: kinerja keuangan MINA membaik nyata lewat laba yang berbalik positif dan utang yang menyusut tajam, tetapi dana besar hasil rights issue tahun lalu, terutama porsi untuk belanja modal yang jadi alasan utama penggalangan dana, baru bergerak sangat tipis setelah lebih dari setahun sejak efektif. Yang tersentuh adalah laba per saham dan rasio utang terhadap ekuitas atau DER, yaitu ukuran seberapa besar utang perusahaan dibanding modal sendiri; DER yang turun ke 1,12 persen berarti MINA nyaris tidak punya beban bunga, sementara rasio kas cepat atau quick ratio yang melonjak ke 162 kali menunjukkan kas yang disimpan sangat besar, tapi itu juga berarti dana Rp144,77 miliar belum dipakai untuk menghasilkan pendapatan baru. Yang perlu dipantau berikutnya adalah realisasi belanja modal untuk pembelian tanah dan bangunan yang baru terpakai Rp846 juta dari rencana Rp108,45 miliar, termasuk kelanjutan proyek Mertasari Sanur dan penjajakan operator hotel yang disebut dalam rencana Perseroan, serta sesi tanya jawab pada Public Expose Tahunan yang dijadwalkan 18 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 PT Sanurhasta Mitra Tbk"
+   }
+  ]
  },
  {
   "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
@@ -644,6 +798,63 @@ var ARTICLES = [
   "takeaway": "Kontrak baru ini condong positif bagi PTPP karena menambah portofolio proyek di sektor energi dengan nilai cukup besar, Rp4,19 triliun, sejalan dengan strategi perusahaan untuk kembali fokus ke bisnis inti konstruksi. Yang tersentuh adalah backlog dan arus kas proyek, backlog artinya nilai pekerjaan yang sudah terkontrak tapi belum selesai dikerjakan, sehingga pendapatannya baru tercatat bertahap seiring progres pembangunan pipa dan pemasangan sambungan rumah, bukan langsung masuk sekaligus. Arus kasnya juga bergantung pada pencairan termin dari Ditjen Migas ESDM selaku pemberi kerja dalam skema KSO. Yang perlu dipantau selanjutnya adalah realisasi pengerjaan di lapangan dan kelancaran pencairan termin tersebut, mengingat PTPP masih menghadapi proses RUPO pada 29 Desember 2026 terkait gagal bayar bunga kepada pemegang obligasinya, sehingga kontrak baru ini sebaiknya dibaca sebagai penambah pendapatan, bukan penyelesai masalah utang yang sedang berjalan.",
   "sentimen": "positif",
   "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Press Release &#34;Perkuat Bisnis Inti, PTPP Raih Kontrak Baru Jaringan Gas Bumi untuk Rumah Tangga Senilai Rp4,19 Triliun&#"
+ },
+ {
+  "slug": "public-expose-atap-proyeksi-pendapatan-2027-naik-70",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ATAP: [Proyeksi] Pendapatan 2027 Naik 70%",
+  "deck": "Materi public expose tahunan ATAP memproyeksikan pendapatan 2027 Rp34,62 miliar, naik 70 persen, ditopang sejumlah klaster perumahan baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T17:53:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATAP_E003_a209f6db-7050-4cfa-92e4-1c199bd4d05a-20261215175351.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ATAP",
+  "tags": [
+   "ATAP",
+   "Trimitra Prawara Goldland",
+   "public expose",
+   "properti"
+  ],
+  "body": [
+   "PT Trimitra Prawara Goldland Tbk (ATAP) menyampaikan materi public expose tahunan 2026 ke Bursa Efek Indonesia, menindaklanjuti rencana yang sudah diumumkan lewat surat tanggal 2 Desember 2026. Dalam materi tersebut, manajemen memproyeksikan pendapatan tahun 2027 mencapai Rp34,62 miliar, naik Rp14,62 miliar atau sekitar 70 persen dari proyeksi pendapatan 2026 yang sekitar Rp20 miliar. Dengan asumsi harga pokok penjualan Rp24,41 miliar dan beban operasional Rp2,55 miliar, perusahaan menargetkan laba bersih Rp7,66 miliar atau marjin bersih 22,13 persen pada 2027.",
+   "Target pendapatan itu disusun dari beberapa proyek baru. Cluster Salak di atas lahan sekitar 1,7 hektare ditarget menjual 15 unit dengan harga Rp485 juta per unit, menyumbang pendapatan Rp7,275 miliar. Proyek komersial Citarum ditarget 22 unit seharga Rp225 juta per unit atau total Rp4,95 miliar, sementara proyek baru Krakatau 2 ditarget 40 unit seharga Rp185 juta per unit atau Rp7,4 miliar. Dua proyek lain, Dahayu dan Carani, masing-masing dibanderol Rp850 juta dan Rp650 juta per unit, dengan Carani ditarget terjual 8 unit senilai Rp5,2 miliar.",
+   "Dari sisi kinerja keuangan, per 30 September 2026 aset ATAP tercatat Rp104,71 miliar, liabilitas Rp26,81 miliar, dan ekuitas Rp77,90 miliar, relatif stabil dibanding akhir 2025. Marjin laba bersih membaik menjadi 0,73 persen dari 0,61 persen pada 2025, setelah sempat merugi dengan marjin minus 14,86 persen pada 2024. Rasio lancar turun menjadi 5,36 kali dari 6,32 kali pada akhir 2025, sementara rasio utang terhadap ekuitas naik tipis menjadi 34,42 persen dari 34,08 persen.",
+   "Materi itu juga mencantumkan susunan pemegang saham per 30 November 2026. PT Trimitra Prawara, sebagai induk usaha, menguasai 950 juta saham atau 76 persen, disusul Hj. Indriati dan H. Yoyo Sugeng Triyogo yang masing-masing memegang 2 persen. Publik menguasai 250 juta saham atau 20 persen dari total 1,25 miliar saham beredar, dengan kapitalisasi pasar tercatat Rp542,5 miliar."
+  ],
+  "fotoAdegan": "Workers building small subsidized houses in a suburban housing cluster, brick walls and scaffolding, overcast daylight in West Java.",
+  "takeaway": "Materi ini condong positif bagi ATAP: marjin laba yang sempat negatif pada 2024 kini positif, dan manajemen memproyeksikan lonjakan pendapatan 70 persen pada 2027 lewat sejumlah proyek baru yang sudah punya target harga dan jumlah unit jual. Dua pos yang tersentuh adalah marjin laba bersih, yakni porsi pendapatan yang benar-benar jadi laba setelah semua biaya dikurangi, dan rasio lancar, yakni kemampuan membayar utang jangka pendek dengan aset yang cepat dicairkan. Rasio lancar ATAP turun dari 6,32 kali menjadi 5,36 kali, tapi masih jauh di atas angka aman sehingga likuiditasnya tetap tergolong sehat. Yang perlu dipantau adalah realisasi penjualan unit di klaster-klaster baru seperti Salak dan Krakatau 2 sepanjang 2027, karena proyeksi kenaikan 70 persen itu masih angka milik manajemen sendiri dan belum tentu tercapai, sementara dokumen ini tidak mencantumkan tanggal pelaksanaan public expose itu sendiri.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "lucy-public-expose-pendapatan-turun-32-3-rugi-rp4-63-m",
+  "category": "Aksi Korporasi",
+  "title": "LUCY Public Expose: Pendapatan [Turun] 32,3%, Rugi Rp4,63 M",
+  "deck": "Materi public expose LUCY mengungkap pendapatan semester I 2026 turun 32,3% jadi Rp28,15 miliar, rugi bersih menyempit ke Rp4,63 miliar, dan utang ke afiliasi DWB membengkak jadi Rp29,22 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T17:51:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_LUCY_E003_ee96f050-1cac-41ae-907a-848fb6128a2b-20261215175153.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LUCY",
+  "tags": [
+   "LUCY",
+   "public expose",
+   "kinerja keuangan",
+   "utang afiliasi"
+  ],
+  "body": [
+   "PT Lima Dua Lima Tiga Tbk (LUCY) menyampaikan materi public expose tahunan 2026 ke Bursa Efek Indonesia. Dokumen itu memuat kinerja semester I 2026 yang belum diaudit: pendapatan Rp28,15 miliar, turun Rp13,41 miliar atau 32,3% dari Rp41,56 miliar pada semester I 2025. Penurunan terbesar dari segmen minuman yang anjlok Rp7,92 miliar dan makanan turun Rp3,36 miliar. Meski pendapatan merosot, laba kotor tercatat Rp19,85 miliar dengan margin 70,5%, naik dari 65,1% setahun sebelumnya karena porsi minuman kembali dominan di 80% dari total pendapatan. Rugi bersih menyempit 55,8% menjadi Rp4,63 miliar dari Rp10,46 miliar, ditopang beban operasional neto yang turun Rp13,05 miliar menjadi Rp24,48 miliar.",
+   "Dari sisi neraca, total aset perseroan turun Rp14,40 miliar atau 17,3% menjadi Rp68,98 miliar per 30 Juni 2026 dibanding akhir 2025, sejalan dengan divestasi dan pelunasan utang bank. Ekuitas ikut turun 18% menjadi Rp21,07 miliar, sementara rasio utang terhadap ekuitas (DER) naik tipis dari 2,24 kali menjadi 2,27 kali. Utang bank memang sudah lunas per Juni 2026 dari sebelumnya Rp18,4 miliar, tetapi perseroan menggantinya dengan pinjaman dari pihak afiliasi, PT Delta Wibawa Bersama (DWB). Berdasarkan perjanjian No. 29/SK-HO/DWB/01/2026/001, DWB telah mencairkan delapan tahap pinjaman senilai total Rp29,97 miliar sejak Maret 2025 dengan bunga 3%, sementara pelunasan baru Rp0,75 miliar sehingga sisa pinjaman Rp29,22 miliar. Pencairan terbesar Rp14,48 miliar pada 10 April 2026 dipakai untuk melunasi utang Bank BCA, selebihnya untuk gaji dan THR karyawan serta sewa outlet dan operasional. Dari fasilitas standby Rp25 miliar yang disepakati, 95,9% atau Rp23,98 miliar sudah dicairkan, menyisakan Rp1,02 miliar yang belum ditarik.",
+   "Arus kas operasi perseroan pada semester I 2026 tercatat negatif Rp4,4 miliar. Kas akhir periode tetap terjaga di Rp14,6 miliar karena ada penerimaan utang lain-lain Rp20,4 miliar, yang sebagian dipakai melunasi utang bank Rp18,4 miliar. Dalam materi yang sama, manajemen memaparkan lima langkah untuk 2027, antara lain menertibkan biaya, memperluas pendapatan di luar jam malam, dan menegosiasikan syarat pembayaran yang lebih baik dengan mitra untuk memperkuat modal kerja."
+  ],
+  "fotoAdegan": "Bartenders restocking bottles behind a dim rooftop bar counter at dusk, Jakarta skyline glowing in the distance",
+  "takeaway": "Laporan ini cenderung negatif bagi LUCY: pendapatan ambruk sepertiga dan ekuitas terus menyusut, sehingga perbaikan margin dan penyempitan rugi belum cukup membalikkan arah bisnis. Yang tersentuh adalah ekuitas (modal sendiri pemegang saham, turun 18% jadi Rp21,07 miliar) dan arus kas operasi (uang tunai dari kegiatan usaha inti, minus Rp4,4 miliar), dua pos yang jadi sorotan karena menunjukkan bisnis belum mampu membiayai dirinya sendiri dan harus bersandar pada pinjaman pihak afiliasi, DWB, yang kini mencapai Rp29,22 miliar meski bunga pinjamannya tergolong murah di 3%. Pelunasan utang bank memang mengurangi beban bunga ke pihak ketiga, tapi menggantinya dengan utang ke pemegang saham pengendali tidak mengubah beban utang keseluruhan, terlihat dari DER yang justru naik tipis ke 2,27 kali. Yang perlu dipantau berikutnya adalah pelaksanaan public expose yang menurut materi ini dijadwalkan pada 21 Desember 2026, saat manajemen kemungkinan akan ditanya soal realisasi lima langkah 2027 dan rencana pencairan sisa fasilitas standby DWB senilai Rp1,02 miliar.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
  },
  {
   "slug": "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
@@ -1851,8 +2062,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
-  "deck": "DEWA gelar Public Expose tahunan 17 Desember 2026 via Zoom; materi presentasi menunjukkan laba bersih 9M26 melonjak 114,5 persen jadi Rp513,1 miliar.",
+  "title": "Public Expose DEWA 17 Desember: [Materi] Bukit Asam Rp4,2 Triliun",
+  "deck": "Materi lengkap Public Expose DEWA 17 Desember 2026 mengungkap kontrak baru PT Bukit Asam senilai Rp4,2 triliun mulai 2027, selain laba bersih 9M26 yang naik 114,5 persen jadi Rp513,1 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T22:15:13",
@@ -1861,17 +2072,18 @@ var ARTICLES = [
   "emiten": "DEWA",
   "tags": [
    "DEWA",
-   "Public Expose",
    "Darma Henwa",
-   "Laporan Keuangan"
+   "Public Expose",
+   "Bukit Asam"
   ],
   "body": [
-   "Darma Henwa Tbk (DEWA) akan menggelar Public Expose tahunan pada Kamis, 17 Desember 2026, pukul 10.00 sampai 11.00 WIB, secara daring melalui aplikasi Zoom. Agenda utamanya adalah paparan kinerja perusahaan sepanjang 2026, dan perseroan telah menyerahkan materi presentasinya ke Bursa Efek Indonesia sesuai ketentuan keterbukaan informasi. Surat pemberitahuan ditandatangani oleh Ricardo Silaen selaku Direktur sekaligus Sekretaris Perusahaan.",
-   "Materi presentasi memuat kinerja keuangan sembilan bulan pertama 2026. Pendapatan tercatat Rp5,10 triliun, naik 9,7 persen dibanding periode sama tahun lalu, didorong produksi yang lebih tinggi dan kontribusi proyek baru di Sebuku Sejaka Coal. Laba kotor melonjak 53,7 persen menjadi Rp1,03 triliun karena biaya pokok produksi hanya naik tipis sementara pendapatan naik signifikan, yang menurut perseroan mencerminkan efisiensi biaya subkontraktor. Laba bersih melonjak 114,5 persen menjadi Rp513,1 miliar, disumbang kenaikan laba operasional Rp221 miliar dan keuntungan perubahan nilai wajar investasi di PEB sebesar Rp229 miliar, meski sebagian tergerus kenaikan beban bunga Rp141 miliar akibat pendanaan belanja modal. Total aset naik 8,4 persen menjadi Rp18,14 triliun, tapi ekuitas justru turun dari Rp8,59 triliun menjadi Rp8,27 triliun seiring liabilitas yang naik dari Rp8,14 triliun menjadi Rp9,87 triliun. Belanja modal turun 19,2 persen menjadi Rp2,06 triliun.",
-   "Di luar angka keuangan, materi juga merangkum perkembangan korporasi sepanjang 2026. Perseroan memperpanjang kontrak jasa pertambangan dengan Arutmin Indonesia untuk proyek Asam-Asam dan Kintap di Kalimantan Selatan senilai Rp10,5 triliun berlaku seumur tambang, serta mengantongi kontrak baru di proyek Sebuku, Pulau Laut, senilai US$1,3 miliar untuk lima tahun yang bisa diperpanjang. Perseroan juga membentuk empat anak usaha baru di bidang kelistrikan, infrastruktur, perhotelan, dan logistik, masing-masing dimiliki 99,90 persen. Pada Januari 2026, PEFINDO memberi peringkat kredit pertama DEWA di level idA dengan outlook stabil dan mengafirmasinya dua kali hingga Agustus 2026. DEWA juga membagikan dividen pertama dalam sejarahnya sebesar Rp1,5 per saham atau total Rp58,6 miliar, setara 11,4 persen dari laba inti 2025 sebesar Rp514,3 miliar, serta masuk ke lima indeks utama bursa termasuk LQ45, IDX30, dan Kompas100 sepanjang tahun ini."
+   "Darma Henwa Tbk (DEWA) mengoreksi penyampaian materi Public Expose Tahunan 2026 pada Selasa, 15 Desember 2026, dengan melampirkan presentasi lengkap menjelang acara pada Kamis, 17 Desember 2026 pukul 10.00-11.00 WIB secara daring lewat Zoom. Materi yang lebih lengkap ini membuka rincian kontrak baru dengan PT Bukit Asam Tbk senilai total Rp4,2 triliun, proyek pertama Darma Henwa di luar Kalimantan: jasa pemindahan material di Tanjung Enim, Sumatera Selatan senilai Rp3,7 triliun dengan estimasi volume sekitar 76 juta meter kubik selama 54 bulan, dan jasa penanganan batu bara senilai Rp540 miliar dengan estimasi volume sekitar 60 juta ton selama 60 bulan memakai kendaraan listrik. Kedua kontrak itu baru mulai beroperasi pada 2027 sehingga belum menyumbang pendapatan tahun ini. Materi itu juga menyebut proses konversi utang perseroan menjadi modal sudah rampung, salah satu faktor yang menurut lembaga pemeringkat PEFINDO memperkuat akses pendanaan Darma Henwa.",
+   "Dari sisi keuangan, angka sembilan bulan pertama 2026 yang sudah diumumkan sebelumnya tidak berubah. Pendapatan tercatat Rp5,10 triliun, naik 9,7 persen dibanding periode sama tahun lalu, sementara laba bersih melonjak 114,5 persen menjadi Rp513,1 miliar, disumbang keuntungan dari perubahan nilai wajar investasi di PEB sebesar Rp229 miliar meski sebagian tergerus kenaikan beban bunga Rp141 miliar. Materi terbaru menambahkan rincian volume operasi: total material yang dipindahkan naik 11,2 persen menjadi 123,2 juta meter kubik, pengupasan lapisan tanah penutup naik 11,9 persen menjadi 113,2 juta meter kubik, dan produksi batu bara naik 4,4 persen menjadi 13 juta ton. Laba sebelum bunga, pajak, dan penyusutan atau EBITDA, ukuran laba operasional sebelum dikurangi biaya bunga dan penyusutan aset, tercatat Rp1,56 triliun, naik 30,7 persen, dengan margin EBITDA menguat ke 30,7 persen dari 25,7 persen pada periode yang sama tahun lalu.",
+   "Perseroan juga mencatat sejumlah perkembangan korporasi sepanjang 2026: memperpanjang kontrak dengan Arutmin Indonesia di proyek Asam-Asam dan Kintap senilai Rp10,5 triliun berlaku seumur tambang, mengoperasikan proyek baru di Sebuku, Pulau Laut senilai US$1,3 miliar untuk lima tahun yang bisa diperpanjang, membentuk empat anak usaha di bidang kelistrikan, infrastruktur, perhotelan, dan logistik, serta membagikan dividen pertama dalam sejarahnya sebesar Rp1,5 per saham atau total Rp58,6 miliar. RUPST yang digelar 29 Juni 2026 menyusun ulang jajaran direksi dan komisaris, termasuk masuknya mantan jurnalis senior Sukarni Ilyas sebagai komisaris independen. Sepanjang tahun ini DEWA juga masuk lima indeks utama bursa secara bertahap: IDX80 pada 4 Mei, LQ45 pada 4 Mei dan bertahan hingga evaluasi Agustus, IDX30 dan Kompas100 pada 3 Agustus, serta IDX Commodity 20 pada 30 Oktober 2026.",
+   "Public Expose tahunan ini akan berlangsung pada Kamis, 17 Desember 2026 pukul 10.00 sampai 11.00 WIB secara daring melalui aplikasi Zoom, dengan agenda utama paparan kinerja perseroan sepanjang 2026."
   ],
   "fotoAdegan": "Large mining excavators loading dump trucks with overburden at an open-pit coal site, dusty morning light",
-  "takeaway": "Paparan publik ini secara keseluruhan positif bagi fundamental Darma Henwa: laba bersih yang lebih dari dua kali lipat, margin yang menebal di semua lini, dan rentetan kontrak besar baru menunjukkan perbaikan nyata, meski penguatan ini sebagian dibiayai dari utang. Dua pos yang pantas dicermati adalah ekuitas, yaitu modal bersih pemegang saham, yang justru turun dari Rp8,59 triliun menjadi Rp8,27 triliun karena laba yang dibagikan sebagai dividen pertama dan tambahan utang baru, serta beban bunga yang naik Rp141 miliar akibat belanja modal besar yang dibiayai dari pinjaman, dua hal yang diawasi pelaku pasar karena bisa menggerus laba bila terus membesar. Yang perlu dipantau selanjutnya adalah sesi public expose itu sendiri pada Kamis, 17 Desember 2026 pukul 10.00 WIB, saat manajemen biasanya menjelaskan proyeksi kinerja penuh tahun 2026 serta kelanjutan proyek Sebuku dan kontrak Bukit Asam yang baru mulai beroperasi pada 2027.",
+  "takeaway": "Materi yang dikoreksi ini tetap positif bagi Darma Henwa, bahkan menambah alasan baru: kontrak Rp4,2 triliun dengan Bukit Asam membuka sumber pendapatan dari luar Kalimantan untuk pertama kalinya, dan konversi utang menjadi modal yang disebut rampung bisa meredam kekhawatiran soal ekuitas yang sempat menyusut. Dua pos yang masih layak dipantau adalah ekuitas, yaitu modal bersih milik pemegang saham yang turun dari Rp8,59 triliun menjadi Rp8,27 triliun akibat dividen pertama dan tambahan utang, serta beban bunga yang naik Rp141 miliar karena belanja modal besar dibiayai pinjaman bank. Pasar memperhatikan kedua angka ini karena utang yang terus bertambah bisa menggerus laba jika pendapatan baru belum cukup menutupinya, meski kontrak-kontrak baru dan EBITDA yang tumbuh 30,7 persen menunjukkan kemampuan bayar yang membaik. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Kamis, 17 Desember 2026 pukul 10.00 WIB, saat manajemen biasanya menjelaskan proyeksi kinerja penuh 2026 serta jadwal pasti dimulainya proyek Bukit Asam pada 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -1880,7 +2092,16 @@ var ARTICLES = [
     "tanggal": "2026-12-17",
     "acara": "Public Expose tahunan DEWA pukul 10.00-11.00 WIB via Zoom"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T17:47:00",
+    "ringkas": "Materi Public Expose yang dikoreksi mengungkap kontrak baru Bukit Asam Rp4,2 triliun dan konversi utang-ke-modal yang telah rampung.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DEWA_E003_dcf4d3b9-5343-428a-a89e-d7f2399ead1c-20261215174701.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-15T17:47:00"
  },
  {
   "slug": "icp-november-turun-ke-us-95-11-per-barel",
@@ -10761,8 +10982,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CLAY: Laba Bersih Rp28,6 Miliar, [Berbalik] dari Rugi",
-  "deck": "Laporan kuartal III 2026 CLAY menunjukkan laba bersih Rp28,6 miliar, berbalik dari rugi Rp3,3 miliar setahun sebelumnya, didorong lonjakan pendapatan dua hotelnya.",
+  "title": "Public Expose CLAY: Margin Kotor Naik karena [Reklasifikasi Beban]",
+  "deck": "Resume tanya jawab publik expose tahunan CLAY menyebut lonjakan margin kotor berasal dari pemindahan pos beban depresiasi, bukan murni efisiensi, serta target pertumbuhan pendapatan 10 persen pada 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T18:25:03",
@@ -10772,20 +10993,28 @@ var ARTICLES = [
   "tags": [
    "CLAY",
    "Public Expose",
-   "Citra Putra Realty",
-   "laporan keuangan"
+   "Margin Kotor",
+   "Laporan Keuangan"
   ],
   "body": [
-   "PT Citra Putra Realty Tbk (CLAY) menyampaikan materi paparan publik tahunan 2026 kepada Bursa Efek Indonesia pada 8 Desember 2026. Penyampaian ini merujuk pada rencana pelaksanaan paparan publik yang sebelumnya diberitahukan perseroan melalui surat tertanggal 27 November 2026. Materi yang diunggah memuat profil bisnis, susunan pengurus, serta kinerja keuangan konsolidasian perseroan dan entitas anak per 30 September 2026.",
-   "Pendapatan konsolidasian CLAY per akhir September 2026 tercatat Rp156,1 miliar, naik 50,73 persen dibanding periode yang sama tahun sebelumnya yang sebesar Rp103,6 miliar. Kontribusi terbesar datang dari The Stones Hotel di Legian, Bali, yang menyumbang Rp153,8 miliar, naik 50,47 persen, sementara Clay Hotel di Menteng, Jakarta Pusat, menyumbang Rp2,3 miliar, tumbuh 70,16 persen. Kenaikan pendapatan ini mendorong laba kotor melonjak 115,95 persen menjadi Rp96,1 miliar, meski beban usaha juga naik 39,47 persen menjadi Rp50,8 miliar. Hasilnya, perseroan membalikkan rugi sebelum pajak Rp4,4 miliar pada September 2025 menjadi laba sebelum pajak Rp37,3 miliar pada September 2026, dengan laba bersih tahun berjalan mencapai Rp28,6 miliar dan laba per saham dasar Rp11,21, berbalik dari rugi per saham Rp1,24 pada periode sebelumnya.",
-   "Dari sisi posisi keuangan, total aset CLAY per 30 September 2026 tercatat Rp517,3 miliar, turun 2,99 persen dibanding akhir 2025 yang sebesar Rp533,2 miliar. Total liabilitas turun lebih tajam, 8,56 persen, menjadi Rp471,9 miliar, dengan liabilitas jangka pendek turun 25 persen menjadi Rp67,9 miliar. Di sisi lain, total ekuitas perseroan melonjak 164,63 persen menjadi Rp45,3 miliar dari sebelumnya Rp17,1 miliar, sejalan dengan laba bersih yang terbentuk sepanjang sembilan bulan pertama 2026.",
-   "Materi paparan publik juga menjabarkan struktur bisnis perseroan yang mengoperasikan dua hotel. The Stones Hotel di Bali memiliki 308 kamar di atas lahan 22.850 meter persegi, sementara Clay Hotel di Jakarta Pusat memiliki 70 kamar di lahan 359 meter persegi dengan lokasi dekat kawasan transit terpadu KRL, MRT, LRT, dan Transjakarta. Susunan direksi perseroan terdiri dari Christofer Wibisono sebagai Direktur Utama, Chairul Umaiya sebagai Direktur Keuangan, dan Hildi Hamid sebagai Direktur Operasional, dengan Dr. H. Raja Sapta Ervian sebagai Komisaris Utama."
+   "PT Citra Putra Realty Tbk (CLAY) menyampaikan laporan hasil Paparan Publik Tahunan 2026 kepada Bursa Efek Indonesia pada 15 Desember 2026. Acara yang digelar secara daring lewat Zoom pada Jumat, 11 Desember 2026 itu dihadiri enam peserta eksternal, terdiri dari lima jurnalis dan satu analis, di luar jajaran direksi dan karyawan perseroan. Dalam sesi tanya jawab, manajemen menjelaskan bahwa lonjakan margin kotor dari sekitar 43 persen menjadi sekitar 62 persen bukan berasal dari efisiensi operasional, melainkan karena beban depresiasi yang sebelumnya dicatat sebagai bagian dari harga pokok penjualan kini dipindahkan menjadi beban usaha. Artinya, biaya itu tidak hilang, hanya berpindah pos pencatatan, sehingga kenaikan margin kotor tidak serta merta mencerminkan penghematan biaya yang sesungguhnya.",
+   "Soal keberlanjutan kinerja, manajemen menargetkan pertumbuhan pendapatan 10 persen pada 2027, jauh lebih rendah dari lonjakan 50,73 persen yang tercatat sembilan bulan pertama 2026, seraya menyebut strategi memperluas jalur distribusi lewat agen perjalanan daring. Mengenai beban utang, manajemen menyebut bunga pinjaman perseroan bersifat tetap sehingga tidak akan terpengaruh kenaikan suku bunga perbankan, meski total liabilitas Rp471,9 miliar masih jauh lebih besar dibanding ekuitas Rp45,3 miliar per akhir September 2026. Untuk Clay Hotel di Jakarta Pusat yang baru menyumbang sekitar 1,5 persen dari total pendapatan, manajemen menyebut hotel itu baru direnovasi pada 2025 dan kontribusinya akan tetap lebih kecil dibanding The Stones Hotel di Bali karena perbedaan skala.",
+   "Fakta keuangan yang mendasari paparan ini masih sama seperti yang disampaikan perseroan pada materi 8 Desember 2026: pendapatan konsolidasian CLAY per 30 September 2026 mencapai Rp156,1 miliar, naik 50,73 persen dibanding periode sama tahun sebelumnya, ditopang The Stones Hotel di Legian, Bali. Perseroan membukukan laba bersih Rp28,6 miliar, berbalik dari rugi Rp3,3 miliar pada September 2025, dengan laba per saham dasar Rp11,21. Total ekuitas melonjak 164,63 persen menjadi Rp45,3 miliar, sementara total liabilitas turun 8,56 persen menjadi Rp471,9 miliar dibanding akhir 2025."
   ],
   "fotoAdegan": "Hotel pool deck with palm trees and lounge chairs overlooking a tropical garden in Bali, golden afternoon light.",
-  "takeaway": "Laporan ini positif bagi CLAY, karena performa dua hotelnya membalikkan rugi bersih menjadi laba bersih Rp28,6 miliar hanya dalam sembilan bulan, ditopang lonjakan pendapatan Clay Hotel dan The Stones Hotel yang masing-masing tumbuh di atas 50 persen. Pos yang paling tersentuh adalah ekuitas, yaitu modal yang secara akuntansi menjadi hak pemegang saham, yang melonjak 164,63 persen menjadi Rp45,3 miliar karena terisi oleh laba yang terkumpul, serta laba per saham yang berbalik dari negatif Rp1,24 menjadi positif Rp11,21, ukuran yang biasa dipakai investor untuk membandingkan profitabilitas antar periode. Perlu dicatat juga beban usaha ikut naik 39,47 persen, lebih cepat dari sebelumnya, sehingga efisiensi operasional tetap perlu diawasi. Yang perlu dipantau selanjutnya adalah apakah perbaikan kinerja sembilan bulan ini bertahan hingga laporan keuangan audit tahun buku 2026 dirilis, mengingat bisnis hotel biasanya musiman.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil publik expose ini netral bagi CLAY, karena justru mengoreksi kesan bahwa lonjakan margin kotor murni dari efisiensi, padahal sebagian besar berasal dari pemindahan pos beban depresiasi dari harga pokok penjualan ke beban usaha, sementara laba bersih dan pertumbuhan pendapatan yang mendasarinya tetap nyata. Pos yang tersentuh adalah margin kotor, yaitu selisih pendapatan dengan biaya langsung yang biasa dipakai investor mengukur efisiensi inti bisnis, serta rasio utang terhadap ekuitas yang menggambarkan seberapa besar perseroan dibiayai utang dibanding modal sendiri, dan di sini liabilitas Rp471,9 miliar jauh melampaui ekuitas Rp45,3 miliar meski manajemen menyebut beban bunganya tetap. Yang perlu dipantau berikutnya adalah realisasi target pertumbuhan pendapatan 10 persen pada 2027 yang disebut manajemen, jauh lebih rendah dari laju pertumbuhan 50,73 persen sembilan bulan pertama 2026, serta laporan keuangan audit tahun buku 2026 untuk memastikan apakah perbaikan laba ini bertahan di luar efek reklasifikasi beban.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T17:42:52",
+    "ringkas": "Resume Q&A publik expose CLAY: lonjakan margin kotor ternyata dari reklasifikasi beban depresiasi, bukan efisiensi murni; target pertumbuhan 2027 cuma 10%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CLAY_E003_0949f10f-b4a4-4c9f-bf97-aaaef9f2403f-20261215174254.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T17:42:52"
  },
  {
   "slug": "akku-jawab-bursa-free-float-bisa-cuma-23-55-bukan-52-75",
@@ -64873,8 +65102,8 @@ var ARTICLES = [
  {
   "slug": "kblv-jadwalkan-rupslb-pada-11-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB KBLV 11 Desember: [Agenda] Ubah Direksi dan Komisaris",
-  "deck": "Pemanggilan resmi RUPSLB First Media (KBLV) 11 Desember 2026 mengungkap agenda: perubahan susunan Direksi dan/atau Dewan Komisaris.",
+  "title": "RUPSLB KBLV 11 Desember: [Pergantian] Direksi dan Komisaris Resmi",
+  "deck": "RUPSLB First Media menyetujui pergantian direksi dan komisaris: Harianda Noerlan jadi Presiden Komisaris, Rusbianto Wijaya jadi Presiden Direktur.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T11:08:22",
@@ -64888,13 +65117,12 @@ var ARTICLES = [
    "Direksi dan Komisaris"
   ],
   "body": [
-   "First Media Tbk (KBLV) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 19 November 2026. Pemanggilan ini sekaligus mengungkap agenda tunggal rapat yang sebelumnya belum diumumkan: perubahan susunan anggota Direksi dan/atau Dewan Komisaris Perseroan. Dokumen belum menyebut nama calon pengganti atau posisi mana yang akan diubah, sehingga perubahan konkretnya baru akan diketahui saat rapat berlangsung.",
-   "RUPSLB akan digelar Jumat, 11 Desember 2026 pukul 10.00 WIB, secara fisik di Hotel Aryaduta, Jalan Prajurit KKO Usman dan Harun Nomor 44-48, Gambir, Jakarta, dan secara elektronik lewat platform eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per Rabu, 18 November 2026 pukul 16.00 WIB.",
-   "Bagi pemegang saham yang sahamnya tidak berada dalam penitipan kolektif KSEI dan ingin memberi kuasa, surat kuasa asli yang sudah diisi dan ditandatangani wajib diserahkan ke Biro Administrasi Efek, PT Sharestar Indonesia, paling lambat Kamis, 10 Desember 2026 pukul 16.00 WIB. Karena kapasitas ruangan terbatas, kehadiran fisik di lokasi rapat dibatasi dengan prinsip siapa datang lebih dulu dilayani lebih dulu.",
-   "Pemanggilan ini merujuk pada pemberitahuan sebelumnya bernomor SB-033/FM/DPS/XI/2026 tanggal 4 November 2026, dan ditandatangani oleh Corporate Secretary First Media, Harianda Noerlan, atas nama Direksi Perseroan."
+   "RUPSLB First Media (KBLV) yang digelar Jumat, 11 Desember 2026, resmi menyetujui pergantian susunan Direksi dan Dewan Komisaris Perseroan. Berdasarkan Ringkasan Risalah RUPSLB yang disampaikan ke Bursa Efek Indonesia pada 15 Desember 2026, sebanyak 928.319.220 saham atau 99,862 persen suara yang hadir menyetujui agenda ini, sementara 1.285.200 saham atau 0,138 persen menolak, tanpa suara abstain.",
+   "Hasilnya, Ganesh Chander Grover mengundurkan diri dari jabatan Presiden Komisaris (Independen) dan Harianda Noerlan mengundurkan diri dari jabatan Presiden Direktur. Keduanya mendapat pelunasan dan pembebasan tanggung jawab atas tindakan pengawasan dan pengurusan yang telah mereka lakukan, sepanjang tercermin dalam pembukuan dan laporan keuangan Perseroan. Sebagai gantinya, RUPSLB mengangkat Harianda Noerlan sebagai Presiden Komisaris, dan Rusbianto Wijaya, yang sebelumnya menjabat Direktur, sebagai Presiden Direktur baru. Susunan ini berlaku efektif sejak penutupan rapat sampai dengan RUPST tahun 2029, dengan Widjaya Hambali tetap menjabat Komisaris Independen dan Johannes Tong tetap menjabat Direktur.",
+   "Rapat ini adalah kelanjutan dari pemanggilan resmi yang terbit 19 November 2026, yang saat itu hanya mengungkap agenda tunggal berupa rencana perubahan susunan Direksi dan/atau Dewan Komisaris tanpa menyebut nama calon pengganti. RUPSLB dihadiri pemegang saham dan kuasanya yang mewakili 929.604.420 saham, atau 53,359 persen dari total 1.742.167.907 saham Perseroan dengan hak suara sah, sehingga syarat kuorum terpenuhi."
   ],
   "fotoAdegan": "Hotel ballroom staff arranging rows of chairs facing an empty stage before a formal corporate meeting, soft morning light",
-  "takeaway": "Pemanggilan ini netral bagi fundamental First Media, karena agenda yang diungkap baru sebatas rencana mengubah susunan Direksi dan/atau Dewan Komisaris, tanpa menyebut nama atau posisi yang akan diganti, sehingga arah dampaknya belum bisa dinilai. Pos yang tersentuh di sini bukan angka keuangan seperti ekuitas atau laba per saham, melainkan kepemimpinan perusahaan. Pelaku pasar memperhatikan susunan direksi dan komisaris karena merekalah yang menentukan jalannya strategi dan operasional perusahaan sehari-hari, jadi pergantian di level ini bisa mengubah arah bisnis meski tidak langsung mengubah angka di laporan keuangan. Yang perlu dipantau selanjutnya adalah hasil keputusan RUPSLB pada 11 Desember 2026 soal siapa yang masuk dan keluar dari jajaran Direksi dan Dewan Komisaris, serta tenggat penyerahan surat kuasa asli ke BAE pada 10 Desember 2026 pukul 16.00 WIB bagi pemegang saham yang ingin diwakilkan.",
+  "takeaway": "Pergantian kepemimpinan ini tergolong netral bagi fundamental First Media, karena berlangsung lewat mekanisme RUPSLB yang sah dengan dukungan suara mayoritas mutlak, 99,862 persen, dan tidak mengubah angka keuangan Perseroan seperti ekuitas, kas, atau laba per saham. Yang berubah adalah susunan kepemimpinan: Harianda Noerlan, bekas direktur utama, kini memimpin jajaran pengawas sebagai Presiden Komisaris, sementara posisi Presiden Komisaris Independen yang sebelumnya dipegang Ganesh Chander Grover tidak dilanjutkan dalam susunan baru, hanya menyisakan satu Komisaris Independen yaitu Widjaya Hambali. Pelaku pasar mencermati komposisi semacam ini karena fungsi pengawas yang independen dari manajemen biasanya dianggap penting untuk menjaga tata kelola perusahaan, sehingga pergeseran ini patut dipantau meski bukan indikasi masalah keuangan. Yang perlu dipantau berikutnya adalah bagaimana tim direksi baru di bawah Presiden Direktur Rusbianto Wijaya menjalankan strategi Perseroan, serta kelanjutan proses administratif berupa penuangan keputusan ini ke akta notaris dan pendaftaran ke Kementerian Hukum yang menurut dokumen masih berjalan.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -64902,9 +65130,15 @@ var ARTICLES = [
     "ringkas": "Agenda RUPSLB KBLV 11 Desember terungkap: perubahan susunan Direksi dan/atau Dewan Komisaris.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2d6d53f9d1_e82b931ba9.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-15T17:53:01",
+    "ringkas": "RUPSLB KBLV 11 Desember menyetujui pergantian direksi dan komisaris: Harianda Noerlan jadi Presiden Komisaris, Rusbianto Wijaya jadi Presiden Direktur.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_KBLV_E019_76b209b0-9e96-4ee9-a120-34773e612cdb-20261215175303.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Risalah Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-19T15:33:30",
+  "diperbarui": "2026-12-15T17:53:01",
   "jadwal": [
    {
     "tanggal": "2026-11-18",

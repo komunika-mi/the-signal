@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",
+  "category": "Aksi Korporasi",
+  "title": "DKFT Jelaskan ke Bursa: Data Pengendali dan SID [Dikoreksi]",
+  "deck": "Central Omega Resources menjawab permintaan penjelasan Bursa soal kesalahan pencatatan kategori pemegang saham pengendali dan jumlah pemegang SID di laporan bulanan September-November 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DKFT",
+   "Central Omega Resources",
+   "LBRPE",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DKFT_E023A_bdbe05aa-4605-4b26-b004-f8023054e6a8-20261216003448.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perubahan-penggunaan-dana-buva-rp32-m-batalkan-jual-beli-tanah-blv",
+  "category": "Aksi Korporasi",
+  "title": "Perubahan Penggunaan Dana BUVA: [Rp32 M] Batalkan Jual Beli Tanah BLV",
+  "deck": "BUVA mengalihkan Rp32 miliar dana rights issue II untuk bayar kompensasi pembatalan jual beli tanah BLV ke PT SAS, Rp118 miliar sisanya tetap untuk pembangunan Bintan.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUVA",
+   "rights issue",
+   "penggunaan dana",
+   "Bintan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E019_183688b3-cc75-426b-9dab-e682b784a7ba-20261215231333.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-longgarkan-syarat-kredit-industri-padat-karya",
   "category": "Perbankan",
   "title": "Pemerintah [Longgarkan] Syarat Kredit Industri Padat Karya",
@@ -39,6 +71,38 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "rupslb-kblv-11-desember-rusbianto-wijaya-presiden-direktur-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KBLV 11 Desember: Rusbianto Wijaya [Presiden Direktur] Baru",
+  "deck": "RUPSLB First Media menetapkan Rusbianto Wijaya sebagai Presiden Direktur baru, sementara Harianda Noerlan pindah ke kursi komisaris menggantikan Ganesh Grover yang mundur.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KBLV",
+   "First Media",
+   "Perubahan Direksi",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_KBLV_E036_03cde51d-ca4f-4369-82cc-c669375dbf1e-20261215230401.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "klarifikasi-rans-kerja-sama-kementerian-bumn-capai-rp45-m",
+  "category": "Aksi Korporasi",
+  "title": "Klarifikasi RANS: [Kerja Sama] Kementerian-BUMN Capai Rp45 M",
+  "deck": "RANS merinci nilai kerja sama dengan KKP, Kemendikbud, dan anak usaha Telkom senilai total sekitar Rp45 miliar, serta menegaskan Raffi Ahmad sudah tidak menjabat di perseroan sejak Maret 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RANS",
+   "Raffi Ahmad",
+   "Keterbukaan Informasi",
+   "Konflik Kepentingan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RANS_E019_1a81ee66-b438-47e1-89b0-e79ff03ade2e-20261215224447.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami",
   "category": "Makroekonomi",
   "title": "Presiden Prabowo Paparkan [Pembubaran] 450 BUMN di G20 Miami",
@@ -54,6 +118,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483878-presiden-prabowo-paparkan-agenda-efisiensi-ekonomi-indonesia-di-forum-g20-miami"
+ },
+ {
+  "slug": "mina-laba-9m26-rp1-28-m-realisasi-dana-hmetd-baru-10-51",
+  "category": "Aksi Korporasi",
+  "title": "MINA: Laba 9M26 Rp1,28 M, [Realisasi Dana HMETD] Baru 10,51%",
+  "deck": "Public expose tahunan MINA ungkap laba bersih kuartal III 2026 berbalik positif Rp1,28 miliar, sementara dana hasil rights issue 2025 senilai Rp161,77 miliar baru terserap 10,51%.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MINA",
+   "Public Expose",
+   "Rights Issue",
+   "Realisasi Dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MINA_E003_bc9996fd-f010-496c-b867-8504abe391ee-20261215223643.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
@@ -363,6 +443,38 @@ var ARTICLES = [
    "konstruksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_3fd220c7-e5b5-4788-b071-5512974373e9-20261215175555.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-atap-proyeksi-pendapatan-2027-naik-70",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ATAP: [Proyeksi] Pendapatan 2027 Naik 70%",
+  "deck": "Materi public expose tahunan ATAP memproyeksikan pendapatan 2027 Rp34,62 miliar, naik 70 persen, ditopang sejumlah klaster perumahan baru.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ATAP",
+   "Trimitra Prawara Goldland",
+   "public expose",
+   "properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATAP_E003_a209f6db-7050-4cfa-92e4-1c199bd4d05a-20261215175351.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lucy-public-expose-pendapatan-turun-32-3-rugi-rp4-63-m",
+  "category": "Aksi Korporasi",
+  "title": "LUCY Public Expose: Pendapatan [Turun] 32,3%, Rugi Rp4,63 M",
+  "deck": "Materi public expose LUCY mengungkap pendapatan semester I 2026 turun 32,3% jadi Rp28,15 miliar, rugi bersih menyempit ke Rp4,63 miliar, dan utang ke afiliasi DWB membengkak jadi Rp29,22 miliar.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LUCY",
+   "public expose",
+   "kinerja keuangan",
+   "utang afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_LUCY_E003_ee96f050-1cac-41ae-907a-848fb6128a2b-20261215175153.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -1034,15 +1146,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEWA 17 Desember: [Laba Bersih] 9M26 Naik 114,5%",
-  "deck": "DEWA gelar Public Expose tahunan 17 Desember 2026 via Zoom; materi presentasi menunjukkan laba bersih 9M26 melonjak 114,5 persen jadi Rp513,1 miliar.",
+  "title": "Public Expose DEWA 17 Desember: [Materi] Bukit Asam Rp4,2 Triliun",
+  "deck": "Materi lengkap Public Expose DEWA 17 Desember 2026 mengungkap kontrak baru PT Bukit Asam senilai Rp4,2 triliun mulai 2027, selain laba bersih 9M26 yang naik 114,5 persen jadi Rp513,1 miliar.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DEWA",
-   "Public Expose",
    "Darma Henwa",
-   "Laporan Keuangan"
+   "Public Expose",
+   "Bukit Asam"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf",
   "sourceLabel": "IDX"
@@ -5633,15 +5745,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CLAY: Laba Bersih Rp28,6 Miliar, [Berbalik] dari Rugi",
-  "deck": "Laporan kuartal III 2026 CLAY menunjukkan laba bersih Rp28,6 miliar, berbalik dari rugi Rp3,3 miliar setahun sebelumnya, didorong lonjakan pendapatan dua hotelnya.",
+  "title": "Public Expose CLAY: Margin Kotor Naik karena [Reklasifikasi Beban]",
+  "deck": "Resume tanya jawab publik expose tahunan CLAY menyebut lonjakan margin kotor berasal dari pemindahan pos beban depresiasi, bukan murni efisiensi, serta target pertumbuhan pendapatan 10 persen pada 2027.",
   "date": "8 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "CLAY",
    "Public Expose",
-   "Citra Putra Realty",
-   "laporan keuangan"
+   "Margin Kotor",
+   "Laporan Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_CLAY_E003_ac2a962d-0daa-4d21-b3fb-314be5bc9e47-20261208182504.pdf",
   "sourceLabel": "IDX"
@@ -6406,118 +6518,6 @@ var ARTICLES = [
    "PKPU"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_POLY_E003_26c63fa4-2151-4bfe-bbb6-2b469856ff66-20261207222306.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-satukan-12-layanan-persaingan-usaha-di-portal-setara",
-  "category": "Bisnis",
-  "title": "KPPU Satukan 12 Layanan Persaingan Usaha di Portal [SETARA]",
-  "deck": "KPPU meluncurkan portal SETARA yang menggabungkan 12 layanan, dari pelaporan dugaan monopoli hingga notifikasi merger dan konsultasi kemitraan UMKM, dalam satu sistem daring.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
-  "tags": [
-   "KPPU",
-   "SETARA",
-   "persaingan usaha",
-   "UMKM"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-luncurkan-setara-12-layanan-publik-kini-terintegrasi-dalam-satu-portal",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-denda-pinjaman-online-rp755-miliar-terbesar-di-2026",
-  "category": "Bisnis",
-  "title": "KPPU Denda Pinjaman Online Rp755 Miliar, [Terbesar] di 2026",
-  "deck": "KPPU menjatuhkan total denda Rp772,7 miliar dari 12 putusan perkara sepanjang Januari-November 2026, dengan denda terbesar Rp755 miliar untuk kasus layanan pinjaman online P2P.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "KPPU",
-   "Persaingan Usaha",
-   "Pinjaman Online",
-   "Tarif Ojol"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-jatuhkan-denda-rp7272-miliar-dorong-perubahan-tarif-ojol-dan-kebijakan-daerah",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "public-expose-essa-10-des-laba-bersih-naik-140-jadi-us-51-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ESSA 10 Des: [Dividen] Rasio Capai 125%, Lanjut 2027",
-  "deck": "Risalah tanya jawab Public Expose ESSA 10 Desember ungkap rasio dividen tahun ini capai 125 persen dari laba, rencana dividen berlanjut di 2027, dan kapasitas produksi amonia tembus 2.200 ton per hari.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ESSA",
-   "Public Expose",
-   "Dividen",
-   "Kapasitas Produksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ESSA_E003_72a319ef-7f4d-4476-91b6-77d0cbcd21d0-20261207220730.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-buka-idex-2026-hubungkan-desainer-muda-ke-industri",
-  "category": "Industri",
-  "title": "Kemendag Buka [IDEx] 2026, Hubungkan Desainer Muda ke Industri",
-  "deck": "Kemendag menggelar Indonesia Design Exchange 2026 selama empat hari untuk menjodohkan desainer muda dengan pelaku industri, di tengah ekspor produk kreatif yang disebut mencapai US$5,96 miliar hingga Agustus 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
-  "tags": [
-   "ekonomi kreatif",
-   "ekspor",
-   "desain",
-   "Kemendag"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-jembatani-talenta-muda-desain-dengan-dunia-industri",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "diskon-tarif-tol-30-persen-saat-mudik-nataru-2026",
-  "category": "Bisnis",
-  "title": "Diskon Tarif Tol [30] Persen Saat Mudik Nataru 2026",
-  "deck": "Kementerian PU dan BPJT menyiapkan diskon tarif tol 30 persen di 27 ruas untuk libur Natal 2026 dan Tahun Baru 2027, guna menyebar arus kendaraan agar tak menumpuk di satu waktu.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/diskon-tarif-tol-30-persen-saat-mudik-nataru-2026.jpg",
-  "imageV": "mxdk725k",
-  "tags": [
-   "tarif tol",
-   "nataru 2026",
-   "bpjt",
-   "mudik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482431-sambut-nataru-2026-diskon-tarif-tol-30-persen-siap-diberlakukan"
- },
- {
-  "slug": "kdtn-intan-perdana-sukses-jual-500-000-saham-suara-23-88",
-  "category": "Aksi Korporasi",
-  "title": "KDTN: Intan Perdana Sukses Jual Lagi 500.000 Saham, Suara ke 23,76%",
-  "deck": "Intan Perdana Sukses kembali menjual 500.000 saham KDTN pada 14 Desember 2026 seharga Rp370, hak suara turun dari 23,80% ke 23,76%, melanjutkan rangkaian penjualan sejak 27 November.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KDTN",
-   "laporan kepemilikan",
-   "Intan Perdana Sukses"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6186-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-vktr-2026-penjualan-ev-naik-91-yoy",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose VKTR 10 Desember: [Laba Bersih] Naik 47%",
-  "deck": "Public Expose 10 Desember: laba bersih VKTR naik 47% jadi Rp12,1 miliar meski margin segmen EV turun dan saham beredar bertambah usai Rights Issue Rp3 triliun.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VKTR",
-   "Public Expose",
-   "Rights Issue",
-   "Laba Bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_VKTR_E003_854d4031-426b-4fb9-bf19-d49ba854b2ec-20261207214244.pdf",
   "sourceLabel": "IDX"
  }
 ];

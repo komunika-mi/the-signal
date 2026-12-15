@@ -3,6 +3,247 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TRIN Digelar 21 Januari 2027: [Pendaftaran] Tutup 29 Desember",
+  "deck": "TRIN menjadwalkan RUPSLB pada 21 Januari 2027, dengan pemegang saham yang berhak hadir dicatat per 29 Desember 2026 dan pemanggilan resmi 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T17:07:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E001_37790aaf-f0fb-4210-9d4b-5b2da3e2bcca-20261215170712.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TRIN",
+  "tags": [
+   "TRIN",
+   "RUPSLB",
+   "Pasar Modal",
+   "Properti"
+  ],
+  "body": [
+   "PT Perintis Triniti Properti Tbk (TRIN) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 21 Januari 2027 pukul 10.00 WIB, bertempat di Alam Sutera, Tangerang Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada Selasa, 29 Desember 2026 hingga pukul 16.00 WIB, atau pemilik saldo rekening efek di Penitipan Kolektif KSEI pada penutupan perdagangan di bursa pada tanggal yang sama. Surat pemanggilan resmi yang memuat agenda rapat akan diumumkan sehari setelahnya, pada 30 Desember 2026.",
+   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat usulan tersebut sesuai Pasal 10 ayat (7) Anggaran Dasar Perseroan serta Pasal 16 POJK 15/2020, dan harus disampaikan paling lambat Kamis, 17 Desember 2026, yaitu tujuh hari kalender sebelum tanggal pemanggilan. Rapat akan diselenggarakan melalui sarana Easy KSEI dengan fasilitas e-Proxy dan e-Voting, sehingga pemegang saham dapat memberikan kuasa kehadiran dan suara secara elektronik, baik melalui aplikasi eASY.KSEI maupun surat kuasa elektronik. Formulir kuasa dan fasilitas e-Proxy tersedia sejak tanggal pemanggilan sampai satu hari kalender sebelum rapat digelar.",
+   "Dokumen pengumuman ini ditandatangani oleh Direksi Perseroan dan belum memuat rincian mata acara RUPSLB. Agenda lengkap baru akan diungkapkan bersamaan dengan surat pemanggilan resmi pada 30 Desember 2026."
+  ],
+  "fotoAdegan": "Modern mid-rise office building exterior with glass facade in a suburban Tangerang business park, daytime",
+  "takeaway": "Pengumuman ini netral bagi TRIN karena isinya murni jadwal administratif, belum ada agenda atau keputusan korporasi yang diungkapkan sehingga dampaknya terhadap fundamental perusahaan belum bisa dinilai. RUPSLB nantinya berpotensi membahas hal-hal yang menyentuh struktur modal atau susunan pengurus, seperti perubahan jumlah saham beredar atau pengangkatan direksi dan komisaris, yang pada gilirannya memengaruhi hak suara pemegang saham, karena itu posisi kepemilikan pada tanggal pencatatan menjadi penentu siapa yang berhak bersuara. Yang perlu dipantau selanjutnya adalah surat pemanggilan resmi pada 30 Desember 2026, yang akan memuat agenda rinci rapat, serta pelaksanaan RUPSLB itu sendiri pada 21 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Batas akhir usulan mata acara dari pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Tanggal DPS, batas pencatatan pemegang saham berhak hadir"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-21",
+    "acara": "Pelaksanaan RUPSLB di Alam Sutera, Tangerang Selatan"
+   }
+  ]
+ },
+ {
+  "slug": "ratu-teken-jasa-konsultasi-ke-pjuc-rp1-2-m-wajar",
+  "category": "Aksi Korporasi",
+  "title": "RATU Teken Jasa Konsultasi ke PJUC Rp1,2 M: [Wajar]",
+  "deck": "RATU menandatangani kontrak jasa konsultasi manajemen senilai Rp1,2 miliar setahun dengan afiliasinya, PJUC, dan penilai independen menyatakan harganya wajar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:54:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_12e4c325-e371-445e-90f1-3dfe8ea4192d-20261215165442.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RATU",
+  "tags": [
+   "RATU",
+   "transaksi afiliasi",
+   "PJUC",
+   "Blok Cepu"
+  ],
+  "body": [
+   "PT Raharja Energi Cepu Tbk (RATU) menandatangani Akta Perjanjian Manajemen Konsultasi Fee Tahun 2027 Nomor 28 pada 11 Desember 2026 dengan PT Petrogas Jatim Utama Cendana (PJUC), perusahaan yang 49 persen sahamnya dimiliki RATU. Lewat kontrak ini RATU menyediakan jasa konsultasi manajemen kepada PJUC dengan nilai Rp100.391.957 per bulan, atau total Rp1.204.703.484 untuk periode 1 Januari sampai 31 Desember 2027, belum termasuk PPN. Transaksi ini tergolong transaksi afiliasi karena RATU dan PJUC memiliki jajaran direksi yang sama, selain hubungan kepemilikan saham.",
+   "PJUC adalah perusahaan yang memegang dan mengelola hak partisipasi sebesar 2,2423 persen dalam Kontrak Kerja Sama Blok Cepu. Lingkup jasa yang diberikan RATU mencakup saran manajemen, kajian rencana bisnis, masukan atas perkembangan regulasi, serta penugasan personel RATU untuk duduk sebagai direksi dan atau komisaris di PJUC. Karena nilainya hanya 0,08 persen dari ekuitas RATU per 30 September 2026 yang sebesar US$81.551.645, transaksi ini tidak masuk kategori transaksi material yang mensyaratkan persetujuan RUPS, karena ambang batas transaksi material adalah 20 persen dari ekuitas.",
+   "Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai Danar Wihandoyo dengan tanggal penilaian 9 Desember 2026, menyimpulkan transaksi ini wajar. Nilai fee bulanan RATU disebut 4,6 persen lebih rendah dari estimasi tarif pasar sebesar Rp105 juta per bulan yang dihitung dari acuan remunerasi personel setingkat direktur dan komisaris. Secara proforma, transaksi ini menambah kas dan bank RATU dari US$53.394.310 menjadi US$53.461.245, menambah ekuitas dari US$81.551.645 menjadi US$81.618.580, dan menambah pendapatan bersih dari US$40.306.158 menjadi US$40.373.093, masing-masing naik US$66.935, tanpa menimbulkan tambahan utang."
+  ],
+  "fotoAdegan": "Oil pumping jacks working in a grassy rural field in East Java under an overcast sky, access road nearby",
+  "takeaway": "Transaksi ini netral bagi fundamental RATU karena nilainya cuma 0,08 persen dari kekayaan bersih perseroan, jauh di bawah ambang yang bisa mengubah kondisi keuangan secara berarti, meski arahnya menguntungkan karena RATU menerima tambahan pendapatan tanpa menambah utang. Yang tersentuh adalah pendapatan, laba, kas, dan ekuitas RATU, yakni selisih antara total aset dengan total utang perseroan, yang menurut proyeksi penilai independen sama-sama naik sekitar US$66.935 atau setara Rp1,2 miliar sepanjang 2027, kecil dibanding total ekuitas RATU yang mencapai US$81,5 juta per akhir September 2026. Pos ini diawasi pelaku pasar karena transaksi dengan pihak berelasi rawan dipakai memindahkan keuntungan secara tidak wajar antar perusahaan dalam satu grup, dan dalam kasus ini penilai independen menyatakan fee bulanan RATU malah 4,6 persen di bawah tarif pasar untuk jasa setingkat direktur dan komisaris. Yang perlu dipantau berikutnya adalah pelaksanaan kontrak sejak mulai berlaku 1 Januari 2027 hingga berakhir 31 Desember 2027, termasuk apakah kedua pihak sepakat memperpanjangnya setelah itu.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Penandatanganan Akta Perjanjian Manajemen Konsultasi Fee 2027"
+   },
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Perjanjian mulai berlaku efektif"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Perjanjian berakhir, bisa diperpanjang"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-ratu-us-5-44-juta-ke-pjuc-cash-call-wajar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi RATU US$5,44 Juta ke PJUC: [Cash Call] Wajar",
+  "deck": "RATU mengucurkan fasilitas pembiayaan cash call US$5,44 juta kepada PJUC, perusahaan afiliasi yang 49 persen sahamnya dimiliki RATU, dan penilai independen menyatakan transaksi ini wajar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:48:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_f25e67df-ed76-46dd-9598-d7d2acd27b3a-20261215164802.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RATU",
+  "tags": [
+   "RATU",
+   "Transaksi Afiliasi",
+   "PJUC",
+   "Blok Cepu"
+  ],
+  "body": [
+   "PT Raharja Energi Cepu Tbk (RATU) menandatangani Akta Perjanjian Fasilitas Pembiayaan Cash Call Tahun 2027 Nomor 27 tanggal 11 Desember 2026 dengan PT Petrogas Jatim Utama Cendana (PJUC), perusahaan yang 49 persen sahamnya dimiliki RATU. Nilai fasilitas yang disediakan mencapai US$5.441.224. Dana ini dipakai PJUC untuk memenuhi kewajiban cash call, yaitu setoran dana yang diminta operator Blok Cepu kepada para pemegang hak partisipasi untuk membiayai proyek, sesuai Kontrak Kerja Sama dan Perjanjian Operasi Bersama di Wilayah Kerja Cepu. PJUC sendiri memegang hak partisipasi sebesar 2,2423 persen di blok tersebut.",
+   "Transaksi ini tergolong transaksi afiliasi karena RATU dan PJUC memiliki direksi yang sama, selain hubungan kepemilikan saham. Bunga yang dikenakan atas fasilitas adalah Term SOFR tenor 12 bulan ditambah margin 2 persen per tahun, dan pengembaliannya akan diambil dari 90 persen pendapatan kotor PJUC atas hak partisipasinya di Blok Cepu, setelah dikurangi biaya operasional. Karena dibiayai dari kas internal, RATU menyatakan struktur utangnya tidak berubah akibat transaksi ini.",
+   "Penilai independen, KJPP Ferdinand, Danar, Ichsan dan Rekan melalui penilai Danar Wihandoyo, menilai transaksi ini wajar dalam laporan bertanggal 9 Desember 2026. Nilai transaksi setara 6,67 persen dari ekuitas RATU per 30 September 2026, di bawah ambang 20 persen yang membuatnya masuk kategori transaksi material menurut aturan OJK. Nilai itu juga setara 10,19 persen dari kas dan setara kas RATU yang per periode sama tercatat US$53.394.310. Perseroan juga menyatakan tidak ada benturan kepentingan dalam transaksi ini, sebagaimana tertuang dalam surat direksi tanggal 2 Desember 2026."
+  ],
+  "fotoAdegan": "Onshore oil field pipelines and valves in rural East Java under overcast daylight, no people facing camera, wide shot",
+  "takeaway": "Transaksi ini netral bagi fundamental RATU, sebab dana yang dikucurkan hanya memindahkan kas menjadi piutang kepada afiliasi, tidak menambah utang baru, dan nilainya masih jauh di bawah ambang 20 persen ekuitas yang membuat sebuah transaksi dianggap material. Yang tersentuh adalah pos kas dan setara kas RATU, yang berkurang sementara sebesar 10,19 persen karena dialihkan jadi piutang ke PJUC, sementara di sisi lain RATU berpotensi mendapat tambahan pendapatan bunga dari bunga Term SOFR plus 2 persen yang dikenakan ke PJUC. Pelaku pasar biasanya mencermati pos kas semacam ini karena menunjukkan seberapa leluasa perusahaan mendanai kebutuhan lain tanpa harus berutang. Yang perlu dipantau selanjutnya adalah realisasi penarikan dana oleh PJUC berdasarkan permintaan cash call dari operator Blok Cepu, serta konsistensi pembayaran kembali fasilitas yang bersumber dari 90 persen pendapatan kotor PJUC, karena dokumen ini belum menyebut jadwal penarikan atau pelunasan yang pasti.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "hero-crossing-2-66-miliar-saham-ke-dfi-investments-63-59",
+  "category": "Aksi Korporasi",
+  "title": "HERO: [Crossing] 2,66 Miliar Saham ke DFI Investments, 63,59%",
+  "deck": "Mulgrave Corporation B.V. mengalihkan 2,66 miliar saham HERO (63,59%) ke DFI Investments Limited lewat crossing, penyelesaian paling lambat 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:47:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HERO_E019_72138370-f8e0-47d7-a2b8-c87395f1eb99-20261215164715.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HERO",
+  "tags": [
+   "HERO",
+   "Jardine Matheson",
+   "Pemegang Saham",
+   "Crossing Saham"
+  ],
+  "body": [
+   "PT DFI Retail Nusantara Tbk (HERO) menyampaikan bahwa pada 15 Desember 2026 perusahaan menerima pemberitahuan dari pemegang saham Mulgrave Corporation B.V. mengenai transaksi crossing atas 2.660.194.960 saham HERO, setara 63,59 persen dari total saham beredar. Saham tersebut dialihkan kepada DFI Investments Limited. Penyelesaian atau settlement transaksi ini direncanakan rampung selambat-lambatnya pada 17 Desember 2026.",
+   "Dalam laporannya, manajemen menjelaskan bahwa Mulgrave Corporation B.V. selaku penjual dan DFI Investments Limited selaku pembeli, serta The Dairy Farm Company Limited, sama-sama dikendalikan secara tidak langsung oleh Jardine Matheson Holdings Limited melalui sejumlah entitas perantara. Karena itu, pengalihan mayoritas saham ini tidak mengubah pihak pengendali di HERO. Perseroan menegaskan transaksi tidak berdampak negatif terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya, dan tidak ada informasi tambahan lain yang diungkapkan. Laporan ditandatangani oleh Iwan Nurdiansyah selaku Head of Corporate Secretary."
+  ],
+  "fotoAdegan": "Customers pushing shopping carts past stocked produce shelves in a busy Indonesian supermarket aisle, bright lighting",
+  "takeaway": "Laporan ini netral bagi HERO, sebab yang berpindah tangan adalah 63,59 persen saham antar dua entitas yang sama-sama berada di bawah kendali Jardine Matheson Holdings Limited, bukan pelepasan ke pihak luar atau pergantian pengendali. Yang tersentuh di sini bukan ekuitas atau laba perusahaan, melainkan struktur pemegang saham pengendali, yang tetap dipantau pelaku pasar karena menentukan arah kebijakan dan seberapa banyak saham yang benar-benar beredar bebas di pasar. Jumlah saham beredar HERO sendiri tidak berubah sama sekali akibat transaksi ini. Yang perlu ditunggu adalah penyelesaian atau settlement transaksi yang dijadwalkan rampung paling lambat 17 Desember 2026, serta kemungkinan laporan keterbukaan kepemilikan lanjutan dari DFI Investments Limited begitu proses itu tuntas.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Perseroan terima pemberitahuan crossing saham dari Mulgrave"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Batas akhir penyelesaian (settlement) transaksi"
+   }
+  ]
+ },
+ {
+  "slug": "inru-pindah-ke-papan-pemantauan-khusus-mulai-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "INRU [Pindah] ke Papan Pemantauan Khusus Mulai 16 Desember",
+  "deck": "Bursa memindahkan saham INRU dari Papan Pengembangan ke Papan Pemantauan Khusus mulai 16 Desember 2026, setelah menambahkan kriteria tidak ada pendapatan ke status ekuitas negatif yang sudah melekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:44:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_INRU_B031_943aba58-8f3b-451c-9c11-aba5266c1d8d-20261215164405.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INRU",
+  "tags": [
+   "INRU",
+   "Pemantauan Khusus",
+   "Toba Pulp Lestari",
+   "Papan Pencatatan"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa saham Toba Pulp Lestari Tbk (INRU) dipindahkan dari Papan Pengembangan ke Papan Pemantauan Khusus, efektif mulai 16 Desember 2026. Perpindahan ini tertuang dalam surat Nomor Peng-UK-00048/BEI.PLP/12-2026 yang diterbitkan Bursa pada 15 Desember 2026.",
+   "Penyebabnya adalah penambahan kriteria pemantauan khusus pada INRU. Sebelumnya saham ini sudah masuk kategori pemantauan khusus karena kriteria nomor 5, yaitu memiliki ekuitas negatif pada laporan keuangan terakhir. Bursa kini menambahkan kriteria nomor 3, yaitu perusahaan tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir dibandingkan laporan sebelumnya. Dengan tambahan ini, INRU kini tercatat dengan dua kriteria sekaligus, nomor 3 dan 5.",
+   "Penambahan kriteria ini sejalan dengan kondisi yang sudah lebih dulu terungkap dari laporan keuangan dan penjelasan resmi perusahaan. Per laporan 9 bulan 2026, Toba Pulp Lestari mencatat rugi US$129,2 juta dengan ekuitas minus US$109,3 juta. Perusahaan juga sudah mengonfirmasi ke Bursa bahwa pendapatan usaha utamanya nyaris nihil karena pabrik berhenti beroperasi."
+  ],
+  "fotoAdegan": "Idle pulp mill stacks and silent conveyor belts at an industrial paper plant, overcast sky, North Sumatra",
+  "takeaway": "Laporan ini negatif bagi Toba Pulp Lestari, karena Bursa secara resmi mengonfirmasi dua masalah sekaligus melekat pada sahamnya: tidak ada pendapatan usaha dan ekuitas negatif. Ekuitas negatif berarti total utang perusahaan sudah melebihi total asetnya, sehingga secara akuntansi modal milik pemegang saham sudah habis bahkan minus. Status papan pemantauan khusus juga biasa diikuti perubahan cara saham diperdagangkan di Bursa, misalnya lewat mekanisme lelang berkala, sehingga transaksi sahamnya bisa jadi lebih terbatas dan kurang likuid dibanding sebelumnya. Yang perlu dipantau selanjutnya adalah laporan keuangan tahun buku 2026 yang akan terbit awal tahun depan, untuk melihat apakah pendapatan dan ekuitas INRU membaik atau justru kriteria pemantauan khususnya bertambah lagi.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Perubahan Efek Bersifat Ekuitas Dalam Pemantauan Khusus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Perpindahan INRU ke Papan Pemantauan Khusus efektif berlaku"
+   }
+  ]
+ },
+ {
+  "slug": "pola-jawab-bursa-soal-volatilitas-rupslb-direncanakan-segera",
+  "category": "Aksi Korporasi",
+  "title": "POLA Jawab Bursa Soal Volatilitas: [RUPSLB] Direncanakan Segera",
+  "deck": "PT Pool Advista Finance Tbk pastikan tak ada informasi material baru di balik gejolak sahamnya, sembari menyiapkan RUPSLB dalam waktu dekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:22:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLA_E023A_2445eb19-9e0e-40de-b67f-cf25850315cd-20261215162215.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POLA",
+  "tags": [
+   "POLA",
+   "RUPSLB",
+   "Pool Advista Finance",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Pool Advista Finance Tbk (POLA) menjawab surat Bursa Efek Indonesia Nomor S-15395/BEI PP3/12-2026 tanggal 11 Desember 2026 yang meminta penjelasan atas volatilitas perdagangan sahamnya. Jawaban tertanggal 15 Desember 2026 itu ditandatangani Direktur Utama Ferianto Ferry Junarso dan Direktur merangkap Corporate Secretary Nuryatun, dengan tembusan ke Dewan Komisaris perusahaan.",
+   "Dalam suratnya, manajemen menyatakan tidak mengetahui ada informasi atau fakta material yang belum diungkap ke publik, selain dua keterbukaan informasi yang sudah pernah disampaikan investor atau Pemegang Saham Pengendali, yaitu Nomor 091/POOL/XI/2026 pada 17 November 2026 dan Nomor 096/POOL/XII/2026 pada 4 Desember 2026. Perusahaan juga mengonfirmasi mengetahui adanya aktivitas pemegang saham tertentu lewat empat laporan Biro Administrasi Efek, yakni Nomor 03 dan 04/POLA-FBR/X/26, 05/POLA-FBR/XI/26, serta 06/POLA-FBR/XII/26, yang mencatat perubahan kepemilikan saham sepanjang Oktober hingga Desember 2026. Dokumen ini tidak merinci berapa jumlah saham yang berpindah tangan dalam laporan-laporan tersebut.",
+   "Soal rencana ke depan, manajemen menyebut akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dalam waktu dekat, meski tanggal dan agendanya belum diungkapkan dalam surat ini. Di luar itu, perusahaan maupun Pemegang Saham Pengendali, setelah dikonfirmasi langsung oleh Corporate Secretary, menyatakan tidak ada rencana aksi korporasi lain yang akan memengaruhi status pencatatan saham POLA di Bursa dalam tiga bulan mendatang."
+  ],
+  "fotoAdegan": "Rows of parked motorcycles outside a multifinance branch office while customers walk in for loan consultations, morning light",
+  "takeaway": "Tanggapan ini netral bagi pemegang saham POLA, karena emiten hanya menegaskan tidak ada informasi baru yang memicu gejolak harga sahamnya, sementara rencana RUPSLB yang disebut belum punya tanggal maupun agenda resmi. Yang disentuh di sini bukan laporan keuangan seperti ekuitas atau laba per saham, melainkan struktur pemegang saham, karena empat laporan Biro Administrasi Efek yang dirujuk menunjukkan ada pergerakan kepemilikan saham sepanjang Oktober sampai Desember 2026, hal yang biasa dicermati pasar karena berpotensi mengubah siapa yang mengendalikan arah kebijakan perusahaan meski jumlah sahamnya tidak diungkap di sini. Yang perlu dipantau berikutnya adalah pengumuman resmi tanggal dan agenda RUPSLB tersebut, serta isi lengkap dua keterbukaan informasi Nomor 091/POOL/XI/2026 dan 096/POOL/XII/2026 yang dirujuk berulang kali dalam surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "mppa-suntik-modal-twi-rp4-miliar-kepemilikan-jadi-82-82",
+  "category": "Aksi Korporasi",
+  "title": "MPPA [Suntik Modal] TWI Rp4 Miliar, Kepemilikan Jadi 82,82%",
+  "deck": "MPPA menambah setoran modal Rp4 miliar ke anak usaha TWI pada 11 Desember 2026, menaikkan kepemilikannya dari 73% menjadi 82,82%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:16:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MPPA_E019_4731fb99-49eb-4502-a9de-7a95ee161c19-20261215161653.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPPA",
+  "tags": [
+   "MPPA",
+   "transaksi afiliasi",
+   "anak usaha",
+   "Tomorrow World Internasional"
+  ],
+  "body": [
+   "PT Matahari Putra Prima Tbk (MPPA) menambah penyertaan modal pada anak usahanya, PT Tomorrow World Internasional (TWI), sebesar Rp4 miliar pada 11 Desember 2026. Dengan tambahan itu, modal ditempatkan dan disetor TWI naik dari Rp7 miliar menjadi Rp11 miliar. Setelah transaksi, MPPA menguasai 82,82% saham TWI atau setara Rp9,11 miliar, sementara mitra minoritas PT Esok Lebih Indah Internasional (ELII) memegang 17,18% atau Rp1,89 miliar.",
+   "Sebelum transaksi ini, menurut dokumen yang sama, MPPA tercatat memegang 73,0% saham TWI senilai Rp5,11 miliar, sedangkan ELII memegang 23,0% senilai Rp1,89 miliar. Karena hanya MPPA yang menambah setoran, nilai saham ELII tetap di angka Rp1,89 miliar, tetapi porsi kepemilikannya turun menjadi 17,18% akibat total modal TWI yang membesar.",
+   "Perseroan menyatakan transaksi ini tergolong transaksi afiliasi berdasarkan POJK 42/2020, namun dikecualikan dari sejumlah kewajiban dalam aturan tersebut. MPPA juga menegaskan ini bukan transaksi benturan kepentingan dan tidak berdampak terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan. Laporan ditandatangani oleh Corporate Secretary MPPA, Detryanti Putri."
+  ],
+  "fotoAdegan": "Interior of a busy Indonesian hypermarket aisle, shelves stocked with goods, shoppers pushing carts under bright lighting",
+  "takeaway": "Transaksi ini netral bagi fundamental MPPA karena nilainya relatif kecil, Rp4 miliar, dan Perseroan sendiri menyatakan tidak ada dampak terhadap kondisi keuangannya. Yang bergerak di sini adalah arus kas dan struktur kepemilikan, bukan laba: dana keluar dari kas MPPA masuk sebagai modal disetor TWI, dan karena TWI sudah masuk laporan keuangan konsolidasi MPPA, suntikan ini terutama memindahkan kas dari level induk ke anak usaha sambil menaikkan porsi kepemilikan MPPA dari 73% menjadi 82,82% dan mendilusi mitra minoritas ELII dari 23% menjadi 17,18% karena ELII tidak ikut menambah setoran. Dokumen ini tidak menyebutkan agenda RUPS atau tenggat lanjutan, sehingga yang perlu dipantau adalah apakah suntikan modal ke TWI ini tercermin pada kinerja bisnis anak usaha tersebut di laporan keuangan konsolidasi MPPA berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Peningkatan modal ditempatkan dan disetor pada entitas anak Perseroan"
+ },
+ {
   "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
   "category": "BUMN",
   "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
@@ -8601,8 +8842,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ATIC: [Laba Bersih] 9M2026 Turun 12,5% Jadi Rp221 Miliar",
-  "deck": "Materi Public Expose tahunan ATIC ungkap pendapatan 9M2026 naik 17,8% jadi Rp7,6 triliun, tapi laba bersih turun 12,5% akibat beban naik dan leverage melebar.",
+  "title": "Public Expose ATIC: [Capex] Rp500 Miliar Disiapkan untuk Akuisisi 2027",
+  "deck": "Hasil Public Expose ATIC 14 Desember ungkap rencana belanja modal Rp500 miliar untuk ekspansi dan akuisisi sampai 2027, serta rights issue dan pelunasan obligasi konversi yang rampung sepanjang 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T13:59:15",
@@ -8611,21 +8852,30 @@ var ARTICLES = [
   "emiten": "ATIC",
   "tags": [
    "ATIC",
-   "Anabatic Technologies",
    "Public Expose",
-   "kinerja keuangan"
+   "Capex",
+   "Rights Issue"
   ],
   "body": [
-   "PT Anabatic Technologies Tbk (ATIC) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 9 Desember 2026, merujuk pada rencana yang telah diumumkan lewat surat tertanggal 30 November 2026. Materi ini memaparkan kinerja keuangan sembilan bulan pertama 2026 (9M2026): pendapatan neto Rp7,6 triliun, naik 17,8 persen dibandingkan periode yang sama tahun lalu, didorong penjualan hardware dan software yang melonjak 38,8 persen menjadi Rp5,78 triliun. Namun segmen IT solution & services justru turun 23,9 persen menjadi Rp1,42 triliun dan system integration anjlok 36,2 persen menjadi Rp35,6 miliar. Di sisi laba, laba bersih malah turun 12,5 persen menjadi Rp221 miliar dari Rp253 miliar pada 9M2025, karena beban usaha naik 16,6 persen dan beban pokok pendapatan ikut membesar lebih cepat dari pendapatan.",
-   "Total aset ATIC per akhir September 2026 tercatat Rp6,91 triliun, melonjak 38,1 persen dibandingkan periode yang sama tahun sebelumnya, seiring ekuitas yang tumbuh 57,8 persen menjadi Rp1,18 triliun dari Rp744 miliar. Akan tetapi rasio utang terhadap EBITDA (ukuran seberapa berat beban utang dibanding laba operasional sebelum penyusutan) melebar dari 2,2 kali menjadi 3,54 kali, dan rasio lancar (kemampuan membayar utang jangka pendek dengan aset lancar) turun dari 1,16 kali menjadi 1,07 kali. Imbal hasil atas ekuitas (ROE) pun menyusut dari 46,5 persen menjadi 23,7 persen.",
-   "Dalam bagian strategi, Anabatic memaparkan dua lini yang digadang jadi penopang pertumbuhan ke depan. Anak usaha KPSG mengembangkan chatbot berbasis kecerdasan buatan bernama ARSI, dengan pendapatan naik dari Rp13,4 miliar pada 9M2025 menjadi Rp24,6 miliar pada 9M2026, dan berencana ekspansi ke Thailand dan Jepang sambil mengklaim bisa memangkas biaya operasional pelanggan hingga 40 persen. Di lini keamanan siber, layanan Security Operations Center milik Anabatic, Defenxor, disebut tumbuh 48,4 persen dibandingkan periode yang sama tahun sebelumnya, ditopang proyeksi kenaikan belanja teknologi informasi empat bank besar RI serta rencana Otoritas Jasa Keuangan membatasi distribusi dividen bank hingga 100 persen laba agar perbankan menyisihkan lebih banyak laba ditahan untuk investasi teknologi.",
-   "Materi ini juga mencantumkan struktur pemegang saham per 31 Oktober 2026: Mega Inti Supra menguasai 29,84 persen saham ATIC, TISI Inc 22,96 persen, Artha Investama Jaya 13,94 persen, Handoko Anindya Tanuadji 8,94 persen, dan Inti Global Resources Indonesia 5,62 persen, sementara saham beredar bebas tercatat 18,71 persen dan sisanya di bawah 5 persen dipegang pihak lain."
+   "PT Anabatic Technologies Tbk (ATIC) menyampaikan Laporan Hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 15 Desember 2026, merujuk pada penyelenggaraan paparan publik yang berlangsung 14 Desember 2026 di The Ritz-Carlton Mega Kuningan dan dihadiri 20 peserta eksternal di luar manajemen dan karyawan Perseroan. Dalam sesi tanya jawab, manajemen mengungkapkan Perseroan menyiapkan belanja modal (capex) hingga Rp500 miliar sampai akhir 2027, yang diarahkan untuk memperkuat kapabilitas, memperluas portofolio bisnis, dan membuka peluang akuisisi perusahaan dengan kekayaan intelektual atau kapabilitas teknologi sendiri. Dana itu disebut berasal dari kas internal dan fasilitas pembiayaan bank.",
+   "Manajemen juga mengonfirmasi bahwa sepanjang 2026 Perseroan telah melaksanakan rights issue (penerbitan saham baru kepada pemegang saham lama) dan menyelesaikan pelunasan convertible bond, yaitu obligasi yang bisa ditukar menjadi saham, sebagai bagian dari penguatan struktur permodalan. Langkah ini sejalan dengan data neraca yang sudah dipaparkan sebelumnya: ekuitas ATIC per akhir September 2026 melonjak 57,8 persen menjadi Rp1,18 triliun, sementara liabilitas jangka panjang susut tajam 83,9 persen dibanding setahun sebelumnya. Soal penurunan laba bersih 12,5 persen menjadi Rp221 miliar pada sembilan bulan pertama 2026, manajemen menjelaskan tekanan utamanya berasal dari selisih kurs akibat pergerakan nilai tukar yang bergerak cepat sepanjang tahun, bukan dari kinerja operasional yang disebut tetap solid hingga level EBITDA. Perseroan mengklaim sudah melakukan lindung nilai (hedging) untuk memitigasi risiko itu.",
+   "Secara keseluruhan, pendapatan neto ATIC pada sembilan bulan pertama 2026 masih tumbuh 17,8 persen menjadi Rp7,6 triliun, ditopang penjualan hardware dan software yang melonjak 38,8 persen menjadi Rp5,78 triliun, sementara segmen IT solution & services turun 23,9 persen dan system integration anjlok 36,2 persen. Manajemen menyebut sebagian penurunan itu masih terkait sisa kontrak dari bisnis Mission Critical Solutions yang sudah dihentikan sejak tahun lalu, dengan nilai yang relatif kecil. Dua lini yang digadang jadi penopang pertumbuhan, chatbot berbasis kecerdasan buatan ARSI milik anak usaha KPSG dan layanan keamanan siber Defenxor, disebut terus berkembang, dengan ARSI berencana ekspansi ke Thailand dan Jepang serta Defenxor tumbuh 48,4 persen seiring rencana Otoritas Jasa Keuangan membatasi distribusi dividen bank untuk mendorong investasi teknologi perbankan.",
+   "Soal dividen yang terakhir dibagikan beberapa tahun lalu, manajemen mengatakan berharap bisa kembali membagikannya jika kondisi keuangan memungkinkan, dengan keputusan final nanti disampaikan lewat Rapat Umum Pemegang Saham. Untuk 2027, Perseroan menyebut belum ada rencana aksi korporasi baru yang bisa diumumkan secara resmi. Struktur pemegang saham per 31 Oktober 2026 tidak berubah dari paparan sebelumnya: Mega Inti Supra menguasai 29,84 persen saham ATIC, TISI Inc 22,96 persen, Artha Investama Jaya 13,94 persen, Handoko Anindya Tanuadji 8,94 persen, Inti Global Resources Indonesia 5,62 persen, saham beredar bebas 18,71 persen, dan sisanya di bawah 5 persen dipegang pihak lain."
   ],
   "fotoAdegan": "Technicians monitoring banks of server racks with blinking status lights in a dim data center control room",
-  "takeaway": "Laporan ini netral bagi Anabatic: pendapatan tumbuh dua digit dan ekuitas membesar signifikan, tapi kenaikan itu dibayangi laba bersih yang turun 12,5 persen dan rasio utang terhadap EBITDA yang melebar, sehingga belum bisa dibaca sepihak sebagai sinyal positif maupun negatif menyeluruh. Yang tersentuh adalah marjin laba bersih, yaitu porsi pendapatan yang benar-benar jadi untung, yang menyusut dari 3,91 persen ke 2,91 persen, serta rasio utang terhadap EBITDA yang naik dari 2,2 kali ke 3,54 kali, dua ukuran yang diperhatikan pasar karena menunjukkan beban utang makin berat dibanding kas operasional yang dihasilkan. Pelaku pasar juga akan mencermati realisasi ekspansi ARSI ke Thailand dan Jepang serta pertumbuhan Defenxor, karena perusahaan menyebut dua lini ini sebagai penopang pertumbuhan jangka panjang meski besarannya masih kecil dari total pendapatan. Yang perlu dipantau berikutnya adalah laporan keuangan audit penuh tahun buku 2026 serta perkembangan realisasi dua rencana ekspansi tersebut pada kuartal-kuartal mendatang.",
+  "takeaway": "Laporan hasil Public Expose ini netral bagi Anabatic: penjelasan manajemen memperjelas gambaran lama tanpa mengubah arah fundamentalnya. Yang tersentuh adalah struktur permodalan, konfirmasi bahwa rights issue dan pelunasan convertible bond (obligasi yang bisa ditukar saham) rampung tahun ini menjelaskan kenapa ekuitas ATIC melonjak dan utang jangka panjang menyusut tajam, sementara penjelasan soal selisih kurs menunjukkan tekanan ke laba bersih lebih banyak berasal dari faktor eksternal ketimbang pelemahan bisnis inti. Rencana belanja modal Rp500 miliar untuk ekspansi dan akuisisi sampai akhir 2027 juga baru sebatas rencana, belum ada target perusahaan atau nilai transaksi yang dikunci. Yang perlu dipantau berikutnya adalah realisasi rencana akuisisi dan capex tersebut, serta laporan keuangan audit penuh tahun buku 2026 yang akan mengonfirmasi dampak akhir selisih kurs terhadap laba bersih setahun penuh.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T16:09:31",
+    "ringkas": "Public Expose ATIC ungkap capex Rp500 miliar untuk ekspansi dan akuisisi sampai 2027, serta rights issue dan pelunasan convertible bond rampung 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATIC_E003_ddcd6b48-477a-47d7-adc8-85a3921a8425-20261215160933.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-15T16:09:31"
  },
  {
   "slug": "agrs-jelaskan-lonjakan-transaksi-7-desember-tidak-ada-info-material",
@@ -52450,8 +52700,8 @@ var ARTICLES = [
  {
   "slug": "heli-terbitkan-83-3-juta-saham-baru-tanpa-hmetd-danai-pear",
   "category": "Aksi Korporasi",
-  "title": "HELI Terbitkan [83,3 Juta] Saham Baru Tanpa HMETD, Danai PEAR",
-  "deck": "HELI berencana menerbitkan hingga 83,3 juta saham baru tanpa HMETD untuk mendanai akuisisi PT Putra Elang Angkasaraya, menanti RUPSLB 17 Desember 2026.",
+  "title": "PMTHMETD HELI 17 Desember: [Pemodal] Alta Internasional Borong Saham",
+  "deck": "PT Alta Internasional Indonesia ditetapkan sebagai pemodal tunggal 83,3 juta saham baru HELI, kepemilikannya naik dari 14,90 persen menjadi 22,63 persen, menjelang RUPSLB 17 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T15:22:37",
@@ -52460,18 +52710,39 @@ var ARTICLES = [
   "emiten": "HELI",
   "tags": [
    "HELI",
-   "Penambahan Modal",
    "PMTHMETD",
+   "RUPSLB",
    "Akuisisi PEAR"
   ],
   "body": [
-   "PT Jaya Trishindo Tbk (HELI) menyampaikan keterbukaan informasi mengenai rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Perseroan berencana menerbitkan sebanyak-banyaknya 83.286.238 saham baru dengan nilai nominal Rp100 per saham, atau setara maksimal 10 persen dari 832.862.387 saham yang saat ini telah ditempatkan dan disetor penuh. Jika seluruh saham baru terserap, jumlah saham beredar HELI akan naik menjadi maksimal 916.148.625 saham. Harga pelaksanaan belum ditetapkan dan baru akan diumumkan kemudian, dengan mengikuti aturan Bursa Efek Indonesia bahwa harganya paling rendah 90 persen dari rata-rata harga penutupan saham selama 25 hari bursa berturut-turut sebelum permohonan pencatatan saham baru diajukan.",
-   "Direktur Utama Edwin Widjaja menyebut dana hasil penambahan modal ini akan digunakan untuk membiayai rencana pengambilalihan saham PT Putra Elang Angkasaraya (PEAR) serta sisanya untuk modal kerja perseroan dan entitas anaknya, PT Komala Indonesia, yang menjalankan usaha jasa angkutan udara niaga tidak berjadwal dan penyewaan helikopter. Siapa pihak yang akan menyetor modal pada penerbitan saham baru ini belum diungkapkan perseroan, termasuk apakah ada hubungan afiliasi dengan pemegang saham utama HELI. Berdasarkan simulasi proforma yang disertakan, jika seluruh saham baru terserap, porsi kepemilikan pemegang saham utama akan tergerus: PT Startel Communication dari 35,05 persen menjadi 31,86 persen, PT Komala Tri Varia dari 25,87 persen menjadi 23,52 persen, PT Alta Internasional Indonesia dari 14,90 persen menjadi 13,54 persen, dan PT Avia Nusantara Khatulistiwa dari 8,40 persen menjadi 7,64 persen, sementara saham baru akan memegang porsi 9,09 persen dari total saham beredar setelah penambahan modal.",
-   "Rencana ini harus mendapat persetujuan pemegang saham independen dalam RUPSLB yang dijadwalkan pada Kamis, 17 Desember 2026. Dalam rapat yang sama, perseroan juga akan meminta persetujuan atas rencana pengambilalihan saham PEAR sebagai transaksi material, yang keterbukaan informasinya disampaikan terpisah. Setelah RUPSLB menyetujui, pelaksanaan PMTHMETD harus dilakukan paling lambat dalam dua tahun, yakni sebelum 17 Desember 2028, dan perseroan wajib mengumumkan rencana pelaksanaannya kepada publik serta OJK paling lambat lima hari kerja sebelum pelaksanaan, lalu melaporkan hasilnya, termasuk pihak penyetor dan harga saham, paling lambat dua hari kerja setelahnya."
+   "PT Jaya Trishindo Tbk (HELI) menetapkan PT Alta Internasional Indonesia, salah satu pemegang saham utamanya, sebagai satu-satunya pemodal yang akan menyerap seluruh 83.286.238 saham baru dalam rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Jika seluruh jatah terserap, kepemilikan Alta di HELI akan naik dari 14,90 persen (124.058.000 saham) menjadi 22,63 persen, tanpa mengubah status pengendali perseroan karena Alta tetap tidak memegang lebih dari 50 persen saham berhak suara.",
+   "Dana hasil penambahan modal akan dipakai sebesar Rp14,4 miliar untuk membiayai pengambilalihan 12.960 saham PT Putra Elang Angkasaraya (PEAR) milik PT Multi Angkasa Indonesia (MAI), yang mewakili 60 persen modal disetor PEAR, sementara sisa dananya dipakai sebagai setoran modal kerja bagi entitas anak HELI, PT Komala Indonesia. Harga pelaksanaan saham baru masih belum ditetapkan dan akan mengikuti aturan Bursa Efek Indonesia, yaitu paling rendah 90 persen dari rata-rata harga penutupan saham selama 25 hari bursa berturut-turut sebelum permohonan pencatatan saham baru diajukan.",
+   "Rencana ini tetap memerlukan persetujuan pemegang saham independen dalam RUPSLB yang dijadwalkan Kamis, 17 Desember 2026, sekaligus memutuskan rencana pengambilalihan saham PEAR sebagai transaksi material. Jumlah saham baru yang akan diterbitkan tetap sebanyak-banyaknya 83.286.238 saham atau 10 persen dari 832.862.387 saham yang telah beredar, sehingga total saham HELI berpotensi naik menjadi maksimal 916.148.625 saham, dengan dilusi maksimal 9,09 persen bagi pemegang saham yang tidak ikut menyetor.",
+   "Perseroan dijadwalkan melaksanakan penambahan modal ini pada 29 Desember 2026, dan wajib mengumumkan hasil pelaksanaannya, termasuk harga saham final, kepada publik dan OJK paling lambat dua hari kerja setelahnya. Perseroan juga menegaskan tidak ada hubungan afiliasi dengan MAI selaku penjual saham PEAR, dan transaksi ini tidak memerlukan persetujuan kreditur karena HELI tidak terikat perjanjian kredit maupun pembiayaan dengan pihak manapun."
   ],
   "fotoAdegan": "A civilian helicopter parked on an airport apron at dusk, ground crew in reflective vests inspecting the rotor, hangar lights glowing",
-  "takeaway": "Laporan ini netral bagi HELI, karena suntikan modal tanpa utang yang akan mendanai akuisisi PEAR dan memperkuat modal kerja berimbang dengan dilusi kepemilikan hingga 9,09 persen bagi pemegang saham yang tidak ikut menyetor, sementara harga pelaksanaan dan identitas pemodal barunya belum diketahui. Penambahan saham baru ini langsung menambah ekuitas perseroan tanpa menambah beban bunga sehingga rasio utang terhadap modal diperkirakan membaik, tetapi jumlah saham beredar yang naik dari 832,86 juta menjadi maksimal 916,15 juta membuat laba yang dibagi per lembar saham berpotensi mengecil jika laba perseroan tidak tumbuh sebanding. Yang perlu dipantau pemegang saham adalah hasil RUPSLB pada Kamis, 17 Desember 2026, yang sekaligus memutuskan rencana akuisisi PT Putra Elang Angkasaraya, serta pengumuman harga pelaksanaan dan identitas pemodal baru yang wajib disampaikan perseroan paling lambat lima hari kerja sebelum pelaksanaan, dengan batas akhir pelaksanaan keseluruhan pada 17 Desember 2028.",
-  "sentimen": "netral"
+  "takeaway": "Laporan tambahan ini netral bagi HELI: kepastian bahwa PT Alta Internasional Indonesia, pemegang saham yang sudah ada, menjadi pemodal tunggal menghilangkan ketidakpastian soal penyetor modal, tetapi juga mengonsentrasikan tambahan kepemilikan pada satu pihak yang sudah menjadi pemegang saham utama, dari 14,90 persen menjadi 22,63 persen, sementara pemegang saham lain yang tidak ikut menyetor akan terdilusi hingga 9,09 persen. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: dana segar dari Alta masuk sebagai modal tanpa menambah utang atau beban bunga sehingga rasio utang terhadap modal membaik, tetapi saham beredar yang naik dari 832,86 juta menjadi maksimal 916,15 juta bisa membuat laba yang dibagi per lembar saham mengecil jika laba perusahaan tidak tumbuh sepadan. Harga pelaksanaan saham baru belum ditetapkan dan baru mengikuti rumus 90 persen dari rata-rata harga penutupan 25 hari bursa sebelum permohonan pencatatan diajukan, sehingga besaran dilusi nilai bagi pemegang saham lain belum bisa dihitung pasti. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Kamis, 17 Desember 2026, yang sekaligus memutuskan akuisisi PT Putra Elang Angkasaraya, serta tanggal pelaksanaan penambahan modal yang dijadwalkan 29 Desember 2026.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-15T17:33:09",
+    "ringkas": "Alta Internasional ditunjuk jadi pemodal tunggal PMTHMETD HELI, kepemilikannya naik dari 14,90 persen menjadi 22,63 persen setelah menyerap seluruh saham baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HELI_E008_44c437f3-07cb-42ec-aa72-b41fc4d817dc-20261215173311.pdf",
+    "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD"
+   }
+  ],
+  "diperbarui": "2026-12-15T17:33:09",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "RUPSLB memutuskan PMTHMETD dan akuisisi PEAR"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pelaksanaan penambahan modal, penerbitan saham baru ke Alta"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "nayz-bentuk-anak-usaha-isd-rencana-inbreng-bt-berlanjut",
@@ -74046,8 +74317,8 @@ var ARTICLES = [
  {
   "slug": "prda-panggil-rupslb-23-november-agenda-stock-split-1-5",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PRDA 23 November: [Stock Split] 1:5 Disetujui",
-  "deck": "Pemegang saham Prodia Widyahusada menyetujui pemecahan saham rasio 1:5 dalam RUPSLB 23 November 2026, dengan 99,98 persen suara setuju dari kuorum 87,55 persen saham berhak suara.",
+  "title": "Stock Split PRDA 1:5: Saham Baru [Resmi] Tercatat 18 Desember",
+  "deck": "Prodia memastikan jadwal stock split 1:5: saham lama berhenti diperdagangkan 17 Desember 2026, saham baru mulai 18 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 Oktober 2026",
   "isoDate": "2026-10-30T09:46:34",
@@ -74056,17 +74327,17 @@ var ARTICLES = [
   "emiten": "PRDA",
   "tags": [
    "PRDA",
-   "RUPSLB",
    "stock split",
-   "Prodia Widyahusada"
+   "RUPSLB",
+   "jadwal saham"
   ],
   "body": [
-   "PT Prodia Widyahusada Tbk (PRDA) telah menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 23 November 2026, dan pemegang saham menyetujui rencana pemecahan saham (stock split) dengan rasio 1 banding 5. Rapat dihadiri pemegang saham yang mewakili 754.034.942 saham atau 87,55 persen dari total 861.241.400 saham berhak suara, sudah memenuhi syarat kuorum minimal separuh. Dari suara yang hadir, 99,98 persen atau 753.859.742 saham menyatakan setuju, hanya 175.000 saham tidak setuju dan 200 saham abstain. Dalam sesi tanya jawab, tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat.",
-   "Dengan persetujuan ini, setiap satu saham lama bernilai nominal Rp100 akan dipecah menjadi lima saham baru bernilai nominal Rp20 per saham. Pasal 4 ayat (1) dan (2) Anggaran Dasar turut diubah mengikuti nilai nominal baru. Setelah stock split, modal dasar Perseroan tetap Rp300 miliar tapi kini terbagi dalam 15 miliar saham bernilai nominal Rp20, sementara modal ditempatkan dan disetor sebesar Rp93,75 miliar terbagi dalam 4.687.500.000 saham. Rapat ini merupakan kelanjutan dari pemanggilan RUPSLB yang dikirim Perseroan pada 30 Oktober 2026, dengan agenda tunggal persetujuan stock split tersebut.",
-   "RUPS juga memberi wewenang kepada Direksi untuk menjalankan seluruh proses teknis stock split, termasuk menetapkan tata cara dan jadwal pelaksanaannya sesuai aturan Pasar Modal, menuangkan keputusan dalam akta notaris, dan mengubah Anggaran Dasar secara resmi. Jadwal teknis seperti tanggal efektif pencatatan saham baru belum diumumkan dalam dokumen ini dan akan ditetapkan kemudian oleh Direksi."
+   "PT Prodia Widyahusada Tbk (PRDA) memastikan jadwal teknis pelaksanaan pemecahan saham (stock split) rasio 1 banding 5 yang sudah disetujui pemegang saham dalam RUPSLB 23 November 2026. Berdasarkan dokumen keterbukaan informasi yang disampaikan ulang ke Bursa Efek Indonesia pada 15 Desember 2026, saham dengan nilai nominal lama Rp100 akan berhenti diperdagangkan di pasar reguler dan pasar negosiasi pada 17 Desember 2026, dan mulai 18 Desember 2026 saham dengan nilai nominal baru Rp20 hasil pemecahan sudah bisa diperdagangkan. Sebelum itu, Perseroan telah mengajukan permohonan pencatatan saham tambahan hasil stock split ke BEI pada 7 Desember 2026, lalu menerbitkan keterbukaan informasi mengenai pelaksanaan stock split pada 14 Desember 2026.",
+   "RUPSLB pada 23 November 2026 di Jakarta menyetujui rencana stock split ini dengan 99,98 persen suara setuju dari pemegang saham yang hadir, mewakili 87,55 persen dari total saham berhak suara Perseroan. Dengan rasio 1:5, jumlah saham Perseroan yang beredar bertambah dari 937.500.000 saham menjadi 4.687.500.000 saham, sementara nilai nominal per saham turun dari Rp100 menjadi Rp20. Modal dasar, modal ditempatkan dan disetor Perseroan tidak berubah, begitu pula persentase kepemilikan dan hak suara masing-masing pemegang saham.",
+   "Dokumen yang disampaikan Perseroan pada 15 Desember 2026 ini sebenarnya adalah penyampaian ulang pengumuman RUPSLB dan keterbukaan informasi stock split yang sebelumnya sudah diumumkan pada 15 Oktober 2026, menyusul pembaruan sistem pelaporan elektronik SPE-IDXnet serta penambahan jadwal stock split pada formulir pelaporan. Perseroan juga menyebutkan bahwa sampai saat ini pernah menjalankan program pembelian kembali saham (buyback) sejak 20 Agustus 2026 hingga 19 November 2026 menyusul fluktuasi pasar yang signifikan, dengan batas pembelian maksimal 20 persen dari modal disetor, dan tidak memiliki rencana aksi korporasi lain yang memengaruhi jumlah saham dalam enam bulan setelah stock split dilaksanakan."
   ],
   "fotoAdegan": "Medical laboratory technicians handling rows of blood sample vials on an automated diagnostic line, bright clinical lighting",
-  "takeaway": "Laporan ini netral bagi fundamental Prodia karena hasilnya hanya menegaskan apa yang sudah diperkirakan sejak pemanggilan rapat, yakni stock split murni memecah nilai saham tanpa menambah atau mengurangi kekayaan perusahaan, dan dukungan 99,98 persen suara yang hadir tidak mengubah sifat aksi korporasi ini. Yang tersentuh adalah jumlah saham beredar, yang akan menjadi lima kali lipat dari 4.687.500.000 menjadi sekitar 23,4 miliar saham, sehingga laba per saham akan terlihat lebih kecil secara angka meski laba total perusahaan tidak berubah, murni efek pembagian pecahan. Yang perlu dipantau berikutnya adalah pengumuman jadwal teknis dari Direksi, seperti tanggal efektif pencatatan saham baru di bursa, karena RUPS baru memberi wewenang pelaksanaan dan belum menetapkan tanggal pastinya.",
+  "takeaway": "Laporan ini netral bagi fundamental Prodia, karena kepastian jadwal transisi saham ini murni soal teknis pencatatan dan tidak mengubah kekayaan atau kinerja keuangan perusahaan, meski memberi kepastian waktu bagi investor yang sebelumnya hanya tahu stock split disetujui tanpa tahu kapan berlaku. Yang tersentuh adalah jumlah saham beredar, yang melonjak lima kali lipat dari 937,5 juta menjadi 4,6875 miliar lembar begitu saham baru tercatat, sehingga laba per saham akan tertulis lebih kecil secara angka murni karena pembagian pecahan, bukan karena kinerja perusahaan memburuk. Yang perlu dipantau berikutnya adalah dua tanggal transisi itu sendiri, yakni 17 Desember 2026 sebagai hari terakhir saham lama diperdagangkan dan 18 Desember 2026 sebagai hari pertama saham hasil pecahan mulai tercatat, karena di situlah penyesuaian harga dan jumlah saham benar-benar berlaku di pasar.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -74074,9 +74345,15 @@ var ARTICLES = [
     "ringkas": "RUPSLB PRDA menyetujui stock split 1:5 dengan 99,98 persen suara setuju dari kuorum 87,55 persen saham berhak suara.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_PRDA_E013_b0a01b24-afa6-451c-8ca0-34556477d597-20261124145348.pdf",
     "judulIdx": "Ringkasan Risalah RUPS"
+   },
+   {
+    "tanggal": "2026-12-15T16:19:49",
+    "ringkas": "Prodia memastikan jadwal stock split 1:5: saham lama berhenti 17 Desember, saham baru mulai diperdagangkan 18 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PRDA_E001_b30498b0-b1ac-42ff-89e6-6785e1caf36e-20261215161950.pdf",
+    "judulIdx": "Pengumuman RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T14:53:45",
+  "diperbarui": "2026-12-15T16:19:49",
   "peristiwa": "rups"
  },
  {

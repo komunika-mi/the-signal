@@ -5,6 +5,118 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB TRIN Digelar 21 Januari 2027: [Pendaftaran] Tutup 29 Desember",
+  "deck": "TRIN menjadwalkan RUPSLB pada 21 Januari 2027, dengan pemegang saham yang berhak hadir dicatat per 29 Desember 2026 dan pemanggilan resmi 30 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TRIN",
+   "RUPSLB",
+   "Pasar Modal",
+   "Properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E001_37790aaf-f0fb-4210-9d4b-5b2da3e2bcca-20261215170712.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ratu-teken-jasa-konsultasi-ke-pjuc-rp1-2-m-wajar",
+  "category": "Aksi Korporasi",
+  "title": "RATU Teken Jasa Konsultasi ke PJUC Rp1,2 M: [Wajar]",
+  "deck": "RATU menandatangani kontrak jasa konsultasi manajemen senilai Rp1,2 miliar setahun dengan afiliasinya, PJUC, dan penilai independen menyatakan harganya wajar.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RATU",
+   "transaksi afiliasi",
+   "PJUC",
+   "Blok Cepu"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_12e4c325-e371-445e-90f1-3dfe8ea4192d-20261215165442.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-ratu-us-5-44-juta-ke-pjuc-cash-call-wajar",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi RATU US$5,44 Juta ke PJUC: [Cash Call] Wajar",
+  "deck": "RATU mengucurkan fasilitas pembiayaan cash call US$5,44 juta kepada PJUC, perusahaan afiliasi yang 49 persen sahamnya dimiliki RATU, dan penilai independen menyatakan transaksi ini wajar.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RATU",
+   "Transaksi Afiliasi",
+   "PJUC",
+   "Blok Cepu"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_f25e67df-ed76-46dd-9598-d7d2acd27b3a-20261215164802.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hero-crossing-2-66-miliar-saham-ke-dfi-investments-63-59",
+  "category": "Aksi Korporasi",
+  "title": "HERO: [Crossing] 2,66 Miliar Saham ke DFI Investments, 63,59%",
+  "deck": "Mulgrave Corporation B.V. mengalihkan 2,66 miliar saham HERO (63,59%) ke DFI Investments Limited lewat crossing, penyelesaian paling lambat 17 Desember 2026.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HERO",
+   "Jardine Matheson",
+   "Pemegang Saham",
+   "Crossing Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HERO_E019_72138370-f8e0-47d7-a2b8-c87395f1eb99-20261215164715.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inru-pindah-ke-papan-pemantauan-khusus-mulai-16-desember",
+  "category": "Aksi Korporasi",
+  "title": "INRU [Pindah] ke Papan Pemantauan Khusus Mulai 16 Desember",
+  "deck": "Bursa memindahkan saham INRU dari Papan Pengembangan ke Papan Pemantauan Khusus mulai 16 Desember 2026, setelah menambahkan kriteria tidak ada pendapatan ke status ekuitas negatif yang sudah melekat.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INRU",
+   "Pemantauan Khusus",
+   "Toba Pulp Lestari",
+   "Papan Pencatatan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_INRU_B031_943aba58-8f3b-451c-9c11-aba5266c1d8d-20261215164405.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pola-jawab-bursa-soal-volatilitas-rupslb-direncanakan-segera",
+  "category": "Aksi Korporasi",
+  "title": "POLA Jawab Bursa Soal Volatilitas: [RUPSLB] Direncanakan Segera",
+  "deck": "PT Pool Advista Finance Tbk pastikan tak ada informasi material baru di balik gejolak sahamnya, sembari menyiapkan RUPSLB dalam waktu dekat.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POLA",
+   "RUPSLB",
+   "Pool Advista Finance",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLA_E023A_2445eb19-9e0e-40de-b67f-cf25850315cd-20261215162215.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mppa-suntik-modal-twi-rp4-miliar-kepemilikan-jadi-82-82",
+  "category": "Aksi Korporasi",
+  "title": "MPPA [Suntik Modal] TWI Rp4 Miliar, Kepemilikan Jadi 82,82%",
+  "deck": "MPPA menambah setoran modal Rp4 miliar ke anak usaha TWI pada 11 Desember 2026, menaikkan kepemilikannya dari 73% menjadi 82,82%.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPPA",
+   "transaksi afiliasi",
+   "anak usaha",
+   "Tomorrow World Internasional"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MPPA_E019_4731fb99-49eb-4502-a9de-7a95ee161c19-20261215161653.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
   "category": "BUMN",
   "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
@@ -4521,15 +4633,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ATIC: [Laba Bersih] 9M2026 Turun 12,5% Jadi Rp221 Miliar",
-  "deck": "Materi Public Expose tahunan ATIC ungkap pendapatan 9M2026 naik 17,8% jadi Rp7,6 triliun, tapi laba bersih turun 12,5% akibat beban naik dan leverage melebar.",
+  "title": "Public Expose ATIC: [Capex] Rp500 Miliar Disiapkan untuk Akuisisi 2027",
+  "deck": "Hasil Public Expose ATIC 14 Desember ungkap rencana belanja modal Rp500 miliar untuk ekspansi dan akuisisi sampai 2027, serta rights issue dan pelunasan obligasi konversi yang rampung sepanjang 2026.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ATIC",
-   "Anabatic Technologies",
    "Public Expose",
-   "kinerja keuangan"
+   "Capex",
+   "Rights Issue"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ATIC_E003_4eab4f0c-4e8b-4ff5-a970-09e3653995e4-20261209135917.pdf",
   "sourceLabel": "IDX"
@@ -6395,117 +6507,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3624-00.pdf-0.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "dematerialisasi-gmtd-pemegang-saham-fisik-wajib-lapor-sebelum-2030",
-  "category": "Aksi Korporasi",
-  "title": "[Dematerialisasi] GMTD: Pemegang Saham Fisik Wajib Lapor Sebelum 2030",
-  "deck": "GMTD memulai dematerialisasi saham fisik sesuai POJK 9/2025. Pemegang saham warkat wajib mengonversi sahamnya lewat BAE PT Sharestar Indonesia sebelum 6 Mei 2030.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GMTD",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GMTD_E019_56cbd904-eccb-4e3c-a620-dc0b838c40bf-20261207160155.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akuisisi-agii-7-desember-sgi-kuasai-99-9-saham-samabayu-mandala",
-  "category": "Aksi Korporasi",
-  "title": "Akuisisi AGII 7 Desember: SGI [Kuasai] 99,9% Saham Samabayu Mandala",
-  "deck": "Anak usaha AGII, SGI, membeli 48.678 saham (39,9%) PT Samabayu Mandala dari pemegang saham minoritas, menjadikan kepemilikan SGI di SBM 99,9% dan kepemilikan tidak langsung AGII 99,81%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGII",
-   "Samator Indo Gas",
-   "akuisisi",
-   "Samabayu Mandala"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_AGII_E019_45096626-8264-4125-a01b-ae2f94836e95-20261207155503.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bull-10-des-roe-naik-ke-28-2-armada-20-kapal",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BULL 10 Des: [ROE] Naik ke 28,2%, Armada 20 Kapal",
-  "deck": "Materi public expose BULL menunjukkan ROE naik ke 28,2 persen pada sembilan bulan pertama 2026 dan rencana armada bertambah jadi 20 kapal akhir tahun.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BULL",
-   "public expose",
-   "kinerja keuangan",
-   "FPSO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BULL_E003_bdbbec18-3f70-4815-8c16-fd063442f0b1-20261207155417.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pura-cgs-international-jual-2-3-juta-saham-hak-suara-ke-5-96",
-  "category": "Aksi Korporasi",
-  "title": "PURA: CGS International [Jual] 2,3 Juta Saham, Hak Suara ke 5,96%",
-  "deck": "CGS International Securities Singapore melepas 2,3 juta saham PURA pada 1 Desember 2026 seharga Rp26 per saham, hak suaranya turun dari 6,00% jadi 5,96%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PURA",
-   "kepemilikan saham",
-   "CGS International",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-6302-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "klarifikasi-bursa-gzco-3-desember-tak-ada-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "Klarifikasi Bursa GZCO 3 Desember: [Tak Ada] Fakta Material",
-  "deck": "Gozco menjawab permintaan Bursa soal lonjakan saham GZCO 3 Desember 2026: tak ada fakta material baru dan tak ada rencana aksi korporasi dalam 3 bulan ke depan.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GZCO",
-   "Gozco Plantations",
-   "unusual market activity",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GZCO_E023A_4b676c1f-3ffe-4655-9a9b-690fee6dbe06-20261207151905.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-temukan-harga-lauk-mbg-di-balikpapan-lampaui-het",
-  "category": "Bisnis",
-  "title": "KPPU Temukan Harga Lauk MBG di Balikpapan Lampaui [HET]",
-  "deck": "KPPU menemukan harga sejumlah bahan pangan program Makan Bergizi Gratis di Balikpapan melebihi harga eceran tertinggi, terutama saat hari besar keagamaan, karena pasokan lokal terbatas.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "MBG",
-   "KPPU",
-   "Balikpapan",
-   "HET"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-cermati-rantai-pasok-dan-kemitraan-program-mbg-di-balikpapan",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "tpid-sumut-siapkan-lima-langkah-jaga-harga-pangan-nataru",
-  "category": "Makroekonomi",
-  "title": "TPID Sumut Siapkan [Lima] Langkah Jaga Harga Pangan Nataru",
-  "deck": "Pemerintah pusat, Pemprov Sumatera Utara, dan Bank Indonesia menyepakati lima langkah jaga harga pangan dan empat langkah digitalisasi daerah menjelang Natal dan Tahun Baru.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/koperasi-desa.jpg",
-  "tags": [
-   "Inflasi",
-   "Sumatera Utara",
-   "TPID",
-   "Digitalisasi Daerah"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7288/sinergi-tpid-tp2dd-se-sumatera-utara-menjaga-stabilitas-harga-menjelang-hbkn-serta-mendorong-perluasan-digitalisasi-pemerintah-daerah",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

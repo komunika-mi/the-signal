@@ -657,6 +657,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "waran-bqcz6a-bq-berakhir-30-des-eksekusi-otomatis-56-seri",
+  "category": "Aksi Korporasi",
+  "title": "Waran BQCZ6A BQ Berakhir 30 Des: [Eksekusi] Otomatis 56 Seri",
+  "deck": "KISI (BQ) umumkan 56 seri waran terstruktur BQCZ6A berakhir dan dieksekusi otomatis 30 Desember 2026, dana penyelesaian cair 3 hari bursa setelahnya.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BQ",
+   "waran terstruktur",
+   "KISI",
+   "delisting"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BQ_E019_0021855e-6459-4871-981d-7511cde73e69-20261215160854.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "epac-public-expose-18-desember-mto-berlanjut-ke-right-issue",
+  "category": "Aksi Korporasi",
+  "title": "EPAC Public Expose 18 Desember: [MTO] Berlanjut ke Right Issue",
+  "deck": "Materi Public Expose Tahunan EPAC mengungkap rencana penguatan modal lewat tender offer wajib dan rights issue, serta penutupan segmen kemasan konvensional akhir tahun ini.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EPAC",
+   "Public Expose",
+   "Tender Offer Wajib",
+   "Rights Issue"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_EPAC_E003_649a980b-86f6-4d9a-8136-a1a687a0d453-20261215160548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ocap-proses-go-private-ekuitas-negatif-rp302-8-miliar",
+  "category": "Aksi Korporasi",
+  "title": "OCAP Proses [Go Private], Ekuitas Negatif Rp302,8 Miliar",
+  "deck": "Materi public expose tahunan OCAP mengungkap rugi bersih Rp25,34 miliar per September 2026 dan proses perubahan status dari perusahaan terbuka menjadi tertutup.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OCAP",
+   "Onix Capital",
+   "Go Private",
+   "Ekuitas Negatif"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OCAP_E003_a7ac788b-1ce4-4268-91a5-4c5dc50ab948-20261215152617.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
   "category": "BUMN",
   "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
@@ -6469,55 +6517,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482446-optimalisasi-infrastruktur-jadi-kunci-sukses-bisnis-jasa-internet-di-indonesia"
- },
- {
-  "slug": "ri-inggris-mulai-bahas-cepa-incar-pasar-baru",
-  "category": "Global",
-  "title": "RI-Inggris Mulai Bahas [CEPA], Incar Pasar Baru",
-  "deck": "Indonesia dan Inggris sepakat memulai pembahasan perjanjian dagang CEPA, berjalan paralel dengan proses aksesi Indonesia ke kelompok dagang CPTPP.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/ri-inggris-mulai-bahas-cepa-incar-pasar-baru.jpg",
-  "imageV": "mxdk71gc",
-  "tags": [
-   "CEPA",
-   "Indonesia-Inggris",
-   "CPTPP",
-   "perdagangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482445-indonesiainggris-siapkan-perjanjian-dagang-cepa"
- },
- {
-  "slug": "icic-temui-ksp-perkuat-investasi-tiongkok",
-  "category": "Industri",
-  "title": "ICIC Temui KSP, Perkuat Investasi [Tiongkok]",
-  "deck": "Asosiasi pengusaha Tiongkok ICIC menemui Kantor Staf Presiden untuk menjembatani investor dengan sektor infrastruktur, alat berat, dan kelautan Indonesia.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/icic-temui-ksp-perkuat-investasi-tiongkok.jpg",
-  "imageV": "mxdk71sq",
-  "tags": [
-   "ICIC",
-   "investasi Tiongkok",
-   "KSP",
-   "hilirisasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482444-dukung-asta-cita-icic-siap-jadi-jembatan-investasi-tiongkok-di-indonesia"
- },
- {
-  "slug": "public-expose-kras-10-des-laba-tw-iii-naik-246-ke-us-83-1-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KRAS 11 Des: [Target] Produksi HSM 75 Ribu Ton/Bulan",
-  "deck": "Krakatau Steel melaporkan hasil Public Expose Tahunan yang digelar 11 Desember 2026 via Zoom, dihadiri 82 peserta, mengungkap target produksi HSM dan CRM untuk 2027.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KRAS",
-   "Public Expose",
-   "Krakatau Steel",
-   "Produksi Baja"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KRAS_E003_0dade11d-5f18-43e3-a1b1-0591d8d5d123-20261207223800.pdf",
-  "sourceLabel": "IDX"
  }
 ];

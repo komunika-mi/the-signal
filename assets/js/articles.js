@@ -1206,6 +1206,117 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Peningkatan modal ditempatkan dan disetor pada entitas anak Perseroan"
  },
  {
+  "slug": "waran-bqcz6a-bq-berakhir-30-des-eksekusi-otomatis-56-seri",
+  "category": "Aksi Korporasi",
+  "title": "Waran BQCZ6A BQ Berakhir 30 Des: [Eksekusi] Otomatis 56 Seri",
+  "deck": "KISI (BQ) umumkan 56 seri waran terstruktur BQCZ6A berakhir dan dieksekusi otomatis 30 Desember 2026, dana penyelesaian cair 3 hari bursa setelahnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:08:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BQ_E019_0021855e-6459-4871-981d-7511cde73e69-20261215160854.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BQ",
+  "tags": [
+   "BQ",
+   "waran terstruktur",
+   "KISI",
+   "delisting"
+  ],
+  "body": [
+   "PT Korea Investment and Sekuritas Indonesia (BQ) selaku penerbit mengumumkan jadwal berakhirnya 56 seri waran terstruktur berkode akhiran BQCZ6A pada 15 Desember 2026. Seluruh seri ini akan dieksekusi otomatis pada tanggal pelaksanaan, yaitu Rabu, 30 Desember 2026 pukul 09.00 WIB. Sebelum itu, perdagangan waran akan berhenti pada Rabu, 23 Desember 2026 pukul 16.00 WIB, lalu disuspensi penuh mulai Senin, 28 Desember 2026 pukul 09.00 WIB sampai tanggal pelaksanaan. Waran-waran ini resmi dihapus dari daftar efek bursa (delisting) pada Senin, 4 Januari 2027 pukul 09.00 WIB.",
+   "Waran terstruktur jenis ini adalah waran beli dengan penyelesaian tunai, bukan penyerahan saham. Pada tanggal pelaksanaan, jika Jumlah Penyelesaian Tunai, yakni jumlah waran dikalikan selisih Harga Penyelesaian dikurangi Harga Pelaksanaan lalu dibagi Rasio Pelaksanaan, bernilai positif, waran otomatis dieksekusi dan dananya dibayarkan ke pemegang tanpa perlu pengajuan apa pun. Jika hasilnya nol atau negatif, waran langsung berakhir tanpa nilai dan pemegang tidak dikenai kewajiban tambahan apa pun. KSEI akan mendistribusikan dana dari KPEI ke rekening partisipan paling lambat tiga hari bursa setelah tanggal pelaksanaan.",
+   "Berikut rincian harga pelaksanaan dan rasio pelaksanaan dari 56 kode saham acuan (seluruh kode waran berakhiran BQCZ6A): AADI Rp9.427 (35,5722:1), ACES Rp420 (2,2814:1), ADMR Rp2.110 (5:1), AKRA Rp1.536 (7,727:1), AMMN Rp5.220 (15:1), AMRT Rp1.779 (7,9072:1), ANTM Rp3.988 (13,9773:1), ASII Rp6.270 (34,2869:1), BBNI Rp4.880 (15:1), BBTN Rp1.650 (8:1), BRPT Rp2.577 (9,989:1), BUKA Rp143 (1,5:1), BUMI Rp258 (2:1), CMRY Rp5.680 (15,6687:1), CTRA Rp749 (7,4947:1), CUAN Rp1.080 (8:1), DSNG Rp1.600 (8:1), ELSA Rp835 (5:1), EMTK Rp895 (6:1), ERAA Rp438 (2,3292:1), ESSA Rp765 (4,5826:1), EXCL Rp3.300 (12:1), GOTO Rp65 (1:1), HEAL Rp1.828 (7,9027:1), HRTA Rp2.880 (15:1), HRUM Rp1.130 (5:1), INDF Rp7.784 (28,7391:1), INKP Rp10.882 (39,5714:1), INTP Rp5.380 (30:1), ISAT Rp2.320 (12:1), JPFA Rp2.365 (14,1892:1), JSMR Rp3.330 (15:1), KLBF Rp1.025 (5:1), KPIG Rp138 (1:1), MAPA Rp765 (4,9675:1), MAPI Rp1.838 (4,9671:1), MBMA Rp710 (4:1), MDKA Rp3.812 (14,9277:1), MEDC Rp1.579 (4,9053:1), MIKA Rp2.000 (8:1), MYOR Rp2.219 (7,7176:1), PANI Rp9.500 (40:1), PGEO Rp1.110 (5:1), PNLF Rp310 (2,5:1), PTBA Rp3.077 (11,4653:1), PTRO Rp6.600 (25:1), PWON Rp332 (1,8952:1), RATU Rp6.850 (50:1), SIDO Rp473 (4,8476:1), SMGR Rp2.110 (12:1), SMRA Rp366 (2,4578:1), TAPG Rp1.810 (7,4455:1), TLKM Rp3.900 (12:1), TOWR Rp525 (2,5:1), UNVR Rp2.116 (7,6933:1), WIFI Rp2.497 (14,9817:1)."
+  ],
+  "fotoAdegan": "Busy pedestrian crossing in Jakarta's SCBD financial district, glass office towers reflecting morning light",
+  "takeaway": "Laporan ini netral bagi BQ karena berakhirnya waran ini mengikuti jadwal baku yang sudah ditetapkan di prospektus sejak penerbitan, bukan keputusan bisnis baru dari manajemen. Yang tersentuh adalah kewajiban penyelesaian tunai BQ sebagai penerbit: untuk waran yang harga saham acuannya berada di atas harga pelaksanaan pada 30 Desember nanti, BQ wajib membayar selisihnya ke pemegang dalam tiga hari bursa, sementara untuk yang harganya di bawah harga pelaksanaan, waran itu berakhir tanpa nilai dan BQ tidak menanggung kewajiban apa pun. Besar kecilnya kewajiban ini sepenuhnya bergantung pergerakan 56 saham acuan hingga tanggal pelaksanaan, bukan pada kinerja usaha BQ sendiri. Yang perlu dipantau berikutnya adalah penghentian perdagangan penuh pada 28 Desember 2026, tanggal pelaksanaan pada 30 Desember 2026, dan delisting resmi pada 4 Januari 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Perdagangan terakhir waran BQCZ6A"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penghentian perdagangan penuh waran BQCZ6A"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal pelaksanaan dan berakhirnya waran BQCZ6A"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Delisting waran BQCZ6A dari bursa"
+   }
+  ]
+ },
+ {
+  "slug": "epac-public-expose-18-desember-mto-berlanjut-ke-right-issue",
+  "category": "Aksi Korporasi",
+  "title": "EPAC Public Expose 18 Desember: [MTO] Berlanjut ke Right Issue",
+  "deck": "Materi Public Expose Tahunan EPAC mengungkap rencana penguatan modal lewat tender offer wajib dan rights issue, serta penutupan segmen kemasan konvensional akhir tahun ini.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T16:05:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_EPAC_E003_649a980b-86f6-4d9a-8136-a1a687a0d453-20261215160548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EPAC",
+  "tags": [
+   "EPAC",
+   "Public Expose",
+   "Tender Offer Wajib",
+   "Rights Issue"
+  ],
+  "body": [
+   "PT Megalestari Epack Sentosaraya Tbk (EPAC) akan menggelar Public Expose Tahunan 2026 pada Jumat, 18 Desember 2026. Materi yang disampaikan ke Bursa Efek Indonesia menunjukkan bahwa pemegang saham pengendali perusahaan sedang menjalani proses tender offer wajib atau mandatory tender offer (MTO) sesuai aturan pasar modal. Setelah proses itu rampung, perseroan menyiapkan tahap berikutnya berupa penambahan modal melalui rights issue atau PMHMETD, yakni penawaran saham baru kepada pemegang saham lama, dengan tujuan memperkuat struktur permodalan dan mendanai ekspansi bisnis digital printing.",
+   "Dari sisi bisnis, perseroan mengumumkan rencana transformasi besar. Mulai 31 Desember 2026, operasional segmen kemasan fleksibel konvensional di entitas induk akan dihentikan, dan seluruh kegiatan produksi dipusatkan di entitas anak, PT Epac Flexibles Indonesia, yang berbasis teknologi digital printing. Perseroan juga berencana membuka pabrik digital printing baru pada 2027. Manajemen menyebut dua tantangan utama tahun ini: penurunan daya beli konsumen yang menekan volume pesanan, serta fluktuasi kurs rupiah terhadap dolar Amerika Serikat yang menaikkan biaya bahan baku.",
+   "Perseroan juga memaparkan data pendukung strategi pertumbuhannya. Mengutip proyeksi IPF, industri kemasan nasional diperkirakan tumbuh 5 sampai 6 persen pada 2026, sementara pasar kemasan fleksibel diproyeksikan naik 4,76 persen pada 2027 menurut IMARC Group, dan segmen digital printing diperkirakan tumbuh rata-rata 5,82 persen per tahun menurut Mordor Intelligence. Sepanjang 2026, EPAC mencatat 320 pelanggan baru dan 2.135 pelanggan yang terus berulang memesan. Lima strategi yang ditetapkan manajemen adalah perluasan wilayah pemasaran, penambahan basis pelanggan lintas sektor, partisipasi dalam pameran dan seminar, optimalisasi lini produksi ketiga, serta inovasi riset dan pengembangan produk. Materi presentasi turut memuat ikhtisar laporan laba rugi dan posisi keuangan kuartal III 2026, meski rinciannya disajikan dalam tabel terpisah tanpa angka yang terbaca dalam dokumen ini."
+  ],
+  "fotoAdegan": "Factory workers inspecting large rolls of flexible packaging film on an industrial digital printing line, bright overhead lighting",
+  "takeaway": "Materi ini condong netral karena dua agenda besarnya, tender offer wajib oleh pengendali dan rencana rights issue, belum punya angka pasti soal jumlah saham atau harga sehingga dampaknya terhadap pemegang saham lama belum bisa diukur. Yang tersentuh ke depan adalah jumlah saham beredar dan laba per saham, sebab rights issue berarti perusahaan menjual saham baru kepada pemegang saham lama secara proporsional, dan kalau ada yang tidak ikut menebus jatahnya, porsi kepemilikan serta laba per sahamnya bisa terdilusi alias mengecil karena dibagi ke jumlah saham yang lebih banyak. Tender offer wajib sendiri adalah kewajiban pemegang saham pengendali baru untuk menawar beli sisa saham publik sesuai aturan OJK, sehingga prosesnya justru memberi opsi keluar bagi pemegang saham minoritas yang tidak sepakat dengan arah baru perusahaan. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada Jumat, 18 Desember 2026, rampungnya tender offer wajib yang belum ada tenggat pasti di dokumen ini, dan efektifnya penghentian segmen kemasan konvensional pada 31 Desember 2026 saat operasional dipusatkan ke platform digital printing.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Penghentian operasional segmen kemasan konvensional"
+   }
+  ]
+ },
+ {
+  "slug": "ocap-proses-go-private-ekuitas-negatif-rp302-8-miliar",
+  "category": "Aksi Korporasi",
+  "title": "OCAP Proses [Go Private], Ekuitas Negatif Rp302,8 Miliar",
+  "deck": "Materi public expose tahunan OCAP mengungkap rugi bersih Rp25,34 miliar per September 2026 dan proses perubahan status dari perusahaan terbuka menjadi tertutup.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T15:26:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OCAP_E003_a7ac788b-1ce4-4268-91a5-4c5dc50ab948-20261215152617.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OCAP",
+  "tags": [
+   "OCAP",
+   "Onix Capital",
+   "Go Private",
+   "Ekuitas Negatif"
+  ],
+  "body": [
+   "PT Onix Capital Tbk (OCAP) menyampaikan materi public expose tahunan 2026 yang memperlihatkan Perseroan tidak mencatat pendapatan usaha sama sekali sejak 2024 hingga September 2026. Penyebabnya adalah suspensi anak usaha Perseroan, PT Onix Sekuritas, yang selama ini menjadi sumber pendapatan utama grup. Akibatnya, rugi bersih OCAP terus berlanjut, yaitu Rp12,46 miliar pada 2024, membengkak jadi Rp29,31 miliar sepanjang 2025, dan sudah mencapai Rp25,34 miliar hanya dalam sembilan bulan pertama 2026.",
+   "Dari sisi neraca, total utang OCAP per September 2026 tercatat Rp308,93 miliar, jauh melampaui total asetnya yang cuma Rp6,08 miliar, sehingga modal atau ekuitas perusahaan sudah minus sekitar Rp302,8 miliar. Kondisi ini memburuk dibanding akhir 2025, saat total utang Rp286,95 miliar berbanding total aset Rp9,43 miliar, dan akhir 2024 ketika total utang Rp251,43 miliar berbanding total aset Rp3,27 miliar. Salah satu pendorong rugi adalah utang subordinasi dalam dolar Amerika Serikat senilai US$4,5 juta yang nilainya di laporan keuangan membengkak karena kurs naik dari Rp16.782 menjadi Rp17.998 per dolar, ditambah utang serupa dalam dolar Singapura sebesar SGD6,9 juta yang kursnya naik dari Rp13.068,57 menjadi Rp14.072,48. Kombinasi ini membuat rugi selisih kurs yang belum terealisasi mencapai Rp20,2 miliar hingga September 2026, setelah Rp20,68 miliar sepanjang 2025 dan Rp6,41 miliar pada 2024.",
+   "Dalam materi yang sama, Perseroan menyebut sepanjang 2026 sedang berproses mengubah status dari perusahaan terbuka menjadi perusahaan tertutup, dengan berkoordinasi bersama Otoritas Jasa Keuangan, Kustodian Sentral Efek Indonesia, Balai Harta Peninggalan, dan Bursa Efek Indonesia. Sebagai upaya mengatasi kendala dan memperbaiki kinerja, manajemen mengaku melakukan efisiensi biaya, yang antara lain terlihat dari turunnya beban usaha anak perusahaan. Dokumen ini ditandatangani secara elektronik oleh Mauritius Ray selaku Corporate Secretary OCAP, merujuk pada surat sebelumnya bernomor 66/CS-OCAP/XII/2026 tanggal 10 Desember 2026 soal rencana penyelenggaraan public expose tahunan."
+  ],
+  "fotoAdegan": "Empty brokerage trading floor with rows of idle computer terminals and chairs, dim fluorescent lighting, afternoon light through blinds",
+  "takeaway": "Laporan ini NEGATIF bagi pemegang saham publik OCAP karena sumber pendapatan utama grup, Onix Sekuritas, sudah disuspensi hampir tiga tahun tanpa tanda pemulihan, sementara rugi terus berlanjut setiap periode. Yang paling perlu diperhatikan adalah ekuitas, yaitu selisih antara semua aset dan semua utang perusahaan, karena di situlah masalahnya paling terlihat: per September 2026 utang OCAP mencapai Rp308,9 miliar sementara asetnya cuma Rp6,08 miliar, sehingga ekuitasnya sudah minus sekitar Rp302,8 miliar, lebih buruk dari tahun-tahun sebelumnya. Sebagian rugi juga berasal dari utang dalam dolar AS dan dolar Singapura yang nilainya di pembukuan ikut naik begitu kurs rupiah melemah terhadap keduanya, meski ini baru rugi di atas kertas selama utangnya belum dibayar. Yang perlu dipantau selanjutnya adalah kelanjutan rencana OCAP mengubah status dari perusahaan terbuka menjadi tertutup, yang menurut dokumen ini masih dikoordinasikan dengan OJK, KSEI, Balai Harta Peninggalan, dan BEI tanpa tenggat waktu yang disebutkan Perseroan.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
   "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
   "category": "BUMN",
   "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
@@ -61224,8 +61335,8 @@ var ARTICLES = [
  {
   "slug": "roti-jadwalkan-rupslb-15-desember-catat-batas-pendaftaran",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ROTI 15 Desember: [Agenda] Tarik 514 Juta Saham Treasuri",
-  "deck": "Pemanggilan resmi RUPSLB ROTI 15 Desember 2026 mengungkap agenda: penarikan 514.213.400 saham treasuri (8,31%) dan pergantian direksi usai mundurnya Arief Alfanto.",
+  "title": "RUPSLB ROTI: [Disetujui] Penarikan 514 Juta Saham & Direktur Baru",
+  "deck": "RUPSLB ROTI, 15 Desember 2026, menyetujui penarikan maksimal 514.213.400 saham treasuri (8,31%) lewat pengurangan modal dan mengangkat Joy Suranta Tarigan sebagai direktur baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T08:42:14",
@@ -61239,13 +61350,13 @@ var ARTICLES = [
    "pergantian direksi"
   ],
   "body": [
-   "PT Nippon Indosari Corpindo Tbk (ROTI) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 23 November 2026, dengan dua agenda utama. Agenda pertama adalah persetujuan penarikan saham treasuri sebanyak-banyaknya 514.213.400 lembar, setara 8,31 persen dari modal ditempatkan dan disetor perseroan, melalui pengurangan modal sekaligus mengubah pasal 4 ayat 2 Anggaran Dasar. Agenda kedua adalah persetujuan perubahan susunan direksi, menyusul pengunduran diri Arief Alfanto sebagai Direktur yang sudah diumumkan sejak 28 Oktober 2026.",
-   "RUPSLB akan digelar pada Selasa, 15 Desember 2026 pukul 10.00 WIB di Peony Tulip Room, Lantai 5, Hotel Mulia, Jalan Asia-Afrika, Senayan, Jakarta. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham hingga Jumat, 20 November 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan perseroan sebelumnya.",
-   "Perseroan mengimbau pemegang saham berpartisipasi secara elektronik melalui fasilitas eASY.KSEI atau memberikan kuasa kepada PT Raya Saham Registra selaku biro administrasi efek yang ditunjuk. Pendaftaran daring untuk hadir fisik dibuka mulai 24 November 2026 sampai 15 Desember 2026, surat kuasa fisik harus diterima BAE paling lambat Selasa, 8 Desember 2026, sementara penyampaian e-Proxy melalui eASY.KSEI dapat dilakukan hingga Senin, 14 Desember 2026 pukul 12.00 WIB.",
-   "Agenda penarikan saham treasuri ini merupakan kelanjutan dari program pembelian kembali saham yang sudah diungkapkan perseroan dalam keterbukaan informasi pada 6 November 2026. RUPSLB ini sebelumnya baru diumumkan sebatas jadwal dan belum memuat agenda, di tengah laporan laba bersih ROTI yang anjlok 59 persen pada kuartal III 2026."
+   "RUPSLB PT Nippon Indosari Corpindo Tbk (ROTI) pada Selasa, 15 Desember 2026, menyetujui dua agenda utama dengan suara mayoritas di atas 99,99 persen. Pemegang saham yang hadir mewakili 5.271.593.856 saham, atau 93,76 persen dari seluruh saham berhak suara. Agenda pertama, penarikan permanen saham treasuri sebanyak-banyaknya 514.213.400 lembar (8,31 persen dari modal ditempatkan dan disetor) lewat pengurangan modal, disetujui 99,9991 persen suara. Agenda kedua, pergantian direksi menyusul mundurnya Arief Alfanto dan pengangkatan Joy Suranta Tarigan sebagai direktur baru, disetujui 99,9828 persen suara.",
+   "Berdasarkan salinan surat keterangan notaris Kumala Tjahjani Widodo (dokumen hasil pindaian, sehingga angkanya perlu dibaca hati-hati), modal ditempatkan dan disetor ROTI turun dari Rp123,73 miliar menjadi Rp113,45 miliar, sejalan dengan penarikan maksimal 514.213.400 saham bernilai nominal Rp20 per saham. Pasal 4 ayat 2 Anggaran Dasar perseroan turut diubah untuk mencerminkan jumlah saham beredar yang baru.",
+   "Dengan pengangkatan ini, susunan Direksi ROTI menjadi Wendy Sui Cheng Yap (Presiden Direktur), Arlina Sofia, Indrayana, Joy Suranta Tarigan, dan Victor Nesa Benedict, semuanya menjabat hingga 30 Juni 2030. Susunan Dewan Komisaris tidak berubah, yaitu Benny Setiawan Santoso (Presiden Komisaris), Jaka Prasetya, Anand Kumar, serta dua komisaris independen, Sik Wei Tjien dan Rini Trisna.",
+   "Agenda penarikan saham treasuri ini merupakan kelanjutan dari program pembelian kembali saham yang diungkapkan perseroan sejak 6 November 2026, dan sudah melalui tahap pemanggilan resmi RUPSLB pada 23 November 2026. Agenda pergantian direksi menindaklanjuti pengunduran diri Arief Alfanto yang diumumkan sejak 28 Oktober 2026, di tengah laporan laba bersih ROTI yang anjlok 59 persen pada kuartal III 2026."
   ],
   "fotoAdegan": "Workers packaging fresh bread loaves on a conveyor belt inside a bright industrial bakery facility",
-  "takeaway": "Pemanggilan ini condong positif bagi ROTI, karena agenda utamanya adalah menghapus permanen saham treasuri sebanyak-banyaknya 514.213.400 lembar, setara 8,31 persen dari modal ditempatkan dan disetor, lewat pengurangan modal. Saham treasuri adalah saham yang sebelumnya dibeli balik oleh perseroan dari pasar dan disimpan tanpa diperdagangkan; jika ditarik permanen seperti ini, jumlah saham beredar mengecil sehingga laba bersih yang sama akan dibagi ke saham yang lebih sedikit, yang secara matematis mendongkrak laba per saham. Agenda kedua, persetujuan pergantian direksi menyusul mundurnya Arief Alfanto, sifatnya administratif karena sudah diumumkan sejak 28 Oktober 2026 dan nama kandidat penggantinya belum disebut dalam dokumen ini. Yang perlu dipantau pemegang saham adalah keputusan resmi dalam RUPSLB pada 15 Desember 2026, serta tenggat kuasa elektronik (e-Proxy) pada 14 Desember 2026 pukul 12.00 WIB dan kuasa fisik ke PT Raya Saham Registra pada 8 Desember 2026, karena baru di rapat itu seluruh agenda ini disahkan atau tidak.",
+  "takeaway": "Keputusan RUPSLB ini condong positif bagi ROTI, karena pemegang saham benar-benar mengesahkan penghapusan permanen hingga 514.213.400 saham treasuri dengan suara nyaris bulat, 99,9991 persen setuju. Saham treasuri adalah saham yang sebelumnya dibeli balik perseroan dari pasar dan disimpan tanpa diperdagangkan; begitu ditarik permanen lewat pengurangan modal, jumlah saham beredar mengecil sekitar 8,31 persen, sehingga laba bersih yang sama ke depan akan dibagi ke saham yang lebih sedikit dan secara matematis mendongkrak laba per saham tanpa perseroan perlu menambah laba riil. Pergantian direktur dari Arief Alfanto ke Joy Suranta Tarigan bersifat administratif karena empat direktur lain dan seluruh komisaris tetap pada posisinya. Yang perlu dipantau berikutnya adalah realisasi pengurangan modal ini dalam laporan keuangan kuartal mendatang, mengingat laba bersih ROTI sempat anjlok 59 persen pada kuartal III 2026, sehingga efek kenaikan laba per saham dari berkurangnya jumlah saham beredar perlu diuji terhadap kinerja laba yang sesungguhnya.",
   "sentimen": "positif",
   "pembaruan": [
    {
@@ -61253,9 +61364,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB ROTI mengungkap agenda penarikan 514,2 juta saham treasuri (8,31%) dan pergantian direksi, digelar 15 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ROTI_E002_0cf0061a-6e45-420e-b079-079aa375787c-20261123100310.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-15T17:04:25",
+    "ringkas": "RUPSLB ROTI 15 Desember 2026 menyetujui penarikan 514.213.400 saham treasuri dan pengangkatan Joy Suranta Tarigan sebagai direktur baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ROTI_E013_b90ad759-3df5-468b-bbf1-9183c3cb116d-20261215170427.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-23T10:03:08",
+  "diperbarui": "2026-12-15T17:04:25",
   "jadwal": [
    {
     "tanggal": "2026-11-20",
@@ -65249,8 +65366,8 @@ var ARTICLES = [
  {
   "slug": "pans-umumkan-rupslb-pemegang-saham-tercatat-18-november-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PANS 11 Desember: [Agenda] Ganti Komisaris, Ubah Anggaran Dasar",
-  "deck": "Surat pemanggilan resmi RUPSLB Panin Sekuritas (PANS) terbit 19 November 2026, mengungkap agenda: pergantian komisaris dan perubahan anggaran dasar menyesuaikan KBLI 2025.",
+  "title": "RUPSLB PANS 11 Desember: [Setuju] Komisaris Mundur, AD Diubah",
+  "deck": "RUPSLB Panin Sekuritas (PANS) pada 11 Desember 2026 menyetujui pengunduran diri Presiden Komisaris Mumin Ali Gunawan dan perubahan anggaran dasar menyesuaikan KBLI 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T10:45:03",
@@ -65260,17 +65377,17 @@ var ARTICLES = [
   "tags": [
    "PANS",
    "RUPSLB",
-   "Dewan Komisaris",
+   "Komisaris",
    "Anggaran Dasar"
   ],
   "body": [
-   "Panin Sekuritas Tbk (PANS) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 19 November 2026. Surat ini akhirnya mengungkap dua agenda rapat: pertama, persetujuan perubahan susunan Dewan Komisaris sehubungan dengan pengunduran diri salah satu anggota komisaris; kedua, persetujuan perubahan Anggaran Dasar pasal 3 tentang maksud, tujuan, dan kegiatan usaha perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025), yakni penyesuaian klasifikasi atas kegiatan usaha yang memang sudah dijalankan perseroan.",
-   "RUPSLB tetap dijadwalkan pada Jumat, 11 Desember 2026 pukul 10.00 WIB di Panin Bank Building Lantai 4, Jalan Jenderal Sudirman, Senayan, Jakarta, dan berlangsung secara fisik sekaligus elektronik lewat aplikasi eASY.KSEI. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per Rabu, 18 November 2026, sebagaimana sudah diumumkan sebelumnya.",
-   "Bagi pemegang saham yang tidak bisa hadir langsung, kuasa dapat diberikan secara elektronik melalui eASY.KSEI kepada PT Sinartama Gunita selaku Biro Administrasi Efek, dengan batas waktu pemberian kuasa sampai Kamis, 10 Desember 2026 pukul 11.00 WIB, atau satu hari kerja sebelum rapat. Kuasa tertulis manual juga tetap bisa diunduh dari situs web perseroan dan dibawa saat rapat.",
-   "Surat pemanggilan ditandatangani oleh Indra Christanto selaku Presiden Direktur dan disampaikan oleh Prama Nugraha selaku Corporate Secretary, merujuk pada surat pemberitahuan rencana RUPS sebelumnya tertanggal 4 November 2026."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Panin Sekuritas Tbk (PANS) yang digelar Jumat, 11 Desember 2026, menyetujui kedua agenda yang diajukan. Rapat dihadiri pemegang saham yang mewakili 511.948.165 saham atau 71,96 persen dari seluruh saham dengan hak suara sah perseroan.",
+   "Pada agenda pertama, pemegang saham menyetujui pengunduran diri Mumin Ali Gunawan sebagai Presiden Komisaris Perseroan, terhitung sejak rapat ditutup, dengan 99,99 persen suara setuju dan 0,0131 persen tidak setuju. Dengan pengunduran diri ini, susunan Dewan Komisaris Panin Sekuritas berubah menjadi: Presiden Komisaris lowong, Wakil Presiden Komisaris Aries Liman, Komisaris Kun Mawira, Komisaris Independen Peter Setiono, dan Komisaris Independen Mustofa. Berdasarkan surat keputusan Dewan Komisaris tertanggal 9 November 2026, tugas dan wewenang Presiden Komisaris untuk sementara dijalankan oleh Aries Liman selaku Wakil Presiden Komisaris, sampai ada pengganti definitif yang diangkat.",
+   "Pada agenda kedua, pemegang saham menyetujui perubahan pasal 3 Anggaran Dasar Perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025), dengan 99,735 persen suara setuju, 0,0213 persen tidak setuju, dan 0,2437 persen abstain. Perubahan ini hanya menyesuaikan kode klasifikasi atas kegiatan usaha yang memang sudah dijalankan perseroan, bukan perluasan atau perubahan lini usaha, sehingga tidak tunduk pada aturan transaksi material OJK (POJK 17/2020).",
+   "Rencana RUPSLB ini pertama kali diumumkan Panin Sekuritas pada 4 November 2026, kemudian surat pemanggilan resmi terbit 19 November 2026 yang mengungkap kedua agenda tersebut. Pemegang saham yang berhak hadir dalam rapat adalah yang namanya tercatat dalam Daftar Pemegang Saham per 18 November 2026."
   ],
   "fotoAdegan": "A modern high-rise office building facade in Jakarta's financial district, pedestrians walking past the entrance in late afternoon light.",
-  "takeaway": "Pemanggilan ini condong netral bagi Panin Sekuritas karena kedua agenda yang akhirnya terungkap sifatnya administratif dan rutin, yaitu pergantian satu komisaris akibat pengunduran diri, dan penyesuaian pasal anggaran dasar agar cocok dengan klasifikasi lapangan usaha baru KBLI 2025 atas bisnis yang memang sudah dijalankan perseroan, bukan perluasan atau perubahan lini usaha. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba per saham, melainkan tata kelola perusahaan, yakni siapa yang mengawasi jalannya direksi lewat kursi dewan komisaris, dan payung hukum kegiatan usaha lewat anggaran dasar; pelaku pasar memperhatikan pergantian pengurus karena bisa menandakan arah strategi baru, meski di sini belum ada nama pengganti yang diumumkan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 11 Desember 2026, yang akan menentukan siapa komisaris pengganti dan apakah perubahan anggaran dasar disetujui, dengan batas pemberian kuasa elektronik sampai 10 Desember 2026 pukul 11.00 WIB.",
+  "takeaway": "Hasil RUPSLB ini condong netral bagi Panin Sekuritas karena dua keputusan yang disahkan sifatnya administratif, bukan perubahan arah bisnis atau beban keuangan baru. Yang tersentuh hanya tata kelola, yakni siapa yang mengawasi direksi lewat kursi komisaris, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga dampaknya ke kinerja usaha praktis tidak ada. Yang perlu dipantau berikutnya adalah siapa yang akhirnya diangkat sebagai Presiden Komisaris definitif menggantikan Mumin Ali Gunawan, karena untuk saat ini kursi itu hanya dijalankan sementara oleh Aries Liman berdasarkan surat keputusan Dewan Komisaris 9 November 2026, serta proses pendaftaran akta perubahan anggaran dasar ke Kementerian Hukum.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -65278,9 +65395,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan RUPSLB PANS terbit, agenda terungkap: pergantian komisaris dan perubahan anggaran dasar menyesuaikan KBLI 2025.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/8d4cfbfd5e_60ef7b13ab.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-15T15:48:22",
+    "ringkas": "RUPSLB PANS menyetujui pengunduran diri Presiden Komisaris Mumin Ali Gunawan dan perubahan anggaran dasar menyesuaikan KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PANS_E013_6093ee9c-66f1-489f-8bbd-20de8d76cf9d-20261215154825.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-19T15:46:06",
+  "diperbarui": "2026-12-15T15:48:22",
   "jadwal": [
    {
     "tanggal": "2026-11-18",

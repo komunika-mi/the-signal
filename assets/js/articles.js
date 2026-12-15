@@ -3,6 +3,100 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "polu-lepas-70-saham-omi-divestasi-senilai-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "POLU Lepas 70% Saham OMI: [Divestasi] Senilai Rp100 Juta",
+  "deck": "PT Golden Flower Tbk (POLU) melepas 70% saham anak usaha non-aktif OMI ke dua individu senilai total Rp100 juta sesuai nilai nominal saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T14:51:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_b68e45a6-6ea4-4e80-aeb9-6d3eda157f23-20261215145143.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POLU",
+  "tags": [
+   "POLU",
+   "divestasi",
+   "anak usaha",
+   "Golden Flower"
+  ],
+  "body": [
+   "PT Golden Flower Tbk (POLU) menjual dan mengalihkan 70% kepemilikan sahamnya di PT Oracle Medika Indonesia (OMI) kepada dua individu, Ervyne dan Beatrice Mayoshe, pada 15 Desember 2026. Sebanyak 600.000 saham dengan nilai nominal Rp60 juta dialihkan kepada Ervyne, sementara 400.000 saham dengan nilai nominal Rp40 juta dialihkan kepada Beatrice Mayoshe. Total transaksi untuk 1 juta saham atau 70% kepemilikan di OMI itu bernilai nominal Rp100 juta.",
+   "Manajemen POLU menyatakan pelepasan ini merupakan hasil evaluasi strategi bisnis Perseroan, yang menilai keberadaan OMI sebagai anak usaha sudah tidak lagi selaras dengan arah pengembangan dan fokus usaha POLU di industri garmen. Dokumen juga menyebut OMI berstatus non aktif alias tidak lagi menjalankan operasional.",
+   "Perseroan menegaskan transaksi ini tidak memberikan dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha POLU. Laporan keterbukaan informasi ini ditandatangani oleh Direktur Utama Teny Siti Febryani dan disampaikan kepada Otoritas Jasa Keuangan dengan tembusan ke PT Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Rows of idle sewing machines in a quiet garment factory hall, dusty afternoon light through high windows",
+  "takeaway": "Laporan ini condong netral bagi POLU karena anak usaha yang dilepas sudah tidak beroperasi dan nilai transaksinya hanya sekitar Rp100 juta, jauh dari skala yang bisa mengguncang kondisi keuangan perusahaan. Pos yang tersentuh di sini adalah ekuitas, yaitu nilai penyertaan Perseroan pada anak usaha yang tercatat di neraca, karena setelah pelepasan ini OMI tidak lagi ikut dikonsolidasikan dalam laporan keuangan POLU. Pelaku pasar biasanya mencermati perubahan struktur anak usaha karena bisa menandakan perampingan bisnis, tapi di kasus ini dampaknya kecil sebab OMI memang sudah non-aktif sebelum dilepas. Yang perlu dipantau berikutnya adalah laporan keuangan kuartalan POLU mendatang untuk melihat bagaimana pelepasan ini tercatat, karena dokumen keterbukaan ini tidak menyebutkan tanggal closing transaksi atau agenda RUPS terkait.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penjualan dan Pengalihan Saham Anak Usaha"
+ },
+ {
+  "slug": "polu-lepas-99-saham-gfa-divestasi-senilai-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "POLU Lepas 99% Saham GFA: [Divestasi] Senilai Rp100 Juta",
+  "deck": "PT Golden Flower Tbk (POLU) melepas 99% saham anak usahanya, GFA Sentosa Indonesia, ke PT Nakula Investama Indonesia senilai hampir Rp100 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T14:43:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_ee419ffc-4957-4ad9-ba80-caf14a5cff83-20261215144314.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POLU",
+  "tags": [
+   "POLU",
+   "divestasi",
+   "anak usaha",
+   "Golden Flower"
+  ],
+  "body": [
+   "PT Golden Flower Tbk (POLU) menjual dan mengalihkan 99% saham anak usahanya, PT GFA Sentosa Indonesia (GFA), kepada PT Nakula Investama Indonesia pada 15 Desember 2026. Transaksi ini mencakup 999.999 lembar saham dengan nilai nominal total Rp99.999.999, atau hampir Rp100 juta.",
+   "Perseroan menyebut keputusan ini diambil berdasarkan evaluasi strategi bisnis, yang menilai keberadaan GFA sebagai anak usaha sudah tidak selaras lagi dengan arah pengembangan dan fokus usaha POLU. Dokumen juga mencatat bahwa GFA saat ini berstatus non aktif. Perseroan menegaskan tidak ada dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya dari transaksi ini. Laporan ditandatangani oleh Direktur Utama Teny Siti Febryani.",
+   "Pelepasan GFA ini merupakan laporan kedua soal divestasi anak usaha non aktif yang disampaikan POLU pada hari yang sama, setelah sebelumnya Perseroan juga melaporkan pelepasan 70% saham anak usaha lain, OMI, dengan nilai transaksi yang juga sekitar Rp100 juta."
+  ],
+  "fotoAdegan": "Rows of industrial sewing machines in a garment factory, workers stitching fabric under bright fluorescent lighting",
+  "takeaway": "Laporan ini netral bagi POLU karena nilai transaksinya sangat kecil, hampir Rp100 juta, dan anak usaha yang dilepas memang sudah tidak beroperasi, sehingga tidak mengubah kondisi keuangan Perseroan secara berarti. Yang tersentuh hanya pos ekuitas, yaitu nilai investasi pada anak usaha yang dihapus dari pembukuan, bukan arus kas atau laba operasional, jadi dampaknya ke kinerja inti POLU minim. Yang perlu dicermati adalah polanya: ini divestasi kedua anak usaha non aktif yang dilaporkan POLU pada 15 Desember 2026 yang sama, setelah pelepasan 70% saham OMI, sehingga pasar perlu menunggu apakah ada pembersihan anak usaha tidak aktif lainnya yang menyusul dari Perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penjualan dan Pengalihan SahamAnak Usaha"
+ },
+ {
+  "slug": "direksi-bike-berubah-presiden-direktur-baru-per-11-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direksi BIKE Berubah: [Presiden Direktur] Baru per 11 Desember",
+  "deck": "RUPS BIKE pada 14 Desember 2026 mengangkat Reymondus W Triseptoari sebagai Direktur Utama baru menggantikan Erick Kusuma, disertai pergantian direktur dan komisaris lainnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "15 Desember 2026",
+  "isoDate": "2026-12-15T14:42:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BIKE_E036_68b08dc7-be17-4249-a1f4-3a9cfdd2e9a6-20261215144229.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "perubahan pengurus",
+   "direksi",
+   "komisaris"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Saham PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) pada 14 Desember 2026 menyetujui perombakan jajaran direksi dan komisaris, berlaku efektif 11 Desember 2026 untuk masa jabatan lima tahun hingga 11 Desember 2031. Reymondus W Triseptoari diangkat sebagai Direktur Utama baru menggantikan Erick Kusuma. Muhamad Kuswandi diangkat kembali sebagai Direktur untuk periode kedua, sementara Sintami diangkat sebagai Direktur baru menggantikan Nadila Syafira. Satu kursi direksi yang sebelumnya dijabat Andrew Mulyadi dikosongkan, artinya ia tidak lagi menjadi anggota direksi.",
+   "Di Dewan Komisaris, Sendi diangkat kembali sebagai Komisaris Utama untuk periode kedua. Statusnya tercatat sebagai komisaris terafiliasi, bukan komisaris independen. Chen Qianshu diangkat sebagai komisaris baru menggantikan Muhammad Reagy Sukmana, dengan status komisaris independen, melanjutkan kursi independen yang sama seperti pendahulunya."
+  ],
+  "fotoAdegan": "Technicians inspecting rows of industrial battery storage racks inside a power facility, overhead cables, fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif bagi BIKE, karena perombakan besar di jajaran direksi dan komisaris, termasuk pergantian direktur utama dan hilangnya satu kursi direksi, terjadi hanya tiga hari setelah RUPSLB yang menunda pinjaman afiliasi Rp1,1 triliun dari PMJ dan mengubah haluan bisnis perusahaan menjadi holding, pola yang biasanya dibaca pasar sebagai tanda ketidakstabilan tata kelola di tengah tekanan keuangan. Perubahan pengurus tidak langsung mengubah angka di laporan keuangan seperti ekuitas atau arus kas, tetapi menentukan siapa yang akan mengeksekusi keputusan besar perusahaan ke depan, termasuk nasib pinjaman PMJ yang sempat tertunda dan rencana transformasi menjadi holding. Yang perlu dipantau berikutnya adalah arah kebijakan Direktur Utama baru Reymondus W Triseptoari terhadap dua agenda yang masih menggantung itu, mengingat masa jabatan pengurus baru ini berjalan hingga 11 Desember 2031.",
+  "sentimen": "negatif",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-11",
+    "acara": "Mulai masa jabatan direksi dan komisaris baru"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "RUPS menyetujui perubahan pengurus"
+   },
+   {
+    "tanggal": "2031-12-11",
+    "acara": "Akhir masa jabatan direksi dan komisaris baru"
+   }
+  ]
+ },
+ {
   "slug": "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
   "category": "Aksi Korporasi",
   "title": "WBSA: Anak Usaha Beli 4 Kapal [Rp44 Miliar]",
@@ -63143,8 +63237,8 @@ var ARTICLES = [
  {
   "slug": "oasa-rombak-rencana-pakai-dana-rights-issue-rp469-5-miliar",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB OASA 11 Desember: [Panggilan] Resmi, Dana Rp469,5 M",
-  "deck": "OASA resmi memanggil RUPSLB 11 Desember 2026 dengan agenda tunggal persetujuan realokasi dana rights issue Rp469,5 miliar; kuasa elektronik ditutup 10 Desember pukul 12.00 WIB.",
+  "title": "RUPSLB OASA 11 Desember: [Realokasi Dana] Rp469,5 M Disetujui",
+  "deck": "RUPSLB OASA menyetujui realokasi dana rights issue Rp469,5 miliar pada 11 Desember 2026, dihadiri pemegang saham mewakili 73,34 persen hak suara, tanpa suara menolak atau abstain.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T14:06:44",
@@ -63154,17 +63248,17 @@ var ARTICLES = [
   "tags": [
    "OASA",
    "RUPSLB",
-   "Right Issue",
-   "Maharaksa Biru Energi"
+   "rights issue",
+   "realokasi dana"
   ],
   "body": [
-   "PT Maharaksa Biru Energi Tbk (OASA) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 19 November 2026. Rapat akan digelar Jumat, 11 Desember 2026, pukul 14.00 hingga 15.00 WIB secara hybrid di Treasury Tower, District 8 SCBD, Jakarta, dengan satu-satunya agenda: persetujuan perubahan penggunaan dana hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I) sesuai POJK Nomor 40 Tahun 2025. Pemegang saham yang tercatat per 18 November 2026 berhak hadir atau memberi suara. Bagi yang ingin memberi kuasa lewat sistem elektronik eASY.KSEI kepada biro administrasi efek PT Sinartama Gunita, batas waktunya Kamis, 10 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat; opsi lain adalah memberi kuasa fisik langsung di kantor perusahaan.",
-   "Panggilan ini menyusul Tambahan Keterbukaan Informasi yang dirilis perusahaan pada tanggal yang sama, 19 November 2026, yang mengungkap bahwa dana rights issue sebesar Rp598,862 miliar, hasil penjualan 5.988.620.000 saham baru seharga Rp100 per saham berdasarkan prospektus 30 Desember 2022, sudah pernah diubah peruntukannya sekali lewat RUPSLB 30 November 2023. RUPSLB 11 Desember 2026 ini akan memutuskan perubahan kedua, berupa realokasi total sekitar Rp469,5 miliar dari dana tersebut.",
-   "Rincian realokasi yang diajukan: Rp69 miliar tetap mengalir lewat PT Indoplas Makmur Lestari ke PT Indoplas Karya Energi untuk persiapan proyek Fasilitas Pengolahan Sampah Antara (FPSA) DKI Jakarta Wilayah Layanan Barat sekaligus modal kerja grup. Rp340,5 miliar yang semula untuk PT Telesys Indonesia dikhususkan untuk pembangunan atau pembelian Pembangkit Listrik Tenaga Mesin Gas dan Pembangkit Listrik Tenaga Diesel di Indonesia bagian Barat dan Tengah. Rp40 miliar yang semula untuk proyek IKN dialihkan ke modal kerja anak usaha untuk FPSA DKI Jakarta dan pembangunan pabrik Wood Chip PT Mentari Biru Energi di Bangka Belitung. Rp20 miliar yang semula untuk proyek PSEL Semarang kini sepenuhnya untuk pabrik Wood Chip tersebut serta modal kerja grup.",
-   "Dasar hukum perubahan ini adalah Pasal 16 ayat 1 huruf a POJK Nomor 40 Tahun 2025 tentang Penggunaan Dana Hasil Penawaran Umum. Perusahaan mencatat bahwa penyertaan modal ke anak usaha dalam rencana ini tergolong transaksi dengan pihak berafiliasi, karena entitas penerima dana adalah anak perusahaan OASA sendiri. Dana yang belum terealisasi direncanakan habis dipakai paling lambat 30 Juni 2027."
+   "PT Maharaksa Biru Energi Tbk (OASA) resmi mengantongi persetujuan pemegang saham untuk mengubah penggunaan dana hasil rights issue sebesar Rp469,5 miliar. Keputusan ini diambil dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Jumat, 11 Desember 2026, pukul 14.20 hingga 15.06 WIB di Treasury Tower, SCBD, Jakarta. Rapat dihadiri pemegang saham yang mewakili 4.654.960.935 saham atau 73,34 persen dari seluruh saham berhak suara, dan seluruhnya menyatakan setuju tanpa ada suara menolak maupun abstain.",
+   "Dana yang direalokasi ini berasal dari Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (rights issue) senilai Rp598,862 miliar yang terkumpul dari penjualan 5.988.620.000 saham baru seharga Rp100 per saham pada akhir 2022. Dana itu sudah pernah diubah peruntukannya sekali lewat RUPSLB 30 November 2023, dan keputusan 11 Desember 2026 ini menjadi perubahan kedua.",
+   "Rincian realokasi yang disetujui: Rp69 miliar tetap mengalir lewat PT Indoplas Makmur Lestari ke PT Indoplas Karya Energi untuk persiapan proyek Fasilitas Pengolahan Sampah Antara (FPSA) DKI Jakarta Wilayah Layanan Barat sekaligus modal kerja grup. Rp340,5 miliar yang semula untuk PT Telesys Indonesia kini dikhususkan untuk pembangunan atau pembelian Pembangkit Listrik Tenaga Mesin Gas dan Pembangkit Listrik Tenaga Diesel di Indonesia bagian Barat dan Tengah. Rp40 miliar yang semula untuk proyek IKN dialihkan ke modal kerja anak usaha untuk FPSA DKI Jakarta dan pembangunan pabrik Wood Chip PT Mentari Biru Energi di Bangka Belitung. Rp20 miliar yang semula untuk proyek PSEL Semarang kini sepenuhnya untuk pabrik Wood Chip tersebut serta modal kerja grup.",
+   "Perubahan ini merujuk Pasal 16 ayat 1 huruf a POJK Nomor 40 Tahun 2025 tentang Penggunaan Dana Hasil Penawaran Umum. Perusahaan mencatat penyertaan modal ke anak usaha dalam rencana ini tergolong transaksi dengan pihak berafiliasi, karena entitas penerima dana adalah anak perusahaan OASA sendiri. Dana yang belum terealisasi direncanakan habis dipakai paling lambat 30 Juni 2027. Notaris Andalia Farida menyebut salinan akta berita acara rapat masih dalam proses penyelesaian dan ringkasan ini disampaikan mendahului salinan akta tersebut."
   ],
   "fotoAdegan": "A front loader stacking wood chips at an open-air biomass processing yard, hazy industrial afternoon light, no readable signage",
-  "takeaway": "Panggilan resmi RUPSLB ini masih condong negatif bagi pemegang saham OASA, karena substansinya tetap sama dengan temuan sebelumnya: dana rights issue Rp598,8 miliar yang sudah dua kali dialihkan dari proyek bernama jelas menjadi payung modal kerja yang lebih luas. Yang tersentuh adalah pos alokasi modal, yakni bagaimana kas hasil penjualan saham baru pada 2022 itu dipakai perusahaan, karena publik makin sulit melacak proyek mana yang benar-benar berjalan begitu dana itu bercampur dengan modal kerja grup. Dokumen ini menambahkan satu kepastian prosedural baru: pemegang saham yang ingin memberi kuasa secara elektronik lewat eASY.KSEI harus melakukannya paling lambat Kamis, 10 Desember 2026 pukul 12.00 WIB, sehari sebelum rapat. Yang perlu dipantau berikutnya adalah hasil pemungutan suara RUPSLB pada Jumat, 11 Desember 2026, karena persetujuan pemegang saham adalah syarat sah bagi perubahan penggunaan dana ini menurut POJK 40/2025.",
+  "takeaway": "Persetujuan ini tetap condong negatif bagi pemegang saham OASA, karena substansi yang disahkan sama dengan temuan sebelumnya: dana rights issue Rp598,8 miliar yang kini dua kali dialihkan dari proyek bernama jelas menjadi payung modal kerja yang lebih luas, dan kini sudah final secara hukum lewat RUPSLB. Yang tersentuh adalah pos alokasi modal, yakni bagaimana kas hasil penjualan saham baru pada 2022 itu dipakai perusahaan, karena publik makin sulit melacak proyek mana yang benar-benar berjalan begitu dana itu bercampur dengan modal kerja grup dan mengalir ke transaksi antar anak usaha dalam satu grup yang sama. Rapat berlangsung mulus, dihadiri 73,34 persen hak suara dan disetujui bulat tanpa penolakan atau abstain, yang menunjukkan pemegang saham mayoritas tidak keberatan dengan perubahan ini. Yang perlu dipantau berikutnya adalah realisasi dana paling lambat 30 Juni 2027, serta salinan akta notaris resmi yang menurut notaris masih dalam proses penyelesaian saat ringkasan ini diterbitkan.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -63178,18 +63272,16 @@ var ARTICLES = [
     "ringkas": "OASA menerbitkan panggilan resmi RUPSLB 11 Desember 2026, dengan tenggat kuasa elektronik 10 Desember pukul 12.00 WIB.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/92111d7703_24356b1485.pdf",
     "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-15T14:46:37",
+    "ringkas": "RUPSLB OASA menyetujui realokasi dana rights issue Rp469,5 miliar pada 11 Desember 2026, disetujui bulat tanpa penolakan atau abstain.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OASA_E013_6e03b013-0b75-4cef-bb7d-490a3cf4a8ef-20261215144639.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-19T20:53:45",
+  "diperbarui": "2026-12-15T14:46:37",
   "jadwal": [
-   {
-    "tanggal": "2026-12-10",
-    "acara": "Batas akhir pemberian kuasa elektronik lewat eASY.KSEI"
-   },
-   {
-    "tanggal": "2026-12-11",
-    "acara": "RUPSLB memutuskan perubahan penggunaan dana PMHMETD I"
-   },
    {
     "tanggal": "2027-06-30",
     "acara": "Batas akhir realisasi dana PMHMETD I yang belum terpakai"

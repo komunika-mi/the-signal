@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "polu-lepas-70-saham-omi-divestasi-senilai-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "POLU Lepas 70% Saham OMI: [Divestasi] Senilai Rp100 Juta",
+  "deck": "PT Golden Flower Tbk (POLU) melepas 70% saham anak usaha non-aktif OMI ke dua individu senilai total Rp100 juta sesuai nilai nominal saham.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POLU",
+   "divestasi",
+   "anak usaha",
+   "Golden Flower"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_b68e45a6-6ea4-4e80-aeb9-6d3eda157f23-20261215145143.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "polu-lepas-99-saham-gfa-divestasi-senilai-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "POLU Lepas 99% Saham GFA: [Divestasi] Senilai Rp100 Juta",
+  "deck": "PT Golden Flower Tbk (POLU) melepas 99% saham anak usahanya, GFA Sentosa Indonesia, ke PT Nakula Investama Indonesia senilai hampir Rp100 juta.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POLU",
+   "divestasi",
+   "anak usaha",
+   "Golden Flower"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_ee419ffc-4957-4ad9-ba80-caf14a5cff83-20261215144314.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "direksi-bike-berubah-presiden-direktur-baru-per-11-desember",
+  "category": "Aksi Korporasi",
+  "title": "Direksi BIKE Berubah: [Presiden Direktur] Baru per 11 Desember",
+  "deck": "RUPS BIKE pada 14 Desember 2026 mengangkat Reymondus W Triseptoari sebagai Direktur Utama baru menggantikan Erick Kusuma, disertai pergantian direktur dan komisaris lainnya.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "perubahan pengurus",
+   "direksi",
+   "komisaris"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BIKE_E036_68b08dc7-be17-4249-a1f4-3a9cfdd2e9a6-20261215144229.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
   "category": "Aksi Korporasi",
   "title": "WBSA: Anak Usaha Beli 4 Kapal [Rp44 Miliar]",
@@ -6453,55 +6501,6 @@ var ARTICLES = [
    "divestasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4427-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jaringan-telkom-di-papua-pulih-bertahap-dua-titik-menyusul",
-  "category": "BUMN",
-  "title": "Jaringan Telkom di Papua [Pulih] Bertahap, Dua Titik Menyusul",
-  "deck": "BTS Telkomsel di Jayapura, Maybrat, dan Timika sudah normal, sementara Sorong dan Manokwari ditargetkan pulih 7-8 Desember 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/jaringan-telkom-di-papua-pulih-bertahap-dua-titik-menyusul.jpg",
-  "imageV": "mxd00qx7",
-  "tags": [
-   "Telkom",
-   "Papua",
-   "Telkomsel",
-   "IndiHome"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482373-layanan-berangsur-pulih-telkomgroup-kebut-pemulihan-jaringan-terdampak-di-papua"
- },
- {
-  "slug": "atla-direksi-yophi-iswanto-jual-34-9-juta-saham-suara-16-37",
-  "category": "Aksi Korporasi",
-  "title": "ATLA: Direksi Yophi Iswanto [Jual] 34,9 Juta Saham, Suara 16,37%",
-  "deck": "Direksi ATLA Yophi Kurniawan Iswanto melepas 34,875 juta saham lewat perjanjian jual-beli kembali pada 4 Desember 2026, hak suaranya turun dari 16,93% menjadi 16,37%.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATLA",
-   "laporan kepemilikan",
-   "direksi",
-   "repo saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-3380-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-ifii-10-desember-laba-bersih-9m2026-naik-2-7",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose IFII: Beban Pengapalan Naik, [Laba Usaha] Tertekan",
-  "deck": "Laporan hasil paparan publik IFII mengungkap laba usaha sembilan bulan 2026 tertekan beban pengapalan yang melonjak ke Rp171 miliar, meski laba bersih tetap naik 2,7 persen.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IFII",
-   "Public Expose",
-   "Laba Usaha",
-   "MDF"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IFII_E003_3b0a0baa-b164-44de-adc5-0131523f7a12-20261207135134.pdf",
   "sourceLabel": "IDX"
  }
 ];

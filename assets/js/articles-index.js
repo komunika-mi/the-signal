@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
+  "category": "BUMN",
+  "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
+  "deck": "BULOG menyalurkan 1.920 ton beras dan 13.000 paket sembako untuk pemulihan Papua Pegunungan pascakerusuhan, bersamaan kunjungan kerja Wakil Presiden Amran Sulaiman.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan.jpg",
+  "imageV": "mxofemk6",
+  "tags": [
+   "BULOG",
+   "Papua Pegunungan",
+   "Bantuan Pangan",
+   "Wapres Amran"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/14/wapres-amran-dan-bulog-turun-langsung-percepat-pemulihan-papua-pegunungan-melalui-bantuan-beras-dan-sembako/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "bulog-salurkan-1-920-ton-beras-untuk-pemulihan-wamena",
+  "category": "BUMN",
+  "title": "BULOG Salurkan [1.920] Ton Beras untuk Pemulihan Wamena",
+  "deck": "BULOG mengalokasikan total 1.920 ton beras darurat dan reguler bagi korban kerusuhan Wamena, dengan realisasi tahap darurat baru 55,63 persen per 13 Desember.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/bulog-salurkan-1-920-ton-beras-untuk-pemulihan-wamena.jpg",
+  "imageV": "mxofepfm",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Papua Pegunungan",
+   "Bantuan Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/14/dipimpin-wapres-amran-dirut-bulog-ikuti-rapat-percepatan-pemulihan-wamena/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "kasus-akuisisi-golden-eagle-energy-masuk-pemeriksaan-lanjutan",
+  "category": "Bisnis",
+  "title": "Kasus Akuisisi Golden Eagle Energy Masuk Pemeriksaan [Lanjutan]",
+  "deck": "KPPU melanjutkan perkara dugaan keterlambatan notifikasi akuisisi saham Golden Eagle Energy oleh Geo Energy Investama ke tahap Pemeriksaan Lanjutan, setelah Terlapor membantah tuduhan tersebut.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "akuisisi",
+   "Golden Eagle Energy",
+   "Geo Energy Investama"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/terlapor-bantah-dugaan-keterlambatan-notifikasi-akuisisi-golden-eagle-energy",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
   "slug": "polu-lepas-70-saham-omi-divestasi-senilai-rp100-juta",
   "category": "Aksi Korporasi",
   "title": "POLU Lepas 70% Saham OMI: [Divestasi] Senilai Rp100 Juta",
@@ -21,6 +73,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "anda-resmi-melantai-di-bei-himpun-dana-rp316-76-miliar",
+  "category": "Pasar Modal",
+  "title": "ANDA Resmi Melantai di BEI, Himpun Dana [Rp316,76] Miliar",
+  "deck": "Perusahaan jasa pertambangan Andalan Artha Primanusa resmi IPO di BEI dengan dana Rp316,76 miliar, sahamnya langsung menyentuh batas kenaikan maksimum pada hari pertama.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/anda-resmi-melantai-di-bei-himpun-dana-rp316-76-miliar.jpg",
+  "imageV": "mxofepw4",
+  "tags": [
+   "IPO",
+   "BEI",
+   "ANDA",
+   "jasa pertambangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483785-anda-resmi-melantai-di-bei-raup-dana-ipo-rp31676-miliar"
+ },
+ {
   "slug": "polu-lepas-99-saham-gfa-divestasi-senilai-rp100-juta",
   "category": "Aksi Korporasi",
   "title": "POLU Lepas 99% Saham GFA: [Divestasi] Senilai Rp100 Juta",
@@ -35,6 +104,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_ee419ffc-4957-4ad9-ba80-caf14a5cff83-20261215144314.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kementrans-gandeng-kampus-atasi-konflik-lahan-transmigrasi",
+  "category": "Bisnis",
+  "title": "Kementrans Gandeng Kampus Atasi [Konflik] Lahan Transmigrasi",
+  "deck": "Lewat forum TED, Kementerian Transmigrasi mengajak kementerian lain dan kalangan akademisi merumuskan penyelesaian sengketa lahan, termasuk masalah data HPL dan SHM yang tumpang tindih.",
+  "date": "15 Desember 2026",
+  "image": "assets/img/kementrans-gandeng-kampus-atasi-konflik-lahan-transmigrasi.jpg",
+  "imageV": "mxofeq9p",
+  "tags": [
+   "transmigrasi",
+   "sengketa lahan",
+   "Viva Yoga Mauladi",
+   "Kementrans"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483784-lewat-ted-kementrans-perkuat-kolaborasi-global-untuk-atasi-konflik-lahan-transm"
  },
  {
   "slug": "direksi-bike-berubah-presiden-direktur-baru-per-11-desember",
@@ -278,7 +364,7 @@ var ARTICLES = [
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
   "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
   "date": "15 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -1670,7 +1756,7 @@ var ARTICLES = [
   "title": "Business Matching Kemendag Capai [US$364,72] Juta hingga November",
   "deck": "Kemendag mencatat hasil business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November 2026, dengan US$77,46 juta sudah berupa pesanan pembelian nyata.",
   "date": "12 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/kopi-roasting.jpg",
   "tags": [
    "Kemendag",
    "UMKM",
@@ -6421,86 +6507,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7288/sinergi-tpid-tp2dd-se-sumatera-utara-menjaga-stabilitas-harga-menjelang-hbkn-serta-mendorong-perluasan-digitalisasi-pemerintah-daerah",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "uang-primer-adjusted-ri-melambat-ke-4-3-pada-november",
-  "category": "Moneter",
-  "title": "Uang Primer Adjusted RI Melambat ke [4,3%] pada November",
-  "deck": "Pertumbuhan uang primer adjusted Bank Indonesia melambat jadi 4,3 persen pada November 2026, dari 7,0 persen bulan sebelumnya, dengan nilai Rp2.227,5 triliun.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/ruang-dealing.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "uang primer",
-   "likuiditas",
-   "moneter"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826526.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "dividen-interim-skrn-rp6-per-saham-cair-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim SKRN Rp6 per Saham, [Cair] 22 Desember",
-  "deck": "Superkrane Mitra Utama (SKRN) membagikan dividen interim Rp6 per saham, total Rp42,7 miliar, dibayarkan 22 Desember 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SKRN",
-   "dividen interim",
-   "aksi korporasi",
-   "jadwal dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_SKRN_E007_7b129bb6-cae7-4561-97bc-12ce5d778c8d-20261207144934.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "soal-volatilitas-saham-bmbl-tidak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "Soal Volatilitas Saham, BMBL: [Tidak Ada] Informasi Material",
-  "deck": "BEI meminta penjelasan BMBL atas lonjakan transaksi sahamnya. Perseroan menjawab tidak ada informasi atau rencana apa pun yang belum diungkapkan.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMBL",
-   "volatilitas saham",
-   "keterbukaan informasi",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BMBL_E023A_943bb21b-8347-4c54-b1c6-6206ff9e12d9-20261207143205.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar",
-  "category": "BUMN",
-  "title": "PNM Raih Penghargaan Reputasi ASEAN Lewat Program [Mekaar]",
-  "deck": "PNM meraih penghargaan ASEAN Corporate Reputation Leadership 2026 atas konsistensi menjalankan program pemberdayaan perempuan prasejahtera, Mekaar.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/pnm-raih-penghargaan-reputasi-asean-lewat-program-mekaar.jpg",
-  "imageV": "mxd00qjb",
-  "tags": [
-   "PNM",
-   "Mekaar",
-   "APCR 2026",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482378-pnm-raih-penghargaan-asean-corporate-reputation-leadership-apcr-2026"
- },
- {
-  "slug": "plan-direksi-antonyo-jual-2-8-juta-saham-via-repo-suara-ke-0-36",
-  "category": "Aksi Korporasi",
-  "title": "PLAN: Direksi Antonyo [Jual] 2,8 Juta Saham via Repo, Suara ke 0,36%",
-  "deck": "Direksi PLAN lepas 2,8 juta saham via repo dua hari beruntun, hak suaranya tergerus ke 0,36 persen setelah sebelumnya juga turun akhir November.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PLAN",
-   "laporan kepemilikan",
-   "insider",
-   "divestasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-07122026-4427-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
  }
 ];

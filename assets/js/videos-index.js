@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "iVm9iAu4rvM",
+  "title": "Fasilitas PSEL Palembang Jadi Solusi Atasi Sampah",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Fasilitas Pengolahan Sampah menjadi Energi Listrik (PSEL) di Keramasan, Sumatera Selatan, mulai beroperasi sebagai solusi baru pengelolaan sampah Kota Palembang.",
+  "takeaway": "Beroperasinya fasilitas PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis pengolahan limbah di daerah."
+ },
+ {
   "id": "kU4umEb7fSg",
   "title": "Kemenkeu: Pemerintah Belum Ambil Alih Utang Whoosh",
   "category": "BUMN",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "DPR RI resmi mengesahkan Rancangan Undang-Undang Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna ke-14 Masa Sidang II Tahun Sidang 2026-2027 di Kompleks Parlemen.",
   "takeaway": "Pengesahan UU Kadin ini penting bagi pelaku usaha karena menata ulang kelembagaan representasi dunia dagang dan industri nasional."
- },
- {
-  "id": "taOtQ5m4dNg",
-  "title": "Bapisus Kunjungi Koperasi Merah Putih di Boyolali",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Kepala Bapisus Aris Marsudiyanto mengunjungi Koperasi Desa Merah Putih di Boyolali dan mendorong manajer koperasi memperbaiki kinerja, di tengah lebih dari 30 ribu koperasi serupa yang kini beroperasi di berbagai daerah.",
-  "takeaway": "Perkembangan ribuan koperasi desa ini penting bagi pembaca karena menyangkut penguatan ekonomi berbasis desa dan akses permodalan bagi pelaku usaha kecil."
  }
 ];

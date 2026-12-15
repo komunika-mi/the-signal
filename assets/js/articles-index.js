@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",
+  "category": "Makroekonomi",
+  "title": "RI Pangkas [145] Regulasi Pupuk, Kejar Tutup 1.000 BUMN 2027",
+  "deck": "Di KTT G20 Miami, Presiden Prabowo memaparkan pemangkasan 145 aturan distribusi pupuk dan target menutup 1.000 BUMN pada Agustus 2027 sebagai bagian reformasi struktural Indonesia.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/bongkar-muat-truk.jpg",
+  "tags": [
+   "G20 Miami",
+   "Deregulasi",
+   "BUMN",
+   "Reformasi Struktural"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7307/ktt-g20-miami-2026-indonesia-dorong-pertumbuhan-ekonomi-inklusif-melalui-deregulasi-dan-reformasi-struktural",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",
   "category": "Aksi Korporasi",
   "title": "DKFT Jelaskan ke Bursa: Data Pengendali dan SID [Dikoreksi]",
@@ -6502,22 +6518,6 @@ var ARTICLES = [
    "Produksi Baja"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_KRAS_E003_0dade11d-5f18-43e3-a1b1-0591d8d5d123-20261207223800.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-poly-10-desember-pkpu-7-gugatan-ditolak",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose POLY 10 Desember: [Disclaimer] karena Ekuitas Negatif",
-  "deck": "Hasil Public Expose POLY ungkap opini disclaimer dipicu defisiensi modal: liabilitas jangka pendek lampaui aset lancar, tanpa dukungan dana pemegang saham pengendali untuk 2026.",
-  "date": "7 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLY",
-   "Asia Pacific Fibers",
-   "Public Expose",
-   "PKPU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_POLY_E003_26c63fa4-2151-4bfe-bbb6-2b469856ff66-20261207222306.pdf",
   "sourceLabel": "IDX"
  }
 ];

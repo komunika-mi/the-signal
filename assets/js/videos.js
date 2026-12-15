@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "iVm9iAu4rvM",
+  "title": "Fasilitas PSEL Palembang Jadi Solusi Atasi Sampah",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Fasilitas Pengolahan Sampah menjadi Energi Listrik (PSEL) di Keramasan, Sumatera Selatan, mulai beroperasi sebagai solusi baru pengelolaan sampah Kota Palembang.",
+  "takeaway": "Beroperasinya fasilitas PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis pengolahan limbah di daerah.",
+  "terbit": "2026-12-15T16:03:46+00:00"
+ },
+ {
   "id": "kU4umEb7fSg",
   "title": "Kemenkeu: Pemerintah Belum Ambil Alih Utang Whoosh",
   "category": "BUMN",

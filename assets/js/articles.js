@@ -3,6 +3,393 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
+  "deck": "Kioson menggelar public expose tahunan Senin, 21 Desember 2026 pukul 14.00 WIB, memaparkan penjualan neto yang turun 55 persen namun rugi menyusut 63 persen pada sembilan bulan pertama 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:55:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KIOS_E003_dfe6a71b-f732-420e-8213-9be094124e76-20261216165559.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KIOS",
+  "tags": [
+   "KIOS",
+   "public expose",
+   "laporan keuangan",
+   "Kioson"
+  ],
+  "body": [
+   "PT Kioson Komersial Indonesia Tbk (KIOS) akan menggelar Public Expose Tahunan 2026 pada Senin, 21 Desember 2026, pukul 14.00 WIB hingga selesai, secara daring melalui Zoom. Materi paparan disampaikan ke Bursa Efek Indonesia melalui surat Nomor 74/KIOS-BEI/XII/2026 tertanggal 16 Desember 2026 yang ditandatangani Direktur Utama Ornela Bartin Sutan Giri, merujuk pemberitahuan rencana paparan publik sebelumnya tanggal 7 Desember 2026. Jajaran direksi perseroan dijadwalkan hadir dalam sesi ini.",
+   "Materi yang dibagikan memuat kinerja keuangan interim per 30 September 2026. Penjualan neto tercatat Rp3,65 miliar, turun 55 persen dari Rp8,12 miliar pada periode sama tahun lalu. Laba bruto ikut tergerus 76,3 persen menjadi Rp395 juta dari sebelumnya Rp1,67 miliar. Meski begitu, rugi periode berjalan mengecil 63 persen menjadi Rp735 juta, dari rugi Rp1,99 miliar pada 9 bulan pertama 2025. Dari sisi komposisi, pendapatan jasa manajemen persediaan menyumbang Rp1,93 miliar (53 persen) dan produk digital Rp1,72 miliar (47 persen).",
+   "Di sisi neraca, total aset Kioson turun 7,2 persen menjadi Rp139,7 miliar, sementara total liabilitas anjlok 83,7 persen menjadi Rp1,96 miliar. Utang usaha turun dari Rp7,1 miliar menjadi Rp0,76 miliar dan utang lain-lain dari Rp3,66 miliar menjadi Rp0,38 miliar. Penyusutan liabilitas ini ditopang pencairan uang jaminan Rp9,1 miliar yang menghasilkan arus kas neto dari aktivitas investasi Rp9,09 miliar, dipakai menutup kewajiban operasional. Beban umum dan administrasi turun 55,7 persen menjadi Rp1,78 miliar karena penurunan gaji dan upah, ditambah pemulihan cadangan piutang Rp780 juta yang dicatat sebagai penghasilan lain-lain. Total ekuitas nyaris stabil di Rp137,7 miliar, turun tipis 0,5 persen, dengan rasio liabilitas neto terhadap ekuitas membaik ke 0,01 kali dari 0,08 kali pada akhir 2025.",
+   "Materi juga memuat struktur pemegang saham per 30 September 2026: PT Artav Mobile Indonesia menguasai 32,56 persen, PT Prambanan Investasi Sukses 7,75 persen, dan publik 59,69 persen dengan kepemilikan masing-masing di bawah 5 persen. Entitas induk langsung perseroan adalah PT Artav Mobile Indonesia dengan entitas induk terakhir PT Kharisma Pratama Indonesia. Untuk strategi 2026, Kioson menyebut fokus pada peningkatan kualitas layanan, pengembangan aplikasi, serta perluasan jaringan gudang digital yang saat ini mengoperasikan 85 gudang, menaungi 35 brand FMCG, dan 8.481 mitra warung."
+  ],
+  "fotoAdegan": "Workers arranging cardboard boxes on tall metal shelves inside a modern warehouse distribution center, forklift nearby, overhead fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif karena penjualan neto Kioson anjlok 55 persen dan laba bruto susut 76,3 persen pada sembilan bulan pertama 2026, tanda bisnis inti masih menyusut tajam, meski rugi bersihnya mengecil berkat pemangkasan biaya dan pencairan uang jaminan Rp9,1 miliar yang bukan berasal dari aktivitas penjualan. Yang tersentuh di sini adalah penjualan sebagai indikator permintaan pasar, laba bruto sebagai ukuran margin bisnis inti, dan arus kas dari aktivitas investasi yang menunjukkan dari mana dana penutup kewajiban benar-benar berasal, bukan sekadar angka laba rugi di atas kertas. Ekuitas pemegang saham relatif tertahan di Rp137,7 miliar karena liabilitas ikut menyusut tajam, sehingga nilai buku perusahaan belum turun signifikan meski pendapatan merosot. Yang perlu dipantau berikutnya adalah paparan publik tahunan Kioson pada Senin, 21 Desember 2026 pukul 14.00 WIB, saat manajemen kemungkinan akan dimintai penjelasan soal strategi memulihkan penjualan yang terus menurun.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan Kioson pukul 14.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-kras-22-januari-2027-jadwal-diumumkan-dps-30-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KRAS 22 Januari 2027: [Jadwal] Diumumkan, DPS 30 Des",
+  "deck": "Krakatau Steel menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan DPS 30 Desember 2026 dan pemanggilan resmi 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:49:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KRAS_E001_ba7705a3-18a4-49ca-8f59-8bf589606874-20261216164908.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRAS",
+  "tags": [
+   "KRAS",
+   "RUPSLB",
+   "Krakatau Steel"
+  ],
+  "body": [
+   "Krakatau Steel (Persero) Tbk (KRAS) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Jumat, 22 Januari 2027 pukul 14.00 WIB di Jakarta. Rapat diselenggarakan secara elektronik melalui eASY.KSEI, fasilitas dari PT Kustodian Sentral Efek Indonesia, dengan mekanisme e-proxy dan e-voting. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per 30 Desember 2026. Pemanggilan resmi RUPSLB, yang akan memuat agenda lengkap rapat, dijadwalkan terbit pada 31 Desember 2026.",
+   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara RUPSLB. Syaratnya, pengusul harus mewakili sedikitnya 1/20 atau 5 persen dari total saham berhak suara, dan usulan harus sudah diterima perseroan paling lambat 23 Desember 2026, yaitu tujuh hari sebelum tanggal pemanggilan. Usulan juga wajib beritikad baik, mempertimbangkan kepentingan perseroan, berupa agenda yang memang membutuhkan keputusan RUPSLB, disertai alasan dan bahan pendukung, serta tidak bertentangan dengan peraturan dan anggaran dasar perseroan.",
+   "Bagi pemegang saham yang tidak hadir langsung, fasilitas pemberian kuasa elektronik melalui eASY.KSEI tersedia sejak tanggal pemanggilan sampai satu hari kerja sebelum RUPSLB, yakni 21 Januari 2027."
+  ],
+  "fotoAdegan": "Steel mill workers in protective gear monitoring hot rolled steel coils on an industrial production line",
+  "takeaway": "Pengumuman ini netral bagi Krakatau Steel karena isinya murni jadwal administratif RUPSLB, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja perusahaan. RUPSLB sendiri adalah forum tertinggi pemegang saham yang bisa memutuskan hal-hal yang menyentuh struktur modal, misalnya penambahan saham baru yang mengubah jumlah saham beredar, atau pergantian direksi dan komisaris, tapi agenda konkretnya baru akan terlihat saat pemanggilan resmi terbit. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 31 Desember 2026 yang akan membuka agenda lengkap, serta pelaksanaan RUPSLB pada 22 Januari 2027 yang menentukan keputusan finalnya. Pemegang saham dengan kepemilikan signifikan juga punya jendela sampai 23 Desember 2026 untuk mengusulkan agenda tambahan.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas akhir usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal DPS, penentuan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-01-21",
+    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Pelaksanaan RUPSLB Krakatau Steel di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "uma-bpfi-tak-ada-informasi-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "UMA BPFI: [Tak Ada] Informasi Material di Balik Volatilitas Saham",
+  "deck": "Menjawab surat permintaan penjelasan Bursa soal volatilitas transaksi sahamnya, Woori Finance Indonesia (BPFI) menyatakan tidak ada informasi material yang belum diungkap, termasuk dari pemegang saham utamanya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:45:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BPFI_E023A_335c833b-8905-4077-a22f-f3a55c5363e0-20261216164542.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BPFI",
+  "tags": [
+   "BPFI",
+   "Woori Finance Indonesia",
+   "Unusual Market Activity",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Woori Finance Indonesia Tbk (BPFI) menyampaikan tanggapan resmi atas surat Bursa Efek Indonesia Nomor S-15381/BEI.PP2/12-2026 tertanggal 11 Desember 2026, yang meminta penjelasan terkait volatilitas transaksi efek perseroan. Dalam surat bernomor 00337/WFI/XII/2026 tertanggal 16 Desember 2026 itu, perseroan menjawab enam pertanyaan standar yang biasa diajukan bursa saat pergerakan harga atau volume saham suatu emiten dianggap di luar kebiasaan.",
+   "Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek atau keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun ketentuan Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham.",
+   "Terkait rencana ke depan, perseroan memastikan tidak memiliki rencana aksi korporasi dalam tiga bulan mendatang yang akan berdampak pada pencatatan sahamnya di bursa. Perseroan juga mengonfirmasi telah menanyakan langsung kepada pemegang saham utamanya, dan sampai saat ini pemegang saham utama tersebut belum memiliki rencana apa pun terkait kepemilikan sahamnya di BPFI. Surat ditandatangani secara elektronik, dengan lampiran tanggapan tertulis yang menurut salinan pindaiannya ditandatangani oleh Direktur Yunseong Lee."
+  ],
+  "fotoAdegan": "Exterior of tall glass office towers along a busy Sudirman business district street in Jakarta, midday traffic below",
+  "takeaway": "Penilaian saya netral, karena ini klarifikasi rutin yang isinya seluruhnya penyangkalan, tanpa ada temuan atau rencana baru yang mengubah kondisi perseroan. Surat semacam ini terbit karena bursa mendeteksi pergerakan harga atau volume transaksi saham BPFI yang di luar kebiasaan, lalu meminta emiten memastikan tidak ada informasi tersembunyi yang sudah diketahui sebagian pihak sebelum diumumkan ke publik, bukan karena ada perubahan pada ekuitas, laba, atau arus kas perseroan. Yang perlu dipantau adalah apakah harga saham BPFI tetap bergerak tidak biasa setelah tanggapan ini, karena jika berlanjut, bursa bisa saja mengeluarkan permintaan penjelasan lanjutan atau memasang notasi khusus pada saham tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "uma-cbre-harga-anjlok-22-78-pmhmetd-masih-menunggu-rupslb",
+  "category": "Aksi Korporasi",
+  "title": "UMA CBRE: Harga Anjlok 22,78%, [PMHMETD] Masih Menunggu RUPSLB",
+  "deck": "CBRE menjawab permintaan penjelasan BEI atas anjloknya harga saham 22,78% pada 7-11 Desember 2026, menegaskan tak ada info material baru dan rencana rights issue masih menunggu RUPSLB serta izin OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:44:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CBRE_E023A_d56e5f5c-d46e-479f-aca6-e67ad751f7ba-20261216164421.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBRE",
+  "tags": [
+   "CBRE",
+   "UMA",
+   "PMHMETD",
+   "volatilitas saham"
+  ],
+  "body": [
+   "PT Cakra Buana Resources Energi Tbk (CBRE) merespons surat Bursa Efek Indonesia Nomor S-15452/BEI.PP1/12-2026 tertanggal 14 Desember 2026 soal lonjakan volatilitas perdagangan sahamnya. Menurut BEI, pada periode 7 hingga 11 Desember 2026 harga saham CBRE ditutup turun kumulatif Rp82 atau 22,78 persen, dari Rp360 pada penutupan 4 Desember 2026 menjadi Rp278. Rata-rata aktivitas transaksi pada periode itu juga naik menjadi 1.734.180 saham per hari dengan 339 kali transaksi, dibandingkan 1.667.200 saham dengan 150 kali transaksi pada 4 Desember 2026.",
+   "Dalam suratnya yang ditandatangani Amanda Octania selaku Direktur dan Corporate Secretary, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik sesuai POJK 31/2015 maupun Peraturan BEI Nomor I-E, dan tidak mengetahui aktivitas pemegang saham tertentu sebagaimana diatur POJK 11/2017. Perseroan juga mengonfirmasi bahwa rencana aksi korporasi dalam waktu dekat adalah Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I), yang masih harus mendapat persetujuan pemegang saham lewat Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan pernyataan efektif dari Otoritas Jasa Keuangan (OJK). Belum ada tanggal RUPSLB yang disebutkan dalam surat ini.",
+   "Soal rencana pemegang saham, CBRE menyatakan telah berkoordinasi dengan pemegang saham utama dan pengendali perseroan, dan keduanya belum berencana mengubah kepemilikan saham mereka di CBRE untuk saat ini."
+  ],
+  "fotoAdegan": "High-rise office towers along a busy Jakarta business district avenue at dusk, traffic lights streaking below",
+  "takeaway": "Laporan ini condong negatif, karena penurunan harga 22,78 persen dalam sepekan dan lonjakan volume transaksi terjadi pada emiten yang sebelumnya sudah dilaporkan berekuitas negatif, sementara perseroan sendiri mengaku tidak tahu penyebabnya. Rencana PMHMETD, yakni penerbitan saham baru yang ditawarkan lebih dulu ke pemegang saham lama untuk menambah modal perseroan, berpotensi menambah jumlah saham beredar dan mengecilkan laba per saham lama kalau akhirnya terlaksana, sehingga wajar jadi perhatian pemodal. Satu hal yang menenangkan, pemegang saham utama dan pengendali menyatakan belum berencana melepas kepemilikan mereka, jadi tidak ada sinyal keluar besar dari pihak dalam. Yang perlu dipantau selanjutnya adalah kapan RUPSLB untuk menyetujui PMHMETD I ini akhirnya digelar dan apakah OJK kali ini memberi pernyataan efektif, mengingat rencana modal sejenis sebelumnya sempat tertunda hingga 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-koka-pendapatan-9m2026-naik-278-rugi-menyempit",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KOKA: Pendapatan 9M2026 [Naik 278%], Rugi Menyempit",
+  "deck": "Paparan publik tahunan KOKA 21 Desember 2026: pendapatan 9M2026 naik 278% jadi Rp102,33 miliar, rugi bersih menyempit jadi Rp9,37 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:37:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KOKA_E003_5b6413c1-2e1c-4f1e-9de3-5fbd98ad870b-20261216163726.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KOKA",
+  "tags": [
+   "KOKA",
+   "Public Expose",
+   "Konstruksi",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT Koka Indonesia Tbk (KOKA) akan menggelar Public Expose Tahunan 2026 pada 21 Desember 2026 di Jakarta. Dalam materi yang disampaikan ke Bursa Efek Indonesia, perusahaan jasa konstruksi dan engineering ini melaporkan pendapatan sembilan bulan pertama 2026 (9M2026) sebesar Rp102,33 miliar, melonjak 278,2 persen dibanding periode yang sama tahun lalu sebesar Rp27,06 miliar. Laba kotor berbalik positif menjadi Rp9,09 miliar, dari sebelumnya rugi Rp7,81 miliar, sehingga margin kotor naik dari minus 28,9 persen menjadi 8,9 persen. Rugi bersih menyempit 52,6 persen menjadi Rp9,37 miliar, dari Rp19,77 miliar pada 9M2025. Khusus kuartal III 2026, pendapatan tercatat Rp56,40 miliar, melampaui total pendapatan semester I 2026 yang sebesar Rp45,93 miliar, sementara rugi usaha kuartalan menyempit menjadi Rp0,94 miliar.",
+   "Per 30 September 2026, total aset Koka tercatat Rp246,08 miliar, dengan total liabilitas Rp101,01 miliar dan total ekuitas Rp145,07 miliar. Dari sisi operasional, perusahaan memiliki sembilan proyek yang sudah ditandatangani dan berjalan, ditambah tujuh proyek lain yang masih dalam negosiasi, tersebar di Maluku Utara, Kalimantan, dan Jakarta. Sepanjang 2026, Koka juga mendirikan dua entitas anak baru, yaitu PT Koka Trading International dengan kepemilikan 99 persen pada Mei 2026 untuk perdagangan bahan bangunan, dan PT Pacific Construction Group dengan kepemilikan 51 persen pada Juni 2026 untuk proyek konstruksi dan interior di Jakarta. Pada Juli 2026, PT Liqun Investments Indonesia mengambil alih 24,25 persen saham Koka, sementara RUPS Luar Biasa Desember 2026 menyetujui pergantian direksi dengan Chen Qin menggantikan Pei Yaxing.",
+   "Manajemen menetapkan target mencetak laba usaha paling lambat 31 Desember 2027, dengan strategi memprioritaskan proyek yang pembayarannya lebih terjamin, memperkuat posisi di kawasan industri yang sudah digarap, serta membidik segmen baru seperti pergudangan dan logistik, pusat data, dan properti residensial. Perusahaan juga berencana merambah pasar internasional, pekerjaan sipil dan infrastruktur penunjang tambang, serta memperluas lini usaha ke produksi pintu, jendela, dan curtain wall. Risiko yang disebutkan dalam materi meliputi persaingan tender yang semakin ketat, kenaikan harga material, dan masih adanya ketidakpastian penagihan aset kontrak dari proyek-proyek lama."
+  ],
+  "fotoAdegan": "Construction workers welding steel beams on tall scaffolding at an industrial building site in Indonesia, daylight",
+  "takeaway": "Laporan ini condong positif karena tren operasionalnya membaik jelas: pendapatan sembilan bulan pertama 2026 melonjak hampir empat kali lipat dan rugi bersihnya menyusut lebih dari separuh dibanding periode yang sama tahun lalu. Yang tersentuh adalah laba kotor, yaitu selisih antara pendapatan proyek dan biaya langsung mengerjakannya, yang kini positif Rp9,09 miliar setelah tahun lalu minus Rp7,81 miliar, tanda proyek-proyek baru Koka dihargai lebih wajar dan biayanya lebih terkendali, sementara ekuitas atau modal sendiri perusahaan per akhir September tercatat Rp145,07 miliar sebagai penyangga operasional meski belum untung. Yang perlu dipantau berikutnya adalah hasil kuartal IV dan laporan tahunan penuh 2026, sebab manajemen sendiri baru menargetkan bisa mencetak laba usaha paling lambat 31 Desember 2027, artinya perusahaan masih berpotensi mencatat rugi sepanjang tahun depan sebelum target itu tercapai.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan KOKA di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-gdst-rp5-2-per-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim GDST Rp5,2 per Saham, [Cair] 15 Januari 2027",
+  "deck": "GDST akan membagikan dividen interim tunai Rp5,2 per saham, total Rp48,06 miliar, dibayarkan 15 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:23:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GDST_E007_1162117d-d96e-4c61-90d5-4f3eb9529f7d-20261216162303.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GDST",
+  "tags": [
+   "GDST",
+   "dividen interim",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Gunawan Dianjaya Steel Tbk (GDST) memutuskan membagikan dividen interim tunai sebesar Rp5,2 per saham untuk tahun buku 2026, dengan total nilai Rp48,061 miliar. Keputusan ini diambil direksi dan disetujui Dewan Komisaris pada 14 Desember 2026, menggunakan dasar laporan keuangan kuartal ketiga per 30 September 2026.",
+   "Dasar pembagian dividen ini adalah laba bersih yang diatribusikan ke pemegang saham induk sebesar Rp71,88 miliar sepanjang sembilan bulan pertama 2026. Perseroan masih menyisakan saldo laba ditahan yang tidak dibatasi penggunaannya sebesar Rp398,3 miliar, sementara total ekuitas perusahaan tercatat Rp1,48 triliun per akhir kuartal ketiga.",
+   "Jadwal pembagiannya sebagai berikut: cum dividen di pasar reguler dan negosiasi berakhir 28 Desember 2026, lalu masuk periode ex dividen mulai 29 Desember 2026. Untuk pasar tunai, cum dividen berakhir 30 Desember 2026 dan ex dividen mulai 4 Januari 2027. Pemegang saham yang namanya tercatat di daftar pemegang saham pada 30 Desember 2026 pukul 16.00 WIB berhak menerima dividen ini, yang akan dibayarkan pada 15 Januari 2027."
+  ],
+  "fotoAdegan": "Workers in hard hats guiding steel coils under an overhead crane inside a large steel mill, sparks and dust in the air.",
+  "takeaway": "Pembagian dividen interim ini condong positif bagi pemegang saham GDST, karena perusahaan membagikan sekitar 67 persen dari laba bersih sembilan bulan pertama 2026 sebagai uang tunai kepada pemegang saham, sementara sisanya tetap disisakan sebagai laba ditahan untuk operasional. Yang tersentuh adalah arus kas perusahaan, yaitu uang tunai yang benar-benar keluar dari kas sebesar Rp48,06 miliar, dan saldo laba ditahan yang akan berkurang sejumlah itu begitu dividen dibayarkan. Yang perlu dipantau berikutnya adalah tanggal 30 Desember 2026 pukul 16.00, yaitu batas waktu pencatatan siapa saja pemegang saham yang berhak menerima dividen ini, serta tanggal pembayaran pada 15 Januari 2027 sebagai kepastian dana benar-benar cair.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen di pasar tunai, batas DPS pukul 16:00"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Tanggal pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-lpin-rp68-per-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim LPIN Rp68 per Saham, [Cair] 13 Januari 2027",
+  "deck": "Multi Prima Sejahtera mengoreksi jadwal dividen interim 2026: Rp68 per saham, total Rp28,9 miliar, dibayar 13 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:18:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E007_986c33b8-ed0b-4b66-82fb-b0c45549c962-20261216161830.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LPIN",
+  "tags": [
+   "LPIN",
+   "dividen interim",
+   "Multi Prima Sejahtera",
+   "corporate action"
+  ],
+  "body": [
+   "Multi Prima Sejahtera Tbk (LPIN) mengoreksi surat pengumuman jadwal dividen interim yang sama-sama terbit pada 16 Desember 2026. Dalam versi koreksi ini, perseroan menegaskan rencana pembagian dividen interim tahun buku 2026 sebesar Rp68 per saham, atau total Rp28,9 miliar, berdasarkan keputusan direksi yang disetujui Dewan Komisaris pada 15 Desember 2026. Dividen ini dihitung dari laporan keuangan kuartal III yang berakhir 30 September 2026.",
+   "Jadwalnya: cum dividen di pasar reguler dan negosiasi jatuh pada 28 Desember 2026, ex dividen sehari setelahnya pada 29 Desember 2026. Untuk pasar tunai, cum dividen pada 30 Desember 2026 dan ex dividen pada 4 Januari 2027. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 30 Desember 2026 pukul 16.15 WIB berhak atas dividen ini, yang akan dibayarkan pada 13 Januari 2027.",
+   "Perseroan juga mencantumkan data keuangan per 30 September 2026 sebagai dasar pembagian: laba bersih yang diatribusikan ke entitas induk sebesar Rp31,33 miliar, saldo laba ditahan yang tidak dibatasi penggunaannya Rp268,99 miliar, dan total ekuitas Rp367,33 miliar. Bagi pemegang saham yang belum mengonversi sahamnya, dividen dibayar lewat transfer rekening setelah mengajukan permohonan tertulis disertai KTP, NPWP, dan data rekening bank ke Corporate Secretary paling lambat 30 Desember 2026 pukul 16.00 WIB. Pemegang saham wajib pajak luar negeri yang tidak menyerahkan dokumen bebas pajak berganda (SKD WPLN atau Form DGT) sebelum 30 Desember 2026 pukul 16.15 WIB akan dikenai pemotongan pajak 20 persen."
+  ],
+  "fotoAdegan": "Workers assembling small metal automotive engine components on a factory production line, workshop lighting",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham karena memastikan dividen tunai Rp28,9 miliar benar-benar akan dibayarkan sesuai jadwal, tanda arus kas perusahaan cukup untuk membagikan hampir seluruh labanya ke pemegang saham. Yang tersentuh di sini adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, karena dividen sebesar ini akan memangkas sekitar Rp28,9 miliar dari total ekuitas Rp367,33 miliar, sementara nilainya hampir menyamai laba bersih sembilan bulan sebesar Rp31,33 miliar sehingga nyaris seluruh keuntungan periode berjalan keluar sebagai kas alih-alih ditahan untuk modal kerja atau ekspansi. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 30 Desember 2026 pukul 16.15 WIB yang menentukan siapa berhak menerima dividen, serta tanggal pembayaran pada 13 Januari 2027.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Recording date pemegang saham berhak dividen"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "fast-volume-transaksi-melonjak-5-kali-tanpa-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "FAST: Volume Transaksi Melonjak 5 Kali, [Tanpa] Fakta Material",
+  "deck": "BEI minta penjelasan FAST soal volume transaksi melonjak ke 83,4 juta saham meski harga tertutup tetap Rp312; Perseroan membantah ada aksi korporasi atau rencana pelepasan saham pengendali.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:05:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_FAST_E023A_e92893ec-eefa-4c08-a8c6-96f9e81f399f-20261216160538.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FAST",
+  "tags": [
+   "FAST",
+   "Bursa Efek Indonesia",
+   "volatilitas transaksi",
+   "Fast Food Indonesia"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengirim surat permintaan penjelasan Nomor S-15451/BEI.PP2/12-2026 tertanggal 14 Desember 2026 kepada PT Fast Food Indonesia Tbk (FAST) terkait volatilitas transaksi efeknya. BEI mencatat volume transaksi saham FAST melonjak menjadi 83.416.000 saham dengan frekuensi 13.197 kali, dibandingkan hari bursa sebelumnya yang hanya 15.973.900 saham dengan 2.784 kali transaksi. Meski volume dan frekuensi transaksi naik tajam, harga saham FAST ditutup tetap di Rp312, sama dengan penutupan hari sebelumnya. FAST menjawab melalui surat Nomor 231/S-EXT/FAST/XII/2026 tertanggal 15 Desember 2026 yang ditandatangani Corporate Secretary Yohannes Kristiarto Soeryo Legowo.",
+   "Dalam jawabannya, FAST menegaskan tidak ada informasi atau fakta material yang belum diungkap sesuai POJK Nomor 31/POJK.04/2015, baik dari Perseroan maupun anak usahanya, PT Jagonya Ayam Indonesia (JAI). Perseroan juga menyatakan tidak sedang menjalankan tindakan korporasi apa pun, tidak ada aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017 berdasarkan Laporan Bulanan Registrasi Pemegang Efek, dan tidak ada rencana tindakan korporasi dalam tiga bulan ke depan yang bisa memengaruhi status pencatatan sahamnya di bursa.",
+   "Menanggapi permintaan BEI agar Corporate Secretary mengonfirmasi langsung ke pemegang saham utama, FAST menyampaikan bahwa PT Gelael Pratama selaku pemegang saham menyatakan tidak ada rencana pengalihan saham dalam bentuk apa pun. Perseroan berjanji akan melaporkan dan mengumumkan setiap tindakan korporasi atau rencana pengalihan kepemilikan saham sesuai ketentuan yang berlaku jika hal itu terjadi di kemudian hari."
+  ],
+  "fotoAdegan": "Stainless steel kitchen in a fried chicken restaurant, staff in uniform preparing orders, steam rising, warm lighting",
+  "takeaway": "Laporan ini netral bagi pemegang saham, karena isinya adalah bantahan standar bahwa tidak ada aksi korporasi atau informasi material di balik lonjakan volume transaksi, bukan kabar baru soal bisnis FAST. Yang tersentuh bukan pos keuangan seperti ekuitas atau arus kas, melainkan kepastian soal kepemilikan pengendali, karena pemegang saham utama PT Gelael Pratama memastikan tidak berencana melepas sahamnya, sehingga hak suara pengendali tetap utuh meski volume perdagangan sempat melonjak lebih dari lima kali lipat. Yang perlu dipantau berikutnya adalah apakah BEI akan meningkatkan status pemantauannya jika pola transaksi tidak wajar ini berlanjut, mengingat harga saham sendiri tidak bergerak sama sekali dari Rp312 walau volume dan frekuensi transaksinya melonjak drastis.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupslb-enak-25-januari-2027-pmthmetd-terbitkan-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ENAK 25 Januari 2027: [PMTHMETD] Terbitkan 10% Saham Baru",
+  "deck": "ENAK berencana terbitkan maksimal 216,67 juta saham baru lewat PMTHMETD tanpa hak memesan efek terlebih dahulu; RUPSLB digelar 25 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T15:55:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E019_db0ad020-4a33-4337-bf74-c88094a39ebe-20261216155551.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ENAK",
+  "tags": [
+   "ENAK",
+   "PMTHMETD",
+   "RUPSLB",
+   "Champ Resto Indonesia"
+  ],
+  "body": [
+   "PT Champ Resto Indonesia Tbk (ENAK) berencana menambah modal tanpa memberikan hak memesan efek terlebih dahulu (PMTHMETD) dengan menerbitkan saham baru sebanyak-banyaknya 216.666.680 lembar, setara maksimal 10 persen dari modal yang sudah ditempatkan dan disetor penuh. Saham baru ini bernilai nominal Rp10 per lembar dan, karena skemanya tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak diberi kesempatan membeli lebih dulu secara proporsional seperti pada right issue biasa. Perseroan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 25 Januari 2027, untuk meminta persetujuan dari pemegang saham independen atas rencana ini.",
+   "Harga pelaksanaan saham baru belum ditetapkan, namun sesuai aturan Bursa Efek Indonesia harganya wajib minimal 90 persen dari rata-rata harga penutupan saham ENAK selama 25 hari bursa berturut-turut di pasar reguler sebelum tanggal pengajuan pencatatan saham tambahan. Dana yang terkumpul, setelah dipotong biaya emisi, akan dipakai sebagai modal kerja operasional, termasuk untuk gerai yang direnovasi maupun gerai baru, mulai dari pembelian bahan baku hingga bahan kemasan. Perseroan menegaskan belum pernah melakukan PMTHMETD sebelumnya, sehingga tidak ada program serupa yang masih berjalan.",
+   "Per 30 November 2026, porsi saham publik (free float) ENAK tercatat baru 9,713 persen, di bawah syarat minimum bursa sebesar 15 persen dan 50 juta saham. Perseroan menyebut rencana PMTHMETD ini sebagai salah satu cara membantu memenuhi syarat free float tersebut. Susunan pemegang saham saat ini dikuasai Barokah Melayu Foods Pte. Ltd. (BMF) dengan 1.181.173.300 saham atau 54,516 persen, disusul Ali Gunawan Budiman 14,293 persen, PT Alba Cipta Rasa 13,586 persen, PT Cipta Rasa Juara 7,544 persen, publik 9,713 persen, saham treasuri 0,332 persen, dan Direktur Hendrik Alexander W. Mboi 0,016 persen. BMF menjadi pengendali Perseroan sejak menyelesaikan penawaran tender sukarela pada 30 Januari 2025 dengan kepemilikan saat itu 50,100 persen.",
+   "Sesuai aturan OJK, pelaksanaan PMTHMETD di luar program kepemilikan saham karyawan wajib dirampungkan paling lama dua tahun sejak tanggal RUPSLB yang menyetujuinya. Setelah pelaksanaan, Perseroan wajib mengumumkan hasilnya ke OJK dan publik paling lambat dua hari kerja setelahnya, termasuk pihak yang menyerap saham baru, jumlah yang diterbitkan, dan harga pelaksanaan final."
+  ],
+  "fotoAdegan": "Workers renovating a small fast-food restaurant storefront in an Indonesian shopping strip, scaffolding and paint cans, daytime light",
+  "takeaway": "Rencana ini kami nilai netral bagi ENAK: penerbitan saham baru hingga 10 persen memang berpotensi mengecilkan porsi kepemilikan pemegang saham lama, tapi tujuannya menambah modal kerja untuk ekspansi gerai sekaligus mengejar syarat minimum saham publik, jadi bukan sinyal buruk tunggal. Yang tersentuh adalah jumlah saham beredar dan laba per saham, karena begitu saham baru terbit, laba perusahaan harus dibagi ke lebih banyak lembar saham sehingga nilai laba per lembar bisa mengecil meski labanya sendiri tidak berubah. Di sisi lain, naiknya porsi saham publik dari 9,71 persen mendekati syarat 15 persen biasanya membuat saham lebih mudah diperjualbelikan karena jumlah saham yang beredar di pasar bertambah. Harga saham baru dan siapa yang akan membelinya belum diumumkan, begitu juga jumlah pasti saham yang akhirnya diterbitkan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 25 Januari 2027, serta pengumuman detail harga dan pembeli begitu PMTHMETD benar-benar dijalankan, yang menurut aturan wajib rampung paling lama dua tahun sejak RUPSLB itu.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAM PT CHAMP RESTO INDONESIA TBK (“PERSEROAN”) DALAM RANGKA PENAMBAHAN MODAL TANPA MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DA",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pengumuman RUPSLB di situs web BEI, Perseroan, dan KSEI"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "RUPSLB persetujuan pemegang saham independen atas PMTHMETD"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-enak-25-januari-2027-dps-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ENAK 25 Januari 2027: [DPS] Pemegang Saham 30 Desember",
+  "deck": "ENAK menetapkan 30 Desember 2026 sebagai batas pencatatan pemegang saham berhak hadir di RUPSLB 25 Januari 2027 yang akan memutuskan penambahan modal tanpa hak memesan efek terlebih dahulu hingga 10 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T15:55:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E001_7953d2a7-36ff-4120-a483-3c895b9da431-20261216155531.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ENAK",
+  "tags": [
+   "ENAK",
+   "RUPSLB",
+   "PMTHMETD",
+   "Champ Resto"
+  ],
+  "body": [
+   "PT Champ Resto Indonesia Tbk (ENAK) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 25 Januari 2027 pukul 14.00 WIB di Jakarta Selatan. Rapat ini meminta persetujuan Pemegang Saham Independen atas rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD), yaitu penerbitan saham baru kepada pembeli tertentu tanpa menawarkannya lebih dulu ke pemegang saham lama. Pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham hingga Rabu, 30 Desember 2026 pukul 16.00 WIB yang berhak hadir atau diwakili dalam rapat ini, dan pemanggilan resmi rapat akan diumumkan melalui situs KSEI, BEI, dan Perseroan pada Kamis, 31 Desember 2026.",
+   "Perseroan berencana menerbitkan saham baru sebanyak-banyaknya 216.666.680 lembar bernilai nominal Rp10 per saham, atau setara maksimal 10 persen dari total saham yang sudah beredar sebanyak 2.166.666.800 saham. Harga pelaksanaan saham baru akan ditetapkan paling rendah 90 persen dari rata-rata harga penutupan saham ENAK selama 25 hari bursa berturut-turut di pasar reguler sebelum pengajuan pencatatan saham tambahan ke BEI, namun investor dan harga pastinya belum diumumkan. Dana yang terkumpul rencananya dipakai sebagai modal kerja, termasuk untuk kebutuhan operasional gerai yang direnovasi dan gerai baru seperti pembelian bahan baku dan kemasan. Perseroan juga menyebut langkah ini bisa membantu memenuhi syarat free float minimum BEI, yakni 50 juta saham dan 15 persen dari saham tercatat, mengingat porsi saham publik ENAK per 30 November 2026 baru 9,713 persen.",
+   "Pemegang saham yang tidak hadir fisik dapat memberikan suara lewat sistem elektronik eASY.KSEI atau memberi kuasa elektronik (e-Proxy) ke PT Sinartama Gunita selaku Biro Administrasi Efek, paling lambat Jumat, 22 Januari 2027. Keputusan RUPSLB sah jika disetujui lebih dari separuh saham dengan hak suara milik Pemegang Saham Independen yang hadir. Berdasarkan susunan pemegang saham per 30 November 2026, Barokah Melayu Foods Pte. Ltd. tetap menjadi pengendali dengan 54,516 persen saham, disusul Ali Gunawan Budiman 14,293 persen, PT Alba Cipta Rasa 13,586 persen, dan PT Cipta Rasa Juara 7,544 persen, sementara publik memegang 9,713 persen dan saham treasuri 0,332 persen."
+  ],
+  "fotoAdegan": "Restaurant kitchen staff in aprons arranging fresh ingredients and trays in a renovated seafood dining outlet, warm lighting",
+  "takeaway": "Dokumen ini kami nilai netral karena baru menegaskan jadwal dan mekanisme dari rencana PMTHMETD yang sudah diumumkan sebelumnya, tanpa kejelasan harga akhir atau siapa investor yang akan membeli saham baru itu. Yang tersentuh adalah jumlah saham beredar, sebab penerbitan hingga 216,666,680 saham baru atau 10 persen dari saham yang sudah ada akan memperbesar jumlah saham di pasar dan bisa mengecilkan proporsi kepemilikan pemegang saham lama yang tidak ikut membeli, sekaligus berpotensi menggerus laba per saham ke depan. Di sisi lain, dana yang masuk dicatat akan menambah modal kerja Perseroan untuk operasional gerai yang direnovasi dan gerai baru, jadi ada sisi pendanaan yang perlu ditimbang juga. Yang perlu dipantau berikutnya adalah hasil persetujuan RUPSLB pada 25 Januari 2027, batas pemberian kuasa elektronik pada 22 Januari 2027, serta pengumuman lanjutan soal harga pelaksanaan dan pihak yang membeli saham baru setelah rapat disetujui.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Batas pencatatan pemegang saham berhak hadir di RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Pemanggilan RUPSLB melalui situs KSEI, BEI, dan Perseroan"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Batas akhir pemberian kuasa elektronik (e-Proxy) sebelum RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "RUPSLB memutuskan persetujuan rencana PMTHMETD"
+   }
+  ]
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -9713,8 +10100,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-gtsi-15-desember-rugi-us-1-22-juta-di-kuartal-iii",
   "category": "Aksi Korporasi",
-  "title": "Public Expose GTSI 15 Desember: [Rugi] US$1,22 Juta di Kuartal III",
-  "deck": "Materi Public Expose Tahunan GTSI menunjukkan laba bersih kuartal III 2026 berbalik rugi US$1,22 juta, meski pendapatan naik 2,2 persen dan kargo LNG tumbuh 34 persen.",
+  "title": "Public Expose GTSI: [Rugi] Kuartal III Dipicu BBM, 2027 Naik 20%",
+  "deck": "Manajemen GTSI menjelaskan rugi kuartal III dipicu lonjakan biaya bahan bakar, bukan pelemahan bisnis, dan menargetkan pendapatan 2027 naik minimal 20 persen lewat ekspansi kargo LNG dan FSRU.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T19:01:34",
@@ -9724,17 +10111,18 @@ var ARTICLES = [
   "tags": [
    "GTSI",
    "Public Expose",
-   "LNG",
-   "Kinerja Keuangan"
+   "Laporan Keuangan Kuartal III",
+   "Capex 2027"
   ],
   "body": [
-   "PT GTS Internasional Tbk (GTSI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 9 Desember 2026, menjelang acara paparan publik yang dijadwalkan 15 Desember 2026. Dalam materi itu, perusahaan pelayaran dan logistik LNG ini melaporkan pendapatan usaha konsolidasi 2025 sebesar US$34,7 juta, naik 7,92 persen dari tahun sebelumnya, dengan laba bersih US$1,5 juta. Pada kuartal III 2026, pendapatan naik tipis 2,2 persen menjadi US$27,4 juta dibanding periode sama tahun lalu, tetapi laba bersih berbalik menjadi rugi US$1,22 juta, dari sebelumnya laba US$4,88 juta pada kuartal III 2025.",
-   "Margin laba usaha anjlok dari 17,9 persen pada kuartal III 2025 menjadi hanya 0,8 persen pada kuartal III 2026, sementara margin laba bersih berubah dari 18,2 persen menjadi negatif 4,4 persen. Total liabilitas perusahaan per September 2026 naik 28 persen menjadi US$76,96 juta, sementara ekuitas turun 6,4 persen menjadi US$64,76 juta dibanding posisi setahun sebelumnya. Rasio liabilitas terhadap ekuitas naik dari 0,87 kali menjadi 1,19 kali, dan rasio lancar yang mengukur kemampuan membayar utang jangka pendek turun dari 2,05 kali menjadi 1,10 kali.",
-   "Untuk tahun buku 2025, GTSI membagikan dividen tunai total Rp15,82 miliar atau Rp1 per saham untuk 15.819.142.767 saham yang beredar. Perusahaan juga melaporkan kenaikan volume kargo LNG yang diangkut pada 2026 menjadi 63 kargo, naik 34 persen dari 47 kargo pada 2025, dengan proyeksi 76 kargo pada 2027. Untuk ekspansi, GTSI menyiapkan belanja modal US$100-150 juta pada 2027 untuk tiga proyek: konversi satu kapal LNG menjadi unit penyimpanan dan regasifikasi terapung (FSRU) yang ditargetkan pada kuartal IV 2027, penambahan dua unit kapal semi-refrigerated gas carrier pada kuartal II 2027, dan ekspansi jasa pengelolaan kapal (ship management) pada kuartal I 2027. Perusahaan memproyeksikan belanja modal ini dapat mendongkrak pendapatan lebih dari 20 persen."
+   "PT GTS Internasional Tbk (GTSI) melaporkan kepada Bursa Efek Indonesia pada 16 Desember 2026 bahwa Public Expose Tahunan 2026 telah digelar secara daring melalui Zoom pada 15 Desember 2026, dihadiri 94 peserta dari kalangan publik, investor, perusahaan sekuritas, dan media. Dalam sesi tanya jawab, manajemen menjelaskan bahwa rugi kuartal III 2026 dipicu lonjakan biaya bahan bakar kapal, yang membuat laba operasional anjlok US$4,8 juta menjadi hanya US$220 ribu, sementara pendapatan usaha masih naik 2,2 persen. Manajemen menegaskan kegiatan operasional tetap tumbuh, tercermin dari kenaikan volume kargo LNG, dan rasio lancar yang mengukur kemampuan membayar utang jangka pendek masih terjaga di 1,1 kali, sedikit di atas batas aman 1 kali.",
+   "Untuk 2027, GTSI memproyeksikan pendapatan naik setidaknya 20 persen, ditopang kenaikan kargo LNG dari 63 menjadi 76 kargo, kontribusi bertahap dari tiga proyek ekspansi bernilai total US$100-150 juta, yaitu perluasan layanan ship management mulai kuartal I 2027, penambahan dua kapal semi-refrigerated gas carrier mulai kuartal II 2027, dan konversi satu kapal menjadi unit penyimpanan serta regasifikasi terapung (FSRU) yang ditargetkan rampung akhir 2027, ditambah optimalisasi armada kapal LNG yang sudah beroperasi. Manajemen menyebut EBITDA, yakni laba sebelum bunga, pajak, dan penyusutan yang menggambarkan kas hasil operasi, tercatat US$6,47 juta hingga kuartal III 2026 dan dinilai cukup untuk menutup pembayaran pokok maupun bunga pinjaman.",
+   "Latar belakang kuartal III 2026 yang sudah dilaporkan sebelumnya tetap berlaku: pendapatan konsolidasi US$27,4 juta, rugi bersih US$1,22 juta yang berbalik dari laba US$4,88 juta setahun sebelumnya, ekuitas atau modal pemegang saham turun 6,4 persen menjadi US$64,76 juta, dan rasio utang terhadap ekuitas, yang menunjukkan seberapa besar perusahaan dibiayai utang dibanding modal sendiri, naik dari 0,87 kali menjadi 1,19 kali seiring kenaikan total liabilitas 28 persen menjadi US$76,96 juta akibat penambahan armada kapal. Untuk tahun buku 2025, GTSI telah membagikan dividen tunai Rp15,82 miliar atau Rp1 per saham.",
+   "Soal pendanaan ekspansi, manajemen mengatakan akan mengombinasikan sumber internal, eksternal, dan kolaborasi dengan mitra potensial, sembari mengidentifikasi empat tantangan ke depan, yakni fluktuasi suku bunga dan nilai tukar, persaingan usaha, perubahan regulasi sektor energi dan pelayaran, serta pasokan gas dari sumur-sumur marginal. Dalam lima tahun ke depan, GTSI menyatakan ingin bertransformasi dari perusahaan pelayaran LNG menjadi penyedia infrastruktur gas terintegrasi yang mencakup armada LNG, FSRU dan regasifikasi, kapal semi-refrigerated gas carrier, serta ship management, sejalan dengan target pemerintah mencapai net zero emission pada 2060."
   ],
   "fotoAdegan": "LNG tanker ship docked at a loading terminal, cranes and pipelines visible, tropical coastline in the background, daylight",
-  "takeaway": "Laporan ini condong negatif karena performa kuartal III 2026 menunjukkan pembalikan dari laba menjadi rugi, bukan sekadar perlambatan. Dua pos yang tersentuh perlu dicermati: ekuitas, yakni modal pemegang saham setelah dikurangi utang, turun 6,4 persen, sementara utang tumbuh lebih cepat daripada modal sehingga rasio utang terhadap ekuitas naik dari 0,87 kali ke 1,19 kali, dan rasio lancar yang mengukur kemampuan bayar utang jangka pendek melemah dari 2,05 kali ke 1,10 kali meski masih di atas batas aman. Di sisi lain, pembagian dividen Rp15,82 miliar dan rencana belanja modal besar untuk FSRU serta kapal baru pada 2027 menunjukkan manajemen tetap yakin pada pertumbuhan jangka panjang. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam acara Public Expose Tahunan pada 15 Desember 2026, khususnya soal sebab rugi kuartal III dan kejelasan realisasi belanja modal US$100-150 juta pada 2027.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil Public Expose ini condong netral: manajemen tidak mengubah angka-angka inti yang sudah dilaporkan sebelumnya, tetapi memberi penjelasan yang meredakan kekhawatiran, yakni rugi kuartal III dipicu lonjakan biaya bahan bakar, bukan pelemahan bisnis inti, dan arus kas operasional lewat EBITDA US$6,47 juta dinilai masih cukup untuk membayar pokok dan bunga utang. Pos yang tersentuh adalah arus kas dan likuiditas jangka pendek, karena EBITDA positif menandakan perusahaan tetap menghasilkan kas dari operasi, sementara rasio lancar 1,1 kali, turun dari 2,05 kali setahun lalu, berarti aset jangka pendek GTSI hanya sedikit lebih besar dari utang jangka pendeknya sehingga ruang geraknya menyempit meski belum di bawah batas aman. Proyeksi kenaikan pendapatan minimal 20 persen pada 2027 masih berupa target manajemen yang bergantung pada realisasi tiga proyek senilai US$100-150 juta yang baru mulai bertahap sejak kuartal I 2027. Yang perlu dipantau berikutnya adalah realisasi belanja modal tersebut sepanjang 2027, terutama kepastian skema pendanaan untuk konversi FSRU yang ditargetkan rampung akhir tahun 2027, karena di situlah proyeksi pertumbuhan pendapatan akan diuji.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -9742,7 +10130,16 @@ var ARTICLES = [
     "tanggal": "2026-12-15",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 GTSI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-16T16:54:23",
+    "ringkas": "Manajemen GTSI mengonfirmasi rugi kuartal III dipicu lonjakan biaya bahan bakar, bukan pelemahan bisnis, dan menargetkan pendapatan 2027 naik 20 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GTSI_E003_8ddd5350-bbfb-4945-b730-d1d690bdc2d2-20261216165424.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-16T16:54:23"
  },
  {
   "slug": "pengambilalihan-grpm-oleh-tunas-binatama-batal-per-9-desember",

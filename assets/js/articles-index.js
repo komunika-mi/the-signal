@@ -5,6 +5,164 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
+  "deck": "Kioson menggelar public expose tahunan Senin, 21 Desember 2026 pukul 14.00 WIB, memaparkan penjualan neto yang turun 55 persen namun rugi menyusut 63 persen pada sembilan bulan pertama 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KIOS",
+   "public expose",
+   "laporan keuangan",
+   "Kioson"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KIOS_E003_dfe6a71b-f732-420e-8213-9be094124e76-20261216165559.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-kras-22-januari-2027-jadwal-diumumkan-dps-30-des",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KRAS 22 Januari 2027: [Jadwal] Diumumkan, DPS 30 Des",
+  "deck": "Krakatau Steel menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan DPS 30 Desember 2026 dan pemanggilan resmi 31 Desember 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRAS",
+   "RUPSLB",
+   "Krakatau Steel"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KRAS_E001_ba7705a3-18a4-49ca-8f59-8bf589606874-20261216164908.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-bpfi-tak-ada-informasi-material-di-balik-volatilitas-saham",
+  "category": "Aksi Korporasi",
+  "title": "UMA BPFI: [Tak Ada] Informasi Material di Balik Volatilitas Saham",
+  "deck": "Menjawab surat permintaan penjelasan Bursa soal volatilitas transaksi sahamnya, Woori Finance Indonesia (BPFI) menyatakan tidak ada informasi material yang belum diungkap, termasuk dari pemegang saham utamanya.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BPFI",
+   "Woori Finance Indonesia",
+   "Unusual Market Activity",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BPFI_E023A_335c833b-8905-4077-a22f-f3a55c5363e0-20261216164542.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-cbre-harga-anjlok-22-78-pmhmetd-masih-menunggu-rupslb",
+  "category": "Aksi Korporasi",
+  "title": "UMA CBRE: Harga Anjlok 22,78%, [PMHMETD] Masih Menunggu RUPSLB",
+  "deck": "CBRE menjawab permintaan penjelasan BEI atas anjloknya harga saham 22,78% pada 7-11 Desember 2026, menegaskan tak ada info material baru dan rencana rights issue masih menunggu RUPSLB serta izin OJK.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBRE",
+   "UMA",
+   "PMHMETD",
+   "volatilitas saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CBRE_E023A_d56e5f5c-d46e-479f-aca6-e67ad751f7ba-20261216164421.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-koka-pendapatan-9m2026-naik-278-rugi-menyempit",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KOKA: Pendapatan 9M2026 [Naik 278%], Rugi Menyempit",
+  "deck": "Paparan publik tahunan KOKA 21 Desember 2026: pendapatan 9M2026 naik 278% jadi Rp102,33 miliar, rugi bersih menyempit jadi Rp9,37 miliar.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KOKA",
+   "Public Expose",
+   "Konstruksi",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KOKA_E003_5b6413c1-2e1c-4f1e-9de3-5fbd98ad870b-20261216163726.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-gdst-rp5-2-per-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim GDST Rp5,2 per Saham, [Cair] 15 Januari 2027",
+  "deck": "GDST akan membagikan dividen interim tunai Rp5,2 per saham, total Rp48,06 miliar, dibayarkan 15 Januari 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GDST",
+   "dividen interim",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GDST_E007_1162117d-d96e-4c61-90d5-4f3eb9529f7d-20261216162303.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-lpin-rp68-per-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim LPIN Rp68 per Saham, [Cair] 13 Januari 2027",
+  "deck": "Multi Prima Sejahtera mengoreksi jadwal dividen interim 2026: Rp68 per saham, total Rp28,9 miliar, dibayar 13 Januari 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LPIN",
+   "dividen interim",
+   "Multi Prima Sejahtera",
+   "corporate action"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E007_986c33b8-ed0b-4b66-82fb-b0c45549c962-20261216161830.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fast-volume-transaksi-melonjak-5-kali-tanpa-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "FAST: Volume Transaksi Melonjak 5 Kali, [Tanpa] Fakta Material",
+  "deck": "BEI minta penjelasan FAST soal volume transaksi melonjak ke 83,4 juta saham meski harga tertutup tetap Rp312; Perseroan membantah ada aksi korporasi atau rencana pelepasan saham pengendali.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FAST",
+   "Bursa Efek Indonesia",
+   "volatilitas transaksi",
+   "Fast Food Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_FAST_E023A_e92893ec-eefa-4c08-a8c6-96f9e81f399f-20261216160538.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-enak-25-januari-2027-pmthmetd-terbitkan-10-saham-baru",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ENAK 25 Januari 2027: [PMTHMETD] Terbitkan 10% Saham Baru",
+  "deck": "ENAK berencana terbitkan maksimal 216,67 juta saham baru lewat PMTHMETD tanpa hak memesan efek terlebih dahulu; RUPSLB digelar 25 Januari 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ENAK",
+   "PMTHMETD",
+   "RUPSLB",
+   "Champ Resto Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E019_db0ad020-4a33-4337-bf74-c88094a39ebe-20261216155551.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-enak-25-januari-2027-dps-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ENAK 25 Januari 2027: [DPS] Pemegang Saham 30 Desember",
+  "deck": "ENAK menetapkan 30 Desember 2026 sebagai batas pencatatan pemegang saham berhak hadir di RUPSLB 25 Januari 2027 yang akan memutuskan penambahan modal tanpa hak memesan efek terlebih dahulu hingga 10 persen.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ENAK",
+   "RUPSLB",
+   "PMTHMETD",
+   "Champ Resto"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E001_7953d2a7-36ff-4120-a483-3c895b9da431-20261216155531.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -5106,15 +5264,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-gtsi-15-desember-rugi-us-1-22-juta-di-kuartal-iii",
   "category": "Aksi Korporasi",
-  "title": "Public Expose GTSI 15 Desember: [Rugi] US$1,22 Juta di Kuartal III",
-  "deck": "Materi Public Expose Tahunan GTSI menunjukkan laba bersih kuartal III 2026 berbalik rugi US$1,22 juta, meski pendapatan naik 2,2 persen dan kargo LNG tumbuh 34 persen.",
+  "title": "Public Expose GTSI: [Rugi] Kuartal III Dipicu BBM, 2027 Naik 20%",
+  "deck": "Manajemen GTSI menjelaskan rugi kuartal III dipicu lonjakan biaya bahan bakar, bukan pelemahan bisnis, dan menargetkan pendapatan 2027 naik minimal 20 persen lewat ekspansi kargo LNG dan FSRU.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "GTSI",
    "Public Expose",
-   "LNG",
-   "Kinerja Keuangan"
+   "Laporan Keuangan Kuartal III",
+   "Capex 2027"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GTSI_E003_5de645e8-ba65-49b9-8657-2a633ce1c227-20261209190136.pdf",
   "sourceLabel": "IDX"
@@ -6356,167 +6514,6 @@ var ARTICLES = [
    "penggunaan dana"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_dd90d433-097a-4307-9f10-459e8a42f886-20261208160307.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "realisasi-dana-sukuk-ppgd-rp355-26-miliar-tersalur-100",
-  "category": "Aksi Korporasi",
-  "title": "Realisasi Dana Sukuk PPGD Rp355,26 Miliar: [Tersalur] 100%",
-  "deck": "Pegadaian melaporkan dana bersih Rp355,26 miliar dari Sukuk Mudharabah Tahap III sudah tersalur seluruhnya untuk modal kerja, tanpa deviasi dari rencana.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "Pegadaian",
-   "sukuk",
-   "obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_eabcb1b1-d682-40ee-9e42-f51f570b526c-20261208160244.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "realisasi-dana-obligasi-ppgd-rp476-62-miliar-tersalur-100",
-  "category": "Aksi Korporasi",
-  "title": "Realisasi Dana Obligasi PPGD Rp476,62 Miliar: [Tersalur] 100%",
-  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp476,62 miliar dari Obligasi Berkelanjutan VII Tahap III sudah tersalur 100 persen untuk modal kerja penyaluran pinjaman, tanpa sisa dana.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "Pegadaian",
-   "obligasi",
-   "realisasi dana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_57d0ebe3-520c-4621-b5fb-31164d57cea0-20261208160209.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "suspensi-wika-lanjut-8-desember-gagal-bayar-kupon-ke-21",
-  "category": "Aksi Korporasi",
-  "title": "Suspensi WIKA Lanjut 8 Desember: [Gagal Bayar] Kupon ke-21",
-  "deck": "BEI melanjutkan suspensi saham WIKA di seluruh pasar setelah perseroan menunda bunga ke-21 obligasi dan bagi hasil sukuk yang jatuh tempo 8 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "suspensi",
-   "gagal bayar obligasi",
-   "sukuk mudharabah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_WIKA_B007_5bf77730-21d1-4f64-ab31-36c092cda8b4-20261208155943.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pipa-11-des-laba-usaha-positif-rights-issue",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PIPA 11 Des: Laba Usaha Positif, [Rights Issue]",
-  "deck": "Oxala Energy Tbk paparkan materi Public Expose Tahunan 2026 pada 11 Desember: laba usaha kembali positif, rights issue disiapkan untuk danai akuisisi Aztech Pandu Persada.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PIPA",
-   "Public Expose",
-   "Rights Issue",
-   "Akuisisi Aztech"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E003_f8bf425e-7652-4896-bf40-6f704d11524a-20261208155841.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kblv-tanggapi-permintaan-bursa-tidak-ada-informasi-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "KBLV Tanggapi Permintaan Bursa: [Tidak Ada] Informasi Material Baru",
-  "deck": "First Media (KBLV) menjawab permintaan penjelasan BEI soal volatilitas transaksi sahamnya, menyatakan tidak ada informasi material yang belum diungkap ke publik.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KBLV",
-   "First Media",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KBLV_E023A_880bf85e-050a-40d8-8eb9-c8e6559638e8-20261208154538.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas",
-  "category": "UMKM",
-  "title": "DPR Sahkan [UU Kadin], Dorong UMKM Naik Kelas",
-  "deck": "DPR resmi mengesahkan UU Kadin 2026 yang memberi Kadin kewenangan membina 65 juta UMKM agar naik kelas dan masuk rantai pasok usaha nasional.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/dpr-sahkan-uu-kadin-dorong-umkm-naik-kelas.jpg",
-  "imageV": "mxeij76u",
-  "tags": [
-   "UU Kadin",
-   "UMKM",
-   "DPR RI",
-   "Kadin"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482552-uu-kadin-disahkan-fokus-perkuat-umkm-dan-perluas-lapangan-kerja"
- },
- {
-  "slug": "sanksi-ojk-ltls-rp25-juta-denda-transaksi-afiliasi-telat-lapor",
-  "category": "Aksi Korporasi",
-  "title": "Sanksi OJK LTLS Rp25 Juta: [Denda] Transaksi Afiliasi Telat Lapor",
-  "deck": "OJK mendenda Lautan Luas Rp25 juta karena telat melaporkan transaksi afiliasi berupa pinjaman antar anak dan asosiasi usaha sejak 2014.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LTLS",
-   "OJK",
-   "sanksi administratif",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_LTLS_E023A_1f23a82b-71cf-47da-8881-8dc4da74d533-20261208150939.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik ENRG: [Revisi] Cadangan HighPeak Jadi 288 Juta Barel",
-  "deck": "Materi Paparan Publik ENRG direvisi sehari sebelum acara 11 Desember: cadangan 2P HighPeak Energy dikoreksi dari 433 juta jadi 288 juta barel.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ENRG",
-   "Paparan Publik",
-   "HighPeak Energy",
-   "Cadangan Migas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ENRG_E003_27c35de8-fe25-4881-8448-1104f59bb736-20261208150922.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "unic-sewa-tangki-timbun-rp4-09-miliar-ke-kias-transaksi-afiliasi",
-  "category": "Aksi Korporasi",
-  "title": "UNIC Sewa Tangki Timbun Rp4,09 Miliar ke KIAS: [Transaksi Afiliasi]",
-  "deck": "UNIC menyewa dua tangki timbun berkapasitas 6.200 ton dari PT Karyaindah Alam Sejahtera, pihak terafiliasi, senilai total Rp4,09 miliar untuk lima bulan.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNIC",
-   "transaksi afiliasi",
-   "Unggul Indah Cahaya",
-   "KIAS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UNIC_E025A_386e29f3-af24-4230-a114-bda0b9d7e08b-20261208150635.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-kaqi-22-desember-bahas-kinerja-q3-2026",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KAQI 22 Desember: [Bahas] Kinerja Q3 2026",
-  "deck": "PT Jantra Grupo Indonesia Tbk (KAQI) akan menggelar Public Expose Tahunan pada 22 Desember 2026 pukul 10.00 WIB, membahas kinerja operasional dan keuangan kuartal III 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KAQI",
-   "Public Expose",
-   "Bursa Efek Indonesia",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KAQI_E003_a11a179e-7ea8-40db-821d-e32aa0656531-20261208145800.pdf",
   "sourceLabel": "IDX"
  }
 ];

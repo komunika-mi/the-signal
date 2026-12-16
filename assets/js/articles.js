@@ -3,6 +3,210 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "BYAN Jawab Permintaan Bursa soal Volatilitas: [Tak Ada] Info Material",
+  "deck": "BEI minta klarifikasi atas volatilitas transaksi saham BYAN; manajemen bantah ada info material yang belum diungkap atau rencana aksi korporasi tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T19:12:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BYAN_E023A_62031ff4-b849-4863-83cf-6288656d8428-20261216191217.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BYAN",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Bayan Resources Tbk (BYAN) menjawab surat Bursa Efek Indonesia bernomor S-15450/BEI.PP1/12-2026 tertanggal 14 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat balasan bernomor 685/BR-BEI/XII/2026 tertanggal 16 Desember 2026, Sekretaris Perusahaan Farih Romdoni Putra menyatakan perseroan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi harga saham atau keputusan investasi pemodal, sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi dan Peraturan Bursa Nomor I-E.",
+   "Perseroan juga menegaskan tidak memiliki rencana aksi korporasi apa pun, termasuk yang berdampak pada status pencatatan sahamnya di bursa, setidaknya dalam tiga bulan mendatang. Soal pergerakan kepemilikan, manajemen menyebut tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 4 Tahun 2024 tentang laporan kepemilikan dan penjaminan saham perusahaan terbuka.",
+   "Menjawab dua pertanyaan spesifik Bursa soal rencana pemegang saham utama dan pengendali perseroan terkait kepemilikan sahamnya, Bayan Resources menyatakan belum mendapatkan informasi apa pun dari keduanya. Jawaban ini disampaikan tak lama setelah perseroan mengumumkan pergantian Direktur Utama dari Low Tuck Kwong kepada Ary Bastari pada 11 Desember 2026."
+  ],
+  "fotoAdegan": "Coal conveyor belt loading coal onto a bulk carrier at a busy Kalimantan port, overcast sky, workers in high-visibility vests",
+  "takeaway": "Jawaban ini condong netral bagi fundamental Bayan karena isinya sebatas bantahan standar atas permintaan klarifikasi bursa, tanpa angka transaksi, rencana aksi korporasi, atau perubahan kepemilikan baru yang diungkap. Tidak ada pos kinerja keuangan seperti ekuitas, arus kas, atau laba per saham yang tersentuh langsung oleh surat ini, karena sifatnya administratif menjawab lonjakan harga atau volume perdagangan, bukan laporan transaksi; yang relevan bagi pelaku pasar hanyalah kepastian belum ada rencana yang mengubah jumlah saham beredar dalam waktu dekat. Yang perlu dipantau berikutnya adalah apakah pengendali Bayan, yakni Low Tuck Kwong yang baru saja melepas kursi Direktur Utama kepada Ary Bastari pada 11 Desember 2026, akan mengungkap rencana kepemilikan sahamnya seperti ditanyakan Bursa, karena surat ini sendiri tidak mencantumkan tenggat waktu untuk itu.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-data-21-des-laba-bersih-q3-naik-42",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DATA 21 Des: [Laba Bersih] Q3 Naik 42%",
+  "deck": "Remala Abadi (DATA) menggelar Public Expose Tahunan pada 21 Desember 2026, memaparkan laba bersih kuartal III 2026 naik 42 persen menjadi Rp92,5 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T19:08:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DATA_E003_194b5885-a730-4d41-9c5d-8c04afaff156-20261216190827.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DATA",
+  "tags": [
+   "DATA",
+   "Public Expose",
+   "Remala Abadi",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Remala Abadi Tbk (DATA) akan menggelar Public Expose Tahunan 2026 pada 21 Desember 2026. Materi yang disampaikan ke Bursa Efek Indonesia memaparkan pencapaian kinerja kuartal III 2026, analisis kinerja setahun penuh, rencana strategi 2027, dan profil perseroan. Sorotan utamanya adalah laba bersih yang tumbuh 42,09 persen secara tahunan menjadi Rp92,54 miliar untuk periode Januari-September 2026, dari Rp65,13 miliar pada periode yang sama tahun lalu.",
+   "Pendapatan perseroan sepanjang Januari-September 2026 tercatat Rp374,07 miliar, naik 18,97 persen dibanding Rp314,44 miliar pada periode sama 2025. Laba operasional melonjak 40,45 persen menjadi Rp151,67 miliar, sementara EBITDA naik 30,51 persen menjadi Rp182,28 miliar dengan margin EBITDA membaik dari 44 persen menjadi 49 persen. Di sisi lain, beban keuangan membengkak 203,92 persen dari Rp8,35 miliar menjadi Rp25,39 miliar, sejalan dengan bertambahnya utang bank perseroan.",
+   "Pada neraca per 30 September 2026, total aset Remala Abadi mencapai Rp1,30 triliun, naik 33,38 persen dibanding akhir 2025 yang senilai Rp1,01 triliun, didorong penambahan aset tetap yang naik 37,85 persen menjadi Rp811,08 miliar. Struktur utang bank berubah signifikan: utang bank jangka pendek turun 46,85 persen dari Rp426,14 miliar menjadi Rp226,51 miliar, sementara utang bank jangka panjang yang sebelumnya nihil kini tercatat Rp461,50 miliar, sehingga total utang bank naik 61,45 persen menjadi Rp688,01 miliar. Total ekuitas perseroan naik 23,47 persen menjadi Rp487,22 miliar, ditopang kenaikan saldo laba 40,81 persen menjadi Rp314,72 miliar.",
+   "Materi public expose turut memuat capaian infrastruktur jaringan hingga pekan kedua Desember 2026: penambahan 900.000 homepass (titik rumah yang terjangkau jaringan), jaringan fiber optik bertambah 19.000, 388 titik PoP (point of presence), dan tambahan 17.569 koneksi pelanggan. Perseroan mengoperasikan backbone kabel laut Rising-8 sepanjang 1.053,5 kilometer yang menghubungkan Jakarta, Batam, dan Singapura, serta backbone darat di Jawa sepanjang 3.648,9 kilometer dengan jaminan tingkat layanan 99,5 persen. Sejak 2025, Grup Djarum masuk ke perseroan melalui iForte dan sejak Juli 2026 melalui Protelindo, seiring akuisisi Rising-8 dan Jayabaya yang memperkuat jaringan backbone tersebut."
+  ],
+  "fotoAdegan": "Technician checking fiber optic cable trays inside a humming data center server aisle, cool blue ambient light",
+  "takeaway": "Laporan ini condong positif bagi Remala Abadi: pendapatan, laba operasional, dan laba bersih kuartal III 2026 sama-sama tumbuh dua digit, bahkan laba bersih naik 42 persen, menandakan bisnis inti perseroan masih ekspansif. Yang perlu dicermati adalah ekuitas dan beban bunga: ekuitas naik 23,47 persen karena laba ditahan bertambah, namun beban bunga melonjak lebih dari tiga kali lipat seiring utang bank jangka panjang yang sebelumnya nihil kini mencapai Rp461,5 miliar, sehingga sebagian pertumbuhan laba operasional berpotensi tergerus biaya pendanaan ke depan. Pelaku pasar biasanya mencermati perubahan komposisi utang semacam ini untuk menilai seberapa besar bantalan perseroan menghadapi kenaikan beban bunga lanjutan. Yang perlu dipantau berikutnya adalah pemaparan rencana strategi 2027 dalam Public Expose Tahunan pada 21 Desember 2026, termasuk penjelasan manajemen soal penggunaan utang jangka panjang baru tersebut untuk mendanai ekspansi backbone dan data center yang sedang berjalan.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan 2026 PT Remala Abadi Tbk"
+   }
+  ]
+ },
+ {
+  "slug": "medc-teken-fasilitas-kredit-mizuho-us-100-juta-tenor-5-tahun",
+  "category": "Aksi Korporasi",
+  "title": "MEDC Teken [Fasilitas Kredit] Mizuho US$100 Juta, Tenor 5 Tahun",
+  "deck": "Medco Energi menandatangani fasilitas kredit baru maksimum US$100 juta dengan Bank Mizuho Indonesia, bertenor lima tahun, untuk membiayai ulang utang lama dan belanja modal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T19:04:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MEDC_E019_d7ba2069-b7ce-4b4e-ba00-650f992753c1-20261216190447.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEDC",
+  "tags": [
+   "MEDC",
+   "fasilitas kredit",
+   "Bank Mizuho Indonesia",
+   "utang korporasi"
+  ],
+  "body": [
+   "PT Medco Energi Internasional Tbk (MEDC) menandatangani Perjanjian Fasilitas Kredit dengan PT Bank Mizuho Indonesia pada 16 Desember 2026, dengan nilai pokok pinjaman maksimum US$100 juta dan jangka waktu 60 bulan atau lima tahun sejak tanggal penandatanganan.",
+   "Dalam dokumen keterbukaan informasi yang diteken Corporate Secretary Siendy K. Wisandana, perseroan menyebut dana dari fasilitas ini akan dipakai untuk membiayai kembali utang yang sudah ada, membayar biaya dan ongkos terkait transaksi, membiayai belanja modal termasuk akuisisi dan investasi, serta keperluan korporasi umum lainnya. Medco mengklasifikasikan transaksi ini sebagai kejadian yang akan menambah kewajiban keuangan secara konsolidasi, namun menyebut tidak ada dampak khusus di luar pemenuhan kewajiban keterbukaan informasi berdasarkan POJK No. 31/2015.",
+   "Fasilitas ini muncul lima hari setelah Medco menandatangani perjanjian serupa senilai US$300 juta dengan DBS pada 11 Desember 2026 dengan tenor yang sama, lima tahun. Dengan tambahan fasilitas Mizuho ini, total fasilitas kredit baru yang diteken Medco dalam waktu kurang dari sepekan mencapai US$400 juta."
+  ],
+  "fotoAdegan": "Technicians inspecting pipelines and valves at an onshore oil and gas processing facility in daylight",
+  "takeaway": "Laporan ini netral bagi Medco: sebagian dana dipakai untuk membiayai ulang utang yang sudah ada, jadi bagian ini cuma menukar utang lama dengan utang baru, bukan menambah beban bersih, sementara sisanya untuk belanja modal dan akuisisi yang sifatnya ekspansi usaha. Pos yang tersentuh adalah total utang Medco beserta anak usahanya, karena dokumen ini sendiri menyebut transaksi ini sebagai kejadian yang menambah kewajiban keuangan secara konsolidasi hingga US$100 juta, dan utang yang lebih besar berarti beban bunga tahunan yang harus dibayar juga naik, sehingga pelaku pasar akan mencermati seberapa besar tambahan beban bunga itu membebani laba Medco ke depan. Yang perlu dipantau berikutnya adalah realisasi penarikan dan penggunaan dana ini di laporan keuangan kuartal mendatang, terutama karena fasilitas Mizuho ini datang hanya lima hari setelah fasilitas serupa senilai US$300 juta dengan DBS pada 11 Desember 2026, sehingga total fasilitas kredit baru yang diteken Medco dalam waktu kurang dari sepekan sudah mencapai US$400 juta.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perjanjian Fasilitas Kredit dengan PT Bank Mizuho Indonesia pada tanggal 16 Desember 2026"
+ },
+ {
+  "slug": "eraa-erablue-gandeng-cdh-investments-modal-naik-rp805-56-m",
+  "category": "Aksi Korporasi",
+  "title": "ERAA: Erablue Gandeng CDH Investments, Modal [Naik] Rp805,56 M",
+  "deck": "Erablue, afiliasi ERAA, menerima investasi CDH Investments Rp80,56 miliar untuk 80.556 saham baru, modal disetor naik jadi Rp805,56 miliar dan saham Erajaya Digital terdilusi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:59:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ERAA_E019_b336998f-a7c2-45c1-a84a-e96ab12651f3-20261216185922.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "Erablue",
+   "CDH Investments",
+   "investasi strategis"
+  ],
+  "body": [
+   "PT Erajaya Swasembada Tbk (ERAA) melaporkan ke Otoritas Jasa Keuangan bahwa perusahaan terafiliasinya, PT Era Blu Elektronik (Erablue), menandatangani perjanjian investasi strategis dengan CDH Investments pada 16 Desember 2026. Investasi dilakukan melalui skema penerbitan saham baru secara bertahap, di mana CDH masuk sebagai pemegang saham baru Erablue dengan mengambil 80.556 lembar saham senilai Rp80,56 miliar. Erablue dimiliki secara tidak langsung oleh ERAA melalui PT Erafone Artha Retailindo (Erajaya Digital), bersama mitra asal Vietnam, Dien May Xanh Investment Joint Stock Company (DMX).",
+   "Setelah transaksi efektif, modal dasar Erablue naik dari Rp800 miliar menjadi Rp805,56 miliar, sementara modal ditempatkan dan disetor melonjak dari Rp725 miliar menjadi Rp805,56 miliar. Erajaya Digital tetap memegang 398.750 saham, namun porsinya turun dari 55 persen menjadi sekitar 49,5 persen. DMX tetap di 326.250 saham dengan porsi turun dari 45 persen menjadi sekitar 40,5 persen, sedangkan CDH langsung memegang 10 persen dari total saham Erablue. Baik Erajaya Digital maupun DMX tidak ikut menyetor modal tambahan, sehingga seluruh dilusi berasal dari masuknya CDH. Dalam laporannya, ERAA menegaskan Erajaya Digital tetap menjadi pengendali Erablue meski persentase kepemilikannya turun, sehingga tidak terjadi perubahan pengendalian.",
+   "Dalam siaran pers terpisah, manajemen menyebut Erablue yang beroperasi sejak 2022 telah memiliki 404 gerai di seluruh Indonesia per akhir November 2026, bertambah 236 gerai dibanding periode yang sama tahun sebelumnya. Dana dari investasi CDH akan dipakai untuk mempercepat pembukaan gerai baru, menambah kapasitas logistik dan pergudangan, serta mengembangkan infrastruktur teknologi dan sumber daya manusia, dengan target 500 gerai pada kuartal pertama 2027 dan lebih dari 1.000 gerai pada 2030."
+  ],
+  "fotoAdegan": "Customers browsing rows of home appliances and electronics inside a brightly lit retail store, modern shelving units",
+  "takeaway": "Laporan ini condong positif bagi ERAA karena Erablue mendapat modal segar dari investor institusional yang kredibel untuk membiayai ekspansi, tanpa ERAA harus menambah utang atau menerbitkan saham baru di level induk. Yang tersentuh adalah struktur permodalan dan hak suara di level Erablue, bukan ekuitas ERAA secara langsung, karena Erajaya Digital (Erafone Artha Retailindo) tetap menjadi pengendali meski porsi kepemilikannya turun dari 55 persen menjadi sekitar 49,5 persen akibat tidak ikut menyuntik modal tambahan. Pelaku pasar biasanya mencermati dilusi semacam ini karena bisa mengurangi porsi keuntungan yang mengalir ke pemegang saham lama, meski dalam kasus ini kompensasinya adalah dana segar untuk pertumbuhan jaringan gerai. Yang perlu dipantau berikutnya adalah apakah Erablue bisa mengejar target 500 gerai pada kuartal pertama 2027, karena dokumen ini tidak mencantumkan tanggal efektif pasti transaksi, hanya menyebut skema penerbitan saham baru secara bertahap.",
+  "sentimen": "positif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting"
+ },
+ {
+  "slug": "bike-terima-pinjaman-pmj-15-desember-usai-dua-kali-tertunda",
+  "category": "Aksi Korporasi",
+  "title": "BIKE Terima [Pinjaman] PMJ 15 Desember, Usai Dua Kali Tertunda",
+  "deck": "BIKE menerima pinjaman dari PMJ pada 15 Desember 2026, merampungkan rencana utang berelasi yang sempat dua kali ditunda di RUPSLB sejak November.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:39:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BIKE_E019_05b1f9fa-5e51-4838-9b45-0a9ec4a60cc6-20261216183944.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIKE",
+  "tags": [
+   "BIKE",
+   "pinjaman",
+   "PMJ",
+   "utang afiliasi"
+  ],
+  "body": [
+   "PT Bhineka Inovasi Ketahanan Energi Tbk (BIKE) menyampaikan keterbukaan informasi bahwa perusahaan telah menerima pinjaman dari PMJ pada 15 Desember 2026. Dokumen yang ditandatangani atas nama perusahaan oleh Winston Mulyadi itu hanya menyebut dampaknya secara singkat, yaitu bahwa perseroan mendapatkan pinjaman dari PMJ, tanpa merinci nominal, bunga, atau jangka waktu pinjaman tersebut dalam lampiran yang diunggah ke bursa.",
+   "Pinjaman ini adalah kelanjutan dari rencana yang sudah dibahas dalam agenda RUPSLB BIKE. Rencana pinjaman dari PMJ ini sempat ditunda dua kali, pertama pada awal November dengan nilai yang disebut Rp1 triliun, lalu direvisi menjadi Rp1,1 triliun dan kembali ditunda awal Desember karena menunggu persetujuan OJK. RUPSLB akhirnya digelar pada 11 Desember 2026, bersamaan dengan perombakan jajaran direksi perusahaan, sebelum akhirnya pinjaman ini terealisasi empat hari kemudian.",
+   "Dengan belum adanya rincian nilai transaksi dalam dokumen 16 Desember 2026 ini, publik baru mengetahui bahwa pinjaman tersebut sudah cair, tanpa bisa memastikan apakah nominalnya sama dengan Rp1,1 triliun yang sebelumnya dibahas di RUPSLB."
+  ],
+  "fotoAdegan": "Rows of bicycles and spare parts stacked inside a busy wholesale trading warehouse, workers checking inventory under fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif bagi BIKE, karena merealisasikan pinjaman besar dari pihak berelasi, PMJ, tepat setelah perombakan direksi dan di tengah proses persetujuan regulator yang sempat molor dua kali. Pos yang tersentuh adalah utang perusahaan di neraca dan kemungkinan beban bunga ke depan, karena pinjaman baru menambah kewajiban yang harus dibayar dan bisa menggerus laba bersih jika bunganya tinggi, sementara jumlah saham beredar dan ekuitas pemegang saham tidak berubah oleh transaksi ini. Yang perlu dipantau berikutnya adalah keterbukaan susulan dari BIKE yang merinci nilai pasti, bunga, dan jangka waktu pinjaman ini, karena dokumen yang terbit 16 Desember 2026 ini belum mengungkap angka-angka tersebut secara eksplisit.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi"
+ },
+ {
+  "slug": "public-expose-vrna-21-desember-laba-balik-untung-npf-naik-ke-3-94",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] VRNA 21 Desember: Laba Balik Untung, NPF Naik ke 3,94%",
+  "deck": "VRNA gelar public expose tahunan 21 Desember 2026; laba bersih berbalik untung tipis, rasio piutang bermasalah melonjak jadi 3,94 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:38:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VRNA_E003_ba1d8cf4-f118-4dd1-a8f2-836abd23c2b1-20261216183852.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VRNA",
+  "tags": [
+   "VRNA",
+   "Mizuho Leasing",
+   "Public Expose",
+   "NPF"
+  ],
+  "body": [
+   "PT Mizuho Leasing Indonesia Tbk (VRNA) menyampaikan materi public expose tahunan 2026 ke Bursa Efek Indonesia pada 16 Desember 2026, menyusul surat rencana penyelenggaraan yang dikirim 7 Desember 2026. Acara akan digelar 21 Desember 2026 di Catur Dharma Hall, Menara Astra Lantai 5, Jakarta, dan surat pengantarnya ditandatangani Direktur Utama Takeshi Kurioka.",
+   "Dalam materi tersebut, total aset perseroan per September 2026 tercatat Rp3.137,96 miliar, naik dari Rp3.056,06 miliar pada September 2025, dengan ekuitas Rp747,34 miliar. Laba bersih berjalan sembilan bulan pertama 2026 sebesar Rp2,49 miliar, berbalik dari rugi Rp2,02 miliar pada periode yang sama tahun lalu, meski pendapatan total justru turun menjadi Rp320,90 miliar dari Rp332,57 miliar. Untuk setahun penuh, perseroan mencatat laba Rp2,89 miliar pada 2025 setelah rugi Rp2,16 miliar pada 2024.",
+   "Rasio piutang pembiayaan bermasalah neto (NPF net) naik dari 1,42 persen pada September 2025 menjadi 3,94 persen pada September 2026. Total pendanaan yang diterima perseroan mencapai Rp2.270,39 miliar per akhir September 2026, mayoritas dari PT Bank Mizuho Indonesia (83,80 persen), dan seluruhnya dijamin corporate guarantee dari induk usaha, Mizuho Leasing Co., Ltd. Struktur pemegang saham per 30 November 2026 tercatat 1.860 pemegang saham, dengan Mizuho Leasing Co., Ltd. menguasai 67,44 persen, PT Bank Pan Indonesia Tbk 25,06 persen, dan sisanya 7,50 persen dimiliki publik."
+  ],
+  "fotoAdegan": "Finance company staff inspecting a row of delivery trucks parked at a leasing yard, midday light",
+  "takeaway": "Laporan ini netral bagi pemegang saham: laba bersih memang membaik dari rugi tipis setahun lalu menjadi untung tipis, tapi rasio kredit bermasalah melonjak tajam sehingga kedua sinyal itu saling menetralkan. Yang paling perlu dicermati adalah rasio NPF net, yaitu porsi piutang pembiayaan yang macet dibanding total piutang, yang naik dari 1,42 persen jadi 3,94 persen dalam setahun; kenaikan ini sebagian dipengaruhi aturan baru OJK sejak Januari 2026 yang mewajibkan agunan sitaan tetap dicatat sebagai piutang aktif, jadi belum tentu seluruhnya mencerminkan memburuknya kualitas nasabah. Pos lain yang bergerak adalah laba terhadap aset (ROA), yang naik dari minus 0,01 persen jadi hanya 0,22 persen, angka yang masih sangat tipis untuk perusahaan dengan aset Rp3,1 triliun. Yang perlu dipantau berikutnya adalah paparan publik pada 21 Desember 2026 di Menara Astra, saat manajemen kemungkinan menjelaskan lebih rinci penyebab kenaikan NPF dan strategi menjaga kualitas piutang di tengah revisi target pertumbuhan pembiayaan industri oleh OJK.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan VRNA di Menara Astra, Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "mknt-koreksi-utang-usaha-ke-bursa-ekuitas-positif-rp11-6-m",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Koreksi Utang Usaha ke Bursa: Ekuitas [Positif] Rp11,6 M",
+  "deck": "MKNT menjelaskan ke Bursa bahwa koreksi pencatatan utang usaha membuat ekuitasnya berbalik dari minus Rp6,44 miliar menjadi positif Rp11,59 miliar per 30 September 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:19:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MKNT_E023A_06e48fe2-2db0-4a2a-8b9e-f91edf453ed3-20261216181914.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "Laporan Keuangan",
+   "Restatement",
+   "BEI"
+  ],
+  "body": [
+   "PT Remitra Global International Tbk (MKNT), yang sebelumnya bernama PT Mitra Komunikasi Nusantara Tbk, menyampaikan tanggapan tertanggal 16 Desember 2026 atas surat permintaan penjelasan lanjutan dari Bursa Efek Indonesia nomor S-15454/BEI.PP1/12-2026 tanggal 15 Desember 2026. Surat itu ditandatangani Direktur Utama Santoso Widjojo dan menjawab pertanyaan bursa soal selisih angka utang usaha dalam mata uang asing antara laporan keuangan Juni 2026 dan laporan keuangan September 2026 koreksi ketiga.",
+   "Inti tanggapan perusahaan adalah ditemukannya kesalahan pencatatan. Sebuah pengeluaran kas kepada salah satu pemasok sebelumnya dicatat sebagai pelunasan utang usaha, sehingga ikut terkena perhitungan rugi selisih kurs akibat perubahan kurs tengah Bank Indonesia. Setelah ditelusuri bersama entitas anak dan auditor, pengeluaran itu ternyata uang muka pembelian persediaan, bukan pelunasan utang. Perusahaan pun memindahkan Rp18,04 miliar dari pos utang usaha ke pos uang muka pembelian persediaan, yang naik dari Rp22,12 miliar menjadi Rp40,16 miliar. Akibatnya, total aset per 30 September 2026 naik dari Rp1,47 triliun menjadi Rp1,49 triliun, sementara total liabilitas tetap di Rp1,48 triliun. Hasilnya, ekuitas perusahaan berbalik dari defisit Rp6,44 miliar menjadi positif Rp11,59 miliar.",
+   "Koreksi itu juga mengubah beban selisih kurs periode berjalan, dari semula Rp21,29 miliar menjadi Rp3,25 miliar, karena Rp18,04 miliar di dalamnya ternyata bukan kerugian kurs melainkan salah catat tadi. Perusahaan juga menjelaskan selisih kurs sebesar Rp18,08 miliar yang terjadi sebelum MKNT mengambil alih pengendalian atas anak usaha CBS pada 29 Mei 2026, yang tidak dibukukan sebagai rugi tahun berjalan melainkan masuk perhitungan goodwill akuisisi. Selain itu, pos utang lain-lain pihak ketiga turun Rp6,71 miliar, dari Rp9,52 miliar menjadi Rp2,82 miliar, karena direklasifikasi ke utang usaha. Bursa turut mempertanyakan laporan arus kas perusahaan, karena pos pengaruh perubahan kurs pada kas dan bank selama ini juga memuat selisih kurs dari utang usaha, yang seharusnya tidak masuk pos itu menurut standar akuntansi PSAK 207, sehingga pos arus kas operasional turut berpotensi tersaji tidak tepat."
+  ],
+  "fotoAdegan": "Finance staff reviewing stacks of ledger binders and a desktop calculator in a quiet corporate accounting office, soft fluorescent light.",
+  "takeaway": "Laporan ini kami nilai negatif bagi pemegang saham, karena yang terjadi bukan perbaikan kinerja melainkan koreksi ketiga atas kesalahan pencatatan, dan dalam prosesnya bursa masih menemukan masalah baru pada laporan arus kas perusahaan. Yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi ukuran kekayaan bersih bagi pemegang saham, dan di sini angkanya berubah bukan karena uang baru masuk melainkan karena kesalahan pembukuan diperbaiki; beban selisih kurs, yaitu untung-rugi akibat nilai tukar rupiah terhadap mata uang asing, juga direvisi turun drastis dari Rp21,29 miliar menjadi Rp3,25 miliar. Yang perlu dipantau berikutnya adalah apakah Bursa menerima penjelasan 16 Desember 2026 ini sebagai penutup atau kembali meminta koreksi atau penjelasan tambahan, mengingat ini sudah putaran ketiga, serta apakah laporan arus kas yang disinggung bursa akan ikut direvisi ulang secara resmi.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
   "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
@@ -5720,8 +5924,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPO Obligasi WIKA [Diundur] ke 22 Desember dari 16 Desember",
-  "deck": "RUPO pemegang Obligasi Berkelanjutan II WIKA Tahap II 2022 diundur dari 16 menjadi 22 Desember 2026, agenda dan tempat tetap sama.",
+  "title": "RUPSU WIKA Sukuk Tahap II 30 Des: Gagal Bayar Bagi Hasil ke-23",
+  "deck": "Panggilan resmi RUPSU Sukuk Mudharabah WIKA Tahap II 2021 mengungkap gagal bayar bagi hasil ke-23 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB di Jakarta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T10:59:40",
@@ -5730,26 +5934,60 @@ var ARTICLES = [
   "emiten": "WIKA",
   "tags": [
    "WIKA",
-   "RUPO",
-   "obligasi",
-   "gagal bayar"
+   "RUPSU",
+   "restrukturisasi utang",
+   "sukuk"
   ],
   "body": [
-   "PT Wijaya Karya (Persero) Tbk mengumumkan ralat atas panggilan Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan II Wijaya Karya Tahap II Tahun 2022. Rapat yang semula dijadwalkan Rabu, 16 Desember 2026 pukul 14.00 WIB, diundur menjadi Selasa, 22 Desember 2026 pada jam yang sama. Perubahan ini disampaikan oleh PT Bank Mega Tbk selaku wali amanat obligasi tersebut, berdasarkan Perjanjian Perwaliamanatan Akta No. 48 tanggal 21 Januari 2022 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito di Jakarta.",
-   "Dalam ralat ini, tempat, waktu pelaksanaan, dan agenda rapat dinyatakan tetap mengikuti ralat pengumuman dan panggilan RUPO sebelumnya yang diiklankan di harian Harian Terbit pada 23 November 2026. Artinya hanya tanggal penyelenggaraan yang berubah, tanpa ada perubahan pada materi yang akan dibahas pemegang obligasi.",
-   "RUPO ini berlangsung di tengah status gagal bayar WIKA atas sejumlah seri obligasi dan sukuknya. Lembaga pemeringkat Pefindo baru-baru ini memangkas rating obligasi tahap ini ke idD setelah perseroan dinyatakan lalai membayar kupon, dan perdagangan sahamnya masih disuspensi bursa akibat rangkaian gagal bayar tersebut."
+   "PT Wijaya Karya (Persero) Tbk melalui wali amanat PT Bank Mega Tbk resmi memanggil Rapat Umum Pemegang Sukuk (RUPSU) untuk Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap II Tahun 2021, dijadwalkan Rabu, 30 Desember 2026 pukul 14.00 WIB di WIKA Tower 2, Jakarta Timur. Panggilan ini mengungkap bahwa WIKA lalai membayar Pendapatan Bagi Hasil ke-23 untuk Seri A, B, dan C sukuk tersebut. Agenda rapat meminta pemegang sukuk menentukan sikap atas usulan WIKA: perubahan jatuh tempo, perubahan nisbah dan besaran bagi hasil, penundaan jadwal pembayaran bagi hasil ke-23, serta pelonggaran rasio keuangan yang wajib dijaga perusahaan.",
+   "Sukuk Tahap II 2021 ini adalah satu dari empat seri obligasi dan sukuk yang panggilan rapatnya baru diterbitkan WIKA sejak 16 Desember 2026, selain Obligasi Berkelanjutan III Tahap I 2022, Obligasi Berkelanjutan I Tahap II 2021, dan Obligasi Berkelanjutan I Tahap I 2020. Untuk seri Obligasi Tahap I 2020, RUPO digelar pada hari yang sama, 30 Desember 2026, tetapi pukul 16.00 WIB, dengan usulan serupa menyangkut gagal bayar Bunga ke-24.",
+   "Rangkaian panggilan rapat ini menambah daftar yang sudah lebih dulu dijadwalkan: RUPSU tiga seri Sukuk Mudharabah Berkelanjutan II dan III WIKA pada 21 Desember 2026, serta RUPO-RUPSU Sukuk Mudharabah Berkelanjutan I Tahap I 2020 dan Obligasi Berkelanjutan II Tahap I dan II pada 22 Desember 2026. Dengan tambahan ini, sedikitnya sepuluh seri obligasi dan sukuk WIKA kini masuk proses permintaan restrukturisasi, di tengah status gagal bayar yang membuat Pefindo memangkas rating sejumlah seri WIKA ke idD dan sahamnya masih disuspensi Bursa Efek Indonesia.",
+   "RUPSU ini sah jika dihadiri pemegang sukuk yang mewakili minimal tiga perempat dari sukuk yang belum lunas, dan keputusannya baru mengikat jika disetujui minimal tiga perempat dari yang hadir. Pemegang sukuk yang berhak hadir adalah yang namanya tercatat di Kustodian Sentral Efek Indonesia empat hari kerja sebelum rapat."
   ],
   "fotoAdegan": "Cranes standing idle over an unfinished building site in Jakarta, overcast sky, construction scaffolding in foreground",
-  "takeaway": "Laporan ini netral bagi WIKA, karena isinya hanya menggeser tanggal rapat enam hari ke depan tanpa mengubah tempat, waktu, maupun agenda yang akan dibahas pemegang obligasi. Yang perlu dipahami, RUPO semacam ini biasanya membahas langkah lanjutan terkait arus kas perusahaan, misalnya opsi perpanjangan waktu bayar atau restrukturisasi, karena obligasi yang menjadi objek rapat ini sudah dinyatakan gagal bayar dan sahamnya disuspensi bursa. Mundurnya tanggal rapat tidak serta merta berarti kabar baik atau buruk, tapi menunjukkan proses penyelesaian utang WIKA dengan pemegang obligasi masih berjalan dan belum tuntas. Yang perlu dipantau adalah hasil RUPO pada 22 Desember 2026, karena keputusan di rapat itulah yang akan menentukan nasib pembayaran obligasi senilai total sekitar Rp3 triliun yang sudah dinyatakan lalai.",
-  "sentimen": "netral",
+  "takeaway": "Laporan ini condong negatif bagi WIKA, karena memastikan bahwa satu lagi instrumennya, Sukuk Mudharabah Tahap II 2021, gagal membayar kewajiban rutinnya, kali ini pada bagi hasil ke-23 untuk tiga serinya sekaligus, pola yang sama dengan gagal bayar bunga di seri-seri obligasi lain. Pos yang tersentuh adalah arus kas dan beban bagi hasil, semacam \"bunga\" dalam skema syariah yang dijanjikan WIKA ke pemegang sukuknya, karena setiap penundaan dan perubahan nisbah menambah kewajiban yang harus dirundingkan ulang dan memperpanjang ketidakpastian soal kapan kas perusahaan kembali longgar. Yang perlu dipantau adalah hasil RUPSU ini pada 30 Desember 2026 pukul 14.00 WIB, bersamaan dengan RUPO Obligasi Tahap I 2020 pada hari sama pukul 16.00 WIB, menyusul hasil rapat untuk enam seri lain yang lebih dulu dijadwalkan 21 dan 22 Desember 2026.",
+  "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022",
   "jadwal": [
    {
+    "tanggal": "2026-12-21",
+    "acara": "RUPSU tiga seri Sukuk Mudharabah Berkelanjutan II dan III WIKA"
+   },
+   {
     "tanggal": "2026-12-22",
-    "acara": "RUPO Obligasi Berkelanjutan II WIKA Tahap II 2022"
+    "acara": "RUPO-RUPSU Sukuk I dan Obligasi Berkelanjutan II Tahap I-II WIKA"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPSU Sukuk Mudharabah Berkelanjutan I Tahap II 2021 WIKA, pukul 14.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO Obligasi Berkelanjutan I Tahap I 2020 WIKA, pukul 16.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-16T18:13:43",
+    "ringkas": "Agenda RUPO-RUPSU WIKA direvisi, kini memuat usulan ubah jatuh tempo, bunga, dan jadwal bayar obligasi-sukuk yang gagal bayar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_27a84e99-0001-4af2-85b0-aab25e1b9d8a-20261216181344.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Bukti Iklan Ralat Agenda Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan"
+   },
+   {
+    "tanggal": "2026-12-16T18:13:13",
+    "ringkas": "WIKA memanggil RUPO-RUPSU baru untuk empat seri obligasi dan sukuk tambahan pada 30 Desember 2026, menyusul rapat untuk enam seri lain pada 21-22 Desember.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_5680866f-d90c-4d32-bc93-50a7e5769e24-20261216181314.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Bukti Iklan Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan"
+   },
+   {
+    "tanggal": "2026-12-16T18:12:15",
+    "ringkas": "Panggilan RUPSU mengungkap WIKA gagal bayar bagi hasil ke-23 Sukuk Tahap II 2021 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_0dfa79c4-bdf2-4190-83a3-3dd0fc876a89-20261216181216.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PANGGILAN RAPAT UMUM PEMEGANG SUKUK (“RUPSU&#34;) SUKUK MUDHARABAH BERKELANJUTAN I WIJAYA KARYA TAHAP II TAHUN 2021"
+   }
+  ],
+  "diperbarui": "2026-12-16T18:12:15"
  },
  {
   "slug": "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
@@ -8280,8 +8518,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-smbr-15-desember-laba-semester-i-turun-72",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SMBR 15 Desember: [Laba] Semester I Turun 72%",
-  "deck": "Materi public expose SMBR mengungkap laba bersih semester I 2026 turun 72 persen jadi Rp21 miliar akibat gangguan pasokan batu bara.",
+  "title": "Public Expose SMBR 15 Desember: [Pasokan] Batu Bara Mulai Teratasi",
+  "deck": "Paparan publik SMBR pada 15 Desember 2026 mengungkap pasokan batu bara mulai pulih lewat angkutan kereta api sejak September, sementara rasio pembagian dividen tetap menunggu keputusan RUPS.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T18:40:40",
@@ -8290,27 +8528,37 @@ var ARTICLES = [
   "emiten": "SMBR",
   "tags": [
    "SMBR",
-   "Semen Baturaja",
-   "public expose",
-   "laba bersih"
+   "Public Expose",
+   "Batu Bara",
+   "Dividen"
   ],
   "body": [
-   "PT Semen Baturaja (Persero) Tbk (SMBR) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, yang akan dipaparkan dalam acara daring pada Selasa, 15 Desember 2026, pukul 14.00 WIB melalui Microsoft Teams. Materi tersebut mengungkap laba bersih setelah pajak perusahaan pada semester I 2026 turun 72 persen menjadi Rp21 miliar, dari Rp77 miliar pada periode yang sama tahun lalu, seiring penurunan produksi dan penjualan semen akibat gangguan pasokan batu bara.",
-   "Perusahaan menjelaskan bahwa instruksi Pemerintah Provinsi Sumatera Selatan yang membatasi angkutan batu bara menyebabkan kekurangan pasokan di pabrik, sehingga sejumlah tungku pembakaran (kiln) harus dihentikan sementara. Akibatnya, produksi terak turun 21 persen secara tahunan menjadi 639.817 ton, dan produksi semen turun 16 persen menjadi 965.619 ton pada semester I 2026. Volume penjualan semen ikut turun 15 persen menjadi 962.256 ton, meski permintaan semen nasional pada periode yang sama justru tumbuh 10 persen dan permintaan di wilayah penjualan Sumatera Selatan dan Lampung naik 16 persen, artinya SMBR kehilangan pangsa pasar karena tidak mampu memenuhi permintaan yang sedang tumbuh.",
-   "Dari sisi keuangan, laba usaha perusahaan turun 58 persen menjadi Rp55 miliar dan laba kotor turun 18 persen menjadi Rp265 miliar, tertekan kenaikan biaya operasional sekitar 10 persen. Total aset tercatat Rp4,68 triliun per semester I 2026, turun dari Rp4,77 triliun pada akhir 2025, sementara total liabilitas turun 6 persen menjadi Rp1,28 triliun, terutama karena pembayaran pokok utang berbunga yang membuat utang berbunga turun dari Rp406 miliar menjadi Rp300 miliar. Rasio utang bersih terhadap ekuitas membaik dari 0,45 kali menjadi 0,38 kali, sementara ekuitas perusahaan relatif stabil di sekitar Rp3,4 triliun, hanya turun 0,4 persen.",
-   "Materi yang sama juga memaparkan sejumlah proyek infrastruktur yang menjadi target penyerapan produk SMBR, antara lain ruas Tol Trans Sumatera Palembang-Betung dan Betung-Jambi, program Koperasi Desa Merah Putih, serta Sekolah Rakyat di Lampung, dengan total target penyerapan sekitar 550.000 ton semen sepanjang 2026. Hingga semester I 2026, realisasi penyerapan dari proyek-proyek tersebut baru mencapai sekitar 258.000 ton, kurang dari separuh target tahunan."
+   "Paparan publik tahunan PT Semen Baturaja (Persero) Tbk (SMBR) akhirnya berlangsung pada Selasa, 15 Desember 2026, pukul 14.00 sampai 15.12 WIB secara daring melalui Microsoft Teams, diikuti oleh 34 peserta dari kalangan investor, analis sekuritas, media, dan akademisi. Direktur Utama Suherman Yahya menjelaskan bahwa pasokan batu bara, yang sempat terganggu akibat pembatasan angkutan oleh Pemerintah Provinsi Sumatera Selatan, kini berangsur pulih setelah perusahaan mengalihkan sebagian pengiriman dari truk ke moda kereta api sejak September 2026, dengan frekuensi pengiriman ditingkatkan sejak Oktober 2026.",
+   "Soal dividen, Direktur Keuangan dan SDM Rahmat Hidayat mengatakan prospektus perusahaan menetapkan rasio pembagian dividen sebesar 20 persen dari laba bersih, tetapi keputusan akhir tetap berada di tangan Rapat Umum Pemegang Saham (RUPS) mendatang, dengan mempertimbangkan kemampuan perusahaan mencetak laba dan menjaga kesehatan arus kas sepanjang 2026.",
+   "Manajemen juga memaparkan strategi merebut kembali pangsa pasar di Sumatera Selatan dan Lampung yang sempat beralih ke kompetitor selama gangguan pasokan, termasuk skema multisourcing bahan baku dan sinergi dengan induk usaha Semen Indonesia Group (SIG), serta pembentukan tim khusus untuk mengawal proyek-proyek infrastruktur seperti ruas Tol Trans Sumatera.",
+   "Materi yang dipaparkan tetap mengacu pada kinerja semester I 2026, saat laba bersih SMBR anjlok 72 persen menjadi Rp21 miliar dari Rp77 miliar pada periode sama tahun lalu, seiring produksi semen yang turun 16 persen menjadi 965.619 ton dan penjualan yang turun 15 persen menjadi 962.256 ton, di tengah permintaan semen nasional yang justru tumbuh 10 persen. Utang berbunga perusahaan turun dari Rp406 miliar menjadi Rp300 miliar, membuat rasio utang bersih terhadap ekuitas membaik dari 0,45 kali menjadi 0,38 kali.",
+   "Perseroan juga menyebut penggunaan bahan bakar alternatif seperti biomassa baru mencapai 11.270 ton dengan rasio substitusi termal 2,44 persen pada 2025, dan menargetkan menurunkan faktor klinker, yakni porsi bahan utama semen yang paling boros energi untuk diproduksi, dari 58,6 persen menjadi 57 persen pada 2027 sebagai bagian dari upaya efisiensi biaya energi jangka panjang."
   ],
   "fotoAdegan": "Workers in hard hats inspecting rotary kiln machinery at a cement factory, grey dust in the air, overcast morning light",
-  "takeaway": "Laporan ini condong negatif bagi performa SMBR, karena laba bersih dan laba usaha semester I 2026 anjlok tajam akibat gangguan pasokan batu bara yang menekan produksi dan penjualan semen, meski ada sisi baik berupa utang berbunga dan rasio utang terhadap ekuitas yang membaik. Pos kinerja yang paling tersentuh adalah laba usaha dan laba bersih, sebab penurunan laba bersih sebesar 72 persen berarti laba per saham, yaitu bagian laba yang secara teoritis menjadi milik setiap lembar saham, juga ikut tertekan tanpa ada penambahan jumlah saham beredar. Arus kas perusahaan pun melemah, tercermin dari kas dan setara kas yang turun dari Rp61 miliar menjadi Rp59 miliar karena penerimaan kas dari pelanggan yang lebih kecil. Yang perlu dipantau berikutnya adalah pemaparan manajemen dalam public expose pada Selasa, 15 Desember 2026 pukul 14.00 WIB, khususnya langkah mengamankan pasokan batu bara, upaya merebut kembali pangsa pasar di Sumatera Selatan dan Lampung, dan realisasi penyerapan semen dari proyek infrastruktur yang baru mencapai 258.000 ton dari target 550.000 ton.",
+  "takeaway": "Secara rangkaian, perkembangan ini masih condong negatif bagi SMBR, sebab laporan hasil public expose ini baru berisi penjelasan dan rencana perbaikan, belum ada angka kinerja baru yang membuktikan pemulihan dari anjloknya laba bersih 72 persen pada semester I 2026. Pos yang tersentuh tetap laba usaha dan laba bersih, karena rencana pembagian dividen yang disebut direksi mengacu pada rasio 20 persen dari laba bersih, artinya makin kecil laba tahun ini, makin kecil pula dividen yang bisa diterima pemegang saham publik, sementara arus kas juga jadi perhatian karena keputusan dividen disebut akan mempertimbangkan kesehatan kas perusahaan. Yang perlu dipantau berikutnya adalah apakah pengalihan sebagian angkutan batu bara dari truk ke kereta api sejak September 2026, dengan frekuensi ditingkatkan sejak Oktober 2026, benar-benar memulihkan produksi dan penjualan semen pada semester II 2026, serta keputusan RUPS mendatang soal rasio pembagian dividen final.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-15",
-    "acara": "Public expose tahunan SMBR, pukul 14.00 WIB via Microsoft Teams"
+    "acara": "Public expose tahunan SMBR dilaksanakan, pukul 14.00-15.12 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-16T18:34:52",
+    "ringkas": "Direksi SMBR ungkap pasokan batu bara mulai pulih lewat kereta api sejak September 2026 dan rasio dividen 20% masih menunggu keputusan RUPS.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SMBR_E003_36e70069-6853-451d-b71e-e8daf5bf2588-20261216183454.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-16T18:34:52"
  },
  {
   "slug": "dividen-interim-adro-kurs-rp18-391-us-rp223-52-saham",

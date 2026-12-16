@@ -5,6 +5,118 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "BYAN Jawab Permintaan Bursa soal Volatilitas: [Tak Ada] Info Material",
+  "deck": "BEI minta klarifikasi atas volatilitas transaksi saham BYAN; manajemen bantah ada info material yang belum diungkap atau rencana aksi korporasi tiga bulan ke depan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BYAN",
+   "Bayan Resources",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BYAN_E023A_62031ff4-b849-4863-83cf-6288656d8428-20261216191217.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-data-21-des-laba-bersih-q3-naik-42",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DATA 21 Des: [Laba Bersih] Q3 Naik 42%",
+  "deck": "Remala Abadi (DATA) menggelar Public Expose Tahunan pada 21 Desember 2026, memaparkan laba bersih kuartal III 2026 naik 42 persen menjadi Rp92,5 miliar.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DATA",
+   "Public Expose",
+   "Remala Abadi",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DATA_E003_194b5885-a730-4d41-9c5d-8c04afaff156-20261216190827.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "medc-teken-fasilitas-kredit-mizuho-us-100-juta-tenor-5-tahun",
+  "category": "Aksi Korporasi",
+  "title": "MEDC Teken [Fasilitas Kredit] Mizuho US$100 Juta, Tenor 5 Tahun",
+  "deck": "Medco Energi menandatangani fasilitas kredit baru maksimum US$100 juta dengan Bank Mizuho Indonesia, bertenor lima tahun, untuk membiayai ulang utang lama dan belanja modal.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDC",
+   "fasilitas kredit",
+   "Bank Mizuho Indonesia",
+   "utang korporasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MEDC_E019_d7ba2069-b7ce-4b4e-ba00-650f992753c1-20261216190447.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "eraa-erablue-gandeng-cdh-investments-modal-naik-rp805-56-m",
+  "category": "Aksi Korporasi",
+  "title": "ERAA: Erablue Gandeng CDH Investments, Modal [Naik] Rp805,56 M",
+  "deck": "Erablue, afiliasi ERAA, menerima investasi CDH Investments Rp80,56 miliar untuk 80.556 saham baru, modal disetor naik jadi Rp805,56 miliar dan saham Erajaya Digital terdilusi.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "Erablue",
+   "CDH Investments",
+   "investasi strategis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ERAA_E019_b336998f-a7c2-45c1-a84a-e96ab12651f3-20261216185922.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bike-terima-pinjaman-pmj-15-desember-usai-dua-kali-tertunda",
+  "category": "Aksi Korporasi",
+  "title": "BIKE Terima [Pinjaman] PMJ 15 Desember, Usai Dua Kali Tertunda",
+  "deck": "BIKE menerima pinjaman dari PMJ pada 15 Desember 2026, merampungkan rencana utang berelasi yang sempat dua kali ditunda di RUPSLB sejak November.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIKE",
+   "pinjaman",
+   "PMJ",
+   "utang afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BIKE_E019_05b1f9fa-5e51-4838-9b45-0a9ec4a60cc6-20261216183944.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-vrna-21-desember-laba-balik-untung-npf-naik-ke-3-94",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] VRNA 21 Desember: Laba Balik Untung, NPF Naik ke 3,94%",
+  "deck": "VRNA gelar public expose tahunan 21 Desember 2026; laba bersih berbalik untung tipis, rasio piutang bermasalah melonjak jadi 3,94 persen.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VRNA",
+   "Mizuho Leasing",
+   "Public Expose",
+   "NPF"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VRNA_E003_ba1d8cf4-f118-4dd1-a8f2-836abd23c2b1-20261216183852.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mknt-koreksi-utang-usaha-ke-bursa-ekuitas-positif-rp11-6-m",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Koreksi Utang Usaha ke Bursa: Ekuitas [Positif] Rp11,6 M",
+  "deck": "MKNT menjelaskan ke Bursa bahwa koreksi pencatatan utang usaha membuat ekuitasnya berbalik dari minus Rp6,44 miliar menjadi positif Rp11,59 miliar per 30 September 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "Laporan Keuangan",
+   "Restatement",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MKNT_E023A_06e48fe2-2db0-4a2a-8b9e-f91edf453ed3-20261216181914.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
   "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
@@ -3007,15 +3119,15 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPO Obligasi WIKA [Diundur] ke 22 Desember dari 16 Desember",
-  "deck": "RUPO pemegang Obligasi Berkelanjutan II WIKA Tahap II 2022 diundur dari 16 menjadi 22 Desember 2026, agenda dan tempat tetap sama.",
+  "title": "RUPSU WIKA Sukuk Tahap II 30 Des: Gagal Bayar Bagi Hasil ke-23",
+  "deck": "Panggilan resmi RUPSU Sukuk Mudharabah WIKA Tahap II 2021 mengungkap gagal bayar bagi hasil ke-23 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB di Jakarta.",
   "date": "12 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WIKA",
-   "RUPO",
-   "obligasi",
-   "gagal bayar"
+   "RUPSU",
+   "restrukturisasi utang",
+   "sukuk"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_c647c232-7b0b-4faf-8214-f6a64b88a6fc-20261212105942.pdf",
   "sourceLabel": "IDX"
@@ -4302,15 +4414,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-smbr-15-desember-laba-semester-i-turun-72",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SMBR 15 Desember: [Laba] Semester I Turun 72%",
-  "deck": "Materi public expose SMBR mengungkap laba bersih semester I 2026 turun 72 persen jadi Rp21 miliar akibat gangguan pasokan batu bara.",
+  "title": "Public Expose SMBR 15 Desember: [Pasokan] Batu Bara Mulai Teratasi",
+  "deck": "Paparan publik SMBR pada 15 Desember 2026 mengungkap pasokan batu bara mulai pulih lewat angkutan kereta api sejak September, sementara rasio pembagian dividen tetap menunggu keputusan RUPS.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SMBR",
-   "Semen Baturaja",
-   "public expose",
-   "laba bersih"
+   "Public Expose",
+   "Batu Bara",
+   "Dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SMBR_E003_bcc19882-d892-480b-ac62-69fcd91d4433-20261210184042.pdf",
   "sourceLabel": "IDX"
@@ -6403,118 +6515,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INPP_E001_df86d725-4770-47bb-ad76-608ddab461ec-20261208165405.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppln-wakil-komisaris-utama-diganti-nurkholisoh-ibnu-aman",
-  "category": "Aksi Korporasi",
-  "title": "PPLN: [Wakil Komisaris Utama] Diganti, Nurkholisoh Ibnu Aman",
-  "deck": "Suahasil Nazara resmi diberhentikan dari jabatan Wakil Komisaris Utama PPLN sejak 15 September 2026, digantikan Nurkholisoh Ibnu Aman mulai 8 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPLN",
-   "PLN",
-   "Dewan Komisaris",
-   "Perubahan Pengurus"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPLN_E036_d6c81404-de69-47bc-bd95-8080721487c2-20261208164541.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-tetapkan-tujuh-syarat-akuisisi-schroder-oleh-manulife",
-  "category": "Pasar Modal",
-  "title": "KPPU Tetapkan Tujuh [Syarat] Akuisisi Schroder oleh Manulife",
-  "deck": "KPPU mewajibkan Manulife memenuhi tujuh syarat, termasuk transparansi biaya dan kemudahan nasabah pindah manajer investasi, sebelum akuisisi Schroder Indonesia disetujui penuh.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/rapat-manajer-investasi.jpg",
-  "tags": [
-   "KPPU",
-   "Manulife",
-   "Schroder",
-   "Akuisisi"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/manulife-setujui-tujuh-persyaratan-kppu-atas-akuisisi-schroder",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "akuisisi-tapg-rp75-78-miliar-kuasai-bm-dan-anp",
-  "category": "Aksi Korporasi",
-  "title": "Akuisisi TAPG Rp75,78 Miliar: [Kuasai] BM dan ANP",
-  "deck": "Lewat anak usaha AMP dan PAN, TAPG mengakuisisi saham PT Buana Mudantara dan PT Andalas Nusantara Permai senilai Rp75,78 miliar pada 7 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAPG",
-   "akuisisi",
-   "Triputra Agro Persada",
-   "sawit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TAPG_E019_900478eb-644a-404c-a601-e06a93f97f41-20261208162618.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gems-anak-usaha-unsoco-tambah-modal-jadi-rp5-miliar-ganti-nama",
-  "category": "Aksi Korporasi",
-  "title": "GEMS: Anak Usaha Unsoco [Tambah Modal] jadi Rp5 Miliar, Ganti Nama",
-  "deck": "Anak usaha GEMS, PT Unsoco, berganti nama jadi PT Unsoco Sejahtera Logistic dan modal disetornya naik dari Rp1 miliar menjadi Rp5 miliar.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GEMS",
-   "Unsoco",
-   "anggaran dasar",
-   "anak usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_GEMS_E019_457b99a7-1186-4a44-8d16-1830143d1598-20261208161701.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-hd-kedaluwarsa-29-desember-20-produk-berakhir",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur HD [Kedaluwarsa] 29 Desember: 20 Produk Berakhir",
-  "deck": "KGI Sekuritas (HD) mengingatkan 20 waran terstruktur call atas saham-saham blue chip bakal kedaluwarsa dan diselesaikan tunai pada 29 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "waran terstruktur",
-   "KGI Sekuritas",
-   "structured warrant"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_16d08b73-25c5-4c3a-8fac-a169baedd86f-20261208161038.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ojk-denda-rlco-rp325-juta-transaksi-afiliasi-tak-sesuai-prosedur",
-  "category": "Aksi Korporasi",
-  "title": "OJK Denda RLCO Rp325 Juta: [Transaksi Afiliasi] Tak Sesuai Prosedur",
-  "deck": "OJK mendenda RLCO Rp325 juta karena penambahan modal Rp44 miliar ke anak usaha RWA dinilai tak memenuhi prosedur transaksi afiliasi.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RLCO",
-   "sanksi OJK",
-   "transaksi afiliasi",
-   "tata kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_RLCO_E023A_ca19b92c-26c9-4eb8-a666-78786a580f66-20261208160805.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-dana-sukuk-ppgd-rp299-2-miliar-tersalur-100",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Dana Sukuk PPGD: Rp299,2 Miliar [Tersalur] 100%",
-  "deck": "Pegadaian (PPGD) melaporkan dana bersih Rp299,22 miliar dari sukuk mudharabah tahap II 2026 sudah tersalur 100% untuk modal kerja, tanpa sisa dana dan menjadi laporan terakhir untuk emisi ini.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "Pegadaian",
-   "sukuk mudharabah",
-   "LRPD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_6011b698-dbe1-4431-b8af-f1c015ca2ef3-20261208160337.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,74 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor",
+  "category": "Bisnis",
+  "title": "Semarang 10K 2026 Cetak [Rekor] Peserta, bank bjb Jadi Sponsor",
+  "deck": "Semarang 10K 2026 menutup The Ultimate 10K Series dengan 3.500 pelari, rekor peserta terbanyak, didukung bank bjb untuk mendorong sport tourism daerah.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor.jpg",
+  "imageV": "mxpodw1o",
+  "tags": [
+   "bank bjb",
+   "Semarang 10K",
+   "sport tourism",
+   "lari"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483962-the-ultimate-10k-series-2026-resmi-berakhir-di-semarang-bank-bjb-dorong-sport-tourism-dan-ekonomi-daerah"
+ },
+ {
+  "slug": "jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri",
+  "category": "Perbankan",
+  "title": "Jejak Kas Masjid Purwokerto di Balik Usia [131] Tahun BRI",
+  "deck": "BRI menandai 131 tahun berdiri, bermula dari inisiatif seorang patih di Purwokerto pada 1895 yang sempat ingin memakai kas masjid sebelum akhirnya berkembang jadi bank rakyat.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri.jpg",
+  "imageV": "mxpodwh1",
+  "tags": [
+   "BRI",
+   "HUT BRI ke-131",
+   "Purwokerto",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483951-berawal-dari-kas-masjid-di-purwokerto-bri-pertahankan-komitmen-selama-131-tahun"
+ },
+ {
+  "slug": "ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami",
+  "category": "Global",
+  "title": "RI-AS Teken [Amendemen] Perjanjian Dagang di G20 Miami",
+  "deck": "Indonesia dan AS menandatangani amendemen Perjanjian Perdagangan Resiprokal di sela KTT G20 Miami, memperkuat kepastian tarif ekspor Indonesia ke AS.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami.jpg",
+  "imageV": "mxpodwvl",
+  "tags": [
+   "Indonesia-AS",
+   "tarif",
+   "G20",
+   "perdagangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483948-indonesia-as-teken-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-ekspor-indonesia"
+ },
+ {
+  "slug": "harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] Rp12.000 ke Rp2.483.000/Gram",
+  "deck": "Harga emas batangan Antam naik Rp12.000 menjadi Rp2.483.000 per gram pada 16 Desember 2026, sementara harga buyback di Rp2.211.000 per gram.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram.jpg",
+  "imageV": "mxpodx62",
+  "tags": [
+   "emas antam",
+   "harga emas antam",
+   "antam",
+   "harga emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483943-naik-rp12000-harga-emas-antam-hari-ini-16-desember-2026-jadi-rp2483000-per-gram"
+ },
+ {
   "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
   "category": "Industri",
   "title": "LPPOM MUI Riset Label Halal Sebagai [Strategi] Pemasaran",
@@ -6449,71 +6517,6 @@ var ARTICLES = [
    "Go Private"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E001_61be1d15-4ef7-4765-8807-b978e4e5223c-20261208101627.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",
-  "category": "Perbankan",
-  "title": "bank bjb dan BASARNAS [Jalin] Kerja Sama Layanan Keuangan",
-  "deck": "bank bjb dan BASARNAS menandatangani MoU layanan perbankan untuk mendukung operasional pencarian dan pertolongan serta memperluas ekosistem keuangan bank bjb.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan.jpg",
-  "imageV": "mxe5o0hu",
-  "tags": [
-   "bank bjb",
-   "BASARNAS",
-   "MoU perbankan",
-   "kerja sama lembaga negara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482502-bank-bjb-dan-basarnas-jalin-kerja-sama-perkuat-ekosistem-layanan-keuangan"
- },
- {
-  "slug": "ucid-presiden-komisaris-kenji-takaku-mundur-efektif-tunggu-rupslb",
-  "category": "Aksi Korporasi",
-  "title": "UCID: Presiden Komisaris Kenji Takaku Mundur, [Efektif] Tunggu RUPSLB",
-  "deck": "Presiden Komisaris Kenji Takaku mengajukan pengunduran diri pada 7 Desember 2026; keberlakuannya menunggu keputusan RUPSLB terdekat.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UCID",
-   "Uni-Charm Indonesia",
-   "komisaris",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_UCID_E019_21e7a0bc-ff4e-4027-aad6-39c96865e8e2-20261208095018.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "beks-rombak-komite-pemantau-risiko-hendra-suparyadi-lepas-jabatan",
-  "category": "Aksi Korporasi",
-  "title": "BEKS Rombak Komite Pemantau Risiko, [Hendra Suparyadi] Lepas Jabatan",
-  "deck": "Bank Banten (BEKS) mengubah susunan Komite Pemantau Risiko setelah kontrak salah satu anggotanya berakhir 3 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEKS",
-   "Bank Banten",
-   "Komite Pemantau Risiko",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BEKS_E019_3f394815-b2bd-473a-a379-b4d9539c4999-20261208092711.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-terstruktur-zp-jatuh-tempo-30-desember-pelaksanaan-otomatis",
-  "category": "Aksi Korporasi",
-  "title": "Waran Terstruktur ZP Jatuh Tempo 30 Desember: [Pelaksanaan] Otomatis",
-  "deck": "Maybank Sekuritas mengumumkan jatuh tempo 18 waran terstruktur berbasis saham blue chip pada 30 Desember 2026, perdagangan berhenti 28 Desember.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "waran terstruktur",
-   "Maybank Sekuritas",
-   "structured warrant"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ZP_E019_63974321-e2c2-4def-9c75-ae291cf9b020-20261208091955.pdf",
   "sourceLabel": "IDX"
  }
 ];

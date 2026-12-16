@@ -3,6 +3,114 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor",
+  "category": "Bisnis",
+  "title": "Semarang 10K 2026 Cetak [Rekor] Peserta, bank bjb Jadi Sponsor",
+  "deck": "Semarang 10K 2026 menutup The Ultimate 10K Series dengan 3.500 pelari, rekor peserta terbanyak, didukung bank bjb untuk mendorong sport tourism daerah.",
+  "image": "assets/img/semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T11:23:49+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483962-the-ultimate-10k-series-2026-resmi-berakhir-di-semarang-bank-bjb-dorong-sport-tourism-dan-ekonomi-daerah",
+  "tags": [
+   "bank bjb",
+   "Semarang 10K",
+   "sport tourism",
+   "lari"
+  ],
+  "body": [
+   "Rangkaian The Ultimate 10K Series 2026 resmi ditutup lewat ajang Semarang 10K 2026 di Balai Kota Semarang, Minggu, 13 Desember 2026. Sebanyak 3.500 pelari dari berbagai daerah ambil bagian, menjadikan acara ini bukan sekadar penutup kompetisi lari lintas kota, melainkan juga ajang yang diarahkan untuk mendorong sport tourism, menggerakkan ekonomi lokal, dan mempererat kerja sama antarkota.",
+   "Acara bertema GO FASTER ini diselenggarakan Pemerintah Kota Semarang bersama Harian Kompas, dengan bank bjb berperan sebagai Official Bank Partner. Sejumlah pejabat hadir, antara lain Gubernur Jawa Tengah Ahmad Luthfi, Wali Kota Semarang Agustina Wilujeng Pramestuti, Wakil Wali Kota Semarang Iswar Aminuddin, Wali Kota Bandung Muhammad Farhan, dan Wakil Wali Kota Tangerang Maryono Hasan. Dari bank bjb hadir Direktur Utama Ayi Subarna, Direktur Konsumer dan Ritel Nunung Suhartini, serta Direktur Operasional Herfinia, didampingi CEO KG Media Andy Budiman Kumala.",
+   "Jumlah peserta tahun ini naik dari 3.000 pelari pada penyelenggaraan sebelumnya menjadi 3.500 pelari, angka tertinggi sepanjang sejarah Semarang 10K. Lintasan sepanjang 10 kilometer dimulai dan berakhir di Balai Kota Semarang, melewati kawasan Jalan Pemuda, Jalan Pandanaran, Simpang Lima, Jalan Ahmad Yani, Tugu Muda, hingga Banjir Kanal Barat. Karakter rute yang relatif datar memberi peluang bagi peserta untuk mencatatkan waktu terbaik pribadi.",
+   "Penyelenggaraan kali ini juga membawa sejumlah perubahan teknis, seperti penerapan rute baru dan penggunaan mobile sweeper berupa sepeda dan bus untuk menjaga ketertiban selama lomba berlangsung. Ada pula program The Collective Lane, yaitu kompetisi antartim dari sejumlah brand yang memperebutkan gelar Fast Lane Champion, menambah variasi keterlibatan pihak lain dalam ajang ini.",
+   "Semarang 10K mempertandingkan empat kategori, yakni Overall, National, Student, dan Master 40+, masing-masing untuk putra dan putri, dengan total hadiah mencapai Rp418 juta."
+  ],
+  "fotoAdegan": "Hundreds of runners in colorful athletic gear jogging down a wide city avenue at dawn, motorcycle escort ahead, Indonesian street race",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22107bcfcb6-potret-penyelenggaraan-semarang-10k-2026-di-balai-kota-semarang-minggu-1312-yang-diikuti-3500-pelari-dari-berbagai-daerah_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah jumlah peserta yang naik dari 3.000 menjadi 3.500 pelari, rekor tertinggi sepanjang penyelenggaraan Semarang 10K, dengan total hadiah Rp418 juta yang diperebutkan di empat kategori lomba. Pihak yang langsung terdampak adalah pelaku usaha di sekitar rute lari serta sektor penginapan di Semarang yang biasanya kebagian keramaian dari peserta luar kota, sementara bank bjb memperluas jangkauan mereknya lewat sponsorship yang melibatkan pejabat dari tiga kota sekaligus, Semarang, Bandung, dan Tangerang. Soal klaim bahwa ajang ini ikut menggerakkan ekonomi daerah, berita ini belum menyertakan angka konkret seperti perkiraan belanja peserta, tingkat hunian hotel, atau omzet pedagang di sekitar rute, sehingga besarnya dampak ekonomi itu belum bisa dipastikan selain dari sisi kenaikan jumlah peserta. Yang perlu ditunggu adalah data resmi dari Pemerintah Kota Semarang atau bank bjb soal perputaran uang selama acara ini, kalau klaim sport tourism tersebut ingin diukur secara nyata.",
+  "imageV": "mxpodw1o"
+ },
+ {
+  "slug": "jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri",
+  "category": "Perbankan",
+  "title": "Jejak Kas Masjid Purwokerto di Balik Usia [131] Tahun BRI",
+  "deck": "BRI menandai 131 tahun berdiri, bermula dari inisiatif seorang patih di Purwokerto pada 1895 yang sempat ingin memakai kas masjid sebelum akhirnya berkembang jadi bank rakyat.",
+  "image": "assets/img/jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T10:24:50+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483951-berawal-dari-kas-masjid-di-purwokerto-bri-pertahankan-komitmen-selama-131-tahun",
+  "tags": [
+   "BRI",
+   "HUT BRI ke-131",
+   "Purwokerto",
+   "BUMN"
+  ],
+  "body": [
+   "Pada 16 Desember 2026 ini, PT Bank Rakyat Indonesia (Persero) Tbk genap berusia 131 tahun sejak lembaga cikal bakalnya berdiri di Purwokerto, Jawa Tengah. Tonggak ini penting untuk dicatat karena menelusuri akar bisnis BRI yang sejak awal dibangun untuk melayani masyarakat kecil, bukan korporasi besar, sebuah identitas yang sampai sekarang masih melekat lewat fokusnya pada kredit usaha mikro dan kecil.",
+   "Cikal bakal BRI lahir dari keprihatinan seorang patih bernama Raden Aria Wirjaatmadja terhadap kesulitan ekonomi pegawai pribumi di Purwokerto. Sebelum mendirikan lembaga resmi, ia sempat membantu dengan dana pribadinya, namun permintaan yang terus bertambah membuat dana itu tidak lagi cukup. Bersama tiga orang kepercayaannya, Atma Sapradja, Atma Soebrata, dan Djaja Soemitra, ia mencari sumber dana tambahan dan sempat mengusulkan memakai kas Masjid Purwokerto, dengan dukungan penghulu masjid Kiai Mohammad Redja Soepena serta persetujuan Asisten Residen E. Sieburgh.",
+   "Rencana memakai dana masjid itu akhirnya batal karena aturan pemerintah Hindia Belanda saat itu melarang dana masjid dipakai di luar kegiatan ibadah. Meski begitu, kepercayaan masyarakat terhadap lembaga yang baru dirintis ini tidak goyah, para peminjam tetap mengembalikan dana secara teratur, sebuah pola yang menunjukkan model kredit berbasis kepercayaan sudah terbentuk sejak lembaga ini baru lahir pada 16 Desember 1895 dengan nama Hulp en Spaarbank der Inlandsche Bestuurs Ambtenaren.",
+   "Dalam perjalanannya, lembaga ini beberapa kali berganti nama, dari Hulp en Spaarbank der Inlandsche Bestuurs Ambtenaren menjadi De Poerwokertosche Hulp Spaar- en Landbouw Credietbank atau dikenal sebagai Volksbank, sebelum akhirnya bertransformasi menjadi institusi keuangan modern dengan jaringan layanan luas seperti BRI yang dikenal saat ini."
+  ],
+  "fotoAdegan": "Weathered colonial-era building facade on a quiet street in a small Central Java town, morning light, bicycles passing by",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22005231459-bri-tumbuh-selama-131-tahun-menjaga-keberpihakan-terhadap-rakyat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang sebenarnya terjadi di balik berita ini cuma soal tonggak usia, BRI menandai 131 tahun sejak berdiri di Purwokerto pada 16 Desember 1895, bukan kebijakan atau angka bisnis baru. Pihak yang paling relevan dari cerita asal usulnya adalah nasabah kecil, dulu pegawai pribumi yang kesulitan akses pinjaman, sekarang pelaku UMKM yang jadi basis bisnis mikro BRI. Berita ini belum memberi bukti ke arah mana fokus bisnis BRI bergerak setelah 131 tahun ini, apakah segmen mikro makin diperbesar atau porsinya mulai bergeser ke kredit korporasi dan konsumer. Yang perlu dicermati adalah laporan kinerja segmen UMKM BRI di kuartal berjalan atau pernyataan resmi manajemen seputar perayaan ulang tahun ini, karena itu yang akan menunjukkan apakah identitas bank rakyat ini masih jadi prioritas atau sekadar nilai sejarah.",
+  "imageV": "mxpodwh1"
+ },
+ {
+  "slug": "ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami",
+  "category": "Global",
+  "title": "RI-AS Teken [Amendemen] Perjanjian Dagang di G20 Miami",
+  "deck": "Indonesia dan AS menandatangani amendemen Perjanjian Perdagangan Resiprokal di sela KTT G20 Miami, memperkuat kepastian tarif ekspor Indonesia ke AS.",
+  "image": "assets/img/ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T10:05:25+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483948-indonesia-as-teken-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-ekspor-indonesia",
+  "tags": [
+   "Indonesia-AS",
+   "tarif",
+   "G20",
+   "perdagangan"
+  ],
+  "body": [
+   "Pemerintah Indonesia dan Amerika Serikat menandatangani amendemen Perjanjian Perdagangan Resiprokal (Agreement on Reciprocal Trade) di sela Konferensi Tingkat Tinggi G20 di Miami, Selasa, 15 Desember 2026. Penandatanganan ini merupakan respons atas kebijakan tarif Amerika Serikat yang merujuk pada Section 301 Trade Act 1974, aturan yang memberi pemerintah AS wewenang mengenakan tarif tambahan secara sepihak kepada negara mitra dagang. Bagi Indonesia, langkah ini penting karena menyangkut kepastian akses pasar ekspor serta upaya menekan risiko tarif tambahan yang bisa menggerus daya saing industri dalam negeri.",
+   "Proses perundingan amendemen ini dipimpin oleh Menteri Koordinator Bidang Perekonomian Airlangga Hartarto bersama Perwakilan Dagang Amerika Serikat (USTR) Jamieson Greer. Airlangga menyebut penyelesaian amendemen ini punya arti strategis untuk memperkuat kepastian dan prediktabilitas kebijakan dagang kedua negara di tengah ketidakpastian ekonomi global.",
+   "Perundingan dagang resiprokal antara Indonesia dan AS ini bermula sejak April 2025, setelah Pemerintahan Presiden Donald Trump mengumumkan kebijakan tarif resiprokal yang menyasar banyak negara, termasuk Indonesia. Setelah proses negosiasi panjang, Indonesia berhasil menurunkan tarif resiprokal AS atas produk Indonesia dari 32 persen menjadi 19 persen.",
+   "Kesepakatan awal itu dikukuhkan lewat penandatanganan ART serta pernyataan bersama soal implementasinya oleh Presiden Prabowo Subianto dan Presiden Donald Trump di Washington DC pada 19 Februari 2026. Dalam kesepakatan tersebut, sejumlah komoditas unggulan Indonesia seperti minyak kelapa sawit, karet, kopi, dan kakao mendapat pengecualian tarif, sementara produk tekstil memperoleh peluang perlakuan tarif yang lebih baik."
+  ],
+  "fotoAdegan": "Shipping containers being loaded onto a cargo vessel at a busy Indonesian port, cranes against an overcast sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b21fefc13749-indonesia-as-teken-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-ekspor-indonesia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini adalah status hukum perjanjiannya, bukan angka tarifnya: Indonesia dan Amerika Serikat menandatangani amendemen atas kesepakatan dagang yang sejak Februari 2026 sudah memangkas tarif AS untuk produk Indonesia dari 32 persen menjadi 19 persen. Pihak yang paling terdampak adalah eksportir sawit, karet, kopi, kakao, dan tekstil, karena merekalah yang sebelumnya mendapat pengecualian atau keringanan tarif dalam kesepakatan awal itu. Berita ini belum merinci pasal mana yang sebenarnya diubah dalam amendemen, apakah menyangkut daftar produk yang dikecualikan, syarat kepatuhan, atau sekadar memperkuat kepastian hukum dari Section 301, aturan AS yang membolehkan negara itu mengenakan tarif tambahan sepihak ke mitra dagang. Supaya jelas ke mana arah perubahan ini, yang perlu ditunggu adalah teks resmi amendemen atau penjelasan rinci dari Kemenko Perekonomian maupun USTR soal pasal apa saja yang berbeda dari kesepakatan Februari 2026.",
+  "imageV": "mxpodwvl"
+ },
+ {
+  "slug": "harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] Rp12.000 ke Rp2.483.000/Gram",
+  "deck": "Harga emas batangan Antam naik Rp12.000 menjadi Rp2.483.000 per gram pada 16 Desember 2026, sementara harga buyback di Rp2.211.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T09:43:27+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483943-naik-rp12000-harga-emas-antam-hari-ini-16-desember-2026-jadi-rp2483000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas antam",
+   "antam",
+   "harga emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam naik Rp12.000 per gram pada hari ini, 16 Desember 2026, menjadi Rp2.483.000 per gram. Kenaikan sekitar 0,49 persen ini membuat harga emas acuan dari Logam Mulia tersebut lebih mahal dibandingkan hari sebelumnya yang berada di Rp2.471.000 per gram. Harga emas batangan Antam biasa jadi acuan bagi masyarakat yang membeli emas sebagai simpanan nilai atau investasi jangka panjang, sehingga perubahan harganya langsung terasa bagi pembeli baru maupun pemilik emas yang sudah ada.",
+   "Selain harga jual, Antam juga menetapkan harga buyback atau harga beli kembali sebesar Rp2.211.000 per gram untuk hari ini. Selisih sekitar Rp272.000 antara harga jual dan harga buyback itu adalah biaya yang harus ditanggung pembeli kalau ingin menjual kembali emasnya pada hari yang sama. Dengan kata lain, siapa pun yang membeli emas Antam hari ini akan menerima harga lebih rendah apabila langsung menjualnya kembali ke Antam.",
+   "Antam menegaskan bahwa harga emas batangan ini bisa berubah sewaktu-waktu mengikuti pergerakan pasar. Informasi harga ini dipantau langsung dari laman resmi Logam Mulia, yang memperbarui harga emas Antam setiap harinya."
+  ],
+  "fotoAdegan": "Close-up of small gold bars arranged on a velvet tray inside a jewelry counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini hanya angka harga: naik Rp12.000 jadi Rp2.483.000 per gram, dengan harga buyback di Rp2.211.000 per gram. Yang langsung terdampak adalah orang yang berniat membeli atau menjual emas batangan Antam pada hari ini, karena harga acuan itu yang dipakai Antam untuk transaksi di hari yang sama. Berita ini tidak menyebut apa pemicu kenaikannya maupun bagaimana pergerakan harga dalam beberapa hari terakhir, sehingga belum cukup bukti untuk menyimpulkan apakah kenaikan Rp12.000 ini awal dari tren naik atau sekadar fluktuasi harian biasa. Yang perlu dipantau adalah harga emas Antam pada hari-hari berikutnya, karena pola kenaikan atau penurunan yang berulang baru akan terlihat dari situ, bukan dari satu hari perubahan saja.",
+  "imageV": "mxpodx62"
+ },
+ {
   "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
   "category": "Industri",
   "title": "LPPOM MUI Riset Label Halal Sebagai [Strategi] Pemasaran",
@@ -163,7 +271,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah proses negosiasinya, bukan angka akhirnya. Siaran pers menyebut Indonesia mengincar batas atas tarif tambahan, perlindungan pengecualian untuk sawit, karet, kopi, dan kakao, serta mekanisme konsultasi sebelum Amerika Serikat mengubah tarif, tapi tidak menyebutkan berapa persen tarif tambahan yang akhirnya disepakati untuk menggantikan usulan 18 persen dari USTR pada 25 November 2026. Pihak yang langsung terdampak adalah eksportir sawit, karet, kopi, dan kakao, serta industri tekstil dan alas kaki yang disebut mendapat pengaturan fasilitas dagang khusus. Pola yang terlihat adalah Amerika Serikat memakai jalur penyelidikan Section 301 untuk kembali menekan setelah ART awal diteken Februari 2026, sehingga amendemen ini kemungkinan bukan titik akhir melainkan satu putaran dari negosiasi tarif yang masih bisa berlanjut. Yang akan memastikan apakah tekanan ini mereda atau berulang adalah publikasi teks amendemen lengkap berikut angka tarif yang disepakati, serta kelanjutan proses penyelidikan Section 301 oleh USTR.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",
@@ -191,7 +299,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang baru dari paparan ini bukan kebijakan baru, melainkan penegasan jadwal dari reformasi yang sudah berjalan: pemangkasan 145 aturan distribusi pupuk dan target menutup atau menggabung 1.000 perusahaan pelat merah paling lambat Agustus 2027, lewat Satuan Tugas Deregulasi yang baru dibentuk. Pihak yang langsung terkena adalah manajemen dan karyawan BUMN yang masuk daftar perampingan, pelaku usaha di rantai distribusi pupuk yang kini menghadapi aturan lebih sedikit, serta investor dan mitra dagang yang disasar penjelasan soal rasio utang dan defisit anggaran. Penyampaian target itu di forum internasional seperti G20 tampaknya diarahkan untuk meyakinkan dunia luar bahwa agenda deregulasi domestik berjalan sesuai rencana, bukan sekadar wacana. Yang masih kurang untuk memastikan arah ini adalah angka realisasi, sebab siaran pers ini tidak menyebut berapa dari 1.000 target penutupan BUMN yang sudah benar-benar rampung hingga akhir 2026, sehingga publik perlu menunggu laporan Kementerian BUMN berikutnya untuk menilai apakah jadwal Agustus 2027 itu realistis.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",

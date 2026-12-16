@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
+  "category": "Moneter",
+  "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
+  "deck": "Bank Indonesia menaikkan suku bunga acuan 25 basis poin menjadi 6,25% untuk menahan pelemahan rupiah dan mengantisipasi lonjakan inflasi pada 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/rupiah-kurs.jpg",
+  "tags": [
+   "BI-Rate",
+   "Suku Bunga",
+   "Rupiah",
+   "Inflasi"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",
+  "category": "Perbankan",
+  "title": "131 Tahun BRI, dari Bank Negara ke [Ekonomi Kerakyatan]",
+  "deck": "Sejak ditetapkan sebagai bank pemerintah pertama RI pada 1946, BRI membiayai petani, koperasi, dan nelayan lewat program Bimas hingga ikut mengantarkan swasembada beras pada 1984.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan.jpg",
+  "imageV": "mxptmkbx",
+  "tags": [
+   "BRI",
+   "bank pemerintah",
+   "sejarah perbankan",
+   "swasembada pangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483992-berawal-sebagai-bank-pemerintah-pertama-ri-bri-kini-jadi-penggerak-ekonomi-kera"
+ },
+ {
   "slug": "argo-jawab-permintaan-bei-tidak-ada-info-material-baru",
   "category": "Aksi Korporasi",
   "title": "ARGO Jawab Permintaan BEI: [Tidak] Ada Info Material Baru",
@@ -6484,38 +6517,6 @@ var ARTICLES = [
    "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_KAQI_E003_a11a179e-7ea8-40db-821d-e32aa0656531-20261208145800.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smcb-go-private-buyback-rp960-saham-total-rp114-08-m",
-  "category": "Aksi Korporasi",
-  "title": "SMCB [Go Private]: Buyback Rp960/Saham, Total Rp114,08 M",
-  "deck": "SMCB mematok harga pembelian kembali saham publik di Rp960 per saham, nilai maksimal Rp114,08 miliar, untuk merampungkan rencana delisting dari BEI.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "go private",
-   "delisting",
-   "buyback saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E0X1_9cc1238c-b672-43a8-b6e2-ce3132838c6e-20261208144551.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-eraa-rp150-miliar-mulai-9-desember-8-maret-2027",
-  "category": "Aksi Korporasi",
-  "title": "Buyback ERAA Rp150 Miliar: [Mulai] 9 Desember-8 Maret 2027",
-  "deck": "Erajaya menyiapkan dana maksimal Rp150 miliar untuk membeli kembali sahamnya sendiri selama 9 Desember 2026 hingga 8 Maret 2027, memakai kebijakan OJK untuk kondisi pasar berfluktuasi signifikan.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ERAA",
-   "buyback",
-   "Erajaya Swasembada",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de-20261208135717.pdf",
   "sourceLabel": "IDX"
  }
 ];

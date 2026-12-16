@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data",
+  "category": "Bisnis",
+  "title": "Kemendag-Ditjen Bea Cukai Teken Kerja Sama [Integrasi] Data",
+  "deck": "Kementerian Perdagangan dan Ditjen Bea Cukai menandatangani kerja sama lima tahun untuk mempertukarkan data ekspor, impor, dan asal barang lewat sistem INSW.",
+  "image": "assets/img/kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T15:45:13.545Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/integrasi-data-ditjen-daglu-ditjen-bea-dan-cukai-optimalkan-perdagangan-luar-negeri",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Kemendag",
+   "Bea Cukai",
+   "ekspor impor",
+   "INSW"
+  ],
+  "body": [
+   "Kementerian Perdagangan melalui Direktorat Jenderal Perdagangan Luar Negeri (Ditjen Daglu) menandatangani perjanjian kerja sama dengan Direktorat Jenderal Bea dan Cukai (DJBC) Kementerian Keuangan untuk mengintegrasikan data ekspor, impor, dan asal barang. Penandatanganan dilakukan di Jakarta, Rabu (16/12), oleh Direktur Jenderal Daglu Tommy Andana, Direktur Jenderal Bea dan Cukai Djaka Budhi Utama, serta Kepala Lembaga National Single Window (LNSW) Oza Olavia. Kerja sama ini bertujuan mempermudah pengawasan arus barang lintas negara sekaligus mendukung koordinasi kebijakan larangan dan pembatasan (lartas) impor-ekspor.",
+   "Perjanjian ini berlaku selama lima tahun dengan pemantauan dan evaluasi paling sedikit satu kali setahun. Cakupan data yang dipertukarkan meliputi Pemberitahuan Ekspor Barang, Pemberitahuan Pabean Impor, Surat Keterangan Asal, Deklarasi Asal Barang, Persetujuan Impor, Laporan Surveyor, Certificate of Analysis, dan Certificate of Weight. Selain pertukaran data, kerja sama juga mencakup penyusunan analisis bersama dan peningkatan kapasitas sumber daya manusia di ketiga instansi. Pertukaran data akan berjalan lewat platform Indonesia National Single Window (INSW) yang dikelola LNSW.",
+   "Kerja sama ini merupakan tindak lanjut dari nota kesepahaman yang sudah lebih dulu diteken Kemendag dan Kemenkeu. Menurut Dirjen Bea dan Cukai Djaka Budhi Utama, salah satu manfaat yang disasar adalah memperkuat pengawasan dan analisis pemanfaatan fasilitas perjanjian dagang bebas (FTA). LNSW memosisikan diri sebagai penghubung atau hub yang akan menyiapkan sistem dan dasbor agar pertukaran data berjalan, dengan data tetap sepenuhnya milik masing-masing instansi dan hanya dipertukarkan atas persetujuan pemilik data."
+  ],
+  "fotoAdegan": "Customs officers checking stacked shipping containers at a busy seaport cargo yard, cranes in the background, daylight",
+  "fotoSumber": "https://www.kemendag.go.id/albums/Xmcs0KyIR9qcYcwGBmREHQZn1Y3vENNNNQbuZaT3.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah adalah dibukanya jalur resmi pertukaran data ekspor-impor antara Kemendag dan Bea Cukai, mencakup delapan jenis dokumen seperti izin impor, sertifikat asal barang, dan laporan surveyor, berlaku lima tahun dengan evaluasi minimal setahun sekali. Pihak yang langsung terdampak adalah eksportir dan importir, karena data transaksi mereka akan lebih mudah disilangkan oleh kedua lembaga, termasuk untuk memeriksa apakah fasilitas keringanan bea masuk lewat perjanjian dagang antarnegara benar dipakai sesuai aturan. Namun kerja sama ini baru sebatas payung hukum, sementara sistem dan dasbor untuk benar-benar menjalankan pertukaran data itu disebut masih akan dibangun oleh LNSW tanpa tenggat yang disebutkan. Yang perlu dipantau adalah kapan sistem tersebut mulai beroperasi dan apa hasil evaluasi tahunan pertama, karena dari situ baru terlihat apakah integrasi ini mempercepat proses ekspor-impor atau sekadar jadi kesepakatan di atas kertas.",
+  "imageV": "mxqb2csu"
+ },
+ {
+  "slug": "mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang",
+  "category": "BUMN",
+  "title": "MIND ID dan BRIN Perpanjang Kerja Sama Riset [Tambang]",
+  "deck": "MIND ID memperbarui nota kesepahaman lima tahun dengan BRIN untuk riset dan pemanfaatan hasil inovasi di industri pertambangan, melanjutkan kolaborasi yang berjalan sejak 2023.",
+  "image": "assets/img/mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T22:02:16+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484093-upaya-pengembangan-industri-pertambangan-mind-id-gandeng-brin",
+  "tags": [
+   "MIND ID",
+   "BRIN",
+   "pertambangan",
+   "riset"
+  ],
+  "body": [
+   "MIND ID, holding BUMN industri pertambangan, memperbarui nota kesepahaman dengan Badan Riset dan Inovasi Nasional (BRIN) untuk memperkuat penelitian, pengembangan, dan pemanfaatan hasil riset di sektor pertambangan. Kerja sama ini berlaku lima tahun dan melanjutkan kolaborasi kedua lembaga yang sudah berjalan sejak 30 Oktober 2023 dan akan berakhir pada 30 Oktober 2026. Pembaruan ini relevan karena menyangkut cara negara mengelola kekayaan mineral dan batu bara agar nilai tambahnya bisa dioptimalkan di dalam negeri.",
+   "Direktur Penelitian, Pengembangan, dan Keberlanjutan MIND ID, Suko Hartono, menjelaskan kerja sama ini mencakup penelitian dan penerapan hasil riset, pemanfaatan fasilitas riset bersama, peningkatan kompetensi sumber daya manusia, serta penyusunan kajian dan peta jalan riset untuk mendukung industri pertambangan yang berkelanjutan. Ia menyebut tujuan utamanya adalah memperkuat penguasaan teknologi nasional, mengoptimalkan nilai tambah sumber daya mineral dan batu bara, serta mendorong industri pertambangan yang lebih efisien dan berdaya saing.",
+   "Suko menyebut Indonesia memiliki potensi sumber daya dan cadangan mineral serta batu bara yang strategis, dan nilai tambahnya bisa digali bukan hanya dari produk utama, tetapi juga dari mineral ikutan, produk samping, dan residu hasil pengolahan serta pemurnian. Ia mengaitkan arah pengembangan ini dengan kebutuhan teknologi yang lebih efisien, rendah emisi, dan ramah lingkungan, sejalan dengan komitmen Indonesia menurunkan emisi nasional menuju target Net Zero Emission.",
+   "Suko menegaskan MIND ID mengemban mandat negara untuk mengelola sumber daya mineral dan batu bara serta menjalankan hilirisasi guna mengoptimalkan nilai tambah di dalam negeri. Menurutnya, kerja sama dengan BRIN menghubungkan kebutuhan teknologi industri pertambangan dengan kapabilitas riset nasional, agar pengolahan dan pengembangan mineral serta batu bara memberi manfaat yang lebih besar bagi negara."
+  ],
+  "fotoAdegan": "Researchers in lab coats examining mineral ore samples with scientific instruments inside a geology research laboratory",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22a737aa65c-upaya-pengembangan-industri-pertambangan-mind-id-gandeng-brin_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini sebatas pembaruan payung kerja sama, yakni nota kesepahaman untuk lima tahun ke depan yang melanjutkan kolaborasi MIND ID dan BRIN yang sudah berjalan sejak 30 Oktober 2023. Pihak yang langsung terlibat adalah MIND ID sebagai holding industri pertambangan negara dan BRIN sebagai lembaga riset pemerintah, belum menyentuh perusahaan tambang lain, pekerja, atau masyarakat sekitar area tambang. Arah kerja sama ini masih sulit dibaca karena yang diumumkan baru ruang lingkup umum, yaitu pemanfaatan fasilitas riset, peningkatan kompetensi SDM, dan penyusunan peta jalan riset, tanpa angka anggaran atau proyek riset spesifik yang disebut. Yang perlu ditunggu adalah peta jalan riset yang disebut akan disusun dalam kerja sama ini, karena dari situ baru akan terlihat proyek konkret dan berapa besar sumber daya yang dialokasikan.",
+  "imageV": "mxqb2da0"
+ },
+ {
   "slug": "csis-modal-di-oih-susut-rp1-25-miliar-saham-tetap-25",
   "category": "Aksi Korporasi",
   "title": "CSIS: Modal di OIH [Susut] Rp1,25 Miliar, Saham Tetap 25%",
@@ -37,6 +91,192 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "indonesia-teken-amendemen-tarif-dagang-dengan-as",
+  "category": "Global",
+  "title": "Indonesia Teken Amendemen [Tarif] Dagang dengan AS",
+  "deck": "Indonesia dan Amerika Serikat menandatangani amendemen Perjanjian Dagang Resiprokal di sela KTT G20 Miami, memperkuat perlindungan ekspor dan industri padat karya dari risiko tarif tambahan.",
+  "image": "assets/img/indonesia-teken-amendemen-tarif-dagang-dengan-as.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:47:14+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484089-indonesia-resmi-amendemen-perjanjian-dagang-dengan-as",
+  "tags": [
+   "perdagangan",
+   "Amerika Serikat",
+   "tarif ekspor"
+  ],
+  "body": [
+   "Indonesia resmi menandatangani amendemen Perjanjian Perdagangan Resiprokal atau Agreement on Reciprocal Trade (ART) dengan Amerika Serikat. Penandatanganan dilakukan oleh Menteri Koordinator Bidang Perekonomian Airlangga Hartarto dan Perwakilan Dagang AS Jamieson Greer, di sela KTT G20 di Miami, Selasa (15/12/2026). Langkah ini penting karena menyangkut kepastian akses pasar bagi produk ekspor Indonesia ke AS, sekaligus upaya melindungi industri padat karya dalam negeri dari ancaman tarif tambahan.",
+   "Amendemen ini merupakan kelanjutan dari ART yang pertama kali diteken pada 19 Februari 2026, hasil negosiasi panjang pemerintah Indonesia sepanjang 2025 melalui sejumlah surat resmi. Negosiasi itu dipicu oleh kebijakan tarif resiprokal yang diumumkan Presiden AS Donald Trump pada 2 April 2025.",
+   "Melalui perjanjian ART, AS memberikan tarif impor nol persen untuk 1.819 pos tarif produk asal Indonesia, antara lain minyak sawit, kopi, kakao, rempah-rempah, dan karet. Indonesia juga berhasil menurunkan tarif resiprokal AS terhadap produk Indonesia secara umum dari 32 persen menjadi 19 persen, sekaligus membuka peluang memperoleh perlakuan tarif yang lebih baik untuk produk tekstil.",
+   "Airlangga menyebut penyelesaian amendemen ini punya arti strategis di tengah dinamika ekonomi global. \"Bagi Pemerintah Indonesia, penyelesaian amendemen ART memiliki arti strategis dalam memperkuat kepastian dan prediktabilitas kebijakan perdagangan di tengah meningkatnya ketidakpastian ekonomi global,\" ujar Airlangga, dikutip dari keterangan resmi, Rabu (16/12/2026)."
+  ],
+  "fotoAdegan": "Dockworkers loading sacks of coffee beans and palm oil crates onto a cargo ship at a busy Indonesian port, overcast morning",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22a3be3f29c-indonesia-resmi-amendemen-perjanjian-dagang-dengan-amerika-serikat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dalam amendemen ini adalah pembaruan status Perjanjian Perdagangan Resiprokal yang sudah berjalan sejak Februari 2026, dengan tujuan yang disebutkan yaitu melindungi ekspor dan industri padat karya dari risiko tarif tambahan. Pihak yang jelas kena dampaknya adalah eksportir sawit, kopi, kakao, rempah-rempah, dan karet yang sudah menikmati tarif masuk nol persen ke AS, serta pelaku industri tekstil yang mengincar perlakuan tarif lebih baik. Namun berita ini tidak merinci pasal atau pos tarif mana saja yang sebenarnya diubah dibanding perjanjian ART yang asli, sehingga belum jelas apakah amendemen ini memperluas perlindungan yang sudah ada atau sekadar menegaskan ulang komitmen lama. Yang perlu ditunggu adalah dokumen resmi amendemen atau penjelasan rinci dari Kementerian Koordinator Bidang Perekonomian soal pasal mana yang berubah, supaya jelas apakah langkah ini substantif atau formalitas administratif.",
+  "imageV": "mxqb2dms"
+ },
+ {
+  "slug": "esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional",
+  "category": "Energi",
+  "title": "ESDM Ajak Mahasiswa Ikut Jaga [Ketahanan] Energi Nasional",
+  "deck": "Kementerian ESDM mengajak mahasiswa dan akademisi ikut berkontribusi menjaga ketahanan energi nasional, dari riset terapan hingga magang di industri migas.",
+  "image": "assets/img/esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:38:00+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484085-generasi-muda-diminta-ikut-andil-realisasi-ketahanan-energi-nasional",
+  "tags": [
+   "ketahanan energi",
+   "esdm",
+   "migas",
+   "sumatera utara"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral mengajak mahasiswa dan kalangan akademisi untuk ikut terlibat dalam menjaga ketahanan energi nasional. Ajakan ini disampaikan Tenaga Ahli Menteri ESDM Bidang Komersialisasi dan Transportasi Migas, Satya Hangga Yudha Widya Putra, dalam kuliah umum di Universitas Sumatera Utara, Rabu, 16 Desember 2026. Hal ini penting karena industri hulu minyak dan gas disebut masih berada di posisi kunci untuk memastikan pasokan energi dalam negeri tetap terjaga.",
+   "Menurut Hangga, tantangan industri hulu migas saat ini bukan sekadar mempertahankan produksi dari ladang yang sudah ada, melainkan juga menemukan sumber produksi baru lewat kegiatan eksplorasi. Ia menyebut pemerintah memberi perhatian khusus pada ketahanan energi sampai akhir tahun ini, mencakup upaya menjaga ketersediaan stok energi, menjaga stabilitas subsidi, serta memperkuat koordinasi dengan badan usaha dan Pertamina dalam penyaluran bahan bakar minyak dan elpiji agar kebutuhan masyarakat tetap terpenuhi.",
+   "Hangga mengaitkan arah kebijakan ini dengan dua agenda besar pemerintah, yaitu Asta Cita ke-2 soal penguatan ketahanan energi dan Asta Cita ke-5 soal percepatan hilirisasi untuk meningkatkan nilai tambah sumber daya nasional. Ia menilai mahasiswa dari berbagai bidang ilmu punya peluang berkontribusi lewat penelitian terapan, inovasi teknologi, program magang, dan kolaborasi dengan pelaku industri energi.",
+   "\"Generasi muda tidak cukup hanya menjadi penonton dalam transformasi energi. Mahasiswa harus mulai membangun kompetensi, memahami persoalan nyata di lapangan, dan berani menghadirkan gagasan yang dapat memberikan solusi bagi tantangan industri energi nasional,\" kata Hangga."
+  ],
+  "fotoAdegan": "Workers in coveralls checking valves on an onshore oil pump jack under an overcast sky in rural North Sumatra",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22a1960eea5-kementerian-energi-dan-sumber-daya-mineral-esdm-terus-menggenjot-keterlibatan-akademisi-maupun-generasi-muda-untuk-ikut-andil-dalam-perkembangan-industri-energi-nasional_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan ESDM di sini sebenarnya bukan kebijakan baru, melainkan penegasan ulang arah lama: menjaga stok energi, menjaga subsidi tetap stabil, dan memastikan distribusi bahan bakar serta elpiji lancar sampai akhir tahun, sambil mengajak mahasiswa ikut lewat riset dan magang. Yang terdampak langsung adalah kalangan mahasiswa dan akademisi, terutama di Sumatera Utara, yang didorong terlibat dengan pelaku industri hulu migas. Namun beritanya tidak menyebut angka konkret, misalnya berapa besar produksi migas dari sumur lama yang perlu digantikan, berapa banyak kuota magang atau proyek eksplorasi yang benar-benar dibuka untuk mahasiswa, sehingga belum jelas apakah ajakan ini akan berlanjut jadi program nyata atau berhenti sebagai imbauan di forum kampus. Yang perlu dicermati selanjutnya adalah apakah ESDM merilis target eksplorasi atau data cadangan migas baru yang bisa jadi bukti bahwa ajakan ke generasi muda ini diikuti langkah konkret, bukan sekadar seruan.",
+  "imageV": "mxqb2e04"
+ },
+ {
+  "slug": "diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar",
+  "category": "Global",
+  "title": "Diplomasi Ekonomi RI Raih Investasi [US$3,4 Miliar]",
+  "deck": "Pemerintah merampungkan amendemen perjanjian dagang dengan AS dan mencatat tujuh kesepakatan investasi senilai US$3,4 miliar menjelang akhir 2026.",
+  "image": "assets/img/diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:24:35+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484081-diplomasi-ekonomi-prabowo-akhir-2026-investasi-usd-34-miliar-dan-akses-pasar",
+  "tags": [
+   "diplomasi ekonomi",
+   "tarif AS",
+   "investasi",
+   "ekspor sawit"
+  ],
+  "body": [
+   "Pemerintah Indonesia menutup tahun 2026 dengan merangkai sejumlah langkah diplomasi ekonomi, mulai dari merampungkan penyesuaian perjanjian dagang dengan Amerika Serikat, mengantongi tujuh kesepakatan kerja sama senilai US$3,4 miliar, hingga memperluas akses pasar ekspor ke berbagai kawasan. Langkah ini penting bagi pembaca karena menyangkut peluang masuknya investasi baru sekaligus nasib produk ekspor andalan Indonesia, seperti sawit, karet, kopi, dan kakao, di pasar Amerika yang sempat terancam tarif tinggi.",
+   "Agenda utamanya adalah amendemen Perjanjian Perdagangan Resiprokal atau Agreement on Reciprocal Trade (ART) dengan AS, yang diteken Menteri Koordinator Bidang Perekonomian Airlangga Hartarto bersama Perwakilan Dagang AS Jamieson Greer di sela KTT G20 Miami, 15 Desember 2026. Proses ini melanjutkan negosiasi yang berjalan sejak 2025, setelah Presiden AS Donald Trump mengumumkan kebijakan tarif resiprokal pada 2 April 2025 yang sempat mengancam daya saing ekspor Indonesia. Lewat kesepakatan ART sebelumnya, tarif resiprokal AS atas produk Indonesia turun dari 32 persen menjadi 19 persen, dengan pengecualian tarif khusus untuk minyak kelapa sawit, karet, kopi, dan kakao.",
+   "Tenaga Ahli Badan Komunikasi Pemerintah (Bakom) RI, Aditya Laksmana, menegaskan bahwa diplomasi ekonomi tidak cukup diukur dari besaran nilai dagang atau investasi yang berhasil didatangkan. \"Diplomasi ekonomi bukan semata-mata soal angka perdagangan atau besarnya investasi yang berhasil dibawa pulang. Ada kepentingan yang jauh lebih mendasar, yaitu menjaga keberlangsungan usaha, melindungi jutaan tenaga kerja, memastikan petani tetap memiliki akses pasar, dan menciptakan peluang ekonomi baru bagi masyarakat,\" kata Aditya, Rabu (16/12/2026).",
+   "Di luar perundingan dengan AS, pemerintah turut mencatatkan tujuh kesepakatan kerja sama strategis senilai US$3,4 miliar serta memperluas hubungan ekonomi dengan sejumlah kawasan lain menjelang pergantian tahun. Rangkaian ini disebut pemerintah sebagai upaya membuka peluang pertumbuhan baru sekaligus menjaga keberlangsungan usaha dan lapangan kerja di dalam negeri."
+  ],
+  "fotoAdegan": "Workers loading sacks of coffee beans and drums of palm oil onto a cargo ship at a busy Indonesian port, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/15/6b216cfe7293f-presiden-prabowo-subianto-menghadiri-indonesia-us-ceo-forum-2026-yang-digelar-di-miami-amerika-serikat-minggu-13122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret berubah adalah amendemen perjanjian dagang RI-AS yang diteken di sela KTT G20 Miami, di atas kesepakatan sebelumnya yang sudah memangkas tarif AS atas produk Indonesia dari 32 persen jadi 19 persen dan membebaskan tarif untuk sawit, karet, kopi, dan kakao. Yang kena dampak jelas adalah eksportir komoditas itu serta pelaku usaha yang bergantung pada pasar AS, ditambah pihak yang terlibat dalam tujuh kesepakatan investasi senilai US$3,4 miliar. Soal ke mana arahnya, beritanya belum merinci klausul baru apa yang sebenarnya diubah lewat amendemen ini dibanding kesepakatan tarif yang sudah berjalan sejak 2025, sehingga ada dua kemungkinan: amendemen ini sekadar formalisasi dari kesepakatan tarif yang sudah disepakati, atau membawa ketentuan tambahan yang belum diumumkan rinciannya. Itu akan ketahuan dari dokumen resmi isi amendemen yang biasanya dirilis Kementerian Koordinator Bidang Perekonomian atau USTR setelah pertemuan G20 ini.",
+  "imageV": "mxqb2eel"
+ },
+ {
+  "slug": "pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa",
+  "category": "Energi",
+  "title": "Pemerintah Bangun [Jaringan Gas] untuk 959 Ribu Rumah di Jawa",
+  "deck": "Kementerian ESDM mempercepat pembangunan 959.232 sambungan jaringan gas rumah tangga di delapan kabupaten dan kota di Pulau Jawa dalam 2,5 tahun untuk menekan ketergantungan pada elpiji subsidi.",
+  "image": "assets/img/pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:09:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484078-tak-perlu-antre-tabung-lagi-959-ribu-rumah-tangga-di-jawa-bakal-nikmati-jargas",
+  "tags": [
+   "jargas",
+   "gas bumi",
+   "elpiji",
+   "Kementerian ESDM"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral mempercepat pembangunan jaringan gas rumah tangga, atau jargas, dengan menyiapkan 959.232 sambungan baru di delapan kabupaten dan kota di Pulau Jawa. Proyek ini ditargetkan rampung dalam waktu sekitar 2,5 tahun, sebagai bagian dari upaya pemerintah menekan beban subsidi dan impor elpiji yang terus naik setiap tahun.",
+   "Direktur Jenderal Minyak dan Gas Bumi Kementerian ESDM, Laode Sulaeman, menyebut percepatan ini berasal dari arahan langsung Menteri ESDM sekaligus Menteri Koordinator Bidang Hilirisasi dan Energi, Bahlil Lahadalia. Menurut Laode, menteri meminta tambahan jargas hingga mencapai 1 juta sambungan rumah setelah mencermati tren kenaikan subsidi dan ketergantungan impor elpiji. Kesepakatan proyek ini resmi diteken antara Direktorat Jenderal Migas dan delapan pemerintah daerah di Gedung Ibnu Sutowo, Jakarta, pada 27 November 2026.",
+   "Kontrak pembangunan fisiknya sendiri sudah lebih dulu berjalan, dengan Paket 2 diteken pada 25 November 2026 dan Paket 1 pada 27 November 2026. Seluruh pembiayaan proyek berasal dari Anggaran Pendapatan dan Belanja Negara melalui skema kontrak tahun jamak untuk periode anggaran 2026 sampai 2028.",
+   "Direktur Perencanaan dan Pembangunan Infrastruktur Migas, Sugiarto, menyebut proyek ini sebagai pembangunan jargas terbesar sejak program tersebut mulai digulirkan pada 2009. Sebagai pembanding, realisasi sambungan jargas pada tahun-tahun sebelumnya hanya berkisar 20.000 hingga 135.000 unit per tahun, jauh di bawah skala proyek kali ini. Dengan tersambungnya jaringan pipa gas ke rumah-rumah, warga di delapan wilayah itu diharapkan tidak perlu lagi bergantung pada tabung elpiji bersubsidi untuk kebutuhan memasak sehari-hari."
+  ],
+  "fotoAdegan": "Construction crew installing underground gas distribution pipes along a residential street trench in a Javanese town, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b229ac66ebfc-pemerintah-melalui-kementerian-energi-dan-sumber-daya-mineral-esdm-tengah-tancap-gas-memperluas-akses-gas-bumi-melalui-pipa-untuk-kebutuhan-rumah-tangga_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah skala: jargas sudah berjalan sejak 2009, tapi realisasinya selama ini rata-rata cuma 20.000 sampai 135.000 sambungan per tahun, sementara proyek ini menargetkan 959.232 sambungan sekaligus dalam 2,5 tahun, didanai lewat kontrak tahun jamak APBN 2026-2028. Yang kena dampak langsung adalah warga di delapan kabupaten dan kota di Jawa yang jadi lokasi proyek, sementara dari sisi anggaran negara ini taruhan bahwa mengganti gas tabung dengan pipa akan lebih murah ketimbang terus menanggung subsidi dan impor elpiji. Arahnya mengarah ke percepatan konversi dari elpiji subsidi ke gas pipa dalam skala jauh lebih besar dari sebelumnya, apalagi Menteri ESDM disebut sudah meminta tambahan hingga 1 juta sambungan. Yang akan memastikan apakah percepatan ini benar-benar terjadi atau cuma target di atas kertas adalah laporan realisasi fisik tahun pertama proyek, mengingat skala 959 ribu sambungan ini sekitar tujuh sampai hampir lima puluh kali lipat dari rata-rata tahunan selama ini.",
+  "imageV": "mxqb2eq3"
+ },
+ {
+  "slug": "bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026",
+  "category": "Perbankan",
+  "title": "Bank BJB Raih [BUMD] Terbaik di BUMD Awards 2026",
+  "deck": "Bank bjb dan Pemprov Jawa Barat meraih penghargaan tertinggi di BUMD Awards 2026 dari Kemendagri, menegaskan peran sebagai bank pembangunan daerah.",
+  "image": "assets/img/bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:02:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484074-raih-predikat-terbaik-bumd-awards-2026-bank-bjb-nilai-capaian-sebagai-motivasi",
+  "tags": [
+   "bank bjb",
+   "bumd awards 2026",
+   "jawa barat",
+   "perbankan daerah"
+  ],
+  "body": [
+   "Bank bjb bersama Pemerintah Provinsi Jawa Barat meraih penghargaan sebagai \"BUMD Terbaik\" dalam ajang BUMD Awards 2026 yang digelar Kementerian Dalam Negeri pada 15 Desember 2026 di Jakarta. Penghargaan ini relevan bagi masyarakat Jawa Barat karena menjadi penilaian resmi pemerintah pusat atas kinerja bank milik daerah yang menyalurkan kredit dan layanan keuangan ke warga serta pelaku usaha di provinsi tersebut.",
+   "Direktur Utama bank bjb, Ayi Subarna, dan Gubernur Jawa Barat, Dedi Mulyadi, hadir langsung menerima penghargaan sebagai representasi sinergi antara pemerintah daerah dan badan usaha milik daerah. Selain gelar BUMD Terbaik untuk bank bjb, Pemprov Jawa Barat turut memperoleh penghargaan sebagai \"Pembina BUMD Terbaik\", yang berarti penilaian Kemendagri mencakup dua sisi sekaligus, yaitu kinerja perusahaan dan peran pemerintah daerah selaku pemegang saham pengendali.",
+   "Ayi Subarna menyampaikan penghargaan ini menjadi motivasi untuk memperkuat peran bank bjb sebagai mitra pemerintah daerah, lewat penguatan ekosistem keuangan daerah, inovasi layanan perbankan, pembiayaan produktif, dan pemberdayaan UMKM. Bank bjb juga menyebut keberhasilan ini sebagai hasil kerja bersama pemegang saham, nasabah, dan mitra usaha, bukan semata pencapaian internal perusahaan."
+  ],
+  "fotoAdegan": "Bank employees assisting customers at service counters inside a busy regional bank branch, soft morning light, modest interior",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b2298fc4c4cf-bank-bjb-raih-penghargaan-tertinggi-bumd-awards-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah predikat, bukan angka kinerja: bank bjb resmi menyandang gelar \"BUMD Terbaik\" dan Pemprov Jawa Barat bergelar \"Pembina BUMD Terbaik\" dari Kemendagri per 15 Desember 2026. Yang terdampak langsung adalah manajemen dan karyawan bank bjb serta Pemprov Jawa Barat selaku pemegang saham pengendali, dengan efek lanjutan ke nasabah dan UMKM yang disebut sebagai sasaran pembiayaan ke depan. Rilis ini tidak menyebutkan kriteria penilaian, skor, atau perbandingan dengan BUMD lain, sehingga belum bisa dipastikan apakah penghargaan ini mencerminkan perbaikan kinerja keuangan nyata seperti laba atau penyaluran kredit, atau sekadar pengakuan reputasi. Yang akan menjawab itu adalah laporan kinerja keuangan bank bjb akhir tahun 2026 dan rincian kriteria penilaian BUMD Awards dari Kemendagri, yang belum diungkap dalam pemberitaan ini.",
+  "imageV": "mxqb2f28"
+ },
+ {
+  "slug": "magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana",
+  "category": "Teknologi",
+  "title": "MAGMA Indonesia Tambah Fitur [Deteksi] Lokasi Rawan Bencana",
+  "deck": "Badan Geologi memperbarui aplikasi MAGMA Indonesia dengan fitur yang mengirim notifikasi otomatis saat pengguna mendekati kawasan rawan gunung api, gempa, dan longsor.",
+  "image": "assets/img/magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T20:45:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484069-magma-indonesia-bisa-deteksi-lokasi-rawan-bencana-hingga-pantau-gunung-api",
+  "tags": [
+   "MAGMA Indonesia",
+   "Kementerian ESDM",
+   "bencana geologi",
+   "gunung api"
+  ],
+  "body": [
+   "Kementerian Energi dan Sumber Daya Mineral melalui Badan Geologi memperbarui aplikasi MAGMA Indonesia dengan menambahkan fitur bernama Geohazard Location Awareness atau GLA. Fitur ini membaca posisi ponsel pengguna dan langsung mengirim notifikasi begitu seseorang berada di dekat kawasan rawan bencana geologi, seperti gunung api aktif, zona gempa, atau area rawan pergerakan tanah. Perubahan ini penting karena mengubah peran aplikasi dari sekadar penyedia data yang harus dibuka manual menjadi alat yang aktif memperingatkan penggunanya sesuai lokasi mereka.",
+   "Aplikasi MAGMA Indonesia sendiri sudah dikembangkan Pusat Vulkanologi dan Mitigasi Bencana Geologi sejak 2015, dan pembaruan fitur GLA ini resmi berjalan sejak 22 Oktober 2026. Selain fitur lokasi, pembaruan turut mencakup tayangan CCTV gunung api yang lebih lancar, live seismogram yang lebih stabil untuk memantau sinyal gempa, riwayat aktivitas gunung api, filter pencarian berdasarkan tanggal, bulan, dan tahun, serta kajian gerakan tanah dan analisis geologi gempa bumi.",
+   "Pihak yang paling merasakan manfaatnya adalah warga yang tinggal di sekitar gunung berapi aktif, wilayah rawan gempa dan tsunami, serta kawasan rawan longsor, karena mereka bisa mendapat peringatan lebih cepat langsung di ponsel masing-masing. Wakil Menteri ESDM Yuliot menekankan pentingnya kolaborasi antarkementerian dan lembaga dalam memanfaatkan informasi kebencanaan ini, yang menunjukkan data dari MAGMA Indonesia diarahkan untuk dipakai lebih luas, tidak hanya oleh Badan Geologi."
+  ],
+  "fotoAdegan": "A person checking a smartphone with hiking gear on a hillside trail, an active volcano smoking faintly in the distant background, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b2295268a5e2-wakil-menteri-esdm-yuliot_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Perubahan intinya, aplikasi yang tadinya pasif dan harus dibuka sendiri oleh warga, sekarang bisa aktif mengirim peringatan begitu mendeteksi penggunanya dekat gunung api, zona gempa, atau area rawan longsor. Yang paling diuntungkan adalah warga di kawasan rawan bencana geologi, sekaligus pemerintah daerah dan lembaga penanggulangan bencana yang selama ini banyak mengandalkan laporan manual. Wakil Menteri ESDM Yuliot menyinggung perlunya kolaborasi antarkementerian dalam memanfaatkan data ini, tapi belum disebutkan lembaga mana saja yang akan terhubung atau bagaimana skema berbaginya. Karena itu belum bisa dipastikan apakah ini akan berkembang menjadi sistem peringatan dini yang terintegrasi lintas lembaga, atau tetap menjadi aplikasi mandiri milik Badan Geologi. Yang perlu dipantau adalah ada tidaknya pengumuman kerja sama resmi dengan BNPB, BMKG, atau pemerintah daerah menyusul pembaruan 22 Oktober 2026 ini.",
+  "imageV": "mxqb2few"
+ },
+ {
+  "slug": "endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran",
+  "category": "Bisnis",
+  "title": "Endeecomm Luncurkan Teori [A-PIE] untuk Strategi Pemasaran",
+  "deck": "Endeecomm Group memperkenalkan kerangka Theory of A-PIE, empat pilar komunikasi pemasaran untuk menata strategi brand di tengah fragmentasi media digital.",
+  "image": "assets/img/endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T20:41:44+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484067-endeecomm-perkenalkan-a-pie-empat-pilar-komunikasi-pemasaran",
+  "tags": [
+   "Endeecomm",
+   "A-PIE",
+   "komunikasi pemasaran",
+   "branding"
+  ],
+  "body": [
+   "Endeecomm Group, perusahaan komunikasi pemasaran, memperkenalkan kerangka baru bernama Theory of A-PIE untuk membantu brand menyusun strategi komunikasi di tengah makin banyaknya kanal dan platform digital. Kerangka ini dianggap penting karena makin banyak pilihan media justru tidak membuat strategi pemasaran lebih terarah, sebab perhatian konsumen justru makin sulit diperoleh di antara banyaknya platform yang harus dikelola brand.",
+   "Konsep tersebut diperkenalkan lewat buku yang ditulis bersama oleh Founder dan CEO Endeecomm Group Andy Gusena serta COO M. Aria Wahyudi, dan diluncurkan di kantor Endee Communications, Jakarta Barat, pada Senin, 14 Desember 2026. A-PIE terdiri dari empat pilar, yaitu Awareness, Persuasive, Informative, dan Educative, yang dirancang sebagai landasan aktivitas pemasaran brand apa pun kanal yang dipakai.",
+   "Pilar Awareness ditujukan untuk menarik perhatian konsumen lewat pendekatan kreatif, sementara Persuasive berfokus membangun kepercayaan lewat kreator konten, influencer, testimoni, dan demonstrasi produk. Informative berperan menyampaikan manfaat, kandungan, fitur, dan keunggulan produk secara transparan, sedangkan Educative membantu konsumen memahami cara memakai produk agar manfaatnya diperoleh maksimal.",
+   "Andy Gusena menyebut gagasan ini lahir dari pengamatan terhadap klien yang sejak 2025 menghadapi perubahan lanskap pemasaran secara beruntun, mulai dari bertambahnya kanal hingga pergantian platform yang terus berlangsung. Ia berharap A-PIE bisa menjadi pegangan bersama bagi pelaku industri pemasaran, periklanan, dan branding, sembari menegaskan kerangka ini tidak dimaksudkan menggantikan teknologi atau kanal yang sudah ada, melainkan sebagai fondasi yang bisa diterapkan di berbagai platform."
+  ],
+  "fotoAdegan": "A marketing team gathered around a table with blank moodboards and color swatches in a modern Jakarta agency office, bright natural light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22937632f45-founder-ceo-endeecomm-group-andy-gusena-kiri-dan-coo-m-aria-wahyudi-memperkenalkan-buku-theory-of-a-pie-senin-14122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah Endeecomm Group menambahkan satu kerangka berpikir, A-PIE, ke dalam cara menyusun strategi pemasaran, bukan perubahan aturan atau angka pasar. Pihak yang berkepentingan adalah pelaku industri pemasaran, periklanan, dan branding yang menjadi klien Endeecomm, karena merekalah yang diajak memakai empat pilar ini saat menyusun kampanye di berbagai kanal digital. Berita ini belum memberi bukti soal seberapa luas kerangka itu dipakai di luar Endeecomm sendiri atau hasil konkret penerapannya pada klien, sehingga belum bisa dibaca apakah ini akan jadi acuan yang dipakai luas di industri atau sekadar materi pemasaran satu agensi. Yang perlu dicermati adalah apakah agensi lain atau asosiasi periklanan ikut mengadopsi istilah ini dalam beberapa bulan ke depan, atau kerangka ini hanya dipakai secara internal oleh Endeecomm untuk kliennya sendiri.",
+  "imageV": "mxqb2frl"
+ },
+ {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
   "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
@@ -64,6 +304,32 @@ var ARTICLES = [
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan"
+ },
+ {
+  "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",
+  "category": "Perbankan",
+  "title": "bank bjb Raih Predikat Badan Publik [Informatif] dari KI Jabar",
+  "deck": "bank bjb meraih predikat Badan Publik Informatif 2026 dari Komisi Informasi Jawa Barat atas penilaian keterbukaan informasi publik.",
+  "image": "assets/img/bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T20:15:57+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484060-bank-bjb-raih-predikat-badan-publik-informatif-2026-dari-komisi-informasi-jabar",
+  "tags": [
+   "bank bjb",
+   "keterbukaan informasi",
+   "BUMD",
+   "Jawa Barat"
+  ],
+  "body": [
+   "bank bjb menerima predikat Badan Publik dengan Kualifikasi Informatif untuk tahun 2026 dalam Anugerah Keterbukaan Informasi Publik yang digelar Komisi Informasi Provinsi Jawa Barat. Predikat ini merupakan kategori tertinggi dalam penilaian keterbukaan informasi badan publik di Jawa Barat, dan menandakan bahwa bank milik pemerintah daerah ini dinilai konsisten membuka akses informasi kepada masyarakat. Bagi nasabah dan pemegang saham, status ini relevan karena menyangkut sejauh mana bank pembangunan daerah tersebut transparan dalam menjalankan fungsi dan tanggung jawabnya.",
+   "Predikat tersebut diperoleh lewat proses Monitoring dan Evaluasi Keterbukaan Informasi Publik yang dijalankan Komisi Informasi Jawa Barat sepanjang 2026. Penghargaan diterima langsung oleh Direktur Kepatuhan bank bjb, Asep Dani Fadillah, dalam acara yang turut dihadiri Wakil Gubernur Jawa Barat Erwan Setiawan, Wakil Ketua DPRD Provinsi Jawa Barat Ono Surono, dan Ketua Komisi Informasi Provinsi Jawa Barat Husni Farhani Mubarok. Kehadiran sejumlah pejabat daerah dalam acara tersebut menunjukkan bahwa penilaian keterbukaan informasi menjadi perhatian bersama antara pemerintah provinsi dan lembaga pengawas informasi publik.",
+   "Keterbukaan informasi dinilai penting bagi institusi perbankan karena berkaitan langsung dengan kepercayaan nasabah, pemegang saham, dan masyarakat luas. Sebagai bank pembangunan daerah yang menjalankan fungsi intermediasi dan pelayanan keuangan, bank bjb bergantung pada kepercayaan publik itu untuk menjaga kelangsungan bisnisnya. Perusahaan menyebut penghargaan ini turut mendorong penerapan tata kelola perusahaan yang baik, yakni prinsip yang mencakup keterbukaan, pertanggungjawaban, kepatuhan pada aturan, independensi pengambilan keputusan, dan perlakuan adil kepada seluruh pemangku kepentingan."
+  ],
+  "fotoAdegan": "Customers queuing calmly at teller counters inside a modern regional bank branch, soft morning light, orderly waiting area",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b228e6cadd2b-bank-bjb-raih-predikat-badan-publik-informatif-2026-dari-komisi-informasi-jabar_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari berita ini adalah status bank bjb naik ke kualifikasi tertinggi, Informatif, dalam Monev Keterbukaan Informasi Publik 2026 yang digelar Komisi Informasi Jawa Barat, bukan sekadar ikut serta tapi lolos penilaian resmi. Yang terdampak langsung adalah bank bjb sendiri sebagai bank milik pemerintah daerah Jawa Barat, termasuk nasabah dan pemegang saham yang kepentingannya bergantung pada citra tata kelola bank ini. Berita ini tidak menyebut skor Monev, peringkat dibanding badan publik lain di Jabar, atau apakah bank bjb juga meraih predikat sama pada tahun-tahun sebelumnya, sehingga belum bisa dibaca apakah ini pencapaian yang konsisten atau baru pertama kali diraih. Yang perlu dipantau adalah hasil Monev Komisi Informasi Jabar tahun berikutnya, untuk melihat apakah posisi bank bjb di kategori Informatif ini bertahan atau berubah.",
+  "imageV": "mxqb2gd9"
  },
  {
   "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
@@ -819,7 +1085,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan BI-Rate sebesar 25 basis poin, setara 0,25 persen, menjadi 6,25 persen ini disebut Bank Indonesia sebagai langkah lanjutan, bukan kenaikan sekali jalan, karena bank sentral juga menyatakan siap menaikkan suku bunga lagi kalau rupiah masih tertekan. Dampaknya langsung terasa pada peminjam karena bunga kredit bank biasanya ikut naik mengikuti suku bunga acuan ini, sementara penabung diuntungkan dari bunga simpanan yang lebih tinggi. Pendorong utama kenaikan ini datang dari luar negeri, yakni sikap bank sentral Amerika Serikat yang diperkirakan menahan suku bunganya tetap tinggi dalam waktu lama, sehingga dolar terus menguat dan membuat rupiah melemah ke Rp18.415 per dolar AS pada 15 Desember 2026. Arahnya mengarah ke kemungkinan Bank Indonesia menaikkan suku bunga lagi pada rapat berikutnya jika tekanan terhadap rupiah berlanjut, dan itu akan ketahuan dari pergerakan kurs rupiah dalam beberapa minggu ke depan serta keputusan bank sentral AS soal suku bunganya di awal 2027.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",

@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "E56yaWjpNsE",
+  "title": "Perlinsos Digital, Solusi Bansos Tepat Sasaran dan Transparan",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Dewan Ekonomi Nasional mendorong digitalisasi sistem perlindungan sosial untuk mengatasi masalah bansos salah sasaran dan pungutan liar yang selama ini kerap terjadi.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut efektivitas dan akuntabilitas belanja anggaran negara untuk program perlindungan sosial.",
+  "terbit": "2026-12-16T15:01:31+00:00"
+ },
+ {
+  "id": "uMalWaixVr4",
+  "title": "Perlinsos Digital Dinilai Lebih Tepat Sasaran dan Transparan",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Digitalisasi penyaluran bantuan sosial pemerintah diharapkan memperbaiki akurasi data penerima sekaligus meningkatkan transparansi distribusi dana bansos.",
+  "takeaway": "Isu ini penting bagi pembaca ekonomi karena berkaitan dengan efisiensi belanja sosial dan tata kelola anggaran negara.",
+  "terbit": "2026-12-16T08:34:59+00:00"
+ },
+ {
+  "id": "ycCTP9LwkTo",
+  "title": "Tirta Nugraha Luncurkan Buku Diplomasi Investasi",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "Staf Ahli Menteri Investasi dan Hilirisasi, Tirta Nugraha Mursitama, meluncurkan buku yang membahas strategi hilirisasi dan ketahanan energi di tengah turbulensi ekonomi global.",
+  "takeaway": "Buku ini relevan bagi pembaca yang ingin memahami arah kebijakan investasi dan hilirisasi industri nasional.",
+  "terbit": "2026-12-16T14:25:30+00:00"
+ },
+ {
   "id": "BbFigvPMl-8",
   "title": "Antrean Volume Kendaraan di Pelabuhan Merak Mulai Melonjak",
   "category": "Bisnis",

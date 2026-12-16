@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data",
+  "category": "Bisnis",
+  "title": "Kemendag-Ditjen Bea Cukai Teken Kerja Sama [Integrasi] Data",
+  "deck": "Kementerian Perdagangan dan Ditjen Bea Cukai menandatangani kerja sama lima tahun untuk mempertukarkan data ekspor, impor, dan asal barang lewat sistem INSW.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data.jpg",
+  "imageV": "mxqb2csu",
+  "tags": [
+   "Kemendag",
+   "Bea Cukai",
+   "ekspor impor",
+   "INSW"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/integrasi-data-ditjen-daglu-ditjen-bea-dan-cukai-optimalkan-perdagangan-luar-negeri",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang",
+  "category": "BUMN",
+  "title": "MIND ID dan BRIN Perpanjang Kerja Sama Riset [Tambang]",
+  "deck": "MIND ID memperbarui nota kesepahaman lima tahun dengan BRIN untuk riset dan pemanfaatan hasil inovasi di industri pertambangan, melanjutkan kolaborasi yang berjalan sejak 2023.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang.jpg",
+  "imageV": "mxqb2da0",
+  "tags": [
+   "MIND ID",
+   "BRIN",
+   "pertambangan",
+   "riset"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484093-upaya-pengembangan-industri-pertambangan-mind-id-gandeng-brin"
+ },
+ {
   "slug": "csis-modal-di-oih-susut-rp1-25-miliar-saham-tetap-25",
   "category": "Aksi Korporasi",
   "title": "CSIS: Modal di OIH [Susut] Rp1,25 Miliar, Saham Tetap 25%",
@@ -21,6 +56,124 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "indonesia-teken-amendemen-tarif-dagang-dengan-as",
+  "category": "Global",
+  "title": "Indonesia Teken Amendemen [Tarif] Dagang dengan AS",
+  "deck": "Indonesia dan Amerika Serikat menandatangani amendemen Perjanjian Dagang Resiprokal di sela KTT G20 Miami, memperkuat perlindungan ekspor dan industri padat karya dari risiko tarif tambahan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/indonesia-teken-amendemen-tarif-dagang-dengan-as.jpg",
+  "imageV": "mxqb2dms",
+  "tags": [
+   "perdagangan",
+   "Amerika Serikat",
+   "tarif ekspor"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484089-indonesia-resmi-amendemen-perjanjian-dagang-dengan-as"
+ },
+ {
+  "slug": "esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional",
+  "category": "Energi",
+  "title": "ESDM Ajak Mahasiswa Ikut Jaga [Ketahanan] Energi Nasional",
+  "deck": "Kementerian ESDM mengajak mahasiswa dan akademisi ikut berkontribusi menjaga ketahanan energi nasional, dari riset terapan hingga magang di industri migas.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional.jpg",
+  "imageV": "mxqb2e04",
+  "tags": [
+   "ketahanan energi",
+   "esdm",
+   "migas",
+   "sumatera utara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484085-generasi-muda-diminta-ikut-andil-realisasi-ketahanan-energi-nasional"
+ },
+ {
+  "slug": "diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar",
+  "category": "Global",
+  "title": "Diplomasi Ekonomi RI Raih Investasi [US$3,4 Miliar]",
+  "deck": "Pemerintah merampungkan amendemen perjanjian dagang dengan AS dan mencatat tujuh kesepakatan investasi senilai US$3,4 miliar menjelang akhir 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar.jpg",
+  "imageV": "mxqb2eel",
+  "tags": [
+   "diplomasi ekonomi",
+   "tarif AS",
+   "investasi",
+   "ekspor sawit"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484081-diplomasi-ekonomi-prabowo-akhir-2026-investasi-usd-34-miliar-dan-akses-pasar"
+ },
+ {
+  "slug": "pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa",
+  "category": "Energi",
+  "title": "Pemerintah Bangun [Jaringan Gas] untuk 959 Ribu Rumah di Jawa",
+  "deck": "Kementerian ESDM mempercepat pembangunan 959.232 sambungan jaringan gas rumah tangga di delapan kabupaten dan kota di Pulau Jawa dalam 2,5 tahun untuk menekan ketergantungan pada elpiji subsidi.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa.jpg",
+  "imageV": "mxqb2eq3",
+  "tags": [
+   "jargas",
+   "gas bumi",
+   "elpiji",
+   "Kementerian ESDM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484078-tak-perlu-antre-tabung-lagi-959-ribu-rumah-tangga-di-jawa-bakal-nikmati-jargas"
+ },
+ {
+  "slug": "bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026",
+  "category": "Perbankan",
+  "title": "Bank BJB Raih [BUMD] Terbaik di BUMD Awards 2026",
+  "deck": "Bank bjb dan Pemprov Jawa Barat meraih penghargaan tertinggi di BUMD Awards 2026 dari Kemendagri, menegaskan peran sebagai bank pembangunan daerah.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026.jpg",
+  "imageV": "mxqb2f28",
+  "tags": [
+   "bank bjb",
+   "bumd awards 2026",
+   "jawa barat",
+   "perbankan daerah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484074-raih-predikat-terbaik-bumd-awards-2026-bank-bjb-nilai-capaian-sebagai-motivasi"
+ },
+ {
+  "slug": "magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana",
+  "category": "Teknologi",
+  "title": "MAGMA Indonesia Tambah Fitur [Deteksi] Lokasi Rawan Bencana",
+  "deck": "Badan Geologi memperbarui aplikasi MAGMA Indonesia dengan fitur yang mengirim notifikasi otomatis saat pengguna mendekati kawasan rawan gunung api, gempa, dan longsor.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/magma-indonesia-tambah-fitur-deteksi-lokasi-rawan-bencana.jpg",
+  "imageV": "mxqb2few",
+  "tags": [
+   "MAGMA Indonesia",
+   "Kementerian ESDM",
+   "bencana geologi",
+   "gunung api"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484069-magma-indonesia-bisa-deteksi-lokasi-rawan-bencana-hingga-pantau-gunung-api"
+ },
+ {
+  "slug": "endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran",
+  "category": "Bisnis",
+  "title": "Endeecomm Luncurkan Teori [A-PIE] untuk Strategi Pemasaran",
+  "deck": "Endeecomm Group memperkenalkan kerangka Theory of A-PIE, empat pilar komunikasi pemasaran untuk menata strategi brand di tengah fragmentasi media digital.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/endeecomm-luncurkan-teori-a-pie-untuk-strategi-pemasaran.jpg",
+  "imageV": "mxqb2frl",
+  "tags": [
+   "Endeecomm",
+   "A-PIE",
+   "komunikasi pemasaran",
+   "branding"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484067-endeecomm-perkenalkan-a-pie-empat-pilar-komunikasi-pemasaran"
+ },
+ {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
   "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
@@ -35,6 +188,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",
+  "category": "Perbankan",
+  "title": "bank bjb Raih Predikat Badan Publik [Informatif] dari KI Jabar",
+  "deck": "bank bjb meraih predikat Badan Publik Informatif 2026 dari Komisi Informasi Jawa Barat atas penilaian keterbukaan informasi publik.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar.jpg",
+  "imageV": "mxqb2gd9",
+  "tags": [
+   "bank bjb",
+   "keterbukaan informasi",
+   "BUMD",
+   "Jawa Barat"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484060-bank-bjb-raih-predikat-badan-publik-informatif-2026-dari-komisi-informasi-jabar"
  },
  {
   "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
@@ -6356,168 +6526,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir",
-  "category": "Ketenagakerjaan",
-  "title": "Kopi [Difabis] Buka Cabang ke-9 di Stasiun Gambir",
-  "deck": "BAZNAS (Bazis) DKI Jakarta dan Tokio Marine Life Insurance membuka gerai Kopi Difabis ke-9 di Stasiun Gambir, mempekerjakan empat penyandang disabilitas tuli.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/kopi-difabis-buka-cabang-ke-9-di-stasiun-gambir.jpg",
-  "imageV": "mxeymtu0",
-  "tags": [
-   "disabilitas",
-   "ketenagakerjaan",
-   "BAZNAS",
-   "UMKM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482628-lewat-gerai-kopi-di-gambir-kelompok-disabilitas-diberdayakan-secara-ekonomi"
- },
- {
-  "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose INTA 11 Desember: [Ekuitas] Negatif, Rugi Susut",
-  "deck": "Materi public expose tahunan INTA menunjukkan ekuitas makin negatif ke Rp2,174 triliun per September 2026, sementara rugi bersih menyusut ke Rp52,8 miliar.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INTA",
-   "Intraco Penta",
-   "Public Expose",
-   "Ekuitas Negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INTA_E003_0b92966e-4522-4eef-b0d3-815b0d811e38-20261208204759.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
-  "category": "Aksi Korporasi",
-  "title": "PPRE: Pendapatan 9 Bulan Rp3,33 Triliun, [Naik] 20%",
-  "deck": "Hingga kuartal III 2026, PPRE catat pendapatan konsolidasian Rp3,33 triliun, naik 20%, sementara total liabilitas turun 2% menjadi Rp4,20 triliun.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPRE",
-   "PT PP Presisi Tbk",
-   "kinerja keuangan",
-   "Public Expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPRE_E019_d773e393-3f14-49b9-9f86-a36a6cc92bc1-20261208200705.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bren-9m26-laba-bersih-naik-21-8-jadi-us-161-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BREN: [Wayang Windu Unit 3] Resmi Beroperasi Komersial",
-  "deck": "Dalam Public Expose Tahunan 11 Desember 2026, BREN mengabarkan PLTP Wayang Windu Unit 3 (30 MW) resmi beroperasi komersial, sementara Salak Unit 7 ditargetkan diuji sebelum akhir tahun.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BREN",
-   "Public Expose",
-   "Panas Bumi",
-   "Energi Terbarukan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BREN_E003_437b2344-4360-48a5-a2b5-2a53ecf65bf2-20261208194950.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hipmi-garap-6-000-hektare-lahan-pangan-dan-bioetanol",
-  "category": "Industri",
-  "title": "HIPMI Garap [6.000] Hektare Lahan Pangan dan Bioetanol",
-  "deck": "HIPMI menjajaki kerja sama dengan Agrinas Palma Nusantara untuk menggarap 6.000 hektare lahan jagung, kedelai, dan ubi kayu, sekaligus merintis hilirisasi bioetanol.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/hipmi-garap-6-000-hektare-lahan-pangan-dan-bioetanol.jpg",
-  "imageV": "mxfy6cir",
-  "tags": [
-   "HIPMI",
-   "ketahanan pangan",
-   "bioetanol",
-   "Agrinas Palma Nusantara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482602-dorong-ketahanan-pangan-bpp-hipmi-siap-garap-lahan-pertanian-bersama-agrinas"
- },
- {
-  "slug": "hipmi-agrinas-kembangkan-6-000-hektare-lahan-pangan",
-  "category": "BUMN",
-  "title": "HIPMI-Agrinas [Kembangkan] 6.000 Hektare Lahan Pangan",
-  "deck": "BPP HIPMI menjalin kemitraan dengan Agrinas Palma Nusantara untuk mengembangkan 6.000 hektare lahan jagung, kedelai, dan ubi kayu, sekaligus merintis hilirisasi bioetanol.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/hipmi-agrinas-kembangkan-6-000-hektare-lahan-pangan.jpg",
-  "imageV": "mxeta8ao",
-  "tags": [
-   "hipmi",
-   "ketahanan pangan",
-   "bioetanol",
-   "agrinas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482602-dorong-ketahanan-pangan-hipmi-siap-garap-lahan-pertanian-bersama-agrinas"
- },
- {
-  "slug": "pmthmetd-ii-bina-rp750-m-modal-inti-kurang-rp357-57-miliar",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD II BINA Rp750 M: [Modal Inti] Kurang Rp357,57 Miliar",
-  "deck": "BINA jelaskan ke Bursa: modal inti kurang Rp357,57 miliar dari syarat minimum, picu suntikan Rp750 miliar dari pihak terafiliasi, disetujui RUPS Independen 11 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BINA",
-   "PMTHMETD II",
-   "Bank Ina Perdana",
-   "modal inti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BINA_E023A_dd62d460-783c-4953-8c25-d3a7234c111f-20261208190700.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vtny-jelaskan-ke-bursa-opini-audit-direvisi-cessie-rp147-m-disorot",
-  "category": "Aksi Korporasi",
-  "title": "VTNY Jelaskan ke Bursa: Opini Audit [Direvisi], Cessie Rp147 M Disorot",
-  "deck": "Venteny Fortuna jawab permintaan penjelasan BEI: revisi opini auditor belum final, transaksi pengalihan piutang Rp147 miliar tanpa identitas pembeli, dan laporan dugaan kejanggalan ke polisi.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VTNY",
-   "Venteny Fortuna International",
-   "cessie",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VTNY_E023A_2acac2fa-4622-462b-82bc-ed0ece2391fb-20261208185608.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemerintah-tetapkan-target-pertumbuhan-6-pada-2027",
-  "category": "Makroekonomi",
-  "title": "Pemerintah Tetapkan Target Pertumbuhan [6%] pada 2027",
-  "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027, ditopang perjanjian dagang dengan Uni Eropa dan Kanada serta sistem manajemen risiko logistik baru.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/petani-sawah.jpg",
-  "tags": [
-   "ISRM",
-   "CEPA",
-   "pertumbuhan ekonomi",
-   "logistik"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7290/perkuat-efisiensi-logistik-dan-integrasi-manajemen-risiko-pemerintah-dorong-daya-saing-investasi-dan-ekonomi-nasional",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "buyback-budi-rp40-miliar-pembelian-9-des-30-jun-2027",
-  "category": "Aksi Korporasi",
-  "title": "Buyback BUDI Rp40 Miliar: [Periode] Dipangkas ke 8 Maret 2027",
-  "deck": "BUDI memangkas periode buyback dari 30 Juni 2027 menjadi 8 Maret 2027 dan menambahkan rincian nilai nominal saham maksimal Rp25 miliar; dana Rp40 miliar tetap.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUDI",
-   "buyback",
-   "pasar modal",
-   "IDX"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf",
-  "sourceLabel": "IDX"
  }
 ];

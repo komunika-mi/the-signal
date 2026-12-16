@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "E56yaWjpNsE",
+  "title": "Perlinsos Digital, Solusi Bansos Tepat Sasaran dan Transparan",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Dewan Ekonomi Nasional mendorong digitalisasi sistem perlindungan sosial untuk mengatasi masalah bansos salah sasaran dan pungutan liar yang selama ini kerap terjadi.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut efektivitas dan akuntabilitas belanja anggaran negara untuk program perlindungan sosial."
+ },
+ {
+  "id": "uMalWaixVr4",
+  "title": "Perlinsos Digital Dinilai Lebih Tepat Sasaran dan Transparan",
+  "category": "Makroekonomi",
+  "program": "Indonesia Business Forum",
+  "summary": "Digitalisasi penyaluran bantuan sosial pemerintah diharapkan memperbaiki akurasi data penerima sekaligus meningkatkan transparansi distribusi dana bansos.",
+  "takeaway": "Isu ini penting bagi pembaca ekonomi karena berkaitan dengan efisiensi belanja sosial dan tata kelola anggaran negara."
+ },
+ {
+  "id": "ycCTP9LwkTo",
+  "title": "Tirta Nugraha Luncurkan Buku Diplomasi Investasi",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "Staf Ahli Menteri Investasi dan Hilirisasi, Tirta Nugraha Mursitama, meluncurkan buku yang membahas strategi hilirisasi dan ketahanan energi di tengah turbulensi ekonomi global.",
+  "takeaway": "Buku ini relevan bagi pembaca yang ingin memahami arah kebijakan investasi dan hilirisasi industri nasional."
+ },
+ {
   "id": "BbFigvPMl-8",
   "title": "Antrean Volume Kendaraan di Pelabuhan Merak Mulai Melonjak",
   "category": "Bisnis",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Kadin Indonesia menggelar syukuran di Jakarta setelah DPR RI menyetujui RUU Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna.",
   "takeaway": "Pengesahan UU Kadin berpotensi memperkuat landasan hukum organisasi pengusaha dalam mendukung aktivitas dunia usaha."
- },
- {
-  "id": "th78rGDJUAw",
-  "title": "Baznas dan BSI Luncurkan Fitur Pembayaran DAM Haji",
-  "category": "Perbankan",
-  "program": "Kabar Merah Putih",
-  "summary": "Baznas RI berkolaborasi dengan Bank Syariah Indonesia menghadirkan fitur pembayaran kurban dan DAM haji pada aplikasi BYOND BSI.",
-  "takeaway": "Kolaborasi ini menunjukkan perluasan layanan digital perbankan syariah untuk kebutuhan ibadah masyarakat."
- },
- {
-  "id": "8hgkzphEc54",
-  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi ketiga di Indonesia yang berlokasi di Karawang, Jawa Barat.",
-  "takeaway": "Peresmian ini menandai perluasan investasi industri kendaraan listrik nasional yang berdampak pada rantai pasok baterai dalam negeri."
- },
- {
-  "id": "1qihzZNPodw",
-  "title": "Presiden Prabowo Resmikan Pabrik Baterai EV di Karawang",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto dijadwalkan meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, sebagai bagian dari pengembangan industri kendaraan listrik nasional.",
-  "takeaway": "Video ini memberi konteks jadwal dan lokasi peresmian pabrik yang menjadi tonggak pengembangan ekosistem baterai EV di Indonesia."
  }
 ];

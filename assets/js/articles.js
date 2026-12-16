@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
+  "category": "Aksi Korporasi",
+  "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
+  "deck": "TOTL membubarkan dan melikuidasi anak usahanya, PT Total Pola Formwork, efektif 15 Desember 2026 sebagai bagian penyederhanaan struktur usaha, dengan Bapak Subagyo sebagai likuidator.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T08:31:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_TOTL_E019_e2036190-4121-44fd-9911-fb578fd315d5-20261216083123.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOTL",
+  "tags": [
+   "TOTL",
+   "likuidasi anak usaha",
+   "restrukturisasi korporasi",
+   "jasa konstruksi"
+  ],
+  "body": [
+   "PT Total Bangun Persada Tbk (TOTL) mengumumkan pembubaran yang diikuti likuidasi terhadap anak usahanya, PT Total Pola Formwork (TPF), berdasarkan Keputusan Sirkuler Pemegang Saham TPF tertanggal 15 Desember 2026. Perseroan menyebut langkah ini sebagai bagian dari penataan dan penyederhanaan struktur entitas usaha untuk mengoptimalkan struktur bisnis TOTL secara keseluruhan.",
+   "Dalam keputusan tersebut, pemegang saham TPF menyetujui dua hal. Pertama, pembubaran dan likuidasi TPF berlaku efektif sejak tanggal keputusan sirkuler ditandatangani. Kedua, penunjukan Bapak Subagyo sebagai likuidator yang bertugas menjalankan semua tindakan yang diperlukan untuk proses pembubaran dan likuidasi, sesuai anggaran dasar TPF dan ketentuan perundang-undangan yang berlaku.",
+   "Manajemen TOTL menegaskan pembubaran TPF ini tidak menimbulkan dampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan. Keterbukaan informasi ini ditandatangani oleh Anggie R.V. Sanusi Sidharta selaku Corporate Secretary TOTL dan disampaikan kepada OJK serta Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Stacked metal formwork panels and scaffolding equipment stored in a construction site yard, workers in hard hats nearby, overcast daylight",
+  "takeaway": "Laporan ini netral bagi TOTL karena perusahaan sendiri menegaskan pembubaran anak usaha TPF tidak berdampak material terhadap operasional, hukum, maupun keuangan Perseroan, dan skalanya kecil dibanding bisnis TOTL secara keseluruhan. Yang tersentuh hanya lingkup konsolidasi anak usaha dalam laporan keuangan, bukan pos-pos inti seperti ekuitas, arus kas, atau laba per saham, sehingga investor tak perlu mengkhawatirkan perubahan signifikan pada laporan keuangan TOTL akibat langkah ini. Yang perlu dipantau selanjutnya adalah penyelesaian proses likuidasi TPF oleh likuidator Subagyo hingga tuntas, meski dokumen ini belum mencantumkan tenggat waktu penyelesaiannya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pembubaran yang diikuti dengan likuidasi terhadap anak perusahaan Perseroan, yaitu PT Total Pola Formwork (“TPF”)."
+ },
+ {
+  "slug": "hgii-sse-gagal-lolos-lelang-plta-350-mw-lanjut-ke-ronde-2027",
+  "category": "Aksi Korporasi",
+  "title": "HGII: SSE [Gagal] Lolos Lelang PLTA 350 MW, Lanjut ke Ronde 2027",
+  "deck": "Anak usaha HGII, PT Siantar Sitanduk Energi, dinyatakan tak lolos lelang pengadaan listrik PLTA 350 MW dari PLN dan akan ikut proses baru yang diperkirakan digelar semester I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T06:43:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HGII_E019_bd00778d-74db-4d5d-9a8b-b620a3ed4c43-20261216064341.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HGII",
+  "tags": [
+   "HGII",
+   "PLTA",
+   "PLN",
+   "penggunaan dana IPO"
+  ],
+  "body": [
+   "PT Hero Global Investment Tbk (HGII) melaporkan bahwa anak usahanya, PT Siantar Sitanduk Energi (SSE), dinyatakan sebagai peserta lelang yang tidak dapat melanjutkan proses pengadaan pembelian tenaga listrik atau PPTL dari PT PLN untuk proyek Pembangkit Listrik Tenaga Air (PLTA) Sumatera berkapasitas 350 megawatt dengan skema Kuota ISJ Tersebar, yang masuk dalam sistem interkoneksi kelistrikan Sumatera. Pengumuman hasil evaluasi PLN itu diterima HGII lewat surat SSE tertanggal 15 Desember 2026. Karena kalah di tahap ini, SSE berencana mengikuti kembali proses PPTL berikutnya yang menurut PLN diperkirakan baru digelar pada semester I tahun 2027.",
+   "Proyek PLTA ini, yang disebut Proyek SS, adalah proyek yang sejak awal disebutkan dalam prospektus penawaran umum perdana (IPO) HGII sebagai salah satu tujuan penggunaan dana hasil IPO. Rencananya, dana IPO itu akan disetorkan sebagai modal ke SSE, lalu dipakai SSE untuk belanja modal dan modal kerja pembangunan PLTA tersebut. Direksi HGII menelaah perkembangan ini dan menandatangani Keputusan Direksi No. 009/SKD/HGII/XII/2026 pada 15 Desember 2026, yang isinya menyetujui rencana SSE untuk tetap melanjutkan pengembangan usaha PLTA lewat jalur lelang berikutnya. Perseroan menyatakan apabila nantinya ada perubahan jadwal atau perubahan rencana penggunaan dana hasil IPO akibat tertundanya proyek ini, HGII akan mengikuti ketentuan Peraturan OJK No. 40 Tahun 2025 tentang Penggunaan Dana Hasil Penawaran Umum.",
+   "Dalam laporan yang ditandatangani Direktur Utama Robin Sunyoto ini, manajemen menyatakan kejadian tersebut tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan."
+  ],
+  "fotoAdegan": "Wide hydro river winding through dense tropical hills in Sumatra, idle construction barge near the bank, overcast light",
+  "takeaway": "Laporan ini condong negatif bagi HGII karena proyek PLTA yang menjadi tujuan utama dana hasil IPO perusahaan gagal di putaran lelang pertama dan baru bisa dicoba lagi paling cepat semester I 2027, artinya pencairan dan penggunaan dana IPO untuk belanja modal proyek ini ikut molor dari jadwal yang semula dibayangkan investor saat IPO. Yang tersentuh di sini adalah realisasi penggunaan dana hasil penawaran umum, yakni rencana setoran modal ke anak usaha untuk membiayai pembangunan pembangkit listrik tenaga air, pos yang biasa dipantau investor karena menyangkut arus kas keluar perusahaan dan kapan proyek mulai menghasilkan pendapatan. Investor perlu mencermati proses lelang pengadaan listrik atau PPTL berikutnya dari PLN yang diperkirakan digelar pada semester I 2027, serta memantau apakah HGII akhirnya mengubah rencana penggunaan dana IPO sesuai ketentuan OJK yang disebut dalam laporan ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perkembangan Proyek SS oleh perusahaan anak Perseroan (PT Siantar Sitanduk Energi atau “SSE”)"
+ },
+ {
   "slug": "pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027",
   "category": "Industri",
   "title": "Pangsa Pasar Mobil [Listrik] Diproyeksi Capai 20% pada 2027",

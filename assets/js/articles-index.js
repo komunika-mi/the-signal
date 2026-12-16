@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
+  "category": "Aksi Korporasi",
+  "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
+  "deck": "TOTL membubarkan dan melikuidasi anak usahanya, PT Total Pola Formwork, efektif 15 Desember 2026 sebagai bagian penyederhanaan struktur usaha, dengan Bapak Subagyo sebagai likuidator.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOTL",
+   "likuidasi anak usaha",
+   "restrukturisasi korporasi",
+   "jasa konstruksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_TOTL_E019_e2036190-4121-44fd-9911-fb578fd315d5-20261216083123.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hgii-sse-gagal-lolos-lelang-plta-350-mw-lanjut-ke-ronde-2027",
+  "category": "Aksi Korporasi",
+  "title": "HGII: SSE [Gagal] Lolos Lelang PLTA 350 MW, Lanjut ke Ronde 2027",
+  "deck": "Anak usaha HGII, PT Siantar Sitanduk Energi, dinyatakan tak lolos lelang pengadaan listrik PLTA 350 MW dari PLN dan akan ikut proses baru yang diperkirakan digelar semester I 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HGII",
+   "PLTA",
+   "PLN",
+   "penggunaan dana IPO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HGII_E019_bd00778d-74db-4d5d-9a8b-b620a3ed4c43-20261216064341.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027",
   "category": "Industri",
   "title": "Pangsa Pasar Mobil [Listrik] Diproyeksi Capai 20% pada 2027",
@@ -6483,39 +6515,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482474-jangan-lewatkan-harbolnas-1212-shopeepay-jajan-hokben-atau-chatime-rp10-ribu"
- },
- {
-  "slug": "dewa-menang-tender-bukit-asam-nilai-kontrak-rp4-2-triliun",
-  "category": "Aksi Korporasi",
-  "title": "DEWA Menang Tender Bukit Asam, Nilai [Kontrak] Rp4,2 Triliun",
-  "deck": "Darma Henwa ditetapkan sebagai pemenang tender jasa pemindahan material dan rehandling batubara dari PT Bukit Asam, dengan total nilai kontrak sekitar Rp4,2 triliun untuk periode hingga 5 tahun.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DEWA",
-   "Bukit Asam",
-   "tender tambang",
-   "kontrak jasa pertambangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DEWA_E019_1578d8e4-548f-439f-9b52-5ded97c2a875-20261208085442.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur",
-  "category": "Global",
-  "title": "RI dan Uruguay Mulai Rundingkan [CEPA], Bidik Pasar Mercosur",
-  "deck": "Indonesia dan Uruguay resmi memulai perundingan kemitraan ekonomi komprehensif pada 7 Desember 2026, langkah pertama Indonesia menuju blok Mercosur di Amerika Selatan.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/ri-dan-uruguay-mulai-rundingkan-cepa-bidik-pasar-mercosur.jpg",
-  "imageV": "mxdz0yee",
-  "tags": [
-   "CEPA",
-   "Uruguay",
-   "Mercosur",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-luncurkan-perundingan-cepa-dengan-uruguay-untuk-penetrasi-pasar-amerika-latin",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

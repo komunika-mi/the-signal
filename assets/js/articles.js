@@ -3,6 +3,98 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
+  "deck": "ARCI mencatatkan obligasi dan sukuk tahap I senilai Rp668,5 miliar di BEI mulai 17 Desember 2026, dengan rating idA+ dari Pefindo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T00:54:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ARCI_B011_korporasi_85ad2c27-a420-4f72-92ce-2fc78ab77338-20261217005425.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARCI",
+  "tags": [
+   "ARCI",
+   "Obligasi Korporasi",
+   "Sukuk",
+   "Archi Indonesia"
+  ],
+  "body": [
+   "PT Archi Indonesia Tbk (ARCI) mencatatkan dua instrumen utang baru di Bursa Efek Indonesia mulai 17 Desember 2026, yaitu Obligasi Berkelanjutan I Archi Indonesia Tahap I Tahun 2026 senilai Rp402,96 miliar dan Sukuk Wakalah Bi Al-Istitsmar Berkelanjutan I Archi Indonesia Tahap I Tahun 2026 senilai Rp265,545 miliar. Total dana yang terserap dari kedua instrumen pada tahap pertama ini mencapai sekitar Rp668,5 miliar. Kedua instrumen mendapat peringkat idA+ dari Pefindo untuk obligasi dan idA+(sy) untuk sukuk, dengan PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (Bank BJB) bertindak sebagai wali amanat.",
+   "Obligasi terbagi tiga seri: Seri A senilai Rp356,73 miliar dengan bunga tetap 9,25 persen per tahun jatuh tempo 26 Desember 2027, Seri B senilai Rp37,19 miliar dengan bunga 10,5 persen jatuh tempo 16 Desember 2029, dan Seri C senilai Rp9,04 miliar dengan bunga 11 persen jatuh tempo 16 Desember 2031. Sukuk Wakalah Bi Al-Istitsmar memiliki struktur imbal hasil yang sama persis dengan bunga obligasi di tiap serinya: Seri A Rp210,435 miliar dengan imbal hasil 9,25 persen jatuh tempo 26 Desember 2027, Seri B Rp52,83 miliar dengan imbal hasil 10,5 persen jatuh tempo 16 Desember 2029, dan Seri C Rp2,28 miliar dengan imbal hasil 11 persen jatuh tempo 16 Desember 2031. Bunga dan imbal hasil dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 16 Maret 2027, sementara pelunasan pokok masing-masing seri dilakukan sekaligus penuh saat jatuh tempo.",
+   "Penerbitan tahap pertama ini merupakan bagian dari program penawaran umum berkelanjutan yang disiapkan ARCI dengan pagu total Rp1,25 triliun untuk obligasi dan Rp1,25 triliun untuk sukuk, sehingga baru sekitar seperempat dari kapasitas penuh yang terpakai pada tahap ini. Penjamin pelaksana emisi terdiri dari Mandiri Sekuritas, Aldiracita Sekuritas Indonesia, BCA Sekuritas, CGS International Sekuritas Indonesia, dan KB Valbury Sekuritas, dengan BNI Sekuritas sebagai penjamin emisi. Perseroan juga berhak melakukan pembelian kembali sebagian atau seluruh obligasi dan sukuk ini paling cepat satu tahun setelah tanggal penjatahan, sesuai ketentuan dalam prospektus."
+  ],
+  "fotoAdegan": "Industrial gold ore processing plant with conveyor belts and workers in hard hats, tropical highland backdrop, overcast daylight",
+  "takeaway": "Penerbitan obligasi dan sukuk tahap pertama ini kami nilai netral bagi ARCI: perusahaan menambah utang berbunga, tapi lewat program yang memang sudah direncanakan sejak awal dan mendapat peringkat idA+ dari Pefindo, yang berarti lembaga pemeringkat menilai kemampuan ARCI membayar utangnya masih tergolong baik. Pos yang tersentuh adalah beban bunga, yaitu bunga pinjaman yang wajib dibayar ARCI setiap tiga bulan mulai 16 Maret 2027, serta posisi utang di neraca perusahaan yang bertambah sekitar Rp668,5 miliar. Pelaku pasar biasanya mencermati rasio utang terhadap modal setelah penerbitan semacam ini, karena beban bunga yang membengkak bisa menggerus laba bersih kalau dana yang masuk tidak dipakai untuk kegiatan yang menghasilkan pendapatan setara. Yang perlu dipantau berikutnya adalah pembayaran bunga dan imbal hasil pertama pada 16 Maret 2027, serta kemungkinan ARCI melanjutkan ke tahap berikutnya dari program senilai total Rp2,5 triliun, mengingat yang terpakai baru sekitar seperempatnya.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pencatatan Awal Obligasi/Sukuk Korporasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Tanggal efektif pernyataan pendaftaran OJK"
+   },
+   {
+    "tanggal": "2026-12-10",
+    "acara": "Masa penawaran umum (10-11 Desember 2026)"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pengembalian uang pemesanan dan distribusi elektronik"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-16",
+    "acara": "Pembayaran bunga dan imbal hasil pertama"
+   },
+   {
+    "tanggal": "2027-12-26",
+    "acara": "Jatuh tempo dan pelunasan Obligasi/Sukuk Seri A"
+   }
+  ]
+ },
+ {
+  "slug": "obligasi-prtl-jatuh-tempo-17-desember-pelunasan-rp755-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi PRTL Jatuh Tempo 17 Desember: [Pelunasan] Rp755 Miliar",
+  "deck": "Obligasi Protelindo (PRTL) seri C senilai pokok Rp744 miliar jatuh tempo 17 Desember 2026, dan perusahaan menyatakan dana pelunasan Rp755,3 miliar sudah siap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T00:53:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PRTL_B012_f15714e5-6e8a-481a-a0b8-f51605d4e2d2-20261217005336.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PRTL",
+  "tags": [
+   "PRTL",
+   "obligasi",
+   "jatuh tempo",
+   "Protelindo"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa mulai 17 Desember 2026, Obligasi Berkelanjutan II Protelindo Tahap II Tahun 2021 Seri C dengan kode PRTL02CCN2 tidak lagi tercatat dan tidak bisa diperdagangkan di bursa karena sudah jatuh tempo. Obligasi ini diterbitkan 17 Desember 2021 dengan nilai pokok Rp744 miliar, bunga tetap 6,10 persen per tahun, dan jangka waktu lima tahun sejak tanggal emisi.",
+   "Dalam surat tertanggal 26 November 2026 kepada Bursa Efek Indonesia dan Otoritas Jasa Keuangan, Sekretaris Perusahaan Maya Marcella bersama Saidu Solihin menyatakan PT Profesional Telekomunikasi Indonesia siap menyediakan dana untuk pembayaran pokok dan bunga ke-20 obligasi ini, dengan total Rp755.346.000.000. Rinciannya, pokok Rp744 miliar ditambah bunga Rp11.346.000.000 yang dihitung dari bunga 6,1 persen per tahun untuk periode 90 hari. Pembayaran baru akan dieksekusi setelah ada surat konfirmasi dari PT Kustodian Sentral Efek Indonesia selaku agen pembayaran soal batas waktunya, dan bukti transfer akan dikirim ke wali amanat PT Bank Permata Tbk pada hari yang sama dengan pembayaran ke KSEI.",
+   "Obligasi seri C ini merupakan bagian dari Obligasi Berkelanjutan II Protelindo dengan total pokok Rp3,5 triliun, dan saat diterbitkan mendapat peringkat AAA(idn) dari Fitch Ratings Indonesia, peringkat tertinggi untuk skala nasional."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians inspecting a tall steel tower in a rural Indonesian landscape at dusk",
+  "takeaway": "Laporan ini condong positif bagi Protelindo karena perusahaan menegaskan secara tertulis ke bursa dan OJK bahwa dana pelunasan sudah siap, bukan sekadar janji, sehingga risiko gagal bayar atas obligasi ini praktis hilang. Yang tersentuh adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan, karena perseroan harus mengeluarkan Rp755,3 miliar sekaligus untuk membayar pokok dan bunga; setelah pelunasan ini, beban bunga dari obligasi seri C ini juga akan hilang dari laporan keuangan periode berikutnya karena utangnya sudah lunas. Yang perlu dipantau selanjutnya adalah konfirmasi PT Kustodian Sentral Efek Indonesia soal batas waktu pembayaran dan apakah dana benar ditransfer ke wali amanat PT Bank Permata Tbk sesuai jadwal, sementara pencatatan PRTL02CCN2 di bursa resmi berhenti mulai 17 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Obligasi PRTL02CCN2 jatuh tempo, tak lagi tercatat di BEI"
+   }
+  ]
+ },
+ {
   "slug": "pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut",
   "category": "BUMN",
   "title": "Pertamina [Sulap] Perpustakaan SD di Bali Jadi Ruang Baca Laut",
@@ -27,6 +119,48 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah konkret di sini adalah satu perpustakaan sekolah, SDN 4 Manggis di Bali, yang didandani ulang dengan mural laut dan kursi santai untuk 76 siswa, sebagai bagian dari target Pertamina Trans Kontinental merevitalisasi 58 perpustakaan sekolah di seluruh Indonesia. Yang kena dampak langsung ya para siswa sekolah itu, sementara sekolah-sekolah lain yang masuk daftar 58 itu akan menyusul giliran serupa. Beritanya belum menyebut sudah berapa dari 58 perpustakaan itu yang sudah rampung sebelumnya, atau target waktu penyelesaian semuanya, sehingga belum bisa dipastikan apakah ini program yang sedang dipercepat atau baru berjalan pelan-pelan. Yang perlu dicermati adalah laporan progres PTK berikutnya soal berapa sekolah yang sudah selesai direvitalisasi dan wilayah mana saja yang kebagian, karena itu yang menentukan seberapa besar skala nyata program ini.",
   "imageV": "mxqg7yh7"
+ },
+ {
+  "slug": "bmas-teken-transaksi-afiliasi-jasa-ti-senilai-thb10-01-juta",
+  "category": "Aksi Korporasi",
+  "title": "BMAS Teken Transaksi Afiliasi [Jasa TI] Senilai THB10,01 Juta",
+  "deck": "BMAS teken transaksi afiliasi jasa konsultasi TI senilai THB10,01 juta dengan KSoft, KInfra, dan KBTGSec untuk periode 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T22:59:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BMAS_E025A_28241b5c-5b83-4187-9562-8256c9e3bad7-20261216225924.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMAS",
+  "tags": [
+   "BMAS",
+   "transaksi afiliasi",
+   "Kasikorn",
+   "teknologi informasi"
+  ],
+  "body": [
+   "PT Bank Kasikorn Indonesia Tbk (BMAS) menandatangani Letter of Intent (LOI)/Addendum pada 16 Desember 2026 dengan tiga entitas terafiliasi dalam grup Kasikorn Business-Technology Group: Kasikorn Soft Company Limited (KSoft), Kasikorn Infra Company Limited (KInfra), dan Kasikorn Technology Group Secretariat Company Limited (KBTGSec). Ketiganya akan menyediakan jasa konsultasi teknologi informasi untuk periode 1 Januari sampai 31 Desember 2027, dengan total nilai transaksi THB10.007.176.",
+   "Rinciannya, KSoft mendapat kontrak senilai THB1.105.464 untuk strategi dan roadmap TI, manajemen proyek TI, serta pengelolaan organisasi dan sumber daya TI. KInfra mendapat THB6.163.461 untuk manajemen server dan sistem, jaringan dan keamanan, serta penanganan insiden dan perubahan. KBTGSec mendapat THB2.738.251 untuk kebijakan dan standar keamanan siber, dashboard serta indikator kinerja keamanan, pengujian penetrasi dan pemindaian kerentanan, hingga pemantauan ancaman siber melalui Cyber Security Operations Center.",
+   "Perseroan menyatakan transaksi ini tidak mengandung benturan kepentingan sebagaimana diatur dalam POJK 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Tidak ada kantor jasa penilai publik atau penilai independen eksternal yang dilibatkan untuk menilai kewajaran transaksi ini, namun manajemen menyatakan pendapat kewajaran transaksi tetap wajar. Laporan keterbukaan ini ditandatangani Direktur Utama BMAS, Kasemsri Charoensiddhi, dan disampaikan ke Otoritas Jasa Keuangan."
+  ],
+  "fotoAdegan": "Bank IT technicians checking server racks in a data center, cables and blinking lights, cool blue lighting",
+  "takeaway": "Transaksi ini netral bagi BMAS karena sifatnya pembelian jasa konsultasi TI rutin dari sesama entitas grup Kasikorn, bukan aksi korporasi yang mengubah modal atau kepemilikan saham. Yang tersentuh di sini adalah beban operasional, yaitu pos biaya yang dikeluarkan bank untuk menjalankan usaha sehari-hari, karena kontrak setahun penuh ini menambah biaya TI BMAS sepanjang 2027 dan ikut memengaruhi besar kecilnya laba bersih ke depan. Nilainya sendiri, gabungan THB10,01 juta untuk tiga kontrak ke KSoft, KInfra, dan KBTGSec, tergolong pengeluaran rutin untuk ukuran sebuah bank sehingga tidak layak dibaca sebagai sinyal besar ke satu arah. Perseroan juga menyatakan tidak melibatkan penilai independen eksternal dalam menilai kewajaran harga transaksi ini, cukup pernyataan dari manajemen sendiri. Yang perlu dipantau adalah pelaksanaan kontrak sepanjang periode 1 Januari sampai 31 Desember 2027, serta laporan keuangan BMAS di tahun berjalan untuk melihat apakah beban jasa TI ini berdampak nyata pada laba perusahaan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Penandatanganan LOI/Addendum transaksi afiliasi jasa konsultasi TI"
+   },
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Mulai periode pelaksanaan jasa konsultasi TI KBTG Services 2027"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Berakhirnya periode kerja sama jasa konsultasi TI KBTG Services 2027"
+   }
+  ]
  },
  {
   "slug": "tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia",
@@ -1484,6 +1618,60 @@ var ARTICLES = [
   "imageV": "mxq017oo"
  },
  {
+  "slug": "transaksi-afiliasi-jaya-rp7-miliar-suntik-modal-ke-anak-usaha-abs",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi JAYA Rp7 Miliar: [Suntik Modal] ke Anak Usaha ABS",
+  "deck": "JAYA menyuntik modal kerja Rp7 miliar ke anak usahanya, PT Aman Bae Sentosa, pada 14 Desember 2026, transaksi afiliasi yang dikecualikan dari persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T14:40:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JAYA_E019_2b254a94-749a-4b17-8c43-3b9b4c2af290-20261216144041.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JAYA",
+  "tags": [
+   "JAYA",
+   "transaksi afiliasi",
+   "anak usaha",
+   "modal kerja"
+  ],
+  "body": [
+   "PT Armada Berjaya Trans Tbk (JAYA) melaporkan transaksi afiliasi berupa penambahan setoran modal kepada anak usahanya, PT Aman Bae Sentosa (ABS), senilai Rp7 miliar. Transaksi ini tercatat pada 14 Desember 2026 dan dilakukan untuk memenuhi kebutuhan modal kerja ABS. JAYA menyebut langkah ini diharapkan membuat ABS bisa memaksimalkan kinerja usahanya sehingga pada akhirnya memberi nilai tambah bagi JAYA selaku pemegang saham ABS.",
+   "ABS merupakan anak usaha yang 99,99 persen sahamnya dimiliki langsung oleh JAYA, sehingga transaksi ini masuk kategori transaksi afiliasi yang dikecualikan dari kewajiban penilaian independen maupun persetujuan pemegang saham, sesuai Pasal 6 ayat (1) huruf b Peraturan OJK Nomor 42/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan. Pihak yang terlibat hanya dua, yaitu JAYA sebagai pemberi tambahan modal dan ABS sebagai penerima. Perseroan menyatakan transaksi ini tidak mengandung benturan kepentingan dan tidak berdampak negatif terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha JAYA."
+  ],
+  "fotoAdegan": "Rows of cargo trucks parked at a logistics depot yard at dawn, drivers checking tires and cargo straps",
+  "takeaway": "Laporan ini condong netral karena dana yang dipindahkan cuma berpindah dari kantong JAYA ke kantong anak usahanya sendiri, yang sahamnya hampir seluruhnya, 99,99 persen, sudah dimiliki JAYA, sehingga tidak ada pihak luar yang diuntungkan atau dirugikan dan tidak ada perubahan hak suara maupun jumlah saham beredar. Pos kinerja yang tersentuh di sini arus kas, yaitu catatan uang tunai yang keluar masuk perusahaan: kas JAYA berkurang Rp7 miliar karena dipakai menyuntik modal kerja ABS, tapi karena laporan keuangan ABS digabung ke JAYA, kekayaan bersih gabungan keduanya tidak berubah, hanya pindah pos dari kas menjadi penyertaan modal. Pelaku pasar biasanya memperhatikan pos arus kas semacam ini untuk menilai seberapa besar induk perusahaan harus terus menopang anak usahanya dengan uang tunai. Dokumen ini tidak menyebut agenda RUPS atau tenggat lanjutan karena transaksinya memang dikecualikan dari persetujuan pemegang saham, sehingga yang perlu dipantau berikutnya adalah laporan keuangan JAYA dan ABS periode mendatang untuk melihat apakah suntikan modal kerja ini benar membantu operasional usaha angkutan barang ABS.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Transaksi Afiliasi dengan PT Aman Bae Sentosa"
+ },
+ {
+  "slug": "pada-jawab-uma-bei-saham-turun-21-98-ke-rp71",
+  "category": "Aksi Korporasi",
+  "title": "PADA Jawab [UMA] BEI: Saham Turun 21,98% ke Rp71",
+  "deck": "PT Personel Alih Daya Tbk menanggapi permintaan penjelasan BEI atas anjloknya harga saham 21,98 persen ke Rp71 dalam sepekan, menyatakan tidak ada informasi material yang disembunyikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T14:37:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PADA_E023A_c48100ef-903f-4ae3-86cc-c38ac0799d2d-20261216143708.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PADA",
+  "tags": [
+   "PADA",
+   "UMA",
+   "volatilitas saham",
+   "INET"
+  ],
+  "body": [
+   "PT Personel Alih Daya Tbk (PADA) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan Nomor S-15484/BEI.PP1/12-2026 tertanggal 15 Desember 2026 terkait volatilitas transaksi sahamnya. Dalam suratnya, perseroan mengonfirmasi bahwa harga saham PADA turun kumulatif Rp20 atau 21,98 persen dalam periode 7 hingga 14 Desember 2026, dari posisi penutupan Rp91 pada 4 Desember 2026 menjadi Rp71. Penurunan harga itu dibarengi kenaikan aktivitas perdagangan, dengan rata-rata volume naik menjadi 7.851.517 saham per hari dengan frekuensi 673 kali transaksi, dibandingkan 6.964.800 saham dengan frekuensi 532 kali pada sesi 4 Desember 2026.",
+   "Direktur Utama PADA, Cahyanul Uswah, menegaskan perseroan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik sebagaimana diatur POJK Nomor 31/POJK.04/2015, maupun aktivitas pemegang saham tertentu sesuai POJK Nomor 11/POJK.04/2017 jo POJK Nomor 4 Tahun 2024 tentang laporan kepemilikan dan penjaminan saham. Perseroan juga menyatakan belum memiliki rencana aksi korporasi dalam tiga bulan ke depan yang bisa memengaruhi status pencatatan sahamnya di bursa.",
+   "Soal rencana pemegang saham, Corporate Secretary PADA mengaku telah berkoordinasi dengan pemegang saham utama sekaligus pengendali, PT Sinergi Inti Andalan Prima Tbk (INET). Menurut konfirmasi yang diterima, INET menyatakan akan tetap mempertahankan kepemilikan dan pengendaliannya di PADA, serta mendukung keberlangsungan usaha dan rencana bisnis perseroan yang sudah ditetapkan."
+  ],
+  "fotoAdegan": "Uniformed contract workers gathering for a morning shift briefing at a logistics warehouse entrance, soft early light",
+  "takeaway": "Laporan ini netral bagi fundamental PADA karena isinya sebatas klarifikasi, bukan pengungkapan fakta baru: perseroan menegaskan tidak ada informasi material yang disembunyikan dan pemegang saham pengendali INET memastikan tetap mempertahankan kendalinya, jadi tidak ada sinyal perubahan struktur kepemilikan. Yang tersentuh di sini bukan pos kinerja keuangan seperti ekuitas atau laba per saham, melainkan harga pasar sahamnya sendiri yang sempat anjlok 21,98 persen dalam sepekan disertai lonjakan volume transaksi, sehingga investor perlu tahu bahwa penurunan itu terjadi tanpa pemicu fundamental yang diumumkan perseroan. Yang perlu dipantau berikutnya adalah apakah BEI akan meminta klarifikasi lanjutan atau menetapkan status pemantauan khusus jika volatilitas harga PADA berlanjut, mengingat kombinasi penurunan tajam dan lonjakan volume biasanya memicu pengawasan tambahan dari bursa.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -1538,6 +1726,34 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang disampaikan di sini bukan kebijakan baru, melainkan mandat lama BRI sebagai bank pemerintah pertama RI yang sejak 1946 diarahkan membiayai koperasi, petani, nelayan, dan industri kecil, dengan jaringan Unit Desa yang pada 1970 sudah mencapai 537 unit melayani 537.000 hektare lahan pertanian. Pihak yang merasakan dampaknya langsung adalah petani penerima Kredit Bimas kala itu, yang dibantu biaya bibit, pupuk, dan hidup sehari-hari selama musim tanam hingga Indonesia mencapai swasembada beras pada 1984. Karena isinya berupa catatan sejarah untuk memperingati hari jadi BRI, berita ini belum bisa dibaca sebagai sinyal arah kebijakan perbankan atau pemberdayaan UMKM saat ini. Yang masih kurang untuk menilai relevansinya dengan kondisi sekarang adalah data terbaru penyaluran Kredit Usaha Rakyat atau program pemberdayaan ekonomi rakyat BRI tahun ini, yang biasanya ikut dirilis dalam laporan ulang tahun perusahaan.",
   "imageV": "mxptmkbx"
+ },
+ {
+  "slug": "bafi-komisaris-naotaka-takeshita-mundur-keputusan-via-rups-sirkuler",
+  "category": "Aksi Korporasi",
+  "title": "BAFI: Komisaris Naotaka Takeshita Mundur [Keputusan] via RUPS Sirkuler",
+  "deck": "Komisaris BAFI Naotaka Takeshita mengajukan pengunduran diri efektif 14 Desember 2026, keputusan akhir menunggu persetujuan RUPS lewat skema sirkuler.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T14:17:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BAFI_E019_8d3d9937-677e-4c23-8190-b68438ec8b92-20261216141706.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BAFI",
+  "tags": [
+   "BAFI",
+   "Komisaris",
+   "Pengunduran Diri",
+   "Bussan Auto Finance"
+  ],
+  "body": [
+   "PT Bussan Auto Finance (BAFI) mengumumkan bahwa pada 14 Desember 2026 perseroan menerima surat pengunduran diri Naotaka Takeshita dari jabatannya sebagai Komisaris. Keterbukaan informasi ini disampaikan ke Otoritas Jasa Keuangan pada 15 Desember 2026 melalui surat bernomor BAF/808/CP/XII/2026 yang ditandatangani oleh Sigit Sembodo selaku Wakil Presiden Direktur BAFI.",
+   "Perusahaan menjelaskan bahwa persetujuan atas pengunduran diri Takeshita tidak akan diputuskan lewat rapat pemegang saham fisik, melainkan melalui Keputusan Sirkuler Pemegang Saham sebagai pengganti Rapat Umum Pemegang Saham Luar Biasa, sesuai Pasal 14 Anggaran Dasar Perseroan. Dalam kolom dampak kejadian terhadap operasional, hukum, dan kondisi keuangan, BAFI tidak mencantumkan keterangan apa pun.",
+   "Surat ini juga ditembuskan ke PT Bursa Efek Indonesia, PT Kustodian Sentral Efek Indonesia, PT Bank Mandiri Tbk selaku wali amanat, serta dua lembaga pemeringkat, Fitch Ratings Indonesia dan Pemeringkat Efek Indonesia (Pefindo). Tembusan ke wali amanat dan lembaga pemeringkat ini menunjukkan BAFI memiliki instrumen utang yang diterbitkan ke publik dan terus dipantau oleh pihak-pihak tersebut."
+  ],
+  "fotoAdegan": "Empty leather chairs around a polished boardroom table in a quiet corporate office, soft morning light through windows",
+  "takeaway": "Laporan ini netral bagi BAFI karena hanya mencatat pengunduran diri satu komisaris tanpa indikasi dampak terhadap operasional atau keuangan, dan kolom dampak dalam laporan resmi memang dibiarkan kosong oleh manajemen. Yang bergeser di sini adalah komposisi pengawas perusahaan, bukan pos keuangan seperti ekuitas atau laba per saham, tapi kualitas pengawasan tetap relevan karena BAFI punya obligasi yang dipantau wali amanat Bank Mandiri dan lembaga pemeringkat Fitch Ratings serta Pefindo. Yang perlu ditunggu adalah hasil Keputusan Sirkuler Pemegang Saham pengganti RUPSLB yang akan menyetujui pengunduran diri ini sekaligus menentukan siapa pengganti Takeshita sebagai komisaris, meski dokumen belum menyebut tanggal pastinya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
  },
  {
   "slug": "argo-jawab-permintaan-bei-tidak-ada-info-material-baru",
@@ -1712,6 +1928,33 @@ var ARTICLES = [
     "acara": "Target rampung penggunaan dana modal kerja induk dan capex anak usaha"
    }
   ]
+ },
+ {
+  "slug": "volatilitas-saham-jarr-15-desember-bantah-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham JARR 15 Desember: [Bantah] Ada Info Material",
+  "deck": "JARR menjawab permintaan penjelasan Bursa soal lonjakan transaksi sahamnya, menegaskan tidak ada informasi material yang belum diungkap ke publik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T11:57:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JARR_E023A_85dda252-c904-4968-8d74-50ca566ed33d-20261216115800.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JARR",
+  "tags": [
+   "JARR",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi",
+   "Jhonlin Agro Raya"
+  ],
+  "body": [
+   "PT Jhonlin Agro Raya Tbk (JARR) merespons surat Bursa Efek Indonesia Nomor S-15454/BEI.PP2/12-2026 tanggal 14 Desember 2026 perihal permintaan penjelasan atas volatilitas transaksi efek sahamnya. Lewat surat balasan bernomor 107/EXT-CORSEC/JARR/XII/2026 tertanggal 15 Desember 2026, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai sahamnya atau keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E poin III.2.1 dan IV.2.1.",
+   "Perseroan juga memastikan tidak ada informasi, fakta, atau kejadian penting lain yang material dan dapat memengaruhi harga saham maupun kelangsungan usahanya, yang belum diungkapkan ke publik. Terkait kemungkinan adanya aktivitas jual beli signifikan dari pemegang saham tertentu sebagaimana diatur POJK Nomor 11/2017 tentang laporan kepemilikan saham, JARR menyatakan tidak mengetahui adanya aktivitas semacam itu. Perseroan menegaskan tidak memiliki rencana aksi korporasi dalam waktu dekat, setidaknya dalam tiga bulan ke depan, yang berdampak pada status pencatatan sahamnya di bursa.",
+   "Soal rencana pemegang saham utama, Corporate Secretary JARR disebut telah meminta konfirmasi langsung kepadanya. Berdasarkan jawaban yang diterima sampai tanggal surat ini, pemegang saham utama perseroan menyatakan tidak memiliki rencana atau maksud apa pun terkait kepemilikan sahamnya di JARR. Surat ditandatangani oleh Temmy Iskandar mewakili manajemen JARR, dan ditujukan kepada Kepala Divisi Penilaian Perusahaan 2 Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Industrial biodiesel storage tanks and pipelines at a processing plant in South Kalimantan, workers in safety vests, late afternoon light",
+  "takeaway": "Tanggapan ini netral bagi JARR karena isinya rangkaian bantahan standar yang tidak membawa informasi baru, baik yang menguntungkan maupun merugikan bagi perusahaan. Tidak ada pos kinerja keuangan seperti ekuitas, arus kas, atau laba per saham yang tersentuh dalam dokumen ini; yang justru menonjol adalah tidak adanya penjelasan atas penyebab lonjakan harga sahamnya, yang berarti pergerakan itu kemungkinan lebih didorong spekulasi pasar daripada perubahan kinerja usaha. Yang perlu dipantau berikutnya adalah apakah Bursa Efek Indonesia akan mengenakan notasi khusus atau langkah pengawasan lanjutan jika volatilitas sahamnya berlanjut, serta apakah muncul laporan kepemilikan saham baru menyusul konfirmasi pemegang saham utama ini. Dokumen tidak mencantumkan tenggat waktu spesifik untuk langkah lanjutan tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "wgsh-teken-term-sheet-investasi-15-juta-dari-timur-tengah",
@@ -18278,8 +18521,8 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "MKNT [Revisi Ketiga] LK September 2026: Ekuitas Minus Rp6,44 Miliar",
-  "deck": "MKNT revisi ketiga LK Kuartal III 2026: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak jadi 1,03 triliun lembar.",
+  "title": "MKNT Revisi Keempat LK September 2026: Ekuitas Positif Rp11,59 Miliar",
+  "deck": "MKNT revisi keempat LK Kuartal III 2026: ekuitas per 30 September 2026 kembali positif Rp11,59 miliar, usai sempat tercatat minus Rp6,44 miliar pada revisi ketiga.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:21:58",
@@ -18288,18 +18531,18 @@ var ARTICLES = [
   "emiten": "MKNT",
   "tags": [
    "MKNT",
-   "laporan keuangan",
-   "dilusi saham",
-   "konversi utang"
+   "Laporan Keuangan",
+   "Revisi LK",
+   "Bursa Efek Indonesia"
   ],
   "body": [
-   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi ketiga atas laporan keuangan konsolidasian interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, menyusul surat Bursa Efek Indonesia No. S-15079 tanggal 7 Desember 2026 dan tanggapan perusahaan tanggal 9 Desember 2026. Revisi ini mengoreksi penjabaran utang usaha anak usaha PT Citra Baru Steel kepada pemasok luar negeri dalam dolar Amerika Serikat dan yuan Tiongkok, yang semula dicatat dengan kurs pada tanggal transaksi, kini memakai kurs penutup per 30 September 2026 yaitu Rp17.998 per dolar AS dan Rp2.684 per yuan. Akibatnya, ekuitas konsolidasian per 30 September 2026 berbalik menjadi defisit Rp6,44 miliar, bukan surplus Rp11,99 miliar seperti yang sempat dilaporkan dalam koreksi kedua pada 4 Desember 2026.",
-   "Perusahaan menegaskan defisit itu bersifat sementara. Setelah penambahan modal tanpa hak memesan efek terlebih dahulu, semacam penerbitan saham baru tanpa menawarkannya lebih dulu ke pemegang saham lama, efektif berlaku pada 9 Oktober 2026, ekuitas MKNT kembali positif menjadi Rp1,02 triliun. Tambahan modal itu senilai Rp1.024.490.000.000, terdiri dari konversi dua pinjaman menjadi saham baru seri B senilai Rp822,93 miliar dan setoran tunai Rp201,56 miliar, semuanya pada harga pelaksanaan Rp1 per saham. Pinjaman dari PT Headwell Bintang Energi Hijau senilai Rp668 miliar dikonversi menjadi 668 miliar saham baru, dan pinjaman dari PT Mantra Capital Persadan senilai Rp154,93 miliar dikonversi menjadi 154,93 miliar saham baru, sesuai pernyataan penegasan pelunasan pinjaman tertanggal 29 September 2026. Dengan tambahan itu, jumlah saham beredar MKNT melonjak dari 5,5 miliar menjadi sekitar 1,03 triliun lembar.",
-   "Koreksi ini merupakan rangkaian dari permintaan penjelasan lanjutan yang sama dengan yang mendasari revisi laporan keuangan auditan Juni 2026 yang diumumkan 12 Desember 2026, yaitu surat BEI No. S-14441 tanggal 23 November 2026 soal kunjungan lapangan dan surat lanjutan No. S-15079 tanggal 7 Desember 2026. Dua pinjaman dari Headwell Bintang Energi Hijau dan Mantra Capital Persadan itu sebelumnya dijamin dengan gadai saham dua entitas anak MKNT, PT Citra Baru Steel dan PT Radja Udang Malingping, sebagaimana diungkap dalam revisi Juni 2026. Dengan pelunasan lewat konversi saham yang ditegaskan pada 29 September 2026, status gadai saham itu seharusnya ikut selesai, meski dokumen ini tidak merinci ulang pencabutan gadainya.",
-   "Secara operasional, penjualan bersih sembilan bulan MKNT tercatat Rp312,70 miliar, jauh melonjak dari Rp3,69 miliar pada periode yang sama tahun lalu, terutama berkat konsolidasi dua entitas anak, Citra Baru Steel dan Radja Udang Malingping. Perusahaan membukukan laba periode berjalan Rp3,07 miliar dengan laba per saham Rp0,16, berbeda dari gambaran rugi pada laporan-laporan sebelumnya. Total aset tercatat Rp1,47 triliun dan total liabilitas Rp1,476 triliun per 30 September 2026, sebelum dampak penambahan modal yang baru efektif awal Oktober."
+   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi keempat atas laporan keuangan konsolidasian interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, menyusul surat Bursa Efek Indonesia No. S-15454/BEI.PP1/12-2026 tanggal 15 Desember 2026 dan tanggapan perusahaan tanggal 16 Desember 2026. Dalam versi terbaru ini, ekuitas konsolidasian per 30 September 2026 kembali tercatat positif Rp11,59 miliar, berbalik dari defisit Rp6,44 miliar yang sempat dilaporkan dalam koreksi ketiga pada 13 Desember 2026.",
+   "Laba periode berjalan untuk sembilan bulan juga direvisi naik signifikan menjadi Rp21,10 miliar, jauh dari Rp3,07 miliar yang tercatat pada koreksi sebelumnya, dengan laba per saham Rp3,84. Jumlah saham beredar per 30 September 2026 dalam laporan ini tetap tercatat 5,5 miliar lembar, sama seperti akhir 2025. Ini berarti lonjakan saham beredar menjadi sekitar 1,03 triliun lembar yang disebut dalam koreksi ketiga adalah peristiwa yang baru efektif pada 9 Oktober 2026, setelah tanggal neraca 30 September, sehingga belum memengaruhi angka-angka dalam laporan kuartal III ini sendiri.",
+   "Rangkaian koreksi ini bermula dari kunjungan lapangan BEI dan surat permintaan penjelasan No. S-14441 tanggal 23 November 2026, yang berujung pada revisi laporan keuangan auditan Juni 2026 yang diumumkan 12 Desember 2026, koreksi kedua LK Kuartal III pada 4 Desember 2026, dan koreksi ketiga pada 13 Desember 2026 yang mengoreksi kurs penjabaran utang anak usaha PT Citra Baru Steel dalam dolar AS dan yuan Tiongkok. Pada periode yang sama, MKNT juga mencatatkan penambahan modal tanpa hak memesan efek terlebih dahulu senilai Rp1.024.490.000.000, terdiri dari konversi pinjaman PT Headwell Bintang Energi Hijau Rp668 miliar dan PT Mantra Capital Persadan Rp154,93 miliar menjadi saham baru, ditambah setoran tunai Rp201,56 miliar, yang efektif berlaku 9 Oktober 2026.",
+   "Secara neraca, total aset MKNT per 30 September 2026 tercatat Rp1,487 triliun dan total liabilitas Rp1,476 triliun, relatif tidak berubah dari koreksi ketiga. Penjualan bersih sembilan bulan tetap di angka Rp312,70 miliar, ditopang konsolidasi dua entitas anak, PT Citra Baru Steel dan PT Radja Udang Malingping. Laporan ini kembali disampaikan sebagai laporan tidak diaudit, menyusul surat tanggapan Perseroan kepada BEI dan OJK tertanggal 16 Desember 2026."
   ],
   "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
-  "takeaway": "Laporan koreksi ketiga ini kami nilai negatif bagi pemegang saham lama, karena cara yang dipakai untuk membalik ekuitas dari defisit menjadi positif adalah mencetak saham baru dalam jumlah yang jauh lebih besar daripada saham yang sudah beredar sebelumnya. Pos yang tersentuh adalah jumlah saham beredar, yang melonjak dari 5,5 miliar menjadi sekitar 1,03 triliun lembar lewat konversi dua pinjaman dan setoran tunai baru, sehingga laba perusahaan ke depan harus dibagi ke jauh lebih banyak lembar saham dan otomatis menekan laba per saham yang sudah ada. Ekuitas memang berubah dari defisit Rp6,44 miliar per 30 September menjadi positif Rp1,02 triliun setelah penambahan modal itu efektif 9 Oktober 2026, tapi kenaikan itu berasal dari konversi utang dan dana segar baru, bukan dari perbaikan laba usaha yang masih tipis di Rp3,07 miliar untuk sembilan bulan. Ini juga koreksi ketiga atas laporan kuartal III yang sama dalam waktu kurang dari dua bulan, sehingga pembaca sebaiknya menunggu laporan keuangan auditan penuh tahun 2026 sebelum menganggap angka mana pun final. Yang perlu dipantau selanjutnya adalah apakah Bursa masih memiliki pertanyaan lanjutan atas item nomor 7 sampai 18 yang disebut dalam revisi Juni 2026, serta apakah laporan audit tahunan nanti konsisten dengan struktur permodalan baru pasca penambahan modal ini.",
+  "takeaway": "Koreksi keempat ini kami nilai negatif bagi kredibilitas pelaporan MKNT, bukan karena angka ekuitas kali ini kembali positif, melainkan karena laporan kuartal yang sama sudah direvisi empat kali dalam waktu kurang dari sebulan dengan angka yang melompat-lompat tajam, dari defisit ke surplus lalu ke defisit dan surplus lagi. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi ukuran bantalan bagi pemegang saham, serta laba per saham, yang melonjak dari Rp0,16 menjadi Rp3,84 hanya karena perhitungan ulang, bukan karena bisnis MKNT tiba-tiba tumbuh berkali lipat. Investor juga perlu mencatat bahwa jumlah saham beredar di laporan kuartal III ini masih 5,5 miliar lembar, sehingga dampak dilusi besar ke sekitar 1,03 triliun lembar baru akan terlihat pada laporan kuartal berikutnya, bukan pada angka yang sedang dibahas sekarang. Yang perlu dipantau selanjutnya adalah apakah BEI masih akan mengirim surat permintaan penjelasan lanjutan setelah tanggapan 16 Desember 2026 ini, karena ini sudah permintaan ketiga BEI soal laporan yang sama sejak 23 November 2026, serta apakah laporan keuangan auditan penuh tahun 2026 nanti akan konsisten dengan salah satu dari empat versi yang pernah diterbitkan.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
@@ -18315,9 +18558,15 @@ var ARTICLES = [
     "ringkas": "Koreksi ketiga LK Kuartal III MKNT: ekuitas sempat minus Rp6,44 miliar, lalu positif Rp1,02 triliun usai saham beredar melonjak ke 1,03 triliun lembar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-6bdf98da-c814-4296-8c8d-ae07479da3ef-1/FinancialStatement-2026-III-MKNT.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   },
+   {
+    "tanggal": "2026-12-16T22:38:55",
+    "ringkas": "Koreksi keempat LK Kuartal III 2026 MKNT: ekuitas per 30 September balik positif Rp11,59 miliar, usai sempat minus Rp6,44 miliar di revisi ketiga.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a558f0b2-2664-4e9a-973b-ffe39408202d-1/FinancialStatement-2026-III-MKNT.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-13T10:30:02",
+  "diperbarui": "2026-12-16T22:38:55",
   "jadwal": [
    {
     "tanggal": "2026-09-29",
@@ -18326,6 +18575,14 @@ var ARTICLES = [
    {
     "tanggal": "2026-10-09",
     "acara": "Penambahan modal tanpa HMETD efektif, saham beredar jadi 1,03 triliun lembar"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Surat BEI S-15454 minta penjelasan lanjutan atas LK Kuartal III 2026"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "MKNT sampaikan koreksi keempat LK Kuartal III 2026 ke BEI dan OJK"
    }
   ]
  },

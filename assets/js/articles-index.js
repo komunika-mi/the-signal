@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
+  "category": "Aksi Korporasi",
+  "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
+  "deck": "ARCI mencatatkan obligasi dan sukuk tahap I senilai Rp668,5 miliar di BEI mulai 17 Desember 2026, dengan rating idA+ dari Pefindo.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARCI",
+   "Obligasi Korporasi",
+   "Sukuk",
+   "Archi Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ARCI_B011_korporasi_85ad2c27-a420-4f72-92ce-2fc78ab77338-20261217005425.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-prtl-jatuh-tempo-17-desember-pelunasan-rp755-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi PRTL Jatuh Tempo 17 Desember: [Pelunasan] Rp755 Miliar",
+  "deck": "Obligasi Protelindo (PRTL) seri C senilai pokok Rp744 miliar jatuh tempo 17 Desember 2026, dan perusahaan menyatakan dana pelunasan Rp755,3 miliar sudah siap.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PRTL",
+   "obligasi",
+   "jatuh tempo",
+   "Protelindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PRTL_B012_f15714e5-6e8a-481a-a0b8-f51605d4e2d2-20261217005336.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut",
   "category": "BUMN",
   "title": "Pertamina [Sulap] Perpustakaan SD di Bali Jadi Ruang Baca Laut",
@@ -20,6 +52,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484097-sulap-perpustakaan-pertamina-trans-kontinental-dorong-literasi-di-sdn-4-manggis"
+ },
+ {
+  "slug": "bmas-teken-transaksi-afiliasi-jasa-ti-senilai-thb10-01-juta",
+  "category": "Aksi Korporasi",
+  "title": "BMAS Teken Transaksi Afiliasi [Jasa TI] Senilai THB10,01 Juta",
+  "deck": "BMAS teken transaksi afiliasi jasa konsultasi TI senilai THB10,01 juta dengan KSoft, KInfra, dan KBTGSec untuk periode 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMAS",
+   "transaksi afiliasi",
+   "Kasikorn",
+   "teknologi informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BMAS_E025A_28241b5c-5b83-4187-9562-8256c9e3bad7-20261216225924.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia",
@@ -773,6 +821,38 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484012-industropolis-batang-raup-komitmen-investasi-rp1145-triliun"
  },
  {
+  "slug": "transaksi-afiliasi-jaya-rp7-miliar-suntik-modal-ke-anak-usaha-abs",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi JAYA Rp7 Miliar: [Suntik Modal] ke Anak Usaha ABS",
+  "deck": "JAYA menyuntik modal kerja Rp7 miliar ke anak usahanya, PT Aman Bae Sentosa, pada 14 Desember 2026, transaksi afiliasi yang dikecualikan dari persetujuan RUPS.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JAYA",
+   "transaksi afiliasi",
+   "anak usaha",
+   "modal kerja"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JAYA_E019_2b254a94-749a-4b17-8c43-3b9b4c2af290-20261216144041.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pada-jawab-uma-bei-saham-turun-21-98-ke-rp71",
+  "category": "Aksi Korporasi",
+  "title": "PADA Jawab [UMA] BEI: Saham Turun 21,98% ke Rp71",
+  "deck": "PT Personel Alih Daya Tbk menanggapi permintaan penjelasan BEI atas anjloknya harga saham 21,98 persen ke Rp71 dalam sepekan, menyatakan tidak ada informasi material yang disembunyikan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PADA",
+   "UMA",
+   "volatilitas saham",
+   "INET"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PADA_E023A_c48100ef-903f-4ae3-86cc-c38ac0799d2d-20261216143708.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -804,6 +884,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483992-berawal-sebagai-bank-pemerintah-pertama-ri-bri-kini-jadi-penggerak-ekonomi-kera"
+ },
+ {
+  "slug": "bafi-komisaris-naotaka-takeshita-mundur-keputusan-via-rups-sirkuler",
+  "category": "Aksi Korporasi",
+  "title": "BAFI: Komisaris Naotaka Takeshita Mundur [Keputusan] via RUPS Sirkuler",
+  "deck": "Komisaris BAFI Naotaka Takeshita mengajukan pengunduran diri efektif 14 Desember 2026, keputusan akhir menunggu persetujuan RUPS lewat skema sirkuler.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAFI",
+   "Komisaris",
+   "Pengunduran Diri",
+   "Bussan Auto Finance"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BAFI_E019_8d3d9937-677e-4c23-8190-b68438ec8b92-20261216141706.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "argo-jawab-permintaan-bei-tidak-ada-info-material-baru",
@@ -883,6 +979,22 @@ var ARTICLES = [
    "laporan keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-20261216115945.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "volatilitas-saham-jarr-15-desember-bantah-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "Volatilitas Saham JARR 15 Desember: [Bantah] Ada Info Material",
+  "deck": "JARR menjawab permintaan penjelasan Bursa soal lonjakan transaksi sahamnya, menegaskan tidak ada informasi material yang belum diungkap ke publik.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JARR",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi",
+   "Jhonlin Agro Raya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JARR_E023A_85dda252-c904-4968-8d74-50ca566ed33d-20261216115800.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6410,120 +6522,6 @@ var ARTICLES = [
    "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150-20261209110827.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-towr-rp7-81-saham-waran-dr-disesuaikan-otomatis",
-  "category": "Aksi Korporasi",
-  "title": "Dividen TOWR Rp7,81/Saham, Waran DR [Disesuaikan] Otomatis",
-  "deck": "TOWR membagi dividen tunai Rp7,81 per saham untuk tahun buku 2025, memicu penyesuaian rasio dan harga pelaksanaan Waran Terstruktur DR yang diterbitkan RHB Sekuritas Indonesia.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "TOWR",
-   "Waran Terstruktur",
-   "Dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DR_E019_e3b53aec-0cbc-437a-84bb-a4e219a039e1-20261209110610.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "demi-swasembada-sgn-satukan-42-pabrik-gula-nasional",
-  "category": "BUMN",
-  "title": "Demi Swasembada, SGN Satukan [42] Pabrik Gula Nasional",
-  "deck": "PT Sinergi Gula Nusantara menyatukan pengelolaan 42 pabrik gula bekas PTPN, Rajawali, dan Candi Baru untuk mendukung target swasembada gula nasional sesuai Perpres 40/2023.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/demi-swasembada-sgn-satukan-42-pabrik-gula-nasional.jpg",
-  "imageV": "mxfrig8n",
-  "tags": [
-   "gula",
-   "swasembada pangan",
-   "BUMN",
-   "PTPN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482711-dukung-ekonomi-nasional-42-pabrik-gula-dikonsolidasikan"
- },
- {
-  "slug": "penjualan-eceran-november-diprakirakan-tumbuh-1-2-persen",
-  "category": "Makroekonomi",
-  "title": "Penjualan Eceran November [Diprakirakan] Tumbuh 1,2 Persen",
-  "deck": "Bank Indonesia memperkirakan penjualan eceran November 2026 tumbuh 1,2 persen secara tahunan, sementara ekspektasi harga pedagang untuk Januari 2027 melonjak.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/pedagang-bawang.jpg",
-  "tags": [
-   "penjualan eceran",
-   "Bank Indonesia",
-   "ekspektasi harga",
-   "IPR"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826826.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "mora-siapkan-dana-pelunasan-sukuk-rp267-28-miliar-jatuh-tempo-2027",
-  "category": "Aksi Korporasi",
-  "title": "MORA Siapkan Dana Pelunasan [Sukuk] Rp267,28 Miliar, Jatuh Tempo 2027",
-  "deck": "MORA memastikan dana Rp267,28 miliar untuk melunasi pokok Sukuk Ijarah Berkelanjutan II Tahap II Seri A sudah siap sebelum jatuh tempo 16 Januari 2027.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MORA",
-   "Sukuk",
-   "Obligasi",
-   "Pelunasan Utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E019_3d97c02f-a29c-4c51-a063-72c65788792c-20261209095512.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-turun-lagi-ke-rp2-510-000-gram",
-  "category": "Pasar Modal",
-  "title": "Harga Emas Antam [Turun] Lagi ke Rp2.510.000/Gram",
-  "deck": "Harga emas Antam hari ini turun Rp15.000 jadi Rp2.510.000 per gram, sementara harga buyback juga melemah ke Rp2.235.000 per gram.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-lagi-ke-rp2-510-000-gram.jpg",
-  "imageV": "mxfl1q9f",
-  "tags": [
-   "emas antam",
-   "harga emas antam",
-   "antam",
-   "harga emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482696-harga-emas-antam-hari-ini-9-desember-2026-turun-lagi-jadi-rp2510000-per-gram"
- },
- {
-  "slug": "pkpu-pura-ditolak-gugatan-clemont-finance-kandas",
-  "category": "Aksi Korporasi",
-  "title": "PKPU PURA Ditolak: Gugatan Clemont Finance [Kandas]",
-  "deck": "Pengadilan Niaga Surabaya menolak permohonan PKPU terhadap PURA yang diajukan PT Clemont Finance Indonesia, putusan dijatuhkan 7 Desember 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PURA",
-   "PKPU",
-   "hukum",
-   "Putra Rajawali Kencana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PURA_E019_0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-20261209093414.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bq-waran-unvrbqcz6a-disesuaikan-ikuti-dividen-unvr-rp60-saham",
-  "category": "Aksi Korporasi",
-  "title": "BQ: Waran UNVRBQCZ6A [Disesuaikan] Ikuti Dividen UNVR Rp60/Saham",
-  "deck": "Waran terstruktur UNVRBQCZ6A disesuaikan mengikuti dividen interim UNVR Rp60 per saham, bernilai total Rp2,28 triliun, dengan ex dividen 14 Desember 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BQ",
-   "UNVR",
-   "Dividen",
-   "Waran Terstruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BQ_E019_70f1a203-0d00-42fc-9130-a0b605b318d9-20261209092609.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -2,6 +2,36 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-16",
+  "tanggalLabel": "Rabu, 16 Desember 2026",
+  "judul": "Kepastian Tarif AS Berhadapan dengan Tekanan ESG Sawit",
+  "ringkas": "Amendemen perjanjian dagang RI-AS mengunci tarif ekspor Indonesia ke Amerika Serikat di 19 persen, tepat saat First Resources Limited, pengendali ANJT, kehilangan dua pembeli besar akibat tudingan deforestasi. Di bursa, dua emiten lain, DKFT dan ANJT, sama-sama menegaskan ke Bursa Efek Indonesia bahwa status dasar mereka tidak berubah.",
+  "benang": [
+   {
+    "judul": "Kepastian Tarif AS Berhadapan dengan Tekanan ESG Sawit",
+    "isi": "Indonesia dan Amerika Serikat menandatangani amendemen Perjanjian Perdagangan Resiprokal di sela G20 Miami, mengunci status hukum tarif ekspor Indonesia ke AS yang sejak Februari 2026 sudah turun dari 32 persen menjadi 19 persen, dengan eksportir sawit sebagai salah satu pihak yang paling terdampak. Pada saat bersamaan, First Resources Limited, pengendali ANJT, kehilangan dua pembeli besar, Nestlé dan Bunge, yang menyetop pembelian di tengah tudingan deforestasi dari Rainforest Action Network dan penyelidikan kebakaran lahan di Kalimantan Barat, sementara ANJT sendiri menyatakan belum ada dampak material dari hilangnya dua pembeli itu. Dua arah ini menempatkan sawit di posisi ganda, akses pasar AS menguat secara formal lewat tarif, sementara tekanan dari pembeli global soal keberlanjutan berjalan di jalur terpisah dan bisa menyasar kelompok usaha sawit lain. Data ekspor yang masih naik enam periode beruntun ke US$27,8 miliar pada Oktober 2026 belum menunjukkan dampak tekanan ESG itu, sehingga skenario yang lebih mungkin saat ini adalah isu tetap terkonsentrasi di First Resources Limited sendiri, bukan menjalar ke eksportir sawit lain. Pembedanya adalah apakah pembeli besar lain ikut menjauhi kelompok usaha yang disorot Rainforest Action Network, dan itu akan mulai terlihat dari data ekspor November 2026 yang biasanya dirilis BPS awal Januari 2027, atau dari pernyataan rantai pasok pembeli global lain."
+   },
+   {
+    "judul": "Klarifikasi Bursa: Dua Emiten Pastikan Status Tak Berubah",
+    "isi": "Dua emiten menjawab permintaan penjelasan Bursa Efek Indonesia pada hari yang sama. Central Omega Resources atau DKFT mengoreksi data kategori pemegang saham pengendali dan jumlah pemegang Single Investor Identification untuk laporan bulanan periode September sampai November 2026, tapi menegaskan jumlah saham publik yang beredar bebas tidak berubah sama sekali. ANJT menanggapi pertanyaan bursa soal setopnya pembelian Nestlé dan Bunge dari First Resources Limited, pengendalinya, dengan menyatakan belum ada dampak material terhadap operasional dan keuangan perusahaan. Kedua klarifikasi ini berisi koreksi administratif dan pernyataan menunggu, bukan perubahan posisi keuangan atau kepemilikan yang sesungguhnya, sehingga arah yang terlihat adalah status dasar kedua perusahaan tetap seperti semula di atas kertas sampai ada bukti sebaliknya. Yang akan menguatkan atau mematahkan klaim itu adalah laporan bulanan DKFT periode Desember 2026 yang menunjukkan apakah data yang dikoreksi konsisten ke depan, serta laporan penjualan First Resources Limited berikutnya yang menunjukkan apakah kehilangan Nestlé dan Bunge benar benar tidak mengubah angka penjualan ANJT."
+   }
+  ],
+  "penutup": "Yang paling menentukan arah besok adalah apakah ada pembeli global lain yang mengikuti langkah Nestlé dan Bunge menjauhi kelompok usaha sawit yang disorot soal deforestasi, karena itu menentukan apakah tekanan ESG tetap jadi kasus First Resources Limited sendirian atau menjalar ke eksportir sawit lain yang selama ini diuntungkan oleh tarif baru ke AS.",
+  "jumlahBahan": 9,
+  "bahanSlug": [
+   "semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor",
+   "jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri",
+   "ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami",
+   "harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram",
+   "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
+   "anjt-tanggapi-bursa-nestl-bunge-setop-beli-dari-frl-klarifikasi",
+   "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
+   "hgii-sse-gagal-lolos-lelang-plta-350-mw-lanjut-ke-ronde-2027",
+   "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi"
+  ],
+  "dibuat": "2026-12-16T07:08:17.513Z"
+ },
+ {
   "tanggal": "2026-12-15",
   "tanggalLabel": "Selasa, 15 Desember 2026",
   "judul": "Koperasi Diperkuat, Dolar Tekan Emas, KPPU Percepat Tiga Perkara",
@@ -2253,118 +2283,5 @@ var HARIAN_ARSIP = [
    "perumnas-btn-luncurkan-nabung-dp-untuk-rumah-pemuda"
   ],
   "dibuat": "2026-10-30T19:36:02.308Z"
- },
- {
-  "tanggal": "2026-10-28",
-  "tanggalLabel": "Rabu, 28 Oktober 2026",
-  "judul": "Laba Menebal, Arus Kas Menipis: Tekanan Utang Berlanjut",
-  "ringkas": "Laporan keuangan kuartal III yang membanjir hari ini menunjukkan laba yang tumbuh di banyak sektor, tetapi arus kas operasi dan utang jangka pendek ikut terseret naik. Di sektor energi, pemerintah mulai menata ulang siapa yang pegang kendali atas migas.",
-  "benang": [
-   {
-    "judul": "Laba Naik, Kas dan Utang Jangka Pendek Ikut Naik",
-    "isi": "Sejumlah emiten mencatat laba bersih tumbuh dua digit pada sembilan bulan 2026, tetapi arus kas dari kegiatan operasi justru menyusut atau berbalik negatif. KEJU membukukan laba naik 9,2 persen menjadi Rp161,54 miliar, namun arus kas operasinya turun tajam dari Rp224 miliar pada tahun lalu. AXIO mencatat laba naik 74 persen ke Rp61,08 miliar, tetapi arus kas operasinya berbalik negatif Rp97,82 miliar seiring piutang usaha melonjak 126 persen. Pola serupa muncul dari sisi utang, utang bank jangka pendek VICI melonjak dari Rp3 miliar menjadi Rp100 miliar, sementara utang jangka pendek MTDL naik 230 persen untuk membiayai lonjakan persediaan. Arahnya sudah terlihat jelas, pertumbuhan laba kuartal ini di banyak emiten ditopang pembiayaan jangka pendek dan penumpukan piutang atau persediaan, bukan uang tunai yang benar-benar masuk dari bisnis inti. Yang akan menguatkan atau mematahkan pola ini adalah laporan arus kas operasi kuartal IV 2026 awal tahun depan, apakah piutang dan persediaan mulai mengecil atau terus menumpuk."
-   },
-   {
-    "judul": "Kendali Migas Pindah dari Pertamina ke Lembaga Baru",
-    "isi": "Dua langkah pemerintah hari ini sama-sama menggeser kendali atas sektor migas, menjauh dari Pertamina sebagai pemain tunggal. Pengadaan impor migas untuk kebutuhan publik dialihkan dari Pertamina ke Lemigas tanpa memakai dana APBN, meski implementasinya masih menunggu konsolidasi antara kedua lembaga. Di sisi hulu, draf RUU Migas yang pembahasannya sudah mencapai 90 persen mengusulkan Badan Usaha Khusus sebagai pintu tunggal izin eksplorasi, menggantikan proses yang sebelumnya tersebar di beberapa kementerian. Arahnya sudah cukup jelas, pemerintah bergerak menata ulang kelembagaan migas menjadi lebih terpusat dan terspesialisasi, bukan lagi bertumpu pada satu entitas. Yang akan menentukan seberapa cepat perubahan ini terasa adalah proses konsolidasi Lemigas-Pertamina serta kapan RUU Migas disahkan di DPR."
-   },
-   {
-    "judul": "Emiten Kecil Beres-beres Tata Kelola yang Molor",
-    "isi": "Beberapa emiten kecil tampak sedang menuntaskan agenda tata kelola yang sempat tertunda bertahun-tahun. BOSS mengundurkan RUPS ke 4 November 2026, dengan agenda ratifikasi keterlambatan rapat untuk tiga tahun buku sekaligus. CBMF memanggil RUPST pada 4 Desember 2026, salah satunya meminta restu pemegang saham atas keterlambatan laporan tahunan 2025. POOL menargetkan audit laporan keuangan tiga tahun yang tertunda rampung Desember, dan ASHA menjadwalkan RUPSLB 19 November untuk meratifikasi keterlambatan pengangkatan direksi dan komisaris. Buktinya belum cukup untuk memastikan apakah ini tanda bursa berhasil mendorong emiten bermasalah membenahi administrasi, atau sekadar backlog yang terus menumpuk, skenario pertama lebih mungkin karena masing-masing sudah memegang tenggat konkret, sementara skenario kedua baru benar jika tenggat itu kembali digeser seperti yang sudah terjadi pada BOSS. Ini akan ketahuan saat RUPST CBMF terlaksana pada 4 Desember 2026 dan audit POOL yang ditargetkan rampung Desember 2026."
-   }
-  ],
-  "penutup": "Yang paling menentukan besok adalah apakah laporan arus kas kuartal berikutnya memperlihatkan piutang dan persediaan mulai mengecil, dan apakah proses konsolidasi Lemigas-Pertamina mulai menunjukkan bentuk konkret.",
-  "jumlahBahan": 88,
-  "bahanSlug": [
-   "towr-perpanjang-fasilitas-kredit-rp2-triliun-ke-2027",
-   "ibst-perpanjang-fasilitas-kredit-rp2-triliun-ke-2027",
-   "pertamina-foundation-berdayakan-wirausaha-muda-lewat-pfmuda",
-   "hajj-konversi-piutang-rp49-9-miliar-jadi-modal-anak-usaha-di-saudi",
-   "supr-perpanjang-kredit-rp2-triliun-ke-oktober-2027",
-   "ri-malaysia-rancang-visa-proyek-untuk-pekerja-perbatasan",
-   "trja-laba-naik-92-meski-pendapatan-turun-15-8",
-   "coin-berbalik-rugi-rp40-8-miliar-pada-semester-i-2026",
-   "dssa-beli-tanah-rp3-1-triliun-dari-afiliasi-untuk-pusat-data",
-   "pgeo-bukukan-laba-bersih-us-126-62-juta-sembilan-bulan-2026",
-   "astra-umumkan-pemenang-satu-indonesia-awards-2026",
-   "soho-cetak-laba-bersih-naik-27-jadi-rp558-75-miliar-di-9m26",
-   "mmix-jawab-permintaan-bei-klaim-tak-ada-informasi-material",
-   "keju-laba-naik-9-tapi-arus-kas-operasi-turun-tajam",
-   "vici-laba-turun-26-utang-bank-jangka-pendek-meroket",
-   "airasia-indonesia-cmpp-catat-rugi-rp1-74-triliun-di-kuartal-iii",
-   "mcor-laba-kuartal-iii-turun-5-8-jadi-rp217-44-miliar",
-   "pnbs-laba-9-bulan-naik-69-8-rasio-modal-turun-ke-16-6",
-   "bmri-divestasi-lepas-20-saham-inhealth-rp570-m",
-   "msin-jelaskan-ke-bei-piutang-naik-rencana-saham-baru-di-hkex",
-   "cbmf-gelar-rupst-4-desember-akui-telat-laporan-tahunan",
-   "cbmf-ubah-jadwal-rupst-catat-dps-27-oktober-2026",
-   "boss-tunda-rups-tahunan-dan-luar-biasa-ke-4-november",
-   "impor-migas-kini-lewat-lemigas-bahlil-pastikan-tanpa-apbn",
-   "ruu-migas-rancang-izin-hulu-satu-pintu-lewat-buk",
-   "hrme-rugi-bersih-sembilan-bulan-melebar-jadi-rp15-8-miliar",
-   "pdpp-laba-bersih-naik-127-ke-rp59-9-miliar-laba",
-   "bbni-siapkan-buyback-baru-rp547-miliar-saat-pasar-bergejolak",
-   "pool-siapkan-jual-30-saham-pola-target-audit-rampung-desember",
-   "brms-tarik-pinjaman-sindikasi-us-128-juta-laba-turun-37",
-   "vrna-berbalik-laba-rp2-49-miliar-di-sembilan-bulan-2026",
-   "bltz-laba-ambruk-97-persen-di-kuartal-iii-2026",
-   "axio-catat-laba-9-bulan-naik-74-eps-jadi-rp10-45",
-   "mina-balik-untung-rp1-28-miliar-utang-susut-77-persen-di-q3",
-   "supa-laba-melonjak-ke-rp299-9-miliar-kuartal-iii-2026",
-   "ipcm-laba-bersih-tergerus-meski-pendapatan-naik-5-33",
-   "mlia-rugi-rp162-8-miliar-di-kuartal-iii-2026-kas-susut-tajam",
-   "amar-laba-bersih-melonjak-30-ke-rp227-7-miliar-di-kuartal-iii",
-   "apli-cetak-laba-rp7-46-miliar-bagi-dividen-rp60-miliar",
-   "mglv-terbitkan-right-issue-rp2-54-triliun-dilusi-13-04",
-   "bexi-siapkan-rp112-miliar-lunasi-obligasi-jatuh-tempo",
-   "smbr-siapkan-audit-lk-kuartal-iii-isyarat-aksi-korporasi",
-   "pegadaian-raih-penghargaan-transformasi-digital-2026",
-   "dvla-laba-turun-13-arus-kas-operasi-anjlok-36",
-   "pidl-catatkan-obligasi-dan-sukuk-rp2-28-triliun-di-bei",
-   "tpia-hentikan-buyback-lama-siapkan-periode-baru",
-   "obligasi-tpia-senilai-rp266-95-miliar-jatuh-tempo",
-   "bgtg-rombak-direksi-dan-komisaris-tiga-wajah-baru",
-   "inpp-cetak-laba-rp170-6-miliar-berbalik-dari-rugi-tahun-lalu",
-   "fore-kebocoran-data-pribadi-5-7-juta-pengguna-aplikasi",
-   "zinc-ekuitas-susut-separuh-di-kuartal-iii-2026-rugi-melebar",
-   "inpp-komisaris-independen-tiffany-mediana-mundur",
-   "mtdl-raup-penjualan-rp22-1-t-mesin-tumbuh-dari-distribusi-bermargin-tipis",
-   "buah-catat-penjualan-naik-18-tapi-laba-turun-8-8-di-kuartal-iii",
-   "tmas-laba-bersih-melonjak-111-ke-rp859-5-miliar-di-q3",
-   "psgo-lunasi-utang-bank-mandiri-laba-9-bulan-naik-7-7",
-   "mtdl-laba-per-saham-turun-meski-pendapatan-naik-17-5",
-   "dmas-koreksi-jadwal-dividen-interim-rp29-per-saham",
-   "enrg-catat-laba-bersih-naik-30-persen-ke-us-72-8-juta-per-9m26",
-   "mpow-cetak-rugi-melonjak-jadi-rp11-6-miliar-kuartal-iii-2026",
-   "tapg-laba-bersih-melonjak-31-ke-rp3-64-triliun",
-   "myor-laba-bersih-9-bulan-naik-31-ke-rp2-47-triliun",
-   "cnko-bukukan-laba-rp165-m-ekuitas-tetap-negatif-rp899-m",
-   "roti-direktur-arief-alfanto-ajukan-pengunduran-diri",
-   "bptr-laba-bersih-melonjak-170-persen-di-kuartal-iii-2026",
-   "hatm-beli-kapal-rp457-miliar-transaksi-material-tanpa-rups",
-   "asha-gelar-rupslb-ratifikasi-keterlambatan-pengangkatan-direksi",
-   "bkpm-cabut-izin-tambang-emas-di-nabire-papua",
-   "11-dari-14-provinsi-sulampua-catat-inflasi-di-atas-target",
-   "zyrx-rugi-rp21-8-miliar-di-kuartal-iii-2026-penjualan-turun-20",
-   "jpfa-bagi-dividen-interim-rp90-per-saham-capai-rp1-05-triliun",
-   "midi-laba-alfamidi-tumbuh-19-ke-rp705-6-miliar-di-9-bulan",
-   "padi-berbalik-rugi-kuartal-iii-ekuitas-terdongkrak-rights-issue",
-   "eraa-rampungkan-mesop-tahap-2-25-79-juta-opsi-dieksekusi",
-   "spre-laba-bersih-turun-62-di-kuartal-iii-2026",
-   "koci-laba-9m-turun-41-uang-muka-penjualan-naik-162",
-   "cakk-pangkas-rugi-89-persen-di-kuartal-iii-tapi-utang-naik-tajam",
-   "menn-jadwalkan-public-expose-tahunan-pada-10-november",
-   "harga-emas-antam-naik-jadi-rp2-570-000-gram",
-   "truk-masih-rugi-rp3-59-miliar-ekuitas-menyusut",
-   "aslc-laba-turun-longsor-75-di-kuartal-iii-pendapatan-naik-35",
-   "mtel-mulai-periode-pelaksanaan-mesop-tahap-iii-rp582-per-saham",
-   "doid-jelaskan-selisih-pendapatan-konsolidasi-ke-bursa",
-   "ptmp-balik-untung-laba-rp13-2-miliar-di-sembilan-bulan-2026",
-   "soci-laba-naik-ke-us-32-3-juta-aset-tumbuh-20-6",
-   "ikbi-laba-turun-59-utang-bank-jangka-pendek-melonjak-52",
-   "laba-bersih-pbid-melonjak-131-ke-rp695-8-miliar-per-september",
-   "untr-koreksi-jadwal-dividen-interim-rp430-per-saham"
-  ],
-  "dibuat": "2026-10-28T19:57:31.126Z"
  }
 ];

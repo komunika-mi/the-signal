@@ -12,8 +12,30 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-15T18:41:11.076+07:00",
+ "diperbarui": "2026-12-16T14:12:06.283+07:00",
  "entri": [
+  {
+   "id": "2026-12-16-2",
+   "edisi": "2026-12-16",
+   "benang": "Klarifikasi Bursa: Dua Emiten Pastikan Status Tak Berubah",
+   "klaim": "Status dasar DKFT dan ANJT tetap seperti semula di atas kertas, karena klarifikasi keduanya ke bursa hanya berisi koreksi administratif dan pernyataan menunggu, bukan perubahan posisi keuangan atau kepemilikan yang sesungguhnya, sampai ada bukti sebaliknya.",
+   "penanda": "Laporan bulanan DKFT periode Desember 2026 yang menunjukkan konsistensi data yang dikoreksi, serta laporan penjualan First Resources Limited berikutnya yang menunjukkan dampak hilangnya Nestlé dan Bunge terhadap angka penjualan ANJT",
+   "tenggat": null,
+   "tenggatLabel": "laporan bulanan DKFT periode Desember 2026 serta laporan penjualan First Resources Limited berikutnya",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-16-1",
+   "edisi": "2026-12-16",
+   "benang": "Kepastian Tarif AS Berhadapan dengan Tekanan ESG Sawit",
+   "klaim": "Isu tudingan deforestasi dan ESG yang membuat Nestlé dan Bunge menyetop pembelian dari First Resources Limited kemungkinan besar akan tetap terkonsentrasi pada First Resources Limited sendiri dan tidak menjalar ke eksportir sawit Indonesia lainnya.",
+   "penanda": "Data ekspor November 2026 yang dirilis BPS, atau pernyataan rantai pasok dari pembeli global lain soal penjauhan dari kelompok usaha yang disorot Rainforest Action Network",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "data ekspor November 2026 yang biasanya dirilis BPS awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-15-3",
    "edisi": "2026-12-15",
@@ -2090,7 +2112,7 @@ var RAPOR = {
    "penanda": "Pengungkapan penggunaan dana masing-masing emiten setelah klaster RUPSLB akhir Oktober digelar",
    "tenggat": "2026-10-31",
    "tenggatLabel": "klaster RUPSLB akhir Oktober",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

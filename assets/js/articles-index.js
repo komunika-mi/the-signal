@@ -22,6 +22,22 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483936-bisakah-label-halal-jadi-strategi-brand-positioning-lppom-mui-lakukan-riset"
  },
  {
+  "slug": "anjt-tanggapi-bursa-nestl-bunge-setop-beli-dari-frl-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "ANJT Tanggapi Bursa: Nestlé-Bunge Setop Beli dari FRL [Klarifikasi]",
+  "deck": "ANJT menyatakan belum ada dampak material atas setopnya pembelian Nestlé dan Bunge dari First Resources Limited, pengendali Perseroan, di tengah tudingan deforestasi dan penyelidikan kebakaran lahan di Kalimantan Barat.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ANJT",
+   "First Resources Limited",
+   "deforestasi",
+   "EUDR"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ANJT_E023A_2f159edf-d1ef-4fd1-b49f-61ece0c07ec4-20261216084508.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
   "category": "Aksi Korporasi",
   "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
@@ -6498,22 +6514,6 @@ var ARTICLES = [
    "structured warrant"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ZP_E019_63974321-e2c2-4def-9c75-ae291cf9b020-20261208091955.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pamg-jawab-bursa-akui-sanksi-ojk-utang-afiliasi-lunas",
-  "category": "Aksi Korporasi",
-  "title": "PAMG Jawab Bursa: Akui Sanksi OJK, Utang Afiliasi [Lunas]",
-  "deck": "PAMG mengonfirmasi sanksi OJK atas pinjaman tanpa bunga dari pemegang saham pengendali dan menyatakan utang itu sudah dilunasi penuh.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PAMG",
-   "sanksi OJK",
-   "transaksi afiliasi",
-   "tata kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -29,6 +29,33 @@ var ARTICLES = [
   "imageV": "mxpiwmld"
  },
  {
+  "slug": "anjt-tanggapi-bursa-nestl-bunge-setop-beli-dari-frl-klarifikasi",
+  "category": "Aksi Korporasi",
+  "title": "ANJT Tanggapi Bursa: Nestlé-Bunge Setop Beli dari FRL [Klarifikasi]",
+  "deck": "ANJT menyatakan belum ada dampak material atas setopnya pembelian Nestlé dan Bunge dari First Resources Limited, pengendali Perseroan, di tengah tudingan deforestasi dan penyelidikan kebakaran lahan di Kalimantan Barat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T08:45:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ANJT_E023A_2f159edf-d1ef-4fd1-b49f-61ece0c07ec4-20261216084508.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ANJT",
+  "tags": [
+   "ANJT",
+   "First Resources Limited",
+   "deforestasi",
+   "EUDR"
+  ],
+  "body": [
+   "PT Austindo Nusantara Jaya Tbk (ANJT) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15372/BEI.PP1/12-2026 tertanggal 11 Desember 2026, menyusul pemberitaan 8 dan 9 Desember 2026 soal hubungan First Resources Limited (FRL), pemegang saham pengendali ANJT, dengan Nestlé dan Bunge, serta tudingan dari Rainforest Action Network (RAN). ANJT mengakui perseroan merupakan salah satu pemasok minyak sawit ke entitas anak FRL Group, namun menegaskan belum ada dampak material yang teridentifikasi terhadap kegiatan penjualannya akibat langkah Nestlé dan Bunge menghentikan pembelian dari FRL. Perseroan juga menyatakan tidak punya hubungan dagang langsung dengan Nestlé, Bunge, maupun pembeli global lain, dan tidak punya hubungan usaha atau afiliasi dengan KAS Group.",
+   "Soal isu lingkungan, ANJT mengonfirmasi adanya pengaduan terkait kebakaran hutan dan lahan di Kalimantan Barat yang melibatkan entitas anaknya, PT Kayung Agro Lestari, termasuk pengaduan lewat mekanisme Roundtable on Sustainable Palm Oil (RSPO). Badan Lingkungan Nasional Singapura (NEA) sudah mengirim pemberitahuan tertanggal 23 Oktober 2026 dan susulan pada 8 Desember 2026, namun keduanya ditujukan ke FRL, bukan langsung ke ANJT, dan ANJT menyebut hanya berkoordinasi menyediakan dokumen terkait. Sampai tanggal tanggapan ini, menurut Perseroan belum ada sanksi atau denda yang dijatuhkan kepada ANJT maupun anak usahanya, dan jumlah titik panas di Kalimantan Barat disebut sudah menurun signifikan sejak awal Oktober 2026, meski luas area terdampak masih menunggu verifikasi lapangan oleh otoritas berwenang, termasuk aparat Gakkum Kementerian Lingkungan Hidup.",
+   "Untuk mengantisipasi aturan anti-deforestasi Uni Eropa (EUDR), ANJT menyebut tengah memetakan data lokasi sumber pasokan, memperkuat sistem pelacakan asal bahan baku, meninjau legalitas lahan, dan menilai risiko deforestasi di rantai pasoknya sendiri. Perseroan menegaskan sampai saat tanggapan disampaikan tidak ada informasi atau fakta material lain yang belum diungkapkan ke publik."
+  ],
+  "fotoAdegan": "Workers harvesting palm fruit bunches at a plantation under a hazy, smoke-tinged sky in West Kalimantan, overcast afternoon",
+  "takeaway": "Laporan ini condong negatif bagi ANJT, karena pengendalinya, First Resources Limited, kehilangan dua pembeli besar yaitu Nestlé dan Bunge di tengah tudingan deforestasi dari Rainforest Action Network, sementara ANJT sendiri baru bisa mengklaim penjualannya belum terpengaruh tanpa kepastian ke depan. Yang tersentuh bukan pos keuangan baku seperti ekuitas atau laba per saham, melainkan akses pasar ekspor dan reputasi rantai pasok, dua hal yang menentukan apakah pembeli global lain ikut menjauh seperti Nestlé dan Bunge, terutama dengan makin ketatnya aturan EUDR (aturan Uni Eropa yang melarang impor komoditas dari lahan hasil penggundulan hutan) yang mewajibkan pembeli menelusuri asal bahan baku sawit. Yang perlu dipantau berikutnya adalah hasil verifikasi lapangan atas kebakaran hutan di Kalimantan Barat oleh otoritas berwenang serta tindak lanjut pemberitahuan dari badan lingkungan Singapura kepada FRL tertanggal 8 Desember 2026, karena keduanya bisa mengubah kesimpulan 'belum ada dampak material' yang disampaikan Perseroan hari ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)"
+ },
+ {
   "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
   "category": "Aksi Korporasi",
   "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
@@ -50662,8 +50689,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-ptpp-11-november-restrukturisasi-ditolak",
   "category": "Aksi Korporasi",
-  "title": "RUPO PTPP 29 Desember: [Panggilan] Rapat Lanjutan Soal Bunga Macet",
-  "deck": "PTPP memanggil RUPO dan RUPSu baru pada 29 Desember 2026 untuk tiga instrumen utang sekaligus, menyusul kelalaian pembayaran bunga dan bagi hasil yang terus berlanjut.",
+  "title": "RUPO PTPP 30 Desember: [Tiga] Surat Utang Baru Menyusul Gagal Bayar",
+  "deck": "PTPP memanggil RUPO dan RUPSu baru pada 30 Desember 2026 untuk tiga surat utang lain, menyusul rapat 29 Desember yang membahas kelalaian bunga pada tiga instrumen sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T09:20:50",
@@ -50673,17 +50700,17 @@ var ARTICLES = [
   "tags": [
    "PTPP",
    "RUPO",
-   "gagal bayar",
-   "obligasi"
+   "RUPSu",
+   "gagal bayar"
   ],
   "body": [
-   "PT PP (Persero) Tbk memanggil Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Mudharabah (RUPSu) baru yang akan digelar Selasa, 29 Desember 2026 di Park Hotel Jakarta. Rapat ini mencakup tiga instrumen utang sekaligus, yaitu Obligasi Berkelanjutan III PTPP Tahap I Tahun 2021 Seri B, Sukuk Mudharabah Berkelanjutan I PTPP Tahap I Tahun 2021 Seri B, dan Obligasi Berkelanjutan III PTPP Tahap II Tahun 2022 Seri B. Agenda ketiganya sama, yakni pembahasan dan pengambilan keputusan pemegang obligasi atau sukuk atas kelalaian PTPP memenuhi kewajiban pembayaran bunga obligasi dan bagi hasil sukuk.",
-   "Panggilan ini menyusul RUPO 11 November 2026 yang menolak keempat usulan restrukturisasi atas Obligasi Tahap I Seri B, setelah bunga ke-21 telat dibayar. Usulan waiver dan penundaan bunga sampai jatuh tempo 2027 ditolak 97,59 persen suara, usulan pembayaran 1 persen per tahun untuk bunga ke-22 sampai ke-24 ditolak tipis 50,03 persen, dan pemberian kuasa kepada wali amanat untuk mengubah perjanjian ditolak 50,90 persen. Usulan pembebasan wali amanat dari tuntutan sebenarnya disetujui 61,33 persen suara, tetapi tetap gagal karena syarat minimal 75 persen tidak terpenuhi.",
-   "RUPO lanjutan ini masih diselenggarakan oleh wali amanat PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb), sama seperti rapat sebelumnya. Yang baru, panggilan kali ini juga mencantumkan Obligasi Berkelanjutan III PTPP Tahap II Tahun 2022 Seri B, seri yang sebelumnya belum pernah disebut bermasalah dalam pemberitaan soal gagal bayar PTPP, berdampingan dengan RUPSu sukuk mudharabah yang sudah lebih dulu diketahui bernasib serupa.",
-   "Ketiga rapat dijadwalkan berurutan di hari yang sama: RUPO Obligasi Tahap I Seri B pukul 08.30-10.00 WIB, RUPSu Sukuk Mudharabah pukul 10.30-12.00 WIB, dan RUPO Obligasi Tahap II Seri B pukul 13.30-15.00 WIB. Untuk ketiganya, kuorum kehadiran minimal dua pertiga dari total obligasi atau sukuk yang belum dilunasi, dan keputusan sah jika disetujui minimal separuh suara yang hadir."
+   "PT PP (Persero) Tbk memanggil Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Mudharabah (RUPSu) baru yang akan digelar Rabu, 30 Desember 2026 di Park Hotel Jakarta. Rapat ini mencakup tiga surat utang yang berbeda dari rapat sehari sebelumnya, yaitu Sukuk Mudharabah Berkelanjutan I PTPP Tahap II Tahun 2022 Seri B, Obligasi Berkelanjutan III PTPP Tahap III Tahun 2023, dan Sukuk Mudharabah Berkelanjutan I PTPP Tahap III Tahun 2023. Agendanya sama seperti rapat-rapat sebelumnya, yakni pembahasan dan pengambilan keputusan pemegang obligasi atau sukuk atas kelalaian PTPP membayar bunga obligasi atau bagi hasil sukuk.",
+   "Ketiga rapat ini juga dijadwalkan berurutan di hari yang sama: RUPSu Sukuk Tahap II 2022 Seri B pukul 08.30-10.00 WIB, RUPO Obligasi Tahap III 2023 pukul 10.30-12.00 WIB, dan RUPSu Sukuk Tahap III 2023 pukul 13.30-15.00 WIB. Wali amanatnya tetap PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (bank bjb), dengan syarat yang sama seperti rapat-rapat PTPP sebelumnya, yaitu kuorum kehadiran minimal dua pertiga dari total surat utang yang belum dilunasi dan keputusan sah jika disetujui minimal separuh suara yang hadir.",
+   "Dengan tambahan ini, total ada enam instrumen utang PTPP yang kini menunggu keputusan pemegang obligasi atau sukuk soal kelalaian pembayaran. Tiga instrumen pertama, yaitu Obligasi Berkelanjutan III Tahap I 2021 Seri B, Sukuk Mudharabah Berkelanjutan I Tahap I 2021 Seri B, dan Obligasi Berkelanjutan III Tahap II 2022 Seri B, dijadwalkan rapat lebih dulu pada 29 Desember 2026 di tempat yang sama.",
+   "Untuk Obligasi Tahap I 2021 Seri B, RUPO sebelumnya pada 11 November 2026 sudah menolak keempat usulan restrukturisasi setelah bunga ke-21 telat dibayar. Usulan waiver dan penundaan bunga sampai jatuh tempo 2027 ditolak 97,59 persen suara, usulan pembayaran 1 persen per tahun untuk bunga ke-22 sampai ke-24 ditolak 50,03 persen, dan pemberian kuasa kepada wali amanat untuk mengubah perjanjian ditolak 50,90 persen suara."
   ],
   "fotoAdegan": "Construction workers on scaffolding at a tall building site in Jakarta, cranes against an overcast sky.",
-  "takeaway": "Panggilan RUPO dan RUPSu baru ini tetap bernuansa negatif bagi PTPP, karena perseroan kini meminta keputusan pemegang utang atas kelalaian pembayaran yang meluas ke tiga instrumen sekaligus, termasuk Obligasi Berkelanjutan III Tahap II Tahun 2022 Seri B yang sebelumnya belum pernah disebut bermasalah. Yang tersentuh tetap arus kas dan beban bunga perseroan, karena tanpa kesepakatan restrukturisasi, PTPP wajib membayar seluruh tunggakan bunga dan bagi hasil sesuai jadwal awal, sehingga tekanan terhadap kas berpotensi bertambah seiring bertambahnya jumlah surat utang yang berstatus gagal bayar. Yang perlu dipantau berikutnya adalah hasil tiga rapat pada 29 Desember 2026 di Park Hotel Jakarta, karena rapat ini sekaligus akan menentukan nasib obligasi Tahap I yang sudah menolak restrukturisasi, sukuk mudharabah Tahap I, dan obligasi Tahap II 2022 yang baru pertama kali masuk daftar bermasalah.",
+  "takeaway": "Rangkaian panggilan rapat utang PTPP ini tetap negatif, karena kini enam instrumen utang, bukan tiga, berstatus bermasalah dan menunggu keputusan pemegang obligasi atau sukuk. Yang tersentuh adalah arus kas dan beban bunga perseroan, sebab setiap instrumen yang gagal mencapai kesepakatan restrukturisasi berarti PTPP tetap wajib membayar bunga atau bagi hasil sesuai jadwal awal, sehingga kebutuhan dana tunai perseroan bertambah seiring bertambahnya jumlah surat utang yang dipanggil rapatnya. Yang perlu dipantau berikutnya adalah hasil dua rangkaian rapat berturut-turut di Park Hotel Jakarta, yaitu RUPO dan RUPSu untuk tiga instrumen pertama pada 29 Desember 2026 dan untuk tiga instrumen baru pada 30 Desember 2026, karena keduanya bersama-sama akan menentukan berapa besar total utang PTPP yang akhirnya direstrukturisasi atau tetap ditagih penuh.",
   "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Hasil RUPO PP (Persero) Tbk",
@@ -50699,9 +50726,15 @@ var ARTICLES = [
     "ringkas": "PTPP memanggil RUPO dan RUPSu baru 29 Desember 2026 untuk tiga surat utang, termasuk satu seri obligasi yang baru pertama kali disebut gagal bayar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_23709fc8-c612-48f8-baa1-90a1cb0bb139-20261215111950.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk"
+   },
+   {
+    "tanggal": "2026-12-16T10:46:44",
+    "ringkas": "PTPP memanggil RUPO dan RUPSu baru 30 Desember untuk tiga surat utang lain yang turut gagal bayar bunga dan bagi hasil.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PTPP_E019_cc094763-3fbb-4ffb-ae2f-355ef9f98836-20261216104646.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Panggilan Rapat Umum Pemegang Obligasi dan Sukuk Mudharabah Berkelanjutan PT PP (Persero) Tbk"
    }
   ],
-  "diperbarui": "2026-12-15T11:19:48",
+  "diperbarui": "2026-12-16T10:46:44",
   "jadwal": [
    {
     "tanggal": "2026-12-29",
@@ -50714,6 +50747,18 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-29",
     "acara": "RUPO Obligasi Tahap II 2022 Seri B bahas kelalaian bunga"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPSu Sukuk Mudharabah Tahap II 2022 Seri B bahas bagi hasil"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO Obligasi Tahap III 2023 bahas kelalaian bunga"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPSu Sukuk Mudharabah Tahap III 2023 bahas bagi hasil"
    }
   ]
  },

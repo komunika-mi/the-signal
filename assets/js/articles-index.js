@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
+  "category": "Energi",
+  "title": "Bahlil Dorong Percepatan [FID] Proyek Gas Masela Rp364 Triliun",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek gas Blok Masela senilai Rp364 triliun saat bertemu INPEX Masela di Tokyo, dengan tender konstruksi utama dijadwalkan April 2027.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun.jpg",
+  "imageV": "mxq5fxdo",
+  "tags": [
+   "Blok Masela",
+   "LNG",
+   "FID",
+   "ESDM"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
   "category": "Aksi Korporasi",
   "title": "BYAN Jawab Permintaan Bursa soal Volatilitas: [Tak Ada] Info Material",
@@ -67,6 +85,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ERAA_E019_b336998f-a7c2-45c1-a84a-e96ab12651f3-20261216185922.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol",
+  "category": "Energi",
+  "title": "Hilirisasi Batu Bara RI [Diperluas] ke Metanol-Etanol",
+  "deck": "Pemerintah memperluas hilirisasi batu bara dari sekadar pengganti elpiji ke metanol dan etanol, dengan proyek Indonesia-Tiongkok senilai US$1,8 miliar sebagai salah satu buktinya.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol.jpg",
+  "imageV": "mxq5fxrz",
+  "tags": [
+   "batu bara",
+   "hilirisasi",
+   "energi",
+   "coal-to-ethanol"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484038-pemerintah-semakin-serius-garap-hilirisasi-perkuat-ketahanan-energi-nasional"
  },
  {
   "slug": "bike-terima-pinjaman-pmj-15-desember-usai-dua-kali-tertunda",
@@ -6483,38 +6518,6 @@ var ARTICLES = [
    "Alumindo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ALMI_E023A_98d23aea-edf2-41b9-85b9-d82241997e47-20261208174334.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-mtsm-laba-usaha-berbalik-positif-jadi-rp797-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MTSM: [Capex] 2027 Rp1-2 M, Free Float Belum Tuntas",
-  "deck": "Laporan hasil Public Expose Tahunan MTSM 11 Desember: dihadiri 12 peserta, capex 2027 dianggarkan Rp1-2 miliar, sementara syarat free float saham masih belum terpenuhi.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTSM",
-   "Public Expose",
-   "Free Float",
-   "Capex"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MTSM_E003_112b1fa0-e70c-4af8-9f56-0a27e85a38c3-20261208170958.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-inpp-dijadwalkan-14-januari-2027-dps-22-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB INPP [Dijadwalkan] 14 Januari 2027, DPS 22 Desember",
-  "deck": "INPP menjadwalkan RUPSLB pada 14 Januari 2027. Pemegang saham yang tercatat per 22 Desember 2026 berhak hadir, pemanggilan resmi terbit 23 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INPP",
-   "RUPSLB",
-   "Indonesian Paradise Property",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_INPP_E001_df86d725-4770-47bb-ad76-608ddab461ec-20261208165405.pdf",
   "sourceLabel": "IDX"
  }
 ];

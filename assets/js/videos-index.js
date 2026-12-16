@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "BbFigvPMl-8",
+  "title": "Antrean Volume Kendaraan di Pelabuhan Merak Mulai Melonjak",
+  "category": "Bisnis",
+  "program": "Kabar Petang",
+  "summary": "Antrean truk logistik menuju Pelabuhan Merak meningkat menjelang pembatasan angkutan barang selama libur Nataru 2026-2027, sehingga petugas menerapkan sistem buka tutup jalan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kelancaran arus distribusi barang jelang libur akhir tahun."
+ },
+ {
+  "id": "aYKuF-q2OCo",
+  "title": "Wapres Andi Amran Rapat Bahas Pembangunan di Wamena",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wapres Andi Amran Sulaiman memimpin rapat percepatan pemulihan Wamena, Papua Pegunungan, dengan anggaran Rp796 miliar dan melibatkan Kadin Indonesia untuk pengembangan ekonomi daerah.",
+  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut alokasi anggaran negara dan rencana pengembangan ekonomi daerah bersama Kadin."
+ },
+ {
   "id": "NuoEcSRCBss",
   "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang Resiprokal",
   "category": "Global",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Breaking News",
   "summary": "Presiden Prabowo Subianto dijadwalkan meresmikan pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, sebagai bagian dari pengembangan industri kendaraan listrik nasional.",
   "takeaway": "Video ini memberi konteks jadwal dan lokasi peresmian pabrik yang menjadi tonggak pengembangan ekosistem baterai EV di Indonesia."
- },
- {
-  "id": "Fa0ipSnnzIA",
-  "title": "Peresmian Pabrik Baterai Kendaraan Listrik Dimulai",
-  "category": "Industri",
-  "program": "Breaking News",
-  "summary": "Pabrik baterai kendaraan listrik diresmikan sebagai bagian dari pengembangan industri kendaraan listrik di Indonesia, menjadi salah satu langkah penguatan ekosistem EV dalam negeri.",
-  "takeaway": "Peresmian ini relevan bagi pembaca yang mengikuti perkembangan investasi dan rantai pasok industri kendaraan listrik di Indonesia."
- },
- {
-  "id": "RtyxkKSpL2Y",
-  "title": "Penampakan Pabrik Baterai Kendaraan Listrik di Karawang",
-  "category": "Industri",
-  "program": "Kabar Siang",
-  "summary": "Pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, bersiap diresmikan oleh Presiden Prabowo Subianto pada Rabu, 9 Desember 2026.",
-  "takeaway": "Gambaran fasilitas pabrik ini membantu pembaca memahami skala investasi industri baterai EV yang sedang dibangun di Karawang."
  }
 ];

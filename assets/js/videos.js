@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "BbFigvPMl-8",
+  "title": "Antrean Volume Kendaraan di Pelabuhan Merak Mulai Melonjak",
+  "category": "Bisnis",
+  "program": "Kabar Petang",
+  "summary": "Antrean truk logistik menuju Pelabuhan Merak meningkat menjelang pembatasan angkutan barang selama libur Nataru 2026-2027, sehingga petugas menerapkan sistem buka tutup jalan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kelancaran arus distribusi barang jelang libur akhir tahun.",
+  "terbit": "2026-12-16T11:45:52+00:00"
+ },
+ {
+  "id": "aYKuF-q2OCo",
+  "title": "Wapres Andi Amran Rapat Bahas Pembangunan di Wamena",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wapres Andi Amran Sulaiman memimpin rapat percepatan pemulihan Wamena, Papua Pegunungan, dengan anggaran Rp796 miliar dan melibatkan Kadin Indonesia untuk pengembangan ekonomi daerah.",
+  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut alokasi anggaran negara dan rencana pengembangan ekonomi daerah bersama Kadin.",
+  "terbit": "2026-12-16T11:37:06+00:00"
+ },
+ {
   "id": "NuoEcSRCBss",
   "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang Resiprokal",
   "category": "Global",

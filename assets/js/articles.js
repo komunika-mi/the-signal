@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
+  "category": "Energi",
+  "title": "Bahlil Dorong Percepatan [FID] Proyek Gas Masela Rp364 Triliun",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek gas Blok Masela senilai Rp364 triliun saat bertemu INPEX Masela di Tokyo, dengan tender konstruksi utama dijadwalkan April 2027.",
+  "image": "assets/img/bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T13:08:10.443Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "Blok Masela",
+   "LNG",
+   "FID",
+   "ESDM"
+  ],
+  "body": [
+   "Menteri Energi dan Sumber Daya Mineral Bahlil Lahadalia menemui manajemen INPEX Masela, Ltd. di Tokyo pada Selasa (15/12) untuk mendorong percepatan keputusan investasi akhir atau Final Investment Decision (FID) proyek gas Blok Masela. FID adalah titik ketika investor benar-benar mengunci pendanaan proyek dan memberi lampu hijau untuk mulai membangun fasilitas utamanya, sehingga keputusan ini jadi penentu kapan proyek senilai USD19,8 miliar atau sekitar Rp364 triliun itu benar-benar bergerak dari tahap persiapan ke pembangunan nyata.",
+   "Sejumlah tahapan teknis proyek ini disebut sudah rampung. Desain rekayasa dasar (FEED) selesai 100 persen per 11 Oktober 2026, menyusul peletakan batu pertama oleh Presiden Prabowo Subianto pada Juli 2026 dan dimulainya konstruksi awal perimeter kilang gas alam cair (LNG) di darat sejak Agustus 2026. Penjajakan pembiayaan dengan sejumlah bank sudah berjalan sejak November 2026, sementara tender kontraktor untuk konstruksi utama (EPCI) dijadwalkan berlangsung April 2027, yang berarti FID perlu diambil lebih dulu sebelum tender itu bisa jalan.",
+   "Cadangan gas di Blok Masela, yang terletak di dasar Laut Arafura sekitar 170 kilometer dari Kepulauan Tanimbar, tercatat 18,54 triliun kaki kubik. Selain investasi modal Rp364 triliun, proyek ini juga mencakup fasilitas penangkapan karbon senilai USD1,09 miliar (sekitar Rp20 triliun) dan biaya operasi USD14,8 miliar (sekitar Rp272 triliun). Pemerintah memproyeksikan penerimaan negara dari proyek ini bisa mencapai USD37,85 miliar (sekitar Rp696 triliun) ditambah pajak tidak langsung USD6,43 miliar (sekitar Rp118 triliun), meski angka ini baru proyeksi dan belum tentu sama dengan realisasi setelah proyek berjalan.",
+   "Proyek dikelola INPEX Masela, Ltd. sebagai operator bersama Pertamina dan Petronas/Eni sebagai mitra, dengan kontrak bagi hasil berlaku hingga 2055. Pemerintah menyebut proyek ini berpotensi menyerap hingga 12.000 pekerja saat puncak konstruksi dan 850 pekerja pada fase operasi, serta diproyeksikan menurunkan tingkat kemiskinan di Kepulauan Tanimbar sekitar 4,51 poin persentase dan pengangguran di Maluku sekitar 0,95 poin persentase. Dari sisi produksi, Masela dirancang menghasilkan 9,5 juta ton LNG per tahun dan gas pipa 150 juta kaki kubik per hari, dengan sekitar 5 juta ton LNG per tahun dialokasikan untuk kebutuhan dalam negeri."
+  ],
+  "fotoAdegan": "Construction workers in hard hats inspecting large steel pipes at a coastal LNG plant site, tropical islands visible across calm water, daytime",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja-45pzyjv.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah bukan proyek baru, melainkan dorongan pemerintah agar FID segera diambil, setelah desain teknis rampung Oktober 2026 dan konstruksi perimeter kilang sudah berjalan sejak Agustus 2026. Pihak yang langsung terdampak adalah INPEX Masela bersama mitranya Pertamina dan Petronas/Eni, perbankan yang sedang dijajaki untuk membiayai proyek Rp364 triliun ini, serta warga Kepulauan Tanimbar dan Maluku yang disebut pemerintah akan jadi sasaran utama penyerapan tenaga kerja. Rangkaian tahapan yang sudah berjalan, dari rampungnya desain, dimulainya konstruksi awal, sampai penjajakan pembiayaan bank, mengarah ke FID yang kemungkinan diambil dalam waktu dekat, karena tender konstruksi utama sudah dijadwalkan April 2027 dan biasanya baru bisa jalan setelah FID diteken. Yang akan memastikan arah ini adalah pengumuman resmi tanggal FID oleh pemerintah atau INPEX Masela, sebab siaran pers ini hanya menyebut percepatan tanpa memberi target waktu pasti kapan keputusan itu akan diambil.",
+  "imageV": "mxq5fxdo"
+ },
+ {
   "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
   "category": "Aksi Korporasi",
   "title": "BYAN Jawab Permintaan Bursa soal Volatilitas: [Tak Ada] Info Material",
@@ -117,6 +145,33 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong positif bagi ERAA karena Erablue mendapat modal segar dari investor institusional yang kredibel untuk membiayai ekspansi, tanpa ERAA harus menambah utang atau menerbitkan saham baru di level induk. Yang tersentuh adalah struktur permodalan dan hak suara di level Erablue, bukan ekuitas ERAA secara langsung, karena Erajaya Digital (Erafone Artha Retailindo) tetap menjadi pengendali meski porsi kepemilikannya turun dari 55 persen menjadi sekitar 49,5 persen akibat tidak ikut menyuntik modal tambahan. Pelaku pasar biasanya mencermati dilusi semacam ini karena bisa mengurangi porsi keuntungan yang mengalir ke pemegang saham lama, meski dalam kasus ini kompensasinya adalah dana segar untuk pertumbuhan jaringan gerai. Yang perlu dipantau berikutnya adalah apakah Erablue bisa mengejar target 500 gerai pada kuartal pertama 2027, karena dokumen ini tidak mencantumkan tanggal efektif pasti transaksi, hanya menyebut skema penerbitan saham baru secara bertahap.",
   "sentimen": "positif",
   "judulIdx": "Perolehan atau kehilangan kontrak penting"
+ },
+ {
+  "slug": "hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol",
+  "category": "Energi",
+  "title": "Hilirisasi Batu Bara RI [Diperluas] ke Metanol-Etanol",
+  "deck": "Pemerintah memperluas hilirisasi batu bara dari sekadar pengganti elpiji ke metanol dan etanol, dengan proyek Indonesia-Tiongkok senilai US$1,8 miliar sebagai salah satu buktinya.",
+  "image": "assets/img/hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:48:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484038-pemerintah-semakin-serius-garap-hilirisasi-perkuat-ketahanan-energi-nasional",
+  "tags": [
+   "batu bara",
+   "hilirisasi",
+   "energi",
+   "coal-to-ethanol"
+  ],
+  "body": [
+   "Pemerintah Indonesia semakin serius mendorong hilirisasi batu bara, yakni mengolah batu bara mentah menjadi produk bernilai tambah lebih tinggi, sebagai bagian dari upaya memperkuat ketahanan energi nasional dan menekan impor yang selama ini membebani neraca perdagangan. Analis senior Indonesia Strategic and Economic Action Institution (ISEAI), Ronny P. Sasmita, menilai langkah ini penting karena selama puluhan tahun Indonesia mengekspor kekayaan sumber daya alamnya dalam bentuk bahan mentah, sementara nilai tambah dan keuntungan dari pengolahannya justru dinikmati negara atau perusahaan lain.",
+   "Arah hilirisasi batu bara kini diperluas. Selama ini perhatian lebih banyak tertuju pada proyek gasifikasi batu bara untuk menggantikan elpiji impor, tapi ke depan batu bara juga akan diolah menjadi metanol, etanol, dan gas alam sintetis. Salah satu wujud konkretnya adalah kerja sama Indonesia dengan Tiongkok dalam pengembangan teknologi pengubahan batu bara menjadi etanol, atau coal-to-ethanol, dengan nilai investasi mencapai US$1,8 miliar.",
+   "Ronny mengingatkan bahwa proyek semacam ini perlu memperhatikan empat hal: apakah secara ekonomi menguntungkan, seberapa efisien energinya, apakah pasarnya sudah pasti, dan sejauh mana teknologinya bisa dikuasai di dalam negeri. Ia juga mendorong pemerintah memberi insentif fiskal secara selektif, hanya untuk investasi yang benar-benar menambah nilai di dalam negeri, mengalihkan teknologi, menyerap tenaga kerja produktif, mendorong ekspor, dan melibatkan pemasok lokal. Bentuknya bisa berupa keringanan pajak, pembebasan pajak untuk periode tertentu, pembebasan bea masuk mesin, hingga dukungan pembiayaan.",
+   "Jika berjalan sesuai rencana, hilirisasi batu bara diharapkan memperkuat basis industri manufaktur dalam negeri, meningkatkan produktivitas tenaga kerja, dan memperbesar daya tawar Indonesia dalam rantai pasok global, karena produk yang dijual bukan lagi batu bara mentah melainkan turunannya yang lebih bernilai."
+  ],
+  "fotoAdegan": "Industrial coal processing facility with large metal pipes and storage tanks, workers in hard hats inspecting equipment under overcast sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b2279c7b3668-ilustrasi-sumber-daya-batu-bara-yang-dimiliki-ri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang baru di sini bukan sekadar wacana hilirisasi, melainkan pelebaran arah pemanfaatan batu bara: dari proyek gasifikasi untuk pengganti elpiji, menjadi bahan baku metanol, etanol, dan gas alam sintetis, dengan proyek kerja sama Indonesia-Tiongkok senilai US$1,8 miliar sebagai bukti konkret pertama. Yang kena dampak langsung adalah perusahaan tambang yang punya rencana pengolahan, industri kimia yang memakai metanol dan etanol sebagai bahan baku, serta produsen dan importir elpiji yang pasarnya berpotensi tergeser sebagian. Arahnya tampak menuju diversifikasi produk olahan batu bara, bukan cuma satu proyek substitusi elpiji, tapi ini baru rekomendasi analis, bukan aturan resmi, karena insentif fiskal seperti pembebasan pajak dan bea masuk mesin yang disebut jadi syarat penting belum ditetapkan pemerintah. Yang akan memastikan apakah arah ini benar berjalan adalah apakah pemerintah menerbitkan aturan insentif tersebut dan bagaimana progres proyek coal-to-ethanol dengan Tiongkok itu sendiri.",
+  "imageV": "mxq5fxrz"
  },
  {
   "slug": "bike-terima-pinjaman-pmj-15-desember-usai-dua-kali-tertunda",
@@ -646,7 +701,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan BI-Rate sebesar 25 basis poin, setara 0,25 persen, menjadi 6,25 persen ini disebut Bank Indonesia sebagai langkah lanjutan, bukan kenaikan sekali jalan, karena bank sentral juga menyatakan siap menaikkan suku bunga lagi kalau rupiah masih tertekan. Dampaknya langsung terasa pada peminjam karena bunga kredit bank biasanya ikut naik mengikuti suku bunga acuan ini, sementara penabung diuntungkan dari bunga simpanan yang lebih tinggi. Pendorong utama kenaikan ini datang dari luar negeri, yakni sikap bank sentral Amerika Serikat yang diperkirakan menahan suku bunganya tetap tinggi dalam waktu lama, sehingga dolar terus menguat dan membuat rupiah melemah ke Rp18.415 per dolar AS pada 15 Desember 2026. Arahnya mengarah ke kemungkinan Bank Indonesia menaikkan suku bunga lagi pada rapat berikutnya jika tekanan terhadap rupiah berlanjut, dan itu akan ketahuan dari pergerakan kurs rupiah dalam beberapa minggu ke depan serta keputusan bank sentral AS soal suku bunganya di awal 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",

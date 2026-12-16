@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "argo-jawab-permintaan-bei-tidak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "ARGO Jawab Permintaan BEI: [Tidak] Ada Info Material Baru",
+  "deck": "BEI meminta penjelasan ARGO soal volatilitas transaksi sahamnya; perseroan menjawab tidak ada info material tersembunyi dan tidak ada rencana aksi korporasi tiga bulan ke depan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARGO",
+   "Argo Pantes",
+   "Permintaan Penjelasan Bursa",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARGO_E023A_709c7ea6-3646-4910-a7f9-532d3cf1f00e-20261216140035.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-scpi-pendapatan-2026-turun-ke-rp3-73-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose SCPI: [Pendapatan] 2026 Turun ke Rp3,73 Triliun",
+  "deck": "Materi Public Expose Tahunan SCPI memperkirakan pendapatan 2026 turun jadi Rp3,73 triliun dari Rp4,12 triliun pada 2025, dengan segmen komersial anjlok 35 persen.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SCPI",
+   "Organon Pharma Indonesia",
+   "Public Expose",
+   "Farmasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SCPI_E003_09db7084-7768-48d3-ab55-f785b745bc3f-20261216135903.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-mpow-dijadwalkan-27-januari-2027-pemanggilan-4-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MPOW Dijadwalkan 27 Januari 2027, [Pemanggilan] 4 Januari",
+  "deck": "Megapower Makmur (MPOW) akan gelar RUPSLB 27 Januari 2027 di Jakarta. Pemegang saham per 30 Desember 2026 yang berhak hadir, agenda baru terbuka lewat pemanggilan 4 Januari.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPOW",
+   "RUPSLB",
+   "Megapower Makmur",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MPOW_E001_311c8b3e-4f84-4335-9534-e03a931cfaa8-20261216133509.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IKAI: [Laba Operasi] Rp38,9 M, 2027 Ditarget Rp48,8 M",
+  "deck": "Laba operasi IKAI naik dari rugi Rp50,3 miliar jadi untung Rp38,9 miliar pada 2026, dan manajemen menargetkan laba operasi Rp48,8 miliar pada 2027 lewat ekspansi dua lini produksi baru di INKA.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IKAI",
+   "Public Expose",
+   "INKA",
+   "Intikeramik Alamasri"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_IKAI_E003_dce77e15-9162-4de0-9d4a-f1d49fe2322f-20261216130924.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "strk-dana-ipo-terserap-74-6-modal-kerja-molor-ke-2028",
+  "category": "Aksi Korporasi",
+  "title": "STRK: Dana IPO Terserap 74,6%, Modal Kerja [Molor] ke 2028",
+  "deck": "Realisasi dana IPO STRK capai Rp84,93 miliar dari Rp113,78 miliar per akhir Juni 2026, modal kerja induk molor dan target rampung mundur ke akhir 2028.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "STRK",
+   "penggunaan dana IPO",
+   "Lovina Beach Brewery",
+   "laporan keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-20261216115945.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wgsh-teken-term-sheet-investasi-15-juta-dari-timur-tengah",
+  "category": "Aksi Korporasi",
+  "title": "WGSH Teken [Term Sheet] Investasi €15 Juta dari Timur Tengah",
+  "deck": "WGSH menandatangani term sheet investasi non-definitif senilai €15 juta dari investor Timur Tengah, dana ditarget cair semester I 2027 untuk modal kerja dan ekspansi.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WGSH",
+   "Investment Term Sheet",
+   "PMHMETD",
+   "Investor Timur Tengah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WGSH_E019_3a695e46-ce24-41a2-84ae-293af9c0d3a2-20261216114910.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor",
   "category": "Bisnis",
   "title": "Semarang 10K 2026 Cetak [Rekor] Peserta, bank bjb Jadi Sponsor",
@@ -20,6 +116,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483962-the-ultimate-10k-series-2026-resmi-berakhir-di-semarang-bank-bjb-dorong-sport-tourism-dan-ekonomi-daerah"
+ },
+ {
+  "slug": "public-expose-arti-ekuitas-minus-rp204-7-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ARTI: [Ekuitas Minus] Rp204,7 Miliar",
+  "deck": "Materi public expose tahunan ARTI mengungkap ekuitas negatif Rp204,7 miliar dan pendapatan anjlok 50%, sementara anak usaha masih berstatus PKPU.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARTI",
+   "Ratu Prabu Energi",
+   "Public Expose",
+   "PKPU"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARTI_E003_93704d22-c085-446f-8a24-8c152c80d2b8-20261216111246.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri",
@@ -71,6 +183,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483943-naik-rp12000-harga-emas-antam-hari-ini-16-desember-2026-jadi-rp2483000-per-gram"
+ },
+ {
+  "slug": "dematerialisasi-saham-ultj-tenggat-pemegang-warkat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "Dematerialisasi Saham ULTJ: [Tenggat] Pemegang Warkat 6 Mei 2030",
+  "deck": "ULTJ mengumumkan pelaksanaan dematerialisasi saham fisik sesuai POJK No. 9/2025, dengan batas waktu konversi hingga 6 Mei 2030.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ULTJ",
+   "dematerialisasi saham",
+   "Ultrajaya",
+   "POJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ULTJ_E019_5fbc68c9-a051-4616-b373-02453e1b2348-20261216092700.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
@@ -6388,135 +6516,6 @@ var ARTICLES = [
    "OJK"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de-20261208135717.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-unvrhdcz6a-hd-disesuaikan-efektif-14-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Waran UNVRHDCZ6A HD Disesuaikan: [Efektif] 14 Desember 2026",
-  "deck": "KGI Sekuritas menyesuaikan harga dan rasio pelaksanaan waran terstruktur UNVRHDCZ6A akibat dividen tunai UNVR, berlaku efektif 14 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "waran terstruktur",
-   "UNVR",
-   "KGI Sekuritas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_HD_E019_c0a46cdb-d1ab-426b-af03-a7fa364c1745-20261208135417.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-pipa-oxala-energy-tak-tahu-pemicu-lonjakan-harga",
-  "category": "Aksi Korporasi",
-  "title": "UMA PIPA: Oxala Energy [Tak Tahu] Pemicu Lonjakan Harga",
-  "deck": "PIPA menjawab permintaan penjelasan BEI atas lonjakan transaksi sahamnya: tidak ada fakta material yang belum diungkap, dan pemegang saham utama belum berencana ubah kepemilikan.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PIPA",
-   "UMA",
-   "Oxala Energy",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PIPA_E023A_26373950-bb8a-47ae-a92b-8193063a9d9f-20261208132437.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "telkom-solution-raih-empat-penghargaan-idia-awards-2026",
-  "category": "Teknologi",
-  "title": "Telkom Solution Raih Empat [Penghargaan] IDIA Awards 2026",
-  "deck": "Telkom Solution meraih empat penghargaan IDIA Awards 2026 untuk inovasi AI, keamanan siber, cloud, dan transformasi bisnis.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/telkom-solution-raih-empat-penghargaan-idia-awards-2026.jpg",
-  "imageV": "mxec1koc",
-  "tags": [
-   "Telkom Solution",
-   "IDIA Awards",
-   "Transformasi Digital",
-   "Cyber Security"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482520-telkom-solution-raih-empat-penghargaan-idia-awards-2026"
- },
- {
-  "slug": "131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm",
-  "category": "UMKM",
-  "title": "131 Tahun BRI, dari Lawan [Rentenir] ke Andalan UMKM",
-  "deck": "BRI merayakan 131 tahun berdiri, bermula dari upaya Raden Aria Wirjaatmadja melawan praktik rentenir di Purwokerto pada 1895 hingga kini menjadi andalan pembiayaan UMKM.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/131-tahun-bri-dari-lawan-rentenir-ke-andalan-umkm.jpg",
-  "imageV": "mxec1l73",
-  "tags": [
-   "BRI",
-   "UMKM",
-   "sejarah bank",
-   "rentenir"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482509-lahir-untuk-membantu-rakyat-kecil-melawan-rentenir-131-tahun-bri-jadi-andalan-u"
- },
- {
-  "slug": "bi-indeks-keyakinan-konsumen-capai-119-7-di-november-2026",
-  "category": "Makroekonomi",
-  "title": "BI: Indeks Keyakinan Konsumen Capai [119,7] di November 2026",
-  "deck": "Survei konsumen Bank Indonesia November 2026 menunjukkan Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat namun ekspektasi enam bulan ke depan sedikit melemah.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/bendungan.jpg",
-  "tags": [
-   "Survei Konsumen",
-   "Bank Indonesia",
-   "Keyakinan Konsumen"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "public-expose-sstm-16-des-laba-bersih-2026-diproyeksi-rp16-88-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose SSTM 16 Des: [Laba Bersih] 2026 Diproyeksi Rp16,88 M",
-  "deck": "Materi public expose SSTM memproyeksikan laba bersih 2026 Rp16,88 miliar, berbalik dari rugi Rp19,07 miliar pada 2025, meski penjualan diperkirakan turun.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SSTM",
-   "Sunson Textile",
-   "public expose",
-   "laba bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SSTM_E003_3cccacdc-fb8d-4380-be13-9382a9baf872-20261208103318.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "moya-beli-40-saham-abhi-abhu-rp63-5-miliar-dari-pp-infra-akuisisi",
-  "category": "Aksi Korporasi",
-  "title": "MOYA Beli 40% Saham ABHI-ABHU Rp63,5 Miliar dari PP Infra [Akuisisi]",
-  "deck": "MOYA membeli 40% saham dua anak usaha pengolahan air di Batam dari PT PP Infrastruktur senilai total Rp63,5 miliar, dibayar tunai dari kas internal.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MOYA",
-   "akuisisi saham",
-   "anak usaha",
-   "PP Infrastruktur"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_MOYA_E019_7f5d09ce-7955-4ec8-97f1-c81831db8595-20261208102401.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-smcb-14-januari-2027-delisting-dan-go-private-dimintakan",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB SMCB 14 Januari 2027: [Delisting] dan Go Private Dimintakan",
-  "deck": "RUPSLB SMCB dijadwalkan 14 Januari 2027 untuk meminta persetujuan pemegang saham independen atas rencana go private, delisting, dan pembelian kembali seluruh saham publik.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMCB",
-   "RUPSLB",
-   "Delisting",
-   "Go Private"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_SMCB_E001_61be1d15-4ef7-4765-8807-b978e4e5223c-20261208101627.pdf",
   "sourceLabel": "IDX"
  }
 ];

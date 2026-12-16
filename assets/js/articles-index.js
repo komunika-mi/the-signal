@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut",
+  "category": "BUMN",
+  "title": "Pertamina [Sulap] Perpustakaan SD di Bali Jadi Ruang Baca Laut",
+  "deck": "Pertamina Trans Kontinental menyulap perpustakaan SDN 4 Manggis, Bali, jadi ruang baca bertema laut lewat program Ocean LiteraSEA, bagian dari target revitalisasi 58 sekolah.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut.jpg",
+  "imageV": "mxqg7yh7",
+  "tags": [
+   "pertamina",
+   "perpustakaan",
+   "csr",
+   "literasi laut"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484097-sulap-perpustakaan-pertamina-trans-kontinental-dorong-literasi-di-sdn-4-manggis"
+ },
+ {
+  "slug": "tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia",
+  "category": "Energi",
+  "title": "Tambang Batu Bara Kecil Incar Pasar [Ekspor] ke Asia",
+  "deck": "Program swasta menargetkan serapan awal 60 juta ton batu bara dari tambang kecil-menengah senilai Rp110 triliun per tahun, di tengah menyusutnya jumlah izin tambang aktif.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia.jpg",
+  "imageV": "mxqg7yx9",
+  "tags": [
+   "batu bara",
+   "tambang kecil",
+   "ekspor",
+   "izin tambang"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484094-upaya-perluas-jangkauan-pasar-internasional-batu-bara-bagi-pertambangan-kecil"
+ },
+ {
   "slug": "kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data",
   "category": "Bisnis",
   "title": "Kemendag-Ditjen Bea Cukai Teken Kerja Sama [Integrasi] Data",
@@ -21,6 +55,40 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/integrasi-data-ditjen-daglu-ditjen-bea-dan-cukai-optimalkan-perdagangan-luar-negeri",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "cek-keaslian-laporan-audit-lewat-qr-code",
+  "category": "Bisnis",
+  "title": "Cek Keaslian Laporan Audit Lewat [QR Code]",
+  "deck": "IAPI mengimbau pelaku usaha, investor, dan bank memverifikasi laporan auditor independen lewat QR Code agar terhindar dari laporan audit palsu atau pencatutan identitas akuntan publik.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/cek-keaslian-laporan-audit-lewat-qr-code.jpg",
+  "imageV": "mxqg84se",
+  "tags": [
+   "Laporan Auditor Independen",
+   "IAPI",
+   "QR Code",
+   "Akuntan Publik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484101-cukup-pindai-qr-code-ini-3-cara-memastikan-laporan-audit-perusahaan-asli"
+ },
+ {
+  "slug": "kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun",
+  "category": "Makroekonomi",
+  "title": "Kebun Sawit Wakaf di Aceh, Jalan Garap Potensi [Rp180 Triliun]",
+  "deck": "Kebun sawit wakaf perantau Aceh Singkil-Subulussalam tumbuh dari 6,7 ke 20 hektare, jadi contoh di tengah realisasi wakaf nasional yang baru Rp3,5 triliun dari potensi Rp180 triliun per tahun.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun.jpg",
+  "imageV": "mxqg85e8",
+  "tags": [
+   "wakaf",
+   "Badan Wakaf Indonesia",
+   "sawit",
+   "ekonomi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484100-potensi-wakaf-nasional-rp180-triliun-dapat-menjadi-penggerak-ekonomi"
  },
  {
   "slug": "mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang",
@@ -6456,70 +6524,6 @@ var ARTICLES = [
    "Waran Terstruktur"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BQ_E019_70f1a203-0d00-42fc-9130-a0b605b318d9-20261209092609.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fitt-dirikan-3-anak-usaha-rambah-bisnis-tambang",
-  "category": "Aksi Korporasi",
-  "title": "FITT Dirikan 3 Anak Usaha, [Rambah] Bisnis Tambang",
-  "deck": "FITT mendirikan tiga anak usaha baru pekan ini, menandai langkah awal masuk ke bisnis pertambangan di luar usaha inti hotel dan pariwisata.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FITT",
-   "anak usaha",
-   "tambang",
-   "ekspansi bisnis"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FITT_E019_0fa7028c-65c1-4553-98f6-753472e2bf72-20261209084615.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-saham-pmui-konfirmasi-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Saham PMUI: [Konfirmasi] Tak Ada Info Material",
-  "deck": "Bursa Efek Indonesia minta klarifikasi atas volatilitas saham PMUI; perseroan sebut tak ada informasi material yang belum diungkap dan tak ada rencana korporasi terdekat.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PMUI",
-   "volatilitas saham",
-   "keterbukaan informasi",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E023A_68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8-20261209083552.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ekonomi-tumbuh-5-45-pemerintah-siapkan-stimulus-2027",
-  "category": "Makroekonomi",
-  "title": "Ekonomi Tumbuh 5,45%, Pemerintah Siapkan [Stimulus] 2027",
-  "deck": "Ekonomi tumbuh 5,45 persen sepanjang Januari-September 2026, sementara pemerintah menyiapkan sederet subsidi dan insentif baru untuk tahun 2027.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
-  "tags": [
-   "stimulus 2027",
-   "PPN DTP",
-   "ketenagakerjaan",
-   "pertumbuhan ekonomi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7294/jaga-momentum-pertumbuhan-ekonomi-pemerintah-siapkan-berbagai-stimulus-dan-program-prioritas-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "asmi-rugi-rp115-36-miliar-ekuitas-nyaris-sentuh-batas-minimum-ojk",
-  "category": "Aksi Korporasi",
-  "title": "ASMI Rugi Rp115,36 Miliar, Ekuitas [Nyaris] Sentuh Batas Minimum OJK",
-  "deck": "Asuransi Maximus (ASMI) membalik laba jadi rugi Rp115,36 miliar pada Januari-September 2026, dipicu anjloknya harga saham FILM dan NSSS di portofolio investasinya.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASMI",
-   "asuransi",
-   "rugi neto",
-   "solvabilitas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ASMI_E023A_576218fc-a374-42ec-a1f9-539373e11095-20261208233615.pdf",
   "sourceLabel": "IDX"
  }
 ];

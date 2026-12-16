@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut",
+  "category": "BUMN",
+  "title": "Pertamina [Sulap] Perpustakaan SD di Bali Jadi Ruang Baca Laut",
+  "deck": "Pertamina Trans Kontinental menyulap perpustakaan SDN 4 Manggis, Bali, jadi ruang baca bertema laut lewat program Ocean LiteraSEA, bagian dari target revitalisasi 58 sekolah.",
+  "image": "assets/img/pertamina-sulap-perpustakaan-sd-di-bali-jadi-ruang-baca-laut.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T23:10:48+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484097-sulap-perpustakaan-pertamina-trans-kontinental-dorong-literasi-di-sdn-4-manggis",
+  "tags": [
+   "pertamina",
+   "perpustakaan",
+   "csr",
+   "literasi laut"
+  ],
+  "body": [
+   "PT Pertamina Trans Kontinental (PTK) meresmikan revitalisasi perpustakaan SDN 4 Manggis, Bali, Sabtu (12/12/2026), melalui program bertajuk Ocean LiteraSEA. Ruang baca yang sebelumnya biasa saja kini dihiasi mural kehidupan bawah laut dan dilengkapi fasilitas baru untuk mendukung minat baca 76 siswa di sekolah tersebut.",
+   "Selain perombakan fisik berupa beanbag dan perlengkapan belajar, siswa diajak mengikuti rangkaian kegiatan bertema maritim, mulai dari simulasi transplantasi terumbu karang, permainan edukatif, hingga bedah buku yang digarap bersama Ecoway Conservation. Lewat kegiatan ini anak-anak diperkenalkan menjadi 'penjaga laut cilik'. Manager Communication & Compliance PTK, Nerisa Pitrasari, mengatakan perusahaan ingin anak-anak memiliki ruang yang membuat mereka senang membaca dan berani berimajinasi.",
+   "Revitalisasi SDN 4 Manggis merupakan satu dari target PTK merombak 58 perpustakaan sekolah di berbagai wilayah Indonesia. Pihak sekolah dan Dinas Pendidikan setempat disebut menyambut positif dukungan tersebut, dan PTK menempatkan program ini sebagai bagian dari komitmennya terhadap tujuan pembangunan berkelanjutan di bidang pendidikan dan pelestarian ekosistem laut."
+  ],
+  "fotoAdegan": "Elementary school children sitting on colorful beanbags reading books in a small library decorated with an underwater mural, bright classroom lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22ad5c209cd-pertamina-sulap-perpustakaan-sdn-4-manggis-jadi-ruang-baca-bertema-laut-lewat-program-ocean-literasea_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah satu perpustakaan sekolah, SDN 4 Manggis di Bali, yang didandani ulang dengan mural laut dan kursi santai untuk 76 siswa, sebagai bagian dari target Pertamina Trans Kontinental merevitalisasi 58 perpustakaan sekolah di seluruh Indonesia. Yang kena dampak langsung ya para siswa sekolah itu, sementara sekolah-sekolah lain yang masuk daftar 58 itu akan menyusul giliran serupa. Beritanya belum menyebut sudah berapa dari 58 perpustakaan itu yang sudah rampung sebelumnya, atau target waktu penyelesaian semuanya, sehingga belum bisa dipastikan apakah ini program yang sedang dipercepat atau baru berjalan pelan-pelan. Yang perlu dicermati adalah laporan progres PTK berikutnya soal berapa sekolah yang sudah selesai direvitalisasi dan wilayah mana saja yang kebagian, karena itu yang menentukan seberapa besar skala nyata program ini.",
+  "imageV": "mxqg7yh7"
+ },
+ {
+  "slug": "tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia",
+  "category": "Energi",
+  "title": "Tambang Batu Bara Kecil Incar Pasar [Ekspor] ke Asia",
+  "deck": "Program swasta menargetkan serapan awal 60 juta ton batu bara dari tambang kecil-menengah senilai Rp110 triliun per tahun, di tengah menyusutnya jumlah izin tambang aktif.",
+  "image": "assets/img/tambang-batu-bara-kecil-incar-pasar-ekspor-ke-asia.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T22:53:53+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484094-upaya-perluas-jangkauan-pasar-internasional-batu-bara-bagi-pertambangan-kecil",
+  "tags": [
+   "batu bara",
+   "tambang kecil",
+   "ekspor",
+   "izin tambang"
+  ],
+  "body": [
+   "Sejumlah pelaku usaha menggagas skema untuk membuka pasar ekspor batu bara khusus bagi penambang skala kecil dan menengah, kelompok yang selama ini kerap kesulitan mendapat pembeli tetap. Salah satu pendorongnya adalah Bandar Tambang Nusantara Grup (Batara Grup) lewat program bernama Ekspedisi Pasar Batu Bara Enam Negara, yang menyasar serapan awal 60 juta metrik ton batu bara dengan perkiraan nilai ekspor Rp110 triliun per tahun. Program ini menyentuh persoalan struktural di industri batu bara, banyak tambang kecil menjual produknya secara spot dari kapal ke kapal tanpa kepastian kontrak jangka panjang.",
+   "Menurut pendiri Batara Grup, Khalilur R Abdullah Sahlawiy, dari sekitar 900 tambang batu bara yang mereka petakan, sekitar 500 di antaranya mengalami kesulitan modal. Kapasitas produksi kelompok tambang kecil dan menengah ini ditaksir mencapai ratusan juta ton per tahun, dan sekitar 300 juta ton di antaranya tidak memiliki kontrak penjualan jangka panjang yang pasti. Program ini akan mengarahkan penjualan ke enam negara, yaitu China, Vietnam, Filipina, Thailand, Malaysia, dan Kamboja, dengan jenis batu bara berkalori ICI 1 hingga ICI 5 yang banyak diproduksi di Kalimantan dan Sumatra.",
+   "Upaya ini muncul di tengah menyusutnya jumlah izin usaha pertambangan, setelah kewenangan penerbitan Izin Usaha Pertambangan (IUP) ditarik kembali ke pemerintah pusat melalui Undang-Undang Nomor 3 Tahun 2020. Pemerintah juga terus mengevaluasi izin yang tidak produktif dan menagih kewajiban reklamasi lahan bekas tambang. Akibatnya, jumlah IUP batu bara aktif turun dari 826 pada Februari 2026 menjadi 799 pada Juli 2026, dari total 4.052 izin tambang mineral dan batu bara aktif secara keseluruhan.",
+   "Khalilur menilai kepastian kontrak pembelian menjadi kunci agar tambang kecil dan menengah bisa mengakses pembiayaan, memenuhi kewajiban reklamasi dan setoran ke negara, sekaligus bertahan di tengah pengetatan perizinan."
+  ],
+  "fotoAdegan": "Workers loading coal onto a barge at a riverside stockpile in Kalimantan, cranes and conveyor belts under hazy sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b2279c7b3668-ilustrasi-sumber-daya-batu-bara-yang-dimiliki-ri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan aturan baru, melainkan upaya swasta membuka jalur ekspor tetap bagi tambang kecil, di tengah data yang menunjukkan izin tambang batu bara terus menyusut dari 826 pada Februari 2026 menjadi 799 pada Juli 2026. Yang kena dampak langsung adalah sekitar 500 dari 900 tambang kecil dan menengah yang selama ini menjual batu bara tanpa kontrak pasti, sehingga sulit meyakinkan bank untuk memberi pinjaman modal kerja. Polanya mengarah ke konsolidasi, tambang yang tidak punya pembeli tetap makin terjepit oleh pengetatan izin, sehingga program semacam ini menjadi salah satu jalan yang ditawarkan agar mereka tidak tersingkir dari bisnis. Yang akan menunjukkan apakah jalan ini efektif adalah apakah kontrak ekspor 60 juta ton ke enam negara itu benar-benar terealisasi, bukan sekadar target di atas kertas, serta apakah jumlah IUP batu bara terus turun pada data semester berikutnya.",
+  "imageV": "mxqg7yx9"
+ },
+ {
   "slug": "kemendag-ditjen-bea-cukai-teken-kerja-sama-integrasi-data",
   "category": "Bisnis",
   "title": "Kemendag-Ditjen Bea Cukai Teken Kerja Sama [Integrasi] Data",
@@ -28,6 +81,59 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah adalah dibukanya jalur resmi pertukaran data ekspor-impor antara Kemendag dan Bea Cukai, mencakup delapan jenis dokumen seperti izin impor, sertifikat asal barang, dan laporan surveyor, berlaku lima tahun dengan evaluasi minimal setahun sekali. Pihak yang langsung terdampak adalah eksportir dan importir, karena data transaksi mereka akan lebih mudah disilangkan oleh kedua lembaga, termasuk untuk memeriksa apakah fasilitas keringanan bea masuk lewat perjanjian dagang antarnegara benar dipakai sesuai aturan. Namun kerja sama ini baru sebatas payung hukum, sementara sistem dan dasbor untuk benar-benar menjalankan pertukaran data itu disebut masih akan dibangun oleh LNSW tanpa tenggat yang disebutkan. Yang perlu dipantau adalah kapan sistem tersebut mulai beroperasi dan apa hasil evaluasi tahunan pertama, karena dari situ baru terlihat apakah integrasi ini mempercepat proses ekspor-impor atau sekadar jadi kesepakatan di atas kertas.",
   "imageV": "mxqb2csu"
+ },
+ {
+  "slug": "cek-keaslian-laporan-audit-lewat-qr-code",
+  "category": "Bisnis",
+  "title": "Cek Keaslian Laporan Audit Lewat [QR Code]",
+  "deck": "IAPI mengimbau pelaku usaha, investor, dan bank memverifikasi laporan auditor independen lewat QR Code agar terhindar dari laporan audit palsu atau pencatutan identitas akuntan publik.",
+  "image": "assets/img/cek-keaslian-laporan-audit-lewat-qr-code.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T22:44:16+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484101-cukup-pindai-qr-code-ini-3-cara-memastikan-laporan-audit-perusahaan-asli",
+  "tags": [
+   "Laporan Auditor Independen",
+   "IAPI",
+   "QR Code",
+   "Akuntan Publik"
+  ],
+  "body": [
+   "Institut Akuntan Publik Indonesia mengingatkan masyarakat, khususnya pelaku usaha, investor, perbankan, dan instansi pemerintah, untuk tidak langsung mempercayai laporan auditor independen hanya dari tanda tangan akuntan publik atau nama kantor akuntan publik yang tertera. Imbauan yang disampaikan pada 11 Desember 2026 ini muncul karena ada potensi pemalsuan laporan audit, pencatutan identitas akuntan publik, dan penyalahgunaan nama kantor akuntan publik. Bagi siapa pun yang memakai laporan audit untuk mengambil keputusan, memastikan keasliannya jadi langkah yang tidak bisa dilewatkan.",
+   "Cara utamanya adalah memindai QR Code yang tercantum di laporan menggunakan kamera telepon pintar, lalu mencocokkan informasi penerbitan laporan dengan data yang tersimpan di sistem resmi Kementerian Keuangan, termasuk identitas akuntan publik dan kantor akuntan publik yang bertanggung jawab atas opini audit tersebut. Pencantuman QR Code ini sebenarnya bukan hal baru, melainkan kewajiban yang sudah diatur sejak Peraturan Menteri Keuangan Nomor 186/PMK.01/2021 Pasal 39. Aturan itu mewajibkan QR Code diambil dari sistem elektronik Kementerian Keuangan dan ditempatkan di halaman yang sama dengan tanda tangan akuntan publik pemberi opini.",
+   "Ketua Umum IAPI, Tarkosunaryo, menegaskan bahwa kepercayaan publik merupakan fondasi utama profesi akuntan publik. Ia meminta pengguna laporan keuangan tidak berhenti pada melihat ada atau tidaknya QR Code, tetapi secara aktif memverifikasi informasi yang ditampilkan di dalamnya untuk mencegah risiko pemalsuan dokumen dan menjaga kepercayaan terhadap ekosistem pelaporan keuangan di Indonesia."
+  ],
+  "fotoAdegan": "Close-up of a hand holding a smartphone scanning a QR code on a financial document, pages softly blurred, office desk, natural light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b22b1536c533-ilustrasi-cukup-pindai-qr-code-ini-3-cara-memastikan-laporan-audit-perusahaan-asli_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturannya, karena kewajiban mencantumkan QR Code pada laporan auditor independen sudah berlaku sejak 2021 lewat Peraturan Menteri Keuangan Nomor 186/PMK.01/2021. Yang baru adalah imbauan IAPI tanggal 11 Desember 2026 agar publik benar-benar memakai kode itu untuk mengecek laporan, bukan sekadar melihatnya tercantum di dokumen. Pihak yang terdampak adalah siapa saja yang mengandalkan laporan audit untuk mengambil keputusan, mulai dari pelaku usaha yang mengajukan pinjaman, investor yang menilai laporan keuangan perusahaan, bank yang memproses kredit, sampai instansi pemerintah yang memverifikasi dokumen. Berita ini tidak menyebut berapa kasus pemalsuan laporan audit yang sudah ditemukan atau apakah ada tindak lanjut terhadap pihak yang mencatut identitas akuntan publik, sehingga belum jelas apakah imbauan ini dipicu kasus konkret atau sekadar langkah edukasi rutin. Yang perlu dipantau adalah apakah IAPI atau Kementerian Keuangan merilis data jumlah temuan pemalsuan atau tindakan penertiban setelah imbauan ini, karena itu yang akan menunjukkan seberapa besar masalahnya sebenarnya.",
+  "imageV": "mxqg84se"
+ },
+ {
+  "slug": "kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun",
+  "category": "Makroekonomi",
+  "title": "Kebun Sawit Wakaf di Aceh, Jalan Garap Potensi [Rp180 Triliun]",
+  "deck": "Kebun sawit wakaf perantau Aceh Singkil-Subulussalam tumbuh dari 6,7 ke 20 hektare, jadi contoh di tengah realisasi wakaf nasional yang baru Rp3,5 triliun dari potensi Rp180 triliun per tahun.",
+  "image": "assets/img/kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T22:43:22+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484100-potensi-wakaf-nasional-rp180-triliun-dapat-menjadi-penggerak-ekonomi",
+  "tags": [
+   "wakaf",
+   "Badan Wakaf Indonesia",
+   "sawit",
+   "ekonomi"
+  ],
+  "body": [
+   "Badan Wakaf Indonesia (BWI) memperkirakan potensi wakaf uang nasional bisa mencapai Rp180 triliun setiap tahun, tetapi dana yang benar-benar terkumpul sepanjang ini baru sekitar Rp3,5 triliun. Di tengah kesenjangan itu, sekelompok perantau asal Aceh Singkil dan Subulussalam menunjukkan cara mengelola wakaf agar benar-benar menghasilkan, bukan sekadar terkumpul lalu habis. Modelnya sederhana, yaitu wakaf berupa kebun kelapa sawit yang hasilnya dipakai berulang untuk kegiatan sosial sekaligus memperbesar kebun itu sendiri.",
+   "Gerakan ini bermula pada 2018 ketika para perantau dan sejumlah anak muda daerah itu patungan sekitar Rp400 juta. Dana itu dibelikan lahan sawit seluas 6,7 hektare di Desa Telaga Bhakti, Singkil Utara, pada 2020, di bawah pengelolaan Yayasan HMSS Sejahtera Bersama. Pada 23 Oktober 2023, ratusan anggota yayasan resmi mengikrarkan kebun tersebut sebagai aset wakaf, dan sejak itu luasnya bertambah menjadi 20 hektare. Hasil kebun kini membiayai kegiatan sosial, keagamaan, kemanusiaan, dan pendidikan di kampung halaman mereka.",
+   "Ketua Pengelola Badan Wakaf Yayasan HMSS Sejahtera Bersama, Syuhaimi, menjelaskan bahwa bedanya wakaf produktif dengan sedekah biasa ada pada pokoknya yang tidak boleh habis. \"Pokoknya tidak dimakan. Hasilnya yang dibagi, dan sebagian hasil itu menumbuhkan pokok yang lebih besar. Kebun yang tadinya 6,7 hektare kini 20 hektare bukan karena ada donatur raksasa, melainkan karena kepercayaan para wakif dan disiplin mengelola,\" katanya. Ia menyebut kelapa sawit dipilih karena legalitas lahannya jelas, pasarnya pasti, dan panennya bisa diandalkan tiap periode. Secara nasional, BWI mencatat ada 451 ribu titik aset tanah wakaf dengan total nilai sekitar Rp2.000 triliun.",
+   "Syuhaimi mengaitkan model ini dengan data BPS per Agustus 2026 yang mencatat tingkat pengangguran kelompok usia 15 hingga 24 tahun mencapai 17,50 persen, jauh di atas kelompok usia 25 hingga 59 tahun yang hanya 2,78 persen. Ia mengajak generasi muda ikut terlibat langsung sebagai pengelola kebun, teknisi, analis, hingga nazhir atau pengurus resmi harta wakaf, dengan target memperluas kebun menjadi 100 hektare. \"Aset wakaf bersifat abadi dan tidak bisa dijual atau diwariskan, sehingga ia menjadi sumber pendanaan jangka panjang yang tidak bergantung pada anggaran tahunan atau selera donor. Jika target 100 hektare tercapai, kapasitas itu lima kali lipat dari hari ini,\" jelasnya."
+  ],
+  "fotoAdegan": "Workers walking through rows of young oil palm trees on a plantation slope, carrying harvesting tools, overcast morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2024/12/03/674f13b2794c9-ilustrasi-wakaf_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Angka yang paling penting di berita ini bukan soal sawitnya, melainkan jarak antara janji dan kenyataan: potensi wakaf uang nasional disebut bisa Rp180 triliun per tahun, tapi yang benar-benar terkumpul sepanjang ini baru sekitar Rp3,5 triliun, jadi sebagian besar potensi itu masih di atas kertas. Yang terdampak langsung dari model kebun sawit ini adalah para perantau Aceh Singkil-Subulussalam yang jadi wakif atau pemberi wakaf, dan anak muda daerah itu yang diajak masuk jadi nazhir, sebutan untuk pengelola resmi harta wakaf, di tengah angka pengangguran usia muda yang menurut BPS mencapai 17,5 persen, jauh di atas kelompok usia dewasa yang cuma 2,78 persen. Tapi ini baru studi kasus satu yayasan dengan kebun 20 hektare, dan berita ini tidak menyebut adanya mekanisme atau insentif nasional untuk meniru model ini di daerah lain agar kesenjangan Rp180 triliun tadi benar-benar mengecil. Target perluasan ke 100 hektare yang disampaikan pengelolanya baru rencana satu yayasan, bukan program BWI secara nasional, sehingga yang perlu ditunggu adalah apakah BWI merilis angka realisasi wakaf uang terbaru atau mendorong model serupa dicontoh di wilayah lain.",
+  "imageV": "mxqg85e8"
  },
  {
   "slug": "mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang",
@@ -1403,7 +1509,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan BI-Rate sebesar 25 basis poin, setara 0,25 persen, menjadi 6,25 persen ini disebut Bank Indonesia sebagai langkah lanjutan, bukan kenaikan sekali jalan, karena bank sentral juga menyatakan siap menaikkan suku bunga lagi kalau rupiah masih tertekan. Dampaknya langsung terasa pada peminjam karena bunga kredit bank biasanya ikut naik mengikuti suku bunga acuan ini, sementara penabung diuntungkan dari bunga simpanan yang lebih tinggi. Pendorong utama kenaikan ini datang dari luar negeri, yakni sikap bank sentral Amerika Serikat yang diperkirakan menahan suku bunganya tetap tinggi dalam waktu lama, sehingga dolar terus menguat dan membuat rupiah melemah ke Rp18.415 per dolar AS pada 15 Desember 2026. Arahnya mengarah ke kemungkinan Bank Indonesia menaikkan suku bunga lagi pada rapat berikutnya jika tekanan terhadap rupiah berlanjut, dan itu akan ketahuan dari pergerakan kurs rupiah dalam beberapa minggu ke depan serta keputusan bank sentral AS soal suku bunganya di awal 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",

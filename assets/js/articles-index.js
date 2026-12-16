@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "csis-modal-di-oih-susut-rp1-25-miliar-saham-tetap-25",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: Modal di OIH [Susut] Rp1,25 Miliar, Saham Tetap 25%",
+  "deck": "RUPS entitas asosiasi OIH pada 16 Desember memangkas modal ditempatkan, nilai kepemilikan CSIS turun jadi Rp40 miliar namun persentasenya tetap 25%.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CSIS",
+   "entitas asosiasi",
+   "OIH",
+   "modal ditempatkan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CSIS_E019_00632081-27fe-4261-9dd4-38e75ee1e5fd-20261216214733.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
+  "category": "Aksi Korporasi",
+  "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
+  "deck": "Auditor meragukan kelangsungan usaha DFAM usai rugi Rp11,1 miliar, defisit Rp83,4 miliar, dan dugaan kecurangan KSO anak usaha senilai Rp32 miliar.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "laporan keuangan tahunan",
+   "going concern",
+   "kerja sama operasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
   "category": "Energi",
   "title": "Bahlil Dorong Percepatan [FID] Proyek Gas Masela Rp364 Triliun",
@@ -21,6 +53,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "guna-jawab-surat-bursa-16-desember-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "GUNA Jawab Surat Bursa 16 Desember: [Tak Ada] Info Material",
+  "deck": "BEI minta penjelasan atas volatilitas saham GUNA, perseroan memastikan tak ada info material tersembunyi dan tak ada rencana aksi korporasi tiga bulan ke depan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GUNA",
+   "keterbukaan informasi",
+   "volatilitas saham",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GUNA_E023A_bc63abb6-b292-4389-a30b-2839082b29c6-20261216195135.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
@@ -149,6 +197,22 @@ var ARTICLES = [
    "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MKNT_E023A_06e48fe2-2db0-4a2a-8b9e-f91edf453ed3-20261216181914.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-sukuk-tahap-ii-2022-restrukturisasi-masuk-agenda",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA Sukuk Tahap II 2022: [Restrukturisasi] Masuk Agenda",
+  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap II 2022 memperluas agenda rapat dengan usulan ubah jatuh tempo, nisbah bagi hasil, dan rasio keuangan.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "gagal bayar",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_29770a53-fffe-44bd-a4ce-3e9af5ff41c6-20261216180748.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -3154,8 +3218,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSU WIKA Sukuk Tahap II 30 Des: Gagal Bayar Bagi Hasil ke-23",
-  "deck": "Panggilan resmi RUPSU Sukuk Mudharabah WIKA Tahap II 2021 mengungkap gagal bayar bagi hasil ke-23 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB di Jakarta.",
+  "title": "RUPSU WIKA 21 Desember: Sukuk II Tahap I 2021 Ikut [Ubah Tempo]",
+  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap I 2021 memperluas agenda 21 Desember, kini juga usulkan ubah jatuh tempo, bagi hasil, jadwal bayar, dan rasio keuangan, mengikuti pola seri lain.",
   "date": "12 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
@@ -5216,15 +5280,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
-  "deck": "Indo Straits mengoreksi lokasi Public Expose Tahunan 11 Desember 2026, dari kantor pusat ke Hotel All Sedayu Kelapa Gading pukul 10.30 WIB.",
+  "title": "Public Expose PTIS 11 Desember: [Rampung] Tanpa Tanya Jawab",
+  "deck": "Indo Straits melaporkan Public Expose Tahunan 2026 sudah berlangsung 11 Desember di Hotel All Sedayu Kelapa Gading, dihadiri 20 media dan investor, tanpa satu pun pertanyaan.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PTIS",
    "Indo Straits",
    "Public Expose",
-   "Koreksi Lokasi"
+   "Laporan Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
   "sourceLabel": "IDX"
@@ -6454,70 +6518,6 @@ var ARTICLES = [
    "IDX"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-clay-laba-bersih-rp28-6-miliar-berbalik-dari-rugi",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose CLAY: Margin Kotor Naik karena [Reklasifikasi Beban]",
-  "deck": "Resume tanya jawab publik expose tahunan CLAY menyebut lonjakan margin kotor berasal dari pemindahan pos beban depresiasi, bukan murni efisiensi, serta target pertumbuhan pendapatan 10 persen pada 2027.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CLAY",
-   "Public Expose",
-   "Margin Kotor",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_CLAY_E003_ac2a962d-0daa-4d21-b3fb-314be5bc9e47-20261208182504.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akku-jawab-bursa-free-float-bisa-cuma-23-55-bukan-52-75",
-  "category": "Aksi Korporasi",
-  "title": "AKKU Jawab Bursa: [Free Float] Bisa Cuma 23,55%, Bukan 52,75%",
-  "deck": "AKKU mengakui potensi salah hitung ganda dalam laporan free float Oktober 2026, dan Direktur Utama Irwan Suryadi tercatat kehilangan 55.000 saham tanpa penjelasan sebelumnya.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AKKU",
-   "free float",
-   "LBRPE",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_AKKU_E023A_b1e48969-e3a3-494f-a8f9-630b9243bd37-20261208181645.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vico-suntik-modal-vins-rp10-miliar-via-pmthmetd-tahap-ii",
-  "category": "Aksi Korporasi",
-  "title": "VICO Suntik Modal VINS Rp10 Miliar via [PMTHMETD] Tahap II",
-  "deck": "VICO menyuntik Rp10 miliar ke anak usahanya VINS lewat penambahan modal tanpa hak memesan efek tahap II, demi penuhi syarat modal minimum OJK akhir Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VICO",
-   "VINS",
-   "PMTHMETD",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VICO_E019_2d69783c-02b2-4758-bddc-c5e93602fd1e-20261208174757.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "almi-akui-sanksi-ojk-produksi-mandek-audiensi-10-desember",
-  "category": "Aksi Korporasi",
-  "title": "ALMI Akui Sanksi OJK: Produksi Mandek, Audiensi [10 Desember]",
-  "deck": "ALMI membenarkan sanksi OJK terkait transaksi afiliasi dan fasilitas LC, mengaku sudah berhenti produksi sejak Oktober 2024 dan masih mencari investor baru.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ALMI",
-   "OJK",
-   "sanksi",
-   "Alumindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ALMI_E023A_98d23aea-edf2-41b9-85b9-d82241997e47-20261208174334.pdf",
   "sourceLabel": "IDX"
  }
 ];

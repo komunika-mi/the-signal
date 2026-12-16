@@ -3,6 +3,69 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "csis-modal-di-oih-susut-rp1-25-miliar-saham-tetap-25",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: Modal di OIH [Susut] Rp1,25 Miliar, Saham Tetap 25%",
+  "deck": "RUPS entitas asosiasi OIH pada 16 Desember memangkas modal ditempatkan, nilai kepemilikan CSIS turun jadi Rp40 miliar namun persentasenya tetap 25%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T21:47:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CSIS_E019_00632081-27fe-4261-9dd4-38e75ee1e5fd-20261216214733.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CSIS",
+  "tags": [
+   "CSIS",
+   "entitas asosiasi",
+   "OIH",
+   "modal ditempatkan"
+  ],
+  "body": [
+   "PT Cahayasakti Investindo Sukses Tbk (CSIS) melaporkan bahwa entitas asosiasinya, PT Senkuit Internasional Hotel (OIH), menggelar Rapat Umum Pemegang Saham pada 16 Desember 2026 dengan agenda penurunan modal ditempatkan. Akibatnya, nilai kepemilikan CSIS di OIH turun dari Rp41,25 miliar menjadi Rp40 miliar, yang tetap setara 25 persen dari modal ditempatkan OIH.",
+   "Persentase 25 persen ini sebenarnya sudah terbentuk sejak Agustus 2026, ketika OIH menaikkan modal dasar dan modal ditempatkannya. CSIS saat itu memilih tidak ikut menyetor modal tambahan, sehingga porsi kepemilikannya terdilusi dari sebelumnya 33 persen menjadi 25 persen. Aksi penurunan modal pada Desember ini tidak mengubah persentase tersebut, hanya mengoreksi nilai nominal kepemilikan CSIS turun Rp1,25 miliar.",
+   "Dalam suratnya, manajemen CSIS yang ditandatangani Direktur Utama Tjoea Aubintoro menegaskan bahwa peristiwa ini tidak berdampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Exterior facade of a mid-sized hotel building with palm trees and a circular driveway, late afternoon light",
+  "takeaway": "Laporan ini netral bagi CSIS, karena persentase kepemilikannya di OIH tidak berubah, tetap 25 persen, dan koreksi nilainya hanya sekitar 3 persen dari total kepemilikan sebelumnya. Pos yang tersentuh adalah nilai investasi pada entitas asosiasi di neraca CSIS, yakni akun yang mencatat saham perusahaan lain yang dimiliki tapi tidak dikendalikan penuh; turunnya modal ditempatkan OIH membuat nilai buku investasi ini sedikit mengecil, sementara hak suara dan bagian laba CSIS di OIH tidak berubah karena persentasenya tetap. Yang perlu dicermati selanjutnya adalah bagaimana koreksi nilai ini tercermin di laporan keuangan CSIS berikutnya, serta kinerja OIH sendiri sebagai penentu kontribusi laba entitas asosiasi itu ke CSIS ke depan.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penurunan Kepemilikan Saham Perseroan di PT Senkuit Internasional Hotel (“OIH”) yang merupakan Entitas Asosiasi Perseroan.",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "RUPS OIH memutuskan penurunan modal ditempatkan"
+   }
+  ]
+ },
+ {
+  "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
+  "category": "Aksi Korporasi",
+  "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
+  "deck": "Auditor meragukan kelangsungan usaha DFAM usai rugi Rp11,1 miliar, defisit Rp83,4 miliar, dan dugaan kecurangan KSO anak usaha senilai Rp32 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T20:24:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "laporan keuangan tahunan",
+   "going concern",
+   "kerja sama operasi"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian auditan untuk tahun yang berakhir 31 Desember 2025, yang diubah dan disajikan kembali dari laporan sebelumnya. Auditor independen, KAP Heliantono & Rekan dengan partner Junadi, memberikan opini wajar tanpa modifikasian, tetapi menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha. Perseroan mencatat rugi tahun berjalan Rp11.096.829.309, membuat defisit modalnya membengkak menjadi Rp83.414.111.884, sementara liabilitas jangka pendeknya melebihi aset lancarnya sebesar Rp57.757.414.049.",
+   "Laporan ini merupakan revisi dari laporan auditor sebelumnya bernomor 00083/3.0217/AU.1/03/1417-3/III/2026 tertanggal 30 Maret 2026, yang kini digantikan oleh laporan baru. Perubahan dilakukan untuk mengoreksi klasifikasi pinjaman bank dari Maybank yang seharusnya tercatat sebagai liabilitas jangka pendek, mengakui denda keterlambatan pembayaran atas fasilitas tersebut, serta menyesuaikan beban dan utang bunga sesuai konfirmasi dari Maybank. Penyajian kembali ini turut mengubah angka pada laporan posisi keuangan per 31 Desember 2024 dan 1 Januari 2024.",
+   "Salah satu hal audit utama yang disorot auditor adalah penyimpangan dalam pelaksanaan Kerja Sama Operasi (KSO) Dafam Tiga Putra, yang melibatkan anak usaha PT Dafam Maju Bersama (DMB) dan mitranya, PT Tiga Putra Rahma Perkasa (TPRP). Manajemen mengungkapkan penyimpangan yang terjadi sepanjang 2018 hingga September 2024, antara lain hasil penjualan yang tidak dilaporkan dalam laporan keuangan KSO, sertifikat tanah dan bangunan milik KSO yang ternyata sudah dijaminkan TPRP ke pihak lain tanpa sepengetahuan DMB, dan potensi tuntutan dari pelanggan. Manajemen memperkirakan DMB menanggung kerugian sedikitnya Rp32.002.878.452 dari persoalan ini.",
+   "Auditor juga menyoroti dua hal lain sebagai perhatian utama, yaitu penilaian persediaan proyek real estat yang nilainya mencapai Rp67.597.898.246 atau sekitar 30 persen dari total aset konsolidasian, serta risiko penurunan nilai aset tetap yang mayoritas berupa properti hotel dengan nilai tercatat neto Rp107.387.514.880 atau 47 persen dari total aset. Total aset konsolidasian Perseroan tercatat turun dari Rp240.499.475.751 pada akhir 2024 menjadi Rp226.979.270.548 pada akhir 2025. Surat pernyataan tanggung jawab atas laporan ini ditandatangani oleh Billy Dahlan selaku Direktur Utama pada 15 Desember 2026."
+  ],
+  "fotoAdegan": "Rows of unfinished housing units at a residential real estate project site in Central Java, overcast afternoon light, stacked construction materials nearby",
+  "takeaway": "Laporan ini negatif bagi DFAM, karena auditor independen secara eksplisit meragukan kemampuan perusahaan melanjutkan usahanya, setelah rugi setahun mencapai Rp11,1 miliar dan ditemukan dugaan kecurangan di kerja sama bisnis anak usahanya. Yang tersentuh adalah modal perusahaan atau ekuitas, yang kini minus Rp83,4 miliar, artinya kerugian yang menumpuk sudah menghabiskan seluruh modal yang disetor pemegang saham dan lebih. Pos lain yang tersentuh adalah kemampuan bayar jangka pendek, karena utang yang jatuh tempo dalam setahun ke depan lebih besar Rp57,8 miliar dibanding uang kas dan aset yang gampang dicairkan, dan pelaku pasar biasa menyoroti rasio semacam ini sebagai sinyal paling awal risiko gagal bayar. Di luar itu, anak usaha PT Dafam Maju Bersama diperkirakan menanggung kerugian sedikitnya Rp32 miliar dari kerja sama operasi dengan mitranya yang diduga menjual aset tanpa melaporkan hasilnya dan menjaminkan sertifikat tanah tanpa sepengetahuan perusahaan. Yang perlu dipantau berikutnya adalah bagaimana penyelesaian sengketa kerja sama operasi ini berlanjut dan apakah manajemen punya langkah konkret menutup kekurangan dana jangka pendek tersebut, karena dokumen ini sendiri belum menyebut tenggat atau rencana penyelesaiannya.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan"
+ },
+ {
   "slug": "bahlil-dorong-percepatan-fid-proyek-gas-masela-rp364-triliun",
   "category": "Energi",
   "title": "Bahlil Dorong Percepatan [FID] Proyek Gas Masela Rp364 Triliun",
@@ -29,6 +92,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah bukan proyek baru, melainkan dorongan pemerintah agar FID segera diambil, setelah desain teknis rampung Oktober 2026 dan konstruksi perimeter kilang sudah berjalan sejak Agustus 2026. Pihak yang langsung terdampak adalah INPEX Masela bersama mitranya Pertamina dan Petronas/Eni, perbankan yang sedang dijajaki untuk membiayai proyek Rp364 triliun ini, serta warga Kepulauan Tanimbar dan Maluku yang disebut pemerintah akan jadi sasaran utama penyerapan tenaga kerja. Rangkaian tahapan yang sudah berjalan, dari rampungnya desain, dimulainya konstruksi awal, sampai penjajakan pembiayaan bank, mengarah ke FID yang kemungkinan diambil dalam waktu dekat, karena tender konstruksi utama sudah dijadwalkan April 2027 dan biasanya baru bisa jalan setelah FID diteken. Yang akan memastikan arah ini adalah pengumuman resmi tanggal FID oleh pemerintah atau INPEX Masela, sebab siaran pers ini hanya menyebut percepatan tanpa memberi target waktu pasti kapan keputusan itu akan diambil.",
   "imageV": "mxq5fxdo"
+ },
+ {
+  "slug": "guna-jawab-surat-bursa-16-desember-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "GUNA Jawab Surat Bursa 16 Desember: [Tak Ada] Info Material",
+  "deck": "BEI minta penjelasan atas volatilitas saham GUNA, perseroan memastikan tak ada info material tersembunyi dan tak ada rencana aksi korporasi tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T19:51:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GUNA_E023A_bc63abb6-b292-4389-a30b-2839082b29c6-20261216195135.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GUNA",
+  "tags": [
+   "GUNA",
+   "keterbukaan informasi",
+   "volatilitas saham",
+   "BEI"
+  ],
+  "body": [
+   "PT Gunanusa Eramandiri Tbk (GUNA) menjawab surat Bursa Efek Indonesia Nomor S-15833/BEI.PP2/12-2026 tertanggal 16 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat balasan bernomor SE.070/GUNA-CORSEC/XII/2026 yang juga terbit 16 Desember 2026, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik dan dapat memengaruhi nilai saham maupun keputusan investasi pemodal.",
+   "Perseroan menegaskan telah memenuhi kewajiban keterbukaan informasi sesuai Peraturan Bursa Nomor I-E, dan tidak ada informasi wajib yang belum disampaikan. GUNA juga menyatakan sudah mengonfirmasi ke pemegang saham utama dan pengendali, dan tidak ada aktivitas atau rencana transaksi kepemilikan saham yang bersifat material di luar transaksi yang sudah dilaporkan sesuai ketentuan yang berlaku. Pemegang saham utama maupun pengendali disebut tidak memiliki rencana mengubah porsi kepemilikannya sehingga struktur pengendalian perseroan tetap sama.",
+   "Soal rencana aksi korporasi, perseroan menyatakan belum punya rencana dalam tiga bulan ke depan yang dapat memengaruhi status pencatatan sahamnya di BEI. Surat ditandatangani oleh Corporate Secretary GUNA, Widjoyo Prawirohardjo, dan ditujukan kepada Divisi Penilaian 2 BEI."
+  ],
+  "fotoAdegan": "Wide shot of an industrial factory complex in a manufacturing estate, workers in uniforms near loading docks, bright morning sunlight.",
+  "takeaway": "Jawaban ini netral bagi fundamental GUNA karena isinya murni penegasan bahwa tidak ada informasi baru yang mengubah nilai perusahaan, bukan kabar soal kinerja atau rencana bisnis baru. Yang disentuh di sini hanya soal pengendalian perusahaan: manajemen memastikan pemegang saham utama dan pengendali tidak berencana mengubah porsi kepemilikannya, sehingga susunan pemegang kendali tetap sama, bukan ekuitas, laba, atau arus kas. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga saham GUNA berlanjut sehingga BEI mengajukan pertanyaan susulan, serta apakah pernyataan tidak ada rencana aksi korporasi dalam tiga bulan ke depan ini bertahan, karena setiap perubahan wajib diumumkan ulang ke publik.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "byan-jawab-permintaan-bursa-soal-volatilitas-tak-ada-info-material",
@@ -260,6 +350,34 @@ var ARTICLES = [
   "takeaway": "Laporan ini kami nilai negatif bagi pemegang saham, karena yang terjadi bukan perbaikan kinerja melainkan koreksi ketiga atas kesalahan pencatatan, dan dalam prosesnya bursa masih menemukan masalah baru pada laporan arus kas perusahaan. Yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi ukuran kekayaan bersih bagi pemegang saham, dan di sini angkanya berubah bukan karena uang baru masuk melainkan karena kesalahan pembukuan diperbaiki; beban selisih kurs, yaitu untung-rugi akibat nilai tukar rupiah terhadap mata uang asing, juga direvisi turun drastis dari Rp21,29 miliar menjadi Rp3,25 miliar. Yang perlu dipantau berikutnya adalah apakah Bursa menerima penjelasan 16 Desember 2026 ini sebagai penutup atau kembali meminta koreksi atau penjelasan tambahan, mengingat ini sudah putaran ketiga, serta apakah laporan arus kas yang disinggung bursa akan ikut direvisi ulang secara resmi.",
   "sentimen": "negatif",
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupsu-wika-sukuk-tahap-ii-2022-restrukturisasi-masuk-agenda",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA Sukuk Tahap II 2022: [Restrukturisasi] Masuk Agenda",
+  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap II 2022 memperluas agenda rapat dengan usulan ubah jatuh tempo, nisbah bagi hasil, dan rasio keuangan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:07:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_29770a53-fffe-44bd-a4ce-3e9af5ff41c6-20261216180748.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "gagal bayar",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk (WIKA) menerbitkan ralat panggilan Rapat Umum Pemegang Sukuk (RUPSU) untuk Sukuk Mudharabah Berkelanjutan II WIKA Tahap II Tahun 2022, yang terdiri dari Seri A, Seri B, dan Seri C. Ralat ini mengubah agenda rapat yang semula hanya mencakup dua pembahasan, yaitu penjelasan WIKA soal kelalaian membayar Pendapatan Bagi Hasil ke-14 dan ke-15 Seri A serta ke-18 dan ke-19 Seri B dan Seri C, dan penentuan sikap pemegang sukuk atas penjelasan tersebut.",
+   "Dalam agenda yang baru, WIKA menambahkan usulan perubahan ketentuan dalam Perjanjian Perwaliamanatan, Akta No. 51 tanggal 21 Januari 2022 di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito. Perubahan yang diusulkan antara lain mengubah tanggal jatuh tempo sukuk, mengubah besaran pendapatan bagi hasil dan nisbah yang diterima pemegang sukuk, menunda jadwal pembayaran bagi hasil ke-14 dan ke-15 untuk Seri A serta ke-18 dan ke-19 untuk Seri B dan Seri C, mengubah rasio keuangan yang menjadi syarat perjanjian, dan menambah ketentuan baru soal pembatasan dan kewajiban WIKA sebagai emiten.",
+   "PT Bank Mega Tbk selaku wali amanat menegaskan bahwa tanggal, waktu, dan tempat RUPSU tetap mengikuti pengumuman sebelumnya yang diiklankan di surat kabar Harian Terbit pada 23 November 2026 dan Kontan pada 12 Desember 2026, hanya agendanya yang diperluas."
+  ],
+  "fotoAdegan": "Wide shot of an elevated highway construction site with tower cranes, workers in hard hats, cloudy sky, no signage visible.",
+  "takeaway": "Laporan ini condong negatif bagi WIKA, karena memperluas rencana restrukturisasi utang sukuk ke tranche lain, Tahap II Tahun 2022, setelah sebelumnya tranche Tahap I Tahun 2021 juga mengajukan perubahan serupa. Usulan mengubah jatuh tempo, nisbah bagi hasil, dan rasio keuangan dalam perjanjian perwaliamanatan ini menyentuh arus kas dan beban keuangan perusahaan, karena menentukan kapan dan berapa besar WIKA harus membayar kembali dana yang dihimpun dari sukuk serta syarat keuangan apa yang wajib dipenuhi agar tidak dianggap melanggar perjanjian. Yang perlu dipantau berikutnya adalah keputusan pemegang sukuk Seri A, Seri B, dan Seri C dalam RUPSU yang jadwalnya mengikuti pengumuman di Kontan 12 Desember 2026, karena hasil rapat itu akan menentukan apakah tunggakan bagi hasil dan jatuh tempo sukuk ini benar-benar ditunda atau direstrukturisasi.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022"
  },
  {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
@@ -5979,8 +6097,8 @@ var ARTICLES = [
  {
   "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSU WIKA Sukuk Tahap II 30 Des: Gagal Bayar Bagi Hasil ke-23",
-  "deck": "Panggilan resmi RUPSU Sukuk Mudharabah WIKA Tahap II 2021 mengungkap gagal bayar bagi hasil ke-23 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB di Jakarta.",
+  "title": "RUPSU WIKA 21 Desember: Sukuk II Tahap I 2021 Ikut [Ubah Tempo]",
+  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap I 2021 memperluas agenda 21 Desember, kini juga usulkan ubah jatuh tempo, bagi hasil, jadwal bayar, dan rasio keuangan, mengikuti pola seri lain.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T10:59:40",
@@ -5994,13 +6112,13 @@ var ARTICLES = [
    "sukuk"
   ],
   "body": [
-   "PT Wijaya Karya (Persero) Tbk melalui wali amanat PT Bank Mega Tbk resmi memanggil Rapat Umum Pemegang Sukuk (RUPSU) untuk Sukuk Mudharabah Berkelanjutan I Wijaya Karya Tahap II Tahun 2021, dijadwalkan Rabu, 30 Desember 2026 pukul 14.00 WIB di WIKA Tower 2, Jakarta Timur. Panggilan ini mengungkap bahwa WIKA lalai membayar Pendapatan Bagi Hasil ke-23 untuk Seri A, B, dan C sukuk tersebut. Agenda rapat meminta pemegang sukuk menentukan sikap atas usulan WIKA: perubahan jatuh tempo, perubahan nisbah dan besaran bagi hasil, penundaan jadwal pembayaran bagi hasil ke-23, serta pelonggaran rasio keuangan yang wajib dijaga perusahaan.",
-   "Sukuk Tahap II 2021 ini adalah satu dari empat seri obligasi dan sukuk yang panggilan rapatnya baru diterbitkan WIKA sejak 16 Desember 2026, selain Obligasi Berkelanjutan III Tahap I 2022, Obligasi Berkelanjutan I Tahap II 2021, dan Obligasi Berkelanjutan I Tahap I 2020. Untuk seri Obligasi Tahap I 2020, RUPO digelar pada hari yang sama, 30 Desember 2026, tetapi pukul 16.00 WIB, dengan usulan serupa menyangkut gagal bayar Bunga ke-24.",
-   "Rangkaian panggilan rapat ini menambah daftar yang sudah lebih dulu dijadwalkan: RUPSU tiga seri Sukuk Mudharabah Berkelanjutan II dan III WIKA pada 21 Desember 2026, serta RUPO-RUPSU Sukuk Mudharabah Berkelanjutan I Tahap I 2020 dan Obligasi Berkelanjutan II Tahap I dan II pada 22 Desember 2026. Dengan tambahan ini, sedikitnya sepuluh seri obligasi dan sukuk WIKA kini masuk proses permintaan restrukturisasi, di tengah status gagal bayar yang membuat Pefindo memangkas rating sejumlah seri WIKA ke idD dan sahamnya masih disuspensi Bursa Efek Indonesia.",
-   "RUPSU ini sah jika dihadiri pemegang sukuk yang mewakili minimal tiga perempat dari sukuk yang belum lunas, dan keputusannya baru mengikat jika disetujui minimal tiga perempat dari yang hadir. Pemegang sukuk yang berhak hadir adalah yang namanya tercatat di Kustodian Sentral Efek Indonesia empat hari kerja sebelum rapat."
+   "PT Wijaya Karya (Persero) Tbk melalui wali amanat PT Bank Mega Tbk kembali mengoreksi panggilan Rapat Umum Pemegang Sukuk (RUPSU), kali ini untuk Sukuk Mudharabah Berkelanjutan II Tahap I Tahun 2021. Dalam ralat yang terbit 16 Desember 2026, agenda yang semula hanya meminta pemegang sukuk menentukan sikap atas gagal bayar Bagi Hasil ke-20 Seri B dan C, Bagi Hasil ke-21 Seri C, serta kewajiban membayar kembali pokok atau Dana Sukuk Seri B, kini diperluas. Pemegang sukuk juga akan menentukan sikap atas usulan perubahan jatuh tempo, perubahan besaran bagi hasil, perubahan dan/atau penundaan jadwal pembayaran bagi hasil yang gagal dibayar itu, pelonggaran rasio keuangan yang wajib dijaga WIKA, serta perubahan pembatasan dan kewajiban lain emiten dalam perjanjian perwaliamanatan.",
+   "Perluasan ini mengikuti pola yang sama dengan Sukuk Mudharabah Berkelanjutan I Tahap I 2020 serta Obligasi Berkelanjutan II Tahap I 2021 dan Tahap II 2022, yang agendanya lebih dulu diperluas dengan usulan serupa untuk rapat gabungan 22 Desember 2026. Dengan ralat terbaru ini, RUPSU Sukuk II Tahap I 2021 yang dijadwalkan 21 Desember 2026 kini juga membawa agenda sejenis: usul ubah jatuh tempo, bagi hasil, jadwal pembayaran, dan rasio keuangan.",
+   "Sukuk ini adalah satu dari sedikitnya sepuluh seri obligasi dan sukuk WIKA yang tengah diproses restrukturisasi menyusul gagal bayar beruntun. Selain RUPSU Sukuk Mudharabah Berkelanjutan II dan III pada 21 Desember 2026, rapat gabungan untuk Sukuk I Tahap I 2020 serta Obligasi II Tahap I dan Tahap II digelar 22 Desember 2026, disusul empat RUPO-RUPSU tambahan pada 30 Desember 2026 di WIKA Tower 2, Jakarta Timur, masing-masing untuk Obligasi Berkelanjutan III Tahap I 2022, Obligasi Berkelanjutan I Tahap II 2021, Sukuk Mudharabah Berkelanjutan I Tahap II 2021, dan Obligasi Berkelanjutan I Tahap I 2020.",
+   "Rangkaian gagal bayar ini membuat Pefindo memangkas peringkat sejumlah seri obligasi dan sukuk WIKA ke idD, dan saham WIKA masih disuspensi Bursa Efek Indonesia."
   ],
   "fotoAdegan": "Cranes standing idle over an unfinished building site in Jakarta, overcast sky, construction scaffolding in foreground",
-  "takeaway": "Laporan ini condong negatif bagi WIKA, karena memastikan bahwa satu lagi instrumennya, Sukuk Mudharabah Tahap II 2021, gagal membayar kewajiban rutinnya, kali ini pada bagi hasil ke-23 untuk tiga serinya sekaligus, pola yang sama dengan gagal bayar bunga di seri-seri obligasi lain. Pos yang tersentuh adalah arus kas dan beban bagi hasil, semacam \"bunga\" dalam skema syariah yang dijanjikan WIKA ke pemegang sukuknya, karena setiap penundaan dan perubahan nisbah menambah kewajiban yang harus dirundingkan ulang dan memperpanjang ketidakpastian soal kapan kas perusahaan kembali longgar. Yang perlu dipantau adalah hasil RUPSU ini pada 30 Desember 2026 pukul 14.00 WIB, bersamaan dengan RUPO Obligasi Tahap I 2020 pada hari sama pukul 16.00 WIB, menyusul hasil rapat untuk enam seri lain yang lebih dulu dijadwalkan 21 dan 22 Desember 2026.",
+  "takeaway": "Perluasan agenda RUPSU Sukuk Mudharabah II WIKA Tahap I 2021 ini condong negatif, karena kini hampir seluruh seri utangnya, termasuk kewajiban bayar kembali pokok atau Dana Sukuk Seri B yang baru terungkap di sini, ikut diajukan usulan ubah tempo dan bagi hasil, menandakan tekanan gagal bayar sudah meluas, bukan lagi kasus beberapa seri saja. Pos yang tersentuh adalah arus kas, yaitu kewajiban rutin WIKA membayar bagi hasil dan mengembalikan pokok sukuk ke pemegangnya, serta rasio keuangan yang wajib dijaga dalam perjanjian perwaliamanatan; pelonggaran rasio ini berarti syarat yang tadinya ketat kini dilonggarkan supaya WIKA tidak dianggap melanggar perjanjian, tanda arus kas perusahaan masih tertekan. Yang perlu dipantau adalah hasil pemungutan suara pemegang Sukuk II Tahap I 2021 pada RUPSU 21 Desember 2026, yang kini menyertakan usulan ubah tempo, bagi hasil, dan rasio keuangan, sebelum giliran rapat gabungan 22 Desember untuk Sukuk I 2020 dan Obligasi II, serta rapat tambahan 30 Desember untuk empat seri lain.",
   "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022",
@@ -6012,6 +6130,14 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-22",
     "acara": "RUPO-RUPSU Sukuk I dan Obligasi Berkelanjutan II Tahap I-II WIKA"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO Obligasi Berkelanjutan III Tahap I 2022 WIKA, pukul 09.00 WIB"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO Obligasi Berkelanjutan I Tahap II 2021 WIKA, pukul 11.00 WIB"
    },
    {
     "tanggal": "2026-12-30",
@@ -6040,9 +6166,45 @@ var ARTICLES = [
     "ringkas": "Panggilan RUPSU mengungkap WIKA gagal bayar bagi hasil ke-23 Sukuk Tahap II 2021 Seri A, B, C, rapat digelar 30 Desember pukul 14.00 WIB.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_0dfa79c4-bdf2-4190-83a3-3dd0fc876a89-20261216181216.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya PANGGILAN RAPAT UMUM PEMEGANG SUKUK (“RUPSU&#34;) SUKUK MUDHARABAH BERKELANJUTAN I WIJAYA KARYA TAHAP II TAHUN 2021"
+   },
+   {
+    "tanggal": "2026-12-16T18:11:41",
+    "ringkas": "WIKA memanggil RUPO baru Obligasi I Tahap II 2021, 30 Desember pukul 11.00 WIB, gagal bayar Bunga ke-23 Seri A, B, C.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_c1f25c6a-391b-4a42-b1aa-998993196f0f-20261216181143.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI (“RUPO”) OBLIGASI BERKELANJUTAN I WIJAYA KARYA TAHAP II TAHUN 2021"
+   },
+   {
+    "tanggal": "2026-12-16T18:11:16",
+    "ringkas": "WIKA memanggil RUPO baru Obligasi III Tahap I 2022, 30 Desember pukul 09.00 WIB, gagal bayar Bunga ke-16, melengkapi empat rapat sehari itu.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_887025c7-15e7-4995-8a19-36faecce0214-20261216181117.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI (“RUPO”) OBLIGASI BERKELANJUTAN III WIJAYA KARYA TAHAP I TAHUN 2022"
+   },
+   {
+    "tanggal": "2026-12-16T18:10:48",
+    "ringkas": "WIKA memperluas agenda RUPO Obligasi Berkelanjutan II Tahap II 2022 (22 Desember), kini juga usulkan ubah jatuh tempo, bunga, dan rasio keuangan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_2392976a-fea1-4b38-be8c-c3d9dde82876-20261216181050.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022"
+   },
+   {
+    "tanggal": "2026-12-16T18:10:21",
+    "ringkas": "Agenda RUPO Obligasi II WIKA Tahap I 2021 ikut diperluas, usulkan ubah jatuh tempo, bunga, dan rasio keuangan, mengikuti pola Tahap II 2022.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_d1ff1dd9-e23f-4d2e-911c-8c5885eb009f-20261216181022.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG OBLIGASI BERKELANJUTAN II WIJAYA KARYA TAHAP I TAHUN 2021"
+   },
+   {
+    "tanggal": "2026-12-16T18:09:18",
+    "ringkas": "Agenda RUPSU Sukuk I Tahap I 2020 WIKA diperluas, kini juga usulkan ubah jatuh tempo, bagi hasil, dan rasio keuangan, mengikuti pola Obligasi II.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_e3fb4dcb-641e-4b89-9e59-f5e73a1f35cd-20261216180919.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN I WIJAYA KARYA TAHAP I TAHUN 2020"
+   },
+   {
+    "tanggal": "2026-12-16T18:08:47",
+    "ringkas": "Agenda RUPSU Sukuk II Tahap I 2021 WIKA (21 Desember) ikut diperluas dengan usulan ubah tempo, bagi hasil, dan rasio keuangan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_eb798bd7-5ce3-4d69-9e06-ea79be784b58-20261216180849.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN II WIJAYA KARYA TAHAP I TAHUN 2021"
    }
   ],
-  "diperbarui": "2026-12-16T18:12:15"
+  "diperbarui": "2026-12-16T18:08:47"
  },
  {
   "slug": "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
@@ -10026,8 +10188,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PTIS 11 Des: [Lokasi] Pindah ke Hotel Kelapa Gading",
-  "deck": "Indo Straits mengoreksi lokasi Public Expose Tahunan 11 Desember 2026, dari kantor pusat ke Hotel All Sedayu Kelapa Gading pukul 10.30 WIB.",
+  "title": "Public Expose PTIS 11 Desember: [Rampung] Tanpa Tanya Jawab",
+  "deck": "Indo Straits melaporkan Public Expose Tahunan 2026 sudah berlangsung 11 Desember di Hotel All Sedayu Kelapa Gading, dihadiri 20 media dan investor, tanpa satu pun pertanyaan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T22:04:00",
@@ -10038,16 +10200,16 @@ var ARTICLES = [
    "PTIS",
    "Indo Straits",
    "Public Expose",
-   "Koreksi Lokasi"
+   "Laporan Keterbukaan Informasi"
   ],
   "body": [
-   "PT Indo Straits Tbk (PTIS) mengoreksi lokasi pelaksanaan Public Expose Tahunan 2026. Semula dijadwalkan di kantor pusat perusahaan, Graha Kirana Building lantai 15, Jalan Yos Sudarso Kavling 88, Jakarta Utara, acara kini dipindah ke Sulawesi Room, Hotel All Sedayu Kelapa Gading, MOI Lobby 5 Boulevard Barat, Kelapa Gading, Jakarta Utara. Tanggal pelaksanaan tetap 11 Desember 2026, dengan jam yang kini dipastikan pukul 10.30 WIB secara tatap muka.",
-   "Koreksi ini hanya menyangkut tempat dan jam acara, tidak mengubah agenda maupun materi yang akan dibahas. Materi Public Expose yang sebelumnya disampaikan tetap berlaku, termasuk kinerja sembilan bulan pertama 2026 di mana margin laba kotor naik dari 16 persen menjadi 16,7 persen dan margin laba bersih melonjak dari 0,3 persen menjadi 2,3 persen. EBITDA, yakni laba usaha sebelum dikurangi bunga, pajak, dan penyusutan, naik 7,2 persen dari US$3,16 juta menjadi US$3,38 juta.",
-   "Untuk keseluruhan tahun 2026, manajemen tetap menargetkan pendapatan US$14,18 juta hingga US$14,82 juta serta laba bersih US$0,46 juta hingga US$0,48 juta, setelah perusahaan membukukan rugi bersih pada 2025. Aset lancar perusahaan per September 2026 bertambah 26 persen, terutama karena piutang usaha dari pihak berelasi melonjak 485 persen, sementara piutang dari pihak ketiga sudah lunas seluruhnya. Rasio lancar tercatat 2,20 kali, sedangkan ROA dan ROE masih tipis di 0,8 persen dan 1,5 persen.",
+   "PT Indo Straits Tbk (PTIS) melaporkan ke Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah dilaksanakan pada Jumat, 11 Desember 2026, pukul 10.30 hingga 10.46 WIB, di Ruang Sulawesi, Hotel All Sedayu, Mall of Indonesia Lobby 5, Kelapa Gading, Jakarta Utara. Acara dihadiri Direktur Utama Tan Kim Leng dan Direktur M. Lendi Basarah mewakili manajemen, serta 20 orang media dan investor. Materi kinerja dipaparkan oleh Corporate Secretary Christober Fernandes. Dalam sesi tanya jawab, tidak ada satu pun pertanyaan yang diajukan peserta sebelum acara ditutup.",
+   "Sebelumnya, perusahaan sempat mengoreksi lokasi acara ini dari kantor pusat di Graha Kirana Building menjadi Hotel All Sedayu Kelapa Gading, dengan jam yang dipastikan pukul 10.30 WIB. Agenda yang dipaparkan adalah kinerja perusahaan sampai dengan kuartal III 2026, sesuai materi yang sudah diumumkan sebelum acara berlangsung.",
+   "Materi yang dipaparkan masih sama dengan yang sudah diumumkan sebelumnya, yakni margin laba kotor naik dari 16 persen menjadi 16,7 persen dan margin laba bersih melonjak dari 0,3 persen menjadi 2,3 persen pada sembilan bulan pertama 2026. EBITDA, yaitu laba usaha sebelum dikurangi bunga, pajak, dan penyusutan, naik 7,2 persen dari US$3,16 juta menjadi US$3,38 juta. Untuk keseluruhan tahun 2026, manajemen tetap menargetkan pendapatan US$14,18 juta hingga US$14,82 juta serta laba bersih US$0,46 juta hingga US$0,48 juta, setelah perusahaan merugi pada 2025. Piutang usaha dari pihak berelasi yang melonjak 485 persen turut menjadi bagian materi yang dipaparkan, sementara piutang dari pihak ketiga sudah lunas seluruhnya.",
    "Dalam RUPS Tahunan 19 Juni 2026, pemegang saham sudah menyetujui laporan keuangan 2025 yang diaudit dengan opini wajar tanpa pengecualian material, dan menyepakati seluruh rugi 2025 dibukukan sebagai akumulasi defisit tanpa pembagian dividen."
   ],
   "fotoAdegan": "Excavators and dump trucks working an open-pit coal mine in Kalimantan, dusty haze, heavy machinery under overcast sky",
-  "takeaway": "Laporan ini netral bagi Indo Straits, karena koreksi ini hanya mengubah tempat dan jam Public Expose, bukan substansi kinerja atau proyeksi keuangan yang sudah diumumkan sebelumnya. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh oleh koreksi administratif ini, sehingga perhatian investor tetap pada materi yang sudah ada, yakni perbaikan margin laba dan EBITDA yang masih berjalan beriringan dengan ROA dan ROE di bawah 2 persen akibat akumulasi defisit dari rugi 2025. Lonjakan piutang usaha dari pihak berelasi sebesar 485 persen juga masih pantas ditanyakan asal usulnya. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 11 Desember 2026 pukul 10.30 WIB di Sulawesi Room, Hotel All Sedayu Kelapa Gading, saat investor bisa menagih penjelasan soal piutang pihak berelasi tersebut dan progres pencapaian target pendapatan US$14,18-14,82 juta serta laba bersih US$0,46-0,48 juta untuk tahun ini.",
+  "takeaway": "Laporan ini netral bagi Indo Straits, karena isinya sebatas bukti kepatuhan bahwa Public Expose sudah dilaksanakan, bukan informasi kinerja atau keuangan baru yang mengubah penilaian atas perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, karena dokumen ini hanya mencatat jalannya acara, bukan angka baru. Yang justru patut dicatat, dari 20 peserta yang hadir tidak ada satu pun pertanyaan yang diajukan, sehingga isu piutang usaha dari pihak berelasi yang melonjak 485 persen belum mendapat klarifikasi terbuka di forum ini. Yang perlu dipantau berikutnya adalah laporan keuangan tahun penuh 2026, untuk melihat apakah realisasi pendapatan dan laba bersih mendekati target US$14,18-14,82 juta dan US$0,46-0,48 juta yang sudah dipaparkan manajemen.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10063,9 +10225,15 @@ var ARTICLES = [
     "ringkas": "PTIS mengoreksi lokasi Public Expose 11 Desember 2026 dari kantor pusat ke Hotel All Sedayu Kelapa Gading, pukul 10.30 WIB.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_9e1c6437-f974-4cf2-a38b-da66b25573bb-20261209215222.pdf",
     "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-16T22:01:50",
+    "ringkas": "Public Expose PTIS 11 Desember rampung dalam 16 menit, dihadiri 20 orang, tanpa satu pun pertanyaan dari peserta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PTIS_E003_887b59e9-9113-4efb-9196-e9ec0dfd4a6c-20261216220151.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-09T21:52:20"
+  "diperbarui": "2026-12-16T22:01:50"
  },
  {
   "slug": "water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda",
@@ -13129,8 +13297,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-enrg-laba-bersih-9m26-naik-31-ke-us-72-8-juta",
   "category": "Aksi Korporasi",
-  "title": "Paparan Publik ENRG: [Revisi] Cadangan HighPeak Jadi 288 Juta Barel",
-  "deck": "Materi Paparan Publik ENRG direvisi sehari sebelum acara 11 Desember: cadangan 2P HighPeak Energy dikoreksi dari 433 juta jadi 288 juta barel.",
+  "title": "Paparan Publik ENRG: CAPEX 2027 US$300 Juta Didanai [Right Issue]",
+  "deck": "Laporan hasil Public Expose 11 Desember: ENRG paparkan CAPEX 2027 US$300 juta dari kas internal dan right issue, saldo rugi susut jadi US$211 juta per September 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T15:09:21",
@@ -13139,19 +13307,20 @@ var ARTICLES = [
   "emiten": "ENRG",
   "tags": [
    "ENRG",
-   "Paparan Publik",
-   "HighPeak Energy",
-   "Cadangan Migas"
+   "Public Expose",
+   "Energi Mega Persada",
+   "HighPeak Energy"
   ],
   "body": [
-   "PT Energi Mega Persada Tbk (ENRG) merevisi materi Paparan Publik Tahunan 2026 yang sebelumnya disampaikan ke Bursa Efek Indonesia, hanya sehari sebelum acara itu digelar pada 11 Desember 2026. Revisi disampaikan melalui surat tertanggal 10 Desember 2026, yang mengubah empat halaman presentasi, yakni halaman 6, 20, 22, dan 23. Perubahan paling berarti ada di halaman 23: cadangan terbukti dan terukur (2P) milik HighPeak Energy (HPK), perusahaan migas Amerika Serikat yang baru mendapat investasi US$200 juta dari EMP, dikoreksi turun menjadi 288 juta barel setara minyak dari sebelumnya dilaporkan 433 juta barel. Materi revisi juga mencantumkan cadangan kontinjensi (2C) HPK sebesar 102 juta barel, serta produksi neto 45.300 barel setara minyak per hari, dengan 64 persen berupa minyak mentah dan 83 persen berupa cairan (liquids, gabungan minyak dan NGL).",
-   "Luas lahan neto HPK di Midland Basin, Texas, tetap tercatat 140.439 acre, tidak berubah dari materi sebelumnya. Struktur investasi EMP di HPK juga tidak berubah: EMP menanamkan US$200 juta dalam bentuk Series A Convertible Preferred Stock yang memberi dividen tahunan 6 sampai 10 persen, bisa dibayar tunai atau dalam bentuk saham (Paid in Kind), hak menominasikan satu direktur di jajaran HPK, serta opsi redemption pada tahun ketiga yang memberi EMP imbal hasil setara 10 persen IRR, ukuran keuntungan investasi tahunan yang disetarakan.",
-   "Dari sisi kinerja keuangan EMP sendiri, revisi ini tidak mengubah satu pun angka. Penjualan bersih sembilan bulan 2026 tetap US$426 juta, naik 18 persen dari periode yang sama tahun lalu, dengan laba bersih tumbuh 31 persen menjadi US$72,8 juta. Ekuitas neto naik 11 persen menjadi US$915,6 juta per September 2026, sementara rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,36 kali setelah EMP melunasi sebagian pinjaman meski mulai mencatatkan obligasi baru senilai US$132,4 juta. Realisasi belanja modal sampai September 2026 juga tetap US$143,9 juta, terbesar di PSC Malacca Strait dan PSC Bentu.",
-   "Paparan Publik Tahunan 2026 ENRG dijadwalkan berlangsung 11 Desember 2026, dengan pembicara Edoardus Ardianto selaku Wakil Direktur Utama dan CFO, serta Herwin W. Hidayat selaku Head of Investor Relations. Rencana paparan publik ini pertama disampaikan melalui surat 26 November 2026, sebelum materinya direvisi sehari sebelum acara berlangsung."
+   "PT Energi Mega Persada Tbk (ENRG) menyampaikan laporan hasil Public Expose Tahunan 2026 yang digelar Jumat, 11 Desember 2026 pukul 14.00 WIB melalui Zoom, dihadiri 43 peserta di luar manajemen dan karyawan Perseroan. Panelis yang hadir adalah Edoardus Ardianto (Wakil Direktur Utama), Kelik R. Suharya (Direktur), dan Herwin W. Hidayat (Investor Relations Advisor). Dalam sesi tanya jawab, manajemen memastikan kebutuhan belanja modal (capex) 2027 sekitar US$300 juta untuk program 13 sumur eksplorasi dan 31 sumur pengembangan yang sudah disetujui SKK Migas, didanai dari kas internal dan sisa dana hasil right issue yang rampung Oktober 2026.",
+   "Soal investasi US$200 juta ENRG di HighPeak Energy (HPK) dalam bentuk saham preferen konversi (Convertible Preferred Stock), manajemen menjelaskan Perseroan punya jaminan modal penuh senilai US$200 juta dengan imbal hasil setara 10 persen per tahun (IRR), sehingga nilai pokok investasi relatif terlindungi. Saat masa CPS berakhir 5,5 tahun lagi, ENRG punya tiga opsi: mengonversi jadi saham biasa HighPeak, menebus (redemption) investasinya, atau menjual sahamnya ke pihak ketiga. Dividen dari HighPeak diterima setiap tiga bulan, dan pada tahun pertama jika dibayar tunai setara 6 persen dari nilai investasi, atau tambahan kas sekitar US$12 juta sebelum pajak bagi ENRG.",
+   "Mengenai dividen untuk pemegang saham ENRG sendiri, manajemen menyebut saldo laba Perseroan, yakni akumulasi untung rugi sejak awal berdiri, masih minus sekitar US$211 juta per September 2026, membaik dari minus US$285 juta pada tahun sebelumnya. Secara hukum, ENRG baru bisa membagikan dividen setelah saldo laba ini kembali positif.",
+   "Dari sisi operasional, harga jual gas Perseroan naik menjadi US$7,08 per MMBTU per September 2026, dari US$6,79 per MMBTU pada periode yang sama 2025, sementara produksi minyak kotor (gross) naik dari sekitar 7.800 barel per hari pada kuartal kedua menjadi hampir 9.000 barel per hari pada kuartal ketiga dan keempat. Manajemen menyebut 80 persen produksi Perseroan berupa gas dengan harga dan volume tetap sesuai kontrak, sehingga fluktuasi harga minyak US$1 hanya memengaruhi pendapatan dan EBITDA kurang dari 1 persen. Proyek gas Gebang ditargetkan berproduksi 40 juta kaki kubik per hari pada tahap pertama 2027, bertambah 60 juta kaki kubik per hari pada tahap kedua 2029-2030, sehingga totalnya diharapkan mencapai 100 juta kaki kubik per hari dalam tiga tahun. Perseroan menyatakan belum berencana mengakuisisi aset hilir migas baru, termasuk terkait Blok Kangen.",
+   "Laporan ini melengkapi rangkaian Paparan Publik Tahunan 2026 ENRG, yang materinya sempat direvisi sehari sebelum acara, pada 10 Desember 2026, mengoreksi cadangan 2P HighPeak Energy dari 433 juta menjadi 288 juta barel setara minyak. Kinerja keuangan ENRG sendiri per September 2026 tidak berubah dari materi itu: penjualan bersih naik 18 persen dan laba bersih tumbuh 31 persen secara tahunan, dengan EBITDA naik 23 persen seperti dikonfirmasi ulang dalam sesi tanya jawab ini."
   ],
   "fotoAdegan": "Workers inspecting pipelines and wellhead equipment at an onshore oil field in Sumatra, early morning light, hard hats visible",
-  "takeaway": "Koreksi materi ini condong netral bagi ENRG sendiri, karena seluruh angka kinerja keuangan perseroan, dari penjualan, laba, sampai rasio utang, tidak berubah sedikit pun; yang direvisi hanya data pendukung mengenai aset HighPeak Energy di Amerika Serikat. Yang tersentuh adalah cadangan 2P, yakni volume minyak dan gas yang secara teknis dan ekonomi punya kemungkinan besar bisa diambil dan dijual, salah satu ukuran utama investor menilai seberapa besar nilai aset yang dibeli EMP senilai US$200 juta itu; koreksi dari 433 juta menjadi 288 juta barel berarti dasar penilaian itu mengecil sekitar sepertiga, meski luas lahan dan nilai investasi tidak berubah. Yang perlu dipantau berikutnya adalah pelaksanaan Paparan Publik Tahunan 2026 pada 11 Desember 2026, saat manajemen EMP berkesempatan menjelaskan langsung kepada investor penyebab revisi angka cadangan HighPeak Energy ini.",
-  "sentimen": "netral",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi ENRG, karena sinyalnya searah: produksi minyak naik, harga jual gas naik, defisit saldo laba menyusut, dan belanja modal 2027 dipastikan tidak membutuhkan utang baru karena sudah ditutup dari kas internal dan sisa dana right issue. Yang tersentuh adalah saldo laba, yakni akumulasi untung rugi perusahaan sejak berdiri, yang masih minus US$211 juta per September 2026 meski membaik dari minus US$285 juta setahun sebelumnya; angka ini penting karena secara hukum ENRG baru boleh membagi dividen kepada pemegang saham setelah saldo laba ini kembali positif. Arus kas Perseroan juga ikut dibahas: capex 2027 senilai US$300 juta ditutup dari kas internal dan right issue, sementara investasi US$200 juta di HighPeak Energy dilindungi jaminan modal penuh dengan imbal hasil setara 10 persen per tahun, sehingga risiko kerugian pokok investasi itu relatif terbatas bagi ENRG. Yang perlu dipantau berikutnya adalah realisasi program pengeboran 13 sumur eksplorasi dan 31 sumur pengembangan sepanjang 2027, laju penyusutan saldo laba menuju positif, serta keputusan ENRG atas opsi konversi, redemption, atau penjualan saham HighPeak saat masa Convertible Preferred Stock itu berakhir 5,5 tahun mendatang.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -13166,9 +13335,15 @@ var ARTICLES = [
     "ringkas": "Materi paparan publik ENRG direvisi: cadangan 2P HighPeak dikoreksi dari 433 juta menjadi 288 juta barel, angka keuangan EMP sendiri tidak berubah.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ENRG_E003_ee272630-8baa-4880-9eac-e1a38992d6ed-20261210114011.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-16T19:39:18",
+    "ringkas": "Hasil Public Expose ENRG ungkap rencana CAPEX 2027 US$300 juta didanai kas internal dan right issue, serta saldo rugi menyusut jadi US$211 juta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENRG_E003_a262fbfc-f016-4acd-ae2f-731f79b911b4-20261216193922.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-10T11:40:09"
+  "diperbarui": "2026-12-16T19:39:18"
  },
  {
   "slug": "unic-sewa-tangki-timbun-rp4-09-miliar-ke-kias-transaksi-afiliasi",
@@ -100571,8 +100746,8 @@ var ARTICLES = [
  {
   "slug": "ptro-rencanakan-rights-issue-170-juta-saham-dilusi-1-66",
   "category": "Aksi Korporasi",
-  "title": "PTRO Rencanakan Rights Issue 170 Juta Saham, Dilusi [1,66%]",
-  "deck": "Petrosea berencana menerbitkan maksimal 170 juta saham baru lewat skema hak memesan efek terlebih dahulu, dengan dilusi maksimal 1,66 persen bagi pemegang saham yang tidak ikut serta.",
+  "title": "Right Issue PTRO 168,1 Juta Saham: [Jadwal] HMETD 16-22 Maret 2027",
+  "deck": "Petrosea menerbitkan prospektus ringkas rights issue: maksimal 168,1 juta saham baru, dilusi 1,64%, dengan pemegang saham utama KJP berkomitmen jadi pembeli siaga.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T11:04:04",
@@ -100581,18 +100756,63 @@ var ARTICLES = [
   "emiten": "PTRO",
   "tags": [
    "PTRO",
-   "rights issue",
-   "PMHMETD",
+   "right issue",
+   "HMETD",
    "Petrosea"
   ],
   "body": [
-   "PT Petrosea Tbk (PTRO) menyampaikan keterbukaan informasi kepada pemegang saham terkait rencana penambahan modal dengan memberikan hak memesan efek terlebih dahulu (PMHMETD) atau yang biasa disebut rights issue. Perseroan berencana menerbitkan sebanyak-banyaknya 170.000.000 saham baru dengan nilai nominal Rp5 per saham, setara maksimal 1,69 persen dari jumlah modal yang sudah ditempatkan dan disetor saat ini. Saham baru tersebut memiliki hak yang sama dengan saham lama, termasuk hak suara dan hak menerima dividen, dan akan dicatatkan di Bursa Efek Indonesia.",
-   "Rencana ini masih menunggu persetujuan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada Senin, 23 November 2026, pukul 10.00 WIB di Wisma Barito Pacific, Jakarta Barat. Setelah mendapat restu RUPSLB, Petrosea akan mengajukan pernyataan pendaftaran kepada OJK, dan PMHMETD baru bisa dijalankan setelah pernyataan itu dinyatakan efektif, dengan batas waktu maksimal 12 bulan sejak persetujuan RUPSLB. Harga pelaksanaan hak dan jumlah final saham yang akan diterbitkan belum diumumkan, dan baru akan dirinci dalam prospektus yang terbit kemudian.",
-   "Dana hasil rights issue ini, setelah dikurangi biaya emisi, rencananya dipakai sebagai modal kerja untuk proyek rekayasa dan konstruksi yang menjadi bisnis inti Petrosea. Perseroan menyebut dilusi kepemilikan bagi pemegang saham yang tidak menggunakan haknya bisa mencapai maksimal 1,66 persen."
+   "PT Petrosea Tbk (PTRO) menerbitkan prospektus ringkas untuk rencana penawaran umum terbatas atau rights issue pada 16 Desember 2026, menyusul persetujuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 23 November 2026. Perseroan memastikan akan menerbitkan saham baru sebanyak-banyaknya 168.100.800 lembar, setara maksimal 1,69 persen dari modal yang sudah ditempatkan dan disetor saat ini, dengan dilusi bagi pemegang saham yang tidak ikut menebus haknya maksimal 1,64 persen, turun tipis dari perkiraan awal 1,66 persen yang diumumkan Oktober lalu.",
+   "Skemanya, setiap pemegang 60 saham lama berhak atas 1 hak memesan efek terlebih dahulu (HMETD) yang bisa ditukar dengan 1 saham baru. HMETD akan diperdagangkan dan dilaksanakan mulai 16 hingga 22 Maret 2027, dengan tanggal pencatatan pemegang saham yang berhak (recording date) pada 4 Maret 2027 dan distribusi HMETD pada 5 Maret 2027. Pernyataan pendaftaran rights issue ini ditargetkan efektif dari Otoritas Jasa Keuangan pada 22 Februari 2027.",
+   "PT Kreasi Jasa Persada (KJP), pemegang 45,44 persen saham Petrosea dan pemegang saham utama perseroan, berkomitmen melaksanakan seluruh haknya sebanyak 76.389.900 HMETD dan sekaligus menjadi pembeli siaga yang akan menyerap sisa saham yang tidak diambil pemegang saham lain, maksimal 50.611.400 saham. Kecukupan dananya sudah dibuktikan lewat surat referensi dari PT Bank Mandiri (Persero) Tbk.",
+   "Dana hasil rights issue ini, seperti disampaikan sejak rencana awal, akan dipakai sebagai modal kerja untuk proyek rekayasa dan konstruksi yang menjadi bisnis inti Petrosea."
   ],
   "fotoAdegan": "Heavy equipment technicians inspecting a large yellow mining haul truck at an open construction yard, early morning light",
-  "takeaway": "Rencana ini tergolong netral bagi Petrosea, sebab ukurannya kecil, hanya maksimal 1,69 persen dari saham yang sudah beredar, sehingga sulit dibaca sebagai sinyal kuat ke arah mana pun. Pos yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan yang bertambah dari setoran pemegang saham baru, serta jumlah saham beredar yang bisa naik sampai 170 juta lembar sehingga laba per saham berpotensi terdilusi tipis bagi yang tidak ikut menebus haknya. Pelaku pasar biasa memperhatikan dilusi laba per saham karena itu memengaruhi porsi keuntungan yang jatuh ke setiap lembar saham yang dipegang investor. Yang perlu dipantau berikutnya adalah RUPSLB pada 23 November 2026 yang harus menyetujui rencana ini, lalu pernyataan efektif dari OJK yang menurut aturan paling lambat 12 bulan sejak persetujuan RUPSLB tersebut. Harga pelaksanaan hak dan jumlah final saham baru masih akan diumumkan lewat prospektus, jadi detail paling pentingnya belum tersedia saat ini.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi Petrosea: besaran rights issue tetap kecil, setara maksimal 1,69 persen dari saham yang sudah beredar dengan dilusi maksimal 1,64 persen, sehingga sulit dibaca sebagai sinyal besar ke arah mana pun, meski ada sisi positif berupa komitmen pemegang saham utama KJP sebagai pembeli siaga yang memastikan seluruh dana rights issue ini akan terserap. Pos yang tersentuh adalah modal disetor, yaitu dana setoran pemegang saham yang menambah modal perusahaan, serta jumlah saham beredar yang bisa naik hingga 168,1 juta lembar sehingga laba per saham, porsi keuntungan yang jatuh ke setiap lembar saham, berpotensi terdilusi tipis bagi yang tidak menebus haknya. Yang perlu dipantau berikutnya adalah tanggal efektif dari OJK pada 22 Februari 2027, periode perdagangan dan pelaksanaan HMETD pada 16 sampai 22 Maret 2027, serta tanggal penjatahan saham tambahan pada 29 Maret 2027 yang akan menentukan berapa saham akhir yang benar-benar diterbitkan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-16T21:04:45",
+    "ringkas": "Petrosea rilis prospektus ringkas rights issue: 168,1 juta saham, dilusi 1,64%, KJP jadi pembeli siaga sisa saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PTRO_E019_c67b9c4d-8eab-40f1-bea6-78de4dd3f553-20261216210447.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Prospektus Ringkas dalam Rangka Penawaran Umum Terbatas (PUT I) dalam rangka Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu PT Petrosea Tbk Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-16T21:04:45",
+  "jadwal": [
+   {
+    "tanggal": "2027-02-22",
+    "acara": "Target tanggal efektif pernyataan pendaftaran dari OJK"
+   },
+   {
+    "tanggal": "2027-03-02",
+    "acara": "Cum HMETD di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-03-04",
+    "acara": "Recording date pemegang saham berhak HMETD"
+   },
+   {
+    "tanggal": "2027-03-05",
+    "acara": "Distribusi HMETD ke rekening efek"
+   },
+   {
+    "tanggal": "2027-03-16",
+    "acara": "Mulai perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-03-22",
+    "acara": "Akhir perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-03-24",
+    "acara": "Batas akhir pembayaran pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-03-29",
+    "acara": "Penjatahan pemesanan saham tambahan"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "ptro-jadwalkan-rupslb-23-november-dps-29-oktober",

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
+  "category": "Industri",
+  "title": "LPPOM MUI Riset Label Halal Sebagai [Strategi] Pemasaran",
+  "deck": "LPPOM MUI memaparkan riset soal potensi label halal sebagai strategi pemasaran merek dalam forum industri halal di Bangkok, berdasarkan survei ke ratusan rumah tangga dan pelaku usaha di Indonesia.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/lppom-mui-riset-label-halal-sebagai-strategi-pemasaran.jpg",
+  "imageV": "mxpiwmld",
+  "tags": [
+   "LPPOM MUI",
+   "label halal",
+   "sertifikasi halal",
+   "strategi pemasaran"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483936-bisakah-label-halal-jadi-strategi-brand-positioning-lppom-mui-lakukan-riset"
+ },
+ {
   "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
   "category": "Aksi Korporasi",
   "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
@@ -6498,22 +6515,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "shopeepay-gelar-promo-harbolnas-12-12-jajan-mulai-rp10-ribu",
-  "category": "Teknologi",
-  "title": "ShopeePay Gelar Promo [Harbolnas] 12.12, Jajan Mulai Rp10 Ribu",
-  "deck": "ShopeePay menghadirkan voucher jajan Rp10.000, flash sale Rp1, dan cashback dalam kampanye Harbolnas 12.12 yang berlangsung 6-13 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/shopeepay-gelar-promo-harbolnas-12-12-jajan-mulai-rp10-ribu.jpg",
-  "imageV": "mxe5o11x",
-  "tags": [
-   "shopeepay",
-   "harbolnas 12.12",
-   "e-wallet",
-   "promo digital"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482474-jangan-lewatkan-harbolnas-1212-shopeepay-jajan-hokben-atau-chatime-rp10-ribu"
  }
 ];

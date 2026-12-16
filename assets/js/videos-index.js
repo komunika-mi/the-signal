@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "c5GRAyBsI3Q",
+  "title": "Pertamina Patra Niaga Pastikan Pasokan BBM Saat Nataru Aman",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "PT Pertamina Patra Niaga memastikan ketersediaan BBM dan LPG dalam kondisi aman untuk memenuhi kebutuhan masyarakat selama libur Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut kesiapan distribusi energi nasional menjelang periode mobilitas tinggi akhir tahun."
+ },
+ {
+  "id": "0aKrF5Tq7r8",
+  "title": "PT Andalan Artha Primanusa Resmi Melantai di Bursa Efek Indonesia",
+  "category": "Pasar Modal",
+  "program": "Kabar Pagi",
+  "summary": "PT Andalan Artha Primanusa Tbk dengan kode saham ANDA resmi mencatatkan saham perdana di Papan Pengembangan Bursa Efek Indonesia pada 15 Desember 2026.",
+  "takeaway": "Informasi ini penting bagi investor sebagai penambahan emiten baru di pasar modal domestik."
+ },
+ {
+  "id": "EG0mo-U8mlQ",
+  "title": "Percepatan Operasional Koperasi Desa Merah Putih di Sumatera Utara",
+  "category": "UMKM",
+  "program": "Kabar Pagi",
+  "summary": "Operasional Koperasi Desa dan Kelurahan Merah Putih di Sumatera Utara terus didorong lewat dukungan logistik, koordinasi lintas sektor, dan kesiapan infrastruktur.",
+  "takeaway": "Perkembangan program koperasi desa ini layak dipantau sebagai upaya pemerintah memperkuat ekonomi dan UMKM di tingkat lokal."
+ },
+ {
   "id": "iVm9iAu4rvM",
   "title": "Fasilitas PSEL Palembang Jadi Solusi Atasi Sampah",
   "category": "Energi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "AKIP tvOne",
   "summary": "Dugaan penyadapan terhadap Presiden Prabowo Subianto memunculkan kekhawatiran soal stabilitas politik dan berpotensi mengganggu iklim investasi di Indonesia.",
   "takeaway": "Relevan bagi pembaca ekonomi karena risiko politik semacam ini bisa memengaruhi sentimen investor dan arah pasar keuangan domestik."
- },
- {
-  "id": "xSkuicYczy8",
-  "title": "RUU Kadin Resmi Disahkan Jadi Undang-Undang",
-  "category": "Bisnis",
-  "program": "Kabar Utama",
-  "summary": "DPR RI mengesahkan Rancangan Undang-Undang tentang Kamar Dagang dan Industri menjadi undang-undang pada 8 Desember 2026, menggantikan regulasi lama yang telah berusia 39 tahun.",
-  "takeaway": "Pengesahan ini penting bagi pembaca ekonomi karena mengubah dasar hukum organisasi yang menaungi pelaku usaha di seluruh Indonesia."
- },
- {
-  "id": "W60o_oGo_CQ",
-  "title": "Presiden Prabowo Kumpulkan Kabinet Bahas Ekonomi Nasional",
-  "category": "Makroekonomi",
-  "program": "Kabar Petang",
-  "summary": "Presiden Prabowo Subianto mengumpulkan sejumlah menteri dan pimpinan lembaga bidang ekonomi di Kompleks Istana Kepresidenan Jakarta, Selasa (8/12), untuk membahas langkah kebijakan ekonomi nasional.",
-  "takeaway": "Pertemuan ini layak disimak pembaca ekonomi karena bisa menjadi sinyal arah kebijakan fiskal dan ekonomi pemerintah ke depan."
- },
- {
-  "id": "4XPoOCru5Wk",
-  "title": "DPR Sahkan RUU Kamar Dagang dan Industri",
-  "category": "Industri",
-  "program": "Kabar Petang",
-  "summary": "DPR RI resmi mengesahkan Rancangan Undang-Undang Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna ke-14 Masa Sidang II Tahun Sidang 2026-2027 di Kompleks Parlemen.",
-  "takeaway": "Pengesahan UU Kadin ini penting bagi pelaku usaha karena menata ulang kelembagaan representasi dunia dagang dan industri nasional."
  }
 ];

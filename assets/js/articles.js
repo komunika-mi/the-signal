@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
+  "category": "Industri",
+  "title": "LPPOM MUI Riset Label Halal Sebagai [Strategi] Pemasaran",
+  "deck": "LPPOM MUI memaparkan riset soal potensi label halal sebagai strategi pemasaran merek dalam forum industri halal di Bangkok, berdasarkan survei ke ratusan rumah tangga dan pelaku usaha di Indonesia.",
+  "image": "assets/img/lppom-mui-riset-label-halal-sebagai-strategi-pemasaran.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T08:59:35+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/483936-bisakah-label-halal-jadi-strategi-brand-positioning-lppom-mui-lakukan-riset",
+  "tags": [
+   "LPPOM MUI",
+   "label halal",
+   "sertifikasi halal",
+   "strategi pemasaran"
+  ],
+  "body": [
+   "Lembaga Pengkajian Pangan, Obat-obatan, dan Kosmetika Majelis Ulama Indonesia (LPPOM MUI) mempresentasikan riset soal potensi label halal sebagai bagian dari strategi pemasaran merek dalam forum industri halal di Bangkok, Thailand, Rabu (16/12/2026). Selama ini label halal lebih dikenal sebagai bukti kepatuhan terhadap standar kehalalan, namun LPPOM MUI ingin mengecek apakah label itu juga bisa menjadi nilai tambah yang memengaruhi pilihan konsumen di tengah persaingan industri yang makin ketat. Isu ini relevan bagi pelaku usaha karena menyangkut apakah biaya dan proses mengurus sertifikasi halal layak dianggap sebagai investasi pemasaran, bukan sekadar kewajiban administratif.",
+   "Riset yang dipresentasikan oleh Corporate Communication LPPOM MUI, Yunita Nurrohmani, ini mengangkat keterkaitan antara perilaku konsumen saat memilih produk, tingkat kepercayaan terhadap sistem jaminan halal, dan peluang keduanya dipakai dalam strategi pemasaran. Datanya diambil dari LPPOM Public Perception Survey yang digelar Desember 2025 hingga Januari 2026, melalui wawancara langsung ke 303 rumah tangga dan 67 pelaku usaha di 14 kota pada 13 provinsi di Indonesia. Dalam survei itu, peserta diminta menyusun delapan faktor yang memengaruhi keputusan pembelian mereka berdasarkan tingkat kepentingannya, meski hasil urutan lengkapnya belum dipaparkan dalam presentasi di Bangkok.",
+   "Dalam forum yang sama, Permanent Secretary Kementerian Industri Thailand, Passakorn Chairat, menekankan pentingnya riset, teknologi, dan inovasi untuk memperkuat industri halal, termasuk kolaborasi lintas negara dan dukungan bagi pelaku usaha kecil. Menurutnya, integrasi teknologi digital, kecerdasan buatan, sistem keselamatan, fleksibilitas rantai pasok, pengelolaan sumber daya berkelanjutan, pengembangan sumber daya manusia, dan kerja sama dapat membangun sistem halal yang lebih efisien, transparan, dan tepercaya. Ia menambahkan, langkah itu diharapkan memperkuat daya saing industri halal Thailand secara berkelanjutan di tengah dinamika pasar global."
+  ],
+  "fotoAdegan": "Wide shot of a small vendor arranging packaged snack products on wooden shelves in a traditional Indonesian market, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/04/28/69f0d76fd7bd8-ilustrasi-cara-urus-sertifikat-halal-umkm-2026-gratis-dan-cepat-sebelum-oktober-2026-simak-panduannya_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru soal metode, bukan hasil akhirnya. LPPOM MUI mensurvei 303 rumah tangga dan 67 pelaku usaha di 14 kota untuk mengurutkan delapan faktor yang membuat orang mau membeli produk berlabel halal, tapi urutan dan skor kepercayaan konsumen yang sebenarnya belum diungkap dalam presentasi di Bangkok ini. Pelaku usaha, terutama UMKM yang selama ini menganggap sertifikasi halal sekadar syarat administratif, adalah pihak yang paling berkepentingan kalau riset ini nanti membuktikan label halal bisa menambah nilai jual, bukan cuma menambah biaya. Untuk tahu apakah label halal benar bisa dipakai sebagai alat pemasaran, publik perlu menunggu LPPOM MUI merilis temuan lengkap dari delapan faktor dan hasil survei kepercayaan konsumen tersebut.",
+  "imageV": "mxpiwmld"
+ },
+ {
   "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
   "category": "Aksi Korporasi",
   "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
@@ -110,7 +136,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah proses negosiasinya, bukan angka akhirnya. Siaran pers menyebut Indonesia mengincar batas atas tarif tambahan, perlindungan pengecualian untuk sawit, karet, kopi, dan kakao, serta mekanisme konsultasi sebelum Amerika Serikat mengubah tarif, tapi tidak menyebutkan berapa persen tarif tambahan yang akhirnya disepakati untuk menggantikan usulan 18 persen dari USTR pada 25 November 2026. Pihak yang langsung terdampak adalah eksportir sawit, karet, kopi, dan kakao, serta industri tekstil dan alas kaki yang disebut mendapat pengaturan fasilitas dagang khusus. Pola yang terlihat adalah Amerika Serikat memakai jalur penyelidikan Section 301 untuk kembali menekan setelah ART awal diteken Februari 2026, sehingga amendemen ini kemungkinan bukan titik akhir melainkan satu putaran dari negosiasi tarif yang masih bisa berlanjut. Yang akan memastikan apakah tekanan ini mereda atau berulang adalah publikasi teks amendemen lengkap berikut angka tarif yang disepakati, serta kelanjutan proses penyelidikan Section 301 oleh USTR.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",
@@ -138,7 +164,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang baru dari paparan ini bukan kebijakan baru, melainkan penegasan jadwal dari reformasi yang sudah berjalan: pemangkasan 145 aturan distribusi pupuk dan target menutup atau menggabung 1.000 perusahaan pelat merah paling lambat Agustus 2027, lewat Satuan Tugas Deregulasi yang baru dibentuk. Pihak yang langsung terkena adalah manajemen dan karyawan BUMN yang masuk daftar perampingan, pelaku usaha di rantai distribusi pupuk yang kini menghadapi aturan lebih sedikit, serta investor dan mitra dagang yang disasar penjelasan soal rasio utang dan defisit anggaran. Penyampaian target itu di forum internasional seperti G20 tampaknya diarahkan untuk meyakinkan dunia luar bahwa agenda deregulasi domestik berjalan sesuai rencana, bukan sekadar wacana. Yang masih kurang untuk memastikan arah ini adalah angka realisasi, sebab siaran pers ini tidak menyebut berapa dari 1.000 target penutupan BUMN yang sudah benar-benar rampung hingga akhir 2026, sehingga publik perlu menunggu laporan Kementerian BUMN berikutnya untuk menilai apakah jadwal Agustus 2027 itu realistis.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",
@@ -220,7 +246,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan paling konkret di sini adalah pelonggaran syarat kredit: uang muka turun jadi 10-25 persen, syarat jumlah pekerja minimal turun dari 50 jadi 25 orang, dan dananya kini boleh dipakai untuk modal kerja sehari-hari, bukan cuma beli alat baru. Yang kena dampak langsung adalah pengusaha kecil dan menengah padat karya, termasuk perusahaan angkutan barang dan pergudangan yang sebelumnya sulit memenuhi syarat lama. Yang menarik, realisasi kredit ini baru Rp200,8 miliar untuk 84 peminjam sampai pertengahan Desember 2026, sementara bank penyalur sudah mengajukan kebutuhan Rp745 miliar untuk tahun depan, hampir empat kali lipat dari capaian tahun ini. Pelonggaran syarat yang baru berlaku ini tampaknya memang ditujukan untuk mengejar selisih besar itu, jadi arahnya bukan sekadar aturan administratif melainkan upaya mendongkrak penyerapan yang masih jauh dari target. Yang akan memastikan berhasil tidaknya strategi ini adalah angka realisasi KIPK pada kuartal IV 2026 dan progres penyaluran di awal 2027 dibandingkan usulan Rp745 miliar tersebut.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het",

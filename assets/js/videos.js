@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "c5GRAyBsI3Q",
+  "title": "Pertamina Patra Niaga Pastikan Pasokan BBM Saat Nataru Aman",
+  "category": "Energi",
+  "program": "Kabar Pagi",
+  "summary": "PT Pertamina Patra Niaga memastikan ketersediaan BBM dan LPG dalam kondisi aman untuk memenuhi kebutuhan masyarakat selama libur Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut kesiapan distribusi energi nasional menjelang periode mobilitas tinggi akhir tahun.",
+  "terbit": "2026-12-16T01:54:02+00:00"
+ },
+ {
+  "id": "0aKrF5Tq7r8",
+  "title": "PT Andalan Artha Primanusa Resmi Melantai di Bursa Efek Indonesia",
+  "category": "Pasar Modal",
+  "program": "Kabar Pagi",
+  "summary": "PT Andalan Artha Primanusa Tbk dengan kode saham ANDA resmi mencatatkan saham perdana di Papan Pengembangan Bursa Efek Indonesia pada 15 Desember 2026.",
+  "takeaway": "Informasi ini penting bagi investor sebagai penambahan emiten baru di pasar modal domestik.",
+  "terbit": "2026-12-16T01:37:25+00:00"
+ },
+ {
+  "id": "EG0mo-U8mlQ",
+  "title": "Percepatan Operasional Koperasi Desa Merah Putih di Sumatera Utara",
+  "category": "UMKM",
+  "program": "Kabar Pagi",
+  "summary": "Operasional Koperasi Desa dan Kelurahan Merah Putih di Sumatera Utara terus didorong lewat dukungan logistik, koordinasi lintas sektor, dan kesiapan infrastruktur.",
+  "takeaway": "Perkembangan program koperasi desa ini layak dipantau sebagai upaya pemerintah memperkuat ekonomi dan UMKM di tingkat lokal.",
+  "terbit": "2026-12-16T01:30:58+00:00"
+ },
+ {
   "id": "iVm9iAu4rvM",
   "title": "Fasilitas PSEL Palembang Jadi Solusi Atasi Sampah",
   "category": "Energi",

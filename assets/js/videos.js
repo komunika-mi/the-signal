@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "NuoEcSRCBss",
+  "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang Resiprokal",
+  "category": "Global",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah Indonesia menandatangani amendemen Perjanjian Perdagangan Resiprokal dengan Amerika Serikat untuk mengamankan kepastian akses pasar ekspor Indonesia ke AS.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kepastian akses ekspor Indonesia ke salah satu pasar tujuan dagang terbesarnya.",
+  "terbit": "2026-12-16T09:28:59+00:00"
+ },
+ {
+  "id": "rl8QcwhXWbE",
+  "title": "Wamen ESDM Luncurkan Kapal Survei Geomarin V",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri ESDM meresmikan tahap peletakan lunas kapal survei Geomarin V yang akan digunakan untuk eksplorasi sumber daya energi dan mineral di perairan Indonesia.",
+  "takeaway": "Penting bagi sektor energi karena kapal ini mendukung pemetaan potensi energi dan mineral nasional untuk kebutuhan investasi ke depan.",
+  "terbit": "2026-12-16T09:27:57+00:00"
+ },
+ {
   "id": "c5GRAyBsI3Q",
   "title": "Pertamina Patra Niaga Pastikan Pasokan BBM Saat Nataru Aman",
   "category": "Energi",

@@ -390,6 +390,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "investasi-rp114-5-triliun-mengalir-ke-industropolis-batang",
+  "category": "Industri",
+  "title": "Investasi [Rp114,5 Triliun] Mengalir ke Industropolis Batang",
+  "deck": "Dalam enam tahun sejak berdiri, kawasan industri di Batang ini mengantongi komitmen investasi setara US$6,4 miliar dan menyerap 19 ribu tenaga kerja hingga November 2026.",
+  "image": "assets/img/investasi-rp114-5-triliun-mengalir-ke-industropolis-batang.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T15:40:19+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484012-industropolis-batang-raup-komitmen-investasi-rp1145-triliun",
+  "tags": [
+   "Industropolis Batang",
+   "KEK",
+   "Investasi Industri",
+   "Jawa Tengah"
+  ],
+  "body": [
+   "Kawasan Ekonomi Khusus Industropolis Batang genap enam tahun sejak resmi berbadan hukum pada 11 Desember 2020. Hingga November 2026, kawasan di Jawa Tengah ini telah mengumpulkan komitmen investasi senilai Rp114,5 triliun, setara US$6,4 miliar, sebuah pencapaian yang menandai kawasan ini sebagai salah satu proyek kawasan industri yang berkembang paling pesat di luar Jawa bagian barat.",
+   "Nama Industropolis sendiri baru muncul saat kawasan ini mengajukan status KEK, setelah sebelumnya berjalan sebagai Proyek Strategis Nasional bernama Kawasan Industri Terpadu Batang dan sempat dikenal dengan jenama Grand Batang City. Direktur Utama KEK Industropolis Batang, Marfan Trihartiko, menjelaskan bahwa nama tersebut dipilih untuk menegaskan konsep kota yang pembangunannya digerakkan oleh aktivitas industri.",
+   "Secara fisik, lahan yang sudah terjual mencapai 470 hektare, mengikuti rencana induk yang membaginya ke dalam tiga klaster utama. Kawasan ini menampung 13 sektor industri strategis, mulai dari alat kesehatan, elektronik, baterai, energi terbarukan, otomotif, makanan dan minuman, alas kaki, furnitur, tekstil dan garmen, kimia, bahan bangunan, pengemasan, hingga pusat data.",
+   "Dari sisi okupansi, tercatat 60 tenant industri yang terdiri dari 43 tenant utama serta 17 sampai 18 tenant pendukung, ditambah 39 tenant ritel dan komersial yang mencakup perbankan, restoran, dan pelaku UMKM lokal. Tenaga kerja yang terserap hingga November 2026 mencapai 19 ribu orang, dengan proyeksi naik menjadi 28 ribu pada 2027 dan potensi total serapan hingga 200 ribu orang. Pengelola menyatakan ke depan tidak hanya akan fokus memperluas pabrik, tetapi juga membangun ekosistem perkotaan yang terintegrasi."
+  ],
+  "fotoAdegan": "Rows of large industrial warehouses under construction inside a sprawling industrial estate, workers in safety vests near heavy machinery, late afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/16/6b224d8e96c96-direktur-utama-kek-industropolis-batang-marfan-trihartiko-dalam-acara-industropolis-forum-2026-di-batang-jawa-tengah-pada-rabu-16122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah status kawasan ini naik dari Proyek Strategis Nasional menjadi Kawasan Ekonomi Khusus, dibarengi investasi terkumpul Rp114,5 triliun dan lahan terjual 470 hektare dalam enam tahun. Yang merasakan dampaknya adalah investor di 13 sektor industri yang sudah masuk, pekerja yang jumlahnya tercatat 19 ribu orang per November dan ditarget naik ke 28 ribu tahun depan, serta UMKM lokal yang kebagian sebagian dari 39 slot tenant ritel dan komersial di kawasan ini. Arahnya terlihat dari pernyataan pengelola sendiri bahwa fokus mereka bergeser dari sekadar menjual lahan pabrik ke membangun ekosistem kota terintegrasi, yang berarti kawasan ini sedang bertaruh pada keberlanjutan jangka panjang, bukan cuma angka penjualan lahan. Yang akan membuktikan apakah pergeseran ini nyata atau sekadar narasi adalah apakah target 28 ribu tenaga kerja pada 2027 benar tercapai, karena lompatan dari 19 ribu ke 28 ribu dalam setahun perlu dibuktikan oleh data serapan tenaga kerja tahun depan.",
+  "imageV": "mxq017oo"
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -415,7 +442,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Kenaikan BI-Rate sebesar 25 basis poin, setara 0,25 persen, menjadi 6,25 persen ini disebut Bank Indonesia sebagai langkah lanjutan, bukan kenaikan sekali jalan, karena bank sentral juga menyatakan siap menaikkan suku bunga lagi kalau rupiah masih tertekan. Dampaknya langsung terasa pada peminjam karena bunga kredit bank biasanya ikut naik mengikuti suku bunga acuan ini, sementara penabung diuntungkan dari bunga simpanan yang lebih tinggi. Pendorong utama kenaikan ini datang dari luar negeri, yakni sikap bank sentral Amerika Serikat yang diperkirakan menahan suku bunganya tetap tinggi dalam waktu lama, sehingga dolar terus menguat dan membuat rupiah melemah ke Rp18.415 per dolar AS pada 15 Desember 2026. Arahnya mengarah ke kemungkinan Bank Indonesia menaikkan suku bunga lagi pada rapat berikutnya jika tekanan terhadap rupiah berlanjut, dan itu akan ketahuan dari pergerakan kurs rupiah dalam beberapa minggu ke depan serta keputusan bank sentral AS soal suku bunganya di awal 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",
@@ -975,7 +1002,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret di sini adalah proses negosiasinya, bukan angka akhirnya. Siaran pers menyebut Indonesia mengincar batas atas tarif tambahan, perlindungan pengecualian untuk sawit, karet, kopi, dan kakao, serta mekanisme konsultasi sebelum Amerika Serikat mengubah tarif, tapi tidak menyebutkan berapa persen tarif tambahan yang akhirnya disepakati untuk menggantikan usulan 18 persen dari USTR pada 25 November 2026. Pihak yang langsung terdampak adalah eksportir sawit, karet, kopi, dan kakao, serta industri tekstil dan alas kaki yang disebut mendapat pengaturan fasilitas dagang khusus. Pola yang terlihat adalah Amerika Serikat memakai jalur penyelidikan Section 301 untuk kembali menekan setelah ART awal diteken Februari 2026, sehingga amendemen ini kemungkinan bukan titik akhir melainkan satu putaran dari negosiasi tarif yang masih bisa berlanjut. Yang akan memastikan apakah tekanan ini mereda atau berulang adalah publikasi teks amendemen lengkap berikut angka tarif yang disepakati, serta kelanjutan proses penyelidikan Section 301 oleh USTR.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",

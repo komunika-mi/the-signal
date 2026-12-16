@@ -163,6 +163,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "investasi-rp114-5-triliun-mengalir-ke-industropolis-batang",
+  "category": "Industri",
+  "title": "Investasi [Rp114,5 Triliun] Mengalir ke Industropolis Batang",
+  "deck": "Dalam enam tahun sejak berdiri, kawasan industri di Batang ini mengantongi komitmen investasi setara US$6,4 miliar dan menyerap 19 ribu tenaga kerja hingga November 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/investasi-rp114-5-triliun-mengalir-ke-industropolis-batang.jpg",
+  "imageV": "mxq017oo",
+  "tags": [
+   "Industropolis Batang",
+   "KEK",
+   "Investasi Industri",
+   "Jawa Tengah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484012-industropolis-batang-raup-komitmen-investasi-rp1145-triliun"
+ },
+ {
   "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
   "category": "Moneter",
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
@@ -6498,22 +6515,6 @@ var ARTICLES = [
    "LRPD"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_6011b698-dbe1-4431-b8af-f1c015ca2ef3-20261208160337.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "realisasi-dana-obligasi-ppgd-rp365-27-miliar-tersalur-100",
-  "category": "Aksi Korporasi",
-  "title": "Realisasi Dana Obligasi PPGD Rp365,27 Miliar: [Tersalur] 100%",
-  "deck": "Pegadaian melaporkan dana bersih Rp365,27 miliar dari Obligasi Berkelanjutan II Tahap III sudah disalurkan seluruhnya untuk modal kerja, sesuai rencana prospektus.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "Pegadaian",
-   "obligasi",
-   "penggunaan dana"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PPGD_E022_dd90d433-097a-4307-9f10-459e8a42f886-20261208160307.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "NuoEcSRCBss",
+  "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang Resiprokal",
+  "category": "Global",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah Indonesia menandatangani amendemen Perjanjian Perdagangan Resiprokal dengan Amerika Serikat untuk mengamankan kepastian akses pasar ekspor Indonesia ke AS.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kepastian akses ekspor Indonesia ke salah satu pasar tujuan dagang terbesarnya."
+ },
+ {
+  "id": "rl8QcwhXWbE",
+  "title": "Wamen ESDM Luncurkan Kapal Survei Geomarin V",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri ESDM meresmikan tahap peletakan lunas kapal survei Geomarin V yang akan digunakan untuk eksplorasi sumber daya energi dan mineral di perairan Indonesia.",
+  "takeaway": "Penting bagi sektor energi karena kapal ini mendukung pemetaan potensi energi dan mineral nasional untuk kebutuhan investasi ke depan."
+ },
+ {
   "id": "c5GRAyBsI3Q",
   "title": "Pertamina Patra Niaga Pastikan Pasokan BBM Saat Nataru Aman",
   "category": "Energi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Pabrik ekosistem baterai kendaraan listrik terintegrasi di Kabupaten Karawang, Jawa Barat, bersiap diresmikan oleh Presiden Prabowo Subianto pada Rabu, 9 Desember 2026.",
   "takeaway": "Gambaran fasilitas pabrik ini membantu pembaca memahami skala investasi industri baterai EV yang sedang dibangun di Karawang."
- },
- {
-  "id": "swwZubDfitU",
-  "title": "Penjualan Motor dan Mobil Meningkat, Presiden Prabowo: Rakyat Punya Uang",
-  "category": "Makroekonomi",
-  "program": "Breaking News",
-  "summary": "Presiden Prabowo Subianto menyoroti peningkatan penjualan motor dan mobil sebagai indikasi membaiknya daya beli masyarakat.",
-  "takeaway": "Data penjualan kendaraan menjadi salah satu indikator yang dipantau untuk membaca kondisi konsumsi rumah tangga dan daya beli masyarakat."
- },
- {
-  "id": "cufUsstu29E",
-  "title": "Kasus Penyadapan Presiden Berdampak ke Ekonomi, Investor Lari?",
-  "category": "Makroekonomi",
-  "program": "AKIP tvOne",
-  "summary": "Dugaan penyadapan terhadap Presiden Prabowo Subianto memunculkan kekhawatiran soal stabilitas politik dan berpotensi mengganggu iklim investasi di Indonesia.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena risiko politik semacam ini bisa memengaruhi sentimen investor dan arah pasar keuangan domestik."
  }
 ];

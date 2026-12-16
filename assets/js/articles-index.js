@@ -386,6 +386,150 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "ralat-rupsu-wika-sukuk-iii-tahap-i-restrukturisasi-masuk-agenda",
+  "category": "Aksi Korporasi",
+  "title": "Ralat RUPSU WIKA Sukuk III Tahap I: [Restrukturisasi] Masuk Agenda",
+  "deck": "WIKA memperluas agenda rapat pemegang Sukuk Mudharabah III Tahap I 2022, kini mencakup usulan ubah jatuh tempo, bagi hasil, dan rasio keuangan, bukan sekadar penjelasan gagal bayar.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "RUPSU",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_725f46ea-695b-433f-9cfc-178edc3f4171-20261216180526.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-amar-rp2-28-per-saham-cair-15-januari",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim AMAR Rp2,28 per Saham, [Cair] 15 Januari",
+  "deck": "Bank Amar Indonesia membagikan dividen interim Rp41,07 miliar atau Rp2,28 per saham, dibayar 15 Januari 2027 setelah recording date 30 Desember 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AMAR",
+   "dividen interim",
+   "Bank Amar Indonesia",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_AMAR_E007_84be3e93-7c31-43ea-a02e-1f08115d905a-20261216174221.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupo-inet-14-januari-2027-penggantian-wali-amanat-obligasi",
+  "category": "Aksi Korporasi",
+  "title": "RUPO INET 14 Januari 2027: [Penggantian] Wali Amanat Obligasi",
+  "deck": "Wali Amanat Obligasi I INET, PT Bank KB Indonesia Tbk, menggelar RUPO 14 Januari 2027 di Jakarta dengan agenda penggantian Wali Amanat, atas permintaan INET.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INET",
+   "RUPO",
+   "Obligasi",
+   "Wali Amanat"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_INET_E019_9abb0f06-ccba-4031-a1b9-097be8613db3-20261216173517.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hbat-jawab-bursa-penjualan-turun-12-49-arus-kas-minus-rp3-33-m",
+  "category": "Aksi Korporasi",
+  "title": "HBAT Jawab Bursa: [Penjualan] Turun 12,49%, Arus Kas Minus Rp3,33 M",
+  "deck": "Menjawab permintaan penjelasan BEI atas laporan keuangan semester I 2026, HBAT mengonfirmasi penjualan turun 12,49% dan arus kas operasi negatif Rp3,33 miliar.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HBAT",
+   "properti",
+   "laporan keuangan",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HBAT_E023A_a924e87b-ee07-422a-b758-31e4d90d9efd-20261216173147.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNGO 21 Des: [Laba Bersih] 9M2026 Naik 28,2%",
+  "deck": "PT AEP Pinago Plantations (PNGO) catat laba bersih Rp273 miliar pada 9M2026, naik 28,2 persen, dipaparkan dalam Public Expose Tahunan 21 Desember 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNGO",
+   "Public Expose",
+   "Kelapa Sawit",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PNGO_E003_94ad2f8b-66d6-4552-ba67-1abdc7d38de7-20261216172616.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-rp8-84-triliun-tambah-modal-ke-dtn",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp8,84 Triliun: [Tambah] Modal ke DTN",
+  "deck": "UNTR dan anak usahanya PAMA menyuntik modal Rp8,84 triliun ke PT Danusa Tambang Nusantara, menambah saham tanpa mengubah rasio kendali 60:40.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "DTN",
+   "PAMA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_UNTR_E025A_49643179-7907-4c01-80ab-d43109bf54e8-20261216171456.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bbkp-transaksi-afiliasi-rp23-24-miliar-kontrak-ke-kbdsi",
+  "category": "Aksi Korporasi",
+  "title": "BBKP Transaksi Afiliasi Rp23,24 Miliar: [Kontrak] ke KBDSI",
+  "deck": "BBKP menandatangani kontrak transaksi afiliasi senilai Rp23,24 miliar dengan PT KB Data Systems Indonesia untuk layanan digital dan keamanan TI 2026.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBKP",
+   "transaksi afiliasi",
+   "KB Data Systems Indonesia",
+   "KB Financial Group"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BBKP_E025A_537e8502-d534-414e-a636-6a5afeefb48a-20261216171136.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-heli-29-desember-pelaksanaan-harga-rp185-dilusi-10",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD HELI 29 Desember: [Pelaksanaan] Harga Rp185, Dilusi 10%",
+  "deck": "HELI jelaskan ke BEI bahwa dana PMTHMETD Rp15,4 miliar dipakai beli 60% saham PEAR Rp14,4 miliar, dengan Alta Internasional sebagai pemodal tunggal.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HELI",
+   "PMTHMETD",
+   "Akuisisi PEAR",
+   "Dilusi Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HELI_E023A_5f9b381c-c695-4047-88dc-46a1f9379058-20261216171002.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smcb-vub-teken-transaksi-afiliasi-rp705-miliar-maklon-beton",
+  "category": "Aksi Korporasi",
+  "title": "SMCB-VUB Teken Transaksi Afiliasi Rp705 Miliar: [Maklon] Beton",
+  "deck": "SMCB menjalin perjanjian maklon produksi beton senilai sekitar Rp705,45 miliar per tahun dengan VUB, afiliasinya sesama anak usaha Semen Indonesia.",
+  "date": "16 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMCB",
+   "Transaksi Afiliasi",
+   "Varia Usaha Beton",
+   "Semen Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SMCB_E025A_4a038f00-5415-4a48-8aa1-c5f6fcb054fc-20261216165702.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
   "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
@@ -6377,154 +6521,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ASMI_E023A_576218fc-a374-42ec-a1f9-539373e11095-20261208233615.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "pemerintah-pasang-target-ekonomi-6-persen-pada-2027",
-  "category": "Makroekonomi",
-  "title": "Pemerintah Pasang Target Ekonomi [6 Persen] pada 2027",
-  "deck": "Kemenko Perekonomian merinci empat strategi, dari ekspor bernilai tambah hingga deregulasi perizinan, untuk mengejar pertumbuhan ekonomi 6 persen pada 2027 di tengah tekanan global.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/pemerintah-pasang-target-ekonomi-6-persen-pada-2027.jpg",
-  "imageV": "mxeymsll",
-  "tags": [
-   "pertumbuhan ekonomi",
-   "Kemenko Perekonomian",
-   "CEPA",
-   "stimulus daya beli"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482642-ini-dia-empat-strategi-pemerintah-kejar-pertumbuhan-ekonomi-6-persen-pada-2027"
- },
- {
-  "slug": "mengenal-deposito-emas-pegadaian-dan-syaratnya",
-  "category": "Perbankan",
-  "title": "Mengenal [Deposito] Emas Pegadaian dan Syaratnya",
-  "deck": "Pegadaian menawarkan Deposito Emas dengan tenor 6, 9, dan 12 bulan, minimal penempatan 5 gram, bagi pemilik Tabungan Emas aktif.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/mengenal-deposito-emas-pegadaian-dan-syaratnya.jpg",
-  "imageV": "mxeymsyl",
-  "tags": [
-   "deposito emas",
-   "Pegadaian",
-   "tabungan emas",
-   "investasi emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482641-apa-itu-deposito-emas-kenali-cara-kerja-imbal-hasil-dan-syarat-mengajukannya"
- },
- {
-  "slug": "dividen-interim-towr-rp7-81-saham-cair-23-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim TOWR Rp7,81/Saham, [Cair] 23 Desember 2026",
-  "deck": "TOWR membagikan dividen interim tunai Rp7,81 per saham senilai total Rp449,76 miliar, dibayarkan 23 Desember 2026.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOWR",
-   "dividen interim",
-   "Sarana Menara Nusantara",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_TOWR_E007_e772fb31-610f-4aa4-bbaa-ce5590cfa119-20261208225437.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-flmc-harga-rp100-diklaim-wajar-utang-rp9-8-m-mandek",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD FLMC: [Harga Rp100] Diklaim Wajar, Utang Rp9,8 M Mandek",
-  "deck": "FLMC menjawab pertanyaan Bursa soal PMTHMETD, termasuk harga Rp100 per saham untuk Futura Living Investama yang lebih rendah dari rata-rata harga pasar, serta utang yang belum dibayar.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FLMC",
-   "PMTHMETD",
-   "Falmaco Nonwoven",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_FLMC_E023A_0249eaab-4297-4475-b582-d92ca8c5e122-20261208223943.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bsu-2026-cair-usai-14-desember-nominal-tak-dipotong",
-  "category": "Ketenagakerjaan",
-  "title": "BSU 2026 Cair Usai 14 Desember, Nominal [Tak Dipotong]",
-  "deck": "Menko Airlangga Hartarto memastikan Bantuan Subsidi Upah 2026 mulai cair setelah 14 Desember, dengan nilai bulanan tetap Rp300 ribu meski dibayar sekaligus Rp600 ribu.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/bsu-2026-cair-usai-14-desember-nominal-tak-dipotong.jpg",
-  "imageV": "mxeymtf8",
-  "tags": [
-   "BSU 2026",
-   "Airlangga Hartarto",
-   "bantuan pangan",
-   "JKP"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482624-menko-airlangga-penyaluran-bsu-2026-diharapkan-mulai-setelah-14-desember"
- },
- {
-  "slug": "nfcx-esb-terbitkan-saham-baru-kepemilikan-nfcx-turun-ke-24-64",
-  "category": "Aksi Korporasi",
-  "title": "NFCX: ESB Terbitkan Saham Baru, [Kepemilikan] NFCX Turun ke 24,64%",
-  "deck": "Entitas anak NFCX, ESB, menambah modal lewat saham baru yang seluruhnya diambil Volta Global, mendilusi saham NFCX dari 35% jadi 24,64%.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NFCX",
-   "ESB",
-   "dilusi saham",
-   "entitas asosiasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_NFCX_E019_78dc0651-4b2a-41ad-97c5-4e1fb61de91c-20261208214436.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "Direktur Rajo Rekayasa [Bantah] Tahu Ikut Lelang Pasar Ciparay",
-  "deck": "KPPU menelusuri keterlibatan PT Rajo Rekayasa Konstruksi dalam lelang revitalisasi Pasar Ciparay, setelah keterangan direkturnya berbeda antara dokumen pemeriksaan sebelumnya dan persidangan.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/direktur-rajo-rekayasa-bantah-tahu-ikut-lelang-pasar-ciparay.jpg",
-  "imageV": "mxeta6qc",
-  "tags": [
-   "KPPU",
-   "Persaingan Usaha",
-   "Revitalisasi Pasar",
-   "Kabupaten Bandung"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-keterlibatan-pt-rajo-rekayasa-konstruksi-dalam-beauty-contest-revitalisasi-pasar-ciparay",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "pemerintah-bidik-pertumbuhan-ekonomi-6-0-pada-2027",
-  "category": "Makroekonomi",
-  "title": "Pemerintah Bidik Pertumbuhan Ekonomi [6,0%] pada 2027",
-  "deck": "Kemenko Perekonomian menargetkan pertumbuhan ekonomi 6,0 persen pada 2027, ditopang stimulus daya beli dan perluasan pasar ekspor, setelah realisasi Triwulan III 2026 tercatat 5,47 persen.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/pasar-tradisional-pagi.jpg",
-  "tags": [
-   "pertumbuhan ekonomi 2027",
-   "Kemenko Perekonomian",
-   "rupiah",
-   "daya beli"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7291/wamenko-dradjad-ajak-dunia-usaha-tangkap-peluang-pertumbuhan-ekonomi-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pembiayaan-ekraf-diusulkan-masuk-rkp-2027",
-  "category": "Industri",
-  "title": "Pembiayaan Ekraf Diusulkan Masuk [RKP] 2027",
-  "deck": "Kemenko Perekonomian dan Kementerian Ekraf menyusun skema pembiayaan dan hilirisasi industri kreatif berbasis kekayaan intelektual, menyusul Perpres Rindekraf 2026-2045.",
-  "date": "8 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
-  "tags": [
-   "ekonomi kreatif",
-   "Rindekraf",
-   "kekayaan intelektual",
-   "RKP 2027"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7293/perkuat-sinergi-lintas-sektor-dan-hilirisasi-berbasis-kekayaan-intelektual-wamenko-dradjad-dorong-akselerasi-ekonomi-kreatif-nasional",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

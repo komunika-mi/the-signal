@@ -646,6 +646,324 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN II WIJAYA KARYA TAHAP II TAHUN 2022"
  },
  {
+  "slug": "ralat-rupsu-wika-sukuk-iii-tahap-i-restrukturisasi-masuk-agenda",
+  "category": "Aksi Korporasi",
+  "title": "Ralat RUPSU WIKA Sukuk III Tahap I: [Restrukturisasi] Masuk Agenda",
+  "deck": "WIKA memperluas agenda rapat pemegang Sukuk Mudharabah III Tahap I 2022, kini mencakup usulan ubah jatuh tempo, bagi hasil, dan rasio keuangan, bukan sekadar penjelasan gagal bayar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T18:05:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_725f46ea-695b-433f-9cfc-178edc3f4171-20261216180526.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "sukuk mudharabah",
+   "RUPSU",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk menerbitkan ralat panggilan rapat umum pemegang sukuk (RUPSU) untuk Sukuk Mudharabah Berkelanjutan III Wijaya Karya Tahap I Tahun 2022, dengan PT Bank Mega Tbk sebagai wali amanat. Perubahan intinya ada di agenda rapat. Semula, rapat hanya akan membahas penjelasan WIKA soal gagal bayar Pendapatan Bagi Hasil ke-14 dan ke-15 untuk Seri A, serta ke-15 dan ke-16 untuk Seri B dan Seri C, lalu sikap pemegang sukuk atas penjelasan itu. Dalam ralat ini, agenda diperluas: usulan WIKA sekarang juga mencakup perubahan ketentuan dalam Perjanjian Perwaliamanatan Akta No. 47 tanggal 20 Juli 2022 yang dibuat di hadapan notaris Ir. Nanette Cahyanie Handari Adi Warsito.",
+   "Perubahan ketentuan yang diusulkan cukup luas. Pasal 5 ayat 5.3 huruf a diusulkan berubah untuk menggeser tanggal jatuh tempo sukuk. Pasal 5 ayat 5.5 huruf b, c, dan d diusulkan mengubah besaran Pendapatan Bagi Hasil, indikasi bagi hasil yang ditawarkan, serta nisbah atau rasio pembagian keuntungan ke pemegang sukuk. Pasal 5 ayat 5.5 huruf f mengatur perubahan atau penundaan jadwal pembayaran bagi hasil ke-14 dan ke-15 Seri A serta ke-15 dan ke-16 Seri B dan C yang sudah telat dibayar. Ada juga usulan mengubah Pasal 6 ayat 6.3 huruf m soal kewajiban rasio keuangan, dan Pasal 6 secara umum soal pembatasan serta kewajiban emiten.",
+   "Tanggal, waktu, dan tempat RUPSU sendiri tidak diubah oleh ralat ini, tetap mengacu pada pengumuman yang sudah diiklankan sebelumnya di surat kabar Harian Terbit pada 23 November 2026 dan Kontan pada 12 Desember 2026. Dengan kata lain, ralat ini hanya menambah materi yang akan dibahas dan diputuskan pemegang sukuk, tanpa menggeser jadwal rapatnya."
+  ],
+  "fotoAdegan": "Idle construction cranes and stacked steel rebar at a quiet infrastructure project site, overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi WIKA, karena usulan yang semula hanya berisi penjelasan soal gagal bayar kini resmi diperluas menjadi permintaan restrukturisasi penuh atas sukuk ini, mengubah jatuh tempo, bagi hasil, dan rasio keuangan sekaligus. Pos yang tersentuh adalah beban bagi hasil, semacam bunga pada sukuk syariah yang jadi hak pemegang sukuk, dan rasio keuangan atau kovenan, yaitu syarat kesehatan keuangan yang wajib dijaga perusahaan sesuai perjanjian utang. Kalau nisbah dan jadwal bagi hasil ini berubah, serta kovenan dilonggarkan, itu menandakan WIKA memang kesulitan memenuhi kewajiban sesuai jadwal semula. Dokumen ini juga melengkapi rangkaian restrukturisasi sukuk WIKA yang sudah berjalan di seri lain, seperti Sukuk II Tahap I 2021 dan Sukuk III Tahap II 2022, sehingga kini setidaknya tiga tranche sukuk WIKA tengah diajukan untuk direstrukturisasi. Yang perlu dipantau berikutnya adalah hasil RUPSU itu sendiri, yaitu apakah pemegang sukuk menyetujui seluruh usulan perubahan jatuh tempo, bagi hasil, dan kovenan tersebut, karena tanpa persetujuan itu status gagal bayar yang sudah terjadi tetap menggantung.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya RALAT PANGGILAN RAPAT UMUM PEMEGANG SUKUK MUDHARABAH BERKELANJUTAN III WIJAYA KARYA TAHAP I TAHUN 2022"
+ },
+ {
+  "slug": "dividen-interim-amar-rp2-28-per-saham-cair-15-januari",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim AMAR Rp2,28 per Saham, [Cair] 15 Januari",
+  "deck": "Bank Amar Indonesia membagikan dividen interim Rp41,07 miliar atau Rp2,28 per saham, dibayar 15 Januari 2027 setelah recording date 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:42:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_AMAR_E007_84be3e93-7c31-43ea-a02e-1f08115d905a-20261216174221.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AMAR",
+  "tags": [
+   "AMAR",
+   "dividen interim",
+   "Bank Amar Indonesia",
+   "BEI"
+  ],
+  "body": [
+   "PT Bank Amar Indonesia Tbk (AMAR) memutuskan membagikan dividen interim senilai total Rp41.071.175.135,40 atau setara Rp2,28 per saham. Keputusan ini diambil oleh Direksi pada 15 Desember 2026 dan sudah disetujui Dewan Komisaris pada hari yang sama. Dividen ini diambil dari hasil kinerja sembilan bulan pertama 2026, menggunakan laporan keuangan triwulan III yang berakhir 30 September 2026.",
+   "Jadwalnya, saham AMAR cum dividen atau masih melekat hak dividen di pasar reguler dan negosiasi sampai 28 Desember 2026, lalu masuk masa ex dividen mulai 29 Desember 2026. Di pasar tunai, batas cum dividen jatuh pada 30 Desember 2026 dan ex dividen mulai 4 Januari 2027. Pemegang saham yang berhak menerima dividen adalah yang namanya tercatat di Daftar Pemegang Saham per 30 Desember 2026 pukul 16.00 WIB, dengan pembayaran dijadwalkan 15 Januari 2027. Perseroan menegaskan saham treasuri atau saham yang dibeli kembali oleh perusahaan tidak berhak atas dividen ini, sesuai Pasal 40 ayat 2 UU Perseroan Terbatas.",
+   "Dasar pembagian dividen ini adalah laba bersih yang bisa diatribusikan ke pemegang saham induk sebesar Rp227,65 miliar untuk periode sembilan bulan, dari saldo laba ditahan yang bebas digunakan Rp260,75 miliar, dengan total ekuitas perusahaan Rp3,45 triliun. Soal pajak, dividen yang diterima wajib pajak badan dalam negeri dibebaskan dari pajak penghasilan. Wajib pajak orang pribadi dalam negeri juga bebas pajak asalkan dividennya diinvestasikan kembali di Indonesia sesuai ketentuan yang berlaku, sementara pemegang saham asing yang tidak melengkapi dokumen perjanjian pajak berganda akan dikenakan pemotongan pajak 20 persen. Dokumen ini ditandatangani oleh Elsa Enda Dwita Purba selaku Sekretaris Perusahaan."
+  ],
+  "fotoAdegan": "Exterior of a modern bank branch building with glass facade in Jakarta's business district, daytime, pedestrians passing by",
+  "takeaway": "Pembagian dividen interim ini condong positif bagi pemegang saham AMAR, karena menunjukkan bank masih sanggup membagikan sebagian labanya meski porsinya terbilang kecil, sekitar 18 persen dari laba bersih sembilan bulan yang Rp227,65 miliar. Dividen ini diambil dari ekuitas, yaitu modal perusahaan setelah dikurangi kewajiban, dan bagi bank modal ini penting karena menjadi bantalan penyerap kerugian serta syarat menjaga kecukupan modal. Dibandingkan total ekuitas Rp3,45 triliun, nilai dividen Rp41,07 miliar hanya menggerus modal sekitar 1,2 persen, sehingga tidak sampai mengganggu posisi permodalan bank. Yang perlu dipantau berikutnya adalah tanggal pencatatan pemegang saham pada 30 Desember 2026 pukul 16.00 WIB yang menentukan siapa berhak menerima dividen, serta realisasi pembayaran pada 15 Januari 2027 sesuai jadwal yang diumumkan.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Recording date pemegang saham berhak dividen, pukul 16.00 WIB"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "rupo-inet-14-januari-2027-penggantian-wali-amanat-obligasi",
+  "category": "Aksi Korporasi",
+  "title": "RUPO INET 14 Januari 2027: [Penggantian] Wali Amanat Obligasi",
+  "deck": "Wali Amanat Obligasi I INET, PT Bank KB Indonesia Tbk, menggelar RUPO 14 Januari 2027 di Jakarta dengan agenda penggantian Wali Amanat, atas permintaan INET.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:35:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_INET_E019_9abb0f06-ccba-4031-a1b9-097be8613db3-20261216173517.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INET",
+  "tags": [
+   "INET",
+   "RUPO",
+   "Obligasi",
+   "Wali Amanat"
+  ],
+  "body": [
+   "PT Bank KB Indonesia Tbk, selaku Wali Amanat Obligasi I Sinergi Inti Andalan Prima Tahun 2026, mengumumkan rencana Rapat Umum Pemegang Obligasi (RUPO) untuk seluruh seri obligasi tersebut. Rapat ini digelar atas permintaan PT Sinergi Inti Andalan Prima Tbk (INET) melalui surat Nomor 223/INET/CEO/XII/2026 tanggal 7 Desember 2026, dengan satu-satunya mata acara yakni penggantian Wali Amanat. RUPO dijadwalkan berlangsung secara fisik di Jakarta pada Kamis, 14 Januari 2027.",
+   "Sesuai Perjanjian Perwaliamanatan Obligasi I Sinergi Inti Andalan Prima Tahun 2025 Nomor 2.886 tanggal 28 Oktober 2025, yang terakhir diubah melalui Addendum V tanggal 28 Januari 2026, pemanggilan resmi RUPO akan dimuat di satu surat kabar harian berperedaran nasional pada Rabu, 30 Desember 2026. Pemegang obligasi yang berhak hadir atau diwakili wajib memegang Konfirmasi Tertulis Untuk RUPO (KTUR) dan namanya tercatat dalam Daftar Pemegang Rekening KSEI selambatnya empat hari kerja sebelum tanggal pelaksanaan RUPO.",
+   "Dalam keterbukaan ini, INET menegaskan bahwa RUPO belum berlangsung dan belum menghasilkan keputusan apa pun. Pelaksanaan penggantian Wali Amanat beserta akibat hukumnya baru akan bergantung pada hasil pemungutan suara di RUPO serta pemenuhan ketentuan dalam Perjanjian Perwaliamanatan. Surat kepada Bursa Efek Indonesia ditandatangani oleh Muhammad Arif selaku Direktur Utama INET."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, street level, late afternoon light",
+  "takeaway": "Laporan ini netral bagi INET karena sifatnya baru pengumuman rencana rapat, belum ada keputusan, dan perusahaan sendiri menegaskan dampaknya baru jelas setelah RUPO digelar. Wali Amanat adalah pihak yang mewakili kepentingan seluruh pemegang obligasi, termasuk memantau apakah emiten mematuhi syarat dalam perjanjian utang, sehingga pergantian pihak ini menyangkut tata kelola surat utang, bukan langsung ke ekuitas, arus kas, atau laba perusahaan. Yang perlu dipantau pembaca adalah pemanggilan resmi RUPO di surat kabar pada 30 Desember 2026 dan pelaksanaan RUPO itu sendiri pada 14 Januari 2027, karena baru di situ akan terlihat apakah penggantian Wali Amanat benar disetujui pemegang obligasi dan apa alasan di baliknya.",
+  "sentimen": "netral",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Pengumuman Rapat Umum Pemegang Obligasi (RUPO) Obligasi I Sinergi Inti Andalan Prima Tahun 2026",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pemanggilan RUPO diumumkan di surat kabar nasional"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Pelaksanaan RUPO dengan agenda penggantian Wali Amanat"
+   }
+  ]
+ },
+ {
+  "slug": "hbat-jawab-bursa-penjualan-turun-12-49-arus-kas-minus-rp3-33-m",
+  "category": "Aksi Korporasi",
+  "title": "HBAT Jawab Bursa: [Penjualan] Turun 12,49%, Arus Kas Minus Rp3,33 M",
+  "deck": "Menjawab permintaan penjelasan BEI atas laporan keuangan semester I 2026, HBAT mengonfirmasi penjualan turun 12,49% dan arus kas operasi negatif Rp3,33 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:31:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HBAT_E023A_a924e87b-ee07-422a-b758-31e4d90d9efd-20261216173147.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HBAT",
+  "tags": [
+   "HBAT",
+   "properti",
+   "laporan keuangan",
+   "BEI"
+  ],
+  "body": [
+   "PT Minahasa Membangun Hebat Tbk (HBAT) menyampaikan penjelasan resmi kepada Bursa Efek Indonesia pada 16 Desember 2026, menanggapi surat permintaan penjelasan BEI tertanggal 14 Desember 2026 atas hasil penelaahan laporan keuangan tengah tahunan per 30 Juni 2026. Dalam suratnya, Direktur Utama Go Ronny Nugroho mengonfirmasi bahwa penjualan perseroan turun 12,49 persen menjadi Rp10,78 miliar pada semester I 2026, dari Rp12,32 miliar pada periode sama tahun sebelumnya. Jumlah unit rumah yang terjual juga turun dari 18 unit menjadi 14 unit, sementara marjin laba kotor tergerus dari 44,07 persen menjadi 41,58 persen akibat kenaikan harga bahan bangunan dan pergeseran penjualan ke tipe rumah yang lebih besar dengan selisih laba lebih tipis.",
+   "Perseroan juga membukukan arus kas negatif dari aktivitas operasi sebesar Rp3,33 miliar. HBAT menjelaskan penurunan ini terjadi karena penerimaan kas dari pelanggan berkurang seiring menurunnya pelunasan retensi dan penjualan, sementara pembayaran kas ke pihak ketiga mencapai Rp11,51 miliar, naik signifikan karena perseroan membeli tambahan lahan persediaan yang bersebelahan dengan proyek Perumahan Sawangan Permai yang sedang berjalan. Piutang usaha naik 16,15 persen menjadi Rp8,32 miliar, dengan piutang berumur lebih dari 60 hari melonjak dari Rp5,56 miliar menjadi Rp7,80 miliar karena proses administrasi dan legalitas pembiayaan konsumen yang belum selesai. Meski begitu, cadangan kerugian piutang tak tertagih hanya Rp5,97 juta dan tidak ditambah selama semester tersebut karena baru akan dihitung ulang pada Desember 2026.",
+   "Soal dua bidang tanah yang dibeli dari dana hasil penawaran umum perdana, yakni di Warembungan dan Malalayang dengan nilai gabungan sekitar Rp11,01 miliar, perseroan mengonfirmasi pembeliannya sudah dilakukan masing-masing pada September 2023 dan Februari 2024, tetapi proses balik nama sertifikat ke atas nama perseroan masih berlangsung hingga kini, hampir tiga tahun sejak IPO. HBAT menyebut kedua lahan itu disiapkan sebagai land bank yang pemanfaatannya menunggu kondisi pasar serta pembangunan jalan lingkar Manado Outer Ring Road, sementara fokus perseroan saat ini masih pada proyek Perumahan Sawangan Permai. Di sisi lain, utang bank perseroan ke Bank BRI yang sebelumnya Rp2 miliar kini nihil karena fasilitas itu telah lunas, dan perseroan menegaskan skema tersebut memakai agunan tunai sehingga rasio DSCR bukan syarat wajib meski rasionya di bawah 1,0 kali."
+  ],
+  "fotoAdegan": "Construction workers plastering exterior walls of unfinished row houses in a suburban Indonesian housing complex, midday light.",
+  "takeaway": "Laporan ini condong negatif bagi HBAT karena memperlihatkan tekanan di hampir semua lini utama: penjualan turun, arus kas dari kegiatan operasional minus Rp3,33 miliar, dan marjin laba kotor yang menipis, sementara satu-satunya kabar yang terdengar baik, yaitu lunasnya utang bank, ternyata terjadi karena skema agunan tunai, bukan karena perbaikan kinerja kas perseroan. Arus kas operasi adalah uang tunai riil yang masuk dan keluar dari kegiatan bisnis sehari-hari, berbeda dari laba di atas kertas, dan kalau angkanya minus artinya perseroan menombok kas cadangan atau menjual aset untuk menutup kegiatan operasional, bukan menghasilkan uang dari bisnis intinya. Piutang dan persediaan yang membengkak sekaligus menandakan uang perseroan makin banyak tertahan di proyek yang belum laku atau belum dibayar konsumen, sehingga ruang gerak keuangannya menyempit. Yang perlu dipantau berikutnya adalah perhitungan ulang cadangan kerugian piutang pada Desember 2026, serta kelanjutan proses balik nama dua bidang tanah dari dana IPO di Warembungan dan Malalayang yang hingga kini, hampir tiga tahun sejak IPO, belum juga dikembangkan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PNGO 21 Des: [Laba Bersih] 9M2026 Naik 28,2%",
+  "deck": "PT AEP Pinago Plantations (PNGO) catat laba bersih Rp273 miliar pada 9M2026, naik 28,2 persen, dipaparkan dalam Public Expose Tahunan 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:26:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PNGO_E003_94ad2f8b-66d6-4552-ba67-1abdc7d38de7-20261216172616.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNGO",
+  "tags": [
+   "PNGO",
+   "Public Expose",
+   "Kelapa Sawit",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT AEP Pinago Plantations Tbk (PNGO), perusahaan perkebunan kelapa sawit dan karet di Sumatera Selatan, mencatatkan laba bersih Rp273 miliar pada sembilan bulan pertama 2026, naik 28,2 persen dibandingkan Rp213 miliar pada periode yang sama tahun lalu. Pendapatan perusahaan naik 10,8 persen menjadi Rp1.804 miliar dari Rp1.628 miliar, sementara EBITDA naik 21,6 persen menjadi Rp383 miliar dari Rp315 miliar. Angka-angka ini termuat dalam materi Public Expose Tahunan 2026 yang akan dipaparkan manajemen pada Senin, 21 Desember 2026, pukul 14.00-15.30 WIB melalui aplikasi Zoom, sesuai kewajiban keterbukaan informasi emiten tercatat di Bursa Efek Indonesia.",
+   "Dari sisi operasional, produksi tandan buah segar (TBS) naik 23,4 persen menjadi 125.053 ton, mendorong produksi minyak sawit mentah (CPO) naik 11,2 persen menjadi 73.852 ton dan produktivitas lahan naik dari 9,11 menjadi 10,54 ton per hektare. Pendapatan segmen kelapa sawit naik 20,9 persen menjadi Rp1.458 miliar, sementara segmen karet justru turun 17,8 persen menjadi Rp346 miliar karena produksi karet remah (SIR) anjlok 33,1 persen menjadi 7.665 ton, meski produksi karet lembaran asap (RSS1) masih naik 12,5 persen menjadi 1.348 ton. Margin laba kotor naik dari 24,3 persen menjadi 27,9 persen dan margin laba bersih naik dari 13,1 persen menjadi 15,1 persen.",
+   "Dari sisi neraca, total ekuitas PNGO naik 18,8 persen menjadi Rp1.381,0 miliar dibandingkan posisi September 2025, sementara total liabilitas justru turun 21,7 persen menjadi Rp402,4 miliar. Akibatnya rasio utang terhadap ekuitas turun dari 49,1 persen menjadi 29,1 persen, dan imbal hasil ekuitas (ROE) naik dari 18,2 persen menjadi 19,8 persen. Pemegang saham mayoritas, AEP Nusantara Holdings Limited, menguasai 777.149.600 saham atau 99,48 persen dari total 781,25 juta saham beredar, sedangkan publik memegang 4.100.400 saham atau 0,52 persen. Harga saham PNGO ditutup Rp3.650 per 30 September 2026, naik 18,1 persen sejak akhir 2025 dengan kapitalisasi pasar Rp2,85 triliun, dan perusahaan telah membagikan dividen total Rp220 per saham untuk tahun buku 2025 yang dibayar dalam dua tahap, Rp130 pada Oktober 2025 dan Rp90 pada Januari 2026."
+  ],
+  "fotoAdegan": "Harvest workers stacking fresh palm fruit bunches onto a flatbed truck at a rural collection yard, early morning light",
+  "takeaway": "Laporan ini condong positif, sebab laba bersih PNGO tumbuh jauh lebih cepat daripada pendapatan dan rasio utang terhadap modal sendiri turun signifikan dalam setahun terakhir. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yaitu perbandingan antara total pinjaman perusahaan dan modal milik pemegang saham, yang turun dari 49,1 persen menjadi 29,1 persen, artinya PNGO kini jauh lebih sedikit mengandalkan utang untuk membiayai bisnisnya sehingga beban bunga ke depan berpotensi lebih ringan. Margin laba bersih, yaitu porsi laba yang tersisa dari setiap rupiah penjualan, juga naik dari 13,1 persen menjadi 15,1 persen, menandakan efisiensi operasional membaik meski produksi karet remah turun 33,1 persen. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Senin, 21 Desember 2026 pukul 14.00-15.30 WIB melalui Zoom, saat manajemen biasanya membuka tanya jawab soal proyeksi kinerja hingga akhir tahun dan rencana dividen berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Public Expose Tahunan PNGO 9M2026 via Zoom"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-rp8-84-triliun-tambah-modal-ke-dtn",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp8,84 Triliun: [Tambah] Modal ke DTN",
+  "deck": "UNTR dan anak usahanya PAMA menyuntik modal Rp8,84 triliun ke PT Danusa Tambang Nusantara, menambah saham tanpa mengubah rasio kendali 60:40.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:14:55",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_UNTR_E025A_49643179-7907-4c01-80ab-d43109bf54e8-20261216171456.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "DTN",
+   "PAMA"
+  ],
+  "body": [
+   "United Tractors Tbk (UNTR) dan anak usahanya, PT Pamapersada Nusantara (PAMA), menambah kepemilikan saham di PT Danusa Tambang Nusantara (DTN) pada 14 Desember 2026. UNTR mengambil tambahan 530.400 lembar saham, sementara PAMA mengambil tambahan 353.600 lembar saham. Total nilai transaksi keduanya mencapai Rp8,84 triliun. Transaksi ini efektif berlaku sejak tanggal yang sama, setelah Kementerian Hukum menyetujui perubahan anggaran dasar DTN.",
+   "Dengan tambahan ini, UNTR kini memegang 2.271.177 lembar saham DTN senilai Rp22,71 triliun, sedangkan PAMA memegang 1.514.118 lembar saham senilai Rp15,14 triliun. Rasio kepemilikan gabungan keduanya di DTN tetap di angka 60 banding 40 seperti sebelum transaksi, sehingga penambahan ini hanya memperbesar jumlah saham secara proporsional, bukan mengubah peta kendali. Perseroan menyebut tujuan transaksi adalah memenuhi kebutuhan modal kerja DTN.",
+   "Keterbukaan informasi ini wajib diumumkan karena ada kesamaan manajemen di tiga perusahaan: Iwan Hadiantoro menjabat Presiden Direktur UNTR sekaligus Presiden Komisaris DTN, Hendra Hutahean menjabat Direktur UNTR sekaligus Presiden Direktur PAMA, dan Frans Kesuma menjabat Presiden Komisaris di UNTR dan PAMA. Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan sehingga tidak memerlukan persetujuan pemegang saham independen, dan nilainya juga belum memenuhi ambang batas transaksi material menurut aturan OJK. Karena tergolong transaksi afiliasi yang dikecualikan, kewajiban pendapat kewajaran dari penilai independen tidak berlaku, namun transaksi tetap dicatat sebagai wajar."
+  ],
+  "fotoAdegan": "Wide shot of yellow heavy mining excavators and dump trucks working on a dusty open-pit mine terrace at midday",
+  "takeaway": "Transaksi ini netral bagi fundamental UNTR, karena dana Rp8,84 triliun hanya mengalir dari induk dan anak usahanya ke anak usaha lain yang tetap dikonsolidasikan, dengan rasio kepemilikan UNTR-PAMA di DTN tidak berubah dari 60 banding 40. Yang tersentuh adalah arus kas, yaitu catatan uang yang keluar masuk perusahaan, karena dana sebesar itu keluar dari kas UNTR dan PAMA untuk disetor sebagai modal, bukan ekuitas atau laba per saham UNTR karena DTN tetap tercatat sebagai bagian dari laporan keuangan gabungan grup. Yang perlu dipantau selanjutnya adalah realisasi penggunaan dana ini untuk modal kerja DTN, mengingat dalam sepekan terakhir UNTR juga melaporkan transaksi afiliasi lain senilai Rp5 triliun antara PAMA dan induknya, sehingga pola pendanaan intragroup di sekitar bisnis tambang DTN ini layak terus diikuti pada laporan keterbukaan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Peningkatan kepemilikan saham UNTR dan PAMA di DTN efektif berlaku"
+   }
+  ]
+ },
+ {
+  "slug": "bbkp-transaksi-afiliasi-rp23-24-miliar-kontrak-ke-kbdsi",
+  "category": "Aksi Korporasi",
+  "title": "BBKP Transaksi Afiliasi Rp23,24 Miliar: [Kontrak] ke KBDSI",
+  "deck": "BBKP menandatangani kontrak transaksi afiliasi senilai Rp23,24 miliar dengan PT KB Data Systems Indonesia untuk layanan digital dan keamanan TI 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:11:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BBKP_E025A_537e8502-d534-414e-a636-6a5afeefb48a-20261216171136.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBKP",
+  "tags": [
+   "BBKP",
+   "transaksi afiliasi",
+   "KB Data Systems Indonesia",
+   "KB Financial Group"
+  ],
+  "body": [
+   "PT Bank KB Indonesia Tbk (BBKP) menerbitkan Surat Perintah Kerja No. 27520/PASM/XII/2026 pada 14 Desember 2026 kepada PT KB Data Systems Indonesia (KBDSI) untuk layanan managed service bidang digital (KBstar, KBstar BIZ, dan Bank Admin) dan keamanan siber, untuk periode 1 Januari sampai 31 Desember 2026. Nilai transaksi tercatat Rp23.240.501.868, belum termasuk PPN, dengan selisih Rp8 dari nilai di perjanjian karena pembulatan tarif. Transaksi ini digolongkan transaksi afiliasi karena BBKP dan KBDSI sama-sama dikendalikan oleh Kookmin Bank Co., Ltd., yang menguasai 66,88 persen saham BBKP dan 99,997 persen saham KBDSI, dengan keduanya berada di bawah payung KB Financial Group Inc.",
+   "Nilai kontrak ini hasil negosiasi harga yang memangkas penawaran awal dari Rp31,7 miliar menjadi Rp23,24 miliar, atau turun 26,68 persen, sehingga bank menghemat Rp2,73 miliar atau 10,5 persen dari anggaran yang ditetapkan. Penilai independen KJPP Guntur, Eki, Arief dan Rekan menyatakan transaksi ini wajar lewat Laporan Pendapat Kewajaran tertanggal 26 November 2026, dengan selisih nilai transaksi terhadap nilai pasar aset tak berwujud (sumber daya manusia KBDSI) sebesar Rp21,81 miliar hanya 6,56 persen, masih di bawah batas toleransi 7,5 persen yang dipakai untuk menilai kewajaran harga.",
+   "Manajemen BBKP menyatakan nilai transaksi ini setara 0,28 persen dari ekuitas perseroan per 30 Juni 2026, sehingga tidak tergolong transaksi material menurut POJK No. 17/POJK.04/2020 dan tidak mengandung benturan kepentingan. Persetujuan transaksi sudah melalui Komite Investasi dan Pengadaan Teknologi serta disetujui Dewan Komisaris lewat Lembar Persetujuan Sirkuler No. 561/BOC0/XII/2026 tanggal 10 Desember 2026, dengan syarat Direksi memastikan ruang lingkup layanan, target kinerja (SLA/KPI), dan pengawasan keamanan informasi berjalan terukur selama masa kontrak."
+  ],
+  "fotoAdegan": "Technicians inspecting blinking server racks in a dim bank data center control room, cables and indicator lights visible",
+  "takeaway": "Laporan ini netral bagi fundamental BBKP, karena nilainya kecil terhadap ekuitas bank dan justru memperlihatkan proses negosiasi harga yang menekan biaya lewat efisiensi 10,5 persen dari anggaran. Pos yang tersentuh adalah beban operasional, yakni biaya jasa teknologi informasi yang akan masuk sebagai pengeluaran di laporan laba rugi, bukan ke ekuitas atau jumlah saham beredar, sehingga dampaknya ke laba per saham sangat terbatas mengingat porsinya cuma 0,28 persen dari ekuitas. Karena ini transaksi dengan pihak terafiliasi, yang perlu dipantau adalah evaluasi berkala atas target layanan dan indikator kinerja yang diminta Dewan Komisaris selama kontrak berjalan sampai akhir periode pada 31 Desember 2026, untuk memastikan harga dan kualitas layanan tetap setara dengan transaksi serupa ke pihak yang tidak berafiliasi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Akhir periode kontrak managed service digital dan security"
+   }
+  ]
+ },
+ {
+  "slug": "pmthmetd-heli-29-desember-pelaksanaan-harga-rp185-dilusi-10",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD HELI 29 Desember: [Pelaksanaan] Harga Rp185, Dilusi 10%",
+  "deck": "HELI jelaskan ke BEI bahwa dana PMTHMETD Rp15,4 miliar dipakai beli 60% saham PEAR Rp14,4 miliar, dengan Alta Internasional sebagai pemodal tunggal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T17:10:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HELI_E023A_5f9b381c-c695-4047-88dc-46a1f9379058-20261216171002.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HELI",
+  "tags": [
+   "HELI",
+   "PMTHMETD",
+   "Akuisisi PEAR",
+   "Dilusi Saham"
+  ],
+  "body": [
+   "PT Jaya Trishindo Tbk (HELI) menyampaikan tanggapan tertulis kepada Bursa Efek Indonesia atas surat permintaan penjelasan No. S-15465/BEI.PP1/12-2026 tanggal 15 Desember 2026, terkait rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Dalam surat bertanggal 16 Desember 2026 itu, manajemen HELI merinci bahwa dari estimasi dana PMTHMETD sebesar Rp15,4 miliar, sebanyak Rp14,4 miliar akan dipakai untuk membeli 12.960 saham atau 60 persen kepemilikan di PT Putra Elang Angkasaraya (PEAR) dari PT Multi Angkasa Indonesia (MAI), dan sisanya, Rp1,007 miliar, disetorkan sebagai modal kerja ke anak usaha PT Komala Indonesia pada Januari 2027.",
+   "Harga pelaksanaan saham baru mengacu pada aturan Bursa, yaitu minimal 90 persen dari rata-rata harga penutupan saham HELI selama 25 hari bursa terakhir hingga 15 Desember 2026 yang tercatat Rp202,80, sehingga batas bawahnya Rp183 per saham. HELI mengasumsikan harga pelaksanaan Rp185 per saham untuk maksimal 83.286.238 saham baru. Satu-satunya calon pemodal adalah PT Alta Internasional Indonesia (Alta), pemegang saham HELI yang saat ini menggenggam 124.058.000 saham atau 14,90 persen, dan akan membayar penuh secara tunai. HELI mengungkapkan bahwa Alta sebenarnya terafiliasi dengan perseroan karena memiliki direktur yang sama, yaitu Yoel Alex Santoso, meski tidak terafiliasi dengan pengendali HELI, PT Startel Communication, maupun pemegang saham utama lain. Pemilik manfaat Alta adalah Hermanto Tanoko.",
+   "Jika seluruh saham baru diserap Alta, kepemilikannya di HELI akan naik dari 14,90 persen menjadi 22,63 persen, sementara porsi PT Startel Communication selaku pengendali turun dari 35,05 persen menjadi 31,86 persen, PT Komala Tri Varia dari 25,87 persen menjadi 23,52 persen, dan PT Avia Nusantara Khatulistiwa dari 8,39 persen menjadi 7,63 persen. HELI menegaskan perubahan ini tidak mengubah status pengendali perseroan sesuai POJK No. 9/POJK.04/2018. Perseroan menjadwalkan pelaksanaan PMTHMETD pada 29 Desember 2026, sehari sebelum penandatanganan akta pengambilalihan 60 persen saham PEAR pada 30 Desember 2026, meski periode pelaksanaan PMTHMETD sendiri berlaku hingga 17 Desember 2028."
+  ],
+  "fotoAdegan": "Technicians inspecting a helicopter rotor inside an aircraft maintenance hangar, spare parts on shelves, bright industrial lighting",
+  "takeaway": "Laporan ini netral bagi HELI. Rincian yang baru terungkap, yaitu harga pelaksanaan, afiliasi pemodal, dan dampak dilusinya, berukuran wajar dan tidak mengubah gambaran besar yang sudah diketahui pasar, meski ada catatan tata kelola karena calon pemodal, Alta Internasional, ternyata punya direktur yang sama dengan HELI. Yang tersentuh adalah jumlah saham beredar, karena bila seluruh saham baru terserap, jumlah saham HELI naik sekitar 10 persen sehingga laba per saham ke depan terbagi ke basis yang lebih besar bagi pemegang saham lama. Kabar baiknya, porsi kepemilikan PT Startel Communication selaku pengendali hanya turun tipis dan tidak sampai mengubah status pengendali, jadi dilusi ini tidak mengubah peta kekuasaan di perseroan. Yang perlu dipantau adalah dua tanggal yang berdekatan, pelaksanaan PMTHMETD pada 29 Desember 2026 dan penandatanganan akta pengambilalihan saham PEAR pada 30 Desember 2026, karena keduanya menentukan apakah dana cair tepat waktu untuk membiayai akuisisi tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Rencana pelaksanaan PMTHMETD"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Penandatanganan akta pengambilalihan 60% saham PEAR"
+   },
+   {
+    "tanggal": "2028-12-17",
+    "acara": "Batas akhir periode pelaksanaan PMTHMETD"
+   }
+  ]
+ },
+ {
+  "slug": "smcb-vub-teken-transaksi-afiliasi-rp705-miliar-maklon-beton",
+  "category": "Aksi Korporasi",
+  "title": "SMCB-VUB Teken Transaksi Afiliasi Rp705 Miliar: [Maklon] Beton",
+  "deck": "SMCB menjalin perjanjian maklon produksi beton senilai sekitar Rp705,45 miliar per tahun dengan VUB, afiliasinya sesama anak usaha Semen Indonesia.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "16 Desember 2026",
+  "isoDate": "2026-12-16T16:57:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SMCB_E025A_4a038f00-5415-4a48-8aa1-c5f6fcb054fc-20261216165702.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMCB",
+  "tags": [
+   "SMCB",
+   "Transaksi Afiliasi",
+   "Varia Usaha Beton",
+   "Semen Indonesia"
+  ],
+  "body": [
+   "PT Solusi Bangun Indonesia Tbk (SMCB) menandatangani Perjanjian Kerja Sama Maklon dengan PT Varia Usaha Beton (VUB) pada 14 Desember 2026, dengan nomor perjanjian 471/LGRC.DIR/SBI/XII/2026 di pihak SMCB dan 0106/HK.05/10000/12.2026 di pihak VUB. Dalam skema ini, VUB memproduksi dan mengirimkan produk beton readymix, precast, dan masonry sesuai spesifikasi SMCB, sementara SMCB yang menjual produk tersebut ke pelanggan atas namanya sendiri. Langkah ini menindaklanjuti keputusan RUPSLB SMCB pada 27 November 2026 yang mengaktifkan kembali izin usaha perdagangan besar bahan konstruksi (KBLI 46733), sehingga perseroan bisa langsung menggarap pasar produk turunan semen tanpa harus membangun pabrik beton sendiri.",
+   "Nilai transaksi diperkirakan sekitar Rp705,45 miliar per tahun, dihitung dari tarif maklon dikalikan target volume RKAP 2027, yaitu Rp274.708,58 per meter kubik untuk readymix, Rp499.570,49 per ton untuk precast, dan Rp1.862,61 per unit untuk masonry. Readymix mendominasi dengan porsi 85,28% dari nilai kontrak. Karena SMCB dan VUB sama-sama dikendalikan oleh PT Semen Indonesia (Persero) Tbk (SIG), yang memegang 83,52% saham SMCB secara langsung dan sekitar 87,06% saham VUB secara tidak langsung lewat PT Semen Indonesia Beton dan PT Semen Indonesia Logistik, transaksi ini wajib diumumkan sebagai transaksi afiliasi sesuai POJK No. 42/2020. Nilainya setara 5,36% dari ekuitas SMCB per 30 Juni 2026 sebesar Rp13,17 triliun, sehingga tidak masuk kategori transaksi material yang memerlukan persetujuan pemegang saham terpisah.",
+   "Penilai independen KJPP Ferdinand, Danar, Ichsan dan Rekan, melalui penilai Danar Wihandoyo, menyatakan transaksi ini wajar dalam laporan bertanggal 11 Desember 2026. Secara proyeksi, kerja sama ini diperkirakan menambah pendapatan usaha SMCB sebesar Rp844,41 miliar pada 2027 hingga Rp1,23 triliun pada 2031, dengan tambahan laba bersih kumulatif sekitar Rp252,81 miliar sepanjang periode proyeksi. Namun penilai juga mencatat risiko ketergantungan pada kinerja VUB, yang membukukan rugi berjalan Rp23,64 miliar pada 2025 dan Rp27,82 miliar pada semester I 2026, dengan ekuitas yang menyusut menjadi hanya Rp15,25 miliar per 30 Juni 2026. Dokumen yang terbit pada 16 Desember 2026 ini merupakan versi koreksi atas keterbukaan informasi sebelumnya, dan sesuai POJK No. 42/2020, SMCB wajib mengumumkannya ke publik serta menyampaikan dokumennya ke OJK paling lambat dua hari kerja setelah tanggal transaksi pada 14 Desember 2026."
+  ],
+  "fotoAdegan": "Ready-mix concrete trucks loading at a batching plant yard, workers in hard hats, overcast industrial morning light",
+  "takeaway": "Transaksi ini condong positif bagi SMCB karena menambah pendapatan dan laba tanpa butuh belanja modal baru, lewat skema titip produksi (maklon) yang membuat perseroan bisa masuk ke bisnis beton tanpa membangun pabrik sendiri. Yang tersentuh adalah pendapatan usaha dan laba bersih SMCB, yang menurut proyeksi penilai independen naik bertahap hingga 2031, tetapi margin kotor segmen beton ini tergolong tipis dan terus menyusut dari 4,09 persen menjadi 2,84 persen, sehingga wajar dicermati seberapa kuat laba ini bertahan kalau harga jual beton turun sedikit saja. Yang perlu dipantau berikutnya adalah realisasi volume dan tarif maklon pada RKAP 2027, karena jika nilai transaksi riil nanti tembus 20 persen dari ekuitas SMCB, uji materialitas transaksi ini wajib dievaluasi ulang, ditambah kinerja VUB sendiri yang masih merugi dan terus mengikis ekuitasnya.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi (KOREKSI)"
+ },
+ {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
   "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
@@ -12568,8 +12886,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-inta-11-desember-ekuitas-negatif-rugi-susut",
   "category": "Aksi Korporasi",
-  "title": "Public Expose INTA 11 Desember: [Ekuitas] Negatif, Rugi Susut",
-  "deck": "Materi public expose tahunan INTA menunjukkan ekuitas makin negatif ke Rp2,174 triliun per September 2026, sementara rugi bersih menyusut ke Rp52,8 miliar.",
+  "title": "Public Expose INTA: [Ekuitas Negatif] Belum Ada Rencana Pemulihan",
+  "deck": "Hasil Public Expose Tahunan INTA 11 Desember: manajemen akui belum ada rencana aksi korporasi pulihkan ekuitas negatif, capex sembilan bulan Rp35,7 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T20:47:57",
@@ -12578,17 +12896,18 @@ var ARTICLES = [
   "emiten": "INTA",
   "tags": [
    "INTA",
-   "Intraco Penta",
    "Public Expose",
-   "Ekuitas Negatif"
+   "Ekuitas Negatif",
+   "RKAB"
   ],
   "body": [
-   "Intraco Penta Tbk (INTA) menyampaikan materi Public Expose Tahunan 2026 yang akan digelar di Jakarta pada 11 Desember 2026, berisi rincian kinerja keuangan perusahaan hingga September 2026. Total aset perusahaan turun dari Rp2.365 triliun per Desember 2025 menjadi Rp2.255 triliun per September 2026. Ekuitas tercatat negatif Rp2.174 triliun, melebar dari negatif Rp2.121 triliun pada akhir 2025, sementara total liabilitas justru sedikit turun dari Rp4.487 triliun menjadi Rp4.429 triliun.",
-   "Dari sisi laba rugi, pendapatan usaha sembilan bulan pertama turun dari Rp739 miliar pada September 2025 menjadi Rp656 miliar pada September 2026. Namun beban usaha juga berhasil ditekan dari Rp589 miliar menjadi Rp548 miliar, sehingga rugi bersih periode berjalan menyusut dari Rp60,8 miliar menjadi Rp52,8 miliar secara tahunan.",
-   "Materi tersebut juga memuat perjanjian kerja sama antara anak usaha Intraco Penta Wahana (IPW) dengan Techking dan LFN untuk pengembangan produk ban, yang diteken di Shanghai pada 23 November 2026. Sejak April 2026, volume penjualan rata-rata perseroan ke LFN tercatat 800 pcs per bulan, dan pada 2027 diproyeksikan naik menjadi sekitar 2.000 pcs per bulan dengan estimasi nilai penjualan Rp160 miliar per tahun. Untuk 2027, perseroan memaparkan strategi yang mencakup percepatan pelunasan utang, penguatan segmen key account, pendorongan bisnis berbasis proyek, serta pembatasan belanja modal hanya pada aset yang mendukung bisnis inti."
+   "Intraco Penta Tbk (INTA) melaporkan ke Bursa Efek Indonesia hasil pelaksanaan Public Expose Tahunan 2026 yang digelar 11 Desember 2026 secara daring, dihadiri sekitar 33 peserta di luar jajaran direksi dan karyawan. Dalam sesi tanya jawab, seorang analis menanyakan rencana pemulihan ekuitas negatif perseroan, dan manajemen menjawab bahwa hingga saat ini belum ada rencana aksi korporasi spesifik untuk itu. Fokus perseroan saat ini ada pada pemulihan dan optimalisasi aset serta mempercepat penyelesaian kewajiban ke perbankan, dengan harapan ekuitas membaik secara bertahap.",
+   "Manajemen juga mengungkapkan realisasi belanja modal atau capex perseroan hingga September 2026 tercatat Rp35,7 miliar, sebagian besar dipakai menambah alat berat yang disewakan untuk mendukung bisnis penyewaan.",
+   "Materi yang disampaikan sebelum acara menunjukkan ekuitas INTA tercatat negatif Rp2,174 triliun per September 2026, melebar dari negatif Rp2,121 triliun pada akhir 2025. Rugi bersih sembilan bulan pertama menyusut menjadi Rp52,8 miliar dari Rp60,8 miliar pada periode sama tahun lalu, meski pendapatan usaha turun sekitar 11 persen akibat perlambatan aktivitas pertambangan batu bara dan nikel serta keterlambatan persetujuan RKAB 2026.",
+   "Soal prospek 2027, manajemen menyebut kerja sama pengembangan produk ban antara Techking, Intraco Penta Wahana, dan mitra penjualan LFN ditargetkan menaikkan volume penjualan ban dari rata-rata 800 pcs per bulan menjadi sekitar 2.000 pcs per bulan, dengan proyeksi nilai penjualan Rp160 miliar per tahun. Perseroan menyatakan tetap optimistis terhadap prospek penjualan alat berat pada 2027, dengan syarat proses persetujuan RKAB tambang oleh Kementerian ESDM berjalan lebih tepat waktu dibanding 2026."
   ],
   "fotoAdegan": "Heavy equipment dealership yard with excavators and mining trucks lined up, technicians inspecting machinery under overcast sky",
-  "takeaway": "Laporan ini netral bagi pemegang saham: ada sisi baik berupa rugi yang menyusut dan prospek penjualan baru dari kerja sama ban dengan LFN, tapi itu dibayangi ekuitas yang tetap negatif dan malah makin dalam. Pos yang tersentuh adalah ekuitas, yakni selisih antara total aset dan total utang perusahaan; kalau angkanya negatif berarti utang sudah melebihi aset, dan ini jadi perhatian pelaku pasar karena menandakan modal pemegang saham sudah habis terpakai menutup kerugian. Pendapatan usaha juga tersentuh, turun sekitar 11 persen dibanding periode yang sama tahun lalu, meski penghematan beban usaha berhasil menahan laju kerugian. Yang perlu dipantau berikutnya adalah realisasi proyeksi penjualan ke LFN pada 2027 yang ditaksir Rp160 miliar per tahun, serta apakah strategi percepatan pelunasan utang yang dipaparkan perseroan benar-benar memperbaiki posisi ekuitasnya di laporan keuangan tahun buku 2026.",
+  "takeaway": "Laporan ini netral bagi pemegang saham: pengakuan manajemen bahwa belum ada rencana aksi korporasi konkret untuk memulihkan ekuitas negatif bukan kabar buruk baru, karena kondisi ekuitas negatif sudah diketahui publik sejak materi sebelumnya, tapi juga tidak memberi kepastian kapan pemulihan akan terjadi. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang menunjukkan berapa besar modal pemegang saham masih tersisa setelah menutup kerugian; ini diperhatikan pasar karena angka negatif berarti utang sudah melebihi aset perusahaan. Belanja modal atau capex ikut tersentuh, sebesar Rp35,7 miliar hingga September 2026 yang dipakai menambah alat berat sewaan, menandakan perseroan tetap berinvestasi di bisnis inti meski masih merugi. Yang perlu dipantau berikutnya adalah proses persetujuan Rencana Kerja dan Anggaran Biaya atau RKAB tambang tahun 2027 oleh Kementerian ESDM, karena keterlambatannya pada 2026 disebut jadi salah satu penyebab turunnya pendapatan INTA, serta laporan keuangan tahun buku 2026 untuk melihat apakah tren penyusutan rugi terus berlanjut.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -12597,7 +12916,16 @@ var ARTICLES = [
     "tanggal": "2026-12-11",
     "acara": "Pelaksanaan Public Expose Tahunan INTA"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-16T17:55:12",
+    "ringkas": "Manajemen INTA akui belum ada rencana aksi korporasi pulihkan ekuitas negatif; capex sembilan bulan tercatat Rp35,7 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_INTA_E003_1ac22d5f-84b0-445f-874e-5cbd44af18d5-20261216175514.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-16T17:55:12"
  },
  {
   "slug": "ppre-pendapatan-9-bulan-rp3-33-triliun-naik-20",
@@ -100966,8 +101294,8 @@ var ARTICLES = [
  {
   "slug": "ojk-resmi-catat-suntikan-modal-rp13-m-vico-ke-vins",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD VINS Tahap II Rp10 M ke VICO: [Terbit] 16 Desember",
-  "deck": "VINS mengumumkan pelaksanaan tahap kedua PMTHMETD: 53,2 juta saham baru senilai sekitar Rp10 miliar akan diserap VICO, didistribusikan 16 Desember dan tercatat 17 Desember 2026.",
+  "title": "PMTHMETD VINS Tahap II [Ditunda]: Terbit Ulang 28 Desember, Rp187",
+  "deck": "VINS membatalkan jadwal lama distribusi saham PMTHMETD Tahap II yang semula 16 Desember, menjadwalkan ulang ke 28 Desember dengan harga pelaksanaan turun tipis jadi Rp187 per saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T11:21:17",
@@ -100976,35 +101304,42 @@ var ARTICLES = [
   "emiten": "VINS",
   "tags": [
    "VINS",
-   "VICO",
    "PMTHMETD",
-   "Penambahan Modal"
+   "VICO",
+   "Right Issue Afiliasi"
   ],
   "body": [
-   "PT Victoria Insurance Tbk (VINS) mengumumkan rencana pelaksanaan tahap kedua (Tahap II) penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) tahun 2026, berupa penerbitan 53.200.218 saham baru dengan harga pelaksanaan Rp188 per saham. Jika terlaksana sesuai rencana, dana yang masuk ke VINS dari tahap ini sekitar Rp10 miliar. Seluruh saham baru itu akan diserap oleh PT Victoria Investama Tbk (VICO), pemegang saham pengendali VINS, sebagai pihak terafiliasi. VINS menjadwalkan distribusi saham baru pada 16 Desember 2026 dan pencatatannya di Bursa Efek Indonesia pada 17 Desember 2026.",
+   "PT Victoria Insurance Tbk (VINS) membatalkan jadwal lama pelaksanaan tahap kedua (Tahap II) penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) yang sebelumnya direncanakan terbit 16 Desember 2026 dan tercatat di bursa 17 Desember 2026. Pembatalan ini disampaikan lewat surat VINS ke Bursa Efek Indonesia tertanggal 16 Desember 2026. Sebagai gantinya, VINS menjadwalkan ulang distribusi 53.200.218 saham baru itu pada 28 Desember 2026 dan pencatatannya di bursa pada 29 Desember 2026, dengan harga pelaksanaan turun tipis dari Rp188 menjadi Rp187 per saham.",
+   "Dengan harga baru ini, dana yang akan masuk ke VINS dari Tahap II menjadi sekitar Rp9,95 miliar, sedikit lebih kecil dari proyeksi awal sekitar Rp10 miliar. Seluruh saham baru tetap akan diserap oleh PT Victoria Investama Tbk (VICO), pemegang saham pengendali VINS, sebagai pihak terafiliasi. VINS menegaskan transaksi dengan pihak terafiliasi ini tidak mengubah status pengendalian di perusahaan.",
    "Tahap II ini menyusul Tahap I yang sudah tuntas lebih dulu: VICO menyuntik modal Rp13 miliar ke VINS lewat 92.857.143 saham baru berharga Rp140 per saham, dengan dana yang sudah efektif masuk sejak Desember 2025 dan baru dicatat resmi oleh OJK Industri Keuangan Non-Bank pada 9 Oktober 2026. Dengan tahap kedua ini, total saham baru yang diterbitkan VINS dalam program PMTHMETD 2026 mencapai sekitar 146 juta lembar, seluruhnya diambil oleh VICO.",
-   "Program PMTHMETD ini sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa pada 20 Oktober 2025. VINS menyatakan dana dari Tahap II akan dipakai untuk modal kerja dan memperkuat struktur permodalan, sehingga meningkatkan kemampuan perusahaan menanggung risiko sendiri yang lebih besar dan memperbaiki rasio solvabilitas atau Risk Based Capital (RBC), ukuran kecukupan modal yang wajib dijaga perusahaan asuransi. VINS menegaskan transaksi dengan pihak terafiliasi ini tidak mengubah status pengendalian di perusahaan."
+   "Program PMTHMETD ini sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa pada 20 Oktober 2025. VINS menyatakan dana dari Tahap II tetap akan dipakai untuk modal kerja dan memperkuat struktur permodalan, sehingga meningkatkan kemampuan perusahaan menanggung risiko sendiri yang lebih besar dan memperbaiki rasio solvabilitas atau Risk Based Capital (RBC), ukuran kecukupan modal yang wajib dijaga perusahaan asuransi."
   ],
   "fotoAdegan": "Modern high-rise office tower in Jakarta's business district reflecting the skyline at midday, light traffic below",
-  "takeaway": "Laporan ini condong positif bagi VINS, karena tahap kedua PMTHMETD ini kembali mendatangkan dana segar dari pemegang saham pengendali sendiri, bukan dari utang, untuk memperkuat modal perusahaan asuransi ini. Yang tersentuh adalah ekuitas, yakni modal sendiri yang jadi penyangga kalau klaim asuransi membengkak, dan jumlah saham beredar yang bertambah 53,2 juta lembar sehingga porsi kepemilikan pemegang saham minoritas sedikit terdilusi, meski dampaknya terbatas karena seluruh saham baru diserap VICO sendiri, bukan investor baru. Penambahan saham beredar ini juga berarti laba perusahaan nanti harus dibagi ke jumlah saham yang lebih banyak, sehingga laba per saham bisa menipis kalau laba usaha tidak tumbuh sebanding. Yang perlu dipantau berikutnya adalah apakah distribusi saham baru ini benar terlaksana pada 16 Desember 2026 dan tercatat di bursa pada 17 Desember 2026 sesuai rencana, serta apakah rasio kecukupan modal atau Risk Based Capital VINS benar naik setelah dana ini masuk.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini netral bagi VINS, karena inti transaksinya tidak berubah, suntikan modal dari pengendali tetap jalan, yang berubah hanya jadwal mundur sekitar dua belas hari dan harga pelaksanaan turun tipis dari Rp188 ke Rp187 per saham. Yang tersentuh tetap ekuitas, yakni modal sendiri yang jadi penyangga kalau klaim asuransi membengkak, serta jumlah saham beredar yang bertambah 53,2 juta lembar sehingga laba per saham berpotensi menipis jika laba usaha tidak tumbuh sebanding, meski dana yang terkumpul kini sedikit lebih kecil, sekitar Rp9,95 miliar dibanding proyeksi awal Rp10 miliar. Dokumen tidak menjelaskan alasan pembatalan jadwal sebelumnya, sehingga perlu dipantau apakah distribusi saham benar terlaksana pada jadwal baru 28 Desember 2026 dan tercatat di bursa pada 29 Desember 2026, serta apakah rasio kecukupan modal atau Risk Based Capital VINS benar naik setelah dana ini masuk.",
+  "sentimen": "netral",
   "pembaruan": [
    {
     "tanggal": "2026-12-08T17:38:28",
     "ringkas": "VINS mengumumkan Tahap II PMTHMETD: 53,2 juta saham baru ke VICO seharga Rp188, didistribusikan 16 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_VINS_E019_7aad21c1-d078-4abf-a49d-e44d62ea3f56-20261208173829.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II PT Victoria Insurance Tbk Tahun 2026"
-   }
-  ],
-  "diperbarui": "2026-12-08T17:38:28",
-  "jadwal": [
-   {
-    "tanggal": "2026-12-16",
-    "acara": "Rencana distribusi saham baru PMTHMETD Tahap II"
    },
    {
-    "tanggal": "2026-12-17",
-    "acara": "Rencana pencatatan saham baru di BEI"
+    "tanggal": "2026-12-16T17:52:38",
+    "ringkas": "VINS batalkan jadwal lama Tahap II, jadwal ulang ke 28-29 Desember 2026 dengan harga turun jadi Rp187 per saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VINS_E019_8899742c-de47-44d7-ad55-43928e35d702-20261216175239.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II PT Victoria Insurance Tbk Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-16T17:52:38",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Rencana distribusi saham baru PMTHMETD Tahap II (jadwal baru)"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Rencana pencatatan saham baru di BEI (jadwal baru)"
    }
   ],
   "peristiwa": "right-issue"

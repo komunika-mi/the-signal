@@ -4,6 +4,54 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "_BbXqpZQ9FA",
+  "title": "Pegawai Bank Sentral Korea Selatan Demo Tolak Pemindahan Kantor",
+  "category": "Moneter",
+  "program": "OneNews Update",
+  "summary": "Ratusan pegawai Bank of Korea turun ke jalan menolak rencana pemindahan kantor pusat bank sentral tersebut dari Seoul.",
+  "takeaway": "Dinamika internal bank sentral ini relevan untuk memantau stabilitas kelembagaan otoritas moneter di kawasan."
+ },
+ {
+  "id": "Vzo-Xh-vzFo",
+  "title": "Diplomasi Investasi dan Hilirisasi Jadi Sorotan Peluncuran Buku",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Buku Diplomasi Investasi karya Prof. Dr. Tirta Nugraha Mursitama mengulas peran diplomasi investasi dan hilirisasi bagi ketahanan energi Indonesia.",
+  "takeaway": "Topik hilirisasi dan diplomasi investasi berkaitan langsung dengan strategi ekonomi dan energi nasional."
+ },
+ {
+  "id": "MM-sFrX4S3g",
+  "title": "64 Wirausaha Muda Lulus Program Rocket Acceleration 2026",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Sebanyak 64 wirausaha muda atau Rocket Priners diwisuda dalam acara Graduation Rocket Acceleration 2026 di Bursa Efek Indonesia.",
+  "takeaway": "Program akselerasi wirausaha muda ini mencerminkan penguatan ekosistem UMKM dan pasar modal dalam negeri."
+ },
+ {
+  "id": "KLTjid1xD0U",
+  "title": "Pemerintah Buka Opsi Penyesuaian Harga BBM Subsidi 2027",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah membuka peluang penyesuaian harga BBM bersubsidi pada 2027 di tengah meningkatnya beban subsidi dan kompensasi energi dalam APBN.",
+  "takeaway": "Wacana penyesuaian harga BBM subsidi berdampak langsung pada beban fiskal negara dan daya beli masyarakat."
+ },
+ {
+  "id": "-_1xQswEjmI",
+  "title": "Indonesia Kantongi Komitmen Investasi Hampir US$300 Miliar",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menyebut komitmen investasi yang dikantongi Indonesia telah menembus lebih dari US$300 miliar, setara sekitar Rp5.500 triliun, dari berbagai forum internasional.",
+  "takeaway": "Besaran komitmen investasi ini menjadi indikator kepercayaan investor global terhadap perekonomian Indonesia."
+ },
+ {
+  "id": "yKTJslKu4i8",
+  "title": "Pemerintah Percepat Proyek LNG Abadi Blok Masela",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah menegaskan komitmen mempercepat proyek strategis nasional LNG Abadi Blok Masela dalam pertemuan dengan Menteri Ekonomi, Perdagangan, dan Perindustrian Jepang.",
+  "takeaway": "Percepatan proyek gas strategis ini penting bagi ketahanan energi dan investasi industri hulu migas Indonesia."
+ },
+ {
   "id": "iifW9xAre7I",
   "title": "KAI Luncurkan Layanan Baru KA Borobudur Relasi Lempuyangan",
   "category": "BUMN",
@@ -434,53 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Kadin Indonesia menggandeng Kementerian Imigrasi mempercepat pengurusan paspor bagi calon pekerja migran ke Turki, dari 500 calon yang lulus wawancara, hampir 300 orang belum mengurus dokumen tersebut.",
   "takeaway": "Kemudahan administrasi ini berpengaruh pada kelancaran pengiriman tenaga kerja migran, salah satu sumber devisa dan penyerapan tenaga kerja Indonesia."
- },
- {
-  "id": "8SYHO1H8BJs",
-  "title": "Nataru 2026, Momentum Liburan dan Ekonomi Bergerak",
-  "category": "Makroekonomi",
-  "program": "Indonesia Business Forum",
-  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
-  "takeaway": "Stimulus libur Nataru berdampak langsung pada mobilitas masyarakat serta perputaran ekonomi di sektor transportasi dan pariwisata."
- },
- {
-  "id": "EF17pKoxI4s",
-  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
-  "category": "Industri",
-  "program": "AKIM",
-  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, hasil kerja sama Indonesia dan China.",
-  "takeaway": "Peresmian ini menandai langkah hilirisasi industri baterai dan investasi asing di sektor manufaktur kendaraan listrik nasional."
- },
- {
-  "id": "nKfKxC-phaw",
-  "title": "Presiden Prabowo Apresiasi Cepatnya Pembangunan Pabrik Baterai",
-  "category": "Industri",
-  "program": "Kabar Petang",
-  "summary": "Presiden Prabowo Subianto memuji kecepatan pembangunan pabrik baterai kendaraan listrik terintegrasi di Karawang, Jawa Barat, yang diresmikan pada Rabu, 9 Desember 2026.",
-  "takeaway": "Apresiasi pemerintah menegaskan dukungan kebijakan terhadap pengembangan industri baterai dan kendaraan listrik di dalam negeri."
- },
- {
-  "id": "wLpB6ooUfW8",
-  "title": "Presiden Prabowo Resmikan Pabrik Baterai Kendaraan Listrik",
-  "category": "Industri",
-  "program": "Kabar Merah Putih",
-  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, Jawa Barat, sekaligus melakukan groundbreaking smelter nikel yang mendukung ekosistem industri kendaraan listrik nasional.",
-  "takeaway": "Proyek ini menandai kelanjutan investasi hilirisasi nikel dan pengembangan ekosistem kendaraan listrik di Indonesia."
- },
- {
-  "id": "fj6PEHRJJy4",
-  "title": "Pemerintah Pastikan Stok BBM dan Elpiji Aman Jelang Nataru",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah memastikan pasokan bahan bakar minyak dan elpiji mencukupi untuk memenuhi kebutuhan masyarakat selama periode Natal 2026 dan Tahun Baru.",
-  "takeaway": "Kepastian stok energi menjelang Nataru berpengaruh langsung pada stabilitas harga dan daya beli masyarakat."
- },
- {
-  "id": "4edjHSXgeXs",
-  "title": "Airlangga: Tingkat Kemiskinan Turun 0,16 Poin per Maret 2026",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Menko Perekonomian Airlangga Hartarto melaporkan kepada Presiden Prabowo Subianto bahwa tingkat kemiskinan nasional turun 0,16 poin per Maret 2026, menandakan perbaikan kinerja ekonomi.",
-  "takeaway": "Data kemiskinan terbaru menjadi indikator penting kinerja kebijakan ekonomi pemerintah menjelang akhir tahun."
  }
 ];

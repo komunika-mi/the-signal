@@ -2,6 +2,60 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "_BbXqpZQ9FA",
+  "title": "Pegawai Bank Sentral Korea Selatan Demo Tolak Pemindahan Kantor",
+  "category": "Moneter",
+  "program": "OneNews Update",
+  "summary": "Ratusan pegawai Bank of Korea turun ke jalan menolak rencana pemindahan kantor pusat bank sentral tersebut dari Seoul.",
+  "takeaway": "Dinamika internal bank sentral ini relevan untuk memantau stabilitas kelembagaan otoritas moneter di kawasan.",
+  "terbit": "2026-12-17T09:30:14+00:00"
+ },
+ {
+  "id": "Vzo-Xh-vzFo",
+  "title": "Diplomasi Investasi dan Hilirisasi Jadi Sorotan Peluncuran Buku",
+  "category": "Bisnis",
+  "program": "Kabar Merah Putih",
+  "summary": "Buku Diplomasi Investasi karya Prof. Dr. Tirta Nugraha Mursitama mengulas peran diplomasi investasi dan hilirisasi bagi ketahanan energi Indonesia.",
+  "takeaway": "Topik hilirisasi dan diplomasi investasi berkaitan langsung dengan strategi ekonomi dan energi nasional.",
+  "terbit": "2026-12-17T09:07:32+00:00"
+ },
+ {
+  "id": "MM-sFrX4S3g",
+  "title": "64 Wirausaha Muda Lulus Program Rocket Acceleration 2026",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Sebanyak 64 wirausaha muda atau Rocket Priners diwisuda dalam acara Graduation Rocket Acceleration 2026 di Bursa Efek Indonesia.",
+  "takeaway": "Program akselerasi wirausaha muda ini mencerminkan penguatan ekosistem UMKM dan pasar modal dalam negeri.",
+  "terbit": "2026-12-17T09:06:27+00:00"
+ },
+ {
+  "id": "KLTjid1xD0U",
+  "title": "Pemerintah Buka Opsi Penyesuaian Harga BBM Subsidi 2027",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah membuka peluang penyesuaian harga BBM bersubsidi pada 2027 di tengah meningkatnya beban subsidi dan kompensasi energi dalam APBN.",
+  "takeaway": "Wacana penyesuaian harga BBM subsidi berdampak langsung pada beban fiskal negara dan daya beli masyarakat.",
+  "terbit": "2026-12-17T09:05:50+00:00"
+ },
+ {
+  "id": "-_1xQswEjmI",
+  "title": "Indonesia Kantongi Komitmen Investasi Hampir US$300 Miliar",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menyebut komitmen investasi yang dikantongi Indonesia telah menembus lebih dari US$300 miliar, setara sekitar Rp5.500 triliun, dari berbagai forum internasional.",
+  "takeaway": "Besaran komitmen investasi ini menjadi indikator kepercayaan investor global terhadap perekonomian Indonesia.",
+  "terbit": "2026-12-17T09:03:09+00:00"
+ },
+ {
+  "id": "yKTJslKu4i8",
+  "title": "Pemerintah Percepat Proyek LNG Abadi Blok Masela",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah menegaskan komitmen mempercepat proyek strategis nasional LNG Abadi Blok Masela dalam pertemuan dengan Menteri Ekonomi, Perdagangan, dan Perindustrian Jepang.",
+  "takeaway": "Percepatan proyek gas strategis ini penting bagi ketahanan energi dan investasi industri hulu migas Indonesia.",
+  "terbit": "2026-12-17T09:01:11+00:00"
+ },
+ {
   "id": "iifW9xAre7I",
   "title": "KAI Luncurkan Layanan Baru KA Borobudur Relasi Lempuyangan",
   "category": "BUMN",

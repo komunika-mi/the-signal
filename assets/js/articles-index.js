@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-tunda-sidang-dugaan-kongkalikong-tender-pasar-ciparay",
+  "category": "Bisnis",
+  "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
+  "deck": "KPPU menunda pemeriksaan dua terlapor kasus dugaan persekongkolan tender revitalisasi Pasar Ciparay dan menjadwalkan ulang sidang pada 7 Januari 2027.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "Pasar Ciparay",
+   "persaingan usaha",
+   "Kabupaten Bandung"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-tunda-pemeriksaan-dua-terlapor-dalam-perkara-pasar-ciparay",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
   "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
   "category": "Aksi Korporasi",
   "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
@@ -2059,7 +2075,7 @@ var ARTICLES = [
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
   "deck": "Empat perusahaan Terlapor membantah dugaan pelanggaran persaingan usaha soal distribusi benang bedah Covidien; KPPU lanjutkan perkara ke Pemeriksaan Lanjutan.",
   "date": "15 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -2370,7 +2386,7 @@ var ARTICLES = [
   "title": "Kasus Akuisisi Golden Eagle Energy Masuk Pemeriksaan [Lanjutan]",
   "deck": "KPPU melanjutkan perkara dugaan keterlambatan notifikasi akuisisi saham Golden Eagle Energy oleh Geo Energy Investama ke tahap Pemeriksaan Lanjutan, setelah Terlapor membantah tuduhan tersebut.",
   "date": "15 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "akuisisi",
@@ -2688,7 +2704,7 @@ var ARTICLES = [
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
   "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
   "date": "15 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -5797,7 +5813,7 @@ var ARTICLES = [
   "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
   "deck": "Pemerintah menargetkan transaksi Rp45 triliun dari program belanja BINA Indonesia Great Sale 2026 untuk mendorong konsumsi domestik menjelang libur akhir tahun.",
   "date": "10 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "BINA Indonesia Great Sale",
    "Konsumsi Domestik",
@@ -6389,7 +6405,7 @@ var ARTICLES = [
   "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
   "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
   "date": "9 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "KPPU",
    "MUFG",
@@ -6510,22 +6526,6 @@ var ARTICLES = [
    "Pinjaman Afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_eafd0ffa-980a-467a-86bc-ebc0cbe69d2f-20261209172843.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-pnmp-10-desember-pelunasan-pokok-rp1-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi PNMP 10 Desember: [Pelunasan] Pokok Rp1 Triliun",
-  "deck": "Obligasi Berkelanjutan IV PNM Tahap I Seri C senilai Rp1 triliun jatuh tempo dan dilunasi penuh pada 10 Desember 2026, sekaligus didelisting dari BEI pada tanggal yang sama.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNMP",
-   "obligasi",
-   "jatuh tempo",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PNMP_B012_1beb0c30-39d0-4b11-a407-9d0fea7ede88-20261209172650.pdf",
   "sourceLabel": "IDX"
  }
 ];

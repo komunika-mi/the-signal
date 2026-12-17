@@ -60140,8 +60140,8 @@ var ARTICLES = [
  {
   "slug": "cbre-umumkan-rupslb-16-desember-agenda-menyusul",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB CBRE 16 Desember: [Rights Issue] 48 Miliar Saham Diagendakan",
-  "deck": "Pemanggilan resmi RUPSLB CBRE untuk 16 Desember 2026 terbit. Agenda utamanya persetujuan rights issue hingga 48 miliar saham, dengan dana dipakai untuk membayar utang ke kreditur Perseroan.",
+  "title": "RUPSLB CBRE 16 Desember: [Right Issue] 48 Miliar Saham Disetujui",
+  "deck": "RUPSLB CBRE 16 Desember 2026 menyetujui seluruh agenda, termasuk rencana rights issue hingga 48 miliar saham, dihadiri 70,48% pemegang saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T14:34:22",
@@ -60151,17 +60151,17 @@ var ARTICLES = [
   "tags": [
    "CBRE",
    "RUPSLB",
-   "rights issue",
+   "Rights Issue",
    "PMHMETD"
   ],
   "body": [
-   "PT Cakra Buana Resources Energi Tbk (CBRE) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) bernomor 0062/CS-CBRE/JKT/XI/2026 pada Selasa, 24 November 2026, membuka agenda rapat yang sebelumnya hanya berupa pemberitahuan rencana tanpa rincian. Agenda utamanya adalah persetujuan rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD), atau yang lebih dikenal sebagai rights issue, sebanyak-banyaknya 48 miliar saham baru dengan nilai nominal Rp25 per saham. Dokumen ini menyebut sebagian dana dari penjualan saham baru itu akan dipakai untuk membayar kewajiban Perseroan kepada krediturnya, sejalan dengan rencana konversi utang menjadi saham yang sempat diberitakan sebelumnya.",
-   "RUPSLB akan digelar Rabu, 16 Desember 2026, pukul 14.00-15.00 WIB, di Four Points By Sheraton, Jalan MH Thamrin, Jakarta Pusat. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam Daftar Pemegang Saham Perseroan atau di sub rekening efek KSEI per Senin, 23 November 2026, pukul 16.00 WIB. Selain persetujuan rights issue, agenda rapat juga mencakup perubahan anggaran dasar Pasal 4 ayat 1 untuk menaikkan modal dasar Perseroan sebagai syarat pelaksanaan rights issue, serta pemberian kuasa kepada direksi dan dewan komisaris untuk mengurus rincian teknis seperti harga pelaksanaan, rasio saham baru terhadap saham lama, tanggal pencatatan pemegang saham yang berhak, dan keputusan ada atau tidaknya pembeli siaga.",
-   "Karena pelaksanaan rights issue baru bisa berjalan setelah pernyataan pendaftarannya dinyatakan efektif oleh Otoritas Jasa Keuangan, keputusan RUPSLB ini masih berupa persetujuan rencana, belum menentukan harga maupun jumlah pasti saham yang akan diterbitkan. Pemegang saham bisa hadir langsung atau secara elektronik lewat fasilitas eASY.KSEI, dengan batas waktu menyampaikan kehadiran, kuasa, atau suara pukul 12.00 WIB pada Selasa, 15 Desember 2026, sehari sebelum rapat. Kehadiran fisik di lokasi tetap dibatasi hanya untuk 25 orang berdasarkan urutan kedatangan.",
-   "Rencana RUPSLB ini pertama kali diumumkan Perseroan pada 9 November 2026 lewat surat nomor 0059, saat itu agenda rapat belum dibuka dan Perseroan hanya menyebut pemanggilan resmi akan terbit 24 November 2026. Surat pemanggilan yang terbit hari ini sekaligus mengonfirmasi bahwa RUPSLB ini terkait dengan rencana penyelesaian utang Perseroan lewat konversi menjadi saham, bukan sekadar rapat rutin."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Cakra Buana Resources Energi Tbk (CBRE) yang digelar Rabu, 16 Desember 2026, menyetujui seluruh lima agenda rapat, termasuk rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu alias rights issue sebanyak-banyaknya 48 miliar saham baru bernilai nominal Rp25 per saham. Rapat dihadiri pemegang saham yang mewakili 3.198.266.931 saham, atau 70,48 persen dari total 4.538.067.441 saham Perseroan yang punya hak suara sah. Agenda rights issue ini disetujui tanpa ada suara menolak, dengan 177.700 saham memilih abstain.",
+   "Selain menyetujui rencana rights issue, RUPSLB juga memberi kuasa kepada direksi, dengan persetujuan dewan komisaris, untuk menentukan sejumlah rincian teknis yang sampai hari ini belum ditetapkan: harga pelaksanaan, rasio saham baru terhadap saham lama, tanggal pencatatan pemegang saham yang berhak atas hak memesan efek terlebih dahulu, jadwal pelaksanaan, dan keputusan ada atau tidaknya pembeli siaga. Rapat juga menyetujui perubahan anggaran dasar Pasal 4 ayat 1 untuk menaikkan modal dasar Perseroan, syarat legal sebelum saham baru bisa diterbitkan. Keempat agenda lain dalam rapat ini, termasuk pemberian kuasa tadi, sama-sama disetujui 100 persen dari suara yang hadir tanpa ada yang menolak.",
+   "Perseroan sebelumnya menyebut sebagian dana dari penjualan saham baru ini akan dipakai untuk membayar kewajiban kepada kreditur, sejalan dengan rencana penyelesaian utang lewat konversi menjadi saham. Persetujuan RUPSLB ini baru sebatas restu pemegang saham atas rencananya. Pelaksanaan rights issue baru bisa benar-benar berjalan setelah Perseroan mengajukan pernyataan pendaftaran dan mendapat pernyataan efektif dari Otoritas Jasa Keuangan, sebagaimana kuasa untuk mengurus proses itu juga sudah diberikan RUPSLB kepada direksi.",
+   "Rencana RUPSLB ini pertama kali diumumkan Perseroan pada 9 November 2026, dengan pemanggilan resmi yang membuka agenda rights issue terbit pada 24 November 2026. RUPSLB akhirnya digelar sesuai jadwal pada 16 Desember 2026 di Jakarta, dan hasilnya baru diumumkan Perseroan lewat ringkasan risalah rapat pada 17 Desember 2026."
   ],
   "fotoAdegan": "Hotel ballroom staff arranging rows of empty chairs and a small stage for a formal corporate meeting under chandelier lighting",
-  "takeaway": "Pemanggilan ini condong netral karena baru membuka agenda, bukan keputusan final, dan efeknya ke pemegang saham lama bisa dua arah sekaligus. Pos yang tersentuh adalah jumlah saham beredar, yang berpotensi naik hingga 48 miliar lembar baru, ekuitas yang bertambah dari dana rights issue, serta beban bunga yang bisa berkurang kalau dana itu benar dipakai melunasi utang ke kreditur seperti disebut dalam agenda. Di sisi lain, penambahan saham sebesar itu berisiko mendilusi laba per saham pemegang lama, apalagi harga pelaksanaan dan rasio right issue belum ditentukan dalam dokumen ini. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 16 Desember 2026, lalu penentuan harga pelaksanaan dan rasio oleh direksi bersama komisaris, serta pernyataan efektif dari OJK sebelum rights issue ini benar-benar berjalan.",
+  "takeaway": "Persetujuan RUPSLB ini condong netral: seluruh agenda disahkan tanpa satu pun suara menolak, tapi itu sekadar mengonfirmasi rencana yang sudah diumumkan sebulan lalu, bukan kepastian baru soal harga atau rasio saham yang sebenarnya menentukan besar dilusi bagi pemegang saham lama. Pos yang tersentuh adalah jumlah saham beredar, yang berpotensi melonjak drastis karena saham baru yang disetujui maksimal 48 miliar lembar, lebih dari sepuluh kali lipat saham beredar Perseroan saat ini yang cuma 4,54 miliar lembar, sehingga laba per saham bisa tergerus tajam kalau pemegang saham lama tidak ikut menebus haknya; sebaliknya ekuitas Perseroan akan bertambah dari dana yang masuk, dan beban bunga berpotensi berkurang kalau dana itu benar dipakai melunasi utang ke kreditur seperti disebut sebelumnya. Yang perlu dipantau berikutnya adalah penentuan harga pelaksanaan dan rasio rights issue oleh direksi bersama komisaris, keputusan ada atau tidaknya pembeli siaga, serta pernyataan efektif dari OJK atas pendaftaran rights issue ini, karena ketiganya yang akan menentukan seberapa besar dilusi yang benar-benar terjadi.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -60169,9 +60169,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB 16 Desember terbit, agenda utamanya rights issue hingga 48 miliar saham untuk bayar utang ke kreditur.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_CBRE_E002_dd34da01-69dd-43f5-9e21-a537b6fd3264-20261124172825.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T13:27:00",
+    "ringkas": "RUPSLB CBRE 16 Desember menyetujui bulat rencana rights issue hingga 48 miliar saham dan perubahan anggaran dasar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_CBRE_E013_b93ceca4-70b0-4854-bac0-2f7e68057f4b-20261217132703.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T17:28:23",
+  "diperbarui": "2026-12-17T13:27:00",
   "jadwal": [
    {
     "tanggal": "2026-11-23",

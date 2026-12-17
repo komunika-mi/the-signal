@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-tlkm-rp394-7-miliar-jual-3-hotel-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TLKM: Rp394,7 Miliar [Jual] 3 Hotel ke HIN",
+  "deck": "Telkom lewat dua anak usahanya mengalihkan tiga hotel, Mercure Bandung, Mercure Makassar, dan Silk Boutique, ke BUMN Hotel Indonesia Natour senilai Rp394,67 miliar tunai.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "Transaksi Afiliasi",
+   "Hotel Indonesia Natour",
+   "Danantara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TLKM_E025A_c3bc7363-54ca-44af-88b0-a0bc14a8b611-20261217224742.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
   "category": "Bisnis",
   "title": "Kemendag: 89,8 Persen Pengaduan Konsumen Soal Transaksi [Daring]",
@@ -38,6 +54,54 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484271-serikat-petani-sawit-dorong-wapres-amran-sulaiman-perkuat-hilirisasi"
+ },
+ {
+  "slug": "public-expose-mpix-22-desember-aset-naik-jadi-rp185-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MPIX 22 Desember: [Aset] Naik jadi Rp185,6 Miliar",
+  "deck": "MPIX menggelar Public Expose tahunan pada 22 Desember 2026, memaparkan kenaikan total aset jadi Rp185,6 miliar dan target penjualan 2026 yang melambat jadi hanya 5 persen.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPIX",
+   "Public Expose",
+   "Kinerja Keuangan",
+   "MPStore"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MPIX_E003_ea9469d0-a481-494e-9cc2-7dc568ceaf89-20261217213442.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DPNS 22 Desember: [Investor Strategis] Dijajaki",
+  "deck": "DPNS akan gelar public expose 22 Desember 2026 membahas suspensi saham sejak Oktober 2025, negosiasi investor strategis, serta rencana usaha pergudangan dan batu bara.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DPNS",
+   "Public Expose",
+   "suspensi saham",
+   "going concern"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DPNS_E003_a9109c05-a157-4983-bea1-37581039fd5f-20261217212044.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penjelasan-bursa-mhki-laba-bersih-anjlok-74-6-ke-rp6-88-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Bursa MHKI: [Laba Bersih] Anjlok 74,6% ke Rp6,88 Miliar",
+  "deck": "MHKI menjawab permintaan penjelasan BEI: laba bersih turun 74,6% menjadi Rp6,88 miliar dan arus kas operasi berbalik negatif pada kuartal III 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MHKI",
+   "laporan keuangan",
+   "keterbukaan informasi BEI",
+   "arus kas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MHKI_E023A_acb146dc-af8f-402e-8905-2fb3f26be43b-20261217211736.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028",
@@ -498,6 +562,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pengambilalihan-widi-56-77-saham-dijual-ke-adfs",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [56,77%] Saham Dijual ke ADFS",
+  "deck": "PT Anugrah Duta Food Services menegosiasikan pembelian hingga 908,34 juta saham (56,77%) WIDI dari pendiri Bernard Widianto, dan akan jadi pengendali baru yang wajib gelar tender offer.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_WIDI_E019_e83c7968-1dc0-4224-b43a-a0badf9e3ce8-20261217141134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
   "category": "UMKM",
   "title": "PNM Pangkas Bunga Kredit Perempuan Prasejahtera ke [8%]",
@@ -517,15 +597,15 @@ var ARTICLES = [
  {
   "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
-  "deck": "FLMC memanggil RUPSLB pada 18 November 2026 di Bandung dengan agenda penyesuaian KBLI, rencana anak usaha, dan perubahan domisili perseroan.",
+  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] ke Cimahi Disetujui",
+  "deck": "RUPSLB FLMC pada 18 November 2026 menyetujui penyesuaian KBLI, penambahan KBLI untuk rencana anak usaha, dan perubahan domisili Perseroan menjadi Kota Cimahi, dengan 99,99 persen suara setuju.",
   "date": "17 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "FLMC",
    "RUPSLB",
-   "anak usaha",
-   "domisili perseroan"
+   "domisili",
+   "anak usaha"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FLMC_E002_ea669eca-033f-4fde-9755-2b1689fa3f02-20261217121908.pdf",
   "sourceLabel": "IDX"
@@ -1313,15 +1393,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PNGO 21 Des: [Laba Bersih] 9M2026 Naik 28,2%",
-  "deck": "PT AEP Pinago Plantations (PNGO) catat laba bersih Rp273 miliar pada 9M2026, naik 28,2 persen, dipaparkan dalam Public Expose Tahunan 21 Desember 2026.",
+  "title": "Public Expose PNGO [Revisi] 21 Des: Laba Bersih 9M2026 Naik 28,2%",
+  "deck": "PNGO merevisi materi Public Expose 9M2026: rasio utang terhadap ekuitas 9M2025 dikoreksi jadi 44,2 persen; laba bersih tetap naik 28,2 persen, paparan tetap 21 Desember 2026.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PNGO",
    "Public Expose",
-   "Kelapa Sawit",
-   "Laporan Keuangan"
+   "Laporan Keuangan",
+   "Koreksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PNGO_E003_94ad2f8b-66d6-4552-ba67-1abdc7d38de7-20261216172616.pdf",
   "sourceLabel": "IDX"
@@ -6010,15 +6090,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-pmjs-15-desember-laba-bersih-naik-187-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PMJS 15 Desember: [Laba Bersih] Naik 187,5%",
-  "deck": "Materi public expose tahunan PMJS memuat laba bersih kuartal III 2026 Rp267,35 miliar, melonjak 187,5% dari Rp92,99 miliar setahun sebelumnya.",
+  "title": "Public Expose PMJS 15 Desember: [Target] Laba 2026 Rp308 Miliar",
+  "deck": "Dalam sesi tanya jawab Public Expose 15 Desember, manajemen PMJS menyebut target laba bersih 2026 Rp308 miliar sudah tercapai 86% per September, dengan capex 2027 dianggarkan Rp190 miliar.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PMJS",
    "Public Expose",
-   "kinerja keuangan",
-   "otomotif"
+   "Otomotif",
+   "Laba Bersih"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PMJS_E003_895ad134-a2e4-4db1-8115-d134bb4d4ba6-20261210162204.pdf",
   "sourceLabel": "IDX"
@@ -6448,88 +6528,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-akan-disahkan-melalui-peraturan-presiden",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "lpdb-koperasi-sabet-dua-penghargaan-digital-2026",
-  "category": "UMKM",
-  "title": "LPDB Koperasi Sabet [Dua] Penghargaan Digital 2026",
-  "deck": "LPDB Koperasi dan Direktur Utamanya Krisdianto meraih dua penghargaan TOP Digital Awards 2026 atas implementasi digital dalam layanan dana bergulir koperasi.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/lpdb-koperasi-sabet-dua-penghargaan-digital-2026.jpg",
-  "imageV": "mxgax53f",
-  "tags": [
-   "LPDB Koperasi",
-   "TOP Digital Awards",
-   "transformasi digital",
-   "KDKMP"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482844-transformasi-digital-didorong-untuk-permudah-akses-layanan-koperasi"
- },
- {
-  "slug": "paradoks-pangan-produsen-lokal-tak-ikut-untung",
-  "category": "Makroekonomi",
-  "title": "Paradoks Pangan: Produsen Lokal Tak Ikut [Untung]",
-  "deck": "Forum Katadata Green Strategic Dialogue menyoroti daerah penghasil pangan yang belum menikmati nilai tambah karena rantai distribusi panjang dan pengolahan terpusat di luar wilayah.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/paradoks-pangan-produsen-lokal-tak-ikut-untung.jpg",
-  "imageV": "mxgax5jf",
-  "tags": [
-   "pangan",
-   "ekonomi daerah",
-   "ketahanan pangan",
-   "WRI Indonesia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482837-transformasi-ekonomi-pangan-perkuat-nilai-tambah-dan-ekonomi-lokal"
- },
- {
-  "slug": "presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar",
-  "category": "Makroekonomi",
-  "title": "Presiden Prabowo: Komitmen Investasi RI [Tembus] US$285 Miliar",
-  "deck": "Presiden Prabowo menyebut Indonesia mengumpulkan komitmen investasi US$285 miliar dalam tiga pekan dari KTT APEC Shenzhen dan New Asia Forum di Bali.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/presiden-prabowo-komitmen-investasi-ri-tembus-us-285-miliar.jpg",
-  "imageV": "mxgax5z8",
-  "tags": [
-   "komitmen investasi",
-   "New Asia Forum",
-   "hilirisasi nikel",
-   "Danantara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482842-prabowo-sebut-ri-kantongi-komitmen-investasi-usd-285-miliar-dalam-tiga-pekan"
- },
- {
-  "slug": "waran-zp-disesuaikan-imbas-dividen-towr-rp7-81-efektif-17-des",
-  "category": "Aksi Korporasi",
-  "title": "Waran ZP [Disesuaikan] Imbas Dividen TOWR Rp7,81, Efektif 17 Des",
-  "deck": "Harga pelaksanaan dan rasio konversi waran terstruktur TOWRZPCK7A dan TOWRZPCN7A disesuaikan menyusul dividen interim TOWR Rp7,81 per saham, efektif 17 Desember 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ZP",
-   "TOWR",
-   "waran terstruktur",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ZP_E019_bc5f5fd3-cf23-4fa7-bedc-091f62920cfd-20261209220911.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-ptis-11-des-target-laba-2026-us-0-46-0-48-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PTIS 11 Desember: [Rampung] Tanpa Tanya Jawab",
-  "deck": "Indo Straits melaporkan Public Expose Tahunan 2026 sudah berlangsung 11 Desember di Hotel All Sedayu Kelapa Gading, dihadiri 20 media dan investor, tanpa satu pun pertanyaan.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTIS",
-   "Indo Straits",
-   "Public Expose",
-   "Laporan Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
-  "sourceLabel": "IDX"
  }
 ];

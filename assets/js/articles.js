@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-tlkm-rp394-7-miliar-jual-3-hotel-ke-hin",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi TLKM: Rp394,7 Miliar [Jual] 3 Hotel ke HIN",
+  "deck": "Telkom lewat dua anak usahanya mengalihkan tiga hotel, Mercure Bandung, Mercure Makassar, dan Silk Boutique, ke BUMN Hotel Indonesia Natour senilai Rp394,67 miliar tunai.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T22:47:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TLKM_E025A_c3bc7363-54ca-44af-88b0-a0bc14a8b611-20261217224742.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "Transaksi Afiliasi",
+   "Hotel Indonesia Natour",
+   "Danantara"
+  ],
+  "body": [
+   "PT Telkom Indonesia Tbk (TLKM) melalui dua anak perusahaan tidak langsungnya, PT Graha Yasa Selaras (GYS) dan PT Griya Silkindo Drajatmoerni (GSDm), mengalihkan tiga aset hotel kepada PT Hotel Indonesia Natour (Persero) atau HIN dengan total nilai transaksi Rp394,67 miliar. Perjanjian pengikatan jual beli bersyarat atau conditional asset purchase agreement (CAPA) antara kedua anak usaha itu dengan HIN diteken pada 15 Desember 2026, dengan skema jual beli aset secara tunai.",
+   "Aset yang dialihkan GYS adalah bangunan Hotel Mercure Bandung Nexa Supratman di Jalan Supratman No. 66-68 dan Hotel Mercure Makassar Nexa Pettarani di Jalan A.P. Pettarani No. 4, dengan nilai transaksi Rp338 miliar. Sementara aset yang dialihkan GSDm adalah tanah dan bangunan The Silk Boutique Hotel di Jalan Ir. H. Juanda No. 392-394, Bandung, senilai Rp56,67 miliar. Penilai independen KJPP Amin, Nirwan, Alfiantori dan Rekan menaksir nilai pasar aset hotel milik GYS sebesar Rp337,9 miliar, sementara KJPP Nirboyo Adiputro, Dewi Apriyanti & Rekan selaku penilai kewajaran transaksi menyimpulkan transaksi ini wajar bagi Telkom.",
+   "Transaksi ini merupakan bagian dari program konsolidasi hotel BUMN ke dalam ekosistem HIN, sejalan dengan Instruksi Presiden Nomor 7 Tahun 2026 tentang percepatan penataan BUMN serta arahan PT Danantara Asset Management (DAM), pemegang saham pengendali Telkom dengan kepemilikan 51,57 persen. Nilai transaksi Rp394,67 miliar itu setara 0,2935 persen dari ekuitas konsolidasian Telkom per 30 Juni 2026, jauh di bawah ambang batas 20 persen yang membuat suatu transaksi masuk kategori material menurut POJK 17/2020, sehingga transaksi ini tidak memerlukan persetujuan RUPS."
+  ],
+  "fotoAdegan": "Facade of a tropical city hotel building with balconies, palm trees lining the street, warm afternoon sunlight",
+  "takeaway": "Transaksi ini cenderung netral bagi Telkom, karena ukurannya kecil dan lebih tepat dibaca sebagai langkah perampingan portofolio aset non-inti ketimbang sinyal soal kondisi keuangan perusahaan. Yang tersentuh cuma arus kas dan komposisi aset: Telkom menerima dana tunai dari HIN sebagai ganti pelepasan tiga bangunan hotel, tapi karena nilainya hanya sekitar 0,29 persen dari ekuitas perusahaan, dampaknya ke laba atau neraca konsolidasian nyaris tidak terasa. Yang perlu dicermati selanjutnya adalah pemenuhan syarat-syarat dalam perjanjian pengikatan jual beli bersyarat itu, karena sifatnya masih kondisional dan pembayaran tunai dari HIN kepada GYS serta GSDm baru terjadi setelah seluruh syarat closing dipenuhi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
   "category": "Bisnis",
   "title": "Kemendag: 89,8 Persen Pengaduan Konsumen Soal Transaksi [Daring]",
@@ -56,6 +84,103 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan permintaan dari serikat petani sawit (SPKS) agar kebijakan lama, yaitu patokan harga tandan buah segar dan program peremajaan kebun sawit rakyat, tetap dilanjutkan sekarang Amran Sulaiman pindah dari Menteri Pertanian menjadi Wakil Presiden. Yang berkepentingan jelas petani sawit rakyat dan petani swadaya, termasuk calon petani di wilayah Indonesia Timur yang disebut SPKS sebagai sasaran pengembangan baru. Berita ini belum memuat kebijakan konkret dari Wapres Amran sendiri soal harga TBS atau hilirisasi, baru harapan dan apresiasi dari asosiasi petani, sehingga arah kebijakan ke depan belum bisa dipastikan dari sini. Yang perlu dipantau adalah apakah ada arahan resmi dari Kantor Wakil Presiden atau rapat koordinasi lintas kementerian soal sawit dalam waktu dekat, karena itu yang akan menunjukkan apakah harapan SPKS ini ditindaklanjuti dengan langkah nyata.",
   "imageV": "mxrpaa68"
+ },
+ {
+  "slug": "public-expose-mpix-22-desember-aset-naik-jadi-rp185-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MPIX 22 Desember: [Aset] Naik jadi Rp185,6 Miliar",
+  "deck": "MPIX menggelar Public Expose tahunan pada 22 Desember 2026, memaparkan kenaikan total aset jadi Rp185,6 miliar dan target penjualan 2026 yang melambat jadi hanya 5 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T21:34:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MPIX_E003_ea9469d0-a481-494e-9cc2-7dc568ceaf89-20261217213442.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPIX",
+  "tags": [
+   "MPIX",
+   "Public Expose",
+   "Kinerja Keuangan",
+   "MPStore"
+  ],
+  "body": [
+   "PT Mitra Pedagang Indonesia Tbk (MPIX) menyampaikan materi Public Expose tahunan ke Bursa Efek Indonesia lewat surat Nomor 137/MPI/2026 tanggal 17 Desember 2026 yang diteken Direktur Utama Abdul Muidz. Acara akan digelar Selasa, 22 Desember 2026 pukul 10.00 WIB lewat Google Meet, dengan tiga sesi: Innovation and Development yang dibawakan CEO Abdul Muidz bersama CTO Rio Adetiya, Business Performance oleh COO Hendra Setiawan, dan Financial Statement oleh CFO Hadiantono.",
+   "Materi memuat posisi keuangan per 30 September 2026. Total aset naik jadi Rp185,60 miliar, dari Rp165,31 miliar pada akhir 2025 dan Rp160,86 miliar pada 2024. Total liabilitas atau utang perusahaan naik jadi Rp24,91 miliar, dari Rp14,08 miliar pada 2025. Total ekuitas, yakni aset dikurangi utang yang jadi hak pemegang saham, naik jadi Rp160,69 miliar dari Rp151,23 miliar pada 2025. Aset tetap tercatat 2,5 kali lipat dibanding Desember 2025, didorong kenaikan persediaan barang senilai Rp148,3 miliar.",
+   "Dari sisi operasional, jumlah pengguna terdaftar aplikasi MPStore mencapai 865.464, tumbuh 158 persen dengan rata-rata pertumbuhan tahunan (CAGR) 152 persen sejak perusahaan berdiri. Mitra QRIS aktif tercatat 334.324, naik 4,2 persen tahun ini. Pengguna layanan kasir atau POS melonjak 459,8 persen menjadi 91.734. Target penjualan 2026 ditetapkan Rp2.043 miliar, hanya naik sekitar 5 persen dari realisasi 2025 sebesar Rp1.946 miliar, jauh melambat dibanding pertumbuhan tahun-tahun sebelumnya yang sempat mencapai puluhan hingga ratusan persen per tahun. Perseroan juga mengumumkan kerja sama 2026 dengan Vgreen untuk lokasi battery swapping station di jaringan warung mitra, dan dengan Bank BTN untuk layanan acquiring QRIS, virtual account, serta Bank as a Service."
+  ],
+  "fotoAdegan": "Small Indonesian warung owner arranging shelves of snacks and drinks beside a compact card payment terminal, soft morning light",
+  "takeaway": "Materi ini netral bagi MPIX: neraca dan basis penggunanya sama-sama membesar, tapi target penjualan 2026 melambat tajam menjadi hanya 5 persen setelah bertahun-tahun tumbuh puluhan hingga ratusan persen per tahun. Pos yang tersentuh adalah ekuitas, yaitu bagian aset yang jadi hak pemegang saham setelah dikurangi utang, yang naik dari Rp151,23 miliar jadi Rp160,69 miliar dalam sembilan bulan, sementara utang perusahaan tumbuh lebih cepat secara persentase meski porsinya terhadap ekuitas masih kecil, sekitar 15 persen, sehingga belum mengkhawatirkan. Pelaku pasar biasanya mencermati rasio utang terhadap modal semacam ini karena menunjukkan seberapa besar perusahaan bergantung pada pinjaman untuk membiayai pertumbuhan asetnya. Yang perlu dipantau berikutnya adalah pemaparan langsung pada 22 Desember 2026, termasuk apakah manajemen menjelaskan penyebab pelambatan target penjualan dan kepastian jadwal revamp tampilan aplikasi MPStore yang direncanakan rilis akhir Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public Expose tahunan MPIX via Google Meet"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DPNS 22 Desember: [Investor Strategis] Dijajaki",
+  "deck": "DPNS akan gelar public expose 22 Desember 2026 membahas suspensi saham sejak Oktober 2025, negosiasi investor strategis, serta rencana usaha pergudangan dan batu bara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T21:20:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DPNS_E003_a9109c05-a157-4983-bea1-37581039fd5f-20261217212044.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DPNS",
+  "tags": [
+   "DPNS",
+   "Public Expose",
+   "suspensi saham",
+   "going concern"
+  ],
+  "body": [
+   "PT Duta Pertiwi Nusantara Tbk (DPNS) menyampaikan materi public expose tahunan 2026 yang akan digelar Selasa, 22 Desember 2026 pukul 14.00 WIB melalui aplikasi Zoom, dengan tema transparansi kondisi perseroan, strategi pemulihan, dan rencana pengembangan usaha. Materi yang diunggah memuat delapan agenda, mulai dari profil dan kondisi terkini perseroan, kinerja keuangan, status suspensi saham, strategi pemulihan bersama investor strategis, optimalisasi perusahaan asosiasi PT Intitirta Primasakti (ITPS), hingga rencana diversifikasi usaha jasa pergudangan dan sesi tanya jawab.",
+   "Dokumen menyebutkan kegiatan usaha inti DPNS sudah berhenti beroperasi sejak Februari 2025, dan sahamnya disuspensi Bursa Efek Indonesia sejak 31 Oktober 2025 dengan alasan keraguan atas kelangsungan usaha (going concern). Pemegang saham pengendali perseroan adalah PT Dutapermana Makmur dengan kepemilikan 51,18 persen. Berdasarkan data keuangan kuartal I 2026, DPNS membukukan pendapatan Rp10,09 miliar, laba usaha Rp1,41 miliar, EBITDA Rp1,91 miliar, dan laba bersih Rp782,9 juta. Total asetnya tercatat Rp339,25 miliar dengan total liabilitas Rp5,67 miliar, sehingga ekuitas perseroan sekitar Rp333,58 miliar.",
+   "Untuk memulihkan bisnis, DPNS masih dalam tahap negosiasi dengan calon investor strategis, termasuk proses due diligence aspek legal dan keuangan. Perseroan berencana bersurat ke Bursa Efek Indonesia dan Otoritas Jasa Keuangan untuk membuka suspensi di pasar negosiasi, agar transaksi crossing saham bisa dilakukan begitu investor strategis menyepakati transaksi. Di sisi lain, DPNS juga berupaya mengoptimalkan ITPS, perusahaan asosiasi pemilik cadangan batu bara 259 juta ton di Kabupaten Sarolangun, Jambi, dengan kualitas batu bara CV Gar 3400, kadar air 44,2 persen, abu 4,3 persen, dan sulfur 0,18 persen. Perseroan berencana meningkatkan jalan tambang untuk menaikkan produksi, dengan target pasar domestik serta ekspor ke China dan India.",
+   "Rencana lain yang diungkap adalah diversifikasi ke usaha jasa penyewaan gudang di lahan eks pabrik DPNS di Jalan Adisucipto KM 10, Kubu Raya, Pontianak. Kelayakan proyek ini sedang dikaji oleh Kantor Jasa Penilai Publik Sugianto Prasodjo dan Rekan, dengan kebutuhan investasi (capex) sekitar Rp25 miliar yang akan didanai dari kas internal. Proyeksi tarif sewa dipatok Rp30.000 hingga Rp50.000 per meter persegi dengan tingkat okupansi 65 persen sampai 90 persen, serta estimasi pendapatan Rp5 miliar hingga Rp10 miliar per tahun dan biaya Rp2 miliar hingga Rp4 miliar per tahun. Tahap selanjutnya adalah persiapan RUPSLB untuk menambah kegiatan usaha dan mengurus perizinan terkait."
+  ],
+  "fotoAdegan": "An idle factory yard with closed metal gates and an empty loading dock, tropical afternoon light, Kalimantan industrial zone.",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham karena menegaskan bisnis inti DPNS sudah berhenti beroperasi sejak Februari 2025 dan sahamnya masih disuspensi bursa sejak 31 Oktober 2025 tanpa kepastian kapan dibuka kembali. Pos yang perlu dicermati adalah ekuitas, yaitu selisih antara total aset dan total utang yang mencerminkan kekayaan bersih milik pemegang saham: angkanya masih besar, sekitar Rp333,58 miliar, tapi nilai itu lebih banyak berasal dari aset lama karena pendapatan operasional nyaris tidak ada selama perusahaan vakum. Pelaku pasar biasanya memantau pos ini untuk melihat apakah modal perusahaan sudah tergerus kerugian atau belum, dan dalam laporan ini belum terlihat tanda tergerus parah meski bisnis mandek. Yang perlu dipantau berikutnya adalah hasil public expose pada 22 Desember 2026, terutama kabar soal kelanjutan negosiasi dengan investor strategis dan permohonan DPNS ke BEI serta OJK untuk membuka suspensi di pasar negosiasi, karena itu yang akan menentukan apakah saham DPNS bisa kembali diperdagangkan.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public Expose tahunan DPNS via Zoom pukul 14.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "penjelasan-bursa-mhki-laba-bersih-anjlok-74-6-ke-rp6-88-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Penjelasan Bursa MHKI: [Laba Bersih] Anjlok 74,6% ke Rp6,88 Miliar",
+  "deck": "MHKI menjawab permintaan penjelasan BEI: laba bersih turun 74,6% menjadi Rp6,88 miliar dan arus kas operasi berbalik negatif pada kuartal III 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T21:17:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MHKI_E023A_acb146dc-af8f-402e-8905-2fb3f26be43b-20261217211736.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MHKI",
+  "tags": [
+   "MHKI",
+   "laporan keuangan",
+   "keterbukaan informasi BEI",
+   "arus kas"
+  ],
+  "body": [
+   "PT Multi Hanna Kreasindo Tbk (MHKI) merespons surat permintaan penjelasan Bursa Efek Indonesia No. S-15457/BEI.PP2/12-2026 terkait laporan keuangan kuartal III 2026, yang berisi 23 pertanyaan. Perseroan mengonfirmasi laba bersih turun 74,6% menjadi Rp6,88 miliar dari Rp27,1 miliar pada periode yang sama tahun 2025, seiring pendapatan yang turun 11,2% menjadi Rp132,1 miliar dari Rp148,8 miliar.",
+   "Penurunan pendapatan terutama berasal dari pendapatan jasa yang anjlok 30,5% menjadi Rp61,9 miliar, dipicu pembatasan penerimaan limbah, revitalisasi mesin pengolahan, dan hilangnya kontribusi pendapatan dari PLN senilai Rp23,7 miliar setelah Perseroan kalah dalam proses tender tahun 2026. Sebagai gantinya, penjualan barang naik 17,4% menjadi Rp70,2 miliar seiring pergeseran strategi Perseroan ke produk olahan limbah. Namun pergeseran ini menekan margin laba kotor dari 49,4% menjadi 38,3%, sementara beban umum dan administrasi naik 19,9% menjadi Rp41,0 miliar, membuat laba usaha anjlok 85,5% menjadi Rp4,9 miliar. Jumlah karyawan tetap Perseroan stabil di 18 orang, ditambah 136 karyawan tidak tetap.",
+   "Di sisi arus kas, kegiatan operasi membukukan arus kas negatif Rp8,12 miliar, berbalik dari posisi positif Rp15,35 miliar pada periode sama tahun lalu. Arus kas investasi tercatat negatif Rp13,76 miliar untuk belanja aset tetap Rp8,52 miliar dan uang muka pembelian aset Rp5,99 miliar, sementara arus kas pendanaan negatif Rp14,61 miliar karena pembayaran dividen Rp9,97 miliar dan pelunasan utang bank Rp4,41 miliar. Utang bank Perseroan sendiri turun 49,9% menjadi Rp4,4 miliar setelah melunasi seluruh pinjaman ke PT Bank Maybank Indonesia Tbk sebesar Rp3,05 miliar pada 29 Juli 2026, termasuk penalti pelunasan dipercepat Rp88,3 juta atau 3% dari sisa pokok pinjaman.",
+   "Perseroan juga mengakui ada kekeliruan pencatatan persediaan antara dua catatan laporan keuangan, dan menyebut komposisi yang benar per 30 September 2026 adalah bahan baku Rp13,41 miliar dan barang jadi Rp12,43 miliar, berbeda dari angka yang sebelumnya tercantum di salah satu catatan. Piutang kepada PLN sebesar Rp129,3 juta disebut masih berumur 31 hingga 90 hari dan belum dilunasi meski kerja sama sudah tidak berlanjut. Jawaban ini disampaikan dan ditandatangani atas nama PT Multi Hanna Kreasindo Tbk oleh Gita Ashari."
+  ],
+  "fotoAdegan": "Workers moving sacks of raw material across a dusty industrial yard near stacked red bricks, overcast daylight",
+  "takeaway": "Laporan ini condong negatif karena deretan angka inti sama-sama memburuk: laba bersih anjlok 74,6% menjadi Rp6,88 miliar, margin laba kotor turun dari 49,4% menjadi 38,3%, dan arus kas dari kegiatan operasi berbalik dari positif Rp15,35 miliar menjadi negatif Rp8,12 miliar. Arus kas operasi penting dipantau karena menunjukkan apakah bisnis inti perusahaan benar-benar menghasilkan uang tunai, bukan cuma laba di atas kertas, dan angka negatif berarti MHKI harus menombok dari kas cadangan atau pinjaman untuk menutup kebutuhan sehari-hari, apalagi Perseroan tetap membayar dividen Rp9,97 miliar pada periode yang sama. Perseroan juga mengakui ada salah catat antara dua bagian laporan keuangan soal komposisi persediaan, dan berjanji membetulkannya lewat mekanisme resmi tanpa menyebut tenggat pastinya. Yang perlu dipantau selanjutnya adalah penagihan piutang PLN senilai Rp129,3 juta yang masih berumur 31 sampai 90 hari dan belum dibayar, rencana evaluasi revaluasi aset tetap yang akan dipertimbangkan dalam laporan keuangan tahunan auditan 2026, serta apakah strategi pengalihan ke penjualan produk jadi mampu mengimbangi hilangnya kontribusi pendapatan dari PLN.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028",
@@ -934,6 +1059,34 @@ var ARTICLES = [
   "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers : Kargo LNG Tumbuh 34%, GTSI Siapkan Investasi USD 100–150 Juta untuk Menjadi Penyedia Infrastruktur Gas Terintegrasi"
  },
  {
+  "slug": "pengambilalihan-widi-56-77-saham-dijual-ke-adfs",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [56,77%] Saham Dijual ke ADFS",
+  "deck": "PT Anugrah Duta Food Services menegosiasikan pembelian hingga 908,34 juta saham (56,77%) WIDI dari pendiri Bernard Widianto, dan akan jadi pengendali baru yang wajib gelar tender offer.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T14:11:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_WIDI_E019_e83c7968-1dc0-4224-b43a-a0badf9e3ce8-20261217141134.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "akuisisi",
+   "pengambilalihan",
+   "tender offer"
+  ],
+  "body": [
+   "PT Widiant Jaya Krenindo Tbk (WIDI), perusahaan penyewaan alat konstruksi berikut operatornya, mengumumkan bahwa pemegang saham pengendalinya, Bernard Widianto, sedang bernegosiasi menjual sahamnya kepada PT Anugrah Duta Food Services (ADFS). Saham yang akan diambil alih sebanyak-banyaknya 908.340.000 lembar, setara sebanyak-banyaknya 56,77 persen dari seluruh modal ditempatkan dan disetor penuh WIDI. ADFS sendiri adalah perusahaan jasa boga untuk acara atau katering yang berkantor di Prosperity Tower, District 8 SCBD, Jakarta Selatan, dan sampai saat pengumuman ini belum memegang satu pun saham WIDI, baik langsung maupun tidak langsung.",
+   "Jika transaksi ini rampung, ADFS akan menjadi pemegang saham pengendali baru WIDI dan karena itu wajib melaksanakan Penawaran Tender Wajib sesuai Peraturan OJK No. 9/POJK.04/2018 tentang Pengambilalihan Perusahaan Terbuka. Dalam suratnya ke OJK dan BEI, ADFS menyebut tujuan pengambilalihan ini untuk menunjang strategi pengembangan usaha dan memperluas kegiatan bisnisnya sebagai bagian dari rencana ekspansi korporasi. Nilai akhir transaksi dan jadwal penyelesaian rencana pengambilalihan ini disebut masih dalam pembahasan antara ADFS dan Bernard Widianto, sehingga belum ditetapkan dalam dokumen ini. Surat pemberitahuan dari ADFS ditandatangani Direktur Utama Adhia Absar Arryman.",
+   "WIDI dalam laporannya ke bursa menyatakan bahwa informasi ini tidak memiliki dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha perseroan untuk saat ini, mengingat prosesnya masih tahap negosiasi."
+  ],
+  "fotoAdegan": "Heavy construction equipment like excavators and cranes parked in a quiet industrial rental yard, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental WIDI untuk saat ini, karena nilai transaksi dan jadwal penyelesaiannya belum disepakati, sehingga belum ada angka konkret yang bisa dinilai dampaknya terhadap perusahaan. Yang tersentuh di sini adalah susunan pengendali, bukan pos keuangan seperti ekuitas atau laba per saham, sebab ini jual beli saham antar pemegang saham, bukan penerbitan saham baru: saham mayoritas yang selama ini dipegang pendiri, Bernard Widianto, akan berpindah ke ADFS, perusahaan katering yang sebelumnya sama sekali tidak memegang saham WIDI, sehingga arah kebijakan dan strategi perusahaan berpotensi berubah di tangan pengendali baru. Begitu pengambilalihan ini rampung, ADFS wajib menggelar penawaran tender, yaitu kewajiban menawarkan pembelian saham kepada pemegang saham publik lainnya dengan harga yang sama seperti yang dibayarkan ke Bernard Widianto. Yang perlu dipantau selanjutnya adalah pengumuman nilai transaksi final dan jadwal penyelesaian rencana pengambilalihan, karena keduanya belum disebutkan dalam dokumen ini, serta pelaksanaan penawaran tender wajib setelah proses pengambilalihan selesai.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Negosiasi Rencana Pengambilalihan PT Widiant Jaya Krenindo Tbk"
+ },
+ {
   "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
   "category": "UMKM",
   "title": "PNM Pangkas Bunga Kredit Perempuan Prasejahtera ke [8%]",
@@ -962,8 +1115,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
-  "deck": "FLMC memanggil RUPSLB pada 18 November 2026 di Bandung dengan agenda penyesuaian KBLI, rencana anak usaha, dan perubahan domisili perseroan.",
+  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] ke Cimahi Disetujui",
+  "deck": "RUPSLB FLMC pada 18 November 2026 menyetujui penyesuaian KBLI, penambahan KBLI untuk rencana anak usaha, dan perubahan domisili Perseroan menjadi Kota Cimahi, dengan 99,99 persen suara setuju.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 Desember 2026",
   "isoDate": "2026-12-17T12:19:06",
@@ -973,16 +1126,17 @@ var ARTICLES = [
   "tags": [
    "FLMC",
    "RUPSLB",
-   "anak usaha",
-   "domisili perseroan"
+   "domisili",
+   "anak usaha"
   ],
   "body": [
-   "PT Falmaco Nonwoven Industri Tbk (FLMC) resmi memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 18 November 2026 pukul 10.00 WIB di Artotel Suites Aquilla Bandung, Jalan Dr Djunjunan No 116, Bandung. Pemanggilan ini ditandatangani oleh Rosalina Indra Wirawati atas nama Direksi Perseroan, menyusul pemberitahuan rencana rapat yang sudah diumumkan sejak 12 Oktober 2026.",
-   "Ada tiga agenda dalam rapat ini. Pertama, penyesuaian kode klasifikasi usaha (KBLI) dalam Anggaran Dasar Perseroan mengikuti KBLI tahun 2025 yang diterbitkan Badan Pusat Statistik. Kedua, penambahan KBLI 64210 untuk aktivitas perusahaan induk, yang menurut dokumen ini terkait rencana Perseroan mendirikan anak usaha di kemudian hari. Ketiga, perubahan tempat kedudukan (domisili) Perseroan. Dokumen tidak merinci nilai investasi, lokasi domisili baru, atau target bisnis anak usaha yang dimaksud.",
-   "Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat di Daftar Pemegang Saham per 26 Oktober 2026, baik melalui biro administrasi efek Adimitra Jasa Korpora maupun rekening efek di KSEI. Rapat diselenggarakan dengan dukungan fasilitas e-proxy dan e-voting eASY.KSEI, dan bagi pemegang saham yang memberi kuasa secara manual, surat kuasa harus diterima BAE paling lambat Selasa, 17 November 2026 pukul 16.00 WIB, satu hari kerja sebelum rapat."
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) telah menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 18 November 2026, pukul 10.22 hingga 11.30 WIB, di Artotel Suites Aquilla Bandung. Rapat dihadiri pemegang saham yang mewakili 604.484.600 saham atau 77,37 persen dari total 781.250.000 saham dengan hak suara sah. Ketiga agenda yang diajukan disetujui dengan hasil suara yang sama persis untuk masing-masing agenda, yaitu 604.484.500 suara setuju atau 99,99 persen, dan 100 suara tidak setuju, tanpa suara abstain.",
+   "Tiga keputusan yang disetujui adalah penyesuaian kode klasifikasi usaha (KBLI) dalam Anggaran Dasar Perseroan mengikuti KBLI tahun 2025 yang diterbitkan Badan Pusat Statistik, penambahan KBLI 64210 untuk aktivitas perusahaan induk sehubungan rencana Perseroan mendirikan anak usaha di kemudian hari, dan perubahan tempat kedudukan (domisili) Perseroan dari Kabupaten Bandung Barat menjadi Kota Cimahi. Dalam pembahasan agenda kedua, ringkasan studi kelayakan terkait rencana anak usaha dibacakan oleh penilai independen Ir Siti Zainab, MAPPI (Cert.), namun dokumen ini tidak merinci nilai investasi, sumber dana, atau target bisnis anak usaha yang dimaksud.",
+   "Rapat ini merupakan kelanjutan dari pemanggilan RUPSLB yang diumumkan pada 27 Oktober 2026, menyusul pemberitahuan rencana rapat pada 12 Oktober 2026 dan surat pemberitahuan ke Otoritas Jasa Keuangan pada 5 Oktober 2026. Rapat dipimpin oleh Donny Hartanto selaku Komisaris Independen, dengan pembahasan agenda disampaikan oleh Direktur Andre Rajasa. Susunan Direksi dan Dewan Komisaris Perseroan tidak berubah, dengan Rosalina Indra Wirawati sebagai Presiden Direktur dan Theresia Indrawirawan sebagai Presiden Komisaris, keduanya menjabat hingga 31 Desember 2029.",
+   "Notaris Mayasari Soegiharto menyatakan berita acara rapat telah dituangkan dalam akta tertanggal 18 November 2026, Nomor 10, namun salinan akta tersebut masih dalam proses penyelesaian di kantor notaris saat ringkasan risalah ini disampaikan ke bursa pada 17 Desember 2026."
   ],
   "fotoAdegan": "Rolls of white nonwoven fabric stacked on pallets inside an industrial textile warehouse, workers moving nearby, fluorescent lighting",
-  "takeaway": "Pemanggilan ini bersifat netral bagi FLMC karena ketiga agenda yang diajukan, yaitu penyesuaian kode klasifikasi usaha, penambahan kode usaha untuk aktivitas perusahaan induk, dan perubahan domisili, adalah penyesuaian administratif dan legal yang tidak langsung mengubah angka di laporan keuangan. Penambahan KBLI 64210 memang membuka jalan bagi Falmaco untuk mendirikan anak usaha, tapi dokumen ini belum menyebut nilai investasi, sumber dana, atau target bisnisnya sehingga belum ada dampak yang bisa diukur ke ekuitas, arus kas, atau laba per saham pemegang saham. Yang perlu dipantau selanjutnya adalah risalah RUPSLB setelah rapat 18 November 2026 untuk melihat apakah ketiga agenda itu disetujui, serta perkembangan konkret rencana pendirian anak usaha dan proses perubahan domisili yang belum dijelaskan rinciannya dalam dokumen ini.",
+  "takeaway": "Hasil RUPSLB ini netral bagi FLMC karena ketiga keputusan yang disetujui, yaitu penyesuaian kode usaha, penambahan kode usaha untuk perusahaan induk, dan pemindahan domisili ke Kota Cimahi, bersifat administratif dan legal, bukan aksi korporasi yang langsung mengubah angka di laporan keuangan. Tidak ada dampak yang bisa diukur ke ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, karena rapat ini tidak melibatkan penerbitan saham baru, pembagian dividen, atau pinjaman baru. Rencana pendirian anak usaha lewat penambahan KBLI 64210 memang membuka jalan ke ekspansi, dan ringkasan studi kelayakannya sudah dibacakan dalam rapat, tapi dokumen ini belum merinci nilai investasi atau target bisnisnya sehingga belum ada angka yang bisa dihitung pemegang saham. Yang perlu dipantau selanjutnya adalah salinan akta notaris Nomor 10 tertanggal 18 November 2026 yang menurut dokumen ini masih diproses, serta langkah konkret Falmaco merealisasikan rencana anak usaha dan proses legal perubahan domisili dalam Anggaran Dasar.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
@@ -999,7 +1153,16 @@ var ARTICLES = [
     "tanggal": "2026-11-18",
     "acara": "Pelaksanaan RUPSLB di Bandung"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T13:53:58",
+    "ringkas": "RUPSLB FLMC 18 November menyetujui pindah domisili ke Cimahi, penambahan KBLI anak usaha, dan penyesuaian KBLI, suara setuju 99,99 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FLMC_E013_a40b1637-2ffd-4418-8e08-2444b86d17cd-20261217135401.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-17T13:53:58"
  },
  {
   "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
@@ -2410,8 +2573,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PNGO 21 Des: [Laba Bersih] 9M2026 Naik 28,2%",
-  "deck": "PT AEP Pinago Plantations (PNGO) catat laba bersih Rp273 miliar pada 9M2026, naik 28,2 persen, dipaparkan dalam Public Expose Tahunan 21 Desember 2026.",
+  "title": "Public Expose PNGO [Revisi] 21 Des: Laba Bersih 9M2026 Naik 28,2%",
+  "deck": "PNGO merevisi materi Public Expose 9M2026: rasio utang terhadap ekuitas 9M2025 dikoreksi jadi 44,2 persen; laba bersih tetap naik 28,2 persen, paparan tetap 21 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T17:26:15",
@@ -2421,25 +2584,35 @@ var ARTICLES = [
   "tags": [
    "PNGO",
    "Public Expose",
-   "Kelapa Sawit",
-   "Laporan Keuangan"
+   "Laporan Keuangan",
+   "Koreksi"
   ],
   "body": [
-   "PT AEP Pinago Plantations Tbk (PNGO), perusahaan perkebunan kelapa sawit dan karet di Sumatera Selatan, mencatatkan laba bersih Rp273 miliar pada sembilan bulan pertama 2026, naik 28,2 persen dibandingkan Rp213 miliar pada periode yang sama tahun lalu. Pendapatan perusahaan naik 10,8 persen menjadi Rp1.804 miliar dari Rp1.628 miliar, sementara EBITDA naik 21,6 persen menjadi Rp383 miliar dari Rp315 miliar. Angka-angka ini termuat dalam materi Public Expose Tahunan 2026 yang akan dipaparkan manajemen pada Senin, 21 Desember 2026, pukul 14.00-15.30 WIB melalui aplikasi Zoom, sesuai kewajiban keterbukaan informasi emiten tercatat di Bursa Efek Indonesia.",
-   "Dari sisi operasional, produksi tandan buah segar (TBS) naik 23,4 persen menjadi 125.053 ton, mendorong produksi minyak sawit mentah (CPO) naik 11,2 persen menjadi 73.852 ton dan produktivitas lahan naik dari 9,11 menjadi 10,54 ton per hektare. Pendapatan segmen kelapa sawit naik 20,9 persen menjadi Rp1.458 miliar, sementara segmen karet justru turun 17,8 persen menjadi Rp346 miliar karena produksi karet remah (SIR) anjlok 33,1 persen menjadi 7.665 ton, meski produksi karet lembaran asap (RSS1) masih naik 12,5 persen menjadi 1.348 ton. Margin laba kotor naik dari 24,3 persen menjadi 27,9 persen dan margin laba bersih naik dari 13,1 persen menjadi 15,1 persen.",
-   "Dari sisi neraca, total ekuitas PNGO naik 18,8 persen menjadi Rp1.381,0 miliar dibandingkan posisi September 2025, sementara total liabilitas justru turun 21,7 persen menjadi Rp402,4 miliar. Akibatnya rasio utang terhadap ekuitas turun dari 49,1 persen menjadi 29,1 persen, dan imbal hasil ekuitas (ROE) naik dari 18,2 persen menjadi 19,8 persen. Pemegang saham mayoritas, AEP Nusantara Holdings Limited, menguasai 777.149.600 saham atau 99,48 persen dari total 781,25 juta saham beredar, sedangkan publik memegang 4.100.400 saham atau 0,52 persen. Harga saham PNGO ditutup Rp3.650 per 30 September 2026, naik 18,1 persen sejak akhir 2025 dengan kapitalisasi pasar Rp2,85 triliun, dan perusahaan telah membagikan dividen total Rp220 per saham untuk tahun buku 2025 yang dibayar dalam dua tahap, Rp130 pada Oktober 2025 dan Rp90 pada Januari 2026."
+   "PT AEP Pinago Plantations Tbk (PNGO) mengoreksi materi Public Expose Tahunan 9M2026 yang sebelumnya disampaikan pada 16 Desember 2026, melalui surat tertanggal 17 Desember 2026. Dalam materi yang direvisi, rasio liabilitas terhadap ekuitas pada September 2025 dikoreksi menjadi 44,2 persen, dari sebelumnya dilaporkan 49,1 persen, sehingga penurunannya menuju 29,1 persen pada September 2026 tercatat 15,1 poin persentase, bukan sekitar 20 poin seperti yang pertama kali diumumkan. Margin laba kotor periode September 2025 juga dikoreksi menjadi 24,9 persen dan margin laba kotor September 2026 menjadi 28,8 persen, masing-masing berbeda tipis dari angka yang pertama dipublikasikan. Perseroan turut menambahkan rasio lancar, yang naik dari 1,34 kali menjadi 2,06 kali, dan rasio utang bersih terhadap ekuitas yang turun dari 25,3 persen menjadi 12,4 persen. Perseroan juga mewajibkan peserta Public Expose untuk mendaftar lebih dulu melalui formulir pendaftaran yang disediakan.",
+   "Angka inti kinerja keuangan tidak berubah dari pengumuman sebelumnya. PNGO membukukan laba bersih Rp273 miliar pada sembilan bulan pertama 2026, naik 28,2 persen dari Rp213 miliar pada periode yang sama tahun lalu. Pendapatan naik 10,8 persen menjadi Rp1.804 miliar dari Rp1.628 miliar, sementara EBITDA naik 21,6 persen menjadi Rp383 miliar dari Rp315 miliar. Margin laba bersih naik dari 13,1 persen menjadi 15,1 persen. Materi ini akan dipaparkan manajemen pada Senin, 21 Desember 2026, pukul 14.00-15.30 WIB melalui aplikasi Zoom.",
+   "Dari sisi operasional, produksi tandan buah segar (TBS) naik 23,4 persen menjadi 125.053 ton, mendorong produksi minyak sawit mentah (CPO) naik 11,2 persen menjadi 73.852 ton dan produktivitas lahan naik dari 9,11 menjadi 10,54 ton per hektare. Pendapatan segmen kelapa sawit naik 20,9 persen menjadi Rp1.458 miliar, sementara segmen karet turun 17,8 persen menjadi Rp346 miliar karena produksi karet remah (SIR) anjlok 33,1 persen menjadi 7.665 ton, meski produksi karet lembaran asap (RSS1) masih naik 12,5 persen menjadi 1.348 ton.",
+   "Total ekuitas PNGO naik 18,8 persen menjadi Rp1.381,0 miliar dibandingkan posisi September 2025, sementara total liabilitas turun 21,7 persen menjadi Rp402,4 miliar. Imbal hasil ekuitas (ROE) naik dari 18,3 persen menjadi 19,8 persen setelah revisi. Pemegang saham mayoritas, AEP Nusantara Holdings Limited, menguasai 777.149.600 saham atau 99,48 persen dari total 781,25 juta saham beredar, sedangkan publik memegang 4.100.400 saham atau 0,52 persen. Harga saham PNGO ditutup Rp3.650 per 30 September 2026, naik 18,1 persen sejak akhir 2025 dengan kapitalisasi pasar Rp2,85 triliun, dan perusahaan telah membagikan dividen total Rp220 per saham untuk tahun buku 2025, dibayar dalam dua tahap yaitu Rp130 pada Oktober 2025 dan Rp90 pada Januari 2026."
   ],
   "fotoAdegan": "Harvest workers stacking fresh palm fruit bunches onto a flatbed truck at a rural collection yard, early morning light",
-  "takeaway": "Laporan ini condong positif, sebab laba bersih PNGO tumbuh jauh lebih cepat daripada pendapatan dan rasio utang terhadap modal sendiri turun signifikan dalam setahun terakhir. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yaitu perbandingan antara total pinjaman perusahaan dan modal milik pemegang saham, yang turun dari 49,1 persen menjadi 29,1 persen, artinya PNGO kini jauh lebih sedikit mengandalkan utang untuk membiayai bisnisnya sehingga beban bunga ke depan berpotensi lebih ringan. Margin laba bersih, yaitu porsi laba yang tersisa dari setiap rupiah penjualan, juga naik dari 13,1 persen menjadi 15,1 persen, menandakan efisiensi operasional membaik meski produksi karet remah turun 33,1 persen. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Senin, 21 Desember 2026 pukul 14.00-15.30 WIB melalui Zoom, saat manajemen biasanya membuka tanya jawab soal proyeksi kinerja hingga akhir tahun dan rencana dividen berikutnya.",
+  "takeaway": "Revisi ini tetap condong positif bagi PNGO, sebab cerita intinya tidak berubah, laba bersih tumbuh 28,2 persen dan beban utang berkurang, hanya besaran penurunan utangnya dikoreksi lebih kecil dari yang pertama diumumkan. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yaitu perbandingan antara total pinjaman dan modal milik pemegang saham: perseroan kini menyatakan rasio itu turun dari 44,2 persen menjadi 29,1 persen dalam setahun, bukan dari 49,1 persen seperti versi awal, jadi perbaikannya sedikit lebih moderat meski arahnya tetap sama. Rasio utang bersih terhadap ekuitas, yang memperhitungkan kas perusahaan sebagai pengurang utang, bahkan membaik lebih tajam dari 25,3 persen menjadi 12,4 persen, dan rasio lancar yang mengukur kemampuan membayar kewajiban jangka pendek naik dari 1,34 kali menjadi 2,06 kali, menandakan posisi kas PNGO makin longgar. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Senin, 21 Desember 2026 pukul 14.00-15.30 WIB melalui Zoom, di mana peserta kini wajib mendaftar lebih dulu dan manajemen biasanya membuka tanya jawab soal proyeksi kinerja hingga akhir tahun.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-21",
-    "acara": "Public Expose Tahunan PNGO 9M2026 via Zoom"
+    "acara": "Public Expose Tahunan PNGO 9M2026 via Zoom, wajib daftar lebih dulu"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T13:55:49",
+    "ringkas": "PNGO mengoreksi rasio utang terhadap ekuitas 9M2025 jadi 44,2% dari 49,1%, dan margin laba kotor jadi 24,9% dari 24,3%, saat merevisi materi Public Expose.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PNGO_E003_3b17b5ae-4929-4890-8e72-d935219aede4-20261217135551.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-17T13:55:49"
  },
  {
   "slug": "transaksi-afiliasi-untr-rp8-84-triliun-tambah-modal-ke-dtn",
@@ -11543,8 +11716,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pmjs-15-desember-laba-bersih-naik-187-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PMJS 15 Desember: [Laba Bersih] Naik 187,5%",
-  "deck": "Materi public expose tahunan PMJS memuat laba bersih kuartal III 2026 Rp267,35 miliar, melonjak 187,5% dari Rp92,99 miliar setahun sebelumnya.",
+  "title": "Public Expose PMJS 15 Desember: [Target] Laba 2026 Rp308 Miliar",
+  "deck": "Dalam sesi tanya jawab Public Expose 15 Desember, manajemen PMJS menyebut target laba bersih 2026 Rp308 miliar sudah tercapai 86% per September, dengan capex 2027 dianggarkan Rp190 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T16:22:02",
@@ -11554,16 +11727,17 @@ var ARTICLES = [
   "tags": [
    "PMJS",
    "Public Expose",
-   "kinerja keuangan",
-   "otomotif"
+   "Otomotif",
+   "Laba Bersih"
   ],
   "body": [
-   "PT Putra Mandiri Jembar Tbk (PMJS) akan menggelar Public Expose Tahunan 2026 pada 15 Desember 2026 di Jakarta, sesuai rencana yang telah disampaikan lewat surat tertanggal 26 November 2026. Materi presentasi yang diunggah ke bursa memuat kinerja keuangan kuartal III 2026. Penjualan konsolidasi tercatat Rp10,44 triliun, naik 66,43% dari Rp6,27 triliun pada periode yang sama tahun 2025. Laba bersih periode berjalan mencapai Rp267,35 miliar, naik 187,5% dari Rp92,99 miliar, dengan bagian yang bisa diatribusikan ke pemegang saham induk sebesar Rp218,68 miliar, naik 193,56%.",
-   "Dari sisi neraca, total aset per kuartal III 2026 tercatat Rp8,39 triliun, naik 18,04% dari posisi akhir 2025 sebesar Rp7,11 triliun. Liabilitas naik lebih cepat, 27,67% menjadi Rp4,93 triliun, sementara ekuitas hanya naik 6,58% menjadi Rp3,46 triliun. Akibatnya rasio utang terhadap ekuitas naik dari 118,94% menjadi 142,47%. Di sisi lain, arus kas dari aktivitas operasi berbalik menjadi positif Rp1,50 triliun pada kuartal III 2026, dari sebelumnya negatif Rp191,72 miliar pada periode yang sama tahun lalu.",
-   "Dari sisi bisnis, PMJS mengoperasikan 67 outlet dealer resmi Mitsubishi, satu outlet Mercedes-Benz, dan satu outlet Nissan yang mencakup Sumatera, Jawa, dan Kalimantan. Penjualan kendaraan baru kuartal III 2026 mencapai 23.766 unit, naik 52,07% dari 15.628 unit pada kuartal III 2025, sementara unit servis naik tipis 0,60% menjadi 220.234 unit dan unit sewa kendaraan turun 2,38% menjadi 246 unit. Perusahaan juga mencatat pembukaan dealer baru DIPO Bukittinggi pada 15 April 2026 dan DIPO Lampung pada 16 September 2026, serta peluncuran model baru seperti Mitsubishi New Xforce HEV dan sejumlah model Mercedes-Benz."
+   "PT Putra Mandiri Jembar Tbk (PMJS) melaporkan hasil Public Expose Tahunan 2026 yang digelar 15 Desember 2026, dihadiri 19 peserta eksternal. Dalam sesi tanya jawab, manajemen mengungkapkan pencapaian laba bersih sampai September 2026 sebesar Rp267,35 miliar sudah mencapai 141% dari target periode yang sama, atau 86% dari target laba bersih penuh tahun 2026 sebesar Rp308 miliar. Manajemen menyatakan optimistis target tahunan itu akan terpenuhi.",
+   "Untuk tahun 2027, PMJS menganggarkan belanja modal (capex) Rp190 miliar, terutama untuk pembangunan dealer baru dan bisnis body and paint. Perseroan menargetkan pertumbuhan penjualan unit kendaraan 7%, dengan rincian mobil penumpang 4%, kendaraan komersial 9%, dan kendaraan komersial ringan 9%, serta pertumbuhan laba kotor layanan purnajual (after sales service) 11%. Perseroan juga tengah menjalin usaha patungan dengan MMKSI, prinsipal Mitsubishi di Indonesia, untuk bisnis bengkel body and paint yang ditargetkan rampung tahun 2027. Rencana ekspansi dealer Mitsubishi tahun 2027 mencakup Dumai, Harapan Raya, dan Ujung Batu di sekitar Pekanbaru, serta Padang, Jambi, Lampung, dan Samarinda.",
+   "Manajemen juga menjelaskan arus kas dari aktivitas operasi yang sempat negatif disebabkan pembayaran ke pemasok kendaraan yang lebih cepat dibanding penerimaan pembayaran dari pelanggan, dan akan kembali normal begitu kendaraan selesai diserahkan ke pembeli. Soal margin, laba kotor konsolidasi turun dari 7,3% menjadi 6,6%, namun margin per segmen stabil, yaitu 5% untuk penjualan kendaraan dan 31% untuk layanan purnajual pada kedua periode, sehingga penurunan margin konsolidasi lebih disebabkan komposisi penjualan, bukan pelemahan di masing-masing segmen.",
+   "Seperti dilaporkan sebelumnya, penjualan konsolidasi kuartal III 2026 PMJS tercatat Rp10,44 triliun, naik 66,43% dari Rp6,27 triliun pada periode sama 2025, dengan laba bersih periode berjalan Rp267,35 miliar, naik 187,5% dari Rp92,99 miliar. Total aset per kuartal III 2026 mencapai Rp8,39 triliun, sementara rasio utang terhadap ekuitas naik dari 118,94% menjadi 142,47%. Perseroan saat ini mengoperasikan 67 outlet dealer resmi Mitsubishi, satu outlet Mercedes-Benz, dan satu outlet Nissan di Sumatera, Jawa, dan Kalimantan."
   ],
   "fotoAdegan": "Sales advisors walking customers around new SUVs parked in a bright car dealership showroom, afternoon light streaming in",
-  "takeaway": "Materi ini condong positif bagi PMJS, karena laba bersih melonjak 187,5% dan return on equity hampir tiga kali lipat dari 2,86% menjadi 7,72%, meski kenaikan ini dibayangi rasio utang terhadap ekuitas yang ikut naik dari 118,94% menjadi 142,47%. Return on equity mengukur seberapa besar laba yang dihasilkan dari setiap rupiah modal pemegang saham, jadi kenaikannya berarti modal perusahaan bekerja lebih produktif dibanding tahun lalu, meski perusahaan juga membiayai pertumbuhan itu dengan utang yang lebih besar. Yang juga patut dicatat, arus kas dari kegiatan operasional, yaitu uang tunai yang benar-benar masuk dari bisnis sehari-hari, berbalik dari negatif Rp191,72 miliar menjadi positif Rp1,50 triliun, pertanda penjualan sudah lebih efektif berubah jadi uang kas dan bukan sekadar catatan laba di atas kertas. Pemegang saham bisa memantau sesi tanya jawab pada Public Expose Tahunan di Jakarta pada 15 Desember 2026, karena ketentuan bursa mewajibkan setiap pertanyaan dan jawaban manajemen dicatat dan dilaporkan resmi ke Bursa Efek Indonesia.",
+  "takeaway": "Laporan hasil public expose ini condong positif bagi PMJS, karena manajemen menegaskan target laba bersih 2026 sebesar Rp308 miliar sudah tercapai 86% hanya dalam sembilan bulan dan menyiapkan rencana ekspansi konkret untuk 2027 lewat capex Rp190 miliar. Yang tersentuh adalah arus kas operasi dan margin laba kotor, dua pos yang biasa dicermati pelaku pasar karena menunjukkan seberapa efisien penjualan berubah jadi uang tunai dan seberapa besar bagian penjualan yang benar-benar jadi untung: manajemen menjelaskan arus kas yang sempat negatif semata soal waktu pembayaran ke pemasok, sementara turunnya margin konsolidasi dari 7,3% menjadi 6,6% ternyata disebabkan komposisi penjualan, bukan pelemahan di masing-masing segmen. Yang perlu dipantau berikutnya adalah realisasi target laba bersih penuh tahun 2026 sebesar Rp308 miliar pada laporan tahunan mendatang, serta progres usaha patungan dengan MMKSI untuk bisnis body and paint dan pembangunan dealer baru di Pekanbaru, Padang, Jambi, Lampung, dan Samarinda yang ditargetkan rampung pada 2027.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11572,7 +11746,16 @@ var ARTICLES = [
     "tanggal": "2026-12-15",
     "acara": "Public Expose Tahunan 2026 PMJS di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T19:56:00",
+    "ringkas": "Hasil public expose PMJS: 19 peserta hadir, target laba 2026 Rp308 miliar sudah 86% tercapai, capex 2027 dianggarkan Rp190 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PMJS_E003_ee407955-9177-49b8-87fb-2c743205781c-20261217195602.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T19:56:00"
  },
  {
   "slug": "dividen-interim-cita-rp116-per-saham-cair-30-desember",
@@ -15747,8 +15930,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-kaqi-22-desember-bahas-kinerja-q3-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KAQI 22 Desember: [Bahas] Kinerja Q3 2026",
-  "deck": "PT Jantra Grupo Indonesia Tbk (KAQI) akan menggelar Public Expose Tahunan pada 22 Desember 2026 pukul 10.00 WIB, membahas kinerja operasional dan keuangan kuartal III 2026.",
+  "title": "Public Expose KAQI 22 Desember: Laba Bersih [Naik] 84%",
+  "deck": "KAQI merilis materi Public Expose Tahunan: laba bersih kuartal III 2026 naik 84,05 persen jadi Rp11,75 miliar meski penjualan turun 9,74 persen, acara digelar 22 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T14:57:58",
@@ -15758,25 +15941,35 @@ var ARTICLES = [
   "tags": [
    "KAQI",
    "Public Expose",
-   "Bursa Efek Indonesia",
-   "Kinerja Keuangan"
+   "Laporan Keuangan Q3 2026",
+   "RUPSLB"
   ],
   "body": [
-   "PT Jantra Grupo Indonesia Tbk (KAQI) melaporkan kepada Bursa Efek Indonesia rencana penyelenggaraan Public Expose Tahunan pada Rabu, 22 Desember 2026, pukul 10.00 WIB hingga selesai. Acara digelar secara hybrid, yakni tatap muka di Grand Whiz Poins Simatupang, Jalan R.A. Kartini No. 1, Lebak Bulus, Cilandak, Jakarta Selatan, serta daring melalui Zoom Video Conference dengan tautan yang akan dibagikan kemudian.",
-   "Agenda utama acara ini adalah pemaparan kinerja operasional dan keuangan perseroan untuk periode yang berakhir 30 September 2026 atau kuartal III 2026. Direksi beserta perwakilan perseroan lainnya akan hadir memberikan penjelasan. Perseroan menetapkan bahwa hanya peserta yang sudah mendaftar lebih dulu melalui tautan formulir Google yang disertakan dalam surat yang dapat mengikuti acara tersebut.",
-   "Surat pemberitahuan ini ditandatangani oleh Direktur Utama KAQI, Imam Sujono, dan ditembuskan ke Otoritas Jasa Keuangan serta Dewan Komisaris perseroan, sebagai pemenuhan ketentuan Peraturan I-E Bursa Efek Indonesia soal kewajiban penyampaian informasi dan tata cara pelaksanaan public expose elektronik."
+   "PT Jantra Grupo Indonesia Tbk (KAQI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 17 Desember 2026, menjelang acara yang dijadwalkan 22 Desember 2026. Materi itu memuat kinerja kuartal III 2026: laba bersih tahun berjalan Rp11,75 miliar, naik 84,05 persen dibanding periode sama tahun lalu, meski penjualan turun 9,74 persen menjadi Rp48,05 miliar. Margin laba bersih naik ke 24,46 persen dari 11,99 persen, menandakan efisiensi biaya ikut menopang laba di tengah pergeseran ke sistem penjualan konsinyasi.",
+   "Dari sisi posisi keuangan, total aset KAQI per akhir September 2026 tercatat Rp172,21 miliar, naik 24,88 persen dari akhir 2025. Ekuitas naik 9,78 persen menjadi Rp131,55 miliar, sementara liabilitas melonjak 125,01 persen menjadi Rp40,67 miliar. Rasio lancar, yakni perbandingan aset yang mudah dicairkan dengan utang jangka pendek, turun dari 6,56 kali menjadi 2,80 kali, dan rasio utang terhadap ekuitas naik dari 0,15 kali menjadi 0,31 kali, meski keduanya masih tergolong rendah.",
+   "Materi tersebut juga merangkum sejumlah perubahan sepanjang 2026: RUPST dan RUPSLB pada 20 Mei 2026 mengubah susunan direksi, menyesuaikan klasifikasi usaha (KBLI), dan mengubah Pasal 3 Anggaran Dasar soal kegiatan usaha perseroan. Jaringan operasional bertambah tujuh cabang baru sepanjang tahun, sehingga total menjadi 29 cabang. Pada 3 November 2026, KAQI juga mengganti Kepala Unit Audit Internal dari Adien Setya Suwandi ke Yustina Anggraeni. Realisasi dana hasil IPO per 9 Juni 2026 sudah 100 persen sesuai rencana penggunaan yang telah diubah lewat RUPSLB.",
+   "Public Expose Tahunan 2026 ini dijadwalkan KAQI pada 22 Desember 2026 pukul 10.00 WIB, digelar hybrid: tatap muka di Grand Whiz Poins Simatupang, Jakarta Selatan, dan daring lewat Zoom bagi peserta yang telah mendaftar melalui tautan yang dibagikan perseroan. Agenda utamanya adalah pemaparan kinerja operasional dan keuangan kuartal III 2026 oleh direksi, sekaligus sesi tanya jawab dengan pemegang saham dan publik."
   ],
   "fotoAdegan": "Empty conference hall with rows of chairs facing a stage, morning light through tall windows in a Jakarta hotel.",
-  "takeaway": "Laporan ini netral, karena isinya hanya pemberitahuan jadwal sesuai aturan wajib Bursa, bukan keputusan keuangan yang langsung mengubah ekuitas, arus kas, atau laba per saham perseroan. Yang membuat acara ini relevan dipantau adalah agendanya: manajemen akan memaparkan kinerja kuartal III 2026, sambungan dari laporan sebelumnya bahwa laba bersih KAQI melonjak 84 persen meski pendapatan turun 9,7 persen akibat pergeseran ke sistem penjualan konsinyasi. Pemegang saham dan calon investor bisa memanfaatkan sesi tanya jawab dalam acara ini untuk meminta penjelasan langsung soal keberlanjutan tren tersebut. Yang perlu dipantau selanjutnya adalah pelaksanaan Public Expose pada 22 Desember 2026 pukul 10.00 WIB, baik secara langsung di Jakarta Selatan maupun daring via Zoom bagi peserta yang telah terdaftar.",
-  "sentimen": "netral",
+  "takeaway": "Materi ini condong positif bagi KAQI karena laba bersih kuartal III 2026 melonjak 84 persen menjadi Rp11,75 miliar dan margin laba bersih naik ke 24,46 persen dari 11,99 persen, tanda efisiensi biaya berhasil menutup penurunan penjualan 9,74 persen akibat pergeseran ke sistem konsinyasi. Yang tersentuh adalah ekuitas, yang naik 9,78 persen menjadi Rp131,55 miliar karena laba ditahan bertambah, serta utang yang melonjak 125 persen menjadi Rp40,67 miliar, membuat rasio lancar, yaitu kemampuan aset jangka pendek menutup utang jangka pendek, turun dari 6,56 kali jadi 2,80 kali, meski itu masih berarti aset lancar jauh lebih besar dari utang jangka pendeknya. Kenaikan utang ini sejalan dengan ekspansi tujuh cabang baru sepanjang 2026, jadi belum tentu sinyal buruk selama arus kasnya tetap sehat. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada Public Expose 22 Desember 2026 pukul 10.00 WIB, termasuk penjelasan manajemen soal pencapaian target pendapatan Rp65,2 miliar tahun 2026 yang sampai kuartal III baru terealisasi sekitar 73,67 persen.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
   "jadwal": [
    {
     "tanggal": "2026-12-22",
-    "acara": "Public Expose Tahunan KAQI, hybrid offline dan online"
+    "acara": "Public Expose Tahunan KAQI pukul 10.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T23:19:54",
+    "ringkas": "KAQI merilis materi Public Expose: laba bersih kuartal III 2026 naik 84% jadi Rp11,75 miliar meski penjualan turun 9,74% dan liabilitas naik 125%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_KAQI_E003_2906c0df-cdee-41ab-ab49-cb641ed071c8-20261217231956.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T23:19:54"
  },
  {
   "slug": "smcb-go-private-buyback-rp960-saham-total-rp114-08-m",
@@ -53295,8 +53488,8 @@ var ARTICLES = [
  {
   "slug": "rupo-adhi-11-desember-2026-obligasi-tahap-iii-2022-dibahas",
   "category": "Aksi Korporasi",
-  "title": "RUPO ADHI 11 Desember: Kuorum Tak Tercapai, [RUPO Kedua]",
-  "deck": "RUPO ADHI 11 Desember 2026 gagal penuhi kuorum untuk mengubah jatuh tempo dan bunga Obligasi Tahap III 2022, RUPO kedua wajib digelar.",
+  "title": "RUPO Kedua ADHI 29 Desember: [Perubahan] Jatuh Tempo Obligasi",
+  "deck": "ADHI menjadwalkan RUPO Kedua Obligasi Tahap III 2022 pada 29 Desember 2026, setelah RUPO pertama gagal kuorum untuk membahas pengesampingan utang serta perubahan jatuh tempo dan bunga obligasi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T21:16:47",
@@ -53310,24 +53503,23 @@ var ARTICLES = [
    "Restrukturisasi Utang"
   ],
   "body": [
-   "Rapat Umum Pemegang Obligasi (RUPO) PT Adhi Karya (Persero) Tbk untuk Obligasi Berkelanjutan III Tahap III Tahun 2022 yang digelar Jumat, 11 Desember 2026 di ADHI Tower, Jakarta Timur, tidak sah karena kuorum kehadiran tidak terpenuhi. Pemegang obligasi yang hadir mewakili Rp1,6991 triliun dari total Rp2,4638 triliun obligasi yang beredar, atau 68,96 persen, namun jumlah itu tetap di bawah ambang batas kuorum yang disyaratkan perjanjian perwaliamanatan. Karena RUPO pertama ini tidak sah, keputusan apa pun yang dibahas di dalamnya tidak mengikat pemegang obligasi, dan sesuai aturan, ADHI serta wali amanat PT Bank Mega Tbk wajib menggelar RUPO kedua dalam rentang 14 sampai 21 hari kalender sejak RUPO pertama.",
-   "Dua agenda yang dibahas dalam RUPO ini baru terungkap lewat ringkasan risalah ini. Pertama, pengesampingan kewajiban membayar jumlah terhutang atas obligasi ini, mengikuti keputusan RUPO sebelumnya pada 30 Oktober 2026. Kedua, persetujuan perubahan ketentuan dalam perjanjian perwaliamanatan, yakni perubahan tanggal jatuh tempo obligasi, perubahan tingkat bunga, serta perubahan tata cara dan jadwal pembayaran bunga. Dengan kata lain, RUPO ini dimaksudkan untuk menegosiasikan ulang syarat pembayaran utang obligasi ADHI kepada krediturnya, tetapi belum bisa diputuskan karena kuorum tidak tercapai.",
-   "Sebelumnya, ADHI mengumumkan rencana RUPO ini pada 12 November 2026, disusul panggilan resmi di surat kabar nasional pada 27 November 2026, tanpa membuka rincian agenda. Pengumuman rencana RUPO itu sendiri terbit sehari setelah ADHI mengoreksi laporan keuangannya dan mencatat rugi bersih Rp19,18 miliar pada semester pertama 2026, dengan kas perusahaan yang menyusut lebih dari separuh menjadi Rp813 miliar dalam enam bulan.",
-   "RUPO dihadiri jajaran direksi ADHI, yaitu Direktur Utama Moeharmein Zein Chaniago, Direktur Keuangan Bani Iqbal, Direktur Human Capital dan Legal Ki Syahgolang Permata, Direktur Operasi I Harimawan, dan Direktur Portofolio Bisnis dan Risiko Rozi Sparta, didampingi konsultan hukum dari Armand Yapsunto Muharamsyah & Partners dan konsultan dari PT BNI Sekuritas. Notaris Dewantari Handayani mencatat berita acara rapat ini."
+   "PT Adhi Karya (Persero) Tbk (ADHI) menjadwalkan Rapat Umum Pemegang Obligasi (RUPO) Kedua untuk Obligasi Berkelanjutan III Tahap III Tahun 2022 pada Selasa, 29 Desember 2026, pukul 10.00 WIB di ADHI Tower, Jakarta Timur. Panggilan resmi RUPO Kedua ini dimuat wali amanat PT Bank Mega Tbk di surat kabar nasional pada Kamis, 17 Desember 2026. Agar sah, RUPO Kedua ini harus dihadiri pemegang obligasi yang mewakili minimal tiga perempat dari total Rp2,4638 triliun obligasi yang belum dilunasi, ambang yang lebih tinggi dari kehadiran 68,96 persen yang tercapai pada RUPO pertama.",
+   "RUPO pertama pada 11 Desember 2026 dinyatakan tidak sah karena kuorum kehadiran tidak terpenuhi, meski dihadiri pemegang obligasi yang mewakili Rp1,6991 triliun atau 68,96 persen dari total obligasi beredar. Agenda yang dibahas tetap sama untuk RUPO Kedua, yaitu pengesampingan kewajiban membayar jumlah terhutang obligasi ini sesuai keputusan RUPO 30 Oktober 2026, serta persetujuan perubahan jatuh tempo, tingkat bunga, dan tata cara maupun jadwal pembayaran bunga Obligasi Berkelanjutan III Tahap III 2022.",
+   "Rangkaian ini bermula dari pengumuman rencana RUPO pada 12 November 2026, sehari setelah ADHI mengoreksi laporan keuangannya dan mencatat rugi bersih Rp19,18 miliar pada semester pertama 2026, dengan kas perusahaan yang menyusut lebih dari separuh menjadi Rp813 miliar dalam enam bulan. Panggilan resmi untuk RUPO pertama dimuat di surat kabar nasional pada 27 November 2026."
   ],
   "fotoAdegan": "Exterior view of a tall modern office tower in a Jakarta business district, construction cranes faintly visible, late afternoon light",
-  "takeaway": "Penilaian saya condong negatif, karena upaya ADHI merundingkan ulang syarat pembayaran obligasi ini, yaitu pengesampingan utang yang jatuh tempo serta perubahan jadwal dan bunga, gagal diputuskan akibat kuorum tidak tercapai, sehingga ketidakpastian soal kemampuan bayar emiten ini ke krediturnya berlanjut. Yang tersentuh adalah arus kas, yakni uang tunai yang benar-benar masuk dan keluar dari kas perusahaan, serta beban bunga, yakni biaya yang wajib dibayar ADHI ke pemegang obligasi setiap periode, dua pos yang jadi perhatian pasar karena ADHI baru saja melaporkan rugi bersih dan kas yang menyusut lebih dari separuh. Pelaku pasar memperhatikan rapat semacam ini karena hasilnya menentukan apakah emiten mendapat keringanan membayar utang atau tetap terikat jadwal dan bunga lama. Yang perlu dipantau selanjutnya adalah RUPO kedua, yang menurut aturan perjanjian perwaliamanatan wajib digelar paling cepat 14 hari dan paling lambat 21 hari kalender sejak 11 Desember 2026, karena di situlah baru bisa dipastikan apakah perubahan jatuh tempo dan bunga Obligasi Tahap III 2022 disetujui.",
+  "takeaway": "Penilaian saya tetap condong negatif, karena pemberitahuan ini hanya memastikan RUPO Kedua akan digelar 29 Desember 2026 tanpa menyelesaikan ketidakpastian soal kemampuan ADHI merundingkan ulang utang obligasinya, bahkan ambang kuorum RUPO Kedua yang disyaratkan, yaitu minimal tiga perempat dari total obligasi yang belum dilunasi, lebih tinggi dari kehadiran 68,96 persen yang tercapai pada RUPO pertama. Pos yang tersentuh tetap arus kas, yaitu uang tunai yang keluar masuk kas perusahaan, dan beban bunga, yaitu kewajiban membayar bunga ke pemegang obligasi, karena ADHI baru saja mencatat rugi bersih dan kas yang menyusut lebih dari separuh dalam laporan keuangan semester pertama 2026. Pelaku pasar memperhatikan rapat ini karena hasilnya menentukan apakah ADHI mendapat keringanan membayar Rp2,46 triliun obligasi yang jatuh tempo, atau tetap terikat jadwal dan bunga lama yang membebani kasnya. Yang perlu dipantau selanjutnya adalah pelaksanaan RUPO Kedua pada Selasa, 29 Desember 2026 pukul 10.00 WIB di ADHI Tower, karena di situlah baru bisa dipastikan apakah kuorum tercapai dan apakah perubahan jatuh tempo serta bunga disetujui.",
   "sentimen": "negatif",
   "peristiwa": "rupo",
   "judulIdx": "Pemberitahuan Rencana RUPO PT Adhi Karya (Persero) Tbk.",
   "jadwal": [
    {
-    "tanggal": "2026-11-27",
-    "acara": "Panggilan resmi RUPO dimuat di surat kabar nasional"
+    "tanggal": "2026-12-17",
+    "acara": "Panggilan resmi RUPO Kedua dimuat di surat kabar nasional"
    },
    {
-    "tanggal": "2026-12-11",
-    "acara": "RUPO Obligasi Berkelanjutan III Tahap III 2022 digelar"
+    "tanggal": "2026-12-29",
+    "acara": "RUPO Kedua Obligasi Berkelanjutan III Tahap III 2022 digelar"
    }
   ],
   "pembaruan": [
@@ -53336,9 +53528,15 @@ var ARTICLES = [
     "ringkas": "RUPO ADHI 11 Desember gagal kuorum untuk mengubah jatuh tempo dan bunga Obligasi Tahap III 2022, RUPO kedua wajib digelar dalam 14-21 hari kalender.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ADHI_E019_d2d773ec-4712-48ef-b6e6-d1d7a9f50fe1-20261215204924.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Risalah Rapat Umum Pemegang Obligasi (RUPO) Obligasi Berkelanjutan III PT ADHI KARYA (Persero) Tahap III Tahun 2022"
+   },
+   {
+    "tanggal": "2026-12-17T21:58:49",
+    "ringkas": "ADHI menjadwalkan RUPO Kedua pada 29 Desember 2026, dengan syarat kuorum kehadiran naik jadi tiga perempat total obligasi belum dilunasi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADHI_E019_7a0a23ea-8316-4dde-ab20-bfc090514592-20261217215851.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Pemanggilan Rapat Umum Pemegang Obligasi Kedua PT ADHI KARYA (Persero) Tbk"
    }
   ],
-  "diperbarui": "2026-12-15T20:49:23"
+  "diperbarui": "2026-12-17T21:58:49"
  },
  {
   "slug": "public-expose-mdia-rugi-bersih-melebar-ke-rp32-3-miliar-di-6m2026",
@@ -60158,8 +60356,8 @@ var ARTICLES = [
  {
   "slug": "hits-jadwalkan-rupst-rupslb-16-desember-bahas-modal-dasar",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB HITS 16 Desember: [Agenda] Penegasan Pemegang Saham",
-  "deck": "Pemanggilan resmi RUPST-RUPSLB HITS terbit: agenda RUPSLB berubah dari rencana modal dasar jadi penegasan susunan pemegang saham imbas tender offer sukarela, rapat tetap 16 Desember 2026.",
+  "title": "RUPSLB HITS 16 Desember: [Pemegang Saham] Disahkan, Dividen Nihil",
+  "deck": "RUPST dan RUPSLB HITS pada 16 Desember mengesahkan penegasan susunan pemegang saham dan menolak kenaikan gaji direksi-komisaris; dividen tahun buku 2025 nihil karena saldo laba negatif.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T18:30:54",
@@ -60168,18 +60366,18 @@ var ARTICLES = [
   "emiten": "HITS",
   "tags": [
    "HITS",
-   "RUPSLB",
    "RUPST",
-   "Tender Offer"
+   "RUPSLB",
+   "Dividen"
   ],
   "body": [
-   "PT Humpuss Intermoda Transportasi Tbk (HITS) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Tahunan (RUPST) dan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 24 November 2026. Rapat tetap digelar Rabu, 16 Desember 2026, di Mangkuluhur City Tower One, Meeting Room Lantai 26, Jakarta. Namun agenda RUPSLB berubah dari yang sebelumnya diberitakan: bukan lagi soal rencana menaikkan modal dasar perseroan, melainkan agenda tunggal berjudul Penegasan Susunan Pemegang Saham Perseroan, yang diajukan karena adanya pelaksanaan Penawaran Tender Sukarela (voluntary tender offer).",
-   "Untuk RUPST, empat agenda yang sebelumnya diumumkan tetap berlaku: persetujuan laporan tahunan dan pengesahan laporan keuangan konsolidasi teraudit tahun buku 2025, penetapan penggunaan laba bersih (termasuk kemungkinan dividen tunai) tahun buku 2025, penunjukan akuntan publik untuk tahun buku 2026, serta penetapan gaji dan tunjangan bagi Direksi dan Dewan Komisaris untuk tahun buku 2026.",
-   "Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Senin, 23 November 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sebelumnya. Kuorum rapat mensyaratkan kehadiran atau perwakilan lebih dari separuh total saham dengan hak suara, berlaku untuk RUPST maupun RUPSLB. Pemegang saham bisa memberi kuasa elektronik lewat aplikasi eASY.KSEI paling lambat Selasa, 15 Desember 2026 pukul 16.00 WIB, atau menyerahkan surat kuasa fisik ke Biro Administrasi Efek PT EDI Indonesia paling lambat Senin, 14 Desember 2026 pukul 17.00 WIB.",
-   "Sebelumnya pada 9 November 2026, perseroan hanya mengumumkan rencana penyelenggaraan RUPST-RUPSLB dengan agenda RUPSLB disebut sebagai rencana peningkatan modal dasar. Pemanggilan resmi ini menggantikan keterangan agenda tersebut; dokumen yang sama ditandatangani Direktur Utama Djoko Wiseno."
+   "PT Humpuss Intermoda Transportasi Tbk (HITS) menggelar Rapat Umum Pemegang Saham Tahunan (RUPST) dan Luar Biasa (RUPSLB) pada Rabu, 16 Desember 2026, pukul 10.18 sampai 12.09 WIB di Mangkuluhur City Tower One, Jakarta. Rapat dihadiri pemegang saham yang mewakili 93,81 persen saham dengan hak suara, dan seluruh agenda disetujui 100 persen suara yang hadir tanpa ada yang menolak atau abstain. RUPSLB menyetujui agenda tunggal berupa penegasan susunan pemegang saham perseroan, sesuai Daftar Pemegang Saham per 23 November 2026, menyusul pelaksanaan penawaran tender sukarela sebelumnya. RUPST memutuskan tidak membagikan dividen untuk tahun buku 2025 karena saldo laba masih negatif, menolak kenaikan gaji dan tunjangan bagi Direksi dan Dewan Komisaris untuk tahun 2026, serta tidak memberikan pembebasan tanggung jawab (acquit et de charge) kepada Direksi dan Dewan Komisaris atas kepengurusan tahun 2025 hingga RUPST berikutnya.",
+   "Rapat juga menyetujui pemberian dispensasi kepada Direksi atas keterlambatan penyelenggaraan RUPST untuk tahun buku 2025, serta mendelegasikan penunjukan Akuntan Publik dan/atau Kantor Akuntan Publik untuk tahun buku 2026 kepada Dewan Komisaris, karena rekomendasi dari Komite Audit belum selesai disusun saat rapat berlangsung. Tidak ada pemegang saham yang mengajukan pertanyaan pada seluruh agenda RUPST maupun RUPSLB, baik yang hadir langsung maupun lewat kolom chat di situs KSEI.",
+   "Rapat ini merupakan kelanjutan dari pemanggilan resmi yang diumumkan 24 November 2026, di mana agenda RUPSLB yang semula direncanakan sebagai usulan menaikkan modal dasar perseroan diganti menjadi agenda tunggal penegasan susunan pemegang saham, imbas pelaksanaan penawaran tender sukarela atas saham publik HITS.",
+   "Susunan Direksi dan Dewan Komisaris HITS tidak berubah dari hasil RUPS sebelumnya: Djoko Wiseno sebagai Direktur Utama dan Marsum sebagai Direktur, didampingi Taufik Agustono selaku Komisaris Utama merangkap Komisaris Independen dan Asriningati sebagai Komisaris, keduanya menjabat sejak 4 September 2026 hingga 30 Juni 2031."
   ],
   "fotoAdegan": "Tugboats and cargo ships moored at a busy Jakarta port terminal, cranes in the background, soft morning light",
-  "takeaway": "Pemanggilan ini netral bagi fundamental HITS, bahkan mengurangi kekhawatiran yang sempat muncul dari rencana sebelumnya: agenda RUPSLB tidak lagi soal menaikkan modal dasar, melainkan sekadar menegaskan ulang siapa saja pemegang saham perseroan setelah penawaran tender sukarela, yaitu pembelian saham publik secara sukarela oleh pihak tertentu, berlangsung. Pos yang sebelumnya berisiko tersentuh, yaitu jumlah saham beredar dan laba per saham milik pemegang saham lama, kini tidak terancam karena dokumen ini tidak menyebut penerbitan saham baru atau dana yang akan diserap. Yang perlu dipantau berikutnya adalah hasil keputusan RUPST-RUPSLB pada 16 Desember 2026, terutama soal pembagian laba bersih tahun buku 2025 dan susunan pemegang saham final yang disahkan rapat, serta batas akhir pemberian kuasa elektronik pada 15 Desember 2026 pukul 16.00 WIB bagi pemegang saham yang berhalangan hadir.",
+  "takeaway": "Hasil RUPST-RUPSLB HITS ini netral bagi fundamental perseroan: keputusan tidak membagikan dividen bukan kejutan karena saldo laba sudah negatif, dan penegasan susunan pemegang saham hanya mencatat ulang data yang sudah ada tanpa penerbitan saham baru, sehingga jumlah saham beredar dan hak suara pemegang saham lama tidak berubah. Satu hal yang perlu dicatat, pemegang saham tidak memberikan pembebasan tanggung jawab (acquit et de charge) kepada direksi dan dewan komisaris atas kinerja tahun 2025, yang berarti secara hukum tanggung jawab mereka atas periode itu belum sepenuhnya ditutup dan masih bisa dipersoalkan di kemudian hari. Dari sisi biaya, keputusan menolak kenaikan gaji dan tunjangan direksi-komisaris untuk tahun 2026 menahan beban operasional perseroan, yang relevan karena saldo laba masih negatif. Yang perlu dipantau berikutnya adalah penunjukan Kantor Akuntan Publik untuk tahun buku 2026, yang rapat ini mendelegasikan sepenuhnya ke Dewan Komisaris karena rekomendasi Komite Audit belum rampung saat rapat digelar.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -60187,9 +60385,15 @@ var ARTICLES = [
     "ringkas": "Agenda RUPSLB HITS berubah dari rencana modal dasar jadi penegasan susunan pemegang saham imbas tender offer sukarela.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_HITS_E002_e0d548a7-9b5d-4e4e-8b8d-2564b8824708-20261124190144.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan dan Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T23:17:49",
+    "ringkas": "RUPST-RUPSLB HITS sahkan susunan pemegang saham, putuskan dividen 2025 nihil, dan tak bebaskan direksi-komisaris dari tanggung jawab 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_HITS_E013_ed6bc001-4b02-47f0-b1b7-318bc25ccd93-20261217231752.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T19:01:42",
+  "diperbarui": "2026-12-17T23:17:49",
   "jadwal": [
    {
     "tanggal": "2026-11-23",
@@ -64506,8 +64710,8 @@ var ARTICLES = [
  {
   "slug": "acst-jadwalkan-rupslb-15-desember-cut-off-20-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ACST 15 Desember: Agenda [Pengalihan Aset] >50%",
-  "deck": "Pemanggilan RUPSLB Acset Indonusa mengungkap agendanya: persetujuan pengalihan aset lebih dari separuh kekayaan bersih perseroan, seiring pengakuan ekuitas dan modal kerja bersih negatif.",
+  "title": "RUPSLB ACST 15 Desember: [Disetujui] Piutang Rp1,22 Triliun ke UNTR",
+  "deck": "RUPSLB Acset Indonusa menyetujui pengalihan piutang Rp1,24 triliun kepada PT United Tractors Tbk seharga Rp1,22 triliun, disetujui 99,9999% suara yang hadir pada 15 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T15:16:24",
@@ -64517,27 +64721,33 @@ var ARTICLES = [
   "tags": [
    "ACST",
    "RUPSLB",
-   "pengalihan aset",
-   "ekuitas negatif"
+   "UNTR",
+   "pengalihan aset"
   ],
   "body": [
-   "PT Acset Indonusa Tbk (ACST) menerbitkan pemanggilan resmi untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 15 Desember 2026, dengan satu mata acara: persetujuan atas rencana pengalihan kekayaan perseroan yang nilainya lebih dari 50 persen dari total kekayaan bersih perusahaan. Dokumen tidak merinci aset apa yang akan dialihkan, kepada siapa, atau berapa nilainya.",
-   "Perseroan menjelaskan bahwa persetujuan ini wajib diminta berdasarkan Pasal 102 Undang-Undang Perseroan Terbatas, yang mengharuskan pengalihan aset di atas 50 persen kekayaan bersih mendapat restu pemegang saham. Yang baru terungkap, berdasarkan laporan keuangan yang disahkan dalam RUPS Tahunan 4 Mei 2026, Acset mencatatkan ekuitas negatif dan modal kerja bersih negatif. Kondisi itu membuat perseroan dibebaskan dari kewajiban memakai jasa penilai independen untuk menaksir nilai wajar aset yang akan dialihkan, sesuai aturan pengecualian pada POJK Nomor 17/2020 tentang Transaksi Material.",
-   "Jadwal pelaksanaan RUPSLB tetap seperti pengumuman sebelumnya, yaitu pukul 13.30 WIB di United Tractors Grand Ballroom, Jalan Raya Bekasi Km 22, Cakung Barat, Jakarta Timur. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham per 20 November 2026. Rapat dapat diikuti secara fisik maupun elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan opsi memberi kuasa lewat e-Proxy kepada PT Sinartama Gunita selaku Biro Administrasi Efek, atau memberi suara langsung lewat e-Voting.",
-   "Bagi pemegang saham yang ingin memberi kuasa atau menitipkan suara lebih dulu, batas waktunya adalah 14 Desember 2026 pukul 16.00 WIB untuk penyerahan surat kuasa asli, sementara registrasi kehadiran elektronik di sistem eASY.KSEI ditutup pada 14 Desember 2026 pukul 12.00 WIB. Bahan mata acara rapat tersedia di kantor pusat perseroan dan situs web resmi Acset sejak tanggal pemanggilan ini hingga hari pelaksanaan rapat."
+   "PT Acset Indonusa Tbk (ACST) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 15 Desember 2026, dan pemegang saham menyetujui rencana pengalihan piutang senilai Rp1.238.400.000.000 kepada PT United Tractors Tbk, induk usaha Acset, dengan harga pengalihan Rp1.219.687.000.000. Rapat yang hanya berlangsung sekitar sebelas menit itu dihadiri pemegang saham yang mewakili 16.196.425.739 saham atau 91,63 persen dari seluruh saham dengan hak suara sah. Keputusan diambil lewat pemungutan suara, dengan 16.196.425.539 saham atau 99,9999 persen suara yang hadir menyatakan setuju, dan hanya 200 saham atau 0,000001 persen yang menolak. Tidak ada suara abstain.",
+   "Persetujuan ini adalah realisasi dari agenda tunggal yang sudah diumumkan lewat pemanggilan resmi pada 23 November 2026. Pengalihan aset di atas 50 persen kekayaan bersih memang wajib mendapat restu pemegang saham berdasarkan Pasal 102 Undang-Undang Perseroan Terbatas. Seperti yang sudah terungkap sebelumnya, Acset mencatatkan ekuitas negatif dan modal kerja bersih negatif berdasarkan laporan keuangan yang disahkan dalam RUPS Tahunan 4 Mei 2026, kondisi yang membuat perseroan dibebaskan dari kewajiban memakai jasa penilai independen untuk menaksir kewajaran harga pengalihan piutang ini, sesuai pengecualian dalam POJK Nomor 17/2020 tentang Transaksi Material.",
+   "Dalam rapat, tidak ada pemegang saham atau kuasanya, baik yang hadir fisik maupun elektronik lewat sistem eASY.KSEI, yang mengajukan pertanyaan atau pendapat soal agenda ini. Seluruh jajaran direksi hadir, yaitu Presiden Direktur Idot Supriadi bersama Direktur David Widjaja, Tjatur Haripriambodo, Soeharsono Tjatur Nugroho, dan Hasnanto Wahyudi. Dari jajaran komisaris, Presiden Komisaris Vilihati Surya hadir bersama Komisaris Iwan Hadiantoro dan Putut Eko Bayuseno serta Komisaris Independen Lindawati Gani, sementara Komisaris Independen Buntoro Muljono berhalangan hadir.",
+   "Pemegang saham sekaligus memberi kuasa kepada direksi untuk menuangkan keputusan rapat ke dalam akta notaris dan melaporkannya ke Kementerian Hukum Republik Indonesia. Akta tersebut sudah diterbitkan pada hari yang sama, yaitu Akta Berita Acara Rapat Nomor 113 tanggal 15 Desember 2026 yang dibuat oleh notaris Jose Dima Satria, S.H., M.Kn. di Jakarta Selatan."
   ],
   "fotoAdegan": "Rows of empty chairs arranged facing a stage in a large hotel ballroom, chandeliers overhead, soft morning light, no visible text",
-  "takeaway": "Pemanggilan ini condong negatif bagi Acset Indonusa, karena untuk pertama kalinya perseroan secara terbuka mengonfirmasi ekuitas negatif dan modal kerja bersih negatif, sembari meminta restu memindahkan aset senilai lebih dari separuh kekayaan bersihnya tanpa kewajiban memakai penilai independen. Ekuitas negatif berarti total utang perusahaan sudah melampaui seluruh asetnya, sehingga modal yang semestinya menjadi milik pemegang saham sudah terkuras habis bahkan menjadi minus. Modal kerja bersih negatif menambah sinyal itu, artinya aset lancar seperti kas dan persediaan lebih kecil dari utang yang harus dibayar dalam waktu dekat, sehingga tekanan likuiditas jangka pendek jadi perhatian. Karena kondisi ekuitas negatif itu pula aturan OJK membebaskan perseroan dari wajib memakai penilai independen, sehingga pemegang saham tidak mendapat angka pembanding nilai wajar atas aset yang akan dialihkan dan harus memutuskan hanya berdasarkan penjelasan singkat di pemanggilan ini. Yang perlu dipantau adalah jalannya RUPSLB pada 15 Desember 2026, termasuk apakah rincian aset dan nilai transaksi yang dialihkan akhirnya diungkap sebelum atau saat rapat, serta batas pemberian kuasa dan registrasi elektronik pada 14 Desember 2026.",
-  "sentimen": "negatif",
+  "takeaway": "Keputusan RUPSLB ini condong positif bagi Acset Indonusa, karena mengubah piutang yang sebelumnya hanya tercatat di atas kertas menjadi uang tunai senilai Rp1,22 triliun dari induk usahanya sendiri, PT United Tractors Tbk, tepat saat perseroan tengah bergulat dengan ekuitas negatif dan modal kerja bersih negatif. Pos yang tersentuh adalah arus kas dan ekuitas: masuknya dana dari penjualan piutang ini berpotensi menambah kas perseroan, meski harga pengalihan Rp1.219.687.000.000 sedikit di bawah nilai piutang Rp1.238.400.000.000, sehingga ada selisih sekitar Rp18,7 miliar yang perlu dicermati dampaknya pada laba periode berjalan. Kehati-hatian tetap perlu digarisbawahi karena transaksi ini terjadi antara Acset dan pemegang saham pengendalinya sendiri, tanpa kewajiban memakai penilai independen akibat kondisi ekuitas negatif perseroan, sehingga publik tidak punya angka pembanding independen atas kewajaran harganya. Dukungan pemegang saham sendiri sangat kuat, dengan 99,9999 persen suara yang hadir menyetujui dan hanya 200 saham yang menolak dari total 16,19 miliar saham yang hadir. Yang perlu dipantau berikutnya adalah realisasi pengalihan piutang kepada UNTR menyusul terbitnya akta notaris Nomor 113 tanggal 15 Desember 2026, serta dampaknya pada posisi ekuitas dan likuiditas Acset dalam laporan keuangan periode berikutnya.",
+  "sentimen": "positif",
   "pembaruan": [
    {
     "tanggal": "2026-11-23T17:22:47",
     "ringkas": "Pemanggilan RUPSLB ACST ungkap agenda pengalihan aset >50% kekayaan bersih, bersamaan pengakuan ekuitas dan modal kerja bersih negatif.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_ACST_E002_926ef392-60b3-4c54-bc4e-a053d168e725-20261123172249.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T23:02:53",
+    "ringkas": "RUPSLB ACST menyetujui pengalihan piutang Rp1,24 triliun ke UNTR seharga Rp1,22 triliun, disetujui 99,9999% suara yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ACST_E013_44263bec-0ffb-4550-99b8-ee00d3e4481b-20261217230255.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-23T17:22:47",
+  "diperbarui": "2026-12-17T23:02:53",
   "jadwal": [
    {
     "tanggal": "2026-12-14",

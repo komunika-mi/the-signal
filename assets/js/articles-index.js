@@ -5,6 +5,75 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
+  "category": "Makroekonomi",
+  "title": "Indeks Anti Pencucian Uang RI [Lampaui] Target RPJMN",
+  "deck": "Skor efektivitas rezim anti pencucian uang Indonesia 2026 mencapai 5,91 dari skala 10, melampaui target RPJMN 5,60, meski kapasitas SDM dan pelaksanaan di lapangan masih lemah.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn.jpg",
+  "imageV": "mxr3uzs2",
+  "tags": [
+   "PPATK",
+   "Pencucian Uang",
+   "FATF",
+   "APUPPT"
+  ],
+  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1731/lampaui-target-rpjmn-indeks-efektivitas-rezim-apuppt-2026-capai-591.html",
+  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
+ },
+ {
+  "slug": "kppu-setop-perkara-lpg-tegal-usai-hibarnas-penuhi-pakta",
+  "category": "Energi",
+  "title": "KPPU Setop Perkara LPG Tegal Usai Hibarnas [Penuhi] Pakta",
+  "deck": "KPPU menghentikan pemeriksaan distributor LPG PT Hibarnas Jaya di Tegal usai 63 pangkalannya mengubah kontrak agar tak lagi mewajibkan pembelian LPG nonsubsidi untuk mendapat jatah LPG subsidi 3 kg.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/tabung-lpg.jpg",
+  "tags": [
+   "KPPU",
+   "LPG",
+   "Persaingan Usaha",
+   "Tegal"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-hentikan-pemeriksaan-perkara-lpg-di-tegal-setelah-pt-hibarnas-jaya-penuhi-pakta-integritas",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027",
+  "category": "Energi",
+  "title": "RI Kejar FID Proyek Gas Masela Paling Lambat [Januari] 2027",
+  "deck": "Pemerintah mendorong INPEX ambil keputusan investasi akhir Masela paling lambat Januari 2027, sembari menimbang permintaan subkontraktor asing untuk pekerjaan berteknologi tinggi.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027.jpg",
+  "imageV": "mxr3v1hp",
+  "tags": [
+   "Masela",
+   "INPEX",
+   "ESDM",
+   "LNG"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dorong-fid-masela-paling-lambat-januari-2027-pemerintah-siap-fasilitasi-inpex-dan-perkuat-industri-jasa-migas-nasional",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "bahlil-kebut-fid-lng-masela-investasi-rp368-triliun",
+  "category": "Energi",
+  "title": "Bahlil Kebut [FID] LNG Masela, Investasi Rp368 Triliun",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek LNG Abadi Blok Masela senilai Rp368,1 triliun saat bertemu manajemen INPEX Masela di Tokyo.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/bahlil-kebut-fid-lng-masela-investasi-rp368-triliun.jpg",
+  "imageV": "mxr3v21e",
+  "tags": [
+   "LNG Masela",
+   "Bahlil Lahadalia",
+   "ESDM",
+   "INPEX"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja"
+ },
+ {
   "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
   "category": "Industri",
   "title": "Produksi Mobil Listrik dan Hybrid RI [Naik] 116 Persen",
@@ -6461,70 +6530,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TPMA_E009_ff5c9e30-a37e-41d9-87cb-97f9ea7d9160-20261209154416.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "perubahan-direksi-padi-beba-hawah-ria-resmi-direktur",
-  "category": "Aksi Korporasi",
-  "title": "Perubahan Direksi PADI: Beba Hawah Ria Resmi [Direktur]",
-  "deck": "OJK menyetujui pengangkatan Beba Hawah Ria sebagai direktur baru PADI pada 7 Desember 2026, melengkapi persetujuan RUPSLB 21 Agustus 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PADI",
-   "Perubahan Direksi",
-   "Minna Padi Sekuritas",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PADI_E019_de30631a-094c-40d9-8d07-652efdc007b6-20261209145129.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lppi-dana-obligasi-rp996-1-miliar-terserap-100-final",
-  "category": "Aksi Korporasi",
-  "title": "LPPI: Dana Obligasi Rp996,1 Miliar [Terserap] 100%, Final",
-  "deck": "LPPI melaporkan seluruh dana hasil Obligasi Berkelanjutan IV Tahap IV 2026 senilai Rp996,1 miliar sudah terpakai sesuai rencana, untuk bayar utang dan modal kerja.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LPPI",
-   "obligasi",
-   "penggunaan dana",
-   "Lontar Papyrus"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_LPPI_E022_dd9aa352-b95c-4bc8-aabb-e19fade3df6e-20261209141831.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nasa-ke-bursa-satu-dari-7-anak-usaha-hasilkan-pendapatan",
-  "category": "Aksi Korporasi",
-  "title": "NASA ke Bursa: [Satu] dari 7 Anak Usaha Hasilkan Pendapatan",
-  "deck": "Menjawab permintaan penjelasan BEI, NASA mengakui hanya satu anak usaha pengelola hotel yang menghasilkan pendapatan, sementara dana ratusan miliar rupiah masih mengendap di lahan belum produktif.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NASA",
-   "Andalan Perkasa Abadi",
-   "properti",
-   "Penjelasan Bursa"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NASA_E023A_f18ee38f-4b89-46e3-aa23-204bf2e4dac9-20261209140039.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupiah-melemah-lagi-ke-rp18-440-tembus-rekor-baru",
-  "category": "Moneter",
-  "title": "Rupiah [Melemah] Lagi ke Rp18.440, Tembus Rekor Baru",
-  "deck": "Rupiah dua kali mencetak titik terendah sepanjang sejarah dalam sebulan, kini di kisaran Rp18.425-Rp18.440 per dolar AS, seiring pelemahan yang juga melanda banyak mata uang Asia lain.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/rupiah-melemah-lagi-ke-rp18-440-tembus-rekor-baru.jpg",
-  "imageV": "mxfy6c40",
-  "tags": [
-   "rupiah",
-   "dolar AS",
-   "nilai tukar",
-   "Piter Abdullah Redjalam"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482745-memaknai-pelemahan-rupiah"
  }
 ];

@@ -3,6 +3,116 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
+  "category": "Makroekonomi",
+  "title": "Indeks Anti Pencucian Uang RI [Lampaui] Target RPJMN",
+  "deck": "Skor efektivitas rezim anti pencucian uang Indonesia 2026 mencapai 5,91 dari skala 10, melampaui target RPJMN 5,60, meski kapasitas SDM dan pelaksanaan di lapangan masih lemah.",
+  "image": "assets/img/indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T05:09:27.324Z",
+  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1731/lampaui-target-rpjmn-indeks-efektivitas-rezim-apuppt-2026-capai-591.html",
+  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+  "tags": [
+   "PPATK",
+   "Pencucian Uang",
+   "FATF",
+   "APUPPT"
+  ],
+  "body": [
+   "Pemerintah mencatat skor efektivitas rezim anti pencucian uang dan pencegahan pendanaan terorisme Indonesia tahun 2026 mencapai 5,91 dari skala 10, melampaui target yang ditetapkan dalam Rencana Pembangunan Jangka Menengah Nasional (RPJMN) sebesar 5,60. Hasil ini disampaikan Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) bersama Komite Tindak Pidana Pencucian Uang (TPPU) dalam acara diseminasi daring pada 11 Desember 2026. Skor tersebut menempatkan Indonesia pada kategori 'cukup efektif' dalam mencegah uang hasil kejahatan masuk ke sistem keuangan dan mengalir ke pendanaan terorisme.",
+   "Penilaian mencakup lima dimensi. Perencanaan dan program mendapat nilai tertinggi, 7,95, disusul ketersediaan dan kapasitas regulasi 6,61, tata kelola 5,82, kinerja operasional 5,21, dan kapasitas sumber daya manusia 5,14 yang menjadi nilai terendah. Secara terpisah, skor untuk bidang anti pencucian uang tercatat 5,83, sementara skor pencegahan pendanaan terorisme dan pendanaan proliferasi senjata pemusnah massal sedikit lebih tinggi, 6,03. Pola ini menunjukkan aturan dan rencana kerja sudah cukup kuat di atas kertas, tetapi kemampuan orang yang menjalankannya di lapangan masih tertinggal.",
+   "Penilaian tahun ini melibatkan lima kelompok pemangku kepentingan, yaitu lembaga pengawas dan pengatur, aparat penegak hukum, pihak pelapor seperti bank dan lembaga keuangan, pemangku kepentingan strategis, serta lembaga intelijen keuangan. Proses ini didahului survei percontohan pada 2025 dan melibatkan 16 akademisi dari berbagai disiplin ilmu untuk menjaga kualitas pengukuran.",
+   "PPATK merencanakan tahun 2027 difokuskan pada pelaksanaan dan pemantauan tindak lanjut rekomendasi, dilanjutkan penilaian ulang pada 2028. Hasilnya akan menjadi bekal Indonesia menghadapi pemeriksaan oleh Financial Action Task Force (FATF), lembaga internasional yang menilai standar anti pencucian uang tiap negara, yang dijadwalkan pada 2029."
+  ],
+  "fotoAdegan": "Bank tellers processing transactions behind glass counters in a busy branch office, soft morning light",
+  "fotoSumber": "https://www.ppatk.go.id//backend/assets/images/berita_utama/1797472073_1731.jpeg",
+  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
+  "takeaway": "Yang berubah di sini adalah skor efektivitas rezim anti pencucian uang Indonesia, naik ke 5,91 dari skala 10 dan melampaui target pemerintah 5,60. Tapi di balik angka itu ada ketimpangan: nilai tertinggi ada di urusan aturan dan perencanaan, sementara nilai kapasitas sumber daya manusia dan kinerja operasional di lapangan justru paling rendah, sekitar 5,1 sampai 5,2. Artinya aturan sudah cukup rapi di atas kertas, tapi orang yang menjalankannya, baik di lembaga pengawas, aparat hukum, maupun bank dan lembaga keuangan yang wajib melapor transaksi mencurigakan, masih perlu diperkuat. Jadwal yang disusun PPATK, mulai dari aksi dan pemantauan pada 2027, penilaian ulang pada 2028, hingga pemeriksaan oleh badan internasional FATF pada 2029, menunjukkan arah kerja mereka adalah menutup kesenjangan kapasitas itu sebelum diuji standar global. Yang akan membuktikan apakah arah ini berhasil adalah hasil penilaian ulang pada 2028, yaitu apakah skor kapasitas SDM dan kinerja operasional naik dari posisi terendah tahun ini.",
+  "imageV": "mxr3uzs2"
+ },
+ {
+  "slug": "kppu-setop-perkara-lpg-tegal-usai-hibarnas-penuhi-pakta",
+  "category": "Energi",
+  "title": "KPPU Setop Perkara LPG Tegal Usai Hibarnas [Penuhi] Pakta",
+  "deck": "KPPU menghentikan pemeriksaan distributor LPG PT Hibarnas Jaya di Tegal usai 63 pangkalannya mengubah kontrak agar tak lagi mewajibkan pembelian LPG nonsubsidi untuk mendapat jatah LPG subsidi 3 kg.",
+  "image": "assets/img/tabung-lpg.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T05:08:49.244Z",
+  "sourceUrl": "https://kppu.go.id/berita/kppu-hentikan-pemeriksaan-perkara-lpg-di-tegal-setelah-pt-hibarnas-jaya-penuhi-pakta-integritas",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha",
+  "tags": [
+   "KPPU",
+   "LPG",
+   "Persaingan Usaha",
+   "Tegal"
+  ],
+  "body": [
+   "Komisi Pengawas Persaingan Usaha (KPPU) menghentikan pemeriksaan Perkara Nomor 12/KPPU-L/2026 terhadap distributor LPG PT Hibarnas Jaya di Kabupaten Tegal, setelah perusahaan itu dinilai memenuhi seluruh komitmen perbaikan yang disepakati. Kasus ini bermula dari dugaan bahwa pangkalan-pangkalan LPG milik Hibarnas Jaya diwajibkan membeli LPG nonsubsidi sebagai syarat untuk mendapat pasokan LPG subsidi 3 kilogram, praktik yang berpotensi melanggar Pasal 15 ayat (2) Undang-Undang Nomor 5 Tahun 1999 tentang larangan menyatukan syarat pembelian satu barang dengan barang lain. Keputusan ini penting bagi warga Tegal karena menyangkut akses mereka terhadap LPG bersubsidi, yang semestinya tidak dibebani syarat membeli produk lain yang lebih mahal.",
+   "Setelah materi dugaan pelanggaran dibacakan pada 22 September 2026, PT Hibarnas Jaya mengakui pelanggaran tersebut dan mengajukan rencana perbaikan perilaku, yakni membatalkan perjanjian yang mewajibkan pangkalan menjual LPG nonsubsidi. Majelis Komisi menyetujui rencana itu dengan sejumlah tambahan syarat, dan menetapkan tenggat pelaksanaan hingga 1 Desember 2026. KPPU kemudian membentuk tim khusus untuk mengawasi apakah komitmen itu benar-benar dijalankan di lapangan.",
+   "Tim pengawas mendata 63 pangkalan LPG milik Hibarnas Jaya di Tegal, memberi sosialisasi langsung, dan meninjau sejumlah pangkalan secara acak untuk memeriksa dokumen serta praktik penjualan. Hasilnya, seluruh 63 pangkalan tersebut memperbarui perjanjian dengan Hibarnas Jaya, berlaku sejak 17 Oktober 2026 hingga 31 Desember 2027, yang menghapus kewajiban membeli LPG nonsubsidi ukuran 5,5 kilogram maupun 12 kilogram sebagai syarat memperoleh LPG subsidi 3 kilogram. Perjanjian baru itu juga menegaskan bahwa pasokan LPG 3 kilogram tidak boleh dikurangi, ditunda, atau dihentikan hanya karena pangkalan tidak membeli LPG nonsubsidi, selama syarat penyaluran LPG bersubsidi sudah dipenuhi. Hibarnas Jaya juga mendatangi satu per satu dari 63 pangkalan itu pada 26 hingga 31 Oktober 2026 untuk sosialisasi internal.",
+   "Majelis Komisi yang dipimpin Anggota KPPU Mohammad Reza, bersama Wakil Ketua KPPU Hilman Pujana dan Anggota KPPU Eugenia Mardanugraha, membacakan penetapan ini pada 16 Desember 2026 di ruang sidang KPPU, Jakarta, dalam sidang yang terbuka untuk umum. Majelis menilai seluruh komitmen telah dipenuhi sebelum tenggat 1 Desember 2026, sehingga pemeriksaan Perkara Nomor 12/KPPU-L/2026 resmi dihentikan tanpa menjatuhkan sanksi kepada PT Hibarnas Jaya."
+  ],
+  "fotoAdegan": "Stacks of small LPG gas cylinders outside a modest neighborhood fuel depot in a Javanese town, worker loading a motorbike cart, morning light",
+  "fotoSumber": "",
+  "kreditFoto": "",
+  "takeaway": "Yang berubah secara konkret ada di isi kontrak antara PT Hibarnas Jaya dan 63 pangkalannya: dulu pangkalan harus ikut membeli LPG nonsubsidi ukuran 5,5 kilogram atau 12 kilogram supaya bisa mendapat jatah LPG subsidi 3 kilogram, sekarang syarat itu dihapus dan pasokan LPG subsidi dijamin tidak dikurangi hanya karena pangkalan tidak membeli LPG nonsubsidi. Yang langsung terdampak adalah 63 pemilik pangkalan LPG di Kabupaten Tegal, dan secara tidak langsung warga setempat yang mengandalkan LPG 3 kilogram bersubsidi untuk kebutuhan rumah tangga. Perlu dicatat, kasus ini ditutup bukan lewat denda atau sanksi, melainkan lewat komitmen perbaikan yang diawasi tim khusus sampai tenggatnya terpenuhi, jadi belum ada hukuman yang mengikat kalau praktik serupa terulang. Yang masih perlu dipantau adalah umur perjanjian baru ini, yang hanya berlaku sampai 31 Desember 2027, sehingga belum jelas apakah penghapusan syarat beli LPG nonsubsidi itu akan bertahan setelah kontrak tersebut berakhir atau justru bisa muncul kembali dalam bentuk lain."
+ },
+ {
+  "slug": "ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027",
+  "category": "Energi",
+  "title": "RI Kejar FID Proyek Gas Masela Paling Lambat [Januari] 2027",
+  "deck": "Pemerintah mendorong INPEX ambil keputusan investasi akhir Masela paling lambat Januari 2027, sembari menimbang permintaan subkontraktor asing untuk pekerjaan berteknologi tinggi.",
+  "image": "assets/img/ri-kejar-fid-proyek-gas-masela-paling-lambat-januari-2027.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T05:07:40.736Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dorong-fid-masela-paling-lambat-januari-2027-pemerintah-siap-fasilitasi-inpex-dan-perkuat-industri-jasa-migas-nasional",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "Masela",
+   "INPEX",
+   "ESDM",
+   "LNG"
+  ],
+  "body": [
+   "Pemerintah Indonesia mendorong INPEX, operator proyek gas raksasa Blok Masela, agar mengambil keputusan investasi akhir atau final investment decision (FID) paling lambat Januari 2027. Dorongan ini disampaikan Menteri Koordinator Bidang Hilirisasi dan Energi yang juga Menteri ESDM, Bahlil Lahadalia, dalam pertemuan dengan Menteri Ekonomi, Perdagangan, dan Perindustrian Jepang, Ryosei Akazawa, di Tokyo, Kamis (17/12). Pertemuan ini turut melibatkan Pemerintah Jepang karena investor utama proyek berasal dari negara tersebut.",
+   "Nilai investasi proyek LNG Abadi Masela diperkirakan mencapai US$20,9 miliar, setara sekitar Rp385 triliun, dengan cadangan gas 18,54 triliun kaki kubik. Dari cadangan itu, proyek dirancang memproduksi 9,5 juta ton LNG per tahun ditambah gas pipa 150 juta kaki kubik per hari, dengan fasilitas yang akan dibangun di Pulau Yamdena, Kepulauan Tanimbar, Maluku. Pada puncak masa konstruksi, proyek ini diproyeksikan menyerap hingga 12.000 pekerja.",
+   "Progres menuju FID sejauh ini tercatat berjalan: peletakan batu pertama dilakukan Presiden Prabowo Subianto pada Juli 2026, disusul rampungnya desain dasar atau Front End Engineering and Design pada Oktober 2026, lebih cepat dari jadwal. Kontrak jual beli gas untuk kebutuhan domestik juga sudah diteken dengan PLN, PGN, dan Pupuk Indonesia.",
+   "Salah satu isu yang dibahas di Tokyo adalah permintaan INPEX agar diizinkan memakai subkontraktor dari luar negeri untuk pekerjaan konstruksi kilang LNG dan fasilitas pendukungnya. Bahlil mengatakan pemerintah tetap memprioritaskan perusahaan Indonesia, namun membuka ruang bagi subkontraktor asing untuk pekerjaan berteknologi tinggi yang belum bisa dikerjakan di dalam negeri, dengan permintaan ini akan dibahas lebih lanjut secara internal. Bahlil juga mengusulkan tim kedua negara mengawal percepatan proyek dan mengundang Menteri Akazawa meninjau langsung lokasi proyek di Tanimbar."
+  ],
+  "fotoAdegan": "Cranes and stacked pipes at a remote tropical coastal construction site, workers in hard hats, cargo vessel anchored offshore under overcast sky",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-dorong-fid-masela-paling-lambat-januari-2027-pemerintah-siap-fasilitasi-inpex-dan-perkuat-industri-jasa-migas-nasional-hon31sp.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah dari pertemuan ini adalah tenggat baru: INPEX diminta mengambil keputusan investasi akhir atas Masela paling lambat Januari 2027, setelah desain teknis proyek rampung lebih cepat dari jadwal pada Oktober 2026. Pihak yang langsung terdampak adalah perusahaan jasa migas dalam negeri, terutama di Indonesia Timur, karena dalam pertemuan yang sama INPEX meminta izin memakai subkontraktor asing untuk pekerjaan berteknologi tinggi, dan pemerintah belum menolaknya, baru menyatakan akan membahasnya secara internal. Proyek ini juga menyangkut PLN, PGN, dan Pupuk Indonesia yang sudah meneken kontrak pembelian gas, serta warga Maluku yang dijanjikan hingga 12.000 lowongan kerja saat puncak konstruksi. Rangkaian progres, mulai dari peletakan batu pertama, desain yang selesai lebih cepat, sampai kontrak gas yang sudah diteken, menunjukkan proyek ini makin dekat ke FID, tetapi berapa besar porsi pekerjaan yang akhirnya jatuh ke kontraktor lokal dibanding asing baru akan terlihat setelah pemerintah mengumumkan hasil pembahasan internal soal subkontraktor itu, bukan sekadar dari tercapainya target Januari 2027.",
+  "imageV": "mxr3v1hp"
+ },
+ {
+  "slug": "bahlil-kebut-fid-lng-masela-investasi-rp368-triliun",
+  "category": "Energi",
+  "title": "Bahlil Kebut [FID] LNG Masela, Investasi Rp368 Triliun",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendorong percepatan keputusan investasi akhir proyek LNG Abadi Blok Masela senilai Rp368,1 triliun saat bertemu manajemen INPEX Masela di Tokyo.",
+  "image": "assets/img/bahlil-kebut-fid-lng-masela-investasi-rp368-triliun.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T12:02:48+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja",
+  "tags": [
+   "LNG Masela",
+   "Bahlil Lahadalia",
+   "ESDM",
+   "INPEX"
+  ],
+  "body": [
+   "Menteri Koordinator Bidang Hilirisasi dan Energi yang juga menjabat Menteri ESDM, Bahlil Lahadalia, bertolak ke Tokyo untuk menemui manajemen INPEX Masela Ltd pada Selasa, 15 Desember 2026. Pertemuan itu bertujuan mempercepat keputusan investasi akhir atau FID untuk proyek gas alam cair (LNG) Abadi Blok Masela, salah satu Proyek Strategis Nasional. Keputusan ini penting karena menjadi syarat sebelum proyek bisa masuk ke tahap pembangunan fasilitas utama.",
+   "Blok Masela merupakan proyek migas berskala besar dengan nilai investasi sekitar US$20 miliar, setara Rp368,1 triliun. Bahlil menyebut persiapan teknis proyek berjalan sesuai rencana. \"Persiapan teknisnya sudah berjalan baik. FEED sudah selesai, konstruksi awal sudah dimulai. Sekarang kami dorong agar FID dapat segera diambil, sehingga Masela bisa masuk ke tahap konstruksi utama tepat waktu,\" ujar Bahlil.",
+   "Desain teknis proyek atau FEED telah rampung 100 persen pada 11 Oktober 2026, sedikit lebih cepat dari target awal. Sebelumnya, Presiden Prabowo Subianto telah meletakkan batu pertama proyek ini pada Juli 2026, dan pembangunan awal di area kilang darat atau onshore mulai berjalan pada Agustus 2026.",
+   "Dari sisi pendanaan, penjajakan ke sejumlah bank calon pemberi pinjaman sudah dilakukan sejak November 2026. Sementara itu, proses tender kontraktor utama untuk pembangunan fasilitas, yang dikenal dengan istilah EPCI, ditargetkan berlangsung pada April 2027. Tahapan-tahapan ini menjadi dasar bagi pemerintah dan INPEX Masela untuk melanjutkan proyek ke fase konstruksi yang lebih besar."
+  ],
+  "fotoAdegan": "Industrial construction site for a coastal gas processing plant, steel pipe racks and cranes, workers in hard hats under an overcast tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b2368c44929e-bahlil-pacu-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah kepastian jadwal, bukan keputusan investasinya sendiri. Desain teknis proyek, yang disebut FEED atau tahap merancang detail pabrik sebelum dibangun, sudah rampung 100 persen pada 11 Oktober 2026, lebih cepat dari target, dan pembangunan awal di kilang darat sudah dimulai sejak Agustus 2026. Pihak yang paling terdampak adalah INPEX Masela selaku pengelola, bank-bank yang sedang dijajaki sejak November 2026 untuk ikut membiayai proyek senilai Rp368,1 triliun ini, serta calon pekerja konstruksi di kawasan Maluku. Dengan desain rampung dan pencarian dana sudah berjalan, arah proyek ini menuju keputusan investasi akhir atau FID dalam waktu dekat, bukan penundaan lagi. Yang akan membuktikan arah ini benar adalah tender kontraktor utama atau EPCI yang ditargetkan berlangsung April 2027, karena tender itu baru bisa jalan kalau FID sudah diteken lebih dulu.",
+  "imageV": "mxr3v21e"
+ },
+ {
   "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
   "category": "Industri",
   "title": "Produksi Mobil Listrik dan Hybrid RI [Naik] 116 Persen",
@@ -56,7 +166,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah status hukum IEU-CEPA dan IPA, dari perjanjian yang sudah diteken menjadi perjanjian yang disetujui parlemen dengan selisih suara besar, 471 banding 91 untuk perjanjian dagang dan 528 banding 75 untuk perlindungan investasi, dan dijadwalkan mulai berlaku 1 Januari 2027. Pihak yang langsung terdampak adalah eksportir Indonesia di sektor manufaktur, pertanian dan perikanan bernilai tambah, industri hijau, serta ekonomi digital yang mendapat akses pasar Uni Eropa lebih luas, dan investor Eropa yang mengincar sektor hilirisasi, energi bersih, serta teknologi di Indonesia. Namun perlu dicermati bahwa yang mulai berlaku Januari nanti berstatus penerapan sementara, bukan ratifikasi final, sehingga kemungkinan masih ada proses ratifikasi penuh di tingkat domestik masing-masing pihak yang berjalan di belakang layar. Yang akan memastikan arah ini benar-benar berjalan mulus adalah apakah notifikasi resmi dari Dewan Eropa diterima pemerintah Indonesia sesuai tenggat 17 Desember 2026, serta rincian teknis tarif dan sektor yang dibuka begitu perjanjian efektif awal tahun depan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid",
@@ -42861,7 +42971,7 @@ var ARTICLES = [
   "category": "Energi",
   "title": "KPPU [Awasi] Penghapusan Syarat Beli LPG Nonsubsidi di Tegal",
   "deck": "KPPU memeriksa penerapan komitmen PT Hibarnas Jaya menghapus syarat beli LPG nonsubsidi bagi pembeli LPG 3 kg bersubsidi di 63 pangkalan Kabupaten Tegal.",
-  "image": "assets/img/tabung-lpg.jpg",
+  "image": "assets/img/tabung-lpg-tumpuk.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T10:39:38.084Z",
   "sourceUrl": "https://kppu.go.id/berita/kppu-awasi-penghapusan-syarat-pembelian-lpg-nonsubsidi-bagi-penerima-lpg-3-kg-di-tegal",

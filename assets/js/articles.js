@@ -3,6 +3,48 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
+  "deck": "FLMC memanggil RUPSLB pada 18 November 2026 di Bandung dengan agenda penyesuaian KBLI, rencana anak usaha, dan perubahan domisili perseroan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T12:19:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FLMC_E002_ea669eca-033f-4fde-9755-2b1689fa3f02-20261217121908.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FLMC",
+  "tags": [
+   "FLMC",
+   "RUPSLB",
+   "anak usaha",
+   "domisili perseroan"
+  ],
+  "body": [
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) resmi memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 18 November 2026 pukul 10.00 WIB di Artotel Suites Aquilla Bandung, Jalan Dr Djunjunan No 116, Bandung. Pemanggilan ini ditandatangani oleh Rosalina Indra Wirawati atas nama Direksi Perseroan, menyusul pemberitahuan rencana rapat yang sudah diumumkan sejak 12 Oktober 2026.",
+   "Ada tiga agenda dalam rapat ini. Pertama, penyesuaian kode klasifikasi usaha (KBLI) dalam Anggaran Dasar Perseroan mengikuti KBLI tahun 2025 yang diterbitkan Badan Pusat Statistik. Kedua, penambahan KBLI 64210 untuk aktivitas perusahaan induk, yang menurut dokumen ini terkait rencana Perseroan mendirikan anak usaha di kemudian hari. Ketiga, perubahan tempat kedudukan (domisili) Perseroan. Dokumen tidak merinci nilai investasi, lokasi domisili baru, atau target bisnis anak usaha yang dimaksud.",
+   "Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat di Daftar Pemegang Saham per 26 Oktober 2026, baik melalui biro administrasi efek Adimitra Jasa Korpora maupun rekening efek di KSEI. Rapat diselenggarakan dengan dukungan fasilitas e-proxy dan e-voting eASY.KSEI, dan bagi pemegang saham yang memberi kuasa secara manual, surat kuasa harus diterima BAE paling lambat Selasa, 17 November 2026 pukul 16.00 WIB, satu hari kerja sebelum rapat."
+  ],
+  "fotoAdegan": "Rolls of white nonwoven fabric stacked on pallets inside an industrial textile warehouse, workers moving nearby, fluorescent lighting",
+  "takeaway": "Pemanggilan ini bersifat netral bagi FLMC karena ketiga agenda yang diajukan, yaitu penyesuaian kode klasifikasi usaha, penambahan kode usaha untuk aktivitas perusahaan induk, dan perubahan domisili, adalah penyesuaian administratif dan legal yang tidak langsung mengubah angka di laporan keuangan. Penambahan KBLI 64210 memang membuka jalan bagi Falmaco untuk mendirikan anak usaha, tapi dokumen ini belum menyebut nilai investasi, sumber dana, atau target bisnisnya sehingga belum ada dampak yang bisa diukur ke ekuitas, arus kas, atau laba per saham pemegang saham. Yang perlu dipantau selanjutnya adalah risalah RUPSLB setelah rapat 18 November 2026 untuk melihat apakah ketiga agenda itu disetujui, serta perkembangan konkret rencana pendirian anak usaha dan proses perubahan domisili yang belum dijelaskan rinciannya dalam dokumen ini.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-26",
+    "acara": "Tanggal daftar pemegang saham yang berhak hadir di RUPSLB"
+   },
+   {
+    "tanggal": "2026-11-17",
+    "acara": "Batas akhir penyerahan surat kuasa atau e-proxy sebelum RUPSLB"
+   },
+   {
+    "tanggal": "2026-11-18",
+    "acara": "Pelaksanaan RUPSLB di Bandung"
+   }
+  ]
+ },
+ {
   "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
   "category": "Makroekonomi",
   "title": "Indeks Anti Pencucian Uang RI [Lampaui] Target RPJMN",
@@ -111,6 +153,71 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah kepastian jadwal, bukan keputusan investasinya sendiri. Desain teknis proyek, yang disebut FEED atau tahap merancang detail pabrik sebelum dibangun, sudah rampung 100 persen pada 11 Oktober 2026, lebih cepat dari target, dan pembangunan awal di kilang darat sudah dimulai sejak Agustus 2026. Pihak yang paling terdampak adalah INPEX Masela selaku pengelola, bank-bank yang sedang dijajaki sejak November 2026 untuk ikut membiayai proyek senilai Rp368,1 triliun ini, serta calon pekerja konstruksi di kawasan Maluku. Dengan desain rampung dan pencarian dana sudah berjalan, arah proyek ini menuju keputusan investasi akhir atau FID dalam waktu dekat, bukan penundaan lagi. Yang akan membuktikan arah ini benar adalah tender kontraktor utama atau EPCI yang ditargetkan berlangsung April 2027, karena tender itu baru bisa jalan kalau FID sudah diteken lebih dulu.",
   "imageV": "mxr3v21e"
+ },
+ {
+  "slug": "buyback-folk-18-desember-pembelian-maksimal-200-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "Buyback FOLK 18 Desember: [Pembelian] Maksimal 200 Juta Saham",
+  "deck": "FOLK akan membeli kembali maksimal 200 juta saham (4,89% saham beredar) seharga maksimal Rp113 per saham, periode 18 Desember 2026-17 Maret 2027, didanai Rp20 miliar dari kas internal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T11:09:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a-20261217110913.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FOLK",
+  "tags": [
+   "FOLK",
+   "buyback",
+   "pasar modal",
+   "OJK"
+  ],
+  "body": [
+   "PT Multi Garam Utama Tbk (FOLK) akan membeli kembali sahamnya sendiri dengan dana maksimal Rp20 miliar, memanfaatkan aturan OJK tentang pembelian kembali saham saat kondisi pasar berfluktuasi signifikan. Pembelian dilakukan lewat Bursa Efek Indonesia dengan PT Panin Sekuritas Tbk sebagai perantara, berlangsung sejak 18 Desember 2026 hingga 17 Maret 2027, dengan batas harga beli maksimal Rp113 per saham.",
+   "Jumlah saham yang dibeli kembali dibatasi maksimal 200 juta lembar, setara 4,89% dari total 4.091.357.544 saham FOLK yang beredar, dengan nilai nominal seluruhnya maksimal Rp4 miliar. Seluruh dana berasal dari kas internal perseroan, termasuk dari pencairan investasi jangka pendek, tanpa menggunakan pinjaman bank. Karena memakai skema darurat berdasarkan Surat OJK S-137/D.04/2026 yang memperpanjang Surat S-112/D.04/2026, rencana ini tidak memerlukan persetujuan RUPS lebih dulu. Selama periode buyback, anggota direksi, komisaris, pegawai, dan pemegang saham utama dilarang bertransaksi atas saham FOLK.",
+   "Berdasarkan laporan keuangan interim per 30 September 2026 yang belum diaudit, FOLK memiliki kas dan setara kas Rp9,94 miliar serta efek yang tercatat di bursa senilai Rp57,37 miliar, dengan total aset lancar Rp85,57 miliar dibanding total liabilitas jangka pendek Rp8,32 miliar dan tanpa utang bank. Laba bersih periode berjalan diproyeksikan tetap di angka Rp18,4 miliar, sementara total ekuitas diperkirakan turun Rp20 miliar menjadi Rp120,46 miliar akibat kas yang dialihkan menjadi saham treasuri. Laba bersih per saham diperkirakan naik dari Rp4,51 menjadi Rp4,74 setelah buyback."
+  ],
+  "fotoAdegan": "Wide shot of modern glass office towers in Jakarta's SCBD business district at dusk, illuminated windows, city traffic below",
+  "takeaway": "Buyback ini condong positif bagi FOLK karena seluruhnya dibiayai dari kas internal tanpa utang baru, dan perseroan punya aset lancar sekitar sepuluh kali lipat kewajiban jangka pendeknya sehingga rencana ini tidak mengganggu operasional. Yang tersentuh adalah ekuitas, yaitu kekayaan bersih perusahaan, yang diperkirakan turun Rp20 miliar karena kas dipindahkan jadi saham treasuri, sementara laba bersih per saham, yaitu bagian laba yang jatuh ke tiap lembar saham, naik dari Rp4,51 menjadi Rp4,74 sebab jumlah saham beredar berkurang sedangkan total labanya tetap. Yang perlu dipantau berikutnya adalah apakah FOLK benar-benar merealisasikan pembelian sampai batas maksimal 200 juta saham atau menghentikannya lebih awal, serta apakah harga beli dijaga tetap di bawah Rp113 per saham sepanjang periode 18 Desember 2026 sampai 17 Maret 2027.",
+  "sentimen": "positif",
+  "peristiwa": "buyback",
+  "judulIdx": "Rencana Pembelian Kembali Saham (Buy Back) dalam Kondisi Pasar yang Berfluktuasi secara Signifikan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Mulai periode pembelian kembali saham FOLK"
+   },
+   {
+    "tanggal": "2027-03-17",
+    "acara": "Batas akhir periode pembelian kembali saham FOLK"
+   }
+  ]
+ },
+ {
+  "slug": "tyre-tanggapi-permintaan-bursa-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "TYRE Tanggapi Permintaan Bursa: [Tak Ada] Info Material",
+  "deck": "TYRE menjawab permintaan penjelasan Bursa soal volatilitas sahamnya: tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T10:27:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TYRE_E023A_2be5cdec-85f1-473c-9850-c3f7e6546228-20261217102730.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TYRE",
+  "tags": [
+   "TYRE",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "PT King Tire Indonesia Tbk (TYRE) menyampaikan tanggapan resmi atas surat Bursa Efek Indonesia Nomor S-15124/BEI.PP3/12-2026 tertanggal 8 Desember 2026, yang meminta penjelasan terkait volatilitas transaksi efek perseroan. Dalam surat balasan Nomor 002/KTI-VOL/XII/2026 tertanggal 9 Desember 2026 yang dipublikasikan melalui keterbukaan informasi pada 17 Desember 2026, manajemen menegaskan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan Peraturan OJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E tentang Kewajiban Penyampaian Informasi.",
+   "Perseroan juga menjawab tidak memiliki informasi, fakta, atau kejadian penting lain yang material dan belum diungkapkan ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam Peraturan OJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham. Manajemen memastikan tidak ada rencana aksi korporasi dalam waktu dekat, termasuk yang dapat berdampak pada status pencatatan saham TYRE di bursa setidaknya dalam tiga bulan mendatang. Pemegang saham utama perseroan, menurut konfirmasi yang diminta Corporate Secretary, juga belum memiliki rencana apa pun terkait kepemilikan sahamnya.",
+   "Surat tanggapan ini ditandatangani oleh Diego Armando selaku Corporate Secretary PT King Tire Indonesia Tbk, merespons permintaan klarifikasi yang lazim dikirim Bursa ketika harga atau volume perdagangan suatu saham bergerak di luar kebiasaan."
+  ],
+  "fotoAdegan": "Workers inspecting rows of finished rubber tires stacked inside an industrial tire factory warehouse, forklift nearby, daylight through high windows",
+  "takeaway": "Tanggapan ini netral bagi fundamental TYRE karena isinya murni konfirmasi rutin yang lazim diminta Bursa saat transaksi saham bergerak tidak biasa, tanpa ada angka baru yang mengubah kinerja perseroan. Tidak ada pos kinerja yang benar-benar tersentuh di sini, karena yang dikonfirmasi justru ketiadaan perubahan: tidak ada penambahan jumlah saham beredar yang bisa mengencerkan laba per saham, dan tidak ada pergeseran hak suara dari aktivitas pemegang saham tertentu, dua hal yang biasanya jadi kekhawatiran investor saat harga saham tiba-tiba bergejolak. Yang perlu dipantau selanjutnya adalah apakah pola transaksi tidak wajar ini mereda atau justru berlanjut, sebab jika Bursa kembali menilai pergerakannya di luar kebiasaan, permintaan penjelasan serupa atau langkah pengawasan tambahan bisa kembali dilayangkan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
@@ -18795,8 +18902,8 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "MKNT Revisi Keempat LK September 2026: Ekuitas Positif Rp11,59 Miliar",
-  "deck": "MKNT revisi keempat LK Kuartal III 2026: ekuitas per 30 September 2026 kembali positif Rp11,59 miliar, usai sempat tercatat minus Rp6,44 miliar pada revisi ketiga.",
+  "title": "MKNT Koreksi Kedua LK Juni 2026: Ekuitas [Defisit] Rp13,66 Miliar",
+  "deck": "Koreksi kedua laporan keuangan auditan Juni 2026 MKNT tetap mencatat ekuitas defisit Rp13,66 miliar, kontras dengan ekuitas Kuartal III yang baru dikoreksi jadi positif sehari sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:21:58",
@@ -18805,18 +18912,17 @@ var ARTICLES = [
   "emiten": "MKNT",
   "tags": [
    "MKNT",
-   "Laporan Keuangan",
-   "Revisi LK",
-   "Bursa Efek Indonesia"
+   "laporan keuangan",
+   "koreksi laporan",
+   "BEI"
   ],
   "body": [
-   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi keempat atas laporan keuangan konsolidasian interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, menyusul surat Bursa Efek Indonesia No. S-15454/BEI.PP1/12-2026 tanggal 15 Desember 2026 dan tanggapan perusahaan tanggal 16 Desember 2026. Dalam versi terbaru ini, ekuitas konsolidasian per 30 September 2026 kembali tercatat positif Rp11,59 miliar, berbalik dari defisit Rp6,44 miliar yang sempat dilaporkan dalam koreksi ketiga pada 13 Desember 2026.",
-   "Laba periode berjalan untuk sembilan bulan juga direvisi naik signifikan menjadi Rp21,10 miliar, jauh dari Rp3,07 miliar yang tercatat pada koreksi sebelumnya, dengan laba per saham Rp3,84. Jumlah saham beredar per 30 September 2026 dalam laporan ini tetap tercatat 5,5 miliar lembar, sama seperti akhir 2025. Ini berarti lonjakan saham beredar menjadi sekitar 1,03 triliun lembar yang disebut dalam koreksi ketiga adalah peristiwa yang baru efektif pada 9 Oktober 2026, setelah tanggal neraca 30 September, sehingga belum memengaruhi angka-angka dalam laporan kuartal III ini sendiri.",
-   "Rangkaian koreksi ini bermula dari kunjungan lapangan BEI dan surat permintaan penjelasan No. S-14441 tanggal 23 November 2026, yang berujung pada revisi laporan keuangan auditan Juni 2026 yang diumumkan 12 Desember 2026, koreksi kedua LK Kuartal III pada 4 Desember 2026, dan koreksi ketiga pada 13 Desember 2026 yang mengoreksi kurs penjabaran utang anak usaha PT Citra Baru Steel dalam dolar AS dan yuan Tiongkok. Pada periode yang sama, MKNT juga mencatatkan penambahan modal tanpa hak memesan efek terlebih dahulu senilai Rp1.024.490.000.000, terdiri dari konversi pinjaman PT Headwell Bintang Energi Hijau Rp668 miliar dan PT Mantra Capital Persadan Rp154,93 miliar menjadi saham baru, ditambah setoran tunai Rp201,56 miliar, yang efektif berlaku 9 Oktober 2026.",
-   "Secara neraca, total aset MKNT per 30 September 2026 tercatat Rp1,487 triliun dan total liabilitas Rp1,476 triliun, relatif tidak berubah dari koreksi ketiga. Penjualan bersih sembilan bulan tetap di angka Rp312,70 miliar, ditopang konsolidasi dua entitas anak, PT Citra Baru Steel dan PT Radja Udang Malingping. Laporan ini kembali disampaikan sebagai laporan tidak diaudit, menyusul surat tanggapan Perseroan kepada BEI dan OJK tertanggal 16 Desember 2026."
+   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi kedua atas laporan keuangan konsolidasian yang telah diaudit untuk periode enam bulan yang berakhir 30 Juni 2026 kepada OJK pada 17 Desember 2026, merujuk pada surat Bursa Efek Indonesia No. S-15454/BEI.PP1/12-2026 tanggal 15 Desember 2026 dan surat tanggapan Perseroan tanggal 16 Desember 2026, yaitu surat yang sama yang sebelumnya juga menjadi dasar koreksi keempat laporan Kuartal III. Dalam versi terbaru ini, ekuitas konsolidasian per 30 Juni 2026 tetap tercatat defisit Rp13,65 miliar, hampir tidak berubah dari defisit Rp13,66 miliar yang sudah dilaporkan pada koreksi pertama 12 Desember 2026. Total aset tercatat Rp1,452 triliun dan total liabilitas Rp1,466 triliun, sementara Perseroan membukukan rugi enam bulan Rp4,14 miliar, atau rugi Rp0,75 per saham, dengan jumlah saham beredar tetap 5,5 miliar lembar karena penambahan modal besar-besaran baru efektif 9 Oktober 2026, setelah periode laporan ini berakhir.",
+   "Koreksi ini terbit hanya sehari setelah MKNT mengumumkan koreksi keempat laporan keuangan Kuartal III (periode sembilan bulan hingga 30 September 2026) yang justru menunjukkan ekuitas berbalik positif Rp11,59 miliar dan laba Rp21,10 miliar. Artinya, dua laporan MKNT yang terbit berdekatan kini menunjukkan arah berlawanan, laporan Juni yang sudah diaudit mencatat defisit ekuitas, sementara laporan September yang belum diaudit mencatat surplus ekuitas, meski keduanya sama-sama memakai basis 5,5 miliar saham beredar sebelum lonjakan ke sekitar 1,03 triliun lembar yang baru berlaku Oktober.",
+   "Rangkaian koreksi MKNT ini bermula dari kunjungan lapangan BEI dan surat permintaan penjelasan No. S-14441 tanggal 23 November 2026, yang sejauh ini sudah menghasilkan lima dokumen koreksi berturut-turut: revisi pertama laporan auditan Juni 2026 pada 12 Desember, koreksi kedua laporan Kuartal III pada 4 Desember, koreksi ketiga pada 13 Desember, koreksi keempat pada 16 Desember, dan kini koreksi kedua laporan auditan Juni 2026 pada 17 Desember. Lampiran laporan juga merinci komposisi aset dua entitas anak utama, PT Citra Baru Steel senilai Rp1,24 triliun dan PT Radja Udang Malingping senilai Rp160,10 miliar, yang menjadi bagian terbesar dari total aset konsolidasian Perseroan."
   ],
   "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
-  "takeaway": "Koreksi keempat ini kami nilai negatif bagi kredibilitas pelaporan MKNT, bukan karena angka ekuitas kali ini kembali positif, melainkan karena laporan kuartal yang sama sudah direvisi empat kali dalam waktu kurang dari sebulan dengan angka yang melompat-lompat tajam, dari defisit ke surplus lalu ke defisit dan surplus lagi. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi ukuran bantalan bagi pemegang saham, serta laba per saham, yang melonjak dari Rp0,16 menjadi Rp3,84 hanya karena perhitungan ulang, bukan karena bisnis MKNT tiba-tiba tumbuh berkali lipat. Investor juga perlu mencatat bahwa jumlah saham beredar di laporan kuartal III ini masih 5,5 miliar lembar, sehingga dampak dilusi besar ke sekitar 1,03 triliun lembar baru akan terlihat pada laporan kuartal berikutnya, bukan pada angka yang sedang dibahas sekarang. Yang perlu dipantau selanjutnya adalah apakah BEI masih akan mengirim surat permintaan penjelasan lanjutan setelah tanggapan 16 Desember 2026 ini, karena ini sudah permintaan ketiga BEI soal laporan yang sama sejak 23 November 2026, serta apakah laporan keuangan auditan penuh tahun 2026 nanti akan konsisten dengan salah satu dari empat versi yang pernah diterbitkan.",
+  "takeaway": "Koreksi kedua laporan keuangan auditan Juni 2026 ini kami nilai negatif bagi kredibilitas pelaporan MKNT, karena setelah dua kali dikoreksi angka ekuitasnya tetap sama persis, defisit Rp13,66 miliar, dan itu justru bertabrakan dengan laporan Kuartal III yang baru sehari sebelumnya dikoreksi menjadi ekuitas positif Rp11,59 miliar. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang jadi bantalan bagi pemegang saham sebelum kewajiban dilunasi, serta laba per saham yang di laporan Juni ini malah berbalik jadi rugi Rp0,75 per saham, berbeda dari untung Rp3,84 per saham yang baru dilaporkan untuk periode sembilan bulan. Investor perlu berhati-hati membandingkan kedua laporan ini apa adanya, karena perbedaannya bukan cuma soal periode, tapi juga soal laporan mana yang sudah diaudit dan mana yang belum. Yang perlu dipantau selanjutnya adalah apakah BEI akan mengirim surat permintaan penjelasan baru setelah koreksi kedua LK Juni ini, serta apakah laporan keuangan auditan penuh tahun 2026 nanti akhirnya menyajikan angka yang konsisten dengan salah satu dari berbagai versi yang sudah beredar sejak akhir November.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
@@ -18838,25 +18944,31 @@ var ARTICLES = [
     "ringkas": "Koreksi keempat LK Kuartal III 2026 MKNT: ekuitas per 30 September balik positif Rp11,59 miliar, usai sempat minus Rp6,44 miliar di revisi ketiga.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a558f0b2-2664-4e9a-973b-ffe39408202d-1/FinancialStatement-2026-III-MKNT.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-17T11:14:32",
+    "ringkas": "MKNT ajukan koreksi kedua LK Juni 2026 ke OJK: ekuitas tetap defisit Rp13,66 miliar, kontras dengan ekuitas Kuartal III yang baru positif.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-13c15535-272b-43e3-8268-1a8e5d2869d8-1/FinancialStatement-2026-II-MKNT.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-16T22:38:55",
+  "diperbarui": "2026-12-17T11:14:32",
   "jadwal": [
-   {
-    "tanggal": "2026-09-29",
-    "acara": "Penegasan pelunasan pinjaman HBEH dan MCP via konversi saham"
-   },
    {
     "tanggal": "2026-10-09",
     "acara": "Penambahan modal tanpa HMETD efektif, saham beredar jadi 1,03 triliun lembar"
    },
    {
     "tanggal": "2026-12-15",
-    "acara": "Surat BEI S-15454 minta penjelasan lanjutan atas LK Kuartal III 2026"
+    "acara": "Surat BEI S-15454 minta penjelasan lanjutan atas laporan keuangan MKNT"
    },
    {
     "tanggal": "2026-12-16",
     "acara": "MKNT sampaikan koreksi keempat LK Kuartal III 2026 ke BEI dan OJK"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "MKNT sampaikan koreksi kedua LK auditan Juni 2026 ke OJK"
    }
   ]
  },
@@ -63413,8 +63525,8 @@ var ARTICLES = [
  {
   "slug": "tguk-vcg-tawar-tender-wajib-rp56-per-saham",
   "category": "Aksi Korporasi",
-  "title": "TGUK: VCG Tawar [Tender] Wajib Rp56 per Saham",
-  "deck": "VCG menawar beli maksimal 766,7 juta saham publik TGUK senilai Rp42,9 miliar pada Rp56 per saham, periode 9 November-8 Desember 2026, menyusul alih kendali dari DKI.",
+  "title": "Tender Wajib TGUK Rampung: [Hasil] Cuma 22.000 Saham Terjual",
+  "deck": "Laporan akhir tender wajib TGUK: hanya 22.000 saham (0,00 persen) terjual dari maksimal 766,7 juta saham yang ditawar, kepemilikan VCG nyaris tak berubah di 56,84 persen, pembayaran rampung 14 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T14:18:44",
@@ -63424,18 +63536,41 @@ var ARTICLES = [
   "tags": [
    "TGUK",
    "tender wajib",
-   "akuisisi",
-   "VCG"
+   "VCG",
+   "free float"
   ],
   "body": [
-   "PT Platinum Wahab Nusantara Tbk (TGUK) menyampaikan keterbukaan informasi soal penawaran tender wajib menyusul perubahan pengendali perusahaan. Pada 2 Oktober 2026, Visionary Capital Global Pte. Ltd. (VCG) membeli 2.030.032.377 saham TGUK, setara 56,84 persen, dari PT Dinasti Kreatif Indonesia (DKI) selaku pengendali lama, dengan harga Rp20 per saham atau total Rp40.600.647.540. Transaksi ini membuat VCG menjadi pengendali baru dan, sesuai aturan OJK soal pengambilalihan perusahaan terbuka, mewajibkan VCG menawar beli saham milik pemegang saham publik lainnya.",
-   "VCG menunjuk anak usahanya, PT Artha Global Trikanaka Investama (AGTI), untuk melaksanakan penawaran tender ini. AGTI akan membeli sebanyak-banyaknya 766.735.515 saham atau 21,47 persen dari total saham TGUK, dengan harga Rp56 per saham, sehingga nilai maksimal transaksi mencapai Rp42.937.188.840. Harga ini ditetapkan dengan membandingkan harga akuisisi (Rp20) dengan rata-rata harga tertinggi perdagangan harian saham TGUK di bursa selama 12 bulan sebelum sahamnya disuspensi, yaitu Rp55,21 yang dibulatkan menjadi Rp56, dan yang lebih tinggi di antara keduanya yang dipakai. Periode penawaran berlangsung 9 November sampai 8 Desember 2026, dengan pembayaran kepada pemegang saham yang ikut menjual dijadwalkan pada 14 Desember 2026.",
-   "Tidak semua pemegang saham wajib ikut serta. DKI dikecualikan karena sudah menjadi pihak penjual dalam transaksi akuisisi. Selain itu, lima pihak, yaitu Janni, Antonius Bobby Siswanto, Edie, Maulana Hakim, dan Najib Wahab Mauluddin, telah menyatakan tidak akan melepas saham mereka dalam tender ini, dengan total kepemilikan gabungan 328.466.300 saham atau 9,20 persen dari modal TGUK. Dokumen juga mengungkap rangkap jabatan di balik transaksi ini, Janni adalah pemilik 85 persen saham VCG dan juga pemegang saham TGUK, Antonius Bobby Siswanto adalah Direktur dan pemegang saham VCG sekaligus Komisaris Utama TGUK, dan Agus Suhada adalah pemegang saham VCG sekaligus Direktur Utama TGUK.",
-   "Jika seluruh pemegang saham publik yang berhak ikut menjual sahamnya, kepemilikan VCG di TGUK bisa naik menjadi 2.796.767.892 saham atau 78,31 persen. Karena angka itu masih di bawah ambang 80 persen, VCG tidak wajib menjual kembali sebagian sahamnya ke publik sebagaimana diatur POJK 9/2018, meski perusahaan menyatakan tetap akan menjaga jumlah saham beredar bebas sesuai aturan BEI. TGUK dan AGTI juga menegaskan tidak ada rencana menghapus pencatatan saham dari bursa, mengubah status menjadi perusahaan tertutup, melikuidasi perusahaan, atau mengubah kebijakan dividen."
+   "PT Artha Global Trikanaka Investama (AGTI), pelaksana penawaran tender wajib untuk pengendali baru TGUK, Visionary Capital Global Pte. Ltd. (VCG), melaporkan ke Otoritas Jasa Keuangan (OJK) bahwa penawaran tender yang berakhir pada 8 Desember 2026 hanya diikuti oleh satu pemegang saham, yang menjual 22.000 saham atau sekitar 0,00 persen dari seluruh saham TGUK. Padahal AGTI membuka penawaran untuk sebanyak-banyaknya 766.735.515 saham atau 21,47 persen dari total saham perusahaan. Akibatnya, kepemilikan VCG di TGUK praktis tidak bergeser, dari 2.030.032.377 saham naik menjadi 2.030.054.377 saham, tetap tercatat 56,84 persen karena kenaikannya sangat kecil. Pembayaran kepada pemegang saham yang menjual sudah diselesaikan pada 14 Desember 2026 sesuai jadwal, dengan nilai transaksi bruto Rp1.232.000 dan nilai bersih Rp1.227.688 setelah dipotong biaya transaksi 0,35 persen.",
+   "Penawaran tender wajib ini adalah kelanjutan dari pengambilalihan TGUK oleh VCG pada 2 Oktober 2026, saat VCG membeli 2.030.032.377 saham atau 56,84 persen dari PT Dinasti Kreatif Indonesia (DKI) dengan harga Rp20 per saham. Sesuai aturan OJK soal pengambilalihan perusahaan terbuka, perubahan pengendali itu mewajibkan VCG menawar beli saham pemegang saham publik lainnya, kali ini dengan harga Rp56 per saham, jauh di atas harga saat mengambil alih dari DKI.",
+   "Lima pihak yang terafiliasi dengan manajemen TGUK, yaitu Janni, Antonius Bobby Siswanto, Edie, Maulana Hakim, dan Najib Wahab Mauluddin, dengan total kepemilikan 328.466.300 saham atau 9,20 persen, sebelumnya sudah menyatakan tidak akan ikut menjual saham mereka dalam tender ini. Hasil akhir menunjukkan bukan hanya mereka, hampir seluruh pemegang saham publik lain juga memilih bertahan, sehingga skenario kepemilikan VCG naik hingga 78,31 persen seperti diproyeksikan sebelumnya tidak terjadi."
   ],
   "fotoAdegan": "Workers arranging crates of packaged frozen food inside a refrigerated cold storage warehouse, forklift nearby, industrial lighting",
-  "takeaway": "Laporan ini netral bagi TGUK karena transaksinya murni perpindahan saham antar pemegang saham, tidak ada dana segar yang masuk ke kas perusahaan maupun perubahan jumlah saham beredar perusahaan. Yang menarik, harga tawar untuk pemegang saham publik dipatok Rp56 per saham, jauh di atas Rp20 per saham yang dibayar VCG saat mengambil alih dari DKI, sehingga pemegang saham minoritas yang ikut menjual justru mendapat harga lebih baik dibanding yang diterima pengendali lama. Perlu dicermati bahwa lima pihak terafiliasi dengan manajemen, termasuk Komisaris Utama Antonius Bobby Siswanto dan pemilik mayoritas VCG, Janni, memilih tidak melepas saham mereka, yang bisa dibaca sebagai sinyal mereka masih mempertahankan posisi di TGUK. Kalau mayoritas pemegang saham publik lain ikut menjual, kepemilikan VCG bisa naik mendekati 78,31 persen, membuat jumlah saham yang beredar bebas di pasar berpotensi menyusut dan perlu dipantau dampaknya pada likuiditas perdagangan saham TGUK ke depan. Yang perlu dipantau berikutnya adalah penutupan periode penawaran pada 8 Desember 2026 dan tanggal pembayaran hasil tender pada 14 Desember 2026, karena baru saat itu akan terlihat berapa besar porsi publik yang benar-benar beralih ke tangan pengendali baru.",
-  "sentimen": "netral"
+  "takeaway": "Laporan hasil ini netral bagi TGUK, karena perpindahan saham yang terjadi, cuma 22.000 lembar atau 0,00 persen dari modal, terlalu kecil untuk mengubah peta kendali maupun kondisi keuangan perusahaan. Yang tersentuh di sini hanya komposisi pemegang saham, bukan kas atau laba perusahaan, sebab dana pembelian berasal dari kantong VCG sendiri, bukan dari TGUK, dan jumlah saham beredar milik perusahaan juga tidak berubah. Kekhawatiran sebelumnya, yaitu saham yang beredar bebas di tangan publik bisa menyusut tajam kalau banyak investor publik ikut menjual, ternyata tidak terbukti karena hampir semua publik memilih bertahan. Yang perlu dipantau berikutnya adalah apakah TGUK dan otoritas bursa menilai sisa saham beredar bebas ini masih memenuhi syarat minimum pencatatan, mengingat laporan ini menandai berakhirnya seluruh proses tender wajib tanpa ada jadwal lanjutan yang disebutkan di dokumen.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T10:06:36",
+    "ringkas": "Hanya 22.000 saham (0,00%) ikut tender wajib TGUK, kepemilikan VCG nyaris tak bergeser dari 56,84 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TGUK_E010_30fcf966-1d0a-422c-8082-754749179093-20261217100638.pdf",
+    "judulIdx": "Laporan Hasil Penawaran Tender Wajib"
+   }
+  ],
+  "diperbarui": "2026-12-17T10:06:36",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-09",
+    "acara": "Mulai periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2026-12-08",
+    "acara": "Akhir periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Penyelesaian transaksi tender wajib"
+   }
+  ],
+  "peristiwa": "tender-offer"
  },
  {
   "slug": "port-jadwalkan-pembayaran-dividen-interim-rp35-6-per-saham",

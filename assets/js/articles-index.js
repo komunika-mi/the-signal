@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
+  "deck": "FLMC memanggil RUPSLB pada 18 November 2026 di Bandung dengan agenda penyesuaian KBLI, rencana anak usaha, dan perubahan domisili perseroan.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FLMC",
+   "RUPSLB",
+   "anak usaha",
+   "domisili perseroan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FLMC_E002_ea669eca-033f-4fde-9755-2b1689fa3f02-20261217121908.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "indeks-anti-pencucian-uang-ri-lampaui-target-rpjmn",
   "category": "Makroekonomi",
   "title": "Indeks Anti Pencucian Uang RI [Lampaui] Target RPJMN",
@@ -72,6 +88,38 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja"
+ },
+ {
+  "slug": "buyback-folk-18-desember-pembelian-maksimal-200-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "Buyback FOLK 18 Desember: [Pembelian] Maksimal 200 Juta Saham",
+  "deck": "FOLK akan membeli kembali maksimal 200 juta saham (4,89% saham beredar) seharga maksimal Rp113 per saham, periode 18 Desember 2026-17 Maret 2027, didanai Rp20 miliar dari kas internal.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FOLK",
+   "buyback",
+   "pasar modal",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a-20261217110913.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tyre-tanggapi-permintaan-bursa-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "TYRE Tanggapi Permintaan Bursa: [Tak Ada] Info Material",
+  "deck": "TYRE menjawab permintaan penjelasan Bursa soal volatilitas sahamnya: tidak ada informasi material tersembunyi dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TYRE",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TYRE_E023A_2be5cdec-85f1-473c-9850-c3f7e6546228-20261217102730.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
@@ -6480,55 +6528,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482768-ekspor-durian-dan-produk-unggulan-dorong-ekonomi-kawasan-transmigrasi"
- },
- {
-  "slug": "baznas-buka-opsi-bayar-dam-haji-lewat-bsi",
-  "category": "UMKM",
-  "title": "BAZNAS Buka Opsi Bayar [DAM] Haji Lewat BSI",
-  "deck": "BAZNAS RI menyediakan layanan pembayaran DAM haji lewat Bank Syariah Indonesia, dengan tarif Rp3,5 juta untuk penyembelihan di Indonesia atau Rp3,6 juta di Arab Saudi musim haji 1448 H/2027 M.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/baznas-buka-opsi-bayar-dam-haji-lewat-bsi.jpg",
-  "imageV": "mxfy6baa",
-  "tags": [
-   "BAZNAS",
-   "DAM haji",
-   "Bank Syariah Indonesia",
-   "peternak lokal"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482765-baznas-ri-hadirkan-layanan-dam-haji-yang-praktis-dan-berdampak-sosial-luas"
- },
- {
-  "slug": "bri-gelar-wealth-dialogues-bahas-warisan-lintas-generasi",
-  "category": "Perbankan",
-  "title": "BRI Gelar Wealth Dialogues, Bahas [Warisan] Lintas Generasi",
-  "deck": "BRI menggelar forum pengelolaan kekayaan bagi nasabah premium, membahas investasi, perlindungan aset, dan perencanaan warisan lintas generasi.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/bri-gelar-wealth-dialogues-bahas-warisan-lintas-generasi.jpg",
-  "imageV": "mxfy6bpr",
-  "tags": [
-   "BRI",
-   "Wealth Management",
-   "BRI Private",
-   "BRI Prioritas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482764-bri-wealth-dialogues-2026-angkat-perspektif-pengelolaan-kekayaan-lintas-generasi"
- },
- {
-  "slug": "tpma-direktur-lepas-1-04-juta-saham-free-float-ke-27-30",
-  "category": "Aksi Korporasi",
-  "title": "TPMA: Direktur [Lepas] 1,04 Juta Saham, Free Float ke 27,30%",
-  "deck": "Direktur Daniel Wardojo mengurangi kepemilikan sahamnya di TPMA sebesar 1,04 juta lembar, sementara porsi saham publik naik tipis ke 27,30 persen.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TPMA",
-   "Trans Power Marine",
-   "struktur pemegang saham",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TPMA_E009_ff5c9e30-a37e-41d9-87cb-97f9ea7d9160-20261209154416.pdf",
-  "sourceLabel": "IDX"
  }
 ];

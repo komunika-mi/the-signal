@@ -5,6 +5,75 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen",
+  "category": "Industri",
+  "title": "Produksi Mobil Listrik dan Hybrid RI [Naik] 116 Persen",
+  "deck": "Kemenperin catat produksi kendaraan listrik dan hybrid RI naik 116,6 persen jadi 227.606 unit sepanjang Januari-Oktober 2026, seiring pangsa pasarnya melonjak ke 28,9 persen.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen.jpg",
+  "imageV": "mxqwudn4",
+  "tags": [
+   "mobil listrik",
+   "industri otomotif",
+   "Kemenperin",
+   "TKDN"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/kementerian-perindustrian-produksi-mobil-listrik-dan-hybrid-ri-naik-116-persen/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "parlemen-eropa-sahkan-perjanjian-dagang-ri-ue-berlaku-2027",
+  "category": "Global",
+  "title": "Parlemen Eropa [Sahkan] Perjanjian Dagang RI-UE, Berlaku 2027",
+  "deck": "Parlemen Eropa meloloskan IEU-CEPA dan IPA dengan dukungan mayoritas, membuka jalan perjanjian dagang dan investasi RI-UE berlaku mulai 1 Januari 2027.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "IEU-CEPA",
+   "Uni Eropa",
+   "investasi",
+   "perdagangan"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7310/tonggak-sejarah-satu-dekade-diplomasi-ekonomi-parlemen-eropa-resmi-sahkan-ieu-cepa-dan-ipa-berlaku-efektif-mulai-1-januari-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid",
+  "category": "Energi",
+  "title": "Investasi Proyek Gas Masela Rp368 T [Dipercepat] ke FID",
+  "deck": "Menteri ESDM Bahlil Lahadalia menemui manajemen INPEX Masela di Tokyo untuk mendorong percepatan keputusan investasi akhir proyek gas Masela senilai US$20 miliar.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid.jpg",
+  "imageV": "mxqwugpg",
+  "tags": [
+   "Blok Masela",
+   "LNG",
+   "ESDM",
+   "Maluku"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp3681-triliun-siap-buka-12000-lapangan-kerja",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "harga-emas-antam-turun-rp25-000-jadi-rp2-458-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Rp25.000 Jadi Rp2.458.000/Gram",
+  "deck": "Harga emas batangan Antam turun Rp25.000 menjadi Rp2.458.000 per gram pada 17 Desember 2026, sementara harga buyback ikut turun ke Rp2.186.000 per gram.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-rp25-000-jadi-rp2-458-000-gram.jpg",
+  "imageV": "mxqwugvf",
+  "tags": [
+   "emas antam",
+   "harga emas antam",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484152-saatnya-borong-harga-emas-antam-hari-ini-17-desember-2026-anjlok-jadi-rp2458000-per-gram"
+ },
+ {
   "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
   "category": "Aksi Korporasi",
   "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
@@ -1202,7 +1271,7 @@ var ARTICLES = [
   "title": "Indonesia-AS Tandatangani [Amendemen] Perjanjian Dagang",
   "deck": "Di sela KTT G20 Miami, Indonesia dan AS merevisi perjanjian dagang resiprokal untuk merespons ancaman tarif tambahan yang diusulkan USTR akhir November 2026.",
   "date": "16 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "perdagangan",
    "tarif",
@@ -4184,7 +4253,7 @@ var ARTICLES = [
   "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
   "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
   "date": "11 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/pasar-modal.jpg",
   "tags": [
    "G20 Miami",
    "Airlangga Hartarto",
@@ -6182,7 +6251,7 @@ var ARTICLES = [
   "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
   "deck": "Pemerintah mempercepat harmonisasi standar teknis sebelum IEU-CEPA berlaku sementara mulai Januari 2027, ketika tarif ke Uni Eropa untuk sejumlah produk turun hingga nol persen.",
   "date": "9 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6456,72 +6525,6 @@ var ARTICLES = [
    "Volatilitas Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_AGRS_E023A_2d5144e5-8d7e-4fb7-af72-44c80c7639ff-20261209135738.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hong-kong-jadi-investor-asing-terbesar-kedua-ri",
-  "category": "Global",
-  "title": "Hong Kong Jadi Investor Asing [Terbesar Kedua] RI",
-  "deck": "Wamendag Roro bertemu pejabat dagang Hong Kong, yang investasinya ke Indonesia tembus US$12,84 miliar sepanjang Januari-September 2026 dan jadi sumber modal asing terbesar kedua.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/hong-kong-jadi-investor-asing-terbesar-kedua-ri.jpg",
-  "imageV": "mxfrifuk",
-  "tags": [
-   "Hong Kong",
-   "investasi asing",
-   "Kemendag",
-   "perdagangan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-integrasi-rantai-pasok-indonesia-hongkong-bahas-penguatan-perdagangan-dan-investasi",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "rupslb-bike-11-desember-tambah-7-kbli-ubah-jadi-holding",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BIKE 11 Desember: [Tambah] 7 KBLI, Ubah Jadi Holding",
-  "deck": "BIKE ajukan tambahan keterbukaan informasi jelang RUPSLB 11 Desember 2026: rencana tambah 7 KBLI baru ubah bisnis dari dagang sepeda jadi holding investasi.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIKE",
-   "RUPSLB",
-   "KBLI",
-   "perubahan kegiatan usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_49af4f75-b311-47d5-b40a-9ad857d0af26-20261209120415.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pgeo-teken-hoa-lintasarta-kaji-data-center-panas-bumi-5-mw",
-  "category": "Aksi Korporasi",
-  "title": "PGEO Teken HoA Lintasarta: [Kaji] Data Center Panas Bumi 5 MW",
-  "deck": "PGEO dan Lintasarta menandatangani Head of Agreement untuk mengkaji pengembangan pusat data berbasis panas bumi, dimulai dari kebutuhan daya 5 MW.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PGEO",
-   "panas bumi",
-   "data center",
-   "Lintasarta"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PGEO_E019_e5884db4-eeed-4121-983f-381c3de58688-20261209113032.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mknt-konfirmasi-kekeliruan-lk-2023-2026-revisi-terbit-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "MKNT Konfirmasi Kekeliruan LK 2023-2026, [Revisi] Terbit 9 Desember",
-  "deck": "PT Remitra Global International (MKNT) mengonfirmasi ke BEI sejumlah kekeliruan pencatatan di laporan keuangan 2023 hingga 2026, termasuk salah saji laba pelepasan anak usaha.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "Remitra Global International",
-   "Laporan Keuangan",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150-20261209110827.pdf",
   "sourceLabel": "IDX"
  }
 ];

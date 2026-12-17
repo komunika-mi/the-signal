@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "uNEo551xz8k",
+  "title": "Gerai Desa, Geliat Ekonomi Warga",
+  "category": "UMKM",
+  "program": "Kabar Petang",
+  "summary": "Koperasi Desa dan Kelurahan Merah Putih memasuki babak baru, dari sekadar membangun infrastruktur dan kelembagaan menjadi mulai beroperasi melayani transaksi warga di ribuan desa.",
+  "takeaway": "Menarik bagi pembaca ekonomi karena memperlihatkan perkembangan nyata program koperasi desa dari tahap pembangunan menuju operasional yang menyentuh ekonomi warga langsung.",
+  "terbit": "2026-12-17T10:58:32+00:00"
+ },
+ {
   "id": "_BbXqpZQ9FA",
   "title": "Pegawai Bank Sentral Korea Selatan Demo Tolak Pemindahan Kantor",
   "category": "Moneter",

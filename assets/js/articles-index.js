@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t",
+  "category": "Energi",
+  "title": "Bahlil ke Jepang Kebut Investasi [Blok Masela] Rp364 T",
+  "deck": "Bahlil Lahadalia menemui manajemen INPEX di Jepang untuk mengebut investasi Blok Masela Rp364 triliun, langkah yang dinilai pengamat efektif mengurai kebuntuan proyek migas ini.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t.jpg",
+  "imageV": "mxrjwuml",
+  "tags": [
+   "Blok Masela",
+   "Bahlil Lahadalia",
+   "INPEX",
+   "Investasi Migas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484246-menteri-bahlil-kebut-investasi-blok-masela-rp364-triliun"
+ },
+ {
+  "slug": "anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku",
+  "category": "Makroekonomi",
+  "title": "Anggota DPR Dorong [Dana Khusus] Kepulauan untuk Maluku",
+  "deck": "Anggota Banggar DPR Mercy Barends mendesak kebijakan fiskal baru, termasuk Dana Khusus Kepulauan, agar manfaat ekonomi menjangkau pulau-pulau kecil Maluku.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku.jpg",
+  "imageV": "mxrjwvcz",
+  "tags": [
+   "Maluku",
+   "DPR",
+   "kebijakan fiskal",
+   "nelayan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484244-dpr-soroti-ketimpangan-ekonomi-di-wilayah-kepulauan-maluku"
+ },
+ {
+  "slug": "presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo Pastikan Stok Pangan Aman Jelang [Nataru]",
+  "deck": "Pemerintah mempercepat bantuan beras ke 33,2 juta keluarga dan menjaga cadangan Bulog 4,36 juta ton demi stabilitas harga pangan jelang Natal dan Tahun Baru.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru.jpg",
+  "imageV": "mxrjwvry",
+  "tags": [
+   "nataru",
+   "bantuan beras",
+   "stok pangan",
+   "bulog"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484237-presiden-prabowo-pastikan-nataru-tenang-dan-aman"
+ },
+ {
   "slug": "sdra-jual-piutang-pensiun-rp3-9-triliun-ke-bank-jateng",
   "category": "Aksi Korporasi",
   "title": "SDRA [Jual] Piutang Pensiun Rp3,9 Triliun ke Bank Jateng",
@@ -19,6 +70,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SDRA_E025B_d753f284-a179-4e18-89e8-453f869f79df-20261217183542.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pkb-usul-negara-kuasai-70-persen-komoditas-strategis",
+  "category": "Makroekonomi",
+  "title": "PKB Usul Negara Kuasai [70] Persen Komoditas Strategis",
+  "deck": "Fraksi PKB mendorong RUU baru yang mewajibkan negara menguasai 70 persen pengelolaan komoditas strategis, sisanya untuk swasta.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/pkb-usul-negara-kuasai-70-persen-komoditas-strategis.jpg",
+  "imageV": "mxrjwwg7",
+  "tags": [
+   "RUU Komoditas Strategis",
+   "PKB",
+   "DPR",
+   "Danantara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484238-pkb-dorong-ruu-komoditas-strategis-negara-harus-kuasai-70-persen"
+ },
+ {
+  "slug": "investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued",
+  "category": "Makroekonomi",
+  "title": "Investasi US$3,4 Miliar Masuk G20, Rupiah Diklaim [Undervalued]",
+  "deck": "Presiden Prabowo Subianto amankan investasi US$3,4 miliar di sela G20 Miami, sementara pemerintah klaim rupiah di Rp18.400 masih di bawah nilai fundamentalnya.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued.jpg",
+  "imageV": "mxrjwwvw",
+  "tags": [
+   "investasi",
+   "rupiah",
+   "hilirisasi",
+   "G20 Miami"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484234-pemerintah-percepat-hilirisasi-untuk-perkuat-fundamental-rupiah"
  },
  {
   "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
@@ -6446,85 +6531,5 @@ var ARTICLES = [
   "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
   "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html",
   "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
- },
- {
-  "slug": "kppu-ingatkan-koperasi-merah-putih-jangan-gilas-umkm-lokal",
-  "category": "UMKM",
-  "title": "KPPU Ingatkan Koperasi Merah Putih [Jangan] Gilas UMKM Lokal",
-  "deck": "KPPU mengingatkan agar program Koperasi Desa/Kelurahan Merah Putih tidak menutup kesempatan usaha UMKM, koperasi, dan BUMDes yang sudah berjalan lebih dulu.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/gula-merah.jpg",
-  "tags": [
-   "KPPU",
-   "Koperasi Merah Putih",
-   "UMKM",
-   "Agrinas Pangan"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dorong-program-kdkmp-tetap-jaga-persaingan-usaha-yang-sehat",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kppu-rampungkan-pemeriksaan-kasus-akuisisi-mandala-oleh-mufg",
-  "category": "Bisnis",
-  "title": "KPPU Rampungkan Pemeriksaan Kasus [Akuisisi] Mandala oleh MUFG",
-  "deck": "KPPU menutup tahap pemeriksaan lanjutan dugaan keterlambatan pemberitahuan akuisisi saham Mandala Multifinance oleh MUFG Bank, putusan menanti musyawarah majelis komisi.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "KPPU",
-   "MUFG",
-   "Mandala Multifinance",
-   "Akuisisi Saham"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-rampungkan-pemeriksaan-akuisisi-mandala-multifinance-oleh-mufg-putusan-segera-diproses",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "public-expose-gtsi-15-desember-rugi-us-1-22-juta-di-kuartal-iii",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose GTSI: [Rugi] Kuartal III Dipicu BBM, 2027 Naik 20%",
-  "deck": "Manajemen GTSI menjelaskan rugi kuartal III dipicu lonjakan biaya bahan bakar, bukan pelemahan bisnis, dan menargetkan pendapatan 2027 naik minimal 20 persen lewat ekspansi kargo LNG dan FSRU.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTSI",
-   "Public Expose",
-   "Laporan Keuangan Kuartal III",
-   "Capex 2027"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GTSI_E003_5de645e8-ba65-49b9-8657-2a633ce1c227-20261209190136.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pengambilalihan-grpm-oleh-tunas-binatama-batal-per-9-desember",
-  "category": "Aksi Korporasi",
-  "title": "Pengambilalihan GRPM oleh Tunas Binatama [Batal] per 9 Desember",
-  "deck": "Rencana pengambilalihan GRPM oleh PT Tunas Binatama Lestari dibatalkan pada 9 Desember 2026, mengakhiri negosiasi yang berjalan sejak Februari 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GRPM",
-   "pengambilalihan",
-   "Tunas Binatama Lestari",
-   "pembatalan akuisisi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GRPM_E019_12c16a89-b902-4928-a8bf-acb6f7faa96c-20261209183633.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rmko-jelaskan-lonjakan-saham-20-47-tak-ada-fakta-material",
-  "category": "Aksi Korporasi",
-  "title": "RMKO Jelaskan Lonjakan Saham 20,47%: [Tak Ada] Fakta Material",
-  "deck": "Saham RMKO melonjak 20,47% ke Rp206 pada 7 Desember 2026 dengan volume melesat tajam. Perseroan menyatakan tidak ada informasi material yang mendasarinya.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RMKO",
-   "volatilitas saham",
-   "UMA",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_RMKO_E023A_60122237-2695-4846-a6ce-1514ae5d3e50-20261209183203.pdf",
-  "sourceLabel": "IDX"
  }
 ];

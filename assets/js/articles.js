@@ -3,6 +3,87 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t",
+  "category": "Energi",
+  "title": "Bahlil ke Jepang Kebut Investasi [Blok Masela] Rp364 T",
+  "deck": "Bahlil Lahadalia menemui manajemen INPEX di Jepang untuk mengebut investasi Blok Masela Rp364 triliun, langkah yang dinilai pengamat efektif mengurai kebuntuan proyek migas ini.",
+  "image": "assets/img/bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T19:25:10+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484246-menteri-bahlil-kebut-investasi-blok-masela-rp364-triliun",
+  "tags": [
+   "Blok Masela",
+   "Bahlil Lahadalia",
+   "INPEX",
+   "Investasi Migas"
+  ],
+  "body": [
+   "Menko Hilirisasi dan Transisi Energi sekaligus Menteri ESDM, Bahlil Lahadalia, bertolak ke Jepang untuk bertemu langsung dengan manajemen INPEX guna mempercepat realisasi investasi Blok Masela senilai Rp364 triliun. Langkah ini penting karena proyek gas raksasa di Maluku tersebut sempat tertunda bertahun-tahun, dan percepatannya berpotensi membuka babak baru bagi industri hulu migas nasional.",
+   "Direktur Eksekutif Pusat Studi Hukum Energi dan Pertambangan (PUSHEP), Bisman Bhaktiar, menilai pendekatan langsung semacam ini efektif untuk mempercepat pengambilan keputusan investasi dan menyelesaikan hambatan lintas sektor yang selama ini mengganjal proyek. Menurutnya, rampungnya tahap desain teknis awal atau FEED (Front End Engineering and Design) serta dimulainya konstruksi awal fasilitas darat menunjukkan pemerintah mulai mampu mengurai kebuntuan yang lama membelit Blok Masela.",
+   "Secara ekonomi, Bisman menyebut proyek ini berpotensi menyerap hingga 12.000 tenaga kerja pada puncak masa konstruksi. Pasokan gas dari Blok Masela juga dinilai penting untuk menopang kebutuhan industri dan pembangkit listrik sekaligus mengurangi ketergantungan pada impor energi, di tengah tren penurunan produksi migas nasional akibat semakin tuanya lapangan-lapangan yang ada.",
+   "Ekonom dari Indonesia Strategic and Economic Action Institution (ISEAI), Ronny P. Sasmita, menambahkan bahwa percepatan Blok Masela berpeluang mengubah struktur pertumbuhan ekonomi Indonesia yang selama ini terpusat di kawasan barat, terutama Jawa dan sebagian Sumatra. Ia memperkirakan dampaknya bisa meluas ke sektor industri pengolahan, perdagangan, jasa, transportasi, dan perikanan di Maluku serta kawasan Indonesia Timur secara lebih luas."
+  ],
+  "fotoAdegan": "Onshore gas facility construction site under tropical sky, heavy equipment and workers in safety gear near coastal terrain",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23d1e963ac1-upaya-menko-hilirisasi-dan-transisi-energimenteri-esdm-bahlil-lahadalia-dalam-menggenjot-realisasi-investasi-blok-masela-sebesar-rp364-triliun-diapresiasi-sebagai-langkah-strategis_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah tahap proyek, tahap desain teknis (FEED) sudah rampung dan konstruksi awal fasilitas darat sudah dimulai, setelah proyek ini bertahun-tahun mangkrak. Pertemuan langsung Bahlil Lahadalia dengan manajemen INPEX di Jepang disebut sebagai pendorong di balik kemajuan ini, meski keputusan investasi final dari INPEX sendiri belum disebutkan dalam laporan ini. Pihak yang paling jelas terdampak adalah calon pekerja konstruksi, karena proyek ini diperkirakan menyerap hingga 12.000 orang saat puncak pembangunan, serta wilayah Maluku dan Indonesia Timur yang selama ini jarang kebagian proyek investasi sebesar ini. Arahnya tampak bergerak dari fase perencanaan panjang menuju eksekusi fisik, dan yang akan memastikan apakah momentum ini berlanjut adalah pengumuman keputusan investasi final oleh INPEX serta jadwal resmi konstruksi penuh fasilitas darat berikutnya.",
+  "imageV": "mxrjwuml"
+ },
+ {
+  "slug": "anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku",
+  "category": "Makroekonomi",
+  "title": "Anggota DPR Dorong [Dana Khusus] Kepulauan untuk Maluku",
+  "deck": "Anggota Banggar DPR Mercy Barends mendesak kebijakan fiskal baru, termasuk Dana Khusus Kepulauan, agar manfaat ekonomi menjangkau pulau-pulau kecil Maluku.",
+  "image": "assets/img/anggota-dpr-dorong-dana-khusus-kepulauan-untuk-maluku.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T19:09:59+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484244-dpr-soroti-ketimpangan-ekonomi-di-wilayah-kepulauan-maluku",
+  "tags": [
+   "Maluku",
+   "DPR",
+   "kebijakan fiskal",
+   "nelayan"
+  ],
+  "body": [
+   "Anggota Badan Anggaran DPR RI, Mercy Chriesty Barends, meminta pemerintah pusat mengubah kebijakan fiskal agar lebih memihak wilayah kepulauan seperti Maluku. Desakan itu ia sampaikan saat kunjungan kerja Banggar DPR RI bersama Pemerintah Provinsi Maluku di Ambon, Rabu (16/12/2026). Menurutnya, pertumbuhan ekonomi Maluku yang tercatat 4,8 persen secara makro belum dirasakan warga di pulau-pulau kecil, karena perputaran uang di sana nyaris tidak ada.",
+   "Mercy menyoroti sektor kelautan dan perikanan yang menyumbang 37 persen pendapatan negara, namun belum banyak mengangkat kesejahteraan nelayan di Maluku. Ia menilai pembangunan perikanan selama ini terlalu fokus mengejar hasil tangkapan, tanpa membangun rantai usaha lanjutan yang memberi nilai tambah bagi nelayan dan warga kepulauan.",
+   "Sebagai Ketua Panitia Khusus Rancangan Undang-Undang Daerah Kepulauan, Mercy mendorong adanya Dana Khusus Kepulauan serta sinkronisasi anggaran lintas kementerian untuk menekan biaya pembangunan di daerah terisolasi dan mengurangi kemiskinan. Ia berharap anggaran berbasis kepulauan diarahkan untuk membangun pusat ekonomi baru di pulau-pulau kecil, memperluas konektivitas antarpulau, dan membuka lapangan kerja baru.",
+   "Ia berharap masukan dari kunjungan kerja ini menjadi bahan pertimbangan dalam perumusan anggaran nasional berikutnya. Menurut Mercy, tujuan akhir pembangunan Maluku bukan sekadar mengejar angka pertumbuhan ekonomi, melainkan memastikan pemerataan dan keadilan ekonomi bagi seluruh masyarakat kepulauan."
+  ],
+  "fotoAdegan": "Wooden fishing boats docked at a quiet small-island pier in eastern Indonesia, fishermen unloading baskets of fish at dawn",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23d05abc530-anggota-badan-anggaran-banggar-dpr-ri-mercy-chriesty-barends_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan Mercy Barends ini masih berupa desakan dalam kunjungan kerja, belum ada perubahan aturan yang sudah diputuskan. Pihak yang paling kena dampak langsung adalah warga di pulau-pulau kecil Maluku, terutama nelayan, karena hasil laut yang besar belum banyak berputar jadi uang di kampung mereka sendiri. Usulan konkretnya bernama Dana Khusus Kepulauan, semacam anggaran tersendiri dari pemerintah pusat yang dihitung dengan memperhitungkan mahalnya membangun di wilayah yang dipisahkan laut, bukan disamakan dengan daerah daratan. Karena Mercy juga memimpin pembahasan Rancangan Undang-Undang Daerah Kepulauan, arah yang paling bisa dipantau adalah apakah usulan ini benar masuk ke draf RUU tersebut atau ke rancangan anggaran negara tahun depan. Sampai salah satu dari itu terjadi, pernyataan ini baru sikap satu anggota dewan, belum jaminan perubahan kebijakan.",
+  "imageV": "mxrjwvcz"
+ },
+ {
+  "slug": "presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru",
+  "category": "Makroekonomi",
+  "title": "Presiden Prabowo Pastikan Stok Pangan Aman Jelang [Nataru]",
+  "deck": "Pemerintah mempercepat bantuan beras ke 33,2 juta keluarga dan menjaga cadangan Bulog 4,36 juta ton demi stabilitas harga pangan jelang Natal dan Tahun Baru.",
+  "image": "assets/img/presiden-prabowo-pastikan-stok-pangan-aman-jelang-nataru.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T18:47:39+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484237-presiden-prabowo-pastikan-nataru-tenang-dan-aman",
+  "tags": [
+   "nataru",
+   "bantuan beras",
+   "stok pangan",
+   "bulog"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto menginstruksikan jajarannya menyiapkan langkah konkret menjelang libur Natal dan Tahun Baru, dengan fokus menjaga pasokan dan harga kebutuhan pokok tetap stabil serta mengantisipasi lonjakan mobilitas masyarakat selama masa liburan. Ini penting bagi pembaca karena harga pangan dan kelancaran perjalanan selama Nataru langsung memengaruhi biaya hidup dan rencana mudik atau liburan jutaan keluarga.",
+   "Dalam rapat terbatas pada 8 Desember lalu, Presiden Prabowo meminta pemerintah mempercepat penyaluran bantuan beras 10 kilogram per bulan kepada 33,2 juta keluarga penerima manfaat. Langkah ini diambil untuk mengantisipasi risiko pasokan beras yang bisa tertekan akibat musim hujan, mengingat musim panen baru diperkirakan tiba pada Februari atau Maret 2027.",
+   "Sebagai penopang, data per 9 Desember 2026 mencatat gudang Bulog menyimpan 4,36 juta ton beras, gabungan antara Cadangan Beras Pemerintah dan beras komersial. Plt. Deputi IV Bidang Pembinaan Komunikasi Pemerintah Bakom RI, Hariqo Wibawa Satria, menyebut persiapan ini dilakukan jauh sebelum hari libur tiba agar masyarakat bisa merayakan Nataru dengan tenang.",
+   "Hariqo juga menegaskan bahwa arahan Presiden Prabowo soal ketersediaan dan harga pangan tidak berhenti di Nataru saja, melainkan diperpanjang hingga memasuki Ramadan dan Idulfitri tahun depan."
+  ],
+  "fotoAdegan": "Warehouse workers stacking plain rice sacks on wooden pallets inside a large government storage facility, forklift nearby",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23c654d2d94-ilustrasi-stok-pangan-hingga-diskon-transportasi_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah percepatan penyaluran bantuan beras 10 kilogram per bulan ke 33,2 juta keluarga, didukung cadangan Bulog sebesar 4,36 juta ton per 9 Desember 2026. Yang kena dampak langsung adalah keluarga penerima manfaat yang bergantung pada bantuan ini, sementara konsumen beras secara umum juga diuntungkan kalau pasokan terjaga sehingga harga tidak melonjak saat musim hujan. Arahnya terlihat jelas, pemerintah memperlakukan Nataru bukan sebagai titik akhir kewaspadaan, tapi awal dari jendela pengamanan pangan yang direntangkan sampai Ramadan dan Idulfitri tahun depan, mengingat panen baru datang Februari atau Maret 2027. Yang akan menguji pembacaan ini adalah apakah penyaluran bantuan beras benar-benar sampai ke 33,2 juta keluarga sesuai jadwal dan apakah harga beras di pasar tetap stabil selama musim hujan berlangsung, dua hal yang baru bisa dicek dari data bulan-bulan mendatang.",
+  "imageV": "mxrjwvry"
+ },
+ {
   "slug": "sdra-jual-piutang-pensiun-rp3-9-triliun-ke-bank-jateng",
   "category": "Aksi Korporasi",
   "title": "SDRA [Jual] Piutang Pensiun Rp3,9 Triliun ke Bank Jateng",
@@ -29,6 +110,60 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "pkb-usul-negara-kuasai-70-persen-komoditas-strategis",
+  "category": "Makroekonomi",
+  "title": "PKB Usul Negara Kuasai [70] Persen Komoditas Strategis",
+  "deck": "Fraksi PKB mendorong RUU baru yang mewajibkan negara menguasai 70 persen pengelolaan komoditas strategis, sisanya untuk swasta.",
+  "image": "assets/img/pkb-usul-negara-kuasai-70-persen-komoditas-strategis.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T18:33:21+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484238-pkb-dorong-ruu-komoditas-strategis-negara-harus-kuasai-70-persen",
+  "tags": [
+   "RUU Komoditas Strategis",
+   "PKB",
+   "DPR",
+   "Danantara"
+  ],
+  "body": [
+   "Fraksi PKB di DPR RI mengajukan usulan rancangan undang-undang baru yang mengatur komoditas strategis nasional. Ketua Fraksi PKB, Syaiful Huda, mengusulkan agar pengelolaan sumber daya alam dibagi dengan porsi 70 persen untuk negara dan 30 persen untuk swasta. Usulan ini ditujukan agar kekayaan alam Indonesia tidak hanya menguntungkan korporasi atau mengejar target ekspor, tetapi benar-benar dinikmati masyarakat luas.",
+   "Huda menyampaikan usulan itu dalam diskusi di ruang rapat Fraksi PKB DPR RI pada Rabu, 16 Desember 2026. Ia menyebut usulan ini sebagai pelaksanaan Pasal 33 UUD 1945, yang mengatur bahwa kekayaan alam harus dikuasai negara demi kemakmuran rakyat. Menurutnya, kendali negara atas regulasi, kepemilikan, dan distribusi manfaat dari komoditas strategis perlu diatur secara konkret dalam undang-undang, bukan sekadar prinsip.",
+   "Ia menyoroti kesenjangan antara nilai ekspor komoditas unggulan, seperti batu bara, kelapa sawit mentah, dan produk besi baja, yang mencapai sekitar US$77 miliar pada 2025, dengan manfaat ekonomi yang benar-benar sampai ke masyarakat. Huda khawatir eksploitasi besar-besaran justru hanya menyisakan kerusakan lingkungan bagi daerah penghasil tanpa timbal balik ekonomi yang sepadan.",
+   "Soal tata kelola, Huda menyinggung peran PT Danantara Sumberdaya Indonesia yang direncanakan mengelola ekspor komoditas mulai 2027. Ia berharap RUU ini nantinya merumuskan cara mewujudkan porsi 70 persen negara, baik lewat kepemilikan saham maupun mekanisme pendapatan lain, sekaligus memberi perlindungan lebih bagi daerah penghasil agar tidak hanya menanggung beban kerusakan alam."
+  ],
+  "fotoAdegan": "Coal loaded onto a barge at a river port with conveyor belts, overcast tropical sky, workers in safety vests nearby",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23c7c752a00-fraksi-pkb-dpr-ri-tengah-mendorong-penguatan-kendali-negara-terhadap-sumber-daya-alam-nasional-melalui-inisiatif-ruu-komoditas-strategis_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru usulan, bukan aturan yang sudah berlaku: PKB mengajukan draf RUU yang kalau disahkan akan mewajibkan negara memegang porsi pengelolaan 70 persen untuk komoditas seperti batu bara, sawit mentah, dan besi baja, sementara swasta kebagian 30 persen. Yang akan kena dampak langsung adalah perusahaan swasta yang selama ini mengelola komoditas ekspor tersebut, daerah penghasil yang selama ini menanggung kerusakan lingkungan, dan PT Danantara Sumberdaya Indonesia yang rencananya mengambil alih pengelolaan ekspor komoditas mulai 2027. Arah kebijakan ini belum bisa dipastikan sebab Huda sendiri mengakui cara mewujudkan porsi 70 persen itu, apakah lewat kepemilikan saham negara di perusahaan tambang dan perkebunan atau lewat pungutan pendapatan, belum dirumuskan. Yang perlu dipantau adalah apakah RUU ini benar masuk daftar pembahasan resmi DPR berikutnya dan bagaimana sikap fraksi lain serta pemerintah, sebab usulan dari satu fraksi belum tentu berubah menjadi undang-undang.",
+  "imageV": "mxrjwwg7"
+ },
+ {
+  "slug": "investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued",
+  "category": "Makroekonomi",
+  "title": "Investasi US$3,4 Miliar Masuk G20, Rupiah Diklaim [Undervalued]",
+  "deck": "Presiden Prabowo Subianto amankan investasi US$3,4 miliar di sela G20 Miami, sementara pemerintah klaim rupiah di Rp18.400 masih di bawah nilai fundamentalnya.",
+  "image": "assets/img/investasi-us-3-4-miliar-masuk-g20-rupiah-diklaim-undervalued.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T18:21:38+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484234-pemerintah-percepat-hilirisasi-untuk-perkuat-fundamental-rupiah",
+  "tags": [
+   "investasi",
+   "rupiah",
+   "hilirisasi",
+   "G20 Miami"
+  ],
+  "body": [
+   "Pemerintah mengklaim kepercayaan investor global terhadap ekonomi Indonesia sedang menguat, ditandai dengan tujuh kesepakatan investasi senilai US$3,4 miliar, atau sekitar Rp62,56 triliun, yang diamankan Presiden Prabowo Subianto di sela pertemuan G20 di Miami, Amerika Serikat. Klaim ini penting karena muncul di tengah tekanan terhadap nilai tukar rupiah dan ketidakpastian ekonomi global yang belakangan membuat banyak pihak was-was.",
+   "Tekanan terhadap rupiah, menurut Plt. Deputi Bidang Sistem dan Strategi Komunikasi Badan Komunikasi Pemerintah (Bakom) Fithra Faisal Hastiadi, tidak lepas dari kebijakan moneter Amerika Serikat. Pada 9 Desember 2026, bank sentral AS menaikkan suku bunga acuannya 0,25 persen menjadi 4,00-4,25 persen, langkah yang membuat aset berdenominasi dolar lebih menarik dan berpotensi menyedot dana investor keluar dari negara berkembang, termasuk Indonesia.",
+   "Meski rupiah saat ini berada di kisaran Rp18.400 per dolar AS, Fithra menilai angka itu masih lebih rendah dari yang semestinya dibanding kekuatan ekonomi Indonesia. Berdasarkan hitungan nilai tukar riil, semacam ukuran resmi yang membandingkan rupiah dengan mata uang negara mitra dagang setelah memperhitungkan inflasi, nilai yang lebih pas menurut pemerintah ada di kisaran Rp17.500 hingga Rp17.900 per dolar AS. Atas dasar itu, Fithra menyebut peluang rupiah menguat pada 2027 masih terbuka, dan pemerintah bersama Bank Indonesia disebut terus berkoordinasi menjaga stabilitas nilai tukar.",
+   "Selain menjaga rupiah lewat kebijakan jangka pendek, pemerintah menyatakan akan mempercepat hilirisasi dan industrialisasi agar Indonesia mampu memproduksi barang bernilai tambah tinggi, mendongkrak ekspor, dan menekan impor. Masuknya komitmen investasi dari Miami diharapkan turut membuka lapangan kerja baru dan mempercepat transformasi struktur ekonomi nasional ke arah yang disebut pemerintah lebih tahan terhadap guncangan global."
+  ],
+  "fotoAdegan": "Workers monitoring molten metal flow at a nickel smelting plant, protective gear, industrial facility interior, Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23c4fb52019-ilustrasi-kepercayaan-investor-global-naik-pemerintah-percepat-hilirisasi-untuk-perkuat-fundamental-rupiah_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret ada dua, dan arahnya berlawanan. Di satu sisi pemerintah mencatat tujuh kesepakatan investasi senilai US$3,4 miliar, sekitar Rp62,56 triliun, dari pertemuan di Miami, dan mengklaim rupiah di Rp18.400 per dolar AS sebenarnya terlalu murah dibanding kemampuan ekonomi Indonesia, idealnya di kisaran Rp17.500-17.900. Di sisi lain, bank sentral Amerika Serikat baru menaikkan suku bunganya 0,25 persen menjadi 4,00-4,25 persen pada 9 Desember, langkah yang biasanya menarik dana investor ke aset dolar dan justru menekan mata uang negara berkembang. Pelaku usaha di sektor hilirisasi dan pekerja yang direkrut proyek baru akan paling merasakan dampak kalau investasi ini benar terealisasi, sementara konsumen dan importir terdampak lewat pergerakan rupiah terhadap harga barang impor. Dengan bukti yang saling tarik ini, dua skenario sama-sama terbuka, rupiah perlahan menguat ke kisaran yang diklaim pemerintah sepanjang 2027, atau tetap tertekan selama arus modal global masih memburu dolar, dan itu akan terlihat dari apakah ketujuh kesepakatan investasi tadi benar cair jadi proyek nyata serta pergerakan rupiah dalam beberapa bulan ke depan setelah kenaikan bunga The Fed itu bekerja penuh.",
+  "imageV": "mxrjwwvw"
  },
  {
   "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
@@ -800,7 +935,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah status hukum IEU-CEPA dan IPA, dari perjanjian yang sudah diteken menjadi perjanjian yang disetujui parlemen dengan selisih suara besar, 471 banding 91 untuk perjanjian dagang dan 528 banding 75 untuk perlindungan investasi, dan dijadwalkan mulai berlaku 1 Januari 2027. Pihak yang langsung terdampak adalah eksportir Indonesia di sektor manufaktur, pertanian dan perikanan bernilai tambah, industri hijau, serta ekonomi digital yang mendapat akses pasar Uni Eropa lebih luas, dan investor Eropa yang mengincar sektor hilirisasi, energi bersih, serta teknologi di Indonesia. Namun perlu dicermati bahwa yang mulai berlaku Januari nanti berstatus penerapan sementara, bukan ratifikasi final, sehingga kemungkinan masih ada proses ratifikasi penuh di tingkat domestik masing-masing pihak yang berjalan di belakang layar. Yang akan memastikan arah ini benar-benar berjalan mulus adalah apakah notifikasi resmi dari Dewan Eropa diterima pemerintah Indonesia sesuai tenggat 17 Desember 2026, serta rincian teknis tarif dan sektor yang dibuka begitu perjanjian efektif awal tahun depan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid",

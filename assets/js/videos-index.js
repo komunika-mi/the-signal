@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "uNEo551xz8k",
+  "title": "Gerai Desa, Geliat Ekonomi Warga",
+  "category": "UMKM",
+  "program": "Kabar Petang",
+  "summary": "Koperasi Desa dan Kelurahan Merah Putih memasuki babak baru, dari sekadar membangun infrastruktur dan kelembagaan menjadi mulai beroperasi melayani transaksi warga di ribuan desa.",
+  "takeaway": "Menarik bagi pembaca ekonomi karena memperlihatkan perkembangan nyata program koperasi desa dari tahap pembangunan menuju operasional yang menyentuh ekonomi warga langsung."
+ },
+ {
   "id": "_BbXqpZQ9FA",
   "title": "Pegawai Bank Sentral Korea Selatan Demo Tolak Pemindahan Kantor",
   "category": "Moneter",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Koperasi Desa Merah Putih telah menyerap 39.000 tenaga kerja dengan total omzet lebih dari Rp403 miliar hingga awal Desember 2026, menjadi salah satu penggerak ekonomi di tingkat desa.",
   "takeaway": "Data penyerapan tenaga kerja dan omzet ini penting untuk melihat efektivitas program koperasi desa dalam menggerakkan ekonomi lokal."
- },
- {
-  "id": "_pGm3hyg5lA",
-  "title": "Kadin Buka Layanan Pengajuan Paspor Pekerja Migran",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Utama",
-  "summary": "Kadin Indonesia menggandeng Kementerian Imigrasi mempercepat pengurusan paspor bagi calon pekerja migran ke Turki, dari 500 calon yang lulus wawancara, hampir 300 orang belum mengurus dokumen tersebut.",
-  "takeaway": "Kemudahan administrasi ini berpengaruh pada kelancaran pengiriman tenaga kerja migran, salah satu sumber devisa dan penyerapan tenaga kerja Indonesia."
  }
 ];

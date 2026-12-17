@@ -113,6 +113,60 @@ var ARTICLES = [
   "imageV": "mxqwugvf"
  },
  {
+  "slug": "dnet-teken-kredit-rp1-triliun-ke-bank-danamon-bunga-7-15",
+  "category": "Aksi Korporasi",
+  "title": "DNET Teken [Kredit] Rp1 Triliun ke Bank Danamon, Bunga 7,15%",
+  "deck": "Indoritel Makmur (DNET) menandatangani perjanjian kredit berjangka Rp1 triliun dengan Bank Danamon, tanpa agunan, tenor 12 bulan untuk kebutuhan korporasi umum.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T08:39:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DNET_E019_e6e10ea7-461a-44ae-b60c-2393fa24627c-20261217083939.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DNET",
+  "tags": [
+   "DNET",
+   "Indoritel Makmur",
+   "Bank Danamon",
+   "Perjanjian Kredit"
+  ],
+  "body": [
+   "PT Indoritel Makmur Internasional Tbk (DNET) menandatangani Perjanjian Kredit No. 43 pada 16 Desember 2026 di hadapan notaris Kumala Tjahjani Widodo di Jakarta Pusat, dengan PT Bank Danamon Indonesia Tbk sebagai kreditur. Fasilitas yang diberikan berupa kredit berjangka senilai Rp1 triliun, dengan jangka waktu 12 bulan sejak tanggal penandatanganan. Perseroan menyatakan dana ini akan dipakai untuk membiayai kebutuhan korporasi umum, tanpa merinci alokasi lebih lanjut.",
+   "Suku bunga indikatif saat ini ditetapkan 7,15 persen, dan bisa direview oleh Bank Danamon sewaktu-waktu mengikuti kondisi pasar, dengan pemberitahuan disampaikan ke perseroan lewat surat atau media lain. Fasilitas ini diberikan atas dasar clean basis, artinya DNET tidak perlu menyerahkan agunan atau jaminan aset apa pun untuk mendapatkan pinjaman tersebut. Dalam keterbukaan ke OJK dan BEI, manajemen menyebut kewajiban utama yang timbul dari perjanjian ini hanyalah membayar bunga dan pokok pinjaman sesuai jadwal, tanpa dampak material lain terhadap kondisi keuangan atau kelangsungan usaha."
+  ],
+  "fotoAdegan": "Exterior facade of a modern bank office tower in Jakarta's central business district under afternoon light",
+  "takeaway": "Laporan ini netral bagi DNET, karena pinjaman baru senilai Rp1 triliun ini lazim untuk kebutuhan modal kerja, bukan tanda darurat kas, dan perseroan tidak mengungkap rencana penggunaan dana yang spesifik sehingga belum ada dasar untuk menyebutnya sinyal positif atau negatif. Pos yang langsung tersentuh adalah beban bunga, yakni biaya yang harus dibayar perseroan atas pinjaman ini secara berkala, yang akan menambah pengeluaran rutin perseroan selama fasilitas berjalan, serta arus kas karena perseroan kini punya kewajiban cicilan pokok dan bunga baru. Perlu dicatat juga bahwa fasilitas ini diberikan tanpa agunan, yang biasanya berarti bank menilai perseroan cukup layak secara kredit tanpa perlu jaminan aset. Yang perlu dipantau selanjutnya adalah bagaimana DNET memakai dana Rp1 triliun ini dalam laporan keuangan mendatang, karena perseroan hanya menyebut tujuannya untuk 'kebutuhan korporasi umum' tanpa rincian proyek atau alokasi dana yang jelas.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perseroan telah menandatangani Perjanjian Kredit"
+ },
+ {
+  "slug": "boss-kuartal-iii-2026-defisit-modal-melebar-rp269-miliar",
+  "category": "Aksi Korporasi",
+  "title": "BOSS Kuartal III 2026: [Defisit Modal] Melebar Rp269 Miliar",
+  "deck": "Laporan keuangan interim Kuartal III 2026 menunjukkan defisiensi modal BOSS melebar menjadi Rp269,07 miliar dari Rp260,16 miliar akhir 2025, sementara penjualan tetap nihil.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T06:23:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-76174028-8646-41e8-b0f0-60d8cae04fed-1/FinancialStatement-2026-III-BOSS.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOSS",
+  "tags": [
+   "BOSS",
+   "laporan keuangan interim",
+   "defisiensi modal",
+   "batu bara"
+  ],
+  "body": [
+   "PT Borneo Olah Sarana Sukses Tbk (BOSS) menyampaikan laporan keuangan interim yang tidak diaudit untuk periode sembilan bulan yang berakhir 30 September 2026, ditandatangani Direktur Utama Freddy Tedjasasmita dan Direktur Widodo Nurly Sumady pada 15 Desember 2026. Total aset perusahaan turun menjadi Rp552,05 miliar dari Rp559,16 miliar pada akhir 2025, sementara total liabilitas justru naik tipis menjadi Rp821,12 miliar dari Rp819,32 miliar. Akibatnya, defisiensi modal atau ekuitas negatif BOSS melebar menjadi Rp269,07 miliar dari Rp260,16 miliar pada akhir tahun lalu, yang berarti total utang perusahaan sudah melampaui total asetnya sebesar itu.",
+   "Dalam laporan laba rugi, BOSS kembali mencatat penjualan bersih nihil untuk periode sembilan bulan 2026, sama seperti periode yang sama tahun 2025. Tanpa pendapatan usaha, perusahaan membukukan rugi bersih Rp8,92 miliar, sedikit mengecil dibanding rugi Rp9,01 miliar pada sembilan bulan 2025. Beban terbesar adalah beban umum dan administrasi sebesar Rp8,98 miliar. Di sisi kas, BOSS mengantongi kas dan setara kas Rp791,74 juta pada akhir September 2026, naik dari Rp720,93 juta pada akhir 2025, dengan arus kas masuk antara lain berasal dari penerimaan utang pihak ketiga senilai Rp10,99 miliar.",
+   "Dari sisi liabilitas, kewajiban terbesar BOSS berupa utang lain-lain kepada pihak ketiga Rp242,26 miliar, utang kontraktor jangka pendek dan jangka panjang masing-masing Rp102,29 miliar dan Rp109,84 miliar, utang bank jangka panjang Rp148,73 miliar, serta utang usaha pihak ketiga Rp97,97 miliar. Dari lima anak usaha, dua perusahaan tambang di Kalimantan Timur, yaitu PT Bangun Olah Sarana Sukses (komersial sejak 2008) dan PT Pratama Bersama (komersial sejak 2022), berstatus aktif namun tercatat memiliki aset Rp0 di neraca konsolidasi, sementara PT Pratama Buana Sentosa berstatus tidak aktif. Jumlah saham BOSS tetap 1.400.000.000 lembar dengan nilai nominal Rp100 per saham tanpa perubahan modal pada periode ini, dan saham BOSS saat ini diperdagangkan di papan pemantauan khusus (watchlist) Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Idle excavator and rusted mining equipment beside an overgrown open-pit coal mine in East Kalimantan under hazy sky.",
+  "takeaway": "Laporan ini condong negatif bagi BOSS karena defisiensi modal yang terus melebar dan penjualan yang nihil selama dua tahun berturut-turut menunjukkan perusahaan belum punya sumber pendapatan dari kegiatan usahanya. Pos yang tersentuh di sini adalah ekuitas, yaitu selisih antara aset dan utang yang jadi bantalan bagi pemegang saham kalau terjadi hal buruk, dan pada BOSS bantalan itu sudah habis karena utangnya melebihi asetnya sendiri sebesar Rp269,07 miliar. Karena perusahaan terus merugi, praktis tidak ada laba per saham yang bisa dinikmati pemegang saham. Yang perlu dipantau berikutnya adalah apakah anak usaha tambang di Kalimantan Timur yang berstatus aktif, yaitu PT Bangun Olah Sarana Sukses dan PT Pratama Bersama, mulai menyumbang pendapatan pada laporan kuartal mendatang, serta apakah status pemantauan khusus atas saham BOSS di Bursa Efek Indonesia masih akan berlanjut.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+ },
+ {
   "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
   "category": "Aksi Korporasi",
   "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
@@ -23730,8 +23784,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-bpfi-8-januari-2027-jadwal-dps-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BPFI 8 Januari 2027: [Jadwal] DPS 16 Desember",
-  "deck": "BPFI menjadwalkan RUPSLB pada 8 Januari 2027, dengan tanggal pencatatan pemegang saham 16 Desember 2026 dan pemanggilan resmi 17 Desember 2026.",
+  "title": "RUPSLB BPFI 8 Januari 2027: [Agenda] Ubah Susunan Direksi",
+  "deck": "Pemanggilan resmi RUPSLB BPFI terbit 17 Desember 2026, mengungkap agenda yang sebelumnya dirahasiakan: perubahan susunan Direksi, rapat tetap digelar 8 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 Desember 2026",
   "isoDate": "2026-12-02T11:11:06",
@@ -23742,15 +23796,16 @@ var ARTICLES = [
    "BPFI",
    "RUPSLB",
    "Woori Finance Indonesia",
-   "RUPS"
+   "Direksi"
   ],
   "body": [
-   "PT Woori Finance Indonesia Tbk (BPFI) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 8 Januari 2027, pukul 14.00 WIB, di Chase Plaza lantai 16, Jalan Jenderal Sudirman Kavling 21, Jakarta. Perseroan belum mengungkap agenda rapat dalam pengumuman ini, sesuai mekanisme dua tahap yang diatur Peraturan OJK Nomor 15/POJK.04/2020, yakni pengumuman rencana rapat lebih dulu, baru kemudian pemanggilan resmi yang memuat mata acara.",
-   "Pemegang saham yang berhak hadir atau diwakili dalam RUPSLB ini adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan per Rabu, 16 Desember 2026, pukul 16.00 WIB. Pemanggilan resmi yang memuat agenda rapat akan diumumkan melalui situs web Bursa Efek Indonesia, situs Kustodian Sentral Efek Indonesia lewat aplikasi eASY.KSEI, dan situs web Woori Finance Indonesia pada Kamis, 17 Desember 2026. Rapat akan diselenggarakan melalui sarana elektronik Easy KSEI dengan mekanisme e-proxy dan e-voting, yang memungkinkan pemegang saham memberi kuasa dan memberikan suara secara daring tanpa harus hadir fisik di lokasi.",
-   "Perseroan juga membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat usulan tersebut memenuhi ketentuan Pasal 21 ayat 8 Anggaran Dasar Perseroan juncto POJK 15/2020, dan sudah diterima Direksi paling lambat tujuh hari sebelum tanggal pemanggilan resmi dikeluarkan."
+   "PT Woori Finance Indonesia Tbk (BPFI) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 17 Desember 2026, sekaligus mengungkap agenda rapat yang sebelumnya dirahasiakan: perubahan susunan anggota Direksi Perseroan. Dalam penjelasan resmi, Perseroan menyebut agenda ini diajukan untuk menyesuaikan susunan Direksi dengan ketentuan Anggaran Dasar dan peraturan Otoritas Jasa Keuangan, tanpa merinci nama direktur yang akan diganti atau diangkat.",
+   "RUPSLB akan digelar Jumat, 8 Januari 2027 pukul 14.00 WIB di Chase Plaza Lantai 16, Jalan Jenderal Sudirman Kaveling 21, Jakarta Selatan. Yang berhak hadir atau memberi suara dalam rapat ini adalah pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham Perseroan per Rabu, 16 Desember 2026 pukul 16.00 WIB, sehingga pembelian saham setelah tanggal tersebut tidak memberi hak suara dalam RUPSLB ini.",
+   "Rapat akan diselenggarakan melalui aplikasi eASY.KSEI dengan mekanisme e-proxy dan e-voting, yang memungkinkan pemegang saham hadir, memberi kuasa, dan memberikan suara secara daring tanpa harus datang langsung ke lokasi. Pemegang saham yang memilih hadir atau memberi kuasa secara elektronik wajib menyampaikan pilihannya di aplikasi tersebut paling lambat pukul 12.00 WIB pada satu hari kerja sebelum tanggal rapat.",
+   "Bagi pemegang saham yang memberi kuasa tanpa aplikasi eASY.KSEI, formulir surat kuasa bisa diunduh di situs web Perseroan dan dikirim lebih dulu ke Biro Administrasi Efek, PT Adimitra Jasa Korpora, lewat email, dengan surat kuasa asli wajib diserahkan langsung atau melalui pos paling lambat Kamis, 7 Januari 2027 pukul 16.00 WIB."
   ],
   "fotoAdegan": "Exterior of a modern high-rise office tower in Jakarta's central business district under morning light, light traffic below.",
-  "takeaway": "Pengumuman ini netral bagi penilaian fundamental BPFI karena baru memuat jadwal dan mekanisme RUPSLB, bukan agenda atau keputusan yang akan diambil, sehingga belum ada dasar untuk membaca arah positif atau negatif. RUPSLB sendiri lazim dipakai emiten untuk keputusan besar di luar agenda tahunan, misalnya perubahan modal atau susunan pengurus, yang bila terjadi bisa menyentuh pos seperti ekuitas atau jumlah saham beredar perseroan. Investor perlu mencermati bahwa hak hadir dan hak suara dalam rapat ini hanya berlaku bagi pemegang saham yang tercatat per 16 Desember 2026, sehingga kepemilikan yang dibeli setelah tanggal itu tidak ikut menentukan keputusan rapat. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 17 Desember 2026, karena dokumen itu baru akan mengungkap agenda sesungguhnya sebelum RUPSLB berlangsung pada 8 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi penilaian BPFI, karena agendanya baru soal perubahan susunan Direksi, belum menyebut siapa yang diganti atau diangkat, sehingga arahnya belum bisa dibaca sebagai sinyal positif maupun negatif. Pergantian direksi bisa memengaruhi arah strategi dan operasional perusahaan ke depan, meski secara langsung tidak mengubah pos keuangan seperti ekuitas, arus kas, atau laba per saham. Dokumen ini juga menegaskan bahwa hanya pemegang saham yang tercatat per 16 Desember 2026 yang berhak memberi suara, sehingga pembelian saham setelah tanggal itu tidak berpengaruh pada hasil rapat. Yang perlu dipantau berikutnya adalah keputusan RUPSLB pada 8 Januari 2027 yang akan menentukan nama direksi baru, serta batas akhir pengiriman surat kuasa asli ke Biro Administrasi Efek pada 7 Januari 2027 pukul 16.00 WIB bagi pemegang saham yang diwakili kuasa.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23760,14 +23815,23 @@ var ARTICLES = [
     "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
    },
    {
-    "tanggal": "2026-12-17",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+    "tanggal": "2027-01-07",
+    "acara": "Batas pengiriman surat kuasa asli ke BAE"
    },
    {
     "tanggal": "2027-01-08",
     "acara": "RUPSLB BPFI digelar di Chase Plaza, Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T08:48:52",
+    "ringkas": "Pemanggilan resmi RUPSLB BPFI terbit, agendanya perubahan susunan Direksi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BPFI_E002_3573b898-568f-44f7-b083-5364be0206c1-20261217084854.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-17T08:48:52"
  },
  {
   "slug": "waran-terstruktur-dr-seri-38-berakhir-21-des-delisting-22-des",

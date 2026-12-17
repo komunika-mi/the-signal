@@ -74,6 +74,38 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484152-saatnya-borong-harga-emas-antam-hari-ini-17-desember-2026-anjlok-jadi-rp2458000-per-gram"
  },
  {
+  "slug": "dnet-teken-kredit-rp1-triliun-ke-bank-danamon-bunga-7-15",
+  "category": "Aksi Korporasi",
+  "title": "DNET Teken [Kredit] Rp1 Triliun ke Bank Danamon, Bunga 7,15%",
+  "deck": "Indoritel Makmur (DNET) menandatangani perjanjian kredit berjangka Rp1 triliun dengan Bank Danamon, tanpa agunan, tenor 12 bulan untuk kebutuhan korporasi umum.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DNET",
+   "Indoritel Makmur",
+   "Bank Danamon",
+   "Perjanjian Kredit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DNET_E019_e6e10ea7-461a-44ae-b60c-2393fa24627c-20261217083939.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "boss-kuartal-iii-2026-defisit-modal-melebar-rp269-miliar",
+  "category": "Aksi Korporasi",
+  "title": "BOSS Kuartal III 2026: [Defisit Modal] Melebar Rp269 Miliar",
+  "deck": "Laporan keuangan interim Kuartal III 2026 menunjukkan defisiensi modal BOSS melebar menjadi Rp269,07 miliar dari Rp260,16 miliar akhir 2025, sementara penjualan tetap nihil.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOSS",
+   "laporan keuangan interim",
+   "defisiensi modal",
+   "batu bara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-76174028-8646-41e8-b0f0-60d8cae04fed-1/FinancialStatement-2026-III-BOSS.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "arci-catatkan-obligasi-sukuk-rp668-5-miliar-di-bei-17-desember",
   "category": "Aksi Korporasi",
   "title": "ARCI [Catatkan] Obligasi-Sukuk Rp668,5 Miliar di BEI 17 Desember",
@@ -6494,37 +6526,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482745-memaknai-pelemahan-rupiah"
- },
- {
-  "slug": "public-expose-atic-laba-bersih-9m2026-turun-12-5-jadi-rp221-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ATIC: [Capex] Rp500 Miliar Disiapkan untuk Akuisisi 2027",
-  "deck": "Hasil Public Expose ATIC 14 Desember ungkap rencana belanja modal Rp500 miliar untuk ekspansi dan akuisisi sampai 2027, serta rights issue dan pelunasan obligasi konversi yang rampung sepanjang 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATIC",
-   "Public Expose",
-   "Capex",
-   "Rights Issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ATIC_E003_4eab4f0c-4e8b-4ff5-a970-09e3653995e4-20261209135917.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "agrs-jelaskan-lonjakan-transaksi-7-desember-tidak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "AGRS Jelaskan Lonjakan Transaksi 7 Desember: [Tidak Ada] Info Material",
-  "deck": "Bursa Efek Indonesia meminta penjelasan AGRS atas lonjakan volume transaksi 11 kali lipat pada 7 Desember, namun harga saham hanya naik Rp1 menjadi Rp56.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AGRS",
-   "Bank IBK Indonesia",
-   "Bursa Efek Indonesia",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_AGRS_E023A_2d5144e5-8d7e-4fb7-af72-44c80c7639ff-20261209135738.pdf",
-  "sourceLabel": "IDX"
  }
 ];

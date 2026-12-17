@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-acst-piutang-rp1-22-triliun-dialihkan-ke-untr",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi ACST: Piutang Rp1,22 Triliun [Dialihkan] ke UNTR",
+  "deck": "ACST mengalihkan piutang proyek senilai Rp1,24 triliun ke induk usaha UNTR seharga Rp1,22 triliun untuk mempercepat kas masuk dan memperbaiki ekuitas negatif.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ACST",
+   "UNTR",
+   "transaksi afiliasi",
+   "piutang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ACST_E019_ec271c01-68f3-422e-8d99-8d44b93eb323-20261218004609.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-rp1-22-triliun-novasi-piutang-acset",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp1,22 Triliun: [Novasi] Piutang ACSET",
+  "deck": "UNTR mengambil alih piutang ACSET senilai Rp1,22 triliun lewat perjanjian novasi pada 16 Desember 2026, untuk mempercepat likuiditas anak usahanya itu.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "ACSET",
+   "transaksi afiliasi",
+   "novasi piutang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_UNTR_E025A_ad255571-8e5d-4c2f-bf73-49cd47a7ff48-20261218004026.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg",
   "category": "UMKM",
   "title": "Wamendes Dorong [BUMDes] Jadi Mitra Distribusi MBG",
@@ -643,6 +675,22 @@ var ARTICLES = [
    "tender offer"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_WIDI_E019_e83c7968-1dc0-4224-b43a-a0badf9e3ce8-20261217141134.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "plan-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "PLAN [Tak Ada Info Material] soal Volatilitas Saham ke Bursa",
+  "deck": "Merespons surat permintaan penjelasan Bursa Efek Indonesia soal lonjakan volatilitas transaksi sahamnya, PLAN menyatakan tidak ada informasi material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PLAN",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PLAN_E023A_a827b21c-9d56-4a6d-8f48-393231b7ce88-20261217135304.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6483,54 +6531,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/482905-melonjak-harga-emas-antam-hari-ini-10-desember-2026-jadi-rp2530000-per-gram"
- },
- {
-  "slug": "pnm-polda-metro-jaya-buka-akses-lewat-poliran",
-  "category": "UMKM",
-  "title": "PNM-Polda Metro Jaya Buka Akses Lewat [POLIRAN]",
-  "deck": "PNM dan Polda Metro Jaya menjalankan program POLIRAN untuk membuka pelatihan kerja dan pembiayaan usaha bagi penyandang disabilitas, lansia, dan masyarakat marginal.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/pnm-polda-metro-jaya-buka-akses-lewat-poliran.jpg",
-  "imageV": "mxgygiiv",
-  "tags": [
-   "PNM",
-   "Polda Metro Jaya",
-   "POLIRAN",
-   "Mekaar"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482900-pnm-gandeng-polda-metro-jaya-perluas-peluang-ekonomi-bagi-masyarakat-marginal"
- },
- {
-  "slug": "uma-widi-saham-naik-75-ke-rp42-emiten-tak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "[UMA] WIDI: Saham Naik 75% ke Rp42, Emiten Tak Ada Info Material",
-  "deck": "Bursa minta penjelasan setelah saham WIDI melonjak 75% ke Rp42 dengan volume transaksi naik hampir empat kali lipat dalam sepekan.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIDI",
-   "UMA",
-   "Bursa Efek Indonesia",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIDI_E023A_3cd9e4bf-711b-468b-862b-29082c64b357-20261210084640.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-material-rgas-rp164-miliar-po-dari-kso-pratiwi-nindya",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Material RGAS Rp188 Miliar: [Tahap 2] Tambah Rp24,2 Miliar",
-  "deck": "RGAS menerima PO tahap kedua Rp24,25 miliar dari KSO Pratiwi-Nindya pada 14 Desember 2026, sehingga total pesanan proyek jaringan gas rumah tangga ini menjadi Rp188,23 miliar, setara 181,16 persen ekuitas perseroan.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RGAS",
-   "Transaksi Material",
-   "KSO Pratiwi-Nindya",
-   "Jaringan Gas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_RGAS_E025B_6fc13d24-d064-4500-9558-57d56c0d19b1-20261210083409.pdf",
-  "sourceLabel": "IDX"
  }
 ];

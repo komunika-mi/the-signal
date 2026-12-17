@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-acst-piutang-rp1-22-triliun-dialihkan-ke-untr",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi ACST: Piutang Rp1,22 Triliun [Dialihkan] ke UNTR",
+  "deck": "ACST mengalihkan piutang proyek senilai Rp1,24 triliun ke induk usaha UNTR seharga Rp1,22 triliun untuk mempercepat kas masuk dan memperbaiki ekuitas negatif.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T00:46:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ACST_E019_ec271c01-68f3-422e-8d99-8d44b93eb323-20261218004609.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ACST",
+  "tags": [
+   "ACST",
+   "UNTR",
+   "transaksi afiliasi",
+   "piutang"
+  ],
+  "body": [
+   "Pada 16 Desember 2026, PT Acset Indonusa Tbk menandatangani perjanjian pengalihan piutang kepada PT United Tractors Tbk (UNTR), induk usaha tidak langsungnya. Piutang yang dialihkan berasal dari hak tagih atas salah satu proyek konstruksi yang dikerjakan Acset, dengan nilai nominal Rp1.238.400.000.000. UNTR akan membayar Acset sebesar Rp1.219.687.000.000 untuk mengambil alih hak tagih tersebut, sehingga ada selisih harga sekitar Rp18,7 miliar lebih rendah dari nilai piutangnya.",
+   "Acset menyebut nilai aset yang dialihkan ini lebih dari separuh total kekayaan bersih perusahaan, sehingga transaksi masuk kategori transaksi material sekaligus transaksi afiliasi. UNTR berstatus pengendali tidak langsung Acset melalui PT Karya Supra Perkasa (KSP), yang 99,98% sahamnya dimiliki UNTR dan menguasai 91,17% saham Acset. Ada pula rangkap jabatan antara kedua perusahaan: Idot Supriadi adalah Presiden Direktur Acset sekaligus Direktur UNTR, Vilihati Surya adalah Presiden Komisaris Acset sekaligus Direktur UNTR, dan Iwan Hadiantoro adalah Komisaris Acset sekaligus Presiden Direktur UNTR. Meski begitu, perseroan menyatakan transaksi ini bukan transaksi benturan kepentingan.",
+   "Karena laporan keuangan Acset per 31 Desember 2025, yang disetujui RUPS tahunan pada 4 Mei 2026, mencatat ekuitas negatif dan modal kerja bersih negatif, transaksi ini dikecualikan dari kewajiban memakai jasa penilai independen berdasarkan Pasal 11 huruf g POJK 17/2020. Namun berdasarkan Pasal 102 UU Perseroan Terbatas dan anggaran dasar perseroan, transaksi tetap membutuhkan persetujuan RUPS, yang menurut catatan sebelumnya sudah diperoleh dalam RUPSLB pada 15 Desember 2026. Perseroan beralasan memilih UNTR sebagai pembeli karena prosesnya lebih cepat dibanding mencari pembeli pihak ketiga, dengan tujuan mempercepat masuknya kas segar untuk menopang kebutuhan operasional serta mengurangi defisit ekuitas perseroan."
+  ],
+  "fotoAdegan": "Construction workers operating rebar and scaffolding on a high-rise building site in Jakarta, afternoon light",
+  "takeaway": "Laporan ini condong positif bagi Acset Indonusa karena transaksi mendatangkan dana tunai Rp1,22 triliun yang bisa langsung dipakai menambal likuiditas perusahaan yang tengah berekuitas negatif, meski pembelinya adalah induk usaha sendiri sehingga harganya tidak melewati penilaian independen pihak ketiga. Yang tersentuh adalah ekuitas dan arus kas Acset: piutang proyek yang sebelumnya cuma tercatat di atas kertas kini berubah jadi uang tunai, sementara harga jualnya sekitar Rp18,7 miliar lebih rendah dari nilai piutang itu sendiri, selisih yang akan tercatat sebagai beban tapi jauh lebih kecil dari kas masuk Rp1,22 triliun yang diterima. Yang perlu dipantau selanjutnya adalah realisasi pembayaran dari UNTR dan apakah laporan keuangan kuartal berikutnya benar menunjukkan defisit ekuitas Acset mengecil seperti yang diklaim perseroan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi PT Acset Indonusa Tbk"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-rp1-22-triliun-novasi-piutang-acset",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR Rp1,22 Triliun: [Novasi] Piutang ACSET",
+  "deck": "UNTR mengambil alih piutang ACSET senilai Rp1,22 triliun lewat perjanjian novasi pada 16 Desember 2026, untuk mempercepat likuiditas anak usahanya itu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T00:40:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_UNTR_E025A_ad255571-8e5d-4c2f-bf73-49cd47a7ff48-20261218004026.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "ACSET",
+   "transaksi afiliasi",
+   "novasi piutang"
+  ],
+  "body": [
+   "United Tractors Tbk (UNTR) menandatangani perjanjian pengalihan hak tagih atau novasi piutang dengan anak usahanya, Acset Indonusa Tbk (ACSET), pada 16 Desember 2026. Piutang yang diambil alih bernilai Rp1.238.400.000.000, setara US$72 juta dengan kurs Rp17.200 per dolar Amerika Serikat, yaitu tagihan ACSET kepada pelanggan atas pekerjaan konstruksi yang sudah diselesaikan. Setelah dipotong biaya pengalihan Rp18,71 miliar, UNTR membayar Rp1.219.687.000.000 kepada ACSET untuk mengambil alih hak tagih tersebut.",
+   "Lewat novasi ini, UNTR menggantikan posisi ACSET sebagai pihak yang berhak menagih pembayaran dari pelanggan tersebut, termasuk hak mengambil langkah hukum bila diperlukan. Tujuannya mempercepat penerimaan dana bagi ACSET sehingga likuiditasnya naik dan bisa dipakai memenuhi kewajiban serta kebutuhan operasional perusahaan, tanpa UNTR perlu mengambil dari kas operasional yang sudah dianggarkan untuk keperluan lain.",
+   "Transaksi ini tergolong transaksi afiliasi karena ACSET adalah anak usaha UNTR dengan 91,17 persen saham dimiliki tidak langsung lewat PT Karya Supra Perkasa, dan tiga pejabat ACSET juga merangkap jabatan di UNTR: Vilihati Surya (Presiden Komisaris ACSET, Direktur UNTR), Iwan Hadiantoro (Komisaris ACSET, Presiden Direktur UNTR), dan Idot Supriadi (Presiden Direktur ACSET, Direktur UNTR). UNTR menyebut nilai transaksi ini setara 1,2 persen dari ekuitas perusahaan per 30 Juni 2026 yang sebesar Rp101,75 triliun, sehingga tidak tergolong transaksi material dan tidak berpotensi mengganggu kelangsungan usaha. Penilai independen KJPP Nirboyo Adiputro, Dewi Apriyanti & Rekan, lewat penilai Satya Bima Nugraha, menyatakan harga transaksi ini wajar dalam laporan bertanggal 10 Desember 2026."
+  ],
+  "fotoAdegan": "Construction workers and a tower crane at a highrise building site in Jakarta, concrete frame visible, late afternoon light",
+  "takeaway": "Transaksi ini netral bagi fundamental UNTR, sebab nilainya cuma 1,2 persen dari ekuitas perusahaan dan sifatnya pertukaran aset, kas keluar Rp1,22 triliun ditukar dengan hak menagih piutang senilai Rp1,24 triliun yang sebelumnya sudah tercatat di laporan keuangan konsolidasian grup, bukan pemberian cuma-cuma ke anak usaha. Yang tersentuh adalah arus kas, yaitu uang yang benar-benar keluar masuk rekening perusahaan, bukan ekuitas atau laba per saham, karena secara konsolidasi tidak ada aset grup yang hilang, hanya berpindah pos dari piutang ACSET menjadi piutang di tangan UNTR. Yang perlu dipantau selanjutnya adalah apakah dana ini benar dipakai ACSET melunasi kewajibannya seperti disebut dalam dokumen, dan apakah UNTR masih akan menambah dukungan afiliasi serupa, mengingat dalam sepekan terakhir UNTR sudah tiga kali mengumumkan transaksi afiliasi ke grup usahanya (suntikan modal ke DTN, pinjaman dari PAMA ke induk, dan sekarang pengambilalihan piutang ACSET ini).",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg",
   "category": "UMKM",
   "title": "Wamendes Dorong [BUMDes] Jadi Mitra Distribusi MBG",
@@ -1192,6 +1247,33 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "akuisisi",
   "judulIdx": "Informasi atau Fakta Material lainnya Negosiasi Rencana Pengambilalihan PT Widiant Jaya Krenindo Tbk"
+ },
+ {
+  "slug": "plan-tak-ada-info-material-soal-volatilitas-saham-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "PLAN [Tak Ada Info Material] soal Volatilitas Saham ke Bursa",
+  "deck": "Merespons surat permintaan penjelasan Bursa Efek Indonesia soal lonjakan volatilitas transaksi sahamnya, PLAN menyatakan tidak ada informasi material yang belum diungkap dan tidak berencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T13:53:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PLAN_E023A_a827b21c-9d56-4a6d-8f48-393231b7ce88-20261217135304.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PLAN",
+  "tags": [
+   "PLAN",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "PT Planet Properindo Jaya Tbk (PLAN) menjawab surat Bursa Efek Indonesia No. S-15420/BEI.PP1/12-2026 tanggal 11 Desember 2026 yang meminta penjelasan atas peningkatan fluktuasi harga dan aktivitas transaksi saham perseroan. Dalam surat balasan bernomor 023/PPJ/XII/2026 tertanggal 17 Desember 2026 yang ditujukan kepada Kepala Divisi Penilaian Perusahaan 1 BEI, Adi Pratomo Aryanto, perseroan menegaskan sampai tanggal surat tersebut tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E tentang Kewajiban Penyampaian Informasi. Perseroan juga menyatakan tidak ada fakta atau kejadian penting lain yang material dan memengaruhi harga saham maupun kelangsungan usahanya yang belum diungkapkan ke publik.",
+   "Perseroan menambahkan bahwa pihaknya tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan atau Perubahan Kepemilikan Saham Perusahaan Terbuka. PLAN juga menyatakan tidak memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang berdampak pada status pencatatan sahamnya di bursa, setidaknya untuk tiga bulan ke depan. Terkait rencana pemegang saham utama dan pemegang saham pengendali atas kepemilikan mereka di perseroan, Corporate Secretary PLAN menyatakan telah menanyakan langsung kepada kedua pihak tersebut sebelum menjawab konfirmasi Bursa ini.",
+   "Surat penjelasan ini ditandatangani oleh Direktur Utama PLAN, Antonyo Hartono Tanujaya, dengan tembusan kepada Bursa Efek Indonesia dan PT Kustodian Sentral Efek Indonesia."
+  ],
+  "fotoAdegan": "Exterior view of a mid-rise residential building under finishing construction in a West Java city, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi fundamental PLAN karena isinya hanya konfirmasi rutin bahwa tidak ada informasi baru yang disembunyikan, tanpa ada angka keuangan atau aksi korporasi yang diumumkan. Permintaan penjelasan semacam ini muncul ketika Bursa melihat pergerakan harga atau volume transaksi saham yang tidak wajar dan ingin memastikan tidak ada informasi tersembunyi yang membuat investor bertransaksi berdasarkan data yang tidak merata; dalam kasus ini tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang ikut terungkap, karena perseroan menegaskan tidak ada hal baru untuk dibuka. Yang perlu dipantau selanjutnya adalah apakah pergerakan harga saham PLAN mereda setelah penjelasan ini terbit, atau apakah perseroan harus mengeluarkan keterbukaan informasi susulan jika ternyata ada perkembangan baru dari pemegang saham utama maupun pengendali yang sempat dikonfirmasi lewat Corporate Secretary.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",

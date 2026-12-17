@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "iifW9xAre7I",
+  "title": "KAI Luncurkan Layanan Baru KA Borobudur Relasi Lempuyangan",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "PT KAI membuka layanan baru KA Borobudur relasi Lempuyangan jelang libur Nataru, seiring penjualan tiket KA jarak jauh Daop 6 yang sudah mencapai 61 persen dari kapasitas lebih dari 400.000 tempat duduk.",
+  "takeaway": "Data penjualan tiket dan okupansi ini menggambarkan kinerja bisnis angkutan BUMN KAI menjelang puncak musim libur akhir tahun.",
+  "terbit": "2026-12-17T06:54:56+00:00"
+ },
+ {
   "id": "E56yaWjpNsE",
   "title": "Perlinsos Digital, Solusi Bansos Tepat Sasaran dan Transparan",
   "category": "Makroekonomi",

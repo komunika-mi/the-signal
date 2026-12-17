@@ -5,6 +5,59 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026",
+  "category": "Industri",
+  "title": "Penjualan Mobil RI [Dekati] Target 850 Ribu Unit di 2026",
+  "deck": "Distribusi mobil dari pabrik ke dealer sepanjang Januari-November 2026 mencapai 845.539 unit, mendekati target tahunan GAIKINDO sebesar 850 ribu unit.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026.jpg",
+  "imageV": "mxra9aml",
+  "tags": [
+   "GAIKINDO",
+   "Otomotif",
+   "Penjualan Mobil",
+   "ASEAN"
+  ],
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "sourceUrl": "https://www.gaikindo.or.id/kerjasama-dan-dukungan-pemerintah-dorong-industri-otomotif-ri-tumbuh-positif-di-2026/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
+ },
+ {
+  "slug": "menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela",
+  "category": "Energi",
+  "title": "Menteri ESDM ke Tokyo Desak Percepatan [FID] Proyek Masela",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendesak percepatan keputusan investasi akhir proyek gas Masela senilai Rp385 triliun, yang ditargetkan membuka 12.000 lapangan kerja saat puncak konstruksi.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela.jpg",
+  "imageV": "mxra9c6g",
+  "tags": [
+   "Masela",
+   "LNG",
+   "FID",
+   "INPEX"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp385-triliun-siap-buka-12000-lapangan-kerja",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
+  "category": "UMKM",
+  "title": "PNM Pangkas Bunga Kredit Perempuan Prasejahtera ke [8%]",
+  "deck": "PNM menghadirkan pembiayaan KPPS dengan bunga 8 persen flat per tahun bagi perempuan pengusaha ultra mikro, tanpa mengurangi layanan pendampingan usaha.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8.jpg",
+  "imageV": "mxra9cl0",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "Pembiayaan Mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484187-pnm-ringankan-bunga-kpps-layanan-dan-program-pemberdayaan-tetap-berjalan-optima"
+ },
+ {
   "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
@@ -71,6 +124,23 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dorong-fid-masela-paling-lambat-januari-2027-pemerintah-siap-fasilitasi-inpex-dan-perkuat-industri-jasa-migas-nasional",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "esdm-kebut-fid-lng-masela-rp385-t-di-tokyo",
+  "category": "Energi",
+  "title": "ESDM Kebut [FID] LNG Masela Rp385 T di Tokyo",
+  "deck": "Menteri ESDM Bahlil Lahadalia temui INPEX Masela di Tokyo untuk kebut keputusan investasi final proyek LNG Masela Rp385 triliun yang disebut berpotensi buka 12.000 lapangan kerja.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/esdm-kebut-fid-lng-masela-rp385-t-di-tokyo.jpg",
+  "imageV": "mxra9cts",
+  "tags": [
+   "LNG Masela",
+   "Bahlil Lahadalia",
+   "FID",
+   "ESDM"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp385-triliun-siap-buka-12000-lapangan-kerja"
  },
  {
   "slug": "bahlil-kebut-fid-lng-masela-investasi-rp368-triliun",
@@ -6463,70 +6533,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-uni-eropa-percepat-implementasi-i-eu-cepa",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "stock-split-prda-1-5-efektif-18-desember-saham-jadi-rp20",
-  "category": "Aksi Korporasi",
-  "title": "Stock Split PRDA 1:5 [Efektif] 18 Desember, Saham Jadi Rp20",
-  "deck": "Stock split PRDA rasio 1:5 mulai berlaku 18 Desember 2026, jumlah saham beredar naik dari 937,5 juta menjadi 4,6875 miliar lembar.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PRDA",
-   "stock split",
-   "pemecahan saham",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PRDA_E019_137a1ad1-b29a-4e04-ac20-47c317917d6d-20261209162434.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "real-anak-usaha-tambah-kbli-ai-dan-perangkat-lunak",
-  "category": "Aksi Korporasi",
-  "title": "REAL: Anak Usaha Tambah KBLI [AI] dan Perangkat Lunak",
-  "deck": "RGST, anak usaha Repower Asia Indonesia (REAL), menambah dua KBLI bidang software dan jasa IT setelah disetujui pemegang saham dan Menteri Hukum pada 9 Desember 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "REAL",
-   "RGST",
-   "KBLI",
-   "AI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_REAL_E019_7e49ad82-8512-446e-940c-c28f4312671e-20261209162308.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ppgd-pemberhentian-komisaris-mei-ling-susunan-baru-8-orang",
-  "category": "Aksi Korporasi",
-  "title": "PPGD: [Pemberhentian] Komisaris Mei Ling, Susunan Baru 8 Orang",
-  "deck": "Pegadaian (PPGD) memberhentikan Komisaris Mei Ling efektif 4 November 2026, menyusun ulang Dewan Komisaris menjadi delapan orang, dua di antaranya masih menunggu persetujuan OJK.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PPGD",
-   "Pegadaian",
-   "Dewan Komisaris",
-   "Perubahan Pengurus"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PPGD_E036_d0931075-5fc0-4c98-a04a-d52395c06342-20261209162100.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "durian-ekspor-jadi-andalan-ekonomi-transmigrasi",
-  "category": "UMKM",
-  "title": "[Durian] Ekspor Jadi Andalan Ekonomi Transmigrasi",
-  "deck": "Durian dari kawasan transmigrasi Parigi Moutong mulai diekspor ke Tiongkok tahun ini, mendongkrak harga di tingkat petani hingga enam kali lipat.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/durian-ekspor-jadi-andalan-ekonomi-transmigrasi.jpg",
-  "imageV": "mxfy6aun",
-  "tags": [
-   "durian",
-   "kawasan transmigrasi",
-   "petani",
-   "ekspor"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482768-ekspor-durian-dan-produk-unggulan-dorong-ekonomi-kawasan-transmigrasi"
  }
 ];

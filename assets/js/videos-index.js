@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "iifW9xAre7I",
+  "title": "KAI Luncurkan Layanan Baru KA Borobudur Relasi Lempuyangan",
+  "category": "BUMN",
+  "program": "AKIS",
+  "summary": "PT KAI membuka layanan baru KA Borobudur relasi Lempuyangan jelang libur Nataru, seiring penjualan tiket KA jarak jauh Daop 6 yang sudah mencapai 61 persen dari kapasitas lebih dari 400.000 tempat duduk.",
+  "takeaway": "Data penjualan tiket dan okupansi ini menggambarkan kinerja bisnis angkutan BUMN KAI menjelang puncak musim libur akhir tahun."
+ },
+ {
   "id": "E56yaWjpNsE",
   "title": "Perlinsos Digital, Solusi Bansos Tepat Sasaran dan Transparan",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Menko Perekonomian Airlangga Hartarto melaporkan kepada Presiden Prabowo Subianto bahwa tingkat kemiskinan nasional turun 0,16 poin per Maret 2026, menandakan perbaikan kinerja ekonomi.",
   "takeaway": "Data kemiskinan terbaru menjadi indikator penting kinerja kebijakan ekonomi pemerintah menjelang akhir tahun."
- },
- {
-  "id": "Wmt6zbw5yxo",
-  "title": "Kadin Gelar Syukuran Usai UU Kadin Disahkan DPR",
-  "category": "Bisnis",
-  "program": "Kabar Merah Putih",
-  "summary": "Kadin Indonesia menggelar syukuran di Jakarta setelah DPR RI menyetujui RUU Kamar Dagang dan Industri menjadi undang-undang dalam Rapat Paripurna.",
-  "takeaway": "Pengesahan UU Kadin berpotensi memperkuat landasan hukum organisasi pengusaha dalam mendukung aktivitas dunia usaha."
  }
 ];

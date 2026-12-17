@@ -3,6 +3,88 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026",
+  "category": "Industri",
+  "title": "Penjualan Mobil RI [Dekati] Target 850 Ribu Unit di 2026",
+  "deck": "Distribusi mobil dari pabrik ke dealer sepanjang Januari-November 2026 mencapai 845.539 unit, mendekati target tahunan GAIKINDO sebesar 850 ribu unit.",
+  "image": "assets/img/penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T08:11:14.296Z",
+  "sourceUrl": "https://www.gaikindo.or.id/kerjasama-dan-dukungan-pemerintah-dorong-industri-otomotif-ri-tumbuh-positif-di-2026/",
+  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "tags": [
+   "GAIKINDO",
+   "Otomotif",
+   "Penjualan Mobil",
+   "ASEAN"
+  ],
+  "body": [
+   "Distribusi kendaraan roda empat dari pabrik ke dealer (whole sales) di Indonesia sepanjang Januari-November 2026 tercatat 845.539 unit, menurut data Gabungan Industri Kendaraan Bermotor Indonesia (GAIKINDO). Angka ini sudah mendekati target tahunan yang dipatok GAIKINDO sebesar 850 ribu unit, dan menandai perbaikan dibanding kondisi setahun sebelumnya.",
+   "Pada 2025, penjualan whole sales nasional sepanjang setahun penuh hanya mencapai 803 ribu unit, yang membuat posisi Indonesia sebagai pasar mobil domestik terbesar di Asia Tenggara tergeser oleh Malaysia. GAIKINDO mengklaim pertumbuhan tahun ini membawa Indonesia kembali merebut posisi puncak tersebut, meski keterangan ini tidak menyertakan angka pembanding resmi dari Malaysia. Asosiasi juga menyebut kinerja ekspor kendaraan bermotor Indonesia melanjutkan tren positif, tanpa merinci angka volume maupun nilainya.",
+   "Ketua Harian GAIKINDO Anton Kumonty mengaitkan capaian ini dengan sinergi pelaku industri, konsumen, dan pemerintah, termasuk Kementerian Perindustrian dan Kementerian Koordinator Bidang Perekonomian, yang menurutnya ikut menjaga iklim usaha dan daya beli masyarakat. Ketua Umum GAIKINDO Putu Juli Ardika menambahkan bahwa rangkaian pameran otomotif yang digelar sepanjang tahun turut mendorong penjualan dan akan terus dilanjutkan untuk menjaga momentum pasar ke depan."
+  ],
+  "fotoAdegan": "Rows of new sedans and SUVs parked at a vehicle distribution yard near a shipping dock, overcast afternoon light",
+  "fotoSumber": "https://www.gaikindo.or.id/wp-content/uploads/2026/12/gkd-scaled.avif",
+  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
+  "takeaway": "Yang berubah konkret adalah penjualan whole sales nasional yang naik dari 803 ribu unit sepanjang 2025 menjadi 845.539 unit hanya dalam sebelas bulan 2026, hampir menyentuh target GAIKINDO sebesar 850 ribu unit. Pihak yang terdampak langsung adalah pabrikan dan diler mobil, pekerja di rantai pasok komponen, serta konsumen yang kebijakan daya belinya disebut GAIKINDO ikut menopang penjualan. Klaim GAIKINDO bahwa Indonesia merebut kembali posisi pasar domestik terbesar di ASEAN dari Malaysia belum disertai angka pembanding resmi dari Malaysia dalam rilis ini, begitu juga klaim tren ekspor positif yang tidak dirinci volumenya. Yang perlu ditunggu adalah angka penjualan whole sales setahun penuh yang biasanya dirilis GAIKINDO awal Januari, untuk memastikan target 850 ribu unit benar tercapai dan untuk membandingkan posisi Indonesia dengan data resmi asosiasi otomotif Malaysia.",
+  "imageV": "mxra9aml"
+ },
+ {
+  "slug": "menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela",
+  "category": "Energi",
+  "title": "Menteri ESDM ke Tokyo Desak Percepatan [FID] Proyek Masela",
+  "deck": "Menteri ESDM Bahlil Lahadalia mendesak percepatan keputusan investasi akhir proyek gas Masela senilai Rp385 triliun, yang ditargetkan membuka 12.000 lapangan kerja saat puncak konstruksi.",
+  "image": "assets/img/menteri-esdm-ke-tokyo-desak-percepatan-fid-proyek-masela.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T08:08:42.432Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp385-triliun-siap-buka-12000-lapangan-kerja",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "Masela",
+   "LNG",
+   "FID",
+   "INPEX"
+  ],
+  "body": [
+   "Menteri Koordinator Bidang Hilirisasi dan Energi yang juga menjabat Menteri ESDM, Bahlil Lahadalia, bertemu dengan manajemen INPEX Masela Ltd di Tokyo pada 15 Desember 2026 untuk mendorong percepatan Keputusan Investasi Final atau Final Investment Decision (FID) proyek gas Abadi Blok Masela. FID adalah keputusan terakhir yang menandai kepastian seluruh dana investasi sehingga proyek bisa masuk ke tahap konstruksi besar. Pemerintah ingin keputusan ini segera diambil karena nilai investasinya mencapai US$20,9 miliar, atau sekitar Rp385 triliun, dan menyangkut salah satu cadangan gas terbesar yang belum digarap di Indonesia timur.",
+   "Menurut ESDM, persiapan teknis proyek sudah berjalan. Desain rekayasa awal atau FEED dinyatakan rampung 100 persen per 11 Oktober 2026, sedikit lebih cepat dari jadwal. Pembangunan pagar pembatas kilang gas alam cair di darat sudah dimulai sejak Agustus 2026, menyusul peletakan batu pertama oleh Presiden Prabowo Subianto pada Juli 2026. Penjajakan pembiayaan dengan sejumlah bank berjalan sejak November 2026, sementara tender kontraktor utama atau EPCI dijadwalkan pada April 2027, yang berpotensi menjadi batas waktu tidak resmi bagi FID untuk benar-benar diputuskan.",
+   "Skala proyek ini tergolong besar. Cadangan gas yang tersimpan di dasar Laut Arafura, sekitar 170 kilometer dari Kepulauan Tanimbar, diperkirakan mencapai 18,54 triliun kaki kubik. Selain investasi utama Rp385 triliun, proyek ini juga mencakup fasilitas penangkap dan penyimpan karbon senilai US$1,09 miliar atau sekitar Rp20 triliun, serta biaya operasi selama masa produksi sebesar US$14,8 miliar atau sekitar Rp272 triliun. ESDM memproyeksikan negara bisa memperoleh penerimaan hingga US$37,85 miliar atau sekitar Rp696 triliun, ditambah pajak tidak langsung US$6,43 miliar atau sekitar Rp118 triliun, meski angka ini baru proyeksi pemerintah, bukan penerimaan yang sudah terealisasi.",
+   "Dari sisi ketenagakerjaan, ESDM menyebut proyek ini berpotensi menyerap hingga 12.000 pekerja saat puncak konstruksi dan 850 pekerja pada fase operasi. Pemerintah juga memproyeksikan kehadiran Masela dapat menekan tingkat kemiskinan di Kabupaten Kepulauan Tanimbar sekitar 4,51 poin persentase dan tingkat pengangguran di Maluku sekitar 0,95 poin persentase, meski keduanya masih berupa target, bukan hasil yang sudah terukur.",
+   "Begitu beroperasi, kilang Masela dirancang memproduksi 9,5 juta ton LNG per tahun serta gas pipa 150 juta kaki kubik per hari, dengan sekitar 5 juta ton di antaranya dialokasikan untuk kebutuhan domestik termasuk cadangan penyangga. Proyek ini dioperasikan oleh INPEX Masela Ltd bersama mitra Pertamina dan Petronas/ENI, dengan kontrak bagi hasil yang berlaku hingga 2055."
+  ],
+  "fotoAdegan": "Industrial construction site with large pipe sections and cranes along a tropical coastline, workers in hard hats, overcast sky, small boats in the distance",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja-45pzyjv.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah di sini bukan proyeknya, melainkan tahapannya: desain teknis atau FEED sudah rampung 100 persen sejak 11 Oktober 2026, dan pemerintah sekarang mengejar satu keputusan terakhir yang disebut FID, yaitu kepastian siapa membiayai apa, sebelum proyek bisa masuk konstruksi besar-besaran. Kunjungan langsung Bahlil ke kantor INPEX di Tokyo menunjukkan pemerintah ingin keputusan itu diambil sebelum tender kontraktor utama yang dijadwalkan April 2027, sebab kalau FID molor, jadwal konstruksi dan 12.000 lapangan kerja yang disebut-sebut ikut mundur. Pihak yang paling terdampak adalah calon pekerja konstruksi, terutama warga Kepulauan Tanimbar dan Maluku yang disebut akan diprioritaskan, serta INPEX bersama mitranya Pertamina dan Petronas/ENI yang menanggung biaya di muka sebelum dananya kembali lewat produksi gas. Proyek Masela punya riwayat panjang sering mundur dari rencana sejak pertama digagas belasan tahun lalu, sehingga dorongan kali ini baru bisa dinilai membuahkan hasil kalau FID benar-benar diteken sebelum tender EPCI April 2027, bukan sekadar pertemuan dan pernyataan dukungan di Tokyo.",
+  "imageV": "mxra9c6g"
+ },
+ {
+  "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
+  "category": "UMKM",
+  "title": "PNM Pangkas Bunga Kredit Perempuan Prasejahtera ke [8%]",
+  "deck": "PNM menghadirkan pembiayaan KPPS dengan bunga 8 persen flat per tahun bagi perempuan pengusaha ultra mikro, tanpa mengurangi layanan pendampingan usaha.",
+  "image": "assets/img/pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T13:24:08+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484187-pnm-ringankan-bunga-kpps-layanan-dan-program-pemberdayaan-tetap-berjalan-optima",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "Pembiayaan Mikro"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (Persero) menghadirkan skema pembiayaan bernama Kredit Perempuan Prasejahtera (KPPS) dengan bunga 8 persen flat per tahun, ditujukan bagi perempuan pelaku usaha ultra mikro. Yang membuat program ini penting bukan cuma soal bunga yang lebih murah, tapi juga janji PNM bahwa layanan pendampingan dan pemberdayaan nasabah tetap berjalan seperti biasa meski beban bunga diturunkan.",
+   "Gambaran ini terlihat dari pengalaman Sofia Bakarbessy, nasabah PNM di Ambon yang lebih dulu mendapat skema KPPS di dalam kelompoknya. Ia mengaku angsurannya jadi lebih ringan setelah pindah ke bunga 8 persen flat, namun tetap mengikuti kegiatan kelompok, belajar bersama, dan menerima pendampingan yang sama seperti anggota lain yang belum pindah skema.",
+   "Wakil Direktur Utama PNM, Sunar Basuki, menyebut penurunan bunga lewat KPPS sebagai bagian dari upaya memperluas akses pembiayaan terjangkau bagi perempuan prasejahtera. Ia menegaskan keterjangkauan bunga harus berjalan beriringan dengan kualitas layanan, mencakup pendampingan usaha, edukasi, dan pengembangan kapasitas nasabah, karena menurutnya pembiayaan dan pemberdayaan merupakan satu kesatuan yang tidak bisa dipisah."
+  ],
+  "fotoAdegan": "Women entrepreneurs organizing small retail goods at a neighborhood store counter, morning sunlight through an open doorway",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b237d679163b-bunga-kpps-lebih-terjangkau-pnm-pastikan-layanan-dan-pemberdayaan-tetap-optimal_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah bunga pembiayaan KPPS ditetapkan 8 persen flat per tahun, dihitung tetap dari pokok pinjaman, dengan layanan pendampingan usaha dan pemberdayaan tetap dipertahankan seperti sebelumnya. Yang kena dampak langsung adalah nasabah perempuan prasejahtera pelaku usaha ultra mikro yang tergabung dalam kelompok PNM, seperti dicontohkan nasabah di Ambon yang sudah lebih dulu menerima skema ini. Yang masih belum jelas dari keterangan PNM adalah berapa bunga sebelumnya, berapa banyak nasabah yang sudah atau akan beralih ke skema 8 persen ini, dan apakah ini kebijakan menyeluruh atau baru berlaku untuk kelompok tertentu. Untuk membaca ke mana arah kebijakan ini bergerak, perlu ditunggu keterangan resmi PNM soal jadwal perluasan skema ke seluruh nasabah serta data jumlah penerima yang sudah berpindah.",
+  "imageV": "mxra9cl0"
+ },
+ {
   "slug": "rupslb-flmc-18-november-pindah-domisili-dan-rencana-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "RUPSLB FLMC 18 November: [Pindah Domisili] dan Rencana Anak Usaha",
@@ -126,6 +208,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah dari pertemuan ini adalah tenggat baru: INPEX diminta mengambil keputusan investasi akhir atas Masela paling lambat Januari 2027, setelah desain teknis proyek rampung lebih cepat dari jadwal pada Oktober 2026. Pihak yang langsung terdampak adalah perusahaan jasa migas dalam negeri, terutama di Indonesia Timur, karena dalam pertemuan yang sama INPEX meminta izin memakai subkontraktor asing untuk pekerjaan berteknologi tinggi, dan pemerintah belum menolaknya, baru menyatakan akan membahasnya secara internal. Proyek ini juga menyangkut PLN, PGN, dan Pupuk Indonesia yang sudah meneken kontrak pembelian gas, serta warga Maluku yang dijanjikan hingga 12.000 lowongan kerja saat puncak konstruksi. Rangkaian progres, mulai dari peletakan batu pertama, desain yang selesai lebih cepat, sampai kontrak gas yang sudah diteken, menunjukkan proyek ini makin dekat ke FID, tetapi berapa besar porsi pekerjaan yang akhirnya jatuh ke kontraktor lokal dibanding asing baru akan terlihat setelah pemerintah mengumumkan hasil pembahasan internal soal subkontraktor itu, bukan sekadar dari tercapainya target Januari 2027.",
   "imageV": "mxr3v1hp"
+ },
+ {
+  "slug": "esdm-kebut-fid-lng-masela-rp385-t-di-tokyo",
+  "category": "Energi",
+  "title": "ESDM Kebut [FID] LNG Masela Rp385 T di Tokyo",
+  "deck": "Menteri ESDM Bahlil Lahadalia temui INPEX Masela di Tokyo untuk kebut keputusan investasi final proyek LNG Masela Rp385 triliun yang disebut berpotensi buka 12.000 lapangan kerja.",
+  "image": "assets/img/esdm-kebut-fid-lng-masela-rp385-t-di-tokyo.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T12:02:48+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484176-bahlil-kebut-proyek-lng-masela-rp385-triliun-siap-buka-12000-lapangan-kerja",
+  "tags": [
+   "LNG Masela",
+   "Bahlil Lahadalia",
+   "FID",
+   "ESDM"
+  ],
+  "body": [
+   "Menteri Koordinator Bidang Hilirisasi dan Energi yang juga menjabat Menteri ESDM, Bahlil Lahadalia, bertemu jajaran manajemen INPEX Masela Ltd di Tokyo, Jepang, pada Selasa, 15 Desember 2026. Pertemuan itu membahas upaya mempercepat pengambilan keputusan investasi final atau FID untuk proyek Lapangan Gas Abadi di Blok Masela. Langkah ini penting karena FID menjadi syarat utama sebelum proyek bisa masuk ke tahap pembangunan fasilitas utamanya.",
+   "Bahlil menyampaikan bahwa persiapan teknis proyek sudah berjalan sesuai rencana. \"Persiapan teknisnya sudah berjalan baik. FEED sudah selesai, konstruksi awal sudah dimulai. Sekarang kami dorong agar FID dapat segera diambil, sehingga Masela bisa masuk ke tahap konstruksi utama tepat waktu,\" ujarnya. Rancangan teknik rinci proyek atau FEED sendiri telah rampung 100 persen pada 11 Oktober 2026, sedikit lebih cepat dari target awal.",
+   "Blok Masela merupakan Proyek Strategis Nasional dengan nilai investasi mencapai US$20,9 miliar, setara sekitar Rp385 triliun. Presiden Prabowo Subianto sebelumnya telah meresmikan dimulainya proyek lewat peletakan batu pertama pada Juli 2026, yang disusul konstruksi awal area perimeter kilang LNG darat pada Agustus 2026.",
+   "Dari sisi pendanaan, penjajakan ke sejumlah bank sudah berlangsung sejak November 2026, sementara tender kontraktor untuk pembangunan fasilitas utama ditargetkan digelar pada April 2027. Pemerintah menyebut proyek ini berpotensi membuka hingga 12.000 lapangan kerja begitu memasuki tahap konstruksi utama."
+  ],
+  "fotoAdegan": "Coastal industrial construction site with steel pipeline sections and tower cranes, workers in hard hats, overcast tropical sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b2368c44929e-bahlil-pacu-proyek-lng-masela-rp368-triliun-siap-buka-12000-lapangan-kerja_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini bukan proyeknya, melainkan tahap persiapannya: rancangan teknik rinci proyek sudah rampung 100 persen sejak 11 Oktober, lebih cepat dari jadwal, dan penjajakan pendanaan ke bank-bank sudah dimulai sejak November. Yang belum diambil adalah keputusan investasi final, yaitu lampu hijau terakhir sebelum dana besar senilai US$20,9 miliar benar-benar dicairkan untuk membangun kilang utama. Yang kena dampak kalau keputusan ini segera diambil adalah calon pekerja proyek yang disebut bisa mencapai 12.000 orang, kontraktor yang nanti mengikuti tender pembangunan, dan bank-bank yang sudah dijajaki untuk ikut mendanai. Rangkaian tahapan yang sudah berjalan, rancangan teknik kelar lebih cepat, konstruksi awal dimulai, pendanaan dijajaki, menunjukkan proyek ini bergerak ke arah percepatan menuju keputusan investasi dan konstruksi utama, bukan perlambatan. Yang akan memastikan arah ini benar adalah tender kontraktor konstruksi yang ditargetkan berlangsung April 2027, sebab tender semacam itu biasanya baru digelar setelah keputusan investasi final ditetapkan.",
+  "imageV": "mxra9cts"
  },
  {
   "slug": "bahlil-kebut-fid-lng-masela-investasi-rp368-triliun",
@@ -273,7 +382,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah status hukum IEU-CEPA dan IPA, dari perjanjian yang sudah diteken menjadi perjanjian yang disetujui parlemen dengan selisih suara besar, 471 banding 91 untuk perjanjian dagang dan 528 banding 75 untuk perlindungan investasi, dan dijadwalkan mulai berlaku 1 Januari 2027. Pihak yang langsung terdampak adalah eksportir Indonesia di sektor manufaktur, pertanian dan perikanan bernilai tambah, industri hijau, serta ekonomi digital yang mendapat akses pasar Uni Eropa lebih luas, dan investor Eropa yang mengincar sektor hilirisasi, energi bersih, serta teknologi di Indonesia. Namun perlu dicermati bahwa yang mulai berlaku Januari nanti berstatus penerapan sementara, bukan ratifikasi final, sehingga kemungkinan masih ada proses ratifikasi penuh di tingkat domestik masing-masing pihak yang berjalan di belakang layar. Yang akan memastikan arah ini benar-benar berjalan mulus adalah apakah notifikasi resmi dari Dewan Eropa diterima pemerintah Indonesia sesuai tenggat 17 Desember 2026, serta rincian teknis tarif dan sektor yang dibuka begitu perjanjian efektif awal tahun depan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "investasi-proyek-gas-masela-rp368-t-dipercepat-ke-fid",

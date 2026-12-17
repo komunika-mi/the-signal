@@ -3,6 +3,97 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "adcp-akui-keterbukaan-informasi-shl-keliru-transaksi-material",
+  "category": "Aksi Korporasi",
+  "title": "ADCP Akui Keterbukaan Informasi SHL Keliru: [Transaksi Material]",
+  "deck": "ADCP mengakui keterbukaan informasi 10 Desember soal pinjaman Rp173 miliar dari ADHI keliru: nilainya ternyata setara 47,31% dari ekuitas, sehingga tergolong transaksi material.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T20:44:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E023A_9cb9ba03-c9bf-45ee-93bb-67c46d759d69-20261217204421.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADCP",
+  "tags": [
+   "ADCP",
+   "shareholder loan",
+   "CGIF",
+   "transaksi material"
+  ],
+  "body": [
+   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan tanggapan tertanggal 17 Desember 2026 atas permintaan penjelasan Bursa Efek Indonesia Nomor S-15451/BEI.PP3/12-2026 tanggal 15 Desember 2026, yang ditandatangani Direktur Keuangan Aji Bramantyojati. Dalam surat itu, Perseroan mengakui adanya kekeliruan pada Keterbukaan Informasi tanggal 10 Desember 2026 yang menyatakan pinjaman pemegang saham (shareholder loan) Rp173 miliar dari PT Adhi Karya (Persero) Tbk (ADHI), yang bersumber dari dana PT Danantara Asset Management (DAM), bukan transaksi material menurut POJK 17/2020. Perseroan kini mengonfirmasi bahwa berdasarkan Laporan Pendapat Kewajaran KJPP, nilai transaksi tersebut setara 47,31% dari ekuitas ADCP per 30 Juni 2026 yang sebesar Rp365,65 miliar, sehingga memenuhi kriteria transaksi material. Jika diminta regulator, Perseroan menyatakan akan menerbitkan ulang Keterbukaan Informasi yang sudah diperbaiki.",
+   "Sampai dengan tanggal surat ini, ADCP belum menerima pencairan (drawdown) atas fasilitas SHL tersebut. Pencairan tahap pertama direncanakan pada Desember 2026 dan akan berlanjut bertahap hingga tahun 2027, untuk membiayai pengembalian dana (refund) ke konsumen di 12 proyek LRT City serta biaya penyelesaian (cost to complete) empat proyek prioritas, yaitu ADHI City Sentul Fase 1, LRT City Tebet Tower Orchid, LRT City Ciracas Tower Azzure, dan LRT City Cibubur. Sebagai gambaran kebutuhan dana, saldo pendapatan diterima di muka ADCP per 30 Juni 2026 tercatat Rp1.346,70 miliar. Perseroan juga masih memproses persetujuan (waiver) dari Credit Guarantee and Investment Facility (CGIF), penjamin Obligasi III ADCP Tahun 2023 Seri A dan Seri B, serta dari kreditur eksisting lain. Waiver ini wajib didapat paling lambat 60 hari sejak tanggal pencairan pertama, dan jika gagal diperoleh, DAM berhak meminta ADCP melunasi seluruh fasilitas dalam 30 hari.",
+   "Perjanjian Pinjaman Proyek LRT City antara ADHI dan ADCP sendiri telah ditandatangani pada 8 Desember 2026, dengan tujuh syarat pendahuluan yang harus dipenuhi, antara lain penyerahan sertifikat asli tanah ke agen jaminan, waiver dari CGIF dan kreditur eksisting, laporan penilaian KJPP yang masih berlaku, ketersediaan anggaran proyek, pembukaan rekening pinjaman dan rekening proyek, serta surat pernyataan tanggung jawab direksi atas penggunaan dana. Bursa turut menyoroti selisih jangka waktu: tenor SHL hanya 12 bulan dengan jatuh tempo sekitar Desember 2027, sementara target penyelesaian konstruksi empat proyek prioritas baru rampung antara Juli 2027 hingga September 2028. Untuk mengatasi selisih ini, ADCP berencana memprioritaskan penyelesaian ADHI City Sentul Fase 1 pada Juli 2027, mempercepat penjualan lahan dan unit siap huni untuk pelunasan dipercepat (mandatory prepayment), menjalankan mekanisme cash sweep dari rekening proyek, dan membahas perpanjangan waktu atau pembiayaan kembali (refinancing) bersama DAM jika masih ada sisa pinjaman saat jatuh tempo.",
+   "Perseroan turut mengklarifikasi informasi lain dalam Keterbukaan Informasi 10 Desember 2026 yang menyebut manajemen ADHI turut menduduki kursi Dewan Komisaris ADCP. Menurut penjelasan terbaru, yang dimaksud adalah anggota Dewan Komisaris ADCP yang punya pengalaman atau keterkaitan manajerial dengan ADHI di masa lalu, bukan rangkap jabatan aktif saat ini. Perseroan menegaskan tidak ada kesamaan anggota Direksi maupun Dewan Komisaris antara ADHI dan ADCP."
+  ],
+  "fotoAdegan": "Workers pouring concrete on a mid-rise apartment construction site, cranes overhead, hazy afternoon light in a Jakarta suburb",
+  "takeaway": "Laporan ini condong negatif bagi ADCP. Bukan cuma karena pinjaman talangan dari ADHI yang sudah disorot sejak awal Desember, tapi karena Perseroan sendiri mengakui pengumuman sebelumnya keliru: pinjaman Rp173 miliar itu ternyata setara hampir separuh dari ekuitas Perseroan, bukan transaksi kecil seperti yang awalnya disampaikan ke publik. Ekuitas adalah dana milik pemegang saham yang jadi bantalan kalau perusahaan merugi, jadi pinjaman sebesar ini membuat beban utang ADCP membengkak dibanding modal sendirinya, sementara arus kas, yaitu aliran keluar masuk uang tunai perusahaan, makin bergantung pada kecepatan penjualan tanah dan pencairan dana konsumen yang masih tertunda. Yang perlu dipantau berikutnya adalah apakah ADCP berhasil mendapat persetujuan dari CGIF, penjamin obligasinya, dalam 60 hari sejak pencairan pertama yang direncanakan Desember 2026 ini, sebab kalau gagal, ADCP wajib melunasi seluruh pinjaman hanya dalam 30 hari sejak diminta Danantara Asset Management. Satu risiko lain yang layak diawasi adalah jatuh tempo pinjaman sekitar Desember 2027, padahal proyek yang dibiayainya baru rampung antara Juli 2027 sampai September 2028, sehingga Perseroan sendiri menyebut kemungkinan harus bernegosiasi ulang jangka waktu pinjaman dengan Danantara.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "transaksi-material-emas-rp1-72-triliun-bangun-pabrik-cil-pani",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material EMAS Rp1,72 Triliun: [Bangun] Pabrik CIL Pani",
+  "deck": "EMAS melalui anak usaha PIN meneken kontrak konstruksi fasilitas pengolahan CIL di Tambang Pani senilai Rp1,72 triliun, setara 26,59% ekuitas, efektif 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T20:39:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_EMAS_E025B_2fda9ca9-92aa-45b0-97dc-bcacfa3c2bf9-20261217203958.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EMAS",
+  "tags": [
+   "EMAS",
+   "Transaksi Material",
+   "Tambang Emas Pani",
+   "CIL"
+  ],
+  "body": [
+   "PT Merdeka Gold Resources Tbk (EMAS) mengumumkan bahwa anak usahanya, PT Pani Industri Nusantara (PIN), menandatangani perjanjian konstruksi dengan dua kontraktor, PT MCC15 Engineering and Construction dan PT CNTIM Construction Indonesia, untuk membangun fasilitas pengolahan Carbon-in-Leach (CIL) di Tambang Emas Pani, Gorontalo. Perjanjian ini telah berlaku efektif sejak 16 Desember 2026.",
+   "Nilai transaksi konstruksi ini mencapai Rp1.716.626.831.225, atau setara 26,59 persen dari ekuitas perseroan berdasarkan laporan keuangan per 30 Juni 2026. Karena nilainya tidak melebihi 50 persen dari ekuitas, transaksi ini tergolong Transaksi Material yang tidak memerlukan persetujuan Rapat Umum Pemegang Saham (RUPS) sesuai Pasal 6 ayat (1) huruf d POJK 17/2020, namun tetap wajib memakai jasa penilai independen. Perseroan menegaskan transaksi ini bukan transaksi afiliasi, karena MCC15 dan CNTIM tidak memiliki hubungan istimewa dengan EMAS maupun PIN.",
+   "Penilaian kewajaran transaksi dilakukan oleh Kantor Jasa Penilai Publik (KJPP) Iskandar & Rekan melalui penilai independen Radithe Pramudito, dengan tanggal penilaian 25 November 2026. Objek yang dinilai adalah penggunaan jasa konstruksi sipil, struktural, mekanikal, dan perpipaan dari MCC15 dan CNTIM untuk membangun fasilitas CIL milik PIN, dan KJPP menyimpulkan bahwa transaksi tersebut wajar."
+  ],
+  "fotoAdegan": "Construction crew assembling steel framework for an industrial mineral processing plant at a tropical mining site, overcast sky",
+  "takeaway": "Transaksi ini condong positif bagi EMAS karena merupakan investasi untuk memperbesar kapasitas pengolahan emas di tambang utamanya sendiri, bukan transaksi dengan pihak terafiliasi, dan nilainya sudah dinyatakan wajar oleh penilai independen. Yang perlu dicermati investor adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, dan arus kas, yaitu aliran uang masuk dan keluar perusahaan: nilai kontrak Rp1,72 triliun setara 26,59 persen dari ekuitas per Juni 2026, jadi ini komitmen belanja modal yang cukup besar dan akan menambah arus kas keluar perseroan begitu tagihan konstruksi mulai dibayarkan. Karena transaksi ini tidak memerlukan RUPS, yang perlu dipantau pemegang saham selanjutnya adalah realisasi pembangunan fasilitas CIL tersebut serta laporan keuangan periode berikutnya untuk melihat dampak nyata terhadap kas dan utang perseroan, sebab dokumen ini tidak mencantumkan jadwal penyelesaian konstruksi secara spesifik.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "public-expose-adcp-22-des-rugi-bersih-q3-naik-ke-rp68-33-miliar",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] ADCP 22 Des: Rugi Bersih Q3 Naik ke Rp68,33 Miliar",
+  "deck": "Materi Public Expose ADCP ungkap rugi bersih kuartal III 2026 melonjak ke Rp68,33 miliar akibat beban bunga obligasi; ekuitas turun 16,4%. Paparan publik digelar daring 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T20:37:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E003_e0adb836-9d83-4e96-b880-e8bd258ff9ef-20261217203731.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADCP",
+  "tags": [
+   "ADCP",
+   "Public Expose",
+   "Laporan Keuangan",
+   "Adhi Commuter Properti"
+  ],
+  "body": [
+   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan materi paparan publik tahunan ke Bursa Efek Indonesia, menjelang acara yang dijadwalkan Selasa, 22 Desember 2026 pukul 14.00 WIB secara daring. Materi yang ditandatangani Corporate Secretary Bayu Purwana itu memuat agenda paparan kinerja Januari-September 2026 dan strategi perusahaan, sekaligus membuka data keuangan kuartal III 2026 yang sebelumnya belum banyak diketahui publik.",
+   "Pendapatan ADCP pada kuartal III 2026 tercatat Rp120,75 miliar, turun 27,1% dibanding periode sama tahun sebelumnya yang sebesar Rp165,54 miliar. Penurunan ini terutama berasal dari pendapatan segmen properti yang anjlok ke Rp23,19 miliar dari Rp43,81 miliar, dan pendapatan kerja sama operasi (KSO) yang merosot ke Rp1,01 miliar dari Rp31,68 miliar. Penopang utama pendapatan kini beralih ke bisnis hotel GranDhika yang menyumbang Rp94,61 miliar, naik 8,2%. Meski laba kotor turun 8,4% menjadi Rp37,58 miliar, marginnya justru membaik ke 31,12% dari 24,79%. Namun perusahaan membukukan rugi bersih Rp68,33 miliar, melebar jauh dari rugi Rp4,85 miliar pada kuartal III 2025, akibat beban keuangan yang melonjak ke Rp76,96 miliar dari Rp9,67 miliar karena kenaikan beban bunga obligasi dan tidak adanya lagi kapitalisasi bunga.",
+   "Dari sisi neraca, total aset ADCP per akhir September 2026 tercatat Rp5,11 triliun, naik tipis 1,2% dari akhir 2025, sementara liabilitas naik 2,8% menjadi Rp4,76 triliun. Ekuitas perusahaan justru turun 16,4% menjadi Rp0,35 triliun akibat akumulasi rugi periode berjalan. Arus kas dari operasi berbalik positif Rp10,89 miliar, dari sebelumnya negatif Rp31,38 miliar, karena pembayaran ke pemasok dan karyawan berkurang. Sebaliknya arus kas pendanaan negatif Rp15,93 miliar, terutama untuk membayar beban pinjaman Rp16,43 miliar. Perseroan menyebut tengah memanfaatkan dukungan pinjaman pemegang saham (shareholder loan) dari induk usaha, PT Adhi Karya (Persero) Tbk, sebesar Rp173 miliar yang diterima 8 Desember 2026, untuk modal kerja dan refund konsumen.",
+   "Dalam materi yang sama, ADCP melaporkan realisasi program kerja hingga November 2026: pencairan dana Rp15,7 miliar dari optimalisasi lahan idle, 81 unit konsumen berhasil dipindahkan ke unit ready stock, pemecahan sertifikat 338 unit dengan 21 unit telah akta jual beli di proyek Adhi City Sentul, serta 462 konsumen yang telah menerima refund melalui posko khusus. Perusahaan akan memfokuskan sumber daya pada empat proyek prioritas, yaitu LRT City Tebet, Adhi City Sentul, LRT City Cibubur, dan LRT City Ciracas, sembari melanjutkan koordinasi dengan kreditur, wali amanat, serta pemegang obligasi dan sukuk terkait pengelolaan kewajiban keuangan."
+  ],
+  "fotoAdegan": "Construction workers finishing exterior work on a high-rise apartment tower beside an elevated rail line, afternoon light",
+  "takeaway": "Materi ini condong negatif bagi ADCP, karena rugi bersih melebar lebih dari 14 kali lipat menjadi Rp68,33 miliar dan ekuitas perusahaan tergerus 16,4% hanya dalam sembilan bulan, melanjutkan rentetan sorotan negatif sejak laporan pinjaman talangan dari induk usaha ADHI awal Desember lalu. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang yang jadi bantalan keuangan perusahaan, serta beban bunga yang melonjak karena sebagian bunga obligasi yang sebelumnya dititipkan sebagai biaya proyek kini harus dibebankan langsung ke laporan laba rugi. Ada sedikit perbaikan di sisi operasional, laba usaha naik dan arus kas operasi berbalik positif, tetapi itu belum cukup menutup beban bunga yang membengkak. Yang perlu dipantau berikutnya adalah paparan publik ADCP pada 22 Desember 2026 pukul 14.00 WIB serta kelanjutan koordinasi perusahaan dengan kreditur, wali amanat, dan pemegang obligasi atau sukuk soal pengelolaan kewajiban keuangan ke depan.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public expose tahunan ADCP secara daring, pukul 14.00 WIB"
+   }
+  ]
+ },
+ {
   "slug": "bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t",
   "category": "Energi",
   "title": "Bahlil ke Jepang Kebut Investasi [Blok Masela] Rp364 T",
@@ -166,6 +257,39 @@ var ARTICLES = [
   "imageV": "mxrjwwvw"
  },
  {
+  "slug": "eraa-cdh-masuk-erablue-kepemilikan-10-rampung-kuartal-i-2027",
+  "category": "Aksi Korporasi",
+  "title": "ERAA: CDH Masuk Erablue, [Kepemilikan] 10% Rampung Kuartal I 2027",
+  "deck": "CDH Investments ambil hingga 10% saham Erablue lewat penerbitan saham baru, modal Erablue naik jadi Rp805,56 miliar, transaksi ditarget rampung kuartal I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T18:18:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ERAA_E019_acabc9b2-ca02-4b72-8ac3-c3bde36d5e61-20261217181815.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ERAA",
+  "tags": [
+   "ERAA",
+   "Erablue",
+   "CDH Investments",
+   "investasi strategis"
+  ],
+  "body": [
+   "Erajaya Swasembada Tbk (ERAA) menyampaikan koreksi atas keterbukaan informasi mengenai penandatanganan perjanjian investasi strategis antara Era Blu Elektronik (Erablue), perusahaan afiliasi ERAA yang dimiliki secara tidak langsung melalui Erafone Artha Retailindo (Erajaya Digital), dengan Dien May Xanh Investment JSC (DMX) dan CDH Investments. Koreksi ini menambahkan siaran pers resmi yang sebelumnya belum dilampirkan. Berdasarkan dokumen itu, CDH akan mengambil bagian dalam penerbitan saham baru Erablue dengan porsi kepemilikan hingga 10 persen, dan transaksi ditargetkan rampung pada kuartal pertama 2027 setelah memenuhi syarat-syarat yang lazim berlaku. CDH juga akan menunjuk satu perwakilan untuk duduk di Dewan Komisaris Erablue.",
+   "Struktur permodalan Erablue berubah signifikan. Modal ditempatkan dan disetor naik dari Rp725 miliar menjadi Rp805,56 miliar, seluruhnya berasal dari penerbitan 80.556 lembar saham baru untuk CDH Investment dengan nilai nominal Rp1 juta per saham. Erajaya Digital dan DMX tidak ikut menyuntik dana tambahan, sehingga porsi kepemilikan Erajaya Digital di Erablue terdilusi dari sekitar 55 persen (398.750 dari 725.000 saham) menjadi sekitar 49,5 persen (398.750 dari 805.556 saham), sementara porsi DMX turun dari sekitar 45 persen menjadi sekitar 40,5 persen. Meski begitu, menurut ERAA, Erajaya Digital tetap memegang status sebagai pihak pengendali Erablue, sehingga tidak ada perubahan pengendalian atas perusahaan tersebut.",
+   "Siaran pers yang dilampirkan menjelaskan dana segar ini akan dipakai Erablue untuk membuka gerai baru, memperluas kapasitas logistik dan pergudangan, serta investasi teknologi dan sumber daya manusia. Erablue mencatat 404 gerai per akhir November 2026, bertambah 236 gerai dibanding setahun sebelumnya, dengan pertumbuhan penjualan toko yang sama (SSSG) sebesar 11 persen sepanjang sebelas bulan pertama 2026, dan sudah menghapus akumulasi kerugiannya sejak kuartal kedua 2026. Perusahaan menargetkan sekitar 500 gerai pada kuartal pertama 2027 dan lebih dari 1.000 gerai di seluruh Indonesia pada 2030, serta mewacanakan program kepemilikan saham karyawan dan kemungkinan pencatatan saham (listing) Erablue di masa depan."
+  ],
+  "fotoAdegan": "Customers browsing refrigerators and home appliances inside a brightly lit electronics retail store in Indonesia",
+  "takeaway": "Laporan ini condong positif bagi ERAA, karena usaha patungannya mendapat investor strategis baru dengan modal segar untuk ekspansi tanpa membebani kas atau utang ERAA sendiri, sementara bisnis Erablue sudah menunjukkan perbaikan kinerja operasional yang nyata. Yang tersentuh adalah ekuitas Erablue, yang bertambah dari suntikan modal baru, bukan dari laba ditahan, serta porsi kepemilikan Erajaya Digital yang terdilusi dari sekitar 55 persen menjadi 49,5 persen karena tidak ikut menambah modal. Pelaku pasar mencermati dilusi semacam ini karena semakin kecil porsi kepemilikan, semakin kecil pula bagian laba Erablue yang nantinya mengalir balik ke Erajaya Digital dan ERAA, meski status pengendali tetap dipegang. Yang perlu dipantau berikutnya adalah penyelesaian transaksi yang ditargetkan rampung pada kuartal pertama 2027 serta pencapaian target 500 gerai pada periode yang sama, karena keduanya akan menunjukkan apakah modal baru ini benar-benar mempercepat ekspansi seperti yang dijanjikan.",
+  "sentimen": "positif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Penandatanganan perjanjian investasi CDH di Erablue"
+   }
+  ]
+ },
+ {
   "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
   "category": "Aksi Korporasi",
   "title": "BBYB: OJK Efektifkan Christian Lesmana Jadi [Direktur Utama]",
@@ -302,6 +426,34 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "lapd-ekuitas-minus-rp2-68-miliar-auditor-ragukan-usaha",
+  "category": "Aksi Korporasi",
+  "title": "LAPD: Ekuitas Minus Rp2,68 Miliar, Auditor [Ragukan] Usaha",
+  "deck": "Ekuitas LAPD minus Rp2,68 miliar dan auditor menandai ketidakpastian kelangsungan usaha, setelah total aset turun 29,79% jadi Rp99,47 miliar pada Juni 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:29:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-b55d5876-a2a4-49a9-aaef-58f042a35d3f-1/FinancialStatement-2026-II-LAPD.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LAPD",
+  "tags": [
+   "LAPD",
+   "Laporan Keuangan",
+   "Kelangsungan Usaha",
+   "PMHMETD II"
+  ],
+  "body": [
+   "PT JSI Sinergi Internasional Tbk (LAPD), sebelumnya bernama PT Leyand International Tbk, melaporkan ekuitas negatif Rp2,68 miliar per 30 Juni 2026, berbalik dari posisi positif Rp21,27 miliar pada akhir 2025. Auditor dari Kantor Akuntan Publik Maurice Ganda Nainggolan & Rekan, dengan partner penanda tangan Ahalik, memberikan opini wajar tanpa modifikasian atas laporan keuangan interim ini, tetapi menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha perseroan. Opini itu merujuk pada akumulasi kerugian yang telah mencapai Rp463,92 miliar dan total liabilitas yang melampaui total aset sebesar Rp2,68 miliar.",
+   "Total aset perseroan turun 29,79% dari Rp141,67 miliar pada akhir 2025 menjadi Rp99,47 miliar pada Juni 2026, penurunan Rp42,2 miliar yang wajib dijelaskan ke Bursa Efek Indonesia karena melampaui ambang 20%. Dalam surat penjelasan tertanggal 10 September 2026, manajemen menyebut tiga penyebab utama: dana jaminan bank garansi di Bank Panin senilai Rp6,64 miliar yang cair setelah bank garansi ditutup pada 15 Mei 2026 sehingga saldonya jadi nihil, piutang lain-lain pihak ketiga yang anjlok 99,98% dari Rp11,13 miliar menjadi Rp2,57 juta akibat pelunasan dan pembentukan cadangan kerugian piutang Rp5,97 miliar, serta persediaan yang turun 91,9% dari Rp18,19 miliar menjadi Rp1,47 miliar setelah dibentuk cadangan penurunan nilai persediaan Rp13,25 miliar. Penjualan perseroan pada semester I 2026 anjlok menjadi Rp1,91 miliar, dari Rp138,51 miliar pada periode yang sama tahun 2025.",
+   "Dalam laporan audit, auditor juga menyoroti tiga hal audit utama: penyisihan kerugian piutang usaha yang mencapai 54,98% dari total piutang, cadangan penurunan nilai persediaan Rp13,25 miliar atau sekitar 90% dari nilai tercatat persediaan sebelum penyisihan, serta keyakinan atas saldo utang usaha pihak ketiga Rp6,42 miliar dan utang lain-lain kepada pihak berelasi Rp60,65 miliar yang telah dikonfirmasi ke seluruh kreditur. Laporan ini juga mencantumkan penyajian kembali laporan keuangan per 31 Desember 2025 untuk mengoreksi klasifikasi utang lain-lain dan arus kas, dan diterbitkan untuk keperluan dokumen penawaran terkait rencana Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu (PMHMETD) II."
+  ],
+  "fotoAdegan": "Rows of mostly empty shelves inside a small Indonesian grocery store, dim overhead lighting, an idle shopping cart in the aisle",
+  "takeaway": "Laporan ini jelas negatif bagi pemegang saham LAPD, karena auditor sendiri menyatakan ada ketidakpastian material atas kemampuan perseroan mempertahankan kelangsungan usahanya, salah satu sinyal paling serius yang bisa keluar dari sebuah opini audit. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan yang jadi bantalan bagi pemegang saham kalau terjadi kerugian, dan kini nilainya minus Rp2,68 miliar, artinya utang perseroan sudah lebih besar daripada seluruh asetnya. Penjualan yang anjlok dari Rp138,51 miliar menjadi Rp1,91 miliar dalam setahun juga menunjukkan mesin pendapatan perseroan nyaris berhenti, bukan sekadar perlambatan musiman. Yang perlu dipantau berikutnya adalah kelanjutan rencana penambahan modal lewat skema hak memesan efek terlebih dahulu (PMHMETD) II yang disebut dalam laporan ini sebagai salah satu tujuan penerbitannya, karena itulah mekanisme yang disiapkan perseroan untuk menambal defisit modalnya, serta apakah laporan keuangan tahunan berikutnya masih akan membawa opini dengan penekanan kelangsungan usaha yang sama.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
   "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
   "category": "Aksi Korporasi",
   "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
@@ -332,6 +484,67 @@ var ARTICLES = [
    {
     "tanggal": "2027-01-29",
     "acara": "RUPSLB persetujuan pengunduran diri dan calon direktur baru"
+   }
+  ]
+ },
+ {
+  "slug": "dr-rights-issue-ptro-168-juta-saham-waran-disesuaikan",
+  "category": "Aksi Korporasi",
+  "title": "DR: [Rights Issue] PTRO 168 Juta Saham, Waran Disesuaikan",
+  "deck": "RHB Sekuritas (DR) menyesuaikan rasio dan harga pelaksanaan waran terstruktur PTRO, menyusul rencana rights issue Petrosea senilai maksimal 168,1 juta saham baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:21:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_994eb292-51a3-4619-a042-5cb2d139c269-20261217162143.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "PTRO",
+   "rights issue",
+   "waran terstruktur"
+  ],
+  "body": [
+   "PT RHB Sekuritas Indonesia (DR), penerbit waran terstruktur dengan saham acuan PT Petrosea Tbk (PTRO), mengumumkan pada 17 Desember 2026 bahwa rasio pelaksanaan dan harga pelaksanaan waran tersebut akan disesuaikan menyusul rencana penambahan modal dengan hak memesan efek terlebih dahulu (rights issue) oleh PTRO. Penyesuaian ini mengikuti rumus baku yang sudah ditetapkan sejak awal dalam prospektus waran terstruktur, bukan keputusan bisnis baru dari RHB.",
+   "Dalam aksi korporasi yang diumumkan PTRO sehari sebelumnya, perseroan berencana menerbitkan sebanyak-banyaknya 168.100.800 saham baru dengan nilai nominal Rp5 per saham, setara 1,64 persen dari total saham PTRO yang telah ditempatkan dan disetor penuh setelah rights issue ini rampung. Harga pelaksanaan dan total dana yang akan diperoleh PTRO dari aksi ini belum diungkapkan, masih berupa placeholder di dokumen keterbukaan. RUPSLB yang menyetujui rencana ini sudah digelar 23 November 2026, dengan jadwal rights issue berlanjut hingga periode perdagangan dan pelaksanaan HMETD pada 16 sampai 22 Maret 2027 dan penjatahan saham tambahan pada 29 Maret 2027.",
+   "Sesuai syarat dan ketentuan dalam prospektus waran terstruktur, rasio dan harga pelaksanaan waran akan dihitung ulang memakai formula yang memperhitungkan harga pemesanan saham baru PTRO, harga saham PTRO sebelum cum-right, dan jumlah saham baru per saham lama yang berhak dipesan pemegangnya. RHB Sekuritas Indonesia juga menegaskan bahwa penyesuaian ini bisa saja tidak dilakukan jika berdasarkan kebijakan penerbit, tanpa kewajiban apa pun kepada pemegang waran, penyesuaian itu dianggap tidak diperlukan."
+  ],
+  "fotoAdegan": "Heavy excavators and haul trucks working inside a dusty open-pit mine under overcast sky in Indonesia",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia karena penyesuaian waran ini murni mengikuti rumus baku yang sudah tertulis di prospektus, bukan keputusan bisnis baru RHB, dan dipicu oleh aksi korporasi PTRO, bukan oleh kondisi keuangan RHB sendiri. Yang tersentuh adalah rasio dan harga pelaksanaan waran terstruktur, yakni berapa banyak saham PTRO yang bisa ditebus pemegang waran dan di harga berapa, sementara di sisi PTRO sendiri rencana penerbitan sebanyak-banyaknya 168,1 juta saham baru berpotensi menambah jumlah saham beredar PTRO sebesar 1,64 persen, yang bisa membuat laba per saham, yaitu bagian laba perusahaan yang jatuh ke setiap lembar saham, sedikit terbagi ke basis saham yang lebih besar kalau labanya tidak ikut tumbuh. Yang perlu dipantau berikutnya adalah harga pelaksanaan rights issue PTRO yang di dokumen ini masih kosong dan belum ditetapkan, serta jadwal periode perdagangan dan pelaksanaan HMETD pada 16 sampai 22 Maret 2027 dan penjatahan saham tambahan pada 29 Maret 2027, karena angka-angka itulah yang nantinya menentukan rasio dan harga akhir waran yang disesuaikan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Terkait Penyesuaian Syarat Ketentuan WT PTRO",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-23",
+    "acara": "RUPSLB PTRO menyetujui rencana rights issue"
+   },
+   {
+    "tanggal": "2027-02-22",
+    "acara": "Tanggal efektif rights issue PTRO"
+   },
+   {
+    "tanggal": "2027-03-02",
+    "acara": "Cum-right terakhir di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-03-04",
+    "acara": "Recording date pemegang hak HMETD"
+   },
+   {
+    "tanggal": "2027-03-05",
+    "acara": "Distribusi HMETD ke pemegang saham"
+   },
+   {
+    "tanggal": "2027-03-16",
+    "acara": "Mulai periode perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-03-24",
+    "acara": "Batas akhir pembayaran pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-03-29",
+    "acara": "Penjatahan pemesanan saham tambahan"
    }
   ]
  },
@@ -610,6 +823,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah di sini bukan proyeknya, melainkan tahapannya: desain teknis atau FEED sudah rampung 100 persen sejak 11 Oktober 2026, dan pemerintah sekarang mengejar satu keputusan terakhir yang disebut FID, yaitu kepastian siapa membiayai apa, sebelum proyek bisa masuk konstruksi besar-besaran. Kunjungan langsung Bahlil ke kantor INPEX di Tokyo menunjukkan pemerintah ingin keputusan itu diambil sebelum tender kontraktor utama yang dijadwalkan April 2027, sebab kalau FID molor, jadwal konstruksi dan 12.000 lapangan kerja yang disebut-sebut ikut mundur. Pihak yang paling terdampak adalah calon pekerja konstruksi, terutama warga Kepulauan Tanimbar dan Maluku yang disebut akan diprioritaskan, serta INPEX bersama mitranya Pertamina dan Petronas/ENI yang menanggung biaya di muka sebelum dananya kembali lewat produksi gas. Proyek Masela punya riwayat panjang sering mundur dari rencana sejak pertama digagas belasan tahun lalu, sehingga dorongan kali ini baru bisa dinilai membuahkan hasil kalau FID benar-benar diteken sebelum tender EPCI April 2027, bukan sekadar pertemuan dan pernyataan dukungan di Tokyo.",
   "imageV": "mxra9c6g"
+ },
+ {
+  "slug": "gtsi-siapkan-investasi-us-100-150-juta-untuk-infrastruktur-gas-2027",
+  "category": "Aksi Korporasi",
+  "title": "GTSI Siapkan Investasi [US$100-150 Juta] untuk Infrastruktur Gas 2027",
+  "deck": "GTSI menyiapkan belanja modal US$100-150 juta pada 2027 untuk mengonversi kapal LNG jadi FSRU dan menambah armada, setelah volume kargo LNG tumbuh 34% sepanjang 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T14:24:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_GTSI_E019_cd3c4e07-0036-4e73-a56a-7f7b4ff12503-20261217142403.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTSI",
+  "tags": [
+   "GTSI",
+   "LNG",
+   "FSRU",
+   "Public Expose"
+  ],
+  "body": [
+   "PT GTS Internasional Tbk (GTSI) menggelar Public Expose Tahunan 2026 secara daring pada 15 Desember 2026, dipaparkan oleh Direktur Utama Yon Irawan dan Direktur Asty Winasty. Sepanjang 2026, Perseroan mengangkut 63 kargo LNG, naik 34% dari 47 kargo pada 2025, dan memproyeksikan 76 kargo pada 2027. Muatan ini diangkut oleh enam kapal milik dan operasional Perseroan, yaitu tiga kapal LNG, satu FSRU lewat skema konsorsium, dan dua support vessel, dari tiga terminal loading di Papua, Sulawesi, dan Kalimantan menuju enam terminal discharging di Jawa, Sumatra, Bali, dan Sulawesi.",
+   "Dari sisi keuangan, pendapatan usaha konsolidasian 2025 tumbuh 7,92% menjadi US$34,7 juta, dengan jasa sewa kapal sebagai penyumbang utama sebesar US$33,9 juta. Total aset naik 32,3% menjadi US$149,2 juta seiring penambahan armada, namun kenaikan beban bahan bakar, perawatan kapal, dan biaya operasional lain menekan laba bersih 2025 turun menjadi US$1,5 juta. Perseroan tetap membagikan dividen tahun buku 2025 sebesar Rp15,82 miliar, atau Rp1 per saham. Hingga kuartal III 2026, pendapatan naik tipis 2,2% menjadi US$27,47 juta, tetapi beban pokok pendapatan yang tumbuh lebih cepat, terutama dari konsumsi dan harga bahan bakar, biaya docking, dan penyusutan armada baru, membuat Perseroan mencatat rugi bersih US$1,22 juta. EBITDA tercatat US$6,47 juta dengan margin 23,6%, sementara rasio lancar berada di 1,10 kali.",
+   "Untuk 2027, GTSI merencanakan belanja modal US$100-150 juta guna mengonversi satu kapal LNG menjadi FSRU, menambah dua kapal semi-refrigerated gas carrier, dan memperluas layanan ship management ke klien di luar grup, sejalan dengan transformasi Perseroan dari perusahaan pelayaran LNG menjadi penyedia infrastruktur gas terintegrasi. Investasi ini ditargetkan mendorong pertumbuhan pendapatan minimal 20%, dengan pendanaan dirancang bertahap per proyek dari kas internal serta pinjaman bank maupun nonbank, termasuk lewat skema kemitraan atau konsorsium yang akan diselaraskan dengan hasil tender FSRU. Di sisi keberlanjutan, Perseroan mencatat nol kecelakaan kerja sepanjang 2026, meraih tiga penghargaan QHSE, memegang empat sertifikasi ISO dari Bureau Veritas termasuk ISO 37001 anti-penyuapan, dan telah menanam 1.500 bibit mangrove sejak 2024."
+  ],
+  "fotoAdegan": "A large LNG carrier ship docked at a terminal with pipeline infrastructure, overcast sky over a tropical coastline",
+  "takeaway": "Laporan ini condong netral: rencana investasi US$100-150 juta menjanjikan pertumbuhan bisnis, tapi besarannya masih berupa kisaran lebar dan sebagiannya bakal dibiayai utang bank maupun nonbank, sementara kinerja kuartal III 2026 masih rugi bersih US$1,22 juta dengan rasio lancar tipis di 1,10 kali, yaitu ukuran seberapa cukup aset lancar perusahaan menutup kewajiban jangka pendeknya. Pos yang tersentuh adalah beban bunga, karena pinjaman baru untuk mendanai investasi ini bisa menambah bunga yang harus dibayar ke depan, serta arus kas, mengingat kas Perseroan belakangan sudah menipis akibat belanja armada sebelumnya. Yang perlu dipantau berikutnya adalah hasil tender proyek FSRU yang akan menentukan struktur pendanaan investasi ini, serta realisasi target pertumbuhan pendapatan minimal 20% pada 2027 yang dijanjikan manajemen.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Siaran Pers : Kargo LNG Tumbuh 34%, GTSI Siapkan Investasi USD 100–150 Juta untuk Menjadi Penyedia Infrastruktur Gas Terintegrasi"
  },
  {
   "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
@@ -23968,8 +24208,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-swat-8-januari-2027-cut-off-pemegang-saham-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SWAT 8 Januari 2027: [Cut-off] Pemegang Saham 16 Desember",
-  "deck": "PT Sriwahana Adityakarta Tbk (SWAT) menjadwalkan RUPSLB pada 8 Januari 2027 di Hotel Aston Surakarta, dengan batas pencatatan pemegang saham pada 16 Desember 2026 untuk menentukan hak suara.",
+  "title": "RUPSLB SWAT 8 Januari 2027: [Rombak] Direksi dan Komisaris",
+  "deck": "Surat pemanggilan resmi RUPSLB SWAT yang terbit 17 Desember 2026 mengungkap agendanya: pergantian total direksi-komisaris, pemutakhiran data pemegang saham, dan pembentukan komite audit.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "2 Desember 2026",
   "isoDate": "2026-12-02T16:30:49",
@@ -23979,16 +24219,17 @@ var ARTICLES = [
   "tags": [
    "SWAT",
    "RUPSLB",
-   "RUPS",
-   "Sriwahana Adityakarta"
+   "Pergantian Direksi",
+   "Tata Kelola"
   ],
   "body": [
-   "PT Sriwahana Adityakarta Tbk (SWAT) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 8 Januari 2027, pukul 10.00 hingga 11.30 WIB. Rapat akan digelar di Hotel Aston, Jalan Slamet Riyadi, Laweyan, Surakarta, Jawa Tengah. Pengumuman ini merujuk pada surat sebelumnya bernomor 0006/FIN/SWAT/XI/2026 dan dipublikasikan melalui situs e-RUPS eASY.KSEI, situs Bursa Efek Indonesia, serta situs resmi perusahaan pada 2 Desember 2026.",
-   "Perseroan menetapkan 16 Desember 2026 sebagai tanggal Daftar Pemegang Saham (DPS), yaitu batas pencatatan bagi pemegang saham yang berhak datang dan memberi suara dalam RUPSLB tersebut. Surat pemanggilan resmi, yang biasanya memuat agenda rinci rapat, dijadwalkan terbit sehari setelahnya, pada 17 Desember 2026. Rapat ini akan diselenggarakan dengan mekanisme e-Proxy dan e-Voting melalui platform eASY.KSEI, sehingga pemegang saham bisa memberi kuasa atau memberi suara secara elektronik tanpa harus hadir fisik di lokasi.",
-   "Dokumen pengumuman ini belum mencantumkan agenda atau mata acara yang akan dibahas dalam RUPSLB. Perincian agenda baru lazim dipublikasikan dalam surat pemanggilan resmi yang dijadwalkan terbit pada 17 Desember 2026, sehingga pemegang saham perlu menunggu dokumen tersebut untuk mengetahui keputusan apa yang akan diajukan ke rapat."
+   "PT Sriwahana Adityakarta Tbk (SWAT) akhirnya menerbitkan surat pemanggilan resmi RUPSLB pada 17 Desember 2026, sehari setelah batas pencatatan pemegang saham ditutup. Surat ini memuat tiga agenda: pergantian total susunan direksi dan dewan komisaris, pemutakhiran data pemegang saham, serta pembentukan komite audit dan komite nominasi dan remunerasi yang baru.",
+   "Pada agenda pertama, perseroan mengusulkan pemberhentian dengan hormat seluruh direksi dan komisaris lama menyusul pengunduran diri direktur utama. Posisi direktur utama akan beralih dari Shio Alim Susanto ke Yudi Artanto, direktur dari Nosijanto Setyo Suheri ke Guntur Abdurahman, komisaris utama dari Sri Hetti Turinani ke Hok Gwan (Dharmo Budiono), dan komisaris independen dari Tety Rosa Ria ke Budi Herlambang. Satu kursi direktur yang sebelumnya dijabat Yan Ginarsatwardi tidak diisi kembali dalam susunan baru.",
+   "RUPSLB tetap dijadwalkan pada Jumat, 8 Januari 2027, pukul 10.00 WIB di Hotel Aston, Jalan Slamet Riyadi, Surakarta, dengan opsi kehadiran daring melalui platform eASY.KSEI. Hak suara dalam rapat ini hanya berlaku bagi pemegang saham yang tercatat dalam Daftar Pemegang Saham per 16 Desember 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sejak awal Desember.",
+   "Perseroan sebelumnya mencatat defisit ekuitas yang melebar menjadi Rp9,25 miliar pada laporan kuartal III 2026, kondisi yang membuat pergantian pengurus ini berlangsung di tengah tekanan keuangan. Surat pemanggilan ini sendiri tidak menyinggung rencana penambahan modal atau restrukturisasi utang, sehingga belum ada kepastian apakah susunan direksi baru akan membawa agenda keuangan tambahan."
   ],
   "fotoAdegan": "Stacks of brown kraft paper rolls in a large industrial warehouse, forklift moving between aisles, dim factory lighting",
-  "takeaway": "Laporan ini netral bagi pemegang saham karena isinya baru sebatas jadwal RUPSLB, tanpa menyebutkan agenda atau keputusan apa pun yang akan diajukan dalam rapat. Yang perlu dipantau adalah apakah agenda RUPSLB nantinya menyentuh pos ekuitas, mengingat laporan kuartal III 2026 SWAT menunjukkan defisit ekuitas yang melebar menjadi Rp9,25 miliar. Ekuitas negatif berarti total kewajiban perusahaan sudah lebih besar daripada total asetnya, kondisi yang membuat pemegang saham perlu waspada terhadap kemungkinan penambahan modal baru atau restrukturisasi utang yang bisa menambah jumlah saham beredar dan mengecilkan laba per saham ke depan. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 17 Desember 2026 yang biasanya memuat agenda rinci, batas pencatatan pemegang saham pada 16 Desember 2026 bagi yang ingin memiliki hak suara, dan hasil keputusan RUPSLB itu sendiri pada 8 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi pemegang saham karena agendanya bersifat administratif dan tata kelola, pergantian direksi dan komisaris, pemutakhiran data pemegang saham, serta pembentukan komite audit, tanpa aksi korporasi yang mengubah jumlah saham beredar atau struktur modal. Agenda ini tidak menyentuh pos ekuitas, arus kas, atau laba per saham secara langsung, karena fokusnya adalah mengisi kekosongan pengurus setelah pengunduran diri direktur utama lama, bukan suntikan modal baru, meski pelaku pasar tetap perlu mencermati siapa yang akan mengambil keputusan keuangan di tengah defisit ekuitas perseroan. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pada RUPSLB 8 Januari 2027, apakah susunan direksi dan komisaris baru itu resmi disahkan, serta langkah komite audit dan komite nominasi dan remunerasi yang baru dibentuk dalam menangani kondisi keuangan perseroan setelah rapat.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23999,13 +24240,22 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-17",
-    "acara": "Tanggal pemanggilan resmi RUPSLB"
+    "acara": "Surat pemanggilan resmi RUPSLB diterbitkan"
    },
    {
     "tanggal": "2027-01-08",
-    "acara": "RUPSLB digelar di Hotel Aston, Surakarta"
+    "acara": "RUPSLB digelar di Hotel Aston Surakarta, bahas pergantian direksi-komisaris"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T14:51:59",
+    "ringkas": "Pemanggilan RUPSLB SWAT: agenda meliputi pergantian total direksi-komisaris, pemutakhiran data pemegang saham, dan pembentukan komite audit.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SWAT_E002_c2b2901d-95c1-4791-9227-3b5c2fcef945-20261217145201.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-17T14:51:59"
  },
  {
   "slug": "jasa-marga-raih-6-penghargaan-inovasi-nasional",
@@ -38664,8 +38914,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-east-15-desember-pemanggilan-resmi-dps-20-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB EAST 15 Desember: [Dividen Interim] Jadi Mata Acara",
-  "deck": "Pemanggilan resmi RUPSLB Eastparc Hotel mengungkap agendanya: persetujuan pembagian dividen interim tahun buku 2026, rapat digelar 15 Desember 2026.",
+  "title": "RUPSLB EAST 15 Desember: [Dividen Interim] Rp7,40 Disetujui",
+  "deck": "RUPSLB EAST rampung digelar 15 Desember 2026, pemegang saham menyetujui tiga dividen interim 2026 senilai total Rp7,40 per saham yang sudah dibayarkan sepanjang tahun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T14:42:35",
@@ -38679,35 +38929,43 @@ var ARTICLES = [
    "Eastparc Hotel"
   ],
   "body": [
-   "PT Eastparc Hotel Tbk (EAST) merilis pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 15 Desember 2026 pukul 15.00 WIB di Eastparc Hotel Yogyakarta, dan kali ini agendanya sudah terbuka: satu-satunya mata acara adalah persetujuan pembagian dividen interim untuk tahun buku 2026. Besaran dividen belum disebutkan dalam dokumen ini, tetapi jumlah dan jadwal pembayarannya akan ditentukan dalam rapat tersebut.",
-   "Seperti diberitakan sebelumnya, yang berhak hadir dan memberi suara dalam rapat ini adalah pemegang saham yang tercatat dalam Daftar Pemegang Saham (DPS) pada Jumat, 20 November 2026 pukul 16.00 WIB, sehingga pembelian saham EAST setelah tanggal itu tidak memberi hak suara di RUPSLB ini. Perseroan membatasi kehadiran fisik di lokasi maksimal 30 peserta dengan konfirmasi lebih dulu lewat surel ke corp.secretary@eastparchotel.com paling lambat 14 Desember 2026, dan pendaftaran ulang di lokasi ditutup pukul 14.30 WIB pada hari rapat karena meja registrasi tutup 30 menit sebelum acara dimulai. Pemegang saham yang tidak ingin datang langsung bisa memberi kuasa elektronik lewat fasilitas e-Proxy di eASY.KSEI, paling lambat Senin, 14 Desember 2026 pukul 12.00 WIB. Perseroan juga menegaskan tidak menyediakan suvenir bagi peserta rapat.",
-   "Pemanggilan ini merujuk pada surat pemberitahuan rencana RUPSLB bernomor 0108/PT.EPH-Tbk/SK-INF/XI/2026 yang pertama kali dikirim 6 November 2026, dan merupakan penyampaian ulang akibat migrasi sistem pelaporan elektronik bursa, SPE IDXnet. Rapat dibantu oleh notaris Dr. Tabitha Sri Jeany, S.H., M.Kn., sementara PT Adimitra Jasa Korpora bertindak sebagai Biro Administrasi Efek. Surat pemanggilan ke Otoritas Jasa Keuangan ditandatangani Direktur Utama Khalid Bin Omar Abdat, sedangkan dokumen di sistem baru ditandatangani Corporate Secretary Muhammad Anis."
+   "PT Eastparc Hotel Tbk (EAST) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 15 Desember 2026, pukul 15.41 hingga 15.52 WIB di Eastparc Hotel Yogyakarta. Pemegang saham menyetujui satu-satunya agenda rapat, yaitu pembagian dividen interim untuk tahun buku 2026. Rapat dihadiri pemegang saham yang mewakili 2.379.726.930 saham atau 57,67 persen dari total 4.126.405.336 saham berhak suara, dengan hasil pemungutan suara 2.379.720.830 suara setuju (99,9997 persen), 100 suara tidak setuju, dan 6.000 suara abstain.",
+   "Keputusan RUPSLB ini sebenarnya adalah ratifikasi atas tiga kali pembagian dividen interim yang sudah dibayarkan sepanjang 2026. Dividen interim pertama sebesar Rp3,80 per saham atau total Rp15,68 miliar, dibayarkan 22 Mei 2026 kepada pemegang saham yang tercatat pada 11 Mei 2026, mengacu pada saldo laba akhir 2025 dan laba kuartal pertama 2026. Dividen interim kedua sebesar Rp2,00 per saham atau total Rp8,25 miliar, dibayarkan 28 Agustus 2026 kepada pemegang saham yang tercatat pada 12 Agustus 2026, berdasar laporan keuangan per 30 Juni 2026. Dividen interim ketiga sebesar Rp1,60 per saham atau total Rp6,60 miliar, dibayarkan 30 November 2026 kepada pemegang saham yang tercatat pada 19 November 2026, berdasar laporan keuangan per 30 September 2026. Dijumlahkan, total dividen interim yang dibagikan Eastparc Hotel sepanjang tahun buku 2026 mencapai Rp7,40 per saham.",
+   "Rapat ini adalah tindak lanjut dari pemanggilan resmi RUPSLB yang dikirim 23 November 2026, setelah surat pemberitahuan rencana rapat pertama kali disampaikan 6 November 2026. Pemegang saham yang berhak hadir dan memberi suara adalah mereka yang tercatat dalam Daftar Pemegang Saham per 20 November 2026. Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat selama pembahasan agenda tunggal ini. Rapat dibantu notaris Dr. Tabitha Sri Jeany, S.H., M.Kn., dengan PT Adimitra Jasa Korpora sebagai Biro Administrasi Efek, sementara susunan pengurus Eastparc Hotel tidak berubah: Khalid Bin Omar Abdat sebagai Presiden Direktur didampingi Direktur Helmi Khalid Abdat, Muhammad Anis, dan Wahyudi Eko Sutoro, sedangkan Dewan Komisaris dipimpin Muhammad Anwar Karim sebagai Komisaris Utama bersama Fenty Yudyastuti sebagai Komisaris Independen."
   ],
   "fotoAdegan": "Hotel staff arranging rows of chairs inside a quiet conference hall before a meeting, soft morning light",
-  "takeaway": "Pemanggilan ini condong positif bagi Eastparc Hotel karena agenda tunggal RUPSLB resmi mengonfirmasi niat membagikan dividen interim untuk tahun buku 2026, sinyal bahwa manajemen menilai kas perusahaan cukup sehat untuk dibagikan ke pemegang saham, meski besarannya belum diumumkan. Yang tersentuh adalah arus kas dan ekuitas: pembayaran dividen berarti uang tunai keluar dari kas perusahaan dan mengurangi laba ditahan yang menjadi bagian ekuitas, sehingga pelaku pasar akan mencermati apakah pembagian ini sejalan dengan kemampuan kas Eastparc Hotel tanpa mengganggu operasional hotel. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 15 Desember 2026 yang akan menetapkan besaran dan jadwal pembayaran dividen interim, serta batas akhir pemberian kuasa elektronik lewat eASY.KSEI pada 14 Desember 2026 pukul 12.00 WIB bagi pemegang saham yang tidak hadir langsung.",
+  "takeaway": "Hasil RUPSLB ini condong positif bagi Eastparc Hotel karena pemegang saham menyetujui hampir bulat, 99,9997 persen suara setuju, ratifikasi atas tiga kali pembagian dividen interim sepanjang 2026 senilai total Rp7,40 per saham, menandakan perusahaan mampu menjaga kas yang cukup untuk membayar pemegang saham tiga kali dalam setahun tanpa mengganggu operasional hotel. Yang tersentuh adalah arus kas dan ekuitas: setiap pembayaran dividen berarti uang tunai keluar dari kas perusahaan dan mengurangi laba ditahan yang menjadi bagian ekuitas, sehingga pelaku pasar mencermati apakah pembayaran berulang ini memang berasal dari laba tiap kuartal, bukan dari kas cadangan. Satu catatan tambahan, kuorum kehadiran RUPSLB hanya 57,67 persen dari seluruh saham berhak suara, jadi persetujuan ini mewakili sebagian pemegang saham yang hadir, bukan seluruh basis pemegang saham. Yang perlu dipantau berikutnya adalah apakah Eastparc Hotel melanjutkan pola pembagian dividen interim serupa untuk kinerja kuartal keempat 2026, mengingat ketiga pembagian sebelumnya masing-masing mengacu pada laporan keuangan per kuartal berjalan.",
   "sentimen": "positif",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-11-20",
-    "acara": "Batas Daftar Pemegang Saham berhak hadir RUPSLB"
+    "tanggal": "2026-05-11",
+    "acara": "Daftar pemegang saham berhak atas dividen interim I"
    },
    {
-    "tanggal": "2026-11-23",
-    "acara": "Pemanggilan resmi RUPSLB dikirim, agenda dividen interim diumumkan"
+    "tanggal": "2026-05-22",
+    "acara": "Pembayaran dividen interim I Rp3,80 per saham"
    },
    {
-    "tanggal": "2026-12-14",
-    "acara": "Batas akhir pemberian kuasa elektronik via eASY.KSEI"
+    "tanggal": "2026-08-12",
+    "acara": "Daftar pemegang saham berhak atas dividen interim II"
    },
    {
-    "tanggal": "2026-12-14",
-    "acara": "Batas konfirmasi kehadiran fisik ke Perseroan"
+    "tanggal": "2026-08-28",
+    "acara": "Pembayaran dividen interim II Rp2,00 per saham"
+   },
+   {
+    "tanggal": "2026-11-19",
+    "acara": "Daftar pemegang saham berhak atas dividen interim III"
+   },
+   {
+    "tanggal": "2026-11-30",
+    "acara": "Pembayaran dividen interim III Rp1,60 per saham"
    },
    {
     "tanggal": "2026-12-15",
-    "acara": "Pelaksanaan RUPSLB dengan agenda dividen interim 2026"
+    "acara": "RUPSLB menyetujui dividen interim tahun buku 2026"
    }
   ],
   "pembaruan": [
@@ -38716,9 +38974,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB EAST 15 Desember mengungkap agendanya: persetujuan dividen interim tahun buku 2026, sinkron dengan DPS 20 November.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261123_EAST_E002_b4829f18-639f-4c09-9739-adbdc00ec845-20261123152208.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T14:46:40",
+    "ringkas": "RUPSLB EAST menyetujui ratifikasi tiga dividen interim 2026 senilai total Rp7,40 per saham yang sudah dibayarkan sepanjang tahun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_EAST_E013_7cfeda98-9abb-4058-993b-a80ff1bf56af-20261217144642.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-23T15:22:06"
+  "diperbarui": "2026-12-17T14:46:40"
  },
  {
   "slug": "dprd-sulsel-minta-maxim-hentikan-program-fokus-berbayar",
@@ -125427,8 +125691,8 @@ var ARTICLES = [
  {
   "slug": "towr-siapkan-buyback-saham-rp500-miliar-hingga-desember",
   "category": "Aksi Korporasi",
-  "title": "TOWR Siapkan [Buyback] Saham Rp500 Miliar hingga Desember",
-  "deck": "Sarana Menara Nusantara mengalokasikan hingga Rp500 miliar kas internal untuk membeli kembali sekitar 1,18 miliar sahamnya, setara 2 persen modal disetor, sampai akhir Desember 2026.",
+  "title": "Buyback TOWR [Dihentikan] Lebih Awal, Berakhir 17 Desember",
+  "deck": "Sarana Menara Nusantara menghentikan buyback saham senilai hingga Rp500 miliar lebih cepat, berakhir 17 Desember 2026, bukan 30 Desember seperti jadwal semula.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 September 2026",
   "isoDate": "2026-09-30T11:25:27",
@@ -125437,18 +125701,34 @@ var ARTICLES = [
   "emiten": "TOWR",
   "tags": [
    "TOWR",
-   "buyback saham",
+   "buyback",
    "Sarana Menara Nusantara",
    "pasar modal"
   ],
   "body": [
-   "PT Sarana Menara Nusantara Tbk (TOWR) mengumumkan rencana pembelian kembali (buyback) sahamnya sendiri dengan memanfaatkan kelonggaran Otoritas Jasa Keuangan bagi emiten di tengah kondisi pasar yang berfluktuasi signifikan, sebagaimana diatur dalam Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026. Karena memakai skema ini, rencana tersebut bisa langsung dijalankan tanpa perlu persetujuan rapat umum pemegang saham. Perseroan memperkirakan dana yang dipakai maksimal Rp500 miliar, di luar biaya transaksi dan komisi broker, untuk membeli sekitar 1.183.151.916 lembar saham atau setara 2 persen dari modal ditempatkan dan disetor perseroan. Periode pembelian berlangsung mulai 30 September 2026 sampai 30 Desember 2026, dengan PT BCA Sekuritas ditunjuk sebagai pelaksana, dan perseroan bisa menghentikan program lebih awal jika target dana atau jumlah saham sudah tercapai.",
-   "Dana buyback berasal dari kas internal perseroan. Manajemen menyatakan program ini tidak akan berdampak material terhadap pendapatan, kegiatan usaha, maupun kinerja keuangan, dan ditujukan untuk menjaga stabilitas harga saham serta memberi fleksibilitas menuju struktur permodalan yang lebih efisien.",
-   "Dalam simulasi proforma per 30 Juni 2026, jika seluruh dana Rp500 miliar terpakai, total aset perseroan turun dari Rp81,842 triliun menjadi Rp81,342 triliun dan ekuitas turun dari Rp29,088 triliun menjadi Rp28,588 triliun. Laba bersih yang menjadi hak pemilik entitas induk tidak berubah, tetap Rp1,857 triliun, tetapi karena jumlah saham yang beredar berkurang, laba per saham diperkirakan naik dari Rp31,91 menjadi Rp32,57."
+   "PT Sarana Menara Nusantara Tbk (TOWR) menghentikan program pembelian kembali (buyback) sahamnya lebih awal, mengakhiri pelaksanaannya pada akhir sesi kedua perdagangan Bursa Efek Indonesia tanggal 17 Desember 2026, sepuluh hari lebih cepat dari jadwal semula yang seharusnya berakhir 30 Desember 2026. Manajemen menyebut keputusan ini diambil berdasarkan evaluasi terhadap struktur permodalan dan prioritas alokasi dana perseroan, dengan mempertimbangkan strategi bisnis dan optimalisasi pengelolaan permodalan.",
+   "Program buyback ini sebelumnya diumumkan pada 30 September 2026, memanfaatkan kelonggaran Otoritas Jasa Keuangan bagi emiten di tengah kondisi pasar yang berfluktuasi signifikan sesuai Surat OJK No. S-112/D.04/2026. Skema ini memungkinkan perseroan membeli kembali sahamnya sendiri tanpa perlu persetujuan rapat umum pemegang saham. Perseroan semula mengalokasikan dana maksimal Rp500 miliar dari kas internal untuk membeli sekitar 1.183.151.916 lembar saham, setara 2 persen dari modal ditempatkan dan disetor, dengan PT BCA Sekuritas sebagai pelaksana.",
+   "Dokumen terbaru ini tidak merinci berapa dana riil yang sudah terpakai atau berapa lembar saham yang benar-benar dibeli kembali sampai program dihentikan. Simulasi proforma yang diumumkan pada September lalu, yakni penurunan ekuitas dari Rp29,088 triliun menjadi Rp28,588 triliun dan kenaikan laba per saham dari Rp31,91 menjadi Rp32,57, dihitung dengan asumsi seluruh dana Rp500 miliar terpakai. Karena program berhenti lebih cepat dari jadwal, dampak riilnya kemungkinan lebih kecil dari simulasi tersebut. Perseroan menegaskan penghentian ini tidak berdampak material negatif terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya."
   ],
   "fotoAdegan": "Telecommunication towers standing on a green hillside in rural Indonesia, a technician checking cables at the base, late afternoon light",
-  "takeaway": "Laporan ini netral bagi fundamental TOWR karena dampaknya dua arah: kas dan modal perusahaan berkurang, tapi laba per saham justru naik, sehingga tidak bisa dibaca sebagai sinyal kuat ke satu arah. Yang tersentuh langsung adalah ekuitas, yaitu modal sendiri perusahaan yang tercatat di neraca, yang turun Rp500 miliar karena dipakai membeli saham sendiri secara tunai dari kas internal. Di sisi lain laba per saham, yakni bagian laba bersih yang menjadi hak tiap lembar saham, naik dari Rp31,91 menjadi Rp32,57 semata karena jumlah saham yang beredar berkurang, bukan karena labanya membesar. Pelaku pasar perlu memantau realisasi pembelian sepanjang 30 September sampai 30 Desember 2026, termasuk kemungkinan perseroan mengumumkan penghentian lebih awal jika target dana atau jumlah saham sudah tercapai.",
-  "sentimen": "netral"
+  "takeaway": "Penghentian lebih awal ini netral bagi fundamental TOWR, karena perseroan sendiri menyatakan tidak ada dampak material negatif dan langkah ini tampak sebagai pengaturan ulang prioritas alokasi dana, bukan sinyal tekanan keuangan. Yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan di neraca, dan laba per saham, yaitu bagian laba bersih untuk tiap lembar saham, karena keduanya bergerak mengikuti besar kecilnya dana yang benar-benar dipakai untuk membeli saham sendiri. Sejauh ini dana riil yang terpakai belum diumumkan, sehingga simulasi penurunan ekuitas ke Rp28,588 triliun dan kenaikan laba per saham ke Rp32,57 yang dirilis September lalu kemungkinan tidak tercapai penuh karena programnya dipercepat selesai. Yang perlu dipantau berikutnya adalah laporan realisasi pembelian kembali saham yang biasanya diterbitkan terpisah, berisi jumlah lembar saham dan dana yang benar-benar terpakai sampai 17 Desember 2026.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T14:55:21",
+    "ringkas": "TOWR menghentikan buyback sahamnya lebih awal, berakhir 17 Desember 2026, bukan 30 Desember seperti jadwal semula.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TOWR_E019_ced8af8a-975b-4653-92d8-510318c22490-20261217145524.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penghentian lebih awal pelaksanaan Pembelian Kembali Saham dalam Kondisi Pasar yang Berfluktuasi secara Signifikan oleh PT Sarana Menara Nusantara Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-17T14:55:21",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Buyback saham TOWR resmi dihentikan, lebih cepat dari jadwal semula"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "rock-klarifikasi-ke-bei-soal-volatilitas-transaksi-saham",
@@ -146051,8 +146331,8 @@ var ARTICLES = [
  {
   "slug": "mbma-siapkan-buyback-rp1-38-triliun-di-tengah-pasar-bergejolak",
   "category": "Aksi Korporasi",
-  "title": "MBMA Siapkan [Buyback] Rp1,38 Triliun di Tengah Pasar Bergejolak",
-  "deck": "MBMA berencana membeli kembali maksimal 1,465 miliar saham senilai Rp1,38 triliun pada 17 September-16 Desember 2026, memanfaatkan aturan OJK untuk kondisi pasar bergejolak.",
+  "title": "Buyback MBMA 16 Desember 2026: Periode Pelaksanaan [Rampung]",
+  "deck": "MBMA menyatakan periode pembelian kembali saham senilai maksimal Rp1,38 triliun yang berjalan 17 September-16 Desember 2026 resmi berakhir, tanpa merinci jumlah saham atau dana yang terpakai.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 September 2026",
   "isoDate": "2026-09-16T20:12:25",
@@ -146061,18 +146341,34 @@ var ARTICLES = [
   "emiten": "MBMA",
   "tags": [
    "MBMA",
-   "buyback saham",
-   "OJK",
-   "pasar modal"
+   "Buyback",
+   "Pasar Modal",
+   "OJK"
   ],
   "body": [
-   "PT Merdeka Battery Materials Tbk (MBMA) mengumumkan rencana pembelian kembali sahamnya sendiri sebanyak-banyaknya 1.465.000.000 lembar saham dengan alokasi dana maksimum Rp1,38 triliun, termasuk biaya perantara pedagang efek dan biaya lainnya. Pembelian kembali ini merujuk pada Peraturan OJK No. 13/2023 dan No. 29/2023 tentang kebijakan menjaga stabilitas pasar modal, serta Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026 yang mengizinkan emiten melakukan buyback dalam kondisi pasar yang berfluktuasi signifikan. Perseroan akan melaksanakan pembelian ini secara bertahap mulai 17 September hingga paling lambat 16 Desember 2026, atau berhenti lebih awal jika jumlah saham atau dana yang dialokasikan sudah habis terpakai.",
-   "Pembelian akan dilakukan melalui Bursa Efek Indonesia dengan menunjuk satu perusahaan efek sebagai pelaksana, pada harga yang dianggap wajar oleh perseroan sesuai ketentuan OJK. Selama periode buyback berlangsung, komisaris, direktur, pegawai, pemegang saham utama, dan pihak lain yang berpotensi memiliki akses informasi orang dalam dilarang bertransaksi atas saham MBMA, termasuk pada hari yang sama dengan penjualan saham hasil buyback oleh perseroan.",
-   "Manajemen memperkirakan aksi ini tidak akan menurunkan pendapatan maupun menambah beban pembiayaan perseroan. Dalam proyeksi proforma, laba periode berjalan yang diatribusikan ke pemilik entitas induk tetap di angka US$29,95 juta, sementara rata-rata tertimbang jumlah saham beredar turun dari 107.995.419.900 lembar menjadi 106.530.419.900 lembar, persis sebesar jumlah maksimal saham yang akan dibeli kembali. Dengan susutnya jumlah saham itu, laba per saham dasar diperkirakan tetap di level US$0,00028."
+   "PT Merdeka Battery Materials Tbk (MBMA) mengumumkan bahwa periode pelaksanaan pembelian kembali sahamnya sendiri telah selesai, menyusul keterbukaan informasi yang disampaikan pada 17 Desember 2026. Program ini berjalan sejak 17 September hingga 16 Desember 2026 sesuai jadwal yang diumumkan sebelumnya. Dalam dokumen terbaru, perseroan hanya menyatakan program telah rampung tanpa mencantumkan berapa lembar saham yang benar-benar dibeli dan berapa dana yang benar-benar terpakai dari alokasi yang disiapkan.",
+   "Rencana buyback ini sebelumnya diumumkan pada 16 September 2026, dengan batas maksimal 1.465.000.000 lembar saham dan dana maksimum Rp1,38 triliun termasuk biaya perantara pedagang efek. Dasar pelaksanaannya adalah Peraturan OJK No. 13/2023 dan No. 29/2023 tentang stabilitas pasar modal, serta Surat OJK No. S-112/D.04/2026 tanggal 9 September 2026 yang mengizinkan emiten melakukan pembelian kembali saham saat kondisi pasar sedang bergejolak.",
+   "Saat rencana ini pertama diumumkan, manajemen memproyeksikan laba periode berjalan yang diatribusikan ke pemilik entitas induk tetap di angka US$29,95 juta, sementara rata-rata tertimbang jumlah saham beredar diperkirakan turun dari 107.995.419.900 lembar menjadi 106.530.419.900 lembar jika pembelian maksimal tercapai. Dengan proyeksi itu, laba per saham dasar diperkirakan tetap di level US$0,00028. Angka-angka ini adalah proyeksi saat rencana disusun, bukan hasil realisasi aktual, karena dokumen penutupan program yang baru terbit belum mengungkap angka sebenarnya."
   ],
   "fotoAdegan": "Workers guiding heavy equipment over stacked reddish nickel ore at an open pit mining stockpile in Indonesia, overcast sky, distant hills",
-  "takeaway": "Rencana buyback ini condong positif bagi MBMA karena dana yang dipakai berasal dari kas sendiri, tidak menambah utang, dan perseroan menegaskan pendapatan maupun biaya pembiayaan tidak akan terganggu, sembari memberi sokongan permintaan di pasar saat kondisi sedang bergejolak. Yang tersentuh langsung adalah jumlah saham beredar, yaitu total lembar saham perseroan yang dipegang publik dan bisa diperdagangkan, yang berpotensi berkurang sampai 1,465 miliar lembar atau sekitar 1,4 persen dari total saat ini, sementara proyeksi laba per saham, yakni keuntungan perusahaan dibagi jumlah saham beredar, hampir tidak berubah karena porsi yang dibeli relatif kecil dibanding total saham perseroan yang mencapai lebih dari 107 miliar lembar. Dana Rp1,38 triliun yang dialokasikan juga berarti arus kas keluar dalam jumlah besar selama periode pelaksanaan, meski perseroan menyebut hal ini tidak akan mengganggu kondisi keuangannya. Yang perlu dipantau berikutnya adalah realisasi pembelian selama periode 17 September sampai 16 Desember 2026, termasuk apakah perseroan benar-benar menghabiskan seluruh alokasi dana atau menghentikan program lebih cepat setelah target saham maupun dana tercapai.",
-  "sentimen": "positif"
+  "takeaway": "Laporan penutupan program ini bersifat netral bagi MBMA, karena hanya menyatakan periode pembelian kembali saham telah berakhir tanpa mengungkap berapa lembar saham yang benar-benar dibeli dan berapa dana yang benar-benar terpakai, sehingga pasar belum bisa menilai besarnya dukungan yang sebenarnya diberikan ke sahamnya sendiri. Pos yang tersentuh tetap sama seperti saat rencana diumumkan, yaitu arus kas keluar dari dana yang dipakai untuk membeli saham, jumlah saham beredar yang berpotensi menyusut, dan laba per saham yang dihitung dari keuntungan perusahaan dibagi jumlah saham beredar itu, tiga pos yang baru bisa diukur pasti setelah ada laporan realisasi. Yang perlu dipantau berikutnya adalah laporan realisasi rinci dari MBMA, yang biasanya wajib disampaikan ke OJK dan Bursa Efek Indonesia untuk mengungkap jumlah saham dan dana yang benar-benar terpakai selama periode 17 September sampai 16 Desember 2026, meski dokumen ini sendiri belum mencantumkan tanggal batas penyampaiannya.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T20:42:24",
+    "ringkas": "MBMA umumkan periode buyback 17 September-16 Desember 2026 telah rampung, tanpa rincian jumlah saham atau dana yang terpakai.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831-20261217204226.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Berakhirnya Periode Pelaksanaan Pembelian Kembali Saham dalam Kondisi Pasar yang Berfluktuasi Secara Signifikan PT Merdeka Battery Materials Tbk"
+   }
+  ],
+  "diperbarui": "2026-12-17T20:42:24",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Periode pelaksanaan buyback saham MBMA berakhir"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "bapanas-bongkar-25-merek-beras-fortifikasi-culas",

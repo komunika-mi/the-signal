@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "adcp-akui-keterbukaan-informasi-shl-keliru-transaksi-material",
+  "category": "Aksi Korporasi",
+  "title": "ADCP Akui Keterbukaan Informasi SHL Keliru: [Transaksi Material]",
+  "deck": "ADCP mengakui keterbukaan informasi 10 Desember soal pinjaman Rp173 miliar dari ADHI keliru: nilainya ternyata setara 47,31% dari ekuitas, sehingga tergolong transaksi material.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADCP",
+   "shareholder loan",
+   "CGIF",
+   "transaksi material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E023A_9cb9ba03-c9bf-45ee-93bb-67c46d759d69-20261217204421.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-emas-rp1-72-triliun-bangun-pabrik-cil-pani",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material EMAS Rp1,72 Triliun: [Bangun] Pabrik CIL Pani",
+  "deck": "EMAS melalui anak usaha PIN meneken kontrak konstruksi fasilitas pengolahan CIL di Tambang Pani senilai Rp1,72 triliun, setara 26,59% ekuitas, efektif 16 Desember 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EMAS",
+   "Transaksi Material",
+   "Tambang Emas Pani",
+   "CIL"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_EMAS_E025B_2fda9ca9-92aa-45b0-97dc-bcacfa3c2bf9-20261217203958.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-adcp-22-des-rugi-bersih-q3-naik-ke-rp68-33-miliar",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] ADCP 22 Des: Rugi Bersih Q3 Naik ke Rp68,33 Miliar",
+  "deck": "Materi Public Expose ADCP ungkap rugi bersih kuartal III 2026 melonjak ke Rp68,33 miliar akibat beban bunga obligasi; ekuitas turun 16,4%. Paparan publik digelar daring 22 Desember 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADCP",
+   "Public Expose",
+   "Laporan Keuangan",
+   "Adhi Commuter Properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ADCP_E003_e0adb836-9d83-4e96-b880-e8bd258ff9ef-20261217203731.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bahlil-ke-jepang-kebut-investasi-blok-masela-rp364-t",
   "category": "Energi",
   "title": "Bahlil ke Jepang Kebut Investasi [Blok Masela] Rp364 T",
@@ -106,6 +154,22 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484234-pemerintah-percepat-hilirisasi-untuk-perkuat-fundamental-rupiah"
  },
  {
+  "slug": "eraa-cdh-masuk-erablue-kepemilikan-10-rampung-kuartal-i-2027",
+  "category": "Aksi Korporasi",
+  "title": "ERAA: CDH Masuk Erablue, [Kepemilikan] 10% Rampung Kuartal I 2027",
+  "deck": "CDH Investments ambil hingga 10% saham Erablue lewat penerbitan saham baru, modal Erablue naik jadi Rp805,56 miliar, transaksi ditarget rampung kuartal I 2027.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ERAA",
+   "Erablue",
+   "CDH Investments",
+   "investasi strategis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_ERAA_E019_acabc9b2-ca02-4b72-8ac3-c3bde36d5e61-20261217181815.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
   "category": "Aksi Korporasi",
   "title": "BBYB: OJK Efektifkan Christian Lesmana Jadi [Direktur Utama]",
@@ -170,6 +234,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "lapd-ekuitas-minus-rp2-68-miliar-auditor-ragukan-usaha",
+  "category": "Aksi Korporasi",
+  "title": "LAPD: Ekuitas Minus Rp2,68 Miliar, Auditor [Ragukan] Usaha",
+  "deck": "Ekuitas LAPD minus Rp2,68 miliar dan auditor menandai ketidakpastian kelangsungan usaha, setelah total aset turun 29,79% jadi Rp99,47 miliar pada Juni 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LAPD",
+   "Laporan Keuangan",
+   "Kelangsungan Usaha",
+   "PMHMETD II"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-b55d5876-a2a4-49a9-aaef-58f042a35d3f-1/FinancialStatement-2026-II-LAPD.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
   "category": "Aksi Korporasi",
   "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
@@ -183,6 +263,22 @@ var ARTICLES = [
    "RUPSLB"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_UNVR_E019_8c9a2f86-2ad5-4b8d-aae1-aa00e68d706b-20261217162338.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dr-rights-issue-ptro-168-juta-saham-waran-disesuaikan",
+  "category": "Aksi Korporasi",
+  "title": "DR: [Rights Issue] PTRO 168 Juta Saham, Waran Disesuaikan",
+  "deck": "RHB Sekuritas (DR) menyesuaikan rasio dan harga pelaksanaan waran terstruktur PTRO, menyusul rencana rights issue Petrosea senilai maksimal 168,1 juta saham baru.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "PTRO",
+   "rights issue",
+   "waran terstruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_994eb292-51a3-4619-a042-5cb2d139c269-20261217162143.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -332,6 +428,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp385-triliun-siap-buka-12000-lapangan-kerja",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "gtsi-siapkan-investasi-us-100-150-juta-untuk-infrastruktur-gas-2027",
+  "category": "Aksi Korporasi",
+  "title": "GTSI Siapkan Investasi [US$100-150 Juta] untuk Infrastruktur Gas 2027",
+  "deck": "GTSI menyiapkan belanja modal US$100-150 juta pada 2027 untuk mengonversi kapal LNG jadi FSRU dan menambah armada, setelah volume kargo LNG tumbuh 34% sepanjang 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTSI",
+   "LNG",
+   "FSRU",
+   "Public Expose"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_GTSI_E019_cd3c4e07-0036-4e73-a56a-7f7b4ff12503-20261217142403.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pnm-pangkas-bunga-kredit-perempuan-prasejahtera-ke-8",
@@ -6416,120 +6528,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_WOOD_E023A_e1c501e8-33e3-4e25-8c07-64ff3b2eafa9-20261209212507.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "mora-tanggapi-bursa-harga-saham-turun-tak-ada-kontrak-baru",
-  "category": "Aksi Korporasi",
-  "title": "MORA Tanggapi Bursa: [Harga Saham] Turun, Tak Ada Kontrak Baru",
-  "deck": "MORA menjawab permintaan penjelasan Bursa: manajemen akui tren penurunan harga saham, tapi tak ada kontrak atau perkara hukum material baru yang belum diungkap.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MORA",
-   "Ekamas Mora Republik",
-   "Bursa Efek Indonesia",
-   "Harga Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MORA_E023A_caad0c25-314b-4006-9aa6-54e93495c110-20261209210239.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmui-rencana-pengambilalihan-gpm-oleh-tunas-binatama-batal",
-  "category": "Aksi Korporasi",
-  "title": "PMUI: Rencana Pengambilalihan GPM oleh Tunas Binatama [Batal]",
-  "deck": "Tunas Binatama Lestari batalkan rencana ambil alih anak usaha PMUI, PT Graha Prima Mentari Tbk, efektif 9 Desember 2026, setelah negosiasi sejak Februari 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PMUI",
-   "akuisisi",
-   "Graha Prima Mentari",
-   "pembatalan akuisisi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E019_1c45053b-b813-4d7e-b7b1-3afda848d4a9-20261209203645.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026",
-  "category": "BUMN",
-  "title": "Dirut PNM Kindaris Raih [Penghargaan] CNBC Awards 2026",
-  "deck": "Direktur Utama PNM, Kindaris, meraih penghargaan Outstanding Leadership in Inclusive Financing di CNBC Indonesia Awards 2026 atas kontribusinya memperluas pembiayaan inklusif.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/dirut-pnm-kindaris-raih-penghargaan-cnbc-awards-2026.jpg",
-  "imageV": "mxgax6wn",
-  "tags": [
-   "PNM",
-   "CNBC Awards 2026",
-   "Kindaris",
-   "Pembiayaan Inklusif"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482815-dirut-pnm-kindaris-raih-penghargaan-outstanding-leadership-di-cnbc-awards-2026"
- },
- {
-  "slug": "public-expose-ibfn-laba-rp7-8-miliar-ekuitas-negatif-rp766-m",
-  "category": "Aksi Korporasi",
-  "title": "[Public Expose] IBFN: Laba Rp7,8 Miliar, Ekuitas Negatif Rp766 M",
-  "deck": "Dalam sesi tanya jawab Public Expose Tahunan 4 Desember 2026, manajemen IBFN mengungkap laba Rp7,8 miliar per September 2026, namun ekuitas masih negatif Rp766 miliar.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IBFN",
-   "Intan Baru Prana",
-   "ekuitas negatif",
-   "public expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IBFN_E003_fefd78ca-1cfc-419e-a75b-68f7d8f70326-20261209200735.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-ke-2-gems-rp312-per-saham-cair-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim ke-2 GEMS Rp312 per Saham, [Cair] 30 Desember",
-  "deck": "GEMS membagikan dividen interim kedua tahun buku 2026 senilai total USD100 juta atau Rp312,46 per saham, dibayar 30 Desember 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GEMS",
-   "dividen interim",
-   "Golden Energy Mines",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_GEMS_E007_1fac6333-f1c1-4938-883c-8b7f7c25b025-20261209194714.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gems-kuartal-iii-2026-aset-naik-34-jadi-us-1-61-miliar",
-  "category": "Aksi Korporasi",
-  "title": "GEMS Kuartal III 2026: [Aset] Naik 34% jadi US$1,61 Miliar",
-  "deck": "Total aset Golden Energy Mines (GEMS) naik 34,5 persen jadi US$1,61 miliar per akhir September 2026, didorong kas yang melonjak dari US$112,1 juta menjadi US$401,7 juta.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GEMS",
-   "Golden Energy Mines",
-   "laporan keuangan",
-   "batu bara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-9c3111b2-b6f9-4315-a52c-359732dc8cd7-1/FinancialStatement-2026-III-GEMS.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi",
-  "category": "Bisnis",
-  "title": "KUHAP Baru Beri Korban Pencucian Uang Hak [Ganti Rugi]",
-  "deck": "PPATK dan Kemenko Hukum mendorong pemulihan kerugian korban pencucian uang lewat sita aset dan ganti rugi berdasarkan KUHP dan KUHAP baru, walau hasil kejahatan sudah habis dipakai pelaku.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/kuhap-baru-beri-korban-pencucian-uang-hak-ganti-rugi.jpg",
-  "imageV": "mxg3dtdi",
-  "tags": [
-   "PPATK",
-   "Pencucian Uang",
-   "KUHAP",
-   "Restitusi Korban"
-  ],
-  "kreditFoto": "Pusat Pelaporan dan Analisis Transaksi Keuangan",
-  "sourceUrl": "https://www.ppatk.go.id/siaran_pers/read/1722/keadilan-tidak-berhenti-pada-pemidanaan-ppatk-dorong-pemulihan-hak-korban-kejahatan.html",
-  "sourceLabel": "Pusat Pelaporan dan Analisis Transaksi Keuangan"
  }
 ];

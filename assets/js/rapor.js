@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-16T14:12:06.283+07:00",
+ "diperbarui": "2026-12-18T02:15:50.719+07:00",
  "entri": [
+  {
+   "id": "2026-12-17-3",
+   "edisi": "2026-12-17",
+   "benang": "Celah Akses dan Perlindungan Keuangan Digital",
+   "klaim": "Akses ke layanan keuangan dan transaksi digital sudah meluas lebih cepat daripada pemahaman dan perlindungan penggunanya.",
+   "penanda": "Respons resmi OJK atas desakan evaluasi bunga pinjaman daring",
+   "tenggat": null,
+   "tenggatLabel": null,
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-17-2",
+   "edisi": "2026-12-17",
+   "benang": "Tekanan Keuangan di Emiten Kecil Kian Menumpuk",
+   "klaim": "Sinyal tekanan keuangan di emiten kecil yang muncul pada edisi kemarin berlanjut dan makin tajam, arahnya konsisten menebal ke tekanan yang makin berat.",
+   "penanda": "Hasil public expose 22 Desember, saat ADCP, DOOH, dan DPNS memaparkan rencana lanjutan mereka",
+   "tenggat": "2026-12-22",
+   "tenggatLabel": "public expose 22 Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-17-1",
+   "edisi": "2026-12-17",
+   "benang": "Investasi Asing dan Proyek Masela Menuju Keputusan Final",
+   "klaim": "Arus investasi asing ke Indonesia terus bergerak lewat beberapa jalur sekaligus, melanjutkan pola yang sudah terlihat pada edisi kemarin.",
+   "penanda": "Kabar resmi keputusan investasi akhir (final investment decision) proyek gas Masela oleh INPEX",
+   "tenggat": "2027-01-31",
+   "tenggatLabel": "paling lambat Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-16-2",
    "edisi": "2026-12-16",
@@ -1144,7 +1177,7 @@ var RAPOR = {
    "penanda": "Yang berubah konkret adalah pemerintah menambah pengawas manusia langsung di titik akhir distribusi BBM, dengan menempatkan petugas muda di 3.679 SPBU di seluruh Indonesia, dan pendaftarannya dibuka 24 Oktober sampai 1 November.",
    "tenggat": "2026-11-01",
    "tenggatLabel": "1 November 2026",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {
@@ -1557,7 +1590,7 @@ var RAPOR = {
    "penanda": "Data hunian hotel serta jumlah wisatawan asing periode September yang dirilis BPS",
    "tenggat": "2026-11-01",
    "tenggatLabel": "data hunian hotel serta jumlah wisatawan asing periode September yang dirilis BPS awal November",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

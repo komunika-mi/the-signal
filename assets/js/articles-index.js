@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
+  "category": "Aksi Korporasi",
+  "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
+  "deck": "Presiden Direktur Benjie Go Yap dan Direktur Alejandro Meinardo Jr Santos Concha mundur, efektif setelah RUPSLB 29 Januari 2027 menyetujuinya.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNVR",
+   "Unilever Indonesia",
+   "Direksi",
+   "RUPSLB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_UNVR_E019_8c9a2f86-2ad5-4b8d-aae1-aa00e68d706b-20261217162338.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dooh-public-expose-22-des-right-issue-154-78-m-saham-dilusi-95",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Public Expose 22 Des: [Right Issue] 154,78 M Saham, Dilusi 95%",
+  "deck": "RUPSLB menyetujui rights issue sebanyak-banyaknya 154,78 miliar saham dengan dilusi maksimum 95,24%, dipaparkan dalam public expose DOOH 22 Desember 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "rights issue",
+   "dilusi saham",
+   "infrastruktur AI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E003_ef64d512-197a-488d-9da0-3a5d32b18481-20261217161238.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pkpu-dan-pailit-poly-8-permohonan-ditolak-kasasi-ke-ma",
+  "category": "Aksi Korporasi",
+  "title": "[PKPU] dan Pailit POLY: 8 Permohonan Ditolak, Kasasi ke MA",
+  "deck": "POLY menghadapi 7 permohonan PKPU dan 1 permohonan pailit sejak akhir 2025, seluruhnya ditolak Pengadilan Niaga. Kasasi atas penolakan pailit kini berjalan di Mahkamah Agung.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POLY",
+   "PKPU",
+   "pailit",
+   "Asia Pacific Fibers"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_POLY_E019_288acb76-d9a5-4be1-95b4-d12b3495f856-20261217160901.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bukk-setor-modal-rp73-2-miliar-ke-bms-kepemilikan-tetap-30",
+  "category": "Aksi Korporasi",
+  "title": "BUKK Setor Modal Rp73,2 Miliar ke BMS, [Kepemilikan] Tetap 30%",
+  "deck": "Bukaka menyuntik Rp73,2 miliar ke asosiasinya PT Bumi Mineral Sulawesi agar kepemilikan 30% tidak berubah saat modal BMS ditambah Rp244 miliar.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUKK",
+   "transaksi afiliasi",
+   "BMS",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_ba954095-07a1-422f-b771-5e61ad2c349c-20261217160541.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bukk-setor-modal-rp118-75-miliar-ke-bkkms-kepemilikan-tetap-47-5",
+  "category": "Aksi Korporasi",
+  "title": "BUKK [Setor Modal] Rp118,75 Miliar ke BKKMS, Kepemilikan Tetap 47,5%",
+  "deck": "Bukaka menambah penyertaan modal Rp118,75 miliar ke afiliasinya BKKMS, kepemilikan tetap di 47,50% tanpa perubahan hak suara.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUKK",
+   "BKKMS",
+   "Transaksi Afiliasi",
+   "Penambahan Modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_83ff76f7-8f72-4678-9170-ad3b3d11ff97-20261217160512.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "direksi-dr-berganti-17-desember-presiden-direktur-thomas-nugroho",
+  "category": "Aksi Korporasi",
+  "title": "Direksi DR Berganti 17 Desember: [Presiden Direktur] Thomas Nugroho",
+  "deck": "Pemegang saham PT RHB Sekuritas Indonesia (DR) menetapkan susunan direksi baru, dipimpin Presiden Direktur Thomas Nugroho bersama enam direktur lain.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "RHB Sekuritas Indonesia",
+   "pergantian direksi",
+   "waran terstruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_17852890-454d-4333-a092-8a1a76211345-20261217152051.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dooh-terima-pinjaman-sii-rp1-88-triliun-danai-akuisisi",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Terima Pinjaman SII Rp1,88 Triliun: [Danai] Akuisisi",
+  "deck": "SII, pemegang saham pengendali DOOH, meminjamkan Rp1,88 triliun berbunga 7,5 persen per tahun untuk mendanai akuisisi saham PT Sinergi Inti Andalan Prima Tbk oleh anak usaha DOOH.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "pinjaman pemegang saham",
+   "akuisisi",
+   "utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E019_ad7f236a-ff56-4250-9d63-065ec523b09a-20261217152050.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-keuangan-dooh-kuartal-iii-2026-liabilitas-turun-56-64",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan DOOH Kuartal III 2026: [Liabilitas] Turun 56,64%",
+  "deck": "Liabilitas DOOH turun 56,64 persen jadi Rp42,29 miliar usai pelunasan utang berelasi dan pelepasan anak usaha, sementara laba inti masih tertekan dan ditopang pendapatan non-rutin Rp79 miliar.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "laporan keuangan",
+   "liabilitas",
+   "opini audit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e73fdfb4-d675-45a6-a2a6-6388c0bd219f-1/FinancialStatement-2026-III-DOOH.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026",
   "category": "Industri",
   "title": "Penjualan Mobil RI [Dekati] Target 850 Ribu Unit di 2026",
@@ -5343,15 +5471,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-bswd-10-desember-laba-bersih-melonjak-145-58",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BSWD 10 Desember: Laba Bersih [Melonjak] 145,58%",
-  "deck": "Materi public expose BSWD mengungkap laba bersih Rp81,62 miliar hingga November 2026, naik 145,58% dibanding setahun sebelumnya, didorong turunnya beban pencadangan kredit.",
+  "title": "Public Expose BSWD 15 Desember: [Free Float] Dikejar hingga 2029",
+  "deck": "Hasil public expose BSWD ungkap manajemen masih mengkaji aksi korporasi penuhi syarat free float 15% paling lambat 31 Maret 2029, serta target recovery kredit Rp50-100 miliar tahun depan.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BSWD",
-   "Bank of India Indonesia",
    "Public Expose",
-   "Kinerja Bank"
+   "Free Float",
+   "Bank of India Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BSWD_E003_8372d7d6-9cb9-4b6f-be44-a3412f088bb1-20261210183221.pdf",
   "sourceLabel": "IDX"
@@ -5504,15 +5632,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-kdsi-16-desember-laba-bersih-q3-melonjak-3-8x",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KDSI 16 Desember: [Laba Bersih] Q3 Melonjak 3,8x",
-  "deck": "Materi public expose Kedawung Setia Industrial menunjukkan laba bersih kuartal III 2026 melonjak 3,8 kali lipat menjadi Rp52,6 miliar, paparan publik digelar 16 Desember.",
+  "title": "Public Expose KDSI 16 Desember: [Free Float] Belum 15%, Tenggat 2029",
+  "deck": "Public expose 16 Desember mengungkap free float KDSI baru 12,24%, di bawah syarat 15%, dengan tenggat pemenuhan sampai 31 Maret 2029; kinerja keuangan kuartal III masih positif.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KDSI",
    "Public Expose",
-   "Laba Bersih",
-   "Dividen"
+   "Free Float",
+   "Kedawung Setia Industrial"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KDSI_E003_b6cabf97-ede8-4b94-a6e5-3150ba662937-20261210163119.pdf",
   "sourceLabel": "IDX"
@@ -5682,15 +5810,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MANG 16 Desember: [Target] Pendapatan 2026 Rp60 Miliar",
-  "deck": "PT Manggung Polahraya menargetkan pendapatan Rp60 miliar pada 2026 dan Rp80 miliar pada 2027, saat pendapatan sembilan bulan 2026 turun 33,7 persen dari realisasi penuh tahun 2025.",
+  "title": "Public Expose MANG 16 Desember: Target Rp60 M [Digenjot] Proyek KNMP",
+  "deck": "Public Expose MANG 16 Desember dihadiri 17 peserta; manajemen akui kas tipis Rp300 juta hadapi utang bank jangka pendek Rp13 miliar yang jatuh tempo kuartal I 2027.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MANG",
    "Public Expose",
    "Manggung Polahraya",
-   "kinerja keuangan"
+   "KNMP"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MANG_E003_dbb53668-5d8f-4ca4-99f9-6e082e35c4a6-20261210140328.pdf",
   "sourceLabel": "IDX"
@@ -6399,139 +6527,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PNMP_B012_1beb0c30-39d0-4b11-a407-9d0fea7ede88-20261209172650.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "mdiy-capai-1-500-toko-ekspansi-ke-surabaya-5-desember",
-  "category": "Aksi Korporasi",
-  "title": "MDIY Capai 1.500 Toko, [Ekspansi] ke Surabaya 5 Desember",
-  "deck": "MR.D.I.Y. Indonesia (MDIY) membuka toko ke-1.500 di Tunjungan Plaza 3, Surabaya, sekaligus meluncurkan program 10 bulan menuju HUT ke-10 pada 2027.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDIY",
-   "ritel",
-   "ekspansi toko",
-   "MR.D.I.Y. Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MDIY_E019_7df6c3c2-c22b-4e19-bad4-fa3a755759ba-20261209171447.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fasilitas-kredit-bali-rp414-85-miliar-mandiri-danai-pelunasan-sukuk",
-  "category": "Aksi Korporasi",
-  "title": "Fasilitas Kredit BALI Rp414,85 Miliar: [Mandiri] Danai Pelunasan Sukuk",
-  "deck": "BALI teken fasilitas kredit investasi Rp414,85 miliar dari Bank Mandiri untuk melunasi sukuk jatuh tempo, dijamin 511 menara telekomunikasi senilai Rp555,4 miliar.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BALI",
-   "Bank Mandiri",
-   "kredit investasi",
-   "sukuk"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BALI_E019_1caf7c8d-97ff-4751-a86a-5afd43415984-20261209170243.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "imfi-siapkan-rp32-285-miliar-pelunasan-obligasi-seri-c-2027",
-  "category": "Aksi Korporasi",
-  "title": "IMFI Siapkan Rp32,285 Miliar [Pelunasan] Obligasi Seri C 2027",
-  "deck": "IMFI menyiapkan dana Rp32,285 miliar untuk pelunasan pokok dan bunga ke-20 Obligasi Berkelanjutan IV Tahap III Seri C yang jatuh tempo 25 Maret 2027.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IMFI",
-   "Indomobil Finance",
-   "obligasi",
-   "pelunasan utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_IMFI_E019_f0423fa6-c180-40da-805f-fe093cd6d543-20261209165557.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nfcx-direktur-niko-navea-aquino-mundur-tunggu-rups",
-  "category": "Aksi Korporasi",
-  "title": "NFCX: Direktur Niko Navea Aquino [Mundur], Tunggu RUPS",
-  "deck": "Direktur Niko Navea Aquino mengajukan pengunduran diri efektif 7 Desember 2026; keputusan final menunggu Rapat Umum Pemegang Saham NFCX terdekat.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NFCX",
-   "pengunduran diri direktur",
-   "tata kelola perusahaan",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_NFCX_E019_41417a8d-7935-48f5-84a9-e4599a367ba7-20261209165439.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ri-ue-genjot-harmonisasi-standar-jelang-ieu-cepa-2027",
-  "category": "Global",
-  "title": "RI-UE Genjot Harmonisasi Standar Jelang IEU-CEPA [2027]",
-  "deck": "Pemerintah mempercepat harmonisasi standar teknis sebelum IEU-CEPA berlaku sementara mulai Januari 2027, ketika tarif ke Uni Eropa untuk sejumlah produk turun hingga nol persen.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "IEU-CEPA",
-   "Uni Eropa",
-   "Tarif Ekspor",
-   "Standar Teknis"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7296/jelang-implementasi-ieu-cepa-wamenko-dradjad-tekankan-transparansi-regulasi-teknis-dan-penyelarasan-standar",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang",
-  "category": "Energi",
-  "title": "Pabrik Baterai EV Senilai US$5,7 Miliar [Resmi] Beroperasi di Karawang",
-  "deck": "Presiden Prabowo meresmikan pabrik baterai kendaraan listrik CATIB di Karawang dan memulai pembangunan fasilitas pengolahan nikel di Halmahera Timur, bagian dari ekosistem investasi US$5,7 miliar.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/pabrik-baterai-ev-senilai-us-5-7-miliar-resmi-beroperasi-di-karawang.jpg",
-  "imageV": "mxfy65su",
-  "tags": [
-   "baterai EV",
-   "hilirisasi nikel",
-   "Karawang",
-   "Halmahera Timur"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/resmikan-pabrik-baterai-di-karawang-presiden-prabowo-pabrik-sudah-berdiri-produk-sudah-ada",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "pabrik-baterai-catib-karawang-diresmikan-kapasitas-15-gwh",
-  "category": "Energi",
-  "title": "Pabrik Baterai CATIB Karawang Diresmikan, Kapasitas [15 GWh]",
-  "deck": "Presiden Prabowo meresmikan pabrik baterai CATIB di Karawang, bagian investasi US$5,7 miliar untuk kapasitas 15 gigawatt-jam baterai EV dan penyimpan energi surya.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/pabrik-baterai-catib-karawang-diresmikan-kapasitas-15-gwh.jpg",
-  "imageV": "mxfy67so",
-  "tags": [
-   "Baterai",
-   "CATL",
-   "Karawang",
-   "Hilirisasi"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/rampung-1-tahun-5-bulan-sejak-groundbreaking-pabrik-baterai-catib-di-karawang-diresmikan-presiden-prabowo",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "indonesia-uni-eropa-genjot-aturan-turunan-cepa",
-  "category": "Global",
-  "title": "Indonesia-Uni Eropa Genjot [Aturan Turunan] CEPA",
-  "deck": "Pemerintah mendorong penyelesaian aturan pelaksana dan standar teknis bersama Uni Eropa agar I-EU CEPA, yang diteken 21 November 2026, bisa segera diterapkan pelaku usaha.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/indonesia-uni-eropa-genjot-aturan-turunan-cepa.jpg",
-  "imageV": "mxfy6ad5",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Kemendag",
-   "Standar Teknis"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-uni-eropa-percepat-implementasi-i-eu-cepa",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

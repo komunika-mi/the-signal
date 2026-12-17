@@ -3,6 +3,260 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
+  "category": "Aksi Korporasi",
+  "title": "UNVR: Presiden Direktur Benjie Go Yap [Mundur], RUPSLB 29 Januari",
+  "deck": "Presiden Direktur Benjie Go Yap dan Direktur Alejandro Meinardo Jr Santos Concha mundur, efektif setelah RUPSLB 29 Januari 2027 menyetujuinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:23:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_UNVR_E019_8c9a2f86-2ad5-4b8d-aae1-aa00e68d706b-20261217162338.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNVR",
+  "tags": [
+   "UNVR",
+   "Unilever Indonesia",
+   "Direksi",
+   "RUPSLB"
+  ],
+  "body": [
+   "Unilever Indonesia Tbk (UNVR) melaporkan ke Otoritas Jasa Keuangan bahwa Presiden Direktur Benjie Go Yap dan Direktur Alejandro Meinardo Jr Santos Concha mengundurkan diri dari jabatan masing-masing. Pengunduran diri ini baru berlaku efektif setelah disetujui dalam Rapat Umum Pemegang Saham, bukan langsung sejak tanggal surat diterbitkan pada 17 Desember 2026.",
+   "Menurut perusahaan, keduanya akan pindah mengemban peran di tingkat global Unilever. Benjie Go Yap akan menjadi anggota Unilever Leadership Executive dengan tanggung jawab yang lebih luas, sembari tetap mengawasi operasi Unilever di Indonesia. Perusahaan menyatakan tidak ada dampak signifikan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha akibat perubahan ini, dan menegaskan akan terus melanjutkan agenda transformasi menyeluruh.",
+   "Persetujuan atas pengunduran diri sekaligus usulan direktur pengganti akan dimintakan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada 29 Januari 2027. Surat keterbukaan informasi ini ditandatangani oleh Sekretaris Perusahaan Mario Abdi Amrillah dengan nomor referensi 019/UNVR/XII/2026."
+  ],
+  "fotoAdegan": "Workers moving boxes of packaged consumer goods inside a bright industrial warehouse, forklift in background",
+  "takeaway": "Laporan ini condong negatif bagi UNVR karena pucuk pimpinan tertinggi, Presiden Direktur, ikut mundur di tengah program transformasi yang menurut pengakuan perusahaan sendiri belum berhasil membalikkan kinerja, sementara pengganti permanennya belum diumumkan. Perubahan ini menyentuh soal kepemimpinan dan kelangsungan strategi perusahaan, bukan langsung angka ekuitas atau laba, tapi pelaku pasar tetap memperhatikannya karena eksekusi rencana pemulihan kinerja sangat bergantung pada kestabilan tim manajemen puncak. Perusahaan sendiri menyatakan tidak ada dampak signifikan terhadap operasional maupun keuangan, sehingga klaim itu perlu diuji lewat kinerja kuartal mendatang, bukan diterima begitu saja. Yang perlu dipantau adalah Rapat Umum Pemegang Saham Luar Biasa pada 29 Januari 2027, di mana pemegang saham akan memutuskan sah atau tidaknya pengunduran diri ini sekaligus siapa direktur pengganti yang diusulkan.",
+  "sentimen": "negatif",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-29",
+    "acara": "RUPSLB persetujuan pengunduran diri dan calon direktur baru"
+   }
+  ]
+ },
+ {
+  "slug": "dooh-public-expose-22-des-right-issue-154-78-m-saham-dilusi-95",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Public Expose 22 Des: [Right Issue] 154,78 M Saham, Dilusi 95%",
+  "deck": "RUPSLB menyetujui rights issue sebanyak-banyaknya 154,78 miliar saham dengan dilusi maksimum 95,24%, dipaparkan dalam public expose DOOH 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:12:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E003_ef64d512-197a-488d-9da0-3a5d32b18481-20261217161238.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "rights issue",
+   "dilusi saham",
+   "infrastruktur AI"
+  ],
+  "body": [
+   "PT Nexora Energy Infrastructure Tbk, nama baru dari PT Era Media Sejahtera Tbk dengan kode saham DOOH, akan menggelar Public Expose Tahunan 2026 pada Selasa, 22 Desember 2026 pukul 14.00 WIB secara daring. Materi yang disampaikan ke Bursa Efek Indonesia lewat surat bernomor 088/CORSEC.PUBEX/NXR/XII/2026 yang ditandatangani Direktur Utama Vicktor Aritonang memaparkan transformasi Perseroan dari bisnis media iklan luar ruang menjadi platform energi, pusat data, dan infrastruktur AI, sekaligus merinci agenda rights issue yang sudah disetujui pemegang saham.",
+   "Dari sisi keuangan, pendapatan sembilan bulan 2026 tercatat Rp101,9 miliar, turun 17,3 persen dibanding Rp123,2 miliar pada periode sama 2025, dengan iklan luar ruang masih jadi andalan sebesar Rp90,2 miliar atau 88,5 persen dari total pendapatan, disumbang pelanggan utama grup Folago sebesar 45,4 persen dan Telemedia 10,4 persen. Pendapatan konsultasi anjlok dari Rp27,5 miliar menjadi Rp1,8 miliar karena kontrak 2025 sudah selesai, sementara lini merchandise dan event tumbuh. Laba usaha justru berubah jadi rugi Rp8,7 miliar dari sebelumnya untung Rp11,7 miliar, namun laba bersih melonjak ke Rp67 miliar dari Rp5,5 miliar karena ada pos pendapatan lain-lain neto sebesar Rp93,7 miliar. Laba per saham tercatat Rp9,23 dibanding Rp0,88 setahun sebelumnya. Di neraca, kas naik 62,7 persen jadi Rp222,6 miliar, total liabilitas turun 60,7 persen jadi Rp38,4 miliar, dan total ekuitas naik 26,1 persen jadi Rp313,2 miliar, sehingga rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,12 kali.",
+   "Transformasi ini dipicu masuknya PT Sinergi Internasional Investama (SII) sebagai pengendali baru dengan 51,00 persen saham sejak 30 Juli 2026, menggantikan PT Prambanan Investasi Sukses, yang kemudian diikuti tender offer wajib pada 5 Oktober sampai 3 November 2026 atas 33,91 persen saham publik tanpa ada pemegang saham yang melepas sahamnya. RUPSLB 9 November 2026 menyetujui nama dan logo baru, domisili di Jakarta Barat, penambahan KBLI perusahaan induk, kenaikan modal dasar dari Rp245 miliar menjadi Rp3 triliun, pinjaman dari SII hingga Rp5 triliun, akuisisi 6,685 miliar saham atau 29,88 persen PT Sinergi Inti Andalan Prima Tbk oleh anak usaha Perseroan, serta rencana rights issue atau PMHMETD I. Rights issue ini akan menerbitkan saham baru sebanyak-banyaknya 154,78 miliar lembar bernilai nominal Rp10 disertai Waran Seri II, dengan potensi dilusi maksimum 95,24 persen bila pemegang saham tidak menebus haknya. Dana hasil rights issue rencananya dipakai melunasi pinjaman SII yang sudah cair Rp2 triliun dari plafon Rp5 triliun, serta membiayai ekspansi pusat data AI, jaringan fiber, dan pembangkit energi hijau. Harga pelaksanaan akan ditetapkan Direksi dan diumumkan dalam Prospektus, dengan batas pelaksanaan paling lambat 12 bulan sejak RUPSLB."
+  ],
+  "fotoAdegan": "Workers installing rows of solar panels at a large solar farm, transmission towers in the background, West Java hillside, midday light.",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama karena rencana rights issue (PMHMETD I) membuka potensi dilusi hingga 95,24 persen jika mereka tidak ikut menebus jatah sahamnya, sementara lonjakan laba bersih dua belas kali lipat ternyata bukan dari bisnis inti, yang justru mencatat rugi usaha Rp8,7 miliar, melainkan dari pos pendapatan lain-lain sekali jalan senilai Rp93,7 miliar. Yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu saham baru diterbitkan sebanyak-banyaknya 154,78 miliar lembar, kue kepemilikan pemegang saham lama otomatis mengecil dan laba yang sama akan dibagi ke jumlah saham yang jauh lebih banyak, meski di sisi lain ekuitas Perseroan sudah naik 26,1 persen dan utangnya turun tajam berkat modal yang masuk dari pengendali baru. Pelaku pasar juga perlu mencermati bahwa dana rights issue ini akan dipakai melunasi pinjaman dari pengendali sendiri, SII, bukan murni dana segar dari luar. Yang perlu dipantau berikutnya adalah efektifnya pernyataan pendaftaran PMHMETD I di OJK dan harga pelaksanaan yang baru akan diumumkan Direksi lewat Prospektus, karena RUPSLB mematok batas pelaksanaan paling lambat 12 bulan sejak 9 November 2026, serta pemaparan lebih rinci dalam public expose pada 22 Desember 2026.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-07-30",
+    "acara": "SII resmi jadi pengendali baru dengan 51% saham DOOH"
+   },
+   {
+    "tanggal": "2026-11-09",
+    "acara": "RUPSLB menyetujui nama baru dan rencana rights issue PMHMETD I"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Public expose tahunan, pemaparan kinerja dan rights issue"
+   }
+  ]
+ },
+ {
+  "slug": "pkpu-dan-pailit-poly-8-permohonan-ditolak-kasasi-ke-ma",
+  "category": "Aksi Korporasi",
+  "title": "[PKPU] dan Pailit POLY: 8 Permohonan Ditolak, Kasasi ke MA",
+  "deck": "POLY menghadapi 7 permohonan PKPU dan 1 permohonan pailit sejak akhir 2025, seluruhnya ditolak Pengadilan Niaga. Kasasi atas penolakan pailit kini berjalan di Mahkamah Agung.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:08:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_POLY_E019_288acb76-d9a5-4be1-95b4-d12b3495f856-20261217160901.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POLY",
+  "tags": [
+   "POLY",
+   "PKPU",
+   "pailit",
+   "Asia Pacific Fibers"
+  ],
+  "body": [
+   "Asia Pacific Fibers Tbk (POLY) melaporkan ke Bursa Efek Indonesia bahwa sejak akhir 2025 hingga 16 Desember 2026 perusahaan telah menghadapi tujuh kali permohonan penundaan kewajiban pembayaran utang (PKPU) dan satu kali permohonan pailit. Seluruh permohonan tersebut ditolak oleh majelis hakim Pengadilan Niaga. Atas penolakan permohonan pailit itu, kasasi sedang diajukan ke Mahkamah Agung.",
+   "Dari delapan permohonan tersebut, empat PKPU diajukan oleh PT Multikarsa Investama dari Grup Texmaco dengan mengikutsertakan PT Bina Prima Perdana sebagai kreditur lain, dan semuanya ditolak. Satu PKPU dan satu permohonan pailit diajukan oleh kurator PT Texmaco Jaya Tbk, yang berstatus anak usaha POLY sendiri dan sedang dalam proses pailit, juga dengan mengikutsertakan PT Bina Prima Perdana. Kedua permohonan itu ditolak, dan kurator Texmaco Jaya kini mengajukan kasasi atas penolakan permohonan pailit ke Mahkamah Agung, yang masih berproses. Dua PKPU lain diajukan oleh pemohon lain dan juga ditolak.",
+   "Dalam laporannya, manajemen POLY yang diwakili Tunaryo menyatakan rangkaian permohonan tersebut tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Rows of synthetic fiber spools on an industrial textile factory floor, workers in uniforms inspecting machinery, overcast daylight",
+  "takeaway": "Laporan ini condong negatif bagi POLY, bukan karena hasilnya (semua permohonan ditolak), melainkan karena polanya: delapan kali dalam setahun terakhir berbagai kreditur, termasuk kurator anak usahanya sendiri yang sudah pailit, mencoba membawa perseroan ke PKPU atau pailit, pola yang biasanya muncul saat kemampuan bayar utang dipertanyakan pasar. Ini menambah konteks pada laporan Public Expose POLY awal Desember yang sudah mengonfirmasi ekuitas negatif, yaitu kondisi di mana total utang perusahaan melebihi total asetnya, sehingga rangkaian gugatan ini memperkuat gambaran tekanan keuangan yang sama, bukan peristiwa yang berdiri sendiri. Yang perlu dipantau selanjutnya adalah putusan kasasi di Mahkamah Agung atas penolakan permohonan pailit yang diajukan kurator PT Texmaco Jaya Tbk, karena jika putusan Pengadilan Niaga dibatalkan di tingkat kasasi, status pailit anak usaha itu bisa kembali membuka risiko hukum bagi perseroan.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Permohonan PKPU dan Pailit"
+ },
+ {
+  "slug": "bukk-setor-modal-rp73-2-miliar-ke-bms-kepemilikan-tetap-30",
+  "category": "Aksi Korporasi",
+  "title": "BUKK Setor Modal Rp73,2 Miliar ke BMS, [Kepemilikan] Tetap 30%",
+  "deck": "Bukaka menyuntik Rp73,2 miliar ke asosiasinya PT Bumi Mineral Sulawesi agar kepemilikan 30% tidak berubah saat modal BMS ditambah Rp244 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:05:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_ba954095-07a1-422f-b771-5e61ad2c349c-20261217160541.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUKK",
+  "tags": [
+   "BUKK",
+   "transaksi afiliasi",
+   "BMS",
+   "penambahan modal"
+  ],
+  "body": [
+   "Bukaka Teknik Utama (BUKK) menambah penyertaan modalnya di PT Bumi Mineral Sulawesi (BMS), perusahaan asosiasi yang bergerak di industri dan perdagangan logam serta bijih logam. Berdasarkan akta keputusan pemegang saham BMS tertanggal 15 Desember 2026 yang dibuat Notaris Didiek Hartanto, modal dasar BMS dinaikkan dari Rp2 triliun menjadi Rp3 triliun, sementara modal ditempatkan dan disetor naik dari Rp1,72 triliun menjadi Rp1,96 triliun, atau bertambah Rp244 miliar.",
+   "Penambahan modal itu diambil secara proporsional oleh seluruh pemegang saham BMS. BUKK mengambil bagian 73.200 lembar saham baru senilai Rp73,2 miliar secara tunai, sehingga kepemilikannya di BMS naik dari 514.980 lembar saham (Rp514,98 miliar) menjadi 588.180 lembar saham (Rp588,18 miliar), dengan persentase kepemilikan tetap di 30%. Tiga pemegang saham BMS lainnya juga menambah modal sesuai porsinya: PT Hadji Kalla menyetor Rp115,778 miliar untuk porsi 47,45%, PT Barkahraya Utama menyetor Rp48,8 miliar untuk porsi 20%, dan PT Bumi Sarana Utama menyetor Rp6,222 miliar untuk porsi 2,55%.",
+   "Bukaka menyebut transaksi ini sebagai transaksi afiliasi menurut POJK 42/2020 karena BUKK dan BMS memiliki anggota direksi dan/atau komisaris yang sama. Namun karena transaksi dilakukan untuk mempertahankan persentase kepemilikan dan penyertaan BUKK di BMS sudah berjalan lebih dari satu tahun, perusahaan tidak wajib menempuh prosedur keterbukaan tambahan maupun memakai jasa penilai independen. Nilai penyertaan Rp73,2 miliar itu juga disebut di bawah 20% dari ekuitas BUKK sehingga tidak tergolong transaksi material menurut POJK 17/2020."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting stacked metal ore stockpiles at an open industrial yard, dusty afternoon light",
+  "takeaway": "Laporan ini netral bagi BUKK: penambahan modal ke BMS dilakukan secara proporsional sehingga kepemilikan dan hak suara perusahaan tetap 30%, tidak ada dilusi atau penguatan posisi yang bisa dibaca sebagai sinyal arah. Yang tersentuh adalah arus kas, karena BUKK mengeluarkan uang tunai Rp73,2 miliar untuk ikut menyuntik modal, dana yang sebelumnya bisa dipakai untuk keperluan lain kini terkunci sebagai penyertaan di perusahaan asosiasi. Perusahaan sendiri menegaskan nilai transaksi di bawah 20% dari ekuitasnya sehingga tidak masuk kategori transaksi material, dan karena BUKK sudah memegang saham BMS lebih dari setahun, prosedur keterbukaan tambahan maupun penilai independen tidak diwajibkan. Yang perlu dipantau selanjutnya adalah kinerja usaha BMS di sektor logam dan bijih logam, karena manfaat ekonomis dari tambahan penyertaan ini sepenuhnya bergantung pada hasil usaha BMS, dan BUKK berjanji membuka informasi lebih lanjut jika ada perkembangan material berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan Modal Dasar serta Modal Ditempatkan dan Disetor pada PT Bumi Mineral Sulawesi"
+ },
+ {
+  "slug": "bukk-setor-modal-rp118-75-miliar-ke-bkkms-kepemilikan-tetap-47-5",
+  "category": "Aksi Korporasi",
+  "title": "BUKK [Setor Modal] Rp118,75 Miliar ke BKKMS, Kepemilikan Tetap 47,5%",
+  "deck": "Bukaka menambah penyertaan modal Rp118,75 miliar ke afiliasinya BKKMS, kepemilikan tetap di 47,50% tanpa perubahan hak suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:05:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUKK_E019_83ff76f7-8f72-4678-9170-ad3b3d11ff97-20261217160512.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUKK",
+  "tags": [
+   "BUKK",
+   "BKKMS",
+   "Transaksi Afiliasi",
+   "Penambahan Modal"
+  ],
+  "body": [
+   "PT Bukaka Teknik Utama Tbk (BUKK) menambah penyertaan modalnya di PT Bukaka Mandiri Sejahtera (BKKMS) senilai Rp118,75 miliar, berdasarkan keputusan pemegang saham BKKMS tertanggal 15 Desember 2026. Dengan tambahan ini, kepemilikan BUKK di BKKMS naik dari 71.250 lembar saham senilai Rp71,25 miliar menjadi 190.000 lembar saham senilai Rp190 miliar, namun persentase kepemilikannya tetap di 47,50 persen karena seluruh pemegang saham menyetor secara proporsional.",
+   "Transaksi ini merupakan bagian dari penambahan modal dasar BKKMS dari Rp600 miliar menjadi Rp1 triliun, serta modal ditempatkan dan disetor dari Rp150 miliar menjadi Rp400 miliar, atau bertambah Rp250 miliar. Dua pemegang saham lain, PT Barkahraya Utama dan PT Bumi Mineral Sulawesi, masing-masing ikut menyetor secara proporsional sehingga kepemilikan mereka juga tidak berubah, yakni 22,50 persen dan 30,00 persen. BKKMS bergerak di bidang industri dan perdagangan logam dan bijih logam, berkedudukan di Kabupaten Bogor.",
+   "Karena BUKK dan BKKMS memiliki anggota direksi dan/atau komisaris yang sama, transaksi ini tergolong transaksi afiliasi berdasarkan POJK 42/2020. Perseroan tidak wajib menjalani prosedur transaksi afiliasi, termasuk penggunaan penilai independen, karena penyertaan ini dilakukan untuk mempertahankan persentase kepemilikan yang sudah dipegang lebih dari setahun. Nilai penyertaan Rp118,75 miliar juga berada di bawah 20 persen dari ekuitas perseroan, sehingga tidak masuk kategori transaksi material menurut POJK 17/2020."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting stacked metal ingots at an industrial smelting yard, early morning light",
+  "takeaway": "Laporan ini netral bagi BUKK: penambahan modal ke BKKMS dilakukan secara proporsional sehingga kepemilikan dan hak suara perusahaan tetap di 47,50 persen, tidak ada dilusi maupun penguatan posisi. Yang tersentuh adalah pos investasi pada entitas asosiasi di neraca BUKK, karena kas sebesar Rp118,75 miliar keluar untuk menambah nilai penyertaan itu, bukan pos laba per saham sebab tidak ada penerbitan saham baru oleh BUKK sendiri. Transaksi ini juga dikecualikan dari kewajiban memakai penilai independen karena nilainya di bawah seperlima ekuitas BUKK dan sekadar mempertahankan porsi kepemilikan yang sudah dipegang lebih dari setahun. Yang perlu dipantau selanjutnya adalah terbitnya akta notaris resmi atas keputusan BKKMS ini, serta kemungkinan keterbukaan informasi lanjutan jika ada perkembangan material berikutnya seperti yang dijanjikan perseroan.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan Modal Dasar serta Modal Ditempatkan dan Disetor pada PT Bukaka Mandiri Sejahtera",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Keputusan pemegang saham BKKMS menyetujui penambahan modal"
+   }
+  ]
+ },
+ {
+  "slug": "direksi-dr-berganti-17-desember-presiden-direktur-thomas-nugroho",
+  "category": "Aksi Korporasi",
+  "title": "Direksi DR Berganti 17 Desember: [Presiden Direktur] Thomas Nugroho",
+  "deck": "Pemegang saham PT RHB Sekuritas Indonesia (DR) menetapkan susunan direksi baru, dipimpin Presiden Direktur Thomas Nugroho bersama enam direktur lain.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T15:20:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DR_E019_17852890-454d-4333-a092-8a1a76211345-20261217152051.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "RHB Sekuritas Indonesia",
+   "pergantian direksi",
+   "waran terstruktur"
+  ],
+  "body": [
+   "PT RHB Sekuritas Indonesia, penerbit waran terstruktur dengan kode DR, mengumumkan perubahan susunan direksi yang berlaku efektif 17 Desember 2026. Susunan baru terdiri atas Thomas Nugroho sebagai Presiden Direktur, serta enam direktur yaitu Wiyanto Saadah, Michael Wilson Setjoadi, Zhao Zhanpeng, Luthfi Taufiq, Gavin Muid Jusuf, dan Sim Seng Tey.",
+   "Keputusan ini berasal dari keputusan para pemegang saham perseroan pada 30 November 2026, yang dituangkan dalam Akta Pernyataan Keputusan Para Pemegang Saham Nomor 40 tertanggal 10 Desember 2026 di hadapan notaris Yulia, S.H. di Jakarta Selatan. Perubahan tersebut sudah dicatat oleh Kementerian Hukum dan Hak Asasi Manusia melalui surat penerimaan pemberitahuan tertanggal 14 Desember 2026 dan terdaftar dalam Daftar Perseroan dengan nomor AHU-0350856.AH.01.11.TAHUN 2026.",
+   "Pengumuman ini wajib disampaikan karena RHB Sekuritas Indonesia berstatus Penerbit Waran Terstruktur, mengacu pada Peraturan OJK Nomor 8/POJK.04/2021 tentang Waran Terstruktur dan ketentuan Bursa Efek Indonesia Nomor I-P tentang Pencatatan Waran Terstruktur. Dokumen tidak menyebutkan susunan direksi sebelumnya maupun alasan pergantian."
+  ],
+  "fotoAdegan": "Glass office towers in Jakarta's SCBD business district at dusk, street traffic blurred in the foreground",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia karena isinya sebatas pencatatan pergantian direksi hasil keputusan pemegang saham, tanpa indikasi gejolak internal atau pencapaian bisnis yang mengubah kondisi keuangan perusahaan. Pergantian direksi semacam ini tidak langsung menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, yang berubah adalah siapa yang mengambil keputusan strategis perusahaan ke depan, termasuk kebijakan penerbitan dan pengelolaan waran terstruktur yang beredar di bursa. Yang perlu dipantau selanjutnya adalah apakah direksi baru ini membawa perubahan arah bisnis atau kebijakan waran terstruktur, mengingat dokumen ini belum menyebut agenda RUPS berikutnya atau rencana aksi korporasi susulan.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya PERUBAHAN SUSUNAN DIREKSI PT RHB SEKURITAS INDONESIA"
+ },
+ {
+  "slug": "dooh-terima-pinjaman-sii-rp1-88-triliun-danai-akuisisi",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Terima Pinjaman SII Rp1,88 Triliun: [Danai] Akuisisi",
+  "deck": "SII, pemegang saham pengendali DOOH, meminjamkan Rp1,88 triliun berbunga 7,5 persen per tahun untuk mendanai akuisisi saham PT Sinergi Inti Andalan Prima Tbk oleh anak usaha DOOH.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T15:20:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E019_ad7f236a-ff56-4250-9d63-065ec523b09a-20261217152050.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "pinjaman pemegang saham",
+   "akuisisi",
+   "utang"
+  ],
+  "body": [
+   "PT Sinergi Internasional Investama (SII), pemegang saham pengendali PT Nexora Energy Infrastructure Tbk (DOOH) dengan kepemilikan 51 persen, menandatangani Perjanjian Hutang Pemegang Saham dengan DOOH pada 13 November 2026. Dalam perjanjian itu, SII memberikan pinjaman sebesar Rp1,88 triliun kepada DOOH dengan bunga 7,5 persen per tahun dan jangka waktu pembayaran sampai 1 September 2036.",
+   "Dana pinjaman itu akan dipakai untuk mendanai rencana pengambilalihan saham PT Sinergi Inti Andalan Prima Tbk oleh PT Cakrawala Nexus Investama, anak usaha DOOH, dari PT Abadi Kreasi Unggul Nusantara. Perjanjian ini merupakan bagian dari fasilitas pinjaman pemegang saham yang lebih besar, yang disepakati SII dan DOOH sejak 1 September 2026 dengan plafon total Rp5 triliun, sehingga pencairan Rp1,88 triliun ini baru sebagian dari batas pinjaman yang tersedia.",
+   "Transaksi ini sudah disetujui Rapat Umum Pemegang Saham Luar Biasa DOOH pada 9 November 2026, sebagaimana tercatat dalam akta notaris Rini Yulianti di Jakarta Timur. Kewajaran transaksi juga sudah dinilai oleh Kantor Jasa Penilai Publik Toha, Okky, Heru dan Rekan dalam laporan pendapat kewajaran yang terbit 29 Oktober 2026, merevisi laporan sebelumnya pada 29 September 2026. Manajemen menyatakan pinjaman ini menambah kewajiban perusahaan berupa utang pokok dan bunga, namun tidak diperkirakan berdampak negatif material terhadap kelangsungan usaha."
+  ],
+  "fotoAdegan": "Technicians installing a large outdoor digital billboard frame on a city street scaffold at dusk, screen switched off",
+  "takeaway": "Laporan ini condong negatif bagi DOOH karena menambah beban utang dalam jumlah besar, di tengah rencana rights issue dengan dilusi hingga 95 persen yang sudah diumumkan sebelumnya, tanda perusahaan membutuhkan pendanaan besar dari dua arah sekaligus, utang dan modal baru. Pos yang tersentuh adalah kewajiban atau utang perusahaan di neraca dan beban bunga tahunan: pinjaman Rp1,88 triliun berbunga 7,5 persen berarti DOOH harus menyisihkan sekitar Rp141 miliar per tahun hanya untuk bunga, sebelum cicilan pokoknya, dan ini mengurangi laba bersih yang bisa dinikmati pemegang saham. Di sisi lain, pinjaman ini datang dari pemegang saham pengendali sendiri, bukan bank, dan sudah melalui restu RUPSLB serta penilai independen, sehingga risikonya berbeda dari utang ke pihak ketiga. Yang perlu dipantau selanjutnya adalah realisasi pengambilalihan saham PT Sinergi Inti Andalan Prima Tbk oleh anak usaha DOOH, karena sampai akuisisi itu rampung, manfaat dari pinjaman besar ini belum terlihat di kinerja perusahaan, sementara jatuh tempo pembayaran pinjaman sendiri baru pada 1 September 2036.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perjanjian Hutang Pemegang Saham",
+  "jadwal": [
+   {
+    "tanggal": "2036-09-01",
+    "acara": "Jatuh tempo pembayaran pinjaman pemegang saham dari SII"
+   }
+  ]
+ },
+ {
+  "slug": "laporan-keuangan-dooh-kuartal-iii-2026-liabilitas-turun-56-64",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Keuangan DOOH Kuartal III 2026: [Liabilitas] Turun 56,64%",
+  "deck": "Liabilitas DOOH turun 56,64 persen jadi Rp42,29 miliar usai pelunasan utang berelasi dan pelepasan anak usaha, sementara laba inti masih tertekan dan ditopang pendapatan non-rutin Rp79 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T15:12:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-e73fdfb4-d675-45a6-a2a6-6388c0bd219f-1/FinancialStatement-2026-III-DOOH.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "laporan keuangan",
+   "liabilitas",
+   "opini audit"
+  ],
+  "body": [
+   "PT Era Media Sejahtera Tbk (DOOH) menyampaikan laporan keuangan konsolidasian interim yang telah diaudit untuk periode sembilan bulan hingga 30 September 2026. Auditor independen, KAP Kanaka Puradiredja, Suhartono dengan partner penandatangan Christiadi Tjahnadi, memberikan opini wajar tanpa modifikasian atas laporan tersebut pada 7 Desember 2026. Total aset perusahaan naik tipis menjadi Rp351,55 miliar per akhir September 2026, dari Rp345,97 miliar pada akhir Desember 2025, didorong oleh kas dan setara kas yang melonjak menjadi Rp222,64 miliar dari Rp136,87 miliar.",
+   "Dalam surat terpisah ke Bursa Efek Indonesia tertanggal 7 Desember 2026, manajemen menjelaskan bahwa total liabilitas perusahaan turun 56,64 persen dibandingkan posisi akhir tahun sebelumnya, dari sekitar Rp97,53 miliar menjadi sekitar Rp42,29 miliar. Penurunan ini terutama berasal dari pelunasan utang kepada pihak berelasi, yang di neraca tercatat anjlok dari Rp35,37 miliar menjadi tinggal Rp40 juta, serta dampak pelepasan salah satu entitas anak. Pelepasan anak usaha itu juga terlihat dari aset tetap perusahaan yang menyusut tajam dari Rp62,07 miliar menjadi Rp14,07 miliar, dan total aset tidak lancar yang turun dari Rp64,94 miliar menjadi Rp15,39 miliar.",
+   "Auditor menyoroti dua hal utama dalam pemeriksaannya. Pertama, bisnis inti perusahaan sebenarnya mencatat rugi usaha Rp9,40 miliar sepanjang periode berjalan, namun perusahaan membukukan pendapatan lain-lain Rp79,02 miliar dari pengembalian (refund) atas biaya yang sebelumnya sudah dibebankan pada periode lalu, sehingga laba periode berjalan tetap positif. Kedua, auditor memeriksa pengakuan pendapatan Rp101,94 miliar yang berasal dari empat lini bisnis, yaitu periklanan, konsultasi, acara dan pameran, serta merchandise, karena sebagian pendapatan diakui secara bertahap selama periode pemberian jasa."
+  ],
+  "fotoAdegan": "Technicians on a lift repairing a large digital billboard screen on a city rooftop at dusk, distant wide angle shot.",
+  "takeaway": "Laporan ini campuran bagi DOOH sehingga penilaiannya netral: neraca mengempis utangnya secara signifikan dan kas bertambah banyak, tapi laba yang dibukukan sebagian besar berasal dari pendapatan sekali jadi, bukan dari bisnis inti yang justru masih rugi. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dan utang yang menjadi hak pemegang saham, yang kemungkinan membesar karena utang turun tajam sementara aset nyaris tidak berubah; ada juga laba per saham, ukuran laba dibagi jumlah saham beredar, yang ikut terdongkrak oleh pendapatan non-rutin tadi sehingga belum tentu mencerminkan kemampuan bisnis iklan dan acara perusahaan menghasilkan uang secara berkelanjutan. Auditor sendiri menjadikan dua hal ini sebagai perhatian utama pemeriksaan, yakni keabsahan pengakuan pendapatan refund tersebut dan ketepatan pengakuan pendapatan dari lini iklan, acara, serta merchandise. Yang perlu dipantau pemegang saham adalah apakah laporan tahunan auditan periode penuh 2026 masih menunjukkan rugi usaha dari bisnis inti setelah pendapatan non-rutin ini tidak berulang lagi.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
   "slug": "penjualan-mobil-ri-dekati-target-850-ribu-unit-di-2026",
   "category": "Industri",
   "title": "Penjualan Mobil RI [Dekati] Target 850 Ribu Unit di 2026",
@@ -10258,8 +10512,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bswd-10-desember-laba-bersih-melonjak-145-58",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BSWD 10 Desember: Laba Bersih [Melonjak] 145,58%",
-  "deck": "Materi public expose BSWD mengungkap laba bersih Rp81,62 miliar hingga November 2026, naik 145,58% dibanding setahun sebelumnya, didorong turunnya beban pencadangan kredit.",
+  "title": "Public Expose BSWD 15 Desember: [Free Float] Dikejar hingga 2029",
+  "deck": "Hasil public expose BSWD ungkap manajemen masih mengkaji aksi korporasi penuhi syarat free float 15% paling lambat 31 Maret 2029, serta target recovery kredit Rp50-100 miliar tahun depan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T18:32:19",
@@ -10268,21 +10522,36 @@ var ARTICLES = [
   "emiten": "BSWD",
   "tags": [
    "BSWD",
-   "Bank of India Indonesia",
    "Public Expose",
-   "Kinerja Bank"
+   "Free Float",
+   "Bank of India Indonesia"
   ],
   "body": [
-   "Bank of India Indonesia Tbk (BSWD) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 10 Desember 2026. Penyampaian ini merujuk pada rencana pelaksanaan public expose yang sudah diajukan perseroan melalui surat tertanggal 1 Desember 2026. Materi yang disusun direksi, dengan Direktur Utama K S B Chandramouli, memaparkan kinerja keuangan bank per November 2026 dibandingkan periode yang sama tahun sebelumnya.",
-   "Laba bersih BSWD tercatat Rp81,62 miliar hingga November 2026, melonjak 145,58 persen dari Rp33,24 miliar pada November 2025. Lonjakan ini terutama ditopang oleh turunnya beban pencadangan kerugian kredit (CKPN) sebesar 70,73 persen menjadi Rp44,74 miliar. Di sisi lain, pendapatan bunga bersih relatif stagnan di Rp257,16 miliar, sementara pendapatan operasional lain anjlok 87,89 persen menjadi Rp9,99 miliar akibat beban operasional yang naik 10,19 persen menjadi Rp117,91 miliar.",
-   "Total aset BSWD naik 4,75 persen menjadi Rp7,27 triliun per November 2026. Penyaluran kredit tumbuh 17,59 persen menjadi Rp4,92 triliun, tetapi dana pihak ketiga justru turun 3,62 persen menjadi Rp3,28 triliun karena deposito susut 6,52 persen meski tabungan dan giro (CASA) naik 10,20 persen. Akibatnya, rasio kredit terhadap dana pihak ketiga (LDR) melonjak dari 122,98 persen menjadi 150,04 persen. Rasio kecukupan modal (CAR) turun dari 88,68 persen menjadi 81,25 persen, sementara rasio kredit bermasalah (NPL gross) membaik dari 6,12 persen menjadi 4,82 persen dan NPL net dari 4,94 persen menjadi 3,06 persen.",
-   "Materi ini juga memuat struktur pemegang saham BSWD, dengan Bank of India selaku pengendali menguasai 90,96 persen atau 3.355.488.000 saham, PT Panca Mantra Jaya memegang 1,44 persen atau 52.974.500 saham, dan publik memegang 7,60 persen atau 280.404.345 saham. Selain Chandramouli, jajaran direksi terdiri dari Amit Kumar Singh sebagai Direktur Bisnis, Carolina Dina Rusdiana sebagai Direktur Operasional, Dennis Kusuma Halim sebagai Direktur Kepatuhan, dan Rahmat Hendratama sebagai Direktur Keuangan, dengan Ashok Kumar Pathak menjabat Komisaris Utama. Materi itu juga mencatat bahwa Fitch Ratings Indonesia memberikan peringkat A+(idn) dengan outlook positif kepada BSWD pada 1 Oktober 2026."
+   "Bank of India Indonesia Tbk (BSWD) menyampaikan laporan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 17 Desember 2026, merujuk pelaksanaan acara pada Selasa, 15 Desember 2026 yang dihadiri 8 partisipan di luar direksi dan karyawan perseroan. Dalam sesi tanya jawab, manajemen mengungkapkan bahwa kapitalisasi pasar BSWD per 31 Maret 2026 masih di bawah Rp5 triliun, sehingga perseroan mendapat tenggat hingga 31 Maret 2029 untuk memenuhi ketentuan kepemilikan saham publik minimal (free float) 15 persen dari Bursa Efek Indonesia. Manajemen menyebut masih mengkaji bentuk aksi korporasi yang akan ditempuh bersama pemegang saham, namun belum bisa mengungkap detailnya saat ini.",
+   "Soal sumber pendapatan tambahan, manajemen memperkirakan kontribusi pendapatan dari penagihan kredit yang sudah dihapus buku (recovery) bisa mencapai Rp50 miliar hingga Rp100 miliar tahun depan dalam skenario optimistis, meski tahun ini kontribusinya belum signifikan terhadap total pendapatan. Manajemen menegaskan recovery bersifat tidak berulang setiap tahun, sehingga fokus utama tetap pada pendapatan bunga dan pendapatan berbasis biaya dari transaksi nasabah sebagai sumber laba yang lebih bisa diandalkan. Terkait kredit bermasalah, manajemen menyebut rasio NPL net 3,06 persen banyak disumbang nasabah sektor tekstil yang terimbas persaingan usaha dan debitur yang masih terdampak pandemi Covid-19, dengan penyelesaiannya bergantung pada pulihnya pasar properti tempat sebagian agunan kredit itu berada.",
+   "Laporan ini melanjutkan materi Public Expose yang disampaikan BSWD pada 10 Desember 2026, yang memaparkan laba bersih perseroan melonjak 145,58 persen menjadi Rp81,62 miliar hingga November 2026, dibandingkan Rp33,24 miliar pada November 2025. Kenaikan itu terutama didorong oleh turunnya beban pencadangan kerugian kredit (CKPN) sebesar 70,73 persen menjadi Rp44,74 miliar, sementara pendapatan bunga bersih relatif stagnan di Rp257,16 miliar dan pendapatan operasional lain anjlok 87,89 persen menjadi Rp9,99 miliar akibat kenaikan beban operasional 10,19 persen.",
+   "Dari sisi neraca, total aset BSWD naik 4,75 persen menjadi Rp7,27 triliun per November 2026, dengan penyaluran kredit tumbuh 17,59 persen menjadi Rp4,92 triliun, sedangkan dana pihak ketiga turun 3,62 persen menjadi Rp3,28 triliun karena deposito susut meski tabungan dan giro naik. Akibatnya rasio kredit terhadap dana pihak ketiga (LDR) melonjak ke 150,04 persen, sementara rasio kecukupan modal (CAR) turun ke 81,25 persen namun masih jauh di atas syarat minimum otoritas. Bank of India selaku pengendali menguasai 90,96 persen saham BSWD, PT Panca Mantra Jaya 1,44 persen, dan publik 7,60 persen."
   ],
   "fotoAdegan": "Bank teller assisting a customer at a counter inside a modern Jakarta bank branch, soft morning daylight",
-  "takeaway": "Secara keseluruhan sinyal dari materi ini netral: laba bersih yang melonjak 145,58 persen terlihat bagus di atas kertas, tetapi sebagian besar lonjakan itu berasal dari turunnya beban pencadangan kredit, bukan dari pertumbuhan pendapatan inti, karena pendapatan bunga bersih justru stagnan dan pendapatan operasional lain anjlok tajam. Yang perlu diperhatikan adalah ekuitas bank yang masih tumbuh 2,96 persen menjadi Rp3,59 triliun sehingga permodalan tetap aman, namun dana pihak ketiga yang jadi sumber utama pendanaan justru menyusut 3,62 persen sementara kredit yang disalurkan tumbuh pesat, membuat rasio kredit terhadap dana pihak ketiga melonjak ke 150,04 persen, jauh di atas kisaran yang biasanya dianggap sehat. Rasio kecukupan modal turun dari 88,68 persen menjadi 81,25 persen, tapi angka itu masih jauh di atas syarat minimum otoritas sehingga belum mengkhawatirkan. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam sesi tanya jawab public expose ini soal strategi menambal selisih antara kredit dan dana pihak ketiga, serta apakah tren rasio kredit yang tinggi itu berlanjut pada laporan keuangan periode berikutnya.",
+  "takeaway": "Laporan hasil public expose ini bersifat netral bagi BSWD: tidak ada keputusan korporasi baru yang diumumkan, dan jawaban manajemen soal lonjakan laba 145,58 persen hanya menegaskan bahwa penopang utamanya tetap turunnya beban pencadangan kredit, bukan pertumbuhan bisnis inti. Yang perlu dicermati dari sesi tanya jawab ini adalah potensi aksi korporasi untuk memenuhi syarat free float 15 persen, yang jika berbentuk penerbitan saham baru bisa menambah jumlah saham beredar dan mengecilkan laba per saham pemegang lama, meski manajemen belum merinci bentuknya. Proyeksi pendapatan dari recovery kredit macet sebesar Rp50 miliar hingga Rp100 miliar tahun depan juga tergolong pendapatan tidak berulang, sehingga tidak bisa dijadikan andalan utama perbaikan laba jangka panjang, berbeda dengan pendapatan bunga yang sifatnya rutin. Soal kualitas aset, rasio kredit bermasalah bersih 3,06 persen diakui manajemen masih dekat batas yang perlu diwaspadai, dengan penyelesaiannya bergantung pada pulihnya pasar properti. Yang perlu dipantau berikutnya adalah realisasi aksi korporasi pemenuhan free float sebelum tenggat 31 Maret 2029, serta apakah proyeksi pendapatan recovery benar terwujud dalam laporan keuangan tahun depan.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T16:06:53",
+    "ringkas": "Hasil public expose BSWD ungkap manajemen masih mengkaji aksi korporasi untuk penuhi syarat free float 15% paling lambat 31 Maret 2029.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BSWD_E003_8fee4a75-192b-4639-beae-482a4035d2de-20261217160655.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T16:06:53",
+  "jadwal": [
+   {
+    "tanggal": "2029-03-31",
+    "acara": "Batas akhir pemenuhan free float 15 persen"
+   }
+  ]
  },
  {
   "slug": "shid-jelaskan-volatilitas-saham-ke-bursa-tidak-ada-info-material",
@@ -10544,8 +10813,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-kdsi-16-desember-laba-bersih-q3-melonjak-3-8x",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KDSI 16 Desember: [Laba Bersih] Q3 Melonjak 3,8x",
-  "deck": "Materi public expose Kedawung Setia Industrial menunjukkan laba bersih kuartal III 2026 melonjak 3,8 kali lipat menjadi Rp52,6 miliar, paparan publik digelar 16 Desember.",
+  "title": "Public Expose KDSI 16 Desember: [Free Float] Belum 15%, Tenggat 2029",
+  "deck": "Public expose 16 Desember mengungkap free float KDSI baru 12,24%, di bawah syarat 15%, dengan tenggat pemenuhan sampai 31 Maret 2029; kinerja keuangan kuartal III masih positif.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T16:31:17",
@@ -10555,26 +10824,35 @@ var ARTICLES = [
   "tags": [
    "KDSI",
    "Public Expose",
-   "Laba Bersih",
-   "Dividen"
+   "Free Float",
+   "Kedawung Setia Industrial"
   ],
   "body": [
-   "Kedawung Setia Industrial Tbk (KDSI) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang akan digelar di Surabaya pada Rabu, 16 Desember 2026, pukul 14.00 WIB. Materi tersebut memuat kinerja keuangan hingga kuartal III 2026, dengan pendapatan Rp1,73 triliun atau naik 10,1 persen dibanding periode yang sama tahun lalu, dan laba bersih Rp52,6 miliar, melonjak 3,8 kali lipat dari Rp13,9 miliar pada kuartal III 2025. Laba operasi tercatat Rp79,6 miliar, naik 2,6 kali lipat secara tahunan, sementara margin laba kotor naik menjadi 13,9 persen dari 12,6 persen pada periode yang sama tahun sebelumnya.",
-   "Perseroan menyebut efisiensi operasional, termasuk negosiasi ulang kontrak pasokan bahan baku dan harga, perbaikan produktivitas, serta pengendalian biaya energi, berhasil menutupi kenaikan harga bahan baku yang naik menjadi 73,6 persen dari pendapatan pada kuartal III 2026, dari 71,7 persen setahun sebelumnya. Di sisi lain, Perseroan menghadapi tekanan eksternal: rupiah melemah 9,25 persen sepanjang tahun berjalan meski suku bunga acuan Bank Indonesia naik 125 basis poin menjadi 6,00 persen, yang menaikkan biaya pendanaan dan beban impor. Rasio utang terhadap ekuitas (DER) Perseroan naik dari 0,56 kali pada kuartal III 2025 menjadi 0,69 kali pada kuartal III 2026, yang menurut manajemen disebabkan tambahan alokasi modal kerja dalam batas wajar.",
-   "Susunan pengurus Perseroan berubah sejak 29 Juli 2026: Fadelan Satrio Hadi Waskito menjadi Komisaris Independen baru, dan Ageng Inabhimantra menjadi direktur baru menggantikan Andi Subroto, sementara Presiden Komisaris HMY. Bambang Sujanto, Komisaris Ali Sugiharto Wibisono, dan Presiden Direktur Permadi Al Suharto tetap menjabat. Berdasarkan komposisi pemegang saham per November 2026, PT Kitasubur Utama tetap menjadi pengendali dengan 1.271.968.800 saham atau 78,52 persen, disusul kepemilikan publik 12,97 persen (210.054.000 saham), afiliasi 2,56 persen, Permadi Al Suharto 5,57 persen, dan HMY. Bambang Sujanto 0,39 persen, dari total 1.620.000.000 saham beredar.",
-   "Perseroan juga memaparkan rasio pembayaran dividen rata-rata lima tahun terakhir sebesar 64,2 persen dari laba bersih, lebih tinggi dibanding rata-rata industri sektor bahan baku dasar yang sebesar 39,6 persen. Materi itu mencatat valuasi saham KDSI saat ini berada di price to earning ratio 10,8 kali dan price to book value 0,94 kali, di bawah nilai bukunya, dengan pergerakan harga saham sepanjang 2026 relatif stabil pada kisaran Rp432 hingga Rp456 per saham, jauh lebih sempit dibanding rentang Rp390 hingga Rp480 pada 2025."
+   "Kedawung Setia Industrial Tbk (KDSI) melaporkan hasil pelaksanaan public expose tahunan 2026 kepada Bursa Efek Indonesia, menyusul acara yang digelar Rabu, 16 Desember 2026, di kantor Perseroan, Jalan Mastrip 862, Warugunung, Karangpilang, Surabaya. Dalam sesi tanya jawab yang dihadiri 5 peserta eksternal, manajemen mengungkap bahwa porsi saham yang beredar bebas di publik (free float) per November 2026 baru 12,24 persen, masih di bawah ketentuan minimal 15 persen yang diwajibkan bursa. Jumlah lembar saham dan jumlah minimal investor sudah terpenuhi, namun persentase free float belum. Perseroan diberi batas waktu hingga 31 Maret 2029 untuk memenuhinya, dan menyebut akan memperkuat fundamental bisnis agar aksi korporasi ke depan bisa menambah nilai bagi pemegang saham sekaligus menutup kekurangan itu.",
+   "Dalam sesi yang sama, manajemen yang diwakili Direktur sekaligus Sekretaris Perusahaan Ageng Inabhimantra menyatakan tidak ada rencana kenaikan belanja modal (capex) pada tahun depan. Fokus Perseroan saat ini adalah efisiensi operasional, dengan investasi baru akan dilakukan bertahap setelah mempertimbangkan kondisi pasar, daya beli, dan stabilitas ekonomi.",
+   "Materi yang dipaparkan dalam acara tersebut sebelumnya menunjukkan kinerja keuangan Perseroan hingga kuartal III 2026 masih tumbuh: pendapatan Rp1,73 triliun, naik 10,1 persen secara tahunan, dan laba bersih Rp52,6 miliar, melonjak 3,8 kali lipat dari Rp13,9 miliar pada periode yang sama tahun lalu. Margin laba kotor naik menjadi 13,9 persen dari 12,6 persen, sementara rasio utang terhadap ekuitas (DER) naik dari 0,56 kali menjadi 0,69 kali akibat tambahan modal kerja, di tengah pelemahan rupiah 9,25 persen sepanjang tahun berjalan dan kenaikan suku bunga acuan Bank Indonesia menjadi 6,00 persen.",
+   "Berdasarkan komposisi pemegang saham per November 2026, PT Kitasubur Utama tetap menjadi pengendali dengan 78,52 persen saham (1.271.968.800 lembar), disusul kepemilikan publik 12,97 persen, afiliasi 2,56 persen, Direktur Utama Permadi Al Suharto 5,57 persen, dan Presiden Komisaris HMY. Bambang Sujanto 0,39 persen, dari total 1.620.000.000 saham beredar. Perseroan juga mencatat rasio pembayaran dividen rata-rata lima tahun terakhir sebesar 64,2 persen dari laba bersih, lebih tinggi dibanding rata-rata industri sektor bahan baku dasar 39,6 persen."
   ],
   "fotoAdegan": "Workers stacking rolls of corrugated cardboard near a packaging production line inside a large factory hall",
-  "takeaway": "Laporan ini condong positif: laba bersih Kedawung Setia melonjak hampir empat kali lipat ke Rp52,6 miliar pada kuartal III 2026, dengan margin kotor dan margin bersih yang membaik dibanding tahun sebelumnya, tanda perbaikan nyata di operasional, bukan sekadar aksi akuntansi sesaat. Yang perlu dicermati adalah rasio utang terhadap ekuitas (DER) yang naik dari 0,56 kali menjadi 0,69 kali, artinya beban utang perusahaan dibanding modal sendirinya membesar karena tambahan modal kerja, sehingga beban bunga ke depan berpotensi naik selama suku bunga Bank Indonesia masih tinggi. Konsistensi pembagian dividen juga relevan dipantau pemegang saham: rata-rata rasio pembayaran dividen lima tahun terakhir mencapai 64,2 persen dari laba, jauh di atas rata-rata industri sejenis sebesar 39,6 persen, menunjukkan komitmen membagi keuntungan meski laba sempat anjlok tahun lalu. Yang perlu dipantau berikutnya adalah paparan publik tahunan Perseroan pada Rabu, 16 Desember 2026 pukul 14.00 WIB, saat manajemen dijadwalkan menjelaskan lebih rinci kepada pemegang saham dan analis soal strategi menghadapi pelemahan rupiah dan kenaikan beban bahan baku.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil public expose ini bersifat netral bagi KDSI: tidak ada kejutan finansial baru, tetapi mengonfirmasi satu titik lemah tata kelola, yakni porsi saham beredar bebas di publik baru 12,24 persen dari syarat minimal 15 persen bursa. Free float ini penting karena menentukan likuiditas saham dan kepatuhan Perseroan pada aturan Bursa Efek Indonesia; jumlah lembar saham dan jumlah investor publik sudah memenuhi syarat, hanya persentasenya yang belum cukup. Jawaban manajemen soal capex, yang memilih menahan belanja modal dan fokus efisiensi, juga menunjukkan sikap berhati-hati menjaga arus kas di tengah DER yang sudah naik ke 0,69 kali pada kuartal III 2026. Yang perlu dipantau berikutnya adalah apakah Perseroan mengambil aksi korporasi, misalnya pelepasan saham tambahan oleh pengendali, untuk mengejar syarat free float 15 persen sebelum tenggat 31 Maret 2029, sekaligus laporan keuangan audit tahun buku 2026 yang akan mengonfirmasi tren laba yang membaik ini.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-16",
-    "acara": "Pelaksanaan public expose tahunan 2026 KDSI di Surabaya"
+    "tanggal": "2029-03-31",
+    "acara": "Batas waktu KDSI penuhi free float minimal 15 persen"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T16:33:52",
+    "ringkas": "Hasil public expose 16 Desember: free float KDSI baru 12,24% dari syarat 15%, tenggat pemenuhan 31 Maret 2029.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_KDSI_E003_4c4b6f19-794a-42d5-8148-14cc38e90ebb-20261217163353.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T16:33:52"
  },
  {
   "slug": "kblv-presiden-direktur-harianda-noerlan-mundur-tunggu-rups",
@@ -10907,8 +11185,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MANG 16 Desember: [Target] Pendapatan 2026 Rp60 Miliar",
-  "deck": "PT Manggung Polahraya menargetkan pendapatan Rp60 miliar pada 2026 dan Rp80 miliar pada 2027, saat pendapatan sembilan bulan 2026 turun 33,7 persen dari realisasi penuh tahun 2025.",
+  "title": "Public Expose MANG 16 Desember: Target Rp60 M [Digenjot] Proyek KNMP",
+  "deck": "Public Expose MANG 16 Desember dihadiri 17 peserta; manajemen akui kas tipis Rp300 juta hadapi utang bank jangka pendek Rp13 miliar yang jatuh tempo kuartal I 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T14:03:27",
@@ -10919,16 +11197,16 @@ var ARTICLES = [
    "MANG",
    "Public Expose",
    "Manggung Polahraya",
-   "kinerja keuangan"
+   "KNMP"
   ],
   "body": [
-   "PT Manggung Polahraya Tbk (MANG) akan menggelar Public Expose Tahunan 2026 di Jakarta pada 16 Desember 2026, sesuai materi yang disampaikan ke Bursa Efek Indonesia melalui surat tertanggal 10 Desember 2026. Dalam materi itu, manajemen menetapkan target pendapatan tahun 2026 sebesar Rp60 miliar, naik dari realisasi 2025 sebesar Rp39,8 miliar, dan menaikkan target lagi menjadi Rp80 miliar pada 2027 seiring sejumlah proyek baru di berbagai segmen usaha.",
-   "Materi tersebut juga memuat kinerja keuangan Perseroan. Pendapatan per 30 September 2026 tercatat Rp26,39 miliar, turun 33,70 persen dibandingkan realisasi sepanjang tahun 2025 yang sebesar Rp39,81 miliar. Laba bruto turun 32,27 persen menjadi Rp4,61 miliar, sementara rugi bersih tercatat Rp7,30 miliar per September 2026, turun 38,28 persen dari rugi Rp11,83 miliar sepanjang 2025. Di sisi neraca, total aset relatif stabil di Rp169,65 miliar, tetapi total liabilitas naik 19,74 persen menjadi Rp39,02 miliar sementara total ekuitas turun 5,29 persen menjadi Rp130,63 miliar.",
-   "Susunan direksi Perseroan terdiri dari Mohamad Raviali sebagai Direktur Utama, Satrijo Heru Broho sebagai Direktur Keuangan, dan Lie Kurniawan sebagai Direktur Pengembangan Usaha. Dewan komisaris diisi oleh Wiwik Robiatul Adawiyah sebagai Komisaris Utama, Jaenal Effendi sebagai Komisaris, dan Dedy Handoko sebagai Komisaris Independen. Komposisi pemegang saham dalam materi ini menunjukkan Mohamad Reza Pahlevi menguasai 54,56 persen saham, disusul Wiwik Robiatul Adawiyah 9,57 persen, Ni Ketut Mariani 9,05 persen, Niazie Gani 6,82 persen, dan sisanya 20 persen dimiliki publik.",
-   "Pada 2026, Perseroan mengerjakan sejumlah proyek, antara lain Perumahan Green Kemiling di Lampung, Cluster The Spring di Tangerang, Socia Garden di Karawang, pembangunan jalan dan saluran di Palembang, serta proyek Kampung Nelayan Merah Putih di Kabupaten Mesuji, Ogan Komering Ilir, dan Musi Rawas."
+   "PT Manggung Polahraya Tbk (MANG) melaporkan ke Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah terlaksana pada Rabu, 16 Desember 2026, pukul 15.00 hingga 15.37 WIB secara daring lewat Zoom, dihadiri 17 orang dari kalangan pemegang saham dan masyarakat umum di luar jajaran direksi. Dalam sesi tanya jawab, manajemen menyebut proyek Kampung Nelayan Merah Putih (KNMP) senilai lebih dari Rp25 miliar, yang tersebar dari Sumatera hingga Papua dan ditargetkan rampung sekitar Desember 2026 atau Januari 2027, menjadi andalan utama untuk mendekati atau mencapai target pendapatan tahun ini. Manajemen juga mengakui kondisi kas perseroan tipis, sementara ada utang bank jangka pendek ke BCA sekitar Rp13 miliar yang disebut peserta akan jatuh tempo kuartal I 2027, dan menjawab bahwa pinjaman semacam itu biasanya terus diperpanjang.",
+   "Target pendapatan 2026 sebesar Rp60 miliar dan 2027 sebesar Rp80 miliar yang diumumkan sebelum acara tetap menjadi acuan. Realisasi pendapatan sembilan bulan 2026 baru Rp26,39 miliar, turun 33,70 persen dibandingkan realisasi penuh 2025 sebesar Rp39,81 miliar, sementara rugi bersih tercatat Rp7,30 miliar, membaik 38,28 persen dari rugi Rp11,83 miliar sepanjang 2025. Ekuitas turun 5,29 persen menjadi Rp130,63 miliar sementara total liabilitas naik 19,74 persen menjadi Rp39,02 miliar, pola yang menunjukkan perseroan makin mengandalkan utang.",
+   "Menjawab pertanyaan lain, manajemen menegaskan belum ada rencana aksi korporasi seperti right issue, akuisisi, atau merger, serta tidak mengetahui aktivitas pembelian saham oleh pihak yang disebut sejumlah peserta sebagai insider maupun broker besar. Perseroan juga menyatakan tidak mengejar kepindahan dari Papan Akselerasi ke Papan Pengembangan karena dianggap tidak memengaruhi perolehan proyek, dan menyebut konversi saham milik salah satu pemegang saham, Niazie Gani, dari warkat ke tanpa warkat sebagai urusan pribadi yang tidak diketahui detailnya oleh manajemen.",
+   "Susunan direksi dan komisaris serta komposisi pemegang saham mayoritas, termasuk Mohamad Reza Pahlevi dengan 54,56 persen saham, tidak berubah dari materi yang disampaikan sebelum acara."
   ],
   "fotoAdegan": "Construction workers laying bricks for a row of small houses at a suburban housing development site, piles of sand, midday light",
-  "takeaway": "Materi ini condong negatif bagi fundamental Manggung Polahraya, karena pendapatan turun tajam sementara utang bertambah dan modal pemegang saham justru menyusut, walau rugi bersihnya mengecil dibanding periode sebelumnya. Yang tersentuh di sini adalah ekuitas, yaitu selisih antara aset dan utang yang jadi milik pemegang saham, serta total liabilitas, yaitu seluruh utang yang harus dibayar perusahaan; ekuitas MANG turun 5,29 persen menjadi Rp130,63 miliar sementara utangnya naik 19,74 persen, pola yang membuat perusahaan makin bergantung pada utang untuk membiayai usahanya. Perlu dicatat pula bahwa perbandingan ini tidak sepenuhnya setara karena angka 2026 baru mencakup sembilan bulan sedangkan angka 2025 mencakup setahun penuh. Yang perlu dipantau berikutnya adalah apakah target pendapatan Rp60 miliar untuk 2026 bisa tercapai, mengingat realisasi sembilan bulan baru Rp26,39 miliar, serta jawaban manajemen dalam sesi tanya jawab Public Expose yang dijadwalkan 16 Desember 2026.",
+  "takeaway": "Laporan hasil Public Expose ini condong negatif bagi MANG karena mengonfirmasi target pendapatan masih bergantung pada satu proyek besar yang belum rampung, sekaligus mengungkap posisi kas yang tipis di tengah utang bank jangka pendek yang harus diurus pada kuartal pertama tahun depan. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar dipegang perusahaan untuk membayar kebutuhan sehari-hari, dan utang jangka pendek, yaitu kewajiban yang harus dilunasi dalam waktu dekat; dalam sesi tanya jawab disebut kas perseroan hanya sekitar Rp300 juta berhadapan dengan utang bank jangka pendek sekitar Rp13 miliar, dan manajemen hanya menjawab akan memperpanjang pinjaman tersebut tanpa memastikan kepastian pelunasannya. Ekuitas dan liabilitas masih bergerak ke arah yang sama seperti laporan sebelumnya, yaitu modal pemegang saham menyusut sementara utang bertambah. Yang perlu dipantau berikutnya adalah penyelesaian proyek Kampung Nelayan Merah Putih yang ditargetkan rampung sekitar akhir 2026 atau awal 2027 karena menjadi penentu utama tercapainya target pendapatan Rp60 miliar, serta bagaimana perseroan benar-benar menangani jatuh tempo utang bank jangka pendek pada kuartal I 2027.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10937,7 +11215,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T16:15:25",
+    "ringkas": "MANG gelar Public Expose 16 Desember; manajemen akui kas tipis Rp300 juta hadapi utang bank jangka pendek Rp13 miliar jatuh tempo kuartal I 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MANG_E003_3526016a-d77f-4f47-9c07-6d37569a906f-20261217161527.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T16:15:25"
  },
  {
   "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",

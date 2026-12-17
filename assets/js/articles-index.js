@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "sdra-jual-piutang-pensiun-rp3-9-triliun-ke-bank-jateng",
+  "category": "Aksi Korporasi",
+  "title": "SDRA [Jual] Piutang Pensiun Rp3,9 Triliun ke Bank Jateng",
+  "deck": "SDRA menjual portofolio kredit pensiun senilai Rp3,9 triliun ke Bank Jateng, transaksi material 35,04% dari ekuitas tanpa perlu persetujuan RUPS.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SDRA",
+   "transaksi material",
+   "Bank Jateng",
+   "kredit pensiun"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SDRA_E025B_d753f284-a179-4e18-89e8-453f869f79df-20261217183542.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
+  "category": "Aksi Korporasi",
+  "title": "BBYB: OJK Efektifkan Christian Lesmana Jadi [Direktur Utama]",
+  "deck": "OJK menyetujui fit and proper test Christian Lesmana sebagai Direktur Utama BBYB, efektif sejak 14 Desember 2026, menyusul keputusan RUPSLB 29 Oktober 2026.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBYB",
+   "Bank Neo Commerce",
+   "perubahan direksi",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BBYB_E036_77a628ab-30c0-44ab-b332-20f3abe165a3-20261217175618.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "csis-cuan-teken-mou-it-dan-smart-agriculture-dengan-snt",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: CUAN Teken [MoU] IT dan Smart Agriculture dengan SNT",
+  "deck": "Anak usaha CSIS, CUAN, menandatangani nota kesepahaman dengan PT Satata Neka Tama untuk membangun infrastruktur IT dan Smart Agriculture di lahan yang dikelola CUAN.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CSIS",
+   "CUAN",
+   "MoU",
+   "Smart Agriculture"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_CSIS_E019_7bf4b85c-55af-4c60-8462-1448ca58d631-20261217173017.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-tunda-sidang-dugaan-kongkalikong-tender-pasar-ciparay",
   "category": "Bisnis",
   "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
@@ -19,6 +67,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://kppu.go.id/berita/kppu-tunda-pemeriksaan-dua-terlapor-dalam-perkara-pasar-ciparay",
   "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "mknt-keluar-pemantauan-khusus-bursa-mulai-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Keluar [Pemantauan Khusus] Bursa Mulai 18 Desember",
+  "deck": "BEI mencabut status pemantauan khusus saham MKNT karena ekuitasnya dinilai tak lagi negatif, efektif 18 Desember 2026, dan papan pencatatan kembali ke Papan Pengembangan.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "Pemantauan Khusus",
+   "BEI",
+   "Papan Pencatatan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MKNT_B031_2634c87b-a405-4b69-8ca9-77191ea1c989-20261217165121.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
@@ -724,15 +788,15 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
-  "deck": "Auditor meragukan kelangsungan usaha DFAM usai rugi Rp11,1 miliar, defisit Rp83,4 miliar, dan dugaan kecurangan KSO anak usaha senilai Rp32 miliar.",
+  "title": "DFAM Kuartal I 2026: [Ekuitas] Susut ke Rp4,8 Miliar",
+  "deck": "Ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif pada kuartal I 2026, meski rugi bersih menyempit dari tahun lalu.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DFAM",
-   "laporan keuangan tahunan",
-   "going concern",
-   "kerja sama operasi"
+   "laporan keuangan interim",
+   "ekuitas",
+   "going concern"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
   "sourceLabel": "IDX"
@@ -5842,15 +5906,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] TRGU 16 Desember: Laba Bersih 9M26 Naik 100%",
-  "deck": "TRGU gelar Public Expose Tahunan pada 16 Desember, materinya tunjukkan laba bersih sembilan bulan 2026 melonjak 100% dibanding periode sama tahun lalu.",
+  "title": "Public Expose TRGU 16 Desember: [Proyeksi] Laba 2026 Rp60-70 M",
+  "deck": "Risalah tanya jawab Public Expose TRGU ungkap proyeksi penjualan 2026 mendekati Rp4 triliun, laba bersih Rp60-70 miliar, dan leverage utang sekitar 2 kali modal.",
   "date": "10 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TRGU",
-   "Cerestar Indonesia",
    "Public Expose",
-   "laporan keuangan"
+   "Proyeksi Laba 2026",
+   "Cerestar Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRGU_E003_38f4e1ab-d15f-471a-85fd-916e19022fc3-20261210131714.pdf",
   "sourceLabel": "IDX"
@@ -6239,15 +6303,15 @@ var ARTICLES = [
  {
   "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
   "category": "Aksi Korporasi",
-  "title": "BUVA Rights Issue II Rp1,54 T: Utang Bank Mandiri [Lunas]",
-  "deck": "Materi Public Expose BUVA ungkap dana rights issue II Rp1,54 triliun dipakai ekspansi lahan dan lunasi utang Bank Mandiri 20 November, sementara laba bersih 9 bulan 2026 turun 62,5 persen jadi Rp40,9 miliar.",
+  "title": "Public Expose BUVA: [Laba Inti] Naik 33% meski Laba Bersih Turun",
+  "deck": "Dalam Public Expose 14 Desember 2026, direksi BUVA menjelaskan laba bersih sembilan bulan turun 62,5% karena efek basis tinggi tahun lalu, sementara laba inti disebut naik 33% jadi Rp40,9 miliar.",
   "date": "9 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BUVA",
-   "rights issue",
-   "public expose",
-   "Bukit Uluwatu Villa"
+   "Public Expose",
+   "Rights Issue",
+   "Laba Inti"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BUVA_E003_da140efe-06ec-4cdc-8c51-3bf0eb7d6f29-20261209213309.pdf",
   "sourceLabel": "IDX"
@@ -6461,71 +6525,6 @@ var ARTICLES = [
    "keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_RMKO_E023A_60122237-2695-4846-a6ce-1514ae5d3e50-20261209183203.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026",
-  "category": "Industri",
-  "title": "92 Inisiatif Bisnis [Hijau] Diganjar di ICS Award 2026",
-  "deck": "Ajang ICS Award 2026 di Bandung memberi penghargaan kepada 92 inisiatif keberlanjutan terbaik dari 435 pendaftar di 19 kategori, bagian dari dorongan ekonomi hijau Indonesia.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/92-inisiatif-bisnis-hijau-diganjar-di-ics-award-2026.jpg",
-  "imageV": "mxg3dtx6",
-  "tags": [
-   "ekonomi hijau",
-   "ICS Award",
-   "keberlanjutan",
-   "Kota Bandung"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482789-mendorong-ekonomi-hijau-92-praktik-keberlanjutan-korporasi-dapat-apresiasi"
- },
- {
-  "slug": "bata-public-expose-14-des-defisiensi-modal-capai-rp193-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BATA 14 Desember: [Target 2027] Pendapatan +17%",
-  "deck": "Manajemen BATA menargetkan pendapatan tumbuh 17% dan ekuitas kembali positif mulai 2027, menyusul defisiensi modal Rp193,19 miliar pada kuartal III 2026.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BATA",
-   "Public Expose",
-   "Sepatu Bata",
-   "Defisiensi Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BATA_E003_694823c2-8c2b-4be5-82fb-d6657b5facc7-20261209174631.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pengambilalihan-udng-batal-puncak-pantai-mundur-dari-51",
-  "category": "Aksi Korporasi",
-  "title": "[Pengambilalihan] UDNG Batal: Puncak Pantai Mundur dari 51%",
-  "deck": "Puncak Pantai Sdn Bhd membatalkan rencana mengambil alih minimal 51% atau 892,5 juta saham UDNG, setelah mengevaluasi ulang kondisi ekonomi global dan domestik.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UDNG",
-   "Agro Bahari Nusantara",
-   "pengambilalihan",
-   "Puncak Pantai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_UDNG_E023A_fb40486f-1c5d-4b81-af19-e003ed20d4f1-20261209173303.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-bike-11-desember-pinjaman-rp1-1-triliun-dari-pmj",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB BIKE 11 Desember: [Ditunda] Pinjaman PMJ Rp1,1 Triliun",
-  "deck": "RUPSLB BIKE digelar 11 Desember, tetapi agenda persetujuan pinjaman Rp1,1 triliun dari PMJ dan perubahan kegiatan usaha ditunda menyusul arahan OJK, tiga agenda lain tetap berjalan.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIKE",
-   "RUPSLB",
-   "Transaksi Material",
-   "Pinjaman Afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BIKE_E019_eafd0ffa-980a-467a-86bc-ebc0cbe69d2f-20261209172843.pdf",
   "sourceLabel": "IDX"
  }
 ];

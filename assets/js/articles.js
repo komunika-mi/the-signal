@@ -3,6 +3,110 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "sdra-jual-piutang-pensiun-rp3-9-triliun-ke-bank-jateng",
+  "category": "Aksi Korporasi",
+  "title": "SDRA [Jual] Piutang Pensiun Rp3,9 Triliun ke Bank Jateng",
+  "deck": "SDRA menjual portofolio kredit pensiun senilai Rp3,9 triliun ke Bank Jateng, transaksi material 35,04% dari ekuitas tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T18:35:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SDRA_E025B_d753f284-a179-4e18-89e8-453f869f79df-20261217183542.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SDRA",
+  "tags": [
+   "SDRA",
+   "transaksi material",
+   "Bank Jateng",
+   "kredit pensiun"
+  ],
+  "body": [
+   "PT Bank Woori Saudara Indonesia 1906 Tbk (SDRA) menjual portofolio kredit pensiunnya kepada PT Bank Pembangunan Daerah Jawa Tengah (Bank Jateng) senilai Rp3,907 triliun. Kerja sama ini bermula dari perjanjian yang diteken pada 5 November 2026, lalu ditindaklanjuti dengan penandatanganan Akta Jual Beli Piutang No. 9 dan Akta Pengalihan (Cessie) Piutang No. 10 pada 14 Desember 2026 di hadapan notaris Raden Suryawan Budi Prasetianto di Jakarta. Dana pembayaran dari Bank Jateng diterima penuh oleh SDRA pada 16 Desember 2026, dan tanggal itulah yang ditetapkan sebagai tanggal penyelesaian transaksi. Nilai transaksi setara 35,04 persen dari ekuitas perseroan per 30 September 2026, sehingga tergolong transaksi material menurut Peraturan OJK No. 17/POJK.04/2020, tapi menurut keterbukaan ini tidak memerlukan persetujuan RUPS.",
+   "Sebagai syarat transaksi material, SDRA menunjuk KJPP Tobing Panuturi dan Rekan (TOPAZ) dengan penilai independen Lidia, S.T., M.M., MAPPI (Cert.) untuk menaksir nilai pasar piutang yang dialihkan. Per tanggal penilaian 14 Desember 2026, TOPAZ menyimpulkan nilai pasar piutang tersebut Rp3,685 triliun, lebih rendah dari harga jual Rp3,907 triliun yang diterima SDRA dari Bank Jateng. Penilai yang sama menyatakan transaksi ini wajar dalam laporan pendapat kewajarannya, dan kedua bank memastikan transaksi ini bukan transaksi afiliasi. Saham SDRA sendiri mayoritas dikuasai Woori Bank Korea (90,75 persen), sedangkan saham Bank Jateng dipegang Pemerintah Provinsi Jawa Tengah bersama pemerintah kabupaten dan kota se-Jawa Tengah.",
+   "Berdasarkan simulasi memakai laporan keuangan per 30 September 2026, transaksi ini diperkirakan menurunkan total ekuitas SDRA sebesar Rp57,233 miliar atau sekitar 0,51 persen, serta memangkas laba bersih sembilan bulan sebesar Rp8,908 miliar. Untuk proyeksi setahun penuh 2026, SDRA memperkirakan laba bersih turun dari Rp436,943 miliar seandainya transaksi batal menjadi Rp379,710 miliar dengan transaksi ini berjalan, selisih sekitar 13,10 persen. Di sisi lain, rasio kredit terhadap simpanan atau LDR diproyeksikan turun dari 144,49 persen menjadi sekitar 125,41 persen setelah transaksi, menandakan ruang likuiditas SDRA melonggar karena sebagian piutangnya sudah berubah jadi dana tunai."
+  ],
+  "fotoAdegan": "Elderly pensioners queueing calmly at a modest bank branch counter while a teller assists them with paperwork",
+  "takeaway": "Laporan ini netral bagi SDRA: harga jual piutang pensiun ke Bank Jateng lebih tinggi dari nilai pasar yang ditaksir penilai independen, tapi proyeksi laba bersih setahun penuh 2026 justru terpangkas sekitar 13 persen karena pendapatan bunga dari piutang itu hilang. Yang tersentuh adalah ekuitas atau modal sendiri perusahaan yang turun tipis 0,51 persen, laba bersih tahunan, dan rasio kredit terhadap simpanan (LDR), yakni perbandingan antara kredit yang disalurkan bank dengan dana nasabah yang dihimpunnya. LDR SDRA yang sebelumnya tinggi di 144,49 persen, artinya kredit yang disalurkan jauh melebihi simpanan yang dihimpun, turun ke sekitar 125,41 persen setelah transaksi ini, memberi bank ruang likuiditas yang lebih longgar untuk menyalurkan dana baru. Pemegang saham sebaiknya memantau ke mana SDRA menempatkan kembali dana hasil penjualan senilai Rp3,9 triliun ini, sebab perseroan sendiri menyebut dampak jangka panjang transaksi baru akan terlihat dari strategi penempatan dana tersebut, meski belum ada tenggat waktu spesifik yang diumumkan untuk itu.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "bbyb-ojk-efektifkan-christian-lesmana-jadi-direktur-utama",
+  "category": "Aksi Korporasi",
+  "title": "BBYB: OJK Efektifkan Christian Lesmana Jadi [Direktur Utama]",
+  "deck": "OJK menyetujui fit and proper test Christian Lesmana sebagai Direktur Utama BBYB, efektif sejak 14 Desember 2026, menyusul keputusan RUPSLB 29 Oktober 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T17:56:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BBYB_E036_77a628ab-30c0-44ab-b332-20f3abe165a3-20261217175618.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBYB",
+  "tags": [
+   "BBYB",
+   "Bank Neo Commerce",
+   "perubahan direksi",
+   "OJK"
+  ],
+  "body": [
+   "PT Bank Neo Commerce Tbk (BBYB) mengumumkan bahwa Otoritas Jasa Keuangan (OJK) telah menyetujui hasil penilaian kemampuan dan kepatutan atas Christian Lesmana sebagai Direktur Utama bank tersebut. Persetujuan itu tertuang dalam surat OJK yang terbit 15 Desember 2026 dan berlaku efektif sejak 14 Desember 2026. Pengangkatan Christian Lesmana merupakan tindak lanjut dari keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BBYB pada 29 Oktober 2026.",
+   "Dengan efektifnya jabatan Christian Lesmana, susunan lengkap direksi dan dewan komisaris BBYB saat ini adalah sebagai berikut. Dewan komisaris terdiri dari Inkawan D. Jusi sebagai Komisaris Utama Independen yang diangkat kembali untuk periode kedua hingga 30 Juni 2029, Pramoda Dei Sudarmo sebagai Komisaris Independen untuk periode kedua hingga 30 Juni 2027, dan Kreisna Dewantara Gozali sebagai Komisaris hingga 30 Juni 2027 yang juga merangkap sebagai Presiden Direktur PT Gozco Plantations Tbk. Adapun direksi terdiri dari Christian Lesmana sebagai Direktur Utama, Adrian Wibisono Soewardjo sebagai Direktur Operasional dan Teknologi Informasi, serta Indra Aditya Sanjaya sebagai Direktur Manajemen Risiko, masing-masing menjabat hingga 30 Juni 2029.",
+   "Satu kursi direksi, yaitu Direktur Kepatuhan yang diusulkan untuk Yosea Iskandar, belum efektif karena pengangkatannya masih menunggu persetujuan OJK atas penilaian kemampuan dan kepatutan serta pemenuhan ketentuan perundang-undangan yang berlaku. Manajemen BBYB menyatakan bahwa perubahan pengurus ini tidak berdampak merugikan terhadap kegiatan usaha maupun keuangan perseroan."
+  ],
+  "fotoAdegan": "Modern glass office towers in Jakarta's SCBD business district at dusk, office lights glowing, wide street view",
+  "takeaway": "Laporan ini netral bagi pemegang saham BBYB karena sifatnya administratif, menyelesaikan proses pergantian direksi yang sudah diputuskan RUPSLB sejak Oktober, bukan membawa kejutan baru. Yang tersentuh di sini bukan angka keuangan seperti ekuitas atau laba per saham, melainkan kepastian tata kelola bank, sebab proses fit and proper test OJK yang ketat untuk direksi bank justru menjadi sinyal bahwa pengawasan kepatutan pengurus berjalan sesuai aturan sehingga kekosongan jabatan Direktur Utama tidak berlarut-larut. Yang perlu dipantau berikutnya adalah kapan OJK menerbitkan persetujuan serupa untuk Yosea Iskandar sebagai Direktur Kepatuhan, karena sampai disetujui posisi itu tetap belum efektif dan fungsi kepatuhan dijalankan di bawah susunan sementara.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-29",
+    "acara": "RUPSLB BBYB memutuskan perubahan susunan direksi dan komisaris"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Pengangkatan Christian Lesmana sebagai Direktur Utama berlaku efektif"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "OJK menerbitkan persetujuan fit and proper test Christian Lesmana"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Akhir masa jabatan Komisaris Pramoda Dei Sudarmo dan Kreisna Dewantara Gozali"
+   },
+   {
+    "tanggal": "2029-06-30",
+    "acara": "Akhir masa jabatan Direktur Utama dan Komisaris Utama BBYB"
+   }
+  ]
+ },
+ {
+  "slug": "csis-cuan-teken-mou-it-dan-smart-agriculture-dengan-snt",
+  "category": "Aksi Korporasi",
+  "title": "CSIS: CUAN Teken [MoU] IT dan Smart Agriculture dengan SNT",
+  "deck": "Anak usaha CSIS, CUAN, menandatangani nota kesepahaman dengan PT Satata Neka Tama untuk membangun infrastruktur IT dan Smart Agriculture di lahan yang dikelola CUAN.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T17:30:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_CSIS_E019_7bf4b85c-55af-4c60-8462-1448ca58d631-20261217173017.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CSIS",
+  "tags": [
+   "CSIS",
+   "CUAN",
+   "MoU",
+   "Smart Agriculture"
+  ],
+  "body": [
+   "PT Cahaya Untuk Anak Nusantara (CUAN), entitas anak PT Cahayasakti Investindo Sukses Tbk (CSIS), menandatangani Memorandum of Understanding atau nota kesepahaman dengan PT Satata Neka Tama (SNT) pada 17 Desember 2026. Kerja sama ini mencakup pengembangan, pembangunan, penyediaan, pengoperasian, pengelolaan, dan pemeliharaan infrastruktur serta layanan teknologi informasi dan Smart Agriculture atau pertanian berbasis teknologi.",
+   "Dokumen keterbukaan menyebut lima area layanan yang akan dikembangkan kedua pihak, yaitu penyedia jasa internet (Internet Service Provider), pusat data (Data Center), layanan mesin ke mesin terkelola (Managed Service Machine to Machine), pusat pemantauan keamanan siber (Security Operation Center), dan pengembangan aplikasi (Application Developer). Tujuan kerja sama ini disebutkan untuk menciptakan nilai tambah ekonomi dan peluang usaha baru bagi CUAN dan SNT, sekaligus mengoptimalkan pemanfaatan lahan dan fasilitas yang dimiliki atau dikelola CUAN, yang selama ini bergerak di bisnis real estate.",
+   "CSIS, melalui Direktur Utama Tjoea Aubintoro, menegaskan bahwa penandatanganan MoU ini tidak memiliki dampak material terhadap kegiatan operasional, hukum, maupun kondisi keuangan perseroan. Dokumen tidak menyebutkan nilai transaksi, skema pembiayaan, atau target waktu realisasi proyek, karena MoU ini sifatnya baru kesepahaman awal dan belum mengikat secara komersial."
+  ],
+  "fotoAdegan": "Technicians installing server racks inside a newly built data center hall, cables organized along the floor, Indonesia",
+  "takeaway": "Laporan ini netral bagi CSIS, karena MoU hanya nota kesepahaman awal yang belum mengikat dan tidak memuat nilai transaksi, skema pendanaan, atau target waktu, sehingga belum bisa dinilai sebagai sinyal positif atau negatif bagi kinerja perseroan. Pos yang berpotensi tersentuh ke depan adalah arus kas dan beban investasi CUAN jika proyek infrastruktur IT dan Smart Agriculture ini benar-benar direalisasikan, karena pembangunan pusat data dan jaringan internet biasanya membutuhkan belanja modal yang besar. Perseroan sendiri menegaskan belum ada dampak material saat ini. Yang perlu dipantau selanjutnya adalah apakah MoU ini berlanjut menjadi perjanjian kerja sama definitif yang memuat nilai investasi dan jadwal pembangunan, karena dokumen ini tidak mencantumkan tenggat waktu tindak lanjut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Memorandum of Understanding (MoU) antara PT Cahaya Untuk Anak Nusantara (“CUAN”) yang merupakan Entitas Anak Perseroan dengan PT Satata Neka Tama "
+ },
+ {
   "slug": "kppu-tunda-sidang-dugaan-kongkalikong-tender-pasar-ciparay",
   "category": "Bisnis",
   "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
@@ -27,6 +131,40 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran ini sebenarnya cuma soal jadwal: sidang pemeriksaan dua pihak yang dilaporkan dalam dugaan pengaturan tender revitalisasi Pasar Ciparay diundur ke 7 Januari 2027, karena satu pihak tidak hadir dan satu lagi sedang sakit. Yang terdampak langsung adalah pihak-pihak berstatus terlapor dalam proses seleksi mitra pembangunan pasar itu, serta pemerintah daerah Kabupaten Bandung selaku pemilik proyek. Siaran pers ini tidak menyebut siapa saja keempat terlapor, bentuk persekongkolan yang dituduhkan, atau nilai proyek revitalisasi yang dipersoalkan, sehingga belum bisa dibaca ke arah mana kasus ini akan berujung, apakah berakhir dengan sanksi atau dihentikan. Yang perlu ditunggu adalah hasil pemeriksaan lanjutan pada 7 Januari 2027, saat keterangan para terlapor mulai masuk ke materi pokok perkara, bukan sekadar soal kehadiran di persidangan."
+ },
+ {
+  "slug": "mknt-keluar-pemantauan-khusus-bursa-mulai-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Keluar [Pemantauan Khusus] Bursa Mulai 18 Desember",
+  "deck": "BEI mencabut status pemantauan khusus saham MKNT karena ekuitasnya dinilai tak lagi negatif, efektif 18 Desember 2026, dan papan pencatatan kembali ke Papan Pengembangan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T16:51:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MKNT_B031_2634c87b-a405-4b69-8ca9-77191ea1c989-20261217165121.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "Pemantauan Khusus",
+   "BEI",
+   "Papan Pencatatan"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) resmi mencabut status pemantauan khusus saham PT Remitra Global International Tbk (MKNT) melalui pengumuman nomor Peng-CK-00082/BEI.PLP/12-2026 tertanggal 17 Desember 2026. Saham MKNT akan pindah dari Papan Pemantauan Khusus ke Papan Pengembangan, berlaku efektif mulai 18 Desember 2026.",
+   "Alasan pencabutan ini adalah Kriteria Nomor 5 dalam aturan pemantauan khusus BEI, yaitu syarat soal ekuitas negatif pada laporan keuangan terakhir. Bursa mencatat MKNT kini sudah tidak lagi memenuhi kriteria tersebut, sehingga statusnya dinyatakan keluar atau exit dari daftar pemantauan khusus.",
+   "Perubahan ini muncul tak lama setelah MKNT berulang kali mengoreksi laporan keuangannya. Pada 4 Desember 2026, perseroan melaporkan ekuitas defisit Rp13,66 miliar dalam koreksi kedua laporan keuangan Juni 2026. Dua minggu kemudian, pada 16 Desember 2026, MKNT kembali mengoreksi pos utang usahanya ke bursa dan melaporkan ekuitas berbalik positif menjadi Rp11,6 miliar. Angka ekuitas positif hasil koreksi ketiga itulah yang tampaknya menjadi dasar bursa mencabut status pemantauan khusus MKNT."
+  ],
+  "fotoAdegan": "Wide shot of a modern Jakarta office tower lobby with security turnstiles, employees walking through in morning light",
+  "takeaway": "Pencabutan status pemantauan khusus ini kami nilai netral, bukan sinyal perbaikan kinerja, karena syarat keluar yang dipakai bursa justru mengandalkan angka ekuitas yang baru direstate untuk ketiga kalinya dalam waktu kurang dari dua minggu. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perusahaan; kalau angka ini negatif artinya modal perusahaan sudah terkikis habis oleh utang, dan itulah yang membuat MKNT masuk daftar pemantauan khusus sejak awal. Papan pemantauan khusus sendiri adalah kategori bursa untuk saham berisiko tinggi yang biasanya diperdagangkan dengan mekanisme lebih ketat, sehingga keluarnya MKNT dari papan ini berarti mekanisme perdagangan sahamnya kembali normal mulai 18 Desember 2026. Yang perlu dipantau berikutnya adalah apakah angka ekuitas positif Rp11,6 miliar hasil koreksi ketiga itu bertahan di laporan keuangan periode berikutnya, mengingat dua koreksi sebelumnya menghasilkan angka ekuitas yang berbeda-beda dalam rentang waktu yang sangat singkat.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pencabutan Efek Bersifat Ekuitas Dari Pemantauan Khusus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Papan pencatatan MKNT efektif pindah, keluar dari Pemantauan Khusus"
+   }
+  ]
  },
  {
   "slug": "unvr-presiden-direktur-benjie-go-yap-mundur-rupslb-29-januari",
@@ -1289,8 +1427,8 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM 2025: [Going Concern] Diragukan, Rugi KSO Rp32 Miliar",
-  "deck": "Auditor meragukan kelangsungan usaha DFAM usai rugi Rp11,1 miliar, defisit Rp83,4 miliar, dan dugaan kecurangan KSO anak usaha senilai Rp32 miliar.",
+  "title": "DFAM Kuartal I 2026: [Ekuitas] Susut ke Rp4,8 Miliar",
+  "deck": "Ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif pada kuartal I 2026, meski rugi bersih menyempit dari tahun lalu.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T20:24:32",
@@ -1299,21 +1437,30 @@ var ARTICLES = [
   "emiten": "DFAM",
   "tags": [
    "DFAM",
-   "laporan keuangan tahunan",
-   "going concern",
-   "kerja sama operasi"
+   "laporan keuangan interim",
+   "ekuitas",
+   "going concern"
   ],
   "body": [
-   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian auditan untuk tahun yang berakhir 31 Desember 2025, yang diubah dan disajikan kembali dari laporan sebelumnya. Auditor independen, KAP Heliantono & Rekan dengan partner Junadi, memberikan opini wajar tanpa modifikasian, tetapi menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha. Perseroan mencatat rugi tahun berjalan Rp11.096.829.309, membuat defisit modalnya membengkak menjadi Rp83.414.111.884, sementara liabilitas jangka pendeknya melebihi aset lancarnya sebesar Rp57.757.414.049.",
-   "Laporan ini merupakan revisi dari laporan auditor sebelumnya bernomor 00083/3.0217/AU.1/03/1417-3/III/2026 tertanggal 30 Maret 2026, yang kini digantikan oleh laporan baru. Perubahan dilakukan untuk mengoreksi klasifikasi pinjaman bank dari Maybank yang seharusnya tercatat sebagai liabilitas jangka pendek, mengakui denda keterlambatan pembayaran atas fasilitas tersebut, serta menyesuaikan beban dan utang bunga sesuai konfirmasi dari Maybank. Penyajian kembali ini turut mengubah angka pada laporan posisi keuangan per 31 Desember 2024 dan 1 Januari 2024.",
-   "Salah satu hal audit utama yang disorot auditor adalah penyimpangan dalam pelaksanaan Kerja Sama Operasi (KSO) Dafam Tiga Putra, yang melibatkan anak usaha PT Dafam Maju Bersama (DMB) dan mitranya, PT Tiga Putra Rahma Perkasa (TPRP). Manajemen mengungkapkan penyimpangan yang terjadi sepanjang 2018 hingga September 2024, antara lain hasil penjualan yang tidak dilaporkan dalam laporan keuangan KSO, sertifikat tanah dan bangunan milik KSO yang ternyata sudah dijaminkan TPRP ke pihak lain tanpa sepengetahuan DMB, dan potensi tuntutan dari pelanggan. Manajemen memperkirakan DMB menanggung kerugian sedikitnya Rp32.002.878.452 dari persoalan ini.",
-   "Auditor juga menyoroti dua hal lain sebagai perhatian utama, yaitu penilaian persediaan proyek real estat yang nilainya mencapai Rp67.597.898.246 atau sekitar 30 persen dari total aset konsolidasian, serta risiko penurunan nilai aset tetap yang mayoritas berupa properti hotel dengan nilai tercatat neto Rp107.387.514.880 atau 47 persen dari total aset. Total aset konsolidasian Perseroan tercatat turun dari Rp240.499.475.751 pada akhir 2024 menjadi Rp226.979.270.548 pada akhir 2025. Surat pernyataan tanggung jawab atas laporan ini ditandatangani oleh Billy Dahlan selaku Direktur Utama pada 15 Desember 2026."
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian interim yang tidak diaudit untuk periode tiga bulan yang berakhir 31 Maret 2026. Ekuitas perusahaan turun dari Rp7,99 miliar pada akhir 2025 menjadi Rp4,81 miliar pada akhir kuartal pertama, sementara liabilitas jangka pendeknya melebihi aset lancarnya sebesar Rp69,64 miliar, melebar dari kesenjangan Rp57,76 miliar pada akhir tahun lalu. Rugi bersih kuartal ini tercatat Rp3,17 miliar, lebih kecil dibanding rugi Rp5,07 miliar pada periode yang sama tahun 2025.",
+   "Laporan ini menyusul laporan keuangan tahunan auditan 2025 yang diterbitkan Desember lalu, saat auditor independen KAP Heliantono & Rekan menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha DFAM, setelah defisit modal atau akumulasi rugi membengkak menjadi Rp83,41 miliar dan anak usaha PT Dafam Maju Bersama diperkirakan menanggung kerugian sedikitnya Rp32 miliar dari dugaan kecurangan dalam kerja sama operasi dengan mitranya, PT Tiga Putra Rahma Perkasa. Dalam laporan kuartal I 2026 ini, defisit modal tersebut terus bertambah menjadi Rp86,55 miliar.",
+   "Kas dan setara kas DFAM berkurang dari Rp5,12 miliar menjadi Rp3,64 miliar sepanjang kuartal ini. Arus kas dari aktivitas operasi berbalik negatif Rp991,7 juta, padahal pada kuartal pertama 2025 perusahaan masih membukukan arus kas operasi positif Rp317,5 juta. Total aset konsolidasian turun tipis dari Rp226,98 miliar menjadi Rp224,49 miliar, sementara total liabilitas naik dari Rp218,99 miliar menjadi Rp219,68 miliar, antara lain karena porsi utang bank jangka panjang yang jatuh tempo dalam setahun ke depan bertambah dari Rp28,63 miliar menjadi Rp38,10 miliar. Rugi bersih per saham dasar tercatat Rp1,641, membaik dibanding Rp2,640 pada kuartal pertama 2025.",
+   "Laporan ini juga mencantumkan dua anak usaha utama DFAM, yaitu PT Dafam Mambo International yang bergerak di bisnis perhotelan di Semarang dengan total aset Rp94,42 miliar dan kepemilikan DFAM 99,5 persen, serta PT Dafam Maju Bersama yang bergerak di bidang real estat di Semarang dengan total aset Rp42,62 miliar dan kepemilikan DFAM 99 persen. PT Dafam Maju Bersama adalah anak usaha yang sama yang disebut dalam laporan tahunan sebelumnya sebagai pihak yang menanggung kerugian dari dugaan kecurangan kerja sama operasi dengan mitranya."
   ],
   "fotoAdegan": "Rows of unfinished housing units at a residential real estate project site in Central Java, overcast afternoon light, stacked construction materials nearby",
-  "takeaway": "Laporan ini negatif bagi DFAM, karena auditor independen secara eksplisit meragukan kemampuan perusahaan melanjutkan usahanya, setelah rugi setahun mencapai Rp11,1 miliar dan ditemukan dugaan kecurangan di kerja sama bisnis anak usahanya. Yang tersentuh adalah modal perusahaan atau ekuitas, yang kini minus Rp83,4 miliar, artinya kerugian yang menumpuk sudah menghabiskan seluruh modal yang disetor pemegang saham dan lebih. Pos lain yang tersentuh adalah kemampuan bayar jangka pendek, karena utang yang jatuh tempo dalam setahun ke depan lebih besar Rp57,8 miliar dibanding uang kas dan aset yang gampang dicairkan, dan pelaku pasar biasa menyoroti rasio semacam ini sebagai sinyal paling awal risiko gagal bayar. Di luar itu, anak usaha PT Dafam Maju Bersama diperkirakan menanggung kerugian sedikitnya Rp32 miliar dari kerja sama operasi dengan mitranya yang diduga menjual aset tanpa melaporkan hasilnya dan menjaminkan sertifikat tanah tanpa sepengetahuan perusahaan. Yang perlu dipantau berikutnya adalah bagaimana penyelesaian sengketa kerja sama operasi ini berlanjut dan apakah manajemen punya langkah konkret menutup kekurangan dana jangka pendek tersebut, karena dokumen ini sendiri belum menyebut tenggat atau rencana penyelesaiannya.",
+  "takeaway": "Laporan kuartal ini condong negatif bagi DFAM, karena meski rugi bersihnya menyempit dibanding tahun lalu, kesenjangan antara utang jangka pendek dan aset lancarnya justru melebar dan arus kas dari operasi berbalik menjadi negatif, dua sinyal yang biasanya lebih diperhatikan pasar daripada angka rugi itu sendiri. Yang tersentuh adalah modal perusahaan atau ekuitas, yang susut hampir 40 persen hanya dalam tiga bulan menjadi Rp4,81 miliar, serta kemampuan bayar jangka pendek, karena utang yang jatuh tempo dalam setahun ke depan kini lebih besar Rp69,64 miliar dibanding kas dan aset yang gampang dicairkan, melebar dari kesenjangan Rp57,76 miliar pada akhir 2025. Pelebaran ini sebagian besar berasal dari utang bank jangka panjang yang kini sudah masuk kategori jatuh tempo dalam setahun, naik dari Rp28,63 miliar menjadi Rp38,10 miliar, sehingga tekanan pembayaran dalam waktu dekat makin besar. Yang perlu dipantau berikutnya adalah apakah DFAM mampu membayar atau memperpanjang utang bank sebesar Rp38,10 miliar yang kini jatuh tempo dalam setahun ke depan, serta apakah penyelesaian sengketa kerja sama operasi anak usahanya yang disebut dalam laporan tahunan sebelumnya sudah menunjukkan kemajuan, karena dokumen interim ini sendiri tidak menyebut tenggat atau perkembangan penyelesaiannya.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
-  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan"
+  "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T17:42:24",
+    "ringkas": "Laporan interim kuartal I 2026 menunjukkan ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif, meski rugi bersih mengecil dibanding tahun lalu.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a84adc2b-040c-42f9-bc24-81c08c177d44-1/FinancialStatement-2026-I-DFAM.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   }
+  ],
+  "diperbarui": "2026-12-17T17:42:24"
  },
  {
   "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",
@@ -11255,8 +11402,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] TRGU 16 Desember: Laba Bersih 9M26 Naik 100%",
-  "deck": "TRGU gelar Public Expose Tahunan pada 16 Desember, materinya tunjukkan laba bersih sembilan bulan 2026 melonjak 100% dibanding periode sama tahun lalu.",
+  "title": "Public Expose TRGU 16 Desember: [Proyeksi] Laba 2026 Rp60-70 M",
+  "deck": "Risalah tanya jawab Public Expose TRGU ungkap proyeksi penjualan 2026 mendekati Rp4 triliun, laba bersih Rp60-70 miliar, dan leverage utang sekitar 2 kali modal.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T13:17:12",
@@ -11265,17 +11412,18 @@ var ARTICLES = [
   "emiten": "TRGU",
   "tags": [
    "TRGU",
-   "Cerestar Indonesia",
    "Public Expose",
-   "laporan keuangan"
+   "Proyeksi Laba 2026",
+   "Cerestar Indonesia"
   ],
   "body": [
-   "PT Cerestar Indonesia Tbk (TRGU) akan menggelar Public Expose Tahunan 2026 secara virtual melalui aplikasi Lark pada Rabu, 16 Desember 2026, pukul 14.00 sampai 15.00 WIB, dipimpin oleh Direktur Utama Indra Irawan. Materi paparan yang disampaikan perseroan ke Bursa Efek Indonesia menunjukkan laba bersih sembilan bulan pertama 2026 (9M26) melonjak 100 persen menjadi Rp40 miliar, dibandingkan Rp20 miliar pada periode yang sama tahun lalu (9M25), ditopang kenaikan penjualan 12 persen menjadi Rp3.048 miliar dari Rp2.726 miliar.",
-   "Materi tersebut juga memuat perbandingan kinerja setahun penuh 2025 dengan 2024. Penjualan perseroan justru turun 26 persen, dari Rp5.179 miliar menjadi Rp3.813 miliar. Namun laba kotor naik 42 persen menjadi Rp229 miliar, EBITDA naik 68 persen menjadi Rp165 miliar, dan laba operasional melonjak 80 persen menjadi Rp231 miliar. Dari sisi neraca, total aset perseroan per akhir 2025 tercatat Rp3.290 miliar, dengan liabilitas Rp966 miliar dan ekuitas Rp2.324 miliar, turun tipis dari Rp2.375 miliar pada 2024.",
-   "TRGU, produsen tepung terigu melalui anak usaha PT Harvestar Flour Mills dan PT Cerestar Flour Mills, juga memiliki lini usaha bahan pakan ternak lewat PT Agristar Grain Industry. Perseroan menyebut perbaikan laba bersih pada 9M26 didorong oleh strategi penjualan yang tepat dan operasional yang semakin efisien. Public Expose Tahunan ini merupakan kewajiban rutin perusahaan tercatat sesuai Peraturan BEI Nomor I-E tentang Kewajiban Penyampaian Informasi."
+   "PT Cerestar Indonesia Tbk (TRGU) menyampaikan laporan hasil dan risalah tanya jawab Public Expose Tahunan 2026 yang digelar Rabu, 16 Desember, dihadiri 30 peserta publik di luar manajemen dan karyawan perseroan. Dalam sesi tanya jawab, Direktur Utama Indra Irawan dan jajaran direksi mengungkapkan proyeksi penjualan tahun 2026 diperkirakan mendekati Rp4 triliun, dengan laba bersih ditargetkan di kisaran Rp60 miliar sampai Rp70 miliar. Manajemen juga menyebut rasio utang terhadap modal sendiri perseroan saat ini berada di sekitar 2 kali dan berharap turun bertahap ke bawah level itu seiring akumulasi laba tahunan.",
+   "Soal penjualan yang turun tiga tahun beruntun, manajemen menjelaskan bahwa pada 2024 perseroan sempat mencatat rugi bersih sekitar Rp64 miliar, yang memicu konsolidasi dengan mengurangi produk bermargin rendah, yang sebelumnya menguasai lebih dari separuh total penjualan, dan beralih ke produk bermargin lebih tinggi seperti tepung protein tinggi untuk roti serta kemasan ritel 1 kilogram. Pangsa pasar perseroan disebut berada di kisaran 10 persen. Untuk risiko kurs, seluruh bahan baku impor sudah dilindung nilai (hedging) sehingga fluktuasi kurs tidak langsung membebani, dan kenaikan harga bahan baku diteruskan secara bertahap ke harga jual.",
+   "Fakta inti yang sudah diberitakan sebelumnya masih berlaku: laba bersih sembilan bulan pertama 2026 melonjak 100 persen menjadi Rp40 miliar dari Rp20 miliar pada periode sama tahun lalu, ditopang kenaikan penjualan 12 persen menjadi Rp3.048 miliar. Untuk kinerja setahun penuh 2025 dibanding 2024, penjualan turun 26 persen, sementara laba kotor naik 42 persen, EBITDA naik 68 persen, dan laba operasional melonjak 80 persen. Ekuitas perseroan per akhir 2025 tercatat Rp2.324 miliar, turun tipis dari Rp2.375 miliar pada 2024.",
+   "TRGU, produsen tepung terigu lewat anak usaha PT Harvestar Flour Mills dan PT Cerestar Flour Mills, serta pemain bahan pakan ternak lewat PT Agristar Grain Industry, menyatakan tidak berencana membangun lini produksi atau silo baru tahun depan karena investasi kapasitas sudah rampung menggunakan dana hasil penawaran saham perdana. Belanja modal ke depan hanya diarahkan untuk perangkat lunak, perawatan mesin, dan suku cadang."
   ],
   "fotoAdegan": "Workers monitoring wheat flour milling machinery inside a large industrial processing plant, dusty light beams",
-  "takeaway": "Kinerja TRGU condong POSITIF: setelah penjualan sepanjang 2025 turun 26 persen dari tahun sebelumnya, perseroan membalikkan arah pada sembilan bulan pertama 2026 dengan penjualan naik 12 persen dan laba bersih melonjak 100 persen, pertanda biaya produksi mulai lebih terkendali. Pos yang perlu dicermati adalah ekuitas, yaitu modal bersih milik pemegang saham setelah dikurangi semua utang, yang justru menyusut tipis dari Rp2.375 miliar menjadi Rp2.324 miliar sepanjang 2025, sementara margin laba bersih perseroan masih tipis di kisaran 1 persen dari penjualan meski membaik dari tahun sebelumnya. Investor perlu menunggu penjelasan lebih rinci dalam sesi Public Expose Tahunan pada Rabu, 16 Desember 2026, untuk melihat apakah pemulihan laba pada kuartal ketiga 2026 bisa berlanjut di kuartal-kuartal berikutnya.",
+  "takeaway": "Risalah tanya jawab ini condong POSITIF bagi TRGU karena manajemen memberi proyeksi konkret bahwa momentum pemulihan laba akan berlanjut sampai akhir tahun, dengan target laba bersih 2026 di Rp60 sampai Rp70 miliar, naik dari Rp40 miliar yang sudah tercatat di sembilan bulan pertama. Pos yang perlu dicermati adalah rasio utang terhadap modal sendiri atau leverage, yang menurut manajemen berada di sekitar 2 kali, karena semakin tinggi rasio ini semakin besar pula beban bunga yang harus ditanggung perseroan setiap tahun sebelum laba bersih dihitung. Investor juga perlu mencatat bahwa pemulihan ini datang setelah rugi bersih sekitar Rp64 miliar pada 2024 yang memaksa perseroan mengubah bauran produknya ke segmen bermargin lebih tinggi, sehingga volume penjualan turun namun profitabilitas membaik. Yang perlu dipantau selanjutnya adalah apakah realisasi kuartal keempat 2026 benar-benar mendekati target penjualan Rp4 triliun dan laba bersih Rp60 sampai Rp70 miliar yang disebutkan manajemen dalam sesi ini, karena laporan keuangan tahun penuh berikutnya akan menjadi ujian pertama atas proyeksi tersebut.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11284,7 +11432,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Public Expose Tahunan TRGU secara virtual via Lark"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T16:56:11",
+    "ringkas": "Risalah tanya jawab Public Expose ungkap proyeksi laba bersih TRGU 2026 Rp60-70 miliar dan leverage utang sekitar 2 kali modal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TRGU_E003_87a88fd5-9538-49a6-b0ce-15408846866d-20261217165613.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T16:56:11"
  },
  {
   "slug": "bri-peduli-latih-dan-magangkan-disabilitas-di-makassar",
@@ -12002,8 +12159,8 @@ var ARTICLES = [
  {
   "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
   "category": "Aksi Korporasi",
-  "title": "BUVA Rights Issue II Rp1,54 T: Utang Bank Mandiri [Lunas]",
-  "deck": "Materi Public Expose BUVA ungkap dana rights issue II Rp1,54 triliun dipakai ekspansi lahan dan lunasi utang Bank Mandiri 20 November, sementara laba bersih 9 bulan 2026 turun 62,5 persen jadi Rp40,9 miliar.",
+  "title": "Public Expose BUVA: [Laba Inti] Naik 33% meski Laba Bersih Turun",
+  "deck": "Dalam Public Expose 14 Desember 2026, direksi BUVA menjelaskan laba bersih sembilan bulan turun 62,5% karena efek basis tinggi tahun lalu, sementara laba inti disebut naik 33% jadi Rp40,9 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 Desember 2026",
   "isoDate": "2026-12-09T21:33:07",
@@ -12012,21 +12169,30 @@ var ARTICLES = [
   "emiten": "BUVA",
   "tags": [
    "BUVA",
-   "rights issue",
-   "public expose",
-   "Bukit Uluwatu Villa"
+   "Public Expose",
+   "Rights Issue",
+   "Laba Inti"
   ],
   "body": [
-   "PT Bukit Uluwatu Villa Tbk (BUVA) menyampaikan materi Public Expose Tahunan 2026 pada 9 Desember 2026 yang merinci rampungnya rights issue kedua (PMHMETD II). Perseroan menerbitkan 6.154.263.660 saham baru dengan rasio 4 saham lama berbanding 1 saham baru pada harga pelaksanaan Rp250 per saham, mengumpulkan dana Rp1.538.565.915.100. RUPSLB menyetujui aksi ini pada 26 Februari 2026, OJK menyatakan efektif pada 5 Oktober 2026, saham baru tercatat di BEI pada 19 Oktober 2026, dan penjatahan selesai pada 4 November 2026. Per 30 November 2026, total saham BUVA menjadi 30.771.318.302 lembar dengan nominal Rp50, setara modal disetor Rp1,538 triliun. Komposisi pemegang saham tercatat PT Nusantara Utama Investama 58,20 persen, masyarakat 40,75 persen, dan Hapsoro 1,05 persen.",
-   "Dana rights issue II dialokasikan 73 persen untuk ekspansi lahan dan proyek, serta 27 persen untuk pelunasan utang. Rinciannya: Rp426,3 miliar ke PT Bukit Bali Permai, terdiri dari akuisisi PT Royal Uluwatu Residence Rp199,3 miliar paling lambat Desember 2026 dan penyertaan modal Rp227,1 miliar paling lambat kuartal IV 2027; Rp417,8 miliar untuk pelunasan dipercepat seluruh pokok utang ke Bank Mandiri, yang sudah dilaksanakan pada 20 November 2026; Rp390,3 miliar penyertaan modal ke PT Bukit Permai Properti untuk pengembangan kawasan Premium Uluwatu Estate paling lambat kuartal IV 2026; Rp150 miliar untuk renovasi menyeluruh Alila Ubud; dan Rp150 miliar penyertaan modal ke PT Bukit Lagoi Villa untuk proyek di Lagoi, Bintan, juga paling lambat kuartal IV 2026. Total alokasi mencapai Rp1.534,5 miliar, dengan selisihnya untuk biaya emisi. Perseroan juga melaporkan rights issue pertama (PMHMETD I) pada November 2025 senilai Rp603,99 miliar sudah terealisasi 82,2 persen hingga kuartal III 2026, antara lain dipakai untuk akuisisi 99,99 persen PT Bukit Permai Properti dari PT Summarecon Bali Indah dan PT Bali Indah Development, serta pembelian dan pengembangan lahan di Pecatu senilai Rp416,2 miliar.",
-   "Secara kinerja, pendapatan konsolidasian sembilan bulan 2026 tercatat Rp315,75 miliar, naik 9,37 persen dari Rp288,71 miliar pada periode yang sama tahun sebelumnya, dengan laba usaha naik 26,53 persen menjadi Rp76,47 miliar. Namun laba periode berjalan justru turun 62,50 persen menjadi Rp40,9 miliar dari Rp109,07 miliar, terutama karena bagian laba dari entitas asosiasi anjlok dari Rp78,35 miliar menjadi hanya Rp0,17 miliar, ditambah beban pajak final dan pajak penghasilan yang naik menjadi Rp12,9 miliar. Dari sisi posisi keuangan per 30 September 2026, kas dan setara kas turun 19,1 persen menjadi Rp230,7 miliar, total aset naik 1,5 persen menjadi Rp2.747,8 miliar, pinjaman bank turun 5,9 persen menjadi Rp420,7 miliar, dan ekuitas naik 1,8 persen menjadi Rp2.188,9 miliar, dengan rasio utang terhadap ekuitas 25,5 persen, jauh di bawah batas 150 persen yang disyaratkan perjanjian kredit.",
-   "Dari sisi operasional hotel, Alila Villas Uluwatu mencatat kenaikan tingkat hunian menjadi 65,65 persen, harga kamar rata-rata Rp12,21 juta (naik 10,22 persen), dan RevPAR Rp12,22 juta (naik 14,72 persen) pada kuartal III 2026. Sebaliknya, Alila Ubud dan Alila Manggis mencatat penurunan RevPAR masing-masing 1,40 persen dan 2,51 persen. Perseroan juga memaparkan rencana pengembangan hotel baru di empat lahan: PT Bukit Lagoi Villa di Lagoi, Bintan (16,66 hektare), PT Sitaro Mitra Abadi di Tarabitan, Sulawesi Utara (4,54 hektare), serta PT Bukit Bali Permai (19,5 hektare) dan PT Bukit Permai Properti (0,85 hektare) di Uluwatu, Bali."
+   "PT Bukit Uluwatu Villa Tbk (BUVA) menggelar Public Expose Tahunan 2026 secara daring pada Senin, 14 Desember 2026, pukul 14.00 hingga 14.30 WIB, dihadiri 29 peserta yang terdiri dari pemegang saham, calon investor, dan media. Dalam sesi tanya jawab, Direktur Timothy Eugene Alamsyah menjelaskan penyebab laba bersih sembilan bulan 2026 yang turun 62,5 persen menjadi Rp40,9 miliar. Menurutnya, penurunan itu terjadi karena pada periode yang sama tahun 2025 Perseroan sempat membukukan keuntungan satu kali sebesar Rp78,35 miliar dari penjualan aset PT Bukit Savanna Raya lewat entitas asosiasi, yang tidak terulang pada 2026. Jika keuntungan satu kali itu dikeluarkan dari hitungan, manajemen menyebut laba inti perusahaan pada sembilan bulan 2026 justru naik 33 persen dibandingkan laba inti periode yang sama tahun 2025 sebesar Rp30,72 miliar.",
+   "Direktur Utama Satrio juga merespons pertanyaan soal harga saham BUVA yang turun jauh sepanjang 2026 dibandingkan akhir 2025. Ia menyatakan pergerakan harga saham ditentukan mekanisme pasar dan di luar kendali Perseroan, sehingga manajemen tidak akan berkomentar soal arah harga saham. Yang bisa disampaikan, menurutnya, adalah kondisi fundamental yang membaik: pendapatan sembilan bulan 2026 naik 9,4 persen, laba usaha naik 26,5 persen, rasio liabilitas terhadap ekuitas per 30 September 2026 di level 25,5 persen, dan seluruh pinjaman ke Bank Mandiri sudah dilunasi.",
+   "Soal rencana 2027, Direktur Cindy Budijono menegaskan Perseroan tidak memberikan proyeksi keuangan dan tetap berpegang pada lima prioritas strategis yang sudah dipaparkan sebelumnya. Penyertaan modal ke PT Bukit Permai Properti dan PT Bukit Lagoi Villa dijadwalkan rampung paling lambat kuartal IV 2026, sementara penyertaan di PT Royal Uluwatu Residence juga masih berjalan. Jadwal operasional proyek-proyek baru di Uluwatu dan Lagoi, Bintan bergantung pada perizinan konstruksi dan kondisi pasar, dan setiap perkembangan material akan diumumkan lewat keterbukaan informasi terpisah.",
+   "Public Expose ini melanjutkan paparan yang sama yang disampaikan Perseroan pada 9 Desember 2026, yang merinci rampungnya rights issue kedua (PMHMETD II) senilai Rp1,54 triliun lewat penerbitan 6,15 miliar saham baru dengan rasio 4 banding 1 pada harga Rp250 per saham. Dana itu sebagian dipakai melunasi dipercepat seluruh pokok utang ke Bank Mandiri senilai Rp417,8 miliar pada 20 November 2026, dan sebagian lagi untuk ekspansi lahan di Uluwatu, Bali dan Lagoi, Bintan. Setelah rights issue ini, total saham BUVA beredar menjadi 30.771.318.302 lembar, dengan PT Nusantara Utama Investama tetap menjadi pengendali dengan 58,20 persen saham."
   ],
   "fotoAdegan": "Villa staff tending an infinity pool overlooking cliffside ocean views at a Bali luxury resort, soft morning light",
-  "takeaway": "Laporan ini netral karena dua sinyal besarnya saling menyeimbangkan: pelunasan utang Bank Mandiri dan pertumbuhan laba usaha yang kuat di satu sisi, berbanding laba bersih yang ambruk lebih dari separuh dan penambahan saham beredar dalam jumlah besar di sisi lain. Pos yang tersentuh adalah laba per saham, yang bisa tergerus karena basis saham beredar bertambah 6,15 miliar lembar lewat rights issue kedua, serta beban bunga yang berpotensi turun ke depan setelah seluruh pokok utang ke Bank Mandiri lunas. Laba bersih yang turun tajam bukan dari bisnis inti, melainkan karena kontribusi laba dari perusahaan asosiasi yang tahun lalu sempat sangat tinggi lalu kembali ke level normal, sehingga perlu dibedakan dari kinerja operasional hotel yang justru tumbuh. Yang perlu dipantau selanjutnya adalah realisasi penyertaan modal ke proyek Uluwatu Estate dan Lagoi, Bintan yang ditenggat paling lambat kuartal IV 2026, serta akuisisi PT Royal Uluwatu Residence yang ditenggat Desember 2026, karena keduanya menentukan apakah ekspansi memakai dana rights issue ini akan menambah pendapatan sesuai target.",
-  "sentimen": "netral",
+  "takeaway": "Laporan hasil public expose ini condong positif, karena penjelasan manajemen memberi konteks yang melunakkan kesan buruk dari penurunan laba bersih yang sebelumnya dilaporkan: setelah pos keuntungan satu kali tahun lalu dikeluarkan, laba dari bisnis inti perusahaan disebut justru tumbuh, sejalan dengan kenaikan pendapatan dan laba usaha yang sudah lebih dulu dilaporkan. Yang perlu dicatat, angka 'laba inti' ini adalah hitungan yang disusun sendiri oleh manajemen dengan mengeluarkan pos tidak berulang, bukan angka laba bersih resmi yang dipakai menghitung laba per saham, jadi perlu dibaca sebagai penjelasan manajemen, bukan angka yang sudah diaudit terpisah. Pos yang tetap perlu diawasi adalah laba per saham, karena jumlah saham beredar BUVA baru saja bertambah lebih dari 6 miliar lembar lewat rights issue kedua, sehingga pertumbuhan laba, inti maupun bersih, perlu lebih besar lagi agar tidak tergerus oleh basis saham yang membesar. Yang dipantau selanjutnya adalah realisasi penyertaan modal ke PT Bukit Permai Properti, PT Bukit Lagoi Villa, dan PT Royal Uluwatu Residence yang ditargetkan rampung paling lambat kuartal IV 2026, karena itu yang akan menentukan apakah ekspansi memakai dana rights issue ini benar-benar menambah pendapatan ke depan.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T17:36:46",
+    "ringkas": "Direksi BUVA jelaskan laba bersih turun karena efek basis tinggi tahun lalu; laba inti diklaim naik 33% jadi Rp40,9 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_BUVA_E003_f4809ad6-2980-43c7-9635-72e8e7faaf86-20261217173647.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-17T17:36:46"
  },
  {
   "slug": "wood-jawab-bursa-tak-ada-info-material-di-balik-volatilitas-saham",
@@ -35260,8 +35426,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-sage-16-desember-agenda-ubah-susunan-direksi-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SAGE 16 Desember: [Agenda] Ubah Susunan Direksi-Komisaris",
-  "deck": "Direksi SAGE memanggil RUPSLB pada 16 Desember 2026 dengan agenda tunggal mengubah susunan Direksi dan Dewan Komisaris Perseroan.",
+  "title": "RUPSLB SAGE 16 Desember: Candika Hadi Luwi Jadi [Direktur Utama]",
+  "deck": "RUPSLB SAGE pada 16 Desember 2026 menyetujui susunan direksi dan komisaris baru: Candika Hadi Luwi jadi Direktur Utama, Edward Halim pindah jadi Komisaris Utama, Erwin Tan keluar dari jajaran.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T16:02:42",
@@ -35271,16 +35437,17 @@ var ARTICLES = [
   "tags": [
    "SAGE",
    "RUPSLB",
-   "Direksi",
+   "Pergantian Direksi",
    "Dewan Komisaris"
   ],
   "body": [
-   "Direksi PT Saptausaha Gemilangindah Tbk (SAGE) memanggil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 16 Desember 2026, pukul 14.00 WIB, di Jl. Kramat Raya No. 38, Senen, Jakarta Pusat. Agenda rapat ini hanya satu: mengubah susunan anggota Direksi dan Dewan Komisaris Perseroan. Pemegang saham yang berhak hadir atau mengirim kuasa adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham per Senin, 23 November 2026, pukul 16.00 WIB.",
-   "Dalam penjelasan agenda, Perseroan merujuk Pasal 11 dan Pasal 14 Anggaran Dasar Perseroan, Pasal 94 ayat 1 dan Pasal 111 ayat 1 Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas, serta Pasal 3 dan Pasal 23 Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik. Pasal-pasal itu pada dasarnya menegaskan bahwa pengangkatan dan pemberhentian anggota Direksi serta Dewan Komisaris memang menjadi kewenangan RUPS. Dokumen pemanggilan ini belum menyebutkan nama calon yang akan masuk atau keluar dari jajaran pengurus, sehingga susunan barunya baru akan terlihat setelah rapat berlangsung.",
-   "Rapat dapat diikuti secara elektronik lewat aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia atau dihadiri secara fisik di lokasi rapat. Pemegang saham yang ingin memberi kuasa secara elektronik harus menetapkan kuasa dan pilihan suaranya paling lambat 15 Desember 2026 pukul 12.00 WIB, sementara kuasa tertulis dalam bentuk surat harus sudah diterima Biro Administrasi Efek, PT Adimitra Jasa Korpora di Kelapa Gading, Jakarta Utara, paling lambat Jumat, 11 Desember 2026 pukul 16.00 WIB. Surat pemberitahuan pemanggilan rapat ini ke Bursa Efek Indonesia ditandatangani oleh Cindy Veronica Jong."
+   "PT Saptausaha Gemilangindah Tbk (SAGE) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 16 Desember 2026, pukul 14.24 hingga 14.36 WIB di Jl. Kramat Raya No. 38, Senen, Jakarta Pusat. Rapat yang berlangsung 12 menit itu menyetujui perubahan susunan Direksi dan Dewan Komisaris. Edward Halim yang sebelumnya menjabat Direktur Utama kini berpindah menjadi Komisaris Utama, sementara kursi Direktur Utama diisi oleh Candika Hadi Luwi. Erwin Tan, yang sebelumnya menjabat Komisaris Utama, keluar dari jajaran pengurus Perseroan.",
+   "Dengan keputusan ini, susunan Direksi SAGE menjadi Candika Hadi Luwi sebagai Direktur Utama dan Cindy Veronica Jong sebagai Direktur. Adapun Dewan Komisaris terdiri dari Edward Halim sebagai Komisaris Utama dan Handry Soesanto sebagai Komisaris Independen. Masa jabatan keduanya berlaku sejak ditutupnya rapat hingga penutupan Rapat Umum Pemegang Saham Tahunan yang akan digelar pada 2030.",
+   "Rapat dihadiri pemegang saham yang mewakili 84,93 persen dari seluruh saham dengan hak suara sah. Dari suara yang hadir, 6.488.302.500 suara atau 99,99 persen menyatakan setuju, 334.846.700 suara memilih abstain, dan hanya 100 suara yang menolak. Dengan hasil ini, perubahan susunan pengurus disahkan hampir tanpa perlawanan dari pemegang saham.",
+   "Rapat ini adalah kelanjutan dari pemanggilan RUPSLB yang disampaikan Direksi SAGE pada 24 November 2026. Saat itu Perseroan hanya mengumumkan agenda tunggal berupa perubahan susunan Direksi dan Dewan Komisaris, tanpa menyebutkan nama calon yang akan masuk atau keluar. Nama-nama pengurus lama dan baru yang terdampak baru terungkap dalam ringkasan risalah rapat ini."
   ],
   "fotoAdegan": "Exterior of a modern mid-rise office building facade in central Jakarta, glass windows reflecting late afternoon light",
-  "takeaway": "Laporan ini netral bagi SAGE: isinya baru undangan rapat untuk mengganti susunan Direksi dan Dewan Komisaris, dan dokumen belum menyebut nama calon pengganti atau alasan di balik perombakan sehingga belum ada dasar untuk menilainya menguntungkan atau merugikan pemegang saham. Perubahan pengurus seperti ini tidak langsung mengubah angka di laporan keuangan seperti ekuitas atau arus kas perusahaan, tetapi menentukan siapa yang mengambil keputusan strategis dan mengawasi manajemen ke depan, sehingga pelaku pasar tetap memperhatikan siapa yang masuk dan siapa yang keluar dari jajaran pengurus. Yang perlu dipantau adalah hasil RUPSLB pada 16 Desember 2026, yaitu nama-nama yang resmi ditetapkan sebagai Direksi dan Komisaris baru, serta keterbukaan informasi susulan yang biasanya wajib disampaikan Perseroan ke bursa begitu rapat selesai.",
+  "takeaway": "Laporan ini netral bagi SAGE. Pergantian Direktur Utama dan Komisaris Utama ini disetujui hampir bulat, 99,99 persen dari suara yang hadir, dan Edward Halim sendiri tidak sepenuhnya keluar dari perusahaan melainkan berpindah ke kursi pengawas, sehingga tidak ada indikasi gejolak atau konflik pemegang saham di baliknya. Kuorum kehadiran 84,93 persen menunjukkan mayoritas pemegang saham terwakili dalam rapat ini, tetapi pergantian jajaran direksi dan komisaris seperti ini tidak langsung mengubah angka di laporan keuangan seperti ekuitas, arus kas, atau laba per saham, karena yang berganti adalah siapa yang mengambil keputusan dan mengawasi manajemen, bukan struktur modal atau operasional perusahaan. Yang perlu dipantau berikutnya adalah arah strategi di bawah kepemimpinan Direktur Utama baru Candika Hadi Luwi, serta keterbukaan informasi lanjutan selama masa jabatan pengurus baru ini yang berlaku sampai Rapat Umum Pemegang Saham Tahunan pada 2030.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
@@ -35301,7 +35468,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Pelaksanaan RUPSLB SAGE"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-17T17:32:54",
+    "ringkas": "RUPSLB SAGE menyetujui Candika Hadi Luwi sebagai Direktur Utama baru, Edward Halim pindah jadi Komisaris Utama, dan Erwin Tan keluar dari jajaran komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_SAGE_E013_72069101-2378-4db2-8d00-29dbf27df1cd-20261217173256.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-17T17:32:54"
  },
  {
   "slug": "bali-siapkan-dana-rp414-85-miliar-sukuk-jatuh-tempo-15-des-2026",
@@ -57557,8 +57733,8 @@ var ARTICLES = [
  {
   "slug": "heli-gelar-rupslb-17-desember-agenda-perlu-suara-independen",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB HELI 17 Desember: [PMTHMETD] 83,3 Juta Saham & Akuisisi PEAR",
-  "deck": "PT Jaya Trishindo Tbk (HELI) resmi mengirim pemanggilan RUPSLB 17 Desember 2026, dengan agenda PMTHMETD maksimal 83,3 juta saham (10%) dan akuisisi 60% saham PT Putra Elang Angkasaraya (PEAR).",
+  "title": "RUPSLB HELI 17 Desember: [Disetujui] PMTHMETD & Akuisisi PEAR",
+  "deck": "RUPSLB HELI 17 Desember 2026 menyetujui PMTHMETD maksimal 83,3 juta saham untuk PT Alta Internasional Indonesia dan akuisisi 60% saham PT Putra Elang Angkasaraya dari PT Multi Angkasa Indonesia.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T13:57:23",
@@ -57572,14 +57748,12 @@ var ARTICLES = [
    "Akuisisi PEAR"
   ],
   "body": [
-   "PT Jaya Trishindo Tbk (HELI) resmi mengirimkan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 25 November 2026, dan untuk pertama kalinya mengungkap dua agenda rapat secara rinci. Pertama, persetujuan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak-banyaknya 83.286.238 saham baru, atau maksimal 10 persen dari total saham yang sudah diterbitkan perseroan. Kedua, persetujuan rencana HELI mengambil alih 12.960 saham, atau 60 persen kepemilikan, di PT Putra Elang Angkasaraya (PEAR) dari PT Multi Angkasa Indonesia, untuk mendukung ekspansi perseroan.",
-   "RUPSLB akan digelar Kamis, 17 Desember 2026, pukul 10.00 WIB, secara fisik di Rukan Grand Aries Niaga, Jalan Taman Aries Blok E1 No. 1A, Kelurahan Meruya Utara, Kecamatan Kembangan, Jakarta Barat, dan juga secara elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham atau pemilik saham di rekening efek KSEI per penutupan perdagangan 24 November 2026.",
-   "Sesuai aturan Otoritas Jasa Keuangan, agenda pertama soal PMTHMETD memerlukan persetujuan khusus dari Pemegang Saham Independen, yakni pemegang saham yang tidak punya kepentingan ekonomis pribadi atas transaksi tersebut dan bukan bagian dari direksi, komisaris, pemegang saham utama, atau pengendali maupun pihak yang berafiliasi dengan mereka. Pemegang Saham Independen itu wajib menandatangani formulir pernyataan bermeterai yang disediakan perseroan sebelum rapat berlangsung.",
-   "Bagi pemegang saham yang tidak hadir langsung, kuasa elektronik lewat eASY.KSEI paling lambat diberikan Rabu, 16 Desember 2026 pukul 12.00 WIB, sementara surat kuasa tertulis harus diserahkan ke biro administrasi efek perseroan, PT Adimitra Jasa Korpora, paling lambat Senin, 14 Desember 2026 pukul 16.00 WIB. Direksi, komisaris, dan karyawan perseroan tidak bisa menjadi penerima kuasa dalam rapat ini.",
-   "Pemanggilan ini melanjutkan pengumuman HELI pada 10 November 2026 yang baru menyebut jadwal RUPSLB tanpa merinci agendanya. Kini jelas bahwa rapat ini adalah forum yang dimintai restu untuk pendanaan sekaligus eksekusi rencana akuisisi PEAR yang sebelumnya baru disinggung sebagai rencana penerbitan saham baru."
+   "PT Jaya Trishindo Tbk (HELI) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 17 Desember 2026, pukul 10.19 hingga 10.41 WIB, dan menyetujui kedua agenda yang diajukan. Pertama, penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak-banyaknya 83.286.238 saham baru, atau maksimal 10 persen dari saham yang sudah beredar, yang akan diserap oleh PT Alta Internasional Indonesia. Kedua, pengambilalihan 12.960 saham atau 60 persen kepemilikan PT Putra Elang Angkasaraya (PEAR) dari PT Multi Angkasa Indonesia, yang oleh perseroan diklasifikasikan sebagai Transaksi Material sesuai aturan Otoritas Jasa Keuangan. Kedua agenda disetujui secara musyawarah mufakat, tanpa ada suara menolak atau abstain.",
+   "Rapat dihadiri pemegang saham yang mewakili 735.863.200 saham, atau 88,35 persen dari total 832.862.387 saham berhak suara perseroan. Untuk agenda PMTHMETD, suara yang menentukan adalah pemegang saham independen, yaitu yang tidak berafiliasi dengan direksi, komisaris, pemegang saham utama, atau pengendali perseroan. Dari 199.753.587 saham milik pemegang saham independen, sebanyak 103.674.400 saham atau 51,90 persen hadir dan ikut memberi suara, dan seluruhnya menyatakan setuju tanpa ada yang menolak atau abstain.",
+   "Kedua agenda ini pertama kali diungkap rinci lewat pemanggilan resmi RUPSLB pada 25 November 2026, yang menyebut rencana PMTHMETD maksimal 83,3 juta saham dan rencana akuisisi 60 persen saham PEAR, tanpa merinci siapa yang akan menerima saham baru maupun nilai transaksi akuisisinya. Sebelum itu, HELI baru mengumumkan jadwal RUPSLB pada 10 November 2026 tanpa membuka agenda secara spesifik."
   ],
   "fotoAdegan": "Rows of empty chairs arranged for a corporate meeting in a modern conference hall, soft morning light, Jakarta office interior.",
-  "takeaway": "Pemanggilan resmi ini sendiri netral bagi HELI, karena baru menegaskan dua agenda yang sudah diketahui sebelumnya, belum ada keputusan atau nilai transaksi akuisisi yang terungkap. Yang tersentuh adalah jumlah saham beredar, karena PMTHMETD bisa menambah saham baru sampai 10 persen dari yang sudah ada tanpa menawarkannya dulu ke pemegang saham lama, sehingga porsi kepemilikan pemegang saham yang tidak ikut serta bisa terdilusi. Di sisi lain, dana dari penambahan modal itu rencananya dipakai membeli 60 persen saham PT Putra Elang Angkasaraya, yang berarti ada aset usaha baru masuk ke perseroan jika disetujui. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 17 Desember 2026, terutama suara Pemegang Saham Independen untuk agenda PMTHMETD, serta batas akhir pemberian kuasa pada 14 Desember (tertulis) dan 16 Desember 2026 (elektronik) bagi pemegang saham yang tidak hadir langsung.",
+  "takeaway": "Hasil RUPSLB ini netral bagi HELI, karena baik PMTHMETD maupun akuisisi PEAR disetujui bulat tanpa suara menolak atau abstain, sesuai dugaan sejak pemanggilan sebulan lalu, sementara harga pelaksanaan saham baru dan nilai transaksi akuisisi PEAR masih belum diumumkan sehingga dampak riilnya ke pemegang saham belum bisa dihitung. Pos yang tersentuh tetap jumlah saham beredar: PMTHMETD bisa menambah sampai 83,3 juta saham baru atau 10 persen dari saham yang sudah ada, yang akan diserap PT Alta Internasional Indonesia, sehingga porsi kepemilikan pemegang saham lama yang tidak ikut serta otomatis tergerus tanpa ditawari membeli lebih dulu. Di sisi lain, perseroan akan mendapat 60 persen saham PT Putra Elang Angkasaraya sebagai aset usaha baru, yang berarti basis pendapatan HELI berpotensi bertambah jika akuisisi ini rampung. Yang perlu dipantau berikutnya adalah pengumuman harga pelaksanaan PMTHMETD dan nilai transaksi akuisisi PEAR, serta realisasi penyetoran modal oleh PT Alta Internasional Indonesia dan penyelesaian pengalihan saham dari PT Multi Angkasa Indonesia, karena RUPSLB ini baru memberi restu, belum mengeksekusi kedua transaksi tersebut.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -57587,9 +57761,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB HELI mengungkap agenda: PMTHMETD maksimal 83,3 juta saham dan akuisisi 60% saham PEAR.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_HELI_E002_472fe338-1209-43cd-aa7d-9c24bf43886a-20261125110256.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T17:33:56",
+    "ringkas": "RUPSLB HELI menyetujui PMTHMETD 83,3 juta saham untuk PT Alta Internasional Indonesia dan akuisisi 60% saham PEAR, keduanya disetujui bulat.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_HELI_E013_54812547-b3b6-4aaf-9f0d-5c0d46d5cbdd-20261217173358.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-25T11:02:54",
+  "diperbarui": "2026-12-17T17:33:56",
   "jadwal": [
    {
     "tanggal": "2026-11-24",
@@ -63581,8 +63761,8 @@ var ARTICLES = [
  {
   "slug": "pack-panggil-rupslb-rencanakan-ubah-bisnis-dan-akuisisi-nikel",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PACK 16 Desember: [Keterbukaan Tambahan] Terbit, Rapat Jalan",
-  "deck": "PACK menerbitkan keterbukaan informasi tambahan yang diminta OJK, memastikan RUPSLB dan RUPS Independen tetap digelar 16 Desember 2026 dengan rincian agenda, pengendali, dan data keuangan terbaru.",
+  "title": "RUPSLB PACK 16 Desember: [Disetujui] Akuisisi, PMHMETD II, DDL",
+  "deck": "RUPSLB dan RUPS Independen PACK 16 Desember 2026 menyetujui akuisisi Bukit Makmur Istindo Nikeltama, PMHMETD II, dan pembelian Denway Development Limited senilai Rp5,7 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "6 November 2026",
   "isoDate": "2026-11-06T16:02:56",
@@ -63592,17 +63772,17 @@ var ARTICLES = [
   "tags": [
    "PACK",
    "RUPSLB",
-   "PMHMETD",
-   "Transaksi Afiliasi"
+   "PMHMETD II",
+   "Akuisisi"
   ],
   "body": [
-   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menerbitkan keterbukaan informasi tambahan pada 14 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan RUPS Independen yang dijadwalkan 16 Desember 2026. Dokumen ini disebut sebagai jawaban atas permintaan klarifikasi Otoritas Jasa Keuangan (OJK) yang sebelumnya membuat rapat ini ditunda dua kali, dan memastikan rapat tetap berjalan sesuai jadwal baru tanpa penundaan ketiga.",
-   "Dokumen ini merinci empat agenda yang akan dimintakan persetujuan pemegang saham sekaligus: penambahan kegiatan usaha berupa Perdagangan Besar Bijih dan Konsentrat Logam serta Aktivitas Konsultasi Manajemen dan Bisnis Lainnya, akuisisi saham PT Bukit Makmur Istindo Nikeltama, penambahan modal lewat Hak Memesan Efek Terlebih Dahulu kedua (PMHMETD II), dan pembelian saham Denway Development Limited yang berstatus transaksi dengan pihak afiliasi. Kantor Jasa Penilai Publik Kusnanto & Rekan ditunjuk sebagai penilai independen untuk studi kelayakan atas perubahan usaha itu serta pendapat kewajaran atas dua transaksi saham tersebut. Pemegang saham pengendali akhir Perseroan diungkap sebagai Deng Weiming, yang mengendalikan lewat PT Eco Energi Perkasa (38,54 persen saham). Pemegang saham lain adalah H Samsudin Andi Arsyad (20,03 persen), Komisaris Utama Magdalena Veronika (0,14 persen), dan publik (41,30 persen).",
-   "Laporan keuangan per 31 Agustus 2026 yang disertakan dalam dokumen ini menunjukkan kas di bank Perseroan naik menjadi Rp807,27 miliar, dari Rp65,36 miliar pada akhir 2025. Investasi pada entitas asosiasi juga melonjak menjadi Rp4,498 triliun dari Rp2,860 triliun pada periode yang sama. Dokumen ini juga mengungkap bahwa dari total 32.586.939.356 lembar obligasi wajib konversi (surat utang yang wajib diubah jadi saham) yang diterbitkan efektif akhir 2025, sisa yang belum dikonversi tinggal 44.187.873 lembar per 12 November 2026, sehingga total saham yang sudah beredar saat ini adalah 34.140.150.471 lembar.",
-   "Rapat ini sebelumnya sempat dijadwalkan 30 November 2026, lalu ditunda ke 11 Desember 2026 lewat pengumuman 4 Desember 2026, sebelum ditunda lagi ke 16 Desember 2026 karena OJK meminta klarifikasi tambahan atas rencana perubahan usaha, akuisisi, rights issue, dan transaksi afiliasi. Mata acara rapat tidak berubah sejak panggilan pertama 6 November 2026, dan pemegang saham yang berhak hadir tetap mengacu pada Daftar Pemegang Saham per 5 November 2026 tanpa panggilan ulang."
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menyampaikan ringkasan risalah Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) dan RUPS Independen yang digelar Rabu, 16 Desember 2026, di Ascott Sudirman Jakarta. Rapat dihadiri pemegang saham yang mewakili 28.155.124.319 saham, atau 82,47 persen dari 34.140.103.471 total saham berhak suara, dan menyetujui keempat agenda yang diajukan dengan suara setuju di atas 99 persen untuk tiga agenda pertama.",
+   "Agenda pertama, perubahan kegiatan usaha Perseroan sekaligus perubahan Pasal 3 Anggaran Dasar untuk menambah lini usaha Perdagangan Besar Bijih dan Konsentrat Logam serta Aktivitas Konsultasi Manajemen dan Bisnis Lainnya, disetujui 28.115.118.334 suara atau 99,86 persen dari suara yang hadir. Agenda kedua, akuisisi 10.010 saham atau seluruh kepemilikan PT Bukit Makmur Istindo Nikeltama oleh dua anak usaha Perseroan, PT Gemilang Padma Raya dan PT Daya Unggul Raya, dari PT Merlot Grup Indonesia dan Pure Venture Capitol Limited senilai US$79 juta atau setara Rp1,4 triliun, disetujui dengan proporsi suara yang sama. Agenda ketiga, rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu kedua (PMHMETD II), yaitu penerbitan saham baru yang menawarkan hak membeli lebih dulu kepada pemegang saham lama, juga disetujui. Jumlah saham baru, harga pelaksanaan, rasio, dan jadwalnya diserahkan kepada Direksi dan Dewan Komisaris untuk ditentukan kemudian. Agenda keempat, pembelian 10.000 saham Denway Development Limited dari Hanking (Indonesia) Mining Limited senilai US$324 juta atau setara Rp5,7 triliun, berstatus transaksi dengan pihak terafiliasi sehingga hanya dimintakan persetujuan pemegang saham independen. Mereka menyetujuinya dengan 8.073.202.552 suara, atau 99,5 persen dari 8.113.208.537 saham independen yang hadir.",
+   "Rapat ini sempat tertunda dua kali, dari jadwal semula 30 November 2026 menjadi 11 Desember 2026, lalu mundur lagi ke 16 Desember 2026 setelah Otoritas Jasa Keuangan (OJK) meminta klarifikasi tambahan atas rencana perubahan usaha, akuisisi, rights issue, dan transaksi afiliasi tersebut. Perseroan baru menerbitkan keterbukaan informasi tambahan yang diminta OJK pada 14 Desember 2026, dua hari sebelum rapat akhirnya digelar. Pemegang saham pengendali akhir Perseroan adalah Deng Weiming, yang mengendalikan lewat PT Eco Energi Perkasa dengan 38,54 persen saham, bersama H Samsudin Andi Arsyad (20,03 persen) dan publik (41,30 persen).",
+   "Dengan disetujuinya keempat agenda ini, langkah berikutnya adalah pengesahan perubahan Anggaran Dasar ke Kementerian Hukum, pendaftaran PMHMETD II ke OJK, serta penentuan harga dan rasio pelaksanaannya oleh Direksi dan Dewan Komisaris. Dokumen ini belum mencantumkan tanggal pasti untuk tahapan-tahapan tersebut."
   ],
   "fotoAdegan": "Workers at a nickel ore stockyard guiding excavators loading red lateritic soil onto trucks, overcast tropical sky",
-  "takeaway": "Penilaian kami netral: dokumen ini secara prosedural positif karena menjawab permintaan OJK dan akhirnya memastikan RUPSLB berjalan 16 Desember tanpa penundaan ketiga, tapi substansi transaksinya tidak berubah dan tetap membawa risiko pengenceran bagi pemegang saham lama. Pos yang tersentuh adalah jumlah saham beredar lewat PMHMETD II, yang akan menambah lembar saham baru sehingga laba per saham bisa terdilusi karena keuntungan yang sama harus dibagi ke lebih banyak pemegang saham, serta ekuitas dan kas yang menurut neraca per Agustus 2026 sudah melonjak signifikan, mengindikasikan skala akuisisi yang sedang berjalan. Yang perlu dipantau berikutnya adalah hasil RUPSLB dan RUPS Independen pada 16 Desember 2026 yang akan memutuskan keempat agenda sekaligus, serta proses perizinan usaha pertambangan yang menurut dokumen ini baru bisa diajukan setelah persetujuan RUPS dan diperkirakan memakan waktu tiga sampai empat bulan.",
+  "takeaway": "Penilaian kami tetap netral: persetujuan RUPSLB ini melegakan dari sisi kepastian korporasi karena akhirnya disetujui setelah dua kali tertunda, tetapi substansi putusannya membawa risiko pengenceran saham dan memperbesar skala kewajiban yang harus ditanggung pemegang saham lama. Pos yang tersentuh adalah jumlah saham beredar lewat PMHMETD II, yang akan menambah lembar saham baru sehingga laba per saham berpotensi terdilusi karena keuntungan yang sama harus dibagi ke lebih banyak pemegang saham, serta ekuitas Perseroan yang membengkak untuk menanggung dua akuisisi besar sekaligus, yakni Bukit Makmur Istindo Nikeltama senilai Rp1,4 triliun dan Denway Development Limited senilai Rp5,7 triliun. Transaksi Denway juga melibatkan pihak afiliasi, sehingga persetujuannya sengaja dipisah dan hanya bergantung pada suara pemegang saham independen, bukan suara mayoritas biasa. Yang perlu dipantau berikutnya adalah penentuan harga dan rasio pelaksanaan PMHMETD II oleh Direksi serta proses pendaftarannya ke OJK, karena dokumen ini belum mencantumkan jadwal pastinya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -63616,9 +63796,15 @@ var ARTICLES = [
     "ringkas": "PACK terbitkan keterbukaan tambahan yang diminta OJK, memastikan RUPSLB tetap digelar 16 Desember 2026 dengan rincian agenda lengkap.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PACK_E019_ef8a0164-3fd0-4be1-b5bb-6231898fa72d-20261214215554.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Informasi Tambahan Sehubungan dengan pelaksanaan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-17T17:10:09",
+    "ringkas": "RUPSLB dan RUPS Independen PACK 16 Desember menyetujui seluruh agenda: akuisisi BMIN Rp1,4 triliun, PMHMETD II, dan pembelian DDL Rp5,7 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PACK_E013_8326a9f7-67c2-471f-8a0b-c6f8c747c1b9-20261217171011.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-14T21:55:52",
+  "diperbarui": "2026-12-17T17:10:09",
   "jadwal": [
    {
     "tanggal": "2026-11-05",

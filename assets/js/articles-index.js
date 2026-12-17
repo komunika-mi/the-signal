@@ -5,6 +5,58 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
+  "category": "Bisnis",
+  "title": "Kemendag: 89,8 Persen Pengaduan Konsumen Soal Transaksi [Daring]",
+  "deck": "Kementerian Perdagangan mencatat 3.207 pengaduan konsumen sepanjang Januari-November 2026, dengan 89,8 persen di antaranya soal transaksi belanja daring, memicu rapat koordinasi lintas lembaga.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring.jpg",
+  "imageV": "mxrpa9qn",
+  "tags": [
+   "Perlindungan Konsumen",
+   "Kemendag",
+   "E-commerce",
+   "Pengaduan Konsumen"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs",
+  "category": "Industri",
+  "title": "Petani Sawit Minta Wapres Amran [Perkuat] Hilirisasi dan Harga TBS",
+  "deck": "Serikat Petani Kelapa Sawit meminta Wakil Presiden Amran Sulaiman mempertahankan kebijakan perlindungan harga TBS dan peremajaan sawit rakyat yang ia rintis saat menjadi Menteri Pertanian.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs.jpg",
+  "imageV": "mxrpaa68",
+  "tags": [
+   "sawit",
+   "petani",
+   "hilirisasi",
+   "harga TBS"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484271-serikat-petani-sawit-dorong-wapres-amran-sulaiman-perkuat-hilirisasi"
+ },
+ {
+  "slug": "ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028",
+  "category": "Industri",
+  "title": "RI [Lampaui] Target Olah Limbah PCBs Jelang Tenggat 2028",
+  "deck": "KLH menerima 35,76 ton limbah transformator beracun PCBs dari tiga BUMN energi dan pupuk, membuat realisasi pengolahan 2026 melampaui target menjelang tenggat Konvensi Stockholm 2028.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028.jpg",
+  "imageV": "mxrpaakh",
+  "tags": [
+   "limbah PCBs",
+   "Kementerian Lingkungan Hidup",
+   "Bogor",
+   "Konvensi Stockholm"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484265-kementerian-lh-ungkap-indonesia-lampaui-target-pengolahan-limbah-pcbs-2026"
+ },
+ {
   "slug": "adcp-akui-keterbukaan-informasi-shl-keliru-transaksi-material",
   "category": "Aksi Korporasi",
   "title": "ADCP Akui Keterbukaan Informasi SHL Keliru: [Transaksi Material]",
@@ -6478,55 +6530,6 @@ var ARTICLES = [
    "Laporan Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PTIS_E003_30093a82-6d34-4e17-9445-5aa284d3b924-20261209220402.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda",
-  "category": "BUMN",
-  "title": "Water Taxi Bali [Rampung] FS, DPR Ingatkan Sinergi Moda",
-  "deck": "Studi kelayakan water taxi Bandara Ngurah Rai-Canggu rampung digarap ASDP, DPR minta proyek ini selaras dengan rencana trem dan tarifnya tetap terjangkau warga.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/water-taxi-bali-rampung-fs-dpr-ingatkan-sinergi-moda.jpg",
-  "imageV": "mxgax6fw",
-  "tags": [
-   "water taxi",
-   "ASDP",
-   "Bali",
-   "DPR"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482830-soal-water-taxi-bali-dpr-ingatkan-sinergi-moda-transportasi-dan-kearifan-lokal"
- },
- {
-  "slug": "buva-rights-issue-ii-rp1-54-t-utang-bank-mandiri-lunas",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BUVA: [Laba Inti] Naik 33% meski Laba Bersih Turun",
-  "deck": "Dalam Public Expose 14 Desember 2026, direksi BUVA menjelaskan laba bersih sembilan bulan turun 62,5% karena efek basis tinggi tahun lalu, sementara laba inti disebut naik 33% jadi Rp40,9 miliar.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "Public Expose",
-   "Rights Issue",
-   "Laba Inti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BUVA_E003_da140efe-06ec-4cdc-8c51-3bf0eb7d6f29-20261209213309.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wood-jawab-bursa-tak-ada-info-material-di-balik-volatilitas-saham",
-  "category": "Aksi Korporasi",
-  "title": "WOOD Jawab Bursa: [Tak Ada] Info Material di Balik Volatilitas Saham",
-  "deck": "WOOD menegaskan tidak ada informasi material, rencana aksi korporasi, atau perubahan kepemilikan pemegang saham utama yang melatari lonjakan volatilitas transaksi sahamnya.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WOOD",
-   "Integra Indocabinet",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_WOOD_E023A_e1c501e8-33e3-4e25-8c07-64ff3b2eafa9-20261209212507.pdf",
   "sourceLabel": "IDX"
  }
 ];

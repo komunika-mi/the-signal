@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "M-VaR92yso4",
+  "title": "Bandara Soetta Bersiap Hadapi Lonjakan Penumpang Jelang Nataru",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Pergerakan penumpang di Bandara Soekarno-Hatta diperkirakan naik hingga 190 ribu orang per hari menjelang libur Natal dan Tahun Baru, sehingga pengelola bandara menyiapkan langkah antisipasi.",
+  "takeaway": "Lonjakan penumpang musim liburan ini relevan bagi pembaca ekonomi karena menggambarkan dampak musiman terhadap sektor transportasi dan pariwisata.",
+  "terbit": "2026-12-17T14:02:50+00:00"
+ },
+ {
   "id": "uNEo551xz8k",
   "title": "Gerai Desa, Geliat Ekonomi Warga",
   "category": "UMKM",

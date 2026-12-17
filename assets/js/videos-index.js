@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "M-VaR92yso4",
+  "title": "Bandara Soetta Bersiap Hadapi Lonjakan Penumpang Jelang Nataru",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Pergerakan penumpang di Bandara Soekarno-Hatta diperkirakan naik hingga 190 ribu orang per hari menjelang libur Natal dan Tahun Baru, sehingga pengelola bandara menyiapkan langkah antisipasi.",
+  "takeaway": "Lonjakan penumpang musim liburan ini relevan bagi pembaca ekonomi karena menggambarkan dampak musiman terhadap sektor transportasi dan pariwisata."
+ },
+ {
   "id": "uNEo551xz8k",
   "title": "Gerai Desa, Geliat Ekonomi Warga",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Terkini",
   "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, sementara Bahlil Lahadalia menyebut proyek smelter HPAL ini memperkuat ekosistem industri baterai nasional.",
   "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai perluasan investasi hilirisasi nikel dan rantai pasok kendaraan listrik di Indonesia."
- },
- {
-  "id": "yh3U5KqpKZY",
-  "title": "Koperasi Desa Merah Putih, Harapan Baru Ekonomi Desa",
-  "category": "UMKM",
-  "program": "Kabar Utama",
-  "summary": "Koperasi Desa Merah Putih telah menyerap 39.000 tenaga kerja dengan total omzet lebih dari Rp403 miliar hingga awal Desember 2026, menjadi salah satu penggerak ekonomi di tingkat desa.",
-  "takeaway": "Data penyerapan tenaga kerja dan omzet ini penting untuk melihat efektivitas program koperasi desa dalam menggerakkan ekonomi lokal."
  }
 ];

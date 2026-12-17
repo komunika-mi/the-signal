@@ -3,6 +3,88 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
+  "category": "Bisnis",
+  "title": "Kemendag: 89,8 Persen Pengaduan Konsumen Soal Transaksi [Daring]",
+  "deck": "Kementerian Perdagangan mencatat 3.207 pengaduan konsumen sepanjang Januari-November 2026, dengan 89,8 persen di antaranya soal transaksi belanja daring, memicu rapat koordinasi lintas lembaga.",
+  "image": "assets/img/kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T15:09:09.888Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-koordinasi-lintas-sektor-untuk-tingkatkan-efektivitas-penanganan-pengaduan-konsumen",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Perlindungan Konsumen",
+   "Kemendag",
+   "E-commerce",
+   "Pengaduan Konsumen"
+  ],
+  "body": [
+   "Kementerian Perdagangan menggelar Rapat Koordinasi Penanganan Pengaduan Konsumen di Jakarta pada 17 Desember 2026, mengumpulkan kementerian, lembaga, asosiasi, dan pelaku usaha untuk membahas cara menangani keluhan konsumen secara lebih cepat dan terkoordinasi. Pertemuan ini digelar karena pengaduan konsumen, terutama yang muncul dari transaksi belanja daring dan layanan jasa, kerap sulit ditangani akibat tidak jelasnya lembaga mana yang harus menindaklanjuti setiap laporan.",
+   "Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga Moga Simatupang mengungkapkan, Direktorat Pemberdayaan Konsumen menerima 3.207 pengaduan sepanjang Januari hingga November 2026, dan 89,8 persen di antaranya berkaitan dengan transaksi belanja daring. Rapat ini membahas empat sektor dengan pengaduan terbanyak, yaitu perdagangan lewat sistem elektronik, jasa keuangan dan sistem pembayaran, jasa pertunjukan atau tiket hiburan, serta perumahan. Masalah yang dibahas mencakup produk yang tidak sesuai pesanan dan dana yang sulit dikembalikan, transaksi gagal dan data pribadi yang disalahgunakan, pembatalan acara serta penjualan tiket yang kurang transparan, hingga keterlambatan serah terima rumah, bangunan yang tidak sesuai spesifikasi, dan dokumen kepemilikan yang tidak jelas.",
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri mendorong penguatan kelembagaan lewat pembentukan tim khusus penanganan pengaduan konsumen, penunjukan penanggung jawab di setiap kementerian dan lembaga, serta sistem pengaduan terpadu yang memakai teknologi kecerdasan buatan dan layanan hotline 24 jam. Menurut Roro, langkah ini juga terkait dengan proses Indonesia bergabung ke Organisasi untuk Kerja Sama dan Pembangunan Ekonomi atau OECD, yang turut mensyaratkan penguatan tata kelola perlindungan konsumen.",
+   "Dari sisi pelaku usaha, perwakilan tiket.com, Sheriel Ivia Tirta, menyebut tantangan utama ada pada verifikasi klaim dan koordinasi dengan pihak ketiga seperti maskapai dan penyedia akomodasi saat menangani pengembalian dana. Perwakilan Blibli.com, Bram, menyampaikan hal serupa soal verifikasi klaim yang masih dilakukan secara manual, dan berharap mekanisme penyelesaian sengketa konsumen secara daring dapat diterapkan untuk mempercepat penyelesaian kasus. Rapat ini diikuti sekitar 150 peserta, termasuk perwakilan Kementerian Koordinator Bidang Perekonomian dan Ombudsman Republik Indonesia sebagai narasumber."
+  ],
+  "fotoAdegan": "Warehouse staff sorting cardboard parcels on a conveyor belt inside a busy e-commerce logistics hub, fluorescent lighting",
+  "fotoSumber": "https://www.kemendag.go.id/albums/sJ6yqYlgZbdykfAU2QjzWwEFDxCAiHxDDKBFtQaR.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah bukan aturan baru, melainkan rencana membangun mekanisme: Kemendag mendorong pembentukan tim khusus lintas lembaga untuk pengaduan konsumen, penunjukan penanggung jawab di tiap kementerian, sistem pengaduan terpadu berbasis kecerdasan buatan, dan hotline 24 jam, setelah mencatat 3.207 pengaduan dalam sebelas bulan dengan 89,8 persen soal belanja daring. Pihak yang jelas kena dampaknya adalah sektor yang disebut paling banyak dikeluhkan, yaitu platform belanja daring, aplikasi tiket hiburan, penyedia jasa keuangan, dan pengembang perumahan, karena merekalah yang akan menjadi sasaran mekanisme pengaduan baru ini kalau benar terbentuk. Arah rencana ini belum bisa dipastikan sebab rapat ini baru tahap mendorong dan membahas, belum ada tenggat kapan tim lintas lembaga atau sistem berbasis kecerdasan buatan itu benar-benar berjalan, dan belum ada draf aturan yang disebutkan. Yang perlu dipantau adalah apakah dorongan ini berlanjut jadi keputusan resmi, misalnya peraturan menteri atau tim kerja dengan jadwal yang jelas, karena baru dari situ terlihat apakah angka pengaduan transaksi daring pada periode berikutnya benar menurun.",
+  "imageV": "mxrpa9qn"
+ },
+ {
+  "slug": "petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs",
+  "category": "Industri",
+  "title": "Petani Sawit Minta Wapres Amran [Perkuat] Hilirisasi dan Harga TBS",
+  "deck": "Serikat Petani Kelapa Sawit meminta Wakil Presiden Amran Sulaiman mempertahankan kebijakan perlindungan harga TBS dan peremajaan sawit rakyat yang ia rintis saat menjadi Menteri Pertanian.",
+  "image": "assets/img/petani-sawit-minta-wapres-amran-perkuat-hilirisasi-dan-harga-tbs.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T21:35:22+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484271-serikat-petani-sawit-dorong-wapres-amran-sulaiman-perkuat-hilirisasi",
+  "tags": [
+   "sawit",
+   "petani",
+   "hilirisasi",
+   "harga TBS"
+  ],
+  "body": [
+   "Serikat Petani Kelapa Sawit (SPKS) menyampaikan harapan agar Wakil Presiden Amran Sulaiman kembali memperkuat sektor hulu perkebunan sawit, dengan memanfaatkan pengalamannya sebagai mantan Menteri Pertanian untuk menuntaskan persoalan struktural yang selama ini membebani jutaan petani sawit rakyat. Harapan ini penting karena menyangkut kelanjutan kebijakan yang berdampak langsung pada pendapatan petani di lapangan.",
+   "Ketua Umum SPKS Sabarudin mengapresiasi sejumlah kebijakan yang dirintis Amran semasa menjabat Menteri Pertanian, antara lain program peremajaan sawit rakyat, penyediaan sarana dan prasarana, pemberdayaan pekebun, perlindungan harga tandan buah segar (TBS), serta dorongan hilirisasi sawit. SPKS menyebut perlindungan harga TBS sebagai salah satu warisan kebijakan paling penting dan meminta perhatian terhadap harga tersebut tidak melemah sekarang Amran berpindah posisi menjadi wakil presiden, mengingat stabilitas harga sangat menentukan pendapatan petani di tengah biaya produksi yang terus naik.",
+   "Selain soal harga, SPKS mengusulkan pembenahan tata kelola lahan, peningkatan produktivitas kebun lewat pendampingan teknis, serta perluasan akses pembiayaan bagi petani swadaya yang selama ini sulit mendapat modal. SPKS juga berharap hilirisasi sawit ke depan tidak hanya menguntungkan industri besar, tetapi membuka ruang bagi petani untuk ikut masuk ke rantai nilai ekonomi sawit, termasuk dalam pengembangan perkebunan berkelanjutan di wilayah Indonesia Timur.",
+   "SPKS berharap posisi baru Amran sebagai wakil presiden dapat mempermudah koordinasi lintas kementerian, mengingat hambatan yang dihadapi petani sawit selama ini bersifat lintas sektor dan sulit diselesaikan oleh satu kementerian saja."
+  ],
+  "fotoAdegan": "Workers loading freshly harvested palm fruit bunches onto a truck at a rural plantation collection point, tropical morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23eebf0614a-ilustrasi-perkebunan-sawit_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan permintaan dari serikat petani sawit (SPKS) agar kebijakan lama, yaitu patokan harga tandan buah segar dan program peremajaan kebun sawit rakyat, tetap dilanjutkan sekarang Amran Sulaiman pindah dari Menteri Pertanian menjadi Wakil Presiden. Yang berkepentingan jelas petani sawit rakyat dan petani swadaya, termasuk calon petani di wilayah Indonesia Timur yang disebut SPKS sebagai sasaran pengembangan baru. Berita ini belum memuat kebijakan konkret dari Wapres Amran sendiri soal harga TBS atau hilirisasi, baru harapan dan apresiasi dari asosiasi petani, sehingga arah kebijakan ke depan belum bisa dipastikan dari sini. Yang perlu dipantau adalah apakah ada arahan resmi dari Kantor Wakil Presiden atau rapat koordinasi lintas kementerian soal sawit dalam waktu dekat, karena itu yang akan menunjukkan apakah harapan SPKS ini ditindaklanjuti dengan langkah nyata.",
+  "imageV": "mxrpaa68"
+ },
+ {
+  "slug": "ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028",
+  "category": "Industri",
+  "title": "RI [Lampaui] Target Olah Limbah PCBs Jelang Tenggat 2028",
+  "deck": "KLH menerima 35,76 ton limbah transformator beracun PCBs dari tiga BUMN energi dan pupuk, membuat realisasi pengolahan 2026 melampaui target menjelang tenggat Konvensi Stockholm 2028.",
+  "image": "assets/img/ri-lampaui-target-olah-limbah-pcbs-jelang-tenggat-2028.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T21:03:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484265-kementerian-lh-ungkap-indonesia-lampaui-target-pengolahan-limbah-pcbs-2026",
+  "tags": [
+   "limbah PCBs",
+   "Kementerian Lingkungan Hidup",
+   "Bogor",
+   "Konvensi Stockholm"
+  ],
+  "body": [
+   "Kementerian Lingkungan Hidup (KLH) menerima penyerahan 15 unit transformator bekas yang mengandung senyawa beracun PCBs dengan total berat 35,76 ton di fasilitas pengolahan limbah Desa Nambo, Bogor, pada 16 Desember 2026. Limbah ini berasal dari tiga perusahaan pelat merah, yaitu PT Pertamina Hulu Rokan, PT Pupuk Iskandar Muda, dan PT Pupuk Kujang. Penyerahan ini penting karena PCBs termasuk limbah paling berbahaya yang wajib dimusnahkan Indonesia sesuai komitmen internasional, dan langkah ini membuat realisasi pengolahan tahun 2026 sudah melampaui target yang ditetapkan.",
+   "PCBs atau Polychlorinated Biphenyls adalah senyawa kimia golongan Persistent Organic Pollutants, yaitu polutan yang sulit terurai dan bisa menumpuk di alam dalam waktu lama. Senyawa ini bersifat karsinogenik, bisa memicu kanker, serta menumpuk di rantai makanan hingga menyebabkan gangguan sistem imun dan penyakit degeneratif pada manusia. Dahulu PCBs lazim dipakai sebagai cairan pendingin dan isolator di dalam transformator listrik, sehingga banyak tersimpan di peralatan tua milik perusahaan energi dan industri.",
+   "Dengan tambahan 35,76 ton ini, realisasi pengolahan limbah PCBs sepanjang 2026 mencapai 54,59 ton, melampaui target tahun ini. Sejak pengolahan dengan teknologi dekontaminasi mulai berjalan di dalam negeri pada September 2024, total limbah PCBs yang sudah dimusnahkan mencapai 126,55 ton. Capaian ini merupakan bagian dari komitmen Indonesia dalam Konvensi Stockholm untuk menghapus seluruh PCBs paling lambat 31 Desember 2028.",
+   "Deputi Bidang Pengelolaan Sampah dan B3 KLH, Vinda Damayanti, mengatakan fase identifikasi peralatan dan minyak dielektrik yang mengandung PCBs sudah selesai, sehingga fokus selanjutnya adalah memastikan seluruh sisa limbah benar-benar masuk ke fasilitas pengolahan sebelum tenggat 2028. Direktur Pengelolaan B3 KLH, Firdaus Alim Damopolii, menambahkan bahwa seluruh proses, mulai dari pengangkutan sampai pemusnahan akhir, akan diawasi berlapis dengan dokumentasi resmi agar limbah benar-benar dimusnahkan, bukan sekadar berpindah tempat. KLH juga mengimbau pelaku usaha yang masih menyimpan peralatan mengandung PCBs agar segera menyerahkannya ke fasilitas berizin demi mengejar target Indonesia Bebas PCBs 2028."
+  ],
+  "fotoAdegan": "Workers in protective gear lifting a large industrial transformer onto a flatbed truck at a hazardous waste facility, hazy daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23eaa01ccd1-kementerian-lh-ungkap-indonesia-lampaui-target-pengolahan-limbah-pcbs-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan sekadar temuan limbah, melainkan jumlah PCBs yang benar-benar sudah dimusnahkan. Tiga perusahaan pelat merah di sektor energi dan pupuk menyerahkan transformator tua berisi PCBs seberat 35,76 ton, membuat total olahan tahun ini, 54,59 ton, melewati target 2026. Yang kena dampak langsung adalah perusahaan pemilik peralatan tua semacam ini, karena merekalah yang wajib menyerahkan limbahnya sebelum tenggat 31 Desember 2028 sesuai Konvensi Stockholm. Pergeseran fokus KLH, dari mendata peralatan mana saja yang mengandung PCBs ke memastikan peralatan itu benar-benar masuk fasilitas pengolahan, menunjukkan proses sudah masuk tahap eksekusi. Tapi berita ini tidak menyebut berapa total stok PCBs yang masih tersisa di seluruh Indonesia, jadi belum jelas apakah laju 126,55 ton dalam lebih dari dua tahun ini cukup cepat mengejar tenggat 2028, dan itu baru akan terjawab lewat angka realisasi 2027 serta data total stok nasional yang semestinya sudah dipegang KLH setelah fase identifikasi rampung.",
+  "imageV": "mxrpaakh"
+ },
+ {
   "slug": "adcp-akui-keterbukaan-informasi-shl-keliru-transaksi-material",
   "category": "Aksi Korporasi",
   "title": "ADCP Akui Keterbukaan Informasi SHL Keliru: [Transaksi Material]",

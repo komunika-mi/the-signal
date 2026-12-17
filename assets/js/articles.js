@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026",
+  "category": "Makroekonomi",
+  "title": "DJP Kantongi Rp1,4 Triliun dari [Pajak] Minimum Global 2026",
+  "deck": "Kemenkeu mencatat penerimaan sementara Rp1,4 triliun dari pajak minimum global sepanjang 2026, baru disetor oleh lima perusahaan multinasional.",
+  "image": "assets/img/djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T02:00:36+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484305-kemenkeu-catat-penerimaan-rp14-triliun-dari-pajak-minimum-global-2026",
+  "tags": [
+   "pajak minimum global",
+   "DJP",
+   "Kemenkeu",
+   "pajak multinasional"
+  ],
+  "body": [
+   "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan mencatat penerimaan sementara sebesar Rp1,4 triliun dari penerapan pajak minimum global sepanjang tahun 2026. Direktur Jenderal Pajak Bimo Wijayanto mengungkapkan angka ini dalam taklimat media APBN KiTa-DJP di Jakarta, Kamis (17/12/2026). Setoran tersebut berasal dari lima wajib pajak yang telah menyelesaikan kewajiban pajak tambahan mereka.",
+   "Pajak minimum global menyasar kelompok perusahaan multinasional raksasa, yaitu grup usaha dengan pendapatan konsolidasi di atas 750 juta euro per tahun, atau sekitar Rp15,17 triliun dengan asumsi kurs Rp20.230 per euro. Lewat tiga mekanisme, yakni aturan pengenaan pajak di negara induk, aturan pembayaran kekurangan pajak, dan pajak tambahan dalam negeri, perusahaan yang membayar pajak efektif di bawah ambang batas minimum di suatu negara wajib menutup selisihnya lewat pajak tambahan.",
+   "DJP menggunakan data Country-by-Country Reports tahun 2023 untuk memetakan cakupan aturan ini. Hasilnya, teridentifikasi 37 entitas induk perusahaan dalam negeri beserta 1.721 anak usahanya, serta 1.717 entitas induk perusahaan luar negeri dengan 4.688 anak usaha yang masuk dalam ketentuan tersebut. Selain lima entitas yang sudah menyetor, DJP mencatat puluhan entitas lain masih menghitung sendiri kewajiban pajak tambahan mereka.",
+   "DJP telah menyampaikan data perpajakan terkait untuk proses rekonsiliasi dan konsultasi dengan wajib pajak, dengan harapan sebagian potensi penerimaan bisa terealisasi pada sisa tahun 2026 dan berlanjut sepanjang 2027. Kebijakan ini merupakan bagian dari kesepakatan internasional untuk mencegah negara-negara saling banting tarif pajak demi menarik investasi, sekaligus membatasi praktik pengalihan laba ke negara dengan pajak rendah."
+  ],
+  "fotoAdegan": "Glass corporate office towers in a Jakarta business district reflecting late afternoon sunlight, seen from a busy street below.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/04/26/680c943b24e66-ilustrasi-pajak_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah munculnya angka pertama yang benar-benar masuk kas negara dari pajak minimum global, Rp1,4 triliun, meski baru dari lima perusahaan dari total ribuan entitas yang menurut data DJP masuk cakupan aturan ini, yaitu 37 induk perusahaan dalam negeri dengan 1.721 anak usaha, ditambah 1.717 induk perusahaan asing dengan 4.688 anak usaha di Indonesia. Yang kena dampak adalah korporasi multinasional besar, yakni kelompok usaha dengan pendapatan gabungan di atas Rp15,17 triliun setahun, karena merekalah yang wajib membayar selisih pajak kalau pajak yang sebenarnya mereka bayar di suatu negara ternyata di bawah batas minimum yang disepakati secara internasional. Karena DJP sendiri menyebut puluhan entitas lain masih menghitung sendiri kewajiban mereka dan baru akan melalui proses rekonsiliasi, arah yang paling mungkin adalah penerimaan ini akan terus bertambah bertahap sepanjang sisa 2026 dan berlanjut ke 2027, bukan berhenti di angka Rp1,4 triliun. Yang akan memastikan apakah tren kenaikan ini benar terjadi adalah laporan realisasi APBN KiTa berikutnya dari DJP, termasuk apakah jumlah entitas yang sudah menyetor bertambah dari lima.",
+  "imageV": "mxrzu1uk"
+ },
+ {
   "slug": "transaksi-acst-piutang-rp1-22-triliun-dialihkan-ke-untr",
   "category": "Aksi Korporasi",
   "title": "Transaksi ACST: Piutang Rp1,22 Triliun [Dialihkan] ke UNTR",

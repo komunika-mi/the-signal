@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026",
+  "category": "Makroekonomi",
+  "title": "DJP Kantongi Rp1,4 Triliun dari [Pajak] Minimum Global 2026",
+  "deck": "Kemenkeu mencatat penerimaan sementara Rp1,4 triliun dari pajak minimum global sepanjang 2026, baru disetor oleh lima perusahaan multinasional.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026.jpg",
+  "imageV": "mxrzu1uk",
+  "tags": [
+   "pajak minimum global",
+   "DJP",
+   "Kemenkeu",
+   "pajak multinasional"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484305-kemenkeu-catat-penerimaan-rp14-triliun-dari-pajak-minimum-global-2026"
+ },
+ {
   "slug": "transaksi-acst-piutang-rp1-22-triliun-dialihkan-ke-untr",
   "category": "Aksi Korporasi",
   "title": "Transaksi ACST: Piutang Rp1,22 Triliun [Dialihkan] ke UNTR",
@@ -6514,22 +6531,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "emas-antam-naik-rp20-000-jadi-rp2-530-000-gram",
-  "category": "Pasar Modal",
-  "title": "Emas Antam [Naik] Rp20.000, Jadi Rp2.530.000/Gram",
-  "deck": "Harga emas batangan Antam naik Rp20.000 menjadi Rp2.530.000 per gram pada 10 Desember 2026, sementara harga beli kembali naik lebih besar lagi.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/emas-antam-naik-rp20-000-jadi-rp2-530-000-gram.jpg",
-  "imageV": "mxh1qxsl",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482905-melonjak-harga-emas-antam-hari-ini-10-desember-2026-jadi-rp2530000-per-gram"
  }
 ];

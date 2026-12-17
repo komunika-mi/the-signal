@@ -3,6 +3,86 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg",
+  "category": "UMKM",
+  "title": "Wamendes Dorong [BUMDes] Jadi Mitra Distribusi MBG",
+  "deck": "Wakil Menteri Desa Riza Patria mendorong BUMDes dan Koperasi Desa Merah Putih bermitra, bukan bersaing, dalam menyalurkan produksi lokal untuk program Makan Bergizi Gratis.",
+  "image": "assets/img/wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T23:24:50+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484296-wamendes-riza-patria-desa-jadi-fondasi-utama-kemajuan-ekonomi-indonesia",
+  "tags": [
+   "desa",
+   "mbg",
+   "bumdes",
+   "koperasi desa merah putih"
+  ],
+  "body": [
+   "Wakil Menteri Desa dan Pembangunan Daerah Tertinggal, Ahmad Riza Patria, mendorong Badan Usaha Milik Desa (BUMDes) dan Koperasi Desa Merah Putih untuk bermitra dalam menyalurkan hasil produksi warga desa ke program Makan Bergizi Gratis (MBG). Arahan ini disampaikan dalam Seminar Nasional 'Menakar Realisasi Asta Cita dan Masa Depan Pembangunan Indonesia' di Hotel Alila Solo, Kamis (17/12/2026). Tujuannya agar anggaran MBG tidak hanya mengalir ke pemasok besar, tapi ikut menggerakkan ekonomi di tingkat desa.",
+   "Riza menyebut desa punya modal besar dari sektor pertanian, perikanan, dan nilai gotong royong, yang menurutnya bisa menarik investasi dan membuka lapangan kerja. Ia menilai MBG berpeluang menjadi penggerak ekonomi desa asalkan potensi produksi lokal dilibatkan sesuai kebutuhan, kapasitas, standar mutu, dan ketentuan yang berlaku dalam program tersebut.",
+   "Ia menegaskan BUMDes dan Koperasi Desa Merah Putih harus saling melengkapi, bukan bersaing di ruang usaha yang sama, sehingga perlu dibangun kemitraan yang saling menguatkan dalam mendistribusikan hasil produksi warga. Mantan Wakil Gubernur DKI Jakarta ini juga mengajak semua pihak terbuka terhadap pengawasan pelaksanaan program prioritas pemerintah dan berkomitmen membenahi kekurangan di lapangan untuk menjaga kepercayaan publik."
+  ],
+  "fotoAdegan": "Farmers packing fresh vegetables and rice sacks onto a small pickup truck in a rural Indonesian village at sunrise",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b240c3497388-wakil-menteri-desa-dan-pembangunan-daerah-tertinggal-wamendes-pdt-ahmad-riza-patria-menekankan-bahwa-desa-merupakan-fondasi-krusial-bagi-kemajuan-bangsa_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru berupa arahan kebijakan, bukan aturan resmi: Wamendes meminta BUMDes dan Koperasi Desa Merah Putih berbagi peran memasok bahan MBG dari desa, tanpa menyebut berapa target porsi anggaran MBG yang harus terserap produksi lokal atau skema kemitraan yang mengikat. Yang berpotensi terdampak adalah BUMDes, Koperasi Desa Merah Putih, dan warga desa yang memproduksi bahan pangan seperti hasil tani dan ikan, kalau arahan ini benar-benar dijalankan di lapangan. Pernyataan ini belum menjelaskan siapa yang akan mengatur pembagian wilayah usaha supaya dua lembaga itu tidak tetap berebut pasokan yang sama, atau bagaimana standar mutu yang disebut Riza akan diukur. Yang perlu ditunggu adalah petunjuk teknis dari Kementerian Desa yang menjabarkan pembagian peran tersebut, karena tanpa itu arahan ini masih sebatas imbauan dalam forum seminar.",
+  "imageV": "mxrtrdl1"
+ },
+ {
+  "slug": "literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional",
+  "category": "Perbankan",
+  "title": "Literasi Keuangan Pelajar RI Baru [62,72]%, Kalah dari Nasional",
+  "deck": "Survei OJK-BPS 2026 mencatat literasi keuangan pelajar dan mahasiswa Indonesia hanya 62,72 persen, jauh di bawah inklusi keuangan yang sudah 92,76 persen.",
+  "image": "assets/img/literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T23:02:47+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484290-literasi-keuangan-pelajar-masih-rendah-bagaimana-generasi-muda-belajar-mengelol",
+  "tags": [
+   "literasi keuangan",
+   "pelajar",
+   "OJK",
+   "inklusi keuangan"
+  ],
+  "body": [
+   "Kemampuan generasi muda Indonesia mengelola uang ternyata belum sebanding dengan kemudahan mereka mengakses layanan keuangan. Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) 2026 yang digarap Otoritas Jasa Keuangan bersama Badan Pusat Statistik mencatat indeks literasi keuangan kelompok pelajar dan mahasiswa hanya 62,72 persen, tertinggal dari rata-rata nasional 69,57 persen. Gap ini penting karena menyangkut bekal generasi yang justru paling akrab dengan transaksi digital.",
+   "Yang mencolok, indeks inklusi keuangan kelompok pelajar dan mahasiswa justru sudah mencapai 92,76 persen, jauh lebih tinggi dari pemahamannya. Artinya mayoritas dari mereka sudah punya rekening, dompet digital, atau alat pembayaran elektronik, tetapi belum tentu paham cara menyusun anggaran, mengenali risiko, atau membedakan kebutuhan dan keinginan saat memakainya.",
+   "Bagi pembuat kebijakan pendidikan, tantangannya bukan sekadar mengenalkan fungsi uang sejak dini, melainkan membiasakan anak muda mengambil keputusan keuangan sesuai kemampuan. Tanpa kebiasaan itu, kemudahan bertransaksi lewat aplikasi justru berisiko membuat pengeluaran makin sulit dikendalikan.",
+   "Pola serupa juga terlihat di tingkat global. Laporan PISA 2022 dari OECD mencatat rata-rata 18 persen siswa usia 15 tahun di 14 negara peserta belum mencapai kemampuan dasar literasi keuangan, meski sekitar 60 persen sudah punya rekening atau kartu debit dan lebih dari 85 persen pernah berbelanja daring dalam setahun terakhir. Siswa dengan literasi keuangan lebih tinggi tercatat 72 persen lebih mungkin punya kebiasaan menabung dan 50 persen lebih mungkin membandingkan harga sebelum membeli barang, dibanding siswa dengan literasi rendah."
+  ],
+  "fotoAdegan": "Group of high school students using calculators and notebooks during a financial literacy class, soft morning classroom light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b2406980568d-literasi-keuangan-pelajar-masih-rendah-bagaimana-generasi-muda-belajar-mengelola-uang_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Angka yang patut dipegang dari survei ini adalah selisih sekitar 30 poin antara inklusi keuangan pelajar dan mahasiswa, yakni 92,76 persen, dengan pemahaman mereka mengelola uang yang cuma 62,72 persen. Jadi yang terjadi bukan soal akses, karena hampir semua anak muda sudah punya rekening atau dompet digital, melainkan soal bekal memakainya dengan benar. Yang langsung kena dampaknya adalah pelajar dan mahasiswa sendiri, karena merekalah yang paling sering bertransaksi digital tapi belum tentu paham mengatur pengeluaran atau mengenali risiko produk keuangan. Data OECD yang menunjukkan siswa melek keuangan lebih rajin menabung dan membandingkan harga memberi petunjuk bahwa kesenjangan ini bisa melebar kalau edukasi di sekolah tidak mengejar kecepatan adopsi transaksi digital. Yang akan menjawab apakah kesenjangan ini menyempit atau justru melebar adalah hasil SNLIK periode berikutnya, yang biasanya dirilis OJK dan BPS secara berkala.",
+  "imageV": "mxrtre0k"
+ },
+ {
+  "slug": "dpr-minta-ojk-evaluasi-bunga-pinjol",
+  "category": "Perbankan",
+  "title": "DPR Minta OJK [Evaluasi] Bunga Pinjol",
+  "deck": "Anggota Komisi XI DPR mendesak OJK mengevaluasi aturan bunga pinjaman online yang disebut bisa tembus 109,5 persen setahun, jauh melampaui batas bunga kartu kredit.",
+  "image": "assets/img/dpr-minta-ojk-evaluasi-bunga-pinjol.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T22:53:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484288-dpr-minta-ojk-evaluasi-bunga-pinjol",
+  "tags": [
+   "pinjol",
+   "OJK",
+   "bunga pinjaman online",
+   "DPR"
+  ],
+  "body": [
+   "Anggota Komisi XI DPR RI Muhammad Hasanuddin Wahid, yang akrab disapa Cak Udin, meminta Otoritas Jasa Keuangan segera mengevaluasi ketentuan bunga pinjaman online yang diatur dalam Surat Edaran OJK Nomor 19/SEOJK.06/2025. Ia menilai skema bunga harian yang berlaku sekarang memberatkan masyarakat kecil yang justru paling membutuhkan akses pembiayaan.",
+   "Menurut Cak Udin, bunga pinjaman online bisa mencapai 9 persen per bulan atau setara 109,5 persen per tahun jika dihitung total. Angka itu jauh di atas batas bunga kartu kredit yang ditetapkan Bank Indonesia, yakni 1,75 persen per bulan atau sekitar 21 persen per tahun. Ia mempertanyakan mengapa kelompok masyarakat bawah justru dibebani bunga yang jauh lebih mahal dibanding pengguna kartu kredit yang umumnya kalangan menengah ke atas.",
+   "Atas dasar itu, Cak Udin mendorong OJK mengubah pola perhitungan bunga pinjaman online dari skema harian menjadi skema bulanan atau tahunan yang lebih transparan dan terukur, menyerupai aturan yang sudah berlaku di industri kartu kredit. \"Kalau kartu kredit bisa diatur dengan batas bunga bulanan yang jelas, mengapa pinjol tidak bisa? OJK harus berani menyamakan prinsip perlindungannya,\" ujarnya.",
+   "Ia bahkan melontarkan peringatan agar industri pinjaman online ditutup apabila tidak mampu menerapkan skema bunga yang dinilainya adil dan manusiawi bagi masyarakat."
+  ],
+  "fotoAdegan": "A street vendor sitting behind a small stall, smartphone lying face-down beside a worn calculator, late afternoon light in a market alley.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/08/04/6a71e3bfbc7eb-ilustrasi-pinjaman-daringonline-pindarpinjol_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang ada sejauh ini baru desakan dari satu anggota DPR, belum keputusan OJK. Cak Udin meminta cara hitung bunga pinjaman online diubah dari hitungan harian menjadi hitungan bulanan atau tahunan seperti kartu kredit, supaya bunga totalnya tidak membengkak secepat sekarang, yang menurutnya bisa tembus 109,5 persen setahun dibanding kartu kredit yang dipatok sekitar 21 persen setahun oleh Bank Indonesia. Kalau usul ini benar diikuti, yang terdampak langsung adalah peminjam pinjol, umumnya masyarakat yang sulit mengakses kredit bank, sekaligus perusahaan pinjol yang harus mengubah cara mereka menetapkan bunga. Beritanya belum memuat tanggapan apa pun dari OJK, jadi belum bisa dipastikan apakah Surat Edaran OJK Nomor 19/2025 ini akan direvisi atau desakan ini berhenti sebagai wacana. Yang perlu dipantau adalah pernyataan resmi OJK menanggapi desakan tersebut, karena tanpa itu arah kebijakannya belum bisa dibaca.",
+  "imageV": "mxrtrejd"
+ },
+ {
   "slug": "transaksi-afiliasi-tlkm-rp394-7-miliar-jual-3-hotel-ke-hin",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi TLKM: Rp394,7 Miliar [Jual] 3 Hotel ke HIN",
@@ -29,6 +109,33 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik",
+  "category": "Perbankan",
+  "title": "bank bjb, Primajasa, dan Dubbs Bangun Ekosistem Logistik [Listrik]",
+  "deck": "bank bjb, Primajasa, dan Dubbs Mobility Solution menandatangani MoU membangun ekosistem logistik terintegrasi berbasis kendaraan listrik roda tiga.",
+  "image": "assets/img/bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik.jpg",
+  "date": "17 Desember 2026",
+  "isoDate": "2026-12-17T22:11:17+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484280-bank-bjb-gandeng-primajasa-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-l",
+  "tags": [
+   "bank bjb",
+   "kendaraan listrik",
+   "ekosistem logistik",
+   "Primajasa"
+  ],
+  "body": [
+   "bank bjb menjalin kerja sama dengan PT Primajasa Perdanaraya Putra dan PT Dubbs Mobility Solution untuk membangun ekosistem logistik yang memadukan transportasi, kendaraan listrik, dan layanan keuangan digital. Nota kesepahaman ketiga pihak diteken pada Rabu, 16 Desember 2026, di kantor Dubbs Mobility Solution, Kabupaten Bekasi, Jawa Barat. Kolaborasi ini mencoba menjawab kebutuhan distribusi barang yang selama ini bergantung pada jaringan transportasi konvensional, dengan menambahkan lapisan teknologi dan pembiayaan digital.",
+   "Dalam pembagian peran, Primajasa akan mengandalkan jaringan transportasinya, mulai dari armada angkutan barang dan kargo hingga fasilitas pool dan hub distribusi yang dimiliki atau dikelolanya, termasuk lewat perusahaan yang berafiliasi dengan Primajasa Group. Dubbs Mobility Solution berperan menyediakan kendaraan listrik berupa motor roda tiga, dan akan menjajaki kerja sama dengan mitra platform logistik elektronik untuk mengintegrasikan data transaksi, sistem pelacakan pengiriman, serta teknologi hemat energi. Sementara itu bank bjb menyumbang sisi layanan keuangan digital yang menjadi penghubung transaksi dalam ekosistem tersebut.",
+   "Penandatanganan nota kesepahaman dilakukan oleh Pemimpin Divisi Hubungan Kelembagaan bank bjb, Jadi Kusmaryadi, mewakili jajaran direksi. Primajasa diwakili oleh Direktur Bayu Permana Putra, sedangkan Dubbs Mobility Solution diwakili oleh Direktur Utama Wang Shanshan.",
+   "Kerja sama lintas sektor ini muncul dari kebutuhan membangun layanan logistik yang tidak lagi bertumpu semata pada jaringan transportasi, melainkan juga pada sistem transaksi digital dan teknologi kendaraan. Penggunaan kendaraan listrik ditempatkan sebagai bagian dari upaya membuat armada distribusi barang lebih ramah lingkungan, sekaligus berpotensi menekan biaya operasional dibandingkan kendaraan berbahan bakar konvensional."
+  ],
+  "fotoAdegan": "Electric three-wheeled cargo motorcycles lined up in a logistics yard, workers loading parcels, delivery trucks parked nearby, daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/17/6b23faf357817-bank-bjb-gandeng-primajasa-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-listrik_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah sejauh ini baru nota kesepahaman atau MoU, kesepakatan awal yang belum mengikat secara rinci, antara bank bjb, Primajasa, dan Dubbs Mobility Solution untuk menyatukan tiga hal, yaitu jaringan truk dan gudang distribusi Primajasa, motor listrik roda tiga dari Dubbs, dan layanan pembayaran digital dari bank bjb. Pihak yang berpotensi terkena dampak adalah pelaku usaha logistik dan kargo yang selama ini memakai jasa Primajasa, serta mitra pengemudi yang nantinya memakai motor listrik tersebut. Yang masih kurang untuk bisa membaca ke mana arah kerja sama ini adalah angka, sebab MoU ini tidak menyebut nilai investasi, jumlah unit motor listrik yang akan disiapkan, atau target waktu mulai beroperasi. Yang perlu ditunggu adalah perjanjian kerja sama lanjutan yang biasanya menyusul MoU dan baru memuat rincian semacam itu.",
+  "imageV": "mxrtreyj"
  },
  {
   "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",

@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg",
+  "category": "UMKM",
+  "title": "Wamendes Dorong [BUMDes] Jadi Mitra Distribusi MBG",
+  "deck": "Wakil Menteri Desa Riza Patria mendorong BUMDes dan Koperasi Desa Merah Putih bermitra, bukan bersaing, dalam menyalurkan produksi lokal untuk program Makan Bergizi Gratis.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/wamendes-dorong-bumdes-jadi-mitra-distribusi-mbg.jpg",
+  "imageV": "mxrtrdl1",
+  "tags": [
+   "desa",
+   "mbg",
+   "bumdes",
+   "koperasi desa merah putih"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484296-wamendes-riza-patria-desa-jadi-fondasi-utama-kemajuan-ekonomi-indonesia"
+ },
+ {
+  "slug": "literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional",
+  "category": "Perbankan",
+  "title": "Literasi Keuangan Pelajar RI Baru [62,72]%, Kalah dari Nasional",
+  "deck": "Survei OJK-BPS 2026 mencatat literasi keuangan pelajar dan mahasiswa Indonesia hanya 62,72 persen, jauh di bawah inklusi keuangan yang sudah 92,76 persen.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/literasi-keuangan-pelajar-ri-baru-62-72-kalah-dari-nasional.jpg",
+  "imageV": "mxrtre0k",
+  "tags": [
+   "literasi keuangan",
+   "pelajar",
+   "OJK",
+   "inklusi keuangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484290-literasi-keuangan-pelajar-masih-rendah-bagaimana-generasi-muda-belajar-mengelol"
+ },
+ {
+  "slug": "dpr-minta-ojk-evaluasi-bunga-pinjol",
+  "category": "Perbankan",
+  "title": "DPR Minta OJK [Evaluasi] Bunga Pinjol",
+  "deck": "Anggota Komisi XI DPR mendesak OJK mengevaluasi aturan bunga pinjaman online yang disebut bisa tembus 109,5 persen setahun, jauh melampaui batas bunga kartu kredit.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/dpr-minta-ojk-evaluasi-bunga-pinjol.jpg",
+  "imageV": "mxrtrejd",
+  "tags": [
+   "pinjol",
+   "OJK",
+   "bunga pinjaman online",
+   "DPR"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484288-dpr-minta-ojk-evaluasi-bunga-pinjol"
+ },
+ {
   "slug": "transaksi-afiliasi-tlkm-rp394-7-miliar-jual-3-hotel-ke-hin",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi TLKM: Rp394,7 Miliar [Jual] 3 Hotel ke HIN",
@@ -19,6 +70,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TLKM_E025A_c3bc7363-54ca-44af-88b0-a0bc14a8b611-20261217224742.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik",
+  "category": "Perbankan",
+  "title": "bank bjb, Primajasa, dan Dubbs Bangun Ekosistem Logistik [Listrik]",
+  "deck": "bank bjb, Primajasa, dan Dubbs Mobility Solution menandatangani MoU membangun ekosistem logistik terintegrasi berbasis kendaraan listrik roda tiga.",
+  "date": "17 Desember 2026",
+  "image": "assets/img/bank-bjb-primajasa-dan-dubbs-bangun-ekosistem-logistik-listrik.jpg",
+  "imageV": "mxrtreyj",
+  "tags": [
+   "bank bjb",
+   "kendaraan listrik",
+   "ekosistem logistik",
+   "Primajasa"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484280-bank-bjb-gandeng-primajasa-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-l"
  },
  {
   "slug": "kemendag-89-8-persen-pengaduan-konsumen-soal-transaksi-daring",
@@ -6464,69 +6532,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_RGAS_E025B_6fc13d24-d064-4500-9558-57d56c0d19b1-20261210083409.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor",
-  "category": "UMKM",
-  "title": "Kemendag Latih UMKM Pakai [AI] untuk Desain Produk Ekspor",
-  "deck": "Kemendag gandeng Google dan Tokopedia melatih UMKM, desainer, dan mahasiswa memakai AI untuk riset pasar dan mempercantik tampilan produk ekspor di e-commerce dalam IDEx 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/kemendag-latih-umkm-pakai-ai-untuk-desain-produk-ekspor.jpg",
-  "imageV": "mxgh953q",
-  "tags": [
-   "UMKM",
-   "ekspor",
-   "AI",
-   "IDEx 2026"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-perkuat-daya-saing-ekspor-melalui-inovasi-desain-dan-teknologi",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "spklu-ultra-fast-24-jam-baru-hadir-di-bekasi",
-  "category": "Energi",
-  "title": "SPKLU Ultra Fast [24 Jam] Baru Hadir di Bekasi",
-  "deck": "Summarecon Crown Gading mengoperasikan SPKLU dengan 18 konektor pengisian cepat yang beroperasi nonstop, hasil kolaborasi dengan PLN dan PT Listrik Anugerah Divina.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/spklu-ultra-fast-24-jam-baru-hadir-di-bekasi.jpg",
-  "imageV": "mxgh95k4",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482861-spklu-18-konektor-ultra-fast-charging-yang-beroperasi-24-jam-hadir-di-bekasi"
- },
- {
-  "slug": "transaksi-afiliasi-adhi-rp723-miliar-pinjaman-dam-ke-adcp",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi ADHI Rp173 Miliar: [Pinjaman] Tahap I ke ADCP",
-  "deck": "ADHI menandatangani pinjaman pemegang saham tahap pertama Rp173 miliar ke ADCP pada 8 Desember 2026, transaksi afiliasi non-material yang dinilai wajar oleh penilai independen.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADHI",
-   "ADCP",
-   "Transaksi Afiliasi",
-   "Danantara Asset Management"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_ADHI_E025A_a8c4bd1a-a7ab-4bac-bb48-314f83ec5540-20261209234624.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027",
-  "category": "Global",
-  "title": "I-EU CEPA Disahkan Lewat [Perpres], Kejar Tenggat GSP 2027",
-  "deck": "Pemerintah dan DPR sepakat meratifikasi I-EU CEPA lewat Peraturan Presiden, mengejar tenggat sebelum fasilitas bebas tarif GSP Uni Eropa berakhir awal 2027.",
-  "date": "9 Desember 2026",
-  "image": "assets/img/i-eu-cepa-disahkan-lewat-perpres-kejar-tenggat-gsp-2027.jpg",
-  "imageV": "mxgax4hw",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "Kementerian Perdagangan",
-   "GSP"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/i-eu-cepa-akan-disahkan-melalui-peraturan-presiden",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

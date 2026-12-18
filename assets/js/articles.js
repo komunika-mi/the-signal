@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
+  "category": "Bisnis",
+  "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
+  "deck": "Delapan eksportir furnitur dan dekorasi rumah Indonesia tampil di pameran Home·Table Deco Fair 2026 di Seoul, didukung Kemendag untuk memperluas pasar Korea Selatan.",
+  "image": "assets/img/kemendag-bawa-delapan-eksportir-furnitur-ke-seoul.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T06:38:19.645Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-bawa-delapan-eksportir-ke-hometable-deco-fair-2026-di-korea-selatan",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "ekspor furnitur",
+   "Korea Selatan",
+   "Kemendag",
+   "pameran dagang"
+  ],
+  "body": [
+   "Kementerian Perdagangan memfasilitasi delapan eksportir furnitur dan dekorasi rumah Indonesia untuk tampil di pameran Home·Table Deco Fair 2026 yang digelar di COEX, Seoul, pada 17 hingga 20 Desember 2026. Keikutsertaan ini digagas bersama Kedutaan Besar RI di Seoul sebagai bagian dari upaya memperluas pasar furnitur dan kerajinan Indonesia di Korea Selatan.",
+   "Berdasarkan data Badan Pusat Statistik, ekspor furnitur Indonesia ke Korea Selatan tercatat US$12,45 juta sepanjang 2025. Sementara itu, nilai ekspor pada Januari sampai Oktober 2026 baru mencapai US$9,63 juta. Kemendag menyebut partisipasi dalam pameran ini sebagai salah satu langkah untuk memperkuat promosi dan memperluas akses pasar bagi produk furnitur nasional.",
+   "Delapan pelaku usaha yang difasilitasi tampil di bawah Paviliun Indonesia adalah CV Bali Bakti Anggara, PT Taman Hayat Indonesia, CV Naralia Group Indonesia, CV Faber Instrument Indonesia, CV Pandanus Internusa, CV Indo Living Utama, IndoRisakti, dan Apikmen Living (Apikmen Tandanggawe Sempurno). Mereka memamerkan beragam produk mulai dari furnitur, barang dekoratif, perlengkapan meja makan, tekstil, hingga produk pencahayaan.",
+   "Selain memamerkan produk, peserta juga mengikuti program penjajakan bisnis atau business matching pada 17 dan 18 Desember 2026 untuk bertemu langsung calon pembeli di Korea Selatan. Kepala Bagian Operasional PT Taman Hayat Indonesia, Indra Wijaya, menyebut produk pot, planter, dan keramik mendapat sambutan dari pengunjung, termasuk penjajakan kerja sama business-to-business dengan dua perusahaan Korea Selatan.",
+   "Kemendag juga mendorong pelaku usaha memanfaatkan keringanan tarif melalui perjanjian dagang Indonesia-Korea Comprehensive Economic Partnership Agreement (IK-CEPA) dan ASEAN-Korea Free Trade Area (AKFTA), dengan syarat produk memenuhi ketentuan asal barang atau rules of origin, agar harga produk Indonesia tetap bersaing di pasar Korea Selatan."
+  ],
+  "fotoAdegan": "Rows of rattan furniture, ceramic tableware, and decorative lighting displayed across a trade show floor, visitors browsing closely",
+  "fotoSumber": "https://www.kemendag.go.id/albums/10wIVznKt1C1eLBRlqe8BKBgbZ5EJQ2rmRUbRp05.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan dukungan promosi: pemerintah membawa delapan usaha furnitur dan dekorasi rumah ke pameran di Seoul sambil mengingatkan soal fasilitas tarif lewat perjanjian dagang dengan Korea Selatan. Yang terdampak langsung adalah delapan pelaku usaha yang disebut namanya, dari produsen rotan, keramik, hingga pencahayaan, serta pembeli dan mitra bisnis yang mereka temui di pameran. Dari angka yang ada, ekspor furnitur ke Korea Selatan sepanjang Januari sampai Oktober 2026 baru US$9,63 juta, sementara sepanjang tahun 2025 totalnya US$12,45 juta. Kalau kecepatan ekspor sepuluh bulan ini diteruskan ke sisa tahun, hasilnya diperkirakan tidak akan jauh melampaui, bahkan bisa sedikit di bawah, capaian setahun penuh 2025, sehingga dorongan ikut pameran ini pantas dibaca sebagai upaya mengejar ketertinggalan, bukan sekadar merayakan tren yang sedang naik. Yang akan memastikan arah ini adalah angka ekspor November dan Desember 2026, serta apakah penjajakan bisnis yang disebut Kemendag benar berlanjut jadi transaksi atau berhenti di tahap pertemuan saja.",
+  "imageV": "mxsmg4q1"
+ },
+ {
+  "slug": "bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun",
+  "category": "Ketenagakerjaan",
+  "title": "BRI Salurkan BSU 2026 ke [3,25] Juta Pekerja, Rp1,96 Triliun",
+  "deck": "BRI menyalurkan bantuan subsidi upah 2026 senilai Rp1,96 triliun kepada 3,25 juta pekerja lewat ATM, agen, dan kantor cabangnya di seluruh Indonesia.",
+  "image": "assets/img/bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T13:16:38+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484354-dukung-program-pemerintah-bri-salurkan-bsu-2026-senilai-rp196-triliun",
+  "tags": [
+   "BRI",
+   "BSU 2026",
+   "bank penyalur",
+   "subsidi upah"
+  ],
+  "body": [
+   "BRI telah menyalurkan dana Bantuan Subsidi Upah (BSU) 2026 kepada 3,25 juta pekerja penerima, dengan total nilai mencapai Rp1,96 triliun. Penyaluran ini dilakukan karena BRI ditugaskan pemerintah sebagai salah satu bank penyalur program bantuan tersebut. Bagi pekerja penerima, dana ini menjadi tambahan penghasilan di tengah upaya pemerintah menjaga daya beli dan kesejahteraan pekerja.",
+   "Corporate Secretary BRI, Dhanny, menyebut keterlibatan perseroan dalam penyaluran BSU sebagai bentuk sinergi dengan pemerintah untuk mendukung kesejahteraan masyarakat, khususnya pekerja yang menjadi sasaran program. Ia menegaskan BRI berupaya memastikan dana bantuan bisa diterima penerima secara mudah, aman, dan sesuai aturan yang berlaku, sekaligus menjadi bagian dari peran BRI memperluas akses layanan keuangan ke masyarakat.",
+   "Untuk mempermudah pencairan, BRI menyediakan sejumlah kanal, mulai dari aplikasi BRImo, lebih dari 1 juta agen BRILink, 10.650 unit ATM, 10.713 mesin setor tarik tunai atau CRM, hingga lebih dari 7.300 kantor cabang yang tersebar di berbagai wilayah Indonesia. Variasi kanal ini ditujukan untuk menjangkau penerima dengan kebutuhan dan lokasi yang berbeda-beda, termasuk yang tidak selalu dekat dengan kantor cabang bank.",
+   "BRI menyatakan proses penyaluran tetap mengedepankan prinsip kehati-hatian, keamanan transaksi, dan kepatuhan terhadap ketentuan yang berlaku, sembari terus berkoordinasi dengan pihak terkait agar mekanismenya berjalan sesuai aturan. Dhanny menambahkan bahwa sinergi antara pemerintah dan sektor perbankan penting untuk memastikan program perlindungan sosial memberi manfaat optimal bagi masyarakat."
+  ],
+  "fotoAdegan": "Workers lining up at an outdoor ATM machine beside a bank branch in an Indonesian city, overcast afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/18/6b24cdc5c1f50-dukung-program-pemerintah-bri-salurkan-bsu-2026-senilai-rp196-triliun_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah angka realisasi, BRI melaporkan sudah mencairkan dana subsidi upah ke 3,25 juta pekerja senilai Rp1,96 triliun, atau rata-rata sekitar Rp603 ribu per penerima. Yang terdampak langsung adalah pekerja penerima manfaat, serta BRI sendiri yang ditugaskan pemerintah sebagai bank penyalur, yaitu bank yang ditunjuk mengantarkan dana bantuan negara sampai ke rekening penerima. Dari angka ini belum bisa disimpulkan ke mana arah keseluruhan program BSU 2026, sebab data yang disampaikan hanya mencakup porsi yang lewat BRI, bukan total penerima dan anggaran BSU secara nasional, dan tidak disebutkan apakah penyaluran ini sudah rampung atau baru sebagian. Yang perlu ditunggu adalah laporan resmi dari Kementerian Ketenagakerjaan atau BPJS Ketenagakerjaan soal total realisasi BSU 2026 secara keseluruhan, supaya jelas apakah penyaluran lewat BRI ini mendekati akhir program atau baru tahap awal.",
+  "imageV": "mxsmg54q"
+ },
+ {
   "slug": "dividen-interim-ipcm-rp4-40-saham-cair-15-januari-2027",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim IPCM Rp4,40/Saham: [Cair] 15 Januari 2027",
@@ -392,6 +448,32 @@ var ARTICLES = [
     "acara": "Pembayaran dividen interim"
    }
   ]
+ },
+ {
+  "slug": "harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Rp15.000, Jadi Rp2.473.000/Gram",
+  "deck": "Harga emas Antam hari ini naik Rp15.000 menjadi Rp2.473.000 per gram, sementara harga buyback ikut naik Rp19.000 menjadi Rp2.205.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T08:34:22+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484326-naik-rp15000-harga-emas-antam-hari-ini-18-desember-2026-jadi-rp2473000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada 18 Desember 2026 naik Rp15.000 per gram menjadi Rp2.473.000, dari posisi sehari sebelumnya di Rp2.458.000. Patokan ini penting karena emas Antam menjadi acuan utama bagi masyarakat yang membeli emas batangan sebagai simpanan atau investasi jangka panjang.",
+   "Harga beli kembali atau buyback, yaitu harga yang dibayar Antam saat seseorang menjual kembali emas batangannya, juga naik Rp19.000 per gram menjadi Rp2.205.000, dari sebelumnya Rp2.186.000. Kenaikan harga jual dan buyback yang terjadi bersamaan ini tercatat berdasarkan data dari laman Logam Mulia pada hari yang sama.",
+   "Selisih antara harga jual dan harga buyback tetap menjadi bagian dari keuntungan yang diambil Antam dalam setiap transaksi, dan angka ini bisa berubah setiap hari mengikuti pergerakan pasar."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars being weighed on a jeweler's precision scale inside a quiet precious metals counter",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini cuma dua angka, harga jual emas Antam naik Rp15.000 jadi Rp2.473.000 per gram dan harga buyback naik Rp19.000 jadi Rp2.205.000 per gram. Yang kena dampak langsung adalah masyarakat yang berencana beli atau jual emas batangan hari ini, karena selisih harganya sedikit bergeser dari kemarin. Berita ini tidak menyertakan data harga emas dunia atau tren beberapa hari terakhir, padahal itu yang biasanya menentukan apakah kenaikan Rp15.000 ini awal tren naik atau sekadar fluktuasi harian biasa. Yang perlu dipantau adalah harga emas Antam dalam beberapa hari ke depan dan pergerakan harga emas di pasar internasional, karena dari situ baru kelihatan apakah kenaikan ini berlanjut atau berbalik arah.",
+  "imageV": "mxsmg5fe"
  },
  {
   "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",

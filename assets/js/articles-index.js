@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
+  "category": "Bisnis",
+  "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
+  "deck": "Delapan eksportir furnitur dan dekorasi rumah Indonesia tampil di pameran Home·Table Deco Fair 2026 di Seoul, didukung Kemendag untuk memperluas pasar Korea Selatan.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/kemendag-bawa-delapan-eksportir-furnitur-ke-seoul.jpg",
+  "imageV": "mxsmg4q1",
+  "tags": [
+   "ekspor furnitur",
+   "Korea Selatan",
+   "Kemendag",
+   "pameran dagang"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-bawa-delapan-eksportir-ke-hometable-deco-fair-2026-di-korea-selatan",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun",
+  "category": "Ketenagakerjaan",
+  "title": "BRI Salurkan BSU 2026 ke [3,25] Juta Pekerja, Rp1,96 Triliun",
+  "deck": "BRI menyalurkan bantuan subsidi upah 2026 senilai Rp1,96 triliun kepada 3,25 juta pekerja lewat ATM, agen, dan kantor cabangnya di seluruh Indonesia.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun.jpg",
+  "imageV": "mxsmg54q",
+  "tags": [
+   "BRI",
+   "BSU 2026",
+   "bank penyalur",
+   "subsidi upah"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484354-dukung-program-pemerintah-bri-salurkan-bsu-2026-senilai-rp196-triliun"
+ },
+ {
   "slug": "dividen-interim-ipcm-rp4-40-saham-cair-15-januari-2027",
   "category": "Aksi Korporasi",
   "title": "Dividen Interim IPCM Rp4,40/Saham: [Cair] 15 Januari 2027",
@@ -131,6 +166,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Naik] Rp15.000, Jadi Rp2.473.000/Gram",
+  "deck": "Harga emas Antam hari ini naik Rp15.000 menjadi Rp2.473.000 per gram, sementara harga buyback ikut naik Rp19.000 menjadi Rp2.205.000 per gram.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-rp15-000-jadi-rp2-473-000-gram.jpg",
+  "imageV": "mxsmg5fe",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484326-naik-rp15000-harga-emas-antam-hari-ini-18-desember-2026-jadi-rp2473000-per-gram"
  },
  {
   "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",
@@ -6475,54 +6527,6 @@ var ARTICLES = [
    "Direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SRSN_E019_08b6c971-f211-4e86-aa04-8c2e16f53c8b-20261210143004.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "direksi-padi-resmi-ojk-setujui-beba-hawah-ria-per-7-desember",
-  "category": "Aksi Korporasi",
-  "title": "Direksi PADI Resmi: [OJK] Setujui Beba Hawah Ria per 7 Desember",
-  "deck": "OJK resmi menyetujui Beba Hawah Ria sebagai Direktur PADI efektif 7 Desember 2026, melengkapi pengangkatan yang sudah disetujui RUPSLB sejak Agustus lalu.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PADI",
-   "Minna Padi Investama Sekuritas",
-   "Perubahan Direksi",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PADI_E036_9b8326d8-9a46-4613-813d-30f6aaf6274a-20261210142230.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "belanja-akhir-tahun-ditarget-rp45-triliun-lewat-program-bina",
-  "category": "Bisnis",
-  "title": "Belanja Akhir Tahun Ditarget [Rp45 Triliun] Lewat Program BINA",
-  "deck": "Pemerintah menargetkan transaksi Rp45 triliun dari program belanja BINA Indonesia Great Sale 2026 untuk mendorong konsumsi domestik menjelang libur akhir tahun.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
-  "tags": [
-   "BINA Indonesia Great Sale",
-   "Konsumsi Domestik",
-   "Airlangga Hartarto",
-   "UMKM"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7300/dorong-konsumsi-domestik-dan-perkuat-aktivitas-perdagangan-bina-indonesia-great-sale-2026-targetkan-transaksi-rp45-triliun",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "public-expose-mang-16-desember-target-pendapatan-2026-rp60-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MANG 16 Desember: Target Rp60 M [Digenjot] Proyek KNMP",
-  "deck": "Public Expose MANG 16 Desember dihadiri 17 peserta; manajemen akui kas tipis Rp300 juta hadapi utang bank jangka pendek Rp13 miliar yang jatuh tempo kuartal I 2027.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MANG",
-   "Public Expose",
-   "Manggung Polahraya",
-   "KNMP"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MANG_E003_dbb53668-5d8f-4ca4-99f9-6e082e35c4a6-20261210140328.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -64274,8 +64274,8 @@ var ARTICLES = [
  {
   "slug": "cani-gelar-rupst-dan-rupslb-16-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB CANI 16 Desember: [Modal Dasar] Jadi Agenda Utama",
-  "deck": "Pemanggilan resmi RUPST-RUPSLB CANI terbit dengan agenda peningkatan modal dasar dan perubahan anggaran dasar. Rapat digelar 16 Desember 2026 di kantor Kedoya, Jakarta Barat.",
+  "title": "RUPSLB CANI 16 Desember: [Modal Dasar] Naik Jadi Rp280 Miliar",
+  "deck": "RUPSLB CANI 16 Desember menyetujui modal dasar naik dari Rp250 miliar jadi Rp280 miliar, plus dua perubahan anggaran dasar dan honorarium direksi-komisaris maksimum Rp2,5 miliar untuk tahun buku 2027",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T14:13:11",
@@ -64286,16 +64286,16 @@ var ARTICLES = [
    "CANI",
    "RUPSLB",
    "RUPST",
-   "Modal Dasar"
+   "modal dasar"
   ],
   "body": [
-   "PT Capitol Nusantara Indonesia Tbk (CANI) menerbitkan pemanggilan resmi untuk Rapat Umum Pemegang Saham Tahunan (RUPST) dan Luar Biasa (RUPSLB) yang akan digelar bersamaan pada Rabu, 16 Desember 2026, pukul 13.30 WIB, di Kantor Sekretariat Perseroan, Kedoya Elok Plaza Blok DB No. 19, Kedoya Selatan, Kebon Jeruk, Jakarta Barat, dengan opsi hadir online lewat aplikasi eASY.KSEI.",
-   "Pemanggilan ini memuat agenda lengkap yang sebelumnya belum diumumkan. Untuk RUPST, ada tiga mata acara: persetujuan laporan tahunan dan laporan keuangan untuk tahun buku yang berakhir 30 Juni 2026 sekaligus pembebasan tanggung jawab direksi dan komisaris atas tahun buku tersebut, penunjukan akuntan publik untuk mengaudit tahun buku yang berakhir 30 Juni 2027, serta penetapan gaji, honorarium, dan tunjangan bagi direksi dan komisaris.",
-   "Untuk RUPSLB, ada tiga mata acara: peningkatan modal dasar perseroan, perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan klasifikasi lapangan usaha mengikuti Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, dan perubahan Pasal 12 ayat 6 Anggaran Dasar mengenai tugas dan wewenang direksi. Dokumen ini tidak menyebutkan besaran kenaikan modal dasar yang diusulkan.",
-   "Pemegang saham yang berhak hadir atau diwakili adalah yang tercatat dalam Daftar Pemegang Saham sampai 23 November 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sebelumnya. Perseroan menyediakan mekanisme kuasa elektronik lewat eASY.KSEI maupun surat kuasa fisik melalui biro administrasi efek PT Adimitra Jasa Korpora bagi pemegang saham yang tidak hadir langsung."
+   "RUPST dan RUPSLB PT Capitol Nusantara Indonesia Tbk (CANI) digelar pada Rabu, 16 Desember 2026, di Kedoya Elok Plaza Blok DB No. 19, Jakarta Barat. Hasil ringkasan risalah yang terbit 18 Desember 2026 menyebutkan agenda utama RUPSLB, peningkatan modal dasar, disetujui: naik dari Rp250 miliar menjadi Rp280 miliar. Keputusan ini disahkan dengan 625.289.500 suara setuju atau 99,99 persen dari total suara yang hadir, mewakili 625.289.600 saham atau 75,03 persen dari 833.440.000 saham berhak suara.",
+   "Dua agenda RUPSLB lain juga disetujui dengan proporsi suara yang sama: perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan klasifikasi lapangan usaha dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, serta perubahan Pasal 12 ayat 6 Anggaran Dasar mengenai tugas dan wewenang direksi. Perseroan menegaskan penyesuaian KBLI ini bukan perubahan kegiatan usaha yang diatur Peraturan OJK Nomor 17/POJK.04/2020 tentang Transaksi Material.",
+   "Di RUPST, pemegang saham menyetujui laporan tahunan untuk tahun buku yang berakhir 30 Juni 2026 sekaligus membebaskan tanggung jawab direksi dan komisaris atas tahun buku tersebut. RUPST juga memberi wewenang kepada Dewan Komisaris untuk menunjuk akuntan publik yang akan mengaudit tahun buku yang berakhir 30 Juni 2027, serta menetapkan honorarium dan tunjangan direksi dan komisaris untuk tahun buku tersebut maksimal Rp2,5 miliar, dengan alokasinya ditentukan Komisaris Utama.",
+   "Sebelumnya, pada 25 November 2026, CANI menerbitkan pemanggilan resmi untuk RUPST-RUPSLB ini tanpa menyebutkan besaran kenaikan modal dasar yang diusulkan. Ringkasan risalah rapat kali ini melengkapi angka yang sebelumnya belum diketahui tersebut sekaligus mengonfirmasi bahwa seluruh agenda, termasuk penetapan gaji direksi dan komisaris, disetujui pemegang saham."
   ],
   "fotoAdegan": "A tugboat towing a loaded barge along a calm strait near a Batam port, workers on deck checking ropes, early morning light",
-  "takeaway": "Pemanggilan ini netral bagi CANI karena baru memuat agenda rapat, bukan keputusan final, dan besaran kenaikan modal dasar yang diusulkan belum disebutkan dalam dokumen ini. Yang tersentuh adalah jumlah saham beredar dan ekuitas, sebab peningkatan modal dasar biasanya membuka jalan bagi penerbitan saham baru lewat right issue atau private placement yang, bila nanti direalisasikan, bisa menambah jumlah saham beredar dan membuat laba per saham pemegang lama tergerus; agenda penetapan gaji direksi dan komisaris juga menyentuh beban operasional meski besarannya belum diumumkan. Yang perlu dipantau adalah pelaksanaan RUPST dan RUPSLB pada 16 Desember 2026, saat besaran kenaikan modal dasar dan hasil pemungutan suara setiap agenda baru akan diketahui.",
+  "takeaway": "Laporan ini netral bagi CANI: kenaikan modal dasar yang disetujui RUPSLB hanya membuka ruang bagi perseroan untuk menerbitkan saham baru di kemudian hari, bukan keputusan untuk benar-benar menerbitkannya sekarang, sehingga belum ada dampak langsung ke jumlah saham beredar atau laba per saham pemegang lama. Pos yang tersentuh adalah modal dasar, yaitu plafon maksimum nilai saham yang boleh diterbitkan perseroan, yang naik dari Rp250 miliar menjadi Rp280 miliar, serta beban operasional dari honorarium direksi dan komisaris yang dipatok maksimal Rp2,5 miliar untuk tahun buku yang berakhir 30 Juni 2027. Pasar memperhatikan plafon modal dasar karena itu jadi syarat teknis sebelum perseroan bisa melakukan right issue atau private placement yang, kalau direalisasikan, bisa menambah jumlah saham beredar dan menggerus laba per saham pemegang lama. Yang perlu dipantau berikutnya adalah apakah CANI benar-benar memakai tambahan plafon ini untuk menerbitkan saham baru, karena ringkasan risalah ini belum menyebut rencana penerbitan konkret, sementara seluruh perubahan anggaran dasar hasil rapat masih harus dituangkan dalam akta notaris dan diberitahukan ke instansi berwenang sebelum berlaku resmi.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -64303,9 +64303,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPST-RUPSLB CANI terbit dengan agenda peningkatan modal dasar dan dua perubahan anggaran dasar.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_CANI_E002_18929a55-2ff4-48a2-89ac-3355d8b40964-20261125171832.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan dan Luar Biasa (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-18T13:40:04",
+    "ringkas": "RUPSLB CANI menyetujui modal dasar naik dari Rp250 miliar menjadi Rp280 miliar, serta dua perubahan anggaran dasar lain, dengan suara setuju 99,99%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_CANI_E013_06fa43b1-68f9-4327-b555-7a1e8cbe1c70-20261218134006.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-25T17:18:31",
+  "diperbarui": "2026-12-18T13:40:04",
   "jadwal": [
    {
     "tanggal": "2026-11-23",
@@ -64313,7 +64319,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-16",
-    "acara": "RUPST dan RUPSLB CANI digelar"
+    "acara": "RUPST dan RUPSLB CANI digelar, modal dasar disetujui naik jadi Rp280 miliar"
    }
   ],
   "peristiwa": "rups"

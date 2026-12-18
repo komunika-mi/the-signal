@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "rpT79DF5_A4",
+  "title": "Presiden Prabowo Difitnah Anti Bisnis, Wamenko Perekonomian Buka Suara",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian merespons tudingan bahwa Presiden Prabowo antibisnis, sembari memaparkan pertumbuhan ekonomi yang mencapai 5,45 persen pada Januari-September 2026.",
+  "takeaway": "Pernyataan resmi pejabat ekonomi ini penting untuk menjernihkan persepsi pelaku usaha terhadap arah kebijakan pemerintah."
+ },
+ {
+  "id": "JBo8dV9ObGA",
+  "title": "Angka Pengangguran Turun, Ini Penjelasan Wamenko Perekonomian",
+  "category": "Ketenagakerjaan",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian menjelaskan faktor di balik penurunan angka pengangguran, seiring pertumbuhan ekonomi yang ditopang sektor manufaktur dan realisasi investasi.",
+  "takeaway": "Data ketenagakerjaan menjadi indikator penting untuk menilai kualitas pertumbuhan ekonomi, bukan sekadar angka di atas kertas."
+ },
+ {
+  "id": "q-geMa9JmTE",
+  "title": "Wamenko Perekonomian: Pemerintah Siapkan Program untuk Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Pemerintah tengah menyiapkan sejumlah program untuk menjaga daya beli dan mendukung kelompok kelas menengah, di tengah pertumbuhan ekonomi yang mencapai 5,45 persen.",
+  "takeaway": "Kebijakan untuk kelas menengah relevan karena kelompok ini menjadi penggerak utama konsumsi domestik."
+ },
+ {
+  "id": "CEt3zGn5mLY",
+  "title": "Wamenko Perekonomian: Pelaku Usaha Kecilkan Badan karena Takut Pajak",
+  "category": "UMKM",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian mengungkap fenomena pelaku usaha yang sengaja memperkecil skala bisnisnya karena enggan berurusan dengan kewajiban pajak.",
+  "takeaway": "Fenomena ini menunjukkan perlunya evaluasi kebijakan pajak agar tidak menghambat pertumbuhan UMKM."
+ },
+ {
+  "id": "-sQOJ077kFs",
+  "title": "Aktivitas Ekonomi Menggeliat, Pernak-Pernik Natal Diburu Pembeli",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Jelang Natal dan tahun baru, pusat perbelanjaan ramai oleh pembeli pernak-pernik, menandakan geliat aktivitas ekonomi musiman di sektor ritel.",
+  "takeaway": "Lonjakan belanja musiman seperti ini biasa menjadi penopang konsumsi rumah tangga menjelang akhir tahun."
+ },
+ {
   "id": "IfEVcAcoewc",
   "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,9 Triliun dari G20",
   "category": "Bisnis",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "BPJS Kesehatan berkolaborasi dengan tvOne dan PT JIEP menggelar program pemberdayaan sekaligus perlindungan sosial bagi pekerja dan warga di kawasan industri Pulogadung.",
   "takeaway": "Program ini relevan bagi isu ketenagakerjaan karena menyangkut perluasan jaminan sosial bagi pekerja di kawasan industri."
- },
- {
-  "id": "xjzft1f9crc",
-  "title": "Strategi Pemerintah Jaga Daya Beli Kelas Menengah ke Bawah",
-  "category": "Makroekonomi",
-  "program": "tvOneNews",
-  "summary": "Pemimpin redaksi tvOne mempertanyakan strategi pemerintah dalam menjaga daya beli masyarakat kelas menengah bawah di tengah tantangan ekonomi domestik saat ini.",
-  "takeaway": "Daya beli kelas menengah bawah adalah indikator penting kesehatan ekonomi rumah tangga yang relevan dipantau pembaca The Signal."
- },
- {
-  "id": "EBuDnmdIkZ8",
-  "title": "Presiden Prabowo: Jangan Ada Manipulasi Bisnis",
-  "category": "Bisnis",
-  "program": "AKIM",
-  "summary": "Presiden Prabowo Subianto menyoroti praktik kartel, oligopoli, dan manipulasi laporan ekspor yang disebut menguntungkan tengkulak hingga Rp300 triliun per tahun, serta pentingnya mekanisme pasar yang adil.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyoroti praktik bisnis curang yang bisa memengaruhi harga pangan dan daya saing ekspor nasional."
- },
- {
-  "id": "152KvghuLRY",
-  "title": "VKTR Catat Lonjakan Pendapatan Penjualan EV",
-  "category": "Industri",
-  "program": "Kabar Utama",
-  "summary": "PT VKTR Teknologi Mobilitas Tbk mencatat pertumbuhan penjualan kendaraan listrik sebesar 91 persen secara tahunan hingga September 2026, sementara pendapatan dari penjualan suku cadang tumbuh 41 persen.",
-  "takeaway": "Angka pertumbuhan ini jadi indikator penting bagi investor dan pelaku industri otomotif untuk menilai arah pasar kendaraan listrik di dalam negeri."
- },
- {
-  "id": "JtbrJg0nOFg",
-  "title": "Bulog Sidak Pasar dan Gudang Jelang Nataru",
-  "category": "BUMN",
-  "program": "Kabar Petang",
-  "summary": "Perum Bulog menggelar inspeksi mendadak di pasar dan gudang di seluruh Indonesia untuk memastikan stok pangan aman, harga terjangkau, dan distribusi lancar menjelang libur Natal dan Tahun Baru.",
-  "takeaway": "Kesiapan stok dan harga pangan BUMN pangan menjadi indikator penting stabilitas ekonomi rumah tangga menjelang periode konsumsi tinggi akhir tahun."
- },
- {
-  "id": "9AMH3Iea0FU",
-  "title": "Indonesia Raih Komitmen Investasi US$285 Miliar dalam 3 Minggu",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Presiden Prabowo Subianto menyatakan Indonesia mengumpulkan komitmen investasi senilai US$285 miliar, setara sekitar Rp5.240 triliun, hanya dalam tiga pekan terakhir.",
-  "takeaway": "Angka komitmen investasi sebesar ini menjadi indikator penting kepercayaan investor terhadap arah kebijakan ekonomi pemerintah saat ini."
  }
 ];

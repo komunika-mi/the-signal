@@ -3,6 +3,85 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",
+  "category": "Energi",
+  "title": "Pertamina Trans Kontinental Raih Gelar ESG [Laut] 2026",
+  "deck": "Pertamina Trans Kontinental meraih lima penghargaan di ESG Initiative Awards 2026, termasuk gelar utama atas program energi baru terbarukan dan dekarbonisasi di armada kapalnya.",
+  "image": "assets/img/pertamina-trans-kontinental-raih-gelar-esg-laut-2026.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T23:34:42+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484470-bukti-nyata-transisi-energi-ptk-sabet-gelar-esg-initiative-of-the-year",
+  "tags": [
+   "ESG",
+   "Pertamina",
+   "maritim",
+   "dekarbonisasi"
+  ],
+  "body": [
+   "PT Pertamina Trans Kontinental (PTK), anak usaha Pertamina yang bergerak di jasa maritim, memborong lima penghargaan dalam ajang ESG Initiative Awards 2026 yang digelar SustainLife Today pada 15 Desember. Penghargaan tertinggi, ESG Initiative of the Year, diberikan atas penerapan prinsip lingkungan, sosial, dan tata kelola perusahaan dalam operasional bisnis pelayaran. Pengakuan ini layak dipantau karena menyangkut bagaimana anak usaha BUMN energi menerjemahkan target transisi energi Pertamina Group ke level operasional kapal dan pelabuhan.",
+   "Selain gelar utama, PTK meraih predikat Diamond untuk kategori Best Energy Transition Program dan Best Chief HSE Officer for Workplace Safety & Wellbeing, serta dua predikat Gold untuk Best Climate Adaptation & Resilience Initiative dan Best Waste & Resource Management Initiative. Menurut VP Legal & Relation PTK, Amran Reza, capaian ini berasal dari penggunaan energi baru terbarukan pada armada kapal, program dekarbonisasi untuk menekan emisi, serta program tanggung jawab sosial lingkungan bagi masyarakat pesisir. Amran menyebut ketiga langkah itu sebagai wujud nyata integrasi prinsip lingkungan, sosial, dan tata kelola di seluruh aktivitas bisnis maritim perusahaan.",
+   "Amran menambahkan, pencapaian ini diharapkan memacu seluruh elemen PTK untuk terus berinovasi dalam program keberlanjutan. Ke depan, perusahaan berencana memperkuat kolaborasi dengan berbagai pemangku kepentingan untuk mendukung transisi energi Pertamina Group, sekaligus memberi nilai tambah bagi industri maritim nasional dan lingkungan sekitarnya."
+  ],
+  "fotoAdegan": "Tugboat and cargo ship moving through a calm Indonesian harbor at dawn, deckhands in orange safety vests coiling ropes",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/18/6b255fa2b7dae-ilustrasi-komitmen-dekarbonisasi-di-laut-ptk-bawa-pulang-gelar-utama-esg-initiative-of-the-year-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah pengakuan eksternal, PTK meraih lima penghargaan termasuk gelar utama ESG Initiative of the Year, atas penggunaan energi baru terbarukan di kapal dan program dekarbonisasi. Yang terkena dampak langsung adalah PTK sendiri sebagai penerima penghargaan, serta masyarakat pesisir yang menjadi sasaran program tanggung jawab sosial lingkungan perusahaan. Berita ini belum memuat angka konkret, seperti berapa persen emisi yang sudah ditekan, berapa unit kapal yang sudah beralih ke energi baru terbarukan, atau target waktu transisi energi Pertamina Group yang disinggung Amran. Tanpa angka itu, yang bisa dibaca baru sebatas pengakuan atas proses dan niat, dan itu yang perlu dicari di laporan keberlanjutan PTK atau Pertamina Group berikutnya.",
+  "imageV": "mxt7wifq"
+ },
+ {
+  "slug": "primacom-pakai-teknologi-laser-untuk-perluas-jaringan",
+  "category": "Teknologi",
+  "title": "Primacom Pakai Teknologi [Laser] untuk Perluas Jaringan",
+  "deck": "Primacom Interbuana gandeng Transcelestial dari Singapura, menghadirkan komunikasi laser sebagai pelengkap fiber optik di kawasan padat.",
+  "image": "assets/img/primacom-pakai-teknologi-laser-untuk-perluas-jaringan.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T23:08:13+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484465-teknologi-komunikasi-laser-jadi-solusi-kendala-pembangunan-fiber-optik",
+  "tags": [
+   "komunikasi laser",
+   "fiber optik",
+   "Primacom",
+   "Transcelestial"
+  ],
+  "body": [
+   "Pembangunan jaringan fiber optik di kawasan kota padat sering tersendat izin yang berlarut-larut serta rintangan fisik seperti sungai, jalan tol, dan rel kereta yang sulit dilintasi kabel. PT Primacom Interbuana kini mengadopsi teknologi komunikasi laser, yang dikenal dengan istilah Free Space Optics atau FSO, sebagai jalan pintas untuk menyambungkan titik-titik yang sulit dijangkau kabel konvensional. Teknologi ini penting bagi industri telekomunikasi karena menawarkan cara baru memperluas jaringan tanpa harus menunggu proses perizinan dan penggalian yang memakan waktu.",
+   "Secara sederhana, FSO mengirim data lewat berkas cahaya laser di udara terbuka, menggantikan fungsi kabel selama ada jalur pandang langsung antara dua titik pemancar tanpa penghalang. Primacom menyebut teknologi ini bukan pengganti fiber optik, melainkan pelengkap untuk segmen jaringan yang sulit dibangun dengan kabel, misalnya menyambungkan dua gedung yang dipisahkan sungai atau jalan tol. Keunggulan yang disebutkan meliputi waktu pemasangan yang hanya hitungan hari, biaya konstruksi lebih rendah karena tidak perlu menggali, serta tidak memerlukan izin pemakaian gelombang radio seperti yang dibutuhkan jaringan nirkabel biasa. Teknologi ini juga disebut cocok untuk mendukung kebutuhan konektivitas berkapasitas besar di pusat data dan proyek kota pintar.",
+   "Untuk menghadirkan teknologi ini di Indonesia, Primacom menjalin kemitraan dengan Transcelestial, penyedia teknologi laser asal Singapura. Direktur Utama Primacom, Kiki Harjadi, mengatakan kehadiran teknologi komunikasi laser menambah pilihan bagi Primacom untuk memenuhi kebutuhan konektivitas pelanggan sesuai kondisi dan tantangan di lapangan. Kerja sama ini diumumkan pada Jumat, 18 Desember 2026."
+  ],
+  "fotoAdegan": "Technician on a rooftop adjusting a small transceiver box, aiming it across a gap toward distant buildings in a dense city skyline, late afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/18/6b2559266885f-teknologi-komunikasi-laser-jadi-solusi-alternatif-kendala-pembangunan-fiber-optik_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah penambahan pilihan teknologi, Primacom kini punya opsi mengirim data lewat cahaya laser di udara berkat kerja sama dengan Transcelestial dari Singapura, sebagai pelengkap kabel fiber optik yang selama ini jadi tulang punggung jaringan. Yang kena dampak langsung adalah penyedia jasa internet dan operator telekomunikasi yang perlu menyambungkan gedung-gedung di kawasan padat seperti Jakarta, termasuk pengelola pusat data dan proyek kota pintar yang butuh koneksi cepat tanpa menunggu izin penggalian kabel. Berita ini belum menyebut berapa banyak titik yang akan dipasangi teknologi ini, kota mana yang jadi prioritas, atau berapa biayanya dibanding menarik kabel fiber optik biasa, jadi belum bisa dibaca apakah ini akan jadi solusi umum di banyak kota atau cuma dipakai di proyek tertentu. Yang perlu ditunggu adalah apakah Primacom mengumumkan jumlah atau lokasi pemasangan konkret setelah kerja sama ini berjalan, karena itu yang akan menunjukkan apakah teknologi ini benar-benar dipakai luas atau sekadar diperkenalkan sebagai pilihan tambahan.",
+  "imageV": "mxt7witt"
+ },
+ {
+  "slug": "ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue",
+  "category": "Global",
+  "title": "IEU-CEPA Diratifikasi Cuma Enam Pekan, [Rekor] Tercepat di UE",
+  "deck": "Parlemen Eropa mengesahkan IEU-CEPA dan perjanjian perlindungan investasi hanya enam pekan setelah diteken, rekor ratifikasi dagang tercepat UE dalam sedekade terakhir.",
+  "image": "assets/img/ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T22:41:09+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484461-ratifikasi-ieu-cepa-tembus-enam-pekan-cetak-rekor-tercepat-di-eropa",
+  "tags": [
+   "IEU-CEPA",
+   "Uni Eropa",
+   "Airlangga Hartarto",
+   "perdagangan"
+  ],
+  "body": [
+   "Kemitraan ekonomi komprehensif Indonesia dengan Uni Eropa, IEU-CEPA, resmi disahkan Parlemen Eropa dalam waktu enam pekan sejak diteken, jauh lebih cepat dari kebiasaan ratifikasi perjanjian dagang Uni Eropa yang biasanya makan waktu 10 sampai 14 bulan. Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyebut ini sebagai rekor tercepat setidaknya sejak 2016, sekaligus penutup proses negosiasi yang berlangsung satu dekade. Kecepatan ini penting karena menentukan apakah perjanjian dagang dan investasi dengan pasar Eropa bisa benar-benar berjalan sesuai jadwal yang ditargetkan.",
+   "Sidang pleno Parlemen Eropa di Strasbourg pada 16 Desember 2026 menyetujui dua kesepakatan sekaligus, yaitu IEU-CEPA dan perjanjian perlindungan investasi atau Investment Protection Agreement (IPA). IEU-CEPA disetujui dengan 471 suara mendukung, 91 menolak, dan 80 abstain, sementara IPA mendapat dukungan lebih besar yakni 528 suara setuju, 75 menolak, dan 40 abstain. Kedua perjanjian ini resmi diteken di Brussel pada 21 November 2026 dan ditargetkan mulai berlaku pada 1 Januari 2027.",
+   "Airlangga membandingkan proses ini dengan ratifikasi perjanjian dagang Uni Eropa dengan negara lain, misalnya dengan Singapura dan Vietnam yang masing-masing butuh 13 bulan, atau dengan Selandia Baru yang 10 bulan. Rekor tercepat sebelumnya dipegang oleh perjanjian dagang Uni Eropa dengan Jepang. Ia menyebut strategi memisahkan perjanjian dagang dari perjanjian perlindungan investasi turut membantu mempercepat proses pengesahan ini.",
+   "Dalam keterangan tertulis sehari sebelumnya, Airlangga menyebut pengesahan ini sebagai bentuk dukungan mayoritas mutlak Parlemen Eropa terhadap kemitraan dengan Indonesia, di tengah kondisi ekonomi global yang menurutnya masih diliputi ketidakpastian."
+  ],
+  "fotoAdegan": "Cargo containers being loaded onto a large ship at an Indonesian port, cranes overhead, hazy morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/18/6b25526f7278d-menko-perekonomian-airlangga-hartarto-menyampaikan-perkembangan-kebijakan-tarif-as-dan-implementasi-ieu-cepa-dalam-konferensi-pers-jumat-18122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah secara konkret adalah kecepatan proses, bukan isi perjanjiannya, ratifikasi IEU-CEPA dan IPA oleh Parlemen Eropa hanya makan waktu enam pekan, padahal perjanjian dagang Uni Eropa dengan Singapura dan Vietnam dulu perlu 13 bulan, dengan Selandia Baru 10 bulan. Yang terdampak langsung adalah pelaku usaha Indonesia yang berdagang dengan pasar Eropa serta investor yang nanti dilindungi lewat IPA, karena kedua perjanjian ini ditargetkan mulai berlaku 1 Januari 2027. Kecepatan ratifikasi ini, ditambah strategi memisahkan perjanjian dagang dari perjanjian investasi, mengarah ke skenario bahwa pemberlakuan memang akan dikejar tepat waktu ketimbang molor seperti perjanjian-perjanjian sebelumnya. Yang akan memastikan arah ini adalah apakah IEU-CEPA dan IPA benar-benar mulai berlaku pada 1 Januari 2027 seperti dijadwalkan, mengingat tanggal itu tinggal hitungan minggu dari sekarang.",
+  "imageV": "mxt7wj87"
+ },
+ {
   "slug": "transaksi-material-rgas-rp106-miliar-po-setara-ekuitas-2025",
   "category": "Aksi Korporasi",
   "title": "Transaksi Material RGAS Rp106 Miliar: [PO] Setara Ekuitas 2025",
@@ -329,7 +408,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah selisih antara target pemerintah dan proyeksi lembaga internasional: pemerintah membidik pertumbuhan 6 persen pada 2027, sementara proyeksi luar hanya 5,3 sampai 5,4 persen, atau sekitar 0,6 hingga 0,7 poin persentase lebih rendah. Untuk menutup celah itu, pemerintah mengandalkan stimulus jangka pendek Rp31,7 triliun, seperti keringanan pajak penghasilan bagi pekerja bergaji sampai Rp10 juta per bulan dan KPR bersubsidi berbunga tetap 6 persen, sembari menunggu hasil reformasi struktural yang biasanya baru terasa dalam hitungan tahun. Pihak yang paling langsung terkena adalah pekerja bergaji menengah ke bawah, pembeli rumah, pekerja mandiri, dan eksportir sumber daya alam non-migas yang kini wajib menahan devisa hasil ekspornya setahun penuh. Arahnya menunjukkan pemerintah memilih menambal pertumbuhan lewat suntikan fiskal jangka pendek ketimbang hanya mengandalkan reformasi struktural, dan yang akan menentukan apakah strategi ini cukup adalah angka pertumbuhan kuartal keempat 2026 serta realisasi stimulus pada triwulan awal 2027 yang akan dirilis BPS.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",

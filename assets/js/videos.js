@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "rpT79DF5_A4",
+  "title": "Presiden Prabowo Difitnah Anti Bisnis, Wamenko Perekonomian Buka Suara",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian merespons tudingan bahwa Presiden Prabowo antibisnis, sembari memaparkan pertumbuhan ekonomi yang mencapai 5,45 persen pada Januari-September 2026.",
+  "takeaway": "Pernyataan resmi pejabat ekonomi ini penting untuk menjernihkan persepsi pelaku usaha terhadap arah kebijakan pemerintah.",
+  "terbit": "2026-12-18T15:46:52+00:00"
+ },
+ {
+  "id": "JBo8dV9ObGA",
+  "title": "Angka Pengangguran Turun, Ini Penjelasan Wamenko Perekonomian",
+  "category": "Ketenagakerjaan",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian menjelaskan faktor di balik penurunan angka pengangguran, seiring pertumbuhan ekonomi yang ditopang sektor manufaktur dan realisasi investasi.",
+  "takeaway": "Data ketenagakerjaan menjadi indikator penting untuk menilai kualitas pertumbuhan ekonomi, bukan sekadar angka di atas kertas.",
+  "terbit": "2026-12-18T15:46:11+00:00"
+ },
+ {
+  "id": "q-geMa9JmTE",
+  "title": "Wamenko Perekonomian: Pemerintah Siapkan Program untuk Kelas Menengah",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Pemerintah tengah menyiapkan sejumlah program untuk menjaga daya beli dan mendukung kelompok kelas menengah, di tengah pertumbuhan ekonomi yang mencapai 5,45 persen.",
+  "takeaway": "Kebijakan untuk kelas menengah relevan karena kelompok ini menjadi penggerak utama konsumsi domestik.",
+  "terbit": "2026-12-18T15:23:01+00:00"
+ },
+ {
+  "id": "CEt3zGn5mLY",
+  "title": "Wamenko Perekonomian: Pelaku Usaha Kecilkan Badan karena Takut Pajak",
+  "category": "UMKM",
+  "program": "One On One",
+  "summary": "Wakil Menteri Koordinator Perekonomian mengungkap fenomena pelaku usaha yang sengaja memperkecil skala bisnisnya karena enggan berurusan dengan kewajiban pajak.",
+  "takeaway": "Fenomena ini menunjukkan perlunya evaluasi kebijakan pajak agar tidak menghambat pertumbuhan UMKM.",
+  "terbit": "2026-12-18T15:14:19+00:00"
+ },
+ {
+  "id": "-sQOJ077kFs",
+  "title": "Aktivitas Ekonomi Menggeliat, Pernak-Pernik Natal Diburu Pembeli",
+  "category": "Bisnis",
+  "program": "Kabar Utama",
+  "summary": "Jelang Natal dan tahun baru, pusat perbelanjaan ramai oleh pembeli pernak-pernik, menandakan geliat aktivitas ekonomi musiman di sektor ritel.",
+  "takeaway": "Lonjakan belanja musiman seperti ini biasa menjadi penopang konsumsi rumah tangga menjelang akhir tahun.",
+  "terbit": "2026-12-18T15:05:48+00:00"
+ },
+ {
   "id": "IfEVcAcoewc",
   "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,9 Triliun dari G20",
   "category": "Bisnis",

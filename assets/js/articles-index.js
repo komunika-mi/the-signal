@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",
+  "category": "Energi",
+  "title": "Pertamina Trans Kontinental Raih Gelar ESG [Laut] 2026",
+  "deck": "Pertamina Trans Kontinental meraih lima penghargaan di ESG Initiative Awards 2026, termasuk gelar utama atas program energi baru terbarukan dan dekarbonisasi di armada kapalnya.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/pertamina-trans-kontinental-raih-gelar-esg-laut-2026.jpg",
+  "imageV": "mxt7wifq",
+  "tags": [
+   "ESG",
+   "Pertamina",
+   "maritim",
+   "dekarbonisasi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484470-bukti-nyata-transisi-energi-ptk-sabet-gelar-esg-initiative-of-the-year"
+ },
+ {
+  "slug": "primacom-pakai-teknologi-laser-untuk-perluas-jaringan",
+  "category": "Teknologi",
+  "title": "Primacom Pakai Teknologi [Laser] untuk Perluas Jaringan",
+  "deck": "Primacom Interbuana gandeng Transcelestial dari Singapura, menghadirkan komunikasi laser sebagai pelengkap fiber optik di kawasan padat.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/primacom-pakai-teknologi-laser-untuk-perluas-jaringan.jpg",
+  "imageV": "mxt7witt",
+  "tags": [
+   "komunikasi laser",
+   "fiber optik",
+   "Primacom",
+   "Transcelestial"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484465-teknologi-komunikasi-laser-jadi-solusi-kendala-pembangunan-fiber-optik"
+ },
+ {
+  "slug": "ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue",
+  "category": "Global",
+  "title": "IEU-CEPA Diratifikasi Cuma Enam Pekan, [Rekor] Tercepat di UE",
+  "deck": "Parlemen Eropa mengesahkan IEU-CEPA dan perjanjian perlindungan investasi hanya enam pekan setelah diteken, rekor ratifikasi dagang tercepat UE dalam sedekade terakhir.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/ieu-cepa-diratifikasi-cuma-enam-pekan-rekor-tercepat-di-ue.jpg",
+  "imageV": "mxt7wj87",
+  "tags": [
+   "IEU-CEPA",
+   "Uni Eropa",
+   "Airlangga Hartarto",
+   "perdagangan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484461-ratifikasi-ieu-cepa-tembus-enam-pekan-cetak-rekor-tercepat-di-eropa"
+ },
+ {
   "slug": "transaksi-material-rgas-rp106-miliar-po-setara-ekuitas-2025",
   "category": "Aksi Korporasi",
   "title": "Transaksi Material RGAS Rp106 Miliar: [PO] Setara Ekuitas 2025",
@@ -6469,54 +6520,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNIN_E003_aa1f28e0-9689-4e07-a755-6c47c95feeb2-20261211141749.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-cani-rugi-neto-susut-68-ekuitas-minus-us-34-juta",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose CANI: [Rugi Neto] Susut 68%, Ekuitas Minus US$34 Juta",
-  "deck": "Materi public expose CANI tahun buku 2025 menunjukkan rugi neto susut jadi US$724.004, namun ekuitas perseroan tetap negatif US$34,25 juta dan pendapatan turun hampir 30 persen.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CANI",
-   "Public Expose",
-   "rugi neto",
-   "ekuitas negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CANI_E003_20dbfb89-dc18-488d-996f-0ccb74d8ccc1-20261211140152.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-bold-9-des-perpanjangan-bunga-obligasi-i-ditolak",
-  "category": "Aksi Korporasi",
-  "title": "RUPO BOLD 9 Des: Perpanjangan & Bunga Obligasi I [Ditolak]",
-  "deck": "RUPO Obligasi I BUMA menolak perpanjangan pokok dan penurunan bunga, hanya meloloskan pelonggaran rasio keuangan untuk tahun buku 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "RUPO",
-   "obligasi",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_ad8ed123-67e3-4137-b92f-88f9852c9f6f-20261211135321.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "program-lansia-pnm-raih-anugerah-csr-2026",
-  "category": "BUMN",
-  "title": "Program Lansia PNM Raih [Anugerah] CSR 2026",
-  "deck": "PNM Lansiapreneur, program budidaya ayam petelur dan ikan nila untuk lansia di panti wreda, meraih penghargaan IDX Channel Anugerah CSR 2026 kategori Social Development Initiatives.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/program-lansia-pnm-raih-anugerah-csr-2026.jpg",
-  "imageV": "mxiqtmzs",
-  "tags": [
-   "PNM",
-   "Lansiapreneur",
-   "CSR",
-   "lansia"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483135-pnm-lansiapreneur-raih-anugerah-csr-2026-dorong-lansia-tetap-produktif"
  }
 ];

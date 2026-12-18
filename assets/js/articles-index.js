@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
+  "category": "Aksi Korporasi",
+  "title": "BBMD: Direktur Harun Ansari [Lepas] 100 Saham di LBRE Desember",
+  "deck": "Laporan bulanan registrasi pemegang efek BBMD per 15 Desember 2026 mencatat kepemilikan Direktur Harun Ansari turun 100 lembar saham, sementara porsi saham publik tetap 9,07 persen.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBMD",
+   "struktur pemegang saham",
+   "free float",
+   "Bank Mestika Dharma"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBMD_E009_1122b69a-2ef2-4f5f-bec6-773826b5c122-20261218175244.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-emas-pinjaman-anak-usaha-capai-83-79-ekuitas",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi EMAS: [Pinjaman] Anak Usaha Capai 83,79% Ekuitas",
+  "deck": "EMAS mengamendemen tiga perjanjian utang US$300 juta ke anak usaha dan menambah pinjaman Rp3,6 triliun ke MMI, efektif 16 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EMAS",
+   "Transaksi Afiliasi",
+   "Transaksi Material",
+   "Merdeka Gold Resources"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_EMAS_E025B_53f9611d-5a54-43ed-808a-b41546cb4226-20261218174513.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-sukuk-inkp-rp1-32-t-tercatat-di-bei-mulai-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk INKP Rp1,32 T [Tercatat] di BEI Mulai 18 Desember",
+  "deck": "INKP mencatatkan tiga instrumen utang baru di BEI hari ini: obligasi dan sukuk senilai gabungan Rp1,32 triliun serta obligasi dolar US$5,49 juta.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_B011_korporasi_7045301b-969a-497c-8ed2-1239b5544191-20261218172959.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "koka-siapkan-kantor-cabang-di-sudan-registrasi-sudah-terbit",
+  "category": "Aksi Korporasi",
+  "title": "KOKA Siapkan Kantor Cabang di Sudan: [Registrasi] Sudah Terbit",
+  "deck": "KOKA menerima bukti registrasi kantor cabang di Sudan pada 17 Desember 2026, tapi operasional komersialnya belum dimulai.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KOKA",
+   "ekspansi usaha",
+   "kantor cabang",
+   "Sudan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KOKA_E019_07b20321-a738-4dc9-b984-fbc50df39e97-20261218171458.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-tambahan-srtg-rp147-47-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Tambahan SRTG Rp147,47/Saham, [Cair] 13 Januari 2027",
+  "deck": "RUPSLB SRTG 16 Desember 2026 menyetujui dividen tunai final tambahan Rp2 triliun atau Rp147,47 per saham, dibayarkan 13 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRTG",
+   "dividen",
+   "RUPSLB",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SRTG_E0X3_f142ab0d-b6bd-4d69-aa2c-b7a446574a8b-20261218171325.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "koreksi-lrpd-mpro-dana-ipo-97-44-terserap-sisa-rp4-m",
+  "category": "Aksi Korporasi",
+  "title": "Koreksi LRPD MPRO: Dana IPO [97,44%] Terserap, Sisa Rp4 M",
+  "deck": "MPRO mengoreksi LRPD periode 30 Juni 2026: dari dana bersih IPO Rp156,35 miliar, sudah terealisasi Rp152,34 miliar (97,44%), sisa Rp4,01 miliar disimpan di deposito Bank Mayapada.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPRO",
+   "LRPD",
+   "penggunaan dana IPO",
+   "properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MPRO_E022_36764da8-c851-4fc0-a431-825e87520296-20261218170225.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-bbri-rp140-efektif-4-jan",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen BBRI Rp140, Efektif 4 Jan",
+  "deck": "Maybank Sekuritas (ZP) menyesuaikan harga pelaksanaan dan rasio konversi waran BBRIZPCH7A dan BBRIZPCM7A menyusul dividen interim BBRI Rp140 per saham, efektif 4-7 Januari 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "BBRI",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_bd7fe116-0fc8-4d0c-a1b7-43b97f97320f-20261218170001.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-bmri-rp129-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen BMRI Rp129/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur BMRI menyusul dividen tunai BMRI Rp129 per saham senilai Rp12,04 triliun, dibayar 15 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "BMRI",
+   "dividen",
+   "waran terstruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_d4828251-49b8-4388-a39b-4b926412ff74-20261218163854.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
   "category": "Industri",
   "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
@@ -6397,134 +6525,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BULL_E025B_6a4db01a-cf21-448f-86aa-78358bcab04c-20261210183249.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bswd-10-desember-laba-bersih-melonjak-145-58",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BSWD 15 Desember: [Free Float] Dikejar hingga 2029",
-  "deck": "Hasil public expose BSWD ungkap manajemen masih mengkaji aksi korporasi penuhi syarat free float 15% paling lambat 31 Maret 2029, serta target recovery kredit Rp50-100 miliar tahun depan.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSWD",
-   "Public Expose",
-   "Free Float",
-   "Bank of India Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BSWD_E003_8372d7d6-9cb9-4b6f-be44-a3412f088bb1-20261210183221.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "shid-jelaskan-volatilitas-saham-ke-bursa-tidak-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "SHID Jelaskan Volatilitas Saham ke Bursa: [Tidak Ada] Info Material",
-  "deck": "Bursa Efek Indonesia meminta Hotel Sahid Jaya International Tbk (SHID) menjelaskan pergerakan tak wajar sahamnya; perseroan menyatakan tidak ada informasi material yang belum diungkap.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SHID",
-   "Hotel Sahid Jaya",
-   "volatilitas saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SHID_E023A_58d50397-5d92-4ad9-8528-a91bf965dfd1-20261210180312.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "aldo-jawab-bursa-piutang-naik-29-48-siklus-kas-112-hari",
-  "category": "Aksi Korporasi",
-  "title": "ALDO Jawab Bursa: [Piutang] Naik 29,48%, Siklus Kas 112 Hari",
-  "deck": "ALDO menjelaskan ke BEI, piutang usaha naik 29,48% melebihi pertumbuhan penjualan, siklus konversi kas memanjang ke 112 hari dari 96 hari.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ALDO",
-   "piutang usaha",
-   "siklus konversi kas",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ALDO_E023A_fe204c96-486b-403b-89aa-a7ec6fcb1c60-20261210173443.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gems-gei-tambah-modal-ke-rp5-miliar-ekspansi-ke-sawit-dan-properti",
-  "category": "Aksi Korporasi",
-  "title": "GEMS: GEI Tambah Modal ke Rp5 Miliar, [Ekspansi] ke Sawit dan Properti",
-  "deck": "Anak usaha GEMS, PT GEMS Energy Indonesia, menaikkan modal disetor jadi Rp5 miliar dan menambah izin usaha ke sektor sawit serta properti, tanpa mengubah porsi kepemilikan 99% GEMS.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GEMS",
-   "GEI",
-   "Anggaran Dasar",
-   "KBLI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GEMS_E019_a90a351e-2c4b-45a7-8043-a946c4fd348c-20261210172944.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "maxi-public-expose-target-penjualan-rp200-miliar-tanpa-dividen",
-  "category": "Aksi Korporasi",
-  "title": "MAXI Public Expose: Target Penjualan Rp200 Miliar, [Tanpa] Dividen",
-  "deck": "Paparan publik tahunan MAXI pada 4 Juni 2026 mengungkap target penjualan Rp200 miliar untuk 2026, capex Rp10 miliar di dua pabrik, dan tanpa pembagian dividen.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MAXI",
-   "Public Expose",
-   "Capex",
-   "Target Penjualan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MAXI_E003_0a5c5e0f-0b50-462b-a95c-e652b224e3be-20261210171520.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "goto-melissa-dan-kevin-alihkan-saham-seri-b-ke-andre-soelistyo",
-  "category": "Aksi Korporasi",
-  "title": "GOTO: Melissa dan Kevin [Alihkan] Saham Seri B ke Andre Soelistyo",
-  "deck": "Melissa Siska Juminto dan Kevin Bryan Aluwi akan mengalihkan seluruh saham Seri B berhak suara multipel mereka, 4,36 miliar lembar, ke Andre Soelistyo. Rasio hak suara 30:1 tidak berubah.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GOTO",
-   "saham seri B",
-   "hak suara multipel",
-   "corporate governance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GOTO_E019_706ce106-923f-497f-92de-dd76c3fcffd1-20261210171252.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi",
-  "category": "BUMN",
-  "title": "Jasa Marga Naik ke Peringkat [2] Keterbukaan Informasi",
-  "deck": "Jasa Marga meraih peringkat kedua kategori BUMN pada Anugerah Keterbukaan Informasi Publik 2026 dengan skor 99,76, mempertahankan status Informatif empat tahun berturut-turut.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/jasa-marga-naik-ke-peringkat-2-keterbukaan-informasi.jpg",
-  "imageV": "mxhjrjcc",
-  "tags": [
-   "Jasa Marga",
-   "BUMN",
-   "Travoy",
-   "Keterbukaan Informasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482995-jasa-marga-perkuat-layanan-informasi-real-time-bagi-pengguna-jalan-tol"
- },
- {
-  "slug": "target-pertumbuhan-6-pemerintah-genjot-ekspor-dan-investasi",
-  "category": "Makroekonomi",
-  "title": "Target Pertumbuhan [6%], Pemerintah Genjot Ekspor dan Investasi",
-  "deck": "Airlangga Hartarto memaparkan data ekonomi dan rencana dagang baru untuk mengejar target pertumbuhan 6 persen, didukung akses pasar Eropa dan AS.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
-  "tags": [
-   "pertumbuhan ekonomi",
-   "investasi",
-   "IEU-CEPA",
-   "ekspor"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7301/menko-airlangga-dorong-kolaborasi-dunia-usaha-untuk-perkuat-sumber-pertumbuhan-ekonomi-baru",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

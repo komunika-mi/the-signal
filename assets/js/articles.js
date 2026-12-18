@@ -3,6 +3,326 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
+  "category": "Aksi Korporasi",
+  "title": "BBMD: Direktur Harun Ansari [Lepas] 100 Saham di LBRE Desember",
+  "deck": "Laporan bulanan registrasi pemegang efek BBMD per 15 Desember 2026 mencatat kepemilikan Direktur Harun Ansari turun 100 lembar saham, sementara porsi saham publik tetap 9,07 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:52:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBMD_E009_1122b69a-2ef2-4f5f-bec6-773826b5c122-20261218175244.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBMD",
+  "tags": [
+   "BBMD",
+   "struktur pemegang saham",
+   "free float",
+   "Bank Mestika Dharma"
+  ],
+  "body": [
+   "PT Bank Mestika Dharma Tbk (BBMD) menyampaikan Laporan Bulanan Registrasi Pemegang Efek (LBRE) untuk periode yang berakhir 15 Desember 2026. Dari seluruh jajaran direksi dan komisaris, hanya kepemilikan Direktur Harun Ansari yang berubah, turun dari 222.300 saham menjadi 222.200 saham, atau berkurang 100 lembar. Direktur dan komisaris lain tidak mengalami perubahan jumlah saham: Achmad S Kartasasmita 509.700 saham, Hendra Halim 496.900 saham, Andy 302.000 saham, Yusri Hadi 284.400 saham, dan Komisaris Indra Halim 149.700 saham. PT Mestika Benua Mas tetap menjadi pemegang saham pengendali dengan 3.658.020.000 saham atau 89,44 persen dari total saham beredar.",
+   "Selisih 100 saham milik Harun Ansari itu berpindah ke kelompok pemegang saham di bawah 5 persen tanpa warkat, yang naik dari 369.139.600 menjadi 369.139.700 saham. Saham treasuri atau saham yang dibeli kembali perseroan tetap di angka 60.965.400 saham (1,49 persen). Dari total 4.090.090.000 saham tercatat, jumlah saham free float atau saham yang beredar bebas di publik naik tipis dari 367.069.500 menjadi 367.069.600 saham, namun persentasenya tetap di 9,07 persen. Jumlah pemegang saham dengan nomor identitas tunggal (SID) juga tidak berubah, tetap 803 investor. Biro Administrasi Efek yang mencatat seluruh data ini adalah PT Raya Saham Registra.",
+   "Dokumen tersebut juga mencantumkan daftar pemilik manfaat akhir atau pengendali tingkat individu BBMD, yaitu enam orang yang masing-masing tercatat memegang 16,67 persen kepemilikan melalui saham langsung: Hendra Halim, Indra Halim, Zulkifli Halim, Yanti Ganda, Nursalim, dan Retno Dewi Tjiupek."
+  ],
+  "fotoAdegan": "Bank employees in uniform assisting customers at a service counter inside a busy branch, daytime light",
+  "takeaway": "Laporan ini netral bagi BBMD, karena satu-satunya perubahan yang tercatat hanya pergeseran 100 lembar saham milik salah satu direktur dari total lebih dari 4 miliar saham beredar, terlalu kecil untuk dibaca sebagai sinyal apa pun soal arah atau kendali perusahaan. Yang tersentuh di sini adalah free float, yaitu porsi saham yang beredar bebas di tangan publik di luar pengendali, direksi, komisaris, dan saham treasuri, karena angka ini dipakai bursa untuk menilai kelayakan sebuah saham tetap tercatat dan mempengaruhi seberapa mudah saham itu diperjualbelikan. Free float BBMD sendiri tidak bergerak dari 9,07 persen meski ada pergeseran kecil tadi. Yang perlu dipantau selanjutnya adalah laporan bulanan berikutnya, untuk melihat apakah pergeseran kepemilikan direktur ini berlanjut menjadi tren atau hanya koreksi administratif sekali waktu.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Perubahan Struktur Pemegang Saham"
+ },
+ {
+  "slug": "transaksi-afiliasi-emas-pinjaman-anak-usaha-capai-83-79-ekuitas",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi EMAS: [Pinjaman] Anak Usaha Capai 83,79% Ekuitas",
+  "deck": "EMAS mengamendemen tiga perjanjian utang US$300 juta ke anak usaha dan menambah pinjaman Rp3,6 triliun ke MMI, efektif 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:45:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_EMAS_E025B_53f9611d-5a54-43ed-808a-b41546cb4226-20261218174513.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EMAS",
+  "tags": [
+   "EMAS",
+   "Transaksi Afiliasi",
+   "Transaksi Material",
+   "Merdeka Gold Resources"
+  ],
+  "body": [
+   "PT Merdeka Gold Resources Tbk (EMAS) mengumumkan empat transaksi afiliasi berupa perjanjian utang piutang dengan empat perusahaan yang dikendalikannya, berlaku efektif sejak 16 Desember 2026. Tiga di antaranya adalah amendemen: Amendemen Keempat atas perjanjian dengan PT Gorontalo Sejahtera Mining (GSM), Amendemen Pertama dengan PT Puncak Emas Tani Sejahtera (PETS), dan Amendemen Pertama dengan PT Pani Bersama Tambang (PBT). Ketiganya masing-masing bernilai US$300 juta, atau setara 83,79 persen dari ekuitas Perseroan berdasarkan laporan keuangan per 30 September 2026. Transaksi keempat adalah perjanjian utang piutang baru dengan PT Merdeka Mining Indonesia (MMI) senilai Rp3,6 triliun, setara 56,29 persen dari ekuitas.",
+   "Keempat lawan transaksi adalah perusahaan terkendali EMAS yang sahamnya dimiliki langsung maupun tidak langsung sebesar 99,99 persen, dan di tiga perusahaan yakni GSM, PETS, dan MMI terdapat anggota direksi yang juga merangkap sebagai direksi Perseroan. Karena kepemilikan di atas 99 persen itu, keempat transaksi masuk kategori yang dikecualikan dari kewajiban menggunakan jasa penilai independen dan tidak memerlukan persetujuan Rapat Umum Pemegang Saham, mengacu pada Pasal 6 ayat (1) huruf a dan huruf d POJK 17/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha.",
+   "Keterbukaan informasi ini diumumkan serentak di situs web Bursa Efek Indonesia, situs resmi Perseroan, dan situs Hong Kong Exchanges and Clearing Limited pada 18 Desember 2026, mengingat EMAS juga tercatat secara sekunder melalui Hong Kong Depositary Receipts di bursa Hong Kong."
+  ],
+  "fotoAdegan": "Excavators loading ore onto haul trucks at an open-pit gold mine in eastern Indonesia, dusty midday light",
+  "takeaway": "Laporan ini netral bagi EMAS karena keempat transaksi adalah pendanaan utang piutang antara Perseroan dan anak usaha yang sahamnya dikuasai hampir penuh, bukan transaksi dengan pihak luar yang bisa mengubah kendali atau mendilusi pemegang saham publik. Yang tersentuh adalah struktur utang dan beban bunga Perseroan: tiga perjanjian senilai US$300 juta masing-masing setara 83,79 persen dari ekuitas, ditambah satu pinjaman Rp3,6 triliun setara 56,29 persen dari ekuitas, nilai yang sangat besar dibanding modal sendiri Perseroan meskipun saldo utang piutang antar grup ini akan saling meniadakan dalam laporan keuangan konsolidasi. Yang perlu dipantau adalah keterbukaan lanjutan soal bunga, jangka waktu, dan tujuan penggunaan dana ini, termasuk kemungkinan kaitannya dengan pembangunan pabrik pengolahan emas di tambang Pani yang diumumkan Perseroan sehari sebelumnya, karena dokumen ini sendiri tidak merinci ketentuan tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Perjanjian utang piutang dengan GSM, PETS, PBT, dan MMI efektif"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pengumuman keterbukaan informasi ke BEI, situs perusahaan, dan HKEX"
+   }
+  ]
+ },
+ {
+  "slug": "obligasi-sukuk-inkp-rp1-32-t-tercatat-di-bei-mulai-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk INKP Rp1,32 T [Tercatat] di BEI Mulai 18 Desember",
+  "deck": "INKP mencatatkan tiga instrumen utang baru di BEI hari ini: obligasi dan sukuk senilai gabungan Rp1,32 triliun serta obligasi dolar US$5,49 juta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:29:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_B011_korporasi_7045301b-969a-497c-8ed2-1239b5544191-20261218172959.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk",
+   "BEI"
+  ],
+  "body": [
+   "PT Indah Kiat Pulp & Paper Tbk (INKP) mulai mencatatkan tiga instrumen utang baru di Bursa Efek Indonesia pada 18 Desember 2026. Ketiganya adalah Obligasi Berkelanjutan VI Tahap IV senilai Rp1.153.365.000.000, Sukuk Mudharabah Berkelanjutan V Tahap IV senilai Rp165.201.000.000, dan Obligasi USD Berkelanjutan III Tahap III senilai US$5.485.000. Obligasi rupiah terbagi dua seri: Seri A Rp1.067.140.000.000 dengan bunga tetap 10,25 persen per tahun bertenor 3 tahun jatuh tempo 17 Desember 2029, dan Seri B Rp86.225.000.000 dengan bunga 10,75 persen bertenor 5 tahun jatuh tempo 17 Desember 2031. Sukuk mudharabah memakai skema bagi hasil dengan nisbah pemegang sukuk 62,43 persen untuk Seri A dan 65,48 persen untuk Seri B, setara indikasi imbal hasil 10,25 persen dan 10,75 persen. Obligasi dolar juga terbagi Seri A US$4.311.000 berbunga 7 persen dan Seri B US$1.174.000 berbunga 7,5 persen, dengan tenor dan jatuh tempo yang sama seperti dua instrumen lainnya.",
+   "Wali amanat untuk ketiga instrumen ini adalah PT Bank KB Indonesia Tbk. Penjaminan emisi obligasi rupiah dipimpin PT Aldiracita Sekuritas Indonesia dengan porsi 63,71 persen, diikuti PT BCA Sekuritas 21,95 persen dan enam sekuritas lain dengan porsi lebih kecil. Untuk sukuk mudharabah, penjamin terbesar adalah PT KB Valbury Sekuritas dengan porsi 35,11 persen, sedangkan untuk obligasi dolar penjamin terbesar adalah PT BCA Sekuritas dengan 41,12 persen. Pembayaran bunga maupun bagi hasil pertama untuk ketiga instrumen dijadwalkan 17 Maret 2027, dibayarkan setiap tiga bulan hingga jatuh tempo masing-masing seri.",
+   "Penerbitan ini merupakan bagian dari skema penawaran umum berkelanjutan yang masing-masing mematok target Rp10 triliun untuk Obligasi VI dan Sukuk Mudharabah V, serta US$100 juta untuk Obligasi USD III. Dengan tahap IV ini, total obligasi VI yang sudah diterbitkan dari empat tahap mencapai sekitar Rp6,06 triliun, sukuk mudharabah V sekitar Rp4,81 triliun, dan obligasi USD III sekitar US$34,77 juta, masih jauh dari pagu masing-masing skema."
+  ],
+  "fotoAdegan": "Workers inspecting large rolls of paper at an industrial pulp and paper mill, machinery in background, morning light",
+  "takeaway": "Laporan ini netral bagi INKP, karena isinya hanya tahap administratif pencatatan resmi di bursa atas obligasi dan sukuk yang hasil penjatahannya sudah diberitakan sejak 14 Desember, tanpa ada angka atau keputusan baru yang mengubah pandangan soal kemampuan keuangan perusahaan. Yang tersentuh adalah utang berbunga perusahaan, karena mulai hari ini INKP resmi menanggung kewajiban bunga dan bagi hasil berkala atas pinjaman baru ini sampai jatuh tempo pada 2029 dan 2031, dan pelaku pasar memperhatikan pos ini karena menambah beban tetap yang harus dibayar perusahaan setiap tiga bulan. Yang perlu dipantau berikutnya adalah pembayaran bunga dan bagi hasil pertama pada 17 Maret 2027, serta kemungkinan tahap penerbitan selanjutnya mengingat pagu skema berkelanjutan Rp10 triliun untuk obligasi dan sukuk, serta US$100 juta untuk obligasi dolar, baru terpakai sebagian.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pencatatan Awal Obligasi/Sukuk Korporasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pencatatan obligasi, sukuk, dan obligasi USD di BEI"
+   },
+   {
+    "tanggal": "2027-03-17",
+    "acara": "Pembayaran bunga/bagi hasil pertama"
+   },
+   {
+    "tanggal": "2029-12-17",
+    "acara": "Jatuh tempo Seri A obligasi, sukuk, dan obligasi USD"
+   },
+   {
+    "tanggal": "2031-12-17",
+    "acara": "Jatuh tempo Seri B obligasi, sukuk, dan obligasi USD"
+   }
+  ]
+ },
+ {
+  "slug": "koka-siapkan-kantor-cabang-di-sudan-registrasi-sudah-terbit",
+  "category": "Aksi Korporasi",
+  "title": "KOKA Siapkan Kantor Cabang di Sudan: [Registrasi] Sudah Terbit",
+  "deck": "KOKA menerima bukti registrasi kantor cabang di Sudan pada 17 Desember 2026, tapi operasional komersialnya belum dimulai.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:14:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KOKA_E019_07b20321-a738-4dc9-b984-fbc50df39e97-20261218171458.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KOKA",
+  "tags": [
+   "KOKA",
+   "ekspansi usaha",
+   "kantor cabang",
+   "Sudan"
+  ],
+  "body": [
+   "PT Koka Indonesia Tbk (KOKA) mengumumkan bahwa pada 17 Desember 2026 perusahaan menerima bukti registrasi resmi atas pembukaan kantor cabang di Sudan. Registrasi ini terbit setelah Perseroan menyelesaikan pengurusan dan pemenuhan persyaratan administratif sesuai ketentuan yang berlaku di Sudan. Kantor cabang tersebut akan menempati lokasi berdasarkan perjanjian sewa, bukan milik sendiri.",
+   "Perseroan menyebut pembukaan kantor cabang ini sebagai bagian dari strategi pengembangan usaha, terutama untuk memperkuat kegiatan pemasaran, memperluas jaringan usaha, dan membuka peluang kerja sama bisnis di pasar Sudan. KOKA, yang bergerak di bidang jasa konstruksi gedung industri, bangunan sipil, dan gedung hunian, berharap langkah ini memperluas jangkauan pasarnya hingga ke tingkat internasional.",
+   "Hingga tanggal keterbukaan informasi ini disampaikan, 18 Desember 2026, kantor cabang di Sudan belum beroperasi secara komersial. Perseroan menyatakan waktu mulai beroperasi akan ditentukan kemudian dengan mempertimbangkan kesiapan operasional serta pemenuhan ketentuan dan perizinan yang berlaku. Dokumen keterbukaan ini ditandatangani oleh Corporate Secretary KOKA, Ameera Najma Salsabila."
+  ],
+  "fotoAdegan": "Exterior of a modest commercial office building along a dusty African city street, midday sun, pedestrians and parked cars passing by",
+  "takeaway": "Laporan ini condong netral karena statusnya baru tahap persiapan: kantor cabang di Sudan baru mengantongi bukti registrasi, belum beroperasi secara komersial, dan dokumen ini tidak menyebut nilai investasi atau proyeksi pendapatan dari langkah ini. Pos kinerja yang berpotensi tersentuh ke depan adalah arus kas, yaitu catatan uang yang keluar masuk dari kegiatan usaha, karena membuka cabang baru biasanya butuh modal kerja di muka sebelum mendatangkan pendapatan. Yang perlu dipantau adalah kapan Perseroan mengumumkan tanggal pasti mulai beroperasi secara komersial, sebab dokumen ini hanya menyebut waktunya akan ditentukan kemudian sambil menunggu kesiapan operasional dan izin yang masih diperlukan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya TERKAIT PERSIAPAN PEMBUKAAN KANTOR CABANG PERSEROAN DI SUDAN"
+ },
+ {
+  "slug": "dividen-tambahan-srtg-rp147-47-saham-cair-13-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Tambahan SRTG Rp147,47/Saham, [Cair] 13 Januari 2027",
+  "deck": "RUPSLB SRTG 16 Desember 2026 menyetujui dividen tunai final tambahan Rp2 triliun atau Rp147,47 per saham, dibayarkan 13 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:13:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SRTG_E0X3_f142ab0d-b6bd-4d69-aa2c-b7a446574a8b-20261218171325.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRTG",
+  "tags": [
+   "SRTG",
+   "dividen",
+   "RUPSLB",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Saratoga Investama Sedaya Tbk (SRTG) mengumumkan pembagian dividen tunai final tambahan untuk tahun buku 2025 sebesar Rp2 triliun, atau setara Rp147,47 per saham. Keputusan ini merupakan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar pada 16 Desember 2026, berupa perubahan atas penetapan penggunaan laba bersih perseroan. Dividen tambahan ini menyusul dividen final tahun buku 2025 yang sudah dibayarkan perseroan pada 12 Juni 2026 sebesar Rp1.399.697.738.570, atau Rp103,3 per saham.",
+   "Jadwal pembagian sudah ditetapkan. Saham SRTG akan cum dividen di pasar reguler dan negosiasi pada 28 Desember 2026, lalu masuk masa ex dividen mulai 29 Desember 2026. Di pasar tunai, cum dividen jatuh pada 30 Desember 2026 dan ex dividen pada 4 Januari 2027. Pemegang saham yang berhak menerima dividen ini adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada 30 Desember 2026 pukul 16.15 WIB, dengan pembayaran dijadwalkan pada 13 Januari 2027. Perseroan juga meminta wajib pajak badan dalam negeri yang belum menyerahkan NPWP ke KSEI untuk melakukannya paling lambat 6 Januari 2027.",
+   "Keputusan dividen ini didasarkan pada laporan keuangan per 31 Desember 2025, dengan laba bersih yang diatribusikan kepada entitas induk sebesar Rp7,32 triliun. Saldo laba ditahan yang tidak dibatasi tercatat Rp53,13 triliun, sementara total ekuitas perseroan mencapai Rp58,89 triliun."
+  ],
+  "fotoAdegan": "A modern high-rise office tower in Jakarta's business district, pedestrians and taxis below, late afternoon light",
+  "takeaway": "Laporan ini POSITIF bagi pemegang saham Saratoga, karena dividen tambahan Rp2 triliun ini datang di atas dividen final yang sudah dibayarkan Juni lalu, sehingga total dana yang dibagikan dari laba bersih tahun buku 2025 sekitar Rp7,32 triliun menjadi cukup besar, tanda arus kas perusahaan longgar. Dividen ini diambil dari saldo laba ditahan, yaitu pos di neraca yang menyimpan akumulasi laba yang belum dibagikan sejak tahun-tahun sebelumnya; begitu Rp2 triliun ini keluar sebagai kas ke pemegang saham, ekuitas dan kas perseroan berkurang sejumlah itu, tapi dibandingkan saldo laba ditahan Rp53,13 triliun dan total ekuitas Rp58,89 triliun, pengurangan ini masih kecil. Yang perlu dipantau selanjutnya adalah tanggal pencatatan pemegang saham pada 30 Desember 2026 pukul 16.15 WIB yang menentukan siapa berhak menerima dividen ini, serta realisasi pembayaran pada 13 Januari 2027.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Dividen Tunai",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Penyampaian jadwal dividen tambahan ke Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen pasar tunai; tanggal pencatatan pemegang saham (DPS)"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Batas akhir penyerahan NPWP ke KSEI"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pembayaran dividen tunai final tambahan"
+   }
+  ]
+ },
+ {
+  "slug": "koreksi-lrpd-mpro-dana-ipo-97-44-terserap-sisa-rp4-m",
+  "category": "Aksi Korporasi",
+  "title": "Koreksi LRPD MPRO: Dana IPO [97,44%] Terserap, Sisa Rp4 M",
+  "deck": "MPRO mengoreksi LRPD periode 30 Juni 2026: dari dana bersih IPO Rp156,35 miliar, sudah terealisasi Rp152,34 miliar (97,44%), sisa Rp4,01 miliar disimpan di deposito Bank Mayapada.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:02:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MPRO_E022_36764da8-c851-4fc0-a431-825e87520296-20261218170225.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPRO",
+  "tags": [
+   "MPRO",
+   "LRPD",
+   "penggunaan dana IPO",
+   "properti"
+  ],
+  "body": [
+   "PT Maha Properti Indonesia Tbk (MPRO) menyampaikan koreksi atas Laporan Realisasi Penggunaan Dana (LRPD) hasil penawaran umum perdana (IPO) saham untuk periode yang berakhir 30 Juni 2026. Koreksi ini merevisi laporan sebelumnya bernomor 035R/MPRO/IDX/OJK/IX/2026 yang terbit 24 September 2026, dan disampaikan ke Otoritas Jasa Keuangan pada 16 Desember 2026 melalui surat bernomor 064/MPRO/IDX/OJK/XII/2026, ditandatangani Iwan Kurniawan selaku Direktur dan Corporate Secretary. Dari total dana hasil IPO sebesar Rp164,18 miliar yang efektif sejak 9 Oktober 2018, setelah dipotong biaya penawaran umum Rp7,83 miliar, dana bersih yang tersedia adalah Rp156,35 miliar.",
+   "Berdasarkan rencana penggunaan dana hasil RUPS perubahan pertama yang disetujui 3 September 2024, hingga 30 Juni 2026 perseroan telah merealisasikan Rp152,34 miliar atau 97,44% dari rencana tersebut, menyisakan Rp4,01 miliar yang belum digunakan. Rinciannya, proyek Apartemen Apsara Tower 1 sudah rampung 100% senilai Rp53,39 miliar sesuai rencana. Modal kerja operasional perseroan terealisasi Rp75,97 miliar dari rencana Rp78,93 miliar, meleset 1,89% dan masih menyisakan Rp2,96 miliar. Adapun proyek Simprug Signature yang dijalankan lewat PT Trixindo Selaras terealisasi Rp22,99 miliar dari rencana Rp24,04 miliar, berselisih 0,67% dengan sisa Rp1,05 miliar.",
+   "Sisa dana Rp4,01 miliar yang belum terpakai itu untuk sementara ditempatkan dalam deposito di Bank Mayapada, pihak yang berelasi dengan MPRO, dengan tingkat bunga 6% per tahun dan jangka waktu penempatan satu bulan. Perseroan menargetkan seluruh dana tersebut terealisasi penuh paling lambat 31 Desember 2027, dan menyatakan bahwa laporan ini belum merupakan LRPD terakhir sehingga masih akan ada laporan lanjutan di periode berikutnya."
+  ],
+  "fotoAdegan": "Construction workers on scaffolding at a mid-rise apartment building site in Jakarta, overcast afternoon light, cranes in background.",
+  "takeaway": "Laporan ini netral bagi MPRO karena intinya hanya mengoreksi data administratif, sementara substansinya menunjukkan progres penyerapan dana IPO yang tinggi, 97,44% dari dana bersih Rp156,35 miliar sudah terpakai sampai akhir Juni 2026. Yang tersentuh adalah arus kas investasi, yakni dana dari pasar modal yang dibelanjakan untuk proyek properti dan modal kerja operasional, bukan laba atau jumlah saham beredar, sehingga tidak langsung mengubah laba per saham. Yang patut dicermati adalah penempatan sisa dana Rp4,01 miliar di deposito Bank Mayapada, bank yang berstatus pihak berelasi dengan MPRO, karena transaksi dengan pihak terafiliasi biasanya mendapat pengawasan lebih ketat dari regulator. Yang perlu dipantau berikutnya adalah realisasi penuh seluruh dana yang ditargetkan rampung paling lambat 31 Desember 2027, mengingat perusahaan sendiri menyatakan laporan ini belum menjadi LRPD terakhir sehingga masih akan ada laporan susulan.",
+  "sentimen": "netral",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Target penyelesaian realisasi penggunaan dana IPO"
+   }
+  ]
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-bbri-rp140-efektif-4-jan",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen BBRI Rp140, Efektif 4 Jan",
+  "deck": "Maybank Sekuritas (ZP) menyesuaikan harga pelaksanaan dan rasio konversi waran BBRIZPCH7A dan BBRIZPCM7A menyusul dividen interim BBRI Rp140 per saham, efektif 4-7 Januari 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:00:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_bd7fe116-0fc8-4d0c-a1b7-43b97f97320f-20261218170001.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "BBRI",
+   "waran terstruktur",
+   "dividen interim"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP) mengumumkan penyesuaian syarat dan ketentuan dua waran terstruktur yang diterbitkannya, BBRIZPCH7A dan BBRIZPCM7A, menyusul pengumuman PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) pada 18 Desember 2026 soal pembagian dividen interim tahun buku 2026 sebesar Rp140 per saham. Penyesuaian berupa perubahan harga pelaksanaan (exercise price) dan rasio konversi (exercise ratio) kedua waran tersebut.",
+   "Sesuai syarat dan ketentuan dalam Bagian 3.8 Prospektus tertanggal 11 April 2025 serta term sheet BBRIZPCH7A dan BBRIZPCM7A, harga pelaksanaan dan rasio konversi baru dihitung dengan rumus yang membandingkan harga perdagangan terakhir BBRI pada cum-date dengan dividen tunai Rp140 per saham. Maybank Sekuritas belum mencantumkan angka harga pelaksanaan dan rasio konversi baru secara pasti, sebab keduanya baru bisa dihitung setelah harga penutupan BBRI pada cum-date diketahui.",
+   "Penyesuaian ini berlaku efektif pada tanggal ex-dividen, yakni 4 Januari 2026 untuk transaksi di pasar reguler dan negosiasi, serta 7 Januari 2026 untuk pasar tunai. Maybank Sekuritas juga mencantumkan catatan bahwa penyesuaian berpotensi tidak dilakukan apabila berdasarkan kebijakan penerbit sendiri, tanpa batasan dan tanpa kewajiban apa pun kepada pemegang waran terstruktur, penerbit menilai tidak ada penyesuaian yang diperlukan."
+  ],
+  "fotoAdegan": "Financial district skyline in Jakarta at sunset, office towers reflecting orange light, cars passing on a busy street below",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas selaku penerbit waran, sebab penyesuaian harga pelaksanaan dan rasio konversi BBRIZPCH7A serta BBRIZPCM7A ini murni mengikuti rumus baku yang sudah diatur sejak penerbitan waran, bukan keputusan bisnis baru. Yang disesuaikan adalah harga pelaksanaan, yaitu harga yang harus dibayar pemegang waran untuk menukarnya jadi saham BBRI, dan rasio konversi, yaitu jumlah waran yang dibutuhkan untuk mendapat satu saham, karena dividen tunai Rp140 per saham otomatis mengurangi nilai saham acuan begitu tanggal cum dividen lewat sehingga nilai waran perlu dikoreksi agar pemegangnya tidak dirugikan. Besaran pasti harga dan rasio baru belum bisa dihitung sekarang karena rumusnya bergantung pada harga penutupan BBRI di hari cum dividen. Yang perlu dipantau adalah tanggal efektif penyesuaian pada 4 Januari 2026 untuk pasar reguler dan negosiasi serta 7 Januari 2026 untuk pasar tunai, mengingat penerbit tetap berhak membatalkan penyesuaian ini atas kebijakannya sendiri tanpa kewajiban apa pun kepada pemegang waran.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Terkait Penyesuaian Syarat Ketentuan WT BBRI",
+  "jadwal": [
+   {
+    "tanggal": "2026-01-04",
+    "acara": "Efektif penyesuaian waran di pasar reguler dan negosiasi (ex dividen)"
+   },
+   {
+    "tanggal": "2026-01-07",
+    "acara": "Efektif penyesuaian waran di pasar tunai (ex dividen)"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-bmri-rp129-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen BMRI Rp129/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "RHB Sekuritas menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur BMRI menyusul dividen tunai BMRI Rp129 per saham senilai Rp12,04 triliun, dibayar 15 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:38:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_d4828251-49b8-4388-a39b-4b926412ff74-20261218163854.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "BMRI",
+   "dividen",
+   "waran terstruktur"
+  ],
+  "body": [
+   "RHB Sekuritas Indonesia (DR), penerbit Waran Terstruktur dengan saham acuan Bank Mandiri (BMRI), mengumumkan penyesuaian syarat dan ketentuan waran tersebut menyusul rencana BMRI membagikan dividen tunai untuk tahun buku 2026. Keputusan dividen ini diambil direksi BMRI pada 17 Desember 2026 dan telah disetujui dewan komisaris, dengan total dividen Rp12.039.999.999.828, setara Rp129 per saham.",
+   "Jadwal pembagian dividen BMRI yang menjadi dasar penyesuaian ini meliputi tanggal efektif 17 Desember 2026, cum dividen di pasar reguler dan negosiasi pada 30 Desember 2026, lalu ex dividen pada 4 Januari 2027. Di pasar tunai, cum dividen jatuh pada 6 Januari 2027 dan ex dividen pada 7 Januari 2027. Daftar pemegang saham yang berhak menerima dividen ditetapkan 6 Januari 2027 pukul 16.00 WIB, dengan pembayaran dividen paling lambat 15 Januari 2027.",
+   "Sesuai Term Sheet dan Prospektus Bagian 3 Waran Terstruktur BMRI, rasio pelaksanaan dan harga pelaksanaan waran akan dihitung ulang memakai rumus yang melibatkan harga penutupan saham BMRI pada hari terakhir diperdagangkan secara cum-dividen, nilai dividen per saham, serta rasio dan harga pelaksanaan yang berlaku sebelum tanggal ex-dividen. RHB Sekuritas juga mencantumkan bahwa penyesuaian ini bisa saja tidak dilakukan apabila penerbit, atas kebijaksanaannya sendiri, menilai penyesuaian tidak diperlukan, tanpa kewajiban apa pun kepada pemegang waran."
+  ],
+  "fotoAdegan": "Brokerage employees at trading desks in a Jakarta office, phones to their ears, rows of blurred monitors in the distance",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia karena penyesuaian waran murni mengikuti rumus baku yang sudah tercantum di prospektus sejak awal penerbitan, dipicu oleh aksi dividen BMRI selaku saham acuan, bukan keputusan bisnis baru dari RHB sendiri. Yang tersentuh hanya harga pelaksanaan dan rasio pelaksanaan waran, bukan ekuitas atau laba RHB, karena saham BMRI biasanya turun harga sebesar nilai dividennya begitu masuk periode ex-dividen, sehingga rasio dan harga pelaksanaan waran ikut diturunkan sepadan agar nilai hak pemegang waran tidak tergerus oleh penurunan harga acuan itu. Yang perlu dipantau berikutnya adalah harga penutupan BMRI pada hari cum-dividen terakhir yaitu 30 Desember 2026 di pasar reguler, karena angka itulah yang dipakai menghitung rasio dan harga pelaksanaan baru, serta tanggal recording date 6 Januari 2027 pukul 16.00 dan pembayaran dividen paling lambat 15 Januari 2027 yang menandai rampungnya proses ini.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Terkait Penyesuaian Syarat Ketentuan WT BMRI",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal efektif penyesuaian waran"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen BMRI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen BMRI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen BMRI di pasar tunai, recording date pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen BMRI di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Batas akhir pembayaran dividen BMRI"
+   }
+  ]
+ },
+ {
   "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
   "category": "Industri",
   "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
@@ -16827,8 +17147,8 @@ var ARTICLES = [
  {
   "slug": "suspensi-wika-lanjut-8-desember-gagal-bayar-kupon-ke-21",
   "category": "Aksi Korporasi",
-  "title": "Suspensi WIKA Lanjut 8 Desember: [Gagal Bayar] Kupon ke-21",
-  "deck": "BEI melanjutkan suspensi saham WIKA di seluruh pasar setelah perseroan menunda bunga ke-21 obligasi dan bagi hasil sukuk yang jatuh tempo 8 Desember 2026.",
+  "title": "Suspensi WIKA Lanjut 18 Desember: [Gagal Bayar] Obligasi Seri 2020",
+  "deck": "BEI melanjutkan suspensi saham WIKA sejak 18 Desember 2026 setelah perseroan kembali menunda bunga obligasi dan bagi hasil sukuk mudharabah seri 2020.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T15:59:42",
@@ -16837,20 +17157,29 @@ var ARTICLES = [
   "emiten": "WIKA",
   "tags": [
    "WIKA",
-   "suspensi",
-   "gagal bayar obligasi",
-   "sukuk mudharabah"
+   "Suspensi Saham",
+   "Gagal Bayar Obligasi",
+   "Sukuk Mudharabah"
   ],
   "body": [
-   "Bursa Efek Indonesia (BEI) memutuskan melanjutkan penghentian sementara perdagangan saham PT Wijaya Karya (Persero) Tbk (WIKA) di seluruh pasar, berlaku sejak sesi pertama perdagangan 8 Desember 2026. Alasan yang tercatat dalam pengumuman bursa adalah tidak membayar kupon bunga, dan suspensi ini berlaku hingga ada pengumuman lebih lanjut dari BEI.",
-   "Berdasarkan surat Kustodian Sentral Efek Indonesia (KSEI) nomor KSEI-8938/DIR/1226 tanggal 7 Desember 2026, WIKA menunda pembayaran bunga ke-21 Obligasi Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 Seri C (WIKA02CCN1) dan bagi hasil ke-21 Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 Seri C (SMWIKA02CCN1). Kedua pembayaran itu semula dijadwalkan cair pada 8 Desember 2026.",
-   "Dalam pengumumannya, BEI secara eksplisit menyebut penundaan pembayaran ini mengindikasikan adanya permasalahan pada kelangsungan usaha WIKA. Bursa meminta semua pihak terkait untuk terus memperhatikan keterbukaan informasi yang disampaikan perseroan, menandakan belum ada kepastian kapan saham WIKA bisa kembali diperdagangkan."
+   "Bursa Efek Indonesia (BEI) kembali melanjutkan penghentian sementara perdagangan saham PT Wijaya Karya (Persero) Tbk (WIKA) di seluruh pasar, berlaku sejak sesi pertama perdagangan 18 Desember 2026. Penyebabnya, perseroan menunda pembayaran bunga ke-24 tiga seri Obligasi Berkelanjutan I Wijaya Karya Tahap I Tahun 2020, yaitu Seri A (WIKA01ACN1), Seri B (WIKA01BCN1), dan Seri C (WIKA01CCN1), sekaligus bagi hasil ke-23 Sukuk Mudharabah Berkelanjutan I seri B (SMWIKA01BCN1) dan bagi hasil ke-24 seri C (SMWIKA01CCN1). Kelima pembayaran itu semula dijadwalkan cair pada 18 Desember 2026, berdasarkan surat Kustodian Sentral Efek Indonesia (KSEI) nomor KSEI-9222/DIR/1226 tanggal 17 Desember 2026.",
+   "Ini merupakan penundaan pembayaran kedua dalam waktu kurang dari dua pekan. Sebelumnya, BEI melanjutkan suspensi saham WIKA sejak 8 Desember 2026 setelah perseroan menunda bunga ke-21 Obligasi Berkelanjutan II Wijaya Karya Tahap I Tahun 2021 Seri C beserta bagi hasil sukuk mudharabah seri yang sama. Suspensi di seluruh pasar yang dimulai 8 Desember itu belum pernah dicabut, dan dengan gagal bayar baru ini BEI menegaskan kembali bahwa penghentian perdagangan berlanjut hingga ada pengumuman lebih lanjut.",
+   "BEI secara eksplisit menyatakan, seperti pada pengumuman sebelumnya, bahwa penundaan pembayaran ini mengindikasikan adanya permasalahan pada kelangsungan usaha WIKA. Bursa meminta semua pihak terkait untuk terus memperhatikan keterbukaan informasi yang disampaikan perseroan."
   ],
   "fotoAdegan": "Idle construction cranes and stacked rebar at a quiet building site under an overcast sky, no workers visible",
-  "takeaway": "Laporan ini negatif bagi WIKA, karena suspensi berlanjut akibat gagal bayar kupon obligasi dan bagi hasil sukuk yang berulang dalam sebulan terakhir, menunjukkan tekanan arus kas perseroan belum teratasi. Pos yang tersentuh adalah arus kas dan beban bunga, karena kupon adalah bunga rutin yang wajib dibayar ke pemegang obligasi, dan ketidakmampuan membayarnya berarti kas perseroan tak cukup menutupi kewajiban jangka pendek, yang bisa memicu kreditor lain menagih pelunasan lebih cepat. Yang perlu dipantau selanjutnya adalah Rapat Umum Pemegang Obligasi (RUPO) yang menurut pemberitaan kami sebelumnya dijadwalkan 30 Desember 2026, serta pengumuman BEI berikutnya soal kapan saham WIKA bisa kembali diperdagangkan.",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena gagal bayar yang semula hanya menyentuh satu seri obligasi kini meluas ke tiga seri obligasi dan dua seri sukuk sekaligus, pertanda masalah kas bukan kejadian sekali saja melainkan pola berulang di berbagai instrumen utang perseroan. Pos yang tersentuh adalah arus kas dan beban bunga, sebab kupon obligasi dan bagi hasil sukuk adalah kewajiban rutin ke pemegang surat utang, dan ketidakmampuan membayarnya di banyak seri sekaligus menunjukkan kas perseroan tidak cukup menutupi kewajiban jangka pendek, yang berisiko memicu kreditor lain menagih pelunasan lebih cepat. Yang perlu dipantau selanjutnya adalah Rapat Umum Pemegang Obligasi (RUPO) yang menurut pemberitaan kami sebelumnya dijadwalkan 30 Desember 2026, serta pengumuman BEI berikutnya soal kapan saham WIKA bisa kembali diperdagangkan.",
   "sentimen": "negatif",
   "peristiwa": "suspensi",
-  "judulIdx": "Penghentian Sementara Perdagangan Efek"
+  "judulIdx": "Penghentian Sementara Perdagangan Efek",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T17:40:07",
+    "ringkas": "WIKA kembali gagal bayar, kali ini bunga tiga seri obligasi dan bagi hasil dua seri sukuk tahun 2020, suspensi berlanjut 18 Desember.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIKA_B007_c220ebef-03f7-40f1-b000-39f19f547b57-20261218174008.pdf",
+    "judulIdx": "Penghentian Sementara Perdagangan Efek"
+   }
+  ],
+  "diperbarui": "2026-12-18T17:40:07"
  },
  {
   "slug": "public-expose-pipa-11-des-laba-usaha-positif-rights-issue",
@@ -40519,8 +40848,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-asjt-16-desember-2026-e-proxy-via-easy-ksei",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ASJT 16 Desember: [Agenda] Ubah AD dan Pengurus",
-  "deck": "Pemanggilan resmi RUPSLB ASJT 16 Desember 2026 membuka agendanya: perubahan anggaran dasar menyesuaikan klasifikasi usaha dan pergantian susunan direksi-komisaris.",
+  "title": "RUPSLB ASJT 16 Desember: [Direktur] Oktia Hendra Disetujui, AD Diubah",
+  "deck": "RUPSLB ASJT 16 Desember 2026 menyetujui perubahan anggaran dasar menyesuaikan KBLI dan mengangkat Oktia Hendra sebagai direktur baru, disetujui bulat oleh pemegang saham yang hadir.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T13:28:05",
@@ -40530,16 +40859,17 @@ var ARTICLES = [
   "tags": [
    "ASJT",
    "RUPSLB",
-   "Perubahan Anggaran Dasar",
-   "Pergantian Pengurus"
+   "Direksi",
+   "Anggaran Dasar"
   ],
   "body": [
-   "PT Asuransi Jasa Tania Tbk (ASJT) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 24 November 2026, yang untuk pertama kalinya membuka agenda rapat. Ada dua mata acara. Pertama, perubahan anggaran dasar Perseroan, khususnya menyesuaikan maksud, tujuan, dan kegiatan usaha di Pasal 3 ayat (1) dengan nomenklatur baru Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) yang merujuk pada Peraturan Badan Pusat Statistik Nomor 6 Tahun 2026. Kedua, perubahan susunan pengurus Perseroan, yakni anggota Direksi dan Dewan Komisaris. Dokumen ini belum menyebut nama calon pengganti pengurus; riwayat hidup mereka baru akan tersedia paling lambat saat rapat berlangsung.",
-   "Rapat tetap digelar Rabu, 16 Desember 2026 pukul 14.00 WIB di Kantor Pusat Perseroan, Gedung Agro Plaza Lantai 9, Jalan H.R. Rasuna Said, Jakarta Selatan, sebagaimana dijadwalkan sebelumnya. Pemegang saham yang berhak hadir adalah mereka yang tercatat di Daftar Pemegang Saham atau rekening efek Penitipan Kolektif KSEI per penutupan perdagangan Senin, 23 November 2026. Pemberian kuasa elektronik lewat sistem eASY.KSEI kini resmi dibuka sejak tanggal pemanggilan ini, 24 November 2026, hingga satu hari kerja sebelum rapat, yaitu Selasa, 15 Desember 2026.",
-   "Dokumen baru ini juga menambahkan rincian teknis yang belum ada sebelumnya. Perseroan hanya menyediakan 10 kursi bagi pemegang saham atau kuasanya yang ingin hadir fisik, dengan kuota diberikan berdasarkan registrasi awal ke Divisi Corporate Secretary. Pemegang saham yang tidak kebagian kursi disarankan memberi kuasa kepada penerima kuasa independen yang ditunjuk Perseroan. Materi rapat bisa diunduh di situs www.jastan.co.id sejak tanggal pemanggilan ini. Notaris yang ditunjuk adalah Aulia Taufani, S.H., dengan biro administrasi efek PT Adimitra Jasa Korpora."
+   "PT Asuransi Jasa Tania Tbk (ASJT) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 16 Desember 2026, dengan menyetujui kedua agenda yang diajukan. Pemegang saham yang hadir, mewakili 1.089.354.153 saham atau 77,81 persen dari total 1.400.000.000 saham dengan hak suara, menyetujui secara bulat tanpa suara menolak atau abstain.",
+   "Agenda pertama mengubah Pasal 3 Ayat (1) Anggaran Dasar Perseroan, dari sebelumnya berbunyi bergerak di bidang Asuransi Non Jiwa Konvensional menjadi Asuransi Umum Konvensional dengan kode KBLI 65121, menyesuaikan nomenklatur usaha dengan Peraturan BPS Nomor 6 Tahun 2026. Agenda kedua mengangkat Oktia Hendra sebagai direktur baru Perseroan, dengan masa jabatan sejak penutupan rapat ini hingga penutupan RUPS Tahunan untuk tahun buku 2030. Ia baru bisa menjalankan tugas setelah dinyatakan lulus penilaian kemampuan dan kepatutan oleh OJK.",
+   "Dengan penambahan ini, susunan Direksi ASJT menjadi Sugeng Sudibjo sebagai Direktur Utama, serta Arifia Indah Liany, Hasbi Ashsiddiqi, dan Oktia Hendra sebagai Direktur. Dewan Komisaris tetap terdiri dari Memed Wiramihardja sebagai Komisaris Utama merangkap Komisaris Independen, Setia Dharma Sebayang sebagai Komisaris, dan Jadi Haposan Manurung sebagai Komisaris Independen.",
+   "Keputusan ini merupakan kelanjutan dari pemanggilan resmi RUPSLB yang diterbitkan Perseroan pada 24 November 2026, setelah pemberitahuan agenda ke OJK pada 2 November 2026 dan pengumuman awal pada 9 November 2026. Rapat berlangsung di Gedung Agro Plaza Lantai 9, Jalan HR Rasuna Said, Jakarta Selatan, dipimpin oleh notaris Aulia Taufani, S.H., dengan hasil dituangkan dalam Akta Berita Acara Rapat Nomor 42 tertanggal 16 Desember 2026. Salinan akta tersebut masih dalam proses penyelesaian di kantor notaris."
   ],
   "fotoAdegan": "Empty modern boardroom with rows of chairs facing a podium, soft morning light through glass windows",
-  "takeaway": "Pemanggilan ini netral bagi Perseroan karena kedua agendanya bersifat administratif dan tata kelola, menyesuaikan klasifikasi usaha dengan aturan baru dan mengganti pengurus, tanpa menyentuh modal, utang, atau pembagian keuntungan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang berubah dari agenda ini, berbeda dari RUPSLB yang biasanya membahas right issue atau dividen yang langsung memengaruhi nilai kepemilikan pemegang saham. Pergantian pengurus tetap layak dipantau karena arah strategi Perseroan ke depan bisa dipengaruhi oleh siapa yang duduk di Direksi dan Komisaris yang baru. Yang perlu diperhatikan berikutnya adalah pelaksanaan RUPSLB pada 16 Desember 2026, termasuk nama pengurus baru yang baru akan diumumkan lewat riwayat hidup calon saat rapat berlangsung.",
+  "takeaway": "Hasil RUPSLB ini netral bagi Asuransi Jasa Tania karena kedua keputusannya bersifat administratif, menyesuaikan nomenklatur bidang usaha dengan aturan KBLI terbaru dan menambah satu direktur baru, tanpa menyentuh modal atau pembagian keuntungan ke pemegang saham. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang berubah dari keputusan ini, karena jumlah saham tetap di 1,4 miliar lembar dan rapat hanya mengubah pasal anggaran dasar serta susunan pengurus. Yang perlu dipantau berikutnya adalah proses penilaian kemampuan dan kepatutan oleh OJK yang harus dilalui Oktia Hendra sebelum resmi menjalankan tugas sebagai direktur, serta penyelesaian salinan akta notaris Nomor 42 tertanggal 16 Desember 2026 yang hingga kini masih dalam proses.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -40558,7 +40888,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-16",
-    "acara": "Pelaksanaan RUPSLB"
+    "acara": "RUPSLB menyetujui perubahan AD dan Oktia Hendra jadi direktur"
    }
   ],
   "pembaruan": [
@@ -40567,9 +40897,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB ASJT membuka agendanya: ubah anggaran dasar (KBLI) dan ganti direksi-komisaris, kuota kursi fisik dibatasi 10.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ASJT_E002_86862f01-e494-473f-ab32-840c3e3f1da5-20261124144053.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-18T17:31:23",
+    "ringkas": "RUPSLB ASJT menyetujui perubahan anggaran dasar sesuai KBLI baru dan mengangkat Oktia Hendra sebagai direktur baru, disetujui bulat pemegang saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ASJT_E013_e1ee9ab5-1233-4556-a263-6f17fd197f13-20261218173125.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T14:40:52"
+  "diperbarui": "2026-12-18T17:31:23"
  },
  {
   "slug": "kkp-targetkan-40-000-kolam-budi-daya-ikan-hingga-2029",
@@ -138965,8 +139301,8 @@ var ARTICLES = [
  {
   "slug": "gsmf-tunda-jadwal-pmthmetd-tahap-ii-ke-kuartal-iv-2026",
   "category": "Aksi Korporasi",
-  "title": "GSMF Tunda Jadwal [PMTHMETD] Tahap II ke Kuartal IV 2026",
-  "deck": "Equity Development Investment menggeser rencana penambahan modal tanpa hak memesan efek terlebih dahulu Tahap II dari akhir September ke kuartal IV 2026, tanpa mengubah nilai maupun pihak penyetor modal.",
+  "title": "PMTHMETD Tahap II GSMF: [Terbit] 193,2 Juta Saham pada 29 Desember",
+  "deck": "Equity Development Investment memastikan tanggal pelaksanaan PMTHMETD Tahap II pada 29 Desember 2026, menerbitkan 193.226.100 saham baru seharga Rp100 per saham dari penyetoran pengendali EGIL.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 September 2026",
   "isoDate": "2026-09-22T18:18:03",
@@ -138975,18 +139311,39 @@ var ARTICLES = [
   "emiten": "GSMF",
   "tags": [
    "GSMF",
-   "PMTHMETD",
-   "penambahan modal",
-   "rights issue"
+   "PMTHMETD Tahap II",
+   "Penambahan Modal",
+   "Dilusi Saham"
   ],
   "body": [
-   "Equity Development Investment Tbk (GSMF) menyesuaikan jadwal pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II, dari rencana semula akhir September 2026 menjadi kuartal IV 2026. Penyesuaian ini disampaikan dalam keterbukaan informasi tertanggal 22 September 2026 yang ditandatangani Corporate Secretary Timothy Sulastyo. PMTHMETD ini merupakan rencana penambahan modal yang sudah diumumkan sejak 11 Juni 2026 dan disetujui dalam RUPSLB Independen pada 15 Juni 2026, dengan pelaksanaan dibagi dua tahap, yaitu Tahap I dan Tahap II.",
-   "Perseroan menjelaskan penyesuaian waktu ini dilakukan berdasarkan evaluasi lebih lanjut atas kebutuhan pendanaan dan tahapan pelaksanaan berbagai inisiatif perusahaan, dengan tujuan agar pengelolaan modal bisa berjalan lebih efektif dan optimal. GSMF menegaskan bahwa perubahan ini hanya menyangkut waktu pelaksanaan. Nilai penyetoran modal, pihak yang akan melakukan penyetoran, dan rencana penggunaan dana secara keseluruhan tetap mengacu pada keterbukaan informasi yang sudah disampaikan sebelumnya dan tidak dirinci ulang dalam dokumen ini.",
-   "Meski jadwalnya bergeser, pelaksanaan PMTHMETD Tahap II tetap harus berada dalam jangka waktu dua tahun sejak persetujuan RUPSLB Independen pada 15 Juni 2026, yang berarti batas akhirnya sekitar pertengahan 2028. Perseroan menyatakan penyesuaian jadwal ini tidak menimbulkan dampak material terhadap kegiatan operasional, kondisi keuangan, maupun kelangsungan usahanya, dan akan menyampaikan informasi lebih lanjut mengenai jadwal serta ketentuan pelaksanaan sesuai aturan OJK dan BEI yang berlaku."
+   "Equity Development Investment Tbk (GSMF) memastikan jadwal pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II pada 29 Desember 2026. Dalam keterbukaan informasi tertanggal 18 Desember 2026 yang ditandatangani Corporate Secretary Timothy Sulastyo, perseroan akan menerbitkan 193.226.100 saham baru dengan harga pelaksanaan Rp100 per saham, sama dengan nilai nominalnya.",
+   "Saham baru Tahap II ini bersumber dari Setoran Modal II senilai paling banyak Rp20 miliar yang disetor oleh Equity Global International Limited (EGIL), pemegang saham pengendali GSMF dengan kepemilikan 68,28% saat RUPSLB. Digabung dengan 1.226.415.100 saham yang sudah diterbitkan pada Tahap I (selesai 25 Juni 2026), jumlah saham baru dari seluruh PMTHMETD mencapai 1.419.641.200 saham atau 9,98% dari 14.230.399.705 saham yang beredar sebelum aksi ini, sehingga total saham perseroan setelah Tahap II menjadi 15.650.040.905 saham. Pemegang saham selain EGIL akan mengalami dilusi kepemilikan kumulatif paling banyak 9,07%.",
+   "Rencana PMTHMETD ini sudah disetujui dalam RUPSLB Independen pada 15 Juni 2026 dengan total nilai penyetoran modal Rp150 miliar yang dibagi dua tahap. Jadwal Tahap II sempat ditunda dari rencana semula akhir September 2026 menjadi kuartal IV 2026, sebagaimana diumumkan GSMF pada 22 September 2026, dan kini dipastikan jatuh pada 29 Desember 2026. Perseroan menyebut harga pelaksanaan Rp100 per saham lebih tinggi dari rata-rata harga penutupan saham GSMF selama 25 hari bursa sebelum pengajuan rencana ini.",
+   "Sesuai jadwal yang diumumkan, penerbitan sekaligus pencatatan saham baru Tahap II di Bursa Efek Indonesia dijadwalkan pada 29 Desember 2026, dan pengumuman hasil pelaksanaan menyusul sehari setelahnya."
   ],
   "fotoAdegan": "Wide view of glass office towers in Jakarta's financial district under a golden late afternoon sky, street traffic below",
-  "takeaway": "Laporan ini netral bagi GSMF karena yang berubah cuma waktu pelaksanaan, bukan nilai penyetoran modal, harga, atau pihak yang menyetor, dan perusahaan sendiri menyatakan tidak ada dampak material dari pergeseran ini. PMTHMETD adalah penerbitan saham baru tanpa memberi hak lebih dulu kepada pemegang saham lama untuk membelinya, sehingga begitu Tahap II benar-benar berjalan, jumlah saham beredar akan bertambah dan itu berpotensi mengecilkan laba per saham setiap pemegang saham lama, itu sebabnya pasar mengawasi tahapannya. Yang perlu dipantau berikutnya adalah apakah Tahap II benar terlaksana pada kuartal IV 2026 seperti jadwal baru ini, serta batas akhir pelaksanaan pada 15 Juni 2028 sesuai persetujuan RUPSLB, karena penundaan lebih lanjut bisa menjadi sinyal perusahaan masih mencari waktu atau investor yang tepat untuk masuk.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi GSMF karena hanya memastikan tanggal dan rincian teknis dari rencana yang sudah disetujui sejak Juni 2026, tanpa perubahan nilai penyetoran maupun pihak penyetor, dan seluruh dana tetap berasal dari komitmen pengendali EGIL, bukan investor baru. Yang tersentuh adalah jumlah saham beredar, yang bertambah hingga total 15,65 miliar saham sehingga laba per saham pemegang lama bisa terdilusi sampai 9,07%, sementara di sisi lain ekuitas perseroan bertambah karena ada dana segar Rp20 miliar yang masuk sebagai modal tanpa menambah utang. Harga pelaksanaan Rp100 per saham yang ditetapkan di atas rata-rata harga pasar 25 hari terakhir juga berarti dilusi dari sisi nilai transaksi lebih terkendali dibanding jika sahamnya dijual di bawah harga pasar. Yang perlu dipantau berikutnya adalah pengumuman hasil pelaksanaan PMTHMETD Tahap II pada 30 Desember 2026, untuk memastikan realisasi penyetoran modal dan jumlah saham yang benar-benar diterbitkan sesuai rencana ini.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T17:08:34",
+    "ringkas": "GSMF pastikan PMTHMETD Tahap II terbit 29 Desember 2026, 193,2 juta saham baru seharga Rp100 per saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GSMF_E019_9e87d618-f008-44da-8d18-aff7cad1ab0f-20261218170836.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa HMETD Tahap II"
+   }
+  ],
+  "diperbarui": "2026-12-18T17:08:34",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Penerbitan dan pencatatan saham baru PMTHMETD Tahap II di BEI"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pengumuman hasil pelaksanaan PMTHMETD Tahap II"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "pnm-hadirkan-trauma-healing-bagi-nasabah-ntt-pascagempa",

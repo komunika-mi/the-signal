@@ -1443,6 +1443,33 @@ var ARTICLES = [
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
+  "slug": "fitch-bold-16-des-turunkan-peringkat-ke-cc-obligasi-ke-c-idn",
+  "category": "Aksi Korporasi",
+  "title": "Fitch BOLD 16 Des: [Turunkan] Peringkat ke CC, Obligasi ke C(idn)",
+  "deck": "Fitch menurunkan peringkat nasional jangka panjang BOLD jadi CC(idn) dan obligasi/sukuknya jadi C(idn), sekaligus mencabut status Rating Watch Negative.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T15:03:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BOLD_E019_7e8f828d-bb5e-41b0-acd4-f72070c5b30f-20261218150317.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "Fitch Ratings",
+   "peringkat kredit",
+   "obligasi"
+  ],
+  "body": [
+   "PT Fitch Ratings Indonesia menurunkan peringkat nasional jangka panjang PT Bukit Makmur Mandiri Utama (BOLD) menjadi CC(idn), dari sebelumnya CCC-(idn). Penurunan ini tertuang dalam surat pemeringkatan dan pengumuman resmi Fitch yang sama-sama bertanggal 16 Desember 2026. Bersamaan dengan itu, Fitch mencabut status Rating Watch Negative (RWN) yang sebelumnya disematkan pada peringkat perusahaan.",
+   "Instrumen utang BOLD juga terkena dampak serupa. Peringkat nasional jangka panjang atas Obligasi Rupiah I, II, dan III, serta Sukuk Ijarah I tanpa jaminan yang masih beredar, diturunkan menjadi C(idn) dari sebelumnya CC(idn), dan sama-sama dikeluarkan dari status RWN. Dalam keterangan yang ditandatangani Corporate Secretary BUMA, Riska Aurisna Febriane, perusahaan menyebut penurunan ini sebagai penilaian independen Fitch terhadap profil kreditnya, dan menyatakan terus memantau kondisi keuangan serta likuiditas sambil mengupayakan langkah pengelolaan kewajiban dan kebutuhan pendanaan. Perusahaan tidak mencantumkan keterangan tambahan lain dalam laporan ini.",
+   "Penurunan peringkat ini datang tak lama setelah dua rapat umum pemegang obligasi dan sukuk BOLD pada 10 Desember 2026 menolak usulan perpanjangan dan restrukturisasi yang diajukan perusahaan sendiri, serta setelah Fitch menempatkan peringkat BOLD dalam status Rating Watch Negative pada 14 Desember 2026. Penurunan ke CC(idn) dan C(idn) ini merupakan kelanjutan dari rangkaian peristiwa tersebut, bukan kejadian yang berdiri sendiri."
+  ],
+  "fotoAdegan": "Heavy mining haul trucks and excavators working in an open-pit coal mine under overcast sky, Indonesia",
+  "takeaway": "Laporan ini jelas negatif bagi BOLD, karena peringkat kreditnya terus merosot setelah pemegang obligasi dan sukuk menolak restrukturisasi pekan lalu, dan sekarang Fitch mengonfirmasi penurunan itu alih-alih sekadar mengancamnya seperti status RWN sebelumnya. Yang tersentuh adalah beban bunga dan kemampuan membayar utang: peringkat CC dan C berada di level sangat rendah dalam skala Fitch, yang menandakan risiko gagal bayar yang makin nyata, sehingga biaya pinjaman baru BOLD akan makin mahal dan opsi membiayai ulang utang lama makin sempit. Dokumen ini tidak mencantumkan tanggal atau tenggat baru, perusahaan hanya berjanji akan memberi informasi lanjutan jika ada perkembangan material, sehingga yang perlu dipantau berikutnya adalah apakah BUMA mengajukan proposal restrukturisasi baru atau justru menghadapi gagal bayar pada kewajiban obligasi dan sukuknya.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material"
+ },
+ {
   "slug": "transaksi-afiliasi-smdr-suntik-modal-rp6-5-miliar-ke-cumawis",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp6,5 Miliar ke Cumawis",
@@ -1652,6 +1679,112 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "suspensi-fire-dicabut-18-desember-perdagangan-aktif-lagi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi FIRE Dicabut 18 Desember, [Perdagangan] Aktif Lagi",
+  "deck": "BEI mencabut suspensi saham FIRE mulai sesi II Jumat, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait data saham free float yang tidak sesuai.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:00:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_FIRE_B007_e5089718-f008-4591-8137-5953f3c798bb-20261218140004.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FIRE",
+  "tags": [
+   "FIRE",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) resmi mencabut penghentian sementara (suspensi) perdagangan saham PT Alfa Energi Investama Tbk (FIRE) mulai sesi II perdagangan, Jumat, 18 Desember 2026, di pasar reguler dan pasar tunai. Dengan pencabutan ini, status perdagangan saham FIRE kembali aktif setelah BEI menilai perusahaan telah memenuhi seluruh kewajiban yang menjadi penyebab suspensi.",
+   "Suspensi terhadap FIRE sebelumnya dijatuhkan BEI pada 27 November 2026 melalui surat nomor Peng-S-00039/BEI.PLP/11-2026, dengan alasan ketidaksesuaian penyajian keterbukaan informasi terkait saham free float, yaitu saham yang beredar bebas di tangan publik di luar pemegang saham pengendali, dalam laporan bulanan kegiatan registrasi kepemilikan saham untuk periode 30 September 2026. Saat itu perdagangan FIRE dihentikan pada sesi pra-pembukaan (pre-opening) mekanisme continuous auction.",
+   "Dalam pengumuman yang sama, BEI juga mencabut suspensi atas saham PT Anugerah Kagum Karya Utama Tbk (AKKU) dengan alasan serupa, menandakan kedua kasus berasal dari masalah pelaporan yang sejenis. BEI menegaskan bahwa jika di kemudian hari ditemukan ketidaksesuaian pada informasi yang disampaikan perusahaan tercatat sebagai dasar pencabutan suspensi ini, tanggung jawab sepenuhnya ada di pihak perusahaan, dan Bursa akan mengambil tindakan sesuai peraturan yang berlaku."
+  ],
+  "fotoAdegan": "Stock exchange trading floor with people at desks, blurred glowing ticker screens in the background, busy morning",
+  "takeaway": "Laporan ini netral bagi fundamental FIRE, sebab pencabutan suspensi hanya mengembalikan saham ke kondisi dagang normal, tanpa membawa informasi baru soal kinerja keuangan perusahaan. Yang tersentuh di sini bukan pos keuangan seperti ekuitas atau laba, melainkan soal kepatuhan administratif, yakni data soal siapa saja pemegang saham FIRE yang beredar bebas di publik sempat dilaporkan tidak sesuai ke bursa. Yang perlu dipantau berikutnya adalah pernyataan BEI yang menyebut akan mengambil tindakan lanjutan apabila kelak ditemukan ketidaksesuaian baru pada data yang dijadikan dasar pencabutan suspensi ini, sehingga belum bisa dipastikan kasus ini benar-benar selesai.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pembukaan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-27",
+    "acara": "Suspensi perdagangan FIRE mulai berlaku"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Suspensi FIRE dicabut, perdagangan aktif kembali"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-akku-dibuka-18-desember-perdagangan-saham-kembali-aktif",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi AKKU Dibuka 18 Desember: [Perdagangan] Saham Kembali Aktif",
+  "deck": "BEI membuka kembali perdagangan saham AKKU mulai sesi II, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi soal data free float.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T13:59:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_AKKU_B007_aa3650ec-d3f3-43c0-b2f1-2a6192fe52a7-20261218135941.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AKKU",
+  "tags": [
+   "AKKU",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mencabut penghentian sementara (suspensi) perdagangan saham PT Anugerah Kagum Karya Utama Tbk (AKKU) mulai Sesi II perdagangan pada Jumat, 18 Desember 2026, untuk Pasar Reguler dan Pasar Tunai dengan mekanisme Continuous Auction. Dengan pencabutan ini, status perdagangan saham AKKU kembali aktif setelah sempat terkunci selama lebih dari tiga minggu.",
+   "Suspensi terhadap AKKU mulai berlaku sejak sesi pre-opening pada 27 November 2026 berdasarkan pengumuman BEI Peng-S-00039/BEI.PLP/11-2026. Penyebabnya adalah keterbukaan informasi yang dinilai tidak memadai terkait data saham free float, yakni porsi saham yang beredar bebas di publik di luar pemegang saham pengendali, dalam Laporan Bulanan Kegiatan Registrasi Kepemilikan Saham untuk periode 30 September 2026. BEI membuka kembali perdagangan setelah menilai AKKU telah memenuhi seluruh kewajiban yang menjadi penyebab suspensi tersebut.",
+   "Dalam pengumuman yang sama, BEI juga mencabut suspensi serupa untuk PT Alfa Energi Investama Tbk (FIRE) dengan penyebab dan periode pelaporan yang sama, efektif pada tanggal yang sama pula. BEI menegaskan bahwa jika di kemudian hari ditemukan ketidaksesuaian pada informasi yang menjadi dasar pertimbangan pencabutan suspensi ini, perusahaan tercatat yang bersangkutan tetap bertanggung jawab dan bursa akan mengambil tindakan sesuai peraturan yang berlaku."
+  ],
+  "fotoAdegan": "Brokerage employees watching blurred stock ticker displays on a busy trading floor, Jakarta office towers visible outside",
+  "takeaway": "Pencabutan suspensi ini bersifat netral bagi fundamental AKKU karena hanya memulihkan akses jual beli saham yang sempat terkunci, bukan perubahan pada kinerja perusahaan itu sendiri. Masalah yang memicu suspensi sejak 27 November 2026 menyangkut data free float, yaitu porsi saham yang beredar bebas di publik di luar pemegang saham pengendali, dalam laporan bulanan registrasi kepemilikan saham periode 30 September 2026, bukan soal ekuitas, arus kas, atau laba per saham perusahaan. Pelaku pasar tetap perlu mencermati karena data free float yang keliru bisa mempengaruhi kelayakan AKKU masuk indeks saham tertentu dan menjadi sorotan soal tata kelola keterbukaan informasinya. BEI menegaskan tetap akan mengambil tindakan sesuai aturan jika kemudian ditemukan ketidaksesuaian lain pada data yang menjadi dasar pencabutan suspensi ini, sehingga laporan bulanan registrasi kepemilikan saham AKKU berikutnya layak dipantau.",
+  "sentimen": "netral",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pembukaan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Suspensi perdagangan saham AKKU resmi dibuka kembali"
+   }
+  ]
+ },
+ {
+  "slug": "suspensi-ss-18-desember-suspensi-aktivitas-broker-dihentikan",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SS 18 Desember: [Suspensi] Aktivitas Broker Dihentikan",
+  "deck": "BEI menghentikan seluruh aktivitas perdagangan PT Supra Sekuritas Indonesia (SS) di bursa sejak Sesi II, 18 Desember 2026, menyusul sanksi OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T13:49:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/pabPush20261218064947/Pengumuman Suspensi kepada PT Supra Sekuritas Indonesia (SS) [SS].pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SS",
+  "tags": [
+   "SS",
+   "suspensi",
+   "OJK",
+   "broker saham"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengumumkan suspensi penuh terhadap PT Supra Sekuritas Indonesia (SS), berlaku sejak Sesi II perdagangan tanggal 18 Desember 2026. Suspensi ini menindaklanjuti sanksi dari Otoritas Jasa Keuangan (OJK) berupa pembekuan kegiatan usaha perusahaan sebagai Perantara Pedagang Efek, yaitu broker yang menjalankan jual beli saham untuk nasabahnya di bursa. Dasar hukumnya adalah ketentuan II.5.2.2 Peraturan Bursa Nomor III-G tentang Suspensi dan Pencabutan Persetujuan Keanggotaan Bursa, tertuang dalam Pengumuman Nomor Peng-00088/BEI.ANG/12-2026.",
+   "Dengan suspensi ini, PT Supra Sekuritas Indonesia tidak diperkenankan melakukan aktivitas perdagangan apa pun di bursa sampai ada pemberitahuan lebih lanjut dari BEI. Dokumen tersebut ditandatangani oleh Direktur BEI Irvan Susandy dan Yulianto Aji Sadono di Jakarta, dan ditembuskan antara lain kepada OJK, PT Kliring Penjaminan Efek Indonesia (KPEI), PT Kustodian Sentral Efek Indonesia (KSEI), serta jajaran komisaris BEI sendiri.",
+   "Dokumen pengumuman ini tidak merinci alasan spesifik di balik sanksi OJK terhadap Supra Sekuritas, hanya menyebutkan bahwa pembekuan kegiatan usaha itu sudah dijatuhkan OJK dan BEI tinggal menindaklanjutinya dengan menghentikan akses perdagangan perusahaan tersebut di sistem bursa."
+  ],
+  "fotoAdegan": "Rows of empty trading desks with switched-off computer monitors in a quiet brokerage office, dim evening light",
+  "takeaway": "Laporan ini jelas negatif bagi PT Supra Sekuritas Indonesia, karena larangan total bertransaksi di bursa memutus sumber pendapatan utamanya dari jasa pialang sampai ada kejelasan lebih lanjut. Pos yang langsung tersentuh adalah arus kas dari aktivitas operasional, yaitu uang masuk dari komisi transaksi nasabah, sebab selama suspensi berlangsung perusahaan tidak bisa mengeksekusi order jual beli saham sama sekali. Yang perlu dipantau berikutnya adalah pemberitahuan lanjutan dari BEI soal status keanggotaan Supra Sekuritas, karena dokumen ini tidak mencantumkan tanggal kapan suspensi akan dicabut atau ditinjau ulang.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Pengumuman Suspensi kepada PT Supra Sekuritas Indonesia (SS)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Mulai suspensi perdagangan PT Supra Sekuritas Indonesia (Sesi II)"
+   }
+  ]
+ },
+ {
   "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
   "category": "Bisnis",
   "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
@@ -1679,6 +1812,34 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan dukungan promosi: pemerintah membawa delapan usaha furnitur dan dekorasi rumah ke pameran di Seoul sambil mengingatkan soal fasilitas tarif lewat perjanjian dagang dengan Korea Selatan. Yang terdampak langsung adalah delapan pelaku usaha yang disebut namanya, dari produsen rotan, keramik, hingga pencahayaan, serta pembeli dan mitra bisnis yang mereka temui di pameran. Dari angka yang ada, ekspor furnitur ke Korea Selatan sepanjang Januari sampai Oktober 2026 baru US$9,63 juta, sementara sepanjang tahun 2025 totalnya US$12,45 juta. Kalau kecepatan ekspor sepuluh bulan ini diteruskan ke sisa tahun, hasilnya diperkirakan tidak akan jauh melampaui, bahkan bisa sedikit di bawah, capaian setahun penuh 2025, sehingga dorongan ikut pameran ini pantas dibaca sebagai upaya mengejar ketertinggalan, bukan sekadar merayakan tren yang sedang naik. Yang akan memastikan arah ini adalah angka ekspor November dan Desember 2026, serta apakah penjajakan bisnis yang disebut Kemendag benar berlanjut jadi transaksi atau berhenti di tahap pertemuan saja.",
   "imageV": "mxsmg4q1"
+ },
+ {
+  "slug": "apex-9m2026-laba-bersih-naik-ke-us-5-09-juta-pendapatan-turun-31",
+  "category": "Aksi Korporasi",
+  "title": "APEX 9M2026: [Laba Bersih] Naik ke US$5,09 Juta, Pendapatan Turun 31%",
+  "deck": "Pendapatan APEX turun 31% jadi US$43,71 juta dalam sembilan bulan 2026, tapi laba bersih melonjak ke US$5,09 juta dari US$1,52 juta seiring utang jangka panjang yang berkurang.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T13:28:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a886537f-1955-4b32-ac95-1f6e30ceb140-1/FinancialStatement-2026-III-APEX.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "APEX",
+  "tags": [
+   "APEX",
+   "Apexindo Pratama Duta",
+   "laporan keuangan",
+   "emiten migas"
+  ],
+  "body": [
+   "PT Apexindo Pratama Duta Tbk (APEX) membukukan laba bersih US$5,09 juta untuk periode sembilan bulan yang berakhir 30 September 2026, melonjak lebih dari tiga kali lipat dibanding periode yang sama tahun lalu sebesar US$1,52 juta. Kenaikan laba ini terjadi di tengah pendapatan perusahaan jasa pengeboran minyak dan gas darat maupun lepas pantai itu yang justru turun 31% menjadi US$43,71 juta, dari sebelumnya US$63,72 juta. Laba usaha ikut tergerus 22% menjadi US$5,43 juta dan EBITDA turun 34% menjadi US$10,04 juta. Laba bersih per saham dasar naik dari US$0,0004 menjadi US$0,0014.",
+   "Di sisi neraca, total aset Apexindo turun 6% menjadi US$246,64 juta per 30 September 2026, dari US$262,45 juta pada akhir 2025, seiring aset lancar yang menyusut dari US$71,48 juta menjadi US$63,27 juta dan kas yang berkurang dari US$26,92 juta menjadi US$24,66 juta. Di sisi lain, total liabilitas perusahaan berkurang 11% menjadi US$172,27 juta, dengan liabilitas jangka panjang turun paling tajam dari US$175,34 juta menjadi US$145,53 juta dalam sembilan bulan. Ekuitas, yaitu bagian kekayaan perusahaan yang menjadi hak pemegang saham setelah dikurangi semua utang, naik dari US$69,03 juta pada akhir 2025 menjadi US$74,36 juta.",
+   "Laporan keuangan ini telah diaudit oleh Kantor Akuntan Publik Teramihardja, Pradhono & Chandra dengan opini wajar tanpa modifikasian, melalui laporan tertanggal 16 Desember 2026 yang ditandatangani partner Theodorus Bambang Dwi K.A. Auditor mencatat lima hal audit utama, salah satunya penilaian penurunan nilai aset tetap, karena nilai tercatat aset tetap Apexindo mencapai US$164,42 juta atau 66,66% dari total aset Grup, sehingga perhitungannya bergantung pada asumsi tingkat diskonto dan proyeksi pendapatan jangka panjang dari manajemen. Laporan ini disampaikan ke Bursa Efek Indonesia melalui surat nomor 334/APD-XII/2026 tertanggal 18 Desember 2026."
+  ],
+  "fotoAdegan": "Offshore oil drilling rig platform at sea, workers in orange coveralls checking pipe equipment under an overcast sky",
+  "takeaway": "Laporan ini netral bagi pemegang saham Apexindo: laba bersih dan ekuitas memang menguat tajam, tapi kenaikan itu terjadi saat pendapatan dan laba operasional perusahaan justru menyusut, sehingga perbaikan laba tampak lebih banyak ditopang pengurangan beban dan utang ketimbang penguatan bisnis pengeboran itu sendiri. Yang perlu digarisbawahi, liabilitas jangka panjang perusahaan berkurang sekitar US$29,8 juta atau 17% dalam sembilan bulan, dan utang yang lebih kecil biasanya berarti beban bunga yang harus dibayar perusahaan juga menyusut, salah satu kemungkinan sebab laba bersihnya tetap naik meski pendapatan turun. Ekuitas yang naik ke US$74,36 juta menunjukkan modal bersih pemegang saham menebal, tapi total aset Apexindo justru menyusut 6%, jadi penguatan itu datang dari sisi pengurangan utang, bukan dari penambahan aset. Auditor memberi opini bersih, tapi secara khusus menyoroti risiko penurunan nilai aset tetap yang nilainya mencapai dua pertiga dari seluruh aset perusahaan, karena perhitungannya bergantung pada asumsi proyeksi pendapatan dan tingkat diskonto yang bisa berubah. Yang perlu dipantau berikutnya adalah apakah pendapatan Apexindo bisa pulih pada laporan tahunan penuh 2026, karena jika tren penurunan pendapatan berlanjut, risiko penurunan nilai aset tetap yang disorot auditor itu bisa benar-benar terealisasi.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
  },
  {
   "slug": "bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun",
@@ -9016,8 +9177,8 @@ var ARTICLES = [
  {
   "slug": "sukuk-bali-jatuh-tempo-15-desember-pelunasan-rp414-85-miliar-siap",
   "category": "Aksi Korporasi",
-  "title": "Sukuk BALI Jatuh Tempo 15 Desember: [Pelunasan] Rp414,85 Miliar Siap",
-  "deck": "BALI menyatakan dana pelunasan pokok sukuk Seri A senilai Rp414,85 miliar sudah siap, obligasi berhenti diperdagangkan di bursa mulai 15 Desember 2026.",
+  "title": "Sukuk BALI Rp414,85 Miliar [Lunas] per 15 Desember",
+  "deck": "BALI melunasi pokok sukuk Rp414,85 miliar dan kupon ke-4 Seri A pada 15 Desember 2026, menuntaskan seluruh kewajiban Sukuk Ijarah Tahap III Seri A.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T18:01:36",
@@ -9026,26 +9187,35 @@ var ARTICLES = [
   "emiten": "BALI",
   "tags": [
    "BALI",
-   "sukuk",
-   "obligasi",
-   "jatuh tempo"
+   "Sukuk Ijarah",
+   "Bali Towerindo Sentra",
+   "Obligasi"
   ],
   "body": [
-   "PT Bali Towerindo Sentra Tbk (BALI) menyatakan kepada Bursa Efek Indonesia bahwa dana untuk melunasi pokok Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 Seri A, dengan kode SIBALI01ACN3 senilai Rp414,85 miliar, sudah siap. Sukuk ini jatuh tempo pada 15 Desember 2026, dan mulai tanggal tersebut efek ini tidak lagi tercatat dan tidak bisa diperdagangkan di bursa.",
-   "Pernyataan ini disampaikan lewat surat bernomor 291/BTS-CORSEC/XI/2026 tertanggal 24 November 2026, ditandatangani Lily Hidayat selaku Wakil Direktur Utama merangkap Corporate Secretary BALI. Surat itu merupakan kewajiban keterbukaan informasi sesuai Peraturan OJK Nomor 31/POJK.04/2015 dan aturan Bursa nomor IV.2.11, yang mewajibkan emiten melaporkan kesiapan dana sebelum obligasi atau sukuk jatuh tempo. Perseroan akan menyetor dana pelunasan ke rekening PT Kustodian Sentral Efek Indonesia (KSEI) sesuai jadwal, dan akan mengumumkan keterbukaan informasi susulan begitu pelunasan selesai dilakukan.",
-   "Sukuk Seri A ini merupakan bagian dari Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 yang total sisa imbalannya mencapai Rp1,354 triliun, terbagi menjadi Seri A senilai Rp414,85 miliar berjangka 370 hari sejak diterbitkan 5 Desember 2025, dan Seri B senilai Rp939,15 miliar berjangka tiga tahun yang baru jatuh tempo 5 Desember 2028. Pelunasan pokok Seri A ini dilakukan sekaligus di akhir masa (bullet payment), dan sumber dananya berkaitan dengan fasilitas kredit dari Bank Mandiri senilai sama, Rp414,85 miliar, yang diumumkan perseroan pada 9 Desember 2026."
+   "PT Bali Towerindo Sentra Tbk (BALI) resmi melunasi pokok Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 Seri A senilai Rp414,85 miliar, sekaligus membayar cicilan imbalan atau kupon ke-4 dari sukuk tersebut, pada 15 Desember 2026. Dengan pembayaran ini, perseroan menyatakan seluruh kewajibannya atas Sukuk Seri A berkode SIBALI01ACN3 telah terlaksana sepenuhnya.",
+   "Kepastian ini disampaikan lewat surat bernomor 317/BTS-CORSEC/XII/2026 yang ditandatangani Lily Hidayat, Wakil Direktur Utama merangkap Corporate Secretary BALI. Sebelumnya, pada 24 November 2026, perseroan sudah memberi tahu bursa bahwa dana pelunasan telah disiapkan, dan sumber dananya berasal dari fasilitas kredit Bank Mandiri senilai sama, Rp414,85 miliar, yang diumumkan 9 Desember 2026. Dengan kata lain, utang sukuk lama ditutup memakai pinjaman bank baru, bukan dari kas operasional atau penerbitan saham.",
+   "Sukuk Seri A ini merupakan bagian dari Sukuk Ijarah Berkelanjutan I Tahap III Tahun 2025 yang semula bernilai total Rp1,354 triliun, diterbitkan 5 Desember 2025. Setelah Seri A senilai Rp414,85 miliar ini lunas, sisa kewajiban perseroan dari program sukuk ini tinggal Seri B senilai Rp939,15 miliar yang berjangka tiga tahun dan baru jatuh tempo pada 5 Desember 2028."
   ],
   "fotoAdegan": "Telecommunication towers standing on a hillside in Bali at dusk, a technician checking equipment cables near the base",
-  "takeaway": "Laporan ini netral bagi fundamental BALI, karena intinya hanya menegaskan rencana yang sudah diketahui pasar sejak 9 Desember 2026: utang sukuk lama dibayar pakai pinjaman bank baru, bukan dari kas operasional atau penerbitan saham baru. Yang tersentuh adalah arus kas, yakni aliran uang masuk dan keluar perusahaan, karena BALI harus menyetor Rp414,85 miliar ke rekening kustodian sebelum tanggal jatuh tempo, sementara ekuitas dan jumlah saham beredar tidak berubah sama sekali. Yang perlu dipantau berikutnya adalah tanggal 15 Desember 2026, saat sukuk ini resmi jatuh tempo dan didelisting dari bursa, serta keterbukaan informasi susulan yang wajib disampaikan BALI begitu pelunasan benar-benar rampung sesuai POJK 31/POJK.04/2015.",
+  "takeaway": "Laporan ini netral bagi fundamental BALI, karena hanya menegaskan realisasi rencana yang sudah diketahui pasar sejak awal Desember: utang sukuk ditutup dengan pinjaman bank baru yang nilainya sama persis. Pos yang tersentuh adalah arus kas, yaitu aliran uang keluar perusahaan, karena BALI benar-benar mengeluarkan Rp414,85 miliar ditambah kupon ke-4 untuk melunasi sukuk ini, sementara ekuitas dan jumlah saham beredar tidak berubah sama sekali. Yang perlu dipantau berikutnya adalah kewajiban Sukuk Seri B senilai Rp939,15 miliar yang baru jatuh tempo 5 Desember 2028, termasuk kelancaran pembayaran cicilan imbalannya dari waktu ke waktu.",
   "sentimen": "netral",
   "peristiwa": "obligasi",
   "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
   "jadwal": [
    {
     "tanggal": "2026-12-15",
-    "acara": "Sukuk SIBALI01ACN3 jatuh tempo dan berhenti diperdagangkan di bursa"
+    "acara": "Pelunasan pokok dan kupon ke-4 Sukuk Seri A rampung"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T13:56:46",
+    "ringkas": "BALI melunasi pokok Rp414,85 miliar dan kupon ke-4 Sukuk Seri A pada 15 Desember, seluruh kewajibannya rampung.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BALI_E019_66006a5f-fc5a-487c-8740-237988d9ac8c-20261218135648.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Pelunasan Sukuk Ijarah Berkelanjutan I Bali Towerindo Sentra Tahap III Tahun 2025 Seri A"
+   }
+  ],
+  "diperbarui": "2026-12-18T13:56:46"
  },
  {
   "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
@@ -38473,8 +38643,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-kota-27-nov-right-issue-100-miliar-saham-akuisisi-rp4-4-t",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB KOTA 27 Nov: [Right Issue] 100 Miliar Saham, Akuisisi Rp4,4 T",
-  "deck": "KOTA berencana menerbitkan maksimal 100 miliar saham baru lewat HMETD untuk membiayai akuisisi dua perusahaan senilai Rp4,4 triliun.",
+  "title": "Right Issue KOTA Rp5,13 T: [Periode HMETD] Mundur ke Januari 2027",
+  "deck": "KOTA menetapkan harga pelaksanaan rights issue Rp52 per saham senilai Rp5,13 triliun; periode HMETD mundur ke 14-20 Januari 2027, DMSI jadi pembeli siaga.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T16:09:55",
@@ -38483,34 +38653,64 @@ var ARTICLES = [
   "emiten": "KOTA",
   "tags": [
    "KOTA",
-   "rights issue",
+   "Right Issue",
    "HMETD",
-   "akuisisi"
+   "DMS Propertindo"
   ],
   "body": [
-   "PT DMS Propertindo Tbk (KOTA) akan menggelar rapat umum pemegang saham luar biasa (RUPSLB) pada 27 November 2026 untuk meminta persetujuan atas rencana penambahan modal dengan hak memesan efek terlebih dahulu (HMETD), atau yang biasa disebut rights issue. Perseroan berencana menerbitkan saham baru seri B sebanyak-banyaknya 100 miliar lembar dengan nilai nominal Rp25 per saham, setara sebesar-besarnya 90,31 persen dari modal yang akan beredar setelah aksi ini selesai. Pemegang saham lama yang tidak ikut menyerap haknya bisa kehilangan porsi kepemilikan sebesar itu. Periode pelaksanaan HMETD diperkirakan berlangsung pada 14 sampai 18 Desember 2026.",
-   "Target dana yang ingin diraih dari rights issue ini sebesar Rp4,95 triliun, atau bersih Rp4,88 triliun setelah dipotong biaya emisi sekitar Rp66,8 miliar. Sebanyak 88 persen dari dana itu, atau Rp4,4 triliun, akan dipakai untuk mengambil alih dua perusahaan: PT Art Design Indonesia (ADI) senilai Rp1,2 triliun untuk 1.206.272 lembar saham yang setara 99,99 persen kepemilikan, dan PT Mandirinusa Graha Perkasa (MGP) senilai Rp3,2 triliun untuk 6.413.296 lembar saham yang juga setara 99,99 persen kepemilikan. Kedua blok saham itu dibeli dari PT Michel Energi (ME) berdasarkan perjanjian pengikatan jual beli tertanggal 24 Agustus 2026. Sisa dana sebesar 12 persen akan dipakai untuk modal kerja dan pengembangan usaha. Nilai transaksi akuisisi ADI setara 95,73 persen dari ekuitas Perseroan, sementara akuisisi MGP setara 255,27 persen dari ekuitas Perseroan, sehingga keduanya tergolong transaksi material yang wajib mendapat persetujuan RUPS dan penilaian dari penilai independen.",
-   "Secara proforma, bila transaksi dianggap selesai per 30 Juni 2026, total aset Perseroan melonjak dari Rp1,91 triliun menjadi Rp6,80 triliun, dan ekuitas bertambah dari Rp1,25 triliun menjadi Rp6,14 triliun. Perseroan menegaskan rencana ini tidak mengubah pemegang saham pengendali, karena DMSI tetap menjadi pengendali baik setelah akuisisi maupun setelah pelaksanaan HMETD. Sejumlah prasyarat masih harus dipenuhi sebelum akuisisi benar-benar berjalan, antara lain pernyataan efektif dari OJK atas proses HMETD dan persetujuan RUPS."
+   "PT DMS Propertindo Tbk (KOTA) menerbitkan informasi tambahan terkait rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I), menetapkan harga pelaksanaan Rp52 per saham untuk 98,6 miliar saham baru Seri B, sehingga total dana yang dihimpun mencapai Rp5,13 triliun. Periode pelaksanaan HMETD, yang sebelumnya direncanakan berlangsung 14-18 Desember 2026, mundur menjadi 14-20 Januari 2027, menyusul tanggal efektif pernyataan pendaftaran dari OJK yang dijadwalkan 28 Desember 2026.",
+   "PT DMS Investama (DMSI), pemegang saham pengendali KOTA, berkomitmen melaksanakan seluruh haknya sebanyak 24,01 miliar saham atau setara 24,35 persen dari total HMETD yang ditawarkan, senilai Rp1,25 triliun. DMSI juga bertindak sebagai pembeli siaga yang akan menyerap sisa saham yang tidak diambil pemegang saham lain, sebanyak-banyaknya 74,6 miliar saham senilai Rp3,88 triliun atau setara 75,65 persen dari total penawaran. Dengan komitmen ganda ini, DMSI pada dasarnya menjamin seluruh dana rights issue tetap terkumpul meski pemegang saham publik tidak ikut menyerap haknya.",
+   "Rencana ini telah disetujui dalam RUPSLB pada 27 November 2026 melalui Akta Berita Acara RUPS Perseroan No. 101. Sebagian besar dana, sekitar Rp4,4 triliun, akan dipakai untuk mengakuisisi dua perusahaan, yaitu PT Art Design Indonesia (ADI) senilai Rp1,2 triliun dan PT Mandirinusa Graha Perkasa (MGP) senilai Rp3,2 triliun, keduanya dibeli dari PT Michel Energi. Sisanya dipakai untuk modal kerja dan pengembangan usaha. Pemegang saham lama yang tidak ikut menyerap haknya berpotensi mengalami dilusi maksimum 90,34 persen, sedikit berubah dari perkiraan awal 90,31 persen.",
+   "Jadwal lengkap PMHMETD I yang baru ditetapkan antara lain: tanggal pencatatan (recording date) untuk memperoleh HMETD pada 12 Januari 2027, distribusi HMETD pada 13 Januari 2027, periode perdagangan dan pelaksanaan HMETD pada 14-20 Januari 2027, distribusi saham baru hasil pelaksanaan HMETD pada 18-22 Januari 2027, penjatahan pemesanan saham tambahan pada 25 Januari 2027, serta pembayaran penuh oleh DMSI selaku pembeli siaga pada 26 Januari 2027."
   ],
   "fotoAdegan": "Exterior of a modern mid-rise hotel and office building under construction with cranes in an Indonesian city, late afternoon",
-  "takeaway": "Rencana ini netral bagi KOTA: dana rights issue yang sangat besar dipakai untuk ekspansi lewat akuisisi dua perusahaan, tapi pemegang saham yang tidak ikut menyerap haknya bisa kehilangan hingga 90 persen porsi kepemilikannya, dan nilai akuisisi MGP saja sudah dua setengah kali lipat ekuitas Perseroan saat ini, skala yang terlalu besar untuk dipastikan untungnya sebelum transaksi selesai. Yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan, yang bakal melonjak dari Rp1,25 triliun jadi Rp6,14 triliun begitu dana rights issue masuk, serta jumlah saham beredar yang bisa bertambah sampai 100 miliar lembar baru, sehingga porsi laba yang jatuh ke setiap saham lama berpotensi mengecil, apalagi ADI dan MGP yang diakuisisi sama-sama masih mencatat rugi, bukan laba. Penentu arah selanjutnya adalah RUPSLB pada 27 November 2026 yang memutuskan apakah rencana ini disetujui, lalu periode penyerapan HMETD pada 14 sampai 18 Desember 2026 yang menunjukkan apakah pemegang saham lama ikut menambah modal atau membiarkan porsinya terdilusi, dan pernyataan efektif dari OJK yang menjadi syarat sebelum akuisisi ADI dan MGP bisa benar-benar dieksekusi.",
+  "takeaway": "Laporan ini netral bagi KOTA, karena kepastian pendanaan rights issue yang dijamin penuh oleh DMSI selaku pembeli siaga mengurangi risiko dana tidak terkumpul, tapi dilusi bagi pemegang saham yang tidak ikut menyerap haknya tetap besar, mencapai 90,34 persen, dan dalam skenario ekstrem di mana hanya DMSI yang menyerap haknya, porsinya bisa melonjak dari 24,35 persen menjadi sekitar 68,34 persen dari seluruh saham beredar. Yang tersentuh adalah jumlah saham beredar, yang berpotensi bertambah dari 10,5 miliar menjadi maksimal 109,15 miliar lembar, sehingga laba per saham milik pemegang saham lama berpotensi terdilusi tajam, serta arus kas masuk Perseroan yang bertambah hingga Rp5,13 triliun begitu HMETD dieksekusi. Pelaku pasar juga perlu mencermati bahwa periode pelaksanaan HMETD mundur dari rencana semula Desember 2026 menjadi Januari 2027, menandakan proses administratif memakan waktu lebih lama dari perkiraan awal. Yang perlu dipantau berikutnya adalah tanggal efektif pernyataan pendaftaran dari OJK pada 28 Desember 2026, periode pelaksanaan HMETD pada 14-20 Januari 2027, dan tanggal penjatahan pada 25 Januari 2027, yang bersama-sama akan menentukan seberapa besar porsi publik yang akhirnya terdilusi.",
   "sentimen": "netral",
   "peristiwa": "right-issue",
   "judulIdx": "Aksi Korporasi - Rencana Penambahan Modal dengan HMETD",
   "jadwal": [
    {
     "tanggal": "2026-11-27",
-    "acara": "RUPSLB persetujuan rencana HMETD dan akuisisi ADI serta MGP"
+    "acara": "RUPSLB menyetujui rencana PMHMETD I dan akuisisi ADI serta MGP"
    },
    {
-    "tanggal": "2026-12-14",
-    "acara": "Mulai periode pelaksanaan HMETD"
+    "tanggal": "2026-12-28",
+    "acara": "Tanggal efektif pernyataan pendaftaran dari OJK"
    },
    {
-    "tanggal": "2026-12-18",
-    "acara": "Akhir periode pelaksanaan HMETD"
+    "tanggal": "2027-01-12",
+    "acara": "Recording date, batas akhir kepemilikan untuk memperoleh HMETD"
+   },
+   {
+    "tanggal": "2027-01-14",
+    "acara": "Mulai periode perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Akhir periode perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Akhir pembayaran pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Penjatahan pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Pembayaran penuh oleh DMSI selaku pembeli siaga"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T22:49:11",
+    "ringkas": "Jadwal rights issue KOTA resmi: harga pelaksanaan Rp52/saham, dana Rp5,13 triliun, periode HMETD mundur ke 14-20 Januari 2027, DMSI jadi pembeli siaga.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KOTA_E019_65e433b2-7e17-4254-96b7-9539240a2125-20261218224913.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Rencana Penambahan Modal dengan HMETD (KOTA)"
+   }
+  ],
+  "diperbarui": "2026-12-18T22:49:11"
  },
  {
   "slug": "pelunasan-obligasi-inkp-23-november-rampung-rp1-04-triliun",
@@ -40601,8 +40801,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-ades-16-desember-2026-agenda-menyusul-24-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ADES 16 Desember: [Stock Split] 1:10 dan Pergantian Komisaris",
-  "deck": "Surat pemanggilan resmi RUPSLB ADES 24 November 2026 mengungkap agenda: pergantian susunan Dewan Komisaris dan stock split saham rasio 1:10, menjelang rapat 16 Desember 2026.",
+  "title": "RUPSLB ADES 16 Desember: [Stock Split] 1:10 dan Komisaris Baru Sah",
+  "deck": "RUPSLB ADES resmi menyetujui stock split 1:10 dan pergantian Dewan Komisaris pada 16 Desember 2026, dengan kuorum 92,19 persen dan tanpa suara menolak.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 November 2026",
   "isoDate": "2026-11-23T17:15:09",
@@ -40612,17 +40812,17 @@ var ARTICLES = [
   "tags": [
    "ADES",
    "RUPSLB",
-   "Stock Split",
-   "Dewan Komisaris"
+   "stock split",
+   "pergantian komisaris"
   ],
   "body": [
-   "PT Akasha Wira International Tbk (ADES) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 24 November 2026, yang sekaligus mengungkap dua agenda rapat: persetujuan perubahan susunan Dewan Komisaris dan persetujuan rencana pemecahan nilai nominal saham (stock split) dengan rasio 1:10.",
-   "Dalam rencana stock split tersebut, nilai nominal saham ADES akan berubah dari Rp1.000 menjadi Rp100 per saham, sehingga jumlah saham ditempatkan dan disetor bertambah dari 589.896.800 saham menjadi 5.898.968.000 saham. Perseroan menegaskan perubahan ini tidak mengubah jumlah modal dasar, ditempatkan, dan disetor dalam rupiah, maupun proporsi kepemilikan masing-masing pemegang saham. Rencana ini ditujukan untuk memenuhi syarat minimum jumlah saham publik (free float), memperluas basis investor, dan meningkatkan likuiditas perdagangan saham ADES. Bursa Efek Indonesia telah memberi persetujuan prinsip lewat surat Nomor S-13265/BEI.PP3/10-2026 tanggal 20 Oktober 2026, dengan rincian yang sudah lebih dulu diumumkan dalam Keterbukaan Informasi 9 November 2026.",
-   "RUPSLB akan digelar Rabu, 16 Desember 2026 pukul 10.00 WIB di Plaza Oleos, Meeting Room Arjuna, Jalan Letnan Jenderal T.B. Simatupang, Jakarta Selatan, secara fisik maupun elektronik lewat fasilitas eASY.KSEI. Pemegang saham yang berhak hadir atau diwakili adalah yang namanya tercatat dalam Daftar Pemegang Saham pada Senin, 23 November 2026 pukul 16.00 WIB.",
-   "Perseroan membuka pemberian kuasa elektronik (e-Proxy) dan pengisian pilihan suara lewat eASY.KSEI paling lambat Selasa, 15 Desember 2026 pukul 12.00 WIB. Bahan mata acara rapat dapat diakses pemegang saham sejak tanggal pemanggilan ini, 24 November 2026, melalui situs web perseroan maupun eASY.KSEI hingga hari pelaksanaan rapat."
+   "PT Akasha Wira International Tbk (ADES) menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 16 Desember 2026, dan kedua agenda yang diumumkan lewat surat pemanggilan 24 November 2026 disetujui penuh. Rapat dihadiri pemegang saham yang mewakili 543.798.913 saham atau 92,19 persen dari total 589.896.800 saham perseroan. Tidak ada pemegang saham yang mengajukan pertanyaan maupun menolak kedua agenda; hasil pemungutan suara untuk masing-masing agenda adalah 100 persen setuju.",
+   "Pada agenda pertama, rapat menyetujui pengunduran diri Hanjaya Limanto dari jabatan Presiden Komisaris, sekaligus membebaskannya dari tanggung jawab pengawasan selama menjabat (acquit et de charge), sepanjang tindakannya tercermin dalam laporan keuangan perseroan dan bukan pelanggaran hukum. Susunan Dewan Komisaris baru yang disetujui dan berlaku sejak penutupan rapat hingga RUPS Tahunan 2029 adalah Julianto sebagai Presiden Komisaris merangkap Komisaris Independen, serta Rudy Hidayat dan Alef Theria sebagai Komisaris. Susunan Direksi, yang dipimpin Presiden Direktur Fany Soegiarto dan Direktur Hagi Yufantra, tidak berubah.",
+   "Pada agenda kedua, rapat menyetujui rencana pemecahan nilai nominal saham (stock split) dengan rasio 1:10, sehingga nilai nominal saham berubah dari Rp1.000 menjadi Rp100 per saham dan jumlah saham ditempatkan serta disetor bertambah dari 589.896.800 saham menjadi 5.898.968.000 saham. Rapat juga menyetujui perubahan Pasal 4 Anggaran Dasar perseroan untuk mencerminkan nilai nominal baru, dengan modal dasar tetap Rp2,36 triliun yang terbagi dalam 23.595.872.000 saham. Direksi diberi wewenang menentukan jadwal pelaksanaan teknis stock split sesuai aturan yang berlaku, namun tanggal pastinya belum ditetapkan dalam risalah ini.",
+   "Stock split ini sebelumnya ditujukan untuk memenuhi syarat minimum saham publik (free float), memperluas basis investor, dan meningkatkan likuiditas perdagangan saham ADES, setelah Bursa Efek Indonesia memberi persetujuan prinsip pada 20 Oktober 2026. Proporsi kepemilikan setiap pemegang saham tidak berubah akibat pemecahan nilai nominal ini, karena jumlah saham baru dibagikan merata sesuai rasio 1:10."
   ],
   "fotoAdegan": "Workers inspecting bottled drinking water moving along a conveyor belt inside a bright Indonesian beverage factory",
-  "takeaway": "Pemanggilan resmi RUPSLB ADES ini cenderung netral karena agenda stock split hanya memecah nilai nominal saham tanpa menambah modal atau mengubah proporsi kepemilikan, sementara agenda pergantian komisaris belum menyebut nama calon sehingga dampaknya terhadap tata kelola belum bisa dinilai. Pos yang tersentuh adalah jumlah saham beredar, yang akan melonjak sepuluh kali lipat dari 589.896.800 menjadi 5.898.968.000 saham, sehingga laba per saham (laba bersih dibagi jumlah saham) otomatis mengecil secara nominal, bukan karena kinerja memburuk, melainkan karena kuenya dipotong jadi lebih banyak bagian. Yang perlu dipantau berikutnya adalah batas akhir pemberian kuasa dan suara elektronik lewat eASY.KSEI pada 15 Desember 2026 pukul 12.00 WIB, serta hasil pemungutan suara di RUPSLB pada 16 Desember 2026, karena di titik itu baru bisa dipastikan apakah stock split dan pergantian komisaris benar disetujui pemegang saham.",
+  "takeaway": "Hasil RUPSLB ini cenderung netral bagi ADES: stock split hanya memecah nilai nominal saham tanpa menambah modal atau mengubah proporsi kepemilikan, sementara pergantian Presiden Komisaris disetujui bulat 100 persen tanpa suara menolak, disertai pembebasan tanggung jawab penuh bagi pejabat lama, sehingga tidak ada tanda sengketa tata kelola. Pos yang tersentuh adalah jumlah saham beredar, yang melonjak sepuluh kali lipat dari 589.896.800 menjadi 5.898.968.000 saham, membuat laba per saham (laba bersih dibagi jumlah saham) otomatis mengecil secara nominal karena pembaginya membesar, bukan karena kinerja memburuk; susunan direksi yang menjalankan operasional sehari-hari tidak berubah. Yang perlu dipantau berikutnya adalah pengumuman jadwal teknis pelaksanaan stock split oleh direksi, termasuk tanggal efektif rasio baru di pasar, karena risalah ini belum mencantumkan tanggalnya dan baru di titik itu investor bisa melihat kapan saham dengan nilai nominal baru mulai diperdagangkan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -40633,15 +40833,15 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-11-24",
-    "acara": "Pemanggilan resmi RUPSLB diumumkan, agenda stock split dan komisaris terbit"
+    "acara": "Pemanggilan resmi RUPSLB diumumkan"
    },
    {
     "tanggal": "2026-12-15",
-    "acara": "Batas akhir e-Proxy dan voting elektronik lewat eASY.KSEI pukul 12.00 WIB"
+    "acara": "Batas akhir e-Proxy dan voting elektronik lewat eASY.KSEI"
    },
    {
     "tanggal": "2026-12-16",
-    "acara": "Pelaksanaan RUPSLB ADES, agenda stock split dan pergantian komisaris"
+    "acara": "RUPSLB ADES digelar, stock split 1:10 dan komisaris baru disetujui 100%"
    }
   ],
   "pembaruan": [
@@ -40650,9 +40850,15 @@ var ARTICLES = [
     "ringkas": "Surat pemanggilan resmi RUPSLB ADES mengungkap agenda: pergantian komisaris dan stock split saham rasio 1:10.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_ADES_E002_469849be-ebe9-4c73-ab17-9d0d3a9bca64-20261124161713.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-18T13:54:38",
+    "ringkas": "RUPSLB ADES resmi meloloskan stock split 1:10 dan komisaris baru dengan Julianto jadi Presiden Komisaris, menggantikan Hanjaya Limanto.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ADES_E013_cb246c17-150c-45c2-9e6f-5bfaa2d51996-20261218135440.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T16:17:11"
+  "diperbarui": "2026-12-18T13:54:38"
  },
  {
   "slug": "bunga-obligasi-adhi-24-november-berpotensi-tertunda",

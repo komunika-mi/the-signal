@@ -683,6 +683,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "fitch-bold-16-des-turunkan-peringkat-ke-cc-obligasi-ke-c-idn",
+  "category": "Aksi Korporasi",
+  "title": "Fitch BOLD 16 Des: [Turunkan] Peringkat ke CC, Obligasi ke C(idn)",
+  "deck": "Fitch menurunkan peringkat nasional jangka panjang BOLD jadi CC(idn) dan obligasi/sukuknya jadi C(idn), sekaligus mencabut status Rating Watch Negative.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "Fitch Ratings",
+   "peringkat kredit",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BOLD_E019_7e8f828d-bb5e-41b0-acd4-f72070c5b30f-20261218150317.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "transaksi-afiliasi-smdr-suntik-modal-rp6-5-miliar-ke-cumawis",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp6,5 Miliar ke Cumawis",
@@ -778,6 +794,54 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "suspensi-fire-dicabut-18-desember-perdagangan-aktif-lagi",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi FIRE Dicabut 18 Desember, [Perdagangan] Aktif Lagi",
+  "deck": "BEI mencabut suspensi saham FIRE mulai sesi II Jumat, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait data saham free float yang tidak sesuai.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FIRE",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_FIRE_B007_e5089718-f008-4591-8137-5953f3c798bb-20261218140004.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-akku-dibuka-18-desember-perdagangan-saham-kembali-aktif",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi AKKU Dibuka 18 Desember: [Perdagangan] Saham Kembali Aktif",
+  "deck": "BEI membuka kembali perdagangan saham AKKU mulai sesi II, 18 Desember 2026, setelah emiten memenuhi kewajiban terkait sanksi soal data free float.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AKKU",
+   "suspensi saham",
+   "BEI",
+   "free float"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_AKKU_B007_aa3650ec-d3f3-43c0-b2f1-2a6192fe52a7-20261218135941.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-ss-18-desember-suspensi-aktivitas-broker-dihentikan",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi SS 18 Desember: [Suspensi] Aktivitas Broker Dihentikan",
+  "deck": "BEI menghentikan seluruh aktivitas perdagangan PT Supra Sekuritas Indonesia (SS) di bursa sejak Sesi II, 18 Desember 2026, menyusul sanksi OJK.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SS",
+   "suspensi",
+   "OJK",
+   "broker saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/Exchange/pabPush20261218064947/Pengumuman Suspensi kepada PT Supra Sekuritas Indonesia (SS) [SS].pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
   "category": "Bisnis",
   "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
@@ -794,6 +858,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-bawa-delapan-eksportir-ke-hometable-deco-fair-2026-di-korea-selatan",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "apex-9m2026-laba-bersih-naik-ke-us-5-09-juta-pendapatan-turun-31",
+  "category": "Aksi Korporasi",
+  "title": "APEX 9M2026: [Laba Bersih] Naik ke US$5,09 Juta, Pendapatan Turun 31%",
+  "deck": "Pendapatan APEX turun 31% jadi US$43,71 juta dalam sembilan bulan 2026, tapi laba bersih melonjak ke US$5,09 juta dari US$1,52 juta seiring utang jangka panjang yang berkurang.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "APEX",
+   "Apexindo Pratama Duta",
+   "laporan keuangan",
+   "emiten migas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a886537f-1955-4b32-ac95-1f6e30ceb140-1/FinancialStatement-2026-III-APEX.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bri-salurkan-bsu-2026-ke-3-25-juta-pekerja-rp1-96-triliun",
@@ -4656,15 +4736,15 @@ var ARTICLES = [
  {
   "slug": "sukuk-bali-jatuh-tempo-15-desember-pelunasan-rp414-85-miliar-siap",
   "category": "Aksi Korporasi",
-  "title": "Sukuk BALI Jatuh Tempo 15 Desember: [Pelunasan] Rp414,85 Miliar Siap",
-  "deck": "BALI menyatakan dana pelunasan pokok sukuk Seri A senilai Rp414,85 miliar sudah siap, obligasi berhenti diperdagangkan di bursa mulai 15 Desember 2026.",
+  "title": "Sukuk BALI Rp414,85 Miliar [Lunas] per 15 Desember",
+  "deck": "BALI melunasi pokok sukuk Rp414,85 miliar dan kupon ke-4 Seri A pada 15 Desember 2026, menuntaskan seluruh kewajiban Sukuk Ijarah Tahap III Seri A.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BALI",
-   "sukuk",
-   "obligasi",
-   "jatuh tempo"
+   "Sukuk Ijarah",
+   "Bali Towerindo Sentra",
+   "Obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf",
   "sourceLabel": "IDX"
@@ -6438,87 +6518,6 @@ var ARTICLES = [
    "pemegang saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_INCI_E019_b464a14d-6c8a-4a2d-a649-d0db75c7572c-20261211143502.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "taspen-integrasikan-simgaji-dengan-sipd-ri",
-  "category": "BUMN",
-  "title": "TASPEN [Integrasikan] SIMGAJI dengan SIPD-RI",
-  "deck": "TASPEN menyambungkan aplikasi gaji ASN, SIMGAJI Web, dengan sistem keuangan daerah SIPD-RI milik Kemendagri untuk mempercepat rekonsiliasi gaji dan iuran pegawai negeri.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/taspen-integrasikan-simgaji-dengan-sipd-ri.jpg",
-  "imageV": "mxiqtml7",
-  "tags": [
-   "TASPEN",
-   "SIMGAJI",
-   "SIPD-RI",
-   "ASN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483142-dorong-akurasi-data-gaji-asn-taspen-integrasikan-simgaji-web-dengan-sipd-ri"
- },
- {
-  "slug": "iiff-bayar-imbal-hasil-surat-berharga-perpetual-30-des-2026",
-  "category": "Aksi Korporasi",
-  "title": "IIFF Bayar Imbal Hasil [Surat Berharga Perpetual] 30 Des 2026",
-  "deck": "Pemegang saham IIFF menyetujui pembayaran pertama imbal bagi hasil surat berharga perpetual tahap I 2026, dicairkan 30 Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IIFF",
-   "surat berharga perpetual",
-   "Indonesia Infrastructure Finance",
-   "obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IIFF_E019_4f70a20d-f680-47f9-b3bb-b725045850d1-20261211142609.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-rupsi-doid-10-des-covenant-diwaive-reprofiling-tenor-gagal",
-  "category": "Aksi Korporasi",
-  "title": "RUPO-RUPSI DOID 10 Des: Covenant Diwaive, [Reprofiling] Tenor Gagal",
-  "deck": "Pengesampingan rasio keuangan disetujui untuk empat instrumen utang BUMA, tapi usulan perpanjangan tenor dan perubahan bunga obligasi serta sukuk tidak lolos.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DOID",
-   "obligasi",
-   "restrukturisasi utang",
-   "BUMA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_DOID_E019_e964edc3-9982-48f7-adec-421ce2c0dead-20261211142413.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "trgu-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "TRGU Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
-  "deck": "Merespons surat BEI soal volatilitas sahamnya, TRGU menyatakan tidak ada fakta material yang disembunyikan dan pemegang saham utama belum berencana mengubah kepemilikannya.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRGU",
-   "Volatilitas Saham",
-   "BEI",
-   "Cerestar Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TRGU_E023A_8c0f4c50-f263-4173-aba7-0b607e877af6-20261211142216.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pnin-17-desember-laba-induk-naik-27-71",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PNIN 17 Desember: [Laba] Induk Naik 27,71%",
-  "deck": "Paninvest (PNIN) gelar public expose tahunan 17 Desember 2026; laba induk naik 27,71% jadi Rp805,64 miliar, meski pendapatan turun 4,55%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNIN",
-   "Paninvest",
-   "Public Expose",
-   "Laporan Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNIN_E003_aa1f28e0-9689-4e07-a755-6c47c95feeb2-20261211141749.pdf",
   "sourceLabel": "IDX"
  }
 ];

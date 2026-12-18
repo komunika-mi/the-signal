@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue IRSX Rp3,72 Triliun: [HMETD] Efektif, Dilusi 66,67%",
+  "deck": "OJK menyatakan efektif rights issue IRSX senilai hingga Rp3,72 triliun pada harga Rp300 per saham; pemegang saham lama yang tak ambil hak bisa terdilusi hingga 66,67 persen.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IRSX",
+   "rights issue",
+   "HMETD",
+   "Matra Tri Abadi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IRSX_E021_3ab0b23f-b4a5-4620-b046-821d78cbc28c-20261218085534.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-bmri-rp129-per-saham-total-rp12-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BMRI Rp129 per Saham, [Total] Rp12 Triliun",
+  "deck": "Bank Mandiri akan membagikan dividen interim Rp129 per saham untuk tahun buku 2026, senilai sekitar Rp12 triliun, setelah disetujui Direksi dan Komisaris pada 17 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BMRI",
+   "dividen interim",
+   "Bank Mandiri",
+   "dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",
+  "category": "Aksi Korporasi",
+  "title": "CSPA GTRA Rp249 Miliar: Suzuyo Jepang [Akuisisi] 27,4% Saham",
+  "deck": "Suzuyo & Co., Ltd. dari Jepang teken perjanjian bersyarat untuk membeli 27,4% saham GTRA senilai Rp249,1 miliar dari dua pemegang saham lama, tanpa mengubah pengendali perusahaan.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTRA",
+   "CSPA",
+   "Suzuyo & Co",
+   "akuisisi saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_81c4913e-778d-42fc-a32a-df76dbe89aa8-20261218082103.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gtra-teken-cssa-pmthmetd-suzuyo-serap-189-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "GTRA Teken [CSSA] PMTHMETD: Suzuyo Serap 189 Juta Saham",
+  "deck": "Suzuyo & Co. dari Jepang akan menyerap 189,4 juta saham baru GTRA senilai Rp90,93 miliar lewat skema PMTHMETD.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTRA",
+   "PMTHMETD",
+   "CSSA",
+   "Suzuyo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_d07c4402-1d93-4dfe-bf98-4ce23cd6f4b5-20261218082050.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026",
   "category": "Makroekonomi",
   "title": "DJP Kantongi Rp1,4 Triliun dari [Pajak] Minimum Global 2026",
@@ -6461,75 +6525,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "realisasi-dana-ipo-kbag-rp23-4-miliar-molor-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "Realisasi Dana IPO KBAG: Rp23,4 Miliar [Molor] ke 2027",
-  "deck": "KBAG melaporkan sisa Rp23,41 miliar dana modal kerja hasil IPO 2020 belum terealisasi, target penyelesaiannya diundur ke akhir 2027.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KBAG",
-   "IPO",
-   "penggunaan dana",
-   "laporan keterbukaan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBAG_E022_a04b992e-3c86-4b03-bfe7-89bb6f68dfa6-20261210101002.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret",
-  "category": "Industri",
-  "title": "Harga Kedelai Naik, Pasokan Tahu Tempe Bandung Barat [Seret]",
-  "deck": "KPPU Bandung memantau Pasar Tagog Padalarang karena pasokan tahu dan tempe menyusut akibat kenaikan harga kedelai, menjelang libur Natal dan Tahun Baru.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/harga-kedelai-naik-pasokan-tahu-tempe-bandung-barat-seret.jpg",
-  "imageV": "mxgygbur",
-  "tags": [
-   "tahu tempe",
-   "kedelai",
-   "KPPU",
-   "Bandung Barat"
-  ],
-  "kreditFoto": "Komisi Pengawas Persaingan Usaha",
-  "sourceUrl": "https://kppu.go.id/berita/kppu-bandung-pantau-dampak-kenaikan-harga-kedelai-terhadap-pasokan-tahu-dan-tempe",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "i-eu-cepa-ditarget-berlaku-1-januari-2027",
-  "category": "Global",
-  "title": "I-EU CEPA Ditarget Berlaku [1 Januari 2027]",
-  "deck": "Pemerintah mengejar ratifikasi I-EU CEPA agar berlaku 1 Januari 2027, saat tarif nol berlaku untuk 90,4 persen pos tarif Uni Eropa dan 78,7 persen pos tarif Indonesia.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/i-eu-cepa-ditarget-berlaku-1-januari-2027.jpg",
-  "imageV": "mxgyggf5",
-  "tags": [
-   "I-EU CEPA",
-   "Uni Eropa",
-   "tarif ekspor",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pelaku-usaha-kunci-sukses-indonesia-eu-cepa",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026",
-  "category": "Bisnis",
-  "title": "Ekspor Rempah RI ke Taiwan [Naik] 16,26 Persen Sepanjang 2026",
-  "deck": "PT Indoniaga Makmur Sejahtera kembali ekspor rempah senilai Rp1,12 miliar ke Taiwan, menyusul kenaikan ekspor rempah Indonesia ke Taiwan 16,26 persen pada Januari-Oktober 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/ekspor-rempah-ri-ke-taiwan-naik-16-26-persen-sepanjang-2026.jpg",
-  "imageV": "mxgygi1v",
-  "tags": [
-   "Ekspor",
-   "Rempah",
-   "Taiwan",
-   "Perdagangan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/permintaan-berlanjut-pelaku-usaha-rempah-teruskan-ekspor-ke-taiwan",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

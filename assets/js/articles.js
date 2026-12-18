@@ -3,6 +3,150 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
+  "category": "Aksi Korporasi",
+  "title": "Rights Issue IRSX Rp3,72 Triliun: [HMETD] Efektif, Dilusi 66,67%",
+  "deck": "OJK menyatakan efektif rights issue IRSX senilai hingga Rp3,72 triliun pada harga Rp300 per saham; pemegang saham lama yang tak ambil hak bisa terdilusi hingga 66,67 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T08:55:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IRSX_E021_3ab0b23f-b4a5-4620-b046-821d78cbc28c-20261218085534.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IRSX",
+  "tags": [
+   "IRSX",
+   "rights issue",
+   "HMETD",
+   "Matra Tri Abadi"
+  ],
+  "body": [
+   "PT Folago Global Nusantara Tbk (IRSX) resmi mengantongi pernyataan efektif dari Otoritas Jasa Keuangan untuk rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I atau rights issue), berdasarkan surat OJK Nomor S-123/PM.2/2026 tanggal 17 Desember 2026. Perseroan akan menerbitkan sebanyak-banyaknya 12.390.094.754 saham baru bernilai nominal Rp15 per saham, setara 66,67 persen dari total modal disetor setelah aksi ini rampung. Setiap pemegang satu saham lama yang tercatat pada 4 Januari 2027 berhak atas dua HMETD, dan setiap HMETD bisa dipakai membeli satu saham baru seharga Rp300. Jika seluruh jatah terserap, dana yang masuk ke kas perseroan bisa mencapai Rp3,72 triliun.",
+   "Bersamaan dengan saham baru, perseroan juga menerbitkan sebanyak-banyaknya 1.239.009.475 Waran Seri II secara cuma-cuma sebagai bonus bagi pemegang saham baru, dengan rasio setiap 10 saham hasil pelaksanaan HMETD mendapat 1 waran. Waran ini bisa ditukar dengan saham baru seharga Rp600 per saham mulai 22 Juli 2027 sampai 23 Juli 2029, dan jika seluruhnya dieksekusi bisa menambah dana perseroan hingga Rp743,4 miliar. PT Matra Tri Abadi, pemegang saham pengendali IRSX dengan 3.961.527.100 saham atau 63,95 persen kepemilikan per 9 Oktober 2026, telah menyatakan secara tertulis pada 12 Oktober 2026 akan melaksanakan seluruh haknya sebanyak 7.923.054.200 HMETD senilai Rp2,38 triliun. PT Matra Tri Abadi juga berperan sebagai pembeli siaga yang sanggup menyerap sisa saham yang tidak diambil pemegang HMETD lain, sebanyak-banyaknya 4.467.040.554 saham senilai Rp1,34 triliun.",
+   "Perseroan menjadwalkan periode perdagangan sekaligus pelaksanaan HMETD berlangsung 7 Januari sampai 20 Januari 2027, dengan pencatatan saham hasil pelaksanaan di Bursa Efek Indonesia pada 11 hingga 22 Januari 2027. Bagi pemegang saham lama yang tidak ikut menebus haknya, dokumen menyebut potensi dilusi kepemilikan hingga 66,67 persen setelah rights issue ini, dan bisa membengkak menjadi 68,75 persen jika seluruh Waran Seri II nantinya dilaksanakan."
+  ],
+  "fotoAdegan": "Technician inspecting server racks in a dim data center aisle, cables and blinking status lights in close focus",
+  "takeaway": "Laporan ini condong netral karena dua sisi besar saling mengimbangi: suntikan dana dalam jumlah sangat besar bagi perseroan, berbanding dilusi kepemilikan yang tajam bagi pemegang saham yang tidak ikut menebus haknya. Yang paling tersentuh adalah jumlah saham beredar, yang berpotensi melonjak sekitar tiga kali lipat dari posisi sekarang begitu rights issue dan warannya rampung, sehingga laba per saham, yaitu keuntungan perusahaan dibagi jumlah saham yang beredar, bisa langsung tergerus meski labanya sendiri tidak berubah. Komitmen PT Matra Tri Abadi selaku pengendali untuk menebus seluruh haknya senilai Rp2,38 triliun sekaligus menjadi pembeli siaga atas sisa saham menunjukkan keyakinan bahwa dana sebesar ini memang dibutuhkan dan risiko gagal serap kecil, tetapi itu juga berarti porsi kepemilikan pengendali relatif terjaga sementara pemegang saham minoritas yang pasif yang menanggung dilusi. Yang perlu dipantau berikutnya adalah periode pelaksanaan HMETD pada 7 sampai 20 Januari 2027 serta kepastian pembayaran penuh dari pembeli siaga pada 25 Januari 2027, karena dari situ baru terlihat berapa dana yang benar-benar masuk dan seberapa besar porsi akhir yang diserap PT Matra Tri Abadi.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetInformasi Tambahan dan/atau Perubahan Informasikepada Pemegang Saham terkait Penambahan Modal denganMemberikan Hak Memesan Efek Terlebih Dahulu I (“PMHMETD ",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Hari terakhir saham IRSX diperdagangkan dengan hak HMETD melekat"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Mulai diperdagangkan tanpa HMETD di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pencatatan pemegang saham yang berhak atas HMETD"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Distribusi HMETD ke rekening pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Mulai perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Batas akhir perdagangan dan pelaksanaan HMETD"
+   },
+   {
+    "tanggal": "2027-01-22",
+    "acara": "Penjatahan atas pemesanan saham tambahan"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran penuh oleh pembeli siaga Matra Tri Abadi"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-bmri-rp129-per-saham-total-rp12-triliun",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BMRI Rp129 per Saham, [Total] Rp12 Triliun",
+  "deck": "Bank Mandiri akan membagikan dividen interim Rp129 per saham untuk tahun buku 2026, senilai sekitar Rp12 triliun, setelah disetujui Direksi dan Komisaris pada 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T08:51:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BMRI",
+  "tags": [
+   "BMRI",
+   "dividen interim",
+   "Bank Mandiri",
+   "dividen"
+  ],
+  "body": [
+   "PT Bank Mandiri (Persero) Tbk akan membagikan dividen interim untuk tahun buku 2026 sebesar Rp129 per saham. Berdasarkan keterbukaan informasi yang disampaikan perseroan, keputusan ini diambil Direksi dan mendapat persetujuan Dewan Komisaris pada 17 Desember 2026. Dengan jumlah saham beredar Bank Mandiri sebanyak 93.333.333.332 lembar, total dana yang akan dibagikan kepada pemegang saham mencapai kisaran Rp12 triliun.",
+   "Bank Mandiri belum mengumumkan jadwal rinci pembagian dividen interim ini, seperti tanggal pencatatan pemegang saham (recording date) atau tanggal pembayaran. Perseroan menyatakan jadwal tersebut akan ditetapkan mengikuti ketentuan Surat Keputusan Direksi Bursa Efek Indonesia No. Kep-00077/BEI/09-2021 yang mengatur pelaksanaan pembagian dividen saham, saham bonus, dan dividen interim. Laporan ditandatangani oleh Adhika Vista selaku pejabat Corporate Secretary Group Bank Mandiri.",
+   "Dalam suratnya, Bank Mandiri menyatakan pembagian dividen interim ini tidak memberikan dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Dividen interim berbeda dari dividen final yang biasanya diputuskan dan disahkan dalam Rapat Umum Pemegang Saham Tahunan (RUPST), karena dividen interim dibagikan di tengah tahun buku berjalan sebelum laporan keuangan tahunan rampung diaudit."
+  ],
+  "fotoAdegan": "Exterior view of a modern glass bank tower in Jakarta's financial district, afternoon sunlight, pedestrians walking below on the sidewalk.",
+  "takeaway": "Laporan ini condong positif bagi pemegang saham BMRI, karena pembagian dividen di tengah tahun biasanya mencerminkan keyakinan manajemen atas kekuatan laba perseroan sepanjang 2026, dan perseroan sendiri menyatakan langkah ini tidak mengganggu kondisi keuangannya. Pos yang tersentuh adalah ekuitas, yaitu total modal pemilik yang tercatat di neraca bank, karena dana dividen diambil dari laba yang sudah dihasilkan sehingga mengurangi laba ditahan yang biasanya menambah ekuitas, serta arus kas, yaitu uang tunai yang benar-benar keluar dari kas perseroan begitu pembayaran dilakukan, dalam hal ini sekitar Rp12 triliun. Yang perlu dipantau berikutnya adalah pengumuman jadwal resmi oleh Bank Mandiri, termasuk tanggal pencatatan pemegang saham dan tanggal pembayaran, yang menurut dokumen ini akan mengikuti aturan Bursa Efek Indonesia Kep-00077/BEI/09-2021 namun belum ditetapkan tanggalnya dalam laporan ini.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Pembagian dividen interim"
+ },
+ {
+  "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",
+  "category": "Aksi Korporasi",
+  "title": "CSPA GTRA Rp249 Miliar: Suzuyo Jepang [Akuisisi] 27,4% Saham",
+  "deck": "Suzuyo & Co., Ltd. dari Jepang teken perjanjian bersyarat untuk membeli 27,4% saham GTRA senilai Rp249,1 miliar dari dua pemegang saham lama, tanpa mengubah pengendali perusahaan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T08:21:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_81c4913e-778d-42fc-a32a-df76dbe89aa8-20261218082103.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTRA",
+  "tags": [
+   "GTRA",
+   "CSPA",
+   "Suzuyo & Co",
+   "akuisisi saham"
+  ],
+  "body": [
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) menyampaikan keterbukaan informasi bahwa pada 17 Desember 2026, PT Adika Eka Putra (PT AEP) dan PT Trimulti Adinata Perkasa (PT TAP) selaku penjual menandatangani Perjanjian Jual Beli Saham Bersyarat (Conditional Share Purchase Agreement atau CSPA) dengan Suzuyo & Co., Ltd., perusahaan asal Jepang, sebagai calon pembeli. Berdasarkan perjanjian itu, Suzuyo akan membeli 519.058.750 saham GTRA, masing-masing 259.529.375 saham dari PT AEP dan 259.529.375 saham dari PT TAP, atau setara 27,4 persen dari seluruh saham GTRA yang telah ditempatkan dan disetor penuh. Harga yang disepakati Rp480 per saham, sehingga total nilai transaksi mencapai Rp249,1 miliar, tepatnya Rp249.148.200.000.",
+   "Pada saat penandatanganan, Suzuyo & Co. bukan pihak yang terafiliasi dengan GTRA, dan perusahaan Jepang itu menyatakan tujuannya semata untuk melakukan investasi di GTRA, yang bergerak di bidang angkutan bermotor untuk barang umum. GTRA menegaskan bahwa penandatanganan CSPA ini belum berarti saham sudah berpindah tangan. Penyelesaian transaksi masih bergantung pada pemenuhan atau pengesampingan sejumlah persyaratan pendahuluan yang diatur dalam perjanjian, dan dokumen ini tidak merinci tenggat waktunya.",
+   "Jika transaksi ini rampung, kepemilikan Suzuyo di GTRA akan bertambah menjadi 27,4 persen, sementara saham PT AEP dan PT TAP berkurang sejumlah saham yang mereka jual. GTRA memastikan transaksi ini tidak akan mengubah pengendali perusahaan dan tidak berdampak material terhadap operasional, aspek hukum, maupun kepatuhan perusahaan. Laporan ini disampaikan oleh Sekretaris Perusahaan GTRA, Naomy Herdhia, berdasarkan surat pemberitahuan dari Ronny Senjaya kepada perseroan tertanggal 18 Desember 2026."
+  ],
+  "fotoAdegan": "Fleet of cargo trucks lined up at a logistics depot yard in Jakarta, drivers inspecting tires in early morning light.",
+  "takeaway": "Laporan ini condong positif bagi GTRA karena menghadirkan investor strategis asing, Suzuyo & Co., Ltd. dari Jepang, yang berencana mengambil 27,4 persen saham dari dua pemegang saham lama, PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, porsi yang cukup besar untuk berpotensi membawa pengaruh strategis pada bisnis angkutan barang GTRA meski belum mengubah pengendali perusahaan. Perlu dicatat, dana Rp249,1 miliar dari transaksi ini mengalir ke kantong kedua penjual, bukan ke kas GTRA, sehingga tidak langsung menambah modal atau mengurangi utang perusahaan, dan karena ini jual beli saham lama bukan penerbitan saham baru, jumlah saham beredar maupun laba per saham tidak terpengaruh. Yang perlu dipantau berikutnya adalah proses penyelesaian atau closing transaksi, yang menurut dokumen ini masih bergantung pada pemenuhan sejumlah syarat pendahuluan dalam perjanjian tanpa tenggat waktu yang dirinci, sehingga kepastian soal kapan dan apakah peralihan saham benar-benar terjadi baru akan terlihat dari keterbukaan informasi lanjutan GTRA.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasi atau Fakta Material Mengenai Penandatanganan Perjanjian Jual Beli Saham Bersyarat (Conditional Share Purchase Agreement atau “CSPA”)"
+ },
+ {
+  "slug": "gtra-teken-cssa-pmthmetd-suzuyo-serap-189-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "GTRA Teken [CSSA] PMTHMETD: Suzuyo Serap 189 Juta Saham",
+  "deck": "Suzuyo & Co. dari Jepang akan menyerap 189,4 juta saham baru GTRA senilai Rp90,93 miliar lewat skema PMTHMETD.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T08:20:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E019_d07c4402-1d93-4dfe-bf98-4ce23cd6f4b5-20261218082050.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTRA",
+  "tags": [
+   "GTRA",
+   "PMTHMETD",
+   "CSSA",
+   "Suzuyo"
+  ],
+  "body": [
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) menandatangani Perjanjian Penyertaan Saham Bersyarat (Conditional Share Subscription Agreement atau CSSA) pada 17 Desember 2026 dengan Suzuyo & Co., Ltd., perusahaan asal Jepang yang berstatus calon investor baru dan belum terafiliasi dengan GTRA. Berdasarkan perjanjian itu, Suzuyo akan mengambil bagian atas 189.437.500 saham baru GTRA melalui skema Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD), setara 10 persen dari jumlah saham GTRA sebelum penerbitan atau sekitar 9,09 persen sesudahnya. Harga pelaksanaan disepakati Rp480 per saham, sehingga total nilai transaksi mencapai Rp90,93 miliar.",
+   "Selain GTRA dan Suzuyo, CSSA ini juga ditandatangani oleh dua pemegang saham GTRA, yaitu PT Adika Eka Putra dan PT Trimulti Adinata Perkasa. Transaksi ini terpisah dari Perjanjian Jual Beli Saham Bersyarat (CSPA) yang sebelumnya diumumkan GTRA, di mana Suzuyo berencana membeli 27,4 persen saham lama GTRA senilai Rp249 miliar dari dua pemegang saham yang sama. Dana hasil PMTHMETD kali ini rencananya dipakai untuk membayar kembali utang dan/atau belanja modal, serta mengembangkan usaha GTRA dan kelompok usahanya. Penyelesaian transaksi masih bergantung pada pemenuhan sejumlah syarat pendahuluan yang diatur dalam CSSA, dan GTRA belum merinci tenggat waktunya.",
+   "GTRA menegaskan bahwa penandatanganan CSSA ini belum berarti saham baru sudah diterbitkan atau dana sudah diterima. Jika transaksi rampung, modal ditempatkan dan disetor penuh perseroan akan naik dari Rp189.437.500.000 menjadi Rp208.381.250.000. Pemegang saham yang tidak ikut serta dalam PMTHMETD ini akan terdilusi kepemilikannya sekitar 9,09 persen secara relatif."
+  ],
+  "fotoAdegan": "Rows of commercial cargo trucks parked in a logistics yard at dawn, drivers checking tires, overcast sky",
+  "takeaway": "Laporan ini condong positif bagi GTRA karena skema PMTHMETD mendatangkan dana segar langsung ke kas perusahaan, berbeda dari CSPA sebelumnya yang hanya memindahkan saham lama ke tangan Suzuyo tanpa menambah modal perseroan. Yang tersentuh di sini adalah modal disetor atau ekuitas, yang akan naik dari Rp189,44 miliar menjadi Rp208,38 miliar, serta jumlah saham beredar yang bertambah 189,4 juta lembar sehingga laba per saham pemegang lama berpotensi terdilusi sekitar 9,09 persen. Pelaku pasar memperhatikan pos ini karena dana segar yang dipakai membayar utang biasanya meringankan beban bunga ke depan, sementara penambahan jumlah saham beredar membagi laba perusahaan ke lebih banyak lembar. Yang perlu dipantau berikutnya adalah pemenuhan syarat-syarat pendahuluan dalam CSSA yang belum diberi tenggat pasti oleh GTRA, termasuk kemungkinan agenda RUPS untuk menyetujui PMTHMETD ini.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasi atau Fakta Material Mengenai Penandatanganan Perjanjian Penyertaan Saham Bersyarat (Conditional Share Subscription Agreement atau “CSSA”)"
+ },
+ {
   "slug": "djp-kantongi-rp1-4-triliun-dari-pajak-minimum-global-2026",
   "category": "Makroekonomi",
   "title": "DJP Kantongi Rp1,4 Triliun dari [Pajak] Minimum Global 2026",
@@ -22562,8 +22706,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-ptpw-11-januari-2027-dps-dicatat-17-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PTPW 11 Januari 2027: DPS [Dicatat] 17 Desember",
-  "deck": "RUPSLB PTPW digelar 11 Januari 2027 di Tangerang. DPS dicatat 17 Desember 2026, pemanggilan resmi 18 Desember 2026.",
+  "title": "RUPSLB PTPW 11 Januari 2027: [Agenda] Rombak Komisaris Diusulkan",
+  "deck": "Pemanggilan resmi RUPSLB PTPW terbit 18 Desember 2026. Agenda meliputi perubahan susunan Dewan Komisaris dan pencatatan perubahan pemegang saham. Rapat tetap 11 Januari 2027 di Tangerang.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T18:17:34",
@@ -22573,27 +22717,28 @@ var ARTICLES = [
   "tags": [
    "PTPW",
    "RUPSLB",
-   "RUPS",
-   "Pratama Widya"
+   "Dewan Komisaris",
+   "Pemegang Saham"
   ],
   "body": [
-   "PT Pratama Widya Tbk (PTPW) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 11 Januari 2027, pukul 14.00 WIB, di Widya Griya, Jalan Kelapa Buaran PLN No. 92 A-D, Cikokol, Tangerang. Pemegang saham yang berhak hadir atau memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Kamis, 17 Desember 2026, sehari sebelum surat pemanggilan resmi diterbitkan pada Jumat, 18 Desember 2026.",
-   "Rapat akan digelar melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI), sehingga pemegang saham dapat memberikan kuasa dan memilih opsi suara secara elektronik. Pemberian atau perubahan kuasa e-proxy itu harus dilakukan paling lambat satu hari kerja sebelum rapat, yakni Jumat, 8 Januari 2027. Perseroan juga membuka ruang bagi pemegang saham yang mewakili sedikitnya 1/20 atau lebih dari total saham berhak suara untuk mengusulkan mata acara rapat, dengan syarat diajukan paling lambat tujuh hari sebelum tanggal pemanggilan dan disertai alasan serta bahan usulan.",
-   "Dokumen pengumuman ini belum memuat agenda utama RUPSLB karena mata acara lengkap baru akan diumumkan bersamaan dengan surat pemanggilan resmi pada 18 Desember 2026. Surat pengumuman ditandatangani oleh Fredy Arya Bimantara mewakili Direksi Perseroan, merujuk pada POJK Nomor 15/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka serta POJK Nomor 14 Tahun 2025 tentang Pelaksanaan RUPS secara Elektronik."
+   "PT Pratama Widya Tbk (PTPW) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 18 Desember 2026, sekaligus membuka agenda yang sebelumnya belum diumumkan. Ada dua mata acara: perubahan susunan Dewan Komisaris Perseroan, dan pencatatan perubahan susunan pemegang saham dalam Perseroan.",
+   "Agenda pertama soal Dewan Komisaris merujuk pada Pasal 17 ayat (2) Anggaran Dasar Perseroan dan aturan Otoritas Jasa Keuangan tentang Direksi dan Dewan Komisaris. Surat pemanggilan belum menyebut nama calon komisaris, sehingga komposisi barunya baru akan diketahui saat rapat berlangsung. Agenda kedua bersifat administratif, yaitu kewajiban Direksi mencatat perpindahan kepemilikan saham ke dalam daftar pemegang saham sesuai Pasal 56 UU Perseroan Terbatas, bukan pengumuman perubahan pengendali.",
+   "Rapat tetap dijadwalkan Senin, 11 Januari 2027 pukul 14.00 WIB, di Widya Griya, Jalan Kelapa Buaran PLN No. 92 A-D, Cikokol, Tangerang. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Kamis, 17 Desember 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sebelumnya.",
+   "Pemegang saham yang tidak hadir fisik bisa memberi kuasa elektronik lewat sistem eASY.KSEI, dengan batas pemberian atau perubahan kuasa paling lambat Jumat, 8 Januari 2027 pukul 16.00 WIB untuk penyerahan ke Biro Administrasi Efek PT Adimitra Jasa Korpora, atau pukul 12.00 WIB sehari sebelum rapat untuk perubahan suara lewat sistem elektronik. Notaris yang ditunjuk untuk rapat ini adalah Syarifudin, S.H. Surat pemanggilan ditandatangani oleh Direksi Perseroan, diwakili Fredy Arya Bimantara."
   ],
   "fotoAdegan": "Empty formal meeting hall with rows of chairs facing a podium, large windows, soft morning light, modern office interior.",
-  "takeaway": "Laporan ini netral bagi PTPW karena sifatnya murni prosedural, yakni pemberitahuan awal sebelum agenda resmi RUPSLB dibuka ke publik. Belum ada pos kinerja keuangan yang tersentuh, baik ekuitas, arus kas, maupun jumlah saham beredar, sebab dokumen ini hanya mengatur jadwal dan mekanisme rapat, bukan isi keputusan yang akan diambil. Yang perlu dipantau adalah surat pemanggilan resmi pada 18 Desember 2026, yang akan membuka mata acara RUPSLB secara lengkap, menyusul rapat itu sendiri pada 11 Januari 2027 dan batas akhir pemberian e-proxy pada 8 Januari 2027.",
+  "takeaway": "Laporan ini netral bagi PTPW karena kedua agenda yang baru dibuka masih bersifat prosedural, bukan keputusan yang mengubah nilai Perseroan. Belum ada pos kinerja keuangan yang tersentuh seperti ekuitas, arus kas, atau jumlah saham beredar, karena agenda pertama baru sebatas rencana mengganti susunan Dewan Komisaris tanpa nama calon, sementara agenda kedua hanya kewajiban administratif mencatat perpindahan saham ke daftar resmi Perseroan, bukan pengumuman pergantian pengendali. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 11 Januari 2027, yakni siapa yang akan duduk di Dewan Komisaris baru dan rincian perubahan pemegang saham yang dicatat, dengan batas akhir pemberian kuasa elektronik pada 8 Januari 2027.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
     "tanggal": "2026-12-17",
-    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir di RUPS"
+    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir di RUPSLB"
    },
    {
     "tanggal": "2026-12-18",
-    "acara": "Pemanggilan resmi RUPSLB, agenda lengkap diumumkan"
+    "acara": "Pemanggilan resmi RUPSLB, agenda komisaris dan pemegang saham dibuka"
    },
    {
     "tanggal": "2027-01-08",
@@ -22603,7 +22748,16 @@ var ARTICLES = [
     "tanggal": "2027-01-11",
     "acara": "RUPSLB PTPW digelar di Widya Griya, Tangerang"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T08:40:44",
+    "ringkas": "Pemanggilan resmi RUPSLB PTPW terbit, membuka agenda perubahan Dewan Komisaris dan pencatatan perubahan pemegang saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PTPW_E002_2bf27bb0-730c-49b3-a872-32dc49086109-20261218084046.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-18T08:40:44"
  },
  {
   "slug": "pelunasan-obligasi-biif-rp101-39-miliar-lunas-3-desember",
@@ -23409,8 +23563,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-andi-11-januari-2027-agenda-ganti-direksi-ubah-alamat",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ANDI 11 Januari 2027: Agenda Ganti Direksi, [Rombak AD]",
-  "deck": "PT Andira Agro Tbk memperluas agenda RUPSLB 11 Januari 2027: perubahan Anggaran Dasar kini juga menyesuaikan seluruh AD dengan aturan OJK terbaru, bukan cuma klasifikasi usaha. Jadwal rapat tidak berubah.",
+  "title": "RUPSLB ANDI 11 Januari 2027: [Panggilan] Agenda Direksi-Komisaris",
+  "deck": "Panggilan resmi RUPSLB ANDI terbit 18 Desember 2026. Agenda yang tercantum dalam surat panggilan hanya pergantian Direksi dan Dewan Komisaris, tanpa menyebut perubahan Anggaran Dasar atau alamat perseroan seperti pengumuman sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T13:22:55",
@@ -23420,17 +23574,17 @@ var ARTICLES = [
   "tags": [
    "ANDI",
    "RUPSLB",
-   "Anggaran Dasar",
-   "Tata Kelola"
+   "Pergantian Direksi",
+   "Panggilan RUPS"
   ],
   "body": [
-   "PT Andira Agro Tbk (ANDI) merevisi pengumuman Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang tetap akan digelar Senin, 11 Januari 2027. Revisi ini memperluas agenda kedua: selain mengubah Pasal 3 Anggaran Dasar soal klasifikasi bidang usaha agar sesuai Peraturan Badan Pusat Statistik Nomor 7 Tahun 2025, agenda itu kini juga mencakup penyesuaian seluruh Anggaran Dasar Perseroan agar memenuhi Peraturan Otoritas Jasa Keuangan Nomor 14 Tahun 2025. Artinya perubahan anggaran dasar yang dibahas bukan hanya soal kategori usaha, tapi berpotensi menyentuh ketentuan lain di anggaran dasar perseroan.",
-   "Dua agenda lain tetap sama seperti pengumuman sebelumnya. Pertama, perubahan susunan Dewan Komisaris dan Direksi, dengan dasar hukum Pasal 11 ayat 6 dan Pasal 14 ayat 5 Anggaran Dasar Perseroan, Pasal 94 ayat 3 dan Pasal 111 ayat 3 Undang-Undang Perseroan Terbatas, serta Peraturan OJK Nomor 33/POJK.04/2014. Perseroan masih belum menyebutkan nama direksi atau komisaris yang akan diganti. Kedua, perubahan alamat dan tempat kedudukan perseroan, dan dokumen ini pun belum menyebutkan alamat baru yang dituju.",
-   "Jadwal penyelenggaraan juga tidak berubah. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan 17 Desember 2026. Panggilan resmi rapat akan terbit 18 Desember 2026. Pemegang saham dapat memberi kuasa secara elektronik lewat sistem eASY.KSEI, atau mengirim surat kuasa fisik asli ke PT Datindo Entrycom selaku biro administrasi efek, paling lambat 6 Januari 2027.",
-   "Rapat akan berlangsung di Gedung Graha Mandiri Lantai 16 Litehub, Jalan Imam Bonjol Nomor 61, Menteng, Jakarta Pusat, pukul 10.00 sampai 12.00 WIB, dengan mekanisme e-proxy dan e-voting. Notaris dibantu Datindo akan menghitung suara untuk setiap agenda, termasuk suara yang masuk lewat eASY.KSEI maupun yang disampaikan langsung di lokasi oleh pemegang saham yang tidak memberi kuasa elektronik."
+   "PT Andira Agro Tbk (ANDI) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 18 Desember 2026, sesuai jadwal yang sudah diumumkan sebelumnya. Namun surat panggilan ini hanya mencantumkan satu agenda, yaitu perubahan susunan Dewan Komisaris dan Direksi Perseroan, dengan dasar hukum Pasal 11 ayat 6 dan Pasal 14 ayat 5 Anggaran Dasar Perseroan, Pasal 94 ayat 3 dan Pasal 111 ayat 3 Undang-Undang Perseroan Terbatas, serta Peraturan OJK Nomor 33/POJK.04/2014.",
+   "Agenda perubahan Anggaran Dasar, yang sebelumnya diperluas dari sekadar klasifikasi bidang usaha menjadi penyesuaian seluruh Anggaran Dasar dengan Peraturan OJK Nomor 14 Tahun 2025, tidak lagi muncul di surat panggilan resmi ini. Begitu juga agenda perubahan alamat dan tempat kedudukan perseroan yang sempat diumumkan. Perseroan belum memberikan penjelasan soal hilangnya dua agenda tersebut dari panggilan resmi.",
+   "Rapat tetap akan digelar Senin, 11 Januari 2027, pukul 10.00 sampai 12.00 WIB, di Gedung Graha Mandiri Lantai 16 Litehub, Jalan Imam Bonjol Nomor 61, Menteng, Jakarta Pusat, dengan mekanisme e-proxy dan e-voting lewat eASY.KSEI. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham pada penutupan perdagangan 17 Desember 2026. Surat kuasa fisik asli, bila tidak memakai e-proxy, harus sudah diterima PT Datindo Entrycom selaku biro administrasi efek paling lambat 6 Januari 2027.",
+   "Perhitungan suara dalam rapat akan dilakukan oleh Notaris Desman, S.H., M.Hum, dibantu Datindo, mencakup suara yang masuk lewat eASY.KSEI maupun yang disampaikan langsung di lokasi oleh pemegang saham yang tidak memberi kuasa elektronik. Perseroan belum menyebutkan nama calon direksi atau komisaris yang akan diganti."
   ],
   "fotoAdegan": "Rows of empty conference chairs around a long polished table in a high-rise meeting room, Jakarta skyline through windows",
-  "takeaway": "Revisi ini tetap netral bagi ANDI, karena perluasan lingkup perubahan Anggaran Dasar maupun ketiga agenda lainnya masih bersifat administratif dan belum membawa angka keuangan yang bisa ditimbang. Tidak ada pos ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang tersentuh langsung oleh dokumen ini, sebab yang diubah hanya kerangka Anggaran Dasar dan susunan pengurus, bukan modal atau kegiatan operasional perseroan, meski pelaku pasar tetap mencermati siapa yang akan memimpin perseroan ke depan dan apakah penyesuaian Anggaran Dasar yang lebih luas ini kelak membuka ruang perubahan pada kewenangan direksi atau struktur permodalan. Yang perlu dipantau berikutnya adalah nama calon direksi dan komisaris yang biasanya baru diedarkan menjelang panggilan resmi pada 18 Desember 2026, serta hasil keputusan RUPSLB itu sendiri pada 11 Januari 2027.",
+  "takeaway": "Panggilan resmi ini tetap netral bagi ANDI, sebab yang berubah hanyalah kejelasan agenda, bukan angka keuangan perseroan. Yang patut dicatat, agenda perubahan Anggaran Dasar dan perubahan alamat perseroan yang sempat diumumkan sebelumnya kini tidak muncul lagi dalam surat panggilan resmi, hanya menyisakan agenda pergantian Direksi dan Dewan Komisaris. Tidak ada pos ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang tersentuh oleh dokumen ini, karena yang dipertaruhkan adalah susunan pengurus perseroan, bukan permodalan atau kegiatan usahanya, meski siapa yang memimpin perusahaan tetap memengaruhi arah strategi ke depan. Yang perlu dipantau berikutnya adalah batas akhir pengiriman surat kuasa asli ke Datindo Entrycom pada 6 Januari 2027, dan hasil keputusan RUPSLB itu sendiri pada 11 Januari 2027 soal siapa direksi dan komisaris baru perseroan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23441,7 +23595,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-18",
-    "acara": "Tanggal pemanggilan resmi RUPSLB"
+    "acara": "Panggilan resmi RUPSLB ANDI diterbitkan"
    },
    {
     "tanggal": "2027-01-06",
@@ -23449,7 +23603,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2027-01-11",
-    "acara": "RUPSLB ANDI membahas pergantian direksi/komisaris dan perubahan Anggaran Dasar"
+    "acara": "RUPSLB ANDI membahas pergantian Direksi dan Dewan Komisaris"
    }
   ],
   "pembaruan": [
@@ -23458,9 +23612,15 @@ var ARTICLES = [
     "ringkas": "Agenda perubahan Anggaran Dasar RUPSLB ANDI diperluas, kini juga menyesuaikan seluruh AD dengan POJK Nomor 14/2025.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_ANDI_E001_0ce08189-1810-426c-8f88-9470c9a9d254-20261204104906.pdf",
     "judulIdx": "Perubahan dan Pengumuman RUPS"
+   },
+   {
+    "tanggal": "2026-12-18T09:18:15",
+    "ringkas": "Panggilan resmi RUPSLB ANDI terbit, agenda resminya hanya pergantian Direksi dan Komisaris, tanpa agenda perubahan AD atau alamat.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ANDI_E002_9bdebd8c-191e-451f-a6d7-fa388e4f52e9-20261218091816.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-12-04T10:49:05"
+  "diperbarui": "2026-12-18T09:18:15"
  },
  {
   "slug": "ppri-dirut-dan-komisaris-mundur-berlaku-efektif-usai-rupslb",
@@ -30684,8 +30844,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wskt-2-des-suspensi-tunggu-syarat-administratif-bei",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WSKT 15 Desember: [NKB] Kontrak Baru Susut ke Rp7,4 T",
-  "deck": "Waskita menyerahkan materi Public Expose 15 Desember ke BEI: kontrak baru susut ke Rp7,4 triliun, muncul utang regres klaim penjaminan Rp722 miliar, ekuitas masih tipis Rp1,0 triliun.",
+  "title": "Public Expose WSKT: NKB Naik ke Rp10,1 T, [Suspensi] Diincar Q1 2027",
+  "deck": "Hasil Public Expose 15 Desember: NKB Waskita naik ke Rp10,1 triliun usai dua proyek baru Rp2,4 triliun, suspensi saham ditarget lepas kuartal I 2027 usai kupon obligasi dibayar 23 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "27 November 2026",
   "isoDate": "2026-11-27T23:01:20",
@@ -30694,25 +30854,25 @@ var ARTICLES = [
   "emiten": "WSKT",
   "tags": [
    "WSKT",
-   "Public Expose",
    "Suspensi Saham",
-   "Waskita Karya"
+   "Public Expose",
+   "NKB"
   ],
   "body": [
-   "PT Waskita Karya (Persero) Tbk (WSKT) pada 10 Desember 2026 menyerahkan materi lengkap yang akan dipaparkan dalam Public Expose Tahunan 2026 ke Bursa Efek Indonesia, menjelang acara yang dijadwalkan Selasa, 15 Desember 2026 pukul 10.00 WIB. Materi ini merinci dua hal yang belum pernah diungkap sebelumnya. Pertama, nilai kontrak baru (NKB) Waskita Grup, yakni nilai proyek baru yang berhasil didapat perusahaan, terus menyusut dari Rp20,2 triliun sepanjang 2022 menjadi hanya Rp7,4 triliun dalam sepuluh bulan pertama 2026, dengan tingkat kemenangan tender baru 20 persen. Kedua, muncul rincian utang baru bernama utang regres atas klaim penjaminan sebesar Rp722 miliar, yaitu utang yang timbul karena pemerintah lebih dulu membayarkan sebagian kewajiban Waskita ke kreditor lewat program penjaminan, dan kini ditagihkan balik ke perusahaan dengan bunga 4,62 sampai 9 persen per tahun serta jatuh tempo pada 2031.",
-   "Materi ini juga menegaskan ulang kinerja sembilan atau sepuluh bulan pertama 2026 yang sudah dilaporkan sebelumnya. Pendapatan usaha naik 53,7 persen secara tahunan menjadi Rp8,1 triliun, didorong kontrak dari proyek Kementerian Pekerjaan Umum, PT Waskita Sriwijaya Tol, dan PT Trans Jabar Tol. Rugi bersih menyempit 9,1 persen menjadi Rp3,3 triliun. Namun laba kotor justru turun 2,1 persen menjadi sekitar Rp1,0 triliun akibat kenaikan harga material, sebuah angka yang baru terungkap detailnya dalam materi ini. Total ekuitas perusahaan tetap tipis di Rp1,0 triliun per akhir September 2026, jauh menyusut dari Rp7,9 triliun di akhir 2024, sementara total liabilitas mencapai Rp72,0 triliun berbanding total aset Rp73,1 triliun.",
-   "Soal restrukturisasi utang, materi ini merinci ulang bahwa pokok pinjaman Master Restructuring Agreement (MRA) perbankan turun dari Rp26,3 triliun pada Oktober 2024 menjadi Rp23,8 triliun pada Oktober 2026, termasuk pelunasan dini sekitar Rp1,5 triliun dari hasil divestasi Tol Cimanggis-Cibitung. Utang Kredit Modal Kerja Perbankan turun dari Rp5,2 triliun menjadi Rp5,0 triliun dengan tenor diperpanjang dua tahun hingga Oktober 2026. Obligasi non-penjaminan senilai Rp4,7 triliun dalam 4 seri berbunga 5 persen jatuh tempo 2034, serta obligasi dan sukuk penjaminan senilai Rp4,3 triliun dalam 5 seri berbunga 6 sampai 7 persen, tidak berubah dari yang sudah dilaporkan sebelumnya.",
-   "Status suspensi saham WSKT yang berlaku sejak 8 Mei 2023 juga tidak berubah. Perseroan sudah mengantongi persetujuan restrukturisasi sejak 3 September 2026 dan menyelesaikan klaim penjaminan pemerintah, namun saat ini masih memenuhi persyaratan administratif ke Bursa Efek Indonesia sebelum saham bisa diperdagangkan kembali. Per 31 Oktober 2026, jumlah saham beredar WSKT mencapai 28.806.807.016 lembar dengan saham beredar bebas (free float) 7.101.173.654 lembar atau 24,65 persen, kapitalisasi pasar Rp5,82 triliun berdasarkan harga terakhir Rp202 per lembar. Komposisi pemegang saham tetap PT Danantara Asset Management 74,60 persen, Badan Pengaturan BUMN 0,75 persen, dan publik 24,65 persen."
+   "PT Waskita Karya (Persero) Tbk (WSKT) melaporkan ke Bursa Efek Indonesia hasil Public Expose Tahunan 2026 yang digelar daring pada Selasa, 15 Desember 2026, dihadiri 207 peserta publik di luar jajaran manajemen. Dalam sesi tanya jawab, manajemen mengungkap nilai kontrak baru (NKB) Waskita Grup, yaitu nilai proyek baru yang berhasil didapat perusahaan, sudah naik dari Rp7,4 triliun pada Oktober menjadi sekitar Rp10,1 triliun per pertengahan Desember 2026, setelah perusahaan mengantongi dua proyek besar yakni Sekolah Rakyat di Sulawesi senilai Rp1,4 triliun dan proyek di Ibu Kota Nusantara senilai sekitar Rp1 triliun. Target NKB 2026 ditetapkan Rp13,3 triliun dan manajemen menyebut masih ada proyek senilai Rp2,1 triliun yang sudah dimenangkan namun menunggu pengumuman resmi. Untuk 2027, target NKB dipatok Rp14,5 triliun.",
+   "Soal suspensi saham WSKT yang berlaku sejak Mei 2023, manajemen menargetkan pembukaan kembali perdagangan saham pada kuartal I 2027. Bursa Efek Indonesia meminta konfirmasi pembayaran kupon pertama obligasi Waskita yang jatuh tempo 23 Desember 2026 sebagai syarat, dan setelah kupon itu dibayar, BEI akan melakukan proses review sekitar dua minggu sebelum memastikan pembukaan suspensi. Manajemen juga mengonfirmasi rencana merger dengan PT Wijaya Karya (Persero) Tbk (WIKA) sebagai bagian dari program penyederhanaan jumlah BUMN Karya oleh pemegang saham dan Danantara, dengan proses internal masih berjalan dan harapan rampung pada 2027. Target penurunan liabilitas spesifik belum diumumkan.",
+   "Dari sisi divestasi aset jalan tol, dari 18 ruas yang dimiliki Waskita, sembilan ruas sudah dilepas, terakhir ruas Cimanggis-Cibitung akhir 2025 yang menghasilkan dana Rp3 triliun, dengan sekitar Rp1,5 triliun dipakai menurunkan utang sesuai kesepakatan restrukturisasi (MRA) dan sisanya antara lain untuk buyback RDPT WTTR. Perusahaan sudah menandatangani perjanjian jual beli bersyarat (CSPA) untuk ruas Tebing Tinggi-Parapat, di mana Waskita memegang saham minoritas bersama Jasa Marga dan Hutama Karya, senilai Rp53,4 miliar. Target divestasi berikutnya sekitar Rp450 miliar dengan CSPA ditarget diteken Desember 2026 dan perjanjian jual beli final (SPA) awal 2027, sementara ruas Pemalang-Batang dan Pasuruan-Probolinggo masih dalam proses due diligence calon pembeli.",
+   "Materi yang sama juga menegaskan ulang kinerja sembilan atau sepuluh bulan pertama 2026 yang sudah dilaporkan sebelumnya: pendapatan usaha naik 53,7 persen secara tahunan menjadi Rp8,1 triliun, rugi bersih menyempit 9,1 persen menjadi Rp3,3 triliun, sementara total ekuitas tetap tipis di Rp1,0 triliun berbanding total liabilitas Rp72,0 triliun per akhir September 2026. Per 31 Oktober 2026, saham beredar bebas (free float) WSKT tercatat 7.101.173.654 lembar atau 24,65 persen dari total 28.806.807.016 lembar saham beredar, dengan Danantara Asset Management tetap menjadi pengendali di 74,60 persen."
   ],
   "fotoAdegan": "Workers inspecting rebar on an elevated highway construction site in Indonesia, cranes visible in the background at midday.",
-  "takeaway": "Materi yang akhirnya disampaikan Waskita ke bursa ini bernada netral, karena angka-angka inti seperti kenaikan pendapatan dan penyempitan rugi sudah diketahui publik sejak materi serupa diungkap bulan lalu, sementara dua rincian yang baru muncul belum mengubah gambaran besar perusahaan. Pos yang tersentuh adalah ekuitas, yang masih tipis di Rp1,0 triliun sehingga jadi bantal pengaman yang kian menipis bagi pemegang saham jika terjadi masalah keuangan, dan nilai kontrak baru yang jadi indikator pendapatan masa depan karena mencerminkan proyek yang baru didapat, dan angka ini turun tajam dari Rp20,2 triliun pada 2022 menjadi Rp7,4 triliun dalam sepuluh bulan pertama 2026. Rincian utang regres klaim penjaminan Rp722 miliar yang baru terungkap juga tergolong kecil dibanding total liabilitas Rp72,0 triliun, sehingga belum menjadi sinyal baru yang signifikan. Yang perlu dipantau berikutnya adalah pemaparan langsung manajemen pada Public Expose Tahunan 15 Desember 2026 pukul 10.00 WIB, terutama soal progres pemenuhan syarat administratif ke Bursa Efek Indonesia yang akan menentukan kapan saham WSKT, yang disuspensi sejak Mei 2023, bisa diperdagangkan kembali.",
-  "sentimen": "netral",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi Waskita, karena dua indikator yang paling ditunggu pemegang saham sama-sama membaik: perolehan kontrak baru melonjak dari Rp7,4 triliun menjadi sekitar Rp10,1 triliun, dan untuk pertama kalinya ada target waktu konkret pembukaan suspensi saham, yakni kuartal I 2027. Pos yang tersentuh adalah nilai kontrak baru, yang jadi indikator pendapatan masa depan karena mencerminkan proyek yang baru didapat perusahaan, serta status suspensi yang selama ini mengunci kemampuan jutaan pemegang saham publik untuk memperjualbelikan saham WSKT sejak Mei 2023. Perlu dicatat target NKB setahun penuh Rp13,3 triliun masih longgar dari realisasi saat ini meski ada proyek senilai Rp2,1 triliun yang diklaim tinggal menunggu pengumuman, dan target penurunan liabilitas secara keseluruhan juga belum diungkap manajemen. Yang perlu dipantau berikutnya adalah pembayaran kupon pertama obligasi Waskita pada 23 Desember 2026, yang jadi syarat Bursa Efek Indonesia sebelum memulai proses review sekitar dua minggu untuk memutuskan pembukaan suspensi, serta penandatanganan perjanjian jual beli final atas divestasi jalan tol dan kelanjutan pembicaraan merger dengan WIKA yang ditargetkan rampung sepanjang 2027.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-15",
-    "acara": "Public Expose Tahunan 2026 WSKT, daring via Zoom Webinar"
+    "tanggal": "2026-12-23",
+    "acara": "Jatuh tempo kupon pertama obligasi WSKT"
    }
   ],
   "pembaruan": [
@@ -30727,9 +30887,15 @@ var ARTICLES = [
     "ringkas": "Materi Public Expose WSKT ke BEI mengungkap kontrak baru susut ke Rp7,4 triliun dan utang regres klaim penjaminan Rp722 miliar yang baru terungkap.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WSKT_E003_2838ad91-424f-4b65-a5aa-87e75bc194eb-20261210222846.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-18T08:32:49",
+    "ringkas": "NKB WSKT naik ke Rp10,1 triliun dan suspensi saham ditarget lepas kuartal I 2027 usai kupon dibayar 23 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WSKT_E003_4cfc85fb-1aba-491e-a7ae-72079db850fc-20261218083251.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-10T22:28:45"
+  "diperbarui": "2026-12-18T08:32:49"
  },
  {
   "slug": "cass-kuartal-iii-2026-laba-bersih-naik-7-5-jadi-rp680-miliar",

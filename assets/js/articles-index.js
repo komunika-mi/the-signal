@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "vktr-q3-2026-liabilitas-naik-25-6-laba-pemilik-nyaris-flat",
+  "category": "Aksi Korporasi",
+  "title": "VKTR Q3 2026: [Liabilitas] Naik 25,6%, Laba Pemilik Nyaris Flat",
+  "deck": "Penjualan VKTR naik 48,5% dan laba konsolidasi naik 44% di kuartal III 2026, tapi laba hak pemegang saham VKTR cuma naik 4,3% karena untung lebih banyak dinikmati pemegang minoritas anak usaha.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VKTR",
+   "laporan keuangan",
+   "kuartal III 2026",
+   "liabilitas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f2553b6d-bd2d-4211-bb88-7ad4bf75282d-1/FinancialStatement-2026-III-VKTR.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smgr-divestasi-saham-smor-52-senilai-rp3-5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "SMGR [Divestasi] Saham SMOR 52% Senilai Rp3,5 Miliar",
+  "deck": "Anak usaha SMGR, PT Semen Gresik, melepas seluruh 52% sahamnya di PT Sinergi Mitra Operasi Rembang kepada enam BUMDes dan koperasi karyawan senilai Rp3,52 miliar pada 17 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMGR",
+   "Semen Gresik",
+   "divestasi",
+   "BUMN"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMGR_E019_f5591661-595a-4a1b-9e0b-21bc5a6fb422-20261218192904.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-ppri-27-januari-2027-cut-off-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PPRI 27 Januari 2027: [Cut-off] Pemegang Saham 30 Desember",
+  "deck": "PPRI akan menggelar RUPSLB pada 27 Januari 2027, dengan pencatatan pemegang saham yang berhak hadir ditutup 30 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPRI",
+   "RUPSLB",
+   "Paperocks Indonesia",
+   "Jadwal RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PPRI_E001_3f0c5429-af66-4242-92bd-972be7be0856-20261218191256.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppu-setujui-akuisisi-schroder-manulife-dengan-tujuh-syarat",
   "category": "Pasar Modal",
   "title": "KPPU Setujui Akuisisi Schroder-Manulife dengan [Tujuh] Syarat",
@@ -71,6 +119,54 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
  },
  {
+  "slug": "rupslb-coco-27-januari-2027-cum-saham-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB COCO 27 Januari 2027: [Cum] Saham 30 Desember 2026",
+  "deck": "Wahana Interfood Nusantara menjadwalkan RUPSLB pada 27 Januari 2027, dengan batas pencatatan pemegang saham pada 30 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "RUPSLB",
+   "Wahana Interfood",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E001_ba86af7c-9118-4114-8444-2c062453513b-20261218183036.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-mkap-laba-bersih-9m2026-turun-63-4",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MKAP: Laba Bersih 9M2026 [Turun] 63,4%",
+  "deck": "Materi Public Expose Tahunan MKAP menunjukkan laba bersih turun 63,4% secara tahunan jadi Rp16,93 miliar pada sembilan bulan 2026, sementara utang terhadap modal naik ke 70%.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKAP",
+   "Public Expose",
+   "kinerja keuangan",
+   "laba bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MKAP_E003_9f211fb0-37d4-4e91-8d3a-c965ba5d42db-20261218182700.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "cssa-coco-metaside-rp1-158-triliun-dana-rights-issue-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "CSSA COCO-Metaside Rp1,158 Triliun: [Dana] Rights Issue Dialihkan",
+  "deck": "COCO menandatangani CSSA senilai Rp1,158 triliun untuk mengambil saham preferen Metaside, didanai dari rights issue PMHMETD III yang rencana penggunaannya akan diubah via RUPS.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "Wahana Interfood",
+   "Metaside",
+   "rights issue"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_a029c398-9fc7-4ccc-8b48-e12192e01e98-20261218182247.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027",
   "category": "Bisnis",
   "title": "Tol Cimanggis-Cibitung [Diskon] 30 Persen Saat Nataru 2027",
@@ -85,6 +181,54 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484410-cct-berikan-diskon-tarif-tol-30-persen-untuk-perjalanan-menerus-jatikarya-utama"
+ },
+ {
+  "slug": "doid-kontrak-goonyella-diperpanjang-hingga-2028-aud107-juta",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Kontrak Goonyella [Diperpanjang] hingga 2028, AUD107 Juta",
+  "deck": "BUMA Australia, anak usaha DOID, memperpanjang kontrak jasa pertambangan dengan BHP Mitsubishi Alliance di tambang Goonyella Riverside senilai sekitar AUD107 juta hingga Juni 2028.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA Australia",
+   "kontrak pertambangan",
+   "Goonyella Riverside"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E019_bf1ae2c1-17c3-4e4a-b392-22fff58389c6-20261218181415.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bsde-ekum-alihkan-25-63-saham-ke-mdu-pengendali-tetap",
+  "category": "Aksi Korporasi",
+  "title": "BSDE: EKUM Alihkan 25,63% Saham ke MDU [Pengendali Tetap]",
+  "deck": "EKUM mengalihkan 5.425.964.486 saham BSDE, setara 25,63% modal disetor, ke MDU pada 17 Desember 2026. Perseroan sebut pengendali dan pemilik manfaat tidak berubah.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSDE",
+   "pemegang saham",
+   "pengalihan saham",
+   "Bumi Serpong Damai"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BSDE_E019_67ea342d-2f41-49cf-8b95-4be838637a32-20261218181103.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lpkr-pengurangan-modal-bei-setujui-penghapusan-20-7-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "LPKR [Pengurangan Modal]: BEI Setujui Penghapusan 20,7 Juta Saham",
+  "deck": "BEI menyetujui pembatalan pencatatan 20.700.600 saham treasuri LPKR, total saham beredar turun jadi 70.877.317.769 lembar.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LPKR",
+   "pengurangan modal",
+   "saham treasuri",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_LPKR_E019_77075c76-c870-4806-a366-987414835d3a-20261218180512.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
@@ -116,6 +260,22 @@ var ARTICLES = [
    "Merdeka Gold Resources"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_EMAS_E025B_53f9611d-5a54-43ed-808a-b41546cb4226-20261218174513.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pyfa-alihkan-97-842-saham-avch-ke-meranti-kepemilikan-jadi-8-97",
+  "category": "Aksi Korporasi",
+  "title": "PYFA Alihkan 97.842 Saham AVCH ke Meranti: [Kepemilikan] Jadi 8,97%",
+  "deck": "Pyridam Farma sepakati pengalihan 97.842 saham di anak usaha Singapura AVCH ke Meranti senilai Rp121,3 miliar, menggantikan kewajiban pelunasan transaksi Maret 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PYFA",
+   "Pyridam Farma",
+   "Asia Venture Capital Holdings",
+   "Meranti Global Investment"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PYFA_E019_27a5302a-c152-45cf-baf9-79d72f8d2a70-20261218174348.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -215,6 +375,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "dividen-bbri-rp140-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen BBRI Rp140/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "BBRI bagikan dividen Rp140 per saham tahun buku 2026, memicu penyesuaian otomatis rasio dan harga pelaksanaan waran terstruktur BBRI milik RHB Sekuritas (DR).",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DR",
+   "BBRI",
+   "dividen",
+   "waran terstruktur"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_e684171b-610b-4792-bbba-70e5a235e874-20261218163742.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
   "category": "Industri",
   "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
@@ -229,6 +405,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kppi-selidiki-perpanjangan-kedua-tindakan-pengamanan-karpet",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "liabilitas-bumi-naik-31-jadi-us-418-juta-danai-akuisisi-tambang",
+  "category": "Aksi Korporasi",
+  "title": "Liabilitas BUMI Naik 31% jadi US$418 Juta: [Danai] Akuisisi Tambang",
+  "deck": "Total liabilitas Bumi Resources per September 2026 naik US$418 juta atau 31 persen, sebagian besar untuk mendanai akuisisi tambang emas dan modal kerja anak usaha batu bara.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BUMI",
+   "Bumi Resources",
+   "liabilitas",
+   "obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BUMI_E019_aeaa1e99-b2d8-452f-b49f-53f9f090e39b-20261218162623.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bri-siap-bagikan-dividen-interim-rp140-per-saham",
@@ -6328,203 +6520,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483084-bank-indonesia-siapkan-dua-fokus-kebijakan-sistem-pembayaran-2027"
- },
- {
-  "slug": "brrc-jawab-bursa-akui-salah-saji-lk-piutang-gfl-mundur-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "BRRC Jawab Bursa: [Akui] Salah Saji LK, Piutang GFL Mundur ke 2027",
-  "deck": "BRRC mengakui kesalahan penyajian uang muka dan piutang usaha, memperpanjang tenggat piutang GFL ke 31 Maret 2027, dan menyambut rencana site visit BEI.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BRRC",
-   "laporan keuangan",
-   "piutang usaha",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BRRC_E023A_df045ccf-1807-4030-9653-467f89500b69-20261210235706.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "futr-ajukan-penambahan-kbli-holding-energi-rupslb-14-desember",
-  "category": "Aksi Korporasi",
-  "title": "FUTR Ajukan Penambahan KBLI Holding Energi, [RUPSLB] 14 Desember",
-  "deck": "FUTR merevisi studi kelayakan rencana penambahan KBLI Aktivitas Perusahaan Induk dan Administrasi Kantor setelah diminta OJK; RUPSLB 14 Desember 2026 akan memutuskan persetujuannya.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "FUTR",
-   "RUPSLB",
-   "KBLI",
-   "energi hijau"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_FUTR_E019_b2571c2a-1f73-44a6-a728-1c71ec83dbf9-20261210235117.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "soul-laporan-keuangan-auditan-2025-molor-ke-akhir-desember",
-  "category": "Aksi Korporasi",
-  "title": "SOUL: Laporan Keuangan Auditan 2025 [Molor] ke Akhir Desember",
-  "deck": "Menjawab permintaan Bursa, Mitra Tirta Buwana (SOUL) mengakui LK Auditan 2025 yang dijanjikan rampung 14 Agustus 2026 belum terbit, kini mundur ke akhir Desember karena status tanah pabrik belum bersertifikat HGB.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOUL",
-   "Mitra Tirta Buwana",
-   "laporan keuangan auditan",
-   "going concern"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SOUL_E023A_d5dece84-63f0-430d-a0ed-39b9d23101c6-20261210234555.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen",
-  "category": "UMKM",
-  "title": "PNM Jangkau [1,7 Juta] Nasabah Lewat Bunga 8 Persen",
-  "deck": "PNM merealisasikan target penyaluran KPPS 8 persen pada 2026, dengan 1,7 juta nasabah perempuan prasejahtera kini menikmati bunga pembiayaan yang lebih ringan untuk usaha mereka.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/pnm-jangkau-1-7-juta-nasabah-lewat-bunga-8-persen.jpg",
-  "imageV": "mxhulm47",
-  "tags": [
-   "PNM",
-   "KPPS",
-   "UMKM",
-   "perempuan prasejahtera"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483076-pnm-lebarkan-akses-pembiayaan-tembus-17-juta-nasabah-penerima-kpps-8-persen"
- },
- {
-  "slug": "rights-issue-giaa-dilusi-maks-37-92-efektif-ojk-11-des",
-  "category": "Aksi Korporasi",
-  "title": "Rights Issue GIAA: [Dilusi] Maks 37,92%, Efektif OJK 11 Des",
-  "deck": "Materi public expose GIAA memuat pembaruan rights issue hingga 248,71 miliar saham baru dengan dilusi maksimal 37,92%, serta kinerja 9M 2026 di mana rugi bersih menyusut 3%.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GIAA",
-   "Garuda Indonesia",
-   "rights issue",
-   "GMF AeroAsia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_GIAA_E003_8aa04bbc-19f0-40c9-80fb-3644e25c7326-20261210233913.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "shareholder-loan-adhi-ke-adcp-rp173-m-bunga-7-31",
-  "category": "Aksi Korporasi",
-  "title": "Shareholder Loan ADHI ke ADCP Rp173 M: [Bunga] 7,31%",
-  "deck": "ADHI menyalurkan pinjaman pemegang saham hingga Rp173 miliar ke ADCP berbunga 7,31% per tahun untuk membiayai refund konsumen dan penyelesaian proyek LRT City.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADCP",
-   "ADHI",
-   "transaksi afiliasi",
-   "shareholder loan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADCP_E019_3ac4d7db-1834-4303-9902-9a4ce975177f-20261210232913.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-buva-rp199-26-miliar-suntik-modal-ke-bbp",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BUVA Rp199,26 Miliar: [Suntik] Modal ke BBP",
-  "deck": "BUVA menambah penyertaan modal Rp199,259 miliar ke anak usahanya, PT Bukit Bali Permai, menaikkan kepemilikannya jadi 99,9998%.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "Transaksi Afiliasi",
-   "Bukit Bali Permai",
-   "Penambahan Modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BUVA_E025A_a3b3d416-8f68-468f-a675-770baeefab43-20261210230507.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara",
-  "category": "UMKM",
-  "title": "Desa di Bogor Mulai [Ekspor] Ikan Hias ke Tiga Negara",
-  "deck": "Desa Jampang di Bogor melepas ekspor ikan hias US$524 ribu ke Mesir, Pakistan, dan Kanada, menyusul penetapannya sebagai desa binaan ekspor Kemendag.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/desa-di-bogor-mulai-ekspor-ikan-hias-ke-tiga-negara.jpg",
-  "imageV": "mxhp78zl",
-  "tags": [
-   "ekspor",
-   "ikan hias",
-   "Kemendag",
-   "desa binaan"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/desa-bisa-ekspor-bawa-ikan-hias-desa-jampang-tembus-tiga-negara",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua",
-  "category": "Bisnis",
-  "title": "AHY [Apresiasi] Inovasi Kampus untuk Transmigrasi Papua",
-  "deck": "AHY mengapresiasi hasil riset 10 perguruan tinggi dalam program Tim Ekspedisi Patriot untuk pengembangan kawasan transmigrasi di Papua.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/ahy-apresiasi-inovasi-kampus-untuk-transmigrasi-papua.jpg",
-  "imageV": "mxhulmmv",
-  "tags": [
-   "transmigrasi papua",
-   "tim ekspedisi patriot",
-   "ahy",
-   "kementerian transmigrasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483055-ahy-apresiasi-inovasi-tim-ekspedisi-patriot-untuk-kemajuan-kawasan-transmigrasi"
- },
- {
-  "slug": "kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang",
-  "category": "Ketenagakerjaan",
-  "title": "Kiai BAJA Jalin MoU, [1.000] Pekerja RI Dibidik ke Jepang",
-  "deck": "Dewan Pakar BAJA Indonesia Raya meneken MoU dengan perusahaan Jepang TSK Reseneo, membuka potensi penempatan 1.000 tenaga kerja RI di sektor pertanian dan pengolahan makanan.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/kiai-baja-jalin-mou-1-000-pekerja-ri-dibidik-ke-jepang.jpg",
-  "imageV": "mxhp79g0",
-  "tags": [
-   "tenaga kerja",
-   "Jepang",
-   "KH M Fajar Laksana",
-   "pertanian"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483044-kh-fajar-laksana-buka-peluang-kerja-bagi-1000-pemuda-ri-di-jepang"
- },
- {
-  "slug": "wika-pefindo-pangkas-rating-obligasi-tahap-ii-ke-idd",
-  "category": "Aksi Korporasi",
-  "title": "WIKA: Pefindo [Pangkas] Rating Obligasi Tahap II ke idD",
-  "deck": "Pefindo menurunkan rating Obligasi dan Sukuk Berkelanjutan I Tahap II WIKA dari idCCC jadi idD, menyusul gagal bayar pokok dan kupon jatuh tempo 3 Desember 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "gagal bayar",
-   "obligasi",
-   "Pefindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_WIKA_E030_fc569e32-dcdc-467c-ba2d-856fbc2332c7-20261210202308.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut",
-  "category": "Makroekonomi",
-  "title": "Kementerian PU Rampungkan Irigasi di [194] Lokasi Sulut",
-  "deck": "Kementerian PU merampungkan program irigasi P3-TGAI di 194 lokasi, tujuh kabupaten/kota Sulawesi Utara, untuk mendukung produktivitas pertanian.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/kementerian-pu-rampungkan-irigasi-di-194-lokasi-sulut.jpg",
-  "imageV": "mxhp7a05",
-  "tags": [
-   "irigasi",
-   "pertanian",
-   "sulawesi utara",
-   "kementerian pu"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483033-kemen-pu-perkuat-irigasi-di-194-lokasi-sulawesi-utara-lewat-program-p3-tgai"
  }
 ];

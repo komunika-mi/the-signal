@@ -3,6 +3,108 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "vktr-q3-2026-liabilitas-naik-25-6-laba-pemilik-nyaris-flat",
+  "category": "Aksi Korporasi",
+  "title": "VKTR Q3 2026: [Liabilitas] Naik 25,6%, Laba Pemilik Nyaris Flat",
+  "deck": "Penjualan VKTR naik 48,5% dan laba konsolidasi naik 44% di kuartal III 2026, tapi laba hak pemegang saham VKTR cuma naik 4,3% karena untung lebih banyak dinikmati pemegang minoritas anak usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T19:43:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f2553b6d-bd2d-4211-bb88-7ad4bf75282d-1/FinancialStatement-2026-III-VKTR.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VKTR",
+  "tags": [
+   "VKTR",
+   "laporan keuangan",
+   "kuartal III 2026",
+   "liabilitas"
+  ],
+  "body": [
+   "PT VKTR Teknologi Mobilitas Tbk menyampaikan laporan keuangan interim kuartal III 2026 yang ditelaah secara terbatas oleh KAP Y. Santosa dan Rekan, dengan tanggal laporan review 16 Desember 2026. Penjualan neto sembilan bulan pertama 2026 naik 48,5 persen menjadi Rp1,06 triliun, dari Rp716,9 miliar pada periode sama tahun lalu. Laba bruto naik dari Rp132,2 miliar menjadi Rp161,9 miliar, dan laba usaha melonjak dari Rp2,9 miliar menjadi Rp16,4 miliar. Secara konsolidasi, yakni digabung dengan seluruh anak usaha, laba bersih sembilan bulan tercatat Rp11,9 miliar, naik 44,4 persen dari Rp8,2 miliar.",
+   "Namun dari laba konsolidasi itu, bagian yang benar-benar menjadi hak pemegang saham VKTR sebagai pemilik entitas induk hanya Rp1,2 miliar, naik tipis 4,3 persen dari Rp1,17 miliar. Sisanya, Rp10,7 miliar, mengalir ke kepentingan nonpengendali, yaitu pemegang saham minoritas di anak-anak usaha VKTR seperti PT Bakrie Autoparts dan PT Braja Mukti Cakra. Laba per saham tercatat Rp0,03, tidak berubah dari periode yang sama tahun lalu.",
+   "Di sisi neraca, total aset per 30 September 2026 naik 11,3 persen menjadi Rp2,00 triliun, sementara total liabilitas melonjak lebih tajam, naik 25,58 persen menjadi Rp743,15 miliar. Dalam surat terpisah ke Bursa Efek Indonesia, yang wajib disampaikan karena kenaikan pos aset dan liabilitas melewati ambang 20 persen, manajemen menjelaskan kenaikan liabilitas terutama berasal dari pencairan pinjaman bank jangka pendek dari PT Bank Negara Indonesia (Persero) Tbk, kenaikan utang usaha ke vendor seiring naiknya pembelian barang, serta uang muka pelanggan yang melonjak dari Rp250 juta menjadi Rp35,4 miliar. Total ekuitas hanya naik tipis dari Rp1,245 triliun menjadi Rp1,258 triliun."
+  ],
+  "fotoAdegan": "Workers inspecting rows of automotive metal components on an industrial factory assembly line, overhead lighting",
+  "takeaway": "Laporan ini netral bagi VKTR, karena pertumbuhan bisnisnya nyata tapi manfaatnya belum banyak sampai ke kantong pemegang saham publik. Yang perlu diperhatikan adalah dua pos: laba bersih yang jadi hak pemegang saham induk, bukan laba konsolidasi gabungan dengan anak usaha, ternyata nyaris tidak bergerak, sementara utang jangka pendek membengkak karena perseroan menarik pinjaman baru dari bank sehingga beban bunga ke depan berpotensi lebih besar. Public Expose awal Desember lalu menonjolkan kenaikan laba bersih 47 persen, tapi angka itu adalah laba konsolidasi gabungan seluruh anak usaha, sedangkan laba yang benar-benar menjadi hak pemegang saham VKTR cuma naik 4,3 persen, jadi narasi pertumbuhan laba itu perlu dibaca lebih hati-hati. Yang perlu dipantau berikutnya adalah apakah kenaikan pinjaman bank dan utang usaha ini akan membebani laporan kuartal IV 2026 lewat beban bunga, serta apakah porsi laba yang mengalir ke pemegang saham induk mulai membesar pada laporan-laporan berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Ditelaah secara Terbatas"
+ },
+ {
+  "slug": "smgr-divestasi-saham-smor-52-senilai-rp3-5-miliar",
+  "category": "Aksi Korporasi",
+  "title": "SMGR [Divestasi] Saham SMOR 52% Senilai Rp3,5 Miliar",
+  "deck": "Anak usaha SMGR, PT Semen Gresik, melepas seluruh 52% sahamnya di PT Sinergi Mitra Operasi Rembang kepada enam BUMDes dan koperasi karyawan senilai Rp3,52 miliar pada 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T19:29:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMGR_E019_f5591661-595a-4a1b-9e0b-21bc5a6fb422-20261218192904.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMGR",
+  "tags": [
+   "SMGR",
+   "Semen Gresik",
+   "divestasi",
+   "BUMN"
+  ],
+  "body": [
+   "Pada 17 Desember 2026, PT Semen Gresik (SG), anak usaha PT Semen Indonesia (Persero) Tbk (SMGR) yang sahamnya dikuasai 99,96% oleh induknya, menandatangani dua akta untuk melepas seluruh 520 lembar sahamnya atau 52% kepemilikan di PT Sinergi Mitra Operasi Rembang (SMOR). Pembelinya adalah enam perusahaan yang dimiliki badan usaha milik desa (BUMDes) di sekitar Pabrik Rembang, yaitu PT Mitra Tegaldowo Sejahtera, PT Karya Berkah Berdikari, PT Kajar Ngudi Mulyo, PT Pasucen Berkah Mandiri, PT Indo Kadiwono Sukses, dan PT Ngampel Gading Perkasa, serta Koperasi Konsumen Warga Semen Gresik (KWSG).",
+   "Masing-masing PT BUMDes membeli 40 lembar saham (4%) sehingga totalnya 240 lembar (24%), sementara KWSG membeli 280 lembar sisanya (28%). Harga disepakati Rp6.763.427 per lembar, mengacu pada penilaian independen oleh KJPP Ferdinand Danar, Ichsan, dan Rekan, sehingga nilai total transaksi mencapai Rp3.516.982.040, terdiri dari Rp1.623.222.480 dari para BUMDes dan Rp1.893.759.560 dari KWSG. Setelah transaksi ini rampung, SG tidak lagi memegang saham apa pun di SMOR.",
+   "SMGR menyebut divestasi ini sebagai bagian dari penataan (streamlining) entitas Semen Indonesia Group, menindaklanjuti Instruksi Presiden Nomor 7 Tahun 2026 tentang percepatan penataan BUMN dan anak usahanya, serta surat PT Danantara Asset Management tertanggal 2 Maret 2026. Perseroan menilai lini usaha SMOR, yakni penyediaan barang dan jasa penunjang operasional pabrik, tidak sejalan dengan bisnis inti produksi semen. Manajemen menegaskan transaksi ini bukan transaksi material menurut POJK Nomor 17/POJK.04/2020, dan bukan transaksi afiliasi atau benturan kepentingan menurut POJK Nomor 42/POJK.04/2020, serta tidak berdampak material terhadap operasional, hukum, kondisi keuangan, atau kelangsungan usaha SMGR."
+  ],
+  "fotoAdegan": "Cement plant towers and limestone quarry trucks near a rural factory in Rembang, workers in hard hats, overcast daylight",
+  "takeaway": "Laporan ini netral bagi SMGR karena nilai transaksinya hanya sekitar Rp3,5 miliar, remah dibanding skala bisnis SMGR yang beromzet puluhan triliun rupiah, sehingga pelepasan ini lebih tepat dibaca sebagai beres-beres portofolio ketimbang sinyal soal arah bisnis inti semen. Yang tersentuh cuma pos aset dan ekuitas konsolidasi dalam skala sangat kecil, karena SMOR hanyalah unit penunjang pabrik yang kontribusinya ke neraca SMGR nyaris tak kelihatan, dan harga jualnya sendiri sudah dipatok oleh penilai independen sehingga tidak ada celah pelepasan aset di bawah harga wajar ke pihak yang dekat dengan karyawan dan warga sekitar pabrik. Yang perlu dipantau adalah apakah langkah ini akan diikuti laporan serupa untuk anak usaha non-inti SMGR lainnya, mengingat Instruksi Presiden Nomor 7 Tahun 2026 soal percepatan penataan BUMN berlaku untuk seluruh grup, bukan cuma SMOR. Dokumen ini sendiri tidak mencantumkan tanggal RUPS atau tenggat lanjutan karena transaksi dinyatakan bukan transaksi material yang membutuhkan persetujuan pemegang saham.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Akta Pengambilalihan dan Akta Jual Beli oleh PT Semen Gresik (“SG), anak perusahaan Perseroan dengan kepemilikan saham sebesar 99,96%, dalam rangk"
+ },
+ {
+  "slug": "rupslb-ppri-27-januari-2027-cut-off-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PPRI 27 Januari 2027: [Cut-off] Pemegang Saham 30 Desember",
+  "deck": "PPRI akan menggelar RUPSLB pada 27 Januari 2027, dengan pencatatan pemegang saham yang berhak hadir ditutup 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T19:12:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PPRI_E001_3f0c5429-af66-4242-92bd-972be7be0856-20261218191256.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPRI",
+  "tags": [
+   "PPRI",
+   "RUPSLB",
+   "Paperocks Indonesia",
+   "Jadwal RUPS"
+  ],
+  "body": [
+   "PT Paperocks Indonesia Tbk (PPRI) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 27 Januari 2027, pukul 10.00 WIB, di Swiss-Belinn Cawang, Jalan MT Haryono No. 91, Cawang, Jakarta Timur. Rapat akan digelar secara fisik dengan kapasitas terbatas sekaligus secara elektronik, sehingga pemegang saham bisa memilih hadir langsung atau mengikuti dari jarak jauh.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan di PT Adimitra Jasa Korpora, atau tercatat di pemegang rekening dan bank kustodian di Kustodian Sentral Efek Indonesia (KSEI), sampai dengan 30 Desember 2026 pukul 16.00 WIB. Surat pemanggilan resmi yang memuat agenda rapat akan disampaikan pada 4 Januari 2027 melalui situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs resmi perusahaan. Usulan agenda dari pemegang saham bisa dimasukkan ke dalam rapat asalkan memenuhi ketentuan anggaran dasar perusahaan dan Pasal 16 POJK 15/2020, serta diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan tersebut.",
+   "Untuk pemungutan suara, Perseroan menyediakan dua jalur elektronik: pemegang saham bisa hadir dan memberi suara sendiri lewat sistem eASY.KSEI, atau memberikan kuasa elektronik (e-proxy) kepada PT Adimitra Jasa Korpora selaku biro administrasi efek yang ditunjuk sebagai penerima kuasa independen. Menurut dokumen resmi, fasilitas e-proxy ini tersedia sejak tanggal pemanggilan rapat sampai satu hari kerja sebelum pelaksanaan rapat, yang dalam surat tertulis jatuh pada 30 Desember 2026."
+  ],
+  "fotoAdegan": "Rows of empty cushioned chairs facing a podium in a hotel ballroom, warm morning light through tall windows, no screens visible",
+  "takeaway": "Pengumuman ini tergolong netral karena isinya baru soal jadwal dan mekanisme rapat, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya ke perusahaan. Pos kinerja seperti ekuitas, jumlah saham beredar, atau arus kas perusahaan baru bisa dinilai setelah agenda rapat terungkap, sebab RUPSLB bisa membahas apa saja, mulai dari perubahan pengurus sampai aksi korporasi yang memengaruhi modal perusahaan. Yang perlu dipantau pemegang saham adalah surat pemanggilan resmi pada 4 Januari 2027, yang wajib memuat agenda lengkap rapat, serta hasil RUPSLB itu sendiri pada 27 Januari 2027, dan juga batas pencatatan pemegang saham pada 30 Desember 2026 bagi yang ingin memastikan haknya ikut memilih.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cut-off pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Batas akhir pemberian kuasa elektronik (e-proxy) via eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-27",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
+ },
+ {
   "slug": "kppu-setujui-akuisisi-schroder-manulife-dengan-tujuh-syarat",
   "category": "Pasar Modal",
   "title": "KPPU Setujui Akuisisi Schroder-Manulife dengan [Tujuh] Syarat",
@@ -113,6 +215,111 @@ var ARTICLES = [
   "imageV": "mxsyctdm"
  },
  {
+  "slug": "rupslb-coco-27-januari-2027-cum-saham-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB COCO 27 Januari 2027: [Cum] Saham 30 Desember 2026",
+  "deck": "Wahana Interfood Nusantara menjadwalkan RUPSLB pada 27 Januari 2027, dengan batas pencatatan pemegang saham pada 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:30:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E001_ba86af7c-9118-4114-8444-2c062453513b-20261218183036.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "RUPSLB",
+   "Wahana Interfood",
+   "RUPS"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk (COCO) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 27 Januari 2027 pukul 13.00 WIB, bertempat di Sinar Mas Land Plaza Sudirman, Jakarta Selatan. Pengumuman ini ditandatangani oleh Direksi Perseroan, merujuk pada ketentuan POJK 15/2020 dan POJK 14/2025 tentang penyelenggaraan RUPS secara elektronik. Dokumen yang beredar saat ini baru pengumuman rencana rapat, bukan pemanggilan resmi yang memuat mata acara, sehingga agenda RUPSLB belum diungkapkan.",
+   "Perseroan menetapkan penutupan perdagangan saham di bursa pada Rabu, 30 Desember 2026 pukul 16.00 WIB sebagai batas pencatatan pemegang saham yang berhak hadir dan memberikan suara dalam rapat. Pemanggilan resmi RUPSLB, yang akan memuat mata acara rapat, dijadwalkan terbit pada Senin, 4 Januari 2027. Pemegang saham yang mewakili sedikitnya 1/20 atau 5 persen dari total saham berhak suara dapat mengajukan usulan mata acara secara tertulis kepada Direksi, paling lambat Senin, 28 Desember 2026 pukul 16.00 WIB, dengan syarat diajukan dengan itikad baik dan disertai alasan serta bahan pendukung.",
+   "Rapat akan digelar secara fisik sekaligus elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia. Perseroan mendorong pemegang saham hadir, memberi kuasa (e-Proxy), dan memberikan suara (e-Voting) secara elektronik, dengan jendela waktu terbuka sejak tanggal pemanggilan hingga Selasa, 26 Januari 2027 pukul 12.00 WIB, atau satu hari kerja sebelum rapat berlangsung."
+  ],
+  "fotoAdegan": "Rows of empty chairs arranged in a hotel conference hall ahead of a corporate shareholders meeting, soft morning light",
+  "takeaway": "Pengumuman ini netral bagi Wahana Interfood karena baru memberi tahu jadwal rapat, bukan agenda atau keputusan apa pun, sehingga belum ada hal yang bisa dinilai positif atau negatif bagi fundamental perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang tersentuh langsung oleh pengumuman jadwal ini, karena mata acara RUPSLB sendiri belum diumumkan dan baru menyangkut mekanisme serta tenggat administratif rapat. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 4 Januari 2027 yang akan memuat agenda sebenarnya, batas akhir usulan mata acara dari pemegang saham pada 28 Desember 2026 pukul 16.00 WIB, dan pelaksanaan rapat itu sendiri pada 27 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Batas akhir usulan mata acara RUPS dari pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cutoff pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pemanggilan resmi RUPSLB dengan agenda"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Batas akhir e-Proxy dan e-Voting via eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-01-27",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-mkap-laba-bersih-9m2026-turun-63-4",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MKAP: Laba Bersih 9M2026 [Turun] 63,4%",
+  "deck": "Materi Public Expose Tahunan MKAP menunjukkan laba bersih turun 63,4% secara tahunan jadi Rp16,93 miliar pada sembilan bulan 2026, sementara utang terhadap modal naik ke 70%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:26:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MKAP_E003_9f211fb0-37d4-4e91-8d3a-c965ba5d42db-20261218182700.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKAP",
+  "tags": [
+   "MKAP",
+   "Public Expose",
+   "kinerja keuangan",
+   "laba bersih"
+  ],
+  "body": [
+   "PT Multikarya Asia Pasifik Raya Tbk (MKAP) menyampaikan materi Public Expose Tahunan 2026, menyusul rencana yang sudah diumumkan lewat surat tanggal 9 Desember 2026. Materi itu memuat kinerja keuangan sembilan bulan pertama 2026 yang memburuk di hampir semua pos. Pendapatan tercatat Rp230,12 miliar, turun 13,9 persen dibanding Rp267,32 miliar pada periode sama tahun 2025. Laba kotor turun 19,5 persen menjadi Rp75,89 miliar, laba usaha anjlok 54,4 persen menjadi Rp29,74 miliar, dan laba bersih turun paling dalam yaitu 63,4 persen menjadi Rp16,93 miliar dari sebelumnya Rp46,21 miliar. EBITDA, yaitu laba usaha sebelum dipotong bunga, pajak, dan penyusutan aset, juga turun 27,7 persen menjadi Rp50,5 miliar.",
+   "Di sisi neraca per 30 September 2026, total aset MKAP naik tipis 2,7 persen menjadi Rp550,6 miliar dibanding akhir 2025. Namun total liabilitas atau utang naik lebih cepat, 6,5 persen menjadi Rp226,53 miliar, sementara total ekuitas atau modal sendiri pemegang saham nyaris tidak bergerak, hanya naik 0,2 persen menjadi Rp324,07 miliar. Akibatnya rasio utang terhadap ekuitas naik dari 66 persen menjadi 70 persen, dan rasio lancar yang mengukur kemampuan membayar kewajiban jangka pendek turun dari 205 persen menjadi 183 persen. Dari sisi kepemilikan saham, struktur pemegang saham MKAP terdiri dari PT International Sawo Resources 76 persen, Djoni Suyanto 4 persen, Sani Handoko 2,41 persen, dan publik 17,59 persen.",
+   "Materi itu juga memuat strategi bisnis perseroan, antara lain penjajakan diversifikasi ke sektor energi baru terbarukan (EBTKE), pembangunan Integrated Machining Center untuk menunjang fabrikasi komponen dalam negeri, serta efisiensi operasional lewat digitalisasi dan predictive maintenance. Fasilitas produksi dan pengujian perseroan berada di tiga lokasi, yaitu Citeureup di Jawa Barat, Lembak di Sumatera Selatan, dan Duri di Riau, yang melayani sektor migas, geothermal, dan pertambangan. Perseroan juga memetakan empat tantangan makro, yakni fluktuasi harga energi akibat geopolitik Timur Tengah, pelemahan rupiah, kenaikan suku bunga, dan potensi gangguan pengiriman barang impor, dengan mitigasi berupa efisiensi biaya, pengelolaan risiko nilai tukar, konsolidasi rantai pasok, serta pengetatan belanja modal."
+  ],
+  "fotoAdegan": "Technicians servicing large industrial pumps and pipe fittings inside a busy metal fabrication workshop near an oilfield yard",
+  "takeaway": "Laporan ini condong negatif bagi MKAP karena penurunan terjadi berjenjang dan konsisten di seluruh lini, dari pendapatan yang turun 13,9 persen sampai laba bersih yang anjlok 63,4 persen, bukan sekadar fluktuasi satu pos saja. Yang tersentuh adalah laba bersih dan EBITDA yang jadi acuan pelaku pasar menilai profitabilitas inti, serta rasio utang terhadap ekuitas yang naik ke 70 persen, artinya porsi utang dibanding modal sendiri perusahaan makin besar, dan rasio lancar yang turun ke 183 persen menunjukkan bantalan kas untuk membayar kewajiban jangka pendek sedikit menipis meski masih di atas 100 persen. Yang perlu dipantau berikutnya adalah apakah efisiensi biaya dan pengetatan belanja modal yang disebut dalam strategi mitigasi benar-benar menahan laju penurunan laba pada laporan kuartal berikutnya, serta progres rencana diversifikasi ke sektor energi baru terbarukan yang masih berstatus penjajakan.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "cssa-coco-metaside-rp1-158-triliun-dana-rights-issue-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "CSSA COCO-Metaside Rp1,158 Triliun: [Dana] Rights Issue Dialihkan",
+  "deck": "COCO menandatangani CSSA senilai Rp1,158 triliun untuk mengambil saham preferen Metaside, didanai dari rights issue PMHMETD III yang rencana penggunaannya akan diubah via RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:22:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_a029c398-9fc7-4ccc-8b48-e12192e01e98-20261218182247.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "Wahana Interfood",
+   "Metaside",
+   "rights issue"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk (COCO) menandatangani Conditional Share Subscription Agreement (CSSA) dengan Metaside Global Holding Pte. Ltd. (Metaside) pada 18 Desember 2026. Lewat perjanjian ini, Wahana Interfood bersedia mengambil bagian secara bersyarat atas sejumlah saham preferen Kelas A yang akan diterbitkan Metaside, dengan harga penerbitan US$1,00 per saham dan nilai keseluruhan Rp1,158 triliun, atau setara dalam dolar Amerika Serikat pada tanggal pembayaran nanti.",
+   "Dana untuk membayar harga pengambilan saham ini berasal dari hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu III (PMHMETD III), atau rights issue ketiga Wahana Interfood. Penggunaan dana itu berbeda dari rencana yang sudah diungkapkan di prospektus PMHMETD III, sehingga perseroan harus mengubah rencana penggunaan dananya, dan perubahan itu wajib disetujui lebih dulu oleh Rapat Umum Pemegang Saham (RUPS). Wahana Interfood menyatakan rincian perubahan rencana penggunaan dana itu akan disampaikan bersamaan dengan pengumuman RUPS, pada hari yang sama dengan laporan ini.",
+   "CSSA ini diteken pada hari yang sama dengan pengakhiran Perjanjian Jual Beli Saham Bersyarat (CSPA) antara Wahana Interfood dan Metaside yang sebelumnya diteken 6 Mei 2026 dan sudah diubah dua kali, pada 23 Juni 2026 dan 30 September 2026. Dengan kata lain, rencana akuisisi lewat CSPA itu dihentikan dan digantikan skema baru berupa pengambilan saham preferen lewat CSSA. Wahana Interfood menyebut transaksi ini bertujuan memperluas bisnis kakao ke pasar regional, terutama memanfaatkan jaringan distribusi Metaside di Indonesia dan Vietnam, sekaligus mengkonsolidasikan pengadaan bahan baku dan kapasitas produksi kedua perusahaan. Perseroan menegaskan tidak memiliki hubungan afiliasi dengan Metaside, dan penyelesaian transaksi masih bergantung pada pemenuhan sejumlah syarat pendahuluan dalam CSSA serta prosedur transaksi material sesuai POJK 17/2020."
+  ],
+  "fotoAdegan": "Workers sorting dried cocoa beans in open-air wooden trays at a rural Indonesian processing facility, morning light",
+  "takeaway": "Laporan ini netral bagi Wahana Interfood: nilai transaksinya besar, Rp1,158 triliun, tapi sifatnya masih bersyarat dan hasil akhirnya baru bisa dipastikan setelah sejumlah syarat terpenuhi, sehingga belum bisa disebut untung atau rugi. Yang tersentuh di sini adalah arus kas investasi perseroan, karena dana yang dipakai bukan dari laba usaha, melainkan dana segar hasil rights issue, yakni penjualan saham baru ke pemegang saham lama, yang semula dijanjikan untuk keperluan lain di prospektus PMHMETD III; mengalihkan dana sebesar itu ke pembelian saham preferen di luar negeri berarti rencana penggunaan dana yang pernah disetujui investor kini berubah, dan itu sebabnya butuh persetujuan RUPS. Pelaku pasar juga perlu mencermati bahwa skema ini menggantikan rencana akuisisi sebelumnya lewat CSPA yang baru saja dihentikan pada hari yang sama, setelah diubah dua kali sejak Mei 2026, tanda negosiasi dengan Metaside berjalan panjang dan berubah bentuk. Yang perlu dipantau berikutnya adalah RUPS yang akan mengesahkan perubahan rencana penggunaan dana PMHMETD III ini, serta pemenuhan syarat pendahuluan dalam CSSA dan prosedur transaksi material sesuai POJK 17/2020 sebelum transaksi bisa benar-benar rampung.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Pengambilan Bagian Saham Bersyarat (Conditional Share Subscription Agreement) tanggal 18 Desember 2026 antara Perseroan dan Metaside Gl"
+ },
+ {
   "slug": "tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027",
   "category": "Bisnis",
   "title": "Tol Cimanggis-Cibitung [Diskon] 30 Persen Saat Nataru 2027",
@@ -137,6 +344,104 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah tarif sesaat, bukan aturan jangka panjang: diskon 30 persen cuma berlaku di jam dan arah tertentu, yaitu dari Jatikarya ke Cibitung saat Natal dan arah sebaliknya saat Tahun Baru, jadi bukan potongan dua arah sekaligus. Yang kena dampak langsung adalah pengguna Tol Cimanggis-Cibitung yang melakukan perjalanan menerus persis pada jam-jam itu, sementara yang masuk atau keluar di tengah ruas tidak otomatis mendapat potongan yang sama. Berita ini belum menyebutkan apakah diskon serupa juga berlaku di ruas tol lain selama Nataru 2026-2027, atau apakah ini memang kebijakan bersama yang diatur regulator jalan tol untuk semua pengelola. Yang perlu dicek berikutnya adalah rekap resmi diskon tol Nataru dari otoritas jalan tol, karena itu yang akan menunjukkan apakah langkah CCT ini bagian dari pola bersama se-Indonesia atau inisiatif satu ruas tol saja.",
   "imageV": "mxsyctsp"
+ },
+ {
+  "slug": "doid-kontrak-goonyella-diperpanjang-hingga-2028-aud107-juta",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Kontrak Goonyella [Diperpanjang] hingga 2028, AUD107 Juta",
+  "deck": "BUMA Australia, anak usaha DOID, memperpanjang kontrak jasa pertambangan dengan BHP Mitsubishi Alliance di tambang Goonyella Riverside senilai sekitar AUD107 juta hingga Juni 2028.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:14:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E019_bf1ae2c1-17c3-4e4a-b392-22fff58389c6-20261218181415.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA Australia",
+   "kontrak pertambangan",
+   "Goonyella Riverside"
+  ],
+  "body": [
+   "PT BUMA Internasional Grup Tbk (DOID) mengumumkan bahwa anak usahanya, BUMA Australia Pty Ltd, memperoleh perpanjangan kontrak jasa pertambangan dari BHP Mitsubishi Alliance (BMA) di Tambang Goonyella Riverside, Bowen Basin, Queensland. Perpanjangan ini bernilai sekitar AUD107 juta dan memperpanjang masa kerja BUMA Australia di tambang tersebut hingga Juni 2028, dari jadwal sebelumnya yang berakhir September 2027.",
+   "BUMA Australia adalah anak perusahaan yang dimiliki sepenuhnya oleh PT Bukit Makmur Mandiri Utama (BUMA), yang merupakan anak usaha terkendali DOID. Goonyella Riverside merupakan salah satu tambang batu bara metalurgi terbuka terbesar di Australia. Perusahaan menyebut perpanjangan kontrak ini mencerminkan kemitraan yang sudah berjalan sejak 2015, saat BUMA Australia mulai beroperasi di lokasi tersebut melalui entitas pendahulunya.",
+   "Dalam laporan keterbukaan informasi yang disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 18 Desember 2026, manajemen DOID menyatakan perpanjangan kontrak ini diharapkan memberikan kontribusi positif terhadap kinerja operasional dan keuangan Grup Perseroan. Laporan ditandatangani oleh Direktur DOID, Ronald Sutardja."
+  ],
+  "fotoAdegan": "Wide shot of a terraced open-pit coal mine with massive haul trucks moving along dusty ramps under overcast sky",
+  "takeaway": "Laporan ini condong positif karena menambah kepastian pendapatan dari kontrak jasa pertambangan senilai sekitar AUD107 juta, yang kini berjalan hingga Juni 2028, bukan berakhir September 2027 seperti rencana semula. Pos yang tersentuh adalah pendapatan jasa pertambangan BUMA Australia, yang nantinya ikut masuk ke pendapatan konsolidasi Grup DOID lewat rantai kepemilikan BUMA Australia ke BUMA lalu ke DOID, sehingga makin panjang masa kontrak dengan klien sebesar BHP Mitsubishi Alliance, makin terjaga pula aliran pendapatan jasa perusahaan dalam beberapa tahun ke depan. Yang perlu dipantau berikutnya adalah realisasi volume produksi di Goonyella selama masa perpanjangan ini, karena dokumen hanya merinci nilai kontrak dan rentang waktunya, bukan target produksi atau skema pembayarannya.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material"
+ },
+ {
+  "slug": "bsde-ekum-alihkan-25-63-saham-ke-mdu-pengendali-tetap",
+  "category": "Aksi Korporasi",
+  "title": "BSDE: EKUM Alihkan 25,63% Saham ke MDU [Pengendali Tetap]",
+  "deck": "EKUM mengalihkan 5.425.964.486 saham BSDE, setara 25,63% modal disetor, ke MDU pada 17 Desember 2026. Perseroan sebut pengendali dan pemilik manfaat tidak berubah.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:11:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BSDE_E019_67ea342d-2f41-49cf-8b95-4be838637a32-20261218181103.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BSDE",
+  "tags": [
+   "BSDE",
+   "pemegang saham",
+   "pengalihan saham",
+   "Bumi Serpong Damai"
+  ],
+  "body": [
+   "PT Bumi Serpong Damai Tbk (BSDE) melaporkan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa salah satu pemegang sahamnya, PT Ekacentra Usahamaju (EKUM), telah menjual sahamnya di BSDE kepada PT Maha Dana Utama (MDU) pada 17 Desember 2026. Jumlah saham yang berpindah tangan mencapai 5.425.964.486 lembar, atau 25,63 persen dari seluruh modal ditempatkan dan disetor penuh perseroan. Dengan transaksi ini, EKUM melepas seluruh posisi tersebut dan MDU menjadi penerima pengalihan.",
+   "Perseroan menyatakan telah menerima informasi mengenai komposisi kepemilikan MDU dan memahami bahwa transaksi ini tidak mengakibatkan perubahan pengendali maupun pemilik manfaat akhir BSDE. Dalam laporan yang sama, manajemen menegaskan transaksi ini tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan, karena jual beli terjadi langsung antara EKUM dan MDU tanpa melibatkan kas atau penerbitan saham baru dari BSDE. Laporan ditandatangani oleh Hermawan Wijaya selaku Direktur BSDE, dengan tembusan kepada Dewan Komisaris dan Direksi perseroan serta wali amanat PT KB Bank Indonesia."
+  ],
+  "fotoAdegan": "Aerial view of a planned township with high-rise residential towers, landscaped boulevards and office parks under midday light",
+  "takeaway": "Laporan ini netral bagi fundamental BSDE, karena transaksi hanya memindahkan kepemilikan 25,63 persen saham dari satu pemegang saham ke pihak lain, bukan penerbitan saham baru, sehingga tidak mengubah jumlah saham beredar atau laba per saham perseroan. Yang tersentuh di sini cuma komposisi pemegang saham, bukan pos keuangan BSDE seperti ekuitas atau arus kas, sebab uang hasil jual beli mengalir antara EKUM dan MDU, bukan masuk ke kas perseroan. Pelaku pasar tetap mencermati siapa pemegang saham besar karena mereka bisa memengaruhi arah kebijakan perusahaan meski bukan pengendali. Yang perlu dipantau berikutnya adalah apakah MDU, yang kini menguasai lebih dari seperempat saham BSDE, akan menyampaikan keterbukaan lanjutan terkait kewajiban penawaran tender kepada pemegang saham publik sesuai aturan OJK soal pengambilalihan, atau justru dikecualikan karena pengendali tidak berubah.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengalihan Saham Tanpa Perubahan Pengendali atas Perseroan"
+ },
+ {
+  "slug": "lpkr-pengurangan-modal-bei-setujui-penghapusan-20-7-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "LPKR [Pengurangan Modal]: BEI Setujui Penghapusan 20,7 Juta Saham",
+  "deck": "BEI menyetujui pembatalan pencatatan 20.700.600 saham treasuri LPKR, total saham beredar turun jadi 70.877.317.769 lembar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T18:05:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_LPKR_E019_77075c76-c870-4806-a366-987414835d3a-20261218180512.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LPKR",
+  "tags": [
+   "LPKR",
+   "pengurangan modal",
+   "saham treasuri",
+   "BEI"
+  ],
+  "body": [
+   "Lippo Karawaci Tbk (LPKR) menerima surat persetujuan dari Bursa Efek Indonesia No. S-15849/BEI.PP2/12-2026 tanggal 17 Desember 2026 yang menyetujui pembatalan pencatatan 20.700.600 saham hasil pembelian kembali atau saham treasuri. Pembatalan ini merupakan konsekuensi dari pengurangan modal ditempatkan dan disetor perseroan. Dengan begitu, jumlah saham LPKR yang tercatat di bursa berkurang dari 70.898.018.369 lembar menjadi 70.877.317.769 lembar, dengan nilai nominal tetap Rp100 per saham.",
+   "Proses ini berjalan sejak Rapat Umum Pemegang Saham LPKR menyetujui pengurangan modal pada 11 September 2026. Persetujuan itu kemudian dikukuhkan lewat Surat Keputusan Menteri Hukum RI No. AHU-0135593.AH.01.02.Tahun 2026 tanggal 15 November 2026. Biro Administrasi Efek perseroan, PT Sharestar Indonesia, melalui surat tanggal 16 Desember 2026 menyatakan penghapusan 20.700.600 saham tersebut telah dicatat dalam Daftar Pemegang Saham sejak 15 Desember 2026, sebelum akhirnya mendapat persetujuan pencatatan dari BEI dua hari berikutnya.",
+   "Dalam laporannya, Corporate Secretary LPKR Ratih Safitri menyatakan pengurangan modal ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan, karena saham yang dihapus murni berasal dari saham treasuri milik perseroan sendiri, bukan dari saham milik pemegang saham publik."
+  ],
+  "fotoAdegan": "Modern high-rise residential towers in a suburban Indonesian township, construction cranes visible, hazy afternoon light",
+  "takeaway": "Laporan ini netral bagi LPKR, sebab yang dihapus hanya saham treasuri milik perseroan sendiri, bukan saham milik pemegang saham lain, dan porsinya cuma sekitar 0,03 persen dari total saham beredar sebelum pengurangan. Yang tersentuh adalah jumlah saham beredar, yang turun tipis dari 70,89 miliar menjadi 70,87 miliar lembar. Pelaku pasar biasa memperhatikan angka ini karena laba per saham dihitung dengan membagi laba bersih dengan jumlah saham beredar, sehingga pengurangan jumlah saham secara teori bisa sedikit mengerek laba per saham, meski dengan selisih sekecil ini efeknya nyaris tidak terasa. Yang perlu dipantau selanjutnya adalah apakah jumlah saham baru, 70.877.317.769 lembar yang berlaku efektif sejak 17 Desember 2026, sudah konsisten dipakai dalam laporan keuangan kuartal berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material",
+  "jadwal": [
+   {
+    "tanggal": "2026-09-11",
+    "acara": "RUPS LPKR menyetujui pengurangan modal ditempatkan dan disetor"
+   },
+   {
+    "tanggal": "2026-11-15",
+    "acara": "Keputusan Menteri Hukum RI atas pengurangan modal LPKR terbit"
+   },
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Penghapusan saham tercatat di Daftar Pemegang Saham LPKR"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "BEI menyetujui pembatalan pencatatan saham treasuri LPKR"
+   }
+  ]
  },
  {
   "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
@@ -203,6 +508,33 @@ var ARTICLES = [
     "acara": "Pengumuman keterbukaan informasi ke BEI, situs perusahaan, dan HKEX"
    }
   ]
+ },
+ {
+  "slug": "pyfa-alihkan-97-842-saham-avch-ke-meranti-kepemilikan-jadi-8-97",
+  "category": "Aksi Korporasi",
+  "title": "PYFA Alihkan 97.842 Saham AVCH ke Meranti: [Kepemilikan] Jadi 8,97%",
+  "deck": "Pyridam Farma sepakati pengalihan 97.842 saham di anak usaha Singapura AVCH ke Meranti senilai Rp121,3 miliar, menggantikan kewajiban pelunasan transaksi Maret 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T17:43:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PYFA_E019_27a5302a-c152-45cf-baf9-79d72f8d2a70-20261218174348.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PYFA",
+  "tags": [
+   "PYFA",
+   "Pyridam Farma",
+   "Asia Venture Capital Holdings",
+   "Meranti Global Investment"
+  ],
+  "body": [
+   "PT Pyridam Farma Tbk (PYFA) menyepakati rencana pengalihan sebagian sahamnya di Asia Venture Capital Holdings Pte. Ltd. (AVCH), perusahaan yang didirikan berdasarkan hukum Singapura, kepada Meranti Global Investment Pte. Ltd. Kesepakatan diteken pada 18 Desember 2026 dengan objek transaksi sebanyak 97.842 lembar saham AVCH, bernilai total US$6.577.067,17 atau setara Rp121.333.735.152,16 memakai kurs tengah Bank Indonesia hari itu sebesar Rp18.448 per dolar.",
+   "Pengalihan ini merupakan buntut dari transaksi sebelumnya, yaitu pemindahan saham dari Meranti kepada Pyridam Farma pada 26 Maret 2026. Saat itu disepakati ada sisa pembayaran (sisa pelunasan) yang belum rampung. Alih-alih membayar tunai, kedua pihak kini sepakat membatalkan kewajiban pembayaran tersebut dan menggantinya dengan pengalihan sebagian saham AVCH dari Pyridam Farma kembali ke Meranti. Perseroan menegaskan tidak ada uang yang akan berpindah tangan dalam proses ini.",
+   "Setelah rencana pengalihan ini dilaksanakan, kepemilikan Pyridam Farma di AVCH akan menjadi 8,97 persen. Perseroan menyatakan sudah terikat untuk menjalankan kesepakatan ini, namun belum ada keterangan rinci mengenai jadwal pelaksanaan definitifnya maupun struktur kepemilikan AVCH setelah transaksi, selain bahwa dampaknya terhadap operasional, hukum, dan keuangan perusahaan dinilai tidak material."
+  ],
+  "fotoAdegan": "Wide dusk view of Singapore's downtown financial district skyline reflected in the bay, boats passing by",
+  "takeaway": "Penilaian saya netral, karena ini pada dasarnya tukar guling antara kewajiban dan aset: Pyridam Farma lolos dari kewajiban membayar sisa Rp121,3 miliar secara tunai, tapi sebagai gantinya melepas sebagian kepemilikannya di AVCH sehingga tinggal 8,97 persen. Yang tersentuh adalah pos investasi atau ekuitas perusahaan, yaitu nilai kepemilikan Pyridam Farma di anak usaha Singapura tersebut berkurang, sementara di sisi lain kewajiban pembayaran yang sebelumnya menggantung di neraca kini hilang tanpa perlu keluar uang kas. Investor pasar modal memperhatikan pos ini karena mengubah berapa besar aset perusahaan yang ditanam di luar negeri dan seberapa besar beban pembayaran yang masih harus ditanggung ke depan. Yang perlu dipantau berikutnya adalah realisasi definitif pengalihan 97.842 saham ini, karena dokumen hanya menyebut Pyridam Farma sudah terikat menjalankannya tanpa mencantumkan tanggal pasti kapan proses pengalihan itu rampung.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Kesepakatan atas Rencana Pengalihan Sebagian Saham dalam Asia Venture Capital Holdings Pte. Ltd."
  },
  {
   "slug": "obligasi-sukuk-inkp-rp1-32-t-tercatat-di-bei-mulai-18-desember",
@@ -459,6 +791,59 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "dividen-bbri-rp140-saham-waran-dr-disesuaikan-otomatis",
+  "category": "Aksi Korporasi",
+  "title": "Dividen BBRI Rp140/Saham, Waran DR [Disesuaikan] Otomatis",
+  "deck": "BBRI bagikan dividen Rp140 per saham tahun buku 2026, memicu penyesuaian otomatis rasio dan harga pelaksanaan waran terstruktur BBRI milik RHB Sekuritas (DR).",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:37:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DR_E019_e684171b-610b-4792-bbba-70e5a235e874-20261218163742.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DR",
+  "tags": [
+   "DR",
+   "BBRI",
+   "dividen",
+   "waran terstruktur"
+  ],
+  "body": [
+   "RHB Sekuritas Indonesia (DR) mengumumkan penyesuaian syarat dan ketentuan pada waran terstruktur (structured warrant) dengan saham dasar BBRI. Penyesuaian ini muncul setelah Direksi BBRI, dengan persetujuan Dewan Komisaris pada 16 Desember 2026, memutuskan membagikan dividen tunai untuk tahun buku 2026 senilai total Rp21,09 triliun, atau Rp140 per saham.",
+   "Jadwal pembagian dividen BBRI sudah ditetapkan. Cum dividen di pasar reguler dan negosiasi jatuh pada 30 Desember 2026, dengan ex dividen sehari setelahnya pada 4 Januari 2027. Di pasar tunai, cum dividen pada 6 Januari 2027 dan ex dividen pada 7 Januari 2027. Daftar pemegang saham yang berhak menerima dividen ditutup pada 6 Januari 2027 pukul 16.00, dan pembayaran dividen dijadwalkan paling lambat 15 Januari 2027.",
+   "Karena ada pembagian dividen, rasio pelaksanaan dan harga pelaksanaan waran terstruktur BBRI akan disesuaikan memakai rumus baku yang sudah tercantum sejak penerbitan, berdasarkan harga penutupan saham BBRI pada hari terakhir diperdagangkan dengan hak dividen melekat serta besaran dividen per saham. RHB Sekuritas selaku penerbit waran juga menegaskan bahwa penyesuaian ini bisa saja tidak dilakukan apabila, atas kebijakan penerbit, dianggap tidak diperlukan."
+  ],
+  "fotoAdegan": "Modern bank office tower facades in Jakarta's financial district, blue glass windows reflecting dusk sky, traffic below",
+  "takeaway": "Laporan ini netral bagi RHB Sekuritas Indonesia karena penyesuaian waran murni mengikuti rumus baku yang sudah tertulis di prospektus sejak awal penerbitan, bukan keputusan bisnis baru dari RHB sendiri. Yang tersentuh adalah rasio pelaksanaan dan harga pelaksanaan waran, yaitu syarat tukar yang menentukan berapa banyak saham dan di harga berapa pemegang waran bisa mengeksekusi haknya, bukan ekuitas atau laba RHB. Yang perlu dipantau adalah harga penutupan saham BBRI pada hari terakhir cum dividen (30 Desember 2026), karena angka itu yang menjadi basis hitung penyesuaian final, serta kepastian pembayaran dividen pada 15 Januari 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Terkait Penyesuaian Syarat Ketentuan WT BBRI",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Tanggal efektif keputusan dividen BBRI"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen BBRI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen BBRI di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen BBRI di pasar tunai, batas akhir daftar pemegang saham (DPS)"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen BBRI di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Batas akhir pembayaran dividen BBRI"
+   }
+  ]
+ },
+ {
   "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
   "category": "Industri",
   "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
@@ -484,6 +869,34 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan baru, melainkan proses pemeriksaan apakah bea masuk tambahan untuk karpet impor akan diperpanjang untuk kedua kalinya, setelah sebelumnya sudah pernah diperpanjang sekali. Fakta bahwa ini sudah masuk perpanjangan kedua menunjukkan industri karpet dalam negeri belum sepenuhnya pulih meski sudah diberi waktu penyesuaian sebelumnya, sehingga polanya mengarah ke proteksi yang berlanjut lebih lama ketimbang dicabut bertahap. Pihak yang paling terdampak adalah importir karpet, terutama dari Tiongkok yang menguasai lebih dari separuh pangsa impor pada 2025, serta produsen karpet dalam negeri yang tergabung di Asosiasi Pertekstilan Indonesia. Arah ini akan lebih jelas setelah KPPI merampungkan penyelidikan dan Kementerian Keuangan memutuskan kelanjutan tarifnya, sementara pendaftaran pihak berkepentingan sendiri ditutup sekitar 21 hari sejak pengumuman ini, atau awal Januari 2027."
+ },
+ {
+  "slug": "liabilitas-bumi-naik-31-jadi-us-418-juta-danai-akuisisi-tambang",
+  "category": "Aksi Korporasi",
+  "title": "Liabilitas BUMI Naik 31% jadi US$418 Juta: [Danai] Akuisisi Tambang",
+  "deck": "Total liabilitas Bumi Resources per September 2026 naik US$418 juta atau 31 persen, sebagian besar untuk mendanai akuisisi tambang emas dan modal kerja anak usaha batu bara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:26:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BUMI_E019_aeaa1e99-b2d8-452f-b49f-53f9f090e39b-20261218162623.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BUMI",
+  "tags": [
+   "BUMI",
+   "Bumi Resources",
+   "liabilitas",
+   "obligasi"
+  ],
+  "body": [
+   "PT Bumi Resources Tbk (BUMI) menjelaskan kepada Bursa Efek Indonesia bahwa total liabilitas perusahaan dan entitas anak per 30 September 2026 naik US$418 juta, atau 31 persen, dibandingkan posisi 31 Desember 2025. Penjelasan ini wajib disampaikan karena kenaikan pos liabilitas melebihi 20 persen, sesuai Peraturan Bursa Nomor I-E Tahun 2025. Menurut perseroan, kenaikan itu terutama berasal dari tambahan pinjaman dan penerbitan obligasi senilai US$387 juta, yang menyumbang 92 persen dari total kenaikan liabilitas.",
+   "Sebagian besar pinjaman baru mengalir ke anak usaha di sektor pertambangan logam. Wolfram Limited memperoleh fasilitas dari Glencore Australia Holdings Pty Limited pada 9 Maret 2026, yang diamandemen pada 24 Agustus 2026, terdiri atas Fasilitas A senilai US$30 juta untuk operasional tambang emas Mt. Carlton dan Fasilitas B senilai US$54 juta untuk mendanai akuisisi Loyal Metals Ltd. Anak usaha lain, Jubilee Metals Limited, menarik pinjaman US$10 juta dari kreditor yang sama pada 16 Juli 2026 untuk mengembangkan Proyek Emas Croydon. Sementara itu, PT Bumi Resources Minerals Tbk (BRMS) mencatat kenaikan bersih US$112 juta pada fasilitas pinjaman sindikasi dari Bangkok Bank Public Company Limited, dan PT Arutmin Indonesia menarik US$56 juta dari PT Bank Negara Indonesia (Persero) Tbk pada Januari 2026 untuk modal kerja terkait jaminan reklamasi tambang batu bara.",
+   "Di sisi obligasi, BUMI menerbitkan total US$136 juta sepanjang 2026 melalui dua tahap Obligasi Berkelanjutan I. Tahap IV senilai US$34 juta terbit 20 Februari 2026 dengan bunga tetap 7,25 persen per tahun berjangka tiga tahun, dipakai untuk melunasi lebih cepat seluruh pinjaman dari lembaga pembiayaan bukan bank. Tahap V senilai US$102,1 juta terbit 26 Mei 2026 dalam tiga seri, yaitu Seri A US$33,3 juta berjangka 370 hari dengan bunga 7,5 persen, Seri B US$50,3 juta berjangka tiga tahun dengan bunga 8,75 persen, dan Seri C US$18,5 juta berjangka lima tahun dengan bunga 9,05 persen. Dana dari Tahap V dipakai sepenuhnya untuk modal kerja perseroan dan Arutmin. Setelah dikurangi biaya pelunasan obligasi lama serta selisih kurs, kenaikan bersih utang obligasi tercatat US$125 juta.",
+   "Direktur BUMI, Donny Iskandar Maramis, menyatakan kenaikan liabilitas ini tidak berdampak material terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Perusahaan menyebut rasio utang terhadap ekuitas masih relatif rendah di level 0,57 kali per 30 September 2026. Selain itu, EBITDA periode berjalan naik US$219 juta atau 84 persen menjadi US$479 juta, dan laba bersih setelah pajak naik US$114 juta atau 191 persen menjadi US$174 juta, dibandingkan periode yang sama tahun 2025."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving ore at an open-pit gold mine in eastern Indonesia, dust rising under overcast sky",
+  "takeaway": "Laporan ini condong positif bagi BUMI, karena tambahan utang US$418 juta sebagian besar dipakai untuk kegiatan yang menambah kapasitas usaha, yaitu akuisisi Loyal Metals Ltd dan pengembangan tambang emas Mt. Carlton serta Proyek Croydon, bukan untuk menambal arus kas yang seret. Pos yang perlu dicermati adalah beban bunga, sebab sebagian obligasi baru berbunga tinggi sampai 9,05 persen per tahun, sementara rasio utang terhadap ekuitas yang disebut perseroan sebesar 0,57 kali menggambarkan seberapa besar utang dibanding modal sendiri, semakin rendah angka itu semakin aman posisi keuangannya. Kabar baiknya, EBITDA atau laba usaha sebelum bunga, pajak, dan penyusutan melonjak 84 persen dan laba bersih naik 191 persen pada periode yang sama, jauh lebih cepat daripada kenaikan utangnya. Yang perlu dipantau selanjutnya adalah apakah beban bunga dari obligasi dan pinjaman baru ini mulai menggerus laba pada laporan keuangan tahun penuh 2026, mengingat sebagian besar fasilitas baru baru berjalan penuh setahun pada periode mendatang.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penjelasan Perubahan Lebih dari 20% atas Total Liabilitas per 30 Sept 2026"
  },
  {
   "slug": "bri-siap-bagikan-dividen-interim-rp140-per-saham",
@@ -12486,8 +12899,8 @@ var ARTICLES = [
  {
   "slug": "rights-issue-giaa-dilusi-maks-37-92-efektif-ojk-11-des",
   "category": "Aksi Korporasi",
-  "title": "Rights Issue GIAA: [Dilusi] Maks 37,92%, Efektif OJK 11 Des",
-  "deck": "Materi public expose GIAA memuat pembaruan rights issue hingga 248,71 miliar saham baru dengan dilusi maksimal 37,92%, serta kinerja 9M 2026 di mana rugi bersih menyusut 3%.",
+  "title": "Rights Issue GIAA Efektif OJK 14 Des: Dilusi Maks [Turun] ke 19,51%",
+  "deck": "OJK menerbitkan pernyataan efektif rights issue GIAA pada 14 Desember. Saham baru direvisi jadi maksimal 98,69 miliar lembar, harga final Rp63, dilusi maksimal turun jadi 19,51% dari 37,92%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 Desember 2026",
   "isoDate": "2026-12-10T23:39:11",
@@ -12496,17 +12909,18 @@ var ARTICLES = [
   "emiten": "GIAA",
   "tags": [
    "GIAA",
-   "Garuda Indonesia",
    "rights issue",
-   "GMF AeroAsia"
+   "Garuda Indonesia",
+   "public expose"
   ],
   "body": [
-   "Garuda Indonesia (GIAA) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara yang akan digelar secara hybrid pada Selasa, 15 Desember 2026, pukul 15.00 hingga 16.00 WIB di Gedung Manajemen Garuda, Tangerang. Materi presentasi memuat pembaruan proses penawaran umum terbatas (rights issue) ketiga perseroan: hingga 248,71 miliar saham Seri E baru akan diterbitkan dengan nilai nominal Rp25 per saham, pada kisaran indikatif harga pelaksanaan Rp58 sampai Rp68 per saham. Harga final dan rasio penebusan akan diumumkan dalam prospektus.",
-   "Danantara Asset Management, pemegang 91,11% saham Garuda, akan menebus seluruh haknya bukan dengan uang tunai, melainkan dengan menyetorkan 82,10 miliar saham GMF AeroAsia yang setara 65,77% kepemilikan di perusahaan perawatan pesawat itu, dengan nilai Rp5,66 triliun. Lewat skema ini, Garuda kembali memegang mayoritas langsung di GMF AeroAsia tanpa mengubah pendapatan maupun laba konsolidasi, karena GMF AeroAsia memang sudah dikonsolidasikan sebelumnya. Pemegang saham publik yang ikut menebus haknya akan membayar tunai, dan dananya dialokasikan untuk program transformasi seperti penyegaran kabin, peningkatan layanan konektivitas di pesawat, dan pengecatan ulang badan pesawat. Jika pemegang saham publik tidak melaksanakan haknya, dilusi atau penyusutan porsi kepemilikan mereka bisa mencapai maksimal 37,92%.",
-   "Selain pembaruan rights issue, materi public expose juga memuat kinerja sembilan bulan 2026. Pendapatan grup naik 13,2% menjadi US$2.706,8 juta dari US$2.390,4 juta pada periode yang sama tahun lalu, didorong pendapatan penerbangan berjadwal yang naik 12,6% dan pendapatan non-penerbangan yang naik 31,3% menjadi US$322,8 juta. Di sisi lain, laba usaha (EBIT) justru turun 27,4% menjadi US$97,2 juta karena biaya bahan bakar melonjak 42,9% menjadi US$1.032,0 juta. Kerugian bersih kelompok usaha menyusut 3,0% menjadi US$179,3 juta dari US$185,0 juta, terbantu oleh turunnya beban keuangan. Dari sisi operasional, jumlah penumpang naik 6,6% menjadi 16,7 juta orang, ketepatan waktu penerbangan naik dari 86,2% menjadi 92,0%, dan jumlah pesawat yang layak terbang bertambah 17 unit menjadi 106 pesawat."
+   "Otoritas Jasa Keuangan (OJK) menerbitkan pernyataan efektif untuk penawaran umum terbatas (rights issue) ketiga Garuda Indonesia (GIAA) pada 14 Desember 2026. Dalam materi public expose tahunan yang dipaparkan 15 Desember, perseroan mengungkapkan angka final yang jauh lebih kecil dari rencana awal: saham Seri E baru yang akan diterbitkan direvisi turun menjadi maksimal 98,69 miliar lembar dari rencana sebelumnya 248,71 miliar lembar, dengan harga pelaksanaan final Rp63 per saham. Akibatnya, potensi penyusutan porsi kepemilikan atau dilusi bagi pemegang saham publik yang tidak menebus haknya juga turun menjadi maksimal 19,51%, dari proyeksi sebelumnya 37,92%.",
+   "Skema utama rights issue ini tidak berubah. Danantara Asset Management, pemegang 91,11% saham Garuda, akan menebus seluruh haknya bukan dengan uang tunai, melainkan dengan menyetorkan 82,10 miliar saham GMF AeroAsia yang setara 65,77% kepemilikan di perusahaan perawatan pesawat itu, senilai Rp5,66 triliun. Lewat skema ini Garuda kembali memegang mayoritas langsung di GMF AeroAsia tanpa mengubah pendapatan maupun laba konsolidasi, karena GMF AeroAsia memang sudah dikonsolidasikan sebelumnya. Pemegang saham publik yang ikut menebus haknya tetap membayar tunai, dan dananya dialokasikan untuk program transformasi seperti penyegaran kabin, peningkatan layanan konektivitas pesawat, dan pengecatan ulang badan pesawat.",
+   "Materi yang sama juga memuat kinerja sembilan bulan 2026: pendapatan grup naik 13,2% menjadi US$2.706,8 juta, sementara kerugian bersih menyusut tipis 3,0% menjadi US$179,3 juta dari US$185,0 juta pada periode yang sama tahun lalu, tertahan oleh lonjakan harga bahan bakar sekitar 41%. Yang baru terungkap, modal perseroan atau ekuitas, yaitu selisih antara total aset dan total utang, tercatat minus US$120,8 juta per 30 September 2026, berbalik dari posisi positif US$44,4 juta pada akhir 2025. Arus kas dari kegiatan operasional masih positif US$384,8 juta pada periode yang sama.",
+   "Dalam sesi tanya jawab, analis Sinarmas Sekuritas menagih kepatuhan Garuda terhadap ketentuan Bursa Efek Indonesia (BEI) yang mewajibkan porsi saham publik (free float) naik menjadi 12,5% pada Maret 2027 dan 15% pada Maret 2028, sementara posisi saat ini baru 7,8%. Manajemen menjawab masih mengkaji berbagai opsi bersama BEI dan OJK tanpa merinci langkahnya. Manajemen juga mengonfirmasi pembahasan rencana penggabungan usaha Garuda Indonesia, Pelita Air, dan Citilink masih berlangsung tanpa kepastian struktur maupun target waktu, sementara proyeksi kinerja 2027 belum bisa diungkapkan."
   ],
   "fotoAdegan": "Airport ground crew guiding a wide-body passenger aircraft toward the gate at dusk, tarmac lights glowing",
-  "takeaway": "Laporan ini kami nilai netral: rights issue memperkuat posisi Garuda di GMF AeroAsia dan menambah modal tanpa membebani kas karena mayoritas setoran berbentuk saham, tapi ada risiko dilusi yang nyata bagi pemegang saham publik, sementara kinerja operasional kuartal ini masih tertekan oleh bahan bakar. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: penambahan hingga 248,71 miliar saham baru memperbesar basis saham perseroan, sehingga laba per saham, yaitu laba bersih dibagi jumlah saham beredar, bisa makin mengecil per lembarnya kalau laba belum pulih sepenuhnya. Pelaku pasar juga mencermati beban bahan bakar yang naik tajam, karena itu yang membuat laba usaha turun 27,4% walau pendapatan tumbuh dua digit. Yang perlu dipantau berikutnya adalah target pernyataan efektif dari OJK pada 11 Desember 2026, serta periode perdagangan dan pelaksanaan hak pada 29 Desember 2026 sampai 7 Januari 2027, karena dari situ akan terlihat berapa banyak pemegang saham publik yang benar-benar menebus haknya dan seberapa besar dilusi yang akhirnya terjadi.",
+  "takeaway": "Laporan ini kami nilai netral: revisi rights issue yang mengecilkan dilusi maksimal dari 37,92% menjadi 19,51% jelas menguntungkan pemegang saham publik yang tidak menebus haknya, tapi neraca per akhir September 2026 menunjukkan modal perseroan sudah negatif dan kewajiban free float ke bursa belum terpenuhi. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: ekuitas, yaitu selisih antara aset dan utang, tercatat minus US$120,8 juta pada 30 September 2026, turun drastis dari positif US$44,4 juta di akhir 2025, sehingga suntikan modal dari rights issue ini penting untuk mendorongnya kembali positif; sementara saham baru yang akan terbit, kini direvisi turun jadi maksimal 98,69 miliar lembar dari rencana awal 248,71 miliar, berarti pengenceran laba per saham bagi pemegang lama juga lebih kecil dari perkiraan semula. Yang perlu dipantau berikutnya adalah periode perdagangan dan pelaksanaan hak pada 30 Desember 2026 sampai 8 Januari 2027 serta penjatahan saham tambahan pada 13 Januari 2027, karena dari situ akan terlihat berapa banyak pemegang saham publik yang benar-benar menebus haknya. Perlu dicermati pula langkah Garuda memenuhi syarat free float minimum 12,5% pada Maret 2027, mengingat posisi saat ini baru 7,8%.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -12515,7 +12929,16 @@ var ARTICLES = [
     "tanggal": "2026-12-15",
     "acara": "Public expose tahunan Garuda Indonesia"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T19:56:43",
+    "ringkas": "OJK efektifkan rights issue GIAA 14 Desember; saham baru dan dilusi maksimal direvisi turun masing-masing jadi 98,69 miliar lembar dan 19,51%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GIAA_E003_b07af862-b1d2-4ded-9d3a-a82a8a1b520b-20261218195644.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-18T19:56:43"
  },
  {
   "slug": "shareholder-loan-adhi-ke-adcp-rp173-m-bunga-7-31",

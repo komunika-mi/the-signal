@@ -3,6 +3,151 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-material-rgas-rp106-miliar-po-setara-ekuitas-2025",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp106 Miliar: [PO] Setara Ekuitas 2025",
+  "deck": "RGAS menerima dua purchase order dari KSO PP-ALS-WIKA senilai Rp106,03 miliar untuk proyek jaringan gas rumah tangga, setara 102% ekuitas 2025.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T21:51:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_RGAS_E025B_6c525537-4813-4e6c-baef-447334e78563-20261218215107.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RGAS",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "purchase order",
+   "jaringan gas"
+  ],
+  "body": [
+   "PT Kian Santang Muliatama Tbk (RGAS) menerima dua pesanan pembelian (purchase order) dari KSO PP-ALS-WIKA, konsorsium yang beranggotakan PT PP (Persero), PT Alvindo Langgeng Sejahtera, dan PT Wijaya Karya (Persero), untuk pengadaan material jaringan gas bumi pada proyek pembangunan jaringan gas rumah tangga di Kabupaten Bogor, Tangerang, Bekasi, dan Cirebon. PO bernomor 010/PO.M/PP-726303/XII/2026 dan 011/PO.M/PP-726303/XII/2026 itu ditandatangani 16 Desember 2026 dengan total nilai Rp106.026.020.600 sebelum pajak pertambahan nilai, setara 102,04 persen dari ekuitas RGAS per akhir 2025 yang tercatat Rp103,9 miliar, dan 38,90 persen dari pendapatan usaha 2025 sebesar Rp272,5 miliar.",
+   "PO pertama senilai Rp58,44 miliar berisi pengadaan pipa polyethylene berbagai ukuran, yaitu 103.776 meter pipa PE 180 mm senilai Rp29,47 miliar, 810.000 meter pipa PE 63 mm senilai Rp28,67 miliar, dan 54.900 meter pipa PE 20 mm senilai Rp296,46 juta. PO kedua senilai Rp47,58 miliar berisi perlengkapan pendukung, antara lain 182.665 unit female transition fitting, 182.665 unit ball valve ¾ inci, 243.011 unit ball valve ½ inci dengan selang nipel, 104.745 unit regulator rumah tangga, serta seal tape dalam jumlah jutaan pieces. Skema pembayarannya diatur dengan uang muka 10 persen, lalu 90 persen sisanya dibayar setelah material tiba di lokasi proyek, dengan tanda terima selambatnya 70 hari setelah invoice dinyatakan valid.",
+   "Perseroan menegaskan KSO PP-ALS-WIKA bukan pihak terafiliasi dan transaksi ini tidak mengandung benturan kepentingan. Karena tergolong kegiatan usaha rutin dan berulang, transaksi ini dikecualikan dari kewajiban memakai jasa penilai independen maupun meminta persetujuan RUPS berdasarkan Pasal 13 ayat (1) POJK Nomor 17/POJK.04/2020, dan cukup diungkapkan lewat keterbukaan informasi serta laporan tahunan. Dalam dokumennya, manajemen menyebut transaksi ini membutuhkan tambahan modal kerja dan menimbulkan konsentrasi piutang pada satu pembeli, sehingga pengelolaan termin pembayaran dan pemantauan piutang disebut sebagai perhatian utama selama proyek berjalan. Informasi ini juga akan diumumkan ulang di situs resmi perseroan pada 21 Desember 2026."
+  ],
+  "fotoAdegan": "Construction workers lowering yellow polyethylene gas pipes into a trench along a suburban street, midday light.",
+  "takeaway": "Laporan ini condong positif bagi RGAS karena nilai pesanan yang diterima, Rp106 miliar, hampir menyamai seluruh ekuitas perusahaan per akhir 2025, pertanda order besar yang bisa mendongkrak pendapatan tahun depan, meski besarannya juga berarti risikonya terkonsentrasi pada satu proyek dan satu pembeli. Pos yang tersentuh adalah arus kas dan piutang usaha, yaitu uang yang masih harus ditagih dari pembeli. Dengan skema bayar 10 persen di muka dan sisanya menyusul setelah barang tiba ditambah tenggang tagihan 70 hari, RGAS perlu dana talangan modal kerja lebih dulu sebelum uangnya benar-benar masuk, dan perusahaan sendiri mengakui ini sebagai perhatian utama selama proyek berjalan. Yang perlu dipantau adalah kelancaran KSO PP-ALS-WIKA membayar sesuai termin yang dijanjikan serta pengiriman material secara bertahap ke empat kabupaten tersebut, mengingat nilainya begitu besar dibanding modal RGAS sendiri, dan pengumuman resmi transaksi ini baru akan terbit di situs kianmulia.com pada 21 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pengumuman resmi transaksi di situs kianmulia.com"
+   }
+  ]
+ },
+ {
+  "slug": "coco-alihkan-dana-rights-issue-rp1-158-triliun-ke-akuisisi-metaside",
+  "category": "Aksi Korporasi",
+  "title": "COCO Alihkan Dana Rights Issue Rp1,158 Triliun ke [Akuisisi] Metaside",
+  "deck": "COCO mengubah skema penggunaan dana rights issue Rp1,158 triliun: dari akuisisi langsung 51% Sari Murni Abadi menjadi penyertaan saham preferen di Metaside, induk usahanya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T21:29:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_e6436937-d22e-4eb5-becb-3048d75e604e-20261218212915.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COCO",
+  "tags": [
+   "COCO",
+   "rights issue",
+   "akuisisi",
+   "Metaside"
+  ],
+  "body": [
+   "PT Wahana Interfood Nusantara Tbk (COCO) mengajukan rencana perubahan penggunaan dana hasil rights issue PMHMETD III senilai total Rp1.281.404.132.640 yang diperoleh dari penerbitan 10.678.367.772 saham baru seharga Rp120 per saham pada Juli 2026. Dari total dana itu, Rp1.173.922.672.000 semula dialokasikan untuk mengakuisisi 51 persen saham atau 5.643.859 lembar saham seri B PT Sari Murni Abadi (SMA) secara langsung dari Metaside Global Holding Pte. Ltd. Sekarang, Direksi dan Dewan Komisaris mengusulkan mengubah seluruh skema itu: dana sebesar Rp1.158.000.000.000 akan dipakai untuk membeli saham preferen Kelas A baru yang diterbitkan Metaside sendiri, setara 99,99 persen dari seluruh saham Metaside setelah penerbitan.",
+   "Lewat skema baru ini, Wahana Interfood akan menguasai hampir seluruh saham Metaside, perusahaan induk asal Singapura yang sudah memegang 99,99 persen saham Sari Murni Abadi. Artinya kendali tidak langsung Perseroan atas Sari Murni Abadi menjadi lebih besar dibanding rencana awal yang hanya setara 51 persen kepemilikan langsung, dengan dana yang dibutuhkan justru sedikit lebih kecil, sehingga sisa dana untuk modal kerja operasional naik dari sekitar Rp107,5 miliar menjadi sekitar Rp123,4 miliar. Sari Murni Abadi sendiri memproduksi dan mendistribusikan makanan ringan dengan merek seperti Momogi, Criscito, Yale-yale, Hura, Gooka, Zoo, dan Quasure, mengoperasikan dua pabrik di Indonesia dan dua pabrik di Vietnam lewat anak usahanya termasuk Bibica Corporation, dengan jaringan distribusi yang mencakup kedua negara. Metaside sendiri baru berdiri Maret 2022 dan saat ini seluruh sahamnya, hanya 2 lembar senilai US$2, dimiliki satu orang bernama Chow Woei Horng.",
+   "Perubahan ini dituangkan dalam Perjanjian Pengambilan Bagian Saham Bersyarat (CSSA) yang diteken 18 Desember 2026, namun transaksi baru bisa berjalan setelah sejumlah syarat dipenuhi: persetujuan RUPS Perseroan atas perubahan penggunaan dana sekaligus atas transaksi material ini, tidak adanya keberatan OJK atas penyelenggaraan RUPS tersebut, persetujuan pihak ketiga termasuk kreditur, serta perubahan anggaran dasar Metaside untuk mengizinkan penerbitan saham preferen baru. Saham preferen Kelas A yang akan diambil Wahana Interfood memberikan prioritas dividen dibanding saham biasa, hak suara yang setara dengan saham biasa, serta hak dikonversi menjadi saham biasa kapan saja, tetapi juga dapat ditebus oleh Metaside dengan pemberitahuan tertulis minimal 60 hari sebelumnya."
+  ],
+  "fotoAdegan": "Factory workers monitoring rows of wrapped snack packets moving along a conveyor belt in a brightly lit production hall",
+  "takeaway": "Perubahan skema ini saya nilai netral bagi Wahana Interfood, karena di atas kertas memberi kendali ekonomi yang lebih besar atas Sari Murni Abadi dengan dana yang justru sedikit lebih kecil dari rencana semula, tetapi semuanya masih berstatus rencana yang bisa gagal kalau syaratnya tidak terpenuhi. Pos yang tersentuh adalah arus kas investasi dan ekuitas penyertaan Perseroan: dana tunai Rp1,158 triliun dari rights issue, yang semula akan dipakai membeli 51 persen saham Sari Murni Abadi secara langsung, kini dialihkan untuk membeli hampir seluruh saham preferen baru di Metaside, perusahaan induk Singapura yang sudah menguasai 99,99 persen saham Sari Murni Abadi. Saham preferen itu punya dividen yang didahulukan dibanding saham biasa dan bisa dikonversi jadi saham biasa kapan saja, tetapi juga bisa ditarik kembali oleh Metaside dengan pemberitahuan 60 hari, sehingga kendali Wahana Interfood atas aset ini secara hukum tidak sepenuhnya mutlak meski porsi kepemilikannya nyaris seluruhnya. Yang perlu dipantau berikutnya adalah RUPSLB yang sudah dijadwalkan perseroan pada 27 Januari 2027, karena perubahan skema ini baru sah dijalankan setelah mendapat restu pemegang saham dan tidak ada keberatan dari OJK atas penyelenggaraan rapat itu.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Sehubungan Dengan Rencana Perubahan Penggunaan Dana PMHMETD III PT Wahana Interfood Nusantara Tbk"
+ },
+ {
+  "slug": "rupslb-pgeo-digelar-27-januari-2027-dps-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PGEO Digelar 27 Januari 2027, [DPS] 30 Desember 2026",
+  "deck": "PGEO menjadwalkan RUPSLB pada 27 Januari 2027. Pemegang saham yang tercatat di DPS per 30 Desember 2026 berhak hadir dan memberi suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T20:48:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PGEO_E001_1394a864-fa5f-44a6-8a13-367f41c275e2-20261218204850.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PGEO",
+  "tags": [
+   "PGEO",
+   "RUPSLB",
+   "Pertamina Geothermal Energy",
+   "jadwal RUPS"
+  ],
+  "body": [
+   "PT Pertamina Geothermal Energy Tbk (PGEO) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 27 Januari 2027, pukul 13.30 WIB. Rapat akan berlangsung secara fisik di Grha Pertamina, Gedung Pertamax Lantai 9, Jalan Medan Merdeka Timur Nomor 11-13, Jakarta Pusat, sekaligus secara elektronik melalui sistem Easy KSEI.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan pada Rabu, 30 Desember 2026 pukul 16.00 WIB, atau pemilik saldo rekening efek di Penitipan Kolektif KSEI pada penutupan perdagangan saham di hari yang sama. Surat pemanggilan resmi yang memuat mata acara rapat baru akan diterbitkan pada Senin, 4 Januari 2027, melalui situs Bursa Efek Indonesia, KSEI, dan situs Perseroan. Pemegang saham yang ingin mengajukan usulan agenda harus menyampaikannya paling lambat Rabu, 23 Desember 2026 pukul 16.00 WIB, sesuai ketentuan POJK 15/2020.",
+   "Bagi pemegang saham yang berhalangan hadir langsung, Perseroan menyediakan mekanisme kuasa elektronik (e-Proxy) melalui aplikasi eASY.KSEI atau surat kuasa konvensional yang bisa diunduh dari situs Perseroan. Fasilitas kuasa ini tersedia sejak tanggal pemanggilan rapat hingga sehari sebelum RUPSLB berlangsung."
+  ],
+  "fotoAdegan": "Steam rising from geothermal power plant cooling towers on a forested highland slope, workers in hard hats nearby",
+  "takeaway": "Pengumuman ini netral bagi PGEO karena baru memuat jadwal dan mekanisme administratif RUPSLB, tanpa menyebutkan mata acara atau keputusan korporasi yang sebenarnya akan dibahas. Karena agendanya belum diumumkan, belum bisa dinilai pos keuangan mana yang akan tersentuh, apakah soal perubahan modal, susunan direksi, atau hal lain, padahal pasar biasanya mencermati RUPSLB justru karena berpotensi mengubah struktur permodalan atau jumlah saham beredar yang pada akhirnya memengaruhi bagian laba per saham milik pemegang saham lama. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 4 Januari 2027 yang akan memuat mata acara sesungguhnya, serta batas akhir pengajuan usulan agenda oleh pemegang saham pada 23 Desember 2026 pukul 16.00 WIB.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Batas akhir usulan agenda RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Tanggal pencatatan DPS yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pemanggilan resmi RUPSLB diumumkan"
+   },
+   {
+    "tanggal": "2027-01-27",
+    "acara": "Pelaksanaan RUPSLB PGEO"
+   }
+  ]
+ },
+ {
+  "slug": "realisasi-dana-ipo-bach-rp259-87-miliar-utang-lunas",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana IPO BACH Rp259,87 Miliar: [Utang Lunas]",
+  "deck": "BACH melaporkan seluruh dana IPO Rp259,87 miliar sudah terpakai: Rp91,02 miliar melunasi utang Bank Permata, sisanya jadi modal kerja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T20:24:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BACH_E022_b13acf1e-6e27-425c-92a0-368c915a23c1-20261218202444.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BACH",
+  "tags": [
+   "BACH",
+   "IPO",
+   "penggunaan dana IPO",
+   "Bach Multi Global"
+  ],
+  "body": [
+   "PT Bach Multi Global Tbk melaporkan ke Otoritas Jasa Keuangan bahwa seluruh dana hasil penawaran umum perdana sahamnya sudah terpakai sesuai rencana di prospektus, tanpa sisa. Total dana yang terkumpul dari IPO yang efektif pada 8 Juli 2026 adalah Rp271,83 miliar. Setelah dipotong biaya penawaran umum sebesar Rp11,96 miliar, dana bersih yang bisa dipakai perseroan adalah Rp259,87 miliar, dan seluruhnya sudah terealisasi 100 persen tanpa deviasi dari rencana awal.",
+   "Dari dana bersih tersebut, Rp91,02 miliar atau 35,02 persen dipakai untuk melunasi utang perseroan ke Bank Permata, sementara sisanya, Rp168,85 miliar atau 64,98 persen, dipakai sebagai modal kerja perusahaan yang bergerak di penjualan dan penyewaan genset serta jasa konstruksi dan pemeliharaan infrastruktur telekomunikasi. Target penyelesaian penggunaan dana untuk kedua pos tersebut ditetapkan 30 September 2026, dan laporan ini mengonfirmasi tenggat itu sudah terpenuhi.",
+   "Dari sisi biaya penawaran umum, komponen terbesar adalah biaya jasa manajemen penawaran umum atau management fee sebesar Rp9,27 miliar, setara 77,54 persen dari total biaya. Sisanya tersebar ke biaya penjaminan (underwriting fee) dan biaya penjualan (selling fee) masing-masing Rp625,2 juta, biaya jasa profesi penunjang pasar modal Rp660 juta, biaya jasa lembaga penunjang pasar modal Rp35 juta, dan biaya lain Rp740,86 juta. Laporan ini ditandatangani Audia Michael Septian selaku Direktur dan Sekretaris Perusahaan, dan perseroan menyatakan ini merupakan laporan realisasi penggunaan dana (LRPD) terakhir karena seluruh dana sudah habis terpakai."
+  ],
+  "fotoAdegan": "Technicians inspecting a large industrial diesel generator set in an outdoor equipment yard, daylight",
+  "takeaway": "Laporan ini condong positif bagi BACH karena mengonfirmasi utang ke Bank Permata senilai Rp91,02 miliar sudah lunas, sementara sisa dananya masuk ke modal kerja operasional, dan seluruh proses berjalan tepat sesuai rencana tanpa selisih sepeser pun. Pos yang tersentuh adalah beban bunga, yaitu bunga pinjaman bank yang selama ini harus dibayar perseroan secara berkala, yang semestinya berkurang atau hilang setelah utang itu lunas, dan ini salah satu hal yang diperhatikan pelaku pasar karena memengaruhi laba bersih ke depan. Karena ini disebut sebagai laporan realisasi dana terakhir, tidak akan ada laporan susulan soal pos ini, sehingga yang perlu dipantau berikutnya adalah laporan keuangan BACH untuk periode setelah 30 September 2026 guna melihat apakah penurunan beban bunga benar tercermin di sana.",
+  "sentimen": "positif",
+  "judulIdx": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+  "jadwal": [
+   {
+    "tanggal": "2026-07-08",
+    "acara": "Tanggal efektif penawaran umum saham BACH"
+   },
+   {
+    "tanggal": "2026-09-30",
+    "acara": "Target penyelesaian penggunaan dana IPO"
+   }
+  ]
+ },
+ {
   "slug": "vktr-q3-2026-liabilitas-naik-25-6-laba-pemilik-nyaris-flat",
   "category": "Aksi Korporasi",
   "title": "VKTR Q3 2026: [Liabilitas] Naik 25,6%, Laba Pemilik Nyaris Flat",
@@ -923,6 +1068,191 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini adalah BRI memutuskan membagi sebagian laba yang sudah terkumpul sampai akhir September 2026 ke pemegang sahamnya sebesar Rp140 untuk setiap lembar saham, sebelum tahun buku ditutup. Yang kena dampaknya adalah semua pemegang saham BBRI, baik investor besar maupun ritel, asal namanya tercatat di daftar pemegang saham atau di rekening efek KSEI pada tanggal pencatatan nanti. Berita ini belum menyebut berapa dividen interim tahun lalu, berapa laba bersih BRI sampai September 2026, atau berapa persen dari laba itu yang dibagikan sebagai dividen, sehingga belum bisa dipastikan apakah pembagian kali ini lebih besar atau lebih kecil dari kebiasaan BRI sebelumnya. Yang perlu ditunggu adalah pengumuman tanggal pencatatan dan tanggal pembayaran dividen, serta laporan keuangan penuh BRI tahun 2026 supaya terlihat porsi dividen ini dibanding total laba setahun.",
   "imageV": "mxsstgdh"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-bmri-rp129-efektif-4-jan",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen BMRI Rp129, Efektif 4 Jan",
+  "deck": "Harga pelaksanaan dan rasio konversi warrant BMRIZPCH7A dan BMRIZPCQ7A disesuaikan menyusul dividen interim BMRI Rp129 per saham, efektif 4 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:09:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_33277e41-addc-4635-bbf5-e3f84b8a6389-20261218160934.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZP",
+  "tags": [
+   "ZP",
+   "BMRI",
+   "warrant terstruktur",
+   "dividen"
+  ],
+  "body": [
+   "PT Maybank Sekuritas Indonesia (ZP) selaku penerbit waran terstruktur mengumumkan penyesuaian syarat dan ketentuan dua produknya, BMRIZPCH7A dan BMRIZPCQ7A, menyusul pengumuman PT Bank Mandiri (Persero) Tbk (BMRI) pada 18 Desember 2026 mengenai pembagian dividen interim tahun buku 2026 sebesar Rp129 per saham. Penyesuaian ini mengacu pada Bagian 3.8 Prospektus tertanggal 11 April 2025 serta Term Sheet kedua waran tersebut.",
+   "Harga pelaksanaan baru dihitung dengan mengalikan harga pelaksanaan lama dengan selisih antara harga perdagangan terakhir BMRI pada cum-date dan dividen Rp129, lalu dibagi harga perdagangan terakhir BMRI pada cum-date itu sendiri. Rasio konversi baru dihitung dengan rumus serupa, memakai rasio konversi lama sebagai dasar. Penyesuaian berlaku efektif pada tanggal ex-dividen, yaitu 4 Januari 2027 untuk transaksi di pasar reguler dan negosiasi, serta 7 Januari 2027 untuk pasar tunai.",
+   "Maybank Sekuritas Indonesia turut mencantumkan klausul bahwa penyesuaian ini bisa saja tidak dilakukan apabila, berdasarkan kebijakan penerbit sendiri dan tanpa batasan tertentu, ketiadaan penyesuaian dianggap tepat. Dalam klausul itu disebutkan pula bahwa penerbit tidak memiliki kewajiban apa pun kepada pemegang waran terstruktur terkait keputusan tersebut."
+  ],
+  "fotoAdegan": "Customers queuing at teller counters inside a modern Indonesian bank branch, soft afternoon light through glass facade",
+  "takeaway": "Laporan ini netral bagi Maybank Sekuritas selaku penerbit waran, karena penyesuaian harga pelaksanaan dan rasio konversi ini murni mekanis mengikuti rumus baku di prospektus, bukan keputusan bisnis ZP sendiri. Yang tersentuh sebenarnya bukan kinerja ZP, melainkan nilai hak pemegang warrant BMRIZPCH7A dan BMRIZPCQ7A: begitu BMRI membagi dividen tunai, harga sahamnya otomatis turun sebesar dividen itu pada tanggal ex-dividen, sehingga harga pelaksanaan dan rasio konversi warrant perlu disesuaikan agar nilai ekonomis hak beli pemegangnya tidak berkurang. Yang perlu dipantau adalah tanggal ex-dividen pada 4 Januari 2027 untuk pasar reguler dan negosiasi serta 7 Januari 2027 untuk pasar tunai, karena saat itulah harga penutupan BMRI pada cum-date dipakai sebagai acuan final besaran penyesuaian.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Terkait Penyesuaian Syarat Ketentuan WT BMRI",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Penyesuaian warrant berlaku, ex dividen pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Penyesuaian warrant berlaku, ex dividen pasar tunai"
+   }
+  ]
+ },
+ {
+  "slug": "ecii-dematerialisasi-saham-warkat-wajib-rampung-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ECII: [Dematerialisasi] Saham Warkat Wajib Rampung 6 Mei 2030",
+  "deck": "Perseroan mewajibkan pemegang saham bentuk warkat mengembalikan Surat Kolektif Saham untuk dikonversi jadi saham elektronik, sesuai POJK 9/2025, paling lambat 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:09:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ECII_E019_f0166733-ce81-4162-a68b-bdaa9d484952-20261218160927.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ECII",
+  "tags": [
+   "ECII",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham warkat"
+  ],
+  "body": [
+   "PT Electronic City Indonesia Tbk. (ECII) mengumumkan kewajiban dematerialisasi saham bagi pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS). Pengumuman yang diteken Direksi ini merujuk pada Peraturan OJK No. 9 Tahun 2025 yang berlaku sejak 6 Mei 2025, yang mewajibkan setiap perusahaan terbuka menerbitkan bukti kepemilikan saham tanpa warkat. Pemegang saham warkat ECII harus mengurus konversi ke Biro Administrasi Efek (BAE) perseroan, yaitu PT Ficomindo Buana Registrar di Jakarta Selatan, paling lambat 6 Mei 2030, atau lima tahun sejak aturan itu berlaku.",
+   "Bagi pemegang saham yang sudah punya Sub Rekening Efek di perusahaan sekuritas atau bank kustodian, konversi bisa langsung dilakukan lewat sistem C-BEST KSEI dengan biaya sesuai jumlah saham. Bagi yang belum punya rekening tersebut, saham akan dititipkan atas nama pemegang saham sendiri, dengan syarat menyerahkan SKS asli, KTP ber-NIK terbaru atau paspor, NPWP, serta alamat email dan nomor telepon aktif. BAE menjanjikan penerbitan Single Investor Identification (SID) dan konfirmasi keabsahan kepemilikan dalam dua hari kerja setelah dokumen lengkap diterima.",
+   "Dokumen itu juga menegaskan konsekuensi bagi yang tidak mengurus konversi tepat waktu. Setelah 6 Mei 2030, saham warkat yang belum didematerialisasi tidak bisa lagi diperdagangkan, baik di bursa maupun di luar bursa, sampai proses konversi selesai. Jika sampai lewat masa itu pemegang saham tetap tidak memperbarui data, sahamnya akan dipindahkan ke Rekening Titipan sebagai 'aset tidak diklaim' yang dikelola pihak yang ditunjuk OJK, dan baru bisa ditarik kembali oleh pemiliknya atau ahli warisnya dalam rentang 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "Office clerks assisting customers at a securities registrar counter, stacks of blurred paper certificates, Jakarta financial district interior",
+  "takeaway": "Penilaian ini netral bagi fundamental ECII, karena pengumuman ini semata menjalankan kewajiban administratif yang berlaku untuk seluruh perusahaan terbuka di bawah POJK 9/2025, bukan keputusan korporasi yang mengubah kinerja atau struktur permodalan. Yang tersentuh hanyalah bentuk bukti kepemilikan, dari sertifikat fisik menjadi catatan elektronik di KSEI, bukan jumlah saham beredar perusahaan maupun hak suara pemegang saham, jadi tidak ada dampak ke laba per saham, arus kas, atau beban bunga. Yang perlu dipantau pemegang saham warkat ECII adalah tenggat 6 Mei 2030: setelah tanggal itu saham warkat yang belum dikonversi tidak bisa lagi diperjualbelikan, dan jika dibiarkan lebih lama lagi sahamnya berisiko masuk kategori aset tidak diklaim yang baru bisa ditarik kembali antara 6 Mei 2035 hingga 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir dematerialisasi saham warkat ECII"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai bisa menarik saham dari Rekening Titipan aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode klaim saham dari Rekening Titipan aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "doid-lunasi-obligasi-28-desember-dana-2027-diproyeksi-kurang",
+  "category": "Aksi Korporasi",
+  "title": "DOID Lunasi Obligasi 28 Desember, [Dana 2027] Diproyeksi Kurang",
+  "deck": "BUMA (DOID) pastikan lunasi Obligasi I BUMA 2023 Seri B pada 28 Desember 2026, tapi akui arus kas 2027 diproyeksi belum cukup menutup seluruh utang pokok jatuh tempo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:05:33",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E023A_785207a6-286f-4c4f-9e16-337dab28887f-20261218160535.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA",
+   "obligasi",
+   "going concern"
+  ],
+  "body": [
+   "PT BUMA Internasional Grup Tbk (DOID) menjelaskan kepada Bursa Efek Indonesia bahwa hasil Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk Ijarah (RUPSI) hanya menyetujui sebagian dari usulan restrukturisasi utang anak usahanya, BOLD (PT Bukit Makmur Mandiri Utama). Dari seluruh usulan reprofiling atas Obligasi I BUMA Tahun 2023, Obligasi II BUMA Tahun 2024, Obligasi III BUMA Tahun 2025, dan Sukuk Ijarah I BUMA Tahun 2025, yang disetujui pemegang obligasi dan sukuk hanya pengesampingan kewajiban memenuhi rasio keuangan (financial covenant) untuk periode pengujian 31 Desember 2026 di semua instrumen, ditambah periode pengujian 31 Desember 2027 khusus untuk Obligasi III BUMA Tahun 2025. Usulan memperpanjang jangka waktu obligasi serta mengubah tingkat bunga dan imbalan ijarah ditolak pemegang obligasi dan sukuk.",
+   "Karena usulan perpanjangan tidak disetujui, ketentuan pembayaran utang tetap mengikuti dokumen penerbitan dan perjanjian perwaliamanatan awal. BOLD memastikan akan melunasi pokok Obligasi I BUMA Tahun 2023 Seri B beserta pembayaran bunga terakhir tepat waktu pada tanggal jatuh tempo, 28 Desember 2026, dengan dana yang disetorkan ke rekening KSEI sesuai perjanjian wali amanat dan agen pembayaran.",
+   "Soal kemampuan membayar utang ke depan, Perseroan melaporkan kas dan setara kas konsolidasian per 30 September 2026 sebesar US$95,05 juta, tanpa fasilitas pinjaman yang belum ditarik. Perseroan mengakui proyeksi arus kas internal tahun 2027 diperkirakan belum cukup menutup seluruh pembayaran pokok yang jatuh tempo, terutama angsuran pinjaman sindikasi dan pelunasan Obligasi II BUMA Tahun 2024 Seri B pada 8 Oktober 2027. Untuk menutup kekurangan itu, Perseroan berencana menegosiasikan ulang jadwal pembayaran pokok pinjaman perbankan yang ditargetkan rampung tahun depan, mengelola modal kerja termasuk penjadwalan ulang pembayaran ke pemasok utama, serta menjajaki opsi pendanaan lain seperti refinancing dari lembaga keuangan lain yang sampai saat ini belum berujung pada kesepakatan mengikat. Perseroan menyebut belum ada rencana menggelar kembali RUPO atau RUPSI.",
+   "Direksi BOLD menilai Perseroan tetap mampu melanjutkan usahanya setidaknya 12 bulan ke depan. Penilaian itu bersandar pada pemulihan produksi di tambang pelanggan utama di Kalimantan Timur yang sempat berhenti sementara dan kembali beroperasi sejak Oktober 2026, dengan produksi pada sepuluh hari pertama Desember 2026 sudah mencapai sekitar 80 persen dari level sebelum penghentian, serta volume pengupasan tanah penutup BOLD di Indonesia pada November 2026 yang naik lebih dari 58 persen dibanding September 2026."
+  ],
+  "fotoAdegan": "Heavy mining haul trucks moving overburden at a dusty open-pit coal mine in East Kalimantan, overcast daylight",
+  "takeaway": "Laporan ini condong negatif bagi emiten karena pemegang obligasi dan sukuk menolak mayoritas usulan restrukturisasi utang BOLD, hanya menyisakan pembebasan sementara dari pelanggaran covenant keuangan untuk akhir 2026, sementara kewajiban pokok dan bunga tetap mengikuti jadwal semula. Yang tersentuh adalah arus kas perusahaan, yakni kemampuan membayar utang dari uang yang benar-benar masuk dari operasional, karena Perseroan sendiri mengakui proyeksi kas 2027 belum cukup menutup seluruh cicilan pokok yang jatuh tempo, terutama pinjaman sindikasi dan obligasi lain. Pembebasan covenant ini penting diperhatikan karena gagal memenuhi syarat dalam perjanjian utang bisa memicu kreditur menagih pelunasan lebih cepat dari jadwal normal. Yang perlu dipantau berikutnya adalah kepastian pelunasan Obligasi I BUMA 2023 Seri B pada 28 Desember 2026, hasil negosiasi penjadwalan ulang pinjaman bank yang ditargetkan rampung tahun depan, dan tenggat pelunasan Obligasi II BUMA 2024 Seri B pada 8 Oktober 2027 yang disebut sendiri oleh Perseroan berpotensi menjadi titik tekanan likuiditas berikutnya.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Jatuh tempo dan pelunasan pokok plus bunga Obligasi I BUMA 2023 Seri B"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Periode pengujian waiver financial covenant untuk seluruh instrumen utang"
+   },
+   {
+    "tanggal": "2027-10-08",
+    "acara": "Jatuh tempo Obligasi II BUMA 2024 Seri B, titik tekanan arus kas"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Periode pengujian tambahan waiver covenant khusus Obligasi III BUMA 2025"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-jati-revenue-2026f-rp1-1-triliun-naik-79",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose JATI: [Revenue] 2026F Rp1,1 Triliun, Naik 79%",
+  "deck": "Materi public expose JATI yang disampaikan ke BEI memproyeksikan pendapatan 2026 Rp1,1 triliun, naik 79% dari 2025, didorong lonjakan trafik SMS dan WhatsApp.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T16:00:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_JATI_E003_b69b2c5f-87b6-4d9c-a5d3-6dc81a3de764-20261218160052.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JATI",
+  "tags": [
+   "JATI",
+   "public expose",
+   "Jatis AI",
+   "proyeksi keuangan"
+  ],
+  "body": [
+   "PT Informasi Teknologi Indonesia Tbk (JATI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat bernomor 727/ITI/AVP-DZ/XII/2026 yang ditandatangani Corporate Secretary Dicky Zulkarnaen. Acara dijadwalkan berlangsung Rabu, 23 Desember 2026, pukul 14.00-16.00 WIB secara daring lewat Zoom Webinar, dan akan dihadiri oleh dua direktur perseroan, Adrianus Yose Hartono dan Yuliana.",
+   "Dalam materi presentasi yang dilampirkan, manajemen memproyeksikan pendapatan 2026 sebesar Rp1.137,0 miliar, naik 79 persen dari realisasi 2025 yang sebesar Rp634,9 miliar. Lonjakan ini didorong oleh trafik SMS yang naik 88 persen dan WhatsApp API 57 persen secara tahunan hingga Oktober. Laba kotor diproyeksikan naik 42 persen menjadi Rp147,5 miliar, EBITDA naik 73 persen menjadi Rp64,2 miliar, sedangkan laba bersih tumbuh lebih moderat sebesar 29 persen menjadi Rp26,9 miliar karena kenaikan beban depresiasi, amortisasi, dan beban lain-lain. Perseroan juga mencatat komposisi pendapatan bergeser ke SMS, yang porsinya naik dari 52 persen menjadi 62 persen dari total pendapatan year-to-date Oktober, sementara kontribusi WhatsApp turun dari 45 persen menjadi 37 persen.",
+   "Materi tersebut juga memaparkan rebranding lini bisnis menjadi Jatis AI sebagai pendorong pertumbuhan 2027, dengan produk Notulen AI, AI Pajak, Legal AI, dan HR AI yang ditargetkan ke klien pemerintah, BUMN, dan perusahaan besar lewat cross-sell dari basis 500 lebih klien messaging. Perseroan meluncurkan program AI Olimpiade yang dimulai dari UICI dan UIGM sebelum diperluas ke 20 universitas teratas di Indonesia, serta mencatat pertumbuhan laba kotor tim SMB (usaha kecil-menengah) sebesar 10,6 kali lipat lewat produk BerandaToko untuk pembayaran PPOB dan gas LPG, jaringan merchant LPG, serta PLN Local Server."
+  ],
+  "fotoAdegan": "Technicians inspecting blinking server racks in a dim Jakarta data center at night, cables routed overhead",
+  "takeaway": "Materi ini condong positif bagi JATI karena proyeksi internal perusahaan menunjukkan pendapatan, laba kotor, EBITDA, dan laba bersih 2026 sama-sama tumbuh dua digit dibanding 2025, meski perlu diingat ini angka proyeksi perusahaan sendiri yang belum tentu sama dengan hasil audit akhir tahun. Yang tersentuh di sini adalah margin kotor, yakni persentase yang tersisa setelah dikurangi biaya layanan langsung, dan EBITDA, yakni laba inti sebelum bunga, pajak, dan penyusutan dihitung, yang biasa dipakai investor menilai kesehatan operasional murni tanpa terganggu beban akuntansi seperti depresiasi. Laba bersih yang tumbuh lebih lambat dari EBITDA jadi sinyal bahwa sebagian keuntungan operasional tergerus beban non-operasional, sementara pergeseran bauran pendapatan ke SMS yang marginnya lebih tipis juga jadi alasan margin persentase tertekan meski nominalnya naik. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose itu sendiri pada 23 Desember 2026, saat investor bisa menguji langsung asumsi di balik proyeksi ini ke manajemen, serta laporan keuangan audited penuh tahun 2026 untuk melihat apakah target pertumbuhan tersebut benar terealisasi.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pelaksanaan Public Expose Tahunan JATI via Zoom Webinar"
+   }
+  ]
+ },
+ {
+  "slug": "widi-jawab-bursa-rugi-naik-20-9-piutang-macet-rp3-1-m",
+  "category": "Aksi Korporasi",
+  "title": "WIDI Jawab Bursa: [Rugi] Naik 20,9%, Piutang Macet Rp3,1 M",
+  "deck": "WIDI menjawab permintaan penjelasan BEI: rugi bersih semester I 2026 naik 20,9% menjadi Rp2,30 miliar, piutang macet tembus Rp3,12 miliar, investasi sahamnya di BEI merugi tajam.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T15:59:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7-20261218155932.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "rugi bersih",
+   "piutang macet",
+   "pengambilalihan saham"
+  ],
+  "body": [
+   "PT Widiant Jaya Krenindo Tbk (WIDI) menyampaikan tanggapan atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15834/BEI.PP2/12-2026 tertanggal 16 Desember 2026. Dalam suratnya, manajemen mengungkapkan bahwa pendapatan sewa alat berat Perseroan pada semester I 2026 tercatat Rp5,99 miliar, turun 3,46 persen dibandingkan periode sama tahun 2025 yang sebesar Rp6,20 miliar. Laba bruto hanya Rp221,2 juta, setara marjin 3,7 persen, sementara rugi bersih melebar 20,9 persen menjadi Rp2,30 miliar dari Rp1,90 miliar, sehingga saldo laba yang belum ditentukan penggunaannya kini berstatus defisit Rp357 juta meski ekuitas Perseroan masih tercatat Rp43,99 miliar.",
+   "Perseroan juga mengakui memiliki piutang usaha neto Rp8,24 miliar, dengan Rp3,12 miliar di antaranya sudah menunggak lebih dari 90 hari, termasuk tagihan ke PT Mitra Mardika Multijasa sebesar Rp1,31 miliar yang kini masuk proses hukum karena tak kunjung dibayar. Debitur lain yang menunggak di antaranya PT Harkat Digdaya Konstruksi (Rp415,5 juta), Waskita-Nindya-LRS KSO (Rp375,6 juta), PT Jaya Konstruksi Manggala Pratama (Rp364,1 juta), PT Liesco Darma Sentosa (Rp285,2 juta), PT Indotech Karya Mandiri (Rp275,5 juta), CV Herind Jaya Mulia (Rp50,6 juta), PT Spanbetondek Admara (Rp40,6 juta), dan PT Cipta Baja Rekayasa (Rp5,1 juta). Meski begitu, cadangan kerugian kredit yang disisihkan cuma Rp82,9 juta, sekitar 1 persen dari piutang bruto, dan tidak bertambah pada periode berjalan. Di sisi lain, arus kas dari operasi anjlok dari Rp4,08 miliar menjadi Rp1,51 miliar, sementara dana Rp3,96 miliar yang ditempatkan Perseroan di dua belas saham tercatat di bursa, antara lain CBRE, CDIA, COIN, CUAN, INET, NETV, PTRO, RAAM, RATU, RMKE, RMKO, dan TPIA, kini bernilai wajar hanya Rp1,64 miliar tanpa pernah dibukukan penurunannya dalam laporan keuangan interim.",
+   "Untuk tahun 2027, manajemen berencana menambah tiga alat berat baru, yaitu satu unit rough terrain crane 25 ton senilai Rp1,7 miliar, satu unit mobile crane 25 ton senilai Rp2 miliar, dan dua unit excavator SK200 senilai Rp2,5 miliar, yang seluruhnya akan dibiayai dari kas internal. Perseroan menargetkan pendapatan dan perolehan kontrak baru sebesar Rp18,48 miliar berdasarkan RKAP 2027. Perseroan turut mengonfirmasi tengah berjalan perkara hukum lain terkait piutang tak tertagih, serta rencana pengambilalihan sebanyak-banyaknya 908.340.000 saham atau 56,77 persen kepemilikan Bernard Widianto oleh PT Anugrah Duta Food Services sebagai bagian dari perubahan pengendali Perseroan."
+  ],
+  "fotoAdegan": "Heavy cranes and excavators parked in rows at an outdoor equipment rental yard, workers inspecting machinery under cloudy skies",
+  "takeaway": "Laporan ini condong negatif bagi WIDI karena hampir semua indikator yang disentuh memburuk: rugi melebar, uang kas dari operasional menyusut, dan dana yang ditaruh di saham lain tergerus hampir separuh tanpa pernah diakui kerugiannya di laporan keuangan. Yang tersentuh di sini adalah arus kas operasi, yaitu uang tunai yang benar-benar masuk dari bisnis sewa alat berat sehari-hari, dan saldo laba, yaitu akumulasi untung-rugi Perseroan sejak awal berdiri, yang sekarang berbalik jadi defisit sehingga tidak ada lagi bantalan laba ditahan untuk menyerap kerugian berikutnya. Investor juga perlu memperhatikan piutang macet di atas 90 hari yang mencapai Rp3,12 miliar namun cadangan kerugiannya cuma sekitar 1 persen, artinya kalau sebagian tagihan itu akhirnya tak tertagih, bebannya baru akan muncul belakangan di laporan berikutnya. Yang perlu dipantau selanjutnya adalah hasil proses hukum penagihan piutang ke PT Mitra Mardika Multijasa, realisasi pembelian tiga alat berat baru sesuai RKAP 2027, dan kelanjutan rencana pengambilalihan 56,77 persen saham Perseroan oleh PT Anugrah Duta Food Services.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
@@ -10863,8 +11193,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
-  "deck": "Public Expose Tahunan ASMI digelar 16 Desember 2026; ekuitas interim per September tercatat Rp268,1 miliar dengan rasio solvabilitas 151,08 persen.",
+  "title": "Public Expose ASMI 16 Desember: [Permodalan] Masih Dikaji",
+  "deck": "Laporan hasil Public Expose ASMI: 21 peserta eksternal hadir, manajemen akui masih mempertimbangkan alternatif penguatan modal tanpa keputusan konkret.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T23:56:56",
@@ -10873,17 +11203,18 @@ var ARTICLES = [
   "emiten": "ASMI",
   "tags": [
    "ASMI",
-   "asuransi",
-   "public expose",
-   "kinerja keuangan"
+   "Public Expose",
+   "Permodalan",
+   "Asuransi"
   ],
   "body": [
-   "PT Asuransi Maximus Graha Persada Tbk (ASMI) akan menggelar Public Expose Tahunan 2026 pada Rabu, 16 Desember 2026, melalui Zoom. Materi yang diunggah ke keterbukaan informasi Bursa Efek Indonesia menyertakan struktur pemegang saham per 30 November 2026: PT Asuransi Jiwa Kresna memegang 2.684.208.800 saham atau 29,96 persen, PT Indomitra Prima Sejati memegang 90.215.000 saham atau 1,01 persen, dan sisanya 6.183.956.660 saham atau 69,03 persen dipegang publik yang masing-masing di bawah 5 persen, dari total 8.958.380.460 saham beredar. Susunan pengurus yang disampaikan terdiri dari Komisaris Utama ML Denny Tewu, Komisaris Independen Hendra Sudjaka dan Muhamad Idrus, dengan Direktur Utama Jemmy Atmadja didampingi Direktur Norvin Osel dan Lianny.",
-   "Materi tersebut juga memuat kinerja keuangan interim per 30 September 2026. Total aset Perseroan tercatat Rp1,02 triliun, dengan total liabilitas Rp747,8 miliar dan ekuitas Rp268,1 miliar, serta rasio solvabilitas 151,08 persen. Pendapatan jasa asuransi turun tipis dari Rp1.163,95 miliar pada sembilan bulan pertama 2025 menjadi Rp1.161,18 miliar pada periode yang sama tahun ini, sementara beban jasa asuransi turun 19,1 persen dari Rp272,83 miliar menjadi Rp220,64 miliar. Setelah memperhitungkan beban kontrak reasuransi yang naik dari Rp872,54 miliar menjadi Rp886,57 miliar, hasil jasa asuransi neto Perseroan naik dari Rp18,59 miliar menjadi Rp53,97 miliar.",
-   "Dalam materi strategi, manajemen menyebut lima upaya: disiplin underwriting yang menekan beban jasa asuransi, bauran portofolio yang lebih selektif termasuk lini kendaraan bermotor, perluasan kanal distribusi lewat bank, multifinance, pialang, dan agen, pengelolaan klaim melalui survei risiko dan strategi anti-fraud, serta efisiensi lewat digitalisasi core system dan otomasi penerbitan polis. Perseroan juga melaporkan bahwa pengembalian izin Unit Syariah telah selesai pada Juni 2026 berdasarkan persetujuan OJK Nomor KEP-285/PD.02/2026, serta penerapan standar akuntansi baru PSAK 117 untuk kontrak asuransi. Pada aspek kepatuhan, disebutkan pelatihan anti pencucian uang bagi pegawai dan sertifikasi keamanan informasi ISO/IEC 27001:2022, selain penghargaan Investortrust Best Insurance 2026 dan gelar Infobank Top 100 CEO 2026 yang diraih Direktur Utama Jemmy Atmadja pada 3 Desember 2026."
+   "Public Expose Tahunan 2026 PT Asuransi Maximus Graha Persada Tbk (ASMI) digelar secara virtual lewat Zoom pada Rabu, 16 Desember 2026, pukul 16.00 hingga 16.36 WIB, dihadiri 21 peserta dari luar manajemen dan karyawan Perseroan, menurut laporan hasil Public Expose yang disampaikan ASMI ke Bursa Efek Indonesia pada 18 Desember 2026. Dalam sesi tanya jawab, seorang calon investor menanyakan langkah Perseroan memenuhi ketentuan modal minimum yang ditetapkan Otoritas Jasa Keuangan (OJK). Manajemen menjawab bahwa penguatan permodalan menjadi perhatian utama saat ini, dan Perseroan sedang mempertimbangkan berbagai alternatif penguatan modal selain memperbaiki kinerja dan profitabilitas secara internal. Namun belum ada keputusan konkret; manajemen hanya berjanji akan mengumumkan lewat keterbukaan informasi kalau ada perkembangan yang bersifat material, serta menargetkan pemenuhan ketentuan itu sesuai jangka waktu yang ditetapkan regulator tanpa menyebut tanggal pasti.",
+   "Seorang analis dari Infobank juga menanyakan penyebab turunnya beban jasa asuransi atau beban klaim, yang mendorong hasil jasa asuransi neto, yaitu selisih pendapatan premi dengan beban klaim setelah bagian ke reasuradur, melonjak dari Rp18,59 miliar pada sembilan bulan pertama 2025 menjadi Rp53,97 miliar pada periode yang sama tahun ini. Manajemen menjelaskan penurunan beban itu berasal dari seleksi risiko yang lebih baik, disiplin underwriting atau proses seleksi calon tertanggung yang lebih ketat, dan penetapan tarif premi yang memadai. Namun manajemen menegaskan belum tentu seluruh perbaikan itu akan berulang pada periode berikutnya, karena besaran beban klaim setiap periode juga dipengaruhi frekuensi dan nilai klaim yang terjadi, bukan semata perbaikan struktural.",
+   "Berdasarkan keterangan yang sama, posisi keuangan interim ASMI per 30 September 2026 mencatatkan ekuitas, yaitu selisih aset dan utang yang menjadi penyangga Perseroan kalau terjadi kerugian, sebesar Rp268,1 miliar dari total aset Rp1,02 triliun dan total liabilitas Rp747,8 miliar, dengan rasio solvabilitas 151,08 persen.",
+   "Dalam kesempatan yang sama, manajemen juga menjelaskan alasan pengembalian izin Unit Syariah yang rampung Juni 2026 berdasarkan persetujuan OJK, yakni untuk memfokuskan sumber daya pada bisnis asuransi konvensional, serta menegaskan kerja sama dengan reasuransi, yaitu pihak yang menanggung sebagian risiko polis supaya risiko besar tidak sepenuhnya ditanggung sendiri, akan tetap dijaga sesuai kapasitas permodalan Perseroan."
   ],
   "fotoAdegan": "Insurance surveyors inspecting a row of parked vehicles in a service yard under overcast Jakarta morning light",
-  "takeaway": "Laporan ini netral bagi ASMI: kinerja operasional membaik, tapi tekanan pada modal yang sudah disorot sebelumnya belum terlihat benar-benar reda. Pos yang tersentuh adalah hasil jasa asuransi neto, yaitu selisih pendapatan premi dengan beban klaim setelah bagian ke reasuradur, yang naik dari Rp18,59 miliar menjadi Rp53,97 miliar karena beban klaim turun 19,1 persen, sinyal perbaikan di seleksi risiko dan penanganan klaim. Namun ekuitas, yaitu selisih aset dan utang yang menjadi penyangga Perseroan kalau terjadi kerugian, masih berada di Rp268,1 miliar, level yang pada pemberitaan kami sebelumnya disebut nyaris menyentuh batas modal minimum yang diwajibkan OJK, sementara rasio solvabilitas tercatat 151,08 persen. Yang perlu dipantau adalah sesi tanya jawab pada Public Expose 16 Desember 2026 serta laporan keuangan audited tahun buku 2026 berikutnya, untuk melihat apakah perbaikan hasil usaha ini cukup memperkuat posisi modal Perseroan.",
+  "takeaway": "Laporan ini netral bagi ASMI, karena jawaban manajemen soal permodalan dalam sesi tanya jawab masih bersifat umum, mengaku sedang mempertimbangkan berbagai alternatif tanpa menyebut langkah atau target waktu konkret, sehingga belum bisa dibaca sebagai sinyal perbaikan ataupun risiko baru. Pos yang tersentuh adalah ekuitas, yaitu modal penyangga yang pada pemberitaan sebelumnya disebut mendekati batas minimum OJK, karena disinggung langsung oleh dua peserta berbeda, sementara hasil jasa asuransi neto, selisih pendapatan dan beban klaim setelah bagian reasuransi, kembali disebut sebagai bukti perbaikan operasional yang menurut manajemen sendiri belum tentu berkelanjutan. Yang perlu dipantau berikutnya adalah keterbukaan informasi lanjutan kalau Perseroan benar mengambil langkah penguatan modal yang bersifat material, serta laporan keuangan audited tahun buku 2026 untuk melihat apakah perbaikan hasil usaha ini benar menambah ekuitas Perseroan.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10892,7 +11223,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Public Expose Tahunan ASMI melalui Zoom"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T16:10:15",
+    "ringkas": "Public Expose ASMI 16 Desember dihadiri 21 peserta; manajemen akui penguatan modal masih dikaji tanpa keputusan konkret.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ASMI_E003_6e704f12-e0bd-4cb7-aedd-15809655616a-20261218161017.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-18T16:10:15"
  },
  {
   "slug": "nfcx-setor-rp370-juta-ke-idd-saham-naik-ke-6-250-lembar-25-tetap",
@@ -62845,8 +63185,8 @@ var ARTICLES = [
  {
   "slug": "srtg-jadwalkan-rupslb-virtual-pada-16-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SRTG 16 Desember: [Dividen] Tambahan Final dan Ubah Pasal AD",
-  "deck": "Pemanggilan resmi RUPSLB SRTG mengungkap agendanya: perubahan Pasal 17 Anggaran Dasar soal wewenang direksi dan tambahan dividen tunai final dari laba 2025, rapat virtual 16 Desember 2026.",
+  "title": "RUPSLB SRTG 16 Desember: Dividen Tambahan Rp147,47/Saham [Disetujui]",
+  "deck": "RUPSLB SRTG menyetujui tambahan dividen tunai final Rp2 triliun atau Rp147,47 per saham dari laba 2025, serta perubahan Pasal 17 Anggaran Dasar, dengan suara mayoritas.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "9 November 2026",
   "isoDate": "2026-11-09T16:50:36",
@@ -62856,27 +63196,33 @@ var ARTICLES = [
   "tags": [
    "SRTG",
    "RUPSLB",
-   "dividen",
+   "dividen tunai final",
    "anggaran dasar"
   ],
   "body": [
-   "PT Saratoga Investama Sedaya Tbk. (SRTG) menerbitkan pemanggilan resmi untuk Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 16 Desember 2026 pukul 15.00 WIB. Pemanggilan ini sekaligus membuka dua agenda yang sebelumnya belum diumumkan: perubahan Pasal 17 ayat (1) Anggaran Dasar perseroan soal tugas dan wewenang Direksi, serta persetujuan tambahan dividen tunai final dari laba bersih tahun buku 2025. Rapat tetap digelar secara elektronik lewat fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan koordinasi pimpinan rapat, notaris, dan pihak penunjang dilakukan dari Menara Karya Lantai 12, Jalan HR Rasuna Said, Jakarta Selatan.",
-   "Agenda kedua adalah mengubah keputusan penggunaan sebagian laba bersih 2025 yang sebelumnya sudah disetujui dalam Rapat Umum Pemegang Saham Tahunan pada 18 Mei 2026. Perseroan kini mengusulkan agar sebagian laba itu dialihkan menjadi tambahan dividen tunai final bagi pemegang saham. Dasarnya adalah Laporan Keuangan Konsolidasian Perseroan dan Entitas Anak untuk tahun berakhir 31 Desember 2025, yang diaudit oleh Kantor Akuntan Publik Siddharta Widjaja & Rekan, anggota jaringan global KPMG, melalui laporan bernomor 00060/2.1005/AU.1/05/1546-1/1/III/2026 tertanggal 11 Maret 2026. Pemanggilan ini belum menyebutkan berapa nilai tambahan dividen yang diusulkan; angka itu baru akan diputuskan dalam rapat.",
-   "Agenda pertama menyangkut perubahan Pasal 17 ayat (1) Anggaran Dasar yang mengatur tugas dan wewenang Direksi perseroan. Penjelasan resmi perseroan tidak merinci lebih jauh isi perubahan pasal tersebut selain menyebut kaitannya dengan kewenangan Direksi.",
-   "Fakta yang sudah diumumkan sebelumnya tetap berlaku: pemegang saham yang berhak hadir atau memberi suara adalah mereka yang tercatat dalam Daftar Pemegang Saham perseroan atau sebagai pemilik rekening efek di KSEI per 23 November 2026. Bagi pemegang saham yang ingin diwakilkan, surat kuasa konvensional yang sudah ditandatangani di atas meterai, atau dokumen pendukung bagi pemegang saham berbentuk badan hukum, harus diterima Biro Administrasi Efek PT Datindo Entrycom paling lambat 15 Desember 2026 pukul 16.00 WIB. Alternatifnya, pemegang saham bisa memberi kuasa elektronik lewat fasilitas e-Proxy di eASY.KSEI. Notaris Jose Dima Satria dibantu Datindo akan memeriksa dan menghitung suara untuk setiap agenda rapat."
+   "PT Saratoga Investama Sedaya Tbk. (SRTG) memastikan nilai tambahan dividen tunai final dari laba bersih tahun buku 2025: maksimal Rp2 triliun atau setara Rp147,47 per saham. Keputusan ini disetujui dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Rabu, 16 Desember 2026, dengan 99,67 persen suara pemegang saham yang hadir menyatakan setuju.",
+   "Rapat yang berlangsung secara elektronik lewat fasilitas eASY.KSEI itu dihadiri pemegang saham yang mewakili 12.337.763.993 saham, atau 90,98 persen dari seluruh saham perseroan dengan hak suara sah. Dengan keputusan ini, total penggunaan laba bersih 2025 perseroan sebesar Rp7,319 triliun terbagi tiga: Rp1,4 triliun atau Rp103,3 per saham sudah dibayarkan sebagai dividen tunai final pada 12 Juni 2026 kepada pemegang saham yang tercatat per 2 Juni 2026, Rp2 triliun tambahan yang baru disetujui ini, dan sisanya dialokasikan menjadi laba ditahan. Direksi diberi kuasa menetapkan tata cara dan jadwal pembayaran dividen tambahan tersebut, yang sampai saat ini belum diumumkan.",
+   "Agenda kedua rapat menyetujui perubahan Pasal 17 ayat (1) Anggaran Dasar perseroan soal tugas dan wewenang Direksi, dengan 97,25 persen suara setuju. Perubahan ini mewajibkan Direksi meminta persetujuan terlebih dahulu dari Dewan Komisaris sebelum melakukan transaksi pinjam-meminjam uang, mendirikan usaha baru atau ikut serta pada perusahaan lain, menjual atau melepaskan penyertaan pada anak usaha, maupun mengikat perseroan sebagai penjamin, jika nilainya melebihi 10 persen dari total ekuitas perseroan berdasarkan laporan keuangan konsolidasian audit terakhir.",
+   "Pemanggilan resmi RUPSLB ini pertama kali diumumkan pada 24 November 2026, mengungkap dua agenda yang sebelumnya belum punya angka pasti: perubahan Pasal 17 Anggaran Dasar dan rencana tambahan dividen tunai final. Ringkasan risalah yang terbit hari ini melengkapi cerita dengan hasil pemungutan suara dan nilai dividen yang sebelumnya belum diketahui publik."
   ],
   "fotoAdegan": "Empty modern corporate boardroom with rows of chairs facing a blank podium, soft afternoon light through tall windows",
-  "takeaway": "Pemanggilan ini netral bagi SRTG untuk saat ini, sebab dua agendanya belum punya angka yang bisa diukur dampaknya: nilai tambahan dividen tunai final belum disebutkan, dan perubahan pasal anggaran dasar soal wewenang Direksi sifatnya administratif. Pos yang perlu dicermati adalah arus kas, yaitu uang tunai yang keluar dari kas perusahaan, karena pembayaran dividen tunai akan mengurangi kas itu begitu nilainya diputuskan dan dicairkan. Berbeda dengan penerbitan saham baru, agenda ini tidak langsung menambah jumlah saham beredar atau mengubah laba per saham. Yang perlu dipantau berikutnya adalah keputusan RUPSLB pada 16 Desember 2026, yang akan menentukan berapa besar tambahan dividen tunai final itu, serta batas waktu 15 Desember 2026 pukul 16.00 WIB bagi pemegang saham yang ingin memberi kuasa kepada wakilnya.",
-  "sentimen": "netral",
+  "takeaway": "Hasil RUPSLB ini positif bagi pemegang saham SRTG, sebab memastikan angka yang sebelumnya masih kosong: tambahan dividen tunai final maksimal Rp2 triliun atau Rp147,47 per saham, disetujui 99,67 persen suara yang hadir, sehingga total dividen dari laba 2025 mencapai Rp3,4 triliun dari laba bersih Rp7,319 triliun. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang keluar dari kas perusahaan begitu dividen ini dicairkan, serta ekuitas yang akan berkurang sebesar nilai dividen yang dibayarkan; jumlah saham beredar dan laba per saham tidak berubah karena ini bukan penerbitan saham baru. Perubahan Pasal 17 Anggaran Dasar soal kewenangan Direksi, yang kini mewajibkan persetujuan Dewan Komisaris untuk transaksi pinjaman, pendirian usaha baru, pelepasan penyertaan anak usaha, atau penjaminan di atas 10 persen ekuitas, bersifat administratif dan tidak mengubah performa keuangan. Yang perlu dipantau berikutnya adalah jadwal pembayaran dividen tambahan ini, yang menurut keputusan rapat masih akan ditetapkan oleh Direksi, termasuk tanggal pencatatan pemegang saham dan tanggal pencairannya.",
+  "sentimen": "positif",
   "pembaruan": [
    {
     "tanggal": "2026-11-24T16:00:33",
     "ringkas": "RUPSLB SRTG ungkap agenda: ubah Pasal 17 AD dan tambahan dividen final dari laba 2025, rapat 16 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261124_SRTG_E002_b86c6864-08ed-4e3e-85e2-538f0b9512c8-20261124160035.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-18T15:40:24",
+    "ringkas": "RUPSLB SRTG menyetujui tambahan dividen tunai final Rp2 triliun (Rp147,47/saham) dan perubahan Pasal 17 Anggaran Dasar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SRTG_E013_4045fbf7-4469-468d-b269-5df507c13764-20261218154026.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-24T16:00:33",
+  "diperbarui": "2026-12-18T15:40:24",
   "jadwal": [
    {
     "tanggal": "2026-12-15",

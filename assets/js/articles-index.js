@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-material-rgas-rp106-miliar-po-setara-ekuitas-2025",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp106 Miliar: [PO] Setara Ekuitas 2025",
+  "deck": "RGAS menerima dua purchase order dari KSO PP-ALS-WIKA senilai Rp106,03 miliar untuk proyek jaringan gas rumah tangga, setara 102% ekuitas 2025.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "purchase order",
+   "jaringan gas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_RGAS_E025B_6c525537-4813-4e6c-baef-447334e78563-20261218215107.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coco-alihkan-dana-rights-issue-rp1-158-triliun-ke-akuisisi-metaside",
+  "category": "Aksi Korporasi",
+  "title": "COCO Alihkan Dana Rights Issue Rp1,158 Triliun ke [Akuisisi] Metaside",
+  "deck": "COCO mengubah skema penggunaan dana rights issue Rp1,158 triliun: dari akuisisi langsung 51% Sari Murni Abadi menjadi penyertaan saham preferen di Metaside, induk usahanya.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COCO",
+   "rights issue",
+   "akuisisi",
+   "Metaside"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_COCO_E019_e6436937-d22e-4eb5-becb-3048d75e604e-20261218212915.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-pgeo-digelar-27-januari-2027-dps-30-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PGEO Digelar 27 Januari 2027, [DPS] 30 Desember 2026",
+  "deck": "PGEO menjadwalkan RUPSLB pada 27 Januari 2027. Pemegang saham yang tercatat di DPS per 30 Desember 2026 berhak hadir dan memberi suara.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PGEO",
+   "RUPSLB",
+   "Pertamina Geothermal Energy",
+   "jadwal RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_PGEO_E001_1394a864-fa5f-44a6-8a13-367f41c275e2-20261218204850.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "realisasi-dana-ipo-bach-rp259-87-miliar-utang-lunas",
+  "category": "Aksi Korporasi",
+  "title": "Realisasi Dana IPO BACH Rp259,87 Miliar: [Utang Lunas]",
+  "deck": "BACH melaporkan seluruh dana IPO Rp259,87 miliar sudah terpakai: Rp91,02 miliar melunasi utang Bank Permata, sisanya jadi modal kerja.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BACH",
+   "IPO",
+   "penggunaan dana IPO",
+   "Bach Multi Global"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BACH_E022_b13acf1e-6e27-425c-92a0-368c915a23c1-20261218202444.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "vktr-q3-2026-liabilitas-naik-25-6-laba-pemilik-nyaris-flat",
   "category": "Aksi Korporasi",
   "title": "VKTR Q3 2026: [Liabilitas] Naik 25,6%, Laba Pemilik Nyaris Flat",
@@ -438,6 +502,86 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484378-bri-beri-nilai-tambah-bagi-pemegang-saham-siap-bagikan-dividen-interim-rp140"
+ },
+ {
+  "slug": "waran-zp-disesuaikan-imbas-dividen-bmri-rp129-efektif-4-jan",
+  "category": "Aksi Korporasi",
+  "title": "Waran ZP [Disesuaikan] Imbas Dividen BMRI Rp129, Efektif 4 Jan",
+  "deck": "Harga pelaksanaan dan rasio konversi warrant BMRIZPCH7A dan BMRIZPCQ7A disesuaikan menyusul dividen interim BMRI Rp129 per saham, efektif 4 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZP",
+   "BMRI",
+   "warrant terstruktur",
+   "dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ZP_E019_33277e41-addc-4635-bbf5-e3f84b8a6389-20261218160934.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ecii-dematerialisasi-saham-warkat-wajib-rampung-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ECII: [Dematerialisasi] Saham Warkat Wajib Rampung 6 Mei 2030",
+  "deck": "Perseroan mewajibkan pemegang saham bentuk warkat mengembalikan Surat Kolektif Saham untuk dikonversi jadi saham elektronik, sesuai POJK 9/2025, paling lambat 6 Mei 2030.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ECII",
+   "dematerialisasi saham",
+   "POJK 9/2025",
+   "pemegang saham warkat"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ECII_E019_f0166733-ce81-4162-a68b-bdaa9d484952-20261218160927.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doid-lunasi-obligasi-28-desember-dana-2027-diproyeksi-kurang",
+  "category": "Aksi Korporasi",
+  "title": "DOID Lunasi Obligasi 28 Desember, [Dana 2027] Diproyeksi Kurang",
+  "deck": "BUMA (DOID) pastikan lunasi Obligasi I BUMA 2023 Seri B pada 28 Desember 2026, tapi akui arus kas 2027 diproyeksi belum cukup menutup seluruh utang pokok jatuh tempo.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA",
+   "obligasi",
+   "going concern"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E023A_785207a6-286f-4c4f-9e16-337dab28887f-20261218160535.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-jati-revenue-2026f-rp1-1-triliun-naik-79",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose JATI: [Revenue] 2026F Rp1,1 Triliun, Naik 79%",
+  "deck": "Materi public expose JATI yang disampaikan ke BEI memproyeksikan pendapatan 2026 Rp1,1 triliun, naik 79% dari 2025, didorong lonjakan trafik SMS dan WhatsApp.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JATI",
+   "public expose",
+   "Jatis AI",
+   "proyeksi keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_JATI_E003_b69b2c5f-87b6-4d9c-a5d3-6dc81a3de764-20261218160052.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "widi-jawab-bursa-rugi-naik-20-9-piutang-macet-rp3-1-m",
+  "category": "Aksi Korporasi",
+  "title": "WIDI Jawab Bursa: [Rugi] Naik 20,9%, Piutang Macet Rp3,1 M",
+  "deck": "WIDI menjawab permintaan penjelasan BEI: rugi bersih semester I 2026 naik 20,9% menjadi Rp2,30 miliar, piutang macet tembus Rp3,12 miliar, investasi sahamnya di BEI merugi tajam.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "rugi bersih",
+   "piutang macet",
+   "pengambilalihan saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7-20261218155932.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
@@ -5569,15 +5713,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ASMI: [Ekuitas] Rp268,1 M, Solvabilitas 151%",
-  "deck": "Public Expose Tahunan ASMI digelar 16 Desember 2026; ekuitas interim per September tercatat Rp268,1 miliar dengan rasio solvabilitas 151,08 persen.",
+  "title": "Public Expose ASMI 16 Desember: [Permodalan] Masih Dikaji",
+  "deck": "Laporan hasil Public Expose ASMI: 21 peserta eksternal hadir, manajemen akui masih mempertimbangkan alternatif penguatan modal tanpa keputusan konkret.",
   "date": "11 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ASMI",
-   "asuransi",
-   "public expose",
-   "kinerja keuangan"
+   "Public Expose",
+   "Permodalan",
+   "Asuransi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASMI_E003_0d034780-30f9-4f8c-9b8e-953e015acb99-20261211235658.pdf",
   "sourceLabel": "IDX"
@@ -6374,151 +6518,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483135-pnm-lansiapreneur-raih-anugerah-csr-2026-dorong-lansia-tetap-produktif"
- },
- {
-  "slug": "buyback-scpi-rp100-000-saham-fpks-dibuka-14-desember",
-  "category": "Aksi Korporasi",
-  "title": "Buyback SCPI Rp100.000: [Premium] 3x Harga Pasar, FPKS 14 Desember",
-  "deck": "Dokumen resmi SCPI mengungkap harga buyback Rp100.000 per saham tiga kali lipat rata-rata harga pasar 90 hari terakhir, sementara pengajuan FPKS tetap dibuka 14 Desember 2026 - 12 Januari 2027.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SCPI",
-   "buyback",
-   "go private",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SCPI_E019_6e45032a-5572-4503-9f86-5702a027ce58-20261211130221.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-raih-penghargaan-jawa-pos-innovation-award",
-  "category": "Perbankan",
-  "title": "bank bjb Raih [Penghargaan] Jawa Pos Innovation Award",
-  "deck": "bank bjb meraih penghargaan Inovasi Pembiayaan Cerdas Sektor Publik di ajang 77th Jawa Pos Innovation Award atas pengembangan layanan pembiayaan untuk pemerintah daerah.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/bank-bjb-raih-penghargaan-jawa-pos-innovation-award.jpg",
-  "imageV": "mxiqtnkl",
-  "tags": [
-   "bank bjb",
-   "Jawa Pos",
-   "perbankan",
-   "pembiayaan sektor publik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483132-bank-bjb-raih-77th-jawa-pos-innovation-award-melalui-inovasi-pembiayaan-cerdas-sektor-publik"
- },
- {
-  "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
-  "category": "Aksi Korporasi",
-  "title": "CBRE Public Expose: Ekuitas Negatif, PMHMETD [Tertunda] ke 2027",
-  "deck": "Ekuitas CBRE berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, sementara rencana rights issue PMHMETD I gagal efektif dua kali dan menunggu RUPSLB ketiga 16 Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBRE",
-   "Public Expose",
-   "PMHMETD I",
-   "Ekuitas Negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBRE_E003_a6146174-ba34-4cbe-8619-423de2523990-20261211124846.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
-  "category": "Aksi Korporasi",
-  "title": "NIRO: KRI Afirmasi Rating [BBB+], MTN Rp750 M Jatuh Tempo 21 Des",
-  "deck": "KRI mengafirmasi peringkat NIRO di level BBB+ dengan outlook stabil, sembari menyoroti rasio utang yang naik dan MTN Rp750 miliar yang jatuh tempo 21 Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NIRO",
-   "Pemeringkatan Efek",
-   "MTN",
-   "Refinancing"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NIRO_E019_86a020e2-bcf5-45f9-be14-020b29e76467-20261211113108.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mrat-jawab-bei-soal-volatilitas-saham-nihil-info-material",
-  "category": "Aksi Korporasi",
-  "title": "MRAT Jawab BEI soal Volatilitas Saham: [Nihil] Info Material",
-  "deck": "BEI minta MRAT jelaskan volatilitas transaksi sahamnya; perseroan menjawab tak ada info material tersembunyi maupun rencana aksi korporasi.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MRAT",
-   "Mustika Ratu",
-   "BEI",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MRAT_E023A_368ae708-30b6-46d8-afdd-2499cf741a53-20261211103304.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "cpin-dematerialisasi-saham-lapor-sks-ke-bae-hingga-2030",
-  "category": "Aksi Korporasi",
-  "title": "CPIN [Dematerialisasi] Saham: Lapor SKS ke BAE hingga 2030",
-  "deck": "Pemegang saham CPIN yang masih memegang sertifikat fisik (SKS) harus mengonversinya lewat BAE sebelum 6 Mei 2030, atau sahamnya berisiko masuk kategori aset tak diklaim.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CPIN",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CPIN_E019_487e0b89-8c55-4932-bcf7-f3fbee745423-20261211100221.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-saham-ekad-tak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Saham EKAD: [Tak Ada] Info Material Baru",
-  "deck": "Ekadharma International (EKAD) menjawab surat Bursa 9 Desember 2026 soal volatilitas transaksi sahamnya: tidak ada informasi material atau rencana aksi korporasi yang disembunyikan.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EKAD",
-   "Ekadharma International",
-   "Bursa Efek Indonesia",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_EKAD_E023A_399f73d2-a678-48a9-be20-c9284fa26465-20261211100120.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "humi-beli-kapal-tanker-rp131-4-miliar-ekspansi-armada-matrans",
-  "category": "Aksi Korporasi",
-  "title": "HUMI Beli Kapal Tanker Rp131,4 Miliar: [Ekspansi] Armada MATRANS",
-  "deck": "HUMI lewat anak usaha MATRANS membeli satu kapal Oil/Chemical Tanker senilai Rp131,39 miliar dari PT Samudera Shipping Indonesia, dibiayai pinjaman bank dan kas internal.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HUMI",
-   "Humpuss Maritim",
-   "Pembelian Kapal",
-   "MATRANS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_933abf96-d2ab-43ac-93a0-9ed3b17aa5d2-20261211064449.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bi-siapkan-dua-fokus-kebijakan-pembayaran-2027",
-  "category": "Moneter",
-  "title": "BI Siapkan Dua Fokus Kebijakan Pembayaran [2027]",
-  "deck": "BI menetapkan akselerasi ekosistem digital dan penguatan manajemen risiko sebagai fokus kebijakan sistem pembayaran 2027, di tengah lonjakan transaksi digital.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/bi-siapkan-dua-fokus-kebijakan-pembayaran-2027.jpg",
-  "imageV": "mxi7aybo",
-  "tags": [
-   "Bank Indonesia",
-   "sistem pembayaran",
-   "digital",
-   "keamanan siber"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483084-bank-indonesia-siapkan-dua-fokus-kebijakan-sistem-pembayaran-2027"
  }
 ];

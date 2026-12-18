@@ -4,6 +4,38 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "2aQR25Zlq0Q",
+  "title": "Iran Diduga Impor 65 Ton Emas untuk Akali Sanksi AS",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Iran disebut mengimpor sekitar 65 ton emas senilai US$5,8 miliar atau setara Rp106,8 triliun secara diam-diam sepanjang Januari hingga Agustus 2025, diduga untuk mengakali sanksi Amerika Serikat.",
+  "takeaway": "Arus emas dalam jumlah besar ini penting disimak karena berkaitan dengan dampak sanksi internasional terhadap perdagangan komoditas global."
+ },
+ {
+  "id": "xbGLBTHnKFk",
+  "title": "Pemerintah Bentuk Komite Kewirausahaan Nasional Kawal UMKM",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah resmi membentuk Komite Pengembangan Kewirausahaan Nasional lewat Perpres Nomor 38 Tahun 2026 untuk memperkuat ekosistem UMKM di Indonesia.",
+  "takeaway": "Pembentukan komite ini relevan bagi pelaku UMKM karena menandai arah kebijakan baru pemerintah dalam mendukung kewirausahaan nasional."
+ },
+ {
+  "id": "ckeDKoOSC-8",
+  "title": "Omzet Peternak Ayam Lokal Naik Berkat Program MBG",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Program Makan Bergizi Gratis mendorong kenaikan omzet peternak ayam di Kabupaten Pandeglang lewat peningkatan serapan telur dan daging ayam.",
+  "takeaway": "Dampak program MBG terhadap omzet peternak lokal menunjukkan efek ekonomi program sosial pemerintah terhadap pelaku usaha kecil."
+ },
+ {
+  "id": "7lEq56l02to",
+  "title": "Kapal Survei Geomarin V Mulai Dibangun di PT PAL Indonesia",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Pembangunan kapal survei geologi dan kelautan Geomarin V memasuki tahap peletakan lunas di galangan PT PAL Indonesia, Surabaya, untuk memperkuat eksplorasi kekayaan laut nasional.",
+  "takeaway": "Proyek ini relevan secara ekonomi karena melibatkan investasi industri perkapalan BUMN dan mendukung eksplorasi sumber daya kelautan Indonesia."
+ },
+ {
   "id": "M-VaR92yso4",
   "title": "Bandara Soetta Bersiap Hadapi Lonjakan Penumpang Jelang Nataru",
   "category": "Bisnis",
@@ -450,37 +482,5 @@ var VIDEOS = [
   "program": "IBF tvOne",
   "summary": "ASITA mengimbau masyarakat tidak memilih jasa travel hanya berdasarkan harga murah menjelang libur Nataru 2026, di tengah stimulus transportasi senilai Rp883,37 miliar dari pemerintah.",
   "takeaway": "Imbauan ini relevan bagi konsumen dan pelaku industri pariwisata yang menghadapi lonjakan permintaan jasa perjalanan saat Nataru."
- },
- {
-  "id": "6X4jtNdt8YM",
-  "title": "Respons BAKOM RI Soal Stimulus Ekonomi Jelang Libur Nataru",
-  "category": "Makroekonomi",
-  "program": "IBF tvOne",
-  "summary": "BAKOM RI memberikan tanggapan terkait kebijakan stimulus ekonomi pemerintah berupa anggaran Rp883,37 miliar untuk tarif dan angkutan gratis menjelang libur Nataru 2026/2027.",
-  "takeaway": "Tanggapan otoritas atas kebijakan ini penting untuk menilai efektivitas belanja negara dalam mendorong konsumsi masyarakat."
- },
- {
-  "id": "Td_zd7xqs0Q",
-  "title": "INDEF: Dibutuhkan Stimulus untuk Dunia Usaha",
-  "category": "Makroekonomi",
-  "program": "IBF",
-  "summary": "INDEF menilai dunia usaha masih memerlukan stimulus tambahan di tengah alokasi anggaran Rp883,37 miliar untuk subsidi tarif dan angkutan gratis Nataru 2026/2027 yang diproyeksikan dipakai 127,78 juta pemudik.",
-  "takeaway": "Masukan INDEF ini penting bagi pembaca yang ingin memahami arah kebijakan stimulus ekonomi pemerintah menjelang akhir tahun."
- },
- {
-  "id": "606CNHPCSZE",
-  "title": "Kadin: Perputaran Uang Nataru Capai Rp126 Triliun",
-  "category": "Makroekonomi",
-  "program": "IBF",
-  "summary": "Kadin memperkirakan perputaran uang selama periode Natal dan Tahun Baru mencapai Rp126 triliun, sejalan dengan proyeksi 127,78 juta orang yang akan melakukan perjalanan pada libur Nataru 2026/2027.",
-  "takeaway": "Angka perputaran uang ini jadi indikator penting bagi pembaca untuk melihat dampak musim liburan terhadap konsumsi domestik."
- },
- {
-  "id": "JGtVjHTghrw",
-  "title": "Peresmian Pabrik Baterai Listrik dan Smelter HPAL",
-  "category": "Industri",
-  "program": "Indonesia Terkini",
-  "summary": "Presiden Prabowo Subianto meresmikan pabrik baterai kendaraan listrik di Karawang, sementara Bahlil Lahadalia menyebut proyek smelter HPAL ini memperkuat ekosistem industri baterai nasional.",
-  "takeaway": "Proyek ini relevan bagi pembaca ekonomi karena menandai perluasan investasi hilirisasi nikel dan rantai pasok kendaraan listrik di Indonesia."
  }
 ];

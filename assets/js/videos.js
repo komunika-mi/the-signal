@@ -2,6 +2,42 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "2aQR25Zlq0Q",
+  "title": "Iran Diduga Impor 65 Ton Emas untuk Akali Sanksi AS",
+  "category": "Global",
+  "program": "OneNews Update",
+  "summary": "Iran disebut mengimpor sekitar 65 ton emas senilai US$5,8 miliar atau setara Rp106,8 triliun secara diam-diam sepanjang Januari hingga Agustus 2025, diduga untuk mengakali sanksi Amerika Serikat.",
+  "takeaway": "Arus emas dalam jumlah besar ini penting disimak karena berkaitan dengan dampak sanksi internasional terhadap perdagangan komoditas global.",
+  "terbit": "2026-12-18T09:27:16+00:00"
+ },
+ {
+  "id": "xbGLBTHnKFk",
+  "title": "Pemerintah Bentuk Komite Kewirausahaan Nasional Kawal UMKM",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Pemerintah resmi membentuk Komite Pengembangan Kewirausahaan Nasional lewat Perpres Nomor 38 Tahun 2026 untuk memperkuat ekosistem UMKM di Indonesia.",
+  "takeaway": "Pembentukan komite ini relevan bagi pelaku UMKM karena menandai arah kebijakan baru pemerintah dalam mendukung kewirausahaan nasional.",
+  "terbit": "2026-12-18T08:58:15+00:00"
+ },
+ {
+  "id": "ckeDKoOSC-8",
+  "title": "Omzet Peternak Ayam Lokal Naik Berkat Program MBG",
+  "category": "UMKM",
+  "program": "Kabar Merah Putih",
+  "summary": "Program Makan Bergizi Gratis mendorong kenaikan omzet peternak ayam di Kabupaten Pandeglang lewat peningkatan serapan telur dan daging ayam.",
+  "takeaway": "Dampak program MBG terhadap omzet peternak lokal menunjukkan efek ekonomi program sosial pemerintah terhadap pelaku usaha kecil.",
+  "terbit": "2026-12-18T08:57:32+00:00"
+ },
+ {
+  "id": "7lEq56l02to",
+  "title": "Kapal Survei Geomarin V Mulai Dibangun di PT PAL Indonesia",
+  "category": "BUMN",
+  "program": "Kabar Merah Putih",
+  "summary": "Pembangunan kapal survei geologi dan kelautan Geomarin V memasuki tahap peletakan lunas di galangan PT PAL Indonesia, Surabaya, untuk memperkuat eksplorasi kekayaan laut nasional.",
+  "takeaway": "Proyek ini relevan secara ekonomi karena melibatkan investasi industri perkapalan BUMN dan mendukung eksplorasi sumber daya kelautan Indonesia.",
+  "terbit": "2026-12-18T08:41:34+00:00"
+ },
+ {
   "id": "M-VaR92yso4",
   "title": "Bandara Soetta Bersiap Hadapi Lonjakan Penumpang Jelang Nataru",
   "category": "Bisnis",

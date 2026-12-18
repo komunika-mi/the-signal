@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppi-selidiki-perpanjangan-kedua-bea-pengaman-karpet-impor",
+  "category": "Industri",
+  "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
+  "deck": "KPPI membuka penyelidikan untuk menentukan apakah bea masuk tambahan atas impor karpet dan tekstil penutup lantai diperpanjang kedua kalinya, menyusul permohonan produsen tekstil dalam negeri.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/industri-tekstil.jpg",
+  "tags": [
+   "KPPI",
+   "tindakan pengamanan",
+   "impor karpet",
+   "bea masuk"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kppi-selidiki-perpanjangan-kedua-tindakan-pengamanan-karpet",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bri-siap-bagikan-dividen-interim-rp140-per-saham",
+  "category": "Pasar Modal",
+  "title": "BRI Siap Bagikan Dividen Interim [Rp140] per Saham",
+  "deck": "BRI membagikan dividen interim tahun buku 2026 sebesar Rp140 per saham, berdasarkan laporan keuangan per 30 September 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/bri-siap-bagikan-dividen-interim-rp140-per-saham.jpg",
+  "imageV": "mxsstgdh",
+  "tags": [
+   "bri",
+   "bbri",
+   "dividen interim",
+   "pemegang saham"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484378-bri-beri-nilai-tambah-bagi-pemegang-saham-siap-bagikan-dividen-interim-rp140"
+ },
+ {
   "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
   "category": "Aksi Korporasi",
   "title": "BEI Sanksi 43 Emiten Telat Lapor Keuangan Q3 [Denda Rp50 Juta]",
@@ -6493,37 +6526,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7301/menko-airlangga-dorong-kolaborasi-dunia-usaha-untuk-perkuat-sumber-pertumbuhan-ekonomi-baru",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "waran-towrhdcz6a-hd-disesuaikan-efektif-17-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "Waran TOWRHDCZ6A HD Disesuaikan: [Efektif] 17 Desember 2026",
-  "deck": "Harga dan rasio pelaksanaan waran terstruktur TOWRHDCZ6A disesuaikan menyusul dividen tunai saham acuan TOWR, hasil final diumumkan setelah pasar tutup 16 Desember 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HD",
-   "TOWR",
-   "waran terstruktur",
-   "structured warrant"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_HD_E019_d84bf076-c5a3-4b68-ad93-506e3b7bb9f7-20261210163507.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "baby-jawab-permintaan-bursa-mayoritas-tak-ubah-kepemilikan",
-  "category": "Aksi Korporasi",
-  "title": "BABY Jawab Permintaan Bursa: [Mayoritas] Tak Ubah Kepemilikan",
-  "deck": "BABY menjawab permintaan penjelasan BEI, memastikan tak ada fakta material baru dan pemegang saham mayoritas Blooming Years Pte Ltd tetap berkomitmen tanpa rencana mengubah kepemilikan.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BABY",
-   "Multitrend Indo",
-   "Bursa Efek Indonesia",
-   "Keterbukaan Informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BABY_E023A_af4d7c3b-7090-479e-ab9f-a25e0eb0f65f-20261210163334.pdf",
-  "sourceLabel": "IDX"
  }
 ];

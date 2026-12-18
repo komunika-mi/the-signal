@@ -436,7 +436,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah selisih antara target pemerintah dan proyeksi lembaga internasional: pemerintah membidik pertumbuhan 6 persen pada 2027, sementara proyeksi luar hanya 5,3 sampai 5,4 persen, atau sekitar 0,6 hingga 0,7 poin persentase lebih rendah. Untuk menutup celah itu, pemerintah mengandalkan stimulus jangka pendek Rp31,7 triliun, seperti keringanan pajak penghasilan bagi pekerja bergaji sampai Rp10 juta per bulan dan KPR bersubsidi berbunga tetap 6 persen, sembari menunggu hasil reformasi struktural yang biasanya baru terasa dalam hitungan tahun. Pihak yang paling langsung terkena adalah pekerja bergaji menengah ke bawah, pembeli rumah, pekerja mandiri, dan eksportir sumber daya alam non-migas yang kini wajib menahan devisa hasil ekspornya setahun penuh. Arahnya menunjukkan pemerintah memilih menambal pertumbuhan lewat suntikan fiskal jangka pendek ketimbang hanya mengandalkan reformasi struktural, dan yang akan menentukan apakah strategi ini cukup adalah angka pertumbuhan kuartal keempat 2026 serta realisasi stimulus pada triwulan awal 2027 yang akan dirilis BPS.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",

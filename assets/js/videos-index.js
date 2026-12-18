@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "UU87oMmLCQw",
+  "title": "Selat Hormuz Memanas, Delapan Kapal Tanker Diserang",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Delapan kapal tanker minyak di kawasan Timur Tengah menjadi sasaran serangan dalam kurun waktu 24 jam, seiring eskalasi ketegangan di jalur pelayaran Selat Hormuz.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena Selat Hormuz merupakan jalur distribusi minyak dunia yang vital, sehingga gangguan di kawasan itu berisiko memengaruhi pasokan dan harga energi global."
+ },
+ {
   "id": "JsO8Glb6YsU",
   "title": "Posko Nasional ESDM Periode Nataru 2026-2027 Dibuka",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "AKIP",
   "summary": "Indonesia mencatatkan nilai investasi yang terkumpul mencapai US$285 miliar, mencerminkan tingkat kepercayaan investor terhadap perekonomian nasional.",
   "takeaway": "Angka investasi sebesar ini penting bagi pembaca ekonomi karena menjadi indikator daya tarik Indonesia di mata investor global."
- },
- {
-  "id": "Su-sODYr4uU",
-  "title": "Investortrust Gelar Forum Outlook Investasi 2027",
-  "category": "Pasar Modal",
-  "program": "Kabar Pagi",
-  "summary": "Investortrust menggelar forum Investment Outlook 2027 di Jakarta pada 10 Desember 2026, membahas strategi investasi saham, reksa dana, dan kripto di tengah tekanan pasar.",
-  "takeaway": "Forum ini relevan bagi pembaca yang ingin memahami proyeksi dan strategi investasi di pasar modal menjelang tahun 2027."
  }
 ];

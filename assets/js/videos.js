@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "UU87oMmLCQw",
+  "title": "Selat Hormuz Memanas, Delapan Kapal Tanker Diserang",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Delapan kapal tanker minyak di kawasan Timur Tengah menjadi sasaran serangan dalam kurun waktu 24 jam, seiring eskalasi ketegangan di jalur pelayaran Selat Hormuz.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena Selat Hormuz merupakan jalur distribusi minyak dunia yang vital, sehingga gangguan di kawasan itu berisiko memengaruhi pasokan dan harga energi global.",
+  "terbit": "2026-12-18T15:06:50+00:00"
+ },
+ {
   "id": "JsO8Glb6YsU",
   "title": "Posko Nasional ESDM Periode Nataru 2026-2027 Dibuka",
   "category": "Energi",

@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "IfEVcAcoewc",
+  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,9 Triliun dari G20",
+  "category": "Bisnis",
+  "program": "OneNews Update",
+  "summary": "Lawatan Presiden Prabowo Subianto ke KTT G20 di Miami, Amerika Serikat, menghasilkan sejumlah kesepakatan bisnis senilai Rp62,9 triliun yang disebut memperkuat hubungan ekonomi Indonesia dengan mitra dagang.",
+  "takeaway": "Nilai kesepakatan ini penting diikuti karena menunjukkan arah kerja sama dagang dan investasi Indonesia dengan negara mitra G20.",
+  "terbit": "2026-12-18T13:20:01+00:00"
+ },
+ {
+  "id": "Nt2_CpXp034",
+  "title": "Wamenko Perekonomian Dradjad Hari Wibowo Bahas Pertumbuhan Ekonomi",
+  "category": "Makroekonomi",
+  "program": "One on One",
+  "summary": "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo memaparkan pertumbuhan ekonomi Januari hingga September 2026 yang mencapai 5,45 persen, didorong industri manufaktur dan realisasi investasi.",
+  "takeaway": "Data pertumbuhan ekonomi dan faktor pendorongnya relevan bagi pembaca yang ingin memahami arah kebijakan ekonomi pemerintah menjelang akhir tahun.",
+  "terbit": "2026-12-18T13:02:58+00:00"
+ },
+ {
+  "id": "Clb-KDv0foM",
+  "title": "Mensesneg Tegaskan Pemerintah Perkuat Swasembada Pangan",
+  "category": "Industri",
+  "program": "AKIM tvOne",
+  "summary": "Menteri Sekretaris Negara Prasetyo Hadi menegaskan pemerintah berkomitmen mempertahankan dan memperkuat capaian swasembada pangan nasional di tengah dinamika geopolitik global.",
+  "takeaway": "Komitmen menjaga swasembada pangan penting diikuti karena berdampak langsung pada ketahanan pangan dan stabilitas harga komoditas dalam negeri.",
+  "terbit": "2026-12-18T13:00:19+00:00"
+ },
+ {
   "id": "t6mcIQEfB5k",
   "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,95 Triliun",
   "category": "Global",

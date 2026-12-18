@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IfEVcAcoewc",
+  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,9 Triliun dari G20",
+  "category": "Bisnis",
+  "program": "OneNews Update",
+  "summary": "Lawatan Presiden Prabowo Subianto ke KTT G20 di Miami, Amerika Serikat, menghasilkan sejumlah kesepakatan bisnis senilai Rp62,9 triliun yang disebut memperkuat hubungan ekonomi Indonesia dengan mitra dagang.",
+  "takeaway": "Nilai kesepakatan ini penting diikuti karena menunjukkan arah kerja sama dagang dan investasi Indonesia dengan negara mitra G20."
+ },
+ {
+  "id": "Nt2_CpXp034",
+  "title": "Wamenko Perekonomian Dradjad Hari Wibowo Bahas Pertumbuhan Ekonomi",
+  "category": "Makroekonomi",
+  "program": "One on One",
+  "summary": "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo memaparkan pertumbuhan ekonomi Januari hingga September 2026 yang mencapai 5,45 persen, didorong industri manufaktur dan realisasi investasi.",
+  "takeaway": "Data pertumbuhan ekonomi dan faktor pendorongnya relevan bagi pembaca yang ingin memahami arah kebijakan ekonomi pemerintah menjelang akhir tahun."
+ },
+ {
+  "id": "Clb-KDv0foM",
+  "title": "Mensesneg Tegaskan Pemerintah Perkuat Swasembada Pangan",
+  "category": "Industri",
+  "program": "AKIM tvOne",
+  "summary": "Menteri Sekretaris Negara Prasetyo Hadi menegaskan pemerintah berkomitmen mempertahankan dan memperkuat capaian swasembada pangan nasional di tengah dinamika geopolitik global.",
+  "takeaway": "Komitmen menjaga swasembada pangan penting diikuti karena berdampak langsung pada ketahanan pangan dan stabilitas harga komoditas dalam negeri."
+ },
+ {
   "id": "t6mcIQEfB5k",
   "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,95 Triliun",
   "category": "Global",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Presiden Prabowo Subianto menyatakan Indonesia mengumpulkan komitmen investasi senilai US$285 miliar, setara sekitar Rp5.240 triliun, hanya dalam tiga pekan terakhir.",
   "takeaway": "Angka komitmen investasi sebesar ini menjadi indikator penting kepercayaan investor terhadap arah kebijakan ekonomi pemerintah saat ini."
- },
- {
-  "id": "PA2Hf65Dm0w",
-  "title": "Program Swasembada Pangan, Ratusan Petani Terima Pompa Air BBG",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Ratusan kelompok tani di Kabupaten Kuningan, Jawa Barat menerima pompa air berbahan bakar gas sebagai bagian konversi BBM ke BBG dalam program swasembada pangan.",
-  "takeaway": "Konversi bahan bakar pada alat pertanian ini berpotensi menekan biaya produksi petani dan mendukung target swasembada pangan nasional."
- },
- {
-  "id": "UWTgDamsnsE",
-  "title": "BPH Migas Komitmen Jaga Ketahanan Energi Nasional",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "BPH Migas memperkuat sinergi dengan para pemangku kepentingan di sektor hilir minyak dan gas bumi untuk menjaga pasokan serta distribusi energi nasional.",
-  "takeaway": "Kelancaran pasokan dan distribusi BBM serta gas menyangkut langsung stabilitas harga energi yang dirasakan dunia usaha dan masyarakat."
- },
- {
-  "id": "HfN62Lu2DCE",
-  "title": "Penghargaan Perempuan Berdaya 2026 Dorong Kemandirian Ekonomi",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Yayasan Indonesia Setara mendampingi lebih dari 1.000 perempuan melalui program inkubasi Perempuan Berdaya sepanjang 2026 untuk memperkuat kemandirian ekonomi mereka.",
-  "takeaway": "Program pemberdayaan ekonomi perempuan seperti ini relevan sebagai indikator perluasan partisipasi perempuan dalam kegiatan usaha skala kecil."
  }
 ];

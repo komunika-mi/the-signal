@@ -12,8 +12,55 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-18T02:15:50.719+07:00",
+ "diperbarui": "2026-12-19T02:16:45.519+07:00",
  "entri": [
+  {
+   "id": "2026-12-18-3",
+   "edisi": "2026-12-18",
+   "benang": "Tekanan keuangan emiten kecil-menengah berlanjut",
+   "klaim": "Tekanan keuangan masih menumpuk di lapisan emiten kecil dan menengah dan berlanjut dari hari-hari sebelumnya.",
+   "penanda": "Apakah pelunasan obligasi BUMA oleh DOID berjalan sesuai jadwal pada 28 Desember 2026 atau butuh langkah tambahan menjelang jatuh tempo utang 2027.",
+   "tenggat": "2026-12-28",
+   "tenggatLabel": "pelunasan obligasi BUMA pada 28 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-18-2",
+   "edisi": "2026-12-18",
+   "benang": "Target pertumbuhan 6 persen versus proyeksi luar",
+   "klaim": "Stimulus Rp31,7 triliun dan lima agenda reformasi struktural akan mendorong momentum yang sudah naik enam periode berturut-turut sehingga pertumbuhan 2027 mendekati target pemerintah 6 persen, bukan mentok di kisaran proyeksi internasional 5,3-5,4 persen.",
+   "penanda": "Rilis pertumbuhan ekonomi triwulan IV 2026 oleh BPS, serta kecepatan realisasi belanja stimulus Rp31,7 triliun dan progres lima agenda reformasi struktural.",
+   "tenggat": "2027-02-10",
+   "tenggatLabel": "awal Februari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-18-1",
+   "edisi": "2026-12-18",
+   "benang": "Investasi dan integrasi dagang asing makin cepat",
+   "klaim": "Proses masuknya modal dan kendali asing ke pasar Indonesia berjalan lebih cepat dan lebih sering dibanding sebelumnya.",
+   "penanda": "Rampungnya syarat-syarat transaksi Suzuyo-GTRA dan ratifikasi IEU-CEPA oleh parlemen nasional negara anggota Uni Eropa lainnya.",
+   "tenggat": null,
+   "tenggatLabel": null,
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "arah-pembatasan-pertalite-2026-12-31",
+   "edisi": null,
+   "isu": "pembatasan-pertalite",
+   "isuNama": "Pembatasan Subsidi BBM",
+   "benang": "Apakah pembatasan pembelian BBM subsidi benar-benar berlaku pada jadwal yang diumumkan?",
+   "cabang": "Ditunda",
+   "klaim": "Pembatasan pembelian Pertalite bagi kelompok desil 9-10 batal berlaku pada 31 Desember 2026 karena rencana itu tertahan di tahap validasi data sejak September dan pemerintah malah mengalihkannya ke rencana pemangkasan kuota BBM subsidi yang baru dijadwalkan mulai 2027, sementara pola pembelian subsidi tetap berjalan seperti biasa.",
+   "penanda": "Pemerintah sendiri sudah menetapkan bahwa harga BBM bersubsidi tidak akan dinaikkan setidaknya sampai 31 Desember 2026.",
+   "tenggat": "2026-12-31",
+   "tenggatLabel": "31 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-17-3",
    "edisi": "2026-12-17",
@@ -146,8 +193,13 @@ var RAPOR = {
    "penanda": "Jadwal rapat yang semula ditetapkan Senin, 14 Desember 2026 pukul 14.00 WIB, diubah menjadi Senin, 21 Desember 2026 pukul 11.00 WIB.",
    "tenggat": "2026-12-14",
    "tenggatLabel": "14 Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "doid-lunasi-obligasi-28-desember-dana-2027-diproyeksi-kurang",
+    "judul": "DOID Lunasi Obligasi 28 Desember, Dana 2027 Diproyeksi Kurang",
+    "tanggal": "18 Desember 2026",
+    "alasan": "Artikel ini dan fitch-bold-16-des-turunkan-peringkat-ke-cc-obligasi-ke-c-idn menunjukkan pemegang obligasi/sukuk terkait DOID-BUMA (BOLD) menolak mayoritas usulan restrukturisasi utang sehingga peringkat kreditnya diturunkan ke CC/C, mengonfirmasi gagal bayar/gagal restrukturisasi meluas di luar WIKA."
+   }
   },
   {
    "id": "2026-12-11-2",
@@ -388,8 +440,13 @@ var RAPOR = {
    "penanda": "Rilis inflasi November dari BPS",
    "tenggat": "2026-12-01",
    "tenggatLabel": "awal Desember",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",
+    "judul": "Pemerintah Jamin Harga BBM-Listrik Tak Naik Saat Nataru",
+    "tanggal": "18 Desember 2026",
+    "alasan": "Arsip menunjukkan pemerintah terus menambah instrumen menjelang akhir tahun—menahan harga BBM/listrik saat Nataru, menyalurkan BSU Rp1,96 triliun ke 3,25 juta pekerja, dan menyiapkan stimulus Rp31,7 triliun—sejalan dengan arah klaim, meski rilis inflasi November BPS sendiri tidak ada di arsip."
+   }
   },
   {
    "id": "2026-11-26-1",

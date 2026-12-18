@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru",
+  "category": "Energi",
+  "title": "Pemerintah Pastikan Harga BBM dan LPG [Tidak Naik] Saat Nataru",
+  "deck": "Pemerintah menjamin harga BBM, LPG, dan tarif listrik tidak naik hingga 31 Desember 2026, seiring kesiapan stok dan infrastruktur energi menjelang libur Natal dan Tahun Baru.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru.jpg",
+  "imageV": "mxte723j",
+  "tags": [
+   "BBM",
+   "LPG",
+   "Energi Nataru",
+   "ESDM"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabilitas-harga",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",
   "category": "Energi",
   "title": "Pertamina Trans Kontinental Raih Gelar ESG [Laut] 2026",
@@ -6503,21 +6521,5 @@ var ARTICLES = [
   "tags": [],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483151-tanggapi-soal-pelaporan-dirut-phe-komut-iwan-bule-itu-keputusan-kolektif"
- },
- {
-  "slug": "inci-umumkan-dematerialisasi-saham-warkat-tenggat-5-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "INCI Umumkan [Dematerialisasi] Saham Warkat, Tenggat 5 Mei 2030",
-  "deck": "Intanwijaya (INCI) meminta pemegang saham berbentuk warkat menukar sertifikat fisiknya menjadi saham tanpa warkat sebelum 5 Mei 2030, sesuai POJK No. 9/2025.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INCI",
-   "dematerialisasi saham",
-   "POJK 9/2025",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_INCI_E019_b464a14d-6c8a-4a2d-a649-d0db75c7572c-20261211143502.pdf",
-  "sourceLabel": "IDX"
  }
 ];

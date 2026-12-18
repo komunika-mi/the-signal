@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru",
+  "category": "Energi",
+  "title": "Pemerintah Pastikan Harga BBM dan LPG [Tidak Naik] Saat Nataru",
+  "deck": "Pemerintah menjamin harga BBM, LPG, dan tarif listrik tidak naik hingga 31 Desember 2026, seiring kesiapan stok dan infrastruktur energi menjelang libur Natal dan Tahun Baru.",
+  "image": "assets/img/pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-18T19:37:04.493Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabilitas-harga",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "BBM",
+   "LPG",
+   "Energi Nataru",
+   "ESDM"
+  ],
+  "body": [
+   "Pemerintah memastikan harga bahan bakar minyak, elpiji, dan tarif listrik tidak akan naik hingga 31 Desember 2026, di tengah kenaikan permintaan energi akibat lonjakan mobilitas masyarakat selama libur Natal dan Tahun Baru. Komitmen ini disampaikan Menteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri ESDM Bahlil Lahadalia saat membuka Posko Nasional Sektor ESDM di kantor BPH Migas, Jakarta, Jumat (18/12). Jaminan ini penting bagi masyarakat yang bepergian maupun menggunakan elpiji di rumah, karena harga minyak dunia tengah tertekan ketegangan geopolitik di kawasan Timur Tengah.",
+   "Menurut Kepala BPH Migas Wahyudi Anas yang juga menjabat Ketua Posko Nasional Sektor ESDM, stok BBM nasional saat ini berkisar antara 17 hingga 96 hari kebutuhan. Konsumsi bensin diperkirakan naik 4 persen dibanding kondisi normal selama periode ini, sementara konsumsi solar justru diperkirakan turun 0,4 persen. Untuk mengamankan distribusi, pemerintah bersama badan usaha menyiagakan 121 terminal BBM, 78 Depot Pengisian Pesawat Udara, 8.481 SPBU, 208 mobil tangki, dan 250 unit layanan motoris BBM. Stok elpiji nasional berada di kisaran 15 hingga 16 hari dengan proyeksi kenaikan konsumsi 2,8 persen, didukung 43 terminal elpiji, 761 stasiun pengisian bulk elpiji, dan 6.884 agen elpiji.",
+   "Di sektor kelistrikan, cadangan daya nasional diperkirakan mencapai 8,6 gigawatt atau 19 persen dari kapasitas saat Natal, dan naik menjadi 12,4 gigawatt atau 30 persen saat Tahun Baru 2027. Pemerintah juga menyiagakan 5.887 stasiun pengisian kendaraan listrik umum untuk melayani pemudik yang menggunakan kendaraan listrik.",
+   "Posko Nasional Sektor ESDM dibentuk berdasarkan Keputusan Menteri ESDM Nomor 469 Tahun 2026 dan bertugas sejak 9 Desember 2026 hingga 5 Januari 2027. Selain menjaga pasokan energi, Badan Geologi memantau 69 gunung api selama 24 jam melalui 74 pos pengamatan serta menyiagakan tim tanggap darurat untuk mengantisipasi gerakan tanah dan longsor di jalur perjalanan dan kawasan wisata selama musim libur."
+  ],
+  "fotoAdegan": "A fuel tanker truck refueling underground tanks at a busy highway gas station during evening holiday traffic, cars queuing at the pumps.",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabiitas-harga-ybllrfx.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah konkret di sini adalah janji pemerintah menahan harga BBM, LPG, dan tarif listrik tetap sama sampai 31 Desember 2026, padahal harga minyak dunia sedang naik karena ketegangan geopolitik di Timur Tengah. Yang kena dampak langsung adalah pengguna kendaraan dan rumah tangga pemakai elpiji, karena mereka tidak perlu menanggung kenaikan biaya energi selama arus mudik Natal dan Tahun Baru. Pola ini mengarah ke penahanan harga yang bersifat musiman, bukan jaminan harga tetap murah seterusnya, sebab komitmennya dipatok sampai tanggal tertentu dan Posko ESDM sendiri hanya bertugas sampai 5 Januari 2027. Yang akan menentukan apakah ini cuma redaman sementara atau awal dari kebijakan menahan harga lebih lama adalah keputusan pemerintah soal harga BBM dan LPG begitu masa tugas Posko ini berakhir awal Januari 2027.",
+  "imageV": "mxte723j"
+ },
+ {
   "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",
   "category": "Energi",
   "title": "Pertamina Trans Kontinental Raih Gelar ESG [Laut] 2026",
@@ -408,7 +436,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang patut dicermati adalah selisih antara target pemerintah dan proyeksi lembaga internasional: pemerintah membidik pertumbuhan 6 persen pada 2027, sementara proyeksi luar hanya 5,3 sampai 5,4 persen, atau sekitar 0,6 hingga 0,7 poin persentase lebih rendah. Untuk menutup celah itu, pemerintah mengandalkan stimulus jangka pendek Rp31,7 triliun, seperti keringanan pajak penghasilan bagi pekerja bergaji sampai Rp10 juta per bulan dan KPR bersubsidi berbunga tetap 6 persen, sembari menunggu hasil reformasi struktural yang biasanya baru terasa dalam hitungan tahun. Pihak yang paling langsung terkena adalah pekerja bergaji menengah ke bawah, pembeli rumah, pekerja mandiri, dan eksportir sumber daya alam non-migas yang kini wajib menahan devisa hasil ekspornya setahun penuh. Arahnya menunjukkan pemerintah memilih menambal pertumbuhan lewat suntikan fiskal jangka pendek ketimbang hanya mengandalkan reformasi struktural, dan yang akan menentukan apakah strategi ini cukup adalah angka pertumbuhan kuartal keempat 2026 serta realisasi stimulus pada triwulan awal 2027 yang akan dirilis BPS.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",

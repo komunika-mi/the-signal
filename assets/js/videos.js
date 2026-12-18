@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "JsO8Glb6YsU",
+  "title": "Posko Nasional ESDM Periode Nataru 2026-2027 Dibuka",
+  "category": "Energi",
+  "program": "Indonesia Terkini",
+  "summary": "Menteri ESDM Bahlil Lahadalia membuka Posko Nasional Sektor ESDM untuk mengawal pasokan energi selama periode Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan karena menyangkut jaminan pasokan BBM, listrik, dan LPG bagi masyarakat selama musim libur akhir tahun.",
+  "terbit": "2026-12-18T16:32:55+00:00"
+ },
+ {
+  "id": "_wilIGFrM8o",
+  "title": "80 Ribu Pekerja Kena PHK, Wamenko Jelaskan Faktanya",
+  "category": "Ketenagakerjaan",
+  "program": "tvOneNews",
+  "summary": "Wakil menteri koordinator menjelaskan data di balik laporan 80 ribu pekerja terkena PHK, di tengah pertumbuhan ekonomi 5,45 persen pada Januari-September 2026.",
+  "takeaway": "Data PHK ini penting untuk menguji kualitas pertumbuhan ekonomi yang diklaim pemerintah.",
+  "terbit": "2026-12-18T16:31:28+00:00"
+ },
+ {
+  "id": "BkT3eNRr1K4",
+  "title": "Ekonomi Melejit, Indonesia Bangkit",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Pertumbuhan ekonomi Indonesia pada Januari hingga September 2026 tercatat 5,45 persen, didorong penguatan industri manufaktur dan realisasi investasi.",
+  "takeaway": "Angka pertumbuhan ini jadi acuan penting untuk menilai arah kebijakan ekonomi menjelang akhir tahun.",
+  "terbit": "2026-12-18T16:30:18+00:00"
+ },
+ {
   "id": "rpT79DF5_A4",
   "title": "Presiden Prabowo Difitnah Anti Bisnis, Wamenko Perekonomian Buka Suara",
   "category": "Makroekonomi",

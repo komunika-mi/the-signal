@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "JsO8Glb6YsU",
+  "title": "Posko Nasional ESDM Periode Nataru 2026-2027 Dibuka",
+  "category": "Energi",
+  "program": "Indonesia Terkini",
+  "summary": "Menteri ESDM Bahlil Lahadalia membuka Posko Nasional Sektor ESDM untuk mengawal pasokan energi selama periode Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan karena menyangkut jaminan pasokan BBM, listrik, dan LPG bagi masyarakat selama musim libur akhir tahun."
+ },
+ {
+  "id": "_wilIGFrM8o",
+  "title": "80 Ribu Pekerja Kena PHK, Wamenko Jelaskan Faktanya",
+  "category": "Ketenagakerjaan",
+  "program": "tvOneNews",
+  "summary": "Wakil menteri koordinator menjelaskan data di balik laporan 80 ribu pekerja terkena PHK, di tengah pertumbuhan ekonomi 5,45 persen pada Januari-September 2026.",
+  "takeaway": "Data PHK ini penting untuk menguji kualitas pertumbuhan ekonomi yang diklaim pemerintah."
+ },
+ {
+  "id": "BkT3eNRr1K4",
+  "title": "Ekonomi Melejit, Indonesia Bangkit",
+  "category": "Makroekonomi",
+  "program": "One On One",
+  "summary": "Pertumbuhan ekonomi Indonesia pada Januari hingga September 2026 tercatat 5,45 persen, didorong penguatan industri manufaktur dan realisasi investasi.",
+  "takeaway": "Angka pertumbuhan ini jadi acuan penting untuk menilai arah kebijakan ekonomi menjelang akhir tahun."
+ },
+ {
   "id": "rpT79DF5_A4",
   "title": "Presiden Prabowo Difitnah Anti Bisnis, Wamenko Perekonomian Buka Suara",
   "category": "Makroekonomi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Investortrust menggelar forum Investment Outlook 2027 di Jakarta pada 10 Desember 2026, membahas strategi investasi saham, reksa dana, dan kripto di tengah tekanan pasar.",
   "takeaway": "Forum ini relevan bagi pembaca yang ingin memahami proyeksi dan strategi investasi di pasar modal menjelang tahun 2027."
- },
- {
-  "id": "hfiRhr_ZFiE",
-  "title": "APINDO Ajukan 10 Agenda Strategis ke Pemerintah",
-  "category": "Bisnis",
-  "program": "Kabar Pagi",
-  "summary": "APINDO menyampaikan 10 agenda strategis kepada pemerintah untuk memperkuat daya saing dunia usaha dan menjaga momentum pertumbuhan ekonomi pada 2027.",
-  "takeaway": "Agenda APINDO penting diikuti pelaku usaha karena menggambarkan prioritas dunia usaha dalam merespons tantangan ekonomi tahun mendatang."
- },
- {
-  "id": "H3eBDkhTURU",
-  "title": "Ekspor Ikan Hias dari Desa di Bogor Menargetkan Tiga Negara",
-  "category": "Bisnis",
-  "program": "Kabar Pagi",
-  "summary": "Menteri Perdagangan Budi Santoso melepas ekspor ikan hias dari Desa Jampang, Kabupaten Bogor, senilai US$524 ribu atau setara Rp9,64 miliar, dengan tujuan antara lain Mesir dan Pakistan.",
-  "takeaway": "Menunjukkan potensi ekspor produk UMKM berbasis desa sebagai sumber devisa baru di luar komoditas utama."
- },
- {
-  "id": "Mk_yXMNLOpI",
-  "title": "BPJS Kesehatan Gandeng tvOne dan JIEP Lindungi Pekerja",
-  "category": "Ketenagakerjaan",
-  "program": "Kabar Utama",
-  "summary": "BPJS Kesehatan berkolaborasi dengan tvOne dan PT JIEP menggelar program pemberdayaan sekaligus perlindungan sosial bagi pekerja dan warga di kawasan industri Pulogadung.",
-  "takeaway": "Program ini relevan bagi isu ketenagakerjaan karena menyangkut perluasan jaminan sosial bagi pekerja di kawasan industri."
  }
 ];

@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "t6mcIQEfB5k",
+  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,95 Triliun",
+  "category": "Global",
+  "program": "tvOneNews",
+  "summary": "Kunjungan Presiden Prabowo Subianto ke KTT G20 di Miami menghasilkan sejumlah kesepakatan ekonomi senilai US$3,4 miliar atau setara Rp62,95 triliun.",
+  "takeaway": "Nilai kesepakatan bisnis dari forum internasional ini penting untuk melihat arah investasi dan kerja sama ekonomi Indonesia ke depan.",
+  "terbit": "2026-12-18T11:24:43+00:00"
+ },
+ {
+  "id": "cFN-_iMYvGs",
+  "title": "Negeriku Terus Bergerak: Denyut Ekonomi, Nadi Daya Beli",
+  "category": "Makroekonomi",
+  "program": "Benang Merah",
+  "summary": "Program ini mengulas bagaimana aktivitas pasar, geliat usaha, dan roda perdagangan bertumpu pada daya beli masyarakat sebagai penopang pergerakan ekonomi nasional.",
+  "takeaway": "Daya beli masyarakat jadi indikator kunci untuk membaca kesehatan ekonomi dalam negeri saat ini.",
+  "terbit": "2026-12-18T11:10:32+00:00"
+ },
+ {
+  "id": "OnDLnWaQT24",
+  "title": "Presiden Prabowo Bentuk Badan Pengadaan Belanja Negara",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto menyiapkan pembentukan Badan Pengadaan Belanja Negara untuk memusatkan pembelian barang dan jasa pemerintah lewat skema satu badan, satu harga.",
+  "takeaway": "Sentralisasi pengadaan negara berpotensi mengubah efisiensi belanja anggaran publik yang relevan bagi pelaku usaha penyedia barang dan jasa pemerintah.",
+  "terbit": "2026-12-18T10:55:49+00:00"
+ },
+ {
   "id": "2aQR25Zlq0Q",
   "title": "Iran Diduga Impor 65 Ton Emas untuk Akali Sanksi AS",
   "category": "Global",

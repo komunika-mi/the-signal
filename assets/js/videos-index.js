@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "t6mcIQEfB5k",
+  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,95 Triliun",
+  "category": "Global",
+  "program": "tvOneNews",
+  "summary": "Kunjungan Presiden Prabowo Subianto ke KTT G20 di Miami menghasilkan sejumlah kesepakatan ekonomi senilai US$3,4 miliar atau setara Rp62,95 triliun.",
+  "takeaway": "Nilai kesepakatan bisnis dari forum internasional ini penting untuk melihat arah investasi dan kerja sama ekonomi Indonesia ke depan."
+ },
+ {
+  "id": "cFN-_iMYvGs",
+  "title": "Negeriku Terus Bergerak: Denyut Ekonomi, Nadi Daya Beli",
+  "category": "Makroekonomi",
+  "program": "Benang Merah",
+  "summary": "Program ini mengulas bagaimana aktivitas pasar, geliat usaha, dan roda perdagangan bertumpu pada daya beli masyarakat sebagai penopang pergerakan ekonomi nasional.",
+  "takeaway": "Daya beli masyarakat jadi indikator kunci untuk membaca kesehatan ekonomi dalam negeri saat ini."
+ },
+ {
+  "id": "OnDLnWaQT24",
+  "title": "Presiden Prabowo Bentuk Badan Pengadaan Belanja Negara",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Presiden Prabowo Subianto menyiapkan pembentukan Badan Pengadaan Belanja Negara untuk memusatkan pembelian barang dan jasa pemerintah lewat skema satu badan, satu harga.",
+  "takeaway": "Sentralisasi pengadaan negara berpotensi mengubah efisiensi belanja anggaran publik yang relevan bagi pelaku usaha penyedia barang dan jasa pemerintah."
+ },
+ {
   "id": "2aQR25Zlq0Q",
   "title": "Iran Diduga Impor 65 Ton Emas untuk Akali Sanksi AS",
   "category": "Global",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Yayasan Indonesia Setara mendampingi lebih dari 1.000 perempuan melalui program inkubasi Perempuan Berdaya sepanjang 2026 untuk memperkuat kemandirian ekonomi mereka.",
   "takeaway": "Program pemberdayaan ekonomi perempuan seperti ini relevan sebagai indikator perluasan partisipasi perempuan dalam kegiatan usaha skala kecil."
- },
- {
-  "id": "udUOTg1UjMc",
-  "title": "GAPASDAP Gelar Musyawarah Nasional Ke-10",
-  "category": "Industri",
-  "program": "Kabar Pagi",
-  "summary": "Gabungan Pengusaha Angkutan Sungai, Danau, dan Penyeberangan (GAPASDAP) menggelar Musyawarah Nasional ke-10 sebagai forum konsolidasi dan evaluasi organisasi para pelaku usaha penyeberangan.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tata kelola asosiasi pengusaha transportasi penyeberangan yang menjadi penunjang konektivitas dan distribusi barang antarwilayah."
- },
- {
-  "id": "MP4rLB3gCwM",
-  "title": "Nataru 2026, Liburan Semarak Ekonomi Bergerak",
-  "category": "Makroekonomi",
-  "program": "IBF tvOne",
-  "summary": "Pemerintah mengalokasikan sekitar Rp883,37 miliar untuk stimulus tarif dan angkutan gratis selama libur Natal 2026 dan Tahun Baru 2027, dengan proyeksi 127,78 juta orang melakukan perjalanan.",
-  "takeaway": "Stimulus transportasi Nataru berdampak langsung pada mobilitas masyarakat dan perputaran ekonomi musim liburan."
- },
- {
-  "id": "DkbO2b6in1Q",
-  "title": "ASITA Imbau Jangan Pilih Travel Hanya karena Harga Murah",
-  "category": "Bisnis",
-  "program": "IBF tvOne",
-  "summary": "ASITA mengimbau masyarakat tidak memilih jasa travel hanya berdasarkan harga murah menjelang libur Nataru 2026, di tengah stimulus transportasi senilai Rp883,37 miliar dari pemerintah.",
-  "takeaway": "Imbauan ini relevan bagi konsumen dan pelaku industri pariwisata yang menghadapi lonjakan permintaan jasa perjalanan saat Nataru."
  }
 ];

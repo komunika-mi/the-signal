@@ -5,6 +5,88 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-setujui-akuisisi-schroder-manulife-dengan-tujuh-syarat",
+  "category": "Pasar Modal",
+  "title": "KPPU Setujui Akuisisi Schroder-Manulife dengan [Tujuh] Syarat",
+  "deck": "KPPU memberi izin bersyarat atas pengambilalihan 99 persen saham Schroder Investment Management Indonesia oleh Manulife, dengan tujuh syarat yang harus dipenuhi selama dua tahun.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/rapat-manajer-investasi.jpg",
+  "tags": [
+   "KPPU",
+   "Manulife",
+   "Schroder",
+   "Manajer Investasi"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-tetapkan-persetujuan-bersyarat-atas-akuisisi-schroder-oleh-manulife",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "kppu-resmi-jadi-anggota-komite-kewirausahaan-nasional",
+  "category": "UMKM",
+  "title": "KPPU Resmi Jadi Anggota [Komite] Kewirausahaan Nasional",
+  "deck": "KPPU bergabung dalam Pelaksana Komite Pengembangan Kewirausahaan Nasional sesuai Perpres 38/2026, ikut merumuskan kebijakan wirausaha lintas kementerian.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/batik-umkm.jpg",
+  "tags": [
+   "KPPU",
+   "UMKM",
+   "kewirausahaan",
+   "Perpres 38/2026"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-bergabung-dalam-pelaksana-komite-pkn-kawal-pengembangan-kewirausahaan-nasional",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
+  "slug": "pemerintah-siapkan-stimulus-rp31-7-t-kejar-pertumbuhan-6",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Siapkan Stimulus Rp31,7 T Kejar Pertumbuhan [6%]",
+  "deck": "Pemerintah menargetkan pertumbuhan ekonomi 6 persen pada 2027 dan menyiapkan stimulus Rp31,7 triliun plus lima agenda reformasi struktural, meski proyeksi internasional lebih rendah.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/bongkar-muat-truk.jpg",
+  "tags": [
+   "pertumbuhan ekonomi 2027",
+   "stimulus fiskal",
+   "reformasi struktural",
+   "Kemenko Perekonomian"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7311/pemerintah-padukan-stimulus-rp317-triliun-dan-reformasi-struktural-untuk-perkuat-pertumbuhan-ekonomi-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru",
+  "category": "Energi",
+  "title": "Pemerintah Jamin Harga BBM-Listrik [Tak Naik] Saat Nataru",
+  "deck": "Kementerian ESDM membuka Posko Nataru dan memastikan stok BBM, LPG, serta listrik aman hingga awal Januari, tanpa kenaikan harga sampai akhir tahun.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/pemerintah-jamin-harga-bbm-listrik-tak-naik-saat-nataru.jpg",
+  "imageV": "mxsyctdm",
+  "tags": [
+   "Posko Nataru",
+   "BBM",
+   "LPG",
+   "ESDM"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-bahlil-buka-posko-nataru-pemerintah-jamin-pasokan-energi-dan-stabiitas-harga",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027",
+  "category": "Bisnis",
+  "title": "Tol Cimanggis-Cibitung [Diskon] 30 Persen Saat Nataru 2027",
+  "deck": "PT Cimanggis Cibitung Tollways memberi diskon tarif tol 30 persen untuk perjalanan menerus pada libur Natal 25-26 Desember dan Tahun Baru 1-2 Januari 2027, berlaku semua golongan kendaraan.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/tol-cimanggis-cibitung-diskon-30-persen-saat-nataru-2027.jpg",
+  "imageV": "mxsyctsp",
+  "tags": [
+   "Tol Cimanggis-Cibitung",
+   "Diskon Tarif Tol",
+   "Nataru 2026/2027"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484410-cct-berikan-diskon-tarif-tol-30-persen-untuk-perjalanan-menerus-jatikarya-utama"
+ },
+ {
   "slug": "bbmd-direktur-harun-ansari-lepas-100-saham-di-lbre-desember",
   "category": "Aksi Korporasi",
   "title": "BBMD: Direktur Harun Ansari [Lepas] 100 Saham di LBRE Desember",
@@ -2692,7 +2774,7 @@ var ARTICLES = [
   "title": "RI Pangkas [145] Regulasi Pupuk, Kejar Tutup 1.000 BUMN 2027",
   "deck": "Di KTT G20 Miami, Presiden Prabowo memaparkan pemangkasan 145 aturan distribusi pupuk dan target menutup 1.000 BUMN pada Agustus 2027 sebagai bagian reformasi struktural Indonesia.",
   "date": "16 Desember 2026",
-  "image": "assets/img/bongkar-muat-truk.jpg",
+  "image": "assets/img/terminal-bus.jpg",
   "tags": [
    "G20 Miami",
    "Deregulasi",
@@ -4920,7 +5002,7 @@ var ARTICLES = [
   "title": "Gen Z Paling Bangga Produk Lokal, Indeks BBI [Naik]",
   "deck": "Survei Kemendag: Gen Z paling bangga pada produk dalam negeri, indeks BBI nasional naik ke 80,19 poin, dan aturan baru wajibkan e-commerce utamakan produk lokal.",
   "date": "13 Desember 2026",
-  "image": "assets/img/batik-umkm.jpg",
+  "image": "assets/img/kopi-roasting.jpg",
   "tags": [
    "Bangga Buatan Indonesia",
    "UMKM",
@@ -5138,7 +5220,7 @@ var ARTICLES = [
   "title": "Business Matching Kemendag Capai [US$364,72] Juta hingga November",
   "deck": "Kemendag mencatat hasil business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November 2026, dengan US$77,46 juta sudah berupa pesanan pembelian nyata.",
   "date": "12 Desember 2026",
-  "image": "assets/img/kopi-roasting.jpg",
+  "image": "assets/img/gula-merah.jpg",
   "tags": [
    "Kemendag",
    "UMKM",
@@ -6444,86 +6526,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483033-kemen-pu-perkuat-irigasi-di-194-lokasi-sulawesi-utara-lewat-program-p3-tgai"
- },
- {
-  "slug": "dividen-interim-nckl-rp29-35-per-saham-cair-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim NCKL Rp29,35 per Saham, [Cair] 30 Desember",
-  "deck": "NCKL membagikan dividen interim Rp1,85 triliun atau Rp29,35 per saham, dibayar 30 Desember 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NCKL",
-   "dividen interim",
-   "Trimegah Bangun Persada",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_NCKL_E007_0df0379c-ca0d-4f48-ad47-157fbc26d857-20261210195241.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "vktr-catat-penjualan-kendaraan-listrik-melonjak-235",
-  "category": "Industri",
-  "title": "VKTR Catat Penjualan Kendaraan Listrik [Melonjak] 235%",
-  "deck": "Penjualan kendaraan listrik VKTR naik 235 persen pada sembilan bulan pertama 2026, ditopang permintaan bus listrik dan sasis komersial.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/vktr-catat-penjualan-kendaraan-listrik-melonjak-235.jpg",
-  "imageV": "mxhjrizg",
-  "tags": [
-   "VKTR",
-   "kendaraan listrik",
-   "EV komersial",
-   "bus listrik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483013-vktr-catat-lonjakan-penjualan-kendaraan-listrik-235-persen-pada-9m26"
- },
- {
-  "slug": "public-expose-smbr-15-desember-laba-semester-i-turun-72",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose SMBR 15 Desember: [Pasokan] Batu Bara Mulai Teratasi",
-  "deck": "Paparan publik SMBR pada 15 Desember 2026 mengungkap pasokan batu bara mulai pulih lewat angkutan kereta api sejak September, sementara rasio pembagian dividen tetap menunggu keputusan RUPS.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMBR",
-   "Public Expose",
-   "Batu Bara",
-   "Dividen"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SMBR_E003_bcc19882-d892-480b-ac62-69fcd91d4433-20261210184042.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-adro-kurs-rp18-391-us-rp223-52-saham",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim ADRO: [Kurs] Rp18.391/US$, Rp223,52/Saham",
-  "deck": "ADRO menetapkan kurs tengah BI 10 Desember 2026 sebesar Rp18.391 per dolar AS untuk dividen interim, setara Rp223,52 per saham atau total Rp6,44 triliun.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ADRO",
-   "dividen interim",
-   "kurs dividen",
-   "Alamtri Resources"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_ADRO_E019_a8d13efe-e7d4-402b-80a0-267989036cd6-20261210183336.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akuisisi-bull-us-52-75-juta-caplok-operator-fpso-di-uea",
-  "category": "Aksi Korporasi",
-  "title": "Akuisisi BULL US$52,75 Juta: [Caplok] Operator FPSO di UEA",
-  "deck": "Anak usaha BULL, PT Anjasmoro Maritime, mengakuisisi 100% saham Saras Investment FZE senilai US$52,75 juta untuk masuk bisnis FPSO, tanpa perlu persetujuan RUPS.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BULL",
-   "akuisisi",
-   "FPSO",
-   "transaksi material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BULL_E025B_6a4db01a-cf21-448f-86aa-78358bcab04c-20261210183249.pdf",
-  "sourceLabel": "IDX"
  }
 ];

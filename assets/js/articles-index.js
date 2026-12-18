@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-ipcm-rp4-40-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim IPCM Rp4,40/Saham: [Cair] 15 Januari 2027",
+  "deck": "IPCM akan membagikan dividen interim Rp4,40 per saham, total Rp23,25 miliar, dibayarkan 15 Januari 2027 kepada pemegang saham yang tercatat pada 6 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IPCM",
+   "dividen interim",
+   "Jasa Armada Indonesia",
+   "Pelindo Group"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IPCM_E007_b9bd618d-fb4f-46db-85fc-5509185bda41-20261218113330.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pefindo-tegaskan-peringkat-ida-obligasi-inkp-rp10-triliun",
+  "category": "Aksi Korporasi",
+  "title": "PEFINDO [Tegaskan] Peringkat idA+ Obligasi INKP Rp10 Triliun",
+  "deck": "PEFINDO menegaskan peringkat idA+ untuk tiga instrumen utang berkelanjutan INKP senilai total Rp10 triliun dan US$100 juta, berlaku hingga Desember 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "PEFINDO",
+   "peringkat obligasi",
+   "sukuk mudharabah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_245be57c-5c9a-497b-9eda-dbc378b878b5-20261218113042.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inkp-obligasi-sukuk-rp311-57-miliar-siap-dibayar-saat-jatuh-tempo",
+  "category": "Aksi Korporasi",
+  "title": "INKP: [Obligasi-Sukuk] Rp311,57 Miliar Siap Dibayar Saat Jatuh Tempo",
+  "deck": "INKP menyatakan telah menyiapkan dana setara Rp311,57 miliar dalam bentuk kas dan setara kas untuk melunasi pokok obligasi dan sukuk Seri C saat jatuh tempo.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk",
+   "Pefindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_81d06f5b-91a0-44fb-91d9-21cd67b0cbca-20261218112731.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inkp-kri-tegaskan-peringkat-aa-untuk-obligasi-sukuk-baru",
+  "category": "Aksi Korporasi",
+  "title": "INKP: KRI [Tegaskan] Peringkat AA untuk Obligasi-Sukuk Baru",
+  "deck": "PT Kredit Rating Indonesia menegaskan peringkat AA stabil berlaku untuk tranche baru obligasi dan sukuk INKP, berlaku hingga 1 Desember 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "peringkat kredit",
+   "obligasi",
+   "KRI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_3af7afb1-3061-4376-8d62-15b5ff7a835d-20261218112602.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-skbm-26-januari-2027-recording-date-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SKBM 26 Januari 2027: [Recording Date] 30 Desember",
+  "deck": "Sekar Bumi menjadwalkan RUPSLB pada 26 Januari 2027, dengan tanggal pencatatan pemegang saham 30 Desember 2026 dan pemanggilan resmi 4 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SKBM",
+   "RUPSLB",
+   "Sekar Bumi",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SKBM_E001_729046ca-5136-443b-a521-ee3ff7e40130-20261218103135.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-bbri-rp140-per-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BBRI Rp140 per Saham, [Cair] 15 Januari 2027",
+  "deck": "BRI akan membagikan dividen interim Rp140 per saham, total maksimal Rp21,09 triliun, dari laba sembilan bulan pertama 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBRI",
+   "dividen interim",
+   "Bank Rakyat Indonesia",
+   "dividen"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBRI_E007_0d92a8d0-2938-4b5b-b9b0-3ae1d7193152-20261218100630.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
   "category": "Aksi Korporasi",
   "title": "Rights Issue IRSX Rp3,72 Triliun: [HMETD] Efektif, Dilusi 66,67%",
@@ -23,15 +119,15 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-bmri-rp129-per-saham-total-rp12-triliun",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim BMRI Rp129 per Saham, [Total] Rp12 Triliun",
-  "deck": "Bank Mandiri akan membagikan dividen interim Rp129 per saham untuk tahun buku 2026, senilai sekitar Rp12 triliun, setelah disetujui Direksi dan Komisaris pada 17 Desember 2026.",
+  "title": "Dividen Interim BMRI Rp129 per Saham, [Cair] 15 Januari 2027",
+  "deck": "Bank Mandiri resmi mengumumkan jadwal dividen interim Rp129 per saham ke Bursa, kini memakai basis laporan keuangan per 30 November 2026.",
   "date": "18 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "BMRI",
    "dividen interim",
    "Bank Mandiri",
-   "dividen"
+   "jadwal dividen"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E019_ff8fa282-c803-47f4-b7ee-3ab4b568000d-20261218085149.pdf",
   "sourceLabel": "IDX"
@@ -6428,102 +6524,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_MANG_E003_dbb53668-5d8f-4ca4-99f9-6e082e35c4a6-20261210140328.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-trgu-16-desember-laba-bersih-9m26-naik-100",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose TRGU 16 Desember: [Proyeksi] Laba 2026 Rp60-70 M",
-  "deck": "Risalah tanya jawab Public Expose TRGU ungkap proyeksi penjualan 2026 mendekati Rp4 triliun, laba bersih Rp60-70 miliar, dan leverage utang sekitar 2 kali modal.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRGU",
-   "Public Expose",
-   "Proyeksi Laba 2026",
-   "Cerestar Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRGU_E003_38f4e1ab-d15f-471a-85fd-916e19022fc3-20261210131714.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-peduli-latih-dan-magangkan-disabilitas-di-makassar",
-  "category": "BUMN",
-  "title": "BRI Peduli Latih dan Magangkan [Disabilitas] di Makassar",
-  "deck": "BRI Peduli menggelar pelatihan dan pemagangan bagi 90 penyandang disabilitas di Makassar dan sekitarnya, lalu menyalurkan mereka ke 44 mitra magang dari delapan sektor usaha.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/bri-peduli-latih-dan-magangkan-disabilitas-di-makassar.jpg",
-  "imageV": "mxh7zqrd",
-  "tags": [
-   "BRI Peduli",
-   "disabilitas",
-   "TJSL",
-   "BBRI"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482944-bri-peduli-buka-peluang-kerja-bagi-penyandang-disabilitas"
- },
- {
-  "slug": "trja-jelaskan-lonjakan-transaksi-tak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "TRJA Jelaskan Lonjakan Transaksi: [Tak Ada] Info Material Baru",
-  "deck": "Transaksi saham TRJA melonjak dari 218.400 jadi 7,9 juta lembar sehari, harga naik Rp4 ke Rp102. Perseroan dan pengendali MYOH memastikan tidak ada informasi atau rencana baru yang mendasarinya.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRJA",
-   "Transkon Jaya",
-   "Volatilitas Saham",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_TRJA_E023A_ab445e91-bdd2-468e-8d84-fd04bb551fd7-20261210125519.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "peringkat-bjtm-2026-pefindo-tegaskan-idaa-outlook-stabil",
-  "category": "Aksi Korporasi",
-  "title": "Peringkat BJTM 2026: PEFINDO Tegaskan [idAA-] Outlook Stabil",
-  "deck": "PEFINDO mempertahankan peringkat idAA- dengan outlook stabil untuk Bank Jatim dan obligasi berkelanjutannya, berlaku 2 Juli 2026 hingga 1 Juli 2027.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BJTM",
-   "Pemeringkatan",
-   "PEFINDO",
-   "Obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BJTM_E030_25081a7a-8990-4841-9999-cbee8afcceaf-20261210124934.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "adb-dan-bank-dunia-naikkan-proyeksi-ekonomi-ri-2026",
-  "category": "Makroekonomi",
-  "title": "ADB dan Bank Dunia [Naikkan] Proyeksi Ekonomi RI 2026",
-  "deck": "ADB dan Bank Dunia merevisi naik proyeksi pertumbuhan ekonomi Indonesia 2026, sejalan dengan data manufaktur dan inflasi domestik terbaru.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/jalan-tol-konstruksi.jpg",
-  "tags": [
-   "ADB",
-   "Bank Dunia",
-   "pertumbuhan ekonomi",
-   "proyeksi 2026"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7298/outlook-adb-dan-bank-dunia-sama-sama-naikkan-proyeksi-ekonomi-indonesia-pertumbuhan-di-atas-5-inflasi-terjaga-manufaktur-ekspansi",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "posisi-investasi-neto-ri-ke-luar-negeri-melebar",
-  "category": "Makroekonomi",
-  "title": "Posisi Investasi Neto RI ke Luar Negeri [Melebar]",
-  "deck": "Kewajiban neto investasi internasional Indonesia naik ke US$202,9 miliar pada triwulan III 2026, didorong derasnya modal asing ke saham, obligasi, dan investasi langsung.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
-  "tags": [
-   "Bank Indonesia",
-   "Investasi Asing",
-   "Neraca Eksternal",
-   "Triwulan III 2026"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826926.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

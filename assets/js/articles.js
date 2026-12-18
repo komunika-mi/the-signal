@@ -3,6 +3,265 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dividen-interim-ipcm-rp4-40-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim IPCM Rp4,40/Saham: [Cair] 15 Januari 2027",
+  "deck": "IPCM akan membagikan dividen interim Rp4,40 per saham, total Rp23,25 miliar, dibayarkan 15 Januari 2027 kepada pemegang saham yang tercatat pada 6 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T11:33:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IPCM_E007_b9bd618d-fb4f-46db-85fc-5509185bda41-20261218113330.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IPCM",
+  "tags": [
+   "IPCM",
+   "dividen interim",
+   "Jasa Armada Indonesia",
+   "Pelindo Group"
+  ],
+  "body": [
+   "PT Jasa Armada Indonesia Tbk (IPCM) akan membagikan dividen interim tahun buku 2026 sebesar Rp4,40 per saham, dengan total nilai Rp23,25 miliar. Keputusan ini ditetapkan Direksi pada 16 November 2026 dan disetujui Dewan Komisaris pada 16 Desember 2026. Dividen akan dibayarkan kepada pemegang 5.284.811.100 saham yang tercatat dalam Daftar Pemegang Saham Perseroan pada 6 Januari 2027 pukul 16.00 WIB.",
+   "Jadwalnya, cum dividen atau batas terakhir transaksi saham yang masih menyertakan hak dividen di pasar reguler dan negosiasi jatuh pada 30 Desember 2026, dengan ex dividen atau mulai lepasnya hak dividen pada 4 Januari 2027. Untuk pasar tunai, cum dividen berlaku 6 Januari 2027 dan ex dividen 7 Januari 2027. Dividen interim akan dibayarkan ke rekening pemegang saham pada 15 Januari 2027, dan bagi saham yang tercatat dalam penitipan kolektif pembayarannya disalurkan melalui PT Kustodian Sentral Efek Indonesia (KSEI).",
+   "Dividen ini diputuskan berdasarkan laporan keuangan kuartal III 2026, saat IPCM mencatatkan laba bersih Rp94,13 miliar, turun dari Rp140,67 miliar pada periode yang sama tahun 2025. Penurunan laba terjadi meski pendapatan perusahaan naik 5,33 persen secara tahunan menjadi Rp1,15 triliun, karena beban pokok pendapatan ikut naik dari Rp824,30 miliar menjadi Rp941,23 miliar akibat kenaikan biaya bahan bakar kapal. Total ekuitas perusahaan tercatat Rp1,35 triliun, saldo laba ditahan yang bisa dipakai bebas Rp240,69 miliar, dan arus kas bersih dari kegiatan operasional Rp165,77 miliar."
+  ],
+  "fotoAdegan": "Tugboat guiding a large cargo ship through a busy Indonesian port channel at dawn, calm water, industrial cranes distant",
+  "takeaway": "Pembagian dividen interim ini bersifat netral bagi fundamental IPCM, karena nilainya relatif kecil dibanding laba perusahaan sementara laba bersihnya sendiri justru sedang menyusut tajam. Dividen diambil dari laba ditahan, yaitu bagian keuntungan tahun-tahun sebelumnya yang belum dibagikan, sehingga pembayaran ini akan sedikit mengurangi modal sendiri perusahaan atau ekuitas, yang kini tercatat Rp1,35 triliun. Yang lebih perlu dicermati adalah laba bersih sembilan bulan 2026 yang turun ke Rp94,13 miliar dari Rp140,67 miliar setahun sebelumnya akibat kenaikan beban bahan bakar kapal, meski pendapatan perusahaan justru naik 5,33 persen menjadi Rp1,15 triliun. Pemegang saham perlu memantau apakah penyusutan laba ini berlanjut di laporan keuangan tahun penuh 2026, dan mencatat tanggal 6 Januari 2027 pukul 16.00 WIB sebagai batas pencatatan nama pemegang saham yang berhak, sebelum dividen dibayarkan pada 15 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen interim di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen interim di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen interim di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Batas pencatatan pemegang saham berhak (DPS) pukul 16.00"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen interim di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
+  "slug": "pefindo-tegaskan-peringkat-ida-obligasi-inkp-rp10-triliun",
+  "category": "Aksi Korporasi",
+  "title": "PEFINDO [Tegaskan] Peringkat idA+ Obligasi INKP Rp10 Triliun",
+  "deck": "PEFINDO menegaskan peringkat idA+ untuk tiga instrumen utang berkelanjutan INKP senilai total Rp10 triliun dan US$100 juta, berlaku hingga Desember 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T11:30:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_245be57c-5c9a-497b-9eda-dbc378b878b5-20261218113042.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "PEFINDO",
+   "peringkat obligasi",
+   "sukuk mudharabah"
+  ],
+  "body": [
+   "PEFINDO menegaskan peringkat idA+ (single A plus) untuk Obligasi Berkelanjutan VI Indah Kiat Pulp & Paper Tahun 2026 dengan total pagu Rp10 triliun, termasuk Tahap IV senilai maksimum Rp1,5 triliun, serta untuk Obligasi USD Berkelanjutan III dengan total pagu US$100 juta, termasuk Tahap III senilai maksimum US$25 juta. Untuk Sukuk Mudharabah Berkelanjutan V dengan total pagu Rp10 triliun, termasuk Tahap IV senilai maksimum Rp500 miliar, PEFINDO memberikan peringkat idA+sy (single A plus syariah). Ketiga peringkat ini berlaku untuk periode 9 Desember 2026 sampai 1 Desember 2027, menggantikan surat penegasan sebelumnya bertanggal 12 November 2026 yang kini tidak berlaku lagi.",
+   "Keputusan ini diambil dalam rapat Panitia Pemeringkat PEFINDO pada Rabu, 9 Desember 2026, dengan mengacu pada laporan keuangan tidak diaudit per 30 September 2026 dan laporan keuangan audit per 31 Desember 2025. PEFINDO menjelaskan bahwa peringkat idA menunjukkan kemampuan emiten memenuhi komitmen keuangan jangka panjang yang kuat dibanding emiten Indonesia lain, meski tetap rentan terhadap perubahan kondisi ekonomi dibanding emiten dengan peringkat lebih tinggi. Tanda tambah pada idA+ menandakan posisinya relatif kuat, di atas rata-rata kategori tersebut.",
+   "Surat penegasan dari PEFINDO ditandatangani Direktur Utama Ignatius Girendroheru dan Direktur Hendro Utomo, ditujukan kepada Direktur INKP Kurniawan Yuwono. Perseroan meneruskan dokumen ini ke Otoritas Jasa Keuangan melalui surat bernomor 081/CRP/IK/XII/2026 yang ditandatangani Heri Santoso selaku Direktur sekaligus Corporate Secretary. Penerbitan obligasi dan sukuk ini berjalan lewat skema Penawaran Umum Berkelanjutan, yang memungkinkan INKP menerbitkan utang secara bertahap di bawah satu pernyataan pendaftaran yang efektif sejak 13 Maret 2026 dan berlaku sampai 13 Maret 2028."
+  ],
+  "fotoAdegan": "Stacks of large brown paper rolls in a pulp and paper mill warehouse, forklift moving between them, industrial lighting",
+  "takeaway": "Laporan ini netral bagi INKP: PEFINDO hanya menegaskan ulang peringkat idA+ yang sudah berlaku sebelumnya, bukan menaikkan atau menurunkannya, jadi tidak ada sinyal baru soal kemampuan bayar utang perseroan. Yang tersentuh di sini adalah beban bunga, karena peringkat utang semacam ini dipakai investor obligasi dan sukuk untuk menaksir risiko gagal bayar, dan semakin tinggi peringkatnya biasanya semakin murah bunga yang perlu dibayar emiten saat menerbitkan utang baru. Peringkat idA+ sendiri berarti PEFINDO menilai kemampuan INKP membayar utang jangka panjangnya kuat dibanding emiten Indonesia lain, meski masih bisa terguncang kalau kondisi ekonomi memburuk. Yang perlu dipantau berikutnya adalah penerbitan aktual Obligasi Tahap IV senilai maksimum Rp1,5 triliun dan Sukuk Tahap IV senilai maksimum Rp500 miliar yang masih dalam rencana, serta apakah peringkat idA+ ini tetap bertahan sampai masa berlakunya berakhir pada 1 Desember 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Sertifikat PEFINDO Tentang Surat Keterangan Peringkat",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-01",
+    "acara": "Masa berlaku peringkat idA+/idA+sy INKP dari PEFINDO berakhir"
+   },
+   {
+    "tanggal": "2028-03-13",
+    "acara": "Masa efektif Pernyataan Pendaftaran PUB INKP berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "inkp-obligasi-sukuk-rp311-57-miliar-siap-dibayar-saat-jatuh-tempo",
+  "category": "Aksi Korporasi",
+  "title": "INKP: [Obligasi-Sukuk] Rp311,57 Miliar Siap Dibayar Saat Jatuh Tempo",
+  "deck": "INKP menyatakan telah menyiapkan dana setara Rp311,57 miliar dalam bentuk kas dan setara kas untuk melunasi pokok obligasi dan sukuk Seri C saat jatuh tempo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T11:27:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_81d06f5b-91a0-44fb-91d9-21cd67b0cbca-20261218112731.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "obligasi",
+   "sukuk",
+   "Pefindo"
+  ],
+  "body": [
+   "Indah Kiat Pulp & Paper Tbk (INKP) menyampaikan penjelasan resmi kepada Pefindo, menanggapi surat lembaga pemeringkat itu bertanggal 28 Oktober 2026. Dalam surat bernomor 112/IKPP-DIR/XII/2026 tertanggal 18 Desember 2026, perusahaan menegaskan berencana melunasi pokok dua instrumen utang saat jatuh tempo, yaitu Obligasi Berkelanjutan II Tahap III Tahun 2023 Seri C senilai Rp203,55 miliar dan Sukuk Mudharabah Berkelanjutan I Tahap III Tahun 2023 Seri C senilai Rp108,02 miliar. Total kewajiban pokok kedua instrumen itu mencapai Rp311,57 miliar.",
+   "Perusahaan menyatakan dana sejumlah nilai obligasi dan sukuk tersebut sudah ditempatkan dalam bentuk kas dan setara kas, bukan sekadar janji atau rencana penggalangan dana baru. Surat ditandatangani oleh direksi perusahaan, salah satunya Heri Santoso, dan ditembuskan ke Otoritas Jasa Keuangan, Bursa Efek Indonesia, serta PT Bank KB Indonesia Tbk selaku wali amanat yang mewakili kepentingan pemegang obligasi dan sukuk."
+  ],
+  "fotoAdegan": "Workers checking large paper rolls inside an industrial pulp and paper mill production line, overhead lighting",
+  "takeaway": "Laporan ini condong positif bagi INKP, karena perusahaan menunjukkan dana tunai sudah tersedia penuh untuk melunasi pokok utang yang jatuh tempo, bukan sekadar berjanji mencarikan dana nanti. Pos yang tersentuh di sini adalah arus kas, yaitu uang tunai dan simpanan yang bisa langsung dicairkan perusahaan, karena pelaku pasar dan pemegang obligasi memakainya untuk menilai seberapa besar risiko gagal bayar sebuah perusahaan. Respons ini juga muncul tepat saat Pefindo menegaskan ulang peringkat idA+ untuk obligasi INKP pada hari yang sama, sehingga dua informasi ini saling berkaitan sebagai bukti pendukung peringkat tersebut. Yang perlu dipantau selanjutnya adalah realisasi pembayaran saat jatuh tempo benar-benar terjadi sesuai rencana, karena dokumen ini tidak mencantumkan tanggal jatuh tempo yang spesifik.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Kesiapan Perusahaan untuk Pembayaran Obligasi Berkelanjutan II Indah Kiat Pulp & Paper Tahap III Tahun 2023 Seri C dan Sukuk Mudharabah Berkelanjutan I Indah Kiat"
+ },
+ {
+  "slug": "inkp-kri-tegaskan-peringkat-aa-untuk-obligasi-sukuk-baru",
+  "category": "Aksi Korporasi",
+  "title": "INKP: KRI [Tegaskan] Peringkat AA untuk Obligasi-Sukuk Baru",
+  "deck": "PT Kredit Rating Indonesia menegaskan peringkat AA stabil berlaku untuk tranche baru obligasi dan sukuk INKP, berlaku hingga 1 Desember 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T11:26:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_INKP_E019_3af7afb1-3061-4376-8d62-15b5ff7a835d-20261218112602.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "peringkat kredit",
+   "obligasi",
+   "KRI"
+  ],
+  "body": [
+   "Indah Kiat Pulp & Paper Tbk (INKP) menyampaikan Surat Keterangan Peringkat dari PT Kredit Rating Indonesia (KRI) bernomor RTG-001/KRI-DIR/XII/2026 tanggal 10 Desember 2026. Surat ini menegaskan bahwa peringkat AA yang sudah ditetapkan KRI berlaku juga untuk tiga tranche baru yang akan diterbitkan perseroan, yaitu Obligasi Berkelanjutan VI Tahap IV senilai maksimal Rp1,5 triliun, Sukuk Mudharabah Berkelanjutan V Tahap IV senilai maksimal Rp1,5 triliun, keduanya merupakan bagian dari program masing-masing senilai total Rp10 triliun, serta Obligasi USD Berkelanjutan III Tahap III senilai maksimal US$25 juta yang merupakan bagian dari program senilai total US$100 juta.",
+   "Peringkat AA dengan outlook stabil untuk korporasi INKP, AA untuk Obligasi Berkelanjutan VI, AA untuk Sukuk Mudharabah Berkelanjutan V, dan rAA untuk Obligasi USD Berkelanjutan III, ditetapkan KRI melalui rapat Komite Pemeringkat pada 2 Desember 2026. Penilaian itu mengacu pada laporan keuangan konsolidasian tidak diaudit per 30 September 2026 dan laporan keuangan audit 2023 sampai 2025, dan berlaku untuk periode 2 Desember 2026 sampai 1 Desember 2027. Dengan terbitnya surat konfirmasi ini, surat keterangan peringkat sebelumnya bernomor RTG-002/KRI-DIR/XI/2026 tanggal 13 November 2026 dinyatakan tidak berlaku lagi. Laporan ditandatangani Heri Santoso selaku Direktur sekaligus Corporate Secretary INKP."
+  ],
+  "fotoAdegan": "Workers inspecting large rolls of paper moving along a conveyor inside an industrial pulp and paper mill",
+  "takeaway": "Laporan ini netral bagi INKP, karena isinya hanya mengonfirmasi bahwa peringkat AA yang sudah ditetapkan KRI pada awal Desember berlaku juga untuk tranche obligasi dan sukuk baru, bukan kenaikan atau penurunan peringkat. Yang tersentuh di sini adalah beban bunga, yaitu biaya yang harus dibayar perusahaan kepada pemegang obligasi: peringkat kredit yang stabil berarti biaya pendanaan saat menerbitkan utang baru kemungkinan tidak berubah dari perkiraan sebelumnya. Yang perlu dipantau selanjutnya adalah realisasi penerbitan Obligasi Tahap IV, Sukuk Tahap IV, dan Obligasi USD Tahap III ke pasar, serta peninjauan ulang peringkat saat masa berlakunya berakhir pada 1 Desember 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Sertifikat KRI Tentang Surat Keterangan Peringkat",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-01",
+    "acara": "Masa berlaku peringkat AA dari KRI berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-skbm-26-januari-2027-recording-date-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB SKBM 26 Januari 2027: [Recording Date] 30 Desember",
+  "deck": "Sekar Bumi menjadwalkan RUPSLB pada 26 Januari 2027, dengan tanggal pencatatan pemegang saham 30 Desember 2026 dan pemanggilan resmi 4 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T10:31:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SKBM_E001_729046ca-5136-443b-a521-ee3ff7e40130-20261218103135.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SKBM",
+  "tags": [
+   "SKBM",
+   "RUPSLB",
+   "Sekar Bumi",
+   "RUPS"
+  ],
+  "body": [
+   "PT Sekar Bumi Tbk (SKBM) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 26 Januari 2027 pukul 14.00 WIB. Rapat akan berlangsung sepenuhnya daring melalui platform eASY.KSEI milik PT Kustodian Sentral Efek Indonesia (KSEI), tanpa pertemuan fisik di satu lokasi.",
+   "Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat di Daftar Pemegang Saham Perseroan atau di rekening efek kolektif KSEI pada Rabu, 30 Desember 2026 pukul 16.00 WIB. Pemanggilan resmi yang memuat mata acara rapat baru akan diterbitkan pada Senin, 4 Januari 2027 melalui situs web Perseroan, situs BEI, dan situs KSEI, sehingga agenda RUPSLB ini belum diumumkan dalam dokumen ini.",
+   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Usulan itu harus mewakili minimal 1/20 dari seluruh saham berhak suara dan diterima Direksi paling lambat Senin, 28 Desember 2026, yaitu tujuh hari sebelum tanggal pemanggilan. Fasilitas pemberian kuasa elektronik (e-Proxy) dan pemungutan suara elektronik (e-Voting) akan tersedia sejak 4 Januari 2027 hingga sehari kerja sebelum rapat, yaitu Senin, 25 Januari 2027."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's Sudirman business district at dusk, pedestrians on sidewalk below",
+  "takeaway": "Pengumuman ini netral bagi SKBM karena sifatnya baru jadwal, belum memuat mata acara atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja perusahaan. RUPSLB sendiri adalah forum tertinggi pemegang saham yang bisa memutuskan hal-hal yang mengubah struktur modal, jumlah saham beredar, atau susunan direksi dan komisaris, sehingga pelaku pasar baru bisa menilai arahnya begitu agenda resmi muncul. Yang perlu dipantau adalah pemanggilan RUPS pada 4 Januari 2027 yang akan mengungkap mata acara sebenarnya, serta batas usulan agenda oleh pemegang saham pada 28 Desember 2026 dan pelaksanaan RUPSLB pada 26 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Batas akhir usulan mata acara RUPS oleh pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Recording date, pencatatan pemegang saham berhak hadir RUPS"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pemanggilan RUPS memuat mata acara, mulai fasilitas e-Proxy dan e-Voting"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Batas akhir fasilitas e-Proxy dan e-Voting sebelum RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Pelaksanaan RUPSLB secara daring melalui eASY.KSEI"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-bbri-rp140-per-saham-cair-15-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim BBRI Rp140 per Saham, [Cair] 15 Januari 2027",
+  "deck": "BRI akan membagikan dividen interim Rp140 per saham, total maksimal Rp21,09 triliun, dari laba sembilan bulan pertama 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T10:06:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BBRI_E007_0d92a8d0-2938-4b5b-b9b0-3ae1d7193152-20261218100630.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBRI",
+  "tags": [
+   "BBRI",
+   "dividen interim",
+   "Bank Rakyat Indonesia",
+   "dividen"
+  ],
+  "body": [
+   "PT Bank Rakyat Indonesia (Persero) Tbk (BBRI) mengumumkan rencana pembagian dividen interim tahun buku 2026 sebesar Rp140 per saham, dengan total dividen maksimal Rp21,09 triliun. Rencana ini merupakan keputusan Direksi yang telah disetujui Dewan Komisaris pada 16 Desember 2026, dengan mengacu pada laporan keuangan kuartal III 2026 yang berakhir 30 September 2026.",
+   "Berdasarkan jadwal yang diumumkan, batas akhir investor bisa membeli saham BBRI dengan hak memperoleh dividen ini (cum dividen) adalah 30 Desember 2026 di pasar reguler dan negosiasi, serta 6 Januari 2027 di pasar tunai. Sehari setelah masing-masing tanggal tersebut, saham diperdagangkan tanpa hak dividen (ex dividen), yaitu 4 Januari 2027 untuk pasar reguler dan negosiasi, dan 7 Januari 2027 untuk pasar tunai. Daftar pemegang saham yang berhak menerima dividen ditetapkan pada 6 Januari 2027 pukul 16.00 WIB, dan pembayaran dividen dijadwalkan pada 15 Januari 2027 melalui KSEI ke rekening dana nasabah di perusahaan efek atau bank kustodian.",
+   "Dividen ini didasarkan pada laba bersih yang diatribusikan kepada entitas induk sebesar Rp47,69 triliun untuk periode sembilan bulan hingga September 2026, sehingga total dividen Rp21,09 triliun setara sekitar 44 persen dari laba tersebut. Saldo laba ditahan yang tidak dibatasi penggunaannya tercatat Rp235,34 triliun, sementara total ekuitas perseroan mencapai Rp345,68 triliun per akhir September 2026.",
+   "Soal pajak, dividen ini dikecualikan dari pemotongan pajak penghasilan bagi penerima wajib pajak badan dalam negeri. Bagi wajib pajak orang pribadi dalam negeri, pembebasan pajak hanya berlaku jika dividen diinvestasikan kembali di wilayah Indonesia, dan jika tidak dipenuhi maka dividen tersebut dikenakan pajak penghasilan sesuai aturan yang berlaku."
+  ],
+  "fotoAdegan": "Customers queuing at a bank branch counter while a teller processes transactions, modern interior, soft morning light",
+  "takeaway": "Laporan ini condong positif bagi BRI karena dividen interim Rp140 per saham didanai dari laba bersih Rp47,69 triliun yang dibukukan dalam sembilan bulan pertama 2026, jauh melampaui total dividen Rp21,09 triliun yang akan dibayarkan, sehingga pembagian ini tidak membebani keuangan perseroan. Pos yang tersentuh adalah ekuitas, yaitu modal milik pemegang saham yang akan berkurang sejumlah dividen begitu dibayarkan, dan arus kas, yaitu uang tunai yang benar-benar keluar dari kas BRI pada tanggal pembayaran; investor memperhatikan keduanya karena ekuitas yang masih tebal, Rp345,68 triliun per akhir September 2026, menunjukkan bank punya ruang modal luas meski membagikan dividen besar. Yang perlu dipantau selanjutnya adalah tenggat agar saham tercatat memiliki hak dividen, yaitu sebelum tanggal ex dividen 4 Januari 2027 di pasar reguler dan negosiasi atau 7 Januari 2027 di pasar tunai, serta tanggal pembayaran pada 15 Januari 2027 saat dana benar-benar cair ke rekening investor.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Persetujuan dividen interim oleh Dewan Komisaris"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pengumuman jadwal dividen interim BBRI"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen di pasar tunai dan recording date"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
   "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
   "category": "Aksi Korporasi",
   "title": "Rights Issue IRSX Rp3,72 Triliun: [HMETD] Efektif, Dilusi 66,67%",
@@ -67,8 +326,8 @@ var ARTICLES = [
  {
   "slug": "dividen-interim-bmri-rp129-per-saham-total-rp12-triliun",
   "category": "Aksi Korporasi",
-  "title": "Dividen Interim BMRI Rp129 per Saham, [Total] Rp12 Triliun",
-  "deck": "Bank Mandiri akan membagikan dividen interim Rp129 per saham untuk tahun buku 2026, senilai sekitar Rp12 triliun, setelah disetujui Direksi dan Komisaris pada 17 Desember 2026.",
+  "title": "Dividen Interim BMRI Rp129 per Saham, [Cair] 15 Januari 2027",
+  "deck": "Bank Mandiri resmi mengumumkan jadwal dividen interim Rp129 per saham ke Bursa, kini memakai basis laporan keuangan per 30 November 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "18 Desember 2026",
   "isoDate": "2026-12-18T08:51:47",
@@ -79,18 +338,60 @@ var ARTICLES = [
    "BMRI",
    "dividen interim",
    "Bank Mandiri",
-   "dividen"
+   "jadwal dividen"
   ],
   "body": [
-   "PT Bank Mandiri (Persero) Tbk akan membagikan dividen interim untuk tahun buku 2026 sebesar Rp129 per saham. Berdasarkan keterbukaan informasi yang disampaikan perseroan, keputusan ini diambil Direksi dan mendapat persetujuan Dewan Komisaris pada 17 Desember 2026. Dengan jumlah saham beredar Bank Mandiri sebanyak 93.333.333.332 lembar, total dana yang akan dibagikan kepada pemegang saham mencapai kisaran Rp12 triliun.",
-   "Bank Mandiri belum mengumumkan jadwal rinci pembagian dividen interim ini, seperti tanggal pencatatan pemegang saham (recording date) atau tanggal pembayaran. Perseroan menyatakan jadwal tersebut akan ditetapkan mengikuti ketentuan Surat Keputusan Direksi Bursa Efek Indonesia No. Kep-00077/BEI/09-2021 yang mengatur pelaksanaan pembagian dividen saham, saham bonus, dan dividen interim. Laporan ditandatangani oleh Adhika Vista selaku pejabat Corporate Secretary Group Bank Mandiri.",
-   "Dalam suratnya, Bank Mandiri menyatakan pembagian dividen interim ini tidak memberikan dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Dividen interim berbeda dari dividen final yang biasanya diputuskan dan disahkan dalam Rapat Umum Pemegang Saham Tahunan (RUPST), karena dividen interim dibagikan di tengah tahun buku berjalan sebelum laporan keuangan tahunan rampung diaudit."
+   "PT Bank Mandiri (Persero) Tbk resmi mengumumkan ke Bursa Efek Indonesia jadwal pembagian dividen interim tahun buku 2026. Nilai dan jadwalnya tidak berubah dari pengumuman sebelumnya, yaitu Rp129 per saham dengan total Rp12,04 triliun, cum dividen di pasar reguler berakhir 30 Desember 2026, dan dana cair pada 15 Januari 2027. Yang baru, Bank Mandiri kini menyebut dasar perhitungan dividen ini memakai laporan keuangan interim per 30 November 2026, bukan laporan kuartal III seperti disebut dalam pengumuman awal.",
+   "Berdasarkan laporan per 30 November 2026 itu, laba bersih yang menjadi hak pemegang saham induk Bank Mandiri tercatat Rp55,85 triliun, saldo laba ditahan yang bebas dipakai perseroan Rp231,12 triliun, dan total ekuitas atau modal pemilik perseroan Rp312,47 triliun. Angka-angka ini menggantikan acuan kuartal III 2026 yang sebelumnya disebut, yaitu laba bersih Rp45,53 triliun dan ekuitas Rp302,8 triliun, karena memang mencakup periode yang lebih panjang.",
+   "Jadwal lengkapnya: cum dividen, yaitu batas akhir investor bisa membeli saham sambil masih berhak atas dividen, berakhir 30 Desember 2026 di pasar reguler dan negosiasi serta 6 Januari 2027 di pasar tunai. Setelah itu saham diperdagangkan tanpa hak dividen (ex dividen) mulai 4 Januari 2027 untuk pasar reguler dan negosiasi, serta 7 Januari 2027 untuk pasar tunai. Pemegang saham yang namanya tercatat di daftar pemegang saham pada 6 Januari 2027 pukul 16.00 berhak atas dividen ini, dan dananya dibayarkan pada 15 Januari 2027.",
+   "Bagi pemegang saham yang sahamnya disimpan secara kolektif, dividen disalurkan lewat PT Kustodian Sentral Efek Indonesia (KSEI) ke rekening dana nasabah di perusahaan efek atau bank kustodian, sementara pemegang saham warkat atau sertifikat fisik menerima transfer langsung. Dividen ini juga tunduk pada aturan pajak yang berbeda tergantung status wajib pajak penerimanya, termasuk pengecualian pajak bagi investor domestik tertentu dan tarif pemotongan pajak khusus bagi pemegang saham asing yang tidak melengkapi dokumen keterangan domisili pajak."
   ],
   "fotoAdegan": "Exterior view of a modern glass bank tower in Jakarta's financial district, afternoon sunlight, pedestrians walking below on the sidewalk.",
-  "takeaway": "Laporan ini condong positif bagi pemegang saham BMRI, karena pembagian dividen di tengah tahun biasanya mencerminkan keyakinan manajemen atas kekuatan laba perseroan sepanjang 2026, dan perseroan sendiri menyatakan langkah ini tidak mengganggu kondisi keuangannya. Pos yang tersentuh adalah ekuitas, yaitu total modal pemilik yang tercatat di neraca bank, karena dana dividen diambil dari laba yang sudah dihasilkan sehingga mengurangi laba ditahan yang biasanya menambah ekuitas, serta arus kas, yaitu uang tunai yang benar-benar keluar dari kas perseroan begitu pembayaran dilakukan, dalam hal ini sekitar Rp12 triliun. Yang perlu dipantau berikutnya adalah pengumuman jadwal resmi oleh Bank Mandiri, termasuk tanggal pencatatan pemegang saham dan tanggal pembayaran, yang menurut dokumen ini akan mengikuti aturan Bursa Efek Indonesia Kep-00077/BEI/09-2021 namun belum ditetapkan tanggalnya dalam laporan ini.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini netral bagi BMRI, karena jadwal dan nilai dividen tidak berubah, yang diperbarui hanya basis data keuangan yang dipakai untuk menghitungnya, dari laporan kuartal III menjadi laporan per 30 November 2026, sehingga tidak menambah atau mengurangi kepastian yang sudah didapat investor sebelumnya. Pos yang tersentuh tetap ekuitas, yaitu modal yang menjadi hak pemegang saham di neraca, karena dividen ini diambil dari laba ditahan sehingga akan mengurangi ekuitas sekitar Rp12,04 triliun begitu dibayarkan, serta arus kas, yaitu uang tunai yang benar-benar keluar dari kas perseroan pada tanggal pembayaran. Kenaikan angka laba bersih yang disebutkan, dari Rp45,53 triliun hingga kuartal III menjadi Rp55,85 triliun hingga November, wajar terjadi karena mencakup periode lebih panjang, bukan tanda lonjakan kinerja bulanan. Yang perlu dipantau berikutnya adalah pelaksanaan pembayaran pada 15 Januari 2027, serta batas terakhir investor bisa membeli saham sambil masih berhak atas dividen ini, yaitu 30 Desember 2026 di pasar reguler dan 6 Januari 2027 di pasar tunai.",
+  "sentimen": "netral",
   "peristiwa": "dividen",
-  "judulIdx": "Pembagian dividen interim"
+  "judulIdx": "Pembagian dividen interim",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T12:44:25",
+    "ringkas": "Bank Mandiri menetapkan jadwal dividen interim Rp129 per saham: cum dividen 30 Desember 2026, pembayaran 15 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E007_93d09f6d-c55d-45e2-81d6-7a1ce82f220f-20261218124427.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-18T10:21:21",
+    "ringkas": "Basis data keuangan dividen interim BMRI diperbarui jadi laporan per 30 November 2026, laba bersih Rp55,85 triliun, ekuitas Rp312,47 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_BMRI_E007_c2733517-b5f9-4efc-9995-221371000498-20261218102123.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim"
+   }
+  ],
+  "diperbarui": "2026-12-18T10:21:21",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Batas pencatatan pemegang saham berhak dividen (recording date)"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
  },
  {
   "slug": "cspa-gtra-rp249-miliar-suzuyo-jepang-akuisisi-27-4-saham",
@@ -23914,8 +24215,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-ltls-18-januari-2027-dps-pemegang-saham-17-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB LTLS 18 Januari 2027: [DPS] Pemegang Saham 17 Desember",
-  "deck": "Lautan Luas (LTLS) menjadwalkan RUPSLB pada 18 Januari 2027, dengan pencatatan pemegang saham berhak hadir per 17 Desember 2026.",
+  "title": "RUPSLB LTLS 18 Januari 2027: [Agenda] Komisaris Independen Baru",
+  "deck": "Pemanggilan resmi RUPSLB LTLS terbit dengan dua agenda: penyesuaian KBLI 2025 dan pengangkatan komisaris independen baru pengganti almarhum Benny Wachjudi, RUPSLB tetap digelar 18 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 Desember 2026",
   "isoDate": "2026-12-03T10:25:38",
@@ -23925,16 +24226,17 @@ var ARTICLES = [
   "tags": [
    "LTLS",
    "RUPSLB",
-   "Lautan Luas",
-   "RUPS"
+   "Komisaris Independen",
+   "Lautan Luas"
   ],
   "body": [
-   "PT Lautan Luas Tbk (LTLS) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 18 Januari 2027 pukul 14.00 WIB di Ruang Jakarta, Graha Indramas Lantai 10, Jalan AIP II KS Tubun Raya No. 77, Jakarta. Rapat akan berlangsung secara fisik dan sekaligus dapat diikuti secara elektronik melalui sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, termasuk fasilitas pemberian kuasa dan pemungutan suara secara elektronik (e-proxy dan e-voting).",
-   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan per 17 Desember 2026 pukul 16.00 WIB, berdasarkan data yang dikelola PT Datindo Entrycom selaku biro administrasi efek Perseroan di Jalan Hayam Wuruk No. 28, Jakarta. Pemanggilan resmi RUPSLB, yang biasanya baru memuat mata acara atau agenda rapat, dijadwalkan diumumkan pada 18 Desember 2026 melalui situs KSEI, situs Bursa Efek Indonesia, dan situs resmi Lautan Luas. Dokumen pengumuman ini sendiri belum mencantumkan agenda rapat.",
-   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara tambahan. Syaratnya, pemegang saham atau kelompok pemegang saham yang menguasai minimal 1/20 dari total saham berhak suara mengajukan usulan tertulis kepada direksi, diterima paling lambat tujuh hari sebelum pemanggilan resmi dikeluarkan, disertai alasan dan bahan pendukung, sesuai aturan POJK 15/2020 tentang penyelenggaraan RUPS perusahaan terbuka."
+   "PT Lautan Luas Tbk (LTLS) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 18 Desember 2026, sekaligus mengungkap agenda rapat yang sebelumnya belum diumumkan. Dua mata acara akan dibahas: penyesuaian Pasal 3 Anggaran Dasar Perseroan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) Tahun 2025, dan perubahan susunan Dewan Komisaris Perseroan.",
+   "Pada agenda kedua, Perseroan mengusulkan pengangkatan Dr. Haris Munandar N., M.A. sebagai Komisaris Independen, untuk mengisi kursi yang kosong sejak wafatnya Komisaris Independen sebelumnya, Benny Wachjudi. Riwayat hidup calon komisaris tersebut dapat diakses di situs web Perseroan sejak tanggal pemanggilan ini hingga RUPSLB digelar.",
+   "Perseroan menegaskan bahwa penyesuaian KBLI bersifat administratif semata, untuk menyelaraskan nomenklatur kegiatan usaha dengan aturan Badan Pusat Statistik, dan bukan penambahan atau perubahan kegiatan usaha baru sebagaimana diatur dalam POJK Nomor 17/POJK.04/2020 tentang Transaksi Material.",
+   "RUPSLB tetap dijadwalkan pada 18 Januari 2027 pukul 14.00 WIB di Ruang Jakarta, Graha Indramas Lantai 10, Jalan AIP II KS Tubun Raya No. 77, Jakarta, dengan hak hadir ditentukan berdasarkan Daftar Pemegang Saham (DPS) per 17 Desember 2026 pukul 16.00 WIB. Rapat dapat diikuti secara fisik maupun elektronik melalui sistem eASY.KSEI, dengan fasilitas pemberian kuasa dan pemungutan suara elektronik (e-proxy dan e-voting), dan Perseroan menganjurkan pemegang saham memanfaatkan mekanisme e-Proxy sesuai POJK 15/2020."
   ],
   "fotoAdegan": "Empty conference room set with rows of chairs facing a podium, soft morning light through tall office windows",
-  "takeaway": "Pengumuman ini netral bagi pemegang saham karena baru memuat jadwal dan tata cara RUPSLB, belum ada agenda atau keputusan konkret yang bisa dinilai menguntungkan atau merugikan Perseroan. RUPSLB semacam ini lazim jadi wadah keputusan yang menyentuh ekuitas, jumlah saham beredar, atau susunan pengurus perusahaan, sehingga dampaknya ke laba per saham maupun struktur kepemilikan baru bisa dinilai setelah agendanya terbuka. Yang perlu dipantau pemegang saham adalah pemanggilan resmi pada 18 Desember 2026, yang biasanya baru memuat mata acara rapat, serta pelaksanaan RUPSLB itu sendiri pada 18 Januari 2027, dengan batas pencatatan kepemilikan saham pada 17 Desember 2026.",
+  "takeaway": "Pemanggilan resmi ini netral bagi pemegang saham, karena kedua agendanya bersifat administratif dan rutin: penyesuaian pasal anggaran dasar mengikuti kode usaha baru, serta pengisian kursi komisaris independen yang kosong akibat kematian, bukan perombakan strategi atau struktur modal. Agenda ini tidak menyentuh ekuitas, arus kas, atau jumlah saham beredar Perseroan, sebab pergantian pengurus pada dasarnya soal tata kelola, bukan soal keuangan, meski arah kebijakan ke depan bisa saja berubah tergantung siapa yang mengisi kursi komisaris tersebut. Yang perlu dipantau adalah pelaksanaan RUPSLB pada 18 Januari 2027, saat pemegang saham memutuskan apakah mengangkat Dr. Haris Munandar N. sebagai Komisaris Independen dan menyetujui penyesuaian Pasal 3 Anggaran Dasar itu.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23944,14 +24246,19 @@ var ARTICLES = [
     "acara": "Batas pencatatan DPS pemegang saham berhak hadir RUPSLB"
    },
    {
-    "tanggal": "2026-12-18",
-    "acara": "Pemanggilan resmi RUPSLB diumumkan"
-   },
-   {
     "tanggal": "2027-01-18",
-    "acara": "RUPSLB LTLS digelar di Jakarta"
+    "acara": "RUPSLB LTLS digelar, bahas KBLI dan komisaris independen baru"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-18T10:22:15",
+    "ringkas": "Pemanggilan resmi RUPSLB LTLS terbit, agendanya penyesuaian KBLI dan usul komisaris independen baru pengganti almarhum Benny Wachjudi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_LTLS_E002_89ae33c3-c338-4bfe-8875-c2df56ead7a7-20261218102217.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-18T10:22:15"
  },
  {
   "slug": "suspensi-iikp-realisasi-pemulihan-masih-0-tenggat-jan-2027",
@@ -58463,8 +58770,8 @@ var ARTICLES = [
  {
   "slug": "heli-terbitkan-83-3-juta-saham-baru-tanpa-hmetd-danai-pear",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD HELI 17 Desember: [Pemodal] Alta Internasional Borong Saham",
-  "deck": "PT Alta Internasional Indonesia ditetapkan sebagai pemodal tunggal 83,3 juta saham baru HELI, kepemilikannya naik dari 14,90 persen menjadi 22,63 persen, menjelang RUPSLB 17 Desember 2026.",
+  "title": "PMTHMETD HELI: Alta Jadi Pemodal [Pihak Afiliasi], Catat 30 Desember",
+  "deck": "Direksi HELI umumkan rencana pelaksanaan PMTHMETD: 83,28 juta saham baru ke Alta Internasional Indonesia Rp183/saham, Alta berstatus pihak terafiliasi; distribusi 29 Desember, catat 30 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T15:22:37",
@@ -58474,17 +58781,17 @@ var ARTICLES = [
   "tags": [
    "HELI",
    "PMTHMETD",
-   "RUPSLB",
+   "Transaksi Afiliasi",
    "Akuisisi PEAR"
   ],
   "body": [
-   "PT Jaya Trishindo Tbk (HELI) menetapkan PT Alta Internasional Indonesia, salah satu pemegang saham utamanya, sebagai satu-satunya pemodal yang akan menyerap seluruh 83.286.238 saham baru dalam rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD). Jika seluruh jatah terserap, kepemilikan Alta di HELI akan naik dari 14,90 persen (124.058.000 saham) menjadi 22,63 persen, tanpa mengubah status pengendali perseroan karena Alta tetap tidak memegang lebih dari 50 persen saham berhak suara.",
-   "Dana hasil penambahan modal akan dipakai sebesar Rp14,4 miliar untuk membiayai pengambilalihan 12.960 saham PT Putra Elang Angkasaraya (PEAR) milik PT Multi Angkasa Indonesia (MAI), yang mewakili 60 persen modal disetor PEAR, sementara sisa dananya dipakai sebagai setoran modal kerja bagi entitas anak HELI, PT Komala Indonesia. Harga pelaksanaan saham baru masih belum ditetapkan dan akan mengikuti aturan Bursa Efek Indonesia, yaitu paling rendah 90 persen dari rata-rata harga penutupan saham selama 25 hari bursa berturut-turut sebelum permohonan pencatatan saham baru diajukan.",
-   "Rencana ini tetap memerlukan persetujuan pemegang saham independen dalam RUPSLB yang dijadwalkan Kamis, 17 Desember 2026, sekaligus memutuskan rencana pengambilalihan saham PEAR sebagai transaksi material. Jumlah saham baru yang akan diterbitkan tetap sebanyak-banyaknya 83.286.238 saham atau 10 persen dari 832.862.387 saham yang telah beredar, sehingga total saham HELI berpotensi naik menjadi maksimal 916.148.625 saham, dengan dilusi maksimal 9,09 persen bagi pemegang saham yang tidak ikut menyetor.",
-   "Perseroan dijadwalkan melaksanakan penambahan modal ini pada 29 Desember 2026, dan wajib mengumumkan hasil pelaksanaannya, termasuk harga saham final, kepada publik dan OJK paling lambat dua hari kerja setelahnya. Perseroan juga menegaskan tidak ada hubungan afiliasi dengan MAI selaku penjual saham PEAR, dan transaksi ini tidak memerlukan persetujuan kreditur karena HELI tidak terikat perjanjian kredit maupun pembiayaan dengan pihak manapun."
+   "PT Jaya Trishindo Tbk (HELI) pada Kamis, 18 Desember 2026, mengumumkan rencana pelaksanaan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) menyusul persetujuan RUPSLB sehari sebelumnya. Direksi menegaskan jumlah saham baru yang akan diterbitkan sebanyak 83.280.000 saham dengan harga pelaksanaan Rp183 per saham, seluruhnya akan diserap oleh PT Alta Internasional Indonesia (Alta). Setelah pelaksanaan ini, jumlah saham HELI yang beredar naik dari 832.862.387 saham menjadi 916.142.387 saham.",
+   "Dalam pengumuman ini, Perseroan mengungkapkan bahwa Alta merupakan pihak terafiliasi dengan HELI karena adanya kesamaan anggota direksi di kedua perusahaan. Karena berstatus transaksi afiliasi, pelaksanaan PMTHMETD dikecualikan dari ketentuan Peraturan OJK No. 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan, berdasarkan pengecualian yang diatur dalam Peraturan OJK No. 14/POJK.04/2019. Perseroan menegaskan pelaksanaan PMTHMETD ini tidak mengakibatkan perubahan pengendali perseroan.",
+   "Dana hasil PMTHMETD, setelah dikurangi biaya, akan dipakai sebesar Rp14,4 miliar untuk membiayai pengambilalihan 12.960 saham PT Putra Elang Angkasaraya (PEAR), setara 60 persen modal disetor PEAR, dari PT Multi Angkasa Indonesia. Sisa dana dipakai sebagai setoran modal kerja bagi entitas anak HELI, PT Komala Indonesia.",
+   "Rencana ini merupakan tindak lanjut dari RUPSLB HELI pada 17 Desember 2026 yang menyetujui PMTHMETD dan akuisisi PEAR secara bulat tanpa penolakan atau abstain dari pemegang saham independen. Direksi menjadwalkan distribusi saham baru pada 29 Desember 2026, pencatatan di Bursa Efek Indonesia pada 30 Desember 2026, dan pengumuman resmi hasil pelaksanaan kepada publik dan OJK paling lambat 4 Januari 2027."
   ],
   "fotoAdegan": "A civilian helicopter parked on an airport apron at dusk, ground crew in reflective vests inspecting the rotor, hangar lights glowing",
-  "takeaway": "Laporan tambahan ini netral bagi HELI: kepastian bahwa PT Alta Internasional Indonesia, pemegang saham yang sudah ada, menjadi pemodal tunggal menghilangkan ketidakpastian soal penyetor modal, tetapi juga mengonsentrasikan tambahan kepemilikan pada satu pihak yang sudah menjadi pemegang saham utama, dari 14,90 persen menjadi 22,63 persen, sementara pemegang saham lain yang tidak ikut menyetor akan terdilusi hingga 9,09 persen. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar: dana segar dari Alta masuk sebagai modal tanpa menambah utang atau beban bunga sehingga rasio utang terhadap modal membaik, tetapi saham beredar yang naik dari 832,86 juta menjadi maksimal 916,15 juta bisa membuat laba yang dibagi per lembar saham mengecil jika laba perusahaan tidak tumbuh sepadan. Harga pelaksanaan saham baru belum ditetapkan dan baru mengikuti rumus 90 persen dari rata-rata harga penutupan 25 hari bursa sebelum permohonan pencatatan diajukan, sehingga besaran dilusi nilai bagi pemegang saham lain belum bisa dihitung pasti. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Kamis, 17 Desember 2026, yang sekaligus memutuskan akuisisi PT Putra Elang Angkasaraya, serta tanggal pelaksanaan penambahan modal yang dijadwalkan 29 Desember 2026.",
+  "takeaway": "Pengumuman pelaksanaan ini netral bagi HELI: angka-angkanya sama persis dengan yang sudah disetujui RUPSLB, dan satu-satunya fakta baru, yakni status Alta sebagai pihak terafiliasi karena kesamaan direksi, tidak mengubah besaran dilusi atau kepastian hukum transaksi karena pemegang saham independen sudah menyetujuinya tanpa penolakan. Pos yang tersentuh tetap ekuitas dan jumlah saham beredar: dana segar Rp15,24 miliar dari Alta masuk sebagai modal tanpa menambah utang atau beban bunga sehingga rasio utang terhadap modal membaik, tetapi saham beredar yang naik dari 832,86 juta menjadi 916,14 juta bisa membuat laba yang dibagi per lembar saham mengecil kalau laba perusahaan tidak ikut tumbuh. Status afiliasi Alta berarti transaksi ini sebetulnya melibatkan pihak yang punya hubungan direksi yang sama dengan HELI, sehingga normalnya tunduk pada aturan benturan kepentingan OJK, namun dikecualikan karena berbentuk penambahan modal tanpa hak memesan efek terlebih dahulu sesuai POJK 14/2019. Yang perlu dipantau berikutnya adalah distribusi saham baru pada 29 Desember 2026, pencatatannya di Bursa Efek Indonesia pada 30 Desember 2026, serta pengumuman resmi hasil pelaksanaan kepada publik dan OJK paling lambat 4 Januari 2027, termasuk kelanjutan rampungnya akuisisi PT Putra Elang Angkasaraya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -58492,17 +58799,33 @@ var ARTICLES = [
     "ringkas": "Alta Internasional ditunjuk jadi pemodal tunggal PMTHMETD HELI, kepemilikannya naik dari 14,90 persen menjadi 22,63 persen setelah menyerap seluruh saham baru.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HELI_E008_44c437f3-07cb-42ec-aa72-b41fc4d817dc-20261215173311.pdf",
     "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD"
-   }
-  ],
-  "diperbarui": "2026-12-15T17:33:09",
-  "jadwal": [
-   {
-    "tanggal": "2026-12-17",
-    "acara": "RUPSLB memutuskan PMTHMETD dan akuisisi PEAR"
    },
    {
+    "tanggal": "2026-12-18T11:03:36",
+    "ringkas": "RUPSLB HELI setujui PMTHMETD dan akuisisi PEAR; harga pelaksanaan saham baru dipatok Rp183, pencatatan 30 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_HELI_E008_eee00d3e-381f-4d17-8f5d-7cb3e59787f6-20261218110337.pdf",
+    "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD"
+   },
+   {
+    "tanggal": "2026-12-18T10:33:32",
+    "ringkas": "Direksi HELI umumkan rencana pelaksanaan PMTHMETD; Alta disebut pihak terafiliasi via kesamaan direksi, dikecualikan dari aturan transaksi afiliasi OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_HELI_E019_73185a26-35f9-412d-ba66-bcf26faef38a-20261218103334.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) PT Jaya Trishindo Tbk (“Perseroan”)"
+   }
+  ],
+  "diperbarui": "2026-12-18T10:33:32",
+  "jadwal": [
+   {
     "tanggal": "2026-12-29",
-    "acara": "Pelaksanaan penambahan modal, penerbitan saham baru ke Alta"
+    "acara": "Distribusi/penerbitan saham baru PMTHMETD ke Alta"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pencatatan saham baru di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Batas akhir pengumuman hasil pelaksanaan PMTHMETD"
    }
   ],
   "peristiwa": "right-issue"

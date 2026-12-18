@@ -5,6 +5,149 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
+  "category": "Aksi Korporasi",
+  "title": "BEI Sanksi 43 Emiten Telat Lapor Keuangan Q3 [Denda Rp50 Juta]",
+  "deck": "BEI menjatuhkan Peringatan Tertulis II dan denda Rp50 juta ke 43 emiten yang belum menyampaikan laporan keuangan interim per 30 September 2026 hingga batas akhir 30 November 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEI",
+   "sanksi emiten",
+   "laporan keuangan interim",
+   "BTEL"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_B009_698589ef-5c9a-4df7-a4f6-7d4eac41c92e-20261218151912.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-sukuk-kaii-efektif-penawaran-21-23-desember-rp1-1-t",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk KAII Efektif: [Penawaran] 21-23 Desember Rp1,1 T",
+  "deck": "OJK nyatakan efektif PUB III KAI Tahap I senilai Rp1,1 triliun, terdiri obligasi Rp800 miliar dan sukuk ijarah Rp300 miliar, masa penawaran 21-23 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KAII",
+   "obligasi",
+   "sukuk ijarah",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KAII_E019_2de73079-96e0-40c7-8795-18d3b5692a25-20261218151030.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smle-jelaskan-ke-bursa-piutang-lewat-jatuh-tempo-capai-46",
+  "category": "Aksi Korporasi",
+  "title": "SMLE Jelaskan ke Bursa: [Piutang] Lewat Jatuh Tempo Capai 46%",
+  "deck": "SMLE menjelaskan ke BEI bahwa piutang lewat jatuh tempo lebih dari 90 hari melonjak dari Rp1,24 miliar jadi Rp9,99 miliar, sementara penjualan sembilan bulan turun 9,6 persen.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMLE",
+   "piutang usaha",
+   "laporan keuangan",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMLE_E023A_c28d3c31-68d7-4713-ba91-229d399e83be-20261218150950.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp6-5-miliar-ke-cumawis",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp6,5 Miliar ke Cumawis",
+  "deck": "SMDR menyuntikkan modal Rp6,5 miliar ke anak usaha PT Perusahaan Pelayaran Cumawis lewat penerbitan 6.500 saham baru seharga Rp1 juta per lembar.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_fedac583-9ec7-4005-8543-6d5d67124b31-20261218145928.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp115-8-miliar-ke-sslog",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp115,8 Miliar ke SSLog",
+  "deck": "SMDR menyuntik modal Rp115,8 miliar ke anak usaha PT Samudera Sarana Logistik lewat penerbitan saham baru pada 16 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Sarana Logistik",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_cdf85b31-2ed4-4096-81d5-1a6066a73b21-20261218145902.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Lunasi] Utang ke 6 Kreditur",
+  "deck": "RUPSLB GTRA menyetujui penerbitan 189,4 juta saham baru untuk Suzuyo & Co. seharga Rp480 per saham, dana Rp90,93 miliar dipakai melunasi utang kendaraan ke enam kreditur mulai 29 Desember 2026.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTRA",
+   "PMTHMETD",
+   "Suzuyo & Co.",
+   "Pelunasan Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E008_fc9a5052-3cfa-4a97-b201-9cf4223495bc-20261218145815.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suntik-modal-smdr-rp6-2-miliar-ke-samudera-perdana-jadi-19-74",
+  "category": "Aksi Korporasi",
+  "title": "[Suntik Modal] SMDR Rp6,2 Miliar ke Samudera Perdana, Jadi 19,74%",
+  "deck": "SMDR menambah modal Rp6,2 miliar ke anak usaha PT Perusahaan Angkutan Darat Samudera Perdana pada 16 Desember 2026, kepemilikan langsungnya naik jadi 19,74 persen.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "penambahan modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_9e0dab54-e907-4085-9984-2307d9872861-20261218145641.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-arko-27-januari-2027-right-issue-i-maks-450-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARKO 27 Januari 2027: [Right Issue] I Maks 450 Juta Saham",
+  "deck": "Arkora Hydro berencana menerbitkan maksimal 450 juta saham baru lewat rights issue, menunggu persetujuan RUPSLB pada 27 Januari 2027.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARKO",
+   "rights issue",
+   "RUPSLB",
+   "PMHMETD"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E019_cac33b3b-f001-45c6-a14b-96eaa27b20d3-20261218143730.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-arko-27-januari-2027-pencatatan-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARKO 27 Januari 2027: [Pencatatan] Pemegang Saham 30 Desember",
+  "deck": "Arkora Hydro menjadwalkan RUPSLB 27 Januari 2027. Pemegang saham harus tercatat per 30 Desember 2026 untuk berhak hadir dan memberi suara.",
+  "date": "18 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARKO",
+   "RUPSLB",
+   "Arkora Hydro"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E001_aca7c254-ab4d-46c4-8c38-1113b877e084-20261218143153.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
   "category": "Bisnis",
   "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
@@ -1462,15 +1605,15 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM Kuartal I 2026: [Ekuitas] Susut ke Rp4,8 Miliar",
-  "deck": "Ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif pada kuartal I 2026, meski rugi bersih menyempit dari tahun lalu.",
+  "title": "DFAM Kuartal II 2026: Ekuitas [Anjlok] ke Rp1,17 Miliar",
+  "deck": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada paruh pertama 2026, sementara utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar dari Rp28,63 miliar.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DFAM",
    "laporan keuangan interim",
-   "ekuitas",
-   "going concern"
+   "ekuitas negatif",
+   "utang jatuh tempo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-43ef9298-c109-4b87-8d24-3dce8b7740cb-1/FinancialStatement-2025-Tahunan-DFAM.pdf",
   "sourceLabel": "IDX"
@@ -6381,152 +6524,6 @@ var ARTICLES = [
    "Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BABY_E023A_af4d7c3b-7090-479e-ab9f-a25e0eb0f65f-20261210163334.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-kdsi-16-desember-laba-bersih-q3-melonjak-3-8x",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose KDSI 16 Desember: [Free Float] Belum 15%, Tenggat 2029",
-  "deck": "Public expose 16 Desember mengungkap free float KDSI baru 12,24%, di bawah syarat 15%, dengan tenggat pemenuhan sampai 31 Maret 2029; kinerja keuangan kuartal III masih positif.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KDSI",
-   "Public Expose",
-   "Free Float",
-   "Kedawung Setia Industrial"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KDSI_E003_b6cabf97-ede8-4b94-a6e5-3150ba662937-20261210163119.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kblv-presiden-direktur-harianda-noerlan-mundur-tunggu-rups",
-  "category": "Aksi Korporasi",
-  "title": "KBLV: Presiden Direktur Harianda Noerlan [Mundur], Tunggu RUPS",
-  "deck": "Presiden Direktur First Media, Harianda Noerlan, mengajukan pengunduran diri sejak 8 Desember 2026, menanti persetujuan RUPS berikutnya.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KBLV",
-   "First Media",
-   "Presiden Direktur",
-   "Pengunduran Diri"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBLV_E019_2d2409a5-c6d1-4b19-bcb4-d39bfba07799-20261210162931.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "taspen-gelar-seminar-antikorupsi-hakordia-2026",
-  "category": "BUMN",
-  "title": "TASPEN Gelar Seminar [Antikorupsi] HAKORDIA 2026",
-  "deck": "TASPEN menggelar seminar Hari Antikorupsi Sedunia 2026 untuk memperkuat budaya integritas di kalangan karyawan, anak usaha, dan mitra bisnis.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/taspen-gelar-seminar-antikorupsi-hakordia-2026.jpg",
-  "imageV": "mxhefjpl",
-  "tags": [
-   "TASPEN",
-   "HAKORDIA 2026",
-   "antikorupsi",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482985-peringati-hakordia-2026-taspen-perkuat-gerakan-antikorupsi"
- },
- {
-  "slug": "public-expose-pmjs-15-desember-laba-bersih-naik-187-5",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PMJS 15 Desember: [Target] Laba 2026 Rp308 Miliar",
-  "deck": "Dalam sesi tanya jawab Public Expose 15 Desember, manajemen PMJS menyebut target laba bersih 2026 Rp308 miliar sudah tercapai 86% per September, dengan capex 2027 dianggarkan Rp190 miliar.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PMJS",
-   "Public Expose",
-   "Otomotif",
-   "Laba Bersih"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PMJS_E003_895ad134-a2e4-4db1-8115-d134bb4d4ba6-20261210162204.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-cita-rp116-per-saham-cair-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim CITA Rp116 per Saham, [Cair] 30 Desember",
-  "deck": "Cita Mineral Investindo (CITA) membagikan dividen interim Rp116 per saham, total Rp459,4 miliar, dibayar 30 Desember 2026.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CITA",
-   "dividen interim",
-   "Cita Mineral Investindo",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_CITA_E007_6fc82031-137d-452e-9a6d-7ba6c6d145c0-20261210161952.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kblv-komisaris-independen-ganesh-grover-mundur-tunggu-rups",
-  "category": "Aksi Korporasi",
-  "title": "KBLV: Komisaris Independen Ganesh Grover Mundur, [Tunggu] RUPS",
-  "deck": "Ganesh Chander Grover mengundurkan diri dari Presiden Komisaris Independen First Media per 8 Desember 2026, menunggu persetujuan RUPS terdekat.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KBLV",
-   "First Media",
-   "komisaris independen",
-   "pergantian direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_KBLV_E019_b30854d5-3805-42cd-99d2-b3b1dc131ceb-20261210161749.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar",
-  "category": "UMKM",
-  "title": "KUR BRI Rp50 Juta, Omzet Pengepul Matoa Tembus [Rp1 Miliar]",
-  "deck": "Berkat pinjaman KUR BRI Rp50 juta, pengepul buah matoa di Pati, Jawa Tengah melebarkan pasar hingga luar Jawa dan menaikkan omzet bulanan lebih dari 100 persen.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/kur-bri-rp50-juta-omzet-pengepul-matoa-tembus-rp1-miliar.jpg",
-  "imageV": "mxhefk6x",
-  "tags": [
-   "KUR BRI",
-   "UMKM",
-   "buah matoa",
-   "Pati"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/482984-kisah-petani-buah-matoa-rasakan-peningkatan-omzet-penjualan-berkat-kur-bri"
- },
- {
-  "slug": "klarifikasi-volatilitas-ptmp-rencana-korporasi-tertunda-ojk",
-  "category": "Aksi Korporasi",
-  "title": "Klarifikasi Volatilitas PTMP: Rencana Korporasi Tertunda, [OJK]",
-  "deck": "PTMP menjawab permintaan penjelasan Bursa soal fluktuasi sahamnya, mengungkap aksi korporasi tertunda karena perseroan sedang diperiksa OJK.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTMP",
-   "UMA",
-   "OJK",
-   "Mitra Pack"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_PTMP_E023A_a196b7fc-f0ee-481b-9b39-dd23e461a1bb-20261210143529.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-srsn-8-desember-direksi-baru-komisaris-tetap",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB SRSN 8 Desember: [Direksi] Baru, Komisaris Tetap",
-  "deck": "RUPSLB Indo Acidatama (SRSN) pada 8 Desember 2026 menyetujui direksi baru dipimpin Budhi Moeljono sebagai Presiden Direktur, komisaris tidak berubah.",
-  "date": "10 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SRSN",
-   "Indo Acidatama",
-   "RUPSLB",
-   "Direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_SRSN_E019_08b6c971-f211-4e86-aa04-8c2e16f53c8b-20261210143004.pdf",
   "sourceLabel": "IDX"
  }
 ];

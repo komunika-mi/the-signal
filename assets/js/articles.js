@@ -3,6 +3,324 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bei-sanksi-43-emiten-telat-lapor-keuangan-q3-denda-rp50-juta",
+  "category": "Aksi Korporasi",
+  "title": "BEI Sanksi 43 Emiten Telat Lapor Keuangan Q3 [Denda Rp50 Juta]",
+  "deck": "BEI menjatuhkan Peringatan Tertulis II dan denda Rp50 juta ke 43 emiten yang belum menyampaikan laporan keuangan interim per 30 September 2026 hingga batas akhir 30 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T15:19:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_B009_698589ef-5c9a-4df7-a4f6-7d4eac41c92e-20261218151912.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "",
+  "tags": [
+   "BEI",
+   "sanksi emiten",
+   "laporan keuangan interim",
+   "BTEL"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) menjatuhkan sanksi kepada puluhan emiten yang belum menyampaikan laporan keuangan interim per 30 September 2026 setelah melewati batas akhir pelaporan pada 30 November 2026. Dari total 1.057 perusahaan tercatat yang dipantau, 894 di antaranya wajib menyampaikan laporan keuangan interim, dan hingga batas waktu tersebut 837 perusahaan sudah menyerahkan laporannya. Sebanyak 57 emiten belum menuntaskan kewajiban ini, 6 emiten punya tahun buku berbeda sehingga jadwalnya tidak sama, dan 157 efek atau perusahaan tercatat memang tidak wajib lapor karena statusnya seperti ETF, DIRE, structured warrant, penerbit obligasi, atau berada di papan akselerasi.",
+   "Dari 57 emiten yang telat, 43 di antaranya dikenai Peringatan Tertulis II disertai denda Rp50 juta karena belum menyampaikan laporan keuangan interim tanpa opini akuntan publik hingga 30 November 2026. Daftar lengkapnya: ALTO (Tri Banyan Tirta), ARKA (Arkha Jayanti Persada), ARMY (Armidian Karyatama), BEBS (Berkah Beton Sadaya), BHAT (Bhakti Multi Artha), BIKA (Binakarya Jaya Abadi), BOSS (Borneo Olah Sarana Sukses), BTEL (Bakrie Telecom), CBMF (Cahaya Bintang Medan), COAL (Black Diamond Resources), CPRI (Capri Nusa Satu Properti), DEAL (Dewata Freightinternational), DPNS (Duta Pertiwi Nusantara), ETWA (Eterindo Wahanatama), GAMA (Aksara Global Development), HKMU (HK Metals Utama), HOME (Hotel Mandarine Regency), HOTL (Saraswati Griya Lestari), INCF (Indo Komoditi Korpora), INDX (Tanah Laut), INRU (Toba Pulp Lestari), IPPE (Indo Pureco Pratama), JMAS (Asuransi Jiwa Syariah Jasa Mitra Abadi), JSKY (Sky Energy Indonesia), KAYU (Darmi Bersaudara), KBRI (Kertas Basuki Rachmat Indonesia), LCKM (LCK Global Kedaton), MAGP (Multi Agro Gemilang Plantation), MREI (Maskapai Reasuransi Indonesia), NATO (Olympus Strategic Indonesia), NUSA (Sinergi Megah Internusa), PMMP (Panca Mitra Multiperdana), POOL (Pool Advista Indonesia), PTDU (Djasa Ubersakti), PURE (Trinitan Metals and Minerals), RAFI (Sari Kreasi Boga), RIMO (Rimo International Lestari), SIMA (Siwani Makmur), TAYS (Jaya Swarasa Agung), TECH (Indosterling Technomedia), TOPS (Totalindo Eka Persada), TRAM (Trada Alam Minera), dan ZBRA (Dosni Roha Indonesia).",
+   "Satu emiten lain, MEDC (Medco Energi Internasional), mendapat sanksi lebih ringan berupa Peringatan Tertulis I karena belum menyerahkan laporan keuangan interim yang disertai opini review terbatas akuntan publik per 30 September 2026. Sementara itu 13 emiten, yaitu APEX (Apexindo Pratama Duta), BAPI (Bhakti Agung Propertindo), BTPN (Bank SMBC Indonesia), DFAM (Dafam Property Indonesia), DSSA (Dian Swastatika Sentosa), EPAC (Megalestari Epack Sentosaraya), GEMS (Golden Energy Mines), MDIA (Intermedia Capital), MINE (Sinar Terang Mandiri), NIRO (City Retail Developments), PTRO (Petrosea), SMBR (Semen Baturaja), dan WMUU (Widodo Makmur Unggas), masuk kelompok terlambat namun tercatat akan menyerahkan laporan keuangan interim yang sudah diaudit akuntan publik, tanpa rincian sanksi denda dalam pengumuman ini."
+  ],
+  "fotoAdegan": "Office clerk filing stacks of paper documents into cabinet drawers inside a quiet finance department, soft fluorescent light",
+  "takeaway": "Laporan ini condong negatif bagi reputasi tata kelola ke-44 emiten yang disebut, karena keterlambatan menyerahkan laporan keuangan ke bursa biasanya mencerminkan masalah internal, entah proses audit yang molor atau kondisi keuangan yang membuat manajemen enggan segera melapor. Yang tersentuh di sini bukan angka laba atau arus kas tertentu, melainkan keterbukaan informasi itu sendiri: selama laporan belum diserahkan, investor tidak bisa menilai kondisi utang, kas, maupun laba terbaru puluhan perusahaan ini untuk kuartal III 2026, sehingga mereka menilai sahamnya dengan data yang sudah usang. Denda Rp50 juta ke 43 emiten dan peringatan tertulis ke MEDC adalah sanksi administratif standar BEI, bukan indikasi langsung soal kesehatan keuangan, tapi pola keterlambatan yang berulang pada emiten yang sama biasanya jadi sinyal yang lebih serius. Yang perlu dipantau berikutnya adalah apakah ke-44 emiten ini benar-benar menyerahkan laporan dan membayar denda dalam waktu dekat, karena aturan Bursa membuka opsi sanksi yang lebih berat termasuk potensi suspensi perdagangan saham bila keterlambatan berlanjut tanpa penjelasan memadai ke Bursa.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Lain-lain Sanksi atas Penyampaian Laporan Keuangan Interim per 30 September 2026"
+ },
+ {
+  "slug": "obligasi-sukuk-kaii-efektif-penawaran-21-23-desember-rp1-1-t",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi-Sukuk KAII Efektif: [Penawaran] 21-23 Desember Rp1,1 T",
+  "deck": "OJK nyatakan efektif PUB III KAI Tahap I senilai Rp1,1 triliun, terdiri obligasi Rp800 miliar dan sukuk ijarah Rp300 miliar, masa penawaran 21-23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T15:10:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_KAII_E019_2de73079-96e0-40c7-8795-18d3b5692a25-20261218151030.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KAII",
+  "tags": [
+   "KAII",
+   "obligasi",
+   "sukuk ijarah",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Kereta Api Indonesia (Persero) menerbitkan Obligasi Berkelanjutan III dan Sukuk Ijarah Berkelanjutan III dengan target total dana yang dihimpun Rp4,1 triliun. Untuk Tahap I Tahun 2026, perseroan menawarkan obligasi dengan pokok sebanyak-banyaknya Rp800 miliar yang dibagi empat seri: Seri A Rp146,5 miliar bunga 7,40 persen per tahun selama 370 hari, Seri B Rp81 miliar bunga 7,60 persen selama 2 tahun, Seri C Rp141 miliar bunga 7,90 persen selama 3 tahun, dan Seri D Rp273 miliar bunga 8,10 persen selama 5 tahun. Bersamaan dengan itu, perseroan juga menawarkan sukuk ijarah dengan sisa imbalan ijarah Rp300 miliar dalam tiga seri: Seri A Rp113,5 miliar setara imbalan 7,4 persen per tahun selama 370 hari, Seri B Rp26,5 miliar setara 7,6 persen selama 2 tahun, dan Seri C Rp160 miliar setara 8,1 persen selama 5 tahun.",
+   "Otoritas Jasa Keuangan menyatakan pendaftaran penawaran ini efektif pada 17 Desember 2026 melalui surat Nomor S-124/PM.2/2026. Masa penawaran umum berlangsung 21 sampai 23 Desember 2026, dilanjutkan tanggal penjatahan 28 Desember, pengembalian uang pemesanan dan distribusi elektronik pada 30 Desember, serta pencatatan di Bursa Efek Indonesia pada 4 Januari 2027. Pembayaran bunga obligasi dan cicilan imbalan ijarah pertama dijadwalkan 30 Maret 2027. Baik obligasi maupun sukuk ijarah ini mendapat peringkat idAAA dan idAAA(sy) dari Pefindo, dan hanya ditawarkan kepada pemodal profesional, bukan investor ritel.",
+   "Penjamin pelaksana emisi obligasi dan sukuk ini adalah PT Bahana Sekuritas, PT BCA Sekuritas, PT BNI Sekuritas, PT BRI Danareksa Sekuritas, dan PT Mandiri Sekuritas, dengan wali amanat PT Bank Mega Tbk untuk obligasi dan PT Bank Syariah Indonesia (Persero) Tbk untuk sukuk ijarah. Dokumen ini merupakan perubahan dan/atau informasi tambahan atas keterbukaan informasi yang sebelumnya dipublikasikan pada 27 Oktober 2026, ditandatangani oleh Wisnu Pramudyo selaku Executive Vice President of Corporate Secretary KAI."
+  ],
+  "fotoAdegan": "A long passenger train departing a busy Indonesian railway station platform at dawn, steel tracks gleaming in soft light",
+  "takeaway": "Laporan ini netral bagi KAI karena murni penerbitan utang terencana yang sudah masuk dalam anggaran tahunan perseroan, bukan kejutan, dan mendapat peringkat tertinggi idAAA dari Pefindo yang menandakan risiko gagal bayar dinilai sangat rendah oleh lembaga pemeringkat. Yang tersentuh adalah beban bunga dan arus kas KAI ke depan, karena setiap triwulan perseroan wajib membayar bunga obligasi atau cicilan imbalan ijarah ke pemegang surat utang, dan ini murni kewajiban utang sehingga tidak mengubah jumlah saham beredar atau laba per saham karena KAI adalah BUMN yang sahamnya tidak diperdagangkan publik. Yang perlu dipantau adalah apakah porsi yang dijamin dengan kesanggupan terbaik, yakni sisa pokok obligasi sampai Rp158,5 miliar, terserap penuh saat masa penawaran 21-23 Desember 2026, serta kelancaran proses penjatahan 28 Desember dan pencatatan di Bursa Efek Indonesia pada 4 Januari 2027.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Perubahan dan atau Informasi Tambahan atas Keterbukaan Informasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Tanggal efektif pernyataan pendaftaran"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Akhir masa penawaran umum"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Distribusi elektronik dan pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pencatatan obligasi dan sukuk ijarah di BEI"
+   },
+   {
+    "tanggal": "2027-03-30",
+    "acara": "Pembayaran bunga dan cicilan imbalan ijarah pertama"
+   }
+  ]
+ },
+ {
+  "slug": "smle-jelaskan-ke-bursa-piutang-lewat-jatuh-tempo-capai-46",
+  "category": "Aksi Korporasi",
+  "title": "SMLE Jelaskan ke Bursa: [Piutang] Lewat Jatuh Tempo Capai 46%",
+  "deck": "SMLE menjelaskan ke BEI bahwa piutang lewat jatuh tempo lebih dari 90 hari melonjak dari Rp1,24 miliar jadi Rp9,99 miliar, sementara penjualan sembilan bulan turun 9,6 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T15:09:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMLE_E023A_c28d3c31-68d7-4713-ba91-229d399e83be-20261218150950.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMLE",
+  "tags": [
+   "SMLE",
+   "piutang usaha",
+   "laporan keuangan",
+   "BEI"
+  ],
+  "body": [
+   "PT Sinergi Multi Lestarindo Tbk (SMLE) menjawab permintaan penjelasan Bursa Efek Indonesia soal laporan keuangan interim yang tidak diaudit per 30 September 2026, melalui surat bernomor 0129/P-DIR/SMLE/XII/2026 tertanggal 18 Desember 2026. Perseroan menjelaskan, penjualan sembilan bulan pertama 2026 tercatat Rp138,83 miliar, turun Rp14,77 miliar atau 9,62 persen dibanding periode sama tahun lalu sebesar Rp153,59 miliar. Sejalan dengan itu, piutang usaha pihak ketiga turun Rp8,49 miliar atau 21,30 persen dari posisi akhir 2025. Namun kualitas piutang yang tersisa memburuk tajam, piutang yang telat dibayar lebih dari 90 hari melonjak dari Rp1,24 miliar menjadi Rp9,99 miliar, dan kini 46 persen dari seluruh piutang usaha Perseroan sudah lewat jatuh tempo. Perseroan menyebut sudah mengantongi komitmen dari pelanggan terkait untuk melunasi seluruh kewajibannya paling lambat Desember 2026 atau sebelum tutup buku tahun ini.",
+   "Dari rincian pelanggan terbesar, piutang ke PT Indofood CBP Sukses Makmur Tbk tercatat Rp3,27 miliar dan belum jatuh tempo, sedangkan ke PT Paragon Technology and Innovation sebesar Rp188,49 juta. Penjualan ke PT Paragon Technology and Innovation sendiri anjlok drastis dari Rp39,80 miliar menjadi Rp9,93 miliar pada periode yang sama, yang menurut manajemen dipicu penyesuaian volume pembelian pelanggan dan pola permintaan yang memang dinamis di industri distribusi bahan kimia khusus (specialty chemicals).",
+   "Di sisi persediaan, Perseroan untuk pertama kalinya membentuk cadangan kerugian penurunan nilai persediaan sebesar Rp2,05 miliar, menyusul evaluasi atas barang yang tersimpan lama dan mendekati masa kedaluwarsa, meski nilai persediaan secara total naik Rp2,99 miliar atau 4,64 persen. Perseroan juga mengungkap uang muka pembelian aset tetap Rp10,97 miliar terkait perjanjian jual beli gudang dengan PT Bangun Laksana Persada senilai Rp20,70 miliar, yang sudah dibayar Rp10,86 miliar, dengan pembangunan ditargetkan mulai Triwulan I 2027 dan selesai Triwulan III 2027. Selain itu, uang muka renovasi ke PT Arindo Jayatama Raya sebesar Rp2,74 miliar direklasifikasi menjadi aset tetap berupa bangunan.",
+   "Pada sisi kewajiban, utang usaha naik Rp4,29 miliar atau 11,53 persen menjadi Rp41,50 miliar, dengan pemasok terbesar Synthite Industries Pvt. Ltd asal India senilai Rp28,09 miliar, termasuk Rp12,57 miliar yang sudah menunggak lebih dari 90 hari. Utang usaha berdenominasi dolar Amerika Serikat melonjak dari Rp23,70 miliar menjadi Rp37,00 miliar akibat kenaikan pembelian barang impor dan pergerakan kurs rupiah. Perseroan menegaskan belum menggunakan instrumen lindung nilai apa pun, baik kontrak forward maupun derivatif lainnya, dan hanya mengandalkan pemantauan berkala terhadap saldo utang valuta asing."
+  ],
+  "fotoAdegan": "Forklift stacking drums of industrial chemicals inside a large logistics warehouse, pallets lined in rows, fluorescent lighting",
+  "takeaway": "Laporan ini condong negatif karena bukan sekadar menjawab prosedur bursa, isinya mengonfirmasi penjualan yang menyusut 9,6 persen dan kualitas piutang yang memburuk tajam. Pos yang tersentuh adalah arus kas dan laba bersih, piutang lewat jatuh tempo di atas 90 hari melonjak hampir delapan kali lipat menjadi Rp9,99 miliar dan kini mencakup 46 persen dari seluruh piutang usaha, sementara cadangan kerugian penurunan nilai persediaan sebesar Rp2,05 miliar yang baru pertama kali dibentuk berarti sebagian laba tahun ini langsung terpangkas untuk mengantisipasi barang yang mungkin tak terjual. Ditambah lagi, utang dagang berdenominasi dolar AS naik dari Rp23,70 miliar menjadi Rp37,00 miliar tanpa perlindungan nilai tukar, sehingga Perseroan langsung terpapar kalau rupiah melemah. Yang perlu dipantau berikutnya adalah apakah pelanggan benar-benar melunasi piutangnya sebelum tutup buku akhir Desember 2026 seperti dijanjikan, serta progres pembangunan gudang baru bersama PT Bangun Laksana Persada yang ditargetkan mulai Triwulan I dan rampung Triwulan III 2027.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp6-5-miliar-ke-cumawis",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp6,5 Miliar ke Cumawis",
+  "deck": "SMDR menyuntikkan modal Rp6,5 miliar ke anak usaha PT Perusahaan Pelayaran Cumawis lewat penerbitan 6.500 saham baru seharga Rp1 juta per lembar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:59:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_fedac583-9ec7-4005-8543-6d5d67124b31-20261218145928.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMDR",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "penambahan modal"
+  ],
+  "body": [
+   "Samudera Indonesia Tbk (SMDR) menambah modal ke PT Perusahaan Pelayaran Cumawis, anak usaha yang 99 persen sahamnya dimiliki SMDR, senilai Rp6,5 miliar pada 16 Desember 2026. Penambahan modal ini dilakukan lewat penerbitan 6.500 saham baru Cumawis dengan harga Rp1 juta per lembar, berdasarkan akta notaris Vincent Sugeng Fajar Nomor 75 tanggal 11 Desember 2026 yang perubahan anggaran dasarnya sudah disetujui Kementerian Hukum pada 16 Desember 2026.",
+   "Sebelum transaksi, SMDR memegang 43.395 saham Cumawis atau setara 99,988 persen, sementara PT Samudera Wadah Mitra memegang 5 saham atau 0,012 persen, dari total 43.400 saham yang beredar. Setelah transaksi, kepemilikan SMDR naik menjadi 49.895 saham atau 99,99 persen, sedangkan porsi Samudera Wadah Mitra tetap 5 saham namun persentasenya turun tipis menjadi 0,01 persen karena jumlah saham Cumawis bertambah.",
+   "Manajemen SMDR menyebut suntikan modal ini untuk memperkuat lini usaha pelayaran sekaligus mendukung operasional Cumawis, dengan harapan kinerja dan pendapatan anak usaha itu meningkat. Nilai transaksi setara 0,043 persen dari total ekuitas konsolidasian SMDR per 30 September 2026 yang tercatat US$808,07 juta, atau sekitar Rp14,9 triliun berdasarkan kurs tengah Bank Indonesia 16 Desember 2026. Karena di bawah ambang batas 20 persen ekuitas, transaksi ini tidak dikategorikan sebagai transaksi material menurut POJK 17/2020 dan dikecualikan dari kewajiban menunjuk penilai independen sesuai POJK 42/2020."
+  ],
+  "fotoAdegan": "Tugboats guiding a container ship toward berth at a busy Indonesian port, early morning haze over the water",
+  "takeaway": "Transaksi ini netral bagi SMDR karena nilainya hanya 0,043 persen dari total ekuitas perusahaan, terlalu kecil untuk dibaca sebagai sinyal perubahan arah bisnis dan lebih tepat dilihat sebagai pemindahan dana rutin dalam satu grup usaha. Yang tersentuh di sini adalah arus kas internal grup, karena uang pindah dari rekening SMDR sebagai induk ke rekening Cumawis sebagai anak usaha, sementara di neraca konsolidasian dampaknya nyaris nihil sebab Cumawis memang sudah masuk hitungan laporan keuangan SMDR. Kepemilikan SMDR di Cumawis juga nyaris tidak berubah, dari 99,988 persen menjadi 99,99 persen, sehingga tidak ada pergeseran kendali yang perlu dicermati. Karena transaksi ini dikecualikan dari kewajiban penilai independen dan tidak masuk kategori transaksi material, tidak ada RUPS atau tahapan persetujuan lanjutan yang harus ditunggu. Yang lebih pantas dipantau selanjutnya adalah apakah suntikan modal ini benar benar terwujud jadi kenaikan kinerja Cumawis seperti dijanjikan manajemen, yang baru akan terlihat di laporan keuangan periode berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-afiliasi-smdr-suntik-modal-rp115-8-miliar-ke-sslog",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMDR: [Suntik Modal] Rp115,8 Miliar ke SSLog",
+  "deck": "SMDR menyuntik modal Rp115,8 miliar ke anak usaha PT Samudera Sarana Logistik lewat penerbitan saham baru pada 16 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:59:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_cdf85b31-2ed4-4096-81d5-1a6066a73b21-20261218145902.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMDR",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Sarana Logistik",
+   "penambahan modal"
+  ],
+  "body": [
+   "PT Samudera Indonesia Tbk (SMDR) melaporkan telah melakukan penambahan modal ke PT Samudera Sarana Logistik (SSLog), anak usaha yang 99 persen sahamnya dimiliki SMDR, senilai Rp115.835.000.000 pada 16 Desember 2026. Penambahan modal ini dilakukan melalui penerbitan saham baru oleh SSLog sebanyak 75.808 lembar dengan harga Rp1.528.005 per lembar, dan kelebihan setoran di atas nilai nominal akan dicatat sebagai agio saham.",
+   "Setelah transaksi, jumlah saham SMDR di SSLog bertambah dari 574.998 lembar menjadi 650.808 lembar, namun persentase kepemilikannya tetap di 99,9997 persen karena pemegang saham minoritas, PT Samudera Wadah Mitra, tidak ikut menambah setoran dan tetap memegang 2 lembar saham atau 0,0003 persen. SMDR menyebut tujuan penambahan modal ini untuk memperkuat posisi perusahaan di lini usaha logistik dan menunjang pengembangan operasional SSLog secara berkelanjutan, dengan harapan kinerja dan pendapatan SSLog meningkat.",
+   "Nilai transaksi setara 0,78 persen dari total ekuitas konsolidasian SMDR per 30 September 2026 yang tercatat US$808.068.764, atau sekitar Rp14,9 triliun memakai kurs tengah Bank Indonesia 16 Desember 2026. Karena jauh di bawah ambang 20 persen ekuitas, transaksi ini tidak masuk kategori Transaksi Material menurut POJK 17/2020, dan juga dikecualikan dari kewajiban memakai penilai independen berdasarkan Pasal 6 POJK 42/2020 karena SSLog merupakan anak usaha terkendali SMDR. Dasar hukumnya adalah akta notaris Vincent Sugeng Fajar Nomor 77 tanggal 11 Desember 2026 yang disahkan Kementerian Hukum pada 16 Desember 2026, dan laporan ditandatangani oleh Sekretaris Perusahaan Idaman Putri Erwin."
+  ],
+  "fotoAdegan": "Cargo containers stacked at a bustling Indonesian seaport, cranes loading boxes onto a cargo ship, late afternoon light.",
+  "takeaway": "Transaksi ini netral bagi SMDR karena nilainya hanya 0,78 persen dari total ekuitas konsolidasian perusahaan, jauh di bawah ambang 20 persen yang bisa membuatnya tergolong transaksi material, dan karena SSLog sudah dikonsolidasi dalam laporan keuangan SMDR, dana yang disetor tetap berputar di dalam grup sehingga tidak mengubah ekuitas gabungan secara keseluruhan. Yang tersentuh sebenarnya arus kas internal, yaitu uang yang pindah dari kas induk usaha ke kas anak usaha untuk memperkuat modal kerja SSLog, sementara persentase kepemilikan SMDR di SSLog tetap di 99,9997 persen karena pemegang saham minoritas, PT Samudera Wadah Mitra, tidak ikut menambah setoran. Yang perlu dipantau berikutnya adalah kinerja SSLog pada laporan keuangan SMDR periode mendatang, untuk melihat apakah suntikan modal ini benar-benar terpakai memperkuat lini usaha logistik seperti disebutkan manajemen, sebab dokumen ini sendiri tidak mencantumkan agenda atau tenggat lanjutan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
+  "category": "Aksi Korporasi",
+  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Lunasi] Utang ke 6 Kreditur",
+  "deck": "RUPSLB GTRA menyetujui penerbitan 189,4 juta saham baru untuk Suzuyo & Co. seharga Rp480 per saham, dana Rp90,93 miliar dipakai melunasi utang kendaraan ke enam kreditur mulai 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:58:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E008_fc9a5052-3cfa-4a97-b201-9cf4223495bc-20261218145815.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTRA",
+  "tags": [
+   "GTRA",
+   "PMTHMETD",
+   "Suzuyo & Co.",
+   "Pelunasan Utang"
+  ],
+  "body": [
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) akan melaksanakan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak 189.437.500 saham baru bernilai nominal Rp100 per saham, sesuai persetujuan RUPSLB pada 7 Desember 2026. Seluruh saham baru itu akan diambil oleh Suzuyo & Co., Ltd. dengan harga pelaksanaan Rp480 per saham, sehingga dana yang masuk ke kas perusahaan mencapai Rp90,93 miliar sebelum biaya terkait. Setelah penerbitan, jumlah saham beredar GTRA naik dari 1.894.375.000 menjadi 2.083.812.500 lembar, dengan dilusi sekitar 9,09 persen bagi pemegang saham yang tidak ikut serta.",
+   "Seluruh dana bersih hasil PMTHMETD direncanakan dipakai melunasi pokok utang pembiayaan kendaraan ke enam kreditur yang tidak berafiliasi dengan perusahaan: PT Astra Sedaya Finance, PT Bank Hibank Indonesia (dahulu PT Bank Mayora), PT Orico Balimor Finance, PT Surya Artha Nusantara Finance, PT Dipo Star Finance, dan PT Bank Victoria Internasional Tbk. Saldo pokok utang ke enam kreditur itu per 30 November 2026 tercatat Rp90.600.265.341, dan pelunasan akan dilakukan sekaligus sesuai saldo aktual pada tanggal pembayaran.",
+   "Distribusi saham tambahan dijadwalkan pada 29 Desember 2026, disusul pencatatannya di Bursa Efek Indonesia dan pengumuman hasil pelaksanaan pada 30 Desember 2026. Pelaksanaan ini mengikuti Perjanjian Penyertaan Saham Bersyarat yang diteken GTRA bersama PT Adika Eka Putra, PT Trimulti Adinata Perkasa, dan Suzuyo & Co., Ltd. pada 17 Desember 2026, dan tetap bergantung pada pemenuhan syarat pendahuluan transaksi serta persetujuan pencatatan saham baru dari bursa."
+  ],
+  "fotoAdegan": "Rows of commercial trucks parked at a large vehicle depot yard under overcast morning light, no readable signage.",
+  "takeaway": "Laporan ini condong positif bagi GTRA karena dana segar dari penerbit saham baru dipakai langsung melunasi utang pembiayaan kendaraan ke enam kreditur non-afiliasi, bukan sekadar menambah kas tanpa arah jelas. Pos yang tersentuh adalah jumlah saham beredar, yang naik dari 1,89 miliar jadi 2,08 miliar lembar sehingga laba per saham berpotensi terdilusi sekitar 9,09 persen bagi pemegang saham yang tidak ikut serta, sementara di sisi lain ekuitas bertambah Rp90,93 miliar dan beban bunga ke depan berpotensi turun karena utang berbunga ke enam kreditur itu lunas. Yang perlu dipantau adalah distribusi saham baru pada 29 Desember 2026 dan pencatatannya di bursa sehari setelahnya, karena keduanya masih bergantung pada pemenuhan syarat dalam Perjanjian Penyertaan Saham Bersyarat yang diteken 17 Desember 2026 dan persetujuan resmi dari BEI.",
+  "sentimen": "positif",
+  "peristiwa": "right-issue",
+  "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pengumuman rencana pelaksanaan PMTHMETD"
+   },
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Distribusi saham tambahan PMTHMETD ke Suzuyo & Co."
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pencatatan saham tambahan PMTHMETD di BEI"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pengumuman hasil pelaksanaan PMTHMETD"
+   }
+  ]
+ },
+ {
+  "slug": "suntik-modal-smdr-rp6-2-miliar-ke-samudera-perdana-jadi-19-74",
+  "category": "Aksi Korporasi",
+  "title": "[Suntik Modal] SMDR Rp6,2 Miliar ke Samudera Perdana, Jadi 19,74%",
+  "deck": "SMDR menambah modal Rp6,2 miliar ke anak usaha PT Perusahaan Angkutan Darat Samudera Perdana pada 16 Desember 2026, kepemilikan langsungnya naik jadi 19,74 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:56:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SMDR_E025A_9e0dab54-e907-4085-9984-2307d9872861-20261218145641.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMDR",
+  "tags": [
+   "SMDR",
+   "transaksi afiliasi",
+   "Samudera Indonesia",
+   "penambahan modal"
+  ],
+  "body": [
+   "PT Samudera Indonesia Tbk (SMDR) menyuntikkan modal senilai Rp6,2 miliar ke anak usahanya, PT Perusahaan Angkutan Darat Samudera Perdana, pada 16 Desember 2026. Penambahan modal ini dilakukan melalui penerbitan 3.229.200 lembar saham baru oleh Samudera Perdana dengan harga Rp1.920 per saham. Saham baru ini setara dengan 19,74 persen dari seluruh modal ditempatkan dan disetor Samudera Perdana, dan selisih antara harga saham dengan nilai nominalnya akan dicatat sebagai agio saham di pembukuan perusahaan.",
+   "Transaksi ini mengubah komposisi kepemilikan langsung di Samudera Perdana. Sebelum transaksi, SMDR memegang 2.658.200 saham atau 9,99 persen, PT Samudera Sarana Logistik memegang 23.941.800 saham atau 90 persen, dan PT Samudera Wadah Mitra memegang 2.000 saham atau 0,01 persen, dengan total modal disetor 26.602.000 saham. Setelah transaksi, kepemilikan langsung SMDR naik menjadi 5.887.400 saham atau 19,74 persen, sementara porsi PT Samudera Sarana Logistik turun menjadi 80,26 persen dari total modal disetor yang kini 29.831.200 saham. Meski porsi langsungnya naik, total kendali SMDR atas Samudera Perdana tetap di angka 99 persen, karena PT Samudera Sarana Logistik sendiri sahamnya 99,99 persen dimiliki oleh SMDR, sehingga ini lebih merupakan penataan ulang struktur kepemilikan di dalam grup ketimbang perubahan kendali.",
+   "Perseroan menyatakan transaksi ini tergolong transaksi afiliasi sesuai POJK 42/2020, namun dikecualikan dari kewajiban menunjuk penilai independen karena Samudera Perdana adalah anak perusahaan yang 99 persen sahamnya dimiliki SMDR. Nilai transaksi Rp6,2 miliar juga dinyatakan tidak masuk kategori transaksi material menurut POJK 17/2020 karena hanya setara 0,04 persen dari total ekuitas konsolidasian SMDR per 30 September 2026, yang tercatat sebesar US$808,07 juta atau sekitar Rp14,9 triliun berdasarkan kurs tengah Bank Indonesia Rp18.438 per dolar AS pada 16 Desember 2026. Manajemen menyebut suntikan modal ini sebagai bagian dari strategi memperkuat lini usaha logistik dan sinergi operasional di dalam grup usaha."
+  ],
+  "fotoAdegan": "Rows of cargo trucks parked at a logistics depot yard, drivers checking tires, early morning light",
+  "takeaway": "Transaksi ini netral bagi SMDR karena nilainya hanya 0,04 persen dari ekuitas konsolidasian perusahaan dan tidak mengubah porsi kendali SMDR di Samudera Perdana yang tetap di 99 persen, sehingga tidak ada pergeseran kekuatan suara yang berarti. Yang tersentuh adalah pos ekuitas, yaitu modal dan agio saham di level anak usaha, karena dana yang disetor SMDR menambah modal disetor Samudera Perdana dan kelebihan harga saham di atas nilai nominalnya dibukukan sebagai agio saham, bukan utang yang harus dibayar kembali. Riwayat kami mencatat ini adalah suntikan modal afiliasi ketiga yang dilaporkan SMDR dalam waktu berdekatan, setelah Rp6,5 miliar ke Cumawis dan Rp115,8 miliar ke SSLog, sehingga total dana yang digelontorkan ke tiga anak usaha logistiknya mencapai sekitar Rp128,5 miliar. Pola ini menunjukkan SMDR sedang memperkuat permodalan beberapa lini usaha logistiknya sekaligus, dan yang perlu dipantau berikutnya adalah apakah suntikan modal berantai ini berlanjut ke anak usaha lain serta apakah kinerja Samudera Perdana membaik di laporan keuangan periode mendatang setelah modalnya ditambah.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "rupslb-arko-27-januari-2027-right-issue-i-maks-450-juta-saham",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARKO 27 Januari 2027: [Right Issue] I Maks 450 Juta Saham",
+  "deck": "Arkora Hydro berencana menerbitkan maksimal 450 juta saham baru lewat rights issue, menunggu persetujuan RUPSLB pada 27 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:37:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E019_cac33b3b-f001-45c6-a14b-96eaa27b20d3-20261218143730.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "rights issue",
+   "RUPSLB",
+   "PMHMETD"
+  ],
+  "body": [
+   "PT Arkora Hydro Tbk (ARKO) menyampaikan keterbukaan informasi soal rencana penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I atau rights issue I). Perseroan berniat menerbitkan saham baru sebanyak-banyaknya 450.000.000 lembar dengan nilai nominal Rp25 per saham. Rencana ini masih berupa usulan dan baru akan berlaku setelah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang dijadwalkan pada 27 Januari 2027. Harga pelaksanaan rights issue belum ditetapkan dan baru akan diumumkan lewat prospektus resmi.",
+   "Perseroan menegaskan saham baru yang akan diterbitkan punya hak yang sama dengan saham lama, termasuk hak atas dividen. Arkora Hydro juga berhak menerbitkan hanya sebagian, tidak harus seluruh 450 juta lembar yang disetujui RUPSLB, sehingga jumlah akhir bisa lebih kecil dari batas maksimal itu. Setelah RUPSLB menyetujui, perusahaan akan mengajukan pernyataan pendaftaran ke Otoritas Jasa Keuangan (OJK), dengan ketentuan pernyataan tersebut wajib efektif paling lambat 12 bulan sejak tanggal persetujuan RUPSLB.",
+   "Dana hasil rights issue, setelah dikurangi biaya terkait, rencananya dipakai untuk kebutuhan umum perusahaan dan/atau pengembangan proyek Arkora Hydro beserta entitas anaknya. Rincian pasti penggunaan dana baru akan diungkapkan dalam prospektus PMHMETD I yang terbit mendekati masa penawaran saham."
+  ],
+  "fotoAdegan": "Technicians inspecting turbine equipment inside a river-fed hydroelectric power station in mountainous Indonesia",
+  "takeaway": "Laporan ini netral bagi fundamental Arkora Hydro untuk saat ini, sebab baru berupa rencana awal yang masih menunggu persetujuan RUPSLB, sementara harga saham baru dan jumlah pastinya belum ditentukan sehingga besaran dampaknya ke pemegang saham lama belum bisa dihitung. Rights issue ini menyentuh jumlah saham beredar dan laba per saham: kalau seluruh 450 juta lembar baru benar diterbitkan, pemegang saham lama yang tidak ikut menambah porsi lewat haknya akan terdilusi, sementara di sisi lain dana segar yang masuk bisa memperkuat modal perusahaan untuk mendanai proyek pembangkit listrik tenaga airnya. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 27 Januari 2027, lalu terbitnya prospektus resmi yang akan mengungkap harga pelaksanaan, jumlah pasti saham yang diterbitkan, dan rincian proyek yang dibiayai dari dana tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perihal Rencana Penambahan Modal Dengan Memberikan Hak Memesan Efek Terlebih Dahulu I",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-27",
+    "acara": "RUPSLB persetujuan rencana rights issue I"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-arko-27-januari-2027-pencatatan-pemegang-saham-30-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ARKO 27 Januari 2027: [Pencatatan] Pemegang Saham 30 Desember",
+  "deck": "Arkora Hydro menjadwalkan RUPSLB 27 Januari 2027. Pemegang saham harus tercatat per 30 Desember 2026 untuk berhak hadir dan memberi suara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "18 Desember 2026",
+  "isoDate": "2026-12-18T14:31:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ARKO_E001_aca7c254-ab4d-46c4-8c38-1113b877e084-20261218143153.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "RUPSLB",
+   "Arkora Hydro"
+  ],
+  "body": [
+   "PT Arkora Hydro Tbk mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 27 Januari 2027 pukul 14.00 WIB di Function Room Residence 8, lantai 7, SCBD Lot 28, Jalan Jenderal Sudirman Kavling 52-53, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan paling lambat 30 Desember 2026 pukul 16.00 WIB, sehari sebelum tanggal pemanggilan resmi rapat.",
+   "Pemanggilan resmi yang memuat agenda lengkap RUPSLB akan diumumkan pada 4 Januari 2027 melalui situs Bursa Efek Indonesia, situs Kustodian Sentral Efek Indonesia (KSEI), dan situs perusahaan. Pemegang saham yang ingin mengusulkan mata acara tambahan harus mewakili bersama-sama minimal 5 persen dari total saham berhak suara, mengajukan usulan tertulis ke Direksi paling lambat 28 Desember 2026 pukul 16.00 WIB, dan usulan itu harus disertai alasan serta bahan pendukung, beritikad baik, dan tidak bertentangan dengan anggaran dasar maupun aturan yang berlaku.",
+   "Rapat dapat diikuti secara fisik maupun elektronik melalui sistem eASY.KSEI. Pemegang saham yang tidak hadir langsung bisa memberi kuasa elektronik kepada PT Adimitra Jasa Korpora, selaku Biro Administrasi Efek perusahaan, untuk mewakili kehadiran dan hak suara mereka. Rincian teknis tata cara pemberian kuasa dan pemungutan suara akan dijelaskan lebih lanjut dalam surat pemanggilan resmi."
+  ],
+  "fotoAdegan": "Technicians inspecting turbine machinery at a small hydropower station beside a forested river, overcast daylight",
+  "takeaway": "Laporan ini netral bagi fundamental Arkora Hydro, sebab isinya murni jadwal dan mekanisme RUPSLB, bukan keputusan finansial baru, meski rapat ini kelak diperkirakan membahas rencana penambahan saham lewat right issue yang sudah diberitakan terpisah. Kalau right issue itu nanti disetujui, pos yang tersentuh adalah jumlah saham beredar, karena saham baru yang diterbitkan membuat laba perusahaan harus dibagi ke lebih banyak lembar saham sehingga laba per saham berpotensi terdilusi. Yang perlu dipantau pemegang saham: batas akhir pengajuan usulan agenda tambahan pada 28 Desember 2026, pencatatan pemegang saham yang berhak hadir pada 30 Desember 2026, pemanggilan resmi berisi agenda lengkap pada 4 Januari 2027, dan RUPSLB itu sendiri pada 27 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Batas akhir usulan mata acara tambahan dari pemegang saham"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda lengkap"
+   },
+   {
+    "tanggal": "2027-01-27",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
+ },
+ {
   "slug": "kemendag-bawa-delapan-eksportir-furnitur-ke-seoul",
   "category": "Bisnis",
   "title": "Kemendag Bawa [Delapan] Eksportir Furnitur ke Seoul",
@@ -2791,8 +3109,8 @@ var ARTICLES = [
  {
   "slug": "dfam-2025-going-concern-diragukan-rugi-kso-rp32-miliar",
   "category": "Aksi Korporasi",
-  "title": "DFAM Kuartal I 2026: [Ekuitas] Susut ke Rp4,8 Miliar",
-  "deck": "Ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif pada kuartal I 2026, meski rugi bersih menyempit dari tahun lalu.",
+  "title": "DFAM Kuartal II 2026: Ekuitas [Anjlok] ke Rp1,17 Miliar",
+  "deck": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada paruh pertama 2026, sementara utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar dari Rp28,63 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T20:24:32",
@@ -2802,17 +3120,17 @@ var ARTICLES = [
   "tags": [
    "DFAM",
    "laporan keuangan interim",
-   "ekuitas",
-   "going concern"
+   "ekuitas negatif",
+   "utang jatuh tempo"
   ],
   "body": [
-   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian interim yang tidak diaudit untuk periode tiga bulan yang berakhir 31 Maret 2026. Ekuitas perusahaan turun dari Rp7,99 miliar pada akhir 2025 menjadi Rp4,81 miliar pada akhir kuartal pertama, sementara liabilitas jangka pendeknya melebihi aset lancarnya sebesar Rp69,64 miliar, melebar dari kesenjangan Rp57,76 miliar pada akhir tahun lalu. Rugi bersih kuartal ini tercatat Rp3,17 miliar, lebih kecil dibanding rugi Rp5,07 miliar pada periode yang sama tahun 2025.",
-   "Laporan ini menyusul laporan keuangan tahunan auditan 2025 yang diterbitkan Desember lalu, saat auditor independen KAP Heliantono & Rekan menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha DFAM, setelah defisit modal atau akumulasi rugi membengkak menjadi Rp83,41 miliar dan anak usaha PT Dafam Maju Bersama diperkirakan menanggung kerugian sedikitnya Rp32 miliar dari dugaan kecurangan dalam kerja sama operasi dengan mitranya, PT Tiga Putra Rahma Perkasa. Dalam laporan kuartal I 2026 ini, defisit modal tersebut terus bertambah menjadi Rp86,55 miliar.",
-   "Kas dan setara kas DFAM berkurang dari Rp5,12 miliar menjadi Rp3,64 miliar sepanjang kuartal ini. Arus kas dari aktivitas operasi berbalik negatif Rp991,7 juta, padahal pada kuartal pertama 2025 perusahaan masih membukukan arus kas operasi positif Rp317,5 juta. Total aset konsolidasian turun tipis dari Rp226,98 miliar menjadi Rp224,49 miliar, sementara total liabilitas naik dari Rp218,99 miliar menjadi Rp219,68 miliar, antara lain karena porsi utang bank jangka panjang yang jatuh tempo dalam setahun ke depan bertambah dari Rp28,63 miliar menjadi Rp38,10 miliar. Rugi bersih per saham dasar tercatat Rp1,641, membaik dibanding Rp2,640 pada kuartal pertama 2025.",
-   "Laporan ini juga mencantumkan dua anak usaha utama DFAM, yaitu PT Dafam Mambo International yang bergerak di bisnis perhotelan di Semarang dengan total aset Rp94,42 miliar dan kepemilikan DFAM 99,5 persen, serta PT Dafam Maju Bersama yang bergerak di bidang real estat di Semarang dengan total aset Rp42,62 miliar dan kepemilikan DFAM 99 persen. PT Dafam Maju Bersama adalah anak usaha yang sama yang disebut dalam laporan tahunan sebelumnya sebagai pihak yang menanggung kerugian dari dugaan kecurangan kerja sama operasi dengan mitranya."
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan laporan keuangan konsolidasian interim yang tidak diaudit untuk periode enam bulan yang berakhir 30 Juni 2026. Ekuitas perusahaan anjlok lagi dari Rp7,99 miliar pada akhir 2025 menjadi hanya Rp1,17 miliar pada akhir Juni 2026, jauh lebih dalam dibanding posisi Rp4,81 miliar yang sempat dilaporkan untuk kuartal pertama. Rugi bersih periode enam bulan ini tercatat Rp6,81 miliar, melebar dibanding rugi Rp1,86 miliar pada periode yang sama tahun 2025, berbalik dari tren menyempit yang sempat terlihat pada laporan kuartal pertama.",
+   "Utang bank yang jatuh tempo dalam setahun ke depan melonjak menjadi Rp71,65 miliar, dari Rp28,63 miliar pada akhir 2025 dan Rp38,10 miliar pada kuartal pertama, karena sebagian besar pinjaman jangka panjang DFAM kini sudah masuk kategori jatuh tempo dekat. Akibatnya, kesenjangan antara liabilitas jangka pendek dan aset lancar melebar menjadi Rp104,12 miliar, dari Rp57,76 miliar pada akhir 2025 dan Rp69,64 miliar pada kuartal pertama. Defisit modal atau akumulasi rugi DFAM juga terus membengkak menjadi Rp90,18 miliar, dari Rp83,41 miliar pada akhir 2025. Rugi bersih per saham dasar melebar menjadi Rp3,543 untuk enam bulan ini, dari Rp0,952 pada periode yang sama tahun lalu.",
+   "Kas dan setara kas DFAM tercatat Rp3,79 miliar pada akhir Juni 2026, sedikit membaik dibanding Rp3,64 miliar pada akhir kuartal pertama, tetapi masih di bawah Rp5,12 miliar pada akhir 2025. Arus kas dari aktivitas operasi masih negatif Rp329,28 juta untuk enam bulan ini, membaik dibanding posisi kuartal pertama saja yang sudah minus Rp991,7 juta, namun jauh berbeda dari arus kas operasi tahun lalu yang positif Rp28,32 miliar karena ada penerimaan lain-lain dalam jumlah besar pada periode itu.",
+   "Laporan ini menyusul laporan tahunan auditan 2025 yang menyertakan paragraf penekanan mengenai ketidakpastian material atas kelangsungan usaha DFAM, setelah anak usahanya, PT Dafam Maju Bersama, diperkirakan menanggung kerugian dari dugaan kecurangan dalam kerja sama operasi dengan mitranya, PT Tiga Putra Rahma Perkasa, serta laporan kuartal pertama 2026 yang sebelumnya melaporkan defisit modal Rp86,55 miliar. Dua anak usaha utama DFAM tetap sama seperti laporan sebelumnya, yaitu PT Dafam Mambo International di bisnis perhotelan Semarang dengan total aset Rp94,42 miliar dan kepemilikan DFAM 99,5 persen, serta PT Dafam Maju Bersama di bidang real estat Semarang dengan total aset Rp42,62 miliar dan kepemilikan DFAM 99 persen. Dokumen interim ini tidak menyebut perkembangan penyelesaian sengketa tersebut."
   ],
   "fotoAdegan": "Rows of unfinished housing units at a residential real estate project site in Central Java, overcast afternoon light, stacked construction materials nearby",
-  "takeaway": "Laporan kuartal ini condong negatif bagi DFAM, karena meski rugi bersihnya menyempit dibanding tahun lalu, kesenjangan antara utang jangka pendek dan aset lancarnya justru melebar dan arus kas dari operasi berbalik menjadi negatif, dua sinyal yang biasanya lebih diperhatikan pasar daripada angka rugi itu sendiri. Yang tersentuh adalah modal perusahaan atau ekuitas, yang susut hampir 40 persen hanya dalam tiga bulan menjadi Rp4,81 miliar, serta kemampuan bayar jangka pendek, karena utang yang jatuh tempo dalam setahun ke depan kini lebih besar Rp69,64 miliar dibanding kas dan aset yang gampang dicairkan, melebar dari kesenjangan Rp57,76 miliar pada akhir 2025. Pelebaran ini sebagian besar berasal dari utang bank jangka panjang yang kini sudah masuk kategori jatuh tempo dalam setahun, naik dari Rp28,63 miliar menjadi Rp38,10 miliar, sehingga tekanan pembayaran dalam waktu dekat makin besar. Yang perlu dipantau berikutnya adalah apakah DFAM mampu membayar atau memperpanjang utang bank sebesar Rp38,10 miliar yang kini jatuh tempo dalam setahun ke depan, serta apakah penyelesaian sengketa kerja sama operasi anak usahanya yang disebut dalam laporan tahunan sebelumnya sudah menunjukkan kemajuan, karena dokumen interim ini sendiri tidak menyebut tenggat atau perkembangan penyelesaiannya.",
+  "takeaway": "Laporan ini condong negatif bagi DFAM, karena dalam enam bulan ekuitas perusahaan nyaris habis dan rugi bersihnya justru melebar, berbeda dari tren membaik yang sempat terlihat pada kuartal pertama. Yang tersentuh adalah modal pemegang saham atau ekuitas, yang anjlok dari Rp7,99 miliar akhir 2025 menjadi Rp1,17 miliar pada akhir Juni 2026, serta utang bank yang jatuh tempo dalam setahun ke depan, yang melonjak jadi Rp71,65 miliar dari Rp28,63 miliar karena sebagian besar pinjaman jangka panjangnya kini sudah masuk kategori jatuh tempo dekat. Arus kas dari kegiatan operasional memang masih negatif Rp329,28 juta untuk enam bulan ini, tapi itu membaik dibanding kuartal pertama saja yang sudah minus Rp991,7 juta. Rugi bersih per saham dasar juga melebar menjadi Rp3,543 untuk enam bulan ini dari Rp0,952 pada periode yang sama tahun lalu, tanda beban kerugian yang makin besar dibagi ke tiap lembar saham. Yang perlu dipantau berikutnya adalah kemampuan DFAM membayar atau memperpanjang Rp71,65 miliar utang bank yang kini jatuh tempo dalam setahun, serta apakah penyelesaian sengketa kerja sama operasi anak usahanya, PT Dafam Maju Bersama, sudah menunjukkan kemajuan, karena dokumen interim ini pun tidak menyebut perkembangannya.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan Tahunan Auditan",
@@ -2822,9 +3140,15 @@ var ARTICLES = [
     "ringkas": "Laporan interim kuartal I 2026 menunjukkan ekuitas DFAM turun ke Rp4,81 miliar dan arus kas operasi negatif, meski rugi bersih mengecil dibanding tahun lalu.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-a84adc2b-040c-42f9-bc24-81c08c177d44-1/FinancialStatement-2026-I-DFAM.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+   },
+   {
+    "tanggal": "2026-12-18T15:05:57",
+    "ringkas": "Ekuitas DFAM anjlok ke Rp1,17 miliar dan rugi melebar jadi Rp6,81 miliar pada H1 2026, utang bank jatuh tempo setahun melonjak ke Rp71,65 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-7e531a17-6163-4cb5-89b3-80906510df1b-1/FinancialStatement-2026-II-DFAM.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
    }
   ],
-  "diperbarui": "2026-12-17T17:42:24"
+  "diperbarui": "2026-12-18T15:05:57"
  },
  {
   "slug": "bank-bjb-raih-predikat-badan-publik-informatif-dari-ki-jabar",

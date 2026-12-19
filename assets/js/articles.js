@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan",
+  "category": "Makroekonomi",
+  "title": "Pantauan Nataru: Harga Bapok Medan [Stabil], Ayam di Bawah Acuan",
+  "deck": "Wamendag Dyah Roro Esti memantau Pasar Sukaramai Medan jelang Nataru; harga bapok secara umum stabil, ayam dan bawang merah bahkan di bawah harga acuan.",
+  "image": "assets/img/pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-19T16:07:53.831Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/jelang-nataru-harga-dan-stok-bapok-kota-medan-terkendali",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Harga Bapok",
+   "Nataru 2026",
+   "Kota Medan",
+   "Epic Sale"
+  ],
+  "body": [
+   "Jelang libur Natal 2026 dan Tahun Baru 2027, Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri turun langsung ke Pasar Sukaramai, Kota Medan, Sumatra Utara, pada Sabtu (19/12), untuk mengecek harga dan stok bahan pokok. Kunjungan ini dilakukan bersama Badan Pangan Nasional, Bulog, dan pemerintah daerah Sumatra Utara, termasuk Wakil Gubernur Surya, sebagai bagian dari rangkaian pemantauan rutin menjelang musim libur akhir tahun ketika permintaan belanja rumah tangga biasanya melonjak. Hal ini penting bagi warga Medan karena kepastian pasokan dan harga menjelang Nataru ikut menentukan besarnya beban belanja keluarga menjelang perayaan.",
+   "Dari hasil peninjauan, harga sejumlah komoditas pokok di Pasar Sukaramai tercatat sebagai berikut: beras medium Rp15.000 per kilogram, beras premium Rp16.200 per kilogram, beras program SPHP atau stok pemerintah yang dijual lebih murah Rp12.600 per kilogram, minyak goreng kemasan MINYAKITA Rp15.700 per liter, daging ayam ras Rp33.000 per kilogram, daging sapi Rp140.000 per kilogram, telur ayam ras Rp28.000 per kilogram, bawang merah Rp32.000 per kilogram, cabai rawit merah Rp52.000 per kilogram, bawang putih honan atau kating Rp28.000 hingga Rp32.000 per kilogram, dan gula pasir Rp19.000 per kilogram. Kementerian Perdagangan menyebut harga ayam ras dan bawang merah berada di bawah harga acuan pemerintah, sementara pasokan MINYAKITA di Kota Medan dinilai mencukupi kebutuhan masyarakat.",
+   "Selain memantau pasar bahan pokok, Wamendag Roro juga meninjau program diskon belanja nasional Epic Sale yang digagas bersama Asosiasi Pengusaha Ritel Indonesia (APRINDO). Program ini sudah berjalan di Kota Medan sejak 16 Desember 2026 dan akan berlangsung hingga 3 Januari 2027, dengan potongan harga berkisar 30 sampai 50 persen di gerai ritel yang ikut serta. Kementerian Perdagangan menargetkan total transaksi program ini secara nasional dapat mencapai Rp30 triliun selama periode berjalan.",
+   "Sehari sebelumnya, Wamendag Roro juga mendatangi pelaku UMKM Kota Medan, PT Selera Pedas Nusantara, serta toko ritel Senghap 1881 yang memasarkan produk UMKM lokal, didampingi Wali Kota Medan Rico Tri Putra Bayu Waas. Pemilik PT Selera Pedas Nusantara, Rudy Yanto, menyebut dukungan Kementerian Perdagangan lewat penghargaan UKM Pangan Award 2026 serta kesempatan business matching pada Pameran Pangan Nusa 2026 membantu usahanya menjajaki pasar yang lebih luas, termasuk harapan menembus pasar Jabodetabek."
+  ],
+  "fotoAdegan": "Vendors stacking sacks of rice and crates of chili peppers at a bustling traditional market stall, shoppers browsing in early morning light",
+  "fotoSumber": "https://www.kemendag.go.id/albums/NwP1HohMlQTNiP6Q0nhmbHD4s87uoaH8qTkapHQr.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang konkret dari kunjungan ini adalah daftar harga di satu pasar pada satu hari, dan kepastian bahwa program diskon Epic Sale sudah berjalan di Medan dengan potongan 30 sampai 50 persen hingga 3 Januari 2027. Yang terdampak langsung adalah warga Medan yang berbelanja kebutuhan dapur jelang Nataru, serta pelaku ritel dan UMKM yang ikut program diskon atau mengandalkan promosi dari Kementerian Perdagangan. Namun data ini baru potret satu pasar menjelang liburan, belum menunjukkan apakah harga akan tetap stabil saat permintaan memuncak sekitar 24 Desember hingga 1 Januari, saat bahan pokok biasanya paling rawan naik. Yang akan memastikan apakah pemantauan semacam ini benar-benar menahan harga adalah laporan harga pada puncak liburan itu sendiri, serta apakah realisasi transaksi Epic Sale mendekati target Rp30 triliun setelah program ditutup pada 3 Januari 2027.",
+  "imageV": "mxum7y6x"
+ },
+ {
+  "slug": "baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun",
+  "category": "Energi",
+  "title": "Baterai Nikel Bisa Hemat Subsidi [Solar] Rp5,4 Triliun",
+  "deck": "Baterai nikel nasional berpotensi mengelektrifikasi kapal nelayan dan menghemat subsidi solar hingga Rp5,4 triliun per tahun, memperluas pasar industri baterai di luar kendaraan listrik.",
+  "image": "assets/img/baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-19T22:42:49+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484611-berkembangnya-industri-baterai-nasional-buka-peluang-elektrifikasi-kapal-nelayan",
+  "tags": [
+   "baterai",
+   "nikel",
+   "subsidi solar",
+   "kapal nelayan"
+  ],
+  "body": [
+   "Industri baterai nasional yang selama ini identik dengan mobil dan motor listrik mulai dilirik untuk kebutuhan lain, yaitu menggerakkan kapal nelayan. Badan Riset dan Inovasi Nasional (BRIN) bersama mitra industri telah membuat contoh awal baterai berbahan nikel jenis NMC berkekuatan 72 volt 55 ampere jam, dirancang untuk perahu kecil berukuran 2 sampai 5 GT. Dekan Fakultas Ekonomi dan Bisnis Universitas Muhammadiyah Malang, Wahyudi, menyebut langkah ini penting karena memperluas pasar baterai sekaligus menambah nilai tambah dari hilirisasi nikel.",
+   "Data Kementerian Kelautan dan Perikanan mencatat ada 821.352 unit kapal perikanan laut pada 2025, dengan rincian 191.192 unit kapal motor di bawah 5 GT dan 38.697 unit kapal berukuran 5 sampai 10 GT, sisanya perahu bermotor tempel atau tanpa motor. Sekitar 93 persen pelaku usaha perikanan adalah nelayan kecil dengan kapal di bawah 10 GT, yang selama ini bergantung pada solar bersubsidi seharga Rp6.800 per liter. Harga itu jauh di bawah biaya produksi solar yang sebenarnya, yaitu Rp18.600 per liter, dengan selisihnya ditanggung negara lewat anggaran subsidi energi.",
+   "Dengan asumsi satu kapal memakai 2.400 liter BBM per tahun, jika seluruh kapal motor di bawah 5 GT dikonversi ke baterai, penghematannya diperkirakan mencapai 459 juta liter BBM atau setara Rp5,4 triliun subsidi per tahun. Skenario yang lebih mungkin dalam jangka pendek, yaitu konversi 10 persen dari armada tersebut, hanya menghemat 46 juta liter BBM dan Rp540 miliar subsidi per tahun. Angka ini sekaligus menjadi gambaran kecil dibanding kuota solar bersubsidi nasional 2026 yang ditetapkan sebesar 20,27 juta kiloliter.",
+   "Direktur Utama Indonesia Battery Corporation (IBC), Aditya F. Arif, menyatakan baterai produksi dalam negeri sudah siap dipakai bukan hanya sebagai daya tambahan, tetapi juga sebagai penggerak utama kapal listrik. Untuk mendukung rencana ini, IBC bersama CATL dan Antam tengah membangun rantai pasok dari hulu ke hilir, mulai dari pengolahan bijih nikel menjadi bahan baku baterai di Halmahera, pabrik baterai Project Dragon di Karawang yang digarap sejak 2022, hingga unit penyimpan energi baterai berkapasitas 5,6 megawatt untuk mendukung pembangkit listrik tenaga surya."
+  ],
+  "fotoAdegan": "Wooden fishing boats docked along a busy Indonesian harbor at dawn, fishermen loading nets and fuel containers onto small boats",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/08/04/6890a13348cc8-ilustrasi-nelayan_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru sebatas kalkulasi potensi, bukan program yang sudah berjalan. BRIN memang sudah membuat contoh awal baterai nikel untuk perahu kecil, dan IBC bersama CATL serta Antam sudah punya pabrik baterai yang berjalan di Karawang dan fasilitas pengolahan nikel di Halmahera, tapi belum ada kebijakan atau anggaran pemerintah untuk benar-benar mengganti mesin solar kapal nelayan dengan baterai. Pihak yang paling kena dampak kalau rencana ini terwujud adalah nelayan kecil pemilik kapal di bawah 10 GT, yang jumlahnya 93 persen dari pelaku usaha perikanan dan selama ini sudah bergantung pada solar bersubsidi karena harga BBM yang sebenarnya jauh lebih mahal dari yang mereka bayar. Supaya tahu apakah rencana ini akan benar berjalan atau berhenti jadi wacana, yang perlu ditunggu adalah apakah KKP mengumumkan program dan anggaran konkret untuk membantu nelayan kecil beralih ke kapal baterai, sebab kapal jenis ini biasanya lebih mahal di awal dibanding kapal bermesin solar, padahal nelayan kecil saja sudah membutuhkan subsidi besar untuk BBM biasa.",
+  "imageV": "mxum7yvw"
+ },
+ {
   "slug": "bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton",
   "category": "BUMN",
   "title": "BULOG Sidak Pasar Bogor, Pastikan Stok Beras [4,1 Juta Ton]",
@@ -56,7 +111,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran ini bukan kesepakatan G20 itu sendiri, melainkan penegasan ulang target domestik Indonesia di forum internasional: penutupan 1.000 BUMN dengan tenggat Agustus 2027 dan pemangkasan 145 aturan distribusi pupuk. Yang terdampak langsung adalah BUMN beserta karyawannya yang berpotensi masuk daftar konsolidasi atau penutupan, pelaku usaha di rantai distribusi pupuk, dan UMKM yang disebut jadi sasaran perluasan akses pembiayaan dalam Doral Declaration. Dibawanya target BUMN ini ke panggung G20 mengarah ke pembacaan bahwa tenggat Agustus 2027 tetap dipegang pemerintah sebagai komitmen yang terukur, bukan sekadar wacana reformasi. Yang akan memastikan arah ini adalah laporan progres resmi dari Satgas Deregulasi atau Kementerian BUMN soal berapa banyak perusahaan yang sudah benar-benar dibubarkan atau digabung menjelang tenggat tersebut.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
@@ -85,7 +140,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah tarif. Begitu berlaku efektif 1 Januari 2027, 90,4 persen produk ekspor Indonesia ke Uni Eropa, termasuk sawit, tekstil, alas kaki, dan hasil pertanian, tidak lagi kena bea masuk, menggantikan fasilitas lama yang berakhir akhir tahun ini. Di sisi lain, tarif tambahan AS terhadap produk Indonesia dipatok maksimal 18 persen, dengan pengecualian khusus untuk sawit, karet, kopi, dan kakao. Yang paling merasakan dampaknya adalah eksportir sawit, tekstil, alas kaki, dan produk pertanian, termasuk UMKM dan pekerja industri padat karya yang memang disebut sebagai sasaran sosialisasi lanjutan oleh Kemenko Perekonomian. Pola yang terlihat adalah Indonesia sedang menyeimbangkan portofolio dagangnya agar tidak terlalu bergantung pada AS atau tiga negara Eropa saja, dan yang akan menentukan apakah proyeksi kenaikan ekspor 30 persen ke Uni Eropa benar-benar terwujud adalah data ekspor kuartal pertama 2027, begitu pemberlakuan sementara CEPA resmi berjalan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "bri-imbau-waspada-akun-palsu-di-media-sosial",

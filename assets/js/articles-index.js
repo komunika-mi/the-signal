@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan",
+  "category": "Makroekonomi",
+  "title": "Pantauan Nataru: Harga Bapok Medan [Stabil], Ayam di Bawah Acuan",
+  "deck": "Wamendag Dyah Roro Esti memantau Pasar Sukaramai Medan jelang Nataru; harga bapok secara umum stabil, ayam dan bawang merah bahkan di bawah harga acuan.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan.jpg",
+  "imageV": "mxum7y6x",
+  "tags": [
+   "Harga Bapok",
+   "Nataru 2026",
+   "Kota Medan",
+   "Epic Sale"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/jelang-nataru-harga-dan-stok-bapok-kota-medan-terkendali",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun",
+  "category": "Energi",
+  "title": "Baterai Nikel Bisa Hemat Subsidi [Solar] Rp5,4 Triliun",
+  "deck": "Baterai nikel nasional berpotensi mengelektrifikasi kapal nelayan dan menghemat subsidi solar hingga Rp5,4 triliun per tahun, memperluas pasar industri baterai di luar kendaraan listrik.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/baterai-nikel-bisa-hemat-subsidi-solar-rp5-4-triliun.jpg",
+  "imageV": "mxum7yvw",
+  "tags": [
+   "baterai",
+   "nikel",
+   "subsidi solar",
+   "kapal nelayan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484611-berkembangnya-industri-baterai-nasional-buka-peluang-elektrifikasi-kapal-nelayan"
+ },
+ {
   "slug": "bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton",
   "category": "BUMN",
   "title": "BULOG Sidak Pasar Bogor, Pastikan Stok Beras [4,1 Juta Ton]",
@@ -6497,38 +6532,6 @@ var ARTICLES = [
    "RUPSLB"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BYAN_E036_2d2b6128-a2df-43c0-a6e1-fb6eb2b78aa9-20261211164331.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-oppm-12-desember-delisting-rp970-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Pelunasan Obligasi OPPM 14 Desember: [Pokok] Rp970 Miliar Lunas",
-  "deck": "OPPM melunasi pokok empat seri obligasi dan sukuk senilai sekitar Rp970 miliar plus US$5,7 juta via KSEI pada 14 Desember 2026, sehari sebelum efek ini resmi delisting dari BEI.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OPPM",
-   "obligasi",
-   "pelunasan utang",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_OPPM_B012_8df2f348-7f44-47bb-925c-1063c0da6d24-20261211163751.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jatuh-tempo-obligasi-smii-rp600-miliar-delisting-bei-14-desember",
-  "category": "Aksi Korporasi",
-  "title": "Jatuh Tempo Obligasi SMII Rp600 Miliar: [Delisting] BEI 14 Desember",
-  "deck": "Obligasi Berkelanjutan III Sarana Multi Infrastruktur Tahap IV 2023 Seri B senilai Rp600 miliar jatuh tempo 14 Desember 2026 dan berhenti diperdagangkan di BEI.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMII",
-   "obligasi",
-   "jatuh tempo",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261211163740.pdf",
   "sourceLabel": "IDX"
  }
 ];

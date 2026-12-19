@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "n6rgrZAUj8M",
+  "title": "Kesiapsiagaan Posko Nataru ESDM 2026/2027",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Menteri ESDM Bahlil Lahadalia meresmikan posko nasional sektor energi untuk mengamankan pasokan BBM dan listrik selama periode Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena kesiapan pasokan energi memengaruhi kelancaran mobilitas dan aktivitas bisnis selama musim liburan."
+ },
+ {
   "id": "L7QIc6dnwD0",
   "title": "Penumpang Bandara Soekarno-Hatta Diprediksi Naik 3,2 Persen",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Siang",
   "summary": "Badan Riset dan Inovasi Nasional (BRIN) menggelar Indonesia Innovation Summit and Expo 2026 di ICE BSD, Tangerang, pada 10 hingga 13 Desember, mengusung tema percepatan inovasi.",
   "takeaway": "Ajang ini relevan bagi pembaca ekonomi karena menggambarkan arah kebijakan riset dan inovasi yang berpotensi mendorong daya saing industri dalam negeri."
- },
- {
-  "id": "ZDlkBRJd2VQ",
-  "title": "382 Ribu Tiket KA Daop 1 Jakarta Terjual Jelang Nataru",
-  "category": "BUMN",
-  "program": "AKIP",
-  "summary": "PT KAI Daop 1 Jakarta mencatat 382.700 tiket kereta jarak jauh terjual untuk masa Angkutan Nataru 2026/2027, atau sekitar 45 persen dari total kapasitas yang disediakan.",
-  "takeaway": "Data penjualan tiket ini menjadi indikator awal permintaan transportasi publik jelang libur akhir tahun sekaligus kinerja bisnis BUMN perkeretaapian."
  }
 ];

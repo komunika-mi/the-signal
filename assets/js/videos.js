@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "n6rgrZAUj8M",
+  "title": "Kesiapsiagaan Posko Nataru ESDM 2026/2027",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Menteri ESDM Bahlil Lahadalia meresmikan posko nasional sektor energi untuk mengamankan pasokan BBM dan listrik selama periode Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena kesiapan pasokan energi memengaruhi kelancaran mobilitas dan aktivitas bisnis selama musim liburan.",
+  "terbit": "2026-12-19T13:57:38+00:00"
+ },
+ {
   "id": "L7QIc6dnwD0",
   "title": "Penumpang Bandara Soekarno-Hatta Diprediksi Naik 3,2 Persen",
   "category": "Industri",

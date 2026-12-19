@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan paling konkret ada pada aturan free float yang naik dari 7,5 persen menjadi 15 persen, artinya emiten wajib melepas lebih banyak sahamnya ke publik dibanding sebelumnya, ditambah kewajiban membuka identitas pemegang saham di atas 1 persen dan perincian kategori investor dari 9 jadi 39 kelompok. Yang langsung terdampak adalah pemegang saham pengendali di perusahaan tercatat yang porsi sahamnya di pasar masih di bawah 15 persen, karena mereka harus melepas tambahan saham atau menghadapi konsekuensi dari bursa. Program perlindungan untuk kelompok kelas menengah desil lima sampai delapan masih sebatas rencana, Kemenko Perekonomian baru menyebut sedang merancang bentuknya tanpa rincian skema bantuan atau anggaran. Rilis ini juga belum menyebut sejak kapan aturan free float baru ini berlaku efektif dan berapa lama masa transisi bagi emiten lama, sehingga arah penegakannya baru akan terlihat jelas lewat aturan turunan dari OJK dan BEI yang mestinya menyusul.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26",

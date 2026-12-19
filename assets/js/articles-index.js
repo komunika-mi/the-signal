@@ -5,12 +5,28 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "g20-sepakati-doral-declaration-ri-tegaskan-target-tutup-1-000-bumn",
+  "category": "Global",
+  "title": "G20 Sepakati Doral Declaration, RI Tegaskan Target Tutup [1.000] BUMN",
+  "deck": "Pemimpin G20 di Miami sepakati Doral Declaration soal pertumbuhan ekonomi, energi, dan inovasi, sementara Presiden Prabowo Subianto memaparkan target penutupan 1.000 BUMN hingga Agustus 2027.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "G20",
+   "Doral Declaration",
+   "BUMN",
+   "Deregulasi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7314/ktt-g20-miami-2026-hasilkan-doral-declaration-dorong-pertumbuhan-ekonomi-ketahanan-energi-dan-inovasi",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
   "category": "Global",
   "title": "RI Rampungkan Kesepakatan Dagang dengan AS dan [Uni Eropa]",
   "deck": "Indonesia menandatangani amendemen perjanjian dagang dengan AS dan mendapat persetujuan Parlemen Eropa untuk IEU-CEPA dan IEU-IPA, membuka tarif 0 persen bagi 90,4 persen produk ekspor ke Uni Eropa mulai 2027.",
   "date": "19 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "IEU-CEPA",
    "tarif AS",
@@ -2051,7 +2067,7 @@ var ARTICLES = [
   "title": "Parlemen Eropa [Sahkan] Perjanjian Dagang RI-UE, Berlaku 2027",
   "deck": "Parlemen Eropa meloloskan IEU-CEPA dan IPA dengan dukungan mayoritas, membuka jalan perjanjian dagang dan investasi RI-UE berlaku mulai 1 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -3326,7 +3342,7 @@ var ARTICLES = [
   "title": "Indonesia-AS Tandatangani [Amendemen] Perjanjian Dagang",
   "deck": "Di sela KTT G20 Miami, Indonesia dan AS merevisi perjanjian dagang resiprokal untuk merespons ancaman tarif tambahan yang diusulkan USTR akhir November 2026.",
   "date": "16 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "perdagangan",
    "tarif",
@@ -4694,7 +4710,7 @@ var ARTICLES = [
   "title": "RI-AS Sepakati Kerja Sama [USD3,4 Miliar] di G20 Miami",
   "deck": "Indonesia dan Amerika Serikat menyepakati tujuh proyek kerja sama senilai USD3,4 miliar di sela KTT G20 Miami, mencakup energi, teknologi, siber, SDM, dan pertahanan.",
   "date": "14 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "G20 Miami",
    "Indonesia-AS",
@@ -6308,7 +6324,7 @@ var ARTICLES = [
   "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
   "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
   "date": "11 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
+  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
   "tags": [
    "G20 Miami",
    "Airlangga Hartarto",
@@ -6511,22 +6527,6 @@ var ARTICLES = [
    "Humpuss Maritim"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_756759df-6fdf-4e57-ab4a-10a684d35b57-20261211154940.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-pnlf-17-desember-laba-bersih-naik-4-63-ke-q3-2026",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose PNLF 17 Desember: [Laba Bersih] Naik 4,63% ke Q3 2026",
-  "deck": "Panin Financial memaparkan kinerja Januari-September 2026 dalam Public Expose 17 Desember 2026: aset turun 1,67% tapi laba bersih naik 4,63% menjadi Rp2,68 triliun.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PNLF",
-   "Panin Financial",
-   "Public Expose",
-   "Laporan Keuangan Q3 2026"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNLF_E003_62104fb0-c2fa-4547-b135-d5e237637fda-20261211154936.pdf",
   "sourceLabel": "IDX"
  }
 ];

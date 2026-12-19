@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
+  "category": "Global",
+  "title": "RI Rampungkan Kesepakatan Dagang dengan AS dan [Uni Eropa]",
+  "deck": "Indonesia menandatangani amendemen perjanjian dagang dengan AS dan mendapat persetujuan Parlemen Eropa untuk IEU-CEPA dan IEU-IPA, membuka tarif 0 persen bagi 90,4 persen produk ekspor ke Uni Eropa mulai 2027.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/global-pelabuhan.jpg",
+  "tags": [
+   "IEU-CEPA",
+   "tarif AS",
+   "Uni Eropa",
+   "ekspor"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7313/amankan-dua-kesepakatan-strategis-dengan-as-dan-uni-eropa-indonesia-perluas-akses-pasar-dan-perkuat-daya-saing-ekonomi",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "bri-imbau-waspada-akun-palsu-di-media-sosial",
+  "category": "Perbankan",
+  "title": "BRI Imbau Waspada Akun [Palsu] di Media Sosial",
+  "deck": "BRI mengingatkan nasabah agar tidak mudah percaya akun medsos yang mencatut nama BRImo Festival, layanan bantuan nasabah, dan KUR untuk menipu korban.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/bri-imbau-waspada-akun-palsu-di-media-sosial.jpg",
+  "imageV": "mxu7a1qs",
+  "tags": [
+   "BRI",
+   "penipuan digital",
+   "media sosial",
+   "KUR"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484545-bri-imbau-masyarakat-waspadai-akun-palsu-dan-penipuan-di-media-sosial"
+ },
+ {
   "slug": "syarat-free-float-saham-naik-jadi-15-persen",
   "category": "Pasar Modal",
   "title": "Syarat Free Float Saham Naik Jadi [15] Persen",
@@ -2018,7 +2051,7 @@ var ARTICLES = [
   "title": "Parlemen Eropa [Sahkan] Perjanjian Dagang RI-UE, Berlaku 2027",
   "deck": "Parlemen Eropa meloloskan IEU-CEPA dan IPA dengan dukungan mayoritas, membuka jalan perjanjian dagang dan investasi RI-UE berlaku mulai 1 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/global-pelabuhan.jpg",
+  "image": "assets/img/kapal-batubara.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -3293,7 +3326,7 @@ var ARTICLES = [
   "title": "Indonesia-AS Tandatangani [Amendemen] Perjanjian Dagang",
   "deck": "Di sela KTT G20 Miami, Indonesia dan AS merevisi perjanjian dagang resiprokal untuk merespons ancaman tarif tambahan yang diusulkan USTR akhir November 2026.",
   "date": "16 Desember 2026",
-  "image": "assets/img/kapal-batubara.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "perdagangan",
    "tarif",
@@ -4661,7 +4694,7 @@ var ARTICLES = [
   "title": "RI-AS Sepakati Kerja Sama [USD3,4 Miliar] di G20 Miami",
   "deck": "Indonesia dan Amerika Serikat menyepakati tujuh proyek kerja sama senilai USD3,4 miliar di sela KTT G20 Miami, mencakup energi, teknologi, siber, SDM, dan pertahanan.",
   "date": "14 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "G20 Miami",
    "Indonesia-AS",
@@ -6275,7 +6308,7 @@ var ARTICLES = [
   "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
   "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
   "date": "11 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
+  "image": "assets/img/teknologi-logistik.jpg",
   "tags": [
    "G20 Miami",
    "Airlangga Hartarto",
@@ -6494,38 +6527,6 @@ var ARTICLES = [
    "Laporan Keuangan Q3 2026"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PNLF_E003_62104fb0-c2fa-4547-b135-d5e237637fda-20261211154936.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-miti-16-des-laba-bersih-turun-98-jadi-rp0-18-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MITI 16 Des: [Laba Bersih] Turun 98% Jadi Rp0,18 Miliar",
-  "deck": "Laba bersih Mitra Investindo turun 98% jadi Rp0,18 miliar pada kuartal III 2026, materi public expose tahunan dipaparkan 16 Desember.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MITI",
-   "Mitra Investindo",
-   "Public Expose",
-   "Proyek Silika"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MITI_E003_33d35737-2e54-4133-86bf-cad11b15688f-20261211154901.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-bold-9-des-ditolak-perpanjangan-pokok-obligasi-ii",
-  "category": "Aksi Korporasi",
-  "title": "RUPO BOLD 9 Des: [Ditolak] Perpanjangan Pokok Obligasi II",
-  "deck": "Pemegang Obligasi II BUMA Tahun 2024 menolak usulan perpanjangan jatuh tempo pokok dan penurunan bunga, hanya menyetujui pengesampingan rasio utang untuk tahun buku 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "Obligasi",
-   "RUPO",
-   "BUMA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_7aa80064-3782-4f89-b4e0-eba84d39928e-20261211154254.pdf",
   "sourceLabel": "IDX"
  }
 ];

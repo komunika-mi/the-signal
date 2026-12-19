@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "r659zymmdTs",
+  "title": "Perlengkapan Koperasi Desa Merah Putih Tiba di Banjarmasin",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Kapal TNI Angkatan Darat mengangkut perlengkapan untuk Koperasi Desa/Kelurahan Merah Putih tiba di Banjarmasin guna mendukung program koperasi di Kalimantan Selatan dan Kalimantan Tengah.",
+  "takeaway": "Menunjukkan progres distribusi fasilitas program koperasi desa yang menjadi salah satu andalan kebijakan ekonomi kerakyatan pemerintah."
+ },
+ {
+  "id": "gooHZatOsvA",
+  "title": "Harga Tepung Tapioka di Surabaya Terus Melonjak",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Harga tepung tapioka di Surabaya terus naik dan dikeluhkan warga karena dinilai mengganggu stabilitas usaha mikro, kecil, dan menengah setempat.",
+  "takeaway": "Kenaikan harga bahan baku ini penting dipantau karena berdampak langsung pada biaya produksi pelaku UMKM."
+ },
+ {
+  "id": "wS1IpfkEoS8",
+  "title": "Bahlil Beri Sinyal Harga BBM Disesuaikan pada 2027",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Menteri ESDM Bahlil Lahadalia memberi sinyal adanya peluang penyesuaian harga bahan bakar minyak pada 2027.",
+  "takeaway": "Sinyal penyesuaian harga BBM relevan bagi pembaca ekonomi karena berpotensi memengaruhi biaya hidup dan ongkos produksi industri."
+ },
+ {
   "id": "Z9mMhARnYEQ",
   "title": "Pangdam Bukit Barisan Tinjau Koperasi Desa Merah Putih",
   "category": "UMKM",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Pemerintah Kota Yogyakarta menjadikan Koperasi Kelurahan Merah Putih Giwangan sebagai proyek percontohan pengembangan koperasi di tingkat kelurahan.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut model penguatan koperasi dan UMKM berbasis kelurahan yang bisa direplikasi daerah lain."
- },
- {
-  "id": "B3dvHfUMjoE",
-  "title": "Senat AS Sepakati Anggaran Sementara, Cegah Penutupan Pemerintah",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Senat Amerika Serikat menyepakati anggaran sementara untuk mencegah penghentian operasional pemerintah yang sempat membayangi negara itu.",
-  "takeaway": "Kebijakan fiskal AS lazim memengaruhi arus modal dan pasar keuangan global, termasuk Indonesia."
- },
- {
-  "id": "vvHkVfCqzOM",
-  "title": "Krisis Energi, Iran Kembali Tutup Sekolah dan Kantor Pemerintah",
-  "category": "Energi",
-  "program": "OneNews Update",
-  "summary": "Pemerintah Iran kembali meliburkan sekolah dan kantor pemerintahan hingga 21 Desember 2026 guna menekan konsumsi energi di tengah krisis pasokan.",
-  "takeaway": "Krisis energi di Iran relevan sebagai indikator tekanan pasokan yang bisa berdampak pada harga energi global."
- },
- {
-  "id": "Setu7l3qNRg",
-  "title": "Harga Sejumlah Bahan Pangan di Berbagai Daerah Terus Naik",
-  "category": "Makroekonomi",
-  "program": "AKAP",
-  "summary": "Harga sejumlah bahan pangan di berbagai daerah masih tinggi. Badan Pangan Nasional menyebut kenaikan harga di tingkat konsumen bukan karena masalah produksi, melainkan faktor lain dalam rantai distribusi.",
-  "takeaway": "Pergerakan harga pangan berkaitan langsung dengan inflasi dan daya beli masyarakat, dua indikator yang selalu dipantau pembaca ekonomi."
  }
 ];

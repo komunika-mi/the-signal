@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "r659zymmdTs",
+  "title": "Perlengkapan Koperasi Desa Merah Putih Tiba di Banjarmasin",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Kapal TNI Angkatan Darat mengangkut perlengkapan untuk Koperasi Desa/Kelurahan Merah Putih tiba di Banjarmasin guna mendukung program koperasi di Kalimantan Selatan dan Kalimantan Tengah.",
+  "takeaway": "Menunjukkan progres distribusi fasilitas program koperasi desa yang menjadi salah satu andalan kebijakan ekonomi kerakyatan pemerintah.",
+  "terbit": "2026-12-19T06:15:27+00:00"
+ },
+ {
+  "id": "gooHZatOsvA",
+  "title": "Harga Tepung Tapioka di Surabaya Terus Melonjak",
+  "category": "UMKM",
+  "program": "Kabar Siang",
+  "summary": "Harga tepung tapioka di Surabaya terus naik dan dikeluhkan warga karena dinilai mengganggu stabilitas usaha mikro, kecil, dan menengah setempat.",
+  "takeaway": "Kenaikan harga bahan baku ini penting dipantau karena berdampak langsung pada biaya produksi pelaku UMKM.",
+  "terbit": "2026-12-19T06:10:06+00:00"
+ },
+ {
+  "id": "wS1IpfkEoS8",
+  "title": "Bahlil Beri Sinyal Harga BBM Disesuaikan pada 2027",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Menteri ESDM Bahlil Lahadalia memberi sinyal adanya peluang penyesuaian harga bahan bakar minyak pada 2027.",
+  "takeaway": "Sinyal penyesuaian harga BBM relevan bagi pembaca ekonomi karena berpotensi memengaruhi biaya hidup dan ongkos produksi industri.",
+  "terbit": "2026-12-19T06:00:38+00:00"
+ },
+ {
   "id": "Z9mMhARnYEQ",
   "title": "Pangdam Bukit Barisan Tinjau Koperasi Desa Merah Putih",
   "category": "UMKM",

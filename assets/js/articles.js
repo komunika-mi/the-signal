@@ -111,7 +111,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran ini bukan kesepakatan G20 itu sendiri, melainkan penegasan ulang target domestik Indonesia di forum internasional: penutupan 1.000 BUMN dengan tenggat Agustus 2027 dan pemangkasan 145 aturan distribusi pupuk. Yang terdampak langsung adalah BUMN beserta karyawannya yang berpotensi masuk daftar konsolidasi atau penutupan, pelaku usaha di rantai distribusi pupuk, dan UMKM yang disebut jadi sasaran perluasan akses pembiayaan dalam Doral Declaration. Dibawanya target BUMN ini ke panggung G20 mengarah ke pembacaan bahwa tenggat Agustus 2027 tetap dipegang pemerintah sebagai komitmen yang terukur, bukan sekadar wacana reformasi. Yang akan memastikan arah ini adalah laporan progres resmi dari Satgas Deregulasi atau Kementerian BUMN soal berapa banyak perusahaan yang sudah benar-benar dibubarkan atau digabung menjelang tenggat tersebut.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",

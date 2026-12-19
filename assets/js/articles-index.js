@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "syarat-free-float-saham-naik-jadi-15-persen",
+  "category": "Pasar Modal",
+  "title": "Syarat Free Float Saham Naik Jadi [15] Persen",
+  "deck": "Pemerintah menaikkan ketentuan free float emiten dari 7,5 persen menjadi 15 persen sebagai bagian reformasi pasar modal, sembari menyiapkan program baru untuk kelompok kelas menengah pada 2027.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/pasar-modal.jpg",
+  "tags": [
+   "pasar modal",
+   "free float",
+   "investasi",
+   "kelas menengah"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7312/pemerintah-perkuat-investasi-reformasi-pasar-modal-dan-perlindungan-kelas-menengah-menuju-2027",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26",
+  "category": "Bisnis",
+  "title": "Pendapatan VKTR [Naik] 49% Jadi Rp1,06 Triliun di 9M26",
+  "deck": "VKTR bukukan pendapatan Rp1,06 triliun pada 9M26, naik 49 persen dibanding tahun lalu, ditopang penjualan EV dan manufaktur komponen.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26.jpg",
+  "imageV": "mxtzpm4s",
+  "tags": [
+   "VKTR",
+   "kendaraan listrik",
+   "laporan keuangan",
+   "manufaktur otomotif"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484515-kontribusi-kendaraan-listrik-meningkat-vktr-bukukan-pendapatan-rp106-triliun-pada-9m26"
+ },
+ {
   "slug": "harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Turun] Rp15.000 Jadi Rp2.458.000/Gram",
@@ -6242,7 +6275,7 @@ var ARTICLES = [
   "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
   "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
   "date": "11 Desember 2026",
-  "image": "assets/img/pasar-modal.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "G20 Miami",
    "Airlangga Hartarto",
@@ -6493,38 +6526,6 @@ var ARTICLES = [
    "BUMA"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BOLD_E019_7aa80064-3782-4f89-b4e0-eba84d39928e-20261211154254.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "imfi-siapkan-rp2-18-triliun-pelunasan-obligasi-jatuh-tempo-4-maret-2027",
-  "category": "Aksi Korporasi",
-  "title": "IMFI Siapkan Rp2,18 Triliun, [Pelunasan] Obligasi Jatuh Tempo 4 Maret 2027",
-  "deck": "Perseroan menyatakan sudah menyiapkan dana Rp2,18 triliun untuk melunasi pokok dan bunga ke-4 Obligasi Berkelanjutan VI Seri A yang jatuh tempo 4 Maret 2027.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IMFI",
-   "Indomobil Finance",
-   "obligasi",
-   "pelunasan utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IMFI_E019_4ee9cfef-e610-4639-a5a8-c05fd5215105-20261211154240.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "port-jawab-bursa-soal-volatilitas-saham-tak-ada-informasi-material",
-  "category": "Aksi Korporasi",
-  "title": "PORT Jawab Bursa soal Volatilitas Saham: [Tak Ada] Informasi Material",
-  "deck": "Menjawab surat BEI No. S-15096/BEI.PP2/12-2026, PT Nusantara Pelabuhan Handal menyatakan tidak ada fakta material, rencana aksi korporasi, maupun rencana pemegang saham utama yang bisa menjelaskan gejolak harga sahamnya.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PORT",
-   "Bursa Efek Indonesia",
-   "volatilitas saham",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PORT_E023A_627eea9a-07f9-43e3-b3f3-18d9f82e5a8b-20261211150946.pdf",
   "sourceLabel": "IDX"
  }
 ];

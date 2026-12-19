@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "L7QIc6dnwD0",
+  "title": "Penumpang Bandara Soekarno-Hatta Diprediksi Naik 3,2 Persen",
+  "category": "Industri",
+  "program": "AKIM",
+  "summary": "Jelang libur Natal 2026 dan Tahun Baru 2027, pergerakan penumpang pesawat di Bandara Internasional Soekarno-Hatta mulai meningkat dan diperkirakan naik hingga 3,2 persen.",
+  "takeaway": "Data kenaikan arus penumpang ini jadi indikator awal aktivitas bisnis transportasi udara dan sektor pariwisata selama musim libur akhir tahun.",
+  "terbit": "2026-12-19T13:16:23+00:00"
+ },
+ {
   "id": "r659zymmdTs",
   "title": "Perlengkapan Koperasi Desa Merah Putih Tiba di Banjarmasin",
   "category": "UMKM",

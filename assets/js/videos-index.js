@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "L7QIc6dnwD0",
+  "title": "Penumpang Bandara Soekarno-Hatta Diprediksi Naik 3,2 Persen",
+  "category": "Industri",
+  "program": "AKIM",
+  "summary": "Jelang libur Natal 2026 dan Tahun Baru 2027, pergerakan penumpang pesawat di Bandara Internasional Soekarno-Hatta mulai meningkat dan diperkirakan naik hingga 3,2 persen.",
+  "takeaway": "Data kenaikan arus penumpang ini jadi indikator awal aktivitas bisnis transportasi udara dan sektor pariwisata selama musim libur akhir tahun."
+ },
+ {
   "id": "r659zymmdTs",
   "title": "Perlengkapan Koperasi Desa Merah Putih Tiba di Banjarmasin",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "AKIP",
   "summary": "PT KAI Daop 1 Jakarta mencatat 382.700 tiket kereta jarak jauh terjual untuk masa Angkutan Nataru 2026/2027, atau sekitar 45 persen dari total kapasitas yang disediakan.",
   "takeaway": "Data penjualan tiket ini menjadi indikator awal permintaan transportasi publik jelang libur akhir tahun sekaligus kinerja bisnis BUMN perkeretaapian."
- },
- {
-  "id": "IDgxNb-55lk",
-  "title": "Koperasi Merah Putih Giwangan Jadi Proyek Percontohan",
-  "category": "UMKM",
-  "program": "Kabar Utama",
-  "summary": "Pemerintah Kota Yogyakarta menjadikan Koperasi Kelurahan Merah Putih Giwangan sebagai proyek percontohan pengembangan koperasi di tingkat kelurahan.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut model penguatan koperasi dan UMKM berbasis kelurahan yang bisa direplikasi daerah lain."
  }
 ];

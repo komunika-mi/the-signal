@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton",
+  "category": "BUMN",
+  "title": "BULOG Sidak Pasar Bogor, Pastikan Stok Beras [4,1 Juta Ton]",
+  "deck": "BULOG sidak Pasar Kebun Kembang di Bogor jelang Nataru, pastikan stok 4,1 juta ton beras dan gandakan distribusi ke Jabodetabek jadi dua kali sepekan.",
+  "image": "assets/img/bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-19T13:17:51.227Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/19/sidak-ke-pasar-bogor-naik-krl-dirut-bulog-pastikan-pangan-stabil-jelang-nataru/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Pangan",
+   "Nataru",
+   "Harga Pangan"
+  ],
+  "body": [
+   "Menjelang libur Natal 2026 dan Tahun Baru 2027, Perum BULOG turun langsung memeriksa kondisi pasar tradisional di Bogor, Jawa Barat, Sabtu (19/12). Direktur Utama BULOG Ahmad Rizal Ramdhani mendatangi Pasar Kebun Kembang menggunakan KRL dari Jakarta, didampingi Wali Kota Bogor Dedie A. Rachim serta unsur Satgas Pangan dan TNI. Kunjungan ini merupakan pemantauan rutin yang biasa dilakukan BULOG setiap kali permintaan pangan diperkirakan melonjak jelang hari besar.",
+   "Dari pengecekan itu, harga beras di pasar tersebut tercatat stabil, dengan beras kualitas medium sekitar Rp12.500 per kilogram dan beras premium Rp14.900 per kilogram. Rizal menyebut stok beras nasional BULOG saat ini mencapai 4,1 juta ton yang tersebar di gudang-gudang di seluruh Indonesia, jumlah yang menurutnya cukup untuk menjaga pasokan selama musim liburan. Harga komoditas lain di pasar itu juga relatif terkendali: telur ayam Rp28.000-30.000 per kilogram, bawang merah sekitar Rp35.000 per kilogram, bawang putih sekitar Rp30.000 per kilogram, daging sapi Rp140.000 per kilogram, dan daging ayam Rp35.000-38.000 per kilogram. Satu komoditas yang masih naik turun adalah cabai merah keriting, yang menurut Rizal terdampak musim hujan yang mengganggu hasil panen.",
+   "Selain memantau harga, BULOG juga memperkuat distribusi beras dan minyak goreng kemasan Minyakita menjelang Natal, dengan perhatian khusus ke wilayah yang kebutuhannya tinggi saat perayaan itu, yaitu Papua, Nusa Tenggara Timur, Maluku, Maluku Utara, dan Sulawesi Utara. Untuk Jabodetabek, termasuk Bogor, Tangerang, dan Bekasi, frekuensi pengiriman beras dan Minyakita yang semula sekali sepekan dinaikkan menjadi dua kali sepekan menjelang Natal, untuk mengantisipasi kekurangan stok di tingkat distributor dan pengecer.",
+   "Wali Kota Bogor Dedie A. Rachim menyebut hasil peninjauan menunjukkan sejumlah bahan pokok, seperti beras SPHP (beras program stabilisasi harga milik BULOG), daging sapi, daging ayam, dan telur, masih tersedia dengan harga terjangkau di Pasar Kebun Kembang. Ia berharap pasokan Minyakita dan beras SPHP di Bogor tetap menjadi prioritas seiring naiknya kebutuhan masyarakat menjelang Natal dan Tahun Baru. Rizal menambahkan, BULOG terus berkoordinasi dengan Kementerian Perdagangan dan Kementerian Pertanian agar pasokan cabai bisa ditingkatkan dan harganya kembali turun."
+  ],
+  "fotoAdegan": "Vendors arranging sacks of rice and crates of fresh vegetables at a busy traditional Indonesian market stall, morning light",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-12.11.49.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Perubahan paling konkret dari kunjungan ini bukan soal stok beras yang memang selalu disebut besar menjelang hari besar, melainkan keputusan BULOG menggandakan jadwal pengiriman beras dan Minyakita ke Jabodetabek, dari sekali menjadi dua kali sepekan, khusus menjelang Natal. Yang terkena dampak langsung adalah distributor dan pedagang eceran di Jakarta, Bogor, Tangerang, dan Bekasi, serta pembeli di sejumlah daerah luar Jawa seperti Papua, NTT, Maluku, dan Sulawesi Utara yang jadi prioritas pasokan BULOG selama Natal. Pola seperti ini berulang setiap menjelang Nataru, jadi lebih tepat dibaca sebagai respons operasional musiman ketimbang kebijakan baru yang permanen. Satu titik lemah yang justru diakui sendiri oleh BULOG adalah harga cabai merah keriting yang masih naik turun akibat musim hujan, meski sudah ada koordinasi dengan Kementerian Perdagangan dan Kementerian Pertanian. Yang akan menentukan apakah langkah ini cukup adalah apakah harga cabai dan pasokan di pasar-pasar Jabodetabek benar-benar terjaga saat puncak belanja menjelang 25 Desember, bukan sekadar angka stok di gudang BULOG.",
+  "imageV": "mxug38l9"
+ },
+ {
   "slug": "g20-sepakati-doral-declaration-ri-tegaskan-target-tutup-1-000-bumn",
   "category": "Global",
   "title": "G20 Sepakati Doral Declaration, RI Tegaskan Target Tutup [1.000] BUMN",
@@ -28,7 +56,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran ini bukan kesepakatan G20 itu sendiri, melainkan penegasan ulang target domestik Indonesia di forum internasional: penutupan 1.000 BUMN dengan tenggat Agustus 2027 dan pemangkasan 145 aturan distribusi pupuk. Yang terdampak langsung adalah BUMN beserta karyawannya yang berpotensi masuk daftar konsolidasi atau penutupan, pelaku usaha di rantai distribusi pupuk, dan UMKM yang disebut jadi sasaran perluasan akses pembiayaan dalam Doral Declaration. Dibawanya target BUMN ini ke panggung G20 mengarah ke pembacaan bahwa tenggat Agustus 2027 tetap dipegang pemerintah sebagai komitmen yang terukur, bukan sekadar wacana reformasi. Yang akan memastikan arah ini adalah laporan progres resmi dari Satgas Deregulasi atau Kementerian BUMN soal berapa banyak perusahaan yang sudah benar-benar dibubarkan atau digabung menjelang tenggat tersebut.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
@@ -57,7 +85,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah tarif. Begitu berlaku efektif 1 Januari 2027, 90,4 persen produk ekspor Indonesia ke Uni Eropa, termasuk sawit, tekstil, alas kaki, dan hasil pertanian, tidak lagi kena bea masuk, menggantikan fasilitas lama yang berakhir akhir tahun ini. Di sisi lain, tarif tambahan AS terhadap produk Indonesia dipatok maksimal 18 persen, dengan pengecualian khusus untuk sawit, karet, kopi, dan kakao. Yang paling merasakan dampaknya adalah eksportir sawit, tekstil, alas kaki, dan produk pertanian, termasuk UMKM dan pekerja industri padat karya yang memang disebut sebagai sasaran sosialisasi lanjutan oleh Kemenko Perekonomian. Pola yang terlihat adalah Indonesia sedang menyeimbangkan portofolio dagangnya agar tidak terlalu bergantung pada AS atau tiga negara Eropa saja, dan yang akan menentukan apakah proyeksi kenaikan ekspor 30 persen ke Uni Eropa benar-benar terwujud adalah data ekspor kuartal pertama 2027, begitu pemberlakuan sementara CEPA resmi berjalan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "bri-imbau-waspada-akun-palsu-di-media-sosial",
@@ -112,7 +140,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Perubahan paling konkret ada pada aturan free float yang naik dari 7,5 persen menjadi 15 persen, artinya emiten wajib melepas lebih banyak sahamnya ke publik dibanding sebelumnya, ditambah kewajiban membuka identitas pemegang saham di atas 1 persen dan perincian kategori investor dari 9 jadi 39 kelompok. Yang langsung terdampak adalah pemegang saham pengendali di perusahaan tercatat yang porsi sahamnya di pasar masih di bawah 15 persen, karena mereka harus melepas tambahan saham atau menghadapi konsekuensi dari bursa. Program perlindungan untuk kelompok kelas menengah desil lima sampai delapan masih sebatas rencana, Kemenko Perekonomian baru menyebut sedang merancang bentuknya tanpa rincian skema bantuan atau anggaran. Rilis ini juga belum menyebut sejak kapan aturan free float baru ini berlaku efektif dan berapa lama masa transisi bagi emiten lama, sehingga arah penegakannya baru akan terlihat jelas lewat aturan turunan dari OJK dan BEI yang mestinya menyusul.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pendapatan-vktr-naik-49-jadi-rp1-06-triliun-di-9m26",

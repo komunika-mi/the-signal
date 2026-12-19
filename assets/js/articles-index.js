@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton",
+  "category": "BUMN",
+  "title": "BULOG Sidak Pasar Bogor, Pastikan Stok Beras [4,1 Juta Ton]",
+  "deck": "BULOG sidak Pasar Kebun Kembang di Bogor jelang Nataru, pastikan stok 4,1 juta ton beras dan gandakan distribusi ke Jabodetabek jadi dua kali sepekan.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/bulog-sidak-pasar-bogor-pastikan-stok-beras-4-1-juta-ton.jpg",
+  "imageV": "mxug38l9",
+  "tags": [
+   "BULOG",
+   "Pangan",
+   "Nataru",
+   "Harga Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/19/sidak-ke-pasar-bogor-naik-krl-dirut-bulog-pastikan-pangan-stabil-jelang-nataru/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
   "slug": "g20-sepakati-doral-declaration-ri-tegaskan-target-tutup-1-000-bumn",
   "category": "Global",
   "title": "G20 Sepakati Doral Declaration, RI Tegaskan Target Tutup [1.000] BUMN",
@@ -6511,22 +6529,6 @@ var ARTICLES = [
    "delisting"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SMII_B012_8d68252d-6ebc-4c10-97cb-89039b15665b-20261211163740.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "humi-ekspansi-armada-target-61-kapal-di-2026-naik-15-1",
-  "category": "Aksi Korporasi",
-  "title": "HUMI [Ekspansi] Armada: Target 61 Kapal di 2026, Naik 15,1%",
-  "deck": "HUMI menambah kapal Sinar Agra lewat MATRANS, menargetkan 61 unit armada pada akhir 2026, naik 15,1% dari 53 unit pada 2025.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HUMI",
-   "ekspansi armada",
-   "oil and chemical tanker",
-   "Humpuss Maritim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HUMI_E019_756759df-6fdf-4e57-ab4a-10a684d35b57-20261211154940.pdf",
   "sourceLabel": "IDX"
  }
 ];

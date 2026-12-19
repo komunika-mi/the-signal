@@ -111,7 +111,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah dari siaran ini bukan kesepakatan G20 itu sendiri, melainkan penegasan ulang target domestik Indonesia di forum internasional: penutupan 1.000 BUMN dengan tenggat Agustus 2027 dan pemangkasan 145 aturan distribusi pupuk. Yang terdampak langsung adalah BUMN beserta karyawannya yang berpotensi masuk daftar konsolidasi atau penutupan, pelaku usaha di rantai distribusi pupuk, dan UMKM yang disebut jadi sasaran perluasan akses pembiayaan dalam Doral Declaration. Dibawanya target BUMN ini ke panggung G20 mengarah ke pembacaan bahwa tenggat Agustus 2027 tetap dipegang pemerintah sebagai komitmen yang terukur, bukan sekadar wacana reformasi. Yang akan memastikan arah ini adalah laporan progres resmi dari Satgas Deregulasi atau Kementerian BUMN soal berapa banyak perusahaan yang sudah benar-benar dibubarkan atau digabung menjelang tenggat tersebut.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "ri-rampungkan-kesepakatan-dagang-dengan-as-dan-uni-eropa",
@@ -140,7 +140,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah tarif. Begitu berlaku efektif 1 Januari 2027, 90,4 persen produk ekspor Indonesia ke Uni Eropa, termasuk sawit, tekstil, alas kaki, dan hasil pertanian, tidak lagi kena bea masuk, menggantikan fasilitas lama yang berakhir akhir tahun ini. Di sisi lain, tarif tambahan AS terhadap produk Indonesia dipatok maksimal 18 persen, dengan pengecualian khusus untuk sawit, karet, kopi, dan kakao. Yang paling merasakan dampaknya adalah eksportir sawit, tekstil, alas kaki, dan produk pertanian, termasuk UMKM dan pekerja industri padat karya yang memang disebut sebagai sasaran sosialisasi lanjutan oleh Kemenko Perekonomian. Pola yang terlihat adalah Indonesia sedang menyeimbangkan portofolio dagangnya agar tidak terlalu bergantung pada AS atau tiga negara Eropa saja, dan yang akan menentukan apakah proyeksi kenaikan ekspor 30 persen ke Uni Eropa benar-benar terwujud adalah data ekspor kuartal pertama 2027, begitu pemberlakuan sementara CEPA resmi berjalan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "bri-imbau-waspada-akun-palsu-di-media-sosial",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Z9mMhARnYEQ",
+  "title": "Pangdam Bukit Barisan Tinjau Koperasi Desa Merah Putih",
+  "category": "UMKM",
+  "program": "Kabar Pagi",
+  "summary": "Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa meninjau operasional Koperasi Desa/Kelurahan Merah Putih di Nagori Marjandi, Kecamatan Panei, yang diharapkan dapat menggerakkan ekonomi desa.",
+  "takeaway": "Program koperasi desa menjadi salah satu instrumen pemerintah untuk mendorong ekonomi kerakyatan dan UMKM di wilayah pedesaan.",
+  "terbit": "2026-12-19T01:55:32+00:00"
+ },
+ {
   "id": "UU87oMmLCQw",
   "title": "Selat Hormuz Memanas, Delapan Kapal Tanker Diserang",
   "category": "Energi",

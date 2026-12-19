@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Rp15.000 Jadi Rp2.458.000/Gram",
+  "deck": "Harga emas Antam turun Rp15.000 jadi Rp2.458.000 per gram akhir pekan ini, sementara harga buyback turun lebih dalam Rp18.000 menjadi Rp2.187.000 per gram.",
+  "date": "19 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram.jpg",
+  "imageV": "mxtubyf2",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484496-turun-rp15000-di-akhir-pekan-harga-emas-antam-hari-ini-19-desember-2026-jadi-rp2458000-per-gram"
+ },
+ {
   "slug": "pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru",
   "category": "Energi",
   "title": "Pemerintah Pastikan Harga BBM dan LPG [Tidak Naik] Saat Nataru",
@@ -6509,17 +6526,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PORT_E023A_627eea9a-07f9-43e3-b3f3-18d9f82e5a8b-20261211150946.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "iwan-bule-pelaporan-dirut-phe-keputusan-kolektif",
-  "category": "BUMN",
-  "title": "Iwan Bule: Pelaporan Dirut PHE [Keputusan] Kolektif",
-  "deck": "Komisaris Utama Pertamina menegaskan pelaporan Dirut PHE ke Polda Metro Jaya adalah keputusan bersama Dewan Komisaris, bukan inisiatif pribadi.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/iwan-bule-pelaporan-dirut-phe-keputusan-kolektif.jpg",
-  "imageV": "mxiqtm4w",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483151-tanggapi-soal-pelaporan-dirut-phe-komut-iwan-bule-itu-keputusan-kolektif"
  }
 ];

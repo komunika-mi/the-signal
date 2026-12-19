@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Turun] Rp15.000 Jadi Rp2.458.000/Gram",
+  "deck": "Harga emas Antam turun Rp15.000 jadi Rp2.458.000 per gram akhir pekan ini, sementara harga buyback turun lebih dalam Rp18.000 menjadi Rp2.187.000 per gram.",
+  "image": "assets/img/harga-emas-antam-turun-rp15-000-jadi-rp2-458-000-gram.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-19T08:37:59+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484496-turun-rp15000-di-akhir-pekan-harga-emas-antam-hari-ini-19-desember-2026-jadi-rp2458000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "body": [
+   "Harga emas batangan Antam turun Rp15.000 per gram pada perdagangan akhir pekan, Sabtu 19 Desember 2026. Berdasarkan pantauan di laman resmi Logam Mulia, harga kini berada di Rp2.458.000 per gram, turun dari Rp2.473.000 per gram pada hari sebelumnya. Pergerakan harga emas Antam tetap jadi perhatian karena logam mulia ini masih banyak dipakai masyarakat Indonesia sebagai simpanan untuk melindungi nilai uang dari inflasi.",
+   "Harga beli kembali atau buyback, yaitu harga yang dibayar Antam ketika masyarakat menjual balik emas batangannya, justru turun lebih dalam yakni Rp18.000 per gram. Dari sebelumnya Rp2.205.000 per gram, buyback kini berada di Rp2.187.000 per gram. Karena penurunan buyback lebih besar dibanding harga jual, selisih antara harga jual dan harga beli kembali sedikit melebar, dari sekitar Rp268.000 menjadi Rp271.000 per gram.",
+   "Logam Mulia menyebutkan bahwa harga emas batangan Antam dapat berubah sewaktu waktu mengikuti pergerakan harga emas di pasar global maupun nilai tukar rupiah. Bagi pemilik emas Antam yang berencana menjualnya dalam waktu dekat, pelebaran selisih ini berarti nilai yang diterima relatif terhadap harga jual saat ini sedikit lebih kecil dibanding hari sebelumnya."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars stacked on a velvet tray inside a jewelry counter, warm indoor lighting, blurred background",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini cuma harga di satu titik waktu, harga jual emas Antam turun Rp15.000 jadi Rp2.458.000 per gram, sementara harga beli kembali atau buyback turun lebih dalam, Rp18.000 jadi Rp2.187.000 per gram. Karena buyback turun lebih banyak dari harga jual, selisih antara keduanya melebar sedikit, dari sekitar Rp268.000 menjadi Rp271.000 per gram, artinya orang yang menjual emasnya sekarang mendapat bagian yang relatif lebih kecil dibanding kemarin. Yang kena dampak langsung adalah pemilik emas Antam yang berencana menjualnya dalam waktu dekat, bukan pemegang jangka panjang yang sekadar menyimpan. Data ini hanya perbandingan satu hari dengan hari sebelumnya, jadi belum cukup untuk membaca apakah ini sekadar koreksi akhir pekan atau awal tren turun yang lebih panjang, dan itu baru bisa dipastikan lewat pantauan harga beberapa hari ke depan serta pergerakan harga emas dunia yang biasanya jadi acuan Antam.",
+  "imageV": "mxtubyf2"
+ },
+ {
   "slug": "pemerintah-pastikan-harga-bbm-dan-lpg-tidak-naik-saat-nataru",
   "category": "Energi",
   "title": "Pemerintah Pastikan Harga BBM dan LPG [Tidak Naik] Saat Nataru",

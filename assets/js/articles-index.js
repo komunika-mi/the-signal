@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "asbi-paparkan-kasus-fraud-rp85-m-dari-samudera-buka-opsi-hmetd",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Paparkan Kasus Fraud, Rp85 M dari Samudera Buka Opsi [HMETD]",
+  "deck": "Materi public expose ASBI tahun 2026 memuat perkembangan kasus dugaan fraud dan rencana penambahan modal lewat kerja sama dengan PT Samudera Indonesia Tangguh senilai Rp85 miliar.",
+  "date": "20 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ASBI",
+   "dugaan fraud",
+   "HMETD",
+   "restatement laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261220_ASBI_E003_a00b5e82-d123-41fc-b2de-2189a45afbec-20261220221745.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
   "category": "Perbankan",
   "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",
@@ -6517,22 +6533,6 @@ var ARTICLES = [
    "dividen interim"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ZP_E019_c16e8816-edc7-4c6f-ae12-5b995b34ce66-20261211170715.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "buyback-aces-rp200-miliar-berlangsung-14-des-12-maret-2027",
-  "category": "Aksi Korporasi",
-  "title": "Buyback ACES Rp200 Miliar, [Berlangsung] 14 Des-12 Maret 2027",
-  "deck": "ACES merencanakan buyback saham senilai maksimal Rp200 miliar atau hingga 514 juta lembar (3 persen modal), berlangsung 14 Desember 2026 sampai 12 Maret 2027.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ACES",
-   "buyback",
-   "pasar modal",
-   "Aspirasi Hidup Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad-20261211164617.pdf",
   "sourceLabel": "IDX"
  }
 ];

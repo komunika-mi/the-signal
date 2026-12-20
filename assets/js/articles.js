@@ -3,6 +3,49 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "asbi-paparkan-kasus-fraud-rp85-m-dari-samudera-buka-opsi-hmetd",
+  "category": "Aksi Korporasi",
+  "title": "ASBI Paparkan Kasus Fraud, Rp85 M dari Samudera Buka Opsi [HMETD]",
+  "deck": "Materi public expose ASBI tahun 2026 memuat perkembangan kasus dugaan fraud dan rencana penambahan modal lewat kerja sama dengan PT Samudera Indonesia Tangguh senilai Rp85 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "20 Desember 2026",
+  "isoDate": "2026-12-20T22:17:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261220_ASBI_E003_a00b5e82-d123-41fc-b2de-2189a45afbec-20261220221745.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ASBI",
+  "tags": [
+   "ASBI",
+   "dugaan fraud",
+   "HMETD",
+   "restatement laporan keuangan"
+  ],
+  "body": [
+   "PT Asuransi Bintang Tbk (ASBI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia dan Otoritas Jasa Keuangan pada 20 Desember 2026, menjelang pelaksanaan paparan publik yang dijadwalkan 28 Desember 2026. Materi yang ditandatangani Presiden Direktur Zafar Dinesh Idham itu memuat perkembangan kasus dugaan fraud dan penggelapan dana yang mengguncang perusahaan sejak Agustus 2026, sekaligus rencana penambahan modal lewat kerja sama dengan PT Samudera Indonesia Tangguh senilai Rp85 miliar.",
+   "Dokumen itu merinci dua dugaan penyimpangan: pengelolaan dana investasi dan pembayaran gaji karyawan. Pada pos investasi, Perseroan menduga ada pengeluaran dana ke pihak ketiga tanpa dasar perikatan yang memadai serta posisi investasi yang tidak sepenuhnya didukung kepemilikan aset. Pada pos payroll, dugaan penggelapan dilakukan lewat manipulasi data karyawan penerima gaji, lembur fiktif, dan penyalahgunaan wewenang verifikasi data di Direktorat Keuangan. Dewan Komisaris membebastugaskan Direktur Keuangan pada 10 Agustus 2026, dan kasus ini kini berjalan di dua jalur kepolisian: Bareskrim Polri dengan nomor laporan LP/B/386/VIII/2026 sejak 21 Agustus 2026 yang masih tahap penyelidikan, serta Polres Metro Jakarta Selatan dengan nomor laporan LP/3454/VIII/2026 sejak 31 Agustus 2026 atas dugaan penggelapan dalam jabatan dan pencucian uang, yang sudah naik ke tahap penyidikan. RUPSLB pada 30 September 2026 memutuskan pemberhentian tetap Direktur Keuangan tersebut, pengangkatan pengurus baru, dan persetujuan pelepasan aset.",
+   "Untuk menambal likuiditas dan modal yang tergerus, Perseroan menempuh tiga langkah. Pemegang saham telah menyetor dana sekitar Rp23 miliar sejak Agustus 2026 dalam bentuk pinjaman subordinasi, yang pengakuannya sebagai modal masih menunggu persetujuan OJK. Perseroan juga mempercepat pengalihan aset properti di Surabaya ke perusahaan dalam kelompok Samudera Indonesia agar komposisi aset lebih likuid, meski nilai dan pembeli pastinya belum dikonfirmasi dalam materi ini. Langkah ketiga adalah Perjanjian Bersama dengan PT Samudera Indonesia Tangguh yang mencakup penjualan penyertaan Perseroan di PT Bintang Graha Loka senilai Rp145,57 miliar, bersumber dari dana Rp85 miliar yang sudah diterima Perseroan dari SIT. Dana itu bisa diarahkan ke dua jalur: menjadi bagian harga jual beli saham Bintang Graha Loka, atau diperhitungkan sebagai setoran Samudera atas saham baru ASBI lewat skema HMETD yang akan menambah ekuitas dan rasio solvabilitas. Skema ini masih memerlukan persetujuan RUPS dan pernyataan pendaftaran efektif dari OJK, sementara jumlah saham serta harga pelaksanaannya akan diumumkan terpisah.",
+   "Perseroan juga mengungkapkan bahwa OJK, usai pemeriksaan langsung pada Agustus 2026, meminta ASBI melakukan penyajian kembali (restatement) laporan keuangan untuk tahun-tahun yang diduga terdampak, sehingga paparan kali ini tidak membandingkan kinerja tahun berjalan. Berdasarkan laporan keuangan November 2026 yang belum diaudit, Perseroan membukukan rugi bersih setelah pajak Rp16,18 miliar, melebar dari rugi Rp10,21 miliar pada September 2026. Per akhir November 2026, total aset Perseroan tercatat Rp1,02 triliun dengan ekuitas Rp384,61 miliar dan modal disetor Rp87,10 miliar, sementara total liabilitas mencapai Rp636,45 miliar."
+  ],
+  "fotoAdegan": "Exterior of a modern office tower in Jakarta at dusk, employees walking out through the glass entrance, overcast sky",
+  "takeaway": "Paparan ini condong negatif karena inti dokumennya adalah kasus dugaan fraud yang masih berproses secara hukum, dan klaim manajemen bahwa Perseroan 'kembali mencatat laba' pada November 2026 tidak sejalan dengan tabel laba rugi yang disertakan, yang justru menunjukkan rugi bersih melebar menjadi Rp16,18 miliar dari Rp10,21 miliar pada September. Pos yang tersentuh adalah ekuitas dan jumlah saham beredar, karena skema HMETD, yakni pemegang saham lama diberi prioritas membeli saham baru, akan menambah modal sekaligus menambah saham beredar sehingga laba per saham ke depan berpotensi terdilusi, sementara pinjaman subordinasi Rp23 miliar dari pemegang saham untuk sementara belum bisa dihitung sebagai modal sampai disetujui OJK. Yang perlu dipantau berikutnya adalah perkembangan penyidikan di Polres Metro Jakarta Selatan dan penyelidikan di Bareskrim Polri, hasil audit investigatif independen yang akan menentukan nilai kerugian final, serta kepastian jumlah saham, harga pelaksanaan, dan jadwal HMETD yang menurut dokumen ini masih akan diumumkan terpisah.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-08-21",
+    "acara": "Laporan polisi ke Bareskrim Polri, tahap penyelidikan"
+   },
+   {
+    "tanggal": "2026-08-31",
+    "acara": "Laporan polisi ke Polres Metro Jakarta Selatan, tahap penyidikan"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 ASBI"
+   }
+  ]
+ },
+ {
   "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
   "category": "Perbankan",
   "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",

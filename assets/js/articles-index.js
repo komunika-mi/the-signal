@@ -37,6 +37,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina",
+  "category": "BUMN",
+  "title": "Alwi Farhan Tembus [Peringkat] 7 Dunia, BNI-PBSI Lanjut Bina",
+  "deck": "Alwi Farhan naik ke peringkat 7 dunia usai jadi runner-up BWF World Tour Finals 2026, seiring kerja sama lebih dari lima tahun antara BNI dan PBSI dalam pembinaan bulu tangkis nasional.",
+  "date": "20 Desember 2026",
+  "image": "assets/img/alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina.jpg",
+  "imageV": "mxw81i89",
+  "tags": [
+   "BNI",
+   "PBSI",
+   "Alwi Farhan",
+   "BWF"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484735-bni-dan-pbsi-perkuat-pembinaan-berkelanjutan-bulu-tangkis-indonesia"
+ },
+ {
   "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
   "category": "Perbankan",
   "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",
@@ -6518,21 +6535,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483180-limbah-kelapa-disulap-jadi-produk-ekspor-umkm-subang-ini-tembus-pasar-global"
- },
- {
-  "slug": "akta-perdamaian-hrme-10-desember-perkara-gugatan-batam-selesai",
-  "category": "Aksi Korporasi",
-  "title": "Akta Perdamaian HRME 10 Desember: [Perkara] Gugatan Batam Selesai",
-  "deck": "Pengadilan Negeri Batam menerbitkan Akta Perdamaian 10 Desember 2026, mengakhiri gugatan terkait pengalihan hak tagih Bank Mandiri ke PT Euro Tanada dengan jaminan dua sertifikat HGB di Menteng.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HRME",
-   "Akta Perdamaian",
-   "Pengadilan Negeri Batam",
-   "gugatan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HRME_E019_93a23de5-7e67-4cb3-bf30-0a982790ce7c-20261211171220.pdf",
-  "sourceLabel": "IDX"
  }
 ];

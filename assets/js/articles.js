@@ -83,6 +83,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina",
+  "category": "BUMN",
+  "title": "Alwi Farhan Tembus [Peringkat] 7 Dunia, BNI-PBSI Lanjut Bina",
+  "deck": "Alwi Farhan naik ke peringkat 7 dunia usai jadi runner-up BWF World Tour Finals 2026, seiring kerja sama lebih dari lima tahun antara BNI dan PBSI dalam pembinaan bulu tangkis nasional.",
+  "image": "assets/img/alwi-farhan-tembus-peringkat-7-dunia-bni-pbsi-lanjut-bina.jpg",
+  "date": "20 Desember 2026",
+  "isoDate": "2026-12-20T22:13:30+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484735-bni-dan-pbsi-perkuat-pembinaan-berkelanjutan-bulu-tangkis-indonesia",
+  "tags": [
+   "BNI",
+   "PBSI",
+   "Alwi Farhan",
+   "BWF"
+  ],
+  "body": [
+   "BNI dan Persatuan Bulutangkis Seluruh Indonesia (PBSI) menegaskan kembali komitmen jangka panjang mereka dalam membina atlet bulu tangkis nasional, kerja sama yang sudah berjalan lebih dari lima tahun. Momentum ini muncul bersamaan dengan pencapaian atlet muda Alwi Farhan yang menembus peringkat tujuh dunia, status tertinggi yang pernah diraih tunggal putra Indonesia saat ini. Kombinasi keduanya, sponsor korporasi dan hasil nyata di lapangan, menjadi sorotan karena menunjukkan bagaimana pembiayaan dari perusahaan ikut menopang prestasi olahraga nasional.",
+   "Alwi meraih status itu setelah melaju ke partai final BWF World Tour Finals 2026 di Hangzhou, Tiongkok, yang digelar pada 9 hingga 13 Desember 2026. Dalam perjalanan ke final, ia mengalahkan lawan-lawan berat seperti Chou Tien Chen dan juara bertahan Christo Popov, sekaligus tercatat sebagai pemain tunggal putra termuda yang tampil di turnamen penutup musim tersebut. Ia akhirnya mengakhiri turnamen sebagai runner-up.",
+   "Berdasarkan pembaruan peringkat Badminton World Federation (BWF) pada 15 Desember 2026, Alwi mengantongi 80.019 poin dan naik tiga peringkat ke posisi ketujuh dunia. Posisi ini melampaui sejumlah pemain senior Indonesia, menjadikan Alwi sebagai tunggal putra Indonesia dengan peringkat tertinggi saat ini.",
+   "Corporate Secretary BNI Okki Rushartomo menyebut perkembangan ini sebagai kabar positif bagi masa depan bulu tangkis nasional. Menurutnya, dukungan BNI terhadap PBSI merupakan bagian dari komitmen membangun ekosistem olahraga yang berkelanjutan, karena prestasi di level dunia membutuhkan proses pembinaan yang konsisten dan sinergi berbagai pihak."
+  ],
+  "fotoAdegan": "Young badminton players practicing smashes on an indoor court, shuttlecocks scattered on the floor, morning light through high windows",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/20/6b27eeb6a3c07-alwi-farhan-resmi-menembus-peringkat-7-dunia-tunggal-putra-bwf-pada-desember-2026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret di balik berita ini ada dua angka: kerja sama BNI dan PBSI yang sudah berjalan lebih dari lima tahun, dan lompatan Alwi Farhan naik tiga peringkat ke posisi ketujuh dunia dengan 80.019 poin setelah jadi runner-up di Hangzhou. Pihak yang langsung terdampak adalah ekosistem pembinaan di bawah PBSI, termasuk atlet muda lain yang dibiayai lewat jalur sponsorship yang sama, serta BNI sendiri yang memakai prestasi ini sebagai bukti hasil dari dukungan jangka panjangnya. Polanya, BNI menegaskan keberlanjutan sponsorship yang sudah lama berjalan dengan menumpangkan pencapaian individu Alwi, bukan mengumumkan program atau nilai kerja sama yang baru. Yang akan menunjukkan apakah pembinaan ini membuahkan hasil yang lebih luas adalah performa pemain-pemain muda PBSI lain di turnamen awal 2027 seperti Indonesia Masters dan All England, serta ada tidaknya pembaruan nilai atau cakupan kerja sama BNI-PBSI begitu musim ini resmi ditutup.",
+  "imageV": "mxw81i89"
+ },
+ {
   "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
   "category": "Perbankan",
   "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",

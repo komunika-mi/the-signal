@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "FJItshtPjRg",
+  "title": "Pemerintah Siapkan Rp1,2 Triliun Perbaiki RS dan Sekolah di Papua",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Pemerintah mengalokasikan Rp1,2 triliun untuk memperbaiki rumah sakit dan sekolah di Papua sebagai bagian dari percepatan pembangunan infrastruktur yang dibahas Wakil Presiden Andi Amran Sulaiman.",
+  "takeaway": "Alokasi belanja infrastruktur pusat untuk Papua ini relevan bagi pembaca ekonomi karena menyangkut arah prioritas APBN dan upaya pemerataan pembangunan di luar Jawa.",
+  "terbit": "2026-12-20T01:11:52+00:00"
+ },
+ {
   "id": "n6rgrZAUj8M",
   "title": "Kesiapsiagaan Posko Nataru ESDM 2026/2027",
   "category": "Energi",

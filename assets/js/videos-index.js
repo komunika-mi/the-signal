@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "FJItshtPjRg",
+  "title": "Pemerintah Siapkan Rp1,2 Triliun Perbaiki RS dan Sekolah di Papua",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Pemerintah mengalokasikan Rp1,2 triliun untuk memperbaiki rumah sakit dan sekolah di Papua sebagai bagian dari percepatan pembangunan infrastruktur yang dibahas Wakil Presiden Andi Amran Sulaiman.",
+  "takeaway": "Alokasi belanja infrastruktur pusat untuk Papua ini relevan bagi pembaca ekonomi karena menyangkut arah prioritas APBN dan upaya pemerataan pembangunan di luar Jawa."
+ },
+ {
   "id": "n6rgrZAUj8M",
   "title": "Kesiapsiagaan Posko Nataru ESDM 2026/2027",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Pemerintah pusat menetapkan Kabupaten Aceh Tengah sebagai salah satu daerah pengembangan bawang putih nasional untuk mengejar target swasembada pada 2029.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah menekan ketergantungan impor bawang putih yang selama ini membebani neraca perdagangan."
- },
- {
-  "id": "bzHuJ18TyQ0",
-  "title": "Indonesia Innovation Summit and Expo 2026",
-  "category": "Teknologi",
-  "program": "Kabar Siang",
-  "summary": "Badan Riset dan Inovasi Nasional (BRIN) menggelar Indonesia Innovation Summit and Expo 2026 di ICE BSD, Tangerang, pada 10 hingga 13 Desember, mengusung tema percepatan inovasi.",
-  "takeaway": "Ajang ini relevan bagi pembaca ekonomi karena menggambarkan arah kebijakan riset dan inovasi yang berpotensi mendorong daya saing industri dalam negeri."
  }
 ];

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
+  "category": "Perbankan",
+  "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",
+  "deck": "Wamenkeu Luky Alfirman menyebut jaringan BRI yang menjangkau pelosok, termasuk lebih dari 1 juta agen BRILink, sebagai kekuatan utama perluasan akses keuangan masyarakat.",
+  "date": "20 Desember 2026",
+  "image": "assets/img/wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan.jpg",
+  "imageV": "mxvyd2mf",
+  "tags": [
+   "BRI",
+   "inklusi keuangan",
+   "BRILink",
+   "perbankan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484721-wamenkeu-ungkap-keunggulan-bri-yang-menjangkau-hingga-pelosok-negeri"
+ },
+ {
   "slug": "pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan",
   "category": "Makroekonomi",
   "title": "Pantauan Nataru: Harga Bapok Medan [Stabil], Ayam di Bawah Acuan",
@@ -6516,22 +6533,6 @@ var ARTICLES = [
    "Aspirasi Hidup Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad-20261211164617.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "byan-ganti-direktur-utama-ary-bastari-gantikan-low-tuck-kwong",
-  "category": "Aksi Korporasi",
-  "title": "BYAN Ganti Direktur Utama: [Ary Bastari] Gantikan Low Tuck Kwong",
-  "deck": "RUPSLB BYAN 23 November 2026 merombak hampir seluruh direksi dan komisaris, Ary Bastari jadi Direktur Utama baru menggantikan pendiri Dato' Dr. Low Tuck Kwong.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BYAN",
-   "Bayan Resources",
-   "Perubahan Direksi",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_BYAN_E036_2d2b6128-a2df-43c0-a6e1-fb6eb2b78aa9-20261211164331.pdf",
   "sourceLabel": "IDX"
  }
 ];

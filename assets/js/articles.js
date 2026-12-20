@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan",
+  "category": "Perbankan",
+  "title": "Wamenkeu: Jaringan BRI ke [Pelosok] Jadi Andalan",
+  "deck": "Wamenkeu Luky Alfirman menyebut jaringan BRI yang menjangkau pelosok, termasuk lebih dari 1 juta agen BRILink, sebagai kekuatan utama perluasan akses keuangan masyarakat.",
+  "image": "assets/img/wamenkeu-jaringan-bri-ke-pelosok-jadi-andalan.jpg",
+  "date": "20 Desember 2026",
+  "isoDate": "2026-12-20T19:26:46+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484721-wamenkeu-ungkap-keunggulan-bri-yang-menjangkau-hingga-pelosok-negeri",
+  "tags": [
+   "BRI",
+   "inklusi keuangan",
+   "BRILink",
+   "perbankan"
+  ],
+  "body": [
+   "Wakil Menteri Keuangan Luky Alfirman menyebut jaringan BRI yang menjangkau pelosok sebagai salah satu kekuatan utama bank pelat merah itu dalam memperluas akses layanan keuangan. Pernyataan itu disampaikan dalam acara BRI Wealth Dialogues 2026 di Jakarta, Senin, 7 Desember 2026. Bagi warga di daerah yang jauh dari pusat kota, kehadiran titik layanan BRI berarti lebih mudah menabung, meminjam, atau bertransaksi tanpa harus menempuh jarak jauh ke kota besar.",
+   "Luky menilai kekuatan itu dibangun dari kombinasi jaringan kantor, infrastruktur, sistem teknologi, dan sumber daya manusia yang sudah lama dirintis BRI. Menurutnya, modal itulah yang membuat BRI mampu menangkap potensi pembiayaan di wilayah yang selama ini sulit dijangkau layanan perbankan konvensional.",
+   "Per akhir kuartal III 2026, BRI tercatat memiliki 7.377 kantor cabang, lebih dari 1 juta agen BRILink, yakni warung atau toko kelontong yang bermitra dengan BRI agar warga setempat bisa menabung, mengirim uang, atau membayar tagihan tanpa mendatangi kantor bank, 10.650 mesin ATM, serta 10.713 mesin setor tunai otomatis atau CRM yang memungkinkan nasabah menyetor uang tanpa teller.",
+   "Corporate Secretary BRI, Dhanny, mengatakan perseroan akan terus memperkuat kapabilitas layanan dan berinovasi pada produk yang sesuai kebutuhan nasabah. Ia menyebut kombinasi jaringan luas, kedekatan dengan masyarakat, dan transformasi berkelanjutan sebagai modal BRI untuk memperluas akses pembiayaan sekaligus mendorong aktivitas ekonomi di berbagai daerah."
+  ],
+  "fotoAdegan": "A small sundries shop counter in a remote Indonesian village where a shopkeeper helps a customer with a mobile banking transaction, morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/20/6b27c8500a86e-wamenkeu-ungkap-keunggulan-bri-yang-menjangkau-hingga-pelosok-negeri_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini sebetulnya bukan aturan baru, melainkan pengakuan resmi dari Wakil Menteri Keuangan atas jaringan BRI yang sudah ada, yakni 7.377 kantor, lebih dari 1 juta agen BRILink, dan sekitar 21 ribu mesin ATM serta CRM gabungan. Yang terdampak langsung adalah nasabah di daerah pelosok yang mengandalkan agen BRILink sebagai satu-satunya akses ke layanan perbankan, serta BRI sendiri sebagai bank pelat merah yang mendapat sorotan positif dari pemerintah. Berita ini belum memuat kebijakan atau insentif konkret dari pemerintah untuk memperluas inklusi keuangan ini lebih jauh, jadi belum bisa disimpulkan apakah pujian ini akan diikuti dukungan nyata seperti aturan baru atau anggaran tambahan. Yang perlu dipantau adalah apakah Kementerian Keuangan atau OJK mengeluarkan kebijakan lanjutan soal inklusi keuangan di daerah terpencil, atau apakah BRI mengumumkan target ekspansi jaringan baru pada laporan kinerja kuartal IV 2026.",
+  "imageV": "mxvyd2mf"
+ },
+ {
   "slug": "pantauan-nataru-harga-bapok-medan-stabil-ayam-di-bawah-acuan",
   "category": "Makroekonomi",
   "title": "Pantauan Nataru: Harga Bapok Medan [Stabil], Ayam di Bawah Acuan",

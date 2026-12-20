@@ -3,6 +3,43 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "fmfn-tambah-modal-rp600-miliar-saham-preferen-untuk-kbc",
+  "category": "Aksi Korporasi",
+  "title": "FMFN Tambah Modal Rp600 Miliar: [Saham Preferen] untuk KBC",
+  "deck": "Modal dasar dan disetor FMFN naik Rp600 miliar menjadi Rp1,03 triliun lewat penerbitan 600 juta saham preferen baru yang seluruhnya diserap KB Kookmin Card Corp (KBC).",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "20 Desember 2026",
+  "isoDate": "2026-12-20T23:47:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261220_FMFN_E019_01d377e8-ff7f-4650-9522-b0c06dfd4b53-20261220234714.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FMFN",
+  "tags": [
+   "FMFN",
+   "Penambahan Modal",
+   "KB Kookmin Card",
+   "Saham Preferen"
+  ],
+  "body": [
+   "PT KB Finansia Multi Finance (FMFN) menaikkan modal dasar, modal ditempatkan, dan modal disetor sebesar Rp600 miliar, dari sebelumnya Rp426,25 miliar menjadi Rp1,03 triliun. Keputusan ini disetujui pemegang saham lewat keputusan sirkuler pengganti Rapat Umum Pemegang Saham Luar Biasa tanggal 15 Desember 2026, dituangkan dalam Akta No. 156 tanggal 17 Desember 2026 di hadapan Notaris Jose Dima Satria, dan sudah mendapat persetujuan Kementerian Hukum pada 18 Desember 2026.",
+   "Untuk menampung tambahan modal itu, Perseroan membagi sahamnya menjadi dua klasifikasi. Saham Seri A adalah saham biasa sejumlah 426.250.040 lembar yang tetap memiliki hak suara penuh dalam RUPS. Saham Seri B adalah saham preferen baru sejumlah 600 juta lembar dengan nilai nominal Rp1.000 per saham, tanpa hak suara, namun mendapat prioritas menerima dividen dan prioritas klaim atas aset jika Perseroan dilikuidasi. Seluruh 600 juta Saham Seri B ini diambil dan disetor penuh secara tunai oleh KB Kookmin Card Corp (KBC), setelah pemegang saham lain, PT Finansia Pacifica Raya (PT FPR), melepaskan hak untuk ikut menambah modal dan OJK memberi persetujuan lewat surat tanggal 5 Agustus 2026.",
+   "Dengan transaksi ini, kepemilikan KBC bertambah dari 362.312.534 saham biasa menjadi 362.312.534 Saham Seri A ditambah 600.000.000 Saham Seri B, sementara kepemilikan PT FPR tetap di 63.937.506 Saham Seri A. Karena Saham Seri B tidak memiliki hak suara, komposisi hak suara di RUPS tidak berubah, yaitu KBC tetap menguasai sekitar 85 persen suara dan PT FPR sekitar 15 persen, kendati jumlah saham beredar total kini melonjak dari 426.250.040 menjadi 1.026.250.040 lembar. Perseroan juga mengesampingkan dua ketentuan Anggaran Dasarnya, yakni batas waktu penyelesaian penerbitan saham baru dalam 10 hari kerja dan kewajiban menjaga persentase kepemilikan pemegang saham, sehubungan dengan transaksi ini."
+  ],
+  "fotoAdegan": "Rows of parked motorcycles outside a consumer finance branch office on a busy Jakarta street, daylight, blurred storefront signage",
+  "takeaway": "Laporan ini condong positif bagi FMFN karena intinya KBC menyuntikkan dana tunai segar Rp600 miliar ke kas perusahaan tanpa menggeser kendali pemegang saham, sebab saham barunya tidak membawa hak suara. Yang tersentuh adalah modal disetor dan ekuitas, yaitu modal sendiri perusahaan yang jadi bantalan saat rugi dan jadi dasar rasio kecukupan modal yang disyaratkan OJK untuk perusahaan pembiayaan, sehingga makin besar modal disetor makin besar pula kapasitas Perseroan menyalurkan pembiayaan baru; karena saham Seri B tidak ikut berebut suara di RUPS, laba per saham biasa juga tidak otomatis terdilusi seperti pada rights issue biasa. Karena seluruh proses sudah efektif sejak 18 Desember 2026 dan dokumen ini tidak menyebut agenda RUPS atau rencana penggunaan dana lanjutan, yang perlu dicermati pemegang saham berikutnya adalah bagaimana tambahan modal ini tercermin pada laporan keuangan FMFN periode mendatang.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Anggaran Dasar sehubungan dengan Peningkatan Modal Dasar, Modal Ditempatkan, dan Modal Disetor PT KB Finansia Multi Finance",
+  "jadwal": [
+   {
+    "tanggal": "2026-08-05",
+    "acara": "Persetujuan OJK atas penambahan modal tanpa hak memesan efek terlebih dahulu"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Efektif perubahan anggaran dasar dan peningkatan modal FMFN"
+   }
+  ]
+ },
+ {
   "slug": "asbi-paparkan-kasus-fraud-rp85-m-dari-samudera-buka-opsi-hmetd",
   "category": "Aksi Korporasi",
   "title": "ASBI Paparkan Kasus Fraud, Rp85 M dari Samudera Buka Opsi [HMETD]",
@@ -350,6 +387,34 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah konkret di sini adalah janji pemerintah menahan harga BBM, LPG, dan tarif listrik tetap sama sampai 31 Desember 2026, padahal harga minyak dunia sedang naik karena ketegangan geopolitik di Timur Tengah. Yang kena dampak langsung adalah pengguna kendaraan dan rumah tangga pemakai elpiji, karena mereka tidak perlu menanggung kenaikan biaya energi selama arus mudik Natal dan Tahun Baru. Pola ini mengarah ke penahanan harga yang bersifat musiman, bukan jaminan harga tetap murah seterusnya, sebab komitmennya dipatok sampai tanggal tertentu dan Posko ESDM sendiri hanya bertugas sampai 5 Januari 2027. Yang akan menentukan apakah ini cuma redaman sementara atau awal dari kebijakan menahan harga lebih lama adalah keputusan pemerintah soal harga BBM dan LPG begitu masa tugas Posko ini berakhir awal Januari 2027.",
   "imageV": "mxte723j"
+ },
+ {
+  "slug": "obmd-komisaris-utama-tambah-2-21-juta-saham-hak-suara-11-62",
+  "category": "Aksi Korporasi",
+  "title": "OBMD: Komisaris Utama [Tambah] 2,21 Juta Saham, Hak Suara 11,62%",
+  "deck": "Mohamad As'ad, Komisaris Utama sekaligus pengendali OBMD, menambah 2,21 juta saham pada 15-16 Desember 2026, hak suaranya naik dari 11,34% jadi 11,62%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "19 Desember 2026",
+  "isoDate": "2026-12-19T00:00:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261219_OBMD_E012_888e8b0a-e833-4a98-a6d1-5417df8a95b9-20261219000022.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OBMD",
+  "tags": [
+   "OBMD",
+   "kepemilikan saham",
+   "komisaris utama",
+   "pemegang saham pengendali"
+  ],
+  "body": [
+   "Mohamad As'ad, Komisaris Utama sekaligus pemegang saham pengendali PT OBM Drilchem Tbk (OBMD), membeli 2.211.700 saham perusahaan pada 15 dan 16 Desember 2026. Pembelian dilakukan dalam puluhan transaksi terpisah dengan harga per saham berkisar Rp139 hingga Rp225. Dengan tambahan ini, kepemilikannya naik dari 91.422.200 saham atau 11,34 persen hak suara menjadi 93.633.900 saham atau 11,62 persen hak suara.",
+   "Dalam laporan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia, tujuan transaksi disebutkan sebagai menambah kepemilikan saham, dengan klasifikasi saham biasa yang dipegang langsung atas nama As'ad sendiri. As'ad menyatakan tetap akan mempertahankan status pengendalinya atas perusahaan, dan tidak ada perubahan pemilik manfaat akhir dari kepemilikan saham ini.",
+   "Laporan disampaikan melalui kuasa kepada Raden Mas Avil Ardendo Suryo, Corporate Secretary OBMD, berdasarkan surat kuasa khusus yang diteken As'ad pada 17 Desember 2026. Surat kuasa itu memberi wewenang kepada Avil untuk menyiapkan dan menyampaikan laporan kepemilikan saham As'ad kepada OJK dan BEI, termasuk memberikan klarifikasi jika diminta kedua otoritas tersebut."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting steel drums of drilling fluid chemicals at an industrial warehouse, morning light",
+  "takeaway": "Pembelian ini condong positif bagi OBMD karena yang menambah saham justru komisaris utama sekaligus pengendali perusahaan, orang yang paling tahu kondisi internal perusahaan, bukan melepasnya. Yang tersentuh di sini adalah komposisi pemegang saham pengendali, bukan laporan keuangan perusahaan, dan kenaikan dari 11,34 persen menjadi 11,62 persen hak suara tergolong kecil sehingga tidak mengubah peta kendali OBMD karena As'ad memang sudah menjadi pengendali sebelum transaksi ini berlangsung. Yang perlu dipantau berikutnya adalah apakah pembelian serupa oleh As'ad atau komisaris/direksi lain muncul lagi di laporan kepemilikan mendatang, karena satu transaksi senilai relatif kecil ini belum cukup untuk disebut sebagai tren akumulasi yang berarti bagi pasar.",
+  "sentimen": "positif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Laporan Kepemilikan atau Setiap Perubahan Kepemilikan Saham Perusahaan Terbuka"
  },
  {
   "slug": "pertamina-trans-kontinental-raih-gelar-esg-laut-2026",

@@ -1,56 +1,56 @@
 // Signal Mingguan. Dibuat otomatis oleh scripts/signal-pekanan.mjs.
 var PEKANAN = {
- "tanggal": "2026-12-14",
+ "tanggal": "2026-12-21",
  "rentang": {
-  "mulai": "2026-12-08",
-  "selesai": "2026-12-14"
+  "mulai": "2026-12-15",
+  "selesai": "2026-12-21"
  },
- "rentangLabel": "8 Desember - 14 Desember 2026",
- "judul": "Tekanan Modal Emiten Kecil Memberat, Optimisme Makro Menguat",
- "ringkas": "Pekan ini dua arah berjalan berlawanan di tempat berbeda: tekanan modal dan kepatuhan di emiten kecil-menengah terus memberat dari hari ke hari, sementara optimisme pertumbuhan makro justru makin disokong angka dari lembaga di luar pemerintah. Di tengah keduanya, sejumlah klaim positif soal daya beli, perdagangan UMKM, dan sentimen politik belum sepenuhnya tercermin di data konkret.",
+ "rentangLabel": "15 Desember - 21 Desember 2026",
+ "judul": "Investasi Asing Mengalir, Tekanan Emiten Kecil Menumpuk, Emas Turun",
+ "ringkas": "Pekan ini arus investasi asing dan integrasi dagang bergerak lebih cepat lewat ratifikasi IEU-CEPA serta rampungnya kesepakatan dagang dengan Amerika Serikat dan Uni Eropa, sementara tekanan keuangan di emiten kecil dan menengah terus menumpuk dari hari ke hari. Harga emas juga tertekan sepanjang pekan oleh penguatan dolar, menjalar dari acuan ekspor sampai ke pasar domestik.",
  "pola": [
   {
-   "judul": "Tekanan Tata Kelola Emiten Kecil Terus Membesar",
-   "isi": "Pola ini mengeras sepanjang pekan. Selasa, WIKA disuspensi karena gagal bayar kupon obligasi dan sukuk, BINA mengakui kekurangan modal inti Rp357,57 miliar, ASMI membalik laba jadi rugi Rp115,36 miliar mendekati batas ekuitas minimum OJK, dan SMCB melanjutkan go private. Jumat, ekuitas CBRE berbalik negatif Rp144,86 miliar setelah dua kali gagal rights issue, sementara rasio utang terhadap ekuitas NIRO naik ke 5 kali dalam setengah tahun. Sabtu, WIKA menambah satu lagi pos gagal bayar, bagi hasil ke-21 Seri C, menyusul dua kelalaian sebelumnya, bukan sekadar pengunduran jadwal rapat. Pekan ini juga tercatat BTEL diragukan auditor soal kelangsungan usahanya dengan defisiensi modal Rp5,97 triliun, dan WINR didenda OJK Rp650 juta karena transaksi afiliasi tak dilaporkan lebih dari setahun. Arahnya konsisten memberat, bukan mereda, karena masalah modal dan kepatuhan yang menumpuk lebih dulu baru terungkap lewat suspensi, sanksi, atau opsi keluar bursa. Yang akan menentukan arah berikutnya adalah hasil RUPSLB CBRE 16 Desember, kelancaran pembayaran MTN NIRO Rp750 miliar 21 Desember, dan hasil RUPO-RUPSU WIKA 22 Desember soal restrukturisasi."
+   "judul": "Integrasi Dagang dan Investasi Asing Kian Cepat",
+   "isi": "Arus modal dan perjanjian dagang asing bergerak di beberapa jalur sepanjang pekan. Rabu, Indonesia dan AS meneken amendemen Perjanjian Dagang Resiprokal sekaligus Industropolis Batang naik status jadi KEK dengan investasi Rp114,5 triliun, ditambah suntikan Rp805,56 miliar ke Erablue dan term sheet 15 juta euro ke WGSH. Kamis, pemerintah mencatat tujuh kesepakatan investasi senilai US$3,4 miliar dan Parlemen Eropa meloloskan IEU-CEPA dengan suara 471 berbanding 91. Jumat, ratifikasi IEU-CEPA rampung hanya dalam enam pekan, rekor tercepat, dibarengi akuisisi Suzuyo atas 27,4 persen saham GTRA senilai Rp249,1 miliar dan persetujuan KPPU atas akuisisi Schroder oleh Manulife. Akhir pekan, pemerintah menegaskan kesepakatan dagang dengan AS dan Uni Eropa rampung, dengan 90,4 persen produk ekspor ke Uni Eropa bebas tarif efektif 1 Januari 2027. Arahnya menguat sepanjang pekan menuju integrasi yang lebih cepat dan lebih sering, dan yang akan mengujinya adalah keputusan investasi akhir proyek Masela paling lambat Januari 2027 serta apakah dana WGSH benar cair sesuai target semester I 2027."
   },
   {
-   "judul": "Optimisme Pertumbuhan Disokong Pihak Luar, Ekspor Melebar",
-   "isi": "Selasa, pemerintah menegaskan target pertumbuhan 6 persen 2027 lewat dua jalur, perluasan bantuan pangan ke 27,86 juta penerima dan dorongan ekspor manufaktur senilai Rp300 triliun. Kamis, dua lembaga di luar pemerintah menguatkan arah itu dengan data sendiri, ADB menaikkan proyeksi pertumbuhan 2026 dari 5,2 menjadi 5,4 persen dan Bank Dunia dari 5,0 menjadi 5,3 persen, sementara modal asing neto yang masuk naik 1,6 persen, lebih cepat dari laju aset RI di luar negeri yang naik 1,2 persen. Ekspor pun merambah pasar baru, rempah ke Taiwan naik 16,26 persen pada Januari-Oktober, dan I-EU CEPA ditargetkan berlaku 1 Januari 2027 dengan tarif nol untuk 90,4 persen pos tarif Uni Eropa. Polanya menguat dari hari ke hari, dari klaim pemerintah sendiri pada Selasa menjadi tervalidasi angka pihak luar pada Kamis. Yang akan menguji kelanjutannya adalah rilis pertumbuhan kuartal IV 2026 oleh BPS awal Februari 2027 dan rampung tidaknya ratifikasi I-EU CEPA sebelum tenggat 1 Januari 2027."
+   "judul": "Tekanan Keuangan Emiten Kecil-Menengah Menumpuk",
+   "isi": "Sinyal tekanan di lapisan emiten kecil tidak berhenti sejak pertengahan pekan. Rabu, DFAM diragukan kelangsungan usahanya setelah rugi Rp11,1 miliar, ARTI mencatat ekuitas minus Rp204,7 miliar, dan CBRE anjlok 22,78 persen dalam sepekan. Kamis, MHKI melaporkan laba anjlok 74,6 persen, BOSS defisit modal melebar jadi Rp269,07 miliar, DOOH menambah utang Rp1,88 triliun, dan POLY sudah delapan kali dalam setahun menghadapi permohonan pailit. Jumat, MKAP mencatat laba anjlok 63,4 persen, SMLE punya piutang macet 46 persen dari total, Fitch menurunkan peringkat BOLD ke CC(idn), dan BEI menjatuhkan sanksi ke 43 emiten yang telat lapor keuangan. Menjelang akhir pekan, ASBI memaparkan kasus dugaan fraud senilai Rp85 miliar dari Samudera. Arahnya konsisten menebal dan melebar lintas sektor, dan yang akan menegaskan atau mematahkannya adalah hasil public expose 22 Desember oleh ADCP, DOOH, dan DPNS, serta kepastian DOID melunasi obligasi BUMA pada 28 Desember."
   },
   {
-   "judul": "Klaim Positif Belum Sepenuhnya Terbukti di Angka",
-   "isi": "Selasa, survei konsumen BI mencatat Indeks Keyakinan Konsumen 119,7, dengan penilaian kondisi saat ini menguat tapi ekspektasi enam bulan ke depan justru mengendur. Sabtu, pola serupa muncul di dua tempat sekaligus, Kemendag mengklaim business matching UMKM senilai US$364,72 juta sepanjang Januari-November, namun baru US$77,46 juta, sekitar seperlima, yang sudah berbentuk pesanan nyata. Pada hari yang sama, analis menilai terpilihnya Wapres baru lewat aklamasi MPR bisa meredakan ketidakpastian politik, tetapi IHSG justru turun 2,22 persen ke 5.194,49 dan rupiah melemah 0,38 persen ke Rp18.295 per dolar AS. Tiga kejadian ini menunjuk pola yang sama, komponen inti atau klaim utama terlihat positif, tetapi detail di baliknya belum senyaring klaimnya. Yang lebih mungkin, ini soal jeda waktu antara klaim dan realisasi, bukan tanda klaim itu keliru, karena komponen inti seperti kondisi konsumen saat ini dan order yang sudah cair masih positif meski belum maksimal. Yang akan membedakannya adalah apakah ekspektasi konsumen Desember, data order riil berikutnya, serta penutupan IHSG dan rupiah pada 15-19 Desember berbalik mengonfirmasi klaim awal."
+   "judul": "Harga Emas Terus Tertekan Sepanjang Pekan",
+   "isi": "Tekanan pada harga emas tidak berhenti di satu hari. Selasa, Kemendag menurunkan Harga Patokan Ekspor emas 4,5 persen dengan alasan eksplisit penguatan dolar AS dan naiknya imbal hasil obligasi global, bersamaan harga emas Antam turun Rp24.000 jadi Rp2.471.000 per gram. Pola itu berlanjut menjelang akhir pekan, harga emas Antam kembali turun Rp15.000 jadi Rp2.458.000 per gram dengan harga buyback turun lebih dalam lagi. Secara mingguan, harga emas spot tercatat turun 1,75 persen. Arahnya sudah jelas turun tanpa jeda sepanjang pekan, dan yang akan menegaskan atau membalik arah ini adalah penetapan HPE emas periode awal Januari 2027 serta pergerakan imbal hasil obligasi AS dalam beberapa hari ke depan."
   }
  ],
  "menanti": [
   {
-   "tanggal": "16 Desember 2026",
-   "apa": "Hasil RUPSLB CBRE soal rights issue 48 miliar saham",
-   "kenapa": "Menentukan apakah skema penambahan modal CBRE akhirnya berjalan setelah dua kali gagal efektif, atau ekuitas negatifnya terus berlanjut tanpa jalan keluar jelas."
+   "tanggal": "2026-12-22",
+   "apa": "Public expose ADCP, DOOH, dan DPNS soal rencana lanjutan",
+   "kenapa": "Ini langsung menguji klaim redaksi soal tekanan keuangan emiten kecil yang menumpuk sepekan terakhir, apakah mereka punya jalan keluar konkret atau sekadar janji baru."
   },
   {
-   "tanggal": "21 Desember 2026",
-   "apa": "Jatuh tempo MTN NIRO Rp750 miliar",
-   "kenapa": "Jika NIRO tidak sempat menerbitkan obligasi pengganti sebelum tanggal ini, tekanan modal yang sudah disorot sejak rasio utangnya naik ke 5 kali bisa berubah jadi gagal bayar nyata."
+   "tanggal": "2026-12-22",
+   "apa": "Hasil RUPSU WIKA soal perubahan tempo Sukuk II Tahap I 2021",
+   "kenapa": "Menentukan apakah pemegang sukuk menerima perpanjangan waktu bayar atau menolak seperti preseden di emiten lain, yang berarti tekanan arus kas WIKA makin sulit diselesaikan."
   },
   {
-   "tanggal": "22 Desember 2026",
-   "apa": "RUPO obligasi dan RUPSU sukuk WIKA",
-   "kenapa": "Hasil rapat ini menentukan apakah pemegang obligasi dan sukuk menyetujui restrukturisasi atau perpanjangan waktu bayar, setelah tiga pos gagal bayar menumpuk dalam sebulan terakhir."
+   "tanggal": "2026-12-22",
+   "apa": "Stimulus akhir tahun pemerintah, termasuk bebas pajak tiket pesawat",
+   "kenapa": "Bagi pelaku usaha transportasi dan pariwisata, insentif ini langsung memengaruhi permintaan menjelang periode liburan dan jadi bagian dari upaya mengejar target pertumbuhan 2027."
   },
   {
-   "tanggal": "15 Desember 2026 (perkiraan)",
-   "apa": "Rilis data ekspor-impor November dari BPS",
-   "kenapa": "Data ini akan menunjukkan apakah surplus dagang yang melebar ke US$1,65 miliar pada Oktober berlanjut, menguji apakah arah diversifikasi ekspor benar berlanjut ke bulan berikutnya."
+   "tanggal": "2026-12-28",
+   "apa": "DOID jadwalkan pelunasan obligasi BUMA",
+   "kenapa": "Perusahaan sendiri sudah mengakui arus kas 2027 diproyeksikan belum cukup menutup utang pokok jatuh tempo, sehingga kelancaran pembayaran ini jadi penanda nyata arah tekanan utang di sektor tambang."
   },
   {
-   "tanggal": "15 Desember 2026",
-   "apa": "Presiden Prabowo Subianto dan Menko Airlangga hadir di KTT G20 Miami",
-   "kenapa": "Forum ini membawa agenda investasi dan energi yang bisa menyambung validasi pertumbuhan dari ADB dan Bank Dunia pekan ini dengan posisi RI di mata forum ekonomi global."
+   "tanggal": "2026-12-25 (perkiraan)",
+   "apa": "Penandatanganan Perpres pengesahan IEU-CEPA",
+   "kenapa": "Eksportir sawit, tekstil, alas kaki, dan hasil pertanian perlu kepastian ini rampung sebelum tenggat GSP 2027 agar manfaat tarif yang sudah disepakati benar bisa dinikmati."
   }
  ],
- "penutup": "Arah paling menentukan pekan depan ada pada rangkaian rapat utang emiten kecil-menengah, RUPSLB CBRE 16 Desember dan RUPO-RUPSU WIKA 22 Desember, karena hasilnya akan menjawab apakah tekanan modal yang memberat sepanjang pekan ini mereda lewat restrukturisasi atau terus menumpuk jadi gagal bayar baru.",
+ "penutup": "Yang paling menentukan arah pekan depan adalah apakah tekanan di emiten kecil menemukan jalan keluar lewat public expose 22 Desember dan pelunasan obligasi BUMA, di tengah arus investasi asing yang terus mengalir lebih cepat.",
  "jumlahEdisi": 4,
- "jumlahBerita": 268,
- "dibuat": "2026-12-14T03:53:59.456Z"
+ "jumlahBerita": 279,
+ "dibuat": "2026-12-20T17:26:49.161Z"
 };

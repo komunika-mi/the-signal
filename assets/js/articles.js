@@ -3,6 +3,68 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ibst-perbarui-fasilitas-kredit-rp2-triliun-jaminan-protelindo",
+  "category": "Aksi Korporasi",
+  "title": "IBST Perbarui Fasilitas Kredit Rp2 Triliun, [Jaminan] Protelindo",
+  "deck": "IBST memperoleh sub-limit pinjaman Rp1 triliun dari total fasilitas kelompok usaha Rp2 triliun ke Bank SMBC Indonesia, dijamin penuh oleh induk usaha Protelindo tanpa perlu persetujuan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T23:05:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IBST_E025B_65488600-2314-4ff0-b576-64551c17ed5e-20261221230548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IBST",
+  "tags": [
+   "IBST",
+   "Transaksi Material",
+   "Protelindo",
+   "Transaksi Afiliasi"
+  ],
+  "body": [
+   "PT Inti Bangun Sejahtera Tbk (IBST) bersama enam perusahaan dalam satu kelompok usaha, yaitu Protelindo, Iforte, Solusi Tunas Pratama (SUPR), BIT Teknologi Nusantara, Varnion Technology Semesta, dan Iforte Payment Infrastructure, menandatangani perubahan keempat atas perjanjian fasilitas kredit dengan PT Bank SMBC Indonesia Tbk pada 18 Desember 2026. Perjanjian yang semula diteken pada Desember 2021 dan sudah beberapa kali diubah ini mengubah batas total fasilitas pinjaman untuk seluruh peminjam menjadi Rp2 triliun, dengan sub-limit yang dialokasikan khusus untuk IBST sebesar Rp1 triliun, setara 39 persen dari ekuitas perseroan berdasarkan laporan keuangan audit per 31 Desember 2025.",
+   "Dalam perjanjian ini, Protelindo memberikan jaminan perusahaan yang menanggung pemenuhan seluruh kewajiban semua peminjam dalam kelompok usaha tersebut kepada Bank SMBC Indonesia. Transaksi ini tergolong transaksi afiliasi karena Protelindo memegang 99,99 persen saham Iforte dan menjadi pemegang saham tidak langsung IBST lewat Iforte yang menguasai 99,99 persen saham IBST. SUPR adalah anak usaha Protelindo yang 97,39 persen sahamnya dimiliki langsung maupun tidak langsung oleh Protelindo, BIT sepenuhnya dimiliki tidak langsung oleh Protelindo, sementara VTS dan IPAY masing-masing dikuasai Iforte sebesar 60 persen dan 83,53 persen.",
+   "IBST menyatakan tujuan pembaruan fasilitas ini adalah memperoleh syarat dan kondisi pembiayaan yang lebih baik bagi seluruh peminjam, serta menegaskan transaksi ini tidak berdampak negatif material terhadap operasional, hukum, kondisi keuangan, atau kelangsungan usaha perseroan. Karena termasuk transaksi penerimaan pinjaman langsung dari bank dan pemberian jaminan atas pinjaman tersebut, transaksi ini dikecualikan dari kewajiban memakai penilai independen maupun dari persetujuan RUPS sesuai Pasal 11 huruf b dan c POJK Nomor 17/2020, meski tetap dinyatakan sebagai transaksi afiliasi, bukan transaksi benturan kepentingan, berdasarkan POJK Nomor 42/2020."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians performing maintenance on a tall steel tower in rural Indonesia, late afternoon light.",
+  "takeaway": "Saya menilai transaksi ini netral bagi IBST, karena yang terjadi adalah pembaruan pagu fasilitas kredit yang sudah berjalan sejak 2021 dengan sesama perusahaan dalam satu grup usaha, bukan utang baru untuk ekspansi mendadak atau tanda tekanan kas. Yang tersentuh adalah posisi ekuitas, karena pagu pinjaman Rp1 triliun untuk IBST setara 39 persen dari modal sendiri perusahaan, angka yang cukup besar untuk dicatat sebagai kewajiban potensial, dan beban bunga ke depan bisa naik kalau pagu ini benar-benar ditarik penuh. Soal jaminan perusahaan dari Protelindo, artinya kalau salah satu peminjam dalam grup gagal bayar, Protelindo yang menanggung lebih dulu, sehingga risiko kredit yang ditanggung IBST sendiri lebih kecil dibanding jika ia menanggung sendirian. Yang perlu dipantau selanjutnya adalah laporan keuangan periode berikutnya, untuk melihat berapa besar dari pagu Rp1 triliun itu yang benar-benar dicairkan dan dipakai IBST, karena dokumen ini baru soal batas pinjaman, bukan pencairan dana.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "supr-perpanjang-fasilitas-mufg-rp2-5-triliun-jatuh-tempo-2027",
+  "category": "Aksi Korporasi",
+  "title": "SUPR Perpanjang Fasilitas MUFG Rp2,5 Triliun, [Jatuh Tempo] 2027",
+  "deck": "SUPR, Protelindo, Iforte, dan IBST memperpanjang fasilitas pinjaman Rp2,5 triliun dari MUFG Bank hingga 30 November 2027, dengan jaminan perusahaan dari Protelindo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T21:56:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E025B_455d4c51-4800-4c23-a73e-187534eeed32-20261221215603.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SUPR",
+  "tags": [
+   "SUPR",
+   "transaksi material",
+   "MUFG Bank",
+   "Protelindo"
+  ],
+  "body": [
+   "Pada 18 Desember 2026, Solusi Tunas Pratama Tbk (SUPR) bersama tiga perusahaan dalam satu grup usaha, yaitu Protelindo, Iforte Solusi Infotek, dan Inti Bangun Sejahtera (IBST), menandatangani perjanjian perubahan atas perjanjian fasilitas pinjaman yang semula diteken 12 Agustus 2024. Perubahan ini memperpanjang jangka waktu fasilitas senilai Rp2,5 triliun, atau setara dalam dolar AS atau yen Jepang, sampai dengan 30 November 2027. Pemberi pinjamannya adalah MUFG Bank, Ltd. Cabang Jakarta, dan keempat perusahaan tadi berstatus sebagai peminjam bersama. Protelindo, salah satu peminjam, juga memberikan jaminan perusahaan untuk menanggung seluruh kewajiban dalam perjanjian tersebut.",
+   "Nilai fasilitas ini setara 31,16 persen dari ekuitas SUPR berdasarkan laporan keuangan auditan per 31 Desember 2025, sehingga menurut aturan Otoritas Jasa Keuangan transaksi ini tergolong transaksi material. Karena nilainya berada di atas 20 persen namun di bawah 50 persen dari ekuitas, SUPR tidak wajib meminta persetujuan RUPS maupun menyewa jasa penilai independen untuk menilai kewajaran transaksi ini, sesuai pengecualian dalam Pasal 11 huruf b dan c POJK Nomor 17/2020. Perseroan juga menegaskan ini adalah transaksi afiliasi, karena Protelindo menguasai 97,39 persen saham SUPR secara langsung dan tidak langsung, Iforte adalah anak usaha Protelindo yang 99,99 persen sahamnya dimiliki Protelindo, dan IBST adalah anak usaha Iforte yang 99,99 persen sahamnya dimiliki Iforte. Meski begitu, manajemen menyatakan transaksi ini bukan transaksi benturan kepentingan sesuai POJK Nomor 42/2020, karena termasuk kategori pinjaman langsung dari bank serta pemberian jaminan atas pinjaman tersebut.",
+   "Manajemen SUPR menjelaskan bahwa perpanjangan tenor fasilitas ini memberi fleksibilitas pendanaan bagi keempat peminjam untuk kegiatan usahanya, dan menegaskan tidak ada dampak negatif material terhadap operasional, aspek hukum, kondisi keuangan, atau kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Telecommunication towers standing in a rural Indonesian landscape, technicians checking equipment at the base, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi SUPR, karena yang terjadi hanyalah perpanjangan tenor fasilitas pinjaman yang sudah berjalan sejak 2024, bukan penambahan utang baru, dan perseroan sendiri menegaskan tidak ada dampak negatif material. Yang tersentuh adalah beban bunga, sebab fasilitas Rp2,5 triliun ini tetap jadi sumber bunga berjalan bagi grup usaha, serta rasio 31,16 persen terhadap ekuitas, yaitu ukuran seberapa besar nilai pinjaman ini dibanding modal sendiri SUPR, yang menjadi alasan transaksi ini wajib diumumkan sebagai transaksi material meski tidak perlu restu RUPS. Yang perlu dipantau berikutnya adalah tenggat fasilitas pada 30 November 2027, saat SUPR bersama Protelindo, Iforte, dan IBST harus melunasi fasilitas tersebut atau kembali bernegosiasi perpanjangan dengan MUFG Bank.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-11-30",
+    "acara": "Jatuh tempo fasilitas pinjaman Rp2,5 triliun dari MUFG Bank"
+   }
+  ]
+ },
+ {
   "slug": "bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis",
   "category": "BUMN",
   "title": "BRI Rayakan HUT ke-131, Soroti [Keberlanjutan] Bisnis",
@@ -552,6 +614,32 @@ var ARTICLES = [
   "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
  },
  {
+  "slug": "arko-teken-pinjaman-rp50-miliar-dari-bank-permata-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "ARKO Teken Pinjaman Rp50 Miliar dari Bank Permata [Modal Kerja]",
+  "deck": "Arkora Hydro menandatangani perjanjian pembiayaan senilai Rp50 miliar dengan Bank Permata untuk modal kerja, efektif 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:12:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ARKO_E019_b370efb9-18dd-4cdd-8ed6-848cedc0bcca-20261221171204.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARKO",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "pinjaman",
+   "Bank Permata"
+  ],
+  "body": [
+   "PT Arkora Hydro Tbk (ARKO) menandatangani Akta Perjanjian Pembiayaan Nomor 06 dengan PT Bank Permata Tbk pada 21 Desember 2026. Nilai maksimum fasilitas pembiayaan ini adalah Rp50 miliar, dan akta tersebut dibuat di hadapan notaris Sita Listiani di Jakarta. Perseroan menyebutkan dana dari fasilitas ini akan dipakai untuk modal kerja, tanpa merinci jangka waktu pinjaman maupun suku bunganya.",
+   "Laporan keterbukaan informasi ini ditandatangani oleh Aldo Artoko mewakili manajemen ARKO, sementara pelaporan resminya ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia disampaikan oleh Corporate Secretary Ricky Hartono. Perseroan menyatakan perolehan fasilitas ini membawa dampak positif bagi kegiatan operasional, keuangan, dan kelangsungan usahanya, namun dokumen tidak mencantumkan rincian lebih lanjut soal bunga pinjaman, tenor, atau jadwal pencairan dana."
+  ],
+  "fotoAdegan": "Small hydroelectric power station beside a fast flowing river in green hills, turbine house, overcast daylight",
+  "takeaway": "Laporan ini netral bagi fundamental Arkora Hydro, karena dokumennya hanya menyebut nilai pokok pinjaman dan tujuan penggunaannya tanpa mencantumkan suku bunga atau tenor, sehingga belum bisa dinilai apakah fasilitas ini menguntungkan atau memberatkan perseroan. Pinjaman baru seperti ini akan menambah beban bunga, yaitu biaya yang harus dibayar perseroan ke bank setiap periode, dan juga menambah arus kas masuk untuk membiayai kegiatan operasional sehari-hari seperti pembelian bahan baku atau pembayaran gaji. Pernyataan perseroan bahwa dampaknya positif perlu dilihat sebagai klaim sepihak emiten, bukan penilaian independen, karena tidak didukung angka pembanding seperti total utang atau ekuitas perseroan saat ini. Yang perlu dipantau selanjutnya adalah apakah Arkora Hydro akan mengungkapkan realisasi penggunaan dana pinjaman ini dan dampaknya terhadap beban bunga perseroan pada laporan keuangan mendatang, mengingat dokumen ini tidak mencantumkan tanggal pencairan atau jatuh tempo.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Pinjaman"
+ },
+ {
   "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
   "category": "Makroekonomi",
   "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
@@ -578,6 +666,67 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah di sini bukan peringkatnya, yang tetap bertahan di BBB+, melainkan arah pandangan jangka pendeknya. Sebelum afirmasi ini keluar, R&I sudah menurunkan outlook dari positif menjadi stabil, artinya peluang kenaikan peringkat dalam waktu dekat sudah mengecil lebih dulu, dan afirmasi kali ini hanya mengonfirmasi posisi itu, bukan membukanya kembali. Yang terdampak langsung adalah pemerintah dan perusahaan yang menerbitkan surat utang ke investor asing, karena peringkat seperti ini jadi salah satu acuan investor menentukan bunga pinjaman yang mereka minta. R&I sendiri memproyeksikan defisit transaksi berjalan, yakni kondisi saat uang yang keluar untuk membayar kebutuhan ke luar negeri lebih besar dari yang masuk, bakal melebihi 1 persen dari ukuran ekonomi Indonesia pada 2026 akibat kenaikan harga minyak dunia, sehingga yang perlu dipantau berikutnya adalah apakah tekanan harga minyak itu terus membesar atau mereda di data neraca dagang dan transaksi berjalan pada kuartal-kuartal mendatang.",
   "fotoGagal": 3
+ },
+ {
+  "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik CNMA 28 Desember: [Laba Bersih] 9M26 Turun 17,4%",
+  "deck": "Materi Public Expose Tahunan CNMA mengungkap laba bersih 9M26 turun 17,4% menjadi Rp368 miliar, seiring penonton domestik yang melemah; acara berlangsung 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:51:37",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CNMA_E003_4eec27c9-9f9e-4ba4-b8ed-37aa9372a2fa-20261221165139.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CNMA",
+  "tags": [
+   "CNMA",
+   "Public Expose",
+   "Cinema XXI",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "PT Nusantara Sejahtera Raya Tbk (CNMA), operator jaringan bioskop Cinema XXI, menyampaikan materi Paparan Publik Tahunan 2026 kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 21 Desember 2026, menjelang pelaksanaan acara pada 28 Desember 2026. Dalam materi itu, perseroan melaporkan laba bersih yang menjadi hak pemegang saham induk (PATMI) sepanjang Januari-September 2026 sebesar Rp368 miliar, turun 17,4 persen dibandingkan Rp445 miliar pada periode sama 2025. Penurunan ini sejalan dengan jumlah penonton yang turun 8,7 persen menjadi 57,9 juta orang, dari 63,4 juta pada Januari-September 2025.",
+   "Penurunan penonton terutama berasal dari film domestik yang turun 15,3 persen menjadi 32,5 juta, sementara penonton film internasional justru naik 1,6 persen menjadi 25,3 juta. Akibatnya, total pendapatan sembilan bulan pertama 2026 turun 3,3 persen secara tahunan, dengan pendapatan dari tiket turun 7,9 persen. Namun kinerja kuartal ketiga 2026 membaik: pendapatan naik 7,5 persen dibanding kuartal sama tahun lalu, dan EBITDA tumbuh 14 persen menjadi Rp488 miliar dengan margin EBITDA naik ke 32,1 persen. Harga rata-rata tiket naik tipis 0,9 persen menjadi Rp46.600, dan belanja makanan serta minuman per pelanggan naik 8,4 persen menjadi Rp27.302. Per 18 Desember 2026, CNMA mengoperasikan 274 bioskop dengan 1.410 layar di 56 kota dan 31 kabupaten, bertambah 7 bioskop dan 22 layar baru sejak akhir 2025, termasuk di Cianjur, Semarang, Maros, Sorong, Labuan Bajo, dan Tangerang.",
+   "Materi ini juga mencantumkan bahwa perseroan telah membagikan dividen interim 2026 sebesar Rp4 per saham dengan total Rp333,1 miliar, melanjutkan pola pembayaran dividen tinggi pada tahun-tahun sebelumnya: rasio pembayaran 97 persen dari laba 2023, 141 persen dari laba 2024, dan 103 persen dari laba 2025. Posisi kas perseroan per September 2026 tercatat sekitar Rp1,6 triliun, sementara belanja modal turun tajam 43,4 persen menjadi Rp296 miliar seiring berkurangnya pembukaan gerai baru dibanding tahun sebelumnya."
+  ],
+  "fotoAdegan": "Customers queuing at a modern cinema concession stand buying popcorn and drinks, dim ambient lighting",
+  "takeaway": "Laporan ini condong negatif bagi fundamental CNMA, karena laba bersih sembilan bulan pertama 2026 turun 17,4 persen dan pendapatan tiket ikut tergerus 7,9 persen akibat penonton domestik yang melemah. Yang tersentuh adalah laba bersih yang jadi dasar perhitungan laba per saham, EBITDA yang menggambarkan kemampuan perseroan menghasilkan kas dari operasional sebelum bunga, pajak, dan penyusutan, serta rasio pembayaran dividen yang dalam dua tahun terakhir melebihi 100 persen laba bersih sehingga sebagian dividen diambil dari kas cadangan, bukan murni dari laba tahun berjalan. Pelaku pasar mencermati pos-pos ini karena menunjukkan apakah perusahaan masih mampu membiayai ekspansi dan dividen dari hasil usahanya sendiri. Kabar baiknya, kinerja kuartal ketiga 2026 justru membaik dengan EBITDA naik 14 persen dan laba bersih kuartalan naik 24,5 persen dibanding periode sama tahun lalu. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose Tahunan pada 28 Desember 2026, saat manajemen biasanya menjelaskan lebih rinci strategi mengatasi penurunan penonton domestik dan proyeksi kinerja kuartal keempat.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 CNMA"
+   }
+  ]
+ },
+ {
+  "slug": "pico-akuisisi-aset-rp30-3-miliar-kapasitas-drum-plastik-bertambah",
+  "category": "Aksi Korporasi",
+  "title": "PICO Akuisisi Aset Rp30,3 Miliar: [Kapasitas] Drum Plastik Bertambah",
+  "deck": "PICO membeli mesin blow moulding, moulding, dan bangunan pabrik senilai total Rp30,3 miliar dari dua pemasok, salah satunya distributor afiliasi, untuk menambah kapasitas produksi drum plastik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:46:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PICO_E019_30085e5b-dc50-4aba-8430-b384a52dee40-20261221164615.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PICO",
+  "tags": [
+   "PICO",
+   "Pembelian Aset",
+   "Transaksi Afiliasi",
+   "Kapasitas Produksi"
+  ],
+  "body": [
+   "Pelangi Indah Canindo Tbk (PICO) pada 21 Desember 2026 melaporkan pembelian tiga jenis aset untuk lini produksi drum plastiknya. Aset pertama adalah satu unit mesin Kautex Plastic Blow Moulding Drum berkapasitas 150L/160L/220L Double Ring senilai Rp8,2 miliar. Aset kedua adalah satu unit/set moulding senilai Rp4,605 miliar, dan aset ketiga berupa instalasi dan bangunan pabrik senilai Rp17,5 miliar. Total nilai perolehan ketiga aset itu mencapai sekitar Rp30,305 miliar, dibeli dari dua penjual, yaitu PT Karya Anugerah Berkarya dan PT Prajamita Internusa.",
+   "Dari sisi pendanaan, Rp8,2 miliar untuk pembelian mesin dicatat sebagai utang dagang yang akan dilunasi bertahap hingga Oktober 2027. Sisanya, Rp22,105 miliar untuk moulding dan bangunan, dilunasi dengan merealisasikan (mereklasifikasi) akun uang muka jangka panjang pembelian aset yang sudah dicatat perusahaan sebelumnya.",
+   "PICO menyebut PT Karya Anugerah Berkarya tidak memiliki hubungan afiliasi dengan perseroan, sementara PT Prajamita Internusa merupakan pihak afiliasi karena berperan sebagai distributor pemasaran produk steel drum PICO. Perusahaan menegaskan transaksi ini bukan transaksi material karena nilainya tidak melebihi 20 persen ekuitas perseroan menurut laporan keuangan audit 2025, dan menyatakan transaksi ini akan mendukung operasional serta menambah kapasitas produksi drum plastik perusahaan."
+  ],
+  "fotoAdegan": "Factory workers inspecting rows of large blue plastic drums beside industrial blow molding machinery on a metal packaging production floor",
+  "takeaway": "Transaksi ini netral bagi fundamental PICO: nilainya di bawah ambang batas transaksi material (20 persen ekuitas) dan sebagian besar dananya, Rp22,105 miliar, sudah dialokasikan sebelumnya sebagai uang muka jangka panjang sehingga bukan pengeluaran kas baru yang membebani. Yang berubah di neraca adalah aset tetap bertambah lewat mesin, moulding, dan bangunan pabrik, sementara pos uang muka jangka panjang berkurang karena direalisasikan, dan utang dagang bertambah Rp8,2 miliar yang akan menyedot kas secara bertahap sampai lunas. Perlu dicatat juga salah satu penjual, PT Prajamita Internusa, adalah distributor produk steel drum milik PICO sendiri, sehingga transaksi ini tergolong transaksi dengan pihak afiliasi meski perusahaan menyatakan tidak ada benturan kepentingan. Yang perlu dipantau berikutnya adalah pelunasan utang dagang tersebut hingga Oktober 2027 dan apakah penambahan kapasitas produksi drum plastik benar-benar terealisasi dalam kinerja laba PICO ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi - Pembelian Aset"
  },
  {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
@@ -13874,8 +14023,8 @@ var ARTICLES = [
  {
   "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
   "category": "Aksi Korporasi",
-  "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
-  "deck": "Perseroan mengajukan permohonan penetapan jumlah pemegang saham ke OJK pada 10 Desember 2026, salah satu syarat go private dan delisting, dengan keputusan OJK ditargetkan terbit 17 Desember 2026.",
+  "title": "Paparan Publik HITS: Laba US$1,93 Juta, [Go Private] Tahap Akhir",
+  "deck": "Notulensi Paparan Publik 16 Desember: HITS catat laba bersih US$1,93 juta, utang turun, ekuitas naik per September 2026, proses go private tetap berjalan tanpa dividen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T18:54:58",
@@ -13884,19 +14033,19 @@ var ARTICLES = [
   "emiten": "HITS",
   "tags": [
    "HITS",
-   "go private",
-   "delisting",
-   "laporan keuangan"
+   "Go Private",
+   "Delisting",
+   "Paparan Publik"
   ],
   "body": [
-   "PT Humpuss Intermoda Transportasi Tbk (HITS) mengajukan permohonan penetapan jumlah pemegang saham kepada Otoritas Jasa Keuangan (OJK) pada 10 Desember 2026, salah satu syarat administratif sebelum perseroan bisa resmi menjadi perusahaan tertutup (go private) dan keluar dari pencatatan Bursa Efek Indonesia (delisting). Dalam materi public expose tahunan yang disampaikan ke bursa, perseroan menyebut penetapan dari OJK ini ditargetkan terbit pada 17 Desember 2026.",
-   "Proses go private HITS sudah berjalan sejak awal 2025. Perseroan meminta suspensi sementara perdagangan sahamnya pada 25 Maret 2025 dan dikabulkan BEI sehari setelahnya. Pada 8 April 2025 perseroan mengumumkan rencana delisting dan go private, lalu mendapat persetujuan dari pemegang saham independen melalui RUPS Independen pada 10 April 2025. Sebagai bagian dari proses itu, PT Joyoagung Permata (JAP) menggelar penawaran tender sukarela pada 24 Juni hingga 24 Juli 2025 untuk membeli sebanyak-banyaknya 74.861.121 saham publik HITS, setara 1,05 persen dari seluruh saham yang diperdagangkan di bursa, dengan harga Rp330 per saham.",
-   "Untuk pemegang saham yang tidak dapat dihubungi, Pengadilan Negeri Jakarta Selatan menerbitkan penetapan ketidakhadiran (afwezigheid) pada 3 Februari 2026 dengan nomor perkara 907/Pdt.P/2025/PN JKT.SEL, yang memungkinkan perseroan melanjutkan proses go private tanpa persetujuan langsung dari pemegang saham yang tidak diketahui keberadaannya. Setelah penetapan jumlah pemegang saham oleh OJK, HITS masih harus mendapat konfirmasi atas seluruh kewajibannya kepada OJK, KSEI, dan BEI, mengubah anggaran dasar menjadi perusahaan tertutup, sebelum akhirnya mengajukan permohonan pernyataan efektif delisting yang menurut POJK 45/2024 diproses sekitar 14 hari kerja oleh OJK.",
-   "Di luar proses go private, kinerja keuangan HITS sepanjang Januari-September 2026 membaik dibanding periode sama tahun lalu. Dengan total armada 55 kapal per akhir 2025, pendapatan usaha naik 5 persen menjadi US$105,30 juta dan laba bersih melonjak 39,2 persen menjadi US$1,93 juta, sementara EBITDA naik 2,9 persen menjadi US$30,92 juta meski total beban usaha naik lebih cepat, 10,7 persen, menjadi US$109,69 juta. Pendapatan jasa sewa kapal, kontributor utama, naik 4,6 persen menjadi US$103,32 juta, dengan rincian sewa kapal kimia naik 27,9 persen menjadi US$36,88 juta, kapal LNG naik tipis 1,6 persen menjadi US$28,56 juta, kapal minyak mentah dan BBM turun 10,1 persen menjadi US$27,47 juta, dan segmen lain seperti penunjang armada laut, pengerukan, reklamasi, dan kapal OSV naik 7,7 persen menjadi US$10,40 juta. Pendapatan dari manajemen awak dan kapal naik 32,8 persen menjadi US$1,99 juta. Nilai buku armada naik 11,2 persen menjadi US$180,91 juta, dengan komposisi per 30 September 2026 didominasi kapal LNG (42,6 persen dari nilai buku), disusul kapal minyak jadi (23,6 persen), kapal kimia cair (13,7 persen), kapal tunda (11,6 persen), kapal minyak mentah (4,7 persen), kapal keruk (2,7 persen), dan tongkang (1,1 persen). Perseroan menyebut ke depan kegiatan usaha grup akan ditopang oleh PT Humpuss Maritim Internasional Tbk, dengan tujuan memberi keleluasaan lebih untuk investasi armada dan efisiensi."
+   "Notulensi resmi Paparan Publik Tahunan HITS yang baru dirilis pada 21 Desember 2026 mengungkap rincian kinerja keuangan yang sebelumnya belum dipaparkan secara terbuka. Direktur Marsum menyampaikan bahwa hingga September 2026, pendapatan HITS naik 5,0 persen menjadi US$105,30 juta, didorong oleh jasa sewa kapal yang tumbuh 4,6 persen menjadi US$103,32 juta. Di tengah kenaikan beban, perseroan membukukan laba bersih US$1,93 juta, dengan EBITDA, yaitu laba usaha sebelum dipotong bunga, pajak, dan penyusutan, tercatat US$30,92 juta atau setara margin 29,4 persen.",
+   "Struktur keuangan HITS juga disebut membaik. Per 30 September 2026, total liabilitas turun dari US$231,87 juta menjadi US$225,66 juta, sementara ekuitas, yaitu selisih antara aset dan utang yang menjadi hak pemegang saham, naik dari US$103,65 juta menjadi US$107,44 juta. Total aset tercatat US$333,11 juta pada periode itu, tidak jauh berbeda dari posisi akhir 2025 sebesar US$335,52 juta yang pernah disampaikan dalam paparan publik sebelumnya. Nilai buku armada kapal tumbuh 11,2 persen menjadi US$180,91 juta, dengan kapal pengangkut gas alam cair atau LNG menjadi porsi terbesar sebesar 42,6 persen, disusul kapal pengangkut minyak sebesar 23,6 persen.",
+   "Soal proses go private, Direktur Utama Djoko Wiseno memaparkan kronologinya secara lebih rinci dalam notulensi ini. Perdagangan saham HITS disuspensi sejak 25 Maret 2025 setelah perseroan mengajukan permohonan dan dikabulkan Bursa Efek Indonesia sehari kemudian. Rencana go private diumumkan 8 April 2025, disetujui pemegang saham independen pada RUPS Independen 10 April 2025, dan disahkan RUPSLB pada 2 Juni 2025. Untuk pemegang saham yang tidak dapat dihubungi, HITS mengantongi penetapan ketidakhadiran atau afwezigheid dari Pengadilan Negeri Jakarta Selatan dengan nomor perkara 907/Pdt.P/2025/PN JKT.SEL tertanggal 3 Februari 2026, yang diumumkan ke publik sehari setelahnya. Sebelum itu, seluruh pemegang saham publik sempat mendapat kesempatan menjual saham lewat penawaran tender sukarela PT Joyoagung Permata pada 24 Juni hingga 24 Juli 2025 dengan harga Rp330 per saham.",
+   "Permohonan penetapan jumlah pemegang saham ke OJK, yang diajukan 10 Desember 2026, menurut manajemen diharapkan terbit dalam waktu dekat yakni pada 17 Desember 2026, namun notulensi ini tidak mengonfirmasi apakah penetapan tersebut sudah benar-benar keluar. Setelah penetapan itu, tahapan berikutnya adalah perubahan anggaran dasar menjadi perusahaan tertutup lewat notaris, permohonan pernyataan efektif delisting ke OJK, dan penerbitan pernyataan efektif delisting yang menurut POJK Nomor 45 Tahun 2024 memakan waktu sekitar 14 hari kerja. Manajemen kembali menegaskan bahwa dengan kondisi arus kas saat ini, perseroan tidak lagi membagikan dividen kepada pemegang saham."
   ],
   "fotoAdegan": "Cargo and tanker ships anchored in a busy Indonesian port, tugboats moving nearby, late afternoon light",
-  "takeaway": "Laporan ini condong positif karena kinerja keuangan sembilan bulan 2026 membaik nyata, pendapatan naik 5 persen dan laba bersih melonjak 39,2 persen dibanding periode sama tahun lalu, sementara proses go private berjalan sesuai rencana tanpa kendala baru. Pos yang tersentuh adalah laba bersih dan EBITDA, yaitu ukuran laba operasional sebelum bunga, pajak, dan penyusutan yang biasa dipakai investor menilai kemampuan perusahaan menghasilkan kas dari bisnis intinya; EBITDA HITS naik 2,9 persen jadi US$30,92 juta meski beban usaha naik lebih cepat, 10,7 persen. Nilai buku armada kapal, yakni nilai aset kapal yang tercatat di pembukuan perusahaan, juga naik 11,2 persen menjadi US$180,91 juta, menandakan penambahan kapasitas. Yang perlu dipantau berikutnya adalah keputusan OJK soal penetapan jumlah pemegang saham yang ditargetkan terbit 17 Desember 2026, salah satu syarat terakhir sebelum HITS bisa mengajukan perubahan anggaran dasar dan akhirnya delisting resmi dari bursa.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini netral bagi pemegang saham publik yang masih bertahan: data kinerja yang baru terungkap genap positif, laba bersih kembali dibukukan, utang berkurang, dan ekuitas bertambah, tetapi itu tidak mengubah kenyataan bahwa dividen tetap disetop dan proses go private tetap berjalan menuju delisting. Ekuitas adalah modal bersih yang menjadi hak pemegang saham setelah dikurangi seluruh utang, jadi kenaikannya dari US$103,65 juta menjadi US$107,44 juta menandakan nilai buku perusahaan membesar, sementara EBITDA sebesar US$30,92 juta dengan margin 29,4 persen menunjukkan bisnis inti pelayaran masih menghasilkan kas operasional yang sehat meski laba bersih akhir hanya US$1,93 juta setelah dipotong berbagai beban. Penurunan utang dari US$231,87 juta menjadi US$225,66 juta juga berarti beban bunga ke depan berpotensi lebih ringan, karena porsi utang berbunga mengecil. Yang perlu dipantau berikutnya adalah kepastian status penetapan OJK atas jumlah pemegang saham yang ditargetkan terbit 17 Desember 2026, sebab dokumen terbaru ini pun belum mengonfirmasinya, padahal itu syarat sebelum HITS bisa mengubah anggaran dasar dan mengajukan pernyataan efektif delisting yang menurut aturan OJK memakan waktu sekitar 14 hari kerja.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -13904,7 +14053,22 @@ var ARTICLES = [
     "tanggal": "2026-12-17",
     "acara": "Target terbitnya penetapan OJK atas jumlah pemegang saham HITS"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T16:56:22",
+    "ringkas": "Public Expose 16 Desember: manajemen HITS pastikan dividen disetop karena arus kas, sementara proses go private berlanjut tanpa kepastian status OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_HITS_E003_cba8e5b1-0e84-4111-9c99-ab606e254ff3-20261221165624.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-21T16:55:29",
+    "ringkas": "Notulensi Paparan Publik HITS ungkap laba bersih US$1,93 juta, utang turun, ekuitas naik per September 2026, proses go private masih berjalan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_HITS_E003_dcdd6621-2a9e-493f-b959-1ceb90f24ab1-20261221165532.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T16:55:29"
  },
  {
   "slug": "cbdk-klarifikasi-kebakaran-pik2-bukan-area-operasional",
@@ -15026,8 +15190,8 @@ var ARTICLES = [
  {
   "slug": "cbre-public-expose-ekuitas-negatif-pmhmetd-tertunda-ke-2027",
   "category": "Aksi Korporasi",
-  "title": "CBRE Public Expose: Ekuitas Negatif, PMHMETD [Tertunda] ke 2027",
-  "deck": "Ekuitas CBRE berbalik negatif Rp144,86 miliar akibat rugi Rp191,77 miliar, sementara rencana rights issue PMHMETD I gagal efektif dua kali dan menunggu RUPSLB ketiga 16 Desember 2026.",
+  "title": "Public Expose CBRE: [PMHMETD I] Dirancang Konversi Utang jadi Saham",
+  "deck": "Public Expose Tahunan CBRE 16 Desember mengungkap PMHMETD I dirancang mengonversi utang jadi saham, sementara gugatan wanprestasi sejak September 2026 dinyatakan sudah lunas.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T12:48:45",
@@ -15036,19 +15200,19 @@ var ARTICLES = [
   "emiten": "CBRE",
   "tags": [
    "CBRE",
-   "Public Expose",
    "PMHMETD I",
+   "Public Expose",
    "Ekuitas Negatif"
   ],
   "body": [
-   "PT Cakra Buana Resources Energi Tbk (CBRE) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, menjelang acara paparan publik yang dijadwalkan berlangsung 16 Desember 2026 di Jakarta. Susunan direksi dan komisaris Perseroan saat ini terdiri dari Suganto Gunawan sebagai Komisaris Utama, Suwito sebagai Komisaris, H.R. Agung Laksono sebagai Komisaris Independen, Suminto Husin Giman sebagai Direktur Utama, dan Amanda Octania sebagai Direktur. Perseroan yang berdiri pada 17 Juni 2016 dan mulai tercatat di bursa pada 29 Desember 2022 ini menghimpun dana Rp79,70 miliar dari penawaran umum perdana 738 juta lembar saham, dan kini mengoperasikan delapan unit kapal yang terdiri dari empat kapal tongkang, dua kapal tunda, satu kapal induk Bulk Carrier Supramax bernama MV Majestic Laksono, serta satu kapal Offshore Support Vessel bernama Gunanusa Hai Long 106.",
-   "Materi tersebut mengungkap ekuitas Perseroan per kuartal III 2026 berbalik menjadi negatif Rp144,86 miliar, dari posisi positif Rp46,91 miliar pada akhir 2025. Perseroan menjelaskan perubahan ini terutama disebabkan rugi neto Rp191,77 miliar yang dipengaruhi kerugian selisih kurs, rugi bruto, dan beban keuangan. Dari sisi laba rugi, pendapatan Perseroan memang naik menjadi Rp140,45 miliar dari Rp28,54 miliar pada periode yang sama tahun sebelumnya, namun rugi bruto ikut melebar menjadi Rp26,69 miliar dan rugi sebelum pajak membesar menjadi Rp190,09 miliar. Di sisi liabilitas, utang jangka pendek justru turun Rp569,03 miliar menjadi Rp239,97 miliar setelah Perseroan melunasi utang kepada Hilong Shipping Holding Limited terkait pembelian kapal Gunanusa Hai Long 106, yang sebelumnya dibiayai fasilitas pinjaman US$45 juta bertenor delapan tahun dari Bank Maybank Indonesia. Sebaliknya, utang jangka panjang melonjak Rp706,09 miliar menjadi Rp1.855,42 miliar, terutama akibat penarikan pinjaman bank baru dan pengakuan utang kepada PT Garuda Nusantara Mineral atas pengalihan hak tagih promissory note senilai US$20 juta.",
-   "Dokumen juga memaparkan perkembangan rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I) yang sudah disetujui dalam RUPS sejak 18 Desember 2025, namun dua kali gagal memperoleh pernyataan efektif dari Otoritas Jasa Keuangan (OJK). Pendaftaran pertama diajukan ke OJK pada 13 Maret 2026 dengan target efektif Juni 2026, dan pendaftaran kedua diajukan pada 1 September 2026 dengan target efektif Oktober 2026, namun OJK menyatakan Perseroan belum memenuhi sejumlah persyaratan dan ketentuan di bidang Pasar Modal pada kedua kesempatan itu. Perseroan kini menyiapkan pendaftaran ketiga, dengan rencana persetujuan RUPSLB pada 16 Desember 2026, target penyampaian pernyataan pendaftaran ke OJK akhir Desember 2026, dan estimasi efektif pada Februari 2027.",
-   "Di sisi operasional, Perseroan menyebut kapal tunda miliknya saat ini menganggur di Batam dan proses docking-nya ditunda sambil menunggu hasil evaluasi penilaian aset, karena dinilai sudah tidak ekonomis. Manajemen sedang mengevaluasi opsi divestasi atas aset tersebut, sementara kapal Offshore Support Vessel Gunanusa Hai Long 106 terus dioptimalkan melalui kerja sama dengan PT Gunanusa Utama Fabricators untuk mendukung proyek Hidayah Field Phase 1 yang mulai berjalan sejak Agustus 2026."
+   "PT Cakra Buana Resources Energi Tbk (CBRE) menyampaikan laporan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 21 Desember 2026, merangkum jalannya acara yang digelar 16 Desember 2026 di Four Points By Sheraton, Jakarta, dan disiarkan daring lewat Zoom. Dalam sesi tanya jawab, manajemen menjelaskan bahwa rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I) bertujuan mengonversi sebagian utang Perseroan menjadi saham baru, sebagai cara memperbaiki struktur permodalan dan membalik posisi ekuitas yang sudah negatif menjadi positif kembali.",
+   "Manajemen juga mengonfirmasi bahwa gugatan wanprestasi yang diajukan terhadap Perseroan sejak September 2026 sudah diselesaikan, karena seluruh kewajiban yang menjadi dasar gugatan itu telah dilunasi sehingga tidak ada lagi tunggakan yang tersisa. Soal proses PMHMETD I sendiri, Perseroan menyebut masih melengkapi persyaratan administratif yang diminta OJK setelah dua kali pengajuan pendaftaran gagal memperoleh pernyataan efektif, dan pemegang promissory note terkait transaksi kapal Gunanusa Hai Long 106 sempat mengalihkan kepemilikan suratnya kepada pihak lain, peralihan yang disebut berada di luar kendali Perseroan. Informasi mengenai peralihan ini telah disampaikan kepada pemegang saham dalam RUPSLB yang digelar bersamaan pada tanggal yang sama, 16 Desember 2026. Perseroan tetap menargetkan pernyataan efektif dari OJK pada Februari 2027.",
+   "Untuk strategi ke depan, Direktur Utama Suminto Husin Giman menyebut Perseroan memandang transformasi ke sektor minyak dan gas bumi sebagai langkah yang sejalan dengan kebutuhan ketahanan energi nasional, dan sedang menyiapkan rencana penambahan armada kapal di segmen offshore agar bisnis tidak bergantung pada satu unit, yaitu kapal Offshore Support Vessel Gunanusa Hai Long 106. Perseroan menyatakan akan menyampaikan keterbukaan informasi tersendiri jika rencana penambahan armada itu terealisasi.",
+   "Public Expose ini melanjutkan rangkaian materi yang sebelumnya disampaikan Perseroan pada 11 Desember 2026, yang mengungkap ekuitas CBRE per kuartal III 2026 berbalik negatif Rp144,86 miliar dari posisi positif Rp46,91 miliar pada akhir 2025, akibat rugi neto Rp191,77 miliar yang dipengaruhi kerugian kurs, rugi bruto, dan beban keuangan. PMHMETD I sendiri telah disetujui RUPS sejak 18 Desember 2025, tetapi dua pendaftaran ke OJK pada Maret dan September 2026 sama-sama belum memperoleh pernyataan efektif. Acara Public Expose ini dihadiri 25 peserta offline, puluhan peserta daring, dan enam media, tidak termasuk jajaran manajemen dan karyawan Perseroan."
   ],
   "fotoAdegan": "A tugboat and empty barge moored idle at a quiet Batam harbor dock, grey overcast sky, crew checking mooring lines",
-  "takeaway": "Laporan ini condong negatif bagi fundamental CBRE, karena ekuitas perseroan sudah berbalik minus dan rencana penambahan modal untuk menambal kondisi itu dua kali ditolak otoritas pasar modal. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang yang mencerminkan kekayaan bersih pemegang saham, yang kini negatif Rp144,86 miliar akibat rugi bersih Rp191,77 miliar, ditambah utang jangka panjang yang melonjak ke Rp1.855,42 miliar dari pinjaman bank baru dan pengalihan utang promissory note senilai US$20 juta. Ekuitas negatif berarti total utang perseroan sudah melebihi asetnya, kondisi yang biasanya mendorong kreditor dan regulator meminta penguatan modal segera, dan penguatan modal lewat skema hak memesan efek terlebih dahulu itulah yang justru dua kali gagal lolos OJK. Yang perlu dipantau berikutnya adalah RUPSLB 16 Desember 2026 untuk menyetujui pendaftaran ketiga PMHMETD I, serta apakah OJK akhirnya memberi pernyataan efektif pada estimasi Februari 2027, karena tanpa suntikan modal baru posisi ekuitas negatif ini berisiko berlanjut.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini condong netral bagi CBRE: penyelesaian gugatan wanprestasi mengurangi risiko kewajiban yang menggantung, tetapi penjelasan bahwa PMHMETD I ditujukan untuk mengonversi utang menjadi saham justru menegaskan bahwa ekuitas negatif perseroan belum tertangani dan masih bergantung pada proses yang dua kali gagal lolos OJK. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang mencerminkan kekayaan bersih pemegang saham, karena konversi utang menjadi saham berarti sebagian utang perseroan ditukar menjadi kepemilikan saham baru, yang menambah jumlah saham beredar dan berpotensi membuat laba per saham terdilusi bagi pemegang saham lama. Yang juga perlu dicermati adalah peralihan kepemilikan promissory note senilai US$20 juta ke pihak baru yang belum diidentifikasi, karena pihak ini ikut menentukan apakah skema konversi utang bisa berjalan sesuai rencana. Yang dipantau berikutnya adalah penyampaian pernyataan pendaftaran ketiga ke OJK yang ditargetkan akhir Desember 2026, serta apakah OJK akhirnya memberi pernyataan efektif pada target Februari 2027 yang kembali disebut manajemen dalam sesi tanya jawab ini.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -15056,7 +15220,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "RUPSLB persetujuan pendaftaran ketiga PMHMETD I dan Public Expose Tahunan"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T21:32:12",
+    "ringkas": "Public Expose CBRE ungkap PMHMETD I untuk konversi utang jadi saham dan gugatan wanprestasi sejak September 2026 sudah lunas.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CBRE_E003_70884bdd-7e1f-4d88-b5d7-5d18c65a55b8-20261221213214.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T21:32:12"
  },
  {
   "slug": "niro-kri-afirmasi-rating-bbb-mtn-rp750-m-jatuh-tempo-21-des",
@@ -24837,8 +25010,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-mcas-12-januari-2027-jadwal-dps-18-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MCAS 12 Januari 2027: [Jadwal] DPS 18 Desember 2026",
-  "deck": "MCAS menjadwalkan RUPSLB pada 12 Januari 2027, dengan pendaftaran pemegang saham ditutup 18 Desember 2026. Agenda rapat belum diungkap.",
+  "title": "RUPSLB MCAS 12 Januari 2027: [Agenda] Ubah Direksi-Komisaris",
+  "deck": "Surat pemanggilan resmi RUPSLB MCAS terbit, mengungkap agenda tunggal rapat 12 Januari 2027: perubahan susunan Dewan Komisaris dan/atau Direksi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T17:31:03",
@@ -24848,16 +25021,17 @@ var ARTICLES = [
   "tags": [
    "MCAS",
    "RUPSLB",
-   "RUPS",
-   "M Cash Integrasi"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "PT M Cash Integrasi Tbk (MCAS) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027, pukul 10.30 WIB, di Mangkuluhur City Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan. Perusahaan belum mengungkapkan agenda atau mata acara rapat dalam dokumen ini. Agenda resminya baru akan dimuat bersama surat pemanggilan yang dijadwalkan terbit pada 21 Desember 2026, melalui situs BEI, KSEI, dan situs perusahaan.",
-   "Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) perusahaan pada Jumat, 18 Desember 2026, sampai pukul 16.00 WIB, atau yang memiliki saham di sub rekening KSEI saat penutupan perdagangan di BEI pada tanggal yang sama. Rapat akan digelar secara elektronik melalui aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan fasilitas e-proxy dan e-voting bagi pemegang saham yang tidak hadir fisik.",
-   "Dokumen juga menyebutkan hak pemegang saham untuk mengusulkan mata acara rapat. Usulan harus diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu pemegang saham atau lebih yang bersama-sama mewakili minimal 1/20 bagian dari seluruh saham dengan hak suara, disertai alasan dan materi usulan. Surat pemberitahuan kepada OJK ditandatangani oleh Direktur dan Corporate Secretary perusahaan."
+   "PT M Cash Integrasi Tbk (MCAS) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 21 Desember 2026. Dalam surat ini, agenda rapat yang sebelumnya belum diungkap akhirnya diumumkan, yaitu perubahan susunan Dewan Komisaris dan/atau Direksi Perseroan sesuai Anggaran Dasar dan peraturan Otoritas Jasa Keuangan (OJK). Perusahaan belum menyebut nama calon pengurus baru maupun siapa yang akan digantikan.",
+   "RUPSLB akan digelar Selasa, 12 Januari 2027 pukul 10.30 WIB di Mangkuluhur City Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan. Rapat diselenggarakan secara elektronik melalui aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan fasilitas e-proxy dan e-voting bagi pemegang saham yang tidak hadir fisik maupun yang sahamnya berada dalam penitipan kolektif KSEI.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) perusahaan pada Jumat, 18 Desember 2026 sampai pukul 16.00 WIB di Biro Administrasi Efek PT Raya Saham Registra, atau yang memiliki saham di sub rekening KSEI saat penutupan perdagangan di Bursa Efek Indonesia pada tanggal yang sama.",
+   "Pemegang saham yang ingin hadir elektronik atau memberi kuasa elektronik wajib mendaftarkan diri melalui aplikasi eASY.KSEI paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat. Bahan rapat tersedia di situs web perusahaan, www.mcash.id, sejak tanggal pemanggilan ini hingga hari pelaksanaan RUPSLB."
   ],
   "fotoAdegan": "Modern glass office tower exterior in a Jakarta business district, soft morning sunlight, no readable signage",
-  "takeaway": "Pengumuman ini netral bagi fundamental MCAS karena baru berisi jadwal administratif RUPSLB, belum ada keputusan atau agenda korporasi yang bisa dinilai dampaknya. RUPSLB sendiri adalah forum di mana pemegang saham memutuskan hal-hal penting seperti perubahan modal, jumlah saham beredar, atau susunan direksi, sehingga kejelasan agenda baru akan terlihat setelah pemanggilan resmi terbit. Yang perlu dipantau pemegang saham MCAS adalah batas pendaftaran sebagai pemegang saham yang berhak hadir pada 18 Desember 2026, surat pemanggilan berisi agenda lengkap pada 21 Desember 2026, dan pelaksanaan RUPSLB itu sendiri pada 12 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi MCAS karena isinya baru menegaskan agenda RUPSLB, yakni pergantian susunan direksi dan/atau komisaris, tanpa menyebut nama calon atau alasan pergantian yang bisa dinilai dampaknya. Pergantian pengurus tidak langsung mengubah pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi memengaruhi arah strategis dan tata kelola perusahaan ke depan, sehingga pelaku pasar biasanya menunggu kejelasan figur yang masuk atau keluar sebelum menilai dampaknya. Yang perlu dipantau pemegang saham MCAS selanjutnya adalah pelaksanaan RUPSLB pada 12 Januari 2027, saat nama-nama direksi dan komisaris baru, jika ada, akan diajukan dan diputuskan dalam rapat.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -24867,14 +25041,19 @@ var ARTICLES = [
     "acara": "Batas akhir pendaftaran pemegang saham berhak hadir RUPSLB (DPS)"
    },
    {
-    "tanggal": "2026-12-21",
-    "acara": "Tanggal pemanggilan resmi RUPSLB beserta agenda"
-   },
-   {
     "tanggal": "2027-01-12",
-    "acara": "Pelaksanaan RUPSLB MCAS"
+    "acara": "Pelaksanaan RUPSLB MCAS, agenda perubahan direksi/komisaris"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T17:00:02",
+    "ringkas": "Surat pemanggilan RUPSLB MCAS terbit, mengungkap agenda perubahan susunan direksi dan/atau komisaris pada rapat 12 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MCAS_E002_a68a5691-8ff6-411f-a090-69e22afe206f-20261221170009.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T17:00:02"
  },
  {
   "slug": "telkom-latih-180-fasilitator-ai-untuk-umkm-sumatera",
@@ -62228,8 +62407,8 @@ var ARTICLES = [
  {
   "slug": "bcic-jadwalkan-rupslb-pada-17-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BCIC 17 Desember: [Agenda] Rombak Direksi dan Komisaris",
-  "deck": "Panggilan resmi RUPSLB BCIC terbit, memuat agenda penggantian Direktur Utama dan jajaran komisaris, termasuk batalnya pengangkatan satu direktur yang sudah disetujui RUPST sebelumnya.",
+  "title": "RUPSLB BCIC 17 Desember: [Pergantian] Dirut dan Komisaris Disetujui",
+  "deck": "Pemegang saham BCIC menyetujui pengunduran Ritsuo Fukadai dari kursi Dirut dan mengangkat Abdullah Firman Wibowo sebagai penggantinya, menunggu lolos uji kelayakan OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T16:38:36",
@@ -62239,18 +62418,17 @@ var ARTICLES = [
   "tags": [
    "BCIC",
    "RUPSLB",
-   "Direksi dan Komisaris",
-   "Bank JTrust Indonesia"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "PT Bank JTrust Indonesia Tbk (BCIC) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 25 November 2026, dan untuk pertama kalinya mengungkap agenda rapat yang sebelumnya belum diumumkan. Agenda tunggal rapat ini adalah perubahan susunan direksi dan komisaris.",
-   "Dalam agenda itu, perseroan mengusulkan persetujuan pengunduran diri Ritsuo Fukadai sebagai Direktur Utama dan pengakhiran jabatan Cho Won June sebagai Direktur, keduanya efektif sejak rapat ditutup. Dua Komisaris Independen, Benny Siswanto dan Abdullah Firman Wibowo, juga mengundurkan diri efektif sejak penutupan rapat yang sama.",
-   "Sebagai pengganti, perseroan mengusulkan Abdullah Firman Wibowo naik menjadi Direktur Utama dan Hari Satriyono sebagai Direktur baru, keduanya baru efektif menjabat setelah lulus uji kelayakan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan (OJK), dengan masa jabatan sampai RUPST pertama setelah pengangkatan. Edi Setijawan dan Robby Mondong diusulkan sebagai Komisaris Independen baru dengan mekanisme serupa, menjabat sampai RUPST keempat. Perseroan juga mengusulkan perubahan jabatan Masayoshi Kobayashi dari Wakil Presiden Direktur menjadi Direktur.",
-   "Dokumen ini juga melaporkan bahwa perseroan membatalkan rencana pengangkatan Raja Pardede sebagai Direktur, yang sebelumnya sudah disetujui RUPST 30 Juni 2026 dengan syarat lulus uji kelayakan dan kepatutan OJK. Perseroan menyatakan pembatalan ini murni soal efisiensi struktur organisasi karena formasi direksi enam orang saat ini dinilai sudah optimal, bukan soal kapasitas atau kinerja Raja Pardede, yang akan tetap menjabat Senior Executive Vice President urusan tinjauan risiko kredit dan pemulihan aset.",
-   "RUPSLB tetap dijadwalkan pada Kamis, 17 Desember 2026 pukul 14.00 WIB di Sahid Sudirman Center Lantai 35, Jakarta, dengan pemegang saham yang tercatat per 24 November 2026 yang berhak hadir atau memberi kuasa. Pemegang saham bisa menitipkan suara lewat e-proxy eASY.KSEI paling lambat 16 Desember 2026 pukul 12.00 WIB, atau lewat surat kuasa konvensional ke Biro Administrasi Efek PT Sinartama Gunita paling lambat 14 Desember 2026 pukul 16.00 WIB."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Bank JTrust Indonesia Tbk (BCIC) yang digelar 17 Desember 2026 menyetujui seluruh agenda perombakan direksi dan komisaris. Rapat dihadiri pemegang saham yang mewakili 15.821.898.229 saham atau 87,36 persen dari total saham berhak suara, dan 99,97 persen suara yang hadir (15.817.820.317 saham) menyatakan setuju, sementara hanya 0,0025 persen menolak dan 0,0005 persen abstain.",
+   "Dengan hasil itu, pengunduran diri Ritsuo Fukadai sebagai Direktur Utama dan berakhirnya jabatan Cho Won June sebagai Direktur resmi berlaku sejak rapat ditutup, disertai pelunasan dan pembebasan tanggung jawab atas masa jabatan mereka. Dua Komisaris Independen, Benny Siswanto dan Abdullah Firman Wibowo, juga resmi mengundurkan diri pada saat yang sama. Sebagai pengganti, pemegang saham mengangkat Abdullah Firman Wibowo sebagai Direktur Utama baru dan Hari Satriyono sebagai Direktur, serta Edi Setijawan dan Robby Mondong sebagai Komisaris Independen baru. Keempatnya baru resmi menjabat setelah lulus uji kelayakan dan kepatutan (fit and proper test) dari Otoritas Jasa Keuangan (OJK). Masayoshi Kobayashi resmi beralih jabatan dari Wakil Presiden Direktur menjadi Direktur biasa.",
+   "Susunan direksi BCIC pascarapat adalah Direktur Utama Abdullah Firman Wibowo, serta Direktur Masayoshi Kobayashi, Felix Istyono Hartadi Tiono, Helmi A. Hidayat, Hari Satriyono, dan Widjaja Hendra. Susunan dewan komisaris adalah Komisaris Utama Nobiru Adachi, Komisaris Nobuiku Chiba, serta Komisaris Independen Edi Setijawan dan Robby Mondong. Posisi Abdullah Firman Wibowo, Hari Satriyono, Edi Setijawan, dan Robby Mondong masih berstatus menunggu kelulusan uji kelayakan dan kepatutan OJK sebelum efektif penuh.",
+   "Keputusan ini melanjutkan panggilan resmi RUPSLB yang terbit 25 November 2026, yang saat itu juga melaporkan pembatalan rencana pengangkatan Raja Pardede sebagai Direktur meski sudah disetujui RUPST 30 Juni 2026, murni karena pertimbangan efisiensi struktur direksi, bukan soal kinerja. Hasil rapat ini dikonfirmasi lewat surat keterangan notaris Jose Dima Satria tertanggal 18 Desember 2026, dengan Berita Acara Rapat Nomor 194, sementara salinan akta resminya masih dalam proses penyelesaian."
   ],
   "fotoAdegan": "Rows of empty chairs arranged for a corporate shareholders meeting in a large conference hall, soft morning light through tall windows",
-  "takeaway": "Laporan ini netral karena agendanya soal tata kelola dan susunan manajemen, bukan transaksi yang langsung mengubah uang kas atau utang bank, meski ada perubahan arah yang patut dicatat: rencana pengangkatan Raja Pardede yang sudah disetujui RUPST Juni lalu dibatalkan, pertanda formasi direksi masih bisa berubah meski sudah diputuskan pemegang saham. Yang tersentuh di sini adalah komposisi direksi dan komisaris, bukan pos keuangan seperti ekuitas atau laba per saham, tapi pelaku pasar tetap memperhatikannya karena pergantian Direktur Utama bisa mengubah arah strategi bisnis dan cara bank menjalankan kepatuhannya ke OJK. Yang perlu dipantau berikutnya adalah hasil pemungutan suara di RUPSLB pada 17 Desember 2026, serta proses uji kelayakan dan kepatutan OJK yang harus dilalui Abdullah Firman Wibowo, Hari Satriyono, Edi Setijawan, dan Robby Mondong sebelum resmi menjabat.",
+  "takeaway": "Hasil RUPSLB ini netral bagi fundamental keuangan BCIC, karena pergantian direksi dan komisaris tidak langsung mengubah kas, modal, atau utang bank, meski dukungan pemegang saham yang sangat kuat, 99,97 persen suara yang hadir setuju, menunjukkan tidak ada friksi berarti di internal pemegang saham atas perombakan ini. Yang tersentuh di sini hanya komposisi direksi dan komisaris, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi pelaku pasar tetap memperhatikannya karena pergantian Direktur Utama bisa mengubah arah kebijakan kredit dan cara bank menjaga kepatuhan ke OJK. Yang perlu dipantau berikutnya adalah proses uji kelayakan dan kepatutan OJK terhadap Abdullah Firman Wibowo, Hari Satriyono, Edi Setijawan, dan Robby Mondong, karena jabatan mereka baru efektif penuh setelah lulus tes itu, sementara pembatalan pengangkatan Raja Pardede yang sudah disetujui RUPST Juni lalu tetap berlaku.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -62258,29 +62436,19 @@ var ARTICLES = [
     "ringkas": "Panggilan resmi RUPSLB BCIC 17 Desember 2026 terbit, memuat agenda pergantian Dirut dan komisaris serta batalnya pengangkatan Raja Pardede sebagai Direktur.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BCIC_E002_3158e23d-fe06-486d-92b5-77264dd7a385-20261125181421.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-21T16:50:22",
+    "ringkas": "RUPSLB BCIC 17 Desember menyetujui pergantian Dirut dan komisaris dengan dukungan 99,97 persen suara yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BCIC_E013_6d5fe83b-c78c-4b1f-b2da-aeb649020352-20261221165024.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-25T18:14:19",
+  "diperbarui": "2026-12-21T16:50:22",
   "jadwal": [
    {
-    "tanggal": "2026-11-24",
-    "acara": "Tanggal pencatatan pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-11-25",
-    "acara": "Panggilan resmi RUPSLB diumumkan"
-   },
-   {
-    "tanggal": "2026-12-14",
-    "acara": "Tenggat pengiriman surat kuasa konvensional ke BAE"
-   },
-   {
-    "tanggal": "2026-12-16",
-    "acara": "Tenggat pemberian e-proxy lewat eASY.KSEI"
-   },
-   {
     "tanggal": "2026-12-17",
-    "acara": "RUPSLB BCIC digelar di Jakarta"
+    "acara": "RUPSLB BCIC digelar dan menyetujui pergantian direksi-komisaris"
    }
   ],
   "peristiwa": "rups"

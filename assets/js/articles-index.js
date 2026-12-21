@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ibst-perbarui-fasilitas-kredit-rp2-triliun-jaminan-protelindo",
+  "category": "Aksi Korporasi",
+  "title": "IBST Perbarui Fasilitas Kredit Rp2 Triliun, [Jaminan] Protelindo",
+  "deck": "IBST memperoleh sub-limit pinjaman Rp1 triliun dari total fasilitas kelompok usaha Rp2 triliun ke Bank SMBC Indonesia, dijamin penuh oleh induk usaha Protelindo tanpa perlu persetujuan RUPS.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IBST",
+   "Transaksi Material",
+   "Protelindo",
+   "Transaksi Afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IBST_E025B_65488600-2314-4ff0-b576-64551c17ed5e-20261221230548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "supr-perpanjang-fasilitas-mufg-rp2-5-triliun-jatuh-tempo-2027",
+  "category": "Aksi Korporasi",
+  "title": "SUPR Perpanjang Fasilitas MUFG Rp2,5 Triliun, [Jatuh Tempo] 2027",
+  "deck": "SUPR, Protelindo, Iforte, dan IBST memperpanjang fasilitas pinjaman Rp2,5 triliun dari MUFG Bank hingga 30 November 2027, dengan jaminan perusahaan dari Protelindo.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SUPR",
+   "transaksi material",
+   "MUFG Bank",
+   "Protelindo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E025B_455d4c51-4800-4c23-a73e-187534eeed32-20261221215603.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis",
   "category": "BUMN",
   "title": "BRI Rayakan HUT ke-131, Soroti [Keberlanjutan] Bisnis",
@@ -262,6 +294,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "arko-teken-pinjaman-rp50-miliar-dari-bank-permata-modal-kerja",
+  "category": "Aksi Korporasi",
+  "title": "ARKO Teken Pinjaman Rp50 Miliar dari Bank Permata [Modal Kerja]",
+  "deck": "Arkora Hydro menandatangani perjanjian pembiayaan senilai Rp50 miliar dengan Bank Permata untuk modal kerja, efektif 21 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARKO",
+   "Arkora Hydro",
+   "pinjaman",
+   "Bank Permata"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ARKO_E019_b370efb9-18dd-4cdd-8ed6-848cedc0bcca-20261221171204.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
   "category": "Makroekonomi",
   "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
@@ -276,6 +324,38 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",
+  "category": "Aksi Korporasi",
+  "title": "Paparan Publik CNMA 28 Desember: [Laba Bersih] 9M26 Turun 17,4%",
+  "deck": "Materi Public Expose Tahunan CNMA mengungkap laba bersih 9M26 turun 17,4% menjadi Rp368 miliar, seiring penonton domestik yang melemah; acara berlangsung 28 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CNMA",
+   "Public Expose",
+   "Cinema XXI",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CNMA_E003_4eec27c9-9f9e-4ba4-b8ed-37aa9372a2fa-20261221165139.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pico-akuisisi-aset-rp30-3-miliar-kapasitas-drum-plastik-bertambah",
+  "category": "Aksi Korporasi",
+  "title": "PICO Akuisisi Aset Rp30,3 Miliar: [Kapasitas] Drum Plastik Bertambah",
+  "deck": "PICO membeli mesin blow moulding, moulding, dan bangunan pabrik senilai total Rp30,3 miliar dari dua pemasok, salah satunya distributor afiliasi, untuk menambah kapasitas produksi drum plastik.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PICO",
+   "Pembelian Aset",
+   "Transaksi Afiliasi",
+   "Kapasitas Produksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PICO_E019_30085e5b-dc50-4aba-8430-b384a52dee40-20261221164615.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
@@ -6438,88 +6518,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483457-jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-diplomasi-ekonomi-indonesia"
- },
- {
-  "slug": "pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun",
-  "category": "BUMN",
-  "title": "PNM Pertahankan Predikat [Most Trusted] Dua Tahun Beruntun",
-  "deck": "PNM kembali masuk kategori Sangat Terpercaya dalam penilaian tata kelola CGPI 2025, mempertahankan predikat yang sama untuk tahun kedua berturut-turut.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/pnm-pertahankan-predikat-most-trusted-dua-tahun-beruntun.jpg",
-  "imageV": "mxle01hc",
-  "tags": [
-   "PNM",
-   "CGPI",
-   "Tata Kelola Perusahaan",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483448-dua-tahun-beruntun-pnm-pertahankan-predikat-indonesia-most-trusted-company-di-c"
- },
- {
-  "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",
-  "deck": "Bakrie Telecom menjadwalkan paparan publik tahunan secara daring pada 30 Desember 2026 pukul 11.00, membahas kinerja dan rencana usaha.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTEL",
-   "Bakrie Telecom",
-   "Public Expose",
-   "Corporate Secretary"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_BTEL_E003_227785cf-7319-4447-932a-6595fc109844-20261212234112.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
-  "category": "Bisnis",
-  "title": "GENPRO Kumpulkan 500 Pengusaha Bahas [Daya Beli]",
-  "deck": "Sekitar 500 pengusaha dari berbagai daerah berkumpul di Yogyakarta membahas cara bertahan di tengah naiknya biaya produksi dan lemahnya daya beli, menjelang ekspansi organisasi 2027.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/genpro-kumpulkan-500-pengusaha-bahas-daya-beli.jpg",
-  "imageV": "mxkoaevb",
-  "tags": [
-   "GENPRO",
-   "UMKM",
-   "daya beli",
-   "Yogyakarta"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483400-sekitar-500-pengusaha-hadiri-genpro-presidential-summit-2026"
- },
- {
-  "slug": "pertamina-bagikan-50-motor-ke-driver-ojol-loyal",
-  "category": "Energi",
-  "title": "Pertamina Bagikan [50] Motor ke Driver Ojol Loyal",
-  "deck": "Lewat program BOOM periode ketiga, Pertamina mengundi 50 motor dan 20 beasiswa untuk mitra ojek online pengguna MyPertamina, total 100 motor sejak Februari 2026.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/pertamina-bagikan-50-motor-ke-driver-ojol-loyal.jpg",
-  "imageV": "mxkoafa0",
-  "tags": [
-   "Pertamina",
-   "ojek online",
-   "MyPertamina",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483391-total-100-motor-dibagi-pertamina-untuk-mitra-ojol-lewat-program-boom"
- },
- {
-  "slug": "dewan-pengarah-insw-tetapkan-tiga-fokus-ekspor-impor-2027",
-  "category": "Bisnis",
-  "title": "Dewan Pengarah INSW Tetapkan [Tiga] Fokus Ekspor-Impor 2027",
-  "deck": "Rapat Dewan Pengarah INSW menetapkan penguatan sistem penilai risiko pelaku usaha, integrasi surat keterangan asal, dan pengendalian ekspor barang dual-use sebagai agenda 2027.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/negosiasi-dagang-meja.jpg",
-  "tags": [
-   "INSW",
-   "ekspor-impor",
-   "ISRM",
-   "perdagangan internasional"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7303/perkuat-integrasi-layanan-ekspor-impor-dewan-pengarah-insw-fokuskan-tiga-isu-strategis-pada-2027",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

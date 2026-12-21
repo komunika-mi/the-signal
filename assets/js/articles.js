@@ -452,7 +452,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah di sini bukan peringkatnya, yang tetap bertahan di BBB+, melainkan arah pandangan jangka pendeknya. Sebelum afirmasi ini keluar, R&I sudah menurunkan outlook dari positif menjadi stabil, artinya peluang kenaikan peringkat dalam waktu dekat sudah mengecil lebih dulu, dan afirmasi kali ini hanya mengonfirmasi posisi itu, bukan membukanya kembali. Yang terdampak langsung adalah pemerintah dan perusahaan yang menerbitkan surat utang ke investor asing, karena peringkat seperti ini jadi salah satu acuan investor menentukan bunga pinjaman yang mereka minta. R&I sendiri memproyeksikan defisit transaksi berjalan, yakni kondisi saat uang yang keluar untuk membayar kebutuhan ke luar negeri lebih besar dari yang masuk, bakal melebihi 1 persen dari ukuran ekonomi Indonesia pada 2026 akibat kenaikan harga minyak dunia, sehingga yang perlu dipantau berikutnya adalah apakah tekanan harga minyak itu terus membesar atau mereda di data neraca dagang dan transaksi berjalan pada kuartal-kuartal mendatang.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
@@ -734,7 +734,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret ada dua: transaksi dagang dan investasi Indonesia-Hong Kong kini bisa diselesaikan langsung pakai Rupiah atau Renminbi lewat 17 bank ACCD di Indonesia dan 19 di Hong Kong, dan warga Hong Kong bisa belanja di merchant QRIS lewat layanan FPS x UnionPay yang baru jalan 14 Desember 2026. Yang terdampak langsung adalah eksportir-importir serta bank yang ditunjuk sebagai ACCD, dan belakangan turis Hong Kong yang belanja di Indonesia. Skema ini melanjutkan pola BI memperluas transaksi mata uang lokal yang sebelumnya sudah berjalan dengan Tiongkok, Jepang, Malaysia, dan beberapa mitra dagang lain, jadi langkah dengan Hong Kong ini bagian dari tren yang sama, bukan terobosan baru. Yang masih perlu dipantau adalah data realisasi transaksi lewat skema ini, sebab meresmikan kerangka kerja tidak otomatis berarti bank dan pelaku usaha langsung ramai memakainya.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",

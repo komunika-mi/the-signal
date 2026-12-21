@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "PmHsahNJQBM",
+  "title": "Jelang Nataru, Wapres Amran Minta Pemerintah Jaga Harga Pangan",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman meminta Perum Bulog dan Kementerian Pertanian menjaga pasokan dan stabilitas harga pangan menjelang Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Stabilitas harga pangan jelang Nataru jadi penanda penting bagi inflasi dan daya beli masyarakat yang relevan dipantau pelaku usaha.",
+  "terbit": "2026-12-21T10:45:48+00:00"
+ },
+ {
   "id": "6trsEyWhrKk",
   "title": "Presiden Prabowo Pastikan Pasokan Energi Aman Jelang Nataru",
   "category": "Energi",

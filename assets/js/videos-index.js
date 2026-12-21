@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "PmHsahNJQBM",
+  "title": "Jelang Nataru, Wapres Amran Minta Pemerintah Jaga Harga Pangan",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman meminta Perum Bulog dan Kementerian Pertanian menjaga pasokan dan stabilitas harga pangan menjelang Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Stabilitas harga pangan jelang Nataru jadi penanda penting bagi inflasi dan daya beli masyarakat yang relevan dipantau pelaku usaha."
+ },
+ {
   "id": "6trsEyWhrKk",
   "title": "Presiden Prabowo Pastikan Pasokan Energi Aman Jelang Nataru",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "AKIS",
   "summary": "Pelindo Regional 2 Banten menyiapkan Pelabuhan Ciwandan menghadapi libur Natal dan Tahun Baru, dengan 11 kapal disiagakan serta penguatan dermaga dan akses jalan.",
   "takeaway": "Kesiapan infrastruktur pelabuhan ini penting untuk menjaga kelancaran distribusi logistik dan rantai pasok nasional menjelang masa liburan panjang."
- },
- {
-  "id": "Cvz2q1zY_Zs",
-  "title": "Pemerintah Pastikan Pasokan Pangan Aman Jelang Nataru",
-  "category": "Makroekonomi",
-  "program": "AKIS",
-  "summary": "Pemerintah memastikan stok pangan nasional aman menjelang Natal 2026 dan Tahun Baru 2027, dengan cadangan beras Bulog mencapai 4,36 juta ton per 9 Desember 2026.",
-  "takeaway": "Data ketersediaan stok pangan ini jadi indikator penting bagi stabilitas harga dan tekanan inflasi menjelang musim liburan."
  }
 ];

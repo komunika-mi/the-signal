@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan main KEK, melainkan tolok ukur keberhasilannya: pemerintah mulai menegaskan bahwa capaian Rp382,1 triliun investasi dan 330 ribu pekerja di 25 kawasan belum cukup, harus dibarengi kenaikan ekspor dan kualitas lapangan kerja. Pihak yang langsung terdampak adalah investor dan pengelola 18 KEK di luar Jawa, serta pelaku UMKM di sekitar kawasan yang didorong masuk rantai pasok. Arahnya tampak menuju dua jalur sekaligus, yaitu mempercepat realisasi kawasan yang sudah ada dan membuka pasar baru lewat perjanjian dagang dengan Uni Eropa yang efektif 1 Januari 2027 serta perubahan perjanjian dagang dengan Amerika Serikat yang diteken 15 Desember 2026. Yang akan menunjukkan apakah dorongan ini membuahkan hasil atau sekadar target di atas kertas adalah data realisasi investasi KEK pada triwulan I-2027, setelah perjanjian dengan Uni Eropa itu resmi berjalan.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",
@@ -837,7 +837,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah di sini bukan peringkatnya, yang tetap bertahan di BBB+, melainkan arah pandangan jangka pendeknya. Sebelum afirmasi ini keluar, R&I sudah menurunkan outlook dari positif menjadi stabil, artinya peluang kenaikan peringkat dalam waktu dekat sudah mengecil lebih dulu, dan afirmasi kali ini hanya mengonfirmasi posisi itu, bukan membukanya kembali. Yang terdampak langsung adalah pemerintah dan perusahaan yang menerbitkan surat utang ke investor asing, karena peringkat seperti ini jadi salah satu acuan investor menentukan bunga pinjaman yang mereka minta. R&I sendiri memproyeksikan defisit transaksi berjalan, yakni kondisi saat uang yang keluar untuk membayar kebutuhan ke luar negeri lebih besar dari yang masuk, bakal melebihi 1 persen dari ukuran ekonomi Indonesia pada 2026 akibat kenaikan harga minyak dunia, sehingga yang perlu dipantau berikutnya adalah apakah tekanan harga minyak itu terus membesar atau mereda di data neraca dagang dan transaksi berjalan pada kuartal-kuartal mendatang.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "paparan-publik-cnma-28-desember-laba-bersih-9m26-turun-17-4",

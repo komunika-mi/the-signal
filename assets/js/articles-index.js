@@ -5,6 +5,198 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "jatuh-tempo-obligasi-iiff-22-desember-pelunasan-rp245-06-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi IIFF 22 Desember: [Pelunasan] Rp245,06 Miliar",
+  "deck": "Obligasi IIFF02BCN1 senilai Rp245,06 miliar jatuh tempo 22 Desember 2026. IIF akan melunasinya lewat refinancing atau fasilitas kredit cadangan.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IIFF",
+   "obligasi jatuh tempo",
+   "IIF",
+   "pasar obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IIFF_B012_91f24ae5-d452-4f7a-a45c-15a266a3cd39-20261221183148.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "agii-obligasi-rp63-3-miliar-jatuh-tempo-22-desember-dana-siap",
+  "category": "Aksi Korporasi",
+  "title": "AGII: Obligasi Rp63,3 Miliar [Jatuh Tempo] 22 Desember, Dana Siap",
+  "deck": "PT Samator Indo Gas Tbk memastikan dana Rp63,3 miliar sudah tersedia untuk melunasi obligasi dan sukuk ijarah yang jatuh tempo 22 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGII",
+   "obligasi",
+   "sukuk ijarah",
+   "Samator Indo Gas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_AGII_B012_dca60b35-e64c-455f-9481-357bf3a1d3c8-20261221183140.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengalihan-saham-treasuri-ecii-8-95-dijual-30-des-31-mar-2027",
+  "category": "Aksi Korporasi",
+  "title": "Pengalihan Saham Treasuri ECII 8,95%: [Dijual] 30 Des-31 Mar 2027",
+  "deck": "ECII berencana menjual seluruh atau sebagian 119,45 juta saham treasuri (8,95%) mulai 30 Desember 2026 hingga 31 Maret 2027 untuk memenuhi syarat free float minimum.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ECII",
+   "saham treasuri",
+   "free float",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0-20261221180400.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "divestasi-tlkm-telkomsigma-lepas-collega-rp304-9-m-ke-vela",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi TLKM: Telkomsigma Lepas Collega [Rp304,9 M] ke Vela",
+  "deck": "Telkomsigma, anak usaha Telkom, menuntaskan penjualan 70% saham PT Collega Inti Pratama senilai Rp304,9 miliar kepada Vela Indonesia One pada 21 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TLKM",
+   "Telkomsigma",
+   "divestasi",
+   "Vela Software"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TLKM_E019_2b2d7ebb-4b60-412e-b666-950e117e23b1-20261221180205.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sapx-dirikan-anak-usaha-baru-modal-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "SAPX Dirikan [Anak Usaha] Baru, Modal Rp100 Juta",
+  "deck": "SAPX mendirikan anak usaha baru, PT Satria Antaran Prima Express, dengan modal disetor Rp100 juta untuk memperluas bisnis kurir dan logistik.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SAPX",
+   "anak usaha",
+   "transaksi afiliasi",
+   "ekspansi usaha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SAPX_E019_9e6b8335-3e51-43f4-bc7f-aa27599e7c52-20261221180010.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupst-krya-28-desember-panggilan-ketiga-usai-kuorum-gagal-2-kali",
+  "category": "Aksi Korporasi",
+  "title": "RUPST KRYA 28 Desember: [Panggilan Ketiga] Usai Kuorum Gagal 2 Kali",
+  "deck": "RUPST ketiga KRYA digelar 28 Desember 2026 setelah dua pertemuan sebelumnya gagal capai kuorum; OJK izinkan ambang turun ke 30 persen.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRYA",
+   "RUPST",
+   "kuorum rapat",
+   "tata kelola perusahaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_KRYA_E002_a7a074bf-8862-417d-94b8-9f1e563afc2d-20261221175137.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TGRA: Ekuitas Turun 47,8% Imbas [Impairment] Aset",
+  "deck": "Laporan Public Expose tahunan TGRA menunjukkan ekuitas turun 47,8% menjadi Rp26,86 miliar akibat impairment aset proyek Rp17,79 miliar, sementara rugi periode berjalan naik jadi Rp25,29 miliar.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TGRA",
+   "Public Expose",
+   "impairment aset",
+   "suspensi saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TGRA_E003_44a6052b-1c1e-4685-b9b2-9a42c4d96d23-20261221175122.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "kontrak-pltmg-itma-rp315-3-miliar-menang-tender-10-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak PLTMG ITMA Rp315,3 Miliar: [Menang] Tender 10 Tahun",
+  "deck": "ITMA lewat anak usaha IEA memenangkan tender sewa PLTMG dari PT Imbang Tata Alam senilai Rp315,3 miliar untuk 10 tahun, mulai 23 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ITMA",
+   "kontrak",
+   "PLTMG",
+   "tender"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ITMA_E019_e29ad89c-d069-4012-a4e5-ac0379b0ecad-20261221174324.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "voks-jawab-bursa-laba-9m26-rp14-66-m-berbalik-dari-rugi",
+  "category": "Aksi Korporasi",
+  "title": "VOKS Jawab Bursa: Laba 9M26 Rp14,66 M, [Berbalik] dari Rugi",
+  "deck": "VOKS jelaskan ke BEI: laba 9M-2026 Rp14,66 miliar, berbalik dari rugi Rp18,36 miliar tahun lalu, menanggapi permintaan penjelasan bursa soal pergerakan harga saham.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VOKS",
+   "Voksel Electric",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_VOKS_E023A_a14a5737-d888-45a9-b3a4-826e30f75446-20261221174247.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tender-wajib-idea-nawasena-tawar-355-juta-saham-rp66-lembar",
+  "category": "Aksi Korporasi",
+  "title": "Tender Wajib IDEA: Nawasena [Tawar] 355 Juta Saham Rp66/Lembar",
+  "deck": "PT Nawasena Nugra Investama, pengendali baru IDEA, menawarkan beli maksimal 355,1 juta saham publik (33,42%) seharga Rp66 per saham mulai 22 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IDEA",
+   "tender offer",
+   "pengambilalihan",
+   "Nawasena Nugra Investama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IDEA_E010_a844e21b-4462-4d3e-ac18-2d4aacb7b1a8-20261221174149.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fasilitas-kredit-cbre-us-6-5-juta-lunasi-utang-ke-superkrane",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit CBRE US$6,5 Juta: [Lunasi] Utang ke Superkrane",
+  "deck": "CBRE meneken fasilitas kredit revolving senilai US$6,5 juta dari Maybank untuk melunasi promissory note ke PT Superkrane Mitra Utama Tbk dan modal kerja.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CBRE",
+   "fasilitas kredit",
+   "Maybank",
+   "Superkrane"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CBRE_E019_7385d889-7fc2-467a-ae56-884d56d7cad8-20261221174121.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "laporan-kuartal-iii-hrme-rugi-melonjak-ke-rp294-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Kuartal III HRME: [Rugi] Melonjak ke Rp294,6 Miliar",
+  "deck": "Rugi bersih HRME melonjak jadi Rp294,59 miliar pada kuartal III 2026, dari Rp5,7 miliar tahun lalu, seiring beban lain-lain besar dan penjualan aset tetap untuk melunasi utang bank.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HRME",
+   "laporan keuangan",
+   "rugi bersih",
+   "properti"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-90154418-60b2-43e8-82a2-8ff802770bf6-1/FinancialStatement-2026-III-HRME.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
   "category": "Makroekonomi",
   "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
@@ -6331,200 +6523,5 @@ var ARTICLES = [
   "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
   "sourceUrl": "https://www.gaikindo.or.id/10-merek-mobil-paling-laris-di-ri-november-2026/",
   "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru",
-  "category": "BUMN",
-  "title": "Jasa Marga Buka [Fungsional] Tol Jogja-Bawen Saat Nataru",
-  "deck": "Dua ruas Tol Yogyakarta-Bawen dibuka gratis secara situasional pada 18 Desember 2026 hingga 5 Januari 2027 untuk mengurai kepadatan libur akhir tahun.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/jasa-marga-buka-fungsional-tol-jogja-bawen-saat-nataru.jpg",
-  "imageV": "mxk87igc",
-  "tags": [
-   "jasa marga",
-   "tol jogja-bawen",
-   "nataru",
-   "mudik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483332-jasa-marga-siapkan-dua-seksi-jalur-fungsional-tol-jogja-bawen-untuk-nataru"
- },
- {
-  "slug": "penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai",
-  "category": "Industri",
-  "title": "Penjualan Mobil November [Naik], Target GAIKINDO Nyaris Tercapai",
-  "deck": "Penjualan mobil nasional naik 4,3 persen pada November, membuat industri otomotif hanya butuh sekitar 5 ribu unit lagi untuk menyentuh target 850 ribu unit sepanjang 2026.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penjualan-mobil-november-naik-target-gaikindo-nyaris-tercapai.jpg",
-  "imageV": "mxk2ur14",
-  "tags": [
-   "GAIKINDO",
-   "industri otomotif",
-   "penjualan mobil",
-   "wholesale"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/penjualan-mobil-november-2026-naik-target-gaikindo-makin-dekat/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "business-matching-kemendag-capai-us-364-72-juta-hingga-november",
-  "category": "UMKM",
-  "title": "Business Matching Kemendag Capai [US$364,72] Juta hingga November",
-  "deck": "Kemendag mencatat hasil business matching dan pitching UMKM senilai US$364,72 juta sepanjang Januari-November 2026, dengan US$77,46 juta sudah berupa pesanan pembelian nyata.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/gula-merah.jpg",
-  "tags": [
-   "Kemendag",
-   "UMKM",
-   "ekspor",
-   "business matching"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hingga-november-2026-business-matching-kemendag-bukukan-usd-36472-juta",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "spklu-masih-timpang-satu-unit-layani-43-mobil-listrik",
-  "category": "Energi",
-  "title": "SPKLU Masih [Timpang], Satu Unit Layani 43 Mobil Listrik",
-  "deck": "Rasio SPKLU terhadap mobil listrik di Indonesia baru satu banding 43, jauh dari target pemerintah satu banding 17, menurut WRI Indonesia.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/spklu-masih-timpang-satu-unit-layani-43-mobil-listrik.jpg",
-  "imageV": "mxjwo4du",
-  "tags": [
-   "SPKLU",
-   "kendaraan listrik",
-   "WRI Indonesia",
-   "infrastruktur"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/rasio-jumlah-spklu-dan-populasi-mobil-listrik-143-di-bawah-target-pemerintah/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "harga-emas-antam-naik-ke-rp2-495-000-per-gram",
-  "category": "Bisnis",
-  "title": "Harga Emas Antam [Naik] ke Rp2.495.000 per Gram",
-  "deck": "Harga emas batangan Antam naik Rp10.000 menjadi Rp2.495.000 per gram pada Sabtu, 12 Desember 2026, buyback juga naik ke Rp2.223.000 per gram.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-ke-rp2-495-000-per-gram.jpg",
-  "imageV": "mxjwo4iu",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "investasi emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483307-akhir-pekan-harga-emas-antam-12-desember-2026-naik-jadi-2495000-per-gram"
- },
- {
-  "slug": "rupo-obligasi-wika-diundur-ke-22-desember-dari-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU WIKA 21 Desember: Sukuk II Tahap I 2021 Ikut [Ubah Tempo]",
-  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap I 2021 memperluas agenda 21 Desember, kini juga usulkan ubah jatuh tempo, bagi hasil, jadwal bayar, dan rasio keuangan, mengikuti pola seri lain.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "RUPSU",
-   "restrukturisasi utang",
-   "sukuk"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_c647c232-7b0b-4faf-8214-f6a64b88a6fc-20261212105942.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-wika-diundur-ke-22-desember-dari-15-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk WIKA [Diundur] ke 22 Desember dari 15 Desember",
-  "deck": "RUPSU pemegang Sukuk Mudharabah WIKA Tahap I 2020 diundur dari 15 ke 22 Desember 2026, jam mulai juga berubah dari 14.00 ke 09.00 WIB.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "RUPSU",
-   "sukuk mudharabah",
-   "gagal bayar"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_79fd7343-5fff-43c5-873c-b3f8f5d85038-20261212105850.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-wika-diralat-mundur-ke-21-desember-14-00-wib",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk WIKA [Diralat]: Mundur ke 21 Desember, 14.00 WIB",
-  "deck": "Wali amanat Bank Mega meralat jadwal RUPSU Sukuk Mudharabah III WIKA Tahap I: mundur dari 15 Desember menjadi Senin, 21 Desember 2026 pukul 14.00 WIB.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "RUPSU",
-   "Sukuk Mudharabah",
-   "wali amanat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_f884b793-5dba-4400-9ade-2eb68ca4bdcb-20261212105820.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-wika-diralat-rapat-mundur-ke-21-desember-11-00-wib",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk WIKA [Diralat]: Rapat Mundur ke 21 Desember, 11.00 WIB",
-  "deck": "Wali amanat Bank Mega mengoreksi jadwal RUPSU Sukuk Mudharabah II Tahap II WIKA, dari semula 14 Desember pukul 14.00 WIB menjadi 21 Desember pukul 11.00 WIB.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "RUPSU",
-   "Sukuk Mudharabah",
-   "Wali Amanat"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_6dd32ee8-376a-4eb7-a973-ce4ec68d17c6-20261212105745.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-sukuk-wika-mundur-ke-21-desember-tambah-gagal-bayar-ke-21",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU Sukuk WIKA Mundur ke 21 Desember, [Tambah] Gagal Bayar ke-21",
-  "deck": "RUPSU pemegang sukuk WIKA diundur dari 14 ke 21 Desember 2026; agenda bertambah dengan kelalaian bagi hasil ke-21 Seri C, selain kelalaian ke-20 dan Dana Sukuk Seri B yang sudah ada.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk mudharabah",
-   "gagal bayar",
-   "RUPSU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WIKA_E019_53ec8ad4-e4d4-4268-a591-de3b2a69aaed-20261212105628.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "danantara-sebut-e-commerce-motor-ekonomi-digital-2030",
-  "category": "Teknologi",
-  "title": "Danantara Sebut [E-commerce] Motor Ekonomi Digital 2030",
-  "deck": "Danantara memproyeksikan ekonomi digital jadi penopang utama perekonomian nasional pada 2030, dengan e-commerce sebagai penyumbang terbesar.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/danantara-sebut-e-commerce-motor-ekonomi-digital-2030.jpg",
-  "imageV": "mxjmqfvj",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483259-danantara-bocorkan-sektor-ekonomi-yang-bakal-jadi-motor-utama-ekonomian-nasional"
- },
- {
-  "slug": "amran-jadi-wapres-analis-nilai-beri-sentimen-positif",
-  "category": "Pasar Modal",
-  "title": "Amran Jadi Wapres, Analis Nilai Beri Sentimen [Positif]",
-  "deck": "Analis pasar modal menilai terpilihnya Andi Amran Sulaiman sebagai Wapres bisa meredakan ketidakpastian politik dan memicu aksi beli saham murah, meski penguatan IHSG diperkirakan masih terbatas.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/amran-jadi-wapres-analis-nilai-beri-sentimen-positif.jpg",
-  "imageV": "mxjhe19u",
-  "tags": [
-   "Amran Sulaiman",
-   "Wakil Presiden",
-   "IHSG",
-   "Pasar Saham"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483254-terpilihnya-amran-sulaiman-jadi-wapres-beri-sentimen-positif-ke-pasar-saham"
  }
 ];

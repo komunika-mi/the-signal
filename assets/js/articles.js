@@ -3,6 +3,430 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "jatuh-tempo-obligasi-iiff-22-desember-pelunasan-rp245-06-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Jatuh Tempo Obligasi IIFF 22 Desember: [Pelunasan] Rp245,06 Miliar",
+  "deck": "Obligasi IIFF02BCN1 senilai Rp245,06 miliar jatuh tempo 22 Desember 2026. IIF akan melunasinya lewat refinancing atau fasilitas kredit cadangan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:31:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IIFF_B012_91f24ae5-d452-4f7a-a45c-15a266a3cd39-20261221183148.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IIFF",
+  "tags": [
+   "IIFF",
+   "obligasi jatuh tempo",
+   "IIF",
+   "pasar obligasi"
+  ],
+  "body": [
+   "Bursa Efek Indonesia mengumumkan bahwa Obligasi Berkelanjutan II Indonesia Infrastructure Finance Tahap I Tahun 2023 Seri B dengan kode IIFF02BCN1 tidak lagi tercatat dan tidak dapat diperdagangkan di BEI mulai 22 Desember 2026. Obligasi yang diterbitkan pada 22 Desember 2023 ini bernilai Rp245,06 miliar dan jatuh tempo tepat tiga tahun kemudian, pada 22 Desember 2026.",
+   "Dalam surat tertanggal 15 September 2026 kepada BEI, Direktur Keuangan dan Direktur Investasi Sementara PT Indonesia Infrastructure Finance (IIF), Eri Wibowo, menyampaikan kesiapan perusahaan membayar pokok obligasi sebesar Rp245.060.000.000. IIF menyebut dua sumber dana untuk melunasinya: pertama, hasil penerbitan obligasi atau utang baru senilai Rp2 triliun yang saat surat itu ditulis ditargetkan terbit akhir November 2026; kedua, kelonggaran tarik fasilitas kredit perbankan yang belum digunakan (undrawn credit facilities) sebesar total Rp2,65 triliun per 30 Juni 2026, yang bisa dipakai sewaktu-waktu termasuk untuk membayar kewajiban ini.",
+   "Manajemen IIF menegaskan dalam surat itu bahwa pemenuhan kewajiban kepada pemegang obligasi secara tepat waktu dan tepat jumlah merupakan komitmen perusahaan."
+  ],
+  "fotoAdegan": "Elevated toll road under construction at dusk, cranes and concrete pillars, workers in safety vests inspecting rebar",
+  "takeaway": "Laporan ini netral bagi emiten karena ini proses rutin pelunasan obligasi yang sudah direncanakan jauh hari, bukan sinyal gagal bayar. Yang tersentuh di sini adalah arus kas, yaitu ketersediaan uang tunai perusahaan untuk membayar kewajiban jatuh tempo: IIF menyebut punya kelonggaran tarik kredit bank yang belum dipakai sebesar Rp2,65 triliun per 30 Juni 2026, jauh melebihi Rp245,06 miliar yang harus dibayar, sehingga risiko telat bayar pokok obligasi ini terlihat kecil. Yang perlu dipantau berikutnya adalah apakah penerbitan obligasi baru senilai Rp2 triliun yang semula ditargetkan terbit akhir November 2026 benar-benar terealisasi, karena surat kesiapan dana ini ditulis sejak 15 September 2026 dan dokumen ini tidak memberi konfirmasi terbaru soal itu. Tanggal yang pasti dan harus diperhatikan adalah 22 Desember 2026, saat pokok obligasi ini harus sudah dibayar penuh ke pemegang obligasi.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Jatuh tempo dan pembayaran pokok obligasi IIFF02BCN1"
+   }
+  ]
+ },
+ {
+  "slug": "agii-obligasi-rp63-3-miliar-jatuh-tempo-22-desember-dana-siap",
+  "category": "Aksi Korporasi",
+  "title": "AGII: Obligasi Rp63,3 Miliar [Jatuh Tempo] 22 Desember, Dana Siap",
+  "deck": "PT Samator Indo Gas Tbk memastikan dana Rp63,3 miliar sudah tersedia untuk melunasi obligasi dan sukuk ijarah yang jatuh tempo 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:31:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_AGII_B012_dca60b35-e64c-455f-9481-357bf3a1d3c8-20261221183140.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGII",
+  "tags": [
+   "AGII",
+   "obligasi",
+   "sukuk ijarah",
+   "Samator Indo Gas"
+  ],
+  "body": [
+   "PT Samator Indo Gas Tbk (AGII) melaporkan kepada Bursa Efek Indonesia bahwa dana pelunasan dua efek utang yang jatuh tempo pada 22 Desember 2026 telah siap. Keduanya adalah Obligasi Berkelanjutan II Aneka Gas Industri Tahap IV Tahun 2021 Seri B (kode AGII02BCN4) senilai Rp46,3 miliar dan Sukuk Ijarah Berkelanjutan II Aneka Gas Industri Tahap IV Tahun 2021 Seri B (kode SIAGII02BCN4) senilai Rp17 miliar. Total dana yang harus disetor mencapai Rp63,3 miliar.",
+   "Dalam surat bertanggal 25 November 2026 yang ditandatangani Imelda Mulyani Harsono, Wakil Direktur Utama sekaligus Corporate Secretary perseroan, disebutkan bahwa dana tersebut sudah berada di rekening bank milik perseroan dan siap disetorkan ke rekening PT Kustodian Sentral Efek Indonesia sesuai jadwal. Laporan ini merupakan kewajiban perseroan tercatat berdasarkan Peraturan BEI Nomor I-E, yang mengharuskan laporan kesiapan dana disampaikan paling lambat 15 hari bursa sebelum jatuh tempo.",
+   "Sejalan dengan itu, BEI dalam pengumumannya menyatakan kedua efek tersebut akan berhenti tercatat dan tidak lagi dapat diperdagangkan di bursa mulai 22 Desember 2026, sesuai tanggal jatuh temponya."
+  ],
+  "fotoAdegan": "Industrial gas storage tanks and pipelines at a manufacturing plant, workers in safety gear, overcast morning light",
+  "takeaway": "Laporan ini condong positif bagi AGII karena menunjukkan perseroan punya dana tunai yang cukup untuk melunasi kewajiban utangnya tepat waktu, tanpa perlu menerbitkan utang baru atau menjual aset. Yang tersentuh di sini adalah sisi utang perusahaan: begitu Rp63,3 miliar obligasi dan sukuk ini lunas, beban bunga yang selama ini dibayar perseroan untuk kedua seri tersebut otomatis hilang dan rasio utang terhadap modalnya membaik, sesuatu yang biasa diperhatikan pelaku pasar saat menilai kesehatan keuangan emiten. Yang perlu dipantau selanjutnya adalah realisasi penyetoran dana ke rekening Kustodian Sentral Efek Indonesia pada 22 Desember 2026, tanggal yang sama ketika kedua efek ini resmi berhenti diperdagangkan di bursa.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Jatuh tempo dan pelunasan obligasi serta sukuk ijarah, efek berhenti diperdagangkan"
+   }
+  ]
+ },
+ {
+  "slug": "pengalihan-saham-treasuri-ecii-8-95-dijual-30-des-31-mar-2027",
+  "category": "Aksi Korporasi",
+  "title": "Pengalihan Saham Treasuri ECII 8,95%: [Dijual] 30 Des-31 Mar 2027",
+  "deck": "ECII berencana menjual seluruh atau sebagian 119,45 juta saham treasuri (8,95%) mulai 30 Desember 2026 hingga 31 Maret 2027 untuk memenuhi syarat free float minimum.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:03:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0-20261221180400.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ECII",
+  "tags": [
+   "ECII",
+   "saham treasuri",
+   "free float",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Electronic City Indonesia Tbk (ECII) mengumumkan rencana mengalihkan seluruh atau sebagian dari 119.451.195 saham treasuri yang dimilikinya, setara 8,95 persen dari total saham beredar. Penjualan akan dilakukan baik di dalam Bursa Efek Indonesia maupun di luar bursa, berlangsung mulai 30 Desember 2026 hingga 31 Maret 2027.",
+   "Perseroan menunjuk PT BCA Sekuritas sebagai anggota bursa yang melaksanakan penjualan tersebut. Harga pengalihan akan mengikuti ketentuan POJK Nomor 29 Tahun 2023 tentang Pembelian Kembali Saham, tanpa menyebutkan harga patokan tertentu dalam dokumen ini. Langkah ini diambil untuk memenuhi ketentuan porsi minimum saham beredar bebas atau free float yang diwajibkan regulator pasar modal.",
+   "Dalam dokumen keterbukaan informasi yang disampaikan ke Bursa Efek Indonesia, perseroan menyatakan rencana ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya."
+  ],
+  "fotoAdegan": "Customers browsing rows of televisions and home appliances inside a brightly lit electronics retail store in Jakarta",
+  "takeaway": "Netral: langkah ini adalah kepatuhan terhadap aturan free float OJK, bukan keputusan strategis yang mencerminkan pandangan manajemen soal valuasi sahamnya sendiri. Jumlahnya tidak kecil, 8,95 persen dari total saham beredar, karena saham treasuri selama ini tidak ikut dihitung sebagai saham beredar untuk laba per saham, begitu dilepas ke pasar maka basis penghitungan itu bertambah dan bisa membuat laba per saham tampak lebih kecil meski laba perusahaan sama. Risiko tekanan pasokan saham di pasar juga lebih terkendali karena penjualan dibagi sepanjang tiga bulan, bukan sekaligus dalam satu hari. Yang perlu dipantau adalah realisasi penjualan pada periode 30 Desember 2026 hingga 31 Maret 2027, termasuk berapa banyak yang benar-benar terjual dan pada harga berapa, karena perseroan belum mematok harga pasti dan hanya mengacu pada ketentuan POJK 29/2023.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Rencana Pengalihan Saham Treasuri",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Mulai periode penjualan saham treasuri ECII"
+   },
+   {
+    "tanggal": "2027-03-31",
+    "acara": "Batas akhir periode penjualan saham treasuri ECII"
+   }
+  ]
+ },
+ {
+  "slug": "divestasi-tlkm-telkomsigma-lepas-collega-rp304-9-m-ke-vela",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi TLKM: Telkomsigma Lepas Collega [Rp304,9 M] ke Vela",
+  "deck": "Telkomsigma, anak usaha Telkom, menuntaskan penjualan 70% saham PT Collega Inti Pratama senilai Rp304,9 miliar kepada Vela Indonesia One pada 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:02:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TLKM_E019_2b2d7ebb-4b60-412e-b666-950e117e23b1-20261221180205.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TLKM",
+  "tags": [
+   "TLKM",
+   "Telkomsigma",
+   "divestasi",
+   "Vela Software"
+  ],
+  "body": [
+   "PT Sigma Cipta Caraka atau Telkomsigma, anak perusahaan PT Telkom Indonesia (Persero) Tbk, resmi menyelesaikan divestasi seluruh kepemilikannya sebesar 70% di PT Collega Inti Pratama kepada PT Vela Indonesia One, entitas anak Vela Software, dengan nilai transaksi Rp304,9 miliar. Penyelesaian transaksi ditandai dengan penandatanganan Akta Pengambilalihan Saham pada 21 Desember 2026, setelah seluruh persyaratan pendahuluan dipenuhi. Dengan rampungnya transaksi ini, Telkomsigma tidak lagi memiliki saham di Collega.",
+   "Investasi Telkomsigma di Collega yang dimulai sejak Desember 2018 membukukan multiple on invested capital atau MOIC sebesar 1,85 kali, yang berarti Telkomsigma menerima kembali hampir dua kali lipat dari modal yang ditanamkan. Selama masa kepemilikan tersebut, pendapatan Collega juga tumbuh hampir dua kali lipat. Manajemen menyebut divestasi ini sebagai bagian dari strategi transformasi TLKM30, yakni penyederhanaan portofolio bisnis TelkomGroup agar fokus pada bisnis inti telekomunikasi dan infrastruktur digital.",
+   "Collega adalah perusahaan teknologi perbankan Indonesia yang berdiri sejak 2001, dengan produk andalan platform core banking OLIBs, aplikasi perbankan digital, dan solusi pelaporan regulasi yang antara lain digunakan oleh Bank Pembangunan Daerah. Vela Indonesia One merupakan bagian dari Vela Software Group asal Kanada, yang berada di bawah Constellation Software Inc. (TSX: CSU), perusahaan teknologi yang tercatat di Bursa Efek Toronto dan dikenal mengakuisisi serta mengelola perusahaan perangkat lunak khusus industri di berbagai sektor dunia."
+  ],
+  "fotoAdegan": "Technicians working among server racks in a data center aisle, blue indicator lights, Indonesia, no readable text visible",
+  "takeaway": "Laporan ini condong positif bagi Telkom, karena Telkomsigma melepas bisnis non-inti dengan untung dan sejalan dengan arah penyederhanaan portofolio TLKM30, meski nilainya relatif kecil dibanding skala keuangan Telkom secara keseluruhan. Pos yang tersentuh adalah arus kas, karena Rp304,9 miliar dana tunai masuk ke grup Telkom, serta ekuitas melalui keuntungan investasi yang tercermin dari MOIC 1,85 kali, yakni rasio uang yang diterima kembali dibanding modal yang dulu ditanam Telkomsigma. Jumlah saham beredar dan laba per saham Telkom tidak terpengaruh karena ini transaksi di level anak usaha, bukan aksi korporasi di tingkat Telkom induk. Yang perlu dipantau berikutnya adalah bagaimana dampak transaksi ini tercermin dalam laporan keuangan konsolidasi Telkom untuk tahun buku 2026, karena dokumen ini tidak mencantumkan agenda atau tenggat lanjutan selain penyelesaian transaksi yang sudah terjadi pada 21 Desember 2026.",
+  "sentimen": "positif",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Divestasi Saham PT Collega Inti Pratama kepada Vela Software"
+ },
+ {
+  "slug": "sapx-dirikan-anak-usaha-baru-modal-rp100-juta",
+  "category": "Aksi Korporasi",
+  "title": "SAPX Dirikan [Anak Usaha] Baru, Modal Rp100 Juta",
+  "deck": "SAPX mendirikan anak usaha baru, PT Satria Antaran Prima Express, dengan modal disetor Rp100 juta untuk memperluas bisnis kurir dan logistik.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:00:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SAPX_E019_9e6b8335-3e51-43f4-bc7f-aa27599e7c52-20261221180010.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SAPX",
+  "tags": [
+   "SAPX",
+   "anak usaha",
+   "transaksi afiliasi",
+   "ekspansi usaha"
+  ],
+  "body": [
+   "PT Satria Antaran Prima Tbk (SAPX) mendirikan anak usaha baru bernama PT Satria Antaran Prima Express. Pendirian ini tertuang dalam Akta Pendirian Nomor 161 tanggal 18 Desember 2026 yang dibuat di hadapan notaris Yulia, S.H. di Jakarta Selatan, dan telah mendapat pengesahan Kementerian Hukum Republik Indonesia melalui Surat Keputusan Nomor AHU-0101315.AH.01.01 Tahun 2026 tertanggal 21 Desember 2026. Anak usaha ini berkedudukan di Jakarta Selatan dan akan bergerak di bidang kurir, angkutan bermotor barang umum dan barang khusus, pos, pengelolaan gudang, serta penyediaan sumber daya manusia.",
+   "Dari sisi kepemilikan, SAPX menguasai 99,99 persen saham anak usaha ini dengan nilai Rp99.999.000, sementara sisanya 0,01 persen senilai Rp1.000 dipegang oleh Nailul Azmi. Total modal disetor PT Satria Antaran Prima Express sebesar Rp100 juta.",
+   "Perseroan menegaskan pendirian anak usaha ini bukan transaksi material karena nilainya tidak melebihi 20 persen dari ekuitas SAPX, sesuai POJK Nomor 17/2020 tentang Transaksi Material. Namun transaksi ini tergolong Transaksi Afiliasi menurut POJK Nomor 42/2020 karena ada kesamaan anggota direksi dan/atau komisaris antara SAPX dan anak usahanya. Meski begitu, SAPX dikecualikan dari kewajiban prosedur keterbukaan tambahan karena nilai transaksi berada di bawah 0,5 persen dari modal disetor atau di bawah Rp5 miliar, mana pun yang lebih rendah. Laporan ini ditandatangani oleh Corporate Secretary SAPX, Budiyanto Darmastono, yang menyatakan tidak ada dampak material terhadap kondisi keuangan, hukum, maupun kelangsungan usaha Perseroan dari transaksi ini."
+  ],
+  "fotoAdegan": "Courier workers sorting parcels onto delivery motorcycles in a busy logistics depot, late afternoon light",
+  "takeaway": "Laporan ini netral bagi SAPX karena modal yang disetor ke anak usaha baru ini hanya Rp100 juta, jumlah yang sangat kecil dibanding skala emiten sehingga belum mengubah gambaran keuangan Perseroan dalam waktu dekat. Yang tersentuh di sini adalah ekuitas, yaitu dana milik pemegang saham yang sebagian kini mengalir menjadi penyertaan modal di anak usaha, bukan aksi yang mengubah jumlah saham beredar atau laba per saham publik. Pelaku pasar biasanya mencermati transaksi semacam ini karena melibatkan pihak terafiliasi dengan direksi atau komisaris Perseroan, yang berpotensi menimbulkan benturan kepentingan, meski di kasus ini nilainya terlalu kecil untuk wajib melalui prosedur keterbukaan tambahan. Yang perlu dipantau selanjutnya adalah apakah anak usaha baru ini benar mulai beroperasi dan memberi kontribusi pada pendapatan konsolidasian SAPX, mengingat dokumen ini tidak mencantumkan target waktu operasional atau tahapan berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material sehubungan dengan Pendirian Anak Perusahaan (“Laporan”)."
+ },
+ {
+  "slug": "rupst-krya-28-desember-panggilan-ketiga-usai-kuorum-gagal-2-kali",
+  "category": "Aksi Korporasi",
+  "title": "RUPST KRYA 28 Desember: [Panggilan Ketiga] Usai Kuorum Gagal 2 Kali",
+  "deck": "RUPST ketiga KRYA digelar 28 Desember 2026 setelah dua pertemuan sebelumnya gagal capai kuorum; OJK izinkan ambang turun ke 30 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:51:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_KRYA_E002_a7a074bf-8862-417d-94b8-9f1e563afc2d-20261221175137.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRYA",
+  "tags": [
+   "KRYA",
+   "RUPST",
+   "kuorum rapat",
+   "tata kelola perusahaan"
+  ],
+  "body": [
+   "PT Bangun Karya Perkasa Jaya Tbk (KRYA) kembali memanggil pemegang saham untuk menghadiri Rapat Umum Pemegang Saham Tahunan, kali ini untuk ketiga kalinya. Rapat akan digelar Senin, 28 Desember 2026, pukul 13.00 sampai 14.00 WIB, di Jalan Wijaya I Nomor 67, Kebayoran Baru, Jakarta Selatan, dan bisa diikuti lewat sistem elektronik eASY.KSEI. Panggilan ketiga ini muncul karena RUPST dan RUPSLB Kedua yang digelar 12 Agustus 2026 secara elektronik gagal memenuhi kuorum kehadiran untuk seluruh mata acara.",
+   "Karena ini sudah panggilan ketiga, Otoritas Jasa Keuangan melalui surat Nomor S-119/PM.2/2026 tanggal 4 Desember 2026 mengizinkan ambang kuorum diturunkan: rapat sah digelar asal dihadiri pemegang saham yang mewakili minimal 30 persen dari seluruh saham berhak suara, dan keputusan sah jika disetujui lebih dari separuh saham yang hadir. Pemegang saham yang berhak ikut adalah mereka yang namanya tercatat di Daftar Pemegang Saham per 18 Desember 2026 pukul 16.00 WIB, yang diterbitkan oleh biro administrasi efek PT Bima Registra.",
+   "Tiga agenda akan dibahas. Pertama, pengesahan laporan tahunan dan laporan keuangan konsolidasian untuk tahun buku 2025, sekaligus pemberian pelunasan dan pembebasan tanggung jawab penuh kepada direksi dan dewan komisaris atas tindakan pengurusan dan pengawasan selama 2025. Kedua, pemberian wewenang kepada dewan komisaris untuk menunjuk akuntan publik atau kantor akuntan publik yang akan mengaudit laporan keuangan tahun buku 2026. Ketiga, penetapan gaji dan honorarium bagi anggota dewan komisaris, serta wewenang bagi komisaris untuk menetapkan remunerasi direksi. Notaris yang ditunjuk adalah Prita Miranti Suyudi, S.H., M.Kn., dan perseroan menyatakan tidak menyediakan makanan, minuman, atau suvenir dalam rapat ini."
+  ],
+  "fotoAdegan": "Rows of empty chairs arranged in a modest conference room inside a Jakarta office building, soft morning light through windows",
+  "takeaway": "Laporan ini netral bagi fundamental KRYA, karena ketiga agenda rapat bersifat rutin tahunan dan tidak memuat keputusan korporasi besar seperti aksi penambahan modal atau perubahan bisnis. Yang justru menonjol adalah fakta bahwa ini sudah panggilan ketiga karena dua rapat sebelumnya gagal mencapai kuorum kehadiran, sebuah sinyal rendahnya partisipasi pemegang saham yang membuat OJK sampai perlu menerbitkan izin khusus untuk menurunkan ambang kuorum menjadi 30 persen. Dari sisi pos kinerja, agenda penetapan remunerasi direksi dan komisaris memang akan menambah beban operasional perusahaan, meski besarannya kemungkinan tidak signifikan terhadap laba secara keseluruhan. Yang perlu dipantau berikutnya adalah apakah RUPST Ketiga pada 28 Desember 2026 benar-benar mencapai kuorum 30 persen itu, sebab jika gagal lagi, pengesahan laporan tahunan dan penunjukan auditor untuk tahun buku 2026 akan tertunda lebih lama.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPST"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "RUPST Ketiga KRYA: pengesahan laporan tahunan dan remunerasi"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-tgra-ekuitas-turun-47-8-imbas-impairment-aset",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose TGRA: Ekuitas Turun 47,8% Imbas [Impairment] Aset",
+  "deck": "Laporan Public Expose tahunan TGRA menunjukkan ekuitas turun 47,8% menjadi Rp26,86 miliar akibat impairment aset proyek Rp17,79 miliar, sementara rugi periode berjalan naik jadi Rp25,29 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:51:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TGRA_E003_44a6052b-1c1e-4685-b9b2-9a42c4d96d23-20261221175122.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TGRA",
+  "tags": [
+   "TGRA",
+   "Public Expose",
+   "impairment aset",
+   "suspensi saham"
+  ],
+  "body": [
+   "PT Terregra Asia Energy Tbk (TGRA) menyampaikan materi Public Expose Tahunan 2025 dan 2026 kepada Bursa Efek Indonesia, berisi kinerja keuangan konsolidasian berdasarkan laporan audited per 30 September 2026 yang mendapat opini wajar dari KAP Irwanto dan Rekan pada 3 November 2026. Total aset perseroan tercatat Rp188,57 miliar, turun 8,7 persen dari Rp206,45 miliar pada akhir 2025. Ekuitas, yaitu selisih antara aset dan utang yang menjadi hak pemegang saham, turun jauh lebih tajam, 47,8 persen dari Rp51,42 miliar menjadi Rp26,86 miliar. Penurunan ini terutama berasal dari penurunan nilai atau impairment aset dalam pembangunan senilai Rp17,79 miliar. Meski turun tajam, ekuitas masih positif, terdiri dari Rp17,85 miliar milik pemilik entitas induk dan Rp9,01 miliar milik pemegang saham nonpengendali.",
+   "Rugi periode berjalan perseroan naik menjadi Rp25,29 miliar pada sembilan bulan pertama 2026, dari Rp14,17 miliar pada periode yang sama tahun sebelumnya yang belum diaudit. Sebanyak Rp17,79 miliar atau 70,3 persen dari rugi tersebut berasal dari impairment aset yang sifatnya non-kas, artinya tidak melibatkan uang tunai yang benar-benar keluar dari kas perusahaan. Tanpa pos ini, rugi operasional dan keuangan sebenarnya turun 47 persen menjadi Rp7,50 miliar. Beban bunga dan keuangan lainnya juga turun 87,1 persen dari Rp710 juta menjadi Rp91 juta, dan biaya klaim bank garansi yang tahun lalu mencapai Rp8,29 miliar kini nihil. Rugi komprehensif tercatat Rp24,56 miliar dengan rugi per saham Rp9. Seluruh entitas anak pembangkit listrik perseroan masih dalam tahap pra-operasi sehingga pendapatan usaha masih nol.",
+   "Di sisi liabilitas, jumlah utang naik 4,3 persen menjadi Rp161,71 miliar, dengan 64,9 persen atau Rp105,02 miliar berupa utang kepada pihak berelasi non-usaha yang menjadi sumber pendanaan utama perseroan. Utang bank jangka pendek justru turun 3,4 persen menjadi Rp8,42 miliar. Arus kas dari kegiatan operasi masih negatif Rp6,16 miliar, namun tertutup oleh dana dari pihak berelasi sebesar Rp6,17 miliar sehingga kas perseroan naik 25,6 persen menjadi Rp152 juta.",
+   "Dalam materi yang sama, manajemen memaparkan peta jalan 2026-2027. Tahap pertama adalah private placement atau penerbitan saham baru tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada Desember 2026, yang perlu mendapat persetujuan pemegang saham lewat RUPST 2025 dan RUPSLB 2026 untuk memperkuat modal kerja. Tahap berikutnya pada kuartal pertama 2027 adalah akuisisi pembangkit listrik mikrohidro yang sudah beroperasi, dengan tujuan agar grup segera memperoleh pendapatan usaha sekaligus memenuhi syarat pencabutan suspensi saham TGRA di Bursa Efek Indonesia. Setelah itu, perseroan berencana membangun tiga proyek prioritas dengan total kapasitas 29,8 megawatt, yaitu PLTM Sisira 9,8 megawatt yang groundbreaking ditargetkan kuartal pertama 2027, serta Batang Toru-3 dan Batang Toru-4 masing-masing 10 megawatt pada kuartal ketiga 2027. Perseroan juga menyiapkan rencana rights issue dan penerbitan green bond untuk pendanaan jangka panjang, dari total potensi kapasitas hidro 510,8 megawatt yang dimiliki di Sumatera Utara, Aceh, Sumatera Selatan, dan Kalimantan."
+  ],
+  "fotoAdegan": "River valley construction site with workers installing pipework for a small hydropower plant, misty forested hills, Sumatra region.",
+  "takeaway": "Laporan ini condong negatif bagi TGRA, sebab ekuitas pemegang saham anjlok hampir separuh akibat penurunan nilai aset proyek, sementara perseroan masih belum membukukan pendapatan usaha sama sekali dan sahamnya masih dalam suspensi di bursa. Yang tersentuh adalah ekuitas, yakni nilai bersih kekayaan perusahaan setelah dikurangi utang yang menjadi hak pemegang saham, dan rugi per saham, ukuran kerugian yang ditanggung tiap lembar saham; pelaku pasar mencermati keduanya karena penurunan ekuitas yang tajam bisa mengikis nilai buku perusahaan meski penyebab utamanya, impairment, tidak menyedot kas. Di sisi lain, beban bunga yang turun 87 persen dan hilangnya klaim bank garansi menunjukkan tekanan arus kas jangka pendek sedikit mereda. Yang perlu dipantau berikutnya adalah persetujuan pemegang saham atas private placement dalam RUPST 2025 dan RUPSLB 2026 yang dijadwalkan Desember 2026, serta realisasi akuisisi PLTM yang sudah beroperasi pada kuartal pertama 2027, karena perseroan sendiri menyebut akuisisi itu sebagai syarat untuk mencabut suspensi sahamnya.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "kontrak-pltmg-itma-rp315-3-miliar-menang-tender-10-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak PLTMG ITMA Rp315,3 Miliar: [Menang] Tender 10 Tahun",
+  "deck": "ITMA lewat anak usaha IEA memenangkan tender sewa PLTMG dari PT Imbang Tata Alam senilai Rp315,3 miliar untuk 10 tahun, mulai 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:43:22",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ITMA_E019_e29ad89c-d069-4012-a4e5-ac0379b0ecad-20261221174324.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ITMA",
+  "tags": [
+   "ITMA",
+   "kontrak",
+   "PLTMG",
+   "tender"
+  ],
+  "body": [
+   "PT Sumber Energi Andalan Tbk (ITMA) mengumumkan bahwa anak usaha tidak langsungnya, PT Indopower Energi Abadi (IEA), bersama mitra konsorsium PT EMP Daya Nusantara, ditunjuk sebagai pemenang tender oleh PT Imbang Tata Alam untuk pekerjaan penyewaan Pembangkit Listrik Tenaga Mesin Gas (PLTMG). Penunjukan ini tertuang dalam Surat Penunjukan Pemenang No. 0582/SCM.VP/320.9/12-26/E tanggal 18 Desember 2026, untuk Tender No. S260382-260264.ITA, dengan nilai kontrak Rp315,3 miliar untuk jangka waktu 10 tahun, terhitung sejak 23 Desember 2026 hingga 22 Desember 2036.",
+   "Dalam keterbukaan informasi ini, Perseroan menegaskan bahwa nilai Rp315,3 miliar tersebut adalah nilai total untuk seluruh konsorsium, bukan porsi yang akan diterima IEA atau ITMA sendiri. Besarnya kontribusi terhadap pendapatan dan laba konsolidasian ITMA akan bergantung pada porsi pekerjaan yang menjadi bagian IEA, realisasi pekerjaan di lapangan, serta biaya yang harus ditanggung IEA selama masa kontrak.",
+   "Manajemen menyebut kontrak ini berpotensi memperluas lini usaha penyewaan pembangkit listrik melalui IEA dan mendukung keberlangsungan usaha anak usaha tersebut sepanjang 10 tahun masa kontrak. Perseroan juga menyatakan akan menyampaikan informasi tambahan apabila ada perkembangan material lebih lanjut terkait kontrak ini."
+  ],
+  "fotoAdegan": "Gas engine generator units lined up in an open-air power plant yard, technician checking pipe connections, bright daylight, Indonesia industrial site",
+  "takeaway": "Kontrak ini condong positif karena membuka aliran pendapatan baru yang terjamin selama satu dekade, meski besarnya belum pasti sebab Rp315,3 miliar itu nilai gabungan seluruh konsorsium, bukan jatah ITMA sendiri. Pos yang tersentuh adalah pendapatan dan laba konsolidasian, sebab penjualan listrik lewat sewa pembangkit biasanya tercatat sebagai pendapatan berulang sepanjang masa kontrak, bukan sekali bayar, sehingga kepastian arus kas jangka panjang inilah yang biasa diperhatikan pelaku pasar. Besar kecilnya manfaat bagi ITMA tetap bergantung pada porsi pekerjaan dan biaya yang ditanggung IEA, bukan cuma angka headline kontraknya. Yang perlu dipantau berikutnya adalah mulainya pelaksanaan kontrak pada 23 Desember 2026 serta keterbukaan informasi lanjutan yang dijanjikan Perseroan jika ada perkembangan material baru, termasuk rincian porsi kerja dan nilai kontribusi aktual IEA dalam konsorsium.",
+  "sentimen": "positif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Mulai pelaksanaan kontrak sewa PLTMG"
+   },
+   {
+    "tanggal": "2036-12-22",
+    "acara": "Berakhirnya masa kontrak sewa PLTMG 10 tahun"
+   }
+  ]
+ },
+ {
+  "slug": "voks-jawab-bursa-laba-9m26-rp14-66-m-berbalik-dari-rugi",
+  "category": "Aksi Korporasi",
+  "title": "VOKS Jawab Bursa: Laba 9M26 Rp14,66 M, [Berbalik] dari Rugi",
+  "deck": "VOKS jelaskan ke BEI: laba 9M-2026 Rp14,66 miliar, berbalik dari rugi Rp18,36 miliar tahun lalu, menanggapi permintaan penjelasan bursa soal pergerakan harga saham.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:42:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_VOKS_E023A_a14a5737-d888-45a9-b3a4-826e30f75446-20261221174247.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VOKS",
+  "tags": [
+   "VOKS",
+   "Voksel Electric",
+   "Permintaan Penjelasan Bursa",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Voksel Electric Tbk (VOKS) menerbitkan surat koreksi bernomor 057/CORSEC-VE/XII/2026 pada 21 Desember 2026, mengoreksi surat sebelumnya nomor 022A/CORP-VE/XII/2026 tertanggal 18 Desember 2026. Surat ini merupakan jawaban Perseroan, yang ditandatangani Corporate Secretary Melly Triani, atas permintaan penjelasan Bursa Efek Indonesia nomor S-15455/BEI.PP1/12-2026 tanggal 15 Desember 2026 terkait kondisi keuangan, kegiatan usaha, dan pergerakan harga saham Perseroan.",
+   "Dalam jawabannya, VOKS memaparkan bahwa berdasarkan laporan keuangan konsolidasian per 30 September 2026 yang belum diaudit, Perseroan membukukan laba periode berjalan Rp14,66 miliar, berbalik dari rugi Rp18,36 miliar pada periode yang sama tahun 2025. Laba per saham dasar menjadi Rp3,53, dibandingkan rugi per saham Rp4,42 setahun sebelumnya. Pendapatan usaha naik 20,6 persen menjadi Rp1.949,72 miliar, ditopang penjualan produk kabel dan jasa kontraktor, sementara laba kotor melonjak 43,9 persen menjadi Rp191,60 miliar dan laba usaha naik menjadi Rp84,59 miliar. Kenaikan laba usaha itu sebagian tergerus rugi selisih kurs dan beban bunga seiring pergerakan nilai tukar rupiah. Per akhir September 2026, total aset Perseroan tercatat Rp2.662,64 miliar, total liabilitas Rp2.069,70 miliar, dan total ekuitas Rp592,94 miliar, dengan kenaikan aset dan liabilitas dari akhir 2025 terutama untuk kebutuhan modal kerja seiring naiknya kegiatan usaha.",
+   "Soal pergerakan harga sahamnya, manajemen VOKS menyatakan tidak mengetahui penyebab pastinya dan menegaskan tidak ada informasi material yang belum diungkapkan. Perseroan juga mencatat bahwa pemegang saham pengendali tidak melakukan transaksi atas saham VOKS selama periode kenaikan harga tersebut. Dalam jawaban yang sama, Perseroan menyebut tidak ada kontrak atau sumber pendapatan baru yang material sejak akhir September 2026, tidak ada perkara hukum material yang belum diungkap, dan rencana strategis 2026-2027 mencakup perluasan penjualan kabel ritel, pengembangan jasa kontraktor kelistrikan dan infrastruktur hijau lewat entitas anak, serta peningkatan ekspor. Sebelum menyampaikan jawaban lengkap ini pada 21 Desember 2026, Perseroan sempat mengajukan permohonan perpanjangan waktu lewat surat tertanggal 17 Desember 2026, meminta tenggat jawaban diperpanjang hingga 23 Desember 2026."
+  ],
+  "fotoAdegan": "Workers inspecting large spools of copper cable on an industrial factory production line, warehouse lighting",
+  "takeaway": "Laporan ini condong positif bagi VOKS karena angka-angkanya menunjukkan perbaikan kinerja yang nyata, bukan sekadar klarifikasi administratif: laba berbalik untung dari rugi, pendapatan dan laba kotor sama-sama tumbuh dua digit, dan pemegang saham pengendali terbukti tidak melepas saham saat harga naik sehingga kenaikan harga tidak dipicu aksi jual orang dalam. Pos yang tersentuh adalah laba per saham, yakni laba bersih dibagi jumlah saham beredar, yang berubah dari rugi Rp4,42 menjadi untung Rp3,53 per saham, angka yang langsung dipakai investor untuk menilai mahal atau murahnya saham dibanding labanya. Beban bunga dan rugi selisih kurs yang menggerus sebagian laba usaha juga patut dicermati karena menunjukkan Perseroan masih terpapar risiko nilai tukar rupiah dan biaya utang. Yang perlu dipantau berikutnya adalah apakah Bursa menerima jawaban ini sebagai penjelasan final atau meminta klarifikasi tambahan, mengingat Perseroan sempat meminta perpanjangan waktu jawaban hingga 23 Desember 2026 sebelum akhirnya menyampaikan jawaban lengkap lebih cepat pada 21 Desember 2026.",
+  "sentimen": "positif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-15",
+    "acara": "Surat permintaan penjelasan dari Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "VOKS ajukan perpanjangan waktu jawaban ke Bursa"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Surat jawaban awal VOKS yang kemudian dikoreksi"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "VOKS sampaikan jawaban lengkap dan surat koreksi ke Bursa"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Tenggat perpanjangan waktu jawaban yang diminta VOKS"
+   }
+  ]
+ },
+ {
+  "slug": "tender-wajib-idea-nawasena-tawar-355-juta-saham-rp66-lembar",
+  "category": "Aksi Korporasi",
+  "title": "Tender Wajib IDEA: Nawasena [Tawar] 355 Juta Saham Rp66/Lembar",
+  "deck": "PT Nawasena Nugra Investama, pengendali baru IDEA, menawarkan beli maksimal 355,1 juta saham publik (33,42%) seharga Rp66 per saham mulai 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:41:47",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IDEA_E010_a844e21b-4462-4d3e-ac18-2d4aacb7b1a8-20261221174149.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IDEA",
+  "tags": [
+   "IDEA",
+   "tender offer",
+   "pengambilalihan",
+   "Nawasena Nugra Investama"
+  ],
+  "body": [
+   "PT Nawasena Nugra Investama resmi mengumumkan Penawaran Tender Wajib kepada pemegang saham publik PT Idea Indonesia Akademi Tbk (IDEA) untuk membeli sebanyak-banyaknya 355.114.800 saham, setara 33,42 persen dari total modal disetor perusahaan. Harga yang ditawarkan Rp66 per saham, sehingga total dana yang disiapkan bisa mencapai Rp23,43 miliar jika seluruh pemegang saham berhak ikut serta. Masa penawaran berlangsung mulai 22 Desember 2026 sampai 20 Januari 2027, dengan pembayaran kepada pemegang saham yang menyerahkan formulir dijadwalkan pada 26 Januari 2027.",
+   "Tender wajib ini merupakan konsekuensi dari pengambilalihan yang sudah rampung pada 9 November 2026, ketika Nawasena membeli 707.322.700 saham IDEA atau 66,58 persen dari total saham perusahaan lewat transaksi crossing di bursa. Saham itu dibeli dari dua pihak, yaitu Eko Desriyanto yang melepas 402.818.600 saham (37,92 persen) senilai Rp21,64 miliar, dan PT Idea Asia Investama yang melepas 304.504.100 saham (28,66 persen) senilai Rp16,36 miliar. Total nilai pengambilalihan itu Rp38,004 miliar dengan harga Rp53,73 per saham, lebih rendah dari harga tender wajib yang kini ditawarkan ke pemegang saham publik.",
+   "Dalam dokumen yang sama, Nawasena menyatakan rencana mengembangkan usaha IDEA, yang selama ini bergerak di pendidikan vokasi hospitality, kuliner, dan pariwisata, ke sektor energi, logistik pertambangan, dan pertambangan mineral batu bara, termasuk perdagangan bahan bakar Bio Solar untuk kebutuhan tambang. Rencana itu akan dijalankan lewat penambahan modal dengan hak memesan efek terlebih dahulu (rights issue) yang disetor dalam bentuk aset, bukan uang tunai. Nawasena sendiri dimiliki oleh lima pihak, dengan PT Nawasena Nugra Jaya sebagai pemegang saham terbesar (35 persen), dan pemilik manfaatnya adalah Yukki Nugrahawan Hanafi yang juga menjabat Komisaris. Perusahaan menegaskan tidak berencana melikuidasi, mengubah kebijakan dividen, delisting, atau menjadikan IDEA perusahaan tertutup."
+  ],
+  "fotoAdegan": "Students in white chef uniforms practicing plating dishes in a stainless steel training kitchen, instructor observing",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik IDEA, karena inti rencananya bukan sekadar pergantian pengendali, melainkan niat mengubah total arah bisnis perusahaan pendidikan vokasi ini ke sektor energi dan pertambangan lewat setoran aset dalam rights issue, bukan dengan menyuntikkan dana tunai segar ke kas perusahaan. Skema setoran aset non-tunai itu akan menambah jumlah saham beredar tanpa uang baru masuk, sehingga laba per saham pemegang lama berpotensi terdilusi, sementara nilai wajar aset pertambangan yang akan disetorkan belum bisa dinilai publik dari dokumen ini. Sisi baiknya, harga tender wajib Rp66 per saham lebih tinggi dari harga Rp53,73 yang dibayar Nawasena saat mengambil alih, sehingga pemegang saham publik yang ikut tender tidak dirugikan dari sisi harga jual. Yang perlu dipantau berikutnya adalah batas akhir periode tender wajib pada 20 Januari 2027, pembayaran hasil tender pada 26 Januari 2027, serta rincian lanjutan rencana rights issue dan RUPS yang akan menentukan aset apa yang disetorkan dan berapa banyak saham baru yang akan diterbitkan.",
+  "sentimen": "negatif",
+  "peristiwa": "tender-offer",
+  "judulIdx": "Penawaran Tender Wajib",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-09",
+    "acara": "Pengambilalihan 66,58% saham IDEA oleh Nawasena Nugra Investama"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Surat OJK soal keterbukaan informasi tender wajib"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Mulai periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Berakhir periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Pembayaran hasil penawaran tender wajib"
+   }
+  ]
+ },
+ {
+  "slug": "fasilitas-kredit-cbre-us-6-5-juta-lunasi-utang-ke-superkrane",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas Kredit CBRE US$6,5 Juta: [Lunasi] Utang ke Superkrane",
+  "deck": "CBRE meneken fasilitas kredit revolving senilai US$6,5 juta dari Maybank untuk melunasi promissory note ke PT Superkrane Mitra Utama Tbk dan modal kerja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:41:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CBRE_E019_7385d889-7fc2-467a-ae56-884d56d7cad8-20261221174121.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CBRE",
+  "tags": [
+   "CBRE",
+   "fasilitas kredit",
+   "Maybank",
+   "Superkrane"
+  ],
+  "body": [
+   "PT Cakra Buana Resources Energi Tbk (CBRE) menandatangani Perjanjian Kredit dengan PT Bank Maybank Indonesia Tbk pada 18 Desember 2026. Fasilitas yang diperoleh berbentuk Pinjaman Promes Berulang (PBB) atau revolving, dengan plafon setinggi-tingginya US$6,5 juta atau sekitar Rp103 miliar. Jangka waktu fasilitas ini satu tahun, mulai 18 Desember 2026 dan berakhir 18 Desember 2027.",
+   "Perseroan menyatakan Maybank bukan pihak berafiliasi. Dana dari fasilitas ini akan dipakai untuk kebutuhan modal kerja, sekaligus melunasi kewajiban promissory note Perseroan kepada PT Superkrane Mitra Utama Tbk (SKRN). Transaksi ini masuk kategori transaksi material menurut POJK 17/2020, namun karena krediturnya bank, Perseroan tidak wajib memakai jasa penilai independen atau meminta persetujuan RUPS. Dokumen ditandatangani oleh Amanda Octania selaku Direktur dan Corporate Secretary CBRE.",
+   "Kabar ini muncul tak lama setelah CBRE masuk status Unusual Market Activity karena harga sahamnya anjlok 22,78 persen dalam sepekan, di tengah laporan ekuitas perusahaan yang sudah negatif. RUPSLB CBRE pada 16 Desember 2026 juga baru saja menyetujui rencana rights issue 48 miliar saham, yang masih menunggu realisasinya."
+  ],
+  "fotoAdegan": "Tugboat guiding a cargo barge through a busy Indonesian harbor at dusk, containers stacked on the dock nearby",
+  "takeaway": "Laporan ini condong negatif bagi CBRE, karena perusahaan menambah utang baru dari bank justru untuk menutup utang lama ke Superkrane, bukan menyuntikkan modal segar, sementara posisi ekuitasnya sudah dilaporkan negatif dan sahamnya baru anjlok tajam. Yang tersentuh adalah beban bunga dan arus kas: pinjaman revolving hingga US$6,5 juta ini wajib dibayar pokok dan bunganya dalam setahun, menambah beban tetap bagi perusahaan yang kondisi keuangannya sedang tertekan, meski tujuannya memang membantu menghindari gagal bayar ke Superkrane. Yang perlu dipantau berikutnya adalah jatuh tempo fasilitas ini pada 18 Desember 2027, serta realisasi rights issue 48 miliar saham yang sudah disetujui RUPSLB, karena itu yang menentukan apakah struktur permodalan CBRE benar-benar membaik.",
+  "sentimen": "negatif",
+  "judulIdx": "Perolehan atau kehilangan kontrak penting",
+  "jadwal": [
+   {
+    "tanggal": "2027-12-18",
+    "acara": "Jatuh tempo fasilitas kredit dari Maybank"
+   }
+  ]
+ },
+ {
+  "slug": "laporan-kuartal-iii-hrme-rugi-melonjak-ke-rp294-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Laporan Kuartal III HRME: [Rugi] Melonjak ke Rp294,6 Miliar",
+  "deck": "Rugi bersih HRME melonjak jadi Rp294,59 miliar pada kuartal III 2026, dari Rp5,7 miliar tahun lalu, seiring beban lain-lain besar dan penjualan aset tetap untuk melunasi utang bank.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T17:19:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-90154418-60b2-43e8-82a2-8ff802770bf6-1/FinancialStatement-2026-III-HRME.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HRME",
+  "tags": [
+   "HRME",
+   "laporan keuangan",
+   "rugi bersih",
+   "properti"
+  ],
+  "body": [
+   "PT Menteng Heritage Realty Tbk (HRME) melaporkan rugi bersih Rp294,59 miliar untuk periode sembilan bulan yang berakhir 30 September 2026, melonjak tajam dari rugi Rp5,7 miliar pada periode yang sama tahun lalu, menurut laporan keuangan interim yang tidak diaudit yang disampaikan perseroan ke Bursa Efek Indonesia. Pendapatan perusahaan turun dari Rp74,15 miliar menjadi Rp65,07 miliar, sementara laba usaha Rp1,32 miliar pada 2025 berbalik menjadi rugi usaha Rp14,84 miliar. Penyebab utama membengkaknya rugi adalah pos pendapatan dan beban lain-lain yang berbalik dari minus Rp219,94 juta menjadi minus Rp280,36 miliar.",
+   "Di sisi neraca, aset tetap perseroan turun tajam dari Rp578,18 miliar pada akhir 2025 menjadi Rp52,02 miliar pada akhir September 2026, sehingga total aset Grup susut dari Rp826,56 miliar menjadi Rp293,64 miliar. Total liabilitas juga turun drastis dari Rp279,62 miliar menjadi Rp41,10 miliar, karena utang bank jangka pendek Rp201,11 miliar dan utang bank jangka panjang Rp24,21 miliar yang tercatat akhir 2025 sepenuhnya lunas pada akhir kuartal III 2026. Laporan arus kas mencatat penerimaan Rp32,68 miliar dari penjualan aset tetap pada periode berjalan. Akibat rugi besar ini, ekuitas yang diatribusikan kepada pemegang saham turun dari Rp546,94 miliar menjadi Rp252,54 miliar, dan rugi per saham melebar dari Rp0,96 menjadi Rp49,44.",
+   "Perseroan, pemilik hotel The Hermitage di Menteng, Jakarta Pusat yang dioperasikan oleh Starwood Asia Pacific Hotel & Resorts, memiliki tiga entitas anak yakni PT Wijaya Wisesa Development, PT Wijaya Wisesa Bakti, dan PT Global Samudra Nusantara, dengan kepemilikan di atas 99 persen pada masing-masing perusahaan. Jumlah karyawan tetap Grup tercatat 28 orang per akhir September 2026, sama dengan periode akhir 2025. Surat pernyataan direksi atas laporan ini tertanggal 27 Oktober 2026, ditandatangani Direktur Utama Budi Kurniawan dan Direktur Mariella Wijaya, dengan status laporan belum diaudit."
+  ],
+  "fotoAdegan": "A quiet colonial-style hotel building facade in central Jakarta with faded paint, parked cars nearby, late afternoon light",
+  "takeaway": "Laporan ini negatif bagi HRME: rugi bersih melonjak lebih dari 50 kali lipat dan ekuitas tergerus hampir separuh hanya dalam sembilan bulan, bukan sekadar fluktuasi musiman. Yang tersentuh adalah ekuitas, yaitu modal pemegang saham yang tersisa setelah seluruh utang dilunasi, karena kerugian besar langsung memangkas pos ini dari Rp546,94 miliar menjadi Rp252,54 miliar; rugi per saham, yaitu porsi kerugian yang ditanggung tiap lembar saham, juga melonjak dari Rp0,96 menjadi Rp49,44, angka yang dipakai pelaku pasar untuk menilai seberapa besar nilai perusahaan terkikis per lembar saham investor. Penurunan aset tetap yang sangat besar, dari Rp578,18 miliar menjadi Rp52,02 miliar, turut mengecilkan basis aset yang selama ini menopang nilai buku perseroan. Karena laporan ini masih berstatus tidak diaudit, yang perlu dipantau berikutnya adalah laporan keuangan tahunan auditan 2026, untuk memastikan apakah penurunan aset dan beban lain-lain senilai Rp280,36 miliar ini bertahan atau terkoreksi, serta penjelasan resmi manajemen soal rincian pos tersebut.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
+ },
+ {
   "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
   "category": "Makroekonomi",
   "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
@@ -13187,8 +13611,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-asjt-2026-rugi-rp3-93-miliar-per-oktober",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ASJT 2026: [Rugi] Rp3,93 Miliar per Oktober",
-  "deck": "Materi Public Expose ASJT per Oktober 2026 menunjukkan laba sebelum pajak berbalik jadi rugi Rp3,93 miliar, turun 155,13% dari untung Rp7,13 miliar setahun sebelumnya.",
+  "title": "Public Expose ASJT 16 Desember: [Direktur Baru] Oktia Hendra Diangkat",
+  "deck": "Laporan hasil Public Expose Tahunan ASJT 16 Desember 2026 mengungkap pengangkatan Direktur baru Oktia Hendra, sementara laba sebelum pajak masih rugi Rp3,93 miliar per Oktober 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T19:25:31",
@@ -13198,16 +13622,17 @@ var ARTICLES = [
   "tags": [
    "ASJT",
    "Public Expose",
-   "Asuransi Jasa Tania",
-   "Kinerja Keuangan"
+   "Direktur Baru",
+   "Asuransi"
   ],
   "body": [
-   "PT Asuransi Jasa Tania Tbk (ASJT) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, menyusul rencana penyelenggaraan yang sebelumnya diberitahukan lewat surat bertanggal 2 Desember 2026. Materi itu memuat kinerja perseroan sampai dengan 31 Oktober 2026, yang menunjukkan laba sebelum pajak berbalik menjadi rugi Rp3,93 miliar, turun 155,13% dibandingkan untung Rp7,13 miliar pada periode yang sama tahun 2025.",
-   "Dari sisi neraca, total aset ASJT tercatat Rp587,91 miliar per akhir Oktober 2026, naik tipis 0,82% dari Rp583,12 miliar setahun sebelumnya. Liabilitas justru naik lebih cepat, 10,22% menjadi Rp278,85 miliar, sementara ekuitas turun 6,38% menjadi Rp309,05 miliar dari sebelumnya Rp330,12 miliar. Pendapatan jasa asuransi tumbuh 16,46% menjadi Rp210,27 miliar, tetapi hasil jasa asuransi, yaitu selisih pendapatan setelah dikurangi beban klaim dan reasuransi, turun 11,77% menjadi Rp46,45 miliar. Beban usaha naik 3,99% menjadi Rp59,30 miliar, dan hasil investasi turun 8,42% menjadi Rp8,29 miliar.",
-   "Meski laba tergerus, rasio solvabilitas perseroan tercatat 440,53%, rasio likuiditas 170%, dan rasio kecukupan investasi 215%, semuanya di atas batas minimum yang ditetapkan regulator. Untuk sepanjang 2026, perseroan menargetkan pendapatan jasa asuransi Rp250,23 miliar, hasil jasa asuransi Rp68,24 miliar, dan laba sebelum pajak Rp3,63 miliar, dengan aset ditargetkan naik menjadi Rp698,94 miliar dan ekuitas Rp412,67 miliar. Pemegang saham pengendali ASJT adalah Dana Pensiun Perkebunan (DAPENBUN) dengan 77,39% saham, Direktur Hasbi Ashsiddiqi tercatat memegang 40.000 saham atau 0,003%, dan sisanya 22,607% dimiliki publik."
+   "PT Asuransi Jasa Tania Tbk (ASJT) melaporkan kepada Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah terlaksana pada Rabu, 16 Desember 2026, pukul 15.00-15.50 WIB di kantor pusat perseroan di Gedung Agro Plaza, Jakarta Selatan, dihadiri 54 peserta eksternal di luar direksi dan karyawan. Dalam laporan hasil itu, perseroan juga mengungkap bahwa susunan direksinya bertambah satu orang, yaitu Oktia Hendra, yang diangkat sebagai Direktur berdasarkan keputusan RUPS Luar Biasa pada tanggal yang sama, 16 Desember 2026. Pengangkatan itu baru berlaku efektif setelah Oktia Hendra dinyatakan lulus penilaian kemampuan dan kepatutan oleh Otoritas Jasa Keuangan.",
+   "Dari sisi kinerja keuangan, laporan ini menegaskan kembali bahwa laba sebelum pajak ASJT sampai dengan 31 Oktober 2026 berbalik menjadi rugi Rp3,93 miliar, turun 155,13% dari untung Rp7,13 miliar pada periode yang sama tahun 2025. Ekuitas perseroan ikut turun 6,38% menjadi Rp309,05 miliar, sementara liabilitas naik 10,22% menjadi Rp278,85 miliar dan total aset tumbuh tipis 0,82% menjadi Rp587,91 miliar. Rasio solvabilitas, likuiditas, dan kecukupan investasi masing-masing tercatat 440,53%, 170%, dan 215%, semuanya masih di atas batas minimum yang ditetapkan regulator.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan bahwa rugi tersebut dipicu klaim dalam jumlah besar sepanjang 2026, salah satunya akibat bencana alam dan kebakaran hutan yang tidak dapat dihindari. Manajemen menyatakan optimistis masih bisa menutup tahun buku 2026 dengan laba positif lewat perbaikan portofolio bisnis, efisiensi biaya, dan optimalisasi hasil investasi, sesuai target laba sebelum pajak Rp3,63 miliar yang ditetapkan untuk sepanjang tahun.",
+   "Pemegang saham pengendali ASJT masih Dana Pensiun Perkebunan (DAPENBUN) dengan 77,39% saham, sedangkan 22,61% sisanya dimiliki publik. Perseroan juga melaporkan sejumlah inisiatif operasional, termasuk digitalisasi proses bisnis lewat aplikasi Care dan E-Polis, serta penghargaan 7th TOP Insurance Companies Awards 2026 untuk kategori perusahaan asuransi umum beraset di bawah Rp1 triliun."
   ],
   "fotoAdegan": "An insurance claims adjuster inspecting a dented car bumper in a Jakarta parking lot under overcast afternoon light.",
-  "takeaway": "Laporan ini condong negatif bagi ASJT karena laba sebelum pajak yang sebelumnya untung Rp7,13 miliar pada Oktober 2025 berbalik jadi rugi Rp3,93 miliar pada Oktober 2026, sementara ekuitas ikut menyusut 6,38% menjadi Rp309,05 miliar. Pos yang tersentuh adalah ekuitas, yaitu modal bersih milik pemegang saham setelah dikurangi utang, dan laba sebelum pajak, dua angka yang jadi acuan utama investor menilai kesehatan keuangan sebuah perusahaan asuransi karena menunjukkan apakah bisnis intinya masih menghasilkan uang atau justru menggerus modal sendiri. Di sisi lain, rasio solvabilitas dan likuiditas masih jauh di atas batas minimum regulator, jadi perseroan belum menghadapi risiko gagal bayar klaim dalam waktu dekat. Yang perlu dipantau berikutnya adalah pemaparan manajemen pada Public Expose Tahunan 2026 yang materinya bertanggal 16 Desember 2026, serta apakah target laba sebelum pajak Rp3,63 miliar untuk sepanjang tahun masih bisa tercapai setelah rugi di sepuluh bulan pertama.",
+  "takeaway": "Laporan hasil Public Expose ini tetap condong negatif bagi ASJT karena manajemen sendiri mengonfirmasi rugi sebelum pajak Rp3,93 miliar sampai Oktober 2026 dipicu klaim besar akibat bencana alam dan kebakaran hutan, sementara pengangkatan Direktur baru Oktia Hendra sejauh ini hanya perubahan tata kelola yang belum tentu mengubah arah laba. Pos yang tersentuh tetap laba sebelum pajak dan ekuitas, yaitu modal bersih pemegang saham setelah dikurangi utang, dua angka yang jadi acuan utama investor menilai apakah bisnis inti perusahaan asuransi masih menghasilkan uang atau justru menggerus modal sendiri; pergantian direksi sendiri tidak mengubah jumlah saham beredar maupun laba per saham. Yang perlu dipantau berikutnya adalah apakah Oktia Hendra dinyatakan lulus penilaian kemampuan dan kepatutan Otoritas Jasa Keuangan sehingga pengangkatannya resmi berlaku, serta apakah realisasi laba sebelum pajak sepanjang 2026 bisa mendekati target Rp3,63 miliar meski rugi masih tercatat hingga Oktober, menjelang tutup buku pada 31 Desember 2026.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -13215,8 +13640,21 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-16",
     "acara": "Pelaksanaan Public Expose Tahunan ASJT"
+   },
+   {
+    "tanggal": "2026-12-16",
+    "acara": "RUPSLB pengangkatan Direktur Oktia Hendra"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T17:18:45",
+    "ringkas": "Public Expose ASJT terlaksana 16 Desember 2026, mengungkap pengangkatan Direktur baru Oktia Hendra melalui RUPSLB pada hari yang sama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ASJT_E003_9c94c6f8-a381-4ae5-a7aa-bb74bfad3f93-20261221171846.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T17:18:45"
  },
  {
   "slug": "sanf-pefindo-pertahankan-rating-perusahaan-dan-obligasi-idaa",
@@ -24395,8 +24833,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-nfcx-12-januari-2027-dps-pencatatan-saham-18-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB NFCX 12 Januari 2027: [DPS] Pencatatan Saham 18 Desember",
-  "deck": "NFCX menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta. Pemegang saham yang tercatat hingga 18 Desember 2026 berhak hadir dan memberi suara lewat eASY.KSEI.",
+  "title": "RUPSLB NFCX 12 Januari 2027: [Pemanggilan] Ganti Direksi-Komisaris",
+  "deck": "NFCX resmi mengirim surat pemanggilan RUPSLB 12 Januari 2027. Agendanya cuma satu: perubahan susunan Direksi dan/atau Dewan Komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T16:35:46",
@@ -24406,16 +24844,17 @@ var ARTICLES = [
   "tags": [
    "NFCX",
    "RUPSLB",
-   "NFC Indonesia",
-   "RUPS"
+   "Pergantian Direksi",
+   "Tata Kelola"
   ],
   "body": [
-   "PT NFC Indonesia Tbk (NFCX) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 13.30 WIB di Mangkuluhur City Office Tower One Lantai 18, Jalan Jenderal Gatot Subroto Kavling 1-3, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan pada Jumat, 18 Desember 2026 sampai pukul 16.00 WIB, atau yang memegang saham di sub rekening KSEI pada penutupan perdagangan di hari yang sama.",
-   "Surat pemanggilan resmi yang memuat agenda lengkap rapat akan diterbitkan pada 21 Desember 2026 melalui situs Bursa Efek Indonesia, aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dan situs resmi perusahaan. Dalam dokumen ini, agenda RUPSLB belum diumumkan. Rapat akan digelar secara elektronik lewat eASY.KSEI dengan mekanisme e-proxy dan e-voting, yang bisa diakses sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, pukul 12.00 WIB.",
-   "Perseroan juga membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara rapat, dengan syarat diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu atau lebih pemegang saham yang bersama-sama mewakili minimal 1/20 dari total saham dengan hak suara. Usulan harus disertai alasan dan bahan pendukung, dibuat dengan itikad baik, serta mempertimbangkan kepentingan perusahaan. Surat pemberitahuan kepada OJK ditandatangani oleh Abraham Theofilus selaku Direktur Utama pada 4 Desember 2026."
+   "PT NFC Indonesia Tbk (NFCX) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 21 Desember 2026. Setelah sebelumnya hanya mengumumkan rencana rapat tanpa agenda, kini terungkap bahwa RUPSLB yang akan digelar Selasa, 12 Januari 2027 ini hanya membawa satu mata acara: perubahan susunan Dewan Komisaris dan/atau Direksi Perseroan. Surat pemanggilan belum menyebut nama calon pengganti atau alasan di balik perombakan tersebut.",
+   "Rapat akan berlangsung pukul 13.30 WIB di Mangkuluhur City Office Tower One Lantai 18, Jalan Jenderal Gatot Subroto Kavling 1-3, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan per Jumat, 18 Desember 2026 pukul 16.00 WIB, baik yang sahamnya belum masuk penitipan kolektif maupun yang tercatat lewat sub rekening efek di KSEI.",
+   "Rapat digelar secara elektronik lewat aplikasi eASY.KSEI dengan mekanisme e-proxy dan e-voting. Pemegang saham yang ingin hadir atau memberi kuasa secara elektronik wajib mendaftarkan diri paling lambat pukul 12.00 WIB satu hari kerja sebelum rapat. Pemegang saham juga tetap bisa hadir fisik atau memberi kuasa konvensional di luar aplikasi tersebut, dengan menyerahkan fotokopi KTP atau dokumen identitas sejenis sebelum memasuki ruang rapat.",
+   "Dibandingkan pengumuman rencana RUPSLB pada 4 Desember 2026 yang hanya memuat jadwal dan tata cara tanpa agenda, surat pemanggilan ini menjawab pertanyaan utama pemegang saham: apa yang sebenarnya akan diputuskan dalam rapat tersebut."
   ],
   "fotoAdegan": "A small street kiosk vendor handing a prepaid mobile credit voucher to a customer in Jakarta, daylight",
-  "takeaway": "Pengumuman ini netral bagi NFCX, karena isinya murni soal jadwal dan tata cara rapat, belum memuat agenda atau keputusan apa pun yang berdampak langsung ke keuangan perusahaan. Yang tersentuh sejauh ini hanya soal hak suara pemegang saham, yaitu siapa yang tercatat dalam Daftar Pemegang Saham (DPS), daftar resmi siapa saja yang memiliki saham perusahaan pada tanggal tertentu, pada 18 Desember 2026 pukul 16.00 WIB, karena merekalah yang nanti berhak menentukan hasil RUPSLB, termasuk jika agendanya nanti menyangkut struktur modal atau jumlah saham beredar. Yang perlu dipantau berikutnya adalah surat pemanggilan resmi pada 21 Desember 2026, sebab di situlah agenda lengkap RUPSLB baru akan diumumkan, sebelum rapatnya sendiri digelar pada 12 Januari 2027.",
+  "takeaway": "Laporan ini netral bagi NFCX, sebab yang diumumkan baru agendanya, yaitu akan ada perubahan susunan Direksi dan/atau Dewan Komisaris, belum siapa yang masuk atau keluar dan apa alasannya, sehingga belum bisa dinilai menguntungkan atau merugikan. Pos yang tersentuh bukan angka keuangan langsung seperti ekuitas atau laba per saham, melainkan tata kelola perusahaan, karena Direksi dan Komisaris yang baru nanti bisa mengubah arah kebijakan strategis, termasuk keputusan soal utang, belanja modal, atau rencana bisnis ke depan. Pelaku pasar biasanya menunggu detail nama dan rekam jejak calon sebelum menilai dampaknya, bukan sekadar fakta bahwa akan ada pergantian. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB itu sendiri pada 12 Januari 2027, saat pemegang saham memutuskan siapa yang akan menempati kursi Direksi dan Komisaris yang baru.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -24425,14 +24864,19 @@ var ARTICLES = [
     "acara": "Batas pencatatan DPS pemegang saham berhak hadir RUPSLB"
    },
    {
-    "tanggal": "2026-12-21",
-    "acara": "Pemanggilan resmi RUPSLB berisi agenda lengkap"
-   },
-   {
     "tanggal": "2027-01-12",
-    "acara": "Pelaksanaan RUPSLB NFCX"
+    "acara": "RUPSLB NFCX, agenda perubahan susunan Direksi/Komisaris"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T17:52:53",
+    "ringkas": "Pemanggilan resmi RUPSLB NFCX terbit, agendanya cuma satu: ganti susunan Direksi dan/atau Dewan Komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_NFCX_E002_79f5fe3f-6fd4-4251-8518-bb5e9890a5ef-20261221175255.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T17:52:53"
  },
  {
   "slug": "waran-zp-disesuaikan-imbas-dividen-unvr-rp60-efektif-14-des",

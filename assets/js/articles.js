@@ -149,8 +149,8 @@ var ARTICLES = [
  {
   "slug": "pege-direksi-tambah-2-92-juta-saham-suara-jadi-7-46",
   "category": "Aksi Korporasi",
-  "title": "PEGE: Direksi [Tambah] 2,92 Juta Saham, Suara jadi 7,46%",
-  "deck": "Direksi PEGE asal luar negeri, Optimus Vision Global Pte Ltd, menambah 2.922.900 saham lewat delapan transaksi pada 18 Desember 2026, hak suara naik dari 7,38% menjadi 7,46%.",
+  "title": "PEGE: Direksi Tambah 4,72 Juta Saham Dua Tahap, Suara jadi 7,46%",
+  "deck": "Dokumen baru mengungkap Optimus Vision Global lebih dulu menambah 1,8 juta saham pada 3 Desember 2026, sebelum tambahan 2,92 juta saham pada 18 Desember; hak suara naik dari 7,34% jadi 7,46%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "21 Desember 2026",
   "isoDate": "2026-12-21T22:03:32",
@@ -160,19 +160,29 @@ var ARTICLES = [
   "tags": [
    "PEGE",
    "laporan kepemilikan saham",
-   "direksi",
-   "Panca Global Kapital"
+   "Optimus Vision Global",
+   "direksi"
   ],
   "body": [
-   "Optimus Vision Global Pte Ltd, direksi berkewarganegaraan asing di PT Panca Global Kapital Tbk (PEGE), melaporkan penambahan kepemilikan sahamnya ke Otoritas Jasa Keuangan pada 21 Desember 2026. Jumlah saham yang dipegangnya bertambah dari 278.929.774 lembar menjadi 281.852.674 lembar, atau naik 2.922.900 lembar. Dengan tambahan itu, hak suaranya di PEGE naik dari 7,38 persen menjadi 7,46 persen.",
-   "Penambahan tersebut berasal dari delapan transaksi pembelian tidak langsung yang seluruhnya terjadi pada 18 Desember 2026, dengan harga per saham yang berbeda-beda: 415.700 saham di harga Rp110, 48.200 saham di Rp109, 45.200 saham di Rp111, 500.000 saham di Rp116, 307.500 saham di Rp113, 1.000.000 saham di Rp114, 498.700 saham di Rp115, dan 107.600 saham di Rp112. Seluruh transaksi itu berupa saham biasa dengan tujuan pembelian.",
-   "Dalam laporan itu, Optimus Vision Global Pte Ltd menyatakan bukan merupakan pihak pengendali PEGE dan tidak berencana mengambil posisi pengendali menyusul penambahan kepemilikan ini."
+   "Dokumen keterbukaan baru yang dilaporkan Optimus Vision Global Pte Ltd, direksi berkewarganegaraan asing di PT Panca Global Kapital Tbk (PEGE), ke Otoritas Jasa Keuangan pada 21 Desember 2026 mengungkap bahwa sebelum menambah 2.922.900 saham pada 18 Desember 2026, pihaknya lebih dulu menambah 1.800.000 saham lewat empat transaksi pembelian tidak langsung pada 3 Desember 2026. Transaksi itu membawa kepemilikannya dari 277.129.774 lembar menjadi 278.929.774 lembar, sehingga hak suaranya naik dari 7,34 persen menjadi 7,38 persen, yakni titik awal yang sebelumnya diketahui sebagai angka pembuka dari penambahan 18 Desember.",
+   "Keempat transaksi pada 3 Desember 2026 itu adalah pembelian 538.300 saham di harga Rp120, 520.400 saham di Rp123, 560.700 saham di Rp122, dan 180.600 saham di Rp121, seluruhnya saham biasa dengan tujuan pembelian.",
+   "Fakta yang sudah dilaporkan sebelumnya tetap berlaku: pada 18 Desember 2026, Optimus Vision Global menambah lagi 2.922.900 saham lewat delapan transaksi pembelian tidak langsung, membawa kepemilikannya dari 278.929.774 lembar menjadi 281.852.674 lembar dan hak suaranya dari 7,38 persen menjadi 7,46 persen.",
+   "Dengan menggabungkan kedua tahap itu, Optimus Vision Global menambah total 4.722.900 saham PEGE dalam rentang 3 hingga 18 Desember 2026, mengangkat kepemilikannya dari 277.129.774 lembar menjadi 281.852.674 lembar dan hak suaranya dari 7,34 persen menjadi 7,46 persen. Dalam laporan ini, Optimus Vision Global kembali menegaskan bukan merupakan pihak pengendali PEGE dan tidak berencana mengambil posisi pengendali."
   ],
   "fotoAdegan": "Busy interior of a stock brokerage office in Jakarta, employees working at desks, muted computer monitors blurred in the background, daytime light",
-  "takeaway": "Penambahan saham oleh direksi PEGE ini tergolong netral bagi emiten, sebab nilainya hanya sekitar 1 persen dari kepemilikan Optimus Vision Global Pte Ltd sebelumnya dan hak suaranya cuma bergeser tipis dari 7,38 persen ke 7,46 persen, belum cukup besar untuk dibaca sebagai sinyal keyakinan kuat terhadap prospek perusahaan. Yang berubah di sini cuma komposisi hak suara pemegang saham perorangan, bukan jumlah total saham beredar PEGE, sehingga tidak menambah atau mengurangi laba per saham milik investor publik lainnya. Pasar biasanya memperhatikan hak suara karena itu menunjukkan seberapa besar pengaruh seorang pemegang saham dalam RUPS, meski di sini Optimus Vision menegaskan statusnya tetap bukan pengendali PEGE. Yang perlu dipantau selanjutnya adalah apakah pola pembelian bertahap seperti delapan transaksi pada 18 Desember 2026 ini berlanjut di laporan kepemilikan saham berikutnya, yang akan menunjukkan apakah ini sekadar penyesuaian kecil atau awal dari akumulasi yang lebih besar.",
+  "takeaway": "Laporan ini tetap netral bagi PEGE, karena transaksi 3 Desember yang baru terungkap ini hanya setara 0,65 persen dari kepemilikan Optimus Vision Global sebelumnya, dan meski digabung dengan tambahan 18 Desember, hak suaranya cuma bergeser dari 7,34 persen ke 7,46 persen tanpa mengubah status bukan pengendali. Yang bergerak di sini cuma komposisi hak suara pemegang saham perorangan dalam rapat umum pemegang saham, bukan jumlah total saham beredar PEGE, sehingga laba per saham milik investor publik lain tidak ikut terdilusi. Pasar memperhatikan hak suara karena itu menentukan besar kecilnya pengaruh seorang pemegang saham saat pengambilan suara di rapat pemegang saham. Yang perlu dipantau berikutnya adalah apakah pola pembelian bertahap ini, yang kini sudah terjadi dua kali dalam waktu kurang dari tiga minggu, berlanjut di laporan kepemilikan selanjutnya sehingga menunjukkan akumulasi yang lebih besar.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
-  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T21:52:46",
+    "ringkas": "Dokumen baru ungkap Optimus Vision Global sudah tambah 1,8 juta saham pada 3 Desember, sebelum tambahan 18 Desember yang sudah dilaporkan sebelumnya.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-4669-00.pdf-0.pdf",
+    "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-12-21T21:52:46"
  },
  {
   "slug": "supr-perpanjang-fasilitas-mufg-rp2-5-triliun-jatuh-tempo-2027",
@@ -289,6 +299,33 @@ var ARTICLES = [
   "takeaway": "Laporan ini condong negatif bagi CRAB, karena mengungkap sengketa kredit besar senilai Rp124,4 miliar dengan Bank Mandiri yang belum selesai, lengkap dengan dugaan pemalsuan tanda tangan pada 54 cek yang menjadi dasar pencairan dana, sementara bank sudah mengeluarkan Surat Peringatan III sebelum perseroan balik menggugat. Yang tersentuh adalah sisi kewajiban dan arus kas perusahaan: selama status pencatatan kredit ini belum diputus pengadilan, perusahaan menghadapi ketidakpastian soal berapa sebenarnya utang yang wajib diakui, sekaligus risiko agunannya dieksekusi bank yang bisa mengganggu arus kas dan akses pembiayaan jika benar terjadi. Yang perlu dipantau adalah jalannya sidang dan putusan di PN Jakarta Selatan atas perkara nomor 1626/Pdt.G/2026/PN.Jkt.Sel ini, serta kelanjutan gugatan serupa yang sudah lebih dulu berjalan di PN Medan dengan nomor 879/Pdt.G/2026/PN Mdn, karena hasil kedua proses hukum itulah yang akan menentukan sah tidaknya kewajiban kredit Rp124,4 miliar tersebut.",
   "sentimen": "negatif",
   "judulIdx": "Informasi atau Fakta Material lainnya Pendaftaran Gugatan Perbuatan Melawan Hukum di Pengadilan Negeri Jakarta Selatan"
+ },
+ {
+  "slug": "sqmi-cgs-international-tambah-43-8-juta-saham-suara-16-02",
+  "category": "Aksi Korporasi",
+  "title": "SQMI: CGS International [Tambah] 43,8 Juta Saham, Suara 16,02%",
+  "deck": "CGS International Securities Singapore menambah kepemilikan di SQMI 43,8 juta saham pada 15 Desember 2026, hak suaranya naik dari 15,74% menjadi 16,02%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T20:12:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-2368-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SQMI",
+  "tags": [
+   "SQMI",
+   "Wilton Makmur Indonesia",
+   "kepemilikan saham",
+   "CGS International"
+  ],
+  "body": [
+   "CGS International Securities Singapore Pte Ltd, pemegang saham non-pengendali Wilton Makmur Indonesia Tbk (SQMI) yang berstatus warga negara asing, melaporkan kepada Otoritas Jasa Keuangan bahwa mereka menambah kepemilikan sahamnya di emiten tersebut. Berdasarkan laporan bertanggal 21 Desember 2026, jumlah saham yang dipegang naik dari 2.445.341.129 lembar menjadi 2.489.183.129 lembar, bertambah 43.842.000 lembar saham biasa. Transaksi berupa pembelian dengan skema repurchase agreement ini terjadi pada 15 Desember 2026 di harga Rp53 per saham.",
+   "Dengan penambahan tersebut, hak suara CGS International di SQMI naik dari 15,74% menjadi 16,02%. Dibandingkan dengan jumlah saham yang sudah mereka pegang sebelumnya, tambahan 43,8 juta saham itu hanya setara 1,79%, sehingga kenaikan porsi kepemilikannya tergolong tipis. Laporan tidak menyebut keterlibatan direksi atau komisaris SQMI dalam transaksi ini, dan status CGS International tetap sebagai pemegang saham non-pengendali."
+  ],
+  "fotoAdegan": "Wide distant exterior view of a modern office tower in Jakarta's financial district, afternoon light, busy street traffic below",
+  "takeaway": "Laporan ini netral bagi SQMI, sebab kenaikan kepemilikan CGS International hanya 1,79% dari saham yang sudah mereka pegang, sehingga tidak mengubah peta pengendalian emiten. Yang tersentuh di sini murni struktur kepemilikan dan hak suara dalam rapat pemegang saham, bukan ekuitas atau laba per saham, karena transaksi ini terjadi di pasar sekunder antar investor, bukan penerbitan saham baru oleh SQMI, sehingga jumlah saham beredar perusahaan tidak bertambah. Hak suara CGS International memang naik dari 15,74% menjadi 16,02%, tapi kenaikan itu masih jauh dari level yang bisa mengubah siapa pengendali SQMI. Investor publik SQMI perlu memperhatikan apakah CGS International kembali menambah porsinya dalam laporan-laporan berikutnya, karena pola akumulasi bertahap seperti ini kadang berlanjut menjadi penambahan yang lebih besar.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "rupslb-futr-23-desember-kbli-rencana-jadi-holding-energi",

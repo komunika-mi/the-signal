@@ -89,15 +89,15 @@ var ARTICLES = [
  {
   "slug": "pege-direksi-tambah-2-92-juta-saham-suara-jadi-7-46",
   "category": "Aksi Korporasi",
-  "title": "PEGE: Direksi [Tambah] 2,92 Juta Saham, Suara jadi 7,46%",
-  "deck": "Direksi PEGE asal luar negeri, Optimus Vision Global Pte Ltd, menambah 2.922.900 saham lewat delapan transaksi pada 18 Desember 2026, hak suara naik dari 7,38% menjadi 7,46%.",
+  "title": "PEGE: Direksi Tambah 4,72 Juta Saham Dua Tahap, Suara jadi 7,46%",
+  "deck": "Dokumen baru mengungkap Optimus Vision Global lebih dulu menambah 1,8 juta saham pada 3 Desember 2026, sebelum tambahan 2,92 juta saham pada 18 Desember; hak suara naik dari 7,34% jadi 7,46%.",
   "date": "21 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PEGE",
    "laporan kepemilikan saham",
-   "direksi",
-   "Panca Global Kapital"
+   "Optimus Vision Global",
+   "direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9704-00.pdf-0.pdf",
   "sourceLabel": "IDX"
@@ -165,6 +165,22 @@ var ARTICLES = [
    "gugatan hukum"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CRAB_E019_6fb1447c-04b9-4131-bc5c-3b296b1410c4-20261221204128.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sqmi-cgs-international-tambah-43-8-juta-saham-suara-16-02",
+  "category": "Aksi Korporasi",
+  "title": "SQMI: CGS International [Tambah] 43,8 Juta Saham, Suara 16,02%",
+  "deck": "CGS International Securities Singapore menambah kepemilikan di SQMI 43,8 juta saham pada 15 Desember 2026, hak suaranya naik dari 15,74% menjadi 16,02%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SQMI",
+   "Wilton Makmur Indonesia",
+   "kepemilikan saham",
+   "CGS International"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-2368-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6497,22 +6513,6 @@ var ARTICLES = [
    "obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_ee255cc7-293a-41e3-a4e1-b31ab9eb0fac-20261214093058.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bq-waran-towrbqcz6a-disesuaikan-ikuti-dividen-towr-rp7-81-saham",
-  "category": "Aksi Korporasi",
-  "title": "BQ: Waran TOWRBQCZ6A [Disesuaikan] Ikuti Dividen TOWR Rp7,81/Saham",
-  "deck": "BQ menyesuaikan rasio dan harga pelaksanaan waran terstruktur TOWRBQCZ6A menyusul dividen interim TOWR Rp7,81 per saham yang cum dividen 16 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BQ",
-   "TOWR",
-   "waran terstruktur",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E019_995ebbb2-be7d-4611-a80e-8454afba6585-20261214091736.pdf",
   "sourceLabel": "IDX"
  }
 ];

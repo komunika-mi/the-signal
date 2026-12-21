@@ -12,8 +12,44 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-19T02:16:45.519+07:00",
+ "diperbarui": "2026-12-22T05:21:01.871+07:00",
  "entri": [
+  {
+   "id": "2026-12-21-2",
+   "edisi": "2026-12-21",
+   "benang": "Kendali ekspor diperketat di tengah bayang tekanan migas",
+   "klaim": "NADI dan jalur transaksi langsung Rupiah-Renminbi lebih bersifat memperkuat kendali lebih awal, bukan respons atas krisis yang sudah terjadi, kecuali harga minyak dunia terus naik dan defisit transaksi berjalan melebar signifikan, yang akan mengubahnya jadi instrumen pertahanan aktif terhadap tekanan rupiah dan arus modal keluar.",
+   "penanda": "Rilis neraca transaksi berjalan triwulan IV 2026 oleh Bank Indonesia serta laporan kepatuhan eksportir ke Portal NADI.",
+   "tenggat": "2027-02-10",
+   "tenggatLabel": "rilis neraca transaksi berjalan triwulan IV 2026 oleh Bank Indonesia yang biasanya terbit awal Februari 2027, serta laporan kepatuhan eksportir ke NADI yang mulai berlaku 1 Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-21-1",
+   "edisi": "2026-12-21",
+   "benang": "Jurang kas emiten besar dan kecil melebar",
+   "klaim": "Kesenjangan antara emiten besar yang mapan secara kas dan emiten kecil-menengah yang kian tertekan akan terus melebar.",
+   "penanda": "Pelunasan obligasi BUMA pada 28 Desember sebagai ukuran pertama apakah tekanan kas berhenti di situ atau meluas ke laporan kuartal IV awal tahun depan.",
+   "tenggat": "2026-12-28",
+   "tenggatLabel": "pelunasan obligasi BUMA pada 28 Desember",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "arah-gagal-bayar-emiten-2026-12-28",
+   "edisi": null,
+   "isu": "gagal-bayar-emiten",
+   "isuNama": "Gagal Bayar dan Restrukturisasi Utang",
+   "benang": "Apakah gagal bayar surat utang emiten meluas, atau tetap kasus per kasus?",
+   "cabang": "Tetap kasus per kasus",
+   "klaim": "Hingga keputusan RUPO dan RUPSU pada 28 Desember 2026, gagal bayar surat utang korporasi tetap terbatas pada emiten yang sudah lama bermasalah seperti WIKA dan BUMA, tanpa ada penerbit baru yang ikut gagal bayar untuk pertama kalinya.",
+   "penanda": "Yang perlu dipantau berikutnya adalah pelunasan Obligasi I BUMA Tahun 2023 Seri B pada 28 Desember 2026 sebagai ujian terdekat, hasil pembahasan penjadwalan ulang pinjaman perbankan yang ditargetkan selesai tahun depan, dan pelunasan…",
+   "tenggat": "2026-12-28",
+   "tenggatLabel": "28 Desember 2026",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-18-3",
    "edisi": "2026-12-18",
@@ -1303,7 +1339,7 @@ var RAPOR = {
    "penanda": "Jawaban lanjutan BYAN ke bursa serta hasil RUPSLB MTPS",
    "tenggat": "2026-11-03",
    "tenggatLabel": "hasil RUPSLB MTPS pada 3 November",
-   "status": "menunggu",
+   "status": "kedaluwarsa",
    "bukti": null
   },
   {

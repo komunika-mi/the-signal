@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "runs-direksi-suhartono-jual-6-66-juta-saham-hak-suara-0-61",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: Direksi Suhartono [Jual] 6,66 Juta Saham, Hak Suara 0,61%",
+  "deck": "Direktur RUNS Suhartono melepas 6.665.400 saham seharga Rp50 per lembar, menurunkan hak suaranya dari 1,29% menjadi 0,61%.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RUNS",
+   "Global Sukses Solusi",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-22122026-9401-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya",
   "category": "Industri",
   "title": "Harga Tapioka [Mahal], Zulhas Janji Normal Usai Panen Raya",
@@ -6498,22 +6514,6 @@ var ARTICLES = [
    "komisaris"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8268-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-sukuk-smii-rp4-6-triliun-penawaran-14-15-desember",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi & Sukuk SMII Rp4,6 Triliun [Resmi] Tercatat di BEI",
-  "deck": "SMII resmi mencatatkan obligasi Rp3,37 triliun dan sukuk mudharabah Rp1,24 triliun di BEI mulai 21 Desember 2026, dengan tanggal terbit efek 18 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMII",
-   "obligasi",
-   "sukuk",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "runs-direksi-suhartono-jual-6-66-juta-saham-hak-suara-0-61",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: Direksi Suhartono [Jual] 6,66 Juta Saham, Hak Suara 0,61%",
+  "deck": "Direktur RUNS Suhartono melepas 6.665.400 saham seharga Rp50 per lembar, menurunkan hak suaranya dari 1,29% menjadi 0,61%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T04:49:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-22122026-9401-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RUNS",
+  "tags": [
+   "RUNS",
+   "Global Sukses Solusi",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "Direktur PT Global Sukses Solusi Tbk (RUNS), Suhartono, melaporkan penjualan 6.665.400 lembar saham perusahaan kepada Otoritas Jasa Keuangan. Transaksi dilakukan pada 15 Desember 2026 dengan harga Rp50 per saham, atau senilai sekitar Rp333,27 juta. Saham yang dijual berstatus kepemilikan tidak langsung dan setara 52,63% dari seluruh saham RUNS yang dipegang Suhartono sebelum transaksi.",
+   "Dengan penjualan ini, jumlah saham Suhartono di RUNS turun dari 12.665.400 lembar menjadi 6.000.000 lembar. Hak suaranya di perusahaan ikut berkurang dari 1,29% menjadi 0,61%, hampir separuh dari posisi sebelumnya. Dalam laporan resminya, Suhartono menyebut tujuan transaksi sebagai penjualan dalam rangka minor dan penataan aset pribadi.",
+   "Laporan ini terbit tak lama setelah RUNS diberitakan menjual gedung kantor pusatnya senilai Rp13-14 miliar, di bawah nilai bukunya, sementara rekening bank perusahaan diblokir otoritas pajak. Pelepasan saham oleh salah satu direksi ini menambah rentetan pergerakan korporasi RUNS yang perlu dicermati pemegang saham publik dalam beberapa pekan terakhir."
+  ],
+  "fotoAdegan": "Reflective glass office tower facade in a Jakarta business district, pedestrians walking below under bright midday light.",
+  "takeaway": "Laporan ini condong negatif bagi RUNS, karena porsi yang dilepas Suhartono bukan remah, melainkan lebih dari separuh kepemilikannya, dan hak suaranya di perusahaan ikut terpangkas hampir separuh, dari 1,29% menjadi 0,61%. Hak suara penting dicermati karena mencerminkan seberapa besar pengaruh seorang pemegang saham dalam rapat umum pemegang saham, dan pelepasan sebesar ini oleh direksi biasanya dibaca pasar sebagai berkurangnya keterikatan insider terhadap prospek perusahaan, apalagi harganya cuma Rp50 per saham, level terendah yang diizinkan bursa. Konteksnya juga kurang menguntungkan karena laporan ini muncul tak lama setelah RUNS diberitakan menjual kantor pusatnya di bawah nilai buku dan rekening banknya diblokir otoritas pajak. Yang perlu dipantau selanjutnya adalah apakah direksi atau komisaris lain RUNS mengikuti langkah pelepasan serupa, dan apakah masalah pemblokiran rekening oleh otoritas pajak yang sempat diberitakan sebelumnya kunjung selesai, karena keduanya akan menentukan apakah penjualan ini sekadar penataan aset pribadi seperti disebutkan dalam laporan, atau bagian dari pola yang lebih luas.",
+  "sentimen": "negatif",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
   "slug": "harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya",
   "category": "Industri",
   "title": "Harga Tapioka [Mahal], Zulhas Janji Normal Usai Panen Raya",

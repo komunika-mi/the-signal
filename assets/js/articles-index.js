@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dooh-jawab-bursa-usai-saham-anjlok-22-55-right-issue-jalan-terus",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Jawab Bursa Usai Saham Anjlok 22,55%: [Right Issue] Jalan Terus",
+  "deck": "DOOH menjelaskan ke BEI bahwa anjloknya saham 22,55% sejak 8 Desember bukan dipicu info tersembunyi; rencana right issue dan konversi utang SII tetap berjalan.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOOH",
+   "right issue",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOOH_E023A_fbc93476-9c44-459b-ba38-d53dc19373a2-20261221131856.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "lmsh-fasilitas-kredit-maybank-diperpanjang-hingga-21-januari-2027",
   "category": "Aksi Korporasi",
   "title": "LMSH: Fasilitas Kredit Maybank [Diperpanjang] hingga 21 Januari 2027",
@@ -6512,22 +6528,6 @@ var ARTICLES = [
    "Ekuitas Negatif"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WSBP_E003_b125f4cc-f7d4-4a47-9d62-1d6ad3b5de09-20261211202626.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
-  "category": "Aksi Korporasi",
-  "title": "NSSS: Samuel Sekuritas Beli 162,94 Juta Saham, Hak Suara ke 42,25%",
-  "deck": "Samuel Sekuritas Indonesia, direksi NSSS, membeli 162,94 juta saham pada 14 Desember 2026 seharga Rp630 per lembar untuk ditempatkan sebagai jaminan repo, menaikkan hak suaranya dari 41,56% menjadi 42,25%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NSSS",
-   "laporan kepemilikan",
-   "repo",
-   "Samuel Sekuritas Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-5743-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

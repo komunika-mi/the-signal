@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dooh-jawab-bursa-usai-saham-anjlok-22-55-right-issue-jalan-terus",
+  "category": "Aksi Korporasi",
+  "title": "DOOH Jawab Bursa Usai Saham Anjlok 22,55%: [Right Issue] Jalan Terus",
+  "deck": "DOOH menjelaskan ke BEI bahwa anjloknya saham 22,55% sejak 8 Desember bukan dipicu info tersembunyi; rencana right issue dan konversi utang SII tetap berjalan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T13:18:54",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOOH_E023A_fbc93476-9c44-459b-ba38-d53dc19373a2-20261221131856.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOOH",
+  "tags": [
+   "DOOH",
+   "right issue",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Nexora Energy Infrastructure Tbk (DOOH) menjawab surat permintaan penjelasan Bursa Efek Indonesia No. S-15854/BEI.PP3/12-2026 tanggal 17 Desember 2026 soal lonjakan volatilitas transaksi sahamnya. Dalam suratnya, bursa mencatat harga saham DOOH turun kumulatif Rp46 atau 22,55 persen, dari Rp204 pada penutupan 8 Desember 2026 menjadi Rp158, disertai kenaikan rata-rata aktivitas transaksi sepanjang periode 9 hingga 16 Desember 2026. Perseroan, melalui Corporate Secretary Devi Nisa Suhartono, menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan sesuai POJK No. 31/POJK.04/2015 maupun Peraturan Bursa No. I-E.",
+   "DOOH merujuk ke dua keterbukaan informasi terakhirnya sebagai rujukan: ringkasan risalah RUPSLB 9 November 2026 yang menyetujui perubahan nama menjadi PT Nexora Energy Infrastructure Tbk, perubahan domisili dan kegiatan usaha, kenaikan modal dasar, rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I atau rights issue), pinjaman dari PT Sinergi Internasional Investama (SII), rencana pengambilalihan saham PT Sinergi Inti Andalan Prima Tbk oleh entitas anak, serta perubahan penggunaan dana IPO; dan persetujuan Menteri Hukum atas perubahan anggaran dasar tertanggal 1 Desember 2026. Perseroan juga menegaskan belum menerima laporan perubahan kepemilikan dari pemegang saham pemilik 5 persen atau lebih. Berdasarkan Daftar Pemegang Saham per 30 November 2026 yang diterbitkan PT Ficomindo Buana Registrar, SII memegang 51,00 persen saham dan PT Beruntung Berkat Sejahtera memegang 15,09 persen.",
+   "Soal rencana tiga bulan ke depan, DOOH menyebut tengah mempersiapkan pelaksanaan PMHMETD I yang sudah disetujui RUPSLB, namun hingga surat ini terbit belum mengajukan pernyataan pendaftaran ke OJK. Perseroan juga mengonfirmasi bahwa SII, selaku pemegang saham pengendali, berencana melaksanakan haknya dalam PMHMETD I sesuai porsi kepemilikannya, termasuk lewat konversi tagihan SII kepada Perseroan menjadi saham baru."
+  ],
+  "fotoAdegan": "Electrical substation with transmission towers in an industrial zone at dusk, Indonesia, wide empty road in foreground",
+  "takeaway": "Laporan ini netral bagi fundamental DOOH: isinya konfirmasi rutin kepada bursa bahwa tidak ada informasi tersembunyi, bukan keputusan atau aksi korporasi baru, jadi tidak langsung mengubah kondisi keuangan perusahaan. Yang perlu diperhatikan adalah jumlah saham beredar, karena rights issue memberi hak ke pemegang saham lama membeli saham baru, dan SII berencana membayar porsinya bukan dengan uang tunai melainkan dengan menghapus tagihan utangnya ke DOOH, semacam menukar piutang jadi saham. Jika sebagian besar saham baru terbit lewat jalur ini, uang segar yang masuk ke kas perusahaan bisa lebih kecil daripada nilai right issue secara keseluruhan, sementara jumlah saham beredar tetap bertambah besar sehingga laba per saham pemegang lama berpotensi terdilusi. Yang dipantau selanjutnya adalah kapan DOOH mengajukan pernyataan pendaftaran PMHMETD I ke OJK, karena sampai 21 Desember 2026 proses itu belum dimulai meski sudah disetujui RUPSLB sejak 9 November 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "lmsh-fasilitas-kredit-maybank-diperpanjang-hingga-21-januari-2027",
   "category": "Aksi Korporasi",
   "title": "LMSH: Fasilitas Kredit Maybank [Diperpanjang] hingga 21 Januari 2027",
@@ -39773,8 +39800,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-bess-17-desember-perubahan-pasal-3-ad-ikuti-kbli-2025",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BESS 17 Desember: [Perubahan] Pasal 3 AD Ikuti KBLI 2025",
-  "deck": "RUPSLB BESS dijadwalkan 17 Desember 2026 untuk menyetujui perubahan Pasal 3 Anggaran Dasar demi menyesuaikan kode klasifikasi usaha dengan KBLI 2025.",
+  "title": "RUPSLB BESS 17 Desember: [Perubahan Pasal 3 AD] Disetujui",
+  "deck": "RUPSLB BESS yang digelar 17 Desember 2026 resmi menyetujui perubahan Pasal 3 Anggaran Dasar untuk menyesuaikan kegiatan usaha dengan KBLI 2025, disetujui bulat oleh pemegang saham yang hadir.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T15:12:20",
@@ -39788,33 +39815,30 @@ var ARTICLES = [
    "KBLI 2025"
   ],
   "body": [
-   "PT Batulicin Nusantara Maritim Tbk (BESS) akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 17 Desember 2026, pukul 10.00 WIB di Friendly Room, Harris Suites FX Sudirman, Jalan Jenderal Sudirman, Jakarta Pusat. Satu-satunya agenda rapat ini adalah persetujuan perubahan Pasal 3 Anggaran Dasar Perseroan untuk menyesuaikan kegiatan usaha perusahaan dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025), standar kode sektor usaha baru yang diterbitkan pemerintah. Perseroan menyebut perubahan Anggaran Dasar ini mengacu pada Pasal 19 ayat 1 Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas juncto Pasal 27 ayat 1 Anggaran Dasar Perseroan, yang mensyaratkan setiap perubahan Anggaran Dasar disetujui lewat RUPS.",
-   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah yang namanya tercatat dalam Daftar Pemegang Saham per Senin, 23 November 2026, pukul 16.00 WIB. Rapat digelar lewat aplikasi eASY.KSEI, sehingga pemegang saham bisa memilih hadir secara elektronik, hadir fisik di lokasi, atau memberi kuasa. Batas waktu deklarasi kehadiran elektronik sekaligus pemberian suara ditetapkan 16 Desember 2026 pukul 12.00 WIB, sedangkan pemberian kuasa tertulis harus disampaikan ke Biro Administrasi Efek, PT Sharestar Indonesia, paling lambat Senin, 14 Desember 2026 pukul 16.00 WIB.",
-   "Perseroan menegaskan tidak menyediakan undangan terpisah karena pemanggilan ini sudah memenuhi ketentuan Pasal 52 ayat 1 POJK 15/2020. Anggota Direksi, Dewan Komisaris, atau karyawan Perseroan yang bertindak sebagai kuasa pemegang saham suaranya tidak akan dihitung dalam pemungutan suara."
+   "PT Batulicin Nusantara Maritim Tbk (BESS) telah menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 17 Desember 2026 pukul 10.15 sampai 10.30 WIB di Friendly Room, Harris Suites FX Sudirman, Jakarta Pusat. Rapat dihadiri pemegang saham dan/atau kuasanya yang mewakili 2.700.003.000 saham, atau 78,478 persen dari total 3.440.455.528 saham dengan hak suara sah yang diterbitkan Perseroan. Seluruh pemegang saham yang hadir, tanpa kecuali, menyetujui perubahan Pasal 3 Anggaran Dasar Perseroan mengenai Maksud dan Tujuan Serta Kegiatan Usaha, dengan hasil pemungutan suara 100 persen setuju, nol menolak, dan nol abstain.",
+   "Perubahan ini dilakukan untuk menyesuaikan kode klasifikasi usaha Perseroan dengan Klasifikasi Baku Lapangan Usaha Indonesia 2025 (KBLI 2025), standar kode sektor usaha baru yang diterbitkan pemerintah. Risalah rapat menegaskan bahwa penyesuaian ini bukan perubahan kegiatan usaha sebagaimana diatur dalam Peraturan OJK Nomor 17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha, sehingga tidak memerlukan proses tambahan seperti keterbukaan transaksi material. Agenda ini sebelumnya diumumkan Perseroan pada 24 November 2026, dengan satu-satunya mata acara memang persetujuan perubahan pasal tersebut.",
+   "Rapat dipimpin oleh Marciano Hersondrie Herman selaku Komisaris Independen, sesuai penunjukan Dewan Komisaris tertanggal 12 November 2026. Tidak ada pemegang saham atau kuasanya yang mengajukan pertanyaan maupun pendapat selama rapat berlangsung, dan keputusan diambil secara musyawarah untuk mufakat. Direksi Perseroan diberi kuasa untuk menuangkan keputusan ini ke dalam akta notaris dan mengajukan permohonan persetujuan perubahan Anggaran Dasar kepada instansi yang berwenang."
   ],
   "fotoAdegan": "A tugboat pulling a loaded barge along a muddy river near a timber and coal loading jetty, overcast sky",
-  "takeaway": "Perubahan ini netral bagi fundamental BESS, karena isinya cuma menyesuaikan kode klasifikasi usaha perusahaan dengan standar baru pemerintah, bukan mengubah lini bisnis, menambah kegiatan usaha, atau melibatkan transaksi apa pun. Dokumen ini juga tidak menyentuh pos kinerja keuangan seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, maupun laba per saham, karena sifatnya murni kepatuhan administratif menyusul terbitnya Klasifikasi Baku Lapangan Usaha Indonesia 2025, bukan aksi korporasi yang mengubah struktur permodalan. Yang perlu dipantau adalah apakah RUPSLB pada 17 Desember 2026 benar terlaksana dan menyetujui perubahan Pasal 3 Anggaran Dasar tersebut, dengan dua tenggat administratif di depannya, yaitu batas penyerahan surat kuasa tertulis pada 14 Desember 2026 dan batas deklarasi kehadiran elektronik pada 16 Desember 2026.",
+  "takeaway": "Hasil RUPSLB ini netral bagi fundamental BESS, karena isinya murni menyesuaikan kode klasifikasi usaha dengan KBLI 2025 dan risalah rapat sendiri menegaskan ini bukan perubahan kegiatan usaha menurut POJK 17/2020, sehingga tidak mengubah lini bisnis maupun melibatkan transaksi apa pun. Dokumen ini tidak menyentuh pos kinerja keuangan seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham, sebab Anggaran Dasar yang diubah hanya mengatur maksud dan tujuan usaha perusahaan di atas kertas, bukan struktur permodalan atau kegiatan operasional yang sebenarnya. Prosesnya sendiri berjalan mulus, dengan kuorum kehadiran 78,48 persen dan persetujuan bulat tanpa satu pun suara menolak atau abstain. Yang perlu dipantau selanjutnya adalah tahap administratif lanjutan, yaitu penuangan keputusan ini ke akta notaris dan pengajuan persetujuan resmi perubahan Anggaran Dasar ke instansi berwenang, meski dokumen ini belum mencantumkan tenggat waktu pastinya.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-23",
-    "acara": "Batas Daftar Pemegang Saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-14",
-    "acara": "Batas penyerahan surat kuasa tertulis ke BAE"
-   },
-   {
-    "tanggal": "2026-12-16",
-    "acara": "Batas deklarasi kehadiran elektronik dan pemberian suara"
-   },
-   {
     "tanggal": "2026-12-17",
-    "acara": "Pelaksanaan RUPSLB BESS"
+    "acara": "RUPSLB BESS menyetujui perubahan Pasal 3 Anggaran Dasar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T13:18:14",
+    "ringkas": "RUPSLB BESS 17 Desember 2026 resmi menyetujui perubahan Pasal 3 Anggaran Dasar, disetujui 100 persen dengan kuorum 78,48 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BESS_E013_d7977866-1ee7-4f21-8016-a85c539c454f-20261221131816.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-21T13:18:14"
  },
  {
   "slug": "tcid-liandhajani-jadi-komisaris-independen-baru-19-november-2026",

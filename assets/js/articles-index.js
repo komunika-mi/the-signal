@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
+  "category": "Aksi Korporasi",
+  "title": "CRAB [Gugat] Bank Mandiri Soal Dugaan 54 Cek Tanda Tangan Palsu",
+  "deck": "CRAB mendaftarkan gugatan ke PN Jakarta Selatan terkait penagihan kredit Rp124,4 miliar yang disebut berasal dari 54 cek bertandatangan palsu.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CRAB",
+   "Toba Surimi Industries",
+   "Bank Mandiri",
+   "gugatan hukum"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CRAB_E019_6fb1447c-04b9-4131-bc5c-3b296b1410c4-20261221204128.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-futr-23-desember-kbli-rencana-jadi-holding-energi",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FUTR 23 Desember: [KBLI] Rencana Jadi Holding Energi",
+  "deck": "FUTR mengajukan penambahan dua klasifikasi usaha baru, Aktivitas Perusahaan Induk dan Administrasi Kantor, untuk disetujui dalam RUPSLB 23 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FUTR",
+   "RUPSLB",
+   "KBLI",
+   "energi terbarukan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_FUTR_E019_a9eb094f-f954-4de5-916e-509547d265bb-20261221193831.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bcap-siapkan-dana-rp24-4-miliar-lunasi-obligasi-19-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "BCAP Siapkan [Dana] Rp24,4 Miliar Lunasi Obligasi 19 Jan 2027",
+  "deck": "MNC Kapital Indonesia (BCAP) menyatakan telah menyiapkan dana Rp24,375 miliar untuk melunasi Obligasi Berkelanjutan IV Tahap I 2023 Seri B yang jatuh tempo 19 Januari 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BCAP",
+   "obligasi",
+   "MNC Kapital Indonesia",
+   "pelunasan obligasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BCAP_E019_21cb754d-8b90-4ccc-ae00-66c2f4c9b619-20261221184755.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "jatuh-tempo-obligasi-iiff-22-desember-pelunasan-rp245-06-miliar",
   "category": "Aksi Korporasi",
   "title": "Jatuh Tempo Obligasi IIFF 22 Desember: [Pelunasan] Rp245,06 Miliar",
@@ -5319,15 +5367,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEWA 17 Desember: [Materi] Bukit Asam Rp4,2 Triliun",
-  "deck": "Materi lengkap Public Expose DEWA 17 Desember 2026 mengungkap kontrak baru PT Bukit Asam senilai Rp4,2 triliun mulai 2027, selain laba bersih 9M26 yang naik 114,5 persen jadi Rp513,1 miliar.",
+  "title": "Public Expose DEWA: [Capex] 2027 Rp2,6 Triliun, OB 190-200 Juta BCM",
+  "deck": "Laporan hasil Public Expose 17 Desember mengungkap target 2027 Darma Henwa: volume OB 190-200 juta meter kubik, produksi batu bara di atas 20 juta ton, dan belanja modal Rp2,6 triliun.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DEWA",
-   "Darma Henwa",
    "Public Expose",
-   "Bukit Asam"
+   "Bukit Asam",
+   "Darma Henwa"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf",
   "sourceLabel": "IDX"
@@ -6472,56 +6520,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-47ac5c54-9760-488b-a0d5-1c20b214d14e-1/FinancialStatement-2025-Tahunan-BTEL.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "winr-didenda-ojk-rp650-juta-transaksi-afiliasi-tak-dilaporkan",
-  "category": "Aksi Korporasi",
-  "title": "WINR Didenda OJK Rp650 Juta: [Transaksi Afiliasi] Tak Dilaporkan",
-  "deck": "OJK menjatuhkan denda Rp650 juta dan peringatan tertulis ke WINR atas transaksi afiliasi pinjaman yang tak dilalui prosedur serta RUPS Tahunan 2021 yang telat digelar.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WINR",
-   "Sanksi OJK",
-   "Transaksi Afiliasi",
-   "RUPST"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261212_WINR_E023A_f0cc474c-d5eb-462f-9241-6f366f72c80d-20261212194117.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri",
-  "category": "Perbankan",
-  "title": "BRI Rayakan 131 Tahun, Perluas Layanan ke [Pelosok] Negeri",
-  "deck": "Menjelang usia ke-131 tahun, BRI menegaskan strategi memperluas layanan lewat BRImo, agen BRILink, dan Teras Kapal hingga wilayah perbatasan negara.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/bri-rayakan-131-tahun-perluas-layanan-ke-pelosok-negeri.jpg",
-  "imageV": "mxkdjxtc",
-  "tags": [
-   "BRI",
-   "BRImo",
-   "BRILink",
-   "Perbankan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483347-selama-131-tahun-hadir-bri-kian-dekat-dengan-rakyat"
- },
- {
-  "slug": "penjualan-mobil-ri-naik-lagi-di-november-2026",
-  "category": "Industri",
-  "title": "Penjualan Mobil RI [Naik] Lagi di November 2026",
-  "deck": "Penjualan mobil baru di Indonesia naik secara bulanan dan tahunan pada November 2026, dengan Toyota, Daihatsu, dan Suzuki tetap mendominasi pasar menurut data GAIKINDO.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penjualan-mobil-ri-naik-lagi-di-november-2026.jpg",
-  "imageV": "mxk87hzi",
-  "tags": [
-   "penjualan mobil",
-   "GAIKINDO",
-   "Toyota",
-   "industri otomotif"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/10-merek-mobil-paling-laris-di-ri-november-2026/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
  }
 ];

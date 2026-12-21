@@ -3,6 +3,104 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
+  "category": "Aksi Korporasi",
+  "title": "CRAB [Gugat] Bank Mandiri Soal Dugaan 54 Cek Tanda Tangan Palsu",
+  "deck": "CRAB mendaftarkan gugatan ke PN Jakarta Selatan terkait penagihan kredit Rp124,4 miliar yang disebut berasal dari 54 cek bertandatangan palsu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T20:41:26",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CRAB_E019_6fb1447c-04b9-4131-bc5c-3b296b1410c4-20261221204128.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CRAB",
+  "tags": [
+   "CRAB",
+   "Toba Surimi Industries",
+   "Bank Mandiri",
+   "gugatan hukum"
+  ],
+  "body": [
+   "PT Toba Surimi Industries Tbk (CRAB) melalui kuasa hukumnya, ADAMS & CO., Counsellors-at-Law, mendaftarkan gugatan perbuatan melawan hukum terhadap PT Bank Mandiri (Persero) Tbk beserta pihak terkait lainnya ke Pengadilan Negeri Jakarta Selatan pada 19 Desember 2026. Gugatan ini teregister pada 21 Desember 2026 dengan nomor perkara 1626/Pdt.G/2026/PN.Jkt.Sel, dan mempersoalkan tindakan penagihan serta langkah penyelesaian kredit yang dilakukan Bank Mandiri atas fasilitas Kredit Modal Kerja Revolving milik perseroan senilai Rp124,4 miliar.",
+   "Inti sengketanya adalah dasar pencatatan kewajiban kredit tersebut, yang menurut CRAB berasal dari pencairan dana melalui 54 lembar cek bertandatangan palsu pada rekening 1060100245672. Perseroan sebelumnya sudah mengirim surat keberatan dan somasi pada 27 November 2026 bernomor 513/DT/RC-WP-FM-NP/AD/L/XI/2026 agar Bank Mandiri mempertimbangkan sengketa hukum yang masih berjalan sebelum menagih atau mengambil langkah atas agunan. Namun Bank Mandiri, lewat Surat Peringatan III tertanggal 7 Desember 2026 bernomor SAM.SA3/CMA1.1616/2026, tetap meminta pembayaran kewajiban kredit dan memberi tahu langkah penyelesaian kredit yang akan ditempuh.",
+   "Dalam petitum gugatannya, CRAB meminta pengadilan melarang Bank Mandiri menerbitkan peringatan penagihan baru atau menetapkan wanprestasi, serta melarang segala upaya penyelesaian kredit maupun tindakan hukum terhadap agunan, termasuk eksekusi jaminan, sampai ada putusan berkekuatan hukum tetap soal status pencatatan kredit tersebut. Gugatan ini menyusul perkara serupa yang sudah lebih dulu didaftarkan CRAB terhadap Bank Mandiri di Pengadilan Negeri Medan dengan nomor perkara 879/Pdt.G/2026/PN Mdn. Perseroan menyatakan kegiatan operasionalnya tetap berjalan normal, namun mengakui sengketa ini berpotensi memengaruhi hubungan perbankan dan akses pembiayaan ke depan."
+  ],
+  "fotoAdegan": "Workers processing frozen seafood on a factory conveyor line inside a cold storage warehouse, industrial lighting",
+  "takeaway": "Laporan ini condong negatif bagi CRAB, karena mengungkap sengketa kredit besar senilai Rp124,4 miliar dengan Bank Mandiri yang belum selesai, lengkap dengan dugaan pemalsuan tanda tangan pada 54 cek yang menjadi dasar pencairan dana, sementara bank sudah mengeluarkan Surat Peringatan III sebelum perseroan balik menggugat. Yang tersentuh adalah sisi kewajiban dan arus kas perusahaan: selama status pencatatan kredit ini belum diputus pengadilan, perusahaan menghadapi ketidakpastian soal berapa sebenarnya utang yang wajib diakui, sekaligus risiko agunannya dieksekusi bank yang bisa mengganggu arus kas dan akses pembiayaan jika benar terjadi. Yang perlu dipantau adalah jalannya sidang dan putusan di PN Jakarta Selatan atas perkara nomor 1626/Pdt.G/2026/PN.Jkt.Sel ini, serta kelanjutan gugatan serupa yang sudah lebih dulu berjalan di PN Medan dengan nomor 879/Pdt.G/2026/PN Mdn, karena hasil kedua proses hukum itulah yang akan menentukan sah tidaknya kewajiban kredit Rp124,4 miliar tersebut.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendaftaran Gugatan Perbuatan Melawan Hukum di Pengadilan Negeri Jakarta Selatan"
+ },
+ {
+  "slug": "rupslb-futr-23-desember-kbli-rencana-jadi-holding-energi",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB FUTR 23 Desember: [KBLI] Rencana Jadi Holding Energi",
+  "deck": "FUTR mengajukan penambahan dua klasifikasi usaha baru, Aktivitas Perusahaan Induk dan Administrasi Kantor, untuk disetujui dalam RUPSLB 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T19:38:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_FUTR_E019_a9eb094f-f954-4de5-916e-509547d265bb-20261221193831.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FUTR",
+  "tags": [
+   "FUTR",
+   "RUPSLB",
+   "KBLI",
+   "energi terbarukan"
+  ],
+  "body": [
+   "PT Futura Energi Global Tbk (FUTR) mengajukan rencana penambahan dua klasifikasi usaha baru kepada pemegang saham, yaitu Aktivitas Perusahaan Induk (KBLI 64210) dan Aktivitas Administrasi Kantor dan Penunjang Kantor (KBLI 82100). Rencana ini akan dimintakan persetujuan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 23 Desember 2026, berdasarkan keterbukaan informasi yang diterbitkan pada 21 Desember 2026. Jika disetujui, penambahan ini akan dituangkan dalam perubahan Pasal 3 Anggaran Dasar perseroan.",
+   "FUTR sebelumnya bernama PT Lini Imaji Kreasi Ekosistem Tbk dan bergerak di bidang media serta periklanan. Setelah diakuisisi PT Aurora Dhana Nusantara (Ardhantara), yang kini menguasai 45 persen saham perseroan, FUTR bertransformasi menjadi induk usaha di sektor energi baru terbarukan dan infrastruktur hijau, sambil tetap mempertahankan bisnis media dan periklanan lama. KBLI 64210 dibutuhkan untuk mencerminkan fungsi perseroan sebagai pengendali entitas anak, yaitu PT Hexa Putra Mekanikal dan PT Futura Energi Prima yang masing-masing dikuasai 99,99 persen, serta calon entitas anak baru di sektor energi.",
+   "Studi kelayakan atas rencana ini disusun oleh KJPP Yufrizal, Deny Kamal dan Rekan, dengan laporan revisi terbit 9 Desember 2026 menyusul permintaan klarifikasi dari OJK pada 2 Desember 2026. Data keuangan yang disertakan menunjukkan pendapatan konsolidasi FUTR turun dari Rp140,73 miliar pada 2023 menjadi Rp94,00 miliar pada 2024 dan Rp32,74 miliar pada 2025. Pada semester I 2026, pendapatan hanya Rp6,72 miliar dengan rugi berjalan Rp6,91 miliar, sementara ekuitas turun dari Rp176,59 miliar menjadi Rp169,68 miliar dalam enam bulan.",
+   "Dokumen ini juga menyebut dua transaksi terpisah yang menyertai transformasi FUTR. Perseroan telah menandatangani perjanjian bersyarat untuk membeli 51 persen saham PT Dumai Tirta Persada senilai Rp141 miliar dari PT Adhi Karya (Persero) Tbk, didanai dari pinjaman afiliasi Ardhantara. Selain itu, rencana akuisisi PT Sejahtera Alam Energy untuk proyek geothermal membutuhkan dana sekitar Rp1,196 triliun atau setara US$67 juta, yang rencananya berasal dari pinjaman pemegang saham dengan pemberi pinjaman yang belum ditetapkan. RUPSLB yang sama juga akan memutuskan pengunduran diri Direktur Operasional Dana Wijaya."
+  ],
+  "fotoAdegan": "Geothermal drilling site on a forested hillside in Indonesia, steam venting from a wellhead, engineers in hard hats at a distance",
+  "takeaway": "Laporan ini condong negatif bagi fundamental FUTR, karena rencana menjadi holding energi ini datang saat pendapatan perseroan terus menyusut tiga tahun berturut-turut dan rugi masih berlanjut, sementara kebutuhan dana untuk rencana akuisisi proyek geothermal SAE mencapai Rp1,196 triliun, jauh melampaui ekuitas perseroan yang hanya Rp169,68 miliar dan sumber pendanaannya pun belum ditentukan. Pos yang tersentuh adalah ekuitas, yaitu modal bersih milik pemegang saham setelah dikurangi utang, yang turun dari Rp176,59 miliar menjadi Rp169,68 miliar dalam enam bulan karena rugi usaha terus berlanjut, sehingga ruang perseroan mendanai ekspansi dari kantong sendiri makin sempit dan ketergantungan pada pinjaman, termasuk dari pemegang saham pengendali sendiri, makin besar. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 23 Desember 2026, yang akan memutuskan persetujuan penambahan kegiatan usaha ini sekaligus pengunduran diri Direktur Operasional Dana Wijaya, serta kejelasan sumber dana untuk akuisisi SAE dan penyelesaian pembelian 51 persen saham Dumai Tirta Persada senilai Rp141 miliar.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi Tambahan dan/atau perubahan atas Keterbukaan Informasi Penambahan Klasifikasi Baku Lapangan Usaha Indonesia (“KBLI”)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "RUPSLB memutuskan penambahan kegiatan usaha dan pengunduran diri direktur"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Masa berlaku studi kelayakan penambahan KBLI berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "bcap-siapkan-dana-rp24-4-miliar-lunasi-obligasi-19-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "BCAP Siapkan [Dana] Rp24,4 Miliar Lunasi Obligasi 19 Jan 2027",
+  "deck": "MNC Kapital Indonesia (BCAP) menyatakan telah menyiapkan dana Rp24,375 miliar untuk melunasi Obligasi Berkelanjutan IV Tahap I 2023 Seri B yang jatuh tempo 19 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T18:47:53",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BCAP_E019_21cb754d-8b90-4ccc-ae00-66c2f4c9b619-20261221184755.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BCAP",
+  "tags": [
+   "BCAP",
+   "obligasi",
+   "MNC Kapital Indonesia",
+   "pelunasan obligasi"
+  ],
+  "body": [
+   "MNC Kapital Indonesia Tbk (BCAP) melaporkan kepada Bursa Efek Indonesia bahwa perseroan telah menyiapkan dana sebesar Rp24,375 miliar untuk melunasi Obligasi Berkelanjutan IV MNC Kapital Indonesia Tahap I Tahun 2023 Seri B. Obligasi ini jatuh tempo pada 19 Januari 2027. Surat kesiapan dana tertanggal 14 Desember 2026 itu ditandatangani oleh Direktur Utama Mashudi Hamka dan Direktur Muhammad Suhada.",
+   "Pelaporan kesiapan dana ini merupakan kewajiban emiten penerbit obligasi berdasarkan Peraturan Bursa Efek Indonesia Nomor I-E tentang Kewajiban Penyampaian Informasi, yang mengharuskan perusahaan mengonfirmasi ketersediaan dana pelunasan menjelang jatuh tempo surat utang. Dalam laporannya ke BEI, manajemen BCAP menyatakan tidak ada dampak khusus dari kesiapan dana ini terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Modern high-rise office towers in Jakarta's financial district at dusk, glowing windows, wide street below",
+  "takeaway": "Laporan ini netral bagi BCAP karena hanya menegaskan bahwa perusahaan sanggup membayar utang yang memang sudah dijadwalkan sejak awal, bukan kabar baru soal perubahan kondisi keuangannya. Yang tersentuh di sini adalah arus kas, yaitu uang tunai yang keluar masuk perusahaan, karena menyisihkan Rp24,375 miliar berarti dana sebesar itu terkunci untuk bayar utang dan tidak bisa dipakai untuk keperluan lain sampai dibayarkan. Pelaku pasar biasanya memang menanti kabar seperti ini menjelang jatuh tempo obligasi, sebagai tanda bahwa penerbit kemungkinan tidak akan gagal bayar. Yang perlu dipantau berikutnya adalah tanggal 19 Januari 2027, saat obligasi ini resmi jatuh tempo dan pembayaran harus benar-benar terealisasi.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Kesiapan Dana Pelunasan Obligasi Berkelanjutan IV MNC Kapital Indonesia Tahap I Tahun 2023 Seri B",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-19",
+    "acara": "Jatuh tempo Obligasi Berkelanjutan IV Tahap I 2023 Seri B"
+   }
+  ]
+ },
+ {
   "slug": "jatuh-tempo-obligasi-iiff-22-desember-pelunasan-rp245-06-miliar",
   "category": "Aksi Korporasi",
   "title": "Jatuh Tempo Obligasi IIFF 22 Desember: [Pelunasan] Rp245,06 Miliar",
@@ -10312,8 +10410,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
   "category": "Aksi Korporasi",
-  "title": "Public Expose DEWA 17 Desember: [Materi] Bukit Asam Rp4,2 Triliun",
-  "deck": "Materi lengkap Public Expose DEWA 17 Desember 2026 mengungkap kontrak baru PT Bukit Asam senilai Rp4,2 triliun mulai 2027, selain laba bersih 9M26 yang naik 114,5 persen jadi Rp513,1 miliar.",
+  "title": "Public Expose DEWA: [Capex] 2027 Rp2,6 Triliun, OB 190-200 Juta BCM",
+  "deck": "Laporan hasil Public Expose 17 Desember mengungkap target 2027 Darma Henwa: volume OB 190-200 juta meter kubik, produksi batu bara di atas 20 juta ton, dan belanja modal Rp2,6 triliun.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T22:15:13",
@@ -10322,18 +10420,19 @@ var ARTICLES = [
   "emiten": "DEWA",
   "tags": [
    "DEWA",
-   "Darma Henwa",
    "Public Expose",
-   "Bukit Asam"
+   "Bukit Asam",
+   "Darma Henwa"
   ],
   "body": [
-   "Darma Henwa Tbk (DEWA) mengoreksi penyampaian materi Public Expose Tahunan 2026 pada Selasa, 15 Desember 2026, dengan melampirkan presentasi lengkap menjelang acara pada Kamis, 17 Desember 2026 pukul 10.00-11.00 WIB secara daring lewat Zoom. Materi yang lebih lengkap ini membuka rincian kontrak baru dengan PT Bukit Asam Tbk senilai total Rp4,2 triliun, proyek pertama Darma Henwa di luar Kalimantan: jasa pemindahan material di Tanjung Enim, Sumatera Selatan senilai Rp3,7 triliun dengan estimasi volume sekitar 76 juta meter kubik selama 54 bulan, dan jasa penanganan batu bara senilai Rp540 miliar dengan estimasi volume sekitar 60 juta ton selama 60 bulan memakai kendaraan listrik. Kedua kontrak itu baru mulai beroperasi pada 2027 sehingga belum menyumbang pendapatan tahun ini. Materi itu juga menyebut proses konversi utang perseroan menjadi modal sudah rampung, salah satu faktor yang menurut lembaga pemeringkat PEFINDO memperkuat akses pendanaan Darma Henwa.",
-   "Dari sisi keuangan, angka sembilan bulan pertama 2026 yang sudah diumumkan sebelumnya tidak berubah. Pendapatan tercatat Rp5,10 triliun, naik 9,7 persen dibanding periode sama tahun lalu, sementara laba bersih melonjak 114,5 persen menjadi Rp513,1 miliar, disumbang keuntungan dari perubahan nilai wajar investasi di PEB sebesar Rp229 miliar meski sebagian tergerus kenaikan beban bunga Rp141 miliar. Materi terbaru menambahkan rincian volume operasi: total material yang dipindahkan naik 11,2 persen menjadi 123,2 juta meter kubik, pengupasan lapisan tanah penutup naik 11,9 persen menjadi 113,2 juta meter kubik, dan produksi batu bara naik 4,4 persen menjadi 13 juta ton. Laba sebelum bunga, pajak, dan penyusutan atau EBITDA, ukuran laba operasional sebelum dikurangi biaya bunga dan penyusutan aset, tercatat Rp1,56 triliun, naik 30,7 persen, dengan margin EBITDA menguat ke 30,7 persen dari 25,7 persen pada periode yang sama tahun lalu.",
-   "Perseroan juga mencatat sejumlah perkembangan korporasi sepanjang 2026: memperpanjang kontrak dengan Arutmin Indonesia di proyek Asam-Asam dan Kintap senilai Rp10,5 triliun berlaku seumur tambang, mengoperasikan proyek baru di Sebuku, Pulau Laut senilai US$1,3 miliar untuk lima tahun yang bisa diperpanjang, membentuk empat anak usaha di bidang kelistrikan, infrastruktur, perhotelan, dan logistik, serta membagikan dividen pertama dalam sejarahnya sebesar Rp1,5 per saham atau total Rp58,6 miliar. RUPST yang digelar 29 Juni 2026 menyusun ulang jajaran direksi dan komisaris, termasuk masuknya mantan jurnalis senior Sukarni Ilyas sebagai komisaris independen. Sepanjang tahun ini DEWA juga masuk lima indeks utama bursa secara bertahap: IDX80 pada 4 Mei, LQ45 pada 4 Mei dan bertahan hingga evaluasi Agustus, IDX30 dan Kompas100 pada 3 Agustus, serta IDX Commodity 20 pada 30 Oktober 2026.",
-   "Public Expose tahunan ini akan berlangsung pada Kamis, 17 Desember 2026 pukul 10.00 sampai 11.00 WIB secara daring melalui aplikasi Zoom, dengan agenda utama paparan kinerja perseroan sepanjang 2026."
+   "Darma Henwa Tbk (DEWA) melaporkan hasil penyelenggaraan Public Expose Tahunan 2026 yang digelar Kamis, 17 Desember 2026, dihadiri 86 peserta dari kalangan investor, analis pasar modal, dan media. Dalam sesi tanya jawab, manajemen membuka target operasional 2027: volume pengupasan lapisan tanah penutup atau overburden removal ditarget 190-200 juta meter kubik, sementara produksi batu bara ditarget naik di atas 20 juta ton. Untuk mendukung target itu, belanja modal 2027 direncanakan sekitar Rp2,6 triliun, naik dari anggaran 2026 sebesar Rp2,4 triliun, dengan realisasi belanja modal hingga September 2026 sudah mencapai sekitar Rp2,1 triliun.",
+   "Manajemen juga merevisi proyeksi kinerja 2026: volume overburden removal diperkirakan mencapai sekitar 160 juta meter kubik, lebih tinggi dari panduan awal sekitar 150 juta meter kubik, sementara produksi batu bara diperkirakan naik dari 17 juta ton tahun lalu menjadi sekitar 18 juta ton tahun ini. Dua kontrak baru dengan PT Bukit Asam Tbk senilai total Rp4,2 triliun untuk lima tahun, yang mulai beroperasi 2027, diperkirakan menambah pendapatan sekitar Rp800-850 miliar per tahun. Proyek pemindahan material di area sungai ditargetkan mulai berproduksi awal Maret, sementara alat berat listrik dari VKTR untuk proyek penanganan batu bara di Bukit Asam ditargetkan mulai beroperasi sekitar awal Juli.",
+   "Dari sisi arus kas, manajemen menyebut arus kas dari kegiatan operasional sembilan bulan pertama 2026 mencapai hampir Rp2 triliun, naik sekitar 40-50 persen dibanding periode sama tahun lalu, yang menurut manajemen menunjukkan kenaikan laba bersih benar-benar tercermin dalam uang tunai yang masuk, bukan sekadar di atas kertas. Soal pembiayaan, manajemen menyebut bunga pinjaman saat ini berada di kisaran 9 persen dengan potensi naik mendekati 10 persen, sementara proyek-proyek baru seperti Sebuku diharapkan memberi tingkat pengembalian modal sekitar 10-15 persen atau lebih.",
+   "Angka keuangan sembilan bulan pertama 2026 yang sudah diumumkan sebelumnya tidak berubah: pendapatan Rp5,10 triliun, naik 9,7 persen, dan laba bersih Rp513,1 miliar, melonjak 114,5 persen, dengan margin EBITDA 30,7 persen. Materi yang dikoreksi pekan lalu juga sudah mengungkap rincian dua kontrak Bukit Asam itu: jasa pemindahan material senilai Rp3,7 triliun dengan estimasi volume 76 juta meter kubik selama 54 bulan, dan jasa penanganan batu bara senilai Rp540 miliar dengan estimasi volume 60 juta ton selama 60 bulan memakai kendaraan listrik, serta proses konversi utang perseroan menjadi modal yang disebut sudah rampung.",
+   "Manajemen juga menanggapi aturan baru pemerintah, Keputusan Menteri ESDM No. 365 Tahun 2026 tentang pembatasan kontraktor afiliasi di sektor pertambangan, dengan menyebut dampaknya tidak signifikan karena Darma Henwa selama ini mengikuti proses tender sesuai ketentuan dan tengah memperluas pelanggan di luar grup lewat proyek Sebuku dan Bukit Asam. Perseroan turut menyebut sejumlah anak usaha baru yang diharapkan mulai berkontribusi pada 2027, antara lain DH Konstruksindo dan DH Logistik."
   ],
   "fotoAdegan": "Large mining excavators loading dump trucks with overburden at an open-pit coal site, dusty morning light",
-  "takeaway": "Materi yang dikoreksi ini tetap positif bagi Darma Henwa, bahkan menambah alasan baru: kontrak Rp4,2 triliun dengan Bukit Asam membuka sumber pendapatan dari luar Kalimantan untuk pertama kalinya, dan konversi utang menjadi modal yang disebut rampung bisa meredam kekhawatiran soal ekuitas yang sempat menyusut. Dua pos yang masih layak dipantau adalah ekuitas, yaitu modal bersih milik pemegang saham yang turun dari Rp8,59 triliun menjadi Rp8,27 triliun akibat dividen pertama dan tambahan utang, serta beban bunga yang naik Rp141 miliar karena belanja modal besar dibiayai pinjaman bank. Pasar memperhatikan kedua angka ini karena utang yang terus bertambah bisa menggerus laba jika pendapatan baru belum cukup menutupinya, meski kontrak-kontrak baru dan EBITDA yang tumbuh 30,7 persen menunjukkan kemampuan bayar yang membaik. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Kamis, 17 Desember 2026 pukul 10.00 WIB, saat manajemen biasanya menjelaskan proyeksi kinerja penuh 2026 serta jadwal pasti dimulainya proyek Bukit Asam pada 2027.",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi Darma Henwa, karena manajemen menaikkan proyeksi volume operasi 2026 dan membeberkan arus kas yang jauh lebih kuat dibanding kenaikan laba di atas kertas. Yang pantas diperhatikan adalah arus kas dari kegiatan operasional, yaitu uang tunai yang benar-benar diterima perseroan dari bisnis sehari-hari, yang menurut manajemen tumbuh 40-50 persen dibanding tahun lalu menjadi hampir Rp2 triliun dalam sembilan bulan pertama 2026, tanda bahwa kenaikan laba bersih tercermin dalam kas, bukan sekadar pembukuan. Pos lain yang perlu dicermati adalah belanja modal yang direncanakan naik ke Rp2,6 triliun pada 2027 dari Rp2,4 triliun tahun ini, sebagian dibiayai pinjaman berbunga sekitar 9 persen yang berpotensi naik mendekati 10 persen, sehingga beban bunga perseroan berpeluang terus membesar seiring ekspansi. Yang perlu dipantau berikutnya adalah apakah proyek Bukit Asam benar mulai berproduksi sesuai jadwal yang disebut manajemen, yakni proyek pemindahan material sungai mulai awal Maret dan alat listrik VKTR mulai beroperasi sekitar awal Juli, serta laporan keuangan tahunan 2026 teraudit yang menurut manajemen masih dalam proses.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10349,9 +10448,15 @@ var ARTICLES = [
     "ringkas": "Materi Public Expose yang dikoreksi mengungkap kontrak baru Bukit Asam Rp4,2 triliun dan konversi utang-ke-modal yang telah rampung.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DEWA_E003_dcf4d3b9-5343-428a-a89e-d7f2399ead1c-20261215174701.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-21T18:49:15",
+    "ringkas": "Hasil Public Expose 17 Desember: DEWA pasang target 2027 OB 190-200 juta BCM, produksi batu bara di atas 20 juta ton, dan capex Rp2,6 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DEWA_E003_d3089777-f6b5-4090-a42a-285f03e070df-20261221184916.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-15T17:47:00"
+  "diperbarui": "2026-12-21T18:49:15"
  },
  {
   "slug": "icp-november-turun-ke-us-95-11-per-barel",
@@ -13211,8 +13316,8 @@ var ARTICLES = [
  {
   "slug": "tebe-public-expose-laba-turun-24-pkkprl-pelabuhan-baru-terbit",
   "category": "Aksi Korporasi",
-  "title": "TEBE Public Expose: Laba Turun 24%, [PKKPRL] Pelabuhan Baru Terbit",
-  "deck": "Materi Public Expose Tahunan TEBE: laba bersih kuartal III 2026 turun 24% jadi Rp61,98 miliar, izin pelabuhan baru di Muara Jawa terbit 9 Desember 2026.",
+  "title": "Public Expose TEBE 16 Desember: [Target] Laba 2027 Rp183,3 Miliar",
+  "deck": "Public Expose Tahunan TEBE 16 Desember: manajemen targetkan laba 2027 Rp183,3 miliar, naik 50%, dengan STS Muara Jawa ditarget beroperasi kuartal II 2027 dan tanpa rencana penghimpunan dana baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T23:01:10",
@@ -13222,18 +13327,18 @@ var ARTICLES = [
   "tags": [
    "TEBE",
    "Public Expose",
-   "Kinerja Keuangan",
-   "Pelabuhan Muara Jawa"
+   "STS Muara Jawa",
+   "Target Laba 2027"
   ],
   "body": [
-   "PT Dana Brata Luhur Tbk (TEBE) menyampaikan materi Public Expose Tahunan 2026 yang akan dipresentasikan pada 16 Desember 2026. Materi itu memuat kinerja operasional Januari-September 2026: volume barging batu bara tercatat 3,79 juta metrik ton (MT), turun 22% dari 4,87 juta MT pada periode yang sama 2025, dengan penurunan terdalam di kuartal II sebesar 39%. Namun September 2026 menjadi bulan tertinggi tahun ini dengan 810 ribu MT, naik 15% dari September 2025. Volume hauling sembilan bulan tercatat 3,86 juta MT, setara 102% dari volume barging, dengan kuartal III menyumbang 46% dari total volume tersebut.",
-   "Dari sisi pelanggan, 483 barge dimuat dari 11 shipper dengan rata-rata 7.850 MT per barge. Tiga shipper terbesar adalah PT Amanah Batu Alam Persada dengan 979 ribu MT, CV Cinta Puri Pratama 965 ribu MT, dan PT Indomarta Multi Mining 666 ribu MT. Shipper lainnya tercatat PT Damai Mitra Cendana 392 ribu MT, PT Merge Mining Industri 241 ribu MT, CV Sinar Makmur Gemilang 174 ribu MT, dan gabungan lima shipper kecil lainnya 373 ribu MT.",
-   "Secara keuangan, pendapatan usaha kuartal III 2026 tercatat Rp319,89 miliar, turun tipis 1,08% dari Rp323,38 miliar pada kuartal III 2025. Beban pokok pendapatan justru naik 25,67% menjadi Rp245,16 miliar, sehingga laba kotor turun 41,75% menjadi Rp74,73 miliar dan laba bersih turun 24,31% menjadi Rp61,98 miliar dari Rp81,88 miliar. Manajemen menyebut penyebabnya adalah pembiayaan imbalan kerja, kenaikan biaya angkutan batu bara tambang, pembelian batu bara, biaya konsesi pelabuhan, dan kenaikan harga bahan bakar. Per 30 September 2026, total aset perseroan Rp1,14 triliun, turun 11,5% dari Rp1,29 triliun pada akhir 2025, dengan kas turun Rp196,25 miliar menjadi Rp455,3 miliar akibat pembayaran dividen di awal tahun, sementara piutang usaha naik 153,5% menjadi Rp63,55 miliar. Ekuitas turun 11,4% menjadi Rp1,09 triliun, dan perseroan tercatat hampir tanpa utang berbunga dengan rasio lancar 12,1 kali.",
-   "Materi itu juga memaparkan rencana bisnis proyek ship-to-ship transfer (STS) Muara Jawa di Perairan Muara Jawa, Kalimantan Timur. Anak usaha perseroan, PT PTB, ditetapkan Menteri Perhubungan sebagai pemrakarsa konsesi pada 7 Oktober 2026. Izin pemanfaatan ruang laut (PKKPRL) untuk area 4.815,36 hektare dari Kementerian Kelautan dan Perikanan terbit 9 Desember 2026, setelah perseroan melunasi penerimaan negara bukan pajak (PNBP) senilai Rp89,95 miliar pada 3 Desember 2026. Proses selanjutnya adalah pemenuhan kewajiban berkas yang akan direviu oleh BPKP sebelum tahap pelelangan dan penandatanganan konsesi."
+   "Public Expose Tahunan 2026 PT Dana Brata Luhur Tbk (TEBE) terlaksana pada 16 Desember 2026 dan dihadiri 33 peserta di luar manajemen dan karyawan. Dalam sesi tanya jawab, manajemen memberikan proyeksi kinerja setahun penuh 2026: volume throughput sekitar 5,74 juta metrik ton (MT), pendapatan sekitar Rp483,5 miliar, dan laba bersih sekitar Rp126,7 miliar, lebih rendah dari 2025 sejalan dengan turunnya volume muatan tahun ini. Untuk 2027, manajemen menargetkan pendapatan Rp1,3 triliun dan laba bersih Rp183,3 miliar, naik 50% dari proyeksi laba 2026, dengan kebutuhan belanja modal (capex) sekitar Rp200 miliar yang direncanakan dibiayai dari kas internal perseroan, tanpa rencana penghimpunan dana baru dalam waktu dekat.",
+   "Terkait proyek pelabuhan ship-to-ship transfer (STS) di Muara Jawa, Kalimantan Timur, manajemen menjelaskan bahwa setelah izin pemanfaatan ruang laut (PKKPRL) terbit dari Kementerian Kelautan dan Perikanan pada 9 Desember 2026, perseroan kini pada tahap pemenuhan kelengkapan berkas untuk direviu oleh Badan Pengawasan Keuangan dan Pembangunan (BPKP), sebelum mengikuti proses pelelangan oleh Kementerian Perhubungan dan penandatanganan perjanjian konsesi. Jika proses ini berjalan lancar, manajemen memperkirakan STS Muara Jawa bisa mulai beroperasi sekitar kuartal II 2027.",
+   "Manajemen juga mengungkapkan langkah diversifikasi usaha: anak usaha PT Talenta Bumi telah membukukan transaksi perdana trading batu bara sebesar 7.400 ton pada kuartal III 2026, dan perseroan menargetkan volume trading batu bara naik menjadi 400 ribu ton pada 2027 dengan potensi pendapatan Rp380 miliar. Perseroan juga tengah menjajaki izin untuk trading bahan bakar minyak, meski disebut masih tahap awal dan prioritas saat ini tetap pada perizinan STS Muara Jawa.",
+   "Fakta kinerja yang sudah dilaporkan sebelumnya tetap berlaku: laba bersih kuartal III 2026 tercatat turun 24,31% menjadi Rp61,98 miliar dari Rp81,88 miliar pada periode sama 2025, akibat naiknya beban angkutan batu bara dan harga bahan bakar. Meski begitu, manajemen menyebut posisi keuangan perseroan tetap kuat dan likuid, dengan hampir tanpa utang berbunga, sehingga pada sesi tanya jawab ini dijelaskan bahwa rasio laba bersih terhadap pendapatan (net profit margin) perseroan bisa lebih tinggi dari rasio laba usaha terhadap pendapatan (operating profit margin), karena penempatan kas pada instrumen berimbal hasil tinggi, bukan karena penjualan aset."
   ],
   "fotoAdegan": "Coal barges being towed along a wide river in Kalimantan, tugboat pushing load, overcast tropical sky",
-  "takeaway": "Laporan ini condong negatif bagi TEBE karena kinerja inti kuartal ketiga melemah: laba bersih turun 24,31 persen menjadi Rp61,98 miliar, sementara margin laba kotor tergerus dari 41,1 persen di akhir 2025 menjadi 23,4 persen akibat naiknya biaya angkutan batu bara dan harga bahan bakar yang tidak bisa diimbangi kenaikan pendapatan. Margin laba kotor ini penting karena menunjukkan berapa bagian dari setiap rupiah pendapatan yang tersisa setelah menutup biaya produksi langsung, jadi penyusutannya berarti perusahaan harus bekerja lebih keras untuk menghasilkan laba yang sama; ekuitas atau modal pemegang saham juga turun 11,4 persen, namun sebagian besar karena kas dibagikan sebagai dividen di awal tahun, bukan karena kerugian usaha. Perseroan tetap hampir tanpa utang berbunga dengan rasio lancar 12,1 kali, sehingga ruang keuangannya masih longgar untuk membiayai proyek pelabuhan baru di Muara Jawa yang izin pemanfaatan ruang lautnya baru terbit 9 Desember 2026. Yang perlu dipantau selanjutnya adalah paparan publik tahunan yang dijadwalkan 16 Desember 2026, saat manajemen kemungkinan menjelaskan lebih jauh dampak proyek STS Muara Jawa terhadap kinerja ke depan serta tahap reviu BPKP sebelum pelelangan dan penandatanganan konsesi pelabuhan tersebut.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil Public Expose ini condong positif bagi TEBE karena manajemen memberi kepastian arah bisnis ke depan: target laba 2027 naik 50% menjadi Rp183,3 miliar, ditopang diversifikasi ke trading batu bara dan proyek pelabuhan baru, serta ditegaskan tanpa rencana penghimpunan dana baru dalam waktu dekat. Yang perlu dicatat, belanja modal Rp200 miliar untuk mendukung rencana ini akan dibiayai dari kas internal, bukan dari utang baru atau penerbitan saham, sehingga tidak ada risiko pengenceran kepemilikan pemegang saham lama maupun beban bunga tambahan dalam waktu dekat; ini penting karena keduanya biasa menjadi perhatian utama investor ketika perusahaan mengumumkan rencana ekspansi. Namun proyeksi ini tetap perkiraan manajemen sendiri yang belum diaudit, dan laba kuartal III 2026 yang sudah dilaporkan sebelumnya masih tercatat turun 24,31% dari tahun lalu. Yang perlu dipantau berikutnya adalah tahap reviu kelengkapan berkas oleh BPKP, dilanjutkan proses pelelangan oleh Kementerian Perhubungan dan penandatanganan perjanjian konsesi, sebelum STS Muara Jawa bisa mulai beroperasi yang ditargetkan sekitar kuartal II 2027.",
+  "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -13241,7 +13346,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Public Expose Tahunan 2026 TEBE"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T19:17:08",
+    "ringkas": "Target laba 2027 TEBE naik 50% jadi Rp183,3 miliar, STS Muara Jawa ditargetkan beroperasi kuartal II 2027, capex Rp200 miliar dari dana internal.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TEBE_E003_fb67b48c-2547-4439-87d9-a57a371819c1-20261221191710.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T19:17:08"
  },
  {
   "slug": "gotom-melissa-siska-juminto-jual-1-09-juta-saham-hak-suara-ke-0",
@@ -13491,8 +13605,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-wsbp-ekuitas-negatif-rp2-37-triliun-per-september",
   "category": "Aksi Korporasi",
-  "title": "Public Expose WSBP: [Ekuitas Negatif] Rp2,37 Triliun per September",
-  "deck": "Materi public expose WSBP menunjukkan defisiensi modal melebar ke Rp2,37 triliun pada September 2026, sementara pendapatan turun 7,7 persen dari tahun sebelumnya.",
+  "title": "Public Expose WSBP: [Obligasi] Kupon Ke-8 Jatuh Tempo 24 Desember",
+  "deck": "Sesi tanya jawab Public Expose WSBP 17 Desember mengungkap tenggat kupon obligasi ke-8 jatuh 24 Desember 2026, setelah PK Bank Jakarta ditolak Mahkamah Agung pada 26 Oktober 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T20:26:23",
@@ -13501,20 +13615,37 @@ var ARTICLES = [
   "emiten": "WSBP",
   "tags": [
    "WSBP",
-   "Waskita Beton Precast",
+   "Obligasi",
    "Public Expose",
-   "Ekuitas Negatif"
+   "Waskita Beton Precast"
   ],
   "body": [
-   "PT Waskita Beton Precast Tbk (WSBP) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 11 Desember 2026, memenuhi kewajiban paparan publik tahunan sesuai Peraturan BEI No. I-E. Penyampaian ini merujuk pada rencana pelaksanaan public expose yang sebelumnya diumumkan perusahaan melalui surat tertanggal 3 Desember 2026, dengan materi dipaparkan oleh Kepala Divisi Corporate Secretary Fandy Dewanto.",
-   "Dari sisi operasional, nilai kontrak baru WSBP per November 2026 tercatat Rp1,30 triliun, dengan 72,92 persen berasal dari pelanggan eksternal yaitu BUMN, pemerintah, dan swasta. Pendapatan usaha hingga September 2026 (9M26) sebesar Rp1,08 triliun, turun 7,7 persen dibanding Rp1,17 triliun pada periode yang sama tahun lalu. Segmen precast menyumbang porsi terbesar pendapatan sebesar Rp419 miliar, diikuti jasa konstruksi Rp389 miliar, readymix dan quarry Rp260 miliar, serta sewa alat berat Rp9 miliar. Laba kotor perusahaan tercatat Rp129,83 miliar dengan margin 12,05 persen, sementara kerugian EBITDA menyusut dari minus Rp234 miliar menjadi minus Rp221 miliar, didukung penurunan beban umum dan administrasi sebesar 13,05 persen secara tahunan.",
-   "Dari sisi posisi keuangan, total aset WSBP per September 2026 tercatat Rp2,88 triliun, menyusut dari Rp3,13 triliun pada September 2025. Sementara itu total liabilitas naik menjadi Rp5,25 triliun dari Rp4,93 triliun, dengan utang berbunga (interest bearing debt) sebesar Rp2,81 triliun. Akibatnya, total ekuitas perusahaan berada pada posisi defisiensi modal sebesar minus Rp2,37 triliun, melebar dari minus Rp1,80 triliun pada September 2025 dan terus memburuk sejak minus Rp0,66 triliun pada akhir 2023."
+   "PT Waskita Beton Precast Tbk (WSBP) menggelar Public Expose Tahunan 2026 secara daring pada Kamis, 17 Desember 2026, dan menyampaikan laporan hasilnya ke Bursa Efek Indonesia pada 21 Desember 2026. Acara ini dihadiri 26 peserta publik dan institusi, di luar jajaran manajemen. Dalam sesi tanya jawab, perwakilan Trimegah Asset Management selaku pemegang obligasi WSBP menanyakan kesiapan dana untuk membayar kupon obligasi ke-8 sebelum masa tambahan pelunasan atau cure period 90 hari berakhir pada 24 Desember 2026. Manajemen menjawab bahwa mereka telah berkoordinasi dengan wali amanat dan Kustodian Sentral Efek Indonesia (KSEI) soal mekanisme pembayaran menjelang berakhirnya masa remedial, yakni periode tambahan yang diberikan kepada WSBP untuk melunasi kewajiban obligasinya, pada 25 Desember 2026. Namun sumber dananya masih bergantung pada penagihan piutang usaha dan penjualan aset, tanpa ada komitmen dana tertulis dari induk usaha PT Waskita Karya (Persero) Tbk maupun Danantara, yang disebut masih menunggu keputusan skema integrasi BUMN Karya.",
+   "Masalah hukum WSBP dengan Bank Jakarta juga mendapat kejelasan baru. Manajemen mengonfirmasi bahwa permohonan peninjauan kembali, upaya hukum terakhir yang diajukan Bank Jakarta, telah ditolak Mahkamah Agung pada 26 Oktober 2026. Meski begitu, WSBP mengaku belum menerima salinan resmi putusan tersebut dan berencana melanjutkan pembahasan penyelesaian kewajiban sesuai Perjanjian Perdamaian dengan Bank Jakarta pada awal 2027.",
+   "Manajemen juga menjelaskan akar kesulitan likuiditas yang membayangi perusahaan, yakni penerimaan kas dari piutang usaha yang belum optimal akibat proses restrukturisasi sejumlah pelanggan BUMN Karya, ditambah kenaikan harga bahan baku, bahan bakar, dan biaya logistik yang menggerus margin laba kotor sekitar 6 persen. Untuk mengatasinya, WSBP melakukan penagihan piutang secara lebih intensif dan mengelola kas secara selektif.",
+   "Kondisi ini berlangsung di tengah posisi keuangan WSBP yang masih tertekan. Berdasarkan laporan keuangan per September 2026, ekuitas perusahaan berada pada defisiensi modal atau posisi minus Rp2,37 triliun, melebar dari minus Rp1,80 triliun pada periode yang sama tahun sebelumnya, akibat total liabilitas Rp5,25 triliun yang sudah melampaui total aset Rp2,88 triliun. Pendapatan usaha turun 7,7 persen menjadi Rp1,08 triliun, meski nilai kontrak baru per November 2026 tercatat Rp1,30 triliun, mayoritas berasal dari pelanggan BUMN, pemerintah, dan swasta. Untuk memperbaiki struktur modal, Perseroan menyebut proses konversi utang dan Obligasi Wajib Konversi (OWK) menjadi ekuitas masih berjalan sesuai jadwal homologasi, yaitu kesepakatan perdamaian utang yang disahkan pengadilan.",
+   "Soal prospek bisnis, manajemen menyatakan optimistis terhadap permintaan beton pracetak dan beton siap pakai pada 2027, seiring alokasi anggaran Kementerian Pekerjaan Umum sebesar Rp114,59 triliun untuk proyek infrastruktur seperti perlindungan pesisir, Giant Sea Wall, jalan dan jembatan, serta fasilitas pendidikan dan kesehatan."
   ],
   "fotoAdegan": "Workers inspecting large precast concrete girders stacked at an outdoor factory yard, overcast morning light in Indonesia",
-  "takeaway": "Materi ini condong negatif karena defisiensi modal WSBP justru melebar dari Rp1,80 triliun pada September tahun lalu menjadi Rp2,37 triliun pada September 2026, sementara pendapatan usaha dalam periode yang sama turun 7,7 persen. Pos yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan; kalau angkanya minus, artinya utang WSBP sudah lebih besar daripada seluruh harta yang dimilikinya, dan pelaku pasar memantaunya karena ini menyangkut kemampuan perusahaan menutup kewajiban jangka panjangnya. Ada sisi baik yang perlu ditimbang, yaitu kerugian operasional sebelum bunga dan pajak (EBITDA) menyusut dari minus Rp234 miliar menjadi minus Rp221 miliar, dan beban administrasi turun 13,05 persen, tanda upaya efisiensi mulai terasa meski belum cukup membalikkan tren modal negatif. Yang perlu dipantau selanjutnya adalah apakah kontrak baru senilai Rp1,30 triliun per November 2026, yang didominasi pelanggan eksternal, benar-benar terealisasi menjadi pendapatan dan memperbaiki posisi ekuitas pada laporan keuangan tahun penuh 2026.",
+  "takeaway": "Laporan hasil public expose ini condong negatif karena tenggat pembayaran kupon obligasi ke-8 pada 24-25 Desember 2026 belum punya sumber dana yang dipastikan, ditambah putusan Mahkamah Agung yang menolak upaya hukum Bank Jakarta sehingga WSBP harus kembali merundingkan penyelesaian kewajibannya. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang masuk dan keluar dari kas perusahaan, serta beban bunga, yaitu biaya yang wajib dibayar atas utang; keduanya menentukan apakah WSBP bisa membayar kupon tepat waktu atau jatuh ke status gagal bayar yang bisa memicu kreditur lain menagih lebih cepat. Ekuitas WSBP yang masih minus Rp2,37 triliun per September 2026 membuat ruang gerak keuangan perusahaan makin sempit untuk menghadapi tenggat ini. Ada sisi yang meringankan, yaitu proses konversi utang dan Obligasi Wajib Konversi menjadi ekuitas yang masih berjalan sesuai jadwal homologasi, yang bila terealisasi menambah modal tanpa menambah utang baru. Yang perlu dipantau berikutnya adalah apakah WSBP benar-benar membayar kupon sebelum masa remedial berakhir 25 Desember 2026, serta hasil pembahasan lanjutan dengan Bank Jakarta yang direncanakan awal 2027.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T18:43:05",
+    "ringkas": "Sesi tanya jawab public expose mengungkap tenggat kupon obligasi ke-8 WSBP jatuh 24-25 Desember 2026 tanpa sumber dana terkonfirmasi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_WSBP_E003_1558e649-5df6-459f-bbdb-a48fb009ba56-20261221184307.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T18:43:05",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-25",
+    "acara": "Berakhirnya masa remedial penyelesaian kewajiban obligasi"
+   }
+  ]
  },
  {
   "slug": "nsss-samuel-sekuritas-jual-564-5-juta-saham-hak-suara-ke-41-56",
@@ -14676,8 +14807,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-cani-rugi-neto-susut-68-ekuitas-minus-us-34-juta",
   "category": "Aksi Korporasi",
-  "title": "Public Expose CANI: [Rugi Neto] Susut 68%, Ekuitas Minus US$34 Juta",
-  "deck": "Materi public expose CANI tahun buku 2025 menunjukkan rugi neto susut jadi US$724.004, namun ekuitas perseroan tetap negatif US$34,25 juta dan pendapatan turun hampir 30 persen.",
+  "title": "Public Expose CANI: [Aksi Korporasi] Dibidik 2027 Buka Suspensi",
+  "deck": "Hasil public expose CANI 16 Desember mengungkap suspensi saham masih berlaku dan aksi korporasi pembenahan ekuitas baru dibidik pada 2027, sementara ekuitas tetap minus US$34,25 juta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T14:01:50",
@@ -14687,17 +14818,18 @@ var ARTICLES = [
   "tags": [
    "CANI",
    "Public Expose",
-   "rugi neto",
-   "ekuitas negatif"
+   "Suspensi Saham",
+   "Ekuitas Negatif"
   ],
   "body": [
-   "PT Capitol Nusantara Indonesia Tbk (CANI) menyampaikan materi paparan publik tahunan untuk tahun buku yang berakhir 30 Juni 2026 kepada Bursa Efek Indonesia, menjelang acara paparan publik yang dijadwalkan Rabu, 16 Desember 2026 pukul 11.00 WIB secara daring lewat Zoom dan tatap muka di kantor sekretariat perseroan di Kedoya Elok Plaza, Jakarta Barat. Dalam materi itu, pendapatan perseroan tercatat US$2.319.946 pada tahun buku 2025, turun dari US$3.306.310 setahun sebelumnya, terutama dari sewa kapal time charter yang menyumbang 99,2 persen pendapatan dan sewa freight charter sebesar 0,8 persen. Rugi neto menyusut dari US$2.275.576 menjadi US$724.004, sementara rugi usaha menyusut dari US$2.256.289 menjadi US$538.919.",
-   "Meski rugi mengecil, posisi keuangan perseroan masih lemah. Total aset tercatat US$5.888.000, turun dari US$9.064.000, sebagian besar karena aset tetap menyusut dari US$6.436.000 menjadi US$4.148.000. Total liabilitas tercatat US$40.135.000, turun dari US$42.591.000, tetapi jumlah ekuitas tetap negatif, dari minus US$33.527.000 menjadi minus US$34.247.000. Untuk tahun buku 2026, perseroan menargetkan pendapatan US$3.141.827, laba usaha US$62.288, dan laba komprehensif US$395.709, dengan rencana tidak membagikan dividen.",
-   "Selama tahun buku berjalan, CANI juga menggelar dua Rapat Umum Pemegang Saham Luar Biasa. Pada 23 April 2026, rapat menerima pengunduran diri Richie Limson sebagai Komisaris Utama dan (alm) Heryanto Cokro sebagai Komisaris Independen, lalu mengangkat Ang Kok Tian sebagai Komisaris Utama baru dan Jansen O.R. Warokka sebagai Komisaris Independen baru. Pada 26 Juni 2026, rapat menyetujui transaksi material dan transaksi afiliasi berupa penjualan kapal motor (tug boat) ASL Delta, kapal tongkang Limin3301, kapal tongkang Capitol 1801, dan crawler crane Kobelco Crane SHH 7250 2F senilai US$1.700.000, karena nilainya melebihi separuh kekayaan bersih perseroan. Dewan Komisaris juga merombak Komite Audit pada 24 April 2026 dengan masa jabatan hingga 30 Juni 2027, diketuai Jansen O.R. Warokka dengan Sem Damaris sebagai anggota."
+   "PT Capitol Nusantara Indonesia Tbk (CANI) melaporkan kepada Bursa Efek Indonesia bahwa public expose tahunan untuk tahun buku 2025 telah terlaksana pada Rabu, 16 Desember 2026, pukul 11.05-11.35 WIB lewat Zoom, dihadiri 10 peserta di luar manajemen dan karyawan perseroan. Manajemen yang hadir adalah Riduwan Kosasih (Sekretaris Perusahaan), Yanuar C. Wijaya (Direktur), dan Jansen O.R. Warokka (Komisaris Independen).",
+   "Dalam sesi tanya jawab, seorang pemegang saham publik menanyakan upaya membuka suspensi saham CANI. Manajemen menjawab bahwa perseroan tengah mempertimbangkan aksi korporasi pada tahun 2027 untuk memperbaiki posisi ekuitas dan profitabilitas, yang sekaligus diharapkan menjadi jalan membuka suspensi tersebut. Perseroan belum merinci bentuk aksi korporasi itu.",
+   "Manajemen juga menyebut rencana melanjutkan diversifikasi penyewa kapal ke sektor non-batu bara seperti nikel dan proyek laut dalam, serta terus menekan biaya reparasi dan pemeliharaan kapal dengan melepas kapal-kapal tua yang sudah tidak produktif. Soal target pendapatan tahun buku mendatang, risalah tanya jawab mencatat dua angka berbeda dari manajemen: US$3,7 juta pada satu jawaban, serta US$3,2 juta dengan target laba neto US$327 ribu pada jawaban lain.",
+   "Hasil ini melengkapi materi public expose yang sudah diumumkan sebelumnya, yang mencatat rugi neto perseroan menyusut 68 persen dari US$2.275.576 menjadi US$724.004 pada tahun buku 2025, sementara pendapatan turun hampir 30 persen menjadi US$2.319.946. Ekuitas perseroan tetap negatif, bahkan membesar dari minus US$33.527.000 menjadi minus US$34.247.000, dengan total liabilitas US$40.135.000 jauh melampaui total aset US$5.888.000."
   ],
   "fotoAdegan": "A tugboat towing a loaded barge along a wide industrial river channel under an overcast sky, crew in life vests on deck",
-  "takeaway": "Laporan ini condong negatif bagi CANI karena ekuitas perseroan tetap negatif dan malah makin dalam, kondisi yang belum tertutup meski rugi neto menyusut tajam dan total utang ikut berkurang. Ekuitas negatif US$34,25 juta berarti modal pemegang saham sudah terkikis habis oleh akumulasi rugi bertahun-tahun, dan utang perseroan sebesar US$40,14 juta jauh melampaui asetnya yang hanya US$5,89 juta, rasio yang dipantau pelaku pasar sebagai indikator kemampuan perseroan membayar kewajiban. Di sisi lain, utang berkurang sekitar US$2,46 juta dan rugi usaha menyusut dari US$2,26 juta menjadi US$538.919, menandakan upaya efisiensi membawa hasil meski ditopang penjualan sejumlah kapal operasional pada Juni 2026. Yang perlu dipantau berikutnya adalah paparan publik pada 16 Desember 2026 serta apakah realisasi tahun buku 2026 benar-benar mencapai target balik untung yang dipatok perseroan sendiri.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini condong netral bagi CANI, karena tidak membawa angka keuangan baru yang mengubah gambaran, sementara janji aksi korporasi untuk membenahi ekuitas masih sebatas sedang dipertimbangkan tanpa bentuk maupun jadwal pasti selain disebut tahun 2027. Pos yang tetap jadi sorotan adalah ekuitas, karena nilainya yang minus berarti modal pemegang saham sudah habis tergerus rugi bertahun-tahun, dan kondisi itulah yang mendasari suspensi saham CANI di bursa sehingga pelaku pasar menanti kapan defisit itu bisa ditutup. Dua angka target pendapatan yang berbeda dalam risalah tanya jawab, US$3,7 juta dan US$3,2 juta, juga menunjukkan proyeksi perseroan sendiri belum sepenuhnya solid. Yang perlu dipantau berikutnya adalah kejelasan bentuk aksi korporasi yang disebut akan dilakukan pada 2027 untuk memperbaiki ekuitas dan membuka suspensi, serta realisasi pendapatan dan laba pada laporan keuangan tahun buku 2026 mendatang.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -14705,7 +14837,16 @@ var ARTICLES = [
     "tanggal": "2026-12-16",
     "acara": "Paparan publik (public expose) tahun buku 2025 CANI"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T18:35:02",
+    "ringkas": "Public expose 16 Desember: manajemen CANI pertimbangkan aksi korporasi 2027 untuk benahi ekuitas negatif dan buka suspensi saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_CANI_E003_15579564-ca40-4df1-af92-c59516d95099-20261221183504.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-21T18:35:02"
  },
  {
   "slug": "rupo-bold-9-des-perpanjangan-bunga-obligasi-i-ditolak",
@@ -23954,8 +24095,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-wskt-12-januari-2027-jadwal-ditetapkan-dps-18-des",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB WSKT 12 Januari 2027: [Jadwal] Ditetapkan, DPS 18 Des",
-  "deck": "Waskita Karya menjadwalkan RUPS Luar Biasa pada 12 Januari 2027 secara elektronik lewat eASY.KSEI, dengan pemegang saham per 18 Desember 2026 yang berhak hadir.",
+  "title": "RUPSLB WSKT 12 Januari 2027: [Agenda] Perubahan Pengurus Perseroan",
+  "deck": "Pemanggilan resmi RUPSLB Waskita Karya terbit 21 Desember 2026, mengungkap agenda tunggal rapat: perubahan susunan direksi dan komisaris pada 12 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T20:57:06",
@@ -23965,16 +24106,17 @@ var ARTICLES = [
   "tags": [
    "WSKT",
    "RUPSLB",
-   "Waskita Karya",
-   "RUPS"
+   "Perubahan Pengurus",
+   "BUMN"
   ],
   "body": [
-   "PT Waskita Karya (Persero) Tbk mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 12 Januari 2027, pukul 14.00 WIB. Rapat akan berlangsung sepenuhnya secara elektronik melalui fasilitas Electronic General Meeting System KSEI (eASY.KSEI) di tautan akses.ksei.co.id, tanpa pertemuan fisik. Dokumen ini ditandatangani oleh Direksi Waskita Karya dan ditujukan kepada BEI serta OJK sesuai kewajiban POJK Nomor 15/2020.",
-   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau tercatat di penitipan kolektif KSEI per 18 Desember 2026, sampai penutupan perdagangan di Bursa Efek Indonesia pada tanggal itu. Pemanggilan resmi yang memuat agenda rapat akan diumumkan pada 21 Desember 2026 melalui situs KSEI, situs BEI, dan situs Waskita Karya. Pemegang saham yang ingin mengusulkan mata acara rapat harus menyampaikannya paling lambat 14 Desember 2026, sesuai syarat dalam Anggaran Dasar Perseroan dan POJK Nomor 15/2020.",
-   "Bagi pemegang saham yang ingin hadir secara elektronik, pemberian kuasa dan suara lewat e-Proxy melalui eASY.KSEI dapat dilakukan sejak tanggal pemanggilan rapat hingga satu hari kerja sebelum rapat, yaitu paling lambat 11 Januari 2027. Dokumen pengumuman ini belum memuat agenda atau mata acara RUPSLB itu sendiri, karena agenda baru akan disertakan dalam pemanggilan resmi pada 21 Desember 2026."
+   "Pada 21 Desember 2026, PT Waskita Karya (Persero) Tbk menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang sebelumnya hanya dijadwalkan tanpa agenda. Pemanggilan ini mengungkap bahwa mata acara satu-satunya rapat adalah Perubahan Pengurus Perseroan, yaitu perubahan susunan direksi dan/atau dewan komisaris. RUPSLB akan digelar Selasa, 12 Januari 2027 pukul 14.00 WIB, sepenuhnya secara elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia.",
+   "Waskita Karya menjelaskan agenda ini merujuk pada Pasal 5 ayat (4) huruf c angka c.1.3, Pasal 11 ayat (10), dan Pasal 14 ayat (12) Anggaran Dasar Perseroan, serta Peraturan Menteri BUMN Nomor Per-03/MBU/03/2023 tentang Organ dan Sumber Daya Manusia BUMN. Dokumen pemanggilan ini tidak merinci siapa yang akan diangkat atau diberhentikan, baik di jajaran direksi maupun dewan komisaris.",
+   "Sesuai aturan BUMN, pengangkatan dan pemberhentian direksi serta komisaris di perusahaan seperti Waskita Karya harus mendapat persetujuan pemegang saham Seri A Dwiwarna, yaitu satu saham khusus milik negara yang memiliki hak veto atas keputusan semacam ini. Agenda baru sah jika disetujui oleh pemegang saham Seri A Dwiwarna bersama pemegang saham lain yang bersama-sama mewakili lebih dari separuh total saham berhak suara yang hadir dalam rapat.",
+   "Pemegang saham yang berhak hadir dan memberi suara tetap mengacu pada posisi kepemilikan per 18 Desember 2026, sesuai Daftar Pemegang Saham Perseroan dan catatan di KSEI, sebagaimana sudah ditetapkan sejak pengumuman awal pada 4 Desember 2026. Bagi yang memilih memberi suara secara elektronik, batas waktu deklarasi kehadiran, kuasa (e-proxy), dan suara (e-voting) lewat aplikasi eASY.KSEI adalah paling lambat pukul 12.00 WIB pada 11 Januari 2027, sehari sebelum rapat. Bagi yang memilih memberi kuasa fisik, formulir surat kuasa harus diserahkan ke Biro Administrasi Efek, PT Datindo Entrycom, paling lambat pukul 11.00 WIB pada tanggal yang sama."
   ],
   "fotoAdegan": "Workers at a toll road construction site in Indonesia, cranes and rebar frames under morning light",
-  "takeaway": "Laporan ini netral bagi Waskita Karya karena isinya baru sebatas jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan korporasi apa pun yang bisa dinilai menambah atau mengurangi nilai perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, atau jumlah saham beredar yang tersentuh di sini, pelaku pasar baru perlu memperhatikan dokumen ini karena menentukan siapa yang berhak memberi suara nanti, yaitu pemegang saham yang tercatat per 18 Desember 2026. Yang harus dipantau selanjutnya adalah pemanggilan resmi RUPSLB pada 21 Desember 2026, sebab di situlah agenda sebenarnya, misalnya perubahan direksi, aksi korporasi, atau persetujuan lain, baru akan diungkap sebelum rapat digelar pada 12 Januari 2027.",
+  "takeaway": "Pemanggilan RUPSLB ini netral bagi Waskita Karya, karena agendanya murni soal tata kelola, yakni pergantian pengurus, bukan keputusan yang langsung mengubah kondisi keuangan perusahaan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang tersentuh di dokumen ini, yang berubah adalah siapa yang akan duduk di kursi direksi dan komisaris, keputusan yang kuncinya ada di tangan pemegang saham seri A Dwiwarna, yaitu satu saham khusus milik negara dengan hak veto atas pengangkatan dan pemberhentian pengurus BUMN. Pergantian pengurus BUMN memang hal rutin, tapi pelaku pasar tetap biasa mencermati siapa pengganti yang masuk, karena arah strategi perusahaan ke depan bisa ikut bergeser mengikuti siapa yang memimpin. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 12 Januari 2027, termasuk batas akhir pemberian suara elektronik pukul 12.00 WIB dan penyerahan surat kuasa fisik pukul 11.00 WIB, keduanya pada 11 Januari 2027, karena di situlah nama-nama pengurus baru akan dipastikan.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -23989,23 +24131,36 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-21",
-    "acara": "Pemanggilan resmi RUPSLB diumumkan, memuat agenda rapat"
+    "acara": "Pemanggilan resmi RUPSLB diumumkan, agenda perubahan pengurus"
    },
    {
     "tanggal": "2027-01-11",
-    "acara": "Batas akhir pemberian kuasa elektronik (e-Proxy)"
+    "acara": "Batas akhir e-proxy dan e-voting lewat eASY.KSEI (12.00 WIB)"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Batas penyerahan surat kuasa fisik ke BAE Datindo Entrycom (11.00 WIB)"
    },
    {
     "tanggal": "2027-01-12",
-    "acara": "Pelaksanaan RUPSLB WSKT"
+    "acara": "Pelaksanaan RUPSLB WSKT, agenda perubahan pengurus"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T17:18:14",
+    "ringkas": "Pemanggilan resmi RUPSLB WSKT terbit, mengungkap agenda tunggal rapat: perubahan pengurus perseroan pada 12 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_WSKT_E002_eeef688f-6227-45ee-a7e4-324ecd54ad78-20261221171816.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T17:18:14"
  },
  {
   "slug": "rupslb-unvr-29-januari-2027-jadwal-rapat-dan-tenggat-usul-agenda",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB UNVR 29 Januari 2027: [Jadwal] Rapat dan Tenggat Usul Agenda",
-  "deck": "Unilever Indonesia menjadwalkan RUPSLB 29 Januari 2027, dengan pemegang saham per 18 Desember 2026 yang berhak hadir dan memberi suara.",
+  "title": "RUPSLB UNVR 29 Januari 2027: [Agenda] Jual Bisnis Makanan ke McCormick",
+  "deck": "Pemanggilan resmi RUPSLB UNVR 29 Januari 2027 mengungkap agenda: penjualan bisnis Makanan ke McCormick senilai 487% ekuitas, dan pergantian direksi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T20:53:27",
@@ -24015,41 +24170,55 @@ var ARTICLES = [
   "tags": [
    "UNVR",
    "RUPSLB",
-   "Unilever Indonesia",
-   "pasar modal"
+   "Transaksi Material",
+   "Direksi"
   ],
   "body": [
-   "Unilever Indonesia Tbk (UNVR) mengumumkan rencana menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 29 Januari 2027 pukul 10.00 WIB. Rapat akan berlangsung secara fisik di Grha Unilever, BSD Green Office Park, Tangerang, sekaligus secara elektronik melalui platform eASY.KSEI milik PT Kustodian Sentral Efek Indonesia (KSEI). Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat di Daftar Pemegang Saham perusahaan atau di sub rekening efek KSEI pada penutupan perdagangan Bursa Efek Indonesia tanggal 18 Desember 2026 pukul 16.00 WIB. Agenda resmi rapat belum diumumkan dalam dokumen ini dan baru akan dimuat dalam Pemanggilan Rapat pada 21 Desember 2026, yang akan dipublikasikan di situs BEI, situs Unilever, dan situs KSEI.",
-   "Perusahaan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Syaratnya, pengusul harus mewakili minimal 1/20 dari total saham Unilever dengan hak suara yang sah, mengajukan usulan secara tertulis dengan alasan dan bahan pendukung, serta memastikan usulan itu tidak bertentangan dengan Anggaran Dasar perusahaan maupun aturan OJK. Usulan itu harus sudah diterima Direksi Unilever paling lambat Senin, 14 Desember 2026, pada jam kantor perusahaan, yakni tujuh hari sebelum Pemanggilan Rapat.",
-   "Bagi pemegang saham yang tidak bisa hadir langsung, Unilever menyediakan fasilitas kuasa elektronik (e-Proxy) melalui eASY.KSEI atau kuasa konvensional kepada perwakilan independen yang ditunjuk perusahaan, dengan formulir yang bisa diunduh di www.unilever.co.id. Fasilitas e-Proxy ini bisa digunakan sejak tanggal Pemanggilan Rapat hingga paling lambat Kamis, 28 Januari 2027 pukul 12.00 WIB, atau satu hari kerja sebelum rapat berlangsung."
+   "Unilever Indonesia Tbk (UNVR) menerbitkan Pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 29 Januari 2027 pukul 13.30 WIB, sekaligus mengumumkan dua agenda yang akan dimintakan persetujuan pemegang saham. Agenda pertama adalah rencana penjualan dan pengalihan bisnis Makanan (Foods) milik perseroan, mencakup riset, produksi, pengemasan, pemasaran, hingga distribusi produk makanan, kepada PT McCormick Foods Indonesia. Bisnis Buavita, Lipton Ready-to-Drink, dan sejumlah bisnis lain yang dikecualikan tidak termasuk dalam transaksi ini. Jadwal ini juga mengoreksi waktu rapat yang sebelumnya disebut pukul 10.00 WIB; pemanggilan resmi memastikan rapat dimulai pukul 13.30 WIB, sementara pemegang saham yang hadir fisik diminta sudah berada di lokasi pukul 10.00 WIB untuk registrasi.",
+   "Nilai transaksi penjualan bisnis Makanan ini tercatat setara 487 persen dari ekuitas perseroan yang sebesar Rp4.205.249.000.000, berdasarkan laporan keuangan per 30 September 2026 yang diaudit Kantor Akuntan Publik Siddharta Widjaja & Rekan, anggota jaringan KPMG. Karena ukurannya jauh melebihi ekuitas perseroan, transaksi ini digolongkan sebagai Transaksi Material sesuai Peraturan OJK No 17/POJK.04/2020, sehingga wajib mendapat persetujuan pemegang saham lewat RUPSLB. Rincian lebih lanjut soal transaksi ini sudah lebih dulu diungkap perseroan dalam Keterbukaan Informasi tanggal 27 November 2026.",
+   "Agenda kedua RUPSLB adalah perubahan susunan Direksi, menyusul pengunduran diri Benjie Go Yap dari jabatan Presiden Direktur dan Alejandro Meinardo Jr Santos Concha dari jabatan Direktur. Dalam rapat ini perseroan juga akan mengusulkan pengangkatan anggota direksi baru menggantikan keduanya, meski nama calon pengganti belum diumumkan dalam dokumen ini.",
+   "Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat di Daftar Pemegang Saham per Jumat, 18 Desember 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sebelumnya. Rapat digelar secara fisik di Grha Unilever, BSD Green Office Park, Tangerang, sekaligus elektronik lewat platform eASY.KSEI, dengan kuota kehadiran fisik dibatasi 300 orang dan pendaftaran daring dibuka mulai 23 Desember 2026. Pemegang saham yang memberi kuasa elektronik (e-Proxy) punya waktu sampai Kamis, 28 Januari 2027 pukul 12.00 WIB, sementara kuasa konvensional harus sudah diterima Biro Administrasi Efek, PT Sharestar Indonesia, paling lambat Selasa, 26 Januari 2027 pukul 16.00 WIB."
   ],
   "fotoAdegan": "Workers in a consumer goods factory packaging boxes on a busy conveyor belt, bright warehouse lighting",
-  "takeaway": "Pengumuman ini netral bagi Unilever Indonesia, sebab isinya baru soal jadwal dan mekanisme RUPSLB, bukan keputusan atau agenda substantif yang sudah bisa dinilai dampaknya. Agenda resmi rapat, yang biasanya memuat hal-hal yang langsung mengubah pos kinerja seperti permodalan, pembagian dividen, atau jumlah saham beredar, baru akan terungkap setelah Pemanggilan Rapat terbit, jadi pelaku pasar belum punya dasar untuk menilai apakah rapat ini akan menguntungkan atau merugikan pemegang saham. Yang perlu dipantau berikutnya adalah Pemanggilan Rapat resmi pada 21 Desember 2026 yang akan mengumumkan agenda sebenarnya, serta tenggat pengajuan usulan mata acara oleh pemegang saham pada 14 Desember 2026 kalau ada pihak yang ingin menambahkan topik ke dalam rapat.",
+  "takeaway": "Pemanggilan ini netral bagi Unilever Indonesia karena baru memastikan agenda dan prosedur RUPSLB, belum memberi kepastian dampak keuangan dari rencana pelepasan bisnis Makanan ke McCormick. Pos yang tersentuh adalah ekuitas, yaitu total modal pemegang saham yang jadi patokan perhitungan 487 persen tadi, besaran yang menunjukkan bisnis Makanan yang dilepas jauh lebih besar dari nilai buku perseroan saat ini, sehingga keluarnya bisnis ini berpotensi mengubah signifikan struktur pendapatan dan aset Unilever Indonesia ke depan. Pergantian Presiden Direktur dan satu Direktur yang dibahas bersamaan menambah ketidakpastian arah manajemen di tengah transisi bisnis ini, meski perseroan belum mengumumkan calon penggantinya. Yang perlu dipantau berikutnya adalah hasil pemungutan suara pada RUPSLB 29 Januari 2027 soal persetujuan penjualan bisnis Makanan dan susunan direksi baru, serta batas akhir deklarasi kehadiran elektronik pada 28 Januari 2027 yang menentukan kuorum rapat.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-14",
-    "acara": "Batas akhir pengajuan usulan mata acara RUPSLB oleh pemegang saham"
-   },
-   {
     "tanggal": "2026-12-18",
-    "acara": "Tanggal pencatatan pemegang saham yang berhak hadir RUPSLB"
+    "acara": "Tanggal pencatatan pemegang saham berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-21",
-    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat"
+    "acara": "Pemanggilan resmi RUPSLB terbit, agenda diumumkan"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Mulai pendaftaran daring kehadiran fisik RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-26",
+    "acara": "Batas akhir penyerahan surat kuasa konvensional ke BAE"
    },
    {
     "tanggal": "2027-01-28",
-    "acara": "Batas akhir penggunaan fasilitas e-Proxy sebelum RUPSLB"
+    "acara": "Batas akhir deklarasi kehadiran elektronik dan e-Proxy"
    },
    {
     "tanggal": "2027-01-29",
-    "acara": "Pelaksanaan RUPSLB Unilever Indonesia"
+    "acara": "Pelaksanaan RUPSLB Unilever Indonesia pukul 13.30 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T19:29:35",
+    "ringkas": "Pemanggilan resmi RUPSLB UNVR mengungkap agenda: divestasi bisnis Makanan ke McCormick senilai 487% ekuitas dan pergantian direksi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_UNVR_E002_e81c93e9-19dd-4026-a06f-6e582d16b996-20261221192936.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T19:29:35"
  },
  {
   "slug": "satgas-gagalkan-penyelundupan-619-ribu-benih-lobster",
@@ -25079,8 +25248,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-bbsi-12-januari-2027-dps-pemegang-saham-18-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BBSI 12 Januari 2027: [DPS] Pemegang Saham 18 Desember",
-  "deck": "Krom Bank Indonesia (BBSI) menjadwalkan RUPSLB pada 12 Januari 2027 di Jakarta Design Center. Pemegang saham yang tercatat per 18 Desember 2026 berhak hadir, pemanggilan resmi terbit 21 Desember 2026.",
+  "title": "RUPSLB BBSI 12 Jan 2027: [Agenda] Direktur Mundur, Komisaris Batal",
+  "deck": "RUPSLB BBSI 12 Januari 2027 akhirnya mengungkap agendanya: direksi mengusulkan pengunduran diri Direktur Laniwati Tjandra dan pembatalan pengangkatan Komisaris Independen Waldy Gutama usai keputusan OJK.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T15:52:01",
@@ -25090,16 +25259,17 @@ var ARTICLES = [
   "tags": [
    "BBSI",
    "RUPSLB",
-   "Krom Bank Indonesia",
-   "RUPS"
+   "Pergantian Direksi",
+   "Komisaris Independen"
   ],
   "body": [
-   "PT Krom Bank Indonesia Tbk (BBSI) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 10.00 WIB di Jakarta Design Center, Jalan Gatot Subroto No. 53, Tanah Abang, Jakarta Pusat. Pengumuman ini baru memuat rencana dan jadwal rapat sesuai Pasal 14 POJK 15/2020, sementara mata acara atau agenda yang akan dibahas belum diungkapkan dan rencananya baru akan dimuat dalam surat pemanggilan resmi.",
-   "Perseroan menetapkan Jumat, 18 Desember 2026 pukul 16.00 WIB sebagai batas Daftar Pemegang Saham (DPS) yang berhak hadir atau mewakilkan suaranya dalam rapat. Aturan ini berlaku baik untuk pemegang saham yang belum masuk penitipan kolektif, maupun pemegang rekening efek di Bank Kustodian atau Perusahaan Efek yang tercatat dalam DPS Perseroan di KSEI pada tanggal yang sama. Pemanggilan resmi RUPSLB akan diumumkan melalui situs Bursa Efek Indonesia, situs KSEI, dan situs Krom Bank pada Senin, 21 Desember 2026.",
-   "Pemegang saham yang ingin mengusulkan mata acara rapat harus menyampaikannya secara tertulis kepada Direksi disertai alasan dan bahan usulan, paling lambat tujuh hari kalender sebelum tanggal pemanggilan, yaitu sekitar 14 Desember 2026. Krom Bank juga mengimbau pemegang saham memberikan kuasa secara elektronik lewat fasilitas eASY.KSEI (e-Proxy) yang tersedia sejak tanggal pemanggilan hingga sehari sebelum rapat. Surat pengumuman ini ditandatangani Presiden Direktur Anton Hermawan dan disampaikan ke Bursa Efek Indonesia serta OJK, dengan tembusan ke KSEI dan PT Sinartama Gunita selaku biro administrasi efek."
+   "PT Krom Bank Indonesia Tbk (BBSI) akhirnya mengungkap agenda Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Selasa, 12 Januari 2027 pukul 10.00 WIB di Jakarta Design Center, Jakarta Pusat. Lewat surat pemanggilan resmi tertanggal 21 Desember 2026, agenda tunggal rapat adalah persetujuan perubahan susunan direksi dan komisaris: direksi mengusulkan menerima pengunduran diri Laniwati Tjandra dari jabatan Direktur, berlaku efektif sejak rapat ditutup, sekaligus membatalkan pengangkatan Waldy Gutama sebagai Komisaris Independen menyusul keputusan Otoritas Jasa Keuangan (OJK) tertanggal 21 Oktober 2026 terkait penilaian kemampuan dan kepatutan.",
+   "Dalam usulan tersebut, Laniwati Tjandra juga akan memperoleh pelunasan dan pembebasan tanggung jawab penuh (acquit de charge) atas tindakan pengurusannya selama menjabat, sepanjang tindakan itu tercermin dalam laporan tahunan dan laporan keuangan yang sudah disetujui RUPS serta tidak melanggar hukum. Penjelasan lebih rinci soal kedua agenda ini bisa diunduh di situs web Krom Bank.",
+   "Rencana RUPSLB ini sebelumnya hanya memuat jadwal tanpa agenda, sebagaimana diumumkan Krom Bank pada 26 November 2026 sesuai Pasal 14 POJK 15/2020. Pemegang saham yang berhak hadir atau memberi kuasa adalah mereka yang tercatat dalam Daftar Pemegang Saham (DPS) per Jumat, 18 Desember 2026 pukul 16.00 WIB, sesuai penutupan jam perdagangan Bursa Efek Indonesia.",
+   "Krom Bank tidak mengirim undangan terpisah, sehingga pemanggilan ini lewat situs Krom Bank, Bursa Efek Indonesia, dan KSEI sudah berlaku sebagai undangan resmi. Rapat digelar secara fisik maupun elektronik lewat eASY.KSEI, dengan fasilitas pemberian kuasa elektronik (e-Proxy) tersedia sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat. Pemegang saham yang hadir fisik diminta membawa fotokopi KTP dan nomor Single Investor Identification (SID), atau menyerahkan surat kuasa ke biro administrasi efek PT Sinartama Gunita sebelum rapat dimulai. Pendaftaran di lokasi ditutup pukul 10.00 WIB, dan pemegang saham yang datang setelahnya dianggap tidak hadir."
   ],
   "fotoAdegan": "Jakarta business district skyline with glass office towers, afternoon light reflecting off facades, busy street below",
-  "takeaway": "Pengumuman ini netral bagi pemegang saham karena isinya baru sebatas jadwal dan mekanisme rapat, belum ada agenda atau keputusan korporasi yang bisa dinilai arah dampaknya. Pos kinerja seperti ekuitas, jumlah saham beredar, atau laba per saham belum tersentuh sama sekali di tahap ini, sebab itu baru relevan kalau agenda RUPSLB nanti menyangkut aksi korporasi seperti penambahan modal atau perubahan susunan pengurus. Yang perlu dipastikan pemegang saham adalah status pencatatan namanya di Daftar Pemegang Saham paling lambat 18 Desember 2026 agar berhak hadir atau memberi kuasa. Yang paling layak dipantau berikutnya adalah surat pemanggilan resmi pada 21 Desember 2026, karena dokumen itu yang akan mengungkap mata acara sesungguhnya dan menentukan apakah RUPSLB ini membawa dampak bagi pemegang saham atau sekadar rapat rutin.",
+  "takeaway": "Pemanggilan ini netral bagi BBSI karena isinya murni perubahan pengurus dan kepatuhan tata kelola, bukan aksi korporasi yang mengubah modal atau pendapatan perusahaan, meski pembatalan pengangkatan komisaris independen oleh OJK patut dicatat sebagai sinyal bahwa proses pencalonan sebelumnya belum sepenuhnya memenuhi penilaian kepatutan otoritas. Pos kinerja seperti ekuitas, arus kas, atau laba per saham tidak tersentuh oleh perubahan direksi dan komisaris ini, sebab yang berubah adalah susunan pengawas dan pengurus, bukan jumlah saham beredar atau struktur modal bank. Pasar biasanya menilai pergantian pengurus dari sisi kesinambungan tata kelola dan rekam jejak pengganti, bukan dari angka laporan keuangan langsung. Yang perlu dipantau berikutnya adalah keputusan resmi dalam RUPSLB pada 12 Januari 2027 pukul 10.00 WIB di Jakarta Design Center, termasuk apakah Krom Bank akan mengajukan calon pengganti untuk mengisi kursi Komisaris Independen yang kosong.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -25110,13 +25280,22 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-21",
-    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat"
+    "acara": "Pemanggilan resmi RUPSLB terbit, agenda diumumkan"
    },
    {
     "tanggal": "2027-01-12",
     "acara": "RUPSLB BBSI digelar di Jakarta Design Center"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T20:19:50",
+    "ringkas": "Agenda RUPSLB BBSI terungkap: Direktur Laniwati Tjandra mundur, pengangkatan Komisaris Independen Waldy Gutama dibatalkan OJK.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BBSI_E002_23b41647-ef45-4603-9a37-458ff884a615-20261221201951.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T20:19:50"
  },
  {
   "slug": "bksl-samuel-sekuritas-indonesia-jual-224-1-juta-saham-suara-5-18",

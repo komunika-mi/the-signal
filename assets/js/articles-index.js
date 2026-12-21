@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis",
+  "category": "BUMN",
+  "title": "BRI Rayakan HUT ke-131, Soroti [Keberlanjutan] Bisnis",
+  "deck": "BRI genap 131 tahun pada 16 Desember 2026 dan menegaskan kembali komitmen membuka akses keuangan bagi rakyat kecil sejak berdiri di Purwokerto tahun 1895.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis.jpg",
+  "imageV": "mxxew83r",
+  "tags": [
+   "BRI",
+   "BBRI",
+   "HUT BRI",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484878-131-tahun-bersama-rakyat-bri-terus-tumbuh-dan-berkontribusi-memajukan-negeri"
+ },
+ {
   "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
   "category": "Aksi Korporasi",
   "title": "CRAB [Gugat] Bank Mandiri Soal Dugaan 54 Cek Tanda Tangan Palsu",
@@ -6504,21 +6521,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7303/perkuat-integrasi-layanan-ekspor-impor-dewan-pengarah-insw-fokuskan-tiga-isu-strategis-pada-2027",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "btel-auditor-ragukan-kelangsungan-usaha-defisiensi-rp5-97-t",
-  "category": "Aksi Korporasi",
-  "title": "BTEL: Auditor Ragukan [Kelangsungan Usaha], Defisiensi Rp5,97 T",
-  "deck": "Auditor Heliantono & Rekan memberi opini wajar dengan pengecualian dan meragukan kelangsungan usaha BTEL, dengan defisiensi modal Rp5,97 triliun per akhir 2025.",
-  "date": "12 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTEL",
-   "Bakrie Telecom",
-   "opini audit",
-   "kelangsungan usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-47ac5c54-9760-488b-a0d5-1c20b214d14e-1/FinancialStatement-2025-Tahunan-BTEL.pdf",
-  "sourceLabel": "IDX"
  }
 ];

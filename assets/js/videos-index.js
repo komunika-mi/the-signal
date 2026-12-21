@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "IfCsTdbnIHI",
+  "title": "Penumpang Kereta Cepat Whoosh Meningkat Jelang Nataru",
+  "category": "Industri",
+  "program": "Kabar Utama",
+  "summary": "Jumlah penumpang Kereta Cepat Whoosh mulai meningkat menjelang libur Natal 2026 dan Tahun Baru 2027, seiring tingginya mobilitas masyarakat di masa liburan.",
+  "takeaway": "Tren kenaikan penumpang ini jadi indikator permintaan transportasi publik yang relevan untuk menilai kinerja industri perkeretaapian menjelang akhir tahun."
+ },
+ {
+  "id": "1CzcgnNK21w",
+  "title": "Petani Tambak Tolak Rencana Impor Udang Vaname",
+  "category": "UMKM",
+  "program": "Kabar Utama",
+  "summary": "Ratusan petambak udang berunjuk rasa di sejumlah daerah menolak masuknya impor udang vaname, terutama dari Ekuador, yang dinilai merugikan pasar domestik.",
+  "takeaway": "Penolakan ini menyoroti ketegangan antara kebijakan impor dan perlindungan pendapatan petambak lokal di sektor perikanan."
+ },
+ {
+  "id": "2cNLbdftdH0",
+  "title": "Stok Beras Nasional Dipastikan Aman Jelang Nataru",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Pemerintah memastikan stok beras nasional dalam kondisi aman dan mencukupi menjelang libur Natal 2026 dan Tahun Baru 2027.",
+  "takeaway": "Kepastian stok pangan pokok ini penting untuk menjaga stabilitas harga beras dan daya beli masyarakat di akhir tahun."
+ },
+ {
   "id": "PmHsahNJQBM",
   "title": "Jelang Nataru, Wapres Amran Minta Pemerintah Jaga Harga Pangan",
   "category": "Makroekonomi",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Segmen ini membahas kondisi pertumbuhan ekonomi nasional yang masih dibayangi pelemahan daya beli masyarakat.",
   "takeaway": "Isu daya beli penting bagi pembaca untuk menilai arah kebijakan ekonomi ke depan."
- },
- {
-  "id": "wxYeBqgO2yg",
-  "title": "KNMP Gebang Mekar Kembangkan Kemitraan Usaha Perikanan",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Koperasi Kampung Nelayan Merah Putih di Desa Gebang Mekar, Cirebon, mulai mengembangkan kemitraan usaha perikanan untuk menggerakkan ekonomi pesisir.",
-  "takeaway": "Menunjukkan bagaimana model koperasi nelayan bisa menjadi penggerak ekonomi lokal di sektor perikanan."
- },
- {
-  "id": "g19ESdIcoa4",
-  "title": "Amalia: Pertumbuhan Ekonomi Nasional Dibentuk dari Ekonomi Lokal",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Kepala BPS Amalia Adininggar Widyasanti menjelaskan bahwa pertumbuhan ekonomi nasional dibentuk oleh aktivitas ekonomi di tingkat daerah.",
-  "takeaway": "Pernyataan resmi BPS ini memberi konteks data makro yang relevan bagi pembaca yang mengikuti arah ekonomi daerah."
- },
- {
-  "id": "VhZ6xV3SQGs",
-  "title": "Pelindo Siapkan Infrastruktur Pelabuhan Ciwandan Jelang Nataru",
-  "category": "BUMN",
-  "program": "AKIS",
-  "summary": "Pelindo Regional 2 Banten menyiapkan Pelabuhan Ciwandan menghadapi libur Natal dan Tahun Baru, dengan 11 kapal disiagakan serta penguatan dermaga dan akses jalan.",
-  "takeaway": "Kesiapan infrastruktur pelabuhan ini penting untuk menjaga kelancaran distribusi logistik dan rantai pasok nasional menjelang masa liburan panjang."
  }
 ];

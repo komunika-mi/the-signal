@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis",
+  "category": "BUMN",
+  "title": "BRI Rayakan HUT ke-131, Soroti [Keberlanjutan] Bisnis",
+  "deck": "BRI genap 131 tahun pada 16 Desember 2026 dan menegaskan kembali komitmen membuka akses keuangan bagi rakyat kecil sejak berdiri di Purwokerto tahun 1895.",
+  "image": "assets/img/bri-rayakan-hut-ke-131-soroti-keberlanjutan-bisnis.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T21:28:32+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484878-131-tahun-bersama-rakyat-bri-terus-tumbuh-dan-berkontribusi-memajukan-negeri",
+  "tags": [
+   "BRI",
+   "BBRI",
+   "HUT BRI",
+   "BUMN"
+  ],
+  "body": [
+   "Bank Rakyat Indonesia genap berusia 131 tahun pada 16 Desember 2026, usia panjang yang jarang dicapai institusi keuangan mana pun di Indonesia. Momen ini dirayakan di Kantor Pusat BRI, Jakarta, dengan tema 'Tumbuh Berkelanjutan, Memajukan Negeri', dihadiri jajaran komisaris dan direksi perseroan. Usia lebih dari satu abad ini penting karena menyangkut rekam jejak satu bank yang sejak awal berdiri memang ditujukan untuk melayani rakyat kecil, bukan korporasi besar.",
+   "BRI pertama kali berdiri di Purwokerto pada 16 Desember 1895 dan sejak itu melewati sejumlah babak besar sejarah Indonesia, mulai dari masa kolonial, revolusi kemerdekaan, perubahan bentuk kelembagaan, hingga krisis moneter 1998 yang menumbangkan banyak bank lain. Dari sana BRI berkembang menjadi perusahaan terbuka, membangun Holding Ultra Mikro untuk merangkul pelaku usaha skala sangat kecil, dan belakangan menata ulang layanannya lewat teknologi digital.",
+   "Dalam sambutannya, Group CEO BRI Hery Gunardi menyebut bahwa bertahan relevan selama lebih dari satu abad bukan hal yang mudah dicapai perusahaan mana pun. Ia mengatakan nama, bentuk kelembagaan, model bisnis, dan teknologi BRI terus berganti dari masa ke masa, tetapi keberpihakan pada rakyat kecil disebutnya tetap sama sejak 1895, dengan tujuan membuka akses keuangan agar mereka punya kesempatan memperbaiki taraf hidup.",
+   "Acara tersebut turut dihadiri Komisaris Utama BRI Kartika Wirjoatmodjo, Wakil Komisaris Utama Parman Nataatmadja, jajaran dewan komisaris dan direksi, direksi perusahaan anak, serta karyawan BRI dari berbagai unit kerja di dalam dan luar negeri secara langsung maupun virtual. Hery menekankan bahwa ketahanan BRI selama ini bersandar pada disiplin pengelolaan risiko, integritas, dan kepercayaan masyarakat yang diwariskan antar generasi, bukan semata pada besarnya aset atau luasnya jaringan layanan."
+  ],
+  "fotoAdegan": "A farmer carrying a basket of fresh produce through a rural market alley in Indonesia, early morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/21/6b2936c7a3db4-peringatan-hari-ulang-tahun-bri-ke-131-tahun_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari berita ini sebetulnya hanya soal usia dan narasi institusional, bukan angka bisnis baru. BRI genap 131 tahun pada 16 Desember 2026, dan manajemen menegaskan kembali fokus ke pembiayaan usaha ultra mikro serta transformasi digital, tapi tidak ada data baru soal penyaluran kredit, laba, atau kinerja Holding Ultra Mikro yang diumumkan dalam acara ini. Yang punya kepentingan di sini adalah nasabah usaha mikro dan kecil yang selama ini jadi target layanan BRI, juga pemegang saham BBRI yang biasanya menilai bank ini dari rasio kredit macet dan pertumbuhan laba, bukan dari seremoni ulang tahun. Untuk melihat apakah komitmen 'tumbuh berkelanjutan' ini punya wujud nyata, yang perlu ditunggu adalah laporan keuangan kuartal berikutnya dan data pertumbuhan kredit UMKM yang biasa dirilis BRI setiap triwulan.",
+  "imageV": "mxxew83r"
+ },
+ {
   "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
   "category": "Aksi Korporasi",
   "title": "CRAB [Gugat] Bank Mandiri Soal Dugaan 54 Cek Tanda Tangan Palsu",
@@ -550,7 +577,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang sebenarnya berubah di sini bukan peringkatnya, yang tetap bertahan di BBB+, melainkan arah pandangan jangka pendeknya. Sebelum afirmasi ini keluar, R&I sudah menurunkan outlook dari positif menjadi stabil, artinya peluang kenaikan peringkat dalam waktu dekat sudah mengecil lebih dulu, dan afirmasi kali ini hanya mengonfirmasi posisi itu, bukan membukanya kembali. Yang terdampak langsung adalah pemerintah dan perusahaan yang menerbitkan surat utang ke investor asing, karena peringkat seperti ini jadi salah satu acuan investor menentukan bunga pinjaman yang mereka minta. R&I sendiri memproyeksikan defisit transaksi berjalan, yakni kondisi saat uang yang keluar untuk membayar kebutuhan ke luar negeri lebih besar dari yang masuk, bakal melebihi 1 persen dari ukuran ekonomi Indonesia pada 2026 akibat kenaikan harga minyak dunia, sehingga yang perlu dipantau berikutnya adalah apakah tekanan harga minyak itu terus membesar atau mereda di data neraca dagang dan transaksi berjalan pada kuartal-kuartal mendatang.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
@@ -832,7 +859,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret ada dua: transaksi dagang dan investasi Indonesia-Hong Kong kini bisa diselesaikan langsung pakai Rupiah atau Renminbi lewat 17 bank ACCD di Indonesia dan 19 di Hong Kong, dan warga Hong Kong bisa belanja di merchant QRIS lewat layanan FPS x UnionPay yang baru jalan 14 Desember 2026. Yang terdampak langsung adalah eksportir-importir serta bank yang ditunjuk sebagai ACCD, dan belakangan turis Hong Kong yang belanja di Indonesia. Skema ini melanjutkan pola BI memperluas transaksi mata uang lokal yang sebelumnya sudah berjalan dengan Tiongkok, Jepang, Malaysia, dan beberapa mitra dagang lain, jadi langkah dengan Hong Kong ini bagian dari tren yang sama, bukan terobosan baru. Yang masih perlu dipantau adalah data realisasi transaksi lewat skema ini, sebab meresmikan kerangka kerja tidak otomatis berarti bank dan pelaku usaha langsung ramai memakainya.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",

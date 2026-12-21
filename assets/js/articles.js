@@ -58,6 +58,40 @@ var ARTICLES = [
   "imageV": "mxxj0asd"
  },
  {
+  "slug": "public-expose-bsml-28-desember-target-pendapatan-naik-20-di-2027",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BSML 28 Desember: [Target] Pendapatan Naik 20% di 2027",
+  "deck": "BSML menyampaikan materi Public Expose Tahunan ke BEI untuk acara 28 Desember 2026, memuat kinerja 9 bulan 2026 dan target pertumbuhan pendapatan 20 persen pada 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T23:32:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BSML_E003_0e3c65a8-71f4-4c1a-805d-7662e1581f0b-20261221233226.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BSML",
+  "tags": [
+   "BSML",
+   "Public Expose",
+   "Pelayaran",
+   "Kinerja Keuangan"
+  ],
+  "body": [
+   "PT Bintang Samudera Mandiri Lines Tbk (BSML) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat bernomor 109/DIR-BSML/XII/2026 tanggal 17 Desember 2026, yang ditandatangani Pramayari Hardian D. selaku Corporate Secretary. Penyampaian ini untuk memenuhi kewajiban keterbukaan informasi menjelang pelaksanaan Public Expose Tahunan yang dijadwalkan pada Senin, 28 Desember 2026.",
+   "Materi yang dilampirkan memuat kinerja sembilan bulan 2026: pendapatan tercatat Rp54,96 miliar, turun 9 persen dibanding periode sama 2025. Namun segmen freight charter, yaitu kontrak angkut per muatan tanpa menambah kapal milik, justru melonjak 48 persen menjadi Rp44,36 miliar dari Rp29,89 miliar dan menyumbang 81 persen dari total pendapatan. Laba usaha turun 54 persen menjadi Rp3,61 miliar, sementara laba bersih turun tipis 6 persen menjadi Rp2,12 miliar dari Rp2,25 miliar. Kuartal III menjadi penopang utama dengan pendapatan Rp30,26 miliar, setara 55 persen dari total sembilan bulan.",
+   "Untuk setahun penuh 2026, Perseroan memperkirakan (angka belum diaudit) pendapatan Rp66,5 miliar dengan volume angkutan 893.943 metrik ton, didorong proyek transhipment di Sumatera dan long towing yang bersama-sama menyumbang 63 persen pendapatan. Untuk 2027, BSML menargetkan pertumbuhan pendapatan 20 persen lewat skenario moderat dengan volume 1,71 juta metrik ton, 221 trip, dan 8 kapal. Perseroan juga menganggarkan Rp31,5 miliar untuk armada dan operasi 2027, termasuk Rp27,7 miliar untuk docking delapan dari sepuluh kapal milik sendiri sepanjang tahun. Materi ini turut membandingkan kinerja BSML dengan emiten pelayaran sejenis seperti TPMA, HAIS, dan IPCM yang labanya anjlok 33 hingga 80 persen akibat tekanan produksi batu bara, kenaikan harga solar, dan pelemahan kuota nikel pada periode yang sama."
+  ],
+  "fotoAdegan": "A tugboat towing a heavily loaded barge along a coastal shipping lane in Indonesia, deckhands checking tow lines under daylight.",
+  "takeaway": "Laporan ini netral: sinyalnya campuran, pendapatan dan laba usaha BSML turun dibanding tahun lalu, tetapi laba bersih relatif bertahan dan segmen freight charter tumbuh tajam, sementara perusahaan pelayaran sejenis justru mengalami penurunan laba yang jauh lebih dalam akibat tekanan industri yang sama. Pos yang tersentuh adalah margin laba bruto, yaitu porsi pendapatan yang tersisa setelah biaya operasional kapal, yang naik dari 31,3 persen jadi 43 persen, tanda efisiensi membaik meski volume menurun. Beban bunga juga turun 75 persen menjadi Rp0,56 miliar, mengindikasikan utang berbunga yang lebih ringan setelah Perseroan melepas tiga kapal pada September 2025 untuk mengurangi utang bank. Pelaku pasar perlu memantau Public Expose Tahunan yang digelar Senin, 28 Desember 2026, serta realisasi target pertumbuhan pendapatan 20 persen untuk 2027 dan jadwal docking delapan dari sepuluh kapal sepanjang tahun itu, yang akan menyedot anggaran Rp31,5 miliar.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 BSML"
+   }
+  ]
+ },
+ {
   "slug": "ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain",
   "category": "Energi",
   "title": "Ekonom INDEF: PHE Perlu Perluas Teknologi [Migas] ke Blok Lain",
@@ -111,6 +145,34 @@ var ARTICLES = [
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "pege-direksi-tambah-2-92-juta-saham-suara-jadi-7-46",
+  "category": "Aksi Korporasi",
+  "title": "PEGE: Direksi [Tambah] 2,92 Juta Saham, Suara jadi 7,46%",
+  "deck": "Direksi PEGE asal luar negeri, Optimus Vision Global Pte Ltd, menambah 2.922.900 saham lewat delapan transaksi pada 18 Desember 2026, hak suara naik dari 7,38% menjadi 7,46%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T22:03:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9704-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PEGE",
+  "tags": [
+   "PEGE",
+   "laporan kepemilikan saham",
+   "direksi",
+   "Panca Global Kapital"
+  ],
+  "body": [
+   "Optimus Vision Global Pte Ltd, direksi berkewarganegaraan asing di PT Panca Global Kapital Tbk (PEGE), melaporkan penambahan kepemilikan sahamnya ke Otoritas Jasa Keuangan pada 21 Desember 2026. Jumlah saham yang dipegangnya bertambah dari 278.929.774 lembar menjadi 281.852.674 lembar, atau naik 2.922.900 lembar. Dengan tambahan itu, hak suaranya di PEGE naik dari 7,38 persen menjadi 7,46 persen.",
+   "Penambahan tersebut berasal dari delapan transaksi pembelian tidak langsung yang seluruhnya terjadi pada 18 Desember 2026, dengan harga per saham yang berbeda-beda: 415.700 saham di harga Rp110, 48.200 saham di Rp109, 45.200 saham di Rp111, 500.000 saham di Rp116, 307.500 saham di Rp113, 1.000.000 saham di Rp114, 498.700 saham di Rp115, dan 107.600 saham di Rp112. Seluruh transaksi itu berupa saham biasa dengan tujuan pembelian.",
+   "Dalam laporan itu, Optimus Vision Global Pte Ltd menyatakan bukan merupakan pihak pengendali PEGE dan tidak berencana mengambil posisi pengendali menyusul penambahan kepemilikan ini."
+  ],
+  "fotoAdegan": "Busy interior of a stock brokerage office in Jakarta, employees working at desks, muted computer monitors blurred in the background, daytime light",
+  "takeaway": "Penambahan saham oleh direksi PEGE ini tergolong netral bagi emiten, sebab nilainya hanya sekitar 1 persen dari kepemilikan Optimus Vision Global Pte Ltd sebelumnya dan hak suaranya cuma bergeser tipis dari 7,38 persen ke 7,46 persen, belum cukup besar untuk dibaca sebagai sinyal keyakinan kuat terhadap prospek perusahaan. Yang berubah di sini cuma komposisi hak suara pemegang saham perorangan, bukan jumlah total saham beredar PEGE, sehingga tidak menambah atau mengurangi laba per saham milik investor publik lainnya. Pasar biasanya memperhatikan hak suara karena itu menunjukkan seberapa besar pengaruh seorang pemegang saham dalam RUPS, meski di sini Optimus Vision menegaskan statusnya tetap bukan pengendali PEGE. Yang perlu dipantau selanjutnya adalah apakah pola pembelian bertahap seperti delapan transaksi pada 18 Desember 2026 ini berlanjut di laporan kepemilikan saham berikutnya, yang akan menunjukkan apakah ini sekadar penyesuaian kecil atau awal dari akumulasi yang lebih besar.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "supr-perpanjang-fasilitas-mufg-rp2-5-triliun-jatuh-tempo-2027",
@@ -172,6 +234,34 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah dari berita ini sebetulnya hanya soal usia dan narasi institusional, bukan angka bisnis baru. BRI genap 131 tahun pada 16 Desember 2026, dan manajemen menegaskan kembali fokus ke pembiayaan usaha ultra mikro serta transformasi digital, tapi tidak ada data baru soal penyaluran kredit, laba, atau kinerja Holding Ultra Mikro yang diumumkan dalam acara ini. Yang punya kepentingan di sini adalah nasabah usaha mikro dan kecil yang selama ini jadi target layanan BRI, juga pemegang saham BBRI yang biasanya menilai bank ini dari rasio kredit macet dan pertumbuhan laba, bukan dari seremoni ulang tahun. Untuk melihat apakah komitmen 'tumbuh berkelanjutan' ini punya wujud nyata, yang perlu ditunggu adalah laporan keuangan kuartal berikutnya dan data pertumbuhan kredit UMKM yang biasa dirilis BRI setiap triwulan.",
   "imageV": "mxxew83r"
+ },
+ {
+  "slug": "wins-direksi-nely-layanto-tambah-2-22-juta-saham-hak-suara-0-947",
+  "category": "Aksi Korporasi",
+  "title": "WINS: Direksi Nely Layanto [Tambah] 2,22 Juta Saham, Hak Suara 0,947%",
+  "deck": "Direksi WINS Nely Layanto menambah kepemilikan 2.228.200 saham lewat reinvestasi dividen, hak suara naik dari 0,898% menjadi 0,947%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T21:04:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9043-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WINS",
+  "tags": [
+   "WINS",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Wintermar Offshore Marine"
+  ],
+  "body": [
+   "Nely Layanto, anggota Direksi PT Wintermar Offshore Marine Tbk (WINS), melaporkan kepada Otoritas Jasa Keuangan pada 21 Desember 2026 bahwa kepemilikan sahamnya di perusahaan bertambah dari 40.613.172 lembar menjadi 42.841.372 lembar, naik 2.228.200 lembar. Dengan tambahan ini, hak suaranya di WINS naik dari 0,898% menjadi 0,947%.",
+   "Penambahan ini berasal dari empat transaksi pembelian tidak langsung dengan tujuan yang sama, yaitu investasi dari dana dividen. Rinciannya: 4.900 saham dibeli pada harga Rp496 dan 26.200 saham pada harga Rp498, keduanya pada 18 Desember 2026; lalu 1.968.900 saham pada harga Rp500 di tanggal yang sama; dan 228.200 saham pada harga Rp500 pada 21 Desember 2026. Seluruh transaksi berupa saham biasa dan tercatat sebagai kepemilikan tidak langsung.",
+   "Jika ditotal, kenaikan 2.228.200 lembar ini setara 5,49% dari jumlah saham yang sebelumnya dipegang Nely Layanto."
+  ],
+  "fotoAdegan": "Offshore support vessel docked at an Indonesian port at dawn, crew coiling thick mooring ropes on deck",
+  "takeaway": "Laporan ini netral bagi WINS. Arahnya memang pembelian, tetapi jumlahnya hanya menggeser hak suara pelapor dari 0,898% menjadi 0,947%, porsi yang masih sangat kecil dari total saham beredar perusahaan, dan transaksinya tampak berjalan otomatis lewat reinvestasi dividen, bukan pembelian terbuka yang mencerminkan keyakinan baru terhadap prospek perusahaan. Pos yang tersentuh hanya peta kepemilikan individu direksi, bukan struktur modal WINS secara keseluruhan: saham yang dibeli adalah saham yang sudah beredar di pasar, sehingga jumlah saham beredar perusahaan dan laba per saham tidak berubah. Yang perlu dipantau selanjutnya adalah apakah direksi atau komisaris WINS lain melaporkan transaksi reinvestasi dividen serupa dalam periode yang sama, karena kalau akumulasinya besar, pola itu baru jadi sinyal yang lebih berarti dibanding satu laporan tunggal ini.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
  },
  {
   "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
@@ -809,6 +899,87 @@ var ARTICLES = [
   "takeaway": "Transaksi ini netral bagi fundamental PICO: nilainya di bawah ambang batas transaksi material (20 persen ekuitas) dan sebagian besar dananya, Rp22,105 miliar, sudah dialokasikan sebelumnya sebagai uang muka jangka panjang sehingga bukan pengeluaran kas baru yang membebani. Yang berubah di neraca adalah aset tetap bertambah lewat mesin, moulding, dan bangunan pabrik, sementara pos uang muka jangka panjang berkurang karena direalisasikan, dan utang dagang bertambah Rp8,2 miliar yang akan menyedot kas secara bertahap sampai lunas. Perlu dicatat juga salah satu penjual, PT Prajamita Internusa, adalah distributor produk steel drum milik PICO sendiri, sehingga transaksi ini tergolong transaksi dengan pihak afiliasi meski perusahaan menyatakan tidak ada benturan kepentingan. Yang perlu dipantau berikutnya adalah pelunasan utang dagang tersebut hingga Oktober 2027 dan apakah penambahan kapasitas produksi drum plastik benar-benar terealisasi dalam kinerja laba PICO ke depan.",
   "sentimen": "netral",
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi - Pembelian Aset"
+ },
+ {
+  "slug": "penurunan-modal-dmlp-rp40-miliar-best-terima-rp4-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Penurunan Modal DMLP Rp40 Miliar: BEST [Terima] Rp4 Miliar",
+  "deck": "DMLP memangkas modal disetor dari Rp857,76 miliar menjadi Rp817,76 miliar. BEST yang memegang 10% saham menerima pengembalian Rp4 miliar tanpa ada perubahan porsi kepemilikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:31:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BEST_E019_0656578b-d675-4556-9dd3-5cade70db5f8-20261221163112.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BEST",
+  "tags": [
+   "BEST",
+   "DMLP",
+   "penurunan modal",
+   "fakta material"
+  ],
+  "body": [
+   "PT Bekasi Fajar Industrial Estate Tbk (BEST) melaporkan bahwa pemegang saham PT DMLP, perusahaan tempat BEST melakukan penyertaan saham sebesar 10%, menyetujui penurunan modal ditempatkan dan disetor DMLP pada 21 Desember 2026. Modal DMLP turun dari semula Rp857,76 miliar menjadi Rp817,76 miliar, atau berkurang Rp40 miliar. Penurunan dilakukan secara proporsional terhadap seluruh pemegang saham DMLP, sehingga komposisi kepemilikan tidak berubah dan porsi BEST tetap 10%.",
+   "Dari penurunan modal tersebut, BEST menerima pengembalian modal disetor sebesar Rp4 miliar, sesuai dengan porsi kepemilikannya di DMLP. Dalam surat keterbukaan yang ditandatangani Sekretaris Perusahaan BEST, Herdian, perseroan menegaskan bahwa aksi korporasi di tingkat DMLP ini tidak membawa dampak terhadap kegiatan operasional, hukum, maupun kelangsungan usaha BEST. Perseroan juga menyatakan akan menyampaikan keterbukaan lanjutan apabila ada informasi material lain terkait DMLP di kemudian hari."
+  ],
+  "fotoAdegan": "Aerial view of warehouse rooftops and access roads inside a large industrial estate, soft late afternoon light",
+  "takeaway": "Laporan ini netral bagi BEST: dana yang diterima hanya Rp4 miliar dan porsi kepemilikannya di DMLP tidak berubah sama sekali, jadi tidak ada sinyal penguatan atau pelemahan posisi strategis perseroan. Yang tersentuh adalah pos penyertaan saham dan arus kas BEST, yaitu nilai investasi BEST di DMLP yang tercatat di neraca akan sedikit mengecil mengikuti penurunan modal DMLP, sementara kas BEST bertambah Rp4 miliar dari pengembalian tersebut, dan pelaku pasar memperhatikan pos semacam ini karena mencerminkan cara perseroan mengelola portofolio penyertaan di luar bisnis inti kawasan industrinya. Dokumen ini tidak menyebut tenggat atau agenda lanjutan selain komitmen perseroan untuk menerbitkan keterbukaan baru jika ada perubahan informasi material terkait DMLP ke depan, jadi itulah yang perlu dipantau berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penurunan modal ditempatkan dan disetor pada PT DMLP, perusahaan tempat Perseroan melakukan penyertaan saham sebesar 10%"
+ },
+ {
+  "slug": "ship-jawab-permintaan-bursa-17-desember-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "SHIP Jawab Permintaan Bursa 17 Desember: [Tak Ada] Fakta Material",
+  "deck": "Manajemen SHIP menyatakan tidak ada fakta material atau rencana aksi korporasi yang memicu lonjakan volatilitas transaksi sahamnya, merespons permintaan penjelasan BEI tertanggal 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:14:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SHIP_E023A_f8af7f73-cfee-4046-8df9-8c3b8a79b0ed-20261221161425.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SHIP",
+  "tags": [
+   "SHIP",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "body": [
+   "PT Sillo Maritime Perdana Tbk (SHIP) menjawab surat Bursa Efek Indonesia No. S-15859/BEI.PP3/12-2026 tanggal 17 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Dalam surat tanggapan bernomor 046/SMP/CORSEC/XII/2026 yang diterbitkan 21 Desember 2026, manajemen menyatakan sepanjang pengetahuannya tidak ada informasi atau fakta material yang dapat mempengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan ketentuan POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E butir III.2.1 dan IV.2.1. Perseroan juga menegaskan tidak ada kejadian atau fakta lain yang belum diungkapkan ke publik yang dapat mempengaruhi harga saham maupun kelangsungan usahanya.",
+   "Soal kemungkinan ada pihak tertentu yang bertransaksi dalam jumlah besar, perseroan menjawab tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Untuk rencana aksi korporasi, manajemen menyatakan belum ada rencana dalam tiga bulan ke depan yang dapat berakibat terhadap status pencatatan sahamnya di bursa, meski tidak menutup kemungkinan mengambil aksi korporasi jika ada peluang pengembangan usaha yang mensyaratkannya. Ditanya dua kali dengan pertanyaan yang sama soal rencana pemegang saham utama terkait kepemilikan sahamnya, jawaban perseroan juga sama: pemegang saham utama belum punya rencana tertentu atas sahamnya di SHIP. Surat ini ditandatangani oleh Anastasia Xenia atas nama manajemen perseroan.",
+   "Surat tanggapan ini murni berisi bantahan standar yang wajib disampaikan emiten setiap kali Bursa mengirim permintaan penjelasan atas pergerakan harga saham yang dianggap tidak wajar. Tidak ada angka transaksi, nama pembeli atau penjual, maupun data harga yang diungkapkan dalam dokumen ini."
+  ],
+  "fotoAdegan": "Crew members checking mooring lines on a cargo ship docked at a busy Indonesian port terminal, early morning haze.",
+  "takeaway": "Laporan ini netral bagi SHIP: isinya murni bantahan standar bahwa tidak ada informasi tersembunyi, bukan pengumuman yang mengubah kondisi keuangan atau operasional perseroan. Jawaban ini tidak menyentuh pos kinerja apa pun seperti ekuitas, arus kas, atau jumlah saham beredar, karena intinya hanya memastikan ke publik bahwa lonjakan atau penurunan harga saham belakangan ini tidak dipicu oleh aksi korporasi, perubahan kepemilikan pemegang saham utama, atau informasi material yang belum diumumkan. Bagi pelaku pasar, ini berarti pergerakan harga saham SHIP kemungkinan besar murni didorong sentimen atau spekulasi jual beli di pasar, bukan perubahan fundamental perusahaan. Yang perlu dipantau selanjutnya adalah apakah Bursa akan mengeluarkan status Unusual Market Activity (UMA) secara resmi untuk SHIP, dan apakah perseroan benar akan mengumumkan aksi korporasi baru jika peluang usaha yang disinggung dalam jawaban nomor lima itu terealisasi, karena dokumen ini sendiri tidak mencantumkan tanggal atau rencana konkret ke depan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pmhmetd-i-inet-target-ftth-mundur-ke-akhir-2031",
+  "category": "Aksi Korporasi",
+  "title": "PMHMETD I INET: Target FTTH [Mundur] ke Akhir 2031",
+  "deck": "INET menggeser target penyelesaian jaringan FTTH 2 juta homepass di Bali dan Lombok dari akhir 2027 menjadi akhir 2031, akibat kendala pengadaan perangkat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:11:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_9791faa4-0d1c-43cc-8e43-4ab56e17dab3-20261221161126.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INET",
+  "tags": [
+   "INET",
+   "PMHMETD I",
+   "FTTH",
+   "realisasi dana"
+  ],
+  "body": [
+   "PT Sinergi Inti Andalan Prima Tbk (INET) melaporkan perubahan target waktu penggunaan dana hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I) atau rights issue pertamanya. Keputusan ini ditetapkan perseroan pada 12 Oktober 2026 dan baru dilaporkan ke Bursa Efek Indonesia pada 21 Desember 2026, ditandatangani Direktur Utama Muhammad Arif.",
+   "PMHMETD I tersebut sudah memperoleh pernyataan efektif dari Otoritas Jasa Keuangan sejak 22 Desember 2025. Dalam prospektusnya, dana itu dialokasikan untuk membangun jaringan Fiber To The Home (FTTH) sebanyak 2.000.000 homepass di Pulau Bali dan Pulau Lombok, dengan target rampung akhir 2027. Perseroan kini mengubah target itu menjadi akhir 2031, mundur empat tahun, dengan alasan kendala pengadaan perangkat yang dipengaruhi dinamika geopolitik dunia. Perseroan menegaskan tujuan dana, lokasi proyek, dan jumlah homepass tidak berubah, hanya jadwal penyelesaiannya yang digeser.",
+   "Perseroan menyatakan perubahan jadwal ini tidak menimbulkan dampak material yang merugikan terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya. INET juga menyebut akan tetap menyampaikan laporan realisasi penggunaan dana PMHMETD I sesuai Peraturan OJK Nomor 40 Tahun 2025, dan menyatakan tetap berupaya menyelesaikan pembangunan lebih cepat dari target baru tersebut."
+  ],
+  "fotoAdegan": "Fiber optic technicians installing cable lines on utility poles near palm trees in a tropical Indonesian neighborhood, afternoon light.",
+  "takeaway": "Laporan ini condong negatif bagi INET, karena menegaskan proyek jaringan internet yang didanai dari rights issue mundur empat tahun, dari target akhir 2027 menjadi akhir 2031, akibat kendala pengadaan perangkat yang dipicu situasi geopolitik global. Yang tersentuh bukan ekuitas atau jumlah saham beredar, sebab dana rights issue itu sudah lebih dulu terkumpul, melainkan proyeksi pendapatan dari jaringan internet rumah baru: homepass adalah satuan untuk menghitung berapa rumah yang bisa disambungkan ke jaringan fiber optic, dan makin lama jaringan itu rampung, makin lama pula pendapatan dari pelanggan baru itu mengalir ke kas perusahaan. Perseroan sendiri menyebut perubahan ini tidak berdampak merugikan material saat ini, tetapi klaim itu baru benar-benar teruji lewat laporan keuangan mendatang. Yang perlu dipantau adalah laporan realisasi penggunaan dana PMHMETD I berikutnya yang wajib disampaikan INET sesuai POJK 40/2025, serta apakah target baru akhir 2031 ini bertahan atau kembali mundur seperti yang sudah terjadi sekali.",
+  "sentimen": "negatif",
+  "peristiwa": "right-issue",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material – Perubahan Target WaktuPenggunaan Dana Hasil PMHMETD I"
  },
  {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
@@ -25885,8 +26056,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-dmmx-12-januari-2027-pendaftaran-tutup-18-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB DMMX 12 Januari 2027: [Pendaftaran] Tutup 18 Desember",
-  "deck": "Digital Mediatama Maxima (DMMX) menjadwalkan RUPSLB pada 12 Januari 2027; pendaftaran pemegang saham yang berhak hadir ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "title": "RUPSLB DMMX 12 Januari 2027: [Agenda] Ubah Direksi-Komisaris",
+  "deck": "Pemanggilan resmi RUPSLB DMMX terbit 21 Desember 2026 sesuai jadwal, mengungkap agenda tunggal: perubahan susunan direksi dan/atau komisaris. Rapat digelar 12 Januari 2027 di Jakarta.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T14:29:42",
@@ -25896,33 +26067,36 @@ var ARTICLES = [
   "tags": [
    "DMMX",
    "RUPSLB",
-   "Digital Mediatama Maxima",
-   "RUPS"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "PT Digital Mediatama Maxima Tbk (DMMX) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 15.00 WIB, di Mangkuluhur City Tower One Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Jumat, 18 Desember 2026 pukul 16.00 WIB, atau pemilik saham di sub rekening KSEI pada penutupan perdagangan di Bursa Efek Indonesia pada tanggal yang sama. Pemanggilan resmi yang memuat agenda rapat akan diterbitkan melalui situs BEI, situs KSEI, dan situs perusahaan pada 21 Desember 2026.",
-   "Rapat ini akan digelar secara elektronik melalui aplikasi eASY.KSEI, dengan fasilitas e-proxy dan e-voting yang memungkinkan pemegang saham memberikan kuasa dan memberikan suara tanpa hadir fisik. Aplikasi tersebut akan dibuka sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, tepatnya hingga pukul 12.00 WIB pada 11 Januari 2027.",
-   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Usulan harus diajukan secara tertulis kepada Direksi paling lambat tujuh hari sebelum tanggal pemanggilan, oleh satu pemegang saham atau lebih yang bersama-sama mewakili sedikitnya 1/20 dari total saham dengan hak suara, disertai alasan dan bahan usulan, serta tidak bertentangan dengan peraturan yang berlaku. Surat pengumuman ini ditandatangani oleh Direktur Utama Budiasto Kusuma dan merujuk pada surat sebelumnya bernomor 094/CORP-DMMX/XI/2026."
+   "PT Digital Mediatama Maxima Tbk (DMMX) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 21 Desember 2026, tepat sesuai jadwal yang sebelumnya diumumkan. Pemanggilan ini sekaligus menyingkap agenda rapat yang sebelumnya belum diketahui publik, yaitu perubahan susunan anggota Direksi dan/atau Dewan Komisaris Perseroan.",
+   "Dokumen yang terbit adalah versi koreksi atas surat pemanggilan sebelumnya bernomor 103/CORP-DMMX/XII/2026 yang juga diterbitkan pada tanggal yang sama. Perseroan tidak merinci apa yang dikoreksi, namun jadwal dan agenda rapat dalam dokumen ini tetap sama.",
+   "RUPSLB akan digelar pada Selasa, 12 Januari 2027 pukul 15.00 WIB di Mangkuluhur City Tower One Lantai 18, Jalan Gatot Subroto Kavling 1-3, Jakarta Selatan, serta secara elektronik melalui aplikasi eASY.KSEI dengan fasilitas e-proxy dan e-voting. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau di sub rekening KSEI per Jumat, 18 Desember 2026.",
+   "Rencana RUPSLB ini pertama kali diumumkan DMMX pada 4 Desember 2026, saat itu tanpa agenda, dengan janji bahwa agenda lengkap baru akan terungkap lewat pemanggilan resmi pada 21 Desember 2026, persis seperti yang kini terjadi.",
+   "Dalam penjelasan mata acara, Perseroan hanya menyebut bahwa perubahan susunan Direksi dan/atau Dewan Komisaris dilakukan sesuai Anggaran Dasar Perseroan dan peraturan Otoritas Jasa Keuangan, tanpa mencantumkan nama-nama yang diusulkan untuk masuk atau keluar dari jajaran tersebut."
   ],
   "fotoAdegan": "Modern glass office tower in Jakarta's business district photographed from street level under a clear afternoon sky.",
-  "takeaway": "Pengumuman ini sendiri netral bagi DMMX, sebab isinya baru soal jadwal dan tata cara, belum memuat agenda atau keputusan apa pun yang akan diambil. Yang perlu diperhatikan pemegang saham adalah bahwa agenda rapat baru akan terungkap lewat surat pemanggilan resmi, dan agenda itulah yang nanti menentukan apakah RUPSLB ini menyentuh hal-hal mendasar seperti perubahan struktur modal, jumlah saham beredar, atau susunan direksi dan komisaris, karena RUPSLB biasanya memang dipakai untuk keputusan di luar agenda rutin tahunan. Bagi yang ingin memberikan suara, batas waktunya ketat: harus sudah tercatat sebagai pemegang saham per 18 Desember 2026, sementara usulan mata acara dari pemegang saham harus masuk paling lambat tujuh hari sebelum pemanggilan pada 21 Desember 2026. Yang paling layak dipantau selanjutnya adalah isi surat pemanggilan resmi pada 21 Desember 2026, karena di situlah agenda sebenarnya baru akan terlihat.",
+  "takeaway": "Pemanggilan ini netral bagi DMMX, sebab agenda yang diumumkan hanya menyebut rencana perubahan susunan Direksi dan/atau Dewan Komisaris tanpa nama atau alasan spesifik, sehingga belum ada indikasi apakah perubahan itu menguntungkan atau merugikan perusahaan. Yang tersentuh di sini adalah tata kelola perusahaan, bukan pos keuangan seperti ekuitas, arus kas, atau jumlah saham beredar, namun pelaku pasar tetap memperhatikan pergantian direksi dan komisaris karena merekalah yang menentukan arah strategi dan kebijakan operasional perusahaan ke depan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPSLB pada 12 Januari 2027, saat nama-nama yang diusulkan untuk mengisi jabatan direksi dan komisaris seharusnya mulai terungkap dan diputuskan oleh pemegang saham.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-18",
-    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-21",
-    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
-   },
-   {
     "tanggal": "2027-01-12",
     "acara": "RUPSLB digelar di Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T16:38:35",
+    "ringkas": "Pemanggilan resmi RUPSLB DMMX terbit 21 Desember 2026, mengungkap agenda tunggal: perubahan susunan direksi dan/atau komisaris.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DMMX_E002_7953ab9d-4fc6-4190-b8d1-38a0d58c3844-20261221163836.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-21T16:38:35"
  },
  {
   "slug": "mpro-jawab-bursa-soal-volatilitas-saham-tak-ada-fakta-material",
@@ -62155,8 +62329,8 @@ var ARTICLES = [
  {
   "slug": "bmhs-jadwalkan-rupslb-pada-17-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB BMHS 17 Desember: [Agenda] Rombak Susunan Pengurus",
-  "deck": "Pemanggilan resmi RUPSLB BMHS terbit 25 November 2026, mengungkap agenda tunggal rapat 17 Desember: persetujuan perubahan susunan direksi dan komisaris.",
+  "title": "RUPSLB BMHS 17 Desember: Ivan Rizal Sini Jadi [Direktur Utama]",
+  "deck": "RUPSLB BMHS 17 Desember resmi menyetujui perombakan direksi-komisaris: Ivan Rizal Sini pindah dari Komisaris Utama jadi Direktur Utama, disetujui 99,9999986 persen suara.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T18:18:31",
@@ -62166,17 +62340,17 @@ var ARTICLES = [
   "tags": [
    "BMHS",
    "RUPSLB",
-   "Bundamedik",
-   "Pengurus"
+   "Direksi",
+   "Komisaris"
   ],
   "body": [
-   "PT Bundamedik Tbk (BMHS) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 25 November 2026. Pemanggilan ini sekaligus membuka agenda yang sebelumnya belum diumumkan: satu-satunya mata acara RUPSLB adalah persetujuan perubahan susunan pengurus perseroan, tanpa menyebut nama direksi atau komisaris yang akan masuk atau keluar.",
-   "RUPSLB akan digelar Kamis, 17 Desember 2026 pukul 10.00 WIB di Auditorium BMHS-Diagnos Tower. Pemegang saham yang berhak hadir dan memberi suara adalah yang namanya tercatat di Daftar Pemegang Saham Perseroan atau dalam penitipan kolektif KSEI sampai dengan 24 November 2026 pukul 16.00 WIB, sesuai dengan batas pencatatan yang sudah diumumkan sejak surat pemberitahuan rencana rapat pada 10 November 2026.",
-   "Rapat dibantu oleh notaris Jose Dima Satria, S.H., M.Kn dan Biro Administrasi Efek PT Datindo Entrycom. Perseroan menganjurkan pemegang saham memberi suara lewat eASY.KSEI, baik hadir elektronik maupun memberikan kuasa elektronik (e-Proxy) kepada Datindo Entrycom sebagai penerima kuasa independen, atau menggunakan surat kuasa konvensional yang formulirnya tersedia di situs perseroan.",
-   "Bahan mata acara rapat dapat diakses di situs resmi BMHS dan situs Akses KSEI sejak tanggal pemanggilan ini hingga hari pelaksanaan rapat. Perseroan menegaskan tidak mengirim undangan tersendiri kepada pemegang saham, sehingga iklan pemanggilan ini berlaku sebagai undangan resmi bagi seluruh pemegang saham."
+   "RUPSLB BMHS yang digelar Kamis, 17 Desember 2026 di Auditorium BMHS-Diagnos Tower resmi menyetujui perombakan susunan direksi dan dewan komisaris perseroan. Rapat dihadiri pemegang saham yang mewakili 7.244.009.776 saham atau 84,2 persen dari seluruh saham berhak suara, dan seluruh usulan disetujui dengan 7.244.009.676 suara setuju atau 99,9999986 persen, berbanding 100 suara menolak.",
+   "Perubahan paling mencolok ada pada posisi Ivan Rizal Sini, yang sebelumnya menjabat Komisaris Utama, kini diangkat sebagai Direktur Utama perseroan untuk masa jabatan sampai 17 Desember 2031. Kursi Wakil Komisaris Utama yang ditinggalkan Shubhasish Chatorraj, yang mengundurkan diri, diisi oleh Krestijanto Pandji, sementara Batara Imanuel Sirait masuk sebagai komisaris baru. Di jajaran direksi, Agus Heru Darjono diangkat sebagai direktur baru dengan masa jabatan sampai 30 Mei 2029.",
+   "Dengan keputusan ini, susunan direksi BMHS kini terdiri dari Ivan Rizal Sini sebagai Direktur Utama, serta Agus Heru Darjono, Emilia Rouli, dan Cuncun Wijaya sebagai direktur. Dewan komisaris terdiri dari Mesha Rizal Sini sebagai Komisaris Utama, Krestijanto Pandji sebagai Wakil Komisaris Utama, Batara Imanuel Sirait sebagai komisaris, serta Retno Marsudi dan Arianti Anaya sebagai komisaris independen.",
+   "Keputusan ini merupakan hasil dari RUPSLB yang agendanya sudah diumumkan lewat pemanggilan resmi pada 25 November 2026. Saat itu perseroan hanya menyebutkan agenda tunggal berupa persetujuan perubahan susunan pengurus, tanpa mengungkap nama yang akan masuk atau keluar. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat di Daftar Pemegang Saham Perseroan sampai dengan 24 November 2026 pukul 16.00 WIB."
   ],
   "fotoAdegan": "Exterior view of a modern multi-story hospital building in Jakarta, parked cars in the foreground, soft midday sunlight.",
-  "takeaway": "Pemanggilan ini netral bagi BMHS: agendanya memang mengungkap bahwa RUPSLB 17 Desember akan membahas perubahan susunan pengurus, tapi dokumen tidak menyebut nama yang akan masuk atau keluar sehingga dampaknya terhadap arah bisnis belum bisa dinilai. Perubahan pengurus menyentuh sisi tata kelola dan kepemimpinan strategis perusahaan, bukan langsung pos keuangan seperti ekuitas atau arus kas, tapi pelaku pasar tetap memperhatikannya karena pergantian direksi atau komisaris bisa mengubah arah strategi dan kebijakan perusahaan ke depan. Yang perlu dipantau adalah hasil RUPSLB pada 17 Desember 2026, saat nama-nama yang diusulkan masuk atau keluar dari jajaran direksi dan komisaris akan diumumkan dan disahkan secara resmi.",
+  "takeaway": "Perombakan pengurus ini netral bagi kinerja BMHS: keputusannya nyaris bulat didukung 99,9999986 persen suara dari pemegang saham yang hadir, jadi tidak ada tanda perpecahan di internal pemegang saham, tapi pergantian ini juga tidak langsung mengubah angka di laporan keuangan perseroan. Yang bergeser adalah pucuk kepemimpinan dan tata kelola, Ivan Rizal Sini yang sebelumnya mengawasi manajemen sebagai Komisaris Utama kini turun tangan langsung memimpin operasional sebagai Direktur Utama, sementara kursi komisaris yang ditinggalkannya diisi Krestijanto Pandji dan Batara Imanuel Sirait. Pelaku pasar memperhatikan pergantian semacam ini karena arah strategi dan kebijakan perusahaan bisa berubah mengikuti siapa yang memegang kendali, meski dampaknya baru akan terlihat dari kinerja operasional ke depan, bukan dari rapat ini sendiri. Yang perlu dipantau berikutnya adalah proses pendaftaran resmi perubahan susunan pengurus ke Kementerian Hukum, serta kinerja BMHS pada kuartal-kuartal awal di bawah kepemimpinan Ivan Rizal Sini sebagai Direktur Utama, mengingat masa jabatan jajaran baru ini berlaku hingga 17 Desember 2031.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -62184,17 +62358,27 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB BMHS terbit, agendanya tunggal yakni persetujuan perubahan susunan direksi dan komisaris.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_BMHS_E002_6a5423f1-ed29-4275-88e3-f2bdb2dc1abc-20261125155900.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
-   }
-  ],
-  "diperbarui": "2026-11-25T15:58:58",
-  "jadwal": [
-   {
-    "tanggal": "2026-11-24",
-    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
    },
    {
+    "tanggal": "2026-12-21T16:22:19",
+    "ringkas": "RUPSLB BMHS 17 Desember resmi menyetujui pergantian direksi-komisaris: Ivan Rizal Sini jadi Direktur Utama, Krestijanto Pandji Wakil Komisaris Utama.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BMHS_E013_6776bd06-2e96-406a-b59d-5e698fe2b3fe-20261221162221.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-21T16:22:19",
+  "jadwal": [
+   {
     "tanggal": "2026-12-17",
-    "acara": "RUPSLB BMHS, agenda perubahan susunan pengurus"
+    "acara": "RUPSLB BMHS disetujui, direksi dan komisaris baru resmi menjabat"
+   },
+   {
+    "tanggal": "2029-05-30",
+    "acara": "Akhir masa jabatan Direktur Agus Heru Darjono"
+   },
+   {
+    "tanggal": "2031-12-17",
+    "acara": "Akhir masa jabatan Direktur Utama dan jajaran komisaris baru"
    }
   ],
   "peristiwa": "rups"
@@ -74394,8 +74578,8 @@ var ARTICLES = [
  {
   "slug": "pkpk-lakukan-stock-split-1-10-saham-jadi-12-miliar-lembar",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB PKPK 11 Desember: [Stock Split] 1:10, Jadwal Resmi Terbit",
-  "deck": "Keterbukaan informasi resmi stock split 1:10 PKPK terbit 9 Desember 2026, dua hari sebelum RUPSLB, dengan jadwal lengkap hingga distribusi saham baru 4 Januari 2027.",
+  "title": "Stock Split PKPK 1:10 [Disetujui], Jadwal Resmi Terbit 21 Desember",
+  "deck": "RUPSLB PKPK sahkan stock split 1:10 pada 11 Desember, jadwal resmi pelaksanaannya terbit 21 Desember dengan recording date 30 Desember dan distribusi saham baru 4 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T10:46:09",
@@ -74404,18 +74588,18 @@ var ARTICLES = [
   "emiten": "PKPK",
   "tags": [
    "PKPK",
-   "Stock Split",
+   "stock split",
    "RUPSLB",
-   "Paragon Karya Perkasa"
+   "BEI"
   ],
   "body": [
-   "PT Paragon Karya Perkasa Tbk (PKPK) menerbitkan keterbukaan informasi resmi mengenai rencana pemecahan saham (stock split) dengan rasio 1 banding 10 pada 9 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan memutuskan rencana ini pada Jumat, 11 Desember 2026. Dokumen ini melengkapi jadwal pelaksanaan yang sebelumnya hanya berupa perkiraan, termasuk pengumuman jadwal pasti melalui website Bursa Efek Indonesia (BEI) pada 21 Desember 2026 dan penghentian sementara perdagangan di pasar tunai pada 29-30 Desember 2026.",
-   "Jika disetujui RUPSLB, jumlah saham PKPK akan bertambah dari 1,2 miliar menjadi 12 miliar lembar, sementara nilai nominal per saham turun dari Rp200 menjadi Rp20. Perseroan menyebut tiga alasan: harga saham dinilai relatif tinggi sehingga perlu diturunkan agar terjangkau investor ritel, menambah likuiditas perdagangan, dan memperluas basis pemegang saham. Perubahan ini tidak mengubah modal dasar, modal ditempatkan, maupun modal disetor Perseroan dalam rupiah.",
-   "Karena saham PKPK pernah dihentikan sementara perdagangannya oleh BEI dalam rangka pengawasan pasar dalam 12 bulan sebelum pengajuan izin, Perseroan menyertakan laporan penilaian independen dari KJPP Ihot Dollar dan Raymond yang ditandatangani Sulistyawati Sendjaja. Dengan metode pendapatan (DCF) berbobot 70 persen dan metode pembanding perusahaan tercatat (GCM) berbobot 30 persen per cut-off 31 Juli 2026, nilai pasar 100 persen ekuitas Perseroan disimpulkan Rp5,89 triliun, atau Rp4.907 per saham berdasarkan jumlah saham sebelum pemecahan. BEI telah memberikan persetujuan prinsip melalui surat No. S-13394/BEI.PP3/10-2026 tanggal 23 Oktober 2026, namun persetujuan ini batal demi hukum jika RUPSLB tidak menyetujui rencana stock split.",
-   "RUPSLB akan digelar Jumat, 11 Desember 2026 di Sheraton Grand Jakarta Gandaria City Hotel, dan sah jika dihadiri minimal dua pertiga pemegang saham serta disetujui lebih dari dua pertiga suara yang hadir. Jika disetujui, jadwal lengkap menyebutkan perdagangan dengan nilai nominal lama berakhir 28 Desember 2026, perdagangan nilai nominal baru dimulai 29 Desember 2026 bersamaan dengan penghentian sementara perdagangan di pasar tunai hingga 30 Desember 2026, lalu distribusi saham baru melalui KSEI dan dimulainya kembali perdagangan di pasar tunai pada 4 Januari 2027. Pelaksanaan stock split paling lambat dilakukan 11 Januari 2027, dan Perseroan menyatakan tidak ada rencana aksi korporasi lain yang mengubah jumlah saham atau permodalan dalam enam bulan setelah tanggal efektif."
+   "RUPSLB PT Paragon Karya Perkasa Tbk (PKPK) pada 11 Desember 2026 resmi menyetujui rencana pemecahan saham (stock split) dengan rasio 1 banding 10, dan Perseroan menerbitkan keterbukaan informasi jadwal pelaksanaan lengkap pada 21 Desember 2026. Nilai nominal saham turun dari Rp200 menjadi Rp20 per saham, sementara jumlah saham beredar bertambah dari 1,2 miliar menjadi 12 miliar lembar.",
+   "Persetujuan RUPSLB tersebut telah dituangkan dalam Akta Pernyataan Keputusan Rapat Nomor 114 tanggal 11 Desember 2026, yang disahkan Menteri Hukum lewat surat tanggal 14 Desember 2026. Bursa Efek Indonesia (BEI) juga telah menyetujui pencatatan saham tambahan hasil stock split melalui surat tanggal 18 Desember 2026, melengkapi persetujuan prinsip yang sudah terbit sejak 23 Oktober 2026.",
+   "Perseroan menyebut tiga alasan pemecahan saham ini: harga saham dinilai relatif tinggi sehingga perlu diturunkan agar terjangkau investor ritel, menambah likuiditas perdagangan, dan memperluas basis pemegang saham. Perubahan ini hanya mengubah nilai nominal dan jumlah saham, tanpa mengubah modal dasar, modal ditempatkan, maupun modal disetor Perseroan dalam rupiah.",
+   "Dengan jadwal resmi yang terbit, perdagangan saham dengan nilai nominal lama akan berakhir pada 28 Desember 2026, dilanjutkan perdagangan nilai nominal baru mulai 29 Desember 2026 bersamaan dengan penghentian sementara perdagangan di pasar tunai hingga 30 Desember 2026, yang juga menjadi recording date. Saham hasil pemecahan akan didistribusikan melalui KSEI dan perdagangan di pasar tunai dibuka kembali pada 4 Januari 2027."
   ],
   "fotoAdegan": "Workers on scaffolding at a mid-rise building construction site, cranes overhead, late afternoon light in Jakarta",
-  "takeaway": "Keterbukaan informasi resmi ini tetap netral bagi fundamental Paragon Karya Perkasa, sebagaimana dinyatakan tegas dalam dokumen bahwa stock split tidak berdampak material pada kondisi keuangan maupun hukum Perseroan. Pos yang tersentuh hanya jumlah saham beredar, yang akan melonjak sepuluh kali lipat menjadi 12 miliar lembar, sehingga laba per saham, yakni laba bersih dibagi jumlah saham, otomatis mengecil meski laba total dan persentase kepemilikan pemegang saham tidak berubah. Dokumen ini juga memperjelas bahwa Perseroan tidak memiliki efek bersifat ekuitas lain yang bisa dikonversi menjadi saham, sehingga tidak ada dilusi tambahan dari sumber lain. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada Jumat, 11 Desember 2026, karena jika kuorum atau suara setuju tidak tercapai, persetujuan prinsip BEI otomatis batal, sementara jika disetujui, pengumuman jadwal pasti pelaksanaan akan terbit di website BEI paling lambat 21 Desember 2026.",
+  "takeaway": "Keterbukaan informasi ini tetap netral bagi fundamental Paragon Karya Perkasa, karena hanya menegaskan kepastian jadwal dari keputusan yang sudah disetujui pemegang saham, bukan perubahan nilai usaha atau kinerja Perseroan. Pos yang tersentuh adalah jumlah saham beredar, yang akan melonjak sepuluh kali lipat menjadi 12 miliar lembar, sehingga laba per saham, yakni laba bersih dibagi jumlah saham, otomatis mengecil meski laba total dan persentase kepemilikan pemegang saham tidak berubah. Modal dasar dan modal disetor Perseroan dalam rupiah juga tidak berubah, karena yang dipecah hanya nilai nominal per lembar saham. Yang perlu dipantau berikutnya adalah recording date pada 30 Desember 2026 dan distribusi saham baru pada 4 Januari 2027, saat pemegang saham akan melihat langsung saldo saham barunya di rekening efek masing-masing.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -74423,33 +74607,35 @@ var ARTICLES = [
     "ringkas": "Dokumen resmi stock split PKPK terbit, menambahkan jadwal penghentian pasar tunai 29-30 Desember dan pengumuman jadwal pasti 21 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E019_54b1b35e-6270-4fb8-87ac-386c6aa95058-20261209160536.pdf",
     "judulIdx": "Pemecahan saham atau penggabungan saham"
-   }
-  ],
-  "diperbarui": "2026-12-09T16:05:34",
-  "jadwal": [
-   {
-    "tanggal": "2026-12-11",
-    "acara": "RUPSLB memutuskan rencana stock split"
    },
    {
+    "tanggal": "2026-12-21T16:09:10",
+    "ringkas": "RUPSLB PKPK resmi menyetujui stock split 1:10, jadwal lengkap terbit 21 Desember dengan recording date 30 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PKPK_E0X3_adb61fd5-fe01-41fe-b2b7-9fc29d2bcd36-20261221160912.pdf",
+    "judulIdx": "Stock Split"
+   }
+  ],
+  "diperbarui": "2026-12-21T16:09:10",
+  "jadwal": [
+   {
     "tanggal": "2026-12-21",
-    "acara": "Pengumuman jadwal pasti stock split di website BEI"
+    "acara": "Pengumuman jadwal pelaksanaan stock split di website BEI"
    },
    {
     "tanggal": "2026-12-28",
-    "acara": "Akhir perdagangan nilai nominal lama"
+    "acara": "Akhir perdagangan saham nilai nominal lama"
    },
    {
     "tanggal": "2026-12-29",
-    "acara": "Awal perdagangan nominal baru, mulai penghentian pasar tunai"
+    "acara": "Awal perdagangan nilai nominal baru, mulai penghentian pasar tunai"
    },
    {
     "tanggal": "2026-12-30",
-    "acara": "Akhir penghentian pasar tunai dan recording date"
+    "acara": "Recording date, akhir penghentian pasar tunai"
    },
    {
     "tanggal": "2027-01-04",
-    "acara": "Distribusi saham baru via KSEI dan perdagangan pasar tunai dimulai lagi"
+    "acara": "Distribusi saham baru via KSEI, pasar tunai dibuka lagi"
    }
   ],
   "peristiwa": "stock-split"
@@ -95720,8 +95906,8 @@ var ARTICLES = [
  {
   "slug": "pack-jelaskan-detail-akuisisi-nikel-dan-rights-issue-dalam-koreksi",
   "category": "Aksi Korporasi",
-  "title": "PACK Jelaskan Detail [Akuisisi Nikel] dan Rights Issue dalam Koreksi",
-  "deck": "Koreksi keterbukaan informasi PACK memerinci lini usaha baru, akuisisi saham Bukit Makmur Istindo Nikeltama dan Denway Development, serta rencana rights issue, tapi nilai transaksinya belum diumumkan.",
+  "title": "Rights Issue II PACK Rp8,18 Triliun [Disetujui]: Harga Rp150/Saham",
+  "deck": "RUPSLB 16 Desember menyetujui rights issue kedua PACK senilai maksimal Rp8,18 triliun, harga Rp150 per saham, dananya untuk lunasi pinjaman ke EEP dan beli saham Denway Development.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "23 Oktober 2026",
   "isoDate": "2026-10-23T11:42:08",
@@ -95730,19 +95916,64 @@ var ARTICLES = [
   "emiten": "PACK",
   "tags": [
    "PACK",
-   "Rights Issue",
-   "Akuisisi Nikel",
-   "RUPSLB"
+   "Rights Issue II",
+   "RUPSLB",
+   "Denway Development"
   ],
   "body": [
-   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menerbitkan surat koreksi bernomor 007/DIR-ANHI/X/2026 atas keterbukaan informasi sebelumnya tertanggal 22 Oktober 2026. Isinya tetap memuat empat rencana aksi korporasi yang sama, yaitu perubahan kegiatan usaha, akuisisi saham PT Bukit Makmur Istindo Nikeltama, penambahan modal lewat hak memesan efek terlebih dahulu kedua (PMHMETD II), serta pembelian saham Denway Development Limited yang berstatus transaksi afiliasi. Perseroan akan meminta persetujuan pemegang saham untuk seluruh rencana ini dalam RUPSLB yang dijadwalkan pada 30 November 2026.",
-   "Perubahan kegiatan usaha yang diajukan berupa penambahan dua lini usaha penunjang, yaitu Perdagangan Besar Bijih dan Konsentrat Logam (KBLI 46721) dan Aktivitas Konsultasi Manajemen dan Bisnis Lainnya (KBLI 70209). Manajemen menyebut penambahan ini untuk mendukung sinergi dengan entitas anak di sektor nikel, PT Sumber Cahaya Raya dan PT Adhi Prakarsa Raya yang masing-masing 99 persen dimiliki PACK. Kantor Jasa Penilai Publik Kusnanto & Rekan ditunjuk sebagai penilai independen dan menyusun studi kelayakan bernomor 00196/2.0162-00/BS/02/0153/1/X/2026 tertanggal 22 Oktober 2026 menggunakan metode diskonto arus kas berdasarkan proyeksi keuangan manajemen.",
-   "Dokumen juga mencantumkan struktur permodalan PACK saat ini. Modal dasar tercatat Rp500 miliar terbagi 50 miliar saham, sementara modal ditempatkan dan disetor sebanyak 34.106.219.531 saham senilai Rp341,06 miliar per 30 September 2026, dengan PT Eco Energi Perkasa menguasai 38,50 persen, H Samsudin Andi Arsyad 20,04 persen, dan publik 41,46 persen. Dari obligasi wajib konversi (OWK) senilai 32.586.939.356 unit yang efektif sejak akhir 2025, sisa yang belum dikonversi per 20 Oktober 2026 tinggal 61.394.073 unit, sehingga total saham biasa yang sudah beredar naik menjadi 34.122.944.271 saham. Susunan direksi dan komisaris yang menyetujui rencana ini adalah Komisaris Utama Magdalena Veronika, Komisaris Independen Endang Sutisna, Direktur Utama Fu Peiwen, Direktur Wang Feng, dan Direktur Donnie Holman Partogi Manurung selaku penandatangan surat.",
-   "Dokumen yang diterima belum memuat nilai transaksi akuisisi saham PT Bukit Makmur Istindo Nikeltama maupun Denway Development Limited, begitu juga jumlah saham baru yang akan diterbitkan lewat PMHMETD II. Bagian itu disebut tercantum dalam ringkasan studi kelayakan dan laporan penilai yang belum sepenuhnya tersaji dalam kutipan dokumen ini."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Abadi Nusantara Hijau Investama Tbk (PACK) pada 16 Desember 2026 menyetujui rencana penambahan modal lewat penerbitan hak memesan efek terlebih dahulu kedua, atau PMHMETD II. Perseroan akan menerbitkan sebanyak-banyaknya 54.520.475.828 saham baru, setara sekitar 61,46 persen dari total saham setelah rights issue ini selesai. Setiap pemegang 627 saham lama berhak atas 1.000 hak memesan saham baru dengan harga pelaksanaan Rp150 per saham, sehingga dana yang bisa diraup Perseroan maksimal Rp8,18 triliun.",
+   "Dana hasil rights issue ini sudah punya tujuan jelas. Sebesar Rp1,65 triliun, setara US$93,14 juta, akan dipakai melunasi seluruh pinjaman perpetual Perseroan kepada PT Eco Energi Perkasa (EEP) berdasarkan perjanjian 14 Mei 2026. Sebesar Rp5,74 triliun lagi, setara US$324 juta, untuk membayar pembelian saham Denway Development Limited dari Hanking (Indonesia) Mining Limited sesuai perjanjian 22 Oktober 2026, salah satu dari empat rencana aksi korporasi yang sudah diumumkan PACK sejak akhir Oktober lalu. Sisa dananya dipakai sebagai modal kerja, termasuk pembelian bijih mineral untuk perdagangan.",
+   "EEP, yang saat ini menguasai 38,54 persen saham PACK, menyatakan akan menebus seluruh haknya sejumlah 20.986.841.598 saham baru dan juga bertindak sebagai pembeli siaga, membeli sisa saham yang tidak diambil pemegang saham lain sampai sebanyak-banyaknya 28.345.518.402 saham. Kewajiban itu berhenti begitu dana yang terkumpul Perseroan mencapai Rp7,39 triliun, setara US$418 juta. Kalau seluruh pemegang saham lain sama sekali tidak menebus haknya, simulasi di dokumen menunjukkan kepemilikan EEP bisa naik dari 38,54 persen menjadi 74,86 persen, sementara porsi publik turun dari 41,30 persen menjadi 16,89 persen. Pemegang saham yang tidak ikut menebus haknya akan terdilusi sampai maksimal 61,46 persen.",
+   "Rights issue ini adalah kelanjutan dari paket empat rencana aksi korporasi yang pertama kali diumumkan PACK lewat surat koreksi 22-23 Oktober 2026, yakni perubahan kegiatan usaha menambah dua lini penunjang, akuisisi saham PT Bukit Makmur Istindo Nikeltama, pembelian saham Denway Development Limited, dan PMHMETD II ini sendiri. Saat itu RUPSLB untuk menyetujui seluruh paket dijadwalkan 30 November 2026, namun dokumen terbaru dan akta notaris No. 70 mencatat RUPSLB baru benar-benar digelar dan memberi persetujuan pada 16 Desember 2026. Nilai akuisisi saham Bukit Makmur Istindo Nikeltama masih belum diumumkan dalam dokumen ini.",
+   "Jadwal berikutnya dimulai dari efektifnya pernyataan pendaftaran OJK pada 9 Februari 2027, dilanjutkan cum dan ex HMETD di pasar reguler pada 17 dan 18 Februari, pendataan pemegang saham yang berhak pada 19 Februari, pencatatan dan mulai perdagangan HMETD di Bursa Efek Indonesia pada 23 Februari, hingga akhir perdagangan pada 1 Maret dan akhir pelaksanaan penebusan pada 3 Maret 2027."
   ],
   "fotoAdegan": "Loaded nickel ore trucks queuing at an open-pit mine stockyard in Indonesia, dusty access road, overcast tropical sky",
-  "takeaway": "Laporan ini netral bagi PACK karena koreksi ini hanya merinci ulang rencana yang sudah diumumkan sehari sebelumnya, tanpa membawa angka baru soal nilai akuisisi BMIN dan Denway Development Limited atau besaran rights issue yang menentukan dampaknya ke pemegang saham. Pos yang tersentuh ke depan adalah jumlah saham beredar dan laba per saham, karena rights issue PMHMETD II berarti PACK akan menerbitkan saham baru, dan kalau jumlahnya besar, keuntungan perusahaan akan dibagi ke lebih banyak lembar saham sehingga porsi laba per saham bisa mengecil bagi pemegang saham lama yang tidak ikut menebus haknya. Ekuitas Perseroan juga akan berubah begitu modal ditempatkan baru resmi disetor. Yang perlu dipantau adalah RUPSLB pada 30 November 2026 yang akan memutuskan persetujuan seluruh rencana ini, serta penerbitan rincian nilai transaksi akuisisi dan jumlah saham rights issue yang sampai laporan ini belum diumumkan ke publik.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham minoritas PACK karena potensi dilusinya besar, sampai 61,46 persen bagi yang tidak menebus haknya, sementara sebagian besar dana yang terkumpul justru dipakai melunasi pinjaman ke pemegang saham pengendali sendiri dan membayar akuisisi yang berstatus transaksi afiliasi. Pos yang tersentuh adalah jumlah saham beredar, yang bisa membengkak dari 34,14 miliar menjadi 88,6 miliar lembar sehingga laba per saham terbagi ke lebih banyak pemegang, dan juga beban bunga ke depan yang berpotensi turun karena pinjaman ke EEP senilai Rp1,65 triliun akan lunas. Yang perlu dipantau adalah periode pelaksanaan HMETD pada 25 Februari sampai 3 Maret 2027, karena dari situ akan terlihat berapa banyak saham sisa yang akhirnya diambil EEP sebagai pembeli siaga, yang menentukan apakah kepemilikannya benar naik mendekati 74,86 persen seperti simulasi terburuk dalam dokumen ini.",
+  "sentimen": "negatif",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T16:35:18",
+    "ringkas": "RUPSLB 16 Desember menyetujui rights issue PACK Rp8,18 triliun harga Rp150/saham untuk bayar utang ke EEP dan beli saham Denway Development.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PACK_E019_0afc40a6-0c7b-431d-9f26-429dbb94213b-20261221163520.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Informasi Penting Sehubungan Dengan Penambahan Modal Dalam Rangka Penerbitan Hak Memesan Efek Terlebih Dahulu II"
+   }
+  ],
+  "diperbarui": "2026-12-21T16:35:18",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "RUPSLB menyetujui penambahan modal PMHMETD II"
+   },
+   {
+    "tanggal": "2027-02-09",
+    "acara": "Efektif pernyataan pendaftaran dari OJK"
+   },
+   {
+    "tanggal": "2027-02-17",
+    "acara": "Cum-HMETD di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-02-18",
+    "acara": "Ex-HMETD di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-02-19",
+    "acara": "Daftar pemegang saham yang berhak atas HMETD"
+   },
+   {
+    "tanggal": "2027-02-23",
+    "acara": "Pencatatan dan mulai perdagangan HMETD di BEI"
+   },
+   {
+    "tanggal": "2027-03-01",
+    "acara": "Akhir periode perdagangan HMETD"
+   },
+   {
+    "tanggal": "2027-03-03",
+    "acara": "Akhir pelaksanaan HMETD dan pembayaran pesanan tambahan"
+   }
+  ],
+  "peristiwa": "right-issue"
  },
  {
   "slug": "presiden-prabowo-targetkan-kredit-rakyat-rp400-triliun-di-2027",

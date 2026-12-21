@@ -38,6 +38,22 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484891-petambak-babel-minta-pemerintah-stabilkan-harga-udang"
  },
  {
+  "slug": "public-expose-bsml-28-desember-target-pendapatan-naik-20-di-2027",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BSML 28 Desember: [Target] Pendapatan Naik 20% di 2027",
+  "deck": "BSML menyampaikan materi Public Expose Tahunan ke BEI untuk acara 28 Desember 2026, memuat kinerja 9 bulan 2026 dan target pertumbuhan pendapatan 20 persen pada 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BSML",
+   "Public Expose",
+   "Pelayaran",
+   "Kinerja Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BSML_E003_0e3c65a8-71f4-4c1a-805d-7662e1581f0b-20261221233226.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain",
   "category": "Energi",
   "title": "Ekonom INDEF: PHE Perlu Perluas Teknologi [Migas] ke Blok Lain",
@@ -68,6 +84,22 @@ var ARTICLES = [
    "Transaksi Afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IBST_E025B_65488600-2314-4ff0-b576-64551c17ed5e-20261221230548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pege-direksi-tambah-2-92-juta-saham-suara-jadi-7-46",
+  "category": "Aksi Korporasi",
+  "title": "PEGE: Direksi [Tambah] 2,92 Juta Saham, Suara jadi 7,46%",
+  "deck": "Direksi PEGE asal luar negeri, Optimus Vision Global Pte Ltd, menambah 2.922.900 saham lewat delapan transaksi pada 18 Desember 2026, hak suara naik dari 7,38% menjadi 7,46%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PEGE",
+   "laporan kepemilikan saham",
+   "direksi",
+   "Panca Global Kapital"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9704-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -102,6 +134,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484878-131-tahun-bersama-rakyat-bri-terus-tumbuh-dan-berkontribusi-memajukan-negeri"
+ },
+ {
+  "slug": "wins-direksi-nely-layanto-tambah-2-22-juta-saham-hak-suara-0-947",
+  "category": "Aksi Korporasi",
+  "title": "WINS: Direksi Nely Layanto [Tambah] 2,22 Juta Saham, Hak Suara 0,947%",
+  "deck": "Direksi WINS Nely Layanto menambah kepemilikan 2.228.200 saham lewat reinvestasi dividen, hak suara naik dari 0,898% menjadi 0,947%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WINS",
+   "Laporan Kepemilikan Saham",
+   "Direksi",
+   "Wintermar Offshore Marine"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-9043-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "crab-gugat-bank-mandiri-soal-dugaan-54-cek-tanda-tangan-palsu",
@@ -405,6 +453,54 @@ var ARTICLES = [
    "Kapasitas Produksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PICO_E019_30085e5b-dc50-4aba-8430-b384a52dee40-20261221164615.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "penurunan-modal-dmlp-rp40-miliar-best-terima-rp4-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Penurunan Modal DMLP Rp40 Miliar: BEST [Terima] Rp4 Miliar",
+  "deck": "DMLP memangkas modal disetor dari Rp857,76 miliar menjadi Rp817,76 miliar. BEST yang memegang 10% saham menerima pengembalian Rp4 miliar tanpa ada perubahan porsi kepemilikan.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BEST",
+   "DMLP",
+   "penurunan modal",
+   "fakta material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_BEST_E019_0656578b-d675-4556-9dd3-5cade70db5f8-20261221163112.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ship-jawab-permintaan-bursa-17-desember-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "SHIP Jawab Permintaan Bursa 17 Desember: [Tak Ada] Fakta Material",
+  "deck": "Manajemen SHIP menyatakan tidak ada fakta material atau rencana aksi korporasi yang memicu lonjakan volatilitas transaksi sahamnya, merespons permintaan penjelasan BEI tertanggal 17 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SHIP",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SHIP_E023A_f8af7f73-cfee-4046-8df9-8c3b8a79b0ed-20261221161425.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmhmetd-i-inet-target-ftth-mundur-ke-akhir-2031",
+  "category": "Aksi Korporasi",
+  "title": "PMHMETD I INET: Target FTTH [Mundur] ke Akhir 2031",
+  "deck": "INET menggeser target penyelesaian jaringan FTTH 2 juta homepass di Bali dan Lombok dari akhir 2027 menjadi akhir 2031, akibat kendala pengadaan perangkat.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INET",
+   "PMHMETD I",
+   "FTTH",
+   "realisasi dana"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_9791faa4-0d1c-43cc-8e43-4ab56e17dab3-20261221161126.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6417,106 +6513,6 @@ var ARTICLES = [
    "dividen interim"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BQ_E019_995ebbb2-be7d-4611-a80e-8454afba6585-20261214091736.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-hari-ini-rp2-495-000-per-gram",
-  "category": "Bisnis",
-  "title": "Harga Emas [Antam] Hari Ini Rp2.495.000 per Gram",
-  "deck": "Harga emas Antam Senin (14/12) tercatat Rp2.495.000 per gram, dengan harga buyback Rp2.223.000 per gram menurut Logam Mulia.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/harga-emas-antam-hari-ini-rp2-495-000-per-gram.jpg",
-  "imageV": "mxmxpq49",
-  "tags": [
-   "emas antam",
-   "harga emas",
-   "logam mulia",
-   "buyback emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483574-harga-emas-antam-hari-ini-senin-14-desember-2026-1-gram-rp2495-juta"
- },
- {
-  "slug": "obligasi-konversi-atic-rp560-miliar-lunas-kewajiban-berakhir",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi Konversi ATIC Rp560 Miliar [Lunas], Kewajiban Berakhir",
-  "deck": "Anabatic Technologies melunasi pokok Obligasi Konversi 2018 senilai Rp559,99 miliar pada 11 Desember 2026, mengakhiri seluruh kewajiban terkait obligasi tersebut.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATIC",
-   "Obligasi Konversi",
-   "Anabatic Technologies",
-   "Pelunasan Utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ATIC_E019_65009a04-4b38-4d9d-9f02-57ed3debbedc-20261214073159.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemerintah-minta-perusahaan-beri-wfa-saat-nataru",
-  "category": "Ketenagakerjaan",
-  "title": "Pemerintah Minta Perusahaan Beri [WFA] Saat Nataru",
-  "deck": "Pemerintah mengimbau perusahaan swasta memberi opsi kerja dari luar kantor pada 23 Desember dan 4 Januari agar pekerja leluasa menikmati libur Natal dan Tahun Baru 2026/2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/pemerintah-minta-perusahaan-beri-wfa-saat-nataru.jpg",
-  "imageV": "mxmjrmsz",
-  "tags": [
-   "nataru",
-   "wfa",
-   "ketenagakerjaan",
-   "tahun baru 2027"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483558-libur-nataru-pemerintah-dorong-sektor-swasta-terapkan-wfa-bagi-pekerja"
- },
- {
-  "slug": "harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan",
-  "category": "UMKM",
-  "title": "Harga Kedelai Naik, Tempe Bekasi [Mengecil] demi Bertahan",
-  "deck": "Perajin tempe rumahan di Kabupaten Bekasi mengecilkan ukuran produk untuk menahan harga jual, setelah harga kedelai naik ke Rp12.000 per kilogram dalam empat bulan terakhir.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/harga-kedelai-naik-tempe-bekasi-mengecil-demi-bertahan.jpg",
-  "imageV": "mxmeevfc",
-  "tags": [
-   "tempe",
-   "harga kedelai",
-   "bekasi",
-   "umkm"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483546-perajin-tempe-di-bekasi-terpaksa-perkecil-ukuran-demi-bertahan"
- },
- {
-  "slug": "batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara",
-  "category": "Energi",
-  "title": "Batara Grup Rintis Jalur Dagang Batu Bara ke [Enam] Negara",
-  "deck": "Batara Grup meluncurkan gagasan ekspedisi pasar batu bara ke enam negara Asia Tenggara dan China, dengan skema yang menjaga produksi dan pajak tetap di Indonesia.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/batara-grup-rintis-jalur-dagang-batu-bara-ke-enam-negara.jpg",
-  "imageV": "mxm3paga",
-  "tags": [
-   "batu bara",
-   "ekspor",
-   "pertambangan",
-   "perdagangan internasional"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483537-program-ekspedisi-ini-sokong-pasar-internasional-batu-bara-indonesia"
- },
- {
-  "slug": "rans-bantah-konflik-kepentingan-kontrak-kementerian-bumn",
-  "category": "Aksi Korporasi",
-  "title": "RANS: [Bantah] Konflik Kepentingan Kontrak Kementerian-BUMN",
-  "deck": "Manajemen RANS menegaskan kerja sama dengan Kementerian dan BUMN memakai prosedur resmi, dan membantah kabar tarif Instagram Story Rp500 juta per detik, dalam konferensi pers 13 Desember 2026.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RANS",
-   "konferensi pers",
-   "konflik kepentingan",
-   "media dan hiburan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261213_RANS_E019_ec5d62a4-07ff-4d6b-bdfb-0b04866a0380-20261213220837.pdf",
   "sourceLabel": "IDX"
  }
 ];

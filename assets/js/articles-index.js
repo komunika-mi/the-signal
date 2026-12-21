@@ -5,6 +5,118 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 3,1 Juta Saham, Suara Jadi 36,23%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 3.100.800 saham lewat dua transaksi tidak langsung pada 17-18 Desember 2026, hak suaranya naik jadi 36,2262%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRTG",
+   "Saratoga Investama Sedaya",
+   "Edwin Soeryadjaya",
+   "laporan kepemilikan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-7569-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tapg-george-oetomo-tambah-150-000-saham-suara-jadi-0-2713",
+  "category": "Aksi Korporasi",
+  "title": "TAPG: George Oetomo [Tambah] 150.000 Saham, Suara Jadi 0,2713%",
+  "deck": "Direksi TAPG George Oetomo membeli 150.000 saham tidak langsung pada 16 Desember 2026 seharga Rp1.645 per saham, hak suara naik tipis ke 0,2713%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAPG",
+   "Triputra Agro Persada",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-3090-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sukuk-ijarah-inet-target-ftth-mundur-dari-2027-ke-2031",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi I INET: Target [FTTH] Juga Mundur ke Akhir 2031",
+  "deck": "INET menegaskan penundaan target 800.000 homepass FTTH di Kalimantan Barat dari akhir 2027 ke akhir 2031 turut berlaku atas dana hasil Obligasi I, setelah sebelumnya dilaporkan untuk Sukuk Ijarah I.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INET",
+   "Obligasi I",
+   "Sukuk Ijarah",
+   "FTTH"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_3846fdfc-6841-4317-bb1f-f0af06944f88-20261221155501.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "epmt-jawab-bursa-harga-turun-4-53-opsi-free-float-dikaji",
+  "category": "Aksi Korporasi",
+  "title": "EPMT Jawab Bursa: Harga Turun [4,53%], Opsi Free Float Dikaji",
+  "deck": "Saham EPMT turun ke Rp2.530 di tengah lonjakan transaksi pada 17 Desember, emiten sebut tak ada info material baru dan masih mengkaji opsi aksi korporasi untuk penuhi aturan free float.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "EPMT",
+   "Enseval Putera Megatrading",
+   "Free Float",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_EPMT_E023A_b7cea85d-1da1-49a2-9325-7133d13b4288-20261221154141.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wbsa-suntik-modal-rp82-5-miliar-ke-bil-lanjut-ke-bmi-rp80-m",
+  "category": "Aksi Korporasi",
+  "title": "WBSA [Suntik Modal] Rp82,5 Miliar ke BIL, Lanjut ke BMI Rp80 M",
+  "deck": "WBSA menambah penyertaan modal Rp82,5 miliar ke anak usaha PT BIL, yang kemudian menyuntik Rp80 miliar ke PT BMI untuk memperkuat modal kerja keduanya.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WBSA",
+   "penyertaan modal",
+   "anak usaha",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_WBSA_E019_36a97982-d634-4e9f-9afb-e4388715a5b7-20261221152836.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doid-rencana-tambang-2027-187-juta-bcm-produksi-pulih-75",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Rencana Tambang 2027 187 Juta Bcm, [Produksi] Pulih 75%",
+  "deck": "BUMA menetapkan Rencana Tambang 2027 sekitar 187 juta bcm ekuivalen, target semester I 2027 naik 12,3 persen dari 2026, seiring pemulihan produksi kuartal IV 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "rencana tambang 2027",
+   "pertambangan batu bara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_a671605a-0886-48b7-b690-74e79d0aab73-20261221143043.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inai-jelaskan-ke-bursa-free-float-turun-haiyanto-8-96",
+  "category": "Aksi Korporasi",
+  "title": "INAI Jelaskan ke Bursa: [Free Float] Turun, Haiyanto 8,96%",
+  "deck": "INAI menjelaskan ke BEI bahwa saham beredar bebas turun karena reklasifikasi kepemilikan Haiyanto 8,96%, dan mengoreksi laporan bulanan Maret-Oktober 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INAI",
+   "free float",
+   "kepemilikan saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c-20261221142545.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekspor-batu-bara-sawit-paduan-besi-wajib-lapor-via-nadi",
   "category": "Bisnis",
   "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
@@ -35,6 +147,22 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
   "sourceLabel": "Bank Indonesia"
+ },
+ {
+  "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",
+  "category": "Aksi Korporasi",
+  "title": "PSDN Paparan Publik 29 Des: [Private Placement] 1,08 Miliar Saham",
+  "deck": "PSDN berencana menerbitkan 1,08 miliar saham baru tanpa HMETD untuk restrukturisasi utang, dibahas dalam paparan publik di Hotel Millennium Jakarta, 29 Desember 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSDN",
+   "Paparan Publik",
+   "Restrukturisasi Utang",
+   "Private Placement"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PSDN_E003_ccfd723b-5459-40f9-96e4-13e81819ce06-20261221134419.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
@@ -1258,15 +1386,15 @@ var ARTICLES = [
  {
   "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Lunasi] Utang ke 6 Kreditur",
-  "deck": "RUPSLB GTRA menyetujui penerbitan 189,4 juta saham baru untuk Suzuyo & Co. seharga Rp480 per saham, dana Rp90,93 miliar dipakai melunasi utang kendaraan ke enam kreditur mulai 29 Desember 2026.",
+  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Dilusi] Free Float ke 18,18%",
+  "deck": "Perubahan keterbukaan informasi PMTHMETD GTRA mengungkap free float terdilusi ke 18,18% dan profil keuangan terbaru, rencana pelunasan utang Rp90,93 miliar tetap berjalan.",
   "date": "18 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "GTRA",
    "PMTHMETD",
-   "Suzuyo & Co.",
-   "Pelunasan Utang"
+   "Free Float",
+   "Pengendali Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_GTRA_E008_fc9a5052-3cfa-4a97-b201-9cf4223495bc-20261218145815.pdf",
   "sourceLabel": "IDX"
@@ -6396,137 +6524,6 @@ var ARTICLES = [
    "anak usaha"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NFCX_E019_ff6ebeb5-a43a-47fa-a140-4366d30666e4-20261211234037.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tebe-public-expose-laba-turun-24-pkkprl-pelabuhan-baru-terbit",
-  "category": "Aksi Korporasi",
-  "title": "TEBE Public Expose: Laba Turun 24%, [PKKPRL] Pelabuhan Baru Terbit",
-  "deck": "Materi Public Expose Tahunan TEBE: laba bersih kuartal III 2026 turun 24% jadi Rp61,98 miliar, izin pelabuhan baru di Muara Jawa terbit 9 Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TEBE",
-   "Public Expose",
-   "Kinerja Keuangan",
-   "Pelabuhan Muara Jawa"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TEBE_E003_2dd21696-cfa0-4f17-a043-092c62b68884-20261211230113.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "gotom-melissa-siska-juminto-jual-1-09-juta-saham-hak-suara-ke-0",
-  "category": "Aksi Korporasi",
-  "title": "GOTOM: Melissa Siska Juminto [Jual] 1,09 Juta Saham, Hak Suara ke 0%",
-  "deck": "Melissa Siska Juminto menjual seluruh 1.087.292 saham GOTOM miliknya pada 11 Desember 2026, hak suara turun dari 1,26% menjadi 0%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GOTOM",
-   "kepemilikan saham",
-   "repurchase agreement",
-   "hak suara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-6074-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026",
-  "category": "Perbankan",
-  "title": "Bank bjb Dukung [Penghargaan] Guru Linuhung Jabar 2026",
-  "deck": "Bank bjb turut mendukung Anugerah Guru Linuhung Jawa Barat 2026 di Bandung, sekaligus menyerahkan penghargaan program Tabungan Pelajar bjb KEJAR Istimewa.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/bank-bjb-dukung-penghargaan-guru-linuhung-jabar-2026.jpg",
-  "imageV": "mxj6rwic",
-  "tags": [
-   "bank bjb",
-   "Anugerah Guru Linuhung",
-   "Jawa Barat",
-   "Tabungan Pelajar"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483240-bank-bjb-dorong-kemajuan-pendidikan-dan-penghargaan-bagi-guru"
- },
- {
-  "slug": "tlkm-investigasi-sec-doj-transaksi-fiktif-belum-rampung",
-  "category": "Aksi Korporasi",
-  "title": "TLKM: Investigasi SEC-DOJ [Transaksi Fiktif] Belum Rampung",
-  "deck": "Telkom menjawab permintaan penjelasan BEI bahwa investigasi SEC dan DOJ atas dugaan transaksi fiktif belum bisa diprediksi waktu maupun hasilnya, sambil membentuk direktorat compliance baru.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TLKM",
-   "SEC",
-   "investigasi",
-   "tata kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TLKM_E023A_5f54d2af-9b0d-49f8-8487-de282ba0babc-20261211215939.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm",
-  "category": "UMKM",
-  "title": "Mandiri Mikro Fest 2026 Rambah [5 Kota], Dampingi 300 UMKM",
-  "deck": "Program pendampingan UMKM dari Bank Mandiri ini menjaring 1.730 pelaku usaha di lima kota dan memilih 300 untuk pelatihan, pemasaran digital, dan akses pembiayaan.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/mandiri-mikro-fest-2026-rambah-5-kota-dampingi-300-umkm.jpg",
-  "imageV": "mxj6rwz9",
-  "tags": [
-   "UMKM",
-   "Mandiri Mikro Fest 2026",
-   "Pemasaran Digital UMKM",
-   "Kredit Usaha Mikro"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483235-mandiri-mikro-fest-2026-dampingi-umkm-naik-kelas-dan-perluas-pasar-di-5-kota"
- },
- {
-  "slug": "okas-direksi-tambah-600-000-saham-hak-suara-ke-0-11",
-  "category": "Aksi Korporasi",
-  "title": "OKAS: Direksi [Tambah] 600.000 Saham, Hak Suara ke 0,11%",
-  "deck": "Direksi OKAS, Ratno Paskalis Hendrawan, menambah 600.000 saham pada 10 Desember 2026 seharga Rp117 per saham, hak suaranya naik dari 0,084% menjadi 0,11%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-4703-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur",
-  "category": "UMKM",
-  "title": "BRI Salurkan [KUR] Rp211 Triliun ke 3,98 Juta Debitur",
-  "deck": "BRI merealisasikan KUR Rp211,07 triliun kepada 3,98 juta debitur UMKM sepanjang Januari-November 2026, setara 93,81 persen dari target tahunan Rp225 triliun.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/bri-salurkan-kur-rp211-triliun-ke-3-98-juta-debitur.jpg",
-  "imageV": "mxj6rxhp",
-  "tags": [
-   "BRI",
-   "KUR",
-   "UMKM",
-   "ekonomi kerakyatan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483229-bri-salurkan-kur-rp21107-triliun-kepada-398-juta-debitur-di-pelosok-negeri"
- },
- {
-  "slug": "kredit-bni-soho-diperpanjang-plafon-jaminan-tender-rp600-m",
-  "category": "Aksi Korporasi",
-  "title": "Kredit BNI-SOHO [Diperpanjang], Plafon Jaminan Tender Rp600 M",
-  "deck": "BNI menyetujui perpanjangan dua fasilitas kredit untuk SOHO, Soho Industri Pharmasi, dan Parit Padang Global, dengan plafon jaminan tender hingga Rp600 miliar.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOHO",
-   "kredit bank",
-   "BNI",
-   "transaksi material"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SOHO_E019_80f5c082-14f6-43e5-8508-0175b23d15dc-20261211211626.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,206 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
+  "category": "Aksi Korporasi",
+  "title": "SRTG: Edwin Soeryadjaya [Tambah] 3,1 Juta Saham, Suara Jadi 36,23%",
+  "deck": "Komisaris SRTG Edwin Soeryadjaya membeli 3.100.800 saham lewat dua transaksi tidak langsung pada 17-18 Desember 2026, hak suaranya naik jadi 36,2262%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T16:01:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-7569-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRTG",
+  "tags": [
+   "SRTG",
+   "Saratoga Investama Sedaya",
+   "Edwin Soeryadjaya",
+   "laporan kepemilikan"
+  ],
+  "body": [
+   "Edwin Soeryadjaya, Dewan Komisaris PT Saratoga Investama Sedaya Tbk (SRTG), melaporkan ke Otoritas Jasa Keuangan bahwa kepemilikan sahamnya di perusahaan bertambah dari 4.910.919.690 lembar menjadi 4.914.020.490 lembar. Selisihnya 3.100.800 lembar, diperoleh lewat dua transaksi pembelian tidak langsung yang dicatat dengan jenis repurchase agreement.",
+   "Transaksi pertama sebanyak 2.365.000 saham biasa dieksekusi pada 17 Desember 2026 dengan harga Rp1.710 per saham. Transaksi kedua sebanyak 735.800 saham biasa dieksekusi pada 18 Desember 2026 dengan harga Rp1.734 per saham. Dalam laporan, Edwin mencantumkan tujuan transaksi sebagai investasi.",
+   "Dengan tambahan ini, hak suara Edwin Soeryadjaya di SRTG naik dari 36,2033 persen menjadi 36,2262 persen. Laporan ini dikirim ke OJK pada 21 Desember 2026 dengan nomor surat LK/21122026/0008/1."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's financial district, taxis passing below, late afternoon light",
+  "takeaway": "Laporan ini netral bagi Saratoga, sebab ukurannya terlalu kecil untuk dibaca sebagai sinyal: 3,1 juta saham yang dibeli hanya setara 0,06 persen dari kepemilikan Edwin Soeryadjaya sendiri. Yang bergerak di sini adalah kepemilikan pribadi seorang komisaris, bukan pos keuangan perusahaan seperti kas, utang, atau jumlah saham beredar yang dihitung investor publik untuk laba per saham. Hak suara, yaitu persentase suara yang dipegang seseorang dalam rapat pemegang saham, memang penting dipantau karena mencerminkan kuat tidaknya posisi pengendali, tapi kenaikan dari 36,2033 persen ke 36,2262 persen terlalu tipis untuk mengubah peta itu. Yang perlu dicermati berikutnya adalah apakah pembelian kecil semacam ini berulang di laporan kepemilikan selanjutnya, yang baru bisa menunjukkan pola akumulasi bertahap kalau memang terjadi.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "tapg-george-oetomo-tambah-150-000-saham-suara-jadi-0-2713",
+  "category": "Aksi Korporasi",
+  "title": "TAPG: George Oetomo [Tambah] 150.000 Saham, Suara Jadi 0,2713%",
+  "deck": "Direksi TAPG George Oetomo membeli 150.000 saham tidak langsung pada 16 Desember 2026 seharga Rp1.645 per saham, hak suara naik tipis ke 0,2713%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T15:56:27",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-3090-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAPG",
+  "tags": [
+   "TAPG",
+   "Triputra Agro Persada",
+   "laporan kepemilikan saham",
+   "direksi"
+  ],
+  "body": [
+   "Direksi PT Triputra Agro Persada Tbk (TAPG), George Oetomo, melaporkan ke Otoritas Jasa Keuangan bahwa ia membeli 150.000 saham TAPG secara tidak langsung pada 16 Desember 2026. Transaksi dilakukan lewat skema repurchase agreement dengan harga Rp1.645 per saham, dengan tujuan investasi. Dengan pembelian ini, jumlah saham biasa yang ia miliki bertambah dari 53.715.500 lembar menjadi 53.865.500 lembar.",
+   "Penambahan 150.000 saham tersebut membuat hak suara George Oetomo di TAPG naik tipis dari 0,2706 persen menjadi 0,2713 persen. Berdasarkan harga transaksi, nilai pembelian ini diperkirakan sekitar Rp246,75 juta. Pelaporan ini merupakan kewajiban keterbukaan informasi sesuai POJK Nomor 4/2024 tentang laporan kepemilikan dan perubahan kepemilikan saham oleh direksi dan komisaris perusahaan terbuka."
+  ],
+  "fotoAdegan": "Workers harvesting oil palm fruit bunches on a plantation, loading them onto a truck in tropical morning light",
+  "takeaway": "Laporan ini netral bagi TAPG, karena pembelian 150.000 saham oleh George Oetomo hanya setara 0,28 persen dari saham yang sudah ia pegang dan nyaris tidak mengubah hak suaranya, dari 0,2706 persen menjadi 0,2713 persen, sehingga terlalu kecil untuk dibaca sebagai sinyal keyakinan maupun kekhawatiran dari jajaran direksi. Transaksi ini juga tidak mengubah jumlah saham beredar TAPG secara keseluruhan, sebab pembelian terjadi di pasar sekunder lewat skema repurchase agreement, bukan penerbitan saham baru, sehingga yang berubah hanya peta kepemilikan internal perusahaan. Yang perlu dipantau berikutnya adalah apakah pembelian kecil semacam ini berlanjut pada laporan kepemilikan direksi atau komisaris TAPG lain di periode mendatang, karena akumulasi rutin oleh banyak orang dalam baru punya arti kalau jumlahnya membesar dari waktu ke waktu.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "sukuk-ijarah-inet-target-ftth-mundur-dari-2027-ke-2031",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi I INET: Target [FTTH] Juga Mundur ke Akhir 2031",
+  "deck": "INET menegaskan penundaan target 800.000 homepass FTTH di Kalimantan Barat dari akhir 2027 ke akhir 2031 turut berlaku atas dana hasil Obligasi I, setelah sebelumnya dilaporkan untuk Sukuk Ijarah I.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T15:54:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_3846fdfc-6841-4317-bb1f-f0af06944f88-20261221155501.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INET",
+  "tags": [
+   "INET",
+   "Obligasi I",
+   "Sukuk Ijarah",
+   "FTTH"
+  ],
+  "body": [
+   "PT Sinergi Inti Andalan Prima Tbk (INET) menegaskan bahwa penundaan target penyelesaian pembangunan 800.000 homepass fiber optic ke rumah pelanggan (FTTH) di Kalimantan Barat, dari akhir 2027 menjadi akhir 2031, juga berlaku untuk dana hasil Obligasi I Tahun 2026. Sebelumnya INET hanya melaporkan perubahan jadwal ini untuk Sukuk Ijarah I. Lewat surat bernomor 235/INET/BEI/XII/2026 tertanggal 21 Desember 2026, perusahaan menyampaikan laporan serupa khusus untuk pemegang Obligasi I, karena dana dari kedua instrumen itu sama-sama dipakai membiayai proyek yang sama.",
+   "Obligasi I dan Sukuk Ijarah I INET diterbitkan bersamaan dan memperoleh pernyataan efektif dari Otoritas Jasa Keuangan pada 30 Januari 2026. Dana dari keduanya dipakai membiayai anak usaha PT Garuda Prima Internetindo untuk membangun 800.000 homepass FTTH di Kalimantan Barat, dengan rincian awal 312.000 homepass pada 2026 dan 488.000 homepass pada 2027. Pada 12 Oktober 2026, perusahaan menetapkan target penyelesaian seluruh homepass itu mundur ke akhir 2031 akibat kendala pengadaan perangkat yang terdampak dinamika geopolitik dunia. Tujuan penggunaan dana, lokasi proyek, dan jumlah homepass tidak berubah, hanya target waktunya.",
+   "INET menyatakan perubahan jadwal ini tidak mengubah syarat dan ketentuan Obligasi I, termasuk jadwal dan kewajiban pembayaran bunga serta pelunasan pokok obligasi kepada pemegang obligasi. Perusahaan juga menegaskan perubahan ini tidak menimbulkan dampak material yang merugikan terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya, dan akan tetap melaporkan realisasi penggunaan dana sesuai ketentuan POJK 40/2025. Laporan ditandatangani Direktur Utama INET, Muhammad Arif."
+  ],
+  "fotoAdegan": "Technicians mounting fiber optic cable spools on a utility pole in a quiet suburban street, tropical daylight, Indonesia",
+  "takeaway": "Laporan ini tetap condong negatif bagi INET, karena menegaskan bahwa penundaan empat tahun pembangunan FTTH, dari akhir 2027 ke akhir 2031, kini resmi berlaku pula atas dana Obligasi I, bukan hanya Sukuk Ijarah I seperti yang dilaporkan sebelumnya. Yang tersentuh adalah jadwal realisasi dana dan arus kas proyek, sebab pembangunan homepass, yaitu rumah yang sudah terjangkau kabel fiber optic dan siap jadi pelanggan, yang molor berarti potensi pendapatan baru dari layanan internet juga molor masuk ke kas perusahaan. Kewajiban pembayaran bunga dan pelunasan pokok Obligasi I disebut tidak berubah, sehingga tekanannya lebih ke kecepatan pertumbuhan usaha ketimbang ke kemampuan bayar utang. Yang perlu dipantau berikutnya adalah laporan realisasi penggunaan dana Obligasi I dan Sukuk Ijarah I pada periode-periode mendatang sesuai POJK 40/2025, untuk memastikan pembangunan homepass benar mengikuti target baru di akhir 2031.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material – Perubahan Target WaktuPenggunaan Dana Hasil Penawaran Umum Sukuk Ijarah I Tahun 2026",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T15:52:33",
+    "ringkas": "INET menegaskan penundaan target FTTH ke akhir 2031 juga berlaku untuk dana Obligasi I, tidak hanya Sukuk Ijarah I.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INET_E019_5edadfb9-fed7-4a6e-94b9-29bd678425dc-20261221155235.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material – Perubahan Target WaktuPenggunaan Dana Hasil Penawaran Umum Obligasi I Tahun 2026"
+   }
+  ],
+  "diperbarui": "2026-12-21T15:52:33"
+ },
+ {
+  "slug": "epmt-jawab-bursa-harga-turun-4-53-opsi-free-float-dikaji",
+  "category": "Aksi Korporasi",
+  "title": "EPMT Jawab Bursa: Harga Turun [4,53%], Opsi Free Float Dikaji",
+  "deck": "Saham EPMT turun ke Rp2.530 di tengah lonjakan transaksi pada 17 Desember, emiten sebut tak ada info material baru dan masih mengkaji opsi aksi korporasi untuk penuhi aturan free float.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T15:41:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_EPMT_E023A_b7cea85d-1da1-49a2-9325-7133d13b4288-20261221154141.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "EPMT",
+  "tags": [
+   "EPMT",
+   "Enseval Putera Megatrading",
+   "Free Float",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "PT Enseval Putera Megatrading Tbk (EPMT) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15957/BEI.PP2/12-2026 tanggal 18 Desember 2026 terkait volatilitas transaksi sahamnya. Dalam surat bernomor L847/EPM/CSEC/XII/2026 tertanggal 21 Desember 2026, perseroan menjelaskan bahwa pada 17 Desember 2026 volume transaksi sahamnya melonjak menjadi 311.900 saham dengan 46 kali transaksi, dibandingkan hari bursa sebelumnya yang hanya 24.400 saham dengan 51 kali transaksi. Harga saham EPMT ditutup turun Rp120 atau 4,53 persen, dari Rp2.650 menjadi Rp2.530.",
+   "Menjawab enam pertanyaan standar bursa, manajemen menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkap ke publik sesuai POJK Nomor 31/POJK.04/2015 maupun Peraturan I-E BEI, dan juga tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Namun untuk pertanyaan soal rencana aksi korporasi, perseroan mengakui bahwa dirinya bersama pemegang saham pengendali sedang menimbang berbagai opsi aksi korporasi dalam rangka memenuhi ketentuan free float atau rasio saham beredar di publik yang ditetapkan bursa.",
+   "Pada poin keenam, perseroan dan pengendali menyebut telah melakukan beberapa diskusi internal untuk menimbang opsi tersebut, namun mempertimbangkan kondisi pasar saham Indonesia dan global yang dinilai belum kondusif dan belum menunjukkan perbaikan, perseroan masih terus mengkaji rencana pemenuhan ketentuan free float tersebut tanpa memberikan kepastian waktu. Surat ditandatangani oleh Sugianto atas nama manajemen Enseval Putera Megatrading Tbk."
+  ],
+  "fotoAdegan": "Warehouse workers stacking pharmaceutical distribution boxes near a loading dock, forklift nearby, overcast daylight",
+  "takeaway": "Penjelasan ini condong netral karena Enseval menegaskan tidak ada fakta material baru yang memicu penurunan harga sahamnya, sementara rencana aksi korporasi untuk urusan free float masih sebatas wacana tanpa keputusan konkret, sama seperti yang sudah disinggung dalam Public Expose dua pekan sebelumnya. Yang tersentuh di sini adalah jumlah saham beredar di publik, karena free float adalah porsi saham yang tidak dikuasai pemegang saham pengendali dan bursa mewajibkan rasio minimum tertentu agar sahamnya cukup likuid diperdagangkan; kalau emiten lambat memenuhinya, tekanan dari bursa biasanya berlanjut lewat surat serupa. Yang perlu dipantau selanjutnya adalah keputusan konkret apa yang akhirnya diambil Enseval dan pengendalinya soal free float, sebab sejak Public Expose 17 Desember hingga surat ini perusahaan masih berkutat di tahap mengkaji opsi tanpa batas waktu yang jelas, sementara alasan yang dipakai, yaitu kondisi pasar yang belum kondusif, juga belum menunjukkan tanda membaik.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "wbsa-suntik-modal-rp82-5-miliar-ke-bil-lanjut-ke-bmi-rp80-m",
+  "category": "Aksi Korporasi",
+  "title": "WBSA [Suntik Modal] Rp82,5 Miliar ke BIL, Lanjut ke BMI Rp80 M",
+  "deck": "WBSA menambah penyertaan modal Rp82,5 miliar ke anak usaha PT BIL, yang kemudian menyuntik Rp80 miliar ke PT BMI untuk memperkuat modal kerja keduanya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T15:28:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_WBSA_E019_36a97982-d634-4e9f-9afb-e4388715a5b7-20261221152836.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WBSA",
+  "tags": [
+   "WBSA",
+   "penyertaan modal",
+   "anak usaha",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT BSA Logistics Indonesia Tbk (WBSA) melaporkan bahwa pada 18 dan 21 Desember 2026 perseroan menambah penyertaan modal pada anak usahanya, PT Bermuda Inovasi Logistik (BIL), dengan mengambil seluruh 82.500 saham baru yang diterbitkan BIL. Nilai nominal seluruh saham baru itu Rp82,5 miliar. Setelah setoran ini, modal ditempatkan dan disetor BIL naik menjadi 273.751 saham senilai total Rp273,751 miliar, dengan WBSA tetap menguasai 99,99 persen saham dan sisanya, 1 saham atau 0,01 persen, dipegang oleh Edwin Wibowo, yang menandatangani surat keterbukaan ini atas nama perseroan.",
+   "Dana yang masuk ke BIL kemudian diteruskan sebagian ke entitas anak BIL, yaitu PT Beruang Maritim Indonesia (BMI). BIL, selaku pemegang 99,99 persen saham BMI, mengambil seluruh 78.223 saham seri B baru yang diterbitkan BMI dengan nilai nominal total Rp80.000.774.121 atau sekitar Rp80 miliar. Setelah transaksi ini, modal ditempatkan dan disetor BMI menjadi 234.890 saham gabungan seri A dan B senilai total Rp240.001.075.030, dengan BIL tetap memegang 99,99 persen dan sisanya 1 saham seri A dipegang oleh individu bernama Andree.",
+   "WBSA menyatakan kedua transaksi ini tidak berdampak material terhadap kondisi keuangan perseroan, selain untuk memperkuat modal kerja BIL dan BMI sebagai entitas anak. Perseroan juga menegaskan transaksi ini tergolong transaksi afiliasi sesuai POJK No. 42/POJK.04/2020, namun dikecualikan dari prosedur transaksi afiliasi pada Pasal 6 beleid tersebut karena dilakukan di antara perusahaan dalam satu kelompok usaha yang sahamnya hampir seluruhnya dimiliki secara berjenjang oleh WBSA."
+  ],
+  "fotoAdegan": "Cargo ship moored at a busy Indonesian port with cranes loading shipping containers, workers in high-visibility vests nearby, early morning light.",
+  "takeaway": "Laporan ini netral bagi WBSA karena intinya hanya memindahkan uang dari kas induk menjadi modal disetor di dua anak usaha, dan perseroan sendiri menegaskan tidak ada dampak material terhadap kondisinya selain memperkuat modal kerja BIL dan BMI. Yang tersentuh adalah struktur ekuitas di level anak usaha, bukan laba atau arus kas WBSA secara langsung, karena dalam laporan keuangan konsolidasi dana ini tetap tercatat sebagai aset kelompok usaha yang sama, hanya berpindah pos dari kas induk ke modal anak usaha, sehingga tidak menambah atau mengurangi kekayaan kelompok secara keseluruhan. Porsi kepemilikan WBSA di BIL dan BIL di BMI juga tidak berubah, tetap di angka 99,99 persen, sehingga hak suara di kedua anak usaha itu aman. Yang perlu dipantau adalah apakah PT BMI, yang bergerak di bidang maritim dan kemungkinan berkaitan dengan pembelian empat kapal senilai Rp44 miliar yang diberitakan pekan lalu, akan mengungkap lebih lanjut untuk apa persisnya dana Rp80 miliar ini dipakai, karena dokumen ini sendiri tidak merincikan peruntukannya di luar istilah umum 'modal kerja'.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penambahan penyertaan modal oleh Perseroan pada entitas anak Perusahaan"
+ },
+ {
+  "slug": "doid-rencana-tambang-2027-187-juta-bcm-produksi-pulih-75",
+  "category": "Aksi Korporasi",
+  "title": "DOID: Rencana Tambang 2027 187 Juta Bcm, [Produksi] Pulih 75%",
+  "deck": "BUMA menetapkan Rencana Tambang 2027 sekitar 187 juta bcm ekuivalen, target semester I 2027 naik 12,3 persen dari 2026, seiring pemulihan produksi kuartal IV 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T14:30:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_a671605a-0886-48b7-b690-74e79d0aab73-20261221143043.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOID",
+  "tags": [
+   "DOID",
+   "BUMA Internasional Grup",
+   "rencana tambang 2027",
+   "pertambangan batu bara"
+  ],
+  "body": [
+   "PT Bukit Makmur Mandiri Utama (BUMA), anak usaha utama PT BUMA Internasional Grup Tbk (DOID), telah menetapkan Rencana Tambang Tahunan (Yearly Mine Plan) 2027 dengan rencana total volume material yang ditambang sekitar 187 juta bank cubic meter ekuivalen (bcm-ekuivalen). Untuk kegiatan penambangan yang tercakup dalam rencana ini, pemindahan material pada semester pertama 2027 ditargetkan 12,3 persen lebih tinggi dibandingkan realisasi pada periode yang sama di 2026. Volume ini masih bergantung pada persetujuan regulator, termasuk Rencana Kerja dan Anggaran Biaya (RKAB) 2027, dan rencana tambang tahunan lainnya diharapkan rampung dalam beberapa minggu mendatang.",
+   "Penetapan rencana ini berbarengan dengan pemulihan produksi di seluruh operasi BUMA di Indonesia pada kuartal keempat 2026. Sepanjang September hingga November 2026, pengupasan lapisan tanah penutup (overburden removal) naik hampir 60 persen, produksi batu bara naik 75 persen, dan pengangkutan batu bara naik 70 persen, didukung program perbaikan operasional yang dijalankan BUMA sejak 2025. Di Indonesia, BUMA mempekerjakan lebih dari 9.800 karyawan dengan lebih dari 2.700 unit armada yang mendukung operasi tambang terbuka di Kalimantan Timur, Kalimantan Selatan, dan Kalimantan Tengah, dan memiliki fasilitas Rebuild Center sendiri untuk merekondisi alat berat demi menekan biaya tambahan.",
+   "BUMA juga disebut terus mengamankan pekerjaan ke depan. Pada 18 Desember, BUMA Australia, anak usaha yang dimiliki sepenuhnya oleh BUMA, mengumumkan perpanjangan kontrak senilai AUD107 juta di Goonyella Riverside. Direktur Utama BUMA, Dian Andyasuri, menyatakan bahwa penyusunan rencana tambang tahun depan bersama para pelanggan, seiring meningkatnya produksi di berbagai wilayah operasional, mencerminkan fokus perusahaan pada peningkatan produktivitas dan keandalan armada menjelang 2027."
+  ],
+  "fotoAdegan": "Heavy mining haul trucks moving coal across a vast open-pit mine terrace in Kalimantan at dawn, dust rising.",
+  "takeaway": "Laporan ini condong positif bagi fundamental operasional BUMA, karena menunjukkan pemulihan produksi yang signifikan dan target volume 2027 yang lebih besar dibanding tahun ini, meski belum menyentuh masalah arus kas jangka pendek yang diungkap BUMA secara terpisah pada hari yang sama. Yang tersentuh di sini adalah volume produksi dan arus kas operasional, bukan ekuitas atau laba per saham, karena rencana tambang tahunan menentukan seberapa banyak pendapatan jasa pertambangan yang bisa dibukukan BUMA tahun depan. Satuan bcm ekuivalen sendiri cuma cara mengukur jumlah tanah dan batu bara yang dipindahkan, jadi makin besar angkanya makin besar potensi pendapatan jasa pertambangannya. Kenaikan produksi batu bara 75 persen dan pengangkutan 70 persen pada September-November 2026 menunjukkan BUMA mulai keluar dari periode operasional yang lesu. Yang perlu dipantau berikutnya adalah persetujuan regulator atas Rencana Kerja dan Anggaran Biaya (RKAB) 2027, karena volume 187 juta bcm ekuivalen ini baru bisa berjalan penuh setelah RKAB disetujui, serta kelanjutan rencana tambang lainnya yang dijanjikan rampung dalam beberapa minggu mendatang.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya BUMA Lanjutkan Rencana Tambang Tahunan 2027 Bersama Para Pelanggan seiring Menguatnya Pemulihan Operasional"
+ },
+ {
+  "slug": "inai-jelaskan-ke-bursa-free-float-turun-haiyanto-8-96",
+  "category": "Aksi Korporasi",
+  "title": "INAI Jelaskan ke Bursa: [Free Float] Turun, Haiyanto 8,96%",
+  "deck": "INAI menjelaskan ke BEI bahwa saham beredar bebas turun karena reklasifikasi kepemilikan Haiyanto 8,96%, dan mengoreksi laporan bulanan Maret-Oktober 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T14:25:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c-20261221142545.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INAI",
+  "tags": [
+   "INAI",
+   "free float",
+   "kepemilikan saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Indal Aluminium Industry Tbk (INAI) menjawab surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15808/BEI.PP1/12-2026 tanggal 17 Desember 2026, yang mempertanyakan penurunan saham free float perseroan sekaligus kenaikan kepemilikan pemegang saham di atas 5 persen. Dalam surat balasan bernomor 055/INAI-CS/XII/2026 tertanggal 21 Desember 2026, perseroan menjelaskan bahwa penurunan free float itu bukan akibat transaksi baru, melainkan karena saham milik pihak yang tidak terafiliasi dengan perseroan, yang selama ini masih dihitung sebagai free float meski persentasenya di atas 5 persen, kini dikeluarkan dari kategori tersebut.",
+   "Pihak yang dimaksud adalah Haiyanto, yang tercatat memegang 56.765.100 saham atau 8,96 persen sejak Januari 2026. Sebelumnya, sejak Juni hingga Desember 2025, kepemilikannya tercatat 63.426.400 saham atau 10,01 persen. Perseroan menegaskan Haiyanto tidak memiliki hubungan afiliasi dengan INAI, telah memegang saham tersebut lebih dari 10 tahun, dan seluruh sahamnya diperoleh dari transaksi di pasar reguler bursa. Menariknya, angka ini justru menunjukkan penurunan kepemilikan Haiyanto, bukan kenaikan seperti yang dipertanyakan Bursa, dan perseroan secara eksplisit menyatakan Haiyanto tidak mengalami peningkatan kepemilikan.",
+   "Soal kewajiban memenuhi batas minimum saham beredar bebas sesuai Peraturan Bursa Nomor I-A, perseroan mengaku belum menetapkan strategi apa pun dan masih dalam tahap awal diskusi dengan manajemen. Perseroan juga mengungkapkan telah melakukan koreksi atas Laporan Bulanan Registrasi Pemegang Efek untuk periode Maret sampai Oktober 2026, tanpa merinci apa yang dikoreksi. Surat ini ditandatangani oleh Corporate Secretary INAI, dengan nama penanggung jawab pelaporan elektronik Windy Brigitta Carp, dan perseroan menyatakan tidak ada informasi material lain yang belum diungkapkan ke publik."
+  ],
+  "fotoAdegan": "Workers stacking aluminum extrusion profiles in an industrial warehouse, forklift nearby, overcast factory lighting.",
+  "takeaway": "Penjelasan ini condong negatif dari sisi tata kelola, karena INAI mengakui belum punya strategi memenuhi syarat saham beredar bebas dan baru saja mengoreksi laporan bulanan kepemilikan untuk delapan bulan sekaligus, yaitu Maret sampai Oktober 2026, tanpa menjelaskan apa yang salah. Yang tersentuh di sini bukan laba, arus kas, atau beban bunga perusahaan, melainkan porsi saham yang beredar bebas di pasar, yakni saham yang tidak dikuasai pemegang besar atau pihak terafiliasi; porsi ini dipantau ketat oleh bursa karena menentukan kelayakan saham tetap tercatat dan masuk indeks tertentu, yang ujungnya memengaruhi seberapa mudah saham itu diperjualbelikan. Penurunan free float sendiri bukan karena ada pembelian baru, tapi karena kepemilikan Haiyanto sebesar 8,96 persen, yang sebelumnya ikut dihitung sebagai saham bebas, kini dikeluarkan dari kategori itu karena porsinya di atas 5 persen. Yang perlu dipantau berikutnya adalah langkah konkret INAI memenuhi ketentuan Peraturan Bursa Nomor I-A soal batas minimum saham beredar bebas, mengingat perseroan sendiri mengaku masih di tahap awal diskusi internal dan belum punya jadwal maupun caranya.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "ekspor-batu-bara-sawit-paduan-besi-wajib-lapor-via-nadi",
   "category": "Bisnis",
   "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
@@ -56,6 +256,40 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret ada dua: transaksi dagang dan investasi Indonesia-Hong Kong kini bisa diselesaikan langsung pakai Rupiah atau Renminbi lewat 17 bank ACCD di Indonesia dan 19 di Hong Kong, dan warga Hong Kong bisa belanja di merchant QRIS lewat layanan FPS x UnionPay yang baru jalan 14 Desember 2026. Yang terdampak langsung adalah eksportir-importir serta bank yang ditunjuk sebagai ACCD, dan belakangan turis Hong Kong yang belanja di Indonesia. Skema ini melanjutkan pola BI memperluas transaksi mata uang lokal yang sebelumnya sudah berjalan dengan Tiongkok, Jepang, Malaysia, dan beberapa mitra dagang lain, jadi langkah dengan Hong Kong ini bagian dari tren yang sama, bukan terobosan baru. Yang masih perlu dipantau adalah data realisasi transaksi lewat skema ini, sebab meresmikan kerangka kerja tidak otomatis berarti bank dan pelaku usaha langsung ramai memakainya.",
   "fotoGagal": 1
+ },
+ {
+  "slug": "psdn-paparan-publik-29-des-private-placement-1-08-miliar-saham",
+  "category": "Aksi Korporasi",
+  "title": "PSDN Paparan Publik 29 Des: [Private Placement] 1,08 Miliar Saham",
+  "deck": "PSDN berencana menerbitkan 1,08 miliar saham baru tanpa HMETD untuk restrukturisasi utang, dibahas dalam paparan publik di Hotel Millennium Jakarta, 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T13:44:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PSDN_E003_ccfd723b-5459-40f9-96e4-13e81819ce06-20261221134419.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PSDN",
+  "tags": [
+   "PSDN",
+   "Paparan Publik",
+   "Restrukturisasi Utang",
+   "Private Placement"
+  ],
+  "body": [
+   "PT Prasidha Aneka Niaga Tbk (PSDN) mengungkapkan rencana menerbitkan 1,08 miliar saham baru tanpa hak memesan efek terlebih dahulu (HMETD), yaitu saham baru yang tidak ditawarkan lebih dulu ke pemegang saham lama, dalam rangka restrukturisasi utang perusahaan. Rencana ini disampaikan lewat materi paparan publik tahunan 2026 yang dijadwalkan digelar di Hotel Millennium, Jakarta, pada Selasa, 29 Desember 2026. Jika terlaksana sesuai rencana, jumlah saham PSDN yang beredar akan melonjak dari 1,44 miliar menjadi 2,52 miliar lembar, dan porsi kepemilikan pemegang saham yang ada otomatis berkurang sekitar 43 persen karena mereka tidak mendapat kesempatan membeli saham baru itu lebih dulu.",
+   "Dalam materi yang sama, PSDN memaparkan kinerja keuangan sembilan bulan pertama 2026. Total aset perusahaan tercatat Rp132,9 miliar per akhir September 2026, turun tipis dari Rp134,9 miliar pada periode yang sama tahun lalu. Ekuitas perusahaan naik menjadi Rp48,7 miliar dari Rp32,8 miliar, sementara perusahaan membukukan laba periode berjalan Rp46,2 miliar, berbalik dari rugi Rp13,7 miliar pada 2025. Lonjakan laba ini terutama berasal dari pos pendapatan dan beban operasi lain senilai Rp43,6 miliar yang menurut perseroan terkait penjualan aset di Lampung, bukan dari membaiknya penjualan biji kopi yang menjadi bisnis utama PSDN. Realisasi penjualan biji kopi sampai September 2026 baru mencapai 476 ton, jauh di bawah target setahun penuh sebesar 4.630 ton, meski penjualan itu tercatat tumbuh dibanding tahun lalu.",
+   "Berdasarkan materi itu, struktur pemegang saham PSDN saat ini terdiri dari PT Prasidha dengan 47 persen saham, Igianto Joe 18,92 persen, PT Aneka Bumi Prasidha 9,48 persen, PT Aneka Agroprasidha 7,92 persen, Agus Soegiarto 4,58 persen, dan sisanya 12,10 persen dimiliki publik dengan kepemilikan masing-masing di bawah 5 persen. Jajaran direksi dipimpin Presiden Direktur Jeffry Sanusi Soedargo dengan Didik Tandiono sebagai Wakil Presiden Direktur, sedangkan jajaran komisaris dipimpin Mansjur Tandiono sebagai Presiden Komisaris."
+  ],
+  "fotoAdegan": "Workers sorting raw coffee beans into burlap sacks inside a warehouse, morning light through open loading doors",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama PSDN, karena rencana penerbitan 1,08 miliar saham baru tanpa hak memesan efek terlebih dahulu akan mendilusi kepemilikan dan hak suara mereka hingga sekitar 43 persen, sementara lonjakan laba bersih sembilan bulan ke Rp46,2 miliar sebagian besar berasal dari keuntungan penjualan aset di Lampung, bukan dari membaiknya penjualan biji kopi yang justru masih jauh di bawah target. Yang perlu diperhatikan adalah jumlah saham beredar dan laba per saham: begitu saham baru ini resmi terbit, laba yang sama akan terbagi ke basis saham yang jauh lebih besar sehingga nilainya ikut mengecil, sementara di sisi lain beban utang perusahaan yang masih tinggi, sekitar 1,7 kali modal sendiri, bisa berkurang kalau saham baru ini memang dipakai untuk menukar utang ke kreditor. Yang perlu dipantau berikutnya adalah hasil final paparan publik di Hotel Millennium Jakarta pada 29 Desember 2026, termasuk rincian harga pelaksanaan, pihak yang menerima saham baru, dan proses persetujuan yang disyaratkan sebelum penerbitan ini bisa direalisasikan.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Paparan Publik Tahunan 2026 PSDN di Hotel Millennium Jakarta"
+   }
+  ]
  },
  {
   "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
@@ -2483,8 +2717,8 @@ var ARTICLES = [
  {
   "slug": "pmthmetd-gtra-rp90-9-miliar-lunasi-utang-ke-6-kreditur",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Lunasi] Utang ke 6 Kreditur",
-  "deck": "RUPSLB GTRA menyetujui penerbitan 189,4 juta saham baru untuk Suzuyo & Co. seharga Rp480 per saham, dana Rp90,93 miliar dipakai melunasi utang kendaraan ke enam kreditur mulai 29 Desember 2026.",
+  "title": "PMTHMETD GTRA Rp90,9 Miliar: [Dilusi] Free Float ke 18,18%",
+  "deck": "Perubahan keterbukaan informasi PMTHMETD GTRA mengungkap free float terdilusi ke 18,18% dan profil keuangan terbaru, rencana pelunasan utang Rp90,93 miliar tetap berjalan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "18 Desember 2026",
   "isoDate": "2026-12-18T14:58:13",
@@ -2494,17 +2728,18 @@ var ARTICLES = [
   "tags": [
    "GTRA",
    "PMTHMETD",
-   "Suzuyo & Co.",
-   "Pelunasan Utang"
+   "Free Float",
+   "Pengendali Saham"
   ],
   "body": [
-   "PT Grahaprima Suksesmandiri Tbk (GTRA) akan melaksanakan penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) sebanyak 189.437.500 saham baru bernilai nominal Rp100 per saham, sesuai persetujuan RUPSLB pada 7 Desember 2026. Seluruh saham baru itu akan diambil oleh Suzuyo & Co., Ltd. dengan harga pelaksanaan Rp480 per saham, sehingga dana yang masuk ke kas perusahaan mencapai Rp90,93 miliar sebelum biaya terkait. Setelah penerbitan, jumlah saham beredar GTRA naik dari 1.894.375.000 menjadi 2.083.812.500 lembar, dengan dilusi sekitar 9,09 persen bagi pemegang saham yang tidak ikut serta.",
-   "Seluruh dana bersih hasil PMTHMETD direncanakan dipakai melunasi pokok utang pembiayaan kendaraan ke enam kreditur yang tidak berafiliasi dengan perusahaan: PT Astra Sedaya Finance, PT Bank Hibank Indonesia (dahulu PT Bank Mayora), PT Orico Balimor Finance, PT Surya Artha Nusantara Finance, PT Dipo Star Finance, dan PT Bank Victoria Internasional Tbk. Saldo pokok utang ke enam kreditur itu per 30 November 2026 tercatat Rp90.600.265.341, dan pelunasan akan dilakukan sekaligus sesuai saldo aktual pada tanggal pembayaran.",
-   "Distribusi saham tambahan dijadwalkan pada 29 Desember 2026, disusul pencatatannya di Bursa Efek Indonesia dan pengumuman hasil pelaksanaan pada 30 Desember 2026. Pelaksanaan ini mengikuti Perjanjian Penyertaan Saham Bersyarat yang diteken GTRA bersama PT Adika Eka Putra, PT Trimulti Adinata Perkasa, dan Suzuyo & Co., Ltd. pada 17 Desember 2026, dan tetap bergantung pada pemenuhan syarat pendahuluan transaksi serta persetujuan pencatatan saham baru dari bursa."
+   "PT Grahaprima Suksesmandiri Tbk (GTRA) menerbitkan perubahan dan tambahan keterbukaan informasi atas rencana penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada 21 Desember 2026, melengkapi pengumuman sebelumnya tertanggal 18 Desember. Dokumen ini mengungkap dua hal baru yang belum pernah disampaikan sebelumnya: porsi saham beredar bebas atau free float GTRA akan turun dari 20 persen menjadi 18,18 persen setelah seluruh saham baru diterbitkan, namun masih memenuhi batas minimum yang disyaratkan bursa. Selain itu, perusahaan menegaskan Ronny Senjaya tetap menjadi satu-satunya pengendali dengan total kepemilikan 40 persen, terdiri dari 5,05 persen langsung dan 34,95 persen tidak langsung lewat PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, sehingga struktur kendali perusahaan tidak berubah oleh transaksi ini.",
+   "Substansi transaksi utama tidak berubah. GTRA tetap akan menerbitkan 189.437.500 saham baru kepada Suzuyo & Co., Ltd. seharga Rp480 per saham, sehingga dana yang masuk ke kas perusahaan mencapai Rp90,93 miliar. Rencana ini telah disetujui RUPSLB pada 7 Desember 2026 dan seluruh dananya akan dipakai melunasi pokok utang pembiayaan kendaraan ke enam kreditur non-afiliasi, yakni PT Astra Sedaya Finance, PT Bank Hibank Indonesia, PT Orico Balimor Finance, PT Surya Artha Nusantara Finance, PT Dipo Star Finance, dan PT Bank Victoria Internasional Tbk, dengan saldo utang per 30 November 2026 tercatat Rp90.600.265.341.",
+   "Dokumen ini juga untuk pertama kalinya membeberkan profil keuangan GTRA. Per 30 Juni 2026, ekuitas perusahaan tercatat Rp441,25 miliar, naik dari Rp386,55 miliar pada akhir 2025. Namun jumlah liabilitas naik lebih cepat, dari Rp856,25 miliar pada akhir 2025 menjadi Rp1,30 triliun per 30 Juni 2026, sementara total aset tercatat Rp1,74 triliun pada periode yang sama, naik dari Rp1,24 triliun pada akhir 2025.",
+   "Jadwal pelaksanaan tidak berubah. Distribusi saham tambahan kepada Suzuyo & Co. masih dijadwalkan pada 29 Desember 2026, disusul pencatatannya di Bursa Efek Indonesia dan pengumuman hasil pelaksanaan pada 30 Desember 2026, dengan catatan keduanya masih bergantung pada pemenuhan syarat dalam Perjanjian Penyertaan Saham Bersyarat dan persetujuan resmi dari bursa."
   ],
   "fotoAdegan": "Rows of commercial trucks parked at a large vehicle depot yard under overcast morning light, no readable signage.",
-  "takeaway": "Laporan ini condong positif bagi GTRA karena dana segar dari penerbit saham baru dipakai langsung melunasi utang pembiayaan kendaraan ke enam kreditur non-afiliasi, bukan sekadar menambah kas tanpa arah jelas. Pos yang tersentuh adalah jumlah saham beredar, yang naik dari 1,89 miliar jadi 2,08 miliar lembar sehingga laba per saham berpotensi terdilusi sekitar 9,09 persen bagi pemegang saham yang tidak ikut serta, sementara di sisi lain ekuitas bertambah Rp90,93 miliar dan beban bunga ke depan berpotensi turun karena utang berbunga ke enam kreditur itu lunas. Yang perlu dipantau adalah distribusi saham baru pada 29 Desember 2026 dan pencatatannya di bursa sehari setelahnya, karena keduanya masih bergantung pada pemenuhan syarat dalam Perjanjian Penyertaan Saham Bersyarat yang diteken 17 Desember 2026 dan persetujuan resmi dari BEI.",
-  "sentimen": "positif",
+  "takeaway": "Laporan tambahan ini condong netral bagi GTRA karena isinya lebih banyak melengkapi syarat keterbukaan informasi yang diwajibkan regulator ketimbang mengubah substansi transaksi, dan data baru yang terungkap memberi sinyal campuran. Pos yang tersentuh adalah ekuitas yang naik 14 persen jadi Rp441,25 miliar dalam enam bulan, tetapi liabilitas naik jauh lebih cepat, 52 persen jadi Rp1,30 triliun, sehingga proporsi utang terhadap modal justru melebar meski sebagian utang akan dilunasi lewat PMTHMETD; free float, yakni porsi saham yang bebas diperdagangkan publik, juga akan menyusut tipis dari 20 persen ke 18,18 persen meski masih memenuhi batas minimum bursa. Yang perlu dipantau adalah distribusi saham baru pada 29 Desember 2026 dan pencatatannya di BEI sehari setelahnya, karena pelaksanaan final masih bergantung pada pemenuhan syarat pendahuluan dalam Perjanjian Penyertaan Saham Bersyarat serta persetujuan resmi dari bursa.",
+  "sentimen": "netral",
   "peristiwa": "right-issue",
   "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD",
   "jadwal": [
@@ -2524,7 +2759,16 @@ var ARTICLES = [
     "tanggal": "2026-12-30",
     "acara": "Pengumuman hasil pelaksanaan PMTHMETD"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T14:37:10",
+    "ringkas": "Dokumen tambahan ungkap free float GTRA akan terdilusi ke 18,18% dan profil keuangan terbaru, tanpa mengubah rencana pelaksanaan PMTHMETD.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a-20261221143712.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian PerubahanKeterbukaan Informasi Rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu PT GRAHAPRIMA SUKSESMANDIRI Tbk (&#34;Perseroan&#34;)"
+   }
+  ],
+  "diperbarui": "2026-12-21T14:37:10"
  },
  {
   "slug": "suntik-modal-smdr-rp6-2-miliar-ke-samudera-perdana-jadi-19-74",

@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "investasi-kek-tembus-rp382-triliun-serap-330-ribu-pekerja",
+  "category": "Industri",
+  "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
+  "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KEK",
+   "Investasi",
+   "Hilirisasi",
+   "IEU-CEPA"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7315/perkuat-pemerataan-ekonomi-dan-daya-saing-industri-pemerintah-dorong-akselerasi-investasi-di-kek",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",
+  "category": "Industri",
+  "title": "Udang Impor Ekuador Tekan Petambak Babel, Harga Diminta [Stabil]",
+  "deck": "Banjir udang impor Ekuador sejak 2025 menekan harga udang lokal di Bangka Belitung, memaksa sebagian tambak berhenti beroperasi akibat biaya produksi yang tak lagi tertutup.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil.jpg",
+  "imageV": "mxxj0asd",
+  "tags": [
+   "udang",
+   "Bangka Belitung",
+   "impor",
+   "petambak"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484891-petambak-babel-minta-pemerintah-stabilkan-harga-udang"
+ },
+ {
+  "slug": "ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain",
+  "category": "Energi",
+  "title": "Ekonom INDEF: PHE Perlu Perluas Teknologi [Migas] ke Blok Lain",
+  "deck": "Ekonom INDEF mendorong PHE memperluas teknologi tepat guna dari Sanga-Sanga ke wilayah kerja lain untuk mendongkrak produksi migas dan menekan impor.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/ekonom-indef-phe-perlu-perluas-teknologi-migas-ke-blok-lain.jpg",
+  "imageV": "mxxj0bbm",
+  "tags": [
+   "migas",
+   "Pertamina Hulu Energi",
+   "Kalimantan Timur",
+   "impor energi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484888-ekonom-dorong-phe-terapkan-inovasi-teknologi-di-seluruh-wilayah-kerja"
+ },
+ {
   "slug": "ibst-perbarui-fasilitas-kredit-rp2-triliun-jaminan-protelindo",
   "category": "Aksi Korporasi",
   "title": "IBST Perbarui Fasilitas Kredit Rp2 Triliun, [Jaminan] Protelindo",
@@ -5178,7 +5228,7 @@ var ARTICLES = [
   "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
   "deck": "Kemendag menetapkan HPE dan HR emas periode 15-31 Desember 2026 turun 4,5 persen, dipicu penguatan dolar AS dan naiknya imbal hasil obligasi global yang menekan permintaan emas.",
   "date": "15 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "HPE emas",
    "harga referensi emas",
@@ -6468,55 +6518,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261213_RANS_E019_ec5d62a4-07ff-4d6b-bdfb-0b04866a0380-20261213220837.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "bri-raih-skor-tertinggi-tata-kelola-2025",
-  "category": "Perbankan",
-  "title": "BRI Raih Skor [Tertinggi] Tata Kelola 2025",
-  "deck": "BRI meraih skor tertinggi 95,44 dan peringkat pertama CGPI 2025, mengungguli 40 perusahaan peserta program pemeringkatan tata kelola dari IICG dan Majalah SWA.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/bri-raih-skor-tertinggi-tata-kelola-2025.jpg",
-  "imageV": "mxlmlm4m",
-  "tags": [
-   "BRI",
-   "BBRI",
-   "tata kelola",
-   "CGPI"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483485-bri-raih-peringkat-pertama-cgpi-2025-dengan-skor-tertinggi"
- },
- {
-  "slug": "gen-z-paling-bangga-produk-lokal-indeks-bbi-naik",
-  "category": "UMKM",
-  "title": "Gen Z Paling Bangga Produk Lokal, Indeks BBI [Naik]",
-  "deck": "Survei Kemendag: Gen Z paling bangga pada produk dalam negeri, indeks BBI nasional naik ke 80,19 poin, dan aturan baru wajibkan e-commerce utamakan produk lokal.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/kopi-roasting.jpg",
-  "tags": [
-   "Bangga Buatan Indonesia",
-   "UMKM",
-   "e-commerce",
-   "survei konsumen"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indeks-bbi-naik-gen-z-paling-bangga-produk-dalam-negeri",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami",
-  "category": "Global",
-  "title": "Airlangga Dampingi Presiden Prabowo di KTT [G20] Miami",
-  "deck": "Menko Airlangga Hartarto mendampingi Presiden Prabowo Subianto di KTT G20 Miami untuk memperjuangkan investasi, ketahanan energi, dan akses pasar bagi Indonesia.",
-  "date": "13 Desember 2026",
-  "image": "assets/img/airlangga-dampingi-presiden-prabowo-di-ktt-g20-miami.jpg",
-  "imageV": "mxle0147",
-  "tags": [
-   "G20",
-   "Airlangga Hartarto",
-   "Presiden Prabowo Subianto",
-   "Diplomasi Ekonomi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483457-jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-diplomasi-ekonomi-indonesia"
  }
 ];

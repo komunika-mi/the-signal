@@ -8794,8 +8794,18 @@
   "tanggal": "2026-12-18",
   "kali": 1
  },
+ "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_8847ff1c-bbee-41c9-8f7f-3145b9efdbed-20261221105653.pdf": {
+  "sebab": "editor menolak",
+  "tanggal": "2026-12-21",
+  "kali": 1
+ },
  "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_61a6fff0-0007-4608-8a0e-748450b98a1a-20261221082240.pdf": {
   "sebab": "editor menolak",
+  "tanggal": "2026-12-21",
+  "kali": 1
+ },
+ "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_PTIS_E003_aec160ab-754f-46b2-99f9-6827a366a1e3-20261221120218.pdf": {
+  "sebab": "lanjutan tanpa info baru: public-expose-ptis-11-des-target-l",
   "tanggal": "2026-12-21",
   "kali": 1
  },
@@ -8912,6 +8922,11 @@
  "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-20112026-8551-00.pdf-0.pdf": {
   "sebab": "remah: 0.010% kepemilikan, hak suara tetap",
   "tanggal": "2026-11-21",
+  "kali": 1
+ },
+ "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-0850-00.pdf-0.pdf": {
+  "sebab": "lanjutan tanpa info baru: obmd-komisaris-utama-tambah-2-21-j",
+  "tanggal": "2026-12-21",
   "kali": 1
  },
  "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-23102026-7045-00.pdf-0.pdf": {

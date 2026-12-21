@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "lmsh-fasilitas-kredit-maybank-diperpanjang-hingga-21-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "LMSH: Fasilitas Kredit Maybank [Diperpanjang] hingga 21 Januari 2027",
+  "deck": "Lionmesh Prima (LMSH) memperpanjang fasilitas kredit LC/SKBDN Rp20 miliar dan rekening koran Rp2 miliar dari Maybank selama satu bulan, berlaku sampai 21 Januari 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LMSH",
+   "Lionmesh Prima",
+   "kredit perbankan",
+   "Maybank"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_LMSH_E019_b5a08299-3774-4dbf-9963-826ea96cc6e5-20261221115616.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "hbat-jawab-permintaan-bursa-tidak-ada-info-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "HBAT Jawab Permintaan Bursa: [Tidak Ada] Info Material Baru",
+  "deck": "PT Minahasa Membangun Hebat Tbk (HBAT) menegaskan tak ada informasi material yang disembunyikan maupun rencana aksi korporasi, menjawab permintaan penjelasan BEI atas volatilitas transaksi sahamnya.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HBAT",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_HBAT_E023A_09935293-9499-4250-af2f-59639176bc16-20261221115435.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "nsss-samuel-sekuritas-jual-383-13-juta-saham-hak-suara-ke-40-21",
+  "category": "Aksi Korporasi",
+  "title": "NSSS: Samuel Sekuritas [Jual] 383,13 Juta Saham, Hak Suara ke 40,21%",
+  "deck": "Samuel Sekuritas Indonesia, pelapor berstatus direksi NSSS, menjual 383,13 juta saham pada 18 Desember 2026 seharga Rp675 per saham untuk pencairan repo, hak suara turun ke 40,21%.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "NSSS",
+   "kepemilikan saham",
+   "repo saham",
+   "Samuel Sekuritas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-8282-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doid-jawab-bei-arus-kas-2027-kurang-obligasi-lunas-28-desember",
+  "category": "Aksi Korporasi",
+  "title": "DOID Jawab BEI: Arus Kas 2027 [Kurang], Obligasi Lunas 28 Desember",
+  "deck": "Penjelasan resmi BOLD ke Bursa: kas tahun 2027 diproyeksikan tak cukup menutup seluruh pokok utang jatuh tempo, namun pelunasan obligasi 28 Desember dipastikan tepat waktu.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOID",
+   "BOLD",
+   "obligasi",
+   "going concern"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E023A_8c268931-7c4e-40b9-bd07-fda448648e34-20261221105629.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sukuk-medp-jatuh-tempo-18-jan-2027-pelunasan-rp176-miliar-siap",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk MEDP Jatuh Tempo 18 Jan 2027: [Pelunasan] Rp176 Miliar Siap",
+  "deck": "PT Medco Power Indonesia (MEDP) menyatakan dana pelunasan pokok dan kupon Sukuk Wakalah senilai Rp175,995 miliar yang jatuh tempo 18 Januari 2027 sudah tersedia di rekening giro perusahaan.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEDP",
+   "Sukuk Wakalah",
+   "Medco Power Indonesia",
+   "Obligasi Jatuh Tempo"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MEDP_E019_3958abef-59c4-411e-ba2f-abc326a98f18-20261221100457.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "drma-komisaris-noel-jual-650-000-saham-hak-suara-jadi-1-94",
   "category": "Aksi Korporasi",
   "title": "DRMA: Komisaris Noel [Jual] 650.000 Saham, Hak Suara Jadi 1,94%",
@@ -1371,15 +1451,15 @@ var ARTICLES = [
  {
   "slug": "rights-issue-irsx-rp3-72-triliun-hmetd-efektif-dilusi-66-67",
   "category": "Aksi Korporasi",
-  "title": "Rights Issue IRSX Rp3,72 Triliun: [HMETD] Efektif, Dilusi 66,67%",
-  "deck": "OJK menyatakan efektif rights issue IRSX senilai hingga Rp3,72 triliun pada harga Rp300 per saham; pemegang saham lama yang tak ambil hak bisa terdilusi hingga 66,67 persen.",
+  "title": "Rights Issue IRSX Rp3,72 Triliun: Jadwal HMETD [Dimulai] 29 Desember",
+  "deck": "Folago Global Nusantara (IRSX) merilis jadwal resmi rights issue senilai Rp3,72 triliun ke BEI; cum HMETD 29 Desember, dana dipakai modal kerja lima anak usaha.",
   "date": "18 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IRSX",
    "rights issue",
    "HMETD",
-   "Matra Tri Abadi"
+   "PMHMETD I"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_IRSX_E021_3ab0b23f-b4a5-4620-b046-821d78cbc28c-20261218085534.pdf",
   "sourceLabel": "IDX"
@@ -5455,15 +5535,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-epmt-penjualan-naik-10-9-jadi-rp27-1-triliun",
   "category": "Aksi Korporasi",
-  "title": "Public Expose EPMT: [Penjualan] Naik 10,9% jadi Rp27,1 Triliun",
-  "deck": "EPMT: penjualan 9 bulan 2026 naik 10,9% jadi Rp27,1 triliun, laba bersih naik 15,8% jadi Rp0,7 triliun, menjelang Public Expose 17 Desember.",
+  "title": "Public Expose EPMT 17 Des: [Free Float] Disorot, Tolak Stock Split",
+  "deck": "Hasil Public Expose EPMT 17 Desember: 66 investor hadir, manajemen tolak stock split, capex 2027 0,5-0,7% dari penjualan, dan kaji opsi penuhi aturan free float.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "EPMT",
    "Public Expose",
-   "Enseval",
-   "kinerja keuangan"
+   "Free Float",
+   "Capex"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_EPMT_E003_cc1f040f-a555-4e19-a34c-4497ed5967d7-20261214133337.pdf",
   "sourceLabel": "IDX"
@@ -5681,15 +5761,15 @@ var ARTICLES = [
  {
   "slug": "obligasi-sukuk-smii-rp4-6-triliun-penawaran-14-15-desember",
   "category": "Aksi Korporasi",
-  "title": "Obligasi & Sukuk SMII Rp4,6 Triliun: [Penawaran] 14-15 Desember",
-  "deck": "SMII menawarkan obligasi Rp3,37 triliun dan sukuk mudharabah Rp1,24 triliun pada 14-15 Desember 2026, dengan peringkat tertinggi idAAA dari Pefindo.",
+  "title": "Obligasi & Sukuk SMII Rp4,6 Triliun [Resmi] Tercatat di BEI",
+  "deck": "SMII resmi mencatatkan obligasi Rp3,37 triliun dan sukuk mudharabah Rp1,24 triliun di BEI mulai 21 Desember 2026, dengan tanggal terbit efek 18 Desember 2026.",
   "date": "14 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SMII",
    "obligasi",
-   "sukuk mudharabah",
-   "pasar modal"
+   "sukuk",
+   "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf",
   "sourceLabel": "IDX"
@@ -6448,87 +6528,6 @@ var ARTICLES = [
    "Samuel Sekuritas Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-5743-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sini-deli-indonesia-raya-tambah-754-000-saham-suara-7-78",
-  "category": "Aksi Korporasi",
-  "title": "SINI: Deli Indonesia Raya [Tambah] 754.000 Saham, Suara 7,78%",
-  "deck": "PT Deli Indonesia Raya menambah 754.000 saham SINI pada 9-11 Desember 2026, menaikkan hak suaranya dari 7,72% menjadi 7,78%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SINI",
-   "Singaraja Putra",
-   "kepemilikan saham",
-   "hak suara"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-11122026-2272-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bank-bjb-raih-penghargaan-kontribusi-dividen-daerah",
-  "category": "Perbankan",
-  "title": "Bank BJB Raih [Penghargaan] Kontribusi Dividen Daerah",
-  "deck": "Bank BJB menerima penghargaan Excellence in Regional Dividend Contribution di STAR CF 2026 atas kontribusinya memperkuat pendapatan daerah.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/bank-bjb-raih-penghargaan-kontribusi-dividen-daerah.jpg",
-  "imageV": "mxj1cx65",
-  "tags": [
-   "Bank BJB",
-   "STAR CF 2026",
-   "dividen daerah",
-   "bank pembangunan daerah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483204-perkuat-kontribusi-terhadap-pendapatan-daerah-bank-bjb-raih-apresiasi-star-cf"
- },
- {
-  "slug": "public-expose-asjt-2026-rugi-rp3-93-miliar-per-oktober",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ASJT 2026: [Rugi] Rp3,93 Miliar per Oktober",
-  "deck": "Materi Public Expose ASJT per Oktober 2026 menunjukkan laba sebelum pajak berbalik jadi rugi Rp3,93 miliar, turun 155,13% dari untung Rp7,13 miliar setahun sebelumnya.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASJT",
-   "Public Expose",
-   "Asuransi Jasa Tania",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASJT_E003_bcc2a3f4-d7f0-448f-aab5-4dd1dce3067c-20261211192533.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sanf-pefindo-pertahankan-rating-perusahaan-dan-obligasi-idaa",
-  "category": "Aksi Korporasi",
-  "title": "SANF: PEFINDO Pertahankan Rating Perusahaan dan Obligasi [idAA+]",
-  "deck": "PEFINDO menegaskan peringkat idAA+ outlook stabil untuk SANF dan enam seri obligasinya, berlaku 9 Desember 2026 hingga 1 Desember 2027, tanpa perubahan dari tahun lalu.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SANF",
-   "PEFINDO",
-   "peringkat obligasi",
-   "multifinance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SANF_E030_46f18da9-f2a6-407a-806a-e1861e643133-20261211190947.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "go-private-hits-ojk-diminta-tetapkan-pemegang-saham-putusan-17-des",
-  "category": "Aksi Korporasi",
-  "title": "[Go Private] HITS: OJK Diminta Tetapkan Pemegang Saham, Putusan 17 Des",
-  "deck": "Perseroan mengajukan permohonan penetapan jumlah pemegang saham ke OJK pada 10 Desember 2026, salah satu syarat go private dan delisting, dengan keputusan OJK ditargetkan terbit 17 Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HITS",
-   "go private",
-   "delisting",
-   "laporan keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HITS_E003_932d863d-e353-4971-9989-1c89d3106bf5-20261211185459.pdf",
   "sourceLabel": "IDX"
  }
 ];

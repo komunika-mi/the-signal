@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ekspor-batu-bara-sawit-paduan-besi-wajib-lapor-via-nadi",
+  "category": "Bisnis",
+  "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
+  "deck": "Kemendag mewajibkan eksportir batu bara, sawit, dan paduan besi melapor lewat Portal NADI mulai 1 Januari 2027, dengan Danantara sebagai perantara tunggal ekspor.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "Kemendag",
+   "Ekspor SDA",
+   "Portal NADI",
+   "Danantara"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-terbitkan-tiga-aturan-perubahan-ekspor-sda-strategis",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "bi-dan-hong-kong-resmikan-transaksi-rupiah-renminbi-langsung",
+  "category": "Moneter",
+  "title": "BI dan Hong Kong Resmikan Transaksi [Rupiah]-Renminbi Langsung",
+  "deck": "Bank Indonesia dan otoritas moneter Hong Kong meresmikan kerangka transaksi memakai Rupiah dan Renminbi offshore, melibatkan 17 bank di Indonesia dan 19 bank di Hong Kong.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/rupiah-kurs.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "Hong Kong Monetary Authority",
+   "Transaksi Mata Uang Lokal",
+   "QRIS"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827426.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
   "category": "UMKM",
   "title": "PNM Perkuat [Perlindungan] Data Nasabah KPPS 8%",
@@ -1998,7 +2030,7 @@ var ARTICLES = [
   "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
   "deck": "KPPU menunda pemeriksaan dua terlapor kasus dugaan persekongkolan tender revitalisasi Pasar Ciparay dan menjadwalkan ulang sidang pada 7 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -3374,7 +3406,7 @@ var ARTICLES = [
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
   "deck": "Bank Indonesia menaikkan suku bunga acuan 25 basis poin menjadi 6,25% untuk menahan pelemahan rupiah dan mengantisipasi lonjakan inflasi pada 2027.",
   "date": "16 Desember 2026",
-  "image": "assets/img/rupiah-kurs.jpg",
+  "image": "assets/img/konpers-bank.jpg",
   "tags": [
    "BI-Rate",
    "Suku Bunga",
@@ -4159,7 +4191,7 @@ var ARTICLES = [
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
   "deck": "Empat perusahaan Terlapor membantah dugaan pelanggaran persaingan usaha soal distribusi benang bedah Covidien; KPPU lanjutkan perkara ke Pemeriksaan Lanjutan.",
   "date": "15 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -4470,7 +4502,7 @@ var ARTICLES = [
   "title": "Kasus Akuisisi Golden Eagle Energy Masuk Pemeriksaan [Lanjutan]",
   "deck": "KPPU melanjutkan perkara dugaan keterlambatan notifikasi akuisisi saham Golden Eagle Energy oleh Geo Energy Investama ke tahap Pemeriksaan Lanjutan, setelah Terlapor membantah tuduhan tersebut.",
   "date": "15 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "akuisisi",
@@ -4788,7 +4820,7 @@ var ARTICLES = [
   "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
   "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
   "date": "15 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
+  "image": "assets/img/kemasan-produk-gudang.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -6496,39 +6528,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_SOHO_E019_80f5c082-14f6-43e5-8508-0175b23d15dc-20261211211626.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "medc-teken-fasilitas-pinjaman-dbs-us-300-juta-tenor-5-tahun",
-  "category": "Aksi Korporasi",
-  "title": "MEDC Teken Fasilitas Pinjaman DBS US$300 Juta, [Tenor] 5 Tahun",
-  "deck": "Medco Energi menandatangani perjanjian fasilitas perbankan dengan Bank DBS Indonesia senilai maksimum US$300 juta pada 9 Desember 2026, bertenor lima tahun.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDC",
-   "Medco Energi",
-   "pinjaman bank",
-   "DBS Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_MEDC_E019_c9cac683-8c45-490b-a597-ee98bd82ea24-20261211203837.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026",
-  "category": "Makroekonomi",
-  "title": "Ekonomi RI Tumbuh [5,47] Persen di Kuartal III 2026",
-  "deck": "Mendag Budi Santoso mengajak investor asing berdagang dan berinvestasi di Indonesia, sembari memaparkan pertumbuhan ekonomi 5,47 persen dan surplus dagang yang kembali pulih sejak Juli 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/ekonomi-ri-tumbuh-5-47-persen-di-kuartal-iii-2026.jpg",
-  "imageV": "mxj1cwr7",
-  "tags": [
-   "Perdagangan",
-   "Investasi",
-   "Pertumbuhan Ekonomi",
-   "KADIN"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/di-pertemuan-kadin-mendag-busan-ajak-dunia-berdagang-dengan-indonesia",
-  "sourceLabel": "Kementerian Perdagangan"
  }
 ];

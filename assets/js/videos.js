@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "6trsEyWhrKk",
+  "title": "Presiden Prabowo Pastikan Pasokan Energi Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto memimpin rapat bersama Wakil Presiden dan sejumlah menteri di Hambalang, Bogor, untuk memastikan kesiapan pasokan energi nasional menjelang libur Natal dan tahun baru.",
+  "takeaway": "Penting bagi pembaca ekonomi karena kelancaran pasokan energi saat Nataru berpengaruh langsung pada stabilitas harga dan aktivitas ekonomi masyarakat.",
+  "terbit": "2026-12-21T08:46:37+00:00"
+ },
+ {
+  "id": "4keGoNYSa4I",
+  "title": "Wamendag Pastikan Harga Bahan Pokok Terkendali",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri Perdagangan memastikan harga bahan pokok tetap terkendali menjelang Natal dan tahun baru sebagai bagian dari upaya pemerintah menjaga stabilitas pasokan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena stabilitas harga bahan pokok menjadi indikator daya beli masyarakat dan tekanan inflasi menjelang akhir tahun.",
+  "terbit": "2026-12-21T08:45:57+00:00"
+ },
+ {
   "id": "uCmoNggl8FI",
   "title": "Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Nataru",
   "category": "Energi",

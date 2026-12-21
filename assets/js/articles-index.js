@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "r-i-pertahankan-peringkat-utang-indonesia-di-bbb",
+  "category": "Makroekonomi",
+  "title": "R&I Pertahankan Peringkat Utang Indonesia di [BBB+]",
+  "deck": "Lembaga pemeringkat R&I asal Jepang mempertahankan peringkat utang Indonesia di BBB+, outlook stabil, di tengah proyeksi defisit transaksi berjalan yang melebar karena harga minyak dunia naik.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/jalan-tol-konstruksi.jpg",
+  "tags": [
+   "R&I",
+   "peringkat kredit",
+   "Bank Indonesia",
+   "BBB+"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "srtg-edwin-soeryadjaya-tambah-3-1-juta-saham-suara-jadi-36-23",
   "category": "Aksi Korporasi",
   "title": "SRTG: Edwin Soeryadjaya [Tambah] 3,1 Juta Saham, Suara Jadi 36,23%",
@@ -115,6 +131,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c-20261221142545.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bri-perkuat-peran-mantri-untuk-umkm-di-usia-ke-131",
+  "category": "UMKM",
+  "title": "BRI Perkuat Peran [Mantri] untuk UMKM di Usia ke-131",
+  "deck": "Di usia ke-131, BRI memperkuat peran Mantri sebagai ujung tombak pembiayaan mikro, seiring kredit UMKM tembus Rp1.250 triliun atau 75,9 persen dari total kredit per September 2026.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/bri-perkuat-peran-mantri-untuk-umkm-di-usia-ke-131.jpg",
+  "imageV": "mxx48ecy",
+  "tags": [
+   "BRI",
+   "UMKM",
+   "Mantri",
+   "kredit mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484834-131-tahun-melayani-masyarakat-bri-tingkatkan-peran-mantri-untuk-kemajuan-umkm"
  },
  {
   "slug": "ekspor-batu-bara-sawit-paduan-besi-wajib-lapor-via-nadi",
@@ -6493,37 +6526,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483254-terpilihnya-amran-sulaiman-jadi-wapres-beri-sentimen-positif-ke-pasar-saham"
- },
- {
-  "slug": "public-expose-asmi-ekuitas-rp268-1-m-solvabilitas-151",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ASMI 16 Desember: [Permodalan] Masih Dikaji",
-  "deck": "Laporan hasil Public Expose ASMI: 21 peserta eksternal hadir, manajemen akui masih mempertimbangkan alternatif penguatan modal tanpa keputusan konkret.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASMI",
-   "Public Expose",
-   "Permodalan",
-   "Asuransi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ASMI_E003_0d034780-30f9-4f8c-9b8e-953e015acb99-20261211235658.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "nfcx-setor-rp370-juta-ke-idd-saham-naik-ke-6-250-lembar-25-tetap",
-  "category": "Aksi Korporasi",
-  "title": "NFCX Setor Rp370 Juta ke IDD: [Saham] Naik ke 6.250 Lembar, 25% Tetap",
-  "deck": "NFCX menyetor tambahan modal Rp370 juta ke anak usaha IDD, menambah saham dari 2.550 ke 6.250 lembar tanpa mengubah porsi kepemilikan 25%.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NFCX",
-   "Inova Duapuluh Duapuluh",
-   "penambahan modal",
-   "anak usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_NFCX_E019_ff6ebeb5-a43a-47fa-a140-4366d30666e4-20261211234037.pdf",
-  "sourceLabel": "IDX"
  }
 ];

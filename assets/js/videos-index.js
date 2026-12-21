@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "6trsEyWhrKk",
+  "title": "Presiden Prabowo Pastikan Pasokan Energi Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "tvOneNews",
+  "summary": "Presiden Prabowo Subianto memimpin rapat bersama Wakil Presiden dan sejumlah menteri di Hambalang, Bogor, untuk memastikan kesiapan pasokan energi nasional menjelang libur Natal dan tahun baru.",
+  "takeaway": "Penting bagi pembaca ekonomi karena kelancaran pasokan energi saat Nataru berpengaruh langsung pada stabilitas harga dan aktivitas ekonomi masyarakat."
+ },
+ {
+  "id": "4keGoNYSa4I",
+  "title": "Wamendag Pastikan Harga Bahan Pokok Terkendali",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Menteri Perdagangan memastikan harga bahan pokok tetap terkendali menjelang Natal dan tahun baru sebagai bagian dari upaya pemerintah menjaga stabilitas pasokan.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena stabilitas harga bahan pokok menjadi indikator daya beli masyarakat dan tekanan inflasi menjelang akhir tahun."
+ },
+ {
   "id": "uCmoNggl8FI",
   "title": "Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Nataru",
   "category": "Energi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "AKIS",
   "summary": "Pemerintah memastikan stok pangan nasional aman menjelang Natal 2026 dan Tahun Baru 2027, dengan cadangan beras Bulog mencapai 4,36 juta ton per 9 Desember 2026.",
   "takeaway": "Data ketersediaan stok pangan ini jadi indikator penting bagi stabilitas harga dan tekanan inflasi menjelang musim liburan."
- },
- {
-  "id": "J-tyUUAhVB4",
-  "title": "Program Kampung Nelayan Merah Putih Bawa Asa di Bone",
-  "category": "UMKM",
-  "program": "Kabar Utama",
-  "summary": "Program Kampung Nelayan Merah Putih dari Kementerian Kelautan dan Perikanan mulai memberi harapan baru bagi nelayan di Kabupaten Bone, termasuk warga Desa Angkue, Kecamatan Kajuara.",
-  "takeaway": "Program ini relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah meningkatkan kesejahteraan ekonomi nelayan di daerah."
- },
- {
-  "id": "2GfKZJNtaKc",
-  "title": "Panen Potensi Investasi, Indonesia Menanti Realisasi",
-  "category": "Makroekonomi",
-  "program": "Ulas Utas",
-  "summary": "Realisasi investasi Indonesia mencapai Rp1.539,2 triliun pada Januari-September 2026, naik 7,3 persen secara tahunan dan menyerap 2,19 juta tenaga kerja, sementara komitmen investasi lanjutan masih menanti realisasi.",
-  "takeaway": "Data ini penting bagi pembaca ekonomi untuk memantau tren pertumbuhan investasi dan penyerapan tenaga kerja nasional."
  }
 ];

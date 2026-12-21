@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "uCmoNggl8FI",
+  "title": "Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Siang",
+  "summary": "Presiden Prabowo Subianto bersama Wakil Presiden Andi Amran Sulaiman dan sejumlah menteri membahas kesiapan pasokan energi nasional menjelang libur Natal dan Tahun Baru di Hambalang, Bogor.",
+  "takeaway": "Kesiapan pasokan energi selama libur panjang layak disimak karena menyangkut kelancaran distribusi BBM dan listrik yang berdampak pada aktivitas ekonomi masyarakat."
+ },
+ {
   "id": "FJItshtPjRg",
   "title": "Pemerintah Siapkan Rp1,2 Triliun Perbaiki RS dan Sekolah di Papua",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Ulas Utas",
   "summary": "Realisasi investasi Indonesia mencapai Rp1.539,2 triliun pada Januari-September 2026, naik 7,3 persen secara tahunan dan menyerap 2,19 juta tenaga kerja, sementara komitmen investasi lanjutan masih menanti realisasi.",
   "takeaway": "Data ini penting bagi pembaca ekonomi untuk memantau tren pertumbuhan investasi dan penyerapan tenaga kerja nasional."
- },
- {
-  "id": "c0J4e8oVKwU",
-  "title": "Pemerintah Siapkan Aceh Tengah Jadi Sentra Bawang Putih",
-  "category": "Industri",
-  "program": "Kabar Petang",
-  "summary": "Pemerintah pusat menetapkan Kabupaten Aceh Tengah sebagai salah satu daerah pengembangan bawang putih nasional untuk mengejar target swasembada pada 2029.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya pemerintah menekan ketergantungan impor bawang putih yang selama ini membebani neraca perdagangan."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "uCmoNggl8FI",
+  "title": "Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Siang",
+  "summary": "Presiden Prabowo Subianto bersama Wakil Presiden Andi Amran Sulaiman dan sejumlah menteri membahas kesiapan pasokan energi nasional menjelang libur Natal dan Tahun Baru di Hambalang, Bogor.",
+  "takeaway": "Kesiapan pasokan energi selama libur panjang layak disimak karena menyangkut kelancaran distribusi BBM dan listrik yang berdampak pada aktivitas ekonomi masyarakat.",
+  "terbit": "2026-12-21T05:17:16+00:00"
+ },
+ {
   "id": "FJItshtPjRg",
   "title": "Pemerintah Siapkan Rp1,2 Triliun Perbaiki RS dan Sekolah di Papua",
   "category": "Makroekonomi",

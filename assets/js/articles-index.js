@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
+  "category": "UMKM",
+  "title": "PNM Perkuat [Perlindungan] Data Nasabah KPPS 8%",
+  "deck": "PNM menegaskan komitmen menjaga data pribadi lebih dari 2 juta nasabah program pembiayaan perempuan prasejahtera KPPS bersuku bunga 8 persen, seiring penguatan tata kelola perusahaan.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/pnm-perkuat-perlindungan-data-nasabah-kpps-8.jpg",
+  "imageV": "mxwwo41i",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "data pribadi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484830-jaga-kepercayaan-jutaan-nasabah-kpps-8-pnm-perkuat-sistem-perlindungan-data"
+ },
+ {
   "slug": "dooh-jawab-bursa-usai-saham-anjlok-22-55-right-issue-jalan-terus",
   "category": "Aksi Korporasi",
   "title": "DOOH Jawab Bursa Usai Saham Anjlok 22,55%: [Right Issue] Jalan Terus",
@@ -6513,21 +6530,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/di-pertemuan-kadin-mendag-busan-ajak-dunia-berdagang-dengan-indonesia",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "public-expose-wsbp-ekuitas-negatif-rp2-37-triliun-per-september",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose WSBP: [Ekuitas Negatif] Rp2,37 Triliun per September",
-  "deck": "Materi public expose WSBP menunjukkan defisiensi modal melebar ke Rp2,37 triliun pada September 2026, sementara pendapatan turun 7,7 persen dari tahun sebelumnya.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSBP",
-   "Waskita Beton Precast",
-   "Public Expose",
-   "Ekuitas Negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_WSBP_E003_b125f4cc-f7d4-4a47-9d62-1d6ad3b5de09-20261211202626.pdf",
-  "sourceLabel": "IDX"
  }
 ];

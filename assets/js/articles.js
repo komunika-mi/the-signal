@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pnm-perkuat-perlindungan-data-nasabah-kpps-8",
+  "category": "UMKM",
+  "title": "PNM Perkuat [Perlindungan] Data Nasabah KPPS 8%",
+  "deck": "PNM menegaskan komitmen menjaga data pribadi lebih dari 2 juta nasabah program pembiayaan perempuan prasejahtera KPPS bersuku bunga 8 persen, seiring penguatan tata kelola perusahaan.",
+  "image": "assets/img/pnm-perkuat-perlindungan-data-nasabah-kpps-8.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T13:27:03+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484830-jaga-kepercayaan-jutaan-nasabah-kpps-8-pnm-perkuat-sistem-perlindungan-data",
+  "tags": [
+   "PNM",
+   "KPPS",
+   "UMKM",
+   "data pribadi"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (Persero) atau PNM menyatakan tengah memperkuat sistem perlindungan data pribadi nasabahnya, khususnya peserta program Kredit Program Perempuan Prasejahtera (KPPS) dengan suku bunga 8 persen. Langkah ini penting karena program tersebut menyasar kelompok yang selama ini sulit mengakses pembiayaan formal, sehingga kepercayaan mereka terhadap pengelolaan data pribadi ikut menentukan keberlanjutan akses pembiayaan itu sendiri.",
+   "Program KPPS 8 persen ini tercatat sudah menjangkau lebih dari 2 juta nasabah perempuan dari kelompok prasejahtera. Data yang dikumpulkan dari nasabah tidak hanya dipakai sebagai syarat administrasi pinjaman, tetapi juga untuk mendukung proses pembiayaan dan koordinasi dengan kementerian serta lembaga pemerintah terkait, dengan mengacu pada aturan hukum yang berlaku.",
+   "Direktur Utama PNM, Kindaris, menyampaikan bahwa penguatan tata kelola data menjadi bagian dari prinsip kehati-hatian dan pengendalian risiko perusahaan, sejalan dengan semakin luasnya jangkauan pembiayaan yang diberikan. Ia menyebut pengelolaan informasi nasabah yang bertanggung jawab sebagai bagian dari penerapan tata kelola perusahaan yang baik, atau yang biasa disebut Good Corporate Governance."
+  ],
+  "fotoAdegan": "A cooperative field officer chatting with a woman arranging goods at a small roadside stall, mid-morning daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/21/6b28c3fb3cb9f-menjaga-kepercayaan-jutaan-nasabah-kpps-8-pnm-perkuat-tata-kelola-data_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan di sini bukan aturan baru, melainkan pernyataan PNM bahwa mereka memperkuat sistem penjagaan data pribadi nasabah program KPPS bersuku bunga 8 persen, program yang sudah menjangkau lebih dari 2 juta perempuan dari keluarga prasejahtera. Pihak yang paling terdampak adalah nasabah itu sendiri, sebab data mereka juga dipakai untuk koordinasi dengan kementerian dan lembaga pemerintah, bukan sekadar syarat pinjaman. Beritanya tidak menyebut langkah teknis konkret, misalnya sistem keamanan baru, sertifikasi kepatuhan, atau insiden tertentu yang memicu pernyataan ini, sehingga belum jelas apakah ini respons atas risiko nyata atau sekadar penegasan komitmen rutin. Yang perlu dicermati selanjutnya adalah apakah PNM merilis rincian langkah perlindungan data itu, misalnya lewat laporan tahunan atau hasil audit kepatuhan, karena itu yang akan menentukan apakah pernyataan ini punya tindak lanjut atau berhenti sebagai pernyataan di atas kertas.",
+  "imageV": "mxwwo41i"
+ },
+ {
   "slug": "dooh-jawab-bursa-usai-saham-anjlok-22-55-right-issue-jalan-terus",
   "category": "Aksi Korporasi",
   "title": "DOOH Jawab Bursa Usai Saham Anjlok 22,55%: [Right Issue] Jalan Terus",

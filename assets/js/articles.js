@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya",
+  "category": "Industri",
+  "title": "Harga Tapioka [Mahal], Zulhas Janji Normal Usai Panen Raya",
+  "deck": "Lonjakan harga tepung tapioka dipicu kelangkaan singkong akibat kemarau panjang. Menko Pangan Zulkifli Hasan memperkirakan harga kembali normal dalam satu hingga dua bulan begitu panen raya tiba.",
+  "image": "assets/img/harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T04:25:47+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484901-harga-tapioka-meroket-menko-pangan-ungkap-penyebabnya",
+  "tags": [
+   "tapioka",
+   "singkong",
+   "zulkifli hasan",
+   "amran sulaiman"
+  ],
+  "body": [
+   "Harga tepung tapioka melonjak dalam beberapa waktu terakhir, dan Menteri Koordinator Bidang Pangan Zulkifli Hasan menyebut penyebabnya adalah pasokan singkong yang menipis akibat musim kemarau panjang. Kondisi ini penting dicermati karena tapioka merupakan bahan baku yang dipakai luas di industri makanan, sehingga kenaikan harganya berpotensi menekan biaya produksi pelaku usaha yang bergantung padanya.",
+   "Menurut Zulkifli Hasan, kemarau membuat petani telat menanam singkong, sehingga hasil panen ikut berkurang dan memicu kenaikan harga bahan baku di pasaran. 'Ini kan harga naik, kita kan baru musim kemarau. Memang belum tanam, karena belum tanam tentu produksinya turun,' katanya seusai rapat bersama Presiden Prabowo Subianto di Hambalang, Kabupaten Bogor, Senin (21/12/2026).",
+   "Zulkifli Hasan optimistis situasi akan membaik seiring datangnya musim hujan yang memungkinkan petani kembali menanam. Ia memperkirakan produksi singkong akan pulih lewat panen raya dalam satu hingga dua bulan ke depan, sehingga harga tapioka berangsur kembali normal. 'Nah sekarang sudah hujan lebat begini, ini pasti musim tanam sudah. Tetapi musim tanam kan enggak langsung panen, mungkin sebulan dua bulan lagi. Jadi saya kira satu dua bulan mendatang kita akan panen raya, singkong ini kembali akan harganya normal,' jelasnya.",
+   "Wakil Presiden Andi Amran Sulaiman meminta pelaku industri tepung tapioka untuk tetap tenang menghadapi kenaikan harga bahan baku ini. Ia menilai situasi tersebut justru menguntungkan petani singkong, yang sebelumnya sempat terpuruk dengan harga jual sangat rendah di kisaran Rp500 hingga Rp700 per kilogram. Amran mendorong petani mempercepat penanaman untuk merespons tingginya permintaan pasar, sembari berharap industri memahami kondisi ini sebagai momen peningkatan kesejahteraan petani."
+  ],
+  "fotoAdegan": "Workers sorting freshly harvested cassava roots into piles at a rural collection point under heavy rain clouds",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/22/6b297742d4021-menteri-koordinator-bidang-pangan-zulkifli-hasan-memberikan-keterangan-media-di-hambalang-kabupaten-bogor-senin-2112_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah penjelasan resmi soal sebab harga tepung tapioka mahal, yaitu pasokan singkong turun karena kemarau panjang membuat petani telat tanam, dan pemerintah memproyeksikan harga balik normal dalam satu sampai dua bulan begitu panen raya tiba. Yang terdampak ada di dua sisi: petani singkong justru diuntungkan karena sebelumnya terpaksa menjual sangat murah, di kisaran Rp500 sampai Rp700 per kilogram, sementara pelaku industri tepung tapioka yang membeli bahan baku kini menanggung harga lebih mahal dan diminta pemerintah bersabar. Arahnya mengarah ke normalisasi musiman lewat siklus tanam dan panen, bukan kelangkaan yang berkepanjangan, karena pemerintah mengaitkan lonjakan harga langsung dengan datangnya hujan dan dimulainya musim tanam baru. Yang akan memastikan proyeksi ini benar adalah apakah panen raya betul-betul terjadi dalam satu sampai dua bulan ke depan dan harga tapioka di pasar benar turun sesuai perkiraan itu, sebab jeda waktu tanam ke panen yang disebutkan masih berupa perkiraan lisan, bukan jadwal resmi dari kementerian.",
+  "imageV": "mxxtv4w3"
+ },
+ {
   "slug": "investasi-kek-tembus-rp382-triliun-serap-330-ribu-pekerja",
   "category": "Industri",
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
@@ -28,7 +55,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan main KEK, melainkan tolok ukur keberhasilannya: pemerintah mulai menegaskan bahwa capaian Rp382,1 triliun investasi dan 330 ribu pekerja di 25 kawasan belum cukup, harus dibarengi kenaikan ekspor dan kualitas lapangan kerja. Pihak yang langsung terdampak adalah investor dan pengelola 18 KEK di luar Jawa, serta pelaku UMKM di sekitar kawasan yang didorong masuk rantai pasok. Arahnya tampak menuju dua jalur sekaligus, yaitu mempercepat realisasi kawasan yang sudah ada dan membuka pasar baru lewat perjanjian dagang dengan Uni Eropa yang efektif 1 Januari 2027 serta perubahan perjanjian dagang dengan Amerika Serikat yang diteken 15 Desember 2026. Yang akan menunjukkan apakah dorongan ini membuahkan hasil atau sekadar target di atas kertas adalah data realisasi investasi KEK pada triwulan I-2027, setelah perjanjian dengan Uni Eropa itu resmi berjalan.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",

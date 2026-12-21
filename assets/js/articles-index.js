@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya",
+  "category": "Industri",
+  "title": "Harga Tapioka [Mahal], Zulhas Janji Normal Usai Panen Raya",
+  "deck": "Lonjakan harga tepung tapioka dipicu kelangkaan singkong akibat kemarau panjang. Menko Pangan Zulkifli Hasan memperkirakan harga kembali normal dalam satu hingga dua bulan begitu panen raya tiba.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/harga-tapioka-mahal-zulhas-janji-normal-usai-panen-raya.jpg",
+  "imageV": "mxxtv4w3",
+  "tags": [
+   "tapioka",
+   "singkong",
+   "zulkifli hasan",
+   "amran sulaiman"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484901-harga-tapioka-meroket-menko-pangan-ungkap-penyebabnya"
+ },
+ {
   "slug": "investasi-kek-tembus-rp382-triliun-serap-330-ribu-pekerja",
   "category": "Industri",
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
@@ -6497,22 +6514,6 @@ var ARTICLES = [
    "BEI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SMII_E021_bae95e92-b497-4856-8a8d-0dec70a61661-20261214100628.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bold-fitch-tempatkan-peringkat-ke-rating-watch-negative",
-  "category": "Aksi Korporasi",
-  "title": "BOLD: Fitch Tempatkan Peringkat ke [Rating Watch Negative]",
-  "deck": "Fitch menempatkan peringkat kredit BUMA dan obligasi/sukuknya ke status Rating Watch Negative pada 3 Desember 2026, menyusul proposal restrukturisasi utang yang sebagian ditolak kreditor.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "Fitch Ratings",
-   "Rating Watch Negative",
-   "obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_ee255cc7-293a-41e3-a4e1-b31ab9eb0fac-20261214093058.pdf",
   "sourceLabel": "IDX"
  }
 ];

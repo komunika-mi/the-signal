@@ -5,6 +5,134 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "drma-komisaris-noel-jual-650-000-saham-hak-suara-jadi-1-94",
+  "category": "Aksi Korporasi",
+  "title": "DRMA: Komisaris Noel [Jual] 650.000 Saham, Hak Suara Jadi 1,94%",
+  "deck": "Komisaris DRMA Noel Aelyo Laras Kusuma Negara menjual 650.000 saham secara bertahap pada kisaran harga Rp920-Rp940, hak suaranya turun tipis ke 1,94 persen.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DRMA",
+   "kepemilikan saham",
+   "komisaris",
+   "divestasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-5313-00.pdf-0.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mglv-hentikan-layanan-ke-pelanggan-ikuti-aturan-ekspor-as",
+  "category": "Aksi Korporasi",
+  "title": "MGLV: [Hentikan] Layanan ke Pelanggan Ikuti Aturan Ekspor AS",
+  "deck": "NexAI (MGLV) menegaskan kepatuhan terhadap aturan ekspor AS dan menghentikan layanan ke sejumlah pelanggan pusat data sesuai aturan itu, tanpa merinci identitas maupun dampak keuangannya.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MGLV",
+   "pengendalian ekspor AS",
+   "pusat data AI",
+   "kepatuhan regulasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_7bfae84e-889e-4587-97cc-1a39968d4b52-20261221085911.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-inds-tpf-sewa-gedung-rp2-1-miliar-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi INDS-TPF: [Sewa] Gedung Rp2,1 Miliar/Tahun",
+  "deck": "Indospring (INDS) menyewakan lahan dan bangunan seluas 5.976 m2 ke afiliasinya, PT Toshin Prima Fine Blanking, senilai Rp2,1 miliar per tahun mulai 1 Januari 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INDS",
+   "Transaksi Afiliasi",
+   "Indospring",
+   "Toshin Prima Fine Blanking"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b-20261221085200.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inds-sewa-kantor-ke-indoprima-afiliasi-rp120-juta-2-tahun",
+  "category": "Aksi Korporasi",
+  "title": "INDS Sewa Kantor ke Indoprima [Afiliasi] Rp120 Juta/2 Tahun",
+  "deck": "Indospring menyewa ruang kantor 66 m2 di Gresik dari induk usahanya, PT Indoprima Investama, senilai Rp120 juta untuk masa dua tahun mulai 2027.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INDS",
+   "transaksi afiliasi",
+   "sewa kantor",
+   "Indoprima Investama"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_75bfdec4-e015-46ca-9edb-82262a609eb5-20261221085138.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "perpanjangan-fasilitas-kredit-sdpc-rp360-miliar-dari-cimb-niaga",
+  "category": "Aksi Korporasi",
+  "title": "[Perpanjangan] Fasilitas Kredit SDPC Rp360 Miliar dari CIMB Niaga",
+  "deck": "CIMB Niaga memperpanjang tiga fasilitas kredit SDPC senilai total Rp360 miliar untuk jangka satu tahun, menunjang kegiatan usaha perusahaan distribusi farmasi ini.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SDPC",
+   "fasilitas kredit",
+   "CIMB Niaga",
+   "Millennium Pharmacon"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SDPC_E019_a9c2d077-fd86-436b-a666-314c78ee0eec-20261221083519.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fasilitas-towr-dipangkas-jadi-rp2-triliun-amendemen-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas TOWR Dipangkas Jadi Rp2 Triliun: [Amendemen] 18 Desember",
+  "deck": "Protelindo dan enam anak usaha grup TOWR memangkas plafon fasilitas pinjaman dari Bank SMBC Indonesia dari Rp4 triliun jadi Rp2 triliun lewat amendemen keempat perjanjian fasilitas.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOWR",
+   "Protelindo",
+   "fasilitas kredit",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_8f5e5e21-80d6-4eb4-8a33-4662a66a996c-20261221081751.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "supr-teken-addendum-fasilitas-smbc-total-turun-ke-rp2-triliun",
+  "category": "Aksi Korporasi",
+  "title": "SUPR Teken Addendum Fasilitas SMBC, [Total] Turun ke Rp2 Triliun",
+  "deck": "Batas total fasilitas pinjaman SUPR dan enam afiliasinya di Bank SMBC Indonesia direvisi jadi Rp2 triliun, sub-limit SUPR tetap Rp1,4 triliun, dijamin Protelindo.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SUPR",
+   "Solusi Tunas Pratama",
+   "fasilitas kredit",
+   "Bank SMBC Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E019_2163b2bb-6209-4cc6-864f-ba5aca736777-20261221080727.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gems-suntik-modal-tks-rp19-miliar-modal-disetor-naik-jadi-rp449-2-m",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Suntik Modal TKS Rp19 Miliar: [Modal Disetor] Naik Jadi Rp449,2 M",
+  "deck": "GEMS menambah modal disetor anak usahanya, TKS, sebesar Rp19,02 miliar dari kas internal, sehingga total modal disetor TKS naik jadi Rp449,2 miliar.",
+  "date": "21 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "Trisula Kencana Sakti",
+   "penambahan modal",
+   "emiten batu bara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GEMS_E019_6b953c97-cb46-478e-95ce-a9276584f6d8-20261221080050.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "fmfn-tambah-modal-rp600-miliar-saham-preferen-untuk-kbc",
   "category": "Aksi Korporasi",
   "title": "FMFN Tambah Modal Rp600 Miliar: [Saham Preferen] untuk KBC",
@@ -6402,138 +6530,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_HITS_E003_932d863d-e353-4971-9989-1c89d3106bf5-20261211185459.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "cbdk-klarifikasi-kebakaran-pik2-bukan-area-operasional",
-  "category": "Aksi Korporasi",
-  "title": "CBDK Klarifikasi Kebakaran PIK2: [Bukan Area Operasional]",
-  "deck": "CBDK menegaskan ke Bursa Efek Indonesia bahwa kebakaran dekat kawasan PIK2 pada 9 Desember 2026 bukan di area operasionalnya, berjarak sekitar 318 meter dan tidak berdampak material.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBDK",
-   "kebakaran",
-   "PIK2",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_CBDK_E023A_990fa4be-db98-4b67-8bda-a4ed0d1ff129-20261211181126.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "laporan-keuangan-revisi-asli-q3-2026-laba-bersih-rp5-8-m-revisi",
-  "category": "Aksi Korporasi",
-  "title": "Laporan Keuangan Revisi ASLI Q3 2026: Laba Bersih Rp5,8 M [Revisi]",
-  "deck": "ASLI merilis revisi laporan keuangan kuartal III 2026, laba bersih Rp5,8 miliar setelah rugi Rp27 miliar tahun lalu, tapi tagihan belum tertagih melonjak 15 kali lipat.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ASLI",
-   "laporan keuangan",
-   "restatement",
-   "pemegang saham pengendali"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f85e5474-6d23-40b7-a0e8-00eb679c2c9b-1/FinancialStatement-2026-III-ASLI.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kkp-targetkan-5-000-kampung-nelayan-hingga-2029",
-  "category": "UMKM",
-  "title": "KKP Targetkan [5.000] Kampung Nelayan hingga 2029",
-  "deck": "KKP menggandeng Aspeksindo mengejar target 5.000 Kampung Nelayan Merah Putih pada 2029, dengan 1.269 titik dan 1.500 lokasi budidaya ditargetkan rampung akhir Desember 2026.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/kkp-targetkan-5-000-kampung-nelayan-hingga-2029.jpg",
-  "imageV": "mxivqd0i",
-  "tags": [
-   "KKP",
-   "Kampung Nelayan Merah Putih",
-   "Aspeksindo",
-   "Perikanan"
-  ],
-  "kreditFoto": "Kementerian Kelautan dan Perikanan",
-  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-gandeng-aspeksindo-percepat-pembangunan-5000-kampung-nelayan-merah-putih-LJ6W.html",
-  "sourceLabel": "Kementerian Kelautan dan Perikanan"
- },
- {
-  "slug": "indonesia-bawa-agenda-investasi-dan-energi-ke-g20-miami",
-  "category": "Global",
-  "title": "Indonesia Bawa Agenda [Investasi] dan Energi ke G20 Miami",
-  "deck": "Menko Airlangga mendampingi Presiden Prabowo Subianto ke KTT G20 Miami pada 14-15 Desember 2026, membawa agenda investasi, energi, dan dagang sebelum deklarasi pemimpin diadopsi.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/1-050-umkm-di-20-provinsi-didampingi-raih-sertifikasi-halal.jpg",
-  "tags": [
-   "G20 Miami",
-   "Airlangga Hartarto",
-   "Prabowo Subianto",
-   "Diplomasi Ekonomi"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7302/jelang-ktt-g20-miami-menko-airlangga-dampingi-presiden-prabowo-perkuat-agenda-ekonomi-global-indonesia",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026",
-  "category": "UMKM",
-  "title": "[Pijak] Bumi, Sandal Daur Ulang, Juara Desain Indonesia 2026",
-  "deck": "Kemendag menobatkan sandal ramah lingkungan Pijak Bumi sebagai Design of the Year 2026, sekaligus mengarahkan produk desain lokal menembus pasar Uni Eropa lewat I-EU CEPA.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/pijak-bumi-sandal-daur-ulang-juara-desain-indonesia-2026.jpg",
-  "imageV": "mxivqm91",
-  "tags": [
-   "GDI 2026",
-   "Ekspor UMKM",
-   "I-EU CEPA",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/pemerintah-terus-perkuat-daya-saing-produk-melalui-desain-berkualitas",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "pani-kebakaran-dekat-pik2-bukan-wilayah-operasional-klarifikasi",
-  "category": "Aksi Korporasi",
-  "title": "PANI: Kebakaran Dekat PIK2 Bukan Wilayah Operasional [Klarifikasi]",
-  "deck": "PANI menegaskan lokasi kebakaran 9 Desember dekat PIK2 bukan bagian kawasan pengembangan atau bisnisnya, dan tidak ada dampak material.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PANI",
-   "kebakaran",
-   "PIK2",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_PANI_E023A_d0cab123-431a-47dd-9722-9721a726fedb-20261211172207.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "almi-ke-bursa-utang-ke-maspion-us-20-19-juta-rasio-lancar-0-37x",
-  "category": "Aksi Korporasi",
-  "title": "ALMI ke Bursa: [Utang] ke Maspion US$20,19 Juta, Rasio Lancar 0,37x",
-  "deck": "ALMI mengaku utang ke Maspion US$20,19 juta tanpa jangka waktu, rasio lancar cuma 0,37 kali, dan belum ada aksi korporasi dalam tiga bulan ke depan.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ALMI",
-   "suspensi",
-   "Maspion",
-   "likuiditas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ALMI_E023A_2b5061ae-c773-4ffe-846b-48d963c98990-20261211171250.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor",
-  "category": "UMKM",
-  "title": "UMKM Subang Sulap Limbah Kelapa Jadi Produk [Ekspor]",
-  "deck": "Dakey House, UMKM binaan Rumah BUMN BRI di Subang, mengolah sabut dan tempurung kelapa menjadi produk ramah lingkungan yang menembus pasar Singapura dan Malaysia.",
-  "date": "11 Desember 2026",
-  "image": "assets/img/umkm-subang-sulap-limbah-kelapa-jadi-produk-ekspor.jpg",
-  "imageV": "mxivqmmx",
-  "tags": [
-   "UMKM",
-   "ekspor",
-   "limbah kelapa",
-   "Rumah BUMN BRI"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483180-limbah-kelapa-disulap-jadi-produk-ekspor-umkm-subang-ini-tembus-pasar-global"
  }
 ];

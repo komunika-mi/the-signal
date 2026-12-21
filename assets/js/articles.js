@@ -3,6 +3,243 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "drma-komisaris-noel-jual-650-000-saham-hak-suara-jadi-1-94",
+  "category": "Aksi Korporasi",
+  "title": "DRMA: Komisaris Noel [Jual] 650.000 Saham, Hak Suara Jadi 1,94%",
+  "deck": "Komisaris DRMA Noel Aelyo Laras Kusuma Negara menjual 650.000 saham secara bertahap pada kisaran harga Rp920-Rp940, hak suaranya turun tipis ke 1,94 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T09:23:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-21122026-5313-00.pdf-0.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DRMA",
+  "tags": [
+   "DRMA",
+   "kepemilikan saham",
+   "komisaris",
+   "divestasi"
+  ],
+  "body": [
+   "Dewan Komisaris PT Dharma Polimetal Tbk (DRMA), Noel Aelyo Laras Kusuma Negara, melaporkan penjualan tidak langsung atas 650.000 lembar sahamnya ke Otoritas Jasa Keuangan pada 21 Desember 2026. Jumlah saham yang dipegangnya turun dari 92.000.000 lembar menjadi 91.350.000 lembar, sehingga hak suaranya di perusahaan berkurang dari 1,96 persen menjadi 1,94 persen. Seluruh transaksi berstatus penjualan tidak langsung dengan tujuan yang tercatat sebagai divestasi.",
+   "Penjualan dilakukan bertahap dalam sembilan transaksi antara 26 November dan 17 Desember 2026. Rinciannya: 100.000 lembar pada 26 November seharga Rp935, 100.000 lembar pada 30 November seharga Rp940, lalu rangkaian transaksi pada pertengahan Desember berupa 50.000 lembar seharga Rp930 dan 100.000 lembar seharga Rp940 pada 14 Desember, 50.000 lembar seharga Rp925 pada 15 Desember, 99.300 lembar seharga Rp925 pada 16 Desember, serta tiga transaksi pada 17 Desember masing-masing 88.500 lembar seharga Rp920, 59.700 lembar seharga Rp925, dan 2.500 lembar seharga Rp930. Seluruhnya berupa saham biasa."
+  ],
+  "fotoAdegan": "Workers assembling metal automotive components along a production line inside an Indonesian auto parts factory, conveyor belts visible",
+  "takeaway": "Laporan ini netral bagi DRMA karena ukuran penjualannya kecil, hanya 0,71 persen dari total kepemilikan sang komisaris sebelum transaksi, sehingga terlalu tipis untuk dibaca sebagai sinyal hilangnya keyakinan terhadap perusahaan. Yang tersentuh di sini adalah hak suara komisaris di rapat pemegang saham, yang turun tipis dari 1,96 persen menjadi 1,94 persen, pergeseran yang nyaris tidak mengubah peta kekuatan suara di internal perusahaan. Transaksi ini juga tidak menambah jumlah saham DRMA yang beredar di pasar karena sifatnya pemindahan kepemilikan antarpihak, bukan penerbitan saham baru. Yang perlu dipantau berikutnya adalah apakah pola penjualan bertahap serupa berlanjut di laporan KSEI selanjutnya, karena baru dalam jumlah yang jauh lebih besar pola semacam ini pantas dibaca sebagai sinyal sikap komisaris terhadap perusahaan.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "LAPORAN KEPEMILIKAN ATAU SETIAP PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+ },
+ {
+  "slug": "mglv-hentikan-layanan-ke-pelanggan-ikuti-aturan-ekspor-as",
+  "category": "Aksi Korporasi",
+  "title": "MGLV: [Hentikan] Layanan ke Pelanggan Ikuti Aturan Ekspor AS",
+  "deck": "NexAI (MGLV) menegaskan kepatuhan terhadap aturan ekspor AS dan menghentikan layanan ke sejumlah pelanggan pusat data sesuai aturan itu, tanpa merinci identitas maupun dampak keuangannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:59:10",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_7bfae84e-889e-4587-97cc-1a39968d4b52-20261221085911.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MGLV",
+  "tags": [
+   "MGLV",
+   "pengendalian ekspor AS",
+   "pusat data AI",
+   "kepatuhan regulasi"
+  ],
+  "body": [
+   "PT NexAI Digital Infrastruktur Tbk (MGLV) menerbitkan koreksi atas surat keterbukaan informasi sebelumnya bernomor 042/NexAI/Corsec/XII/2026 yang juga terbit pada 21 Desember 2026, dengan melampirkan versi bahasa Inggris lengkap sebagai Lampiran 3. Isi laporan tidak berubah: Perseroan merilis siaran pers berjudul 'NexAI Statement on Export Control Compliance' yang menegaskan komitmen Perseroan beserta seluruh entitas anak untuk mematuhi penuh aturan yang berlaku, termasuk ketentuan pengendalian ekspor Amerika Serikat.",
+   "Menyusul perkembangan terbaru aturan pengendalian ekspor AS, NexAI melalui entitas anaknya telah meninjau hubungan dengan para pelanggannya dan mengambil langkah kepatuhan, termasuk menghentikan layanan apabila aturan mengharuskannya. Perseroan menegaskan perannya hanya sebagai penyedia infrastruktur fisik pusat data, yaitu ruang, pasokan daya, dan sistem pendinginan, serta tidak memiliki maupun mengoperasikan perangkat yang dipasang pelanggan di fasilitasnya. Dengan alasan kerahasiaan perjanjian komersial, Perseroan tidak mengungkap identitas pelanggan maupun rincian kontrak yang terdampak.",
+   "Presiden Direktur NexAI, Ahmad Zulfikar Said, dikutip dalam siaran pers mengatakan, \"Kepatuhan merupakan landasan cara NexAI beroperasi sekaligus landasan kepercayaan yang diberikan pelanggan, mitra, dan kreditur kepada kami,\" dan menambahkan perusahaan selalu bertindak cepat begitu regulasi mengharuskan. Perseroan menyatakan sampai tanggal laporan ini disampaikan, langkah tersebut belum berdampak merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya, dan kegiatan operasional serta ekspansi kapasitas pusat data tetap berjalan."
+  ],
+  "fotoAdegan": "Rows of server racks and cooling ducts inside a modern data center hall, a technician inspecting cables under cool blue lighting",
+  "takeaway": "Laporan ini condong negatif karena mengonfirmasi bahwa NexAI tengah memutus layanan ke sebagian pelanggan pusat datanya demi mematuhi aturan ekspor AS, sementara berapa banyak pelanggan atau berapa besar porsi pendapatan yang hilang sama sekali tidak diungkap. Yang tersentuh di sini adalah pos pendapatan sewa infrastruktur pusat data, karena setiap pelanggan yang diputus layanannya berarti hilangnya pemasukan sewa ruang, daya, dan pendinginan yang jadi sumber bisnis utama NexAI; aturan pengendalian ekspor AS sendiri adalah pembatasan dari pemerintah Amerika Serikat atas siapa saja yang boleh memakai teknologi atau perangkat canggih tertentu, dan karena NexAI menyewakan ruang ke penyedia layanan berbasis chip AI, aturan itu bisa menjangkau siapa penyewa fasilitasnya. Yang perlu dipantau berikutnya adalah keterbukaan informasi lanjutan yang dijanjikan Perseroan jika ada perkembangan baru soal aturan ekspor ini, serta laporan keuangan kuartal mendatang untuk melihat apakah pemutusan layanan ini benar-benar menggerus pendapatan sewa pusat data NexAI.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi kepada Publik dan Otoritas Jasa Keuangan sehubungan dengan Informasi atau Fakta Material (KOREKSI)"
+ },
+ {
+  "slug": "transaksi-afiliasi-inds-tpf-sewa-gedung-rp2-1-miliar-tahun",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi INDS-TPF: [Sewa] Gedung Rp2,1 Miliar/Tahun",
+  "deck": "Indospring (INDS) menyewakan lahan dan bangunan seluas 5.976 m2 ke afiliasinya, PT Toshin Prima Fine Blanking, senilai Rp2,1 miliar per tahun mulai 1 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:51:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b-20261221085200.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INDS",
+  "tags": [
+   "INDS",
+   "Transaksi Afiliasi",
+   "Indospring",
+   "Toshin Prima Fine Blanking"
+  ],
+  "body": [
+   "Indospring Tbk (INDS) meneken perjanjian sewa menyewa tanah dan bangunan dengan PT Toshin Prima Fine Blanking (TPF) pada 21 Desember 2026. Obyek transaksinya adalah sebagian ruang bangunan kantor seluas 5.976 meter persegi di kawasan Wringinanom, Gresik, dengan Hak Guna Bangunan Nomor 009, 034, dan 012. Nilai sewanya Rp2.101.161.000 per tahun, dibayar setiap bulan, untuk masa sewa satu tahun terhitung 1 Januari 2027 hingga 31 Desember 2027.",
+   "TPF berstatus pihak afiliasi karena berada di bawah pengendalian yang sama dengan Indospring dan memiliki manajemen yang sama. Karena itu, transaksi ini wajib dilaporkan ke Otoritas Jasa Keuangan sesuai POJK Nomor 42/POJK.04/2020 Pasal 6 ayat 1 huruf c. Karena nilainya kurang dari 0,5 persen dari modal disetor Indospring, perseroan tidak perlu meminta penilaian dari Kantor Jasa Penilai Publik (KJPP). Perusahaan sendiri menyatakan transaksi ini wajar.",
+   "Surat keterbukaan informasi ini ditandatangani oleh Bob Budiono atas nama Indospring dan ditujukan kepada Direktur Pengawasan Emiten dan Perusahaan Publik 2 OJK, Nailin Ni'Mah."
+  ],
+  "fotoAdegan": "Exterior of a low-rise industrial office building with a paved yard inside an East Java factory estate, overcast morning light",
+  "takeaway": "Transaksi ini netral bagi Indospring karena nilainya kecil, di bawah 0,5 persen dari modal disetor perseroan, sehingga lebih bersifat administratif ketimbang sinyal arah bisnis baru. Pembayaran sewa bulanan ini akan tercatat di pos pendapatan sewa atau beban sewa tergantung posisi Indospring sebagai pemilik atau penyewa ruang tersebut, namun dengan nilai Rp2,1 miliar per tahun dampaknya ke laporan keuangan perseroan sangat tipis. Karena di bawah ambang batas tertentu, transaksi ini juga tidak memerlukan penilaian independen dari penilai publik, cukup pernyataan wajar dari perseroan sendiri. Yang perlu dipantau adalah mulai berlakunya masa sewa pada 1 Januari 2027 hingga berakhirnya pada 31 Desember 2027, serta apakah perjanjian ini diperpanjang atau berubah nilai pada periode berikutnya.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Mulai masa sewa lahan dan bangunan ke TPF"
+   },
+   {
+    "tanggal": "2027-12-31",
+    "acara": "Berakhirnya masa sewa satu tahun"
+   }
+  ]
+ },
+ {
+  "slug": "inds-sewa-kantor-ke-indoprima-afiliasi-rp120-juta-2-tahun",
+  "category": "Aksi Korporasi",
+  "title": "INDS Sewa Kantor ke Indoprima [Afiliasi] Rp120 Juta/2 Tahun",
+  "deck": "Indospring menyewa ruang kantor 66 m2 di Gresik dari induk usahanya, PT Indoprima Investama, senilai Rp120 juta untuk masa dua tahun mulai 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:51:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_75bfdec4-e015-46ca-9edb-82262a609eb5-20261221085138.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INDS",
+  "tags": [
+   "INDS",
+   "transaksi afiliasi",
+   "sewa kantor",
+   "Indoprima Investama"
+  ],
+  "body": [
+   "PT Indospring Tbk menandatangani perjanjian sewa menyewa ruang kantor dengan PT Indoprima Investama (IIV) pada 21 Desember 2026. Objek sewa adalah sebagian ruang bangunan seluas 66 meter persegi di Jalan Mayjend Sungkono KM 3,1, Desa Prambangan, Kecamatan Kebomas, Kabupaten Gresik, untuk keperluan kantor. Nilai total sewa Rp120 juta untuk masa sewa dua tahun, terhitung sejak 1 Januari 2027 hingga 31 Desember 2028, dengan pembayaran dilakukan tahunan dan belum termasuk pajak. Artinya beban sewa yang ditanggung Indospring sekitar Rp60 juta per tahun.",
+   "PT Indoprima Investama berstatus sebagai entitas induk akhir Indospring, dengan kepemilikan langsung dan tidak langsung sebesar 90,23 persen saham perseroan. Karena hubungan kepemilikan itu, transaksi ini tergolong transaksi afiliasi berdasarkan Peraturan OJK No. 42/POJK.04/2020 pasal 6 ayat 1 huruf c, yang mewajibkan Indospring melaporkannya ke OJK. Karena nilai transaksi tercatat kurang dari 0,5 persen dari modal disetor perseroan, perusahaan tidak perlu menggunakan jasa penilai independen (KJPP) untuk menguji kewajaran harga sewa. Manajemen Indospring, yang diwakili Direktur Bob Budiono dalam laporan ini, menyatakan transaksi tersebut wajar."
+  ],
+  "fotoAdegan": "Exterior of a modest low-rise office building beside an industrial zone in Gresik, soft overcast morning light",
+  "takeaway": "Transaksi ini netral bagi Indospring karena nilainya sangat kecil, hanya sekitar Rp60 juta per tahun, dan tidak mengubah struktur kepemilikan atau pengendalian perusahaan oleh induk usahanya. Pos yang tersentuh hanya beban sewa kantor dalam laporan laba rugi, bukan ekuitas atau arus kas dalam jumlah berarti, sehingga pelaku pasar biasanya tidak menganggap transaksi afiliasi sekecil ini sebagai sinyal perubahan kinerja. Yang perlu dicermati selanjutnya adalah apakah masa sewa dua tahun ini, yang mulai berlaku 1 Januari 2027 dan berakhir 31 Desember 2028, akan diperpanjang dengan nilai yang berbeda saat jatuh tempo.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Mulai masa sewa kantor ke PT Indoprima Investama"
+   },
+   {
+    "tanggal": "2028-12-31",
+    "acara": "Berakhirnya masa sewa kantor dua tahun"
+   }
+  ]
+ },
+ {
+  "slug": "perpanjangan-fasilitas-kredit-sdpc-rp360-miliar-dari-cimb-niaga",
+  "category": "Aksi Korporasi",
+  "title": "[Perpanjangan] Fasilitas Kredit SDPC Rp360 Miliar dari CIMB Niaga",
+  "deck": "CIMB Niaga memperpanjang tiga fasilitas kredit SDPC senilai total Rp360 miliar untuk jangka satu tahun, menunjang kegiatan usaha perusahaan distribusi farmasi ini.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:35:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SDPC_E019_a9c2d077-fd86-436b-a666-314c78ee0eec-20261221083519.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SDPC",
+  "tags": [
+   "SDPC",
+   "fasilitas kredit",
+   "CIMB Niaga",
+   "Millennium Pharmacon"
+  ],
+  "body": [
+   "PT Millennium Pharmacon International Tbk (SDPC) menyampaikan keterbukaan informasi bahwa PT Bank CIMB Niaga Tbk telah menyetujui perpanjangan tiga fasilitas kredit perseroan per 18 Desember 2026. Total plafon maksimum ketiga fasilitas itu mencapai Rp360 miliar, dengan masa berlaku perjanjian selama satu tahun sejak tanggal tersebut.",
+   "Rinciannya, pertama Fasilitas Pinjaman Transaksi Khusus Trade Account Payable (PTK Trade AP) dengan plafon maksimum Rp300 miliar, yaitu fasilitas untuk membiayai pembayaran utang dagang perseroan ke pemasok. Kedua, Fasilitas Bank Garansi (BG) senilai maksimum Rp50 miliar, yang biasa dipakai untuk menjamin komitmen perseroan dalam tender atau kontrak dengan pihak ketiga. Ketiga, Fasilitas Pinjaman Rekening Koran (PRK) atau overdraft senilai maksimum Rp10 miliar, yang berfungsi sebagai dana talangan jangka pendek untuk kebutuhan operasional sehari-hari.",
+   "Perseroan menyatakan fasilitas kredit ini menunjang kegiatan usaha perusahaan, tanpa merinci dampak keuangan lebih lanjut. Laporan ditandatangani oleh Achmad Fahrozi selaku Plt. Corporate Secretary, dan tidak ada keterangan tambahan lain yang disampaikan dalam surat tersebut."
+  ],
+  "fotoAdegan": "Warehouse staff loading boxed pharmaceutical products onto a delivery truck inside a distribution warehouse, daytime light",
+  "takeaway": "Perpanjangan ini netral bagi fundamental SDPC, karena perseroan sekadar mempertahankan akses ke tiga fasilitas kredit yang sudah ada, bukan menambah kapasitas pendanaan baru maupun memangkasnya. Yang tersentuh di sini adalah likuiditas dan arus kas perusahaan, yaitu kemampuan membayar kewajiban jangka pendek. Fasilitas Trade AP menopang pembayaran ke pemasok obat dan alat kesehatan, bank garansi menopang komitmen ke mitra bisnis, dan overdraft jadi penyangga kas harian, sehingga ketiganya penting bagi distributor farmasi yang arus barangnya besar. Dokumen ini tidak menyebut apakah plafon naik, turun, atau sama dibanding perjanjian sebelumnya, sehingga belum bisa dibaca sebagai sinyal pelebaran atau penyempitan ruang gerak keuangan perseroan. Yang perlu dipantau berikutnya adalah realisasi pemakaian fasilitas ini di laporan keuangan mendatang, serta langkah perseroan menjelang berakhirnya masa perjanjian satu tahun yang dimulai 18 Desember 2026.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perpanjangan Fasilitas Kredit dari PT Bank CIMB Niaga Tbk"
+ },
+ {
+  "slug": "fasilitas-towr-dipangkas-jadi-rp2-triliun-amendemen-18-desember",
+  "category": "Aksi Korporasi",
+  "title": "Fasilitas TOWR Dipangkas Jadi Rp2 Triliun: [Amendemen] 18 Desember",
+  "deck": "Protelindo dan enam anak usaha grup TOWR memangkas plafon fasilitas pinjaman dari Bank SMBC Indonesia dari Rp4 triliun jadi Rp2 triliun lewat amendemen keempat perjanjian fasilitas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:17:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_8f5e5e21-80d6-4eb4-8a33-4662a66a996c-20261221081751.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOWR",
+  "tags": [
+   "TOWR",
+   "Protelindo",
+   "fasilitas kredit",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "Pada 18 Desember 2026, PT Bank SMBC Indonesia Tbk selaku pemberi pinjaman bersama tujuh perusahaan dalam grup Sarana Menara Nusantara, yaitu Protelindo, Iforte Solusi Infotek, Solusi Tunas Pratama (SUPR), BIT Teknologi Nusantara, Varnion Technology Semesta, Inti Bangun Sejahtera (IBST), dan Iforte Payment Infrastructure selaku para peminjam, menandatangani perubahan keempat atas perjanjian fasilitas kredit yang semula diteken 22 Oktober 2024. Lewat amendemen ini, batas total plafon pinjaman yang bisa ditarik para peminjam dari bank tersebut dipangkas dari Rp4 triliun menjadi Rp2 triliun.",
+   "Dalam perjanjian ini, Protelindo memberikan jaminan perusahaan atau corporate guarantee yang menanggung seluruh kewajiban para peminjam lain kepada bank. Perseroan mengklasifikasikan transaksi ini sebagai transaksi afiliasi berdasarkan POJK 42/2020, baik dari sisi pinjaman yang diterima langsung dari bank maupun dari sisi pemberian jaminan atas pinjaman tersebut. Meski begitu, transaksi ini dinyatakan bukan transaksi benturan kepentingan dan bukan transaksi material menurut POJK 17/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha.",
+   "TOWR menyatakan pelaksanaan transaksi ini tidak menimbulkan dampak negatif material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians in safety harnesses inspecting steel tower equipment under an overcast Indonesian sky.",
+  "takeaway": "Laporan ini NETRAL bagi fundamental TOWR, karena yang berubah hanyalah batas maksimum plafon kredit, bukan utang yang sudah ditarik, dan perseroan sendiri menegaskan tidak ada dampak negatif material. Yang tersentuh di sini adalah kapasitas utang grup usaha TOWR ke depan, yakni jumlah maksimum yang bisa dipinjam dari bank ini, dan posisi Protelindo sebagai penanggung jawab penuh lewat jaminan perusahaan jika salah satu anak usaha lain gagal bayar. Dokumen ini tidak mencantumkan tenggat atau agenda lanjutan apa pun selain tanggal penandatanganan 18 Desember 2026, sehingga yang perlu dipantau berikutnya adalah laporan keuangan mendatang untuk melihat berapa besar plafon baru ini benar-benar digunakan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara Protelindo, Iforte, STP, BIT, VTS, IBST dan IPAY dengan PT Bank "
+ },
+ {
+  "slug": "supr-teken-addendum-fasilitas-smbc-total-turun-ke-rp2-triliun",
+  "category": "Aksi Korporasi",
+  "title": "SUPR Teken Addendum Fasilitas SMBC, [Total] Turun ke Rp2 Triliun",
+  "deck": "Batas total fasilitas pinjaman SUPR dan enam afiliasinya di Bank SMBC Indonesia direvisi jadi Rp2 triliun, sub-limit SUPR tetap Rp1,4 triliun, dijamin Protelindo.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:07:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E019_2163b2bb-6209-4cc6-864f-ba5aca736777-20261221080727.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SUPR",
+  "tags": [
+   "SUPR",
+   "Solusi Tunas Pratama",
+   "fasilitas kredit",
+   "Bank SMBC Indonesia"
+  ],
+  "body": [
+   "Solusi Tunas Pratama Tbk (SUPR) bersama enam perusahaan terafiliasi, yaitu Protelindo, Iforte, IBST, BIT, VTS, dan IPAY, menandatangani perubahan keempat atas perjanjian fasilitas pinjaman dengan PT Bank SMBC Indonesia Tbk pada 18 Desember 2026. Perjanjian yang pertama kali diteken 22 Oktober 2024 ini mengubah batas total fasilitas yang disediakan Bank SMBC kepada seluruh peminjam menjadi Rp2 triliun, turun dari batas sebelumnya yang menurut nama berkas lampiran dokumen sebesar Rp4 triliun. Sub-limit yang dialokasikan khusus untuk SUPR sendiri tetap sebesar Rp1,4 triliun, tidak berubah dari sebelumnya.",
+   "Dalam perjanjian ini, Protelindo memberikan jaminan perusahaan atau corporate guarantee yang menanggung pemenuhan seluruh kewajiban semua peminjam kepada Bank SMBC. Perseroan menyatakan penandatanganan ini termasuk transaksi afiliasi sesuai Pasal 6 ayat (1) huruf (d) dan (e) POJK 42/2020, karena merupakan pinjaman langsung dari bank sekaligus pemberian jaminan atas pinjaman tersebut. Namun transaksi ini bukan transaksi benturan kepentingan dan bukan pula transaksi material menurut POJK 17/2020, sehingga tidak memerlukan persetujuan RUPS.",
+   "SUPR menegaskan bahwa pelaksanaan transaksi ini tidak menimbulkan dampak negatif yang material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan. Laporan ini juga merujuk pada surat keterbukaan informasi transaksi material perseroan sebelumnya, Nomor 039/DIR-STP/IV/2026 tertanggal 30 April 2026."
+  ],
+  "fotoAdegan": "Telecommunication tower technicians checking equipment at the base of a steel tower in rural Indonesia, late afternoon light, truck parked nearby",
+  "takeaway": "Laporan ini netral bagi SUPR, karena meski plafon total fasilitas kelompok di Bank SMBC dipangkas, jatah yang bisa dipakai SUPR sendiri tidak berubah dari Rp1,4 triliun dan perseroan menegaskan tidak ada dampak merugikan terhadap keuangannya. Yang tersentuh di sini adalah sisi kewajiban dan jaminan perusahaan, yakni janji Protelindo sebagai salah satu anggota kelompok usaha untuk menanggung utang seluruh peminjam kalau ada yang gagal bayar, sehingga menambah beban kontinjensi di laporan keuangan penjamin meski tidak otomatis menambah utang SUPR. Penurunan plafon total kelompok dari sekitar Rp4 triliun menjadi Rp2 triliun lebih terbaca sebagai penyesuaian ke kebutuhan pembiayaan riil ketimbang sinyal tekanan likuiditas, karena porsi SUPR sendiri tidak dipangkas. Yang perlu dipantau selanjutnya adalah seberapa besar SUPR akhirnya menarik dana dari sub-limit Rp1,4 triliun itu dan bagaimana penarikan tersebut tercermin pada rasio utang di laporan keuangan periode mendatang, karena dokumen ini tidak menyebut tanggal pencairan atau jatuh tempo baru.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara Protelindo, Iforte, STP, BIT, VTS, IBST dan IPAY dengan PT Bank "
+ },
+ {
+  "slug": "gems-suntik-modal-tks-rp19-miliar-modal-disetor-naik-jadi-rp449-2-m",
+  "category": "Aksi Korporasi",
+  "title": "GEMS Suntik Modal TKS Rp19 Miliar: [Modal Disetor] Naik Jadi Rp449,2 M",
+  "deck": "GEMS menambah modal disetor anak usahanya, TKS, sebesar Rp19,02 miliar dari kas internal, sehingga total modal disetor TKS naik jadi Rp449,2 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "21 Desember 2026",
+  "isoDate": "2026-12-21T08:00:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GEMS_E019_6b953c97-cb46-478e-95ce-a9276584f6d8-20261221080050.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "Trisula Kencana Sakti",
+   "penambahan modal",
+   "emiten batu bara"
+  ],
+  "body": [
+   "Golden Energy Mines Tbk (GEMS) menambah modal ditempatkan dan disetor di anak usahanya, PT Trisula Kencana Sakti (TKS), yang dikuasai GEMS dengan porsi 99,9999%. Berdasarkan akta notaris Hannywati Gunawan Nomor 178 tanggal 18 Desember 2026, seluruh tambahan modal tersebut diambil sendiri oleh GEMS, dengan dana yang berasal dari kas internal perseroan, bukan pinjaman maupun penerbitan saham baru ke publik.",
+   "Sebelum penambahan, modal disetor TKS tercatat Rp430.175.000.000, terdiri dari 860.349 lembar saham milik GEMS dan 1 lembar saham milik PT GEMS Energy Indonesia, dengan nilai nominal Rp500.000 per saham. Setelah penambahan, total modal disetor TKS naik menjadi Rp449.198.000.000, dengan jumlah saham GEMS bertambah 38.046 lembar menjadi 898.395 lembar. Porsi kepemilikan GEMS di TKS tetap 99,9999% karena PT GEMS Energy Indonesia tetap memegang 1 lembar saham. Modal dasar TKS tidak berubah di Rp450 miliar atau 900.000 lembar saham, sehingga saham dalam portepel atau saham yang belum diterbitkan berkurang dari 39.650 lembar menjadi 1.604 lembar.",
+   "GEMS menyebut dampak aksi ini adalah memperkuat posisi keuangan dan struktur modal TKS. Perseroan menegaskan bahwa dana tambahan tersebut bersumber dari kas internal, bukan dari pihak ketiga."
+  ],
+  "fotoAdegan": "Workers inspecting heavy mining machinery at an open-pit coal site, dusty haze, warm afternoon light",
+  "takeaway": "Penilaian kami netral, karena transaksi ini pada dasarnya bersifat internal grup: dana berpindah dari kas GEMS ke modal disetor anak usahanya sendiri, tanpa melibatkan pihak luar, tanpa utang baru, dan tanpa menambah jumlah saham GEMS yang beredar di pasar. Yang tersentuh hanya struktur ekuitas TKS di level anak usaha, bukan jumlah saham beredar atau laba per saham GEMS secara konsolidasi, sebab secara konsolidasi aksi ini cuma memindahkan kas yang sudah dimiliki grup menjadi modal disetor, bukan menyuntikkan dana segar dari luar. Dokumen ini tidak mencantumkan agenda atau tenggat lanjutan, sehingga yang perlu dipantau investor adalah laporan keuangan konsolidasi GEMS berikutnya untuk melihat apakah dana tambahan ini benar-benar digunakan memperluas kapasitas operasional TKS.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan modal ditempatkan dan disetor PT Trisula Kencana Sakti (TKS),anak perusahaan langsung Perseroan dengan kepemilikan sebesar 99,99%."
+ },
+ {
   "slug": "fmfn-tambah-modal-rp600-miliar-saham-preferen-untuk-kbc",
   "category": "Aksi Korporasi",
   "title": "FMFN Tambah Modal Rp600 Miliar: [Saham Preferen] untuk KBC",
@@ -24659,8 +24896,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-ggrp-jadwal-rapat-12-januari-2027-pendaftaran-18-des",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB GGRP: [Jadwal] Rapat 12 Januari 2027, Pendaftaran 18 Des",
-  "deck": "GGRP menjadwalkan RUPSLB pada 12 Januari 2027. Pendaftaran pemegang saham ditutup 18 Desember 2026, pemanggilan resmi terbit 21 Desember 2026.",
+  "title": "RUPSLB GGRP 12 Januari: [Agenda] Fasilitas Bank dan Jual Tanah",
+  "deck": "Pemanggilan resmi RUPSLB GGRP 12 Januari 2027 terbit, mengungkap empat agenda: fasilitas perbankan dan jaminan, dua perubahan anggaran dasar, serta rencana penjualan aset tanah.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T10:21:12",
@@ -24670,16 +24907,16 @@ var ARTICLES = [
   "tags": [
    "GGRP",
    "RUPSLB",
-   "Gunung Raja Paksi",
-   "KSEI"
+   "fasilitas perbankan",
+   "aset tanah"
   ],
   "body": [
-   "PT Gunung Raja Paksi Tbk (GGRP) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 12 Januari 2027 pukul 10.00 WIB, bertempat di kantor pusat perusahaan di Jalan Perjuangan, Cikarang Barat, Kabupaten Bekasi, Jawa Barat. Dalam dokumen ini, perusahaan belum mengungkapkan agenda atau mata acara rapat. Pengumuman baru memuat jadwal dan mekanisme teknis penyelenggaraan.",
-   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Jumat, 18 Desember 2026, yaitu satu hari kerja sebelum surat pemanggilan resmi diterbitkan pada Senin, 21 Desember 2026. Pemegang saham yang ingin mengusulkan tambahan agenda rapat harus mewakili sedikitnya 1/20 dari total saham dengan hak suara, dan mengajukannya paling lambat tujuh hari sebelum tanggal pemanggilan tersebut.",
-   "Perusahaan mendorong pemegang saham untuk menghadiri rapat secara elektronik dan memberikan kuasa lewat sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia. Pemberian atau perubahan kuasa, termasuk pilihan suara elektronik, dapat dilakukan sampai satu hari kerja sebelum rapat, yaitu hingga Senin, 11 Januari 2027. Surat ini ditandatangani secara elektronik oleh Siti Humayah atas nama Direksi Perseroan."
+   "PT Gunung Raja Paksi Tbk (GGRP) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 21 Desember 2026, yang sekaligus mengungkap empat agenda rapat untuk pertama kalinya. RUPSLB akan digelar Selasa, 12 Januari 2027 pukul 10.00 WIB di kantor pusat perusahaan di Cikarang Barat, Kabupaten Bekasi.",
+   "Agenda pertama adalah persetujuan rencana perusahaan memperoleh fasilitas perbankan baru sekaligus memberikan jaminan atas aset tertentu untuk fasilitas itu, dengan Direksi diberi kuasa mengurus seluruh proses pengajuan hingga pelaksanaannya. Agenda kedua dan ketiga berupa perubahan Anggaran Dasar, yaitu penyesuaian klasifikasi kegiatan usaha mengikuti KBLI 2025, serta perubahan Pasal 16 soal ambang batas nilai transaksi yang wajib mendapat persetujuan RUPS, termasuk aturan pendirian usaha baru atau penyertaan di perusahaan lain dan penyesuaian ketentuan kuorum rapat. Agenda keempat adalah persetujuan rencana menjual atau mengalihkan hak atas aset tanah milik perusahaan, yang disebut sebagai aset nonproduktif di luar area produksi, sebagai bagian dari efisiensi pengelolaan aset.",
+   "Jadwal RUPSLB ini sebelumnya sudah diumumkan awal Desember 2026, dengan pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Jumat, 18 Desember 2026. Pemegang saham dapat hadir secara fisik atau elektronik lewat aplikasi eASY.KSEI, dengan batas akhir pemberian kuasa fisik kepada biro administrasi efek perusahaan maupun deklarasi kehadiran dan pilihan suara elektronik jatuh pada Senin, 11 Januari 2027."
   ],
   "fotoAdegan": "Workers in hard hats inspecting rolled steel coils inside a large industrial steel manufacturing plant",
-  "takeaway": "Laporan ini netral bagi pemegang saham karena isinya baru sebatas jadwal dan mekanisme RUPSLB, belum memuat agenda atau keputusan apa pun yang berdampak langsung ke kinerja atau struktur permodalan perusahaan. RUPSLB biasanya dipakai untuk membahas hal di luar agenda rutin tahunan, seperti perubahan modal, aksi korporasi, atau perombakan pengurus, yang bisa memengaruhi jumlah saham beredar atau arus kas perusahaan jika nanti disetujui, sehingga pelaku pasar perlu menunggu rincian agendanya. Yang perlu dipantau adalah surat pemanggilan resmi yang akan terbit 21 Desember 2026, karena dokumen itu biasanya memuat mata acara rapat secara lengkap, serta hasil RUPSLB itu sendiri pada 12 Januari 2027.",
+  "takeaway": "Laporan ini netral bagi pemegang saham karena agenda yang diungkap bersifat prosedural dan belum memuat angka konkret soal nilai fasilitas perbankan atau harga tanah yang akan dijual, sehingga dampaknya terhadap keuangan perusahaan belum bisa diukur. Agenda rapat ini menyentuh arus kas dan beban bunga GGRP, yakni uang yang masuk atau keluar dari kas perusahaan serta bunga pinjaman yang harus dibayar, karena fasilitas perbankan baru biasanya menambah utang sekaligus jaminan atas aset, sementara penjualan tanah bisa mendatangkan uang tunai. Tidak ada agenda yang menyangkut penambahan jumlah saham beredar, sehingga laba per saham pemegang saham lama tidak langsung terpengaruh oleh rencana ini. Yang perlu dipantau adalah hasil pemungutan suara pada RUPSLB 12 Januari 2027, termasuk apakah keempat agenda disetujui, serta pengumuman nilai fasilitas perbankan dan harga penjualan tanah yang biasanya menyusul lewat keterbukaan informasi berikutnya.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -24693,10 +24930,23 @@ var ARTICLES = [
     "acara": "Pemanggilan resmi RUPSLB diterbitkan"
    },
    {
+    "tanggal": "2027-01-11",
+    "acara": "Batas akhir pemberian kuasa dan deklarasi e-voting"
+   },
+   {
     "tanggal": "2027-01-12",
     "acara": "Pelaksanaan RUPSLB GGRP"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-21T09:10:46",
+    "ringkas": "Pemanggilan resmi RUPSLB GGRP terbit, mengungkap empat agenda: fasilitas perbankan, perubahan anggaran dasar, dan penjualan aset tanah.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GGRP_E002_7182888a-9625-4dac-ba31-98562b15ffe7-20261221091047.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-21T09:10:46"
  },
  {
   "slug": "jaff-market-2026-dibuka-amar-bank-jadi-sponsor-utama",
@@ -62165,8 +62415,8 @@ var ARTICLES = [
  {
   "slug": "mbto-jadwalkan-rupslb-agendakan-pergantian-direksi-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB MBTO 17 Desember: [Komisaris Utama] Kilala Tilaar Diusulkan",
-  "deck": "Panggilan resmi RUPSLB Martina Berto (MBTO) terbit, mengusulkan Dr. Kilala Tilaar sebagai calon Komisaris Utama baru yang punya hubungan keluarga dengan pemegang saham pengendali perusahaan.",
+  "title": "RUPSLB MBTO 17 Desember: [Disetujui] Kilala Tilaar Komisaris Utama",
+  "deck": "RUPSLB Martina Berto (MBTO) resmi menyetujui Kilala Tilaar menjadi Komisaris Utama baru, dengan 99,99 persen suara setuju dari pemegang saham yang hadir mewakili 67,82 persen total saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T08:12:02",
@@ -62180,12 +62430,13 @@ var ARTICLES = [
    "Martina Berto"
   ],
   "body": [
-   "Martina Berto Tbk (MBTO) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 25 November 2026, dan untuk pertama kalinya menyebut nama calon pengurus baru. Dr. Kilala Tilaar diusulkan menjadi Komisaris Utama, setelah sebelumnya menjabat Direktur Perseroan sejak 2 Oktober 2020. Dalam dokumen pencalonan, perusahaan mengungkapkan bahwa Kilala Tilaar punya hubungan keluarga dengan anggota Dewan Komisaris lain, sesama anggota Direksi, dan pemegang saham pengendali Perseroan, serta memiliki 0,01 persen saham Martina Berto.",
-   "RUPSLB akan digelar Kamis, 17 Desember 2026, pukul 10.00 WIB, di Griya Cipta Wanita, kantor Perseroan di Jalan Pulo Kambing II No. 1, Pulogadung, Jakarta Timur, baik secara fisik maupun elektronik lewat sistem eASY.KSEI milik Kustodian Sentral Efek Indonesia. Agenda tunggal rapat adalah persetujuan perubahan susunan Direksi dan Dewan Komisaris Perseroan. Pemegang saham yang berhak hadir adalah yang tercatat dalam daftar pemegang saham per Selasa, 24 November 2026.",
-   "Bagi pemegang saham yang ingin memberi kuasa dengan formulir konvensional, dokumennya harus diterima biro administrasi efek Perseroan, PT Adimitra Jasa Korpora, paling lambat Senin, 14 Desember 2026. Bagi yang memilih memberi suara lebih dulu lewat aplikasi eASY.KSEI, batas waktunya pukul 12.00 WIB pada Rabu, 16 Desember 2026, sehari sebelum rapat. Setiap saham memberi hak satu suara, dan rapat baru sah digelar jika lebih dari separuh total saham berhak suara hadir atau terwakili."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Martina Berto Tbk (MBTO) yang digelar Kamis, 17 Desember 2026, resmi menyetujui pengangkatan Dr. Kilala Tilaar sebagai Komisaris Utama baru, menggantikan posisinya sebelumnya sebagai Direktur Perseroan. Rapat dihadiri pemegang saham yang mewakili 725.625.873 saham, atau 67,82 persen dari 1.070.000.000 total saham berhak suara. Dari jumlah itu, 725.625.773 suara atau 99,99 persen menyatakan setuju, 100 suara menolak, dan tidak ada suara abstain.",
+   "Dengan keputusan ini, susunan pengurus Perseroan yang berlaku sejak penutupan rapat sampai dengan penutupan RUPST tahun 2028 adalah sebagai berikut. Direksi: Bryan David Emil sebagai Direktur Utama dan Patricia Husada sebagai Direktur. Dewan Komisaris: Kilala Tilaar sebagai Komisaris Utama, Pingkan Engelien sebagai Komisaris, dan Purba Sibarani sebagai Komisaris Independen.",
+   "Pencalonan Kilala Tilaar sebagai Komisaris Utama pertama kali diumumkan lewat panggilan resmi RUPSLB pada 25 November 2026. Dalam dokumen pencalonan itu, Perseroan sudah mengungkapkan bahwa Kilala Tilaar punya hubungan keluarga dengan anggota Dewan Komisaris lain, sesama anggota Direksi, dan pemegang saham pengendali Perseroan, serta memiliki 0,01 persen saham Martina Berto.",
+   "Menurut surat keterangan notaris Dr. Christina Dwi Utami, rapat berlangsung di Griya Cipta Wanita, kantor Perseroan di Pulogadung, Jakarta Timur, dari pukul 10.20 hingga 10.37 WIB, dipimpin oleh Purba Sibarani selaku Komisaris Independen. Tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat atas agenda tunggal rapat tersebut."
   ],
   "fotoAdegan": "Empty formal meeting hall with rows of chairs facing a podium, soft morning light through large windows in an office building",
-  "takeaway": "Panggilan ini tetap netral bagi kondisi keuangan Martina Berto karena tidak menyentuh modal, utang, atau laba perusahaan, tapi catatan afiliasi pada calon Komisaris Utama pantas diperhatikan. Yang tersentuh di sini adalah struktur pengawasan perusahaan, bukan pos keuangan seperti ekuitas atau laba per saham, namun pelaku pasar tetap mencermatinya karena komisaris yang punya hubungan keluarga dengan direksi dan pemegang saham pengendali berarti fungsi pengawasan independen terhadap manajemen jadi lebih lemah, sesuatu yang biasa jadi perhatian investor minoritas di perusahaan keluarga. Yang perlu dipantau berikutnya adalah hasil pemungutan suara di RUPSLB pada 17 Desember 2026, serta dua tenggat administratif sebelumnya, yaitu penyerahan kuasa konvensional pada 14 Desember 2026 dan batas suara elektronik lanjutan pada 16 Desember 2026.",
+  "takeaway": "Hasil RUPSLB ini tetap netral bagi kondisi keuangan Martina Berto, karena keputusannya hanya mengubah susunan pengurus, bukan modal, utang, atau laba perusahaan, meski disahkan dengan suara mayoritas mutlak 99,99 persen. Yang tersentuh adalah struktur pengawasan perusahaan, bukan pos keuangan seperti ekuitas atau laba per saham, tapi investor tetap mencermatinya karena Komisaris Utama baru punya hubungan keluarga dengan komisaris lain, direksi, dan pemegang saham pengendali, sehingga fungsi pengawasan independen terhadap manajemen berpotensi melemah. Yang perlu dipantau berikutnya adalah penuangan keputusan ini ke akta notaris dan pemberitahuan resmi ke instansi berwenang, serta bagaimana kinerja pengurus baru ini diawasi hingga masa jabatannya berakhir pada penutupan RUPST tahun 2028.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -62193,9 +62444,15 @@ var ARTICLES = [
     "ringkas": "Panggilan resmi RUPSLB terbit, calon Komisaris Utama Dr. Kilala Tilaar diusulkan meski punya hubungan keluarga dengan pemegang saham pengendali.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261125_MBTO_E002_5ad34678-2756-42c7-b1dd-0dcc8a690b82-20261125135753.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-21T09:09:34",
+    "ringkas": "RUPSLB MBTO menyetujui Kilala Tilaar menjadi Komisaris Utama dengan 99,99 persen suara setuju dari pemegang saham yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MBTO_E013_87f17828-98cd-41f4-93fb-135610dd51e0-20261221090937.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-25T13:57:51",
+  "diperbarui": "2026-12-21T09:09:34",
   "jadwal": [
    {
     "tanggal": "2026-11-24",

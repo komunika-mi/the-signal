@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-22T05:21:01.871+07:00",
+ "diperbarui": "2026-12-23T03:34:11.441+07:00",
  "entri": [
+  {
+   "id": "2026-12-22-3",
+   "edisi": "2026-12-22",
+   "benang": "Stok Pangan Aman, Tapioka Jadi Pengecualian",
+   "klaim": "Arahnya cenderung stabil secara umum menjelang Nataru, dengan tekanan yang masih bersifat lokal dan musiman alih-alih meluas ke komoditas pangan utama.",
+   "penanda": "Pergerakan harga riil di pasar selama libur Natal dan Tahun Baru.",
+   "tenggat": null,
+   "tenggatLabel": "selama libur Natal dan Tahun Baru dalam beberapa hari ke depan",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-22-2",
+   "edisi": "2026-12-22",
+   "benang": "Jurang Kas Emiten Kian Lebar",
+   "klaim": "Pola ini melanjutkan benang kemarin soal jurang kas yang melebar, dengan emiten mapan makin leluasa memenuhi kewajiban sementara emiten kecil menumpuk tanda tekanan.",
+   "penanda": "Laporan keuangan penuh 2026 KLIN dan perkembangan RUPS di DFAM maupun KRYA.",
+   "tenggat": null,
+   "tenggatLabel": null,
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-22-1",
+   "edisi": "2026-12-22",
+   "benang": "Kendali Negara atas Ekspor SDA Diperketat",
+   "klaim": "Arahnya jelas menuju kontrol negara yang lebih ketat atas komoditas ekspor strategis, melanjutkan pola pengetatan ekspor yang sudah terlihat kemarin.",
+   "penanda": "Respons eksportir batu bara, sawit, dan feroaloi begitu portal Danantara benar-benar berjalan pada 1 Januari 2027.",
+   "tenggat": "2027-01-01",
+   "tenggatLabel": "portal Danantara benar-benar berjalan pada 1 Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-21-2",
    "edisi": "2026-12-21",

@@ -3,6 +3,211 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "uma-klas-22-desember-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "UMA KLAS 22 Desember: [Tak Ada] Informasi Material Baru",
+  "deck": "Merespons surat BEI soal lonjakan transaksi saham periode 11-21 Desember 2026, KLAS menyatakan tak ada informasi material tersembunyi maupun rencana aksi korporasi dalam waktu dekat.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:47:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KLAS_E023A_016703e4-5aa9-499c-97ad-422db94d45e0-20261222134751.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KLAS",
+  "tags": [
+   "KLAS",
+   "UMA",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "Mengacu pada surat PT Bursa Efek Indonesia Nomor S-16018/BEI.PP1/12-2026 tanggal 22 Desember 2026, bursa meminta PT Pelayaran Kurnia Lautan Semesta Tbk (KLAS) menjelaskan lonjakan fluktuasi harga dan aktivitas transaksi sahamnya selama periode 11 sampai 21 Desember 2026. Dalam suratnya yang juga bertanggal 22 Desember 2026, perusahaan menjawab bahwa sampai saat surat itu dibuat, tidak ada informasi atau fakta material yang belum diungkapkan ke publik yang bisa memengaruhi harga sahamnya, baik yang diatur dalam POJK Nomor 31/2015 tentang keterbukaan informasi maupun Peraturan BEI Nomor I-E butir III.2.1 dan IV.2.1.",
+   "Perusahaan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu yang seharusnya dilaporkan berdasarkan POJK Nomor 11/2017 tentang laporan kepemilikan saham, namun belum disampaikan ke OJK dan bursa. Untuk tiga bulan ke depan, KLAS menyatakan tidak memiliki rencana aksi korporasi apa pun yang bisa berdampak pada status pencatatan sahamnya di bursa. Sekretaris perusahaan turut mengonfirmasi langsung kepada pemegang saham utama atau mayoritas, dan hasilnya pemegang saham tersebut juga tidak memiliki rencana transaksi atau perubahan kepemilikan saham di KLAS.",
+   "Surat tanggapan ini merupakan prosedur standar yang diwajibkan bursa setiap kali saham suatu emiten mengalami pergerakan harga atau volume transaksi yang dianggap tidak wajar, dikenal sebagai Unusual Market Activity (UMA). Dengan jawaban ini, KLAS menutup permintaan klarifikasi bursa tanpa mengungkapkan informasi baru apa pun di luar yang sudah tercatat secara publik."
+  ],
+  "fotoAdegan": "A coastal cargo ship anchored near a busy Indonesian port, tugboats nearby, workers on deck, overcast afternoon light",
+  "takeaway": "Laporan ini netral bagi KLAS karena isinya sekadar konfirmasi bahwa tidak ada informasi tersembunyi di balik gejolak harga sahamnya, bukan pengumuman perubahan bisnis atau keuangan apa pun. Tidak ada pos kinerja seperti ekuitas, arus kas, atau laba per saham yang tersentuh di sini, pasar hanya mendapat kepastian administratif bahwa lonjakan harga 11-21 Desember 2026 tidak dipicu aksi korporasi, perubahan kepemilikan, atau fakta material yang disembunyikan. Yang perlu dipantau adalah konsistensi pernyataan ini, karena perusahaan sudah berjanji tidak ada rencana aksi korporasi dalam tiga bulan ke depan terhitung sejak 22 Desember 2026, dan setiap penyimpangan dari janji itu akan menjadi sorotan berikutnya bagi bursa maupun investor.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "tender-wajib-andi-pjs-tawar-rp30-saham-maks-rp120-m-mto",
+  "category": "Aksi Korporasi",
+  "title": "Tender Wajib ANDI: PJS Tawar Rp30/Saham, Maks Rp120 M [MTO]",
+  "deck": "PT Puncak Jaya Sejahtera wajib menawar beli saham publik ANDI sebanyak-banyaknya 4 miliar lembar seharga Rp30 per saham, mulai 23 Desember 2026 hingga 21 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:43:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ANDI_E019_27dfa3e8-57b3-45b6-8921-f4056d9af3d9-20261222134337.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ANDI",
+  "tags": [
+   "ANDI",
+   "tender offer",
+   "akuisisi",
+   "Puncak Jaya Sejahtera"
+  ],
+  "body": [
+   "PT Puncak Jaya Sejahtera (PJS) mengumumkan penawaran tender wajib atas saham PT Andira Agro Tbk (ANDI) setelah resmi menjadi pengendali baru perseroan. Status itu diperoleh PJS lewat pembelian 3.085.500.000 saham ANDI, setara 33 persen dari modal disetor, dari dua pemegang saham lama yakni PT Central Energi Pratama (CEP) sebanyak 2.385.530.000 saham atau 25,51 persen, dan PT Anugerah Perkasa Semesta (APS) sebanyak 699.970.000 saham atau 7,49 persen. Perjanjian jual beli diteken 23 Oktober 2026 dan transaksinya rampung 26 Oktober 2026, dengan harga Rp30 per saham.",
+   "Karena akuisisi itu membuat PJS mampu menentukan komposisi mayoritas direksi dan komisaris ANDI, aturan Otoritas Jasa Keuangan No. 9/POJK.04/2018 mewajibkan PJS menawar beli saham milik pemegang saham publik. Penawaran berlaku untuk maksimal 4.000.000.000 saham atau 42,78 persen dari modal disetor ANDI, dengan harga sama seperti harga akuisisi, yaitu Rp30 per saham, sehingga nilai transaksi tender bisa mencapai maksimal Rp120 miliar. Periode penawaran berlangsung 23 Desember 2026 sampai 21 Januari 2027, dengan tanggal pembayaran 29 Januari 2027. Saham CEP yang tersisa, sekitar 24,22 persen, dikecualikan dari tender ini karena CEP sudah bertransaksi langsung dengan PJS dan berstatus pemegang saham utama. Akibatnya, kepemilikan PJS di ANDI paling tinggi akan mencapai 75,78 persen sekalipun seluruh pemegang saham publik yang berhak melepas sahamnya.",
+   "PJS menunjuk PT Indo Premier Sekuritas sebagai perusahaan efek pelaksana tender, dan diwakili oleh Ir. Erik Setiawan selaku satu-satunya direktur PJS. Dalam dokumen ini, PJS menyatakan tidak berencana melikuidasi ANDI, mengubah kebijakan dividen, menghapus pencatatan saham dari bursa, atau melakukan go private. Tujuan akuisisi disebut untuk melanjutkan dan mengoptimalkan bisnis perkebunan dan pengolahan kelapa sawit yang sudah berjalan di ANDI."
+  ],
+  "fotoAdegan": "Workers harvesting oil palm fruit bunches on a plantation, loaded trucks waiting nearby under overcast morning sky",
+  "takeaway": "Laporan ini netral bagi ANDI karena penawaran tender wajib sekadar menjalankan kewajiban hukum setelah pergantian pengendali, dengan harga yang sama persis dengan harga akuisisi sehingga tidak ada premi tambahan bagi pemegang saham publik yang menjual. Yang tersentuh di sini adalah komposisi pemegang saham dan hak suara, bukan laba atau arus kas perusahaan, sebab ini transaksi jual beli saham antar pemegang saham lama dan baru, bukan penerbitan saham baru atau utang baru, jadi tidak otomatis mengubah kinerja keuangan ANDI. Pemegang saham publik perlu memperhatikan dua tenggat konkret, yaitu periode penawaran yang berlangsung 23 Desember 2026 sampai 21 Januari 2027 dan tanggal pembayaran 29 Januari 2027 bagi yang menyerahkan formulir penjualan. ANDI juga sudah menjadwalkan RUPSLB pada 11 Januari 2027 dengan agenda yang mencakup perubahan direksi dan komisaris, yang patut dicermati karena bisa jadi langkah PJS mengkonsolidasikan kendali manajemennya setelah tender ini berakhir.",
+  "sentimen": "netral",
+  "peristiwa": "tender-offer",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi dalam rangka Penawaran Tender Wajib yang harus dilakukan sehubungan dengan adanya pengambilalihan perusahaan terbuka sebagaimana dimaksud da",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Pengumuman keterbukaan informasi tender wajib"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Mulai periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2027-01-21",
+    "acara": "Berakhir periode penawaran tender wajib"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Tanggal pembayaran tender wajib"
+   }
+  ]
+ },
+ {
+  "slug": "doss-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "DOSS: [Dematerialisasi] Saham Warkat, Tenggat Konversi 6 Mei 2030",
+  "deck": "PT Global Sukses Digital Tbk (DOSS) mewajibkan pemegang saham berbentuk sertifikat fisik mengembalikan dan mengonversinya, dengan batas waktu 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:22:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DOSS_E019_fdb9c4c6-5a22-45bd-ad57-511a8cd95117-20261222132220.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DOSS",
+  "tags": [
+   "DOSS",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "POJK 9/2025"
+  ],
+  "body": [
+   "PT Global Sukses Digital Tbk (DOSS) mengumumkan pelaksanaan dematerialisasi saham sesuai Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset Yang Tidak Diklaim di Pasar Modal, yang berlaku sejak 6 Mei 2025. Dalam surat bernomor 056/GSD-CORSEC/XII/2026 yang ditandatangani Direktur Eddy Yulianto tertanggal 21 Desember 2026, perseroan meminta pemegang saham yang masih memegang saham dalam bentuk warkat atau Surat Kolektif Saham (SKS) untuk mengembalikan dokumen tersebut agar dikonversi menjadi saham tanpa warkat dan dimasukkan ke Rekening Titipan. Pengumuman ini sudah dipublikasikan di situs perseroan dan situs Bursa Efek Indonesia pada 16 Desember 2026.",
+   "Bagi pemegang saham yang sudah memiliki Sub Rekening Efek (SRE) di perusahaan efek atau bank kustodian, konversi bisa dilakukan langsung melalui sistem C-BEST milik KSEI dengan biaya konversi mengikuti jumlah saham yang dikonversi. Bagi yang belum punya SRE, saham akan dicatat di Rekening Titipan atas nama pemegang saham, dengan syarat menyerahkan SKS asli, salinan KTP ber-NIK terbaru atau paspor bagi WNA atau dokumen pendirian badan hukum, salinan NPWP, alamat email dan nomor telepon aktif, serta membayar biaya dematerialisasi kepada Biro Administrasi Efek (BAE) perseroan, PT Adimitra Jasa Korpora di Kirana Boutique Office, Kelapa Gading, Jakarta Utara. BAE akan menerbitkan Single Investor Identification (SID) dan Keterangan Kepemilikan Saham dalam 2 hari kerja setelah dokumen diterima lengkap, dan saham di Rekening Titipan baru bisa ditransaksikan di bursa setelah dipindahkan ke Rekening Penitipan Kolektif KSEI melalui perusahaan efek atau bank kustodian.",
+   "Perseroan menegaskan jangka waktu pelaksanaan dematerialisasi adalah 5 tahun sejak 6 Mei 2025 dan berakhir pada 6 Mei 2030. Setelah tenggat itu, saham warkat yang belum dikonversi tidak bisa diperjualbelikan baik di bursa maupun di luar bursa, dan akan dikategorikan sebagai aset tidak diklaim yang dialihkan ke Rekening Titipan atas nama pihak yang ditunjuk OJK, sementara SKS lama dinyatakan tidak berlaku. Pemegang saham yang sahamnya sudah masuk kategori ini masih punya hak mengajukan klaim kepemilikan melalui BAE paling lama 5 tahun setelah periode dematerialisasi berakhir, dan ada jendela penarikan khusus dari 6 Mei 2035 hingga 6 Mei 2065 bagi saham yang sudah tercatat sebagai aset tidak diklaim."
+  ],
+  "fotoAdegan": "Administrative staff organizing stacks of paper certificates and rubber stamps at a busy document processing counter indoors",
+  "takeaway": "Pengumuman ini netral bagi fundamental DOSS karena sifatnya kewajiban regulasi yang berlaku sama untuk seluruh emiten di bursa, bukan cerminan kondisi keuangan atau operasional perusahaan, dan perseroan sendiri menegaskan tidak ada dampak terhadap kegiatan usahanya. Yang tersentuh bukan pos laporan keuangan seperti ekuitas atau laba per saham, melainkan status pencatatan kepemilikan saham, pemegang saham yang masih memegang sertifikat fisik (saham warkat atau Surat Kolektif Saham/SKS) harus mengonversinya menjadi catatan elektronik di KSEI agar sahamnya tetap bisa diperjualbelikan di bursa. Yang perlu dipantau pemegang saham warkat DOSS adalah tenggat 6 Mei 2030, sebab setelah tanggal itu saham yang belum didematerialisasi tidak bisa ditransaksikan di bursa maupun di luar bursa dan berisiko masuk kategori aset tidak diklaim, dengan hak klaim kepemilikan yang kemudian dibatasi hingga 6 Mei 2035.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Demateralisasi Efek Bersifat Ekuitas",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Pengumuman dipublikasikan di situs perseroan dan IDX"
+   },
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Awal periode klaim penarikan saham aset tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Akhir periode klaim penarikan saham aset tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "pemeringkatan-fore-pefindo-tetapkan-ida-stabil",
+  "category": "Aksi Korporasi",
+  "title": "Pemeringkatan FORE: PEFINDO Tetapkan [idA] Stabil",
+  "deck": "PEFINDO menetapkan peringkat korporasi idA dengan prospek stabil untuk FORE, berlaku 10 September 2026 hingga 1 September 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:17:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FORE_E019_602699d1-c464-4899-84c0-900dcdb28cae-20261222131716.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FORE",
+  "tags": [
+   "FORE",
+   "PEFINDO",
+   "pemeringkatan korporasi",
+   "rating idA"
+  ],
+  "body": [
+   "PT Fore Kopi Indonesia Tbk (FORE) mengumumkan bahwa PT Pemeringkat Efek Indonesia (PEFINDO) menetapkan peringkat korporasi idA dengan prospek stabil untuk perusahaan. Peringkat ini diputuskan oleh Komite Pemeringkatan PEFINDO pada 10 September 2026 dan berlaku untuk periode 10 September 2026 sampai 1 September 2027. Penilaian PEFINDO didasarkan pada laporan keuangan FORE per 30 Juni 2026 yang belum diaudit dan laporan per 31 Desember 2025 yang sudah diaudit.",
+   "Menurut definisi PEFINDO, peringkat idA berarti perusahaan punya kemampuan yang kuat untuk memenuhi komitmen keuangan jangka panjangnya, dibandingkan dengan perusahaan lain di Indonesia. Presiden Direktur FORE, Vico Lomar, menyatakan peringkat ini merupakan pengakuan independen atas kedisiplinan perusahaan dalam menjalankan bisnis, mulai dari menjaga kualitas produk dan pelayanan hingga eksekusi strategi.",
+   "Dalam siaran pers yang sama, FORE menyebut bahwa dana hasil penawaran umum perdana pada April 2025 sebesar lebih dari Rp353 miliar, dengan hasil bersih lebih dari Rp337 miliar, dialokasikan untuk membuka hingga 140 gerai baru Fore Coffee dan 30 gerai baru Fore Donut serta modal kerja. Per September 2026, FORE sudah mengoperasikan lebih dari 400 gerai Fore Coffee dan Fore Donut di lebih dari 70 kota di Indonesia dan Singapura, sementara lini bisnis Fore Donut meraih sertifikasi halal pada Juli 2026."
+  ],
+  "fotoAdegan": "Baristas preparing coffee orders behind a busy counter in a modern coffee shop, customers waiting in line",
+  "takeaway": "Laporan ini condong positif bagi FORE, karena PEFINDO menilai perusahaan punya kemampuan kuat memenuhi kewajiban keuangan jangka panjang dibanding perusahaan lain di Indonesia, dengan prospek stabil yang berarti penilaian ini tidak diperkirakan berubah dalam waktu dekat. Peringkat kredit semacam ini menyentuh pos likuiditas, yaitu seberapa mudah perusahaan membayar kewajiban jangka pendeknya, dan profitabilitas, yaitu kemampuan menghasilkan laba dari operasional, dua hal yang biasanya dipakai bank atau pemberi pinjaman untuk menentukan bunga pembiayaan ke depan. Peringkat ini bukan laporan keuangan baru, jadi tidak mengubah jumlah saham beredar atau laba per saham, tapi bisa memengaruhi biaya pendanaan FORE kalau perusahaan mencari utang baru. Yang perlu dipantau berikutnya adalah masa berlaku peringkat ini yang berakhir 1 September 2027, karena di sekitar tanggal itu PEFINDO biasanya melakukan evaluasi ulang untuk memutuskan apakah peringkat idA dipertahankan, dinaikkan, atau diturunkan.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Siaran Pers Hasil Pemeringkatan Korporasi PT Fore Kopi Indonesia Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-09-10",
+    "acara": "Peringkat idA PEFINDO mulai berlaku"
+   },
+   {
+    "tanggal": "2027-09-01",
+    "acara": "Masa berlaku peringkat idA berakhir"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-kdsi-rp25-per-saham-cair-20-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim KDSI Rp25 per Saham, [Cair] 20 Januari 2027",
+  "deck": "KDSI membagikan dividen interim Rp40,5 miliar atau Rp25 per saham untuk tahun buku berjalan hingga September 2026, dibayarkan 20 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:13:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KDSI_E007_fa09ae0d-ef9c-4dfa-a598-242f4c43c142-20261222131359.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KDSI",
+  "tags": [
+   "KDSI",
+   "dividen interim",
+   "dividen tunai",
+   "jadwal corporate action"
+  ],
+  "body": [
+   "Kedawung Setia Industrial Tbk (KDSI) memutuskan membagikan dividen interim senilai Rp40,5 miliar untuk tahun buku yang berakhir 30 September 2026. Keputusan ini diambil Direksi dan disetujui Dewan Komisaris pada 21 Desember 2026. Dengan 1,62 miliar saham beredar, tiap pemegang saham akan menerima Rp25 per lembar. Dividen ini diambil dari laba bersih periode sembilan bulan sebesar Rp52,6 miliar, yang berarti sekitar 77 persen dari laba periode tersebut langsung dikembalikan ke pemegang saham dalam bentuk tunai.",
+   "Perseroan menetapkan dua jadwal cum dividen karena ada dua jenis pasar. Di pasar reguler dan negosiasi, batas akhir perdagangan saham yang masih menyertakan hak dividen jatuh pada 6 Januari 2027, sehingga mulai 7 Januari 2027 saham diperdagangkan tanpa hak dividen. Di pasar tunai, batas itu mundur dua hari menjadi 8 Januari 2027 dengan status tanpa hak dividen mulai 11 Januari 2027. Nama pemegang saham yang tercatat di Daftar Pemegang Saham sampai 8 Januari 2027 pukul 16.00 WIB itulah yang berhak menerima dividen, dan pembayarannya dijadwalkan 20 Januari 2027.",
+   "Bagi pemegang saham dengan saham fisik (warkat), pembayaran dilakukan lewat transfer bank setelah mengirimkan bukti rekening, fotokopi identitas, dan NPWP ke biro administrasi efek PT Sinartama Gunita paling lambat 8 Januari 2027 pukul 16.00 WIB. Untuk pemegang saham yang sahamnya disimpan di rekening efek lewat KSEI, pembayaran otomatis disalurkan lewat kustodian masing-masing. Dividen ini dibayar dari saldo laba ditahan yang belum dibatasi penggunaannya sebesar Rp569,3 miliar, dengan total ekuitas perseroan per akhir September 2026 tercatat Rp810,6 miliar."
+  ],
+  "fotoAdegan": "Factory workers inspecting rows of metal cookware and tins moving along an industrial conveyor belt, warm morning light",
+  "takeaway": "Pembagian dividen interim ini condong positif bagi KDSI, karena payout ratio sekitar 77 persen dari laba sembilan bulan menunjukkan perusahaan cukup percaya diri dengan posisi kasnya untuk membagikan tunai sebelum tahun buku penuh selesai, bukan menahan semuanya sebagai laba ditahan. Pos yang langsung tersentuh adalah ekuitas dan arus kas: begitu dividen dibayar, kas keluar Rp40,5 miliar dan saldo laba ditahan berkurang dengan jumlah yang sama, sehingga total ekuitas sedikit menyusut dari Rp810,6 miliar. Dividen interim sendiri artinya dividen yang dibagikan di tengah tahun berjalan, berdasarkan laporan keuangan kuartalan yang belum diaudit, berbeda dari dividen final yang baru diputuskan lewat RUPS tahunan setelah laporan keuangan penuh selesai diaudit. Yang perlu dipantau berikutnya adalah batas waktu 8 Januari 2027 pukul 16.00 WIB, karena nama di Daftar Pemegang Saham pada saat itulah yang menentukan siapa berhak menerima dividen, dengan pencairan dananya pada 20 Januari 2027.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Cum dividen pasar tunai, batas Daftar Pemegang Saham 16:00 WIB"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-20",
+    "acara": "Pembayaran dividen interim"
+   }
+  ]
+ },
+ {
   "slug": "indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028",
   "category": "Global",
   "title": "Indonesia Siapkan [Portal] Data untuk Tinjauan Dagang WTO 2028",
@@ -30,6 +235,33 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Yang berubah adalah Indonesia kini punya portal khusus TPR untuk pertama kalinya, disiapkan dua tahun sebelum jadwal peninjauan kedelapan pada 2028, padahal jeda sejak peninjauan terakhir pada 2020 sudah delapan tahun. Yang paling terdampak adalah kementerian dan lembaga anggota Tim Nasional TPR, termasuk Direktorat Jenderal Bea dan Cukai Kementerian Keuangan, karena mereka yang wajib menyetor data akurat dan tepat waktu lewat dasbor atau panel akses khusus di portal ini, ditambah pelaku usaha yang regulasinya diinventarisasi. Dimulainya persiapan sejak Kick-Off Meeting Oktober 2026, jauh lebih awal dibanding siklus sebelumnya, mengarah ke proses pelaporan yang lebih terencana ketimbang dikebut mendadak menjelang sidang WTO seperti pola lama. Yang akan memastikan arah ini adalah apakah Government Report, yaitu dokumen resmi pemerintah ke WTO yang jadi inti TPR, benar-benar rampung bertahap lewat portal ini menjelang 2028, atau justru baru disusun di saat-saat akhir.",
   "imageV": "mxya0db0"
+ },
+ {
+  "slug": "kontrak-peledakan-okas-us-13-juta-diperpanjang-hingga-2028",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak Peledakan OKAS US$13 Juta: [Diperpanjang] hingga 2028",
+  "deck": "OKAS memperpanjang kontrak jasa peledakan tambang senilai sekitar US$13 juta hingga akhir 2028, sembari menyiapkan pabrik booster baru yang ditargetkan beroperasi kuartal II 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T11:59:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OKAS_E019_4c5fa829-5eb6-44c0-bd92-79f88f606cd4-20261222115924.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OKAS",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "kontrak pertambangan",
+   "pabrik booster"
+  ],
+  "body": [
+   "PT Ancora Indonesia Resources Tbk (OKAS) mengumumkan perpanjangan kontrak jasa solusi peledakan pertambangan senilai sekitar US$13 juta melalui PT Kemitraan MNK BME (KMB), perusahaan patungan antara anak usaha Perseroan, PT Multi Nitrotama Kimia, dengan PT BME Indonesia yang merupakan bagian dari Omnia Group, grup kimia asal Afrika Selatan. Kontrak ini melayani operasi tambang batu bara di Kalimantan Tengah dan berlaku hingga akhir 2028.",
+   "Perpanjangan ini melengkapi sejumlah kontrak lain yang sudah didapat Perseroan sepanjang 2026, yaitu kontrak senilai sekitar US$60 juta untuk tambang di Kalimantan yang berlaku hingga 2029-2030, serta kontrak jasa peledakan bawah tanah untuk tambang non-batu bara senilai sekitar US$7 juta per tahun hingga 2028. Dengan tambahan ini, manajemen menyebut visibilitas pendapatan Perseroan kini terjaga hingga rentang 2028-2030.",
+   "Di sisi lain, Perseroan tengah membangun pabrik booster baru di Kalimantan Timur yang ditargetkan mulai beroperasi pada kuartal kedua 2027. Pabrik ini disebut sebagai salah satu pendorong pertumbuhan tahun depan sekaligus memperdalam integrasi vertikal rantai nilai solusi peledakan, mulai dari produksi Amonium Nitrat dan aksesori bahan peledak hingga jasa peledakan di lokasi tambang. Direktur Utama OKAS, Ratno \"Ale\" Paskalis Hendrawan, menyatakan perpanjangan kontrak ini menegaskan kepercayaan pelanggan terhadap kemampuan operasional dan standar keselamatan Perseroan."
+  ],
+  "fotoAdegan": "Workers in safety gear handling explosive accessories near heavy drilling rigs at an open-pit coal mine, dusty overcast daylight.",
+  "takeaway": "Laporan ini condong positif bagi OKAS karena menambah kepastian pendapatan jangka panjang lewat kontrak-kontrak bernilai puluhan juta dolar AS yang terjaga hingga 2028-2030, tanpa indikasi beban atau risiko hukum baru. Yang tersentuh di sini adalah proyeksi arus kas, yaitu aliran uang masuk dari kegiatan usaha, karena kepastian kontrak multi-tahun membuat pendapatan ke depan lebih mudah diprediksi, sementara pembangunan pabrik booster baru berarti ada belanja modal tambahan yang perlu didanai sebelum pabrik itu menghasilkan pemasukan. Yang perlu dipantau selanjutnya adalah apakah pabrik booster di Kalimantan Timur benar-benar mulai beroperasi sesuai target kuartal kedua 2027, serta apakah kontrak-kontrak senilai sekitar US$13 juta, US$60 juta, dan US$7 juta per tahun ini benar-benar terealisasi dalam laporan keuangan Perseroan pada periode mendatang.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Press Release PT Ancora Indonesia Resources Tbk (OKAS): Ancora Semakin Kuat di Tahun 2026 Melalui Perpanjangan Kontrak USD13 Juta, Pabrik Booster Siap Mendorong K"
  },
  {
   "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
@@ -9166,8 +9398,8 @@ var ARTICLES = [
  {
   "slug": "mina-laba-9m26-rp1-28-m-realisasi-dana-hmetd-baru-10-51",
   "category": "Aksi Korporasi",
-  "title": "MINA: Laba 9M26 Rp1,28 M, [Realisasi Dana HMETD] Baru 10,51%",
-  "deck": "Public expose tahunan MINA ungkap laba bersih kuartal III 2026 berbalik positif Rp1,28 miliar, sementara dana hasil rights issue 2025 senilai Rp161,77 miliar baru terserap 10,51%.",
+  "title": "MINA: Public Expose 18 Des, [Update] Dana Rights Issue Januari 2027",
+  "deck": "Public expose tahunan MINA rampung digelar 18 Desember dengan 16 peserta. Manajemen menjelaskan sebab realisasi dana rights issue baru 10,51% dan berjanji memberi pembaruan pada laporan periode Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T22:36:40",
@@ -9176,18 +9408,18 @@ var ARTICLES = [
   "emiten": "MINA",
   "tags": [
    "MINA",
-   "Public Expose",
-   "Rights Issue",
-   "Realisasi Dana"
+   "public expose",
+   "rights issue",
+   "The Santai"
   ],
   "body": [
-   "PT Sanurhasta Mitra Tbk (MINA) memaparkan materi Public Expose Tahunan 2026 yang akan digelar pada 18 Desember 2026, sekaligus mengungkap bahwa dana hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I atau rights issue) senilai Rp161,77 miliar baru terserap Rp16,99 miliar atau 10,51 persen per 30 Juni 2026. Di sisi lain, kinerja kuartal III 2026 Perseroan membaik dengan laba neto berbalik positif menjadi Rp1,28 miliar, dari rugi Rp3,80 miliar pada periode yang sama tahun lalu.",
-   "Rights issue tersebut memperoleh pernyataan efektif dari Otoritas Jasa Keuangan pada 30 Juni 2025, dengan saham baru dicatatkan di Bursa Efek Indonesia pada 14 Juli 2025. Periode perdagangan dan pelaksanaan Hak Memesan Efek Terlebih Dahulu berlangsung 14 sampai 25 Juli 2025, menerbitkan 3.281.250.000 saham baru dengan nilai nominal Rp20 per saham melalui rasio 2 saham lama berbanding 1 HMETD, pada harga pelaksanaan Rp50 per saham. Aksi ini menghasilkan dana segar Rp164,06 miliar dan menambah jumlah saham beredar Perseroan sebesar 50 persen, dari 6.562.500.000 menjadi 9.843.750.000 saham.",
-   "Dari hasil bersih Rp161,77 miliar, porsi terbesar sebesar 67,04 persen direncanakan untuk belanja modal Perseroan berupa pembelian tanah dan bangunan, namun realisasinya baru Rp846,11 juta atau 0,52 persen dari rencana Rp108,45 miliar. Modal kerja Perseroan terserap Rp15,15 miliar dari rencana Rp49,05 miliar atau 9,37 persen. Modal kerja untuk PT Sanur Hasta Resorts, pengelola resor The Santai di Bali, belum terserap sama sekali dari rencana Rp3,27 miliar, sementara modal kerja untuk PT Sanur Hasta Griya sebesar Rp1 miliar sudah terserap penuh. Dengan demikian, sisa dana yang belum digunakan mencapai Rp144,77 miliar.",
-   "Dari sisi struktur kepemilikan per 30 September 2026, PT Tirta Orisa Yasa, pemegang saham pengendali yang dulu bernama PT Basis Utama Prima, menguasai 30,48 persen saham MINA. Hapsoro memegang 19,68 persen, Djoni 5,33 persen, dan sisanya 44,51 persen dimiliki publik. Secara keuangan, pendapatan Perseroan hingga September 2026 tercatat Rp7,30 miliar, turun 2,41 persen dibanding periode sama tahun lalu, namun rugi usaha membaik 29,03 persen menjadi Rp3,28 miliar. Total liabilitas Perseroan juga menyusut tajam menjadi Rp2,8 miliar dari Rp12,3 miliar pada akhir 2025, sehingga rasio utang terhadap ekuitas atau DER turun ke 1,12 persen dari 4,93 persen, sementara total ekuitas naik menjadi Rp251,6 miliar."
+   "PT Sanurhasta Mitra Tbk (MINA) melaporkan ke Bursa Efek Indonesia bahwa Public Expose Tahunan 2026 telah dilaksanakan pada Jumat, 18 Desember 2026, pukul 10.30 hingga 11.10 WIB secara daring lewat Zoom, dihadiri 16 peserta di luar jajaran direksi dan karyawan Perseroan, terdiri dari pemegang saham, media, dan masyarakat umum. Dalam sesi tanya jawab, Direktur Duddy Abdullah menjelaskan bahwa realisasi dana hasil rights issue yang baru 10,51 persen per 30 Juni 2026 terutama tertahan karena porsi terbesar dana, sekitar 67 persen untuk belanja modal, masih dalam tahap persiapan dan finalisasi desain Proyek Mertasari. Manajemen berjanji akan menyampaikan pembaruan realisasi dana itu lagi pada laporan periode Januari 2027.",
+   "Dalam sesi yang sama, Direktur Utama Astini Bernawati Oudang memaparkan bahwa kinerja The Santai, resor yang dikelola anak usaha Perseroan di Bali, membaik pada Januari-September 2026 meski pendapatan turun 2,4 persen. Margin laba kotor naik dari 55,61 persen menjadi 58,63 persen, dan margin EBITDA, yaitu ukuran keuntungan operasional sebelum bunga, pajak, dan penyusutan, naik dari 14,44 persen menjadi 17,95 persen, terutama berkat penghematan biaya gaji karyawan serta sejumlah pos biaya operasional lain. Soal penurunan harga saham MINA yang ditanyakan salah satu peserta, Direktur Gunawan Angkawibawa menjawab bahwa pembentukan harga saham sepenuhnya mekanisme pasar dan Perseroan fokus memperbaiki fundamental usaha serta transparansi.",
+   "Fakta inti yang sudah terbit sebelumnya tetap berlaku: dana hasil rights issue atau Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD I) senilai bersih Rp161,77 miliar, efektif sejak 30 Juni 2025 dengan penerbitan 3.281.250.000 saham baru, baru terserap Rp16,99 miliar atau 10,51 persen per 30 Juni 2026. Realisasi belanja modal untuk tanah dan bangunan baru Rp846,11 juta dari rencana Rp108,45 miliar, sehingga sisa dana yang belum dipakai mencapai Rp144,77 miliar.",
+   "Secara keuangan, laba neto MINA hingga kuartal III 2026 berbalik positif menjadi Rp1,28 miliar dari rugi Rp3,80 miliar pada periode sama tahun lalu, sementara total liabilitas menyusut menjadi Rp2,8 miliar sehingga rasio utang terhadap ekuitas atau DER turun ke 1,12 persen dan ekuitas naik menjadi Rp251,6 miliar. PT Tirta Orisa Yasa tetap menjadi pemegang saham pengendali dengan 30,48 persen saham per 30 September 2026, diikuti Hapsoro 19,68 persen dan Djoni 5,33 persen."
   ],
   "fotoAdegan": "Workers trimming tropical gardens beside a quiet swimming pool at a boutique Balinese villa resort, early morning light",
-  "takeaway": "Laporan ini netral bagi pemegang saham: kinerja keuangan MINA membaik nyata lewat laba yang berbalik positif dan utang yang menyusut tajam, tetapi dana besar hasil rights issue tahun lalu, terutama porsi untuk belanja modal yang jadi alasan utama penggalangan dana, baru bergerak sangat tipis setelah lebih dari setahun sejak efektif. Yang tersentuh adalah laba per saham dan rasio utang terhadap ekuitas atau DER, yaitu ukuran seberapa besar utang perusahaan dibanding modal sendiri; DER yang turun ke 1,12 persen berarti MINA nyaris tidak punya beban bunga, sementara rasio kas cepat atau quick ratio yang melonjak ke 162 kali menunjukkan kas yang disimpan sangat besar, tapi itu juga berarti dana Rp144,77 miliar belum dipakai untuk menghasilkan pendapatan baru. Yang perlu dipantau berikutnya adalah realisasi belanja modal untuk pembelian tanah dan bangunan yang baru terpakai Rp846 juta dari rencana Rp108,45 miliar, termasuk kelanjutan proyek Mertasari Sanur dan penjajakan operator hotel yang disebut dalam rencana Perseroan, serta sesi tanya jawab pada Public Expose Tahunan yang dijadwalkan 18 Desember 2026.",
+  "takeaway": "Laporan hasil public expose ini netral bagi pemegang saham: isinya konfirmasi acara sudah berlangsung dan penjelasan manajemen atas sesuatu yang sudah diketahui pasar, yaitu dana rights issue yang baru terpakai 10,51 persen, tanpa ada percepatan nyata atau angka realisasi baru. Pos yang tersentuh tetap arus kas dan belanja modal, karena dana Rp144,77 miliar yang masih mengendap berarti proyek Mertasari belum menghasilkan pendapatan tambahan, sementara perbaikan margin EBITDA The Santai, yaitu laba operasional sebelum bunga dan pajak dibagi pendapatan, menunjukkan efisiensi biaya di unit usaha yang sudah berjalan. Yang perlu dipantau berikutnya adalah laporan realisasi penggunaan dana periode Januari 2027 yang dijanjikan manajemen, serta progres konkret desain dan finalisasi Proyek Mertasari yang disebut jadi penyebab utama dana belum terpakai.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -9196,7 +9428,16 @@ var ARTICLES = [
     "tanggal": "2026-12-18",
     "acara": "Pelaksanaan Public Expose Tahunan 2026 PT Sanurhasta Mitra Tbk"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T13:51:15",
+    "ringkas": "Public expose MINA rampung 18 Desember; manajemen jelaskan sebab dana rights issue baru 10,51% dan janji update Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MINA_E003_2bc3047b-c763-4292-ac73-692ba1555bf8-20261222135116.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T13:51:15"
  },
  {
   "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
@@ -14890,8 +15131,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-psab-akuisisi-jrbm-rampung-kepemilikan-99-99",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PSAB: [Akuisisi] JRBM Rampung, Kepemilikan 99,99%",
-  "deck": "PSAB merampungkan akuisisi sisa saham minoritas JRBM dari PT Lebong Tandai, menaikkan kepemilikan J Resources Nusantara jadi 99,99%, dengan estimasi utang turun jadi US$102 juta akhir 2026.",
+  "title": "Public Expose PSAB: [Target] Produksi 90.000 Ons Emas Bertahan 2027",
+  "deck": "Dalam sesi tanya jawab Public Expose, direksi PSAB menegaskan target produksi 90.000 ons emas bertahan sampai 2027 dan merinci sumber laba non-operasional dari penjualan aset.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 Desember 2026",
   "isoDate": "2026-12-11T17:09:37",
@@ -14901,19 +15142,29 @@ var ARTICLES = [
   "tags": [
    "PSAB",
    "Public Expose",
-   "Akuisisi JRBM",
-   "Utang"
+   "produksi emas",
+   "dividen"
   ],
   "body": [
-   "J Resources Asia Pasifik Tbk (PSAB) menyampaikan materi Public Expose Tahunan 2026 yang memuat sejumlah informasi korporasi, termasuk rampungnya akuisisi sisa saham minoritas JRBM. Transaksi ini dilakukan dari PT Lebong Tandai dan menaikkan kepemilikan efektif anak usaha PSAB, PT J Resources Nusantara, di JRBM menjadi 99,99 persen. Perubahan susunan kepemilikan saham tersebut telah disetujui Kementerian Energi dan Sumber Daya Mineral (ESDM) pada 8 September 2026.",
-   "Dalam materi yang sama, perusahaan memproyeksikan total utangnya pada akhir 2026 turun menjadi US$102 juta, berkurang US$145 juta dibandingkan posisi Desember 2025. Dari sisi kinerja keuangan, penjualan sepanjang Januari-September 2026 tercatat US$272 juta, sementara liabilitas jangka pendek dan jangka panjang masing-masing turun menjadi US$138 juta dan US$73 juta, dari sebelumnya US$182 juta dan US$184 juta pada akhir 2025. Laba bersih dari aktivitas operasional untuk periode sembilan bulan itu tercatat US$96 juta, sedangkan total laba bersih termasuk pos di luar operasional mencapai US$204 juta.",
-   "Pada sisi operasional, materi juga memuat data cadangan dan sumber daya di tambang Bakan dengan cadangan bijih 522 ribu ons dan sumber daya mineral 1.073 ribu ons, serta tambang Penjom dengan cadangan bijih 384 ribu ons dan sumber daya mineral 1.387 ribu ons. Dari program pengeboran yang direncanakan sepanjang 46,5 kilometer untuk 2026-2027, realisasinya hingga saat ini mencapai 99 titik bor sepanjang 19.888,6 meter, dengan tinjauan teknis atas hasil pengeboran dijadwalkan berlangsung pada Desember 2026. Perusahaan juga melaporkan nihil kecelakaan kerja fatal dan nihil insiden lingkungan di seluruh lokasi tambang sepanjang 2026, serta berstatus kandidat PROPER Hijau dari pemerintah untuk kinerja pengelolaan lingkungannya."
+   "Pada laporan hasil pelaksanaan Public Expose Tahunan 2026, yang digelar pada 17 Desember 2026 dan dihadiri 81 peserta di luar manajemen dan karyawan, direksi J Resources Asia Pasifik Tbk (PSAB) menjawab sejumlah pertanyaan investor dan media. Direktur Sanjaya J menegaskan target produksi emas tahun ini tetap sekitar 90.000 ons, meski data kinerja yang dipaparkan sebelumnya baru mencakup posisi hingga September 2026 dan sempat terlihat menurun. Target produksi untuk tahun 2027 juga dipatok di level yang sama, sekitar 90.000 ons.",
+   "Sanjaya J juga merinci sumber selisih antara laba bersih total US$204 juta dan laba operasional murni US$96 juta pada Januari-September 2026: perusahaan sengaja memisahkan kontribusi dari corporate action berupa penjualan aset ASA pada awal tahun, supaya kinerja operasional antar tahun bisa dibandingkan setara. Direktur Utama Edi Permadi menambahkan, biaya produksi emas perusahaan atau all-in sustaining cost, yakni total biaya menambang ditambah biaya menjaga keberlanjutan seperti reklamasi lahan dan program pengembangan masyarakat, berada di kisaran US$1.200 sampai US$1.400 per ons. Angka itu jauh di bawah harga emas saat ini yang sekitar US$3.600 per ons.",
+   "Soal rencana dividen tahun depan, Sanjaya J mengatakan keputusannya masih menunggu persetujuan perseroan dan belum bisa dipastikan besaran maupun waktunya. Seorang peserta menyinggung bahwa penjualan aset perusahaan kepada PT United Tractors Tbk sebelumnya telah menghasilkan pembagian dividen bagi pemegang saham. Perusahaan juga menyampaikan tidak memiliki kewajiban Devisa Hasil Ekspor, yaitu aturan yang mewajibkan eksportir menyimpan sebagian dana hasil penjualan ke luar negeri di rekening khusus dalam negeri, karena seluruh penjualan emasnya saat ini dilakukan di pasar domestik.",
+   "Public Expose ini merupakan kelanjutan dari materi yang disampaikan perusahaan pada 11 Desember 2026, yang antara lain memuat rampungnya akuisisi sisa saham minoritas JRBM dari PT Lebong Tandai sehingga kepemilikan PT J Resources Nusantara di JRBM naik menjadi 99,99 persen, serta proyeksi total utang akhir 2026 turun menjadi US$102 juta, berkurang US$145 juta dari posisi akhir 2025."
   ],
   "fotoAdegan": "Heavy haul trucks moving extracted ore at an open-pit gold mine in forested hills, early morning haze",
-  "takeaway": "Materi Public Expose ini condong POSITIF bagi emiten, karena dua sinyal utamanya sejalan: total utang diperkirakan turun US$145 juta dan liabilitas jangka pendek maupun jangka panjang sama-sama menyusut dibandingkan akhir tahun lalu. Penurunan utang ini langsung berefek pada beban bunga, yaitu biaya yang harus dibayar perusahaan atas pinjamannya, karena pokok utang yang lebih kecil membuat biaya bunga ke depan ikut mengecil. Rampungnya akuisisi saham minoritas JRBM hingga 99,99 persen juga berarti makin sedikit laba anak usaha itu yang harus dibagi ke pemegang saham minoritas di luar grup, sehingga laba yang mengalir ke pemegang saham PSAB, yang tercermin pada laba per saham, berpotensi lebih besar. Yang perlu dipantau selanjutnya adalah hasil tinjauan teknis atas program pengeboran yang dijadwalkan pada Desember 2026 serta realisasi sisa target pengeboran 26,6 kilometer yang masih berlanjut hingga 2027, karena keduanya akan menentukan apakah cadangan dan sumber daya mineral di Bakan bisa bertambah pada laporan berikutnya.",
+  "takeaway": "Laporan sesi tanya jawab ini condong POSITIF bagi PSAB, karena menjawab kekhawatiran yang bisa muncul dari data sembilan bulan, yaitu produksi yang terlihat menurun, dengan penjelasan bahwa target penuh tahun ini maupun 2027 tetap di angka yang sama, sekitar 90.000 ons. Pos yang tersentuh adalah margin produksi dan komposisi laba: direksi mengonfirmasi biaya produksi emasnya, atau all-in sustaining cost, sekitar US$1.200 sampai US$1.400 per ons, jauh di bawah harga emas sekitar US$3.600 per ons, dan menegaskan bahwa selisih besar antara laba bersih total dan laba operasional berasal dari satu transaksi penjualan aset, bukan dari kegiatan tambang rutin, sehingga tidak layak dianggap sebagai kinerja berulang. Yang perlu dipantau berikutnya adalah realisasi produksi akhir Desember 2026 yang ditargetkan melebihi 90.000 ons, serta keputusan dividen tahun depan yang menurut direksi masih menunggu persetujuan perseroan dan belum ada kepastian jumlah maupun waktunya.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T13:54:23",
+    "ringkas": "Direksi PSAB menegaskan target produksi 90.000 ons emas bertahan ke 2027 dan menjelaskan laba non-operasional dari penjualan aset, bukan tambang rutin.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_PSAB_E003_ca159572-3045-44dd-bfb8-3eaa078c1412-20261222135425.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T13:54:23"
  },
  {
   "slug": "waran-zp-disesuaikan-imbas-dividen-nckl-rp29-35-efektif-21-des",
@@ -53112,8 +53363,8 @@ var ARTICLES = [
  {
   "slug": "adcp-belum-tegaskan-dana-siap-obligasi-rp15-7-m-jatuh-tempo-8-des",
   "category": "Aksi Korporasi",
-  "title": "Obligasi ADCP: Bunga Ke-12 dan Pokok Rp15,7 M [Tertunda]",
-  "deck": "ADCP menyatakan belum bisa memenuhi permintaan KSEI untuk membayar bunga ke-12 dan melunasi pokok Rp15,7 miliar Obligasi III Seri A yang jatuh tempo 8 Desember 2026.",
+  "title": "Gagal Bayar Obligasi ADCP 21 Desember: CGIF [Lunasi] Rp26 M",
+  "deck": "ADCP menyatakan bunga ke-12 dan pokok Rp15,7 miliar Obligasi III Seri A yang sempat tertunda akhirnya dibayar lunas oleh CGIF selaku penjamin pada 21 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T16:37:35",
@@ -53124,22 +53375,31 @@ var ARTICLES = [
    "ADCP",
    "Obligasi",
    "Gagal Bayar",
-   "Adhi Commuter Properti"
+   "CGIF"
   ],
   "body": [
-   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan keterbukaan informasi pada 7 Desember 2026 bahwa perseroan belum dapat memenuhi kewajiban pembayaran bunga ke-12 Obligasi III ADCP Tahun 2023 Seri A-B serta pelunasan pokok Obligasi III Seri A. Pengumuman ini menindaklanjuti surat KSEI Nomor KSEI-28653/JKU/1126 tanggal 24 November 2026 yang meminta dana untuk kedua pembayaran tersebut.",
-   "Pokok Obligasi III Seri A yang harus dilunasi sebesar Rp15,7 miliar ini jatuh tempo 8 Desember 2026, sehari setelah keterbukaan ini terbit. Sebelumnya, pada 17 November 2026, ADCP sempat menyampaikan laporan kesiapan dana pelunasan, namun saat itu perseroan hanya menyebut sedang berkoordinasi dengan Credit Guarantee and Investment Facility (CGIF), penjamin obligasi ini, tanpa memastikan dana sudah tersedia. Keterbukaan terbaru ini mengonfirmasi kekhawatiran tersebut: dana belum juga siap menjelang tanggal jatuh tempo.",
-   "ADCP menyebut penundaan ini berpotensi menimbulkan konsekuensi sesuai Perjanjian Perwaliamanatan dan dokumen transaksi terkait, termasuk kemungkinan timbulnya hak-hak tertentu bagi pemegang obligasi. Bagi investor pemegang obligasi, penundaan ini berarti mereka belum menerima bunga dan pokok yang seharusnya dibayarkan sesuai jadwal yang disepakati. Laporan ditandatangani secara elektronik oleh Corporate Secretary ADCP, Bayu Purwana."
+   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan keterbukaan informasi pada 22 Desember 2026 bahwa pembayaran bunga ke-12 dan pelunasan pokok Obligasi III Seri A akhirnya terlaksana pada 21 Desember 2026. Dana sebesar total Rp26,03 miliar, terdiri dari pokok Seri A Rp15,7 miliar, bunga ke-12 Rp10,29 miliar, dan tambahan bunga berjalan (accrued interest) Rp33,55 juta, berasal dari Credit Guarantee and Investment Facility (CGIF) selaku penjamin obligasi ini, bukan dari kas ADCP sendiri.",
+   "Sebelumnya, ADCP sempat gagal memenuhi kewajiban ini tepat waktu. Pada 7 Desember 2026 perseroan menyatakan belum dapat membayar bunga ke-12 maupun melunasi pokok yang jatuh tempo 8 Desember 2026, menyusul surat KSEI tertanggal 24 November 2026 yang meminta kepastian dana. Jauh sebelum itu, pada 17 November 2026, ADCP baru menyebut sedang berkoordinasi dengan CGIF tanpa memastikan dana sudah tersedia. Dengan pembayaran yang kini terkonfirmasi, kekhawatiran gagal bayar atas Seri A untuk kewajiban ke-12 ini terselesaikan lewat mekanisme penjaminan.",
+   "Obligasi III ADCP Tahun 2023 Seri A-B ini punya pokok utang total Rp499,9 miliar, dengan bunga tetap 7,80 persen untuk Seri A dan 8,25 persen untuk Seri B, serta peringkat AAA(cg) dari PEFINDO karena mendapat penjaminan CGIF. Wali amanat obligasi ini adalah PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (Bank BJB). Seri B sendiri baru jatuh tempo 8 Desember 2028, sehingga belum terdampak oleh persoalan yang sempat menimpa Seri A ini.",
+   "Dokumen keterbukaan ini ditandatangani secara elektronik oleh Corporate Secretary ADCP, Bayu Purwana, sementara lampiran rincian pembayaran yang dipindai mencantumkan nama Direktur Keuangan Aji Bramantyojati."
   ],
   "fotoAdegan": "Workers inspecting structural columns at a mixed-use apartment and hotel construction site in Jakarta, late afternoon light",
-  "takeaway": "Laporan ini jelas negatif bagi ADCP, karena kekhawatiran di laporan sebelumnya kini terbukti: perseroan secara resmi mengaku belum bisa membayar bunga ke-12 maupun melunasi pokok obligasi yang diminta KSEI. Yang tersentuh adalah arus kas, yaitu uang tunai yang seharusnya tersedia untuk membayar utang jatuh tempo, dan di sini jelas tidak cukup. Penundaan semacam ini juga bisa memicu klausul dalam Perjanjian Perwaliamanatan, dokumen yang mengatur hak wali amanat dan pemegang obligasi kalau penerbit gagal bayar, termasuk kemungkinan CGIF selaku penjamin harus turun tangan menutup kewajiban ADCP. Yang perlu dipantau berikutnya adalah tanggal jatuh tempo pokok 8 Desember 2026, besok, apakah ADCP akhirnya melunasi sendiri, lewat pencairan penjaminan CGIF, atau benar-benar gagal bayar, serta apakah ada laporan susulan yang menjelaskan sumber dana atau langkah penyelesaiannya.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan ini condong positif bagi ADCP, karena kewajiban yang sempat macet akhirnya terbayar penuh berkat penjaminan CGIF, sehingga pemegang obligasi tidak kehilangan haknya dan risiko konsekuensi hukum akibat gagal bayar mereda. Yang tersentuh adalah arus kas perusahaan, karena dana pembayaran datang dari kantong penjamin, bukan dari kas ADCP sendiri, yang berarti masalah likuiditas ADCP belum tentu sudah selesai dan berpotensi memunculkan kewajiban baru berupa penggantian dana ke CGIF. Pelaku pasar juga akan memperhatikan beban utang ADCP ke depan, karena klaim penjaminan semacam ini lazim disertai kewajiban reimbursement yang menambah utang perseroan, meski dokumen ini tidak merinci angkanya. Yang perlu dipantau berikutnya adalah pembayaran bunga Obligasi III Seri B yang baru jatuh tempo 8 Desember 2028, serta apakah ADCP akan menerbitkan laporan lanjutan soal kewajiban penggantian dana ke CGIF atau konsekuensi lain dari Perjanjian Perwaliamanatan terkait keterlambatan ini.",
+  "sentimen": "positif",
   "peristiwa": "obligasi",
   "judulIdx": "Laporan Kesiapan Dana Untuk Pelunasan Pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A",
   "jadwal": [
    {
     "tanggal": "2026-12-08",
-    "acara": "Jatuh tempo pelunasan pokok Obligasi III ADCP Seri A"
+    "acara": "Jatuh tempo bunga ke-12 dan pokok Obligasi III ADCP Seri A"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "CGIF membayar pokok dan bunga ke-12 Obligasi III ADCP Seri A"
+   },
+   {
+    "tanggal": "2028-12-08",
+    "acara": "Jatuh tempo Obligasi III ADCP Seri B"
    }
   ],
   "pembaruan": [
@@ -53148,9 +53408,15 @@ var ARTICLES = [
     "ringkas": "ADCP resmi menyatakan belum bisa membayar bunga ke-12 dan melunasi pokok Rp15,7 miliar Obligasi III Seri A sesuai permintaan KSEI.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ADCP_E019_c9209c49-164f-41f3-8d37-a9f2bd637115-20261207163711.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penundaan Pembayaran Bunga Obligasi III Adhi Commuter Properti Tahun 2023 Seri A-B Ke-12 (Dua Belas) Dan Pelunasan Pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A"
+   },
+   {
+    "tanggal": "2026-12-22T12:14:28",
+    "ringkas": "CGIF selaku penjamin melunasi bunga ke-12 dan pokok Rp15,7 miliar Obligasi III ADCP Seri A pada 21 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADCP_E019_53a66ae6-15e1-4fb7-9be4-21f09204b8d5-20261222121430.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pembayaran Pelunasan Pokok Seri A dan Bunga Obligasi III Adhi Commuter Properti Tahun 2023 Seri A-B Ke-12"
    }
   ],
-  "diperbarui": "2026-12-07T16:37:10"
+  "diperbarui": "2026-12-22T12:14:28"
  },
  {
   "slug": "sema-prospek-2027-pendapatan-dan-laba-diproyeksi-naik-signifikan",

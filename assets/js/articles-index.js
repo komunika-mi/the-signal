@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "uma-klas-22-desember-tak-ada-informasi-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "UMA KLAS 22 Desember: [Tak Ada] Informasi Material Baru",
+  "deck": "Merespons surat BEI soal lonjakan transaksi saham periode 11-21 Desember 2026, KLAS menyatakan tak ada informasi material tersembunyi maupun rencana aksi korporasi dalam waktu dekat.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KLAS",
+   "UMA",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KLAS_E023A_016703e4-5aa9-499c-97ad-422db94d45e0-20261222134751.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tender-wajib-andi-pjs-tawar-rp30-saham-maks-rp120-m-mto",
+  "category": "Aksi Korporasi",
+  "title": "Tender Wajib ANDI: PJS Tawar Rp30/Saham, Maks Rp120 M [MTO]",
+  "deck": "PT Puncak Jaya Sejahtera wajib menawar beli saham publik ANDI sebanyak-banyaknya 4 miliar lembar seharga Rp30 per saham, mulai 23 Desember 2026 hingga 21 Januari 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ANDI",
+   "tender offer",
+   "akuisisi",
+   "Puncak Jaya Sejahtera"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ANDI_E019_27dfa3e8-57b3-45b6-8921-f4056d9af3d9-20261222134337.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "doss-dematerialisasi-saham-warkat-tenggat-konversi-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "DOSS: [Dematerialisasi] Saham Warkat, Tenggat Konversi 6 Mei 2030",
+  "deck": "PT Global Sukses Digital Tbk (DOSS) mewajibkan pemegang saham berbentuk sertifikat fisik mengembalikan dan mengonversinya, dengan batas waktu 6 Mei 2030.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DOSS",
+   "dematerialisasi saham",
+   "pemegang saham",
+   "POJK 9/2025"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DOSS_E019_fdb9c4c6-5a22-45bd-ad57-511a8cd95117-20261222132220.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemeringkatan-fore-pefindo-tetapkan-ida-stabil",
+  "category": "Aksi Korporasi",
+  "title": "Pemeringkatan FORE: PEFINDO Tetapkan [idA] Stabil",
+  "deck": "PEFINDO menetapkan peringkat korporasi idA dengan prospek stabil untuk FORE, berlaku 10 September 2026 hingga 1 September 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FORE",
+   "PEFINDO",
+   "pemeringkatan korporasi",
+   "rating idA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FORE_E019_602699d1-c464-4899-84c0-900dcdb28cae-20261222131716.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-kdsi-rp25-per-saham-cair-20-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim KDSI Rp25 per Saham, [Cair] 20 Januari 2027",
+  "deck": "KDSI membagikan dividen interim Rp40,5 miliar atau Rp25 per saham untuk tahun buku berjalan hingga September 2026, dibayarkan 20 Januari 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KDSI",
+   "dividen interim",
+   "dividen tunai",
+   "jadwal corporate action"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KDSI_E007_fa09ae0d-ef9c-4dfa-a598-242f4c43c142-20261222131359.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028",
   "category": "Global",
   "title": "Indonesia Siapkan [Portal] Data untuk Tinjauan Dagang WTO 2028",
@@ -21,6 +101,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-transparansi-indonesia-di-wto-kemendag-luncurkan-portal-tpr-indonesia-ke-8",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "kontrak-peledakan-okas-us-13-juta-diperpanjang-hingga-2028",
+  "category": "Aksi Korporasi",
+  "title": "Kontrak Peledakan OKAS US$13 Juta: [Diperpanjang] hingga 2028",
+  "deck": "OKAS memperpanjang kontrak jasa peledakan tambang senilai sekitar US$13 juta hingga akhir 2028, sembari menyiapkan pabrik booster baru yang ditargetkan beroperasi kuartal II 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OKAS",
+   "Ancora Indonesia Resources",
+   "kontrak pertambangan",
+   "pabrik booster"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OKAS_E019_4c5fa829-5eb6-44c0-bd92-79f88f606cd4-20261222115924.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
@@ -4686,15 +4782,15 @@ var ARTICLES = [
  {
   "slug": "mina-laba-9m26-rp1-28-m-realisasi-dana-hmetd-baru-10-51",
   "category": "Aksi Korporasi",
-  "title": "MINA: Laba 9M26 Rp1,28 M, [Realisasi Dana HMETD] Baru 10,51%",
-  "deck": "Public expose tahunan MINA ungkap laba bersih kuartal III 2026 berbalik positif Rp1,28 miliar, sementara dana hasil rights issue 2025 senilai Rp161,77 miliar baru terserap 10,51%.",
+  "title": "MINA: Public Expose 18 Des, [Update] Dana Rights Issue Januari 2027",
+  "deck": "Public expose tahunan MINA rampung digelar 18 Desember dengan 16 peserta. Manajemen menjelaskan sebab realisasi dana rights issue baru 10,51% dan berjanji memberi pembaruan pada laporan periode Januari 2027.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MINA",
-   "Public Expose",
-   "Rights Issue",
-   "Realisasi Dana"
+   "public expose",
+   "rights issue",
+   "The Santai"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MINA_E003_bc9996fd-f010-496c-b867-8504abe391ee-20261215223643.pdf",
   "sourceLabel": "IDX"
@@ -6419,99 +6515,6 @@ var ARTICLES = [
    "Pergantian Direksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E001_015f3240-94a5-406e-887f-20f5b2e8a921-20261214133031.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pelunasan-obligasi-bssb-rp620-miliar-siap-jatuh-tempo-29-desember",
-  "category": "Aksi Korporasi",
-  "title": "Pelunasan Obligasi BSSB Rp620 Miliar: [Siap] Jatuh Tempo 29 Desember",
-  "deck": "Bank Sulselbar (BSSB) menyatakan siap melunasi pokok obligasi Rp620 miliar yang jatuh tempo 29 Desember 2026, didukung dana likuid Rp5,59 triliun.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BSSB",
-   "obligasi",
-   "Bank Sulselbar",
-   "OJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BSSB_E019_0bb48515-a7c6-48fe-bd00-4899568dba3e-20261214132008.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pjhb-luncurkan-lct-cjh-99-berkapasitas-2-500-dwt",
-  "category": "Aksi Korporasi",
-  "title": "PJHB Luncurkan LCT CJH 99 Berkapasitas [2.500 DWT]",
-  "deck": "PJHB meluncurkan kapal LCT Cipta Jaya Harapan 99 berkapasitas 2.500 DWT pada 12 Desember 2026 untuk menambah kapasitas armada angkutan laut.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PJHB",
-   "pelayaran",
-   "armada kapal",
-   "angkutan laut"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PJHB_E019_bbeb98a5-da0f-4f8a-99da-1461a40b27e3-20261214122022.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmui-anak-usaha-grpm-teken-fasilitas-rp19-miliar-dari-bsi",
-  "category": "Aksi Korporasi",
-  "title": "PMUI: Anak Usaha GRPM Teken [Fasilitas] Rp19 Miliar dari BSI",
-  "deck": "Entitas anak PMUI, PT Graha Prima Mentari Tbk, menandatangani fasilitas pembiayaan rekening koran syariah Rp19 miliar dari Bank Syariah Indonesia untuk modal kerja.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PMUI",
-   "GRPM",
-   "fasilitas pinjaman",
-   "Bank Syariah Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PMUI_E019_252b9f30-a1d1-4849-8186-7ac2f2d472bc-20261214121452.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "fasilitas-kredit-grpm-rp19-miliar-dari-bsi-modal-kerja",
-  "category": "Aksi Korporasi",
-  "title": "Fasilitas Kredit GRPM Rp19 Miliar dari BSI: [Modal Kerja]",
-  "deck": "GRPM menandatangani fasilitas pembiayaan rekening koran syariah Rp19 miliar dengan Bank Syariah Indonesia untuk menopang modal kerja.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GRPM"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_GRPM_E019_d456cba3-f406-4eb7-ab0d-b7a854da7749-20261214115824.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pcar-pool-advista-beli-5-juta-saham-hak-suara-jadi-5-06",
-  "category": "Aksi Korporasi",
-  "title": "PCAR: Pool Advista [Beli] 5 Juta Saham, Hak Suara Jadi 5,06%",
-  "deck": "PT Pool Advista Indonesia, direksi PCAR, membeli 5 juta saham PCAR seharga Rp75 per saham pada 11 Desember 2026, menaikkan hak suaranya dari 4,63% menjadi 5,06%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PCAR",
-   "kepemilikan saham",
-   "direksi",
-   "Pool Advista"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8250-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pefindo-pertahankan-peringkat-inkp-di-ida",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi Tahap IV INKP: [Hasil] Rp1,15 Triliun, di Bawah Pagu Rp1,5 T",
-  "deck": "Penawaran Obligasi, Sukuk Mudharabah, dan Obligasi USD Tahap IV/III INKP ditutup: realisasi Rp1,153 triliun, Rp165,2 miliar, dan US$5,485 juta, di bawah pagu maksimal sebelumnya.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INKP",
-   "Obligasi Korporasi",
-   "Sukuk Mudharabah",
-   "Obligasi USD"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf",
   "sourceLabel": "IDX"
  }
 ];

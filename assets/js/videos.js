@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "tzGUCOMTpUo",
+  "title": "Satgas PKH Serahkan Rp23,97 Triliun ke Kas Negara",
+  "category": "Makroekonomi",
+  "program": "tvOneNews",
+  "summary": "Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara dan melaporkan pemulihan kawasan hutan seluas lebih dari 7 juta hektare yang sebelumnya dikuasai tanpa izin.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tambahan penerimaan negara dari penertiban penguasaan lahan hutan yang tidak berizin.",
+  "terbit": "2026-12-22T08:07:58+00:00"
+ },
+ {
   "id": "BYT0VBLIKLQ",
   "title": "Tol Fungsional Yogya-Bawen Dibuka Jelang Nataru",
   "category": "Industri",

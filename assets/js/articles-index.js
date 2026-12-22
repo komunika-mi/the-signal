@@ -5,6 +5,78 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil",
+  "category": "BUMN",
+  "title": "Jelang Nataru, Harga Beras dan Minyak Goreng di Cimahi [Stabil]",
+  "deck": "Direktur Utama BULOG memantau Pasar Atas Baru Cimahi dan menyebut harga beras serta minyak goreng terkendali jelang Natal dan Tahun Baru, meski harga cabai berfluktuasi akibat hujan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil.jpg",
+  "imageV": "mxyktskc",
+  "tags": [
+   "BULOG",
+   "harga pangan",
+   "Nataru",
+   "cadangan beras"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/20/dirut-bulog-sidak-pasar-atas-cimahi-harga-beras-dan-minyak-goreng-stabil-jelang-nataru/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "bulog-jabar-lampaui-target-pengadaan-siap-hadapi-2027",
+  "category": "BUMN",
+  "title": "BULOG Jabar [Lampaui] Target Pengadaan, Siap Hadapi 2027",
+  "deck": "BULOG Jawa Barat mencatat realisasi pengadaan gabah dan beras 2026 sebesar 104 persen dari target, sembari menyiapkan 32 mitra penggilingan di delapan wilayah untuk pengadaan 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/bulog-jabar-lampaui-target-pengadaan-siap-hadapi-2027.jpg",
+  "imageV": "mxyktvb7",
+  "tags": [
+   "BULOG",
+   "Beras",
+   "Jawa Barat",
+   "Pengadaan Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/20/bulog-jawa-barat-capai-104-target-pengadaan-perkuat-kolaborasi-mitra-makloon-hadapi-2027/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar",
+  "category": "Industri",
+  "title": "BKPM Petakan Peluang Investasi Kelautan [US$15,3 Miliar]",
+  "deck": "Kementerian Investasi dan Hilirisasi/BKPM memetakan potensi investasi US$15,3 miliar di sektor kelautan-perikanan lewat peta jalan hilirisasi 28 komoditas strategis.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar.jpg",
+  "imageV": "mxykty49",
+  "tags": [
+   "Ekonomi Biru",
+   "Hilirisasi",
+   "BKPM",
+   "Kelautan Perikanan"
+  ],
+  "kreditFoto": "Kementerian Investasi dan Hilirisasi/BKPM",
+  "sourceUrl": "https://bkpm.go.id/id/info/siaran-pers/wamen-todotua-dorong-ekonomi-biru-dan-hilirisasi-kelautan-perikanan-buka-peluang-investasi-usd-15-3-miliar",
+  "sourceLabel": "Kementerian Investasi dan Hilirisasi/BKPM"
+ },
+ {
+  "slug": "danantara-jadi-perantara-tunggal-ekspor-sda-2027",
+  "category": "BUMN",
+  "title": "Danantara Jadi Perantara [Tunggal] Ekspor SDA 2027",
+  "deck": "Tiga Permendag baru mengatur ekspor batu bara, sawit, dan feroaloi mulai 2027, dengan PT Danantara Sumber Daya Indonesia sebagai perantara tunggal yang memvalidasi dan memantau transaksi ekspor.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/danantara-jadi-perantara-tunggal-ekspor-sda-2027.jpg",
+  "imageV": "mxyku0h0",
+  "tags": [
+   "ekspor SDA",
+   "Danantara",
+   "batu bara",
+   "sawit"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-pastikan-ekspor-sda-strategis-tahun-depan-tetap-lancar",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
   "category": "Aksi Korporasi",
   "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",
@@ -6452,70 +6524,6 @@ var ARTICLES = [
    "Tjeuw Heryanto"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5721-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-rdtx-rp11-5-per-saham-cair-13-januari-2027",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim RDTX Rp11,5 per Saham, [Cair] 13 Januari 2027",
-  "deck": "RDTX membagikan dividen interim Rp11,5 per saham senilai total Rp61,8 miliar untuk tahun buku 2026, dibayar 13 Januari 2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RDTX",
-   "dividen interim",
-   "Roda Vivatex",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RDTX_E007_c3b9510f-d0ce-4c93-9eec-8d0d28785437-20261214153416.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "penjelasan-bursa-inru-selisih-us-1-000-pembulatan-pabrik-berhenti",
-  "category": "Aksi Korporasi",
-  "title": "Penjelasan Bursa INRU: Selisih US$1.000 [Pembulatan], Pabrik Berhenti",
-  "deck": "INRU menjelaskan ke Bursa bahwa selisih US$1.000 di laporan keuangan semester I 2026 cuma pembulatan, bukan penjualan baru, dan operasional pabrik masih terhenti sejak izin hutan dicabut Januari 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INRU",
-   "Toba Pulp Lestari",
-   "PBPH",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INRU_E023A_a8cef85a-70c1-4d70-a2fa-8279310a951e-20261214153324.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pool-prodana-indo-investa-tambah-36-4-juta-saham-suara-5-89",
-  "category": "Aksi Korporasi",
-  "title": "POOL: Prodana Indo Investa [Tambah] 36,4 Juta Saham, Suara 5,89%",
-  "deck": "Direksi Pool Advista Indonesia lewat PT Prodana Indo Investa membeli 36,39 juta saham POOL pada 3 Desember 2026, hak suaranya naik dari 4,34% jadi 5,89%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POOL",
-   "Laporan Kepemilikan Saham",
-   "Direksi",
-   "Pool Advista Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-9313-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hdfa-jawab-bursa-soal-uma-tak-ada-aksi-korporasi-3-bulan",
-  "category": "Aksi Korporasi",
-  "title": "HDFA Jawab Bursa soal [UMA]: Tak Ada Aksi Korporasi 3 Bulan",
-  "deck": "Radana Bhaskara Finance (HDFA) merespons permintaan penjelasan BEI atas volatilitas sahamnya, menegaskan tak ada informasi material tersembunyi dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HDFA",
-   "UMA",
-   "volatilitas saham",
-   "Radana Bhaskara Finance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf",
   "sourceLabel": "IDX"
  }
 ];

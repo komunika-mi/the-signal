@@ -3,6 +3,119 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil",
+  "category": "BUMN",
+  "title": "Jelang Nataru, Harga Beras dan Minyak Goreng di Cimahi [Stabil]",
+  "deck": "Direktur Utama BULOG memantau Pasar Atas Baru Cimahi dan menyebut harga beras serta minyak goreng terkendali jelang Natal dan Tahun Baru, meski harga cabai berfluktuasi akibat hujan.",
+  "image": "assets/img/jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:39:09.807Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/20/dirut-bulog-sidak-pasar-atas-cimahi-harga-beras-dan-minyak-goreng-stabil-jelang-nataru/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "harga pangan",
+   "Nataru",
+   "cadangan beras"
+  ],
+  "body": [
+   "Direktur Utama Perum BULOG Ahmad Rizal Ramdhani mendatangi Pasar Atas Baru, Kota Cimahi, Jawa Barat, pada Minggu (20/12) untuk memantau langsung harga dan stok pangan menjelang Natal dan Tahun Baru. Dari hasil pengecekan, harga beras dan minyak goreng di pasar tersebut tercatat stabil dengan pasokan yang masih mencukupi, kabar yang relevan bagi masyarakat karena permintaan pangan biasanya naik pada periode libur akhir tahun.",
+   "Harga beras program Stabilisasi Pasokan dan Harga Pangan (SPHP), yaitu beras bersubsidi yang dijual BULOG sesuai harga patokan pemerintah, tercatat Rp62.500 per kemasan lima kilogram atau setara Rp12.500 per kilogram. Minyak goreng dijual sekitar Rp15.700 per liter. Komoditas lain yang ikut dipantau juga relatif terkendali, yaitu telur ayam Rp28.000 sampai Rp29.000 per kilogram, daging ayam Rp41.000 sampai Rp42.000 per kilogram, dan daging sapi Rp140.000 sampai Rp150.000 per kilogram. Hanya harga cabai yang sedikit naik turun, karena curah hujan tinggi mengganggu hasil panen petani.",
+   "Rizal menyebut cadangan beras pemerintah yang dikelola BULOG saat ini mencapai 4,078 juta ton, yang menurutnya menjadi posisi stok tertinggi untuk bulan Desember dalam sepuluh tahun terakhir. Cadangan sebesar itu, menurut Rizal, menjadi modal BULOG untuk menjaga stabilitas harga sekaligus memastikan distribusi pangan sampai ke berbagai daerah, termasuk Cimahi yang bergantung pada pasokan dari wilayah lain.",
+   "Sidak tersebut didampingi Sekretaris Daerah Kota Cimahi Maria Fitriana, aparat Polres dan Kodim Cimahi, serta dinas terkait lainnya. Rizal meminta pedagang dan produsen menjaga kewajaran harga selama periode Nataru, sementara Maria berharap tidak ada lonjakan harga menjelang akhir tahun di wilayahnya."
+  ],
+  "fotoAdegan": "Vendors arranging sacks of rice and bottles of cooking oil at a crowded traditional market stall, morning light",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-12.17.17.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Yang konkret dari kunjungan ini adalah klaim BULOG bahwa cadangan beras pemerintah saat ini 4,078 juta ton, disebut tertinggi untuk bulan Desember dalam sepuluh tahun terakhir, dan itu yang jadi dasar keyakinan mereka bisa menahan harga beras serta minyak goreng selama libur Natal dan Tahun Baru. Yang terdampak langsung adalah konsumen dan pedagang di pasar seperti Cimahi, daerah yang mengandalkan pasokan dari wilayah lain sehingga lebih rentan kalau distribusi terganggu. Perlu dicatat, kestabilan harga yang disebut di sini baru berasal dari satu titik pemantauan, sementara cabai sudah menunjukkan fluktuasi akibat hujan, jadi belum tentu mewakili kondisi pasar secara nasional. Penanda yang lebih meyakinkan adalah data inflasi bahan pangan dari BPS untuk Desember 2026, yang biasanya dirilis awal Januari 2027, karena dari situ baru terlihat apakah stok besar ini benar menahan harga atau cuaca ekstrem justru mendorong kenaikan di komoditas segar lain.",
+  "imageV": "mxyktskc"
+ },
+ {
+  "slug": "bulog-jabar-lampaui-target-pengadaan-siap-hadapi-2027",
+  "category": "BUMN",
+  "title": "BULOG Jabar [Lampaui] Target Pengadaan, Siap Hadapi 2027",
+  "deck": "BULOG Jawa Barat mencatat realisasi pengadaan gabah dan beras 2026 sebesar 104 persen dari target, sembari menyiapkan 32 mitra penggilingan di delapan wilayah untuk pengadaan 2027.",
+  "image": "assets/img/bulog-jabar-lampaui-target-pengadaan-siap-hadapi-2027.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:39:01.980Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/20/bulog-jawa-barat-capai-104-target-pengadaan-perkuat-kolaborasi-mitra-makloon-hadapi-2027/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Beras",
+   "Jawa Barat",
+   "Pengadaan Pangan"
+  ],
+  "body": [
+   "Direktur Utama Perum BULOG Ahmad Rizal Ramdhani bertemu dengan 32 mitra makloon, yaitu perusahaan penggilingan yang mengolah gabah petani menjadi beras atas kontrak BULOG, se-Jawa Barat di Bandung pada Sabtu, 20 Desember 2026. Pertemuan ini mengevaluasi hasil pengadaan gabah dan beras sepanjang 2026 sekaligus menyiapkan strategi pengadaan untuk 2027. Rantai pasok ini penting karena hasilnya menjadi Cadangan Beras Pemerintah yang dipakai untuk stabilisasi harga dan bantuan pangan.",
+   "Menurut Rizal, realisasi pengadaan BULOG Jawa Barat sepanjang 2026 mencapai 104 persen dari target yang ditetapkan. Ke-32 mitra makloon yang hadir berasal dari delapan wilayah, yakni Bandung, Cianjur, Cirebon, Indramayu, Karawang, Subang, Ciamis, dan Bogor.",
+   "Selain soal capaian volume, BULOG meminta mitra makloon memperbaiki kualitas hasil olahan gabah menjadi beras. Beras yang dihasilkan diminta lebih bersih, memiliki tingkat keutuhan butir yang lebih baik, serta memenuhi standar mutu Cadangan Beras Pemerintah.",
+   "Pertemuan ini juga menjadi forum evaluasi kinerja dan pembahasan tantangan operasional antara manajemen BULOG dan mitra makloon, sebagai persiapan menghadapi musim pengadaan 2027. BULOG menyebut penguatan kolaborasi dengan mitra makloon ini sejalan dengan arahan Presiden Prabowo Subianto untuk mewujudkan swasembada pangan berkelanjutan."
+  ],
+  "fotoAdegan": "Workers sorting sacks of harvested rice grain inside a rural Indonesian rice mill warehouse, soft morning light through open doors",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-14.45.38-1.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Angka konkret dalam siaran ini adalah klaim BULOG bahwa penyerapan gabah dan beras di Jawa Barat sepanjang 2026 mencapai 104 persen dari target, yang dikerjakan lewat 32 mitra makloon, yaitu perusahaan penggilingan yang mengolah gabah petani jadi beras atas kontrak BULOG, di delapan kabupaten/kota. Yang terdampak langsung adalah ke-32 mitra penggilingan itu, karena mereka diminta menaikkan standar mutu berasnya, lebih bersih dan butir lebih utuh, supaya memenuhi syarat sebagai Cadangan Beras Pemerintah, yakni stok beras yang disimpan negara untuk menstabilkan harga dan menyalurkan bantuan sosial. Petani penyetor gabah juga ikut terdampak karena penyerapan hasil panen mereka bergantung pada kapasitas mitra-mitra ini. Yang belum bisa disimpulkan dari pertemuan ini adalah berapa target pengadaan 2027 dan standar mutu yang akan dipatok secara pasti, sebab acara ini baru tahap evaluasi dan sosialisasi, belum memuat angka atau aturan turunan. Itu baru akan terlihat dari dokumen rencana pengadaan BULOG untuk musim panen 2027 yang biasanya terbit menjelang panen raya awal tahun.",
+  "imageV": "mxyktvb7"
+ },
+ {
+  "slug": "bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar",
+  "category": "Industri",
+  "title": "BKPM Petakan Peluang Investasi Kelautan [US$15,3 Miliar]",
+  "deck": "Kementerian Investasi dan Hilirisasi/BKPM memetakan potensi investasi US$15,3 miliar di sektor kelautan-perikanan lewat peta jalan hilirisasi 28 komoditas strategis.",
+  "image": "assets/img/bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:37:18.406Z",
+  "sourceUrl": "https://bkpm.go.id/id/info/siaran-pers/wamen-todotua-dorong-ekonomi-biru-dan-hilirisasi-kelautan-perikanan-buka-peluang-investasi-usd-15-3-miliar",
+  "sourceLabel": "Kementerian Investasi dan Hilirisasi/BKPM",
+  "tags": [
+   "Ekonomi Biru",
+   "Hilirisasi",
+   "BKPM",
+   "Kelautan Perikanan"
+  ],
+  "body": [
+   "Kementerian Investasi dan Hilirisasi/BKPM menyusun peta jalan hilirisasi untuk sektor kelautan dan perikanan yang mencakup 28 komoditas strategis, antara lain rumput laut, udang, tuna, dan garam, dengan total potensi investasi diperkirakan mencapai US$15,3 miliar. Wakil Menteri Todotua menyebut tugas pemerintah saat ini adalah menghubungkan proyek-proyek bertema ekonomi biru tersebut dengan investor dan skema pembiayaan yang sesuai. Pendekatan ekonomi biru yang dimaksud menekankan pengelolaan laut secara lestari dan rendah karbon, dengan hasil laut diolah di dalam negeri agar memberi nilai tambah dan lapangan kerja bagi nelayan serta masyarakat pesisir.",
+   "Dorongan ini muncul di tengah data bahwa investasi menyumbang sekitar 30 persen dari pertumbuhan ekonomi nasional sebesar 5,47 persen secara tahunan pada triwulan III 2026. Sepanjang Januari hingga September 2026, realisasi investasi nasional tercatat US$93,3 miliar dan menyerap lebih dari 2,19 juta tenaga kerja, menurut data kementerian tersebut.",
+   "Menurut kementerian, posisi Indonesia sebagai negara kepulauan dengan sekitar 17.500 pulau dan luas perairan 6,4 juta kilometer persegi menopang klaim potensi tersebut. Indonesia disebut sebagai produsen tuna, cakalang, dan tongkol terbesar dunia dengan pangsa 21 persen, produsen kedua terbesar untuk rumput laut (38 persen) dan ikan tilapia (22,1 persen), serta produsen ketiga terbesar untuk udang (16 persen), ditambah sekitar 41.734 hektare lahan yang berpotensi untuk produksi garam industri dan garam standar farmasi.",
+   "Sepanjang Januari-September 2026, realisasi investasi hilirisasi nasional tercatat US$29,1 miliar atau 31,2 persen dari total realisasi investasi, dengan kontribusi sektor kelautan dan perikanan sekitar US$440 juta dan investasi bertema ekonomi biru mencapai US$5,1 miliar. Kementerian memfokuskan pengembangan pada tiga pilar, yaitu karbon biru dengan sistem penghitungan karbon dan pembagian manfaat bagi masyarakat pesisir, pelabuhan biru untuk modernisasi dan dekarbonisasi logistik maritim, serta pusat data kelautan yang didukung kabel bawah laut, di mana Indonesia kini memiliki 219 fasilitas pusat data dengan kapasitas terpasang 632,7 MW dan potensi pengembangan hingga 1,3 GW.",
+   "Untuk mendukung investasi di sektor ini, pemerintah menyebut telah menyempurnakan sistem perizinan berusaha berbasis risiko (OSS), memberikan insentif fiskal, memperkuat Desk Investasi di daerah, serta bersinergi dengan Kementerian Kelautan dan Perikanan terkait kepastian tata ruang laut dan kelancaran perizinan."
+  ],
+  "fotoAdegan": "Workers harvesting seaweed from floating lines in a shallow coastal bay, wooden boats nearby, bright midday sun",
+  "fotoSumber": "https://bkpm.go.id/storage/image/origin/webp/hBeELL7fzDTJRj96EoM1rsfS0YcBQ2.webp",
+  "kreditFoto": "Kementerian Investasi dan Hilirisasi/BKPM",
+  "takeaway": "Angka yang paling mencolok dalam siaran ini adalah potensi investasi US$15,3 miliar untuk sektor kelautan dan perikanan, tapi itu baru proyeksi dari peta jalan 28 komoditas, bukan uang yang sudah benar-benar ditanamkan investor. Realisasi investasi riil di sektor ini, yaitu dana yang sudah betul-betul masuk sepanjang Januari-September 2026, baru sekitar US$440 juta, kurang dari 3 persen dari angka potensi yang disebut pemerintah. Yang akan terdampak langsung kalau proyek ini benar berjalan adalah pelaku usaha pengolahan rumput laut, udang, tuna, dan garam di daerah pesisir, karena merekalah yang disasar program hilirisasi ini. Fokus pemerintah saat ini masih pada tahap menghubungkan proyek dengan investor dan skema pembiayaan, tanda bahwa prosesnya baru perencanaan, belum investasi yang sudah terjadi. Penanda paling konkret untuk menilai apakah upaya ini membuahkan hasil nyata adalah apakah laporan realisasi investasi BKPM pada triwulan-triwulan mendatang menunjukkan kenaikan berarti dari basis US$440 juta di sektor kelautan dan perikanan.",
+  "imageV": "mxykty49"
+ },
+ {
+  "slug": "danantara-jadi-perantara-tunggal-ekspor-sda-2027",
+  "category": "BUMN",
+  "title": "Danantara Jadi Perantara [Tunggal] Ekspor SDA 2027",
+  "deck": "Tiga Permendag baru mengatur ekspor batu bara, sawit, dan feroaloi mulai 2027, dengan PT Danantara Sumber Daya Indonesia sebagai perantara tunggal yang memvalidasi dan memantau transaksi ekspor.",
+  "image": "assets/img/danantara-jadi-perantara-tunggal-ekspor-sda-2027.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:36:47.821Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-pastikan-ekspor-sda-strategis-tahun-depan-tetap-lancar",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "ekspor SDA",
+   "Danantara",
+   "batu bara",
+   "sawit"
+  ],
+  "body": [
+   "Kementerian Perdagangan menerbitkan tiga peraturan baru, yakni Permendag Nomor 36, 37, dan 38 Tahun 2026, yang mengubah aturan ekspor batu bara, kelapa sawit, dan paduan besi (feroaloi) menjelang berakhirnya masa transisi kebijakan lama pada 31 Desember 2026. Perubahan paling mendasar adalah masuknya PT Danantara Sumber Daya Indonesia (DSI), badan usaha milik negara yang ditugaskan sebagai perantara tunggal, untuk memvalidasi setiap pengajuan dokumen ekspor dan memantau pengiriman ketiga komoditas itu lewat portal bernama NADI, efektif 1 Januari 2027. Bagi pelaku usaha ekspor ketiga komoditas ini, aturan baru menentukan prosedur yang harus mereka ikuti mulai tahun depan, meski Menteri Perdagangan Budi Santoso mengklaim proses ekspor akan tetap berjalan seperti biasa.",
+   "Ketiga Permendag itu merupakan turunan dari Peraturan Pemerintah Nomor 45 Tahun 2026, yang mengubah PP Nomor 24 Tahun 2026 tentang tata kelola ekspor sumber daya alam strategis. Menurut Kementerian Perdagangan, revisi ini menindaklanjuti arahan Presiden Prabowo Subianto untuk memperketat pengawasan ekspor kekayaan alam nasional, termasuk mencegah praktik kurang bayar harga ekspor, pengalihan keuntungan lewat harga transaksi antar-perusahaan, serta dana hasil ekspor yang tidak dibawa kembali ke dalam negeri.",
+   "Untuk batu bara, eksportir tetap wajib mengantongi status Eksportir Terdaftar dan laporan dari surveyor independen. Status Eksportir Terdaftar yang terbit sebelum 1 Juni 2026 berlaku sesuai tanggal di dokumennya, sementara yang terbit setelah tanggal itu hanya berlaku sampai 31 Desember 2026 dan wajib diperpanjang untuk masa tiga tahun ke depan. Untuk sawit, izin ekspor tetap mengacu pada jatah ekspor yang didapat dari pemenuhan kewajiban pasokan ke pasar domestik, dan Mendag memastikan sisa jatah tahun 2026 yang belum terpakai bisa dibawa ke tahun 2027. Sementara untuk feroaloi, kewajiban laporan surveyor untuk kode tarif tertentu tetap berlaku seperti sebelumnya.",
+   "Kementerian Koordinator Bidang Perekonomian menjelaskan, PT DSI ditunjuk sebagai perantara tunggal setelah mempertimbangkan kesiapan kelembagaan dan sistemnya, dengan tugas memverifikasi kontrak penjualan, dokumen ekspor, dan dokumen kargo. Meski begitu, PT DSI tidak menjadi pihak dalam kontrak jual-beli maupun pemilik komoditas, sehingga kewajiban kepabeanan dan transaksi dengan pembeli tetap berada di tangan eksportir. Mendag Busan mengakui keberhasilan aturan ini bergantung pada koordinasi lintas lembaga, mulai dari Kementerian Keuangan, Lembaga National Single Window, hingga Bank Indonesia, serta kesiapan sistem elektronik dan standar operasional yang menurutnya masih terus disiapkan."
+  ],
+  "fotoAdegan": "Workers monitoring a conveyor belt loading coal onto a bulk carrier at a busy export port, overcast tropical sky",
+  "fotoSumber": "https://www.kemendag.go.id/albums/6YSFfK40ntUm1iS1yjSC1OFS1td3ukqYZh0UB8IH.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Perubahan intinya bukan pada jenis dokumen ekspor, melainkan pada siapa yang mengawasi: mulai 1 Januari 2027, PT Danantara Sumber Daya Indonesia menjadi pintu wajib yang memeriksa setiap pengajuan ekspor batu bara, sawit, dan feroaloi sebelum barang dikirim, meski eksportir tetap bertransaksi dan menanggung urusan bea cukai sendiri. Yang terdampak langsung adalah perusahaan eksportir ketiga komoditas itu, surveyor, dan lembaga penerbit izin yang harus menyesuaikan alur kerja dengan sistem baru ini. Arahnya cukup jelas, pemerintah memperketat pengawasan aliran uang dari ekspor sumber daya alam lewat satu pintu BUMN, sejalan dengan upaya menutup celah permainan harga ekspor dan dana hasil ekspor yang tidak kembali ke dalam negeri. Yang masih perlu dicermati adalah kesiapan teknisnya, karena Mendag sendiri mengakui pihaknya baru akan memastikan kesiapan sistem elektronik dan prosedur kerja pada hari sosialisasi aturan ini digelar, padahal penerapannya dimulai kurang dari dua minggu lagi.",
+  "imageV": "mxyku0h0"
+ },
+ {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
   "category": "Aksi Korporasi",
   "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",

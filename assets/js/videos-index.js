@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "tzGUCOMTpUo",
+  "title": "Satgas PKH Serahkan Rp23,97 Triliun ke Kas Negara",
+  "category": "Makroekonomi",
+  "program": "tvOneNews",
+  "summary": "Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara dan melaporkan pemulihan kawasan hutan seluas lebih dari 7 juta hektare yang sebelumnya dikuasai tanpa izin.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut tambahan penerimaan negara dari penertiban penguasaan lahan hutan yang tidak berizin."
+ },
+ {
   "id": "BYT0VBLIKLQ",
   "title": "Tol Fungsional Yogya-Bawen Dibuka Jelang Nataru",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "Presiden Prabowo Subianto menghadiri KTT G20 di Miami, Amerika Serikat, pada 14-15 Desember 2026, membawa agenda diplomasi ekonomi, ketahanan energi, dan penguatan investasi bagi Indonesia.",
   "takeaway": "Penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia dalam isu investasi dan energi di forum ekonomi global."
- },
- {
-  "id": "k9Q0suuXV3k",
-  "title": "Momen Presiden Prabowo Hadiri KTT G20 di Miami",
-  "category": "Global",
-  "program": "AKIP",
-  "summary": "Liputan momen Presiden Prabowo Subianto mengikuti rangkaian KTT G20 di Miami, Amerika Serikat, yang menjadi ajang diplomasi ekonomi dan penguatan investasi bagi Indonesia.",
-  "takeaway": "Relevan untuk pembaca ekonomi karena menggambarkan langkah diplomasi ekonomi Presiden Prabowo yang berpotensi memengaruhi arus investasi ke Indonesia."
  }
 ];

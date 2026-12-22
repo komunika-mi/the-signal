@@ -60,6 +60,33 @@ var ARTICLES = [
   "imageV": "mxyvjana"
  },
  {
+  "slug": "uma-mcas-tegaskan-tak-ada-info-material-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "UMA MCAS: [Tegaskan] Tak Ada Info Material ke Bursa",
+  "deck": "MCAS menjawab permintaan penjelasan BEI soal volatilitas sahamnya: tidak ada informasi material, rencana aksi korporasi, atau rencana pemegang saham utama yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T22:32:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MCAS_E023A_a2aa47c4-96c5-438a-bbc9-9c32a2ee36de-20261222223226.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MCAS",
+  "tags": [
+   "MCAS",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "PT M Cash Integrasi Tbk (MCAS) mengirim surat tanggapan bernomor 061/MCI/CORP/E-XII/26 tertanggal 22 Desember 2026 kepada Bursa Efek Indonesia (BEI), menjawab permintaan penjelasan BEI Nomor S-15993/BEI.PP2/12-2026 terkait volatilitas transaksi saham perseroan. Surat yang ditandatangani Direktur sekaligus Corporate Secretary Rachel Stephanie M.S. itu menegaskan bahwa manajemen tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi harga saham maupun keputusan investasi pemodal, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material maupun Peraturan Bursa Nomor I-E tentang Kewajiban Penyampaian Informasi.",
+   "Perseroan juga menyatakan tidak ada informasi atau kejadian penting lain yang material bagi harga saham maupun kelangsungan usahanya yang belum diungkap ke publik, serta tidak mengetahui adanya aktivitas pemegang saham tertentu yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017 tentang Laporan Kepemilikan Saham. MCAS menambahkan bahwa sampai saat ini belum ada rencana aksi korporasi dalam tiga bulan ke depan yang bisa berdampak pada status pencatatan sahamnya di bursa.",
+   "Menjawab permintaan khusus BEI agar Corporate Secretary mengonfirmasi langsung kepada pemegang saham utama, MCAS menyatakan telah melakukan konfirmasi tersebut dan pemegang saham utama perseroan belum memiliki rencana apa pun terkait kepemilikan sahamnya dalam waktu dekat. Permintaan penjelasan semacam ini lazimnya dikirim Bursa kepada emiten saat harga atau volume perdagangan sahamnya bergerak di luar kebiasaan dalam periode tertentu."
+  ],
+  "fotoAdegan": "Exterior of a glass office tower in Jakarta's business district, taxis passing on the street, overcast afternoon light",
+  "takeaway": "Jawaban ini netral bagi MCAS, karena isinya hanya konfirmasi standar bahwa tidak ada informasi tersembunyi di balik pergerakan harga sahamnya, bukan pengungkapan rencana atau transaksi baru yang mengubah fundamental perusahaan. Permintaan penjelasan seperti ini biasanya dikirim Bursa saat harga atau volume perdagangan sebuah saham bergerak di luar kebiasaan, sehingga regulator ingin memastikan tidak ada pihak yang bertransaksi berdasarkan informasi yang belum terbuka ke publik, namun dalam surat ini tidak ada perubahan pada ekuitas, arus kas, maupun jumlah saham beredar MCAS. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga saham MCAS mereda atau justru berlanjut, karena jika pola tidak wajar itu terus terjadi, Bursa berpotensi mengirim permintaan penjelasan susulan atau mengambil langkah pengawasan lain terhadap perdagangan sahamnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "akuisisi-tmli-oleh-mlpl-dapat-restu-ojk-21-desember",
   "category": "Aksi Korporasi",
   "title": "Akuisisi TMLI oleh MLPL Dapat Restu [OJK], 21 Desember",
@@ -882,6 +909,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "uma-alka-tidak-ada-rencana-aksi-korporasi-atau-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA ALKA: [Tidak Ada] Rencana Aksi Korporasi atau Info Material",
+  "deck": "ALKA menjawab surat BEI soal volatilitas transaksi sahamnya: tidak ada info material, rencana aksi korporasi, atau perubahan rencana pemegang saham utama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:06:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ALKA_E023A_b66d47bf-39ab-4903-a815-c61c19d5228f-20261222170658.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ALKA",
+  "tags": [
+   "ALKA",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "body": [
+   "PT Alakasa Industrindo Tbk (ALKA) mengirim surat balasan kepada Bursa Efek Indonesia pada 22 Desember 2026 untuk menjawab permintaan penjelasan Bursa No. S-15990/BEI.PP1/12-2026 tertanggal 21 Desember 2026 terkait volatilitas transaksi efek ALKA. Surat jawaban bernomor 2750/AI/STdr/XII/2026 itu ditandatangani oleh Sucipto Tanro selaku Presiden Direktur perseroan.",
+   "Dalam jawabannya, ALKA menyatakan sepanjang pengetahuannya tidak ada informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik menurut Peraturan OJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak ada informasi, fakta, atau kejadian penting lain yang belum diungkapkan ke publik yang bisa memengaruhi harga saham atau kelangsungan usahanya.",
+   "Terkait Peraturan OJK Nomor 11/POJK.04/2017 tentang pelaporan kepemilikan saham, ALKA menyebut tidak memperoleh informasi adanya aktivitas dari pemegang saham tertentu yang perlu dilaporkan. Perseroan juga menyatakan belum memiliki rencana aksi korporasi dalam tiga bulan ke depan yang bisa memengaruhi status pencatatan sahamnya di Bursa. Setelah berkomunikasi dengan pemegang saham utama, Corporate Secretary ALKA memastikan pemegang saham utama tersebut saat ini juga tidak memiliki rencana terkait kepemilikan sahamnya di perseroan."
+  ],
+  "fotoAdegan": "Workers inspecting rows of aluminum extrusion bars cooling on a factory conveyor inside an industrial estate, overcast daylight through skylights",
+  "takeaway": "Secara keseluruhan laporan ini netral bagi ALKA karena perusahaan hanya menegaskan tidak mengetahui penyebab fundamental di balik pergerakan harga sahamnya, tanpa ada perubahan kondisi usaha yang diungkapkan. Tidak ada pos kinerja yang tersentuh, ekuitas, arus kas, beban bunga, jumlah saham beredar, dan laba per saham semuanya disebut tidak berubah karena perseroan memastikan tidak ada rencana aksi korporasi dalam tiga bulan ke depan maupun perubahan rencana kepemilikan dari pemegang saham utamanya; pelaku pasar mencermati pos-pos ini karena perubahan pada salah satunya bisa langsung mengubah nilai wajar saham per lembar. Yang perlu dipantau selanjutnya adalah apakah Bursa akan mengirim permintaan penjelasan lanjutan atau bahkan menghentikan sementara perdagangan ALKA jika volatilitas harga sahamnya terus berlanjut tanpa ada penjelasan fundamental baru dari perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
   "category": "Aksi Korporasi",
   "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",
@@ -1068,6 +1122,61 @@ var ARTICLES = [
     "acara": "RANC mengirim surat jawaban resmi ke Bursa"
    }
   ]
+ },
+ {
+  "slug": "lion-teken-perubahan-kredit-bca-limit-rp35-miliar",
+  "category": "Aksi Korporasi",
+  "title": "LION Teken Perubahan Kredit BCA: [Limit] Rp35 Miliar",
+  "deck": "Lion Metal Works menandatangani perubahan fasilitas kredit multiguna dengan BCA senilai Rp35 miliar untuk memperkuat arus kas, berlaku hingga November 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T15:13:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_LION_E019_125ae396-cb3c-45e1-ad4e-dca9dc7c2154-20261222151331.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LION",
+  "tags": [
+   "LION",
+   "Bank BCA",
+   "fasilitas kredit",
+   "likuiditas"
+  ],
+  "body": [
+   "PT Lion Metal Works Tbk (LION) menandatangani perubahan perjanjian kredit dengan PT Bank Central Asia Tbk pada Jumat, 18 Desember 2026. Perubahan ini mencakup fasilitas multiguna yang terdiri dari Bank Garansi, Letter of Credit sight dan usance dalam berbagai mata uang, serta SKBDN atas unjuk dan berjangka, dengan total plafon kredit tidak melebihi Rp35 miliar.",
+   "Di dalam plafon tersebut ada dua sublimit: fasilitas Bank Garansi dengan jangka waktu lebih dari satu tahun, maksimal tiga tahun, sebesar Rp17,5 miliar, dan fasilitas Bank Garansi berupa Demand Guarantee dengan jangka waktu maksimal satu tahun sebesar Rp5 miliar. Fasilitas ini berlaku sampai 23 November 2027. Sebagai jaminan, Lion memblokir rekening giro atau deposito senilai Rp15,1 miliar dan mengagunkan persediaan barang dengan nilai minimal Rp20 miliar.",
+   "Dalam laporan keterbukaan informasi yang ditandatangani Direktur Lawer Supendi, perseroan menyatakan fasilitas ini akan membantu arus kas operasional dan meningkatkan likuiditas keuangan, tanpa dampak hukum, serta tidak mengganggu kelangsungan usaha."
+  ],
+  "fotoAdegan": "Workers assembling steel filing cabinets on a metal fabrication factory floor, sparks visible, industrial lighting",
+  "takeaway": "Laporan ini condong netral bagi LION, karena yang berubah adalah plafon fasilitas penjaminan seperti bank garansi dan LC, bukan pencairan utang tunai baru, sehingga belum ada dampak langsung ke beban bunga atau ekuitas perusahaan. Pos yang tersentuh adalah arus kas, uang masuk dan keluar dari kegiatan sehari-hari, karena perusahaan sendiri menyebut fasilitas ini sebagai bantalan cash flow, bukan sebagai suntikan modal atau beban utang baru. Yang perlu dicermati adalah bagaimana sublimit Rp17,5 miliar dan Rp5 miliar ini benar-benar dipakai, sebab kalau bank garansi dicairkan jadi kewajiban, barulah beban bunga dan kewajiban Lion ke BCA bertambah. Tanggal yang menentukan kelanjutannya adalah batas akhir fasilitas pada 23 November 2027, saat Lion harus memutuskan apakah memperpanjang lagi plafon ini atau tidak.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Perjanjian Kredit"
+ },
+ {
+  "slug": "merger-jsmr-rp4-18-triliun-lmj-tol-digabung-ke-jtt",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] JSMR Rp4,18 Triliun: LMJ-TOL Digabung ke JTT",
+  "deck": "JTT menggabungkan dua anak usahanya, LMJ dan TOL, dalam transaksi afiliasi senilai Rp4,18 triliun berdasarkan nilai ekuitas per 30 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T14:36:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_JSMR_E025A_b2f8cc38-fd86-4aac-835f-68e55434869b-20261222143622.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "JSMR",
+  "tags": [
+   "JSMR",
+   "Transaksi Afiliasi",
+   "Merger",
+   "Jasa Marga"
+  ],
+  "body": [
+   "PT Jasa Marga Tbk (JSMR) menyampaikan keterbukaan informasi transaksi afiliasi kepada OJK terkait penggabungan usaha dua anak perusahaannya, PT Lintas Marga Jawa (LMJ) dan PT Trans Optima Luhur (TOL), ke dalam PT Jasamarga Transjawa Tol (JTT). Akta penggabungan usaha ditandatangani pada 18 Desember 2026, dengan JTT bertindak sebagai perusahaan penerima penggabungan atau surviving entity. Nilai transaksi tercatat Rp4.179.914.761.282, berasal dari nilai ekuitas LMJ sebesar Rp2.596.724.224.821 dan TOL sebesar Rp1.583.190.536.461 per 30 November 2026.",
+   "JTT sendiri dikendalikan langsung oleh Jasa Marga dengan kepemilikan 65 persen saham, sementara sisanya dipegang PT Marga Utama Nusantara 4,235 persen, PT Metro Pacific Tollways Indonesia Services 20,3 persen, dan Warrington Investment Pte Ltd 10,456 persen. LMJ dan TOL masing-masing sudah dimiliki minimal 99 persen oleh JTT, sehingga ketiganya berada dalam satu rangkaian kendali yang sama dan transaksi ini dikategorikan sebagai transaksi afiliasi sesuai Pasal 1 POJK 42/2020.",
+   "Perseroan menjelaskan, penggabungan ini dilakukan setelah JTT membeli kembali seluruh unit penyertaan Reksa Dana Penyertaan Terbatas dan Kontrak Investasi Kolektif Dana Investasi Infrastruktur, yang membuat kepemilikan JTT atas LMJ dan TOL kembali terkonsolidasi penuh sehingga fungsi keduanya sebagai sub-holding dinilai kurang optimal. Tujuannya adalah mengintegrasikan fungsi operasional dan korporat agar lebih efisien, termasuk penghematan biaya sumber daya manusia serta biaya umum dan administrasi, dan merupakan bagian dari program Danantara (DAM) untuk penataan portofolio BUMN. Karena tergolong transaksi afiliasi yang dikecualikan berdasarkan Pasal 6 ayat (1) huruf b angka 3 POJK 42/2020, Jasa Marga menyatakan tidak wajib melakukan prosedur penilaian kewajaran independen atas transaksi ini. Keterbukaan ini ditandatangani oleh Trias Andriyanto selaku Corporate Secretary and Chief Administration Officer Jasa Marga."
+  ],
+  "fotoAdegan": "Wide aerial view of a busy elevated toll highway curving through the city with evening traffic lights",
+  "takeaway": "Transaksi ini netral bagi pemegang saham Jasa Marga, karena sifatnya restrukturisasi internal antar anak usaha yang sudah berada dalam kendali grup yang sama, tanpa mengubah porsi kepemilikan Jasa Marga di JTT yang tetap 65 persen dan tanpa ada kas baru yang keluar dari grup ke pihak luar. Pos yang tersentuh di sini adalah ekuitas, yaitu modal bersih perusahaan, karena nilai Rp4,18 triliun itu dihitung dari gabungan modal LMJ dan TOL yang melebur ke neraca JTT, bukan dari jual beli aset ke pihak ketiga, dan pelaku pasar biasa mencermati langkah semacam ini sebagai sinyal perapian struktur anak usaha. Yang perlu dipantau berikutnya adalah apakah sinergi biaya sumber daya manusia dan administrasi yang dijanjikan benar terealisasi, serta bagaimana penggabungan ini tercermin pada laporan keuangan konsolidasi JTT dan Jasa Marga ke depan, karena dokumen ini tidak menyebut tanggal pelaporan lanjutan.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
  },
  {
   "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
@@ -10913,8 +11022,8 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-dkhh-18-desember-marjin-usaha-ke-8-6",
   "category": "Aksi Korporasi",
-  "title": "[Paparan Publik] DKHH 18 Desember: Marjin Usaha ke 8,6%",
-  "deck": "Materi Paparan Publik Tahunan DKHH menunjukkan marjin usaha 9M2026 naik ke 8,6% dari 5,9%, tapi marjin laba bersih justru turun ke 5,1% dari 6,1%.",
+  "title": "Paparan Publik DKHH 18 Desember: [Dividen] Belum Ditetapkan",
+  "deck": "Dalam sesi tanya jawab Paparan Publik 18 Desember 2026, manajemen DKHH menyatakan belum menetapkan kebijakan dividen untuk tahun depan, kemungkinan baru diputuskan di RUPS Tahunan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T19:26:01",
@@ -10924,16 +11033,16 @@ var ARTICLES = [
   "tags": [
    "DKHH",
    "Paparan Publik",
-   "Rumah Sakit",
-   "Laporan Keuangan"
+   "Dividen",
+   "Rumah Sakit"
   ],
   "body": [
-   "PT Cipta Sarana Medika Tbk (DKHH), pengelola jaringan RS DKH Hospitals, akan menggelar Paparan Publik Tahunan 2026 pada Jumat, 18 Desember 2026 pukul 08.00 WIB melalui Zoom Meeting. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan konsolidasian sembilan bulan pertama 2026 (9M2026) dibanding periode yang sama tahun 2025. Marjin laba kotor naik dari 22,9% menjadi 28,3%, dan marjin laba usaha naik dari 5,9% menjadi 8,6%. Namun marjin laba bersih justru turun, dari 6,1% menjadi 5,1%.",
-   "Dari sisi arus kas, kas dari kegiatan usaha sehari-hari (arus kas operasi) tercatat positif Rp4,8 miliar, lebih rendah dari Rp14,8 miliar pada periode yang sama 2025. Arus kas dari aktivitas investasi turun menjadi Rp2,2 miliar dari Rp28,6 miliar. Sebaliknya, arus kas dari aktivitas pendanaan, yakni dana dari utang atau setoran modal, mencapai Rp35,0 miliar dan menjadi sumber utama kenaikan kas dan likuiditas perseroan. Total ekuitas perseroan didukung oleh laba periode berjalan sebesar Rp6,0 miliar, dengan imbal hasil ekuitas (ROE) 3,8% dan imbal hasil aset (ROA) 2,1% yang sudah disetahunkan untuk kuartal III 2026. Seluruh dana syirkah temporer perseroan tercatat sudah diselesaikan per 30 September 2026. DKHH sendiri tercatat di BEI sejak Mei 2025, dengan pemegang saham mayoritas PT Siliwangi Djajakusumah Hospitals sebesar 79,21% dan sisanya 20,79% dimiliki masyarakat.",
-   "Secara operasional, tingkat keterisian tempat tidur (BOR) tiga rumah sakit grup ini kompak naik: RS DKH Cibadak ke 82,8% (naik 8,0 poin persentase), RS DKH Sukatani ke 66,2% (naik 1,0 poin persentase), dan RS DKH Kedungwaringin ke 72,2% (naik 0,2 poin persentase). Namun volume pasien di RS DKH Kedungwaringin justru anjlok, dengan pasien rawat jalan turun 36,0%, rawat inap turun 18,4%, dan tindakan operasi turun 21,5% secara tahunan. Sepanjang 2026, ketiga rumah sakit juga menuntaskan proses akreditasi dan rekredensialing BPJS Kesehatan dengan jadwal yang berbeda-beda, dan perseroan merealisasikan rencana kerja berupa layanan BDRS dan ESWL di Cibadak, renovasi IGD di Sukatani, serta peremajaan sarana prasarana di Kedungwaringin. Untuk 2027, manajemen menyiapkan penguatan pemasaran ke fasilitas kesehatan tingkat pertama, penambahan layanan dan alat kesehatan baru, serta inovasi teknologi untuk proses bisnis rumah sakit."
+   "Dalam sesi tanya jawab Paparan Publik Tahunan 2026 DKHH yang digelar Jumat, 18 Desember 2026 pukul 08.00-09.00 WIB secara daring melalui Zoom dan dihadiri 12 peserta, Direktur Utama Satria Muhammad Wilis menjawab pertanyaan investor individu Aditya Dwi soal kebijakan dividen. Manajemen menyatakan belum menetapkan kebijakan pembagian dividen, termasuk untuk tahun depan, dan keputusan tersebut kemungkinan besar baru akan diambil dalam Rapat Umum Pemegang Saham Tahunan mendatang, mengikuti ketentuan OJK dan Undang-Undang Perseroan Terbatas. Selain dividen, manajemen menyebut alokasi modal lain yang dipertimbangkan, seperti belanja modal dari laba ditahan, cadangan kas yang dijaga secara hati-hati, serta investasi ke entitas anak maupun pihak eksternal.",
+   "Pertanyaan lain datang dari Tari Sofyan soal besarnya porsi pasien BPJS Kesehatan. Manajemen menjawab bahwa konsentrasi pasien BPJS Kesehatan justru menjadi pembeda dibanding emiten rumah sakit lain yang umumnya fokus pada pasien umum dan asuransi, karena DKHH sengaja beroperasi di wilayah dengan penduduk mayoritas pengguna BPJS Kesehatan dan tingkat persaingan rendah, sehingga bisa mencatat okupansi dan pangsa pasar yang tinggi. Investor lain, Yoyong Bemby, menanyakan dampak tekanan ekonomi dan rencana ekspansi; manajemen menilai layanan kesehatan tergolong kebutuhan defensif karena mayoritas pasien ditanggung BPJS Kesehatan, dan menyebut Perseroan tetap terbuka terhadap peluang ekspansi setelah kajian kelayakan internal, tanpa merinci target atau lokasi baru.",
+   "Paparan Publik ini melanjutkan materi yang sudah disampaikan DKHH ke Bursa Efek Indonesia pada 15 Desember 2026, yang menunjukkan marjin laba usaha sembilan bulan pertama 2026 naik ke 8,6% dari 5,9% pada periode yang sama tahun sebelumnya, tapi marjin laba bersih justru turun ke 5,1% dari 6,1%. Arus kas operasi, yakni uang tunai asli dari kegiatan rumah sakit sehari-hari, juga turun dari Rp14,8 miliar menjadi Rp4,8 miliar, sementara kenaikan kas perseroan lebih banyak ditopang arus kas pendanaan senilai Rp35,0 miliar yang mengindikasikan dana dari utang atau setoran modal baru. Kedua isu arus kas ini, meski disebut dalam materi paparan, tidak disinggung dalam tiga pertanyaan yang masuk pada sesi tanya jawab 18 Desember 2026."
   ],
   "fotoAdegan": "Nurses and staff moving through a busy regional hospital corridor past diagnostic equipment, daylight through windows",
-  "takeaway": "Sinyalnya campuran sehingga laporan ini saya nilai netral bagi DKHH: efisiensi operasional membaik, tapi kualitas laba dan arus kas justru melemah. Yang tersentuh adalah marjin laba usaha dan laba bersih, serta arus kas operasi, yakni uang tunai asli yang dihasilkan dari kegiatan rumah sakit sehari-hari, bukan sekadar angka laba di atas kertas; arus kas operasi DKHH turun dari Rp14,8 miliar menjadi Rp4,8 miliar, sementara kenaikan kas justru ditopang arus kas pendanaan Rp35,0 miliar yang berarti dana itu kemungkinan berasal dari utang atau setoran modal baru, bukan dari bisnis inti. Penurunan tajam volume pasien di RS DKH Kedungwaringin juga perlu dicermati karena berbeda arah dengan dua rumah sakit lain dalam grup. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada Paparan Publik 18 Desember 2026 pukul 08.00 WIB, yang bisa mengungkap penjelasan manajemen soal penurunan arus kas operasi dan ketergantungan pada arus kas pendanaan tersebut.",
+  "takeaway": "Laporan ini saya nilai netral bagi DKHH karena isinya konfirmasi administratif acara dan jawaban normatif manajemen, tanpa angka keuangan baru yang mengubah gambaran kinerja. Yang tersentuh adalah ekspektasi soal ekuitas dan arus kas ke depan: manajemen menegaskan belum ada kebijakan dividen, yang berarti laba ditahan berpotensi tetap menambah ekuitas perseroan dan bukan dibagikan ke pemegang saham, sementara pertanyaan investor soal penurunan arus kas operasi dan ketergantungan pada arus kas pendanaan yang disoroti pada materi paparan sebelumnya justru tidak diajukan dan tidak terjawab dalam sesi tanya jawab ini. Manajemen juga menegaskan konsentrasi pasien BPJS Kesehatan dipandang sebagai keunggulan posisi pasar dibanding pesaing, bukan kelemahan. Yang perlu dipantau berikutnya adalah kapan dan dalam forum apa Perseroan akhirnya menetapkan kebijakan dividen, yang menurut manajemen kemungkinan besar diputuskan dalam Rapat Umum Pemegang Saham Tahunan mendatang, meski dokumen ini belum mencantumkan tanggalnya.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10942,7 +11051,16 @@ var ARTICLES = [
     "tanggal": "2026-12-18",
     "acara": "Paparan Publik Tahunan 2026 DKHH via Zoom, pukul 08.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T14:28:03",
+    "ringkas": "Manajemen DKHH: kebijakan dividen tahun depan belum ditetapkan, keputusan kemungkinan baru diambil di RUPS Tahunan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DKHH_E003_90e7f6c6-2dfa-4f9f-93f7-55334aa56517-20261222142805.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T14:28:03"
  },
  {
   "slug": "bnbr-private-placement-26-3-miliar-saham-rupslb-22-jan-2027",
@@ -50671,8 +50789,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-inov-28-desember-divestasi-45-8-saham-urecel-ke-cip",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB INOV 28 Desember: [Opini Wajar] Divestasi Urecel Rp258 M",
-  "deck": "Penilai independen KJPP Yufrizal, Deny Kamal dan Rekan menyatakan rencana penjualan 45,8% saham Urecel ke CIP Capital senilai Rp258,16 miliar wajar. RUPSLB persetujuan tetap digelar 28 Desember 2026.",
+  "title": "RUPSLB INOV 28 Desember: [Divestasi] Urecel Naik Jadi Rp260 M",
+  "deck": "Dokumen tambahan INOV ungkap harga riil penjualan 45,8% saham Urecel ke CIP Capital Rp260 miliar, lebih tinggi dari opini kewajaran KJPP Rp258,16 miliar. RUPSLB tetap digelar 28 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T19:31:57",
@@ -50682,17 +50800,17 @@ var ARTICLES = [
   "tags": [
    "INOV",
    "RUPSLB",
-   "Divestasi",
+   "Divestasi Urecel",
    "Transaksi Material"
   ],
   "body": [
-   "Penilai independen KJPP Yufrizal, Deny Kamal dan Rekan menyatakan rencana PT Inocycle Technology Group Tbk (INOV) menjual 45,8% sahamnya di PT Urecel Indonesia (PT UI) kepada CIP Capital Pte Ltd asal Singapura adalah transaksi yang wajar. Opini kewajaran ini tertuang dalam laporan bertanggal 18 November 2026 yang menjadi syarat wajib sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) menyetujui transaksi ini pada 28 Desember 2026.",
-   "Transaksi ini melibatkan penjualan 11.450 lembar saham PT UI dengan nilai nominal Rp10.035.925.000, mewakili 45,8% dari seluruh saham PT UI, senilai Rp258.161.428.879 menurut penilaian KJPP yang sama per 30 Juni 2026. Karena nilainya ditaksir melebihi 50% ekuitas INOV, transaksi ini masuk kategori Transaksi Material yang wajib mendapat persetujuan pemegang saham sesuai Peraturan OJK Nomor 17/POJK.04/2020. Perseroan menegaskan transaksi ini dilakukan dengan pihak ketiga sehingga tidak mengandung benturan kepentingan atau transaksi afiliasi.",
-   "CIP Capital baru didirikan di Singapura pada 20 November 2025 dengan modal disetor hanya 1 dolar Singapura dan 1 lembar saham, menandakan perusahaan ini adalah entitas induk atau kendaraan investasi, bukan operator bisnis aktif dengan produk atau penjualan sendiri. Berdasarkan keterbukaan informasi, bidang usaha CIP yang tercatat di regulator Singapura (ACRA) adalah perusahaan induk lainnya atau holding company, dengan Chew Hew Kim sebagai direktur dan Yio Swee Khim sebagai sekretaris perusahaan.",
-   "Manajemen INOV beralasan penjualan ini untuk mengoptimalkan portofolio investasi dan memfokuskan sumber daya pada bisnis inti daur ulang plastik, sekaligus memperoleh dana segar untuk modal kerja, pemenuhan kewajiban keuangan, dan memperkuat posisi keuangan perusahaan. RUPSLB pada Senin, 28 Desember 2026 hanya memiliki satu mata acara, yaitu persetujuan atas rencana divestasi 45,8% saham PT UI ini."
+   "Dokumen tambahan keterbukaan informasi yang diterbitkan PT Inocycle Technology Group Tbk (INOV) pada 22 Desember 2026 mengungkap bahwa harga jual 45,8% saham di PT Urecel Indonesia (PT UI) kepada CIP Capital Pte Ltd sesuai Perjanjian Jual Beli Saham Bersyarat tertanggal 4 Agustus 2026 adalah Rp260 miliar, sedikit lebih tinggi dari opini kewajaran KJPP Yufrizal, Deny Kamal dan Rekan senilai Rp258,16 miliar yang selama ini jadi acuan nilai transaksi. Perseroan menyatakan dampak transaksi ini terhadap kondisi keuangan dan operasionalnya dinilai positif.",
+   "RUPSLB dengan satu mata acara, yaitu persetujuan atas rencana penjualan 45,8% saham Urecel tersebut, tetap dijadwalkan Senin, 28 Desember 2026. Karena nilai transaksi ditaksir melebihi 50% ekuitas INOV, penjualan ini masuk kategori Transaksi Material yang wajib mendapat persetujuan pemegang saham sesuai Peraturan OJK Nomor 17/POJK.04/2020. Perseroan kembali menegaskan transaksi ini dilakukan dengan pihak ketiga sehingga tidak mengandung benturan kepentingan maupun transaksi afiliasi.",
+   "Dokumen tambahan ini juga memuat rincian struktur pemegang saham INOV per 30 November 2026: PT Samudera Industri menguasai 66,38% atau 1.200.221.900 saham, Sandiana Soemarko 10,02% atau 181.225.000 saham, dan publik dengan kepemilikan di bawah 5% sebesar 23,60% atau 426.775.000 saham. Pengendali dan pemilik manfaat akhir Perseroan adalah Jae Hyuk Choi, Won Hyuk Choi, dan Victor Seng Hyeok Choi. Susunan ini tidak berubah oleh rencana divestasi Urecel karena transaksi terjadi di level anak usaha, bukan pada saham INOV sendiri.",
+   "Dari sisi keuangan, total aset Perseroan tercatat Rp1,08 triliun per 30 Juni 2026, naik dari Rp979,58 miliar pada akhir 2025, berdasarkan laporan reviu terbatas Kantor Akuntan Publik Rama Wendra yang tidak menemukan hal material yang perlu dikoreksi. Jumlah karyawan tetap Perseroan per 30 Juni 2026 tercatat 288 orang. CIP Capital sendiri, pembeli saham Urecel, masih berupa entitas baru di Singapura yang berdiri 20 November 2025 dengan modal disetor hanya 1 dolar Singapura."
   ],
   "fotoAdegan": "Workers sorting bales of recycled plastic bottles on a warehouse floor, forklift moving pallets nearby, industrial lighting",
-  "takeaway": "Dokumen ini tetap kami nilai netral bagi INOV. Opini 'wajar' dari penilai independen KJPP Yufrizal, Deny Kamal dan Rekan menegaskan bahwa harga jual Rp258,16 miliar sudah sesuai hitungan pasar, tapi ini syarat administratif yang wajib ada sebelum RUPSLB, bukan kabar baru yang mengubah dampak transaksi terhadap laba INOV, yang sampai sekarang belum diketahui untung atau ruginya dari pelepasan saham tersebut. Pos yang tersentuh tetap ekuitas dan arus kas: nilai transaksi ini melebihi separuh ekuitas, atau modal bersih, INOV, sehingga penjualannya bisa mengubah signifikan struktur aset perusahaan, sementara dana Rp258,16 miliar yang masuk akan menambah kas yang bisa dipakai melunasi utang atau menambah modal kerja. Yang perlu dipantau tetap RUPSLB pada 28 Desember 2026, karena tanpa persetujuan pemegang saham di rapat itu, penjualan 45,8% saham Urecel ke CIP Capital tidak bisa dilanjutkan, sementara profil CIP Capital sendiri masih berupa entitas baru bermodal 1 dolar Singapura.",
+  "takeaway": "Laporan tambahan ini kami nilai netral bagi INOV, karena angka barunya, yakni harga jual riil Rp260 miliar yang sedikit lebih tinggi dari taksiran kewajaran Rp258,16 miliar, selisihnya kurang dari 1% dan belum cukup mengubah gambaran untung-rugi Perseroan dari pelepasan saham tersebut. Pos yang tersentuh tetap ekuitas dan arus kas: nilai transaksi yang melebihi separuh modal bersih INOV berarti penjualan ini bisa mengubah signifikan struktur aset perusahaan, sementara dana Rp260 miliar yang masuk bisa dipakai menambah modal kerja atau melunasi kewajiban. Struktur pemegang saham dan jajaran direksi yang diungkap dokumen ini juga menegaskan kendali PT Samudera Industri serta keluarga Choi tidak tersentuh oleh transaksi ini, karena yang dijual adalah saham Urecel, bukan saham INOV. Yang perlu dipantau tetap RUPSLB pada Senin, 28 Desember 2026, karena tanpa persetujuan pemegang saham di rapat itu, penjualan 45,8% saham Urecel ke CIP Capital senilai Rp260 miliar sesuai perjanjian 4 Agustus 2026 tidak bisa dilanjutkan.",
   "sentimen": "netral",
   "peristiwa": "transaksi",
   "judulIdx": "Penyampaian Informasi rencana Transaksi material - Rencana Transaksi Material Dengan Persetujuan RUPS",
@@ -50708,9 +50826,15 @@ var ARTICLES = [
     "ringkas": "Penilai independen menyatakan rencana divestasi 45,8% saham Urecel ke CIP Capital senilai Rp258,16 miliar wajar, RUPSLB tetap 28 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/4eeef8eccf_66b9d668a5.pdf",
     "judulIdx": "Rencana Transaksi Material Dengan Persetujuan RUPS"
+   },
+   {
+    "tanggal": "2026-12-22T22:56:31",
+    "ringkas": "Dokumen tambahan INOV ungkap harga riil penjualan 45,8% saham Urecel ke CIP Capital Rp260 miliar, lebih tinggi dari opini kewajaran Rp258,16 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_INOV_E019_1b77da1c-cb1d-4fe4-8831-7a6d8620702b-20261222225632.pdf",
+    "judulIdx": "Pembelian atau penjualan saham perusahaan yang nilainya material"
    }
   ],
-  "diperbarui": "2026-11-20T14:32:14"
+  "diperbarui": "2026-12-22T22:56:31"
  },
  {
   "slug": "pmthmetd-flmc-investor-futura-living-serap-78-1-juta-saham",

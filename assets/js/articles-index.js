@@ -39,6 +39,22 @@ var ARTICLES = [
   "sourceLabel": "Kementerian Perdagangan"
  },
  {
+  "slug": "uma-mcas-tegaskan-tak-ada-info-material-ke-bursa",
+  "category": "Aksi Korporasi",
+  "title": "UMA MCAS: [Tegaskan] Tak Ada Info Material ke Bursa",
+  "deck": "MCAS menjawab permintaan penjelasan BEI soal volatilitas sahamnya: tidak ada informasi material, rencana aksi korporasi, atau rencana pemegang saham utama yang belum diungkap.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MCAS",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MCAS_E023A_a2aa47c4-96c5-438a-bbc9-9c32a2ee36de-20261222223226.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "akuisisi-tmli-oleh-mlpl-dapat-restu-ojk-21-desember",
   "category": "Aksi Korporasi",
   "title": "Akuisisi TMLI oleh MLPL Dapat Restu [OJK], 21 Desember",
@@ -454,6 +470,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "uma-alka-tidak-ada-rencana-aksi-korporasi-atau-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA ALKA: [Tidak Ada] Rencana Aksi Korporasi atau Info Material",
+  "deck": "ALKA menjawab surat BEI soal volatilitas transaksi sahamnya: tidak ada info material, rencana aksi korporasi, atau perubahan rencana pemegang saham utama.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ALKA",
+   "UMA",
+   "Bursa Efek Indonesia",
+   "Volatilitas Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ALKA_E023A_b66d47bf-39ab-4903-a815-c61c19d5228f-20261222170658.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
   "category": "Aksi Korporasi",
   "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",
@@ -531,6 +563,38 @@ var ARTICLES = [
    "Keterbukaan Informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_RANC_E023A_d08425c3-2170-44ae-b3d8-e410ad6ab0f5-20261222152906.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lion-teken-perubahan-kredit-bca-limit-rp35-miliar",
+  "category": "Aksi Korporasi",
+  "title": "LION Teken Perubahan Kredit BCA: [Limit] Rp35 Miliar",
+  "deck": "Lion Metal Works menandatangani perubahan fasilitas kredit multiguna dengan BCA senilai Rp35 miliar untuk memperkuat arus kas, berlaku hingga November 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LION",
+   "Bank BCA",
+   "fasilitas kredit",
+   "likuiditas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_LION_E019_125ae396-cb3c-45e1-ad4e-dca9dc7c2154-20261222151331.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "merger-jsmr-rp4-18-triliun-lmj-tol-digabung-ke-jtt",
+  "category": "Aksi Korporasi",
+  "title": "[Merger] JSMR Rp4,18 Triliun: LMJ-TOL Digabung ke JTT",
+  "deck": "JTT menggabungkan dua anak usahanya, LMJ dan TOL, dalam transaksi afiliasi senilai Rp4,18 triliun berdasarkan nilai ekuitas per 30 November 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "JSMR",
+   "Transaksi Afiliasi",
+   "Merger",
+   "Jasa Marga"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_JSMR_E025A_b2f8cc38-fd86-4aac-835f-68e55434869b-20261222143622.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5559,15 +5623,15 @@ var ARTICLES = [
  {
   "slug": "paparan-publik-dkhh-18-desember-marjin-usaha-ke-8-6",
   "category": "Aksi Korporasi",
-  "title": "[Paparan Publik] DKHH 18 Desember: Marjin Usaha ke 8,6%",
-  "deck": "Materi Paparan Publik Tahunan DKHH menunjukkan marjin usaha 9M2026 naik ke 8,6% dari 5,9%, tapi marjin laba bersih justru turun ke 5,1% dari 6,1%.",
+  "title": "Paparan Publik DKHH 18 Desember: [Dividen] Belum Ditetapkan",
+  "deck": "Dalam sesi tanya jawab Paparan Publik 18 Desember 2026, manajemen DKHH menyatakan belum menetapkan kebijakan dividen untuk tahun depan, kemungkinan baru diputuskan di RUPS Tahunan.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DKHH",
    "Paparan Publik",
-   "Rumah Sakit",
-   "Laporan Keuangan"
+   "Dividen",
+   "Rumah Sakit"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DKHH_E003_c214f26b-a02a-420d-95a3-551180aa74df-20261215192603.pdf",
   "sourceLabel": "IDX"
@@ -6464,69 +6528,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483669-ekonomi-indonesia-hadapi-tantangan-berlapis-pada-2027-el-nino-hingga-disrupsi-t"
- },
- {
-  "slug": "tpia-proyek-ca-edc-capai-90-operasi-komersial-ditarget-2027",
-  "category": "Aksi Korporasi",
-  "title": "TPIA: Proyek CA-EDC Capai 90%, [Operasi] Komersial Ditarget 2027",
-  "deck": "Menteri Perindustrian meninjau proyek CA-EDC Chandra Asri Group di Cilegon yang telah rampung 90% per Desember 2026, dengan nilai investasi lebih dari US$800 juta dan target operasi komersial 2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TPIA",
-   "Chandra Asri",
-   "CA-EDC",
-   "hilirisasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TPIA_E019_40a3306e-55cc-4516-ae7d-1faaa955a2f0-20261214203948.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-untr-rp5-triliun-pinjaman-pama-ke-induk",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi UNTR Rp5 Triliun: [Pinjaman] PAMA ke Induk",
-  "deck": "UNTR meneken perjanjian pinjaman modal kerja senilai Rp5 triliun dari anak usahanya, PAMA, dengan bunga INDONIA+2,25 persen per tahun selama 3 tahun.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "UNTR",
-   "transaksi afiliasi",
-   "PAMA",
-   "pinjaman"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_UNTR_E025A_d4e70068-2e94-4f84-8f36-4990f0269fae-20261214200036.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "free-float-anjt-belum-putuskan-opsi-penuhi-15",
-  "category": "Aksi Korporasi",
-  "title": "Free Float ANJT: [Belum] Putuskan Opsi Penuhi 15%",
-  "deck": "ANJT jawab permintaan penjelasan BEI soal rencana penuhi syarat free float minimum 15%, namun belum ada keputusan final soal bentuk aksi korporasi.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ANJT",
-   "free float",
-   "First Resources",
-   "tender wajib"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ANJT_E023A_0256bf12-84f8-4b5d-86e1-813f6f8aeee5-20261214195537.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pgeo-gandeng-pln-igeo-dirikan-jv-modal-us-22-5-juta-pltp-45-mw",
-  "category": "Aksi Korporasi",
-  "title": "PGEO Gandeng PLN IGEO Dirikan [JV], Modal US$22,5 Juta PLTP 45 MW",
-  "deck": "PGEO menyuntik modal US$22,5 juta mendirikan dua perusahaan patungan dengan PLN IGEO untuk membangun PLTP binary 45 MW yang listriknya dijual ke PLN selama 30 tahun.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PGEO",
-   "panas bumi",
-   "PLN IGEO",
-   "transaksi afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PGEO_E025A_538d26a4-a311-4255-b8be-918250df7e4b-20261214195405.pdf",
-  "sourceLabel": "IDX"
  }
 ];

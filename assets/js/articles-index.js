@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",
+  "deck": "WISL menawarkan Obligasi Berkelanjutan II Tahap I Rp55,76 miliar bunga 8,50 persen, masa penawaran 23 Desember 2026-4 Januari 2027, dana untuk melunasi utang bank anak usaha Indotruck Utama.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WISL",
+   "obligasi",
+   "Indotruck Utama",
+   "refinancing"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WISL_E019_ad1b5c99-5115-4627-92c2-eaf2e353276e-20261222162718.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "inkp-teken-ajb-37-bidang-tanah-karawang-afiliasi-sejak-2023",
+  "category": "Aksi Korporasi",
+  "title": "INKP Teken AJB 37 Bidang Tanah Karawang, [Afiliasi] Sejak 2023",
+  "deck": "INKP menandatangani akta jual beli 37 bidang tanah di Karawang pada 21 Desember 2026, bagian dari transaksi afiliasi yang sudah diumumkan sejak Maret 2023.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "INKP",
+   "transaksi afiliasi",
+   "akuisisi tanah",
+   "Karawang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_INKP_E019_4809f625-59ce-4588-91d6-cbfdc9dcaf3d-20261222161817.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "divestasi-sbg-bipi-rp1-79-triliun-tenggat-diperpanjang-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi SBG BIPI Rp1,79 Triliun: Tenggat [Diperpanjang] ke 2027",
+  "deck": "BIPI amendemen perjanjian jual beli 99,90% saham SBG ke BMB: tenggat penyelesaian mundur ke 21 Juni 2027, jumlah saham disesuaikan jadi 1.781.217 lembar, nilai transaksi tetap Rp1,79 triliun.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BIPI",
+   "divestasi",
+   "SBG",
+   "BMB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BIPI_E019_0e122c65-4ce6-47ed-aef3-95daf6d4544a-20261222160109.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "area-jawab-bursa-soal-volatilitas-saham-tidak-ada-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "AREA Jawab Bursa soal Volatilitas Saham: [Tidak Ada] Aksi Korporasi",
+  "deck": "Menanggapi permintaan penjelasan Bursa atas volatilitas transaksi saham, AREA menyatakan tidak ada informasi material baru dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AREA",
+   "UMA",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_AREA_E023A_a4c7846b-edfb-483f-a462-383bf0614967-20261222153011.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ranc-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "RANC Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
+  "deck": "Supra Boga Lestari menegaskan tak ada informasi material tersembunyi di balik volatilitas sahamnya, menyusul RUPSLB 9 Desember yang menyetujui perluasan bidang usaha.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RANC",
+   "Supra Boga Lestari",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_RANC_E023A_d08425c3-2170-44ae-b3d8-e410ad6ab0f5-20261222152906.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
   "category": "Bisnis",
   "title": "Pengawasan Kemendag: Baru [47] Persen Usaha Patuh Aturan Dagang",
@@ -6436,87 +6516,6 @@ var ARTICLES = [
    "Radana Bhaskara Finance"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bni-pertahankan-predikat-informatif-4-tahun-beruntun",
-  "category": "BUMN",
-  "title": "BNI Pertahankan Predikat [Informatif] 4 Tahun Beruntun",
-  "deck": "BNI kembali meraih predikat tertinggi keterbukaan informasi publik dari Komisi Informasi Pusat, konsisten sejak 2023.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/bni-pertahankan-predikat-informatif-4-tahun-beruntun.jpg",
-  "imageV": "mxn43q00",
-  "tags": [
-   "BNI",
-   "Keterbukaan Informasi Publik",
-   "BUMN",
-   "Komisi Informasi Pusat"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483622-bni-pertahankan-predikat-tertinggi-keterbukaan-informasi-publik-selama-4-tahun"
- },
- {
-  "slug": "rupsi-sukuk-bold-10-des-perpanjangan-ditolak-covenant-disetujui",
-  "category": "Aksi Korporasi",
-  "title": "RUPSI Sukuk BOLD 10 Des: [Perpanjangan] Ditolak, Covenant Disetujui",
-  "deck": "Pemegang Sukuk Ijarah I BUMA menolak perpanjangan jatuh tempo dan penurunan cicilan, tapi meloloskan pengesampingan rasio utang untuk 2026 dan 2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "Sukuk Ijarah",
-   "RUPSI",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_c0f3b42a-88e7-46e4-ab15-97711eb1223f-20261214143317.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupo-bold-obligasi-iii-10-des-perpanjangan-bunga-ditolak",
-  "category": "Aksi Korporasi",
-  "title": "RUPO BOLD Obligasi III 10 Des: Perpanjangan & Bunga [Ditolak]",
-  "deck": "RUPO Obligasi III BUMA Tahun 2025 menolak perpanjangan jatuh tempo pokok dan penurunan bunga, namun menyetujui pengesampingan rasio utang untuk tahun buku 2026-2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BOLD",
-   "RUPO",
-   "obligasi",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BOLD_E019_0b1a6223-e369-4dab-b962-d90a72cc83d4-20261214142700.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-nckl-rp29-35-saham-waran-dr-disesuaikan-otomatis",
-  "category": "Aksi Korporasi",
-  "title": "Dividen NCKL Rp29,35/Saham, Waran DR [Disesuaikan] Otomatis",
-  "deck": "RHB Sekuritas Indonesia (DR) menyesuaikan rasio dan harga pelaksanaan Waran Terstruktur NCKL menyusul dividen tunai NCKL Rp29,35 per saham, cum dividen 18 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DR",
-   "NCKL",
-   "waran terstruktur",
-   "dividen tunai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DR_E019_1c02f379-e359-4e8a-bd84-c298c63aecbd-20261214141236.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-epmt-penjualan-naik-10-9-jadi-rp27-1-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose EPMT 17 Des: [Free Float] Disorot, Tolak Stock Split",
-  "deck": "Hasil Public Expose EPMT 17 Desember: 66 investor hadir, manajemen tolak stock split, capex 2027 0,5-0,7% dari penjualan, dan kaji opsi penuhi aturan free float.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EPMT",
-   "Public Expose",
-   "Free Float",
-   "Capex"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_EPMT_E003_cc1f040f-a555-4e19-a34c-4497ed5967d7-20261214133337.pdf",
   "sourceLabel": "IDX"
  }
 ];

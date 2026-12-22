@@ -3,6 +3,194 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi WISL Rp55,76 Miliar: [Penawaran] Mulai 23 Desember",
+  "deck": "WISL menawarkan Obligasi Berkelanjutan II Tahap I Rp55,76 miliar bunga 8,50 persen, masa penawaran 23 Desember 2026-4 Januari 2027, dana untuk melunasi utang bank anak usaha Indotruck Utama.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T16:27:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WISL_E019_ad1b5c99-5115-4627-92c2-eaf2e353276e-20261222162718.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WISL",
+  "tags": [
+   "WISL",
+   "obligasi",
+   "Indotruck Utama",
+   "refinancing"
+  ],
+  "body": [
+   "PT Wahana Inti Selaras (WISL) menerbitkan Obligasi Berkelanjutan II Wahana Inti Selaras Tahap I Tahun 2026 senilai Rp55,76 miliar dengan bunga tetap 8,50 persen per tahun dan jangka waktu 370 hari kalender sejak tanggal emisi. Pernyataan efektif dari Otoritas Jasa Keuangan terbit 21 Desember 2026, masa penawaran umum berlangsung 23 Desember 2026 hingga 4 Januari 2027, penjatahan dijadwalkan 6 Januari 2027, dan obligasi ini akan tercatat di Bursa Efek Indonesia pada 11 Januari 2027. Bunga dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 8 April 2027 dan pelunasan pokok pada 18 Januari 2028.",
+   "Seluruh dana hasil penawaran, setelah dikurangi biaya emisi, akan disalurkan sebagai pinjaman tanpa jaminan kepada anak usaha PT Indotruck Utama (ITU), yang 60,65 persen sahamnya dimiliki WISL. ITU akan memakai dana itu untuk membayar sebagian pokok pinjaman modal kerja berskema Buyer Financing dari Bank Syariah Indonesia. Dari total pokok pinjaman BSI yang tercatat Rp289,68 miliar per 18 September 2026, sebesar Rp53,78 miliar akan dilunasi memakai dana obligasi ini, menyisakan pokok pinjaman Rp235,91 miliar. Pinjaman BSI tersebut berbunga 7,00 persen per tahun dan jatuh tempo 9 Maret 2027.",
+   "Penjaminan emisi obligasi ini dipegang penuh secara kesanggupan penuh oleh dua sekuritas: PT Indo Premier Sekuritas menjamin Rp53,11 miliar atau 95,25 persen, dan PT Mandiri Sekuritas menjamin Rp2,65 miliar atau 4,75 persen sekaligus bertindak sebagai manajer penjatahan. Dokumen juga menyebut WISL masih punya kewajiban Obligasi Berkelanjutan I WISL Tahap III Seri A senilai Rp1,56 triliun berbunga 5,75 persen yang jatuh tempo 27 Maret 2027, yang rencananya dilunasi memakai kas internal dan penerimaan piutang perusahaan."
+  ],
+  "fotoAdegan": "Heavy duty trucks and construction equipment parked in rows at an outdoor dealership yard, workers inspecting tires, midday light",
+  "takeaway": "Laporan ini netral bagi fundamental WISL, karena dana obligasi ini pada dasarnya hanya memindahkan sebagian utang anak usaha Indotruck Utama dari bank ke pasar obligasi, bukan menambah pinjaman baru secara neto. Yang tersentuh adalah beban bunga, yaitu biaya yang harus dibayar perusahaan atas utangnya, sebab bunga obligasi baru sebesar 8,50 persen per tahun lebih tinggi dari bunga pinjaman Bank Syariah Indonesia yang digantikan sebesar 7,00 persen, sehingga biaya pendanaan grup naik tipis meski nilai utangnya relatif tetap. Perlu dicatat WISL masih punya obligasi lama senilai Rp1,56 triliun yang jatuh tempo 27 Maret 2027 dan rencananya dilunasi dari kas internal serta piutang perusahaan. Yang perlu dipantau berikutnya adalah penutupan masa penawaran pada 4 Januari 2027, penjatahan pada 6 Januari 2027, dan pencatatan obligasi di Bursa Efek Indonesia pada 11 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Prospektus Ringkas Obligasi Berkelanjutan Wahana Inti Selaras II Tahap I Tahun 2026",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Pernyataan efektif OJK atas obligasi"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Mulai masa penawaran umum obligasi"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Penutupan masa penawaran umum obligasi"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Tanggal penjatahan obligasi"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Distribusi obligasi dan pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Pencatatan obligasi di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-03-09",
+    "acara": "Jatuh tempo pinjaman Bank Syariah Indonesia milik Indotruck Utama"
+   },
+   {
+    "tanggal": "2027-03-27",
+    "acara": "Jatuh tempo Obligasi Berkelanjutan I WISL Tahap III Seri A"
+   }
+  ]
+ },
+ {
+  "slug": "inkp-teken-ajb-37-bidang-tanah-karawang-afiliasi-sejak-2023",
+  "category": "Aksi Korporasi",
+  "title": "INKP Teken AJB 37 Bidang Tanah Karawang, [Afiliasi] Sejak 2023",
+  "deck": "INKP menandatangani akta jual beli 37 bidang tanah di Karawang pada 21 Desember 2026, bagian dari transaksi afiliasi yang sudah diumumkan sejak Maret 2023.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T16:18:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_INKP_E019_4809f625-59ce-4588-91d6-cbfdc9dcaf3d-20261222161817.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "INKP",
+  "tags": [
+   "INKP",
+   "transaksi afiliasi",
+   "akuisisi tanah",
+   "Karawang"
+  ],
+  "body": [
+   "Indah Kiat Pulp & Paper Tbk (INKP) menandatangani Akta Jual Beli (AJB) tanah pada 21 Desember 2026 dengan dua pihak. Dari PT Persada Kharisma Perdana (PKP), Perseroan membeli 4 bidang tanah, tertuang dalam AJB nomor 329 hingga 332 Tahun 2026. Dari PT Paramacipta Intinusa (PCI), Perseroan membeli 33 bidang tanah lewat AJB nomor 296 hingga 328 Tahun 2026. Total 37 bidang tanah itu berlokasi di Desa Kutanegara, Kecamatan Ciampel, Kabupaten Karawang, Jawa Barat, dan seluruh akta dibuat di hadapan PPAT Leodi Chanda Hidayat SH, M.Kn.",
+   "Perseroan menjelaskan bahwa penandatanganan AJB ini merupakan kelanjutan dari rencana transaksi jual beli tanah yang sudah diungkapkan sejak 31 Maret 2023 lewat surat Nomor 020/CRP/IK/III/2023 perihal Keterbukaan Informasi Transaksi Afiliasi. Rencana itu kemudian diperbarui lewat tiga surat susulan, yaitu tertanggal 12 September 2023, 22 November 2024, dan 30 Juli 2026. Dokumen ini tidak mencantumkan nilai transaksi pembelian tanah tersebut. Perseroan menyatakan penandatanganan AJB ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya. Laporan ditandatangani oleh Heri Santoso selaku Direktur sekaligus Corporate Secretary INKP."
+  ],
+  "fotoAdegan": "Flat cleared farmland plots bordered by young trees near a large pulp mill compound in rural West Java, hazy afternoon light",
+  "takeaway": "Laporan ini netral bagi INKP, karena isinya hanya finalisasi hukum berupa penandatanganan akta atas rencana pembelian tanah yang sudah diumumkan sejak tiga tahun lalu, tanpa ada nilai transaksi atau angka keuangan baru yang diungkap ke publik. Yang tersentuh di sini adalah pos aset tetap perusahaan, karena INKP menambah lahan lewat transaksi afiliasi, yakni pembelian dari pihak yang kemungkinan punya hubungan usaha dengan grup Perseroan. Pelaku pasar biasa mencermati transaksi afiliasi semacam ini karena harga dan syaratnya tidak selalu murni mengikuti harga pasar, sehingga wajar tidaknya nilai jual beli menentukan apakah transaksi ini menguntungkan atau justru merugikan pemegang saham minoritas. Karena dokumen ini sama sekali tidak mencantumkan nilai transaksi, dampaknya terhadap neraca Perseroan belum bisa dihitung oleh publik. Yang perlu dipantau berikutnya adalah apakah INKP akan merilis keterbukaan lanjutan yang akhirnya mencantumkan nilai nominal pembelian 37 bidang tanah ini, mengingat rangkaian pengungkapan serupa sejak surat 31 Maret 2023 hingga 30 Juli 2026 belum pernah menyebut angka tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatangan AJB"
+ },
+ {
+  "slug": "divestasi-sbg-bipi-rp1-79-triliun-tenggat-diperpanjang-ke-2027",
+  "category": "Aksi Korporasi",
+  "title": "Divestasi SBG BIPI Rp1,79 Triliun: Tenggat [Diperpanjang] ke 2027",
+  "deck": "BIPI amendemen perjanjian jual beli 99,90% saham SBG ke BMB: tenggat penyelesaian mundur ke 21 Juni 2027, jumlah saham disesuaikan jadi 1.781.217 lembar, nilai transaksi tetap Rp1,79 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T16:01:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BIPI_E019_0e122c65-4ce6-47ed-aef3-95daf6d4544a-20261222160109.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BIPI",
+  "tags": [
+   "BIPI",
+   "divestasi",
+   "SBG",
+   "BMB"
+  ],
+  "body": [
+   "PT Astrindo Nusantara Infrastruktur Tbk (BIPI) menandatangani amandemen perjanjian jual beli dan pengalihan saham bersyarat atas rencana penjualan 99,90% saham PT Sintesa Bara Gemilang (SBG) kepada PT Batuta Mineral Borneo (BMB) pada 21 Desember 2026. Perubahan utama dalam amandemen ini adalah mundurnya tenggat penyelesaian transaksi, dari semula 21 Desember 2026 menjadi paling lambat 21 Juni 2027, atau tanggal lain yang disepakati kedua pihak. Nilai transaksi tetap sebesar Rp1.788.210.000.000 atau sekitar Rp1,79 triliun.",
+   "Transaksi ini bermula dari perjanjian jual beli yang diteken BIPI dengan IPB pada 21 Mei 2026 dan telah disetujui pemegang saham lewat RUPS Luar Biasa pada 30 Juni 2026. Pada 23 Oktober 2026, IPB mengalihkan seluruh hak dan kewajibannya sebagai pembeli kepada BMB lewat perjanjian pengalihan, sehingga BMB kini menjadi pembeli dalam transaksi ini. BIPI menyatakan BMB, yang berdiri sejak April 2020 dan bergerak di pertambangan logam mulia serta mineral lain, tidak memiliki hubungan afiliasi dengan BIPI maupun SBG.",
+   "Amandemen ini juga menyesuaikan jumlah saham yang dijual, dari semula 4.995 lembar menjadi 1.781.217 lembar saham SBG, menyusul peningkatan modal ditempatkan dan disetor SBG dari Rp5 miliar (5.000 saham) menjadi Rp1,783 triliun (1.783.000 saham). Setelah peningkatan modal ini, komposisi pemegang saham SBG adalah BIPI dengan 1.781.217 saham atau 99,90%, dan PT Bara Ekatama Abadi dengan 1.783 saham atau 0,10%. BIPI menegaskan seluruh ketentuan lain dalam perjanjian awal, termasuk nilai transaksi, tetap berlaku."
+  ],
+  "fotoAdegan": "Excavator loading coal onto a heavy haul truck at an open-pit mine in Kalimantan, overcast sky",
+  "takeaway": "Laporan ini netral bagi BIPI: nilai transaksi dan porsi 99,90% saham SBG yang dijual tidak berubah, yang bergeser hanya jadwal penyelesaian yang mundur dari akhir Desember 2026 menjadi paling lambat Juni 2027, pertanda proses closing butuh waktu lebih panjang dari rencana awal meski bukan tanda pembatalan. Pos yang tersentuh adalah arus kas Perseroan, karena pelepasan SBG ini akan mengalirkan dana sekitar Rp1,79 triliun begitu transaksi tuntas, dana yang lazim dipakai emiten tambang untuk membayar utang atau mendanai proyek lain. Yang perlu dipantau adalah apakah transaksi benar-benar rampung sebelum tenggat baru 21 Juni 2027, serta keterbukaan informasi lanjutan yang dijanjikan BIPI jika ada perkembangan baru.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Amandemen Perjanjian Jual Beli antara Perseroan dengan PT Batuta Mineral Borneo",
+  "jadwal": [
+   {
+    "tanggal": "2027-06-21",
+    "acara": "Batas akhir penyelesaian divestasi 99,90% saham SBG ke BMB"
+   }
+  ]
+ },
+ {
+  "slug": "area-jawab-bursa-soal-volatilitas-saham-tidak-ada-aksi-korporasi",
+  "category": "Aksi Korporasi",
+  "title": "AREA Jawab Bursa soal Volatilitas Saham: [Tidak Ada] Aksi Korporasi",
+  "deck": "Menanggapi permintaan penjelasan Bursa atas volatilitas transaksi saham, AREA menyatakan tidak ada informasi material baru dan tidak ada rencana aksi korporasi dalam tiga bulan ke depan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T15:30:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_AREA_E023A_a4c7846b-edfb-483f-a462-383bf0614967-20261222153011.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AREA",
+  "tags": [
+   "AREA",
+   "UMA",
+   "volatilitas saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Dunia Virtual Online Tbk (AREA) mengirim surat penjelasan bernomor 037/DVO/ST-CORSEC/XII/2026 tertanggal 22 Desember 2026 kepada Bursa Efek Indonesia, menanggapi surat Bursa Nomor S-15965/BEI.PP1/12-2026 perihal permintaan penjelasan atas volatilitas transaksi efek perseroan. Surat ditujukan kepada Divisi Penilaian Perusahaan 1 Bursa, ditandatangani oleh Direktur Utama Michael Kurnia Wirawan Alifen. Dalam jawabannya, perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan ketentuan POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E butir III.2.1 dan IV.2.1. Perseroan juga menyatakan tidak ada informasi atau kejadian penting lain yang material dan berpengaruh terhadap harga efek atau kelangsungan usaha yang belum diungkapkan ke publik.",
+   "Terkait pergerakan kepemilikan saham, AREA menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Perseroan juga memastikan tidak memiliki rencana aksi korporasi dalam waktu dekat, termasuk yang dapat berakibat terhadap status pencatatan sahamnya di Bursa, setidaknya dalam tiga bulan ke depan. Corporate secretary perseroan mengonfirmasi secara terpisah kepada Pemegang Saham Utama dan Pemegang Saham Pengendali, dan keduanya menyatakan saat ini tidak berencana menambah maupun mengurangi kepemilikan sahamnya di AREA."
+  ],
+  "fotoAdegan": "Rows of illuminated server racks in a cooled data center aisle, a technician checking cable connections, blue ambient light",
+  "takeaway": "Laporan ini netral bagi fundamental AREA, karena isinya murni membantah adanya informasi tersembunyi di balik volatilitas harga sahamnya, bukan pengumuman aksi korporasi atau transaksi baru. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau jumlah saham beredar yang berubah dari dokumen ini, sebab intinya hanya konfirmasi bahwa pemegang saham utama dan pengendali tidak berencana menambah atau mengurangi porsi kepemilikannya, sehingga struktur pengendalian perusahaan tetap seperti semula. Yang perlu dipantau selanjutnya adalah apakah pergerakan harga atau volume transaksi AREA mereda setelah penjelasan ini, atau justru Bursa kembali mengirim permintaan serupa jika volatilitasnya berlanjut.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "ranc-jawab-permintaan-bursa-tak-ada-fakta-material-baru",
+  "category": "Aksi Korporasi",
+  "title": "RANC Jawab Permintaan Bursa: [Tak Ada] Fakta Material Baru",
+  "deck": "Supra Boga Lestari menegaskan tak ada informasi material tersembunyi di balik volatilitas sahamnya, menyusul RUPSLB 9 Desember yang menyetujui perluasan bidang usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T15:29:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_RANC_E023A_d08425c3-2170-44ae-b3d8-e410ad6ab0f5-20261222152906.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RANC",
+  "tags": [
+   "RANC",
+   "Supra Boga Lestari",
+   "Volatilitas Saham",
+   "Keterbukaan Informasi"
+  ],
+  "body": [
+   "Supra Boga Lestari Tbk (RANC) menjawab surat Bursa Efek Indonesia Nomor S-15956/BEI.PP3/12-2026 tertanggal 18 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham perseroan. Jawaban disampaikan melalui surat bernomor 263/CORSEC-SBL/XII/2026 tertanggal 22 Desember 2026 yang ditandatangani Hady Purnama. Perseroan menyatakan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan ke publik sebagaimana diatur dalam POJK Nomor 31/POJK.04/2015 maupun Peraturan I-E Bursa, yang dapat memengaruhi nilai efek atau keputusan investasi pemodal.",
+   "Sebagai informasi tambahan, perseroan menyebut telah menggelar Rapat Umum Pemegang Saham Luar Biasa pada 9 Desember 2026 yang menyetujui perubahan Pasal 3 Anggaran Dasar, yaitu penambahan kegiatan usaha dan penyesuaian dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025. Hasil RUPSLB itu sudah lebih dulu diumumkan lewat keterbukaan informasi terpisah, dan perseroan menilai tidak ada kaitan antara perubahan tersebut dengan pergerakan harga sahamnya.",
+   "Perseroan juga menyatakan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham, dan belum punya rencana aksi korporasi yang berdampak pada pencatatan saham dalam tiga bulan ke depan. Setelah dikonfirmasi oleh Corporate Secretary, pemegang saham utama RANC menyatakan belum punya rencana menjual atau menambah kepemilikan sahamnya. Perseroan berjanji akan melakukan keterbukaan informasi sesuai ketentuan jika salah satu rencana itu berubah di kemudian hari."
+  ],
+  "fotoAdegan": "Workers restocking fresh produce shelves inside a bright modern supermarket aisle, shoppers browsing nearby",
+  "takeaway": "Laporan ini netral bagi RANC karena isinya cuma bantahan rutin, bukan informasi baru yang mengubah prospek bisnis atau keuangan perseroan. Surat semacam ini wajib dikirim setiap kali Bursa mencurigai lonjakan atau penurunan harga saham yang tidak wajar, dan isinya memang dirancang untuk menenangkan pasar, bukan membuka pos kinerja seperti laba atau arus kas. Yang perlu dipantau selanjutnya adalah apakah volatilitas harga saham RANC mereda setelah penjelasan ini, atau justru berlanjut sehingga Bursa mengirim permintaan penjelasan susulan atau bahkan pertimbangan suspensi perdagangan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPSLB menyetujui perubahan Pasal 3 Anggaran Dasar soal KBLI 2025"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Surat permintaan penjelasan Bursa soal volatilitas saham RANC"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "RANC mengirim surat jawaban resmi ke Bursa"
+   }
+  ]
+ },
+ {
   "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
   "category": "Bisnis",
   "title": "Pengawasan Kemendag: Baru [47] Persen Usaha Patuh Aturan Dagang",
@@ -23092,8 +23280,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-yupi-dijadwalkan-13-januari-2027-dps-21-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB YUPI Dijadwalkan 13 Januari 2027, [DPS] 21 Desember 2026",
-  "deck": "YUPI menjadwalkan RUPSLB pada 13 Januari 2027. Pemegang saham berhak hadir adalah yang tercatat di daftar pemegang saham per 21 Desember 2026.",
+  "title": "RUPSLB YUPI 13 Januari 2027: [Agenda] Perubahan Susunan Direksi",
+  "deck": "Pemanggilan resmi RUPSLB YUPI terbit 22 Desember 2026, mengungkap agenda yang sebelumnya dirahasiakan: persetujuan perubahan susunan direksi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T16:35:47",
@@ -23103,33 +23291,41 @@ var ARTICLES = [
   "tags": [
    "YUPI",
    "RUPSLB",
-   "Yupi Indo Jelly Gum",
-   "RUPS"
+   "Direksi"
   ],
   "body": [
-   "PT Yupi Indo Jelly Gum Tbk (YUPI) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 13 Januari 2027, pukul 10.00 WIB di kantor perseroan. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat dalam daftar pemegang saham perseroan hingga pukul 16.00 WIB pada Senin, 21 Desember 2026, termasuk pemilik saham di sub rekening efek KSEI saat penutupan perdagangan pada tanggal yang sama.",
-   "Pemanggilan resmi yang memuat agenda rapat akan diumumkan melalui situs web PT Kustodian Sentral Efek Indonesia lewat aplikasi eASY.KSEI, situs Bursa Efek Indonesia, dan situs perseroan, paling lambat Selasa, 22 Desember 2026. Rapat akan digelar juga secara elektronik, dan perseroan mengimbau pemegang saham memberikan suara lewat aplikasi eASY.KSEI yang tersedia sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, pukul 12.00 WIB.",
-   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Usul itu harus diajukan tertulis oleh satu pemegang saham atau lebih yang bersama-sama mewakili sedikitnya 1/20 bagian dari seluruh saham berhak suara, diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan, serta disertai alasan dan bahan pendukung. Dokumen ini belum mengungkap agenda RUPSLB, sehingga substansi keputusan yang akan diambil baru akan terlihat saat pemanggilan resmi terbit."
+   "PT Yupi Indo Jelly Gum Tbk (YUPI) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 22 Desember 2026, sesuai jadwal yang sudah diumumkan sebelumnya. Pemanggilan ini sekaligus membuka agenda rapat yang sebelumnya belum diketahui publik, yaitu persetujuan perubahan susunan anggota direksi perseroan. RUPSLB akan digelar Rabu, 13 Januari 2027, pukul 10.00 WIB di kantor perseroan di Jalan Pancasila IV, Gunung Putri, Kabupaten Bogor, dan juga bisa diikuti lewat sarana elektronik eASY.KSEI.",
+   "Perubahan susunan direksi ini mengacu pada aturan Otoritas Jasa Keuangan Nomor 33/POJK.04/2014 yang mewajibkan setiap pergantian anggota direksi atau komisaris emiten mendapat persetujuan pemegang saham lebih dulu. Dokumen pemanggilan belum menyebut nama direksi yang akan diganti atau diangkat, sehingga rinciannya kemungkinan baru terungkap dalam bahan rapat atau saat RUPSLB berlangsung.",
+   "Pemegang saham yang berhak hadir dan memberi suara tetap sama seperti yang sudah diumumkan sebelumnya, yaitu yang tercatat dalam daftar pemegang saham perseroan pada Senin, 21 Desember 2026 pukul 16.00 WIB, termasuk pemegang saham di sub rekening efek KSEI saat penutupan perdagangan pada tanggal yang sama. Karena kapasitas ruang rapat terbatas, kehadiran fisik dibatasi maksimal 10 pemegang saham atau kuasanya berdasarkan siapa yang lebih dulu mendaftar. Perseroan mendorong pemegang saham memberi suara secara elektronik lewat aplikasi eASY.KSEI, yang bisa diakses sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat pukul 12.00 WIB."
   ],
   "fotoAdegan": "Workers in a candy factory inspecting trays of colorful gummy candies on a production line, bright indoor lighting",
-  "takeaway": "Laporan ini netral bagi YUPI karena isinya murni jadwal dan prosedur rapat, belum memuat agenda atau keputusan apa pun yang mengubah kondisi keuangan perusahaan. Yang tersentuh bukan pos kinerja seperti laba atau arus kas, melainkan hak suara pemegang saham: siapa yang tercatat dalam daftar pemegang saham pada 21 Desember 2026 itulah yang berhak hadir dan ikut memutuskan di RUPSLB, sehingga tanggal itu penting bagi investor yang ingin terlibat dalam keputusan perusahaan. Yang perlu dipantau berikutnya adalah pemanggilan resmi paling lambat 22 Desember 2026 yang akan mengungkap agenda sesungguhnya, serta jalannya RUPSLB pada 13 Januari 2027.",
+  "takeaway": "Laporan ini netral bagi YUPI karena agenda RUPSLB yang baru terungkap, persetujuan perubahan susunan direksi, bersifat prosedural dan belum menyebut nama atau arah perubahannya, sehingga belum bisa dibaca sebagai sinyal positif atau negatif. Yang tersentuh bukan pos keuangan seperti laba atau arus kas, melainkan tata kelola perusahaan, karena siapa yang duduk di kursi direksi ikut menentukan arah strategi operasional YUPI ke depan, sehingga pasar biasanya menunggu nama dan latar belakang calon sebelum menilai dampaknya. Yang perlu dipantau berikutnya adalah jalannya RUPSLB pada 13 Januari 2027 serta risalah rapat yang akan mengungkap nama direksi yang diangkat atau diganti dan alasannya.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
     "tanggal": "2026-12-21",
-    "acara": "Batas daftar pemegang saham yang berhak hadir RUPSLB"
+    "acara": "Batas daftar pemegang saham berhak hadir RUPSLB"
    },
    {
     "tanggal": "2026-12-22",
-    "acara": "Batas akhir pemanggilan resmi RUPSLB"
+    "acara": "Pemanggilan resmi RUPSLB terbit, agenda diumumkan"
    },
    {
     "tanggal": "2027-01-13",
-    "acara": "RUPSLB YUPI digelar"
+    "acara": "RUPSLB YUPI digelar, agenda perubahan susunan direksi"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T16:49:24",
+    "ringkas": "Pemanggilan resmi RUPSLB YUPI terbit, mengungkap agenda persetujuan perubahan susunan direksi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_YUPI_E002_1dd09ae9-dc35-4132-b748-975dbc54bafe-20261222164925.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-22T16:49:24"
  },
  {
   "slug": "buyback-nobu-rp50-miliar-pembelian-mulai-7-desember",
@@ -54094,8 +54290,8 @@ var ARTICLES = [
  {
   "slug": "rupst-arti-9-desember-perubahan-pengurus-masuk-agenda",
   "category": "Aksi Korporasi",
-  "title": "RUPST Kedua ARTI 21 Desember: [Panggilan] Empat Agenda Lama Diulang",
-  "deck": "ARTI menjadwalkan RUPST Tahunan Kedua pada 21 Desember 2026, setelah rapat pertama 9 Desember gagal kuorum. Empat agenda lama, termasuk laporan keuangan 2025 dan perubahan pengurus, dibahas ulang dengan syarat kuorum yang lebih longgar.",
+  "title": "RUPST Kedua ARTI: [Direksi Baru] Agus Cahyo Baskoro Jadi Dirut",
+  "deck": "Ringkasan risalah RUPST Kedua ARTI 21 Desember merinci susunan direksi-komisaris baru dan opini wajar dengan pengecualian auditor atas laporan keuangan 2025 yang baru disahkan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T10:26:38",
@@ -54105,17 +54301,17 @@ var ARTICLES = [
   "tags": [
    "ARTI",
    "RUPST",
-   "RUPST Kedua",
+   "Pergantian Direksi",
    "Ratu Prabu Energi"
   ],
   "body": [
-   "PT Ratu Prabu Energi Tbk (ARTI) menjadwalkan Rapat Umum Pemegang Saham Tahunan (RUPST) Kedua pada Senin, 21 Desember 2026, pukul 09.30 WIB, setelah RUPST pertama pada 9 Desember 2026 gagal memenuhi syarat kuorum kehadiran. Pemanggilan rapat kedua ini diterbitkan Perseroan pada 14 Desember 2026, dengan pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham pada 11 Desember 2026 pukul 16.00 WIB sebagai pihak yang berhak hadir atau memberi suara.",
-   "Rapat kedua akan membahas empat agenda yang sama dengan RUPST pertama: persetujuan laporan tahunan dan laporan keuangan 2025, pemberian wewenang kepada Dewan Komisaris untuk menunjuk akuntan publik yang akan mengaudit laporan keuangan tahun buku 2026, persetujuan perubahan susunan pengurus Perseroan, serta penentuan honorarium, gaji, dan tunjangan bagi anggota Direksi dan Dewan Komisaris.",
-   "Syarat kuorum untuk RUPST Kedua ini lebih ringan dibanding rapat pertama. Berdasarkan Peraturan OJK Nomor 15/POJK.04/2020, rapat kedua sah dan bisa mengambil keputusan mengikat jika dihadiri pemegang saham yang mewakili lebih dari sepertiga seluruh saham dengan hak suara, dan keputusan sah jika disetujui lebih dari separuh saham yang hadir dalam rapat. Pada RUPST pertama 9 Desember 2026, hanya 34,8 persen saham yang hadir dari syarat sebelumnya yang mengharuskan kehadiran lebih dari separuh total saham, sehingga keempat agenda itu tertunda.",
-   "Rapat akan digelar di Kantor Perseroan, Gedung Ratu Prabu 1, Jl. TB Simatupang Kav. 20, Jakarta, dengan opsi hadir secara fisik maupun elektronik melalui aplikasi eASY.KSEI yang disediakan KSEI. Perseroan tidak mengirim undangan terpisah kepada pemegang saham, sehingga panggilan ini berlaku sebagai undangan resmi satu-satunya."
+   "Ringkasan risalah resmi Rapat Umum Pemegang Saham Tahunan (RUPST) Kedua Ratu Prabu Energi Tbk (ARTI) yang terbit 22 Desember 2026 akhirnya merinci susunan pengurus baru Perseroan hasil persetujuan rapat 21 Desember. Agus Cahyo Baskoro menjabat Direktur Utama, didampingi Gregory Q Maras dan Thomas Say sebagai Direktur. Dewan Komisaris diisi Pradnando A. Ronoamiseno sebagai Komisaris Utama dan Aidi Kusumo sebagai Komisaris Independen. Masa jabatan keduanya berlaku efektif sejak rapat ditutup hingga 19 Desember 2031.",
+   "Dokumen yang sama juga menuntaskan rincian yang sebelumnya belum lengkap, yaitu hasil pemungutan suara agenda pertama RUPST soal persetujuan Laporan Tahunan dan Laporan Keuangan 2025. Laporan keuangan itu diaudit oleh Kantor Akuntan Publik Independen Irfan Waluyo dan Rekan, dengan opini 'wajar dengan pengecualian' dalam laporan bertanggal 8 Juni 2026. Sama seperti tiga agenda lain, agenda ini tetap disetujui bulat karena suara abstain sebesar 0,17 persen diperlakukan sama dengan suara mayoritas yang memberikan suara, sehingga hasil akhir tercatat 100 persen setuju dari 2,72 miliar saham yang hadir, atau 34,7 persen dari total 7,84 miliar saham berhak suara Perseroan.",
+   "RUPST Kedua ini digelar Senin, 21 Desember 2026 pukul 09.55 hingga 10.43 WIB di Gedung Ratu Prabu 1, Jakarta Selatan, setelah rapat pertama pada 9 Desember 2026 gagal memenuhi kuorum karena kehadiran hanya 34,8 persen dari syarat sebelumnya yang mengharuskan lebih dari separuh saham. Dengan syarat kuorum yang lebih longgar sesuai Peraturan OJK Nomor 15/POJK.04/2020, yakni cukup lebih dari sepertiga saham berhak suara, rapat kedua akhirnya sah digelar dan empat agenda yang tertunda disahkan sekaligus.",
+   "Dalam rapat, pemegang saham mayoritas PT Ratu Prabu yang menguasai 2,59 miliar saham diwakili kuasanya, Szasza Selvyana, sementara pemegang saham publik menyumbang 129,2 juta saham dari total kehadiran. Perubahan susunan direksi dan komisaris ini berlaku efektif sejak rapat ditutup, menggantikan susunan pengurus lama Perseroan."
   ],
   "fotoAdegan": "Empty corporate boardroom with rows of chairs arranged for a shareholders meeting, morning light through tall windows",
-  "takeaway": "Laporan ini netral bagi ARTI: pemanggilan RUPST Kedua pada 21 Desember 2026 hanyalah langkah administratif wajib setelah rapat pertama gagal kuorum, belum ada keputusan baru soal laporan keuangan maupun susunan pengurus. Agenda yang masih menunggu tetap menyentuh pos-pos penting, pengesahan laporan keuangan 2025 menentukan kapan laporan auditan itu sah secara korporasi, sementara agenda honorarium direksi dan komisaris memengaruhi beban gaji yang ikut mengurangi laba bersih, dan perubahan susunan pengurus menentukan arah kepemimpinan Perseroan ke depan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPST Kedua pada 21 Desember 2026, apakah kali ini kuorum terpenuhi sesuai syarat yang lebih longgar, yakni kehadiran lebih dari sepertiga saham, sehingga keempat agenda yang tertunda sejak 9 Desember akhirnya bisa disahkan.",
+  "takeaway": "Laporan ini netral bagi ARTI: inti risalah ini hanya menuntaskan administrasi RUPST Kedua yang sempat tertunda, bukan keputusan bisnis baru, meski ada satu detail yang pantas dicermati, yaitu opini 'wajar dengan pengecualian' dari auditor atas laporan keuangan 2025 yang kini resmi disahkan pemegang saham. Pos yang tersentuh adalah susunan direksi dan komisaris, yang menentukan siapa mengambil keputusan strategis Perseroan lima tahun ke depan, serta keabsahan laporan keuangan 2025 yang kini resmi berkekuatan hukum korporasi setelah disahkan RUPS. Nama-nama pengurus baru yang sebelumnya belum diketahui publik kini lengkap: Agus Cahyo Baskoro menjadi Direktur Utama bersama dua direktur lain, didampingi dua komisaris termasuk satu komisaris independen, dengan masa jabatan hingga 19 Desember 2031. Yang perlu dipantau berikutnya adalah isi lengkap opini 'wajar dengan pengecualian' tersebut dalam laporan audit Irfan Waluyo dan Rekan tertanggal 8 Juni 2026, karena dokumen keterbukaan ini sendiri tidak merinci apa pengecualian yang dimaksud.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Tahunan",
@@ -54126,7 +54322,11 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-21",
-    "acara": "RUPST Tahunan Kedua ARTI digelar"
+    "acara": "RUPST Tahunan Kedua ARTI digelar dan seluruh agenda disahkan"
+   },
+   {
+    "tanggal": "2031-12-19",
+    "acara": "Akhir masa jabatan direksi dan komisaris baru ARTI"
    }
   ],
   "pembaruan": [
@@ -54141,9 +54341,21 @@ var ARTICLES = [
     "ringkas": "ARTI memanggil RUPST Kedua pada 21 Desember 2026 dengan empat agenda lama, setelah rapat pertama gagal kuorum.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ARTI_E002_8ac22355-751d-43ba-b0a7-847e58c8de26-20261214140652.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan"
+   },
+   {
+    "tanggal": "2026-12-22T16:32:22",
+    "ringkas": "RUPST Kedua ARTI resmi tuntas 21 Desember, tiga agenda tertunda disetujui bulat 100 persen suara setuju.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ARTI_E019_8fd6fec6-5ebc-456e-85ef-712b2d9e40ec-20261222163224.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Iklan Ringkasan Risalah RUPS Tahunan Kedua"
+   },
+   {
+    "tanggal": "2026-12-22T15:59:19",
+    "ringkas": "Ringkasan risalah RUPST Kedua ARTI merinci nama direksi-komisaris baru dan opini wajar dengan pengecualian atas laporan keuangan 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ARTI_E013_dda7a75b-a3dc-4509-b8cf-1410568d1813-20261222155921.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-14T14:06:50"
+  "diperbarui": "2026-12-22T15:59:19"
  },
  {
   "slug": "asri-manunggal-prime-jual-356-2-juta-saham-suara-jadi-21",
@@ -57643,8 +57855,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tama-7-desember-divestasi-aset-rp84-2-miliar-diajukan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB Kedua TAMA 18 Desember: [Tanpa Divestasi], ISP & Direksi",
-  "deck": "TAMA memanggil RUPSLB Kedua pada 18 Desember 2026 setelah rapat pertama gagal kuorum. Agendanya kini dua: direksi-komisaris dan ekspansi ISP; agenda divestasi aset Rp84,2 miliar tak lagi tercantum.",
+  "title": "RUPSLB Kedua TAMA 18 Desember: [Direksi Baru] & ISP Disahkan",
+  "deck": "RUPSLB Kedua TAMA, 18 Desember 2026, mengesahkan direksi-komisaris baru dan penambahan usaha ISP serta holding, disetujui bulat dengan kuorum 63,69 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T17:11:21",
@@ -57654,17 +57866,17 @@ var ARTICLES = [
   "tags": [
    "TAMA",
    "RUPSLB",
-   "ISP",
-   "Lancartama Sejati"
+   "pergantian direksi",
+   "ISP"
   ],
   "body": [
-   "PT Lancartama Sejati Tbk (TAMA) mengeluarkan pemanggilan kedua Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Jumat, 18 Desember 2026, pukul 10.00 WIB, di Graha Pakubuwono, Jakarta Selatan, baik secara fisik maupun elektronik lewat eASY.KSEI. Pemegang saham yang berhak hadir adalah yang tercatat dalam Daftar Pemegang Saham per Kamis, 10 Desember 2026 pukul 16.00 WIB.",
-   "Dalam pemanggilan ini, agenda rapat berkurang menjadi dua dari tiga agenda yang diajukan pada RUPSLB pertama: persetujuan perubahan susunan Direksi dan Dewan Komisaris Perseroan, serta persetujuan penambahan kegiatan usaha di bidang perusahaan induk (holding) dan penyedia jasa akses internet (ISP) beserta perubahan Pasal 3 Anggaran Dasar. Agenda ISP ini diarahkan melayani segmen rumah tangga, bisnis, dan korporasi lewat FTTH, Wi-Fi terkelola, dan koneksi internet khusus, yang menurut Perseroan diharapkan menghasilkan pendapatan berulang dan bersinergi dengan bisnis properti Perseroan.",
-   "Agenda persetujuan rencana divestasi aset Perseroan senilai Rp84.216.982.000, yang menjadi salah satu dari tiga agenda RUPSLB pertama pada 7 Desember 2026, tidak tercantum dalam pemanggilan kedua ini. RUPSLB pertama itu gagal membahas ketiga agendanya karena kuorum kehadiran hanya 0,39% dari total saham berhak suara, jauh di bawah syarat Anggaran Dasar Perseroan, sehingga Perseroan menyatakan akan menggelar RUPSLB Kedua untuk kembali mengambil keputusan.",
-   "Pemegang saham yang ingin memberi atau mencabut kuasa secara elektronik lewat e-Proxy KSEI, maupun yang menyerahkan surat kuasa fisik ke Biro Administrasi Efek PT Adimitra Jasa Korpora, diberi waktu paling lambat Kamis, 17 Desember 2026 pukul 16.00 WIB. Susunan Direksi dan Dewan Komisaris Perseroan saat ini belum berubah: Alex Widjaja sebagai Direktur Utama dan Kathrin Widjaja sebagai Direktur, dengan Djaja Julia Supena sebagai Komisaris Utama dan Amir Tohar sebagai Komisaris, seluruhnya menjabat hingga 14 Juni 2029."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Kedua PT Lancartama Sejati Tbk (TAMA) yang digelar Jumat, 18 Desember 2026, di Graha Pakubuwono, Jakarta Selatan, mengesahkan dua keputusan sekaligus: pergantian seluruh anggota Direksi dan Dewan Komisaris, serta persetujuan penambahan kegiatan usaha di bidang penyedia jasa akses internet (ISP) dan perusahaan induk (holding). Rapat yang berlangsung singkat, hanya 15 menit dari pukul 10.16 hingga 10.31 WIB, dihadiri pemegang saham yang mewakili 764.261.035 saham atau 63,69 persen dari total saham berhak suara, dan kedua agenda disetujui bulat tanpa ada suara menolak atau abstain.",
+   "Dengan hasil ini, Direktur Utama Alex Widjaja dan Direktur Kathrin Widjaja, serta Komisaris Utama Djaja Julia Supena dan Komisaris Amir Tohar, resmi diberhentikan dengan hormat disertai pelunasan dan pembebasan tanggung jawab (acquit et decharge) atas masa kerja mereka. Susunan baru yang menjabat sejak penutupan rapat hingga RUPS Tahunan 2031 adalah Kong Wentao sebagai Direktur Utama, Ibnu Ramadhan sebagai Direktur, Ade Tjandra sebagai Komisaris Utama, dan Frezi Majesty sebagai Komisaris Independen.",
+   "Pada agenda kedua, pemegang saham menyetujui perubahan Pasal 3 Anggaran Dasar Perseroan sehingga bidang usaha TAMA kini resmi mencakup aktivitas jasa akses internet dan perusahaan induk, selain bidang konstruksi, penyediaan akomodasi, real estat, serta keuangan dan asuransi yang sudah ada sebelumnya. Perluasan ke bisnis ISP ini sebelumnya diarahkan Perseroan untuk melayani segmen rumah tangga, bisnis, dan korporasi lewat FTTH, Wi-Fi terkelola, dan koneksi internet khusus, yang diharapkan menghasilkan pendapatan berulang dan bersinergi dengan bisnis properti Perseroan.",
+   "RUPSLB Kedua ini digelar setelah RUPSLB pertama pada 7 Desember 2026 gagal memenuhi kuorum karena kehadiran hanya 0,39 persen dari total saham berhak suara. Agenda rencana divestasi aset Perseroan senilai Rp84.216.982.000 yang sempat diajukan pada RUPSLB pertama kembali tidak muncul dalam RUPSLB Kedua maupun hasil keputusannya, sehingga nasib rencana tersebut belum jelas. Notaris Recky Francky Limpele mencatat tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat pada kedua mata acara rapat."
   ],
   "fotoAdegan": "A technician installing fiber-optic cable lines on a utility pole in a quiet suburban housing complex, midday light.",
-  "takeaway": "Laporan ini netral bagi TAMA: pemanggilan kedua ini sekadar menjadwalkan ulang pemungutan suara yang gagal kuorum pada 7 Desember, bukan keputusan baru, tapi patut dicermati karena agenda divestasi aset Rp84,2 miliar yang sempat diajukan pada RUPSLB pertama tidak lagi tercantum dalam pemanggilan ini. Pos kinerja yang akan tersentuh baru muncul kalau agenda ini disahkan nanti, yaitu susunan Direksi dan Dewan Komisaris jika agenda pertama disetujui, serta potensi pendapatan berulang dari bisnis ISP jika agenda kedua disetujui; sampai hari ini ekuitas, arus kas, dan jumlah saham beredar Perseroan belum berubah karena belum ada pemungutan suara yang sah. Yang perlu dipantau adalah pelaksanaan RUPSLB Kedua pada Jumat, 18 Desember 2026, batas akhir pemberian atau pencabutan kuasa pada Kamis, 17 Desember 2026 pukul 16.00 WIB, dan apakah agenda divestasi aset Rp84,2 miliar yang hilang dari pemanggilan ini akan diajukan kembali di kemudian hari.",
+  "takeaway": "Laporan ini netral bagi TAMA: pergantian total direksi dan komisaris serta restu perluasan usaha ke ISP dan holding disetujui bulat oleh pemegang saham yang hadir, 63,69 persen suara setuju tanpa penolakan atau abstain, sehingga ini bukan sinyal konflik internal, tapi sejauh ini baru persetujuan di atas kertas dan belum ada transaksi yang mengubah kas atau laba Perseroan. Pos yang tersentuh adalah susunan pengurus, karena direksi dan komisaris lama, termasuk Alex Widjaja dan Djaja Julia Supena, resmi diganti oleh Kong Wentao, Ibnu Ramadhan, Ade Tjandra, dan Frezi Majesty hingga 2031, sementara ekuitas, arus kas, dan laba per saham Perseroan belum bergerak karena izin usaha ISP dan holding ini baru sebatas perubahan anggaran dasar, belum disertai rencana investasi atau target pendapatan yang diumumkan. Yang perlu dipantau berikutnya adalah apakah Perseroan segera mengumumkan rencana konkret bisnis ISP dan holding ini, misalnya nilai investasi atau target pelanggan, serta apakah agenda divestasi aset Rp84,2 miliar yang hilang sejak RUPSLB pertama akan pernah diajukan kembali ke pemegang saham.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
@@ -57694,9 +57906,15 @@ var ARTICLES = [
     "ringkas": "TAMA menjadwalkan RUPSLB Kedua 18 Desember 2026, agenda direksi-komisaris dan ISP; agenda divestasi aset Rp84,2 miliar tak lagi tercantum.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_TAMA_E002_df786aab-f7e6-4e68-be35-a21604997410-20261211154947.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-22T16:01:34",
+    "ringkas": "RUPSLB Kedua TAMA 18 Desember mengesahkan direksi baru dipimpin Kong Wentao dan menyetujui penambahan usaha ISP-holding dengan suara bulat.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_TAMA_E013_e57e976c-c98f-413c-80c9-6113d09d6872-20261222160136.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-12-11T15:49:46"
+  "diperbarui": "2026-12-22T16:01:34"
  },
  {
   "slug": "telkom-raih-gold-winner-asia-esg-positive-impact-award-2026",
@@ -61455,8 +61673,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-tamu-18-desember-2026-jadwal-dps-per-25-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB TAMU 18 Desember: [Agenda] Ubah KBLI dan Anggaran Dasar",
-  "deck": "Pemanggilan resmi RUPST dan RUPSLB TAMU terbit 26 November 2026, memuat satu agenda: penyesuaian KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar. Rapat tetap digelar 18 Desember 2026.",
+  "title": "RUPSLB TAMU 18 Desember: Perubahan KBLI 2025 [Disetujui]",
+  "deck": "RUPSLB TAMU pada 18 Desember 2026 menyetujui penyesuaian KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar, dengan 99,99 persen suara setuju dari pemegang saham yang hadir mewakili 80 persen saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "11 November 2026",
   "isoDate": "2026-11-11T16:51:18",
@@ -61466,16 +61684,17 @@ var ARTICLES = [
   "tags": [
    "TAMU",
    "RUPSLB",
-   "RUPST",
-   "KBLI"
+   "KBLI 2025",
+   "Anggaran Dasar"
   ],
   "body": [
-   "PT Pelayaran Tamarin Samudra Tbk (TAMU) menerbitkan pemanggilan resmi untuk Rapat Umum Pemegang Saham Tahunan (RUPST) sekaligus Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 26 November 2026. Pemanggilan ini memuat satu agenda resmi untuk RUPSLB, yaitu persetujuan penyesuaian dan pembaruan maksud, tujuan, serta kegiatan usaha perusahaan agar sesuai dengan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, yang akan diikuti dengan perubahan Pasal 3 Anggaran Dasar Perseroan.",
-   "Rapat tetap digelar pada Jumat, 18 Desember 2026 pukul 10.00 WIB, di Jalan Balikpapan I Nomor 5D, Petojo Utara, Gambir, Jakarta Pusat, sesuai jadwal yang sudah diumumkan sejak 11 November 2026. Pemegang saham yang berhak hadir dan memberikan suara adalah yang namanya tercatat di Daftar Pemegang Saham (DPS) per Rabu, 25 November 2026 pukul 16.00 WIB, baik secara langsung maupun melalui sub rekening efek di PT Kustodian Sentral Efek Indonesia (KSEI).",
-   "Perseroan menyediakan dua jalur kehadiran, yaitu hadir langsung di lokasi rapat atau melalui aplikasi eASY.KSEI di tautan akses.ksei.co.id, yang juga bisa dipakai untuk menunjuk kuasa dan memberikan suara secara elektronik. Bahan mata acara rapat sudah tersedia di situs web perusahaan sejak tanggal pemanggilan, 26 November 2026. Pemanggilan ditandatangani oleh Direksi Perseroan, menyusul pemberitahuan sebelumnya yang ditandatangani Corporate Secretary Edi Purwanto."
+   "PT Pelayaran Tamarin Samudra Tbk (TAMU) resmi menyetujui penyesuaian maksud, tujuan, dan kegiatan usaha perusahaan sesuai Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, sekaligus perubahan Pasal 3 Anggaran Dasar, dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Jumat, 18 Desember 2026. Rapat yang berlangsung singkat, dari pukul 10.16 hingga 10.24 WIB di kantor perusahaan di Jalan Balikpapan I Nomor 5D, Petojo Utara, Gambir, Jakarta Pusat, dihadiri pemegang saham yang mewakili 30.000.851.900 saham atau 80 persen dari seluruh saham berhak suara.",
+   "Keputusan ini disetujui dengan 30.000.751.700 suara setuju atau 99,99 persen, berbanding 100.200 suara tidak setuju atau 0,01 persen, tanpa ada suara abstain. Tidak ada pemegang saham atau kuasanya yang mengajukan pertanyaan maupun pendapat selama rapat berlangsung. Direksi juga diberi kuasa untuk menuangkan keputusan ini ke dalam akta notaris dan selanjutnya mengajukan persetujuan perubahan Anggaran Dasar kepada Menteri Hukum.",
+   "Keputusan ini merupakan kelanjutan dari pemanggilan resmi RUPST sekaligus RUPSLB yang diterbitkan TAMU pada 26 November 2026, dengan satu agenda resmi yaitu penyesuaian KBLI 2025 tersebut. Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam Daftar Pemegang Saham per 25 November 2026 pukul 16.00 WIB.",
+   "Susunan pengurus Perseroan tidak berubah usai rapat ini. Direktur Utama dijabat Kardja Rahardjo dengan Edi Purwanto sebagai Direktur, sementara Dewan Komisaris diisi oleh Samuel Marpaung sebagai Komisaris Utama dan Maruli Tua Butar Butar sebagai Komisaris."
   ],
   "fotoAdegan": "Cargo ship docked at a busy Indonesian port, workers checking mooring lines under overcast morning light.",
-  "takeaway": "Pemanggilan ini bersifat netral bagi TAMU karena agenda yang diumumkan hanya satu, yaitu penyesuaian klasifikasi kegiatan usaha ke KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar yang memuat maksud dan tujuan perusahaan, bukan agenda yang langsung menggerakkan uang seperti dividen atau right issue. Perubahan semacam ini tidak menyentuh ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham perusahaan, karena sifatnya administratif menyesuaikan daftar kode usaha resmi dengan standar baru dari pemerintah, bukan transaksi keuangan. Pemanggilan juga belum menyingkap agenda RUPST tahunan seperti laporan keuangan atau usulan dividen yang biasanya turut dibahas dalam rapat gabungan seperti ini. Yang perlu dipantau pemegang saham adalah hasil pemungutan suara pada RUPST dan RUPSLB tanggal 18 Desember 2026, termasuk apakah ada penjelasan tambahan soal lini usaha baru yang tercakup dalam kode KBLI 2025 yang diajukan.",
+  "takeaway": "Hasil RUPSLB ini netral bagi TAMU karena yang disetujui adalah agenda administratif, penyesuaian klasifikasi kegiatan usaha ke KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar soal maksud dan tujuan perusahaan, bukan keputusan yang menggerakkan uang. Dukungan di rapat memang kuat, 99,99 persen suara setuju dari pemegang saham yang hadir mewakili 80 persen total saham berhak suara, tetapi keputusan ini tidak mengubah ekuitas, arus kas, beban bunga, jumlah saham beredar, maupun laba per saham perusahaan karena sifatnya bukan transaksi keuangan. Yang perlu dipantau pemegang saham selanjutnya adalah proses notaris menuangkan keputusan ini ke akta resmi dan pengajuan persetujuan perubahan Anggaran Dasar ke Menteri Hukum, sebab perubahan baru berlaku penuh setelah disahkan instansi tersebut, dan dokumen ini belum menyebutkan tenggat waktu pengesahannya.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
@@ -61490,7 +61709,7 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-18",
-    "acara": "Pelaksanaan RUPST dan RUPSLB TAMU"
+    "acara": "RUPSLB TAMU digelar, penyesuaian KBLI 2025 disetujui 99,99 persen suara"
    }
   ],
   "pembaruan": [
@@ -61499,9 +61718,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB TAMU terbit dengan satu agenda: penyesuaian KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar soal kegiatan usaha.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_TAMU_E002_f5932192-a8a6-4181-8dee-e18c7628ad1c-20261126165900.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-22T16:06:30",
+    "ringkas": "RUPSLB TAMU 18 Desember menyetujui penyesuaian KBLI 2025 dan perubahan Pasal 3 Anggaran Dasar dengan 99,99% suara setuju.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_TAMU_E013_40518795-98e0-4898-a8d6-612e02849fd6-20261222160632.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-26T16:58:58"
+  "diperbarui": "2026-12-22T16:06:30"
  },
  {
   "slug": "pemerintah-perluas-insentif-pajak-karyawan-ke-semua-sektor-2027",
@@ -64329,8 +64554,8 @@ var ARTICLES = [
  {
   "slug": "koka-jadwalkan-rupslb-18-desember-dps-tutup-25-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB KOKA 18 Desember: [Direksi] Pei Yaxing Diganti Chen Qin",
-  "deck": "Pemanggilan resmi RUPSLB KOKA mengungkap agendanya: pergantian Direktur dari Pei Yaxing ke Chen Qin, penyesuaian Anggaran Dasar ke KBLI 2025, serta penyesuaian struktur pemegang saham.",
+  "title": "RUPSLB KOKA 18 Desember: [Disetujui] Chen Qin Gantikan Pei Yaxing",
+  "deck": "RUPSLB KOKA resmi menyetujui pergantian Direktur Pei Yaxing ke Chen Qin dan mencatat peralihan 24,25% saham ke PT Liqun Investments Indonesia; penyesuaian KBLI 2025 ditunda.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "10 November 2026",
   "isoDate": "2026-11-10T11:26:21",
@@ -64341,16 +64566,16 @@ var ARTICLES = [
    "KOKA",
    "RUPSLB",
    "Pergantian Direksi",
-   "Pemanggilan RUPS"
+   "Struktur Pemegang Saham"
   ],
   "body": [
-   "PT Koka Indonesia Tbk (KOKA) menerbitkan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) secara resmi pada 26 November 2026, memuat agenda yang sebelumnya belum diumumkan. Ada tiga mata acara: pertama, pergantian direksi di mana jabatan Direktur yang sebelumnya dipegang Pei Yaxing akan diajukan penggantinya, Chen Qin. Kedua, penyesuaian Anggaran Dasar Perseroan mengacu ke Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025. Ketiga, penyesuaian struktur pemegang saham berdasarkan data dari Biro Administrasi Efek (BAE), yaitu lembaga yang mengelola catatan kepemilikan saham perseroan.",
-   "RUPSLB tetap digelar sesuai jadwal semula, yakni Jumat, 18 Desember 2026 pukul 14.00 WIB. Lokasinya di Jl. Sultan Iskandar Muda No. 7C, Kebayoran Lama Utara, Jakarta Selatan, sedikit berbeda penulisan dari pengumuman awal yang menyebut No. 7. Yang berhak hadir dan memberi suara adalah pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan per 25 November 2026 pukul 16.00 WIB, sesuai dengan batas yang sudah diumumkan sebelumnya.",
-   "Perseroan tidak mengirimkan undangan terpisah kepada pemegang saham karena iklan pemanggilan ini sudah dianggap sebagai undangan resmi. Pemberian kuasa dilakukan lewat sistem elektronik Easy KSEI milik PT Kustodian Sentral Efek Indonesia, dengan opsi e-proxy dan e-voting. Bahan mata acara rapat tersedia sejak tanggal pemanggilan ini hingga RUPSLB digelar, dan pemegang saham bisa memintanya secara tertulis ke kantor pusat Perseroan dengan melampirkan bukti identitas dan kepemilikan saham.",
-   "Sebelumnya, pada 10 November 2026 KOKA baru mengumumkan rencana dan jadwal RUPSLB tanpa menyebutkan agenda apa pun, sehingga pemegang saham belum tahu apa yang akan diputuskan. Pemanggilan resmi ini melengkapi informasi tersebut dengan agenda konkret yang kini bisa dinilai dampaknya bagi perseroan."
+   "PT Koka Indonesia Tbk (KOKA) merampungkan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 18 Desember 2026, dan hasilnya resmi diumumkan lewat ringkasan risalah rapat pada 22 Desember 2026. Dari tiga agenda yang diajukan, dua disetujui dan satu ditunda. Pemegang saham menyetujui pengunduran diri Pei Yaxing dari jabatan Direktur efektif sejak 2 November 2026, sekaligus mengangkat Chen Qin sebagai Direktur baru yang berlaku efektif sejak penutupan RUPSLB tersebut. Agenda kedua, penyesuaian Anggaran Dasar ke Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025, ditunda karena kuorum kehadiran untuk mata acara ini belum terpenuhi. Agenda ketiga, penyesuaian struktur pemegang saham berdasarkan data Biro Administrasi Efek (BAE), disetujui, termasuk pencatatan resmi atas peralihan 24,25 persen saham Perseroan kepada PT Liqun Investments Indonesia.",
+   "Rapat dihadiri pemegang saham yang mewakili 2.249.115.340 saham, atau 68,63 persen dari seluruh saham dengan hak suara sah Perseroan. Untuk agenda pertama dan ketiga, keputusan disetujui oleh 2.249.110.340 suara atau 99,9998 persen dari suara yang hadir, dengan 5.000 suara menolak dan 100 suara abstain.",
+   "RUPSLB ini sebelumnya hanya diumumkan rencananya pada 10 November 2026 tanpa agenda apa pun, lalu pemanggilan resmi pada 26 November 2026 mengungkap tiga mata acara di atas. Pemegang saham yang berhak hadir dan memberi suara ditentukan berdasarkan Daftar Pemegang Saham (DPS) Perseroan per 25 November 2026 pukul 16.00 WIB.",
+   "Dengan hasil ini, susunan Direksi Perseroan kini terdiri dari Gao Jing sebagai Direktur Utama dan Chen Qin sebagai Direktur dengan masa jabatan hingga 18 Desember 2031. Dewan Komisaris tetap diisi Adithya Lesmana Yudhistira sebagai Komisaris Utama dan Tjandra Tjuatja sebagai Komisaris Independen."
   ],
   "fotoAdegan": "Rows of empty chairs arranged in a corporate meeting hall in Jakarta, morning light through tall windows, no people yet.",
-  "takeaway": "Pemanggilan ini tetap netral bagi KOKA, karena agenda yang akhirnya terungkap bersifat administratif, yaitu pergantian satu kursi direksi, penyesuaian anggaran dasar ke klasifikasi usaha baru, dan pembaruan data pemegang saham, tanpa ada aksi yang mengubah modal, utang, atau laba perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, jumlah saham beredar, atau laba per saham yang tersentuh langsung oleh agenda ini, sebab pergantian direksi dan penyesuaian anggaran dasar umumnya berdampak pada arah kebijakan dan kepatuhan administratif, bukan pada angka keuangan. Pemegang saham tetap perlu mencatat bahwa hak suara ditentukan oleh kepemilikan saham per 25 November 2026 pukul 16.00 WIB, bukan kepemilikan saat ini. Yang perlu dipantau selanjutnya adalah hasil resmi RUPSLB pada 18 Desember 2026, terutama apakah pergantian Direktur dari Pei Yaxing ke Chen Qin disetujui pemegang saham, karena hasil itu baru akan menentukan apakah ada pergeseran arah manajemen ke depan.",
+  "takeaway": "Hasil RUPSLB ini netral bagi KOKA, karena pergantian direksi sudah diketahui sejak pemanggilan sebulan sebelumnya, dan pencatatan peralihan 24,25 persen saham ke PT Liqun Investments Indonesia sifatnya administratif, mengikuti data yang sudah tercatat di Biro Administrasi Efek, bukan transaksi baru yang mengubah jumlah saham beredar atau menambah utang Perseroan. Tidak ada pos kinerja seperti ekuitas, arus kas, beban bunga, atau laba per saham yang tersentuh langsung, sebab perubahan direksi dan pencatatan kepemilikan semacam ini berpengaruh pada arah kebijakan dan siapa yang punya pengaruh besar di Perseroan, bukan pada angka keuangan. Yang perlu dicermati adalah siapa sebenarnya di balik PT Liqun Investments Indonesia dan apakah kepemilikan 24,25 persen itu membuatnya jadi pemegang saham dengan pengaruh signifikan, karena itu akan ikut menentukan arah kebijakan Perseroan ke depan. Yang dipantau berikutnya adalah penjadwalan ulang agenda penyesuaian Anggaran Dasar ke KBLI 2025 yang tertunda karena kuorum belum terpenuhi, serta kemungkinan keterbukaan informasi lanjutan soal kepemilikan saham PT Liqun Investments Indonesia.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -64358,9 +64583,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB KOKA mengungkap agenda: Direktur Pei Yaxing diganti Chen Qin, penyesuaian AD ke KBLI 2025, dan pembaruan struktur pemegang saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261126_KOKA_E002_b8dde968-ad7d-4483-acbd-9596026387c6-20261126142549.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-22T15:27:29",
+    "ringkas": "RUPSLB KOKA resmi menyetujui pergantian Direktur ke Chen Qin dan mencatat peralihan 24,25% saham ke PT Liqun Investments Indonesia; agenda KBLI ditunda.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KOKA_E013_55cc3ac0-73a9-4fc5-85fc-8632dd7e311a-20261222152731.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-26T14:25:47",
+  "diperbarui": "2026-12-22T15:27:29",
   "jadwal": [
    {
     "tanggal": "2026-11-25",
@@ -73778,8 +74009,8 @@ var ARTICLES = [
  {
   "slug": "bina-ajukan-pmthmetd-ii-rencana-tambah-350-juta-saham-baru",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD II BINA: [Pelaksanaan] 350 Juta Saham Mulai 21 Desember",
-  "deck": "Bank Ina menjadwalkan pelaksanaan PMTHMETD II, penerbitan hingga 350 juta saham baru, pada 21 Desember 2026; hasil diumumkan paling lambat 23 Desember.",
+  "title": "PMTHMETD II BINA 22 Desember: [Rampung] 217,4 Juta Saham Terbit",
+  "deck": "Bank Ina merampungkan PMTHMETD II: 217,39 juta saham baru terbit Rp3.450 per saham, menghimpun Rp750 miliar dari dua investor baru, Bakti Nusa Bangsa dan Bakti Nusa Jayasentosa.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T19:42:11",
@@ -73789,42 +74020,53 @@ var ARTICLES = [
   "tags": [
    "BINA",
    "PMTHMETD",
-   "Bank Ina Perdana",
-   "Penambahan Modal"
+   "penambahan modal",
+   "perbankan"
   ],
   "body": [
-   "PT Bank Ina Perdana Tbk (BINA) menjadwalkan pelaksanaan Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) II pada Senin, 21 Desember 2026, menyusul persetujuan Rapat Umum Pemegang Saham Independen (RUPS Independen) pada 11 Desember 2026. Rangkaian jadwalnya: pembayaran biaya pencatatan saham ke Bursa Efek Indonesia pada 18 Desember 2026, pelaksanaan PMTHMETD pada 21 Desember 2026, dan pengumuman hasil pelaksanaan paling lambat 23 Desember 2026.",
-   "PMTHMETD II ini berupa penerbitan saham biasa baru sebanyak-banyaknya 350.000.000 lembar dengan nilai nominal Rp100 per saham, atau setara maksimal 5,69 persen dari seluruh saham Bank Ina yang telah disetor penuh. Karena tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak otomatis mendapat jatah membeli saham baru ini. Dana hasil penerbitan akan dipakai seluruhnya sebagai modal kerja penyaluran kredit, sekaligus memenuhi kewajiban modal inti minimum bank, yang per 30 September 2026 tercatat Rp2,64 triliun.",
-   "Rencana ini menyusul PMTHMETD I yang telah rampung lebih dulu: dari jatah maksimal 80.000.000 saham (1,30 persen) yang disetujui pemegang saham independen pada Juni 2026, Bank Ina menerbitkan 13.812.155 saham baru dengan harga pelaksanaan Rp3.620 per saham pada 3 November 2026. Susunan pemegang saham per 3 November 2026 menunjukkan PT Indolife Pensiontama sebagai pengendali menguasai 22,78 persen, PT Samudra Biru 18,12 persen, PT Gaya Hidup Masa Kini 11,81 persen, dan publik 47,29 persen dengan free float 20,63 persen. Total aset Bank Ina naik menjadi Rp31,3 triliun pada akhir 2025 dari Rp24,4 triliun setahun sebelumnya, sementara total ekuitas justru turun menjadi Rp3,31 triliun dari Rp3,61 triliun."
+   "PT Bank Ina Perdana Tbk (BINA) merampungkan pelaksanaan Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) II dengan menerbitkan 217.391.304 saham baru pada Selasa, 22 Desember 2026, lebih rendah dari batas maksimal 350 juta saham yang disetujui sebelumnya. Harga pelaksanaannya Rp3.450 per saham, sehingga dana yang terkumpul mencapai Rp749.999.998.800, atau sekitar Rp750 miliar. Dua pihak menjadi penerima seluruh saham baru ini dengan porsi sama besar: PT Bakti Nusa Bangsa sebanyak 108.695.652 saham dan PT Bakti Nusa Jayasentosa sebanyak 108.695.652 saham. Dana ini akan dipakai untuk memperkuat struktur permodalan Bank Ina, termasuk memenuhi kewajiban modal inti minimum bank.",
+   "Dengan penerbitan ini, modal ditempatkan dan disetor Bank Ina naik dari 6.148.528.820 saham menjadi 6.365.920.124 saham, bertambah sekitar 3,5 persen. Saham baru tersebut sudah tercatat di Bursa Efek Indonesia sejak 22 Desember 2026, menyusul surat persetujuan pencatatan dari BEI tertanggal 17 Desember 2026 dan persetujuan Rapat Umum Pemegang Saham Independen pada 11 Desember 2026.",
+   "Pelaksanaan ini menyusul jadwal yang diumumkan Bank Ina pada 14 Desember 2026, yakni pembayaran biaya pencatatan saham ke BEI pada 18 Desember 2026 dan rencana pelaksanaan pada 21 Desember 2026, meski pencatatan sahamnya baru efektif sehari setelahnya. PMTHMETD II ini merupakan kelanjutan dari PMTHMETD I yang telah rampung lebih dulu pada 3 November 2026, saat Bank Ina menerbitkan 13.812.155 saham baru dengan harga pelaksanaan Rp3.620 per saham, lebih tinggi dari harga PMTHMETD II kali ini.",
+   "Susunan pemegang saham utama Bank Ina per 3 November 2026, sebelum PMTHMETD II, menunjukkan PT Indolife Pensiontama sebagai pengendali menguasai 22,78 persen, PT Samudra Biru 18,12 persen, PT Gaya Hidup Masa Kini 11,81 persen, dan publik 47,29 persen dengan free float 20,63 persen. Total aset Bank Ina tercatat Rp31,3 triliun pada akhir 2025, naik dari Rp24,4 triliun setahun sebelumnya, sementara total ekuitas turun menjadi Rp3,31 triliun dari Rp3,61 triliun, dan modal inti per 30 September 2026 tercatat Rp2,64 triliun."
   ],
   "fotoAdegan": "Teller counter inside a modern Indonesian bank branch, customers waiting on benches, soft afternoon light through glass facade",
-  "takeaway": "Pengumuman ini kami nilai netral, karena sekadar menegaskan jadwal pelaksanaan dari rencana PMTHMETD II yang sudah lebih dulu disetujui pemegang saham independen, tanpa mengubah besaran dilusi yang sudah diketahui publik sejak awal November. Yang tersentuh adalah permodalan dan jumlah saham beredar Bank Ina: hingga 350 juta saham baru, atau maksimal 5,69 persen dari saham yang sudah beredar, akan ditambahkan untuk memperkuat modal inti bank, dan karena diterbitkan tanpa hak memesan efek terlebih dahulu, pemegang saham lama berisiko porsi kepemilikannya tergerus sehingga laba per saham ke depan terbagi untuk jumlah saham yang lebih banyak. Yang perlu dipantau selanjutnya adalah pengumuman hasil pelaksanaan PMTHMETD II yang wajib disampaikan Bank Ina paling lambat 23 Desember 2026, karena di situlah baru akan terlihat harga pelaksanaan final, jumlah saham yang benar-benar diterbitkan, dan pihak yang menyetor dananya.",
-  "sentimen": "netral",
+  "takeaway": "Kami menilai hasil pelaksanaan PMTHMETD II ini positif bagi Bank Ina, karena bank berhasil menghimpun dana segar Rp750 miliar dari investor baru untuk memperkuat modal, dengan dilusi yang justru lebih kecil dari batas maksimal yang sudah disetujui pemegang saham sejak awal. Yang tersentuh adalah permodalan dan jumlah saham beredar: 217,39 juta saham baru, setara 3,4 persen dari total saham Bank Ina setelah penerbitan, sehingga laba per saham ke depan terbagi untuk basis saham yang lebih besar, meski porsi tambahannya tergolong moderat. Penerima saham baru ini, PT Bakti Nusa Bangsa dan PT Bakti Nusa Jayasentosa, bukan nama yang sebelumnya muncul di susunan pemegang saham utama Bank Ina, dan masing-masing kini memegang sekitar 1,7 persen dari saham yang telah beredar. Harga pelaksanaannya, Rp3.450 per saham, juga lebih rendah dibanding harga PMTHMETD I pada awal November yang mencapai Rp3.620 per saham. Dengan proses ini rampung dan saham baru sudah tercatat sejak 22 Desember 2026, yang perlu dipantau selanjutnya adalah laporan kepemilikan saham terbaru Bank Ina untuk melihat bagaimana porsi pengendali Indolife Pensiontama dan pemegang saham lama berubah setelah penambahan modal ini.",
+  "sentimen": "positif",
   "pembaruan": [
    {
     "tanggal": "2026-12-14T18:07:28",
     "ringkas": "Bank Ina menjadwalkan pelaksanaan PMTHMETD II 21 Desember 2026, hasil diumumkan paling lambat 23 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BINA_E019_750a2b77-833b-4354-9d81-0f1d7047ce35-20261214180730.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi Pengumuman Rencana Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (“PMTHMETD”) PT Bank Ina Perdana Tbk"
+   },
+   {
+    "tanggal": "2026-12-22T16:54:15",
+    "ringkas": "PMTHMETD II BINA rampung: 217,39 juta saham baru terbit Rp3.450/saham, himpun dana Rp750 miliar dari dua investor baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BINA_E019_49266e4d-2865-48e3-98d9-8b3282834ba5-20261222165417.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Keterbukaan Informasi pengumuman Hasil Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (“PMTHMETD”) PT Bank Ina Perdana Tbk"
    }
   ],
-  "diperbarui": "2026-12-14T18:07:28",
+  "diperbarui": "2026-12-22T16:54:15",
   "jadwal": [
    {
+    "tanggal": "2026-12-11",
+    "acara": "RUPS Independen menyetujui pelaksanaan PMTHMETD II"
+   },
+   {
     "tanggal": "2026-12-14",
-    "acara": "Pemberitahuan ke OJK dan pengumuman rencana pelaksanaan PMTHMETD"
+    "acara": "Pengumuman rencana pelaksanaan PMTHMETD II"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "BEI terbitkan surat persetujuan pencatatan saham baru"
    },
    {
     "tanggal": "2026-12-18",
     "acara": "Pembayaran biaya pencatatan saham ke BEI"
    },
    {
-    "tanggal": "2026-12-21",
-    "acara": "Tanggal pelaksanaan PMTHMETD II"
-   },
-   {
-    "tanggal": "2026-12-23",
-    "acara": "Batas akhir pengumuman hasil pelaksanaan PMTHMETD II"
+    "tanggal": "2026-12-22",
+    "acara": "Pencatatan 217,39 juta saham baru hasil PMTHMETD II di BEI"
    }
   ],
   "peristiwa": "right-issue"
@@ -88187,8 +88429,8 @@ var ARTICLES = [
  {
   "slug": "mglv-terbitkan-right-issue-rp2-54-triliun-dilusi-13-04",
   "category": "Aksi Korporasi",
-  "title": "MGLV Terbitkan Right Issue Rp2,54 Triliun, Dilusi [13,04%]",
-  "deck": "NexAI Digital Infrastruktur (MGLV) menawarkan right issue hingga 285,7 juta saham baru seharga Rp8.880, dananya untuk bayar utang ke NDC dan bangun dua pusat data.",
+  "title": "Right Issue [Rampung] MGLV: 257,58 Juta Saham, Rp2,29 Triliun",
+  "deck": "MGLV resmi menerbitkan 257,58 juta saham baru dari right issue, mengumpulkan sekitar Rp2,29 triliun, setelah akta perubahan modal disahkan 14 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Oktober 2026",
   "isoDate": "2026-10-28T17:24:31",
@@ -88197,18 +88439,28 @@ var ARTICLES = [
   "emiten": "MGLV",
   "tags": [
    "MGLV",
-   "rights issue",
-   "data center",
-   "NDC"
+   "Right Issue",
+   "PMHMETD I",
+   "Pusat Data"
   ],
   "body": [
-   "PT NexAI Digital Infrastruktur Tbk (MGLV) menawarkan penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I) sebanyak-banyaknya 285.732.512 saham baru dengan nilai nominal Rp20 per saham. Setiap pemegang 100 saham lama yang namanya tercatat dalam daftar pemegang saham pada 6 November 2026 pukul 16.00 WIB berhak atas 15 hak, dan setiap hak dapat ditukar dengan satu saham baru seharga Rp8.880 per saham. Jika seluruh hak dilaksanakan, perseroan akan menerima dana sebanyak-banyaknya Rp2,54 triliun, sementara pemegang saham yang tidak ikut serta akan terdilusi kepemilikannya maksimum 13,04 persen.",
-   "Dalam prospektus ringkas, perseroan merinci penggunaan dana hasil penerbitan saham baru ini untuk empat keperluan. Sekitar Rp668,6 miliar dipakai mengambil alih piutang PT Nextier Datamate Center (NDC), pemegang saham utama perseroan, kepada dua anak usaha yaitu NAC sebesar Rp668,4 miliar dan NGC sebesar Rp160 juta, melalui pengalihan piutang (cessie) yang perjanjiannya akan ditandatangani paling lambat 31 Desember 2026. Sekitar Rp900 miliar lagi dipakai membayar sebagian pokok pinjaman perseroan kepada NDC, pinjaman yang sebelumnya menjadi pendanaan sementara untuk setoran modal dan pembayaran kontraktor anak usaha, dengan tujuan mengurangi beban bunga. Sisanya, sekitar Rp800 miliar, disetorkan sebagai modal ke anak usaha, yaitu Rp500 miliar ke NGC untuk pembangunan pusat data berkapasitas 60 megawatt di Kawasan Industri Terpadu Batang, Jawa Tengah, dan Rp300 miliar ke NAC untuk menambah kapasitas 36 megawatt di Kawasan Industri Jababeka, Cikarang, sesuai kontrak EPCC dengan PT CSCEC International Indonesia. Dana yang tersisa akan dipakai sebagai modal kerja operasional hingga kuartal IV 2028.",
-   "NDC, yang menguasai 62,71 persen saham perseroan, telah menyatakan akan melaksanakan seluruh haknya sebanyak 179.175.000 unit senilai Rp1,59 triliun secara tunai, dibuktikan dengan surat dari PT Bank CTBC Indonesia tertanggal 15 Oktober 2026. Jika NDC menggunakan seluruh haknya sementara pemegang saham publik sama sekali tidak ikut, porsi kepemilikan NDC akan naik menjadi 65,91 persen dan publik turun menjadi 34,09 persen. Perseroan tidak menunjuk pembeli siaga, sehingga tidak ada pihak yang wajib membeli sisa saham yang tidak diambil oleh pemegang hak. Masa perdagangan dan pelaksanaan hak berlangsung pada 10 hingga 23 November 2026, dengan distribusi saham baru pada 12 hingga 25 November 2026."
+   "PT NexAI Digital Infrastruktur Tbk (MGLV) telah merampungkan penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I) dengan menerbitkan 257.580.410 saham baru bernilai nominal Rp20 per saham. Jumlah ini setara sekitar 90,1 persen dari batas maksimum 285.732.512 saham yang ditawarkan pada Oktober lalu, dengan dana yang terkumpul mencapai sekitar Rp2,29 triliun, sedikit di bawah target maksimum Rp2,54 triliun. Realisasi ini dituangkan dalam Akta Pernyataan Keputusan Rapat Perubahan Anggaran Dasar Nomor 92 tanggal 14 Desember 2026 yang dibuat di hadapan Notaris Jose Dima Satria, dan telah diberitahukan serta dicatat Kementerian Hukum pada 21 Desember 2026.",
+   "Dana hasil right issue ini rencananya dipakai untuk empat keperluan yang sudah diumumkan sebelumnya: mengambil alih piutang PT Nextier Datamate Center (NDC) kepada dua anak usaha senilai sekitar Rp668,6 miliar lewat skema pengalihan piutang (cessie), melunasi sebagian pokok pinjaman perseroan ke NDC sekitar Rp900 miliar untuk menekan beban bunga, menyuntik modal sekitar Rp800 miliar ke anak usaha NGC dan NAC untuk pembangunan dua pusat data di Batang dan Cikarang, serta sisanya untuk modal kerja operasional. Perjanjian cessie piutang ke NDC sendiri harus diteken paling lambat 31 Desember 2026, hanya beberapa hari dari sekarang.",
+   "Right issue ini sebelumnya disetujui dalam RUPSLB dan RUPS Independen pada 7 September 2026, dengan dilusi maksimum 13,04 persen bagi pemegang saham yang tidak ikut serta. NDC, pemegang 62,71 persen saham MGLV, telah berkomitmen melaksanakan haknya secara tunai senilai Rp1,59 triliun. Dengan total saham baru yang akhirnya terbit sebanyak 257,58 juta lembar, lebih kecil dari skenario maksimum 285,7 juta lembar, total saham beredar MGLV kini berada di kisaran 2,16 miliar lembar, sedikit di bawah proyeksi maksimum 2,19 miliar lembar yang diumumkan sebelumnya."
   ],
   "fotoAdegan": "Construction workers installing server racks inside an unfinished data center hall, cables and cooling units visible, industrial lighting",
-  "takeaway": "Laporan ini cenderung netral bagi NexAI Digital Infrastruktur: dilusi hingga 13,04 persen bagi pemegang saham yang tidak ikut serta memang signifikan, tetapi sebagian besar dana yang terkumpul dipakai melunasi utang ke pemegang saham utama dan membiayai pembangunan dua pusat data, bukan menambal kerugian, sementara NDC sendiri berkomitmen menyuntikkan dana tunai penuh sesuai porsinya. Yang tersentuh di sini adalah jumlah saham beredar yang bisa naik dari 1,9 miliar menjadi maksimum 2,19 miliar lembar, sehingga laba bersih perseroan nantinya terbagi ke lebih banyak saham dan laba per saham berpotensi terdilusi bagi yang tidak menambah kepemilikan, sementara di sisi lain beban bunga berkurang karena Rp900 miliar pinjaman ke NDC langsung dilunasi dari dana rights issue ini. Pelaku pasar perlu memantau tanggal terakhir pelaksanaan hak pada 23 November 2026 untuk melihat berapa besar porsi publik yang benar-benar ikut serta, penandatanganan perjanjian pengalihan piutang yang jatuh tempo paling lambat 31 Desember 2026, serta realisasi penyetoran modal ke anak usaha yang berjalan bertahap sampai kuartal II 2027.",
-  "sentimen": "netral"
+  "takeaway": "Laporan ini netral bagi NexAI Digital Infrastruktur: realisasi penerbitan saham mencapai 90,1 persen dari rencana maksimum, menunjukkan partisipasi pemegang saham yang cukup tinggi, meski dana yang terkumpul sekitar Rp2,29 triliun sedikit di bawah target Rp2,54 triliun. Yang tersentuh adalah modal disetor dan jumlah saham beredar yang kini bertambah ke sekitar 2,16 miliar lembar, sehingga laba bersih perseroan terbagi ke lebih banyak saham dan laba per saham tetap berpotensi terdilusi, meski dilusinya sedikit lebih kecil dari skenario maksimum; di sisi lain, dana segar ini memperkuat ekuitas dan sebagian dipakai melunasi utang ke pemegang saham utama sehingga menekan beban bunga ke depan. Yang perlu dipantau berikutnya adalah penandatanganan perjanjian cessie piutang ke NDC yang jatuh tempo paling lambat 31 Desember 2026, serta realisasi penyetoran modal ke anak usaha NGC dan NAC untuk pembangunan dua pusat data yang berjalan hingga kuartal II 2027.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T16:07:25",
+    "ringkas": "MGLV resmi menerbitkan 257,58 juta saham baru senilai sekitar Rp2,29 triliun dari right issue, usai akta perubahan modal dicatat Kemenkum 21 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MGLV_E019_610f1c73-5cf7-4aea-b010-38a4c26b0a88-20261222160726.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Perubahan Anggaran Dasar Sehubungan dengan Peningkatan Modal Ditempatkan dan Disetor dalam Rangka PMHMETD I"
+   }
+  ],
+  "diperbarui": "2026-12-22T16:07:25",
+  "peristiwa": "right-issue"
  },
  {
   "slug": "bexi-siapkan-rp112-miliar-lunasi-obligasi-jatuh-tempo",

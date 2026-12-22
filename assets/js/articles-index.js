@@ -5,6 +5,70 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "akuisisi-tmli-oleh-mlpl-dapat-restu-ojk-21-desember",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi TMLI oleh MLPL Dapat Restu [OJK], 21 Desember",
+  "deck": "OJK menyetujui rencana perubahan kepemilikan TMLI, membuka jalan bagi dua anak usaha Multipolar mengambil alih seluruh sahamnya dari Tokio Marine Jepang dan pemegang saham individu.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MLPL",
+   "akuisisi",
+   "TMLI",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MLPL_E019_09882b95-c706-494b-bf65-61496eb9233d-20261222214546.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wskt-siap-bayar-kupon-obligasi-rp36-miliar-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "WSKT Siap Bayar Kupon Obligasi [Rp36 Miliar] 23 Desember 2026",
+  "deck": "Waskita Karya (WSKT) menyatakan dana untuk kupon Obligasi Berkelanjutan III Tahap IV 2019 Seri B, total Rp36,06 miliar, sudah tersedia di KSEI menjelang jatuh tempo 23 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSKT",
+   "obligasi",
+   "kupon",
+   "restrukturisasi utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WSKT_E019_37697d5e-299a-4fc4-9417-914deb32dbd7-20261222205342.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-kjen-29-desember-target-pendapatan-2027-rp4-70-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KJEN 29 Desember: [Target] Pendapatan 2027 Rp4,70 Miliar",
+  "deck": "KJEN memaparkan kinerja 9 bulan 2026 dan target pendapatan Rp4,70 miliar untuk 2027 dalam Public Expose Tahunan, 29 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KJEN",
+   "Public Expose",
+   "Logistik",
+   "Laporan Keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KJEN_E003_0962a845-d220-4455-958f-6f9e6b5129bc-20261222201209.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "fmfn-direktur-hery-susanto-dermawan-mundur-keputusan-di-rups",
+  "category": "Aksi Korporasi",
+  "title": "FMFN: Direktur Hery Susanto Dermawan Mundur, [Keputusan] di RUPS",
+  "deck": "Direktur FMFN Hery Susanto Dermawan mengundurkan diri pada 22 Desember 2026. Keputusan final soal pengunduran itu akan diambil dalam RUPS yang jadwalnya belum ditentukan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "FMFN",
+   "pergantian direksi",
+   "KB Finansia Multi Finance",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FMFN_E019_1ed519c0-bce9-428d-ac02-5b593a6ae856-20261222201204.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras",
   "category": "BUMN",
   "title": "BULOG Hubungkan Sistem Bayar ke Bank, Rintis [ATM Beras]",
@@ -270,6 +334,38 @@ var ARTICLES = [
    "Opini Audit"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ARTI_E036_f8d50dac-058d-41bf-b624-2cc9b3d9ba3a-20261222172044.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "toba-tbae-pangkas-modal-disetor-rp1-22-triliun-restrukturisasi",
+  "category": "Aksi Korporasi",
+  "title": "TOBA: TBAE Pangkas Modal Disetor Rp1,22 Triliun [Restrukturisasi]",
+  "deck": "Anak usaha TOBA, PT Toba Bara Energi (TBAE), memangkas modal disetornya dari Rp1,47 triliun menjadi Rp251,84 miliar, efektif 20 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "transaksi material",
+   "TBAE"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_TOBA_E019_0550cea0-6772-488a-ba3e-ae64c22b92de-20261222171707.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-klin-29-des-rugi-pendapatan-semester-i-anjlok-76-7",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KLIN 29 Des: [Rugi] Pendapatan Semester I Anjlok 76,7%",
+  "deck": "Materi Public Expose Tahunan 2026 KLIN menunjukkan pendapatan semester I turun 76,7% jadi Rp1,1 miliar dan laba kotor berbalik rugi Rp732,6 juta; acara publik dijadwalkan 29 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KLIN",
+   "Public Expose",
+   "kinerja keuangan",
+   "rugi bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KLIN_E003_8b93f5b4-e517-4a9f-bb5d-6b82e3caee23-20261222171606.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -6430,102 +6526,6 @@ var ARTICLES = [
    "Express Transindo"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TAXI_E019_9d2bcd85-eb65-4bc6-a507-75a7ba87732a-20261214190148.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rights-issue-bmas-rampung-rp1-01-t-modal-baru-masuk-10-desember",
-  "category": "Aksi Korporasi",
-  "title": "Rights Issue BMAS Rampung, [Rp1,01 T] Modal Baru Masuk 10 Desember",
-  "deck": "BMAS tuntaskan rights issue senilai sekitar Rp1,01 triliun pada 10 Desember 2026, sementara pengendali KVF bersiap melepas sebagian sahamnya demi penuhi syarat free float.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMAS",
-   "rights issue",
-   "free float",
-   "Bank Kasikorn Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_E023A_93472adc-f1b9-49d1-9f86-1e711fa70188-20261214184837.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-netv-20-januari-2027-dps-per-28-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB NETV 20 Januari 2027: [DPS] per 28 Desember 2026",
-  "deck": "MDTV Media Technologies (NETV) menjadwalkan RUPSLB 20 Januari 2027 di Jakarta Selatan. Pemegang saham per 28 Desember 2026 yang berhak hadir dan mengusulkan agenda.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "NETV",
-   "RUPSLB",
-   "MDTV Media Technologies",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_NETV_E001_082056b3-b139-4e79-a407-aa4bfebcdf4f-20261214183910.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "atla-komisaris-rudi-sutantra-jual-30-juta-saham-suara-37-62",
-  "category": "Aksi Korporasi",
-  "title": "ATLA: Komisaris Rudi Sutantra [Jual] 30 Juta Saham, Suara 37,62%",
-  "deck": "Komisaris ATLA Rudi R Sutantra melepas 30 juta saham lewat perjanjian repo pada 11 Desember 2026, hak suaranya turun dari 38,11% menjadi 37,62%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATLA",
-   "Atlantis Subsea Indonesia",
-   "Kepemilikan Saham",
-   "Komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0252-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pani-tanggapi-bursa-keluar-dari-ihsg-dan-daftar-margin",
-  "category": "Aksi Korporasi",
-  "title": "PANI Tanggapi Bursa: [Keluar] dari IHSG dan Daftar Margin",
-  "deck": "PANI menjawab permintaan penjelasan Bursa: saham perseroan keluar dari penghitungan IHSG sejak 13 November dan dari daftar margin sejak 26 November 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PANI",
-   "IHSG",
-   "saham margin",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANI_E023A_7db9244d-a086-4bd9-b09e-89437323bd4c-20261214180606.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bmri-komisaris-yuliot-beli-15-000-saham-hak-suara-0-0003",
-  "category": "Aksi Korporasi",
-  "title": "BMRI: Komisaris Yuliot [Beli] 15.000 Saham, Hak Suara 0,0003%",
-  "deck": "Komisaris Bank Mandiri Yuliot membeli 15.000 saham tambahan pada 11 Desember 2026 seharga Rp3.830 per lembar, menambah kepemilikannya jadi 250.000 saham.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMRI",
-   "Bank Mandiri",
-   "kepemilikan saham",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-7289-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "sukuk-bali-jatuh-tempo-15-desember-pelunasan-rp414-85-miliar-siap",
-  "category": "Aksi Korporasi",
-  "title": "Sukuk BALI Rp414,85 Miliar [Lunas] per 15 Desember",
-  "deck": "BALI melunasi pokok sukuk Rp414,85 miliar dan kupon ke-4 Seri A pada 15 Desember 2026, menuntaskan seluruh kewajiban Sukuk Ijarah Tahap III Seri A.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BALI",
-   "Sukuk Ijarah",
-   "Bali Towerindo Sentra",
-   "Obligasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf",
   "sourceLabel": "IDX"
  }
 ];

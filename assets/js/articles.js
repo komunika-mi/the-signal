@@ -3,6 +3,129 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "akuisisi-tmli-oleh-mlpl-dapat-restu-ojk-21-desember",
+  "category": "Aksi Korporasi",
+  "title": "Akuisisi TMLI oleh MLPL Dapat Restu [OJK], 21 Desember",
+  "deck": "OJK menyetujui rencana perubahan kepemilikan TMLI, membuka jalan bagi dua anak usaha Multipolar mengambil alih seluruh sahamnya dari Tokio Marine Jepang dan pemegang saham individu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T21:45:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MLPL_E019_09882b95-c706-494b-bf65-61496eb9233d-20261222214546.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MLPL",
+  "tags": [
+   "MLPL",
+   "akuisisi",
+   "TMLI",
+   "OJK"
+  ],
+  "body": [
+   "Multipolar Tbk (MLPL) mengumumkan bahwa dua anak usahanya, PT Lippo Life Assurance (LLA) dan PT Medika Ekosis Digital (MED), telah menerima persetujuan Otoritas Jasa Keuangan atas rencana perubahan kepemilikan PT Tokio Marine Life Insurance Indonesia (TMLI). Persetujuan tertuang dalam Surat OJK No. S-91/D.05/2026 tanggal 21 Desember 2026. Berdasarkan persetujuan itu, LLA akan mengambil alih saham TMLI milik Tokio Marine & Nichido Fire Insurance Co., Ltd., sementara MED akan mengambil alih saham TMLI milik Steven Tanner. Jika rampung, Multipolar akan menjadi pengendali TMLI melalui kedua anak usahanya tersebut.",
+   "Perusahaan menegaskan bahwa persetujuan OJK ini baru soal rencana perubahan kepemilikan, bukan otomatis memindahkan kepemilikan saham TMLI ke LLA dan MED. Pengalihan saham baru bisa berjalan setelah memenuhi ketentuan Undang-Undang Perseroan Terbatas, aturan di bidang perasuransian, serta syarat dari OJK dan para pihak, termasuk pengumuman ringkasan rancangan pengambilalihan dan persetujuan rapat umum pemegang saham TMLI. Kepemilikan atas saham TMLI baru beralih setelah seluruh syarat tersebut dipenuhi dan proses pengalihan saham selesai.",
+   "Multipolar menyatakan rencana transaksi ini bukan transaksi afiliasi karena dilakukan dengan pihak ketiga, dan nilainya tidak memenuhi ambang batas transaksi material sesuai Pasal 3 POJK 17/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha. Perusahaan juga menyatakan tidak ada dampak merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya dari diterimanya persetujuan OJK tersebut."
+  ],
+  "fotoAdegan": "Modern office towers in Jakarta's business district seen from street level under a clear blue sky, midday light.",
+  "takeaway": "Laporan ini condong netral bagi Multipolar karena yang terjadi baru persetujuan OJK atas rencana perubahan kepemilikan TMLI, bukan transaksi final, dan perusahaan sendiri menyebut nilainya tidak sampai ambang batas transaksi material, sehingga dampak langsungnya ke laporan keuangan masih terbatas untuk saat ini. Kalau pengalihan saham benar rampung, pos yang tersentuh adalah aset dan ekuitas dalam laporan keuangan konsolidasi Multipolar, sebab status pengendali berarti aset dan kewajiban TMLI digabung ke buku besar Multipolar, bukan sekadar dicatat sebagai investasi biasa. Yang perlu dipantau berikutnya adalah rapat umum pemegang saham TMLI yang harus menyetujui pengambilalihan ini dan pengumuman ringkasan rancangan pengambilalihan, karena dokumen ini menegaskan kepemilikan saham baru berpindah setelah seluruh syarat itu dipenuhi, sementara tanggal pastinya belum diungkapkan dalam laporan ini.",
+  "sentimen": "netral",
+  "peristiwa": "akuisisi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penerimaan Persetujuan OJK atas Rencana Pengambilalihan PT Tokio Marine Life Insurance Indonesia oleh Entitas Anak Perseroan"
+ },
+ {
+  "slug": "wskt-siap-bayar-kupon-obligasi-rp36-miliar-23-desember-2026",
+  "category": "Aksi Korporasi",
+  "title": "WSKT Siap Bayar Kupon Obligasi [Rp36 Miliar] 23 Desember 2026",
+  "deck": "Waskita Karya (WSKT) menyatakan dana untuk kupon Obligasi Berkelanjutan III Tahap IV 2019 Seri B, total Rp36,06 miliar, sudah tersedia di KSEI menjelang jatuh tempo 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T20:53:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WSKT_E019_37697d5e-299a-4fc4-9417-914deb32dbd7-20261222205342.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSKT",
+  "tags": [
+   "WSKT",
+   "obligasi",
+   "kupon",
+   "restrukturisasi utang"
+  ],
+  "body": [
+   "PT Waskita Karya (Persero) Tbk menyampaikan kepada Bursa Efek Indonesia bahwa dana untuk pembayaran kupon Obligasi Berkelanjutan III Waskita Karya Tahap IV Tahun 2019 Seri B sudah tersedia. Kupon ini terdiri dari dua komponen, yaitu kupon pasca restrukturisasi sebesar Rp18.156.666.667 dan kupon standstill sebesar Rp17.901.338.542, sehingga totalnya mencapai sekitar Rp36,06 miliar. Obligasi ini jatuh tempo pada 23 Desember 2026, dan dana tersebut telah efektif berada di rekening penampungan Kustodian Sentral Efek Indonesia (KSEI), lembaga yang menyimpan dan mengadministrasikan efek para investor.",
+   "Penyampaian ini merupakan kewajiban keterbukaan informasi sesuai Peraturan Bursa Nomor I-E Pasal IV.2.12, yang mengharuskan emiten melaporkan kesiapan dana sebelum tanggal jatuh tempo kupon atau pokok obligasi. Adanya dua komponen kupon, yakni kupon pasca restrukturisasi dan kupon standstill, mencerminkan status Obligasi Berkelanjutan III Tahap IV ini yang sebelumnya telah melalui proses restrukturisasi utang Waskita. Surat tersebut ditandatangani oleh Steven Subiantoro atas nama perseroan.",
+   "Kepastian dana ini melengkapi rangkaian sinyal perbaikan likuiditas Waskita yang mulai terlihat sejak paparan publik akhir November lalu, saat perseroan melaporkan kenaikan nilai kontrak baru menjadi Rp10,1 triliun dan menargetkan pencabutan suspensi saham pada kuartal pertama 2027."
+  ],
+  "fotoAdegan": "Elevated toll road construction site with concrete pillars and tower cranes at dusk, workers in safety vests on scaffolding",
+  "takeaway": "Laporan kesiapan dana ini condong positif bagi Waskita Karya, karena menunjukkan perseroan mampu memenuhi kewajiban kupon obligasi tepat waktu meski masih berstatus pasca-restrukturisasi utang. Yang tersentuh di sini adalah arus kas, yaitu aliran uang masuk dan keluar perusahaan, karena dana Rp36,06 miliar yang sudah ditempatkan di rekening KSEI berarti kas Waskita cukup untuk menutup beban bunga, yakni biaya yang harus dibayar perseroan atas utang obligasinya, tanpa mengganggu operasional lain. Pelaku pasar memperhatikan pos ini karena kegagalan membayar kupon tepat waktu bisa memicu gagal bayar baru setelah proses restrukturisasi sebelumnya. Yang perlu dipantau berikutnya adalah realisasi pembayaran pada tanggal jatuh tempo 23 Desember 2026, sehari setelah laporan ini terbit, untuk memastikan dana yang sudah disiapkan benar-benar sampai ke tangan pemegang obligasi.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Kesiapan Dana Untuk Pembayaran Kupon Obligasi Berkelanjutan III Waskita Karya Tahap IV Tahun 2019 Seri B",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Jatuh tempo pembayaran kupon obligasi Seri B"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-kjen-29-desember-target-pendapatan-2027-rp4-70-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KJEN 29 Desember: [Target] Pendapatan 2027 Rp4,70 Miliar",
+  "deck": "KJEN memaparkan kinerja 9 bulan 2026 dan target pendapatan Rp4,70 miliar untuk 2027 dalam Public Expose Tahunan, 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T20:12:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KJEN_E003_0962a845-d220-4455-958f-6f9e6b5129bc-20261222201209.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KJEN",
+  "tags": [
+   "KJEN",
+   "Public Expose",
+   "Logistik",
+   "Laporan Keuangan"
+  ],
+  "body": [
+   "PT Krida Jaringan Nusantara Tbk (KJEN) akan menggelar Public Expose Tahunan 2026 di Jakarta pada 29 Desember 2026, menindaklanjuti surat rencana publik ekspos yang disampaikan perseroan pada 11 Desember 2026. Dalam materi yang diunggah ke Bursa Efek Indonesia, manajemen memaparkan kinerja sembilan bulan pertama 2026: pendapatan neto Rp2,59 miliar, laba kotor Rp1,34 miliar dengan margin 51,6 persen, sementara beban pokok pendapatan turun 17,3 persen secara tahunan menjadi Rp1,25 miliar dan beban usaha turun 14 persen menjadi Rp1,42 miliar. Perseroan menyatakan laba bersih tetap positif di tengah kondisi pasar yang menantang.",
+   "Dari sisi neraca per 30 September 2026, total aset KJEN tercatat Rp67,02 miliar, dengan 93 persen atau Rp62,41 miliar di antaranya didanai ekuitas dan sisanya Rp4,61 miliar liabilitas yang turun 2,9 persen dibanding periode sebelumnya. Rasio liabilitas terhadap ekuitas hanya 0,07 kali. Posisi kas dan bank naik menjadi Rp1,22 miliar, sementara restrukturisasi pinjaman bank perseroan diperpanjang hingga September 2028, memberi ruang waktu lebih panjang sebelum jatuh tempo.",
+   "Untuk 2027, manajemen menargetkan pendapatan Rp4,70 miliar lewat empat pilar strategi: memperbesar kontrak B2B middle mile ke akun ritel modern dan farmasi baru, memperluas kemitraan FMCG, mengoptimalkan aset strategis di koridor Jakarta-Surabaya senilai Rp56,52 miliar untuk disewakan sebagai gudang, hub last-mile, ruang kantor, dan fulfillment center, serta digitalisasi lewat aplikasi pelacakan kiriman yang masih dalam pengembangan. Susunan pengurus perseroan saat ini terdiri dari FX Ronald Kasengkang sebagai Presiden Komisaris merangkap Komisaris Independen, Dewi Prasetyaningsih sebagai Komisaris, Sunarto sebagai Direktur Utama, dan Farida Sulistyorini sebagai Direktur merangkap Sekretaris Perusahaan. Saham KJEN tercatat di BEI sejak 1 Juli 2019 sebanyak 500 juta lembar dengan nilai nominal Rp100 per saham."
+  ],
+  "fotoAdegan": "Delivery trucks being loaded with packages at a logistics warehouse dock, workers moving pallets, early morning light",
+  "takeaway": "Laporan ini condong positif bagi KJEN karena neraca justru menguat lewat disiplin biaya, bukan lewat tambahan utang atau penerbitan saham baru. Yang tersentuh adalah ekuitas, yaitu modal milik pemegang saham setelah dikurangi kewajiban, yang kini mendanai 93 persen aset perseroan, serta beban pokok pendapatan dan beban usaha yang turun dua digit sehingga margin laba kotor terjaga di 51,6 persen; rasio liabilitas terhadap ekuitas yang cuma 0,07 kali berarti KJEN nyaris tidak bergantung pada utang untuk beroperasi. Meski begitu, skala pendapatan perseroan masih kecil sehingga perbaikan rasio ini belum tentu mencerminkan pertumbuhan bisnis yang besar. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 29 Desember 2026, saat investor bisa menanyakan langsung realisasi target pendapatan Rp4,70 miliar pada 2027 dan kemajuan penyewaan aset strategis senilai Rp56,52 miliar di koridor Jakarta-Surabaya.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+   }
+  ]
+ },
+ {
+  "slug": "fmfn-direktur-hery-susanto-dermawan-mundur-keputusan-di-rups",
+  "category": "Aksi Korporasi",
+  "title": "FMFN: Direktur Hery Susanto Dermawan Mundur, [Keputusan] di RUPS",
+  "deck": "Direktur FMFN Hery Susanto Dermawan mengundurkan diri pada 22 Desember 2026. Keputusan final soal pengunduran itu akan diambil dalam RUPS yang jadwalnya belum ditentukan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T20:12:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FMFN_E019_1ed519c0-bce9-428d-ac02-5b593a6ae856-20261222201204.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "FMFN",
+  "tags": [
+   "FMFN",
+   "pergantian direksi",
+   "KB Finansia Multi Finance",
+   "RUPS"
+  ],
+  "body": [
+   "PT KB Finansia Multi Finance (FMFN) mengumumkan bahwa pada 22 Desember 2026 perusahaan menerima surat pengunduran diri dari Hery Susanto Dermawan dari jabatannya sebagai Direktur. Perusahaan menyatakan akan memproses pengunduran diri tersebut sesuai mekanisme yang diatur dalam Anggaran Dasar Perseroan, dan menegaskan bahwa kejadian ini tidak membawa dampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan.",
+   "Berdasarkan Pasal 12 ayat (8) Anggaran Dasar Perseroan dan Pasal 8 ayat (3) POJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten, permohonan pengunduran diri Hery Susanto Dermawan baru akan disahkan atau diputuskan dalam Rapat Umum Pemegang Saham (RUPS) Perseroan. Perusahaan belum mengumumkan kapan RUPS tersebut akan digelar, hanya menyebut waktunya akan disampaikan lebih lanjut. Surat pemberitahuan ke OJK dan Bursa Efek Indonesia ditandatangani oleh Peter Halim selaku Direktur Utama, sementara pengumuman di situs resmi perusahaan ditandatangani oleh Cun Pin selaku Sekretaris Perusahaan."
+  ],
+  "fotoAdegan": "Exterior view of a modern glass office tower in a busy Jakarta business district at dusk, pedestrians on sidewalk below",
+  "takeaway": "Laporan ini netral bagi FMFN: satu direktur mundur tanpa ada indikasi sengketa atau tekanan, dan perusahaan sendiri menegaskan tidak ada dampak material terhadap operasional maupun keuangan. Yang tersentuh di sini murni komposisi direksi, bukan pos kinerja seperti ekuitas atau arus kas, tapi pemegang saham tetap perlu tahu siapa yang memimpin operasional harian perusahaan pembiayaan yang diawasi ketat oleh OJK ini. Yang perlu dipantau berikutnya adalah RUPS yang akan mengesahkan pengunduran diri tersebut sekaligus kemungkinan menunjuk pengganti, namun perusahaan belum mengumumkan tanggalnya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris"
+ },
+ {
   "slug": "bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras",
   "category": "BUMN",
   "title": "BULOG Hubungkan Sistem Bayar ke Bank, Rintis [ATM Beras]",
@@ -555,6 +678,68 @@ var ARTICLES = [
    {
     "tanggal": "2031-12-20",
     "acara": "Akhir masa jabatan direksi dan komisaris baru ARTI"
+   }
+  ]
+ },
+ {
+  "slug": "toba-tbae-pangkas-modal-disetor-rp1-22-triliun-restrukturisasi",
+  "category": "Aksi Korporasi",
+  "title": "TOBA: TBAE Pangkas Modal Disetor Rp1,22 Triliun [Restrukturisasi]",
+  "deck": "Anak usaha TOBA, PT Toba Bara Energi (TBAE), memangkas modal disetornya dari Rp1,47 triliun menjadi Rp251,84 miliar, efektif 20 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:17:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_TOBA_E019_0550cea0-6772-488a-ba3e-ae64c22b92de-20261222171707.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "transaksi material",
+   "TBAE"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) melaporkan bahwa anak usahanya, PT Toba Bara Energi (TBAE), telah memangkas modal dasar serta modal ditempatkan dan disetornya. Modal dasar TBAE turun dari Rp1,58 triliun (1.576.218 lembar saham) menjadi Rp361,11 miliar (361.111 lembar saham). Modal ditempatkan dan disetor turun dari Rp1,47 triliun (1.466.944 lembar saham) menjadi Rp251,84 miliar (251.836 lembar saham). Nilai transaksinya setara selisih pengurangan tersebut, yaitu Rp1,22 triliun, berdasarkan Akta No. 114 tanggal 15 Oktober 2026 di hadapan notaris Jose Dima Satria, dan baru berlaku efektif pada 20 Desember 2026 setelah terbit persetujuan Menteri Hukum Republik Indonesia.",
+   "TOBA menjelaskan transaksi ini tergolong transaksi material menurut POJK No. 17/2020 sekaligus transaksi afiliasi menurut POJK No. 42/2020, karena TBAE adalah perusahaan terkendali yang 99 persen sahamnya dimiliki langsung oleh TOBA. Karena transaksi berlangsung antar perusahaan dalam grup yang sahamnya dimiliki minimal 99 persen oleh TOBA, aturan tersebut mengecualikan transaksi ini dari kewajiban memperoleh pendapat kewajaran dari penilai independen maupun persetujuan RUPS. Perseroan hanya wajib mengumumkan keterbukaan informasi ke publik dan melaporkannya ke OJK, yang dilakukan pada 22 Desember 2026, selambatnya dua hari kerja sejak tanggal transaksi.",
+   "Direksi TOBA menyebut tujuan pengurangan modal ini adalah proses reorganisasi struktur perusahaan demi kelancaran bisnis grup, dan menegaskan tidak ada dampak material terhadap kondisi keuangan TOBA. Perseroan juga menyatakan transaksi ini bukan transaksi benturan kepentingan, karena tidak ada perbedaan antara kepentingan ekonomis TOBA dan TBAE dengan kepentingan pribadi direksi, komisaris, atau pemegang saham utama."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving along a dusty open-pit coal mine road under an overcast tropical sky, distant excavator visible",
+  "takeaway": "Laporan ini netral bagi TOBA karena transaksinya murni internal grup, antara TOBA dan anak usaha yang 99 persen sahamnya dimiliki langsung oleh TOBA, sehingga tidak ada dana yang keluar dari grup dan perusahaan sendiri menegaskan tidak ada dampak material terhadap kondisi keuangannya. Pos yang tersentuh adalah modal disetor TBAE, bagian dari ekuitas anak usaha, yang turun dari Rp1,47 triliun menjadi Rp251,84 miliar; pelaku pasar memperhatikan pos ini karena perubahan struktur modal di level anak usaha bisa mencerminkan penyesuaian pendanaan internal grup, meski tidak otomatis mengubah ekuitas konsolidasian TOBA secara material. Yang perlu dipantau berikutnya adalah apakah TOBA mengungkap langkah reorganisasi permodalan lanjutan di anak usaha lain dalam grup, karena dokumen ini sendiri tidak memuat agenda RUPS atau tenggat baru sebab transaksi sudah efektif sejak 20 Desember 2026 dan dikecualikan dari persetujuan pemegang saham.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material Lainnya"
+ },
+ {
+  "slug": "public-expose-klin-29-des-rugi-pendapatan-semester-i-anjlok-76-7",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose KLIN 29 Des: [Rugi] Pendapatan Semester I Anjlok 76,7%",
+  "deck": "Materi Public Expose Tahunan 2026 KLIN menunjukkan pendapatan semester I turun 76,7% jadi Rp1,1 miliar dan laba kotor berbalik rugi Rp732,6 juta; acara publik dijadwalkan 29 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:16:05",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KLIN_E003_8b93f5b4-e517-4a9f-bb5d-6b82e3caee23-20261222171606.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KLIN",
+  "tags": [
+   "KLIN",
+   "Public Expose",
+   "kinerja keuangan",
+   "rugi bersih"
+  ],
+  "body": [
+   "PT Klinko Karya Imaji Tbk (KLIN) akan menggelar Public Expose Tahunan 2026 pada Selasa, 29 Desember 2026, pukul 13.30 WIB, secara virtual lewat aplikasi Zoom. Acara terbuka untuk umum dengan pendaftaran lebih dulu melalui tautan RSVP di bit.ly/PubExKLIN26, dan akan dihadiri jajaran direksi, komisaris, serta corporate secretary perusahaan. Materi yang disampaikan ke Bursa Efek Indonesia memuat gambaran kinerja, kendala usaha, dan rencana ke depan perusahaan produsen alat kebersihan berbahan benang daur ulang ini.",
+   "Materi tersebut mengungkap pendapatan Klinko sepanjang Januari-Juni 2026 hanya Rp1,1 miliar, anjlok 76,7 persen dibanding periode sama tahun 2025 yang sebesar Rp4,75 miliar. Perusahaan bahkan membukukan rugi kotor Rp732,6 juta pada semester pertama 2026, berbalik dari laba kotor Rp1,45 miliar pada semester pertama 2025, atau turun 150,49 persen. Rugi berjalan sebelum pajak membengkak menjadi Rp1,64 miliar, dan manajemen memperkirakan rugi tahun berjalan 2026 akan mencapai Rp3,3 miliar, dengan proyeksi pendapatan setahun penuh hanya Rp1,24 miliar.",
+   "Dari sisi neraca, total aset Klinko per 30 Juni 2026 tercatat Rp28,68 miliar, turun Rp12,8 miliar dibanding posisi setahun sebelumnya sebesar Rp41,48 miliar, terutama karena penurunan persediaan dan uang muka. Total liabilitas ikut turun menjadi Rp1,24 miliar dari Rp9,89 miliar akibat berkurangnya liabilitas sewa, sementara ekuitas menyusut Rp4,15 miliar menjadi Rp27,44 miliar karena akumulasi rugi tahun berjalan.",
+   "Manajemen menyebut pelemahan kinerja dipicu ketegangan geopolitik di Timur Tengah yang mengganggu ekspor, kebijakan tarif dagang Amerika Serikat, serta lemahnya penetrasi distributor lokal. Sebagai respons, perusahaan akan menekan biaya produksi dan operasi, menyesuaikan harga jual, memperluas varian produk, dan merombak kerja sama distributor. Materi itu juga menyebut proses sinkronisasi strategi antara pengendali baru dan pengendali lama sejak pergantian pengendali pada 2025 masih berlangsung."
+  ],
+  "fotoAdegan": "Workers inspecting stacks of woven floor mops and cleaning cloths made from recycled yarn in a small textile workshop, daylight through windows",
+  "takeaway": "Materi public expose ini condong negatif bagi KLIN karena memuat data keras yang jarang terbuka sejelas ini: pendapatan anjlok 76,7 persen dan laba kotor berbalik jadi rugi, menandakan tekanan yang sudah merambat ke level produksi, bukan cuma beban operasional biasa. Pos yang tersentuh adalah laba kotor, yakni selisih antara harga jual dan biaya pokok produksi, yang berbalik negatif, serta ekuitas atau modal sendiri pemegang saham yang menyusut karena rugi berjalan terus mengurangi cadangan modal; dua pos ini yang biasa dipantau pelaku pasar untuk menilai apakah bisnis inti perusahaan masih sehat. Yang perlu dipantau berikutnya adalah pemaparan manajemen dalam Public Expose 29 Desember 2026, terutama soal hasil sinkronisasi strategi dengan pengendali baru dan apakah realisasi akhir tahun mendekati proyeksi rugi Rp3,3 miliar yang sudah diungkap di materi ini.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-29",
+    "acara": "Public Expose Tahunan 2026 KLIN secara virtual"
    }
   ]
  },
@@ -12955,8 +13140,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-bkdp-17-desember-okupansi-fairway-nine-37",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BKDP 17 Desember: [Okupansi] Fairway Nine 37%",
-  "deck": "BKDP memaparkan materi Public Expose Tahunan 2026 pada 17 Desember, mengungkap okupansi Fairway Nine Mall baru 37% dan proyek hotel Hyatt Centric 210 kamar.",
+  "title": "Public Expose BKDP: [Hotel Tertunda], Tambahan Dana Rp250 M",
+  "deck": "Hasil Public Expose 17 Desember: proyek hotel Hyatt Centric BKDP tertunda dan butuh tambahan dana Rp250 miliar, rugi bersih menyusut jadi Rp19,76 miliar per September 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T16:59:10",
@@ -12966,25 +13151,36 @@ var ARTICLES = [
   "tags": [
    "BKDP",
    "Public Expose",
-   "Fairway Nine",
-   "Hyatt Centric"
+   "Hyatt Centric",
+   "Free Float"
   ],
   "body": [
-   "Bukit Darmo Property Tbk (BKDP) akan menggelar Public Expose Tahunan untuk tahun buku 2025 pada Kamis, 17 Desember 2026 pukul 10.00 WIB, bertempat di Ruang Tournamen Club House Bukit Darmo Golf, Surabaya. Agenda yang diumumkan adalah pemaparan laporan keuangan perseroan sampai September 2026 dan rencana pengembangan usaha ke depan. Corporate Secretary BKDP, Brasada Chandra, menyampaikan materi presentasi tersebut ke Bursa Efek Indonesia melalui surat tertanggal 14 Desember 2026, menindaklanjuti surat rencana penyelenggaraan yang sudah dikirim sebelumnya pada 3 Desember 2026.",
-   "Dalam materi presentasi, BKDP membuka data okupansi pusat perbelanjaan Fairway Nine. Dari seluruh ruang sewa, 37 persen sudah berstatus tenant yang beroperasi (tenant open), 2 persen sedang proses fit out, 2 persen sudah teken letter of intent (LOI), 5 persen LOI dalam proses, 7 persen masih tahap negosiasi, 17 persen berstatus tertarik atau letter of offer, dan 30 persen masih kosong. Perseroan juga mencantumkan lima calon penyewa baru yang akan mengisi Fairway Nine: Cork & Screw seluas 506 meter persegi di Fairway Walk, Natural Farm seluas 46 meter persegi di lantai LG, Just Yoga seluas 310 meter persegi di lantai 1, fasilitas lapangan badminton dan basket seluas sekitar 800 meter persegi di lantai 2, serta GPIA Sakurael Ministry Church seluas 555 meter persegi juga di lantai 2.",
-   "Materi tersebut juga memperbarui progres hotel Hyatt Centric yang dibangun di lantai 6 sampai 36 gedung yang sama, dengan total 210 kamar yang terbagi dalam enam tipe: Centric king 68 kamar, Centric twin 63 kamar, Deluxe king 42 kamar, Deluxe suite 31 kamar, Centric suite 5 kamar, dan Presidential suite 1 kamar. Perseroan menampilkan konsep area kolam renang, bar, ruang makan sepanjang hari di lantai mezzanine, serta ruang pertemuan dan pre-function hall, meski belum ada kepastian tanggal operasional hotel tersebut dalam dokumen ini."
+   "Bukit Darmo Property Tbk (BKDP) melaporkan hasil Public Expose Tahunan yang digelar 17 Desember 2026 ke Bursa Efek Indonesia. Fakta paling baru: proyek hotel Hyatt Centric di Fairway Nine, Surabaya, mengalami penundaan pembangunan akibat naiknya kurs dolar Amerika terhadap rupiah yang membuat harga material membengkak, ditambah proses perancangan ulang (value engineering) pada desain dan interior. Perseroan menghitung ulang kebutuhan dana penyelesaian hotel itu dan membutuhkan tambahan sekitar Rp250 miliar. Opsi pendanaan yang sedang dipertimbangkan adalah pinjaman dari pihak internal dengan dukungan pemegang saham dan pemilik manfaat akhir (ultimate beneficial owner), pinjaman perbankan, atau kerja sama dengan investor. Manajemen menegaskan belum ada keputusan skema pendanaan, termasuk soal kemungkinan pelepasan saham Perseroan ke investor.",
+   "Dengan penundaan ini, jadwal baru proyek disusun ulang: tender pekerjaan struktur pada Februari 2027, tender arsitektur, interior, dan MEP pada April 2027, tender perabot dan perlengkapan (FF&E) pada November 2027, pekerjaan struktur dimulai April 2027, pekerjaan arsitektur, interior, dan MEP pada Juli 2027, pekerjaan FF&E pada Januari 2028, dengan target seluruh pekerjaan rampung 100 persen pada November 2028 dan rencana pembukaan awal (soft opening) hotel pada kuartal pertama 2029. Manajemen juga menyebut tema hotel berubah dari semula bergaya hotel bisnis menjadi hotel bergaya lifestyle, mengikuti standar Hyatt Centric.",
+   "Dari sisi keuangan per 30 September 2026, total aset Perseroan tercatat Rp725,66 miliar, turun 1,52 persen akibat penyusutan nilai aset. Total liabilitas naik 4,34 persen menjadi Rp436,46 miliar, terutama karena membengkaknya utang dagang yang belum jatuh tempo dan utang deposit. Pendapatan nyaris stagnan di Rp27,14 miliar, turun tipis dibanding periode sebelumnya, karena okupansi mall belum mencapai target dan beberapa tenant baru masih dalam proses penyiapan toko (fit out), ditambah pasar sewa apartemen dan perkantoran yang masih lesu. Rugi bersih menyusut menjadi Rp19,76 miliar dari sebelumnya Rp27,23 miliar, yang menurut manajemen berkat efisiensi dan turunnya biaya perawatan peralatan utama. Manajemen memperkirakan rugi sampai akhir Desember 2026 berada di kisaran Rp21 miliar sampai Rp23 miliar.",
+   "Soal okupansi Fairway Nine Mall, ruang yang sudah berstatus tenant beroperasi mencapai 37 persen dari total luas 52.131 meter persegi, sedangkan 4 persen lainnya sedang tahap renovasi. Perseroan menargetkan porsi tenant yang sudah buka naik ke 41 persen pada akhir 2026, dan okupansi keseluruhan mencapai 75 persen pada akhir 2027. Strategi yang ditempuh adalah memperluas kategori penyewa ke retail kesehatan, kecantikan, olahraga, dan makanan minuman, selain fashion, serta memperbanyak acara seperti Hyrox, kompetisi wushu, lari santai, yoga, dan pilates untuk menarik pengunjung. Sebelumnya, Perseroan telah mengumumkan lima calon penyewa baru yakni Cork & Screw, Natural Farm, Just Yoga, fasilitas lapangan badminton dan basket, serta GPIA Sakurael Ministry Church, dan proyek hotel Hyatt Centric yang dirancang dengan 210 kamar dalam enam tipe.",
+   "Dalam sesi tanya jawab, Perseroan juga mengakui masih belum memenuhi ketentuan Otoritas Jasa Keuangan soal saham beredar di publik (free float) minimal 15 persen, dengan masa transisi yang diberikan sampai 31 Maret 2029. Manajemen menyebut tengah menelaah berbagai kemungkinan aksi korporasi untuk memenuhi ketentuan tersebut tanpa melanggar aturan yang berlaku, namun belum ada keputusan konkret yang diumumkan."
   ],
   "fotoAdegan": "Interior of a modern shopping mall atrium with escalators, some empty storefronts, shoppers walking past retail spaces, daytime lighting",
-  "takeaway": "Laporan ini netral bagi BKDP karena isinya sebatas materi presentasi untuk acara Public Expose, bukan angka laba atau arus kas final, jadi belum bisa dibaca sebagai sinyal positif atau negatif yang jelas. Yang tersentuh adalah proyeksi pendapatan sewa Fairway Nine Mall, karena okupansi yang baru 37 persen terisi penuh dengan 30 persen masih kosong berarti potensi uang sewa yang masuk ke kas perusahaan belum maksimal, sementara proyek hotel Hyatt Centric yang 210 kamarnya belum beroperasi berarti dana besar yang sudah ditanam di situ belum menghasilkan pemasukan. Yang perlu dipantau adalah Public Expose itu sendiri pada 17 Desember 2026, saat BKDP dijadwalkan membeberkan laporan keuangan sampai September 2026 dan rencana ekspansi usahanya secara lebih rinci, termasuk kemungkinan kepastian jadwal operasional Hyatt Centric.",
-  "sentimen": "netral",
+  "takeaway": "Laporan ini condong negatif bagi BKDP, karena fakta utamanya adalah penundaan proyek hotel Hyatt Centric dan kebutuhan dana tambahan Rp250 miliar yang skema pendanaannya belum diputuskan, sementara perbaikan rugi bersih yang dicatat perusahaan masih belum menutup besarnya pekerjaan rumah yang tersisa. Yang tersentuh adalah beban utang dan posisi kas Perseroan: total liabilitas sudah naik 4,34 persen menjadi Rp436,46 miliar karena utang dagang dan utang deposit yang membesar, sementara opsi pendanaan hotel lewat pinjaman pemegang saham atau bank sama-sama akan menambah beban utang baru, dan opsi kerja sama dengan investor berpotensi menambah jumlah saham beredar sehingga porsi kepemilikan pemegang saham lama bisa terdilusi. Pendapatan Perseroan juga nyaris tidak tumbuh karena okupansi mall belum sesuai target, meski rugi bersih sedikit mengecil menjadi Rp19,76 miliar. Yang perlu dipantau adalah keputusan skema pendanaan hotel yang mesti jelas sebelum tender pekerjaan struktur dimulai Februari 2027, serta batas transisi pemenuhan syarat free float minimum 15 persen yang jatuh tempo 31 Maret 2029.",
+  "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-17",
-    "acara": "Public Expose Tahunan BKDP tahun buku 2025"
+    "tanggal": "2029-03-31",
+    "acara": "Batas transisi pemenuhan free float minimum 15%"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T20:33:41",
+    "ringkas": "Hasil Public Expose BKDP: proyek hotel Hyatt Centric tertunda, butuh tambahan dana Rp250 miliar, rugi bersih menyusut jadi Rp19,76 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BKDP_E003_ff4ed591-41f4-4dd1-aad4-3b820e5eacf6-20261222203343.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T20:33:41"
  },
  {
   "slug": "rupslb-wico-20-jan-2027-jual-gudang-rp52-m-ke-taka-hydrocore",
@@ -50381,8 +50577,8 @@ var ARTICLES = [
  {
   "slug": "pmthmetd-flmc-investor-futura-living-serap-78-1-juta-saham",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD FLMC: Investor [Futura Living] Serap 78,1 Juta Saham",
-  "deck": "FLMC menerbitkan 78.125.000 saham baru tanpa hak memesan efek terlebih dahulu kepada PT Futura Living Investama di Rp100 per saham untuk menambal ekuitas negatif Rp2,59 miliar.",
+  "title": "RUPSLB FLMC 28 Desember: [PMTHMETD] dan Ubah Anggaran Dasar",
+  "deck": "RUPSLB FLMC pada 28 Desember 2026 akan memutuskan rencana PMTHMETD 78,125 juta saham ke Futura Living Investama di Rp100 per saham sekaligus perubahan Anggaran Dasar untuk mencatatkan modal baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "19 November 2026",
   "isoDate": "2026-11-19T19:26:33",
@@ -50393,25 +50589,35 @@ var ARTICLES = [
    "FLMC",
    "PMTHMETD",
    "RUPSLB",
-   "ekuitas negatif"
+   "Anggaran Dasar"
   ],
   "body": [
-   "PT Falmaco Nonwoven Industri Tbk (FLMC) berencana menerbitkan 78.125.000 saham baru bernilai nominal Rp80 per saham lewat skema Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD). Saham baru itu akan diserap seluruhnya oleh PT Futura Living Investama (FLI) dengan harga pelaksanaan Rp100 per saham. Rencana ini akan dimintakan persetujuan pemegang saham dalam RUPSLB yang dijadwalkan Senin, 28 Desember 2026.",
-   "Perseroan berhak melewati mekanisme hak memesan efek terlebih dahulu karena kondisi keuangannya memenuhi syarat dalam POJK No. 14/2019, yaitu memiliki modal kerja bersih negatif dan liabilitas di atas 80 persen dari aset. Per 30 Juni 2026, total aset FLMC tercatat Rp37,14 miliar berbanding liabilitas Rp39,73 miliar, atau rasio liabilitas terhadap aset 106,98 persen, sehingga ekuitas perusahaan negatif Rp2,59 miliar. Kondisi ini memburuk tajam dibanding ekuitas positif Rp20,66 miliar pada akhir 2025 dan Rp43,48 miliar pada akhir 2024. Karena ekuitas negatif itu pula, Bursa Efek Indonesia telah memasukkan saham FLMC ke dalam Papan Pemantauan Khusus sejak 7 Oktober 2026.",
-   "Kantor Jasa Penilai Publik Areyanti, Zainab dan Rekan menilai 100 persen ekuitas FLMC per 30 Juni 2026 senilai Rp57,31 miliar, atau setara Rp73 per saham, dengan menggabungkan metode diskonto arus kas senilai Rp76,8 miliar dan metode pembanding perusahaan terbuka senilai Rp37,8 miliar, masing masing dengan bobot 50 persen. Dengan acuan itu, harga pelaksanaan Rp100 per saham yang dipatok untuk Futura Living Investama berada sekitar 37 persen di atas nilai wajar hasil penilaian independen tersebut.",
-   "Jika seluruh saham baru terbit, jumlah saham beredar FLMC akan bertambah dari 781,25 juta menjadi 859,375 juta lembar, atau dilusi sekitar 9 persen bagi pemegang saham lama. Di luar rencana ini, Perseroan, Presiden Direktur Rosalina Indra Wirawati, dan Presiden Komisaris Theresia Indrawirawan masih berstatus tergugat dalam perkara perdata di Pengadilan Negeri Jakarta Selatan Nomor 1418/Pdt.G/2025/PN.Jkt.Sel, yang diajukan Michael Rusli terkait perjanjian jual beli 655 juta saham senilai Rp25,5 miliar. Perseroan menegaskan objek gugatan itu adalah saham milik pemegang saham pribadi, bukan aset Perseroan, dan perkara belum diputus."
+   "PT Falmaco Nonwoven Industri Tbk (FLMC) menerbitkan dokumen koreksi atas keterbukaan informasi rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD). Dokumen ini menambahkan satu agenda baru ke RUPSLB yang sudah dijadwalkan Senin, 28 Desember 2026, yaitu persetujuan perubahan Anggaran Dasar Perseroan yang diperlukan untuk mencatatkan tambahan modal dari penerbitan saham baru. Dokumen ini juga menegaskan bahwa Theresia Indra Wirawan, Presiden Komisaris FLMC, berstatus Pengendali Perseroan dengan kepemilikan 308.477.875 saham atau 39,48 persen per 30 November 2026.",
+   "Rencana intinya tidak berubah: FLMC akan menerbitkan 78.125.000 saham baru bernilai nominal Rp80 per saham, seluruhnya diserap PT Futura Living Investama (FLI) dengan harga pelaksanaan Rp100 per saham. Perseroan berhak melewati mekanisme hak memesan efek terlebih dahulu karena memenuhi syarat POJK No. 14/2019, yaitu memiliki modal kerja bersih negatif dan liabilitas di atas 80 persen dari aset.",
+   "Per 30 Juni 2026, total aset FLMC tercatat Rp37,14 miliar berbanding liabilitas Rp39,73 miliar, atau rasio liabilitas terhadap aset 106,98 persen, sehingga ekuitas Perseroan negatif Rp2,59 miliar. Kondisi inilah yang membuat Bursa Efek Indonesia memasukkan saham FLMC ke Papan Pemantauan Khusus sejak 7 Oktober 2026, dan menjadi dasar Perseroan mengajukan PMTHMETD untuk memperbaiki posisi keuangannya.",
+   "KJPP Areyanti, Zainab dan Rekan menilai 100 persen ekuitas FLMC senilai Rp57,31 miliar atau setara Rp73 per saham dalam laporan bertanggal 9 Desember 2026, sehingga harga pelaksanaan Rp100 per saham untuk FLI berada sekitar 37 persen di atas nilai wajar tersebut. Jika seluruh saham baru terbit, jumlah saham beredar FLMC bertambah dari 781,25 juta menjadi 859,375 juta lembar, mendilusi kepemilikan pemegang saham lama sekitar 9,09 persen.",
+   "Susunan pemegang saham FLMC per 30 November 2026 adalah Theresia Indra Wirawan 39,48 persen, Hans Saputra 7,88 persen, Rosalina Indra Wirawati 5,10 persen, Falmaco Pte Ltd 2,89 persen, dan publik di bawah 5 persen sebesar 44,65 persen. Di luar rencana ini, Perseroan, Rosalina Indra Wirawati, dan Theresia Indra Wirawan masih berstatus tergugat dalam perkara perdata Nomor 1418/Pdt.G/2025/PN.Jkt.Sel di Pengadilan Negeri Jakarta Selatan yang diajukan Michael Rusli terkait perjanjian jual beli 655 juta saham senilai Rp25,5 miliar, dan hingga kini belum ada putusan."
   ],
   "fotoAdegan": "Workers monitoring rolls of nonwoven fabric on an industrial production line inside a small Indonesian textile factory",
-  "takeaway": "Laporan ini condong positif karena harga pelaksanaan Rp100 per saham ternyata sekitar 37 persen di atas nilai wajar Rp73 yang dihitung penilai independen, sehingga dana segar yang masuk dari investor baru relatif tidak murah bagi pemegang saham lama. Yang tersentuh adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan, yang per 30 Juni 2026 sudah negatif Rp2,59 miliar sehingga suntikan dana ini memang dibutuhkan untuk menambalnya. Tetap perlu dicermati dilusi, yaitu berkurangnya porsi kepemilikan pemegang saham lama karena jumlah saham beredar bertambah sekitar 9 persen, meski secara nilai tidak merugikan karena harga jualnya di atas nilai wajar. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 28 Desember 2026 yang menentukan apakah pemegang saham menyetujui rencana ini, serta kelanjutan gugatan perdata di Pengadilan Negeri Jakarta Selatan yang belum diputus.",
+  "takeaway": "Rangkaian ini tetap condong positif karena angka inti yang menguntungkan pemegang saham lama tidak berubah: harga pelaksanaan Rp100 per saham masih sekitar 37 persen di atas nilai wajar Rp73 hasil penilai independen, sementara tambahan agenda perubahan Anggaran Dasar hanyalah langkah administratif untuk mencatatkan modal baru, bukan perubahan rencana. Yang tersentuh adalah ekuitas, yaitu selisih aset dan utang Perseroan yang per 30 Juni 2026 masih negatif Rp2,59 miliar sehingga suntikan dana ini tetap dibutuhkan, serta jumlah saham beredar yang akan naik 9,09 persen sehingga porsi kepemilikan pemegang saham lama otomatis mengecil meski tidak dirugikan dari sisi nilai. Dokumen ini juga memastikan Theresia Indra Wirawan tetap memegang kendali Perseroan dengan 39,48 persen saham, jauh di atas ambang 25 persen yang menjadi syarat status Pengendali, sehingga perubahan struktur modal ini tidak mengubah peta kekuasaan di FLMC. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 28 Desember 2026 yang akan memutuskan dua agenda sekaligus, PMTHMETD dan perubahan Anggaran Dasar, serta kelanjutan gugatan perdata di Pengadilan Negeri Jakarta Selatan yang masih berjalan.",
   "sentimen": "positif",
   "peristiwa": "right-issue",
   "judulIdx": "Rencana Perseroan untuk melakukan Penambahan Modal Perseroan Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) serta persetujuan atas perubahan Anggaran Dasar Perseroan sehubungan dengan pe",
   "jadwal": [
    {
     "tanggal": "2026-12-28",
-    "acara": "RUPSLB persetujuan rencana PMTHMETD FLMC"
+    "acara": "RUPSLB: persetujuan PMTHMETD dan perubahan Anggaran Dasar FLMC"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T20:25:12",
+    "ringkas": "Dokumen koreksi menambah agenda perubahan Anggaran Dasar di RUPSLB dan memastikan status pengendali Theresia Indra Wirawan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FLMC_E019_c65e8a3f-dd96-4de9-9cef-d90f3354b442-20261222202514.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Rencana Perseroan untuk melakukan Penambahan Modal Perseroan Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu (PMTHMETD) serta persetujuan atas perubahan Anggaran Dasar Perseroan"
+   }
+  ],
+  "diperbarui": "2026-12-22T20:25:12"
  },
  {
   "slug": "rupslb-flmc-28-desember-jadwal-dps-3-desember-panggilan-4-desember",
@@ -98245,8 +98451,8 @@ var ARTICLES = [
  {
   "slug": "adhi-rupslb-bahas-divestasi-saham-jasamarga-jogja-solo",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ADHI Diundur ke 4 Desember: [Divestasi] JMJ Tetap Diagendakan",
-  "deck": "RUPSLB Adhi Karya diundur dari 13 November menjadi Jumat, 4 Desember 2026, dengan agenda tetap: divestasi saham di Jasamarga Jogja Solo dan perubahan penggunaan dana rights issue II.",
+  "title": "RUPSLB ADHI Mundur ke 28 Desember: [Ganti Direksi] Gantikan Agenda JMJ",
+  "deck": "RUPSLB ADHI yang sempat dijadwalkan 4 Desember mundur lagi ke 28 Desember 2026, dengan agenda baru pergantian direksi, sementara agenda divestasi JMJ hilang dari pemanggilan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 Oktober 2026",
   "isoDate": "2026-10-22T22:30:49",
@@ -98256,17 +98462,17 @@ var ARTICLES = [
   "tags": [
    "ADHI",
    "RUPSLB",
-   "Jasamarga Jogja Solo",
-   "rights issue"
+   "Rights Issue",
+   "Pergantian Direksi"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk mengubah jadwal Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang semula ditetapkan Jumat, 13 November 2026, menjadi Jumat, 4 Desember 2026, pukul 14.00 WIB, di lokasi yang sama, ADHI Tower Lantai 16, Jalan MT Haryono Kavling 27, Cawang, Jakarta Timur. Pemanggilan ulang ini diumumkan 12 November 2026 dan juga mengubah tanggal pencatatan pemegang saham yang berhak hadir, dari semula 21 Oktober 2026 menjadi Rabu, 11 November 2026 pukul 16.00 WIB.",
-   "Dua agenda rapat tidak berubah. Pertama, persetujuan rencana divestasi kepemilikan ADHI di PT Jasamarga Jogja Solo (JMJ), pengelola ruas tol Jogja-Solo. Dokumen pemanggilan ulang ini menambahkan rincian baru: transaksi ini sebenarnya dikecualikan dari kewajiban persetujuan RUPS menurut aturan transaksi material OJK karena termasuk restrukturisasi perusahaan negara, tetapi tetap wajib disetujui RUPS karena diwajibkan oleh Pasal 12 ayat 11 Anggaran Dasar ADHI sendiri. Keputusan ini butuh suara setuju lebih dari tiga perempat pemegang saham berhak suara yang hadir.",
-   "Agenda kedua tetap meminta persetujuan mengubah rencana penggunaan dana hasil rights issue kedua (PMHMETD II), dengan nilai perubahan di atas 10 persen dari total dana hasil penawaran umum dan berbeda dari rencana semula di prospektus, sesuai POJK 40/2025. Ambang persetujuannya lebih dari separuh saham berhak suara yang hadir. Dokumen ini masih belum merinci besaran dana yang dialihkan maupun tujuan penggunaan barunya.",
-   "Batas waktu pemegang saham memberi kuasa, baik lewat sistem elektronik eASY.KSEI maupun surat kuasa fisik ke biro administrasi efek PT Datindo Entrycom di Jalan Hayam Wuruk Nomor 28 Jakarta, ikut bergeser dari semula Kamis, 12 November 2026 pukul 12.00 WIB menjadi Kamis, 3 Desember 2026 pukul 12.00 WIB. Bahan rapat tetap tersedia di situs web ADHI sejak tanggal pemanggilan ulang ini sampai hari pelaksanaan RUPSLB."
+   "PT Adhi Karya (Persero) Tbk mengubah lagi jadwal Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) Tahun 2026, kali ini mundur dari Jumat, 4 Desember 2026, menjadi Senin, 28 Desember 2026, pukul 10.00 WIB, di lokasi yang sama, ADHI Tower Lantai 16, Jalan MT Haryono Kavling 27, Cawang, Jakarta Timur. Perubahan ini tercantum dalam surat ralat (koreksi) bernomor SD-050/COR/XII/2026 yang terbit 22 Desember 2026, mengoreksi surat pemanggilan ulang sebelumnya, SD-038/COR/XII/2026 tanggal 2 Desember 2026. Koreksi ini sendiri tidak mengubah tanggal maupun agenda rapat, hanya melengkapi penjelasan syarat dan ambang suara untuk tiap agenda.",
+   "Rapat kali ini membawa agenda yang berbeda dari yang sebelumnya diberitakan. Pertama, persetujuan perubahan rencana penggunaan dana hasil Penawaran Umum Terbatas dengan Hak Memesan Efek Terlebih Dahulu kedua (PMHMETD II atau rights issue kedua), karena nilai perubahan rencana itu di atas 10 persen dari total dana hasil penawaran dan berbeda dari yang tertulis di prospektus, sesuai Pasal 16 ayat 1 huruf a POJK 40/2025. Kedua, persetujuan perubahan susunan direksi perseroan, yang menurut anggaran dasar ADHI perlu dihadiri dan disetujui oleh pemegang Saham Seri A Dwiwarna, yaitu satu saham khusus milik pemerintah yang memberi hak veto di perusahaan pelat merah seperti ADHI. Kedua agenda ini butuh suara setuju dari pemegang saham yang mewakili lebih dari separuh total saham berhak suara yang hadir. Agenda divestasi saham ADHI di PT Jasamarga Jogja Solo (JMJ), pengelola ruas tol Jogja-Solo, yang sebelumnya diagendakan berbarengan dengan perubahan dana rights issue untuk RUPSLB 4 Desember, tidak lagi tercantum dalam pemanggilan rapat 28 Desember ini.",
+   "RUPSLB ini sudah tiga kali berubah jadwal. Semula ditetapkan 13 November 2026, lalu diundur ke 4 Desember 2026 dengan agenda divestasi JMJ dan perubahan dana rights issue, dan kini diundur lagi ke 28 Desember 2026 lewat surat pemanggilan ulang 2 Desember 2026, dengan agenda yang berubah seperti disebut di atas. Dokumen yang diterima redaksi tidak menjelaskan alasan pergeseran agenda ini maupun nasib lanjutan dari rencana divestasi JMJ.",
+   "Pemegang saham yang berhak hadir adalah yang namanya tercatat di Daftar Pemegang Saham ADHI atau pemilik saham di penitipan kolektif KSEI pada penutupan perdagangan Selasa, 1 Desember 2026, pukul 16.00 WIB. Pemberian kuasa, baik lewat sistem elektronik eASY.KSEI maupun surat kuasa fisik yang dikirim ke Biro Administrasi Efek PT Datindo Entrycom, paling lambat Rabu, 23 Desember 2026, pukul 12.00 WIB. Bahan rapat tersedia di situs web ADHI sejak tanggal pemanggilan ini sampai hari pelaksanaan RUPSLB."
   ],
   "fotoAdegan": "Elevated toll road stretching through green countryside with light vehicle traffic, soft morning haze over central Java.",
-  "takeaway": "Laporan ini netral karena mundurnya RUPSLB sebulan lebih tidak mengubah substansi dua agenda yang akan dimintakan persetujuan, hanya memperpanjang waktu tunggu pemegang saham untuk tahu nilai dan dampaknya. Pos yang tersentuh tetap sama seperti sebelumnya: ekuitas ADHI akan berkurang begitu saham di Jasamarga Jogja Solo benar dijual karena aset penyertaan modal itu hilang dari buku perseroan, sementara arus kas dan beban bunga bisa ikut terbantu kalau hasil penjualan dipakai melunasi utang. Dokumen baru juga mengoreksi dasar hukumnya: divestasi JMJ ternyata dikecualikan dari kewajiban persetujuan RUPS menurut aturan transaksi material OJK karena ini transaksi restrukturisasi perusahaan negara, tapi tetap wajib disetujui RUPS karena diwajibkan anggaran dasar ADHI sendiri, bukan oleh OJK. Yang perlu dipantau adalah pelaksanaan RUPSLB baru pada Jumat, 4 Desember 2026, serta tenggat pemberian kuasa pada Kamis, 3 Desember 2026 pukul 12.00 WIB, karena hasil pemungutan suara dua agenda itu yang akan menentukan harga jual saham JMJ dan arah baru dana rights issue.",
+  "takeaway": "Pembaruan ini netral karena yang berubah bersifat prosedural, yaitu jadwal rapat dan penjelasan syarat kuorum, bukan soal besaran uang atau kinerja bisnis ADHI itu sendiri, meskipun hilangnya agenda divestasi saham Jasamarga Jogja Solo dari pemanggilan kali ini pantas dicermati karena agenda itu sebelumnya berpotensi mengurangi aset penyertaan modal ADHI sekaligus menambah kas untuk membayar utang. Pos yang tersentuh langsung adalah penggunaan dana hasil rights issue kedua, karena RUPSLB ini yang akan menentukan ke mana dana itu dialihkan setelah rencana awal di prospektus tidak lagi dipakai, sementara agenda baru soal pergantian direksi menyangkut tata kelola perusahaan dan perlu restu dari pemegang Saham Seri A Dwiwarna, saham khusus milik pemerintah yang punya hak veto di BUMN seperti ADHI. Dokumen ini tidak menyebut nilai dana yang akan dialihkan maupun nama direksi yang diganti, sehingga dampaknya ke laporan keuangan ADHI belum bisa diukur dari sini. Yang perlu dipantau adalah pelaksanaan RUPSLB pada Senin, 28 Desember 2026, batas akhir pemberian kuasa pada Rabu, 23 Desember 2026 pukul 12.00 WIB, dan apakah agenda divestasi JMJ yang hilang dari pemanggilan ini akan diajukan lagi di rapat berikutnya.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -98274,20 +98480,26 @@ var ARTICLES = [
     "ringkas": "RUPSLB ADHI diundur dari 13 November ke 4 Desember 2026, dengan tanggal pencatatan pemegang saham baru 11 November 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/9c448051b5_d34a6ddebe.pdf",
     "judulIdx": "Perubahan Jadwal Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-22T20:01:36",
+    "ringkas": "RUPSLB ADHI mundur lagi ke 28 Desember, agenda kini soal pergantian direksi dan dana rights issue, sementara agenda divestasi JMJ hilang dari pemanggilan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADHI_E002_2a0fc617-432f-4ef8-8e9f-8bd31a6cd638-20261222200138.pdf",
+    "judulIdx": "Pemberitahuan Perubahan Jadwal, Mata Acara, dan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-12T23:50:50",
+  "diperbarui": "2026-12-22T20:01:36",
   "jadwal": [
    {
-    "tanggal": "2026-11-11",
+    "tanggal": "2026-12-01",
     "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB (recording date)"
    },
    {
-    "tanggal": "2026-12-03",
+    "tanggal": "2026-12-23",
     "acara": "Batas akhir pemberian kuasa lewat eASY.KSEI atau ke BAE Datindo Entrycom"
    },
    {
-    "tanggal": "2026-12-04",
+    "tanggal": "2026-12-28",
     "acara": "Pelaksanaan RUPSLB baru di ADHI Tower, Jakarta"
    }
   ],
@@ -120981,8 +121193,8 @@ var ARTICLES = [
  {
   "slug": "adhi-alihkan-rp378-7-miliar-dana-right-issue-ke-modal-kerja",
   "category": "Aksi Korporasi",
-  "title": "ADHI Alihkan Rp378,7 Miliar Dana Right Issue ke [Modal Kerja]",
-  "deck": "Perseroan mengalihkan sisa dana rights issue 2022 senilai Rp378,69 miliar dari setoran modal ke anak usaha tol menjadi modal kerja, menyusul kebijakan perampingan BUMN.",
+  "title": "Right Issue ADHI: [Koreksi] Realisasi Dana Mundur ke Kuartal II 2027",
+  "deck": "Adhi Karya mengoreksi rencana penggunaan sisa dana rights issue 2022 senilai Rp378,69 miliar, memundurkan target realisasi modal kerja dari kuartal IV 2026 menjadi kuartal II 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Oktober 2026",
   "isoDate": "2026-10-07T21:33:02",
@@ -120991,18 +121203,29 @@ var ARTICLES = [
   "emiten": "ADHI",
   "tags": [
    "ADHI",
-   "Adhi Karya",
-   "rights issue",
-   "modal kerja"
+   "right issue",
+   "modal kerja",
+   "BUMN"
   ],
   "body": [
-   "PT Adhi Karya (Persero) Tbk mengajukan perubahan rencana penggunaan dana hasil Penawaran Umum Terbatas II dengan Hak Memesan Efek Terlebih Dahulu (PMHMETD II) yang diterbitkan pada 2022 senilai Rp2,65 triliun. Dana itu awalnya seluruhnya dialokasikan untuk setoran modal ke anak usaha di bidang investasi, yaitu PT Jasamarga Jogja Solo untuk tol Solo-Yogyakarta-YIA Kulonprogo, PT Jasamarga Jogja Bawen untuk tol Yogyakarta-Bawen, PT Karian Water Services untuk proyek SPAM Karian-Timur, PT Jalintim Adhi Abipraya, serta investasi di bidang pengolahan limbah dan jalan tol. Berdasarkan laporan realisasi dana ke Otoritas Jasa Keuangan per 30 Juni 2026, tersisa dana Rp378,69 miliar yang belum terpakai.",
-   "Mengacu pada Instruksi Presiden Nomor 7 Tahun 2025 tentang percepatan penataan BUMN, Adhi Karya memutuskan tidak lagi menambah setoran modal ke entitas investasi dan mengalihkan dana tersebut menjadi modal kerja perseroan. Alokasi ke PT Jasamarga Jogja Solo dipangkas dari rencana Rp2,005 triliun menjadi Rp1,683 triliun, ke PT Jasamarga Jogja Bawen dari Rp535 miliar menjadi Rp532,19 miliar, ke PT Jalintim Adhi Abipraya dari Rp70 miliar menjadi Rp54,32 miliar, dan ke investasi pengolahan limbah dan jalan tol dari Rp41,5 miliar menjadi Rp2,69 miliar. Selisih dari pemangkasan itu, totalnya Rp378,69 miliar, dialihkan untuk mendukung penyelesaian proyek carry over berupa pembelian material konstruksi, pembayaran tenaga kerja dan subkontraktor, serta mobilisasi peralatan, dengan rencana penggunaan sejak disetujui RUPSLB sampai kuartal IV 2026.",
-   "Perseroan menegaskan belum ada kesepakatan perjanjian terkait modal kerja ini saat keterbukaan informasi disampaikan, dan tidak ada transaksi dengan pihak berafiliasi dalam perubahan ini. Persetujuan perubahan penggunaan dana akan dimintakan dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 13 November 2026 pukul 14.00 WIB di ADHI Tower, Cawang, Jakarta Timur, bersamaan dengan agenda persetujuan transaksi material rencana divestasi saham ADHI di PT Jasamarga Jogja Solo. Pemegang saham yang berhak hadir adalah yang tercatat dalam daftar pemegang saham pada 21 Oktober 2026."
+   "PT Adhi Karya (Persero) Tbk mengoreksi keterbukaan informasi perubahan penggunaan dana rights issue yang disampaikan pada 7 Oktober 2026. Dalam surat koreksi bernomor SD-049/COR/XII/2026 tertanggal 22 Desember 2026, perseroan memundurkan jangka waktu penggunaan sisa dana Rp378,69 miliar dari hasil Penawaran Umum Terbatas II (PMHMETD II) tahun 2022, yang semula ditargetkan selesai pada kuartal IV 2026, menjadi berlangsung sampai kuartal II 2027.",
+   "Dana Rp378,69 miliar itu adalah sisa dari total dana rights issue 2022 senilai Rp2,65 triliun yang semula seluruhnya dialokasikan untuk setoran modal ke anak usaha di bidang investasi, yaitu PT Jasamarga Jogja Solo untuk tol Solo-Yogyakarta-YIA Kulonprogo, PT Jasamarga Jogja Bawen untuk tol Yogyakarta-Bawen, PT Karian Water Services untuk proyek SPAM Karian-Timur, PT Jalintim Adhi Abipraya, serta investasi pengolahan limbah dan jalan tol. Mengacu pada Instruksi Presiden Nomor 7 Tahun 2025 tentang percepatan penataan BUMN, perseroan memutuskan tidak lagi menambah setoran modal ke entitas investasi tersebut. Alokasi ke Jasamarga Jogja Solo dipangkas dari Rp2,005 triliun menjadi Rp1,683 triliun, ke Jasamarga Jogja Bawen dari Rp535 miliar menjadi Rp532,19 miliar, ke Jalintim Adhi Abipraya dari Rp70 miliar menjadi Rp54,32 miliar, dan ke investasi limbah serta jalan tol dari Rp41,5 miliar menjadi Rp2,69 miliar, dengan selisihnya dialihkan menjadi modal kerja untuk proyek carry over berupa pembelian material konstruksi, pembayaran tenaga kerja dan subkontraktor, serta mobilisasi peralatan.",
+   "Perubahan penggunaan dana ini dimintakan persetujuannya dalam RUPSLB pada 13 November 2026, bersamaan dengan agenda persetujuan rencana divestasi saham ADHI di PT Jasamarga Jogja Solo. Perseroan sebelumnya menetapkan target realisasi penggunaan dana paling lambat 18 Desember 2026, mengacu pada laporan realisasi dana ke Otoritas Jasa Keuangan per 30 Juni 2026, namun tenggat itulah yang kini dimundurkan menjadi kuartal II 2027 melalui surat koreksi ini.",
+   "Perseroan menegaskan dana tetap digunakan untuk tujuan yang sama, yaitu mendukung penyelesaian proyek carry over, mempercepat konversi dana proyek menjadi kas, dan menjaga ketahanan likuiditas perseroan terhadap jeda waktu antara pengeluaran proyek dan penerimaan tagihan."
   ],
   "fotoAdegan": "Construction workers moving steel rebar and cement bags at a toll road construction site, cranes in the background, overcast sky",
-  "takeaway": "Saya menilai laporan ini condong positif bagi ADHI, karena dana yang tadinya terkunci untuk setoran modal jangka panjang ke anak usaha tol justru dialihkan menjadi modal kerja yang bisa langsung dipakai menyelesaikan proyek konstruksi yang sedang berjalan. Pos yang tersentuh adalah arus kas perseroan, sebab modal kerja berfungsi sebagai dana penyambung antara pengeluaran proyek, seperti membeli material dan membayar subkontraktor, dengan penerimaan uang setelah tagihan proyek dibayar oleh pemberi kerja, sehingga jeda waktu itu tidak mengganggu operasional. Karena ini hanya realokasi dana rights issue lama, bukan penerbitan saham baru, jumlah saham beredar dan laba per saham pemegang saham tidak berubah akibat keputusan ini. Perubahan alokasi ke anak usaha tol itu juga sejalan dengan rencana ADHI melepas sahamnya di PT Jasamarga Jogja Solo yang sudah diberitakan sebelumnya, jadi lebih masuk akal bila ADHI mengurangi suntikan modal ke sana. Yang perlu dipantau adalah hasil RUPSLB pada 13 November 2026 pukul 14.00 WIB, yang akan memutuskan sekaligus persetujuan divestasi saham Jasamarga Jogja Solo dan perubahan penggunaan dana ini.",
-  "sentimen": "positif"
+  "takeaway": "Saya menilai koreksi ini netral bagi ADHI, karena besaran dana Rp378,69 miliar dan peruntukannya sebagai modal kerja proyek carry over tidak berubah, yang bergeser hanya jangka waktu penggunaannya dari target kuartal IV 2026 menjadi kuartal II 2027, sehingga ini lebih mencerminkan penyesuaian jadwal administratif ketimbang perbaikan atau perburukan fundamental. Pos yang tersentuh adalah arus kas, karena mundurnya tenggat berarti manfaat percepatan konversi dana proyek menjadi kas, yang dijanjikan dalam rencana awal, ikut tertunda, sementara jumlah saham beredar dan laba per saham pemegang saham tidak berubah karena ini hanya realokasi dana lama, bukan penerbitan saham baru. Yang perlu dipantau berikutnya adalah realisasi penggunaan dana sampai tenggat baru di kuartal II 2027, serta kelanjutan agenda RUPSLB 13 November 2026 yang juga mencakup rencana divestasi saham ADHI di PT Jasamarga Jogja Solo.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T20:18:11",
+    "ringkas": "ADHI memundurkan target realisasi penggunaan sisa dana rights issue Rp378,69 miliar dari kuartal IV 2026 menjadi kuartal II 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADHI_E019_5e8fa6d5-26a1-4086-8220-57d38ac3c22e-20261222201813.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Perubahan Penggunaan Dana Hasil Penawaran Umum Terbatas melalui Penambahan Modal dengan Memberikan Hak Memesan Efek Terlebih Dahulu II (&#34;PMHMETD II&#34;) (KOREKSI)"
+   }
+  ],
+  "diperbarui": "2026-12-22T20:18:11",
+  "peristiwa": "right-issue"
  },
  {
   "slug": "mdka-pefindo-pertahankan-rating-ida-utang-turun-tajam",

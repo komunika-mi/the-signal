@@ -3,6 +3,59 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-458-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.458.000 per Gram",
+  "deck": "Harga emas Antam tak bergerak dari kemarin, tetap Rp2.458.000 per gram, sementara harga buyback juga stagnan di Rp2.187.000 per gram.",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-458-000-per-gram.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T09:02:14+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484930-harga-emas-antam-hari-ini-22-desember-2026-tak-bergerak-tetap-di-angka-rp2458000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada 22 Desember 2026 tidak mengalami perubahan dibandingkan sehari sebelumnya, tetap bertahan di angka Rp2.458.000 per gram menurut data resmi laman Logam Mulia. Stagnasi ini penting bagi siapa pun yang berencana membeli atau menjual emas fisik dalam waktu dekat, karena berarti tidak ada peluang mendapatkan harga lebih murah atau lebih mahal dibanding hari sebelumnya.",
+   "Harga beli kembali atau buyback emas Antam juga tidak bergerak, tetap berada di Rp2.187.000 per gram, sama seperti posisi 21 Desember 2026. Dengan demikian, selisih antara harga jual dan harga buyback saat ini sekitar Rp271.000 per gram, angka yang mencerminkan potensi kerugian bagi pembeli yang membeli lalu langsung menjualnya kembali dalam waktu singkat. Pengelola Logam Mulia juga mengingatkan bahwa harga ini sewaktu-waktu bisa berubah mengikuti pergerakan harga emas dunia.",
+   "Dari sisi pajak, transaksi buyback dengan nilai di atas Rp10 juta akan dipotong PPh Pasal 22 sebesar 1,5 persen dari total nilai transaksi saat pencairan. Sementara itu, pembelian emas baru dikenakan PPh sebesar 0,25 persen dari harga dasar yang tercantum di laman resmi. Kedua ketentuan pajak ini berlaku sama seperti hari-hari sebelumnya dan tidak mengalami perubahan."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars being weighed on a scale inside a jewelry shop counter, warm indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini sebenarnya nihil, harga jual Antam bertahan di Rp2.458.000 per gram dan harga buyback di Rp2.187.000 per gram, persis sama dengan sehari sebelumnya. Yang terdampak adalah siapa pun yang bertransaksi emas batangan hari ini, baik pembeli yang kena pajak 0,25 persen dari harga dasar maupun penjual yang kena pajak 1,5 persen jika nilai transaksinya di atas Rp10 juta. Selisih sekitar Rp271.000 per gram antara harga jual dan buyback berarti siapa pun yang membeli lalu langsung menjual kembali otomatis merugi sebesar selisih itu, belum termasuk pajak. Data ini tidak menyebutkan pergerakan harga emas dunia hari ini, jadi belum bisa dipastikan apakah stagnasi dua hari berturut-turut ini karena pasar global memang sedang datar atau cuma jeda sesaat, dan itu baru akan terlihat dari pembaruan harga Logam Mulia besok.",
+  "imageV": "mxy3k1g8"
+ },
+ {
+  "slug": "harga-pangan-jelang-natal-telur-rp30-600-per-kg",
+  "category": "Makroekonomi",
+  "title": "Harga Pangan Jelang Natal, Telur [Rp30.600] per Kg",
+  "deck": "PIHPS Nasional Bank Indonesia mencatat harga telur ayam ras Rp30.600 dan bawang merah Rp42.500 per kilogram pada 22 Desember 2026, jelang Natal.",
+  "image": "assets/img/harga-pangan-jelang-natal-telur-rp30-600-per-kg.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T08:47:45+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484927-harga-pangan-hari-ini-22-desember-2026-jelang-natal-telur-rp30600-per-kilogram-hingga-bawang-merah-rp42500-per-kilogram",
+  "tags": [
+   "harga pangan",
+   "PIHPS",
+   "Natal 2026",
+   "harga telur"
+  ],
+  "body": [
+   "Pusat Informasi Harga Pangan Strategis (PIHPS) Nasional yang dikelola Bank Indonesia mempublikasikan data harga pangan untuk 22 Desember 2026. Menjelang Natal, periode yang biasanya ditandai kenaikan permintaan bahan pokok, harga telur ayam ras tercatat Rp30.600 per kilogram, sementara bawang merah berada di Rp42.500 per kilogram. Data semacam ini menjadi acuan harian bagi pedagang dan rumah tangga untuk membandingkan harga di pasar masing-masing menjelang hari besar.",
+   "Untuk komoditas bumbu lainnya, bawang putih tercatat Rp38.450 per kilogram. Harga cabai bervariasi menurut jenisnya: cabai merah besar Rp81.850 per kilogram, cabai merah keriting Rp96.650 per kilogram, cabai rawit hijau Rp74.800 per kilogram, dan cabai rawit merah menjadi yang termahal di antara jenis cabai dengan harga Rp105.350 per kilogram.",
+   "Di kelompok beras, kualitas bawah I tercatat Rp15.100 per kilogram dan kualitas bawah II Rp14.900 per kilogram. Beras kualitas medium I berada di Rp16.850 per kilogram dan medium II Rp16.650 per kilogram, sedangkan kualitas super I Rp18.200 per kilogram dan super II Rp17.700 per kilogram.",
+   "Harga daging ayam ras segar berada di Rp41.250 per kilogram, daging sapi kualitas I Rp153.650 per kilogram, dan daging sapi kualitas II Rp144.650 per kilogram. Gula pasir kualitas premium tercatat Rp20.800 per kilogram dan gula pasir lokal Rp19.850 per kilogram, sementara minyak goreng curah Rp20.200 per liter, minyak goreng kemasan bermerek I Rp24.250 per liter, dan kemasan bermerek II Rp23.550 per liter."
+  ],
+  "fotoAdegan": "Wet market stall piled with trays of eggs, red onions, and assorted chili peppers, a vendor arranging produce in morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2024/09/30/66f9fa91d2cc9-ilustrasi-telur_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Data PIHPS hari ini hanya memotret harga pada satu titik waktu, tanpa angka pembanding dari minggu atau bulan sebelumnya, sehingga belum bisa dipastikan apakah harga telur, cabai, dan bawang ini sedang naik, turun, atau stabil menjelang Natal. Yang jelas terdampak adalah rumah tangga yang berbelanja kebutuhan masak untuk perayaan, serta pedagang pasar yang biasanya menyesuaikan stok saat permintaan musiman meningkat. Untuk membaca apakah ini bagian dari pola kenaikan harga pangan jelang hari besar seperti biasa terjadi, dibutuhkan data pembanding dari pekan-pekan sebelumnya atau rilis Badan Pangan Nasional soal ketersediaan stok akhir tahun. Sampai data pembanding itu tersedia, angka-angka ini baru berguna sebagai acuan harga hari ini, bukan sebagai sinyal arah harga ke depan.",
+  "imageV": "mxy3k1t5"
+ },
+ {
   "slug": "runs-direksi-suhartono-jual-6-66-juta-saham-hak-suara-0-61",
   "category": "Aksi Korporasi",
   "title": "RUNS: Direksi Suhartono [Jual] 6,66 Juta Saham, Hak Suara 0,61%",
@@ -83,7 +136,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan main KEK, melainkan tolok ukur keberhasilannya: pemerintah mulai menegaskan bahwa capaian Rp382,1 triliun investasi dan 330 ribu pekerja di 25 kawasan belum cukup, harus dibarengi kenaikan ekspor dan kualitas lapangan kerja. Pihak yang langsung terdampak adalah investor dan pengelola 18 KEK di luar Jawa, serta pelaku UMKM di sekitar kawasan yang didorong masuk rantai pasok. Arahnya tampak menuju dua jalur sekaligus, yaitu mempercepat realisasi kawasan yang sudah ada dan membuka pasar baru lewat perjanjian dagang dengan Uni Eropa yang efektif 1 Januari 2027 serta perubahan perjanjian dagang dengan Amerika Serikat yang diteken 15 Desember 2026. Yang akan menunjukkan apakah dorongan ini membuahkan hasil atau sekadar target di atas kertas adalah data realisasi investasi KEK pada triwulan I-2027, setelah perjanjian dengan Uni Eropa itu resmi berjalan.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",

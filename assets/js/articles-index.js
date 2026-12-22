@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-458-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.458.000 per Gram",
+  "deck": "Harga emas Antam tak bergerak dari kemarin, tetap Rp2.458.000 per gram, sementara harga buyback juga stagnan di Rp2.187.000 per gram.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-458-000-per-gram.jpg",
+  "imageV": "mxy3k1g8",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484930-harga-emas-antam-hari-ini-22-desember-2026-tak-bergerak-tetap-di-angka-rp2458000-per-gram"
+ },
+ {
+  "slug": "harga-pangan-jelang-natal-telur-rp30-600-per-kg",
+  "category": "Makroekonomi",
+  "title": "Harga Pangan Jelang Natal, Telur [Rp30.600] per Kg",
+  "deck": "PIHPS Nasional Bank Indonesia mencatat harga telur ayam ras Rp30.600 dan bawang merah Rp42.500 per kilogram pada 22 Desember 2026, jelang Natal.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/harga-pangan-jelang-natal-telur-rp30-600-per-kg.jpg",
+  "imageV": "mxy3k1t5",
+  "tags": [
+   "harga pangan",
+   "PIHPS",
+   "Natal 2026",
+   "harga telur"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/484927-harga-pangan-hari-ini-22-desember-2026-jelang-natal-telur-rp30600-per-kilogram-hingga-bawang-merah-rp42500-per-kilogram"
+ },
+ {
   "slug": "runs-direksi-suhartono-jual-6-66-juta-saham-hak-suara-0-61",
   "category": "Aksi Korporasi",
   "title": "RUNS: Direksi Suhartono [Jual] 6,66 Juta Saham, Hak Suara 0,61%",
@@ -6482,38 +6516,6 @@ var ARTICLES = [
    "pasar modal"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MAPI_E001_5add192a-205d-4bd2-8f8a-2fe80b274481-20261214105708.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "arko-direksi-tambah-1-51-juta-saham-hak-suara-ke-0-61",
-  "category": "Aksi Korporasi",
-  "title": "ARKO: Direksi [Tambah] 1,51 Juta Saham, Hak Suara ke 0,61%",
-  "deck": "Direksi Arkora Hydro, Aldo Henry Artoko, membeli 1.513.300 saham ARKO pada 9-11 Desember 2026, mengangkat hak suaranya dari 0,56% menjadi 0,61%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARKO",
-   "Arkora Hydro",
-   "laporan kepemilikan saham",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-0200-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "akpi-komisaris-henry-liem-jual-994-000-saham-suara-jadi-0-047",
-  "category": "Aksi Korporasi",
-  "title": "AKPI: Komisaris Henry Liem [Jual] 994.000 Saham, Suara Jadi 0,047%",
-  "deck": "Komisaris AKPI Henry Liem menjual 994.000 saham pada 11 Desember 2026, memangkas kepemilikannya dari 1,28 juta menjadi 288.359 lembar.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AKPI",
-   "Argha Karya Prima Industry",
-   "kepemilikan saham",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8268-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

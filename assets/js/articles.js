@@ -90,7 +90,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret ada dua: progres aksesi OECD sudah 80 persen pada tahap pengumpulan informasi dari rangkaian proses yang melibatkan 25 komite dan lebih dari 64 kementerian/lembaga, termasuk revisi tiga undang-undang sekaligus, yaitu UU Statistik, UU Anti-Suap/Anti-Korupsi/Anti-Dumping, dan UU Persaingan Usaha. Bersamaan dengan itu, tarif ekspor ke Uni Eropa yang selama ini 12 sampai 17 persen akan turun jadi 0 persen mulai 1 Januari 2027 lewat IEU-CEPA, sehingga yang paling terasa dampaknya adalah eksportir barang seperti produk garmen yang selama ini kalah bersaing dari negara pesaing yang sudah lebih dulu punya perjanjian dagang serupa. Arahnya terlihat jelas: pemerintah mempercepat integrasi Indonesia ke pasar dan standar internasional lewat dua jalur sekaligus, yaitu perjanjian dagang dan keanggotaan OECD, dengan konsekuensi perubahan aturan domestik yang tidak kecil. Yang akan menentukan apakah momentum ini benar berlanjut adalah tahap aksesi OECD berikutnya setelah pengumpulan informasi selesai, serta apakah revisi tiga undang-undang tadi benar diajukan dan dibahas di DPR.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "ekspor-batu-bara-sawit-dan-besi-wajib-lewat-portal-baru",

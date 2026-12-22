@@ -5,6 +5,53 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
+  "category": "Aksi Korporasi",
+  "title": "KKGI Rp129 Miliar: [Transaksi Afiliasi] Sewa PLTS ke PTS 15 Tahun",
+  "deck": "KHE, anak usaha KKGI, menyewakan pembangkit surya ke PT Prakarsa Tani Sejati senilai Rp86,82 miliar selama 15 tahun, dibiayai pinjaman Rp17,5 miliar dari PTS sendiri.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KKGI",
+   "transaksi afiliasi",
+   "PLTS",
+   "Khatulistiwa Hidro Energi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KKGI_E025A_2817fe26-3dd5-481f-a65c-252779fc79aa-20261222103045.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-kias-28-januari-2027-jadwal-ditetapkan-agenda-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KIAS 28 Januari 2027: [Jadwal] Ditetapkan, Agenda Menyusul",
+  "deck": "KIAS menjadwalkan RUPSLB pada 28 Januari 2027, pemegang saham berhak hadir adalah yang tercatat per 4 Januari 2027. Agenda rapat belum diumumkan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KIAS",
+   "RUPSLB",
+   "Keramika Indonesia Assosiasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KIAS_E001_024be089-40fc-4df2-b98a-041743741a71-20261222100930.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bltz-28-januari-2027-jadwal-ditetapkan-dps-4-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BLTZ 28 Januari 2027: [Jadwal] Ditetapkan, DPS 4 Januari",
+  "deck": "Graha Layar Prima (BLTZ) menjadwalkan RUPSLB 28 Januari 2027, dengan tanggal pencatatan pemegang saham 4 Januari dan batas usulan agenda 30 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BLTZ",
+   "RUPSLB",
+   "Graha Layar Prima",
+   "CGV"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BLTZ_E001_3969774b-0a2a-4a60-a373-3cd3f158eb09-20261222094109.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-emas-antam-stagnan-di-rp2-458-000-per-gram",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Stagnan] di Rp2.458.000 per Gram",
@@ -4947,15 +4994,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-atap-proyeksi-pendapatan-2027-naik-70",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ATAP: [Proyeksi] Pendapatan 2027 Naik 70%",
-  "deck": "Materi public expose tahunan ATAP memproyeksikan pendapatan 2027 Rp34,62 miliar, naik 70 persen, ditopang sejumlah klaster perumahan baru.",
+  "title": "Public Expose ATAP 18 Desember: [Pendapatan] 9 Bulan Turun 12,7%",
+  "deck": "Public expose ATAP yang digelar 18 Desember 2026 mengungkap pendapatan sembilan bulan pertama 2026 turun 12,7 persen secara tahunan menjadi Rp16,06 miliar, meski proyeksi 2027 tetap ditargetkan naik 70 persen.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "ATAP",
+   "Public Expose",
    "Trimitra Prawara Goldland",
-   "public expose",
-   "properti"
+   "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATAP_E003_a209f6db-7050-4cfa-92e4-1c199bd4d05a-20261215175351.pdf",
   "sourceLabel": "IDX"
@@ -6466,56 +6513,5 @@ var ARTICLES = [
   "kreditFoto": "Perum BULOG",
   "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-hadir-untuk-papua-satukan-kepedulian-di-9-kota-indonesia/",
   "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena",
-  "category": "BUMN",
-  "title": "BULOG Kirim Bantuan Pangan ke Dapur Umum [Wamena]",
-  "deck": "Perum BULOG mengirim beras, minyak goreng, dan bahan pokok lain ke Jayawijaya untuk mendukung dapur umum darurat di Wamena, Papua.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-dapur-umum-wamena.jpg",
-  "imageV": "mxmrdbhl",
-  "tags": [
-   "BULOG",
-   "Wamena",
-   "Jayawijaya",
-   "Bantuan Pangan"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-wamena-bergerak-untuk-kemanusiaan-salurkan-beras-dan-sembako-melalui-dapur-umum/",
-  "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "vktr-kirim-bus-listrik-perdana-ke-transjakarta",
-  "category": "Industri",
-  "title": "VKTR [Kirim] Bus Listrik Perdana ke Transjakarta",
-  "deck": "VKTR mulai mengirim bus listrik 12 meter pertama dari pesanan 52 unit untuk Transjakarta lewat Mayasari Bakti, dengan target 30 unit rampung akhir 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/vktr-kirim-bus-listrik-perdana-ke-transjakarta.jpg",
-  "imageV": "mxmrdbyj",
-  "tags": [
-   "VKTR",
-   "bus listrik",
-   "Transjakarta",
-   "Mayasari Bakti"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483589-vktr-mulai-pengiriman-bus-listrik-untuk-transjakarta-melalui-mayasari-bakti"
- },
- {
-  "slug": "rupslb-mapi-20-januari-2027-jadwal-dps-28-desember-2026",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB MAPI 20 Januari 2027: [Jadwal] DPS 28 Desember 2026",
-  "deck": "MAPI menjadwalkan RUPSLB pada 20 Januari 2027 di Jakarta, dengan batas pencatatan pemegang saham yang berhak hadir pada 28 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MAPI",
-   "RUPSLB",
-   "Mitra Adiperkasa",
-   "pasar modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MAPI_E001_5add192a-205d-4bd2-8f8a-2fe80b274481-20261214105708.pdf",
-  "sourceLabel": "IDX"
  }
 ];

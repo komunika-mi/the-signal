@@ -3,6 +3,122 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
+  "category": "Aksi Korporasi",
+  "title": "KKGI Rp129 Miliar: [Transaksi Afiliasi] Sewa PLTS ke PTS 15 Tahun",
+  "deck": "KHE, anak usaha KKGI, menyewakan pembangkit surya ke PT Prakarsa Tani Sejati senilai Rp86,82 miliar selama 15 tahun, dibiayai pinjaman Rp17,5 miliar dari PTS sendiri.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:30:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KKGI_E025A_2817fe26-3dd5-481f-a65c-252779fc79aa-20261222103045.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KKGI",
+  "tags": [
+   "KKGI",
+   "transaksi afiliasi",
+   "PLTS",
+   "Khatulistiwa Hidro Energi"
+  ],
+  "body": [
+   "PT Khatulistiwa Hidro Energi (KHE), anak usaha yang 90,5 persen sahamnya dimiliki Resource Alam Indonesia Tbk (KKGI), menandatangani dua perjanjian dengan PT Prakarsa Tani Sejati (PTS) pada 21 Desember 2026. Pertama, PTS memberi pinjaman ke KHE dengan pokok maksimal Rp17,5 miliar untuk membiayai pembelian pembangkit listrik tenaga surya (PLTS) berkapasitas 1.209,6 kWp lengkap dengan baterai penyimpan (BESS) 3.134 kWh dari PT Xurya Daya Indonesia, senilai Rp25,03 miliar. Pembelian dari Xurya ini transaksi dengan pihak ketiga, bukan transaksi afiliasi. Kedua, KHE lalu menyewakan pembangkit itu kembali ke PTS selama 15 tahun dengan total nilai sewa sekitar Rp86,82 miliar.",
+   "PTS adalah perusahaan kebun sawit terpadu di Kecamatan Sungai Laur, Kabupaten Ketapang, Kalimantan Barat, yang lokasinya tidak terjangkau jaringan PLN sehingga selama ini mengandalkan genset berbahan bakar solar. Sewa pembangkit dimulai dengan biaya Rp449,475 juta per bulan dan naik 1 persen setiap tahun. PTS membayar uang muka Rp5,28 miliar yang dicicil sebagai potongan sewa sebesar Rp146.666.667 per bulan selama 36 bulan pertama, sehingga tagihan efektif tahun pertama menjadi Rp302.808.333 per bulan. Sewa tetap wajib dibayar penuh meski pemakaian listrik PTS turun, dengan denda keterlambatan 2 persen per bulan dan KHE berhak menghentikan operasi jika telat lebih dari 60 hari. Adapun pinjaman dari PTS berbunga setara BI Rate ditambah 2,75 persen (sekitar 8,5 persen per tahun), berjangka 6 tahun dengan 72 kali cicilan bulanan, dan dijamin dengan aset PLTS serta BESS milik KHE.",
+   "Hubungan afiliasi ini terjadi karena tiga orang, yaitu Hendro Martowardojo, Suparno Adijanto, dan Tan Ying Mei, duduk sebagai komisaris dan direksi di Perseroan, KHE, maupun PTS. Penilai independen KJPP Sugianto Prasodjo dan Rekan menaksir nilai properti pembangkit itu Rp25,022 miliar dan menyimpulkan seluruh rangkaian transaksi, baik pinjaman maupun sewa, wajar bagi KKGI. Total nilai rangkaian transaksi, yakni pinjaman Rp17,5 miliar, pembelian aset Rp25,03 miliar, dan sewa Rp86,82 miliar, mencapai sekitar Rp129,35 miliar atau 4,85 persen dari ekuitas Perseroan per 30 September 2026, masih jauh di bawah ambang 20 persen yang membuat sebuah transaksi dianggap material.",
+   "Proyeksi keuangan KHE menunjukkan imbal hasil proyek (IRR) 14,89 persen dan nilai sekarang bersih (NPV) Rp8,95 miliar dengan masa balik modal 6 tahun. Namun rasio kemampuan KHE membayar cicilan pokok dan bunga pinjamannya (DSCR) diproyeksikan hanya 0,96 sampai 1,46 kali, dan pada tahun pertama operasi, 2027, kasnya diperkirakan masih kurang sekitar Rp186 juta sehingga harus ditutup dari kas internal KHE. Bagi PTS, listrik dari PLTS dan BESS ini diklaim lebih murah sekitar 54 persen dibanding genset solar, dari sekitar Rp6.500 per kWh menjadi sekitar Rp3.000 per kWh."
+  ],
+  "fotoAdegan": "Rows of solar panels and battery storage containers installed on cleared land beside a palm oil plantation, diesel generator sheds nearby, overcast tropical sky.",
+  "takeaway": "Laporan ini netral bagi KKGI: nilai seluruh rangkaian transaksi hanya 4,85 persen dari ekuitas Perseroan dan penilai independen menyimpulkan harga sewa maupun bunga pinjamannya wajar, jadi dampaknya ke kinerja konsolidasian kecil meski menambah satu lini bisnis energi terbarukan baru. Pos yang tersentuh adalah arus kas anak usaha KHE, lewat DSCR, yakni ukuran seberapa besar uang kas yang dihasilkan dibanding kewajiban cicilan pokok dan bunga utang, yang diproyeksikan pas-pasan di 0,96 sampai 1,46 kali dan sempat minus kas sekitar Rp186 juta di tahun pertama operasi sehingga harus ditomboki dari kas internal KHE, bukan dari kas KKGI langsung. Di level konsolidasi, kenaikan total aset dan laba bersih Perseroan menurut proyeksi penilai memang ada tapi kecil, sehingga rasio utang terhadap ekuitas tetap di 0,26 kali. Yang perlu dipantau berikutnya adalah penyelesaian izin operasional pembangkit ini, yaitu IUPTLS atas nama PTS, IUJPTL KHE, dan sertifikat laik operasi, yang menurut dokumen masih dalam proses dan menentukan kapan pendapatan sewa benar-benar mulai mengalir, karena dokumen ini sendiri tidak mencantumkan tanggal pasti mulai beroperasinya pembangkit tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "rupslb-kias-28-januari-2027-jadwal-ditetapkan-agenda-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB KIAS 28 Januari 2027: [Jadwal] Ditetapkan, Agenda Menyusul",
+  "deck": "KIAS menjadwalkan RUPSLB pada 28 Januari 2027, pemegang saham berhak hadir adalah yang tercatat per 4 Januari 2027. Agenda rapat belum diumumkan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T10:09:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KIAS_E001_024be089-40fc-4df2-b98a-041743741a71-20261222100930.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KIAS",
+  "tags": [
+   "KIAS",
+   "RUPSLB",
+   "Keramika Indonesia Assosiasi"
+  ],
+  "body": [
+   "PT Keramika Indonesia Assosiasi Tbk (KIAS) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 28 Januari 2027, pukul 14.00 WIB, bertempat di Graha Mobisel Lantai 3, Jalan Buncit Raya No. 139, Kalibata, Pancoran, Jakarta Selatan. Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) Perseroan hingga pukul 16.00 WIB pada 4 Januari 2027, atau pemilik saham yang tercatat di sub rekening efek Kustodian Sentral Efek Indonesia (KSEI) pada penutupan perdagangan saham di Bursa Efek Indonesia tanggal yang sama.",
+   "Pemanggilan resmi RUPSLB, yang akan memuat agenda dan materi rapat, dijadwalkan diumumkan pada Rabu, 6 Januari 2027, melalui situs web Bursa Efek Indonesia, situs web Perseroan, dan situs eASY.KSEI. Rapat sendiri akan diselenggarakan melalui sarana eASY.KSEI dengan fasilitas e-proxy dan e-voting, sehingga pemegang saham bisa memberikan suara secara elektronik tanpa hadir fisik.",
+   "Dokumen yang ditandatangani oleh Verawaty Trisno Hadijanto mewakili Direksi Perseroan ini juga menyebutkan bahwa pemegang saham yang ingin mengajukan usul mata acara rapat harus menyampaikannya kepada Direksi selambat-lambatnya tujuh hari kalender sebelum tanggal pemanggilan rapat, dengan memenuhi syarat dalam Pasal 15 Ayat 4 Anggaran Dasar Perseroan serta memperhatikan Pasal 16 POJK 15/2020 tentang Rencana dan Penyelenggaraan RUPS Perusahaan Terbuka."
+  ],
+  "fotoAdegan": "Stacks of glazed ceramic floor tiles on wooden pallets inside a tile factory warehouse, workers checking boxes under industrial lighting",
+  "takeaway": "Pengumuman ini netral bagi penilaian KIAS karena baru soal jadwal rapat, belum memuat agenda atau keputusan apa pun yang bisa dinilai dampaknya terhadap kinerja atau arah perusahaan. Yang disentuh di sini hanya soal siapa yang berhak datang dan bersuara nanti: pemegang saham perlu sudah tercatat sebagai pemilik saham KIAS per 4 Januari 2027, sehingga jual beli saham setelah tanggal itu tidak mengubah hak suara untuk RUPSLB ini. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 6 Januari 2027, karena baru di situ agenda dan materi rapat akan diungkap, lalu pelaksanaan RUPSLB pada 28 Januari 2027 yang akan menentukan hasil keputusannya.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB (DPS)"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda diumumkan"
+   },
+   {
+    "tanggal": "2027-01-28",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-bltz-28-januari-2027-jadwal-ditetapkan-dps-4-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BLTZ 28 Januari 2027: [Jadwal] Ditetapkan, DPS 4 Januari",
+  "deck": "Graha Layar Prima (BLTZ) menjadwalkan RUPSLB 28 Januari 2027, dengan tanggal pencatatan pemegang saham 4 Januari dan batas usulan agenda 30 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T09:41:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BLTZ_E001_3969774b-0a2a-4a60-a373-3cd3f158eb09-20261222094109.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BLTZ",
+  "tags": [
+   "BLTZ",
+   "RUPSLB",
+   "Graha Layar Prima",
+   "CGV"
+  ],
+  "body": [
+   "PT Graha Layar Prima Tbk (BLTZ), operator bioskop CGV, mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 28 Januari 2027 pukul 10.00 WIB di CGV Central Park Mall, Jakarta Barat. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada Senin, 4 Januari 2027 pukul 16.00 WIB, atau yang memegang saham di sub rekening efek KSEI saat penutupan perdagangan pada tanggal yang sama. Surat pemanggilan resmi yang memuat mata acara rapat baru akan disampaikan melalui situs e-RUPS KSEI, situs Bursa Efek Indonesia, dan situs perusahaan pada Rabu, 6 Januari 2027. Dokumen pengumuman ini sendiri belum mencantumkan agenda RUPSLB.",
+   "Perseroan membuka ruang bagi pemegang saham untuk mengajukan usulan mata acara rapat, dengan syarat diajukan tertulis dan diterima direksi paling lambat Rabu, 30 Desember 2026, yakni tujuh hari sebelum tanggal pemanggilan. Usulan itu harus berasal dari satu pemegang saham atau lebih yang bersama-sama mewakili minimal 1/20 atau 5 persen dari total saham berhak suara, diajukan dengan itikad baik, disertai alasan dan bahan usulan, serta tidak bertentangan dengan aturan hukum maupun anggaran dasar perusahaan.",
+   "RUPSLB akan digelar secara elektronik menggunakan aplikasi eASY.KSEI mengikuti ketentuan POJK No. 15/2020 dan POJK No. 14/2025. Pemegang saham dihimbau hadir dan memberi suara langsung lewat aplikasi itu, memberi kuasa elektronik melalui aplikasi yang sama, atau menunjuk kuasa konvensional kepada perwakilan independen yang ditentukan perseroan. Surat yang ditandatangani Raddy Raditya Djatnika atas nama direksi itu juga menegaskan perseroan tidak menyediakan makanan, minuman, maupun suvenir bagi pemegang saham yang hadir."
+  ],
+  "fotoAdegan": "Empty modern cinema lobby with rows of red auditorium seats faintly visible through open doors, soft ambient lighting",
+  "takeaway": "Pengumuman ini netral bagi BLTZ karena isinya murni jadwal dan prosedur RUPSLB, belum ada agenda atau keputusan korporasi yang diungkapkan sehingga belum ada dampak yang bisa dinilai ke kinerja perusahaan. Yang perlu diingat, RUPSLB biasanya jadi forum pengesahan aksi korporasi besar seperti perubahan modal, penambahan saham, atau pergantian direksi, yang bisa mengubah jumlah saham beredar atau arah strategi perusahaan, sehingga pelaku pasar baru bisa menilai dampaknya setelah agenda resmi keluar. Yang perlu dipantau adalah surat pemanggilan resmi berisi agenda rapat pada 6 Januari 2027, batas usulan pemegang saham pada 30 Desember 2026, dan pelaksanaan RUPSLB itu sendiri pada 28 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Batas akhir usulan mata acara dari pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-04",
+    "acara": "Tanggal pencatatan pemegang saham (DPS) berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Tanggal pemanggilan resmi RUPSLB berisi agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-28",
+    "acara": "Pelaksanaan RUPSLB di CGV Central Park Mall"
+   }
+  ]
+ },
+ {
   "slug": "harga-emas-antam-stagnan-di-rp2-458-000-per-gram",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Stagnan] di Rp2.458.000 per Gram",
@@ -9615,8 +9731,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-atap-proyeksi-pendapatan-2027-naik-70",
   "category": "Aksi Korporasi",
-  "title": "Public Expose ATAP: [Proyeksi] Pendapatan 2027 Naik 70%",
-  "deck": "Materi public expose tahunan ATAP memproyeksikan pendapatan 2027 Rp34,62 miliar, naik 70 persen, ditopang sejumlah klaster perumahan baru.",
+  "title": "Public Expose ATAP 18 Desember: [Pendapatan] 9 Bulan Turun 12,7%",
+  "deck": "Public expose ATAP yang digelar 18 Desember 2026 mengungkap pendapatan sembilan bulan pertama 2026 turun 12,7 persen secara tahunan menjadi Rp16,06 miliar, meski proyeksi 2027 tetap ditargetkan naik 70 persen.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T17:53:49",
@@ -9625,21 +9741,36 @@ var ARTICLES = [
   "emiten": "ATAP",
   "tags": [
    "ATAP",
+   "Public Expose",
    "Trimitra Prawara Goldland",
-   "public expose",
-   "properti"
+   "Kinerja Keuangan"
   ],
   "body": [
-   "PT Trimitra Prawara Goldland Tbk (ATAP) menyampaikan materi public expose tahunan 2026 ke Bursa Efek Indonesia, menindaklanjuti rencana yang sudah diumumkan lewat surat tanggal 2 Desember 2026. Dalam materi tersebut, manajemen memproyeksikan pendapatan tahun 2027 mencapai Rp34,62 miliar, naik Rp14,62 miliar atau sekitar 70 persen dari proyeksi pendapatan 2026 yang sekitar Rp20 miliar. Dengan asumsi harga pokok penjualan Rp24,41 miliar dan beban operasional Rp2,55 miliar, perusahaan menargetkan laba bersih Rp7,66 miliar atau marjin bersih 22,13 persen pada 2027.",
-   "Target pendapatan itu disusun dari beberapa proyek baru. Cluster Salak di atas lahan sekitar 1,7 hektare ditarget menjual 15 unit dengan harga Rp485 juta per unit, menyumbang pendapatan Rp7,275 miliar. Proyek komersial Citarum ditarget 22 unit seharga Rp225 juta per unit atau total Rp4,95 miliar, sementara proyek baru Krakatau 2 ditarget 40 unit seharga Rp185 juta per unit atau Rp7,4 miliar. Dua proyek lain, Dahayu dan Carani, masing-masing dibanderol Rp850 juta dan Rp650 juta per unit, dengan Carani ditarget terjual 8 unit senilai Rp5,2 miliar.",
-   "Dari sisi kinerja keuangan, per 30 September 2026 aset ATAP tercatat Rp104,71 miliar, liabilitas Rp26,81 miliar, dan ekuitas Rp77,90 miliar, relatif stabil dibanding akhir 2025. Marjin laba bersih membaik menjadi 0,73 persen dari 0,61 persen pada 2025, setelah sempat merugi dengan marjin minus 14,86 persen pada 2024. Rasio lancar turun menjadi 5,36 kali dari 6,32 kali pada akhir 2025, sementara rasio utang terhadap ekuitas naik tipis menjadi 34,42 persen dari 34,08 persen.",
-   "Materi itu juga mencantumkan susunan pemegang saham per 30 November 2026. PT Trimitra Prawara, sebagai induk usaha, menguasai 950 juta saham atau 76 persen, disusul Hj. Indriati dan H. Yoyo Sugeng Triyogo yang masing-masing memegang 2 persen. Publik menguasai 250 juta saham atau 20 persen dari total 1,25 miliar saham beredar, dengan kapitalisasi pasar tercatat Rp542,5 miliar."
+   "PT Trimitra Prawara Goldland Tbk (ATAP) melaporkan hasil pelaksanaan public expose tahunan ke Bursa Efek Indonesia. Acara digelar Jumat, 18 Desember 2026 pukul 16.00 WIB secara daring lewat Zoom, dipaparkan oleh Direktur Utama Indriati dan Direktur Keuangan dan Operasional Edo Noviardi, serta dihadiri 12 peserta di luar manajemen dan karyawan perseroan, terdiri dari enam orang umum dan enam media.",
+   "Dalam paparan itu terungkap bahwa pendapatan ATAP untuk sembilan bulan pertama 2026 (per 30 September) tercatat Rp16,06 miliar, turun sekitar 12,7 persen dibanding periode sama tahun sebelumnya. Harga pokok penjualan ikut turun 12,01 persen menjadi Rp10,12 miliar, sementara laba periode berjalan turun 14,05 persen menjadi Rp5,93 miliar. Meski demikian, dalam sesi tanya jawab manajemen tetap menegaskan proyeksi pendapatan 2027 naik sekitar 70 persen dibanding 2026, didorong klaster-klaster baru seperti Salak dan Krakatau 2 yang sudah diumumkan dalam materi public expose sebelumnya.",
+   "Posisi keuangan per 30 September 2026 relatif stabil dibanding akhir 2025: aset Rp104,71 miliar, liabilitas Rp26,81 miliar, dan ekuitas Rp77,90 miliar. Rasio lancar tercatat 5,36 kali, sedikit turun dari 6,32 kali pada akhir 2025 namun masih jauh di atas angka aman, sementara rasio utang terhadap ekuitas naik tipis ke 34,42 persen. Proyek Cluster Salak, yang berdiri di lahan 1,7 hektare bersebelahan dengan Cluster Munara, dideskripsikan sebagai klaster premium bergaya Amerika dengan harga mulai 400 jutaan rupiah. Dalam sesi tanya jawab, manajemen juga menyebut sekitar 3.000 unit di proyek Cibungbulang Town Hill sudah dihuni, serta permintaan rumah subsidi yang tinggi namun sebagian terkendala pekerja sektor informal yang tidak masuk kategori berpendapatan tetap.",
+   "Public expose ini merupakan tindak lanjut dari materi yang sudah disampaikan ATAP pada 15 Desember 2026. Berdasarkan susunan pemegang saham per 30 November 2026, PT Trimitra Prawara sebagai induk usaha masih menguasai 950 juta saham atau 76 persen, disusul Hj. Indriati dan H. Yoyo Sugeng Triyogo yang masing-masing memegang 2 persen, sementara publik menguasai 250 juta saham atau 20 persen dari total 1,25 miliar saham beredar."
   ],
   "fotoAdegan": "Workers building small subsidized houses in a suburban housing cluster, brick walls and scaffolding, overcast daylight in West Java.",
-  "takeaway": "Materi ini condong positif bagi ATAP: marjin laba yang sempat negatif pada 2024 kini positif, dan manajemen memproyeksikan lonjakan pendapatan 70 persen pada 2027 lewat sejumlah proyek baru yang sudah punya target harga dan jumlah unit jual. Dua pos yang tersentuh adalah marjin laba bersih, yakni porsi pendapatan yang benar-benar jadi laba setelah semua biaya dikurangi, dan rasio lancar, yakni kemampuan membayar utang jangka pendek dengan aset yang cepat dicairkan. Rasio lancar ATAP turun dari 6,32 kali menjadi 5,36 kali, tapi masih jauh di atas angka aman sehingga likuiditasnya tetap tergolong sehat. Yang perlu dipantau adalah realisasi penjualan unit di klaster-klaster baru seperti Salak dan Krakatau 2 sepanjang 2027, karena proyeksi kenaikan 70 persen itu masih angka milik manajemen sendiri dan belum tentu tercapai, sementara dokumen ini tidak mencantumkan tanggal pelaksanaan public expose itu sendiri.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini condong negatif karena membawa data yang belum pernah diungkap sebelumnya: pendapatan ATAP sembilan bulan pertama 2026 justru turun 12,7 persen dan laba berjalan turun 14,05 persen dibanding periode sama tahun lalu, berbanding terbalik dengan proyeksi pertumbuhan 70 persen untuk 2027 yang terus digaungkan manajemen dalam sesi tanya jawab. Pos yang tersentuh adalah pendapatan dan laba periode berjalan, yakni uang yang benar-benar masuk dan sisa setelah semua biaya dikurangi pada sembilan bulan terakhir, bukan sekadar target masa depan, sehingga pelaku pasar lebih memperhatikannya ketimbang proyeksi yang belum tentu tercapai. Rasio lancar dan rasio utang terhadap ekuitas masih berada di level yang sama seperti laporan sebelumnya, jadi kemampuan membayar utang jangka pendek perusahaan belum berubah drastis. Yang perlu dipantau berikutnya adalah apakah ATAP mampu membalikkan tren penurunan pendapatan sembilan bulan ini menjadi lonjakan 70 persen pada 2027 seperti yang dijanjikan dalam acara 18 Desember 2026, karena dokumen ini belum mencantumkan tanggal realisasi penjualan konkret dari klaster-klaster baru seperti Salak dan Krakatau 2.",
+  "sentimen": "negatif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T10:57:52",
+    "ringkas": "Public expose ATAP 18 Desember 2026 mengungkap pendapatan sembilan bulan pertama 2026 turun 12,7 persen secara tahunan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ATAP_E003_4dfcb6f8-ec3f-4f7b-bfd0-a5a90582ff8f-20261222105754.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T10:57:52",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Pelaksanaan public expose tahunan ATAP"
+   }
+  ]
  },
  {
   "slug": "lucy-public-expose-pendapatan-turun-32-3-rugi-rp4-63-m",
@@ -13149,8 +13280,8 @@ var ARTICLES = [
  {
   "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "BTEL Gelar [Public Expose] Tahunan 30 Desember 2026",
-  "deck": "Bakrie Telecom menjadwalkan paparan publik tahunan secara daring pada 30 Desember 2026 pukul 11.00, membahas kinerja dan rencana usaha.",
+  "title": "Public Expose BTEL 30 Desember: [Restrukturisasi] Pangkas Utang 64%",
+  "deck": "BTEL menyerahkan materi Public Expose 30 Desember: laba bersih dan EBITDA 2025 berbalik positif, konversi OWK diproyeksikan pangkas liabilitas 64 persen dan perbaiki ekuitas.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T23:41:11",
@@ -13159,25 +13290,23 @@ var ARTICLES = [
   "emiten": "BTEL",
   "tags": [
    "BTEL",
-   "Bakrie Telecom",
    "Public Expose",
-   "Corporate Secretary"
+   "Restrukturisasi Utang",
+   "Bakrie Telecom"
   ],
   "body": [
-   "Bakrie Telecom Tbk (BTEL) melaporkan kepada Bursa Efek Indonesia rencana penyelenggaraan Public Expose Tahunan 2026 pada Rabu, 30 Desember 2026, pukul 11.00 WIB hingga selesai. Acara akan digelar sepenuhnya secara daring melalui Zoom, dengan agenda menyampaikan kinerja perseroan dalam menjalankan usahanya serta peluang usaha untuk beberapa tahun mendatang. Surat ditandatangani oleh Purwoko Suatmadji selaku Corporate Secretary perseroan.",
-   "Perseroan wajib menyerahkan materi paparan kepada Bursa paling lambat tiga hari bursa sebelum acara, yakni pada Rabu, 23 Desember 2026. Bagi pemegang saham atau investor yang ingin hadir secara elektronik, registrasi harus dilakukan lebih dulu dan ditutup pada Senin, 28 Desember 2026 pukul 18.00. Setelah mendaftar, peserta akan menerima konfirmasi dan tautan masuk melalui email yang didaftarkan, karena tautan Zoom belum dicantumkan dalam surat ini.",
-   "Paparan publik ini berlangsung tidak lama setelah laporan auditor BTEL yang menyatakan keraguan atas kelangsungan usaha perseroan akibat defisiensi modal sebesar Rp5,97 triliun. Dengan agenda membahas kinerja dan peluang usaha ke depan, forum ini kemungkinan menjadi kesempatan bagi pemegang saham untuk meminta penjelasan langsung dari manajemen mengenai bagaimana perseroan berencana mengatasi kondisi keuangan tersebut."
+   "BTEL menyerahkan materi presentasi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara yang akan digelar daring pada Rabu, 30 Desember 2026. Materi bertajuk \"New BTEL 2027: Fondasi Kuat, Langkah Baru\" ini memaparkan, untuk pertama kalinya sejak laporan auditor meragukan kelangsungan usaha perseroan, kinerja keuangan 2025 yang justru berbalik untung dan rencana konkret memangkas beban utang.",
+   "Secara konsolidasi, EBITDA atau laba operasional sebelum bunga, pajak, dan penyusutan, yaitu ukuran kasar seberapa untung bisnis inti perseroan, tercatat positif Rp1,8 miliar pada 2025, naik dari minus Rp2,8 miliar setahun sebelumnya. Laba bersih perseroan juga berbalik untung Rp43 juta, dari rugi Rp93,1 miliar pada 2024. Perbaikan ini terjadi meski pendapatan perseroan justru turun 20,1 persen menjadi Rp110,3 miliar, dengan VIVAT, anak usaha penyedia infrastruktur penyiaran digital, menyumbang 89,4 persen dari pendapatan seluruh anak usaha.",
+   "Di sisi neraca, total ekuitas BTEL masih minus Rp5,97 triliun pada akhir 2025, nyaris tidak berubah dari minus Rp5,98 triliun setahun sebelumnya, artinya aset perseroan masih jauh lebih kecil dari utangnya. Total liabilitas tercatat Rp6,04 triliun, didominasi utang penyelesaian PKPU atau proses restrukturisasi utang lewat pengadilan niaga yang disepakati sejak 2014, senilai Rp5,16 triliun. Perseroan memaparkan skema konversi Obligasi Wajib Konversi (OWK) Seri A dan B, surat utang yang wajib diubah menjadi saham, yang diproyeksikan memangkas total liabilitas 64 persen menjadi Rp2,1 triliun dan memperbaiki ekuitas menjadi minus Rp2,1 triliun. Hitungan ini masih proforma dan belum diaudit, berdasarkan posisi 31 Desember 2025, serta baru rampung bertahap: konversi OWK-A pada 2026, penerbitan sertifikat OWK-B lewat RUPS pada 2027, dan konversi OWK-B menjadi saham pada 2029.",
+   "Konversi OWK-A turut menambah jumlah saham beredar. Per 2 September 2026, saham beredar BTEL mencapai 61,85 miliar lembar, dengan 25,03 miliar di antaranya berasal dari konversi tersebut, yang berpotensi mengecilkan laba per saham ke depan karena laba yang sama kini dibagi ke jumlah saham yang lebih banyak. Pemegang saham pengendali, PT Bakrie Global Ventura, kini hanya menggenggam 4,3 persen saham, sementara PT BTEL Internasional Singapura memegang 26,1 persen dan publik 28,5 persen. Untuk rencana bisnis 2027, perseroan menyebut empat arah: melanjutkan restrukturisasi utang, menjaga EBITDA tetap positif lewat efisiensi dan penguatan anak usaha VIVAT, ITN, LPD, dan Sangads, menjajaki bisnis battery swap untuk kendaraan listrik secara bertahap mulai 2027, serta kolaborasi strategis di bidang TIK dan data center. Perseroan menegaskan kerja sama battery swap itu baru sebatas nota kesepahaman yang masih difinalisasi, belum ada perjanjian definitif atau komitmen investasi.",
+   "Materi ini disampaikan menjelang Public Expose Tahunan 2026 yang akan berlangsung daring lewat Zoom pada 30 Desember 2026 pukul 11.00 WIB, dengan registrasi peserta ditutup pada 28 Desember 2026 pukul 18.00. Forum ini menjadi kesempatan bagi pemegang saham untuk mendalami langsung dari manajemen bagaimana rencana konversi utang dan efisiensi anak usaha ini akan dijalankan, menyusul opini auditor sebelumnya yang meragukan kelangsungan usaha perseroan akibat defisiensi modal."
   ],
   "fotoAdegan": "Telecommunications technician inspecting rooftop antenna equipment against a cloudy Jakarta skyline, midday light",
-  "takeaway": "Laporan ini sendiri netral, karena hanya menjadwalkan acara rutin tahunan dan tidak memuat keputusan korporasi, perubahan angka keuangan, atau transaksi apa pun. Tidak ada pos kinerja yang berubah lewat dokumen ini, tetapi relevansinya terletak pada forumnya sebagai satu-satunya kesempatan rutin bagi pemegang saham untuk bertanya langsung ke manajemen, termasuk soal opini auditor yang baru-baru ini meragukan kelangsungan usaha perseroan karena modalnya tergerus defisiensi besar. Yang perlu dipantau adalah tiga tenggat dalam surat ini: penyerahan materi paparan ke Bursa paling lambat 23 Desember 2026, penutupan registrasi peserta pada 28 Desember 2026 pukul 18.00, dan pelaksanaan acara pada 30 Desember 2026, saat publik bisa menilai sendiri bagaimana manajemen menjawab sorotan auditor tersebut.",
+  "takeaway": "Materi ini condong netral dengan sedikit nuansa positif bagi BTEL. EBITDA dan laba bersih 2025 memang berbalik untung setelah bertahun-tahun merugi, tetapi kenaikannya tipis dan pendapatan malah turun 20,1 persen, sehingga belum mengubah gambaran besar perseroan. Pos yang tersentuh adalah ekuitas, yang masih minus Rp5,97 triliun alias asetnya jauh lebih kecil dari utangnya, serta jumlah saham beredar yang membengkak jadi 61,85 miliar lembar akibat konversi OWK, yang bisa mengecilkan laba per saham ke depan meski laba perseroan sudah positif. Skema konversi utang lanjutan yang diklaim bisa memangkas liabilitas 64 persen itu pun masih sebatas proforma belum diaudit, bukan hasil yang sudah terjadi. Yang perlu dipantau berikutnya adalah Public Expose Tahunan pada 30 Desember 2026, saat manajemen kemungkinan ditanya langsung soal kepastian jadwal RUPS 2027 untuk penerbitan sertifikat OWK-B dan kejelasan nota kesepahaman battery swap yang masih difinalisasi.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
   "jadwal": [
-   {
-    "tanggal": "2026-12-23",
-    "acara": "Batas penyerahan materi Paparan Publik ke Bursa"
-   },
    {
     "tanggal": "2026-12-28",
     "acara": "Penutupan registrasi peserta paparan publik pukul 18.00"
@@ -13186,7 +13315,16 @@ var ARTICLES = [
     "tanggal": "2026-12-30",
     "acara": "Pelaksanaan Paparan Publik Tahunan secara daring"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T09:52:42",
+    "ringkas": "Materi Public Expose BTEL ungkap laba bersih dan EBITDA 2025 balik positif, rencana konversi OWK diproyeksikan pangkas utang 64 persen.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BTEL_E003_571b7d2c-48ed-4996-8b65-7cdf4631357c-20261222095244.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-22T09:52:42"
  },
  {
   "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
@@ -59504,8 +59642,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-rock-dijadwalkan-21-desember-dps-cut-off-26-november",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ROCK 21 Desember: [Agenda] Ganti Direksi",
-  "deck": "Pemanggilan RUPSLB ROCK terbit 27 November: agenda tunggal rapat 21 Desember adalah persetujuan pergantian susunan direksi, digelar di Noble House, Jakarta Selatan.",
+  "title": "RUPSLB ROCK 21 Desember: [Direksi] Mudono Gantikan Purnomo",
+  "deck": "RUPSLB ROCK pada 21 Desember 2026 menyetujui pergantian Direktur Utama dari Po Wiwiek Purnomo ke Mudono, disetujui bulat oleh pemegang saham yang hadir mewakili 80 persen saham.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 November 2026",
   "isoDate": "2026-11-12T13:16:42",
@@ -59516,30 +59654,23 @@ var ARTICLES = [
    "ROCK",
    "RUPSLB",
    "Direksi",
-   "Rockfields Properti Indonesia"
+   "Pergantian Direksi"
   ],
   "body": [
-   "PT Rockfields Properti Indonesia Tbk (ROCK) menerbitkan panggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 27 November 2026, sekaligus mengungkap agenda tunggal rapat yang sebelumnya belum diumumkan: persetujuan perubahan susunan anggota Direksi Perseroan. RUPSLB akan digelar Senin, 21 Desember 2026 pukul 14.00 WIB di Gedung Noble House Lantai 36, Jalan Dr. Ide Anak Agung Gde Agung Kav E4.2, Mega Kuningan, Jakarta Selatan, lokasi yang sebelumnya belum dipastikan.",
-   "Pemegang saham yang berhak hadir atau mewakilkan suaranya adalah mereka yang tercatat dalam Daftar Pemegang Saham Perseroan hingga 26 November 2026 pukul 16.00 WIB, sesuai jadwal yang sudah diumumkan sejak 12 November 2026. Bagi yang berhalangan hadir, Perseroan menyediakan dua jalur kuasa: elektronik lewat fasilitas e-Proxy di aplikasi eASY KSEI yang tersedia sejak tanggal panggilan ini hingga satu hari kerja sebelum rapat, atau surat kuasa konvensional yang aslinya harus sudah diterima PT Adimitra Jasa Korpora selaku Biro Administrasi Efek paling lambat 16 Desember 2026 pukul 14.00 WIB.",
-   "Perseroan menunjuk notaris Ivan Lazuardi untuk membantu pelaksanaan rapat, dengan PT Adimitra Jasa Korpora sebagai pihak independen yang dihimbau menerima kuasa suara dari pemegang saham yang tidak hadir langsung. Perseroan tidak mengirimkan undangan terpisah kepada pemegang saham, sehingga panggilan resmi ini berlaku sebagai undangan bagi seluruh pemegang saham Perseroan."
+   "PT Rockfields Properti Indonesia Tbk (ROCK) resmi mengganti Direktur Utama dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Senin, 21 Desember 2026 pukul 14.25 WIB, di Gedung Noble House Lantai 36, Jalan Dr. Ide Anak Agung Gde Agung Kav E4-2, Mega Kuningan, Jakarta Selatan. Rapat yang dihadiri pemegang saham dan kuasanya mewakili 1.148.149.498 saham atau 80 persen dari 1.435.185.100 total saham dengan hak suara menyetujui pemberhentian dengan hormat Po Wiwiek Purnomo dari jabatan Direktur Utama, sekaligus mengangkat Mudono sebagai penggantinya. Keputusan ini disetujui bulat, seluruh suara yang hadir menyatakan setuju tanpa ada yang menolak atau abstain, dan tidak ada pemegang saham yang mengajukan pertanyaan atau pendapat dalam rapat.",
+   "Keputusan ini menuntaskan proses yang dimulai lewat panggilan resmi RUPSLB pada 27 November 2026, yang saat itu baru mengungkap agenda tunggal rapat berupa persetujuan perubahan susunan direksi tanpa menyebut nama direktur yang akan diganti atau diangkat. Rapat dipimpin oleh Faisal Rachman selaku Komisaris Utama Independen, dibantu notaris Ivan Lazuardi dan PT Adimitra Jasa Korpora sebagai Biro Administrasi Efek.",
+   "Dengan keputusan ini, terhitung sejak penutupan rapat, susunan Direksi Perseroan adalah Mudono sebagai Direktur Utama (menjabat sejak 21 Desember 2026 hingga 26 Juni 2030, periode pertama) dan Dewi Susanti sebagai Direktur (sejak 26 Juni 2025 hingga 26 Juni 2030, periode kedua). Susunan Dewan Komisaris tidak berubah, yakni Faisal Rachman sebagai Komisaris Utama merangkap Komisaris Independen dan Robert Joppy Kardinal sebagai Komisaris Independen, keduanya menjabat sejak 26 Juni 2025 hingga 26 Juni 2030.",
+   "Rapat juga memberikan pelunasan dan pembebasan tanggung jawab penuh (acquit et de charge) kepada Po Wiwiek Purnomo atas tindakan pengurusan dan pengawasan yang telah dilakukannya selama menjabat, sepanjang tindakan itu tercermin dalam laporan tahunan dan laporan keuangan auditan Perseroan serta tidak bertentangan dengan peraturan yang berlaku. Perseroan memberi kuasa kepada salah satu direksi atau komisaris untuk menuangkan keputusan ini dalam akta notaris dan melaporkannya ke instansi berwenang."
   ],
   "fotoAdegan": "Modern residential apartment towers under construction with cranes, afternoon light over a Jakarta suburb",
-  "takeaway": "Pemanggilan ini netral bagi ROCK: agenda yang terungkap, yakni perubahan susunan direksi, adalah proses kelembagaan rutin yang diatur undang-undang, bukan sinyal tentang kinerja usaha, dan dokumen ini belum menyebut nama direksi yang akan diganti atau diangkat. Pos yang sebenarnya tersentuh bukan angka keuangan, melainkan susunan direksi sendiri, yakni jajaran yang menjalankan operasional perusahaan sehari-hari, sehingga pergantian orang di posisi ini bisa mengubah arah strategi bisnis meski belum ada angka yang berubah di laporan keuangan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 21 Desember 2026, saat nama anggota direksi baru resmi diputuskan, serta batas akhir penyerahan surat kuasa konvensional pada 16 Desember 2026 pukul 14.00 WIB bagi pemegang saham yang tidak bisa hadir langsung.",
+  "takeaway": "Pergantian Direktur Utama ini netral bagi ROCK: keputusan disetujui bulat oleh 100 persen suara yang hadir tanpa ada penolakan atau abstain, menandakan ini proses suksesi kelembagaan yang berjalan mulus, bukan respons atas tekanan atau krisis dari pemegang saham. Pos yang tersentuh bukan angka di laporan keuangan, melainkan susunan direksi sendiri, yaitu jajaran yang memimpin strategi dan operasional harian perusahaan, sehingga pergantian orangnya bisa mengubah arah bisnis ke depan meski belum tecermin di neraca atau laba rugi saat ini. Rapat juga membebaskan tanggung jawab Po Wiwiek Purnomo atas kinerjanya selama menjabat, sepanjang sesuai laporan keuangan auditan, yang merupakan prosedur standar pergantian direksi dan bukan indikasi ada masalah hukum. Yang perlu dipantau berikutnya adalah bagaimana arah strategi Perseroan di bawah kepemimpinan Mudono akan tecermin pada laporan kinerja mendatang, mengingat rapat ini tidak mengungkap rencana bisnis baru, dengan masa jabatan direksi dan komisaris saat ini berlaku hingga 26 Juni 2030.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-26",
-    "acara": "Batas akhir pencatatan pemegang saham berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-16",
-    "acara": "Batas akhir penyerahan surat kuasa konvensional ke BAE"
-   },
-   {
-    "tanggal": "2026-12-21",
-    "acara": "RUPSLB digelar pukul 14.00 WIB di Noble House Lt. 36"
+    "tanggal": "2030-06-26",
+    "acara": "Akhir masa jabatan Direksi dan Dewan Komisaris periode berjalan"
    }
   ],
   "pembaruan": [
@@ -59548,9 +59679,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB ROCK terbit, mengungkap agenda tunggal rapat 21 Desember: persetujuan perubahan susunan direksi.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261127_ROCK_E002_8737cbe8-9d7b-410d-84ac-cafa5d4f1da1-20261127095823.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-22T09:51:44",
+    "ringkas": "RUPSLB ROCK menyetujui pergantian Direktur Utama dari Po Wiwiek Purnomo ke Mudono, disetujui 100 persen suara yang hadir.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ROCK_E013_3db088cb-bcbe-472e-91ca-8f181215e25f-20261222095146.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-27T09:58:21"
+  "diperbarui": "2026-12-22T09:51:44"
  },
  {
   "slug": "dividen-interim-powr-rp31-28-per-saham-cair-11-desember-2026",

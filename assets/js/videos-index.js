@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "_tKM2lLJhuw",
+  "title": "Presiden Prabowo Terima Rp23,9 Triliun Denda Kawasan Hutan",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Satgas Penertiban Kawasan Hutan menyerahkan denda administratif Rp23,9 triliun kepada negara, disaksikan Presiden Prabowo Subianto, serta menyerahkan lahan hasil penguasaan kembali.",
+  "takeaway": "Angka ini relevan karena menunjukkan tambahan penerimaan negara dari sektor kehutanan yang bisa memperkuat kas negara menjelang tahun anggaran baru."
+ },
+ {
+  "id": "r_XGoiXNatY",
+  "title": "Kejagung Serahkan Denda Administratif Rp23,97 Triliun ke Negara",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Kejaksaan Agung bersama Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara melalui Kementerian Keuangan, hasil denda administratif penertiban kawasan hutan.",
+  "takeaway": "Rincian nilai denda hingga satuan rupiah penting bagi pembaca yang mengikuti arus penerimaan negara bukan pajak dari sektor sumber daya alam."
+ },
+ {
+  "id": "CWqaUC7nGDQ",
+  "title": "Presiden Prabowo Apresiasi Kinerja Satgas PKH",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang menyerahkan Rp23,97 triliun kepada negara dan melaporkan penguasaan kembali 7,06 juta hektare kawasan hutan.",
+  "takeaway": "Data luas lahan yang dikuasai kembali memberi gambaran skala pemulihan aset negara di sektor kehutanan yang berdampak pada ekonomi daerah."
+ },
+ {
   "id": "6wqAQu46sbo",
   "title": "Presiden Prabowo Soroti HGU dan Laporan Ekspor Sawit yang Tak Sesuai",
   "category": "Industri",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Pagi",
   "summary": "PT Pertamina Patra Niaga memastikan ketersediaan BBM dan LPG dalam kondisi aman untuk memenuhi kebutuhan masyarakat selama libur Natal 2026 dan Tahun Baru 2027.",
   "takeaway": "Relevan bagi pembaca karena menyangkut kesiapan distribusi energi nasional menjelang periode mobilitas tinggi akhir tahun."
- },
- {
-  "id": "0aKrF5Tq7r8",
-  "title": "PT Andalan Artha Primanusa Resmi Melantai di Bursa Efek Indonesia",
-  "category": "Pasar Modal",
-  "program": "Kabar Pagi",
-  "summary": "PT Andalan Artha Primanusa Tbk dengan kode saham ANDA resmi mencatatkan saham perdana di Papan Pengembangan Bursa Efek Indonesia pada 15 Desember 2026.",
-  "takeaway": "Informasi ini penting bagi investor sebagai penambahan emiten baru di pasar modal domestik."
- },
- {
-  "id": "EG0mo-U8mlQ",
-  "title": "Percepatan Operasional Koperasi Desa Merah Putih di Sumatera Utara",
-  "category": "UMKM",
-  "program": "Kabar Pagi",
-  "summary": "Operasional Koperasi Desa dan Kelurahan Merah Putih di Sumatera Utara terus didorong lewat dukungan logistik, koordinasi lintas sektor, dan kesiapan infrastruktur.",
-  "takeaway": "Perkembangan program koperasi desa ini layak dipantau sebagai upaya pemerintah memperkuat ekonomi dan UMKM di tingkat lokal."
- },
- {
-  "id": "iVm9iAu4rvM",
-  "title": "Fasilitas PSEL Palembang Jadi Solusi Atasi Sampah",
-  "category": "Energi",
-  "program": "Kabar Utama",
-  "summary": "Fasilitas Pengolahan Sampah menjadi Energi Listrik (PSEL) di Keramasan, Sumatera Selatan, mulai beroperasi sebagai solusi baru pengelolaan sampah Kota Palembang.",
-  "takeaway": "Beroperasinya fasilitas PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis pengolahan limbah di daerah."
  }
 ];

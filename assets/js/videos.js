@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "_tKM2lLJhuw",
+  "title": "Presiden Prabowo Terima Rp23,9 Triliun Denda Kawasan Hutan",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Satgas Penertiban Kawasan Hutan menyerahkan denda administratif Rp23,9 triliun kepada negara, disaksikan Presiden Prabowo Subianto, serta menyerahkan lahan hasil penguasaan kembali.",
+  "takeaway": "Angka ini relevan karena menunjukkan tambahan penerimaan negara dari sektor kehutanan yang bisa memperkuat kas negara menjelang tahun anggaran baru.",
+  "terbit": "2026-12-22T18:17:42+00:00"
+ },
+ {
+  "id": "r_XGoiXNatY",
+  "title": "Kejagung Serahkan Denda Administratif Rp23,97 Triliun ke Negara",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Kejaksaan Agung bersama Satgas Penertiban Kawasan Hutan menyerahkan dana Rp23,97 triliun ke kas negara melalui Kementerian Keuangan, hasil denda administratif penertiban kawasan hutan.",
+  "takeaway": "Rincian nilai denda hingga satuan rupiah penting bagi pembaca yang mengikuti arus penerimaan negara bukan pajak dari sektor sumber daya alam.",
+  "terbit": "2026-12-22T16:33:04+00:00"
+ },
+ {
+  "id": "CWqaUC7nGDQ",
+  "title": "Presiden Prabowo Apresiasi Kinerja Satgas PKH",
+  "category": "Makroekonomi",
+  "program": "Kabar Utama",
+  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang menyerahkan Rp23,97 triliun kepada negara dan melaporkan penguasaan kembali 7,06 juta hektare kawasan hutan.",
+  "takeaway": "Data luas lahan yang dikuasai kembali memberi gambaran skala pemulihan aset negara di sektor kehutanan yang berdampak pada ekonomi daerah.",
+  "terbit": "2026-12-22T16:00:10+00:00"
+ },
+ {
   "id": "6wqAQu46sbo",
   "title": "Presiden Prabowo Soroti HGU dan Laporan Ekspor Sawit yang Tak Sesuai",
   "category": "Industri",

@@ -3,6 +3,199 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "dfam-piutang-bni-rp29-7-m-atas-buana-karya-sugiartha-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Piutang BNI Rp29,7 M atas Buana Karya Sugiartha [Dialihkan]",
+  "deck": "BNI mengalihkan piutang macet PT Buana Karya Sugiartha senilai Rp29,75 miliar ke pihak ketiga lewat cessie, efektif 17 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T19:10:32",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DFAM_E019_be2d8ef5-dead-4ecf-9ff8-b28b85e18af3-20261222191034.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "BNI",
+   "cessie",
+   "Buana Karya Sugiartha"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) melaporkan ke Bursa Efek Indonesia soal surat pemberitahuan dari PT Bank Negara Indonesia (BNI) yang mengalihkan piutangnya atas PT Buana Karya Sugiartha (BKS) kepada pihak ketiga bernama Edy Selamat. Pengalihan lewat skema cessie ini berlaku efektif 17 Desember 2026, berdasarkan surat BNI bernomor ECR/4.10/2465 tertanggal 18 Desember 2026. DFAM menyatakan peristiwa ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usahanya.",
+   "Menurut surat BNI tersebut, piutang yang dialihkan berasal dari fasilitas Kredit Investasi (KI) BNI Menengah dengan plafon Rp25 miliar atas nama BKS. Posisi utang BKS per 31 Desember 2025 tercatat Rp29,75 miliar, terdiri dari baki debet pokok Rp17,88 miliar, bunga Rp10,89 miliar, denda Rp899,84 juta, dan biaya lain Rp80,3 juta. BNI sebelumnya telah mengirim tiga surat somasi kepada BKS, masing-masing pada 12 Desember 2024, 8 Januari 2025, dan 17 Februari 2025, karena BKS tidak kunjung melunasi kewajibannya.",
+   "Dengan pengalihan ini, kewajiban pembayaran BKS yang semula ditujukan ke BNI kini harus dibayarkan kepada Edy Selamat. Seluruh hak yang melekat pada piutang tersebut, termasuk hak preferen atas barang jaminan yang mengikat utang BKS, juga ikut beralih ke Edy Selamat terhitung sejak tanggal pemberitahuan. Dokumen yang disampaikan DFAM tidak merinci hubungan antara BKS dan DFAM, sehingga belum jelas sejauh mana keterkaitan keduanya di luar kewajiban pelaporan fakta material ini."
+  ],
+  "fotoAdegan": "Exterior of a modern bank branch building at dusk, glass facade reflecting city lights, blurred distant signage.",
+  "takeaway": "Laporan ini netral bagi DFAM, sebab yang berutang dan beralih piutangnya adalah PT Buana Karya Sugiartha, bukan DFAM sendiri, dan perusahaan menegaskan tidak ada dampak langsung ke operasional maupun keuangannya. Karena ini bukan transaksi DFAM sendiri, pos-pos kinerja utama seperti ekuitas, arus kas, beban bunga, atau laba per saham tidak tersentuh langsung dalam laporan ini, tapi pelaku pasar perlu waspada kalau belakangan ternyata ada agunan yang bersinggungan dengan kepemilikan saham DFAM, karena dokumen ini tidak menjelaskan hubungan BKS dengan DFAM secara eksplisit. Yang perlu dipantau berikutnya adalah apakah DFAM atau Bursa Efek Indonesia akan meminta penjelasan lanjutan soal kaitan BKS dengan emiten, serta langkah apa yang diambil kreditor baru, Edy Selamat, dalam menagih piutang senilai Rp29,75 miliar itu, mengingat dokumen ini tidak mencantumkan tenggat waktu baru untuk pelunasan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Pengalihan Utang PT Buana Karya Sugiartha"
+ },
+ {
+  "slug": "dfam-utang-dafam-mataram-rp51-m-dialihkan-ke-cessie-edy-selamat",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Utang Dafam Mataram Rp51 M Dialihkan ke [Cessie] Edy Selamat",
+  "deck": "BNI mengalihkan piutang macet PT Dafam Mataram International senilai Rp51,02 miliar ke Edy Selamat lewat skema cessie, menyusul tiga surat somasi sejak akhir 2024.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T19:10:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DFAM_E019_12c7f1fd-9cef-470c-8ee0-6941218c5f87-20261222191018.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "BNI",
+   "cessie",
+   "Dafam Mataram International"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) menyampaikan keterbukaan informasi berisi pemberitahuan dari PT Bank Negara Indonesia (BNI) perihal pengalihan utang PT Dafam Mataram International, entitas yang memakai nama grup Dafam. Dalam surat bernomor ECR/4.10/2886/R tertanggal 18 Desember 2026, BNI menyebut posisi utang Dafam Mataram International dari fasilitas Kredit Investasi Menengah dengan plafon Rp50 miliar telah membengkak menjadi Rp51,02 miliar, terdiri dari pokok pinjaman Rp30,66 miliar, tunggakan bunga Rp18,63 miliar, denda Rp1,67 miliar, dan biaya lain Rp60,38 juta.",
+   "BNI menjelaskan bahwa sebelum pengalihan ini, pihaknya sudah tiga kali mengirim surat somasi ke Dafam Mataram International, yaitu pada 12 Desember 2024, 8 Januari 2025, dan 17 Februari 2025, tanpa ada pelunasan dari debitur. Karena itu, pada 17 Desember 2026 BNI mengalihkan seluruh piutangnya melalui skema cessie, yakni jual beli hak tagih utang, kepada pihak bernama Edy Selamat, berdasarkan Pasal 26 perjanjian kredit dan Pasal 613 KUH Perdata. Sejak tanggal pemberitahuan itu, seluruh hak tagih, hak istimewa, dan hak atas jaminan yang melekat pada utang tersebut, termasuk hak didahulukan atas agunan, beralih ke Edy Selamat, sehingga kewajiban pembayaran Dafam Mataram International selanjutnya ditujukan ke pihak itu, bukan lagi ke BNI.",
+   "Dalam laporannya ke Bursa Efek Indonesia, DFAM menyatakan peristiwa ini tidak berdampak terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha perseroan, karena utang tersebut tercatat atas nama Dafam Mataram International, bukan DFAM sendiri. Namun, pengalihan ini terjadi hanya beberapa hari setelah DFAM melaporkan kasus serupa, yakni pengalihan piutang BNI senilai Rp29,7 miliar atas nama PT Buana Karya Sugiartha, entitas lain yang juga disebut dalam laporan keterbukaan DFAM pekan ini."
+  ],
+  "fotoAdegan": "Exterior of a mid-sized Indonesian hotel building at dusk, parked cars near the entrance, quiet street",
+  "takeaway": "Rangkaian dua pengalihan utang bank dalam waktu kurang dari sepekan ini condong negatif bagi DFAM, sebab menunjukkan pola kredit macet pada entitas-entitas yang berasosiasi dengan nama Dafam, meski secara formal keduanya bukan utang DFAM sendiri. Yang tersentuh di sini bukan neraca DFAM secara langsung, melainkan arus kas dan beban utang di entitas-entitas terkait grup Dafam, dan cessie sendiri adalah mekanisme jual beli hak tagih utang dari bank ke pihak lain yang biasanya baru terjadi setelah debitur gagal bayar berkali-kali, seperti terlihat dari tiga surat somasi yang dikirim BNI sejak akhir 2024. Kalau persoalan arus kas di entitas-entitas ini ternyata saling terkait dengan grup usaha DFAM, bebannya berisiko merembet, apalagi ekuitas DFAM sendiri sudah nyaris habis pada laporan kuartal II 2026 lalu. Yang perlu dipantau berikutnya adalah apakah DFAM akan menerbitkan keterbukaan informasi lanjutan soal status Dafam Mataram International maupun Buana Karya Sugiartha, dan apakah persoalan utang di entitas-entitas tersebut akan tercermin di laporan keuangan DFAM pada periode mendatang.",
+  "sentimen": "negatif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Pengalihan Utang PT Dafam Mataram International"
+ },
+ {
+  "slug": "krya-direktur-dan-sekper-nadira-kamil-mundur-rups-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "KRYA: Direktur dan Sekper Nadira Kamil [Mundur], RUPS Menyusul",
+  "deck": "Direktur KRYA yang merangkap Sekretaris Perusahaan, Nadira Kamil, mengajukan pengunduran diri efektif 18 Desember 2026; RUPS akan memutuskan nasib jabatan direksinya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:54:16",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KRYA_E019_69c69ca1-7af6-4927-a3ac-4d43ee24ccb1-20261222175418.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KRYA",
+  "tags": [
+   "KRYA",
+   "pengunduran diri direktur",
+   "sekretaris perusahaan"
+  ],
+  "body": [
+   "PT Bangun Karya Perkasa Jaya Tbk (KRYA) mengumumkan telah menerima surat tertanggal 17 Desember 2026 dari Nadira Kamil, S.H., LL.B., M.Kn., yang berisi permohonan pengunduran diri dari jabatan Direktur sekaligus pengunduran diri dari penugasannya sebagai Sekretaris Perusahaan. Surat tersebut diterima perusahaan melalui email pada 22 Desember 2026, dengan tanggal efektif yang dimohonkan 18 Desember 2026.",
+   "Perseroan menyatakan permohonan pengunduran diri dari jabatan Direktur akan diproses sesuai Anggaran Dasar Perseroan dan peraturan pasar modal, termasuk melalui penyelenggaraan Rapat Umum Pemegang Saham (RUPS) untuk memutuskannya. Sampai tanggal laporan ini terbit, status hukum jabatan Nadira Kamil sebagai Direktur masih berlaku penuh karena proses pengunduran dirinya belum rampung. Untuk penugasan sebagai Sekretaris Perusahaan, status dan tanggal efektif berakhirnya penugasan itu juga belum ditetapkan dan masih menunggu keputusan Perseroan.",
+   "Perseroan menegaskan permohonan ini tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, maupun kelangsungan usahanya, dan akan mengambil langkah untuk memastikan kesinambungan fungsi pengurusan serta pemenuhan kewajiban pelaporan kepada OJK dan Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Steel beams being welded at a construction site in an industrial area, workers in safety helmets under overcast morning sky",
+  "takeaway": "Laporan ini netral bagi fundamental KRYA, karena yang berubah hanya personel pengurus, bukan struktur modal, utang, atau arus kas perusahaan. Yang perlu diperhatikan pemegang saham adalah fungsi Sekretaris Perusahaan, yaitu jabatan yang jadi jembatan resmi perusahaan dengan bursa dan otoritas pasar modal, karena kekosongan di posisi itu bisa memengaruhi kecepatan dan kualitas keterbukaan informasi KRYA ke depan jika pengganti tidak segera ditunjuk. Jabatan Direktur sendiri belum benar-benar lowong, sebab dokumen menyebut status hukumnya masih berlaku sampai proses pengunduran diri selesai. Yang perlu dipantau berikutnya adalah kepastian tanggal efektif berakhirnya penugasan Sekretaris Perusahaan serta RUPS yang akan memutuskan permohonan pengunduran diri Direktur, meski dokumen ini belum mencantumkan tanggal RUPS tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Pengunduran Diri Direksi dan/atau Komisaris",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Tanggal efektif pengunduran diri yang dimohonkan"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-mcor-digelar-28-januari-2027-agenda-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MCOR Digelar 28 Januari 2027, [Agenda] Menyusul",
+  "deck": "Bank China Construction Bank Indonesia (MCOR) menjadwalkan RUPSLB pada 28 Januari 2027, tapi agenda rapat belum diungkap dalam pengumuman ini.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:45:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MCOR_E001_1596688e-ef57-4e89-b341-f2af4c06b3c5-20261222174527.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MCOR",
+  "tags": [
+   "MCOR",
+   "RUPSLB",
+   "Bank China Construction Bank Indonesia",
+   "perbankan"
+  ],
+  "body": [
+   "PT Bank China Construction Bank Indonesia Tbk (MCOR) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada 28 Januari 2027 pukul 15.00 WIB, bertempat di Gedung Sahid Sudirman Center, Jakarta. Pengumuman yang diteken Corporate Secretary Thomas Widianto ini menyebutkan rapat akan digelar secara hybrid, yaitu tatap muka dengan pembatasan jumlah kehadiran dan daring melalui aplikasi eASY.KSEI yang menyediakan fasilitas kuasa elektronik (e-proxy), pemungutan suara elektronik (e-voting), serta siaran zoom. Dokumen ini belum mencantumkan agenda atau mata acara rapat.",
+   "Perseroan menetapkan 5 Januari 2027 sebagai Tanggal Daftar Pemegang Saham (DPS). Pemegang saham yang namanya tercatat pada penutupan perdagangan di Bursa Efek Indonesia tanggal itu yang berhak hadir dan memberikan suara dalam RUPSLB. Pemanggilan resmi rapat, yang menurut aturan OJK wajib memuat agenda lengkap, akan diterbitkan pada 6 Januari 2027 melalui situs web perseroan, Bursa Efek Indonesia, dan KSEI, dalam Bahasa Indonesia dan Inggris.",
+   "Pengumuman ini juga mengingatkan hak pemegang saham untuk mengusulkan mata acara rapat. Satu atau beberapa pemegang saham yang bersama-sama memegang minimal 1/20 dari seluruh saham dengan hak suara sah dapat mengajukan usul secara tertulis kepada Direksi, paling lambat tujuh hari sebelum Pemanggilan Rapat, dengan syarat diajukan dengan itikad baik, mempertimbangkan kepentingan perseroan, disertai alasan dan bahan pendukung, serta tidak bertentangan dengan peraturan dan anggaran dasar."
+  ],
+  "fotoAdegan": "Bank teller assisting a customer at a counter inside a modern Jakarta bank branch, soft afternoon light",
+  "takeaway": "Laporan ini netral bagi emiten karena isinya baru jadwal administratif RUPSLB, belum ada keputusan atau aksi korporasi yang bisa dinilai dampaknya terhadap kinerja. Karena agenda belum diumumkan, belum jelas pos mana yang akan tersentuh, misalnya jumlah saham beredar bisa berubah kalau RUPS nanti menyetujui penerbitan saham baru, yang pada gilirannya memengaruhi laba per saham dan hak suara pemegang saham lama, sehingga pelaku pasar biasanya menunggu kejelasan agenda sebelum menilai arahnya. Yang perlu dipantau berikutnya adalah pemanggilan resmi pada 6 Januari 2027 yang akan memuat agenda lengkap rapat, dan pelaksanaan RUPSLB itu sendiri pada 28 Januari 2027, sementara kepemilikan saham per 5 Januari 2027 menentukan siapa yang berhak hadir dan memberi suara.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-05",
+    "acara": "Tanggal Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-01-28",
+    "acara": "Pelaksanaan RUPSLB secara hybrid"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-interim-ibst-rp111-04-per-saham-cair-13-januari",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim IBST Rp150 Miliar: [Cair] 13 Januari",
+  "deck": "IBST menetapkan total dividen interim tahun buku 2026 sebesar Rp150,00 miliar, setara Rp111,04 per saham, dibayarkan 13 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:43:09",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_IBST_E019_878e5059-8ebc-4e49-808a-4d2fdca245e2-20261222174311.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IBST",
+  "tags": [
+   "IBST",
+   "dividen interim",
+   "BEI",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Inti Bangun Sejahtera Tbk (IBST) mengungkapkan total dana yang disiapkan untuk dividen interim tahun buku 2026, yaitu Rp150.004.483.094,08 atau dibulatkan Rp150,00 miliar, dengan nilai per saham tetap Rp111,04 seperti diumumkan sebelumnya. Perusahaan menyertakan data keuangan per 30 September 2026 sebagai dasar perhitungan: laba bersih yang menjadi hak pemegang saham induk Rp206,22 miliar, saldo laba ditahan yang bebas digunakan Rp1,50 triliun, dan total ekuitas Rp2,79 triliun. Artinya, dana yang dibagikan setara sekitar 73 persen dari laba bersih sembilan bulan perusahaan, tetapi hanya sekitar 5,4 persen dari total ekuitas dan 10 persen dari laba ditahannya.",
+   "Jadwalnya tidak berubah dari pengumuman sebelumnya. Perdagangan saham dengan hak dividen (cum dividen) di pasar reguler dan negosiasi berakhir 6 Januari 2027, sedangkan di pasar tunai berakhir 8 Januari 2027. Saham mulai diperdagangkan tanpa hak dividen (ex dividen) mulai 7 Januari 2027 di pasar reguler dan negosiasi, serta 11 Januari 2027 di pasar tunai. Pemegang saham yang berhak menerima dividen adalah yang namanya tercatat dalam daftar pemegang saham per 8 Januari 2027 pukul 16.15 WIB, dengan pembayaran pada 13 Januari 2027.",
+   "Bagi pemegang saham yang sahamnya disimpan di PT Kustodian Sentral Efek Indonesia (KSEI), dana akan disalurkan lewat perusahaan efek atau bank kustodian tempat rekening efek dibuka. Pemegang saham warkat fisik menerima dana langsung ke rekening bank masing-masing. Dividen untuk wajib pajak dalam negeri tidak dipotong pajak penghasilan, sementara wajib pajak luar negeri dikenakan pemotongan sesuai ketentuan yang berlaku, dengan tarif tertinggi 20 persen jika dokumen keterangan domisili pajak tidak diserahkan ke KSEI paling lambat 8 Januari 2027 pukul 16.15 WIB.",
+   "Keputusan ini diambil Direksi setelah mendapat persetujuan Dewan Komisaris pada 22 Desember 2026, mengacu pada Pasal 72 ayat (1) dan (4) UU Perseroan Terbatas serta Pasal 27 ayat (4) anggaran dasar perusahaan, yang memungkinkan pembagian dividen sebelum tahun buku berakhir. Perusahaan menegaskan kekayaan bersihnya tetap di atas jumlah modal disetor ditambah cadangan wajib setelah pembagian ini, sehingga tidak mengganggu kewajiban ke kreditor maupun operasional usaha. Dividen interim ini nantinya akan diperhitungkan dalam keputusan Rapat Umum Pemegang Saham Tahunan berikutnya."
+  ],
+  "fotoAdegan": "Technicians in safety harnesses climbing a telecommunications tower against a clear rural sky, midday light",
+  "takeaway": "Laporan ini saya nilai positif bagi pemegang saham IBST, karena total dividen Rp150,00 miliar yang dibagikan ternyata hanya memakan sekitar 5,4 persen dari total ekuitas dan 10 persen dari laba ditahannya, jauh dari mengganggu modal perusahaan, sementara pemegang saham tetap menerima sekitar 73 persen dari laba bersih sembilan bulan terakhir dalam bentuk tunai. Yang tersentuh adalah kas dan ekuitas perusahaan: begitu dividen dibayar, kas keluar dan laba ditahan, yaitu akumulasi keuntungan tahun-tahun lalu yang belum dibagikan, berkurang sebesar nilai dividen itu, meski sisa laba ditahan yang tersisa masih jauh lebih besar dari jumlah yang dibagikan. Yang perlu dipantau pemegang saham berikutnya adalah tanggal pencatatan pemegang saham berhak pada 8 Januari 2027, tanggal pembayaran pada 13 Januari 2027, serta keputusan Rapat Umum Pemegang Saham Tahunan berikutnya yang akan memperhitungkan dividen interim ini secara resmi.",
+  "sentimen": "positif",
+  "peristiwa": "dividen",
+  "judulIdx": "Pembagian dividen interim",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Pengumuman di BEI dan website Perseroan"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Akhir cum dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Awal perdagangan ex dividen di pasar reguler dan negosiasi"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Akhir cum dividen di pasar tunai dan recording date"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Awal perdagangan ex dividen di pasar tunai"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Pembayaran dividen interim tahun buku 2026"
+   }
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T17:42:37",
+    "ringkas": "Total dividen interim IBST terungkap Rp150,00 miliar, setara 73% laba bersih namun hanya 5,4% dari ekuitas per September 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_IBST_E007_20b5519c-7f0b-460c-b718-6823252a16af-20261222174239.pdf",
+    "judulIdx": "Jadwal Aksi Korporasi Dividen Tunai Interim"
+   }
+  ],
+  "diperbarui": "2026-12-22T17:42:37"
+ },
+ {
   "slug": "jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil",
   "category": "BUMN",
   "title": "Jelang Nataru, Harga Beras dan Minyak Goreng di Cimahi [Stabil]",
@@ -57,6 +250,44 @@ var ARTICLES = [
   "kreditFoto": "Perum BULOG",
   "takeaway": "Angka konkret dalam siaran ini adalah klaim BULOG bahwa penyerapan gabah dan beras di Jawa Barat sepanjang 2026 mencapai 104 persen dari target, yang dikerjakan lewat 32 mitra makloon, yaitu perusahaan penggilingan yang mengolah gabah petani jadi beras atas kontrak BULOG, di delapan kabupaten/kota. Yang terdampak langsung adalah ke-32 mitra penggilingan itu, karena mereka diminta menaikkan standar mutu berasnya, lebih bersih dan butir lebih utuh, supaya memenuhi syarat sebagai Cadangan Beras Pemerintah, yakni stok beras yang disimpan negara untuk menstabilkan harga dan menyalurkan bantuan sosial. Petani penyetor gabah juga ikut terdampak karena penyerapan hasil panen mereka bergantung pada kapasitas mitra-mitra ini. Yang belum bisa disimpulkan dari pertemuan ini adalah berapa target pengadaan 2027 dan standar mutu yang akan dipatok secara pasti, sebab acara ini baru tahap evaluasi dan sosialisasi, belum memuat angka atau aturan turunan. Itu baru akan terlihat dari dokumen rencana pengadaan BULOG untuk musim panen 2027 yang biasanya terbit menjelang panen raya awal tahun.",
   "imageV": "mxyktvb7"
+ },
+ {
+  "slug": "oasa-laksanakan-private-placement-103-9-juta-saham-rp154-6-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "OASA Laksanakan [Private Placement] 103,9 Juta Saham Rp154/6 Jan 2027",
+  "deck": "OASA akan menerbitkan 103,9 juta saham baru tanpa hak memesan efek terlebih dahulu pada 6 Januari 2027, seharga Rp154 per saham, senilai Rp16 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:38:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OASA_E008_df330de8-87bf-4ee7-a31b-22d9471da50d-20261222173900.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OASA",
+  "tags": [
+   "OASA",
+   "private placement",
+   "penambahan modal",
+   "Maharaksa Biru Energi"
+  ],
+  "body": [
+   "PT Maharaksa Biru Energi Tbk (OASA) akan melaksanakan penambahan modal tanpa hak memesan efek terlebih dahulu (HMETD) sebanyak 103.900.000 saham baru pada 6 Januari 2027. Harga pelaksanaannya Rp154 per saham, sehingga total dana yang masuk ke kas perusahaan dari penerbitan ini mencapai Rp16.000.600.000, atau sekitar Rp16 miliar.",
+   "Penerbitan ini merupakan bagian dari skema penambahan modal tanpa HMETD yang sudah disetujui pemegang saham dalam RUPS 8 September 2025, dengan jatah maksimum 634.722.000 saham, setara 10 persen dari jumlah saham OASA sebelum penambahan modal yakni 6.347.220.000 saham. Tranche kali ini adalah pelaksanaan pertama dari jatah tersebut, sehingga total saham yang sudah dieksekusi baru 103.900.000 saham dan masih menyisakan 530.822.000 saham yang belum dilaksanakan dari jatah yang disetujui RUPS.",
+   "Dengan penambahan ini, jumlah saham OASA yang beredar akan naik dari 6.347.220.000 menjadi 6.451.120.000 saham. Nilai nominal saham tetap Rp100 per lembar. Dokumen keterbukaan ini disampaikan perusahaan kepada bursa pada 22 Desember 2026."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting pipelines at an industrial energy plant under an overcast sky, wide shot.",
+  "takeaway": "Laporan ini condong netral bagi pemegang saham OASA, karena saham baru yang diterbitkan kali ini hanya sekitar 1,6 persen dari total saham setelah penambahan modal, jauh dari skala yang bisa mengubah peta kendali perusahaan. Yang tersentuh adalah jumlah saham beredar dan laba per saham, yakni keuntungan perusahaan yang dibagi rata ke tiap lembar saham: karena skema ini tanpa hak memesan efek terlebih dahulu, pemegang saham lama tidak diberi kesempatan menjaga proporsi kepemilikannya, sehingga laba per saham berpotensi sedikit terdilusi, meski di sisi lain perusahaan mendapat dana segar Rp16 miliar untuk modal kerja. Yang perlu dipantau adalah pelaksanaan pada 6 Januari 2027 serta sisa 530.822.000 saham dari jatah RUPS yang belum dilaksanakan, karena skema ini bisa berlanjut dengan tranche-tranche berikutnya hingga jatah itu habis.",
+  "sentimen": "netral",
+  "peristiwa": "right-issue",
+  "judulIdx": "Rencana Pelaksanaan Penambahan Modal Tanpa HMETD",
+  "jadwal": [
+   {
+    "tanggal": "2025-09-08",
+    "acara": "RUPS menyetujui penambahan modal tanpa HMETD"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Pelaksanaan penerbitan 103,9 juta saham baru"
+   }
+  ]
  },
  {
   "slug": "bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar",
@@ -114,6 +345,134 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "takeaway": "Perubahan intinya bukan pada jenis dokumen ekspor, melainkan pada siapa yang mengawasi: mulai 1 Januari 2027, PT Danantara Sumber Daya Indonesia menjadi pintu wajib yang memeriksa setiap pengajuan ekspor batu bara, sawit, dan feroaloi sebelum barang dikirim, meski eksportir tetap bertransaksi dan menanggung urusan bea cukai sendiri. Yang terdampak langsung adalah perusahaan eksportir ketiga komoditas itu, surveyor, dan lembaga penerbit izin yang harus menyesuaikan alur kerja dengan sistem baru ini. Arahnya cukup jelas, pemerintah memperketat pengawasan aliran uang dari ekspor sumber daya alam lewat satu pintu BUMN, sejalan dengan upaya menutup celah permainan harga ekspor dan dana hasil ekspor yang tidak kembali ke dalam negeri. Yang masih perlu dicermati adalah kesiapan teknisnya, karena Mendag sendiri mengakui pihaknya baru akan memastikan kesiapan sistem elektronik dan prosedur kerja pada hari sosialisasi aturan ini digelar, padahal penerapannya dimulai kurang dari dua minggu lagi.",
   "imageV": "mxyku0h0"
+ },
+ {
+  "slug": "pnmp-terbitkan-obligasi-sukuk-orange-rp1-22-t-efektif-8-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "PNMP Terbitkan Obligasi-Sukuk Orange Rp1,22 T: [Efektif] 8 Jan 2027",
+  "deck": "PNM menerbitkan obligasi tahap V Rp435,03 miliar dan sukuk mudharabah tahap VI Rp787,975 miliar, dengan pencatatan di BEI dijadwalkan 18 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:29:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_PNMP_E021_48adf341-9db5-4164-96ab-5ea3dc45c258-20261222172916.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PNMP",
+  "tags": [
+   "PNMP",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (PNMP) menerbitkan Obligasi Berwawasan Sosial Orange Berkelanjutan I Tahap V Tahun 2027 senilai total Rp435,03 miliar. Obligasi ini terbagi dua seri: Seri A senilai Rp283,6 miliar dengan bunga tetap 7,75 persen per tahun berjangka 370 hari kalender sejak tanggal emisi, dan Seri B senilai Rp151,43 miliar dengan bunga tetap 8,25 persen per tahun berjangka 3 tahun. Bunga dibayarkan tiap tiga bulan, dengan pembayaran pertama pada 15 April 2027 dan pelunasan sekaligus pembayaran bunga terakhir pada 25 Januari 2028 untuk Seri A serta 15 Januari 2030 untuk Seri B.",
+   "Bersamaan dengan obligasi, perseroan juga menerbitkan Sukuk Mudharabah Berwawasan Sosial Orange Berkelanjutan I Tahap VI Tahun 2027 dengan total dana Rp787,975 miliar. Seri A sukuk senilai Rp765,83 miliar memberi nisbah bagi hasil 34,90 persen dengan indikasi imbal hasil 7,75 persen per tahun untuk jangka waktu 370 hari kalender, sementara Seri B senilai Rp22,145 miliar memberi nisbah 37,15 persen dengan indikasi imbal hasil 8,25 persen per tahun untuk jangka waktu 3 tahun. Jadwal pembayaran bagi hasil dan pelunasan sukuk ini mengikuti jadwal yang sama dengan obligasi di atas.",
+   "Kedua instrumen ini adalah bagian dari program pendanaan berkelanjutan yang jauh lebih besar, yaitu Obligasi Berwawasan Sosial Orange Berkelanjutan I bertarget total Rp6 triliun dan Sukuk Mudharabah Berwawasan Sosial Orange Berkelanjutan I bertarget total Rp10 triliun. Pefindo memberi peringkat idAAA untuk obligasi dan idAAA syariah untuk sukuk, peringkat tertinggi dalam skala pemeringkatan lembaga tersebut. Penjamin pelaksana emisi terdiri dari Bahana Sekuritas, BRI Danareksa Sekuritas, Indo Premier Sekuritas, Mandiri Sekuritas, dan Trimegah Sekuritas Indonesia Tbk, dengan Bank KB Indonesia Tbk sebagai wali amanat. Perseroan menyebut risiko utama yang dihadapi adalah risiko pembiayaan, yaitu kemungkinan nasabah gagal membayar kembali fasilitas pembiayaan yang telah diberikan.",
+   "Masa penawaran umum berlangsung 11-12 Januari 2027, dengan tanggal penjatahan 13 Januari 2027 dan distribusi elektronik atau tanggal emisi pada 15 Januari 2027. Uang pemesanan yang tidak terpenuhi dikembalikan pada tanggal yang sama, sementara pencatatan di Bursa Efek Indonesia dijadwalkan 18 Januari 2027. Tanggal efektif dari Otoritas Jasa Keuangan untuk penerbitan ini sudah diperoleh pada 8 Januari 2027."
+  ],
+  "fotoAdegan": "Indonesian women's microfinance group meeting outdoors in a village, exchanging cash and notebooks, soft morning light",
+  "takeaway": "Laporan ini NETRAL: penerbitan obligasi tahap kelima dan sukuk tahap keenam ini adalah pendanaan rutin dalam program berkelanjutan yang sudah direncanakan sejak awal, total bertarget Rp6 triliun untuk obligasi dan Rp10 triliun untuk sukuk, bukan sinyal perubahan fundamental mendadak. Yang tersentuh adalah beban bunga dan utang perseroan, karena dana Rp435,03 miliar dari obligasi dan Rp787,975 miliar dari sukuk menambah kewajiban berbunga 7,75 sampai 8,25 persen per tahun yang harus dibayar tiap tiga bulan, tapi di sisi lain menambah kapasitas pembiayaan yang memang jadi bisnis utama PNM lewat Mekaar dan ULaMM. Peringkat idAAA dari Pefindo, peringkat tertinggi yang ada, menunjukkan kemampuan bayar perseroan masih dinilai sangat kuat meski utang bertambah. Yang perlu dipantau berikutnya adalah masa penawaran umum pada 11-12 Januari 2027 dan pencatatan resmi di Bursa Efek Indonesia pada 18 Januari 2027, yang akan menentukan apakah target dana tahap ini terserap penuh.",
+  "sentimen": "netral",
+  "judulIdx": "Penyampaian Prospektus dan / atau Term SheetInformasi Tambahan Ringkas",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Tanggal efektif dari OJK"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Awal masa penawaran umum obligasi dan sukuk"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Akhir masa penawaran umum obligasi dan sukuk"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Tanggal penjatahan"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Tanggal emisi, distribusi elektronik, dan pengembalian uang pemesanan"
+   },
+   {
+    "tanggal": "2027-01-18",
+    "acara": "Pencatatan di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-04-15",
+    "acara": "Pembayaran bunga dan bagi hasil pertama"
+   }
+  ]
+ },
+ {
+  "slug": "sukuk-bank-jatuh-tempo-18-jan-2027-pelunasan-rp500-m-siap",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk BANK Jatuh Tempo 18 Jan 2027: [Pelunasan] Rp500 M Siap",
+  "deck": "Bank Aladin Syariah menyatakan sudah menyiapkan dana Rp500 miliar dari kas internal untuk melunasi pokok Sukuk Wakalah Berkelanjutan I Tahap I 2025 yang jatuh tempo 18 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:27:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BANK_E019_3fec3ec4-171a-46e5-8d62-ebb0bc4229d6-20261222172747.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BANK",
+  "tags": [
+   "BANK",
+   "sukuk",
+   "Bank Aladin Syariah",
+   "obligasi syariah"
+  ],
+  "body": [
+   "PT Bank Aladin Syariah Tbk (BANK) menyampaikan keterbukaan informasi kepada Bursa Efek Indonesia bahwa perseroan telah menyediakan dana sebesar Rp500 miliar untuk melunasi pokok Sukuk Wakalah Berkelanjutan I Bank Aladin Syariah Tahap I Tahun 2025. Dana tersebut juga mencakup pembayaran imbalan atau bagi hasil terakhir kepada pemegang sukuk. Sukuk ini jatuh tempo pada 18 Januari 2027 dan pelunasannya akan diproses melalui PT Kustodian Sentral Efek Indonesia (KSEI) selaku lembaga penyimpanan dan penyelesaian.",
+   "Seluruh dana pelunasan berasal dari kas internal perseroan, tanpa menyebut rencana penerbitan utang baru atau pembiayaan pengganti. Surat pemberitahuan ini ditandatangani oleh Presiden Direktur Koko T. Rachmadi pada 22 Desember 2026 dan merujuk pada Peraturan BEI Nomor I-E poin IV.2.11 serta POJK Nomor 31/POJK.04/2015 tentang keterbukaan informasi atau fakta material, yang mewajibkan emiten melapor lebih awal sebelum tanggal jatuh tempo kewajiban surat utangnya."
+  ],
+  "fotoAdegan": "Interior of a modern Indonesian bank branch with an empty teller counter and queue barriers, soft morning light",
+  "takeaway": "Laporan ini condong positif bagi BANK karena perseroan menegaskan sudah punya dana tunai sendiri, bukan pinjaman baru, untuk melunasi kewajiban Rp500 miliar tepat waktu. Pos yang tersentuh adalah arus kas dan utang: kas internal yang dipakai berarti likuiditas atau uang tunai yang siap pakai perseroan cukup besar untuk menutup kewajiban tanpa perlu mencari pembiayaan pengganti, dan setelah pelunasan beban utang sukuk ini akan hilang dari neraca perseroan. Yang perlu dipantau selanjutnya adalah apakah pelunasan benar-benar terealisasi pada tanggal jatuh tempo 18 Januari 2027 sesuai jadwal, serta bagaimana posisi kas perseroan setelah dana sebesar itu keluar dari kas internal.",
+  "sentimen": "positif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasi Ketersediaan Dana dan Pelunasan Sukuk Wakalah Berkelanjutan I Bank Aladin Syariah Tahap ITahun 2025",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-18",
+    "acara": "Jatuh tempo dan pelunasan pokok Sukuk Wakalah Tahap I"
+   }
+  ]
+ },
+ {
+  "slug": "rupst-kedua-arti-21-des-direksi-agus-baskoro-jadi-dirut-utama",
+  "category": "Aksi Korporasi",
+  "title": "RUPST Kedua ARTI 21 Des: [Direksi] Agus Baskoro Jadi Dirut Utama",
+  "deck": "RUPST Tahunan Kedua ARTI menyetujui susunan direksi dan komisaris baru efektif 21 Desember 2026, berlaku lima tahun hingga 2031.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T17:20:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ARTI_E036_f8d50dac-058d-41bf-b624-2cc9b3d9ba3a-20261222172044.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ARTI",
+  "tags": [
+   "ARTI",
+   "RUPST",
+   "Pergantian Direksi",
+   "Opini Audit"
+  ],
+  "body": [
+   "Ratu Prabu Energi Tbk (ARTI) menggelar Rapat Umum Pemegang Saham Tahunan Kedua pada Senin, 21 Desember 2026, di Gedung Ratu Prabu 1, Jakarta Selatan. Rapat dihadiri pemegang saham yang mewakili 2.720.995.937 saham atau 34,706 persen dari total 7.840.000.000 saham ARTI yang beredar, sudah memenuhi syarat kuorum. Seluruh empat agenda rapat disetujui dengan suara setuju 2.716.295.737 saham atau 99,83 persen, abstain 4.700.200 saham, dan tanpa ada suara menolak.",
+   "Pada agenda ketiga, rapat menyetujui perubahan susunan pengurus. Agus Cahyo Baskoro diangkat sebagai Direktur Utama baru, didampingi Gregory O. Maras dan Thomas Say sebagai Direktur. Di jajaran komisaris, Pradnando A. Ronoamiseno naik menjadi Komisaris Utama dan Aidi Kusumo menjabat Komisaris Independen. Seluruh posisi ini adalah jabatan pertama bagi masing-masing orang di ARTI, berlaku efektif sejak rapat ditutup pada 21 Desember 2026 hingga 20 Desember 2031, atau masa jabatan lima tahun.",
+   "Rapat juga mengesahkan laporan keuangan konsolidasian ARTI untuk tahun buku 2025 yang diaudit oleh Kantor Akuntan Publik Irfan Waluyo dan Rekan, dengan opini wajar dengan pengecualian tertanggal 8 Juni 2026. Pemegang saham mayoritas, PT Ratu Prabu, hadir mewakili 2.591.776.837 saham lewat kuasa yang diteken Gregory O. Maras, sementara saham milik publik yang hadir tercatat 129.219.100 lembar. Selain itu, rapat memberi wewenang kepada Dewan Komisaris untuk menunjuk akuntan publik tahun buku 2026 serta menetapkan honorarium direksi dan komisaris, dengan penetapan honorarium komisaris masih memerlukan persetujuan tambahan dari PT Ratu Prabu."
+  ],
+  "fotoAdegan": "Industrial oil storage tanks and pipelines at a refinery complex, early morning haze, no people visible",
+  "takeaway": "Laporan ini netral bagi ARTI: pergantian direksi dan komisaris ini murni formalitas RUPST yang hasilnya sudah diketahui pasar sejak pengumuman sebelumnya, tanpa mengubah jumlah saham beredar atau peta kendali perseroan karena PT Ratu Prabu tetap pemegang saham mayoritas. Detail yang baru dan patut dicermati adalah opini auditor atas laporan keuangan 2025 yang berstatus wajar dengan pengecualian, bukan opini bersih yang biasa didapat perusahaan sehat, artinya auditor punya catatan atas sebagian pos laporan keuangan, sejalan dengan kondisi ekuitas ARTI yang sebelumnya sudah dilaporkan minus. Yang perlu dipantau berikutnya adalah penunjukan akuntan publik untuk mengaudit buku 2026, yang wewenangnya baru diserahkan RUPS kepada Dewan Komisaris, serta apakah opini audit tahun depan masih bercatatan atau sudah kembali bersih.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPST Tahunan Kedua ARTI menyetujui pergantian pengurus"
+   },
+   {
+    "tanggal": "2031-12-20",
+    "acara": "Akhir masa jabatan direksi dan komisaris baru ARTI"
+   }
+  ]
  },
  {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
@@ -23012,8 +23371,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-elsa-13-januari-2027-pemanggilan-resmi-22-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB ELSA 13 Januari 2027: [Pemanggilan] Resmi 22 Desember",
-  "deck": "ELSA menjadwalkan RUPSLB elektronik 13 Januari 2027; pemanggilan resmi beserta agenda rapat baru diumumkan 22 Desember 2026.",
+  "title": "RUPSLB ELSA 13 Januari 2027: [Pergantian] Komisaris Independen",
+  "deck": "Elnusa menerbitkan pemanggilan resmi RUPSLB 13 Januari 2027 dengan agenda tunggal pergantian komisaris independen, menyusul permintaan pengendali PT Pertamina Hulu Energi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "7 Desember 2026",
   "isoDate": "2026-12-07T18:32:25",
@@ -23023,37 +23382,35 @@ var ARTICLES = [
   "tags": [
    "ELSA",
    "RUPSLB",
-   "Elnusa Tbk",
-   "pemegang saham"
+   "Komisaris Independen",
+   "Pertamina Hulu Energi"
   ],
   "body": [
-   "Elnusa Tbk (ELSA) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 13 Januari 2027 pukul 14.00 WIB. Rapat akan digelar sepenuhnya secara elektronik melalui sistem eASY.KSEI yang disediakan PT Kustodian Sentral Efek Indonesia. Tanggal Daftar Pemegang Saham (DPS) yang berhak hadir ditetapkan pada Senin, 21 Desember 2026 pukul 16.00 WIB, sementara pemanggilan resmi yang memuat mata acara rapat baru akan diumumkan pada Selasa, 22 Desember 2026.",
-   "Perseroan juga membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Sesuai Pasal 16 POJK 15/2020, satu atau lebih pemegang saham yang bersama-sama mewakili minimal 1/20 atau lima persen dari total saham dengan hak suara sah dapat mengajukan usulan agenda secara tertulis kepada direksi. Usulan itu harus diterima paling lambat tujuh hari sebelum tanggal pemanggilan, yaitu Selasa, 15 Desember 2026 pukul 16.00 WIB, dan akan dimasukkan ke mata acara rapat jika sesuai anggaran dasar perseroan.",
-   "Bagi pemegang saham yang tidak bisa hadir langsung, Elnusa menyediakan fasilitas pemberian kuasa lewat e-Proxy di aplikasi eASY.KSEI maupun surat kuasa konvensional yang formulirnya dapat diunduh dari situs perseroan. Fasilitas ini tersedia sejak tanggal pemanggilan rapat sampai satu hari kerja sebelum RUPSLB digelar. Surat pengumuman ini ditandatangani oleh Direktur Utama Perseroan dan ditembuskan ke Bursa Efek Indonesia, KSEI, serta Dewan Komisaris Elnusa."
+   "Elnusa Tbk (ELSA) menerbitkan pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 22 Desember 2026, dengan agenda tunggal: persetujuan perubahan susunan pengurus perseroan. Rapat akan digelar Rabu, 13 Januari 2027 pukul 14.00 WIB, secara elektronik melalui eASY.KSEI, serta secara terbatas di Graha Elnusa dengan kuota hadir fisik hanya 10 orang berdasarkan siapa cepat dia dapat.",
+   "Agenda ini muncul menyusul surat pengunduran diri Komisaris Independen Elnusa yang diterima perseroan pada 15 Oktober 2026. PT Pertamina Hulu Energi, pemegang saham pengendali yang menguasai 51,103 persen saham Elnusa, telah meminta penyelenggaraan RUPSLB ini sejak 22 Juli 2026 lewat surat resmi kepada perseroan. Dokumen pemanggilan belum menyebutkan nama calon pengganti komisaris independen tersebut.",
+   "Pemegang saham yang berhak hadir dan memberi suara adalah yang tercatat dalam Daftar Pemegang Saham (DPS) per 21 Desember 2026 pukul 16.00 WIB. Batas waktu pemegang saham mengusulkan tambahan mata acara, yakni 15 Desember 2026, sudah lewat tanpa usulan tambahan, sehingga agenda final rapat hanya satu yaitu pergantian pengurus ini. Fasilitas pemberian kuasa elektronik (e-Proxy) lewat eASY.KSEI maupun surat kuasa konvensional tersedia sejak tanggal pemanggilan ini hingga satu hari kerja sebelum rapat.",
+   "Keputusan akhir soal siapa yang akan mengisi kursi komisaris independen baru hanya akan diketahui setelah RUPSLB benar-benar digelar dan pemungutan suara selesai, karena dokumen pemanggilan ini hanya memuat agenda, bukan hasilnya."
   ],
   "fotoAdegan": "Exterior of a modern glass office tower in a Jakarta business district at dusk, city lights reflecting softly",
-  "takeaway": "Pengumuman ini netral bagi investor karena isinya sebatas jadwal dan prosedur RUPSLB, belum memuat agenda atau keputusan korporasi yang bisa dinilai dampaknya terhadap kinerja Elnusa. Yang tersentuh di sini adalah hak suara pemegang saham, sebab RUPSLB adalah forum tempat pemegang saham memutuskan hal-hal penting seperti perubahan direksi atau aksi korporasi, dan ambang 1/20 saham untuk mengusulkan agenda menentukan siapa yang bisa ikut menentukan isi rapat. Dampak nyata terhadap ekuitas, arus kas, atau jumlah saham beredar baru bisa dinilai setelah mata acara rapat benar-benar diumumkan. Yang perlu dipantau berikutnya adalah pemanggilan resmi RUPSLB pada 22 Desember 2026 karena saat itu agenda lengkap rapat baru terbuka, batas akhir usulan agenda pemegang saham pada 15 Desember 2026 pukul 16.00 WIB, serta pelaksanaan rapat sendiri pada 13 Januari 2027.",
+  "takeaway": "Pemanggilan ini netral bagi kinerja Elnusa karena agendanya murni soal tata kelola, yakni mengisi kekosongan kursi komisaris independen, bukan transaksi atau aksi korporasi yang mengubah modal, utang, atau kas perseroan. Yang tersentuh bukan angka laporan keuangan seperti ekuitas atau laba per saham, melainkan struktur pengawasan perseroan, karena komisaris independen bertugas mengawasi direksi secara bebas dari kepentingan pemegang saham mayoritas, dan pelaku pasar memperhatikan hal ini apalagi usulan pergantian datang dari pengendali mayoritas, PT Pertamina Hulu Energi, yang menguasai lebih dari separuh saham Elnusa. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 13 Januari 2027, terutama nama yang diajukan dan disetujui sebagai komisaris independen baru, karena rekam jejaknya baru akan terbuka mendekati atau saat rapat berlangsung.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-15",
-    "acara": "Batas akhir usulan mata acara RUPSLB oleh pemegang saham"
-   },
-   {
-    "tanggal": "2026-12-21",
-    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-22",
-    "acara": "Pemanggilan resmi RUPSLB beserta mata acara rapat"
-   },
-   {
     "tanggal": "2027-01-13",
-    "acara": "Pelaksanaan RUPSLB secara elektronik"
+    "acara": "Pelaksanaan RUPSLB, agenda pergantian komisaris independen"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T18:10:52",
+    "ringkas": "Elnusa terbitkan pemanggilan resmi RUPSLB 13 Januari 2027, agendanya pergantian komisaris independen usai pengunduran diri sejak Oktober 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ELSA_E002_11b40db5-f7c7-4c1c-b997-2dd702faaf21-20261222181054.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-22T18:10:52"
  },
  {
   "slug": "perubahan-dana-ipo-mdla-alihkan-rp23-98-miliar-ke-aam",
@@ -41255,8 +41612,8 @@ var ARTICLES = [
  {
   "slug": "pnse-terima-dividen-interim-rp49-5-miliar-dari-anak-usaha",
   "category": "Aksi Korporasi",
-  "title": "PNSE Terima [Dividen Interim] Rp49,5 Miliar dari Anak Usaha",
-  "deck": "Anak usaha PNSE, PT Bali Realtindo Benoa, membagikan dividen interim Rp50 miliar untuk tahun buku 2026; bagian PNSE sebesar Rp49,5 miliar dibayar paling lambat 23 November 2026.",
+  "title": "Dividen Interim II BRB ke PNSE Rp49,5 Miliar, [Cair] 22 Desember",
+  "deck": "Anak usaha PNSE, PT Bali Realtindo Benoa, membagikan dividen interim kedua Rp49,5 miliar untuk tahun buku 2026; bagian PNSE dibayar paling lambat 22 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "24 November 2026",
   "isoDate": "2026-11-24T19:43:14",
@@ -41266,28 +41623,51 @@ var ARTICLES = [
   "tags": [
    "PNSE",
    "dividen interim",
-   "Bali Realtindo Benoa",
+   "BRB",
    "transaksi afiliasi"
   ],
   "body": [
-   "Direksi PT Bali Realtindo Benoa (BRB), anak usaha terkendali Pudjiadi & Sons Tbk (PNSE), pada 16 November 2026 memutuskan membagikan dividen interim tunai untuk tahun buku 2026 dengan nilai total Rp50 miliar. Keputusan itu disetujui Dewan Komisaris BRB. PNSE memegang 99,998 persen saham BRB secara langsung, setara 44.999 lembar saham, sehingga bagian dividen yang akan diterima PNSE sebesar Rp49.498.900.000, atau sekitar Rp49,5 miliar. Pembayaran dijadwalkan paling lambat 23 November 2026.",
-   "Manajemen PNSE menyatakan penerimaan dana ini memperkuat posisi kas dan likuiditas perseroan secara individual (standalone) dan tidak berdampak negatif terhadap kegiatan operasional, aspek hukum, kondisi keuangan konsolidasian, maupun kelangsungan usaha perseroan. Transaksi ini tergolong transaksi afiliasi karena terjadi antara PNSE dan perusahaan yang dikendalikannya, namun dikecualikan dari kewajiban menggunakan jasa penilai independen dan memperoleh persetujuan RUPS, sesuai Pasal 6 ayat 1 huruf b POJK Nomor 42/POJK.04/2020, karena kepemilikan PNSE di BRB melebihi batas 99 persen dari modal disetor. Laporan keterbukaan ini ditandatangani oleh Corporate Secretary PNSE."
+   "Direksi PT Bali Realtindo Benoa (BRB), anak usaha terkendali Pudjiadi & Sons Tbk (PNSE), pada 14 Desember 2026 memutuskan membagikan dividen interim tunai kedua untuk tahun buku 2026 dengan nilai total Rp49,5 miliar. Keputusan ini disetujui Dewan Komisaris BRB pada 18 Desember 2026. Berdasarkan kepemilikan PNSE di BRB sebesar 99,998 persen atau 44.999 lembar saham, bagian dividen yang diterima PNSE mencapai Rp49.498.900.000, dengan pembayaran dijadwalkan paling lambat 22 Desember 2026.",
+   "Ini merupakan dividen interim kedua yang diterima PNSE dari BRB dalam kurun waktu sekitar satu bulan. Sebelumnya, pada 16 November 2026, BRB membagikan dividen interim pertama tahun buku 2026 senilai Rp50 miliar, dengan bagian PNSE sebesar Rp49.498.900.000 yang dibayarkan paling lambat 23 November 2026.",
+   "Manajemen PNSE menyatakan penerimaan dividen interim kedua ini memperkuat posisi kas dan likuiditas perseroan secara individual (standalone), serta tidak berdampak negatif terhadap kegiatan operasional, aspek hukum, kondisi keuangan konsolidasian, maupun kelangsungan usaha perseroan.",
+   "Transaksi ini tergolong transaksi afiliasi karena terjadi antara PNSE dan perusahaan yang dikendalikannya, namun dikecualikan dari kewajiban menggunakan jasa penilai independen dan memperoleh persetujuan RUPS sesuai Pasal 6 ayat 1 huruf b POJK Nomor 42/POJK.04/2020, karena kepemilikan PNSE di BRB melebihi batas 99 persen dari modal disetor. Laporan ini ditandatangani Direktur PNSE, Ariyo Tejo, dan disampaikan ke OJK serta Bursa Efek Indonesia pada 22 Desember 2026."
   ],
   "fotoAdegan": "A seaside resort hotel in Bali with palm trees, swimming pool and sun loungers, soft morning light, no visible signage",
-  "takeaway": "Laporan ini condong positif bagi PNSE karena perseroan menerima suntikan kas tunai sekitar Rp49,5 miliar dari anak usahanya tanpa menambah utang atau menerbitkan saham baru. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar masuk ke rekening perseroan, bukan sekadar keuntungan di atas kertas, sehingga pelaku pasar memperhatikannya karena menambah bantalan likuiditas PNSE secara mandiri, terlepas dari performa konsolidasi grup. Karena ini transaksi antara induk dan anak usaha yang sahamnya dimiliki hampir seluruhnya oleh PNSE, aturan OJK membebaskannya dari kewajiban penilai independen dan persetujuan RUPS, sehingga prosesnya relatif cepat dan rutin bagi kepemilikan sebesar itu. Yang perlu dipantau adalah realisasi pembayaran sesuai tenggat 23 November 2026, serta apakah tambahan kas ini nantinya tercermin pada kebijakan dividen PNSE sendiri kepada pemegang sahamnya di laporan keuangan berikutnya.",
+  "takeaway": "Rangkaian dua dividen interim dari BRB dalam waktu kurang dari sebulan ini condong positif bagi PNSE, karena perseroan kembali menerima suntikan kas tunai dalam jumlah besar, sekitar Rp49,5 miliar, tanpa menambah utang atau menerbitkan saham baru. Pos yang tersentuh adalah arus kas, yakni uang yang benar-benar masuk ke rekening perseroan secara individual, bukan sekadar laba di atas kertas pada laporan konsolidasi, sehingga pelaku pasar memperhatikannya sebagai penambah bantalan likuiditas PNSE di luar performa grup. Karena BRB dikuasai PNSE hampir seluruhnya, aturan OJK membebaskan transaksi semacam ini dari kewajiban penilai independen dan persetujuan RUPS, sehingga prosesnya berjalan cepat dan rutin. Yang perlu dipantau berikutnya adalah realisasi pembayaran sesuai tenggat 22 Desember 2026, serta apakah BRB akan kembali membagikan dividen interim tambahan mengingat jeda singkat antara dividen pertama dan kedua, dan bagaimana tambahan kas ini akhirnya tercermin pada kebijakan dividen PNSE sendiri kepada pemegang sahamnya.",
   "sentimen": "positif",
   "peristiwa": "dividen",
   "judulIdx": "Pembagian dividen interim",
   "jadwal": [
    {
     "tanggal": "2026-11-16",
-    "acara": "Keputusan Direksi BRB membagikan dividen interim Rp50 miliar"
+    "acara": "Keputusan Direksi BRB membagikan dividen interim I Rp50 miliar"
    },
    {
     "tanggal": "2026-11-23",
-    "acara": "Batas akhir pembayaran dividen interim BRB ke PNSE"
+    "acara": "Batas akhir pembayaran dividen interim I BRB ke PNSE"
+   },
+   {
+    "tanggal": "2026-12-14",
+    "acara": "Keputusan Direksi BRB membagikan dividen interim II Rp49,5 miliar"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Persetujuan Komisaris BRB atas dividen interim II"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Batas akhir pembayaran dividen interim II BRB ke PNSE"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-22T17:29:06",
+    "ringkas": "BRB kembali membagikan dividen interim kedua Rp49,5 miliar ke PNSE, dibayar paling lambat 22 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_PNSE_E019_02745118-9966-415f-92f4-2a1264d3fdcb-20261222172908.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pembagian Dividen Perusahaan Anak"
+   }
+  ],
+  "diperbarui": "2026-12-22T17:29:06"
  },
  {
   "slug": "buva-lunasi-kredit-mandiri-rp420-4-miliar-dipercepat",
@@ -53700,8 +54080,8 @@ var ARTICLES = [
  {
   "slug": "adcp-belum-tegaskan-dana-siap-obligasi-rp15-7-m-jatuh-tempo-8-des",
   "category": "Aksi Korporasi",
-  "title": "Gagal Bayar Obligasi ADCP 21 Desember: CGIF [Lunasi] Rp26 M",
-  "deck": "ADCP menyatakan bunga ke-12 dan pokok Rp15,7 miliar Obligasi III Seri A yang sempat tertunda akhirnya dibayar lunas oleh CGIF selaku penjamin pada 21 Desember 2026.",
+  "title": "ADCP: Obligasi Seri A [Delisting] dari BEI 23 Desember, Rp26 M Lunas",
+  "deck": "Bursa Efek Indonesia resmi menghapus pencatatan Obligasi III ADCP Seri A mulai 23 Desember 2026, menyusul pelunasan Rp26,03 miliar oleh penjamin CGIF pada 21 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T16:37:35",
@@ -53711,18 +54091,18 @@ var ARTICLES = [
   "tags": [
    "ADCP",
    "Obligasi",
-   "Gagal Bayar",
-   "CGIF"
+   "CGIF",
+   "Delisting"
   ],
   "body": [
-   "PT Adhi Commuter Properti Tbk (ADCP) menyampaikan keterbukaan informasi pada 22 Desember 2026 bahwa pembayaran bunga ke-12 dan pelunasan pokok Obligasi III Seri A akhirnya terlaksana pada 21 Desember 2026. Dana sebesar total Rp26,03 miliar, terdiri dari pokok Seri A Rp15,7 miliar, bunga ke-12 Rp10,29 miliar, dan tambahan bunga berjalan (accrued interest) Rp33,55 juta, berasal dari Credit Guarantee and Investment Facility (CGIF) selaku penjamin obligasi ini, bukan dari kas ADCP sendiri.",
-   "Sebelumnya, ADCP sempat gagal memenuhi kewajiban ini tepat waktu. Pada 7 Desember 2026 perseroan menyatakan belum dapat membayar bunga ke-12 maupun melunasi pokok yang jatuh tempo 8 Desember 2026, menyusul surat KSEI tertanggal 24 November 2026 yang meminta kepastian dana. Jauh sebelum itu, pada 17 November 2026, ADCP baru menyebut sedang berkoordinasi dengan CGIF tanpa memastikan dana sudah tersedia. Dengan pembayaran yang kini terkonfirmasi, kekhawatiran gagal bayar atas Seri A untuk kewajiban ke-12 ini terselesaikan lewat mekanisme penjaminan.",
-   "Obligasi III ADCP Tahun 2023 Seri A-B ini punya pokok utang total Rp499,9 miliar, dengan bunga tetap 7,80 persen untuk Seri A dan 8,25 persen untuk Seri B, serta peringkat AAA(cg) dari PEFINDO karena mendapat penjaminan CGIF. Wali amanat obligasi ini adalah PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (Bank BJB). Seri B sendiri baru jatuh tempo 8 Desember 2028, sehingga belum terdampak oleh persoalan yang sempat menimpa Seri A ini.",
-   "Dokumen keterbukaan ini ditandatangani secara elektronik oleh Corporate Secretary ADCP, Bayu Purwana, sementara lampiran rincian pembayaran yang dipindai mencantumkan nama Direktur Keuangan Aji Bramantyojati."
+   "Bursa Efek Indonesia mengumumkan penghapusan pencatatan Obligasi III Adhi Commuter Properti Tahun 2023 Seri A (ADCP03A) mulai 23 Desember 2026, lewat surat Peng-JTO-00076/BEI.PP3/12-2026. Mulai tanggal itu, obligasi tersebut tidak lagi tercatat dan tidak bisa diperdagangkan di bursa, konsekuensi baku karena obligasi ini sudah jatuh tempo pada 8 Desember 2026 dan kewajibannya telah dilunasi.",
+   "Pelunasan itu sendiri terlaksana pada 21 Desember 2026, dengan total dana Rp26,03 miliar, yaitu Rp26.026.325.684,93, yang terdiri dari pokok Rp15,7 miliar, bunga ke-12 Rp10.292.775.000, dan tambahan bunga berjalan Rp33.550.684,93. Seluruh dana ini berasal dari Credit Guarantee and Investment Facility (CGIF) selaku penjamin obligasi, bukan dari kas PT Adhi Commuter Properti Tbk (ADCP) sendiri.",
+   "Sebelum pelunasan ini terkonfirmasi, ADCP sempat gagal membayar tepat waktu. Pada 7 Desember 2026 perseroan menyatakan belum bisa membayar bunga ke-12 maupun melunasi pokok yang jatuh tempo 8 Desember 2026, menyusul surat KSEI tertanggal 24 November 2026 yang meminta kepastian dana. Sebelumnya lagi, pada 17 November 2026, ADCP baru menyebut sedang berkoordinasi dengan CGIF tanpa memastikan dana sudah tersedia.",
+   "Obligasi III ADCP Tahun 2023 Seri A-B ini memiliki pokok utang total Rp499,9 miliar, dengan bunga tetap 7,80 persen untuk Seri A dan 8,25 persen untuk Seri B, serta peringkat AAA(cg) dari PEFINDO karena mendapat penjaminan CGIF. Wali amanatnya adalah PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk (Bank BJB). Seri B baru jatuh tempo 8 Desember 2028 dan belum terdampak oleh persoalan yang sempat menimpa Seri A."
   ],
   "fotoAdegan": "Workers inspecting structural columns at a mixed-use apartment and hotel construction site in Jakarta, late afternoon light",
-  "takeaway": "Laporan ini condong positif bagi ADCP, karena kewajiban yang sempat macet akhirnya terbayar penuh berkat penjaminan CGIF, sehingga pemegang obligasi tidak kehilangan haknya dan risiko konsekuensi hukum akibat gagal bayar mereda. Yang tersentuh adalah arus kas perusahaan, karena dana pembayaran datang dari kantong penjamin, bukan dari kas ADCP sendiri, yang berarti masalah likuiditas ADCP belum tentu sudah selesai dan berpotensi memunculkan kewajiban baru berupa penggantian dana ke CGIF. Pelaku pasar juga akan memperhatikan beban utang ADCP ke depan, karena klaim penjaminan semacam ini lazim disertai kewajiban reimbursement yang menambah utang perseroan, meski dokumen ini tidak merinci angkanya. Yang perlu dipantau berikutnya adalah pembayaran bunga Obligasi III Seri B yang baru jatuh tempo 8 Desember 2028, serta apakah ADCP akan menerbitkan laporan lanjutan soal kewajiban penggantian dana ke CGIF atau konsekuensi lain dari Perjanjian Perwaliamanatan terkait keterlambatan ini.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini netral bagi ADCP, karena penghapusan pencatatan Obligasi III Seri A dari Bursa Efek Indonesia mulai 23 Desember 2026 hanyalah prosedur baku setelah obligasi jatuh tempo dan lunas, bukan informasi baru soal kondisi keuangan perusahaan. Yang tersentuh tetap arus kas dan beban utang ADCP, sebab dana pelunasan Rp26,03 miliar berasal dari kantong penjamin CGIF, bukan kas perseroan sendiri, sehingga berpotensi memunculkan kewajiban reimbursement, yaitu kewajiban ADCP mengganti dana yang sudah dibayarkan CGIF ke pemegang obligasi, yang akan menambah utang perseroan meski belum ada angkanya. Pelaku pasar perlu mencermati apakah ADCP nanti menerbitkan laporan terpisah soal kewajiban penggantian dana itu atau konsekuensi lain dari Perjanjian Perwaliamanatan akibat keterlambatan kemarin. Yang dipantau berikutnya adalah pembayaran bunga dan pokok Obligasi III Seri B yang baru jatuh tempo 8 Desember 2028, karena seri ini belum terdampak masalah yang sempat menimpa Seri A.",
+  "sentimen": "netral",
   "peristiwa": "obligasi",
   "judulIdx": "Laporan Kesiapan Dana Untuk Pelunasan Pokok Obligasi III Adhi Commuter Properti Tahun 2023 Seri A",
   "jadwal": [
@@ -53733,6 +54113,10 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-21",
     "acara": "CGIF membayar pokok dan bunga ke-12 Obligasi III ADCP Seri A"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Obligasi III ADCP Seri A dihapus dari pencatatan BEI"
    },
    {
     "tanggal": "2028-12-08",
@@ -53751,9 +54135,15 @@ var ARTICLES = [
     "ringkas": "CGIF selaku penjamin melunasi bunga ke-12 dan pokok Rp15,7 miliar Obligasi III ADCP Seri A pada 21 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADCP_E019_53a66ae6-15e1-4fb7-9be4-21f09204b8d5-20261222121430.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pembayaran Pelunasan Pokok Seri A dan Bunga Obligasi III Adhi Commuter Properti Tahun 2023 Seri A-B Ke-12"
+   },
+   {
+    "tanggal": "2026-12-22T18:33:05",
+    "ringkas": "BEI resmi menghapus pencatatan Obligasi III ADCP Seri A dari bursa mulai 23 Desember 2026 setelah lunas dibayar CGIF.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ADCP_B012_e0c8e96b-1ec4-4175-b265-796c666fa0d0-20261222183307.pdf",
+    "judulIdx": "Pengumuman Jatuh Tempo Obligasi"
    }
   ],
-  "diperbarui": "2026-12-22T12:14:28"
+  "diperbarui": "2026-12-22T18:33:05"
  },
  {
   "slug": "sema-prospek-2027-pendapatan-dan-laba-diproyeksi-naik-signifikan",

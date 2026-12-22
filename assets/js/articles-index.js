@@ -5,6 +5,85 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "dfam-piutang-bni-rp29-7-m-atas-buana-karya-sugiartha-dialihkan",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Piutang BNI Rp29,7 M atas Buana Karya Sugiartha [Dialihkan]",
+  "deck": "BNI mengalihkan piutang macet PT Buana Karya Sugiartha senilai Rp29,75 miliar ke pihak ketiga lewat cessie, efektif 17 Desember 2026.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "BNI",
+   "cessie",
+   "Buana Karya Sugiartha"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DFAM_E019_be2d8ef5-dead-4ecf-9ff8-b28b85e18af3-20261222191034.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-utang-dafam-mataram-rp51-m-dialihkan-ke-cessie-edy-selamat",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Utang Dafam Mataram Rp51 M Dialihkan ke [Cessie] Edy Selamat",
+  "deck": "BNI mengalihkan piutang macet PT Dafam Mataram International senilai Rp51,02 miliar ke Edy Selamat lewat skema cessie, menyusul tiga surat somasi sejak akhir 2024.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "BNI",
+   "cessie",
+   "Dafam Mataram International"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_DFAM_E019_12c7f1fd-9cef-470c-8ee0-6941218c5f87-20261222191018.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "krya-direktur-dan-sekper-nadira-kamil-mundur-rups-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "KRYA: Direktur dan Sekper Nadira Kamil [Mundur], RUPS Menyusul",
+  "deck": "Direktur KRYA yang merangkap Sekretaris Perusahaan, Nadira Kamil, mengajukan pengunduran diri efektif 18 Desember 2026; RUPS akan memutuskan nasib jabatan direksinya.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KRYA",
+   "pengunduran diri direktur",
+   "sekretaris perusahaan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_KRYA_E019_69c69ca1-7af6-4927-a3ac-4d43ee24ccb1-20261222175418.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-mcor-digelar-28-januari-2027-agenda-menyusul",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MCOR Digelar 28 Januari 2027, [Agenda] Menyusul",
+  "deck": "Bank China Construction Bank Indonesia (MCOR) menjadwalkan RUPSLB pada 28 Januari 2027, tapi agenda rapat belum diungkap dalam pengumuman ini.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MCOR",
+   "RUPSLB",
+   "Bank China Construction Bank Indonesia",
+   "perbankan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_MCOR_E001_1596688e-ef57-4e89-b341-f2af4c06b3c5-20261222174527.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-interim-ibst-rp111-04-per-saham-cair-13-januari",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Interim IBST Rp150 Miliar: [Cair] 13 Januari",
+  "deck": "IBST menetapkan total dividen interim tahun buku 2026 sebesar Rp150,00 miliar, setara Rp111,04 per saham, dibayarkan 13 Januari 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IBST",
+   "dividen interim",
+   "BEI",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_IBST_E019_878e5059-8ebc-4e49-808a-4d2fdca245e2-20261222174311.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "jelang-nataru-harga-beras-dan-minyak-goreng-di-cimahi-stabil",
   "category": "BUMN",
   "title": "Jelang Nataru, Harga Beras dan Minyak Goreng di Cimahi [Stabil]",
@@ -41,6 +120,22 @@ var ARTICLES = [
   "sourceLabel": "Perum BULOG"
  },
  {
+  "slug": "oasa-laksanakan-private-placement-103-9-juta-saham-rp154-6-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "OASA Laksanakan [Private Placement] 103,9 Juta Saham Rp154/6 Jan 2027",
+  "deck": "OASA akan menerbitkan 103,9 juta saham baru tanpa hak memesan efek terlebih dahulu pada 6 Januari 2027, seharga Rp154 per saham, senilai Rp16 miliar.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OASA",
+   "private placement",
+   "penambahan modal",
+   "Maharaksa Biru Energi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_OASA_E008_df330de8-87bf-4ee7-a31b-22d9471da50d-20261222173900.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bkpm-petakan-peluang-investasi-kelautan-us-15-3-miliar",
   "category": "Industri",
   "title": "BKPM Petakan Peluang Investasi Kelautan [US$15,3 Miliar]",
@@ -75,6 +170,54 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/mendag-busan-pastikan-ekspor-sda-strategis-tahun-depan-tetap-lancar",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "pnmp-terbitkan-obligasi-sukuk-orange-rp1-22-t-efektif-8-jan-2027",
+  "category": "Aksi Korporasi",
+  "title": "PNMP Terbitkan Obligasi-Sukuk Orange Rp1,22 T: [Efektif] 8 Jan 2027",
+  "deck": "PNM menerbitkan obligasi tahap V Rp435,03 miliar dan sukuk mudharabah tahap VI Rp787,975 miliar, dengan pencatatan di BEI dijadwalkan 18 Januari 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PNMP",
+   "obligasi",
+   "sukuk mudharabah",
+   "pasar modal"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_PNMP_E021_48adf341-9db5-4164-96ab-5ea3dc45c258-20261222172916.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "sukuk-bank-jatuh-tempo-18-jan-2027-pelunasan-rp500-m-siap",
+  "category": "Aksi Korporasi",
+  "title": "Sukuk BANK Jatuh Tempo 18 Jan 2027: [Pelunasan] Rp500 M Siap",
+  "deck": "Bank Aladin Syariah menyatakan sudah menyiapkan dana Rp500 miliar dari kas internal untuk melunasi pokok Sukuk Wakalah Berkelanjutan I Tahap I 2025 yang jatuh tempo 18 Januari 2027.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BANK",
+   "sukuk",
+   "Bank Aladin Syariah",
+   "obligasi syariah"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BANK_E019_3fec3ec4-171a-46e5-8d62-ebb0bc4229d6-20261222172747.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupst-kedua-arti-21-des-direksi-agus-baskoro-jadi-dirut-utama",
+  "category": "Aksi Korporasi",
+  "title": "RUPST Kedua ARTI 21 Des: [Direksi] Agus Baskoro Jadi Dirut Utama",
+  "deck": "RUPST Tahunan Kedua ARTI menyetujui susunan direksi dan komisaris baru efektif 21 Desember 2026, berlaku lima tahun hingga 2031.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ARTI",
+   "RUPST",
+   "Pergantian Direksi",
+   "Opini Audit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_ARTI_E036_f8d50dac-058d-41bf-b624-2cc9b3d9ba3a-20261222172044.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "obligasi-wisl-rp55-76-miliar-penawaran-mulai-23-desember",
@@ -6378,152 +6521,6 @@ var ARTICLES = [
    "ALSOK Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SOSS_E003_cadb1418-7ee7-4981-a3fa-1da68487000a-20261214171736.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
-  "category": "Aksi Korporasi",
-  "title": "RELI: Reliance Capital [Jual] 4,17 Juta Saham, Hak Suara 84,21%",
-  "deck": "PT Reliance Capital Management melepas 4.165.000 saham RELI pada 10 Desember 2026 seharga Rp482 per saham demi menambah porsi saham beredar bebas, hak suaranya turun tipis ke 84,21%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RELI",
-   "Reliance Sekuritas",
-   "kepemilikan saham",
-   "free float"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8875-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kemendag-gelar-pasar-murah-di-kupang-jelang-natal",
-  "category": "Makroekonomi",
-  "title": "Kemendag Gelar Pasar [Murah] di Kupang Jelang Natal",
-  "deck": "Kemendag dan Pemkot Kupang menggelar pasar murah dengan diskon bahan pokok Rp5.000 hingga Rp20.000 untuk menjaga keterjangkauan harga jelang Natal dan Tahun Baru.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/kemendag-gelar-pasar-murah-di-kupang-jelang-natal.jpg",
-  "imageV": "mxn43pj3",
-  "tags": [
-   "pasar murah",
-   "Kemendag",
-   "Nataru",
-   "NTT"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-dan-pemkot-kupang-sinergikan-pasar-murah-sambut-natal",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "oasa-direksi-gafur-jual-11-4-juta-saham-suara-29-67",
-  "category": "Aksi Korporasi",
-  "title": "OASA: Direksi Gafur [Jual] 11,4 Juta Saham, Suara 29,67%",
-  "deck": "Direksi Maharaksa Biru Energi (OASA) Gafur Sulistyo Umar melepas 11,42 juta saham pada 11 Desember 2026, hak suaranya turun jadi 29,67%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OASA",
-   "laporan kepemilikan saham",
-   "direksi",
-   "Maharaksa Biru Energi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3018-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-bkdp-17-desember-okupansi-fairway-nine-37",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose BKDP 17 Desember: [Okupansi] Fairway Nine 37%",
-  "deck": "BKDP memaparkan materi Public Expose Tahunan 2026 pada 17 Desember, mengungkap okupansi Fairway Nine Mall baru 37% dan proyek hotel Hyatt Centric 210 kamar.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BKDP",
-   "Public Expose",
-   "Fairway Nine",
-   "Hyatt Centric"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BKDP_E003_cd6aa829-7859-4f07-b80d-cd58bda89865-20261214165912.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-wico-20-jan-2027-jual-gudang-rp52-m-ke-taka-hydrocore",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB WICO 20 Jan 2027: [Jual Gudang] Rp52 M ke Taka Hydrocore",
-  "deck": "WICO akan menjual tanah dan gudang non-operasional di Bandung seluas 13.555 m² ke PT Taka Hydrocore Indonesia seharga Rp52 miliar, menunggu persetujuan RUPSLB 20 Januari 2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WICO",
-   "Transaksi Material",
-   "RUPSLB",
-   "Penjualan Aset"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E0X1_45678824-b91d-463d-a01a-f01aa795521d-20261214160808.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "btel-pemantauan-khusus-15-desember-tambah-kriteria-pendapatan-nihil",
-  "category": "Aksi Korporasi",
-  "title": "BTEL Pemantauan Khusus 15 Desember: [Tambah] Kriteria Pendapatan Nihil",
-  "deck": "BEI menambahkan kriteria pemantauan khusus bagi BTEL karena tidak mencatatkan pendapatan atau tidak ada perubahan pendapatan pada laporan keuangan terakhir, efektif 15 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BTEL",
-   "Bakrie Telecom",
-   "Pemantauan Khusus",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BTEL_B031_dd8569fc-b46e-478a-b57a-af78611e5841-20261214155750.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "efek-pemantauan-khusus-mknt-inru-masuk-imbas-ekuitas-negatif",
-  "category": "Aksi Korporasi",
-  "title": "Efek Pemantauan Khusus: MKNT, INRU [Masuk] Imbas Ekuitas Negatif",
-  "deck": "Bursa memasukkan PT Remitra Global International (MKNT) dan Toba Pulp Lestari (INRU) ke papan pemantauan khusus karena ekuitas negatif, efektif 15 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "INRU",
-   "pemantauan khusus",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261215000008.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pemantauan-khusus-bei-15-desember-inru-mknt-ekuitas-negatif",
-  "category": "Aksi Korporasi",
-  "title": "Pemantauan Khusus BEI 15 Desember: INRU, MKNT [Ekuitas Negatif]",
-  "deck": "Bursa Efek Indonesia memasukkan INRU dan MKNT ke papan pemantauan khusus mulai 15 Desember 2026 karena ekuitas keduanya tercatat negatif pada laporan keuangan terakhir.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INRU",
-   "MKNT",
-   "pemantauan khusus",
-   "ekuitas negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_B031_8b12024c-0a40-4b19-b670-6b1ffc047786-20261214155727.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lopi-tjeuw-heryanto-tambah-12-5-juta-saham-suara-ke-6-11",
-  "category": "Aksi Korporasi",
-  "title": "LOPI: Tjeuw Heryanto [Tambah] 12,5 Juta Saham, Suara ke 6,11%",
-  "deck": "Tjeuw Heryanto membeli bersih 12,54 juta saham LOPI pada 13 Oktober 2026, mendorong hak suaranya dari 4,97% menjadi 6,11% dan melewati ambang pemegang saham utama.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LOPI",
-   "Logisticsplus International",
-   "kepemilikan saham",
-   "Tjeuw Heryanto"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-5721-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

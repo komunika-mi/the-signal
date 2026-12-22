@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028",
+  "category": "Global",
+  "title": "Indonesia Siapkan [Portal] Data untuk Tinjauan Dagang WTO 2028",
+  "deck": "Kemendag meluncurkan portal digital untuk menyiapkan Tinjauan Kebijakan Perdagangan Indonesia ke-8 di WTO pada 2028, delapan tahun setelah peninjauan terakhir pada 2020.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028.jpg",
+  "imageV": "mxya0db0",
+  "tags": [
+   "WTO",
+   "Kemendag",
+   "Trade Policy Review",
+   "Perdagangan Internasional"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-transparansi-indonesia-di-wto-kemendag-luncurkan-portal-tpr-indonesia-ke-8",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
   "category": "Aksi Korporasi",
   "title": "KKGI Rp129 Miliar: [Transaksi Afiliasi] Sewa PLTS ke PTS 15 Tahun",
@@ -6495,23 +6513,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_INKP_E019_a14205e4-ab28-4301-802b-857bdb0351b9-20261214114349.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat",
-  "category": "BUMN",
-  "title": "BULOG Kirim Bantuan Pangan ke Papua, Wamena Jalur [Darurat]",
-  "deck": "Perum BULOG mengirim 14 ton beras dan bahan pokok ke komunitas Papua di sembilan kota, dengan pengiriman khusus ke Wamena lewat pesawat TNI AU.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/bulog-kirim-bantuan-pangan-ke-papua-wamena-jalur-darurat.jpg",
-  "imageV": "mxmrd9vl",
-  "tags": [
-   "BULOG",
-   "Papua",
-   "Wamena",
-   "bantuan pangan"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/04/bulog-hadir-untuk-papua-satukan-kepedulian-di-9-kota-indonesia/",
-  "sourceLabel": "Perum BULOG"
  }
 ];

@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028",
+  "category": "Global",
+  "title": "Indonesia Siapkan [Portal] Data untuk Tinjauan Dagang WTO 2028",
+  "deck": "Kemendag meluncurkan portal digital untuk menyiapkan Tinjauan Kebijakan Perdagangan Indonesia ke-8 di WTO pada 2028, delapan tahun setelah peninjauan terakhir pada 2020.",
+  "image": "assets/img/indonesia-siapkan-portal-data-untuk-tinjauan-dagang-wto-2028.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T05:36:34.128Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-transparansi-indonesia-di-wto-kemendag-luncurkan-portal-tpr-indonesia-ke-8",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "WTO",
+   "Kemendag",
+   "Trade Policy Review",
+   "Perdagangan Internasional"
+  ],
+  "body": [
+   "Kementerian Perdagangan meluncurkan portal digital Trade Policy Review (TPR) Indonesia ke-8 di Jakarta pada Senin, 21 Desember 2026. Portal ini disiapkan untuk menghadapi peninjauan kebijakan perdagangan Indonesia oleh Organisasi Perdagangan Dunia (WTO) yang dijadwalkan berlangsung pada 2028, delapan tahun setelah peninjauan terakhir pada Desember 2020. TPR sendiri adalah mekanisme rutin WTO untuk mengevaluasi kebijakan dagang tiap negara anggotanya, dan ini kali pertama Indonesia memiliki portal khusus untuk proses tersebut.",
+   "Wakil Menteri Perdagangan Dyah Roro Esti Widya Putri mengatakan proses peninjauan ini jadi ajang menunjukkan perkembangan kebijakan dagang Indonesia, termasuk soal penguatan industri, hilirisasi, dan pemberdayaan UMKM, kepada mitra dagang. Ia meminta seluruh kementerian dan lembaga yang tergabung dalam Tim Nasional (Timnas) TPR memastikan data yang disetor akurat, konsisten, dan tepat waktu untuk penyusunan laporan menjelang sidang pada 2028.",
+   "Direktur Jenderal Perundingan Perdagangan Internasional Kemendag Johni Martha menjelaskan bahwa portal ini tidak hanya untuk publik. Platform ini juga dilengkapi dasbor atau panel akses khusus bagi anggota Timnas, yang dipakai untuk pertukaran data, mendata regulasi dagang, serta menyusun Government Report, yakni laporan resmi pemerintah Indonesia ke WTO. Portal ini juga akan dipakai untuk konsultasi dan verifikasi data bersama Sekretariat WTO serta program pelatihan bagi kementerian dan lembaga terkait.",
+   "Anita Iskandar, Direktur Kerja Sama Internasional Kepabeanan dan Cukai Kementerian Keuangan yang juga anggota Timnas TPR, berharap portal ini mudah digunakan dan punya fitur pencarian berdasarkan subjek agar pengumpulan data lebih efektif. Ia juga mengingatkan agar keterbukaan informasi tetap memperhatikan data tertentu yang belum bisa dipublikasikan.",
+   "Persiapan TPR ke-8 sudah dimulai sejak Kick-Off Meeting pada 16 Oktober 2026, di sela penyelenggaraan Trade Expo Indonesia ke-41, yang dihadiri pimpinan kementerian/lembaga, akademisi, dan pelaku usaha. Pertemuan itu menghasilkan sejumlah rekomendasi, antara lain pembentukan Timnas TPR dan focal point di tiap kementerian/lembaga, inventarisasi regulasi perdagangan, penyusunan rancangan awal Government Report, serta pengembangan platform digital yang kini resmi diluncurkan dan dapat diakses melalui ditjenppi.kemendag.go.id/tpr."
+  ],
+  "fotoAdegan": "Customs officers checking shipping manifests near stacked containers at a busy Indonesian port, cranes in the background, daytime",
+  "fotoSumber": "https://www.kemendag.go.id/albums/euWBT2FuVOubI9LQ1REQnUZS8cXeMNaDnmo6kRvo.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah adalah Indonesia kini punya portal khusus TPR untuk pertama kalinya, disiapkan dua tahun sebelum jadwal peninjauan kedelapan pada 2028, padahal jeda sejak peninjauan terakhir pada 2020 sudah delapan tahun. Yang paling terdampak adalah kementerian dan lembaga anggota Tim Nasional TPR, termasuk Direktorat Jenderal Bea dan Cukai Kementerian Keuangan, karena mereka yang wajib menyetor data akurat dan tepat waktu lewat dasbor atau panel akses khusus di portal ini, ditambah pelaku usaha yang regulasinya diinventarisasi. Dimulainya persiapan sejak Kick-Off Meeting Oktober 2026, jauh lebih awal dibanding siklus sebelumnya, mengarah ke proses pelaporan yang lebih terencana ketimbang dikebut mendadak menjelang sidang WTO seperti pola lama. Yang akan memastikan arah ini adalah apakah Government Report, yaitu dokumen resmi pemerintah ke WTO yang jadi inti TPR, benar-benar rampung bertahap lewat portal ini menjelang 2028, atau justru baru disusun di saat-saat akhir.",
+  "imageV": "mxya0db0"
+ },
+ {
   "slug": "kkgi-rp129-miliar-transaksi-afiliasi-sewa-plts-ke-pts-15-tahun",
   "category": "Aksi Korporasi",
   "title": "KKGI Rp129 Miliar: [Transaksi Afiliasi] Sewa PLTS ke PTS 15 Tahun",
@@ -252,7 +281,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah bukan aturan main KEK, melainkan tolok ukur keberhasilannya: pemerintah mulai menegaskan bahwa capaian Rp382,1 triliun investasi dan 330 ribu pekerja di 25 kawasan belum cukup, harus dibarengi kenaikan ekspor dan kualitas lapangan kerja. Pihak yang langsung terdampak adalah investor dan pengelola 18 KEK di luar Jawa, serta pelaku UMKM di sekitar kawasan yang didorong masuk rantai pasok. Arahnya tampak menuju dua jalur sekaligus, yaitu mempercepat realisasi kawasan yang sudah ada dan membuka pasar baru lewat perjanjian dagang dengan Uni Eropa yang efektif 1 Januari 2027 serta perubahan perjanjian dagang dengan Amerika Serikat yang diteken 15 Desember 2026. Yang akan menunjukkan apakah dorongan ini membuahkan hasil atau sekadar target di atas kertas adalah data realisasi investasi KEK pada triwulan I-2027, setelah perjanjian dengan Uni Eropa itu resmi berjalan.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "udang-impor-ekuador-tekan-petambak-babel-harga-diminta-stabil",

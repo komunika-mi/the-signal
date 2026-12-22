@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "CI_F3p7cAWI",
+  "title": "Surabaya Genjot Inovasi Parkir Digital untuk Tingkatkan PAD",
+  "category": "Teknologi",
+  "program": "Inspirasi Pagi",
+  "summary": "Pemkot Surabaya mempercepat penerapan sistem parkir digital dengan pembayaran non-tunai pada 2026 untuk meningkatkan transparansi Pendapatan Asli Daerah sekaligus menata kota.",
+  "takeaway": "Relevan karena menyangkut optimalisasi pendapatan daerah lewat digitalisasi layanan publik.",
+  "terbit": "2026-12-22T05:27:54+00:00"
+ },
+ {
+  "id": "u-O_OfSRi_A",
+  "title": "Presiden Prabowo Bahas Isu Ekonomi dengan Kabinet di Hambalang",
+  "category": "Makroekonomi",
+  "program": "Kabar Siang",
+  "summary": "Presiden Prabowo Subianto memanggil jajaran menteri bidang ekonomi dalam rapat terbatas di kediamannya, Hambalang, Jawa Barat, untuk membahas perkembangan terkini perekonomian nasional.",
+  "takeaway": "Penting untuk memantau arah kebijakan ekonomi pemerintah yang dibahas langsung oleh kepala negara bersama kabinetnya.",
+  "terbit": "2026-12-22T05:05:36+00:00"
+ },
+ {
   "id": "IfCsTdbnIHI",
   "title": "Penumpang Kereta Cepat Whoosh Meningkat Jelang Nataru",
   "category": "Industri",

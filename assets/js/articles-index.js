@@ -5,6 +5,40 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-kejar-aksesi-oecd-progres-capai-80-persen",
+  "category": "Makroekonomi",
+  "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
+  "deck": "Kemenko Perekonomian melaporkan proses aksesi RI ke OECD sudah 80 persen pada tahap pengumpulan informasi, sembari sejumlah perjanjian dagang internasional mulai berlaku akhir tahun ini.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "OECD",
+   "Perdagangan Internasional",
+   "IEU-CEPA",
+   "Pertumbuhan Ekonomi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7316/kemenko-perekonomian-dorong-brin-perkuat-kajian-kebijakan-ekonomi-internasional-dan-aksesi-indonesia-ke-oecd",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "ekspor-batu-bara-sawit-dan-besi-wajib-lewat-portal-baru",
+  "category": "Industri",
+  "title": "Ekspor Batu Bara, Sawit, dan Besi [Wajib] Lewat Portal Baru",
+  "deck": "Mulai 1 Januari 2027, dokumen ekspor batu bara, sawit, dan paduan besi wajib lewat portal baru dan diperiksa PT Danantara Sumber Daya Indonesia sebelum masuk ke bea cukai.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/ekspor-batu-bara-sawit-dan-besi-wajib-lewat-portal-baru.jpg",
+  "imageV": "mxyvjana",
+  "tags": [
+   "ekspor SDA",
+   "batu bara",
+   "kelapa sawit",
+   "Danantara"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/kemendag-sosialisasikan-kebijakan-tata-kelola-ekspor-sda-strategis",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "akuisisi-tmli-oleh-mlpl-dapat-restu-ojk-21-desember",
   "category": "Aksi Korporasi",
   "title": "Akuisisi TMLI oleh MLPL Dapat Restu [OJK], 21 Desember",
@@ -21,6 +55,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pertamina-minta-pge-perkuat-bisnis-panas-bumi-berkelanjutan",
+  "category": "Energi",
+  "title": "Pertamina Minta PGE Perkuat Bisnis [Panas Bumi] Berkelanjutan",
+  "deck": "Komisaris Utama Pertamina Mochamad Iriawan menetapkan empat prioritas strategis bagi PGE, dari akselerasi eksplorasi hingga bisnis panas bumi di luar sektor kelistrikan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/pertamina-minta-pge-perkuat-bisnis-panas-bumi-berkelanjutan.jpg",
+  "imageV": "mxyvjb49",
+  "tags": [
+   "pertamina",
+   "panas bumi",
+   "PGE",
+   "energi"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485084-komut-pertamina-dorong-pge-perkuat-peran-dalam-industri-panas-bumi-global"
+ },
+ {
   "slug": "wskt-siap-bayar-kupon-obligasi-rp36-miliar-23-desember-2026",
   "category": "Aksi Korporasi",
   "title": "WSKT Siap Bayar Kupon Obligasi [Rp36 Miliar] 23 Desember 2026",
@@ -35,6 +86,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WSKT_E019_37697d5e-299a-4fc4-9417-914deb32dbd7-20261222205342.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pnm-raih-rekor-muri-lewat-19-ribu-pesan-ke-nasabah-mekaar",
+  "category": "UMKM",
+  "title": "PNM Raih Rekor MURI Lewat [19 Ribu] Pesan ke Nasabah Mekaar",
+  "deck": "PNM mencatatkan rekor MURI lewat 19 ribu pesan apresiasi untuk nasabah perempuan program Mekaar dalam rangka Hari Ibu 2026, melampaui target awal 10 ribu pesan.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/pnm-raih-rekor-muri-lewat-19-ribu-pesan-ke-nasabah-mekaar.jpg",
+  "imageV": "mxyvjbjd",
+  "tags": [
+   "PNM",
+   "PNM Mekaar",
+   "MURI",
+   "Hari Ibu"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485068-rayakan-hari-ibu-pnm-raih-rekor-muri-lewat-19-ribu-pesan-apresiasi-untuk-nasaba"
  },
  {
   "slug": "public-expose-kjen-29-desember-target-pendapatan-2027-rp4-70-miliar",
@@ -67,6 +135,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_FMFN_E019_1ed519c0-bce9-428d-ac02-5b593a6ae856-20261222201204.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pertamina-beri-beasiswa-untuk-anak-pengemudi-ojol",
+  "category": "BUMN",
+  "title": "Pertamina Beri [Beasiswa] untuk Anak Pengemudi Ojol",
+  "deck": "Pertamina Patra Niaga memberi beasiswa pendidikan bagi anak mitra pengemudi ojek online dalam acara MyPertamina Fair Festival 2026 di Bekasi.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/pertamina-beri-beasiswa-untuk-anak-pengemudi-ojol.jpg",
+  "imageV": "mxyvjbwe",
+  "tags": [
+   "Pertamina",
+   "Beasiswa",
+   "Ojek Online",
+   "MyPertamina"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485054-pertamina-patra-niaga-berikan-beasiswa-untuk-anak-mitra-pengemudi-ojol"
  },
  {
   "slug": "bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras",
@@ -6442,90 +6527,6 @@ var ARTICLES = [
    "transaksi afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PGEO_E025A_538d26a4-a311-4255-b8be-918250df7e4b-20261214195405.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bulog-kirim-150-ton-beras-untuk-warga-wamena",
-  "category": "BUMN",
-  "title": "BULOG Kirim [150] Ton Beras untuk Warga Wamena",
-  "deck": "Perum BULOG mengirim 150 ton beras darurat dan menyiapkan ribuan paket bantuan pangan lain untuk warga Jayawijaya yang terdampak kerusuhan di Wamena.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/bulog-kirim-150-ton-beras-untuk-warga-wamena.jpg",
-  "imageV": "mxn9kwlc",
-  "tags": [
-   "BULOG",
-   "Wamena",
-   "Bantuan Pangan",
-   "Papua Pegunungan"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/13/tindak-lanjuti-agenda-wapres-amran-bulog-gerak-cepat-turun-ke-wamena/",
-  "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "ri-as-sepakati-kerja-sama-usd3-4-miliar-di-g20-miami",
-  "category": "Global",
-  "title": "RI-AS Sepakati Kerja Sama [USD3,4 Miliar] di G20 Miami",
-  "deck": "Indonesia dan Amerika Serikat menyepakati tujuh proyek kerja sama senilai USD3,4 miliar di sela KTT G20 Miami, mencakup energi, teknologi, siber, SDM, dan pertahanan.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/teknologi-logistik.jpg",
-  "tags": [
-   "G20 Miami",
-   "Indonesia-AS",
-   "Investasi",
-   "Hilirisasi Mineral"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7304/diplomasi-ekonomi-ktt-g20-miami-hasilkan-tujuh-komitmen-kerja-sama-indonesiaas-senilai-usd34-miliar",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "harga-ayam-di-kupang-lampaui-acuan-jelang-nataru",
-  "category": "Bisnis",
-  "title": "Harga [Ayam] di Kupang Lampaui Acuan Jelang Nataru",
-  "deck": "Harga bapok di Kupang umumnya terkendali jelang Nataru, tapi daging ayam dan gula pasir masih di atas harga acuan pemerintah akibat ketergantungan pasokan luar daerah.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/harga-ayam-di-kupang-lampaui-acuan-jelang-nataru.jpg",
-  "imageV": "mxn9l10q",
-  "tags": [
-   "Kemendag",
-   "harga pangan",
-   "NTT",
-   "Nataru"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/harga-bapok-di-kupang-terkendali-kemendag-optimalkan-perdagangan-antarpulau",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "mtdl-komisaris-ben-aristarchus-tambah-20-000-saham-suara-0-004",
-  "category": "Aksi Korporasi",
-  "title": "MTDL: Komisaris Ben Aristarchus [Tambah] 20.000 Saham, Suara 0,004%",
-  "deck": "Komisaris MTDL Ben Aristarchus W membeli 20.000 saham pada 11 Desember 2026 seharga Rp410 per saham, namun hak suaranya di perusahaan tetap 0,004%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MTDL",
-   "Metrodata Electronics",
-   "laporan kepemilikan saham",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-8823-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "taxi-kontrak-sewa-kendaraan-avi-berlaku-hingga-13-desember-2031",
-  "category": "Aksi Korporasi",
-  "title": "TAXI Kontrak Sewa Kendaraan AVI: [Berlaku] hingga 13 Desember 2031",
-  "deck": "Express Transindo Utama (TAXI) teken perjanjian sewa menyewa kendaraan dengan PT Asia Vehicle Rental Indonesia, berlaku sampai 13 Desember 2031.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TAXI",
-   "kontrak",
-   "sewa kendaraan",
-   "Express Transindo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_TAXI_E019_9d2bcd85-eb65-4bc6-a507-75a7ba87732a-20261214190148.pdf",
   "sourceLabel": "IDX"
  }
 ];

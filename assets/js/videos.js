@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "BYT0VBLIKLQ",
+  "title": "Tol Fungsional Yogya-Bawen Dibuka Jelang Nataru",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Ruas tol fungsional Yogyakarta-Bawen seksi satu sepanjang 8,8 km mulai dibuka saat libur Natal dan Tahun Baru hingga 5 Januari 2027.",
+  "takeaway": "Pembukaan ruas tol ini relevan bagi pembaca ekonomi karena berpotensi memperlancar arus logistik dan mobilitas selama musim libur.",
+  "terbit": "2026-12-22T05:59:47+00:00"
+ },
+ {
+  "id": "YLbHF_R7xKM",
+  "title": "Harga Bahan Pangan di Sejumlah Pasar Daerah Naik",
+  "category": "Makroekonomi",
+  "program": "Kabar Siang",
+  "summary": "Harga sejumlah bahan pangan di berbagai daerah terus merangkak naik menjelang Natal dan Tahun Baru, membebani konsumen dan menekan omzet pedagang.",
+  "takeaway": "Pemantauan harga pangan ini penting bagi pembaca ekonomi untuk melihat tekanan inflasi musiman menjelang Nataru.",
+  "terbit": "2026-12-22T05:54:11+00:00"
+ },
+ {
   "id": "CI_F3p7cAWI",
   "title": "Surabaya Genjot Inovasi Parkir Digital untuk Tingkatkan PAD",
   "category": "Teknologi",

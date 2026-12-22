@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "BYT0VBLIKLQ",
+  "title": "Tol Fungsional Yogya-Bawen Dibuka Jelang Nataru",
+  "category": "Industri",
+  "program": "Kabar Siang",
+  "summary": "Ruas tol fungsional Yogyakarta-Bawen seksi satu sepanjang 8,8 km mulai dibuka saat libur Natal dan Tahun Baru hingga 5 Januari 2027.",
+  "takeaway": "Pembukaan ruas tol ini relevan bagi pembaca ekonomi karena berpotensi memperlancar arus logistik dan mobilitas selama musim libur."
+ },
+ {
+  "id": "YLbHF_R7xKM",
+  "title": "Harga Bahan Pangan di Sejumlah Pasar Daerah Naik",
+  "category": "Makroekonomi",
+  "program": "Kabar Siang",
+  "summary": "Harga sejumlah bahan pangan di berbagai daerah terus merangkak naik menjelang Natal dan Tahun Baru, membebani konsumen dan menekan omzet pedagang.",
+  "takeaway": "Pemantauan harga pangan ini penting bagi pembaca ekonomi untuk melihat tekanan inflasi musiman menjelang Nataru."
+ },
+ {
   "id": "CI_F3p7cAWI",
   "title": "Surabaya Genjot Inovasi Parkir Digital untuk Tingkatkan PAD",
   "category": "Teknologi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "AKIP",
   "summary": "Liputan momen Presiden Prabowo Subianto mengikuti rangkaian KTT G20 di Miami, Amerika Serikat, yang menjadi ajang diplomasi ekonomi dan penguatan investasi bagi Indonesia.",
   "takeaway": "Relevan untuk pembaca ekonomi karena menggambarkan langkah diplomasi ekonomi Presiden Prabowo yang berpotensi memengaruhi arus investasi ke Indonesia."
- },
- {
-  "id": "NbGC4itL1X4",
-  "title": "Ngawi Jadi Salah Satu Penopang Produksi Pangan Nasional",
-  "category": "Industri",
-  "program": "Kabar Utama",
-  "summary": "Kabupaten Ngawi, Jawa Timur, disebut sebagai salah satu daerah penyangga produksi pangan nasional dengan kemampuan panen padi hingga tiga kali dalam setahun.",
-  "takeaway": "Kinerja produksi pangan daerah seperti Ngawi relevan bagi pembaca ekonomi karena berkaitan langsung dengan ketahanan pangan dan stabilitas harga di tingkat nasional."
- },
- {
-  "id": "nbs7h9YxVok",
-  "title": "Merintis Bisnis dan Membangun Mimpi dari Nol",
-  "category": "UMKM",
-  "program": "Inspirasi Pagi",
-  "summary": "Segmen ini membahas bahwa merintis bisnis dari nol membutuhkan keberanian mengambil langkah kecil, konsistensi, serta perencanaan matang agar usaha bisa bertahan dan memberi dampak.",
-  "takeaway": "Relevan bagi pembaca yang ingin memulai usaha karena memaparkan prinsip dasar membangun bisnis secara bertahap."
  }
 ];

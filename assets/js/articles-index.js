@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
+  "category": "Bisnis",
+  "title": "Pengawasan Kemendag: Baru [47] Persen Usaha Patuh Aturan Dagang",
+  "deck": "Kemendag memberi penghargaan ke daerah dan UMK, tapi data pengawasannya sendiri menunjukkan kepatuhan pelaku usaha dan barang beredar masih di bawah separuh.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang.jpg",
+  "imageV": "mxye8hwb",
+  "tags": [
+   "Kemendag",
+   "pengawasan pasar",
+   "sertifikat halal",
+   "perlindungan konsumen"
+  ],
+  "kreditFoto": "Kementerian Perdagangan",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "uma-klas-22-desember-tak-ada-informasi-material-baru",
   "category": "Aksi Korporasi",
   "title": "UMA KLAS 22 Desember: [Tak Ada] Informasi Material Baru",
@@ -6499,22 +6517,6 @@ var ARTICLES = [
    "Capex"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_EPMT_E003_cc1f040f-a555-4e19-a34c-4497ed5967d7-20261214133337.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-wico-20-januari-2027-agendakan-jual-gudang-ganti-direksi",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB WICO 20 Januari 2027: [Agendakan] Jual Gudang & Ganti Direksi",
-  "deck": "RUPSLB WICO digelar 20 Januari 2027 dengan agenda pergantian direksi-komisaris dan penjualan gudang di Bandung yang bisa melebihi 50 persen kekayaan bersih perseroan.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WICO",
-   "RUPSLB",
-   "Penjualan Aset",
-   "Pergantian Direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_WICO_E001_015f3240-94a5-406e-887f-20f5b2e8a921-20261214133031.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang",
+  "category": "Bisnis",
+  "title": "Pengawasan Kemendag: Baru [47] Persen Usaha Patuh Aturan Dagang",
+  "deck": "Kemendag memberi penghargaan ke daerah dan UMK, tapi data pengawasannya sendiri menunjukkan kepatuhan pelaku usaha dan barang beredar masih di bawah separuh.",
+  "image": "assets/img/pengawasan-kemendag-baru-47-persen-usaha-patuh-aturan-dagang.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T07:35:04.797Z",
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/perkuat-perlindungan-konsumen-kemendag-apresiasi-daerah-dan-umk",
+  "sourceLabel": "Kementerian Perdagangan",
+  "tags": [
+   "Kemendag",
+   "pengawasan pasar",
+   "sertifikat halal",
+   "perlindungan konsumen"
+  ],
+  "body": [
+   "Kementerian Perdagangan memberikan sejumlah penghargaan kepada pemerintah daerah dan pelaku usaha mikro-kecil dalam acara di Jakarta, Senin (21/12), sekaligus memaparkan hasil pengawasan pasar sepanjang tahun ini. Di balik acara seremonial itu, data yang diungkap justru menunjukkan tingkat kepatuhan pelaku usaha terhadap aturan dagang masih rendah, dengan sejumlah kategori pengawasan belum mencapai separuh dari total yang diperiksa.",
+   "Penghargaan Daerah Tertib Ukur diberikan kepada 20 pemerintah daerah yang dinilai tertib dalam pengawasan alat ukur, takar, timbang, dan perlengkapannya atau metrologi legal. Enam pemerintah daerah lain menerima penghargaan sebagai Daerah Peduli Perlindungan Konsumen, sementara 56 usaha mikro dan kecil menerima sertifikat halal yang difasilitasi Kemendag untuk memperluas akses pasar. Kementerian ini juga melaporkan dua indeks konsumen tahun 2026, yaitu Indeks Keberdayaan Konsumen yang mencapai 68,99, di atas target 66, dan Indeks Literasi Konsumen 57,69, di atas target 56,6 dengan nilai mutu C atau kategori cukup.",
+   "Hasil pengawasan Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga sepanjang Januari-Oktober 2026 memberi gambaran yang lebih konkret. Dari 549 pelaku usaha yang diperiksa, hanya 258 atau sekitar 47 persen yang memenuhi ketentuan perizinan. Dari 192 produk yang beredar di pasaran yang diuji, hanya 63 produk atau sekitar 33 persen yang sesuai ketentuan, sementara dari 222 produk kemasan terbungkus yang diperiksa, baru separuhnya yang memenuhi ketentuan. Pemeriksaan terhadap 2.235 alat ukur, takar, timbang, dan perlengkapannya menunjukkan hasil lebih baik, dengan 82 persen di antaranya sudah sesuai aturan.",
+   "Pelanggaran yang ditemukan antara lain ketidaksesuaian dengan Standar Nasional Indonesia, ketiadaan label berbahasa Indonesia, izin usaha yang tidak lengkap, hingga pelanggaran tata niaga impor lewat jalur post border. Kementerian Perdagangan telah memusnahkan barang hasil penindakan dengan perkiraan nilai Rp50,5 miliar, sementara barang senilai sekitar Rp35,71 miliar masih dalam proses pengamanan. Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga, Moga Simatupang, menegaskan pemerintah tetap membuka ruang bagi dunia usaha untuk tumbuh, tetapi tidak akan mentolerir praktik dagang ilegal yang merusak pasar dalam negeri."
+  ],
+  "fotoAdegan": "Market inspectors examining packaged food products and a weighing scale at a busy wholesale stall, daytime",
+  "fotoSumber": "https://www.kemendag.go.id/albums/sfHoHkJF32ozZXdeNjhVoIzwBpZbTpspcEAo8Q2B.jpg",
+  "kreditFoto": "Kementerian Perdagangan",
+  "takeaway": "Yang berubah dari siaran ini bukan aturan baru, melainkan hasil pengecekan Kemendag ke lapangan sepanjang Januari-Oktober 2026: dari 549 pedagang yang diperiksa, hanya 47 persen yang izin dagangnya lengkap, dan dari 192 jenis barang yang diuji di pasaran, cuma sepertiga yang memenuhi standar seperti label berbahasa Indonesia atau SNI. Barang yang dianggap melanggar aturan impor dan tata niaga sudah dimusnahkan senilai Rp50,5 miliar, sementara barang senilai Rp35,71 miliar lagi masih ditahan sambil diperiksa lebih lanjut. Yang terdampak jelas pelaku usaha, terutama yang jualan barang impor atau belum mengurus izin dan label, karena merekalah yang berisiko kena sita. Dengan angka kepatuhan yang masih di bawah separuh untuk barang beredar dan perizinan usaha, arah pengawasan ini tampak akan makin ketat, apalagi Dirjen PKTN sudah menegaskan tidak ada toleransi untuk perdagangan ilegal. Yang akan menunjukkan apakah ini benar ditindaklanjuti adalah nasib barang senilai Rp35,71 miliar yang masih diproses itu, apakah akhirnya ikut dimusnahkan atau dilepas kembali ke pasar.",
+  "imageV": "mxye8hwb"
+ },
+ {
   "slug": "uma-klas-22-desember-tak-ada-informasi-material-baru",
   "category": "Aksi Korporasi",
   "title": "UMA KLAS 22 Desember: [Tak Ada] Informasi Material Baru",

@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "6wqAQu46sbo",
+  "title": "Presiden Prabowo Soroti HGU dan Laporan Ekspor Sawit yang Tak Sesuai",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyoroti dugaan manipulasi laporan volume ekspor kelapa sawit terkait hak guna usaha lahan, bersamaan dengan penyerahan Rp23,97 triliun dan 7,06 juta hektare kawasan hutan oleh Satgas PKH kepada negara.",
+  "takeaway": "Isu validitas laporan ekspor sawit dan HGU menyentuh tata kelola industri perkebunan serta penerimaan negara dari sektor kehutanan."
+ },
+ {
+  "id": "2GNUQgGeIkg",
+  "title": "Presiden Prabowo Subianto Puji Kinerja Satgas Penertiban Kawasan Hutan",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang berhasil mengembalikan Rp23,97 triliun kepada negara serta menata kembali penguasaan 7,06 juta hektare kawasan hutan.",
+  "takeaway": "Pemulihan aset negara senilai triliunan rupiah dan jutaan hektare lahan hutan berdampak langsung pada penerimaan negara dan tata kelola sumber daya alam."
+ },
+ {
   "id": "tzGUCOMTpUo",
   "title": "Satgas PKH Serahkan Rp23,97 Triliun ke Kas Negara",
   "category": "Makroekonomi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Fasilitas Pengolahan Sampah menjadi Energi Listrik (PSEL) di Keramasan, Sumatera Selatan, mulai beroperasi sebagai solusi baru pengelolaan sampah Kota Palembang.",
   "takeaway": "Beroperasinya fasilitas PSEL relevan bagi pembaca ekonomi karena menyangkut investasi infrastruktur energi berbasis pengolahan limbah di daerah."
- },
- {
-  "id": "kU4umEb7fSg",
-  "title": "Kemenkeu: Pemerintah Belum Ambil Alih Utang Whoosh",
-  "category": "BUMN",
-  "program": "OneNews Update",
-  "summary": "Kementerian Keuangan menyatakan masih mengkaji sejumlah alternatif restrukturisasi utang proyek Kereta Cepat Jakarta-Bandung (Whoosh) dan belum mengambil alih utang tersebut.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut beban fiskal negara dan keberlanjutan proyek infrastruktur strategis berstatus BUMN."
- },
- {
-  "id": "RKm5o5wypVY",
-  "title": "Presiden Prabowo Bawa Misi Diplomasi Ekonomi ke KTT G20",
-  "category": "Global",
-  "program": "Kabar Pagi",
-  "summary": "Presiden Prabowo Subianto menghadiri KTT G20 di Miami, Amerika Serikat, pada 14-15 Desember 2026, membawa agenda diplomasi ekonomi, ketahanan energi, dan penguatan investasi bagi Indonesia.",
-  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut posisi tawar Indonesia dalam isu investasi dan energi di forum ekonomi global."
  }
 ];

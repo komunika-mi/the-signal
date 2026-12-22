@@ -3,6 +3,90 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras",
+  "category": "BUMN",
+  "title": "BULOG Hubungkan Sistem Bayar ke Bank, Rintis [ATM Beras]",
+  "deck": "Perum BULOG menyambungkan sistem keuangannya langsung ke bank BRI dan BNI, lalu mulai menguji alat pembaca e-KTP yang digadang jadi cikal bakal pengambilan beras bantuan secara bertahap.",
+  "image": "assets/img/bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:09:36.079Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/22/bulog-luncurkan-host-to-host-dan-e-ktp-reader-percepat-transaksi-keuangan-hingga-gagas-atm-beras-bagi-masyarakat/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "ATM Beras",
+   "digitalisasi pangan",
+   "e-KTP Reader"
+  ],
+  "body": [
+   "Perum BULOG meluncurkan sistem Host-to-Host yang menghubungkan langsung perangkat keuangan internal perusahaan dengan sistem perbankan BRI dan BNI. Dengan sistem ini, perintah pembayaran dari BULOG otomatis diteruskan ke bank dan status transaksinya langsung tercatat kembali di sistem keuangan BULOG, tanpa petugas perlu memasukkan data yang sama dua kali. Perubahan ini penting karena menyangkut cara uang negara yang dikelola BULOG, termasuk untuk pengadaan dan penyaluran pangan, dicatat dan diawasi.",
+   "Direktur Keuangan BULOG Hendra Susanto menjelaskan bahwa sebelumnya proses transaksi masih manual dan melewati beberapa tahap kerja terpisah. Dengan integrasi otomatis ini, ia berharap celah untuk penyimpangan pencatatan transaksi semakin kecil karena semua proses sudah tercatat digital sejak awal.",
+   "Selain itu, BULOG memperkenalkan alat e-KTP Reader yang membaca data kartu identitas elektronik sekaligus sidik jari untuk memverifikasi penerima bantuan. Sebagai tahap awal, alat ini baru diujicobakan ke sekitar 700 karyawan kantor pusat BULOG saat mengambil paket natura, dengan tiga cara pengambilan yakni langsung, kolektif, dan lewat perwakilan. Hasil uji coba ini akan dievaluasi sebelum dipakai lebih luas untuk penyaluran Cadangan Pangan Pemerintah, termasuk program Bantuan Pangan dan Stabilisasi Pasokan dan Harga Pangan.",
+   "Dari situ, BULOG juga melontarkan gagasan ATM Beras yang memanfaatkan jaringan sekitar 80.000 Koperasi Desa/Kelurahan Merah Putih di seluruh Indonesia. Konsepnya, penerima bantuan cukup membawa KTP dan verifikasi sidik jari untuk mengambil jatah beras secara bertahap sesuai kebutuhan, bukan sekaligus di awal. Sebagai contoh, jika seseorang mendapat alokasi 120 kilogram beras dalam setahun, ia bisa mengambilnya sedikit demi sedikit dan sisa saldonya tercatat otomatis, mirip cara kerja mesin ATM uang tunai.",
+   "BULOG menyebut pengembangan sistem ini juga mempertimbangkan kondisi daerah dengan jaringan internet terbatas, sehingga perlu bisa berjalan baik secara daring maupun luring. Perusahaan juga masih menyiapkan aturan soal perlindungan data pribadi, mekanisme pengambilan lewat perwakilan keluarga, serta koordinasi dengan Kementerian Keuangan, BP BUMN, dan Badan Pangan Nasional sebelum konsep ini benar-benar diterapkan."
+  ],
+  "fotoAdegan": "Rice sacks stacked at a small village cooperative storefront, a hand presenting an ID card near a reader device, soft morning light",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-16.24.43.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Yang sudah benar-benar berjalan di sini adalah sistem Host-to-Host, yakni pencairan dana BULOG yang kini otomatis tersambung ke rekening di BRI dan BNI tanpa input manual berulang. Sementara e-KTP Reader dan gagasan ATM Beras masih tahap uji coba internal, baru dicoba ke sekitar 700 karyawan kantor pusat saat mengambil paket natura, dan belum sekali pun menyentuh penerima bantuan pangan yang sesungguhnya. Kalau nanti diperluas, pihak yang terdampak adalah penerima Bantuan Pangan dan program SPHP, serta sekitar 80.000 koperasi desa yang digadang jadi titik pengambilan beras. Yang masih belum jelas adalah kapan hasil uji coba karyawan ini dievaluasi dan bagaimana aturan main soal perlindungan data sidik jari serta KTP, yang menurut BULOG masih dibahas bersama Kementerian Keuangan dan Badan Pangan Nasional; tanpa kepastian itu, ATM Beras untuk sekarang masih sebatas rencana di atas kertas, bukan layanan yang siap dipakai masyarakat.",
+  "imageV": "mxyq55si"
+ },
+ {
+  "slug": "bahlil-luncurkan-14-aksi-antikorupsi-energi-2027-2028",
+  "category": "Energi",
+  "title": "Bahlil Luncurkan [14 Aksi] Antikorupsi Energi 2027-2028",
+  "deck": "Pemerintah meluncurkan 14 Aksi Pencegahan Korupsi 2027-2028 untuk sektor energi, tambang, dan hilirisasi, menyasar perizinan hingga penerimaan negara dari sumber daya alam.",
+  "image": "assets/img/bahlil-luncurkan-14-aksi-antikorupsi-energi-2027-2028.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T13:07:59.887Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/kekayaan-alam-untuk-rakyat-bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi-",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "antikorupsi",
+   "ESDM",
+   "hilirisasi",
+   "KPK"
+  ],
+  "body": [
+   "Menteri Koordinator Bidang Hilirisasi dan Energi sekaligus Menteri ESDM Bahlil Lahadalia menegaskan seluruh kementerian dan lembaga di bawah koordinasinya, yakni Kementerian ESDM, Kementerian Investasi dan Hilirisasi/BKPM, Kementerian Perindustrian, serta BP BUMN, harus bekerja patuh hukum dalam mengelola energi, tambang, dan hilirisasi. Pernyataan itu disampaikan saat peluncuran 14 Aksi Pencegahan Korupsi (Aksi PK) 2027-2028 dan penandatanganan Surat Keputusan Bersama Tim Nasional Pencegahan Korupsi, di Gedung Anti-Corruption Learning Center KPK, Jakarta, Selasa (22/12). Sektor yang disasar bersentuhan langsung dengan perizinan, investasi, dan penerimaan negara, sehingga tata kelolanya berpengaruh pada iklim usaha di bidang tersebut.",
+   "Program Aksi PK 2027-2028 terdiri dari 14 aksi yang terbagi ke tiga fokus, yaitu perizinan dan tata niaga sebanyak 3 aksi, keuangan negara 8 aksi, serta penegakan hukum dan reformasi birokrasi 3 aksi, dengan salah satu sasaran berupa penerimaan negara dari pajak dan sumber daya alam. Keempat belas aksi itu dirinci lagi menjadi 57 keluaran dan 364 tonggak capaian, melibatkan 96 kementerian/lembaga dan 38 pemerintah provinsi. Pelaksanaannya memakai empat pendekatan, yaitu mengunci ruang diskresi pejabat, membangun jejak proses yang bisa dilacak, membuka informasi ke publik, dan memastikan ada konsekuensi atas penyimpangan. Tahun 2027 difokuskan pada penyelesaian regulasi dan pembangunan sistem, sedangkan 2028 pada implementasi, pengawasan, dan penegakan.",
+   "Bahlil menyampaikan bahwa setiap izin yang diterbitkan dan setiap rupiah penerimaan negara dari sumber daya alam harus kembali untuk rakyat, sehingga tidak ada tawar-menawar soal kepatuhan hukum di sektor yang dikoordinasikannya. Wakil Ketua KPK Agus Joko Pramono menambahkan bahwa Aksi PK 2027-2028 disusun berbasis risiko dan akar masalah, dengan penekanan pada perubahan sistem yang berkelanjutan, bukan sekadar capaian angka di atas kertas.",
+   "Peluncuran ini turut dihadiri Ketua KPK Setyo Budiyanto, Menteri Koordinator Bidang Perekonomian Airlangga Hartarto, Menteri Koordinator Bidang Politik dan Keamanan Dudung Abdurachman, Menteri Dalam Negeri Tito Karnavian, Menteri PANRB Rini Widyantini, Menteri PPN/Kepala Bappenas Rachmat Pambudy, serta sejumlah kepala daerah. Delapan kementerian koordinator dan empat pemerintah provinsi ikut menandatangani komitmen pelaksanaan aksi tersebut."
+  ],
+  "fotoAdegan": "Wide view of an open-pit nickel mine with haul trucks and excavators working under an overcast sky in Indonesia",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-kekayaan-alam-untuk-rakyat-bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi--e0z3u3g.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah adalah dimulainya program antikorupsi tahap baru untuk periode 2027-2028, dengan 14 aksi yang dipecah menjadi 57 target keluaran dan 364 tonggak capaian, melibatkan 96 kementerian/lembaga dan 38 pemerintah provinsi. Pihak yang langsung kena dampaknya adalah pelaku usaha di sektor energi, tambang, dan hilirisasi yang mengurus izin serta membayar penerimaan negara dari sumber daya alam, karena merekalah yang akan merasakan penerapan jejak proses yang lebih mudah dilacak dan keterbukaan informasi perizinan. Pembagian waktu program ini, yaitu 2027 untuk membereskan aturan dan membangun sistem, baru 2028 untuk pengawasan dan penegakan, menunjukkan arah bertahap: pembenahan aturan lebih dulu, penindakan menyusul belakangan. Yang akan membuktikan apakah tahapan ini berjalan sesuai rencana adalah terbitnya regulasi turunan dari kementerian-kementerian terkait sepanjang 2027, yang jadi penanda apakah fase pertama ini rampung tepat waktu sebelum masuk fase penegakan di 2028.",
+  "imageV": "mxyq57hc"
+ },
+ {
+  "slug": "serikat-pekerja-pertamina-minta-tinjau-ulang-rencana-arnantara",
+  "category": "BUMN",
+  "title": "Serikat Pekerja Pertamina Minta [Tinjau Ulang] Rencana Arnantara",
+  "deck": "FSPPB dan serikat pekerja Pertamina meminta pemerintah meninjau ulang rencana pengalihan armada PIS, PTK, dan PPN ke Arnantara agar rantai pasok BBM dan gas tidak terpecah.",
+  "image": "assets/img/serikat-pekerja-pertamina-minta-tinjau-ulang-rencana-arnantara.jpg",
+  "date": "22 Desember 2026",
+  "isoDate": "2026-12-22T19:19:22+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485038-fsppb-sarankan-sinergi-operasional-tanpa-pengalihan-armada-ke-arnantara",
+  "tags": [
+   "FSPPB",
+   "Pertamina",
+   "Arnantara",
+   "BUMN"
+  ],
+  "body": [
+   "Federasi Serikat Pekerja Pertamina Bersatu (FSPPB), bersama Serikat Pekerja FKPPA dan serikat pekerja PT Pertamina Trans Kontinental (PTK), mengirimkan catatan resmi kepada pemerintah soal rencana penggabungan PT Pertamina International Shipping (PIS) dan PTK ke dalam PT Armada Niaga Nusantara (Arnantara). Rencana itu turut mencakup penyetoran aset (inbreng) serta pengalihan pengelolaan armada kapal milik PIS, PTK, dan PT Pertamina Patra Niaga (PPN) ke entitas baru tersebut. Bagi pekerja, ini bukan sekadar urusan struktur perusahaan, karena armada kapal itu selama ini jadi tulang punggung pengangkutan BBM dan gas ke seluruh Indonesia.",
+   "Presiden FSPPB Arie Gumilar menyampaikan, masukan itu diberikan agar transformasi BUMN berjalan tanpa mengorbankan rantai pasok energi nasional. Kekhawatirannya, memisahkan fungsi pelayaran dari ekosistem Pertamina bisa memecah rantai pasok yang selama ini terintegrasi, mulai dari operasional pelabuhan, layanan kapal, sampai distribusi BBM dan gas ke terminal-terminal. Pemisahan ini, menurut serikat pekerja, berpotensi menaikkan biaya logistik, mengurangi fleksibilitas operasional, dan melemahkan kendali negara atas rantai distribusi energi lewat Pertamina.",
+   "FSPPB bersama konstituennya mengajukan empat rekomendasi. Pertama, pemerintah diminta meninjau ulang rencana pengalihan armada dan aset strategis Pertamina ke Arnantara agar integrasi bisnis dan kendali distribusi energi tidak melemah. Kedua, PTK dan PIS diusulkan tetap berada dalam ekosistem Pertamina, dengan peran PTK dioptimalkan secara terintegrasi di dalam Subholding Downstream. Ketiga, serikat pekerja meminta kajian independen, menyeluruh, dan terbuka, disertai dialog bermakna dengan pekerja sebagai pemangku kepentingan utama. Keempat, mereka meminta jaminan tertulis atas kepastian hubungan kerja, hak normatif, kesejahteraan, dan jenjang karier pekerja.",
+   "FSPPB menegaskan tetap mendukung agenda transformasi BUMN yang bertujuan mendongkrak efisiensi dan daya saing. Hanya saja, menurut mereka, sinergi antar-BUMN bisa dicapai lewat skema optimalisasi armada dan kerja sama operasional, tanpa harus memindahkan aset dan mengorbankan integrasi bisnis energi maupun kepastian masa depan pekerja."
+  ],
+  "fotoAdegan": "Large fuel tanker ship docked at an Indonesian port, workers in safety vests checking mooring ropes, overcast morning sky",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/22/6b2a67cc79dbb-fsppb-sarankan-sinergi-operasional-tanpa-pengalihan-armada-ke-arnantara_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini baru sebatas usulan, FSPPB dan serikat pekerja di bawahnya meminta pemerintah menunda rencana memindahkan armada kapal PIS, PTK, dan PPN ke perusahaan baru bernama Arnantara, karena armada itu selama ini menyatu dengan distribusi BBM dan gas Pertamina. Yang langsung terdampak adalah pekerja di PIS dan PTK, termasuk pelaut dan staf pelayaran yang masa depan kariernya ikut dipertaruhkan dalam proses penggabungan ini. Berita ini belum menyebutkan sikap resmi Kementerian BUMN atau Pertamina atas usulan tersebut, jadi belum bisa dibaca apakah rencana pembentukan Arnantara akan jalan terus, ditunda, atau diubah skemanya. Yang perlu ditunggu adalah hasil kajian independen yang diminta FSPPB serta keputusan resmi soal nasib PIS dan PTK, karena dari situ baru akan terlihat apakah yang dipilih penggabungan penuh atau skema kerja sama operasional yang diusulkan serikat pekerja.",
+  "imageV": "mxyq57uq"
+ },
+ {
   "slug": "dfam-piutang-bni-rp29-7-m-atas-buana-karya-sugiartha-dialihkan",
   "category": "Aksi Korporasi",
   "title": "DFAM: Piutang BNI Rp29,7 M atas Buana Karya Sugiartha [Dialihkan]",

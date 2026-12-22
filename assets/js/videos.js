@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "6wqAQu46sbo",
+  "title": "Presiden Prabowo Soroti HGU dan Laporan Ekspor Sawit yang Tak Sesuai",
+  "category": "Industri",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto menyoroti dugaan manipulasi laporan volume ekspor kelapa sawit terkait hak guna usaha lahan, bersamaan dengan penyerahan Rp23,97 triliun dan 7,06 juta hektare kawasan hutan oleh Satgas PKH kepada negara.",
+  "takeaway": "Isu validitas laporan ekspor sawit dan HGU menyentuh tata kelola industri perkebunan serta penerimaan negara dari sektor kehutanan.",
+  "terbit": "2026-12-22T10:49:05+00:00"
+ },
+ {
+  "id": "2GNUQgGeIkg",
+  "title": "Presiden Prabowo Subianto Puji Kinerja Satgas Penertiban Kawasan Hutan",
+  "category": "Makroekonomi",
+  "program": "Breaking News",
+  "summary": "Presiden Prabowo Subianto mengapresiasi kinerja Satgas Penertiban Kawasan Hutan yang berhasil mengembalikan Rp23,97 triliun kepada negara serta menata kembali penguasaan 7,06 juta hektare kawasan hutan.",
+  "takeaway": "Pemulihan aset negara senilai triliunan rupiah dan jutaan hektare lahan hutan berdampak langsung pada penerimaan negara dan tata kelola sumber daya alam.",
+  "terbit": "2026-12-22T10:45:10+00:00"
+ },
+ {
   "id": "tzGUCOMTpUo",
   "title": "Satgas PKH Serahkan Rp23,97 Triliun ke Kas Negara",
   "category": "Makroekonomi",

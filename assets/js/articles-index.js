@@ -5,6 +5,59 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras",
+  "category": "BUMN",
+  "title": "BULOG Hubungkan Sistem Bayar ke Bank, Rintis [ATM Beras]",
+  "deck": "Perum BULOG menyambungkan sistem keuangannya langsung ke bank BRI dan BNI, lalu mulai menguji alat pembaca e-KTP yang digadang jadi cikal bakal pengambilan beras bantuan secara bertahap.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/bulog-hubungkan-sistem-bayar-ke-bank-rintis-atm-beras.jpg",
+  "imageV": "mxyq55si",
+  "tags": [
+   "BULOG",
+   "ATM Beras",
+   "digitalisasi pangan",
+   "e-KTP Reader"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/22/bulog-luncurkan-host-to-host-dan-e-ktp-reader-percepat-transaksi-keuangan-hingga-gagas-atm-beras-bagi-masyarakat/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "bahlil-luncurkan-14-aksi-antikorupsi-energi-2027-2028",
+  "category": "Energi",
+  "title": "Bahlil Luncurkan [14 Aksi] Antikorupsi Energi 2027-2028",
+  "deck": "Pemerintah meluncurkan 14 Aksi Pencegahan Korupsi 2027-2028 untuk sektor energi, tambang, dan hilirisasi, menyasar perizinan hingga penerimaan negara dari sumber daya alam.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/bahlil-luncurkan-14-aksi-antikorupsi-energi-2027-2028.jpg",
+  "imageV": "mxyq57hc",
+  "tags": [
+   "antikorupsi",
+   "ESDM",
+   "hilirisasi",
+   "KPK"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/kekayaan-alam-untuk-rakyat-bahlil-perkuat-komitmen-antikorupsi-di-sektor-energi-dan-hilirisasi-",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "serikat-pekerja-pertamina-minta-tinjau-ulang-rencana-arnantara",
+  "category": "BUMN",
+  "title": "Serikat Pekerja Pertamina Minta [Tinjau Ulang] Rencana Arnantara",
+  "deck": "FSPPB dan serikat pekerja Pertamina meminta pemerintah meninjau ulang rencana pengalihan armada PIS, PTK, dan PPN ke Arnantara agar rantai pasok BBM dan gas tidak terpecah.",
+  "date": "22 Desember 2026",
+  "image": "assets/img/serikat-pekerja-pertamina-minta-tinjau-ulang-rencana-arnantara.jpg",
+  "imageV": "mxyq57uq",
+  "tags": [
+   "FSPPB",
+   "Pertamina",
+   "Arnantara",
+   "BUMN"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485038-fsppb-sarankan-sinergi-operasional-tanpa-pengalihan-armada-ke-arnantara"
+ },
+ {
   "slug": "dfam-piutang-bni-rp29-7-m-atas-buana-karya-sugiartha-dialihkan",
   "category": "Aksi Korporasi",
   "title": "DFAM: Piutang BNI Rp29,7 M atas Buana Karya Sugiartha [Dialihkan]",
@@ -6473,54 +6526,6 @@ var ARTICLES = [
    "Obligasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BALI_B012_df7ed1d0-6a69-4907-adfa-846fae11b611-20261215000001.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "obligasi-mdka-jatuh-tempo-15-desember-pelunasan-rp1-29-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Obligasi MDKA04BCN4 Lunas: [Pelunasan] Rp1,32 Triliun ke Pemegang",
-  "deck": "MDKA melunasi pokok Rp1,29 triliun dan bunga Rp30,69 miliar Obligasi MDKA04BCN4, total Rp1,32 triliun, dibayarkan ke pemegang obligasi lewat KSEI pada 15 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDKA",
-   "obligasi",
-   "pelunasan obligasi",
-   "KSEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_MDKA_B012_7a68631d-49a6-4dfc-a975-e18af943af29-20261214175332.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bksl-samuel-sekuritas-jual-1-53-miliar-saham-suara-jadi-4-27",
-  "category": "Aksi Korporasi",
-  "title": "BKSL: Samuel Sekuritas [Jual] 1,53 Miliar Saham, Suara jadi 4,27%",
-  "deck": "Samuel Sekuritas Indonesia melepas 1,53 miliar saham BKSL melalui pencairan repo seharga Rp42 per saham, hak suara turun dari 5,18% menjadi 4,27%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BKSL",
-   "Sentul City Tbk",
-   "Laporan Kepemilikan Saham",
-   "Repo"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-2987-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-soss-22-desember-rugi-bersih-2025-rp25-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose SOSS 22 Desember: [Rugi] Bersih 2025 Rp25 Miliar",
-  "deck": "Materi Public Expose ALSOK Indonesia (SOSS) ungkap pendapatan naik 8,9% tapi laba bersih berbalik rugi Rp25 miliar; acara digelar 22 Desember 2026.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SOSS",
-   "Public Expose",
-   "Laporan Keuangan",
-   "ALSOK Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_SOSS_E003_cadb1418-7ee7-4981-a3fa-1da68487000a-20261214171736.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,68 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bbni-akuisisi-67-saham-brids-rp770-5-miliar-dari-bri",
+  "category": "Aksi Korporasi",
+  "title": "BBNI [Akuisisi] 67% Saham BRIDS Rp770,5 Miliar dari BRI",
+  "deck": "BNI menandatangani perjanjian jual beli bersyarat untuk mengambil alih 67% saham BRI Danareksa Sekuritas senilai Rp770,5 miliar dari BRI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T00:06:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBNI_E025A_c0082612-f03b-4284-a052-d7bce4868406-20261223000606.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBNI",
+  "tags": [
+   "BBNI",
+   "BRI Danareksa Sekuritas",
+   "Akuisisi",
+   "Transaksi Afiliasi"
+  ],
+  "body": [
+   "PT Bank Negara Indonesia (Persero) Tbk menandatangani Perjanjian Jual Beli Bersyarat pada 18 Desember 2026 untuk membeli 402.000.000 lembar saham PT BRI Danareksa Sekuritas (BRIDS) milik PT Bank Rakyat Indonesia (Persero) Tbk. Jumlah saham itu setara 67 persen dari seluruh modal ditempatkan dan disetor BRIDS, dengan nilai transaksi Rp770,5 miliar. Setelah transaksi ini rampung, BNI akan mengambil alih kendali atas BRIDS dari BRI.",
+   "BRIDS sebelumnya bernama PT Danareksa Sekuritas dan berganti nama pada 2020. Perusahaan ini bergerak sebagai penjamin emisi efek dan perantara pedagang efek, termasuk memberi jasa penasihat untuk penerbitan saham, merger, dan akuisisi perusahaan lain. Pemegang saham BRIDS selain BRI adalah PT Kawasan Industri Indonesia (Persero), dahulu bernama PT Danareksa (Persero), yang menguasai 33 persen atau 198 juta saham. Modal ditempatkan dan disetor BRIDS saat ini Rp600 miliar dari modal dasar Rp2 triliun. Direksi BRIDS saat ini adalah Fifi Virgantria sebagai Direktur Retail & Information Technology dan Sirih Wahyono sebagai Direktur Finance & Risk Management yang pengunduran dirinya sedang dalam proses pengukuhan pemegang saham, sementara komisaris independennya Donsuwan Simatupang. BRIDS juga sedang mengajukan uji kemampuan dan kepatuhan untuk calon direktur utama, direktur, dan komisaris baru.",
+   "Penilai independen Heribertus Eri Hestiyanto dari Kantor Jasa Penilai Publik Suwendho Rinaldy dan Rekan menilai transaksi ini wajar, berdasarkan penilaian per 30 Juni 2026. BNI dan BRI dinyatakan berafiliasi karena sama-sama dikendalikan oleh pihak yang sama, sejalan dengan struktur pemegang saham BNI di mana PT Danantara Asset Management (Persero) menguasai 59,55 persen saham bank ini. Karena tidak memenuhi kriteria transaksi material, BNI hanya tunduk pada aturan transaksi afiliasi dan tidak memerlukan persetujuan RUPS independen. Penyelesaian transaksi masih menunggu pemenuhan sejumlah syarat dalam perjanjian, termasuk persetujuan dari otoritas yang berwenang."
+  ],
+  "fotoAdegan": "Employees walking through a modern bank headquarters lobby with marble floors in Jakarta's financial district, morning light",
+  "takeaway": "Transaksi ini netral bagi BNI: nilainya Rp770,5 miliar tergolong kecil dibanding skala bank pelat merah ini, dan pada dasarnya ini cuma memindahkan aset dari satu perusahaan yang dikendalikan Danantara ke perusahaan lain yang juga dikendalikan Danantara, bukan sinyal soal kondisi keuangan BNI sendiri. Dana sebesar itu keluar dari kas BNI untuk membayar saham BRIDS secara tunai, jadi yang tersentuh adalah pos kas dan investasi BNI, bukan utang atau penerbitan saham baru, sehingga jumlah saham beredar dan laba per saham pemegang saham BNI tidak berubah. Yang perlu dipantau adalah penyelesaian transaksi, yang menurut dokumen masih menunggu sejumlah syarat dalam perjanjian jual beli bersyarat, termasuk persetujuan dari otoritas berwenang serta hasil uji kelayakan calon direksi dan komisaris baru BRIDS yang sedang diproses, sebelum BNI resmi mengambil alih kendali perusahaan sekuritas itu.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Penandatanganan perjanjian jual beli bersyarat saham BRIDS"
+   }
+  ]
+ },
+ {
+  "slug": "bbri-lepas-67-saham-brids-ke-bni-rp770-5-miliar-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "BBRI Lepas 67% Saham BRIDS ke BNI Rp770,5 Miliar [Afiliasi]",
+  "deck": "BRI menjual 402 juta saham atau 67% kepemilikannya di BRI Danareksa Sekuritas kepada BNI senilai Rp770,5 miliar, bagian dari program penggabungan sekuritas BUMN oleh Danantara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T00:04:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBRI_E025A_59bfaa72-bfbf-41b3-a9c5-8563fcbaa62b-20261223000417.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBRI",
+  "tags": [
+   "BBRI",
+   "BNI",
+   "BRIDS",
+   "Danantara"
+  ],
+  "body": [
+   "PT Bank Rakyat Indonesia (Persero) Tbk dan PT Bank Negara Indonesia (Persero) Tbk menandatangani Perjanjian Jual Beli Bersyarat pada 18 Desember 2026. Lewat perjanjian ini, BRI melepas 402.000.000 lembar saham PT BRI Danareksa Sekuritas (BRIDS), setara 67 persen dari modal ditempatkan dan disetor perusahaan tersebut, kepada BNI dengan nilai transaksi total Rp770,5 miliar. Sisa 33 persen saham BRIDS, sebanyak 198 juta lembar, tetap dipegang oleh PT Danareksa (Persero) yang kini telah berganti nama menjadi PT Kawasan Industri Indonesia (Persero).",
+   "Transaksi ini digolongkan sebagai transaksi afiliasi, bukan transaksi benturan kepentingan, karena BRI dan BNI sama-sama dikendalikan oleh Negara Republik Indonesia melalui Badan Pengelola Investasi Daya Anagata Nusantara (Danantara) dan PT Danantara Asset Management. Latar belakangnya adalah program penataan BUMN dan anak usahanya yang disampaikan Danantara lewat surat tertanggal 27 April 2026 soal penggabungan perusahaan sekuritas pelat merah, lalu dipercepat lewat surat 30 September 2026 yang selaras dengan Instruksi Presiden Prabowo Subianto Nomor 7 Tahun 2026 tertanggal 15 Juni 2026. Karena tidak memenuhi kriteria Transaksi Material menurut aturan OJK Nomor 17/2020, BRI memakai aturan OJK Nomor 42/2020 tentang transaksi afiliasi sebagai dasar keterbukaan ini.",
+   "Kantor Jasa Penilai Publik Nirboyo Adiputro, Dewi Apriyanti & Rekan, yang ditunjuk BRI sejak 23 Oktober 2026, menyatakan transaksi ini wajar dalam laporan penilaian saham bertanggal 2 November 2026. Penyelesaian transaksi masih bergantung pada pemenuhan sejumlah persyaratan pendahuluan dalam perjanjian, termasuk persetujuan dari regulator terkait."
+  ],
+  "fotoAdegan": "Modern bank headquarters towers in Jakarta's Sudirman business district, glass facades under morning light, quiet street below",
+  "takeaway": "Transaksi ini condong netral bagi BRI karena nilainya, Rp770,5 miliar, tergolong kecil dibanding skala bank sebesar BRI, dan sudah dibekali opini wajar dari penilai independen sehingga harganya tidak merugikan perusahaan. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang BRI, karena BRI melepas kepemilikan di anak usahanya dan sebagai gantinya menerima dana tunai senilai transaksi tersebut yang menambah kas perusahaan. Pelaku pasar biasa mencermati pos ini karena pelepasan penyertaan saham semacam ini bisa memunculkan untung atau rugi pembukuan yang memengaruhi laba bersih periode berjalan, meski dokumen ini tidak merinci angka untung atau rugi dari penjualan tersebut. Pemegang saham BBRI sendiri tidak terdampak langsung karena transaksi terjadi di level anak usaha dan tidak mengubah jumlah saham beredar atau hak suara di BRI. Yang perlu dipantau berikutnya adalah pemenuhan syarat-syarat pendahuluan dalam perjanjian jual beli ini, termasuk persetujuan regulator, karena dokumen belum mencantumkan tanggal pasti penyelesaian transaksi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "ri-kejar-aksesi-oecd-progres-capai-80-persen",
   "category": "Makroekonomi",
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
@@ -54400,8 +54462,8 @@ var ARTICLES = [
  {
   "slug": "private-placement-tgra-21-miliar-saham-ams-jadi-pengendali-baru",
   "category": "Aksi Korporasi",
-  "title": "Private Placement TGRA 21 Miliar Saham: Defisit Rp293 M [Terungkap]",
-  "deck": "Koreksi keterbukaan TGRA ungkap rugi bersih Rp25,29 miliar dan defisit Rp293,10 miliar per September 2026, sementara rencana private placement 21 miliar saham ke AMS tetap tak berubah.",
+  "title": "Private Placement TGRA: [Akuisisi] PLTMH BRE, RUPSLB 28 Desember",
+  "deck": "TGRA siapkan akuisisi PLTMH BRE yang sudah untung agar suspensi bursa bisa dicabut, dan AMS janji penuhi free float 15% dalam setahun, jelang RUPSLB 28 Desember.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 November 2026",
   "isoDate": "2026-11-17T17:32:46",
@@ -54410,19 +54472,20 @@ var ARTICLES = [
   "emiten": "TGRA",
   "tags": [
    "TGRA",
-   "private placement",
-   "dilusi saham",
-   "going concern"
+   "Private Placement",
+   "Akuisisi BRE",
+   "RUPSLB"
   ],
   "body": [
-   "PT Terregra Asia Energy (TGRA) mengoreksi keterbukaan informasi private placement yang terbit pada hari yang sama, 17 November 2026, dengan menyertakan laporan keuangan auditan yang sebelumnya belum diungkap secara rinci. Laporan itu menunjukkan TGRA mencatat rugi bersih Rp25,29 miliar untuk periode sembilan bulan yang berakhir 30 September 2026, dengan defisit akumulasi, yaitu kerugian yang menumpuk dari tahun-tahun sebelumnya, mencapai Rp293,10 miliar pada tanggal yang sama. Utang jangka pendek perusahaan juga sudah melampaui aset jangka pendeknya sebesar Rp157,43 miliar, sementara nilai aset pembangkit listrik yang masih dalam pembangunan turun Rp17,79 miliar akibat penurunan nilai yang dibebankan ke laporan laba rugi tahun ini. Auditor Irwanto & Rekan menyatakan opininya tidak berubah meski kondisi ini menimbulkan keraguan signifikan atas kemampuan TGRA mempertahankan kelangsungan usahanya.",
-   "Koreksi ini tidak mengubah struktur dasar rencana private placement. TGRA tetap berencana menerbitkan 21 miliar saham baru seri B dengan nilai nominal Rp5 dan harga pelaksanaan Rp10 per saham, setara 88,42% dari modal perseroan setelah transaksi. Seluruh saham baru itu diserap tiga investor: PT Adidaya Mandiri Sejahtera (AMS) mengambil 15 miliar saham (63,16%) dan menjadi pengendali baru, PT Hilal Arkan Energi (HAE) mengambil 3,55 miliar saham (14,95%), dan PT Triple Berkah Bersama mengambil 2,45 miliar saham (10,32%). Kepemilikan pemegang saham lama tergerus dengan rasio yang sama seperti sebelumnya: PT Terregra Asia Equity dari 16,46% menjadi 1,91%, Djani Sutedja dari 3,19% menjadi 0,37%, Roy Petrus Chalim dari 1,46% menjadi 0,17%, Iwan Sugiarjo dari 1,24% menjadi 0,14%, Lasman Citra dari 0,08% menjadi 0,01%, dan pemegang saham publik dari 77,57% menjadi 8,98%.",
-   "Dana Rp210 miliar hasil private placement akan dipakai melunasi utang ke Bank BCA sekitar Rp8,419 miliar, serta sisanya sekitar Rp201,581 miliar untuk modal kerja, pembangunan proyek PLTMH termasuk Proyek Sisira, akuisisi PLTMH yang sudah beroperasi, dan pelunasan utang afiliasi sekitar Rp20,8 miliar kepada Direktur Utama Djani Sutedja dan Direktur Daniel Tagu Dedo. Sisa pinjaman pemegang saham lain sekitar Rp70,75 miliar akan disubordinasi tanpa bunga dan tidak dibayar dari dana ini. KJPP Febriman Siregar dan Rekan menilai 100% ekuitas TGRA per 30 September 2026 sebesar Rp0, karena hasil hitungan sebenarnya negatif Rp1,75 miliar yang menurut standar penilaian Indonesia harus dilaporkan sebagai nol.",
-   "Saham TGRA masih disuspensi Bursa Efek Indonesia sejak 23 Juni 2025 karena tidak membukukan pendapatan dan berada di Papan Pemantauan Khusus; pencabutan suspensi bukan syarat pelaksanaan transaksi dan baru dipertimbangkan bursa setelah private placement selesai. Penyetoran dana investor juga mensyaratkan konfirmasi PLN atas kelanjutan Proyek Sisira serta penyelesaian utang BCA, BPR, dan afiliasi. Bersamaan dengan transaksi ini, susunan direksi dan komisaris akan diperbarui menjadi masing-masing 4 orang, dengan AMS menempatkan 2 nominasi termasuk Direktur Utama dan Komisaris Utama baru, HAE dan PT Terregra Asia Equity masing-masing 1 nominasi, ditambah komisaris independen. Perseroan tetap menargetkan pencatatan saham baru pada 14 Januari 2027, dan RUPSLB persetujuan pemegang saham dijadwalkan Senin, 28 Desember 2026."
+   "PT Terregra Asia Energy (TGRA) menerbitkan dokumen perubahan dan tambahan informasi atas keterbukaan private placement pada 22 Desember 2026, enam hari menjelang RUPSLB yang akan memutuskan persetujuan pemegang saham pada 28 Desember 2026. Dokumen ini mengungkap dua hal yang belum pernah dijelaskan sebelumnya. Pertama, dana hasil private placement akan dipakai mengakuisisi PT Bajradika Rangkiang Energi (BRE), pembangkit listrik tenaga mini hidro yang sudah beroperasi sejak 2016 dan selama ini mencatat pendapatan serta laba. TGRA akan mengambil alih 99,97% saham dua perusahaan pemegang BRE, yaitu PT Rangkiang Hidro Energi yang memegang 20% BRE dan PT Rangkiang Hidro Power yang memegang 10% BRE. Meski secara tidak langsung TGRA hanya memiliki efektif 30% di BRE, posisi itu membuat TGRA menjadi pihak pengendali BRE, sehingga laporan keuangan BRE boleh digabungkan ke laporan keuangan TGRA. Tujuannya jelas, yaitu agar TGRA kembali mencatat pendapatan sehingga Bursa Efek Indonesia punya dasar mencabut suspensi yang sudah berjalan sejak 23 Juni 2025 akibat TGRA tidak membukukan pendapatan.",
+   "Kedua, TGRA mengakui bahwa setelah 21 miliar saham baru diterbitkan, porsi saham yang beredar di tangan publik berisiko jatuh di bawah batas minimum 15% yang diwajibkan Peraturan Bursa Nomor I-A. PT Adidaya Mandiri Sejahtera (AMS), yang akan menjadi pengendali baru TGRA, berkomitmen memenuhi syarat itu dalam waktu 12 bulan sejak saham baru hasil private placement tercatat di bursa. Caranya dengan melepas kembali minimal 1,5 miliar saham secara bertahap ke pasar reguler sesuai kondisi pasar, dengan prioritas pelepasan diambil dari jatah saham milik PT Hilal Arkan Energi (HAE).",
+   "Struktur dasar private placement sendiri tidak berubah. TGRA tetap menerbitkan 21 miliar saham baru seri B dengan harga pelaksanaan Rp10 per saham, sehingga total dana yang masuk sebesar Rp210 miliar. Tiga investor menyerap seluruh saham baru itu: AMS mengambil 15 miliar saham atau 63,16% dan sekaligus menjadi pengendali baru, HAE mengambil 3,55 miliar saham atau 14,95%, dan PT Triple Berkah Bersama mengambil 2,45 miliar saham atau 10,32%. Pemegang saham lama tergerus kepemilikannya dengan rasio yang sama seperti diumumkan sebelumnya, termasuk pemegang saham publik yang turun dari 77,57% menjadi 8,98%.",
+   "Dasar hukum perusahaan menerbitkan saham baru tanpa hak memesan efek terlebih dahulu ini adalah kondisi keuangannya sendiri yang sudah memenuhi syarat pengecualian aturan OJK, yaitu modal kerja bersih negatif dan rasio total utang terhadap total aset yang melebihi 80%. Dokumen ini merinci untuk pertama kalinya bahwa per 30 September 2026, aset lancar TGRA hanya Rp194,92 juta, jauh di bawah liabilitas jangka pendeknya sebesar Rp157,62 miliar, sehingga modal kerja bersihnya negatif Rp157,43 miliar. Rasio total liabilitas terhadap total aset perusahaan sudah mencapai 85,75%. Angka ini melengkapi defisit akumulasi Rp293,10 miliar dan rugi bersih Rp25,29 miliar yang sudah diungkap dalam koreksi keterbukaan sebelumnya pada 17 November 2026.",
+   "RUPSLB yang akan menyetujui seluruh rencana private placement ini dijadwalkan Senin, 28 Desember 2026. Perseroan sebelumnya juga menargetkan pencatatan saham baru pada 14 Januari 2027, meski dokumen terbaru ini tidak mengubah jadwal tersebut."
   ],
   "fotoAdegan": "Technicians inspecting turbine machinery inside a small hydroelectric power plant in a forested river valley, overcast daylight.",
-  "takeaway": "Koreksi ini condong negatif bagi TGRA, karena laporan keuangan auditan yang baru disertakan memperjelas seberapa dalam kesulitan keuangan perusahaan, bukan sekadar status ekuitas negatif yang sudah diketahui sebelumnya. Pos yang tersentuh adalah kemampuan membayar utang jangka pendek, karena liabilitas lancar sudah melampaui aset lancar sebesar Rp157,43 miliar, ditambah defisit akumulasi Rp293,10 miliar yang berarti kerugian perusahaan dari tahun ke tahun sudah menggerus seluruh modal yang pernah disetor pemegang saham. Jumlah saham beredar juga akan melonjak dari 2,75 miliar menjadi 23,75 miliar lembar begitu private placement berjalan, sehingga keuntungan perusahaan di masa depan, jika ada, akan terbagi ke basis saham yang jauh lebih besar bagi pemegang saham lama. Yang perlu dipantau berikutnya adalah RUPSLB pada 28 Desember 2026 yang akan memutuskan persetujuan pemegang saham, konfirmasi PLN atas Proyek Sisira sebagai syarat penyetoran dana investor, dan target pencatatan saham baru pada 14 Januari 2027.",
-  "sentimen": "negatif",
+  "takeaway": "Keterbukaan tambahan ini condong positif bagi TGRA dibanding koreksi sebelumnya, karena perusahaan akhirnya menunjuk target akuisisi yang konkret, bukan sekadar rencana samar seperti sebelumnya: PT Bajradika Rangkiang Energi, pembangkit mini hidro yang sudah untung sejak 2016, yang laporannya akan digabungkan ke TGRA sehingga perusahaan punya peluang nyata mencatat pendapatan lagi setelah dua tahun tanpa pendapatan memicu suspensi. Pos yang tersentuh adalah pendapatan konsolidasian, karena akuisisi ini langsung menyasar syarat yang membuat BEI menyuspensi saham TGRA sejak Juni 2025, sekaligus rasio utang terhadap aset yang kini terungkap sudah mencapai 85,75%, jauh di atas ambang 80% yang jadi salah satu dasar regulator mengizinkan private placement tanpa hak memesan efek dahulu. Dokumen ini juga membuka risiko baru, yaitu porsi saham milik publik berpotensi jatuh di bawah batas minimum 15% yang disyaratkan bursa begitu 21 miliar saham baru diterbitkan, meski pengendali baru AMS sudah berjanji melepas kembali minimal 1,5 miliar saham ke pasar dalam 12 bulan. Yang perlu dipantau berikutnya adalah RUPSLB pada 28 Desember 2026 yang akan memutuskan persetujuan pemegang saham atas seluruh rencana ini, kelanjutan proses akuisisi BRE yang menjadi syarat pencabutan suspensi, serta target pencatatan saham baru pada 14 Januari 2027.",
+  "sentimen": "positif",
   "peristiwa": "right-issue",
   "judulIdx": "Penambahan Modal Tanpa HMETD Penempatan Terbatas (Private Placement)",
   "jadwal": [
@@ -54441,9 +54504,15 @@ var ARTICLES = [
     "ringkas": "Koreksi keterbukaan TGRA mengungkap rugi bersih Rp25,29 miliar dan defisit Rp293,10 miliar per September 2026 tanpa mengubah rencana private placement.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/623826dafa_1aa997c2ef.pdf",
     "judulIdx": "Penambahan Modal Tanpa HMETD Penempatan Terbatas (Private Placement) (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-22T23:57:13",
+    "ringkas": "TGRA siapkan akuisisi PLTMH BRE yang sudah untung untuk pulihkan pendapatan, dan AMS janji penuhi free float 15% dalam setahun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_TGRA_E019_0e67a5a9-92d3-40a7-a94e-b129f2a171c2-20261222235715.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Rencana Penambahan Modal Tanpa Memberikan Hak Memesan Efek Terlebih Dahulu Dalam Rangka Perbaikan Posisi Keuangan Perseroan"
    }
   ],
-  "diperbarui": "2026-11-17T21:58:18"
+  "diperbarui": "2026-12-22T23:57:13"
  },
  {
   "slug": "umkm-ekspor-catat-us-361-juta-79-masih-potensi",

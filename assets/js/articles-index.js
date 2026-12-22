@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bbni-akuisisi-67-saham-brids-rp770-5-miliar-dari-bri",
+  "category": "Aksi Korporasi",
+  "title": "BBNI [Akuisisi] 67% Saham BRIDS Rp770,5 Miliar dari BRI",
+  "deck": "BNI menandatangani perjanjian jual beli bersyarat untuk mengambil alih 67% saham BRI Danareksa Sekuritas senilai Rp770,5 miliar dari BRI.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBNI",
+   "BRI Danareksa Sekuritas",
+   "Akuisisi",
+   "Transaksi Afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBNI_E025A_c0082612-f03b-4284-a052-d7bce4868406-20261223000606.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bbri-lepas-67-saham-brids-ke-bni-rp770-5-miliar-afiliasi",
+  "category": "Aksi Korporasi",
+  "title": "BBRI Lepas 67% Saham BRIDS ke BNI Rp770,5 Miliar [Afiliasi]",
+  "deck": "BRI menjual 402 juta saham atau 67% kepemilikannya di BRI Danareksa Sekuritas kepada BNI senilai Rp770,5 miliar, bagian dari program penggabungan sekuritas BUMN oleh Danantara.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBRI",
+   "BNI",
+   "BRIDS",
+   "Danantara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBRI_E025A_59bfaa72-bfbf-41b3-a9c5-8563fcbaa62b-20261223000417.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ri-kejar-aksesi-oecd-progres-capai-80-persen",
   "category": "Makroekonomi",
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
@@ -6495,38 +6527,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-november-2026-turun-1888-persen-ke-us9511-per-barel-seiring-meredanya-ketegangan-geopolitik",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "okas-direksi-tambah-1-juta-saham-hak-suara-ke-0-211",
-  "category": "Aksi Korporasi",
-  "title": "OKAS: Direksi [Tambah] 1 Juta Saham, Hak Suara ke 0,211%",
-  "deck": "Direksi OKAS, Gian Putra Wirjawan, membeli 1 juta saham tambahan pada 11-14 Desember 2026, menaikkan kepemilikannya ke 5 juta lembar dan hak suara ke 0,211%.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OKAS",
-   "Ancora Indonesia Resources",
-   "laporan kepemilikan",
-   "direksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-14122026-3323-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027",
-  "category": "Makroekonomi",
-  "title": "DEN Ingatkan [Tiga] Tekanan Ancam Ekonomi RI pada 2027",
-  "deck": "Wakil Ketua Dewan Ekonomi Nasional Mari Elka Pangestu menyebut Indonesia akan menghadapi tiga tekanan sekaligus pada 2027: pergeseran politik global, ketidakpastian ekonomi, dan ancaman iklim El Nino.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/den-ingatkan-tiga-tekanan-ancam-ekonomi-ri-pada-2027.jpg",
-  "imageV": "mxnetu7w",
-  "tags": [
-   "Dewan Ekonomi Nasional",
-   "Mari Elka Pangestu",
-   "El Nino",
-   "ekonomi 2027"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483669-ekonomi-indonesia-hadapi-tantangan-berlapis-pada-2027-el-nino-hingga-disrupsi-t"
  }
 ];

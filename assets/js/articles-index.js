@@ -5,6 +5,39 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
+  "category": "Bisnis",
+  "title": "RI-Tiongkok Teken Protokol Ekspor Durian [Segar] Utuh",
+  "deck": "Indonesia dan Tiongkok menandatangani protokol yang membuka akses ekspor durian segar utuh ke pasar Tiongkok, melengkapi akses durian beku yang sudah berjalan sejak Mei 2025.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "durian",
+   "ekspor",
+   "Tiongkok",
+   "Kemendag"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/indonesia-sudah-bisa-ekspor-durian-segar-utuh-ke-tiongkok",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "indonesia-bidik-jadi-eksportir-kedelai-dunia",
+  "category": "Industri",
+  "title": "Indonesia Bidik Jadi [Eksportir] Kedelai Dunia",
+  "deck": "Lewat varietas baru dan target tanam 1,5 juta hektare, pemerintah ingin Indonesia berhenti impor kedelai dan mulai menjualnya ke luar negeri.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/indonesia-bidik-jadi-eksportir-kedelai-dunia.jpg",
+  "imageV": "my02ebsk",
+  "tags": [
+   "kedelai",
+   "pertanian",
+   "swasembada",
+   "agrilink"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485234-indonesia-bidik-swasembada-hingga-jadi-eksportir-kedelai-dunia"
+ },
+ {
   "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
   "category": "Aksi Korporasi",
   "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
@@ -117,6 +150,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "iwan-bule-sidak-spbu-jelang-nataru-sopir-ogah-pakai-pertalite",
+  "category": "Energi",
+  "title": "Iwan Bule Sidak SPBU Jelang Nataru, Sopir Ogah Pakai [Pertalite]",
+  "deck": "Komisaris Utama Pertamina Iwan Bule mengecek kesiapan SPBU di Jawa Barat jelang Natal dan Tahun Baru, sekaligus menyoroti kesadaran warga memilih BBM non-subsidi.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/iwan-bule-sidak-spbu-jelang-nataru-sopir-ogah-pakai-pertalite.jpg",
+  "imageV": "my02ecbm",
+  "tags": [
+   "Pertamina",
+   "Pertalite",
+   "SPBU",
+   "Nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485227-komut-pertamina-iwan-bule-tinjau-kesiapan-spbu-jelang-nataru"
+ },
+ {
   "slug": "transaksi-material-rgas-rp374-miliar-kontrak-pipa-transmisi-ntt",
   "category": "Aksi Korporasi",
   "title": "Transaksi Material RGAS Rp374 Miliar: [Kontrak] Pipa Transmisi NTT",
@@ -163,6 +213,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KARW_E019_4f36114c-40aa-4279-a1dc-94e844340bcb-20261223171322.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "presiden-prabowo-resmikan-akad-71-ribu-rumah-subsidi-bri-rp1-t",
+  "category": "Perbankan",
+  "title": "Presiden Prabowo Resmikan Akad [71 Ribu] Rumah Subsidi, BRI Rp1 T",
+  "deck": "Presiden Prabowo Subianto meresmikan akad KPR subsidi untuk 71.000 rumah di 150 titik, sementara BRI menyalurkan kredit perumahan Rp1 triliun bagi 4.265 debitur.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/presiden-prabowo-resmikan-akad-71-ribu-rumah-subsidi-bri-rp1-t.jpg",
+  "imageV": "my02ecmz",
+  "tags": [
+   "BRI",
+   "KPR Subsidi",
+   "Prabowo Subianto",
+   "Perumahan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485217-bri-salurkan-kredit-program-perumahan-senilai-rp1-triliun"
  },
  {
   "slug": "jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang",
@@ -2108,7 +2175,7 @@ var ARTICLES = [
   "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
   "deck": "Kemendag mewajibkan eksportir batu bara, sawit, dan paduan besi melapor lewat Portal NADI mulai 1 Januari 2027, dengan Danantara sebagai perantara tunggal ekspor.",
   "date": "21 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "Kemendag",
    "Ekspor SDA",
@@ -4144,7 +4211,7 @@ var ARTICLES = [
   "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
   "deck": "KPPU menunda pemeriksaan dua terlapor kasus dugaan persekongkolan tender revitalisasi Pasar Ciparay dan menjadwalkan ulang sidang pada 7 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -6305,7 +6372,7 @@ var ARTICLES = [
   "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
   "deck": "Empat perusahaan Terlapor membantah dugaan pelanggaran persaingan usaha soal distribusi benang bedah Covidien; KPPU lanjutkan perkara ke Pemeriksaan Lanjutan.",
   "date": "15 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "Persaingan Usaha",
@@ -6459,71 +6526,6 @@ var ARTICLES = [
    "Crossing Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HERO_E019_72138370-f8e0-47d7-a2b8-c87395f1eb99-20261215164715.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "inru-pindah-ke-papan-pemantauan-khusus-mulai-16-desember",
-  "category": "Aksi Korporasi",
-  "title": "INRU [Pindah] ke Papan Pemantauan Khusus Mulai 16 Desember",
-  "deck": "Bursa memindahkan saham INRU dari Papan Pengembangan ke Papan Pemantauan Khusus mulai 16 Desember 2026, setelah menambahkan kriteria tidak ada pendapatan ke status ekuitas negatif yang sudah melekat.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "INRU",
-   "Pemantauan Khusus",
-   "Toba Pulp Lestari",
-   "Papan Pencatatan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_INRU_B031_943aba58-8f3b-451c-9c11-aba5266c1d8d-20261215164405.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kementrans-ingin-transmigrasi-jadi-pusat-ekonomi-baru",
-  "category": "Makroekonomi",
-  "title": "Kementrans Ingin Transmigrasi Jadi [Pusat] Ekonomi Baru",
-  "deck": "Wamentrans Viva Yoga Mauladi menyebut keberhasilan transmigrasi harus diukur dari peningkatan kesejahteraan, bukan sekadar jumlah penduduk yang dipindahkan.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/kementrans-ingin-transmigrasi-jadi-pusat-ekonomi-baru.jpg",
-  "imageV": "mxols5yn",
-  "tags": [
-   "transmigrasi",
-   "kementerian transmigrasi",
-   "wamentrans",
-   "viva yoga mauladi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483801-tak-sekadar-pindahkan-penduduk-wamentrans-viva-yoga-ingin-transmigrasi-ciptakan"
- },
- {
-  "slug": "pola-jawab-bursa-soal-volatilitas-rupslb-direncanakan-segera",
-  "category": "Aksi Korporasi",
-  "title": "POLA Jawab Bursa Soal Volatilitas: [RUPSLB] Direncanakan Segera",
-  "deck": "PT Pool Advista Finance Tbk pastikan tak ada informasi material baru di balik gejolak sahamnya, sembari menyiapkan RUPSLB dalam waktu dekat.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLA",
-   "RUPSLB",
-   "Pool Advista Finance",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLA_E023A_2445eb19-9e0e-40de-b67f-cf25850315cd-20261215162215.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mppa-suntik-modal-twi-rp4-miliar-kepemilikan-jadi-82-82",
-  "category": "Aksi Korporasi",
-  "title": "MPPA [Suntik Modal] TWI Rp4 Miliar, Kepemilikan Jadi 82,82%",
-  "deck": "MPPA menambah setoran modal Rp4 miliar ke anak usaha TWI pada 11 Desember 2026, menaikkan kepemilikannya dari 73% menjadi 82,82%.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPPA",
-   "transaksi afiliasi",
-   "anak usaha",
-   "Tomorrow World Internasional"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MPPA_E019_4731fb99-49eb-4502-a9de-7a95ee161c19-20261215161653.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "gbGikn4KwKs",
+  "title": "Wapres Andi Amran Terima 20 Ekonom Bahas Papua",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mengumpulkan sekitar 20 ekonom untuk membahas percepatan pembangunan Papua sekaligus mencari solusi atas investasi yang selama ini belum terealisasi.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan investasi dan percepatan pembangunan di salah satu wilayah prioritas pemerintah."
+ },
+ {
   "id": "hSedKX5e9o0",
   "title": "Pemerintah Genjot Realisasi KPR Rumah Subsidi",
   "category": "Perbankan",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Staf Ahli Menteri Investasi dan Hilirisasi, Tirta Nugraha Mursitama, meluncurkan buku yang membahas strategi hilirisasi dan ketahanan energi di tengah turbulensi ekonomi global.",
   "takeaway": "Buku ini relevan bagi pembaca yang ingin memahami arah kebijakan investasi dan hilirisasi industri nasional."
- },
- {
-  "id": "BbFigvPMl-8",
-  "title": "Antrean Volume Kendaraan di Pelabuhan Merak Mulai Melonjak",
-  "category": "Bisnis",
-  "program": "Kabar Petang",
-  "summary": "Antrean truk logistik menuju Pelabuhan Merak meningkat menjelang pembatasan angkutan barang selama libur Nataru 2026-2027, sehingga petugas menerapkan sistem buka tutup jalan.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kelancaran arus distribusi barang jelang libur akhir tahun."
  }
 ];

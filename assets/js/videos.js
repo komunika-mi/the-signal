@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "gbGikn4KwKs",
+  "title": "Wapres Andi Amran Terima 20 Ekonom Bahas Papua",
+  "category": "Makroekonomi",
+  "program": "Kabar Petang",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mengumpulkan sekitar 20 ekonom untuk membahas percepatan pembangunan Papua sekaligus mencari solusi atas investasi yang selama ini belum terealisasi.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan investasi dan percepatan pembangunan di salah satu wilayah prioritas pemerintah.",
+  "terbit": "2026-12-23T10:23:06+00:00"
+ },
+ {
   "id": "hSedKX5e9o0",
   "title": "Pemerintah Genjot Realisasi KPR Rumah Subsidi",
   "category": "Perbankan",

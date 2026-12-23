@@ -5,6 +5,166 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
+  "deck": "Materi public expose PACK ungkap laba bersih Rp294,1 miliar pada 8 bulan 2026, berbalik dari rugi Rp18,1 miliar, serta rincian penggunaan dana rights issue Rp8,18 triliun.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PACK",
+   "rights issue",
+   "nikel",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PACK_E003_b17d770e-7a4e-464d-a803-b29299100cb7-20261223180032.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-bnba-30-desember-laba-2025-anjlok-85-ke-rp9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BNBA 30 Desember: Laba 2025 [Anjlok] 85% ke Rp9 M",
+  "deck": "Bank Bumi Arta (BNBA) memaparkan laba bersih 2025 yang anjlok 85 persen jadi Rp9 miliar dalam materi Public Expose 30 Desember 2026, setelah 9 bulan 2026 membukukan Rp37 miliar.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNBA",
+   "Bank Bumi Arta",
+   "Public Expose",
+   "Laba Bersih"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BNBA_E003_5dddf8d3-57fc-417f-bb84-7344004ab2b7-20261223174503.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dssa-kuartal-iii-2026-aset-melonjak-48-35-usai-merger-mora",
+  "category": "Aksi Korporasi",
+  "title": "DSSA Kuartal III 2026: [Aset] Melonjak 48,35% Usai Merger MORA",
+  "deck": "Total aset DSSA naik 48,35% jadi US$6,55 miliar per September 2026, terutama akibat merger dengan MORA; liabilitas naik 50,96% karena merger dan pinjaman bank baru.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DSSA",
+   "Laporan Keuangan",
+   "Merger MORA",
+   "Aset dan Liabilitas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f9bedd72-12d5-4277-b615-1cd6a0e74c4d-1/FinancialStatement-2026-III-DSSA.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mrei-marein-reasuransi-syariah-kantongi-izin-usaha-ojk",
+  "category": "Aksi Korporasi",
+  "title": "MREI: Marein Reasuransi Syariah [Kantongi] Izin Usaha OJK",
+  "deck": "Anak usaha hasil pemisahan unit syariah MREI, PT Marein Reasuransi Syariah, resmi mengantongi izin usaha dari OJK pada 22 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MREI",
+   "OJK",
+   "reasuransi syariah",
+   "spin-off"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MREI_E019_fd05c308-8999-4385-af00-9a1e91acd14b-20261223173540.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mknt-jelaskan-ke-bursa-rugi-kurs-rp18-m-ternyata-salah-jurnal",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Jelaskan ke Bursa: Rugi Kurs Rp18 M [Ternyata] Salah Jurnal",
+  "deck": "MKNT ungkap rugi kurs Rp18,43 miliar yang dilaporkan sebelumnya sebagian besar (Rp18,04 miliar) ternyata salah jurnal, bukan selisih kurs sungguhan, setelah Bursa minta penjelasan lanjutan.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKNT",
+   "Remitra Global International",
+   "laporan keuangan",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MKNT_E023A_799890e9-5ee2-4aa5-966a-7b03a48cf23e-20261223172814.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengambilalihan-widi-term-sheet-diteken-adfs-incar-56-77-saham",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [Term Sheet] Diteken, ADFS Incar 56,77% Saham",
+  "deck": "WIDI menjelaskan ke Bursa bahwa Bernard Widianto dan ADFS meneken Term Sheet 16 Desember 2026 untuk pengambilalihan hingga 56,77% saham WIDI, harga masih dinegosiasikan.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "Pengambilalihan",
+   "ADFS",
+   "Penawaran Tender Wajib"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIDI_E023A_bdcce3dc-f0b6-4b2a-a1f3-9071f37aec80-20261223172516.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-us-25-juta-pinjaman-dtn-ke-asa",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR US$25 Juta: [Pinjaman] DTN ke ASA",
+  "deck": "Anak usaha UNTR, PT Danusa Tambang Nusantara, memberi pinjaman bergulir maksimal US$25 juta ke sesama anak usaha, PT Arafura Surya Alam, untuk belanja modal dan modal kerja.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "DTN",
+   "ASA"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_UNTR_E025A_81f61a8a-f646-4d37-935d-96003eb1a826-20261223172514.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-rgas-rp374-miliar-kontrak-pipa-transmisi-ntt",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp374 Miliar: [Kontrak] Pipa Transmisi NTT",
+  "deck": "RGAS menandatangani subkontrak Rp374,2 miliar untuk memasok 27.000 meter pipa PVC-O ke proyek budidaya udang di Sumba Timur, NTT, periode 30 Desember 2026-30 Juni 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "kontrak konstruksi",
+   "Adhi Karya"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RGAS_E025B_a31883d9-22ed-4834-97d3-d1edccf25d5d-20261223172157.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-rgas-rp29-18-miliar-po-pipa-depok-lamongan",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp29,18 Miliar: [PO] Pipa Depok-Lamongan",
+  "deck": "RGAS menerima PO senilai Rp29,18 miliar dari KSO Pratiwi-Nindya untuk pipa gas Depok dan Lamongan, sehingga akumulasi PO proyek ini mencapai Rp217,41 miliar atau 209,25 persen ekuitas perusahaan.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "purchase order",
+   "jaringan gas bumi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RGAS_E025B_61b271f3-2c1a-4b47-8e19-96b51b8c07fd-20261223172116.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "suspensi-karw-berlanjut-rencana-pemulihan-masih-disusun",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KARW Berlanjut: [Rencana Pemulihan] Masih Disusun",
+  "deck": "Meratus Jasa Prima (KARW) melaporkan progres pemulihan atas suspensi saham sejak 1 Juli 2026 akibat ekuitas negatif US$32,16 juta, namun rencana rinci dan target waktu belum bisa disampaikan.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "KARW",
+   "suspensi saham",
+   "ekuitas negatif",
+   "Meratus Jasa Prima"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KARW_E019_4f36114c-40aa-4279-a1dc-94e844340bcb-20261223171322.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang",
   "category": "Industri",
   "title": "Jatim Siapkan 414 Lokasi Budidaya Ikan untuk [Ekspor] ke Jepang",
@@ -5070,15 +5230,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PNGO [Revisi] 21 Des: Laba Bersih 9M2026 Naik 28,2%",
-  "deck": "PNGO merevisi materi Public Expose 9M2026: rasio utang terhadap ekuitas 9M2025 dikoreksi jadi 44,2 persen; laba bersih tetap naik 28,2 persen, paparan tetap 21 Desember 2026.",
+  "title": "Public Expose PNGO 21 Des: [Target] CPO 2027 Naik 13,47%",
+  "deck": "Dalam sesi tanya jawab Public Expose 21 Desember, manajemen PNGO menargetkan produksi CPO 2027 naik 13,47% menjadi 111.250 ton dan margin laba bersih 13,65%, sementara capex 9M2026 turun 7,3%.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "PNGO",
    "Public Expose",
-   "Laporan Keuangan",
-   "Koreksi"
+   "Target 2027",
+   "Karet"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PNGO_E003_94ad2f8b-66d6-4552-ba67-1abdc7d38de7-20261216172616.pdf",
   "sourceLabel": "IDX"
@@ -6365,171 +6525,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MPPA_E019_4731fb99-49eb-4502-a9de-7a95ee161c19-20261215161653.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "waran-bqcz6a-bq-berakhir-30-des-eksekusi-otomatis-56-seri",
-  "category": "Aksi Korporasi",
-  "title": "Waran BQCZ6A BQ Berakhir 30 Des: [Eksekusi] Otomatis 56 Seri",
-  "deck": "KISI (BQ) umumkan 56 seri waran terstruktur BQCZ6A berakhir dan dieksekusi otomatis 30 Desember 2026, dana penyelesaian cair 3 hari bursa setelahnya.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BQ",
-   "waran terstruktur",
-   "KISI",
-   "delisting"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BQ_E019_0021855e-6459-4871-981d-7511cde73e69-20261215160854.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "epac-public-expose-18-desember-mto-berlanjut-ke-right-issue",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose EPAC: [MTO] Masih Berjalan, Rugi 3Q26 Menyusut",
-  "deck": "Hasil Public Expose EPAC: MTO oleh PT Triple Berkah Bersama belum rampung, rugi bersih 3Q26 menyusut, capex pabrik Surabaya ditaksir Rp60 miliar.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "EPAC",
-   "Public Expose",
-   "Mandatory Tender Offer",
-   "Right Issue"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_EPAC_E003_649a980b-86f6-4d9a-8136-a1a687a0d453-20261215160548.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ocap-proses-go-private-ekuitas-negatif-rp302-8-miliar",
-  "category": "Aksi Korporasi",
-  "title": "OCAP Proses [Go Private], Ekuitas Negatif Rp302,8 Miliar",
-  "deck": "Materi public expose tahunan OCAP mengungkap rugi bersih Rp25,34 miliar per September 2026 dan proses perubahan status dari perusahaan terbuka menjadi tertutup.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "OCAP",
-   "Onix Capital",
-   "Go Private",
-   "Ekuitas Negatif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_OCAP_E003_a7ac788b-1ce4-4268-91a5-4c5dc50ab948-20261215152617.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
-  "category": "BUMN",
-  "title": "BULOG Kirim [1.920] Ton Beras ke Papua Pegunungan Pascakerusuhan",
-  "deck": "BULOG menyalurkan 1.920 ton beras dan 13.000 paket sembako untuk pemulihan Papua Pegunungan pascakerusuhan, bersamaan kunjungan kerja Wakil Presiden Amran Sulaiman.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan.jpg",
-  "imageV": "mxofemk6",
-  "tags": [
-   "BULOG",
-   "Papua Pegunungan",
-   "Bantuan Pangan",
-   "Wapres Amran"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/14/wapres-amran-dan-bulog-turun-langsung-percepat-pemulihan-papua-pegunungan-melalui-bantuan-beras-dan-sembako/",
-  "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "bulog-salurkan-1-920-ton-beras-untuk-pemulihan-wamena",
-  "category": "BUMN",
-  "title": "BULOG Salurkan [1.920] Ton Beras untuk Pemulihan Wamena",
-  "deck": "BULOG mengalokasikan total 1.920 ton beras darurat dan reguler bagi korban kerusuhan Wamena, dengan realisasi tahap darurat baru 55,63 persen per 13 Desember.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/bulog-salurkan-1-920-ton-beras-untuk-pemulihan-wamena.jpg",
-  "imageV": "mxofepfm",
-  "tags": [
-   "BULOG",
-   "Wamena",
-   "Papua Pegunungan",
-   "Bantuan Pangan"
-  ],
-  "kreditFoto": "Perum BULOG",
-  "sourceUrl": "https://www.bulog.co.id/2026/12/14/dipimpin-wapres-amran-dirut-bulog-ikuti-rapat-percepatan-pemulihan-wamena/",
-  "sourceLabel": "Perum BULOG"
- },
- {
-  "slug": "kasus-akuisisi-golden-eagle-energy-masuk-pemeriksaan-lanjutan",
-  "category": "Bisnis",
-  "title": "Kasus Akuisisi Golden Eagle Energy Masuk Pemeriksaan [Lanjutan]",
-  "deck": "KPPU melanjutkan perkara dugaan keterlambatan notifikasi akuisisi saham Golden Eagle Energy oleh Geo Energy Investama ke tahap Pemeriksaan Lanjutan, setelah Terlapor membantah tuduhan tersebut.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
-  "tags": [
-   "KPPU",
-   "akuisisi",
-   "Golden Eagle Energy",
-   "Geo Energy Investama"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/terlapor-bantah-dugaan-keterlambatan-notifikasi-akuisisi-golden-eagle-energy",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "polu-lepas-70-saham-omi-divestasi-senilai-rp100-juta",
-  "category": "Aksi Korporasi",
-  "title": "POLU Lepas 70% Saham OMI: [Divestasi] Senilai Rp100 Juta",
-  "deck": "PT Golden Flower Tbk (POLU) melepas 70% saham anak usaha non-aktif OMI ke dua individu senilai total Rp100 juta sesuai nilai nominal saham.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLU",
-   "divestasi",
-   "anak usaha",
-   "Golden Flower"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_b68e45a6-6ea4-4e80-aeb9-6d3eda157f23-20261215145143.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "anda-resmi-melantai-di-bei-himpun-dana-rp316-76-miliar",
-  "category": "Pasar Modal",
-  "title": "ANDA Resmi Melantai di BEI, Himpun Dana [Rp316,76] Miliar",
-  "deck": "Perusahaan jasa pertambangan Andalan Artha Primanusa resmi IPO di BEI dengan dana Rp316,76 miliar, sahamnya langsung menyentuh batas kenaikan maksimum pada hari pertama.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/anda-resmi-melantai-di-bei-himpun-dana-rp316-76-miliar.jpg",
-  "imageV": "mxofepw4",
-  "tags": [
-   "IPO",
-   "BEI",
-   "ANDA",
-   "jasa pertambangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483785-anda-resmi-melantai-di-bei-raup-dana-ipo-rp31676-miliar"
- },
- {
-  "slug": "polu-lepas-99-saham-gfa-divestasi-senilai-rp100-juta",
-  "category": "Aksi Korporasi",
-  "title": "POLU Lepas 99% Saham GFA: [Divestasi] Senilai Rp100 Juta",
-  "deck": "PT Golden Flower Tbk (POLU) melepas 99% saham anak usahanya, GFA Sentosa Indonesia, ke PT Nakula Investama Indonesia senilai hampir Rp100 juta.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "POLU",
-   "divestasi",
-   "anak usaha",
-   "Golden Flower"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_POLU_E019_ee419ffc-4957-4ad9-ba80-caf14a5cff83-20261215144314.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kementrans-gandeng-kampus-atasi-konflik-lahan-transmigrasi",
-  "category": "Bisnis",
-  "title": "Kementrans Gandeng Kampus Atasi [Konflik] Lahan Transmigrasi",
-  "deck": "Lewat forum TED, Kementerian Transmigrasi mengajak kementerian lain dan kalangan akademisi merumuskan penyelesaian sengketa lahan, termasuk masalah data HPL dan SHM yang tumpang tindih.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/kementrans-gandeng-kampus-atasi-konflik-lahan-transmigrasi.jpg",
-  "imageV": "mxofeq9p",
-  "tags": [
-   "transmigrasi",
-   "sengketa lahan",
-   "Viva Yoga Mauladi",
-   "Kementrans"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483784-lewat-ted-kementrans-perkuat-kolaborasi-global-untuk-atasi-konflik-lahan-transm"
  }
 ];

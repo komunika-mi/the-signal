@@ -3,6 +3,300 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
+  "deck": "Materi public expose PACK ungkap laba bersih Rp294,1 miliar pada 8 bulan 2026, berbalik dari rugi Rp18,1 miliar, serta rincian penggunaan dana rights issue Rp8,18 triliun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T18:00:30",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PACK_E003_b17d770e-7a4e-464d-a803-b29299100cb7-20261223180032.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PACK",
+  "tags": [
+   "PACK",
+   "rights issue",
+   "nikel",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Abadi Nusantara Hijau Investama Tbk (PACK) menyampaikan materi public expose tahunan 2026, berisi kinerja keuangan delapan bulan pertama tahun ini (8M26) dibandingkan periode sama tahun lalu (8M25). Laba bersih perseroan berbalik dari rugi Rp18,1 miliar pada 8M25 menjadi laba Rp294,1 miliar pada 8M26, selisih Rp312,2 miliar. Pendapatan usaha naik dari Rp28,3 miliar menjadi Rp213 miliar, sementara laba kotor, yakni selisih pendapatan dengan biaya produksi langsung, melonjak dari hanya Rp40 juta menjadi Rp5,9 miliar. Perseroan menyebut lonjakan laba ini terutama berasal dari bagian laba yang dibukukan dari dua anak usaha asosiasi di sektor nikel, PT Karyatama Konawe Utara (KKU) dan PT Konatura Sejati (KS), bukan dari penjualan produk utama perseroan.",
+   "Dari sisi neraca, total aset perseroan tumbuh 78 persen menjadi Rp5,35 triliun pada 8M26 dari Rp3 triliun di akhir 2025. Total utang (liabilitas) justru turun 98 persen menjadi Rp53,8 miliar, sementara ekuitas atau modal sendiri perseroan melonjak sekitar 50 kali lipat menjadi Rp5,3 triliun. Kenaikan ekuitas ini terjadi karena dana dari rights issue yang baru disetujui pemegang saham dibukukan sebagai modal. Kas perseroan bertambah Rp741,9 miliar pada 8M26, tetapi sumbernya adalah aliran dana masuk Rp4,9 triliun dari aktivitas pendanaan, bukan dari operasi bisnis yang justru masih mencatat arus kas keluar Rp153,7 miliar dan aktivitas investasi yang keluar Rp4 triliun untuk akuisisi.",
+   "Materi ini juga merinci rencana penggunaan dana rights issue senilai Rp8,18 triliun atau sekitar US$462 juta dengan harga pelaksanaan Rp150 per saham untuk penerbitan hingga 54,5 miliar saham baru. Sebanyak 70,1 persen atau Rp5,74 triliun dialokasikan untuk mengakuisisi saham Denway Development Limited (DDL), yang memegang 40,5 persen saham KKU dan KS. Sebanyak 19,9 persen atau Rp1,63 triliun dipakai melunasi surat utang abadi (perpetual securities) yang dipegang PT Eco Energi Perkasa, yang mengakuisisi perseroan pada Oktober 2024, dan sisanya 10 persen atau Rp829 miliar disisihkan sebagai modal kerja. Dengan rencana ini, kepemilikan gabungan perseroan di KKU akan naik dari 34,5 persen menjadi 91,5 persen dan di KS dari 30 persen menjadi 85,125 persen, sejalan dengan strategi perseroan bertransformasi dari bisnis kemasan menjadi perusahaan investasi nikel sejak diakuisisi pada 2024 dan melepas bisnis kemasannya pada Juni 2025."
+  ],
+  "fotoAdegan": "Workers inspecting stacked nickel ore stockpiles at an open-pit mine under bright tropical sunlight, heavy trucks nearby",
+  "takeaway": "Penilaian kami netral: materi ini memang menunjukkan sisi positif seperti ekuitas yang melonjak dan utang yang menyusut tajam, tetapi sumber utamanya bukan dari bisnis inti perseroan, melainkan dari suntikan dana rights issue dan pencatatan laba dari anak usaha asosiasi. Yang perlu dicermati pertama adalah ekuitas, yang melonjak sekitar 50 kali lipat menjadi Rp5,3 triliun karena dana rights issue dibukukan sebagai modal, bukan karena perseroan menghasilkan laba ditahan dari operasinya sendiri. Kedua, arus kas dari kegiatan operasi justru masih minus Rp153,7 miliar pada delapan bulan pertama 2026, artinya bisnis sehari-hari perseroan belum menghasilkan uang tunai sendiri dan masih bergantung pada suntikan dana dari luar. Ketiga, jumlah saham beredar bertambah hingga 54,5 miliar lembar baru akibat rights issue, sehingga laba per saham akan terdilusi meski labanya sendiri berbalik positif. Yang perlu dipantau selanjutnya adalah realisasi akuisisi Denway Development Limited dan Bumanik yang baru disetujui pemegang saham, serta apakah pendapatan dari KKU dan KS ini berlanjut stabil di laporan keuangan tahun penuh 2026, bukan sekadar kenaikan sesaat.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "public-expose-bnba-30-desember-laba-2025-anjlok-85-ke-rp9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose BNBA 30 Desember: Laba 2025 [Anjlok] 85% ke Rp9 M",
+  "deck": "Bank Bumi Arta (BNBA) memaparkan laba bersih 2025 yang anjlok 85 persen jadi Rp9 miliar dalam materi Public Expose 30 Desember 2026, setelah 9 bulan 2026 membukukan Rp37 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:45:01",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BNBA_E003_5dddf8d3-57fc-417f-bb84-7344004ab2b7-20261223174503.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNBA",
+  "tags": [
+   "BNBA",
+   "Bank Bumi Arta",
+   "Public Expose",
+   "Laba Bersih"
+  ],
+  "body": [
+   "Bank Bumi Arta Tbk (BNBA) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026. Acara itu dijadwalkan berlangsung 30 Desember 2026, setelah sebelumnya diubah lewat surat Nomor 039/BNBA/XII/2026 tertanggal 16 Desember 2026. Materi yang diserahkan memuat profil perusahaan, kinerja keuangan, rencana teknologi informasi, kegiatan tanggung jawab sosial, serta target bisnis tahun berjalan.",
+   "Dari sisi keuangan, laba bersih BNBA anjlok 84,58 persen pada 2025 menjadi hanya Rp9 miliar, dari Rp61 miliar pada 2024. Total aset per September 2026 tercatat Rp6,99 triliun, turun dari Rp8,55 triliun di akhir 2025, sejalan dengan dana pihak ketiga atau simpanan nasabah yang menyusut dari Rp5,14 triliun menjadi Rp3,56 triliun dan kredit yang disalurkan turun dari Rp4,72 triliun menjadi Rp3,97 triliun pada periode yang sama. Meski begitu, laba bersih sembilan bulan pertama 2026 sudah mencapai Rp37 miliar, jauh melampaui capaian setahun penuh 2025. Bank mematok rasio kecukupan modal (CAR) 72,74 persen, rasio kredit bermasalah (NPL) gross 5,37 persen dan net 2,82 persen, return on asset 0,80 persen, return on equity 1,56 persen, serta rasio kredit terhadap simpanan (LDR) 111,32 persen.",
+   "Materi itu juga mencantumkan susunan pengurus terbaru. Direksi dipimpin Presiden Direktur Wikan Aryono S. bersama Direktur Hendrik Atmaja, Edwin Suryahusada, dan John David Nehemia Engelen. Dewan Komisaris dipimpin Presiden Komisaris Tan Hendra Jonathan, didampingi Wakil Presiden Komisaris I Gusti Agung Rai Wirajaya yang pengangkatannya masih menunggu persetujuan fit and proper test Otoritas Jasa Keuangan (OJK) untuk masa jabatan satu tahun. Dokumen juga mencatat pengunduran diri Daniel Budi Dharma dan R.M. Sjariffudin yang baru efektif setelah pengganti mereka, yaitu Markus Sugiono dan Setiawati Samahita, mendapat persetujuan OJK. Komposisi pemegang saham tercatat PT Surya Husada Investment 29,53 persen, PT Takjub Finansial Teknologi 24,45 persen, PT Dana Graha Agung 17,72 persen, PT Budimian Kencana Lestari 10,95 persen, PT HP Capital Resources 9,00 persen, dan publik 8,35 persen."
+  ],
+  "fotoAdegan": "Bank teller counter inside a modest branch in Jakarta, customers waiting in line, soft morning indoor lighting",
+  "takeaway": "Laporan ini condong negatif bagi BNBA karena angka realisasinya menunjukkan penyusutan bisnis, bukan sekadar materi rutin: laba bersih 2025 anjlok 85 persen menjadi Rp9 miliar dari Rp61 miliar setahun sebelumnya, sementara total aset dan dana pihak ketiga (simpanan nasabah) ikut menyusut dari Rp8,55 triliun dan Rp5,14 triliun di akhir 2025 menjadi Rp6,99 triliun dan Rp3,56 triliun per September 2026. Tiga pos yang perlu dicermati pemegang saham adalah laba bersih yang menentukan laba per saham, dana pihak ketiga yang jadi sumber utama pembiayaan kredit, dan rasio kredit bermasalah (NPL) gross 5,37 persen yang mendekati batas yang biasa dianggap perlu diwaspadai, meski rasio kecukupan modal (CAR) 72,74 persen masih memberi bantalan tebal untuk menyerap risiko. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam acara Public Expose pada 30 Desember 2026, termasuk bagaimana caranya mengejar target pertumbuhan laba bersih 367,87 persen tahun ini setelah realisasi sembilan bulan sudah mencapai Rp37 miliar, serta kepastian status komisaris baru yang pengangkatannya masih menunggu persetujuan fit and proper test dari OJK.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pelaksanaan Public Expose Tahunan BNBA"
+   }
+  ]
+ },
+ {
+  "slug": "dssa-kuartal-iii-2026-aset-melonjak-48-35-usai-merger-mora",
+  "category": "Aksi Korporasi",
+  "title": "DSSA Kuartal III 2026: [Aset] Melonjak 48,35% Usai Merger MORA",
+  "deck": "Total aset DSSA naik 48,35% jadi US$6,55 miliar per September 2026, terutama akibat merger dengan MORA; liabilitas naik 50,96% karena merger dan pinjaman bank baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:42:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-f9bedd72-12d5-4277-b615-1cd6a0e74c4d-1/FinancialStatement-2026-III-DSSA.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DSSA",
+  "tags": [
+   "DSSA",
+   "Laporan Keuangan",
+   "Merger MORA",
+   "Aset dan Liabilitas"
+  ],
+  "body": [
+   "PT Dian Swastatika Sentosa Tbk (DSSA) menyampaikan laporan keuangan interim auditan untuk periode sembilan bulan yang berakhir 30 September 2026, sekaligus surat penjelasan ke Bursa Efek Indonesia karena total aset dan total liabilitas perusahaan naik lebih dari 20 persen dibanding akhir 2025. Total aset DSSA tercatat US$6,55 miliar per 30 September 2026, naik US$2,13 miliar atau 48,35 persen dari US$4,41 miliar pada akhir Desember 2025. Total liabilitas naik lebih tajam, yaitu 50,96 persen atau bertambah sekitar US$1,1 miliar.",
+   "Dalam surat yang ditandatangani Direktur Alex Sutanto dan Daniel Cahya, manajemen menjelaskan kenaikan aset terutama berasal dari dampak merger PT Mora Telematika Indonesia Tbk (MORA) dengan PT Eka Mas Republik (EMR), anak usaha DSSA di bidang jasa teknologi dan telekomunikasi. Penggabungan itu disetujui pemegang saham MORA pada 26 Maret 2026 dan efektif secara hukum pada 22 April 2026, dengan MORA sebagai entitas penerima sementara EMR bubar demi hukum tanpa proses likuidasi. Di sisi neraca, kas dan setara kas DSSA naik dari US$412,8 juta menjadi US$795,1 juta, investasi yang dicatat dengan metode ekuitas melonjak dari US$225,1 juta menjadi US$939,5 juta, dan aset tetap bertambah dari US$1,04 miliar menjadi US$1,84 miliar. Kenaikan liabilitas, selain dari dampak merger yang sama, juga didorong tambahan pinjaman bank jangka panjang yang ditarik perusahaan sepanjang 2026.",
+   "Laporan keuangan ini diaudit oleh KAP Mulyamin Sensi dan Suryanto dengan partner penanggung jawab Leo Susanto, dan auditor memberikan opini wajar tanpa modifikasian alias opini bersih tanpa catatan masalah. Auditor menandai tiga hal audit utama: penilaian wajar atas investasi efek ekuitas tanpa harga pasar senilai US$292,98 juta yang sebagian besar nilainya dihitung penilai independen per 31 Desember 2025, uji penurunan nilai aset pertambangan US$52,4 juta, aset tetap US$11,96 juta, dan goodwill US$465.871 pada entitas anak yang merugi, serta proses akuntansi atas penggabungan usaha MORA dan EMR yang melibatkan penilai independen untuk mengukur nilai wajar aset dan liabilitas yang diambil alih."
+  ],
+  "fotoAdegan": "Wide view of a coal stockpile beside a loading conveyor at a busy mining port, overcast sky, workers in safety vests at a distance.",
+  "takeaway": "Laporan ini condong netral karena lonjakan aset dan liabilitas sama-sama berasal dari konsolidasi akuntansi merger MORA-EMR, bukan pertumbuhan bisnis organik baru, dan opini auditor tetap wajar tanpa modifikasian alias bersih tanpa catatan masalah. Yang tersentuh adalah ekuitas dan beban bunga ke depan: neraca DSSA membesar di kedua sisi, aset maupun utang, dan tambahan pinjaman bank jangka panjang pada 2026 berarti ada kewajiban bunga baru yang bisa mengurangi laba bersih jika tidak diimbangi pendapatan dari aset tambahan itu. Auditor sendiri menandai area yang perlu diawasi, antara lain uji penurunan nilai aset tambang, aset tetap, dan goodwill di entitas anak yang merugi, yang bergantung pada asumsi harga jual batu bara dan biaya produksi yang bisa berubah sewaktu-waktu. Pelaku pasar perlu mencermati laporan keuangan DSSA berikutnya untuk melihat apakah asumsi itu masih bertahan, serta penilaian ulang investasi efek ekuitas senilai US$292,98 juta yang terakhir dihitung penilai independen per 31 Desember 2025.",
+  "sentimen": "netral",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim Auditan"
+ },
+ {
+  "slug": "mrei-marein-reasuransi-syariah-kantongi-izin-usaha-ojk",
+  "category": "Aksi Korporasi",
+  "title": "MREI: Marein Reasuransi Syariah [Kantongi] Izin Usaha OJK",
+  "deck": "Anak usaha hasil pemisahan unit syariah MREI, PT Marein Reasuransi Syariah, resmi mengantongi izin usaha dari OJK pada 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:35:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MREI_E019_fd05c308-8999-4385-af00-9a1e91acd14b-20261223173540.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MREI",
+  "tags": [
+   "MREI",
+   "OJK",
+   "reasuransi syariah",
+   "spin-off"
+  ],
+  "body": [
+   "PT Maskapai Reasuransi Indonesia Tbk (MREI) mengumumkan bahwa anak usahanya, PT Marein Reasuransi Syariah, telah resmi mendapat izin usaha di bidang reasuransi dengan prinsip syariah dari Otoritas Jasa Keuangan. Izin ini tertuang dalam Keputusan Anggota Dewan Komisioner OJK Nomor KEP-119/D.05/2026 tertanggal 22 Desember 2026. PT Marein Reasuransi Syariah dibentuk dari proses pemisahan (spin-off) Unit Usaha Syariah milik MREI, mengikuti kewajiban Peraturan OJK Nomor 11 Tahun 2023 tentang Pemisahan Unit Syariah Perusahaan Asuransi dan Perusahaan Reasuransi.",
+   "Perseroan menegaskan bahwa selama masa transisi, seluruh aktivitas bisnis, layanan akseptasi, dan penyelesaian klaim tetap berjalan normal tanpa gangguan. Seluruh perjanjian kerja sama, hak, dan kewajiban yang saat ini berlaku dengan Unit Usaha Syariah MREI tidak berubah dan tetap mengikat sesuai ketentuan yang sudah disepakati sebelumnya.",
+   "Tahap berikutnya yang akan ditempuh adalah pengalihan portofolio kepesertaan beserta seluruh hak dan kewajiban dari Unit Usaha Syariah MREI kepada PT Marein Reasuransi Syariah. Perusahaan menyatakan tanggal efektif pengalihan dan panduan teknis administratifnya akan disampaikan secara resmi kepada seluruh mitra kerja sama pada kesempatan berikutnya. Surat keterbukaan informasi ini ditandatangani oleh Robby Loho selaku Presiden Direktur dan Anwar Cipto Syamsul selaku Direktur."
+  ],
+  "fotoAdegan": "Insurance office staff reviewing paperwork at a desk inside a modern Jakarta high-rise, documents blurred, soft daylight",
+  "takeaway": "Laporan ini netral bagi kinerja MREI, sebab izin usaha ini hanya menuntaskan tahapan administratif dari rencana pemisahan unit syariah yang memang diwajibkan regulator, tanpa ada dana masuk atau perubahan jumlah saham beredar. Pos yang tersentuh adalah struktur operasional perusahaan, bukan ekuitas atau laba per saham, karena spin-off ini baru mengubah badan hukum unit syariah menjadi perusahaan tersendiri, sementara pendapatan premi dan kewajiban klaimnya untuk saat ini masih tercatat seperti biasa sampai portofolio benar-benar dipindahkan. Yang perlu dipantau berikutnya adalah tanggal efektif pengalihan portofolio kepesertaan dari Unit Usaha Syariah MREI ke PT Marein Reasuransi Syariah, yang menurut perusahaan baru akan diumumkan belakangan kepada mitra kerja sama, karena di titik itulah aset dan kewajiban benar-benar berpindah secara keuangan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penerbitan Izin Usaha bagi Anak Usaha Perseroan oleh OJK"
+ },
+ {
+  "slug": "mknt-jelaskan-ke-bursa-rugi-kurs-rp18-m-ternyata-salah-jurnal",
+  "category": "Aksi Korporasi",
+  "title": "MKNT Jelaskan ke Bursa: Rugi Kurs Rp18 M [Ternyata] Salah Jurnal",
+  "deck": "MKNT ungkap rugi kurs Rp18,43 miliar yang dilaporkan sebelumnya sebagian besar (Rp18,04 miliar) ternyata salah jurnal, bukan selisih kurs sungguhan, setelah Bursa minta penjelasan lanjutan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:28:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MKNT_E023A_799890e9-5ee2-4aa5-966a-7b03a48cf23e-20261223172814.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKNT",
+  "tags": [
+   "MKNT",
+   "Remitra Global International",
+   "laporan keuangan",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Remitra Global International Tbk (dahulu PT Mitra Komunikasi Nusantara Tbk, kode MKNT) menyampaikan tanggapan tertanggal 23 Desember 2026 atas surat Bursa Efek Indonesia No. S-15944/BEI.PP1/12-2026 tanggal 18 Desember 2026 perihal permintaan penjelasan lanjutan, yang diterima perseroan pada 21 Desember 2026. Surat jawaban ini ditandatangani Direktur Utama Santoso Widjojo dan ditujukan kepada Direktur Penilaian Perusahaan BEI Saidu Solihin serta Kepala Divisi Penilaian Perusahaan 1 Teuku Fahmi Ariandar, menjawab enam butir pertanyaan terkait cara mencatat utang usaha dalam valuta asing pada laporan keuangan 30 September 2026.",
+   "Inti jawabannya menyangkut rugi selisih kurs sebesar Rp18.429.127.202 yang sempat tercatat atas utang usaha valas. Perseroan mengakui sebesar Rp18.037.308.945 dari jumlah itu sebenarnya bukan selisih kurs, melainkan pembayaran uang muka pembelian persediaan ke sejumlah pemasok yang keliru dijurnal sebagai pelunasan utang usaha. Akibat kesalahan input klasifikasi akun tersebut, saldo utang usaha valas di pembukuan jadi lebih kecil dari saldo sebenarnya, dan selisihnya terbaca seolah-olah rugi kurs saat dijabarkan dengan kurs penutup. Setelah dikoreksi memakai kurs tengah Bank Indonesia, rugi selisih kurs yang benar-benar berasal dari pergerakan kurs hanya Rp391.818.257, sehingga total beban selisih kurs untuk periode sampai 30 September 2026 menjadi Rp3.251.788.576, terdiri dari Rp1.137.104.518 untuk Juni 2026 dan Rp2.114.684.058 untuk Juli sampai September 2026. Perseroan menyebut enam pemasok terkait pembayaran itu, namun nama dan rinciannya disensor dalam versi publik dokumen, dan menyatakan tidak satu pun pemasok tersebut terafiliasi dengan perseroan atau merupakan pihak pemberi utang usaha valas.",
+   "Perseroan juga menjelaskan bahwa dari total selisih kurs tersebut, Rp18.077.743.319 terjadi sebelum tanggal akuisisi 29 Mei 2026 sehingga sesuai PSAK 103 masuk dalam perhitungan goodwill dan pengukuran aset bersih pada tanggal akuisisi, bukan dibebankan ke laba rugi. Sisanya, Rp3.251.788.576, terjadi setelah tanggal akuisisi dan dicatat sebagai beban lain-lain pada laporan laba rugi Juni dan September 2026. Soal dasar kurs, perseroan menegaskan kebijakan akuntansinya memakai kurs tengah penutup Bank Indonesia, bukan kurs JISDOR yang sempat dipakai Bursa sebagai pembanding, dengan kurs tengah BI 30 September 2026 tercatat Rp17.998 per dolar AS dan Rp2.684 per yuan, serta kurs 30 Juni 2026 sebesar Rp17.856 per dolar AS dan Rp2.629 per yuan."
+  ],
+  "fotoAdegan": "Warehouse workers stacking cardboard boxes of imported goods near a loading dock, forklift idle nearby, warm afternoon light",
+  "takeaway": "Kami menilai laporan ini negatif bagi kredibilitas pelaporan keuangan MKNT, karena ini adalah koreksi lanjutan dari dua koreksi sebelumnya dan mengungkap bahwa sebagian rugi selisih kurs yang sempat tercatat Rp18,43 miliar ternyata cuma salah input akun, bukan pergerakan kurs sungguhan. Pos yang tersentuh adalah beban selisih kurs, yaitu biaya yang muncul di laporan laba rugi saat nilai utang dalam mata uang asing berubah mengikuti kurs tukar; setelah dikoreksi, beban ini turun drastis dari Rp18,43 miliar menjadi hanya Rp391,8 juta, yang secara teknis membuat beban periode berjalan lebih kecil dari yang pernah dilaporkan, tapi revisi berulang seperti ini membuat sulit mempercayai angka mana yang final. Pelaku pasar juga perlu tahu Rp18,08 miliar dari selisih kurs yang terjadi sebelum tanggal akuisisi 29 Mei 2026 tidak masuk laba rugi sama sekali, melainkan memengaruhi perhitungan nilai goodwill akuisisi, berbeda dari pos setelah akuisisi yang langsung mengurangi laba. Yang perlu dipantau berikutnya adalah apakah Bursa menerima penjelasan butir 1 dan 2 ini atau masih meminta revisi laporan keuangan lagi, serta kelanjutan jawaban perseroan atas butir 3 sampai 6 soal laporan arus kas yang belum sepenuhnya terungkap dalam dokumen ini.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "pengambilalihan-widi-term-sheet-diteken-adfs-incar-56-77-saham",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [Term Sheet] Diteken, ADFS Incar 56,77% Saham",
+  "deck": "WIDI menjelaskan ke Bursa bahwa Bernard Widianto dan ADFS meneken Term Sheet 16 Desember 2026 untuk pengambilalihan hingga 56,77% saham WIDI, harga masih dinegosiasikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:25:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIDI_E023A_bdcce3dc-f0b6-4b2a-a1f3-9071f37aec80-20261223172516.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "Pengambilalihan",
+   "ADFS",
+   "Penawaran Tender Wajib"
+  ],
+  "body": [
+   "PT Widiant Jaya Krenindo Tbk (WIDI) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-16004/BEI.PP2/12-2026 tanggal 22 Desember 2026. Dalam dokumen ini, perseroan menjelaskan mengapa tanggapannya pada 10 Desember 2026 menyebut belum ada rencana aksi korporasi, padahal tujuh hari kemudian, pada 17 Desember 2026, perseroan mengumumkan negosiasi pengambilalihan saham. WIDI menyebut bahwa pada 10 Desember pihaknya baru mengetahui adanya penjajakan awal yang belum konkret, dan baru menjadi pasti setelah pemegang saham pengendali Bernard Widianto serta calon pembeli PT Anugrah Duta Food Services (ADFS) menandatangani Term Sheet pada 16 Desember 2026.",
+   "Mekanisme pengambilalihan yang dijelaskan adalah pembelian sebanyak-banyaknya 908.340.000 lembar saham milik Bernard Widianto, setara 56,77% dari modal disetor WIDI, lewat transaksi crossing di Pasar Negosiasi BEI. Harga dan nilai transaksinya sendiri diakui masih dalam tahap negosiasi. Dokumen ini juga memuat proyeksi struktur kepemilikan setelah penawaran tender wajib: jika seluruh pemegang saham publik ikut menjual, porsi Bernard Widianto yang sekarang 57,77% akan tersisa hanya 1% atau 16,06 juta saham, sementara ADFS bisa menguasai hingga 98,69% saham WIDI. Pemegang saham lain, Yanto Tene, disebut tetap memegang 0,31% atau 5 juta saham baik sebelum maupun sesudah transaksi.",
+   "Soal profil calon pengendali baru, WIDI menjelaskan ADFS bergerak di bisnis jasa boga dengan dapur produksi terpusat di Jakarta Selatan berkapasitas hingga 52 ton per hari, menjalankan katering acara dengan merek Srihana serta katering industri. Pemegang saham ADFS adalah PT Anugrah Duta Corp dengan 85% dan PT Nawasena Rasa Indonesia dengan 15%, dengan pemilik manfaat akhir Adhia Absar yang juga menjabat Direktur Utama ADFS. Jajaran komisaris ADFS diisi Yukki Nugrahawan Hanafi sebagai Komisaris Utama, Dimas Kahlil Sudoyo Beck dan Piri Sudjarwo sebagai Komisaris, dengan Wisnu Wardhana sebagai Direktur. WIDI menegaskan tidak ada hubungan afiliasi antara penjual, perseroan, dan calon pembeli, serta uji tuntas (due diligence) justru akan dilakukan oleh ADFS terhadap penjual dan perseroan, bukan sebaliknya.",
+   "Dokumen ini juga mengulas kembali sengketa hukum piutang tak tertagih yang sebelumnya diungkap WIDI. Nilai piutang yang menjadi objek perkara disebut Rp1,9 miliar, melibatkan PT Mitra Mardika Multijasa, dan saat ini ditempuh lewat tiga jalur sekaligus: gugatan perdata di Pengadilan Negeri, laporan pidana ke Polda Metro Jaya, serta pengaduan ke Divisi Propam Polri terkait penanganan kasus tersebut."
+  ],
+  "fotoAdegan": "Workers in hairnets and aprons preparing large trays of food inside an industrial catering kitchen, steel counters, steam rising, bright lighting",
+  "takeaway": "Laporan ini netral bagi fundamental WIDI, karena isinya baru sebatas penjelasan prosedural ke Bursa dan belum ada harga atau nilai transaksi yang disepakati, meski skala pengambilalihannya besar. Yang tersentuh adalah struktur pemegang saham dan hak suara: lewat penawaran tender wajib, yaitu kewajiban ADFS membeli saham publik lain setelah menjadi pengendali baru, porsi Bernard Widianto yang sekarang pengendali dengan 57,77% saham bisa tersisa hanya 1%, sementara ADFS bisa menguasai sampai 98,69% saham WIDI. Pelaku pasar mencermati ini karena pergantian pengendali bisa mengubah arah bisnis perseroan, apalagi ADFS berasal dari sektor katering yang jauh berbeda dari lini usaha WIDI saat ini. Yang perlu dipantau selanjutnya adalah penandatanganan perjanjian jual beli bersyarat (CSPA) dan penyelesaian transaksi yang ditargetkan semester I 2027, serta kelanjutan tiga jalur hukum atas sengketa piutang Rp1,9 miliar yang masih berjalan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish) (KOREKSI)"
+ },
+ {
+  "slug": "transaksi-afiliasi-untr-us-25-juta-pinjaman-dtn-ke-asa",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi UNTR US$25 Juta: [Pinjaman] DTN ke ASA",
+  "deck": "Anak usaha UNTR, PT Danusa Tambang Nusantara, memberi pinjaman bergulir maksimal US$25 juta ke sesama anak usaha, PT Arafura Surya Alam, untuk belanja modal dan modal kerja.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:25:13",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_UNTR_E025A_81f61a8a-f646-4d37-935d-96003eb1a826-20261223172514.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UNTR",
+  "tags": [
+   "UNTR",
+   "transaksi afiliasi",
+   "DTN",
+   "ASA"
+  ],
+  "body": [
+   "PT Danusa Tambang Nusantara (DTN) dan PT Arafura Surya Alam (ASA), dua-duanya anak usaha United Tractors (UNTR), menandatangani perjanjian pinjaman pada 21 Desember 2026. Dalam perjanjian itu, DTN menyediakan fasilitas pinjaman bergulir kepada ASA dengan nilai maksimum US$25 juta atau setara dalam rupiah, yang akan dipakai ASA untuk belanja modal dan modal kerja. Bunga pinjaman mengacu pada Term SOFR ditambah 1,05 persen per tahun untuk pinjaman dalam dolar AS, atau INDONIA ditambah 1,91 persen per tahun untuk pinjaman dalam rupiah, dengan masa pinjaman 5 tahun sejak tanggal pencairan pertama.",
+   "Hubungan afiliasi antara DTN dan ASA terbentuk dari kesamaan manajemen di tubuh grup UNTR. Iwan Hadiantoro menjabat Presiden Direktur UNTR sekaligus Presiden Komisaris DTN dan Komisaris Utama ASA, Hendra Hutahean menjabat Direktur UNTR sekaligus Komisaris di DTN dan ASA, sementara Vilihati Surya menjabat Direktur UNTR sekaligus Komisaris ASA. UNTR menyatakan transaksi ini dikecualikan dari kewajiban memperoleh pendapat kewajaran dari penilai independen karena sifatnya yang afiliasi antar anak usaha.",
+   "Perseroan menegaskan transaksi ini bukan transaksi benturan kepentingan sehingga tidak memerlukan persetujuan pemegang saham independen, dan juga bukan transaksi material menurut POJK 17/2020 karena nilainya di bawah ambang batas yang diatur. Dengan status itu, kewajiban UNTR hanya sebatas mengumumkan keterbukaan informasi ke publik dan melaporkannya ke OJK, tanpa perlu RUPS atau persetujuan tambahan lain."
+  ],
+  "fotoAdegan": "Heavy mining excavators loading coal onto large haul trucks at a dusty open-pit mine, overcast daylight",
+  "takeaway": "Transaksi ini netral bagi fundamental UNTR secara konsolidasi, sebab dana cuma berpindah dari satu anak usaha ke anak usaha lain yang sama-sama tetap masuk dalam laporan keuangan gabungan grup, mirip dua transaksi afiliasi UNTR yang sudah diberitakan minggu ini. Yang tersentuh adalah arus kas internal dan beban bunga ASA, karena ASA kini membayar bunga mengikuti acuan SOFR atau INDONIA ke DTN, bukan ke bank pihak ketiga, sehingga biaya pendanaannya berpotensi lebih murah dan prosesnya lebih cepat dibanding pinjam ke bank. Pasar memantau pos ini karena menunjukkan bagaimana grup UNTR memutar kas internal ketimbang menyimpannya di deposito atau mencari pendanaan eksternal. Yang perlu dipantau selanjutnya adalah realisasi pencairan pertama pinjaman ini, sebab masa pinjaman 5 tahun baru mulai dihitung sejak tanggal tersebut dan dokumen ini belum menyebutkan kapan pencairan itu terjadi.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
+  "slug": "transaksi-material-rgas-rp374-miliar-kontrak-pipa-transmisi-ntt",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp374 Miliar: [Kontrak] Pipa Transmisi NTT",
+  "deck": "RGAS menandatangani subkontrak Rp374,2 miliar untuk memasok 27.000 meter pipa PVC-O ke proyek budidaya udang di Sumba Timur, NTT, periode 30 Desember 2026-30 Juni 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:21:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RGAS_E025B_a31883d9-22ed-4834-97d3-d1edccf25d5d-20261223172157.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RGAS",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "kontrak konstruksi",
+   "Adhi Karya"
+  ],
+  "body": [
+   "PT Kian Santang Muliatama Tbk (RGAS) menandatangani Perjanjian Subkontrak Pengadaan Pipa Transmisi Nomor 0282-0/SUBKONTRAK/ADHI-HUTAMA-MINARTA, KSO/XII/2026/INFRA1 pada 22 Desember 2026, dengan ADHI-HUTAMA-MINARTA KSO yang beranggotakan PT Adhi Karya (Persero) Tbk, PT Hutama Karya (Persero), dan PT Minarta. RGAS diwakili Direktur Utama Edy Nurhamid Amin, sementara KSO diwakili Ketua Komite Rony Kusumanegara. Nilai kontrak sebelum PPN sebesar Rp374,21 miliar, setara 360,2 persen ekuitas auditan RGAS per akhir 2025 yang sebesar Rp103,9 miliar, dan 137,3 persen pendapatan usaha 2025 yang sebesar Rp272,5 miliar. Dengan tambahan PPN 12 persen, total tagihan subkontrak menjadi Rp415,38 miliar.",
+   "Lingkup pekerjaan RGAS mencakup pengadaan, pengujian di laboratorium independen, Factory Acceptance Test, dan pengiriman 27.000 meter pipa PVC-O berdiameter 1.200 mm, terdiri dari 6.000 meter tipe PN16 senilai Rp89,4 miliar dan 21.000 meter tipe PN12,5 senilai Rp284,8 miliar. Pipa ini dipakai untuk proyek Budidaya Udang Terintegrasi di Desa Palakahembi, Kecamatan Pandawai, Kabupaten Sumba Timur, NTT, yang pekerjaan induknya dijalankan KSO untuk Kementerian Kelautan dan Perikanan berdasarkan surat perintah kerja yang terbit Desember 2025. Periode pelaksanaan pengadaan berlangsung sejak 30 Desember 2026 hingga 30 Juni 2027, tanpa masa pemeliharaan.",
+   "Skema pembayarannya dimulai dari uang muka 15 persen atau Rp56,13 miliar, yang cair setelah RGAS menyerahkan bank garansi tanpa syarat dari bank milik negara. Sisanya dibayar bertahap, 50 persen setelah Factory Acceptance Test dan 50 persen setelah penerbitan Bill of Lading, masing-masing dipotong pengembalian uang muka, dengan tagihan dicairkan 14 hari kerja setelah dokumen lengkap diterima. Kewajiban pembayaran KSO bersifat mutlak dan tidak bergantung pada pembayaran dari Kementerian Kelautan dan Perikanan selaku pemberi tugas. RGAS menyatakan transaksi ini bukan transaksi afiliasi dan dikecualikan dari kewajiban memakai penilai independen serta persetujuan RUPS karena tergolong kegiatan usaha rutin yang bidang usahanya memang tercantum dalam anggaran dasar perseroan."
+  ],
+  "fotoAdegan": "Large diameter white PVC pipes stacked at an industrial yard near a cargo port, workers in hard hats inspecting, overcast sky",
+  "takeaway": "Laporan ini condong positif bagi RGAS karena menambah kontrak baru senilai 137 persen pendapatan usaha tahun lalu, backlog yang cukup besar untuk perusahaan sekelas ini, meski nilainya yang mencapai 3,6 kali ekuitas perusahaan membuat kemampuan pendanaan dan eksekusinya patut diawasi. Pos yang langsung tersentuh adalah pendapatan usaha, karena nilai kontrak baru diakui bertahap sepanjang 2027 sesuai progres pekerjaan, dan arus kas perusahaan, karena RGAS harus menyediakan jaminan bank senilai Rp56,13 miliar untuk uang muka sebelum proyek mulai membayar, yang berarti sebagian kapasitas pinjamannya terpakai lebih dulu. Yang perlu dipantau berikutnya adalah penyelesaian Factory Acceptance Test dan pengiriman seluruh 27.000 meter pipa sebelum tenggat 30 Juni 2027, sebab dua termin pembayaran terbesar baru cair setelah tahapan itu selesai.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Mulai pelaksanaan pengadaan dan pengiriman pipa"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Batas akhir pengadaan dan pengiriman pipa"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-material-rgas-rp29-18-miliar-po-pipa-depok-lamongan",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material RGAS Rp29,18 Miliar: [PO] Pipa Depok-Lamongan",
+  "deck": "RGAS menerima PO senilai Rp29,18 miliar dari KSO Pratiwi-Nindya untuk pipa gas Depok dan Lamongan, sehingga akumulasi PO proyek ini mencapai Rp217,41 miliar atau 209,25 persen ekuitas perusahaan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:21:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RGAS_E025B_61b271f3-2c1a-4b47-8e19-96b51b8c07fd-20261223172116.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RGAS",
+  "tags": [
+   "RGAS",
+   "transaksi material",
+   "purchase order",
+   "jaringan gas bumi"
+  ],
+  "body": [
+   "PT Kian Santang Muliatama Tbk (RGAS) dan perusahaan terkendalinya menerima pesanan pembelian (purchase order) bernomor PO 2600115 pada 21 Desember 2026 dari KSO Pratiwi-Nindya, konsorsium yang beranggotakan PT Pratiwi Putri Sulung dan PT Nindya Karya (Persero). Pesanan ini untuk pengadaan pipa jaringan gas bumi merek Rucika berbahan PE/HDPE/MDPE, dikirim dari fasilitas operasional Depok dan Lamongan, untuk proyek Pembangunan Jaringan Gas Bumi Rumah Tangga yang mencakup wilayah Depok, Jombang, Lamongan, dan Pasuruan. Nilai PO ini sebelum pajak pertambahan nilai (PPN) sebesar Rp29,18 miliar, setara 28,09 persen dari ekuitas perusahaan per akhir 2025 yang tercatat Rp103,9 miliar, dan 10,71 persen dari pendapatan usaha 2025 sebesar Rp272,54 miliar.",
+   "Dengan tambahan PO ini, total keseluruhan nilai pesanan dari proyek yang sama sejak awal menjadi Rp217,41 miliar sebelum PPN, setara 209,25 persen ekuitas dan 79,77 persen pendapatan usaha 2025 RGAS. Termin pembayaran yang disepakati adalah 30 hari setelah pengiriman barang dan invoice lengkap diterima secara penuh (100 persen) untuk setiap tahap pengiriman.",
+   "Transaksi ini tergolong transaksi afiliasi karena PT Pratiwi Putri Sulung memiliki kesamaan pemegang saham dengan RGAS, dan sejumlah direksi serta komisaris RGAS tercatat sebagai pemegang saham di PT Pratiwi Putri Sulung, sementara tidak ada hubungan afiliasi dengan PT Nindya Karya (Persero). Karena dianggap kegiatan usaha rutin, berulang, dan berkelanjutan, perseroan dikecualikan dari kewajiban meminta persetujuan RUPS maupun menggunakan jasa penilai independen, sesuai Pasal 13 ayat (1) POJK 17/2020 dan Pasal 8 ayat (1) POJK 42/2020. Perseroan menyatakan kebutuhan modal kerja untuk transaksi ini akan dipenuhi dari kas internal dan/atau fasilitas perbankan, mengingat adanya konsentrasi piutang pada satu pembeli yang berafiliasi."
+  ],
+  "fotoAdegan": "Workers lowering yellow polyethylene gas pipes into a trench along a suburban street, overcast daylight",
+  "takeaway": "Laporan ini condong positif bagi RGAS karena menambah order baru senilai Rp29,18 miliar ke proyek yang sama, sehingga akumulasi pesanan dari KSO Pratiwi-Nindya kini mencapai Rp217,41 miliar, lebih dari dua kali ekuitas perusahaan. Angka ini akan tercatat bertahap sebagai pendapatan usaha begitu pipa benar-benar dikirim, menambah kepastian pendapatan RGAS ke depan, tapi perseroan sendiri mengakui adanya kebutuhan modal kerja tambahan karena termin pembayaran 30 hari dan piutang yang terkonsentrasi pada satu pembeli berafiliasi. Yang perlu dipantau adalah realisasi pengiriman pipa secara bertahap ke proyek Depok dan Lamongan serta bagaimana perseroan mengelola piutang dari pembeli tunggal ini, karena rincian lanjutannya baru akan diungkapkan dalam Laporan Tahunan Perseroan mendatang.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "suspensi-karw-berlanjut-rencana-pemulihan-masih-disusun",
+  "category": "Aksi Korporasi",
+  "title": "Suspensi KARW Berlanjut: [Rencana Pemulihan] Masih Disusun",
+  "deck": "Meratus Jasa Prima (KARW) melaporkan progres pemulihan atas suspensi saham sejak 1 Juli 2026 akibat ekuitas negatif US$32,16 juta, namun rencana rinci dan target waktu belum bisa disampaikan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T17:13:20",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KARW_E019_4f36114c-40aa-4279-a1dc-94e844340bcb-20261223171322.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "KARW",
+  "tags": [
+   "KARW",
+   "suspensi saham",
+   "ekuitas negatif",
+   "Meratus Jasa Prima"
+  ],
+  "body": [
+   "Meratus Jasa Prima Tbk (KARW) menyampaikan keterbukaan informasi lanjutan soal pemulihan kondisi yang membuat sahamnya disuspensi di seluruh pasar sejak 1 Juli 2026. Suspensi itu dipicu ekuitas negatif Perseroan sebesar US$32.162.143 per 30 Juni 2026 (belum diaudit), saat saham KARW masih tercatat di Papan Pemantauan Khusus. Perseroan menyatakan pemulihan akan ditempuh terutama lewat perbaikan kinerja usaha, tetapi strategi dan rencana implementasinya masih disusun, sehingga target waktu dan persentase kemajuan belum bisa dicantumkan dan baru akan disampaikan pada laporan berikutnya.",
+   "Mengacu pada keterbukaan sebelumnya tertanggal 31 Oktober 2026, Perseroan menyebut lima langkah pemulihan yang sedang dijalankan: memperluas pelanggan dan peluang usaha baru di bidang kepelabuhanan dan logistik, mengelola kewajiban keuangan dan arus kas secara hati-hati termasuk berkoordinasi dengan kreditur, meningkatkan kinerja operasional dan profitabilitas lewat efisiensi biaya serta optimalisasi volume bongkar muat, meninjau ulang rencana belanja modal khususnya peremajaan peralatan, dan menjaga kelangsungan kerja sama pengusahaan terminal dengan PT Pelabuhan Indonesia (Persero). Opsi penguatan permodalan lain disebut masih dievaluasi dan baru akan diumumkan jika sudah diputuskan.",
+   "Perseroan juga mencatat sejumlah kendala yang memengaruhi kecepatan pemulihan, antara lain ketidakpastian ekonomi global dan domestik, persaingan antarterminal di kawasan Tanjung Priok, kenaikan biaya energi dan tenaga kerja, beban kewajiban yang ada, serta waktu yang dibutuhkan untuk memulihkan ekuitas lewat laba usaha mengingat besarnya akumulasi defisit. Selama kondisi itu belum pulih, saham KARW tetap disuspensi dan Perseroan wajib terus melaporkan perkembangannya secara berkala kepada Bursa sesuai Peraturan I-N."
+  ],
+  "fotoAdegan": "Container cranes loading cargo boxes onto a ship at a busy Indonesian seaport terminal under overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham KARW, karena hampir enam bulan sejak suspensi pada 1 Juli 2026, Perseroan masih belum punya rencana rinci, target waktu, atau persentase kemajuan pemulihan ekuitasnya. Pos yang disorot adalah ekuitas, yaitu selisih antara seluruh aset dan utang perusahaan; angka minus seperti milik KARW (negatif US$32,16 juta per akhir Juni 2026) berarti utangnya sudah melampaui seluruh hartanya, itulah sebabnya Bursa menghentikan sementara perdagangan sahamnya sampai kondisi ini pulih. Pengelolaan arus kas dan koordinasi dengan kreditur yang disebut Perseroan juga penting dipantau karena menyangkut kemampuan membayar kewajiban jangka pendek. Yang perlu dipantau berikutnya adalah laporan progres lanjutan yang dijanjikan Perseroan kepada Bursa, karena di situ baru akan muncul rincian rencana, target waktu, dan persentase kemajuan yang belum ada dalam laporan kali ini. Selama rincian itu belum terbit, saham KARW tetap tidak bisa diperdagangkan di pasar reguler.",
+  "sentimen": "negatif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Lanjutan Mengenai Perkembangan Rencana Pemulihan Kondisi Penyebab Penghentian Sementara Perdagangan Saham Perseroan Sesuai Peraturan Bursa N"
+ },
+ {
   "slug": "jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang",
   "category": "Industri",
   "title": "Jatim Siapkan 414 Lokasi Budidaya Ikan untuk [Ekspor] ke Jepang",
@@ -9978,8 +10272,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-pngo-21-des-laba-bersih-9m2026-naik-28-2",
   "category": "Aksi Korporasi",
-  "title": "Public Expose PNGO [Revisi] 21 Des: Laba Bersih 9M2026 Naik 28,2%",
-  "deck": "PNGO merevisi materi Public Expose 9M2026: rasio utang terhadap ekuitas 9M2025 dikoreksi jadi 44,2 persen; laba bersih tetap naik 28,2 persen, paparan tetap 21 Desember 2026.",
+  "title": "Public Expose PNGO 21 Des: [Target] CPO 2027 Naik 13,47%",
+  "deck": "Dalam sesi tanya jawab Public Expose 21 Desember, manajemen PNGO menargetkan produksi CPO 2027 naik 13,47% menjadi 111.250 ton dan margin laba bersih 13,65%, sementara capex 9M2026 turun 7,3%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T17:26:15",
@@ -9989,17 +10283,17 @@ var ARTICLES = [
   "tags": [
    "PNGO",
    "Public Expose",
-   "Laporan Keuangan",
-   "Koreksi"
+   "Target 2027",
+   "Karet"
   ],
   "body": [
-   "PT AEP Pinago Plantations Tbk (PNGO) mengoreksi materi Public Expose Tahunan 9M2026 yang sebelumnya disampaikan pada 16 Desember 2026, melalui surat tertanggal 17 Desember 2026. Dalam materi yang direvisi, rasio liabilitas terhadap ekuitas pada September 2025 dikoreksi menjadi 44,2 persen, dari sebelumnya dilaporkan 49,1 persen, sehingga penurunannya menuju 29,1 persen pada September 2026 tercatat 15,1 poin persentase, bukan sekitar 20 poin seperti yang pertama kali diumumkan. Margin laba kotor periode September 2025 juga dikoreksi menjadi 24,9 persen dan margin laba kotor September 2026 menjadi 28,8 persen, masing-masing berbeda tipis dari angka yang pertama dipublikasikan. Perseroan turut menambahkan rasio lancar, yang naik dari 1,34 kali menjadi 2,06 kali, dan rasio utang bersih terhadap ekuitas yang turun dari 25,3 persen menjadi 12,4 persen. Perseroan juga mewajibkan peserta Public Expose untuk mendaftar lebih dulu melalui formulir pendaftaran yang disediakan.",
-   "Angka inti kinerja keuangan tidak berubah dari pengumuman sebelumnya. PNGO membukukan laba bersih Rp273 miliar pada sembilan bulan pertama 2026, naik 28,2 persen dari Rp213 miliar pada periode yang sama tahun lalu. Pendapatan naik 10,8 persen menjadi Rp1.804 miliar dari Rp1.628 miliar, sementara EBITDA naik 21,6 persen menjadi Rp383 miliar dari Rp315 miliar. Margin laba bersih naik dari 13,1 persen menjadi 15,1 persen. Materi ini akan dipaparkan manajemen pada Senin, 21 Desember 2026, pukul 14.00-15.30 WIB melalui aplikasi Zoom.",
-   "Dari sisi operasional, produksi tandan buah segar (TBS) naik 23,4 persen menjadi 125.053 ton, mendorong produksi minyak sawit mentah (CPO) naik 11,2 persen menjadi 73.852 ton dan produktivitas lahan naik dari 9,11 menjadi 10,54 ton per hektare. Pendapatan segmen kelapa sawit naik 20,9 persen menjadi Rp1.458 miliar, sementara segmen karet turun 17,8 persen menjadi Rp346 miliar karena produksi karet remah (SIR) anjlok 33,1 persen menjadi 7.665 ton, meski produksi karet lembaran asap (RSS1) masih naik 12,5 persen menjadi 1.348 ton.",
-   "Total ekuitas PNGO naik 18,8 persen menjadi Rp1.381,0 miliar dibandingkan posisi September 2025, sementara total liabilitas turun 21,7 persen menjadi Rp402,4 miliar. Imbal hasil ekuitas (ROE) naik dari 18,3 persen menjadi 19,8 persen setelah revisi. Pemegang saham mayoritas, AEP Nusantara Holdings Limited, menguasai 777.149.600 saham atau 99,48 persen dari total 781,25 juta saham beredar, sedangkan publik memegang 4.100.400 saham atau 0,52 persen. Harga saham PNGO ditutup Rp3.650 per 30 September 2026, naik 18,1 persen sejak akhir 2025 dengan kapitalisasi pasar Rp2,85 triliun, dan perusahaan telah membagikan dividen total Rp220 per saham untuk tahun buku 2025, dibayar dalam dua tahap yaitu Rp130 pada Oktober 2025 dan Rp90 pada Januari 2026."
+   "PT AEP Pinago Plantations Tbk (PNGO) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 yang digelar Senin, 21 Desember 2026 pukul 14.00-14.37 WIB melalui Zoom, dihadiri 6 peserta publik di luar manajemen. Dalam sesi tanya jawab, manajemen menyampaikan bahwa realisasi belanja modal (capex) sampai September 2026 tercatat Rp83,4 miliar, turun 7,3 persen dari Rp90 miliar pada periode yang sama tahun lalu. Untuk tahun 2027, Direktur Utama Budi Purwanto memaparkan target produksi minyak sawit mentah (CPO) sebesar 111.250 ton, naik 13,47 persen dari estimasi realisasi 2026, dengan penjualan diproyeksikan naik sekitar 9,91 persen dan target margin laba bersih 13,65 persen.",
+   "Soal segmen karet yang sempat tertekan, manajemen menjelaskan pendapatan segmen karet konsolidasian sembilan bulan pertama 2026 tercatat Rp346,2 miliar, turun 17,8 persen dari Rp421,2 miliar tahun lalu, akibat pasokan bahan olah karet (bokar) berharga kompetitif yang lebih terbatas. Namun setelah sempat merugi, usaha karet remah (crumb rubber) kembali mencatat laba pada Agustus hingga September 2026, setelah perseroan menyesuaikan volume pembelian bokar dengan kontrak penjualan berjangka sehingga margin bisa diamankan sejak awal transaksi. Manajemen menyebut usaha ini berpeluang menutup 2026 dengan laba, bergantung pada ketersediaan bokar dan realisasi kontrak penjualan hingga akhir tahun.",
+   "Laporan ini melanjutkan rangkaian Public Expose Tahunan 9M2026 PNGO, setelah perseroan sebelumnya merevisi materinya pada 17 Desember 2026. Dalam materi yang telah direvisi, laba bersih sembilan bulan pertama 2026 tercatat Rp273 miliar, naik 28,2 persen dari Rp213 miliar tahun lalu, dengan pendapatan naik 10,8 persen menjadi Rp1.804 miliar. Rasio liabilitas terhadap ekuitas September 2025 dikoreksi menjadi 44,2 persen, turun menjadi 29,1 persen pada September 2026, sementara rasio utang bersih terhadap ekuitas membaik dari 25,3 persen menjadi 12,4 persen.",
+   "Menjawab pertanyaan soal strategi di bawah pengendali baru AEP Group, Direktur Utama Budi Purwanto mengatakan fokus perseroan di kebun kelapa sawit adalah menaikkan hasil panen per hektare lewat pemupukan lebih tepat, mekanisasi panen, dan perbaikan infrastruktur kebun, serta pemeliharaan tanaman belum menghasilkan dan peremajaan selektif pada area tanaman tua."
   ],
   "fotoAdegan": "Harvest workers stacking fresh palm fruit bunches onto a flatbed truck at a rural collection yard, early morning light",
-  "takeaway": "Revisi ini tetap condong positif bagi PNGO, sebab cerita intinya tidak berubah, laba bersih tumbuh 28,2 persen dan beban utang berkurang, hanya besaran penurunan utangnya dikoreksi lebih kecil dari yang pertama diumumkan. Pos yang tersentuh adalah rasio utang terhadap ekuitas, yaitu perbandingan antara total pinjaman dan modal milik pemegang saham: perseroan kini menyatakan rasio itu turun dari 44,2 persen menjadi 29,1 persen dalam setahun, bukan dari 49,1 persen seperti versi awal, jadi perbaikannya sedikit lebih moderat meski arahnya tetap sama. Rasio utang bersih terhadap ekuitas, yang memperhitungkan kas perusahaan sebagai pengurang utang, bahkan membaik lebih tajam dari 25,3 persen menjadi 12,4 persen, dan rasio lancar yang mengukur kemampuan membayar kewajiban jangka pendek naik dari 1,34 kali menjadi 2,06 kali, menandakan posisi kas PNGO makin longgar. Yang perlu dipantau berikutnya adalah sesi Public Expose itu sendiri pada Senin, 21 Desember 2026 pukul 14.00-15.30 WIB melalui Zoom, di mana peserta kini wajib mendaftar lebih dulu dan manajemen biasanya membuka tanya jawab soal proyeksi kinerja hingga akhir tahun.",
+  "takeaway": "Laporan ini condong positif bagi PNGO, karena memberi dua sinyal pemulihan yang sebelumnya belum terkonfirmasi: usaha karet remah kembali untung pada Agustus-September setelah sempat merugi, dan manajemen berani memasang target pertumbuhan produksi serta margin untuk 2027, bukan sekadar menahan kinerja saat ini. Pos yang tersentuh adalah beban investasi, tercermin dari realisasi belanja modal (capex) yang justru turun 7,3 persen menjadi Rp83,4 miliar, sinyal perseroan menahan pengeluaran baru sambil menunggu kepastian harga bahan baku karet dan menjalankan peremajaan selektif kebun sawit tua, bukan ekspansi besar-besaran. Target margin laba bersih 13,65 persen untuk 2027 juga perlu dibandingkan dengan margin 15,1 persen yang sudah dicapai pada 9M2026, sehingga angka itu tidak serta-merta berarti perbaikan dari posisi sekarang. Yang perlu dipantau berikutnya adalah realisasi kontrak penjualan karet dan ketersediaan bokar hingga akhir 2026 yang menentukan apakah segmen karet benar-benar menutup tahun dengan laba, serta apakah target produksi CPO 111.250 ton untuk 2027 tercermin pada laporan kinerja kuartalan berikutnya.",
   "sentimen": "positif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10015,9 +10309,15 @@ var ARTICLES = [
     "ringkas": "PNGO mengoreksi rasio utang terhadap ekuitas 9M2025 jadi 44,2% dari 49,1%, dan margin laba kotor jadi 24,9% dari 24,3%, saat merevisi materi Public Expose.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_PNGO_E003_3b17b5ae-4929-4890-8e72-d935219aede4-20261217135551.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-23T17:14:04",
+    "ringkas": "Manajemen PNGO ungkap target CPO 2027 naik 13,47% dan margin laba bersih 13,65%, serta capex 9M2026 turun 7,3% jadi Rp83,4 miliar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PNGO_E003_07b0ec5e-8f08-4a06-9877-683d3c48623f-20261223171406.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-17T13:55:49"
+  "diperbarui": "2026-12-23T17:14:04"
  },
  {
   "slug": "transaksi-afiliasi-untr-rp8-84-triliun-tambah-modal-ke-dtn",

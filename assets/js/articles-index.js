@@ -1093,6 +1093,22 @@ var ARTICLES = [
   "sourceLabel": "Bank Indonesia"
  },
  {
+  "slug": "rupslb-mtwi-2-februari-2027-rekam-pemegang-saham-8-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MTWI 2 Februari 2027: [Rekam] Pemegang Saham 8 Januari",
+  "deck": "RUPSLB MTWI digelar 2 Februari 2027 di Jakarta. Pemegang saham yang tercatat per 8 Januari 2027 berhak hadir dan memberi suara lewat eASY.KSEI.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MTWI",
+   "RUPSLB",
+   "Rapat Umum Pemegang Saham",
+   "Asuransi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MTWI_E001_1734ce3d-1cbc-4b0e-a290-c324e95c8aaa-20261223095838.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",
   "category": "Aksi Korporasi",
   "title": "[Spin-off] BBRI: BRINS Alihkan Portofolio Syariah ke Jasindo",
@@ -6508,22 +6524,6 @@ var ARTICLES = [
    "Bursa Efek Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DKFT_E023A_bdbe05aa-4605-4b26-b004-f8023054e6a8-20261216003448.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "perubahan-penggunaan-dana-buva-rp32-m-batalkan-jual-beli-tanah-blv",
-  "category": "Aksi Korporasi",
-  "title": "Perubahan Penggunaan Dana BUVA: [Rp32 M] Batalkan Jual Beli Tanah BLV",
-  "deck": "BUVA mengalihkan Rp32 miliar dana rights issue II untuk bayar kompensasi pembatalan jual beli tanah BLV ke PT SAS, Rp118 miliar sisanya tetap untuk pembangunan Bintan.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "rights issue",
-   "penggunaan dana",
-   "Bintan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E019_183688b3-cc75-426b-9dab-e682b784a7ba-20261215231333.pdf",
   "sourceLabel": "IDX"
  }
 ];

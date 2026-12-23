@@ -2113,6 +2113,48 @@ var ARTICLES = [
   "fotoDitolak": true
  },
  {
+  "slug": "rupslb-mtwi-2-februari-2027-rekam-pemegang-saham-8-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MTWI 2 Februari 2027: [Rekam] Pemegang Saham 8 Januari",
+  "deck": "RUPSLB MTWI digelar 2 Februari 2027 di Jakarta. Pemegang saham yang tercatat per 8 Januari 2027 berhak hadir dan memberi suara lewat eASY.KSEI.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T09:58:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MTWI_E001_1734ce3d-1cbc-4b0e-a290-c324e95c8aaa-20261223095838.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MTWI",
+  "tags": [
+   "MTWI",
+   "RUPSLB",
+   "Rapat Umum Pemegang Saham",
+   "Asuransi"
+  ],
+  "body": [
+   "PT Malacca Trust Wuwungan Insurance Tbk (MTWI) mengumumkan rencana Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar pada Selasa, 2 Februari 2027, pukul 10.00 WIB di Chase Plaza Lantai 12, Jalan Jenderal Sudirman Kavling 21, Jakarta Selatan. Rapat ini merujuk pada surat internal direksi bernomor 560/MTI-DIR/XII/2026 dan ditandatangani oleh Corporate Secretary MTWI, Iis Syarifuddin.",
+   "Pemegang saham yang berhak hadir atau diwakili dalam rapat adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan pada Jumat, 8 Januari 2027 pukul 16.00 WIB. Surat pemanggilan resmi yang memuat agenda rapat baru akan diumumkan pada Senin, 11 Januari 2027, melalui situs Bursa Efek Indonesia, eASY.KSEI, dan situs resmi perseroan. Usulan agenda dari pemegang saham bisa dimasukkan ke dalam rapat asalkan diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan tersebut terbit.",
+   "Perseroan akan menggelar rapat secara elektronik melalui aplikasi eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, sesuai Peraturan OJK Nomor 14 Tahun 2025 tentang pelaksanaan RUPS secara elektronik. Pemegang saham dihimbau memberikan suaranya lewat aplikasi itu, yang akan tersedia sejak tanggal pemanggilan hingga satu hari kerja sebelum rapat, pukul 12.00 WIB."
+  ],
+  "fotoAdegan": "Modern glass office towers along a busy Jakarta business district avenue, taxis passing below, midday light",
+  "takeaway": "Pengumuman ini netral bagi emiten karena isinya baru memastikan jadwal dan mekanisme rapat, belum ada agenda atau keputusan yang bisa dinilai dampaknya terhadap MTWI. Belum ada pos kinerja yang tersentuh, seperti modal atau susunan pengurus, karena dokumen ini murni soal logistik: tanggal rapat, tempat, dan siapa yang berhak hadir berdasarkan catatan kepemilikan saham per tanggal tertentu. Yang perlu dipantau adalah surat pemanggilan resmi pada 11 Januari 2027, sebab di situlah agenda RUPSLB baru akan diumumkan dan publik bisa menilai apakah ada keputusan penting di dalamnya, misalnya perubahan permodalan atau jajaran direksi. Pemegang saham yang ingin mengusulkan agenda juga harus mengirimkan usulannya ke direksi paling lambat tujuh hari sebelum tanggal pemanggilan itu terbit.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Tanggal pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Pemanggilan resmi RUPSLB beserta agenda diumumkan"
+   },
+   {
+    "tanggal": "2027-02-02",
+    "acara": "RUPSLB digelar di Chase Plaza, Jakarta"
+   }
+  ]
+ },
+ {
   "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",
   "category": "Aksi Korporasi",
   "title": "[Spin-off] BBRI: BRINS Alihkan Portofolio Syariah ke Jasindo",

@@ -2,6 +2,51 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "JDAZ2oAiaUw",
+  "title": "Komisi XI DPR dan AFPI Beda Pandangan soal Pinjol dan Pindar",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Komisi XI DPR dan Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) berbeda pandangan soal risiko pinjaman online dan pinjaman daring yang kerap menjerat masyarakat yang butuh dana cepat.",
+  "takeaway": "Perdebatan ini penting bagi pembaca karena menyangkut arah pengawasan industri pinjaman daring yang makin banyak digunakan masyarakat.",
+  "terbit": "2026-12-23T16:58:16+00:00"
+ },
+ {
+  "id": "1AOgHt33HaU",
+  "title": "Komisi XI DPR: Pindar Jangan Hanya Tawarkan Utang",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Komisi XI DPR menegaskan penyelenggara pinjaman daring semestinya memperbanyak akses pembiayaan produktif, bukan sekadar menawarkan utang konsumtif kepada masyarakat.",
+  "takeaway": "Kritik ini relevan karena menyoroti arah kebijakan pengawasan industri pinjol yang berdampak pada akses keuangan masyarakat.",
+  "terbit": "2026-12-23T16:39:04+00:00"
+ },
+ {
+  "id": "eJoHGt9-Ilk",
+  "title": "Simalakama Pinjol, Solusi Cepat yang Bisa Menjerat",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Industri pinjaman online dipandang sebagai solusi cepat bagi masalah keuangan, namun kemudahan pencairan dananya menyimpan risiko yang bisa menjerat peminjam.",
+  "takeaway": "Topik ini penting karena menggambarkan dilema antara akses pembiayaan cepat dan risiko utang yang membebani konsumen.",
+  "terbit": "2026-12-23T16:27:19+00:00"
+ },
+ {
+  "id": "D0RVauVlEnI",
+  "title": "Wakil Ketua Komisi XI DPR Kritik Model Bisnis Pinjol",
+  "category": "Perbankan",
+  "program": "tvOneNews",
+  "summary": "Wakil Ketua Komisi XI DPR RI mengkritik model bisnis pinjaman online yang dinilai lebih menonjolkan kemudahan utang ketimbang perlindungan bagi peminjam.",
+  "takeaway": "Kritik dari DPR ini signifikan karena berpotensi mendorong perubahan regulasi terhadap industri pinjaman daring.",
+  "terbit": "2026-12-23T16:18:31+00:00"
+ },
+ {
+  "id": "koDxSKcbTMU",
+  "title": "AFPI: Momentum untuk Berbenah di Tengah Sorotan Pinjol",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) menyatakan sorotan terhadap pinjaman online menjadi momentum bagi industri untuk berbenah.",
+  "takeaway": "Pernyataan AFPI penting dipantau karena menunjukkan respons pelaku industri terhadap tekanan pengawasan pinjol.",
+  "terbit": "2026-12-23T15:42:02+00:00"
+ },
+ {
   "id": "RIZQSXk_D9Y",
   "title": "Ekonom: Pemerintah Harus Siapkan Alternatif Pinjaman",
   "category": "Perbankan",

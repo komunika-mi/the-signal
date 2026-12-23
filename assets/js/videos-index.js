@@ -4,6 +4,46 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "JDAZ2oAiaUw",
+  "title": "Komisi XI DPR dan AFPI Beda Pandangan soal Pinjol dan Pindar",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Komisi XI DPR dan Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) berbeda pandangan soal risiko pinjaman online dan pinjaman daring yang kerap menjerat masyarakat yang butuh dana cepat.",
+  "takeaway": "Perdebatan ini penting bagi pembaca karena menyangkut arah pengawasan industri pinjaman daring yang makin banyak digunakan masyarakat."
+ },
+ {
+  "id": "1AOgHt33HaU",
+  "title": "Komisi XI DPR: Pindar Jangan Hanya Tawarkan Utang",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Komisi XI DPR menegaskan penyelenggara pinjaman daring semestinya memperbanyak akses pembiayaan produktif, bukan sekadar menawarkan utang konsumtif kepada masyarakat.",
+  "takeaway": "Kritik ini relevan karena menyoroti arah kebijakan pengawasan industri pinjol yang berdampak pada akses keuangan masyarakat."
+ },
+ {
+  "id": "eJoHGt9-Ilk",
+  "title": "Simalakama Pinjol, Solusi Cepat yang Bisa Menjerat",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Industri pinjaman online dipandang sebagai solusi cepat bagi masalah keuangan, namun kemudahan pencairan dananya menyimpan risiko yang bisa menjerat peminjam.",
+  "takeaway": "Topik ini penting karena menggambarkan dilema antara akses pembiayaan cepat dan risiko utang yang membebani konsumen."
+ },
+ {
+  "id": "D0RVauVlEnI",
+  "title": "Wakil Ketua Komisi XI DPR Kritik Model Bisnis Pinjol",
+  "category": "Perbankan",
+  "program": "tvOneNews",
+  "summary": "Wakil Ketua Komisi XI DPR RI mengkritik model bisnis pinjaman online yang dinilai lebih menonjolkan kemudahan utang ketimbang perlindungan bagi peminjam.",
+  "takeaway": "Kritik dari DPR ini signifikan karena berpotensi mendorong perubahan regulasi terhadap industri pinjaman daring."
+ },
+ {
+  "id": "koDxSKcbTMU",
+  "title": "AFPI: Momentum untuk Berbenah di Tengah Sorotan Pinjol",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) menyatakan sorotan terhadap pinjaman online menjadi momentum bagi industri untuk berbenah.",
+  "takeaway": "Pernyataan AFPI penting dipantau karena menunjukkan respons pelaku industri terhadap tekanan pengawasan pinjol."
+ },
+ {
   "id": "RIZQSXk_D9Y",
   "title": "Ekonom: Pemerintah Harus Siapkan Alternatif Pinjaman",
   "category": "Perbankan",
@@ -442,45 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Ratusan pegawai Bank of Korea turun ke jalan menolak rencana pemindahan kantor pusat bank sentral tersebut dari Seoul.",
   "takeaway": "Dinamika internal bank sentral ini relevan untuk memantau stabilitas kelembagaan otoritas moneter di kawasan."
- },
- {
-  "id": "Vzo-Xh-vzFo",
-  "title": "Diplomasi Investasi dan Hilirisasi Jadi Sorotan Peluncuran Buku",
-  "category": "Bisnis",
-  "program": "Kabar Merah Putih",
-  "summary": "Buku Diplomasi Investasi karya Prof. Dr. Tirta Nugraha Mursitama mengulas peran diplomasi investasi dan hilirisasi bagi ketahanan energi Indonesia.",
-  "takeaway": "Topik hilirisasi dan diplomasi investasi berkaitan langsung dengan strategi ekonomi dan energi nasional."
- },
- {
-  "id": "MM-sFrX4S3g",
-  "title": "64 Wirausaha Muda Lulus Program Rocket Acceleration 2026",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Sebanyak 64 wirausaha muda atau Rocket Priners diwisuda dalam acara Graduation Rocket Acceleration 2026 di Bursa Efek Indonesia.",
-  "takeaway": "Program akselerasi wirausaha muda ini mencerminkan penguatan ekosistem UMKM dan pasar modal dalam negeri."
- },
- {
-  "id": "KLTjid1xD0U",
-  "title": "Pemerintah Buka Opsi Penyesuaian Harga BBM Subsidi 2027",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah membuka peluang penyesuaian harga BBM bersubsidi pada 2027 di tengah meningkatnya beban subsidi dan kompensasi energi dalam APBN.",
-  "takeaway": "Wacana penyesuaian harga BBM subsidi berdampak langsung pada beban fiskal negara dan daya beli masyarakat."
- },
- {
-  "id": "-_1xQswEjmI",
-  "title": "Indonesia Kantongi Komitmen Investasi Hampir US$300 Miliar",
-  "category": "Makroekonomi",
-  "program": "Kabar Merah Putih",
-  "summary": "Presiden Prabowo Subianto menyebut komitmen investasi yang dikantongi Indonesia telah menembus lebih dari US$300 miliar, setara sekitar Rp5.500 triliun, dari berbagai forum internasional.",
-  "takeaway": "Besaran komitmen investasi ini menjadi indikator kepercayaan investor global terhadap perekonomian Indonesia."
- },
- {
-  "id": "yKTJslKu4i8",
-  "title": "Pemerintah Percepat Proyek LNG Abadi Blok Masela",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah menegaskan komitmen mempercepat proyek strategis nasional LNG Abadi Blok Masela dalam pertemuan dengan Menteri Ekonomi, Perdagangan, dan Perindustrian Jepang.",
-  "takeaway": "Percepatan proyek gas strategis ini penting bagi ketahanan energi dan investasi industri hulu migas Indonesia."
  }
 ];

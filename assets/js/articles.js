@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m",
+  "category": "Industri",
+  "title": "Bea Cukai Sita Baju Bekas [Ilegal] 1.226 Ton, Rp69 M",
+  "deck": "Menkeu Suahasil Nazara menyebut peredaran pakaian bekas impor ilegal berjalan terorganisasi, seiring sitaan Bea Cukai 1.226 ton senilai Rp69,07 miliar hingga 20 Desember 2026.",
+  "image": "assets/img/bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T23:15:11+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485296-menkeu-suahasil-nazara-sebut-impor-pakaian-bekas-ilegal-terorganisasi",
+  "tags": [
+   "impor ilegal",
+   "pakaian bekas",
+   "bea cukai",
+   "kemenkeu"
+  ],
+  "body": [
+   "Menteri Keuangan Suahasil Nazara menyatakan peredaran pakaian bekas impor ilegal, yang dikenal dengan istilah balpres, bukan lagi praktik perorangan melainkan operasi terorganisasi. Kesimpulan itu ia ambil dari cara barang hasil sitaan dikemas, yaitu dibungkus rapat dengan plastik dan kawat besi menggunakan alat hidrolik, peralatan yang menurutnya hanya bisa dioperasikan oleh pihak profesional.",
+   "Barang yang disita bukan cuma pakaian bekas, tapi juga tas, sepatu, boneka, dan berbagai barang lain yang masuk lewat kawasan perbatasan maupun pelabuhan. Hingga 20 Desember 2026, Direktorat Jenderal Bea dan Cukai mencatat total sitaan 1.226 ton dari 577 kali penindakan dengan perkiraan nilai Rp69,07 miliar, naik 49 persen dibanding periode sebelumnya.",
+   "Di Pelabuhan Tanjung Priok saja, Bea Cukai menindak 62 kontainer berisi balpres sepanjang 2026, termasuk penindakan terbaru atas 10 kontainer berisi 2.720 bal pakaian bekas senilai Rp21,76 miliar. Suahasil juga menyoroti peredaran balpres lewat jalur perdagangan antarpulau, dan menegaskan status ilegal barang tidak hilang hanya karena sudah berpindah dari satu pulau ke pulau lain.",
+   "Ia menyebut penindakan ini sebagai bagian dari komitmen pemerintah melindungi industri tekstil dalam negeri dan UMKM dari persaingan usaha yang tidak sehat. Suahasil pun menginstruksikan seluruh jajaran Bea Cukai memperkuat kewaspadaan dan sinergi dengan aparat penegak hukum lain."
+  ],
+  "fotoAdegan": "Customs officers inspecting stacks of large plastic-wrapped clothing bales inside a shadowy warehouse near a container port, forklift nearby",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2bf26f76e42-menteri-keuangan-suahasil-nazara-ketiga-dari-kiri-dan-direktur-jenderal-bea-dan-cukai-djaka-budhi-utama-kedua-dari-kanan-menunjukkan-hasil-penindakan-impor-ilegal-balpres-di-kantor-pusat-djbc-jakarta-rabu-23122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah dari penindakan ini bukan cuma angkanya, melainkan cara pemerintah membaca pelakunya. Sitaan sampai 20 Desember 2026 mencapai 1.226 ton dari 577 kali penindakan senilai Rp69,07 miliar, naik 49 persen, dan ditemukan dikemas rapi pakai alat hidrolik, bukan sekadar bawaan perorangan yang dijinjing manual. Menkeu juga mulai menyoroti jalur perdagangan antarpulau, menegaskan barang yang masuk lewat jalur ilegal tetap berstatus ilegal meski sudah berpindah ke pulau lain, bukan cuma fokus di titik masuk pelabuhan dan perbatasan. Yang kena dampak adalah pelaku usaha tekstil dan UMKM produsen pakaian dalam negeri yang bersaing dengan baju bekas impor murah, serta jaringan importir dan pedagang yang mengandalkan jalur antarpulau untuk mengaburkan asal barang. Arahnya terlihat bergeser dari sekadar razia di pintu masuk ke pengawasan sepanjang rantai distribusi domestik, dan yang akan memastikan arah ini berlanjut adalah apakah data penindakan periode berikutnya mulai memuat angka khusus dari jalur antarpulau, bukan cuma dari pelabuhan seperti Tanjung Priok.",
+  "imageV": "my0g82gi"
+ },
+ {
   "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
   "category": "Aksi Korporasi",
   "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",

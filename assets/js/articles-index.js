@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m",
+  "category": "Industri",
+  "title": "Bea Cukai Sita Baju Bekas [Ilegal] 1.226 Ton, Rp69 M",
+  "deck": "Menkeu Suahasil Nazara menyebut peredaran pakaian bekas impor ilegal berjalan terorganisasi, seiring sitaan Bea Cukai 1.226 ton senilai Rp69,07 miliar hingga 20 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m.jpg",
+  "imageV": "my0g82gi",
+  "tags": [
+   "impor ilegal",
+   "pakaian bekas",
+   "bea cukai",
+   "kemenkeu"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485296-menkeu-suahasil-nazara-sebut-impor-pakaian-bekas-ilegal-terorganisasi"
+ },
+ {
   "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
   "category": "Aksi Korporasi",
   "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",
@@ -6508,21 +6525,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E019_183688b3-cc75-426b-9dab-e682b784a7ba-20261215231333.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "pemerintah-longgarkan-syarat-kredit-industri-padat-karya",
-  "category": "Perbankan",
-  "title": "Pemerintah [Longgarkan] Syarat Kredit Industri Padat Karya",
-  "deck": "Pemerintah merevisi aturan Kredit Industri Padat Karya untuk memperluas akses modal kerja dan menurunkan syarat bagi industri kecil-menengah serta sektor logistik.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/teller-bank.jpg",
-  "tags": [
-   "KIPK",
-   "Kredit Padat Karya",
-   "Logistik",
-   "Industri Kecil Menengah"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

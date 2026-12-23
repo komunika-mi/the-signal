@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "zIqwPiuDLd8",
+  "title": "Simalakama Pinjaman Online, Solusi Cepat atau Jerat Utang?",
+  "category": "Perbankan",
+  "program": "Indonesia Business Forum",
+  "summary": "Pinjaman online kerap jadi pilihan saat kebutuhan keuangan mendesak, namun di balik kemudahan pencairan dana, ada risiko jerat utang bagi peminjam.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut literasi keuangan dan risiko utang di tengah pesatnya pertumbuhan layanan pinjaman digital di Indonesia.",
+  "terbit": "2026-12-23T11:43:24+00:00"
+ },
+ {
   "id": "gbGikn4KwKs",
   "title": "Wapres Andi Amran Terima 20 Ekonom Bahas Papua",
   "category": "Makroekonomi",

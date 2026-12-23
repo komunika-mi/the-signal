@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "zIqwPiuDLd8",
+  "title": "Simalakama Pinjaman Online, Solusi Cepat atau Jerat Utang?",
+  "category": "Perbankan",
+  "program": "Indonesia Business Forum",
+  "summary": "Pinjaman online kerap jadi pilihan saat kebutuhan keuangan mendesak, namun di balik kemudahan pencairan dana, ada risiko jerat utang bagi peminjam.",
+  "takeaway": "Relevan bagi pembaca karena menyangkut literasi keuangan dan risiko utang di tengah pesatnya pertumbuhan layanan pinjaman digital di Indonesia."
+ },
+ {
   "id": "gbGikn4KwKs",
   "title": "Wapres Andi Amran Terima 20 Ekonom Bahas Papua",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Indonesia Business Forum",
   "summary": "Digitalisasi penyaluran bantuan sosial pemerintah diharapkan memperbaiki akurasi data penerima sekaligus meningkatkan transparansi distribusi dana bansos.",
   "takeaway": "Isu ini penting bagi pembaca ekonomi karena berkaitan dengan efisiensi belanja sosial dan tata kelola anggaran negara."
- },
- {
-  "id": "ycCTP9LwkTo",
-  "title": "Tirta Nugraha Luncurkan Buku Diplomasi Investasi",
-  "category": "Industri",
-  "program": "Kabar Utama",
-  "summary": "Staf Ahli Menteri Investasi dan Hilirisasi, Tirta Nugraha Mursitama, meluncurkan buku yang membahas strategi hilirisasi dan ketahanan energi di tengah turbulensi ekonomi global.",
-  "takeaway": "Buku ini relevan bagi pembaca yang ingin memahami arah kebijakan investasi dan hilirisasi industri nasional."
  }
 ];

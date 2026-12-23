@@ -993,7 +993,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah cakupan tugas Kemenko Perekonomian, dari tiga agenda di 2025-2026 yang berfokus pada impor, logistik, dan pajak, menjadi empat aksi di 2027-2028 yang menambahkan kewajiban pelaporan data real time untuk sektor sumber daya alam seperti tambang, migas, sawit, hutan, dan perikanan, lewat sambungan langsung ke sistem Indonesia National Single Window. Pihak yang paling terdampak adalah pelaku usaha ekspor-impor dan perusahaan di sektor sumber daya alam yang akan menghadapi pelaporan data produksi dan penjualan yang lebih ketat, serta pemerintah daerah yang wajib mengatur ulang proporsi belanja untuk program stunting dan kemiskinan. Pola ini menunjukkan arah pengawasan yang bergeser dari sekadar aturan administratif menjadi pengecekan data otomatis antar lembaga, tapi siaran ini belum menyebutkan kapan aturan lintas sektor yang mewajibkan pelaporan data sumber daya alam itu akan terbit. Yang perlu dipantau adalah terbitnya regulasi turunan tersebut serta laporan evaluasi berkala yang dijanjikan Kemenko Perekonomian, karena dari situ baru bisa dilihat apakah kewajiban pelaporan data ini benar dijalankan atau berhenti sebagai komitmen di atas kertas.",
-  "fotoGagal": 3
+  "fotoGagal": 4
  },
  {
   "slug": "tempe-jadi-warisan-unesco-kemendag-genjot-ekspor",
@@ -1309,7 +1309,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah jarak yang makin lebar antara dua tren yang biasanya bergerak searah. Uang beredar, yaitu total uang tunai dan simpanan masyarakat di bank, melambat dari 9,3 persen menjadi 8,5 persen dalam setahun. Sebaliknya, kredit yang disalurkan bank malah makin kencang, naik dari 12,7 persen menjadi 13,3 persen. Artinya bank menyalurkan pinjaman lebih cepat daripada kecepatan mereka menghimpun dana segar dari nasabah, sehingga mereka perlu mengandalkan simpanan lama atau sumber dana lain untuk menutup selisih itu. Ini relevan bagi perbankan dan pelaku usaha yang mengajukan kredit, karena kalau pola ini berlanjut, bank cenderung bersaing lebih ketat memperebutkan dana simpanan, yang bisa menahan penurunan suku bunga pinjaman meski suku bunga acuan turun. Yang akan menentukan apakah ini tren atau sekadar fluktuasi satu bulan adalah data uang beredar dan kredit untuk Desember 2026, yang biasanya dirilis Bank Indonesia akhir Januari mendatang.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",

@@ -5,6 +5,54 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "gems-suntik-modal-ems-rp5-29-m-wrl-rp4-46-m-bsa-rp332-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "GEMS [Suntik Modal] EMS Rp5,29 M, WRL Rp4,46 M, BSA Rp332,5 Juta",
+  "deck": "GEMS menambah modal disetor di tiga anak usaha batu baranya, EMS, WRL, dan BSA, senilai total sekitar Rp10,08 miliar lewat tiga akta notaris 22 Desember 2026, dibiayai dari kas internal grup.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GEMS",
+   "modal disetor",
+   "anak usaha",
+   "batu bara"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GEMS_E019_13038f7c-7c7b-492b-87df-770eaa569ec0-20261223073247.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "gtra-suzuyo-rampungkan-akuisisi-519-juta-saham-jadi-27-4",
+  "category": "Aksi Korporasi",
+  "title": "GTRA: Suzuyo [Rampungkan] Akuisisi 519 Juta Saham, Jadi 27,4%",
+  "deck": "Transaksi GTRA rampung 22 Desember 2026: Suzuyo & Co. dari Jepang resmi membeli 519.058.750 saham (27,40%) seharga Rp480 per saham dari dua pemegang saham lokal.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GTRA",
+   "Suzuyo & Co.",
+   "perubahan pemegang saham",
+   "akuisisi saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GTRA_E019_70184c4f-77e1-4d3e-9bd4-5289669dc70d-20261223073116.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "wskt-dicabut-dari-suspensi-23-desember-saham-diperdagangkan-lagi",
+  "category": "Aksi Korporasi",
+  "title": "WSKT Dicabut dari Suspensi 23 Desember: Saham [Diperdagangkan] Lagi",
+  "deck": "Bursa mencabut suspensi saham WSKT mulai sesi pra-pembukaan Rabu, 23 Desember 2026, setelah restrukturisasi empat obligasi disetujui dan kewajiban ke kreditur lain dilunasi.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WSKT",
+   "suspensi saham",
+   "restrukturisasi obligasi",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WSKT_B009_e558d9d7-ffc4-47bb-b28a-6af94074f9b4-20261223072933.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bbni-akuisisi-67-saham-brids-rp770-5-miliar-dari-bri",
   "category": "Aksi Korporasi",
   "title": "BBNI [Akuisisi] 67% Saham BRIDS Rp770,5 Miliar dari BRI",
@@ -122,15 +170,15 @@ var ARTICLES = [
  {
   "slug": "wskt-siap-bayar-kupon-obligasi-rp36-miliar-23-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "WSKT Siap Bayar Kupon Obligasi [Rp36 Miliar] 23 Desember 2026",
-  "deck": "Waskita Karya (WSKT) menyatakan dana untuk kupon Obligasi Berkelanjutan III Tahap IV 2019 Seri B, total Rp36,06 miliar, sudah tersedia di KSEI menjelang jatuh tempo 23 Desember 2026.",
+  "title": "Restrukturisasi Obligasi WSKT: [Jatuh Tempo] Mundur ke 2034, Bunga 5%",
+  "deck": "WSKT resmi restrukturisasi obligasi Seri B senilai Rp1,36 triliun: jatuh tempo mundur ke 31 Desember 2034, bunga turun jadi 5 persen per tahun, berlaku efektif 22 Desember 2026.",
   "date": "22 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "WSKT",
-   "obligasi",
-   "kupon",
-   "restrukturisasi utang"
+   "restrukturisasi obligasi",
+   "obligasi korporasi",
+   "Waskita Karya"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_WSKT_E019_37697d5e-299a-4fc4-9417-914deb32dbd7-20261222205342.pdf",
   "sourceLabel": "IDX"
@@ -6477,55 +6525,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483680-temuan-cadangan-gas-bumi-sokong-program-ketahanan-energi-nasional"
- },
- {
-  "slug": "alii-jawab-bursa-piutang-macet-rp415-8-m-dari-2-pelanggan-tambang",
-  "category": "Aksi Korporasi",
-  "title": "ALII Jawab Bursa: Piutang [Macet] Rp415,8 M dari 2 Pelanggan Tambang",
-  "deck": "Ancara Logistics menjelaskan ke BEI bahwa piutang Rp415,8 miliar yang jatuh tempo berasal dari dua pelanggan tambang batu bara yang tengah kesulitan arus kas.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ALII",
-   "Ancara Logistics",
-   "piutang usaha",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ALII_E023A_4f26ac67-14e1-4a5e-8ff4-665657c733dc-20261214224628.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-dewa-17-desember-laba-bersih-9m26-naik-114-5",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose DEWA: [Capex] 2027 Rp2,6 Triliun, OB 190-200 Juta BCM",
-  "deck": "Laporan hasil Public Expose 17 Desember mengungkap target 2027 Darma Henwa: volume OB 190-200 juta meter kubik, produksi batu bara di atas 20 juta ton, dan belanja modal Rp2,6 triliun.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DEWA",
-   "Public Expose",
-   "Bukit Asam",
-   "Darma Henwa"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_DEWA_E003_cac6061a-79b8-4d79-8686-339954ec0945-20261214221515.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "icp-november-turun-ke-us-95-11-per-barel",
-  "category": "Energi",
-  "title": "ICP November [Turun] ke US$95,11 per Barel",
-  "deck": "Pemerintah menetapkan ICP November 2026 sebesar US$95,11 per barel, turun 18,88 persen dari bulan sebelumnya seiring redanya ketegangan geopolitik dan prospek surplus pasokan minyak global.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/icp-november-turun-ke-us-95-11-per-barel.jpg",
-  "imageV": "mxnettr6",
-  "tags": [
-   "ICP",
-   "Harga Minyak",
-   "ESDM",
-   "Migas"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/icp-november-2026-turun-1888-persen-ke-us9511-per-barel-seiring-meredanya-ketegangan-geopolitik",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
  }
 ];

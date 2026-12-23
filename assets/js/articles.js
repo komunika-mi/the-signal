@@ -3,6 +3,94 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "gems-suntik-modal-ems-rp5-29-m-wrl-rp4-46-m-bsa-rp332-5-juta",
+  "category": "Aksi Korporasi",
+  "title": "GEMS [Suntik Modal] EMS Rp5,29 M, WRL Rp4,46 M, BSA Rp332,5 Juta",
+  "deck": "GEMS menambah modal disetor di tiga anak usaha batu baranya, EMS, WRL, dan BSA, senilai total sekitar Rp10,08 miliar lewat tiga akta notaris 22 Desember 2026, dibiayai dari kas internal grup.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T07:32:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GEMS_E019_13038f7c-7c7b-492b-87df-770eaa569ec0-20261223073247.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GEMS",
+  "tags": [
+   "GEMS",
+   "modal disetor",
+   "anak usaha",
+   "batu bara"
+  ],
+  "body": [
+   "GEMS menambah modal ditempatkan dan disetor di tiga anak usahanya yang bergerak di bisnis batu bara: PT Era Mitra Selaras (EMS), anak usaha langsung Perseroan, serta PT Wahana Rimba Lestari (WRL) dan PT Berkat Satria Abadi (BSA), dua anak usaha yang dikuasai EMS. Penambahan modal ini dituangkan dalam tiga akta notaris yang semuanya diteken pada 22 Desember 2026 di hadapan notaris Lanawaty Darmadi di Jakarta: Akta BSA No. 71, Akta WRL No. 72, dan Akta EMS No. 73. Seluruh tambahan modal di BSA dan WRL diambil oleh EMS, sementara seluruh tambahan modal di EMS diambil langsung oleh GEMS.",
+   "Di EMS, modal ditempatkan dan disetor naik dari Rp45,868 miliar menjadi Rp51,153 miliar, kenaikan sekitar Rp5,285 miliar. Seluruhnya diambil GEMS, sehingga porsi kepemilikan GEMS di EMS naik tipis dari 99,88 persen menjadi 99,89 persen, sementara PT Kuansing Inti Makmur (KIM) tetap memegang 55 lembar saham. Di WRL, modal disetor naik dari Rp28,312 miliar menjadi Rp32,775 miliar, naik Rp4,463 miliar, seluruhnya diambil EMS dengan porsi kepemilikan tetap di kisaran 99,99 persen. Di BSA, modal disetor naik dari Rp14,1925 miliar menjadi Rp14,525 miliar, naik Rp332,5 juta, juga seluruhnya diambil EMS dengan porsi kepemilikan tetap 99,99 persen.",
+   "Dokumen menyebutkan dana tambahan modal ini berasal dari kas internal Perseroan dan/atau EMS, tanpa melibatkan pihak luar. GEMS menyatakan dampaknya adalah memperkuat posisi keuangan dan struktur modal grup, sementara dari sisi operasional dan hukum tidak ada dampak yang disebutkan dalam laporan ini."
+  ],
+  "fotoAdegan": "Yellow haul trucks hauling coal at an open-pit mine, excavator loading ore, dusty access road, overcast tropical sky.",
+  "takeaway": "Laporan ini netral bagi GEMS, karena seluruh transaksi hanyalah pemindahan dana di dalam grup sendiri: uang dari kas GEMS dan EMS dipakai menambah modal disetor anak usaha sendiri, tanpa investor baru dari luar dan tanpa menambah jumlah saham GEMS yang beredar di bursa. Yang berubah hanya modal disetor, yaitu dana yang tercatat sebagai milik pemegang saham di neraca EMS, WRL, dan BSA, sehingga ekuitas konsolidasi GEMS secara keseluruhan relatif tidak berubah karena dananya memang sudah berada di dalam grup, cuma berpindah pos pencatatan. Dokumen ini tidak menyebut agenda lanjutan seperti RUPS atau tenggat baru karena transaksinya sudah rampung lewat tiga akta notaris pada 22 Desember 2026. Yang perlu dicermati berikutnya adalah apakah tambahan modal ini benar-benar dipakai memperkuat operasional tambang ketiga anak usaha tersebut, yang baru akan terlihat dari laporan keuangan konsolidasi GEMS periode berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan modal ditempatkan dan disetor PT Era Mitra Selaras (“EMS”) - anak perusahaan langsung Perseroan, PT Wahana Rimba Lestari (“WRL”) dan PT Berkat Satria "
+ },
+ {
+  "slug": "gtra-suzuyo-rampungkan-akuisisi-519-juta-saham-jadi-27-4",
+  "category": "Aksi Korporasi",
+  "title": "GTRA: Suzuyo [Rampungkan] Akuisisi 519 Juta Saham, Jadi 27,4%",
+  "deck": "Transaksi GTRA rampung 22 Desember 2026: Suzuyo & Co. dari Jepang resmi membeli 519.058.750 saham (27,40%) seharga Rp480 per saham dari dua pemegang saham lokal.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T07:31:15",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GTRA_E019_70184c4f-77e1-4d3e-9bd4-5289669dc70d-20261223073116.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GTRA",
+  "tags": [
+   "GTRA",
+   "Suzuyo & Co.",
+   "perubahan pemegang saham",
+   "akuisisi saham"
+  ],
+  "body": [
+   "Pada 22 Desember 2026, PT Adika Eka Putra dan PT Trimulti Adinata Perkasa resmi menjual sebagian saham mereka di PT Grahaprima Suksesmandiri Tbk (GTRA) kepada Suzuyo & Co., Ltd., perusahaan asal Jepang, dengan harga Rp480 per saham. Masing-masing penjual melepas 259.529.375 saham, sehingga total 519.058.750 saham atau 27,40 persen dari seluruh saham GTRA berpindah tangan ke Suzuyo. Nilai keseluruhan transaksi ini sekitar Rp249,1 miliar.",
+   "Akibat transaksi ini, kepemilikan PT Adika Eka Putra turun dari 662.000.000 saham (34,95 persen) menjadi 402.470.625 saham (21,25 persen). PT Trimulti Adinata Perkasa mengalami penurunan persis sama, dari 662.000.000 saham (34,95 persen) menjadi 402.470.625 saham (21,25 persen). Sementara itu, kepemilikan Direktur Utama Ronny Senjaya dan Komisaris Utama Ardi Supriyadi tetap masing-masing 95.750.000 saham atau 5,05 persen, tidak tersentuh transaksi ini. Perseroan menegaskan Ronny Senjaya tetap menjadi pemegang saham pengendali GTRA baik sebelum maupun sesudah transaksi, sehingga tidak terjadi perubahan pengendali perusahaan.",
+   "Transaksi ini merupakan kelanjutan dari perjanjian jual beli bersyarat (CSPA) yang sebelumnya diumumkan Perseroan pada 18 Desember 2026, ketika Suzuyo pertama kali menyatakan rencana mengambil 27,4 persen saham GTRA dari kedua pemegang saham tersebut. Total saham GTRA yang beredar tetap 1.894.375.000 lembar, tidak bertambah akibat transaksi ini karena yang dipindahtangankan adalah saham lama milik pemegang saham existing, bukan penerbitan saham baru."
+  ],
+  "fotoAdegan": "Rows of cargo trucks parked at a logistics depot in Jakarta at dawn, workers inspecting tires near loading bays",
+  "takeaway": "Laporan ini condong positif bagi GTRA karena memastikan rencana investasi Suzuyo & Co. dari Jepang, yang sebelumnya baru berupa perjanjian bersyarat, benar-benar rampung dieksekusi pada harga Rp480 per saham tanpa mengubah pemegang saham pengendali. Yang tersentuh di sini adalah susunan pemegang saham dan porsi saham yang beredar di publik, bukan pos keuangan seperti kas atau ekuitas perusahaan, sebab ini jual-beli saham lama antar pemegang saham sehingga uangnya mengalir ke penjual, PT Adika Eka Putra dan PT Trimulti Adinata Perkasa, bukan ke kas GTRA, dan jumlah total saham beredar tetap 1.894.375.000 lembar sehingga laba per saham tidak terdilusi oleh transaksi ini. Yang perlu dipantau selanjutnya adalah realisasi penambahan modal lewat private placement (PMTHMETD) senilai Rp90,9 miliar yang sudah diumumkan Perseroan sebelumnya, karena skema itulah yang akan benar-benar menambah jumlah saham beredar dan mendilusi porsi publik ke 18,18 persen, berbeda dari transaksi jual-beli saham lama yang baru rampung ini.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian atas Laporan Informasi atau Fakta Material PT Grahaprima Suksesmandiri Tbk (“Perseroan”)"
+ },
+ {
+  "slug": "wskt-dicabut-dari-suspensi-23-desember-saham-diperdagangkan-lagi",
+  "category": "Aksi Korporasi",
+  "title": "WSKT Dicabut dari Suspensi 23 Desember: Saham [Diperdagangkan] Lagi",
+  "deck": "Bursa mencabut suspensi saham WSKT mulai sesi pra-pembukaan Rabu, 23 Desember 2026, setelah restrukturisasi empat obligasi disetujui dan kewajiban ke kreditur lain dilunasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T07:29:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WSKT_B009_e558d9d7-ffc4-47bb-b28a-6af94074f9b4-20261223072933.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WSKT",
+  "tags": [
+   "WSKT",
+   "suspensi saham",
+   "restrukturisasi obligasi",
+   "BEI"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) resmi mencabut penghentian sementara perdagangan (suspensi) saham PT Waskita Karya (Persero) Tbk (WSKT) di seluruh pasar, berlaku sejak sesi pra-pembukaan perdagangan pada Rabu, 23 Desember 2026. Saham WSKT tercatat di Papan Pengembangan dan sebelumnya disuspensi sejak 8 Mei 2023, dengan perpanjangan suspensi beberapa kali hingga yang terakhir pada 24 September 2026.",
+   "Menurut pengumuman bursa bernomor Peng-UPT-00011/BEI.PP3/12-2026, pencabutan ini diputuskan setelah Waskita mendapat persetujuan restrukturisasi atas empat obligasi, yaitu WSKT03BCN4, WSKT04CN1, WSKT03BCN2, dan WSKT03BCN3, dari pemegang obligasi melalui Rapat Umum Pemegang Obligasi (RUPO). Perseroan juga telah memenuhi kewajiban pembayaran ke pihak lain, termasuk pelunasan obligasi WSKT03A. Permohonan pencabutan suspensi saham sendiri diajukan Waskita lewat surat tertanggal 7 Desember 2026, menyusul perubahan perjanjian perwaliamanatan obligasi yang disampaikan 10 Desember 2026.",
+   "Proses restrukturisasi obligasi WSKT03BCN4 juga melibatkan perubahan tabel perhitungan kupon yang disampaikan Waskita pada 21 Desember 2026, serta pengumuman Kustodian Sentral Efek Indonesia (KSEI) pada 15 Desember 2026 soal perubahan tanggal jatuh tempo, jadwal pembayaran bunga, dan tingkat bunga obligasi seri tersebut. Bursa menyebut langkah-langkah ini sebagai bukti Waskita telah memperbaiki kondisi going concern atau kelangsungan usaha yang menjadi penyebab suspensi sejak lebih dari tiga tahun lalu."
+  ],
+  "fotoAdegan": "Construction workers and cranes on an elevated toll road project under a cloudy sky, mid-morning",
+  "takeaway": "Pencabutan suspensi ini condong positif bagi Waskita, karena bursa menilai masalah kelangsungan usaha yang mengunci sahamnya sejak Mei 2023 sudah mereda setelah restrukturisasi utang rampung disetujui pemegang obligasi. Yang tersentuh di sini adalah arus kas dan beban bunga perusahaan, karena perubahan jadwal jatuh tempo dan tingkat bunga pada obligasi WSKT03BCN4 serta tiga obligasi lain berarti kewajiban pembayaran utang jangka pendek Waskita berkurang, sekaligus ekuitas pemegang saham lama yang akhirnya bisa kembali diperjualbelikan di bursa setelah lebih dari tiga tahun tidak likuid. Ini sejalan dengan perbaikan kinerja yang sudah dilaporkan Waskita sebelumnya lewat Public Expose, termasuk kenaikan kontrak baru. Yang perlu dipantau berikutnya adalah RUPSLB yang dijadwalkan 12 Januari 2027 dengan agenda perubahan pengurus perseroan, serta bagaimana likuiditas dan harga saham WSKT bergerak begitu kembali diperdagangkan setelah suspensi panjang ini.",
+  "sentimen": "positif",
+  "peristiwa": "suspensi",
+  "judulIdx": "Lain-lain Pencabutan Penghentian Sementara Perdagangan Efek",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Suspensi saham WSKT dicabut, mulai sesi pra-pembukaan"
+   }
+  ]
+ },
+ {
   "slug": "bbni-akuisisi-67-saham-brids-rp770-5-miliar-dari-bri",
   "category": "Aksi Korporasi",
   "title": "BBNI [Akuisisi] 67% Saham BRIDS Rp770,5 Miliar dari BRI",
@@ -206,8 +294,8 @@ var ARTICLES = [
  {
   "slug": "wskt-siap-bayar-kupon-obligasi-rp36-miliar-23-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "WSKT Siap Bayar Kupon Obligasi [Rp36 Miliar] 23 Desember 2026",
-  "deck": "Waskita Karya (WSKT) menyatakan dana untuk kupon Obligasi Berkelanjutan III Tahap IV 2019 Seri B, total Rp36,06 miliar, sudah tersedia di KSEI menjelang jatuh tempo 23 Desember 2026.",
+  "title": "Restrukturisasi Obligasi WSKT: [Jatuh Tempo] Mundur ke 2034, Bunga 5%",
+  "deck": "WSKT resmi restrukturisasi obligasi Seri B senilai Rp1,36 triliun: jatuh tempo mundur ke 31 Desember 2034, bunga turun jadi 5 persen per tahun, berlaku efektif 22 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "22 Desember 2026",
   "isoDate": "2026-12-22T20:53:40",
@@ -216,26 +304,47 @@ var ARTICLES = [
   "emiten": "WSKT",
   "tags": [
    "WSKT",
-   "obligasi",
-   "kupon",
-   "restrukturisasi utang"
+   "restrukturisasi obligasi",
+   "obligasi korporasi",
+   "Waskita Karya"
   ],
   "body": [
-   "PT Waskita Karya (Persero) Tbk menyampaikan kepada Bursa Efek Indonesia bahwa dana untuk pembayaran kupon Obligasi Berkelanjutan III Waskita Karya Tahap IV Tahun 2019 Seri B sudah tersedia. Kupon ini terdiri dari dua komponen, yaitu kupon pasca restrukturisasi sebesar Rp18.156.666.667 dan kupon standstill sebesar Rp17.901.338.542, sehingga totalnya mencapai sekitar Rp36,06 miliar. Obligasi ini jatuh tempo pada 23 Desember 2026, dan dana tersebut telah efektif berada di rekening penampungan Kustodian Sentral Efek Indonesia (KSEI), lembaga yang menyimpan dan mengadministrasikan efek para investor.",
-   "Penyampaian ini merupakan kewajiban keterbukaan informasi sesuai Peraturan Bursa Nomor I-E Pasal IV.2.12, yang mengharuskan emiten melaporkan kesiapan dana sebelum tanggal jatuh tempo kupon atau pokok obligasi. Adanya dua komponen kupon, yakni kupon pasca restrukturisasi dan kupon standstill, mencerminkan status Obligasi Berkelanjutan III Tahap IV ini yang sebelumnya telah melalui proses restrukturisasi utang Waskita. Surat tersebut ditandatangani oleh Steven Subiantoro atas nama perseroan.",
-   "Kepastian dana ini melengkapi rangkaian sinyal perbaikan likuiditas Waskita yang mulai terlihat sejak paparan publik akhir November lalu, saat perseroan melaporkan kenaikan nilai kontrak baru menjadi Rp10,1 triliun dan menargetkan pencabutan suspensi saham pada kuartal pertama 2027."
+   "PT Waskita Karya (Persero) Tbk secara resmi merestrukturisasi Obligasi Berkelanjutan III Tahap IV Tahun 2019 Seri B (WSKT03BCN4) senilai Rp1,36 triliun, setelah mendapat persetujuan dalam Rapat Umum Pemegang Obligasi (RUPO) pada 3 September 2026. Berdasarkan pengumuman Bursa Efek Indonesia tertanggal 22 Desember 2026, tanggal jatuh tempo obligasi ini mundur dari semula 16 Mei 2024 menjadi 31 Desember 2034, sehingga jangka waktunya membentang dari 5 tahun menjadi 15 tahun 7 bulan 15 hari. Tingkat bunga juga turun dari 9,75 persen menjadi 5 persen per tahun, dengan tanggal efektif perubahan ini pada 22 Desember 2026.",
+   "Perubahan ini menjelaskan mengapa kupon yang jatuh tempo pada 23 Desember 2026, sebesar Rp36,06 miliar yang sebelumnya sudah dipastikan tersedia di rekening Kustodian Sentral Efek Indonesia, terdiri dari dua komponen. Bunga sejak awal periode standstill pada 16 November 2022 sampai tanggal jatuh tempo awal 16 Mei 2024 dihitung memakai bunga lama 9,75 persen per tahun dan dibayar 20 kali setiap tiga bulan mulai 23 Desember 2026. Sementara bunga sejak 17 Mei 2024 sampai tanggal jatuh tempo baru dihitung dengan bunga baru 5 persen per tahun, juga dicicil setiap tiga bulan hingga 31 Desember 2034, total 33 kali pembayaran.",
+   "Restrukturisasi ini merupakan bagian dari rangkaian pemulihan Waskita Karya setelah perseroan sempat gagal membayar obligasi ini pada jatuh tempo awalnya di 2024. Perseroan sebelumnya juga mengajukan permohonan pencabutan suspensi perdagangan sahamnya pada 7 Desember 2026, menyusul paparan publik akhir November lalu yang melaporkan kenaikan nilai kontrak baru menjadi Rp10,1 triliun dan target pencabutan suspensi pada kuartal pertama 2027."
   ],
   "fotoAdegan": "Elevated toll road construction site with concrete pillars and tower cranes at dusk, workers in safety vests on scaffolding",
-  "takeaway": "Laporan kesiapan dana ini condong positif bagi Waskita Karya, karena menunjukkan perseroan mampu memenuhi kewajiban kupon obligasi tepat waktu meski masih berstatus pasca-restrukturisasi utang. Yang tersentuh di sini adalah arus kas, yaitu aliran uang masuk dan keluar perusahaan, karena dana Rp36,06 miliar yang sudah ditempatkan di rekening KSEI berarti kas Waskita cukup untuk menutup beban bunga, yakni biaya yang harus dibayar perseroan atas utang obligasinya, tanpa mengganggu operasional lain. Pelaku pasar memperhatikan pos ini karena kegagalan membayar kupon tepat waktu bisa memicu gagal bayar baru setelah proses restrukturisasi sebelumnya. Yang perlu dipantau berikutnya adalah realisasi pembayaran pada tanggal jatuh tempo 23 Desember 2026, sehari setelah laporan ini terbit, untuk memastikan dana yang sudah disiapkan benar-benar sampai ke tangan pemegang obligasi.",
+  "takeaway": "Restrukturisasi ini condong positif bagi Waskita Karya, karena utang obligasi yang sebelumnya macet sejak gagal bayar pada 2024 kini punya jadwal pembayaran baru yang membentang hingga 31 Desember 2034 dengan bunga lebih ringan, turun dari 9,75 persen menjadi 5 persen per tahun. Yang tersentuh adalah beban bunga, yaitu biaya tahunan yang harus dibayar perseroan atas utangnya, yang kini lebih kecil, dan arus kas, yaitu aliran uang masuk dan keluar perusahaan, karena kewajiban yang tadinya menumpuk kini dicicil 33 kali setiap tiga bulan sampai 2034. Pelaku pasar memperhatikan pos ini karena restrukturisasi yang berjalan tanpa gagal bayar baru menjadi sinyal perseroan mampu mengelola ulang utangnya, meski di sisi lain pemegang obligasi menerima imbal hasil lebih rendah dan masa tunggu lebih panjang dari perjanjian awal. Yang perlu dipantau berikutnya adalah konsistensi pembayaran kupon triwulanan selanjutnya pada 23 Maret 2027, serta kelanjutan permohonan pencabutan suspensi saham WSKT yang ditargetkan rampung pada kuartal pertama 2027.",
   "sentimen": "positif",
   "peristiwa": "obligasi",
   "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Kesiapan Dana Untuk Pembayaran Kupon Obligasi Berkelanjutan III Waskita Karya Tahap IV Tahun 2019 Seri B",
   "jadwal": [
    {
+    "tanggal": "2026-12-22",
+    "acara": "Tanggal efektif restrukturisasi obligasi Seri B"
+   },
+   {
     "tanggal": "2026-12-23",
-    "acara": "Jatuh tempo pembayaran kupon obligasi Seri B"
+    "acara": "Pembayaran kupon pertama obligasi Seri B pasca-restrukturisasi"
+   },
+   {
+    "tanggal": "2027-03-23",
+    "acara": "Pembayaran kupon kedua obligasi Seri B"
+   },
+   {
+    "tanggal": "2034-12-31",
+    "acara": "Jatuh tempo akhir obligasi Seri B pasca-restrukturisasi"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T07:29:44",
+    "ringkas": "BEI umumkan restrukturisasi obligasi WSKT03BCN4: jatuh tempo mundur ke 31 Desember 2034 dan bunga turun dari 9,75 persen jadi 5 persen per tahun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WSKT_B027_eeaae73a-b198-480f-bd80-3774a4811be3-20261223072946.pdf",
+    "judulIdx": "Restrukturisasi Obligasi"
+   }
+  ],
+  "diperbarui": "2026-12-23T07:29:44"
  },
  {
   "slug": "pnm-raih-rekor-muri-lewat-19-ribu-pesan-ke-nasabah-mekaar",

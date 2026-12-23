@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "r0FpEWRlJUs",
+  "title": "Capaian Positif Kementerian Ekonomi Kreatif Sepanjang 2026",
+  "category": "Industri",
+  "program": "Kabar Pagi",
+  "summary": "Kementerian Ekonomi Kreatif mencatat realisasi investasi sektor ekonomi kreatif mencapai Rp178,8 triliun hingga triwulan ketiga 2026.",
+  "takeaway": "Angka realisasi investasi ini menjadi indikator pertumbuhan sektor ekonomi kreatif yang relevan untuk dipantau pelaku usaha dan investor."
+ },
+ {
   "id": "_tKM2lLJhuw",
   "title": "Presiden Prabowo Terima Rp23,9 Triliun Denda Kawasan Hutan",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Wakil Menteri ESDM meresmikan tahap peletakan lunas kapal survei Geomarin V yang akan digunakan untuk eksplorasi sumber daya energi dan mineral di perairan Indonesia.",
   "takeaway": "Penting bagi sektor energi karena kapal ini mendukung pemetaan potensi energi dan mineral nasional untuk kebutuhan investasi ke depan."
- },
- {
-  "id": "c5GRAyBsI3Q",
-  "title": "Pertamina Patra Niaga Pastikan Pasokan BBM Saat Nataru Aman",
-  "category": "Energi",
-  "program": "Kabar Pagi",
-  "summary": "PT Pertamina Patra Niaga memastikan ketersediaan BBM dan LPG dalam kondisi aman untuk memenuhi kebutuhan masyarakat selama libur Natal 2026 dan Tahun Baru 2027.",
-  "takeaway": "Relevan bagi pembaca karena menyangkut kesiapan distribusi energi nasional menjelang periode mobilitas tinggi akhir tahun."
  }
 ];

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "r0FpEWRlJUs",
+  "title": "Capaian Positif Kementerian Ekonomi Kreatif Sepanjang 2026",
+  "category": "Industri",
+  "program": "Kabar Pagi",
+  "summary": "Kementerian Ekonomi Kreatif mencatat realisasi investasi sektor ekonomi kreatif mencapai Rp178,8 triliun hingga triwulan ketiga 2026.",
+  "takeaway": "Angka realisasi investasi ini menjadi indikator pertumbuhan sektor ekonomi kreatif yang relevan untuk dipantau pelaku usaha dan investor.",
+  "terbit": "2026-12-23T00:59:36+00:00"
+ },
+ {
   "id": "_tKM2lLJhuw",
   "title": "Presiden Prabowo Terima Rp23,9 Triliun Denda Kawasan Hutan",
   "category": "Makroekonomi",

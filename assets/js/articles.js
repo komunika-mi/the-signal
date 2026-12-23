@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi",
+  "category": "Energi",
+  "title": "ESDM Sebut [69] dari 128 Cekungan Migas RI Belum Dieksplorasi",
+  "deck": "Kementerian ESDM mencatat baru 20 dari 128 cekungan migas Indonesia yang berproduksi, sementara investasi hulu migas 2026 ditargetkan mencapai US$18,87 miliar.",
+  "image": "assets/img/esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T01:06:46.328Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/pacu-eksplorasi-dan-infrastruktur-gas-pemerintah-garap-69-cekungan-migas-yang-belum-terjamah",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "migas",
+   "ESDM",
+   "eksplorasi energi",
+   "wilayah kerja"
+  ],
+  "body": [
+   "Pemerintah melalui Kementerian ESDM mempercepat eksplorasi minyak dan gas bumi serta pembangunan infrastruktur gas, dengan menyasar puluhan cekungan sedimen yang selama ini belum pernah digarap. Dari 128 cekungan sedimen yang teridentifikasi di Indonesia, baru 20 yang sudah berproduksi, sementara 69 cekungan lainnya sama sekali belum dieksplorasi. Direktur Pembinaan Usaha Hulu Minyak dan Gas Bumi ESDM, Diyan Wahyudi, menyampaikan hal ini dalam Energi Mineral Festival 2026 di Jakarta, Kamis (10/12). Langkah ini penting karena produksi migas dalam negeri terus menurun secara alamiah, sementara kebutuhan energi nasional di tengah gejolak geopolitik global semakin mendesak untuk dijaga pasokannya.",
+   "Dari 20 cekungan yang sudah berproduksi, ESDM mencatat Indonesia masih memiliki cadangan terbukti sebesar 2,25 miliar barel minyak dan 33,9 triliun kaki kubik gas bumi. Untuk mendongkrak produksi, pemerintah menjalankan tiga langkah: menerapkan teknologi baru di sumur yang sudah ada, mengaktifkan kembali 9.453 sumur yang selama ini mati, serta memperluas eksplorasi ke cekungan baru. Ketiga langkah itu dibarengi perbaikan skema kontrak, pemberian insentif, dan penyederhanaan izin, dengan target investasi hulu migas 2026 sebesar US$18,87 miliar.",
+   "Untuk menjaring investor, pemerintah menyiapkan lebih dari 60 wilayah kerja migas yang akan dilelang sejak 2025 hingga 2027. ESDM menyebut sejak kebijakan fiskal sektor ini direvisi pada 2021, sudah 51 wilayah kerja migas baru yang kontraknya diteken. Di sisi hilir, pasokan gas lebih diutamakan untuk kebutuhan dalam negeri, dengan porsi pemanfaatan gas domestik mencapai 74 persen hingga Oktober 2026, didukung percepatan pembangunan pipa transmisi Cirebon-Semarang dan Dumai-Sei Mangkei.",
+   "Pemerintah turut mendorong pengembangan teknologi penangkapan dan penyimpanan karbon atau CCS/CCUS untuk menekan emisi dari kegiatan hulu migas, seiring agenda transisi energi nasional."
+  ],
+  "fotoAdegan": "Workers welding sections of a large steel gas pipeline inside an open trench at a construction site, overcast sky",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-pacu-eksplorasi-dan-infrastruktur-gas-pemerintah-garap-69-cekungan-migas-yang-belum-terjamah-futotaw.jpg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah di sini adalah jumlah wilayah pencarian migas baru yang dibuka pemerintah: dari 128 cekungan, yaitu lapisan batuan yang berpotensi menyimpan minyak dan gas, baru 20 yang sudah berproduksi, sehingga 69 cekungan lain ditawarkan ke perusahaan migas lewat lelang wilayah kerja sampai 2027. Yang terdampak langsung adalah perusahaan migas yang mengincar area baru ini, serta industri dan rumah tangga yang bergantung pada pasokan gas domestik, yang menurut ESDM kini mencapai 74 persen dari total produksi gas per Oktober 2026. Sejak aturan fiskal sektor ini diperlunak pada 2021, ESDM mengklaim sudah 51 wilayah kerja migas baru diteken kontraknya, dan kali ini pemerintah menawarkan lebih dari 60 wilayah lagi sampai 2027. Pola ini mengarah pada kelanjutan strategi membuka cekungan yang belum tersentuh lewat insentif fiskal, bukan langkah baru yang berbeda dari sebelumnya. Yang akan membuktikan apakah pola ini berjalan sesuai rencana adalah berapa dari 60-an wilayah kerja yang ditawarkan itu benar-benar diteken kontraknya sampai tenggat 2027, dibandingkan dengan capaian 51 wilayah kerja pada periode sebelumnya.",
+  "imageV": "mxzfto6e"
+ },
+ {
   "slug": "gems-suntik-modal-ems-rp5-29-m-wrl-rp4-46-m-bsa-rp332-5-juta",
   "category": "Aksi Korporasi",
   "title": "GEMS [Suntik Modal] EMS Rp5,29 M, WRL Rp4,46 M, BSA Rp332,5 Juta",
@@ -178,7 +206,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah konkret ada dua: progres aksesi OECD sudah 80 persen pada tahap pengumpulan informasi dari rangkaian proses yang melibatkan 25 komite dan lebih dari 64 kementerian/lembaga, termasuk revisi tiga undang-undang sekaligus, yaitu UU Statistik, UU Anti-Suap/Anti-Korupsi/Anti-Dumping, dan UU Persaingan Usaha. Bersamaan dengan itu, tarif ekspor ke Uni Eropa yang selama ini 12 sampai 17 persen akan turun jadi 0 persen mulai 1 Januari 2027 lewat IEU-CEPA, sehingga yang paling terasa dampaknya adalah eksportir barang seperti produk garmen yang selama ini kalah bersaing dari negara pesaing yang sudah lebih dulu punya perjanjian dagang serupa. Arahnya terlihat jelas: pemerintah mempercepat integrasi Indonesia ke pasar dan standar internasional lewat dua jalur sekaligus, yaitu perjanjian dagang dan keanggotaan OECD, dengan konsekuensi perubahan aturan domestik yang tidak kecil. Yang akan menentukan apakah momentum ini benar berlanjut adalah tahap aksesi OECD berikutnya setelah pengumpulan informasi selesai, serta apakah revisi tiga undang-undang tadi benar diajukan dan dibahas di DPR.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "ekspor-batu-bara-sawit-dan-besi-wajib-lewat-portal-baru",

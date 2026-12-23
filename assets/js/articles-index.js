@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi",
+  "category": "Energi",
+  "title": "ESDM Sebut [69] dari 128 Cekungan Migas RI Belum Dieksplorasi",
+  "deck": "Kementerian ESDM mencatat baru 20 dari 128 cekungan migas Indonesia yang berproduksi, sementara investasi hulu migas 2026 ditargetkan mencapai US$18,87 miliar.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi.jpg",
+  "imageV": "mxzfto6e",
+  "tags": [
+   "migas",
+   "ESDM",
+   "eksplorasi energi",
+   "wilayah kerja"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/pacu-eksplorasi-dan-infrastruktur-gas-pemerintah-garap-69-cekungan-migas-yang-belum-terjamah",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "gems-suntik-modal-ems-rp5-29-m-wrl-rp4-46-m-bsa-rp332-5-juta",
   "category": "Aksi Korporasi",
   "title": "GEMS [Suntik Modal] EMS Rp5,29 M, WRL Rp4,46 M, BSA Rp332,5 Juta",
@@ -6508,22 +6526,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483685-tips-efisiensi-bisnis-evaluasi-biaya-transaksi-digital-agar-tidak-boncos"
- },
- {
-  "slug": "pertamina-temukan-cadangan-gas-baru-di-indramayu",
-  "category": "Energi",
-  "title": "Pertamina Temukan Cadangan [Gas] Baru di Indramayu",
-  "deck": "PHE menemukan cadangan gas dan kondensat di sumur eksplorasi Indramayu dengan potensi sekitar 6 juta kaki kubik gas per hari.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/pertamina-temukan-cadangan-gas-baru-di-indramayu.jpg",
-  "imageV": "mxngcqh9",
-  "tags": [
-   "gas bumi",
-   "Pertamina",
-   "ketahanan energi",
-   "Indramayu"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483680-temuan-cadangan-gas-bumi-sokong-program-ketahanan-energi-nasional"
  }
 ];

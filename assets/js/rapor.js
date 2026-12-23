@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-23T03:34:11.441+07:00",
+ "diperbarui": "2026-12-24T03:09:02.417+07:00",
  "entri": [
+  {
+   "id": "2026-12-23-3",
+   "edisi": "2026-12-23",
+   "benang": "Ekspor Pertanian Digenjot, Buktinya Masih Tahap Awal",
+   "klaim": "Dorongan diversifikasi ekspor pertanian terus disuarakan, sementara pembuktian riil berupa volume dan nilai kirim baru akan terlihat beberapa bulan mendatang.",
+   "penanda": "Realisasi volume ekspor durian segar begitu pengiriman pertama ke Tiongkok berjalan, serta hasil panen kedelai varietas baru pada akhir musim tanam Juni-September 2027",
+   "tenggat": "2027-09-30",
+   "tenggatLabel": "akhir musim tanam Juni-September 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-23-2",
+   "edisi": "2026-12-23",
+   "benang": "Kredit Perbankan Tumbuh Lebih Kencang dari Simpanan",
+   "klaim": "Skenario pertama yang lebih mungkin saat ini adalah laju kredit yang banyak ditopang program berpenjaminan pemerintah tetap aman bagi likuiditas perbankan, dibanding skenario kedua berupa rasio kredit terhadap simpanan yang kian ketat dan mendorong kenaikan bunga dana pihak ketiga tahun depan.",
+   "penanda": "Rilis data uang beredar dan kredit Desember 2026 dari Bank Indonesia",
+   "tenggat": "2027-01-10",
+   "tenggatLabel": "biasanya awal Januari 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-23-1",
+   "edisi": "2026-12-23",
+   "benang": "Restrukturisasi Utang BUMN Karya Terus Berjalan",
+   "klaim": "Jalur restrukturisasi bertahap sebagai penyelesaian gagal bayar BUMN karya terus berjalan dan punya titik keluar, seperti yang baru dibuktikan WSKT.",
+   "penanda": "Apakah WIKA mampu membayar kupon pertama sesuai jadwal baru pasca-restrukturisasi, dan apakah ADHI menempuh langkah restrukturisasi serupa untuk obligasinya yang telat bayar",
+   "tenggat": null,
+   "tenggatLabel": null,
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-22-3",
    "edisi": "2026-12-22",
@@ -248,8 +281,13 @@ var RAPOR = {
    "penanda": "Hasil RUPSU pemegang sukuk WIKA soal restrukturisasi atau perpanjangan waktu bayar",
    "tenggat": "2026-12-21",
    "tenggatLabel": "RUPSU 21 Desember 2026",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-ii-disetujui-98-3",
+    "judul": "RUPSU WIKA 21 Desember: Restrukturisasi Sukuk II Disetujui 98,3%",
+    "tanggal": "23 Desember 2026",
+    "alasan": "RUPSU 21 Desember mengonfirmasi pemegang sukuk menyetujui restrukturisasi (98,3% dan 87%) sekaligus perpanjangan jatuh tempo hingga 2036, sesuai penanda uji klaim."
+   }
   },
   {
    "id": "arah-gagal-bayar-emiten-2026-12-14",
@@ -624,8 +662,13 @@ var RAPOR = {
    "penanda": "Hasil rapat RUPO WIKA 14-16 Desember dan RUPO/RUPSI Pos Indonesia 7 Desember, apakah kreditor menyetujui restrukturisasi atau menolak seperti pada ADHI",
    "tenggat": "2026-12-16",
    "tenggatLabel": "RUPO WIKA 14-16 Desember dan RUPO/RUPSI Pos Indonesia 7 Desember",
-   "status": "menunggu",
-   "bukti": null
+   "status": "terkonfirmasi",
+   "bukti": {
+    "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-ii-disetujui-98-3",
+    "judul": "RUPSU WIKA 21 Desember: Restrukturisasi Sukuk II Disetujui 98,3%",
+    "tanggal": "23 Desember 2026",
+    "alasan": "Arsip menunjukkan WIKA ikut resmi gagal bayar pada tiga kewajiban sukuk sekaligus (diperkuat pemeringkatan-wika-pefindo-turunkan-3-seri-obligasi-ke-idd), sehingga tekanan gagal bayar meluas ke entitas baru di luar ADHI, bukan mereda jadi kasus terisolasi."
+   }
   },
   {
    "id": "2026-11-19-3",

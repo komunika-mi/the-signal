@@ -5,6 +5,86 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ZINC 30 Desember: [Rugi] Melebar ke Rp186,4 M",
+  "deck": "Materi public expose 2026 ZINC menunjukkan penjualan 9M26 naik ke Rp106 miliar, namun rugi bersih melebar ke Rp186,4 miliar dan ekuitas tergerus ke Rp175,5 miliar.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ZINC",
+   "Kapuas Prima Coal",
+   "Public Expose",
+   "Smelter"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ZINC_E003_0a6c2628-3d2c-4243-bd1b-668093cd40b8-20261223130045.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "life-jawab-bursa-free-float-dikaji-pengendali-msi-ganti-nama",
+  "category": "Aksi Korporasi",
+  "title": "LIFE Jawab Bursa: [Free Float] Dikaji, Pengendali MSI Ganti Nama",
+  "deck": "LIFE menjawab permintaan penjelasan BEI soal volatilitas sahamnya: syarat free float masih dikaji, pengendali MSI ganti nama efektif April 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LIFE",
+   "Free Float",
+   "MSIG Life",
+   "Pemegang Saham Pengendali"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_LIFE_E023A_51336902-8f23-404e-a609-ec7e30c2cb62-20261223121827.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "lelang-hrme-hotel-hermitage-jakarta-dimenangkan-pt-hmj",
+  "category": "Aksi Korporasi",
+  "title": "Lelang HRME: Hotel Hermitage Jakarta [Dimenangkan] PT HMJ",
+  "deck": "Materi Public Expose HRME ungkap Hotel The Hermitage Jakarta disita lelang oleh pemegang hak cessie Euro Tanada, dimenangkan PT HMJ.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "HRME",
+   "lelang aset",
+   "public expose",
+   "Hotel Hermitage"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_HRME_E003_1a6f45ac-b228-44f2-ac57-bb15fef2f4cc-20261223115140.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-iotf-pendapatan-naik-16-utang-turun-75",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IOTF: Pendapatan Naik 16%, [Utang] Turun 75%",
+  "deck": "Materi Public Expose IOTF ungkap pendapatan 9M 2026 tumbuh 16% dan utang susut 75%, tapi beban operasional melonjak hingga memangkas laba usaha hampir separuh.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "IOTF",
+   "Public Expose",
+   "kinerja keuangan",
+   "Fox Logger"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_IOTF_E003_2356677d-3e57-42f1-b373-f69514760642-20261223110013.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "ggrm-suntik-ssat-rp100-miliar-untuk-tol-kediri-tulungagung",
+  "category": "Aksi Korporasi",
+  "title": "GGRM Suntik SSAT Rp100 Miliar untuk [Tol] Kediri-Tulungagung",
+  "deck": "Gudang Garam menyuntik modal Rp100 miliar ke anak usaha PT Surya Sapta Agung Tol untuk melanjutkan pembangunan Jalan Tol Kediri-Tulungagung.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "GGRM",
+   "Gudang Garam",
+   "Transaksi Afiliasi",
+   "Jalan Tol Kediri-Tulungagung"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GGRM_E019_4d8b1c50-c973-491e-97e5-f7850963d133-20261223105008.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "uang-beredar-melambat-ke-8-5-kredit-tumbuh-lebih-kencang",
   "category": "Moneter",
   "title": "Uang Beredar [Melambat] ke 8,5%, Kredit Tumbuh Lebih Kencang",
@@ -5114,15 +5194,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-scpi-pendapatan-2026-turun-ke-rp3-73-triliun",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SCPI: [Pendapatan] 2026 Turun ke Rp3,73 Triliun",
-  "deck": "Materi Public Expose Tahunan SCPI memperkirakan pendapatan 2026 turun jadi Rp3,73 triliun dari Rp4,12 triliun pada 2025, dengan segmen komersial anjlok 35 persen.",
+  "title": "Public Expose SCPI 21 Desember: [Delisting] Ditarget Semester I 2027",
+  "deck": "Public Expose SCPI 21 Desember mengungkap laba bersih 2026 diperkirakan turun 15 persen ke Rp248 miliar, sementara buyback Rp100.000 per saham dan rencana delisting terus berjalan.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "SCPI",
-   "Organon Pharma Indonesia",
    "Public Expose",
-   "Farmasi"
+   "Delisting",
+   "Buyback"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SCPI_E003_09db7084-7768-48d3-ab55-f785b745bc3f-20261216135903.pdf",
   "sourceLabel": "IDX"
@@ -5622,15 +5702,15 @@ var ARTICLES = [
  {
   "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
   "category": "Aksi Korporasi",
-  "title": "TUGU Alihkan Portofolio UUS ke Jasindo Syariah, [Tuntas] 31 Des 2026",
-  "deck": "OJK menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah TUGU ke PT Asuransi Jasindo Syariah, proses rampung paling lambat 31 Desember 2026.",
+  "title": "Pengalihan UUS TUGU 22 Desember: [Perjanjian] Resmi Diteken",
+  "deck": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia meneken perjanjian pengalihan Unit Usaha Syariah, proses tetap ditargetkan tuntas 31 Desember 2026.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "TUGU",
-   "asuransi syariah",
-   "pengalihan portofolio",
-   "OJK"
+   "Unit Usaha Syariah",
+   "Jasindo Syariah",
+   "Pemisahan Usaha"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TUGU_E019_d2e549d7-7854-4520-a110-91723c3ba5fb-20261215212556.pdf",
   "sourceLabel": "IDX"
@@ -6442,88 +6522,6 @@ var ARTICLES = [
    "investasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E019_ca73358a-49d9-4f12-b652-bf6365f9460a-20261215100714.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bino-turun-7-9-desember-bursa-minta-penjelasan-refloat-tertunda",
-  "category": "Aksi Korporasi",
-  "title": "BINO Turun 7% 9 Desember, Bursa Minta Penjelasan: [Refloat] Tertunda",
-  "deck": "Saham BINO turun 7 persen ke Rp93 dengan volume melonjak drastis pada 9 Desember 2026. Bursa minta penjelasan, dan rencana refloat pemegang saham utama masih tertunda.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BINO",
-   "Perma Plasindo",
-   "refloat",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c-20261215094145.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "saksi-cabut-keterangan-di-sidang-kppu-tender-pasar-ciparay",
-  "category": "Bisnis",
-  "title": "Saksi [Cabut] Keterangan di Sidang KPPU Tender Pasar Ciparay",
-  "deck": "Direktur PT Inti Karunia Alam mencabut keterangannya dalam sidang KPPU soal dugaan persekongkolan tender revitalisasi Pasar Ciparay, mengaku sempat mengikuti arahan terlapor lain.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/kemasan-produk-gudang.jpg",
-  "tags": [
-   "KPPU",
-   "Pasar Ciparay",
-   "Persekongkolan Tender",
-   "Persaingan Usaha"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/kppu-dalami-penggunaan-dokumen-perusahaan-dalam-perkara-pasar-ciparay",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kemendag-dorong-koperasi-jadi-agregator-ekspor-umkm",
-  "category": "UMKM",
-  "title": "Kemendag Dorong Koperasi Jadi [Agregator] Ekspor UMKM",
-  "deck": "Wamendag menyebut koperasi berpotensi memperluas akses pasar UMKM lewat konsolidasi produk dan ekspor digital, di tengah 222.462 koperasi aktif yang mayoritas berskala mikro.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/kemendag-dorong-koperasi-jadi-agregator-ekspor-umkm.jpg",
-  "imageV": "mxo3krel",
-  "tags": [
-   "koperasi",
-   "UMKM",
-   "ekspor",
-   "Kemendag"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/koperasi-berpotensi-ambil-peran-lebih-besar-dalam-perdagangan-domestik-dan-global",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "csis-anak-usaha-ubah-anggaran-dasar-izinkan-dividen-interim",
-  "category": "Aksi Korporasi",
-  "title": "CSIS: Anak Usaha Ubah Anggaran Dasar, [Izinkan] Dividen Interim",
-  "deck": "Entitas anak CSIS, Bogorindo Cemerlang, mengubah nilai nominal saham, klasifikasi saham, dan aturan dividen interim setelah disahkan Kemenkumham 14 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CSIS",
-   "Bogorindo Cemerlang",
-   "anggaran dasar",
-   "dividen interim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b-20261215073856.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "smra-sulisman-graha-tambah-183-66-juta-saham-suara-jadi-6-63",
-  "category": "Aksi Korporasi",
-  "title": "SMRA: Sulisman Graha [Tambah] 183,66 Juta Saham, Suara Jadi 6,63%",
-  "deck": "Sulisman Graha membeli 183,66 juta saham SMRA pada 9-14 Desember 2026, menaikkan hak suaranya dari 5,52% menjadi 6,63%.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SMRA",
-   "Summarecon Agung",
-   "kepemilikan saham",
-   "pemegang saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-1273-00.pdf-0.pdf",
   "sourceLabel": "IDX"
  }
 ];

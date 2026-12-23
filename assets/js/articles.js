@@ -3,6 +3,158 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose ZINC 30 Desember: [Rugi] Melebar ke Rp186,4 M",
+  "deck": "Materi public expose 2026 ZINC menunjukkan penjualan 9M26 naik ke Rp106 miliar, namun rugi bersih melebar ke Rp186,4 miliar dan ekuitas tergerus ke Rp175,5 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T13:00:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ZINC_E003_0a6c2628-3d2c-4243-bd1b-668093cd40b8-20261223130045.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ZINC",
+  "tags": [
+   "ZINC",
+   "Kapuas Prima Coal",
+   "Public Expose",
+   "Smelter"
+  ],
+  "body": [
+   "PT Kapuas Prima Coal Tbk (ZINC) menyampaikan materi public expose tahunan 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026, menyusul rencana penyelenggaraan acara tersebut yang sebelumnya diberitahukan melalui surat tertanggal 22 Desember 2026. Berdasarkan nama berkas yang dilampirkan, agenda public expose dijadwalkan berlangsung pada 30 Desember 2026. Materi tersebut memaparkan kinerja keuangan kuartal ketiga 2026 serta perkembangan dua proyek smelter milik perusahaan.",
+   "Pada sembilan bulan pertama 2026, ZINC membukukan penjualan Rp106 miliar, naik 106 persen dibanding periode sama tahun sebelumnya. Laba kotor berbalik menjadi Rp17,2 miliar, dari sebelumnya rugi kotor Rp68,7 miliar, dan rugi usaha menyempit dari Rp93,5 miliar menjadi Rp37,8 miliar. Namun rugi bersih justru melebar, dari Rp162,8 miliar di sembilan bulan pertama 2025 menjadi Rp186,4 miliar pada periode yang sama tahun ini. Di sisi neraca, total aset perusahaan turun tipis dari Rp2.347,7 miliar menjadi Rp2.289,0 miliar, total liabilitas naik dari Rp1.895,9 miliar menjadi Rp2.113,5 miliar, sementara ekuitas anjlok dari Rp451,9 miliar menjadi Rp175,5 miliar.",
+   "Materi itu juga memuat progres dua proyek hilirisasi. Smelter timbal milik PT Kapuas Prima Citra sudah rampung 100 persen, dengan kapasitas input 40.000 ton konsentrat timbal dan kapasitas output 20.000 ton bullion berkadar 99,50 persen memakai teknologi pirometalurgi, dengan total investasi US$15 juta, dan ditargetkan mulai berproduksi pada akhir 2026. Sementara smelter seng milik PT Kobar Lamandau Mineral sudah mencapai progres pembangunan 93,004 persen per kuartal III 2025, dengan kapasitas input 81.546 ton konsentrat seng dan output 30.000 ton ingot berkadar 99,99 persen memakai teknologi hidrometalurgi, dengan total investasi US$68 juta. Perusahaan juga mencatat jumlah saham beredar sebanyak 25.250.000.000 lembar per 31 Oktober 2026, dengan 29,5 persen di antaranya dipegang publik."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting molten metal flow at a lead smelting furnace inside an industrial plant, orange glow",
+  "takeaway": "Materi ini condong negatif karena kerugian bersih makin membesar dan modal pemegang saham tergerus habis dalam setahun, meski penjualan dan margin kotor membaik. Yang paling perlu dicermati adalah ekuitas, yaitu selisih antara total aset dan total utang perusahaan yang mencerminkan kekayaan bersih pemegang saham, karena angka itu anjlok dari Rp451,9 miliar menjadi Rp175,5 miliar dalam setahun sementara total utangnya justru naik ke Rp2.113,5 miliar, sehingga bantalan perusahaan untuk menyerap kerugian berikutnya kian tipis. Penjualan yang naik 106 persen dan rugi usaha yang menyempit sebenarnya kabar baik, tapi tidak cukup menutup beban lain yang membuat rugi bersih tetap melebar ke Rp186,4 miliar. Yang perlu dipantau selanjutnya adalah apakah smelter timbal milik PT Kapuas Prima Citra, yang progres pembangunannya sudah 100 persen, benar-benar mulai berproduksi pada akhir 2026 seperti ditargetkan perusahaan, karena itu yang diharapkan mendongkrak pendapatan dan menahan laju kerugian.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "life-jawab-bursa-free-float-dikaji-pengendali-msi-ganti-nama",
+  "category": "Aksi Korporasi",
+  "title": "LIFE Jawab Bursa: [Free Float] Dikaji, Pengendali MSI Ganti Nama",
+  "deck": "LIFE menjawab permintaan penjelasan BEI soal volatilitas sahamnya: syarat free float masih dikaji, pengendali MSI ganti nama efektif April 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T12:18:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_LIFE_E023A_51336902-8f23-404e-a609-ec7e30c2cb62-20261223121827.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LIFE",
+  "tags": [
+   "LIFE",
+   "Free Float",
+   "MSIG Life",
+   "Pemegang Saham Pengendali"
+  ],
+  "body": [
+   "PT MSIG Life Insurance Indonesia Tbk (LIFE) menjawab surat Bursa Efek Indonesia No. S-15997/BEI.PP3/12-2026 tanggal 21 Desember 2026 yang meminta penjelasan atas volatilitas transaksi saham LIFE. Dalam surat balasan bernomor 076/MSL-CSEC/XII/2026 tertanggal 23 Desember 2026 yang ditandatangani Deputy President Director Tomoyuki Monden, perseroan menyatakan tidak memiliki informasi atau fakta material yang dapat memengaruhi harga saham sesuai POJK 31/2015 maupun Peraturan Bursa I-E, serta tidak ada kejadian penting lain yang belum diungkapkan ke publik. Perseroan juga menegaskan tidak ada aktivitas perubahan kepemilikan atau penjaminan saham oleh pemegang saham tertentu sesuai POJK 11/2017.",
+   "Soal rencana aksi korporasi, LIFE mengungkapkan masih mengkaji beberapa opsi untuk memenuhi ketentuan minimum free float atau porsi saham yang beredar bebas di publik, sebagaimana sudah disinggung dalam Paparan Publik 27 Oktober 2026. Perseroan belum memutuskan opsi mana yang akan diambil dan akan mengumumkan langkah terbaiknya dalam waktu dekat. Terpisah, proses pemisahan Unit Usaha Syariah ke PT MSIG Sharia Life Insurance Indonesia sudah mendapat persetujuan Otoritas Jasa Keuangan melalui surat No. S-1115/PD.11/2026 tanggal 2 September 2026 dan sudah diumumkan sebelumnya, serta tidak berdampak pada pencatatan saham LIFE di bursa.",
+   "Mengenai rencana pemegang saham utama, LIFE menyatakan telah mengonfirmasi langsung ke pengendalinya, Mitsui Sumitomo Insurance Co., Ltd. (MSI), yang menggenggam 80 persen saham LIFE. MSI akan berganti nama menjadi Mitsui Sumitomo Aioi Insurance Company, Limited, efektif direncanakan pada 1 April 2027, menyusul merger MSI dengan Aioi Nissay Dowa Insurance Co., Ltd. LIFE menegaskan perubahan nama itu adalah aksi korporasi di level pemegang saham, bukan di level perseroan, dan tidak mengubah persentase kepemilikan MSI di LIFE, status badan hukum MSI, maupun pengendalian langsung atau tidak langsung serta pemilik manfaat akhir perseroan."
+  ],
+  "fotoAdegan": "Office workers reviewing stacks of paperwork at a glass-walled high-rise office in Jakarta's financial district, afternoon light.",
+  "takeaway": "Laporan ini netral bagi LIFE: tidak ada keputusan baru yang diambil, hanya pengakuan bahwa dua agenda masih berjalan tanpa kepastian arah. Yang tersentuh adalah struktur pemegang saham publik, yakni porsi saham LIFE yang beredar bebas di luar pengendali, karena bursa mewajibkan batas minimum free float dan opsi yang sedang dikaji bisa saja berupa penambahan saham baru yang membuat porsi kepemilikan lama, termasuk milik investor publik, ikut terdilusi atau berkurang proporsinya. Pergantian nama Mitsui Sumitomo Insurance menjadi Mitsui Sumitomo Aioi Insurance akibat merger dengan Aioi Nissay Dowa tidak mengubah porsi 80 persen kepemilikannya di LIFE maupun siapa pengendali akhirnya, jadi dampaknya ke LIFE sendiri minim. Yang perlu dipantau adalah opsi konkret yang akan diumumkan LIFE untuk memenuhi syarat free float, serta tanggal efektif pergantian nama MSI pada 1 April 2027 yang menandai rampungnya merger di level induk usaha.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2027-04-01",
+    "acara": "Efektif pergantian nama pemegang saham pengendali MSI"
+   }
+  ]
+ },
+ {
+  "slug": "lelang-hrme-hotel-hermitage-jakarta-dimenangkan-pt-hmj",
+  "category": "Aksi Korporasi",
+  "title": "Lelang HRME: Hotel Hermitage Jakarta [Dimenangkan] PT HMJ",
+  "deck": "Materi Public Expose HRME ungkap Hotel The Hermitage Jakarta disita lelang oleh pemegang hak cessie Euro Tanada, dimenangkan PT HMJ.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T11:51:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_HRME_E003_1a6f45ac-b228-44f2-ac57-bb15fef2f4cc-20261223115140.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "HRME",
+  "tags": [
+   "HRME",
+   "lelang aset",
+   "public expose",
+   "Hotel Hermitage"
+  ],
+  "body": [
+   "PT Menteng Heritage Realty Tbk (HRME) menyampaikan materi Public Expose Tahunan 2026 yang akan digelar 30 Desember 2026. Di luar agenda rutin itu, materi tersebut memuat rangkaian aksi korporasi sepanjang tahun, termasuk eksekusi lelang atas aset Hotel The Hermitage Jakarta di Jalan Cilacap No. 4, Menteng, Jakarta Pusat. Lelang dilaksanakan KPKNL Jakarta V atas permohonan Euro Tanada selaku pemegang hak cessie, dan berdasarkan Risalah Lelang Nomor 148/07.05/2026-01, PT HMJ ditetapkan sebagai pemenang.",
+   "Setelah lelang itu, Perseroan menjalin kerja sama dengan PT HMJ untuk pengelolaan Hotel The Hermitage Jakarta agar operasional hotel tetap berjalan. Materi yang sama juga mengungkap divestasi 3 set aset tug and barges milik entitas anak PT Global Samudra Nusantara (GSN), yang dipicu terbatasnya kuota RKAB batu bara dan usia aset yang sudah tua. Selain itu, pada 9 November 2026, PT Wijaya Wisesa Realty dan PT Twin Investment selaku penjual menandatangani Perjanjian Pengikatan Jual Beli Saham (PPJBS) dengan PT Properti International Development sebagai calon pembeli, terkait rencana pengalihan saham di entitas anak Perseroan.",
+   "Dari sisi keuangan, pendapatan Januari-September 2026 turun menjadi Rp65,07 miliar dari Rp74,15 miliar setahun sebelumnya, dengan penurunan terdalam di segmen GSN yang anjlok 64 persen menjadi Rp6,16 miliar akibat tekanan bisnis tug and barges. Rugi bersih periode berjalan melonjak menjadi Rp294,59 miliar dari Rp5,70 miliar, terutama didorong beban lain-lain senilai Rp280,36 miliar. Total aset turun tajam dari Rp826,56 miliar menjadi Rp293,64 miliar, dengan aset tetap anjlok dari Rp578,18 miliar menjadi Rp52,02 miliar, sejalan dengan hilangnya aset hotel dari neraca akibat lelang."
+  ],
+  "fotoAdegan": "A grand but quiet hotel entrance with glass doors and marble steps in central Jakarta, soft morning light, no people visible.",
+  "takeaway": "Laporan ini jelas negatif bagi HRME: aset hotel utamanya, The Hermitage Jakarta, lepas dari neraca lewat lelang paksa oleh kreditur pemegang hak cessie, dan Perseroan kini berubah posisi dari pemilik menjadi mitra pengelola lewat kerja sama dengan PT HMJ, pemenang lelang. Pos yang paling tersentuh adalah aset tetap, yang anjlok dari Rp578,18 miliar menjadi Rp52,02 miliar, sejalan dengan ekuitas atau kekayaan bersih pemegang saham yang susut hampir separuh, dari Rp546,94 miliar menjadi Rp252,54 miliar, akibat rugi bersih yang melonjak ke Rp294,59 miliar dan sebagian besar berasal dari beban lain-lain Rp280,36 miliar, pos yang biasanya mencerminkan selisih antara nilai buku aset yang dilepas dengan harga jual atau nilai lelangnya. Yang perlu dipantau berikutnya adalah paparan publik tahunan pada 30 Desember 2026, saat manajemen dijadwalkan menjelaskan langkah lanjutan, termasuk kelanjutan perjanjian pengikatan jual beli saham anak usaha yang diteken 9 November 2026 dengan PT Properti International Development.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 PT Menteng Heritage Realty"
+   }
+  ]
+ },
+ {
+  "slug": "public-expose-iotf-pendapatan-naik-16-utang-turun-75",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose IOTF: Pendapatan Naik 16%, [Utang] Turun 75%",
+  "deck": "Materi Public Expose IOTF ungkap pendapatan 9M 2026 tumbuh 16% dan utang susut 75%, tapi beban operasional melonjak hingga memangkas laba usaha hampir separuh.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T11:00:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_IOTF_E003_2356677d-3e57-42f1-b373-f69514760642-20261223110013.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "IOTF",
+  "tags": [
+   "IOTF",
+   "Public Expose",
+   "kinerja keuangan",
+   "Fox Logger"
+  ],
+  "body": [
+   "PT Sumber Sinergi Makmur Tbk (IOTF), pemilik merek Fox Logger, menyampaikan materi Public Expose Tahunan 2026 pada 23 Desember 2026, merujuk pada rencana yang sudah diumumkan lewat surat tanggal 14 Desember 2026. Dalam materi itu, manajemen memaparkan kinerja keuangan perseroan hingga September 2026 (9M 2026): pendapatan tumbuh hampir 16 persen dibanding periode yang sama tahun sebelumnya, didorong permintaan GPS tracker dari sektor logistik korporat dan penyewaan kendaraan. Laba kotor tumbuh lebih cepat, 17,11 persen, yang berarti perseroan masih bisa menjaga efisiensi produksi di tengah tekanan kurs dolar AS dan kenaikan harga komponen elektronik.",
+   "Namun beban usaha melonjak 24,64 persen menjadi Rp20,56 miliar, seiring ekspansi bisnis dan investasi transformasi berbasis kecerdasan buatan (AI) di internal perseroan. Kenaikan beban ini membuat laba usaha turun hampir separuh dibanding periode sebelumnya. Di sisi neraca, total liabilitas turun tajam 75,56 persen dari Rp24,35 miliar menjadi Rp5,95 miliar, terutama karena pelunasan utang bank. Total ekuitas relatif stabil di kisaran Rp156,86 miliar, naik tipis 0,22 persen, sehingga sebagian besar aset perseroan kini dibiayai modal sendiri, bukan utang.",
+   "Dari sisi arus kas, penerimaan dari pelanggan naik menjadi Rp51,29 miliar, tetapi pembayaran kas ke pemasok melonjak menjadi Rp46,05 miliar dari sebelumnya Rp5,95 miliar pada 9M 2025, karena manajemen memilih membeli persediaan dalam jumlah besar di awal tahun untuk mengantisipasi kenaikan kurs. Akibatnya, arus kas dari kegiatan operasi minus Rp12,40 miliar. Perseroan juga membayar pokok pinjaman bank Rp15,79 miliar tanpa menarik pinjaman baru. Kombinasi keduanya menggerus kas bersih Rp28,06 miliar, sehingga posisi kas dan setara kas per 30 September 2026 tersisa Rp2,60 miliar.",
+   "Manajemen menyatakan lonjakan beban operasional ini diharapkan bersifat sementara dan tidak akan menekan margin bersih pada kuartal maupun tahun berikutnya, sembari terus mengembangkan fitur berbasis AI seperti deteksi kantuk pengemudi dan perawatan prediktif kendaraan untuk mendongkrak margin pendapatan ke depan."
+  ],
+  "fotoAdegan": "A technician installing a compact GPS tracking device under a delivery van's dashboard inside an auto workshop, daylight",
+  "takeaway": "Laporan ini condong negatif bagi fundamental IOTF: meski pendapatan dan laba kotor tumbuh dua digit, beban operasional yang melonjak hingga memangkas laba usaha hampir separuh, ditambah arus kas operasi yang minus Rp12,40 miliar, membuat kas perseroan menipis ke hanya Rp2,60 miliar per akhir September 2026. Ada tiga pos yang tersentuh di sini: beban operasional (biaya menjalankan usaha sehari-hari di luar produksi, seperti gaji dan pemasaran, yang kalau naik lebih cepat dari laba kotor langsung menggerus untung bersih), arus kas operasi (uang tunai yang benar-benar keluar masuk dari kegiatan usaha, beda dari laba di atas kertas yang bisa terlihat bagus meski kasnya seret), dan total liabilitas alias utang (turun tajam 75,56 persen berkat pelunasan pinjaman bank, yang baik karena mengurangi beban bunga ke depan dan membuat struktur modal makin kokoh karena hampir seluruh aset kini dibiayai modal sendiri). Yang perlu dipantau pemegang saham selanjutnya adalah apakah lonjakan beban operasional ini benar-benar sementara seperti diklaim manajemen, dan apakah kas yang kini tersisa Rp2,60 miliar cukup menopang operasional sampai laporan keuangan kuartal berikutnya terbit.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "ggrm-suntik-ssat-rp100-miliar-untuk-tol-kediri-tulungagung",
+  "category": "Aksi Korporasi",
+  "title": "GGRM Suntik SSAT Rp100 Miliar untuk [Tol] Kediri-Tulungagung",
+  "deck": "Gudang Garam menyuntik modal Rp100 miliar ke anak usaha PT Surya Sapta Agung Tol untuk melanjutkan pembangunan Jalan Tol Kediri-Tulungagung.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T10:50:07",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GGRM_E019_4d8b1c50-c973-491e-97e5-f7850963d133-20261223105008.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "GGRM",
+  "tags": [
+   "GGRM",
+   "Gudang Garam",
+   "Transaksi Afiliasi",
+   "Jalan Tol Kediri-Tulungagung"
+  ],
+  "body": [
+   "Gudang Garam Tbk (GGRM) melaporkan transaksi afiliasi berupa pengambilan 100.000 saham baru yang diterbitkan PT Surya Sapta Agung Tol (SSAT), anak usaha yang 99,99 persen sahamnya dimiliki langsung oleh GGRM. Perseroan menyetor tambahan modal sebesar Rp100 miliar, sehingga modal ditempatkan dan disetor SSAT naik dari Rp3,5 triliun menjadi Rp3,6 triliun. Modal dasar SSAT juga dinaikkan, dari Rp3,5 triliun menjadi Rp4 triliun.",
+   "Setelah transaksi ini, GGRM tercatat memiliki 3.599.999 saham SSAT senilai Rp3.599.999.000.000, sementara satu saham sisanya senilai Rp1 juta dipegang oleh PT Suryaduta Investama. Dasar perubahan modal ini adalah Keputusan Pemegang Saham di Luar Rapat Umum Pemegang Saham (keputusan sirkuler) SSAT tertanggal 23 Desember 2026, yang rencananya akan dituangkan dalam akta notaris.",
+   "GGRM menyebut dana tambahan ini digunakan untuk mendukung kelanjutan pembangunan proyek Jalan Tol Kediri-Tulungagung di Jawa Timur, yang dibangun perseroan melalui SSAT. Transaksi ini dilaporkan ke Otoritas Jasa Keuangan berdasarkan Pasal 6 ayat 2 POJK 42/POJK.04/2020 tentang Transaksi Afiliasi, yang menurut perseroan hanya mewajibkan pelaporan tanpa memerlukan persetujuan RUPS. Laporan ditandatangani oleh Heru Budiman selaku Corporate Secretary GGRM."
+  ],
+  "fotoAdegan": "Construction crew paving an elevated toll road section through green rice fields in East Java, overcast daylight",
+  "takeaway": "Transaksi ini netral bagi GGRM, karena merupakan suntikan modal rutin ke anak usaha yang memang sudah dikuasai penuh (99,99 persen), nilainya Rp100 miliar relatif kecil dibanding skala bisnis GGRM, dan tidak mengubah kendali atau mendatangkan pihak baru. Dampaknya terutama pada arus kas, yaitu uang tunai yang keluar masuk atau keluar dari kas perusahaan, karena GGRM mengeluarkan Rp100 miliar sebagai setoran modal sementara nilai investasinya pada SSAT bertambah sebesar itu juga, sehingga secara konsolidasi hanya memindahkan dana dari kas ke proyek infrastruktur jalan tol, bukan mengurangi kekayaan Grup. Yang perlu dipantau selanjutnya adalah realisasi akta notaris atas keputusan sirkuler ini, progres fisik pembangunan Jalan Tol Kediri-Tulungagung, serta kemungkinan GGRM perlu menyuntik modal lagi mengingat modal dasar SSAT sudah dinaikkan ke Rp4 triliun sementara modal yang baru disetor masih Rp3,6 triliun.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Transaksi Afiliasi Dalam Rangka Penambahan Modal PT Surya Sapta Agung Tol"
+ },
+ {
   "slug": "uang-beredar-melambat-ke-8-5-kredit-tumbuh-lebih-kencang",
   "category": "Moneter",
   "title": "Uang Beredar [Melambat] ke 8,5%, Kredit Tumbuh Lebih Kencang",
@@ -10126,8 +10278,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-scpi-pendapatan-2026-turun-ke-rp3-73-triliun",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SCPI: [Pendapatan] 2026 Turun ke Rp3,73 Triliun",
-  "deck": "Materi Public Expose Tahunan SCPI memperkirakan pendapatan 2026 turun jadi Rp3,73 triliun dari Rp4,12 triliun pada 2025, dengan segmen komersial anjlok 35 persen.",
+  "title": "Public Expose SCPI 21 Desember: [Delisting] Ditarget Semester I 2027",
+  "deck": "Public Expose SCPI 21 Desember mengungkap laba bersih 2026 diperkirakan turun 15 persen ke Rp248 miliar, sementara buyback Rp100.000 per saham dan rencana delisting terus berjalan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T13:59:01",
@@ -10136,26 +10288,40 @@ var ARTICLES = [
   "emiten": "SCPI",
   "tags": [
    "SCPI",
-   "Organon Pharma Indonesia",
    "Public Expose",
-   "Farmasi"
+   "Delisting",
+   "Buyback"
   ],
   "body": [
-   "PT Organon Pharma Indonesia Tbk (SCPI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang pelaksanaan paparan publik pada 21 Desember 2026. Dalam materi tersebut, perusahaan memperkirakan pendapatan tahun 2026 turun menjadi sekitar Rp3,73 triliun, dari Rp4,12 triliun pada 2025. Penurunan terjadi di kedua segmen usaha: segmen manufaktur diperkirakan turun dari Rp3,24 triliun menjadi Rp3,16 triliun, sementara segmen komersial anjlok dari Rp881 miliar menjadi Rp570 miliar, atau turun sekitar 35 persen.",
-   "Manajemen Organon menyebut sejumlah tantangan sepanjang 2026, antara lain lonjakan biaya bahan bakar dan bahan baku plastik impor akibat konflik di Timur Tengah, kenaikan pajak air tanah, serta musim kemarau panjang. Di pasar domestik, perusahaan juga menghadapi tekanan harga dari rumah sakit dan ekspansi produsen obat generik berbiaya rendah, ditambah aturan Tingkat Komponen Dalam Negeri yang membatasi daya saing perusahaan multinasional di sektor publik. Sebagai respons, Organon mengamankan pasokan bahan baku impor beberapa bulan di muka, mengoptimalkan jadwal produksi untuk efisiensi energi, dan menjajaki lokalisasi sebagian bahan baku agar rantai pasoknya lebih tahan gangguan.",
-   "Materi tersebut juga menegaskan peran pabrik Organon di Pandaan, Jawa Timur, sebagai satu-satunya fasilitas manufaktur milik Organon di kawasan Asia Pasifik, yang juga mengekspor produk jadi ke Australia, Selandia Baru, Korea Selatan, Malaysia, Hong Kong, Singapura, Filipina, Thailand, dan Taiwan. Susunan pengurus yang dipaparkan tidak berubah, dengan Daniel sebagai Presiden Direktur, Andreas Daugaard Joergensen sebagai Presiden Komisaris, dan Arie Noviandari sebagai Sekretaris Perusahaan yang menandatangani surat penyampaian materi ini."
+   "PT Organon Pharma Indonesia Tbk (SCPI) resmi melaporkan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menyusul pelaksanaan paparan publik pada 21 Desember 2026 yang dihadiri 91 peserta publik. Dalam sesi tanya jawab, manajemen mengonfirmasi bahwa pendapatan 2026 diperkirakan turun 9 persen menjadi Rp3,73 triliun, sementara laba bersih diperkirakan turun lebih dalam, 15 persen, menjadi Rp248 miliar. Manajemen menjelaskan penurunan laba yang lebih tajam itu terjadi karena penjualan kepada pihak ketiga memiliki komponen biaya yang tidak ikut turun sebanding dengan turunnya pendapatan.",
+   "Pada kesempatan yang sama, manajemen menegaskan rencana go private dan delisting dari Bursa Efek Indonesia tetap berjalan, dengan proses yang diharapkan rampung pada semester pertama 2027. Perusahaan beralasan saham yang beredar di publik (free float) SCPI hanya sekitar 1,2 persen sejak era masih bernama Merck Sharp & Dohme, sedangkan sekitar 98,8 persen sisanya dimiliki perusahaan induk, sehingga delisting dinilai wajar. Sebagai bagian dari proses itu, Perseroan sedang menjalankan buyback saham tahap pertama pada harga Rp100.000 per lembar sejak 14 Desember 2026 hingga 12 Januari 2027, jauh di atas harga saham terakhir sebelum suspensi yang sekitar Rp29.000 per lembar. Manajemen menyebut respons pemegang saham publik sejauh ini cukup baik, dan jika masih ada saham yang belum dibeli kembali, buyback tahap kedua akan menyusul.",
+   "Perkiraan penurunan kinerja ini sejalan dengan materi yang disampaikan sebelum acara: segmen manufaktur diperkirakan turun dari Rp3,24 triliun menjadi Rp3,16 triliun, sedangkan segmen komersial yang menjual langsung ke rumah sakit dan apotek anjlok dari Rp881 miliar menjadi Rp570 miliar, turun sekitar 35 persen. Manajemen mengaitkan tekanan ini dengan kendala geopolitik yang menaikkan biaya bahan baku impor, kenaikan pajak air tanah, musim kemarau panjang, tekanan harga dari rumah sakit, persaingan obat generik, serta aturan Tingkat Komponen Dalam Negeri yang membatasi daya saing di sektor publik. Fluktuasi penjualan ke pihak ketiga juga disebut terkait proyek pengadaan vaksin pemerintah pada 2025 yang tidak berulang di 2026.",
+   "Untuk 2027, manajemen memperkirakan bisnis masih dalam tren pertumbuhan dengan target kenaikan 5 sampai 7 persen apabila tidak ada kendala geopolitik signifikan, dan menyebut perencanaan kuartal pertama 2027 masih sesuai target. Perseroan menyatakan proses delisting tidak akan mengubah komitmen operasional, baik di sisi manufaktur maupun komersial, di Indonesia."
   ],
   "fotoAdegan": "Workers in sterile uniforms monitoring pharmaceutical packaging machinery inside a factory production hall in East Java, Indonesia",
-  "takeaway": "Laporan ini condong negatif bagi Organon Pharma Indonesia, sebab materi paparan publiknya sendiri memperlihatkan perkiraan pendapatan 2026 turun sekitar 9,5 persen dibanding 2025, dengan segmen komersial anjlok hingga 35 persen. Angka yang disorot di sini adalah pendapatan per segmen usaha, yaitu manufaktur (penjualan produk untuk pasar ekspor dan domestik) dan komersial (penjualan langsung ke rumah sakit serta apotek di Indonesia); pasar memperhatikannya karena penurunan tajam di segmen komersial, tempat Organon bersaing langsung dengan obat generik dan tertekan permintaan diskon dari rumah sakit, bisa jadi sinyal awal sebelum laporan keuangan resmi tahun buku 2026 terbit. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 21 Desember 2026, saat manajemen biasanya membuka sesi tanya jawab soal penyebab turunnya segmen komersial, serta laporan keuangan audit tahun buku 2026 yang akan mengonfirmasi apakah tren penurunan ini bertahan atau membaik pada kuartal terakhir.",
+  "takeaway": "Laporan hasil Public Expose ini condong negatif bagi fundamental Organon Pharma Indonesia, sebab angka yang baru diungkap menunjukkan laba bersih 2026 turun 15 persen ke Rp248 miliar, lebih dalam dari penurunan pendapatan yang hanya 9 persen, artinya margin keuntungan ikut tertekan, bukan cuma omzetnya yang turun. Sorotan lain ada pada buyback saham Rp100.000 per lembar yang memakai kas perusahaan dan akan mengurangi jumlah saham beredar, sehingga ekuitas Organon berkurang meski laba per saham bagi pemegang yang tersisa bisa naik secara teknis karena jumlah sahamnya menyusut. Perlu dicatat, free float publik SCPI memang sudah sangat kecil, sekitar 1,2 persen, sehingga rencana delisting yang sedang berjalan lebih soal restrukturisasi kepemilikan ketimbang sinyal baru soal performa bisnis. Yang perlu dipantau berikutnya adalah berakhirnya periode buyback tahap pertama pada 12 Januari 2027, kemungkinan buyback tahap kedua jika masih ada saham tersisa, serta apakah target pertumbuhan 5 sampai 7 persen di 2027 dan klaim kinerja kuartal pertama yang disebut masih on track benar-benar terwujud.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-21",
-    "acara": "Pelaksanaan Public Expose Tahunan 2026"
+    "tanggal": "2026-12-14",
+    "acara": "Mulai periode buyback saham tahap pertama"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Berakhir periode buyback saham tahap pertama"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T10:44:46",
+    "ringkas": "Hasil Public Expose SCPI mengungkap laba bersih 2026 turun 15 persen jadi Rp248 miliar dan menegaskan rencana delisting ditarget rampung semester I 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SCPI_E003_b2dd50b1-17bc-4e25-b585-6b154c07f234-20261223104449.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T10:44:46"
  },
  {
   "slug": "rupslb-mpow-dijadwalkan-27-januari-2027-pemanggilan-4-januari",
@@ -11056,8 +11222,8 @@ var ARTICLES = [
  {
   "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
   "category": "Aksi Korporasi",
-  "title": "TUGU Alihkan Portofolio UUS ke Jasindo Syariah, [Tuntas] 31 Des 2026",
-  "deck": "OJK menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah TUGU ke PT Asuransi Jasindo Syariah, proses rampung paling lambat 31 Desember 2026.",
+  "title": "Pengalihan UUS TUGU 22 Desember: [Perjanjian] Resmi Diteken",
+  "deck": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia meneken perjanjian pengalihan Unit Usaha Syariah, proses tetap ditargetkan tuntas 31 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T21:25:54",
@@ -11066,17 +11232,17 @@ var ARTICLES = [
   "emiten": "TUGU",
   "tags": [
    "TUGU",
-   "asuransi syariah",
-   "pengalihan portofolio",
-   "OJK"
+   "Unit Usaha Syariah",
+   "Jasindo Syariah",
+   "Pemisahan Usaha"
   ],
   "body": [
-   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) melaporkan bahwa Otoritas Jasa Keuangan (OJK) telah menyetujui pengalihan portofolio kepesertaan Unit Usaha Syariah (UUS) Tugu Insurance kepada PT Asuransi Jasindo Syariah. Persetujuan itu tertuang dalam surat OJK Nomor S-183/PD.1/2026 tanggal 15 Desember 2026, dan proses pengalihan ditargetkan selesai paling lambat 31 Desember 2026 sesuai batas waktu yang ditetapkan regulator.",
-   "Langkah ini merupakan kelanjutan dari penyesuaian Rencana Kerja dan Pengembangan Usaha Syariah (RKPUS) UUS Tugu Insurance yang sudah disetujui dalam Rapat Umum Pemegang Saham (RUPS) pada 29 September 2026, lengkap dengan rencana pengalihan portofolionya. OJK sebelumnya juga telah menyetujui rencana pengalihan tersebut melalui surat Nomor S-1267/PD.11/2026 tanggal 19 Oktober 2026, yang dipublikasikan ke publik pada 27 Oktober 2026. Dengan persetujuan terbaru ini, seluruh tahapan regulator untuk pemindahan polis nasabah syariah dari TUGU ke Jasindo Syariah sudah lengkap.",
-   "Dalam laporannya ke Bursa Efek Indonesia, TUGU menyatakan dampak kejadian ini adalah berpindahnya portofolio kepesertaan UUS Tugu Insurance ke PT Asuransi Jasindo Syariah. Laporan ditandatangani oleh Corporate Secretary TUGU, Dudi Subekti, tanpa menyebut nilai transaksi atau jumlah polis yang dipindahkan."
+   "PT Asuransi Tugu Pratama Indonesia Tbk (TUGU) melaporkan bahwa pada 22 Desember 2026 telah dilakukan penandatanganan Perjanjian Pengalihan Unit Usaha Syariah (UUS) untuk Asuransi Umum Syariah, bersandi Project Cairo. Perjanjian ini diteken oleh tiga pihak, yaitu Tugu Insurance, PT Asuransi Jasindo Syariah, dan PT BRI Asuransi Indonesia yang baru disebut dalam laporan ini.",
+   "Penandatanganan tersebut menindaklanjuti dua persetujuan OJK yang sudah dikantongi TUGU, yaitu persetujuan atas penyesuaian Rencana Kerja Pemisahan Unit Usaha Syariah (RKPUS) melalui surat Nomor S-1267/PD.11/2026 tanggal 19 Oktober 2026, dan persetujuan pengalihan portofolio kepesertaan melalui surat Nomor S-183/PD.1/2026 tanggal 15 Desember 2026. Rencana pemisahan unit syariah ini sendiri sudah disetujui dalam RUPS TUGU pada 29 September 2026.",
+   "TUGU menyatakan dampak dari kejadian ini adalah berpindahnya portofolio kepesertaan UUS Tugu Insurance kepada PT Asuransi Jasindo Syariah. Perusahaan belum mengungkap nilai transaksi atau jumlah polis yang dipindahkan. Batas waktu penyelesaian seluruh proses pengalihan tetap mengikuti tenggat yang ditetapkan OJK, yaitu paling lambat 31 Desember 2026. Laporan ditandatangani oleh Corporate Secretary TUGU, Dudi Subekti."
   ],
   "fotoAdegan": "Insurance office clerks discussing paperwork folders at a tidy desk, soft afternoon light through window blinds",
-  "takeaway": "Laporan ini netral bagi TUGU karena isinya hanya menandai tahap administratif terakhir dari proses pemisahan unit syariah yang sudah disetujui sejak September, tanpa ada angka premi, jumlah polis, atau nilai transaksi baru yang diungkap. Pengalihan portofolio kepesertaan semacam ini tidak langsung menyentuh pos seperti ekuitas atau arus kas TUGU, karena yang berpindah adalah kumpulan polis nasabah syariah ke Jasindo Syariah, bukan aset modal atau kas perusahaan induk. Yang perlu dicermati adalah apakah proses ini benar rampung sebelum tenggat 31 Desember 2026 yang ditetapkan OJK, karena keterlambatan berarti TUGU meleset dari jadwal yang sudah disetujui regulator sendiri.",
+  "takeaway": "Laporan ini netral bagi TUGU karena isinya hanya menandai formalitas penandatanganan perjanjian sesuai rencana pemisahan unit syariah yang sudah disetujui sejak September, tanpa angka premi, jumlah polis, atau nilai transaksi baru yang diungkap ke publik. Pengalihan portofolio kepesertaan semacam ini tidak langsung menyentuh ekuitas atau arus kas TUGU sebagai induk, karena yang berpindah adalah kumpulan polis nasabah syariah ke Jasindo Syariah, bukan aset modal atau kas perusahaan. Masuknya PT BRI Asuransi Indonesia sebagai pihak ketiga dalam perjanjian ini juga belum dijelaskan perannya secara rinci oleh TUGU. Yang perlu dipantau berikutnya adalah apakah proses pengalihan portofolio ini benar tuntas sebelum tenggat 31 Desember 2026 yang sudah ditetapkan OJK sejak awal.",
   "sentimen": "netral",
   "peristiwa": "akuisisi",
   "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan",
@@ -11085,7 +11251,16 @@ var ARTICLES = [
     "tanggal": "2026-12-31",
     "acara": "Batas akhir penyelesaian pengalihan portofolio UUS ke Jasindo Syariah"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T11:47:55",
+    "ringkas": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia teken perjanjian pengalihan UUS pada 22 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TUGU_E019_6af00eca-ed65-4fa4-a758-b69d69228b04-20261223114757.pdf",
+    "judulIdx": "Penggabungan usaha, pemisahan usaha, peleburan usaha, atau pembentukan usaha patungan"
+   }
+  ],
+  "diperbarui": "2026-12-23T11:47:55"
  },
  {
   "slug": "bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026",
@@ -60024,8 +60199,8 @@ var ARTICLES = [
  {
   "slug": "rupst-jmas-22-desember-pencatatan-pemegang-saham-27-november",
   "category": "Aksi Korporasi",
-  "title": "RUPST JMAS 22 Desember: [Pemanggilan] Agenda Dividen Terbit",
-  "deck": "JMAS resmi menerbitkan pemanggilan RUPST 22 Desember 2026 berisi enam agenda, termasuk persetujuan dividen tunai 2025 dan kemungkinan perombakan direksi-komisaris; bahan rapat bisa diunduh sejak 30 November 2026.",
+  "title": "RUPST JMAS 22 Desember: [Dividen] Nihil, Direksi-Komisaris Berganti",
+  "deck": "RUPST JMAS pada 22 Desember 2026 memutuskan tidak membagikan dividen tunai 2025 karena laba Rp398,4 juta masuk cadangan, sekaligus mengganti Direktur Keuangan dan Komisaris Utama.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "13 November 2026",
   "isoDate": "2026-11-13T11:05:45",
@@ -60035,17 +60210,18 @@ var ARTICLES = [
   "tags": [
    "JMAS",
    "RUPST",
-   "Dividen",
-   "Pemanggilan RUPS"
+   "dividen",
+   "direksi-komisaris"
   ],
   "body": [
-   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) resmi menerbitkan surat pemanggilan Rapat Umum Pemegang Saham Tahunan (RUPST) pada 30 November 2026, merujuk surat pemberitahuan sebelumnya tertanggal 13 November 2026. Pemanggilan ini memuat enam agenda resmi: persetujuan Laporan Tahunan dan Laporan Keuangan 2025 beserta pembebasan tanggung jawab direksi, komisaris, dan Dewan Pengawas Syariah; persetujuan penggunaan laba bersih berupa dividen tunai untuk tahun buku 2025; penunjukan Akuntan Publik atau Kantor Akuntan Publik untuk audit tahun buku 2026; persetujuan pengangkatan kembali atau perubahan susunan Direksi; persetujuan pengangkatan kembali atau perubahan susunan Dewan Komisaris; serta penetapan remunerasi Direksi, Dewan Komisaris, dan Dewan Pengawas Syariah untuk tahun buku 2026.",
-   "RUPST tetap dijadwalkan pada Selasa, 22 Desember 2026, pukul 09.30 WIB, di Graha Kospin Jasa Lantai 9, Jalan Jenderal Gatot Subroto Kavling 1, Jakarta Selatan. Rapat digelar secara hybrid, yaitu kehadiran fisik sekaligus elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, termasuk fasilitas pemberian kuasa elektronik (e-proxy) dan pemungutan suara elektronik (e-voting). Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham per Jumat, 27 November 2026, pukul 16.00 WIB.",
-   "Dokumen pemanggilan juga mengungkap profesi penunjang yang membantu pelaksanaan rapat, yaitu notaris Rosida Rajagukguk Siregar S.H., M.Kn, dan Biro Administrasi Efek PT Sharestar Indonesia. Perseroan menyatakan bahan rapat, termasuk Laporan Tahunan dan dokumen pendukung agenda, bisa diunduh melalui situs web perseroan sejak 30 November 2026 hingga hari pelaksanaan rapat.",
-   "Perseroan mengimbau pemegang saham memanfaatkan kehadiran elektronik karena kapasitas ruang rapat fisik terbatas. Bagi yang hadir secara fisik, registrasi wajib dilakukan paling lambat 30 menit sebelum rapat dimulai, dengan menyerahkan fotokopi KTP atau tanda pengenal lain, sementara badan hukum wajib menyerahkan salinan anggaran dasar dan dokumen pendukung kepengurusan."
+   "RUPST Tahunan PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) yang digelar Selasa, 22 Desember 2026, memutuskan tidak membagikan dividen tunai untuk tahun buku 2025. Laba bersih perseroan sepanjang 2025 tercatat Rp398,4 juta, dan seluruhnya dialokasikan ke dana cadangan wajib karena cadangan itu belum mencapai 20 persen dari modal ditempatkan dan disetor perseroan, sesuai ketentuan anggaran dasar. Rapat dihadiri pemegang saham yang mewakili 666.122.930 saham, atau 66,61 persen dari total 1 miliar saham perseroan dengan hak suara sah.",
+   "Rapat juga menyetujui perubahan susunan direksi dan dewan komisaris, berlaku efektif sejak 22 Desember 2026. Mawar Arsiarni Djunaid diberhentikan dengan hormat dari jabatan Direktur Keuangan dan dikembalikan ke posisi sebelumnya sebagai Deputi Direktur Keuangan. Susunan direksi perseroan kini hanya terdiri dari tiga orang: Basuki Agus sebagai Direktur Utama, Aji Darmaji sebagai Direktur Operasional, dan Gus Imron Gunasendjaja sebagai Direktur Pemasaran, tanpa direktur yang khusus membawahi keuangan.",
+   "Di jajaran komisaris, Fadli Meilani diberhentikan dengan hormat dari jabatan Komisaris Utama. Posisi itu untuk sementara dibiarkan kosong, sementara perseroan berkoordinasi dengan pemegang saham pengendali dan memverifikasi kelengkapan dokumen calon Komisaris Utama baru sebelum diajukan ke Otoritas Jasa Keuangan untuk uji kemampuan dan kepatutan. Dua komisaris independen, Ahmad Nugraha dan Dhimas Achmad Sidharta, tetap menjabat.",
+   "Agenda lain yang disetujui dalam rapat ini adalah pengesahan Laporan Tahunan dan Laporan Keuangan 2025 beserta pembebasan tanggung jawab direksi dan komisaris atas kepengurusan tahun itu, pemberian wewenang kepada Dewan Komisaris untuk menunjuk akuntan publik yang akan mengaudit laporan keuangan tahun buku 2026, serta kewenangan kepada Dewan Komisaris menetapkan kenaikan gaji dan tunjangan direksi untuk tahun buku 2026, dengan batas kenaikan maksimal 10 persen dari tahun 2025.",
+   "Hasil ini merupakan kelanjutan dari pemanggilan RUPST yang diterbitkan perseroan pada 30 November 2026, yang memuat enam agenda termasuk kemungkinan perombakan direksi dan komisaris serta keputusan dividen, seperti diberitakan sebelumnya. Seluruh agenda dalam rapat tersebut disetujui tanpa suara menolak atau abstain."
   ],
   "fotoAdegan": "Exterior of a modern mid-rise office tower in a Jakarta business district under bright afternoon light",
-  "takeaway": "Pemanggilan ini tergolong netral bagi JMAS karena baru menegaskan agenda rutin RUPST, tanpa kepastian berapa dividen yang akan dibagikan atau siapa calon direksi dan komisaris baru. Pos yang tersentuh adalah ekuitas, yaitu modal milik pemegang saham yang bisa berkurang kalau agenda persetujuan dividen tunai nanti disetujui dan dananya benar dibagikan, serta tata kelola perusahaan lewat kemungkinan perombakan direksi dan dewan komisaris. Pasar memperhatikan pos ini karena dividen memengaruhi kas yang tersisa untuk operasional dan ekspansi perusahaan, sementara pergantian direksi dan komisaris bisa mengubah arah strategi ke depan. Yang perlu dipantau berikutnya adalah pelaksanaan RUPST pada 22 Desember 2026, saat besaran dividen, susunan direksi dan komisaris baru, serta remunerasi 2026 akhirnya diputuskan.",
+  "takeaway": "Hasil RUPST ini tergolong netral bagi JMAS: keputusan tidak membagikan dividen bukan sinyal kinerja buruk, melainkan kewajiban sesuai anggaran dasar yang mengharuskan laba ditahan dulu sampai dana cadangan mencapai 20 persen dari modal, sementara pergantian direktur keuangan dan komisaris utama tergolong rotasi kepengurusan yang lazim terjadi di RUPST tahunan. Pos yang tersentuh adalah ekuitas, yaitu modal milik pemegang saham, karena laba bersih 2025 yang hanya Rp398,4 juta tertahan di dalam perusahaan sebagai cadangan alih-alih mengalir ke kantong pemegang saham, serta tata kelola perusahaan karena posisi Komisaris Utama kini kosong sementara menunggu calon pengganti lolos verifikasi. Pasar memperhatikan pos ini karena cadangan wajib yang terus tumbuh menunjukkan perseroan sedang memperkuat bantalan modalnya, sementara kekosongan Komisaris Utama bisa memperlambat fungsi pengawasan sampai terisi. Yang perlu dipantau berikutnya adalah proses uji kemampuan dan kepatutan calon Komisaris Utama di Otoritas Jasa Keuangan, serta penunjukan akuntan publik oleh Dewan Komisaris untuk mengaudit laporan keuangan tahun buku 2026.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Rencana Rapat Umum Pemegang Saham Tahunan",
@@ -60069,9 +60245,15 @@ var ARTICLES = [
     "ringkas": "JMAS resmi menerbitkan pemanggilan RUPST 22 Desember 2026 dengan agenda lengkap, termasuk dividen tunai 2025 dan kemungkinan perombakan direksi-komisaris.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_JMAS_E002_c3a76190-eeeb-4057-90c9-481c3b03346e-20261130110955.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Tahunan"
+   },
+   {
+    "tanggal": "2026-12-23T10:47:09",
+    "ringkas": "RUPST JMAS memutuskan tidak bagi dividen 2025 dan mengganti Direktur Keuangan serta Komisaris Utama, efektif 22 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_JMAS_E013_8b51fe28-f4eb-499f-877b-96cf2d9acd33-20261223104711.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
    }
   ],
-  "diperbarui": "2026-11-30T11:09:53"
+  "diperbarui": "2026-12-23T10:47:09"
  },
  {
   "slug": "suspensi-testdwhsh3-13-november-going-concern-perdagangan-disetop",
@@ -74451,8 +74633,8 @@ var ARTICLES = [
  {
   "slug": "truk-pukul-rata-kanan-tender-saham-incar-jadi-pengendali",
   "category": "Aksi Korporasi",
-  "title": "TRUK: Pukul Rata Kanan Tender Saham, Incar Jadi [Pengendali]",
-  "deck": "PT Pukul Rata Kanan menawar beli maksimal 65,25 juta saham TRUK atau 15 persen senilai Rp740 per saham, untuk menambah kepemilikannya menjadi 30 persen dan menjadi pengendali baru.",
+  "title": "Tender Saham TRUK Efektif, [Periode] Baru 28 Des-29 Jan 2027",
+  "deck": "OJK nyatakan efektif penawaran tender PRK atas 15 persen saham TRUK, 22 Desember 2026. Jadwal baru: penawaran 28 Desember-29 Januari 2027, penjatahan 2 Februari, bayar 8 Februari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "5 November 2026",
   "isoDate": "2026-11-05T13:29:51",
@@ -74461,18 +74643,59 @@ var ARTICLES = [
   "emiten": "TRUK",
   "tags": [
    "TRUK",
-   "tender offer",
-   "pengendali saham",
-   "Pukul Rata Kanan"
+   "Tender Sukarela",
+   "Pukul Rata Kanan",
+   "Perubahan Pengendali"
   ],
   "body": [
-   "PT Pukul Rata Kanan (PRK), perusahaan holding dan konsultasi manajemen berkedudukan di Surabaya, mengumumkan penawaran tender sukarela untuk membeli sebanyak-banyaknya 65.250.000 saham PT Guna Timur Raya Tbk (TRUK), setara 15 persen dari total saham beredar, dengan harga Rp740 per saham tunai. PRK saat ini sudah memegang 65.250.000 saham TRUK atau 15 persen. Jika seluruh saham yang ditawar terserap, kepemilikan PRK di TRUK naik menjadi 130.500.000 saham atau 30 persen, dan PRK berstatus sebagai pengendali baru perusahaan jasa freight forwarding itu. Berdasarkan Daftar Pemegang Saham per 31 Agustus 2026, porsi saham milik publik (free float) berpotensi turun dari 29,83 persen menjadi 14,83 persen, sementara pemegang saham lain seperti PT Guna Makmur Raya (25,17 persen) dan lima pemegang saham individu yang masing-masing menggenggam 5 persen, yaitu Budi Gunawan, Carolina Kusuma, Suminto Husin Giman, Suganto Gunawan, dan Suwito, tidak berubah.",
-   "Harga Rp740 ditetapkan sesuai formula harga minimum POJK 54/2015, yaitu rata-rata harga tertinggi perdagangan harian TRUK di BEI selama 90 hari sebelum pengumuman. Berdasarkan 53 hari perdagangan dalam periode itu, rata-rata harga tertinggi tercatat Rp735,15, sehingga harga tawaran PRK hanya sedikit di atas batas minimum tersebut. Catatan menarik dari tabel harga yang dilampirkan, saham TRUK sempat melonjak dalam beberapa hari sebelum pengumuman, dari sekitar Rp900 pada awal September menjadi Rp1.180 pada 16 September, lalu terus naik hingga Rp2.070 pada 24 September 2026, sehari sebelum pengumuman ini terbit. PRK telah menyiapkan dana lewat surat keterangan dari PT Trimegah Sekuritas Indonesia Tbk tertanggal 24 September 2026 yang menyatakan total aset PRK cukup untuk membayar penuh seluruh saham yang ditawar. PRK dikecualikan dari kewajiban penawaran tender wajib berdasarkan Pasal 23 huruf m POJK 9/2018, menunjuk PT Sucor Sekuritas sebagai perusahaan efek, dan menyatakan tidak berencana membawa TRUK keluar dari status perusahaan terbuka (go private).",
-   "Masa penawaran tender diperkirakan efektif pada 4 November 2026, dengan periode penawaran berlangsung 6 November hingga 7 Desember 2026 pukul 09.00 sampai 16.00 WIB setiap hari. Pemegang saham yang berminat menjual harus menyerahkan Formulir Penawaran Tender Sukarela ke biro administrasi efek, PT Adimitra Jasa Korpora, paling lambat pada tanggal penutupan 7 Desember 2026. Penjatahan diperkirakan berlangsung 10 Desember, pengembalian saham yang tidak terbeli pada 14 Desember, dan pembayaran tunai paling lambat 15 Desember 2026. PRK menyatakan tidak ada sengketa hukum yang memengaruhi transaksi ini, tidak ada rangkap jabatan direksi atau komisaris dengan TRUK, dan berkomitmen mendukung pengembangan usaha TRUK secara organik maupun anorganik ke depan."
+   "Otoritas Jasa Keuangan menyatakan efektif pernyataan penawaran tender sukarela PT Pukul Rata Kanan (PRK) atas saham PT Guna Timur Raya Tbk (TRUK) pada 22 Desember 2026. Sehari kemudian, TRUK dan PRK mengumumkan perbaikan sekaligus tambahan atas dokumen penawaran itu, termasuk jadwal baru: periode penawaran berlangsung 28 Desember 2026 sampai 29 Januari 2027, penjatahan pada 2 Februari 2027, dan pembayaran tunai paling lambat 8 Februari 2027. Jadwal ini menggantikan jadwal sebelumnya yang sempat disebut berlangsung 6 November sampai 7 Desember 2026, karena pernyataan efektif dari OJK baru keluar di penghujung Desember.",
+   "Dokumen terbaru juga mengungkap identitas dua dari lima pemegang saham individu yang akan melepas sahamnya lewat tender ini. Budi Gunawan dan Carolina Kusuma, yang masing-masing menggenggam 5 persen saham TRUK atau 21.750.000 lembar, telah menyatakan akan ikut serta dengan seluruh saham yang mereka miliki, sehingga bersama mewakili 10 persen dari total 15 persen saham yang ditawar PRK. Ini mengoreksi gambaran sebelumnya yang menyebut kepemilikan kelima individu itu tidak berubah, karena faktanya dua di antaranya justru berencana melepas seluruh saham mereka, dan sisa 5 persen porsi tender baru terbuka untuk pemegang saham publik lain.",
+   "Dengan partisipasi itu, PRK dipastikan menjadi pemegang saham tunggal terbesar di TRUK begitu tender rampung, dengan 130.500.000 saham atau 30 persen. PT Guna Makmur Raya, Budi Gunawan, dan Carolina Kusuma, yang selama ini berstatus pengendali TRUK, telah menyatakan akan melepas kewenangan menunjuk jajaran direksi dan komisaris begitu PRK mengantongi sekurang-kurangnya 30 persen saham. PRK berkomitmen mengganti susunan direksi dan komisaris TRUK paling lambat pada RUPS Tahunan yang akan digelar sebelum 30 Juni 2027, dan berjanji mempertahankan status sebagai pengendali selama tiga tahun sejak tender ini selesai.",
+   "Harga penawaran tetap Rp740 per saham, sesuai formula harga minimum POJK 54/2015, dengan nilai maksimum transaksi Rp48,285 miliar untuk maksimal 65.250.000 saham atau 15 persen saham TRUK. PRK sendiri memperoleh 15 persen saham TRUK itu lewat pembelian di pasar reguler pada 18 September 2026 seharga Rp428 per saham dari PT Catur Dharma Anugerah Surya, sebelum mengumumkan rencana tender pada 25 September 2026. Proses ini sempat tertunda oleh dua kali penghentian sementara perdagangan saham TRUK oleh Bursa Efek Indonesia, yaitu sejak 28 September 2026 yang dibuka kembali 16 Oktober 2026, lalu disuspensi lagi sejak 22 Oktober 2026 hingga ada pengumuman lanjutan dari bursa. PRK menegaskan tidak berencana membawa TRUK keluar dari status perusahaan terbuka, menunjuk PT Sucor Sekuritas sebagai perusahaan efek pelaksana, dengan PT Adimitra Jasa Korpora sebagai biro administrasi efek penerima formulir penawaran tender."
   ],
   "fotoAdegan": "Rows of parked logistics trucks in a freight yard at dawn, warehouse buildings and shipping containers in the background",
-  "takeaway": "Penawaran tender ini condong netral bagi fundamental TRUK, karena transaksinya adalah jual beli saham lama antarpemegang saham, bukan dana segar yang masuk ke kas perusahaan, sehingga ekuitas, utang, dan jumlah saham beredar TRUK tidak berubah sama sekali. Yang benar-benar tersentuh adalah struktur pengendalian dan porsi saham yang bebas diperdagangkan publik, yang menurut diagram perseroan bisa menyusut dari 29,83 persen jadi 14,83 persen jika penawaran terserap penuh, dan free float yang lebih tipis biasanya membuat jual beli saham di pasar jadi kurang likuid karena lebih sedikit lembar yang beredar bebas. Harga tawaran Rp740 juga hanya tipis di atas batas minimum wajib Rp735,15, padahal harga saham TRUK sempat menyentuh Rp2.070 sehari sebelum pengumuman ini terbit, sehingga pemegang saham minoritas perlu mencermati sendiri gambaran harga pasar itu sebelum memutuskan ikut tender atau tidak. Yang perlu dipantau selanjutnya adalah berjalannya periode penawaran pada 6 November sampai 7 Desember 2026, serta tanggal penjatahan sekitar 10 Desember dan pembayaran paling lambat 15 Desember 2026, karena baru di titik itu akan terlihat berapa besar saham publik yang benar-benar berpindah tangan ke Pukul Rata Kanan.",
-  "sentimen": "netral"
+  "takeaway": "Perbaikan jadwal dan kepastian pengendalian baru ini tetap condong netral bagi fundamental TRUK, karena transaksinya murni jual beli saham lama antarpemegang saham tanpa ada dana segar yang masuk ke kas perusahaan. Yang tersentuh bukan laba atau neraca TRUK, melainkan struktur pengendalian dan porsi saham bebas beredar, yang makin menyusut setelah Budi Gunawan dan Carolina Kusuma memastikan melepas total 10 persen saham mereka, ditambah riwayat dua kali suspensi perdagangan yang membuat likuiditas saham ini sempat terganggu; jumlah saham beredar, ekuitas, dan laba per saham TRUK sendiri tidak berubah sama sekali oleh transaksi ini. Yang perlu dipantau berikutnya adalah berjalannya periode penawaran baru pada 28 Desember 2026 sampai 29 Januari 2027, penjatahan pada 2 Februari, dan pembayaran paling lambat 8 Februari 2027, karena baru di titik itu terlihat berapa besar porsi 5 persen sisa yang diperebutkan pemegang saham publik lain. RUPS Tahunan yang wajib digelar sebelum 30 Juni 2027 juga layak dicermati karena di situlah pergantian direksi dan komisaris oleh pengendali baru akan dilaksanakan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T11:10:59",
+    "ringkas": "OJK nyatakan tender saham TRUK efektif; jadwal baru 28 Desember 2026-29 Januari 2027, dan Budi Gunawan-Carolina Kusuma pastikan jual total 10% saham.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TRUK_E019_8c5d94c8-a6fd-4265-9a48-00cb3e55ceb6-20261223111101.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penawaran Tender Sukarela Oleh PT Pukul Rata Kanan"
+   }
+  ],
+  "diperbarui": "2026-12-23T11:10:59",
+  "jadwal": [
+   {
+    "tanggal": "2026-09-25",
+    "acara": "Pengumuman awal pernyataan tender sukarela"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "OJK nyatakan pernyataan tender sukarela efektif"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Pengumuman perbaikan dan tambahan pernyataan tender"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Mulai periode penawaran tender sukarela"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Penutupan periode penawaran tender sukarela"
+   },
+   {
+    "tanggal": "2027-02-02",
+    "acara": "Penjatahan saham tender"
+   },
+   {
+    "tanggal": "2027-02-08",
+    "acara": "Pembayaran tunai ke pemegang saham"
+   }
+  ],
+  "peristiwa": "tender-offer"
  },
  {
   "slug": "bima-dirut-dan-wadirut-primarindo-mundur-bersamaan",
@@ -88596,8 +88819,8 @@ var ARTICLES = [
  {
   "slug": "tpia-siapkan-buyback-rp2-triliun-batasi-harga-rp3-000",
   "category": "Aksi Korporasi",
-  "title": "TPIA Siapkan Buyback [Rp2 Triliun], Batasi Harga Rp3.000",
-  "deck": "Chandra Asri mengalokasikan dana hingga Rp2 triliun untuk membeli kembali maksimal 1,84 persen sahamnya dengan harga tertinggi Rp3.000 per lembar, periode 29 Oktober 2026 hingga 28 Januari 2027.",
+  "title": "Buyback TPIA 23 Desember: [Dihentikan] Lebih Cepat dari Jadwal",
+  "deck": "TPIA menghentikan program buyback sahamnya pada 23 Desember 2026, sekitar sebulan lebih cepat dari rencana semula yang berakhir 28 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "29 Oktober 2026",
   "isoDate": "2026-10-29T07:32:57",
@@ -88606,18 +88829,35 @@ var ARTICLES = [
   "emiten": "TPIA",
   "tags": [
    "TPIA",
-   "buyback",
-   "Chandra Asri",
-   "pasar modal"
+   "buyback saham",
+   "Chandra Asri Pacific",
+   "aksi korporasi"
   ],
   "body": [
-   "PT Chandra Asri Pacific Tbk (TPIA) mengumumkan rencana pembelian kembali saham (buyback) dengan dana maksimal Rp2 triliun yang bersumber dari kas internal perusahaan secara bertahap. Rencana ini mengacu pada aturan OJK tentang kebijakan menjaga stabilitas pasar modal saat kondisi pasar berfluktuasi signifikan. Periode pembelian berlangsung 29 Oktober 2026 sampai 28 Januari 2027, dan perusahaan bisa menghentikannya lebih cepat kalau dana sudah habis atau target jumlah saham sudah tercapai.",
-   "Jumlah saham yang akan dibeli kembali dibatasi maksimal 1,84 persen dari total saham beredar, atau setara 1,6 miliar lembar saham, dengan harga beli tertinggi Rp3.000 per saham. Perseroan menunjuk PT BCA Sekuritas sebagai pelaksana transaksi di Bursa Efek Indonesia. Selama periode ini, anggota Dewan Komisaris, Direksi, pegawai, pemegang saham utama, serta pihak yang punya akses informasi orang dalam dilarang bertransaksi atas saham TPIA.",
-   "Berdasarkan laporan keuangan per 30 Juni 2026, dampak proforma buyback ini menurunkan total ekuitas perusahaan sebesar US$112 juta, dari US$4,96 miliar menjadi US$4,85 miliar, sementara total aset turun ke US$13,65 miliar. Laba bersih per saham tidak berubah, tetap di angka 0,0033. Saham yang dibeli kembali akan disimpan sebagai saham treasuri, dan jika masih dikuasai perusahaan tiga tahun setelah pembelian selesai, TPIA wajib mulai mengalihkannya dalam dua tahun berikutnya, dengan tenggat tambahan satu tahun jika kewajiban itu belum tuntas."
+   "PT Chandra Asri Pacific Tbk (TPIA) menghentikan program pembelian kembali sahamnya (buyback) lebih cepat dari jadwal semula. Perusahaan awalnya merencanakan buyback berlangsung sampai 28 Januari 2027, namun resmi menyetop pembelian pada penutupan sesi kedua perdagangan Bursa Efek Indonesia tanggal 23 Desember 2026, sekitar sebulan lebih awal dari rencana.",
+   "Buyback ini semula diumumkan 29 Oktober 2026 dengan dana maksimal Rp2 triliun dari kas internal, untuk membeli maksimal 1,84 persen saham beredar atau setara 1,6 miliar lembar, dengan harga beli tertinggi Rp3.000 per saham. Perseroan menyebut penghentian ini sebagai bagian dari upaya menjaga keseimbangan antara pelaksanaan aksi korporasi, optimalisasi sumber daya keuangan, dan fleksibilitas pendanaan untuk mendukung kegiatan usahanya.",
+   "TPIA menegaskan penghentian ini tidak berdampak material terhadap kegiatan operasional, kondisi keuangan, maupun kelangsungan usaha perusahaan. Dokumen ini tidak merinci berapa banyak saham yang sudah benar-benar dibeli kembali atau berapa dana dari alokasi Rp2 triliun yang sudah terserap sampai tanggal penghentian, sehingga realisasi akhir buyback ini belum bisa dipastikan.",
+   "Sebelumnya, berdasarkan laporan keuangan per 30 Juni 2026, TPIA memperkirakan bila buyback terserap penuh, dampak proforma-nya bisa menurunkan ekuitas sebesar US$112 juta, dari US$4,96 miliar menjadi US$4,85 miliar, dengan total aset turun ke US$13,65 miliar, sementara laba bersih per saham tidak berubah. Karena pembelian dihentikan lebih awal, dampak nyatanya kemungkinan lebih kecil dari proyeksi tersebut."
   ],
   "fotoAdegan": "Wide shot of a large petrochemical plant with steel pipelines and storage tanks under a dusky sky, industrial haze in the distance",
-  "takeaway": "Buyback ini condong netral bagi TPIA: dananya dari kas internal tanpa utang baru, tapi porsinya cuma 1,84 persen dari total saham dan dampaknya ke ekuitas relatif kecil dibanding ukuran perusahaan, jadi belum cukup besar untuk disebut sinyal kuat ke satu arah. Pos yang tersentuh adalah ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang, yang turun US$112 juta karena kas dipakai membeli saham sendiri, sementara laba per saham, yaitu bagian laba yang jadi hak satu lembar saham, tidak berubah karena saham yang dibeli belum dihapus dari pencatatan. Yang perlu dipantau adalah realisasi pembelian sampai batas waktu 28 Januari 2027, termasuk apakah TPIA benar-benar menyerap mendekati Rp2 triliun atau berhenti lebih awal, serta bagaimana saham treasuri ini nanti dialihkan dalam tiga tahun ke depan sesuai aturan OJK.",
-  "sentimen": "netral"
+  "takeaway": "Penghentian buyback lebih cepat ini condong netral bagi TPIA, karena perusahaan tidak merinci berapa dana yang sudah terpakai sehingga besarannya belum bisa dinilai, dan perseroan sendiri menyatakan tidak ada dampak material terhadap operasional atau keuangannya. Pos yang berpotensi tersentuh adalah ekuitas dan arus kas, karena setiap rupiah yang dipakai membeli saham sendiri mengurangi kas dan kekayaan bersih perusahaan, sementara dengan berhenti lebih awal, sisa dana dari rencana Rp2 triliun itu tetap berada di kas internal dan tidak harus dipakai, sehingga menjaga fleksibilitas keuangan perusahaan. Yang perlu dipantau berikutnya adalah laporan realisasi resmi soal berapa saham yang akhirnya dibeli kembali dan berapa dana yang terserap sampai 23 Desember 2026, serta bagaimana TPIA nantinya mengalihkan saham treasuri tersebut dalam tiga tahun ke depan sesuai kewajiban yang berlaku sejak rencana awal diumumkan.",
+  "sentimen": "netral",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T12:04:39",
+    "ringkas": "TPIA menghentikan buyback sahamnya lebih cepat pada 23 Desember 2026, sekitar sebulan sebelum jadwal semula 28 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TPIA_E019_0c4d47df-e937-49a0-8cfe-c58c03618342-20261223120440.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi sehubungan dengan Informasi atau Fakta Material Lainnya Mengenai Penghentian Periode Pembelian Kembali Saham (Buyback)"
+   }
+  ],
+  "diperbarui": "2026-12-23T12:04:39",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Periode pembelian kembali saham TPIA dihentikan lebih cepat"
+   }
+  ],
+  "peristiwa": "buyback"
  },
  {
   "slug": "pcar-cetak-laba-rp6-1-miliar-penjualan-melonjak-123-persen",
@@ -107699,8 +107939,8 @@ var ARTICLES = [
  {
   "slug": "dooh-koreksi-panggilan-rupslb-agenda-pinjaman-rp5-triliun",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB DOOH 9 November: Ganti Nama Nexora, Utang Rp5 T [Disetujui]",
-  "deck": "RUPSLB DOOH 9 November menyetujui ganti nama jadi PT Nexora Energy Infrastructure, pinjaman Rp5 triliun dari pengendali, rights issue hingga 154,78 miliar saham, dan akuisisi INET.",
+  "title": "RUPSLB DOOH 9 November: [Pinjaman] Dikoreksi Jadi Rp2 Triliun",
+  "deck": "Pelaporan ulang panggilan RUPSLB DOOH 9 November mengoreksi plafon pinjaman pengendali jadi Rp2 triliun, bukan Rp5 triliun seperti diberitakan sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Oktober 2026",
   "isoDate": "2026-10-16T18:22:19",
@@ -107710,29 +107950,44 @@ var ARTICLES = [
   "tags": [
    "DOOH",
    "RUPSLB",
-   "Rights Issue",
-   "Pinjaman Afiliasi"
+   "Nexora Energy Infrastructure",
+   "pinjaman afiliasi"
   ],
   "body": [
-   "PT Era Media Sejahtera Tbk (DOOH) resmi mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Senin, 9 November 2026. Rapat dihadiri pemegang saham yang mewakili 5.892.419.313 saham atau 76,14% dari seluruh saham perseroan, dan seluruh sembilan agenda disetujui. Yang paling mencolok, pemegang saham menyetujui perubahan nama perseroan menjadi PT Nexora Energy Infrastructure Tbk beserta logo baru, sekaligus pemindahan domisili dan alamat ke Jl. Tiang Bendera 5 No.20, Jakarta Barat. Susunan pengurus juga berubah, Hendrik Tee menggantikan Muhammad Fakhri Azhari sebagai Komisaris Utama, sementara jajaran Direksi tetap dipegang Vicktor Aritonang sebagai Direktur Utama dan Devi Nisa Suhartono sebagai Direktur, dengan Mohamad Ihsan tetap menjabat Komisaris Independen.",
-   "Untuk menopang rencana penambahan modal, RUPSLB menyetujui kenaikan modal dasar perseroan dari Rp245 miliar menjadi Rp3 triliun. Di atas modal dasar baru itu, pemegang saham juga menyetujui rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I alias rights issue) sebanyak-banyaknya 154.777.820.720 saham baru bernilai nominal Rp10 per saham, disertai penerbitan Waran Seri II. Jumlah pasti saham dan waran yang ditawarkan, serta harga pelaksanaannya, masih akan ditetapkan kemudian oleh Direksi.",
-   "Agenda pencairan pinjaman hingga Rp5 triliun dari PT Sinergi Internasional Investama, pemegang saham pengendali DOOH, juga disetujui. Karena tergolong transaksi afiliasi, suara yang dihitung untuk agenda ini khusus dari pemegang saham independen, yakni sebanyak 1.945.584.313 saham atau 51,63% dari seluruh saham independen yang berhak suara. Dari jumlah yang hadir itu, 99,999% memberikan suara setuju. Dana pinjaman ini dipakai untuk mendukung investasi lewat anak usaha PT Cakrawala Nexus Investama (CNI) dalam rencana pengambilalihan saham PT Sinergi Inti Andalan Prima Tbk (INET).",
-   "Rencana akuisisi itu sendiri juga disetujui RUPSLB, yaitu pembelian 6.685.000.000 saham INET atau 29,88% dari modal ditempatkan dan disetor INET, oleh CNI dari PT Abadi Kreasi Unggul Nusantara (AKUN) dengan harga Rp300 per saham. Sebagian dana untuk transaksi ini, Rp120 miliar, berasal dari realokasi dana hasil IPO perseroan sebagai setoran modal ke CNI. Transaksi ini memakai pendapat kewajaran revisi dari KJPP Toha, Okky, Heru & Rekan bertanggal 29 Oktober 2026. RUPSLB turut menyetujui perubahan Pasal 3 Anggaran Dasar untuk menambah kegiatan usaha Aktivitas Perusahaan Induk (KBLI 64210), sejalan dengan aturan transaksi material OJK dan klasifikasi usaha baru KBLI 2025.",
-   "Rapat ini merupakan kelanjutan dari surat koreksi panggilan RUPSLB yang diterbitkan DOOH pada 16 Oktober 2026, yang saat itu memastikan rapat akan digelar 9 November 2026 dengan sembilan agenda yang sama. Dengan hasil ini, seluruh rencana besar yang sebelumnya baru berupa agenda rapat kini resmi menjadi keputusan perseroan yang mengikat."
+   "PT Nexora Energy Infrastructure Tbk (DOOH) mengajukan ulang pemberitahuan pemanggilan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) 9 November 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026. Dalam dokumen pelaporan kembali ini, satu angka penting berubah dari yang pernah diberitakan sebelumnya: batas plafon pinjaman dari PT Sinergi Internasional Investama, pemegang saham pengendali perseroan, dikoreksi menjadi sebanyak-banyaknya Rp2 triliun, bukan Rp5 triliun seperti disebutkan dalam hasil RUPSLB yang diumumkan sebelumnya.",
+   "Dokumen ini menegaskan kembali sembilan agenda RUPSLB yang sama dengan panggilan pertama pada 16 Oktober 2026 dan hasil rapat yang sudah diumumkan, yaitu persetujuan ganti nama perseroan menjadi PT Nexora Energy Infrastructure Tbk, pemindahan domisili ke Jl. Tiang Bendera 5 No.20, Jakarta Barat, kenaikan modal dasar dari Rp245 miliar menjadi Rp3 triliun, serta rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (rights issue) sebanyak-banyaknya 154.777.820.720 saham baru disertai Waran Seri II. Jumlah pasti saham dan harga pelaksanaan rights issue ini masih akan ditetapkan kemudian oleh Direksi.",
+   "Agenda akuisisi 6.685.000.000 saham atau 29,88% PT Sinergi Inti Andalan Prima Tbk (INET) oleh anak usaha PT Cakrawala Nexus Investama dari PT Abadi Kreasi Unggul Nusantara seharga Rp300 per saham juga tetap berlaku sesuai hasil RUPSLB sebelumnya. Dana pinjaman dari pengendali, yang kini resmi tercatat berplafon Rp2 triliun, memang diperuntukkan mendukung investasi Cakrawala Nexus Investama dalam akuisisi INET tersebut.",
+   "Perseroan menjelaskan bahwa surat ini merupakan pelaporan kembali atas penyelenggaraan RUPSLB yang sudah berlangsung pada 9 November 2026, yang sebelumnya disampaikan lewat formulir elektronik E002 tanggal 16 Oktober 2026. Dengan kata lain, rapat dan seluruh keputusannya tidak berubah, hanya rincian angka plafon pinjaman yang diperbaiki."
   ],
   "fotoAdegan": "Wide city avenue at dusk lined with blank digital billboard screens mounted on building facades, traffic passing below",
-  "takeaway": "Hasil RUPSLB ini condong negatif bagi pemegang saham publik DOOH, karena seluruh rencana yang sebelumnya baru berupa agenda, ganti nama total, utang jumbo dari pengendali, dan penerbitan saham raksasa, kini resmi disetujui dan tinggal menunggu eksekusi. Yang paling perlu dicermati adalah rights issue PMHMETD I sebanyak-banyaknya 154,78 miliar saham, hampir 20 kali lipat dari 7,74 miliar saham yang beredar saat ini, sehingga kalau direksi merealisasikan jumlah maksimal itu, laba per saham, yaitu keuntungan perusahaan dibagi jumlah saham yang beredar, berisiko tergerus sangat dalam. Modal dasar perseroan juga dinaikkan dua belas kali lipat menjadi Rp3 triliun untuk menampung saham baru itu, sementara pinjaman afiliasi hingga Rp5 triliun dari pengendali akan menambah utang dan beban bunga di buku perseroan, meski disetujui 99,999% suara independen yang hadir, partisipasi pemegang saham independen pada agenda ini hanya 51,63% dari total saham independen yang berhak suara. Yang perlu dipantau selanjutnya adalah penetapan harga pelaksanaan rights issue dan Waran Seri II oleh Direksi, realisasi pencairan pinjaman Rp5 triliun untuk mendanai akuisisi 29,88% saham INET lewat CNI, serta proses persetujuan Menteri Hukum dan HAM atas perubahan nama menjadi PT Nexora Energy Infrastructure Tbk.",
-  "sentimen": "negatif",
+  "takeaway": "Koreksi ini condong netral, bahkan sedikit meringankan dibanding pemberitaan sebelumnya: dokumen ini pada dasarnya pengulangan panggilan RUPSLB yang sama, tetapi plafon pinjaman dari pengendali dikoreksi turun dari Rp5 triliun menjadi Rp2 triliun. Yang tersentuh adalah pos utang dan beban bunga perseroan, karena makin kecil plafon pinjaman afiliasi yang disetujui, makin kecil pula potensi tambahan beban bunga yang harus ditanggung Nexora ke depan, sementara rencana rights issue hingga 154,78 miliar saham, yang berisiko menggerus laba per saham, yaitu keuntungan perusahaan dibagi jumlah saham beredar, tidak berubah sama sekali dalam dokumen ini. Yang perlu dipantau selanjutnya adalah realisasi pencairan pinjaman dengan plafon baru Rp2 triliun itu untuk mendanai akuisisi 29,88% saham INET, serta penetapan harga pelaksanaan rights issue dan Waran Seri II oleh Direksi yang sampai saat ini belum diumumkan.",
+  "sentimen": "netral",
   "pembaruan": [
    {
     "tanggal": "2026-11-10T20:07:24",
     "ringkas": "RUPSLB DOOH 9 November 2026 resmi menyetujui ganti nama jadi PT Nexora Energy Infrastructure, pinjaman Rp5 triliun, rights issue, dan akuisisi INET.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/bc3a7c9165_0f20b037ad.pdf",
     "judulIdx": "Ringkasan Risalah Rapat Umum Para Pemegang Saham Luar Biasa"
+   },
+   {
+    "tanggal": "2026-12-23T12:09:18",
+    "ringkas": "RUPSLB DOOH diajukan ulang, plafon pinjaman pengendali dikoreksi jadi Rp2 triliun dari sebelumnya Rp5 triliun.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DOOH_E002_90e58c1c-2bcc-4587-ae3f-4ffaa19283de-20261223120920.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
    }
   ],
-  "diperbarui": "2026-11-10T20:07:24",
-  "peristiwa": "rups"
+  "diperbarui": "2026-12-23T12:09:18",
+  "peristiwa": "rups",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-15",
+    "acara": "Batas pencatatan pemegang saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2026-11-09",
+    "acara": "RUPSLB digelar di Jakarta"
+   }
+  ]
  },
  {
   "slug": "gtbo-mulai-tambang-batu-bara-16-oktober-rupst-molor-ke-november",

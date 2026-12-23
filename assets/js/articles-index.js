@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",
+  "category": "Aksi Korporasi",
+  "title": "[Spin-off] BBRI: BRINS Alihkan Portofolio Syariah ke Jasindo",
+  "deck": "Anak usaha BRI, BRI Asuransi Indonesia (BRINS), mengalihkan seluruh portofolio asuransi umum syariahnya ke Jasindo Syariah, efektif 23 Desember 2026, menuntaskan kewajiban spin-off sebelum tenggat 31 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBRI",
+   "BRINS",
+   "asuransi syariah",
+   "spin-off"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBRI_E019_4e02be0f-66c5-4401-a7c2-83098dd7337d-20261223084126.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi",
   "category": "Energi",
   "title": "ESDM Sebut [69] dari 128 Cekungan Migas RI Belum Dieksplorasi",
@@ -6028,15 +6044,15 @@ var ARTICLES = [
  {
   "slug": "epac-public-expose-18-desember-mto-berlanjut-ke-right-issue",
   "category": "Aksi Korporasi",
-  "title": "EPAC Public Expose 18 Desember: [MTO] Berlanjut ke Right Issue",
-  "deck": "Materi Public Expose Tahunan EPAC mengungkap rencana penguatan modal lewat tender offer wajib dan rights issue, serta penutupan segmen kemasan konvensional akhir tahun ini.",
+  "title": "Public Expose EPAC: [MTO] Masih Berjalan, Rugi 3Q26 Menyusut",
+  "deck": "Hasil Public Expose EPAC: MTO oleh PT Triple Berkah Bersama belum rampung, rugi bersih 3Q26 menyusut, capex pabrik Surabaya ditaksir Rp60 miliar.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "EPAC",
    "Public Expose",
-   "Tender Offer Wajib",
-   "Rights Issue"
+   "Mandatory Tender Offer",
+   "Right Issue"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_EPAC_E003_649a980b-86f6-4d9a-8136-a1a687a0d453-20261215160548.pdf",
   "sourceLabel": "IDX"
@@ -6509,22 +6525,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "biaya-tersembunyi-transaksi-digital-gerus-margin-usaha",
-  "category": "UMKM",
-  "title": "Biaya Tersembunyi Transaksi Digital [Gerus] Margin Usaha",
-  "deck": "Pelaku usaha diminta memetakan lima komponen biaya payment gateway, dari QRIS sampai e-wallet, agar biaya transaksi tidak diam-diam menggerus untung.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/biaya-tersembunyi-transaksi-digital-gerus-margin-usaha.jpg",
-  "imageV": "mxnmcdxd",
-  "tags": [
-   "transaksi digital",
-   "QRIS",
-   "payment gateway",
-   "UMKM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483685-tips-efisiensi-bisnis-evaluasi-biaya-transaksi-digital-agar-tidak-boncos"
  }
 ];

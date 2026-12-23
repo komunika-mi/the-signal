@@ -3,6 +3,43 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",
+  "category": "Aksi Korporasi",
+  "title": "[Spin-off] BBRI: BRINS Alihkan Portofolio Syariah ke Jasindo",
+  "deck": "Anak usaha BRI, BRI Asuransi Indonesia (BRINS), mengalihkan seluruh portofolio asuransi umum syariahnya ke Jasindo Syariah, efektif 23 Desember 2026, menuntaskan kewajiban spin-off sebelum tenggat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T08:41:24",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBRI_E019_4e02be0f-66c5-4401-a7c2-83098dd7337d-20261223084126.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBRI",
+  "tags": [
+   "BBRI",
+   "BRINS",
+   "asuransi syariah",
+   "spin-off"
+  ],
+  "body": [
+   "PT Bank Rakyat Indonesia (Persero) Tbk melaporkan bahwa anak usahanya, PT BRI Asuransi Indonesia (BRINS), menandatangani Perjanjian Pengalihan Portofolio Asuransi Umum Syariah dengan PT Asuransi Jasindo Syariah (AJS) pada 22 Desember 2026. Perjanjian itu berlaku efektif sehari setelahnya, 23 Desember 2026. Lewat perjanjian ini, seluruh portofolio kepesertaan unit syariah BRINS berpindah tangan ke AJS, perusahaan asuransi syariah yang sudah mengantongi izin usaha.",
+   "Langkah ini menjalankan kewajiban pemisahan unit syariah perusahaan asuransi sesuai Pasal 87 ayat (1) UU 40/2014 juncto Pasal 7 ayat (1) POJK 11/2023, yang mengharuskan proses ini rampung paling lambat 31 Desember 2026. Rencana pengalihan portofolio ini sudah mendapat lampu hijau dari OJK melalui surat bernomor S-176/PD.1/2026 tertanggal 14 Desember 2026. BRI menegaskan tidak ada dampak merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usahanya dari transaksi ini.",
+   "BRI menjelaskan BRINS merupakan perusahaan terkendali yang laporan keuangannya dikonsolidasikan ke laporan keuangan BRI, meski BRINS sendiri bukan emiten atau perusahaan publik. Karena itu, pengumuman ini disampaikan oleh BRI selaku induk usaha sesuai Pasal 7 ayat (1) POJK 31/2015. Tidak ada nilai transaksi atau angka portofolio yang dipindahkan yang diungkapkan dalam dokumen ini."
+  ],
+  "fotoAdegan": "Clerks at an Indonesian insurance office counter assisting a customer with policy documents, calm daytime interior",
+  "takeaway": "Laporan ini condong netral bagi BRI, sebab ini murni kepatuhan atas kewajiban hukum yang harus dijalankan seluruh perusahaan asuransi berunit syariah, bukan keputusan bisnis yang dipilih bebas oleh manajemen, dan tidak ada nilai rupiah dari portofolio yang dipindahkan yang diungkap ke publik. Pos yang tersentuh ada di sisi aset dan liabilitas asuransi dalam laporan keuangan konsolidasi BRI, karena BRINS ikut dikonsolidasikan ke neraca induknya, sehingga perpindahan portofolio ini bisa mengubah komposisi aset asuransi yang tercatat meski besarannya belum diketahui dari dokumen ini. Yang perlu dipantau adalah batas waktu 31 Desember 2026 yang diwajibkan undang-undang untuk menuntaskan pemisahan unit syariah ini, serta laporan keuangan konsolidasi BRI pada kuartal berikutnya untuk melihat apakah perpindahan portofolio ini tercermin dalam angka segmen asuransinya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Pengalihan Portofolio Asuransi Umum Syariah",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Perjanjian pengalihan portofolio BRINS ke Jasindo Syariah efektif"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir kewajiban pemisahan unit syariah sesuai UU dan POJK 11/2023"
+   }
+  ]
+ },
+ {
   "slug": "esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi",
   "category": "Energi",
   "title": "ESDM Sebut [69] dari 128 Cekungan Migas RI Belum Dieksplorasi",
@@ -11853,8 +11890,8 @@ var ARTICLES = [
  {
   "slug": "epac-public-expose-18-desember-mto-berlanjut-ke-right-issue",
   "category": "Aksi Korporasi",
-  "title": "EPAC Public Expose 18 Desember: [MTO] Berlanjut ke Right Issue",
-  "deck": "Materi Public Expose Tahunan EPAC mengungkap rencana penguatan modal lewat tender offer wajib dan rights issue, serta penutupan segmen kemasan konvensional akhir tahun ini.",
+  "title": "Public Expose EPAC: [MTO] Masih Berjalan, Rugi 3Q26 Menyusut",
+  "deck": "Hasil Public Expose EPAC: MTO oleh PT Triple Berkah Bersama belum rampung, rugi bersih 3Q26 menyusut, capex pabrik Surabaya ditaksir Rp60 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T16:05:46",
@@ -11864,29 +11901,35 @@ var ARTICLES = [
   "tags": [
    "EPAC",
    "Public Expose",
-   "Tender Offer Wajib",
-   "Rights Issue"
+   "Mandatory Tender Offer",
+   "Right Issue"
   ],
   "body": [
-   "PT Megalestari Epack Sentosaraya Tbk (EPAC) akan menggelar Public Expose Tahunan 2026 pada Jumat, 18 Desember 2026. Materi yang disampaikan ke Bursa Efek Indonesia menunjukkan bahwa pemegang saham pengendali perusahaan sedang menjalani proses tender offer wajib atau mandatory tender offer (MTO) sesuai aturan pasar modal. Setelah proses itu rampung, perseroan menyiapkan tahap berikutnya berupa penambahan modal melalui rights issue atau PMHMETD, yakni penawaran saham baru kepada pemegang saham lama, dengan tujuan memperkuat struktur permodalan dan mendanai ekspansi bisnis digital printing.",
-   "Dari sisi bisnis, perseroan mengumumkan rencana transformasi besar. Mulai 31 Desember 2026, operasional segmen kemasan fleksibel konvensional di entitas induk akan dihentikan, dan seluruh kegiatan produksi dipusatkan di entitas anak, PT Epac Flexibles Indonesia, yang berbasis teknologi digital printing. Perseroan juga berencana membuka pabrik digital printing baru pada 2027. Manajemen menyebut dua tantangan utama tahun ini: penurunan daya beli konsumen yang menekan volume pesanan, serta fluktuasi kurs rupiah terhadap dolar Amerika Serikat yang menaikkan biaya bahan baku.",
-   "Perseroan juga memaparkan data pendukung strategi pertumbuhannya. Mengutip proyeksi IPF, industri kemasan nasional diperkirakan tumbuh 5 sampai 6 persen pada 2026, sementara pasar kemasan fleksibel diproyeksikan naik 4,76 persen pada 2027 menurut IMARC Group, dan segmen digital printing diperkirakan tumbuh rata-rata 5,82 persen per tahun menurut Mordor Intelligence. Sepanjang 2026, EPAC mencatat 320 pelanggan baru dan 2.135 pelanggan yang terus berulang memesan. Lima strategi yang ditetapkan manajemen adalah perluasan wilayah pemasaran, penambahan basis pelanggan lintas sektor, partisipasi dalam pameran dan seminar, optimalisasi lini produksi ketiga, serta inovasi riset dan pengembangan produk. Materi presentasi turut memuat ikhtisar laporan laba rugi dan posisi keuangan kuartal III 2026, meski rinciannya disajikan dalam tabel terpisah tanpa angka yang terbaca dalam dokumen ini."
+   "Hasil resmi Public Expose Tahunan 2026 PT Megalestari Epack Sentosaraya Tbk (EPAC) yang digelar Jumat, 18 Desember 2026, menunjukkan proses tender offer wajib atau mandatory tender offer (MTO) oleh pemegang saham pengendali, PT Triple Berkah Bersama, belum rampung. Dalam sesi tanya jawab, manajemen menegaskan bahwa rencana penambahan modal lewat rights issue atau PMHMETD, yakni penjualan saham baru kepada pemegang saham lama, masih menunggu proses MTO itu selesai lebih dulu.",
+   "Laporan hasil Public Expose yang disampaikan ke Bursa Efek Indonesia pada 23 Desember 2026 itu juga memuat rincian kinerja keuangan kuartal III 2026. Pendapatan EPAC tercatat Rp141,74 miliar per 30 September 2026, naik 19,9 persen dibanding Rp118,24 miliar pada periode sama tahun lalu. Rugi bersih perseroan menyusut menjadi Rp6,92 miliar dari sebelumnya Rp9,49 miliar. Di sisi neraca, total ekuitas turun menjadi Rp72,06 miliar dari Rp75,34 miliar pada akhir 2025, sementara total liabilitas berkurang menjadi Rp170,50 miliar dari Rp184,22 miliar.",
+   "Direktur Keuangan Nicky Gunhadi, menjawab pertanyaan peserta, menyebut estimasi biaya pembangunan pabrik digital printing baru di Surabaya sekitar Rp60 miliar, dan hingga kini belum ada dana yang direalisasikan untuk proyek tersebut. Manajemen juga menambahkan satu tantangan baru selain pelemahan daya beli konsumen dan fluktuasi kurs rupiah terhadap dolar Amerika Serikat, yaitu kenaikan harga bahan baku akibat konflik di Selat Hormuz yang mengganggu rantai pasok global.",
+   "Rencana transformasi bisnis yang sudah diumumkan sebelumnya tetap berjalan sesuai jadwal. Operasional segmen kemasan fleksibel konvensional di entitas induk akan dihentikan mulai 31 Desember 2026, dengan seluruh produksi dipusatkan di entitas anak, PT Epac Flexibles Indonesia, yang berbasis teknologi digital printing. Pabrik baru di Surabaya itu sendiri direncanakan beroperasi pada 2027. Acara Public Expose yang berlangsung virtual selama 20 menit itu dihadiri 28 peserta dari luar manajemen perseroan."
   ],
   "fotoAdegan": "Factory workers inspecting large rolls of flexible packaging film on an industrial digital printing line, bright overhead lighting",
-  "takeaway": "Materi ini condong netral karena dua agenda besarnya, tender offer wajib oleh pengendali dan rencana rights issue, belum punya angka pasti soal jumlah saham atau harga sehingga dampaknya terhadap pemegang saham lama belum bisa diukur. Yang tersentuh ke depan adalah jumlah saham beredar dan laba per saham, sebab rights issue berarti perusahaan menjual saham baru kepada pemegang saham lama secara proporsional, dan kalau ada yang tidak ikut menebus jatahnya, porsi kepemilikan serta laba per sahamnya bisa terdilusi alias mengecil karena dibagi ke jumlah saham yang lebih banyak. Tender offer wajib sendiri adalah kewajiban pemegang saham pengendali baru untuk menawar beli sisa saham publik sesuai aturan OJK, sehingga prosesnya justru memberi opsi keluar bagi pemegang saham minoritas yang tidak sepakat dengan arah baru perusahaan. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada Jumat, 18 Desember 2026, rampungnya tender offer wajib yang belum ada tenggat pasti di dokumen ini, dan efektifnya penghentian segmen kemasan konvensional pada 31 Desember 2026 saat operasional dipusatkan ke platform digital printing.",
+  "takeaway": "Laporan hasil Public Expose ini condong netral dengan sedikit sentimen positif pada sisi operasional, sebab kinerja kuartal III EPAC membaik ketimbang tahun lalu sementara agenda besar perusahaan, yakni tender offer wajib dan rights issue, belum menunjukkan kemajuan konkret. Yang tersentuh adalah ekuitas dan beban utang: total ekuitas EPAC justru turun menjadi Rp72,06 miliar meski rugi bersihnya menyusut, karena akumulasi kerugian berjalan sepanjang tahun tetap mengurangi modal pemegang saham, sementara total utang perseroan berkurang menjadi Rp170,50 miliar yang biasanya dibaca pasar sebagai tanda perusahaan mulai melunasi pinjaman. Jumlah saham beredar dan laba per saham EPAC belum tersentuh langsung, tapi keduanya akan jadi perhatian begitu rights issue benar-benar digelar, karena penjualan saham baru kepada pemegang saham lama bisa mengecilkan porsi kepemilikan dan laba per saham bagi yang tidak menebus jatahnya. Yang perlu dipantau berikutnya adalah rampungnya proses tender offer wajib oleh PT Triple Berkah Bersama yang belum punya tenggat pasti di dokumen ini, efektifnya penghentian segmen kemasan konvensional pada 31 Desember 2026, dan realisasi dana Rp60 miliar untuk pabrik baru di Surabaya yang sampai sekarang belum mulai dibelanjakan.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
    {
-    "tanggal": "2026-12-18",
-    "acara": "Pelaksanaan Public Expose Tahunan 2026"
-   },
-   {
     "tanggal": "2026-12-31",
     "acara": "Penghentian operasional segmen kemasan konvensional"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T09:35:07",
+    "ringkas": "MTO masih berjalan, rugi bersih 3Q26 menyusut ke Rp6,92 miliar, capex pabrik Surabaya ditaksir Rp60 miliar belum terealisasi.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_EPAC_E003_1d086f5f-c857-40e4-9dec-095884da546e-20261223093509.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T09:35:07"
  },
  {
   "slug": "ocap-proses-go-private-ekuitas-negatif-rp302-8-miliar",

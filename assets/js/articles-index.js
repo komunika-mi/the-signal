@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",
+  "deck": "Materi public expose tahunan PTPS memuat laba bersih 9M2026 naik 7,7% jadi Rp25,6 miliar, arus kas operasi melonjak 37,5%, tanpa utang bank.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PTPS",
+   "sawit",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PTPS_E003_12113321-9553-4bf9-aa81-7a061540a590-20261223225315.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan",
   "category": "Energi",
   "title": "Antisipasi Nataru, Pasokan BBM Sumbar Disiapkan [Jalur Cadangan]",
@@ -39,6 +55,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/antisipasi-kenaikan-kebutuhan-nataru-pemerintah-tambah-stok-bbm-sejak-november",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "public-expose-dpum-30-desember-pemulihan-pasca-kebakaran-pabrik",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DPUM 30 Desember: [Pemulihan] Pasca Kebakaran Pabrik",
+  "deck": "DPUM memaparkan materi public expose tahunan pada 30 Desember 2026, mengungkap dampak kebakaran pabrik Juni lalu dan rencana pemulihan kapasitas produksi.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DPUM",
+   "public expose",
+   "kebakaran pabrik",
+   "ekspor hasil laut"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DPUM_E003_e0e4bf63-90c1-4616-a7ed-38d8273eea86-20261223222945.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
@@ -250,6 +282,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/485242-rayakan-25-tahun-electronic-city-bagikan-hadiah-utama-spectacular-surprise-3"
+ },
+ {
+  "slug": "runs-rugi-semester-i-2026-rp3-85-miliar-pendapatan-turun-37",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: [Rugi] Semester I/2026 Rp3,85 Miliar, Pendapatan Turun 37%",
+  "deck": "Laporan keuangan interim RUNS menunjukkan pendapatan semester I 2026 turun 37 persen dan rugi yang jadi beban pemegang saham melonjak lebih dari lima kali lipat dari tahun lalu.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RUNS",
+   "laporan keuangan",
+   "rugi bersih",
+   "likuiditas"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-fd095fb3-cee1-42c5-b7fe-175c68473fce-1/FinancialStatement-2026-II-RUNS.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
@@ -590,6 +638,22 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "public-expose-ctth-30-desember-rugi-2026-melebar-jadi-rp34-9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CTTH 30 Desember: Rugi 2026 [Melebar] jadi Rp34,9 M",
+  "deck": "Materi Public Expose Tahunan 2026 CTTH memproyeksikan rugi bersih Rp34,86 miliar, melebar dari Rp20,74 miliar pada 2025, dengan penjualan baru 60 persen dari target.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CTTH",
+   "Citatah Tbk",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CTTH_E003_46fc63d4-881e-4e5b-a3ce-595e4e3c8374-20261223162832.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t",
   "category": "Perbankan",
   "title": "Akad Massal [71.000] Rumah Subsidi, BRI Salurkan Rp14,58 T",
@@ -640,6 +704,54 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "sourceUrl": "https://kkp.go.id/news/news-detail/program-budidaya-ikan-tematik-akan-dorong-ekspor-lele-dan-nila-dari-jawa-timur-zXp5.html",
   "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "avia-tambah-saham-dextone-rp553-36-m-kepemilikan-ke-37-5",
+  "category": "Aksi Korporasi",
+  "title": "AVIA Tambah Saham Dextone Rp553,36 M: [Kepemilikan] ke 37,5%",
+  "deck": "AVIA menambah penyertaan modal di PT Dextone Lemindo senilai Rp553,36 miliar, sehingga kepemilikannya naik dari 16,67% menjadi 37,50%.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AVIA",
+   "Dextone Lemindo",
+   "penyertaan modal",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_AVIA_E019_ce926e47-f348-46c1-8520-d296f04bfaa6-20261223155546.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mcor-komisaris-independen-mohamad-hasan-mundur",
+  "category": "Aksi Korporasi",
+  "title": "MCOR: Komisaris Independen Mohamad Hasan [Mundur]",
+  "deck": "Mohamad Hasan mundur dari kursi Komisaris Independen MCOR per 22 Desember 2026, masih menunggu restu OJK sebelum disahkan RUPS.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MCOR",
+   "komisaris independen",
+   "tata kelola perusahaan",
+   "CCB Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MCOR_E019_f91db9bb-ac5f-4230-adf6-8f303b6b94fb-20261223155335.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-smra-suntik-modal-rp60-5-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMRA: [Suntik Modal] Rp60,5 Miliar ke Anak Usaha",
+  "deck": "SMRA menambah modal Rp60,5 miliar ke anak usaha PT Serpong Cipta Kreasi, dilaporkan ke OJK dan BEI pada 23 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMRA",
+   "Transaksi Afiliasi",
+   "Summarecon Agung",
+   "Serpong Cipta Kreasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRA_E019_aa875d67-39ea-47c3-b089-445871a827c8-20261223154137.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch",
@@ -832,6 +944,22 @@ var ARTICLES = [
    "pertambangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRU_E003_d6ad6326-d08a-47b7-9f47-78b799d4fab2-20261223132938.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "uma-rsgk-18-desember-penjelasan-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA RSGK 18 Desember: [Penjelasan] Tak Ada Info Material",
+  "deck": "RSGK menjawab permintaan penjelasan Bursa soal lonjakan transaksi dan penurunan harga sahamnya pada 18 Desember 2026, menegaskan tidak ada fakta material yang belum diungkap.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "RSGK",
+   "Unusual Market Activity",
+   "RS Grha Kedoya",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RSGK_E023A_c44f6ca5-61b6-4cb7-b320-fd75f91ff4c9-20261223132451.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -4680,15 +4808,15 @@ var ARTICLES = [
  {
   "slug": "dooh-public-expose-22-des-right-issue-154-78-m-saham-dilusi-95",
   "category": "Aksi Korporasi",
-  "title": "DOOH Public Expose 22 Des: [Right Issue] 154,78 M Saham, Dilusi 95%",
-  "deck": "RUPSLB menyetujui rights issue sebanyak-banyaknya 154,78 miliar saham dengan dilusi maksimum 95,24%, dipaparkan dalam public expose DOOH 22 Desember 2026.",
+  "title": "Public Expose DOOH 22 Des: Pinjaman SII [Wajar], Bisa Konversi",
+  "deck": "Public expose DOOH 22 Desember mengungkap pinjaman Rp5 triliun dari SII dinyatakan wajar dan bisa dilunasi lewat konversi saham dalam rights issue, bukan hanya tunai.",
   "date": "17 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "DOOH",
-   "rights issue",
-   "dilusi saham",
-   "infrastruktur AI"
+   "Right Issue",
+   "Public Expose",
+   "Pinjaman Afiliasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DOOH_E003_ef64d512-197a-488d-9da0-3a5d32b18481-20261217161238.pdf",
   "sourceLabel": "IDX"
@@ -5769,15 +5897,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
-  "deck": "Kioson menggelar public expose tahunan Senin, 21 Desember 2026 pukul 14.00 WIB, memaparkan penjualan neto yang turun 55 persen namun rugi menyusut 63 persen pada sembilan bulan pertama 2026.",
+  "title": "Public Expose KIOS 21 Desember: [Hasil] Dihadiri 10 Investor",
+  "deck": "Kioson merampungkan Public Expose Tahunan 2026 pada 21 Desember, dihadiri 10 investor non-manajemen, sementara penjualan 9M 2026 masih tercatat anjlok 55 persen dari tahun sebelumnya.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "KIOS",
-   "public expose",
-   "laporan keuangan",
-   "Kioson"
+   "Public Expose",
+   "Kioson",
+   "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KIOS_E003_dfe6a71b-f732-420e-8213-9be094124e76-20261216165559.pdf",
   "sourceLabel": "IDX"
@@ -6073,15 +6201,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IKAI: [Laba Operasi] Rp38,9 M, 2027 Ditarget Rp48,8 M",
-  "deck": "Laba operasi IKAI naik dari rugi Rp50,3 miliar jadi untung Rp38,9 miliar pada 2026, dan manajemen menargetkan laba operasi Rp48,8 miliar pada 2027 lewat ekspansi dua lini produksi baru di INKA.",
+  "title": "Public Expose IKAI 18 Desember: [CAPEX] 2027 Fokus Optimalisasi INKA",
+  "deck": "Public Expose Tahunan IKAI digelar 18 Desember dengan 27 peserta. Manajemen menegaskan belanja modal 2027 untuk mengoptimalkan dua lini produksi INKA yang sudah ada, bukan membangun fasilitas baru.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "IKAI",
    "Public Expose",
-   "INKA",
-   "Intikeramik Alamasri"
+   "CAPEX",
+   "INKA"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_IKAI_E003_dce77e15-9162-4de0-9d4a-f1d49fe2322f-20261216130924.pdf",
   "sourceLabel": "IDX"
@@ -6396,138 +6524,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7306/perkuat-daya-saing-industri-dan-efisiensi-logistik-pemerintah-dorong-optimalisasi-kredit-industri-padat-karya",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het",
-  "category": "Bisnis",
-  "title": "27 Kontainer MinyaKita ke Indonesia Timur, Harga Masih di Atas [HET]",
-  "deck": "Kemendag mengirim 27 kontainer minyak goreng MinyaKita ke delapan kabupaten di Papua dan Maluku jelang Nataru, meski harga di sana masih di atas harga eceran tertinggi Rp15.700 per liter.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/27-kontainer-minyakita-ke-indonesia-timur-harga-masih-di-atas-het.jpg",
-  "imageV": "mxowmnvr",
-  "tags": [
-   "MinyaKita",
-   "Gerai Maritim",
-   "Indonesia Timur",
-   "Nataru"
-  ],
-  "kreditFoto": "Kementerian Perdagangan",
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/nataru-kemendag-kirim-27-kontainer-minyakita-ke-indonesia-timur",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "rupslb-kblv-11-desember-rusbianto-wijaya-presiden-direktur-baru",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB KBLV 11 Desember: Rusbianto Wijaya [Presiden Direktur] Baru",
-  "deck": "RUPSLB First Media menetapkan Rusbianto Wijaya sebagai Presiden Direktur baru, sementara Harianda Noerlan pindah ke kursi komisaris menggantikan Ganesh Grover yang mundur.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "KBLV",
-   "First Media",
-   "Perubahan Direksi",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_KBLV_E036_03cde51d-ca4f-4369-82cc-c669375dbf1e-20261215230401.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "klarifikasi-rans-kerja-sama-kementerian-bumn-capai-rp45-m",
-  "category": "Aksi Korporasi",
-  "title": "Klarifikasi RANS: [Kerja Sama] Kementerian-BUMN Capai Rp45 M",
-  "deck": "RANS merinci nilai kerja sama dengan KKP, Kemendikbud, dan anak usaha Telkom senilai total sekitar Rp45 miliar, serta menegaskan Raffi Ahmad sudah tidak menjabat di perseroan sejak Maret 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RANS",
-   "Raffi Ahmad",
-   "Keterbukaan Informasi",
-   "Konflik Kepentingan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RANS_E019_1a81ee66-b438-47e1-89b0-e79ff03ade2e-20261215224447.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami",
-  "category": "Makroekonomi",
-  "title": "Presiden Prabowo Paparkan [Pembubaran] 450 BUMN di G20 Miami",
-  "deck": "Di forum G20 Miami, Presiden Prabowo Subianto memaparkan deregulasi sektor pupuk dan rencana menyisakan hanya 70 dari 1.074 BUMN pada 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/presiden-prabowo-paparkan-pembubaran-450-bumn-di-g20-miami.jpg",
-  "imageV": "mxowmokg",
-  "tags": [
-   "BUMN",
-   "deregulasi",
-   "G20",
-   "pupuk"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483878-presiden-prabowo-paparkan-agenda-efisiensi-ekonomi-indonesia-di-forum-g20-miami"
- },
- {
-  "slug": "mina-laba-9m26-rp1-28-m-realisasi-dana-hmetd-baru-10-51",
-  "category": "Aksi Korporasi",
-  "title": "MINA: Public Expose 18 Des, [Update] Dana Rights Issue Januari 2027",
-  "deck": "Public expose tahunan MINA rampung digelar 18 Desember dengan 16 peserta. Manajemen menjelaskan sebab realisasi dana rights issue baru 10,51% dan berjanji memberi pembaruan pada laporan periode Januari 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MINA",
-   "public expose",
-   "rights issue",
-   "The Santai"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MINA_E003_bc9996fd-f010-496c-b867-8504abe391ee-20261215223643.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga",
-  "category": "Bisnis",
-  "title": "Wakaf [Sawit] di Aceh Kian Luas, Topang Ekonomi Warga",
-  "deck": "Lahan wakaf kebun sawit di Aceh Singkil berkembang dari 6,7 jadi 20 hektare dalam enam tahun, menyalurkan manfaat sekitar Rp100 juta ke warga.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/wakaf-sawit-di-aceh-kian-luas-topang-ekonomi-warga.jpg",
-  "imageV": "mxowmp2d",
-  "tags": [
-   "wakaf produktif",
-   "sawit",
-   "Aceh Singkil",
-   "ekonomi daerah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483873-wakaf-sawit-di-aceh-turut-perkuat-ekonomi-wilayah"
- },
- {
-  "slug": "kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi",
-  "category": "Bisnis",
-  "title": "Kementerian Transmigrasi Dorong [Satu Data] Lahan Transmigrasi",
-  "deck": "Wamentrans Viva Yoga Mauladi mendorong penyatuan data pertanahan lintas kementerian untuk mencegah konflik lahan di kawasan transmigrasi.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/kementerian-transmigrasi-dorong-satu-data-lahan-transmigrasi.jpg",
-  "imageV": "mxowmqan",
-  "tags": [
-   "kementerian transmigrasi",
-   "viva yoga mauladi",
-   "data pertanahan",
-   "transmigrasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483868-transmigration-executive-dialogue-wamen-viva-yoga-pentingnya-satu-data-pertana"
- },
- {
-  "slug": "public-expose-mdrn-28-desember-penjualan-turun-20-9",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose MDRN 28 Desember: [Penjualan] Turun 20,9%",
-  "deck": "Materi public expose MDRN untuk acara 28 Desember 2026 memuat penjualan sembilan bulan 2026 turun 20,9% jadi Rp22,4 miliar serta kerja sama strategis dengan Genertec China.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MDRN",
-   "Modern Internasional",
-   "Genertec",
-   "Public Expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDRN_E003_4aa26a0e-f64b-458f-8095-6b3e571524b1-20261215214353.pdf",
-  "sourceLabel": "IDX"
  }
 ];

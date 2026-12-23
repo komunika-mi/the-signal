@@ -3,6 +3,41 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "public-expose-ptps-30-des-laba-bersih-9m2026-rp25-6-miliar",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose PTPS 30 Des: [Laba Bersih] 9M2026 Rp25,6 Miliar",
+  "deck": "Materi public expose tahunan PTPS memuat laba bersih 9M2026 naik 7,7% jadi Rp25,6 miliar, arus kas operasi melonjak 37,5%, tanpa utang bank.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T22:53:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PTPS_E003_12113321-9553-4bf9-aa81-7a061540a590-20261223225315.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PTPS",
+  "tags": [
+   "PTPS",
+   "sawit",
+   "public expose",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Pulau Subur Tbk (PTPS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, ditandatangani Direktur Liawan Kristianto. Acara itu sendiri dijadwalkan berlangsung 30 Desember 2026. Materi memaparkan profil perusahaan kebun sawit yang berdiri di Palembang sejak 1980, dengan luas kebun 1.180 hektare, 1.090 hektare di antaranya sudah tertanam, tersebar di Kabupaten Banyuasin dan Ogan Komering Ilir, Sumatera Selatan. Volume penjualan tandan buah segar pada kuartal III 2026 naik 9,3% menjadi 16.508 ton dari 15.100 ton pada periode sama 2025, dengan harga rata rata naik 8,75% menjadi Rp3.480 per kilogram dari Rp3.200 per kilogram.",
+   "Untuk kinerja sembilan bulan 2026 yang belum diaudit, penjualan tercatat Rp58,12 miliar, naik 13,9% dari Rp51,05 miliar pada periode sama 2025. Laba bruto naik 16,1% menjadi Rp33,17 miliar. Laba usaha naik 10,7% menjadi Rp31,10 miliar, tertahan oleh turunnya keuntungan nilai wajar aset biologis sebesar Rp2,2 miliar. Tanpa faktor itu, laba usaha sebenarnya naik 22,0% menjadi Rp29,02 miliar. Laba bersih naik menjadi Rp25,60 miliar dari Rp23,76 miliar. Margin laba bruto membaik ke 57,1% dari 56,0%, tetapi margin laba bersih turun ke 44,0% dari 46,6% karena faktor nilai wajar dan pajak. Return on asset naik ke 12,6% dari 12%, dan return on equity naik ke 13% dari 12%.",
+   "Per 30 September 2026, total aset perusahaan tercatat Rp203 miliar, naik 9,1% dari Desember 2025, dengan ekuitas Rp196 miliar, naik 8,7%, dan sama sekali tanpa utang bank. Rasio lancar tercatat 14,85 kali dan rasio utang terhadap ekuitas hanya 3,7%. Liabilitas terbesar adalah biaya yang masih harus dibayar senilai Rp3,97 miliar, terutama akrual proyek pemeliharaan kanal dan parit, serta utang pajak. Arus kas operasi naik 37,5% menjadi Rp32,21 miliar, sementara dividen yang dibayarkan tahun ini Rp9,75 miliar atau Rp4,5 per saham, lebih kecil dari Rp14,74 miliar pada tahun sebelumnya. Dari sisi kepemilikan, PT Sekawan Kontrindo memegang 78,54% saham PTPS, Burhan dan Efendi masing masing 0,35%, dan publik 20,76%.",
+   "Untuk proyeksi setahun penuh 2026, perusahaan membidik penjualan Rp71 miliar dan laba bersih Rp25 miliar, naik dari Rp18 miliar pada 2025, dengan laba per saham diproyeksikan naik ke Rp11,6 dari Rp8,34. Materi juga memaparkan tantangan industri 2027, antara lain potensi penurunan produksi CPO dan PKO nasional dari 61,80 juta ton menjadi 59,87 juta ton akibat El Nino, kebutuhan domestik yang naik seiring program biodiesel sehingga ekspor berpotensi turun dari 33,89 juta ton menjadi 29,73 juta ton, serta simulasi harga TBS yang bisa berkisar antara Rp2.950 hingga di atas Rp5.000 per kilogram. Strategi pertumbuhan perusahaan ke depan mencakup perluasan atau akuisisi kebun, pengembangan industri hilir, adopsi teknologi, serta pengelolaan biaya dan risiko."
+  ],
+  "fotoAdegan": "Workers harvesting palm oil fresh fruit bunches in a plantation under morning haze, a tractor waiting nearby",
+  "takeaway": "Laporan ini condong positif bagi PTPS: laba bersih sembilan bulan 2026 naik 7,7% menjadi Rp25,6 miliar, arus kas operasi melonjak 37,5% menjadi Rp32,21 miliar, dan perusahaan sama sekali tidak punya utang bank. Yang tersentuh adalah ekuitas, yaitu kekayaan bersih pemegang saham setelah dikurangi utang, yang naik 8,7% menjadi Rp196 miliar, serta arus kas operasi, uang tunai yang benar benar masuk dari penjualan sawit dan bukan dari pinjaman atau penjualan aset, yang menunjukkan perusahaan makin mandiri mendanai operasinya sendiri. Laba per saham, yakni bagian laba yang secara teoritis menjadi milik setiap lembar saham, diproyeksikan naik dari Rp8,34 pada 2025 menjadi Rp11,6 pada 2026, meski margin laba bersih sedikit turun dari 46,6% ke 44,0% karena pajak dan hilangnya keuntungan nilai wajar aset biologis. Yang perlu dipantau adalah acara Public Expose Tahunan pada 30 Desember 2026, saat manajemen akan menjelaskan langsung apakah proyeksi penjualan Rp71 miliar dan laba bersih Rp25 miliar untuk sepanjang 2026 bisa tercapai di tengah ancaman El Nino terhadap produksi sawit nasional.",
+  "sentimen": "positif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 PTPS"
+   }
+  ]
+ },
+ {
   "slug": "antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan",
   "category": "Energi",
   "title": "Antisipasi Nataru, Pasokan BBM Sumbar Disiapkan [Jalur Cadangan]",
@@ -57,6 +92,40 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah konkret di sini adalah penambahan stok BBM dan minyak tanah di berbagai terminal sejak November, dipicu proyeksi kenaikan permintaan Pertalite sekitar 6 persen dan minyak tanah hingga 43 persen di sejumlah wilayah. Yang terdampak langsung adalah warga di Indonesia bagian tengah dan timur serta kepulauan sekitar Sumatra yang masih mengandalkan minyak tanah, pengguna Pertalite pada umumnya, dan sektor angkutan barang yang konsumsi solarnya justru diperkirakan turun. Siaran pers ini belum menjelaskan apakah lonjakan kebutuhan minyak tanah sebesar itu sekadar pola musiman yang berulang tiap tahun, atau pertanda masih tingginya ketergantungan pada bahan bakar itu di wilayah yang jaringan distribusi elpiji dan listriknya belum merata. Yang bisa memastikan arahnya adalah laporan realisasi konsumsi BBM dan minyak tanah setelah periode Nataru berakhir, yang biasanya dirilis BPH Migas pada awal tahun berikutnya, untuk melihat apakah stok yang disiapkan benar-benar terpakai sesuai proyeksi.",
   "imageV": "my0b39c2"
+ },
+ {
+  "slug": "public-expose-dpum-30-desember-pemulihan-pasca-kebakaran-pabrik",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose DPUM 30 Desember: [Pemulihan] Pasca Kebakaran Pabrik",
+  "deck": "DPUM memaparkan materi public expose tahunan pada 30 Desember 2026, mengungkap dampak kebakaran pabrik Juni lalu dan rencana pemulihan kapasitas produksi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T22:29:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DPUM_E003_e0e4bf63-90c1-4616-a7ed-38d8273eea86-20261223222945.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DPUM",
+  "tags": [
+   "DPUM",
+   "public expose",
+   "kebakaran pabrik",
+   "ekspor hasil laut"
+  ],
+  "body": [
+   "PT Dua Putra Utama Makmur Tbk (DPUM) akan menggelar Public Expose Tahunan 2026 pada Rabu, 30 Desember 2026, pukul 10.00 sampai 11.30 WIB. Dalam materi yang diserahkan ke Bursa Efek Indonesia, perusahaan pengolahan dan ekspor hasil laut ini memaparkan kondisi bisnisnya mulai dari lini produk, pasar ekspor, hingga tantangan operasional sepanjang tahun.",
+   "Materi itu mengungkap bahwa pada 6 Juni 2026 pukul 06.00 WIB terjadi kebakaran yang berdampak pada fasilitas produksi 3 dan cold storage milik perseroan, sehingga kapasitas produksi menurun. Sebagai respons, DPUM menaikkan kapasitas pabrik 1 dari 75 ton menjadi 150 ton per bulan dan menjalankan maklon atau menitipkan sebagian produksi ke pihak lain untuk menutup kekurangan pasokan. Perseroan menyebutkan klaim asuransi atas musibah tersebut telah disetujui, dan kini tengah menyiapkan pembangunan fasilitas pabrik 3 yang baru.",
+   "Di sisi pasar, DPUM berencana memperluas ekspor dengan menjajaki Jepang serta memperkuat penjualan ke Amerika Serikat dan Korea, selain pasar yang sudah berjalan seperti China, Vietnam, Singapura, Kanada, dan Timur Tengah. Strategi lain yang disebutkan adalah efisiensi lewat optimalisasi yield dan pengendalian biaya, penguatan sistem jaminan mutu produk, serta memperkuat sistem pencegahan kebakaran dan perlindungan aset lewat asuransi sebagai bagian dari manajemen risiko terintegrasi."
+  ],
+  "fotoAdegan": "Workers in hairnets and gloves sorting frozen shrimp on a steel conveyor belt inside a seafood processing plant",
+  "takeaway": "Laporan ini netral bagi pemegang saham: kebakaran yang mengganggu produksi sudah terjadi enam bulan lalu dan klaim asuransinya sudah disetujui, sehingga sebagian besar kerugian finansialnya kemungkinan sudah tertutup, sementara rencana membangun pabrik baru dan menambah kapasitas pabrik 1 justru menunjukkan proses pemulihan sedang berjalan. Yang tersentuh di sini adalah kapasitas produksi, yakni seberapa banyak barang yang bisa dibuat perusahaan dalam sebulan, karena itu langsung memengaruhi berapa banyak barang yang bisa dijual dan akhirnya laba perusahaan; klaim asuransi yang cair juga memengaruhi arus kas, yaitu uang yang benar-benar masuk dan keluar dari kas perusahaan. Pelaku pasar biasanya mencermati pos ini karena gangguan produksi yang berlarut bisa menggerus pendapatan, sementara dana asuransi yang cair bisa menahan dampaknya. Yang perlu dipantau selanjutnya adalah paparan rinci kinerja keuangan dalam acara public expose pada 30 Desember 2026, termasuk kapan pabrik 3 yang baru benar-benar mulai beroperasi kembali.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public expose tahunan DPUM, pukul 10.00-11.30 WIB"
+   }
+  ]
  },
  {
   "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
@@ -499,6 +568,34 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Program ini adalah edisi ketiga sejak diluncurkan, menjangkau lebih dari 60 gerai di seluruh Indonesia dan mengumpulkan hampir 160 ribu kupon dari sekitar 45 ribu anggota program loyalitas E-Cityzen selama enam bulan masa transaksi. Yang jelas terdampak adalah konsumen setia Electronic City, terutama anggota program ini, karena hadiah mobil dan motor listrik hanya bisa didapat lewat kupon transaksi, bukan dibeli langsung. Yang belum bisa dibaca dari berita ini adalah apakah jumlah peserta kali ini lebih besar atau lebih kecil dibanding dua edisi sebelumnya, sebab angka pembanding itu tidak disebutkan, begitu juga belum ada informasi berapa besar biaya program ini dibandingkan dengan nilai transaksi yang berhasil didorongnya. Data yang bisa memastikan ke mana arah strategi ini adalah laporan kinerja PT Electronic City Indonesia Tbk pada periode mendatang, yang bisa menunjukkan apakah program loyalitas sebesar ini benar berkorelasi dengan kenaikan transaksi atau sekadar seremoni ulang tahun perusahaan.",
   "imageV": "my0b3arn"
+ },
+ {
+  "slug": "runs-rugi-semester-i-2026-rp3-85-miliar-pendapatan-turun-37",
+  "category": "Aksi Korporasi",
+  "title": "RUNS: [Rugi] Semester I/2026 Rp3,85 Miliar, Pendapatan Turun 37%",
+  "deck": "Laporan keuangan interim RUNS menunjukkan pendapatan semester I 2026 turun 37 persen dan rugi yang jadi beban pemegang saham melonjak lebih dari lima kali lipat dari tahun lalu.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T18:49:21",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-fd095fb3-cee1-42c5-b7fe-175c68473fce-1/FinancialStatement-2026-II-RUNS.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RUNS",
+  "tags": [
+   "RUNS",
+   "laporan keuangan",
+   "rugi bersih",
+   "likuiditas"
+  ],
+  "body": [
+   "PT Global Sukses Solusi Tbk (RUNS) melaporkan pendapatan usaha konsolidasian semester I 2026 sebesar Rp7,42 miliar, turun 37 persen dari Rp11,83 miliar pada periode sama tahun lalu, berdasarkan laporan keuangan interim tidak diaudit yang disampaikan ke Bursa Efek Indonesia pada 23 Desember 2026. Setelah dikurangi beban pokok pendapatan serta beban umum dan administrasi, perseroan mencatat rugi bersih Rp3,85 miliar, dibanding rugi Rp560 juta pada semester I 2025. Bagian rugi yang menjadi beban pemegang saham pengendali (pemilik entitas induk) tercatat Rp3,74 miliar, naik lebih dari lima kali lipat dari Rp678 juta setahun sebelumnya, sehingga rugi per saham dasar melebar dari Rp0,69 menjadi Rp3,81.",
+   "Di sisi neraca, total ekuitas perseroan turun menjadi Rp54,97 miliar per 30 Juni 2026 dari Rp58,85 miliar pada akhir 2025, sementara kas dan setara kas menyusut dari Rp2,03 miliar menjadi Rp1,25 miliar. Liabilitas jangka pendek melonjak hampir dua kali lipat menjadi Rp26,15 miliar dari Rp13,30 miliar, terutama karena seluruh sisa pinjaman bank sebesar Rp10,23 miliar, yang sebelumnya sebagian tercatat sebagai utang jangka panjang, kini masuk kategori jatuh tempo dalam satu tahun. Di tengah itu, arus kas dari aktivitas operasi justru berbalik positif Rp350,67 juta pada semester I 2026, dibanding arus kas negatif Rp223,01 juta pada periode sama tahun lalu.",
+   "Perseroan juga mencatat perubahan struktur permodalan. Berdasarkan akta notaris No. 14 tanggal 24 Juni 2026 yang disahkan Kementerian Hukum dan HAM pada 8 Juli 2026, RUNS mengkapitalisasi tambahan modal disetor sebesar Rp35,41 miliar menjadi modal ditempatkan dan disetor, sehingga nilai nominal saham berubah dari Rp4 menjadi Rp40 per saham. Jumlah saham beredar tetap 983.557.875 lembar, sehingga aksi ini tidak menambah jumlah saham maupun mengubah persentase kepemilikan pemegang saham. Dokumen ini juga mencantumkan dua entitas anak, yaitu PT Solusi Kampus Indonesia dengan kepemilikan 67,3 persen dan aset Rp16,48 miliar, serta PT Mahuta Global Teknologi dengan kepemilikan 99,2 persen dan aset Rp597,94 juta."
+  ],
+  "fotoAdegan": "Programmers working at multiple desks with blurred computer monitors in a modern software office, soft daylight",
+  "takeaway": "Laporan ini condong negatif bagi RUNS. Pendapatan turun tajam dan rugi yang menjadi beban pemegang saham melebar lebih dari lima kali lipat, sementara beban usaha tidak ikut susut sebanding. Yang paling perlu dicermati adalah modal sendiri perusahaan atau ekuitas, yaitu selisih antara aset dan utang yang jadi milik pemegang saham, yang terus tergerus karena kerugian menumpuk, ditambah reklasifikasi seluruh sisa pinjaman bank jadi utang yang harus dilunasi dalam setahun ke depan, sehingga aset lancar perseroan kini lebih kecil dari kewajiban jangka pendeknya, tanda tekanan likuiditas. Kabar baiknya, arus kas dari kegiatan operasional justru berbalik positif dibanding tahun lalu, meski belum cukup menutup kerugian di atas kertas. Yang perlu dipantau berikutnya adalah bagaimana RUNS melunasi atau merundingkan ulang pinjaman bank yang kini seluruhnya jatuh tempo dalam setahun, serta apakah tren penurunan pendapatan ini berlanjut pada laporan kuartal mendatang.",
+  "sentimen": "negatif",
+  "peristiwa": "lapkeu",
+  "judulIdx": "Penyampaian Laporan Keuangan Interim yang Tidak Diaudit"
  },
  {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
@@ -1144,6 +1241,41 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "public-expose-ctth-30-desember-rugi-2026-melebar-jadi-rp34-9-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose CTTH 30 Desember: Rugi 2026 [Melebar] jadi Rp34,9 M",
+  "deck": "Materi Public Expose Tahunan 2026 CTTH memproyeksikan rugi bersih Rp34,86 miliar, melebar dari Rp20,74 miliar pada 2025, dengan penjualan baru 60 persen dari target.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:28:31",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CTTH_E003_46fc63d4-881e-4e5b-a3ce-595e4e3c8374-20261223162832.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CTTH",
+  "tags": [
+   "CTTH",
+   "Citatah Tbk",
+   "Public Expose",
+   "kinerja keuangan"
+  ],
+  "body": [
+   "Citatah Tbk (CTTH) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang paparan publik yang dijadwalkan berlangsung di Jakarta pada 30 Desember 2026. Materi tersebut memuat proyeksi kinerja keuangan perseroan tahun 2026 yang masih merugi, dengan rugi bersih diperkirakan melebar menjadi Rp34,855 miliar dari rugi Rp20,742 miliar pada 2025 yang sudah diaudit.",
+   "Penjualan neto 2026 diproyeksikan hanya Rp84,002 miliar, turun dari realisasi 2025 sebesar Rp116,84 miliar, dan jauh di bawah target tahunan perseroan sebesar Rp140 miliar, atau baru tercapai 60 persen. Manajemen menyebut penundaan proyek domestik akibat sikap wait and see pengembang, ketidakpastian tarif dagang Amerika Serikat, dan dampak konflik Timur Tengah terhadap harga energi dan logistik sebagai penyebab utama. Penjualan sembilan bulan pertama 2026 tercatat Rp61,13 miliar, turun dari Rp88,34 miliar pada periode sama 2025, dengan penjualan marmer lokal anjlok dari Rp37,97 miliar menjadi Rp15,96 miliar dan bahan bangunan impor turun dari Rp50,37 miliar menjadi Rp45,16 miliar.",
+   "Ekuitas perseroan turun dari Rp164,70 miliar per akhir 2025 menjadi Rp145,43 miliar per akhir September 2026, sementara liabilitas naik dari Rp493,94 miliar menjadi Rp511,05 miliar. Arus kas dari kegiatan operasi masih negatif Rp2,35 miliar pada sembilan bulan 2026, meski membaik dibanding negatif Rp3,15 miliar pada periode yang sama tahun lalu. Kas dan setara kas perseroan tipis, naik dari Rp2,19 miliar menjadi Rp3,68 miliar, sementara rasio lancar turun dari 286,8 persen menjadi 252,9 persen.",
+   "Untuk 2027, Citatah menargetkan penjualan tumbuh 46,4 persen menjadi Rp123 miliar, didukung pesanan senilai Rp57 miliar yang sudah diterima untuk pengiriman tahun depan dan proyeksi kontribusi lebih dari 30 persen penjualan dari Indonesia Timur. Proyek yang diincar antara lain renovasi Terminal 1 dan Terminal 3 Bandara Soekarno-Hatta, proyek Summarecon Bekasi dan Summarecon BSD, dua proyek rumah ibadah di Jakarta dan Solo, Pullman Hotel Balikpapan, serta The EDITION Hotel Bali, Karma Kandara Villa, dan Raffles Hotel Villa di Bali. Di luar bisnis inti batu alam, perseroan tengah menjajaki kerja sama dengan Chememan melalui anak usaha PT Bukit Bunea, yang 99 persen sahamnya masih dimiliki Citatah, untuk mengembangkan batu kapur dan quicklime dengan kapasitas awal 200.000 ton per tahun dan potensi hingga 500.000 ton per tahun. Namun perizinan proyek ini diperkirakan baru rampung pada triwulan II 2027 dan pelaksanaannya tetap bersyarat."
+  ],
+  "fotoAdegan": "Workers polishing large pale marble slabs on an industrial production line, stone dust in the air, factory lighting",
+  "takeaway": "Laporan ini condong negatif bagi Citatah: proyeksi rugi 2026 melebar signifikan dibanding 2025, dan penjualan tahun ini hanya mencapai 60 persen dari target yang dipatok Rp140 miliar. Pos yang paling tersentuh adalah ekuitas, yaitu modal bersih pemegang saham setelah dikurangi utang, yang susut dari Rp164,70 miliar menjadi Rp145,43 miliar dalam sembilan bulan karena kerugian berjalan terus menggerus kekayaan pemegang saham. Arus kas operasi, yaitu uang tunai yang benar-benar masuk dari kegiatan usaha sehari-hari, juga masih minus meski membaik, tanda bahwa penjualan belum cukup menutup biaya operasional. Yang perlu dipantau selanjutnya adalah penjelasan manajemen dalam paparan publik 30 Desember 2026, kepastian izin kerja sama batu kapur dengan Chememan yang ditargetkan rampung triwulan II 2027, serta realisasi pesanan Rp57 miliar untuk pengiriman 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Pelaksanaan Public Expose Tahunan 2026 Citatah"
+   }
+  ]
+ },
+ {
   "slug": "akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t",
   "category": "Perbankan",
   "title": "Akad Massal [71.000] Rumah Subsidi, BRI Salurkan Rp14,58 T",
@@ -1224,6 +1356,94 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Kelautan dan Perikanan",
   "takeaway": "Yang benar-benar berubah adalah KKP mulai membangun 414 kolam budidaya modern di Jawa Timur, bagian dari target nasional 40.000 titik sampai 2029, dengan bantuan bibit dan pakan gratis untuk desa dan pesantren yang ikut program. Yang terdampak langsung adalah desa dan pesantren penerima fasilitas, serta pelaku usaha perikanan Jatim yang berharap bisa menggeser posisi Vietnam sebagai pemasok lele dan nila ke Jepang. Tapi dua angka ini perlu dibandingkan, hitungan Menko Pangan menyebut satu lokasi menghasilkan sekitar 30 ton ikan per tahun, jadi 414 lokasi baru setara belasan ribu ton, jauh di bawah produksi lele dan nila Jatim yang sudah mencapai 223 ribu ton setahun. Soal ekspor ke Jepang pun baru sebatas penjajakan kerja sama dengan satu distributor, belum ada angka volume, nilai kontrak, atau tanggal mulai pengiriman. Arah program ini baru akan terlihat jelas kalau KKP merilis progres pembangunan titik-titik berikutnya menuju target 40.000, atau Pemprov Jatim mengumumkan kontrak ekspor konkret ke Jepang.",
   "imageV": "mxzwzgdh"
+ },
+ {
+  "slug": "avia-tambah-saham-dextone-rp553-36-m-kepemilikan-ke-37-5",
+  "category": "Aksi Korporasi",
+  "title": "AVIA Tambah Saham Dextone Rp553,36 M: [Kepemilikan] ke 37,5%",
+  "deck": "AVIA menambah penyertaan modal di PT Dextone Lemindo senilai Rp553,36 miliar, sehingga kepemilikannya naik dari 16,67% menjadi 37,50%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:55:45",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_AVIA_E019_ce926e47-f348-46c1-8520-d296f04bfaa6-20261223155546.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AVIA",
+  "tags": [
+   "AVIA",
+   "Dextone Lemindo",
+   "penyertaan modal",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Avia Avian Tbk (AVIA) menambah penyertaan modal sahamnya di PT Dextone Lemindo pada 23 Desember 2026, berdasarkan Akta Pernyataan Keputusan Para Pemegang Saham Secara Edaran Dextone No. 83 yang dibuat di hadapan notaris Rudy Siswanto di Jakarta Utara. Dengan mengambil bagian atas peningkatan modal ditempatkan dan disetor Dextone, porsi kepemilikan AVIA naik dari sebelumnya 16,67% menjadi 37,50%. Nilai transaksi penambahan modal ini tercatat Rp553,36 miliar.",
+   "Setelah transaksi ini, susunan pemegang saham Dextone menjadi PT Sinar Panca Kencana sebesar 50,00%, AVIA 37,50%, dan PT Ksatria Artha Sentosa 12,50%. Artinya AVIA naik dari pemegang saham minoritas kecil menjadi pemegang saham kedua terbesar di Dextone, meski kendali tetap berada di tangan PT Sinar Panca Kencana sebagai pemegang saham mayoritas.",
+   "Perseroan menyatakan transaksi ini bukan transaksi afiliasi maupun transaksi yang mengandung benturan kepentingan menurut POJK No. 42/POJK.04/2020. Transaksi ini juga tidak masuk kategori transaksi material menurut POJK No. 17/POJK.04/2020 karena nilainya di bawah 20% dari ekuitas Perseroan berdasarkan laporan keuangan dengan penelaahan terbatas per 30 Juni 2026. Direksi dan Dewan Komisaris AVIA menegaskan tidak ada dampak negatif dari transaksi ini terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Perseroan."
+  ],
+  "fotoAdegan": "Factory workers in protective gloves monitoring large mixing vats of industrial adhesive on a production line, bright overhead lighting",
+  "takeaway": "Penambahan modal Rp553,36 miliar ini condong positif bagi AVIA karena memperbesar posisinya di Dextone dari pemegang saham minoritas kecil menjadi pemegang saham kedua terbesar, dan Perseroan sendiri menyatakan tidak ada dampak negatif terhadap keuangan maupun operasionalnya. Yang tersentuh dari transaksi ini adalah kas AVIA, yang berkurang Rp553,36 miliar dan berpindah menjadi aset penyertaan pada entitas asosiasi di neraca perusahaan, bukan laba per saham atau beban utang karena ini bukan penerbitan saham baru maupun pinjaman. Nilainya memang di bawah 20 persen ekuitas AVIA per Juni 2026 sehingga tidak masuk kategori transaksi material menurut aturan OJK, tetapi porsi kepemilikan yang naik lebih dari dua kali lipat tetap pantas dicermati karena mencerminkan komitmen modal yang cukup besar pada satu entitas. Yang perlu dipantau selanjutnya adalah bagaimana kinerja Dextone ke depan tercermin dalam laporan keuangan konsolidasian AVIA, karena dokumen ini tidak menyebut tanggal atau target lanjutan apa pun terkait rencana investasi tersebut.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perseroan melakukan peningkatan penyertaan modal saham dalam PT Dextone Lemindo (“Dextone”)."
+ },
+ {
+  "slug": "mcor-komisaris-independen-mohamad-hasan-mundur",
+  "category": "Aksi Korporasi",
+  "title": "MCOR: Komisaris Independen Mohamad Hasan [Mundur]",
+  "deck": "Mohamad Hasan mundur dari kursi Komisaris Independen MCOR per 22 Desember 2026, masih menunggu restu OJK sebelum disahkan RUPS.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:53:34",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MCOR_E019_f91db9bb-ac5f-4230-adf6-8f303b6b94fb-20261223155335.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MCOR",
+  "tags": [
+   "MCOR",
+   "komisaris independen",
+   "tata kelola perusahaan",
+   "CCB Indonesia"
+  ],
+  "body": [
+   "PT Bank China Construction Bank Indonesia Tbk (MCOR) mengumumkan telah menerima surat pengunduran diri Mohamad Hasan dari jabatan Komisaris Independen pada 22 Desember 2026. Sesuai POJK Nomor 17 Tahun 2023 tentang Penerapan Tata Kelola Bagi Bank Umum, pengunduran diri ini masih dalam proses pengajuan persetujuan Otoritas Jasa Keuangan (OJK). Setelah OJK menyetujui, permohonan itu baru akan diajukan ke Rapat Umum Pemegang Saham (RUPS) yang digelar dalam waktu 90 hari sesuai ketentuan POJK, dan pengunduran diri baru efektif setelah disetujui RUPS.",
+   "Perseroan menegaskan kejadian ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha, dan tetap beraktivitas normal. Untuk menghindari kekosongan jabatan, perseroan secara paralel sudah mengajukan permohonan Penilaian Kemampuan dan Kepatutan (PKK) ke OJK atas calon pengganti Mohamad Hasan. Surat keterbukaan informasi ini ditandatangani Direktur Utama Jiang Yongdong dan Direktur Kepatuhan Andreas Basuki, dengan tembusan ke Bursa Efek Indonesia."
+  ],
+  "fotoAdegan": "Exterior of a modern glass office tower in Jakarta's business district, overcast sky, street traffic below",
+  "takeaway": "Laporan ini netral bagi emiten karena ini murni pergantian personel pengawas, bukan masalah kinerja keuangan, dan perseroan sudah mengantisipasinya dengan langsung mengajukan calon pengganti ke OJK. Yang tersentuh di sini bukan angka di laporan keuangan, melainkan tata kelola perusahaan, sebab komisaris independen bertugas mengawasi direksi mewakili kepentingan pemegang saham minoritas, jadi kekosongan sementara posisi ini perlu dipastikan tidak melemahkan fungsi pengawasan itu. Yang perlu dipantau selanjutnya adalah apakah OJK menyetujui pengunduran diri Mohamad Hasan, hasil uji kelayakan calon penggantinya, dan RUPS yang baru bisa digelar paling lambat 90 hari setelah persetujuan OJK itu keluar.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Informasi atau Fakta Material lainnya Permohonan Pengunduran Diri Komisaris Independen PT Bank China Construction Bank Indonesia Tbk"
+ },
+ {
+  "slug": "transaksi-afiliasi-smra-suntik-modal-rp60-5-miliar-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SMRA: [Suntik Modal] Rp60,5 Miliar ke Anak Usaha",
+  "deck": "SMRA menambah modal Rp60,5 miliar ke anak usaha PT Serpong Cipta Kreasi, dilaporkan ke OJK dan BEI pada 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:41:35",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRA_E019_aa875d67-39ea-47c3-b089-445871a827c8-20261223154137.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMRA",
+  "tags": [
+   "SMRA",
+   "Transaksi Afiliasi",
+   "Summarecon Agung",
+   "Serpong Cipta Kreasi"
+  ],
+  "body": [
+   "PT Summarecon Agung Tbk (SMRA) melaporkan transaksi afiliasi berupa penambahan modal sebesar Rp60.547.400.000 kepada PT Serpong Cipta Kreasi, perusahaan yang dikendalikan oleh SMRA. Laporan ini disampaikan kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia pada 23 Desember 2026, mengacu pada Peraturan OJK Nomor 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan.",
+   "Dalam dokumen tersebut tercatat tanggal penerimaan pemberitahuan perubahan anggaran dasar PT Serpong Cipta Kreasi, yakni 23 Desember 2026, bersamaan dengan tanggal kejadian penambahan modal itu sendiri. SMRA menyatakan bahwa transaksi ini tidak memiliki dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan.",
+   "Laporan ditandatangani oleh Lydia Tjio selaku Sekretaris Perusahaan SMRA, tanpa penjelasan lebih lanjut mengenai peruntukan dana tambahan modal tersebut di PT Serpong Cipta Kreasi."
+  ],
+  "fotoAdegan": "Construction workers on scaffolding at a mixed-use residential tower site in a Jakarta suburb, late afternoon light",
+  "takeaway": "Laporan ini netral bagi SMRA, karena dana yang disetor hanya berpindah dari perseroan induk ke anak usaha yang memang sudah dikendalikan penuh, bukan transaksi dengan pihak luar yang mengubah peta kepemilikan atau kendali. Pos yang tersentuh adalah ekuitas dan kas: nilai investasi SMRA di PT Serpong Cipta Kreasi naik sebesar Rp60,5 miliar, sementara kas perseroan berkurang dalam jumlah yang sama, namun di laporan keuangan konsolidasi kedua angka ini saling meniadakan sehingga kekayaan bersih grup secara keseluruhan tidak berubah. Dokumen ini tidak menyebut rencana penggunaan dana di PT Serpong Cipta Kreasi maupun agenda lanjutan, sehingga yang perlu dipantau adalah laporan keuangan berikutnya untuk melihat proyek atau kebutuhan apa yang dibiayai dari suntikan modal ini.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Transaksi Afiliasi PT Summarecon Agung Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Penerimaan pemberitahuan perubahan anggaran dasar Serpong Cipta Kreasi"
+   }
+  ]
  },
  {
   "slug": "pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch",
@@ -1630,6 +1850,33 @@ var ARTICLES = [
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+ },
+ {
+  "slug": "uma-rsgk-18-desember-penjelasan-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "UMA RSGK 18 Desember: [Penjelasan] Tak Ada Info Material",
+  "deck": "RSGK menjawab permintaan penjelasan Bursa soal lonjakan transaksi dan penurunan harga sahamnya pada 18 Desember 2026, menegaskan tidak ada fakta material yang belum diungkap.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T13:24:49",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_RSGK_E023A_c44f6ca5-61b6-4cb7-b320-fd75f91ff4c9-20261223132451.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "RSGK",
+  "tags": [
+   "RSGK",
+   "Unusual Market Activity",
+   "RS Grha Kedoya",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) meminta penjelasan kepada PT Kedoya Adyaraya Tbk (RSGK) melalui surat elektronik nomor S-15995/BEI.PP3/12-2026 tertanggal 21 Desember 2026, menyusul peningkatan aktivitas transaksi dan penurunan harga saham RSGK pada 18 Desember 2026. RSGK, pemilik RS Grha Kedoya, merespons lewat surat nomor 067/DIR-KA-CORSEC/XII/2026 tertanggal 23 Desember 2026 yang ditandatangani Corporate Secretary Salsabila Firdausa.",
+   "Dalam jawabannya, manajemen RSGK menyatakan sampai dengan tanggal surat tersebut tidak mengetahui adanya informasi atau fakta material apa pun terkait pergerakan harga sahamnya, baik yang diatur dalam POJK Nomor 31/POJK.04/2015 tentang Keterbukaan Informasi maupun Peraturan I-E Bursa. Perseroan juga menyebut tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur POJK Nomor 11/2017 yang kini digantikan POJK Nomor 4 Tahun 2024 tentang Laporan Kepemilikan Saham, serta memastikan tidak ada rencana aksi korporasi yang berdampak pada status pencatatan sahamnya di Bursa setidaknya dalam tiga bulan ke depan.",
+   "Soal rencana pemegang saham utama, Corporate Secretary mengonfirmasi langsung kepada Pemegang Saham Pengendali dan Utama RSGK. Hasilnya, pihak pengendali menyatakan tetap percaya pada prospek bisnis Perseroan di sektor layanan kesehatan dan akan mempertahankan kepemilikan sahamnya, tanpa menyinggung rencana menambah atau mengurangi porsi kepemilikan tersebut."
+  ],
+  "fotoAdegan": "Nurses walking down a quiet hospital corridor past a reception desk, soft morning light through tall windows.",
+  "takeaway": "Penjelasan ini condong netral bagi RSGK, karena tidak membawa angka atau fakta baru yang mengubah kinerja perusahaan, hanya konfirmasi bahwa penurunan harga pada 18 Desember tidak dipicu informasi material yang disembunyikan dari publik. Yang sebenarnya disinggung di sini bukan laporan keuangan seperti ekuitas atau laba per saham, melainkan soal kepemilikan: pemegang saham pengendali menegaskan tidak berniat melepas sahamnya, sehingga untuk saat ini tidak ada tambahan pasokan saham dari pemain besar yang bisa menekan harga lebih jauh. Yang perlu dipantau berikutnya adalah apakah dalam tiga bulan ke depan sejak surat ini, seperti dijanjikan RSGK, benar tidak muncul aksi korporasi apa pun, serta apakah Bursa akan kembali meminta penjelasan jika harga sahamnya masih bergejolak.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
@@ -9327,8 +9574,8 @@ var ARTICLES = [
  {
   "slug": "dooh-public-expose-22-des-right-issue-154-78-m-saham-dilusi-95",
   "category": "Aksi Korporasi",
-  "title": "DOOH Public Expose 22 Des: [Right Issue] 154,78 M Saham, Dilusi 95%",
-  "deck": "RUPSLB menyetujui rights issue sebanyak-banyaknya 154,78 miliar saham dengan dilusi maksimum 95,24%, dipaparkan dalam public expose DOOH 22 Desember 2026.",
+  "title": "Public Expose DOOH 22 Des: Pinjaman SII [Wajar], Bisa Konversi",
+  "deck": "Public expose DOOH 22 Desember mengungkap pinjaman Rp5 triliun dari SII dinyatakan wajar dan bisa dilunasi lewat konversi saham dalam rights issue, bukan hanya tunai.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 Desember 2026",
   "isoDate": "2026-12-17T16:12:36",
@@ -9337,18 +9584,19 @@ var ARTICLES = [
   "emiten": "DOOH",
   "tags": [
    "DOOH",
-   "rights issue",
-   "dilusi saham",
-   "infrastruktur AI"
+   "Right Issue",
+   "Public Expose",
+   "Pinjaman Afiliasi"
   ],
   "body": [
-   "PT Nexora Energy Infrastructure Tbk, nama baru dari PT Era Media Sejahtera Tbk dengan kode saham DOOH, akan menggelar Public Expose Tahunan 2026 pada Selasa, 22 Desember 2026 pukul 14.00 WIB secara daring. Materi yang disampaikan ke Bursa Efek Indonesia lewat surat bernomor 088/CORSEC.PUBEX/NXR/XII/2026 yang ditandatangani Direktur Utama Vicktor Aritonang memaparkan transformasi Perseroan dari bisnis media iklan luar ruang menjadi platform energi, pusat data, dan infrastruktur AI, sekaligus merinci agenda rights issue yang sudah disetujui pemegang saham.",
-   "Dari sisi keuangan, pendapatan sembilan bulan 2026 tercatat Rp101,9 miliar, turun 17,3 persen dibanding Rp123,2 miliar pada periode sama 2025, dengan iklan luar ruang masih jadi andalan sebesar Rp90,2 miliar atau 88,5 persen dari total pendapatan, disumbang pelanggan utama grup Folago sebesar 45,4 persen dan Telemedia 10,4 persen. Pendapatan konsultasi anjlok dari Rp27,5 miliar menjadi Rp1,8 miliar karena kontrak 2025 sudah selesai, sementara lini merchandise dan event tumbuh. Laba usaha justru berubah jadi rugi Rp8,7 miliar dari sebelumnya untung Rp11,7 miliar, namun laba bersih melonjak ke Rp67 miliar dari Rp5,5 miliar karena ada pos pendapatan lain-lain neto sebesar Rp93,7 miliar. Laba per saham tercatat Rp9,23 dibanding Rp0,88 setahun sebelumnya. Di neraca, kas naik 62,7 persen jadi Rp222,6 miliar, total liabilitas turun 60,7 persen jadi Rp38,4 miliar, dan total ekuitas naik 26,1 persen jadi Rp313,2 miliar, sehingga rasio utang terhadap ekuitas turun dari 0,39 kali menjadi 0,12 kali.",
-   "Transformasi ini dipicu masuknya PT Sinergi Internasional Investama (SII) sebagai pengendali baru dengan 51,00 persen saham sejak 30 Juli 2026, menggantikan PT Prambanan Investasi Sukses, yang kemudian diikuti tender offer wajib pada 5 Oktober sampai 3 November 2026 atas 33,91 persen saham publik tanpa ada pemegang saham yang melepas sahamnya. RUPSLB 9 November 2026 menyetujui nama dan logo baru, domisili di Jakarta Barat, penambahan KBLI perusahaan induk, kenaikan modal dasar dari Rp245 miliar menjadi Rp3 triliun, pinjaman dari SII hingga Rp5 triliun, akuisisi 6,685 miliar saham atau 29,88 persen PT Sinergi Inti Andalan Prima Tbk oleh anak usaha Perseroan, serta rencana rights issue atau PMHMETD I. Rights issue ini akan menerbitkan saham baru sebanyak-banyaknya 154,78 miliar lembar bernilai nominal Rp10 disertai Waran Seri II, dengan potensi dilusi maksimum 95,24 persen bila pemegang saham tidak menebus haknya. Dana hasil rights issue rencananya dipakai melunasi pinjaman SII yang sudah cair Rp2 triliun dari plafon Rp5 triliun, serta membiayai ekspansi pusat data AI, jaringan fiber, dan pembangkit energi hijau. Harga pelaksanaan akan ditetapkan Direksi dan diumumkan dalam Prospektus, dengan batas pelaksanaan paling lambat 12 bulan sejak RUPSLB."
+   "PT Nexora Energy Infrastructure Tbk (DOOH) melaporkan ke Bursa Efek Indonesia hasil Public Expose Tahunan 2026 yang digelar 22 Desember lalu secara daring via Zoom dan dihadiri 19 investor. Dalam sesi tanya jawab, Direktur Utama Vicktor Aritonang dan Direktur Devi Nisa Suhartono mengungkap bahwa pinjaman dari pengendali PT Sinergi Internasional Investama (SII) hingga Rp5 triliun telah dinyatakan wajar oleh penilai independen KJPP Toha, Okky, Heru dan Rekan dalam laporan 29 Oktober 2026. Bunganya 7,5 persen per tahun, lebih rendah dari rata-rata bunga kredit investasi bank pemerintah 8,08 persen, tanpa jaminan, dan bisa dilunasi lebih awal tanpa penalti. Poin yang paling relevan bagi pemegang saham: pelunasan pinjaman ini bisa dilakukan lewat konversi menjadi saham dalam rights issue PMHMETD I, bukan semata pelunasan tunai.",
+   "Manajemen juga menjelaskan urutan pembangunan lima lapis infrastruktur yang direncanakan. Jaringan fiber jadi prioritas karena sudah menghasilkan pendapatan, dengan sekitar 9.200 km dari rencana 25.500 km sudah beroperasi. Pembangkit listrik tenaga surya 2 gigawatt di Cianjur disiapkan untuk memasok kampus pusat data AI 1,6 gigawatt di Purwakarta, yang dirancang terhubung ke empat gardu PLN 150/500 kV dan empat jalur fiber. Perseroan juga mengonfirmasi rencana menjadi perusahaan induk, dengan setiap lini bisnis seperti media, energi, pusat data, dan jaringan dijalankan lewat anak usaha atau usaha patungan, dan dana rights issue terbuka juga untuk akuisisi baru.",
+   "Rights issue atau PMHMETD I yang sudah disetujui RUPSLB sebelumnya tetap sebanyak-banyaknya 154,78 miliar saham baru disertai Waran Seri II, dengan potensi dilusi maksimum 95,24 persen bagi pemegang saham yang tidak menebus haknya. Harga pelaksanaan masih akan ditetapkan Direksi dan diumumkan lewat Prospektus, dengan batas pelaksanaan paling lambat 12 bulan sejak RUPSLB 9 November 2026.",
+   "Transformasi dari bisnis media iklan luar ruang menjadi infrastruktur energi dan pusat data AI ini dipicu masuknya SII sebagai pengendali baru dengan 51 persen saham sejak 30 Juli 2026, menggantikan PT Prambanan Investasi Sukses, yang diikuti tender offer wajib pada Oktober-November 2026 tanpa ada pemegang saham publik yang melepas sahamnya. Pada sembilan bulan pertama 2026, pendapatan DOOH tercatat Rp101,9 miliar, turun 17,3 persen dibanding periode sama 2025, sementara laba bersih melonjak ke Rp67 miliar karena pos pendapatan lain-lain Rp93,7 miliar, bukan dari bisnis inti yang justru merugi Rp8,7 miliar."
   ],
   "fotoAdegan": "Workers installing rows of solar panels at a large solar farm, transmission towers in the background, West Java hillside, midday light.",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama karena rencana rights issue (PMHMETD I) membuka potensi dilusi hingga 95,24 persen jika mereka tidak ikut menebus jatah sahamnya, sementara lonjakan laba bersih dua belas kali lipat ternyata bukan dari bisnis inti, yang justru mencatat rugi usaha Rp8,7 miliar, melainkan dari pos pendapatan lain-lain sekali jalan senilai Rp93,7 miliar. Yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu saham baru diterbitkan sebanyak-banyaknya 154,78 miliar lembar, kue kepemilikan pemegang saham lama otomatis mengecil dan laba yang sama akan dibagi ke jumlah saham yang jauh lebih banyak, meski di sisi lain ekuitas Perseroan sudah naik 26,1 persen dan utangnya turun tajam berkat modal yang masuk dari pengendali baru. Pelaku pasar juga perlu mencermati bahwa dana rights issue ini akan dipakai melunasi pinjaman dari pengendali sendiri, SII, bukan murni dana segar dari luar. Yang perlu dipantau berikutnya adalah efektifnya pernyataan pendaftaran PMHMETD I di OJK dan harga pelaksanaan yang baru akan diumumkan Direksi lewat Prospektus, karena RUPSLB mematok batas pelaksanaan paling lambat 12 bulan sejak 9 November 2026, serta pemaparan lebih rinci dalam public expose pada 22 Desember 2026.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini condong netral karena sebagian besar isinya konfirmasi dan penjelasan atas keputusan yang sudah diambil, bukan fakta baru yang mengubah arah, meski ada satu detail penting: pelunasan pinjaman Rp2 triliun dari SII yang sudah cair ternyata bisa dilakukan lewat konversi menjadi saham dalam rights issue, bukan semata pelunasan tunai. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham, karena opsi konversi ini berarti sebagian jatah saham baru dalam PMHMETD I bisa diserap sendiri oleh SII untuk menghapus utangnya, bukan oleh dana segar dari investor baru; sementara beban bunga pinjaman ini relatif ringan bagi Perseroan, 7,5 persen per tahun, di bawah rata-rata bunga kredit investasi bank pemerintah 8,08 persen, dan sudah dinilai wajar oleh penilai independen. Yang perlu dipantau berikutnya adalah efektifnya pernyataan pendaftaran PMHMETD I di Otoritas Jasa Keuangan dan penetapan harga pelaksanaan oleh Direksi dalam Prospektus, karena RUPSLB 9 November 2026 mematok batas waktu pelaksanaan rights issue paling lambat 12 bulan setelahnya.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -9362,9 +9610,18 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-22",
-    "acara": "Public expose tahunan, pemaparan kinerja dan rights issue"
+    "acara": "Public expose tahunan dilaksanakan, bahas kinerja dan rights issue"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T11:19:41",
+    "ringkas": "Public expose DOOH: pinjaman SII Rp5 triliun dinyatakan wajar, bisa dilunasi lewat konversi saham, bukan hanya tunai.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DOOH_E003_98218490-7d43-4ee0-a071-4d41c45f2ceb-20261223111943.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T11:19:41"
  },
  {
   "slug": "pkpu-dan-pailit-poly-8-permohonan-ditolak-kasasi-ke-ma",
@@ -11372,8 +11629,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-kios-21-desember-penjualan-anjlok-55-di-9m-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KIOS 21 Desember: [Penjualan] Anjlok 55% di 9M 2026",
-  "deck": "Kioson menggelar public expose tahunan Senin, 21 Desember 2026 pukul 14.00 WIB, memaparkan penjualan neto yang turun 55 persen namun rugi menyusut 63 persen pada sembilan bulan pertama 2026.",
+  "title": "Public Expose KIOS 21 Desember: [Hasil] Dihadiri 10 Investor",
+  "deck": "Kioson merampungkan Public Expose Tahunan 2026 pada 21 Desember, dihadiri 10 investor non-manajemen, sementara penjualan 9M 2026 masih tercatat anjlok 55 persen dari tahun sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T16:55:58",
@@ -11382,18 +11639,19 @@ var ARTICLES = [
   "emiten": "KIOS",
   "tags": [
    "KIOS",
-   "public expose",
-   "laporan keuangan",
-   "Kioson"
+   "Public Expose",
+   "Kioson",
+   "Kinerja Keuangan"
   ],
   "body": [
-   "PT Kioson Komersial Indonesia Tbk (KIOS) akan menggelar Public Expose Tahunan 2026 pada Senin, 21 Desember 2026, pukul 14.00 WIB hingga selesai, secara daring melalui Zoom. Materi paparan disampaikan ke Bursa Efek Indonesia melalui surat Nomor 74/KIOS-BEI/XII/2026 tertanggal 16 Desember 2026 yang ditandatangani Direktur Utama Ornela Bartin Sutan Giri, merujuk pemberitahuan rencana paparan publik sebelumnya tanggal 7 Desember 2026. Jajaran direksi perseroan dijadwalkan hadir dalam sesi ini.",
-   "Materi yang dibagikan memuat kinerja keuangan interim per 30 September 2026. Penjualan neto tercatat Rp3,65 miliar, turun 55 persen dari Rp8,12 miliar pada periode sama tahun lalu. Laba bruto ikut tergerus 76,3 persen menjadi Rp395 juta dari sebelumnya Rp1,67 miliar. Meski begitu, rugi periode berjalan mengecil 63 persen menjadi Rp735 juta, dari rugi Rp1,99 miliar pada 9 bulan pertama 2025. Dari sisi komposisi, pendapatan jasa manajemen persediaan menyumbang Rp1,93 miliar (53 persen) dan produk digital Rp1,72 miliar (47 persen).",
-   "Di sisi neraca, total aset Kioson turun 7,2 persen menjadi Rp139,7 miliar, sementara total liabilitas anjlok 83,7 persen menjadi Rp1,96 miliar. Utang usaha turun dari Rp7,1 miliar menjadi Rp0,76 miliar dan utang lain-lain dari Rp3,66 miliar menjadi Rp0,38 miliar. Penyusutan liabilitas ini ditopang pencairan uang jaminan Rp9,1 miliar yang menghasilkan arus kas neto dari aktivitas investasi Rp9,09 miliar, dipakai menutup kewajiban operasional. Beban umum dan administrasi turun 55,7 persen menjadi Rp1,78 miliar karena penurunan gaji dan upah, ditambah pemulihan cadangan piutang Rp780 juta yang dicatat sebagai penghasilan lain-lain. Total ekuitas nyaris stabil di Rp137,7 miliar, turun tipis 0,5 persen, dengan rasio liabilitas neto terhadap ekuitas membaik ke 0,01 kali dari 0,08 kali pada akhir 2025.",
-   "Materi juga memuat struktur pemegang saham per 30 September 2026: PT Artav Mobile Indonesia menguasai 32,56 persen, PT Prambanan Investasi Sukses 7,75 persen, dan publik 59,69 persen dengan kepemilikan masing-masing di bawah 5 persen. Entitas induk langsung perseroan adalah PT Artav Mobile Indonesia dengan entitas induk terakhir PT Kharisma Pratama Indonesia. Untuk strategi 2026, Kioson menyebut fokus pada peningkatan kualitas layanan, pengembangan aplikasi, serta perluasan jaringan gudang digital yang saat ini mengoperasikan 85 gudang, menaungi 35 brand FMCG, dan 8.481 mitra warung."
+   "PT Kioson Komersial Indonesia Tbk (KIOS) telah merampungkan Public Expose Tahunan 2026 pada Senin, 21 Desember 2026, pukul 14.00 WIB, secara virtual melalui aplikasi Zoom. Perseroan melaporkan hasil pelaksanaannya ke Bursa Efek Indonesia melalui surat Nomor 76/KIOS-BEI/XII/2026 tertanggal 23 Desember 2026, merujuk surat penyampaian materi sebelumnya Nomor 74/KIOS-BEI/XII/2026 tanggal 16 Desember 2026. Acara ini dihadiri 10 peserta di luar jajaran direksi dan karyawan Kioson, dengan Direktur Utama Ornela Bartin Sutan Giri mewakili manajemen menjawab pertanyaan dari investor.",
+   "Dalam sesi tanya jawab, manajemen mengungkap sejumlah informasi yang belum pernah dipublikasikan dalam materi sebelumnya. Jumlah saham Kioson yang beredar per 30 September 2026 tercatat 1.075.862.960 lembar. Perseroan juga memiliki dua entitas anak, yaitu PT Retail Kita Indonesia dengan kepemilikan 99,99 persen yang menjalankan lini distribusi RetailKita, dan PT Gudang Pintar Indonesia dengan kepemilikan 70 persen yang menjalankan lini pergudangan digital Gudang Pintar. Ekosistem bisnis Kioson saat ini mencakup aplikasi Kioson App, layanan pergudangan Gudang Pintar, dan distribusi produk FMCG lewat RetailKita, yang didukung 85 gudang operasional, 35 merek FMCG, dan 8.481 mitra warung.",
+   "Kinerja keuangan yang dipaparkan tidak berubah dari materi yang lebih dulu disampaikan ke bursa pada 16 Desember 2026. Penjualan neto Kioson pada sembilan bulan pertama 2026 tercatat Rp3,65 miliar, turun 55 persen dibanding periode sama tahun lalu, sementara laba bruto tergerus 76,3 persen menjadi Rp395 juta. Meski begitu, rugi periode berjalan mengecil 63 persen menjadi Rp735 juta, ditopang efisiensi beban umum dan administrasi yang turun 55,7 persen menjadi Rp1,78 miliar serta pemulihan cadangan piutang Rp780 juta.",
+   "Di sisi neraca, total aset turun 7,2 persen menjadi Rp139,7 miliar dan total liabilitas anjlok 83,7 persen menjadi Rp1,96 miliar, ditopang pencairan uang jaminan Rp9,1 miliar yang menghasilkan arus kas neto dari aktivitas investasi Rp9,09 miliar untuk menutup kewajiban usaha. Total ekuitas, yaitu nilai kekayaan bersih yang menjadi hak pemegang saham, nyaris stabil di Rp137,7 miliar, turun tipis 0,5 persen, sehingga rasio liabilitas neto terhadap ekuitas membaik menjadi 0,01 kali dari 0,08 kali pada akhir 2025.",
+   "Untuk strategi ke depan, manajemen menyebut tiga prioritas di bawah tema #Beyond2026: peningkatan kualitas layanan, pengembangan produk dan aplikasi, serta perluasan jaringan gudang digital dan kemitraan UMKM. Perseroan menegaskan rencana tersebut bersifat perkiraan ke depan sehingga realisasinya bisa berbeda dari yang direncanakan."
   ],
   "fotoAdegan": "Workers arranging cardboard boxes on tall metal shelves inside a modern warehouse distribution center, forklift nearby, overhead fluorescent lighting",
-  "takeaway": "Laporan ini condong negatif karena penjualan neto Kioson anjlok 55 persen dan laba bruto susut 76,3 persen pada sembilan bulan pertama 2026, tanda bisnis inti masih menyusut tajam, meski rugi bersihnya mengecil berkat pemangkasan biaya dan pencairan uang jaminan Rp9,1 miliar yang bukan berasal dari aktivitas penjualan. Yang tersentuh di sini adalah penjualan sebagai indikator permintaan pasar, laba bruto sebagai ukuran margin bisnis inti, dan arus kas dari aktivitas investasi yang menunjukkan dari mana dana penutup kewajiban benar-benar berasal, bukan sekadar angka laba rugi di atas kertas. Ekuitas pemegang saham relatif tertahan di Rp137,7 miliar karena liabilitas ikut menyusut tajam, sehingga nilai buku perusahaan belum turun signifikan meski pendapatan merosot. Yang perlu dipantau berikutnya adalah paparan publik tahunan Kioson pada Senin, 21 Desember 2026 pukul 14.00 WIB, saat manajemen kemungkinan akan dimintai penjelasan soal strategi memulihkan penjualan yang terus menurun.",
+  "takeaway": "Laporan hasil public expose ini condong negatif bagi Kioson, bukan karena ada kabar buruk baru, melainkan karena acara ini hanya menegaskan ulang kinerja 9M 2026 yang sudah lebih dulu lemah, yakni penjualan anjlok 55 persen, tanpa strategi konkret baru untuk membalikkan tren itu selain rencana jangka panjang yang sifatnya belum pasti terlaksana. Yang tersentuh dari paparan ini adalah ekuitas, yaitu nilai kekayaan bersih yang jadi milik pemegang saham, yang bertahan di Rp137,7 miliar karena liabilitas ikut menyusut tajam, bukan karena bisnis membaik; jumlah saham beredar sebesar 1.075.862.960 lembar, yang jadi dasar perhitungan laba atau rugi per saham; dan arus kas dari aktivitas investasi sebesar Rp9,09 miliar, yang menunjukkan dana penutup utang Kioson berasal dari pencairan uang jaminan, bukan dari hasil penjualan produknya. Partisipasi publik dalam acara ini juga tergolong tipis, hanya 10 investor di luar jajaran manajemen, yang bisa dibaca sebagai minimnya perhatian pasar terhadap saham ini saat ini. Yang perlu dipantau berikutnya adalah laporan keuangan tahunan auditan 2026 Kioson, karena dokumen ini tidak menyebut tanggal RUPS atau aksi korporasi baru yang bisa jadi penentu arah selanjutnya.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -11402,7 +11660,16 @@ var ARTICLES = [
     "tanggal": "2026-12-21",
     "acara": "Public Expose Tahunan Kioson pukul 14.00 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T15:49:10",
+    "ringkas": "Public Expose Tahunan KIOS 21 Desember terlaksana, dihadiri 10 investor, mengungkap anak usaha dan total 1,07 miliar saham beredar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KIOS_E003_d2c45815-da90-4a4c-8276-c85de23f85e7-20261223154912.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T15:49:10"
  },
  {
   "slug": "rupslb-kras-22-januari-2027-jadwal-diumumkan-dps-30-des",
@@ -12041,8 +12308,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
   "category": "Aksi Korporasi",
-  "title": "Public Expose IKAI: [Laba Operasi] Rp38,9 M, 2027 Ditarget Rp48,8 M",
-  "deck": "Laba operasi IKAI naik dari rugi Rp50,3 miliar jadi untung Rp38,9 miliar pada 2026, dan manajemen menargetkan laba operasi Rp48,8 miliar pada 2027 lewat ekspansi dua lini produksi baru di INKA.",
+  "title": "Public Expose IKAI 18 Desember: [CAPEX] 2027 Fokus Optimalisasi INKA",
+  "deck": "Public Expose Tahunan IKAI digelar 18 Desember dengan 27 peserta. Manajemen menegaskan belanja modal 2027 untuk mengoptimalkan dua lini produksi INKA yang sudah ada, bukan membangun fasilitas baru.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T13:09:22",
@@ -12052,17 +12319,18 @@ var ARTICLES = [
   "tags": [
    "IKAI",
    "Public Expose",
-   "INKA",
-   "Intikeramik Alamasri"
+   "CAPEX",
+   "INKA"
   ],
   "body": [
-   "PT Intikeramik Alamasri Industri Tbk (IKAI) menyampaikan materi Public Expose Tahunan 2026 yang rencananya digelar pada 18 Desember 2026. Dalam materi tersebut, manajemen memaparkan kinerja keuangan hingga November 2026 yang masih berupa angka manajemen dan belum diaudit. Pendapatan konsolidasi tercatat Rp196,5 miliar, naik 32 persen dibanding 2025. Laba operasi berbalik menjadi Rp38,9 miliar, dari rugi operasi Rp50,3 miliar pada 2025, dengan margin operasi naik dari minus 34 persen menjadi 20 persen. Laba bersih juga berbalik untung Rp22,6 miliar dari rugi Rp69,1 miliar tahun lalu, meski angka ini turut disumbang keuntungan satu kali dari penyelesaian pinjaman anak usaha hotel di Medan.",
-   "Anak usaha produsen keramik, INKA (Essenza), mencatat kenaikan pendapatan 40 persen meski sempat menghentikan produksi selama tiga bulan akibat lonjakan harga gas setelah harga gas bersubsidi dicabut pada Desember 2024. Lini produksi kedua kembali beroperasi sejak September 2026, dan pendapatan INKA kini berjalan pada laju sekitar Rp168 miliar per tahun. Di segmen hotel, tarif kamar Hotel Bogor naik 9 persen menjadi Rp641.000 per malam dengan tingkat hunian naik 5 poin menjadi 79 persen, tertinggi sejak 2019. Dua hotel di Medan, Gajah Mada dan Saka, masing-masing mencatat tingkat hunian 88 persen dan 37 persen, sementara margin kotor Medan naik dari 69 persen menjadi 81 persen. Ekuitas Grup naik 12 persen dan seluruh anak usaha kini kembali mencatat ekuitas positif, setelah kredit bermasalah di INKA dan hotel Medan diselesaikan.",
-   "Untuk 2027, manajemen menargetkan pendapatan konsolidasi naik 54 persen menjadi Rp302,6 miliar, EBITDA naik 83 persen menjadi Rp85,4 miliar, dan laba operasi naik 25 persen menjadi Rp48,8 miliar, dengan INKA disebut menyumbang sebagian besar pertumbuhan lewat operasi dua lini produksi penuh sepanjang tahun. Perseroan juga tengah mengevaluasi investasi dua lini produksi baru dengan tambahan kapasitas 22.000 meter persegi per hari senilai US$50 juta sampai US$52 juta, dengan perkiraan balik modal 1,5 sampai 2,5 tahun, serta akuisisi perusahaan tambang tanah liat dan silika di Jawa Timur untuk mengamankan pasokan bahan baku INKA. Di luar bisnis keramik dan hotel, anak usaha NBI tengah menjajaki pengembangan kawasan berbasis penerbangan di Buleleng, Bali lewat nota kesepahaman yang menargetkan studi kelayakan rampung pada 2027, serta kawasan Aerotown di pinggiran Jakarta yang rencana induknya sudah selesai disusun."
+   "PT Intikeramik Alamasri Industri Tbk (IKAI) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 yang digelar Jumat, 18 Desember 2026 pukul 15.00 WIB lewat Zoom, dihadiri 27 orang di luar manajemen dan karyawan perseroan, terdiri dari jurnalis, analis, investor, dan perwakilan pemegang saham. Dalam sesi tanya jawab, wartawan Kontan menanyakan arah belanja modal (capex) 2027, dan manajemen menegaskan bahwa capex tahun depan tidak ditujukan untuk menambah fasilitas produksi baru, melainkan untuk mengoptimalkan dua lini produksi anak usaha keramik INKA yang sudah beroperasi, dengan target hasil produksi berkualitas mencapai 85 persen, pengembangan variasi produk, efisiensi biaya energi dan bahan baku, serta perluasan jaringan distribusi.",
+   "Manajemen juga menyebut segmen keramik lewat merek Essenza akan tetap menjadi penopang utama pendapatan pada 2027, meski detail kontribusinya baru akan terlihat jelas lewat keterbukaan informasi berikutnya. Di sisi sumber daya manusia, perseroan menyatakan sedang mengevaluasi sistem penilaian kinerja karyawan (KPI) sejak Juli 2026 dan berencana memperkuat fungsi pengembangan sumber daya manusia pada 2027, meski mengakui ruang menaikkan kesejahteraan karyawan masih terbatas setelah beberapa tahun merugi.",
+   "Hasil ini melanjutkan materi Public Expose yang sebelumnya disampaikan 16 Desember 2026, yang menunjukkan laba operasi berbalik untung Rp38,9 miliar pada 2026 dari rugi Rp50,3 miliar pada 2025, dengan pendapatan konsolidasi naik 32 persen menjadi Rp196,5 miliar. Laba bersih juga berbalik untung Rp22,6 miliar dari rugi Rp69,1 miliar, sebagian berasal dari keuntungan satu kali penyelesaian utang hotel Medan, sementara ekuitas Grup naik 12 persen setelah kredit bermasalah di anak usaha diselesaikan.",
+   "Untuk 2027, manajemen tetap menargetkan pendapatan konsolidasi naik 54 persen menjadi Rp302,6 miliar, EBITDA naik 83 persen menjadi Rp85,4 miliar, dan laba operasi naik 25 persen menjadi Rp48,8 miliar. Rencana evaluasi investasi dua lini produksi baru senilai US$50 juta sampai US$52 juta serta akuisisi tambang tanah liat dan silika di Jawa Timur tetap disebut sebagai langkah terpisah di luar anggaran 2027, bersama proyek kawasan berbasis penerbangan di Buleleng, Bali dan kawasan Aerotown di pinggiran Jakarta yang masih berjalan."
   ],
   "fotoAdegan": "Factory workers inspecting large porcelain tile slabs stacked on a production line, bright industrial lighting, East Java ceramics plant",
-  "takeaway": "Laporan ini condong positif, karena membalikkan kerugian operasional Rp50,3 miliar pada 2025 menjadi laba Rp38,9 miliar pada 2026, dan perbaikan terjadi di hampir semua lini usaha, bukan cuma satu segmen. Pos yang tersentuh adalah laba operasi dan ekuitas: margin operasi naik dari minus 34 persen menjadi 20 persen, tanda perusahaan kini menyisakan lebih banyak laba dari setiap rupiah pendapatan, sementara ekuitas Grup naik 12 persen setelah kredit bermasalah di anak usaha diselesaikan, yang berarti bantalan keuangan perusahaan menebal. Perlu dicatat, sebagian laba bersih 2026 berasal dari keuntungan satu kali penyelesaian utang hotel Medan, bukan murni dari bisnis berjalan, dan proyeksi 2027 maupun rencana investasi dua lini produksi baru senilai US$50 juta hingga US$52 juta masih berupa anggaran dan evaluasi manajemen, belum jadi keputusan final. Yang perlu dipantau berikutnya adalah pelaksanaan Public Expose pada 18 Desember 2026, realisasi operasi dua lini produksi INKA sepanjang tahun penuh pada 2027 yang jadi penggerak utama target pertumbuhan, serta kelanjutan studi kelayakan proyek kawasan penerbangan di Buleleng yang ditargetkan rampung pada 2027.",
-  "sentimen": "positif",
+  "takeaway": "Laporan pelaksanaan ini netral bagi pemegang saham, sebab isinya sebagian besar notulen rapat dan tidak memuat angka keuangan baru, kecuali satu kejelasan penting soal arah belanja modal 2027. Pos yang tersentuh adalah rencana investasi atau capex, karena manajemen menegaskan dana 2027 dipakai mengoptimalkan dua lini produksi INKA yang sudah ada, bukan membangun fasilitas baru, sehingga risiko pembengkakan utang atau kebutuhan dana segar untuk ekspansi besar pada tahun depan berkurang dibanding kesan awal yang disampaikan 16 Desember. Yang perlu dipantau berikutnya adalah realisasi target hasil produksi berkualitas 85 persen dan operasi penuh dua lini INKA sepanjang 12 bulan 2027, serta kelanjutan evaluasi investasi dua lini produksi baru senilai US$50 juta sampai US$52 juta yang menurut manajemen baru akan dijelaskan lewat keterbukaan informasi selanjutnya.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -12070,7 +12338,16 @@ var ARTICLES = [
     "tanggal": "2026-12-18",
     "acara": "Pelaksanaan Public Expose Tahunan 2026"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T16:08:22",
+    "ringkas": "Public Expose IKAI 18 Desember dihadiri 27 orang, manajemen tegaskan capex 2027 untuk optimalisasi dua lini INKA, bukan fasilitas baru.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_IKAI_E003_27720a17-c9b0-46c0-9044-20762e21aa6b-20261223160824.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T16:08:22"
  },
  {
   "slug": "strk-dana-ipo-terserap-74-6-modal-kerja-molor-ke-2028",
@@ -24190,8 +24467,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-inpp-dijadwalkan-14-januari-2027-dps-22-desember",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB INPP [Dijadwalkan] 14 Januari 2027, DPS 22 Desember",
-  "deck": "INPP menjadwalkan RUPSLB pada 14 Januari 2027. Pemegang saham yang tercatat per 22 Desember 2026 berhak hadir, pemanggilan resmi terbit 23 Desember 2026.",
+  "title": "RUPSLB INPP 14 Januari: [Agenda] Komisaris Mundur, Ubah AD",
+  "deck": "Surat pemanggilan resmi RUPSLB INPP terbit 23 Desember 2026, mengungkap agenda: pengunduran diri komisaris independen Tiffany Mediana dan perubahan anggaran dasar untuk penyesuaian KBLI 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T16:54:04",
@@ -24201,16 +24478,16 @@ var ARTICLES = [
   "tags": [
    "INPP",
    "RUPSLB",
-   "Indonesian Paradise Property",
-   "RUPS"
+   "Komisaris Independen",
+   "Anggaran Dasar"
   ],
   "body": [
-   "Indonesian Paradise Property Tbk (INPP) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 14 Januari 2027, pukul 10.00 WIB di Aceh Gayo Meeting Room, Lantai 2, Citadines Antasari Jakarta, Jalan Pangeran Antasari Kavling 45, Jakarta Selatan. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham Perseroan dan/atau sub rekening efek KSEI pada penutupan perdagangan saham Selasa, 22 Desember 2026, sampai pukul 16.00 WIB. Surat pemanggilan resmi yang memuat mata acara rapat akan disebarkan Rabu, 23 Desember 2026, melalui situs eASY.KSEI, situs Bursa Efek Indonesia, dan situs perusahaan.",
-   "Perseroan menyediakan mekanisme kuasa elektronik melalui eASY.KSEI bagi pemegang saham yang tidak hadir langsung. Pemegang saham yang ingin memberi kuasa di luar mekanisme itu bisa mengunduh formulir surat kuasa dari situs web perusahaan. Pengumuman ini merujuk pada surat sebelumnya bernomor 053/INPP-CS/XII/2026 tanggal 1 Desember 2026 soal penyampaian mata acara RUPSLB, namun isi agenda itu sendiri belum dimuat dalam dokumen pengumuman jadwal ini.",
-   "Dokumen juga menyebutkan bahwa usulan dari pemegang saham dapat dimasukkan ke agenda rapat jika memenuhi Pasal 16 ayat 1 dan 3 POJK 15/2020, dengan syarat usulan itu sudah diterima direksi paling lambat tujuh hari sebelum tanggal pemanggilan. Pengumuman ditandatangani oleh Ispandiati Makmur selaku Corporate Secretary Indonesian Paradise Property Tbk."
+   "Indonesian Paradise Property Tbk (INPP) menerbitkan surat pemanggilan resmi Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 23 Desember 2026. Surat ini untuk pertama kalinya mengungkap dua agenda rapat: persetujuan atas pengunduran diri Tiffany Mediana dari jabatan Komisaris Independen, dan perubahan anggaran dasar perseroan dalam rangka menyesuaikan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 2025.",
+   "RUPSLB masih dijadwalkan pada Kamis, 14 Januari 2027 pukul 10.00 WIB di Aceh Gayo Meeting Room, Lantai 2, Citadines Antasari Jakarta, Jalan Pangeran Antasari Kavling 45, Jakarta Selatan, sesuai jadwal yang sudah diumumkan sebelumnya. Pemegang saham yang berhak hadir adalah yang namanya tercatat dalam Daftar Pemegang Saham perseroan atau sub rekening efek KSEI pada Selasa, 22 Desember 2026, sampai pukul 16.00 WIB.",
+   "Pemegang saham yang tidak bisa hadir langsung dapat memberi kuasa elektronik lewat platform eASY.KSEI, atau menggunakan formulir surat kuasa manual yang diambil dari Biro Administrasi Efek PT Adimitra Jasa Korpora, kantor perseroan, atau situs web perseroan. Surat kuasa manual itu harus sudah diterima direksi paling lambat tiga hari kerja sebelum tanggal rapat. Rapat dibantu oleh notaris Ashoya Ratam, SH, MKn, dan BAE Adimitra Jasa Korpora, serta ditandatangani oleh Ispandiati Makmur selaku Corporate Secretary."
   ],
   "fotoAdegan": "Staff arranging rows of chairs in an empty hotel ballroom ahead of a corporate meeting, soft morning light through windows",
-  "takeaway": "Penilaian saya netral, karena dokumen ini baru mengumumkan jadwal RUPSLB, belum memuat agenda atau keputusan apa pun yang mengubah kondisi keuangan perusahaan. Yang tersentuh sejauh ini hanya hak suara pemegang saham, yakni siapa yang berhak datang dan mencoblos keputusan nanti, bukan pos seperti ekuitas, arus kas, atau jumlah saham beredar, karena agenda rapat belum diungkap di sini. Pelaku pasar baru bisa menilai dampaknya begitu isi agenda terbuka, sebab RUPSLB biasanya membahas aksi korporasi yang bisa mengubah struktur modal atau kepemilikan. Yang perlu dipantau adalah surat pemanggilan resmi pada 23 Desember 2026, yang seharusnya memuat mata acara lengkap, serta hasil RUPSLB itu sendiri pada 14 Januari 2027.",
+  "takeaway": "Penilaian saya netral, karena pemanggilan ini hanya mengonfirmasi jadwal yang sudah berjalan dan agendanya tidak mengubah kondisi keuangan perusahaan. Yang tersentuh adalah komposisi Dewan Komisaris, yakni pengunduran diri Tiffany Mediana dari kursi Komisaris Independen, dan anggaran dasar, yaitu dokumen aturan main internal perusahaan, yang di sini hanya disesuaikan dengan klasifikasi baku lapangan usaha (KBLI) 2025 yang baru, bukan perubahan modal atau lini bisnis inti. Kedua agenda ini bersifat administratif dan tata kelola, bukan sinyal soal ekuitas, arus kas, beban bunga, atau laba per saham. Yang perlu dipantau adalah hasil pemungutan suara pada RUPSLB 14 Januari 2027, termasuk siapa pengganti Tiffany Mediana jika sudah diajukan, serta batas akhir penyerahan surat kuasa manual yang jatuh tiga hari kerja sebelum rapat itu.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -24221,13 +24498,22 @@ var ARTICLES = [
    },
    {
     "tanggal": "2026-12-23",
-    "acara": "Pemanggilan resmi RUPSLB disebarkan"
+    "acara": "Surat pemanggilan resmi RUPSLB disebarkan dengan agenda lengkap"
    },
    {
     "tanggal": "2027-01-14",
     "acara": "RUPSLB INPP digelar"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T15:47:29",
+    "ringkas": "Pemanggilan resmi RUPSLB INPP mengungkap agenda: persetujuan mundurnya komisaris independen Tiffany Mediana dan perubahan anggaran dasar untuk KBLI 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_INPP_E002_a9654e6f-776d-4964-8704-ad3c223a6b69-20261223154731.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa"
+   }
+  ],
+  "diperbarui": "2026-12-23T15:47:29"
  },
  {
   "slug": "ppln-wakil-komisaris-utama-diganti-nurkholisoh-ibnu-aman",
@@ -25141,8 +25427,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-smcb-14-januari-2027-delisting-dan-go-private-dimintakan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SMCB 14 Januari 2027: [Delisting] dan Go Private Dimintakan",
-  "deck": "RUPSLB SMCB dijadwalkan 14 Januari 2027 untuk meminta persetujuan pemegang saham independen atas rencana go private, delisting, dan pembelian kembali seluruh saham publik.",
+  "title": "RUPSLB SMCB 14 Januari 2027: [Pemanggilan] Resmi Terbit, 3 Agenda",
+  "deck": "Pemanggilan resmi RUPSLB SMCB terbit 23 Desember 2026 dengan tiga agenda: go private dan delisting, perubahan anggaran dasar, serta pergantian direksi dan komisaris.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T10:16:25",
@@ -25152,31 +25438,31 @@ var ARTICLES = [
   "tags": [
    "SMCB",
    "RUPSLB",
-   "Delisting",
-   "Go Private"
+   "Go Private",
+   "Delisting"
   ],
   "body": [
-   "PT Solusi Bangun Indonesia Tbk (SMCB) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Kamis, 14 Januari 2027, pukul 14.00 WIB, di Pandawa Ballroom, RA Suites Simatupang, Jalan TB Simatupang No. 30, Cilandak, Jakarta Selatan, serta melalui konferensi video. Daftar pemegang saham yang berhak hadir (DPS) ditetapkan pada 22 Desember 2026, dan pemanggilan resmi rapat dijadwalkan 23 Desember 2026. Perseroan akan menyelenggarakan rapat lewat sistem eASY KSEI dengan fasilitas e-proxy dan e-voting.",
-   "Agenda utama RUPSLB adalah meminta persetujuan pemegang saham independen, yakni pemegang saham yang tidak berasal dari direksi, komisaris, pemegang saham utama, atau pihak terafiliasi dengan mereka, atas rencana mengubah status SMCB dari perusahaan terbuka menjadi tertutup (go private) dan membatalkan pencatatan sahamnya di Bursa Efek Indonesia (delisting). Sebagai pelaksanaan rencana itu, Perseroan akan membeli kembali seluruh saham yang dimiliki pemegang saham publik, dengan harga yang akan ditetapkan sesuai formula dalam POJK Nomor 45 Tahun 2024. Perseroan juga akan mengajukan perubahan anggaran dasar sehubungan dengan rencana go private dan delisting ini, dengan dasar hukum tambahan POJK Nomor 29 Tahun 2023 tentang pembelian kembali saham dan Peraturan BEI Nomor I-N tentang delisting dan relisting.",
-   "Dalam dokumen keterbukaan informasinya, SMCB menjelaskan bahwa perdagangan sahamnya di BEI sudah disuspensi sejak 31 Januari 2025 karena tidak memenuhi syarat minimum saham beredar di publik (free float). Perseroan menghadapi tenggat memenuhi free float minimum 12,5 persen pada 31 Maret 2027 dan 15 persen pada 31 Maret 2028, dan jika suspensi berlanjut hingga genap 24 bulan pada 31 Januari 2027, BEI berwenang mendelisting paksa saham SMCB. Perseroan menyebut rencana go private dan pembelian kembali saham ini sebagai cara tertib untuk memberi pemegang saham publik kesempatan merealisasikan investasinya, mengingat saham mereka tidak bisa diperdagangkan di bursa sejak suspensi berlaku."
+   "Pemanggilan resmi RUPSLB terbit hari ini, 23 Desember 2026, memuat tiga agenda resmi untuk RUPSLB 14 Januari 2027: (1) persetujuan go private, delisting, dan pembelian kembali saham publik, agenda yang hanya membutuhkan suara pemegang saham independen; (2) persetujuan perubahan seluruh anggaran dasar Perseroan menjadi perusahaan tertutup, yang baru dibahas kalau agenda pertama disetujui; dan (3) persetujuan perubahan pengurus Perseroan, yakni pergantian anggota direksi dan/atau dewan komisaris. Pemegang saham yang ingin memberi kuasa secara fisik harus mengirim surat kuasa asli ke Biro Administrasi Efek, PT Datindo Entrycom, paling lambat 11 Januari 2027 pukul 10.00 WIB.",
+   "Latar dari pengumuman sebelumnya tetap berlaku: RUPSLB digelar Kamis, 14 Januari 2027 pukul 14.00 WIB di Pandawa Ballroom, RA Suites Simatupang, Jakarta Selatan, serta lewat konferensi video. Daftar pemegang saham yang berhak hadir ditetapkan pada penutupan perdagangan 22 Desember 2026. Perdagangan saham SMCB di BEI sudah disuspensi sejak 31 Januari 2025 karena jumlah saham beredar di publik (free float) di bawah syarat minimum, dan jika suspensi itu genap 24 bulan pada 31 Januari 2027, BEI berwenang mendelisting paksa saham SMCB tanpa menunggu hasil RUPSLB.",
+   "Perseroan menjelaskan dalam pemanggilan ini bahwa rencana go private akan dijalankan sesuai Pasal 16 ayat 1 huruf a POJK Nomor 45 Tahun 2024, dan persetujuan atas agenda go private otomatis berlaku juga sebagai persetujuan pembelian kembali saham, sehingga buyback tidak perlu persetujuan terpisah. Syarat kuorum agenda go private adalah kehadiran pemegang saham independen pemilik lebih dari separuh suara independen, sedangkan agenda perubahan anggaran dasar mensyaratkan kuorum lebih tinggi, yakni dua pertiga dari seluruh saham berhak suara. Jika agenda go private ditolak, Perseroan baru bisa mengajukan rencana serupa paling cepat 12 bulan kemudian."
   ],
   "fotoAdegan": "Workers in hard hats walking past tall cement silos and loading trucks at an industrial plant, early morning haze",
-  "takeaway": "Laporan ini condong negatif bagi pemegang saham publik SMCB, karena skema go private memaksa mereka melepas seluruh saham lewat pembelian kembali yang harganya ditetapkan perseroan sendiri mengikuti formula POJK 45/2024, bukan hasil tawar-menawar di pasar terbuka, sementara perdagangan di bursa sudah beku sejak Januari 2025. Yang tersentuh adalah jumlah saham beredar dan ekuitas: begitu pembelian kembali tuntas, saham publik yang beredar di luar pengendali akan hilang sama sekali dan kas perseroan berkurang untuk membayar buyback itu, sehingga struktur permodalan SMCB berubah total dari perusahaan terbuka menjadi tertutup. Yang perlu dipantau adalah hasil RUPSLB pada 14 Januari 2027, karena persetujuan pemegang saham independen di rapat itu menentukan apakah proses go private berjalan tertib atau SMCB justru terkena delisting paksa oleh BEI begitu masa suspensi genap 24 bulan pada 31 Januari 2027.",
+  "takeaway": "Pemanggilan resmi ini tetap condong negatif bagi pemegang saham publik SMCB, karena intinya tidak berubah dari pengumuman sebelumnya: Perseroan tetap mengajukan go private, delisting, dan pembelian kembali seluruh saham publik, dan kali ini menambah agenda baru persetujuan perubahan pengurus direksi dan komisaris yang bisa mengganti siapa yang mengendalikan Perseroan setelah go private. Yang tersentuh adalah struktur permodalan dan jumlah saham beredar: dokumen ini juga menetapkan syarat kuorum tiap agenda, dengan agenda perubahan anggaran dasar membutuhkan kehadiran dua pertiga dari seluruh saham berhak suara, jauh lebih berat dibanding agenda go private sendiri, sehingga partisipasi pemegang saham yang rendah bisa membuat sebagian agenda gagal disahkan meski agenda utamanya lolos. Yang perlu dipantau berikutnya adalah tenggat penyerahan surat kuasa fisik ke Biro Administrasi Efek pada 11 Januari 2027 pukul 10.00 WIB bagi pemegang saham yang tidak memakai sistem elektronik, serta hasil pemungutan suara di RUPSLB pada 14 Januari 2027 itu sendiri, karena kuorum yang ketat untuk agenda perubahan anggaran dasar bisa menjadi penentu apakah proses go private berjalan mulus atau tersendat.",
   "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
   "jadwal": [
    {
-    "tanggal": "2026-12-22",
-    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir di RUPSLB"
+    "tanggal": "2026-12-23",
+    "acara": "Pemanggilan resmi RUPSLB SMCB diumumkan ke publik"
    },
    {
-    "tanggal": "2026-12-23",
-    "acara": "Pemanggilan resmi RUPSLB"
+    "tanggal": "2027-01-11",
+    "acara": "Tenggat penyerahan surat kuasa fisik ke BAE, pukul 10.00 WIB"
    },
    {
     "tanggal": "2027-01-14",
-    "acara": "RUPSLB memutuskan persetujuan go private, delisting, dan buyback"
+    "acara": "RUPSLB memutuskan go private, delisting, buyback, dan perubahan pengurus"
    },
    {
     "tanggal": "2027-01-31",
@@ -25190,7 +25476,16 @@ var ARTICLES = [
     "tanggal": "2028-03-31",
     "acara": "Tenggat pemenuhan free float minimum 15 persen"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T10:36:29",
+    "ringkas": "Pemanggilan resmi RUPSLB SMCB terbit 23 Desember 2026, menambah agenda pergantian pengurus dan tenggat kuasa 11 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMCB_E002_206d5f7e-95ff-429b-be89-9eaec07c33b5-20261223103631.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   }
+  ],
+  "diperbarui": "2026-12-23T10:36:29"
  },
  {
   "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",

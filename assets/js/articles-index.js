@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-luncurkan-aksi-antikorupsi-sda-dan-logistik-2027-2028",
+  "category": "Makroekonomi",
+  "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
+  "deck": "Kemenko Perekonomian mengemban empat aksi pencegahan korupsi 2027-2028, dari tata kelola dagang-logistik hingga integrasi data penerimaan negara sektor sumber daya alam.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "antikorupsi",
+   "tata kelola SDA",
+   "Kemenko Perekonomian",
+   "Stranas PK"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7317/perkuat-tata-kelola-dan-penerimaan-negara-kemenko-perekonomian-komitmen-jalankan-empat-aksi-pencegahan-korupsi-tahun-20272028",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "tempe-jadi-warisan-unesco-kemendag-genjot-ekspor",
+  "category": "Industri",
+  "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
+  "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "Tempe",
+   "Ekspor",
+   "UNESCO",
+   "Kemendag"
+  ],
+  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/tempe-jadi-warisan-budaya-unesco-kemendag-gencarkan-ekspor",
+  "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
   "category": "Aksi Korporasi",
   "title": "Public Expose ZINC 30 Desember: [Rugi] Melebar ke Rp186,4 M",
@@ -83,6 +115,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GGRM_E019_4d8b1c50-c973-491e-97e5-f7850963d133-20261223105008.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bpjs-ketenagakerjaan-cimb-niaga-permudah-akses-pmi-malaysia",
+  "category": "Ketenagakerjaan",
+  "title": "BPJS Ketenagakerjaan-CIMB Niaga [Permudah] Akses PMI Malaysia",
+  "deck": "BPJS Ketenagakerjaan dan CIMB Niaga membuka kanal digital di Malaysia agar pekerja migran Indonesia bisa mendaftar, bayar iuran, dan klaim tanpa pulang ke Tanah Air.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/bpjs-ketenagakerjaan-cimb-niaga-permudah-akses-pmi-malaysia.jpg",
+  "imageV": "mxzrn1y7",
+  "tags": [
+   "BPJS Ketenagakerjaan",
+   "CIMB Niaga",
+   "Pekerja Migran Indonesia",
+   "Malaysia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485165-bpjs-ketenagakerjaan-gandeng-cimb-niaga-permudah-akses-pelindungan-pmi-di-malay"
  },
  {
   "slug": "uang-beredar-melambat-ke-8-5-kredit-tumbuh-lebih-kencang",
@@ -237,7 +286,7 @@ var ARTICLES = [
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
   "deck": "Kemenko Perekonomian melaporkan proses aksesi RI ke OECD sudah 80 persen pada tahap pengumpulan informasi, sembari sejumlah perjanjian dagang internasional mulai berlaku akhir tahun ini.",
   "date": "22 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "OECD",
    "Perdagangan Internasional",
@@ -1076,7 +1125,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -6406,7 +6455,7 @@ var ARTICLES = [
   "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
   "deck": "Kemendag menetapkan HPE dan HR emas periode 15-31 Desember 2026 turun 4,5 persen, dipicu penguatan dolar AS dan naiknya imbal hasil obligasi global yang menekan permintaan emas.",
   "date": "15 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "HPE emas",
    "harga referensi emas",
@@ -6478,50 +6527,6 @@ var ARTICLES = [
    "Tata Kelola"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BEKS_E019_edf1a936-1f89-49c8-a270-41cbcc73849d-20261215103443.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "harga-emas-antam-turun-ke-rp2-471-000-per-gram-hari-ini",
-  "category": "Bisnis",
-  "title": "Harga [Emas Antam] Turun ke Rp2.471.000 per Gram Hari Ini",
-  "deck": "Harga emas batangan Antam turun Rp24.000 menjadi Rp2.471.000 per gram pada 15 Desember 2026, sementara harga buyback turun jadi Rp2.189.000 per gram.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/harga-emas-antam-turun-ke-rp2-471-000-per-gram-hari-ini.jpg",
-  "imageV": "mxo9zhb0",
-  "tags": [],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483742-harga-emas-antam-hari-ini-15-desember-2026-merosot-jadi-rp2471000-per-gram"
- },
- {
-  "slug": "bvic-tegaskan-tak-ada-informasi-material-baru-ke-bursa",
-  "category": "Aksi Korporasi",
-  "title": "BVIC Tegaskan [Tak Ada] Informasi Material Baru ke Bursa",
-  "deck": "BVIC menjawab permintaan penjelasan BEI: tidak ada informasi material baru dan belum ada rencana aksi korporasi dalam tiga bulan ke depan.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BVIC",
-   "Bank Victoria",
-   "Bursa Efek Indonesia",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BVIC_E023A_62168208-e510-45b0-8625-bcd1b8707130-20261215100902.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dgns-investasi-nss-rp10-miliar-via-promes-konvertibel",
-  "category": "Aksi Korporasi",
-  "title": "DGNS Investasi NSS Rp10 Miliar via [Promes Konvertibel]",
-  "deck": "Diagnos Laboratorium (DGNS) teken perjanjian investasi Rp10 miliar ke PT Nusantara Sehat Senantiasa, dicairkan bertahap mulai Rp5 miliar Februari 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DGNS",
-   "Nusantara Sehat Senantiasa",
-   "convertible note",
-   "investasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DGNS_E019_ca73358a-49d9-4f12-b652-bf6365f9460a-20261215100714.pdf",
   "sourceLabel": "IDX"
  }
 ];

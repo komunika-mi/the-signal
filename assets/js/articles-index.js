@@ -5,6 +5,118 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pege-setor-rp50-miliar-ke-pgs-modal-naik-jadi-rp150-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PEGE Setor Rp50 Miliar ke PGS: [Modal] Naik Jadi Rp150 Miliar",
+  "deck": "Panca Global Kapital menyuntik modal Rp50 miliar ke anak usaha Panca Global Sekuritas, modal disetor PGS naik dari Rp100 miliar jadi Rp150 miliar memakai dana rights issue II.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PEGE",
+   "Panca Global Kapital",
+   "Panca Global Sekuritas",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PEGE_E019_11396d56-6904-46b5-9bc6-43ffc2511dc9-20261223152726.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-psgo-1-februari-2027-agenda-menyusul-di-pemanggilan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PSGO 1 Februari 2027: [Agenda Menyusul] di Pemanggilan",
+  "deck": "PSGO menjadwalkan RUPSLB pada 1 Februari 2027; agenda lengkap baru akan diumumkan lewat pemanggilan resmi pada 8 Januari 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSGO",
+   "RUPSLB",
+   "Palma Serasih",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PSGO_E001_9dbaa7d7-3f7e-4988-9b5e-caf2815c15fb-20261223145007.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-bbkp-29-januari-2027-usulan-agenda-tutup-31-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BBKP 29 Januari 2027: [Usulan Agenda] Tutup 31 Desember",
+  "deck": "Bank KB Indonesia menjadwalkan RUPSLB 29 Januari 2027 di Jakarta, dengan DPS 6 Januari dan batas usulan agenda pemegang saham 31 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBKP",
+   "RUPSLB",
+   "Bank KB Indonesia",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBKP_E001_3a52b905-502e-4200-8a54-fe000c900d58-20261223144121.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tbig-jawab-permintaan-bursa-buyback-lanjut-hingga-29-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "TBIG Jawab Permintaan Bursa: [Buyback] Lanjut hingga 29 Januari 2027",
+  "deck": "TBIG menjelaskan ke Bursa soal volatilitas transaksi efeknya, menegaskan buyback saham periode 30 Oktober 2026-29 Januari 2027 masih berjalan dan pemegang saham utama tetap mempertahankan kepemilikannya.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TBIG",
+   "buyback saham",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TBIG_E023A_63122835-8b18-4e21-9a5d-f7be856de9fc-20261223144115.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bapi-tower-a-green-cleosa-diubah-jadi-trauma-center",
+  "category": "Aksi Korporasi",
+  "title": "BAPI: [Tower A] Green Cleosa Diubah Jadi Trauma Center",
+  "deck": "Direktur Utama BAPI Ahmad Surahman mengungkap rencana mengubah Tower A Apartemen Green Cleosa menjadi fasilitas kesehatan trauma center dalam Public Expose Tahunan 23 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BAPI",
+   "Public Expose",
+   "Properti",
+   "Green Cleosa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BAPI_E003_b24f30dc-eeb5-4676-97fb-330663146d4d-20261223143959.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "tapg-dirikan-anak-usaha-baru-pt-amerta-agro-nusantara-saham-99-9",
+  "category": "Aksi Korporasi",
+  "title": "TAPG [Dirikan] Anak Usaha Baru PT Amerta Agro Nusantara, Saham 99,9%",
+  "deck": "TAPG mendirikan anak usaha baru, PT Amerta Agro Nusantara (AAN), dengan kepemilikan saham 99,9 persen, efektif sejak 8 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TAPG",
+   "anak usaha",
+   "Triputra Agro Persada",
+   "kelapa sawit"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TAPG_E019_62144e19-fd08-43ca-a083-0287517b17ba-20261223142613.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "visi-jawab-bursa-soal-volatilitas-direksi-beli-saham-11-november",
+  "category": "Aksi Korporasi",
+  "title": "VISI Jawab Bursa Soal Volatilitas: [Direksi] Beli Saham 11 November",
+  "deck": "VISI menjawab permintaan penjelasan BEI soal volatilitas sahamnya, memastikan tak ada kabar material tersembunyi namun mengonfirmasi pembelian saham oleh salah satu direksi pada 11 November 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VISI",
+   "volatilitas saham",
+   "kepemilikan saham",
+   "keterbukaan informasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_VISI_E023A_e73692b6-e94b-4484-9eca-2f6747884a30-20261223141643.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-luncurkan-aksi-antikorupsi-sda-dan-logistik-2027-2028",
   "category": "Makroekonomi",
   "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
@@ -35,6 +147,38 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/tempe-jadi-warisan-budaya-unesco-kemendag-gencarkan-ekspor",
   "sourceLabel": "Kementerian Perdagangan"
+ },
+ {
+  "slug": "obligasi-ii-refi-rp400-miliar-bunga-9-5-peringkat-idbbb",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi II REFI Rp400 Miliar: [Bunga] 9,5%, Peringkat idBBB-",
+  "deck": "REFI mempublikasikan prospektus ringkas Obligasi II Tahun 2027 senilai hingga Rp400 miliar, bunga tetap 9,5 persen per tahun, peringkat idBBB-.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "REFI",
+   "obligasi",
+   "pasar modal",
+   "prospektus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_REFI_E019_a8b15587-96df-446b-84da-a8a308baab36-20261223132948.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "smru-ekuitas-negatif-rp44-8-miliar-per-kuartal-iii-2026",
+  "category": "Aksi Korporasi",
+  "title": "SMRU: [Ekuitas Negatif] Rp44,8 Miliar per Kuartal III 2026",
+  "deck": "Materi paparan publik SMRU 30 Desember 2026 menyebut ekuitas negatif Rp44,8 miliar di kuartal III 2026, setelah kontrak tambang terhenti sejak September 2025 belum tergantikan dan pendapatan anjlok.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMRU",
+   "ekuitas negatif",
+   "public expose",
+   "pertambangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRU_E003_d6ad6326-d08a-47b7-9f47-78b799d4fab2-20261223132938.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
@@ -6383,150 +6527,6 @@ var ARTICLES = [
    "logistik maritim"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WBSA_E019_ebbd2383-4ffe-4469-b302-580b04304cba-20261215142057.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "trin-mettadc-bentuk-jv-data-center-di-karawang-dan-serpong",
-  "category": "Aksi Korporasi",
-  "title": "TRIN-MettaDC Bentuk [JV] Data Center di Karawang dan Serpong",
-  "deck": "TRINLAND dan MettaDC membentuk perusahaan patungan dengan kepemilikan saham 50-50 untuk menggarap bisnis data center, diawali dua proyek di Karawang dan Serpong.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRIN",
-   "data center",
-   "joint venture",
-   "MettaDC"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E019_561c2e47-8311-48bb-a0f7-c2a496ab77d5-20261215141131.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-trgu-22-januari-2027-pemanggilan-resmi-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TRGU 22 Januari 2027: [Pemanggilan] Resmi 30 Desember",
-  "deck": "TRGU menjadwalkan RUPSLB pada 22 Januari 2027 di Jakarta, dengan pemanggilan resmi terbit 30 Desember 2026 dan pemegang saham tercatat 29 Desember 2026 berhak hadir.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRGU",
-   "RUPSLB",
-   "Cerestar Indonesia",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRGU_E001_7b3fa9a8-ca2d-4c95-8ccc-e4e82c5f2738-20261215135811.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bukk-terima-dividen-rp122-56-miliar-dari-malea-energy",
-  "category": "Aksi Korporasi",
-  "title": "BUKK Terima [Dividen] Rp122,56 Miliar dari Malea Energy",
-  "deck": "BUKK menerima dividen tunai Rp122,56 miliar dari asosiasinya PT Malea Energy, setelah Malea membagikan dividen total Rp265 miliar pada 11 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUKK",
-   "dividen",
-   "Malea Energy",
-   "perusahaan asosiasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUKK_E019_f6ba0dce-c94e-4256-8558-365df142ff4b-20261215130144.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "meds-peroleh-fasilitas-kredit-rp10-miliar-dari-bpr-ks",
-  "category": "Aksi Korporasi",
-  "title": "MEDS Peroleh [Fasilitas Kredit] Rp10 Miliar dari BPR KS",
-  "deck": "MEDS menandatangani fasilitas kredit Rp10 miliar dari BPR Karyajatnika Sadaya pada 11 Desember 2026, terbagi Rp8 miliar investasi mesin dan Rp2 miliar modal kerja, bunga 11 persen per tahun.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MEDS",
-   "fasilitas kredit",
-   "BPR Karyajatnika Sadaya",
-   "Hetzer Medical Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MEDS_E019_39a3ec81-59e7-4707-a41c-c2d6ec29241e-20261215123820.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hpe-dan-hr-emas-turun-4-5-persen-di-periode-kedua-desember",
-  "category": "Industri",
-  "title": "HPE dan HR Emas [Turun] 4,5 Persen di Periode Kedua Desember",
-  "deck": "Kemendag menetapkan HPE dan HR emas periode 15-31 Desember 2026 turun 4,5 persen, dipicu penguatan dolar AS dan naiknya imbal hasil obligasi global yang menekan permintaan emas.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/gudang-bahan-baku.jpg",
-  "tags": [
-   "HPE emas",
-   "harga referensi emas",
-   "Kemendag",
-   "bea keluar ekspor"
-  ],
-  "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/hpe-dan-hr-emas-periode-ii-desember-2026-masih-terus-lanjutkan-pelemahan",
-  "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "utang-luar-negeri-ri-naik-jadi-us-461-3-miliar-di-oktober",
-  "category": "Makroekonomi",
-  "title": "Utang Luar Negeri RI [Naik] Jadi US$461,3 Miliar di Oktober",
-  "deck": "Posisi utang luar negeri Indonesia naik tipis ke US$461,3 miliar pada Oktober 2026, didorong kenaikan utang pemerintah dan bank sentral, sementara utang swasta relatif stabil.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/pasar-ikan.jpg",
-  "tags": [
-   "utang luar negeri",
-   "Bank Indonesia",
-   "SBN",
-   "SRBI"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827026.aspx",
-  "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "lelang-aset-wsbp-275-unit-peralatan-terjual-rp1-12-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Lelang Aset WSBP: 275 Unit Peralatan [Terjual] Rp1,12 Miliar",
-  "deck": "WSBP melepas 275 unit peralatan dan cetakan non-produktif lewat lelang KPKNL Purwakarta senilai Rp1,12 miliar, serah terima rampung 14 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSBP",
-   "lelang aset",
-   "asset disposal",
-   "likuiditas"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_74dc021d-dc2f-49c3-bd01-dfd399f78f53-20261215103835.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-jmas-laba-rugi-rp965-juta-di-semester-i-2026",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose JMAS: Laba [Rugi] Rp965 Juta di Semester I 2026",
-  "deck": "Materi Public Expose Tahunan 2026 JMAS menunjukkan laba bersih anjlok 85,92% menjadi Rp398 juta sepanjang 2025, lalu berbalik rugi Rp965 juta pada semester I 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JMAS",
-   "Asuransi Jiwa Syariah",
-   "Laba Bersih",
-   "Public Expose"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_JMAS_E003_94c7600c-5038-4279-94d1-9e68437e4b02-20261215103642.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "beks-deden-apriandhi-resmi-jabat-komisaris-efektif-14-desember",
-  "category": "Aksi Korporasi",
-  "title": "BEKS: Deden Apriandhi Resmi Jabat Komisaris, [Efektif] 14 Desember",
-  "deck": "Deden Apriandhi resmi menjabat Komisaris Non Independen Bank Banten (BEKS) sejak 14 Desember 2026 setelah lolos uji kelayakan OJK.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BEKS",
-   "Bank Banten",
-   "Dewan Komisaris",
-   "Tata Kelola"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BEKS_E019_edf1a936-1f89-49c8-a270-41cbcc73849d-20261215103443.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,247 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "pege-setor-rp50-miliar-ke-pgs-modal-naik-jadi-rp150-miliar",
+  "category": "Aksi Korporasi",
+  "title": "PEGE Setor Rp50 Miliar ke PGS: [Modal] Naik Jadi Rp150 Miliar",
+  "deck": "Panca Global Kapital menyuntik modal Rp50 miliar ke anak usaha Panca Global Sekuritas, modal disetor PGS naik dari Rp100 miliar jadi Rp150 miliar memakai dana rights issue II.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:27:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PEGE_E019_11396d56-6904-46b5-9bc6-43ffc2511dc9-20261223152726.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PEGE",
+  "tags": [
+   "PEGE",
+   "Panca Global Kapital",
+   "Panca Global Sekuritas",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Panca Global Kapital Tbk (PEGE) melakukan penyetoran modal sebesar Rp50 miliar kepada PT Panca Global Sekuritas (PGS), entitas anak yang sahamnya 99,99 persen dikuasai perseroan. Penyetoran ini menaikkan modal ditempatkan dan disetor penuh PGS dari Rp100 miliar menjadi Rp150 miliar, sesuai Pernyataan Keputusan Para Pemegang Saham PGS Nomor 9 tertanggal 22 Desember 2026, setelah Otoritas Jasa Keuangan menyetujui perubahan modal disetor PGS lewat surat Nomor S-629/PM.11/2026 tertanggal 4 Desember 2026. Dana penyetoran berasal dari hasil Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu II (rights issue II) perseroan, sesuai rencana penggunaan dana yang sudah diungkapkan dalam prospektus.",
+   "Dananya sebenarnya sudah ditransfer ke PGS sejak 24 Agustus 2026, tapi saat itu masih dicatat sebagai utang lain-lain karena izin OJK belum turun. Setelah izin terbit dan akta ditandatangani 22 Desember 2026, dana itu baru direklasifikasi menjadi modal disetor berupa 500 juta saham baru PGS senilai nominal Rp100 per saham, dan seluruhnya diambil oleh PEGE. Akibatnya, kepemilikan PEGE di PGS naik tipis dari 99,990 persen menjadi 99,993 persen, sementara pemegang saham minoritas PGS, Justy Intan, tetap memegang 100.000 lembar saham tapi persentase kepemilikannya terdilusi dari 0,010 persen menjadi 0,007 persen.",
+   "Perseroan menyebut nilai transaksi ini setara 31,31 persen dari ekuitas konsolidasian PEGE per 31 Desember 2025 yang tercatat Rp159,67 miliar, sehingga masuk kategori Transaksi Material menurut POJK 17/2020 karena melebihi 20 persen tapi tidak sampai 50 persen dari ekuitas. Transaksi ini juga tergolong Transaksi Afiliasi menurut POJK 42/2020 karena dilakukan dengan entitas anak sendiri. Karena PGS adalah perusahaan terkendali yang sahamnya lebih dari 99 persen dimiliki PEGE, transaksi ini dikecualikan dari kewajiban memakai jasa penilai independen dan meminta persetujuan RUPS. Tujuannya untuk memperkuat permodalan PGS agar memenuhi ketentuan modal minimum sebagai Perantara Pedagang Efek dan Penjamin Emisi Efek."
+  ],
+  "fotoAdegan": "Reflective glass office towers in Jakarta's financial district at dawn, busy avenue with cars below, soft morning light.",
+  "takeaway": "Laporan ini netral bagi PEGE, karena isinya cuma memindahkan dana yang sudah dikantongi dari rights issue II ke anak usaha, sesuai rencana yang memang sudah diumumkan sejak awal, bukan keputusan baru yang mengubah arah bisnis. Yang tersentuh adalah nilai penyertaan PEGE di PGS, yaitu pos di neraca yang mencatat seberapa besar investasi perseroan di anak usahanya, yang nilainya naik karena kas berubah jadi saham PGS, sementara ekuitas konsolidasian PEGE sendiri praktis tidak berubah karena transaksi ini terjadi antar perusahaan dalam satu grup. Yang perlu dipantau berikutnya adalah laporan keuangan konsolidasian PEGE tahun buku 2026, untuk melihat apakah suntikan modal ini benar menaikkan kapasitas PGS menjalankan bisnis sebagai perantara perdagangan efek dan penjamin emisi, seperti yang menjadi alasan transaksi ini dilakukan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyetoran Modal Kepada Entitas Anak Langsung"
+ },
+ {
+  "slug": "rupslb-psgo-1-februari-2027-agenda-menyusul-di-pemanggilan",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB PSGO 1 Februari 2027: [Agenda Menyusul] di Pemanggilan",
+  "deck": "PSGO menjadwalkan RUPSLB pada 1 Februari 2027; agenda lengkap baru akan diumumkan lewat pemanggilan resmi pada 8 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:50:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_PSGO_E001_9dbaa7d7-3f7e-4988-9b5e-caf2815c15fb-20261223145007.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PSGO",
+  "tags": [
+   "PSGO",
+   "RUPSLB",
+   "Palma Serasih",
+   "RUPS"
+  ],
+  "body": [
+   "PT Palma Serasih Tbk. (PSGO) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Senin, 1 Februari 2027 pukul 14.00 WIB, bertempat di Gedung Graha Arda Lantai Dasar Zona A, Jalan HR Rasuna Said Kav. B-6, Setiabudi, Jakarta Selatan. Pengumuman ini merujuk pada surat sebelumnya bernomor 007/PS/CORSEC/EKS/XII/2026 dan dituangkan dalam surat baru bernomor 009/PS/CORSEC/EKS/XII/2026 tertanggal 23 Desember 2026, yang ditandatangani atas nama Perseroan oleh Astrida Niovita Bachtiar.",
+   "Dokumen ini baru memuat jadwal dan mekanisme rapat, belum memuat mata acara atau keputusan yang akan dimintakan persetujuan pemegang saham. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat di Daftar Pemegang Saham (DPS) per 7 Januari 2027, satu hari kerja sebelum tanggal pemanggilan. Pemanggilan resmi, yang biasanya memuat agenda lengkap rapat, dijadwalkan terbit 8 Januari 2027 melalui situs web KSEI, situs Bursa Efek Indonesia, dan situs resmi Perseroan. Perseroan juga mengimbau pemegang saham untuk hadir secara elektronik atau memberi kuasa lewat fasilitas eASY.KSEI, sistem pemungutan suara elektronik yang dikelola PT Kustodian Sentral Efek Indonesia (KSEI).",
+   "Perseroan membuka ruang bagi pemegang saham untuk mengusulkan mata acara rapat. Satu pemegang saham atau lebih yang bersama-sama menguasai minimal 1/20 dari seluruh saham dengan hak suara dapat mengajukan usulan secara tertulis kepada Direksi paling lambat tujuh hari sebelum pemanggilan, yaitu Jumat, 1 Januari 2027. Usulan itu baru akan masuk ke agenda resmi jika disetujui Direksi dan memenuhi ketentuan Anggaran Dasar Perseroan serta POJK 15/2020 tentang Penyelenggaraan RUPS."
+  ],
+  "fotoAdegan": "Rows of palm oil fruit bunches stacked at a rural plantation loading point under an overcast tropical sky.",
+  "takeaway": "Pengumuman ini netral bagi investor karena isinya baru soal jadwal dan tata cara rapat, belum ada satu pun keputusan korporasi yang bisa dinilai dampaknya terhadap Perseroan. Belum ada pos kinerja yang tersentuh secara langsung, tapi karena ini rapat luar biasa, bukan rapat tahunan rutin, biasanya dipakai emiten untuk meminta restu pemegang saham atas aksi seperti penerbitan saham baru atau pergantian direksi dan komisaris, yang kalau benar terjadi bisa mengubah jumlah saham beredar atau susunan ekuitas Perseroan. Yang perlu dipantau lebih dulu adalah pemanggilan resmi pada 8 Januari 2027, karena di situlah agenda sesungguhnya baru akan diungkap, sebelum rapatnya sendiri digelar 1 Februari 2027. Pemegang saham dengan minimal 1/20 hak suara masih punya kesempatan mengusulkan agenda sampai 1 Januari 2027, jadi arah rapat ini masih bisa berubah sebelum pemanggilan terbit.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-01",
+    "acara": "Batas akhir usulan mata acara RUPS oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Tanggal daftar pemegang saham (DPS) yang berhak hadir RUPS"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-02-01",
+    "acara": "Pelaksanaan RUPSLB PSGO"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-bbkp-29-januari-2027-usulan-agenda-tutup-31-desember",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB BBKP 29 Januari 2027: [Usulan Agenda] Tutup 31 Desember",
+  "deck": "Bank KB Indonesia menjadwalkan RUPSLB 29 Januari 2027 di Jakarta, dengan DPS 6 Januari dan batas usulan agenda pemegang saham 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:41:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBKP_E001_3a52b905-502e-4200-8a54-fe000c900d58-20261223144121.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBKP",
+  "tags": [
+   "BBKP",
+   "RUPSLB",
+   "Bank KB Indonesia",
+   "RUPS"
+  ],
+  "body": [
+   "PT Bank KB Indonesia Tbk (BBKP) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Jumat, 29 Januari 2027, pukul 09.30 WIB di Jakarta. Pemegang saham yang berhak hadir atau memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Rabu, 6 Januari 2027, sampai penutupan perdagangan saham di Bursa Efek Indonesia pada tanggal tersebut. Pemanggilan resmi yang memuat agenda RUPSLB baru akan diterbitkan pada Kamis, 7 Januari 2027, lewat situs IDX, eASY.KSEI, dan situs resmi perusahaan, sehingga agenda rapat belum diketahui publik saat pengumuman ini terbit.",
+   "Perusahaan membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara RUPSLB, dengan tiga syarat: diajukan oleh satu pemegang saham atau lebih yang bersama-sama memegang minimal 1/20 atau 5 persen dari total saham berhak suara, disampaikan tertulis kepada Direksi paling lambat Kamis, 31 Desember 2026, dan disertai alasan serta bahan usulan yang sesuai dengan anggaran dasar perusahaan.",
+   "RUPSLB akan digelar secara hybrid, yakni tatap muka dan elektronik, mengikuti aturan KSEI Nomor XI-B. Pemegang saham yang tidak hadir fisik dapat memberikan kuasa elektronik (e-proxy) lewat eASY.KSEI di https://easy.ksei.co.id/, atau mengirimkan surat kuasa tertulis kepada perwakilan independen yang akan ditunjuk perusahaan melalui Biro Administrasi Efek, PT Datindo Entrycom di Jl. Hayam Wuruk No. 28, Jakarta."
+  ],
+  "fotoAdegan": "Interior of a modern Jakarta bank branch lobby with customers seated near teller counters, soft morning daylight",
+  "takeaway": "Laporan ini netral bagi fundamental BBKP karena isinya murni jadwal administratif, belum memuat satu pun agenda atau keputusan yang bisa dinilai dampaknya terhadap perusahaan. Pos kinerja seperti ekuitas, jumlah saham beredar, atau laba per saham sama sekali belum tersentuh di tahap ini, sebab semua itu baru akan relevan kalau agenda RUPSLB nanti berisi aksi korporasi seperti penerbitan saham baru atau perubahan struktur modal, bukan sekadar rapat rutin. Pemegang saham yang punya usulan harus menyiapkan dukungan minimal 5 persen saham berhak suara dan mengirim usulan tertulis sebelum 31 Desember 2026. Yang paling menentukan arah berita berikutnya adalah pemanggilan resmi pada 7 Januari 2027, karena di situlah agenda sebenarnya baru akan diumumkan dan baru bisa dinilai dampaknya bagi pemegang saham.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir usulan agenda RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-06",
+    "acara": "Tanggal DPS, batas pencatatan pemegang saham berhak hadir"
+   },
+   {
+    "tanggal": "2027-01-07",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda rapat"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Pelaksanaan RUPSLB di Jakarta"
+   }
+  ]
+ },
+ {
+  "slug": "tbig-jawab-permintaan-bursa-buyback-lanjut-hingga-29-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "TBIG Jawab Permintaan Bursa: [Buyback] Lanjut hingga 29 Januari 2027",
+  "deck": "TBIG menjelaskan ke Bursa soal volatilitas transaksi efeknya, menegaskan buyback saham periode 30 Oktober 2026-29 Januari 2027 masih berjalan dan pemegang saham utama tetap mempertahankan kepemilikannya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:41:14",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TBIG_E023A_63122835-8b18-4e21-9a5d-f7be856de9fc-20261223144115.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TBIG",
+  "tags": [
+   "TBIG",
+   "buyback saham",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Tower Bersama Infrastructure Tbk (TBIG) menyampaikan surat penjelasan kepada Bursa Efek Indonesia menjawab permintaan penjelasan terkait volatilitas transaksi efek perseroan. Surat bernomor 9428/TBIG-TBI-00/CSI/05/XII/2026 itu diterbitkan atas nama Corporate Secretary Helmy Yusman Santoso pada 23 Desember 2026. Dalam jawabannya, perseroan menegaskan bahwa informasi material yang relevan dengan pergerakan harga sahamnya adalah program pembelian kembali saham atau buyback yang sudah diumumkan ke publik sejak 30 Oktober 2026, dengan alasan kondisi pasar yang berfluktuasi signifikan.",
+   "TBIG menyebutkan program buyback tersebut berjalan untuk periode 30 Oktober 2026 sampai 29 Januari 2027 dan masih berlangsung saat surat ini diterbitkan. Perseroan juga menyatakan tidak mengetahui adanya aktivitas tertentu dari pemegang saham yang wajib dilaporkan sesuai POJK Nomor 11/POJK.04/2017 tentang perubahan kepemilikan saham perusahaan terbuka, serta memastikan tidak ada informasi atau fakta material lain yang belum diungkapkan ke publik dan dapat memengaruhi harga saham atau kelangsungan usaha perseroan.",
+   "Soal rencana pemegang saham utama, manajemen menyatakan telah menanyakan langsung kepada pemegang saham utama dan/atau pengendali perseroan. Jawabannya, pemegang saham utama akan tetap mempertahankan kepemilikan sahamnya di TBIG untuk saat ini. Perseroan juga menyebut tidak memiliki rencana aksi korporasi lain dalam tiga bulan mendatang selain program buyback yang sedang berjalan."
+  ],
+  "fotoAdegan": "Telecommunication towers rising above a hillside at dusk, a technician checking equipment near the base",
+  "takeaway": "Surat ini netral bagi fundamental TBIG karena isinya konfirmasi ulang program buyback yang sudah diumumkan sejak akhir Oktober, bukan informasi baru yang mengubah prospek keuangan perseroan. Pos yang tersentuh adalah jumlah saham beredar dan kas perseroan, sebab pembelian kembali saham mengurangi jumlah saham yang beredar di pasar sehingga bisa menaikkan laba per saham ke depan, sementara dananya diambil dari kas internal perseroan. Poin paling relevan buat pemegang saham adalah kepastian bahwa pemegang saham utama tidak berencana melepas kepemilikannya saat ini, sehingga mengurangi kekhawatiran soal perubahan kendali perusahaan. Yang perlu dipantau selanjutnya adalah berakhirnya periode buyback pada 29 Januari 2027, karena saat itu pasar akan melihat realisasi pembelian dan apakah perseroan melanjutkan atau menghentikan programnya.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-10-30",
+    "acara": "Pengumuman awal rencana buyback saham TBIG"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Surat penjelasan TBIG ke Bursa soal volatilitas transaksi efek"
+   },
+   {
+    "tanggal": "2027-01-29",
+    "acara": "Berakhirnya periode pembelian kembali saham TBIG"
+   }
+  ]
+ },
+ {
+  "slug": "bapi-tower-a-green-cleosa-diubah-jadi-trauma-center",
+  "category": "Aksi Korporasi",
+  "title": "BAPI: [Tower A] Green Cleosa Diubah Jadi Trauma Center",
+  "deck": "Direktur Utama BAPI Ahmad Surahman mengungkap rencana mengubah Tower A Apartemen Green Cleosa menjadi fasilitas kesehatan trauma center dalam Public Expose Tahunan 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:39:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BAPI_E003_b24f30dc-eeb5-4676-97fb-330663146d4d-20261223143959.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BAPI",
+  "tags": [
+   "BAPI",
+   "Public Expose",
+   "Properti",
+   "Green Cleosa"
+  ],
+  "body": [
+   "PT Bhakti Agung Propertindo Tbk (BAPI) melaksanakan Public Expose Tahunan 2026 secara virtual melalui Zoom pada Rabu, 23 Desember 2026, pukul 13.00 hingga 13.21 WIB. Acara dihadiri oleh Direktur Utama Ahmad Surahman dan Direktur Hidayat Ratman, dengan Sekretaris Perusahaan Chandra Putra Wijaya bertindak sebagai moderator. Peserta yang hadir, di luar manajemen dan karyawan Perseroan, tercatat 11 orang yang terdiri dari pemegang saham, media, dan perwakilan instansi.",
+   "Dalam sesi tanya jawab, seorang peserta bertanya apakah rencana Perseroan mengembangkan konsep properti kesehatan akan mengubah konsep dua menara Apartemen Green Cleosa. Ahmad Surahman menjawab bahwa Tower B sudah selesai dibangun sebagai apartemen, sementara Tower A rencananya diubah konsepnya dari apartemen menjadi trauma center. Ia menyebut keputusan ini diambil karena Perseroan melihat peluang bisnis dari kekurangan fasilitas kesehatan yang terjadi saat pandemi.",
+   "Peserta lain menanyakan pergerakan harga saham BAPI dalam beberapa bulan terakhir dan apakah Perseroan berperan di baliknya. Ahmad Surahman menjawab bahwa pergerakan itu, menurutnya, terjadi karena sejumlah calon investor yang ditemui manajemen, yang kemudian menarik minat publik untuk bertransaksi di saham BAPI. Tidak ada rincian lebih lanjut soal identitas calon investor atau nilai investasi yang disampaikan dalam paparan ini."
+  ],
+  "fotoAdegan": "Partially finished apartment tower exterior with scaffolding, construction workers in hard hats on site, overcast afternoon light in Tangerang.",
+  "takeaway": "Laporan ini netral bagi BAPI: rencana mengubah Tower A menjadi trauma center masih sebatas wacana tanpa nilai investasi, jadwal konstruksi, atau persetujuan formal yang disebutkan, jadi belum bisa dibaca sebagai sinyal positif atau negatif. Kalau rencana ini jalan, yang tersentuh adalah arus kas untuk membiayai konversi bangunan serta susunan pendapatan BAPI ke depan, karena model bisnis fasilitas kesehatan berbeda dari sewa atau jual unit apartemen, tapi dokumen ini belum memuat angka biaya maupun proyeksi pendapatan sehingga dampaknya ke laba per saham belum bisa dihitung. Jawaban manajemen soal pergerakan harga saham juga masih umum, hanya menyebut faktor minat calon investor tanpa detail siapa dan berapa nilainya. Yang perlu dipantau selanjutnya adalah apakah BAPI akan menerbitkan keterbukaan informasi resmi berisi detail biaya, mitra, dan jadwal konversi Tower A, karena hingga paparan publik ini berlangsung belum ada tanggal yang disebutkan untuk realisasi rencana tersebut.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+ },
+ {
+  "slug": "tapg-dirikan-anak-usaha-baru-pt-amerta-agro-nusantara-saham-99-9",
+  "category": "Aksi Korporasi",
+  "title": "TAPG [Dirikan] Anak Usaha Baru PT Amerta Agro Nusantara, Saham 99,9%",
+  "deck": "TAPG mendirikan anak usaha baru, PT Amerta Agro Nusantara (AAN), dengan kepemilikan saham 99,9 persen, efektif sejak 8 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:26:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TAPG_E019_62144e19-fd08-43ca-a083-0287517b17ba-20261223142613.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TAPG",
+  "tags": [
+   "TAPG",
+   "anak usaha",
+   "Triputra Agro Persada",
+   "kelapa sawit"
+  ],
+  "body": [
+   "PT Triputra Agro Persada Tbk (TAPG) melaporkan pendirian badan hukum anak usaha baru bernama PT Amerta Agro Nusantara (AAN) kepada Otoritas Jasa Keuangan (OJK). Perusahaan itu resmi berdiri pada 8 Desember 2026 dengan 99,9 persen sahamnya dimiliki langsung oleh TAPG, sementara bidang usaha AAN disebutkan sebagai aktivitas perusahaan induk alias entitas yang memegang kepemilikan di perusahaan lain dalam grup.",
+   "Laporan ini disampaikan TAPG pada 23 Desember 2026 melalui Corporate Secretary Joni Tjeng, sebagai pemenuhan kewajiban keterbukaan informasi sesuai Peraturan OJK Nomor 31/POJK.04/2015. Dalam dokumennya, manajemen TAPG menegaskan bahwa pendirian AAN tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perusahaan induknya."
+  ],
+  "fotoAdegan": "Palm oil plantation workers loading harvested fresh fruit bunches onto a truck, rural estate road, midday light",
+  "takeaway": "Netral bagi TAPG, karena pendirian anak usaha baru ini murni penataan struktur kepemilikan di dalam grup, tanpa suntikan modal, nilai transaksi, atau proyeksi bisnis baru yang diungkapkan dalam laporan. Tidak ada pos kinerja keuangan utama seperti ekuitas, arus kas, atau beban bunga yang disebut berubah; TAPG sendiri menyatakan kejadian ini tidak berdampak material terhadap operasional maupun kondisi keuangannya. Yang perlu dipantau selanjutnya adalah apakah AAN nantinya mendapat suntikan modal atau penugasan bisnis konkret dari TAPG, sebab dokumen ini belum menyebutkan rencana operasional, nilai aset, atau peran spesifik entitas baru tersebut dalam grup usaha TAPG.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian Badan Hukum Perseroan Terbatas PT Amerta Agro Nusantara (AAN)"
+ },
+ {
+  "slug": "visi-jawab-bursa-soal-volatilitas-direksi-beli-saham-11-november",
+  "category": "Aksi Korporasi",
+  "title": "VISI Jawab Bursa Soal Volatilitas: [Direksi] Beli Saham 11 November",
+  "deck": "VISI menjawab permintaan penjelasan BEI soal volatilitas sahamnya, memastikan tak ada kabar material tersembunyi namun mengonfirmasi pembelian saham oleh salah satu direksi pada 11 November 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T14:16:42",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_VISI_E023A_e73692b6-e94b-4484-9eca-2f6747884a30-20261223141643.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VISI",
+  "tags": [
+   "VISI",
+   "volatilitas saham",
+   "kepemilikan saham",
+   "keterbukaan informasi"
+  ],
+  "body": [
+   "PT Satu Visi Putra Tbk (VISI) menyampaikan penjelasan resmi kepada Bursa Efek Indonesia menyusul surat permintaan penjelasan BEI bernomor S-15857/BEI.PP3/12-2026 tertanggal 17 Desember 2026 terkait volatilitas transaksi saham perseroan. Dalam surat balasan bernomor 10/SAVITRA/XII/2026 tertanggal 21 Desember 2026 yang ditandatangani Direktur Hendra Budianto dan dialamatkan kepada Kepala Divisi Penilaian Perusahaan 3 BEI, Lidia M. Panjaitan, manajemen VISI menegaskan tidak mengetahui adanya informasi atau fakta material yang bisa memengaruhi nilai efek maupun keputusan investasi pemodal, baik berdasarkan POJK Nomor 31/2015 tentang Keterbukaan Informasi maupun Peraturan Bursa Nomor I-E.",
+   "Meski begitu, perseroan mengakui adanya transaksi oleh orang dalam. Salah satu anggota direksi membeli saham VISI di Bursa Efek Indonesia pada 11 November 2026. Transaksi itu sudah dilaporkan ke Otoritas Jasa Keuangan pada 16 November 2026 dengan nomor surat LK/16112026/0006/1, sesuai kewajiban pelaporan kepemilikan saham dalam POJK Nomor 11/2017. Surat ini tidak merinci nama direktur yang bersangkutan maupun jumlah dan nilai saham yang dibeli.",
+   "Soal rencana ke depan, manajemen menyatakan tidak ada rencana aksi korporasi dalam waktu dekat, termasuk yang berpotensi memengaruhi status pencatatan saham VISI di bursa dalam tiga bulan mendatang. Perseroan juga mengaku sudah mengonfirmasi langsung kepada pemegang saham utama, dan sampai tanggal surat ini pemegang saham utama tersebut menyatakan belum ada rencana mengubah kepemilikan sahamnya di VISI."
+  ],
+  "fotoAdegan": "Exterior of a modern mid-rise office tower in Jakarta's Sudirman business district, afternoon light, pedestrians on the sidewalk below",
+  "takeaway": "Penjelasan ini condong netral bagi VISI, karena isinya pada dasarnya konfirmasi rutin bahwa tidak ada kabar buruk tersembunyi di balik gejolak harga sahamnya, bukan sinyal arah baru. Satu-satunya pos yang tersentuh adalah kepemilikan saham lewat transaksi orang dalam, pembelian saham oleh seorang direksi di pasar sekunder tidak menambah jumlah saham beredar maupun mengubah struktur modal perseroan karena itu jual beli saham yang sudah ada, bukan penerbitan saham baru, dan ukurannya tidak disebut dalam surat ini sehingga tidak bisa dibaca sebagai pernyataan sikap yang besar. Yang perlu dipantau berikutnya adalah konsistensi pernyataan ini, perseroan sudah menegaskan tidak ada aksi korporasi dalam tiga bulan ke depan dan pemegang saham utama mengaku belum berniat mengubah kepemilikan, sehingga pembelian saham lanjutan oleh direksi atau aksi korporasi mendadak dalam periode itu akan jadi sinyal bahwa situasi berubah dari yang disampaikan di surat ini.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "pemerintah-luncurkan-aksi-antikorupsi-sda-dan-logistik-2027-2028",
   "category": "Makroekonomi",
   "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
@@ -56,6 +297,89 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka kenaikan ekspor 191 persen yang ditonjolkan Kemendag itu tercatat untuk periode Januari sampai Oktober 2026, padahal UNESCO baru mengakui Budaya Tempe pada 2 Desember 2026. Artinya lonjakan ekspor itu terjadi sebelum pengakuan turun, bukan sesudahnya, jadi belum bisa dijadikan bukti bahwa gelar UNESCO itu yang mendongkrak penjualan ke luar negeri. Yang akan jadi ukuran sebenarnya adalah data ekspor tempe periode setelah Desember 2026, ditambah rencana pengiriman PT Azaki ke Belanda yang dijadwalkan awal Februari 2027. Eksportir yang sudah punya jalur dan standar mutu seperti Azaki yang paling siap menangkap peluang ini lebih dulu, sementara produsen tempe skala kecil masih perlu dukungan kapasitas produksi dan standar keamanan pangan sebelum bisa ikut menembus pasar ekspor."
+ },
+ {
+  "slug": "obligasi-ii-refi-rp400-miliar-bunga-9-5-peringkat-idbbb",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi II REFI Rp400 Miliar: [Bunga] 9,5%, Peringkat idBBB-",
+  "deck": "REFI mempublikasikan prospektus ringkas Obligasi II Tahun 2027 senilai hingga Rp400 miliar, bunga tetap 9,5 persen per tahun, peringkat idBBB-.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T13:29:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_REFI_E019_a8b15587-96df-446b-84da-a8a308baab36-20261223132948.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "REFI",
+  "tags": [
+   "REFI",
+   "obligasi",
+   "pasar modal",
+   "prospektus"
+  ],
+  "body": [
+   "PT Usaha Pembiayaan RelianceIndonesia (REFI) mempublikasikan Prospektus Ringkas Penawaran Umum Obligasi II REFI Tahun 2027 pada 22 Desember 2026 melalui harian Harian Terbit. Obligasi ini ditawarkan dengan jumlah pokok sebanyak-banyaknya Rp400 miliar, dijamin penuh oleh penjamin emisi (full commitment), dengan bunga tetap 9,5 persen per tahun dan jangka waktu lima tahun. Bunga dibayarkan setiap tiga bulan, dengan pembayaran pertama pada 15 April 2027 dan pembayaran terakhir sekaligus pelunasan pokok pada 15 Januari 2032 secara sekaligus (bullet payment).",
+   "Obligasi ini tidak memakai jaminan khusus, tetapi dijamin dengan piutang usaha lancar milik REFI senilai 90 persen dari pokok obligasi atau setara Rp360 miliar, ditambah jaminan perusahaan (corporate guarantee) dari PT Reliance Capital Management, salah satu pemegang saham REFI, senilai 30 persen dari pokok atau Rp120 miliar. Total jaminan mencapai Rp480 miliar atau 120 persen dari nilai obligasi. Lembaga pemeringkat PEFINDO memberi peringkat idBBB- untuk obligasi ini, berlaku sejak 28 Oktober 2026 sampai 1 Oktober 2027, dengan penjamin pelaksana emisi PT Reliance Sekuritas Indonesia Tbk yang berstatus pihak terafiliasi dengan REFI, serta PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk sebagai wali amanat.",
+   "Dalam perjanjian perwaliamanatan, REFI dibatasi antara lain tidak boleh membagi dividen selama lalai membayar kewajiban obligasi, tidak boleh memberi pinjaman ke pihak afiliasi melebihi 20 persen dari ekuitas, dan wajib menjaga rasio utang terhadap modal sendiri (gearing ratio) tidak lebih dari 10 banding 1. Perseroan juga tidak menyisihkan dana pelunasan khusus (sinking fund) karena ingin mengoptimalkan penggunaan dana hasil penawaran umum. Jadwal indikatif menyebutkan tanggal efektif diperkirakan 30 Desember 2026, masa penawaran umum pada 6 sampai 12 Januari 2027, dan pencatatan di Bursa Efek Indonesia pada 18 Januari 2027."
+  ],
+  "fotoAdegan": "Rows of motorbikes parked outside a dealership in Jakarta, a staff member walking between them, overcast morning light",
+  "takeaway": "Laporan ini netral bagi fundamental REFI, karena ini adalah pendanaan utang rutin untuk perusahaan pembiayaan yang memang butuh modal segar untuk menyalurkan pinjaman, bukan tanda masalah keuangan. Obligasi Rp400 miliar dengan bunga tetap 9,5 persen per tahun akan menambah beban bunga yang harus dibayar REFI setiap tiga bulan sampai jatuh tempo pada 2032, sehingga arus kas perusahaan ke depan perlu dialokasikan rutin untuk kewajiban ini. Perjanjian obligasi juga membatasi rasio utang terhadap modal sendiri (gearing ratio) maksimal 10 banding 1, batas yang menunjukkan seberapa besar utang tambahan yang masih bisa diambil REFI tanpa melanggar komitmen ke pemegang obligasi. Penjamin pelaksana emisi, PT Reliance Sekuritas Indonesia, berstatus pihak terafiliasi dengan REFI, sehingga penjualan obligasi ini melibatkan dua pihak dalam satu grup usaha yang sama. Yang perlu dipantau adalah tanggal efektif yang diperkirakan 30 Desember 2026, masa penawaran umum pada 6 sampai 12 Januari 2027, dan pencatatan di Bursa Efek Indonesia pada 18 Januari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya penyampaian publikasi propektus ringkas penawaran umum Obligasi II REFI tahun 2027",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Perkiraan tanggal efektif pernyataan pendaftaran"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Akhir masa penawaran umum obligasi"
+   },
+   {
+    "tanggal": "2027-01-13",
+    "acara": "Tanggal penjatahan obligasi"
+   },
+   {
+    "tanggal": "2027-01-15",
+    "acara": "Distribusi obligasi elektronik dan pengembalian uang pemesan"
+   },
+   {
+    "tanggal": "2027-01-18",
+    "acara": "Pencatatan obligasi di Bursa Efek Indonesia"
+   },
+   {
+    "tanggal": "2027-04-15",
+    "acara": "Pembayaran bunga obligasi pertama"
+   }
+  ]
+ },
+ {
+  "slug": "smru-ekuitas-negatif-rp44-8-miliar-per-kuartal-iii-2026",
+  "category": "Aksi Korporasi",
+  "title": "SMRU: [Ekuitas Negatif] Rp44,8 Miliar per Kuartal III 2026",
+  "deck": "Materi paparan publik SMRU 30 Desember 2026 menyebut ekuitas negatif Rp44,8 miliar di kuartal III 2026, setelah kontrak tambang terhenti sejak September 2025 belum tergantikan dan pendapatan anjlok.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T13:29:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMRU_E003_d6ad6326-d08a-47b7-9f47-78b799d4fab2-20261223132938.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMRU",
+  "tags": [
+   "SMRU",
+   "ekuitas negatif",
+   "public expose",
+   "pertambangan"
+  ],
+  "body": [
+   "SMR Utama Tbk (SMRU) menyampaikan materi paparan publik tahunan 2026 yang akan digelar pada 30 Desember 2026, merujuk pada surat sebelumnya tertanggal 10 Desember 2026. Materi tersebut memuat data keuangan yang menunjukkan ekuitas perseroan sudah berubah menjadi negatif Rp44,83 miliar pada kuartal III 2026, memburuk dari posisi negatif Rp20,35 miliar pada kuartal III 2025 dan masih positif Rp19,34 miliar pada akhir 2025. Total aset perseroan juga menyusut, dari Rp702,63 miliar di akhir 2025 menjadi Rp613,18 miliar pada kuartal III 2026.",
+   "Penyebab utamanya adalah terhentinya operasional penambangan di area kerja pelanggan PT Manggala Usaha Manunggal di site Tanjung Enim sejak 20 September 2025, sebagaimana sudah diumumkan perseroan lewat keterbukaan informasi tertanggal 12 Januari 2026. Sampai materi ini diterbitkan, entitas anak perseroan belum juga mendapatkan kontrak kerja pengganti. Perseroan menyebut dua kendala utama: banyak rencana kerja dan anggaran biaya (RKAB) tambang pelanggan yang belum disetujui pemerintah, atau jika disetujui nilai produksinya jauh dipangkas dari pengajuan awal, serta alat berat milik entitas anak yang usianya sudah di atas 10 tahun.",
+   "Dampaknya terlihat jelas pada kinerja kuartal III 2026, dengan pendapatan yang anjlok menjadi hanya Rp825 juta dari sekitar Rp59,8 miliar pada periode pembanding. Pada kuartal yang sama, perseroan membukukan rugi kotor Rp27,36 miliar, rugi sebelum dan sesudah pajak masing-masing Rp45,72 miliar, serta EBITDA negatif Rp23,91 miliar, yang berarti kegiatan usaha inti perseroan pun masih merugi sebelum memperhitungkan bunga dan pajak.",
+   "Berdasarkan struktur kelompok usaha per 30 November 2026, saham SMRU dipegang 52,3 persen oleh PT Trada Alam Minera Tbk dan 47,7 persen oleh publik. SMRU sendiri menguasai sejumlah anak usaha tambang, antara lain Adikarsa Alam Resources (99,91 persen), Ricobana (99,99 persen), Ricobana Abadi (99,99 persen), Troposfir Pancar Sejati (98,72 persen), dan Troposfir Mega Raya (99,97 persen). Perseroan tercatat di bursa sejak 2011, namun sahamnya telah disuspensi sejak 2020."
+  ],
+  "fotoAdegan": "Rows of idle excavators and dump trucks parked on a dusty brown coal mine bench under overcast sky, no workers in sight",
+  "takeaway": "Materi ini condong negatif bagi pemegang saham karena ekuitas perseroan sudah berbalik menjadi minus dan terus memburuk, sementara sumber pendapatan utamanya belum juga tergantikan lebih dari setahun setelah kontrak tambangnya terhenti. Yang tersentuh adalah ekuitas, yaitu selisih antara seluruh aset perusahaan dengan utangnya, dan EBITDA, ukuran laba dari kegiatan usaha inti sebelum dipotong bunga, pajak, serta penyusutan; begitu ekuitas sudah minus berarti utang perseroan sudah melebihi semua yang dimilikinya, dan EBITDA negatif menandakan kegiatan usaha pokoknya sendiri belum menghasilkan uang. Yang perlu dipantau berikutnya adalah pelaksanaan paparan publik pada 30 Desember 2026, saat manajemen kemungkinan akan ditanya soal rencana mengatasi ekuitas negatif ini serta kelanjutan pengajuan RKAB anak usaha yang sampai sekarang belum disetujui pemerintah.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
  },
  {
   "slug": "public-expose-zinc-30-desember-rugi-melebar-ke-rp186-4-m",
@@ -12736,8 +13060,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-jmas-laba-rugi-rp965-juta-di-semester-i-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose JMAS: Laba [Rugi] Rp965 Juta di Semester I 2026",
-  "deck": "Materi Public Expose Tahunan 2026 JMAS menunjukkan laba bersih anjlok 85,92% menjadi Rp398 juta sepanjang 2025, lalu berbalik rugi Rp965 juta pada semester I 2026.",
+  "title": "Public Expose JMAS 22 Desember: [Strategi] Target Laba 2027",
+  "deck": "Laporan hasil public expose 22 Desember mengungkap strategi pemulihan laba 2027 JMAS, di tengah rugi Rp965 juta semester I 2026 yang masih membayangi.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T10:36:40",
@@ -12746,21 +13070,30 @@ var ARTICLES = [
   "emiten": "JMAS",
   "tags": [
    "JMAS",
+   "Public Expose",
    "Asuransi Jiwa Syariah",
-   "Laba Bersih",
-   "Public Expose"
+   "Laba Rugi"
   ],
   "body": [
-   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 15 Desember 2026, menindaklanjuti rencana yang sudah diumumkan lewat surat bernomor 751/JMA-DIR/XII/2026 tertanggal 8 Desember 2026. Materi itu memuat kinerja keuangan yang memburuk. Laba bersih sepanjang 2025 anjlok 85,92 persen menjadi Rp398 juta, dari sebelumnya Rp2,83 miliar pada 2024. Pada semester pertama 2026, perusahaan bahkan berbalik mencatat rugi bersih Rp965 juta, dari laba Rp3,02 miliar pada periode yang sama tahun sebelumnya.",
-   "Penurunan laba sejalan dengan pendapatan usaha yang ikut menyusut. Pendapatan usaha 2025 turun 7,17 persen menjadi Rp73,78 miliar, dan pada semester I 2026 turun lagi 18,79 persen menjadi Rp34,10 miliar dibanding periode sama tahun lalu. Sebaliknya, total aset JMAS justru tumbuh 21,36 persen menjadi Rp371,56 miliar pada akhir 2025, lalu naik lagi 15,66 persen menjadi Rp429,77 miliar pada akhir semester I 2026, didorong kenaikan nilai investasi perusahaan. Ekuitas, yaitu kekayaan bersih milik pemegang saham, nyaris stagnan di Rp123,42 miliar pada akhir 2025 lalu turun tipis 1,65 persen menjadi Rp121,38 miliar pada pertengahan 2026.",
-   "Dana Tabarru', yaitu kas bersama yang dikumpulkan dari kontribusi peserta untuk membayar klaim dalam skema asuransi syariah, masih mencatat defisit Rp60,88 miliar pada akhir 2025, melebar 14,94 persen dari defisit Rp52,97 miliar setahun sebelumnya. Defisit itu mengecil 17,90 persen menjadi Rp49,98 miliar pada semester I 2026. Rasio kecukupan modal dana tersebut terhadap risiko klaim, yang disebut RBC Tabarru', turun dari 204,91 persen pada 2024 menjadi 120 persen pada 2025, pas di batas minimum yang ditetapkan regulator, dan bertahan di level yang sama hingga semester I 2026. Sementara itu, RBC Perusahaan yang mengukur kecukupan modal secara keseluruhan justru menguat dari 194,98 persen menjadi 296,75 persen pada 2025, dan tercatat 281,96 persen pada semester I 2026.",
-   "Materi ini juga memuat rencana strategis 2027 yang menargetkan rasio beban operasional terhadap pendapatan kontribusi di angka 12,05 persen dan rasio beban komisi 11,3 persen, serta komitmen memperkuat permodalan agar memenuhi ketentuan modal minimum sesuai Peraturan OJK Nomor 23 Tahun 2023 dengan tenggat 2028. Susunan direksi yang dicantumkan terdiri dari Basuki Agus sebagai Direktur Utama, Gus Imron Gunasendjaja sebagai Direktur Pemasaran, dan Aji Darmaji sebagai Direktur Operasional. Di jajaran komisaris, kursi Komisaris Utama masih kosong karena kandidatnya masih menjalani proses uji kemampuan dan kepatuhan (fit and proper test) sesuai ketentuan OJK, sementara dua Komisaris Independen yang menjabat adalah Ahmad Nugraha dan Dhimas Achmad Sidharta."
+   "PT Asuransi Jiwa Syariah Jasa Mitra Abadi Tbk (JMAS) melaporkan hasil penyelenggaraan Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026. Acara berlangsung Selasa, 22 Desember 2026, di Graha Kospin Jasa, Jakarta Selatan, dan dihadiri 75 peserta di luar jajaran direksi serta karyawan perusahaan. Dalam sesi tanya jawab, manajemen memaparkan rencana pemulihan laba pada 2027 dengan memperbesar porsi produk asuransi jiwa berjangka pendek, maksimal satu tahun, untuk mengimbangi kontrak jangka panjang dua sampai tiga tahun yang selama ini berfungsi sebagai cadangan masa depan.",
+   "Manajemen juga menjelaskan sebab defisit Dana Tabarru', kas bersama peserta untuk membayar klaim, justru mengecil pada semester I 2026 ketika pendapatan usaha ikut turun. Alasannya, portofolio JMAS masih didominasi asuransi jiwa yang terkait lembaga keuangan dengan masa kontrak rata-rata di atas sepuluh tahun, sehingga pendapatannya diakui bertahap sesuai masa kontrak dan tidak langsung masuk penuh pada tahun pertama, berbeda dari asuransi kesehatan berjangka pendek yang pendapatannya bisa diakui sekaligus. Untuk mendorong penjualan ritel pada 2027, perusahaan juga berencana menerapkan pola keagenan baru dengan peran Agency Manager dan Syariah Business Partner guna memperkuat Divisi Pemasaran Retail.",
+   "Penjelasan ini melengkapi materi Public Expose yang sudah disampaikan JMAS pada 15 Desember 2026, yang menunjukkan laba bersih anjlok 85,92 persen menjadi Rp398 juta sepanjang 2025, lalu berbalik rugi Rp965 juta pada semester I 2026 dari laba Rp3,02 miliar pada periode sama tahun sebelumnya. Pendapatan usaha ikut turun, 7,17 persen menjadi Rp73,78 miliar pada 2025 dan 18,79 persen menjadi Rp34,10 miliar pada semester I 2026. Di sisi lain, total aset tumbuh 21,36 persen menjadi Rp371,56 miliar pada akhir 2025 lalu naik lagi 15,66 persen menjadi Rp429,77 miliar pada semester I 2026, sementara ekuitas turun tipis 1,65 persen menjadi Rp121,38 miliar.",
+   "Dana Tabarru' masih defisit Rp49,98 miliar pada semester I 2026, membaik 17,90 persen dari defisit Rp60,88 miliar pada akhir 2025, dengan rasio kecukupan modal dana itu (RBC Tabarru') tetap di batas minimum 120 persen yang disyaratkan regulator. Rasio kecukupan modal perusahaan secara keseluruhan (RBC Perusahaan) tercatat 281,96 persen pada semester I 2026, jauh di atas batas minimum. Perusahaan menargetkan rasio beban operasional terhadap pendapatan kontribusi 12,05 persen dan rasio beban komisi 11,3 persen pada 2027, sembari memperkuat permodalan agar memenuhi ketentuan modal minimum sesuai Peraturan OJK Nomor 23 Tahun 2023 dengan tenggat 2028. Kursi Komisaris Utama masih kosong karena kandidatnya tengah menjalani uji kemampuan dan kepatuhan sesuai ketentuan OJK."
   ],
   "fotoAdegan": "Insurance customer service agents in modest attire assisting an elderly client at a branch office desk in Jakarta, warm lighting",
-  "takeaway": "Materi ini condong negatif karena laba bersih yang sudah anjlok sepanjang 2025 berbalik jadi rugi pada semester pertama 2026, sementara pendapatan usaha ikut menyusut dua periode berturut-turut. Yang tersentuh adalah laba bersih dan ekuitas, yaitu modal bersih pemegang saham yang jadi dasar perhitungan return on equity atau imbal hasil atas modal; ekuitas JMAS memang baru turun tipis 1,65 persen, tapi arah labanya yang berbalik rugi patut diwaspadai pelaku pasar. Dana Tabarru', kas bersama peserta untuk membayar klaim, juga masih defisit meski mengecil pada semester I 2026, dan rasio kecukupan modalnya (RBC Tabarru') pas di batas minimum 120 persen yang ditetapkan regulator sehingga ruang geraknya tipis. Yang perlu dipantau berikutnya adalah apakah rugi ini berlanjut atau terkoreksi pada kinerja semester kedua 2026, rampungnya proses uji kemampuan dan kepatuhan calon Komisaris Utama yang masih kosong, serta realisasi penguatan permodalan yang ditarget perusahaan rampung pada 2028 sesuai aturan OJK.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil public expose ini sendiri condong netral, karena isinya penjelasan manajemen dan bukti pemenuhan kewajiban keterbukaan informasi, bukan angka keuangan baru yang mengubah rugi Rp965 juta pada semester I 2026 yang sudah diumumkan. Yang tersentuh dari penjelasan ini adalah pengakuan pendapatan, yaitu kapan pendapatan boleh dicatat sebagai laba berjalan, karena kontrak asuransi jiwa jangka panjang diakui bertahap sehingga kas tertahan dulu di cadangan sebelum bisa menambah laba, inilah yang membuat defisit Dana Tabarru' mengecil meski pendapatan tercatat turun. Strategi pemulihan 2027, mengalihkan sebagian penjualan ke produk jangka pendek dan menata ulang pola keagenan, berpotensi memengaruhi laba bersih dan arus kas ke depan, tetapi hasilnya baru bisa dinilai setelah benar-benar dijalankan. Yang perlu dipantau berikutnya adalah kinerja semester II 2026 apakah rugi berlanjut atau terkoreksi, realisasi pola Agency baru dan bauran produk jangka pendek pada 2027, rampungnya uji kemampuan dan kepatuhan calon Komisaris Utama, serta tenggat penguatan permodalan sesuai Peraturan OJK Nomor 23 Tahun 2023 pada 2028.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T14:29:18",
+    "ringkas": "Manajemen JMAS memaparkan strategi pemulihan laba 2027 dan penjelasan sebab pendapatan turun dalam laporan hasil public expose yang dihadiri 75 peserta.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_JMAS_E003_e33932a2-9cab-4ce5-afbb-f7df01b97a4a-20261223142919.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T14:29:18"
  },
  {
   "slug": "beks-deden-apriandhi-resmi-jabat-komisaris-efektif-14-desember",
@@ -23176,8 +23509,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-kaqi-22-desember-bahas-kinerja-q3-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose KAQI 22 Desember: Laba Bersih [Naik] 84%",
-  "deck": "KAQI merilis materi Public Expose Tahunan: laba bersih kuartal III 2026 naik 84,05 persen jadi Rp11,75 miliar meski penjualan turun 9,74 persen, acara digelar 22 Desember 2026.",
+  "title": "Public Expose KAQI: Buyback Dikaji 2027, Dividen [Dibahas] di RUPS",
+  "deck": "Public Expose Tahunan KAQI rampung digelar 22 Desember, dihadiri 34 peserta. Manajemen buka opsi buyback saham untuk 2027 dan akan membahas dividen tahun buku 2026 di RUPS mendatang.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T14:57:58",
@@ -23187,18 +23520,18 @@ var ARTICLES = [
   "tags": [
    "KAQI",
    "Public Expose",
-   "Laporan Keuangan Q3 2026",
-   "RUPSLB"
+   "Buyback",
+   "Dividen"
   ],
   "body": [
-   "PT Jantra Grupo Indonesia Tbk (KAQI) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 17 Desember 2026, menjelang acara yang dijadwalkan 22 Desember 2026. Materi itu memuat kinerja kuartal III 2026: laba bersih tahun berjalan Rp11,75 miliar, naik 84,05 persen dibanding periode sama tahun lalu, meski penjualan turun 9,74 persen menjadi Rp48,05 miliar. Margin laba bersih naik ke 24,46 persen dari 11,99 persen, menandakan efisiensi biaya ikut menopang laba di tengah pergeseran ke sistem penjualan konsinyasi.",
-   "Dari sisi posisi keuangan, total aset KAQI per akhir September 2026 tercatat Rp172,21 miliar, naik 24,88 persen dari akhir 2025. Ekuitas naik 9,78 persen menjadi Rp131,55 miliar, sementara liabilitas melonjak 125,01 persen menjadi Rp40,67 miliar. Rasio lancar, yakni perbandingan aset yang mudah dicairkan dengan utang jangka pendek, turun dari 6,56 kali menjadi 2,80 kali, dan rasio utang terhadap ekuitas naik dari 0,15 kali menjadi 0,31 kali, meski keduanya masih tergolong rendah.",
-   "Materi tersebut juga merangkum sejumlah perubahan sepanjang 2026: RUPST dan RUPSLB pada 20 Mei 2026 mengubah susunan direksi, menyesuaikan klasifikasi usaha (KBLI), dan mengubah Pasal 3 Anggaran Dasar soal kegiatan usaha perseroan. Jaringan operasional bertambah tujuh cabang baru sepanjang tahun, sehingga total menjadi 29 cabang. Pada 3 November 2026, KAQI juga mengganti Kepala Unit Audit Internal dari Adien Setya Suwandi ke Yustina Anggraeni. Realisasi dana hasil IPO per 9 Juni 2026 sudah 100 persen sesuai rencana penggunaan yang telah diubah lewat RUPSLB.",
-   "Public Expose Tahunan 2026 ini dijadwalkan KAQI pada 22 Desember 2026 pukul 10.00 WIB, digelar hybrid: tatap muka di Grand Whiz Poins Simatupang, Jakarta Selatan, dan daring lewat Zoom bagi peserta yang telah mendaftar melalui tautan yang dibagikan perseroan. Agenda utamanya adalah pemaparan kinerja operasional dan keuangan kuartal III 2026 oleh direksi, sekaligus sesi tanya jawab dengan pemegang saham dan publik."
+   "PT Jantra Grupo Indonesia Tbk (KAQI) menyampaikan laporan hasil Public Expose Tahunan 2026 kepada Bursa Efek Indonesia pada 23 Desember 2026. Acara yang digelar 22 Desember 2026 secara hybrid di Grand Whiz Poins Simatupang, Jakarta Selatan, dan lewat Zoom itu dihadiri 34 peserta di luar jajaran manajemen dan karyawan perseroan.",
+   "Dalam sesi tanya jawab, manajemen KAQI mengungkap sejumlah rencana untuk 2027: pembelian kembali saham (buyback) sedang dikaji dengan target pelaksanaan tahun 2027, meski waktu dan caranya belum diputuskan. Soal dividen, perseroan berencana membahasnya dalam RUPS Tahun 2026, mengacu kebijakan di prospektus sebesar 20 persen dari laba bersih setelah dikurangi dana cadangan, namun besaran nominalnya belum ditetapkan. Manajemen juga membidik pertumbuhan pendapatan 14 sampai 16,5 persen pada 2027, serta menjajaki kerja sama dengan investor asing yang kemungkinan terealisasi pada semester kedua 2027. Soal harga saham yang turun dari Rp118 saat IPO ke sekitar Rp50, manajemen menyebut itu dipengaruhi kondisi pasar saham secara keseluruhan, bukan semata kinerja perseroan.",
+   "Dari sisi kinerja, sampai kuartal III 2026 KAQI membukukan laba bersih Rp11,75 miliar, naik 84,05 persen dibanding periode sama tahun lalu, meski penjualan turun 9,74 persen menjadi Rp48,05 miliar. Kenaikan laba ini didorong pergeseran ke skema penjualan konsinyasi suku cadang dengan pihak berelasi sejak Februari 2026. Total aset perseroan tercatat Rp172,21 miliar, dan realisasi dana hasil IPO sebesar Rp49,58 miliar sudah terpakai 100 persen per 9 Juni 2026 sesuai rencana yang disetujui RUPSLB.",
+   "Sepanjang 2026, KAQI membuka tujuh cabang baru sehingga total jaringan mencapai 29 cabang di Jawa dan Bali. Perseroan juga mempertahankan sertifikasi ISO 9001:2015 dan ISO 45001:2018, serta meraih Top Brand Award 2026 dan Industry Award 2026. Untuk 2027, fokus perseroan adalah penguatan manajemen dan organisasi, ekspansi cabang yang terukur, peningkatan profitabilitas dan efisiensi, penjajakan investor dan mitra strategis, serta pengembangan sumber daya manusia."
   ],
   "fotoAdegan": "Empty conference hall with rows of chairs facing a stage, morning light through tall windows in a Jakarta hotel.",
-  "takeaway": "Materi ini condong positif bagi KAQI karena laba bersih kuartal III 2026 melonjak 84 persen menjadi Rp11,75 miliar dan margin laba bersih naik ke 24,46 persen dari 11,99 persen, tanda efisiensi biaya berhasil menutup penurunan penjualan 9,74 persen akibat pergeseran ke sistem konsinyasi. Yang tersentuh adalah ekuitas, yang naik 9,78 persen menjadi Rp131,55 miliar karena laba ditahan bertambah, serta utang yang melonjak 125 persen menjadi Rp40,67 miliar, membuat rasio lancar, yaitu kemampuan aset jangka pendek menutup utang jangka pendek, turun dari 6,56 kali jadi 2,80 kali, meski itu masih berarti aset lancar jauh lebih besar dari utang jangka pendeknya. Kenaikan utang ini sejalan dengan ekspansi tujuh cabang baru sepanjang 2026, jadi belum tentu sinyal buruk selama arus kasnya tetap sehat. Yang perlu dipantau berikutnya adalah sesi tanya jawab pada Public Expose 22 Desember 2026 pukul 10.00 WIB, termasuk penjelasan manajemen soal pencapaian target pendapatan Rp65,2 miliar tahun 2026 yang sampai kuartal III baru terealisasi sekitar 73,67 persen.",
-  "sentimen": "positif",
+  "takeaway": "Laporan hasil ini condong netral karena kabar yang benar-benar baru masih berupa rencana dan kajian, bukan keputusan final: buyback saham ditarget 2027 tapi waktu dan caranya belum ditetapkan, sementara besaran dividen tahun buku 2026 baru akan dibahas di RUPS. Kalau nanti buyback itu benar dijalankan, jumlah saham yang beredar di pasar akan berkurang, sehingga laba per saham, yaitu laba bersih dibagi jumlah saham yang beredar, berpotensi naik karena dibagi lebih sedikit saham. Dividen sendiri nanti akan mengurangi kas dan ekuitas perseroan karena sebagian laba dibagikan tunai ke pemegang saham, bukan ditahan sebagai modal usaha. Yang perlu dipantau berikutnya adalah RUPS yang akan menetapkan besaran dividen tahun buku 2026, serta perkembangan kajian internal soal waktu dan mekanisme buyback sepanjang 2027.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
   "jadwal": [
@@ -23213,9 +23546,15 @@ var ARTICLES = [
     "ringkas": "KAQI merilis materi Public Expose: laba bersih kuartal III 2026 naik 84% jadi Rp11,75 miliar meski penjualan turun 9,74% dan liabilitas naik 125%.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_KAQI_E003_2906c0df-cdee-41ab-ab49-cb641ed071c8-20261217231956.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-23T14:02:07",
+    "ringkas": "Hasil Public Expose: manajemen KAQI kaji buyback saham untuk 2027 dan akan bahas dividen tahun buku 2026 di RUPS.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KAQI_E003_afacb9c4-5434-400a-b4db-55ad5e94463b-20261223140208.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
    }
   ],
-  "diperbarui": "2026-12-17T23:19:54"
+  "diperbarui": "2026-12-23T14:02:07"
  },
  {
   "slug": "smcb-go-private-buyback-rp960-saham-total-rp114-08-m",

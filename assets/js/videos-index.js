@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "RIZQSXk_D9Y",
+  "title": "Ekonom: Pemerintah Harus Siapkan Alternatif Pinjaman",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Ekonom menilai pemerintah perlu menyiapkan alternatif pinjaman yang lebih aman agar masyarakat tidak terus bergantung pada pinjaman online yang berisiko tinggi.",
+  "takeaway": "Penting bagi pembaca untuk memahami usulan kebijakan pembiayaan alternatif di tengah maraknya jerat pinjaman online."
+ },
+ {
+  "id": "Uyy-Efamr3I",
+  "title": "Komisi XI: Industrinya Gendut, Masyarakatnya Makin Kurus",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Anggota Komisi XI DPR menyoroti industri pinjaman online yang dinilai terus meraup untung besar, sementara kondisi keuangan masyarakat justru makin tertekan.",
+  "takeaway": "Relevan sebagai sorotan DPR terhadap ketimpangan keuntungan industri fintech lending dan beban yang ditanggung konsumen."
+ },
+ {
+  "id": "lbYSDPkO5G0",
+  "title": "Literasi Keuangan Jadi Kunci Cegah Jerat Pinjol Ilegal",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Peningkatan literasi keuangan disebut jadi kunci agar masyarakat tidak terjebak pinjaman online ilegal, dengan Presiden Prabowo Subianto disebut memberi perhatian khusus pada isu ini.",
+  "takeaway": "Edukasi literasi keuangan relevan karena menjadi salah satu solusi struktural untuk menekan korban pinjaman online ilegal."
+ },
+ {
   "id": "zIqwPiuDLd8",
   "title": "Simalakama Pinjaman Online, Solusi Cepat atau Jerat Utang?",
   "category": "Perbankan",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Pemerintah menegaskan komitmen mempercepat proyek strategis nasional LNG Abadi Blok Masela dalam pertemuan dengan Menteri Ekonomi, Perdagangan, dan Perindustrian Jepang.",
   "takeaway": "Percepatan proyek gas strategis ini penting bagi ketahanan energi dan investasi industri hulu migas Indonesia."
- },
- {
-  "id": "iifW9xAre7I",
-  "title": "KAI Luncurkan Layanan Baru KA Borobudur Relasi Lempuyangan",
-  "category": "BUMN",
-  "program": "AKIS",
-  "summary": "PT KAI membuka layanan baru KA Borobudur relasi Lempuyangan jelang libur Nataru, seiring penjualan tiket KA jarak jauh Daop 6 yang sudah mencapai 61 persen dari kapasitas lebih dari 400.000 tempat duduk.",
-  "takeaway": "Data penjualan tiket dan okupansi ini menggambarkan kinerja bisnis angkutan BUMN KAI menjelang puncak musim libur akhir tahun."
- },
- {
-  "id": "E56yaWjpNsE",
-  "title": "Perlinsos Digital, Solusi Bansos Tepat Sasaran dan Transparan",
-  "category": "Makroekonomi",
-  "program": "Indonesia Business Forum",
-  "summary": "Dewan Ekonomi Nasional mendorong digitalisasi sistem perlindungan sosial untuk mengatasi masalah bansos salah sasaran dan pungutan liar yang selama ini kerap terjadi.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut efektivitas dan akuntabilitas belanja anggaran negara untuk program perlindungan sosial."
- },
- {
-  "id": "uMalWaixVr4",
-  "title": "Perlinsos Digital Dinilai Lebih Tepat Sasaran dan Transparan",
-  "category": "Makroekonomi",
-  "program": "Indonesia Business Forum",
-  "summary": "Digitalisasi penyaluran bantuan sosial pemerintah diharapkan memperbaiki akurasi data penerima sekaligus meningkatkan transparansi distribusi dana bansos.",
-  "takeaway": "Isu ini penting bagi pembaca ekonomi karena berkaitan dengan efisiensi belanja sosial dan tata kelola anggaran negara."
  }
 ];

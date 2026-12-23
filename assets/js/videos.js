@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "RIZQSXk_D9Y",
+  "title": "Ekonom: Pemerintah Harus Siapkan Alternatif Pinjaman",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Ekonom menilai pemerintah perlu menyiapkan alternatif pinjaman yang lebih aman agar masyarakat tidak terus bergantung pada pinjaman online yang berisiko tinggi.",
+  "takeaway": "Penting bagi pembaca untuk memahami usulan kebijakan pembiayaan alternatif di tengah maraknya jerat pinjaman online.",
+  "terbit": "2026-12-23T15:30:11+00:00"
+ },
+ {
+  "id": "Uyy-Efamr3I",
+  "title": "Komisi XI: Industrinya Gendut, Masyarakatnya Makin Kurus",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Anggota Komisi XI DPR menyoroti industri pinjaman online yang dinilai terus meraup untung besar, sementara kondisi keuangan masyarakat justru makin tertekan.",
+  "takeaway": "Relevan sebagai sorotan DPR terhadap ketimpangan keuntungan industri fintech lending dan beban yang ditanggung konsumen.",
+  "terbit": "2026-12-23T15:04:12+00:00"
+ },
+ {
+  "id": "lbYSDPkO5G0",
+  "title": "Literasi Keuangan Jadi Kunci Cegah Jerat Pinjol Ilegal",
+  "category": "Perbankan",
+  "program": "IBF",
+  "summary": "Peningkatan literasi keuangan disebut jadi kunci agar masyarakat tidak terjebak pinjaman online ilegal, dengan Presiden Prabowo Subianto disebut memberi perhatian khusus pada isu ini.",
+  "takeaway": "Edukasi literasi keuangan relevan karena menjadi salah satu solusi struktural untuk menekan korban pinjaman online ilegal.",
+  "terbit": "2026-12-23T14:51:14+00:00"
+ },
+ {
   "id": "zIqwPiuDLd8",
   "title": "Simalakama Pinjaman Online, Solusi Cepat atau Jerat Utang?",
   "category": "Perbankan",

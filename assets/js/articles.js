@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan",
+  "category": "Energi",
+  "title": "Antisipasi Nataru, Pasokan BBM Sumbar Disiapkan [Jalur Cadangan]",
+  "deck": "Pemerintah menyiapkan BBM cadangan dari Siak dan Dumai serta siaga listrik 24 jam untuk mengantisipasi gangguan di jalur rawan Sitinjau Lauik dan Lembah Anai selama Nataru di Sumatera Barat.",
+  "image": "assets/img/antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:41:36.337Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/jaga-pasokan-energi-nataru-di-sumatera-barat-pemerintah-siapkan-jalur-cadangan-bbm-dan-siaga-listrik-24-jam",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "BBM",
+   "Listrik",
+   "Nataru",
+   "Sumatera Barat"
+  ],
+  "body": [
+   "Pemerintah melalui Badan Pengatur Hilir Minyak dan Gas Bumi (BPH Migas) memastikan pasokan bahan bakar minyak dan listrik di Sumatera Barat dalam kondisi aman menjelang libur Natal 2026 dan Tahun Baru 2027. Kesiapan ini penting karena dua jalur utama transportasi di provinsi tersebut, Sitinjau Lauik dan Lembah Anai, rawan terganggu akibat kondisi geografis berbukit, sehingga berpotensi menghambat distribusi BBM saat arus mudik dan wisata meningkat.",
+   "Ketua Posko Nasional Sektor ESDM, Wahyudi Anas, meninjau langsung kesiapan infrastruktur kelistrikan dan distribusi BBM di Padang, Rabu (23/12). Menurut BPH Migas, stok di SPBU sepanjang jalur utama dan kawasan wisata berada dalam kondisi aman, sementara secara nasional stok BBM disebut masih di atas batas minimum yang ditetapkan. Sebagai antisipasi bila jalur reguler dari Teluk Kabung terganggu, Pertamina Patra Niaga menyiapkan pasokan cadangan dari Siak dan Dumai, skema yang menurut Wakil Direktur Utama II Pertamina Patra Niaga, Surya Tri Harto, rutin dijalankan setiap tahun.",
+   "Perhatian khusus diberikan pada wilayah sekitar tempat ibadah, kawasan wisata, dan daerah rawan bencana. Pertamina juga mengevaluasi operasional SPBU secara berkala dan memakai data keluhan dari Pertamina Contact Center 135 sebagai bahan perbaikan layanan.",
+   "Di sektor kelistrikan, PLN menyiagakan petugas selama 24 jam yang didukung tim pelayanan teknik di berbagai wilayah, dengan pasokan listrik di Sumatra disebut aman. Pengguna kendaraan listrik dapat mengisi daya di Stasiun Pengisian Kendaraan Listrik Umum (SPKLU) yang beroperasi penuh 24 jam selama Nataru, dengan jumlah SPKLU di Sumatera Barat naik 121 persen dibanding tahun sebelumnya."
+  ],
+  "fotoAdegan": "Fuel tanker truck navigating a steep winding mountain road through forested highland terrain, overcast sky",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-jaga-pasokan-energi-nataru-di-sumatera-barat-pemerintah-siapkan-jalur-cadangan-bbm-dan-siaga-listrik-24-jam-te00ibs.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang konkret di berita ini bukan klaim 'stok aman', melainkan dua angka: jalur cadangan BBM dari Siak dan Dumai disiapkan untuk menggantikan pasokan reguler dari Teluk Kabung kalau jalur Sitinjau Lauik atau Lembah Anai terputus, dan jumlah stasiun pengisian mobil listrik di Sumatera Barat naik 121 persen dari tahun lalu. Yang terdampak langsung adalah pemudik dan wisatawan yang melewati dua jalur pegunungan itu selama libur Nataru, serta pemilik kendaraan listrik yang kini punya lebih banyak titik isi daya. Skema BBM cadangan sendiri bukan hal baru, Pertamina menyebutnya rutin dilakukan tiap tahun, sehingga yang sebenarnya lebih menarik untuk dicermati adalah lonjakan SPKLU yang jauh di atas kebiasaan, sinyal perluasan infrastruktur kendaraan listrik di luar Jawa. Yang akan memastikan apakah lonjakan ini memang tren atau cuma persiapan musiman adalah apakah provinsi lain mencatat kenaikan serupa pada laporan ESDM berikutnya.",
+  "imageV": "my0b37c4"
+ },
+ {
+  "slug": "jelang-nataru-pemerintah-tambah-stok-bbm-dan-minyak-tanah",
+  "category": "Energi",
+  "title": "Jelang Nataru, Pemerintah [Tambah] Stok BBM dan Minyak Tanah",
+  "deck": "BPH Migas dan Pertamina Patra Niaga menambah stok BBM dan minyak tanah di berbagai terminal sejak November, seiring proyeksi kenaikan kebutuhan hingga 43 persen di sejumlah wilayah.",
+  "image": "assets/img/jelang-nataru-pemerintah-tambah-stok-bbm-dan-minyak-tanah.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:41:35.516Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/antisipasi-kenaikan-kebutuhan-nataru-pemerintah-tambah-stok-bbm-sejak-november",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "BBM",
+   "Nataru",
+   "BPH Migas",
+   "Minyak Tanah"
+  ],
+  "body": [
+   "Pemerintah melalui Badan Pengatur Hilir Minyak dan Gas Bumi (BPH Migas) bersama PT Pertamina Patra Niaga mulai menambah stok bahan bakar minyak di sejumlah terminal sejak November, sebagai antisipasi lonjakan kebutuhan masyarakat menjelang libur Natal 2026 dan Tahun Baru 2027. Permintaan Pertalite diperkirakan naik sekitar 6 persen, sementara kebutuhan minyak tanah di sejumlah wilayah melonjak hingga 43 persen. Langkah ini penting karena menyangkut kelancaran pasokan energi bagi masyarakat, termasuk di daerah kepulauan yang biasanya lebih rentan kekurangan stok saat permintaan naik mendadak.",
+   "Kepala BPH Migas yang juga menjabat Ketua Posko Nasional Sektor ESDM, Wahyudi Anas, menyampaikan hal itu usai meninjau sebuah stasiun pengisian bahan bakar umum di Padang, Sumatera Barat, Rabu (23/12). Ia menyebut stok Pertalite secara nasional dalam kondisi cukup untuk didistribusikan ke seluruh wilayah meski permintaan meningkat. Pemerintah juga menyiapkan tambahan avtur untuk mengantisipasi naiknya jumlah penerbangan selama musim libur akhir tahun.",
+   "Kenaikan kebutuhan minyak tanah paling terasa di wilayah Indonesia bagian tengah dan timur, serta sejumlah kepulauan di sekitar Sumatra, seiring meningkatnya aktivitas masyarakat menyambut Natal dan Tahun Baru. Wilayah-wilayah itu mendapat perhatian tambahan dalam penambahan stok di terminal BBM. Berbeda dengan Pertalite dan minyak tanah, konsumsi solar justru diperkirakan turun selama libur akhir tahun seiring berkurangnya aktivitas kendaraan angkutan barang.",
+   "Untuk kebutuhan rumah tangga, pemerintah menyatakan stok elpiji nasional dalam kondisi aman dengan cadangan yang terus bertambah. Wahyudi menambahkan, persiapan sejak dini ini memberi ruang bagi pemerintah dan badan usaha untuk mengantisipasi perubahan pola konsumsi serta menjaga distribusi energi tetap lancar hingga ke wilayah kepulauan selama periode Nataru."
+  ],
+  "fotoAdegan": "Fuel tanker trucks lined up at an oil depot, workers checking hoses and valves, overcast tropical sky in Indonesia.",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-antisipasi-kenaikan-kebutuhan-nataru-pemerintah-tambah-stok-bbm-sejak-november-duy4cz4.jpeg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah konkret di sini adalah penambahan stok BBM dan minyak tanah di berbagai terminal sejak November, dipicu proyeksi kenaikan permintaan Pertalite sekitar 6 persen dan minyak tanah hingga 43 persen di sejumlah wilayah. Yang terdampak langsung adalah warga di Indonesia bagian tengah dan timur serta kepulauan sekitar Sumatra yang masih mengandalkan minyak tanah, pengguna Pertalite pada umumnya, dan sektor angkutan barang yang konsumsi solarnya justru diperkirakan turun. Siaran pers ini belum menjelaskan apakah lonjakan kebutuhan minyak tanah sebesar itu sekadar pola musiman yang berulang tiap tahun, atau pertanda masih tingginya ketergantungan pada bahan bakar itu di wilayah yang jaringan distribusi elpiji dan listriknya belum merata. Yang bisa memastikan arahnya adalah laporan realisasi konsumsi BBM dan minyak tanah setelah periode Nataru berakhir, yang biasanya dirilis BPH Migas pada awal tahun berikutnya, untuk melihat apakah stok yang disiapkan benar-benar terpakai sesuai proyeksi.",
+  "imageV": "my0b39c2"
+ },
+ {
   "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
   "category": "Aksi Korporasi",
   "title": "MMIX: [Klarifikasi] Brookland Berminat Investasi, Pengendali Tak Jual",
@@ -330,6 +386,33 @@ var ARTICLES = [
   "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
  },
  {
+  "slug": "pertamina-pastikan-stok-bbm-aman-selama-nataru",
+  "category": "Energi",
+  "title": "Pertamina [Pastikan] Stok BBM Aman Selama Nataru",
+  "deck": "Komisaris Utama Pertamina Mochamad Iriawan meninjau tiga SPBU di Jawa Barat untuk memastikan stok BBM dan layanan tetap prima selama libur Natal 2026 dan Tahun Baru 2027.",
+  "image": "assets/img/pertamina-pastikan-stok-bbm-aman-selama-nataru.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T19:49:35+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485258-momen-unik-komut-pertamina-iwan-bule-jadi-petugas-spbu-komitmen-stok-bbm-aman",
+  "tags": [
+   "pertamina",
+   "bbm",
+   "nataru",
+   "spbu"
+  ],
+  "body": [
+   "Komisaris Utama PT Pertamina (Persero) Mochamad Iriawan, yang akrab disapa Iwan Bule, turun langsung memeriksa kesiapan sejumlah SPBU di Jawa Barat menjelang libur Natal 2026 dan Tahun Baru 2027. Kunjungan pada Rabu, 23 Desember 2026 ini mencakup tiga SPBU, salah satunya SPBU 34.441.15 di Tarogong, Kabupaten Garut, sebagai bagian dari program Sapa Pelanggan. Langkah ini penting bagi masyarakat karena periode Nataru biasanya diiringi lonjakan mobilitas, sehingga kelancaran pasokan BBM berpengaruh langsung pada perjalanan orang yang pulang kampung atau berlibur.",
+   "Dalam peninjauan tersebut, Iwan Bule mengecek stok bahan bakar, kondisi fasilitas, hingga berbincang dengan petugas dan konsumen di lapangan. Ia menegaskan bahwa kesiapan SPBU tidak cukup diukur dari jumlah stok semata, melainkan juga kecepatan pelayanan, keramahan petugas, dan kebersihan fasilitas pendukung seperti toilet dan musala. Penekanan ini menunjukkan SPBU diposisikan sebagai titik layanan yang langsung bersentuhan dengan publik, sehingga kualitasnya ikut menjadi ukuran kinerja Pertamina selama musim liburan.",
+   "Di SPBU Tarogong, Iwan Bule sempat berbincang dengan Ali, seorang pengusaha yang mengisi Pertamax untuk mobil pikapnya. Ali mengatakan ia memilih BBM nonsubsidi karena mampu secara finansial, dan berpendapat BBM bersubsidi semestinya diprioritaskan untuk kalangan menengah ke bawah. Ia bahkan mendorong pelaku usaha lain yang mampu, misalnya pemilik belasan angkot, untuk beralih dari Pertalite ke Pertamax.",
+   "Pertamina menyebut kegiatan Sapa Pelanggan ini sebagai bagian dari fungsi pengawasan Dewan Komisaris, untuk memastikan standar layanan diterapkan konsisten di lapangan dan keluhan pelanggan direspons cepat sepanjang libur akhir tahun."
+  ],
+  "fotoAdegan": "Gas station attendants in uniform refueling a pickup truck at a busy forecourt during late afternoon in Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2bc1c7c3d2f-komisaris-utama-pt-pertamina-persero-mochamad-iriawan-saat-sapa-pelanggan-di-spbu-di-wilayah-jawa-barat-rabu-23122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan kunjungan pengawasan langsung dari jajaran komisaris Pertamina ke SPBU di Jawa Barat menjelang Nataru, tanpa ada angka stok BBM nasional atau target distribusi yang diumumkan. Yang jelas terdampak adalah masyarakat yang bepergian selama libur Natal dan Tahun Baru di wilayah yang dikunjungi, serta secara tidak langsung konsumen BBM bersubsidi lewat ajakan Ali agar pelaku usaha yang mampu beralih ke Pertamax. Ajakan semacam ini sejalan dengan upaya menata ulang siapa yang semestinya berhak memakai BBM bersubsidi, tapi berita ini belum memuat aturan atau batasan baru yang mengikat. Yang masih perlu ditunggu adalah data resmi soal stok dan konsumsi BBM selama Nataru 2026-2027, serta ada tidaknya aturan turunan soal pembatasan BBM subsidi untuk kendaraan niaga seperti yang disinggung Ali.",
+  "imageV": "my0b39sp"
+ },
+ {
   "slug": "public-expose-csmi-30-desember-ekuitas-turun-27-2",
   "category": "Aksi Korporasi",
   "title": "[Public Expose] CSMI 30 Desember: Ekuitas Turun 27,2%",
@@ -362,6 +445,60 @@ var ARTICLES = [
     "acara": "Public Expose Tahunan 2026 CSMI di Jakarta"
    }
   ]
+ },
+ {
+  "slug": "rupslb-unsp-setujui-kenaikan-modal-dasar-ke-rp11-74-t",
+  "category": "Pasar Modal",
+  "title": "RUPSLB UNSP Setujui [Kenaikan] Modal Dasar ke Rp11,74 T",
+  "deck": "UNSP menaikkan modal dasar dari Rp5,49 triliun menjadi Rp11,74 triliun lewat RUPSLB, sekaligus menyiapkan kajian perluasan usaha baru.",
+  "image": "assets/img/rupslb-unsp-setujui-kenaikan-modal-dasar-ke-rp11-74-t.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T19:38:16+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485251-rupslb-unsp-setujui-kenaikan-modal-dasar-jadi-rp1174-triliun-siapkan-dua-kegia",
+  "tags": [
+   "UNSP",
+   "Bakrie Sumatera Plantations",
+   "RUPSLB",
+   "Modal Dasar"
+  ],
+  "body": [
+   "PT Bakrie Sumatera Plantations Tbk (UNSP) mengantongi restu pemegang saham untuk menaikkan modal dasar perusahaan dari Rp5,49 triliun menjadi Rp11,74 triliun. Keputusan ini diambil dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar Rabu, 23 Desember 2026, di Jakarta, sebagai bagian dari persiapan perseroan menghadapi kemungkinan aksi korporasi dan pengembangan lini usaha baru di masa mendatang.",
+   "Selain soal modal dasar, RUPSLB juga menyetujui dua agenda lain, yakni kajian kelayakan untuk memperluas kegiatan usaha lewat penambahan Klasifikasi Baku Lapangan Usaha Indonesia (KBLI), serta penyesuaian Pasal 3 Anggaran Dasar perseroan agar sejalan dengan KBLI 2025. Ketiga agenda mendapat dukungan kuat, agenda kenaikan modal dasar disetujui 99,18 persen suara, sedangkan dua agenda lainnya disetujui 99,99 persen suara dalam rapat yang dihadiri pemegang saham per 30 November 2026.",
+   "Secara rinci, modal dasar UNSP naik dari Rp5.488.188.000.000 menjadi Rp11.741.479.728.000, atau bertambah Rp6.253.291.728.000. Seluruh tambahan itu berasal dari penerbitan 62.532.917.280 saham baru seri B dengan nilai nominal Rp100 per saham. Meski modal dasar melonjak, modal yang benar-benar ditempatkan dan disetor pemegang saham tidak berubah, tetap Rp2.935.369.932.000, sehingga porsinya kini hanya 25 persen dari modal dasar baru, turun dari sekitar separuh modal dasar sebelumnya.",
+   "Artinya, perseroan belum menerima dana segar baru maupun menerbitkan seluruh saham tambahan tersebut. Sisa saham baru itu menjadi saham dalam portepel, yaitu saham yang sudah disetujui tapi belum diterbitkan, senilai sekitar Rp8,81 triliun, yang baru akan dikeluarkan kalau perseroan membutuhkan dana lewat penerbitan saham di kemudian hari. Setelah perubahan ini, struktur modal dasar UNSP terdiri atas 1.499.999.990 saham seri A bernilai nominal Rp1.000 per saham dan 102.414.797.380 saham seri B bernilai nominal Rp100 per saham."
+  ],
+  "fotoAdegan": "Rows of oil palm trees on a plantation with workers collecting fresh fruit bunches under morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2bbf3a45a43-rupslb-unsp-setujui-kenaikan-modal-dasar-jadi-rp1174-triliun-siapkan-dua-kegiatan-usaha-baru_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah bukan jumlah uang yang masuk ke kas perseroan, melainkan ruang gerak untuk menerbitkan saham baru nanti. Modal disetor UNSP tetap Rp2,94 triliun, tapi porsinya terhadap modal dasar turun dari sekitar separuh menjadi hanya 25 persen, sehingga tersedia saham portepel senilai sekitar Rp8,81 triliun yang bisa dipakai sewaktu-waktu lewat penerbitan saham baru. Pihak yang paling kena dampak adalah pemegang saham UNSP saat ini, sebab kalau portepel ini suatu saat benar diterbitkan untuk mendanai kegiatan usaha baru yang sedang dikaji lewat penambahan KBLI, kepemilikan mereka berpotensi terdilusi. Pola menaikkan modal dasar jauh di depan sebelum ada kepastian aksi korporasi biasanya menandakan perseroan sedang bersiap, bukan langsung melaksanakan, sehingga arah yang lebih mungkin adalah penerbitan saham bertahap menyusul hasil studi kelayakan usaha baru, dan itu baru bisa dipastikan lewat keterbukaan informasi berikutnya soal hasil kajian KBLI atau rencana penerbitan saham dari UNSP.",
+  "imageV": "my0b3aby"
+ },
+ {
+  "slug": "electronic-city-bagikan-mobil-listrik-di-usia-ke-25",
+  "category": "Bisnis",
+  "title": "Electronic City Bagikan [Mobil Listrik] di Usia ke-25",
+  "deck": "Electronic City menyerahkan hadiah utama undian Spectacular Surprise 3, termasuk dua mobil listrik dan lima motor listrik, untuk merayakan 25 tahun beroperasi.",
+  "image": "assets/img/electronic-city-bagikan-mobil-listrik-di-usia-ke-25.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T19:18:30+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485242-rayakan-25-tahun-electronic-city-bagikan-hadiah-utama-spectacular-surprise-3",
+  "tags": [
+   "Electronic City",
+   "PT Electronic City Indonesia Tbk",
+   "Undian",
+   "Mobil Listrik"
+  ],
+  "body": [
+   "Electronic City, peritel elektronik yang tahun ini menandai 25 tahun beroperasi, menyerahkan hadiah utama program undian nasional Spectacular Surprise 3 kepada para pelanggannya. Penyerahan berlangsung di gerai Electronic City SCBD, Jakarta Selatan, pada Senin, 21 Desember 2026, berupa dua unit mobil listrik dan lima unit sepeda motor listrik yang diberikan langsung kepada para pemenang. Program ini merupakan edisi ketiga dari rangkaian undian serupa yang digelar PT Electronic City Indonesia Tbk, perusahaan yang menaungi jaringan gerai tersebut.",
+   "Program ini berjalan di lebih dari 60 gerai Electronic City di berbagai wilayah Indonesia, dengan periode transaksi yang dihitung sejak 1 Juni hingga 20 November 2026. Selama periode itu, sebanyak 45.837 anggota program loyalitas E-Cityzen ikut serta dan mengumpulkan total 159.245 kupon undian dari transaksi mereka. Pengundian pemenang dilakukan pada 5 Desember 2026 di gerai yang sama, disiarkan langsung lewat akun Instagram dan YouTube resmi Electronic City, serta diawasi oleh Kementerian Sosial, dinas sosial setempat, notaris, dan pihak kepolisian.",
+   "Dari pengundian tersebut, terpilih 32 pemenang yang berbagi delapan jenis hadiah. Rinciannya adalah satu unit mobil listrik Geely Starray EM-i 2026, satu unit mobil listrik Geely EX2 2026, lima unit sepeda motor listrik ALVA N3 2026, lima unit Apple iPhone 17 berkapasitas 256GB, lima unit kulkas side by side berkapasitas 496 liter, lima unit televisi QLED Google TV berukuran 55 inci, lima unit mesin cuci front loading berkapasitas 10,5 kilogram, serta lima unit oven air fryer bertenaga uap merek ARRA.",
+   "Pada acara di gerai SCBD, perusahaan menyerahkan langsung kedua unit mobil listrik dan kelima unit sepeda motor listrik kepada para pemenang yang hadir. Electronic City menyebut program ini sebagai bagian dari komitmennya menjaga hubungan dengan pelanggan setelah 25 tahun beroperasi di Indonesia, sejalan dengan strategi perusahaan menghadirkan program loyalitas secara berkelanjutan di seluruh jaringan gerainya."
+  ],
+  "fotoAdegan": "Rows of new refrigerators and televisions inside an electronics retail showroom, two electric cars parked near the entrance, bright fluorescent lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2bba325759b-electronic-city-apresiasi-pelanggan-melalui-penyerahan-hadiah-utama-spectacular-surprise-3_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Program ini adalah edisi ketiga sejak diluncurkan, menjangkau lebih dari 60 gerai di seluruh Indonesia dan mengumpulkan hampir 160 ribu kupon dari sekitar 45 ribu anggota program loyalitas E-Cityzen selama enam bulan masa transaksi. Yang jelas terdampak adalah konsumen setia Electronic City, terutama anggota program ini, karena hadiah mobil dan motor listrik hanya bisa didapat lewat kupon transaksi, bukan dibeli langsung. Yang belum bisa dibaca dari berita ini adalah apakah jumlah peserta kali ini lebih besar atau lebih kecil dibanding dua edisi sebelumnya, sebab angka pembanding itu tidak disebutkan, begitu juga belum ada informasi berapa besar biaya program ini dibandingkan dengan nilai transaksi yang berhasil didorongnya. Data yang bisa memastikan ke mana arah strategi ini adalah laporan kinerja PT Electronic City Indonesia Tbk pada periode mendatang, yang bisa menunjukkan apakah program loyalitas sebesar ini benar berkorelasi dengan kenaikan transaksi atau sekadar seremoni ulang tahun perusahaan.",
+  "imageV": "my0b3arn"
  },
  {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
@@ -1007,6 +1144,33 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t",
+  "category": "Perbankan",
+  "title": "Akad Massal [71.000] Rumah Subsidi, BRI Salurkan Rp14,58 T",
+  "deck": "Presiden Prabowo Subianto hadiri akad massal KPR subsidi 71.000 unit rumah di 37 provinsi, dengan BRI mencatat penyaluran kredit senilai Rp14,58 triliun.",
+  "image": "assets/img/akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:27:51+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485217-bri-salurkan-kredit-program-perumahan-senilai-rp1458-triliun",
+  "tags": [
+   "bri",
+   "kpr subsidi",
+   "akad massal",
+   "perumahan rakyat"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto menghadiri penandatanganan akad kredit massal untuk 71.000 unit rumah subsidi yang digelar serentak di 150 titik di 37 provinsi pada Rabu, 23 Desember 2026. Acara dipusatkan di Perumahan Graha Pesona Lawang, Kabupaten Malang, dan menjadi salah satu akad massal program perumahan rakyat dengan jumlah unit terbanyak yang pernah dilakukan dalam satu hari.",
+   "Sebanyak 200 debitur menandatangani akad secara langsung di lokasi utama, sementara 70.800 debitur lainnya mengikuti dari daerah masing-masing secara daring. BRI selaku bank penyalur mencatat total kredit pemilikan rumah subsidi dalam program ini mencapai Rp14,58 triliun. Di hari yang sama, BRI juga mengucurkan Kredit Program Perumahan senilai Rp1 triliun kepada 4.265 debitur usaha, mulai dari pengembang, kontraktor, hingga penyedia bahan bangunan yang menopang rantai pasok perumahan.",
+   "Dalam sambutannya, Presiden Prabowo Subianto menyebut realisasi rumah subsidi melonjak dari 45.000 unit pada 2025 menjadi 400.000 unit berdasarkan laporan Menteri Perumahan dan Kawasan Permukiman Maruarar Sirait, atau naik sekitar sepuluh kali lipat. Ia menekankan pentingnya sinergi pemerintah pusat, pemerintah daerah, legislatif, dan pelaku usaha untuk mempercepat program ini. Acara turut dihadiri Menteri Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan Agus Harimurti Yudhoyono, Komisioner BP Tapera Heru Pudyo Nugroho, dan Group CEO BRI Hery Gunardi.",
+   "Corporate Secretary BRI Dhanny menyatakan pembiayaan perumahan ini merupakan bentuk dukungan bank terhadap upaya pemerintah memperluas akses rumah layak dan terjangkau. Menurutnya, penyaluran KPR subsidi ditujukan menjangkau masyarakat berpenghasilan rendah agar memiliki kesempatan lebih besar memiliki rumah sendiri."
+  ],
+  "fotoAdegan": "Rows of modest single-story subsidized houses with red-tiled roofs in a new housing complex, hills in the background, morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2b9361b7d8a-presiden-prabowo-hadiri-akad-massal-71-ribu-rumah-subsidi-bri-salurkan-kredit-program-perumahan-senilai-rp1-triliun_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah skala penyaluran kredit rumah subsidi dalam satu hari: BRI mencatat total KPR subsidi senilai Rp14,58 triliun untuk 71.000 unit sekaligus, ditambah modal kerja Rp1 triliun untuk 4.265 pengembang dan pemasok bahan bangunan. Yang kena dampak langsung adalah calon pemilik rumah berpenghasilan rendah yang baru bisa menandatangani kreditnya hari ini, serta pelaku usaha konstruksi kecil yang proyeknya bergantung pada pencairan dana bank. Klaim pemerintah bahwa realisasi rumah subsidi melonjak dari 45.000 unit menjadi 400.000 unit menunjukkan program ini sedang dikebut menjelang akhir tahun, bukan berjalan bertahap seperti sebelumnya. Yang akan memastikan apakah percepatan ini konsisten atau hanya dorongan akhir tahun adalah angka realisasi resmi dari BP Tapera dan Kementerian Perumahan saat program tahun berjalan ditutup dan dibandingkan dengan target besar program tiga juta rumah.",
+  "imageV": "my0b3b3d"
+ },
+ {
   "slug": "presiden-prabowo-resmikan-akad-71-ribu-rumah-subsidi-bri-rp1-t",
   "category": "Perbankan",
   "title": "Presiden Prabowo Resmikan Akad [71 Ribu] Rumah Subsidi, BRI Rp1 T",
@@ -1354,7 +1518,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah cakupan tugas Kemenko Perekonomian, dari tiga agenda di 2025-2026 yang berfokus pada impor, logistik, dan pajak, menjadi empat aksi di 2027-2028 yang menambahkan kewajiban pelaporan data real time untuk sektor sumber daya alam seperti tambang, migas, sawit, hutan, dan perikanan, lewat sambungan langsung ke sistem Indonesia National Single Window. Pihak yang paling terdampak adalah pelaku usaha ekspor-impor dan perusahaan di sektor sumber daya alam yang akan menghadapi pelaporan data produksi dan penjualan yang lebih ketat, serta pemerintah daerah yang wajib mengatur ulang proporsi belanja untuk program stunting dan kemiskinan. Pola ini menunjukkan arah pengawasan yang bergeser dari sekadar aturan administratif menjadi pengecekan data otomatis antar lembaga, tapi siaran ini belum menyebutkan kapan aturan lintas sektor yang mewajibkan pelaporan data sumber daya alam itu akan terbit. Yang perlu dipantau adalah terbitnya regulasi turunan tersebut serta laporan evaluasi berkala yang dijanjikan Kemenko Perekonomian, karena dari situ baru bisa dilihat apakah kewajiban pelaporan data ini benar dijalankan atau berhenti sebagai komitmen di atas kertas.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "tempe-jadi-warisan-unesco-kemendag-genjot-ekspor",

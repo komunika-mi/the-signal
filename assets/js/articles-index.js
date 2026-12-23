@@ -5,6 +5,42 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan",
+  "category": "Energi",
+  "title": "Antisipasi Nataru, Pasokan BBM Sumbar Disiapkan [Jalur Cadangan]",
+  "deck": "Pemerintah menyiapkan BBM cadangan dari Siak dan Dumai serta siaga listrik 24 jam untuk mengantisipasi gangguan di jalur rawan Sitinjau Lauik dan Lembah Anai selama Nataru di Sumatera Barat.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/antisipasi-nataru-pasokan-bbm-sumbar-disiapkan-jalur-cadangan.jpg",
+  "imageV": "my0b37c4",
+  "tags": [
+   "BBM",
+   "Listrik",
+   "Nataru",
+   "Sumatera Barat"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/jaga-pasokan-energi-nataru-di-sumatera-barat-pemerintah-siapkan-jalur-cadangan-bbm-dan-siaga-listrik-24-jam",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "jelang-nataru-pemerintah-tambah-stok-bbm-dan-minyak-tanah",
+  "category": "Energi",
+  "title": "Jelang Nataru, Pemerintah [Tambah] Stok BBM dan Minyak Tanah",
+  "deck": "BPH Migas dan Pertamina Patra Niaga menambah stok BBM dan minyak tanah di berbagai terminal sejak November, seiring proyeksi kenaikan kebutuhan hingga 43 persen di sejumlah wilayah.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/jelang-nataru-pemerintah-tambah-stok-bbm-dan-minyak-tanah.jpg",
+  "imageV": "my0b39c2",
+  "tags": [
+   "BBM",
+   "Nataru",
+   "BPH Migas",
+   "Minyak Tanah"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/antisipasi-kenaikan-kebutuhan-nataru-pemerintah-tambah-stok-bbm-sejak-november",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
   "category": "Aksi Korporasi",
   "title": "MMIX: [Klarifikasi] Brookland Berminat Investasi, Pengendali Tak Jual",
@@ -149,6 +185,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pertamina-pastikan-stok-bbm-aman-selama-nataru",
+  "category": "Energi",
+  "title": "Pertamina [Pastikan] Stok BBM Aman Selama Nataru",
+  "deck": "Komisaris Utama Pertamina Mochamad Iriawan meninjau tiga SPBU di Jawa Barat untuk memastikan stok BBM dan layanan tetap prima selama libur Natal 2026 dan Tahun Baru 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/pertamina-pastikan-stok-bbm-aman-selama-nataru.jpg",
+  "imageV": "my0b39sp",
+  "tags": [
+   "pertamina",
+   "bbm",
+   "nataru",
+   "spbu"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485258-momen-unik-komut-pertamina-iwan-bule-jadi-petugas-spbu-komitmen-stok-bbm-aman"
+ },
+ {
   "slug": "public-expose-csmi-30-desember-ekuitas-turun-27-2",
   "category": "Aksi Korporasi",
   "title": "[Public Expose] CSMI 30 Desember: Ekuitas Turun 27,2%",
@@ -163,6 +216,40 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CSMI_E003_5a27823b-0a4a-4ca9-b24b-b253c1335601-20261223194845.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-unsp-setujui-kenaikan-modal-dasar-ke-rp11-74-t",
+  "category": "Pasar Modal",
+  "title": "RUPSLB UNSP Setujui [Kenaikan] Modal Dasar ke Rp11,74 T",
+  "deck": "UNSP menaikkan modal dasar dari Rp5,49 triliun menjadi Rp11,74 triliun lewat RUPSLB, sekaligus menyiapkan kajian perluasan usaha baru.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/rupslb-unsp-setujui-kenaikan-modal-dasar-ke-rp11-74-t.jpg",
+  "imageV": "my0b3aby",
+  "tags": [
+   "UNSP",
+   "Bakrie Sumatera Plantations",
+   "RUPSLB",
+   "Modal Dasar"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485251-rupslb-unsp-setujui-kenaikan-modal-dasar-jadi-rp1174-triliun-siapkan-dua-kegia"
+ },
+ {
+  "slug": "electronic-city-bagikan-mobil-listrik-di-usia-ke-25",
+  "category": "Bisnis",
+  "title": "Electronic City Bagikan [Mobil Listrik] di Usia ke-25",
+  "deck": "Electronic City menyerahkan hadiah utama undian Spectacular Surprise 3, termasuk dua mobil listrik dan lima motor listrik, untuk merayakan 25 tahun beroperasi.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/electronic-city-bagikan-mobil-listrik-di-usia-ke-25.jpg",
+  "imageV": "my0b3arn",
+  "tags": [
+   "Electronic City",
+   "PT Electronic City Indonesia Tbk",
+   "Undian",
+   "Mobil Listrik"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485242-rayakan-25-tahun-electronic-city-bagikan-hadiah-utama-spectacular-surprise-3"
  },
  {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
@@ -501,6 +588,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIDI_E023A_f742926d-e3cd-4e96-9122-2ffdc7be8a95-20261223162909.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t",
+  "category": "Perbankan",
+  "title": "Akad Massal [71.000] Rumah Subsidi, BRI Salurkan Rp14,58 T",
+  "deck": "Presiden Prabowo Subianto hadiri akad massal KPR subsidi 71.000 unit rumah di 37 provinsi, dengan BRI mencatat penyaluran kredit senilai Rp14,58 triliun.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/akad-massal-71-000-rumah-subsidi-bri-salurkan-rp14-58-t.jpg",
+  "imageV": "my0b3b3d",
+  "tags": [
+   "bri",
+   "kpr subsidi",
+   "akad massal",
+   "perumahan rakyat"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485217-bri-salurkan-kredit-program-perumahan-senilai-rp1458-triliun"
  },
  {
   "slug": "presiden-prabowo-resmikan-akad-71-ribu-rumah-subsidi-bri-rp1-t",
@@ -6424,106 +6528,6 @@ var ARTICLES = [
    "Public Expose"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MDRN_E003_4aa26a0e-f64b-458f-8095-6b3e571524b1-20261215214353.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose AWAN 21 Desember: [Awanpod.ai] Target Kuartal I 2027",
-  "deck": "Laporan hasil Public Expose AWAN mengungkap proyek pusat data Era Global Data masih tahap riset dan kajian pendanaan, sementara Awanpod.ai ditargetkan meluncur kuartal I 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AWAN",
-   "Public Expose",
-   "Eranyacloud",
-   "Era Global Data"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AWAN_E003_645caf89-0f86-4108-a0e6-dedd09e6e28e-20261215212746.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",
-  "category": "Aksi Korporasi",
-  "title": "Pengalihan UUS TUGU 22 Desember: [Perjanjian] Resmi Diteken",
-  "deck": "Tugu Insurance, Jasindo Syariah, dan BRI Asuransi Indonesia meneken perjanjian pengalihan Unit Usaha Syariah, proses tetap ditargetkan tuntas 31 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TUGU",
-   "Unit Usaha Syariah",
-   "Jasindo Syariah",
-   "Pemisahan Usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TUGU_E019_d2e549d7-7854-4520-a110-91723c3ba5fb-20261215212556.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026",
-  "category": "Makroekonomi",
-  "title": "Bakom RI: Ekonomi Tumbuh [5,47] Persen di Triwulan III 2026",
-  "deck": "Bakom RI menyebut ekonomi Indonesia tumbuh 5,47 persen pada triwulan III 2026, bagian refleksi dua tahun pemerintahan Presiden Prabowo Subianto.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/bakom-ri-ekonomi-tumbuh-5-47-persen-di-triwulan-iii-2026.jpg",
-  "imageV": "mxowmqoz",
-  "tags": [
-   "Bakom RI",
-   "Pertumbuhan Ekonomi",
-   "Presiden Prabowo Subianto",
-   "Ketenagakerjaan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483853-refleksi-2-tahun-pemerintahan-ekonomi-indonesia-tumbuh-positif-547-persen"
- },
- {
-  "slug": "esdm-raih-opini-kualitas-tertinggi-pelayanan-publik",
-  "category": "Energi",
-  "title": "ESDM Raih Opini Kualitas [Tertinggi] Pelayanan Publik",
-  "deck": "Kementerian ESDM masuk kelompok 79 dari 573 instansi yang meraih opini kualitas tertinggi dalam penilaian maladministrasi Ombudsman RI 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/esdm-raih-opini-kualitas-tertinggi-pelayanan-publik.jpg",
-  "imageV": "mxowmr29",
-  "tags": [
-   "kementerian esdm",
-   "pelayanan publik",
-   "ombudsman ri",
-   "maladministrasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483844-kementerian-esdm-raih-predikat-kualitas-tertinggi-pelayanan-publik-dari-ombudsma"
- },
- {
-  "slug": "harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun",
-  "category": "Energi",
-  "title": "Harga Acuan Batu Bara [Tembus] US$136,48 per Ton, Tertinggi 3 Tahun",
-  "deck": "Harga patokan batu bara periode kedua Desember 2026 naik jadi US$136,48 per ton, tertinggi dalam tiga tahun terakhir, didorong kenaikan harga transaksi ekspor.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/harga-acuan-batu-bara-tembus-us-136-48-per-ton-tertinggi-3-tahun.jpg",
-  "imageV": "mxoqrbea",
-  "tags": [
-   "HBA",
-   "batu bara",
-   "ESDM",
-   "harga komoditas"
-  ],
-  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
-  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir",
-  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
- },
- {
-  "slug": "gtsi-jawab-bursa-kas-turun-44-7-jadi-us-16-77-juta",
-  "category": "Aksi Korporasi",
-  "title": "GTSI Jawab Bursa: [Kas] Turun 44,7% jadi US$16,77 Juta",
-  "deck": "GTSI menjelaskan ke BEI bahwa kasnya turun 44,7% akibat uang muka pengedokan kapal, sambil menyiapkan belanja modal US$100-150 juta pada 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "GTSI",
-   "LNG",
-   "likuiditas",
-   "capex"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GTSI_E023A_70d572e2-b8c8-433c-b807-0ccb5e63b433-20261215194550.pdf",
   "sourceLabel": "IDX"
  }
 ];

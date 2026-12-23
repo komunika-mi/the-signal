@@ -57,6 +57,119 @@ var ARTICLES = [
   "imageV": "my02ebsk"
  },
  {
+  "slug": "wifi-rp5-89-t-konversi-piutang-jia-jadi-pengendali-tkp-87",
+  "category": "Aksi Korporasi",
+  "title": "WIFI Suntik JIA Rp5,89 T: [Rantai Modal] ke TKP Rampung",
+  "deck": "WIFI mengonversi piutang Rp5,89 triliun jadi tambahan modal di anak usahanya, JIA, pada 21 Desember, memperbesar modal JIA yang dua hari kemudian dipakai mengambil alih 87,23% saham TKP.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T18:28:03",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIFI_E019_5034ca03-9fe2-4fa2-8ac2-49249fbdd47d-20261223182805.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIFI",
+  "tags": [
+   "WIFI",
+   "JIA",
+   "TKP",
+   "Transaksi Material"
+  ],
+  "body": [
+   "PT Solusi Sinergi Digital Tbk (WIFI) menambah penyertaan modalnya di anak usaha, PT Jaringan Infra Andalan (JIA), senilai Rp5,89 triliun. Penambahan ini dilakukan dengan mengubah sebagian piutang WIFI kepada JIA menjadi saham baru JIA, bukan dengan menyetor uang tunai. Transaksi tercatat dalam Akta Pernyataan Keputusan Para Pemegang Saham Nomor 15 tanggal 21 Desember 2026 di hadapan Notaris Mutiara Hafidzah, S.H., M.Kn., dan sudah disetujui Menteri Hukum lewat Surat Nomor AHU-0154342.AH.01.02.TAHUN 2026 pada 22 Desember 2026.",
+   "Dengan suntikan ini, modal dasar JIA naik dari Rp1 triliun menjadi Rp22 triliun, sementara modal yang sudah ditempatkan dan disetor penuh melonjak dari Rp715.001.000.000 menjadi Rp6.605.001.000.000. Perseroan menyebut langkah ini sebagai bagian dari penguatan struktur permodalan grup untuk mendukung rencana JIA menyuntik modal ke PT Telemedia Komunikasi Pratama (TKP) lewat skema serupa.",
+   "Rencana itu terealisasi dua hari kemudian. Pada 23 Desember 2026, JIA mengonversi piutangnya kepada TKP senilai Rp5,89 triliun menjadi 5.890.000 saham baru TKP, sebagaimana tercatat dalam Akta Nomor 16 dan disetujui Menteri Hukum pada hari yang sama. Modal dasar TKP naik dari Rp3,4 triliun menjadi Rp22 triliun, dan modal ditempatkan serta disetornya melonjak dari Rp862.478.000.000 menjadi Rp6.752.478.000.000. Setelah transaksi ini, JIA menjadi pengendali langsung TKP dengan 5.890.000 saham atau 87,227237 persen. Sisanya dipegang PT Dharma Sinar Semesta sebanyak 862.477 saham (12,772748 persen) dan Tan Giok Lan sebanyak 1 saham (0,000015 persen), dari total 6.752.478 saham TKP yang beredar.",
+   "WIFI menegaskan kedua transaksi ini tidak melibatkan pengeluaran kas baru dan tidak mengubah pengendalian akhir, yang tetap berada di tangan WIFI atas JIA maupun TKP. Perseroan menyatakan tidak ada dampak negatif terhadap operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usahanya. Laporan ditandatangani Direktur Utama WIFI, Shannedy Ong, sebagai pemenuhan ketentuan POJK 17/2020 tentang Transaksi Material."
+  ],
+  "fotoAdegan": "Technicians splicing fiber-optic cable bundles inside a dim telecommunications equipment room, close-up on cables and tools",
+  "takeaway": "Rangkaian suntikan modal ini tetap condong positif bagi WIFI, karena piutang yang semula tercatat sebagai tagihan berbunga di dalam grup kini berubah menjadi modal permanen di JIA dan TKP, tanpa setoran kas baru dari WIFI. Yang tersentuh adalah ekuitas, yakni modal yang tercatat sebagai milik pemegang saham dan tidak perlu dibayar kembali seperti utang; makin besar ekuitas JIA dan TKP, makin ringan beban bunga yang mereka tanggung dan makin leluasa keduanya mendanai perluasan jaringan serat optik. Karena transaksi ini murni antarentitas di dalam grup dan tidak menambah jumlah saham WIFI yang beredar di bursa, laba per saham WIFI tidak langsung terdilusi oleh langkah ini. Seluruh proses, dari akta WIFI ke JIA pada 21 Desember sampai akta JIA ke TKP pada 23 Desember, sudah mendapat persetujuan Menteri Hukum dan berlaku efektif, sehingga dokumen ini tidak menyisakan tenggat lanjutan. Yang perlu dipantau berikutnya adalah apakah tambahan modal berjenjang ini benar-benar terealisasi menjadi perluasan jaringan TKP yang tercermin di laporan keuangan konsolidasi WIFI berikutnya.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Material PT Solusi Sinergi Digital Tbk (“Perseroan”) terkait Penyertaan Modal PT Jaringan Infra Andalan pada PT Telemedia Kom",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T18:27:08",
+    "ringkas": "WIFI mengonversi piutang Rp5,89 triliun menjadi modal di JIA pada 21 Desember, memperbesar modal JIA yang dipakai mengambil alih TKP dua hari kemudian.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIFI_E019_2cb0e855-cbd0-4367-bdd8-26cb0ef2c64c-20261223182710.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi atas Transaksi Material PT Solusi Sinergi Digital Tbk (“Perseroan”) terkait Penambahan Penyertaan Modal pada PT Jaringan Infra Andalan melalui Konversi Piutang"
+   }
+  ],
+  "diperbarui": "2026-12-23T18:27:08",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "Akta penambahan modal WIFI ke JIA diteken notaris"
+   },
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Persetujuan Menteri Hukum atas kenaikan modal JIA"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "Persetujuan Menteri Hukum atas konversi piutang JIA jadi saham TKP"
+   }
+  ]
+ },
+ {
+  "slug": "bnii-penyertaan-modal-rp209-86-miliar-untuk-perkuat-ekuitas-aeii",
+  "category": "Aksi Korporasi",
+  "title": "BNII [Penyertaan Modal] Rp209,86 Miliar untuk Perkuat Ekuitas AEII",
+  "deck": "Bank Maybank Indonesia (BNII) menyuntik dana Rp209,86 miliar ke afiliasinya, PT Asuransi Etiqa Internasional Indonesia (AEII), untuk memenuhi syarat ekuitas minimum asuransi dari OJK.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T18:25:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BNII_E019_fe698926-1d0f-4703-a6e3-903a63041780-20261223182531.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNII",
+  "tags": [
+   "BNII",
+   "Maybank Indonesia",
+   "AEII",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Bank Maybank Indonesia Tbk (BNII) menandatangani akta perjanjian dengan PT Asuransi Etiqa Internasional Indonesia (AEII) pada 23 Desember 2026 terkait pemberian uang muka setoran modal senilai Rp209.864.350.000 atau sekitar Rp209,86 miliar. Dana ini merupakan modal awal yang akan ditambahkan ke ekuitas AEII, agar perusahaan asuransi tersebut memenuhi syarat kesehatan keuangan dan ketentuan ekuitas minimum yang ditetapkan Otoritas Jasa Keuangan (OJK) berdasarkan POJK Nomor 23 Tahun 2023 tentang Perizinan Usaha dan Kelembagaan Perusahaan Asuransi.",
+   "Penyertaan modal BNII ke AEII ini mengacu pada POJK Nomor 22 Tahun 2022 tentang Kegiatan Penyertaan Modal oleh Bank Umum. OJK telah menyetujui dan mencatat transaksi ini dalam administrasi pengawasannya, sebagaimana disampaikan melalui Surat OJK Nomor S-263/PB.33/2026 tanggal 18 Desember 2026. Karena AEII merupakan pihak terafiliasi dengan BNII, transaksi ini juga mengikuti prosedur transaksi afiliasi sesuai POJK Nomor 42/POJK.04/2020 tentang Transaksi Afiliasi dan Transaksi Benturan Kepentingan, dan wajib dilaporkan ke OJK serta Bursa Efek Indonesia paling lambat dua hari kerja setelah tanggal transaksi.",
+   "Dalam laporannya, manajemen BNII menyatakan bahwa transaksi ini tidak berdampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Office employees walking through a glass-and-steel corporate lobby in Jakarta's financial district, soft morning light",
+  "takeaway": "Laporan ini bersifat netral bagi BNII karena nilainya kecil dibanding skala bank dan perseroan sendiri menegaskan tidak ada dampak material terhadap keuangannya. Yang tersentuh di neraca BNII adalah pos penyertaan modal atau investasi pada entitas afiliasi, bukan ekuitas BNII sendiri; dana ini justru menambah ekuitas AEII, perusahaan asuransi yang masih satu grup dengan BNII, supaya memenuhi syarat permodalan minimum dari OJK. Transaksi ini juga digolongkan sebagai transaksi afiliasi, yaitu transaksi antara perusahaan dengan pihak yang masih satu grup, sehingga pengawasannya lebih ketat untuk mencegah harga atau syarat yang merugikan salah satu pihak. Yang perlu dipantau selanjutnya adalah apakah suntikan modal ini cukup membuat AEII memenuhi ambang ekuitas minimum yang disyaratkan OJK, serta laporan keuangan BNII berikutnya untuk melihat bagaimana dana sebesar Rp209,86 miliar ini tercatat di pos investasi perseroan.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penandatanganan Akta Perjanjian antara Perseroan dengan PT Asuransi Etiqa Internasional Indonesia (AEII) tentang Uang Muka Setoran Modal"
+ },
+ {
+  "slug": "public-expose-lckm-proyek-rp26-m-batal-saham-suspensi-lanjut",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose LCKM: [Proyek] Rp26 M Batal, Saham Suspensi Lanjut",
+  "deck": "Materi Public Expose Tahunan 2026 LCKM mengungkap pendapatan semester I turun jadi Rp3,29 miliar, proyek Selangor senilai sekitar Rp26 miliar batal, dan saham masih disuspensi sejak 10 September 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T18:24:12",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_LCKM_E003_74908309-37b6-4528-8e7e-e740a0d1f13c-20261223182413.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "LCKM",
+  "tags": [
+   "LCKM",
+   "Public Expose",
+   "Suspensi Saham",
+   "LCK Global Kedaton"
+  ],
+  "body": [
+   "PT LCK Global Kedaton Tbk (LCKM) menyampaikan materi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia melalui surat bernomor 2026.226/XII/LCKGK tertanggal 23 Desember 2026, yang ditandatangani Sekretaris Perusahaan Anida Sari. Public expose akan digelar Rabu, 30 Desember 2026 pukul 10.00 WIB melalui Zoom Meeting, memenuhi kewajiban menyelenggarakan public expose minimal sekali setahun sesuai Peraturan Bursa Nomor I-E.",
+   "Materi presentasi menyebutkan pendapatan semester I 2026 tercatat Rp3,29 miliar, dengan kegiatan usaha yang menurun. Perseroan juga memaparkan sejumlah kendala: perdagangan sahamnya telah dihentikan sementara oleh Bursa sejak 10 September 2026, uang muka proyek dan piutang usaha belum terealisasi setelah para pihak sepakat membatalkan proyek Selangor dengan penyelesaian uang muka senilai sekitar Rp26 miliar yang masih dibahas, perseroan menghadapi tindakan penagihan pajak serta proses penyidikan terkait kewajiban pajak, dan likuiditasnya dinyatakan terbatas. Seluruh hal tersebut disebut perseroan sendiri sebagai informasi atau fakta material.",
+   "Untuk mengatasi kendala itu, manajemen menyampaikan tiga langkah: menyelesaikan laporan keuangan serta tanggapan kepada Bursa dan OJK, mengupayakan penyelesaian uang muka proyek, piutang, dan kewajiban pajak, serta mengaktifkan kembali kegiatan usaha. Targetnya, Laporan Keuangan Tahunan 2026 auditan beserta tanggapan ke Bursa dan OJK disampaikan sesuai jadwal, tanpa disertai proyeksi keuangan. Sesi tanya jawab pada public expose dilakukan tertulis lewat kolom chat Zoom, dengan pertanyaan dibacakan oleh Sekretaris Perusahaan."
+  ],
+  "fotoAdegan": "A halted residential construction site with idle cranes and stacked rebar, overcast sky, no workers visible, Jakarta outskirts.",
+  "takeaway": "Materi ini jelas negatif bagi LCKM, karena perusahaan sendiri mengonfirmasi pendapatan yang menurun, proyek senilai sekitar Rp26 miliar batal tanpa kejelasan pengembalian uang muka, dan masih berurusan dengan penagihan serta penyidikan pajak, di tengah saham yang sudah disetop dari perdagangan sejak pertengahan September. Pos yang paling tersentuh adalah arus kas, yakni aliran uang masuk dan keluar perusahaan: piutang usaha dan uang muka proyek yang macet berarti dana yang seharusnya bisa dipakai untuk operasional malah tertahan di pihak lain, sementara likuiditas yang terbatas berarti kas yang siap dipakai untuk membayar kewajiban sehari-hari ikut menipis. Yang perlu dipantau berikutnya adalah penyelesaian uang muka proyek Selangor senilai sekitar Rp26 miliar yang masih dibahas, serta penyampaian Laporan Keuangan Tahunan 2026 auditan ke Bursa dan OJK, yang menjadi salah satu syarat sebelum status suspensi sahamnya bisa dievaluasi ulang.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 LCKM via Zoom Meeting"
+   }
+  ]
+ },
+ {
   "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
   "category": "Aksi Korporasi",
   "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
@@ -376,6 +489,161 @@ var ARTICLES = [
   "sentimen": "negatif",
   "peristiwa": "suspensi",
   "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Lanjutan Mengenai Perkembangan Rencana Pemulihan Kondisi Penyebab Penghentian Sementara Perdagangan Saham Perseroan Sesuai Peraturan Bursa N"
+ },
+ {
+  "slug": "coke-erwin-sundoro-diangkat-jadi-direktur-baru",
+  "category": "Aksi Korporasi",
+  "title": "COKE: Erwin Sundoro Diangkat jadi [Direktur] Baru",
+  "deck": "PT Maruwai Coal (COKE) menambah satu direktur baru, Erwin Sundoro, sehingga jajaran direksi kini beranggotakan empat orang, efektif 23 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:54:50",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_COKE_E019_dc7e2c87-202b-4765-97f8-d693afc9821d-20261223165452.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "COKE",
+  "tags": [
+   "COKE",
+   "Direksi",
+   "Pertambangan Batu Bara",
+   "Pergantian Pengurus"
+  ],
+  "body": [
+   "PT Maruwai Coal (COKE) mengumumkan perubahan susunan direksi dengan menambahkan Erwin Sundoro sebagai direktur baru. Sebelumnya direksi hanya terdiri dari tiga orang, yaitu Presiden Direktur Totok Azhariyanto, Direktur Aris Winarno Rajarjo, dan Direktur Setiawan. Dengan masuknya Erwin Sundoro, jajaran direksi perseroan kini berjumlah empat orang, sementara susunan Dewan Komisaris tidak berubah: Presiden Komisaris Iwan Dewono Budiyuwono, Komisaris M. Syah Indra Aman, dan Komisaris Independen Ignatius Robby Sani.",
+   "Perusahaan menyebutkan bahwa pengangkatan ini sudah dilaporkan ke Menteri Energi dan Sumber Daya Mineral sesuai ketentuan Pasal 64 ayat (3) Peraturan Menteri ESDM Nomor 7 Tahun 2020, sebagaimana diubah oleh Peraturan Menteri ESDM Nomor 6 Tahun 2026. Perubahan susunan direksi ini juga telah mempertimbangkan rekomendasi dari Dewan Komisaris selaku pelaksana fungsi nominasi dan remunerasi perseroan, dengan memperhatikan kebutuhan dan kompetensi pelaksanaan tugas direksi.",
+   "Dalam keterbukaan informasi ini, PT Maruwai Coal menegaskan bahwa perubahan susunan direksi tersebut tidak berdampak material terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha perseroan."
+  ],
+  "fotoAdegan": "Heavy haul trucks moving extracted coal at an open-pit mine, dust rising under a midday sun, excavator in the distance",
+  "takeaway": "Penambahan satu direktur baru tanpa pergantian direksi lama atau perubahan susunan komisaris ini bersifat netral bagi emiten, karena perusahaan sendiri menyatakan tidak ada dampak pada operasional, hukum, keuangan, maupun kelangsungan usaha. Perubahan ini menyentuh struktur kepengurusan, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, sehingga pelaku pasar biasanya mengaitkannya dengan arah strategi dan pembagian tanggung jawab di jajaran direksi perusahaan tambang batu bara metalurgi ini, bukan dengan perubahan kinerja keuangan langsung. Yang perlu dipantau selanjutnya adalah bagaimana peran Erwin Sundoro tercermin dalam laporan kinerja direksi ke depan, mengingat dokumen ini tidak mencantumkan agenda RUPS atau tenggat lain yang terkait langsung dengan perubahan susunan direksi ini.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "public-expose-msin-30-des-laba-bersih-turun-1-7-ke-rp302-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MSIN 30 Des: [Laba Bersih] Turun 1,7% ke Rp302 M",
+  "deck": "MSIN menggelar Public Expose Tahunan pada 30 Desember 2026; materi presentasi menunjukkan laba bersih 9 bulan 2026 turun 1,7% jadi Rp302,4 miliar meski pendapatan naik 0,8%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:51:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MSIN_E003_a53d2fea-e05c-4964-b0fc-74bc63d0210e-20261223165138.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MSIN",
+  "tags": [
+   "MSIN",
+   "MNC Digital Entertainment",
+   "Public Expose",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT MNC Digital Entertainment Tbk (MSIN) akan menggelar Public Expose Tahunan 2026 secara daring pada 30 Desember 2026 pukul 11.00 WIB melalui aplikasi Zoom Webinar. Corporate secretary perseroan, Ahmad Alhafiz, menyampaikan materi presentasi tersebut ke Bursa Efek Indonesia melalui surat tertanggal 23 Desember 2026, menindaklanjuti surat sebelumnya tertanggal 17 Desember 2026 yang mengumumkan rencana acara ini.",
+   "Materi presentasi memuat kinerja keuangan Perseroan untuk periode sembilan bulan yang berakhir 30 September 2026. Pendapatan tercatat Rp2,66 triliun, naik tipis 0,8% dibanding periode sama tahun lalu yang sebesar Rp2,64 triliun. Pendapatan dari iklan daring melonjak 7% menjadi Rp481,7 miliar dan pendapatan langganan naik 0,6% menjadi Rp589,5 miliar, sementara pendapatan dari konten, hak kekayaan intelektual, dan lainnya turun 1% menjadi Rp1,58 triliun. Laba kotor naik 4,6% menjadi Rp874,6 miliar dengan margin kotor membaik dari 31,7% menjadi 32,9%. Namun laba bersih turun 1,7% menjadi Rp302,4 miliar, karena beban umum dan administrasi melonjak 17% menjadi Rp241,1 miliar dan beban penyusutan naik 5,5%.",
+   "Dalam materi yang sama, manajemen juga memaparkan strategi pertumbuhan lewat platform video pendek (microdrama) V+Short yang mulai menyasar pasar global termasuk India, Filipina, dan Meksiko, serta performa dua platform streaming miliknya, RCTI+ dan Vision+, yang per akhir Desember 2025 mencatat total 110 juta pengguna aktif bulanan, dengan Vision+ memiliki 5,7 juta pelanggan berbayar dan pangsa pasar 16,4% di Indonesia."
+  ],
+  "fotoAdegan": "Camera operators adjusting lighting rigs on a busy television production soundstage in Jakarta, cables and monitors in foreground.",
+  "takeaway": "Laporan ini netral bagi pemegang saham karena perubahan kinerjanya kecil dan dua arah: laba bersih memang turun 1,7%, tapi pendapatan dan margin kotor justru membaik, sehingga belum ada sinyal pergeseran arah usaha yang berarti. Pos yang tersentuh adalah beban umum dan administrasi, yaitu biaya operasional kantor dan manajemen di luar biaya produksi konten, yang melonjak 17% dan jadi penyebab utama laba bersih tergerus meski EBITDA (laba usaha sebelum bunga, pajak, dan penyusutan) nyaris stabil. Margin kotor yang naik dari 31,7% ke 32,9% berarti setiap rupiah pendapatan menyisakan laba kotor lebih besar setelah dikurangi biaya produksi konten, yang menurut perseroan berkat efisiensi produksi berbasis AI. Yang perlu dipantau berikutnya adalah paparan manajemen di Public Expose Tahunan pada 30 Desember 2026 pukul 11.00 WIB, termasuk apakah ada target baru untuk ekspansi platform microdrama V+Short ke pasar global yang disinggung dalam materi ini.",
+  "sentimen": "netral",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 secara daring pukul 11.00 WIB"
+   }
+  ]
+ },
+ {
+  "slug": "obligasi-adhi-bunga-ke-18-jatuh-tempo-24-nov-gagal-bayar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi ADHI Bunga Ke-18 Jatuh Tempo 24 Nov: [Gagal Bayar]",
+  "deck": "Wali amanat PT Bank Mega Tbk menyatakan ADHI lalai membayar bunga ke-18 Obligasi Berkelanjutan III Tahap III Seri B dan C yang jatuh tempo 24 November 2026, setelah masa perbaikan terlewati.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:43:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ADHI_E019_627601f5-c010-47e8-b2c8-331c52b15b46-20261223164338.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "obligasi",
+   "gagal bayar",
+   "wali amanat"
+  ],
+  "body": [
+   "PT Bank Mega Tbk selaku wali amanat Obligasi Berkelanjutan III Adhi Karya Tahap III Tahun 2022 mengumumkan bahwa PT Adhi Karya (Persero) Tbk telah lalai memenuhi kewajiban pembayaran bunga ke-18 untuk obligasi Seri B dan Seri C. Bunga tersebut jatuh tempo pada 24 November 2026, dan kelalaian itu tidak diperbaiki dalam batas waktu yang ditetapkan dalam Perjanjian Perwaliamanatan, yaitu akta notaris Ashoya Ratam Nomor 53 tanggal 22 April 2022 beserta perubahannya. ADHI dinyatakan melanggar ketentuan Pasal 6.3 huruf b dari perjanjian tersebut.",
+   "Sebagai tindak lanjut kewajiban keterbukaan informasi, ADHI melalui Corporate Secretary Siswanto menyampaikan bukti iklan pemberitahuan kelalaian ini kepada Otoritas Jasa Keuangan. Iklan pemberitahuan sudah dipublikasikan di harian Harian Terbit pada Rabu, 23 Desember 2026. Dalam suratnya, wali amanat menegaskan akan segera mengambil tindakan sesuai ketentuan yang diatur dalam Perjanjian Perwaliamanatan terkait kelalaian ini.",
+   "Kejadian ini menyambung rangkaian persoalan ADHI atas seri obligasi yang sama. Pemberitaan kami sebelumnya mencatat rencana RUPO Kedua pada 29 Desember 2026 untuk membahas perubahan jatuh tempo obligasi ini, yang saat itu dinilai negatif karena belum menjawab kepastian kemampuan ADHI melunasi kewajibannya. Pemberitahuan kelalaian bunga ke-18 ini menjadi konfirmasi konkret bahwa risiko tersebut sudah terjadi, bukan lagi sekadar kekhawatiran pasar."
+  ],
+  "fotoAdegan": "Construction workers and cranes at a large infrastructure building site, overcast afternoon light, no visible signage",
+  "takeaway": "Laporan ini negatif bagi ADHI, karena bukan lagi sinyal risiko di atas kertas melainkan konfirmasi nyata bahwa perusahaan gagal membayar bunga obligasi setelah masa tenggang perbaikan habis. Yang tersentuh adalah arus kas, yaitu aliran uang tunai masuk dan keluar perusahaan: ketidakmampuan menutup kewajiban bunga rutin menunjukkan kas yang tersedia tidak mencukupi, dan ini yang membuat pelaku pasar waspada karena bisa menjalar ke kewajiban utang lain milik ADHI. Yang perlu dipantau berikutnya adalah langkah lanjutan wali amanat sesuai Perjanjian Perwaliamanatan, serta kelanjutan RUPO Kedua yang menurut pemberitaan sebelumnya dijadwalkan 29 Desember 2026 untuk membahas perubahan jatuh tempo obligasi ini.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Kelalaian Bunga Ke-18 Obligasi Berkelanjutan III Adhi Karya Tahap III Tahun 2022"
+ },
+ {
+  "slug": "mppa-tambah-modal-twi-kepemilikan-dilusi-ke-71-85",
+  "category": "Aksi Korporasi",
+  "title": "MPPA Tambah Modal TWI: Kepemilikan [Dilusi] ke 71,85%",
+  "deck": "MPPA dan afiliasinya ELII menyuntik modal ke anak usaha TWI; porsi kepemilikan MPPA di TWI turun dari 82,82% menjadi 71,85%.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:31:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MPPA_E019_58a76391-79a5-40d2-a588-4bb7990b7efd-20261223163145.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MPPA",
+  "tags": [
+   "MPPA",
+   "Matahari Putra Prima",
+   "transaksi afiliasi",
+   "Tomorrow World Internasional"
+  ],
+  "body": [
+   "PT Matahari Putra Prima Tbk (MPPA) bersama afiliasinya, PT Esok Lebih Indah Internasional (ELII), menambah penyertaan modal pada anak usaha mereka, PT Tomorrow World Internasional (TWI), pada 21 Desember 2026. MPPA menyetor tambahan Rp500 juta, sementara ELII menyetor Rp1,875 miliar. Dengan tambahan ini, modal ditempatkan dan disetor TWI naik dari Rp11 miliar menjadi Rp13,375 miliar.",
+   "Karena setoran ELII jauh lebih besar dari setoran MPPA, komposisi kepemilikan di TWI pun bergeser. Porsi MPPA turun dari 82,82% (setara Rp9,11 miliar) menjadi 71,85% (setara Rp9,61 miliar), sementara porsi ELII naik dari 17,18% (Rp1,89 miliar) menjadi 28,15% (Rp3,765 miliar). Nilai rupiah kepemilikan MPPA di TWI sebenarnya tetap bertambah, hanya saja porsinya mengecil karena mitranya menambah modal lebih agresif.",
+   "Perseroan menyebut transaksi ini sebagai Transaksi Afiliasi sesuai POJK 42/2020, namun dikecualikan dari sejumlah kewajiban dalam aturan tersebut karena dinilai tidak mengandung benturan kepentingan dan tidak berdampak merugikan terhadap operasional, hukum, kondisi keuangan, maupun kelangsungan usaha MPPA. Laporan ditandatangani oleh Sekretaris Perusahaan MPPA, Detryanti Putri."
+  ],
+  "fotoAdegan": "Warehouse staff stacking grocery pallets inside a modern retail distribution center, forklift moving under fluorescent lights",
+  "takeaway": "Laporan ini netral bagi fundamental MPPA: nilainya kecil, Rp500 juta dari kas MPPA, dibanding skala bisnis ritel Perseroan secara keseluruhan, dan MPPA masih memegang mayoritas saham TWI setelah transaksi. Yang tersentuh di sini adalah pos penyertaan modal pada entitas anak, yaitu nilai investasi MPPA di perusahaan yang dikendalikannya, bukan jumlah saham MPPA sendiri yang beredar di bursa, sehingga laba per saham pemegang saham publik MPPA tidak terpengaruh langsung. Yang perlu dipantau ke depan adalah apakah ELII terus menambah modal lebih besar dari MPPA di putaran berikutnya, karena jika tren ini berlanjut porsi kendali MPPA di TWI bisa terus mengecil meski nilai investasinya sendiri tetap bertambah.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material Peningkatan modal ditempatkan dan disetor pada entitas anak Perseroan"
+ },
+ {
+  "slug": "pengambilalihan-widi-tender-offer-wajib-cspa-ditarget-2027",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [Tender Offer] Wajib, CSPA Ditarget 2027",
+  "deck": "WIDI menjelaskan ke Bursa bahwa ADFS bisa membeli maksimal 908,34 juta saham (56,77%) via crossing di pasar negosiasi; tender offer wajib menyusul, CSPA dan penyelesaian ditarget semester I 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T16:29:08",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIDI_E023A_f742926d-e3cd-4e96-9122-2ffdc7be8a95-20261223162909.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIDI",
+  "tags": [
+   "WIDI",
+   "Pengambilalihan",
+   "Tender Offer",
+   "ADFS"
+  ],
+  "body": [
+   "PT Widiant Jaya Krenindo Tbk (WIDI) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas surat permintaan penjelasan Nomor S-16004/BEI.PP2/12-2026 tertanggal 22 Desember 2026, terkait rencana pengambilalihan sahamnya oleh PT Anugrah Duta Food Services (ADFS). WIDI menjelaskan bahwa Bernard Widianto, pemegang saham pengendali yang saat ini menguasai 924.400.000 lembar saham atau 57,77 persen dari total saham WIDI, berencana melepas sebanyak-banyaknya 908.340.000 lembar atau 56,77 persen kepada ADFS. Transaksi akan dilakukan lewat mekanisme crossing di Pasar Negosiasi BEI, sementara harga dan nilai transaksinya masih dalam tahap negosiasi. Kesepakatan baru sampai tahap penandatanganan Term Sheet pada 16 Desember 2026, dan perjanjian jual beli bersyarat (CSPA) belum diteken.",
+   "ADFS dimiliki oleh PT Anugrah Duta Corp dengan porsi 85 persen dan PT Nawasena Rasa Indonesia 15 persen, dengan pemilik manfaat akhir atas nama Adhia Absar yang juga menjabat Direktur Utama ADFS. Direksi dan komisaris ADFS lainnya adalah Wisnu Wardhana sebagai Direktur, serta Yukki Nugrahawan Hanafi, Dimas Kahlil Sudoyo Beck, dan Piri Sudjarwo di jajaran komisaris. Perusahaan ini bergerak di bisnis jasa boga dengan dapur produksi terpusat di Jakarta Selatan berkapasitas hingga 52 ton per hari, menjalankan katering acara dengan merek Srihana serta katering industri. WIDI menegaskan tidak ada hubungan afiliasi antara Bernard Widianto, manajemen WIDI, maupun ADFS, dan uji tuntas atas rencana transaksi ini akan dilakukan oleh ADFS terhadap WIDI, bukan sebaliknya, karena ADFS adalah pihak yang akan mengambil alih.",
+   "Karena kepemilikan ADFS akan melewati 50 persen, transaksi ini tergolong pengambilalihan perusahaan terbuka menurut POJK 9/2018 sehingga ADFS wajib menggelar penawaran tender wajib untuk membeli sisa saham dari pemegang saham publik. WIDI memaparkan proyeksi struktur kepemilikan berdasarkan Daftar Pemegang Saham per 30 November 2026: setelah transaksi crossing, saham Bernard Widianto turun menjadi 16.060.000 lembar atau 1 persen, sementara ADFS naik menjadi 908.340.000 lembar atau 56,77 persen, dengan saham publik tetap 670.631.683 lembar atau 41,91 persen. Jika seluruh pemegang saham publik yang berhak ikut tender offer tersebut menjual sahamnya, kepemilikan ADFS bisa naik menjadi 1.578.971.683 lembar atau 98,69 persen dan saham publik habis terjual. WIDI juga menyebut, jika kepemilikan ADFS setelah tender offer melewati 80 persen, ADFS wajib melepas kembali saham ke publik agar porsi publik minimal 20 persen dalam waktu paling lama dua tahun, sesuai Pasal 21 POJK 9/2018.",
+   "Di luar soal pengambilalihan, WIDI turut merinci perkara hukum terkait piutang tak tertagih yang sebelumnya disinggung dalam tanggapan tanggal 18 Desember 2026. Perseroan menyebut nilai piutang yang menjadi objek perkara sebesar Rp1.904.993.000 dengan pihak lawan PT Mitra Mardika Multijasa, dan saat ini menempuh tiga jalur hukum sekaligus: gugatan perdata di Pengadilan Negeri, laporan pidana ke Polda Metro Jaya, serta pengaduan ke Divisi Propam Polri. WIDI menyebut proses hukum tersebut masih berjalan tanpa memastikan kapan akan selesai."
+  ],
+  "fotoAdegan": "Industrial catering kitchen staff plating large trays of food on stainless steel counters under bright morning light.",
+  "takeaway": "Laporan penjelasan ini kami nilai netral bagi fundamental WIDI, karena inti barunya adalah penjabaran prosedur pengambilalihan, bukan angka transaksi baru. Harga dan nilai jual beli saham ke ADFS masih belum disepakati, jadi belum ada dasar untuk menyimpulkan ini menguntungkan atau merugikan pemegang saham. Yang tersentuh adalah komposisi pemegang saham dan hak suara, karena begitu tender offer wajib rampung dengan asumsi partisipasi penuh, kendali WIDI pindah total ke ADFS dan porsi saham yang beredar di tangan publik bisa habis, sehingga saham WIDI berpotensi lebih sepi diperdagangkan di pasar meski jumlah lembar sahamnya tidak berubah. Yang perlu dipantau berikutnya adalah penandatanganan CSPA dan penyelesaian transaksi yang ditarget Semester I 2027 tanpa tanggal pasti, serta harga penawaran tender wajib yang baru akan ditetapkan sesuai Pasal 17 POJK 9/2018, karena harga itulah yang menentukan apakah pemegang saham publik WIDI mendapat kompensasi yang wajar jika memilih keluar.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-16",
+    "acara": "Penandatanganan Term Sheet oleh Penjual dan Calon Pembeli"
+   },
+   {
+    "tanggal": "2026-12-17",
+    "acara": "Pengumuman negosiasi pengambilalihan saham oleh Calon Pembeli"
+   }
+  ]
  },
  {
   "slug": "presiden-prabowo-resmikan-akad-71-ribu-rumah-subsidi-bri-rp1-t",
@@ -10144,8 +10412,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-vrna-21-desember-laba-balik-untung-npf-naik-ke-3-94",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] VRNA 21 Desember: Laba Balik Untung, NPF Naik ke 3,94%",
-  "deck": "VRNA gelar public expose tahunan 21 Desember 2026; laba bersih berbalik untung tipis, rasio piutang bermasalah melonjak jadi 3,94 persen.",
+  "title": "Public Expose VRNA: Dividen 2026 Belum Diputuskan, [Hati-hati] 2027",
+  "deck": "Hasil public expose tahunan VRNA 21 Desember: manajemen belum memutuskan dividen untuk tahun buku 2026, memilih strategi pembiayaan hati-hati menghadapi 2027 di tengah NPF yang naik.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "16 Desember 2026",
   "isoDate": "2026-12-16T18:38:51",
@@ -10154,17 +10422,18 @@ var ARTICLES = [
   "emiten": "VRNA",
   "tags": [
    "VRNA",
-   "Mizuho Leasing",
    "Public Expose",
+   "Dividen",
    "NPF"
   ],
   "body": [
-   "PT Mizuho Leasing Indonesia Tbk (VRNA) menyampaikan materi public expose tahunan 2026 ke Bursa Efek Indonesia pada 16 Desember 2026, menyusul surat rencana penyelenggaraan yang dikirim 7 Desember 2026. Acara akan digelar 21 Desember 2026 di Catur Dharma Hall, Menara Astra Lantai 5, Jakarta, dan surat pengantarnya ditandatangani Direktur Utama Takeshi Kurioka.",
-   "Dalam materi tersebut, total aset perseroan per September 2026 tercatat Rp3.137,96 miliar, naik dari Rp3.056,06 miliar pada September 2025, dengan ekuitas Rp747,34 miliar. Laba bersih berjalan sembilan bulan pertama 2026 sebesar Rp2,49 miliar, berbalik dari rugi Rp2,02 miliar pada periode yang sama tahun lalu, meski pendapatan total justru turun menjadi Rp320,90 miliar dari Rp332,57 miliar. Untuk setahun penuh, perseroan mencatat laba Rp2,89 miliar pada 2025 setelah rugi Rp2,16 miliar pada 2024.",
-   "Rasio piutang pembiayaan bermasalah neto (NPF net) naik dari 1,42 persen pada September 2025 menjadi 3,94 persen pada September 2026. Total pendanaan yang diterima perseroan mencapai Rp2.270,39 miliar per akhir September 2026, mayoritas dari PT Bank Mizuho Indonesia (83,80 persen), dan seluruhnya dijamin corporate guarantee dari induk usaha, Mizuho Leasing Co., Ltd. Struktur pemegang saham per 30 November 2026 tercatat 1.860 pemegang saham, dengan Mizuho Leasing Co., Ltd. menguasai 67,44 persen, PT Bank Pan Indonesia Tbk 25,06 persen, dan sisanya 7,50 persen dimiliki publik."
+   "PT Mizuho Leasing Indonesia Tbk (VRNA) melaporkan hasil public expose tahunan 2026 ke Bursa Efek Indonesia pada 23 Desember 2026. Dalam sesi tanya jawab, manajemen menyatakan belum bisa memutuskan pembagian dividen untuk tahun buku 2026 karena masih perlu membahas kondisi perseroan hingga akhir tahun bersama para pemangku kepentingan.",
+   "Soal strategi ke depan, manajemen menegaskan tidak akan mengambil langkah bisnis yang agresif dan memilih sikap wait and see sambil memantau perkembangan ekonomi domestik maupun global. Perseroan akan memprioritaskan kualitas pembiayaan ketimbang mengejar target pertumbuhan, dengan menghentikan sejumlah produk, mempertahankan produk lain, dan menyeleksi penyaluran pada sebagian produk lainnya. Perseroan juga berencana berinvestasi pada sistem teknologi informasi baru, termasuk pemanfaatan kecerdasan buatan dan otomatisasi proses, yang menurut manajemen ditujukan untuk efisiensi dan mengurangi kesalahan manusia, bukan untuk memangkas tenaga kerja.",
+   "Acara yang digelar Senin, 21 Desember 2026 di Catur Dharma Hall 1, Menara Astra, hanya berlangsung sekitar 26 menit dan dihadiri 7 peserta publik di luar jajaran manajemen. Direksi yang hadir adalah Takeshi Kurioka (Direktur Utama), Kenjiro Sawada, Andi Harjono, Yudi Gustiawan, Fransisca Yuliana Gunawan, dan Ryuji Tarumi. Perseroan juga menyebut tengah menjajaki kerja sama dengan yayasan nasional untuk menyalurkan bantuan sosial bagi anak-anak di Papua.",
+   "Materi yang dipaparkan sebelumnya masih relevan: total aset per September 2026 tercatat Rp3.137,96 miliar dengan ekuitas Rp747,34 miliar, laba bersih sembilan bulan pertama 2026 berbalik untung tipis Rp2,49 miliar dari rugi Rp2,02 miliar setahun sebelumnya, sementara rasio piutang bermasalah neto (NPF net) naik dari 1,42 persen menjadi 3,94 persen. Pendanaan perseroan, yang mayoritas berasal dari PT Bank Mizuho Indonesia dan dijamin corporate guarantee dari induk usaha Mizuho Leasing Co., Ltd., menurut manajemen mendapat dukungan tambahan dari sejumlah bank asing seperti Deutsche Bank dan Hachijuni dengan biaya dana yang dinilai kompetitif."
   ],
   "fotoAdegan": "Finance company staff inspecting a row of delivery trucks parked at a leasing yard, midday light",
-  "takeaway": "Laporan ini netral bagi pemegang saham: laba bersih memang membaik dari rugi tipis setahun lalu menjadi untung tipis, tapi rasio kredit bermasalah melonjak tajam sehingga kedua sinyal itu saling menetralkan. Yang paling perlu dicermati adalah rasio NPF net, yaitu porsi piutang pembiayaan yang macet dibanding total piutang, yang naik dari 1,42 persen jadi 3,94 persen dalam setahun; kenaikan ini sebagian dipengaruhi aturan baru OJK sejak Januari 2026 yang mewajibkan agunan sitaan tetap dicatat sebagai piutang aktif, jadi belum tentu seluruhnya mencerminkan memburuknya kualitas nasabah. Pos lain yang bergerak adalah laba terhadap aset (ROA), yang naik dari minus 0,01 persen jadi hanya 0,22 persen, angka yang masih sangat tipis untuk perusahaan dengan aset Rp3,1 triliun. Yang perlu dipantau berikutnya adalah paparan publik pada 21 Desember 2026 di Menara Astra, saat manajemen kemungkinan menjelaskan lebih rinci penyebab kenaikan NPF dan strategi menjaga kualitas piutang di tengah revisi target pertumbuhan pembiayaan industri oleh OJK.",
+  "takeaway": "Laporan hasil public expose ini netral bagi pemegang saham: tidak ada keputusan dividen yang bisa diukur, dan sikap manajemen yang memilih bertahan dengan prinsip kehati-hatian menunjukkan kewaspadaan, bukan optimisme berlebih maupun sinyal memburuk yang baru. Yang tersentuh di sini adalah arus kas pemegang saham lewat status dividen yang masih menggantung, serta beban bunga ke depan yang coba dijaga lewat dukungan pendanaan bank asing berbiaya rendah dan jaminan corporate guarantee dari induk usaha, bukan aset fisik perseroan sendiri. Perbaikan kebijakan penyaluran kredit (underwriting policy) yang disebut manajemen juga berkaitan langsung dengan rasio piutang bermasalah yang sempat melonjak ke 3,94 persen pada laporan sebelumnya. Yang perlu dipantau berikutnya adalah keputusan dividen tahun buku 2026, yang menurut manajemen baru akan ditentukan menjelang akhir tahun, serta apakah strategi pembiayaan selektif ini berhasil menahan laju NPF pada laporan keuangan kuartal berikutnya.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -10173,7 +10442,16 @@ var ARTICLES = [
     "tanggal": "2026-12-21",
     "acara": "Public Expose Tahunan VRNA di Menara Astra, Jakarta"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T18:35:23",
+    "ringkas": "Hasil public expose VRNA: dividen 2026 belum diputuskan, manajemen pilih strategi pembiayaan hati-hati untuk 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_VRNA_E003_529f575d-995f-4f5d-9a90-3317e62c98a2-20261223183524.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T18:35:23"
  },
  {
   "slug": "mknt-koreksi-utang-usaha-ke-bursa-ekuitas-positif-rp11-6-m",
@@ -16123,8 +16401,8 @@ var ARTICLES = [
  {
   "slug": "btel-gelar-public-expose-tahunan-30-desember-2026",
   "category": "Aksi Korporasi",
-  "title": "Public Expose BTEL 30 Desember: [Restrukturisasi] Pangkas Utang 64%",
-  "deck": "BTEL menyerahkan materi Public Expose 30 Desember: laba bersih dan EBITDA 2025 berbalik positif, konversi OWK diproyeksikan pangkas liabilitas 64 persen dan perbaiki ekuitas.",
+  "title": "Public Expose BTEL 30 Desember: [EBITDA] Semester I Tembus Rp12,5 M",
+  "deck": "BTEL mengoreksi penyampaian materi Public Expose dan melampirkan data semester I 2026: EBITDA Rp12,5 miliar dan laba bersih Rp8,5 miliar, melanjutkan perbaikan dari tahun 2025.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "12 Desember 2026",
   "isoDate": "2026-12-12T23:41:11",
@@ -16135,17 +16413,17 @@ var ARTICLES = [
    "BTEL",
    "Public Expose",
    "Restrukturisasi Utang",
-   "Bakrie Telecom"
+   "Kinerja Keuangan"
   ],
   "body": [
-   "BTEL menyerahkan materi presentasi Public Expose Tahunan 2026 kepada Bursa Efek Indonesia, menjelang acara yang akan digelar daring pada Rabu, 30 Desember 2026. Materi bertajuk \"New BTEL 2027: Fondasi Kuat, Langkah Baru\" ini memaparkan, untuk pertama kalinya sejak laporan auditor meragukan kelangsungan usaha perseroan, kinerja keuangan 2025 yang justru berbalik untung dan rencana konkret memangkas beban utang.",
-   "Secara konsolidasi, EBITDA atau laba operasional sebelum bunga, pajak, dan penyusutan, yaitu ukuran kasar seberapa untung bisnis inti perseroan, tercatat positif Rp1,8 miliar pada 2025, naik dari minus Rp2,8 miliar setahun sebelumnya. Laba bersih perseroan juga berbalik untung Rp43 juta, dari rugi Rp93,1 miliar pada 2024. Perbaikan ini terjadi meski pendapatan perseroan justru turun 20,1 persen menjadi Rp110,3 miliar, dengan VIVAT, anak usaha penyedia infrastruktur penyiaran digital, menyumbang 89,4 persen dari pendapatan seluruh anak usaha.",
-   "Di sisi neraca, total ekuitas BTEL masih minus Rp5,97 triliun pada akhir 2025, nyaris tidak berubah dari minus Rp5,98 triliun setahun sebelumnya, artinya aset perseroan masih jauh lebih kecil dari utangnya. Total liabilitas tercatat Rp6,04 triliun, didominasi utang penyelesaian PKPU atau proses restrukturisasi utang lewat pengadilan niaga yang disepakati sejak 2014, senilai Rp5,16 triliun. Perseroan memaparkan skema konversi Obligasi Wajib Konversi (OWK) Seri A dan B, surat utang yang wajib diubah menjadi saham, yang diproyeksikan memangkas total liabilitas 64 persen menjadi Rp2,1 triliun dan memperbaiki ekuitas menjadi minus Rp2,1 triliun. Hitungan ini masih proforma dan belum diaudit, berdasarkan posisi 31 Desember 2025, serta baru rampung bertahap: konversi OWK-A pada 2026, penerbitan sertifikat OWK-B lewat RUPS pada 2027, dan konversi OWK-B menjadi saham pada 2029.",
-   "Konversi OWK-A turut menambah jumlah saham beredar. Per 2 September 2026, saham beredar BTEL mencapai 61,85 miliar lembar, dengan 25,03 miliar di antaranya berasal dari konversi tersebut, yang berpotensi mengecilkan laba per saham ke depan karena laba yang sama kini dibagi ke jumlah saham yang lebih banyak. Pemegang saham pengendali, PT Bakrie Global Ventura, kini hanya menggenggam 4,3 persen saham, sementara PT BTEL Internasional Singapura memegang 26,1 persen dan publik 28,5 persen. Untuk rencana bisnis 2027, perseroan menyebut empat arah: melanjutkan restrukturisasi utang, menjaga EBITDA tetap positif lewat efisiensi dan penguatan anak usaha VIVAT, ITN, LPD, dan Sangads, menjajaki bisnis battery swap untuk kendaraan listrik secara bertahap mulai 2027, serta kolaborasi strategis di bidang TIK dan data center. Perseroan menegaskan kerja sama battery swap itu baru sebatas nota kesepahaman yang masih difinalisasi, belum ada perjanjian definitif atau komitmen investasi.",
-   "Materi ini disampaikan menjelang Public Expose Tahunan 2026 yang akan berlangsung daring lewat Zoom pada 30 Desember 2026 pukul 11.00 WIB, dengan registrasi peserta ditutup pada 28 Desember 2026 pukul 18.00. Forum ini menjadi kesempatan bagi pemegang saham untuk mendalami langsung dari manajemen bagaimana rencana konversi utang dan efisiensi anak usaha ini akan dijalankan, menyusul opini auditor sebelumnya yang meragukan kelangsungan usaha perseroan akibat defisiensi modal."
+   "Bakrie Telecom (BTEL) mengirim surat koreksi atas penyampaian materi Public Expose sebelumnya dan sekaligus merilis versi terbaru materi presentasi bertajuk \"New BTEL: Perkuat Fondasi untuk Langkah Baru\", menjelang Public Expose Tahunan yang akan digelar daring pada 30 Desember 2026. Materi terbaru ini untuk pertama kalinya memuat kinerja keuangan semester pertama 2026. EBITDA, yaitu ukuran kasar untung rugi dari bisnis inti sebelum dipotong bunga, pajak, dan penyusutan, tercatat Rp12,5 miliar pada semester I 2026, sudah melampaui capaian sepanjang tahun 2025 yang hanya Rp1,8 miliar. Laba bersih perseroan pada semester I 2026 tercatat Rp8,5 miliar, jauh lebih baik dibanding laba bersih sepanjang 2025 yang nyaris nol, yaitu Rp43 juta. Pendapatan semester I 2026 tercatat Rp47,8 miliar.",
+   "Perbaikan laba ini ikut mendorong total aset BTEL naik 22,8 persen dibanding akhir 2025, dari Rp63,9 miliar menjadi Rp78,4 miliar pada Juni 2026. Namun total liabilitas nyaris tidak bergerak, tetap di kisaran Rp6,04 triliun, sehingga ekuitas perseroan baru membaik tipis Rp8,5 miliar menjadi minus Rp5,96 triliun pada semester I 2026, dari minus Rp5,97 triliun di akhir 2025. Artinya, meski kinerja operasional membaik, aset perseroan masih jauh lebih kecil dibanding utangnya, dan skala perbaikan ini masih kecil dibanding lubang ekuitas yang mencapai triliunan rupiah.",
+   "Rencana besar perseroan untuk memperbaiki neraca itu tetap bertumpu pada konversi Obligasi Wajib Konversi (OWK), yaitu surat utang yang wajib diubah menjadi saham. Konversi OWK Seri A dan B diproyeksikan memangkas total liabilitas 64 persen menjadi Rp2,1 triliun dan memperbaiki ekuitas menjadi minus Rp2,1 triliun, meski hitungan ini masih proforma, belum diaudit, dan baru rampung bertahap: konversi OWK-A pada 2026, penerbitan sertifikat OWK-B lewat RUPS pada 2027, dan konversi OWK-B menjadi saham pada 2029. Konversi OWK-A sudah menambah jumlah saham beredar BTEL menjadi 61,85 miliar lembar per 2 September 2026, dengan 25,03 miliar lembar di antaranya berasal dari konversi tersebut, yang berpotensi mengecilkan laba per saham ke depan karena laba kini dibagi ke jumlah saham yang lebih banyak.",
+   "Materi terbaru juga memerinci lebih lengkap siapa saja pemegang saham BTEL per 2 September 2026. Pemegang saham pengendali, PT Bakrie Global Ventura, menggenggam 4,3 persen saham. Pemegang saham lainnya adalah PT BTEL Internasional Singapura 26,1 persen, PT Huawei Tech Investment 10,0 persen, PT MahindoAgung Sentosa 8,1 persen, PT Profesional Telekomunikasi Indonesia 7,8 persen, PT Biofuel Indo Sumatra 5,1 persen, pemegang saham lain di bawah 5 persen yang totalnya 10,1 persen, dan publik 28,5 persen.",
+   "Untuk 2027, perseroan menyebut empat arah: menuntaskan restrukturisasi utang PKPU lewat konversi OWK tahap kedua, menjaga EBITDA tetap positif lewat efisiensi dan penguatan anak usaha VIVAT, ITN, LPD, dan Sangads, menjajaki bisnis battery swap kendaraan listrik secara bertahap, serta kolaborasi strategis di bidang TIK dan data center. Perseroan menegaskan kerja sama battery swap itu baru sebatas nota kesepahaman yang masih difinalisasi, belum ada perjanjian definitif atau komitmen investasi. Public Expose Tahunan 2026 sendiri akan berlangsung daring lewat Zoom pada 30 Desember 2026 pukul 11.00 WIB, dengan registrasi peserta ditutup pada 28 Desember 2026 pukul 18.00 WIB."
   ],
   "fotoAdegan": "Telecommunications technician inspecting rooftop antenna equipment against a cloudy Jakarta skyline, midday light",
-  "takeaway": "Materi ini condong netral dengan sedikit nuansa positif bagi BTEL. EBITDA dan laba bersih 2025 memang berbalik untung setelah bertahun-tahun merugi, tetapi kenaikannya tipis dan pendapatan malah turun 20,1 persen, sehingga belum mengubah gambaran besar perseroan. Pos yang tersentuh adalah ekuitas, yang masih minus Rp5,97 triliun alias asetnya jauh lebih kecil dari utangnya, serta jumlah saham beredar yang membengkak jadi 61,85 miliar lembar akibat konversi OWK, yang bisa mengecilkan laba per saham ke depan meski laba perseroan sudah positif. Skema konversi utang lanjutan yang diklaim bisa memangkas liabilitas 64 persen itu pun masih sebatas proforma belum diaudit, bukan hasil yang sudah terjadi. Yang perlu dipantau berikutnya adalah Public Expose Tahunan pada 30 Desember 2026, saat manajemen kemungkinan ditanya langsung soal kepastian jadwal RUPS 2027 untuk penerbitan sertifikat OWK-B dan kejelasan nota kesepahaman battery swap yang masih difinalisasi.",
+  "takeaway": "Materi koreksi ini condong netral dengan nuansa positif bagi BTEL: performa semester I 2026 melanjutkan perbaikan 2025, dengan EBITDA dan laba bersih yang sudah melampaui capaian sepanjang tahun lalu hanya dalam enam bulan, tetapi skala perbaikannya masih kecil dibanding lubang keuangan perseroan. Pos yang tersentuh adalah ekuitas, yaitu selisih antara aset dan utang perseroan yang mencerminkan kekayaan bersihnya, yang baru membaik tipis Rp8,5 miliar menjadi minus Rp5,96 triliun, serta jumlah saham beredar yang sudah membengkak jadi 61,85 miliar lembar akibat konversi OWK, yang tetap berisiko mengecilkan laba per saham meski laba perseroan sudah positif. Pelaku pasar juga perlu mencermati bahwa kenaikan aset 22,8 persen dan perbaikan laba ini berbasis pada angka yang masih kecil dibandingkan total liabilitas Rp6,04 triliun, sehingga belum mengubah gambaran besar defisiensi modal perseroan. Yang perlu dipantau berikutnya adalah penutupan registrasi peserta pada 28 Desember 2026 pukul 18.00 WIB dan pelaksanaan Public Expose Tahunan pada 30 Desember 2026, saat manajemen kemungkinan ditanya langsung soal kepastian jadwal RUPS 2027 untuk penerbitan sertifikat OWK-B dan kejelasan nota kesepahaman battery swap yang masih difinalisasi.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Rencana Penyelenggaraan Public Expose - Tahunan",
@@ -16165,9 +16443,15 @@ var ARTICLES = [
     "ringkas": "Materi Public Expose BTEL ungkap laba bersih dan EBITDA 2025 balik positif, rencana konversi OWK diproyeksikan pangkas utang 64 persen.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261222_BTEL_E003_571b7d2c-48ed-4996-8b65-7cdf4631357c-20261222095244.pdf",
     "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+   },
+   {
+    "tanggal": "2026-12-23T18:20:28",
+    "ringkas": "Koreksi materi Public Expose BTEL ungkap kinerja semester I 2026: EBITDA Rp12,5 miliar, laba bersih Rp8,5 miliar, melanjutkan perbaikan dari 2025.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BTEL_E003_6d5761bf-f1c7-4e79-8e79-51da745bcea6-20261223182030.pdf",
+    "judulIdx": "Penyampaian Materi Public Expose - Tahunan (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-22T09:52:42"
+  "diperbarui": "2026-12-23T18:20:28"
  },
  {
   "slug": "genpro-kumpulkan-500-pengusaha-bahas-daya-beli",
@@ -28222,8 +28506,8 @@ var ARTICLES = [
  {
   "slug": "koreksi-kedua-mknt-ekuitas-jadi-positif-rp11-99-miliar",
   "category": "Aksi Korporasi",
-  "title": "MKNT Koreksi Kedua LK Juni 2026: Ekuitas [Defisit] Rp13,66 Miliar",
-  "deck": "Koreksi kedua laporan keuangan auditan Juni 2026 MKNT tetap mencatat ekuitas defisit Rp13,66 miliar, kontras dengan ekuitas Kuartal III yang baru dikoreksi jadi positif sehari sebelumnya.",
+  "title": "MKNT Koreksi Kelima LK Kuartal III: [Ekuitas] Tetap Rp11,59 Miliar",
+  "deck": "BEI kembali minta penjelasan lanjutan 18 Desember, MKNT ajukan koreksi kelima LK Kuartal III dengan ekuitas dan laba yang tetap sama persis dengan koreksi sebelumnya.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 Desember 2026",
   "isoDate": "2026-12-04T18:21:58",
@@ -28232,17 +28516,18 @@ var ARTICLES = [
   "emiten": "MKNT",
   "tags": [
    "MKNT",
-   "laporan keuangan",
-   "koreksi laporan",
-   "BEI"
+   "Laporan Keuangan",
+   "BEI",
+   "Koreksi Laporan Keuangan"
   ],
   "body": [
-   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi kedua atas laporan keuangan konsolidasian yang telah diaudit untuk periode enam bulan yang berakhir 30 Juni 2026 kepada OJK pada 17 Desember 2026, merujuk pada surat Bursa Efek Indonesia No. S-15454/BEI.PP1/12-2026 tanggal 15 Desember 2026 dan surat tanggapan Perseroan tanggal 16 Desember 2026, yaitu surat yang sama yang sebelumnya juga menjadi dasar koreksi keempat laporan Kuartal III. Dalam versi terbaru ini, ekuitas konsolidasian per 30 Juni 2026 tetap tercatat defisit Rp13,65 miliar, hampir tidak berubah dari defisit Rp13,66 miliar yang sudah dilaporkan pada koreksi pertama 12 Desember 2026. Total aset tercatat Rp1,452 triliun dan total liabilitas Rp1,466 triliun, sementara Perseroan membukukan rugi enam bulan Rp4,14 miliar, atau rugi Rp0,75 per saham, dengan jumlah saham beredar tetap 5,5 miliar lembar karena penambahan modal besar-besaran baru efektif 9 Oktober 2026, setelah periode laporan ini berakhir.",
-   "Koreksi ini terbit hanya sehari setelah MKNT mengumumkan koreksi keempat laporan keuangan Kuartal III (periode sembilan bulan hingga 30 September 2026) yang justru menunjukkan ekuitas berbalik positif Rp11,59 miliar dan laba Rp21,10 miliar. Artinya, dua laporan MKNT yang terbit berdekatan kini menunjukkan arah berlawanan, laporan Juni yang sudah diaudit mencatat defisit ekuitas, sementara laporan September yang belum diaudit mencatat surplus ekuitas, meski keduanya sama-sama memakai basis 5,5 miliar saham beredar sebelum lonjakan ke sekitar 1,03 triliun lembar yang baru berlaku Oktober.",
-   "Rangkaian koreksi MKNT ini bermula dari kunjungan lapangan BEI dan surat permintaan penjelasan No. S-14441 tanggal 23 November 2026, yang sejauh ini sudah menghasilkan lima dokumen koreksi berturut-turut: revisi pertama laporan auditan Juni 2026 pada 12 Desember, koreksi kedua laporan Kuartal III pada 4 Desember, koreksi ketiga pada 13 Desember, koreksi keempat pada 16 Desember, dan kini koreksi kedua laporan auditan Juni 2026 pada 17 Desember. Lampiran laporan juga merinci komposisi aset dua entitas anak utama, PT Citra Baru Steel senilai Rp1,24 triliun dan PT Radja Udang Malingping senilai Rp160,10 miliar, yang menjadi bagian terbesar dari total aset konsolidasian Perseroan."
+   "PT Remitra Global International Tbk (MKNT) menyampaikan koreksi kelima atas laporan keuangan konsolidasian periode sembilan bulan yang berakhir 30 September 2026 kepada OJK pada 23 Desember 2026, merujuk pada surat Bursa Efek Indonesia No. S-15944/BEI.PP1/12-2026 tanggal 18 Desember 2026 perihal permintaan penjelasan lanjutan, surat baru setelah surat sebelumnya (S-15454 tanggal 15 Desember 2026) yang mendasari koreksi-koreksi pertengahan Desember. Dalam koreksi kelima ini, angka yang disetor ulang persis sama dengan koreksi keempat yang terbit 16 Desember 2026: ekuitas konsolidasian tercatat positif Rp11,59 miliar, laba sembilan bulan Rp21,10 miliar, dan laba per saham Rp3,84, dengan total aset Rp1,487 triliun dan total liabilitas Rp1,476 triliun.",
+   "Angka Kuartal III ini tetap berseberangan dengan laporan auditan Juni 2026 yang sudah dua kali dikoreksi dan tetap mencatat ekuitas defisit Rp13,66 miliar serta rugi Rp0,75 per saham untuk periode enam bulan. Kedua laporan sama-sama memakai basis 5,5 miliar saham beredar, basis lama sebelum penambahan modal tanpa HMETD yang melonjakkan saham beredar MKNT menjadi sekitar 1,03 triliun lembar, efektif 9 Oktober 2026, setelah kedua periode laporan ini berakhir.",
+   "Rangkaian koreksi MKNT ini bermula dari kunjungan lapangan BEI dan surat permintaan penjelasan No. S-14441 tanggal 23 November 2026. Sejauh ini sudah ada setidaknya enam dokumen koreksi berturut-turut: revisi pertama LK Juni pada 12 Desember, koreksi kedua LK Kuartal III pada 4 Desember, koreksi ketiga pada 13 Desember, koreksi keempat pada 16 Desember, koreksi kedua LK Juni pada 17 Desember, dan kini koreksi kelima LK Kuartal III pada 23 Desember, yang dipicu surat BEI baru tertanggal 18 Desember 2026. MKNT merespons surat BEI itu lewat tiga surat tanggapan yang semuanya bertanggal 23 Desember 2026, masing-masing versi non-publik, tembusan versi non-publik, dan versi publik.",
+   "Komposisi aset dua entitas anak utama tidak berubah dari laporan-laporan sebelumnya, PT Citra Baru Steel senilai Rp1,24 triliun dan PT Radja Udang Malingping senilai Rp160,10 miliar, keduanya masih menjadi bagian terbesar dari total aset konsolidasian Perseroan."
   ],
   "fotoAdegan": "Warehouse workers loading cardboard boxes onto a delivery truck at a logistics dock in Jakarta, overcast morning light.",
-  "takeaway": "Koreksi kedua laporan keuangan auditan Juni 2026 ini kami nilai negatif bagi kredibilitas pelaporan MKNT, karena setelah dua kali dikoreksi angka ekuitasnya tetap sama persis, defisit Rp13,66 miliar, dan itu justru bertabrakan dengan laporan Kuartal III yang baru sehari sebelumnya dikoreksi menjadi ekuitas positif Rp11,59 miliar. Pos yang tersentuh adalah ekuitas, yaitu selisih aset dikurangi utang yang jadi bantalan bagi pemegang saham sebelum kewajiban dilunasi, serta laba per saham yang di laporan Juni ini malah berbalik jadi rugi Rp0,75 per saham, berbeda dari untung Rp3,84 per saham yang baru dilaporkan untuk periode sembilan bulan. Investor perlu berhati-hati membandingkan kedua laporan ini apa adanya, karena perbedaannya bukan cuma soal periode, tapi juga soal laporan mana yang sudah diaudit dan mana yang belum. Yang perlu dipantau selanjutnya adalah apakah BEI akan mengirim surat permintaan penjelasan baru setelah koreksi kedua LK Juni ini, serta apakah laporan keuangan auditan penuh tahun 2026 nanti akhirnya menyajikan angka yang konsisten dengan salah satu dari berbagai versi yang sudah beredar sejak akhir November.",
+  "takeaway": "Koreksi kelima laporan kuartal III ini kami nilai negatif bagi kredibilitas pelaporan MKNT, sebab setelah BEI melayangkan permintaan penjelasan lanjutan pada 18 Desember 2026, angka yang disetor ulang persis sama dengan koreksi keempat, ekuitas Rp11,59 miliar dan laba Rp21,10 miliar, sehingga koreksi ini tidak menjawab pertanyaan baru bursa, hanya mengulang jawaban sebelumnya. Pos yang tersentuh tetap ekuitas, yaitu selisih aset dikurangi utang yang jadi bantalan bagi pemegang saham, dan laba per saham Rp3,84 yang jadi basis investor menilai kinerja sembilan bulan, karena keduanya masih berstatus belum diaudit sehingga berisiko berubah lagi saat laporan tahunan auditan terbit. Dasar perhitungannya pun masih memakai 5,5 miliar saham beredar, basis lama sebelum penambahan modal yang melonjakkan saham beredar MKNT ke 1,03 triliun lembar pada 9 Oktober 2026, sehingga laba per saham ini tidak bisa dibandingkan langsung dengan laporan periode setelah tanggal itu. Yang perlu dipantau selanjutnya adalah apakah BEI akan melayangkan lagi surat permintaan penjelasan setelah koreksi kelima ini, dan apakah laporan keuangan auditan penuh tahun 2026 nanti akhirnya mengakhiri rangkaian koreksi yang sudah berlangsung sejak akhir November.",
   "sentimen": "negatif",
   "peristiwa": "lapkeu",
   "judulIdx": "Penyampaian Laporan Keuangan",
@@ -28270,9 +28555,15 @@ var ARTICLES = [
     "ringkas": "MKNT ajukan koreksi kedua LK Juni 2026 ke OJK: ekuitas tetap defisit Rp13,66 miliar, kontras dengan ekuitas Kuartal III yang baru positif.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-13c15535-272b-43e3-8268-1a8e5d2869d8-1/FinancialStatement-2026-II-MKNT.pdf",
     "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
+   },
+   {
+    "tanggal": "2026-12-23T17:47:12",
+    "ringkas": "BEI kirim surat baru 18 Desember, MKNT ajukan koreksi kelima LK Kuartal III dengan ekuitas dan laba yang tetap sama persis.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/f-dd315b89-eaa6-484c-b30e-f55ad32bc007-1/FinancialStatement-2026-III-MKNT.pdf",
+    "judulIdx": "Penyampaian Laporan Keuangan Interim (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-17T11:14:32",
+  "diperbarui": "2026-12-23T17:47:12",
   "jadwal": [
    {
     "tanggal": "2026-10-09",
@@ -28289,6 +28580,14 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-17",
     "acara": "MKNT sampaikan koreksi kedua LK auditan Juni 2026 ke OJK"
+   },
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Surat BEI S-15944 minta penjelasan lanjutan lagi atas laporan keuangan MKNT"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "MKNT sampaikan koreksi kelima LK Kuartal III 2026 ke OJK"
    }
   ]
  },

@@ -38,6 +38,54 @@ var ARTICLES = [
   "sourceUrl": "https://www.tvonenews.com/ekonomi/485234-indonesia-bidik-swasembada-hingga-jadi-eksportir-kedelai-dunia"
  },
  {
+  "slug": "wifi-rp5-89-t-konversi-piutang-jia-jadi-pengendali-tkp-87",
+  "category": "Aksi Korporasi",
+  "title": "WIFI Suntik JIA Rp5,89 T: [Rantai Modal] ke TKP Rampung",
+  "deck": "WIFI mengonversi piutang Rp5,89 triliun jadi tambahan modal di anak usahanya, JIA, pada 21 Desember, memperbesar modal JIA yang dua hari kemudian dipakai mengambil alih 87,23% saham TKP.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIFI",
+   "JIA",
+   "TKP",
+   "Transaksi Material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIFI_E019_5034ca03-9fe2-4fa2-8ac2-49249fbdd47d-20261223182805.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bnii-penyertaan-modal-rp209-86-miliar-untuk-perkuat-ekuitas-aeii",
+  "category": "Aksi Korporasi",
+  "title": "BNII [Penyertaan Modal] Rp209,86 Miliar untuk Perkuat Ekuitas AEII",
+  "deck": "Bank Maybank Indonesia (BNII) menyuntik dana Rp209,86 miliar ke afiliasinya, PT Asuransi Etiqa Internasional Indonesia (AEII), untuk memenuhi syarat ekuitas minimum asuransi dari OJK.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNII",
+   "Maybank Indonesia",
+   "AEII",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BNII_E019_fe698926-1d0f-4703-a6e3-903a63041780-20261223182531.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-lckm-proyek-rp26-m-batal-saham-suspensi-lanjut",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose LCKM: [Proyek] Rp26 M Batal, Saham Suspensi Lanjut",
+  "deck": "Materi Public Expose Tahunan 2026 LCKM mengungkap pendapatan semester I turun jadi Rp3,29 miliar, proyek Selangor senilai sekitar Rp26 miliar batal, dan saham masih disuspensi sejak 10 September 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "LCKM",
+   "Public Expose",
+   "Suspensi Saham",
+   "LCK Global Kedaton"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_LCKM_E003_74908309-37b6-4528-8e7e-e740a0d1f13c-20261223182413.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "public-expose-pack-laba-bersih-rp294-m-di-8m26-ekuitas-50x",
   "category": "Aksi Korporasi",
   "title": "Public Expose PACK: Laba Bersih [Rp294 M] di 8M26, Ekuitas 50x",
@@ -212,6 +260,86 @@ var ARTICLES = [
    "Meratus Jasa Prima"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_KARW_E019_4f36114c-40aa-4279-a1dc-94e844340bcb-20261223171322.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "coke-erwin-sundoro-diangkat-jadi-direktur-baru",
+  "category": "Aksi Korporasi",
+  "title": "COKE: Erwin Sundoro Diangkat jadi [Direktur] Baru",
+  "deck": "PT Maruwai Coal (COKE) menambah satu direktur baru, Erwin Sundoro, sehingga jajaran direksi kini beranggotakan empat orang, efektif 23 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "COKE",
+   "Direksi",
+   "Pertambangan Batu Bara",
+   "Pergantian Pengurus"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_COKE_E019_dc7e2c87-202b-4765-97f8-d693afc9821d-20261223165452.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-msin-30-des-laba-bersih-turun-1-7-ke-rp302-m",
+  "category": "Aksi Korporasi",
+  "title": "Public Expose MSIN 30 Des: [Laba Bersih] Turun 1,7% ke Rp302 M",
+  "deck": "MSIN menggelar Public Expose Tahunan pada 30 Desember 2026; materi presentasi menunjukkan laba bersih 9 bulan 2026 turun 1,7% jadi Rp302,4 miliar meski pendapatan naik 0,8%.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MSIN",
+   "MNC Digital Entertainment",
+   "Public Expose",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MSIN_E003_a53d2fea-e05c-4964-b0fc-74bc63d0210e-20261223165138.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-adhi-bunga-ke-18-jatuh-tempo-24-nov-gagal-bayar",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi ADHI Bunga Ke-18 Jatuh Tempo 24 Nov: [Gagal Bayar]",
+  "deck": "Wali amanat PT Bank Mega Tbk menyatakan ADHI lalai membayar bunga ke-18 Obligasi Berkelanjutan III Tahap III Seri B dan C yang jatuh tempo 24 November 2026, setelah masa perbaikan terlewati.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "obligasi",
+   "gagal bayar",
+   "wali amanat"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ADHI_E019_627601f5-c010-47e8-b2c8-331c52b15b46-20261223164338.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "mppa-tambah-modal-twi-kepemilikan-dilusi-ke-71-85",
+  "category": "Aksi Korporasi",
+  "title": "MPPA Tambah Modal TWI: Kepemilikan [Dilusi] ke 71,85%",
+  "deck": "MPPA dan afiliasinya ELII menyuntik modal ke anak usaha TWI; porsi kepemilikan MPPA di TWI turun dari 82,82% menjadi 71,85%.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MPPA",
+   "Matahari Putra Prima",
+   "transaksi afiliasi",
+   "Tomorrow World Internasional"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MPPA_E019_58a76391-79a5-40d2-a588-4bb7990b7efd-20261223163145.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pengambilalihan-widi-tender-offer-wajib-cspa-ditarget-2027",
+  "category": "Aksi Korporasi",
+  "title": "Pengambilalihan WIDI: [Tender Offer] Wajib, CSPA Ditarget 2027",
+  "deck": "WIDI menjelaskan ke Bursa bahwa ADFS bisa membeli maksimal 908,34 juta saham (56,77%) via crossing di pasar negosiasi; tender offer wajib menyusul, CSPA dan penyelesaian ditarget semester I 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIDI",
+   "Pengambilalihan",
+   "Tender Offer",
+   "ADFS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIDI_E023A_f742926d-e3cd-4e96-9122-2ffdc7be8a95-20261223162909.pdf",
   "sourceLabel": "IDX"
  },
  {
@@ -5185,14 +5313,14 @@ var ARTICLES = [
  {
   "slug": "public-expose-vrna-21-desember-laba-balik-untung-npf-naik-ke-3-94",
   "category": "Aksi Korporasi",
-  "title": "[Public Expose] VRNA 21 Desember: Laba Balik Untung, NPF Naik ke 3,94%",
-  "deck": "VRNA gelar public expose tahunan 21 Desember 2026; laba bersih berbalik untung tipis, rasio piutang bermasalah melonjak jadi 3,94 persen.",
+  "title": "Public Expose VRNA: Dividen 2026 Belum Diputuskan, [Hati-hati] 2027",
+  "deck": "Hasil public expose tahunan VRNA 21 Desember: manajemen belum memutuskan dividen untuk tahun buku 2026, memilih strategi pembiayaan hati-hati menghadapi 2027 di tengah NPF yang naik.",
   "date": "16 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "VRNA",
-   "Mizuho Leasing",
    "Public Expose",
+   "Dividen",
    "NPF"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VRNA_E003_ba1d8cf4-f118-4dd1-a8f2-836abd23c2b1-20261216183852.pdf",
@@ -6396,136 +6524,6 @@ var ARTICLES = [
    "konstruksi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_3fd220c7-e5b5-4788-b071-5512974373e9-20261215175555.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-atap-proyeksi-pendapatan-2027-naik-70",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ATAP 18 Desember: [Pendapatan] 9 Bulan Turun 12,7%",
-  "deck": "Public expose ATAP yang digelar 18 Desember 2026 mengungkap pendapatan sembilan bulan pertama 2026 turun 12,7 persen secara tahunan menjadi Rp16,06 miliar, meski proyeksi 2027 tetap ditargetkan naik 70 persen.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ATAP",
-   "Public Expose",
-   "Trimitra Prawara Goldland",
-   "Kinerja Keuangan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_ATAP_E003_a209f6db-7050-4cfa-92e4-1c199bd4d05a-20261215175351.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lucy-public-expose-pendapatan-turun-32-3-rugi-rp4-63-m",
-  "category": "Aksi Korporasi",
-  "title": "LUCY Public Expose: Pendapatan [Turun] 32,3%, Rugi Rp4,63 M",
-  "deck": "Materi public expose LUCY mengungkap pendapatan semester I 2026 turun 32,3% jadi Rp28,15 miliar, rugi bersih menyempit ke Rp4,63 miliar, dan utang ke afiliasi DWB membengkak jadi Rp29,22 miliar.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "LUCY",
-   "public expose",
-   "kinerja keuangan",
-   "utang afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_LUCY_E003_ee96f050-1cac-41ae-907a-848fb6128a2b-20261215175153.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44",
-  "category": "BUMN",
-  "title": "PTPN III Raih Predikat [Informatif] dari KIP, Skor 99,44",
-  "deck": "Holding BUMN perkebunan ini naik ke peringkat ke-7 nasional dalam penilaian Keterbukaan Informasi Publik 2026 oleh Komisi Informasi Pusat.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/ptpn-iii-raih-predikat-informatif-dari-kip-skor-99-44.jpg",
-  "imageV": "mxols568",
-  "tags": [
-   "PTPN III",
-   "BUMN",
-   "Komisi Informasi Pusat",
-   "Keterbukaan Informasi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483810-ptpn-iii-raih-skor-9944-dalam-penilaian-keterbukaan-informasi-publik-2026"
- },
- {
-  "slug": "13-ribu-kopdes-merah-putih-beroperasi-transaksi-rp529-69-m",
-  "category": "UMKM",
-  "title": "13 Ribu Kopdes Merah Putih [Beroperasi], Transaksi Rp529,69 M",
-  "deck": "Kemenkop catat 13.000 dari 32.000 unit Kopdes Merah Putih sudah beroperasi dengan transaksi Rp529,69 miliar hingga 15 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/13-ribu-kopdes-merah-putih-beroperasi-transaksi-rp529-69-m.jpg",
-  "imageV": "mxols5k6",
-  "tags": [
-   "koperasi desa",
-   "kopdes merah putih",
-   "kemenkop",
-   "subsidi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483808-13-ribu-koperasi-desa-merah-putih-beroperasi-bukukan-transaksi-rp529-miliar"
- },
- {
-  "slug": "rupslb-trin-digelar-21-januari-2027-pendaftaran-tutup-29-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB TRIN Digelar 21 Januari 2027: [Pendaftaran] Tutup 29 Desember",
-  "deck": "TRIN menjadwalkan RUPSLB pada 21 Januari 2027, dengan pemegang saham yang berhak hadir dicatat per 29 Desember 2026 dan pemanggilan resmi 30 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TRIN",
-   "RUPSLB",
-   "Pasar Modal",
-   "Properti"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_TRIN_E001_37790aaf-f0fb-4210-9d4b-5b2da3e2bcca-20261215170712.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ratu-teken-jasa-konsultasi-ke-pjuc-rp1-2-m-wajar",
-  "category": "Aksi Korporasi",
-  "title": "RATU Teken Jasa Konsultasi ke PJUC Rp1,2 M: [Wajar]",
-  "deck": "RATU menandatangani kontrak jasa konsultasi manajemen senilai Rp1,2 miliar setahun dengan afiliasinya, PJUC, dan penilai independen menyatakan harganya wajar.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RATU",
-   "transaksi afiliasi",
-   "PJUC",
-   "Blok Cepu"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_12e4c325-e371-445e-90f1-3dfe8ea4192d-20261215165442.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-ratu-us-5-44-juta-ke-pjuc-cash-call-wajar",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi RATU US$5,44 Juta ke PJUC: [Cash Call] Wajar",
-  "deck": "RATU mengucurkan fasilitas pembiayaan cash call US$5,44 juta kepada PJUC, perusahaan afiliasi yang 49 persen sahamnya dimiliki RATU, dan penilai independen menyatakan transaksi ini wajar.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RATU",
-   "Transaksi Afiliasi",
-   "PJUC",
-   "Blok Cepu"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_RATU_E025A_f25e67df-ed76-46dd-9598-d7d2acd27b3a-20261215164802.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hero-crossing-2-66-miliar-saham-ke-dfi-investments-63-59",
-  "category": "Aksi Korporasi",
-  "title": "HERO: [Crossing] 2,66 Miliar Saham ke DFI Investments, 63,59%",
-  "deck": "Mulgrave Corporation B.V. mengalihkan 2,66 miliar saham HERO (63,59%) ke DFI Investments Limited lewat crossing, penyelesaian paling lambat 17 Desember 2026.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HERO",
-   "Jardine Matheson",
-   "Pemegang Saham",
-   "Crossing Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_HERO_E019_72138370-f8e0-47d7-a2b8-c87395f1eb99-20261215164715.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang",
+  "category": "Industri",
+  "title": "Jatim Siapkan 414 Lokasi Budidaya Ikan untuk [Ekspor] ke Jepang",
+  "deck": "KKP membangun 414 unit budidaya ikan sistem RAS di Jawa Timur, menyasar desa dan pesantren, sebagai bagian target nasional 40.000 titik hingga 2029 sekaligus membuka peluang ekspor lele dan nila ke Jepang.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang.jpg",
+  "imageV": "mxzwzgdh",
+  "tags": [
+   "KKP",
+   "Budidaya Ikan",
+   "Ekspor Jepang",
+   "Jawa Timur"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/program-budidaya-ikan-tematik-akan-dorong-ekspor-lele-dan-nila-dari-jawa-timur-zXp5.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
+  "slug": "pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch",
+  "category": "BUMN",
+  "title": "PNM Raih 4 Pengakuan, Kantongi Rating [AAA] dari Fitch",
+  "deck": "PNM meraih empat pengakuan independen sepanjang 2026, termasuk peringkat tertinggi AAA dari Fitch Ratings Indonesia, menegaskan tata kelola dan transparansi perusahaan.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch.jpg",
+  "imageV": "mxzwzgur",
+  "tags": [
+   "PNM",
+   "Fitch Ratings",
+   "BUMN",
+   "Ultra Mikro"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485214-pnm-raih-4-pengakuan-bergengsi-2026-dari-ara-hingga-fitch-rating-aaa-perusahaa"
+ },
+ {
   "slug": "pege-setor-rp50-miliar-ke-pgs-modal-naik-jadi-rp150-miliar",
   "category": "Aksi Korporasi",
   "title": "PEGE Setor Rp50 Miliar ke PGS: [Modal] Naik Jadi Rp150 Miliar",
@@ -6496,37 +6531,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483784-lewat-ted-kementrans-perkuat-kolaborasi-global-untuk-atasi-konflik-lahan-transm"
- },
- {
-  "slug": "direksi-bike-berubah-presiden-direktur-baru-per-11-desember",
-  "category": "Aksi Korporasi",
-  "title": "Direksi BIKE Berubah: [Presiden Direktur] Baru per 11 Desember",
-  "deck": "RUPS BIKE pada 14 Desember 2026 mengangkat Reymondus W Triseptoari sebagai Direktur Utama baru menggantikan Erick Kusuma, disertai pergantian direktur dan komisaris lainnya.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIKE",
-   "perubahan pengurus",
-   "direksi",
-   "komisaris"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BIKE_E036_68b08dc7-be17-4249-a1f4-3a9cfdd2e9a6-20261215144229.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wbsa-anak-usaha-beli-4-kapal-rp44-miliar",
-  "category": "Aksi Korporasi",
-  "title": "WBSA: Anak Usaha Beli 4 Kapal [Rp44 Miliar]",
-  "deck": "PT Beruang Maritim Indonesia, anak usaha tidak langsung WBSA, merampungkan pembelian 2 tugboat dan 2 tongkang senilai tidak kurang dari Rp44 miliar untuk menunjang operasional.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WBSA",
-   "akuisisi kapal",
-   "PT Beruang Maritim Indonesia",
-   "logistik maritim"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WBSA_E019_ebbd2383-4ffe-4469-b302-580b04304cba-20261215142057.pdf",
-  "sourceLabel": "IDX"
  }
 ];

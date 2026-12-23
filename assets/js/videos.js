@@ -2,6 +2,33 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "hSedKX5e9o0",
+  "title": "Pemerintah Genjot Realisasi KPR Rumah Subsidi",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menghadiri akad massal 71.000 unit KPR rumah subsidi skema FLPP di Perumahan Graha Pesona Lawang, Kabupaten Malang, Jawa Timur.",
+  "takeaway": "Program KPR subsidi dalam skala besar ini berkaitan langsung dengan sektor pembiayaan perumahan dan daya beli masyarakat berpenghasilan rendah.",
+  "terbit": "2026-12-23T08:49:21+00:00"
+ },
+ {
+  "id": "nTlyFpCG0l8",
+  "title": "Pemerintah Berikan Akses Kemudahan Pembiayaan Rumah",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menghadiri akad massal 71.000 unit KPR rumah subsidi skema FLPP di Perumahan Graha Pesona Lawang, Kabupaten Malang, Jawa Timur, Rabu (23/12/2026).",
+  "takeaway": "Perluasan akses pembiayaan FLPP relevan bagi pembaca ekonomi karena menyangkut likuiditas perbankan dan pergerakan sektor properti.",
+  "terbit": "2026-12-23T08:28:04+00:00"
+ },
+ {
+  "id": "RCnY6DK120Q",
+  "title": "MPR: Kenaikan BBM Berpotensi Picu Gejolak",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Ketua MPR Eddy Soeparno meminta pemerintah berhati hati mengevaluasi kebijakan harga BBM subsidi untuk 2027, dengan potensi kenaikan sekitar Rp1.000 per liter.",
+  "takeaway": "Rencana penyesuaian harga BBM subsidi berdampak langsung pada inflasi dan daya beli masyarakat sehingga penting dipantau pembaca ekonomi.",
+  "terbit": "2026-12-23T08:44:33+00:00"
+ },
+ {
   "id": "r0FpEWRlJUs",
   "title": "Capaian Positif Kementerian Ekonomi Kreatif Sepanjang 2026",
   "category": "Industri",

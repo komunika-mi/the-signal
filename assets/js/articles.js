@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang",
+  "category": "Industri",
+  "title": "Jatim Siapkan 414 Lokasi Budidaya Ikan untuk [Ekspor] ke Jepang",
+  "deck": "KKP membangun 414 unit budidaya ikan sistem RAS di Jawa Timur, menyasar desa dan pesantren, sebagai bagian target nasional 40.000 titik hingga 2029 sekaligus membuka peluang ekspor lele dan nila ke Jepang.",
+  "image": "assets/img/jatim-siapkan-414-lokasi-budidaya-ikan-untuk-ekspor-ke-jepang.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T09:09:32.058Z",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/program-budidaya-ikan-tematik-akan-dorong-ekspor-lele-dan-nila-dari-jawa-timur-zXp5.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan",
+  "tags": [
+   "KKP",
+   "Budidaya Ikan",
+   "Ekspor Jepang",
+   "Jawa Timur"
+  ],
+  "body": [
+   "Kementerian Kelautan dan Perikanan (KKP) mulai membangun fasilitas budidaya ikan dengan sistem resirkulasi air atau Recirculating Aquaculture System (RAS) di 414 lokasi di Jawa Timur. Komoditas yang dikembangkan untuk tahap ini adalah lele dan nila, dua jenis ikan yang juga sedang dibidik Pemerintah Provinsi Jawa Timur untuk pasar ekspor ke Jepang.",
+   "Teknologi budidaya ini diadopsi dari Norwegia, memakai sistem sirkulasi air tertutup sehingga bisa menampung benih ikan jauh lebih padat dibanding kolam konvensional dan diklaim lebih ramah lingkungan. Di sejumlah titik, fasilitas ini juga dipadukan dengan panel surya sebagai sumber listrik, mengikuti model yang sudah berjalan di Depok, Jawa Barat. Lokasi yang disasar adalah desa dan pesantren dengan kriteria lahan minimal 1.000 meter persegi, kondisi tanah rata, bebas banjir, dan tidak dalam sengketa, dengan bantuan berupa fasilitas, bibit, serta pakan sampai masa panen.",
+   "Program ini merupakan bagian dari target nasional pembangunan 40.000 titik budidaya tematik serupa hingga tahun 2029. Menurut Menteri Koordinator Bidang Pangan Zulkifli Hasan, satu lokasi diperkirakan bisa menghasilkan sekitar 10 ton ikan per panen, dengan tiga kali panen dalam setahun atau total sekitar 30 ton per lokasi per tahun. Sebagai pembanding, produksi lele di Jawa Timur pada 2025 tercatat 166 ribu ton dan nila 57 ribu ton.",
+   "Gubernur Jawa Timur Khofifah Indar Parawansa menyebut provinsinya sudah menjalin kerja sama dengan sebuah distributor makanan halal di Jepang yang selama ini memasok lele dan nila dari Vietnam. Ia menilai program budidaya tematik ini bisa menjadi modal untuk memenuhi permintaan pasokan tersebut, meski rincian volume dan jadwal ekspor belum diumumkan."
+  ],
+  "fotoAdegan": "Workers tending rows of circular recirculating aquaculture tanks stocked with catfish, solar panels mounted on a nearby rural rooftop, daylight.",
+  "fotoSumber": "https://kkp.go.id/storage/Berita/program-budidaya-ikan-tematik-akan-dorong-ekspor-lele-dan-nila-dari-jawa-timur-zXp5.jpg",
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "takeaway": "Yang benar-benar berubah adalah KKP mulai membangun 414 kolam budidaya modern di Jawa Timur, bagian dari target nasional 40.000 titik sampai 2029, dengan bantuan bibit dan pakan gratis untuk desa dan pesantren yang ikut program. Yang terdampak langsung adalah desa dan pesantren penerima fasilitas, serta pelaku usaha perikanan Jatim yang berharap bisa menggeser posisi Vietnam sebagai pemasok lele dan nila ke Jepang. Tapi dua angka ini perlu dibandingkan, hitungan Menko Pangan menyebut satu lokasi menghasilkan sekitar 30 ton ikan per tahun, jadi 414 lokasi baru setara belasan ribu ton, jauh di bawah produksi lele dan nila Jatim yang sudah mencapai 223 ribu ton setahun. Soal ekspor ke Jepang pun baru sebatas penjajakan kerja sama dengan satu distributor, belum ada angka volume, nilai kontrak, atau tanggal mulai pengiriman. Arah program ini baru akan terlihat jelas kalau KKP merilis progres pembangunan titik-titik berikutnya menuju target 40.000, atau Pemprov Jatim mengumumkan kontrak ekspor konkret ke Jepang.",
+  "imageV": "mxzwzgdh"
+ },
+ {
+  "slug": "pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch",
+  "category": "BUMN",
+  "title": "PNM Raih 4 Pengakuan, Kantongi Rating [AAA] dari Fitch",
+  "deck": "PNM meraih empat pengakuan independen sepanjang 2026, termasuk peringkat tertinggi AAA dari Fitch Ratings Indonesia, menegaskan tata kelola dan transparansi perusahaan.",
+  "image": "assets/img/pnm-raih-4-pengakuan-kantongi-rating-aaa-dari-fitch.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T15:35:55+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485214-pnm-raih-4-pengakuan-bergengsi-2026-dari-ara-hingga-fitch-rating-aaa-perusahaa",
+  "tags": [
+   "PNM",
+   "Fitch Ratings",
+   "BUMN",
+   "Ultra Mikro"
+  ],
+  "body": [
+   "PT Permodalan Nasional Madani (Persero) atau PNM mengumpulkan empat pengakuan dari lembaga independen sepanjang 2026, yaitu Annual Report Award (ARA), Asia Sustainability Reporting Rating (ASRRAT), Corporate Governance Perception Index (CGPI), dan peringkat tertinggi AAA(idn) dari Fitch Ratings Indonesia. Capaian ini layak dicatat karena PNM bukan sekadar perusahaan pembiayaan biasa, melainkan BUMN yang bertugas memperluas akses keuangan bagi perempuan prasejahtera dan pelaku usaha ultra mikro di berbagai daerah. Bagi lembaga dengan misi sosial sebesar itu, kepercayaan publik menjadi fondasi yang menentukan keberlanjutan programnya.",
+   "Salah satu pencapaian yang disorot adalah kemenangan PNM di ajang Annual Report Award 2025 yang digelar Komite Nasional Kebijakan Governansi atau KNKG. Ini kali pertama PNM menang di kategori Klaster 3 untuk BUMN Keuangan yang belum tercatat di bursa. Penilaian ajang ini tidak hanya melihat kelengkapan laporan tahunan, tetapi juga transparansi kinerja, strategi bisnis, pengelolaan risiko, serta pertanggungjawaban perusahaan kepada para pemangku kepentingan.",
+   "Pengakuan lain datang dari ASRRAT 2026 yang diselenggarakan National Center for Corporate Reporting atau NCCR, yang menilai kualitas laporan keberlanjutan perusahaan. Ditambah dengan CGPI yang mengukur penerapan tata kelola, dan peringkat AAA(idn) dari Fitch Ratings Indonesia yang menandakan lembaga pemeringkat menilai kemampuan PNM membayar kewajiban keuangannya sangat kuat dibanding perusahaan domestik lain, empat pengakuan ini sama-sama menyentuh aspek berbeda dari cara PNM dikelola."
+  ],
+  "fotoAdegan": "Women vendors arranging woven baskets and snacks at a bustling traditional market stall in Indonesia, soft morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/23/6b2b871d74ce4-pnm-raih-4-pengakuan-bergengsi-2026-dari-ara-hingga-fitch-rating-aaa-perusahaan-jasa-keuangan-terpercaya_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah PNM mengumpulkan empat pengakuan sekaligus dalam satu tahun, termasuk kemenangan pertama di ARA dan peringkat kredit tertinggi dari Fitch. Yang terdampak langsung adalah nasabah ultra mikro dan perempuan prasejahtera yang jadi sasaran pembiayaan PNM, serta pemerintah selaku pemilik BUMN ini. Biasanya, peringkat kredit setinggi AAA membuat biaya dana yang ditanggung perusahaan saat meminjam atau menerbitkan surat utang menjadi lebih murah, tapi berita ini tidak menyebutkan apakah PNM punya rencana penerbitan utang baru dalam waktu dekat. Yang masih kurang untuk membaca arahnya adalah data biaya dana atau laporan keuangan PNM pada kuartal berikutnya, yang akan menunjukkan apakah rating ini benar-benar diterjemahkan jadi bunga pinjaman yang lebih ringan bagi nasabah ultra mikro.",
+  "imageV": "mxzwzgur"
+ },
+ {
   "slug": "pege-setor-rp50-miliar-ke-pgs-modal-naik-jadi-rp150-miliar",
   "category": "Aksi Korporasi",
   "title": "PEGE Setor Rp50 Miliar ke PGS: [Modal] Naik Jadi Rp150 Miliar",
@@ -269,7 +323,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah cakupan tugas Kemenko Perekonomian, dari tiga agenda di 2025-2026 yang berfokus pada impor, logistik, dan pajak, menjadi empat aksi di 2027-2028 yang menambahkan kewajiban pelaporan data real time untuk sektor sumber daya alam seperti tambang, migas, sawit, hutan, dan perikanan, lewat sambungan langsung ke sistem Indonesia National Single Window. Pihak yang paling terdampak adalah pelaku usaha ekspor-impor dan perusahaan di sektor sumber daya alam yang akan menghadapi pelaporan data produksi dan penjualan yang lebih ketat, serta pemerintah daerah yang wajib mengatur ulang proporsi belanja untuk program stunting dan kemiskinan. Pola ini menunjukkan arah pengawasan yang bergeser dari sekadar aturan administratif menjadi pengecekan data otomatis antar lembaga, tapi siaran ini belum menyebutkan kapan aturan lintas sektor yang mewajibkan pelaporan data sumber daya alam itu akan terbit. Yang perlu dipantau adalah terbitnya regulasi turunan tersebut serta laporan evaluasi berkala yang dijanjikan Kemenko Perekonomian, karena dari situ baru bisa dilihat apakah kewajiban pelaporan data ini benar dijalankan atau berhenti sebagai komitmen di atas kertas.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "tempe-jadi-warisan-unesco-kemendag-genjot-ekspor",
@@ -585,7 +639,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini adalah jarak yang makin lebar antara dua tren yang biasanya bergerak searah. Uang beredar, yaitu total uang tunai dan simpanan masyarakat di bank, melambat dari 9,3 persen menjadi 8,5 persen dalam setahun. Sebaliknya, kredit yang disalurkan bank malah makin kencang, naik dari 12,7 persen menjadi 13,3 persen. Artinya bank menyalurkan pinjaman lebih cepat daripada kecepatan mereka menghimpun dana segar dari nasabah, sehingga mereka perlu mengandalkan simpanan lama atau sumber dana lain untuk menutup selisih itu. Ini relevan bagi perbankan dan pelaku usaha yang mengajukan kredit, karena kalau pola ini berlanjut, bank cenderung bersaing lebih ketat memperebutkan dana simpanan, yang bisa menahan penurunan suku bunga pinjaman meski suku bunga acuan turun. Yang akan menentukan apakah ini tren atau sekadar fluktuasi satu bulan adalah data uang beredar dan kredit untuk Desember 2026, yang biasanya dirilis Bank Indonesia akhir Januari mendatang.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",

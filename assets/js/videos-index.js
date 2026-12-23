@@ -4,6 +4,30 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "hSedKX5e9o0",
+  "title": "Pemerintah Genjot Realisasi KPR Rumah Subsidi",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menghadiri akad massal 71.000 unit KPR rumah subsidi skema FLPP di Perumahan Graha Pesona Lawang, Kabupaten Malang, Jawa Timur.",
+  "takeaway": "Program KPR subsidi dalam skala besar ini berkaitan langsung dengan sektor pembiayaan perumahan dan daya beli masyarakat berpenghasilan rendah."
+ },
+ {
+  "id": "nTlyFpCG0l8",
+  "title": "Pemerintah Berikan Akses Kemudahan Pembiayaan Rumah",
+  "category": "Perbankan",
+  "program": "Kabar Merah Putih",
+  "summary": "Presiden Prabowo Subianto menghadiri akad massal 71.000 unit KPR rumah subsidi skema FLPP di Perumahan Graha Pesona Lawang, Kabupaten Malang, Jawa Timur, Rabu (23/12/2026).",
+  "takeaway": "Perluasan akses pembiayaan FLPP relevan bagi pembaca ekonomi karena menyangkut likuiditas perbankan dan pergerakan sektor properti."
+ },
+ {
+  "id": "RCnY6DK120Q",
+  "title": "MPR: Kenaikan BBM Berpotensi Picu Gejolak",
+  "category": "Energi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Ketua MPR Eddy Soeparno meminta pemerintah berhati hati mengevaluasi kebijakan harga BBM subsidi untuk 2027, dengan potensi kenaikan sekitar Rp1.000 per liter.",
+  "takeaway": "Rencana penyesuaian harga BBM subsidi berdampak langsung pada inflasi dan daya beli masyarakat sehingga penting dipantau pembaca ekonomi."
+ },
+ {
   "id": "r0FpEWRlJUs",
   "title": "Capaian Positif Kementerian Ekonomi Kreatif Sepanjang 2026",
   "category": "Industri",
@@ -458,29 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Antrean truk logistik menuju Pelabuhan Merak meningkat menjelang pembatasan angkutan barang selama libur Nataru 2026-2027, sehingga petugas menerapkan sistem buka tutup jalan.",
   "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kelancaran arus distribusi barang jelang libur akhir tahun."
- },
- {
-  "id": "aYKuF-q2OCo",
-  "title": "Wapres Andi Amran Rapat Bahas Pembangunan di Wamena",
-  "category": "Makroekonomi",
-  "program": "Kabar Petang",
-  "summary": "Wapres Andi Amran Sulaiman memimpin rapat percepatan pemulihan Wamena, Papua Pegunungan, dengan anggaran Rp796 miliar dan melibatkan Kadin Indonesia untuk pengembangan ekonomi daerah.",
-  "takeaway": "Penting bagi pembaca ekonomi karena menyangkut alokasi anggaran negara dan rencana pengembangan ekonomi daerah bersama Kadin."
- },
- {
-  "id": "NuoEcSRCBss",
-  "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang Resiprokal",
-  "category": "Global",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah Indonesia menandatangani amendemen Perjanjian Perdagangan Resiprokal dengan Amerika Serikat untuk mengamankan kepastian akses pasar ekspor Indonesia ke AS.",
-  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut kepastian akses ekspor Indonesia ke salah satu pasar tujuan dagang terbesarnya."
- },
- {
-  "id": "rl8QcwhXWbE",
-  "title": "Wamen ESDM Luncurkan Kapal Survei Geomarin V",
-  "category": "Energi",
-  "program": "Kabar Merah Putih",
-  "summary": "Wakil Menteri ESDM meresmikan tahap peletakan lunas kapal survei Geomarin V yang akan digunakan untuk eksplorasi sumber daya energi dan mineral di perairan Indonesia.",
-  "takeaway": "Penting bagi sektor energi karena kapal ini mendukung pemetaan potensi energi dan mineral nasional untuk kebutuhan investasi ke depan."
  }
 ];

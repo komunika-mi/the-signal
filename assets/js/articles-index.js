@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "uang-beredar-melambat-ke-8-5-kredit-tumbuh-lebih-kencang",
+  "category": "Moneter",
+  "title": "Uang Beredar [Melambat] ke 8,5%, Kredit Tumbuh Lebih Kencang",
+  "deck": "Bank Indonesia mencatat uang beredar (M2) tumbuh 8,5 persen pada November 2026, melambat dari 9,3 persen di Oktober, sementara kredit perbankan justru naik ke 13,3 persen.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/konpers-bank.jpg",
+  "tags": [
+   "Bank Indonesia",
+   "Uang Beredar",
+   "Kredit Perbankan",
+   "M2"
+  ],
+  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827726.aspx",
+  "sourceLabel": "Bank Indonesia"
+ },
+ {
   "slug": "spin-off-bbri-brins-alihkan-portofolio-syariah-ke-jasindo",
   "category": "Aksi Korporasi",
   "title": "[Spin-off] BBRI: BRINS Alihkan Portofolio Syariah ke Jasindo",
@@ -19,6 +35,23 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_BBRI_E019_4e02be0f-66c5-4401-a7c2-83098dd7337d-20261223084126.pdf",
   "sourceLabel": "IDX"
+ },
+ {
+  "slug": "harga-emas-antam-turun-ke-rp2-430-000-per-gram-jelang-nataru",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Turun] ke Rp2.430.000 per Gram Jelang Nataru",
+  "deck": "Harga emas Antam turun ke Rp2.430.000 per gram pada 23 Desember 2026, jelang libur Natal dan Tahun Baru. Harga buyback ikut melemah ke Rp2.149.000 per gram.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/harga-emas-antam-turun-ke-rp2-430-000-per-gram-jelang-nataru.jpg",
+  "imageV": "mxzklmwo",
+  "tags": [
+   "harga emas antam",
+   "emas antam",
+   "antam",
+   "buyback emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485151-merosot-jelang-nataru-harga-emas-antam-hari-ini-23-desember-2026-jadi-rp2430000-per-gram"
  },
  {
   "slug": "esdm-sebut-69-dari-128-cekungan-migas-ri-belum-dieksplorasi",
@@ -5019,7 +5052,7 @@ var ARTICLES = [
   "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
   "deck": "Bank Indonesia menaikkan suku bunga acuan 25 basis poin menjadi 6,25% untuk menahan pelemahan rupiah dan mengantisipasi lonjakan inflasi pada 2027.",
   "date": "16 Desember 2026",
-  "image": "assets/img/konpers-bank.jpg",
+  "image": "assets/img/koridor-bank-sentral.jpg",
   "tags": [
    "BI-Rate",
    "Suku Bunga",
@@ -6491,39 +6524,6 @@ var ARTICLES = [
    "pemegang saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_KSEI/LK-15122026-1273-00.pdf-0.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pnm-siapkan-program-disabilitas-siap-kerja-2027",
-  "category": "Ketenagakerjaan",
-  "title": "PNM Siapkan Program Disabilitas [Siap Kerja] 2027",
-  "deck": "PNM bersama INDISI memperluas pemberdayaan penyandang disabilitas lewat pelatihan keterampilan, menuju program Disabilitas Siap Kerja pada 2027.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/pnm-siapkan-program-disabilitas-siap-kerja-2027.jpg",
-  "imageV": "mxnmcdck",
-  "tags": [
-   "PNM",
-   "disabilitas",
-   "ketenagakerjaan",
-   "INDISI"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483692-perkuat-kolaborasi-pemberdayaan-disabilitas-pnm-akan-hadirkan-program-siap"
- },
- {
-  "slug": "runs-jual-kantor-pusat-rp13-14-m-rekening-diblokir-pajak",
-  "category": "Aksi Korporasi",
-  "title": "RUNS: [Jual] Kantor Pusat Rp13-14 M, Rekening Diblokir Pajak",
-  "deck": "RUNS menjawab permintaan penjelasan lanjutan Bursa soal rencana penjualan gedung kantor pusat Rp13-14 miliar ke pihak yang diperkenalkan BCA, sembari rekening banknya diblokir otoritas pajak.",
-  "date": "14 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "RUNS",
-   "penjualan kantor pusat",
-   "penyitaan pajak",
-   "BCA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
   "sourceLabel": "IDX"
  }
 ];

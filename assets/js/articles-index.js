@@ -5,6 +5,166 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
+  "category": "Aksi Korporasi",
+  "title": "MMIX: [Klarifikasi] Brookland Berminat Investasi, Pengendali Tak Jual",
+  "deck": "MMIX mengonfirmasi investor asing Brookland Group & Partners baru menjajaki investasi saham, sementara pemegang saham pengendali menyatakan tidak berencana menjual sahamnya.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MMIX",
+   "Brookland Group",
+   "klarifikasi bursa",
+   "investor asing"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MMIX_E023A_2d1496d8-59c2-4ba3-8cd4-15c1b0533e4e-20261223213106.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-ii-disetujui-98-3",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Restrukturisasi] Sukuk II Disetujui 98,3%",
+  "deck": "Pemegang Sukuk Mudharabah II WIKA Tahap I 2021 menyetujui restrukturisasi dengan 98,32% suara, jatuh tempo mundur ke 30 Desember 2036.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "restrukturisasi utang",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_15978856-f208-4d25-83bf-564843b55bfa-20261223212203.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-21-desember-jatuh-tempo-sukuk-ii-mundur-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Jatuh Tempo] Sukuk II Mundur ke 2036",
+  "deck": "RUPSU Sukuk II Tahap II WIKA setujui jatuh tempo mundur ke 30 Desember 2036, kupon turun jadi 5 persen, menyusul gagal bayar bagi hasil.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "restrukturisasi",
+   "sukuk"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_0e3bb00f-f1fd-418d-8d71-30da7e943c33-20261223212154.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-iii-disetujui-87",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Restrukturisasi] Sukuk III Disetujui 87%",
+  "deck": "RUPSU Sukuk Mudharabah III WIKA Tahap I 2022 menyetujui restrukturisasi dengan 86,97 persen suara setuju: jatuh tempo mundur ke 30 Desember 2036, kupon turun jadi 5 persen per tahun.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "sukuk",
+   "restrukturisasi utang",
+   "RUPSU"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_95527726-f3b0-4c0d-be65-82ea2267385e-20261223212142.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pemeringkatan-wika-pefindo-turunkan-3-seri-obligasi-ke-idd",
+  "category": "Aksi Korporasi",
+  "title": "Pemeringkatan WIKA: PEFINDO Turunkan 3 Seri Obligasi ke [idD]",
+  "deck": "PEFINDO menurunkan peringkat tiga seri Obligasi I Tahap I WIKA senilai Rp1,4 triliun dari idCCC ke idD, menyusul gagal bayar kupon jatuh tempo 18 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "pemeringkatan",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E030_9bedc834-207c-4b2d-9408-75df72376514-20261223212122.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-material-wika-jual-saham-bib-ke-ap-indonesia-iiac",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material WIKA: [Jual] Saham BIB ke AP Indonesia, IIAC",
+  "deck": "WIKA melepas seluruh 13,91% sahamnya di PT Bandara Internasional Batam senilai Rp119,09 miliar kepada AP Indonesia dan Incheon International Airport Corporation, efektif 21 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WIKA",
+   "divestasi",
+   "restrukturisasi",
+   "BUMN"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E025B_61751329-8ad1-47dd-a7f5-122ce590bf43-20261223212108.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dfam-akta-perdamaian-kso-tiga-putra-wajib-bayar-rp32-97-m",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Akta Perdamaian KSO, Tiga Putra [Wajib] Bayar Rp32,97 M",
+  "deck": "Entitas anak DFAM, Dafam Maju Bersama, berdamai dengan Tiga Putra Rahma Perkasa soal sengketa proyek KSO, dengan kewajiban bayar Rp32,97 miliar paling lambat 31 Desember 2026.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "DFAM",
+   "KSO",
+   "akta perdamaian",
+   "sengketa hukum"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DFAM_E019_67b77da8-9e66-4e11-9e0e-36be90c28588-20261223211840.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "abba-umumkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ABBA Umumkan Dematerialisasi Saham: [Warkat] Tenggat 6 Mei 2030",
+  "deck": "Mahaka Media (ABBA) mengumumkan pelaksanaan dematerialisasi saham sesuai POJK 9/2025; pemegang saham bentuk fisik wajib konversi sebelum 6 Mei 2030.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ABBA",
+   "Mahaka Media",
+   "dematerialisasi saham",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ABBA_E019_a3934f06-5e1a-448d-9a6d-f29e75304ca3-20261223205845.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "udng-jelaskan-harga-anjlok-20-5-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "UDNG Jelaskan Harga Anjlok 20,5%: [Tak Ada] Fakta Material",
+  "deck": "Saham UDNG turun kumulatif 20,5% dari Rp200 ke Rp159 pada 15-18 Desember 2026. Perseroan menyatakan tak ada informasi material atau rencana aksi korporasi di baliknya.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "UDNG",
+   "Agro Bahari Nusantara",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_UDNG_E023A_d0116e1b-b803-4a94-b384-83234a3d8661-20261223205213.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "public-expose-csmi-30-desember-ekuitas-turun-27-2",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] CSMI 30 Desember: Ekuitas Turun 27,2%",
+  "deck": "Paparan publik tahunan CSMI digelar 30 Desember 2026 di Jakarta, menampilkan ekuitas yang turun 27,2% akibat rugi berjalan dan rencana pelunasan pinjaman ke pihak berelasi akhir 2027.",
+  "date": "23 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CSMI",
+   "Public Expose",
+   "Cipta Selera Murni",
+   "NWS Chicken"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CSMI_E003_5a27823b-0a4a-4ca9-b24b-b253c1335601-20261223194845.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
   "category": "Bisnis",
   "title": "RI-Tiongkok Teken Protokol Ekspor Durian [Segar] Utuh",
@@ -6269,15 +6429,15 @@ var ARTICLES = [
  {
   "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
   "category": "Aksi Korporasi",
-  "title": "AWAN Public Expose 21 Desember: [Cloud] Topang Laba Rp2,2 M",
-  "deck": "Materi public expose AWAN menunjukkan laba bersih kembali positif Rp2,2 miliar pada sembilan bulan 2026, ditopang bisnis cloud Eranyacloud yang tumbuh dan mulai untung.",
+  "title": "Public Expose AWAN 21 Desember: [Awanpod.ai] Target Kuartal I 2027",
+  "deck": "Laporan hasil Public Expose AWAN mengungkap proyek pusat data Era Global Data masih tahap riset dan kajian pendanaan, sementara Awanpod.ai ditargetkan meluncur kuartal I 2027.",
   "date": "15 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "AWAN",
-   "Eranyacloud",
    "Public Expose",
-   "Data Center"
+   "Eranyacloud",
+   "Era Global Data"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_AWAN_E003_645caf89-0f86-4108-a0e6-dedd09e6e28e-20261215212746.pdf",
   "sourceLabel": "IDX"
@@ -6364,166 +6524,6 @@ var ARTICLES = [
    "capex"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GTSI_E023A_70d572e2-b8c8-433c-b807-0ccb5e63b433-20261215194550.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bmas-terima-pinjaman-afiliasi-us-4-juta-dari-kbank",
-  "category": "Aksi Korporasi",
-  "title": "BMAS Terima [Pinjaman] Afiliasi US$4 Juta dari KBank",
-  "deck": "BMAS menerima pinjaman bilateral US$4 juta dari pengendali utamanya, KasikornBank, untuk menopang likuiditas jangka pendek.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BMAS",
-   "transaksi afiliasi",
-   "KasikornBank",
-   "pinjaman bilateral"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BMAS_E025A_93332dc2-78cc-41d8-88d7-f85c1ceb8d1f-20261215194345.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-buva-rp150-miliar-suntik-modal-ke-blv",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BUVA Rp150 Miliar: [Suntik Modal] ke BLV",
-  "deck": "BUVA menambah modal disetor anak usaha PT Bukit Lagoi Villa Rp150 miliar, kepemilikannya naik tipis jadi 99,96%.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "transaksi afiliasi",
-   "BLV",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_eb4bb549-b145-40ed-97ff-8d5015a58609-20261215194244.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-buva-rp390-34-miliar-suntik-modal-ke-bpp",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BUVA Rp390,34 Miliar: [Suntik Modal] ke BPP",
-  "deck": "BUVA menyuntik modal Rp390,34 miliar ke anak usaha BPP, menambah saham BUVA di sana dari 478,8 juta menjadi 869,2 juta lembar.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "transaksi afiliasi",
-   "penyertaan modal",
-   "anak usaha"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_cf46af5e-2f37-4870-b17b-ab16b5038831-20261215194232.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "transaksi-afiliasi-buva-rp227-08-miliar-suntik-modal-ke-bbp",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BUVA Rp227,08 Miliar: [Suntik Modal] ke BBP",
-  "deck": "BUVA menambah modal disetor di anak usahanya, PT Bukit Bali Permai, senilai Rp227,08 miliar pada 11 Desember 2026, bagian dari rangkaian suntikan serupa ke beberapa entitas anak sepekan terakhir.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BUVA",
-   "transaksi afiliasi",
-   "Bukit Bali Permai",
-   "penambahan modal"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUVA_E025A_843e90ce-4d58-4f52-9581-db973fbb3436-20261215194221.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "paparan-publik-dkhh-18-desember-marjin-usaha-ke-8-6",
-  "category": "Aksi Korporasi",
-  "title": "Paparan Publik DKHH 18 Desember: [Dividen] Belum Ditetapkan",
-  "deck": "Dalam sesi tanya jawab Paparan Publik 18 Desember 2026, manajemen DKHH menyatakan belum menetapkan kebijakan dividen untuk tahun depan, kemungkinan baru diputuskan di RUPS Tahunan.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DKHH",
-   "Paparan Publik",
-   "Dividen",
-   "Rumah Sakit"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_DKHH_E003_c214f26b-a02a-420d-95a3-551180aa74df-20261215192603.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bnbr-private-placement-26-3-miliar-saham-rupslb-22-jan-2027",
-  "category": "Aksi Korporasi",
-  "title": "BNBR Private Placement [26,3 Miliar Saham]: RUPSLB 22 Jan 2027",
-  "deck": "BNBR berencana private placement maksimal 26,33 miliar saham, dilusi 9,09%, untuk mendanai proyek listrik dari sampah di Surabaya. RUPSLB digelar 22 Januari 2027.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BNBR",
-   "Private Placement",
-   "PMTHMETD",
-   "RUPSLB"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BNBR_E0X1_c39ce7c0-dcdd-4639-a84c-72e0555c6beb-20261215191415.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lelang-aset-wsbp-29-set-cetakan-terjual-rp794-8-juta",
-  "category": "Aksi Korporasi",
-  "title": "Lelang Aset WSBP: 29 Set Cetakan [Terjual] Rp794,8 Juta",
-  "deck": "WSBP melepas 29 set cetakan beton non-produktif di Plant Cibitung lewat lelang KPKNL Bekasi, laku Rp794,8 juta, jauh di atas harga limit Rp344,8 juta.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WSBP",
-   "lelang aset",
-   "Waskita Beton Precast",
-   "aset non-produktif"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_WSBP_E019_ded1456c-8c7e-4815-bf6b-fb3cf4ee1ab1-20261215190402.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "msti-komisaris-lepas-99-juta-saham-ke-dua-direktur-kendali-tetap",
-  "category": "Aksi Korporasi",
-  "title": "MSTI: Komisaris [Lepas] 99 Juta Saham ke Dua Direktur, Kendali Tetap",
-  "deck": "Komisaris Jupri Wijaya melepas 99 juta saham MSTI ke dua direktur di harga Rp1.075 per saham, kepemilikan gabungan kelompok pengendali tetap 84,98 persen.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MSTI",
-   "Kepemilikan Saham",
-   "Pemegang Saham Pengendali",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_MSTI_E019_ec0a3d38-d2b5-4691-94bc-ca321d2c8e9e-20261215181105.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "kppu-lanjutkan-perkara-benang-bedah-covidien-ke-tahap-lanjutan",
-  "category": "Bisnis",
-  "title": "KPPU Lanjutkan Perkara Benang Bedah Covidien ke Tahap [Lanjutan]",
-  "deck": "Empat perusahaan Terlapor membantah dugaan pelanggaran persaingan usaha soal distribusi benang bedah Covidien; KPPU lanjutkan perkara ke Pemeriksaan Lanjutan.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/rumah-subsidi.jpg",
-  "tags": [
-   "KPPU",
-   "Persaingan Usaha",
-   "Covidien",
-   "Alat Kesehatan"
-  ],
-  "sourceUrl": "https://kppu.go.id/berita/empat-perusahaan-bantah-dugaan-pelanggaran-dalam-perkara-distribusi-benang-bedah-covidien",
-  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
- },
- {
-  "slug": "kontrak-baru-ptpp-rp4-19-triliun-jargas-520-745-rumah-tangga",
-  "category": "Aksi Korporasi",
-  "title": "Kontrak Baru PTPP Rp4,19 Triliun: [Jargas] 520.745 Rumah Tangga",
-  "deck": "PTPP menangkan kontrak jaringan gas rumah tangga dari Ditjen Migas ESDM senilai Rp4,19 triliun, melayani 520.745 sambungan di empat kabupaten.",
-  "date": "15 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PTPP",
-   "kontrak baru",
-   "jaringan gas bumi",
-   "konstruksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_PTPP_E019_3fd220c7-e5b5-4788-b071-5512974373e9-20261215175555.pdf",
   "sourceLabel": "IDX"
  }
 ];

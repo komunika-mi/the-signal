@@ -3,6 +3,367 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "mmix-klarifikasi-brookland-berminat-investasi-pengendali-tak-jual",
+  "category": "Aksi Korporasi",
+  "title": "MMIX: [Klarifikasi] Brookland Berminat Investasi, Pengendali Tak Jual",
+  "deck": "MMIX mengonfirmasi investor asing Brookland Group & Partners baru menjajaki investasi saham, sementara pemegang saham pengendali menyatakan tidak berencana menjual sahamnya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:31:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_MMIX_E023A_2d1496d8-59c2-4ba3-8cd4-15c1b0533e4e-20261223213106.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MMIX",
+  "tags": [
+   "MMIX",
+   "Brookland Group",
+   "klarifikasi bursa",
+   "investor asing"
+  ],
+  "body": [
+   "PT Multi Medika Internasional Tbk (MMIX) menjawab permintaan penjelasan dari Bursa Efek Indonesia terkait pemberitaan media mengenai ketertarikan Brookland Group & Partners Limited untuk berinvestasi di saham perseroan, yang sebelumnya diberitakan Pasardana.id dan EmitenNews.com pada 9 Desember 2026. Dalam surat bernomor 057/MMI-CORP/XII/2026 tertanggal 23 Desember 2026, perseroan mengonfirmasi bahwa Brookland memang telah menyampaikan minatnya, tetapi menegaskan proses itu masih berada pada tahap rencana dan penjajakan, belum ada realisasi transaksi apa pun.",
+   "Menjawab pertanyaan kedua dari Bursa soal rencana pemegang saham utama dan pengendali, perseroan menyatakan telah memperoleh konfirmasi langsung dari pemegang saham pengendali bahwa mereka tidak berencana menjual atau mengalihkan saham Perseroan sehubungan dengan pemberitaan tersebut. Perseroan menambahkan, keputusan investasi dan pembelian saham oleh Brookland, apabila nanti benar dilaksanakan, sepenuhnya menjadi keputusan investor yang bersangkutan dengan tetap tunduk pada aturan pasar modal yang berlaku.",
+   "Perseroan juga menegaskan tidak ada informasi atau kejadian material lain yang belum diungkapkan ke publik dan dapat memengaruhi kelangsungan usaha maupun harga sahamnya, selain yang sudah disampaikan ke Otoritas Jasa Keuangan dan Bursa Efek Indonesia. Surat tanggapan ini merujuk pada surat permintaan penjelasan BEI No. S-16010/BEI.PP1/12-2026 tertanggal 22 Desember 2026, dan ditandatangani oleh Hillary Josephine selaku Sekretaris Perusahaan."
+  ],
+  "fotoAdegan": "Warehouse staff unloading boxes of medical supplies from a van at a logistics dock, overcast daylight",
+  "takeaway": "Penjelasan ini netral bagi fundamental MMIX karena isinya baru sebatas konfirmasi adanya minat, tanpa angka transaksi, harga, atau jumlah saham yang disepakati dengan Brookland. Pos yang berpotensi tersentuh kalau investasi ini kelak benar terealisasi adalah jumlah saham beredar dan peta pemegang saham pengendali, sebab masuknya investor baru dalam jumlah besar bisa mengubah komposisi kepemilikan dan hak suara di perseroan, yang pada gilirannya bisa mempengaruhi laba per saham jika disertai penerbitan saham baru. Yang perlu dipantau selanjutnya adalah apakah Brookland benar-benar merealisasikan rencananya, sebab begitu ada kesepakatan definitif, perseroan wajib membuka rinciannya ke bursa, termasuk harga dan jumlah saham yang dibeli.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-ii-disetujui-98-3",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Restrukturisasi] Sukuk II Disetujui 98,3%",
+  "deck": "Pemegang Sukuk Mudharabah II WIKA Tahap I 2021 menyetujui restrukturisasi dengan 98,32% suara, jatuh tempo mundur ke 30 Desember 2036.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:22:02",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_15978856-f208-4d25-83bf-564843b55bfa-20261223212203.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "restrukturisasi utang",
+   "sukuk",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk menggelar Rapat Umum Pemegang Sukuk (RUPSU) atas Sukuk Mudharabah Berkelanjutan II Tahap I Tahun 2021 pada Senin, 21 Desember 2026, untuk membahas gagal bayar sejumlah kewajiban sekaligus mengajukan usulan restrukturisasi. Rapat dihadiri pemegang sukuk yang mewakili Rp417,5 miliar suara atau 98,351 persen dari total sukuk beredar senilai Rp424,5 miliar, sehingga kuorum terpenuhi. Hasil pemungutan suara tertulis menunjukkan 410,5 miliar suara atau 98,323 persen setuju atas penjelasan dan usulan WIKA, sementara 7 miliar suara atau 1,677 persen menolak, tanpa ada suara abstain.",
+   "Rapat ini membahas tiga kewajiban yang gagal dipenuhi WIKA, yaitu pembayaran bagi hasil ke-20 Seri B dan Seri C yang jatuh tempo 8 September 2026, bagi hasil ke-21 Seri C yang jatuh tempo 8 Desember 2026, dan pengembalian pokok dana sukuk Seri B yang jatuh tempo 8 September 2026. Pemegang sukuk menyetujui perubahan jatuh tempo Seri B yang semula 8 September 2026 dan Seri C yang semula 8 September 2028, menjadi sama-sama mundur ke 30 Desember 2036. Imbal hasil tahunan yang ditawarkan sejak pembayaran ke-20 hingga jatuh tempo juga dipangkas, dari 8,55 persen menjadi 5 persen untuk Seri B, dan dari 9,25 persen menjadi 5 persen untuk Seri C. Pembayaran bagi hasil ke-20 dan ke-21 yang tertunda itu, ditambah kompensasi keterlambatan senilai total sekitar Rp233,4 juta, dijadwalkan dibayarkan pada 25 Januari 2027.",
+   "Perjanjian perwaliamanatan sukuk ini juga diubah untuk menambah syarat keuangan baru bagi WIKA, yaitu menjaga rasio aset lancar terhadap liabilitas lancar minimal 100 persen mulai tahun buku yang berakhir 31 Desember 2030, mempertahankan ekuitas tetap positif, serta menjaga rasio utang berbunga terhadap ekuitas di bawah 6,5 kali. Keputusan ini melanjutkan rangkaian restrukturisasi utang sukuk dan obligasi WIKA yang sebelumnya juga menyentuh tahap dan seri lain."
+  ],
+  "fotoAdegan": "Workers in hard hats inspecting rebar and scaffolding at a large construction site, overcast afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi WIKA, karena RUPSU ini resmi mengonfirmasi gagal bayar atas tiga kewajiban sukuk dan memaksa restrukturisasi atas pokok utang Rp417,5 miliar, dengan jatuh tempo yang semula 2026 dan 2028 mundur sampai 2036. Yang tersentuh adalah arus kas jangka pendek, karena pembayaran bagi hasil yang macet ditunda ke Januari 2027, sekaligus beban bunga jangka panjang, karena imbal hasil yang ditawarkan dipangkas dari kisaran 8,55-9,25 persen menjadi 5 persen begitu tenornya diperpanjang. Perjanjian juga menambah syarat baru soal rasio utang berbunga terhadap ekuitas di bawah 6,5 kali, yang jadi acuan pasar untuk menilai seberapa berat beban utang WIKA dibanding modal sendiri. Yang perlu dipantau berikutnya adalah realisasi pembayaran bagi hasil tertunda dan kompensasi keterlambatan pada 25 Januari 2027, karena itu jadi ujian pertama apakah WIKA mampu memenuhi jadwal baru yang baru saja disepakati.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPSU atas Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap I Tahun 2021",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bagi hasil tertunda dan kompensasi keterlambatan"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku syarat rasio aset lancar minimal 100%"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Sukuk Mudharabah II Tahap I Seri B dan C"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-wika-21-desember-jatuh-tempo-sukuk-ii-mundur-ke-2036",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Jatuh Tempo] Sukuk II Mundur ke 2036",
+  "deck": "RUPSU Sukuk II Tahap II WIKA setujui jatuh tempo mundur ke 30 Desember 2036, kupon turun jadi 5 persen, menyusul gagal bayar bagi hasil.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:21:52",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_0e3bb00f-f1fd-418d-8d71-30da7e943c33-20261223212154.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "RUPSU",
+   "restrukturisasi",
+   "sukuk"
+  ],
+  "body": [
+   "Rapat Umum Pemegang Sukuk (RUPSU) atas Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap II Tahun 2022 digelar Senin, 21 Desember 2026, di WIKA Tower 2, Jakarta. Pemegang sukuk yang hadir mewakili Rp709,2 miliar suara atau 94,56 persen dari total sukuk beredar senilai Rp750 miliar, sehingga kuorum rapat terpenuhi. Dalam pemungutan suara tertulis, 694,2 miliar suara atau 97,885 persen menyetujui penjelasan dan usulan restrukturisasi yang diajukan PT Wijaya Karya (Persero) Tbk, sementara 15 miliar suara atau 2,115 persen menolak, dan tidak ada suara abstain.",
+   "Usulan yang disetujui mengubah jatuh tempo ketiga seri sukuk ini. Seri A dan Seri B yang semula jatuh tempo 18 Februari 2027, serta Seri C yang semula jatuh tempo 18 Februari 2029, kini sama-sama mundur menjadi 30 Desember 2036. Jadwal pembayaran pendapatan bagi hasil turut bergeser dari setiap tanggal 18 Februari, Mei, Agustus, dan November menjadi setiap 30 Maret, Juni, September, dan Desember mulai 1 Januari 2027. Besaran indikasi pendapatan bagi hasil juga dipangkas menjadi 5 persen per tahun untuk periode setelah pembayaran ke-14 Seri A serta ke-18 Seri B dan Seri C, turun dari sebelumnya masing-masing 6,5 persen, 7,75 persen, dan 8,3 persen per tahun.",
+   "Tunggakan yang sudah terjadi, yaitu pembayaran bagi hasil ke-14 dan ke-15 Seri A serta ke-18 dan ke-19 Seri B dan C yang jatuh tempo masing-masing 18 Agustus dan 18 November 2026, dijadwalkan ulang untuk dibayar bersama pada 25 Januari 2027. WIKA juga wajib membayar kompensasi keterlambatan sebesar Rp18,4 juta untuk tunggakan 123 hari dan Rp1,24 juta untuk tunggakan 33 hari. Perjanjian perwaliamanatan turut diubah dengan menambahkan syarat keuangan baru mulai tahun buku yang berakhir 31 Desember 2030: rasio aset lancar terhadap liabilitas lancar minimal 100 persen, ekuitas wajib tetap positif, dan rasio utang berbunga terhadap ekuitas di bawah 6,5 kali. RUPSU dihadiri PT Bank Mega Tbk selaku wali amanat, serta Direktur Keuangan WIKA Mulyadi, Senior Vice President Finance Division Farid Nur Aidy, dan konsultan dari PT Perusahaan Pengelola Aset (Persero), Sadono Iswahyudi."
+  ],
+  "fotoAdegan": "Construction workers in hard hats inspecting steel rebar structures at a high-rise building site, late afternoon light",
+  "takeaway": "Laporan ini condong negatif bagi WIKA karena resmi mengonfirmasi ulang gagal bayar empat kewajiban bagi hasil sukuk sekaligus memaksa perpanjangan jatuh tempo utang hampir sepuluh tahun, ke 2036, meski kuponnya dipangkas. Perubahan ini menyentuh arus kas dan beban bunga WIKA: arus kas jangka pendek sedikit terbantu karena kewajiban bayar bunga digeser ke 2027 dan seterusnya, tapi utang yang sama kini tercatat lebih lama di buku perusahaan, walau tarifnya turun dari kisaran 6,5 sampai 8,3 persen menjadi 5 persen per tahun untuk periode setelahnya. Yang perlu dipantau berikutnya adalah realisasi pembayaran gabungan pada 25 Januari 2027, yang mencakup dua kali bagi hasil tertunda plus kompensasi keterlambatan, serta penerbitan Addendum III yang akan menetapkan nisbah bagi hasil final oleh Tim Ahli Syariah bersama WIKA.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPSU atas Sukuk Mudharabah Berkelanjutan II Wijaya Karya Tahap II Tahun 2022",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPSU Sukuk Mudharabah II WIKA Tahap II 2022 digelar"
+   },
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bagi hasil tertunda dan kompensasi keterlambatan"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku syarat rasio lancar minimal 100 persen"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Sukuk Mudharabah II WIKA Tahap II 2022"
+   }
+  ]
+ },
+ {
+  "slug": "rupsu-wika-21-desember-restrukturisasi-sukuk-iii-disetujui-87",
+  "category": "Aksi Korporasi",
+  "title": "RUPSU WIKA 21 Desember: [Restrukturisasi] Sukuk III Disetujui 87%",
+  "deck": "RUPSU Sukuk Mudharabah III WIKA Tahap I 2022 menyetujui restrukturisasi dengan 86,97 persen suara setuju: jatuh tempo mundur ke 30 Desember 2036, kupon turun jadi 5 persen per tahun.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:21:40",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E019_95527726-f3b0-4c0d-be65-82ea2267385e-20261223212142.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "sukuk",
+   "restrukturisasi utang",
+   "RUPSU"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk (WIKA) menggelar Rapat Umum Pemegang Sukuk (RUPSU) untuk Sukuk Mudharabah Berkelanjutan III Tahap I Tahun 2022 pada Senin, 21 Desember 2026, di WIKA Tower 2, Jakarta. Rapat yang dihadiri wali amanat PT Bank Mega Tbk ini membahas kegagalan WIKA membayar pendapatan bagi hasil ke-14 dan ke-15 Seri A serta ke-15 dan ke-16 Seri B dan Seri C, yang jatuh tempo masing-masing pada 3 Agustus dan 3 November 2026. Rapat dihadiri pemegang sukuk yang mewakili Rp238 miliar dari total Rp281,815 miliar sukuk yang beredar, atau 84,453 persen, sehingga kuorum terpenuhi. WIKA diwakili oleh Direktur Keuangan Mulyadi dan Senior Vice President Finance Division Farid Nur Aidy.",
+   "Dalam pemungutan suara tertulis, 207 miliar suara atau 86,975 persen pemegang sukuk menyetujui penjelasan dan usulan restrukturisasi WIKA, sementara 31 miliar suara atau 13,025 persen menolak, tanpa suara abstain. Dengan persetujuan itu, jatuh tempo Sukuk Seri A dan Seri B yang semula 3 November 2027 serta Seri C yang semula 3 November 2029 sama-sama diundur menjadi 30 Desember 2036. Imbal hasil yang ditawarkan juga dipangkas, dari kisaran 9,9 persen hingga 10,9 persen per tahun menjadi 5 persen per tahun untuk pembayaran bagi hasil berikutnya, dan jadwal pembayaran yang semula setiap 3 Februari, Mei, Agustus, dan November diubah menjadi setiap 30 Maret, Juni, September, dan Desember.",
+   "Pembayaran bagi hasil yang sempat tertunda itu dijadwalkan dibayar pada 25 Januari 2027, bersama kompensasi keterlambatan sebesar Rp11,14 juta untuk tunggakan 138 hari dan Rp680.000 untuk tunggakan 48 hari. RUPSU juga menyetujui perubahan sejumlah rasio keuangan yang wajib dijaga WIKA, yakni rasio lancar minimal 100 persen mulai tahun buku 2030, ekuitas yang harus tetap positif, dan rasio utang berbunga terhadap ekuitas di bawah 6,5 kali."
+  ],
+  "fotoAdegan": "Construction cranes and steel beams at a large infrastructure site in Jakarta, workers in safety vests at dusk.",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena ini tranche sukuk ketiga yang terbukti gagal bayar dan harus direstrukturisasi hanya dalam sebulan terakhir, menambah daftar utang WIKA yang jatuh temponya mundur sampai 2036. Yang tersentuh adalah beban bunga dan utang berbunga perusahaan: kupon yang dipangkas dari sekitar 10 persen jadi 5 persen meringankan beban bunga tahunan ke depan, tapi jatuh tempo yang molor hampir sembilan tahun membuat utang ini menggantung lebih lama di neraca, dan batas rasio utang berbunga dibanding ekuitas (gearing ratio) kini dilonggarkan sampai 6,5 kali, tanda WIKA butuh ruang lebih lebar supaya tidak dianggap melanggar perjanjian. Yang perlu dipantau adalah apakah WIKA benar-benar membayar tunggakan bagi hasil dan denda keterlambatan sekitar Rp11,8 juta pada 25 Januari 2027 sesuai jadwal baru ini, karena rentetan gagal bayar WIKA pada sukuk dan obligasi lain belakangan ini membuat kepatuhan pada tanggal tersebut jadi ujian berikutnya.",
+  "sentimen": "negatif",
+  "peristiwa": "rupo",
+  "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Ringkasan Risalah RUPSU atas Sukuk Mudharabah Berkelanjutan III Wijaya Karya Tahap I Tahun 2022",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-25",
+    "acara": "Pembayaran bagi hasil tertunda dan kompensasi keterlambatan sukuk"
+   },
+   {
+    "tanggal": "2030-12-31",
+    "acara": "Mulai berlaku kewajiban rasio lancar minimal 100 persen"
+   },
+   {
+    "tanggal": "2036-12-30",
+    "acara": "Jatuh tempo baru Sukuk Mudharabah III WIKA Seri A, B, dan C"
+   }
+  ]
+ },
+ {
+  "slug": "pemeringkatan-wika-pefindo-turunkan-3-seri-obligasi-ke-idd",
+  "category": "Aksi Korporasi",
+  "title": "Pemeringkatan WIKA: PEFINDO Turunkan 3 Seri Obligasi ke [idD]",
+  "deck": "PEFINDO menurunkan peringkat tiga seri Obligasi I Tahap I WIKA senilai Rp1,4 triliun dari idCCC ke idD, menyusul gagal bayar kupon jatuh tempo 18 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:21:19",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E030_9bedc834-207c-4b2d-9408-75df72376514-20261223212122.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "pemeringkatan",
+   "obligasi",
+   "gagal bayar"
+  ],
+  "body": [
+   "PT Pemeringkat Efek Indonesia (PEFINDO) menurunkan peringkat tiga seri Obligasi Berkelanjutan I Tahap I milik PT Wijaya Karya (Persero) Tbk, yaitu WIKA01ACN1 (Rp231 miliar), WIKA01BCN1 (Rp429 miliar), dan WIKA01CCN1 (Rp740 miliar), dari idCCC menjadi idD. Total pokok ketiga seri ini Rp1,4 triliun. Peringkat baru berlaku sejak 18 Desember 2026 hingga 1 Juli 2027. Menurut surat Corporate Secretary WIKA, Ngatemin, penurunan ini merupakan hasil pemantauan khusus PEFINDO yang menindaklanjuti penangguhan pembayaran pokok dan kupon atas obligasi tersebut yang jatuh tempo 18 Desember 2026, sebagaimana sudah diumumkan WIKA sejak 30 Oktober 2026.",
+   "Selain tiga seri itu, PEFINDO juga menegaskan ulang peringkat idD untuk 24 seri obligasi dan sukuk WIKA lainnya, yang sudah berstatus idD sejak sebelumnya dan tidak berubah pada pemeringkatan kali ini. Dengan demikian, seluruh 27 seri surat utang WIKA yang diperingkat PEFINDO, mencakup obligasi berkelanjutan I, II, dan III serta sukuk mudharabah berkelanjutan I, II, dan III dengan total pokok sekitar Rp10,3 triliun, kini berstatus idD, peringkat terendah yang menandakan gagal bayar.",
+   "Dokumen ini juga melaporkan bahwa WIKA telah menggelar Rapat Umum Pemegang Obligasi (RUPO) dan Rapat Umum Pemegang Sukuk (RUPSU) atas enam perjanjian perwaliamanatan pada 21-22 Desember 2026. Agendanya meliputi penjadwalan ulang pembayaran kupon atau bagi hasil kuartal III dan IV 2026 menjadi dibayar sekaligus dengan tingkat kupon yang disesuaikan menjadi 5 persen per tahun, penyesuaian jadwal pembayaran pokok, perubahan rasio keuangan, serta penambahan pembatasan terkait rencana divestasi perseroan. Seluruh agenda tersebut telah mencapai kuorum persetujuan pemegang obligasi dan sukuk. WIKA menyebut akan melanjutkan pembahasan pada RUPO/RUPSU berikutnya tanggal 30 Desember 2026 untuk mencapai kesepakatan komprehensif atas seluruh obligasi dan sukuknya."
+  ],
+  "fotoAdegan": "Construction workers walking across a large infrastructure bridge project site, cranes and steel beams, overcast afternoon light",
+  "takeaway": "Laporan ini negatif bagi WIKA, karena lembaga pemeringkat resmi menurunkan tiga seri obligasinya ke status gagal bayar dan sekaligus menegaskan 24 seri surat utang lain perseroan, senilai total sekitar Rp10,3 triliun, juga sudah berstatus sama. Peringkat utang yang anjlok ke idD berarti lembaga pemeringkat menilai perusahaan tidak mampu membayar kewajiban tepat waktu, sehingga biaya bunga untuk pinjaman baru akan jauh lebih mahal dan akses WIKA ke pembiayaan segar dari pasar modal makin sempit. Pelaku pasar juga mencermati rating ini karena bisa memicu klausul gagal bayar silang pada utang-utang lain perseroan yang belum masuk restrukturisasi. Yang perlu dipantau selanjutnya adalah RUPO dan RUPSU lanjutan pada 30 Desember 2026, yang menurut dokumen ini ditujukan untuk mencapai kesepakatan komprehensif atas seluruh obligasi dan sukuk WIKA, bukan hanya enam perjanjian yang sudah disepakati pada 21-22 Desember.",
+  "sentimen": "negatif",
+  "judulIdx": "Pemeringkatan Karena Terdapat Fakta Material",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-18",
+    "acara": "Jatuh tempo kupon dan pokok Obligasi I Tahap I yang pembayarannya ditangguhkan"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "RUPO dan RUPSU menyetujui restrukturisasi enam perjanjian perwaliamanatan"
+   },
+   {
+    "tanggal": "2026-12-30",
+    "acara": "RUPO/RUPSU lanjutan untuk kesepakatan komprehensif seluruh obligasi dan sukuk WIKA"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-material-wika-jual-saham-bib-ke-ap-indonesia-iiac",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Material WIKA: [Jual] Saham BIB ke AP Indonesia, IIAC",
+  "deck": "WIKA melepas seluruh 13,91% sahamnya di PT Bandara Internasional Batam senilai Rp119,09 miliar kepada AP Indonesia dan Incheon International Airport Corporation, efektif 21 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:21:06",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_WIKA_E025B_61751329-8ad1-47dd-a7f5-122ce590bf43-20261223212108.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WIKA",
+  "tags": [
+   "WIKA",
+   "divestasi",
+   "restrukturisasi",
+   "BUMN"
+  ],
+  "body": [
+   "PT Wijaya Karya (Persero) Tbk (WIKA) resmi melepas seluruh kepemilikannya di PT Bandara Internasional Batam (BIB) sebanyak 110.469.610 lembar saham atau 13,91 persen, efektif 21 Desember 2026. Saham itu dijual dengan harga Rp1.078 per lembar, terbagi menjadi 70.761.475 lembar atau 8,91 persen ke PT Angkasa Pura Indonesia (Persero) senilai Rp76,28 miliar, dan 39.708.135 lembar atau 5 persen ke Incheon International Airport Corporation (IIAC) senilai Rp42,81 miliar. Total nilai transaksi mencapai Rp119,09 miliar, mengikuti perjanjian jual beli bersyarat yang sudah diteken WIKA dengan kedua pembeli sejak 23 Oktober 2026.",
+   "Nilai transaksi ini setara 42,49 persen dari ekuitas WIKA per 30 April 2026 yang hanya sebesar Rp280,29 miliar, sehingga masuk kategori transaksi material menurut aturan OJK karena melebihi 20 persen ekuitas. Transaksi dengan Angkasa Pura Indonesia juga tergolong transaksi afiliasi karena keduanya sama-sama perusahaan negara, meski bukan transaksi benturan kepentingan. Karena penjualan ini adalah bagian dari program restrukturisasi aset (asset recycling) yang sudah disetujui RUPS Luar Biasa pada Oktober 2023 dan diarahkan ulang oleh PT Danantara Asset Management selaku pemegang saham mayoritas WIKA, perseroan tidak lagi wajib meminta persetujuan RUPS baru maupun menggunakan jasa penilai independen. Meski begitu, WIKA tetap meminta pendapat kewajaran dari KJPP Doli Siregar & Rekan, yang menyimpulkan harga jual tersebut wajar karena hanya terpaut 0,40 persen atau Rp478,24 juta dari perhitungan nilai pasarnya.",
+   "Dana hasil penjualan akan dipakai untuk mempercepat pelunasan utang tranche A serta mendukung restrukturisasi obligasi dan sukuk sesuai Master Restructuring Agreement WIKA dengan para krediturnya. Dalam proyeksi laporan keuangan proforma, kas perseroan bertambah Rp119,09 miliar dari penjualan saham tersebut, namun langsung berkurang dengan jumlah yang sama untuk melunasi pinjaman jangka panjang. Ekuitas WIKA hanya naik tipis sebesar Rp86,24 juta, selisih antara harga jual dengan nilai buku investasi BIB. WIKA sebelumnya sudah mencatat uang muka sebesar Rp4,58 miliar dari rencana transaksi ini, sehingga sisa harga saham yang masih harus dibayar oleh kedua pembeli adalah Rp114,51 miliar."
+  ],
+  "fotoAdegan": "Ground crew and baggage carts working near a parked airplane on an airport tarmac in Indonesia under overcast sky",
+  "takeaway": "Laporan ini netral bagi WIKA, karena transaksi ini hanya realisasi dari rencana restrukturisasi yang sudah disetujui sejak 2023, dan kasnya langsung habis dipakai melunasi utang yang sama sehingga tidak benar-benar menambah kas bersih perusahaan, sementara nilainya pun cuma sekitar 0,25 persen dari total liabilitas WIKA yang mencapai Rp47,8 triliun, terlalu kecil untuk mengubah arah pemulihan perusahaan yang masih berat. Pos yang tersentuh adalah ekuitas, yang hanya naik tipis Rp86,24 juta dari selisih harga jual dengan nilai buku saham BIB, dan utang jangka panjang yang berkurang Rp119,09 miliar karena dipakai melunasi pinjaman; pelaku pasar memperhatikan pos ini karena menunjukkan seberapa jauh WIKA bisa membayar kewajibannya tanpa suntikan dana segar dari luar. Yang perlu dipantau berikutnya adalah realisasi pembayaran sisa harga saham sebesar Rp114,51 miliar oleh Angkasa Pura Indonesia dan Incheon International Airport Corporation, menyusul uang muka Rp4,58 miliar yang sudah dicatat lebih dulu, serta penyampaian laporan penilai dan dokumen pendukung transaksi ini ke OJK yang wajib dilakukan WIKA paling lambat dua hari kerja setelah tanggal transaksi 21 Desember 2026.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Transaksi Material Tanpa Persetujuan RUPS"
+ },
+ {
+  "slug": "dfam-akta-perdamaian-kso-tiga-putra-wajib-bayar-rp32-97-m",
+  "category": "Aksi Korporasi",
+  "title": "DFAM: Akta Perdamaian KSO, Tiga Putra [Wajib] Bayar Rp32,97 M",
+  "deck": "Entitas anak DFAM, Dafam Maju Bersama, berdamai dengan Tiga Putra Rahma Perkasa soal sengketa proyek KSO, dengan kewajiban bayar Rp32,97 miliar paling lambat 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T21:18:39",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_DFAM_E019_67b77da8-9e66-4e11-9e0e-36be90c28588-20261223211840.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "DFAM",
+  "tags": [
+   "DFAM",
+   "KSO",
+   "akta perdamaian",
+   "sengketa hukum"
+  ],
+  "body": [
+   "PT Dafam Property Indonesia Tbk (DFAM) melaporkan bahwa entitas anaknya, PT Dafam Maju Bersama, menandatangani Akta Perdamaian dengan PT Tiga Putra Rahma Perkasa pada 21 Desember 2026 di Madiun. Perdamaian ini menutup sengketa dugaan penipuan dan penggelapan dalam proyek Kerja Sama Operasi (KSO) Dafam Tiga Putra, yang bermula dari laporan polisi Dafam Maju Bersama ke Kepolisian Daerah Jawa Tengah pada Desember 2024.",
+   "Proyek KSO ini awalnya bermodal Rp10 miliar, dengan setoran Dafam Maju Bersama Rp7,5 miliar dan Tiga Putra Rahma Perkasa Rp2,5 miliar, untuk membangun empat kawasan permukiman dan komersial di Madiun dan Magetan: Green Indah Mutiara Nglames, Green Indah Caruban, Green Indah Sanika Bhayangkara, dan Green Indah Maospati. Dalam akta ini, Tiga Putra Rahma Perkasa yang diwakili direkturnya, Gojali Muchtar, mengakui wajib membayar Dafam Maju Bersama Rp32.972.268.823, terdiri dari pengembalian modal Rp7,5 miliar dan penggantian biaya KSO Rp25,47 miliar, paling lambat 31 Desember 2026 melalui transfer ke rekening Dafam Maju Bersama di Bank Central Asia. Gojali Muchtar secara pribadi dan Tiga Putra Rahma Perkasa bertanggung jawab tanggung renteng atas pembayaran itu, dan jika telat dikenai denda 1 permil per hari dari sisa kewajiban terhitung sejak 1 Januari 2027.",
+   "Begitu pembayaran diterima penuh, hak dan kewajiban Dafam Maju Bersama atas proyek KSO hapus dan beralih ke Tiga Putra Rahma Perkasa, sementara proyek KSO berhenti beroperasi. Dafam Maju Bersama baru akan mengajukan pencabutan laporan polisi paling lambat 30 hari kerja setelah pelunasan diterima penuh. Jika Tiga Putra Rahma Perkasa wanprestasi, yakni gagal melunasi sampai 31 Desember 2026 atau melanggar ketentuan lain, Dafam Maju Bersama berhak menagih seketika sisa kewajiban, meminta kelanjutan proses pidana, atau menempuh gugatan perdata."
+  ],
+  "fotoAdegan": "Cleared residential development plot with piled construction materials and an idle excavator under an overcast sky",
+  "takeaway": "Perdamaian ini condong positif bagi DFAM, sebab pihak yang sebelumnya dilaporkan atas dugaan penipuan kini mengakui utang dan wajib mengembalikan dana ke entitas anak perseroan, lengkap dengan jaminan tanggung renteng dari direkturnya secara pribadi dan denda keterlambatan, meski eksekusinya tetap berisiko mengingat tenggat yang sangat mepet dan rekam jejak pihak lawan yang sempat dilaporkan ke polisi. Yang tersentuh adalah piutang dan arus kas entitas anak Dafam Maju Bersama, sebab dana Rp32,97 miliar yang dijanjikan ini jauh lebih besar dari ekuitas DFAM yang per kuartal II 2026 tinggal Rp1,17 miliar, sehingga kalau benar-benar diterima bisa menambal sebagian defisit modal perusahaan. Yang perlu dipantau adalah apakah Tiga Putra Rahma Perkasa benar melunasi seluruh kewajibannya paling lambat 31 Desember 2026, sebab kalau telat, DFAM hanya mendapat denda 1 permil per hari tanpa kepastian baru kapan uangnya benar-benar masuk, dan laporan polisi baru dicabut Dafam Maju Bersama paling lambat 30 hari kerja setelah pelunasan itu terjadi.",
+  "sentimen": "positif",
+  "judulIdx": "Informasi atau Fakta Material lainnya Akta Perdamaian PT Dafam Maju Bersama Selaku Entitas Anak Perseroan dengan PT Tiga Putra Rahma Perkasa",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas akhir pembayaran Rp32,97 miliar oleh Tiga Putra Rahma Perkasa"
+   }
+  ]
+ },
+ {
+  "slug": "abba-umumkan-dematerialisasi-saham-warkat-tenggat-6-mei-2030",
+  "category": "Aksi Korporasi",
+  "title": "ABBA Umumkan Dematerialisasi Saham: [Warkat] Tenggat 6 Mei 2030",
+  "deck": "Mahaka Media (ABBA) mengumumkan pelaksanaan dematerialisasi saham sesuai POJK 9/2025; pemegang saham bentuk fisik wajib konversi sebelum 6 Mei 2030.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T20:58:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_ABBA_E019_a3934f06-5e1a-448d-9a6d-f29e75304ca3-20261223205845.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ABBA",
+  "tags": [
+   "ABBA",
+   "Mahaka Media",
+   "dematerialisasi saham",
+   "OJK"
+  ],
+  "body": [
+   "PT Mahaka Media Tbk (ABBA) mengumumkan pelaksanaan Dematerialisasi Efek Bersifat Ekuitas (EBE) pada Rabu, 23 Desember 2026, mengacu pada Peraturan OJK No. 9 Tahun 2025 tentang Dematerialisasi Efek Bersifat Ekuitas dan Pengelolaan Aset Yang Tidak Diklaim di Pasar Modal. Pengumuman ini dipublikasikan di situs resmi perusahaan, www.mahakax.com, dan situs Bursa Efek Indonesia, serta ditandatangani oleh S. Pramudityo Anggoro selaku Corporate Secretary ABBA.",
+   "Isi pengumuman ditujukan kepada pemegang saham yang masih memegang saham dalam bentuk fisik atau Surat Kolektif Saham (SKS). Mereka diminta mengembalikan SKS ke Biro Administrasi Efek (BAE) perusahaan, PT Adimitra Jasa Korpora, di Kirana Boutique Office Blok F3 No. 5, Kelapa Gading, Jakarta Utara, setiap hari kerja pukul 09.00 sampai 15.00 WIB. Dokumen yang harus disertakan antara lain SKS asli, salinan KTP atau paspor, salinan NPWP, alamat email, nomor telepon, serta pembayaran biaya konversi. BAE akan menerbitkan konfirmasi dalam 2 hari kerja setelah dokumen lengkap diterima, berupa Single Investor Identification (SID) dan keterangan sah kepemilikan saham.",
+   "Dokumen juga mencantumkan konsekuensi bila proses ini tidak dilakukan. Dematerialisasi wajib tuntas dalam 5 tahun sejak 6 Mei 2025, yaitu paling lambat 6 Mei 2030. Setelah tanggal itu, saham warkat yang belum dikonversi tidak bisa diperjualbelikan baik di bursa maupun di luar bursa sampai proses dematerialisasi diselesaikan. Jika tetap tidak diurus, saham akan masuk kategori aset tidak diklaim yang dikelola pihak yang ditunjuk OJK, dengan jendela pengajuan klaim kembali oleh pemegang saham atau ahli warisnya dari 6 Mei 2035 sampai 6 Mei 2065."
+  ],
+  "fotoAdegan": "Office clerk sorting stacks of aged paper stock certificates in a quiet archive room, soft morning light, documents blurred",
+  "takeaway": "Laporan ini netral bagi Mahaka Media karena sifatnya murni kepatuhan administratif terhadap aturan OJK, bukan transaksi korporasi yang mengubah kondisi keuangan perusahaan. Proses ini tidak menyentuh pos seperti ekuitas, arus kas, atau laba per saham, sebab yang berubah hanya bentuk pencatatan kepemilikan dari sertifikat fisik menjadi elektronik, bukan jumlah saham yang beredar. Yang perlu dipantau pemegang saham yang masih menyimpan sertifikat fisik adalah tenggat 6 Mei 2030, karena setelah tanggal itu saham warkat yang belum dikonversi tidak bisa diperjualbelikan sampai proses dematerialisasi selesai. Bila sampai tenggat itu tetap tidak diurus, saham berisiko masuk kategori aset tidak diklaim, dan baru bisa diklaim kembali pada periode 6 Mei 2035 hingga 6 Mei 2065.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Demateralisasi Efek Bersifat Ekuitas (EBE)",
+  "jadwal": [
+   {
+    "tanggal": "2030-05-06",
+    "acara": "Batas akhir pelaksanaan dematerialisasi saham warkat"
+   },
+   {
+    "tanggal": "2035-05-06",
+    "acara": "Mulai periode pengajuan klaim saham tidak diklaim"
+   },
+   {
+    "tanggal": "2065-05-06",
+    "acara": "Berakhirnya periode pengajuan klaim saham tidak diklaim"
+   }
+  ]
+ },
+ {
+  "slug": "udng-jelaskan-harga-anjlok-20-5-tak-ada-fakta-material",
+  "category": "Aksi Korporasi",
+  "title": "UDNG Jelaskan Harga Anjlok 20,5%: [Tak Ada] Fakta Material",
+  "deck": "Saham UDNG turun kumulatif 20,5% dari Rp200 ke Rp159 pada 15-18 Desember 2026. Perseroan menyatakan tak ada informasi material atau rencana aksi korporasi di baliknya.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T20:52:11",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_UDNG_E023A_d0116e1b-b803-4a94-b384-83234a3d8661-20261223205213.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "UDNG",
+  "tags": [
+   "UDNG",
+   "Agro Bahari Nusantara",
+   "volatilitas saham",
+   "Bursa Efek Indonesia"
+  ],
+  "body": [
+   "PT Agro Bahari Nusantara Tbk (UDNG) memberikan penjelasan kepada Bursa Efek Indonesia terkait penurunan tajam harga sahamnya. Dalam surat bernomor 149/E023A/ABN/XII/2026 tertanggal 23 Desember 2026, perseroan merespons permintaan penjelasan BEI Nomor S-15999/BEI.PP1/12-2026 tanggal 21 Desember 2026 mengenai volatilitas transaksi efek UDNG. Perseroan mencatat harga sahamnya ditutup turun kumulatif Rp41 atau 20,50 persen, dari Rp200 pada penutupan 14 Desember 2026 menjadi Rp159 pada periode 15 hingga 18 Desember 2026. Yang menarik, penurunan harga ini justru terjadi saat rata-rata volume transaksi menyusut menjadi 1.989.725 saham dengan frekuensi 681 kali, dibandingkan 3.533.200 saham dengan frekuensi 701 kali pada 14 Desember 2026.",
+   "Menjawab enam pertanyaan standar Bursa, perseroan menyatakan tidak mengetahui adanya informasi atau fakta material apa pun yang dapat memengaruhi harga sahamnya atau keputusan investasi pemodal, baik berdasarkan POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menegaskan tidak mengetahui adanya aktivitas pemegang saham tertentu sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham. Terkait rencana aksi korporasi, perseroan menyatakan belum memiliki rencana apa pun dalam tiga bulan ke depan yang akan berdampak pada status pencatatan sahamnya di Bursa.",
+   "Soal pemegang saham utama, Corporate Secretary disebut telah menanyakan langsung kepada pemegang saham utama perihal rencananya atas kepemilikan saham di UDNG. Hasilnya, tidak ada rencana khusus yang disampaikan. Perseroan berjanji akan melaporkan ke OJK dan Bursa apabila ke depan muncul rencana khusus dari pemegang saham utama tersebut. Surat ini ditandatangani oleh Christian Brandon Limbono selaku Direktur Utama PT Agro Bahari Nusantara Tbk."
+  ],
+  "fotoAdegan": "Workers checking aerators at a shrimp aquaculture pond at dawn, misty water surface, rural coastal Indonesia",
+  "takeaway": "Penjelasan ini netral bagi fundamental UDNG, karena perseroan secara eksplisit menyatakan tidak ada fakta material, rencana aksi korporasi, maupun aktivitas pemegang saham tertentu yang melatarbelakangi penurunan harga 20,5 persen tersebut, apalagi penurunan itu terjadi di tengah volume transaksi yang justru menyusut dibanding hari sebelumnya. Dokumen ini sama sekali tidak menyentuh pos kinerja seperti ekuitas, arus kas, atau laba per saham, sebab surat ini hanyalah jawaban rutin atas permintaan penjelasan volatilitas transaksi efek atau yang biasa disebut UMA, yakni mekanisme Bursa menegur emiten ketika harga sahamnya bergerak tajam tanpa sebab yang jelas, bukan laporan keuangan atau aksi korporasi. Yang perlu dipantau selanjutnya adalah apakah pergerakan harga dan volume UDNG kembali ke pola normal atau justru memicu teguran lanjutan dari Bursa, mengingat dokumen ini tidak mencantumkan satu pun tanggal RUPS, rencana korporasi, atau tenggat baru dalam tiga bulan mendatang.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "public-expose-csmi-30-desember-ekuitas-turun-27-2",
+  "category": "Aksi Korporasi",
+  "title": "[Public Expose] CSMI 30 Desember: Ekuitas Turun 27,2%",
+  "deck": "Paparan publik tahunan CSMI digelar 30 Desember 2026 di Jakarta, menampilkan ekuitas yang turun 27,2% akibat rugi berjalan dan rencana pelunasan pinjaman ke pihak berelasi akhir 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "23 Desember 2026",
+  "isoDate": "2026-12-23T19:48:43",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_CSMI_E003_5a27823b-0a4a-4ca9-b24b-b253c1335601-20261223194845.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CSMI",
+  "tags": [
+   "CSMI",
+   "Public Expose",
+   "Cipta Selera Murni",
+   "NWS Chicken"
+  ],
+  "body": [
+   "PT Cipta Selera Murni Tbk (CSMI), pemilik gerai ayam goreng yang kini memakai merek NWS Chicken setelah waralaba Texas Chicken berakhir pada 2023, akan menggelar Public Expose Tahunan 2026 di Jakarta pada 30 Desember 2026. Materi yang disampaikan ke Bursa Efek Indonesia memuat kinerja keuangan hingga September 2026, rencana bisnis ke depan, serta data terbaru soal saham dan pemegang saham perseroan.",
+   "Berdasarkan materi tersebut, total ekuitas perseroan per 30 September 2026 tercatat Rp3,39 miliar, turun 27,2% dibanding posisi akhir 2025 yang sebesar Rp4,66 miliar. Penurunan ini terjadi karena akumulasi kerugian bertambah menjadi Rp69,83 miliar dari sebelumnya Rp68,56 miliar. Kas perseroan naik 159,9% menjadi Rp365 juta dari Rp140 juta, sementara total liabilitas turun tipis 1% menjadi Rp39,45 miliar, dengan liabilitas jangka panjang tetap di Rp30,12 miliar. Untuk periode Januari-September 2026, penjualan naik 2,6% menjadi Rp1,45 miliar dan laba kotor naik 5% menjadi Rp892 juta, tetapi beban usaha yang naik 3,6% menjadi Rp2,16 miliar membuat rugi bersih justru bertambah 2,7% menjadi Rp1,27 miliar dibanding periode sama tahun lalu. Dalam materi yang sama, perseroan menyebut rencana melunasi pinjaman kepada PT Cipta Swadaya Murni, pihak berelasi, pada akhir 2027, disesuaikan dengan kemampuan keuangan perseroan.",
+   "Dari sisi saham, CSMI mencatatkan 816.061.500 saham di Bursa Efek Indonesia dengan porsi saham publik (free float) 43,85%, sementara mayoritas dipegang PT Cipta Global Selera sebesar 56,15% yang menurut materi perseroan dikendalikan oleh Lisa Muchtar dengan kepemilikan 88%. Jumlah pemegang saham tercatat naik dari 5.383 orang pada 31 Oktober 2026 menjadi 7.337 orang per 30 November 2026. Harga saham CSMI ditutup di Rp181 pada 21 Desember 2026, dengan kapitalisasi pasar sebesar Rp147,7 miliar."
+  ],
+  "fotoAdegan": "Kitchen staff frying chicken pieces in large pots at a casual fast food restaurant counter during an evening rush in Jakarta",
+  "takeaway": "Laporan ini condong negatif bagi CSMI, karena modal pemegang saham alias ekuitas justru menyusut 27,2% dalam sembilan bulan akibat kerugian yang terus bertambah, meski penjualan dan laba kotor sedikit membaik. Ekuitas adalah selisih antara aset dan utang perusahaan, jadi kalau terus mengecil seperti ini, bantalan keuangan perseroan makin tipis sementara utang jangka panjang Rp30,12 miliar belum berkurang sama sekali. Kenaikan kas 159,9% memang kabar baik untuk kas harian, tapi belum cukup mengimbangi akumulasi kerugian yang sudah mencapai Rp69,83 miliar, hampir menyamai total aset perseroan. Yang perlu dipantau berikutnya adalah paparan publik pada 30 Desember 2026 untuk melihat langkah konkret manajemen menahan kerugian, serta rencana pelunasan pinjaman ke PT Cipta Swadaya Murni yang ditargetkan rampung akhir 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "public-expose",
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-30",
+    "acara": "Public Expose Tahunan 2026 CSMI di Jakarta"
+   }
+  ]
+ },
+ {
   "slug": "ri-tiongkok-teken-protokol-ekspor-durian-segar-utuh",
   "category": "Bisnis",
   "title": "RI-Tiongkok Teken Protokol Ekspor Durian [Segar] Utuh",
@@ -12335,8 +12696,8 @@ var ARTICLES = [
  {
   "slug": "awan-public-expose-21-desember-cloud-topang-laba-rp2-2-m",
   "category": "Aksi Korporasi",
-  "title": "AWAN Public Expose 21 Desember: [Cloud] Topang Laba Rp2,2 M",
-  "deck": "Materi public expose AWAN menunjukkan laba bersih kembali positif Rp2,2 miliar pada sembilan bulan 2026, ditopang bisnis cloud Eranyacloud yang tumbuh dan mulai untung.",
+  "title": "Public Expose AWAN 21 Desember: [Awanpod.ai] Target Kuartal I 2027",
+  "deck": "Laporan hasil Public Expose AWAN mengungkap proyek pusat data Era Global Data masih tahap riset dan kajian pendanaan, sementara Awanpod.ai ditargetkan meluncur kuartal I 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T21:27:44",
@@ -12345,18 +12706,19 @@ var ARTICLES = [
   "emiten": "AWAN",
   "tags": [
    "AWAN",
-   "Eranyacloud",
    "Public Expose",
-   "Data Center"
+   "Eranyacloud",
+   "Era Global Data"
   ],
   "body": [
-   "PT Era Digital Media Tbk (AWAN) menyampaikan materi Public Expose Tahunan 2026 kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia, menjelang acara yang akan digelar Senin, 21 Desember 2026, pukul 15.00 hingga 16.00 WIB secara daring melalui Zoom. Materi tersebut memaparkan kinerja keuangan sembilan bulan pertama 2026 sekaligus arah bisnis perseroan ke depan, dengan sorotan utama pada lini bisnis komputasi awan (cloud) Eranyacloud yang kini menjadi penopang utama grup.",
-   "Berdasarkan materi itu, pendapatan Eranyacloud pada sembilan bulan 2026 tercatat Rp24,7 miliar, naik 17,3 persen dibanding periode sama tahun lalu, dan porsinya terhadap total pendapatan grup melonjak dari 39 persen menjadi 53 persen. Segmen cloud ini membukukan laba setelah pajak Rp2,4 miliar pada sembilan bulan 2026, berbalik dari rugi sepanjang 2025. Secara keseluruhan perseroan mencatat laba bersih Rp2,2 miliar pada sembilan bulan 2026, berbalik dari rugi bersih Rp6,2 miliar sepanjang 2025, ketika pendapatan bisnis konten lawas anjlok dari Rp17,2 miliar menjadi Rp8,4 miliar tanpa diikuti penurunan biaya yang setara. Sebagai pembanding, manajemen sebelumnya menargetkan pendapatan 2025 di kisaran Rp75 miliar sampai Rp80 miliar dengan margin kotor 55 sampai 60 persen dan margin bersih 10 sampai 12 persen, namun realisasinya meleset jauh: pendapatan hanya Rp63,1 miliar, margin kotor 34,6 persen, dan margin bersih minus 9,9 persen. Pendapatan total grup pada sembilan bulan 2026 sebesar Rp46,4 miliar pun masih lebih rendah dibanding Rp54,6 miliar pada periode sama 2025, karena bisnis konten lawas dan aktivasi merek terus menyusut.",
-   "Materi itu juga mengungkap pendapatan berulang bulanan (MRR) dari layanan cloud mencapai Rp2,75 miliar, naik 18 persen dari Rp2,34 miliar pada kuartal III 2025, dengan 281 pelanggan aktif. Dari sisi kapasitas, unit GPU generasi pertama NVIDIA A30 sudah terpakai penuh, GPU NVIDIA L4 baru terpakai 25 persen, sementara GPU RTX PRO 6000 Blackwell yang beroperasi sejak Agustus 2026 baru terikat kontrak 33 persen. Perseroan juga mengembangkan anak usaha PT Era Global Data, didirikan 27 Agustus 2026 dan dimiliki 99,6 persen oleh AWAN, untuk membangun kapasitas pusat data baru di tengah proyeksi kekurangan kapasitas pusat data nasional sekitar 1 gigawatt pada 2030. Untuk 2027, manajemen menargetkan MRR cloud naik ke Rp4 miliar, meluncurkan platform self-service awanpod.ai, dan mengamankan lokasi pusat data pertama."
+   "PT Era Digital Media Tbk (AWAN) melaporkan hasil pelaksanaan Public Expose Tahunan 2026 kepada OJK dan BEI pada 23 Desember 2026. Acara yang digelar secara daring pada Senin, 21 Desember 2026 pukul 15.00-16.20 WIB itu dihadiri 34 peserta di luar jajaran direksi dan karyawan perseroan, terdiri dari analis, anggota bursa, investor, dan media. Dalam sesi tanya jawab, manajemen mengungkap sejumlah perkembangan baru: proyek pusat data melalui anak usaha PT Era Global Data masih berada pada tahap riset dan kajian kelayakan, dengan skema pendanaan yang belum final, karena manajemen mewaspadai risiko perubahan kebijakan pasokan GPU antarnegara akibat kondisi geopolitik. Sementara itu, platform self-service Awanpod.ai ditargetkan meluncur pada kuartal I 2027 dan diharapkan menyumbang sekitar 5 sampai 6 persen dari pendapatan perseroan tahun depan.",
+   "Perseroan sebelumnya pada 15 Desember 2026 melaporkan materi Public Expose yang menunjukkan laba bersih Rp2,2 miliar pada sembilan bulan 2026, berbalik dari rugi Rp6,2 miliar sepanjang 2025, ditopang bisnis cloud Eranyacloud yang porsinya melonjak dari 39 persen menjadi 53 persen terhadap total pendapatan grup dan mulai mencetak laba setelah pajak Rp2,4 miliar. Pendapatan cloud tumbuh 17,3 persen menjadi Rp24,7 miliar, dengan pendapatan berulang bulanan (MRR) Rp2,75 miliar dari 281 pelanggan aktif.",
+   "Dalam paparan, manajemen menyebut pertumbuhan bisnis cloud secara keseluruhan mencapai sekitar 18 persen, dengan target margin kotor sekitar 50 persen pada masing-masing segmen usaha ke depan. Manajemen menargetkan komposisi pendapatan grup pada 2027 berasal 50 sampai 60 persen dari bisnis cloud dan 40 sampai 45 persen dari brand activation, seiring bisnis konten lawas yang terus menyusut.",
+   "Dari sisi kapasitas, GPU NVIDIA L4 sudah beroperasi sejak kuartal II 2026, sementara RTX PRO 6000 Blackwell dijadwalkan beroperasi penuh pada kuartal IV 2026, dengan rencana penjualan ke pelanggan mulai kuartal II 2027 lewat strategi upselling kepada basis 280 pelanggan existing yang sudah memakai layanan AI perseroan."
   ],
   "fotoAdegan": "Technicians in uniform inspecting rows of server racks with blinking status lights inside a humming data center",
-  "takeaway": "Laporan ini condong positif bagi AWAN, karena bisnis cloud Eranyacloud yang kini jadi tulang punggung grup berhasil membawa perseroan kembali mencetak laba bersih Rp2,2 miliar pada sembilan bulan 2026, setelah rugi Rp6,2 miliar sepanjang 2025. Pos yang perlu diperhatikan adalah margin kotor dan laba bersih, karena keduanya menunjukkan apakah kenaikan pendapatan benar-benar berubah jadi untung, bukan sekadar membesar di atas kertas; margin kotor AWAN naik dari 34,6 persen pada 2025 menjadi 48,1 persen pada sembilan bulan 2026. Namun piutang usaha ikut melonjak dari Rp12,1 miliar menjadi Rp23,3 miliar dalam sembilan bulan, artinya sebagian pendapatan yang sudah dicatat belum berubah jadi uang tunai, sementara kas perseroan justru menipis dari Rp1,6 miliar menjadi Rp1,2 miliar. Yang perlu dipantau berikutnya adalah hasil Public Expose pada Senin, 21 Desember 2026, serta kemajuan target manajemen menaikkan pendapatan berulang bulanan cloud menjadi Rp4 miliar pada akhir 2027 dan kepastian lokasi pusat data pertama lewat anak usaha PT Era Global Data.",
-  "sentimen": "positif",
+  "takeaway": "Laporan ini netral bagi AWAN, karena tidak memuat angka keuangan baru, tapi penjelasan manajemen mengerem ekspektasi soal kecepatan proyek pusat data sekaligus memberi kepastian baru soal rencana Awanpod.ai. Pos yang tersentuh adalah rencana ekspansi kapasitas dan sumber pendapatan baru di luar bisnis inti, karena target kontribusi Awanpod.ai sebesar 5 sampai 6 persen dari pendapatan tahun depan menunjukkan seberapa besar harapan manajemen pada lini bisnis baru ini, sementara belum pastinya proyek pusat data berarti investasi besar itu belum tentu terealisasi dalam waktu dekat. Risiko yang disebut manajemen sendiri, yaitu perubahan kebijakan pasokan GPU antarnegara, bisa mengubah kelayakan proyek pusat data kapan saja. Yang perlu dipantau berikutnya adalah peluncuran Awanpod.ai pada kuartal I 2027, realisasi upselling kapasitas GPU kepada pelanggan existing mulai kuartal II 2027, dan kejelasan skema pendanaan proyek PT Era Global Data yang sampai sekarang belum diputuskan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -12364,7 +12726,16 @@ var ARTICLES = [
     "tanggal": "2026-12-21",
     "acara": "Public Expose Tahunan AWAN secara daring"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-23T19:04:48",
+    "ringkas": "Hasil Public Expose AWAN: proyek pusat data Era Global Data masih riset karena risiko geopolitik pasokan GPU, Awanpod.ai ditarget meluncur kuartal I 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_AWAN_E003_22d7ff25-e886-4a3b-9f7b-d4436dc5d58b-20261223190449.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-23T19:04:48"
  },
  {
   "slug": "tugu-alihkan-portofolio-uus-ke-jasindo-syariah-tuntas-31-des-2026",

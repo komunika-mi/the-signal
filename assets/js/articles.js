@@ -311,7 +311,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah luas KEK Galang Batang, bertambah 2.741,4 hektare menjadi 4.991,83 hektare, dengan rencana investasi baru Rp166,93 triliun yang dijalankan bertahap selama delapan tahun, jauh di atas realisasi investasi kawasan ini sejauh ini yang baru Rp45,63 triliun. Pihak yang langsung terdampak adalah PT GBKEK Industri Park selaku pengelola yang kini terikat kewajiban merealisasikan komitmen investasi itu, pekerja di Bintan karena proyek ini menjanjikan hingga 137.922 lapangan kerja dalam sepuluh tahun, dan pelaku usaha lokal karena industri pengolahan sudah menyumbang hampir separuh ekonomi daerah. Arahnya sejalan dengan rencana pemerintah menjadikan KEK sebagai salah satu penggerak pertumbuhan nasional pada 2027, bersamaan dengan perluasan tiga kawasan lain yang masih diverifikasi. Yang akan menentukan apakah target ini berjalan sesuai rencana adalah terbitnya Peraturan Pemerintah soal perluasan ini serta capaian produksi aluminium yang ditargetkan 250.000 ton pada 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",

@@ -2,6 +2,47 @@
 // Dibuat otomatis oleh scripts/signal-harian.mjs - jangan diedit manual.
 var HARIAN_ARSIP = [
  {
+  "tanggal": "2026-12-24",
+  "tanggalLabel": "Kamis, 24 Desember 2026",
+  "judul": "Investasi Jadi Andalan Redam Rupiah, Energi Melaju, Primer Melambat",
+  "ringkas": "Hari ini dorongan investasi besar untuk meredam tekanan rupiah, percepatan kontrak energi terbarukan, dan pola nilai tambah yang tertahan di sektor primer sama-sama menunjukkan ekonomi bertumpu pada proyek jangka menengah, bukan hasil instan.",
+  "benang": [
+   {
+    "judul": "Investasi Jadi Tumpuan Redam Tekanan Rupiah",
+    "isi": "Di tengah rupiah yang diperdagangkan di kisaran Rp18.347 per dolar AS, Wakil Presiden Amran Sulaiman mendorong percepatan realisasi investasi sebagai jalur utama menambah pasokan devisa, bukan lewat ekspor atau belanja negara. Dorongan ini berpijak pada proyek konkret, Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan menjadi 4.991,83 hektare dengan proyeksi investasi Rp166,93 triliun selama delapan tahun, jauh di atas realisasi investasi kawasan ini sejauh ini yang baru Rp45,63 triliun atau sekitar 27 persen dari target baru. Padahal neraca dagang Oktober sudah surplus US$1,65 miliar dan cenderung naik, sehingga pilihan mengandalkan investasi besar menunjukkan pemerintah menilai aliran modal, bukan surplus dagang, sebagai sumber tekanan rupiah saat ini. Arah ke depan sudah jelas mengarah pada akselerasi proyek investasi berskala besar, dan yang akan menguatkan atau mematahkan arah ini adalah laporan realisasi investasi riil KEK Galang Batang pada periode berikutnya, apakah mendekati skala Rp166,93 triliun atau masih tertahan seperti rasio sekarang."
+   },
+   {
+    "judul": "Kontrak Energi Terbarukan Melaju Cepat",
+    "isi": "RUPTL 2025-2034 yang menurut ekonom INDEF kini jadi acuan investasi energi, bukan sekadar rencana teknis pembangkit dan jaringan, terlihat nyata dari kecepatan PLN menandatangani kontrak. PLN meneken 11 kontrak baru, tiga di antaranya jual beli listrik dari pembangkit energi terbarukan berkapasitas 95 megawatt dan delapan lainnya untuk transmisi serta gardu induk, hanya dua belas hari setelah meneken tujuh kontrak serupa pada 11 Desember. Di skala yang jauh lebih kecil, Pertamina Foundation dan UGM menguji tanam sorgum manis di tiga hektare hutan Blora sebagai bahan bioetanol sekaligus pangan dan pakan ternak, menunjukkan diversifikasi energi berjalan dari kontrak komersial besar sampai riset tanaman. Jarak dua belas hari antar gelombang kontrak PLN menunjukkan percepatan ini sudah berjalan nyata, dan penanda penguat berikutnya adalah tanggal commercial operation date pembangkit 95 megawatt tersebut serta hasil awal uji tanam sorgum di Blora."
+   },
+   {
+    "judul": "Komoditas Primer: Volume Naik, Nilai Tertahan",
+    "isi": "Produksi kelautan dan perikanan nasional mencapai 19,89 juta ton hingga triwulan III 2026, tapi pertumbuhan PDB sektor ini justru melambat menjadi 3,99 persen dari 4,9 persen tahun lalu, meski volume fisiknya naik. Pungutan ekspor sawit ke Uni Eropa yang bisa mencapai 9 sampai 18 persen memang dipangkas jadi nol persen mulai 2027 lewat skema IEU-CEPA, tapi dibatasi jatah 1,9 juta ton minyak sawit mentah yang hanya naik bertahap 3 persen per tahun, dan mensyaratkan sertifikasi ISPO. Kedua data ini menunjukkan pola yang sama, nilai tambah sektor primer makin bergantung pada kebijakan akses pasar dan sertifikasi, bukan cuma volume produksi. Bukti yang ada belum cukup untuk memastikan arah nilai tambah sektor primer ke depan. Skenario yang lebih mungkin dalam jangka pendek adalah deselerasi berlanjut, karena kuota sawit baru efektif 2027 dan verifikasi ISPO perlu waktu, sementara data KKP sampai triwulan III 2026 sudah menunjukkan tren turun nyata. Pembedanya adalah seberapa cepat ekspor sawit bersertifikat ISPO terealisasi dan tren harga komoditas perikanan, dan ini akan ketahuan dari rilis PDB sektor perikanan triwulan IV 2026 oleh BPS awal Februari 2027 serta data realisasi ekspor sawit berkuota baru pada awal 2027."
+   }
+  ],
+  "penutup": "Yang paling menentukan besok adalah apakah angka realisasi, bukan lagi rencana, mulai muncul di tiga arah ini, investasi KEK, kontrak energi, dan ekspor sawit bersertifikat.",
+  "jumlahBahan": 16,
+  "bahanSlug": [
+   "bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena",
+   "produksi-perikanan-ri-capai-19-89-juta-ton-pertumbuhan-melambat",
+   "transaksi-afiliasi-sgro-rp170-75-miliar-suntik-modal-ke-anak-usaha",
+   "srtg-ubah-ad-transaksi-besar-direksi-wajib-restu-komisaris",
+   "wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah",
+   "enak-restrukturisasi-kredit-bca-rp223-6-m-jatuh-tempo-2033",
+   "investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional",
+   "sorgum-jadi-uji-coba-transisi-energi-di-hutan-blora",
+   "obat-divestasi-51-saham-meilis-inovasi-senilai-rp255-juta",
+   "anak-usaha-baru-ppgl-22-desember-fokus-komoditas-logistik",
+   "pemerintah-setujui-perluasan-kek-galang-batang-rp166-93-t",
+   "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",
+   "pln-teken-11-kontrak-baru-kejar-target-ruptl-2034",
+   "bea-cukai-sita-1-226-ton-pakaian-bekas-impor-ilegal",
+   "bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru",
+   "harga-emas-antam-naik-tipis-ke-rp2-440-000-per-gram"
+  ],
+  "dibuat": "2026-12-24T20:09:30.340Z"
+ },
+ {
   "tanggal": "2026-12-23",
   "tanggalLabel": "Rabu, 23 Desember 2026",
   "judul": "Restrukturisasi BUMN Karya Lanjut, Kredit Lampaui Simpanan",
@@ -2181,85 +2222,5 @@ var HARIAN_ARSIP = [
    "bcap-direktur-mundur-henry-suparman-gantikan-aan-setiawandi"
   ],
   "dibuat": "2026-11-09T23:31:48.979Z"
- },
- {
-  "tanggal": "2026-11-06",
-  "tanggalLabel": "Jumat, 6 November 2026",
-  "judul": "Gagal Bayar WIKA dan Sinyal Pendinginan Likuiditas Domestik",
-  "ringkas": "Tekanan kredit di emiten kecil-menengah naik satu tingkat jadi gagal bayar resmi, sementara tiga data Bank Indonesia dan BPS hari ini sama-sama menunjukkan pengetatan likuiditas dan pelemahan pasar properti, persis ketika cadangan devisa naik bukan karena ekspor melainkan utang pemerintah.",
-  "benang": [
-   {
-    "judul": "Dari Tekanan Utang ke Gagal Bayar Resmi",
-    "isi": "Benang utang emiten kecil-menengah yang terlihat kemarin kini bergerak ke titik yang lebih tegas. PEFINDO resmi menurunkan peringkat tiga seri obligasi WIKA senilai Rp1,2 triliun dari idCCC ke idD, status gagal bayar, setelah kupon yang jatuh tempo 3 November tidak dibayar. Di waktu yang sama, VTNY mengakui pengalihan piutang Rp147 miliar dan obligasi anak usaha lebih dari Rp650 miliar belum pernah diungkap sebagai transaksi material, sementara Cashlez mengoreksi laporan 2022 sehingga ekuitasnya susut Rp88,4 miliar dan hasil komprehensif berubah dari untung Rp80,3 miliar jadi rugi Rp8,0 miliar. Arahnya sudah jelas memburuk, bukan lagi sekadar tekanan tapi realisasi risiko kredit dan kualitas pengungkapan. Yang akan menegaskan apakah ini berhenti di WIKA atau menjalar adalah langkah restrukturisasi atau standstill yang diumumkan WIKA pascastatus idD ini."
-   },
-   {
-    "judul": "Likuiditas dan Properti Melambat, Devisa Ditopang Utang",
-    "isi": "Tiga rilis resmi hari ini bergerak ke arah yang sama. Pertumbuhan uang primer BI melambat dari 9,3 persen pada September menjadi 7,0 persen pada Oktober, dengan simpanan bank di BI mengerut 2,4 persen. Penjualan rumah primer terkontraksi 8,43 persen dibanding setahun lalu dan pertumbuhan harganya melambat ke 0,58 persen untuk kuartal kedua berturut-turut, sementara tingkat pengangguran naik tipis ke 4,75 persen dari Februari. Di sisi lain, cadangan devisa Oktober memang naik ke US$146,8 miliar, tapi BI sendiri menyebut pendorongnya pinjaman baru pemerintah dan penerimaan pajak, bukan ekspor, bersamaan dengan rupiah yang melemah 2,82 persen hari ini. Arahnya mengarah ke pendinginan likuiditas dan sektor riil domestik sementara angka makro dijaga lewat instrumen utang dan kebijakan devisa, seperti perluasan fasilitas devisa hasil ekspor ke tujuh negara dan 16 bank. Yang akan menegaskan arah ini adalah data penyaluran KPR atau uang primer November dari Bank Indonesia."
-   }
-  ],
-  "penutup": "Yang paling menentukan besok adalah apakah WIKA mengumumkan langkah lanjutan setelah status gagal bayar ini, karena itu akan menjadi penanda apakah tekanan kredit emiten berhenti di satu nama atau mulai menjalar.",
-  "jumlahBahan": 59,
-  "bahanSlug": [
-   "indonesia-tatarstan-jajaki-kerja-sama-kapal-dan-investasi",
-   "dooh-pis-keluar-total-beruntung-berkat-pegang-15-09-saham",
-   "dooh-ungkap-dana-ipo-mengendap-vendor-kembalikan-dana",
-   "dooh-lepas-3-anak-usaha-kbli-baru-diklaim-topang-ekosistem-ai",
-   "dooh-rinci-pmhmetd-dilusi-hingga-95-24-rasio-20-1",
-   "pertamina-gelar-final-lomba-masak-bright-gas-2026",
-   "pefindo-turunkan-peringkat-obligasi-wika-ke-idd",
-   "bpdp-perkuat-daya-saing-umkm-perkebunan-di-indovex",
-   "indf-jelaskan-ke-bei-dana-buyback-rp750-m-setara-1-modal",
-   "icbp-jawab-bursa-buyback-rp750-miliar-cuma-1-modal",
-   "pelindo-teken-mou-kerja-sama-dengan-pelabuhan-los-angeles",
-   "pefindo-tetapkan-rating-ida-untuk-obligasi-ijee-rp1-7-triliun",
-   "fasilitas-devisa-ekspor-sda-diperluas-portal-dsi-siap-2027",
-   "wamendag-tinjau-batik-keris-bidik-ekspor-ke-asia-tenggara",
-   "bappebti-rilis-peringkat-69-pialang-berjangka-kuartal-iii",
-   "vtny-akui-transaksi-cessie-rp147-miliar-belum-diungkap",
-   "bmas-revisi-transaksi-afiliasi-pinjaman-kbank-capai-us-240-juta",
-   "avia-terima-dividen-rp3-33-miliar-dari-dextone-lemindo",
-   "cash-sajikan-ulang-lk-2022-ekuitas-susut-48-restatement",
-   "bei-saham-mknt-terkonsentrasi-99-64-di-segelintir-investor",
-   "yupi-bagikan-dividen-interim-rp14-83-per-saham",
-   "ppgl-gelar-public-expose-insidentil-usai-diminta-bursa",
-   "menn-masuk-papan-pemantauan-khusus-bei-9-november",
-   "prda-sisa-dana-buyback-saham-tinggal-rp46-miliar",
-   "cadangan-devisa-ri-naik-tipis-ke-us-146-8-miliar",
-   "realisasi-investasi-rp3-923-2-triliun-topang-pergeseran-kerja",
-   "esdm-serahkan-137-hektare-lahan-tambang-ke-kopassus",
-   "medc-terbitkan-obligasi-us-300-juta-jatuh-tempo-2032",
-   "laba-panggil-rupslb-agendakan-perombakan-direksi-dan-komisaris",
-   "amor-bagikan-dividen-tunai-rp23-saham-total-rp50-46-miliar",
-   "ipcc-laba-bersih-turun-6-9-meski-masih-bebas-utang",
-   "pack-panggil-rupslb-rencanakan-ubah-bisnis-dan-akuisisi-nikel",
-   "live-jawab-permintaan-bei-soal-volatilitas-saham",
-   "acst-jadwalkan-rupslb-15-desember-cut-off-20-november",
-   "ayls-panggil-rupslb-ganti-direktur-utama-30-november",
-   "tguk-vcg-tawar-tender-wajib-rp56-per-saham",
-   "port-jadwalkan-pembayaran-dividen-interim-rp35-6-per-saham",
-   "koka-pastikan-tak-ada-informasi-material-di-balik-volatilitas-saham",
-   "nfcx-rencanakan-buyback-saham-senilai-rp87-miliar",
-   "plas-dibuka-sementara-untuk-transaksi-buyback-jelang-delisting",
-   "tpt-agustus-2026-4-75-naik-dari-februari",
-   "pertumbuhan-uang-primer-bi-oktober-melambat-jadi-7-0-persen",
-   "pertumbuhan-harga-rumah-primer-melambat-di-triwulan-iii",
-   "totl-bagikan-dividen-interim-rp136-4-miliar-rp40-per-saham",
-   "lppi-rampungkan-realisasi-dana-obligasi-sukuk-rp2-74-triliun",
-   "bri-peduli-kenalkan-urban-farming-lewat-brinita",
-   "gcc-gresik-beroperasi-umkm-lokal-incar-pasar-baru",
-   "harga-emas-antam-naik-jadi-rp2-565-000-per-gram",
-   "mknt-pastikan-tak-ada-info-baru-pengendali-tetap-kunci-saham-uma",
-   "pthk-siapkan-rp1-triliun-untuk-pelunasan-obligasi-2016",
-   "ppln-lepas-direktur-distribusi-ke-kursi-dirjen-esdm",
-   "agrs-gelar-rupslb-ganti-direktur-utama-dan-status-pma",
-   "csis-akhiri-rencana-jual-saham-kdtn-ke-ruby-mining",
-   "roti-jadwalkan-rupslb-15-desember-catat-batas-pendaftaran",
-   "oppm-tawarkan-obligasi-rp3-33-triliun-dan-us-25-juta",
-   "cpri-panggil-rupst-26-november-bahas-realisasi-dana-ipo-2019",
-   "smii-dana-obligasi-tahap-ii-baru-terealisasi-36-29",
-   "tcid-jadwalkan-rupslb-15-desember-agenda-menyusul",
-   "bexi-siapkan-dana-rp22-5-miliar-untuk-pelunasan-obligasi"
-  ],
-  "dibuat": "2026-11-06T20:31:31.985Z"
  }
 ];

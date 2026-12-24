@@ -12,8 +12,41 @@
 //
 // JANGAN diedit manual; diisi dan ditagih scripts/rapor-tagih.mjs.
 var RAPOR = {
- "diperbarui": "2026-12-24T03:09:02.417+07:00",
+ "diperbarui": "2026-12-25T03:12:46.586+07:00",
  "entri": [
+  {
+   "id": "2026-12-24-3",
+   "edisi": "2026-12-24",
+   "benang": "Komoditas Primer: Volume Naik, Nilai Tertahan",
+   "klaim": "Skenario yang lebih mungkin dalam jangka pendek adalah deselerasi nilai tambah sektor primer berlanjut, karena kuota sawit baru baru efektif 2027 dan verifikasi ISPO perlu waktu, sementara data KKP sampai triwulan III 2026 sudah menunjukkan tren turun nyata.",
+   "penanda": "Rilis PDB sektor perikanan triwulan IV 2026 oleh BPS serta data realisasi ekspor sawit berkuota baru",
+   "tenggat": "2027-02-10",
+   "tenggatLabel": "rilis PDB sektor perikanan triwulan IV 2026 oleh BPS awal Februari 2027 serta data realisasi ekspor sawit berkuota baru pada awal 2027",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-24-2",
+   "edisi": "2026-12-24",
+   "benang": "Kontrak Energi Terbarukan Melaju Cepat",
+   "klaim": "Jarak dua belas hari antar gelombang kontrak PLN menunjukkan percepatan kontrak energi terbarukan sudah berjalan nyata.",
+   "penanda": "Tanggal commercial operation date pembangkit 95 megawatt tersebut serta hasil awal uji tanam sorgum di Blora",
+   "tenggat": null,
+   "tenggatLabel": "tanggal commercial operation date pembangkit 95 megawatt tersebut serta hasil awal uji tanam sorgum di Blora",
+   "status": "menunggu",
+   "bukti": null
+  },
+  {
+   "id": "2026-12-24-1",
+   "edisi": "2026-12-24",
+   "benang": "Investasi Jadi Tumpuan Redam Tekanan Rupiah",
+   "klaim": "Arah ke depan sudah jelas mengarah pada akselerasi proyek investasi berskala besar seperti KEK Galang Batang sebagai jalur utama meredam tekanan rupiah, ketimbang mengandalkan ekspor atau belanja negara.",
+   "penanda": "Laporan realisasi investasi riil KEK Galang Batang pada periode berikutnya, apakah mendekati skala Rp166,93 triliun atau masih tertahan seperti rasio sekarang",
+   "tenggat": null,
+   "tenggatLabel": "periode berikutnya",
+   "status": "menunggu",
+   "bukti": null
+  },
   {
    "id": "2026-12-23-3",
    "edisi": "2026-12-23",

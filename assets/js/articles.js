@@ -3,6 +3,86 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah",
+  "category": "Makroekonomi",
+  "title": "Wapres Amran Dorong Percepatan [Investasi] Redam Tekanan Rupiah",
+  "deck": "Wapres Amran Sulaiman mendorong percepatan realisasi investasi agar devisa negara bertambah, di tengah tekanan nilai tukar rupiah, usai bertemu sejumlah ekonom membahas hambatan investasi.",
+  "image": "assets/img/wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T21:57:40+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485451-wapres-amran-fokus-dorong-investasi-masuk-ke-indonesia",
+  "tags": [
+   "investasi",
+   "devisa negara",
+   "rupiah",
+   "Amran Sulaiman"
+  ],
+  "body": [
+   "Wakil Presiden Andi Amran Sulaiman menegaskan bahwa mempercepat realisasi investasi menjadi kunci untuk menambah devisa negara, yaitu pasokan uang asing yang masuk ke dalam negeri. Pernyataan ini disampaikannya di tengah tekanan yang terus membayangi nilai tukar rupiah belakangan ini. \"Kalau investasinya cepat kan, ujungnya devisa masuk, kan,\" ujar Amran Sulaiman di Jakarta, Kamis (24/12/2026).",
+   "Pernyataan itu muncul setelah Amran Sulaiman bertemu sejumlah ekonom senior di kediaman pribadinya, Rabu (23/12). Dalam pertemuan itu dibahas berbagai penggerak ekonomi, mulai dari belanja negara, daya beli masyarakat, ekspor-impor, hingga investasi yang disebut sebagai motor utama industri nasional.",
+   "Ekonom senior CORE Indonesia, Hendri Saparini, mengingatkan bahwa investasi yang masuk harus benar-benar berkualitas dan sejalan dengan penciptaan lapangan kerja baru, bukan sekadar angka di atas kertas. Ia menilai pemerintah perlu turun langsung membereskan hambatan di lapangan, bukan hanya sibuk menerbitkan aturan, karena menurutnya masih ada jarak antara banyaknya minat investor dan rendahnya realisasi investasi yang benar-benar terwujud. Data Kementerian Investasi dan Hilirisasi atau BKPM mencatat realisasi investasi sampai kuartal III 2026 baru mencapai Rp1.539,2 triliun, setara 75,4 persen dari target setahun penuh, dengan menyerap lebih dari 2,19 juta tenaga kerja.",
+   "Ekonom Universitas Paramadina, Wijayanto Samirin, menyambut baik dilibatkannya para ekonom dalam penyusunan kebijakan investasi ini. Ia berharap keterlibatan itu menghasilkan kebijakan yang berpijak pada data nyata di lapangan, bukan asumsi semata, sehingga hambatan investasi bisa dipetakan lebih mendalam. Ekonom Ichsanuddin Noorsy menambahkan bahwa kebijakan investasi juga perlu memperhitungkan kondisi sosial dan budaya masyarakat setempat agar proses investasi berjalan harmonis dan bisa bertahan lama."
+  ],
+  "fotoAdegan": "Cargo cranes loading shipping containers onto a vessel at a busy Indonesian seaport under bright daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/24/6b2d2cf80eb2d-wakil-presiden-ri-andi-amran-sulaiman_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan aturan baru, melainkan penegasan arah: pemerintah menjadikan kecepatan realisasi investasi, bukan ekspor atau belanja negara, sebagai alat utama menambah pasokan uang asing di tengah rupiah yang tertekan, sambil mengajak ekonom membahas langsung hambatan di lapangan. Yang paling terdampak adalah calon investor yang realisasinya masih tertahan serta pencari kerja di sektor-sektor penerima investasi, mengingat sampai kuartal III 2026 realisasi baru 75,4 persen dari target setahun dengan 2,19 juta pekerja terserap. Hendri Saparini sendiri mengakui masih ada jarak antara minat investor dan realisasi sebenarnya, jadi dorongan ini baru benar-benar berarti kalau pemerintah betul-betul mengurai hambatan itu, bukan sekadar mengumpulkan ekonom untuk berdiskusi. Yang akan menunjukkan apakah jarak itu mengecil atau tetap lebar adalah data realisasi investasi kuartal IV 2026 dari BKPM yang biasanya dirilis awal tahun depan, karena di situ akan terlihat apakah sisa 24,6 persen target tahunan berhasil terkejar.",
+  "imageV": "my1qcyjw"
+ },
+ {
+  "slug": "investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional",
+  "category": "Energi",
+  "title": "Investasi Infrastruktur Energi Jadi [Kunci] Ekonomi Nasional",
+  "deck": "RUPTL 2025-2034 disebut ekonom INDEF sebagai acuan investasi energi, bukan cuma rencana teknis pembangkit dan jaringan listrik untuk sepuluh tahun ke depan.",
+  "image": "assets/img/investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T21:50:15+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485454-ekonom-sebut-investasi-infrastruktur-energi-jadi-kunci-penggerak-ekonomi",
+  "tags": [
+   "RUPTL",
+   "investasi energi",
+   "kelistrikan",
+   "INDEF"
+  ],
+  "body": [
+   "Rencana Usaha Penyediaan Tenaga Listrik (RUPTL) 2025-2034 kini diposisikan bukan cuma sebagai peta jalan pembangunan pembangkit dan jaringan listrik, tapi juga sebagai acuan bagi investor yang ingin menanamkan modal di sektor energi selama sepuluh tahun ke depan. Ekonom Institute for Development of Economics and Finance (INDEF), Abra Talattov, menyebut kesinambungan investasi dari rencana ini penting karena proyek-proyeknya langsung berdampak pada roda ekonomi, bukan sekadar menambah kapasitas listrik. Ini penting bagi pembaca karena menyangkut bagaimana pasokan listrik ke depan akan mengikuti kebutuhan ekonomi yang terus tumbuh, termasuk kebutuhan industri dan rumah tangga.",
+   "Menurut Abra, dampak ekonomi sudah terasa sejak tahap pembangunan karena proyek pembangkit, transmisi, dan gardu induk membutuhkan material, peralatan, tenaga kerja, transportasi, dan jasa pendukung dalam jumlah besar. Permintaan yang tercipta dari proses pembangunan ini disebut sebagai efek berganda, maksudnya satu proyek ikut menghidupkan sektor-sektor lain di sekitarnya. Realisasi awal dari RUPTL ini sudah mulai terlihat lewat penandatanganan sejumlah perjanjian jual beli listrik dan kontrak pembangunan, meski sumbernya tidak merinci nilai atau jumlah proyek yang sudah diteken.",
+   "Setelah pembangkit dan jaringan beroperasi, Abra menjelaskan pasokan listrik yang andal akan menjaga kelangsungan produksi industri dan menekan risiko operasional, sekaligus membuka peluang masuknya investasi swasta baru, yang disebutnya sebagai crowding-in effect, yaitu investasi pemerintah yang justru menarik investasi swasta lain untuk ikut masuk. Karena sektor kelistrikan butuh modal besar dengan masa balik modal yang panjang, Abra menilai kepastian aturan menjadi syarat utama agar investor berani masuk, termasuk kejelasan skema kerja sama dan proyek yang akan dikembangkan.",
+   "Abra juga mengingatkan agar penambahan pembangkit baru selalu diimbangi dengan kesiapan jaringan transmisi, serta disesuaikan dengan daya serap ekonomi domestik supaya listrik yang dihasilkan benar-benar terpakai. Ia mendorong perluasan sumber energi dalam negeri seperti panas bumi dan tenaga air untuk mengurangi ketergantungan pada energi impor, sehingga ekonomi nasional lebih tahan terhadap gejolak harga energi dunia maupun nilai tukar rupiah."
+  ],
+  "fotoAdegan": "Construction workers in hard hats erecting a steel electricity transmission tower across open farmland under a cloudy sky.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/24/6b2d307b8883f-ilustrasi-energi-surya_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini sebenarnya cara pandang terhadap RUPTL, dari sekadar rencana teknis pembangkit dan jaringan menjadi acuan investasi energi untuk sepuluh tahun ke depan, dan itu disebut sudah mulai dipegang lewat sejumlah perjanjian jual beli listrik serta kontrak pembangunan yang diteken. Yang kena dampak adalah investor yang menanamkan modal di proyek pembangkit dan transmisi, serta industri yang bergantung pada pasokan listrik stabil untuk menjaga produksi tetap jalan. Yang belum bisa dipastikan dari sini adalah seberapa besar dan serius komitmen itu, karena tidak disebutkan nilai investasi, jumlah proyek yang sudah diteken, atau target kapasitas yang ditambahkan, sehingga belum bisa disimpulkan apakah ajakan investasi ini sudah berjalan sesuai rencana atau baru sebatas komitmen di atas kertas. Yang perlu ditunggu adalah rincian proyek dan nilai kontrak dari perjanjian jual beli listrik yang disebut sudah diteken, serta laporan realisasi RUPTL berikutnya dari PLN atau Kementerian ESDM.",
+  "imageV": "my1qcyyd"
+ },
+ {
+  "slug": "sorgum-jadi-uji-coba-transisi-energi-di-hutan-blora",
+  "category": "Energi",
+  "title": "Sorgum Jadi Uji Coba [Transisi Energi] di Hutan Blora",
+  "deck": "Pertamina Foundation dan UGM menanam sorgum manis di tiga hektare hutan Blora untuk uji coba bahan bioetanol, pangan, dan pakan ternak sekaligus.",
+  "image": "assets/img/sorgum-jadi-uji-coba-transisi-energi-di-hutan-blora.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T20:49:30+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485443-bukan-sekadar-tanaman-sorgum-jadi-harapan-baru-pangan-dan-energi-hijau",
+  "tags": [
+   "sorgum",
+   "pertamina",
+   "bioetanol",
+   "Blora"
+  ],
+  "body": [
+   "Pertamina Foundation dan Universitas Gadjah Mada mengembangkan budi daya sorgum manis di lahan seluas tiga hektare di kawasan hutan dengan tujuan khusus di Blora, Jawa Tengah. Proyek ini mencoba menggabungkan dua isu besar sekaligus, yakni ketahanan pangan dan transisi energi, lewat satu jenis tanaman yang disebut bisa dimanfaatkan hampir tanpa sisa.",
+   "Menurut peneliti lapangan UGM, Muhammad Ghossani Alwan, batang sorgum bisa diperas menjadi nira yang kemudian diolah jadi bioetanol, bahan bakar nabati pengganti sebagian bensin. Bulir atau malainya bisa dikonsumsi sebagai pangan, sementara sisa biomassa tanamannya dipakai untuk pakan ternak. Sorgum juga disebut lebih tahan kekeringan dibanding jagung, dengan penyusutan biomassa yang jauh lebih kecil saat air langka, dan dari sekali tanam bisa dipanen hingga tiga kali dalam setahun.",
+   "Skema ini dijalankan lewat sistem agroforestri, yaitu menanam sorgum berdampingan dengan pepohonan hutan, bukan menggantikannya. Ketua Yayasan Pertamina, Agus Mashud S. Asngari, menyebut pendekatan ini sebagai contoh bahwa transisi energi tidak harus dimulai dari proyek kilang berskala besar, melainkan bisa dimulai dari tanaman yang ditanam warga di sekitar hutan."
+  ],
+  "fotoAdegan": "Rows of tall sorghum stalks growing between forest trees on a rural plot, farmers inspecting the crop in soft afternoon light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/24/6b2d21fd672ea-sorgum-manis-tanaman-adaptif-yang-jadi-jawaban-untuk-ketahanan-pangan-dan-transisi-energi-indonesia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini adalah uji coba budi daya sorgum manis di lahan tiga hektare kawasan hutan Blora oleh Pertamina Foundation dan UGM, dengan satu tanaman dipakai sekaligus untuk bahan bioetanol, pangan, dan pakan ternak. Pihak yang berpotensi terdampak adalah warga sekitar hutan di Blora, kalau hasil tanam ini nantinya benar menjadi sumber pendapatan tambahan seperti yang diniatkan. Tapi berita ini belum menyebut berapa hasil panen per hektare, berapa nilai ekonomi yang sampai ke warga, atau apakah lahan tiga hektare ini akan diperluas. Yang masih perlu ditunggu adalah evaluasi hasil panen dan keputusan perluasan dari Pertamina Foundation dan UGM, karena tanpa itu proyek ini masih sebatas uji coba, belum bisa dibaca arah skalanya.",
+  "imageV": "my1qczd5"
+ },
+ {
   "slug": "obat-divestasi-51-saham-meilis-inovasi-senilai-rp255-juta",
   "category": "Aksi Korporasi",
   "title": "OBAT [Divestasi] 51% Saham Meilis Inovasi Senilai Rp255 Juta",
@@ -83,7 +163,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah luas KEK Galang Batang, bertambah 2.741,4 hektare menjadi 4.991,83 hektare, dengan rencana investasi baru Rp166,93 triliun yang dijalankan bertahap selama delapan tahun, jauh di atas realisasi investasi kawasan ini sejauh ini yang baru Rp45,63 triliun. Pihak yang langsung terdampak adalah PT GBKEK Industri Park selaku pengelola yang kini terikat kewajiban merealisasikan komitmen investasi itu, pekerja di Bintan karena proyek ini menjanjikan hingga 137.922 lapangan kerja dalam sepuluh tahun, dan pelaku usaha lokal karena industri pengolahan sudah menyumbang hampir separuh ekonomi daerah. Arahnya sejalan dengan rencana pemerintah menjadikan KEK sebagai salah satu penggerak pertumbuhan nasional pada 2027, bersamaan dengan perluasan tiga kawasan lain yang masih diverifikasi. Yang akan menentukan apakah target ini berjalan sesuai rencana adalah terbitnya Peraturan Pemerintah soal perluasan ini serta capaian produksi aluminium yang ditargetkan 250.000 ton pada 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",
@@ -111,7 +191,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret: pungutan ekspor sawit ke Uni Eropa yang bisa mencapai 9 sampai 18 persen, mulai 2027 dipangkas jadi nol persen, tapi dibatasi jatah 1,9 juta ton minyak sawit mentah yang naik bertahap 3 persen tiap tahun. Syaratnya, perusahaan harus mengantongi sertifikat ISPO yang datanya wajib tercatat di sistem baru bernama SI-ISPO sebelum bisa memakai jatah bebas pungutan itu. Pekebun rakyat diuntungkan karena biaya sertifikasi itu ditanggung BPDP, sementara perusahaan besar yang datanya belum rapi berisiko tidak kebagian kuota ekspor murah. Pola ini menunjukkan arah kebijakan sawit bergerak ke sertifikasi keberlanjutan sebagai syarat wajib masuk pasar Eropa, bukan sekadar imbauan seperti sebelumnya. Yang akan memastikan arah ini benar terjadi adalah terbitnya aturan tarif baru dari Kementerian Keuangan dan kepastian SI-ISPO benar beroperasi tepat waktu, keduanya ditargetkan rampung sebelum 1 Januari 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "pln-teken-11-kontrak-baru-kejar-target-ruptl-2034",

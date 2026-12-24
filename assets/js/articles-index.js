@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah",
+  "category": "Makroekonomi",
+  "title": "Wapres Amran Dorong Percepatan [Investasi] Redam Tekanan Rupiah",
+  "deck": "Wapres Amran Sulaiman mendorong percepatan realisasi investasi agar devisa negara bertambah, di tengah tekanan nilai tukar rupiah, usai bertemu sejumlah ekonom membahas hambatan investasi.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah.jpg",
+  "imageV": "my1qcyjw",
+  "tags": [
+   "investasi",
+   "devisa negara",
+   "rupiah",
+   "Amran Sulaiman"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485451-wapres-amran-fokus-dorong-investasi-masuk-ke-indonesia"
+ },
+ {
+  "slug": "investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional",
+  "category": "Energi",
+  "title": "Investasi Infrastruktur Energi Jadi [Kunci] Ekonomi Nasional",
+  "deck": "RUPTL 2025-2034 disebut ekonom INDEF sebagai acuan investasi energi, bukan cuma rencana teknis pembangkit dan jaringan listrik untuk sepuluh tahun ke depan.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional.jpg",
+  "imageV": "my1qcyyd",
+  "tags": [
+   "RUPTL",
+   "investasi energi",
+   "kelistrikan",
+   "INDEF"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485454-ekonom-sebut-investasi-infrastruktur-energi-jadi-kunci-penggerak-ekonomi"
+ },
+ {
+  "slug": "sorgum-jadi-uji-coba-transisi-energi-di-hutan-blora",
+  "category": "Energi",
+  "title": "Sorgum Jadi Uji Coba [Transisi Energi] di Hutan Blora",
+  "deck": "Pertamina Foundation dan UGM menanam sorgum manis di tiga hektare hutan Blora untuk uji coba bahan bioetanol, pangan, dan pakan ternak sekaligus.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/sorgum-jadi-uji-coba-transisi-energi-di-hutan-blora.jpg",
+  "imageV": "my1qczd5",
+  "tags": [
+   "sorgum",
+   "pertamina",
+   "bioetanol",
+   "Blora"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485443-bukan-sekadar-tanaman-sorgum-jadi-harapan-baru-pangan-dan-energi-hijau"
+ },
+ {
   "slug": "obat-divestasi-51-saham-meilis-inovasi-senilai-rp255-juta",
   "category": "Aksi Korporasi",
   "title": "OBAT [Divestasi] 51% Saham Meilis Inovasi Senilai Rp255 Juta",
@@ -6477,55 +6528,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483951-berawal-dari-kas-masjid-di-purwokerto-bri-pertahankan-komitmen-selama-131-tahun"
- },
- {
-  "slug": "ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami",
-  "category": "Global",
-  "title": "RI-AS Teken [Amendemen] Perjanjian Dagang di G20 Miami",
-  "deck": "Indonesia dan AS menandatangani amendemen Perjanjian Perdagangan Resiprokal di sela KTT G20 Miami, memperkuat kepastian tarif ekspor Indonesia ke AS.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/ri-as-teken-amendemen-perjanjian-dagang-di-g20-miami.jpg",
-  "imageV": "mxpodwvl",
-  "tags": [
-   "Indonesia-AS",
-   "tarif",
-   "G20",
-   "perdagangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483948-indonesia-as-teken-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-ekspor-indonesia"
- },
- {
-  "slug": "harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram",
-  "category": "Bisnis",
-  "title": "Harga Emas Antam [Naik] Rp12.000 ke Rp2.483.000/Gram",
-  "deck": "Harga emas batangan Antam naik Rp12.000 menjadi Rp2.483.000 per gram pada 16 Desember 2026, sementara harga buyback di Rp2.211.000 per gram.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/harga-emas-antam-naik-rp12-000-ke-rp2-483-000-gram.jpg",
-  "imageV": "mxpodx62",
-  "tags": [
-   "emas antam",
-   "harga emas antam",
-   "antam",
-   "harga emas"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483943-naik-rp12000-harga-emas-antam-hari-ini-16-desember-2026-jadi-rp2483000-per-gram"
- },
- {
-  "slug": "dematerialisasi-saham-ultj-tenggat-pemegang-warkat-6-mei-2030",
-  "category": "Aksi Korporasi",
-  "title": "Dematerialisasi Saham ULTJ: [Tenggat] Pemegang Warkat 6 Mei 2030",
-  "deck": "ULTJ mengumumkan pelaksanaan dematerialisasi saham fisik sesuai POJK No. 9/2025, dengan batas waktu konversi hingga 6 Mei 2030.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ULTJ",
-   "dematerialisasi saham",
-   "Ultrajaya",
-   "POJK"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ULTJ_E019_5fbc68c9-a051-4616-b373-02453e1b2348-20261216092700.pdf",
-  "sourceLabel": "IDX"
  }
 ];

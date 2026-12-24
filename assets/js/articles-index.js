@@ -5,6 +5,42 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena",
+  "category": "BUMN",
+  "title": "BULOG Salurkan [5.000] Kg Beras ke Pengungsi Wamena",
+  "deck": "BULOG, Komisi IV DPR RI, dan FKPPI menyalurkan bantuan pangan serta kebutuhan pokok bagi pengungsi dan warga Wamena yang terdampak kerusuhan 2 Desember 2026.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena.jpg",
+  "imageV": "my1uyc2z",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Papua Pegunungan",
+   "Bantuan Pangan"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/24/ketua-komisi-iv-dpr-ri-selaku-ketum-fkppi-ibu-titik-soeharto-se-beserta-rommenyalurken-bantuan-kemanusiaan-di-wamena/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "produksi-perikanan-ri-capai-19-89-juta-ton-pertumbuhan-melambat",
+  "category": "Industri",
+  "title": "Produksi Perikanan RI Capai 19,89 Juta Ton, Pertumbuhan [Melambat]",
+  "deck": "KKP mencatat produksi kelautan dan perikanan nasional 19,89 juta ton hingga triwulan III 2026, sementara pertumbuhan PDB sektor ini melambat menjadi 3,99 persen dari 4,9 persen tahun lalu.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/produksi-perikanan-ri-capai-19-89-juta-ton-pertumbuhan-melambat.jpg",
+  "imageV": "my1uydl0",
+  "tags": [
+   "KKP",
+   "Produksi Perikanan",
+   "Ekspor Perikanan",
+   "PDB Perikanan"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/produksi-kelautan-dan-perikanan-nasional-capai-1989-juta-ton-hingga-triwulan-iii-2026-B6B2.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
   "slug": "transaksi-afiliasi-sgro-rp170-75-miliar-suntik-modal-ke-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi SGRO Rp170,75 Miliar: [Suntik Modal] ke Anak Usaha",
@@ -6493,38 +6529,6 @@ var ARTICLES = [
    "laporan keterbukaan informasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-20261216115945.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "volatilitas-saham-jarr-15-desember-bantah-ada-info-material",
-  "category": "Aksi Korporasi",
-  "title": "Volatilitas Saham JARR 15 Desember: [Bantah] Ada Info Material",
-  "deck": "JARR menjawab permintaan penjelasan Bursa soal lonjakan transaksi sahamnya, menegaskan tidak ada informasi material yang belum diungkap ke publik.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JARR",
-   "Volatilitas Saham",
-   "Keterbukaan Informasi",
-   "Jhonlin Agro Raya"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JARR_E023A_85dda252-c904-4968-8d74-50ca566ed33d-20261216115800.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "wgsh-teken-term-sheet-investasi-15-juta-dari-timur-tengah",
-  "category": "Aksi Korporasi",
-  "title": "WGSH Teken [Term Sheet] Investasi €15 Juta dari Timur Tengah",
-  "deck": "WGSH menandatangani term sheet investasi non-definitif senilai €15 juta dari investor Timur Tengah, dana ditarget cair semester I 2027 untuk modal kerja dan ekspansi.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WGSH",
-   "Investment Term Sheet",
-   "PMHMETD",
-   "Investor Timur Tengah"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WGSH_E019_3a695e46-ce24-41a2-84ae-293af9c0d3a2-20261216114910.pdf",
   "sourceLabel": "IDX"
  }
 ];

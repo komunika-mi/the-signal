@@ -3,6 +3,62 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena",
+  "category": "BUMN",
+  "title": "BULOG Salurkan [5.000] Kg Beras ke Pengungsi Wamena",
+  "deck": "BULOG, Komisi IV DPR RI, dan FKPPI menyalurkan bantuan pangan serta kebutuhan pokok bagi pengungsi dan warga Wamena yang terdampak kerusuhan 2 Desember 2026.",
+  "image": "assets/img/bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-24T17:48:26.623Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/24/ketua-komisi-iv-dpr-ri-selaku-ketum-fkppi-ibu-titik-soeharto-se-beserta-rommenyalurken-bantuan-kemanusiaan-di-wamena/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Wamena",
+   "Papua Pegunungan",
+   "Bantuan Pangan"
+  ],
+  "body": [
+   "Perum BULOG bersama Ketua Komisi IV DPR RI yang juga Ketua Umum FKPPI Pusat, Siti Hediati Hariyadi atau Titiek Soeharto, menyalurkan bantuan pangan dan kebutuhan pokok di Wamena, Kabupaten Jayawijaya, Papua Pegunungan, pada 24 Desember 2026. Bantuan ini ditujukan bagi warga pendatang yang kehilangan tempat tinggal akibat kerusuhan disertai pembakaran rumah pada 2 Desember 2026, serta warga asli Wamena yang turut terdampak. Penyaluran melibatkan Direktur Utama BULOG Ahmad Rizal Ramdhani dan Direktur Utama PT Pupuk Indonesia Rahmad Pribadi, menandakan keterlibatan dua badan usaha milik negara dalam pemulihan pascakonflik.",
+   "Bantuan pangan yang diserahkan berupa 5.000 kilogram beras premium dan 1.000 liter minyak goreng. Selain itu disalurkan perlengkapan sehari-hari yang difokuskan untuk perempuan, ibu, dan anak-anak, yaitu satu bal pakaian daster, satu bal pakaian dan selimut bayi, 100 pembalut wanita, 100 popok bayi, serta 1.000 paket tas sekolah dan alat tulis. Penyerahan dilakukan di Markas Komando Distrik Militer 1702/Jayawijaya dan dihadiri unsur pemerintahan provinsi Papua Pegunungan maupun Kabupaten Jayawijaya.",
+   "Direktur Utama BULOG Ahmad Rizal Ramdhani menyatakan, berdasarkan pemantauan lapangan, toko-toko di Wamena sudah kembali buka hingga sore dan arus kendaraan mulai ramai, yang menurutnya menandakan situasi berangsur kondusif. Ia menegaskan BULOG akan terus mengawal ketersediaan dan penyaluran pangan bagi pengungsi secara berkelanjutan, bekerja sama dengan Komisi IV DPR RI, FKPPI, TNI, dan pemerintah daerah, sesuai arahan Presiden Prabowo Subianto.",
+   "Titiek Soeharto menyampaikan belasungkawa kepada warga yang kehilangan keluarga maupun harta benda dalam kerusuhan tersebut. Ia juga menyatakan aspirasi yang disampaikan warga pendatang, warga asli Wamena, dan kepala daerah Papua Pegunungan akan dibawa ke Jakarta untuk dibahas bersama Presiden Prabowo Subianto."
+  ],
+  "fotoAdegan": "Sacks of rice and jugs of cooking oil being unloaded from a truck at a highland military post, misty mountains behind",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-18.00.58.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Bantuan ini konkret: 5.000 kilogram beras dan 1.000 liter minyak goreng, ditambah perlengkapan ibu dan anak, dikirim langsung kepada pengungsi akibat kerusuhan 2 Desember 2026 di Wamena. Yang terdampak adalah warga pendatang yang kehilangan rumah, warga asli Wamena, serta pelaku usaha kecil yang sempat menutup tokonya selama kerusuhan. BULOG menyebut akan terus mendampingi penyaluran pangan secara berkelanjutan sesuai arahan Presiden Prabowo Subianto, tetapi tidak disebutkan target volume atau jadwal pengiriman berikutnya, sehingga belum jelas apakah ini akan menjadi operasi logistik rutin atau bantuan darurat yang berhenti setelah situasi dianggap aman. Yang perlu dipantau adalah apakah BULOG merilis rencana pasokan reguler untuk Wamena pascakerusuhan, serta hasil pertemuan di Jakarta antara Komisi IV DPR RI dengan Presiden terkait aspirasi warga yang disampaikan.",
+  "imageV": "my1uyc2z"
+ },
+ {
+  "slug": "produksi-perikanan-ri-capai-19-89-juta-ton-pertumbuhan-melambat",
+  "category": "Industri",
+  "title": "Produksi Perikanan RI Capai 19,89 Juta Ton, Pertumbuhan [Melambat]",
+  "deck": "KKP mencatat produksi kelautan dan perikanan nasional 19,89 juta ton hingga triwulan III 2026, sementara pertumbuhan PDB sektor ini melambat menjadi 3,99 persen dari 4,9 persen tahun lalu.",
+  "image": "assets/img/produksi-perikanan-ri-capai-19-89-juta-ton-pertumbuhan-melambat.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-24T17:48:06.325Z",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/produksi-kelautan-dan-perikanan-nasional-capai-1989-juta-ton-hingga-triwulan-iii-2026-B6B2.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan",
+  "tags": [
+   "KKP",
+   "Produksi Perikanan",
+   "Ekspor Perikanan",
+   "PDB Perikanan"
+  ],
+  "body": [
+   "Kementerian Kelautan dan Perikanan (KKP) melaporkan produksi sektor kelautan dan perikanan nasional mencapai 19,89 juta ton hingga triwulan III 2026. Angka ini mencerminkan skala produksi ikan dan rumput laut yang jadi andalan konsumsi dalam negeri sekaligus ekspor, di tengah perlambatan pertumbuhan ekonomi sektor ini dibanding tahun sebelumnya.",
+   "Dari total produksi tersebut, rumput laut menyumbang 9,02 juta ton, perikanan tangkap 5,55 juta ton, dan ikan hasil budi daya 5,32 juta ton. Menteri Kelautan dan Perikanan Sakti Wahyu Trenggono mengatakan pemerintah akan terus mendorong budi daya ikan dan pengembangan rumput laut untuk mengejar proyeksi produksi tahun ini sebesar 26,52 juta ton.",
+   "Dari sisi perdagangan, nilai ekspor produk kelautan dan perikanan Indonesia tercatat US$5,58 miliar dengan volume 1,155 juta ton hingga Oktober 2026. Data ini menjadi indikator seberapa besar hasil tangkapan dan budi daya nasional terserap pasar luar negeri.",
+   "Di sisi lain, pertumbuhan produk domestik bruto sektor perikanan pada 2026 tercatat 3,99 persen, melambat dibanding 4,9 persen pada 2025. Meski melambat, sektor ini tetap menyumbang 2,43 persen terhadap PDB nasional dengan nilai PDB perikanan berdasarkan harga berlaku mencapai Rp474,2 triliun, sementara pertumbuhan ekonomi nasional pada periode yang sama tercatat sementara 5,45 persen."
+  ],
+  "fotoAdegan": "Fishermen harvesting rows of seaweed from floating lines in shallow coastal water, wooden boats nearby, bright tropical daylight",
+  "fotoSumber": "https://kkp.go.id/storage/Berita/produksi-kelautan-dan-perikanan-nasional-capai-1989-juta-ton-hingga-triwulan-iii-2026-B6B2.jpg",
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "takeaway": "Yang berubah dari data ini adalah laju pertumbuhan ekonomi sektor perikanan, yaitu total nilai produksi sektor ini yang biasa disebut PDB, turun dari 4,9 persen pada 2025 menjadi 3,99 persen pada 2026, padahal volume fisik produksinya justru naik menjadi 19,89 juta ton sampai triwulan III dan diproyeksikan tembus 26,52 juta ton sepanjang tahun. Artinya tangkapan ikan, budi daya, dan rumput laut makin banyak dipanen, tapi nilai ekonominya tidak tumbuh secepat itu, yang bisa berarti harga jual di tingkat nelayan dan pembudi daya belum ikut naik sebanding. Pihak yang paling terdampak adalah nelayan tangkap, pembudi daya ikan dan rumput laut, serta eksportir produk perikanan yang nilai ekspornya baru US$5,58 miliar sampai Oktober. Arah yang terlihat adalah KKP tetap mengejar kenaikan volume lewat budi daya dan rumput laut, sementara pertumbuhan ekonomi sektor ini melambat dan berada di bawah pertumbuhan ekonomi nasional yang tercatat sementara 5,45 persen. Yang akan memastikan apakah perlambatan ini sementara atau berlanjut adalah angka realisasi produksi dan PDB sektor perikanan triwulan IV 2026, yang biasanya dirilis awal tahun berikutnya.",
+  "imageV": "my1uydl0"
+ },
+ {
   "slug": "transaksi-afiliasi-sgro-rp170-75-miliar-suntik-modal-ke-anak-usaha",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi SGRO Rp170,75 Miliar: [Suntik Modal] ke Anak Usaha",
@@ -255,7 +311,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret adalah luas KEK Galang Batang, bertambah 2.741,4 hektare menjadi 4.991,83 hektare, dengan rencana investasi baru Rp166,93 triliun yang dijalankan bertahap selama delapan tahun, jauh di atas realisasi investasi kawasan ini sejauh ini yang baru Rp45,63 triliun. Pihak yang langsung terdampak adalah PT GBKEK Industri Park selaku pengelola yang kini terikat kewajiban merealisasikan komitmen investasi itu, pekerja di Bintan karena proyek ini menjanjikan hingga 137.922 lapangan kerja dalam sepuluh tahun, dan pelaku usaha lokal karena industri pengolahan sudah menyumbang hampir separuh ekonomi daerah. Arahnya sejalan dengan rencana pemerintah menjadikan KEK sebagai salah satu penggerak pertumbuhan nasional pada 2027, bersamaan dengan perluasan tiga kawasan lain yang masih diverifikasi. Yang akan menentukan apakah target ini berjalan sesuai rencana adalah terbitnya Peraturan Pemerintah soal perluasan ini serta capaian produksi aluminium yang ditargetkan 250.000 ton pada 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",

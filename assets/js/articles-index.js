@@ -5,12 +5,28 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pemerintah-setujui-perluasan-kek-galang-batang-rp166-93-t",
+  "category": "Industri",
+  "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
+  "deck": "Dewan Nasional KEK menyetujui perluasan KEK Galang Batang di Bintan, Kepulauan Riau, dengan proyeksi investasi Rp166,93 triliun dan 137.922 lapangan kerja dalam sepuluh tahun.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "KEK Galang Batang",
+   "Bintan",
+   "Hilirisasi",
+   "Investasi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7319/pemerintah-setujui-usulan-perluasan-kek-galang-batang-investasi-rp16693-triliun-diproyeksikan-serap-137-ribu-tenaga-kerja",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",
   "category": "Industri",
   "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
   "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
   "date": "24 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "Sawit",
    "Ekspor",
@@ -1006,7 +1022,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -2169,7 +2185,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/industri-tekstil.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -3855,7 +3871,7 @@ var ARTICLES = [
   "title": "KPPI Selidiki [Perpanjangan] Kedua Bea Pengaman Karpet Impor",
   "deck": "KPPI membuka penyelidikan untuk menentukan apakah bea masuk tambahan atas impor karpet dan tekstil penutup lantai diperpanjang kedua kalinya, menyusul permohonan produsen tekstil dalam negeri.",
   "date": "18 Desember 2026",
-  "image": "assets/img/industri-tekstil.jpg",
+  "image": "assets/img/gudang-bahan-baku.jpg",
   "tags": [
    "KPPI",
    "tindakan pengamanan",
@@ -6511,22 +6527,6 @@ var ARTICLES = [
    "EUDR"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ANJT_E023A_2f159edf-d1ef-4fd1-b49f-61ece0c07ec4-20261216084508.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "totl-likuidasi-anak-usaha-tpf-subagyo-jadi-likuidator-15-des",
-  "category": "Aksi Korporasi",
-  "title": "TOTL [Likuidasi] Anak Usaha TPF, Subagyo Jadi Likuidator 15 Des",
-  "deck": "TOTL membubarkan dan melikuidasi anak usahanya, PT Total Pola Formwork, efektif 15 Desember 2026 sebagai bagian penyederhanaan struktur usaha, dengan Bapak Subagyo sebagai likuidator.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "TOTL",
-   "likuidasi anak usaha",
-   "restrukturisasi korporasi",
-   "jasa konstruksi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_TOTL_E019_e2036190-4121-44fd-9911-fb578fd315d5-20261216083123.pdf",
   "sourceLabel": "IDX"
  }
 ];

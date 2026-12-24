@@ -5,6 +5,41 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru",
+  "category": "BUMN",
+  "title": "BULOG Siagakan Stok Beras [4 Juta] Ton Jelang Nataru",
+  "deck": "BULOG menggelar Gerakan Pangan Murah di lebih dari 100 kabupaten/kota untuk meredam harga pangan jelang Natal dan Tahun Baru, didukung stok beras lebih dari 4 juta ton.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru.jpg",
+  "imageV": "my13uio5",
+  "tags": [
+   "BULOG",
+   "Pangan Murah",
+   "Nataru",
+   "Stok Beras"
+  ],
+  "kreditFoto": "Perum BULOG",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/24/bulog-siaga-nataru-stok-beras-lebih-dari-4-juta-ton-dan-gerakan-pangan-murah-digencarkan-di-seluruh-indonesia/",
+  "sourceLabel": "Perum BULOG"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tipis-ke-rp2-440-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.440.000 per Gram",
+  "deck": "Harga emas batangan Antam naik tipis Rp10.000 jadi Rp2.440.000 per gram pada 24 Desember 2026, menjelang Natal. Harga buyback ikut naik ke Rp2.382.000 per gram.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-440-000-per-gram.jpg",
+  "imageV": "my13uir8",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485330-harga-emas-antam-hari-ini-24-desember-2026-jadi-rp2440000-per-gram-naik-tipis-jelang-natal"
+ },
+ {
   "slug": "bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m",
   "category": "Industri",
   "title": "Bea Cukai Sita Baju Bekas [Ilegal] 1.226 Ton, Rp69 M",
@@ -6493,37 +6528,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7308/indonesia-dan-amerika-serikat-tandatangani-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-bagi-ekspor-indonesia",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "ri-pangkas-145-regulasi-pupuk-kejar-tutup-1-000-bumn-2027",
-  "category": "Makroekonomi",
-  "title": "RI Pangkas [145] Regulasi Pupuk, Kejar Tutup 1.000 BUMN 2027",
-  "deck": "Di KTT G20 Miami, Presiden Prabowo memaparkan pemangkasan 145 aturan distribusi pupuk dan target menutup 1.000 BUMN pada Agustus 2027 sebagai bagian reformasi struktural Indonesia.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/terminal-bus.jpg",
-  "tags": [
-   "G20 Miami",
-   "Deregulasi",
-   "BUMN",
-   "Reformasi Struktural"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7307/ktt-g20-miami-2026-indonesia-dorong-pertumbuhan-ekonomi-inklusif-melalui-deregulasi-dan-reformasi-struktural",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
- },
- {
-  "slug": "dkft-jelaskan-ke-bursa-data-pengendali-dan-sid-dikoreksi",
-  "category": "Aksi Korporasi",
-  "title": "DKFT Jelaskan ke Bursa: Data Pengendali dan SID [Dikoreksi]",
-  "deck": "Central Omega Resources menjawab permintaan penjelasan Bursa soal kesalahan pencatatan kategori pemegang saham pengendali dan jumlah pemegang SID di laporan bulanan September-November 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "DKFT",
-   "Central Omega Resources",
-   "LBRPE",
-   "Bursa Efek Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_DKFT_E023A_bdbe05aa-4605-4b26-b004-f8023054e6a8-20261216003448.pdf",
-  "sourceLabel": "IDX"
  }
 ];

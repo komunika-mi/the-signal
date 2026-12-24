@@ -3,6 +3,60 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru",
+  "category": "BUMN",
+  "title": "BULOG Siagakan Stok Beras [4 Juta] Ton Jelang Nataru",
+  "deck": "BULOG menggelar Gerakan Pangan Murah di lebih dari 100 kabupaten/kota untuk meredam harga pangan jelang Natal dan Tahun Baru, didukung stok beras lebih dari 4 juta ton.",
+  "image": "assets/img/bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T05:10:35.592Z",
+  "sourceUrl": "https://www.bulog.co.id/2026/12/24/bulog-siaga-nataru-stok-beras-lebih-dari-4-juta-ton-dan-gerakan-pangan-murah-digencarkan-di-seluruh-indonesia/",
+  "sourceLabel": "Perum BULOG",
+  "tags": [
+   "BULOG",
+   "Pangan Murah",
+   "Nataru",
+   "Stok Beras"
+  ],
+  "body": [
+   "Perum BULOG menggelar Gerakan Pangan Murah (GPM) serentak di lebih dari 100 kabupaten/kota di 38 provinsi menjelang Natal 2026 dan Tahun Baru 2027. Program ini menjual beras, minyak goreng, gula, telur, dan bahan pangan lain dengan harga di bawah pasar, sebagai upaya meredam potensi lonjakan harga saat permintaan rumah tangga biasanya naik menjelang libur panjang. BULOG menyebut stok beras yang mereka kelola saat ini lebih dari 4 juta ton, modal utama untuk menjaga pasokan selama periode tersebut.",
+   "Kegiatan ini dijalankan lewat 26 kantor wilayah BULOG sejak 21 Desember hingga akhir tahun, menjangkau wilayah dari Aceh sampai Papua. Pada hari libur Natal sekalipun, GPM tetap dilayani di sejumlah daerah, yaitu Banda Aceh, Bandar Lampung, Karawang, Malang, Balikpapan, Jambi, Muna, dan Kolaka. Pelaksanaannya melibatkan pemerintah pusat, pemerintah daerah, TNI, dan Polri, sementara pasokan beras reguler tetap disalurkan lewat pasar rakyat, Rumah Pangan Kita, Koperasi Desa/Kelurahan Merah Putih, dan ritel modern.",
+   "Sepanjang 2026, BULOG mencatat telah menyalurkan lebih dari 1,13 juta ton beras penugasan pemerintah untuk stabilisasi pasokan dan harga (SPHP) ke seluruh Indonesia. Sekitar 381,8 ribu ton, atau hampir sepertiga dari jumlah itu, disalurkan lewat skema GPM, dengan total penyaluran seluruh komoditas pangan lewat GPM mencapai sekitar 396 ribu ton selama setahun. Di luar penugasan pemerintah itu, BULOG juga mengklaim telah menjual hampir 300 ribu ton beras premium secara komersial dengan harga di bawah Harga Eceran Tertinggi, lewat lebih dari 13 ribu gerai ritel modern.",
+   "Direktur Pemasaran Perum BULOG Rahmanto Amin Jatmiko mengatakan kekuatan cadangan beras dan jaringan distribusi perusahaan membuat masyarakat bisa berbelanja dengan tenang selama Nataru. BULOG turut mengaitkan operasi ini dengan arahan Presiden Prabowo Subianto soal kedaulatan pangan, sebagai bagian dari peran perusahaan menjaga ketersediaan dan stabilitas harga pangan nasional sepanjang tahun, bukan hanya pada musim liburan."
+  ],
+  "fotoAdegan": "Workers loading sacks of rice onto a truck outside a warehouse, vendors arranging eggs and cooking oil at an outdoor market stall",
+  "fotoSumber": "https://www.bulog.co.id/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-07.20.30.jpeg",
+  "kreditFoto": "Perum BULOG",
+  "takeaway": "Yang berubah bukan kebijakannya, melainkan skalanya: dari total 1,13 juta ton beras stabilisasi yang disalurkan BULOG sepanjang 2026, sekitar sepertiganya kini lewat Gerakan Pangan Murah yang langsung menyasar pembeli, bukan lewat kanal distribusi biasa seperti toko dan ritel. Yang kena dampak langsung adalah warga di lebih dari 100 kabupaten/kota, termasuk daerah yang tetap dilayani saat libur Natal seperti Banda Aceh dan Balikpapan, serta pedagang pasar rakyat dan toko Rumah Pangan Kita yang jadi mitra penyaluran. Pola ini menunjukkan pemerintah makin mengandalkan operasi pasar langsung ketimbang membiarkan rantai distribusi reguler saja meredam harga saat permintaan naik. Yang akan memastikan apakah langkah ini benar-benar menahan harga adalah data inflasi bahan pangan dari BPS untuk Desember 2026 dan Januari 2027, yang baru bisa dibandingkan dengan Nataru tahun-tahun sebelumnya setelah periode ini selesai.",
+  "imageV": "my13uio5"
+ },
+ {
+  "slug": "harga-emas-antam-naik-tipis-ke-rp2-440-000-per-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas Antam [Naik] Tipis ke Rp2.440.000 per Gram",
+  "deck": "Harga emas batangan Antam naik tipis Rp10.000 jadi Rp2.440.000 per gram pada 24 Desember 2026, menjelang Natal. Harga buyback ikut naik ke Rp2.382.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-tipis-ke-rp2-440-000-per-gram.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T08:45:43+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485330-harga-emas-antam-hari-ini-24-desember-2026-jadi-rp2440000-per-gram-naik-tipis-jelang-natal",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada 24 Desember 2026 naik tipis menjelang libur Natal. Berdasarkan pemantauan di laman resmi Logam Mulia, harga jual emas Antam naik Rp10.000 per gram, dari Rp2.430.000 menjadi Rp2.440.000 per gram. Kenaikan ini relevan bagi masyarakat yang biasa membeli emas sebagai hadiah atau simpanan nilai menjelang akhir tahun.",
+   "Harga beli kembali atau buyback, yaitu harga yang dibayar Antam saat nasabah menjual kembali emasnya, juga naik menjadi Rp2.382.000 per gram. Selisih sekitar Rp58.000 antara harga jual dan buyback ini mencerminkan margin yang diambil Antam, bukan kerugian investasi semata. Semakin kecil selisih itu, semakin menguntungkan posisi pemegang emas yang ingin mencairkan asetnya.",
+   "Kenaikan Rp10.000 atau sekitar 0,4 persen ini tergolong tipis dan hanya mencerminkan pergerakan satu hari. Logam Mulia sendiri menyatakan bahwa harga emas batangan Antam bisa berubah sewaktu-waktu mengikuti kondisi pasar."
+  ],
+  "fotoAdegan": "Gold bullion bars stacked neatly on a velvet display tray inside a jewelry store counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini hanya angka harian: harga jual emas Antam naik Rp10.000 menjadi Rp2.440.000 per gram, dan harga buyback naik ke Rp2.382.000 per gram. Yang terdampak adalah pembeli emas batangan untuk investasi atau hadiah akhir tahun, serta pemegang emas Antam yang berencana menjual kembali asetnya. Kenaikan 0,4 persen dalam sehari ini terlalu kecil untuk disebut tren naik, bisa saja hanya fluktuasi harian biasa yang mengikuti harga emas dunia. Yang masih kurang untuk memastikan ke mana arah harga ini adalah pergerakan selama beberapa hari atau minggu ke depan, serta data harga emas spot internasional yang biasanya jadi acuan Antam menetapkan harga jualnya.",
+  "imageV": "my13uir8"
+ },
+ {
   "slug": "bea-cukai-sita-baju-bekas-ilegal-1-226-ton-rp69-m",
   "category": "Industri",
   "title": "Bea Cukai Sita Baju Bekas [Ilegal] 1.226 Ton, Rp69 M",

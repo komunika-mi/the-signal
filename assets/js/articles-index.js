@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "obat-divestasi-51-saham-meilis-inovasi-senilai-rp255-juta",
+  "category": "Aksi Korporasi",
+  "title": "OBAT [Divestasi] 51% Saham Meilis Inovasi Senilai Rp255 Juta",
+  "deck": "OBAT melepas seluruh 51% saham di anak usaha PT Meilis Inovasi Bioteknologi senilai Rp255 juta sebagai bagian penyesuaian portofolio bisnis.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "OBAT",
+   "divestasi",
+   "anak usaha",
+   "refocusing bisnis"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_OBAT_E019_51009372-7263-431f-8a75-c727e27dd163-20261224204903.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "anak-usaha-baru-ppgl-22-desember-fokus-komoditas-logistik",
+  "category": "Aksi Korporasi",
+  "title": "Anak Usaha Baru PPGL 22 Desember: [Fokus Komoditas Logistik]",
+  "deck": "PPGL mendirikan anak usaha baru, PT Permata Garuda Logistik, lewat akta notaris 22 Desember 2026 untuk menggarap jasa pengurusan transportasi komoditas.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PPGL",
+   "anak usaha",
+   "logistik",
+   "jasa pengurusan transportasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_PPGL_E019_efb45786-6d9b-470a-b3a8-71a5bf9af27c-20261224203731.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-setujui-perluasan-kek-galang-batang-rp166-93-t",
   "category": "Industri",
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",
@@ -6494,39 +6526,6 @@ var ARTICLES = [
    "POJK"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ULTJ_E019_5fbc68c9-a051-4616-b373-02453e1b2348-20261216092700.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "lppom-mui-riset-label-halal-sebagai-strategi-pemasaran",
-  "category": "Industri",
-  "title": "LPPOM MUI Riset Label Halal Sebagai [Strategi] Pemasaran",
-  "deck": "LPPOM MUI memaparkan riset soal potensi label halal sebagai strategi pemasaran merek dalam forum industri halal di Bangkok, berdasarkan survei ke ratusan rumah tangga dan pelaku usaha di Indonesia.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/lppom-mui-riset-label-halal-sebagai-strategi-pemasaran.jpg",
-  "imageV": "mxpiwmld",
-  "tags": [
-   "LPPOM MUI",
-   "label halal",
-   "sertifikasi halal",
-   "strategi pemasaran"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483936-bisakah-label-halal-jadi-strategi-brand-positioning-lppom-mui-lakukan-riset"
- },
- {
-  "slug": "anjt-tanggapi-bursa-nestl-bunge-setop-beli-dari-frl-klarifikasi",
-  "category": "Aksi Korporasi",
-  "title": "ANJT Tanggapi Bursa: Nestlé-Bunge Setop Beli dari FRL [Klarifikasi]",
-  "deck": "ANJT menyatakan belum ada dampak material atas setopnya pembelian Nestlé dan Bunge dari First Resources Limited, pengendali Perseroan, di tengah tudingan deforestasi dan penyelidikan kebakaran lahan di Kalimantan Barat.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ANJT",
-   "First Resources Limited",
-   "deforestasi",
-   "EUDR"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ANJT_E023A_2f159edf-d1ef-4fd1-b49f-61ece0c07ec4-20261216084508.pdf",
   "sourceLabel": "IDX"
  }
 ];

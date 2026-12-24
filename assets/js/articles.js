@@ -3,6 +3,61 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "obat-divestasi-51-saham-meilis-inovasi-senilai-rp255-juta",
+  "category": "Aksi Korporasi",
+  "title": "OBAT [Divestasi] 51% Saham Meilis Inovasi Senilai Rp255 Juta",
+  "deck": "OBAT melepas seluruh 51% saham di anak usaha PT Meilis Inovasi Bioteknologi senilai Rp255 juta sebagai bagian penyesuaian portofolio bisnis.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T20:49:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_OBAT_E019_51009372-7263-431f-8a75-c727e27dd163-20261224204903.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "OBAT",
+  "tags": [
+   "OBAT",
+   "divestasi",
+   "anak usaha",
+   "refocusing bisnis"
+  ],
+  "body": [
+   "PT Brigit Biofarmaka Teknologi Tbk (OBAT) melepas seluruh kepemilikan sahamnya di PT Meilis Inovasi Bioteknologi pada 22 Desember 2026. Saham yang dilepas bernilai Rp255 juta dan mewakili 51 persen dari total saham anak usaha tersebut, yang berarti OBAT sebelumnya menjadi pemegang saham pengendali di entitas itu. Dengan transaksi ini, OBAT tidak lagi memiliki kepemilikan saham secara langsung di PT Meilis Inovasi Bioteknologi.",
+   "Dalam surat keterbukaan yang ditandatangani Direktur Utama OBAT, Is Heriyanto, perseroan menyebut langkah ini sebagai bagian dari kebijakan refocusing, yaitu meninjau ulang dan memusatkan kembali kegiatan usaha inti perseroan beserta grup usahanya. OBAT menyatakan penyesuaian portofolio ini mempertimbangkan arah pengembangan usaha, prioritas operasional, dan strategi korporasi yang ditetapkan manajemen, namun dokumen tidak merinci kinerja keuangan PT Meilis Inovasi Bioteknologi sebelum dilepas maupun identitas pembeli saham tersebut.",
+   "OBAT juga menjelaskan bahwa pelepasan ini berpotensi memengaruhi komposisi investasi dan struktur konsolidasi grup usaha, karena perseroan tidak lagi memiliki kepemilikan langsung di entitas tersebut. Perseroan menyebut perubahan status pengendalian dan konsekuensi akuntansi dari transaksi ini masih perlu mengacu pada ketentuan yang berlaku serta kondisi setelah transaksi efektif."
+  ],
+  "fotoAdegan": "Technicians in lab coats inspecting bottled herbal extract products on a factory conveyor belt, bright industrial lighting",
+  "takeaway": "Laporan ini cenderung netral bagi fundamental OBAT, sebab nilai transaksinya hanya Rp255 juta dan dokumen tidak menyebutkan apakah anak usaha yang dilepas ini selama ini untung atau rugi, sehingga belum jelas apakah langkah ini membuang beban atau justru melepas aset yang sebenarnya menguntungkan. Pos yang tersentuh adalah struktur konsolidasi dan ekuitas, karena selama OBAT menguasai 51 persen PT Meilis Inovasi Bioteknologi, aset, utang, dan hasil usaha anak usaha itu ikut digabungkan ke laporan keuangan grup OBAT, dan setelah pelepasan ini semuanya akan hilang dari neraca gabungan tersebut. Pelaku pasar biasanya mencermati pos ini karena perubahan cakupan konsolidasi bisa mengubah angka total aset dan pendapatan yang dilaporkan perseroan, meski belum tentu mencerminkan perubahan pada bisnis inti OBAT. Yang perlu dipantau berikutnya adalah laporan keuangan OBAT pada periode mendatang untuk melihat dampak riil pelepasan ini terhadap aset dan pendapatan konsolidasian, sebab dokumen ini sendiri mengakui bahwa dampak akuntansi pastinya baru bisa dinilai setelah transaksi efektif.",
+  "sentimen": "netral",
+  "peristiwa": "kepemilikan",
+  "judulIdx": "Informasi atau Fakta Material lainnya Perubahan Struktur Kepemilikan Saham pada Entitas Anak Usaha"
+ },
+ {
+  "slug": "anak-usaha-baru-ppgl-22-desember-fokus-komoditas-logistik",
+  "category": "Aksi Korporasi",
+  "title": "Anak Usaha Baru PPGL 22 Desember: [Fokus Komoditas Logistik]",
+  "deck": "PPGL mendirikan anak usaha baru, PT Permata Garuda Logistik, lewat akta notaris 22 Desember 2026 untuk menggarap jasa pengurusan transportasi komoditas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T20:37:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_PPGL_E019_efb45786-6d9b-470a-b3a8-71a5bf9af27c-20261224203731.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PPGL",
+  "tags": [
+   "PPGL",
+   "anak usaha",
+   "logistik",
+   "jasa pengurusan transportasi"
+  ],
+  "body": [
+   "PT Prima Globalindo Logistik Tbk (PPGL) mendirikan entitas anak baru bernama PT Permata Garuda Logistik, sebagaimana tercantum dalam akta notaris tertanggal 22 Desember 2026. Perusahaan baru ini bergerak di bidang jasa pengurusan transportasi dengan fokus khusus pada segmen barang komoditas, berbeda dari lini usaha PPGL yang sudah ada.",
+   "Struktur pemegang saham PT Permata Garuda Logistik terdiri dari PPGL dengan porsi 99,99 persen dan Darmawan Suryadi SM, yang juga menjabat Direktur Utama PPGL, dengan porsi 0,01 persen. Dokumen tidak menyebutkan nilai modal disetor ke anak usaha ini maupun target pendapatan yang hendak dicapai.",
+   "Dalam keterbukaan informasi ke Bursa Efek Indonesia, manajemen PPGL menyatakan pendirian anak usaha ini membawa dampak positif karena memaksimalkan kinerja usaha dan memberi nilai tambah bagi perseroan, serta tidak menimbulkan dampak negatif material terhadap kegiatan operasional, hukum, atau kondisi keuangan perusahaan."
+  ],
+  "fotoAdegan": "Workers loading sacks of agricultural commodities onto a cargo truck at a busy Indonesian logistics yard, morning light",
+  "takeaway": "Penilaian saya netral bagi fundamental PPGL, karena ini memang langkah ekspansi ke segmen logistik komoditas, tapi dokumennya tidak menyebut berapa modal yang disetor atau seberapa besar bisnis baru ini ditargetkan, jadi besar kecilnya dampak belum bisa diukur. Pos kinerja yang berpotensi tersentuh adalah kas dan ekuitas konsolidasi PPGL begitu modal benar disuntikkan ke anak usaha ini, karena kepemilikan 99,99 persen membuat seluruh aset dan kewajiban Permata Garuda Logistik nantinya digabung ke laporan keuangan induk. Kepemilikan 0,01 persen oleh Darmawan Suryadi SM, yang juga Direktur Utama PPGL, lazimnya hanya memenuhi syarat hukum minimal dua pemegang saham dan bukan sinyal apa pun. Yang perlu dipantau berikutnya adalah laporan keuangan PPGL ke depan untuk melihat berapa modal yang benar-benar ditempatkan di anak usaha ini dan apakah ada kontribusi pendapatan dari segmen komoditas tersebut, karena dokumen ini sendiri tidak mencantumkan jadwal operasional atau target kinerja.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pendirian Entitas Anak Baru"
+ },
+ {
   "slug": "pemerintah-setujui-perluasan-kek-galang-batang-rp166-93-t",
   "category": "Industri",
   "title": "Pemerintah [Setujui] Perluasan KEK Galang Batang Rp166,93 T",

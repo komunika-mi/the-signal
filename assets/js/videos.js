@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "Ch2fh9962q0",
+  "title": "Wapres Diskusi Pemulihan Ekonomi Papua dengan 20 Ekonom",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Wakil Presiden Andi Amran Sulaiman bertemu 20 ekonom di Jakarta untuk menghimpun masukan percepatan pembangunan dan pemulihan ekonomi Papua.",
+  "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena memberi gambaran arah kebijakan pemerintah dalam mempercepat pembangunan ekonomi Papua.",
+  "terbit": "2026-12-24T01:27:43+00:00"
+ },
+ {
+  "id": "0dN_O9XqVIw",
+  "title": "Akad Massal 71.000 Rumah Subsidi Senilai Rp1 Triliun",
+  "category": "Perbankan",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto meresmikan akad massal 71.000 unit KPR rumah subsidi dan KUR perumahan senilai Rp1 triliun di Indonesia.",
+  "takeaway": "Skala pembiayaan KPR subsidi dan KUR ini relevan bagi pembaca ekonomi karena mencerminkan dampaknya terhadap sektor perbankan dan properti.",
+  "terbit": "2026-12-24T01:24:19+00:00"
+ },
+ {
   "id": "JDAZ2oAiaUw",
   "title": "Komisi XI DPR dan AFPI Beda Pandangan soal Pinjol dan Pindar",
   "category": "Perbankan",

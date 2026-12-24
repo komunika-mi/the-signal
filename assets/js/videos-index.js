@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "Ch2fh9962q0",
+  "title": "Wapres Diskusi Pemulihan Ekonomi Papua dengan 20 Ekonom",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Wakil Presiden Andi Amran Sulaiman bertemu 20 ekonom di Jakarta untuk menghimpun masukan percepatan pembangunan dan pemulihan ekonomi Papua.",
+  "takeaway": "Pertemuan ini penting bagi pembaca ekonomi karena memberi gambaran arah kebijakan pemerintah dalam mempercepat pembangunan ekonomi Papua."
+ },
+ {
+  "id": "0dN_O9XqVIw",
+  "title": "Akad Massal 71.000 Rumah Subsidi Senilai Rp1 Triliun",
+  "category": "Perbankan",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto meresmikan akad massal 71.000 unit KPR rumah subsidi dan KUR perumahan senilai Rp1 triliun di Indonesia.",
+  "takeaway": "Skala pembiayaan KPR subsidi dan KUR ini relevan bagi pembaca ekonomi karena mencerminkan dampaknya terhadap sektor perbankan dan properti."
+ },
+ {
   "id": "JDAZ2oAiaUw",
   "title": "Komisi XI DPR dan AFPI Beda Pandangan soal Pinjol dan Pindar",
   "category": "Perbankan",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Pergerakan penumpang di Bandara Soekarno-Hatta diperkirakan naik hingga 190 ribu orang per hari menjelang libur Natal dan Tahun Baru, sehingga pengelola bandara menyiapkan langkah antisipasi.",
   "takeaway": "Lonjakan penumpang musim liburan ini relevan bagi pembaca ekonomi karena menggambarkan dampak musiman terhadap sektor transportasi dan pariwisata."
- },
- {
-  "id": "uNEo551xz8k",
-  "title": "Gerai Desa, Geliat Ekonomi Warga",
-  "category": "UMKM",
-  "program": "Kabar Petang",
-  "summary": "Koperasi Desa dan Kelurahan Merah Putih memasuki babak baru, dari sekadar membangun infrastruktur dan kelembagaan menjadi mulai beroperasi melayani transaksi warga di ribuan desa.",
-  "takeaway": "Menarik bagi pembaca ekonomi karena memperlihatkan perkembangan nyata program koperasi desa dari tahap pembangunan menuju operasional yang menyentuh ekonomi warga langsung."
- },
- {
-  "id": "_BbXqpZQ9FA",
-  "title": "Pegawai Bank Sentral Korea Selatan Demo Tolak Pemindahan Kantor",
-  "category": "Moneter",
-  "program": "OneNews Update",
-  "summary": "Ratusan pegawai Bank of Korea turun ke jalan menolak rencana pemindahan kantor pusat bank sentral tersebut dari Seoul.",
-  "takeaway": "Dinamika internal bank sentral ini relevan untuk memantau stabilitas kelembagaan otoritas moneter di kawasan."
  }
 ];

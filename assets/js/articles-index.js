@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "srtg-ubah-ad-transaksi-besar-direksi-wajib-restu-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SRTG Ubah AD: Transaksi Besar Direksi Wajib Restu [Komisaris]",
+  "deck": "Saratoga mengubah Pasal 17 ayat (1) Anggaran Dasar: transaksi besar seperti pinjaman, pendirian usaha baru, atau penjaminan kini perlu izin Dewan Komisaris jika nilainya di atas 10% ekuitas.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SRTG",
+   "anggaran dasar",
+   "tata kelola",
+   "Saratoga"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_SRTG_E019_982f80f7-f194-4828-8efe-331911d8ac5a-20261224220200.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah",
   "category": "Makroekonomi",
   "title": "Wapres Amran Dorong Percepatan [Investasi] Redam Tekanan Rupiah",
@@ -20,6 +36,22 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/485451-wapres-amran-fokus-dorong-investasi-masuk-ke-indonesia"
+ },
+ {
+  "slug": "enak-restrukturisasi-kredit-bca-rp223-6-m-jatuh-tempo-2033",
+  "category": "Aksi Korporasi",
+  "title": "ENAK Restrukturisasi Kredit BCA Rp223,6 M: [Jatuh Tempo] 2033",
+  "deck": "ENAK menandatangani perubahan perjanjian kredit dengan BCA senilai Rp223,575 miliar, menjadwalkan ulang pembayaran pokok dan memundurkan jatuh tempo ke 14 November 2033.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ENAK",
+   "BCA",
+   "restrukturisasi kredit",
+   "transaksi material"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_ENAK_E019_177d68a1-a7f2-45ac-a76e-82683350053c-20261224215059.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional",
@@ -6495,38 +6527,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483962-the-ultimate-10k-series-2026-resmi-berakhir-di-semarang-bank-bjb-dorong-sport-tourism-dan-ekonomi-daerah"
- },
- {
-  "slug": "public-expose-arti-ekuitas-minus-rp204-7-miliar",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose ARTI: [Ekuitas Minus] Rp204,7 Miliar",
-  "deck": "Materi public expose tahunan ARTI mengungkap ekuitas negatif Rp204,7 miliar dan pendapatan anjlok 50%, sementara anak usaha masih berstatus PKPU.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARTI",
-   "Ratu Prabu Energi",
-   "Public Expose",
-   "PKPU"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARTI_E003_93704d22-c085-446f-8a24-8c152c80d2b8-20261216111246.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri",
-  "category": "Perbankan",
-  "title": "Jejak Kas Masjid Purwokerto di Balik Usia [131] Tahun BRI",
-  "deck": "BRI menandai 131 tahun berdiri, bermula dari inisiatif seorang patih di Purwokerto pada 1895 yang sempat ingin memakai kas masjid sebelum akhirnya berkembang jadi bank rakyat.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/jejak-kas-masjid-purwokerto-di-balik-usia-131-tahun-bri.jpg",
-  "imageV": "mxpodwh1",
-  "tags": [
-   "BRI",
-   "HUT BRI ke-131",
-   "Purwokerto",
-   "BUMN"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483951-berawal-dari-kas-masjid-di-purwokerto-bri-pertahankan-komitmen-selama-131-tahun"
  }
 ];

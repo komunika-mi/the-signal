@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "srtg-ubah-ad-transaksi-besar-direksi-wajib-restu-komisaris",
+  "category": "Aksi Korporasi",
+  "title": "SRTG Ubah AD: Transaksi Besar Direksi Wajib Restu [Komisaris]",
+  "deck": "Saratoga mengubah Pasal 17 ayat (1) Anggaran Dasar: transaksi besar seperti pinjaman, pendirian usaha baru, atau penjaminan kini perlu izin Dewan Komisaris jika nilainya di atas 10% ekuitas.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T22:01:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_SRTG_E019_982f80f7-f194-4828-8efe-331911d8ac5a-20261224220200.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SRTG",
+  "tags": [
+   "SRTG",
+   "anggaran dasar",
+   "tata kelola",
+   "Saratoga"
+  ],
+  "body": [
+   "PT Saratoga Investama Sedaya Tbk (SRTG) mengubah Pasal 17 ayat (1) Anggaran Dasar berdasarkan Akta Pernyataan Keputusan Rapat No. 149 tertanggal 16 Desember 2026 yang dibuat di hadapan notaris Jose Dima Satria. Perubahan ini telah mendapat Penerimaan Pemberitahuan dari Menteri Hukum dan HAM sesuai surat No. AHU-AH.01.03-0287808 tertanggal 23 Desember 2026, sehingga sudah berlaku efektif.",
+   "Isi pasal yang baru mengatur bahwa Direksi tetap berwenang mewakili dan mengikat Perseroan dalam segala hal, tetapi untuk empat jenis tindakan tertentu wajib mendapat persetujuan lebih dulu dari Dewan Komisaris apabila nilainya melebihi 10 persen dari total ekuitas Perseroan menurut laporan keuangan konsolidasian audit terakhir. Empat tindakan itu adalah: meminjam atau meminjamkan uang oleh Perseroan maupun Entitas Anak (di luar penarikan dana dari bank), mendirikan usaha baru atau ikut serta di perusahaan lain di dalam maupun luar negeri, menjual atau melepas penyertaan di anak perusahaan atau menjaminkan aset, serta menjadikan Perseroan atau Entitas Anak sebagai penjamin utang pihak lain.",
+   "Laporan ini ditandatangani oleh Diah Fahrani dari Divisi Hukum dan Sekretaris Perusahaan. Perseroan menyatakan perubahan ini tidak berdampak material terhadap kegiatan operasional, hukum, kondisi keuangan, maupun kelangsungan usaha."
+  ],
+  "fotoAdegan": "Glass-walled corporate office tower lobby in Jakarta, employees walking past a reception desk, soft evening light, no visible signage",
+  "takeaway": "Perubahan ini netral bagi Saratoga, sebab tidak mengubah satu pun angka keuangan, hanya menata ulang siapa yang harus mengizinkan transaksi besar di dalam perusahaan. Yang disentuh adalah ekuitas, yaitu modal bersih perusahaan setelah aset dikurangi utang, yang kini dipakai sebagai patokan baru kapan Direksi wajib minta izin Dewan Komisaris sebelum meminjam dana besar, mendirikan usaha baru, melepas saham anak usaha, atau menjadi penjamin utang pihak lain. Bagi pemegang saham, aturan ini berarti ada lapisan pengawasan tambahan khusus untuk transaksi besar, yang relevan bagi perusahaan holding seperti Saratoga yang rutin membeli dan menjual kepemilikan di anak usaha. Dokumen ini tidak menyebut agenda atau tenggat baru karena perubahan sudah efektif sejak disahkan Kemenkumham pada 23 Desember 2026, sehingga yang perlu dipantau selanjutnya adalah apakah aturan baru ini benar diterapkan saat Saratoga mengambil keputusan transaksi besar berikutnya.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Ringkasan Perubahan Anggaran Dasar PT Saratoga Investama Sedaya Tbk (&#34;Perseroan&#34;)"
+ },
+ {
   "slug": "wapres-amran-dorong-percepatan-investasi-redam-tekanan-rupiah",
   "category": "Makroekonomi",
   "title": "Wapres Amran Dorong Percepatan [Investasi] Redam Tekanan Rupiah",
@@ -28,6 +55,43 @@ var ARTICLES = [
   "kreditFoto": "tvOneNews",
   "takeaway": "Yang berubah di sini bukan aturan baru, melainkan penegasan arah: pemerintah menjadikan kecepatan realisasi investasi, bukan ekspor atau belanja negara, sebagai alat utama menambah pasokan uang asing di tengah rupiah yang tertekan, sambil mengajak ekonom membahas langsung hambatan di lapangan. Yang paling terdampak adalah calon investor yang realisasinya masih tertahan serta pencari kerja di sektor-sektor penerima investasi, mengingat sampai kuartal III 2026 realisasi baru 75,4 persen dari target setahun dengan 2,19 juta pekerja terserap. Hendri Saparini sendiri mengakui masih ada jarak antara minat investor dan realisasi sebenarnya, jadi dorongan ini baru benar-benar berarti kalau pemerintah betul-betul mengurai hambatan itu, bukan sekadar mengumpulkan ekonom untuk berdiskusi. Yang akan menunjukkan apakah jarak itu mengecil atau tetap lebar adalah data realisasi investasi kuartal IV 2026 dari BKPM yang biasanya dirilis awal tahun depan, karena di situ akan terlihat apakah sisa 24,6 persen target tahunan berhasil terkejar.",
   "imageV": "my1qcyjw"
+ },
+ {
+  "slug": "enak-restrukturisasi-kredit-bca-rp223-6-m-jatuh-tempo-2033",
+  "category": "Aksi Korporasi",
+  "title": "ENAK Restrukturisasi Kredit BCA Rp223,6 M: [Jatuh Tempo] 2033",
+  "deck": "ENAK menandatangani perubahan perjanjian kredit dengan BCA senilai Rp223,575 miliar, menjadwalkan ulang pembayaran pokok dan memundurkan jatuh tempo ke 14 November 2033.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T21:50:57",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_ENAK_E019_177d68a1-a7f2-45ac-a76e-82683350053c-20261224215059.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ENAK",
+  "tags": [
+   "ENAK",
+   "BCA",
+   "restrukturisasi kredit",
+   "transaksi material"
+  ],
+  "body": [
+   "PT Champ Resto Indonesia Tbk (ENAK) menandatangani Perubahan Perjanjian Kredit dengan PT Bank Central Asia Tbk pada 22 Desember 2026. Perubahan ini mencakup 11 fasilitas kredit dari BCA, yaitu Fasilitas Kredit Lokal (Rekening Koran), Time Loan Revolving, Installment Loan, Kredit Investasi, dan Fasilitas Multi. Nilai perubahan perjanjian ini mencapai Rp223.575.000.000, yaitu seluruh saldo pokok kredit Perseroan yang masih berjalan, dan jumlah ini sudah melebihi 20 persen dari ekuitas Perseroan menurut laporan keuangan kuartal ketiga 2026 yang dilaporkan pada 29 Oktober 2026. Karena melewati ambang itu, transaksi ini tergolong Transaksi Material menurut Pasal 3 ayat 1 POJK Nomor 17/POJK.04/2020, tapi karena berupa pinjaman langsung dari bank, Perseroan tidak wajib memakai jasa penilai independen maupun meminta persetujuan RUPS.",
+   "Ada empat perubahan pokok dalam kesepakatan ini. Pertama, syarat penarikan dan penggunaan fasilitas kredit disesuaikan, termasuk pemblokiran sisa plafon yang belum ditarik pada seluruh fasilitas Installment Loan dan Kredit Investasi, artinya Perseroan tidak bisa lagi menarik tambahan dana dari dua fasilitas tersebut. Kedua, jadwal pembayaran pokok utang untuk Installment Loan dan Kredit Investasi dijadwalkan ulang mulai Desember 2026. Ketiga, jatuh tempo seluruh fasilitas Installment Loan dan Kredit Investasi ditetapkan baru pada 14 November 2033. Keempat, ada penyesuaian ketentuan agunan, kewajiban memenuhi rasio keuangan tertentu (financial covenants), serta kewajiban menaruh sejumlah dana di rekening penahanan khusus (retention account) yang dikuasai bank.",
+   "Perseroan menyatakan perubahan ini tidak berdampak material terhadap kegiatan operasional maupun kondisi hukumnya. Surat keterbukaan informasi ditandatangani Direktur Utama Ridwan Budijono, dan surat pernyataan pendukungnya diteken oleh jajaran komisaris, yaitu Komisaris Utama Christian Sugiarto bersama Komisaris Independen M. Noor Rachman Soejoeti dan Suwarno, serta jajaran direksi, yaitu Ridwan Budijono, Wakil Direktur Utama Hendrik Alexander Wanggur Mboi, dan Direktur Sjariful Haq. Mereka menyatakan transaksi ini tidak mengandung benturan kepentingan dan seluruh informasi material telah diungkapkan."
+  ],
+  "fotoAdegan": "Interior of a casual dining restaurant kitchen, staff in uniform plating food at a stainless steel counter, warm lighting",
+  "takeaway": "Laporan ini cenderung netral dengan catatan waspada, karena intinya bukan dana segar masuk, melainkan penataan ulang utang lama senilai Rp223,6 miliar dengan syarat yang justru lebih ketat, seperti pemblokiran sisa plafon dan kewajiban menaruh dana di rekening khusus yang dikuasai bank. Yang tersentuh adalah pos arus kas dan beban utang, bukan ekuitas atau laba per saham, karena mundurnya jatuh tempo ke 2033 meringankan tekanan pembayaran pokok dalam waktu dekat, sementara pemblokiran plafon membatasi ruang Perseroan menarik dana tambahan dari dua fasilitas kreditnya. Langkah bank menambah syarat rasio keuangan dan rekening penahanan dana biasanya menandakan bank ingin kontrol lebih ketat atas arus kas debitur, bukan sekadar formalitas administratif. Yang perlu dipantau berikutnya adalah kepatuhan ENAK terhadap rasio keuangan baru dan ketentuan rekening penahanan dana yang mulai berlaku sejak Desember 2026, serta apakah jadwal pembayaran pokok menuju jatuh tempo 14 November 2033 berjalan sesuai rencana.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Informasi atau Fakta Material atas Penandatanganan Perubahan Perjanjian Kredit dengan PT Bank Central Asia Tbk",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Penandatanganan perubahan perjanjian kredit dengan BCA"
+   },
+   {
+    "tanggal": "2033-11-14",
+    "acara": "Jatuh tempo baru fasilitas Installment Loan dan Kredit Investasi"
+   }
+  ]
  },
  {
   "slug": "investasi-infrastruktur-energi-jadi-kunci-ekonomi-nasional",
@@ -13732,8 +13796,8 @@ var ARTICLES = [
  {
   "slug": "transaksi-afiliasi-buva-rp150-miliar-suntik-modal-ke-blv",
   "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi BUVA Rp150 Miliar: [Suntik Modal] ke BLV",
-  "deck": "BUVA menambah modal disetor anak usaha PT Bukit Lagoi Villa Rp150 miliar, kepemilikannya naik tipis jadi 99,96%.",
+  "title": "Transaksi Afiliasi BUVA Rp5 Miliar: [Suntik Modal] Lagi ke BLV",
+  "deck": "BUVA kembali menambah modal disetor anak usaha PT Bukit Lagoi Villa Rp5 miliar pada 22 Desember 2026, melanjutkan rangkaian suntikan modal setelah Rp150 miliar awal bulan ini.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T19:42:42",
@@ -13744,18 +13808,28 @@ var ARTICLES = [
    "BUVA",
    "transaksi afiliasi",
    "BLV",
-   "penambahan modal"
+   "modal disetor"
   ],
   "body": [
-   "PT Bukit Uluwatu Villa Tbk (BUVA) melaporkan transaksi afiliasi berupa penambahan modal ditempatkan dan disetor pada anak usahanya, PT Bukit Lagoi Villa (BLV), senilai Rp150 miliar pada 11 Desember 2026. Modal disetor dan ditempatkan BLV naik dari Rp451,261 miliar menjadi Rp601,261 miliar, dengan nilai nominal Rp1 juta per lembar saham. Saham BUVA di BLV bertambah dari 451.011 lembar menjadi 601.011 lembar, sehingga kepemilikan BUVA di BLV naik dari 99,94% menjadi 99,96%.",
-   "Pemegang saham minoritas BLV, PT Nusantara Bali Realti, tetap memegang 250 lembar saham yang sama baik sebelum maupun sesudah transaksi, namun porsi kepemilikannya terdilusi dari 0,06% menjadi 0,04% karena hanya BUVA yang menambah setoran modal. Transaksi ini digolongkan afiliasi karena BUVA berstatus pengendali BLV lewat kepemilikan mayoritas dan kesamaan direksi atau komisaris di kedua perusahaan. Dalam dokumen, transaksi dinyatakan wajar meski tidak ada nama KJPP atau penilai independen yang disebut, dan laporan ditandatangani Direktur BUVA Cindy Budijono.",
-   "Laporan ini terbit lima hari setelah BUVA menyuntik modal Rp199,26 miliar ke anak usaha lain, PT Bukit Bedugul Pratama (BBP), pada 10 Desember 2026, dan sepekan setelah BUVA merampungkan rights issue kedua senilai Rp1,54 triliun pada 9 Desember 2026 yang sebagian dipakai melunasi utang ke Bank Mandiri."
+   "PT Bukit Uluwatu Villa Tbk (BUVA) kembali menambah modal ditempatkan dan disetor pada anak usahanya, PT Bukit Lagoi Villa (BLV), senilai Rp5 miliar pada 22 Desember 2026. Ini transaksi afiliasi ketiga dalam sebulan terakhir yang ditujukan ke BLV maupun anak usaha lain BUVA.",
+   "Dengan tambahan ini, modal ditempatkan dan disetor BLV naik dari Rp601,261 miliar menjadi Rp606,261 miliar. Saham BUVA di BLV bertambah dari 601.011 lembar menjadi 606.011 lembar, namun porsi kepemilikan BUVA tetap di angka 99,96% karena pemegang saham minoritas, PT Nusantara Bali Realti, tidak ikut menambah setoran. Nusantara Bali Realti tetap memegang 250 lembar saham yang sama, dengan porsi kepemilikan tetap 0,04%.",
+   "Transaksi ini digolongkan afiliasi karena BUVA berstatus pengendali BLV lewat kepemilikan mayoritas dan kesamaan direksi atau komisaris di kedua perusahaan. Dokumen menyatakan transaksi wajar tanpa menyebut nama KJPP atau penilai independen, dan ditandatangani Direktur BUVA Cindy Budijono.",
+   "Suntikan modal ini menyusul penambahan Rp150 miliar ke BLV pada 11 Desember 2026 dan Rp199,26 miliar ke anak usaha lain, PT Bukit Bedugul Pratama, pada 10 Desember 2026. Semua transaksi ini terjadi tak lama setelah BUVA merampungkan rights issue kedua senilai Rp1,54 triliun pada 9 Desember 2026, yang sebagian dananya dipakai melunasi utang ke Bank Mandiri."
   ],
   "fotoAdegan": "Construction workers finishing a cliffside villa resort in Bali, scaffolding visible, ocean view, soft morning light",
-  "takeaway": "Netral, karena transaksi ini pada dasarnya hanya memindahkan dana dari BUVA sebagai induk ke BLV yang memang sudah dikuasai hampir penuh, bukan dana segar dari pihak luar yang menambah kekayaan pemegang saham publik. Yang tersentuh adalah pos ekuitas: modal disetor dan ditempatkan BLV naik Rp150 miliar, tapi di neraca konsolidasi BUVA ini cuma pemindahan dari pos investasi menjadi modal anak usaha, sehingga ekuitas gabungan tidak bertambah. Pemegang saham minoritas BLV, PT Nusantara Bali Realti, tetap memegang 250 lembar saham yang sama, tapi porsinya terdilusi dari 0,06% jadi 0,04% karena hanya BUVA yang menambah setoran. Dokumen ini tidak menyebut tenggat atau agenda lanjutan, tapi patut dicermati apakah pola suntikan modal ke anak usaha seperti ini berlanjut ke entitas lain menyusul rampungnya rights issue BUVA Rp1,54 triliun pada 9 Desember lalu.",
+  "takeaway": "Penilaian tetap netral, bahkan lebih jelas kali ini karena nilainya hanya Rp5 miliar, jauh lebih kecil dari suntikan sebelumnya, dan sama sekali tidak mengubah peta kendali BUVA atas BLV yang tetap 99,96%. Pos yang tersentuh adalah ekuitas dan kas: modal disetor BLV naik jadi Rp606,261 miliar, tapi di neraca konsolidasi BUVA ini cuma pemindahan dari kas dan pos investasi ke modal anak usaha, sementara pemegang saham minoritas BLV, PT Nusantara Bali Realti, tidak terdilusi lebih jauh karena porsinya sudah stabil di 0,04%. Dokumen ini tidak menyebut tenggat atau agenda baru, tapi pola tiga suntikan modal ke anak usaha dalam sebulan terakhir, menyusul rights issue BUVA Rp1,54 triliun, layak terus dipantau untuk melihat apakah dana hasil rights issue memang habis dialokasikan ke entitas anak atau masih ada sisa yang dipakai hal lain.",
   "sentimen": "netral",
   "peristiwa": "transaksi",
-  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-24T23:11:35",
+    "ringkas": "BUVA kembali suntik modal Rp5 miliar ke BLV pada 22 Desember 2026, menyusul suntikan Rp150 miliar sepekan sebelumnya.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_BUVA_E025A_c79d0979-007b-44c2-b730-1fa6c2035529-20261224231137.pdf",
+    "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+   }
+  ],
+  "diperbarui": "2026-12-24T23:11:35"
  },
  {
   "slug": "transaksi-afiliasi-buva-rp390-34-miliar-suntik-modal-ke-bpp",

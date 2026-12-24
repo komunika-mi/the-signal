@@ -5,6 +5,56 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "pungutan-ekspor-sawit-ke-uni-eropa-resmi-dibebaskan-2027",
+  "category": "Industri",
+  "title": "Pungutan Ekspor Sawit ke Uni Eropa Resmi [Dibebaskan] 2027",
+  "deck": "Pemerintah membebaskan pungutan ekspor sawit ke Uni Eropa mulai 2027 lewat skema kuota IEU-CEPA, sambil mempercepat sistem sertifikasi ISPO dan melanjutkan subsidi solar khusus nelayan.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/buruh-pabrik.jpg",
+  "tags": [
+   "Sawit",
+   "Ekspor",
+   "Uni Eropa",
+   "ISPO"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7318/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "pln-teken-11-kontrak-baru-kejar-target-ruptl-2034",
+  "category": "Energi",
+  "title": "PLN Teken [11] Kontrak Baru Kejar Target RUPTL 2034",
+  "deck": "PLN menandatangani 11 kontrak baru untuk pembangkit energi terbarukan dan jaringan transmisi, melanjutkan percepatan proyek RUPTL 2025-2034.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/pln-teken-11-kontrak-baru-kejar-target-ruptl-2034.jpg",
+  "imageV": "my197n9y",
+  "tags": [
+   "PLN",
+   "RUPTL",
+   "transmisi listrik",
+   "energi terbarukan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485373-percepat-realisasi-ruptl-pln-kembali-teken-11-kontrak-strategis-untuk-pembangun"
+ },
+ {
+  "slug": "bea-cukai-sita-1-226-ton-pakaian-bekas-impor-ilegal",
+  "category": "Industri",
+  "title": "Bea Cukai Sita [1.226] Ton Pakaian Bekas Impor Ilegal",
+  "deck": "DJBC mencatat 577 penindakan pakaian bekas impor ilegal sepanjang 2026 senilai Rp69,07 miliar, naik 49 persen dari tahun sebelumnya.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/bea-cukai-sita-1-226-ton-pakaian-bekas-impor-ilegal.jpg",
+  "imageV": "my197nnt",
+  "tags": [
+   "bea cukai",
+   "pakaian bekas impor ilegal",
+   "menteri keuangan",
+   "suahasil nazara"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485368-bea-cukai-berhasil-tindak-1226-ton-pakaian-bekas-impor-ilegal-senilai-rp6907-m"
+ },
+ {
   "slug": "bulog-siagakan-stok-beras-4-juta-ton-jelang-nataru",
   "category": "BUMN",
   "title": "BULOG Siagakan Stok Beras [4 Juta] Ton Jelang Nataru",
@@ -956,7 +1006,7 @@ var ARTICLES = [
   "title": "Tempe Jadi Warisan UNESCO, Kemendag Genjot [Ekspor]",
   "deck": "Kemendag mendorong ekspor tempe menyusul pengakuan UNESCO atas Budaya Tempe Indonesia, dengan nilai ekspor Januari-Oktober 2026 tercatat naik 191 persen menjadi USD4,71 juta.",
   "date": "23 Desember 2026",
-  "image": "assets/img/buruh-pabrik.jpg",
+  "image": "assets/img/pabrik-gula.jpg",
   "tags": [
    "Tempe",
    "Ekspor",
@@ -2119,7 +2169,7 @@ var ARTICLES = [
   "title": "Investasi KEK Tembus [Rp382] Triliun, Serap 330 Ribu Pekerja",
   "deck": "Pemerintah memaparkan capaian 25 Kawasan Ekonomi Khusus senilai Rp382,1 triliun investasi dan 330 ribu tenaga kerja, sembari menyiapkan dorongan baru menjelang 2027.",
   "date": "21 Desember 2026",
-  "image": "assets/img/pabrik-gula.jpg",
+  "image": "assets/img/tambang-mineral.jpg",
   "tags": [
    "KEK",
    "Investasi",
@@ -5244,7 +5294,7 @@ var ARTICLES = [
   "title": "Parlemen Eropa [Sahkan] Perjanjian Dagang RI-UE, Berlaku 2027",
   "deck": "Parlemen Eropa meloloskan IEU-CEPA dan IPA dengan dukungan mayoritas, membuka jalan perjanjian dagang dan investasi RI-UE berlaku mulai 1 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/tambang-mineral.jpg",
+  "image": "assets/img/moneter-bi.jpg",
   "tags": [
    "IEU-CEPA",
    "Uni Eropa",
@@ -6478,55 +6528,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_TOTL_E019_e2036190-4121-44fd-9911-fb578fd315d5-20261216083123.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "hgii-sse-gagal-lolos-lelang-plta-350-mw-lanjut-ke-ronde-2027",
-  "category": "Aksi Korporasi",
-  "title": "HGII: SSE [Gagal] Lolos Lelang PLTA 350 MW, Lanjut ke Ronde 2027",
-  "deck": "Anak usaha HGII, PT Siantar Sitanduk Energi, dinyatakan tak lolos lelang pengadaan listrik PLTA 350 MW dari PLN dan akan ikut proses baru yang diperkirakan digelar semester I 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HGII",
-   "PLTA",
-   "PLN",
-   "penggunaan dana IPO"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HGII_E019_bd00778d-74db-4d5d-9a8b-b620a3ed4c43-20261216064341.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027",
-  "category": "Industri",
-  "title": "Pangsa Pasar Mobil [Listrik] Diproyeksi Capai 20% pada 2027",
-  "deck": "GAIKINDO memperkirakan pangsa pasar mobil listrik naik ke sekitar 20 persen pada 2027, dari posisi 18-19 persen saat ini, didorong insentif dan kenaikan harga BBM.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/pangsa-pasar-mobil-listrik-diproyeksi-capai-20-pada-2027.jpg",
-  "imageV": "mxpcihse",
-  "tags": [
-   "GAIKINDO",
-   "mobil listrik",
-   "TKDN",
-   "otomotif"
-  ],
-  "kreditFoto": "Gabungan Industri Kendaraan Bermotor Indonesia",
-  "sourceUrl": "https://www.gaikindo.or.id/proyeksi-gaikindo-pangsa-pasar-mobil-listrik-mencapai-20-persen-pada-2027/",
-  "sourceLabel": "Gabungan Industri Kendaraan Bermotor Indonesia"
- },
- {
-  "slug": "indonesia-as-tandatangani-amendemen-perjanjian-dagang",
-  "category": "Global",
-  "title": "Indonesia-AS Tandatangani [Amendemen] Perjanjian Dagang",
-  "deck": "Di sela KTT G20 Miami, Indonesia dan AS merevisi perjanjian dagang resiprokal untuk merespons ancaman tarif tambahan yang diusulkan USTR akhir November 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/moneter-bi.jpg",
-  "tags": [
-   "perdagangan",
-   "tarif",
-   "Amerika Serikat",
-   "ekspor"
-  ],
-  "sourceUrl": "https://ekon.go.id/publikasi/detail/7308/indonesia-dan-amerika-serikat-tandatangani-amendemen-perjanjian-perdagangan-perkuat-kepastian-pasar-bagi-ekspor-indonesia",
-  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
  }
 ];

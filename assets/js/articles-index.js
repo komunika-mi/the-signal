@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-sgro-rp170-75-miliar-suntik-modal-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SGRO Rp170,75 Miliar: [Suntik Modal] ke Anak Usaha",
+  "deck": "SGRO dan anak usahanya menambah modal Rp170,75 miliar ke 11 perusahaan terkendali pada 23 Desember 2026, dicatat sebagai transaksi afiliasi untuk membiayai kegiatan usaha.",
+  "date": "24 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SGRO",
+   "Transaksi Afiliasi",
+   "Penambahan Modal",
+   "Prime Agri Resources"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_SGRO_E025A_fae4bf2e-dcc7-4018-9e6f-88b9b4bc8381-20261224224048.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "srtg-ubah-ad-transaksi-besar-direksi-wajib-restu-komisaris",
   "category": "Aksi Korporasi",
   "title": "SRTG Ubah AD: Transaksi Besar Direksi Wajib Restu [Komisaris]",
@@ -6510,22 +6526,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WGSH_E019_3a695e46-ce24-41a2-84ae-293af9c0d3a2-20261216114910.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor",
-  "category": "Bisnis",
-  "title": "Semarang 10K 2026 Cetak [Rekor] Peserta, bank bjb Jadi Sponsor",
-  "deck": "Semarang 10K 2026 menutup The Ultimate 10K Series dengan 3.500 pelari, rekor peserta terbanyak, didukung bank bjb untuk mendorong sport tourism daerah.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/semarang-10k-2026-cetak-rekor-peserta-bank-bjb-jadi-sponsor.jpg",
-  "imageV": "mxpodw1o",
-  "tags": [
-   "bank bjb",
-   "Semarang 10K",
-   "sport tourism",
-   "lari"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483962-the-ultimate-10k-series-2026-resmi-berakhir-di-semarang-bank-bjb-dorong-sport-tourism-dan-ekonomi-daerah"
  }
 ];

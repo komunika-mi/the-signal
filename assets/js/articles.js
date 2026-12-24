@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-sgro-rp170-75-miliar-suntik-modal-ke-anak-usaha",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi SGRO Rp170,75 Miliar: [Suntik Modal] ke Anak Usaha",
+  "deck": "SGRO dan anak usahanya menambah modal Rp170,75 miliar ke 11 perusahaan terkendali pada 23 Desember 2026, dicatat sebagai transaksi afiliasi untuk membiayai kegiatan usaha.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "24 Desember 2026",
+  "isoDate": "2026-12-24T22:40:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261224_SGRO_E025A_fae4bf2e-dcc7-4018-9e6f-88b9b4bc8381-20261224224048.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SGRO",
+  "tags": [
+   "SGRO",
+   "Transaksi Afiliasi",
+   "Penambahan Modal",
+   "Prime Agri Resources"
+  ],
+  "body": [
+   "PT Prime Agri Resources Tbk (SGRO), dahulu bernama Sampoerna Agro, bersama tiga entitas yang sama-sama dikendalikannya, yaitu PT Sungai Rangit (SR), PT Sungai Menang (SM), dan PT Usaha Agro Indonesia (UAI), melakukan penambahan modal ke 11 perusahaan terkendali dengan total nilai Rp170,75 miliar pada 23 Desember 2026. SGRO sendiri menyuntik modal langsung ke PT Palma Timur Sejahtera (PTSJ) sebesar Rp1,3 miliar dan PT Gading Jaya Agro (GJA) sebesar Rp5,2 miliar, sementara UAI yang juga pemegang saham minoritas di kedua perusahaan itu melepaskan haknya untuk ikut menambah modal sehingga kepemilikan SGRO di PTSJ dan GJA tetap 99,99 persen.",
+   "Transaksi terbesar terjadi di PT Nusantara Sarana Alam (NSA), yang menerima tambahan modal Rp56,6 miliar dari SR dan Rp6 miliar dari SM. Karena porsi SR jauh lebih besar, kepemilikan SR di NSA naik dari 39,72 persen menjadi 46,32 persen, sementara kepemilikan SM turun dari 60,27 persen menjadi 53,67 persen. Pola serupa, SR menambah modal lebih besar dari SM sehingga sahamnya membesar sementara saham SM mengecil, terjadi di PT Usaha Agro Indonesia Utama (APU, total Rp10,6 miliar), PT Kusuma Mentari Makmur (KMM, total Rp13,85 miliar), PT Pertiwi Agro Sejahtera (PAS, total Rp32,7 miliar), dan PT Tebar Tandan Tenerah (TTT, total Rp42,3 miliar). Selain itu, SM sendirian menambah modal PT Kedurang Prakarsa Nabati (KPN) sebesar Rp2 miliar, dan UAI menambah modal PT Jasa Agro Mandiri (JAM) sebesar Rp200 juta.",
+   "Dalam salah satu akta notaris yang dikutip, alasan penambahan modal disebutkan untuk keperluan pembiayaan kegiatan usaha perseroan. Opini kewajaran transaksi yang disampaikan menyatakan seluruh transaksi ini wajar, meski tidak ada nama kantor jasa penilai publik independen yang dicantumkan karena transaksi berlangsung antar perusahaan yang sama-sama dikendalikan minimal 99 persen oleh grup yang sama. Sebagian perubahan modal dasar, yaitu di PTSJ, GJA, NSA, PAS, dan TTT, sudah mendapat pengesahan Kementerian Hukum pada tanggal yang sama, sementara di APU, KMM, KPN, dan JAM modal dasarnya tidak berubah sehingga cukup dicatat sebagai pemberitahuan."
+  ],
+  "fotoAdegan": "Workers loading freshly harvested oil palm fruit bunches onto a truck on a plantation road, misty morning light",
+  "takeaway": "Transaksi ini netral bagi pemegang saham publik SGRO karena dana hanya berpindah antar perusahaan yang seluruhnya dikendalikan minimal 99 persen oleh grup yang sama, sehingga tidak ada kas yang keluar dari grup dan tidak ada dilusi bagi pemegang saham luar. Yang tersentuh adalah ekuitas anak usaha, terutama NSA yang modalnya bertambah Rp62,6 miliar sekaligus, karena modal yang lebih besar biasanya berarti anak usaha itu tidak perlu berutang sebanyak sebelumnya untuk membiayai operasional, yang bisa menekan beban bunga ke depan. Transaksi ini tidak mengubah jumlah saham SGRO sendiri yang beredar di bursa maupun laba per sahamnya, karena SGRO tidak menerbitkan saham baru. Yang perlu dicermati selanjutnya adalah laporan keuangan anak usaha pada periode mendatang, untuk melihat apakah dana tambahan modal ini benar-benar terpakai untuk pembiayaan kegiatan usaha seperti yang disebut dalam dokumen, sebab rincian proyek atau penggunaan dananya tidak dijelaskan lebih lanjut.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "srtg-ubah-ad-transaksi-besar-direksi-wajib-restu-komisaris",
   "category": "Aksi Korporasi",
   "title": "SRTG Ubah AD: Transaksi Besar Direksi Wajib Restu [Komisaris]",

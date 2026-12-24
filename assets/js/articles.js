@@ -28,7 +28,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah secara konkret: pungutan ekspor sawit ke Uni Eropa yang bisa mencapai 9 sampai 18 persen, mulai 2027 dipangkas jadi nol persen, tapi dibatasi jatah 1,9 juta ton minyak sawit mentah yang naik bertahap 3 persen tiap tahun. Syaratnya, perusahaan harus mengantongi sertifikat ISPO yang datanya wajib tercatat di sistem baru bernama SI-ISPO sebelum bisa memakai jatah bebas pungutan itu. Pekebun rakyat diuntungkan karena biaya sertifikasi itu ditanggung BPDP, sementara perusahaan besar yang datanya belum rapi berisiko tidak kebagian kuota ekspor murah. Pola ini menunjukkan arah kebijakan sawit bergerak ke sertifikasi keberlanjutan sebagai syarat wajib masuk pasar Eropa, bukan sekadar imbauan seperti sebelumnya. Yang akan memastikan arah ini benar terjadi adalah terbitnya aturan tarif baru dari Kementerian Keuangan dan kepastian SI-ISPO benar beroperasi tepat waktu, keduanya ditargetkan rampung sebelum 1 Januari 2027.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "pln-teken-11-kontrak-baru-kejar-target-ruptl-2034",

@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "sXpsJWrHhSg",
+  "title": "Wapres Dorong Industri Pengolahan Sagu Modern di Papua",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mendorong pengembangan industri pengolahan sagu modern di Papua, dengan studi kelayakan awal ditargetkan rampung dalam waktu dekat.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya hilirisasi komoditas lokal yang bisa membuka lapangan kerja dan menggerakkan ekonomi daerah Papua.",
+  "terbit": "2026-12-24T09:16:28+00:00"
+ },
+ {
   "id": "Ch2fh9962q0",
   "title": "Wapres Diskusi Pemulihan Ekonomi Papua dengan 20 Ekonom",
   "category": "Makroekonomi",

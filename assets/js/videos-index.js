@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "sXpsJWrHhSg",
+  "title": "Wapres Dorong Industri Pengolahan Sagu Modern di Papua",
+  "category": "Industri",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden Andi Amran Sulaiman mendorong pengembangan industri pengolahan sagu modern di Papua, dengan studi kelayakan awal ditargetkan rampung dalam waktu dekat.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut upaya hilirisasi komoditas lokal yang bisa membuka lapangan kerja dan menggerakkan ekonomi daerah Papua."
+ },
+ {
   "id": "Ch2fh9962q0",
   "title": "Wapres Diskusi Pemulihan Ekonomi Papua dengan 20 Ekonom",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Pembangunan kapal survei geologi dan kelautan Geomarin V memasuki tahap peletakan lunas di galangan PT PAL Indonesia, Surabaya, untuk memperkuat eksplorasi kekayaan laut nasional.",
   "takeaway": "Proyek ini relevan secara ekonomi karena melibatkan investasi industri perkapalan BUMN dan mendukung eksplorasi sumber daya kelautan Indonesia."
- },
- {
-  "id": "M-VaR92yso4",
-  "title": "Bandara Soetta Bersiap Hadapi Lonjakan Penumpang Jelang Nataru",
-  "category": "Bisnis",
-  "program": "Kabar Utama",
-  "summary": "Pergerakan penumpang di Bandara Soekarno-Hatta diperkirakan naik hingga 190 ribu orang per hari menjelang libur Natal dan Tahun Baru, sehingga pengelola bandara menyiapkan langkah antisipasi.",
-  "takeaway": "Lonjakan penumpang musim liburan ini relevan bagi pembaca ekonomi karena menggambarkan dampak musiman terhadap sektor transportasi dan pariwisata."
  }
 ];

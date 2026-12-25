@@ -3,6 +3,64 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupsi-sukuk-post-standstill-cicilan-ijarah-ditunda-ke-30-juni-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSI Sukuk POST: [Standstill] Cicilan Ijarah Ditunda ke 30 Juni 2027",
+  "deck": "POST menunda pembayaran tujuh cicilan imbalan ijarah sukuk yang telat dibayar ke 30 Juni 2027, setelah pemegang sukuk menyetujui restrukturisasi dan standstill akibat kesulitan keuangan perusahaan.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-25T15:55:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261225_POST_E019_dbcceb17-c47d-459b-977b-4193df08a800-20261225155600.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "POST",
+  "tags": [
+   "POST",
+   "Sukuk Ijarah",
+   "Standstill",
+   "Restrukturisasi Utang"
+  ],
+  "body": [
+   "Emiten dengan kode POST menyampaikan keterbukaan informasi mengenai penyesuaian jadwal pembayaran cicilan imbalan ijarah atas Sukuk Ijarah Berkelanjutan I Tahap I Tahun 2024 dan Tahap II Tahun 2025. Penyesuaian ini merupakan hasil Rapat Umum Pemegang Sukuk Ijarah (RUPSI) yang digelar pada 7 Desember 2026, menyusul gagal bayar perseroan atas cicilan ke-7 Sukuk Tahap I 2024 seri A, B, C serta cicilan ke-5 Sukuk Tahap II 2025 seri A, B, C.",
+   "Dalam RUPSI tersebut, pemegang sukuk juga mendapat penjelasan bahwa perseroan terlambat menyampaikan laporan keuangan tahun buku 2025. Pemegang sukuk kemudian menyetujui tiga hal: komitmen pemenuhan kewajiban yang telat dibayar dengan jadwal baru pembayaran pada 30 Juni 2027, rencana restrukturisasi dan transformasi bisnis untuk penyehatan perseroan, serta perpanjangan periode standstill atau masa penangguhan pembayaran hingga 30 Juni 2027. Persetujuan itu juga mencakup kebutuhan pendanaan tambahan melalui shareholder loan, yaitu pinjaman dari pemegang saham.",
+   "Selain dua cicilan yang sudah jatuh tempo itu, lima kewajiban pembayaran lain yang akan jatuh tempo turut masuk periode standstill dan tidak dibayar sesuai jadwal asal: cicilan ke-6 Sukuk Tahap II 2025 seri A, B, C yang jatuh tempo 28 November 2026, cicilan ke-8 Sukuk Tahap I 2024 yang jatuh tempo 8 Januari 2027, cicilan ke-9 Sukuk Tahap I 2024 yang jatuh tempo 8 April 2027, cicilan ke-7 Sukuk Tahap II 2025 yang jatuh tempo 28 Februari 2027, dan cicilan ke-8 Sukuk Tahap II 2025 yang jatuh tempo 28 Mei 2027. Perseroan menegaskan penangguhan ini tidak menghapus kewajiban pembayaran, dan meminta Kustodian Sentral Efek Indonesia (KSEI) mencatat perubahan jadwal tersebut serta menyampaikannya kepada pemegang rekening dan pemegang sukuk melalui wali amanat."
+  ],
+  "fotoAdegan": "Warehouse workers stacking cardboard parcels and mail sacks onto conveyor belts inside a busy postal sorting depot, fluorescent lighting overhead.",
+  "takeaway": "Laporan ini jelas negatif bagi POST: perseroan gagal membayar cicilan imbalan ijarah yang sudah jatuh tempo dan harus meminta persetujuan pemegang sukuk untuk menunda total tujuh cicilan hingga 30 Juni 2027, sambil mengakui keterlambatan laporan keuangan 2025. Yang tersentuh adalah arus kas dan beban utang perusahaan, karena standstill berarti dana imbalan yang seharusnya cair ke investor sukuk ditahan sementara, sementara kebutuhan dana tambahan lewat shareholder loan atau pinjaman dari pemegang saham menandakan kas internal belum cukup menutupi kewajiban jangka pendek. Yang perlu dipantau berikutnya adalah apakah seluruh cicilan yang ditangguhkan itu benar-benar terbayar pada batas akhir 30 Juni 2027, serta kapan laporan keuangan tahun buku 2025 yang masih tertunda itu akhirnya disampaikan ke publik.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Informasi atau Fakta Material lainnya Pemberitahuan Penyesuaian Jadwal Pembayaran Cicilan Imbalan Ijarah Sukuk Ijarah Berkelanjutan I Pos Indonesia Tahap I Tahun 2024 dan Tahap II Tahun 2025",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-28",
+    "acara": "Jatuh tempo cicilan ke-6 Sukuk Tahap II 2025 (masuk standstill)"
+   },
+   {
+    "tanggal": "2026-12-07",
+    "acara": "RUPSI pemegang Sukuk Ijarah POST menyetujui restrukturisasi"
+   },
+   {
+    "tanggal": "2027-01-08",
+    "acara": "Jatuh tempo cicilan ke-8 Sukuk Tahap I 2024 (masuk standstill)"
+   },
+   {
+    "tanggal": "2027-02-28",
+    "acara": "Jatuh tempo cicilan ke-7 Sukuk Tahap II 2025 (masuk standstill)"
+   },
+   {
+    "tanggal": "2027-04-08",
+    "acara": "Jatuh tempo cicilan ke-9 Sukuk Tahap I 2024 (masuk standstill)"
+   },
+   {
+    "tanggal": "2027-05-28",
+    "acara": "Jatuh tempo cicilan ke-8 Sukuk Tahap II 2025 (masuk standstill)"
+   },
+   {
+    "tanggal": "2027-06-30",
+    "acara": "Batas akhir pembayaran cicilan tertunggak dan akhir periode standstill"
+   }
+  ]
+ },
+ {
   "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
   "category": "Bisnis",
   "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",

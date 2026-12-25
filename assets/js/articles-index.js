@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupsi-sukuk-post-standstill-cicilan-ijarah-ditunda-ke-30-juni-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSI Sukuk POST: [Standstill] Cicilan Ijarah Ditunda ke 30 Juni 2027",
+  "deck": "POST menunda pembayaran tujuh cicilan imbalan ijarah sukuk yang telat dibayar ke 30 Juni 2027, setelah pemegang sukuk menyetujui restrukturisasi dan standstill akibat kesulitan keuangan perusahaan.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "POST",
+   "Sukuk Ijarah",
+   "Standstill",
+   "Restrukturisasi Utang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261225_POST_E019_dbcceb17-c47d-459b-977b-4193df08a800-20261225155600.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
   "category": "Bisnis",
   "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",
@@ -6513,22 +6529,6 @@ var ARTICLES = [
    "Buyback"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SCPI_E003_09db7084-7768-48d3-ab55-f785b745bc3f-20261216135903.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-mpow-dijadwalkan-27-januari-2027-pemanggilan-4-januari",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB MPOW Dijadwalkan 27 Januari 2027, [Pemanggilan] 4 Januari",
-  "deck": "Megapower Makmur (MPOW) akan gelar RUPSLB 27 Januari 2027 di Jakarta. Pemegang saham per 30 Desember 2026 yang berhak hadir, agenda baru terbuka lewat pemanggilan 4 Januari.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MPOW",
-   "RUPSLB",
-   "Megapower Makmur",
-   "RUPS"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MPOW_E001_311c8b3e-4f84-4335-9534-e03a931cfaa8-20261216133509.pdf",
   "sourceLabel": "IDX"
  }
 ];

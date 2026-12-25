@@ -21,6 +21,23 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "pertamina-dorong-pge-jadi-pemain-kelas-dunia-panas-bumi",
+  "category": "Energi",
+  "title": "Pertamina Dorong PGE Jadi Pemain [Kelas Dunia] Panas Bumi",
+  "deck": "Komisaris Utama Pertamina Mochamad Iriawan mendorong PGE memperkuat posisi di industri panas bumi, bertepatan dengan peringatan 100 tahun panas bumi di Kamojang.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/pertamina-dorong-pge-jadi-pemain-kelas-dunia-panas-bumi.jpg",
+  "imageV": "my2txyeq",
+  "tags": [
+   "Pertamina",
+   "PGE",
+   "Panas Bumi",
+   "Kamojang"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485526-komut-pertamina-dorong-pge-jadi-pemain-kelas-dunia"
+ },
+ {
   "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
   "category": "Bisnis",
   "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",
@@ -6513,22 +6530,6 @@ var ARTICLES = [
    "Volatilitas Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARGO_E023A_709c7ea6-3646-4910-a7f9-532d3cf1f00e-20261216140035.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-scpi-pendapatan-2026-turun-ke-rp3-73-triliun",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose SCPI 21 Desember: [Delisting] Ditarget Semester I 2027",
-  "deck": "Public Expose SCPI 21 Desember mengungkap laba bersih 2026 diperkirakan turun 15 persen ke Rp248 miliar, sementara buyback Rp100.000 per saham dan rencana delisting terus berjalan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "SCPI",
-   "Public Expose",
-   "Delisting",
-   "Buyback"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_SCPI_E003_09db7084-7768-48d3-ab55-f785b745bc3f-20261216135903.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -61,6 +61,32 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "pertamina-dorong-pge-jadi-pemain-kelas-dunia-panas-bumi",
+  "category": "Energi",
+  "title": "Pertamina Dorong PGE Jadi Pemain [Kelas Dunia] Panas Bumi",
+  "deck": "Komisaris Utama Pertamina Mochamad Iriawan mendorong PGE memperkuat posisi di industri panas bumi, bertepatan dengan peringatan 100 tahun panas bumi di Kamojang.",
+  "image": "assets/img/pertamina-dorong-pge-jadi-pemain-kelas-dunia-panas-bumi.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-25T14:47:39+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485526-komut-pertamina-dorong-pge-jadi-pemain-kelas-dunia",
+  "tags": [
+   "Pertamina",
+   "PGE",
+   "Panas Bumi",
+   "Kamojang"
+  ],
+  "body": [
+   "Komisaris Utama PT Pertamina (Persero) Mochamad Iriawan mengunjungi kawasan panas bumi Kamojang di Desa Laksana, Kecamatan Ibun, Kabupaten Bandung, Jawa Barat, pada 22 Desember 2026. Kunjungan ini dilakukan dalam rangka peringatan 100 tahun panas bumi Indonesia, dan dalam keterangan tertulis yang baru dirilis Jumat (25/12/2026), Iriawan mendorong PT Pertamina Geothermal Energy Tbk (PGE) untuk memperkuat posisinya sebagai pemain panas bumi kelas dunia.",
+   "Menurut Iriawan, potensi panas bumi Indonesia sangat besar dan perlu dimanfaatkan lebih optimal bagi perekonomian nasional. Ia menetapkan empat arahan strategis bagi PGE, yaitu mempercepat penambahan kapasitas lewat eksplorasi dan optimalisasi lapangan yang sudah beroperasi serta wilayah kerja baru, memperkuat penguasaan teknologi untuk menekan biaya proyek, memperluas pemanfaatan panas bumi di luar sektor kelistrikan sebagai sumber pertumbuhan baru, dan memperkuat investasi, kemitraan, serta kualitas sumber daya manusia dengan tata kelola perusahaan yang baik.",
+   "Sejarah panas bumi di Kamojang bermula dari gagasan JZ Van Dijk dan Kepala Dinas Vulkanologi Belanda NJM Taverne, yang dilanjutkan dengan pengeboran lima sumur percobaan pada 1926 hingga 1928. Setelah Keputusan Presiden Nomor 16 Tahun 1974 menugaskan Pertamina melakukan eksplorasi, Kamojang mulai menghasilkan listrik sebesar 0,25 megawatt pada 1978, kemudian mengoperasikan pembangkit listrik tenaga panas bumi (PLTP) Unit I berkapasitas 30 megawatt pada 1982. Kini kapasitas terpasang di Kamojang mencapai sekitar 235 megawatt."
+  ],
+  "fotoAdegan": "Steam rising from geothermal pipelines winding through a misty highland valley, workers in hard hats inspecting equipment, overcast daylight",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/25/6b2e1e04187a1-peringati-100-tahun-panas-bumi-di-kamojang-komut-pertamina-dorong-pge-jadi-pemain-kelas-dunia_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan arahan strategis dari Komisaris Utama Pertamina kepada PGE, berupa empat prioritas: percepatan kapasitas, penguasaan teknologi, perluasan bisnis di luar kelistrikan, dan penguatan investasi serta SDM. Yang terdampak langsung adalah PGE sebagai pengelola utama panas bumi nasional, sementara kawasan Kamojang di Kabupaten Bandung menjadi simbol karena kapasitasnya tumbuh dari 0,25 megawatt pada 1978 menjadi sekitar 235 megawatt saat ini. Arahan ini masih berupa pernyataan seremonial dalam momentum 100 tahun panas bumi, belum disertai angka target baru, nilai investasi, atau tenggat waktu, sehingga belum bisa dibaca apakah ini akan diterjemahkan jadi proyek konkret atau berhenti sebagai wacana. Yang perlu ditunggu adalah rencana kerja PGE berikutnya, misalnya target kapasitas baru atau rincian proyek pemanfaatan panas bumi di luar listrik yang disebutkan, untuk melihat apakah arahan ini punya tindak lanjut nyata.",
+  "imageV": "my2txyeq"
+ },
+ {
   "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
   "category": "Bisnis",
   "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",

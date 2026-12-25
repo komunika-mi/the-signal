@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "e7qx0kY5TAA",
+  "title": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik Saat Nataru",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Menteri ESDM Bahlil Lahadalia memastikan tidak ada kenaikan harga BBM, terutama BBM bersubsidi, LPG, dan tarif listrik di Indonesia hingga 31 Desember 2026 selama periode libur Nataru.",
+  "takeaway": "Kepastian harga energi selama masa libur Nataru relevan bagi pembaca karena menyangkut daya beli masyarakat dan biaya operasional yang langsung terasa di sektor rumah tangga maupun industri."
+ },
+ {
   "id": "5EcQWFsoWKQ",
   "title": "Kementerian ESDM Pastikan Stok BBM Nasional Aman Jelang Nataru",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Iran disebut mengimpor sekitar 65 ton emas senilai US$5,8 miliar atau setara Rp106,8 triliun secara diam-diam sepanjang Januari hingga Agustus 2025, diduga untuk mengakali sanksi Amerika Serikat.",
   "takeaway": "Arus emas dalam jumlah besar ini penting disimak karena berkaitan dengan dampak sanksi internasional terhadap perdagangan komoditas global."
- },
- {
-  "id": "xbGLBTHnKFk",
-  "title": "Pemerintah Bentuk Komite Kewirausahaan Nasional Kawal UMKM",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Pemerintah resmi membentuk Komite Pengembangan Kewirausahaan Nasional lewat Perpres Nomor 38 Tahun 2026 untuk memperkuat ekosistem UMKM di Indonesia.",
-  "takeaway": "Pembentukan komite ini relevan bagi pelaku UMKM karena menandai arah kebijakan baru pemerintah dalam mendukung kewirausahaan nasional."
  }
 ];

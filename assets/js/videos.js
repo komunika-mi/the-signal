@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "e7qx0kY5TAA",
+  "title": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik Saat Nataru",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Menteri ESDM Bahlil Lahadalia memastikan tidak ada kenaikan harga BBM, terutama BBM bersubsidi, LPG, dan tarif listrik di Indonesia hingga 31 Desember 2026 selama periode libur Nataru.",
+  "takeaway": "Kepastian harga energi selama masa libur Nataru relevan bagi pembaca karena menyangkut daya beli masyarakat dan biaya operasional yang langsung terasa di sektor rumah tangga maupun industri.",
+  "terbit": "2026-12-25T15:23:35+00:00"
+ },
+ {
   "id": "5EcQWFsoWKQ",
   "title": "Kementerian ESDM Pastikan Stok BBM Nasional Aman Jelang Nataru",
   "category": "Energi",

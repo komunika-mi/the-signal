@@ -9587,8 +9587,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-mpix-22-desember-aset-naik-jadi-rp185-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MPIX 22 Desember: [Aset] Naik jadi Rp185,6 Miliar",
-  "deck": "MPIX menggelar Public Expose tahunan pada 22 Desember 2026, memaparkan kenaikan total aset jadi Rp185,6 miliar dan target penjualan 2026 yang melambat jadi hanya 5 persen.",
+  "title": "Public Expose MPIX 22 Desember: [Margin] Kotor Menipis ke 1,6%",
+  "deck": "Laporan hasil Public Expose 22 Desember mengungkap margin laba kotor MPIX turun ke 1,6 persen, meski laba usaha naik 17,2 persen berkat efisiensi AI.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "17 Desember 2026",
   "isoDate": "2026-12-17T21:34:40",
@@ -9598,16 +9598,17 @@ var ARTICLES = [
   "tags": [
    "MPIX",
    "Public Expose",
-   "Kinerja Keuangan",
-   "MPStore"
+   "Margin Laba Kotor",
+   "Efisiensi AI"
   ],
   "body": [
-   "PT Mitra Pedagang Indonesia Tbk (MPIX) menyampaikan materi Public Expose tahunan ke Bursa Efek Indonesia lewat surat Nomor 137/MPI/2026 tanggal 17 Desember 2026 yang diteken Direktur Utama Abdul Muidz. Acara akan digelar Selasa, 22 Desember 2026 pukul 10.00 WIB lewat Google Meet, dengan tiga sesi: Innovation and Development yang dibawakan CEO Abdul Muidz bersama CTO Rio Adetiya, Business Performance oleh COO Hendra Setiawan, dan Financial Statement oleh CFO Hadiantono.",
-   "Materi memuat posisi keuangan per 30 September 2026. Total aset naik jadi Rp185,60 miliar, dari Rp165,31 miliar pada akhir 2025 dan Rp160,86 miliar pada 2024. Total liabilitas atau utang perusahaan naik jadi Rp24,91 miliar, dari Rp14,08 miliar pada 2025. Total ekuitas, yakni aset dikurangi utang yang jadi hak pemegang saham, naik jadi Rp160,69 miliar dari Rp151,23 miliar pada 2025. Aset tetap tercatat 2,5 kali lipat dibanding Desember 2025, didorong kenaikan persediaan barang senilai Rp148,3 miliar.",
-   "Dari sisi operasional, jumlah pengguna terdaftar aplikasi MPStore mencapai 865.464, tumbuh 158 persen dengan rata-rata pertumbuhan tahunan (CAGR) 152 persen sejak perusahaan berdiri. Mitra QRIS aktif tercatat 334.324, naik 4,2 persen tahun ini. Pengguna layanan kasir atau POS melonjak 459,8 persen menjadi 91.734. Target penjualan 2026 ditetapkan Rp2.043 miliar, hanya naik sekitar 5 persen dari realisasi 2025 sebesar Rp1.946 miliar, jauh melambat dibanding pertumbuhan tahun-tahun sebelumnya yang sempat mencapai puluhan hingga ratusan persen per tahun. Perseroan juga mengumumkan kerja sama 2026 dengan Vgreen untuk lokasi battery swapping station di jaringan warung mitra, dan dengan Bank BTN untuk layanan acquiring QRIS, virtual account, serta Bank as a Service."
+   "PT Mitra Pedagang Indonesia Tbk (MPIX) melaporkan ke Bursa Efek Indonesia pada 25 Desember 2026 bahwa Public Expose Tahunan 2026 telah terlaksana pada Selasa, 22 Desember 2026, dihadiri 61 peserta publik di luar jajaran manajemen dan karyawan. Dalam sesi tanya jawab, manajemen mengungkap bahwa margin laba kotor, yaitu persentase laba dari selisih harga jual dan harga pokok barang sebelum dipotong biaya operasional, turun dari 2,5 persen menjadi 1,6 persen pada sembilan bulan pertama 2026, meski penjualan tumbuh 23,4 persen. Direktur Utama Abdul Muidz menyebut penyebabnya adalah kenaikan harga beli dari pemasok dengan persentase dua digit, termasuk harga token PLN, sementara MPIX belum menaikkan harga jual ke mitra.",
+   "Meski margin kotor menipis, laba usaha MPIX justru naik 17,2 persen karena beban usaha turun sekitar 40 persen. Manajemen mengaitkan efisiensi ini dengan teknologi AI yang dikembangkan sejak 2024 dan dirilis bertahap mulai 2025 lewat platform mpix.ai, mencakup asisten toko otomatis, kasir AI, dan pembuatan situs web instan untuk mitra warung. Direktur Keuangan Hadiantono juga menjelaskan lonjakan persediaan dari Rp105,4 miliar pada Desember 2025 menjadi Rp148,3 miliar pada September 2026 bukan tanda stok menumpuk, melainkan pergeseran dari piutang usaha sekitar Rp40 miliar yang sudah cair jadi kas lalu dibelanjakan kembali untuk stok, dengan perputaran persediaan sekitar 24 hari.",
+   "Berdasarkan materi yang disampaikan sebelum acara, total aset MPIX per 30 September 2026 tercatat Rp185,60 miliar, naik dari Rp165,31 miliar pada akhir 2025. Total liabilitas atau utang perusahaan naik jadi Rp24,91 miliar, dan total ekuitas, yakni aset dikurangi utang yang jadi hak pemegang saham, naik jadi Rp160,69 miliar. Jumlah pengguna terdaftar aplikasi MPStore mencapai 865.464, mitra QRIS aktif 334.324, dan pengguna layanan kasir atau POS 91.734. Target penjualan 2026 ditetapkan Rp2.043 miliar, hanya naik sekitar 5 persen dari realisasi 2025 sebesar Rp1.946 miliar, jauh melambat dibanding pertumbuhan tahun-tahun sebelumnya.",
+   "Direktur Teknologi Rio Adetya Rizky menyebut penetrasi alat pembayaran QRIS Soundbox baru sekitar 0,5 persen dari sekitar 330 ribu pengguna aktif QRIS di ekosistem MPStore, meski penjualan perangkat ini naik 4,3 kali lipat sepanjang 2026 dibanding 2025. Perseroan juga menegaskan keamanan data dan transaksi mitra dijaga lewat sertifikasi ISO 27001, status terdaftar sebagai Penyelenggara Sistem Elektronik, dan standar pembayaran SNAP, selain melanjutkan kerja sama 2026 dengan Vgreen untuk battery swapping station dan Bank BTN untuk layanan QRIS serta Bank as a Service."
   ],
   "fotoAdegan": "Small Indonesian warung owner arranging shelves of snacks and drinks beside a compact card payment terminal, soft morning light",
-  "takeaway": "Materi ini netral bagi MPIX: neraca dan basis penggunanya sama-sama membesar, tapi target penjualan 2026 melambat tajam menjadi hanya 5 persen setelah bertahun-tahun tumbuh puluhan hingga ratusan persen per tahun. Pos yang tersentuh adalah ekuitas, yaitu bagian aset yang jadi hak pemegang saham setelah dikurangi utang, yang naik dari Rp151,23 miliar jadi Rp160,69 miliar dalam sembilan bulan, sementara utang perusahaan tumbuh lebih cepat secara persentase meski porsinya terhadap ekuitas masih kecil, sekitar 15 persen, sehingga belum mengkhawatirkan. Pelaku pasar biasanya mencermati rasio utang terhadap modal semacam ini karena menunjukkan seberapa besar perusahaan bergantung pada pinjaman untuk membiayai pertumbuhan asetnya. Yang perlu dipantau berikutnya adalah pemaparan langsung pada 22 Desember 2026, termasuk apakah manajemen menjelaskan penyebab pelambatan target penjualan dan kepastian jadwal revamp tampilan aplikasi MPStore yang direncanakan rilis akhir Desember 2026.",
+  "takeaway": "Laporan hasil Public Expose ini condong netral bagi MPIX, karena sinyal positif dan sinyal yang perlu diwaspadai muncul bersamaan: laba usaha naik 17,2 persen berkat efisiensi biaya, tetapi margin laba kotor yang makin tipis menunjukkan MPIX makin rentan terhadap kenaikan harga dari pemasok. Pos yang tersentuh adalah beban usaha, laba usaha, dan margin laba kotor, yaitu persentase laba sebelum dipotong biaya operasional; pelaku pasar mencermati margin kotor yang tipis karena itu berarti ruang gerak perusahaan makin sempit kalau biaya operasional naik lagi atau harga pemasok kembali melonjak, sekalipun saat ini dikompensasi lewat pemangkasan beban usaha menggunakan otomatisasi AI. Yang perlu dipantau berikutnya adalah apakah MPIX benar-benar menaikkan harga jual pada 2027 seperti dijanjikan manajemen untuk memperbaiki margin laba kotor, serta apakah efisiensi biaya dari AI ini bisa bertahan seiring bertambahnya jumlah mitra yang memakai layanan tersebut.",
   "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
@@ -9616,7 +9617,16 @@ var ARTICLES = [
     "tanggal": "2026-12-22",
     "acara": "Public Expose tahunan MPIX via Google Meet"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-25T21:15:38",
+    "ringkas": "Hasil Public Expose 22 Desember: margin laba kotor MPIX turun ke 1,6 persen, tapi laba usaha naik 17,2 persen berkat efisiensi AI.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261225_MPIX_E003_f4d0f13c-edd6-4f89-94c3-d40cb6e068e3-20261225211540.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-25T21:15:38"
  },
  {
   "slug": "public-expose-dpns-22-desember-investor-strategis-dijajaki",

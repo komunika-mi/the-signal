@@ -4849,15 +4849,15 @@ var ARTICLES = [
  {
   "slug": "public-expose-mpix-22-desember-aset-naik-jadi-rp185-6-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MPIX 22 Desember: [Aset] Naik jadi Rp185,6 Miliar",
-  "deck": "MPIX menggelar Public Expose tahunan pada 22 Desember 2026, memaparkan kenaikan total aset jadi Rp185,6 miliar dan target penjualan 2026 yang melambat jadi hanya 5 persen.",
+  "title": "Public Expose MPIX 22 Desember: [Margin] Kotor Menipis ke 1,6%",
+  "deck": "Laporan hasil Public Expose 22 Desember mengungkap margin laba kotor MPIX turun ke 1,6 persen, meski laba usaha naik 17,2 persen berkat efisiensi AI.",
   "date": "17 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MPIX",
    "Public Expose",
-   "Kinerja Keuangan",
-   "MPStore"
+   "Margin Laba Kotor",
+   "Efisiensi AI"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MPIX_E003_ea9469d0-a481-494e-9cc2-7dc568ceaf89-20261217213442.pdf",
   "sourceLabel": "IDX"

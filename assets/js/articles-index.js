@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "bri-imbau-warga-waspada-penipuan-digital-libur-nataru",
+  "category": "Perbankan",
+  "title": "BRI Imbau Warga [Waspada] Penipuan Digital Libur Nataru",
+  "deck": "BRI mengingatkan nasabah mewaspadai phishing dan hadiah palsu berkedok promo liburan yang mengincar data pribadi dan kode OTP selama masa libur Natal dan Tahun Baru.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/bri-imbau-warga-waspada-penipuan-digital-libur-nataru.jpg",
+  "imageV": "my2zba6s",
+  "tags": [
+   "BRI",
+   "keamanan digital",
+   "penipuan online",
+   "libur nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485549-bri-imbau-masyarakat-waspadai-berbagai-modus-kejahatan-digital-saat-liburan"
+ },
+ {
   "slug": "rupsi-sukuk-post-standstill-cicilan-ijarah-ditunda-ke-30-juni-2027",
   "category": "Aksi Korporasi",
   "title": "RUPSI Sukuk POST: [Standstill] Cicilan Ijarah Ditunda ke 30 Juni 2027",
@@ -6514,22 +6531,6 @@ var ARTICLES = [
    "Bussan Auto Finance"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BAFI_E019_8d3d9937-677e-4c23-8190-b68438ec8b92-20261216141706.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "argo-jawab-permintaan-bei-tidak-ada-info-material-baru",
-  "category": "Aksi Korporasi",
-  "title": "ARGO Jawab Permintaan BEI: [Tidak] Ada Info Material Baru",
-  "deck": "BEI meminta penjelasan ARGO soal volatilitas transaksi sahamnya; perseroan menjawab tidak ada info material tersembunyi dan tidak ada rencana aksi korporasi tiga bulan ke depan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ARGO",
-   "Argo Pantes",
-   "Permintaan Penjelasan Bursa",
-   "Volatilitas Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARGO_E023A_709c7ea6-3646-4910-a7f9-532d3cf1f00e-20261216140035.pdf",
   "sourceLabel": "IDX"
  }
 ];

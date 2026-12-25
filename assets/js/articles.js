@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "bri-imbau-warga-waspada-penipuan-digital-libur-nataru",
+  "category": "Perbankan",
+  "title": "BRI Imbau Warga [Waspada] Penipuan Digital Libur Nataru",
+  "deck": "BRI mengingatkan nasabah mewaspadai phishing dan hadiah palsu berkedok promo liburan yang mengincar data pribadi dan kode OTP selama masa libur Natal dan Tahun Baru.",
+  "image": "assets/img/bri-imbau-warga-waspada-penipuan-digital-libur-nataru.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-25T17:32:53+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485549-bri-imbau-masyarakat-waspadai-berbagai-modus-kejahatan-digital-saat-liburan",
+  "tags": [
+   "BRI",
+   "keamanan digital",
+   "penipuan online",
+   "libur nataru"
+  ],
+  "body": [
+   "PT Bank Rakyat Indonesia (Persero) Tbk mengimbau masyarakat untuk lebih berhati-hati menjaga data pribadi dan informasi perbankan selama libur Natal dan Tahun Baru. Imbauan ini muncul karena masa liburan biasanya diiringi lonjakan transaksi digital, mulai dari belanja daring hingga pemesanan tiket perjalanan, yang juga menjadi celah favorit pelaku penipuan online.",
+   "BRI menyebut salah satu modus yang perlu diwaspadai adalah phishing berkedok promo dan diskon palsu. Pelaku biasanya menawarkan tiket perjalanan, akomodasi hotel, atau diskon belanja akhir tahun lewat SMS, email, maupun WhatsApp yang disisipi tautan berbahaya. Modus lain adalah undian dan hadiah fiktif yang mengatasnamakan merek ternama, marketplace, atau penyelenggara acara Natal dan Tahun Baru, dengan tujuan akhir mengambil data pribadi korban atau kode OTP, yaitu kode sekali pakai yang biasanya dipakai untuk memverifikasi transaksi perbankan.",
+   "Corporate Secretary BRI, Dhanny, mengatakan kewaspadaan masyarakat menjadi faktor penting menjaga keamanan transaksi keuangan di tengah makin beragamnya modus kejahatan digital yang memanfaatkan momentum hari besar. \"Kami mengajak masyarakat untuk senantiasa berhati-hati dan tidak mudah tergiur dengan berbagai penawaran yang belum terverifikasi kebenarannya. Pastikan setiap informasi, penawaran, maupun aktivitas perbankan diakses melalui kanal resmi,\" ujar Dhanny, Jumat (25/12/2026).",
+   "Sebagai langkah pencegahan, BRI meminta nasabah memeriksa keaslian situs atau akun yang menawarkan promosi, tidak sembarangan membuka tautan atau mengunduh aplikasi dari sumber tidak resmi, serta tidak pernah membagikan PIN, kata sandi, atau kode OTP kepada siapa pun, termasuk kepada pihak yang mengaku petugas bank."
+  ],
+  "fotoAdegan": "Traveler wheeling a suitcase through a busy airport terminal at night, holiday lights glowing softly, people in the background blurred",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/25/6b2e44af3e808-bri-imbau-masyarakat-waspadai-berbagai-modus-kejahatan-digital-saat-liburan-natal-dan-tahun-baru_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang disampaikan di sini bukan aturan atau kebijakan baru, melainkan imbauan musiman yang rutin muncul setiap libur panjang, dengan rincian modus yang cukup spesifik: phishing lewat promo tiket dan diskon palsu, serta undian fiktif yang mengatasnamakan merek atau marketplace untuk memancing korban membocorkan data pribadi dan kode OTP. Yang berpotensi terdampak adalah nasabah bank yang aktif bertransaksi digital selama masa liburan, terutama yang terbiasa klik tautan promo dari pesan singkat atau WhatsApp. Berita ini tidak menyertakan angka berapa banyak kasus atau kerugian akibat modus-modus tersebut, jadi belum bisa dipastikan apakah imbauan ini merespons lonjakan kasus penipuan digital tahun ini atau sekadar pengingat rutin tahunan. Yang bisa menjadi petunjuk ke depan adalah data kasus penipuan digital perbankan yang biasanya dirilis OJK atau kepolisian setelah periode libur akhir tahun, yang akan menunjukkan apakah kewaspadaan ini memang perlu ditingkatkan atau polanya sama seperti tahun-tahun sebelumnya.",
+  "imageV": "my2zba6s"
+ },
+ {
   "slug": "rupsi-sukuk-post-standstill-cicilan-ijarah-ditunda-ke-30-juni-2027",
   "category": "Aksi Korporasi",
   "title": "RUPSI Sukuk POST: [Standstill] Cicilan Ijarah Ditunda ke 30 Juni 2027",

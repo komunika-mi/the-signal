@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "5EcQWFsoWKQ",
+  "title": "Kementerian ESDM Pastikan Stok BBM Nasional Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Kementerian ESDM memastikan pasokan BBM nasional dalam kondisi aman selama libur Natal 2026 dan Tahun Baru 2027, dengan satuan tugas yang disiagakan selama 24 jam di berbagai daerah.",
+  "takeaway": "Kepastian pasokan energi saat musim liburan relevan bagi konsumen dan pelaku usaha yang bergantung pada kelancaran distribusi BBM.",
+  "terbit": "2026-12-25T14:42:58+00:00"
+ },
+ {
   "id": "weqZqT3s3G8",
   "title": "Presiden Prabowo Gelar Ratas Tertutup Bahas Ekonomi",
   "category": "Makroekonomi",

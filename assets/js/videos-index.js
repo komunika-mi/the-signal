@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "5EcQWFsoWKQ",
+  "title": "Kementerian ESDM Pastikan Stok BBM Nasional Aman Jelang Nataru",
+  "category": "Energi",
+  "program": "Kabar Utama",
+  "summary": "Kementerian ESDM memastikan pasokan BBM nasional dalam kondisi aman selama libur Natal 2026 dan Tahun Baru 2027, dengan satuan tugas yang disiagakan selama 24 jam di berbagai daerah.",
+  "takeaway": "Kepastian pasokan energi saat musim liburan relevan bagi konsumen dan pelaku usaha yang bergantung pada kelancaran distribusi BBM."
+ },
+ {
   "id": "weqZqT3s3G8",
   "title": "Presiden Prabowo Gelar Ratas Tertutup Bahas Ekonomi",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Pemerintah resmi membentuk Komite Pengembangan Kewirausahaan Nasional lewat Perpres Nomor 38 Tahun 2026 untuk memperkuat ekosistem UMKM di Indonesia.",
   "takeaway": "Pembentukan komite ini relevan bagi pelaku UMKM karena menandai arah kebijakan baru pemerintah dalam mendukung kewirausahaan nasional."
- },
- {
-  "id": "ckeDKoOSC-8",
-  "title": "Omzet Peternak Ayam Lokal Naik Berkat Program MBG",
-  "category": "UMKM",
-  "program": "Kabar Merah Putih",
-  "summary": "Program Makan Bergizi Gratis mendorong kenaikan omzet peternak ayam di Kabupaten Pandeglang lewat peningkatan serapan telur dan daging ayam.",
-  "takeaway": "Dampak program MBG terhadap omzet peternak lokal menunjukkan efek ekonomi program sosial pemerintah terhadap pelaku usaha kecil."
  }
 ];

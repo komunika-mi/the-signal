@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "weqZqT3s3G8",
+  "title": "Presiden Prabowo Gelar Ratas Tertutup Bahas Ekonomi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menggelar rapat terbatas secara tertutup di kediamannya, Padepokan Garuda Yaksa, Hambalang, Bogor, pada Kamis sore hingga malam untuk membahas kondisi perekonomian.",
+  "takeaway": "Rapat ini layak disimak karena menyangkut arah kebijakan ekonomi pemerintah menjelang pergantian tahun."
+ },
+ {
   "id": "sXpsJWrHhSg",
   "title": "Wapres Dorong Industri Pengolahan Sagu Modern di Papua",
   "category": "Industri",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Merah Putih",
   "summary": "Program Makan Bergizi Gratis mendorong kenaikan omzet peternak ayam di Kabupaten Pandeglang lewat peningkatan serapan telur dan daging ayam.",
   "takeaway": "Dampak program MBG terhadap omzet peternak lokal menunjukkan efek ekonomi program sosial pemerintah terhadap pelaku usaha kecil."
- },
- {
-  "id": "7lEq56l02to",
-  "title": "Kapal Survei Geomarin V Mulai Dibangun di PT PAL Indonesia",
-  "category": "BUMN",
-  "program": "Kabar Merah Putih",
-  "summary": "Pembangunan kapal survei geologi dan kelautan Geomarin V memasuki tahap peletakan lunas di galangan PT PAL Indonesia, Surabaya, untuk memperkuat eksplorasi kekayaan laut nasional.",
-  "takeaway": "Proyek ini relevan secara ekonomi karena melibatkan investasi industri perkapalan BUMN dan mendukung eksplorasi sumber daya kelautan Indonesia."
  }
 ];

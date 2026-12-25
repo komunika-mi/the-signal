@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "weqZqT3s3G8",
+  "title": "Presiden Prabowo Gelar Ratas Tertutup Bahas Ekonomi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menggelar rapat terbatas secara tertutup di kediamannya, Padepokan Garuda Yaksa, Hambalang, Bogor, pada Kamis sore hingga malam untuk membahas kondisi perekonomian.",
+  "takeaway": "Rapat ini layak disimak karena menyangkut arah kebijakan ekonomi pemerintah menjelang pergantian tahun.",
+  "terbit": "2026-12-25T01:48:20+00:00"
+ },
+ {
   "id": "sXpsJWrHhSg",
   "title": "Wapres Dorong Industri Pengolahan Sagu Modern di Papua",
   "category": "Industri",

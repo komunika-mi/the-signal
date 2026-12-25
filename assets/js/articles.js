@@ -3,6 +3,31 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",
+  "deck": "Harga emas Antam naik tipis Rp2.000 menjadi Rp2.442.000 per gram pada 25 Desember 2026, sementara harga buyback ikut naik ke Rp2.172.000 per gram.",
+  "image": "assets/img/harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-25T08:47:11+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485496-naik-tipis-harga-emas-antam-hari-ini-25-desember-2026-jadi-rp2442000-per-gram",
+  "tags": [
+   "harga emas",
+   "emas antam",
+   "logam mulia"
+  ],
+  "body": [
+   "Harga emas batangan Antam naik tipis pada Jumat, 25 Desember 2026, yang bertepatan dengan libur Natal. Berdasarkan pantauan di laman resmi Logam Mulia, harga naik Rp2.000 per gram menjadi Rp2.442.000 per gram. Pergerakan ini penting dipantau karena emas Antam menjadi salah satu acuan utama harga emas batangan fisik yang banyak dibeli masyarakat Indonesia sebagai simpanan atau investasi jangka panjang.",
+   "Sebelum kenaikan ini, harga emas Antam berada di level Rp2.440.000 per gram. Harga beli kembali atau buyback, yaitu harga yang akan diterima seseorang jika menjual kembali emas Antam miliknya ke Antam, juga ikut naik menjadi Rp2.172.000 per gram. Dengan begitu, selisih antara harga jual dan harga buyback hari ini sekitar Rp270.000 per gram.",
+   "Pihak Antam mengingatkan bahwa harga emas batangan ini bisa berubah sewaktu-waktu mengikuti kondisi pasar. Dengan kenaikan yang hanya Rp2.000 per gram ini, harga emas Antam masih berada dalam kisaran yang relatif stabil dibandingkan hari sebelumnya, tanpa lonjakan maupun penurunan tajam."
+  ],
+  "fotoAdegan": "Several small gold bullion bars stacked neatly on a velvet tray inside a jewelry store display case, warm indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/03/20/67dbcd5e179d5-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Kenaikan hari ini hanya Rp2.000 per gram, dari Rp2.440.000 menjadi Rp2.442.000, jadi baru terlihat sebagai fluktuasi harian biasa, bukan tanda tren yang jelas. Yang terdampak langsung adalah masyarakat yang membeli atau menjual emas batangan Antam sebagai simpanan, termasuk saat momentum libur akhir tahun ketika permintaan emas fisik biasanya meningkat. Harga buyback, yaitu harga yang didapat kalau emas itu dijual balik ke Antam, juga naik ke Rp2.172.000 per gram, sehingga selisihnya dengan harga jual masih sekitar Rp270.000 per gram. Data ini belum menyebut pergerakan harga emas dunia yang biasanya mendasari perubahan harga Antam, jadi belum bisa disimpulkan apakah kenaikan tipis ini akan berlanjut atau berbalik pada pemantauan hari-hari berikutnya.",
+  "imageV": "my2ey5ov"
+ },
+ {
   "slug": "transaksi-afiliasi-adhi-rp1-triliun-dam-jamin-bank-garansi",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi ADHI Rp1 Triliun: DAM [Jamin] Bank Garansi",

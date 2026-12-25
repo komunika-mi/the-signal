@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram",
+  "category": "Bisnis",
+  "title": "Harga Emas [Antam] Naik Tipis Jadi Rp2.442.000/Gram",
+  "deck": "Harga emas Antam naik tipis Rp2.000 menjadi Rp2.442.000 per gram pada 25 Desember 2026, sementara harga buyback ikut naik ke Rp2.172.000 per gram.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/harga-emas-antam-naik-tipis-jadi-rp2-442-000-gram.jpg",
+  "imageV": "my2ey5ov",
+  "tags": [
+   "harga emas",
+   "emas antam",
+   "logam mulia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485496-naik-tipis-harga-emas-antam-hari-ini-25-desember-2026-jadi-rp2442000-per-gram"
+ },
+ {
   "slug": "transaksi-afiliasi-adhi-rp1-triliun-dam-jamin-bank-garansi",
   "category": "Aksi Korporasi",
   "title": "Transaksi Afiliasi ADHI Rp1 Triliun: DAM [Jamin] Bank Garansi",
@@ -6513,22 +6529,6 @@ var ARTICLES = [
    "RUPS"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MPOW_E001_311c8b3e-4f84-4335-9534-e03a931cfaa8-20261216133509.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-ikai-laba-operasi-rp38-9-m-2027-ditarget-rp48-8-m",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose IKAI 18 Desember: [CAPEX] 2027 Fokus Optimalisasi INKA",
-  "deck": "Public Expose Tahunan IKAI digelar 18 Desember dengan 27 peserta. Manajemen menegaskan belanja modal 2027 untuk mengoptimalkan dua lini produksi INKA yang sudah ada, bukan membangun fasilitas baru.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "IKAI",
-   "Public Expose",
-   "CAPEX",
-   "INKA"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_IKAI_E003_dce77e15-9162-4de0-9d4a-f1d49fe2322f-20261216130924.pdf",
   "sourceLabel": "IDX"
  }
 ];

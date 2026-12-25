@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-adhi-rp1-triliun-dam-jamin-bank-garansi",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ADHI Rp1 Triliun: DAM [Jamin] Bank Garansi",
+  "deck": "DAM, pemegang saham mayoritas ADHI, menjamin fasilitas bank garansi senilai Rp1 triliun untuk mendukung proyek baru ADHI selama restrukturisasi.",
+  "date": "25 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ADHI",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management",
+   "Restrukturisasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261225_ADHI_E025A_0d61d18c-9378-4411-ab6a-b9bcfaa88857-20261225074246.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena",
   "category": "BUMN",
   "title": "BULOG Salurkan [5.000] Kg Beras ke Pengungsi Wamena",
@@ -6513,22 +6529,6 @@ var ARTICLES = [
    "INKA"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_IKAI_E003_dce77e15-9162-4de0-9d4a-f1d49fe2322f-20261216130924.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "strk-dana-ipo-terserap-74-6-modal-kerja-molor-ke-2028",
-  "category": "Aksi Korporasi",
-  "title": "STRK: Dana IPO Terserap 74,6%, Modal Kerja [Molor] ke 2028",
-  "deck": "Realisasi dana IPO STRK capai Rp84,93 miliar dari Rp113,78 miliar per akhir Juni 2026, modal kerja induk molor dan target rampung mundur ke akhir 2028.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "STRK",
-   "penggunaan dana IPO",
-   "Lovina Beach Brewery",
-   "laporan keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-20261216115945.pdf",
   "sourceLabel": "IDX"
  }
 ];

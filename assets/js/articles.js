@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-adhi-rp1-triliun-dam-jamin-bank-garansi",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi ADHI Rp1 Triliun: DAM [Jamin] Bank Garansi",
+  "deck": "DAM, pemegang saham mayoritas ADHI, menjamin fasilitas bank garansi senilai Rp1 triliun untuk mendukung proyek baru ADHI selama restrukturisasi.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "25 Desember 2026",
+  "isoDate": "2026-12-25T07:42:44",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261225_ADHI_E025A_0d61d18c-9378-4411-ab6a-b9bcfaa88857-20261225074246.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ADHI",
+  "tags": [
+   "ADHI",
+   "Transaksi Afiliasi",
+   "Danantara Asset Management",
+   "Restrukturisasi"
+  ],
+  "body": [
+   "PT Adhi Karya (Persero) Tbk (ADHI) menerima fasilitas Dukungan Likuiditas Pendanaan (DLP) dari pemegang saham mayoritasnya, PT Danantara Asset Management (DAM), berupa jaminan atas fasilitas bank garansi yang diberikan Himpunan Bank Milik Negara (HIMBARA) kepada ADHI. Nilai penjaminan mencapai Rp1 triliun, berdasarkan perjanjian yang diteken kedua pihak pada 22 Desember 2026. DAM saat ini menguasai 63,69 persen saham ADHI, sehingga transaksi ini tergolong transaksi afiliasi.",
+   "Nilai transaksi setara 30,42 persen dari ekuitas ADHI per 30 Juni 2026 yang tercatat Rp3,29 triliun, sehingga masuk kategori transaksi material karena melebihi ambang 20 persen yang diatur OJK. Karena belum melewati batas 50 persen dari ekuitas, transaksi ini tidak memerlukan persetujuan Rapat Umum Pemegang Saham. Dana jaminan ini akan dipakai ADHI untuk mendukung penyediaan bank garansi bagi proyek-proyek infrastruktur baru selama masa restrukturisasi perusahaan, menyusul gagal bayar bunga obligasi yang telah diberitakan sebelumnya.",
+   "KJPP Febriman Siregar dan Rekan, melalui penilai independen Dra. Chalimatus Sakdiyah, menyatakan transaksi ini wajar berdasarkan penilaian per 30 Juni 2026. Penerbitan bank garansi tidak langsung mengubah neraca ADHI, karena baru dicatat sebagai kewajiban jika proyek yang bersangkutan benar-benar mencairkan jaminan tersebut. Dalam skenario terburuk, jika seluruh nilai jaminan Rp1 triliun dicairkan, rasio utang terhadap ekuitas ADHI diproyeksikan melonjak dari 736,56 persen menjadi 1.102,33 persen, dan ekuitas perusahaan menyusut dari Rp3,29 triliun menjadi Rp2,29 triliun.",
+   "Di sisi lain, manajemen ADHI memproyeksikan transaksi ini menambah pendapatan sebesar Rp6,57 triliun dan laba setelah pajak Rp322,8 miliar secara kumulatif sepanjang 2027 hingga 2029, dibandingkan skenario tanpa dukungan DAM. Kas akhir tahun ADHI yang tanpa transaksi ini diproyeksikan tetap negatif hingga 2029, diperkirakan berbalik positif berkat fasilitas tersebut, tanpa ada imbalan jasa yang harus dibayar ADHI kepada DAM."
+  ],
+  "fotoAdegan": "Construction workers and cranes at an infrastructure building site, overcast sky, heavy machinery in the foreground",
+  "takeaway": "Laporan ini condong positif bagi ADHI, karena pemegang saham mayoritasnya turun tangan menjamin proyek-proyek baru tanpa membebani ADHI dengan biaya jasa, di tengah periode restrukturisasi setelah gagal bayar obligasi yang sudah terjadi. Pos yang tersentuh adalah ekuitas, yaitu bantalan modal perusahaan setelah aset dikurangi utang, dan rasio utang terhadap ekuitas yang jadi tolok ukur kesehatan keuangan bagi kreditur. Keduanya baru benar-benar bergerak kalau pemberi proyek mencairkan klaim atas jaminan ini, bukan saat bank garansi diterbitkan, sehingga dampaknya masih bersifat potensi, bukan kepastian. Yang perlu dipantau berikutnya adalah ada tidaknya pencairan klaim atas jaminan ini pada proyek-proyek baru ADHI, karena skenario klaim penuh bisa menggerus ekuitas hingga Rp2,29 triliun dan mendorong rasio utang terhadap ekuitas di atas 1.100 persen.",
+  "sentimen": "positif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+ },
+ {
   "slug": "bulog-salurkan-5-000-kg-beras-ke-pengungsi-wamena",
   "category": "BUMN",
   "title": "BULOG Salurkan [5.000] Kg Beras ke Pengungsi Wamena",

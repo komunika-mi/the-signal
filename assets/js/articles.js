@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg",
+  "category": "Makroekonomi",
+  "title": "Harga Pangan Hari Ini: Cabai Rawit Merah [Rp89.700]/Kg",
+  "deck": "PIHPS Bank Indonesia mencatat harga cabai, bawang, daging, beras, gula, dan minyak goreng secara nasional per 26 Desember 2026.",
+  "image": "assets/img/harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg.jpg",
+  "date": "26 Desember 2026",
+  "isoDate": "2026-12-26T10:43:14+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485639-harga-pangan-hari-ini-26-desember-2026-cabai-rawit-merah-rp89700-per-kilogram",
+  "tags": [
+   "harga pangan",
+   "cabai rawit",
+   "PIHPS",
+   "Bank Indonesia"
+  ],
+  "body": [
+   "Pusat Informasi Harga Pangan Strategis (PIHPS) Nasional, yang dikelola Bank Indonesia, merilis data harga sejumlah bahan pokok untuk 26 Desember 2026. Data ini jadi salah satu rujukan standar untuk memantau pergerakan harga pangan di pasar, yang biasanya ikut bergerak menjelang pergantian tahun saat permintaan dapur rumah tangga meningkat.",
+   "Untuk kelompok cabai dan bumbu dapur, cabai rawit merah tercatat Rp89.700 per kilogram, cabai merah keriting Rp89.150 per kilogram, dan cabai merah besar Rp77.050 per kilogram. Cabai rawit hijau berada di Rp54.750 per kilogram, sementara bawang merah Rp41.200 per kilogram dan bawang putih Rp36.900 per kilogram.",
+   "Di kelompok protein, harga telur ayam ras tercatat Rp29.500 per kilogram dan daging ayam ras segar Rp40.400 per kilogram. Daging sapi kualitas I berada di Rp150.800 per kilogram, sedangkan kualitas II sedikit lebih murah di Rp142.150 per kilogram.",
+   "Untuk beras, harga kualitas bawah I Rp14.950 per kilogram dan kualitas bawah II Rp14.500 per kilogram, sementara kualitas medium I Rp16.250 per kilogram dan medium II Rp15.950 per kilogram. Beras kualitas super tercatat Rp17.600 per kilogram untuk super I dan Rp17.000 per kilogram untuk super II. Gula pasir premium berada di Rp21.000 per kilogram dan gula lokal Rp19.850 per kilogram, sedangkan minyak goreng curah Rp21.150 per liter, minyak goreng kemasan bermerek I Rp24.650 per liter, dan kemasan bermerek II Rp23.500 per liter."
+  ],
+  "fotoAdegan": "Vendor arranging fresh red chili peppers in woven baskets at a busy traditional wet market stall in Indonesia",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/03/29/69c8d6b343527-cabai-rawit_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Data ini adalah potret harga pada satu hari, 26 Desember 2026, tanpa angka pembanding hari-hari sebelumnya dalam rilis ini, jadi belum bisa dipastikan apakah harga cabai dan bahan pokok lain sedang naik, turun, atau stabil. Yang jelas terdampak adalah konsumen rumah tangga dan pedagang pasar tradisional, karena kelompok cabai dan bumbu biasanya paling sensitif terhadap lonjakan permintaan menjelang pergantian tahun. Untuk membaca arah sebenarnya, perlu dibandingkan dengan rilis PIHPS pada hari-hari sebelumnya, atau ditunggu angka inflasi komponen harga bergejolak dari BPS untuk Desember 2026 yang biasanya diumumkan awal Januari.",
+  "imageV": "my3zq7e7"
+ },
+ {
   "slug": "harga-emas-antam-stagnan-di-rp2-442-000-per-gram",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Stagnan] di Rp2.442.000 per Gram",

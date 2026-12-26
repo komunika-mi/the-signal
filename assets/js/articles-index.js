@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg",
+  "category": "Makroekonomi",
+  "title": "Harga Pangan Hari Ini: Cabai Rawit Merah [Rp89.700]/Kg",
+  "deck": "PIHPS Bank Indonesia mencatat harga cabai, bawang, daging, beras, gula, dan minyak goreng secara nasional per 26 Desember 2026.",
+  "date": "26 Desember 2026",
+  "image": "assets/img/harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg.jpg",
+  "imageV": "my3zq7e7",
+  "tags": [
+   "harga pangan",
+   "cabai rawit",
+   "PIHPS",
+   "Bank Indonesia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485639-harga-pangan-hari-ini-26-desember-2026-cabai-rawit-merah-rp89700-per-kilogram"
+ },
+ {
   "slug": "harga-emas-antam-stagnan-di-rp2-442-000-per-gram",
   "category": "Pasar Modal",
   "title": "Harga Emas Antam [Stagnan] di Rp2.442.000 per Gram",
@@ -6516,22 +6533,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
   "sourceLabel": "Bank Indonesia"
- },
- {
-  "slug": "131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan",
-  "category": "Perbankan",
-  "title": "131 Tahun BRI, dari Bank Negara ke [Ekonomi Kerakyatan]",
-  "deck": "Sejak ditetapkan sebagai bank pemerintah pertama RI pada 1946, BRI membiayai petani, koperasi, dan nelayan lewat program Bimas hingga ikut mengantarkan swasembada beras pada 1984.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/131-tahun-bri-dari-bank-negara-ke-ekonomi-kerakyatan.jpg",
-  "imageV": "mxptmkbx",
-  "tags": [
-   "BRI",
-   "bank pemerintah",
-   "sejarah perbankan",
-   "swasembada pangan"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/483992-berawal-sebagai-bank-pemerintah-pertama-ri-bri-kini-jadi-penggerak-ekonomi-kera"
  }
 ];

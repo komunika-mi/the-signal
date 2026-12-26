@@ -5,6 +5,57 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan",
+  "category": "BUMN",
+  "title": "PTK Luncurkan Aplikasi [TRANSKOPORT] untuk Layanan Pelabuhan",
+  "deck": "PT Pertamina Trans Kontinental meluncurkan aplikasi digital TRANSKOPORT yang disambungkan ke sistem INAPORTNET Ditjen Hubla untuk menyeragamkan layanan di pelabuhan yang dikelolanya.",
+  "date": "26 Desember 2026",
+  "image": "assets/img/ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan.jpg",
+  "imageV": "my4nvvz3",
+  "tags": [
+   "Pertamina",
+   "maritim",
+   "digitalisasi",
+   "pelabuhan"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485728-perkuat-layanan-maritim-pertamina-rilis-aplikasi-digital-transkoport"
+ },
+ {
+  "slug": "pertamina-pastikan-stok-bbm-dan-lpg-aman-selama-nataru",
+  "category": "Energi",
+  "title": "Pertamina Pastikan Stok [BBM] dan LPG Aman Selama Nataru",
+  "deck": "Pertamina Patra Niaga Jatimbalinus menyiagakan ribuan SPBU, mobil tangki, dan titik distribusi LPG di Jatim, Bali, NTB, dan NTT selama libur Natal 2026 dan Tahun Baru 2027.",
+  "date": "26 Desember 2026",
+  "image": "assets/img/pertamina-pastikan-stok-bbm-dan-lpg-aman-selama-nataru.jpg",
+  "imageV": "my4nvwaq",
+  "tags": [
+   "Pertamina",
+   "BBM",
+   "LPG",
+   "Nataru"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485727-pertamina-pastikan-bbm-lpg-aman-selama-nataru-20262027"
+ },
+ {
+  "slug": "presiden-prabowo-berdialog-dengan-20-ekonom-bahas-ekonomi",
+  "category": "Industri",
+  "title": "Presiden Prabowo [Berdialog] dengan 20 Ekonom Bahas Ekonomi",
+  "deck": "Wapres Andi Amran Sulaiman matangkan hilirisasi sagu Papua sebelum dampingi Presiden Prabowo Subianto berdialog dengan 20 ekonom di Hambalang.",
+  "date": "26 Desember 2026",
+  "image": "assets/img/presiden-prabowo-berdialog-dengan-20-ekonom-bahas-ekonomi.jpg",
+  "imageV": "my4nvwmd",
+  "tags": [
+   "sagu Papua",
+   "Wapres Amran",
+   "ekonom",
+   "Hambalang"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485725-tetap-kerja-saat-libur-presiden-prabowo-berdialog-dengan-20-ekonom"
+ },
+ {
   "slug": "harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg",
   "category": "Makroekonomi",
   "title": "Harga Pangan Hari Ini: Cabai Rawit Merah [Rp89.700]/Kg",
@@ -6485,53 +6536,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484012-industropolis-batang-raup-komitmen-investasi-rp1145-triliun"
- },
- {
-  "slug": "transaksi-afiliasi-jaya-rp7-miliar-suntik-modal-ke-anak-usaha-abs",
-  "category": "Aksi Korporasi",
-  "title": "Transaksi Afiliasi JAYA Rp7 Miliar: [Suntik Modal] ke Anak Usaha ABS",
-  "deck": "JAYA menyuntik modal kerja Rp7 miliar ke anak usahanya, PT Aman Bae Sentosa, pada 14 Desember 2026, transaksi afiliasi yang dikecualikan dari persetujuan RUPS.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "JAYA",
-   "transaksi afiliasi",
-   "anak usaha",
-   "modal kerja"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JAYA_E019_2b254a94-749a-4b17-8c43-3b9b4c2af290-20261216144041.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pada-jawab-uma-bei-saham-turun-21-98-ke-rp71",
-  "category": "Aksi Korporasi",
-  "title": "PADA Jawab [UMA] BEI: Saham Turun 21,98% ke Rp71",
-  "deck": "PT Personel Alih Daya Tbk menanggapi permintaan penjelasan BEI atas anjloknya harga saham 21,98 persen ke Rp71 dalam sepekan, menyatakan tidak ada informasi material yang disembunyikan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "PADA",
-   "UMA",
-   "volatilitas saham",
-   "INET"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PADA_E023A_c48100ef-903f-4ae3-86cc-c38ac0799d2d-20261216143708.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "bi-naikkan-suku-bunga-acuan-ke-6-25-di-tengah-tekanan-rupiah",
-  "category": "Moneter",
-  "title": "BI [Naikkan] Suku Bunga Acuan ke 6,25% di Tengah Tekanan Rupiah",
-  "deck": "Bank Indonesia menaikkan suku bunga acuan 25 basis poin menjadi 6,25% untuk menahan pelemahan rupiah dan mengantisipasi lonjakan inflasi pada 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/koridor-bank-sentral.jpg",
-  "tags": [
-   "BI-Rate",
-   "Suku Bunga",
-   "Rupiah",
-   "Inflasi"
-  ],
-  "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
-  "sourceLabel": "Bank Indonesia"
  }
 ];

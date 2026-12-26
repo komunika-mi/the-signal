@@ -3,6 +3,86 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan",
+  "category": "BUMN",
+  "title": "PTK Luncurkan Aplikasi [TRANSKOPORT] untuk Layanan Pelabuhan",
+  "deck": "PT Pertamina Trans Kontinental meluncurkan aplikasi digital TRANSKOPORT yang disambungkan ke sistem INAPORTNET Ditjen Hubla untuk menyeragamkan layanan di pelabuhan yang dikelolanya.",
+  "image": "assets/img/ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan.jpg",
+  "date": "26 Desember 2026",
+  "isoDate": "2026-12-26T23:50:45+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485728-perkuat-layanan-maritim-pertamina-rilis-aplikasi-digital-transkoport",
+  "tags": [
+   "Pertamina",
+   "maritim",
+   "digitalisasi",
+   "pelabuhan"
+  ],
+  "body": [
+   "PT Pertamina Trans Kontinental (PTK), anak usaha Pertamina yang mengelola sejumlah pelabuhan dan terminal, resmi meluncurkan aplikasi digital buatan sendiri bernama TRANSKOPORT pada Selasa, 22 Desember, di Jakarta. Aplikasi ini digarap bersama Direktorat Lalu Lintas dan Angkutan Laut di Direktorat Jenderal Perhubungan Laut Kementerian Perhubungan, dengan tujuan menyeragamkan cara pencatatan kegiatan operasional di berbagai pelabuhan yang dikelola PTK.",
+   "Direktur Utama PTK, Harris Abdi Sembiring Meliala, menyebut empat manfaat utama dari aplikasi ini: menyeragamkan pencatatan operasional, membuat pemantauan data lebih akurat, meningkatkan kualitas layanan, dan mengefisienkan proses lewat penyambungan sistem dengan INAPORTNET. INAPORTNET sendiri adalah portal elektronik milik Ditjen Hubla yang mengurus izin dan dokumen kapal di pelabuhan.",
+   "Dengan tersambung ke INAPORTNET, data yang sudah dimasukkan lewat TRANSKOPORT tidak perlu diketik ulang di sistem pemerintah tersebut, sehingga pertukaran data antara PTK dan otoritas pelabuhan diharapkan lebih cepat. Harris mengatakan langkah ini merupakan upaya PTK menghadirkan proses bisnis yang lebih terstruktur dan berbasis data.",
+   "PTK menyatakan akan terus menyempurnakan fitur TRANSKOPORT dan memperluas penggunaannya ke seluruh wilayah kerja perusahaan secara bertahap, tanpa merinci jadwal maupun pelabuhan mana yang akan lebih dulu menerapkannya."
+  ],
+  "fotoAdegan": "Tugboat guiding a cargo ship alongside a busy port terminal with gantry cranes loading containers, overcast morning light",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/26/6b2fef18bb287-perkuat-layanan-maritim-pertamina-rilis-aplikasi-digital-transkoport_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah adalah proses pencatatan transaksi di pelabuhan yang dikelola PTK, yang kini digabung dalam satu sistem dan disambungkan ke INAPORTNET, portal elektronik milik Ditjen Perhubungan Laut yang mengurus izin dan dokumen kapal. Pihak yang terdampak langsung adalah PTK sebagai pengelola pelabuhan dan terminal, serta perusahaan pelayaran atau pengguna jasa yang selama ini harus memasukkan data yang sama berulang kali ke sistem yang berbeda. Berita ini belum menyebut pelabuhan mana saja yang sudah memakai TRANSKOPORT, kapan perluasan ke seluruh wilayah kerja PTK akan rampung, atau seberapa besar penghematan waktu dibanding cara manual sebelumnya. Tanpa angka itu, belum bisa dipastikan apakah ini sekadar pembenahan internal perusahaan atau langkah awal standar baru yang akan diikuti operator pelabuhan BUMN lain. Yang perlu ditunggu adalah jadwal perluasan bertahap yang dijanjikan PTK sendiri, dan apakah Ditjen Hubla akan mendorong sistem serupa dipakai lebih luas di luar PTK.",
+  "imageV": "my4nvvz3"
+ },
+ {
+  "slug": "pertamina-pastikan-stok-bbm-dan-lpg-aman-selama-nataru",
+  "category": "Energi",
+  "title": "Pertamina Pastikan Stok [BBM] dan LPG Aman Selama Nataru",
+  "deck": "Pertamina Patra Niaga Jatimbalinus menyiagakan ribuan SPBU, mobil tangki, dan titik distribusi LPG di Jatim, Bali, NTB, dan NTT selama libur Natal 2026 dan Tahun Baru 2027.",
+  "image": "assets/img/pertamina-pastikan-stok-bbm-dan-lpg-aman-selama-nataru.jpg",
+  "date": "26 Desember 2026",
+  "isoDate": "2026-12-26T23:47:54+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485727-pertamina-pastikan-bbm-lpg-aman-selama-nataru-20262027",
+  "tags": [
+   "Pertamina",
+   "BBM",
+   "LPG",
+   "Nataru"
+  ],
+  "body": [
+   "PT Pertamina Patra Niaga Regional Jatimbalinus menyatakan seluruh pekerja dan infrastruktur energinya disiagakan penuh selama 24 jam sepanjang libur Natal 2026 dan Tahun Baru 2027. Langkah ini mencakup wilayah Jawa Timur, Bali, Nusa Tenggara Barat, dan Nusa Tenggara Timur, dengan tujuan memastikan pasokan bahan bakar minyak dan gas LPG tetap tersedia bagi masyarakat yang bepergian maupun yang tetap di rumah selama masa libur panjang.",
+   "Untuk jalur BBM dan penerbangan, perusahaan menyiapkan 1.487 SPBU, 792 mobil tangki dengan 3.141 awak, serta 20 terminal BBM. Kebutuhan bahan bakar pesawat ditopang oleh 15 terminal bahan bakar penerbangan yang dilengkapi 61 unit refueller dan 30 unit bridger. Di jalur maritim dan industri, Pertamina menyiagakan 6 SPBB serta 390 mobil tangki khusus industri, ditambah layanan pengisian bahan bakar kapal.",
+   "Untuk gas LPG, jaringan distribusinya mencakup 48.947 pangkalan LPG bersubsidi dan 16.979 outlet LPG nonsubsidi, didukung 157 stasiun pengisian bulk elpiji, 7 terminal LPG, serta 2 unit penyimpanan terapung. Pengirimannya dibantu 332 mobil tangki LPG, 700 awak mobil tangki, dan 3.142 gerai program LPG kemasan kecil.",
+   "Selain memastikan pasokan energi, Pertamina juga membuka Serambi MyPertamina dan Mini Serambi MyPertamina di sejumlah titik strategis jalur mudik. Fasilitas yang disediakan meliputi ruang istirahat, koneksi internet, area bermain anak, musala, klinik kecil, kursi pijat, makanan dan minuman, layanan pangkas rambut, hingga porter gratis bagi pengguna jalan."
+  ],
+  "fotoAdegan": "Fuel tanker trucks queued at a depot in Indonesia at dawn, workers checking hoses beside stacked LPG gas cylinders",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/09/01/6a970244133bd-ilustrasi-pompa-bensin-di-spbu-pertamina_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang terjadi di sini bukan perubahan kebijakan, melainkan penyiagaan rutin tahunan: Pertamina menyiapkan ribuan SPBU, mobil tangki, dan titik distribusi LPG di Jawa Timur, Bali, NTB, dan NTT selama libur Nataru. Yang terdampak langsung adalah masyarakat di empat wilayah itu, terutama pemudik dan pengguna LPG rumah tangga yang bergantung pada pangkalan bersubsidi. Data yang dirilis tidak menyebutkan apakah jumlah SPBU, mobil tangki, atau stok LPG tahun ini lebih besar atau lebih kecil dibanding Nataru tahun sebelumnya, sehingga belum bisa dipastikan apakah ini penambahan kapasitas atau sekadar pengulangan rencana rutin tahunan. Yang perlu dicermati adalah laporan realisasi penyaluran BBM dan LPG setelah masa libur berakhir, karena dari situ baru terlihat apakah pasokan yang disiapkan benar-benar mencukupi atau ada titik yang sempat kekurangan.",
+  "imageV": "my4nvwaq"
+ },
+ {
+  "slug": "presiden-prabowo-berdialog-dengan-20-ekonom-bahas-ekonomi",
+  "category": "Industri",
+  "title": "Presiden Prabowo [Berdialog] dengan 20 Ekonom Bahas Ekonomi",
+  "deck": "Wapres Andi Amran Sulaiman matangkan hilirisasi sagu Papua sebelum dampingi Presiden Prabowo Subianto berdialog dengan 20 ekonom di Hambalang.",
+  "image": "assets/img/presiden-prabowo-berdialog-dengan-20-ekonom-bahas-ekonomi.jpg",
+  "date": "26 Desember 2026",
+  "isoDate": "2026-12-26T23:40:12+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485725-tetap-kerja-saat-libur-presiden-prabowo-berdialog-dengan-20-ekonom",
+  "tags": [
+   "sagu Papua",
+   "Wapres Amran",
+   "ekonom",
+   "Hambalang"
+  ],
+  "body": [
+   "Wakil Presiden Andi Amran Sulaiman tetap bekerja pada akhir pekan, Sabtu (26/12/2026), dengan agenda yang berlangsung dari pagi hingga malam. Ia mengawali hari dengan membahas kelanjutan rencana hilirisasi sagu di Papua di Istana Wapres, sebelum bertolak ke kediaman pribadi Presiden Prabowo Subianto di Hambalang, Kabupaten Bogor, untuk mendampingi dialog Presiden dengan sekitar 20 ekonom dari sejumlah kampus mengenai kondisi perekonomian nasional. Agenda ini memperlihatkan pemerintah tetap menjalankan program prioritas sekaligus menyerap masukan akademisi meski di tengah masa libur.",
+   "Dalam pembahasan hilirisasi sagu, Wapres Amran menyebut Papua memiliki potensi lahan sagu sekitar 3,9 juta hektare yang direncanakan diolah menjadi tepung, beras sagu, dan etanol. Kajian awal kelayakan industri ini ditargetkan rampung paling lambat akhir Januari 2027. Untuk mendukung rencana tersebut, Presiden Prabowo telah menyiapkan anggaran pembangunan akses jalan senilai Rp4,4 triliun, terdiri atas ruas sepanjang 70 kilometer senilai Rp1,9 triliun dan ruas 153 kilometer senilai Rp2,5 triliun.",
+   "Di Hambalang, pertemuan Presiden Prabowo dengan para ekonom dari ITB, UI, UNS, dan UIN turut dihadiri sejumlah pejabat tinggi, yakni Menko Bidang Hilirisasi dan Transisi Energi yang juga Menteri ESDM Bahlil Lahadalia, Menko Pangan Zulkifli Hasan, Menko Pembangunan Manusia dan Kebudayaan Sugiono, Menteri Sekretaris Negara Prasetyo Hadi, Sekretaris Kabinet Teddy Indra Wijaya, serta Kepala Badan Pengelola Investasi Danantara yang juga menjabat COO Danantara, Dony Oskaria."
+  ],
+  "fotoAdegan": "Workers hauling cut sago palm trunks through a muddy wetland plantation under overcast tropical skies in Papua",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/12/26/6b2fecedc8f17-presiden-prabowo-subianto-berdialog-dengan-20-ekonom-di-hambalang-kabupaten-bogor-jawa-barat-sabtu-26122026_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang konkret berubah ada di Papua: pemerintah sudah mengalokasikan Rp4,4 triliun untuk membangun dua ruas jalan menuju kawasan sagu, yakni 70 kilometer senilai Rp1,9 triliun dan 153 kilometer senilai Rp2,5 triliun, sementara kajian kelayakan industri pengolahannya sendiri baru ditargetkan selesai akhir Januari 2027. Artinya anggaran infrastruktur sudah jalan lebih dulu, sebelum ada kepastian apakah pengolahan sagu menjadi tepung, beras sagu, dan etanol itu benar-benar layak secara bisnis. Yang terdampak langsung adalah warga dan pelaku usaha di Papua yang berharap lahan sagu seluas 3,9 juta hektare itu betul-betul terserap jadi lapangan kerja, bukan sekadar proyek jalan. Pola ini mengarah ke pembangunan bertahap, infrastruktur lebih dulu baru kepastian industri menyusul, dan yang akan memastikan arah itu adalah hasil kajian kelayakan yang dijanjikan rampung akhir Januari 2027.",
+  "imageV": "my4nvwmd"
+ },
+ {
   "slug": "harga-pangan-hari-ini-cabai-rawit-merah-rp89-700-kg",
   "category": "Makroekonomi",
   "title": "Harga Pangan Hari Ini: Cabai Rawit Merah [Rp89.700]/Kg",

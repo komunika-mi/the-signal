@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "5Vg9lQEpOVU",
+  "title": "UMKM Raup Berkah dari Konser BTS di GBK",
+  "category": "UMKM",
+  "program": "Breaking News",
+  "summary": "Pelaku usaha mikro, kecil, dan menengah menjajakan produk dan jasa di sekitar kawasan GBK, Jakarta, bertepatan dengan hari pertama konser BTS World Tour Arirang pada Sabtu, 26 Desember 2026.",
+  "takeaway": "Relevan karena memperlihatkan efek berganda ekonomi dari event hiburan berskala besar terhadap pelaku usaha kecil di sekitar lokasi acara."
+ },
+ {
   "id": "e7qx0kY5TAA",
   "title": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik Saat Nataru",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Petang",
   "summary": "Presiden Prabowo Subianto menyiapkan pembentukan Badan Pengadaan Belanja Negara untuk memusatkan pembelian barang dan jasa pemerintah lewat skema satu badan, satu harga.",
   "takeaway": "Sentralisasi pengadaan negara berpotensi mengubah efisiensi belanja anggaran publik yang relevan bagi pelaku usaha penyedia barang dan jasa pemerintah."
- },
- {
-  "id": "2aQR25Zlq0Q",
-  "title": "Iran Diduga Impor 65 Ton Emas untuk Akali Sanksi AS",
-  "category": "Global",
-  "program": "OneNews Update",
-  "summary": "Iran disebut mengimpor sekitar 65 ton emas senilai US$5,8 miliar atau setara Rp106,8 triliun secara diam-diam sepanjang Januari hingga Agustus 2025, diduga untuk mengakali sanksi Amerika Serikat.",
-  "takeaway": "Arus emas dalam jumlah besar ini penting disimak karena berkaitan dengan dampak sanksi internasional terhadap perdagangan komoditas global."
  }
 ];

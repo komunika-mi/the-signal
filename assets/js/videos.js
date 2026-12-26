@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "5Vg9lQEpOVU",
+  "title": "UMKM Raup Berkah dari Konser BTS di GBK",
+  "category": "UMKM",
+  "program": "Breaking News",
+  "summary": "Pelaku usaha mikro, kecil, dan menengah menjajakan produk dan jasa di sekitar kawasan GBK, Jakarta, bertepatan dengan hari pertama konser BTS World Tour Arirang pada Sabtu, 26 Desember 2026.",
+  "takeaway": "Relevan karena memperlihatkan efek berganda ekonomi dari event hiburan berskala besar terhadap pelaku usaha kecil di sekitar lokasi acara.",
+  "terbit": "2026-12-26T08:12:03+00:00"
+ },
+ {
   "id": "e7qx0kY5TAA",
   "title": "Bahlil Pastikan Harga BBM, LPG, dan Listrik Tak Naik Saat Nataru",
   "category": "Energi",

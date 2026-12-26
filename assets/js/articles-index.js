@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-442-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.442.000 per Gram",
+  "deck": "Harga emas Antam hari ini, 26 Desember 2026, tidak berubah dari hari sebelumnya, tetap di Rp2.442.000 per gram, sementara harga buyback juga stabil.",
+  "date": "26 Desember 2026",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-442-000-per-gram.jpg",
+  "imageV": "my3u6ccq",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485627-harga-emas-antam-hari-ini-26-desember-2026-tak-bergerak-stagnan-di-angka-rp2442000-per-gram"
+ },
+ {
   "slug": "bri-imbau-warga-waspada-penipuan-digital-libur-nataru",
   "category": "Perbankan",
   "title": "BRI Imbau Warga [Waspada] Penipuan Digital Libur Nataru",
@@ -6516,21 +6533,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/483992-berawal-sebagai-bank-pemerintah-pertama-ri-bri-kini-jadi-penggerak-ekonomi-kera"
- },
- {
-  "slug": "bafi-komisaris-naotaka-takeshita-mundur-keputusan-via-rups-sirkuler",
-  "category": "Aksi Korporasi",
-  "title": "BAFI: Komisaris Naotaka Takeshita Mundur [Keputusan] via RUPS Sirkuler",
-  "deck": "Komisaris BAFI Naotaka Takeshita mengajukan pengunduran diri efektif 14 Desember 2026, keputusan akhir menunggu persetujuan RUPS lewat skema sirkuler.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BAFI",
-   "Komisaris",
-   "Pengunduran Diri",
-   "Bussan Auto Finance"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BAFI_E019_8d3d9937-677e-4c23-8190-b68438ec8b92-20261216141706.pdf",
-  "sourceLabel": "IDX"
  }
 ];

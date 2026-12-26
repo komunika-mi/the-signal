@@ -3,6 +3,32 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "harga-emas-antam-stagnan-di-rp2-442-000-per-gram",
+  "category": "Pasar Modal",
+  "title": "Harga Emas Antam [Stagnan] di Rp2.442.000 per Gram",
+  "deck": "Harga emas Antam hari ini, 26 Desember 2026, tidak berubah dari hari sebelumnya, tetap di Rp2.442.000 per gram, sementara harga buyback juga stabil.",
+  "image": "assets/img/harga-emas-antam-stagnan-di-rp2-442-000-per-gram.jpg",
+  "date": "26 Desember 2026",
+  "isoDate": "2026-12-26T08:42:31+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485627-harga-emas-antam-hari-ini-26-desember-2026-tak-bergerak-stagnan-di-angka-rp2442000-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "logam mulia",
+   "investasi emas"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada 26 Desember 2026 tidak mengalami perubahan, tetap bertahan di Rp2.442.000 per gram seperti hari sebelumnya. Data ini dipantau dari laman resmi Logam Mulia, situs jual beli emas milik PT Aneka Tambang.",
+   "Harga buyback, yaitu harga ketika Antam membeli kembali emas dari nasabah, juga tercatat stabil di Rp2.172.000 per gram. Selisih sekitar Rp270.000 per gram antara harga jual dan harga beli kembali ini mencerminkan margin tetap yang diambil Antam, bukan sinyal naik turunnya harga emas di pasar.",
+   "Meski hari ini stagnan, Antam mengingatkan bahwa harga emas batangan bisa berubah sewaktu-waktu mengikuti pergerakan pasar."
+  ],
+  "fotoAdegan": "Close-up of small gold bullion bars stacked on a velvet tray inside a jewelry shop display counter, soft indoor lighting",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/07/15/6a571b53c9e3e-ilustrasi-emas_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang terjadi hari ini sebenarnya adalah ketiadaan perubahan, harga jual tetap Rp2.442.000 per gram dan harga beli kembali tetap Rp2.172.000 per gram. Yang terdampak langsung adalah masyarakat yang menyimpan emas batangan sebagai tabungan atau berencana jual beli dalam waktu dekat, karena stagnasi ini berarti tidak ada untung atau rugi tambahan dari pergerakan harga hari ini. Data yang tersedia hanya potret satu hari tanpa perbandingan tren beberapa hari terakhir atau pergerakan harga emas dunia dan kurs rupiah yang biasanya ikut menggerakkan harga Antam, sehingga belum bisa disimpulkan apakah stagnasi ini sekadar jeda sesaat atau awal dari pola yang lebih panjang. Yang perlu dipantau adalah harga Antam dalam beberapa hari ke depan serta pergerakan harga emas di pasar global, karena dari situ baru terlihat apakah stagnasi ini berlanjut atau berbalik arah.",
+  "imageV": "my3u6ccq"
+ },
+ {
   "slug": "bri-imbau-warga-waspada-penipuan-digital-libur-nataru",
   "category": "Perbankan",
   "title": "BRI Imbau Warga [Waspada] Penipuan Digital Libur Nataru",

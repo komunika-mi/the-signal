@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "YIB1LzmNt1k",
+  "title": "388 Ribu Tiket Kereta Terjual di KAI Daop 6 Yogyakarta",
+  "category": "BUMN",
+  "program": "AKIM",
+  "summary": "Penjualan tiket kereta api di wilayah KAI Daop 6 Yogyakarta menembus 388 ribu tiket menjelang libur Natal dan Tahun Baru, menunjukkan tingginya minat masyarakat menggunakan transportasi kereta.",
+  "takeaway": "Angka penjualan tiket ini jadi indikator permintaan jasa transportasi BUMN dan geliat konsumsi masyarakat pada musim libur akhir tahun."
+ },
+ {
   "id": "5Vg9lQEpOVU",
   "title": "UMKM Raup Berkah dari Konser BTS di GBK",
   "category": "UMKM",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Benang Merah",
   "summary": "Program ini mengulas bagaimana aktivitas pasar, geliat usaha, dan roda perdagangan bertumpu pada daya beli masyarakat sebagai penopang pergerakan ekonomi nasional.",
   "takeaway": "Daya beli masyarakat jadi indikator kunci untuk membaca kesehatan ekonomi dalam negeri saat ini."
- },
- {
-  "id": "OnDLnWaQT24",
-  "title": "Presiden Prabowo Bentuk Badan Pengadaan Belanja Negara",
-  "category": "Makroekonomi",
-  "program": "Kabar Petang",
-  "summary": "Presiden Prabowo Subianto menyiapkan pembentukan Badan Pengadaan Belanja Negara untuk memusatkan pembelian barang dan jasa pemerintah lewat skema satu badan, satu harga.",
-  "takeaway": "Sentralisasi pengadaan negara berpotensi mengubah efisiensi belanja anggaran publik yang relevan bagi pelaku usaha penyedia barang dan jasa pemerintah."
  }
 ];

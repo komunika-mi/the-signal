@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "YIB1LzmNt1k",
+  "title": "388 Ribu Tiket Kereta Terjual di KAI Daop 6 Yogyakarta",
+  "category": "BUMN",
+  "program": "AKIM",
+  "summary": "Penjualan tiket kereta api di wilayah KAI Daop 6 Yogyakarta menembus 388 ribu tiket menjelang libur Natal dan Tahun Baru, menunjukkan tingginya minat masyarakat menggunakan transportasi kereta.",
+  "takeaway": "Angka penjualan tiket ini jadi indikator permintaan jasa transportasi BUMN dan geliat konsumsi masyarakat pada musim libur akhir tahun.",
+  "terbit": "2026-12-26T13:50:46+00:00"
+ },
+ {
   "id": "5Vg9lQEpOVU",
   "title": "UMKM Raup Berkah dari Konser BTS di GBK",
   "category": "UMKM",

@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027",
+  "category": "Moneter",
+  "title": "Ekonom: Rupiah Berpeluang [Pulih] Bertahap pada 2027",
+  "deck": "INDEF memperkirakan rupiah dan pasar keuangan RI membaik bertahap pada 2027, ditopang arus modal asing ke surat utang negara, meski ancaman downgrade status pasar oleh MSCI masih membayangi.",
+  "date": "27 Desember 2026",
+  "image": "assets/img/ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027.jpg",
+  "imageV": "my52a37c",
+  "tags": [
+   "rupiah",
+   "suku bunga",
+   "pasar modal",
+   "arus modal asing"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485736-ekonom-rupiah-berpeluang-pulih-bertahap-2027"
+ },
+ {
   "slug": "ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan",
   "category": "BUMN",
   "title": "PTK Luncurkan Aplikasi [TRANSKOPORT] untuk Layanan Pelabuhan",
@@ -6519,22 +6536,5 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E001_7953d2a7-36ff-4120-a483-3c895b9da431-20261216155531.pdf",
   "sourceLabel": "IDX"
- },
- {
-  "slug": "investasi-rp114-5-triliun-mengalir-ke-industropolis-batang",
-  "category": "Industri",
-  "title": "Investasi [Rp114,5 Triliun] Mengalir ke Industropolis Batang",
-  "deck": "Dalam enam tahun sejak berdiri, kawasan industri di Batang ini mengantongi komitmen investasi setara US$6,4 miliar dan menyerap 19 ribu tenaga kerja hingga November 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/investasi-rp114-5-triliun-mengalir-ke-industropolis-batang.jpg",
-  "imageV": "mxq017oo",
-  "tags": [
-   "Industropolis Batang",
-   "KEK",
-   "Investasi Industri",
-   "Jawa Tengah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484012-industropolis-batang-raup-komitmen-investasi-rp1145-triliun"
  }
 ];

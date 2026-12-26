@@ -3,6 +3,35 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027",
+  "category": "Moneter",
+  "title": "Ekonom: Rupiah Berpeluang [Pulih] Bertahap pada 2027",
+  "deck": "INDEF memperkirakan rupiah dan pasar keuangan RI membaik bertahap pada 2027, ditopang arus modal asing ke surat utang negara, meski ancaman downgrade status pasar oleh MSCI masih membayangi.",
+  "image": "assets/img/ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027.jpg",
+  "date": "27 Desember 2026",
+  "isoDate": "2026-12-27T05:00:10+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485736-ekonom-rupiah-berpeluang-pulih-bertahap-2027",
+  "tags": [
+   "rupiah",
+   "suku bunga",
+   "pasar modal",
+   "arus modal asing"
+  ],
+  "body": [
+   "Ekonom dari Institute for Development of Economics and Finance (INDEF), M Rizal Taufikurahman, memperkirakan nilai tukar rupiah dan pasar keuangan Indonesia berpeluang pulih secara bertahap pada 2027. Perkiraan ini penting bagi pelaku usaha dan investor karena memberi gambaran arah kurs setelah sepanjang 2026 pasar sempat diguncang derasnya dana asing yang keluar dari bursa saham.",
+   "Menurut Rizal, katalis utamanya adalah potensi turunnya imbal hasil obligasi pemerintah Amerika Serikat serta kedisiplinan pengelolaan APBN yang menekan premi risiko Indonesia, yaitu tambahan bunga yang diminta investor asing karena menganggap Indonesia lebih berisiko. Ia menilai Surat Berharga Negara (SBN), yakni surat utang yang diterbitkan pemerintah, berpotensi membaik lebih dulu lewat masuknya dana asing, sementara penguatan harga saham lebih bergantung pada prospek laba perusahaan yang tercatat di bursa.",
+   "Agar penguatan rupiah bisa bertahan, kata Rizal, devisa dari hasil ekspor dan investasi asing langsung yang dikonversi ke rupiah perlu tumbuh lebih cepat dibanding kebutuhan dolar untuk impor dan pembayaran utang luar negeri. Peneliti INDEF lainnya, Sia Nawir, menambahkan rekomendasi berupa penambahan pasokan devisa, pendalaman pasar uang, dan pembenahan tata kelola bursa saham.",
+   "Sepanjang 2026, Bank Indonesia menaikkan suku bunga acuan total 150 basis poin, dari 4,75 persen menjadi 6,25 persen, untuk menstabilkan rupiah dan menjaga inflasi 2027 di kisaran 2,5 persen plus minus 1 persen. Meski demikian, rupiah tetap tertekan: defisit pendapatan primer, yaitu selisih devisa yang keluar dibanding yang masuk dari bunga dan dividen investasi, berada di atas US$9 miliar per triwulan, sementara investor asing melepas saham senilai Rp100,68 triliun sepanjang Januari hingga November, meski di saat yang sama membeli SBN sekitar Rp59,79 triliun.",
+   "Ruang pelonggaran kebijakan global tahun depan juga dinilai masih terbatas karena bank sentral Amerika Serikat menaikkan proyeksi suku bunga akhir 2027 dari 4,1 persen menjadi 4,6 persen. Indeks Harga Saham Gabungan (IHSG) memang menguat 6,67 persen pada November, tetapi nilai transaksi hariannya justru turun 27,6 persen, dan lembaga indeks global MSCI mengusulkan menurunkan status pasar Indonesia menjadi \"standalone market\" dengan keputusan paling lambat 30 Juni 2027, yang berpotensi memicu dana asing keluar lagi.",
+   "Di sisi lain, Bank Indonesia mencatat aliran modal asing pada kuartal IV 2026 membukukan net inflows atau dana masuk bersih sebesar US$5,09 miliar hingga 14 Desember, ditopang penerbitan sukuk global, obligasi global, dan SBN, meski dana di pasar saham masih tercatat keluar US$1,31 miliar. Cadangan devisa Indonesia pada akhir November 2026 berada di US$147,9 miliar, setara dengan kemampuan membiayai 5,2 bulan impor, atau 5,1 bulan jika ditambah kewajiban membayar utang luar negeri pemerintah."
+  ],
+  "fotoAdegan": "Exterior view of a modern central bank building in Jakarta at dusk, illuminated windows, Indonesian flag waving in foreground",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2026/08/14/6a7ef68b3079a-ilustrasi-nilai-tukar-rupiah-menguat_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah konkret di sini adalah arah suku bunga dan arus dana asing: sepanjang 2026 Bank Indonesia menaikkan bunga acuan total 1,5 persen menjadi 6,25 persen untuk menahan pelemahan rupiah, dan pada kuartal terakhir tahun ini dana asing yang masuk lewat surat utang negara serta obligasi global tercatat lebih besar ketimbang yang kabur dari pasar saham. Pihak yang langsung kena dampaknya adalah pemegang surat utang pemerintah, investor di bursa saham, dan pelaku usaha yang mengandalkan dolar untuk impor atau membayar utang luar negeri, karena kuat lemahnya rupiah menentukan biaya mereka. Ke depan ada dua kemungkinan: rupiah membaik bertahap seperti perkiraan ekonom, ditopang dana asing yang masih betah di surat utang dan cadangan devisa yang cukup untuk lebih dari lima bulan impor, atau tekanan kembali menguat kalau rencana lembaga indeks MSCI menurunkan status pasar Indonesia menjadi kelas \"standalone\" benar terjadi, karena itu bisa memicu dana asing kabur lagi dari saham. Kepastian soal skenario mana yang berlaku baru akan terlihat paling lambat pada 30 Juni 2027, saat MSCI dijadwalkan mengambil keputusan akhir soal status pasar Indonesia.",
+  "imageV": "my52a37c"
+ },
+ {
   "slug": "ptk-luncurkan-aplikasi-transkoport-untuk-layanan-pelabuhan",
   "category": "BUMN",
   "title": "PTK Luncurkan Aplikasi [TRANSKOPORT] untuk Layanan Pelabuhan",

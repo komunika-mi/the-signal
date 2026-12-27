@@ -1,56 +1,56 @@
 // Signal Mingguan. Dibuat otomatis oleh scripts/signal-pekanan.mjs.
 var PEKANAN = {
- "tanggal": "2026-12-21",
+ "tanggal": "2026-12-28",
  "rentang": {
-  "mulai": "2026-12-15",
-  "selesai": "2026-12-21"
+  "mulai": "2026-12-22",
+  "selesai": "2026-12-28"
  },
- "rentangLabel": "15 Desember - 21 Desember 2026",
- "judul": "Investasi Asing Mengalir, Tekanan Emiten Kecil Menumpuk, Emas Turun",
- "ringkas": "Pekan ini arus investasi asing dan integrasi dagang bergerak lebih cepat lewat ratifikasi IEU-CEPA serta rampungnya kesepakatan dagang dengan Amerika Serikat dan Uni Eropa, sementara tekanan keuangan di emiten kecil dan menengah terus menumpuk dari hari ke hari. Harga emas juga tertekan sepanjang pekan oleh penguatan dolar, menjalar dari acuan ekspor sampai ke pasar domestik.",
+ "rentangLabel": "22 Desember - 28 Desember 2026",
+ "judul": "BUMN Karya Meluas, Rupiah Tertekan di Penutup Tahun",
+ "ringkas": "Pekan ini kesenjangan kas antara emiten besar dan kecil semakin nyata, dengan pola baru berupa induk perusahaan mulai menopang anak usaha bermasalah seperti ADHI dan CASC, sementara restrukturisasi utang BUMN Karya meluas dari WIKA dan ADHI ke PTPP. Di sisi makro, dorongan investasi untuk meredam rupiah belum terbukti di angka, rupiah justru melemah dari Rp18.347 pada Kamis menjadi Rp18.425 pada akhir pekan, meski ekonom memproyeksikan pemulihan bertahap sepanjang 2027.",
  "pola": [
   {
-   "judul": "Integrasi Dagang dan Investasi Asing Kian Cepat",
-   "isi": "Arus modal dan perjanjian dagang asing bergerak di beberapa jalur sepanjang pekan. Rabu, Indonesia dan AS meneken amendemen Perjanjian Dagang Resiprokal sekaligus Industropolis Batang naik status jadi KEK dengan investasi Rp114,5 triliun, ditambah suntikan Rp805,56 miliar ke Erablue dan term sheet 15 juta euro ke WGSH. Kamis, pemerintah mencatat tujuh kesepakatan investasi senilai US$3,4 miliar dan Parlemen Eropa meloloskan IEU-CEPA dengan suara 471 berbanding 91. Jumat, ratifikasi IEU-CEPA rampung hanya dalam enam pekan, rekor tercepat, dibarengi akuisisi Suzuyo atas 27,4 persen saham GTRA senilai Rp249,1 miliar dan persetujuan KPPU atas akuisisi Schroder oleh Manulife. Akhir pekan, pemerintah menegaskan kesepakatan dagang dengan AS dan Uni Eropa rampung, dengan 90,4 persen produk ekspor ke Uni Eropa bebas tarif efektif 1 Januari 2027. Arahnya menguat sepanjang pekan menuju integrasi yang lebih cepat dan lebih sering, dan yang akan mengujinya adalah keputusan investasi akhir proyek Masela paling lambat Januari 2027 serta apakah dana WGSH benar cair sesuai target semester I 2027."
+   "judul": "Restrukturisasi BUMN Karya Meluas ke PTPP",
+   "isi": "Rabu, WIKA merampungkan RUPSU untuk tiga tranche sukuk sekaligus dengan persetujuan 98,3 persen, 98,32 persen, dan 86,97 persen suara, sementara PEFINDO menurunkan tiga seri obligasinya ke peringkat gagal bayar idD dan menegaskan 24 seri surat utang lain senilai sekitar Rp10,3 triliun berstatus sama. Di hari yang sama, ADHI yang sudah resmi gagal bayar bunga obligasi ke-18 sejak 24 November, pada Jumat menerima transaksi afiliasi Rp1 triliun berupa jaminan bank garansi dari DAM, induknya, tanpa membebani biaya jasa. WSKT yang lebih dulu masuk proses serupa justru dicabut dari suspensi pada Rabu setelah restrukturisasi empat obligasinya disetujui, membuktikan ada titik keluar dari jalur ini. Pekan depan giliran PTPP menyusul lewat RUPO 30 Desember untuk tiga surat utang baru pasca gagal bayar. Arahnya, daftar emiten BUMN Karya yang masuk proses restrukturisasi terus bertambah panjang, tetapi masing-masing mulai punya jalur keluar sendiri seperti yang dibuktikan WSKT. Yang akan menguji ini adalah apakah PTPP menempuh pola serupa WSKT, atau hasil RUPO 30 Desember justru menambah catatan default baru."
   },
   {
-   "judul": "Tekanan Keuangan Emiten Kecil-Menengah Menumpuk",
-   "isi": "Sinyal tekanan di lapisan emiten kecil tidak berhenti sejak pertengahan pekan. Rabu, DFAM diragukan kelangsungan usahanya setelah rugi Rp11,1 miliar, ARTI mencatat ekuitas minus Rp204,7 miliar, dan CBRE anjlok 22,78 persen dalam sepekan. Kamis, MHKI melaporkan laba anjlok 74,6 persen, BOSS defisit modal melebar jadi Rp269,07 miliar, DOOH menambah utang Rp1,88 triliun, dan POLY sudah delapan kali dalam setahun menghadapi permohonan pailit. Jumat, MKAP mencatat laba anjlok 63,4 persen, SMLE punya piutang macet 46 persen dari total, Fitch menurunkan peringkat BOLD ke CC(idn), dan BEI menjatuhkan sanksi ke 43 emiten yang telat lapor keuangan. Menjelang akhir pekan, ASBI memaparkan kasus dugaan fraud senilai Rp85 miliar dari Samudera. Arahnya konsisten menebal dan melebar lintas sektor, dan yang akan menegaskan atau mematahkannya adalah hasil public expose 22 Desember oleh ADCP, DOOH, dan DPNS, serta kepastian DOID melunasi obligasi BUMA pada 28 Desember."
+   "judul": "Jurang Kas Melebar, Induk Mulai Menopang",
+   "isi": "Senin, jurang kas sudah tergambar jelas, WSKT, Bank Aladin, IBST, dan KDSI punya kas cukup untuk kewajiban mereka, sementara KLIN melaporkan pendapatan anjlok 76,7 persen menjadi Rp1,1 miliar dengan rugi kotor Rp732,6 juta, dan BNI mengalihkan dua piutang macet terkait Dafam senilai total Rp80,77 miliar. Pola ini berlanjut sepanjang pekan, SWAT melaporkan ekuitas ambruk ke Rp12,46 miliar dengan kas kritis, CBRE mencatat ekuitas negatif Rp144,86 miliar, ASMI rugi Rp115,36 miliar dengan ekuitas nyaris menyentuh batas minimum OJK, dan POST resmi menunda tujuh cicilan ijarah sukuknya hingga 30 Juni 2027. Yang baru muncul pekan ini adalah pola penopang dari dalam grup, CASS mengonversi utang anak usahanya CASC senilai Rp68,6 miliar menjadi modal pada Minggu, mengikuti langkah DAM menjamin proyek baru ADHI tanpa biaya jasa. Arahnya, kesenjangan kas antara emiten besar dan kecil tetap melebar, tetapi emiten kecil yang punya induk kuat kini mendapat penopang, sementara yang berdiri sendiri seperti KLIN, SWAT, dan POST makin terjepit sendirian. Yang akan menguji arah ini adalah pemaparan KLIN dalam Public Expose 29 Desember soal sinkronisasi dengan pengendali baru, serta apakah Tiga Putra Rahma Perkasa melunasi kewajiban Rp32,97 miliar ke DFAM sebelum tenggat 31 Desember."
   },
   {
-   "judul": "Harga Emas Terus Tertekan Sepanjang Pekan",
-   "isi": "Tekanan pada harga emas tidak berhenti di satu hari. Selasa, Kemendag menurunkan Harga Patokan Ekspor emas 4,5 persen dengan alasan eksplisit penguatan dolar AS dan naiknya imbal hasil obligasi global, bersamaan harga emas Antam turun Rp24.000 jadi Rp2.471.000 per gram. Pola itu berlanjut menjelang akhir pekan, harga emas Antam kembali turun Rp15.000 jadi Rp2.458.000 per gram dengan harga buyback turun lebih dalam lagi. Secara mingguan, harga emas spot tercatat turun 1,75 persen. Arahnya sudah jelas turun tanpa jeda sepanjang pekan, dan yang akan menegaskan atau membalik arah ini adalah penetapan HPE emas periode awal Januari 2027 serta pergerakan imbal hasil obligasi AS dalam beberapa hari ke depan."
+   "judul": "Rupiah Tetap Tertekan, Optimisme 2027 Diuji",
+   "isi": "Kamis, pemerintah menegaskan investasi besar, bukan ekspor atau belanja negara, sebagai jalan utama meredam tekanan rupiah yang saat itu diperdagangkan di kisaran Rp18.347 per dolar AS, bersandar pada proyek konkret perluasan KEK Galang Batang menjadi 4.991,83 hektare senilai Rp166,93 triliun, meski realisasi investasi kawasan itu baru 27 persen dari target. Namun hingga akhir pekan ini rupiah justru melemah lagi ke Rp18.425 per dolar AS, bergerak berlawanan dengan arah yang diharapkan kebijakan tersebut. Minggu ini pula ekonom memproyeksikan rupiah berpeluang pulih bertahap pada 2027, bersandar pada kenaikan suku bunga acuan BI sepanjang 2026 sebesar total 1,5 persen menjadi 6,25 persen. Bukti yang ada sejauh ini belum cukup memastikan mana yang lebih dulu menahan pelemahan, karena realisasi investasi KEK masih bertahap selama delapan tahun sementara efek suku bunga tinggi BI terhadap arus modal butuh waktu meresap. Skenario yang lebih mungkin dalam waktu dekat adalah rupiah tetap tertekan, dibanding skenario segera berbalik menguat, mengingat kedua instrumen penahan pelemahan ini baru bekerja dalam hitungan bulan hingga tahun, bukan pekan. Pembedanya adalah pergerakan USD/IDR harian pekan depan serta data cadangan devisa Desember yang biasa dirilis BI awal Januari 2027."
   }
  ],
  "menanti": [
   {
-   "tanggal": "2026-12-22",
-   "apa": "Public expose ADCP, DOOH, dan DPNS soal rencana lanjutan",
-   "kenapa": "Ini langsung menguji klaim redaksi soal tekanan keuangan emiten kecil yang menumpuk sepekan terakhir, apakah mereka punya jalan keluar konkret atau sekadar janji baru."
+   "tanggal": "2026-12-30",
+   "apa": "RUPO PTPP: tiga surat utang baru pasca gagal bayar",
+   "kenapa": "Menentukan apakah pola restrukturisasi bertahap BUMN Karya tetap menemukan jalan keluar seperti WSKT, atau PTPP menambah daftar default baru yang berimbas ke mitra proyek dan vendor."
   },
   {
-   "tanggal": "2026-12-22",
-   "apa": "Hasil RUPSU WIKA soal perubahan tempo Sukuk II Tahap I 2021",
-   "kenapa": "Menentukan apakah pemegang sukuk menerima perpanjangan waktu bayar atau menolak seperti preseden di emiten lain, yang berarti tekanan arus kas WIKA makin sulit diselesaikan."
+   "tanggal": "2027-01-01",
+   "apa": "Portal Danantara wajib untuk ekspor batu bara, sawit, feroaloi",
+   "kenapa": "Menguji klaim redaksi pekan lalu soal pengetatan kendali negara atas ekspor SDA, sekaligus menentukan beban administrasi baru bagi eksportir tiga komoditas strategis ini."
   },
   {
-   "tanggal": "2026-12-22",
-   "apa": "Stimulus akhir tahun pemerintah, termasuk bebas pajak tiket pesawat",
-   "kenapa": "Bagi pelaku usaha transportasi dan pariwisata, insentif ini langsung memengaruhi permintaan menjelang periode liburan dan jadi bagian dari upaya mengejar target pertumbuhan 2027."
+   "tanggal": "2027-01-01",
+   "apa": "IEU-CEPA dan kesepakatan dagang RI-AS mulai berlaku, GSP berakhir",
+   "kenapa": "Menentukan apakah eksportir sawit, tekstil, dan alas kaki ke Uni Eropa mendapat pengganti tarif nol persen tepat waktu sebelum fasilitas GSP lama habis."
   },
   {
-   "tanggal": "2026-12-28",
-   "apa": "DOID jadwalkan pelunasan obligasi BUMA",
-   "kenapa": "Perusahaan sendiri sudah mengakui arus kas 2027 diproyeksikan belum cukup menutup utang pokok jatuh tempo, sehingga kelancaran pembayaran ini jadi penanda nyata arah tekanan utang di sektor tambang."
+   "tanggal": "2026-12-31",
+   "apa": "Harga acuan batu bara (HBA) tembus US$136,48 per ton, tertinggi 3 tahun",
+   "kenapa": "Harga acuan setinggi ini langsung memengaruhi pendapatan ekspor emiten tambang batu bara dan penerimaan negara, tepat saat jalur ekspor batu bara mulai diperketat lewat Danantara."
   },
   {
-   "tanggal": "2026-12-25 (perkiraan)",
-   "apa": "Penandatanganan Perpres pengesahan IEU-CEPA",
-   "kenapa": "Eksportir sawit, tekstil, alas kaki, dan hasil pertanian perlu kepastian ini rampung sebelum tenggat GSP 2027 agar manfaat tarif yang sudah disepakati benar bisa dinikmati."
+   "tanggal": "2027-01-01 (perkiraan)",
+   "apa": "Rilis inflasi Desember 2026 dari BPS",
+   "kenapa": "Menentukan ruang gerak suku bunga BI dan daya beli awal tahun, sekaligus penguji apakah tekanan harga tapioka dan pangan musiman pekan ini sudah mereda."
   }
  ],
- "penutup": "Yang paling menentukan arah pekan depan adalah apakah tekanan di emiten kecil menemukan jalan keluar lewat public expose 22 Desember dan pelunasan obligasi BUMA, di tengah arus investasi asing yang terus mengalir lebih cepat.",
- "jumlahEdisi": 4,
- "jumlahBerita": 279,
- "dibuat": "2026-12-20T17:26:49.161Z"
+ "penutup": "Arah rupiah pekan depan, apakah mulai tertahan oleh investasi KEK dan suku bunga tinggi BI atau terus melemah melewati Rp18.425, akan paling menentukan nada ekonomi di awal 2027, berbarengan dengan apakah restrukturisasi BUMN Karya berhenti meluas setelah PTPP.",
+ "jumlahEdisi": 3,
+ "jumlahBerita": 156,
+ "dibuat": "2026-12-27T18:11:26.833Z"
 };

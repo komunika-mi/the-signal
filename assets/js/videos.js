@@ -2,6 +2,24 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "tAncv6-srZ4",
+  "title": "Iran Tetap Ekspor Minyak dan Gas di Tengah Blokade Hormuz",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Di tengah blokade Selat Hormuz, Iran disebut tetap menjalankan ekspor komoditas energinya, termasuk minyak dan gas, ke pasar luar negeri.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena dinamika ekspor energi Iran dapat memengaruhi pasokan dan harga minyak dunia.",
+  "terbit": "2026-12-27T11:30:32+00:00"
+ },
+ {
+  "id": "9ITQHH9Rv0U",
+  "title": "DEN Bantah Isu Kenaikan Harga Pertalite ke Rp14.000 per Liter",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Dewan Energi Nasional meluruskan kabar yang menyebut harga Pertalite akan naik menjadi Rp14.000 per liter dan menyatakan isu tersebut tidak benar.",
+  "takeaway": "Penting bagi pembaca karena harga BBM bersubsidi berdampak langsung pada daya beli masyarakat dan biaya transportasi sehari hari.",
+  "terbit": "2026-12-27T10:29:15+00:00"
+ },
+ {
   "id": "jN7db4NUkLY",
   "title": "Uang Rakyat dalam Sorotan Parlemen Sepanjang 2026",
   "category": "Makroekonomi",

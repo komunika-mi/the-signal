@@ -4,6 +4,22 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "tAncv6-srZ4",
+  "title": "Iran Tetap Ekspor Minyak dan Gas di Tengah Blokade Hormuz",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Di tengah blokade Selat Hormuz, Iran disebut tetap menjalankan ekspor komoditas energinya, termasuk minyak dan gas, ke pasar luar negeri.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena dinamika ekspor energi Iran dapat memengaruhi pasokan dan harga minyak dunia."
+ },
+ {
+  "id": "9ITQHH9Rv0U",
+  "title": "DEN Bantah Isu Kenaikan Harga Pertalite ke Rp14.000 per Liter",
+  "category": "Energi",
+  "program": "OneNews Update",
+  "summary": "Dewan Energi Nasional meluruskan kabar yang menyebut harga Pertalite akan naik menjadi Rp14.000 per liter dan menyatakan isu tersebut tidak benar.",
+  "takeaway": "Penting bagi pembaca karena harga BBM bersubsidi berdampak langsung pada daya beli masyarakat dan biaya transportasi sehari hari."
+ },
+ {
   "id": "jN7db4NUkLY",
   "title": "Uang Rakyat dalam Sorotan Parlemen Sepanjang 2026",
   "category": "Makroekonomi",
@@ -466,21 +482,5 @@ var VIDEOS = [
   "program": "One on One",
   "summary": "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo memaparkan pertumbuhan ekonomi Januari hingga September 2026 yang mencapai 5,45 persen, didorong industri manufaktur dan realisasi investasi.",
   "takeaway": "Data pertumbuhan ekonomi dan faktor pendorongnya relevan bagi pembaca yang ingin memahami arah kebijakan ekonomi pemerintah menjelang akhir tahun."
- },
- {
-  "id": "Clb-KDv0foM",
-  "title": "Mensesneg Tegaskan Pemerintah Perkuat Swasembada Pangan",
-  "category": "Industri",
-  "program": "AKIM tvOne",
-  "summary": "Menteri Sekretaris Negara Prasetyo Hadi menegaskan pemerintah berkomitmen mempertahankan dan memperkuat capaian swasembada pangan nasional di tengah dinamika geopolitik global.",
-  "takeaway": "Komitmen menjaga swasembada pangan penting diikuti karena berdampak langsung pada ketahanan pangan dan stabilitas harga komoditas dalam negeri."
- },
- {
-  "id": "t6mcIQEfB5k",
-  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,95 Triliun",
-  "category": "Global",
-  "program": "tvOneNews",
-  "summary": "Kunjungan Presiden Prabowo Subianto ke KTT G20 di Miami menghasilkan sejumlah kesepakatan ekonomi senilai US$3,4 miliar atau setara Rp62,95 triliun.",
-  "takeaway": "Nilai kesepakatan bisnis dari forum internasional ini penting untuk melihat arah investasi dan kerja sama ekonomi Indonesia ke depan."
  }
 ];

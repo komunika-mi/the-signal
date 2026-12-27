@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "jN7db4NUkLY",
+  "title": "Uang Rakyat dalam Sorotan Parlemen Sepanjang 2026",
+  "category": "Makroekonomi",
+  "program": "AKAP",
+  "summary": "Rangkuman akhir tahun tentang pengawasan DPR RI terhadap pelaksanaan APBN 2026 berdasarkan UU Nomor 17 Tahun 2025, termasuk pembahasan fungsi anggaran dan penggunaan uang negara sepanjang tahun.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut akuntabilitas pelaksanaan APBN yang berdampak pada kebijakan fiskal dan alokasi anggaran negara."
+ },
+ {
   "id": "YIB1LzmNt1k",
   "title": "388 Ribu Tiket Kereta Terjual di KAI Daop 6 Yogyakarta",
   "category": "BUMN",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "tvOneNews",
   "summary": "Kunjungan Presiden Prabowo Subianto ke KTT G20 di Miami menghasilkan sejumlah kesepakatan ekonomi senilai US$3,4 miliar atau setara Rp62,95 triliun.",
   "takeaway": "Nilai kesepakatan bisnis dari forum internasional ini penting untuk melihat arah investasi dan kerja sama ekonomi Indonesia ke depan."
- },
- {
-  "id": "cFN-_iMYvGs",
-  "title": "Negeriku Terus Bergerak: Denyut Ekonomi, Nadi Daya Beli",
-  "category": "Makroekonomi",
-  "program": "Benang Merah",
-  "summary": "Program ini mengulas bagaimana aktivitas pasar, geliat usaha, dan roda perdagangan bertumpu pada daya beli masyarakat sebagai penopang pergerakan ekonomi nasional.",
-  "takeaway": "Daya beli masyarakat jadi indikator kunci untuk membaca kesehatan ekonomi dalam negeri saat ini."
  }
 ];

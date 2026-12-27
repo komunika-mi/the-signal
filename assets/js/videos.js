@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "jN7db4NUkLY",
+  "title": "Uang Rakyat dalam Sorotan Parlemen Sepanjang 2026",
+  "category": "Makroekonomi",
+  "program": "AKAP",
+  "summary": "Rangkuman akhir tahun tentang pengawasan DPR RI terhadap pelaksanaan APBN 2026 berdasarkan UU Nomor 17 Tahun 2025, termasuk pembahasan fungsi anggaran dan penggunaan uang negara sepanjang tahun.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut akuntabilitas pelaksanaan APBN yang berdampak pada kebijakan fiskal dan alokasi anggaran negara.",
+  "terbit": "2026-12-27T09:13:45+00:00"
+ },
+ {
   "id": "YIB1LzmNt1k",
   "title": "388 Ribu Tiket Kereta Terjual di KAI Daop 6 Yogyakarta",
   "category": "BUMN",

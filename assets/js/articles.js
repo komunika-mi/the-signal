@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "cass-suntik-casc-rp68-6-m-konversi-utang-jadi-saham",
+  "category": "Aksi Korporasi",
+  "title": "CASS Suntik CASC Rp68,6 M, [Konversi Utang] Jadi Saham",
+  "deck": "CASS menambah modal anak usahanya, CASC, senilai Rp68,6 miliar lewat setoran tunai dan konversi utang per 24 Desember 2026, kepemilikan CASS di CASC naik jadi 99,999996 persen.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "27 Desember 2026",
+  "isoDate": "2026-12-27T20:41:28",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261227_CASS_E019_0e016346-08d2-4f8e-b6a4-ad6c4deed118-20261227204130.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CASS",
+  "tags": [
+   "CASS",
+   "CASC",
+   "konversi utang jadi saham",
+   "transaksi afiliasi"
+  ],
+  "body": [
+   "PT Cahaya Aero Services Tbk (CASS) melaporkan bahwa anak usahanya, PT Cahaya Anugrah Sarana Catering (CASC), menambah modal ditempatkan dan disetor lewat penerbitan 7.917.612 saham baru dengan total nilai nominal Rp68.645.696.040. Seluruh saham baru itu diambil oleh CASS selaku pemegang saham utama CASC, sebagian dibayar tunai dan sebagian lagi lewat konversi utang, yaitu memperhitungkan tagihan CASS atas sisa utang pokok CASC terhadap kewajiban setoran modal CASS. Peristiwa ini tercatat terjadi pada 24 Desember 2026 dan dilaporkan ke Bursa Efek Indonesia pada 27 Desember 2026, ditandatangani Sunarsih selaku Direktur merangkap Corporate Secretary CASS.",
+   "Setelah penambahan modal ini, kepemilikan CASS di CASC naik menjadi 23.434.853 lembar saham, setara 99,999996 persen dari seluruh modal ditempatkan dan disetor CASC, naik tipis dari 99,99 persen sebelumnya. Perseroan menegaskan transaksi ini bukan Transaksi Material menurut POJK 17/2020. Transaksi ini tergolong Transaksi Afiliasi menurut POJK 42/2020 karena melibatkan anak usaha, tetapi mendapat pengecualian karena CASS sudah memegang 99,99 persen saham CASC sebelum aksi ini dilakukan, dan tidak mengandung benturan kepentingan.",
+   "CASS menyatakan peningkatan modal anak usahanya ini tidak berdampak terhadap kondisi keuangan maupun kelangsungan usaha Perseroan secara keseluruhan."
+  ],
+  "fotoAdegan": "Airport catering support vehicles parked beside a wide-body aircraft on an apron, workers loading meal carts at dawn",
+  "takeaway": "Laporan ini netral bagi pemegang saham CASS, karena transaksinya cuma memindahkan utang anak usaha menjadi modal, tanpa ada uang baru masuk ke dalam grup dan tanpa mengubah kendali CASS di CASC yang memang sudah hampir 100 persen sejak awal. Yang tersentuh adalah ekuitas CASC: utang pokok yang tadinya tercatat sebagai kewajiban CASC ke induknya kini berubah jadi modal saham, sehingga neraca CASC terlihat lebih ringan dari beban utang, meski secara konsolidasi grup tidak ada kas tambahan yang benar-benar masuk dari luar. Perseroan sendiri menegaskan aksi ini tidak berdampak pada kondisi keuangan maupun kelangsungan usahanya, dan karena kepemilikannya di CASC sudah di atas 99 persen sebelum transaksi, aksi ini otomatis dikecualikan dari aturan transaksi afiliasi yang lebih ketat. Dokumen ini tidak mencantumkan jadwal lanjutan seperti RUPS atau tenggat baru, sehingga yang perlu dipantau berikutnya adalah laporan keuangan CASS periode mendatang untuk melihat apakah restrukturisasi modal CASC ini benar-benar memperbaiki kinerja anak usaha tersebut.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Peningkatan Modal Salah Satu Anak Perusahaan Perseroan, PT Cahaya Anugrah Sarana Catering (&#34;CASC&#34;)"
+ },
+ {
   "slug": "emas-antam-stabil-buyback-tetap-rp2-17-juta",
   "category": "Bisnis",
   "title": "Emas Antam [Stabil], Buyback Tetap Rp2,17 Juta",

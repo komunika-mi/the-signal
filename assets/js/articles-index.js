@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "cass-suntik-casc-rp68-6-m-konversi-utang-jadi-saham",
+  "category": "Aksi Korporasi",
+  "title": "CASS Suntik CASC Rp68,6 M, [Konversi Utang] Jadi Saham",
+  "deck": "CASS menambah modal anak usahanya, CASC, senilai Rp68,6 miliar lewat setoran tunai dan konversi utang per 24 Desember 2026, kepemilikan CASS di CASC naik jadi 99,999996 persen.",
+  "date": "27 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CASS",
+   "CASC",
+   "konversi utang jadi saham",
+   "transaksi afiliasi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261227_CASS_E019_0e016346-08d2-4f8e-b6a4-ad6c4deed118-20261227204130.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "emas-antam-stabil-buyback-tetap-rp2-17-juta",
   "category": "Bisnis",
   "title": "Emas Antam [Stabil], Buyback Tetap Rp2,17 Juta",
@@ -6520,22 +6536,6 @@ var ARTICLES = [
    "Fast Food Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_FAST_E023A_e92893ec-eefa-4c08-a8c6-96f9e81f399f-20261216160538.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-enak-25-januari-2027-pmthmetd-terbitkan-10-saham-baru",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ENAK 25 Januari 2027: [PMTHMETD] Terbitkan 10% Saham Baru",
-  "deck": "ENAK berencana terbitkan maksimal 216,67 juta saham baru lewat PMTHMETD tanpa hak memesan efek terlebih dahulu; RUPSLB digelar 25 Januari 2027.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ENAK",
-   "PMTHMETD",
-   "RUPSLB",
-   "Champ Resto Indonesia"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E019_db0ad020-4a33-4337-bf74-c88094a39ebe-20261216155551.pdf",
   "sourceLabel": "IDX"
  }
 ];

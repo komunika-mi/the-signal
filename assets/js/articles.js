@@ -3,6 +3,33 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "emas-antam-stabil-buyback-tetap-rp2-17-juta",
+  "category": "Bisnis",
+  "title": "Emas Antam [Stabil], Buyback Tetap Rp2,17 Juta",
+  "deck": "Harga emas Antam bertahan di Rp2.442.000 per gram, sementara harga beli kembali Rp2.172.000, terpaut Rp270.000 akibat spread dan pajak transaksi.",
+  "image": "assets/img/emas-antam-stabil-buyback-tetap-rp2-17-juta.jpg",
+  "date": "27 Desember 2026",
+  "isoDate": "2026-12-27T07:46:02+07:00",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485749-in-this-economy-harga-jual-kembali-emas-antam-hanya-rp21-jutaan-per-gram",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "body": [
+   "Harga emas batangan Antam pada Minggu, 27 Desember 2026, tidak berubah dari hari sebelumnya. Berdasarkan data Logam Mulia pukul 06.40 WIB, harga jual emas Antam bertahan di Rp2.442.000 per gram, menjadi acuan bagi masyarakat yang berencana membeli emas fisik sebagai simpanan nilai menjelang pergantian tahun.",
+   "Harga beli kembali atau buyback, yakni harga yang diterima nasabah saat menjual emas Antam miliknya kembali ke Antam, juga stabil di Rp2.172.000 per gram. Ini berarti ada selisih Rp270.000 per gram, atau sekitar 11 persen dari harga beli, antara harga jual dan harga beli kembali pada hari yang sama. Selisih ini membuat pembeli baru balik modal apabila harga emas sudah naik melampaui angka tersebut.",
+   "Pemerintah mengenakan pajak penghasilan pada kedua sisi transaksi emas batangan Antam. Saat membeli, pembeli dikenai PPh Pasal 22 sebesar 0,25 persen dari harga dasar yang tertera di laman resmi. Saat menjual kembali dengan nilai transaksi di atas Rp10.000.000, nasabah dikenai PPh Pasal 22 sebesar 1,5 persen yang langsung dipotong dari hasil penjualan.",
+   "Antam menegaskan harga emas batangan ini dapat berubah sewaktu-waktu mengikuti pergerakan pasar, sehingga angka pada pagi hari tidak otomatis berlaku sepanjang hari."
+  ],
+  "fotoAdegan": "Close-up of stacked gold bullion bars on a jeweler's counter inside a precious metals trading office, soft interior lighting.",
+  "fotoSumber": "https://thumbs.tvonenews.com/thumbnail/2025/01/16/67886b1e170a0-ilustrasi-harga-emas-antam-hari-ini_1200_675.jpg",
+  "kreditFoto": "tvOneNews",
+  "takeaway": "Yang berubah hari ini sebenarnya tidak ada, baik harga beli maupun buyback emas Antam sama dengan posisi sebelumnya, jadi berita ini lebih menunjukkan pola struktural ketimbang pergerakan pasar baru. Pihak yang paling terdampak adalah masyarakat yang membeli emas batangan untuk ditahan sebentar lalu dijual lagi, karena selisih Rp270.000 per gram antara harga beli dan buyback, ditambah pajak 0,25 persen saat beli dan 1,5 persen saat jual di atas Rp10 juta, membuat emas fisik baru terasa untung kalau disimpan cukup lama sampai kenaikan harga menutupi semua potongan itu. Data hari ini baru potret satu hari tanpa pembanding tren mingguan atau kaitan dengan harga emas dunia, sehingga belum cukup untuk membaca ke arah mana harga emas Antam akan bergerak dalam beberapa pekan ke depan. Yang perlu dicermati adalah pergerakan harga emas Antam dan harga emas global dalam beberapa hari mendatang, karena dari situ baru terlihat apakah kestabilan hari ini sekadar jeda sesaat atau bagian dari tren yang lebih panjang.",
+  "imageV": "my54wght"
+ },
+ {
   "slug": "ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027",
   "category": "Moneter",
   "title": "Ekonom: Rupiah Berpeluang [Pulih] Bertahap pada 2027",

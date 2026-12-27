@@ -5,6 +5,23 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "emas-antam-stabil-buyback-tetap-rp2-17-juta",
+  "category": "Bisnis",
+  "title": "Emas Antam [Stabil], Buyback Tetap Rp2,17 Juta",
+  "deck": "Harga emas Antam bertahan di Rp2.442.000 per gram, sementara harga beli kembali Rp2.172.000, terpaut Rp270.000 akibat spread dan pajak transaksi.",
+  "date": "27 Desember 2026",
+  "image": "assets/img/emas-antam-stabil-buyback-tetap-rp2-17-juta.jpg",
+  "imageV": "my54wght",
+  "tags": [
+   "emas antam",
+   "harga emas",
+   "buyback emas",
+   "logam mulia"
+  ],
+  "kreditFoto": "tvOneNews",
+  "sourceUrl": "https://www.tvonenews.com/ekonomi/485749-in-this-economy-harga-jual-kembali-emas-antam-hanya-rp21-jutaan-per-gram"
+ },
+ {
   "slug": "ekonom-rupiah-berpeluang-pulih-bertahap-pada-2027",
   "category": "Moneter",
   "title": "Ekonom: Rupiah Berpeluang [Pulih] Bertahap pada 2027",
@@ -6519,22 +6536,6 @@ var ARTICLES = [
    "Champ Resto Indonesia"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E019_db0ad020-4a33-4337-bf74-c88094a39ebe-20261216155551.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupslb-enak-25-januari-2027-dps-pemegang-saham-30-desember",
-  "category": "Aksi Korporasi",
-  "title": "RUPSLB ENAK 25 Januari 2027: [DPS] Pemegang Saham 30 Desember",
-  "deck": "ENAK menetapkan 30 Desember 2026 sebagai batas pencatatan pemegang saham berhak hadir di RUPSLB 25 Januari 2027 yang akan memutuskan penambahan modal tanpa hak memesan efek terlebih dahulu hingga 10 persen.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ENAK",
-   "RUPSLB",
-   "PMTHMETD",
-   "Champ Resto"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ENAK_E001_7953d2a7-36ff-4120-a483-3c895b9da431-20261216155531.pdf",
   "sourceLabel": "IDX"
  }
 ];

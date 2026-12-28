@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kppu-kaltim-proses-kemitraan-grab-dan-maxim-dengan-pengemudi",
+  "category": "Bisnis",
+  "title": "KPPU Kaltim Proses Kemitraan [Grab] dan Maxim dengan Pengemudi",
+  "deck": "KPPU Wilayah V Samarinda menangani 12 perkara sepanjang 2026, dua di antaranya dugaan pelanggaran kemitraan Grab dan Maxim dengan mitra pengemudi roda empat di Kalimantan Timur.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/wisatawan-kopi.jpg",
+  "tags": [
+   "KPPU",
+   "Grab",
+   "Maxim",
+   "Kalimantan Timur"
+  ],
+  "sourceUrl": "https://kppu.go.id/berita/kppu-samarinda-tangani-12-perkara-dan-laksanakan-46-kegiatan-advokasi-sepanjang-2026",
+  "sourceLabel": "Komisi Pengawas Persaingan Usaha"
+ },
+ {
   "slug": "public-expose-tron-31-des-pendapatan-rp68-m-vs-target-rp287-9-m",
   "category": "Aksi Korporasi",
   "title": "Public Expose TRON 31 Des: [Pendapatan] Rp68 M vs Target Rp287,9 M",
@@ -951,7 +967,7 @@ var ARTICLES = [
   "title": "RI-Tiongkok Teken Protokol Ekspor Durian [Segar] Utuh",
   "deck": "Indonesia dan Tiongkok menandatangani protokol yang membuka akses ekspor durian segar utuh ke pasar Tiongkok, melengkapi akses durian beku yang sudah berjalan sejak Mei 2025.",
   "date": "23 Desember 2026",
-  "image": "assets/img/wisatawan-kopi.jpg",
+  "image": "assets/img/warung-makan.jpg",
   "tags": [
    "durian",
    "ekspor",
@@ -3357,7 +3373,7 @@ var ARTICLES = [
   "title": "Ekspor Batu Bara, Sawit, Paduan Besi Wajib Lapor via [NADI]",
   "deck": "Kemendag mewajibkan eksportir batu bara, sawit, dan paduan besi melapor lewat Portal NADI mulai 1 Januari 2027, dengan Danantara sebagai perantara tunggal ekspor.",
   "date": "21 Desember 2026",
-  "image": "assets/img/warung-makan.jpg",
+  "image": "assets/img/bisnis-resto.jpg",
   "tags": [
    "Kemendag",
    "Ekspor SDA",
@@ -5393,7 +5409,7 @@ var ARTICLES = [
   "title": "KPPU [Tunda] Sidang Dugaan Kongkalikong Tender Pasar Ciparay",
   "deck": "KPPU menunda pemeriksaan dua terlapor kasus dugaan persekongkolan tender revitalisasi Pasar Ciparay dan menjadwalkan ulang sidang pada 7 Januari 2027.",
   "date": "17 Desember 2026",
-  "image": "assets/img/bisnis-resto.jpg",
+  "image": "assets/img/rumah-subsidi.jpg",
   "tags": [
    "KPPU",
    "Pasar Ciparay",
@@ -6522,22 +6538,6 @@ var ARTICLES = [
    "KB Financial Group"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BBKP_E025A_537e8502-d534-414e-a636-6a5afeefb48a-20261216171136.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "pmthmetd-heli-29-desember-pelaksanaan-harga-rp185-dilusi-10",
-  "category": "Aksi Korporasi",
-  "title": "PMTHMETD HELI 29 Desember: [Pelaksanaan] Harga Rp185, Dilusi 10%",
-  "deck": "HELI jelaskan ke BEI bahwa dana PMTHMETD Rp15,4 miliar dipakai beli 60% saham PEAR Rp14,4 miliar, dengan Alta Internasional sebagai pemodal tunggal.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "HELI",
-   "PMTHMETD",
-   "Akuisisi PEAR",
-   "Dilusi Saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_HELI_E023A_5f9b381c-c695-4047-88dc-46a1f9379058-20261216171002.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana",
+  "category": "UMKM",
+  "title": "KKP Serahkan [40] Kapal ke Nelayan Aceh Korban Bencana",
+  "deck": "KKP menyerahkan 40 kapal kecil dan 400 alat tangkap ke nelayan Aceh Barat yang kehilangan sarana melaut akibat bencana akhir 2025.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana.jpg",
+  "imageV": "my7brvl8",
+  "tags": [
+   "KKP",
+   "nelayan Aceh",
+   "bencana alam",
+   "bantuan kapal"
+  ],
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-uji-coba-40-kapal-untuk-pulihkan-aktivitas-nelayan-terdampak-bencana-di-aceh-O8YB.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan"
+ },
+ {
   "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
   "category": "Aksi Korporasi",
   "title": "[Transaksi Afiliasi] TOBA: Konversi Utang KBT Rp97 M jadi Saham EKB",
@@ -6521,22 +6539,6 @@ var ARTICLES = [
    "utang korporasi"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MEDC_E019_d7ba2069-b7ce-4b4e-ba00-650f992753c1-20261216190447.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "eraa-erablue-gandeng-cdh-investments-modal-naik-rp805-56-m",
-  "category": "Aksi Korporasi",
-  "title": "ERAA: Erablue Gandeng CDH Investments, Modal [Naik] Rp805,56 M",
-  "deck": "Erablue, afiliasi ERAA, menerima investasi CDH Investments Rp80,56 miliar untuk 80.556 saham baru, modal disetor naik jadi Rp805,56 miliar dan saham Erajaya Digital terdilusi.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "ERAA",
-   "Erablue",
-   "CDH Investments",
-   "investasi strategis"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ERAA_E019_b336998f-a7c2-45c1-a84a-e96ab12651f3-20261216185922.pdf",
   "sourceLabel": "IDX"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana",
+  "category": "UMKM",
+  "title": "KKP Serahkan [40] Kapal ke Nelayan Aceh Korban Bencana",
+  "deck": "KKP menyerahkan 40 kapal kecil dan 400 alat tangkap ke nelayan Aceh Barat yang kehilangan sarana melaut akibat bencana akhir 2025.",
+  "image": "assets/img/kkp-serahkan-40-kapal-ke-nelayan-aceh-korban-bencana.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T13:37:53.293Z",
+  "sourceUrl": "https://kkp.go.id/news/news-detail/kkp-uji-coba-40-kapal-untuk-pulihkan-aktivitas-nelayan-terdampak-bencana-di-aceh-O8YB.html",
+  "sourceLabel": "Kementerian Kelautan dan Perikanan",
+  "tags": [
+   "KKP",
+   "nelayan Aceh",
+   "bencana alam",
+   "bantuan kapal"
+  ],
+  "body": [
+   "Kementerian Kelautan dan Perikanan (KKP) menyerahkan dan menguji coba 40 unit kapal penangkap ikan berbahan fiber berukuran di bawah 5 Gross Tonnage (GT) lengkap dengan mesin, serta 400 unit alat tangkap ikan, kepada 40 nelayan di Desa Peuribu, Kecamatan Arongan Lambalek, Kabupaten Aceh Barat. Bantuan ini ditujukan bagi nelayan yang kehilangan sarana melaut akibat bencana alam yang melanda Aceh pada akhir 2025. Setiap nelayan menerima satu kapal beserta 10 unit alat tangkap, dengan tujuan mengembalikan mereka ke aktivitas melaut dan menjaga roda ekonomi di wilayah pesisir yang terdampak.",
+   "Penyerahan itu disertai pelatihan teknis dan uji coba kapal yang digelar Senin, 21 Desember 2025, dengan melibatkan teknisi galangan kapal. Materi pelatihan mencakup cara merawat dan memperbaiki mesin kapal, merawat dan memperbaiki badan kapal berbahan fiber, serta pengenalan dasar cara mengoperasikan kapal. Direktur Jenderal Perikanan Tangkap KKP Lotharia Latif mengatakan langkah ini diperlukan agar kapal dan mesin bantuan bisa dipakai dalam jangka panjang, bukan sekadar diserahkan lalu rusak karena salah perawatan.",
+   "Menteri Kelautan dan Perikanan Sakti Wahyu Trenggono menyebut bantuan ini sebagai bagian dari pemulihan ekonomi pesisir pascabencana, sejalan dengan arahan Presiden Prabowo Subianto untuk mempercepat pemulihan aktivitas masyarakat di wilayah terdampak bencana di Sumatera. Data penyerahan kapal ini turut dimasukkan ke Aplikasi Geopas milik Satuan Tugas Percepatan Rehabilitasi dan Rekonstruksi (PRR), yang dipakai untuk memantau pelaksanaan Rencana Induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera.",
+   "Salah satu penerima bantuan, nelayan bernama Amir, mengatakan kapal dan pelatihan yang ia terima membantunya kembali melaut sekaligus memahami cara merawat kapal agar tetap bisa dipakai dalam waktu lama."
+  ],
+  "fotoAdegan": "Small fiberglass fishing boats lined up on a sandy beach in Aceh, fishermen checking outboard engines, overcast morning light",
+  "fotoSumber": "https://kkp.go.id/storage/Berita/kkp-uji-coba-40-kapal-untuk-pulihkan-aktivitas-nelayan-terdampak-bencana-di-aceh-O8YB.jpg",
+  "kreditFoto": "Kementerian Kelautan dan Perikanan",
+  "takeaway": "Bantuan yang diserahkan tergolong kecil, yaitu 40 kapal di bawah 5 GT (ukuran kapal ikan skala kecil) dan 400 unit alat tangkap untuk 40 nelayan di satu desa, sementara bencana akhir 2025 kemungkinan berdampak ke lebih banyak nelayan di Aceh. Yang langsung terkena dampak dan terbantu adalah nelayan kecil di Desa Peuribu, Aceh Barat, yang sebelumnya kehilangan sarana melaut. Data penyerahan ini dimasukkan ke Aplikasi Geopas milik Satgas PRR, yang menandakan 40 kapal ini kemungkinan baru satu tahap dari rencana pemulihan yang lebih besar untuk Sumatera, bukan penyelesaian akhir. Untuk memastikan apakah pemulihan ini benar berjalan bertahap ke seluruh nelayan terdampak atau berhenti di titik ini, perlu dicek apakah Rencana Induk Percepatan Rehabilitasi dan Rekonstruksi Pascabencana Sumatera itu memuat target total kapal dan jumlah nelayan yang akan dibantu beserta jadwalnya.",
+  "imageV": "my7brvl8"
+ },
+ {
   "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
   "category": "Aksi Korporasi",
   "title": "[Transaksi Afiliasi] TOBA: Konversi Utang KBT Rp97 M jadi Saham EKB",
@@ -247,7 +275,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang dipakai di sini, pertumbuhan 7,97 persen dan realisasi investasi Rp59,7 triliun, adalah data triwulan III yang berakhir September 2026, padahal rilis ini baru disampaikan akhir Desember. Artinya hasil investasi penuh sepanjang tahun, termasuk apakah sisa target sekitar Rp10,3 triliun dari total Rp70 triliun berhasil dikejar, belum diketahui dan baru akan terlihat dari data realisasi tahunan yang biasanya diumumkan pemerintah pada awal tahun berikutnya. Yang menarik justru langkah di luar angka: penempatan deputi baru yang khusus mengurus lahan, pesisir, dan reklamasi, dibarengi permintaan agar Badan Pengusahaan Batam mengantisipasi gesekan di lapangan, menunjukkan pemerintah menyadari bahwa percepatan investasi berisiko bersinggungan dengan urusan lahan dan pesisir warga setempat. Pembaca yang ingin tahu apakah antisipasi ini berhasil bisa memperhatikan laporan sengketa lahan atau reklamasi di Batam pada bulan-bulan mendatang, serta angka realisasi investasi akhir tahun begitu dirilis.",
-  "fotoGagal": 1
+  "fotoGagal": 2
  },
  {
   "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
@@ -622,7 +650,8 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan cara pemerintah merespons kritik publik: Kemenko Perekonomian memilih menjawab dengan rentetan data makro, mulai dari pertumbuhan 5,47 persen pada triwulan III sampai survei keyakinan konsumen yang masih di atas 100. Yang kena dampak langsung adalah persepsi masyarakat, terutama orang-orang yang resah dengan naik turunnya harga kebutuhan pokok sehari-hari, karena siaran pers ini sendiri mengakui ada jarak antara angka pertumbuhan yang terlihat bagus dengan rasa yang dialami masyarakat di pasar. Arahnya terlihat menuju komunikasi publik yang lebih aktif dari pemerintah untuk meyakinkan bahwa fondasi ekonomi kuat, ketimbang perubahan kebijakan konkret untuk menekan harga kebutuhan pokok itu sendiri. Yang akan menentukan apakah optimisme ini punya dasar atau sekadar narasi adalah data inflasi Desember yang terbit awal Januari 2027 dan angka pertumbuhan ekonomi triwulan IV sekaligus sepanjang tahun 2026 yang dijadwalkan BPS rilis awal Februari 2027.",
-  "fotoGagal": 4
+  "fotoGagal": 5,
+  "fotoDitolak": true
  },
  {
   "slug": "cdia-gandeng-denera-garap-psel-serang-raya-1-161-ton-hari",

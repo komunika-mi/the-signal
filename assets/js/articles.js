@@ -213,7 +213,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Yang berubah di sini bukan kebijakan baru, melainkan cara pemerintah merespons kritik publik: Kemenko Perekonomian memilih menjawab dengan rentetan data makro, mulai dari pertumbuhan 5,47 persen pada triwulan III sampai survei keyakinan konsumen yang masih di atas 100. Yang kena dampak langsung adalah persepsi masyarakat, terutama orang-orang yang resah dengan naik turunnya harga kebutuhan pokok sehari-hari, karena siaran pers ini sendiri mengakui ada jarak antara angka pertumbuhan yang terlihat bagus dengan rasa yang dialami masyarakat di pasar. Arahnya terlihat menuju komunikasi publik yang lebih aktif dari pemerintah untuk meyakinkan bahwa fondasi ekonomi kuat, ketimbang perubahan kebijakan konkret untuk menekan harga kebutuhan pokok itu sendiri. Yang akan menentukan apakah optimisme ini punya dasar atau sekadar narasi adalah data inflasi Desember yang terbit awal Januari 2027 dan angka pertumbuhan ekonomi triwulan IV sekaligus sepanjang tahun 2026 yang dijadwalkan BPS rilis awal Februari 2027.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "cdia-gandeng-denera-garap-psel-serang-raya-1-161-ton-hari",

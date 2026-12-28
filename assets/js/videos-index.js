@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "5Vk7i9NgxrQ",
+  "title": "Presiden Prabowo Berdialog dengan 20 Akademisi Ekonomi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menggelar dialog dengan sekitar 20 akademisi bidang ekonomi dari sejumlah perguruan tinggi di Indonesia.",
+  "takeaway": "Dialog dengan kalangan akademisi ini bisa memberi gambaran arah kebijakan ekonomi pemerintah ke depan, sehingga layak disimak pembaca."
+ },
+ {
   "id": "tAncv6-srZ4",
   "title": "Iran Tetap Ekspor Minyak dan Gas di Tengah Blokade Hormuz",
   "category": "Energi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "OneNews Update",
   "summary": "Lawatan Presiden Prabowo Subianto ke KTT G20 di Miami, Amerika Serikat, menghasilkan sejumlah kesepakatan bisnis senilai Rp62,9 triliun yang disebut memperkuat hubungan ekonomi Indonesia dengan mitra dagang.",
   "takeaway": "Nilai kesepakatan ini penting diikuti karena menunjukkan arah kerja sama dagang dan investasi Indonesia dengan negara mitra G20."
- },
- {
-  "id": "Nt2_CpXp034",
-  "title": "Wamenko Perekonomian Dradjad Hari Wibowo Bahas Pertumbuhan Ekonomi",
-  "category": "Makroekonomi",
-  "program": "One on One",
-  "summary": "Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo memaparkan pertumbuhan ekonomi Januari hingga September 2026 yang mencapai 5,45 persen, didorong industri manufaktur dan realisasi investasi.",
-  "takeaway": "Data pertumbuhan ekonomi dan faktor pendorongnya relevan bagi pembaca yang ingin memahami arah kebijakan ekonomi pemerintah menjelang akhir tahun."
  }
 ];

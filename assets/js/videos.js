@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "5Vk7i9NgxrQ",
+  "title": "Presiden Prabowo Berdialog dengan 20 Akademisi Ekonomi",
+  "category": "Makroekonomi",
+  "program": "Kabar Pagi",
+  "summary": "Presiden Prabowo Subianto menggelar dialog dengan sekitar 20 akademisi bidang ekonomi dari sejumlah perguruan tinggi di Indonesia.",
+  "takeaway": "Dialog dengan kalangan akademisi ini bisa memberi gambaran arah kebijakan ekonomi pemerintah ke depan, sehingga layak disimak pembaca.",
+  "terbit": "2026-12-28T00:59:36+00:00"
+ },
+ {
   "id": "tAncv6-srZ4",
   "title": "Iran Tetap Ekspor Minyak dan Gas di Tengah Blokade Hormuz",
   "category": "Energi",

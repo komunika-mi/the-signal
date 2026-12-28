@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
+  "deck": "MEJA akan menerbitkan hingga 4,7 miliar saham baru senilai Rp1,34 triliun untuk mengambil alih 45% saham tambang batu bara TCP senilai Rp1,2 triliun. RUPSLB digelar 3 Februari 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEJA",
+   "rights issue",
+   "transaksi material",
+   "akuisisi tambang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd-20261228233902.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "csmi-jawab-bursa-going-concern-diakui-ekuitas-rp2-92-m",
+  "category": "Aksi Korporasi",
+  "title": "CSMI Jawab Bursa: [Going Concern] Diakui, Ekuitas Rp2,92 M",
+  "deck": "PT Cipta Selera Murni Tbk mengakui ketidakpastian material atas kelangsungan usaha di tengah akumulasi kerugian Rp69,83 miliar dan ekuitas yang tersisa Rp2,92 miliar.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "CSMI",
+   "going concern",
+   "pihak berelasi",
+   "laporan keuangan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CSMI_E023A_d485c436-d392-4abf-a639-aaa02edf58d9-20261228231258.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "rsup-jayapura-diresmikan-disokong-listrik-2-18-mva",
   "category": "Energi",
   "title": "RSUP Jayapura Diresmikan, Disokong Listrik [2,18] MVA",
@@ -21,6 +53,22 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dampingi-presiden-resmikan-rsup-jayapura-bahlil-pastikan-listrik-andal-untuk-layanan-kesehatan-modern-papua",
   "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
+  "slug": "rupslb-mkap-3-februari-2027-jadwal-dps-11-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MKAP 3 Februari 2027: [Jadwal] DPS 11 Januari 2027",
+  "deck": "MKAP menjadwalkan RUPSLB pada 3 Februari 2027, dengan pemegang saham yang berhak hadir dicatat per 11 Januari 2027. Agenda rapat belum diungkap dalam pengumuman ini.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MKAP",
+   "RUPSLB",
+   "Jadwal RUPS",
+   "Pemegang Saham"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MKAP_E001_36047892-a375-4e36-825c-6569470117ee-20261228223731.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
@@ -251,15 +299,15 @@ var ARTICLES = [
  {
   "slug": "mapi-pui-restrukturisasi-internal-hak-suara-jadi-51",
   "category": "Aksi Korporasi",
-  "title": "MAPI: PUI [Restrukturisasi] Internal, Hak Suara Jadi 51%",
-  "deck": "Pemegang saham pengendali MAPI, Pacific Universal Investments (PUI), melaporkan hak suaranya di MAPI turun dari 57,24% menjadi 51% usai restrukturisasi internal kelompok usahanya pada 23 Desember 2026.",
+  "title": "MAPI: SIPL [Jual] 520,87 Juta Saham, Hak Suara Jadi 28,09%",
+  "deck": "SIPL melaporkan penjualan 520.866.800 saham MAPI lewat transaksi crossing pada 22 Desember 2026 seharga Rp900 per saham, menurunkan hak suaranya dari 31,23% jadi 28,09%. SIPL bukan pengendali.",
   "date": "28 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MAPI",
-   "Mitra Adiperkasa",
-   "pemegang saham pengendali",
-   "Pacific Universal Investments"
+   "SIPL",
+   "CVC Capital Partners",
+   "Kepemilikan Saham"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MAPI_E019_13490bd8-e622-4436-a503-ba51c1f10da1-20261228180325.pdf",
   "sourceLabel": "IDX"
@@ -281,6 +329,38 @@ var ARTICLES = [
   "sourceLabel": "IDX"
  },
  {
+  "slug": "rupslb-womf-22-desember-paulus-presiden-direktur-johan-direktur",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WOMF 22 Desember: Paulus [Presiden Direktur], Johan Direktur",
+  "deck": "RUPSLB WOMF 22 Desember 2026 menyetujui Ir. Paulus Cholot Janala naik dari Direktur menjadi Presiden Direktur, efektif setelah izin OJK, dan mengangkat Johan Halim sebagai direktur baru hingga 2029.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WOMF",
+   "RUPSLB",
+   "Direksi",
+   "Pergantian Direksi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E019_59e9bf6c-502d-40aa-8722-5944f3eca017-20261228174824.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-womf-22-desember-presiden-direktur-tunggu-ojk",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WOMF 22 Desember: Presiden Direktur Tunggu [OJK]",
+  "deck": "RUPSLB 22 Desember menetapkan Paulus Cholot Janala jadi Presiden Direktur WOMF, namun efektifnya menunggu persetujuan OJK; Johan Halim resmi jadi direktur baru.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "WOMF",
+   "pergantian direksi",
+   "RUPSLB",
+   "OJK"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E036_5133fd13-4483-4795-a7ec-e5bd10e73ace-20261228174644.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
   "category": "Makroekonomi",
   "title": "Ekonomi Batam Tumbuh [7,97%], Kalahkan Rata-Rata Nasional",
@@ -295,6 +375,54 @@ var ARTICLES = [
   ],
   "sourceUrl": "https://ekon.go.id/publikasi/detail/7322/pertumbuhan-ekonomi-batam-capai-797-pemerintah-dorong-optimalisasi-investasi-dan-sektor-strategis",
   "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
+  "slug": "rupslb-meja-3-feb-2027-dps-11-jan-agenda-right-issue-tambang",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: DPS 11 Jan, Agenda [Right Issue] Tambang",
+  "deck": "Pemegang saham MEJA harus tercatat per 11 Januari 2027 untuk berhak hadir di RUPSLB 3 Februari yang membahas rencana rights issue hingga 4,7 miliar saham untuk akuisisi tambang batu bara.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "MEJA",
+   "RUPSLB",
+   "rights issue",
+   "akuisisi tambang"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E001_aefae82d-4ed9-4eca-a8e6-bf335d98c908-20261228173401.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "dividen-entitas-anak-smsm-bradke-setor-myr3-2-juta",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Entitas Anak SMSM: [Bradke] Setor MYR3,2 Juta",
+  "deck": "Selamat Sempurna (SMSM) menerima pendapatan dividen MYR3,2 juta dari entitas anaknya di Malaysia, Bradke Synergies Sdn. Bhd., pada 28 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "SMSM",
+   "Selamat Sempurna",
+   "Dividen",
+   "Entitas Anak"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMSM_E019_73f502f8-ebd5-4a92-b5a5-8a5a63ac5720-20261228171548.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "agrs-ganti-direksi-jang-ji-kyu-dirut-baru-martin-direktur-bisnis",
+  "category": "Aksi Korporasi",
+  "title": "AGRS Ganti Direksi: Jang Ji Kyu [Dirut] Baru, Martin Direktur Bisnis",
+  "deck": "AGRS menunjuk Jang Ji Kyu sebagai Direktur Utama baru, menunggu persetujuan OJK, dan resmi melantik R. Martin Tandya Nugraha Setjadiningrat sebagai Direktur Bisnis efektif 28 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "Direksi",
+   "Perbankan"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_AGRS_E019_040d3b2b-5055-4722-9d5f-e517a07a6211-20261228170740.pdf",
+  "sourceLabel": "IDX"
  },
  {
   "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
@@ -4528,15 +4656,14 @@ var ARTICLES = [
  {
   "slug": "public-expose-mkap-laba-bersih-9m2026-turun-63-4",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MKAP: Laba Bersih 9M2026 [Turun] 63,4%",
-  "deck": "Materi Public Expose Tahunan MKAP menunjukkan laba bersih turun 63,4% secara tahunan jadi Rp16,93 miliar pada sembilan bulan 2026, sementara utang terhadap modal naik ke 70%.",
+  "title": "Public Expose MKAP 23 Desember: Direksi Tanpa [Target] Laba 2027",
+  "deck": "MKAP gelar Public Expose Tahunan 23 Desember dihadiri 19 peserta. Direksi belum pasang target laba 2027, pastikan integrated machining center beroperasi penuh awal 2027 dan kontrak terjaga sampai 2027.",
   "date": "18 Desember 2026",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "tags": [
    "MKAP",
    "Public Expose",
-   "kinerja keuangan",
-   "laba bersih"
+   "Kinerja Keuangan"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_MKAP_E003_9f211fb0-37d4-4e91-8d3a-c965ba5d42db-20261218182700.pdf",
   "sourceLabel": "IDX"
@@ -6402,139 +6529,5 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Perdagangan",
   "sourceUrl": "https://www.kemendag.go.id/berita/siaran-pers/integrasi-data-ditjen-daglu-ditjen-bea-dan-cukai-optimalkan-perdagangan-luar-negeri",
   "sourceLabel": "Kementerian Perdagangan"
- },
- {
-  "slug": "cek-keaslian-laporan-audit-lewat-qr-code",
-  "category": "Bisnis",
-  "title": "Cek Keaslian Laporan Audit Lewat [QR Code]",
-  "deck": "IAPI mengimbau pelaku usaha, investor, dan bank memverifikasi laporan auditor independen lewat QR Code agar terhindar dari laporan audit palsu atau pencatutan identitas akuntan publik.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/cek-keaslian-laporan-audit-lewat-qr-code.jpg",
-  "imageV": "mxqg84se",
-  "tags": [
-   "Laporan Auditor Independen",
-   "IAPI",
-   "QR Code",
-   "Akuntan Publik"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484101-cukup-pindai-qr-code-ini-3-cara-memastikan-laporan-audit-perusahaan-asli"
- },
- {
-  "slug": "kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun",
-  "category": "Makroekonomi",
-  "title": "Kebun Sawit Wakaf di Aceh, Jalan Garap Potensi [Rp180 Triliun]",
-  "deck": "Kebun sawit wakaf perantau Aceh Singkil-Subulussalam tumbuh dari 6,7 ke 20 hektare, jadi contoh di tengah realisasi wakaf nasional yang baru Rp3,5 triliun dari potensi Rp180 triliun per tahun.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/kebun-sawit-wakaf-di-aceh-jalan-garap-potensi-rp180-triliun.jpg",
-  "imageV": "mxqg85e8",
-  "tags": [
-   "wakaf",
-   "Badan Wakaf Indonesia",
-   "sawit",
-   "ekonomi"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484100-potensi-wakaf-nasional-rp180-triliun-dapat-menjadi-penggerak-ekonomi"
- },
- {
-  "slug": "mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang",
-  "category": "BUMN",
-  "title": "MIND ID dan BRIN Perpanjang Kerja Sama Riset [Tambang]",
-  "deck": "MIND ID memperbarui nota kesepahaman lima tahun dengan BRIN untuk riset dan pemanfaatan hasil inovasi di industri pertambangan, melanjutkan kolaborasi yang berjalan sejak 2023.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/mind-id-dan-brin-perpanjang-kerja-sama-riset-tambang.jpg",
-  "imageV": "mxqb2da0",
-  "tags": [
-   "MIND ID",
-   "BRIN",
-   "pertambangan",
-   "riset"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484093-upaya-pengembangan-industri-pertambangan-mind-id-gandeng-brin"
- },
- {
-  "slug": "csis-modal-di-oih-susut-rp1-25-miliar-saham-tetap-25",
-  "category": "Aksi Korporasi",
-  "title": "CSIS: Modal di OIH [Susut] Rp1,25 Miliar, Saham Tetap 25%",
-  "deck": "RUPS entitas asosiasi OIH pada 16 Desember memangkas modal ditempatkan, nilai kepemilikan CSIS turun jadi Rp40 miliar namun persentasenya tetap 25%.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CSIS",
-   "entitas asosiasi",
-   "OIH",
-   "modal ditempatkan"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CSIS_E019_00632081-27fe-4261-9dd4-38e75ee1e5fd-20261216214733.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "indonesia-teken-amendemen-tarif-dagang-dengan-as",
-  "category": "Global",
-  "title": "Indonesia Teken Amendemen [Tarif] Dagang dengan AS",
-  "deck": "Indonesia dan Amerika Serikat menandatangani amendemen Perjanjian Dagang Resiprokal di sela KTT G20 Miami, memperkuat perlindungan ekspor dan industri padat karya dari risiko tarif tambahan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/indonesia-teken-amendemen-tarif-dagang-dengan-as.jpg",
-  "imageV": "mxqb2dms",
-  "tags": [
-   "perdagangan",
-   "Amerika Serikat",
-   "tarif ekspor"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484089-indonesia-resmi-amendemen-perjanjian-dagang-dengan-as"
- },
- {
-  "slug": "esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional",
-  "category": "Energi",
-  "title": "ESDM Ajak Mahasiswa Ikut Jaga [Ketahanan] Energi Nasional",
-  "deck": "Kementerian ESDM mengajak mahasiswa dan akademisi ikut berkontribusi menjaga ketahanan energi nasional, dari riset terapan hingga magang di industri migas.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/esdm-ajak-mahasiswa-ikut-jaga-ketahanan-energi-nasional.jpg",
-  "imageV": "mxqb2e04",
-  "tags": [
-   "ketahanan energi",
-   "esdm",
-   "migas",
-   "sumatera utara"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484085-generasi-muda-diminta-ikut-andil-realisasi-ketahanan-energi-nasional"
- },
- {
-  "slug": "diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar",
-  "category": "Global",
-  "title": "Diplomasi Ekonomi RI Raih Investasi [US$3,4 Miliar]",
-  "deck": "Pemerintah merampungkan amendemen perjanjian dagang dengan AS dan mencatat tujuh kesepakatan investasi senilai US$3,4 miliar menjelang akhir 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/diplomasi-ekonomi-ri-raih-investasi-us-3-4-miliar.jpg",
-  "imageV": "mxqb2eel",
-  "tags": [
-   "diplomasi ekonomi",
-   "tarif AS",
-   "investasi",
-   "ekspor sawit"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484081-diplomasi-ekonomi-prabowo-akhir-2026-investasi-usd-34-miliar-dan-akses-pasar"
- },
- {
-  "slug": "pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa",
-  "category": "Energi",
-  "title": "Pemerintah Bangun [Jaringan Gas] untuk 959 Ribu Rumah di Jawa",
-  "deck": "Kementerian ESDM mempercepat pembangunan 959.232 sambungan jaringan gas rumah tangga di delapan kabupaten dan kota di Pulau Jawa dalam 2,5 tahun untuk menekan ketergantungan pada elpiji subsidi.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/pemerintah-bangun-jaringan-gas-untuk-959-ribu-rumah-di-jawa.jpg",
-  "imageV": "mxqb2eq3",
-  "tags": [
-   "jargas",
-   "gas bumi",
-   "elpiji",
-   "Kementerian ESDM"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484078-tak-perlu-antre-tabung-lagi-959-ribu-rumah-tangga-di-jawa-bakal-nikmati-jargas"
  }
 ];

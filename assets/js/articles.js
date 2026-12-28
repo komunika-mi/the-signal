@@ -3,6 +3,69 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rupslb-meja-3-feb-2027-rights-issue-danai-akuisisi-tambang-rp1-2-t",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: [Rights Issue] Danai Akuisisi Tambang Rp1,2 T",
+  "deck": "MEJA akan menerbitkan hingga 4,7 miliar saham baru senilai Rp1,34 triliun untuk mengambil alih 45% saham tambang batu bara TCP senilai Rp1,2 triliun. RUPSLB digelar 3 Februari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T23:39:00",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd-20261228233902.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEJA",
+  "tags": [
+   "MEJA",
+   "rights issue",
+   "transaksi material",
+   "akuisisi tambang"
+  ],
+  "body": [
+   "PT Harta Djaya Karya Tbk (MEJA) berencana menggelar penambahan modal dengan hak memesan efek terlebih dahulu (PMHMETD I) dengan menerbitkan sebanyak-banyaknya 4,7 miliar saham baru bernilai nominal Rp20 per saham. Harga pelaksanaan ditetapkan Rp286 per saham, sehingga dana yang bisa terkumpul dari aksi ini mencapai Rp1,34 triliun. Rencana ini akan dimintakan persetujuan pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 3 Februari 2027.",
+   "Dari total saham baru itu, 4,2 miliar lembar akan dipakai untuk mengambil alih 5.400.000 lembar saham PT Trimata Coal Perkasa (TCP), perusahaan tambang batu bara yang saat ini 99,90 persen sahamnya dimiliki Subagio Wirjoatmodjo (SW). Nilai pengambilalihan 45 persen saham TCP itu ditaksir Rp1,2 triliun, dan dibayar bukan dengan uang tunai melainkan dengan tukar saham atau inbreng, saham TCP disetorkan sebagai pengganti saham baru MEJA. Sisanya, 500 juta lembar saham baru, diterbitkan untuk tambahan modal kerja. Karena nilai pengambilalihan ini melebihi separuh ekuitas MEJA yang per 31 Oktober 2026 tercatat Rp92,8 miliar, transaksi ini digolongkan sebagai transaksi material yang wajib memakai penilai independen, dalam hal ini KJPP Dedy, Arifin, Nazir dan Rekan.",
+   "Setiap 10 saham baru hasil PMHMETD I ini akan disertai 1 waran yang bisa dibeli dengan harga pelaksanaan Rp500 per saham, berlaku dua tahun sejak pencatatan di bursa. Perseroan juga akan menambah kegiatan usaha baru berupa aktivitas perusahaan induk (holding company) untuk mengakomodasi kepemilikan di TCP, sehingga laporan keuangan TCP nantinya dikonsolidasikan ke laporan keuangan MEJA. Meski ada penerbitan saham dalam jumlah besar, PT Triple Berkah Bersama dipastikan tetap menjadi pemegang saham pengendali MEJA setelah transaksi ini rampung, sesuai perjanjian tukar saham antara Triple Berkah Bersama dan SW.",
+   "Rencana ini masih bergantung pada sejumlah syarat, antara lain persetujuan RUPSLB, pernyataan efektif dari Otoritas Jasa Keuangan atas pendaftaran PMHMETD I, serta persetujuan dan pelaporan perubahan pemegang saham TCP kepada instansi pertambangan mineral dan batu bara."
+  ],
+  "fotoAdegan": "Wide shot of a coal stockpile yard with heavy excavators and haul trucks, hazy daylight at an Indonesian mining site",
+  "takeaway": "Rencana ini condong negatif bagi pemegang saham lama, karena penerbitan saham baru hingga 4,7 miliar lembar itu jauh lebih besar dibanding basis ekuitas MEJA yang cuma Rp92,8 miliar, dan aset tambang yang masuk dibayar lewat tukar saham tanpa dana tunai sehingga kewajarannya baru bisa diuji lewat opini penilai independen, bukan harga pasar terbuka. Yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu saham baru ini terbit, porsi kepemilikan pemegang saham lama otomatis mengecil dan laba perusahaan harus dibagi ke jumlah saham yang jauh lebih banyak, sementara di sisi ekuitas, aset dan kewajiban tambang batu bara TCP akan ikut masuk ke neraca MEJA begitu laporan keuangannya dikonsolidasikan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 3 Februari 2027, lalu pernyataan efektif OJK atas pendaftaran rights issue ini, serta kepastian persetujuan perubahan pemegang saham TCP dari otoritas pertambangan, karena tanpa salah satu syarat ini transaksi belum bisa dieksekusi.",
+  "sentimen": "negatif",
+  "peristiwa": "transaksi",
+  "judulIdx": "Informasi atau Fakta Material lainnya RENCANA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU I (“PMHMETD I”), RENCANA PENAMBAHAN KEGIATAN USAHA, DAN TRANSAKSI MATERIAL",
+  "jadwal": [
+   {
+    "tanggal": "2027-02-03",
+    "acara": "RUPSLB persetujuan rights issue dan akuisisi 45% saham TCP"
+   }
+  ]
+ },
+ {
+  "slug": "csmi-jawab-bursa-going-concern-diakui-ekuitas-rp2-92-m",
+  "category": "Aksi Korporasi",
+  "title": "CSMI Jawab Bursa: [Going Concern] Diakui, Ekuitas Rp2,92 M",
+  "deck": "PT Cipta Selera Murni Tbk mengakui ketidakpastian material atas kelangsungan usaha di tengah akumulasi kerugian Rp69,83 miliar dan ekuitas yang tersisa Rp2,92 miliar.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T23:12:56",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CSMI_E023A_d485c436-d392-4abf-a639-aaa02edf58d9-20261228231258.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "CSMI",
+  "tags": [
+   "CSMI",
+   "going concern",
+   "pihak berelasi",
+   "laporan keuangan"
+  ],
+  "body": [
+   "PT Cipta Selera Murni Tbk (CSMI) menyampaikan jawaban atas permintaan penjelasan Bursa Efek Indonesia. Manajemen mengakui adanya ketidakpastian material atas kelangsungan usaha perseroan, meski arus kas dari operasi tercatat positif. Pengakuan ini muncul di tengah kerugian bersih Rp1,27 miliar pada sembilan bulan pertama 2026 dan Rp955,3 juta sepanjang 2025, yang membuat akumulasi kerugian perseroan membengkak menjadi Rp69,83 miliar. Akibatnya, ekuitas yang bisa diklaim pemegang saham tinggal Rp2,92 miliar, atau hanya 7,2% dari modal yang disetor investor. Rasio lancar perseroan, yang mengukur kemampuan aset jangka pendek menutup utang jangka pendek, hanya 0,16 kali, sementara rasio utang terhadap ekuitas (DER) mencapai 11,62 kali.",
+   "Dari sisi operasional, perseroan saat ini hanya mengoperasikan tiga gerai aktif, yaitu Pondok Kopi, Galaxy di Bekasi, dan Tambun, setelah gerai Pekanbaru resmi tutup pada 1 Oktober 2026 saat masa sewanya berakhir. Gerai Pekanbaru sebelumnya disewa dari PT Cipta Swadaya Murni (CSM) dengan skema bagi hasil 5% dari omzet bulanan. CSM adalah pihak berelasi, karena pemegang saham pengendali CSMI, Lisa Muchtar yang menguasai 56,15% saham perseroan, juga menjadi pemegang saham mayoritas di CSM. Selain hubungan sewa itu, CSMI tercatat punya utang lain-lain ke CSM sebesar Rp25,11 miliar. Manajemen menjelaskan pinjaman ini tidak berbunga, tanpa jaminan, dan tanpa jatuh tempo pasti, dengan pelunasan mengikuti kemampuan kas perseroan, dan menargetkan pelunasan dari kas operasional pada akhir 2027.",
+   "Perseroan juga mengakui adanya kekeliruan pencatatan pada laporan keuangan periode 30 September 2026. Beban penyusutan tahun 2025 yang semula tertulis Rp1,74 miliar seharusnya Rp2,32 miliar, sementara sebagian penjualan wilayah Jawa sempat tercatat keliru masuk segmen Sumatera. Manajemen menyatakan akan meninjau ulang laporan keuangan periode September 2026 untuk memperbaiki kekeliruan tersebut. Di luar itu, CSMI melaporkan utang usaha yang telah jatuh tempo lebih dari satu tahun kepada tiga pemasok, yaitu PT Coca Cola Amatil Indonesia sebesar Rp844,6 juta, PT Lasallefood Rp289,8 juta, dan PT Thendy Citra Kreasi Rp206,1 juta, meski para pemasok disebut tidak lagi menagih. Perseroan juga masih berutang gaji dan imbalan pascakerja kepada mantan karyawan dengan total sekitar Rp10,72 miliar yang belum dibayarkan. Manajemen memastikan tidak ada perkara hukum, rencana divestasi oleh pemegang saham pengendali, maupun aksi korporasi baru dalam tiga bulan ke depan.",
+   "RADINO MIHARJO yang menandatangani surat jawaban ini mewakili manajemen perseroan dalam merespons seluruh 15 poin pertanyaan Bursa, mulai dari operasional gerai, transaksi berelasi, hingga koreksi laporan keuangan."
+  ],
+  "fotoAdegan": "An empty small fast-food restaurant interior with chairs stacked on tables, dim afternoon light through windows.",
+  "takeaway": "Laporan ini condong negatif bagi CSMI, karena manajemen sendiri mengakui ada ketidakpastian material atas kelangsungan usaha di tengah ekuitas yang nyaris habis dan beban utang yang sangat tinggi. Pos yang tersentuh adalah ekuitas, yaitu modal yang jadi hak pemegang saham setelah dikurangi semua kewajiban, yang kini tinggal 7,2% dari modal disetor akibat kerugian bertahun-tahun; rasio lancar dan DER juga memburuk, menandakan aset jangka pendek jauh tidak cukup menutup utang jangka pendek sementara total utang sudah belasan kali lipat modal sendiri. Arus kas operasi yang disebut masih positif jadi satu-satunya penyangga, tapi belum cukup mengimbangi beban utang dan kerugian berulang. Yang perlu dipantau berikutnya adalah hasil peninjauan ulang laporan keuangan per 30 September 2026 yang dijanjikan perseroan, serta apakah target pelunasan utang Rp25,11 miliar ke pihak berelasi pada akhir 2027 bisa tercapai.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "rsup-jayapura-diresmikan-disokong-listrik-2-18-mva",
   "category": "Energi",
   "title": "RSUP Jayapura Diresmikan, Disokong Listrik [2,18] MVA",
@@ -29,6 +92,56 @@ var ARTICLES = [
   "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
   "takeaway": "Yang berubah konkret: RSUP Jayapura kini beroperasi sebagai rumah sakit rujukan enam provinsi Papua sekaligus negara tetangga di Pasifik, dengan sambungan listrik dari dua jalur kabel PLN sebesar 2,18 MVA dan cadangan tiga genset berdaya total 6 megawatt yang menyala otomatis kalau listrik utama mati. Yang terdampak langsung warga Papua yang selama ini harus bepergian jauh untuk layanan jantung, kanker, atau cuci darah, kini bisa ditangani lebih dekat dari tempat tinggal. Soal pasokan listrik kotanya sendiri, sistem Jayapura masih punya cadangan daya sekitar 60 megawatt di atas pemakaian tertinggi, jadi penambahan beban dari rumah sakit ini belum akan mengganggu listrik warga sekitar. Yang perlu dipantau ke depan adalah apakah target perluasan listrik ke 2.065 lokasi baru dan pemasangan gratis 250.000 rumah tangga pada 2026 itu benar tercapai, karena itu jadi penentu apakah layanan kesehatan serupa bisa menyusul di daerah Papua lain yang listriknya belum seandal di Jayapura.",
   "imageV": "my7h4ckm"
+ },
+ {
+  "slug": "rupslb-mkap-3-februari-2027-jadwal-dps-11-januari-2027",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MKAP 3 Februari 2027: [Jadwal] DPS 11 Januari 2027",
+  "deck": "MKAP menjadwalkan RUPSLB pada 3 Februari 2027, dengan pemegang saham yang berhak hadir dicatat per 11 Januari 2027. Agenda rapat belum diungkap dalam pengumuman ini.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T22:37:29",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MKAP_E001_36047892-a375-4e36-825c-6569470117ee-20261228223731.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MKAP",
+  "tags": [
+   "MKAP",
+   "RUPSLB",
+   "Jadwal RUPS",
+   "Pemegang Saham"
+  ],
+  "body": [
+   "PT Multikarya Asia Pasifik Raya Tbk (MKAP) mengumumkan rencana penyelenggaraan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 3 Februari 2027, pukul 10.00 WIB di Cibis Nine Lantai Mezzanine, Jalan TB Simatupang No. 2, Jakarta Selatan. Surat pemanggilan resmi yang memuat agenda lengkap rapat baru akan dipublikasikan pada 12 Januari 2027 melalui situs web KSEI, Bursa Efek Indonesia, dan situs resmi perusahaan.",
+   "Pemegang saham yang berhak hadir dan memberikan suara adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham Perseroan atau rekening efek di KSEI per Senin, 11 Januari 2027. Perseroan juga membuka kesempatan bagi pemegang saham untuk mengusulkan mata acara RUPSLB, dengan syarat usulan disampaikan tertulis dan diterima Direksi paling lambat 7 hari sebelum tanggal pemanggilan, yaitu Selasa, 5 Januari 2027, sesuai Pasal 16 POJK No. 15/2020 dan Pasal 20 ayat (6) Anggaran Dasar Perseroan.",
+   "MKAP merekomendasikan pemegang saham menghadiri rapat secara elektronik melalui fasilitas eASY.KSEI, termasuk opsi memberi kuasa lewat e-proxy dan memberikan suara lewat e-voting. Fasilitas ini tersedia sejak tanggal pemanggilan rapat hingga satu hari kerja sebelum RUPSLB, yaitu Selasa, 2 Februari 2027. Pengumuman ditandatangani Direksi Perseroan, diwakili Daniel Handoko, pada 28 Desember 2026."
+  ],
+  "fotoAdegan": "Empty rows of chairs set up in a modern conference hall inside a Jakarta office tower, soft morning light",
+  "takeaway": "Pengumuman ini netral bagi MKAP, karena isinya baru soal jadwal dan tata cara, belum memuat agenda atau keputusan apa pun yang bisa dinilai menguntungkan atau merugikan perusahaan. Belum ada pos kinerja seperti jumlah saham beredar, arus kas, atau beban bunga yang tersentuh, sebab topik yang akan dibahas di RUPSLB sendiri belum diungkap pada tahap pengumuman rencana ini. Yang perlu dipantau adalah surat pemanggilan resmi pada 12 Januari 2027, yang biasanya baru memuat agenda lengkap rapat, serta pelaksanaan RUPSLB itu sendiri pada 3 Februari 2027 yang akan menunjukkan apa sebenarnya yang diputuskan.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-05",
+    "acara": "Batas akhir usulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Tanggal Daftar Pemegang Saham (DPS) yang berhak hadir"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pemanggilan resmi RUPSLB memuat agenda lengkap"
+   },
+   {
+    "tanggal": "2027-02-02",
+    "acara": "Batas akhir penggunaan fasilitas e-proxy eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-02-03",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
  },
  {
   "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
@@ -570,8 +683,8 @@ var ARTICLES = [
  {
   "slug": "mapi-pui-restrukturisasi-internal-hak-suara-jadi-51",
   "category": "Aksi Korporasi",
-  "title": "MAPI: PUI [Restrukturisasi] Internal, Hak Suara Jadi 51%",
-  "deck": "Pemegang saham pengendali MAPI, Pacific Universal Investments (PUI), melaporkan hak suaranya di MAPI turun dari 57,24% menjadi 51% usai restrukturisasi internal kelompok usahanya pada 23 Desember 2026.",
+  "title": "MAPI: SIPL [Jual] 520,87 Juta Saham, Hak Suara Jadi 28,09%",
+  "deck": "SIPL melaporkan penjualan 520.866.800 saham MAPI lewat transaksi crossing pada 22 Desember 2026 seharga Rp900 per saham, menurunkan hak suaranya dari 31,23% jadi 28,09%. SIPL bukan pengendali.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "28 Desember 2026",
   "isoDate": "2026-12-28T18:03:24",
@@ -580,20 +693,36 @@ var ARTICLES = [
   "emiten": "MAPI",
   "tags": [
    "MAPI",
-   "Mitra Adiperkasa",
-   "pemegang saham pengendali",
-   "Pacific Universal Investments"
+   "SIPL",
+   "CVC Capital Partners",
+   "Kepemilikan Saham"
   ],
   "body": [
-   "PT Mitra Adiperkasa Tbk (MAPI) melaporkan ke OJK bahwa pemegang saham pengendalinya, Pacific Universal Investments Pte Ltd (PUI), mengalami perubahan jumlah dan persentase hak suara di MAPI. Berdasarkan laporan bertanggal 28 Desember 2026, kepemilikan PUI turun dari 9.501.151.902 saham dengan hak suara 57,24 persen menjadi 8.466.000.000 saham dengan hak suara 51 persen. Meski turun, PUI tetap berstatus pengendali MAPI karena hak suaranya masih di atas 50 persen.",
-   "Perubahan ini berasal dari transaksi pada 23 Desember 2026 di tingkat perusahaan induk. Ocean Continuum Pte Ltd (OCPL), entitas yang secara langsung memegang saham MAPI, sebelumnya dimiliki oleh Pacific Samudra Investment Pte Ltd, anak usaha yang sepenuhnya dikuasai PUI, sebanyak 51 saham atau 51 persen, dan oleh Samudra Capital Management Pte Ltd (SCMPL) sebanyak 49 saham atau 49 persen. Pada tanggal tersebut, Pacific Samudra mengalihkan seluruh 51 sahamnya di OCPL kepada SCMPL dengan harga US$51, sehingga SCMPL kini menguasai seluruh saham OCPL. MAPI menyebut tujuan transaksi ini adalah konsolidasi kepemilikan OCPL di bawah SCMPL. Akibatnya, status kepemilikan PUI atas MAPI yang sebelumnya campuran langsung dan tidak langsung kini menjadi sepenuhnya langsung, karena bagian kepemilikan tidak langsung melalui OCPL sudah lepas bersama pengalihan saham Pacific Samudra tadi.",
-   "Laporan turut mengungkap rangkaian pemilik di atas PUI. Pacific Samudra dimiliki 100 persen oleh PUI, PUI sendiri dimiliki 100 persen oleh Pacific Universal Holdings Limited (PUHL), dan PUHL dimiliki oleh Unity Global Holdings Limited sebesar 60 persen serta Prime Global Holdings Limited dan Aura Global Holdings Limited masing-masing 20 persen. Unity Global Holdings Limited sepenuhnya dimiliki oleh Michelle Liem Mei Fung. Laporan ditandatangani oleh Direktur PUI, Zoee Ho Ziwei, dan MAPI menyatakan kejadian ini tidak berdampak negatif terhadap operasional maupun kondisi keuangan perusahaan."
+   "PT Mitra Adiperkasa Tbk (MAPI) menerima laporan dari pemegang saham di atas 5 persen, Samudra (Investment) Pte Ltd (SIPL), yang menjual 520.866.800 saham MAPI miliknya lewat transaksi crossing pada 22 Desember 2026 seharga Rp900 per saham. Transaksi ini menurunkan kepemilikan langsung SIPL dari 5.183.894.200 saham atau 31,228 persen hak suara menjadi 4.663.027.400 saham atau 28,091 persen. SIPL menyebut tujuan penjualan ini sebagai penyeimbangan portofolio atau divestasi, dan menegaskan dirinya bukan pengendali MAPI.",
+   "Angka kepemilikan SIPL pascatransaksi ini, yakni 4.663.027.400 saham atau 28,091 persen, sama dengan angka yang sudah dipakai dalam perhitungan total kepemilikan tidak langsung kelompok Samudra Capital Management Pte Ltd (SCMPL) atas MAPI sebesar 34,326 persen, sebagaimana dilaporkan Ocean Continuum Pte Ltd (OCPL) pada hari yang sama. Laporan langsung dari SIPL ini mengungkap bahwa penurunan tersebut berasal dari penjualan saham lewat mekanisme crossing, bukan sekadar pengalihan kepemilikan di dalam kelompok usaha.",
+   "Pemegang saham pengendali MAPI tetap Pacific Universal Investments Pte Ltd (PUI), yang memegang 51 persen saham secara langsung setelah hak suaranya turun dari 57,24 persen akibat transaksi segrup pertengahan Desember 2026. Kepemilikan OCPL atas MAPI, sebesar 1.035.151.902 saham atau 6,236 persen, tidak berubah oleh transaksi SIPL ini. Rantai pemilik SIPL dan SCMPL berujung pada Samudra Topco Pte Ltd, entitas general partner CVC Capital Partners Asia VI, dan akhirnya CVC Capital Partners plc, firma ekuitas swasta global.",
+   "MAPI menyatakan laporan ini tidak berdampak negatif terhadap kegiatan operasional maupun kondisi keuangan perusahaan. Laporan SIPL ditandatangani oleh Direktur SIPL, Jin Zhi Gan, sementara surat keterbukaan informasi MAPI ditandatangani oleh Eva Andrianie."
   ],
   "fotoAdegan": "Shoppers browsing clothing racks in a brightly lit department store, mannequins nearby, modern mall interior",
-  "takeaway": "Laporan ini netral bagi MAPI karena yang terjadi adalah pembenahan struktur kepemilikan di dalam kelompok usaha PUI sendiri, bukan pelepasan saham ke pihak luar, dan pemilik akhirnya tetap sama yaitu Michelle Liem Mei Fung lewat rantai PUHL dan UGHL. Yang tersentuh di sini bukan laba atau arus kas MAPI, melainkan konsentrasi hak suara pengendali, yaitu seberapa besar kendali satu pihak atas keputusan strategis perusahaan seperti pemilihan direksi atau persetujuan aksi korporasi tanpa perlu dukungan pemegang saham lain. Harga transaksi di level induk, US$51 untuk pengalihan 51 saham OCPL, menunjukkan ini transaksi administratif antar-entitas segrup, bukan transaksi pasar yang mencerminkan nilai wajar saham MAPI. Hak suara PUI di MAPI turun 6,24 poin persentase, dari 57,24 persen ke 51 persen, tapi masih nyaman di atas ambang 50 persen yang menentukan status pengendali. Dokumen ini tidak menyebut agenda RUPS atau tenggat lanjutan, sehingga yang perlu dipantau selanjutnya adalah apakah hak suara PUI tetap bertahan di atas 50 persen pada laporan-laporan berikutnya atau justru terus menyusut.",
+  "takeaway": "Laporan ini netral bagi MAPI karena yang bergeser adalah peta kepemilikan non-pengendali, bukan fundamental perusahaan: penjualan 520.866.800 saham oleh SIPL senilai sekitar Rp468,8 miliar pada harga Rp900 per saham memang menggerus 3,14 poin persentase hak suara langsungnya, cukup besar untuk dicatat, tetapi SIPL bukan pengendali dan jumlah saham beredar MAPI sama sekali tidak bertambah dari transaksi ini. Yang tersentuh hanyalah komposisi kepemilikan antar-pemegang saham non-pengendali, bukan ekuitas, arus kas, beban bunga, atau laba per saham MAPI, sehingga operasional dan kinerja keuangan perusahaan tidak terpengaruh langsung. Yang perlu dipantau berikutnya adalah apakah SCMPL, induk SIPL, akan menyusulkan laporan perubahan kepemilikan tidak langsungnya sendiri, serta apakah peta dua kelompok besar ini, PUI dengan 51 persen sebagai pengendali di satu sisi dan kelompok SCMPL/CVC Capital Partners di sisi lain, tetap stabil pada laporan-laporan berikutnya, karena dokumen ini tidak mencantumkan agenda RUPS atau tenggat lanjutan.",
   "sentimen": "netral",
   "peristiwa": "kepemilikan",
-  "judulIdx": "Informasi atau Fakta Material lainnya LAPORAN PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+  "judulIdx": "Informasi atau Fakta Material lainnya LAPORAN PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T18:04:16",
+    "ringkas": "OCPL melapor SCMPL kini kuasai penuh sahamnya, sehingga kelompok SCMPL yang berujung ke CVC Capital Partners pegang 34,33% MAPI secara tidak langsung.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MAPI_E019_df794465-4517-4d04-9009-13262600093a-20261228180418.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya LAPORAN PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   },
+   {
+    "tanggal": "2026-12-28T18:00:14",
+    "ringkas": "SIPL melaporkan penjualan 520.866.800 saham MAPI seharga Rp900 per saham, hak suara langsungnya turun dari 31,23% menjadi 28,09%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MAPI_E019_7cfa3e53-505d-4441-ae7a-54a4ef0bfb06-20261228180015.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya LAPORAN PERUBAHAN KEPEMILIKAN SAHAM PERUSAHAAN TERBUKA"
+   }
+  ],
+  "diperbarui": "2026-12-28T18:00:14"
  },
  {
   "slug": "smmt-ke-bursa-piutang-berelasi-melonjak-660-jadi-us-22-25-juta",
@@ -629,6 +758,61 @@ var ARTICLES = [
   ]
  },
  {
+  "slug": "rupslb-womf-22-desember-paulus-presiden-direktur-johan-direktur",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WOMF 22 Desember: Paulus [Presiden Direktur], Johan Direktur",
+  "deck": "RUPSLB WOMF 22 Desember 2026 menyetujui Ir. Paulus Cholot Janala naik dari Direktur menjadi Presiden Direktur, efektif setelah izin OJK, dan mengangkat Johan Halim sebagai direktur baru hingga 2029.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:48:23",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E019_59e9bf6c-502d-40aa-8722-5944f3eca017-20261228174824.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WOMF",
+  "tags": [
+   "WOMF",
+   "RUPSLB",
+   "Direksi",
+   "Pergantian Direksi"
+  ],
+  "body": [
+   "PT Wahana Ottomitra Multiartha Tbk (WOMF) mengumumkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang digelar pada 22 Desember 2026. Pemegang saham menyetujui promosi Ir. Paulus Cholot Janala, yang sebelumnya menjabat Direktur, menjadi Presiden Direktur perusahaan. Jabatan itu berlaku efektif sejak penutupan rapat, tetapi baru benar-benar berjalan setelah Otoritas Jasa Keuangan (OJK) memberikan persetujuan. Selama izin OJK belum turun, Paulus tetap menjabat sebagai Direktur biasa, dan jika OJK akhirnya tidak menyetujui pengangkatannya sebagai Presiden Direktur, ia akan tetap menjabat Direktur hingga penutupan RUPS Tahunan perusahaan pada 2029.",
+   "Selain promosi Paulus, RUPSLB juga mengangkat Johan Halim, S.E. sebagai direktur baru, dengan masa jabatan terhitung sejak penutupan rapat hingga penutupan RUPS Tahunan 2029. Dengan perubahan ini, susunan Direksi WOM Finance menjadi: Ir. Paulus Cholot Janala sebagai Presiden Direktur, Cincin Lisa Hadi sebagai Direktur, Hendrik Progo sebagai Direktur, dan Johan Halim sebagai Direktur.",
+   "Dalam keterbukaan informasi itu, manajemen menyatakan perubahan susunan pengurus ini tidak memiliki dampak material terhadap kegiatan operasional maupun kelangsungan usaha perusahaan."
+  ],
+  "fotoAdegan": "Glass office tower facade in Jakarta's financial district, motorcycles parked on the street below, bright midday light",
+  "takeaway": "Perubahan ini netral bagi WOM Finance, karena yang terjadi adalah promosi pejabat lama yang sudah menjabat direktur, ditambah satu direktur baru, bukan masuknya orang luar atau pergantian mendadak yang biasanya memicu kekhawatiran soal arah strategi. Pergantian direksi semacam ini tidak langsung menyentuh pos keuangan seperti ekuitas, arus kas, atau laba per saham, tetapi tetap penting diperhatikan investor karena kestabilan tim manajemen memengaruhi konsistensi strategi pembiayaan dan pengelolaan risiko kredit perusahaan ke depan. Yang perlu dipantau berikutnya adalah persetujuan fit and proper test dari OJK atas pengangkatan Paulus sebagai Presiden Direktur, karena status itu menentukan kapan jabatan barunya benar-benar efektif. Sebelum izin itu turun, ia masih tercatat sebagai Direktur biasa, bukan Presiden Direktur.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris"
+ },
+ {
+  "slug": "rupslb-womf-22-desember-presiden-direktur-tunggu-ojk",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB WOMF 22 Desember: Presiden Direktur Tunggu [OJK]",
+  "deck": "RUPSLB 22 Desember menetapkan Paulus Cholot Janala jadi Presiden Direktur WOMF, namun efektifnya menunggu persetujuan OJK; Johan Halim resmi jadi direktur baru.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:46:41",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_WOMF_E036_5133fd13-4483-4795-a7ec-e5bd10e73ace-20261228174644.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "WOMF",
+  "tags": [
+   "WOMF",
+   "pergantian direksi",
+   "RUPSLB",
+   "OJK"
+  ],
+  "body": [
+   "PT Wahana Ottomitra Multiartha Tbk (WOMF) melaporkan hasil Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) 22 Desember 2026 yang mengubah susunan pengurus. Ir. Paulus Cholot Janala, yang sebelumnya menjabat Direktur, diangkat menjadi Presiden Direktur. Namun dalam akta notaris disebutkan, pengangkatan ini baru berlaku efektif setelah mendapat persetujuan Otoritas Jasa Keuangan (OJK), dan selama persetujuan itu belum turun, Paulus tetap menjabat sebagai Direktur biasa. Johan Halim, S.E. diangkat sebagai direktur baru untuk periode jabatan pertamanya. Dua direktur lain, Cincin Lisa Hadi dan Hendrik Progo, melanjutkan posisi masing-masing. Seluruh masa jabatan direksi ini berakhir pada RUPST tahun 2029.",
+   "Di jajaran Dewan Komisaris, tidak ada pergantian orang, hanya konfirmasi ulang susunan yang sudah berjalan. Steffano Ridwan tetap menjabat Presiden Komisaris, sekaligus merangkap sebagai Presiden Direktur PT Bank Maybank Indonesia Tbk. Komisaris lainnya adalah Thilagavathy Nadason, yang masa jabatannya di posisi ini sudah memasuki periode keenam dan akan berakhir 31 Desember 2026, serta Taufik Aulia. Dua komisaris independen, Sarastri Baskoro dan Rallyati Arianto Wibowo, juga melanjutkan jabatan masing-masing. RUPSLB yang sama juga menetapkan susunan Dewan Pengawas Syariah, dengan Abdul Jabar Majid sebagai Ketua dan Muhamad Nadratuzzaman Hosen sebagai Anggota.",
+   "Perubahan susunan pengurus ini tertuang dalam Akta Notaris Nomor 55 tanggal 22 Desember 2026 yang dibuat oleh notaris Aulia Taufani, S.H., dikuatkan dengan surat keterangan notaris Nomor 34/XII/2026 tanggal 23 Desember 2026. Dalam surat tersebut, perseroan menyatakan bahwa akta ini masih dalam proses pemberitahuan ke Kementerian Hukum, sesuai ketentuan Permenkum Nomor 24 Tahun 2026 yang mewajibkan setiap perubahan susunan pengurus melalui proses verifikasi kementerian."
+  ],
+  "fotoAdegan": "Employees walking through the lobby of a modern multifinance office tower in Jakarta during morning hours.",
+  "takeaway": "Perubahan ini tetap netral bagi WOM Finance, karena yang terjadi adalah promosi internal pejabat lama ke kursi Presiden Direktur dan penambahan satu direktur baru, bukan rombakan besar atau masuknya pihak luar yang mengubah arah strategi perusahaan. Pergantian pengurus seperti ini tidak langsung mengubah pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi tetap dipantau pelaku pasar karena stabilitas tim direksi memengaruhi konsistensi strategi pembiayaan dan pengelolaan risiko kredit perusahaan multifinance ini. Yang perlu dipantau selanjutnya adalah keputusan OJK atas pengangkatan Paulus Cholot Janala sebagai Presiden Direktur, karena dokumen ini secara eksplisit menyebut jabatan itu belum efektif sampai restu regulator turun, sementara dokumen tidak menyebutkan batas waktu kapan persetujuan itu diharapkan keluar.",
+  "sentimen": "netral",
+  "judulIdx": "Perubahan Pengurus"
+ },
+ {
   "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
   "category": "Makroekonomi",
   "title": "Ekonomi Batam Tumbuh [7,97%], Kalahkan Rata-Rata Nasional",
@@ -655,6 +839,129 @@ var ARTICLES = [
   "kreditFoto": "",
   "takeaway": "Angka yang dipakai di sini, pertumbuhan 7,97 persen dan realisasi investasi Rp59,7 triliun, adalah data triwulan III yang berakhir September 2026, padahal rilis ini baru disampaikan akhir Desember. Artinya hasil investasi penuh sepanjang tahun, termasuk apakah sisa target sekitar Rp10,3 triliun dari total Rp70 triliun berhasil dikejar, belum diketahui dan baru akan terlihat dari data realisasi tahunan yang biasanya diumumkan pemerintah pada awal tahun berikutnya. Yang menarik justru langkah di luar angka: penempatan deputi baru yang khusus mengurus lahan, pesisir, dan reklamasi, dibarengi permintaan agar Badan Pengusahaan Batam mengantisipasi gesekan di lapangan, menunjukkan pemerintah menyadari bahwa percepatan investasi berisiko bersinggungan dengan urusan lahan dan pesisir warga setempat. Pembaca yang ingin tahu apakah antisipasi ini berhasil bisa memperhatikan laporan sengketa lahan atau reklamasi di Batam pada bulan-bulan mendatang, serta angka realisasi investasi akhir tahun begitu dirilis.",
   "fotoGagal": 3
+ },
+ {
+  "slug": "rupslb-meja-3-feb-2027-dps-11-jan-agenda-right-issue-tambang",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB MEJA 3 Feb 2027: DPS 11 Jan, Agenda [Right Issue] Tambang",
+  "deck": "Pemegang saham MEJA harus tercatat per 11 Januari 2027 untuk berhak hadir di RUPSLB 3 Februari yang membahas rencana rights issue hingga 4,7 miliar saham untuk akuisisi tambang batu bara.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:33:59",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E001_aefae82d-4ed9-4eca-a8e6-bf335d98c908-20261228173401.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "MEJA",
+  "tags": [
+   "MEJA",
+   "RUPSLB",
+   "rights issue",
+   "akuisisi tambang"
+  ],
+  "body": [
+   "PT Harta Djaya Karya Tbk (MEJA) resmi mengumumkan jadwal Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan digelar Rabu, 3 Februari 2027 pukul 13.00 WIB di Auditorium Toeti Roosseno Plaza, Jakarta Selatan. Rapat bisa diikuti secara fisik maupun elektronik melalui eASY.KSEI. Pengumuman ditandatangani oleh Richie Adrian Hartanto S selaku Direktur Utama.",
+   "Ada tiga agenda dalam RUPSLB ini. Pertama, persetujuan penambahan kegiatan usaha Perseroan berupa aktivitas perusahaan induk dengan kode KBLI 64210, termasuk laporan studi kelayakannya. Kedua, penyesuaian Pasal 3 Anggaran Dasar mengikuti klasifikasi KBLI 2025 yang baru. Ketiga dan paling besar dampaknya, persetujuan rencana Penambahan Modal dengan Hak Memesan Efek Terlebih Dahulu I (PMHMETD I atau rights issue) sebanyak-banyaknya 4,7 miliar saham baru dengan nilai nominal Rp20 per saham. Sebagian pembayaran saham baru ini akan berbentuk setoran non-tunai (inbreng) berupa maksimal 45 persen saham PT Trimata Coal Perkasa, yang oleh Perseroan dikategorikan sebagai Transaksi Material, sekaligus akan mengubah Pasal 4 ayat (2) Anggaran Dasar soal modal ditempatkan dan disetor.",
+   "Dokumen ini juga memuat jadwal dan syarat teknis bagi pemegang saham. Daftar Pemegang Saham (DPS) yang berhak hadir dan memberi suara dicatat berdasarkan penutupan perdagangan saham MEJA di BEI pada 11 Januari 2027 pukul 16.00 WIB. Pemanggilan resmi RUPSLB akan diumumkan melalui situs KSEI, situs Perseroan, dan situs BEI pada 12 Januari 2027. Pemegang saham yang ingin mengusulkan agenda tambahan harus mewakili minimal 1/20 dari seluruh saham beredar dan menyampaikannya tertulis paling lambat 5 Januari 2027. Fasilitas kuasa elektronik (e-Proxy) melalui eASY.KSEI dibuka sejak tanggal pemanggilan hingga 2 Februari 2027 pukul 16.00 WIB."
+  ],
+  "fotoAdegan": "Excavators loading coal onto large mining trucks at an open-pit coal mine, dust haze, overcast sky",
+  "takeaway": "Laporan ini condong negatif bagi pemegang saham lama, karena secara resmi mengukuhkan jadwal RUPSLB yang akan memutuskan penerbitan saham baru hingga 4,7 miliar lembar, jumlah yang jauh melampaui basis ekuitas MEJA yang hanya sekitar Rp92,8 miliar seperti sudah diberitakan sebelumnya. Pos yang tersentuh adalah jumlah saham beredar dan laba per saham: begitu saham sebanyak itu terbit, laba bersih yang sama harus dibagi ke jumlah lembar yang jauh lebih banyak sehingga jatah laba tiap pemegang saham lama berpotensi menyusut, apalagi sebagian pembayarannya bukan uang tunai melainkan saham tambang batu bara milik pihak lain. Yang perlu dipantau berikutnya adalah dua tenggat dalam dokumen ini, batas akhir usul agenda tambahan pada 5 Januari 2027 dan pencatatan Daftar Pemegang Saham pada 11 Januari 2027, yang akan menentukan siapa berhak memberi suara saat RUPSLB digelar 3 Februari 2027.",
+  "sentimen": "negatif",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-05",
+    "acara": "Batas akhir usul agenda tambahan oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Pencatatan Daftar Pemegang Saham berhak hadir RUPSLB"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pemanggilan resmi RUPSLB"
+   },
+   {
+    "tanggal": "2027-02-02",
+    "acara": "Batas akhir fasilitas e-Proxy via eASY.KSEI"
+   },
+   {
+    "tanggal": "2027-02-03",
+    "acara": "Pelaksanaan RUPSLB"
+   }
+  ]
+ },
+ {
+  "slug": "dividen-entitas-anak-smsm-bradke-setor-myr3-2-juta",
+  "category": "Aksi Korporasi",
+  "title": "Dividen Entitas Anak SMSM: [Bradke] Setor MYR3,2 Juta",
+  "deck": "Selamat Sempurna (SMSM) menerima pendapatan dividen MYR3,2 juta dari entitas anaknya di Malaysia, Bradke Synergies Sdn. Bhd., pada 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:15:46",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMSM_E019_73f502f8-ebd5-4a92-b5a5-8a5a63ac5720-20261228171548.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "SMSM",
+  "tags": [
+   "SMSM",
+   "Selamat Sempurna",
+   "Dividen",
+   "Entitas Anak"
+  ],
+  "body": [
+   "PT Selamat Sempurna Tbk (SMSM) melaporkan kepada Otoritas Jasa Keuangan dan Bursa Efek Indonesia bahwa pada Senin, 28 Desember 2026, perusahaan menerima pendapatan dividen dari entitas anaknya di Malaysia, Bradke Synergies Sdn. Bhd., senilai MYR3.200.000. Laporan keterbukaan informasi ini bernomor surat 0363/SS/XII/26 dan disampaikan sebagai fakta material sesuai ketentuan OJK.",
+   "Dalam suratnya, manajemen SMSM menegaskan bahwa penerimaan dividen tersebut tidak membawa dampak terhadap kegiatan operasional, hukum, kondisi keuangan, maupun keberlangsungan usaha perseroan. Keterbukaan informasi ini ditandatangani oleh Andri Pribadi selaku Wakil Direktur Utama SMSM, dan perseroan menyatakan tidak ada keterangan tambahan lain terkait transaksi ini."
+  ],
+  "fotoAdegan": "Workers inspecting automotive filter parts on an industrial assembly line inside a large manufacturing plant",
+  "takeaway": "Laporan ini netral bagi kinerja SMSM: dividen MYR3,2 juta dari Bradke Synergies memang menambah kas masuk ke perusahaan induk, tapi nilainya kecil dibanding skala bisnis SMSM yang beromzet triliunan rupiah per tahun, dan perseroan sendiri menegaskan tidak ada dampak ke operasional atau kondisi keuangan. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar masuk ke rekening perusahaan dan bukan sekadar pendapatan di atas kertas, sehingga menambah bantalan kas SMSM meski jumlahnya tidak signifikan. Dokumen ini tidak menyebut tenggat atau agenda lanjutan karena peristiwanya sudah selesai pada tanggal pelaporan itu sendiri, sehingga yang bisa dipantau pemegang saham adalah apakah pendapatan ini nanti tercermin di pos pendapatan lain-lain pada laporan keuangan tahun buku 2026 SMSM.",
+  "sentimen": "netral",
+  "peristiwa": "dividen",
+  "judulIdx": "Informasi atau Fakta Material lainnya Keterbukaan Informasi Pendapatan Dividen dari Entitas Anak."
+ },
+ {
+  "slug": "agrs-ganti-direksi-jang-ji-kyu-dirut-baru-martin-direktur-bisnis",
+  "category": "Aksi Korporasi",
+  "title": "AGRS Ganti Direksi: Jang Ji Kyu [Dirut] Baru, Martin Direktur Bisnis",
+  "deck": "AGRS menunjuk Jang Ji Kyu sebagai Direktur Utama baru, menunggu persetujuan OJK, dan resmi melantik R. Martin Tandya Nugraha Setjadiningrat sebagai Direktur Bisnis efektif 28 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T17:07:38",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_AGRS_E019_040d3b2b-5055-4722-9d5f-e517a07a6211-20261228170740.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "AGRS",
+  "tags": [
+   "AGRS",
+   "Bank IBK Indonesia",
+   "Direksi",
+   "Perbankan"
+  ],
+  "body": [
+   "PT Bank IBK Indonesia Tbk (AGRS) mengumumkan perubahan susunan Direksi yang berlaku efektif 28 Desember 2026. Jang Ji Kyu ditunjuk menggantikan Oh In Taek sebagai Direktur Utama, namun jabatan ini baru berlaku penuh setelah Otoritas Jasa Keuangan merampungkan uji kemampuan dan kepatutan (fit and proper test) terhadap dirinya, sesuai ketentuan Anggaran Dasar perseroan. Perubahan kedua terjadi pada posisi yang sebelumnya dijabat Edwin Rudianto, yang kini diisi oleh R. Martin Tandya Nugraha Setjadiningrat sebagai Direktur Bisnis. Pengangkatan Martin sudah final karena OJK telah menerbitkan Surat Keputusan Anggota Dewan Komisioner Nomor KEPR-216/D.03/2026 tanggal 21 Desember 2026 yang menyatakan ia lolos uji kemampuan dan kepatutan, dan diperkuat dengan Surat Keputusan internal perseroan Nomor 013/HRD/SK/XII/26 tanggal 23 Desember 2026.",
+   "Dasar dari seluruh perubahan ini adalah keputusan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) perseroan yang digelar pada 30 November 2026. Di luar dua posisi tersebut, susunan Direksi lainnya tidak berubah: Lee Seongyoon dan Andreas Mikhael Sumual tetap menjabat sebagai Direktur, sementara Alexander Frans Rori tetap menjabat Direktur Kepatuhan. Seluruh anggota Dewan Komisaris juga tidak mengalami perubahan, yaitu Taufik Hakim sebagai Komisaris Utama Independen, Ko Dae Jin sebagai Komisaris, serta Damal Bayu Utama dan Joni Swastanto sebagai Komisaris Independen.",
+   "Surat keterbukaan informasi ini ditandatangani oleh Lee Seongyoon selaku Direktur dan Alexander Frans Rori selaku Direktur Kepatuhan, dan disampaikan kepada Kepala Eksekutif Pengawas Pasar Modal OJK pada 28 Desember 2026."
+  ],
+  "fotoAdegan": "Empty boardroom with a long table and leather chairs in a modern Jakarta office tower, city skyline through floor-to-ceiling windows, evening light",
+  "takeaway": "Laporan ini cenderung netral bagi AGRS karena pergantian direksi dilakukan melalui jalur prosedural yang lengkap, mulai dari persetujuan pemegang saham di RUPSLB sampai uji kemampuan dan kepatutan OJK, tanpa indikasi gejolak internal. Pergantian direksi seperti ini tidak langsung mengubah pos-pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi pasar tetap memperhatikannya karena direktur bisnis yang baru nantinya ikut menentukan arah penyaluran kredit bank, yang pada akhirnya memengaruhi pendapatan dan kualitas aset perseroan ke depan. Yang perlu dipantau selanjutnya adalah kapan OJK merampungkan uji kemampuan dan kepatutan atas Jang Ji Kyu, sebab jabatan Direktur Utama barunya baru efektif penuh setelah persetujuan itu terbit, sementara dokumen ini belum menyebutkan tenggat waktunya.",
+  "sentimen": "netral",
+  "peristiwa": "pengurus",
+  "judulIdx": "Perubahan anggota Direksi dan/atau anggota Dewan Komisaris",
+  "jadwal": [
+   {
+    "tanggal": "2026-11-30",
+    "acara": "RUPSLB menyetujui perubahan susunan Direksi"
+   },
+   {
+    "tanggal": "2026-12-21",
+    "acara": "OJK terbitkan keputusan fit and proper Direktur Bisnis"
+   },
+   {
+    "tanggal": "2026-12-23",
+    "acara": "SK internal penetapan Direktur Bisnis baru"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Susunan Direksi dan Komisaris baru berlaku efektif"
+   }
+  ]
  },
  {
   "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
@@ -8773,8 +9080,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-mkap-laba-bersih-9m2026-turun-63-4",
   "category": "Aksi Korporasi",
-  "title": "Public Expose MKAP: Laba Bersih 9M2026 [Turun] 63,4%",
-  "deck": "Materi Public Expose Tahunan MKAP menunjukkan laba bersih turun 63,4% secara tahunan jadi Rp16,93 miliar pada sembilan bulan 2026, sementara utang terhadap modal naik ke 70%.",
+  "title": "Public Expose MKAP 23 Desember: Direksi Tanpa [Target] Laba 2027",
+  "deck": "MKAP gelar Public Expose Tahunan 23 Desember dihadiri 19 peserta. Direksi belum pasang target laba 2027, pastikan integrated machining center beroperasi penuh awal 2027 dan kontrak terjaga sampai 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "18 Desember 2026",
   "isoDate": "2026-12-18T18:26:58",
@@ -8784,19 +9091,28 @@ var ARTICLES = [
   "tags": [
    "MKAP",
    "Public Expose",
-   "kinerja keuangan",
-   "laba bersih"
+   "Kinerja Keuangan"
   ],
   "body": [
-   "PT Multikarya Asia Pasifik Raya Tbk (MKAP) menyampaikan materi Public Expose Tahunan 2026, menyusul rencana yang sudah diumumkan lewat surat tanggal 9 Desember 2026. Materi itu memuat kinerja keuangan sembilan bulan pertama 2026 yang memburuk di hampir semua pos. Pendapatan tercatat Rp230,12 miliar, turun 13,9 persen dibanding Rp267,32 miliar pada periode sama tahun 2025. Laba kotor turun 19,5 persen menjadi Rp75,89 miliar, laba usaha anjlok 54,4 persen menjadi Rp29,74 miliar, dan laba bersih turun paling dalam yaitu 63,4 persen menjadi Rp16,93 miliar dari sebelumnya Rp46,21 miliar. EBITDA, yaitu laba usaha sebelum dipotong bunga, pajak, dan penyusutan aset, juga turun 27,7 persen menjadi Rp50,5 miliar.",
-   "Di sisi neraca per 30 September 2026, total aset MKAP naik tipis 2,7 persen menjadi Rp550,6 miliar dibanding akhir 2025. Namun total liabilitas atau utang naik lebih cepat, 6,5 persen menjadi Rp226,53 miliar, sementara total ekuitas atau modal sendiri pemegang saham nyaris tidak bergerak, hanya naik 0,2 persen menjadi Rp324,07 miliar. Akibatnya rasio utang terhadap ekuitas naik dari 66 persen menjadi 70 persen, dan rasio lancar yang mengukur kemampuan membayar kewajiban jangka pendek turun dari 205 persen menjadi 183 persen. Dari sisi kepemilikan saham, struktur pemegang saham MKAP terdiri dari PT International Sawo Resources 76 persen, Djoni Suyanto 4 persen, Sani Handoko 2,41 persen, dan publik 17,59 persen.",
-   "Materi itu juga memuat strategi bisnis perseroan, antara lain penjajakan diversifikasi ke sektor energi baru terbarukan (EBTKE), pembangunan Integrated Machining Center untuk menunjang fabrikasi komponen dalam negeri, serta efisiensi operasional lewat digitalisasi dan predictive maintenance. Fasilitas produksi dan pengujian perseroan berada di tiga lokasi, yaitu Citeureup di Jawa Barat, Lembak di Sumatera Selatan, dan Duri di Riau, yang melayani sektor migas, geothermal, dan pertambangan. Perseroan juga memetakan empat tantangan makro, yakni fluktuasi harga energi akibat geopolitik Timur Tengah, pelemahan rupiah, kenaikan suku bunga, dan potensi gangguan pengiriman barang impor, dengan mitigasi berupa efisiensi biaya, pengelolaan risiko nilai tukar, konsolidasi rantai pasok, serta pengetatan belanja modal."
+   "Pada Public Expose Tahunan 2026 yang digelar Rabu, 23 Desember 2026 di Jakarta dan dihadiri 19 peserta dari kalangan investor, media, serta komite audit, manajemen PT Multikarya Asia Pasifik Raya Tbk (MKAP) mengatakan belum memasang target pendapatan atau laba spesifik untuk 2027. Direktur Mario menyatakan strategi tahun depan tetap berfokus pada optimalisasi aset yang ada dan penyelesaian integrated machining center di workshop Citeureup, yang ditargetkan beroperasi penuh pada awal 2027, seiring kontrak-kontrak perseroan yang sudah terjaga sampai tahun itu.",
+   "Dalam sesi tanya jawab, manajemen menjelaskan pengaruh fluktuasi harga minyak dunia terhadap pendapatan MKAP relatif terbatas karena perseroan melayani baik perusahaan migas maupun perusahaan pengeboran, sementara sekitar 30 persen komponen barangnya masih diimpor sehingga tetap terpapar risiko nilai tukar rupiah. Soal rencana diversifikasi ke energi baru terbarukan, Mario menjelaskan MKAP sudah terlibat di sektor geothermal sejak 2008 dan bermitra dengan Pertamina Geothermal, dengan pemain lain seperti KS Orka mulai masuk ke industri ini, sehingga perseroan berupaya memperluas cakupan ke lokasi geothermal baru selain mempertahankan basis yang sudah ada.",
+   "Materi yang disampaikan pada public expose ini mengulang kinerja keuangan sembilan bulan pertama 2026 yang sudah diumumkan sebelumnya pada 18 Desember 2026, dan masih memburuk dibanding periode sama 2025: pendapatan turun 13,9 persen menjadi Rp230,12 miliar, laba usaha anjlok 54,4 persen menjadi Rp29,74 miliar, dan laba bersih turun paling dalam, 63,4 persen, menjadi Rp16,93 miliar. Rasio utang terhadap ekuitas naik dari 66 persen menjadi 70 persen per 30 September 2026, sementara rasio lancar turun dari 205 persen menjadi 183 persen, meski manajemen menyebut struktur permodalan dan likuiditas perseroan masih sehat.",
+   "Struktur pemegang saham MKAP tidak berubah, yaitu PT International Sawo Resources selaku pengendali dengan 76 persen, disusul Djoni Suyanto 4 persen, Sani Handoko 2,41 persen, dan publik 17,59 persen. Perseroan mengoperasikan tiga fasilitas workshop di Citeureup (Jawa Barat), Lembak (Sumatera Selatan), dan Duri (Riau), yang melayani sektor migas, geothermal, dan pertambangan."
   ],
   "fotoAdegan": "Technicians servicing large industrial pumps and pipe fittings inside a busy metal fabrication workshop near an oilfield yard",
-  "takeaway": "Laporan ini condong negatif bagi MKAP karena penurunan terjadi berjenjang dan konsisten di seluruh lini, dari pendapatan yang turun 13,9 persen sampai laba bersih yang anjlok 63,4 persen, bukan sekadar fluktuasi satu pos saja. Yang tersentuh adalah laba bersih dan EBITDA yang jadi acuan pelaku pasar menilai profitabilitas inti, serta rasio utang terhadap ekuitas yang naik ke 70 persen, artinya porsi utang dibanding modal sendiri perusahaan makin besar, dan rasio lancar yang turun ke 183 persen menunjukkan bantalan kas untuk membayar kewajiban jangka pendek sedikit menipis meski masih di atas 100 persen. Yang perlu dipantau berikutnya adalah apakah efisiensi biaya dan pengetatan belanja modal yang disebut dalam strategi mitigasi benar-benar menahan laju penurunan laba pada laporan kuartal berikutnya, serta progres rencana diversifikasi ke sektor energi baru terbarukan yang masih berstatus penjajakan.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan pelaksanaan public expose ini condong netral bagi MKAP, karena tidak memuat keputusan atau target baru, hanya konfirmasi acara berlangsung ditambah penjelasan manajemen yang sebagian menenangkan dan sebagian masih samar. Yang tersentuh adalah proyeksi pendapatan jangka pendek, lewat pernyataan bahwa kontrak-kontrak perseroan sudah terjaga sampai 2027, serta rencana belanja modal untuk integrated machining center yang nantinya memengaruhi kapasitas produksi dan arus kas, sementara rasio utang terhadap ekuitas sebesar 70 persen dan laba bersih yang masih tertekan dari laporan sebelumnya belum berubah. Perseroan sendiri mengaku belum memasang target pendapatan atau laba untuk 2027, sehingga pemegang saham belum punya acuan angka untuk menilai arah pemulihan. Yang perlu dipantau berikutnya adalah apakah integrated machining center di Citeureup benar-benar beroperasi penuh pada awal 2027 seperti yang dijanjikan, serta apakah laporan keuangan kuartal berikutnya menunjukkan tanda penurunan laba mulai tertahan.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T22:38:32",
+    "ringkas": "Direksi MKAP ungkap tak ada target laba 2027, pastikan integrated machining center beroperasi penuh awal 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MKAP_E003_9a5804ab-10c4-47c3-8231-762819471d36-20261228223833.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T22:38:32"
  },
  {
   "slug": "cssa-coco-metaside-rp1-158-triliun-dana-rights-issue-dialihkan",
@@ -81335,8 +81651,8 @@ var ARTICLES = [
  {
   "slug": "pkpk-beli-sisa-saham-dpal-rp722-miliar-ekuitas-turun-tajam",
   "category": "Aksi Korporasi",
-  "title": "Akuisisi DPAL PKPK Rp722 Miliar: Penilai Independen Nilai [Wajar]",
-  "deck": "Penilai independen KJPP Ihot Dollar & Raymond menyatakan harga pembelian 50,99% sisa saham DPAL oleh PKPK senilai Rp722,2 miliar wajar, dua hari sebelum RUPSLB 11 Desember 2026.",
+  "title": "Akuisisi DPAL PKPK Rp722 Miliar: [Rampung], Saham Naik ke 99,99%",
+  "deck": "PKPK, DIR, dan KNG menandatangani akta jual beli saham pada 28 Desember 2026, merampungkan akuisisi sisa saham DPAL sehingga kepemilikan PKPK naik menjadi 99,99%.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "4 November 2026",
   "isoDate": "2026-11-04T10:14:37",
@@ -81345,18 +81661,18 @@ var ARTICLES = [
   "emiten": "PKPK",
   "tags": [
    "PKPK",
+   "akuisisi",
    "DPAL",
-   "Transaksi Afiliasi",
-   "RUPSLB"
+   "transaksi afiliasi"
   ],
   "body": [
-   "Penilai independen KJPP Ihot Dollar & Raymond menyatakan rencana pembelian 50,99% sisa saham PT Deli Pratama Angkutan Laut (DPAL) oleh Paragon Karya Perkasa Tbk (PKPK) senilai Rp722,2 miliar sebagai transaksi yang wajar. Kesimpulan ini disampaikan PKPK lewat dokumen tambahan keterbukaan informasi yang terbit 9 Desember 2026, dua hari sebelum Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) yang akan memutuskan nasib transaksi ini pada 11 Desember 2026.",
-   "Dalam penilaian bertanggal 9 Oktober 2026, penilai independen Sulistyawati Sendjaja menghitung nilai 50,99993% ekuitas DPAL sebesar Rp711,06 miliar, sedikit di bawah harga transaksi Rp722,2 miliar yang disepakati PKPK dengan penjual. Pendapat kewajaran yang terbit 3 November 2026 menyimpulkan bahwa rencana penambahan kepemilikan PKPK di DPAL ini wajar.",
-   "Transaksi ini adalah pembelian 677.999 saham Seri A DPAL dari PT Deli Indonesia Raya (DIR), pihak yang terafiliasi dengan PKPK lewat PT Deli Pratama Nusantara, serta 42.375 saham Seri B dari PT Karya Niaga Gemilang (KNG). Ini tahap kedua dan terakhir dari rencana pembelian 99,99% saham DPAL yang disepakati dalam perjanjian 24 April 2026, setelah tahap pertama rampung 17 Juli 2026. Setelah transaksi ini, kepemilikan PKPK di saham DPAL berhak suara naik dari 50,52% menjadi 99,99%, sementara DIR tetap memegang 1 saham Seri A.",
-   "Karena nilainya mencapai 67,30% dari ekuitas PKPK per 31 Juli 2026, transaksi ini wajib disetujui pemegang saham independen. Dampaknya pada laporan keuangan tetap seperti yang sudah diungkapkan sebelumnya, total aset tidak berubah karena DPAL sudah menjadi anak usaha sejak tahap pertama, tapi total liabilitas naik 44,83% menjadi Rp2,34 triliun akibat utang baru ke DIR dan KNG, sementara total ekuitas turun 67,35% dari Rp1,073 triliun menjadi Rp350,34 triliun karena porsi kepemilikan minoritas di DPAL berkurang."
+   "Paragon Karya Perkasa Tbk (PKPK) resmi merampungkan akuisisi sisa saham PT Deli Pratama Angkutan Laut (DPAL) setelah menandatangani dua akta jual beli saham pada 28 Desember 2026, masing-masing dengan PT Deli Indonesia Raya (DIR) dan PT Karya Niaga Gemilang (KNG), di hadapan notaris Yoke Reinata di Tangerang Selatan. Dengan penandatanganan ini, kepemilikan PKPK di DPAL naik dari 692.125 saham Seri A atau 49% menjadi 1.370.124 saham Seri A ditambah 42.375 saham Seri B, atau total 1.412.499 saham setara 99,99% dari seluruh saham DPAL. DIR tetap memegang 1 saham Seri A.",
+   "Transaksi ini mencakup pembelian 720.374 saham, terdiri dari 677.999 saham Seri A milik DIR dan 42.375 saham Seri B milik KNG, dengan nilai total Rp722,2 miliar, yakni Rp679,72 miliar untuk saham DIR dan Rp42,48 miliar untuk saham KNG. Karena DIR terafiliasi dengan PKPK, transaksi ini tergolong Transaksi Material sekaligus Transaksi Afiliasi yang wajib disetujui pemegang saham independen, persetujuan mana sudah diberikan dalam RUPSLB Independen pada 11 Desember 2026.",
+   "Sebelum RUPSLB, penilai independen KJPP Ihot Dollar & Raymond pada 3 November 2026 menyatakan harga pembelian Rp722,2 miliar ini wajar, dengan nilai appraisal ekuitas DPAL oleh penilai independen Sulistyawati Sendjaja sebesar Rp711,06 miliar. Transaksi ini adalah tahap kedua sekaligus terakhir dari rencana pembelian 99,99% saham DPAL yang disepakati PKPK lewat perjanjian 24 April 2026, setelah tahap pertama rampung pada 17 Juli 2026.",
+   "Dengan rampungnya akuisisi ini, dampak pada laporan keuangan PKPK berjalan sesuai yang sudah diungkapkan sebelumnya: total aset tidak berubah karena DPAL sudah menjadi anak usaha sejak tahap pertama, tetapi total liabilitas naik 44,83% menjadi Rp2,34 triliun akibat utang baru ke DIR dan KNG, sementara total ekuitas turun 67,35% dari Rp1,073 triliun menjadi Rp350,34 triliun karena porsi kepemilikan minoritas di DPAL berkurang."
   ],
   "fotoAdegan": "Tugboat pulling a loaded coal barge through a calm harbor channel, overcast sky, distant port cranes",
-  "takeaway": "Rangkaian akuisisi DPAL ini tetap condong negatif bagi kesehatan keuangan PKPK, karena utang baru Rp722,2 miliar ke DIR dan KNG akan mendorong rasio utang terhadap modal sendiri melonjak hampir 6,7 kali, sementara dokumen terbaru ini hanya menambahkan unsur mitigasi berupa penilaian independen yang menyatakan harga pembelian itu wajar, bukan mengubah struktur permodalan tersebut. Yang tersentuh adalah ekuitas, yaitu modal sendiri yang jadi penyangga kalau bisnis memburuk, yang susut karena porsi kepemilikan minoritas di DPAL berubah status dari modal menjadi utang begitu dibeli penuh oleh PKPK. Penilaian wajar dari KJPP Ihot Dollar & Raymond memang mengurangi kekhawatiran bahwa harga ke pihak terafiliasi digelembungkan, sebab nilai appraisal Rp711,06 miliar hanya sedikit di bawah harga transaksi Rp722,2 miliar. Yang perlu dipantau pemegang saham sekarang adalah hasil RUPSLB pada 11 Desember 2026, karena persetujuan pemegang saham independen adalah syarat wajib sebelum transaksi berjalan, serta batas akhir penyelesaian seluruh proses pada 31 Desember 2026.",
+  "takeaway": "Rampungnya penandatanganan akta jual beli ini tetap condong negatif bagi PKPK, karena transaksi senilai Rp722,2 miliar yang dibiayai lewat utang baru ke DIR dan KNG kini resmi berjalan, bukan sekadar rencana. Yang tersentuh adalah ekuitas, yaitu modal sendiri yang jadi bantalan kalau bisnis memburuk, yang diperkirakan susut 67,35% dari Rp1,073 triliun menjadi Rp350,34 triliun begitu porsi kepemilikan minoritas DPAL berubah jadi utang, sementara liabilitas naik 44,83% menjadi Rp2,34 triliun. Kenaikan kepemilikan ke 99,99% memang memberi PKPK kendali penuh atas DPAL yang bergerak di jasa perkapalan, sehingga berpotensi menambah pendapatan dan sinergi dengan unit tambang batu bara milik PKPK, tapi itu tidak mengubah beban utang yang sudah dipatok sejak awal. Yang perlu dipantau pemegang saham selanjutnya adalah laporan keuangan PKPK periode berikutnya, karena di situlah dampak riil kenaikan liabilitas dan susutnya ekuitas ini akan terlihat pada angka sebenarnya, bukan proyeksi.",
   "sentimen": "negatif",
   "pembaruan": [
    {
@@ -81364,9 +81680,15 @@ var ARTICLES = [
     "ringkas": "Penilai independen menyatakan harga pembelian sisa saham DPAL oleh PKPK senilai Rp722,2 miliar wajar, menjelang RUPSLB 11 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E025A_590cde60-a1a9-4199-856e-d7cb5fbf6d91-20261209165512.pdf",
     "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi"
+   },
+   {
+    "tanggal": "2026-12-28T17:31:42",
+    "ringkas": "PKPK resmi menandatangani akta jual beli saham dengan DIR dan KNG pada 28 Desember 2026, kepemilikannya di DPAL naik jadi 99,99%.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PKPK_E019_a2dd774e-0976-40b4-a36a-b88ebfba6d8a-20261228173144.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Penyampaian Informasiatas hasil Pelaksanaan Transaksi Material"
    }
   ],
-  "diperbarui": "2026-12-09T16:55:11",
+  "diperbarui": "2026-12-28T17:31:42",
   "jadwal": [
    {
     "tanggal": "2026-12-11",

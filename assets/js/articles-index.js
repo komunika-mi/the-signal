@@ -5,6 +5,24 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "rsup-jayapura-diresmikan-disokong-listrik-2-18-mva",
+  "category": "Energi",
+  "title": "RSUP Jayapura Diresmikan, Disokong Listrik [2,18] MVA",
+  "deck": "Presiden Prabowo Subianto meresmikan RSUP Jayapura, rumah sakit rujukan enam provinsi Papua dengan 250 tempat tidur dan pasokan listrik 2,18 MVA plus genset cadangan 6 MW.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/rsup-jayapura-diresmikan-disokong-listrik-2-18-mva.jpg",
+  "imageV": "my7h4ckm",
+  "tags": [
+   "RSUP Jayapura",
+   "ESDM",
+   "Listrik Papua",
+   "Elektrifikasi"
+  ],
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dampingi-presiden-resmikan-rsup-jayapura-bahlil-pastikan-listrik-andal-untuk-layanan-kesehatan-modern-papua",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral"
+ },
+ {
   "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
   "category": "Aksi Korporasi",
   "title": "INDY Pecah Pinjaman ICPL US$300 Juta Jadi [US$248 Juta] & US$52 Juta",
@@ -6518,22 +6536,5 @@ var ARTICLES = [
   ],
   "kreditFoto": "tvOneNews",
   "sourceUrl": "https://www.tvonenews.com/ekonomi/484078-tak-perlu-antre-tabung-lagi-959-ribu-rumah-tangga-di-jawa-bakal-nikmati-jargas"
- },
- {
-  "slug": "bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026",
-  "category": "Perbankan",
-  "title": "Bank BJB Raih [BUMD] Terbaik di BUMD Awards 2026",
-  "deck": "Bank bjb dan Pemprov Jawa Barat meraih penghargaan tertinggi di BUMD Awards 2026 dari Kemendagri, menegaskan peran sebagai bank pembangunan daerah.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/bank-bjb-raih-bumd-terbaik-di-bumd-awards-2026.jpg",
-  "imageV": "mxqb2f28",
-  "tags": [
-   "bank bjb",
-   "bumd awards 2026",
-   "jawa barat",
-   "perbankan daerah"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484074-raih-predikat-terbaik-bumd-awards-2026-bank-bjb-nilai-capaian-sebagai-motivasi"
  }
 ];

@@ -3,6 +3,34 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "rsup-jayapura-diresmikan-disokong-listrik-2-18-mva",
+  "category": "Energi",
+  "title": "RSUP Jayapura Diresmikan, Disokong Listrik [2,18] MVA",
+  "deck": "Presiden Prabowo Subianto meresmikan RSUP Jayapura, rumah sakit rujukan enam provinsi Papua dengan 250 tempat tidur dan pasokan listrik 2,18 MVA plus genset cadangan 6 MW.",
+  "image": "assets/img/rsup-jayapura-diresmikan-disokong-listrik-2-18-mva.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T16:06:56.480Z",
+  "sourceUrl": "https://www.esdm.go.id/id/media-center/arsip-berita/dampingi-presiden-resmikan-rsup-jayapura-bahlil-pastikan-listrik-andal-untuk-layanan-kesehatan-modern-papua",
+  "sourceLabel": "Kementerian Energi dan Sumber Daya Mineral",
+  "tags": [
+   "RSUP Jayapura",
+   "ESDM",
+   "Listrik Papua",
+   "Elektrifikasi"
+  ],
+  "body": [
+   "Presiden Prabowo Subianto meresmikan Rumah Sakit Umum Pusat (RSUP) Jayapura di Abepura, Kota Jayapura, Senin (28/12). Rumah sakit ini disiapkan menjadi pusat rujukan bagi enam provinsi di Tanah Papua, serta pasien dari negara tetangga di Pasifik seperti Papua Nugini, Fiji, Vanuatu, dan Kepulauan Solomon. Bagi warga Papua, kehadirannya berarti layanan spesialis yang selama ini hanya bisa diakses dengan terbang ke luar Papua kini tersedia lebih dekat.",
+   "RSUP Jayapura dibangun dengan dana APBN sekitar Rp1 triliun dan memiliki kapasitas 250 tempat tidur. Layanan unggulannya mencakup penanganan jantung dan stroke lewat laboratorium kateterisasi, kemoterapi untuk pasien kanker, cuci darah untuk pasien gagal ginjal, serta pemeriksaan MRI dan CT scan. Rumah sakit ini juga disiapkan sebagai tempat praktik bagi mahasiswa Fakultas Kedokteran Universitas Cenderawasih.",
+   "Karena mengandalkan alat medis berteknologi tinggi, rumah sakit ini membutuhkan listrik yang tidak boleh padam. Menteri ESDM Bahlil Lahadalia memastikan RSUP Jayapura mendapat sambungan listrik PLN sebesar 2,18 MVA (megavolt ampere) melalui dua jalur kabel berbeda, ditambah tiga unit genset cadangan dengan total daya 6 megawatt yang bisa menyala otomatis begitu listrik utama terputus.",
+   "Sistem kelistrikan Jayapura yang memasok rumah sakit ini memiliki daya mampu 170 megawatt, sementara pemakaian listrik tertingginya baru 110 megawatt, sehingga masih ada cadangan sekitar 60 megawatt atau lebih dari separuh beban puncak. Di luar proyek ini, Kementerian ESDM juga menargetkan perluasan akses listrik ke 2.065 lokasi baru dan pemasangan listrik gratis untuk 250.000 rumah tangga pada 2026, sebagai bagian dari rencana seluruh rumah tangga Indonesia teraliri listrik pada 2029."
+  ],
+  "fotoAdegan": "A modern multi-story hospital building in a tropical Indonesian city, backup generator units and power lines visible beside it, daytime.",
+  "fotoSumber": "https://www.esdm.go.id/assets/imagecache/thumbnailMeta/arsip-berita-dampingi-presiden-resmikan-rsup-jayapura-bahlil-pastikan-listrik-andal-untuk-layanan-kesehatan-modern-papua-bdzpz77.jpg",
+  "kreditFoto": "Kementerian Energi dan Sumber Daya Mineral",
+  "takeaway": "Yang berubah konkret: RSUP Jayapura kini beroperasi sebagai rumah sakit rujukan enam provinsi Papua sekaligus negara tetangga di Pasifik, dengan sambungan listrik dari dua jalur kabel PLN sebesar 2,18 MVA dan cadangan tiga genset berdaya total 6 megawatt yang menyala otomatis kalau listrik utama mati. Yang terdampak langsung warga Papua yang selama ini harus bepergian jauh untuk layanan jantung, kanker, atau cuci darah, kini bisa ditangani lebih dekat dari tempat tinggal. Soal pasokan listrik kotanya sendiri, sistem Jayapura masih punya cadangan daya sekitar 60 megawatt di atas pemakaian tertinggi, jadi penambahan beban dari rumah sakit ini belum akan mengganggu listrik warga sekitar. Yang perlu dipantau ke depan adalah apakah target perluasan listrik ke 2.065 lokasi baru dan pemasangan gratis 250.000 rumah tangga pada 2026 itu benar tercapai, karena itu jadi penentu apakah layanan kesehatan serupa bisa menyusul di daerah Papua lain yang listriknya belum seandal di Jayapura.",
+  "imageV": "my7h4ckm"
+ },
+ {
   "slug": "indy-pecah-pinjaman-icpl-us-300-juta-jadi-us-248-juta-us-52-juta",
   "category": "Aksi Korporasi",
   "title": "INDY Pecah Pinjaman ICPL US$300 Juta Jadi [US$248 Juta] & US$52 Juta",
@@ -626,7 +654,7 @@ var ARTICLES = [
   "fotoSumber": "",
   "kreditFoto": "",
   "takeaway": "Angka yang dipakai di sini, pertumbuhan 7,97 persen dan realisasi investasi Rp59,7 triliun, adalah data triwulan III yang berakhir September 2026, padahal rilis ini baru disampaikan akhir Desember. Artinya hasil investasi penuh sepanjang tahun, termasuk apakah sisa target sekitar Rp10,3 triliun dari total Rp70 triliun berhasil dikejar, belum diketahui dan baru akan terlihat dari data realisasi tahunan yang biasanya diumumkan pemerintah pada awal tahun berikutnya. Yang menarik justru langkah di luar angka: penempatan deputi baru yang khusus mengurus lahan, pesisir, dan reklamasi, dibarengi permintaan agar Badan Pengusahaan Batam mengantisipasi gesekan di lapangan, menunjukkan pemerintah menyadari bahwa percepatan investasi berisiko bersinggungan dengan urusan lahan dan pesisir warga setempat. Pembaca yang ingin tahu apakah antisipasi ini berhasil bisa memperhatikan laporan sengketa lahan atau reklamasi di Batam pada bulan-bulan mendatang, serta angka realisasi investasi akhir tahun begitu dirilis.",
-  "fotoGagal": 2
+  "fotoGagal": 3
  },
  {
   "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",

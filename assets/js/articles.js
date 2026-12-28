@@ -3,6 +3,75 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "tbms-tanggapi-permintaan-bursa-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "TBMS Tanggapi Permintaan Bursa: [Tak Ada Info Material]",
+  "deck": "TBMS menyatakan tidak ada informasi material maupun rencana aksi korporasi yang mendasari volatilitas harga sahamnya, menjawab surat Bursa Efek Indonesia tanggal 22 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T13:10:25",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TBMS_E023A_ecd46cbb-484d-4ca7-8253-b225b594d4a3-20261228131027.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TBMS",
+  "tags": [
+   "TBMS",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "body": [
+   "Tembaga Mulia Semanan Tbk (TBMS) mengirim surat bernomor 134/TMS/XII/2026 tertanggal 28 Desember 2026 kepada Divisi Penilaian Perusahaan 1 Bursa Efek Indonesia. Surat ini merupakan jawaban atas permintaan penjelasan Bursa bernomor S-16019/BEI.PP1/12-2026 tertanggal 22 Desember 2026, yang menanyakan sebab di balik volatilitas transaksi saham TBMS.",
+   "Dalam jawabannya, Perseroan menegaskan tidak mengetahui adanya informasi atau fakta material yang dapat memengaruhi nilai saham maupun keputusan investasi pemodal, baik berdasarkan POJK Nomor 31/POJK.04/2015 maupun Peraturan Bursa Nomor I-E. Perseroan juga menyatakan tidak ada aktivitas pemegang saham tertentu yang diketahuinya sebagaimana diatur dalam POJK Nomor 11/POJK.04/2017 tentang laporan kepemilikan saham, dan tidak ada informasi penting lain yang belum diungkapkan ke publik.",
+   "Terkait rencana ke depan, Perseroan menyatakan tidak memiliki rencana aksi korporasi dalam waktu dekat, setidaknya dalam tiga bulan mendatang, yang berdampak pada status pencatatan sahamnya di Bursa. Corporate Secretary Erni Yunita Sari juga menyebutkan telah mengonfirmasi langsung kepada pemegang saham utama dan pihak pengendali, dan keduanya menyatakan tidak ada rencana perubahan apa pun atas kepemilikan saham mereka di TBMS."
+  ],
+  "fotoAdegan": "Workers overseeing molten copper being cast into rods on an industrial factory line, orange glow, protective gear, wide shot",
+  "takeaway": "Penjelasan ini netral bagi pemegang saham, karena isinya adalah penegasan bahwa tidak ada perubahan apa pun yang mendasari pergerakan harga, bukan kabar baik atau buruk soal kinerja perusahaan. Surat semacam ini wajib dikirim emiten setiap kali Bursa mendeteksi lonjakan transaksi yang tidak wajar, sebagai cara memastikan harga saham tidak sedang digerakkan oleh informasi yang belum terbuka ke publik padahal sudah diketahui segelintir pihak lebih dulu. Karena seluruh jawaban menyangkal adanya rencana aksi korporasi, perubahan pengendali, atau fakta material, dokumen ini tidak menyentuh pos-pos seperti ekuitas, arus kas, atau laba per saham perusahaan. Yang perlu dipantau selanjutnya adalah apakah Bursa Efek Indonesia akan mengambil langkah lanjutan, misalnya permintaan penjelasan susulan atau penghentian sementara perdagangan, jika pola transaksi tidak wajar pada saham TBMS masih berlanjut setelah penjelasan ini disampaikan.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
+  "slug": "obligasi-bold01b-jatuh-tempo-perpanjangan-pokok-diajukan-ke-rupo",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi BOLD01B Jatuh Tempo: [Perpanjangan] Pokok Diajukan ke RUPO",
+  "deck": "Pokok Obligasi BOLD01B senilai Rp200,57 miliar jatuh tempo 28 Desember 2026, tapi BUMA mengajukan perpanjangan setahun ke 2027 lewat RUPO 9 Desember.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T11:59:36",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BOLD_B012_e34bee64-2dc8-4271-b086-ef4d5bf046a0-20261228115938.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BOLD",
+  "tags": [
+   "BOLD",
+   "obligasi",
+   "BUMA",
+   "RUPO"
+  ],
+  "body": [
+   "Bursa Efek Indonesia (BEI) mengumumkan bahwa Obligasi I BUMA Tahun 2023 Seri B dengan kode BOLD01B resmi tidak lagi tercatat dan tidak dapat diperdagangkan di bursa mulai 28 Desember 2026, karena surat utang ini jatuh tempo pada tanggal tersebut. Nilai pokok seri ini sebesar Rp200,57 miliar, diterbitkan pada 28 Desember 2023 dengan bunga tetap 9,10 persen per tahun selama jangka waktu tiga tahun.",
+   "Dalam surat tertanggal 3 Desember 2026 kepada Direktur BEI, Direktur BUMA, Silfanny Fadillah Bahar, menyatakan perseroan akan tetap membayar bunga obligasi Seri B yang ke-12 tepat waktu pada 28 Desember 2026. Namun untuk pokoknya, perseroan mengajukan perpanjangan jadwal pelunasan dari 28 Desember 2026 menjadi 28 Desember 2027, perubahan tingkat bunga, serta permohonan pengesampingan ketentuan rasio keuangan untuk tahun buku yang berakhir 31 Desember 2026 dan 31 Desember 2027. Usulan ini dibahas dalam Rapat Umum Pemegang Obligasi (RUPO) pertama pada 9 Desember 2026, dan jika kuorumnya tidak terpenuhi, perseroan akan menggelar RUPO kedua sesuai perjanjian perwaliamanatan dengan PT Bank Rakyat Indonesia (Persero) Tbk selaku wali amanat.",
+   "Apabila RUPO tidak menyetujui usulan perpanjangan tersebut, perseroan menyatakan akan menyampaikan rencana pelunasan pokok Seri B kepada bursa sebelum tanggal jatuh tempo. Hasil RUPO sendiri belum tercantum dalam dokumen ini dan rencananya disampaikan terpisah kepada bursa dan masyarakat. Sebagai konteks, Obligasi I BUMA Tahun 2023 diterbitkan dalam tiga seri senilai total hingga Rp1,5 triliun, dengan Seri A senilai Rp321,91 miliar sudah jatuh tempo pada 8 Januari 2025, sementara Seri C senilai Rp13,14 miliar baru jatuh tempo pada 28 Desember 2028."
+  ],
+  "fotoAdegan": "Heavy mining trucks hauling coal at an open-pit mine, dust rising under harsh midday sun",
+  "takeaway": "Laporan ini condong negatif bagi emiten BOLD, karena penerbit obligasinya, BUMA, tidak langsung melunasi seluruh pokok Rp200,57 miliar yang jatuh tempo hari ini dan malah meminta pemegang obligasi menyetujui perpanjangan setahun ke 2027, lengkap dengan pelonggaran rasio keuangan. Yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar tersedia untuk membayar kewajiban, karena bunga tetap dibayar sesuai jadwal tapi pokok yang jauh lebih besar perlu ditunda. Permintaan pengesampingan rasio keuangan (financial covenant), yaitu syarat kesehatan keuangan yang biasanya disepakati dengan wali amanat, juga perlu dicermati karena perusahaan meminta kelonggaran itu untuk dua tahun buku sekaligus, pertanda rasionya diperkirakan mendekati atau melewati batas yang disepakati. Yang perlu dipantau selanjutnya adalah hasil Rapat Umum Pemegang Obligasi yang digelar 9 Desember 2026, sebab dokumen ini belum memuat keputusannya, serta apakah tanggal pelunasan pokok baru pada 28 Desember 2027 benar-benar disetujui atau perusahaan harus mencari jalan lain sebelum tenggat hari ini.",
+  "sentimen": "negatif",
+  "peristiwa": "obligasi",
+  "judulIdx": "Pengumuman Jatuh Tempo Obligasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-09",
+    "acara": "RUPO pertama bahas perpanjangan pokok, bunga, dan rasio keuangan"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Jatuh tempo pokok dan pembayaran bunga ke-12 Obligasi BOLD01B"
+   },
+   {
+    "tanggal": "2027-12-28",
+    "acara": "Target tanggal pelunasan pokok baru jika perpanjangan disetujui"
+   }
+  ]
+ },
+ {
   "slug": "pemerintah-jawab-kritik-ekonomi-klaim-tumbuh-5-47-persen",
   "category": "Makroekonomi",
   "title": "Pemerintah Jawab Kritik Ekonomi, Klaim Tumbuh [5,47] Persen",
@@ -15152,8 +15221,8 @@ var ARTICLES = [
  {
   "slug": "ocap-proses-go-private-ekuitas-negatif-rp302-8-miliar",
   "category": "Aksi Korporasi",
-  "title": "OCAP Proses [Go Private], Ekuitas Negatif Rp302,8 Miliar",
-  "deck": "Materi public expose tahunan OCAP mengungkap rugi bersih Rp25,34 miliar per September 2026 dan proses perubahan status dari perusahaan terbuka menjadi tertutup.",
+  "title": "Public Expose OCAP 28 Desember: [Nihil Peserta] di Tengah Go Private",
+  "deck": "Public expose tahunan OCAP digelar 28 Desember 2026 secara daring tanpa satu pun peserta publik, sementara proses perubahan status dari terbuka menjadi tertutup masih berjalan.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Desember 2026",
   "isoDate": "2026-12-15T15:26:15",
@@ -15162,20 +15231,30 @@ var ARTICLES = [
   "emiten": "OCAP",
   "tags": [
    "OCAP",
-   "Onix Capital",
+   "Public Expose",
    "Go Private",
    "Ekuitas Negatif"
   ],
   "body": [
-   "PT Onix Capital Tbk (OCAP) menyampaikan materi public expose tahunan 2026 yang memperlihatkan Perseroan tidak mencatat pendapatan usaha sama sekali sejak 2024 hingga September 2026. Penyebabnya adalah suspensi anak usaha Perseroan, PT Onix Sekuritas, yang selama ini menjadi sumber pendapatan utama grup. Akibatnya, rugi bersih OCAP terus berlanjut, yaitu Rp12,46 miliar pada 2024, membengkak jadi Rp29,31 miliar sepanjang 2025, dan sudah mencapai Rp25,34 miliar hanya dalam sembilan bulan pertama 2026.",
-   "Dari sisi neraca, total utang OCAP per September 2026 tercatat Rp308,93 miliar, jauh melampaui total asetnya yang cuma Rp6,08 miliar, sehingga modal atau ekuitas perusahaan sudah minus sekitar Rp302,8 miliar. Kondisi ini memburuk dibanding akhir 2025, saat total utang Rp286,95 miliar berbanding total aset Rp9,43 miliar, dan akhir 2024 ketika total utang Rp251,43 miliar berbanding total aset Rp3,27 miliar. Salah satu pendorong rugi adalah utang subordinasi dalam dolar Amerika Serikat senilai US$4,5 juta yang nilainya di laporan keuangan membengkak karena kurs naik dari Rp16.782 menjadi Rp17.998 per dolar, ditambah utang serupa dalam dolar Singapura sebesar SGD6,9 juta yang kursnya naik dari Rp13.068,57 menjadi Rp14.072,48. Kombinasi ini membuat rugi selisih kurs yang belum terealisasi mencapai Rp20,2 miliar hingga September 2026, setelah Rp20,68 miliar sepanjang 2025 dan Rp6,41 miliar pada 2024.",
-   "Dalam materi yang sama, Perseroan menyebut sepanjang 2026 sedang berproses mengubah status dari perusahaan terbuka menjadi perusahaan tertutup, dengan berkoordinasi bersama Otoritas Jasa Keuangan, Kustodian Sentral Efek Indonesia, Balai Harta Peninggalan, dan Bursa Efek Indonesia. Sebagai upaya mengatasi kendala dan memperbaiki kinerja, manajemen mengaku melakukan efisiensi biaya, yang antara lain terlihat dari turunnya beban usaha anak perusahaan. Dokumen ini ditandatangani secara elektronik oleh Mauritius Ray selaku Corporate Secretary OCAP, merujuk pada surat sebelumnya bernomor 66/CS-OCAP/XII/2026 tanggal 10 Desember 2026 soal rencana penyelenggaraan public expose tahunan."
+   "PT Onix Capital Tbk (OCAP) menggelar public expose tahunan 2026 pada Senin, 28 Desember 2026, secara daring melalui Microsoft Teams. Acara ini dipimpin oleh Direktur Utama Tjie Ping Astono Setiadi dan Direktur yang merangkap Corporate Secretary, Mauritius Ray. Menurut laporan resmi yang disampaikan Perseroan, tidak ada satu pun peserta dari luar manajemen dan karyawan yang hadir. Dalam paparan itu, manajemen tetap mengonfirmasi bahwa Perseroan sedang menyelesaikan proses perubahan status dari perusahaan terbuka menjadi perusahaan tertutup, alias go private.",
+   "Materi yang dipaparkan mengulang kembali kondisi keuangan yang sebelumnya sudah diumumkan. OCAP tidak mencatat pendapatan usaha sama sekali sejak 2024 karena anak usahanya, PT Onix Sekuritas, yang selama ini menjadi sumber pendapatan utama grup, masih disuspensi. Akibatnya Perseroan terus merugi: Rp12,46 miliar pada 2024, membengkak menjadi Rp29,31 miliar sepanjang 2025, dan sudah Rp25,34 miliar hanya dalam sembilan bulan pertama 2026.",
+   "Dari sisi neraca, kondisi permodalan Perseroan juga masih seburuk yang pernah dilaporkan. Per September 2026, total utang OCAP mencapai Rp308,93 miliar sementara total asetnya cuma Rp6,08 miliar, sehingga modal atau ekuitas perusahaan sudah minus sekitar Rp302,8 miliar, lebih buruk dibanding akhir 2025 (utang Rp286,95 miliar berbanding aset Rp9,43 miliar) dan akhir 2024 (utang Rp251,43 miliar berbanding aset Rp3,27 miliar). Sebagian rugi berasal dari utang dalam dolar Amerika Serikat senilai US$4,5 juta dan dolar Singapura SGD6,9 juta yang nilainya di pembukuan ikut membengkak begitu kurs rupiah melemah terhadap keduanya.",
+   "Soal proses go private sendiri, laporan terbaru ini belum menyebutkan tenggat waktu baru. Perseroan hanya menegaskan proses itu masih berkoordinasi dengan Otoritas Jasa Keuangan, Kustodian Sentral Efek Indonesia, Balai Harta Peninggalan, dan Bursa Efek Indonesia, seperti yang sudah disampaikan pada materi public expose dua pekan sebelumnya."
   ],
   "fotoAdegan": "Empty brokerage trading floor with rows of idle computer terminals and chairs, dim fluorescent lighting, afternoon light through blinds",
-  "takeaway": "Laporan ini NEGATIF bagi pemegang saham publik OCAP karena sumber pendapatan utama grup, Onix Sekuritas, sudah disuspensi hampir tiga tahun tanpa tanda pemulihan, sementara rugi terus berlanjut setiap periode. Yang paling perlu diperhatikan adalah ekuitas, yaitu selisih antara semua aset dan semua utang perusahaan, karena di situlah masalahnya paling terlihat: per September 2026 utang OCAP mencapai Rp308,9 miliar sementara asetnya cuma Rp6,08 miliar, sehingga ekuitasnya sudah minus sekitar Rp302,8 miliar, lebih buruk dari tahun-tahun sebelumnya. Sebagian rugi juga berasal dari utang dalam dolar AS dan dolar Singapura yang nilainya di pembukuan ikut naik begitu kurs rupiah melemah terhadap keduanya, meski ini baru rugi di atas kertas selama utangnya belum dibayar. Yang perlu dipantau selanjutnya adalah kelanjutan rencana OCAP mengubah status dari perusahaan terbuka menjadi tertutup, yang menurut dokumen ini masih dikoordinasikan dengan OJK, KSEI, Balai Harta Peninggalan, dan BEI tanpa tenggat waktu yang disebutkan Perseroan.",
+  "takeaway": "Laporan ini tetap NEGATIF bagi pemegang saham publik OCAP karena tidak ada perbaikan fundamental apa pun sejak materi public expose diumumkan dua pekan lalu, dan justru nihilnya peserta publik yang hadir menunjukkan betapa rendahnya perhatian pemegang saham di tengah proses yang akan menghapus status terbuka mereka. Pos yang paling relevan dicermati tetap ekuitas, yaitu selisih antara seluruh aset dan seluruh utang perusahaan, karena di situlah kerusakannya paling nyata: minus Rp302,8 miliar per September 2026, memburuk dari periode-periode sebelumnya, dan menandakan Perseroan secara teknis sudah tidak punya modal yang tersisa untuk menyerap kerugian lebih lanjut. Yang perlu dipantau selanjutnya adalah kelanjutan proses perubahan status dari perusahaan terbuka menjadi tertutup, yang menurut laporan ini masih dikoordinasikan dengan OJK, KSEI, Balai Harta Peninggalan, dan BEI tanpa tenggat waktu yang disebutkan Perseroan.",
   "sentimen": "negatif",
   "peristiwa": "public-expose",
-  "judulIdx": "Penyampaian Materi Public Expose - Tahunan"
+  "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T11:53:11",
+    "ringkas": "Public expose tahunan OCAP digelar 28 Desember 2026 tanpa dihadiri satu pun peserta publik, sementara proses go private masih berjalan.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_OCAP_E003_017b1bef-5917-42d8-a966-3cc36499de90-20261228115313.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T11:53:11"
  },
  {
   "slug": "bulog-kirim-1-920-ton-beras-ke-papua-pegunungan-pascakerusuhan",
@@ -16749,8 +16828,8 @@ var ARTICLES = [
  {
   "slug": "public-expose-soss-22-desember-rugi-bersih-2025-rp25-miliar",
   "category": "Aksi Korporasi",
-  "title": "Public Expose SOSS 22 Desember: [Rugi] Bersih 2025 Rp25 Miliar",
-  "deck": "Materi Public Expose ALSOK Indonesia (SOSS) ungkap pendapatan naik 8,9% tapi laba bersih berbalik rugi Rp25 miliar; acara digelar 22 Desember 2026.",
+  "title": "Public Expose SOSS 22 Desember: [Rampung], 44 Investor Hadir",
+  "deck": "Public Expose tahunan SOSS rampung digelar 22 Desember 2026 dengan 44 peserta hadir; manajemen tegaskan rugi bersih 2025 Rp25 miliar terkait perubahan metode akrual pesangon.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "14 Desember 2026",
   "isoDate": "2026-12-14T17:17:35",
@@ -16760,17 +16839,18 @@ var ARTICLES = [
   "tags": [
    "SOSS",
    "Public Expose",
-   "Laporan Keuangan",
-   "ALSOK Indonesia"
+   "ALSOK Indonesia",
+   "Rugi Bersih"
   ],
   "body": [
-   "PT ALSOK Indonesia Services Tbk (SOSS), lewat surat bernomor S.052/XII/2026/CORPSEC tertanggal 14 Desember 2026 yang ditandatangani Presiden Direktur Yoshinobu Nagao, menyerahkan ke Bursa Efek Indonesia materi Paparan Publik Tahunan untuk tahun buku 2025. Paparan ini akan disampaikan secara daring lewat Microsoft Teams pada Selasa, 22 Desember 2026 pukul 14.30 WIB, menindaklanjuti surat rencana penyelenggaraan yang sudah disampaikan Perseroan pada 8 Desember 2026.",
-   "Materi tersebut memuat laporan keuangan auditan Perseroan untuk tahun buku 2025 atau periode 1 Januari sampai 31 Desember 2025. Pendapatan bersih naik 8,9 persen menjadi Rp2,04 triliun dari Rp1,87 triliun pada 2024, kenaikan sekitar Rp166,1 miliar yang menurut Perseroan berasal dari klien dan proyek baru. Namun laba bersih justru berbalik menjadi rugi Rp24,97 miliar, dari sebelumnya untung Rp12,26 miliar pada 2024, penurunan sekitar Rp37,23 miliar atau 304 persen, yang menurut dokumen dipicu oleh revisi metode perhitungan akrual pesangon karyawan. Dari sisi neraca, total aset naik tipis 2,9 persen menjadi Rp467,28 miliar, sementara total liabilitas melonjak 25,6 persen menjadi Rp194,26 miliar dan ekuitas turun 8,8 persen menjadi Rp273,02 miliar dari sebelumnya Rp299,33 miliar.",
-   "Materi presentasi juga merunut aksi korporasi yang menyertai perubahan nama Perseroan dari PT Shield On Service Tbk. RUPSLB pada 22 Desember 2025 menyetujui rencana penggabungan usaha dengan PT ALSOK BASS Indonesia Security Services, yang baru efektif berlaku pada 1 April 2026. Selanjutnya, RUPSLB 22 Mei 2026 menyetujui penggunaan nama baru menjadi PT ALSOK Indonesia Services Tbk sekaligus perubahan susunan Direksi dan Dewan Komisaris. Perseroan kini dipimpin Presiden Direktur Yoshinobu Nagao bersama tiga direktur lain, diawasi lima komisaris termasuk dua komisaris independen, dengan lebih dari 20.000 pekerja yang tersebar di kantor pusat Jakarta dan 14 kantor cabang di seluruh Indonesia."
+   "PT ALSOK Indonesia Services Tbk (SOSS) melaporkan ke Bursa Efek Indonesia bahwa Public Expose Tahunan 2025 yang dijadwalkan sebelumnya telah rampung digelar pada Selasa, 22 Desember 2026 pukul 14.30 sampai 15.00 WIB secara daring lewat Microsoft Teams. Lewat surat bernomor S.054/XII/2026/CORPSEC tertanggal 28 Desember 2026, Perseroan menyebut acara itu dihadiri 44 peserta di luar jajaran manajemen dan karyawan. Acara dibuka dan dipandu oleh Sekretaris Perusahaan Putri Helliyanti, dengan pemaparan kinerja disampaikan langsung oleh Direktur Utama Yoshinobu Nagao, didampingi dua direktur lain, Akira Kawamura dan Jun Taguchi.",
+   "Dalam sesi tanya jawab, dua peserta mengajukan pertanyaan. Selvi Octavia Dwi Putri menanyakan manfaat konkret yang sudah terealisasi dari penggabungan usaha dengan PT ALSOK BASS Indonesia Security Services yang efektif sejak 1 April 2026. Manajemen menjawab bahwa penggabungan itu memperkuat kemampuan Perseroan menawarkan jasa tenaga keamanan sekaligus perangkat keamanan dalam satu solusi, demi efisiensi operasional dan perluasan pasar, tanpa menyebut angka pendapatan atau penghematan biaya yang sudah didapat. Peserta lain, Ajeng Ruvianita Retnoningrum, meminta contoh layanan terintegrasi Perseroan; manajemen mencontohkan klien perbankan yang mendapat layanan keamanan sekaligus pemeliharaan sistem dari satu penyedia.",
+   "Materi yang dipaparkan dalam acara itu masih berisi laporan keuangan auditan tahun buku 2025 yang sama dengan yang sebelumnya diserahkan ke bursa. Pendapatan bersih Perseroan naik 8,9 persen menjadi Rp2,04 triliun dari Rp1,87 triliun pada 2024, tetapi laba bersih berbalik menjadi rugi Rp24,98 miliar dari untung Rp12,26 miliar setahun sebelumnya, yang menurut Perseroan dipicu perubahan metode perhitungan akrual pesangon karyawan. Total aset naik 2,9 persen menjadi Rp467,28 miliar, liabilitas melonjak 25,6 persen menjadi Rp194,26 miliar, sementara ekuitas turun 8,8 persen menjadi Rp273,02 miliar.",
+   "Perseroan, yang sebelumnya bernama PT Shield On Service Tbk dan tercatat di bursa sejak 6 November 2018, berganti nama menjadi PT ALSOK Indonesia Services Tbk setelah RUPSLB 22 Mei 2026 menyetujui nama baru itu sekaligus perubahan susunan direksi dan komisaris, menyusul persetujuan RUPSLB 22 Desember 2025 atas rencana penggabungan usaha dengan ALSOK BASS. Perseroan kini mengoperasikan lini bisnis keamanan, manajemen fasilitas terintegrasi, hingga layanan kebersihan dengan dukungan lebih dari 20.000 personel di 14 kantor cabang."
   ],
   "fotoAdegan": "Uniformed security guards checking an access gate at a corporate office building lobby in Jakarta, daylight filtering through glass doors.",
-  "takeaway": "Laporan ini condong negatif bagi emiten karena di balik kenaikan pendapatan 8,9 persen, laba bersih justru berbalik jadi rugi Rp24,97 miliar dari untung Rp12,26 miliar setahun sebelumnya, dan ekuitas Perseroan ikut tergerus 8,8 persen menjadi Rp273,02 miliar. Yang tersentuh di sini adalah laba bersih, yakni selisih pendapatan dikurangi semua beban yang jadi ukuran paling dasar untung atau ruginya bisnis, serta ekuitas, yaitu kekayaan bersih perusahaan setelah dikurangi utang yang berfungsi sebagai bantalan kalau rugi berlanjut. Liabilitas atau total utang Perseroan juga naik jauh lebih cepat, 25,6 persen, dibanding kenaikan aset yang cuma 2,9 persen, tanda beban kewajiban membesar lebih dulu ketimbang hartanya. Perseroan sendiri mengaitkan kerugian ini dengan perubahan metode pencatatan akrual pesangon karyawan, bukan kas yang benar-benar keluar, sehingga perlu dilihat apakah ini koreksi akuntansi satu kali atau cermin dari beban operasional yang memang membengkak. Yang perlu dipantau berikutnya adalah penjelasan manajemen dalam sesi Public Expose pada 22 Desember 2026, termasuk tanya jawab investor soal dampak lanjutan penggabungan usaha dengan ALSOK BASS terhadap kinerja 2026.",
-  "sentimen": "negatif",
+  "takeaway": "Laporan hasil Public Expose ini sendiri bersifat netral bagi penilaian SOSS: isinya hanya konfirmasi administratif bahwa acara yang sudah dijadwalkan benar terlaksana, dengan 44 peserta hadir, dan tidak ada angka keuangan baru yang mengubah gambaran rugi bersih Rp24,98 miliar tahun 2025 yang sudah lebih dulu diumumkan. Yang menarik justru di sesi tanya jawab: ketika investor menanyakan manfaat konkret dari penggabungan usaha dengan ALSOK BASS yang sudah efektif sejak April 2026, jawaban manajemen masih berupa klaim kualitatif soal efisiensi dan perluasan pasar, tanpa data pendapatan atau penghematan biaya yang bisa diukur pemegang saham. Ini penting karena laba bersih dan ekuitas Perseroan sudah tertekan akibat beban akrual pesangon, sehingga investor berharap sinergi merger bisa jadi penyeimbang di laporan mendatang. Yang perlu dipantau berikutnya adalah laporan keuangan tahun buku 2026, periode pertama yang mencakup penggabungan usaha secara penuh, untuk melihat apakah klaim sinergi tersebut akhirnya tercermin dalam angka pendapatan atau laba.",
+  "sentimen": "netral",
   "peristiwa": "public-expose",
   "judulIdx": "Penyampaian Materi Public Expose - Tahunan",
   "jadwal": [
@@ -16778,7 +16858,16 @@ var ARTICLES = [
     "tanggal": "2026-12-22",
     "acara": "Public Expose tahunan daring via Microsoft Teams pukul 14.30 WIB"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T12:47:00",
+    "ringkas": "Public Expose SOSS rampung digelar 22 Desember 2026 dengan 44 peserta; manajemen jawab soal manfaat merger ALSOK BASS tanpa angka konkret.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SOSS_E003_10bf051d-4e5c-4f2f-ac41-9133f3d67a13-20261228124702.pdf",
+    "judulIdx": "Laporan Hasil Public Expose - Tahunan"
+   }
+  ],
+  "diperbarui": "2026-12-28T12:47:00"
  },
  {
   "slug": "reli-reliance-capital-jual-4-17-juta-saham-hak-suara-84-21",
@@ -26457,8 +26546,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-smcb-14-januari-2027-delisting-dan-go-private-dimintakan",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB SMCB 14 Januari 2027: [Pemanggilan] Resmi Terbit, 3 Agenda",
-  "deck": "Pemanggilan resmi RUPSLB SMCB terbit 23 Desember 2026 dengan tiga agenda: go private dan delisting, perubahan anggaran dasar, serta pergantian direksi dan komisaris.",
+  "title": "RUPSLB SMCB 14 Januari 2027: [Go Private], Pengurus Lama Diumumkan",
+  "deck": "Bahan RUPSLB SMCB terbit 28 Desember 2026, memuat susunan lengkap direksi dan komisaris saat ini yang bisa diganti lewat agenda ketiga rapat 14 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "8 Desember 2026",
   "isoDate": "2026-12-08T10:16:25",
@@ -26468,16 +26557,17 @@ var ARTICLES = [
   "tags": [
    "SMCB",
    "RUPSLB",
-   "Go Private",
-   "Delisting"
+   "go private",
+   "delisting"
   ],
   "body": [
-   "Pemanggilan resmi RUPSLB terbit hari ini, 23 Desember 2026, memuat tiga agenda resmi untuk RUPSLB 14 Januari 2027: (1) persetujuan go private, delisting, dan pembelian kembali saham publik, agenda yang hanya membutuhkan suara pemegang saham independen; (2) persetujuan perubahan seluruh anggaran dasar Perseroan menjadi perusahaan tertutup, yang baru dibahas kalau agenda pertama disetujui; dan (3) persetujuan perubahan pengurus Perseroan, yakni pergantian anggota direksi dan/atau dewan komisaris. Pemegang saham yang ingin memberi kuasa secara fisik harus mengirim surat kuasa asli ke Biro Administrasi Efek, PT Datindo Entrycom, paling lambat 11 Januari 2027 pukul 10.00 WIB.",
-   "Latar dari pengumuman sebelumnya tetap berlaku: RUPSLB digelar Kamis, 14 Januari 2027 pukul 14.00 WIB di Pandawa Ballroom, RA Suites Simatupang, Jakarta Selatan, serta lewat konferensi video. Daftar pemegang saham yang berhak hadir ditetapkan pada penutupan perdagangan 22 Desember 2026. Perdagangan saham SMCB di BEI sudah disuspensi sejak 31 Januari 2025 karena jumlah saham beredar di publik (free float) di bawah syarat minimum, dan jika suspensi itu genap 24 bulan pada 31 Januari 2027, BEI berwenang mendelisting paksa saham SMCB tanpa menunggu hasil RUPSLB.",
-   "Perseroan menjelaskan dalam pemanggilan ini bahwa rencana go private akan dijalankan sesuai Pasal 16 ayat 1 huruf a POJK Nomor 45 Tahun 2024, dan persetujuan atas agenda go private otomatis berlaku juga sebagai persetujuan pembelian kembali saham, sehingga buyback tidak perlu persetujuan terpisah. Syarat kuorum agenda go private adalah kehadiran pemegang saham independen pemilik lebih dari separuh suara independen, sedangkan agenda perubahan anggaran dasar mensyaratkan kuorum lebih tinggi, yakni dua pertiga dari seluruh saham berhak suara. Jika agenda go private ditolak, Perseroan baru bisa mengajukan rencana serupa paling cepat 12 bulan kemudian."
+   "Bahan rapat dan tata tertib RUPSLB SMCB terbit 28 Desember 2026, sebagai pelengkap pemanggilan resmi yang sudah lebih dulu diumumkan. Dokumen ini untuk pertama kalinya memuat susunan lengkap pengurus Perseroan saat ini, yang menjadi dasar agenda ketiga RUPSLB soal pergantian pengurus. Dewan komisaris saat ini terdiri dari Daniel Tumpal S. Simanjuntak sebagai komisaris utama, Agnes Marcellina Tjhin dan Husnedi sebagai komisaris independen, serta Prasetyo Suharto dan Shinji Fukami sebagai komisaris. Direksi saat ini terdiri dari Rizki Kresno Edhie Hambali sebagai direktur utama, serta Asruddin, Edi Sarwono, dan Yasuhide Abe sebagai direktur.",
+   "Dokumen ini juga merinci syarat sah tiap agenda. Agenda pertama soal go private, delisting, dan pembelian kembali saham sah jika dihadiri pemegang saham independen pemilik lebih dari separuh suara independen. Agenda kedua soal perubahan anggaran dasar butuh kuorum lebih berat, yakni kehadiran pemegang saham yang mewakili sedikitnya dua pertiga dari seluruh saham berhak suara. Agenda ketiga soal pergantian pengurus cukup disahkan oleh kehadiran pemegang saham pemilik lebih dari separuh suara. Pemegang saham yang ingin memberi kuasa lewat sistem elektronik eASY.KSEI bisa melakukannya sejak pemanggilan ini terbit sampai pukul 12.00 WIB pada satu hari kerja sebelum rapat, sementara kuasa fisik tetap harus sudah diterima Biro Administrasi Efek, PT Datindo Entrycom, paling lambat 11 Januari 2027 pukul 10.00 WIB.",
+   "Latar dari pengumuman sebelumnya tetap berlaku. RUPSLB digelar Kamis, 14 Januari 2027 pukul 14.00 WIB di Pandawa Ballroom, RA Suites Simatupang, Jakarta Selatan, serta lewat konferensi video, dengan tiga agenda resmi: persetujuan go private dan delisting, perubahan anggaran dasar, dan pergantian pengurus. Daftar pemegang saham yang berhak hadir ditetapkan pada penutupan perdagangan 22 Desember 2026. Perdagangan saham SMCB di BEI sudah disuspensi sejak 31 Januari 2025 karena jumlah saham beredar di publik (free float) di bawah syarat minimum, dan jika suspensi itu genap 24 bulan pada 31 Januari 2027, BEI berwenang mendelisting paksa saham SMCB tanpa menunggu hasil RUPSLB.",
+   "Perseroan menegaskan kembali bahwa persetujuan atas agenda go private otomatis berlaku juga sebagai persetujuan pembelian kembali saham, sehingga buyback tidak perlu persetujuan terpisah, sesuai Pasal 35 ayat 1 POJK Nomor 45 Tahun 2024. Jika agenda go private ditolak pemegang saham independen, Perseroan baru bisa mengajukan rencana serupa paling cepat 12 bulan kemudian. Agenda perubahan anggaran dasar juga baru dibahas kalau agenda go private disetujui lebih dulu."
   ],
   "fotoAdegan": "Workers in hard hats walking past tall cement silos and loading trucks at an industrial plant, early morning haze",
-  "takeaway": "Pemanggilan resmi ini tetap condong negatif bagi pemegang saham publik SMCB, karena intinya tidak berubah dari pengumuman sebelumnya: Perseroan tetap mengajukan go private, delisting, dan pembelian kembali seluruh saham publik, dan kali ini menambah agenda baru persetujuan perubahan pengurus direksi dan komisaris yang bisa mengganti siapa yang mengendalikan Perseroan setelah go private. Yang tersentuh adalah struktur permodalan dan jumlah saham beredar: dokumen ini juga menetapkan syarat kuorum tiap agenda, dengan agenda perubahan anggaran dasar membutuhkan kehadiran dua pertiga dari seluruh saham berhak suara, jauh lebih berat dibanding agenda go private sendiri, sehingga partisipasi pemegang saham yang rendah bisa membuat sebagian agenda gagal disahkan meski agenda utamanya lolos. Yang perlu dipantau berikutnya adalah tenggat penyerahan surat kuasa fisik ke Biro Administrasi Efek pada 11 Januari 2027 pukul 10.00 WIB bagi pemegang saham yang tidak memakai sistem elektronik, serta hasil pemungutan suara di RUPSLB pada 14 Januari 2027 itu sendiri, karena kuorum yang ketat untuk agenda perubahan anggaran dasar bisa menjadi penentu apakah proses go private berjalan mulus atau tersendat.",
+  "takeaway": "Bahan rapat ini tetap condong negatif bagi pemegang saham publik SMCB, karena rencana go private, delisting, dan pembelian kembali seluruh saham publik tidak berubah, hanya ditambah rincian teknis pelaksanaan rapat dan daftar pengurus yang jadi taruhan di agenda ketiga. Yang tersentuh adalah struktur permodalan dan jumlah saham beredar, karena pembelian kembali saham berarti Perseroan memakai kasnya untuk menyerap seluruh saham milik publik, sehingga setelah go private praktis tidak ada lagi saham SMCB yang diperdagangkan di luar pengendali. Daftar pengurus yang diumumkan juga penting karena agenda ketiga memberi RUPSLB wewenang mengganti direksi dan komisaris ini begitu kuorumnya terpenuhi. Yang perlu dipantau berikutnya adalah tenggat kuasa fisik ke Biro Administrasi Efek pada 11 Januari 2027 pukul 10.00 WIB, serta hasil pemungutan suara di RUPSLB pada 14 Januari 2027, mengingat kuorum dua pertiga untuk agenda perubahan anggaran dasar jauh lebih berat dibanding agenda go private sendiri.",
   "sentimen": "negatif",
   "peristiwa": "rups",
   "judulIdx": "Pengumuman RUPS",
@@ -26485,6 +26575,10 @@ var ARTICLES = [
    {
     "tanggal": "2026-12-23",
     "acara": "Pemanggilan resmi RUPSLB SMCB diumumkan ke publik"
+   },
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Bahan rapat dan tata tertib RUPSLB SMCB terbit"
    },
    {
     "tanggal": "2027-01-11",
@@ -26513,9 +26607,15 @@ var ARTICLES = [
     "ringkas": "Pemanggilan resmi RUPSLB SMCB terbit 23 Desember 2026, menambah agenda pergantian pengurus dan tenggat kuasa 11 Januari 2027.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_SMCB_E002_206d5f7e-95ff-429b-be89-9eaec07c33b5-20261223103631.pdf",
     "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen"
+   },
+   {
+    "tanggal": "2026-12-28T13:28:35",
+    "ringkas": "Bahan rapat dan tata tertib RUPSLB SMCB terbit, memuat susunan lengkap direksi dan komisaris yang berpotensi diganti di agenda ketiga.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_SMCB_E002_6eef2c0b-9588-455c-a444-957d6fd98092-20261228132837.pdf",
+    "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa dan Independen (KOREKSI)"
    }
   ],
-  "diperbarui": "2026-12-23T10:36:29"
+  "diperbarui": "2026-12-28T13:28:35"
  },
  {
   "slug": "bank-bjb-dan-basarnas-jalin-kerja-sama-layanan-keuangan",

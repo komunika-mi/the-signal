@@ -5,6 +5,38 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "tbms-tanggapi-permintaan-bursa-tak-ada-info-material",
+  "category": "Aksi Korporasi",
+  "title": "TBMS Tanggapi Permintaan Bursa: [Tak Ada Info Material]",
+  "deck": "TBMS menyatakan tidak ada informasi material maupun rencana aksi korporasi yang mendasari volatilitas harga sahamnya, menjawab surat Bursa Efek Indonesia tanggal 22 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TBMS",
+   "volatilitas saham",
+   "keterbukaan informasi",
+   "BEI"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TBMS_E023A_ecd46cbb-484d-4ca7-8253-b225b594d4a3-20261228131027.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "obligasi-bold01b-jatuh-tempo-perpanjangan-pokok-diajukan-ke-rupo",
+  "category": "Aksi Korporasi",
+  "title": "Obligasi BOLD01B Jatuh Tempo: [Perpanjangan] Pokok Diajukan ke RUPO",
+  "deck": "Pokok Obligasi BOLD01B senilai Rp200,57 miliar jatuh tempo 28 Desember 2026, tapi BUMA mengajukan perpanjangan setahun ke 2027 lewat RUPO 9 Desember.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BOLD",
+   "obligasi",
+   "BUMA",
+   "RUPO"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BOLD_B012_e34bee64-2dc8-4271-b086-ef4d5bf046a0-20261228115938.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "pemerintah-jawab-kritik-ekonomi-klaim-tumbuh-5-47-persen",
   "category": "Makroekonomi",
   "title": "Pemerintah Jawab Kritik Ekonomi, Klaim Tumbuh [5,47] Persen",
@@ -6505,38 +6537,6 @@ var ARTICLES = [
    "Krakatau Steel"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_KRAS_E001_ba7705a3-18a4-49ca-8f59-8bf589606874-20261216164908.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-bpfi-tak-ada-informasi-material-di-balik-volatilitas-saham",
-  "category": "Aksi Korporasi",
-  "title": "UMA BPFI: [Tak Ada] Informasi Material di Balik Volatilitas Saham",
-  "deck": "Menjawab surat permintaan penjelasan Bursa soal volatilitas transaksi sahamnya, Woori Finance Indonesia (BPFI) menyatakan tidak ada informasi material yang belum diungkap, termasuk dari pemegang saham utamanya.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BPFI",
-   "Woori Finance Indonesia",
-   "Unusual Market Activity",
-   "keterbukaan informasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BPFI_E023A_335c833b-8905-4077-a22f-f3a55c5363e0-20261216164542.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "uma-cbre-harga-anjlok-22-78-pmhmetd-masih-menunggu-rupslb",
-  "category": "Aksi Korporasi",
-  "title": "UMA CBRE: Harga Anjlok 22,78%, [PMHMETD] Masih Menunggu RUPSLB",
-  "deck": "CBRE menjawab permintaan penjelasan BEI atas anjloknya harga saham 22,78% pada 7-11 Desember 2026, menegaskan tak ada info material baru dan rencana rights issue masih menunggu RUPSLB serta izin OJK.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "CBRE",
-   "UMA",
-   "PMHMETD",
-   "volatilitas saham"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_CBRE_E023A_d56e5f5c-d46e-479f-aca6-e67ad751f7ba-20261216164421.pdf",
   "sourceLabel": "IDX"
  }
 ];

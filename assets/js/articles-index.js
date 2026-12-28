@@ -5,6 +5,102 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
+  "category": "Aksi Korporasi",
+  "title": "[Transaksi Afiliasi] TOBA: Konversi Utang KBT Rp97 M jadi Saham EKB",
+  "deck": "KBT mengonversi utang Rp97 miliar jadi saham EKB dan suntik tunai Rp33,7 miliar, sementara RAB tetap jadi mitra dengan 39,9 persen saham EKB.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "KBT",
+   "EKB"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TOBA_E019_1d702585-0ba5-4172-af1c-8266059a03ae-20261228200350.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "pmthmetd-vico-28-desember-vins-terima-suntikan-rp9-95-miliar",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] VICO 28 Desember: VINS Terima Suntikan Rp9,95 Miliar",
+  "deck": "VICO menyuntik modal Rp9,95 miliar ke anak usaha asuransinya, VINS, melalui PMTHMETD Tahap II untuk memenuhi syarat ekuitas minimum OJK sebelum 31 Desember 2026.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "VICO",
+   "VINS",
+   "PMTHMETD",
+   "asuransi"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_VICO_E019_a47a68fb-bbbe-4cfc-bf89-4db32080cfb3-20261228194400.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "bnbr-jelaskan-pmthmetd-xiii-bakrie-power-setor-us-18-35-juta",
+  "category": "Aksi Korporasi",
+  "title": "BNBR Jelaskan [PMTHMETD] XIII: Bakrie Power Setor US$18,35 Juta",
+  "deck": "BNBR menjelaskan ke Bursa bahwa PMTHMETD XIII akan mendanai setoran US$18,35 juta Bakrie Power ke konsorsium proyek sampah jadi listrik Surabaya, dilusi saham 9,09%, pengendali tak berubah.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BNBR",
+   "PMTHMETD",
+   "Waste-to-Energy",
+   "Bakrie Power"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BNBR_E023A_7942b81d-5bde-4a6e-9566-35385141ed98-20261228191549.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "transaksi-afiliasi-bbtn-rp10-3-m-kontrak-renovasi-4-kcp-digital",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BBTN Rp10,3 M: [Kontrak] Renovasi 4 KCP Digital",
+  "deck": "BTN teken kontrak Rp10,328 miliar dengan PT Binayasa Putrabatara, pihak terafiliasi lewat Dana Pensiun BTN, untuk renovasi pembukaan 4 KCP Digital baru di Jakarta.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "BBTN",
+   "Transaksi Afiliasi",
+   "Bank Tabungan Negara",
+   "KCP Digital"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BBTN_E025A_a0f194ec-91d6-4db2-9036-085fc78495db-20261228183453.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "rupslb-isat-10-februari-2027-pemanggilan-resmi-12-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ISAT 10 Februari 2027: [Pemanggilan] Resmi 12 Januari",
+  "deck": "Indosat menjadwalkan RUPSLB pada 10 Februari 2027, pemanggilan resmi berisi agenda terbit 12 Januari 2027, batas usul agenda 5 Januari 2027.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "ISAT",
+   "RUPSLB",
+   "Indosat",
+   "RUPS"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ISAT_E001_9b6fcb2a-0e2a-4d92-9a3e-1b1561cbb144-20261228182518.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
+  "slug": "psat-jawab-bursa-pendapatan-turun-10-kontrak-kideco-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "PSAT Jawab Bursa: Pendapatan Turun 10%, Kontrak Kideco [Berakhir]",
+  "deck": "PSAT menjelaskan ke BEI penurunan pendapatan 10% menjadi Rp712,96 miliar, kontrak dengan Kideco Jaya Agung yang berakhir, dan piutang Rp6,27 miliar milik Gunbuster Nickel yang kini berstatus PKPU.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "tags": [
+   "PSAT",
+   "Pancaran Samudera Transport",
+   "Pelayaran",
+   "Permintaan Penjelasan Bursa"
+  ],
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PSAT_E023A_7064221c-0946-4d5e-9a9e-e95435a170a7-20261228181106.pdf",
+  "sourceLabel": "IDX"
+ },
+ {
   "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
   "category": "Makroekonomi",
   "title": "Ekonomi Batam Tumbuh [7,97%], Kalahkan Rata-Rata Nasional",
@@ -6441,103 +6537,6 @@ var ARTICLES = [
    "investasi strategis"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ERAA_E019_b336998f-a7c2-45c1-a84a-e96ab12651f3-20261216185922.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol",
-  "category": "Energi",
-  "title": "Hilirisasi Batu Bara RI [Diperluas] ke Metanol-Etanol",
-  "deck": "Pemerintah memperluas hilirisasi batu bara dari sekadar pengganti elpiji ke metanol dan etanol, dengan proyek Indonesia-Tiongkok senilai US$1,8 miliar sebagai salah satu buktinya.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/hilirisasi-batu-bara-ri-diperluas-ke-metanol-etanol.jpg",
-  "imageV": "mxq5fxrz",
-  "tags": [
-   "batu bara",
-   "hilirisasi",
-   "energi",
-   "coal-to-ethanol"
-  ],
-  "kreditFoto": "tvOneNews",
-  "sourceUrl": "https://www.tvonenews.com/ekonomi/484038-pemerintah-semakin-serius-garap-hilirisasi-perkuat-ketahanan-energi-nasional"
- },
- {
-  "slug": "bike-terima-pinjaman-pmj-15-desember-usai-dua-kali-tertunda",
-  "category": "Aksi Korporasi",
-  "title": "BIKE Terima [Pinjaman] PMJ 15 Desember, Usai Dua Kali Tertunda",
-  "deck": "BIKE menerima pinjaman dari PMJ pada 15 Desember 2026, merampungkan rencana utang berelasi yang sempat dua kali ditunda di RUPSLB sejak November.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "BIKE",
-   "pinjaman",
-   "PMJ",
-   "utang afiliasi"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_BIKE_E019_05b1f9fa-5e51-4838-9b45-0a9ec4a60cc6-20261216183944.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "public-expose-vrna-21-desember-laba-balik-untung-npf-naik-ke-3-94",
-  "category": "Aksi Korporasi",
-  "title": "Public Expose VRNA: Dividen 2026 Belum Diputuskan, [Hati-hati] 2027",
-  "deck": "Hasil public expose tahunan VRNA 21 Desember: manajemen belum memutuskan dividen untuk tahun buku 2026, memilih strategi pembiayaan hati-hati menghadapi 2027 di tengah NPF yang naik.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "VRNA",
-   "Public Expose",
-   "Dividen",
-   "NPF"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VRNA_E003_ba1d8cf4-f118-4dd1-a8f2-836abd23c2b1-20261216183852.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "mknt-koreksi-utang-usaha-ke-bursa-ekuitas-positif-rp11-6-m",
-  "category": "Aksi Korporasi",
-  "title": "MKNT Koreksi Utang Usaha ke Bursa: Ekuitas [Positif] Rp11,6 M",
-  "deck": "MKNT menjelaskan ke Bursa bahwa koreksi pencatatan utang usaha membuat ekuitasnya berbalik dari minus Rp6,44 miliar menjadi positif Rp11,59 miliar per 30 September 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "MKNT",
-   "Laporan Keuangan",
-   "Restatement",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_MKNT_E023A_06e48fe2-2db0-4a2a-8b9e-f91edf453ed3-20261216181914.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "rupsu-wika-sukuk-tahap-ii-2022-restrukturisasi-masuk-agenda",
-  "category": "Aksi Korporasi",
-  "title": "RUPSU WIKA Sukuk Tahap II 2022: [Restrukturisasi] Masuk Agenda",
-  "deck": "Ralat panggilan RUPSU Sukuk Mudharabah II WIKA Tahap II 2022 memperluas agenda rapat dengan usulan ubah jatuh tempo, nisbah bagi hasil, dan rasio keuangan.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk mudharabah",
-   "gagal bayar",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_29770a53-fffe-44bd-a4ce-3e9af5ff41c6-20261216180748.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "ralat-rupsu-wika-sukuk-iii-tahap-i-restrukturisasi-masuk-agenda",
-  "category": "Aksi Korporasi",
-  "title": "Ralat RUPSU WIKA Sukuk III Tahap I: [Restrukturisasi] Masuk Agenda",
-  "deck": "WIKA memperluas agenda rapat pemegang Sukuk Mudharabah III Tahap I 2022, kini mencakup usulan ubah jatuh tempo, bagi hasil, dan rasio keuangan, bukan sekadar penjelasan gagal bayar.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "WIKA",
-   "sukuk mudharabah",
-   "RUPSU",
-   "restrukturisasi utang"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_725f46ea-695b-433f-9cfc-178edc3f4171-20261216180526.pdf",
   "sourceLabel": "IDX"
  }
 ];

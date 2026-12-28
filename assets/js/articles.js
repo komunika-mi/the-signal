@@ -3,6 +3,225 @@
 // Dibuat otomatis - jangan diedit manual.
 var ARTICLES = [
  {
+  "slug": "transaksi-afiliasi-toba-konversi-utang-kbt-rp97-m-jadi-saham-ekb",
+  "category": "Aksi Korporasi",
+  "title": "[Transaksi Afiliasi] TOBA: Konversi Utang KBT Rp97 M jadi Saham EKB",
+  "deck": "KBT mengonversi utang Rp97 miliar jadi saham EKB dan suntik tunai Rp33,7 miliar, sementara RAB tetap jadi mitra dengan 39,9 persen saham EKB.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T20:03:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TOBA_E019_1d702585-0ba5-4172-af1c-8266059a03ae-20261228200350.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "TOBA",
+  "tags": [
+   "TOBA",
+   "transaksi afiliasi",
+   "KBT",
+   "EKB"
+  ],
+  "body": [
+   "PT TBS Energi Utama Tbk (TOBA) melaporkan ke Bursa Efek Indonesia bahwa dua perusahaan yang dikendalikannya, PT Karya Baru TBS (KBT) dan perusahaan patungan PT Energi Kreasi Bersama (EKB), menandatangani amendemen perjanjian fasilitas pinjaman sekaligus transaksi peningkatan modal pada 23 Desember 2026. Dalam amendemen itu, jatuh tempo pinjaman KBT kepada EKB yang semula lima tahun sejak 30 Juni 2023 diundur menjadi 31 Desember 2031 jika kondisi arus kas EKB memungkinkan, atau paling lambat 31 Desember 2035. Bunga pinjaman juga diubah dari tetap 10,95 persen per tahun menjadi mengambang, mengikuti suku bunga acuan pasar uang antar bank semalam ditambah margin 3,75 persen per tahun. Sisa pokok pinjaman pada tanggal laporan ini tercatat Rp26,1 miliar, setelah sebagian pinjaman dikonversi menjadi saham.",
+   "Sebagai bagian dari transaksi, EKB menerbitkan 191.148 lembar saham baru senilai Rp191,1 miliar. KBT mengambil 97.000 lembar lewat konversi piutang pinjamannya senilai Rp97 miliar, ditambah 33.736 lembar lagi lewat setoran tunai. Di sisi lain, mitra patungan PT Rekan Anak Bangsa (RAB) turut mengambil 45.000 lembar lewat konversi pinjamannya sendiri ke EKB dan 15.412 lembar secara tunai. Setelah transaksi ini, modal disetor EKB menjadi Rp348,1 miliar, dengan KBT menguasai 60,10 persen saham dan RAB 39,90 persen.",
+   "Nilai transaksi tercatat Rp130,7 miliar, di bawah ambang 20 persen ekuitas TOBA sehingga tidak masuk kategori transaksi material menurut POJK 17/2020. Transaksi ini tergolong transaksi afiliasi karena KBT dan EKB sama-sama perusahaan terkendali TOBA, namun manajemen menyatakan tidak ada benturan kepentingan di dalamnya. Kewajaran transaksi dinilai oleh KJPP Kusnanto & Rekan lewat dua laporan penilaian bertanggal 21 dan 23 Desember 2026."
+  ],
+  "fotoAdegan": "Wide shot of an open-pit coal mine with excavators loading haul trucks under an overcast tropical sky",
+  "takeaway": "Laporan ini netral bagi TOBA karena transaksinya berputar di dalam grup sendiri, antara dua perusahaan yang sama-sama dikendalikan TOBA, dan nilainya cuma Rp130,7 miliar, jauh di bawah ambang 20 persen ekuitas yang bikin sebuah transaksi dianggap material. Yang tersentuh adalah struktur modal dan utang EKB, perusahaan patungan TOBA lewat KBT: utang Rp97 miliar yang tadinya piutang KBT kini berubah jadi saham, sehingga beban utang EKB berkurang tapi genggaman KBT di EKB justru naik jadi 60,10 persen, sedangkan mitra patungan RAB tetap menyuntik dana segar lewat rute yang sama. Perpanjangan jatuh tempo pinjaman dari target 2028 menjadi paling cepat akhir 2031, serta pergantian bunga tetap jadi bunga mengambang, berarti EKB punya waktu lebih longgar membayar tapi beban bunganya kini ikut naik turun mengikuti kondisi pasar uang. Yang perlu dipantau berikutnya adalah perkembangan arus kas EKB menjelang 31 Desember 2031, sebab dokumen ini sendiri menyebut pelunasan lebih cepat itu baru akan terjadi jika arus kasnya memungkinkan, kalau tidak baru jatuh tempo penuh di akhir 2035.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya Informasi atau Fakta Material Lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2031-12-31",
+    "acara": "Target pelunasan pinjaman KBT ke EKB jika arus kas memungkinkan"
+   },
+   {
+    "tanggal": "2035-12-31",
+    "acara": "Batas akhir pelunasan pinjaman KBT ke EKB"
+   }
+  ]
+ },
+ {
+  "slug": "pmthmetd-vico-28-desember-vins-terima-suntikan-rp9-95-miliar",
+  "category": "Aksi Korporasi",
+  "title": "[PMTHMETD] VICO 28 Desember: VINS Terima Suntikan Rp9,95 Miliar",
+  "deck": "VICO menyuntik modal Rp9,95 miliar ke anak usaha asuransinya, VINS, melalui PMTHMETD Tahap II untuk memenuhi syarat ekuitas minimum OJK sebelum 31 Desember 2026.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T19:43:58",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_VICO_E019_a47a68fb-bbbe-4cfc-bf89-4db32080cfb3-20261228194400.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "VICO",
+  "tags": [
+   "VICO",
+   "VINS",
+   "PMTHMETD",
+   "asuransi"
+  ],
+  "body": [
+   "PT Victoria Investama Tbk (VICO) menyuntikkan modal ke anak usahanya, PT Victoria Insurance Tbk (VINS), senilai Rp9.948.440.766 pada 28 Desember 2026. Dana tersebut digunakan untuk membeli 53.200.218 saham baru VINS yang diterbitkan lewat skema Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II, dengan harga pelaksanaan Rp187 per saham.",
+   "Dalam keterbukaan informasi ke Otoritas Jasa Keuangan, VICO menyebut transaksi ini sebagai bentuk dukungannya selaku pemegang saham pengendali VINS untuk memperkuat permodalan perusahaan asuransi tersebut. Perseroan merujuk pada Peraturan OJK No. 23 Tahun 2023 tentang Perizinan Usaha dan Kelembagaan Perusahaan Asuransi, Perusahaan Reasuransi, dan Perusahaan Reasuransi Syariah Pasal 56 ayat 2, yang mewajibkan ekuitas minimum Rp250 miliar pada tahap pertama paling lambat 31 Desember 2026. Karena tergolong transaksi afiliasi yang berkaitan dengan kegiatan usaha rutin, VICO menyatakan dikecualikan dari kewajiban keterbukaan tambahan sesuai Pasal 8 POJK No. 42 Tahun 2020.",
+   "VICO menegaskan transaksi ini tidak berdampak pada kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha perseroan. Laporan kepada OJK ditandatangani oleh Direktur Utama Untung Woenardi dan Direktur Ruly Dwi Rahayu, sementara pelaporan elektronik ke bursa disampaikan atas nama Sari Idayanti."
+  ],
+  "fotoAdegan": "High-rise office towers in Jakarta's Gatot Subroto business district at dusk, glass facades lit from within, light traffic below",
+  "takeaway": "Transaksi ini netral bagi VICO: dana yang disetor ke VINS tercatat sebagai penambahan investasi, bukan beban, dan karena VICO membeli saham VINS, bukan menerbitkan saham baru miliknya sendiri, jumlah saham beredar dan laba per saham VICO tidak terdilusi. Yang tersentuh adalah arus kas VICO, karena perseroan mengeluarkan Rp9,95 miliar tunai untuk investasi ini, sementara di sisi VINS suntikan ini menambah ekuitas yang disyaratkan regulator asuransi. Angka Rp9,95 miliar itu jauh di bawah syarat ekuitas minimum Rp250 miliar yang menurut dokumen harus dipenuhi VINS paling lambat 31 Desember 2026, sehingga belum jelas apakah setoran modal yang sudah dan akan dilakukan cukup untuk memenuhi tenggat tersebut. Yang perlu dipantau adalah apakah VINS atau VICO mengumumkan tambahan setoran modal sebelum 31 Desember 2026 agar memenuhi ketentuan ekuitas minimum tahap pertama itu.",
+  "sentimen": "netral",
+  "judulIdx": "Informasi atau Fakta Material lainnya",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-28",
+    "acara": "Penyertaan modal VICO ke VINS senilai Rp9,95 miliar"
+   },
+   {
+    "tanggal": "2026-12-31",
+    "acara": "Batas waktu pemenuhan ekuitas minimum VINS tahap pertama"
+   }
+  ]
+ },
+ {
+  "slug": "bnbr-jelaskan-pmthmetd-xiii-bakrie-power-setor-us-18-35-juta",
+  "category": "Aksi Korporasi",
+  "title": "BNBR Jelaskan [PMTHMETD] XIII: Bakrie Power Setor US$18,35 Juta",
+  "deck": "BNBR menjelaskan ke Bursa bahwa PMTHMETD XIII akan mendanai setoran US$18,35 juta Bakrie Power ke konsorsium proyek sampah jadi listrik Surabaya, dilusi saham 9,09%, pengendali tak berubah.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T19:15:48",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BNBR_E023A_7942b81d-5bde-4a6e-9566-35385141ed98-20261228191549.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BNBR",
+  "tags": [
+   "BNBR",
+   "PMTHMETD",
+   "Waste-to-Energy",
+   "Bakrie Power"
+  ],
+  "body": [
+   "Bakrie & Brothers Tbk (BNBR) menyampaikan tanggapan resmi atas surat permintaan penjelasan Bursa Efek Indonesia Nomor S-15974/BEI.PP1/12-2026 tanggal 21 Desember 2026 terkait rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) XIII. Dalam dokumen itu, perseroan mengonfirmasi bahwa entitas anaknya, PT Bakrie Power, tergabung dalam Konsorsium Mentari Citra Lestari bersama PT Acritas Karya Persada dan SUS Indonesia Holding Limited untuk menggarap proyek pengolahan sampah menjadi energi listrik (waste-to-energy) di wilayah Surabaya Raya. Bakrie Power perlu menyetor sekitar US$18,35 juta untuk memenuhi porsinya dalam konsorsium, dengan rencana pemenuhan pada Februari 2027, dan proyek ditargetkan mulai beroperasi secara komersial pada semester kedua 2029.",
+   "Dana setoran itu rencananya berasal dari hasil PMTHMETD XIII, yang akan menerbitkan sebanyak-banyaknya 26.333.667.158 saham baru dan mendilusi kepemilikan pemegang saham lama sebesar 9,09 persen tanpa mengubah pihak pengendali perseroan. Perseroan menyatakan belum memiliki calon investor pasti untuk saham baru ini, baik dari pihak terafiliasi maupun pihak ketiga, dan rinciannya baru akan diungkapkan setelah RUPSLB menyetujui agenda PMTHMETD serta jumlah saham final ditentukan. Jika dana yang terkumpul tidak mencukupi kebutuhan setoran Bakrie Power, perseroan menyebut porsi Bakrie Power dalam konsorsium bisa berkurang bahkan digantikan anggota konsorsium lain, yang berarti potensi hilangnya pendapatan di masa depan, dengan pinjaman pihak ketiga sebagai alternatif pendanaan. Jika seluruh saham baru terserap sesuai asumsi bebas afiliasi, porsi saham free float BNBR akan naik dari 24,80 persen (65,32 miliar saham dari total 263,34 miliar saham tercatat) menjadi 31,64 persen (91,65 miliar saham dari 289,67 miliar saham tercatat).",
+   "Di luar soal PMTHMETD, Bursa juga meminta penjelasan atas kejanggalan di laporan keuangan per 30 September 2026. Piutang usaha bruto perseroan naik 57,58 persen dalam sembilan bulan, dari Rp788,35 miliar pada akhir 2025 menjadi Rp1,24 triliun, sementara penyisihan kerugian piutang hanya naik 8,93 persen, dari Rp102,80 miliar menjadi Rp111,98 miliar. Perseroan menjelaskan tambahan penyisihan Rp18,26 miliar itu sebagian besar berasal dari entitas anak di bawah BMI Group senilai Rp18,00 miliar, dengan metode penghitungan kerugian kredit ekspektasian yang mempertimbangkan profil risiko tiap anak usaha, bukan persentase seragam. Pada pos piutang lain-lain, tercatat Rp500,03 miliar atau 51,72 persen dari total Rp966,80 miliar berumur lebih dari enam bulan, dengan rincian piutang dari CV Inti Mandiri Sadaya Rp177,22 miliar, TJA Power Corporation (Asia) Ltd Rp242,56 miliar, PT Kuantum Akselerasi Indonesia Rp53,53 miliar, dan Xenica Trading Ltd Rp26,72 miliar, sementara penyisihan Rp407,97 miliar baru menutup 81,59 persen dari piutang tersebut.",
+   "Perseroan juga menjelaskan sejumlah pos investasi lain. Opsi investasi BPI pada Sherwin Investment Limited senilai Rp404,06 miliar, berupa hak atas 10 persen saham PT Petromine Energy Trading atau pengganti tunai, baru akan jatuh tempo 16 Desember 2029 dan belum ada rencana dieksekusi lebih cepat. Obligasi dapat ditukar senilai Rp652,69 miliar pada Bellridge Holdings Limited juga belum dikonversi karena masih memberikan pendapatan kupon, sementara perseroan mengaku tidak mengetahui pemilik akhir Bellridge. Di sisi lain, uang muka investasi Rp750 miliar kepada Fortesgue Investment Holdings untuk penjajakan proyek jalan tol melalui PT Bakrie Toll Indonesia didanai dari pihak ketiga yang sama dengan akuisisi Cikarang Cibitung Tollways, yaitu Hartman International Pte. Ltd, dan proses evaluasinya masih berlangsung tanpa kepastian waktu."
+  ],
+  "fotoAdegan": "Workers at a large municipal waste treatment plant sorting garbage on conveyor belts, industrial daylight setting",
+  "takeaway": "Secara keseluruhan laporan ini netral bagi BNBR: proyek PSEL di Surabaya menunjukkan kemajuan nyata dengan konsorsium dan nilai setoran yang jelas, tapi ada sinyal yang pantas diwaspadai dari sisi kualitas piutang. Yang tersentuh adalah piutang usaha dan penyisihan kerugiannya, yaitu dana yang seharusnya ditagih dari pelanggan dan cadangan yang disiapkan kalau tagihan itu macet. Piutang tumbuh jauh lebih cepat daripada cadangannya, dan untuk piutang lain-lain yang sudah telat lebih dari enam bulan, cadangannya cuma menutup 81,59 persen, artinya ada risiko sekitar 18 persen dari piutang itu tidak akan pernah kembali. Dilusi 9,09 persen dari PMTHMETD juga berarti laba per saham dibagi ke lebih banyak lembar saham, meski tidak mengubah siapa pengendali perseroan. Yang perlu dipantau berikutnya adalah realisasi setoran Bakrie Power ke konsorsium pada Februari 2027 dan batas opsi investasi Sherwin yang jatuh tempo 16 Desember 2029, karena keduanya menentukan apakah proyek dan portofolio investasi BNBR berjalan sesuai rencana.",
+  "sentimen": "netral",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+  "jadwal": [
+   {
+    "tanggal": "2029-12-16",
+    "acara": "Jatuh tempo opsi investasi BPI atas saham Sherwin"
+   }
+  ]
+ },
+ {
+  "slug": "transaksi-afiliasi-bbtn-rp10-3-m-kontrak-renovasi-4-kcp-digital",
+  "category": "Aksi Korporasi",
+  "title": "Transaksi Afiliasi BBTN Rp10,3 M: [Kontrak] Renovasi 4 KCP Digital",
+  "deck": "BTN teken kontrak Rp10,328 miliar dengan PT Binayasa Putrabatara, pihak terafiliasi lewat Dana Pensiun BTN, untuk renovasi pembukaan 4 KCP Digital baru di Jakarta.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T18:34:51",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_BBTN_E025A_a0f194ec-91d6-4db2-9036-085fc78495db-20261228183453.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "BBTN",
+  "tags": [
+   "BBTN",
+   "Transaksi Afiliasi",
+   "Bank Tabungan Negara",
+   "KCP Digital"
+  ],
+  "body": [
+   "PT Bank Tabungan Negara (Persero) Tbk (BTN) menandatangani Surat Perjanjian Pengadaan Nomor 033/SPP-E2E/PFAD/XII/2026 pada 22 Desember 2026 dengan PT Binayasa Putrabatara (BPB) senilai Rp10,328 miliar, sudah termasuk pajak. Kontrak ini untuk jasa kontraktor design & build renovasi pembukaan baru empat Kantor Cabang Pembantu (KCP) Digital di Area Kantor Wilayah Jakarta 1 dan 2, yaitu KCPD Springs Summarecon, KCPD Kalibata, KCPD MTH Pancoran, dan KCPD Radio Dalam. Nilai kontrak ini sedikit lebih rendah dari perkiraan awal pengadaan sebesar Rp10,44 miliar. Transaksi digolongkan sebagai transaksi afiliasi karena BPB dikendalikan secara tidak langsung oleh BTN lewat Dana Pensiun BTN, dana pensiun yang didirikan BTN dan menguasai 99,8 persen saham BPB, sementara sisa 0,2 persen dipegang Koperasi Dapenkes BTN. BPB sendiri bergerak di bidang pengelolaan gedung, kontraktor, dan properti, dipimpin oleh Direktur Utama Hirwandi Gafar.",
+   "Karena berstatus transaksi afiliasi, BTN menunjuk dua penilai independen. KJPP Johnny Farel dan Rekan mengkaji ulang rencana anggaran biaya (RAB) yang diajukan BPB dan menyimpulkan nilai wajar sebesar Rp9,7138 miliar per 4 Desember 2026, sedangkan KJPP Febriman Siregar dan Rekan menilai kewajaran transaksi secara keseluruhan dengan tanggal penilaian 31 Juli 2026. Selisih antara RAB yang diajukan kontraktor senilai Rp10,328 miliar dengan hasil hitungan ulang KJPP sebesar Rp9,7138 miliar adalah Rp614,2 juta atau 5,9 persen, masih di bawah batas 7,5 persen yang diatur Peraturan OJK Nomor 35/2020 tentang penilaian bisnis di pasar modal. Atas dasar itu kedua penilai menyimpulkan transaksi ini wajar. Direksi dan Dewan Komisaris BTN turut menyatakan transaksi tidak mengandung benturan kepentingan dan bukan transaksi material menurut POJK Nomor 17/2020.",
+   "Pembukaan empat KCP Digital baru ini merupakan bagian dari Rencana Bisnis Bank 2026-2028 BTN untuk memperluas jaringan kantor dan meningkatkan kualitas layanan kepada nasabah. Manajemen BTN menyebut penunjukan satu kontraktor untuk seluruh paket pekerjaan dinilai lebih efisien dibanding tender terpisah per lokasi, meski sekaligus menimbulkan risiko ketergantungan pada satu penyedia jika terjadi kendala pelaksanaan di lapangan."
+  ],
+  "fotoAdegan": "Construction workers renovating a small bank branch storefront with scaffolding, tools on the sidewalk, busy Jakarta street, daytime",
+  "takeaway": "Transaksi ini netral bagi fundamental BBTN, sebab nilainya relatif kecil untuk ukuran bank sebesar BTN, sudah melalui proses seleksi terbuka, dan dinyatakan wajar oleh dua penilai independen yang tidak berafiliasi dengan BTN maupun BPB. Pos yang tersentuh adalah arus kas, yaitu uang tunai yang benar-benar keluar dari kas perusahaan: BTN akan mengeluarkan sekitar Rp10,3 miliar untuk membiayai renovasi empat kantor cabang baru, sehingga dana yang tadinya mengendap sebagai kas kini berubah jadi aset bangunan dan peralatan kantor. Karena pihak yang mengerjakan proyek ini terafiliasi dengan BTN lewat dana pensiunnya sendiri, pemegang saham perlu memastikan harga yang dibayar tidak lebih mahal dari harga pasar, dan di situlah gunanya uji kewajaran tadi: selisih harga kontraktor dengan hitungan ulang penilai independen cuma 5,9 persen, di bawah batas toleransi 7,5 persen, sehingga tidak dianggap merugikan. Yang perlu dipantau selanjutnya adalah realisasi pembukaan empat KCP Digital ini sesuai target Rencana Bisnis Bank 2026-2028, termasuk apakah biaya aktual di lapangan tetap sejalan dengan nilai kontrak Rp10,328 miliar yang sudah disepakati.",
+  "sentimen": "netral",
+  "peristiwa": "transaksi",
+  "judulIdx": "Keterbukaan Informasi Transaksi Afiliasi",
+  "jadwal": [
+   {
+    "tanggal": "2026-12-22",
+    "acara": "Penandatanganan dan efektifnya Surat Perjanjian Pengadaan Jasa Kontraktor"
+   }
+  ]
+ },
+ {
+  "slug": "rupslb-isat-10-februari-2027-pemanggilan-resmi-12-januari",
+  "category": "Aksi Korporasi",
+  "title": "RUPSLB ISAT 10 Februari 2027: [Pemanggilan] Resmi 12 Januari",
+  "deck": "Indosat menjadwalkan RUPSLB pada 10 Februari 2027, pemanggilan resmi berisi agenda terbit 12 Januari 2027, batas usul agenda 5 Januari 2027.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T18:25:17",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_ISAT_E001_9b6fcb2a-0e2a-4d92-9a3e-1b1561cbb144-20261228182518.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "ISAT",
+  "tags": [
+   "ISAT",
+   "RUPSLB",
+   "Indosat",
+   "RUPS"
+  ],
+  "body": [
+   "PT Indosat Tbk (ISAT) mengumumkan akan menggelar Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Rabu, 10 Februari 2027 pukul 13.00 WIB, bertempat di Gedung Indosat Ooredoo Hutchison, Jalan Medan Merdeka Barat No. 21, Jakarta. Rapat akan diselenggarakan sepenuhnya secara elektronik lewat sistem eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, lengkap dengan fasilitas e-Proxy untuk pemberian kuasa dan e-Voting untuk pemungutan suara jarak jauh.",
+   "Yang berhak hadir atau diwakili adalah pemegang saham yang namanya tercatat dalam Daftar Pemegang Saham (DPS) pada Senin, 11 Januari 2027 pukul 16.00 WIB, baik yang sahamnya belum masuk penitipan kolektif KSEI maupun yang tercatat di rekening efek bank kustodian atau perusahaan efek. Pemanggilan resmi RUPSLB, yang baru akan memuat agenda rapat, dijadwalkan terbit di situs Bursa Efek Indonesia, situs Indosat, dan eASY.KSEI pada Selasa, 12 Januari 2027. Fasilitas e-Proxy dibuka sejak tanggal pemanggilan itu hingga satu hari kerja sebelum rapat, yaitu Selasa, 9 Februari 2027.",
+   "Dokumen juga menyebutkan bahwa pemegang saham yang ingin mengusulkan mata acara RUPSLB harus mewakili sedikitnya 1/20 atau 5 persen dari seluruh saham dengan hak suara sah, dan mengajukan usulan tertulis kepada direksi paling lambat tujuh hari sebelum pemanggilan, yaitu Selasa, 5 Januari 2027. Surat pengumuman ditandatangani atas nama manajemen Indosat oleh Reski Damayanti."
+  ],
+  "fotoAdegan": "Modern glass office tower in central Jakarta at dusk, busy street traffic and streetlights in the foreground",
+  "takeaway": "Pengumuman ini netral karena isinya baru jadwal RUPSLB, bukan agendanya, sehingga dampak sebenarnya ke pemegang saham belum bisa dinilai. Yang tersentuh sejauh ini hanya mekanisme hak suara, yaitu siapa yang berhak ikut memutuskan berdasarkan catatan kepemilikan saham per 11 Januari 2027, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham. Yang perlu dipantau adalah pemanggilan resmi pada 12 Januari 2027, karena di situlah agenda RUPSLB baru terbuka dan investor bisa menilai apakah ada keputusan korporasi besar di baliknya, lalu pelaksanaan rapat itu sendiri pada 10 Februari 2027.",
+  "sentimen": "netral",
+  "peristiwa": "rups",
+  "judulIdx": "Pengumuman RUPS",
+  "jadwal": [
+   {
+    "tanggal": "2027-01-05",
+    "acara": "Batas akhir pengusulan mata acara RUPSLB oleh pemegang saham"
+   },
+   {
+    "tanggal": "2027-01-11",
+    "acara": "Tanggal DPS, batas pencatatan pemegang saham berhak hadir"
+   },
+   {
+    "tanggal": "2027-01-12",
+    "acara": "Pemanggilan resmi RUPSLB berisi agenda rapat diterbitkan"
+   },
+   {
+    "tanggal": "2027-02-09",
+    "acara": "Batas akhir pemberian kuasa lewat fasilitas e-Proxy"
+   },
+   {
+    "tanggal": "2027-02-10",
+    "acara": "Pelaksanaan RUPSLB ISAT"
+   }
+  ]
+ },
+ {
+  "slug": "psat-jawab-bursa-pendapatan-turun-10-kontrak-kideco-berakhir",
+  "category": "Aksi Korporasi",
+  "title": "PSAT Jawab Bursa: Pendapatan Turun 10%, Kontrak Kideco [Berakhir]",
+  "deck": "PSAT menjelaskan ke BEI penurunan pendapatan 10% menjadi Rp712,96 miliar, kontrak dengan Kideco Jaya Agung yang berakhir, dan piutang Rp6,27 miliar milik Gunbuster Nickel yang kini berstatus PKPU.",
+  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
+  "date": "28 Desember 2026",
+  "isoDate": "2026-12-28T18:11:04",
+  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PSAT_E023A_7064221c-0946-4d5e-9a9e-e95435a170a7-20261228181106.pdf",
+  "sourceLabel": "IDX",
+  "emiten": "PSAT",
+  "tags": [
+   "PSAT",
+   "Pancaran Samudera Transport",
+   "Pelayaran",
+   "Permintaan Penjelasan Bursa"
+  ],
+  "body": [
+   "PT Pancaran Samudera Transport Tbk (PSAT) menyampaikan tanggapan resmi kepada Bursa Efek Indonesia atas surat permintaan penjelasan Nomor S-16001/BEI.PP1/12-2026 tertanggal 22 Desember 2026. Dalam surat bertanggal 28 Desember 2026 yang ditandatangani Wendi Arifin, perseroan mengonfirmasi pendapatan per 30 September 2026 turun 10,0 persen menjadi Rp712,96 miliar dari Rp792,54 miliar pada periode yang sama tahun 2025. Penurunan utamanya berasal dari pendapatan freight charter ke pihak ketiga yang anjlok 43,4 persen atau Rp122,75 miliar, sementara pendapatan dari kapal milik sendiri yang disewakan justru naik 25,0 persen atau Rp79,56 miliar. Perseroan menyebut penyebab utamanya adalah penurunan volume muatan di pasar yang menekan tingkat utilisasi armada dan menimbulkan waktu kapal menganggur yang signifikan.",
+   "Terkait pendapatan dari PT Kideco Jaya Agung yang turun 52,2 persen menjadi Rp68,85 miliar, perseroan mengonfirmasi perjanjian kerja sama tersebut telah berakhir pada 31 Maret 2026 dan tidak diperpanjang. PSAT menolak mengungkap alasan spesifik karena terikat klausul kerahasiaan, namun menyatakan akan mengalihkan kapal yang semula melayani Kideco ke rute pelayaran internasional untuk memanfaatkan tarif angkutan yang sedang kompetitif. Sebaliknya, pendapatan dari PT Vale Indonesia Tbk naik 54,3 persen menjadi Rp158,39 miliar dan kini menyumbang 22,2 persen dari total pendapatan perseroan. Untuk menjaga keberlanjutan kontrak ini, PSAT tengah mengikuti proses tender lanjutan yang diselenggarakan Vale, sembari melakukan diversifikasi pelanggan agar tidak terlalu bergantung pada satu klien.",
+   "Soal piutang usaha, perseroan merinci posisi tiga debitur yang disorot bursa: PT Pelayaran Bahtera Adhiguna turun dari Rp19,45 miliar per September menjadi Rp16,05 miliar per November 2026 dengan status lancar, PT Trikarya Samudera Indonesia Indah turun dari Rp14,29 miliar menjadi Rp11,37 miliar juga berstatus lancar, sedangkan piutang PT Gunbuster Nickel Industry senilai Rp6,27 miliar tidak bergerak karena debitur tersebut sedang menjalani proses Penundaan Kewajiban Pembayaran Utang dan telah dicadangkan penuh 100 persen. Akibatnya, kerugian penurunan nilai piutang naik dua kali lipat menjadi Rp5,66 miliar dibanding periode yang sama tahun lalu. Perseroan juga melaporkan persediaan naik 46,64 persen atau Rp77,16 miliar menjadi Rp242,88 miliar, didorong kenaikan stok bahan bakar 92,45 persen akibat eskalasi perang di Timur Tengah dan kenaikan stok suku cadang kapal 39,59 persen untuk kebutuhan reparasi anak usaha PT Pancaran Samudera Shipyard."
+  ],
+  "fotoAdegan": "Deckhands inspecting mooring lines on a bulk carrier anchored at an Indonesian port, tugboat alongside, overcast sky, container cranes in distance",
+  "takeaway": "Laporan ini condong negatif bagi PSAT: pendapatan turun dua digit, kontrak dengan Kideco Jaya Agung yang sudah menyusut malah berakhir total, dan salah satu pelanggan kini masuk proses pailit sehingga piutangnya dihapuskan penuh. Pos yang tersentuh adalah laba kotor dan arus kas operasi, yakni uang yang benar-benar masuk dan keluar dari kegiatan usaha sehari-hari: margin kotor memang naik dari 18,34 persen menjadi 20,14 persen berkat efisiensi biaya sewa kapal, tetapi kenaikan itu terjadi di atas basis pendapatan yang mengecil, sementara kas tertahan karena persediaan bahan bakar dan suku cadang melonjak Rp77,16 miliar serta piutang jatuh tempo lama ikut membengkak. Ketergantungan pada satu pelanggan besar juga meningkat, karena Vale Indonesia kini menyumbang 22,2 persen pendapatan, sehingga nasib kontrak itu makin menentukan kinerja perseroan ke depan. Kerugian penurunan nilai piutang yang naik dua kali lipat jadi sinyal tambahan bahwa kualitas pelanggan perseroan mulai memburuk. Yang perlu dipantau berikutnya adalah hasil tender lanjutan PT Vale Indonesia untuk memastikan kontrak itu berlanjut, serta perkembangan proses PKPU PT Gunbuster Nickel Industry yang bisa menambah kerugian di luar yang sudah dicadangkan.",
+  "sentimen": "negatif",
+  "judulIdx": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)"
+ },
+ {
   "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
   "category": "Makroekonomi",
   "title": "Ekonomi Batam Tumbuh [7,97%], Kalahkan Rata-Rata Nasional",
@@ -40372,8 +40591,8 @@ var ARTICLES = [
  {
   "slug": "rupslb-ucid-22-desember-agenda-perubahan-susunan-komisaris",
   "category": "Aksi Korporasi",
-  "title": "RUPSLB UCID 22 Desember: [Agenda] Perubahan Susunan Komisaris",
-  "deck": "Uni-Charm Indonesia memanggil RUPSLB 22 Desember 2026 untuk membahas satu agenda, yakni persetujuan perubahan susunan Dewan Komisaris.",
+  "title": "RUPSLB UCID 22 Desember: [Komisaris] Chikara Oka Gantikan Kenji Takaku",
+  "deck": "RUPSLB Uni-Charm Indonesia (UCID) pada 22 Desember 2026 menyetujui pengunduran diri Kenji Takaku sebagai Presiden Komisaris dan mengangkat Chikara Oka sebagai penggantinya, efektif 1 Januari 2027.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "30 November 2026",
   "isoDate": "2026-11-30T11:36:34",
@@ -40387,29 +40606,31 @@ var ARTICLES = [
    "Uni-Charm Indonesia"
   ],
   "body": [
-   "PT Uni-Charm Indonesia Tbk. (UCID) resmi memanggil pemegang sahamnya untuk menghadiri Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) pada Selasa, 22 Desember 2026 pukul 10.00 WIB. Rapat digelar secara elektronik melalui fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia (KSEI), dengan lokasi penyelenggaraan tercatat di Jakarta. Agenda rapat hanya satu, yaitu persetujuan atas perubahan susunan anggota Dewan Komisaris perseroan. Dokumen tidak menyebutkan nama komisaris yang akan diganti atau diangkat, sehingga rincian perubahan baru akan terlihat pada saat rapat berlangsung.",
-   "Perseroan menjelaskan bahwa agenda ini diajukan untuk memenuhi Pasal 111 Undang-Undang Perseroan Terbatas Nomor 40 Tahun 2007, Pasal 23 Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik, serta Pasal 20 Anggaran Dasar perseroan. Pemegang saham yang berhak hadir adalah mereka yang namanya tercatat dalam Daftar Pemegang Saham (DPS) per Jumat, 27 November 2026 pukul 16.00 WIB, baik yang sahamnya di luar penitipan kolektif maupun yang tercatat di rekening efek atau bank kustodian KSEI pada tanggal dan waktu yang sama.",
-   "Bagi pemegang saham yang ingin hadir, memberi kuasa, atau memberikan suara secara elektronik, konfirmasi melalui sistem eASY.KSEI harus disampaikan paling lambat Senin, 21 Desember 2026 pukul 12.00 WIB. Perseroan menganjurkan pemberian kuasa dilakukan kepada Biro Administrasi Efek (BAE), yaitu PT Sinartama Gunita, dengan tipe kuasa independent representative. Jalannya rapat juga bisa disaksikan lewat webinar Zoom melalui menu 'Tayangan Rapat' di AKSes.KSEI, yang dibatasi untuk maksimal 500 peserta terdaftar dengan prinsip siapa cepat dia dapat. Notaris yang ditunjuk untuk rapat ini adalah Gatot Widodo, S.E., S.H., M.Kn."
+   "Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PT Uni-Charm Indonesia Tbk. (UCID) yang digelar Selasa, 22 Desember 2026, menyetujui pengunduran diri Kenji Takaku dari jabatan Presiden Komisaris dan mengangkat Chikara Oka sebagai penggantinya. Kedua keputusan ini berlaku efektif mulai 1 Januari 2027, dan posisi Chikara Oka sebagai Presiden Komisaris akan berjalan hingga penutupan RUPS Tahunan yang dijadwalkan perseroan pada 2028.",
+   "Rapat dihadiri pemegang saham yang mewakili 3.643.670.618 saham, atau 87,66 persen dari total 4.156.572.300 saham dengan hak suara sah milik perseroan. Dari jumlah itu, 3.348.983.818 suara atau 91,91 persen menyatakan setuju atas agenda perubahan susunan Dewan Komisaris, sementara 294.686.800 suara atau 8,09 persen menyatakan tidak setuju, dan tidak ada suara abstain.",
+   "RUPSLB ini merupakan kelanjutan dari pemanggilan rapat yang disampaikan UCID pada 30 November 2026, yang saat itu hanya menyebutkan agenda perubahan susunan Dewan Komisaris tanpa merinci nama yang akan diganti atau diangkat. Rapat digelar secara elektronik lewat fasilitas eASY.KSEI milik PT Kustodian Sentral Efek Indonesia, dengan lokasi penyelenggaraan di Sinar Mas Land Plaza Sudirman, Jakarta Selatan, berlangsung pukul 10.09 hingga 10.27 WIB. Agenda ini diajukan untuk memenuhi Pasal 111 Undang-Undang Perseroan Terbatas Nomor 40 Tahun 2007, Pasal 23 Peraturan OJK Nomor 33/POJK.04/2014 tentang Direksi dan Dewan Komisaris Emiten atau Perusahaan Publik, serta Pasal 20 Anggaran Dasar perseroan.",
+   "Dengan keputusan ini, susunan Direksi dan Dewan Komisaris UCID yang berlaku sejak 1 Januari 2027 hingga penutupan RUPS Tahunan 2028 adalah sebagai berikut. Direksi: Presiden Direktur Yasutaka Nishioka, Direktur Eiji Ito, Direktur Kohei Yoshida, dan Direktur Kurniawan Yuwono. Dewan Komisaris: Presiden Komisaris Chikara Oka, Komisaris Takashi Kan, Komisaris Yoshiyuki Iwase, Komisaris Hendra Jaya Kosasih, Komisaris Independen Ubaidillah Nugraha, dan Komisaris Independen Suryamin Halim."
   ],
   "fotoAdegan": "Empty modern boardroom with rows of chairs facing a podium, soft morning light through glass office windows in Jakarta",
-  "takeaway": "Laporan ini bersifat netral karena baru berupa pemanggilan rapat, belum memuat nama komisaris yang akan diganti atau diangkat, sehingga dampaknya terhadap tata kelola perusahaan belum bisa dinilai arahnya. Yang tersentuh di sini adalah struktur pengawasan perusahaan lewat Dewan Komisaris, bukan pos keuangan seperti ekuitas atau laba, tapi tetap penting karena komisaris bertugas mengawasi kinerja direksi atas nama pemegang saham. Pelaku pasar perlu memperhatikan siapa yang masuk atau keluar dari jajaran ini, karena pergantian pengawas bisa mengubah arah kebijakan pengawasan perusahaan ke depan. Yang perlu dipantau berikutnya adalah hasil RUPSLB pada 22 Desember 2026, termasuk nama-nama komisaris baru yang disetujui, serta keterbukaan informasi lanjutan yang wajib disampaikan UCID setelah rapat tersebut.",
+  "takeaway": "Laporan hasil RUPSLB ini bersifat netral bagi UCID, karena pergantian Presiden Komisaris merupakan proses suksesi yang didukung mayoritas besar pemegang saham dan tidak mengubah struktur permodalan atau kinerja keuangan perseroan. Yang tersentuh di sini adalah tata kelola lewat Dewan Komisaris, bukan pos keuangan seperti ekuitas, arus kas, atau laba per saham, tapi tetap relevan karena komisaris bertugas mengawasi kinerja direksi atas nama pemegang saham. Perlu dicatat bahwa 294.686.800 suara atau 8,09 persen pemegang saham menolak keputusan ini, porsi penolakan yang tidak kecil meski tidak mengubah hasil akhir rapat. Yang perlu dipantau berikutnya adalah 1 Januari 2027, saat Chikara Oka resmi mulai menjabat sebagai Presiden Komisaris menggantikan Kenji Takaku, serta apakah ada perubahan arah kebijakan pengawasan di bawah susunan komisaris baru ini.",
   "sentimen": "netral",
   "peristiwa": "rups",
   "judulIdx": "Pemberitahuan Pemanggilan Rapat Umum Pemegang Saham Luar Biasa",
   "jadwal": [
    {
-    "tanggal": "2026-11-27",
-    "acara": "Batas Daftar Pemegang Saham (DPS) yang berhak hadir RUPSLB"
-   },
-   {
-    "tanggal": "2026-12-21",
-    "acara": "Batas akhir konfirmasi kehadiran, e-proxy, dan voting via eASY.KSEI"
-   },
-   {
-    "tanggal": "2026-12-22",
-    "acara": "Pelaksanaan RUPSLB UCID"
+    "tanggal": "2027-01-01",
+    "acara": "Kenji Takaku mundur efektif, Chikara Oka mulai menjabat Presiden Komisaris"
    }
-  ]
+  ],
+  "pembaruan": [
+   {
+    "tanggal": "2026-12-28T18:20:41",
+    "ringkas": "RUPSLB UCID menyetujui Chikara Oka jadi Presiden Komisaris baru menggantikan Kenji Takaku, efektif 1 Januari 2027.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_UCID_E013_f45c39c5-6cb7-4fb8-a4da-7d7aa78a690e-20261228182044.pdf",
+    "judulIdx": "Ringkasan Risalah RUPS"
+   }
+  ],
+  "diperbarui": "2026-12-28T18:20:41"
  },
  {
   "slug": "kemendag-latih-ulang-pengelola-56-pasar-pascabencana-sumatra",
@@ -82883,8 +83104,8 @@ var ARTICLES = [
  {
   "slug": "post-batalkan-rupo-dan-rupsi-tunggu-audit-kelar",
   "category": "Aksi Korporasi",
-  "title": "RUPO Obligasi POST 11 Januari 2027: [Susulan] Usai Ditolak Desember",
-  "deck": "Wali amanat BTN mengumumkan RUPO lanjutan Obligasi I POST digelar 11 Januari 2027, menyusul penolakan pemegang obligasi atas rencana restrukturisasi pada 7 Desember 2026.",
+  "title": "RUPO POST 11 Januari: [Agenda] Sama Persis dengan yang Ditolak",
+  "deck": "Pemanggilan resmi RUPO lanjutan Obligasi I POST terbit di media nasional pada 28 Desember 2026, dengan agenda yang sama persis seperti usulan yang ditolak 82,70% suara pada 7 Desember 2026.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "3 November 2026",
   "isoDate": "2026-11-03T09:25:02",
@@ -82895,17 +83116,17 @@ var ARTICLES = [
    "POST",
    "RUPO",
    "Obligasi",
-   "Pos Indonesia"
+   "Restrukturisasi Utang"
   ],
   "body": [
-   "PT Bank Tabungan Negara (Persero) Tbk, selaku wali amanat, mengumumkan akan menggelar Rapat Umum Pemegang Obligasi (RUPO) lanjutan untuk Obligasi I Pos Indonesia Tahun 2022 di Jakarta pada Senin, 11 Januari 2027, atas permintaan Pos Indonesia (POST). Sesuai perjanjian perwaliamanatan, pemanggilan resmi rapat ini akan dimuat di satu surat kabar harian berbahasa Indonesia berperedaran nasional pada Senin, 28 Desember 2026. Dokumen keterbukaan yang terbit 14 Desember 2026 ini belum mencantumkan agenda spesifik rapat, berbeda dari pengumuman RUPO sebelumnya yang memuat rincian usulan.",
-   "RUPO lanjutan ini menyusul penolakan pemegang Obligasi I Pos Indonesia Tahun 2022 pada RUPO sebelumnya, 7 Desember 2026, dengan 82,70 persen suara menolak seluruh usulan, termasuk komitmen penyelesaian gagal bayar bunga obligasi seri B pembayaran ke-15, rencana restrukturisasi dan perpanjangan periode standstill, serta permintaan pendanaan dari pemegang saham lewat shareholder loan. Penolakan ini kontras dengan hasil RUPSI pemegang sukuk ijarah tahap I dan tahap II pada hari yang sama, yang masing-masing menyetujui proposal serupa dengan dukungan sekitar 90 persen dan 89,64 persen suara, sehingga pembayaran cicilan imbalan kedua tahap itu kini dijadwalkan ulang ke 30 Juni 2027.",
-   "Gagal bayar ini berawal dari keterlambatan audit laporan keuangan tahun buku 2025 Pos Indonesia, yang berkaitan langsung dengan kelalaian pembayaran bunga dan cicilan imbalan pada sejumlah instrumen utang perseroan. Masalah ini sempat membuat lembaga pemeringkat Fitch menurunkan peringkat obligasi Pos Indonesia ke status gagal bayar, dan memicu pembatalan jadwal RUPO serta RUPSI pada 17 November 2026.",
-   "Hingga kini Pos Indonesia belum mengumumkan perubahan apa pun pada usulan yang sebelumnya ditolak pemegang obligasi. Yang pasti, perseroan kembali meminta digelarnya forum pemegang obligasi, sementara nasib bunga obligasi seri B pembayaran ke-15 yang macet masih menggantung sampai hasil RUPO 11 Januari 2027 diketahui."
+   "Wali amanat PT Bank Tabungan Negara (Persero) Tbk telah menerbitkan pemanggilan resmi Rapat Umum Pemegang Obligasi (RUPO) lanjutan Obligasi I Pos Indonesia Tahun 2022 di media massa nasional pada 28 Desember 2026. Agenda yang akhirnya diumumkan ternyata sama persis dengan usulan yang ditolak 82,70 persen suara pemegang obligasi pada RUPO 7 Desember 2026: penjelasan kondisi keuangan dan keterlambatan laporan keuangan tahun buku 2025, permohonan persetujuan komitmen penyelesaian gagal bayar bunga obligasi seri B pembayaran ke-15, rencana restrukturisasi dan transformasi bisnis yang membutuhkan pendanaan dari pemegang saham lewat shareholder loan serta perpanjangan masa tenggang (standstill), dan keputusan khusus soal shareholder loan tersebut.",
+   "RUPO lanjutan ini akan digelar Senin, 11 Januari 2027, pukul 10.00 sampai 12.00 WIB, di Jl. Gedung Kesenian No. 2 Lantai 2, Jakarta Pusat. Agar keputusannya sah dan mengikat, rapat harus dihadiri atau diwakili pemegang obligasi yang menguasai paling sedikit tiga perempat dari total obligasi yang belum lunas, dan usulan baru disetujui jika didukung paling sedikit tiga perempat suara yang hadir, ambang kuorum yang sama seperti RUPO sebelumnya yang justru gagal mendapat persetujuan.",
+   "RUPO lanjutan ini diajukan atas permintaan Pos Indonesia sendiri, menyusul penolakan telak pada 7 Desember 2026, ketika 82,70 persen suara menolak seluruh usulan tersebut. Penolakan itu kontras dengan hasil RUPSI pemegang sukuk ijarah tahap I dan tahap II pada hari yang sama, yang masing-masing menyetujui proposal serupa dengan dukungan sekitar 90 persen dan 89,64 persen suara, sehingga pembayaran cicilan imbalan kedua tahap sukuk itu sudah dijadwalkan ulang ke 30 Juni 2027.",
+   "Gagal bayar ini bermula dari keterlambatan audit laporan keuangan tahun buku 2025 Pos Indonesia, yang membuat lembaga pemeringkat Fitch menurunkan peringkat obligasi perseroan ke status gagal bayar dan sempat membatalkan jadwal RUPO serta RUPSI pada 17 November 2026. Sampai dokumen pemanggilan ini terbit, Pos Indonesia belum mengubah substansi permintaannya kepada pemegang obligasi, sementara bunga obligasi seri B pembayaran ke-15 masih berstatus gagal bayar."
   ],
   "fotoAdegan": "Exterior of a postal logistics depot with delivery trucks lined up, overcast afternoon light, no visible signage text",
-  "takeaway": "Pengumuman ini netral bagi Pos Indonesia, sebab baru sebatas jadwal rapat baru tanpa kepastian isi usulan maupun sinyal bahwa hasilnya akan berbeda dari penolakan sebelumnya. Yang tersentuh tetap arus kas dan beban bunga perseroan, karena bunga obligasi seri B pembayaran ke-15 masih berstatus gagal bayar sampai ada kesepakatan baru dengan pemegang obligasi, berbeda dari dua sukuk ijarah yang sudah punya jadwal pembayaran baru. Perlu dicermati apakah pemanggilan resmi di surat kabar pada 28 Desember 2026 akan memuat usulan yang sama atau direvisi, dan yang lebih menentukan, apakah RUPO pada 11 Januari 2027 akhirnya disetujui setelah upaya sebelumnya kandas dengan 82,70 persen suara menolak.",
-  "sentimen": "netral",
+  "takeaway": "Pemanggilan ini condong negatif bagi Pos Indonesia, karena agenda RUPO lanjutan ternyata tidak berubah sama sekali dari usulan yang baru saja ditolak telak oleh 82,70 persen suara pemegang obligasi, sehingga belum terlihat tanda konsesi atau perbaikan tawaran yang bisa meyakinkan pemegang obligasi untuk berubah sikap. Yang tersentuh tetap arus kas dan beban bunga perseroan, sebab bunga obligasi seri B pembayaran ke-15 terus menumpuk sebagai utang macet selama gagal bayar belum diselesaikan, sementara kebutuhan pendanaan tambahan dari pemegang saham lewat shareholder loan, semacam pinjaman internal dari pemilik perusahaan ke perusahaannya sendiri, bisa menambah beban utang Pos Indonesia jika akhirnya disetujui. Yang perlu dicermati adalah RUPO lanjutan pada 11 Januari 2027, termasuk apakah kuorum kehadiran minimal tiga perempat total obligasi bisa tercapai, mengingat rapat sebelumnya sudah sampai tahap pemungutan suara namun berujung penolakan.",
+  "sentimen": "negatif",
   "pembaruan": [
    {
     "tanggal": "2026-12-09T20:48:11",
@@ -82930,14 +83151,20 @@ var ARTICLES = [
     "ringkas": "Wali amanat mengumumkan RUPO lanjutan untuk Obligasi I POST pada 11 Januari 2027, menyusul penolakan pemegang obligasi pada 7 Desember 2026.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_POST_E019_2b956849-d680-4b93-bbdb-d7f6d2824353-20261214104849.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya PENGUMUMAN RAPAT UMUM PEMEGANG OBLIGASI(“RUPO”) OBLIGASI I POS INDONESIA TAHUN 2022"
+   },
+   {
+    "tanggal": "2026-12-28T18:43:31",
+    "ringkas": "Agenda RUPO lanjutan POST yang terbit 28 Desember ternyata sama persis dengan usulan yang ditolak 82,70% suara pada 7 Desember 2026.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_POST_E019_b30522be-da0e-4e23-92fb-b1a94283dddf-20261228184333.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pemanggilan RUPO Obligasi I Pos Indonesia Tahun 2022"
    }
   ],
-  "diperbarui": "2026-12-14T10:48:47",
+  "diperbarui": "2026-12-28T18:43:31",
   "peristiwa": "rupo",
   "jadwal": [
    {
     "tanggal": "2026-12-28",
-    "acara": "Pemanggilan RUPO lanjutan Obligasi I POST di surat kabar nasional"
+    "acara": "Pemanggilan resmi RUPO lanjutan Obligasi I POST di media nasional"
    },
    {
     "tanggal": "2027-01-11",
@@ -82945,11 +83172,11 @@ var ARTICLES = [
    },
    {
     "tanggal": "2027-06-30",
-    "acara": "Pembayaran cicilan imbalan ijarah sukuk tahap I (ke-7) dan tahap II (ke-5)"
+    "acara": "Pembayaran cicilan imbalan sukuk ijarah tahap I dan II POST"
    },
    {
     "tanggal": "2027-06-30",
-    "acara": "Akhir periode standstill sukuk ijarah tahap I dan tahap II"
+    "acara": "Akhir periode standstill sukuk ijarah tahap I dan II POST"
    }
   ]
  },
@@ -114496,8 +114723,8 @@ var ARTICLES = [
  {
   "slug": "ojk-resmi-catat-suntikan-modal-rp13-m-vico-ke-vins",
   "category": "Aksi Korporasi",
-  "title": "PMTHMETD VINS Tahap II [Ditunda]: Terbit Ulang 28 Desember, Rp187",
-  "deck": "VINS membatalkan jadwal lama distribusi saham PMTHMETD Tahap II yang semula 16 Desember, menjadwalkan ulang ke 28 Desember dengan harga pelaksanaan turun tipis jadi Rp187 per saham.",
+  "title": "PMTHMETD VINS Tahap II 28 Desember: [Rampung] 53,2 Juta Saham Rp187",
+  "deck": "VINS resmi menuntaskan penerbitan 53,2 juta saham PMTHMETD Tahap II pada 28 Desember 2026 seharga Rp187 per saham, seluruhnya diserap VICO, menambah modal sekitar Rp9,95 miliar.",
   "image": "assets/img/penanda-keterbukaan-bursa.jpg",
   "date": "15 Oktober 2026",
   "isoDate": "2026-10-15T11:21:17",
@@ -114508,16 +114735,15 @@ var ARTICLES = [
    "VINS",
    "PMTHMETD",
    "VICO",
-   "Right Issue Afiliasi"
+   "Asuransi"
   ],
   "body": [
-   "PT Victoria Insurance Tbk (VINS) membatalkan jadwal lama pelaksanaan tahap kedua (Tahap II) penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) yang sebelumnya direncanakan terbit 16 Desember 2026 dan tercatat di bursa 17 Desember 2026. Pembatalan ini disampaikan lewat surat VINS ke Bursa Efek Indonesia tertanggal 16 Desember 2026. Sebagai gantinya, VINS menjadwalkan ulang distribusi 53.200.218 saham baru itu pada 28 Desember 2026 dan pencatatannya di bursa pada 29 Desember 2026, dengan harga pelaksanaan turun tipis dari Rp188 menjadi Rp187 per saham.",
-   "Dengan harga baru ini, dana yang akan masuk ke VINS dari Tahap II menjadi sekitar Rp9,95 miliar, sedikit lebih kecil dari proyeksi awal sekitar Rp10 miliar. Seluruh saham baru tetap akan diserap oleh PT Victoria Investama Tbk (VICO), pemegang saham pengendali VINS, sebagai pihak terafiliasi. VINS menegaskan transaksi dengan pihak terafiliasi ini tidak mengubah status pengendalian di perusahaan.",
-   "Tahap II ini menyusul Tahap I yang sudah tuntas lebih dulu: VICO menyuntik modal Rp13 miliar ke VINS lewat 92.857.143 saham baru berharga Rp140 per saham, dengan dana yang sudah efektif masuk sejak Desember 2025 dan baru dicatat resmi oleh OJK Industri Keuangan Non-Bank pada 9 Oktober 2026. Dengan tahap kedua ini, total saham baru yang diterbitkan VINS dalam program PMTHMETD 2026 mencapai sekitar 146 juta lembar, seluruhnya diambil oleh VICO.",
-   "Program PMTHMETD ini sudah disetujui pemegang saham dalam Rapat Umum Pemegang Saham Luar Biasa pada 20 Oktober 2025. VINS menyatakan dana dari Tahap II tetap akan dipakai untuk modal kerja dan memperkuat struktur permodalan, sehingga meningkatkan kemampuan perusahaan menanggung risiko sendiri yang lebih besar dan memperbaiki rasio solvabilitas atau Risk Based Capital (RBC), ukuran kecukupan modal yang wajib dijaga perusahaan asuransi."
+   "PT Victoria Insurance Tbk (VINS) resmi menuntaskan penerbitan dan distribusi 53.200.218 saham baru tahap kedua (Tahap II) penambahan modal tanpa hak memesan efek terlebih dahulu (PMTHMETD) pada 28 Desember 2026, sesuai jadwal baru yang sebelumnya dimundurkan dari rencana awal 16 Desember. Harga pelaksanaannya Rp187 per saham, sehingga dana yang masuk ke kas VINS dari tahap ini sekitar Rp9,95 miliar, tepatnya Rp9.948.440.766. Seluruh saham baru ini diserap oleh PT Victoria Investama Tbk (VICO), pemegang saham pengendali VINS, sebagai transaksi dengan pihak terafiliasi. Saham baru tersebut dijadwalkan tercatat di Bursa Efek Indonesia pada 29 Desember 2026.",
+   "Dengan tambahan ini, modal ditempatkan dan disetor VINS naik dari 1.553.430.759 lembar saham menjadi 1.606.630.977 lembar saham, bertambah sekitar 3,4 persen. VINS menegaskan dana ini akan dipakai untuk modal kerja dan memperkuat struktur permodalan, termasuk meningkatkan rasio solvabilitas atau Risk Based Capital (RBC), yakni ukuran kecukupan modal yang wajib dijaga perusahaan asuransi agar sanggup menanggung klaim nasabah dalam jumlah lebih besar. Karena pembelinya tetap VICO yang sudah menjadi pengendali, transaksi ini tidak mengubah susunan pemegang saham pengendali VINS.",
+   "Tahap II ini menyusul Tahap I yang sudah tuntas lebih dulu, yakni suntikan modal Rp13 miliar dari VICO lewat 92.857.143 saham baru berharga Rp140 per saham, dengan dana yang sudah efektif masuk sejak Desember 2025 dan baru dicatat resmi oleh Otoritas Jasa Keuangan Industri Keuangan Non-Bank pada 9 Oktober 2026. Program PMTHMETD ini sendiri sudah disetujui pemegang saham VINS dalam Rapat Umum Pemegang Saham Luar Biasa pada 20 Oktober 2025."
   ],
   "fotoAdegan": "Modern high-rise office tower in Jakarta's business district reflecting the skyline at midday, light traffic below",
-  "takeaway": "Laporan ini netral bagi VINS, karena inti transaksinya tidak berubah, suntikan modal dari pengendali tetap jalan, yang berubah hanya jadwal mundur sekitar dua belas hari dan harga pelaksanaan turun tipis dari Rp188 ke Rp187 per saham. Yang tersentuh tetap ekuitas, yakni modal sendiri yang jadi penyangga kalau klaim asuransi membengkak, serta jumlah saham beredar yang bertambah 53,2 juta lembar sehingga laba per saham berpotensi menipis jika laba usaha tidak tumbuh sebanding, meski dana yang terkumpul kini sedikit lebih kecil, sekitar Rp9,95 miliar dibanding proyeksi awal Rp10 miliar. Dokumen tidak menjelaskan alasan pembatalan jadwal sebelumnya, sehingga perlu dipantau apakah distribusi saham benar terlaksana pada jadwal baru 28 Desember 2026 dan tercatat di bursa pada 29 Desember 2026, serta apakah rasio kecukupan modal atau Risk Based Capital VINS benar naik setelah dana ini masuk.",
+  "takeaway": "Laporan ini netral bagi VINS, karena inti transaksinya sudah diketahui sejak pengumuman jadwal ulang, dan yang baru kali ini hanya konfirmasi bahwa penerbitan saham benar-benar terlaksana sesuai rencana, tanpa perubahan harga atau jumlah. Yang tersentuh adalah ekuitas, yaitu modal sendiri perusahaan yang jadi penyangga kalau klaim asuransi membengkak, yang kini bertambah sekitar Rp9,95 miliar sehingga rasio kecukupan modal atau RBC berpotensi naik. Di sisi lain, jumlah saham beredar bertambah 3,4 persen menjadi 1.606.630.977 lembar, yang bisa menipiskan laba per saham pemegang lama kalau laba usaha tidak tumbuh sebanding, meski porsi tambahan ini kecil dan seluruhnya diserap pengendali sendiri sehingga tidak mengubah peta kendali perusahaan. Yang perlu dipantau berikutnya adalah pencatatan resmi saham baru ini di Bursa Efek Indonesia pada 29 Desember 2026, serta apakah rasio RBC VINS benar membaik di laporan keuangan setelah dana ini tercatat efektif masuk.",
   "sentimen": "netral",
   "pembaruan": [
    {
@@ -114531,17 +114757,23 @@ var ARTICLES = [
     "ringkas": "VINS batalkan jadwal lama Tahap II, jadwal ulang ke 28-29 Desember 2026 dengan harga turun jadi Rp187 per saham.",
     "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_VINS_E019_8899742c-de47-44d7-ad55-43928e35d702-20261216175239.pdf",
     "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II PT Victoria Insurance Tbk Tahun 2026"
+   },
+   {
+    "tanggal": "2026-12-28T19:10:04",
+    "ringkas": "VINS tuntas menerbitkan 53,2 juta saham PMTHMETD Tahap II pada 28 Desember senilai Rp9,95 miliar ke VICO, total saham jadi 1,61 miliar lembar.",
+    "sumber": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_VINS_E019_4ac6bebd-4114-408c-ac8b-3384812e1c97-20261228191006.pdf",
+    "judulIdx": "Informasi atau Fakta Material lainnya Pengumuman Hasil Pelaksanaan Penambahan Modal Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu (PMTHMETD) Tahap II PT Victoria Insurance Tbk (Perseroan) Tahun 2026"
    }
   ],
-  "diperbarui": "2026-12-16T17:52:38",
+  "diperbarui": "2026-12-28T19:10:04",
   "jadwal": [
    {
     "tanggal": "2026-12-28",
-    "acara": "Rencana distribusi saham baru PMTHMETD Tahap II (jadwal baru)"
+    "acara": "Pelaksanaan dan distribusi 53,2 juta saham baru PMTHMETD Tahap II"
    },
    {
     "tanggal": "2026-12-29",
-    "acara": "Rencana pencatatan saham baru di BEI (jadwal baru)"
+    "acara": "Pencatatan saham baru PMTHMETD Tahap II di BEI"
    }
   ],
   "peristiwa": "right-issue"

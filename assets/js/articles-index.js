@@ -5,6 +5,22 @@
 // mengikuti arsip.
 var ARTICLES = [
  {
+  "slug": "ekonomi-batam-tumbuh-7-97-kalahkan-rata-rata-nasional",
+  "category": "Makroekonomi",
+  "title": "Ekonomi Batam Tumbuh [7,97%], Kalahkan Rata-Rata Nasional",
+  "deck": "Pertumbuhan ekonomi Batam mencapai 7,97 persen pada triwulan III 2026, melampaui rata-rata nasional 5,47 persen, seiring realisasi investasi Rp59,7 triliun dari target Rp70 triliun tahun ini.",
+  "date": "28 Desember 2026",
+  "image": "assets/img/sidang-dpr.jpg",
+  "tags": [
+   "Batam",
+   "Investasi",
+   "BP Batam",
+   "Pertumbuhan Ekonomi"
+  ],
+  "sourceUrl": "https://ekon.go.id/publikasi/detail/7322/pertumbuhan-ekonomi-batam-capai-797-pemerintah-dorong-optimalisasi-investasi-dan-sektor-strategis",
+  "sourceLabel": "Kementerian Koordinator Bidang Perekonomian"
+ },
+ {
   "slug": "suspensi-arti-8-9-syarat-pemulihan-rampung-denda-tersisa",
   "category": "Aksi Korporasi",
   "title": "Suspensi ARTI: [8/9] Syarat Pemulihan Rampung, Denda Tersisa",
@@ -186,7 +202,7 @@ var ARTICLES = [
   "title": "Pemerintah Jawab Kritik Ekonomi, Klaim Tumbuh [5,47] Persen",
   "deck": "Kemenko Perekonomian merilis data pertumbuhan, inflasi, ketenagakerjaan, dan kemiskinan untuk merespons kritik publik soal kondisi ekonomi sepanjang 2026.",
   "date": "28 Desember 2026",
-  "image": "assets/img/sidang-dpr.jpg",
+  "image": "assets/img/pelabuhan-kontainer.jpg",
   "tags": [
    "Pertumbuhan Ekonomi",
    "Ketenagakerjaan",
@@ -1630,7 +1646,7 @@ var ARTICLES = [
   "title": "Pemerintah Luncurkan Aksi Antikorupsi [SDA] dan Logistik 2027-2028",
   "deck": "Kemenko Perekonomian mengemban empat aksi pencegahan korupsi 2027-2028, dari tata kelola dagang-logistik hingga integrasi data penerimaan negara sektor sumber daya alam.",
   "date": "23 Desember 2026",
-  "image": "assets/img/pelabuhan-kontainer.jpg",
+  "image": "assets/img/pasar-beras.jpg",
   "tags": [
    "antikorupsi",
    "tata kelola SDA",
@@ -1970,7 +1986,7 @@ var ARTICLES = [
   "title": "RI Kejar Aksesi OECD, Progres Capai [80] Persen",
   "deck": "Kemenko Perekonomian melaporkan proses aksesi RI ke OECD sudah 80 persen pada tahap pengumpulan informasi, sembari sejumlah perjanjian dagang internasional mulai berlaku akhir tahun ini.",
   "date": "22 Desember 2026",
-  "image": "assets/img/pasar-beras.jpg",
+  "image": "assets/img/pasar-tradisional-pagi.jpg",
   "tags": [
    "OECD",
    "Perdagangan Internasional",
@@ -6522,22 +6538,6 @@ var ARTICLES = [
    "restrukturisasi utang"
   ],
   "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_WIKA_E019_725f46ea-695b-433f-9cfc-178edc3f4171-20261216180526.pdf",
-  "sourceLabel": "IDX"
- },
- {
-  "slug": "dividen-interim-amar-rp2-28-per-saham-cair-15-januari",
-  "category": "Aksi Korporasi",
-  "title": "Dividen Interim AMAR Rp2,28 per Saham, [Cair] 15 Januari",
-  "deck": "Bank Amar Indonesia membagikan dividen interim Rp41,07 miliar atau Rp2,28 per saham, dibayar 15 Januari 2027 setelah recording date 30 Desember 2026.",
-  "date": "16 Desember 2026",
-  "image": "assets/img/penanda-keterbukaan-bursa.jpg",
-  "tags": [
-   "AMAR",
-   "dividen interim",
-   "Bank Amar Indonesia",
-   "BEI"
-  ],
-  "sourceUrl": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_AMAR_E007_84be3e93-7c31-43ea-a02e-1f08115d905a-20261216174221.pdf",
   "sourceLabel": "IDX"
  }
 ];

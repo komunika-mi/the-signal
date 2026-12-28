@@ -4,6 +4,14 @@
 // ukurannya tumbuh terus.
 var VIDEOS = [
  {
+  "id": "ODn0a2GjESo",
+  "title": "Wapres Pimpin Rapat Koordinasi Investasi Indonesia",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden memimpin rapat koordinasi di Istana Wapres untuk membahas percepatan realisasi investasi di Indonesia.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan pemerintah dalam mendorong masuknya investasi yang berpengaruh pada pertumbuhan ekonomi nasional."
+ },
+ {
   "id": "5Vk7i9NgxrQ",
   "title": "Presiden Prabowo Berdialog dengan 20 Akademisi Ekonomi",
   "category": "Makroekonomi",
@@ -474,13 +482,5 @@ var VIDEOS = [
   "program": "Kabar Utama",
   "summary": "Jelang Natal dan tahun baru, pusat perbelanjaan ramai oleh pembeli pernak-pernik, menandakan geliat aktivitas ekonomi musiman di sektor ritel.",
   "takeaway": "Lonjakan belanja musiman seperti ini biasa menjadi penopang konsumsi rumah tangga menjelang akhir tahun."
- },
- {
-  "id": "IfEVcAcoewc",
-  "title": "Presiden Prabowo Bawa Pulang Kesepakatan Bisnis Rp62,9 Triliun dari G20",
-  "category": "Bisnis",
-  "program": "OneNews Update",
-  "summary": "Lawatan Presiden Prabowo Subianto ke KTT G20 di Miami, Amerika Serikat, menghasilkan sejumlah kesepakatan bisnis senilai Rp62,9 triliun yang disebut memperkuat hubungan ekonomi Indonesia dengan mitra dagang.",
-  "takeaway": "Nilai kesepakatan ini penting diikuti karena menunjukkan arah kerja sama dagang dan investasi Indonesia dengan negara mitra G20."
  }
 ];

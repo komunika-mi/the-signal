@@ -2,6 +2,15 @@
 // Dibuat otomatis oleh scripts/update-all.mjs - jangan diedit manual.
 var VIDEOS = [
  {
+  "id": "ODn0a2GjESo",
+  "title": "Wapres Pimpin Rapat Koordinasi Investasi Indonesia",
+  "category": "Makroekonomi",
+  "program": "Kabar Merah Putih",
+  "summary": "Wakil Presiden memimpin rapat koordinasi di Istana Wapres untuk membahas percepatan realisasi investasi di Indonesia.",
+  "takeaway": "Relevan bagi pembaca ekonomi karena menyangkut arah kebijakan pemerintah dalam mendorong masuknya investasi yang berpengaruh pada pertumbuhan ekonomi nasional.",
+  "terbit": "2026-12-28T09:31:33+00:00"
+ },
+ {
   "id": "5Vk7i9NgxrQ",
   "title": "Presiden Prabowo Berdialog dengan 20 Akademisi Ekonomi",
   "category": "Makroekonomi",
